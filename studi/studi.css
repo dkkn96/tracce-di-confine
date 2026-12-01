@@ -1,0 +1,43 @@
+.study-page{padding-top:1.6rem;padding-bottom:3rem}
+.study-page .crumbs{margin:0 0 2.2rem}
+.study-opening{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(2rem,4vw,5rem);padding-bottom:clamp(2rem,5vw,4rem);border-bottom:1px solid var(--line)}
+.study-opening h1{font-size:clamp(3.2rem,6.6vw,6.25rem);line-height:1.02;max-width:10ch;margin:.4rem 0 1.2rem}
+.study-opening p{max-width:56ch;line-height:1.55}
+.study-opening .study-intro{margin:0 0 .85rem;font-family:var(--serif, Baskervville, Georgia, serif);font-size:clamp(1.35rem,2.1vw,1.8rem);line-height:1.32}
+.study-opening figure{margin:0}
+.study-opening img{display:block;width:100%;height:auto}
+.study-opening figcaption{font-size:.85rem;line-height:1.45;color:var(--mute);margin:.6rem 0 0}
+.study-page :is(figcaption,.study-reading) a,.study-footer a{color:var(--green);text-underline-offset:.18em}
+.study-layout{display:grid;grid-template-columns:minmax(170px,.38fr) minmax(0,1fr);align-items:start;gap:clamp(2rem,7vw,7.5rem);margin-top:2.4rem}
+.study-index{position:sticky;top:5rem;border-top:2px solid var(--forest);padding-top:1rem}
+.study-index h2,.study-reading h3{margin:0 0 .6rem;font-size:1.3rem}
+.study-index ol{padding:0 0 0 1.4rem;margin:0}
+.study-index li{padding:.32rem .15rem;color:var(--mute)}
+.study-index a,.study-back{color:var(--green);text-underline-offset:.18em}
+.study-back{display:inline-block;margin-top:1rem}
+.study-chapters{max-width:50rem}
+.study-chapters section{scroll-margin-top:6rem;margin-bottom:3.4rem;padding-bottom:2.2rem;border-bottom:1px solid var(--line)}
+.study-chapters h2{line-height:1.1;font-size:clamp(2rem,3.8vw,3.25rem);margin:.4rem 0 1.1rem}
+.study-chapters p:not(.micro,.study-people){max-width:69ch;font-size:1.06rem;line-height:1.7;margin:.8rem 0}
+.study-reading{border-inline-start:3px solid #a87b50;background:#f1eee5;padding:1rem clamp(1rem,2vw,1.6rem);margin:1.5rem 0}
+.study-reading ul{padding-left:1.15rem;margin:0}
+.study-reading li{line-height:1.55;margin:.5rem 0}
+.study-people,.study-footer{display:flex;flex-wrap:wrap;gap:.5rem 1rem}
+.study-people a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;color:var(--green);border-bottom:1px solid currentColor;font-weight:650}
+.study-people a:hover,.study-people a:focus-visible{text-decoration:underline}
+.study-footer{justify-content:space-between}
+@media(max-width:760px){
+  .study-opening,.study-layout{grid-template-columns:1fr;gap:1.4rem}
+  .study-index{position:static}
+  .study-index a,.study-footer a{display:inline-flex;align-items:center;min-height:44px}
+  .study-index li{padding:0}
+  .study-page .crumbs{margin-bottom:1.4rem}
+  .study-opening h1{max-width:12ch}
+  .study-chapters section{scroll-margin-top:1rem;margin-bottom:2.2rem;padding-bottom:1.3rem}
+}
+.study-facsimile{border-block:1px solid var(--line);margin:1.35rem 0}
+.study-facsimile summary{cursor:pointer;min-height:44px;padding:.65rem .15rem;color:var(--green);font-weight:650}
+.study-facsimile figure{margin:.5rem 0 1rem;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(9rem,1fr);align-items:end;gap:1.25rem}
+.study-facsimile img{width:100%;height:auto;display:block}
+.study-facsimile figcaption{font-size:.92rem;line-height:1.55}
+@media(max-width:620px){.study-facsimile figure{grid-template-columns:1fr}}

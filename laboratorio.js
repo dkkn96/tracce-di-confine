@@ -371,6 +371,11 @@ function cataloguePage() {
     return true;
   })]);
   const remainderTopics = [
+    ["Parenzo, Spalato e le lingue dell’impero",id=>/^(dobrila-|bajamonti-|stgg-|maritan-|spalato-riva|grzina-)/.test(id)],
+    ["Vermo e Gorizia sotto il fascismo",id=>/^(gortan-|bratuz-)/.test(id)],
+    ["L’internamento di Vratuša e Janež",id=>/^(vratusa-|janez-)/.test(id)],
+    ["Gli scomparsi di Trieste",id=>/^(ponzo-|troha-)/.test(id)],
+    ["Fiume fra esodo, lavoro e letteratura",id=>/^(madieri-|ramous-|bellobarbich-|miletto-|rolandi-|gramith-|gombac-|orlovic-|scotti-biografia|orlic-|hrobat-)/.test(id)],
     ["Campagnuzza, il villaggio dell’esule",id=>/^(campagnuzza-|sirotti-|manzin-)/.test(id)],
     ["Maria Pasquinelli e Robert de Winton",id=>/^(pasquinelli-|de-winton-)/.test(id)],
     ["Giuseppina Martinuzzi e Albona",id=>/martinuzzi|vipacco/.test(id)],
@@ -394,6 +399,7 @@ function cataloguePage() {
   main.innerHTML = `<div class="wrap inner-page"><nav class="crumbs" aria-label="Posizione"><a href="#inizio">Atlante</a></nav><article class="catalogue">
     <header class="essay-head"><p class="micro overline">Catalogo documentario</p><h1 tabindex="-1">Fonti e bibliografia</h1><p class="lead">Atti, testimonianze, immagini, studi storici e inventari con autore, data, provenienza e collegamento all’originale.</p></header>
     <div class="catalog-feature"><div><p class="micro">Pagine, fotografie e atti</p><strong>Documenti da vedere</strong><span>${visualDocuments.length} schede con data, diritti e storie collegate.</span></div><a class="button warm" href="#documenti">Apri la raccolta ${icon("right")}</a></div>
+    <p class="catalog-study-link"><a class="text-action" href="studi/index.html">Il confine nelle fonti · guida ragionata in sei percorsi ${icon("right")}</a></p>
     <div role="search" class="catalog-search"><label for="catalog-find">Cerca per autore, luogo, titolo o data</label>
       <input id="catalog-find" type="search" placeholder="Es. Pola, Osimo, 1947"><p id="catalog-count" role="status" aria-live="polite"></p></div>
     <div id="catalog-results"></div></article></div>`;
@@ -419,6 +425,8 @@ function showReference(id, trigger) {
   const source = Object.hasOwn(sources,sourceId);
   const body = source ? recordCard(sourceId) : `<p class="lead">Atlante storico e documentario sull’Adriatico orientale, per la scuola superiore, l’università e la consultazione pubblica.</p>
       <h3>Le due scenografie</h3><p>Il deposito e il tavolo sono illustrazioni contemporanee generate con IA per i dossier su Silvio Zulle e Norma Cossetto. La disposizione degli oggetti serve a scegliere le tappe. Ogni scheda indica la provenienza conosciuta e dove consultare il materiale. Per alcuni documenti sono disponibili riproduzioni o estratti.</p>
+      <h3>La Riva di Spalato e la Gazzetta del 1867</h3><p>Il fotocromo di Spalato appartiene alla raccolta Photochrom Prints della Library of Congress. La stampa e la legenda sono riprodotte integralmente. ${plateCredit(plates.spalatoRiva)}</p>
+      <p>Le pagine 394 e 396 del Reichs-Gesetz-Blatt mostrano il titolo della legge fondamentale del 1867 e l’articolo 19 sulle lingue. Le scansioni dell’atto ufficiale provengono da Wikimedia Commons. ${plateCredit(plates.stgg1867Article19Page)}</p>
       <h3>Le fotografie</h3><p>Andrea Benedetti fotografò le masserizie sulla banchina di Pola. La riproduzione integrale viene dall’archivio de L’Arena di Pola. ${plateCredit(plates.harbor)}</p>
       <p>La fotografia integrale di Ciampi che consegna la medaglia a Licia proviene dalla galleria della Presidenza della Repubblica. La Presidenza consente il riuso per un’opera di pubblico interesse senza fini di lucro, con attribuzione e rispetto dell’integrità. ${plateCredit(plates.handover)}</p>
       <p>Lo scatto ravvicinato della famiglia Zulle è consultabile su Avvenire. La scheda non indica un permesso di riproduzione. Nella tappa si trovano la descrizione e le parole di Silvio. ${externalLink(sources.silvio.url,sources.silvio.link)}</p>
@@ -433,7 +441,7 @@ function showReference(id, trigger) {
       <h3>I filmati</h3><p>Il cinegiornale è pubblicato sul canale di Archivio Luce. Il servizio sul Magazzino 26 è di Telequattro. I lettori dei due editori si caricano attraverso YouTube quando chi legge li apre. ${externalLink(sources.film.alternate.url,"Canale di Archivio Luce")} ${externalLink(sources.museumFilm.url,"Servizio di Telequattro")}</p>
       <h3 id="cartographic-credits" tabindex="-1">Carte e vedute satellitari</h3><p>${historicalMap.introduction} ${historicalMap.sourceNote} ${externalLink(historicalMap.catalog,"Scheda e provenienza della tavola")}</p>
       <p>L’atlante riproduce tre particolari commentati. Il foglio integrale si apre dal servizio immagini di Princeton. La biblioteca indica «Copyright Not Evaluated» per l’esemplare. ${externalLink(historicalMap.rights,"Condizioni indicate da Princeton")}</p>
-      <p>${satelliteCredit()}. La panoramica Adriatico copre la costa da Gorizia a Zara. Il dettaglio Golfo di Trieste ingrandisce Gorizia, Monfalcone, Trieste, Capodistria e Isola. La scala Istria e Quarnaro segue la penisola e le isole da Lipa a Kampor. Le coordinate dei punti si riferiscono ai luoghi descritti in ciascuna veduta.</p>
+      <p>${satelliteCredit()}. La panoramica va dalla pianura friulana alla costa dalmata presso Spalato. Il dettaglio del Golfo di Trieste comprende Gonars, Gorizia, Monfalcone, Trieste, Capodistria e Isola. La scala dell’Istria e del Quarnaro segue Parenzo, Labinci, Beram, Pisino e la penisola fino alle isole di Arbe e Veglia. I punti indicano i centri dei luoghi descritti nelle singole vedute.</p>
       <h3>Caratteri tipografici</h3><p>Baskervville e DM Sans sono inclusi con le rispettive licenze SIL Open Font License.</p>`;
   referenceBody.innerHTML = `<h2 id="reference-title" tabindex="-1">${source ? "Scheda della fonte" : "Crediti, pagine e fotografie"}</h2>${body}`;
   reference.showModal();

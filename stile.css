@@ -559,9 +559,15 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
 .archive-map-link{display:flex;align-items:center;gap:.75rem;min-height:44px;font-weight:600;text-decoration:none}
 .archive-map-link img{width:3.75rem;height:2.7rem;object-fit:cover}
 .archive-links .text-action{font-size:.9rem}
-.people-search{display:grid;gap:.35rem;min-width:min(100%,16rem)}
+.people-search{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) auto;grid-template-areas:"search-label era-label reset" "search-input era-select reset";align-items:end;gap:.4rem .65rem;min-width:min(100%,32rem)}
 .people-search label{font-size:.85rem;font-weight:600;color:#3f5147}
-.people-search input{width:100%;min-height:44px;padding:.45rem .7rem;border:1px solid #949e8d;border-radius:var(--radius);background:var(--sheet)}
+.people-search input,.people-search select{box-sizing:border-box;width:100%;min-width:0;min-height:44px;padding:.45rem .7rem;border:1px solid #949e8d;border-radius:var(--radius);background:var(--sheet);color:var(--ink);font:inherit}
+.people-search label[for="people-find"]{grid-area:search-label}
+#people-find{grid-area:search-input}
+.people-search label[for="people-era"]{grid-area:era-label}
+#people-era{grid-area:era-select}
+.people-reset{grid-area:reset;min-height:44px;padding:.45rem .8rem;border:1px solid var(--green);border-radius:var(--radius);background:transparent;color:var(--green);font:600 .85rem/1.2 var(--sans);cursor:pointer}
+.people-reset:hover{background:var(--green);color:var(--sheet)}
 #people-count{font:500 .8rem/1.5 var(--mono);color:var(--mute);margin:.55rem 0}
 #people-list{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(1.3rem,3.8vw,3.5rem)}
 #people-list li{border-top:1px solid var(--line)}
@@ -624,7 +630,8 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
   .story-selection{padding-top:.7rem}
   .story-selection h2{font-size:clamp(2.05rem,6.7vw,3rem)}
   .people-shelf .shelf-head{flex-wrap:wrap;gap:.7rem}
-  .people-search{min-width:0;width:min(100%,21rem)}
+  .people-search{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"search-label era-label" "search-input era-select" "reset reset";min-width:0;width:min(100%,30rem)}
+  .people-reset{justify-self:start}
   .person-layout>.person-essay,.person-layout>.person-aside,.person-layout>.person-media{float:none;width:100%}
   .person-layout .document-plate{max-width:31rem}
   .person-layout .person-media .plate-image img{max-height:19rem}
@@ -633,6 +640,7 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
 @media(max-width:850px){.satellite-labels .mobile-label-hidden{display:none}}
 @media(max-width:560px){
   #people-list{grid-template-columns:minmax(0,1fr)}
+  .people-search{grid-template-columns:minmax(0,1fr);grid-template-areas:"search-label" "search-input" "era-label" "era-select" "reset";width:100%}
   .archive-links{display:grid;grid-template-columns:minmax(0,1fr)}
   .archive-links .text-action{justify-self:start}
   .header-inner nav{width:100%;margin-left:0;justify-content:space-between;gap:0 .12rem}
@@ -677,6 +685,9 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
 .reading-cards strong{grid-column:1;font:400 clamp(1.38rem,2.1vw,1.8rem)/1.15 var(--serif)}
 .reading-cards a>.icon{grid-column:2;grid-row:2;color:var(--green);margin-left:.5rem}
 .reading-cards a:hover strong,.reading-name a:hover{text-decoration:underline;text-underline-offset:.18em}
+.reading-cards>li.recent-day-more{grid-column:1/-1}
+.recent-day-more summary{display:flex;align-items:center;min-height:44px;color:var(--green);font-weight:600;text-decoration:underline;text-underline-offset:.18em;cursor:pointer}
+.recent-day-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:0 1.65rem;list-style:none;padding:0}
 .reading-voices,.reading-bottom{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.25rem,3.8vw,3rem)}
 .reading-voices{border-top:2px solid var(--green);border-bottom:1px solid var(--line);margin:1rem 0 2.4rem}
 .reading-voice{padding:1.35rem 0 .7rem;min-width:0}
@@ -983,3 +994,11 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
 .verg-book-frame{height:clamp(23rem,64vh,42rem)}
 .verg-film-frame{aspect-ratio:16/9}
 .verg-section h3{margin:1.55rem 0 .45rem;font:600 clamp(1.35rem,2.1vw,1.8rem)/1.15 var(--serif)}
+
+.study-invitation{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.35fr);align-items:center;gap:clamp(1.4rem,4vw,4rem);padding:clamp(1.25rem,3vw,2.4rem);border-block:1px solid var(--line);margin:2.4rem 0;background:#f0ede3}
+.study-cover img{display:block;width:100%;height:auto}
+.study-invitation h2{margin:.35rem 0 .7rem;font-size:clamp(2rem,4.2vw,3.8rem)}
+.study-invitation h2 a{color:inherit;text-decoration:none}
+.study-invitation p:not(.micro){max-width:51ch;line-height:1.55}
+.catalog-study-link{margin:1rem 0 1.6rem}
+@media(max-width:620px){.study-invitation{grid-template-columns:1fr;gap:1.2rem}.study-invitation img{max-height:17rem;object-fit:contain;object-position:center;background:#e8e4d8}}

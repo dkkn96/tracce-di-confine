@@ -1,24 +1,18 @@
 "use strict";
 
-// Coordinates and label positions in the EPSG:3857 extent of the 2025 mosaic.
-const storyPlaces = {
-  gorizia: {label:"Gorizia", x:33.919, y:10.694, lx:29.5, ly:10, align:"end"},
-  borovnica:{label:"Borovnica",x:53.60,y:12.135,lx:64,ly:7,align:"start"},
-  trieste: {label:"Trieste", x:37.751, y:23.864, lx:45.2, ly:18.5, align:"start"},
-  monfalcone: {label:"Monfalcone",scale:"golfo"},
-  capodistria: {label:"Capodistria",scale:"golfo"},
-  isola: {label:"Isola / Izola",scale:"golfo"},
-  istria:  {label:"Labinci", x:35.443, y:39.284, lx:29, ly:34, align:"end"},
-  pisino:  {label:"Pisino", x:41.982, y:42.084, lx:29, ly:51.8, align:"end"},
-  pedena:  {label:"Pedena / Pićan",scale:"istria-quarnaro"},
-  fiume:   {label:"Fiume", x:55.946, y:37.865, lx:65, ly:32.5, align:"start"},
-  albona:  {label:"Albona", x:47.019, y:48.111, lx:49.5, ly:50, align:"start"},
-  pola:    {label:"Pola", x:39.678, y:57.937, lx:32, ly:70.2, align:"end"},
-  arbe:    {label:"Kampor", x:62.981, y:61.25, lx:72, ly:69, align:"start"},
-  zara:    {label:"Zara", x:76.896, y:90.359, lx:70, ly:90.2, align:"end"},
-  lipa:   {label:"Lipa · museo", scale:"istria-quarnaro", manifestId:"lipa-memorial"},
-  jurandvor:{label:"Jurandvor · Sv. Lucija", scale:"istria-quarnaro"}
+// The home map and atlas use the same centers and EPSG:3857 projection.
+const storyPlaceScales = {
+  monfalcone:"golfo", capodistria:"golfo", isola:"golfo", gonars:"golfo",
+  istria:"istria-quarnaro", pedena:"istria-quarnaro", lipa:"istria-quarnaro",
+  jurandvor:"istria-quarnaro", parenzo:"istria-quarnaro", beram:"istria-quarnaro"
 };
+const storyPlaces = Object.fromEntries(satelliteMap.spots.map(spot => [spot.id, {
+  label:spot.label, lon:spot.lon, lat:spot.lat,
+  ...(storyPlaceScales[spot.id] ? {scale:storyPlaceScales[spot.id]} : {}),
+  ...(spot.manifestId ? {manifestId:spot.manifestId} : {})
+}]));
+const storyOverviewLabels = new Set(["gorizia","gonars","trieste","parenzo","pola","fiume","arbe","zara","split"]);
+let showAllStoryMapLabels = false;
 
 const storyPairings = {
   "giuseppina-martinuzzi":"nelida-milani",
@@ -33,6 +27,7 @@ const storyPairings = {
   "nelida-milani":"silvio-zulle"
 };
 let peopleQuery = "";
+let peopleEraFilter = "";
 
 function peopleWith(field, value) {
   return Object.entries(people).filter(([,person]) => person[field] === value ||
@@ -43,22 +38,57 @@ function storyMapLinks(selected, scale) {
   const lines = [];
   const points = [];
   const regional = scale === "istria-quarnaro";
-  const narrow = regional && window.matchMedia("(max-width:850px)").matches;
+  const global = scale === "adriatico";
+  const narrow = window.matchMedia("(max-width:850px)").matches;
   const spots = scale === "golfo" ? storyGulfMap.spots.map(spot => ({...spot,...storyGulfPosition(spot)})) :
     regional ? storyRegionalMap.spots.map(spot => ({...spot,...storyPosition(spot,storyRegionalMap.bounds)})) :
-    Object.entries(storyPlaces).filter(([,spot])=>spot.scale !== "golfo" && spot.scale !== "istria-quarnaro").map(([id,spot])=>({id,...spot}));
+    Object.entries(storyPlaces).map(([id,place])=>{
+      const mapSpot = satelliteMap.spots.find(spot=>spot.id===id);
+      return {...place,...mapSpot,id,...storyPosition(place,satelliteMap.bounds)};
+    });
   for (const spot of spots) {
     const id = spot.id;
     const active = selected === id;
-    const labelPosition = narrow ? spot.mobile : spot;
-    const pointY = narrow ? 14.84375 + spot.y*.703125 : spot.y;
+    const labelPosition = narrow || global ? (spot.mobile || spot) : spot;
+    const labelHeight = narrow ? 24 : global ? 38 : null;
+    const pointY = narrow && regional ? 14.84375 + spot.y*.703125 : spot.y;
     const href = scale === "golfo" ? `#vite/golfo/${id}` : regional ? `#vite/istria-quarnaro/${id}` : `#vite/luogo/${id}`;
-    lines.push(`<line data-story-leader="${id}" x1="${spot.x*10}" y1="${pointY*10}" x2="${labelPosition.lx*10}" y2="${labelPosition.ly*10}" vector-effect="non-scaling-stroke"/>`);
-    points.push(`<span aria-hidden="true" data-story-dot="${id}" class="map-dot${active ? " active-dot" : ""}" style="left:${spot.x}%;top:${pointY}%"></span>
+    const showLabel = !global || showAllStoryMapLabels || storyOverviewLabels.has(id) || active;
+    if (showLabel) {
+      lines.push(`<line data-story-leader="${id}" x1="${spot.x*10}" y1="${pointY*10}" x2="${labelPosition.lx*10}" y2="${labelPosition.ly*10}" vector-effect="non-scaling-stroke"/>`);
+    }
+    points.push(`<span aria-hidden="true" data-story-dot="${id}" class="map-dot${active ? " active-dot" : ""}" style="left:${spot.x}%;top:${pointY}%"></span>${showLabel ? `
       <a id="story-point-${id}" class="map-place-name align-${labelPosition.align}${active ? " is-selected" : ""}" href="${href}"
-      style="left:${labelPosition.lx}%;top:${labelPosition.ly}%" ${active ? 'aria-current="location"' : ""} aria-label="${escapeText(spot.label)}, esplora le storie">${escapeText(spot.label)}</a>`);
+      style="left:${labelPosition.lx}%;top:${labelPosition.ly}%;${labelHeight ? `min-height:${labelHeight}px` : ""}" ${active ? 'aria-current="location"' : ""} aria-label="${escapeText(spot.label)}, esplora le storie">${escapeText(spot.label)}</a>` : ""}`);
   }
   return `<svg class="map-leaders" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">${lines.join("")}</svg>${points.join("")}`;
+}
+
+function storyLabelsToggle() {
+  const nav = main.querySelector("#story-scale-control");
+  if (!nav) return null;
+  let button = nav.querySelector("#story-labels-toggle");
+  if (button) return button;
+  button = document.createElement("button");
+  button.id = "story-labels-toggle";
+  button.type = "button";
+  button.className = "text-action";
+  button.setAttribute("aria-controls","story-map");
+  button.setAttribute("aria-pressed","false");
+  button.textContent = "Mostra tutti i nomi";
+  button.style.background = "transparent";
+  button.style.border = "0";
+  button.style.padding = "0";
+  button.style.cursor = "pointer";
+  button.addEventListener("click",() => {
+    showAllStoryMapLabels = !showAllStoryMapLabels;
+    button.setAttribute("aria-pressed",String(showAllStoryMapLabels));
+    const scale = main.querySelector("[data-story-scale][aria-current='page']")?.dataset.storyScale || "adriatico";
+    const selected = main.querySelector(".map-place-name.is-selected[id^='story-point-']")?.id.slice("story-point-".length) || null;
+    paintStoryPlace(selected,scale);
+  });
+  nav.append(button);
+  return button;
 }
 
 function settleStoryMapLeaders() {
@@ -107,13 +137,13 @@ function setStoryScale(scale) {
   const image = map.querySelector("img");
   map.classList.toggle("map-gulf",gulf);
   map.classList.toggle("map-regional",regional);
-  image.src = gulf ? storyGulfMap.src : regional ? storyRegionalMap.src : "assets/adriatico-storie.webp";
+  image.src = gulf ? storyGulfMap.src : regional ? storyRegionalMap.src : satelliteMap.src;
   image.srcset = gulf ? `${storyGulfMap.small} 780w, ${storyGulfMap.src} ${storyGulfMap.width}w` :
     regional ? `${storyRegionalMap.small} 750w, ${storyRegionalMap.src} ${storyRegionalMap.width}w` :
-    "assets/adriatico-storie-mobile.webp 800w, assets/adriatico-storie.webp 1440w";
-  image.width = gulf ? storyGulfMap.width : regional ? storyRegionalMap.width : 1440;
-  image.height = gulf ? storyGulfMap.height : regional ? storyRegionalMap.height : 1267;
-  image.alt = gulf ? storyGulfMap.alt : regional ? storyRegionalMap.alt : "La costa dell’Adriatico orientale da Gorizia a Zara nel mosaico satellitare del 2025.";
+    `${satelliteMap.small} 800w, ${satelliteMap.src} ${satelliteMap.width}w`;
+  image.width = gulf ? storyGulfMap.width : regional ? storyRegionalMap.width : satelliteMap.width;
+  image.height = gulf ? storyGulfMap.height : regional ? storyRegionalMap.height : satelliteMap.height;
+  image.alt = gulf ? storyGulfMap.alt : regional ? storyRegionalMap.alt : satelliteMap.alt;
   main.querySelectorAll("[data-story-scale]").forEach(link=>{
     if (link.dataset.storyScale === scale) link.setAttribute("aria-current","page");
     else link.removeAttribute("aria-current");
@@ -126,17 +156,22 @@ function paintStoryPlace(id, scale = "adriatico") {
   setStoryScale(scale);
   const selection = main.querySelector(".story-selection");
   main.querySelector(".people-points").innerHTML = storyMapLinks(id,scale);
+  const labelToggle = storyLabelsToggle();
+  if (labelToggle) {
+    labelToggle.hidden = scale !== "adriatico";
+    labelToggle.setAttribute("aria-pressed",String(showAllStoryMapLabels));
+  }
   settleStoryMapLeaders();
   main.querySelector(".story-place-index").outerHTML = storyPlaceIndex(scale);
   const credit = scale === "golfo" ? "Veduta satellitare del Golfo di Trieste · Sentinel-2 2025 · nord in alto. " :
     scale === "istria-quarnaro" ? "Veduta satellitare dell’Istria e del Quarnaro · Sentinel-2 2025 · nord in alto. " :
-    "Veduta satellitare dell’Adriatico orientale · Sentinel-2 2025 · nord in alto. ";
+    "Veduta satellitare dalla pianura friulana a Spalato · Sentinel-2 2025 · nord in alto. ";
   main.querySelector(".people-map-figure figcaption").innerHTML = credit + satelliteCredit();
   if (!id) {
     const title = scale === "golfo" ? "Golfo di Trieste" : scale === "istria-quarnaro" ? "Istria e Quarnaro" : "Adriatico orientale";
     const description = scale === "golfo" ? "Questa inquadratura ingrandisce Gorizia, Monfalcone, Trieste, Capodistria e Isola. Scegli un nome nell’elenco per leggere le storie documentate in ciascun luogo." :
       scale === "istria-quarnaro" ? "Dalle parrocchie di Labinci e Pedena alle isole di Arbe e Veglia. Scegli un nome sulla carta o nell’elenco per leggere le storie del luogo." :
-      "Scegli un luogo sulla carta o nell’elenco per aprire le storie documentate.";
+      "Dalla pianura friulana a Spalato, scegli un luogo sulla carta o nell’elenco per aprire le storie documentate.";
     selection.innerHTML = `<p class="micro overline">Carta delle storie · Sentinel-2 2025 · nord in alto</p>
       <h2 tabindex="-1" id="selection-title">${title}</h2>
       <p class="selection-intro">${description}</p>
@@ -165,37 +200,66 @@ function paintStoryPlace(id, scale = "adriatico") {
 }
 
 function foldStoryText(value) {
-  return value.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("it");
+  return String(value ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("it").replace(/[’‘]/g,"'");
+}
+
+const personPlaceSearchAliases = {
+  trieste:["Triest","Trst"],gorizia:["Gorica"],monfalcone:["Tržič"],capodistria:["Koper"],isola:["Izola"],
+  fiume:["Rijeka"],parenzo:["Poreč"],pola:["Pula"],pisino:["Pazin"],beram:["Vermo"],arbe:["Rab","Kampor"],
+  split:["Spalato"],zara:["Zadar"],pedena:["Pićan"],rovigno:["Rovinj"],albona:["Labin"],buie:["Buje"]
+};
+
+function personPlaceSearchTerms(person) {
+  const placeIds = [person.placeId,...(Array.isArray(person.otherPlaceIds) ? person.otherPlaceIds : [])].filter(Boolean);
+  return placeIds.flatMap(id => [id,storyPlaces[id]?.label,places[id]?.name,...(personPlaceSearchAliases[id] || [])]);
 }
 
 function fillPeopleHome(selected = "pola", scale = "adriatico", showAll = false) {
   paintStoryPlace(selected,scale);
-  const recent = Object.entries(people).reverse().filter(([,person])=>person.publishedOn)
-    .sort(([,a],[,b])=>b.publishedOn.localeCompare(a.publishedOn)).slice(0,4);
-  main.querySelector("#recent-stories").innerHTML = recent.map(([id,person]) =>
-    `<li><a href="#vite/${id}"><small>${escapeText(person.place)}</small><strong>${escapeText(person.name)}</strong><span>${escapeText(person.headline)}</span>${icon("right")}</a></li>`
-  ).join("");
+  const publishedStories = Object.entries(people).reverse().filter(([,person])=>person.publishedOn)
+    .sort(([,a],[,b])=>b.publishedOn.localeCompare(a.publishedOn));
+  const recent = publishedStories.slice(0,4);
+  const latestDate = publishedStories[0]?.[1].publishedOn;
+  const recentIds = new Set(recent.map(([id])=>id));
+  const moreLatestStories = latestDate ? publishedStories.filter(([id,person])=>person.publishedOn===latestDate && !recentIds.has(id)) : [];
+  const latestDateParts = latestDate ? new Intl.DateTimeFormat("it-IT",{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"}).formatToParts(new Date(`${latestDate}T00:00:00Z`)) : [];
+  const latestDateLabel = latestDateParts.map(part=>part.type==="day" && part.value==="1" ? "1º" : part.value).join("");
+  const storyCard = ([id,person]) => `<li><a href="#vite/${id}"><small>${escapeText(person.place)}</small><strong>${escapeText(person.name)}</strong><span>${escapeText(person.headline)}</span>${icon("right")}</a></li>`;
+  const latestDisclosure = moreLatestStories.length ? `<li class="recent-day-more"><details><summary>Mostra le altre ${moreLatestStories.length} storie del ${escapeText(latestDateLabel)}</summary><ul class="recent-day-list">${moreLatestStories.map(storyCard).join("")}</ul></details></li>` : "";
+  main.querySelector("#recent-stories").innerHTML = `${recent.map(storyCard).join("")}${latestDisclosure}`;
   main.querySelector("#reading-home-cards").innerHTML = readingCards(Object.entries(parallelReadings));
   const input = main.querySelector("#people-find");
   input.value = peopleQuery;
   const list = main.querySelector("#people-list");
   const count = main.querySelector("#people-count");
   const expand = main.querySelector("#people-expand");
+  const era = main.querySelector("#people-era");
+  const reset = main.querySelector("#people-reset");
   const firstYear = person => Number(person.years.match(/\d{3,4}/)?.[0] ?? Infinity);
   const entries = Object.entries(people).sort(([,a],[,b])=>firstYear(a)-firstYear(b));
+  const eraCounts = new Map();
+  for (const [,person] of entries) if (person.eraId) eraCounts.set(person.eraId,(eraCounts.get(person.eraId) || 0) + 1);
+  const eraIds = [...Object.keys(eras),...eraCounts.keys()].filter((id,index,all)=>all.indexOf(id)===index && eraCounts.has(id));
+  era.innerHTML = `<option value="">Tutti i periodi (${entries.length})</option>` + eraIds.map(id =>
+    `<option value="${escapeText(id)}">${escapeText(eras[id]?.title || id)} (${eraCounts.get(id)})</option>`
+  ).join("");
+  era.value = peopleEraFilter;
   let showAllStories = showAll;
   function filter() {
     peopleQuery = input.value;
-    const words = foldStoryText(peopleQuery.trim()).split(/\s+/).filter(Boolean);
+    peopleEraFilter = era.value;
+    const words = foldStoryText(peopleQuery.trim()).split(/[^a-z0-9]+/).filter(Boolean);
+    const activeFilters = words.length > 0 || Boolean(peopleEraFilter);
     const matches = entries.filter(([,p]) => {
-      const text = foldStoryText([p.name,p.place,p.years,p.headline,p.teaser,eras[p.eraId].title].join(" "));
-      return words.every(word => text.includes(word));
+      const tokens = foldStoryText([p.name,p.place,p.years,p.headline,p.teaser,p.eraId,eras[p.eraId]?.title,...personPlaceSearchTerms(p)].filter(Boolean).join(" ")).split(/[^a-z0-9]+/).filter(Boolean);
+      return (!peopleEraFilter || p.eraId === peopleEraFilter) && words.every(word => tokens.some(token => token.startsWith(word)));
     });
-    const visible = showAllStories || words.length ? matches : matches.slice(0,6);
-    count.textContent = matches.length === 0 ? "Nessuna storia trovata. Prova con un altro nome o luogo." :
-      !words.length && !showAllStories ? `${matches.length} storie · mostrate ${visible.length}` :
+    const visible = showAllStories || activeFilters ? matches : matches.slice(0,6);
+    count.textContent = matches.length === 0 ? "Nessuna storia trovata. Prova con un altro nome, luogo o periodo." :
+      !activeFilters && !showAllStories ? `${matches.length} storie · mostrate ${visible.length}` :
       matches.length === 1 ? "1 storia" : matches.length + " storie";
-    expand.hidden = showAllStories || words.length > 0 || matches.length <= 6;
+    expand.hidden = showAllStories || activeFilters || matches.length <= 6;
+    reset.hidden = !activeFilters;
     expand.textContent = `Mostra tutte le ${entries.length} storie`;
     list.innerHTML = visible.map(([key,p]) => `<li><a href="#vite/${key}"><span class="directory-date">${escapeText(p.years)}</span><span class="directory-body">
       <strong>${escapeText(p.name)}</strong><span>${escapeText(p.headline)}</span><small>${escapeText(p.place)}</small></span>${icon("right")}</a></li>`).join("");
@@ -208,6 +272,14 @@ function fillPeopleHome(selected = "pola", scale = "adriatico", showAll = false)
     next?.scrollIntoView({block:"center"});
   });
   input.addEventListener("input",filter);
+  era.addEventListener("change",filter);
+  reset.addEventListener("click",()=>{
+    input.value = "";
+    era.value = "";
+    showAllStories = false;
+    filter();
+    input.focus();
+  });
   filter();
 }
 
@@ -312,7 +384,7 @@ function personPage(id) {
     <span role="status" aria-live="polite"></span><label hidden>Link da copiare <input type="url" readonly></label></div></header>
     <div class="person-layout">${p.plateId ? `<div class="person-media">${plateFigure(p.plateId)}</div>` : ""}<div class="person-essay">${essay}${dossier}
     ${folio}<details class="reading-detail person-bibliography"><summary><span>Fonti della storia (${ids.length})</span>${icon("plus")}</summary><div>${ids.map(recordCard).join("")}</div></details></div>
-    <aside class="person-aside">${p.secondPlate ? plateFigure(p.secondPlate) : ""}${linkedFilms("persone/"+id+"/index.html")}${relatedReadings}
+    <aside class="person-aside">${p.secondPlate ? plateFigure(p.secondPlate) : ""}${linkedFilms("persone/"+id+"/index.html")}${relatedReadings}${studyLinkFor(id)}
     <h2>Luogo e periodo</h2>${entryLinks(more)}
     ${["claudio-bronzin","giuseppe-berdini","geppino-micheletti","magda-rover","giovanni-marotti","lino-sergio-vivoda"].includes(id) ? '<h2>Dossier documentario</h2><a class="text-action" href="dossier/vergarolla/index.html">Vergarolla, 18 agosto 1946</a>' : ""}
     ${itineraryLink}${related ? `<h2>Un’altra storia</h2>${entryLinks([["vite/"+related,escapeText(people[related].name) + " · " + escapeText(people[related].headline)]])}` : ""}</aside></div>

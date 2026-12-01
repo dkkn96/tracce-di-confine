@@ -1,6 +1,8 @@
 "use strict";
 
 const visualDocuments = [
+  ...adriaticStudyDocuments,
+  ...stampaDocumentEntries,
   ...medievalDocuments,
   ...carsoDocumentEntries,
   {

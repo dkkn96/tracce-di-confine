@@ -27,33 +27,38 @@ const historicalMap = {
 };
 
 const satelliteMap = {
-  src: "assets/adriatico-atlante.webp",
-  small: "assets/adriatico-atlante-mobile.webp",
-  width: 1600,
-  height: 1840,
-  alt: "Veduta satellitare dell’Adriatico orientale, con l’Istria, le isole del Quarnaro e l’arcipelago davanti a Zara.",
-  caption: "La costa nel mosaico Sentinel-2 del 2025. Seguila dal golfo di Trieste fino a Zara, passando per l’Istria e le isole del Quarnaro. Ogni nome apre la storia del luogo.",
+  src: "assets/adriatico-spalato-2025.webp",
+  small: "assets/adriatico-spalato-2025-800.webp",
+  width: 1440,
+  height: 1267,
+  bounds: {west:12.25,south:43.23,east:17.116748148802312,north:46.27},
+  alt: "Veduta satellitare dalla pianura friulana alla costa dalmata presso Spalato, con il golfo di Trieste, l’Istria e le isole del Quarnaro.",
+  caption: "Il mosaico Sentinel-2 del 2025 segue la costa dalla pianura friulana a Spalato, attraverso il golfo di Trieste, l’Istria e le isole del Quarnaro. Ogni nome apre la scheda del luogo.",
   credit: "EOxCloudless",
   url: "https://cloudless.eox.at/",
   licenseUrl: "https://creativecommons.org/licenses/by-nc-sa/4.0/",
   licenseText: "CC BY-NC-SA 4.0",
   spots: [
-    {id:"gorizia",label:"Gorizia",x:25.401,y:5.973,lx:22,ly:7.5,align:"end"},
-    {id:"borovnica",label:"Borovnica",x:54.522,y:7.574,lx:60,ly:6,align:"start"},
-    {id:"trieste",label:"Trieste",x:31.071,y:20.609,lx:38,ly:18,align:"start"},
-    {id:"capodistria",label:"Capodistria",x:29.185,y:25.552,lx:32,ly:28,align:"end"},
-    {id:"istria",label:"Labinci",x:27.656,y:37.744,lx:24,ly:45,align:"end"},
-    {id:"pisino",label:"Pisino",x:37.333,y:40.856,lx:30.5,ly:46,align:"start"},
-    {id:"pedena",label:"Pedena",x:42,y:42.471,lx:57,ly:41,align:"start"},
-    {id:"albona",label:"Albona",x:44.789,y:47.553,lx:48,ly:49,align:"start"},
-    {id:"pola",label:"Pola",x:33.923,y:58.472,lx:28,ly:60,align:"end"},
-    {id:"fiume",label:"Fiume",x:58,y:36.167,lx:64,ly:34,align:"start"},
-    {id:"arbe",label:"Kampor",x:68.411,y:62.154,lx:73,ly:64,align:"start"},
-    {id:"zara",label:"Zara",x:89.006,y:94.501,lx:85,ly:92,align:"end"},
-    {id:"monfalcone",label:"Monfalcone",x:19.653,y:13.093,lx:15.5,ly:17,align:"end",hideLabelMobile:true},
-    {id:"isola",label:"Isola / Izola",x:25.819,y:26.05,lx:32,ly:38,align:"start",hideLabelMobile:true},
-    {id:"lipa",label:"Lipa · museo",x:52.173,y:29.533,lx:62,ly:19,align:"start",manifestId:"lipa-memorial"},
-    {id:"jurandvor",label:"Jurandvor",ariaLabel:"Jurandvor · chiesa Sv. Lucija",x:69.525,y:53.217,lx:74,ly:48,align:"start"}
+    {id:"gorizia",label:"Gorizia",lon:13.62381075,lat:45.94329995,lx:30,ly:5,align:"start",mobile:{lx:1.5,ly:14.2,align:"start"}},
+    {id:"borovnica",label:"Borovnica",lon:14.36444,lat:45.91752,lx:48,ly:8,align:"start",mobile:{lx:98.5,ly:4,align:"end"}},
+    {id:"trieste",label:"Trieste",lon:13.7685138889,lat:45.6493166667,lx:34,ly:17,align:"start",mobile:{lx:1.5,ly:34.6,align:"start"}},
+    {id:"capodistria",label:"Capodistria",lon:13.7296,lat:45.54694,lx:29,ly:30,align:"end",mobile:{lx:1.5,ly:44.8,align:"start"}},
+    {id:"istria",label:"Labinci",lon:13.6913889,lat:45.2975,lx:18,ly:40,align:"end",mobile:{lx:1.5,ly:65,align:"start"}},
+    {id:"pisino",label:"Pisino",lon:13.93945,lat:45.23917,lx:31,ly:43,align:"end",mobile:{lx:98.5,ly:44.8,align:"end"}},
+    {id:"pedena",label:"Pedena / Pićan",lon:14.05,lat:45.2,lx:44,ly:46,align:"start",mobile:{lx:98.5,ly:55,align:"end"}},
+    {id:"albona",label:"Albona",lon:14.11972,lat:45.095,lx:49,ly:54,align:"start",mobile:{lx:1.5,ly:85.6,align:"start"}},
+    {id:"pola",label:"Pola",lon:13.84806,lat:44.86833,lx:27,ly:57,align:"end",mobile:{lx:1.5,ly:96,align:"start"}},
+    {id:"fiume",label:"Fiume",lon:14.44241,lat:45.32673,lx:55,ly:31,align:"start",mobile:{lx:98.5,ly:34.6,align:"end"}},
+    {id:"arbe",label:"Kampor",lon:14.71028,lat:44.79222,lx:54,ly:56,align:"start",mobile:{lx:98.5,ly:75.4,align:"end"}},
+    {id:"zara",label:"Zara",lon:15.22514,lat:44.11578,lx:63,ly:73,align:"start",mobile:{lx:98.5,ly:85.6,align:"end"}},
+    {id:"monfalcone",label:"Monfalcone",lon:13.53292,lat:45.80463,lx:17,ly:21,align:"end",mobile:{lx:1.5,ly:24.4,align:"start"}},
+    {id:"isola",label:"Isola / Izola",lon:13.66014628,lat:45.53661379,lx:41,ly:26,align:"start",mobile:{lx:1.5,ly:55,align:"start"}},
+    {id:"lipa",label:"Lipa · museo",lon:14.30432,lat:45.46647,lx:48,ly:24,align:"start",manifestId:"lipa-memorial",mobile:{lx:98.5,ly:14.2,align:"end"}},
+    {id:"jurandvor",label:"Jurandvor · Sv. Lucija",ariaLabel:"Jurandvor · chiesa Sv. Lucija",lon:14.73812,lat:44.97774,lx:59,ly:44,align:"start",mobile:{lx:98.5,ly:65,align:"end"}},
+    {id:"parenzo",label:"Parenzo / Poreč",lon:13.59511,lat:45.225674,lx:18,ly:31,align:"end",mobile:{lx:1.5,ly:75.4,align:"start"}},
+    {id:"beram",label:"Beram / Vermo",lon:13.89972,lat:45.25167,lx:39,ly:37,align:"start",mobile:{lx:98.5,ly:24.4,align:"end"}},
+    {id:"gonars",label:"Gonars",lon:13.23713,lat:45.89592,lx:15,ly:8,align:"end",mobile:{lx:1.5,ly:4,align:"start"}},
+    {id:"split",label:"Spalato / Split",lon:16.43915,lat:43.50891,lx:86,ly:89,align:"start",mobile:{lx:98.5,ly:96,align:"end"}}
   ]
 };
 
@@ -62,11 +67,12 @@ const storyGulfMap = {
   alt:"Veduta satellitare del golfo di Trieste, da Gorizia e Monfalcone a Trieste, Capodistria e Isola. Nord in alto.",
   bounds:{west:13.12,south:45.42,east:14.06,north:46.03},
   spots:[
-    {id:"gorizia",label:"Gorizia",lon:13.62381075,lat:45.94329995,lx:47,ly:10,align:"end"},
-    {id:"monfalcone",label:"Monfalcone",lon:13.53292,lat:45.80463,lx:35,ly:35,align:"end"},
-    {id:"trieste",label:"Trieste",lon:13.7685138889,lat:45.6493166667,lx:74,ly:56,align:"start"},
-    {id:"capodistria",label:"Capodistria",lon:13.7296,lat:45.54694,lx:68,ly:75,align:"start"},
-    {id:"isola",label:"Isola / Izola",lon:13.66014628,lat:45.53661379,lx:51,ly:88,align:"end"}
+    {id:"gorizia",label:"Gorizia",lon:13.62381075,lat:45.94329995,lx:47,ly:10,align:"end",mobile:{lx:47,ly:10,align:"end"}},
+    {id:"monfalcone",label:"Monfalcone",lon:13.53292,lat:45.80463,lx:35,ly:35,align:"end",mobile:{lx:35,ly:39,align:"end"}},
+    {id:"trieste",label:"Trieste",lon:13.7685138889,lat:45.6493166667,lx:74,ly:56,align:"start",mobile:{lx:74,ly:54,align:"start"}},
+    {id:"capodistria",label:"Capodistria",lon:13.7296,lat:45.54694,lx:68,ly:75,align:"start",mobile:{lx:68,ly:72,align:"start"}},
+    {id:"isola",label:"Isola / Izola",lon:13.66014628,lat:45.53661379,lx:51,ly:88,align:"end",mobile:{lx:51,ly:91,align:"end"}},
+    {id:"gonars",label:"Gonars",lon:13.23713,lat:45.89592,lx:8,ly:23,align:"start",mobile:{lx:8,ly:23,align:"start"}}
   ]
 };
 
@@ -76,13 +82,15 @@ function storyGulfPosition(spot) {
 
 const storyRegionalMap = {
   src:"assets/istria-quarnaro-eox-2025.jpg", small:"assets/istria-quarnaro-eox-2025-750.webp", width:1280, height:1200,
-  alt:"Mosaico satellitare dell’Istria e del Quarnaro, con Labinci, Pisino, Pola, Albona, Fiume, Lipa, Kampor e Jurandvor. Nord in alto.",
+  alt:"Mosaico satellitare dell’Istria e del Quarnaro, con Parenzo, Labinci, Beram, Pisino, Pola, Albona, Fiume, Lipa, Kampor e Jurandvor. Nord in alto.",
   bounds:{west:13.5382088,south:44.690395,east:14.8634601,north:45.5669201},
   attribution:"EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2025)",
   licenseUrl:"https://creativecommons.org/licenses/by-nc-sa/4.0/", licenseText:"CC BY-NC-SA 4.0",
   spots:[
     {id:"istria",label:"Labinci",lon:13.6913889,lat:45.2975,lx:4,ly:27,align:"start",mobile:{lx:4,ly:19,align:"start"}},
+    {id:"parenzo",label:"Parenzo / Poreč",lon:13.59511,lat:45.225674,lx:4,ly:56,align:"start",mobile:{lx:96,ly:19,align:"end"}},
     {id:"pisino",label:"Pisino",lon:13.93945,lat:45.23917,lx:22,ly:46,align:"end",mobile:{lx:4,ly:31,align:"start"}},
+    {id:"beram",label:"Beram / Vermo",lon:13.89972,lat:45.25167,lx:34,ly:34,align:"start",mobile:{lx:50,ly:31,align:"center"}},
     {id:"pedena",label:"Pedena",lon:14.05,lat:45.2,lx:58,ly:37,align:"start",mobile:{lx:96,ly:55,align:"end"}},
     {id:"albona",label:"Albona",lon:14.11972,lat:45.095,lx:52,ly:58,align:"start",mobile:{lx:4,ly:55,align:"start"}},
     {id:"pola",label:"Pola",lon:13.84806,lat:44.86833,lx:15,ly:87,align:"end",mobile:{lx:4,ly:79,align:"start"}},
@@ -119,7 +127,7 @@ sources.sheetTrieste = {
 sources.satelliteAdriatic = {
   title: "L’Adriatico orientale nelle immagini Sentinel-2",
   by: "Copernicus Sentinel-2 · EOX IT Services GmbH", date: "2025",
-  origin: "Ritaglio del mosaico Sentinel-2 cloudless. I punti di consultazione sono aggiunti dall’atlante.",
+  origin: "Ritaglio del mosaico Sentinel-2 cloudless, 1440 × 1267 px. Gli estremi in longitudine e latitudine sono 12,25° E, 43,23° N a sud-ovest e circa 17,11675° E, 46,27° N a nord-est. Il raster e i punti di riferimento usano la proiezione Web Mercator (EPSG:3857).",
   url: satelliteMap.url, link: "Il mosaico e i suoi dati"
 };
 sources.londonMap = {
@@ -198,14 +206,21 @@ function showMapDetail(id) {
 }
 
 function satelliteLabels(focus) {
-  const lines = satelliteMap.spots.map(spot =>
-    '<line x1="' + spot.x*10 + '" y1="' + spot.y*10 + '" x2="' + spot.lx*10 + '" y2="' + spot.ly*10 +
-    '" vector-effect="non-scaling-stroke"/>').join("");
-  const names = satelliteMap.spots.map(spot =>
-    '<span class="map-dot" aria-hidden="true" style="left:' + spot.x + '%;top:' + spot.y + '%"></span>' +
-    '<a class="map-place-name align-' + spot.align + (focus === spot.id ? ' is-selected' : '') + (spot.hideLabelMobile ? ' mobile-label-hidden' : '') +
-    '" style="left:' + spot.lx + '%;top:' + spot.ly + '%" href="#luoghi/' + spot.id +
-    '" aria-label="' + escapeText(spot.ariaLabel || places[spot.id]?.name || storyPlaces[spot.id]?.label || spot.label) + '">' + spot.label + '</a>').join("");
+  const narrow = window.matchMedia("(max-width:850px)").matches;
+  const lines = satelliteMap.spots.map(spot => {
+    const point = storyPosition(spot,satelliteMap.bounds);
+    const label = spot.mobile || spot;
+    return '<line x1="' + point.x*10 + '" y1="' + point.y*10 + '" x2="' + label.lx*10 + '" y2="' + label.ly*10 +
+    '" vector-effect="non-scaling-stroke"/>';
+  }).join("");
+  const names = satelliteMap.spots.map(spot => {
+    const point = storyPosition(spot,satelliteMap.bounds);
+    const label = spot.mobile || spot;
+    return '<span class="map-dot" aria-hidden="true" style="left:' + point.x + '%;top:' + point.y + '%"></span>' +
+    '<a class="map-place-name align-' + label.align + (focus === spot.id ? ' is-selected' : '') +
+    '" style="left:' + label.lx + '%;top:' + label.ly + '%;min-height:' + (narrow ? '24px' : '38px') + '" href="#luoghi/' + spot.id +
+    '" aria-label="' + escapeText(spot.ariaLabel || places[spot.id]?.name || storyPlaces[spot.id]?.label || spot.label) + '">' + spot.label + '</a>';
+  }).join("");
   return '<svg class="map-leaders" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">' +
     lines + '</svg>' + names;
 }
@@ -215,7 +230,7 @@ function satelliteReader(focus) {
   const list = satelliteMap.spots.map(spot => '<li><a href="#luoghi/' + spot.id + '">' +
     escapeText(places[spot.id]?.name || storyPlaces[spot.id]?.label || spot.label) + icon("right") + '</a></li>').join("");
   return '<section aria-labelledby="satellite-title"><header class="map-intro"><div><p class="map-byline">Sentinel-2 · Adriatico orientale</p>' +
-    '<h2 id="satellite-title">Dall’Isonzo alle isole dalmate</h2></div><p>' + satelliteMap.caption +
+    '<h2 id="satellite-title">Dalla pianura friulana a Spalato</h2></div><p>' + satelliteMap.caption +
     '</p></header><div class="satellite-reader"><figure><div class="satellite-image"><img src="' + satelliteMap.src +
     '" srcset="' + satelliteMap.small + ' 840w, ' + satelliteMap.src + ' ' + satelliteMap.width +
     'w" sizes="(max-width: 760px) 100vw, 65vw" width="' + satelliteMap.width + '" height="' + satelliteMap.height +

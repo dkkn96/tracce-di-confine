@@ -19,7 +19,7 @@ for (const match of html.matchAll(/<script defer src="([^"?]+)(?:\?[^"]*)?"><\/s
   const code = await readFile(path.join(site, name), "utf8");
   vm.runInContext(code, dataContext, {filename: name});
 }
-const {people, plates, sources, atlasVideosByRoute} = vm.runInContext("({people, plates, sources, atlasVideosByRoute})", dataContext);
+const {people, plates, sources, atlasVideosByRoute, studyLinkFor} = vm.runInContext("({people, plates, sources, atlasVideosByRoute, studyLinkFor})", dataContext);
 
 function escapeHtml(text) {
   return String(text).replace(/[&<>"']/g, char => ({
@@ -70,7 +70,7 @@ function staticArticle(id, person) {
   return `<article class="wrap inner-page person-reader"><header class="person-head"><p class="micro overline">${escapeHtml(person.years)} · ${escapeHtml(person.place)}</p><h1>${escapeHtml(person.name)}</h1><p class="person-headline">${escapeHtml(person.headline)}</p><p class="lead">${escapeHtml(person.teaser)}</p></header>
   <div class="person-essay">${stillImage(person.plateId)}${sections}<section class="story-evidence"><h2>${escapeHtml(record.title)}</h2>${quote}<p>${escapeHtml(record.body)}</p></section>${stillImage(person.secondPlate)}${folio}
   ${chapters ? `<section class="person-section"><h2>Passaggi da ascoltare</h2><ol>${chapters}</ol></section>` : ""}
-  ${videoLinks}<section class="person-section"><h2>Fonti della storia</h2><ul class="static-references">${sourceList([...used])}</ul></section></div></article>`;
+  ${videoLinks}${studyLinkFor(id)}<section class="person-section"><h2>Fonti della storia</h2><ul class="static-references">${sourceList([...used])}</ul></section></div></article>`;
 }
 
 function documentFor(id, person) {

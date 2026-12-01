@@ -167,7 +167,7 @@ function pageHeader({ article }) {
       <a class="brand" href="${root}#inizio" aria-label="Tracce di confine, inizio"><img src="${logo}" alt="" width="39" height="39"><span>Tracce di confine</span></a>
       <span class="brand-sub">Atlante storico<br>dell’Adriatico orientale</span>
       <nav aria-label="Navigazione principale">
-        <a href="${root}#vite">Storie</a><a href="${root}#atlante">Periodi</a><a href="${root}#luoghi">Luoghi</a><a href="${root}#carta">Carta</a><a href="${catalogHref}" aria-current="page">Video</a><a href="${root}#percorsi">Dossier</a><a href="${root}#fonti">Fonti</a>
+        <a href="${root}#vite">Storie</a><a href="${root}#atlante">Periodi</a><a href="${root}#luoghi">Luoghi</a><a href="${root}#carta">Carta</a><a href="${catalogHref}" aria-current="page">Video</a><a href="${root}#percorsi">Dossier</a><a href="${root}#fonti">Fonti</a><a href="${article ? "../../" : "../"}studi/index.html">Studi</a>
       </nav>
     </div>
   </header>`;
