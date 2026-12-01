@@ -97,14 +97,15 @@ function paintStoryPlace(id, scale = "adriatico") {
   }
   const entries = peopleWith("placeId",id);
   const place = places[id];
-  const pairs = id === "pola";
-  const visible = entries.slice(0,3).map(([key,p]) => `<li><a href="#vite/${key}"><span class="story-card-label">${escapeText(p.years)}</span>
+  const isPola = id === "pola";
+  const previewSize = isPola ? 4 : 3;
+  const visible = entries.slice(0,previewSize).map(([key,p]) => `<li><a href="#vite/${key}"><span class="story-card-label">${escapeText(p.years)}</span>
     <strong>${escapeText(p.name)}</strong><span>${escapeText(p.headline)}</span>${icon("right")}</a></li>`).join("");
-  const additional = entries.length > 3 ? `<details class="more-place-stories"><summary>Altre storie (${entries.length-3})</summary><ul class="selected-stories">${entries.slice(3).map(([key,p])=>`<li><a href="#vite/${key}"><span class="story-card-label">${escapeText(p.years)}</span>
+  const additional = entries.length > previewSize ? `<details class="more-place-stories"><summary>Altre storie (${entries.length-previewSize})</summary><ul class="selected-stories">${entries.slice(previewSize).map(([key,p])=>`<li><a href="#vite/${key}"><span class="story-card-label">${escapeText(p.years)}</span>
     <strong>${escapeText(p.name)}</strong><span>${escapeText(p.headline)}</span>${icon("right")}</a></li>`).join("")}</ul></details>` : "";
   selection.innerHTML = `<p class="micro overline">${escapeText(place.region)}</p>
-    <h2 tabindex="-1" id="selection-title">${pairs ? "Tre storie legate a Pola" : escapeText(storyPlaces[id].label)}</h2>
-    <p class="selection-intro">${pairs ? "Silvio Zulle partì con la cartella di scuola; Nelida Milani rimase a Pola e raccontò le partenze dei compagni. Silvana Vellenich, nata in città nel 1944, ricordò la scuola nel centro profughi di Laterina. Tre biografie seguono strade diverse prima e dopo l’esodo." : escapeText(place.name) + ". " + escapeText(place.intro)}</p>
+    <h2 tabindex="-1" id="selection-title">${isPola ? "Le storie di Pola" : escapeText(storyPlaces[id].label)}</h2>
+    <p class="selection-intro">${isPola ? "Claudio Bronzin racconta la strage di Vergarolla e il viaggio verso Firenze. Silvio Zulle ricorda l’imbarco, Nelida Milani i compagni che partirono, Silvana Vellenich la scuola nel centro profughi di Laterina." : escapeText(place.name) + ". " + escapeText(place.intro)}</p>
     <ul class="selected-stories">${visible}</ul>${additional}
     <button type="button" class="back-to-mark" data-story-point="${id}">${icon("location")} Scegli un altro luogo</button>
     ${scale === "golfo" ? '<a class="text-action selection-gulf-link" href="#vite/golfo">Tutti i luoghi del golfo ' + icon("right") + '</a>' : ""}`;
@@ -205,7 +206,8 @@ function personPage(id) {
     ${record.translation ? '<p>«' + escapeText(record.translation) + '» <small>Traduzione italiana</small></p>' : ""}<figcaption>${escapeText(record.quoteCredit)}</figcaption></figure>` : "";
   const evidence = `<aside class="story-evidence" aria-labelledby="evidence-title"><p class="micro overline">Leggere la fonte</p>
     <h2 id="evidence-title">${escapeText(record.title)}</h2>${recordQuote}<p>${escapeText(record.body)}</p>${storyReferences(record.refs,ids)}</aside>`;
-  const essay = p.sections.map((s,i)=>`<section class="person-section"><h2>${escapeText(s.title)}</h2><p>${escapeText(s.text)}</p>${storyReferences(s.refs,ids)}</section>${i===0 ? evidence : ""}`).join("");
+  const interview = p.playerSource ? filmPlayer(p.playerSource) : "";
+  const essay = p.sections.map((s,i)=>`<section class="person-section"><h2>${escapeText(s.title)}</h2><p>${escapeText(s.text)}</p>${storyReferences(s.refs,ids)}</section>${i===0 ? interview + evidence : ""}`).join("");
   const folio = p.folio ? personFolio(id,p.folio) : "";
   const placeIds = [...new Set([p.placeId,...(p.otherPlaceIds || [])])];
   const placeLinks = placeIds.flatMap(placeId => [

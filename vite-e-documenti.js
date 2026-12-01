@@ -1,6 +1,79 @@
 "use strict";
 
 const furtherSources = {
+  "bronzin-pontile": {
+    "title": "Il 18 agosto ricordato da Claudio Bronzin",
+    "by": "Claudio Bronzin intervistato da Lucia Bellaspiga per Avvenire",
+    "date": "18 agosto 2026",
+    "origin": "Intervista a Firenze per l’ottantesimo anniversario della strage. Bronzin ricostruisce il pranzo della famiglia, la pesca con la cugina Marisa e la ricerca dei parenti dopo l’esplosione.",
+    "url": "https://www.avvenire.it/attualita/vergarolla-80-anni-dopo-nel-ricordo-di-un-bambino-giocavamo-sulle-bombe-prima-dellinferno_112047",
+    "link": "Leggi il racconto raccolto da Lucia Bellaspiga"
+  },
+  "bronzin-varutti": {
+    "title": "La strage di Vergarolla raccontata da Claudio Bronzin",
+    "by": "Claudio Bronzin intervistato da Elio Varutti",
+    "date": "Intervista telefonica del 4 dicembre 2020, seguita da corrispondenza del 6–8 dicembre",
+    "origin": "Il ricercatore rende consultabili le fotografie che Bronzin conservava di Pola e del negozio dei genitori a Firenze. Il testimone ne fornisce le didascalie.",
+    "url": "https://varutti.wordpress.com/2020/12/08/la-strage-di-vergarolla-raccontata-da-claudio-bronzin-esule-da-pola-a-firenze/",
+    "link": "Vedi le fotografie di famiglia e l’intervista originale"
+  },
+  "bronzin-firenze": {
+    "title": "Io, testimone della strage di Vergarolla",
+    "by": "Intervista a Claudio Bronzin pubblicata da La Firenze Che Vorrei",
+    "date": "2026, pagine 7–9 del PDF",
+    "origin": "Quaderno Da Pola a Firenze, memorie degli esuli istriani. L’intervista collega le fotografie di famiglia, il viaggio, il negozio dei genitori al mercato di San Lorenzo e il lavoro di Claudio come geometra.",
+    "url": "https://lafirenzechevorrei.it/wp-content/uploads/2026/03/LFCV_2026_Istriani_e_Fiorentini_BOOK.pdf#page=7",
+    "link": "Apri l’intervista alle pagine 7–9 (PDF)"
+  },
+  "bronzin-destinazione": {
+    "title": "Esuli istriani, quelle vite perdute. Il viaggio da Pola a Firenze",
+    "by": "Claudio Bronzin intervistato da La Nazione",
+    "date": "Febbraio 2024",
+    "origin": "Nelle risposte Bronzin ricorda il modulo di spedizione dei mobili, lo sbarco a Trieste, il banco di alimentari a San Lorenzo e i suoi ritorni in Istria.",
+    "url": "https://www.lanazione.it/cronaca/esuli-istria-9694261e",
+    "link": "Leggi l’intervista a Bronzin su La Nazione"
+  },
+  "bronzin-voce": {
+    "title": "Coltivare la Memoria, intervista all’esule di Pola Claudio Bronzin",
+    "by": "Florence TV",
+    "date": "18 ottobre 2022, circa 25 minuti",
+    "origin": "Intervista integrale pubblicata dall’emittente sul proprio canale. Il lettore riproduce il video distribuito da Florence TV.",
+    "url": "https://www.youtube.com/watch?v=09Tkn_8kFAM",
+    "link": "Guarda l’intervista sul canale di Florence TV",
+    "player": {
+      "title": "La voce di Claudio Bronzin",
+      "credit": "Florence TV · Intervista integrale, 18 ottobre 2022 · circa 25 minuti",
+      "url": "https://www.youtube-nocookie.com/embed/09Tkn_8kFAM?playsinline=1&rel=0"
+    }
+  },
+  "vergarolla-dukovski": {
+    "title": "Povijesna ekspertiza tragedije na pulskoj Vargaroli (Vergarolla) 18. kolovoza 1946.",
+    "by": "Darko Dukovski, Università di Fiume / Rijeka",
+    "date": "Histria, n. 1, 2011, pp. 79–112",
+    "origin": "Ricerca basata anche sui documenti dell’amministrazione militare alleata conservati ai National Archives britannici. L’articolo ricostruisce il contesto di Pola e mette a confronto i risultati dell’inchiesta con le interpretazioni successive.",
+    "url": "https://hrcak.srce.hr/en/83172",
+    "link": "Leggi lo studio e il riassunto in italiano",
+    "alternate": {
+      "url": "https://hrcak.srce.hr/en/file/123828#page=28",
+      "label": "Il riassunto italiano nell’articolo (PDF)"
+    }
+  },
+  "vergarolla-pupo": {
+    "title": "Vergarolla, la strage che scatenò l’esodo da Pola",
+    "by": "Raoul Pupo",
+    "date": "Il Piccolo, 18 agosto 2006",
+    "origin": "Rievocazione storica ripubblicata dall’ANVGD. Pupo ricostruisce le dichiarazioni d’intenzione raccolte a Pola nel luglio 1946 e il peso della strage sulle scelte degli abitanti.",
+    "url": "https://www.anvgd.it/05-ago-vergarolla-la-strage-che-scateno-lesodo-da-pola/",
+    "link": "Leggi la ricostruzione di Raoul Pupo"
+  },
+  "vergarolla-cippo": {
+    "title": "Il cippo di Vergarolla presso la cattedrale di Pola",
+    "by": "Diabrotico, fotografo e autore del file su Wikimedia Commons",
+    "date": "7 agosto 2016",
+    "origin": "La fotografia documenta il cippo commemorativo nello spazio pubblico accanto alla cattedrale di Pola. Sul monumento si leggono il nome Vergarola e la data della strage.",
+    "url": "https://commons.wikimedia.org/wiki/File:Cippo_in_memoria_della_strage_di_Vergarolla_a_Pola_(Croazia).jpg",
+    "link": "Fotografia originale e licenza dell’autore"
+  },
   "priv-746": {
     "title": "Descrizione della ruota motrice a vite. Privilegiensammlung, n. 746",
     "by": "Archivio della Technische Universität Wien",
@@ -264,6 +337,21 @@ Object.assign(storySources, furtherSources);
 Object.assign(sources, furtherSources);
 
 const furtherImages = {
+  "vergarollaCippo": {
+    "title": "Il cippo che ricorda Vergarolla a Pola",
+    "src": "assets/vergarolla-cippo-2016.webp",
+    "width": 1500,
+    "height": 1125,
+    "sourceId": "vergarolla-cippo",
+    "alt": "Un cippo chiaro reca la scritta Vergarola e la data 18.08.1946. Una ringhiera circonda il monumento.",
+    "caption": "Pola, 7 agosto 2016. Il cippo presso la cattedrale ricorda la strage di Vergarolla. La fotografia mostra come la città la commemorava settant’anni dopo.",
+    "credit": "Diabrotico · Wikimedia Commons · fotografia integrale ridimensionata",
+    "url": "https://commons.wikimedia.org/wiki/File:Cippo_in_memoria_della_strage_di_Vergarolla_a_Pola_(Croazia).jpg",
+    "license": {
+      "label": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
   "assemaniTitle": {
     "title": "Il globo celeste studiato da Simone Assemani",
     "src": "assets/assemani-globo-1790.webp",
@@ -315,6 +403,66 @@ Object.assign(personImages, furtherImages);
 Object.assign(plates, furtherImages);
 
 Object.assign(people, {
+  "claudio-bronzin": {
+    "name": "Claudio Bronzin",
+    "years": "1946–1948",
+    "place": "Pola / Pula e Firenze",
+    "placeId": "pola",
+    "eraId": "esodo",
+    "headline": "Dal pontile di Vergarolla al mercato di San Lorenzo",
+    "teaser": "Il 18 agosto 1946 Claudio Bronzin aveva undici anni. Pescava con la cugina Marisa sul pontile di Vergarolla quando l’esplosione lo fece correre in cerca dei genitori. Sei mesi dopo lasciò Pola con loro e con il fratellino Fulvio.",
+    "sections": [
+      {
+        "title": "Una domenica con la famiglia",
+        "text": "A Vergarolla, sulla costa di Pola, la società nautica Pietas Julia aveva organizzato gare di nuoto. Claudio ricordava che dopo il pranzo al sacco lui e Marisa avevano preso posto sul pontile. Da lì vedevano il mare e la pineta dove si erano fermate alcune zie. Dopo lo scoppio trovò il padre Bruno accanto alla madre Anna, incinta. Il padre affidò i bambini allo zio e andò in cerca degli altri.",
+        "refs": [
+          "bronzin-pontile",
+          "vergarolla-pupo"
+        ]
+      },
+      {
+        "title": "Aspettare notizie di chi mancava",
+        "text": "All’ospedale le famiglie cercavano chi mancava all’appello. Bronzin raccontò che suo padre vi trovò la sorella Francesca morta. Per due giorni non seppero che cosa fosse accaduto al piccolo Mario. Una coppia aveva accolto il bambino, che per lo spavento non riusciva a dire come si chiamava. Per i Bronzin la ricerca dei parenti proseguì quindi anche dopo il ritorno dalla spiaggia.",
+        "refs": [
+          "bronzin-pontile",
+          "bronzin-firenze"
+        ]
+      },
+      {
+        "title": "Un indirizzo per i mobili",
+        "text": "Bronzin ricordava il nome della motonave su cui lasciò la sua città, la Pola. Nell’intervista ad Avvenire la partenza è datata al 12 febbraio 1947. La famiglia sbarcò a Trieste e proseguì in treno con il piccolo Fulvio. Anni dopo Claudio spiegò a La Nazione perché finirono a Firenze. Il ferroviere che doveva spedire i mobili chiese una destinazione. Bruno desiderava andare il più lontano possibile dal confine. Fu il ferroviere, nel racconto di Claudio, a scrivere Firenze sul modulo.",
+        "refs": [
+          "bronzin-pontile",
+          "bronzin-destinazione",
+          "bronzin-varutti",
+          "bronzin-firenze"
+        ]
+      },
+      {
+        "title": "Il negozio in una fotografia del 1948",
+        "text": "A Pola i genitori vendevano generi alimentari. Nella fotografia che Claudio affidò a Elio Varutti, Anna e Bruno sono di nuovo dietro un banco, al mercato di San Lorenzo a Firenze. Secondo la didascalia di Claudio, i tre clienti ritratti con loro erano esuli polesani. Claudio diventò geometra e dagli anni Sessanta tornò più volte in Istria. Nel 2022 raccontò davanti alla telecamera di Florence TV il viaggio che aveva fatto da bambino.",
+        "refs": [
+          "bronzin-varutti",
+          "bronzin-firenze",
+          "bronzin-destinazione",
+          "bronzin-voce"
+        ]
+      }
+    ],
+    "record": {
+      "title": "Che cosa si vedeva dal pontile",
+      "body": "Lucia Bellaspiga raccolse queste parole da Bronzin a Firenze, ottant’anni dopo la strage. Nella sua testimonianza si distingue ciò che vide dal pontile da ciò che apprese sulla sorte dei parenti nelle ore e nei giorni successivi. La domanda su chi provocò l’esplosione richiese un’indagine distinta. L’inchiesta militare britannica concluse che era stata intenzionale e lasciò ignota l’identità dei responsabili.",
+      "quote": "Ho preso per mano la mia cuginetta e siamo corsi dai nostri genitori.",
+      "quoteCredit": "Claudio Bronzin a Lucia Bellaspiga, Avvenire, 18 agosto 2026.",
+      "refs": [
+        "bronzin-pontile",
+        "vergarolla-dukovski"
+      ]
+    },
+    "pair": "silvio-zulle",
+    "plateId": "vergarollaCippo",
+    "playerSource": "bronzin-voce"
+  },
   "joseph-ressel": {
     "name": "Joseph Ressel",
     "years": "1826–1829",
