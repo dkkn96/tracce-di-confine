@@ -3,7 +3,7 @@
 const historicalMap = {
   title: "Trieste e l’Istria settentrionale",
   date: "1959",
-  by: "U.S. Department of State, Map Division",
+  by: "U.S. Department of State, Map Division · base cartografica dell’Army Map Service",
   catalog: "https://catalog.princeton.edu/catalog/99131562859406421",
   full: "https://iiif-cloud.princeton.edu/iiif/2/bd%2F4f%2F91%2Fbd4f919ac10d4551b6b49523c34bd72e%2Fintermediate_file/full/1850,/0/default.jpg",
   original: "https://iiif-cloud.princeton.edu/iiif/2/bd%2F4f%2F91%2Fbd4f919ac10d4551b6b49523c34bd72e%2Fintermediate_file/full/full/0/default.jpg",
@@ -11,7 +11,7 @@ const historicalMap = {
   width: 1850,
   height: 3399,
   alt: "Foglio topografico americano con i toponimi in nero e le aree di amministrazione italiana e jugoslava indicate in rosso.",
-  introduction: "Nel 1959 il Dipartimento di Stato americano segnò in rosso le due aree di amministrazione dell’ex Territorio Libero di Trieste. Sotto il rosso si leggono le strade, i rilievi e i nomi di luogo di una carta militare del 1946.",
+  introduction: "Su questo foglio statunitense del 1959 le scritte in rosso indicano le due aree di amministrazione dell’ex Territorio Libero di Trieste. Sotto il rosso si leggono le strade, i rilievi e i nomi di luogo di una carta militare del 1946.",
   sourceNote: "Scansione della Princeton University Library, scala originale 1:100.000.",
   views: [
     {id:"golfo", label:"Trieste e Muggia", file:"assets/trieste-1959-golfo.webp", small:"assets/trieste-1959-golfo-768.webp", width:1800, height:1157,
@@ -22,7 +22,7 @@ const historicalMap = {
       caption:"Alla foce del Quieto (Mirna), il tratteggio rosso corre vicino al fiume. Segna il margine meridionale dell’ex Territorio Libero. Sia a nord sia a sud di questo tratto, nel 1959 amministrava la Jugoslavia."},
     {id:"cartiglio", label:"Il cartiglio", file:"assets/trieste-1959-cartiglio.webp", small:"assets/trieste-1959-cartiglio-768.webp", width:1500, height:1473,
       alt:"Titolo e nota in inglese che spiegano l’uso della carta per le quote di immigrazione negli Stati Uniti.",
-      caption:"Perché agli Stati Uniti serviva questa carta? Le quote d’immigrazione dipendevano dal luogo di nascita. Per chi era nato nel Territorio Libero, la nota prescriveva di applicare la quota italiana o jugoslava secondo l’amministrazione della località."}
+      caption:"La nota in inglese serviva agli uffici statunitensi dell’immigrazione. Se una persona straniera chiedeva di immigrare negli Stati Uniti ed era nata nell’ex Territorio Libero, il luogo di nascita determinava la quota. Per una località allora amministrata dall’Italia si applicava la quota italiana, per una amministrata dalla Jugoslavia quella jugoslava."}
   ]
 };
 
@@ -42,6 +42,7 @@ const satelliteMap = {
     {id:"trieste",label:"Trieste",x:31.071,y:20.609,lx:38,ly:18,align:"start"},
     {id:"capodistria",label:"Capodistria",x:29.185,y:25.552,lx:32,ly:28,align:"end"},
     {id:"istria",label:"Labinci",x:27.656,y:37.744,lx:24,ly:45,align:"end"},
+    {id:"pisino",label:"Pisino",x:37.333,y:40.856,lx:30.5,ly:46,align:"start"},
     {id:"albona",label:"Albona",x:44.789,y:47.553,lx:48,ly:49,align:"start"},
     {id:"pola",label:"Pola",x:33.923,y:58.472,lx:28,ly:60,align:"end"},
     {id:"fiume",label:"Fiume",x:58,y:36.167,lx:64,ly:34,align:"start"},

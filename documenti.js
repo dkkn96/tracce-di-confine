@@ -1,0 +1,179 @@
+"use strict";
+
+const visualDocuments = [
+  {
+    id:"coronelli-1688", title:"La carta del Golfo di Venezia di Coronelli", date:"1688",
+    plates:["coronelliIntero"], sourceId:"coronelli1688", topic:"Carte geografiche",
+    note:"Il foglio inquadra l’Adriatico prima delle biografie moderne dell’atlante. Il dettaglio istriano e il cartiglio si possono confrontare nel percorso dedicato alla carta.",
+    related:[{href:"#carta/1688",label:"Apri la carta e i suoi particolari"}],
+    rightsNote:"Attribuzione a Vincenzo Maria Coronelli e David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries. CC BY-NC-SA 3.0."
+  },
+  {
+    id:"assemani-1790", title:"Il frontespizio del libro di Simone Assemani", date:"1790 · Padova",
+    plates:["assemaniTitle"], sourceId:"assemani-frontespizio", topic:"Giornali e libri",
+    note:"Il titolo latino nomina il globo celeste arabo-cufico del Museo Borgiano. È un libro pubblicato sette anni dopo la lettera di Assemani sui mercanti di Trieste.",
+    related:[{href:"#vite/simone-assemani",label:"La storia di Simone Assemani"}],
+    rightsNote:"Pubblico dominio, Public Domain Mark 1.0. Riproduzione digitale BEIC."
+  },
+  {
+    id:"morpurgo-1890", title:"Rachel Morpurgo nelle pagine di Ugav Rachel", date:"1890 · pubblicazione",
+    plates:["morpurgo1890"], sourceId:"morpurgo-ritratto", topic:"Ritratti e luoghi",
+    note:"Il ritratto ovale compare nell’edizione postuma di Ugav Rachel, che riunisce le poesie e le lettere dell’autrice triestina.",
+    related:[{href:"#vite/rachel-morpurgo",label:"Il sonetto e le lettere di Rachel Morpurgo"}],
+    rightsNote:"Ritratto riprodotto in Ugav Rachel. Wikimedia Commons indica il Public Domain Mark 1.0."
+  },
+  {
+    id:"mandic-1889", title:"Il ritratto di Matko Mandić sulla stampa illustrata", date:"15 giugno 1889 · Dom i Sviet",
+    plates:["mandic1889"], sourceId:"mandic-ritratto", topic:"Ritratti e luoghi",
+    note:"Theodor Mayerhofer disegnò il ritratto pubblicato da Dom i Sviet a pagina 191. In quegli anni Mandić dirigeva a Trieste il giornale croato Naša sloga.",
+    related:[{href:"#vite/matko-mandic",label:"Il giornale di Mandić e il ginnasio di Pisino"}],
+    rightsNote:"Theodor Mayerhofer, Dom i Sviet, n. 12, 1889. Wikimedia Commons indica il Public Domain Mark 1.0."
+  },
+  {
+    id:"vergarolla-cippo", title:"Il cippo di Vergarolla a Pola", date:"7 agosto 2016 · fotografia",
+    plates:["vergarollaCippo"], sourceId:"vergarolla-cippo", topic:"Ritratti e luoghi",
+    note:"Il cippo vicino alla cattedrale di Pola porta il nome di Vergarola e la data del 18 agosto 1946. La fotografia fu scattata settant’anni dopo la strage che Claudio Bronzin racconta nella sua testimonianza.",
+    related:[{href:"#vite/claudio-bronzin",label:"La testimonianza di Claudio Bronzin"}],
+    rightsNote:"Diabrotico, Wikimedia Commons, CC BY-SA 4.0."
+  },
+  {
+    id:"slovenka-1897", title:"La prima pagina del primo numero di Slovenka", date:"2 gennaio 1897 · Trieste",
+    plates:["slovenkaOpening"], sourceId:"dlib-slovenka", topic:"Giornali e libri",
+    note:"La testata dichiara il giornale dedicato alle donne slovene. La nota in fondo alla pagina lo presenta come supplemento di Edinost.",
+    related:[{href:"#vite/marica-nadlisek-bartol",label:"La storia di Marica Nadlišek Bartol"}],
+    rightsNote:"Public Domain Mark 1.0 indicato per il fascicolo dalla Digitalna knjižnica Slovenije."
+  },
+  {
+    id:"wagna-frontespizio-1915", title:"Il frontespizio del volume su Wagna", date:"Dicembre 1915 · Graz",
+    plates:["wagnaTitle"], sourceId:"haimel-wagna-1915", topic:"Giornali e libri",
+    note:"Il volume di Franz Haimel racconta il campo profughi di Wagna e presenta anche la vicina città romana di Flavia Solva.",
+    related:[{href:"#vite/maria-hofer",label:"La storia di Maria Hofer"}],
+    rightsNote:"Public Domain Mark 1.0. La Wienbibliothek rende il volume liberamente scaricabile e chiede la citazione della fonte e dell’istituzione."
+  },
+  {
+    id:"wagna-ingresso-1915", title:"L’ingresso del campo di Wagna", date:"Dicembre 1915 · pubblicazione",
+    plates:["wagnaIngress"], sourceId:"wagna-ingresso", topic:"Fotografie storiche",
+    note:"La fotografia occupa la prima tavola del volume di Haimel. La data riguarda l’edizione che la pubblicò. Le persone nell’immagine non sono identificate.",
+    related:[{href:"#vite/maria-hofer",label:"La storia di Maria Hofer"}],
+    rightsNote:"Public Domain Mark 1.0 indicato dalla Wienbibliothek per il volume digitalizzato."
+  },
+  {
+    id:"martinuzzi-lapide", title:"La lapide bilingue sulla casa natale di Martinuzzi", date:"24 luglio 2021 · fotografia",
+    plates:["martinuzziPlaque"], sourceId:"martinuzzi-labin-plaque", topic:"Ritratti e luoghi",
+    note:"La data è quella in cui Janjko fotografò la lapide. L’iscrizione italiana e croata la ricorda come maestra e rivoluzionaria e nomina Marx ed Engels.",
+    related:[{href:"#vite/giuseppina-martinuzzi",label:"La storia di Giuseppina Martinuzzi"}],
+    rightsNote:"Janjko, CC BY-SA 4.0."
+  },
+  {
+    id:"schalek-ritratto", title:"Alice Schalek nel ritratto di Franz Löwy", date:"Circa 1930",
+    plates:["schalekPortrait"], sourceId:"schalekPortrait", topic:"Ritratti e luoghi",
+    note:"Il ritratto proviene dalla Österreichische Nationalbibliothek. È posteriore di circa quattordici anni alle lettere di Schalek dal fronte dell’Isonzo.",
+    related:[{href:"#vite/alice-schalek",label:"La storia di Alice Schalek"}],
+    rightsNote:"Public Domain Mark 1.0. Fotografia di Franz Löwy; Österreichische Nationalbibliothek, 10E886A1."
+  },
+  {
+    id:"pahor-ritratto-2015", title:"Boris Pahor nel ritratto di Claude Truong-Ngoc", date:"20 giugno 2015",
+    plates:["borisPortrait"], sourceId:"borisPortrait", topic:"Ritratti e luoghi",
+    note:"Il fotografo data lo scatto al 20 giugno 2015. L’immagine accompagna la storia del Narodni dom e del suo incendio del 1920.",
+    related:[{href:"#vite/boris-pahor",label:"La storia di Boris Pahor"}],
+    rightsNote:"© Claude Truong-Ngoc / Wikimedia Commons, CC BY-SA 3.0. L’autore chiede di essere informato dell’uso fuori da Wikimedia."
+  },
+  {
+    id:"missoni-ritratto-1990", title:"Ottavio Missoni al tavolo di lavoro", date:"1990 · Sumirago",
+    plates:["missoniPortrait"], sourceId:"missoniPortrait", topic:"Ritratti e luoghi",
+    note:"Giuseppe Pino fotografò Missoni nel suo studio. Il ritratto documenta il lavoro dello stilista molti anni dopo la sua partenza da Zara.",
+    related:[{href:"#vite/ottavio-missoni",label:"La storia di Ottavio Missoni"}],
+    rightsNote:"Giuseppe Pino, per concessione di Missoni S.p.A., CC BY-SA 3.0."
+  },
+  {
+    id:"narodni-dom-1920", title:"Il Narodni dom durante l’incendio", date:"1920 · fotografia pubblicata nel 1952",
+    plates:["triesteFire"], sourceId:"triesteFire", topic:"Fotografie storiche",
+    note:"La fotografia mostra il palazzo in fiamme. Il fotografo è ignoto. La riproduzione consultabile proviene dal periodico Slovenski Jadran del 18 luglio 1952.",
+    related:[{href:"#vite/boris-pahor",label:"La storia di Boris Pahor"}],
+    rightsNote:"Wikimedia Commons indica la fotografia come pubblico dominio. La scheda rimanda alla copia digitalizzata da dLib.si."
+  },
+  {
+    id:"transalpina-2010", title:"Il piazzale della Transalpina nel 2010", date:"16 ottobre 2010",
+    plates:["square2010"], sourceId:"square2010", topic:"Fotografie storiche",
+    note:"Ajznponar fotografò la stazione dal lato nord-occidentale del piazzale. Il nome Nova Gorica compare sopra l’ingresso.",
+    related:[{href:"#luoghi/gorizia",label:"Gorizia e la Transalpina"}],
+    rightsNote:"Ajznponar, CC BY-SA 3.0."
+  },
+  {
+    id:"transalpina-2020", title:"La rete davanti alla stazione", date:"3 maggio 2020",
+    plates:["pandemicPhoto"], sourceId:"pandemicPhoto", topic:"Fotografie storiche",
+    note:"Durante la pandemia una barriera provvisoria attraversò di nuovo la piazza. La fotografia mostra gli oggetti lasciati sulla rete e la stazione sullo sfondo.",
+    related:[{href:"#luoghi/gorizia",label:"Gorizia e la Transalpina"}],
+    rightsNote:"Ianpoclen, CC BY-SA 4.0."
+  },
+  {
+    id:"trattato-1947", title:"La linea di frontiera nel Trattato di pace", date:"24 dicembre 1947 · Gazzetta Ufficiale",
+    plates:["borderTreaty"], sourceId:"borderTreaty", topic:"Atti e lettere",
+    note:"L’estratto dell’articolo 3, punto vi, usa il corso dell’Isonzo e la ferrovia come riferimenti per descrivere il confine presso Gorizia.",
+    related:[{href:"#atlante/trattati",label:"Il periodo dei trattati"},{href:"#luoghi/gorizia",label:"Gorizia e la Transalpina"}],
+    rightsNote:"Testo di un atto ufficiale. La Gazzetta Ufficiale consente la riproduzione dei testi elettronici citando la fonte e precisando che la riproduzione è non autentica e gratuita. L’estratto non sostituisce la pagina ufficiale."
+  },
+  {
+    id:"lettera-robusti", title:"La lettera di Pino a Laura, in due pagine", date:"5 aprile 1945 · trascrizione diplomatica",
+    plates:["robustiPage1","robustiPage2"], sourceId:"robusti-letter", topic:"Atti e lettere",
+    note:"L’archivio di Trieste conserva una fotocopia cartacea. Il progetto Ultime lettere dell’Istituto Parri pubblica questa trascrizione diplomatica. La sede dell’autografo resta incerta.",
+    related:[{href:"#vite/pino-robusti",label:"La storia di Giuseppe «Pino» Robusti"}],
+    pdf:"assets/lettera-robusti-trascrizione.pdf", pdfLabel:"Scarica il PDF integrale della trascrizione (34 kB)",
+    rightsNote:"Istituto nazionale Ferruccio Parri, CC BY-NC-ND 4.0. Il file riproduce la trascrizione diplomatica."
+  }
+];
+
+const visualDocumentsById = Object.fromEntries(visualDocuments.map(item => [item.id,item]));
+const documentBySource = Object.fromEntries(visualDocuments.map(item => [item.sourceId,item.id]));
+
+function documentCollectionCard(item) {
+  const plate = plates[item.plates[0]];
+  return `<a class="document-card" href="#documenti/${item.id}" aria-label="Apri ${escapeText(item.title)}">
+    <img src="${escapeText(plate.src)}" width="${plate.width}" height="${plate.height}" alt="" loading="lazy" decoding="async">
+    <span class="document-card-copy"><span class="micro">${escapeText(item.date)}</span><strong>${escapeText(item.title)}</strong><span>${escapeText(item.topic)}</span></span>
+    <span class="document-card-arrow" aria-hidden="true">${icon("right")}</span>
+  </a>`;
+}
+
+function documentCollectionIndex() {
+  const topics = [...new Set(visualDocuments.map(item => item.topic))];
+  main.innerHTML = `<div class="wrap inner-page document-collection"><nav class="crumbs" aria-label="Posizione"><a href="#inizio">Atlante</a><span aria-hidden="true">/</span><span aria-current="page">Documenti da vedere</span></nav>
+    <header class="essay-head"><p class="micro overline">${visualDocuments.length} oggetti e riproduzioni</p><h1 id="documenti-title" tabindex="-1">Documenti da vedere</h1><p class="lead">Una selezione di pagine, fotografie, carte e atti già presenti nell’atlante. Ogni scheda identifica l’oggetto, indica la data e i diritti della riproduzione, e porta a una storia collegata.</p></header>
+    <nav class="document-topic-nav" aria-label="Sezioni della raccolta">${topics.map(topic=>`<button type="button" data-document-topic="${sectionSlug(topic)}" aria-controls="documenti-sezione-${sectionSlug(topic)}">${escapeText(topic)}</button>`).join("")}</nav>
+    ${topics.map(topic=>`<section class="document-topic" id="documenti-sezione-${sectionSlug(topic)}" aria-labelledby="documenti-topic-${sectionSlug(topic)}"><h2 id="documenti-topic-${sectionSlug(topic)}" tabindex="-1">${escapeText(topic)}</h2><div class="document-card-grid">${visualDocuments.filter(item=>item.topic===topic).map(documentCollectionCard).join("")}</div></section>`).join("")}
+    <p class="document-back-link"><a class="text-action" href="#fonti">Consulta tutte le fonti e la bibliografia ${icon("right")}</a></p></div>`;
+}
+
+function documentCollectionPage(id,pageNumber=1,previousRoute="") {
+  const item = visualDocumentsById[id];
+  const pageIndex = Math.max(0,Math.min(item.plates.length-1,Math.trunc(Number(pageNumber))-1 || 0));
+  const plateId = item.plates[pageIndex];
+  const plate = plates[plateId];
+  const source = sources[item.sourceId];
+  const controls = item.plates.length > 1 ? `<nav class="view-switch document-page-switch" role="group" aria-label="Pagine della trascrizione">${item.plates.map((key,index)=>`<a id="document-page-${id}-${index+1}" href="#documenti/${id}${index ? "/"+(index+1) : ""}" ${index===pageIndex?'aria-current="page"':''}>Pagina ${index+1}</a>`).join("")}</nav>` : "";
+  const pageChanged = previousRoute.startsWith("documenti/"+id) && previousRoute !== "documenti/"+id+(pageIndex ? "/"+(pageIndex+1) : "");
+  const target = pageChanged ? `document-page-${id}-${pageIndex+1}` : "documenti-title";
+  const storyLinks = item.related.map(link=>`<a class="document-related-link" href="${escapeText(link.href)}">${escapeText(link.label)} ${icon("right")}</a>`).join("");
+  const pageCount = item.plates.length > 1 ? `<span class="document-page-count">Pagina ${pageIndex+1} di ${item.plates.length}</span>` : "";
+  const pdf = item.pdf ? `<a class="button outline document-pdf" href="${escapeText(item.pdf)}" download>${escapeText(item.pdfLabel)} ${icon("right")}</a>` : "";
+  main.innerHTML = `<div class="wrap inner-page document-collection"><nav class="crumbs" aria-label="Posizione"><a href="#inizio">Atlante</a><span aria-hidden="true">/</span><a href="#documenti">Documenti da vedere</a></nav>
+    <article class="document-detail" aria-labelledby="documenti-title"><header class="document-detail-head"><p class="micro overline">${escapeText(item.topic)} · ${escapeText(item.date)}</p><h1 id="documenti-title" tabindex="-1">${escapeText(item.title)}</h1>
+      <p class="document-detail-note">${escapeText(item.note)}</p><div class="document-detail-related">${storyLinks}</div>${controls}</header>
+      <div class="document-detail-view" id="document-detail-view">${plateFigure(plateId)}${pageCount}</div>
+      ${pdf ? `<div class="document-pdf-wrap">${pdf}</div>` : ""}
+      <details class="reading-detail document-provenance"><summary><span>Provenienza e riuso</span>${icon("plus")}</summary><div><dl><dt>Autore o ente</dt><dd>${escapeText(source.by)}</dd><dt>Data</dt><dd>${escapeText(source.date)}</dd><dt>Provenienza</dt><dd>${escapeText(source.origin)}</dd><dt>Diritti</dt><dd>${escapeText(item.rightsNote)}</dd></dl><div class="record-links">${externalLink(source.url,source.link)}${plates[plateId].license ? externalLink(plates[plateId].license.url,plates[plateId].license.label) : ""}</div></div></details>
+      <nav class="document-detail-nav" aria-label="Altri documenti"><a class="text-action" href="#documenti">Tutti i documenti ${icon("right")}</a><a class="text-action" href="#fonti">Fonti e bibliografia ${icon("right")}</a></nav>
+    </article></div>`;
+  return target;
+}
+
+document.addEventListener("click",event=>{
+  const control=event.target.closest("[data-document-topic]");
+  if(!control)return;
+  const section=document.getElementById("documenti-sezione-"+control.dataset.documentTopic);
+  const heading=section?.querySelector("h2");
+  if(!heading)return;
+  event.preventDefault();
+  heading.focus({preventScroll:true});
+  heading.scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth"});
+});

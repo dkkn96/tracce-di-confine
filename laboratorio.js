@@ -159,8 +159,8 @@ function preparePanorama(key) {
 }
 function recordCard(id) {
   const s = sources[id];
-  return `<article class="record"><h3>${escapeText(s.title)}</h3><dl><dt>Autore o ente</dt><dd>${escapeText(s.by)}</dd><dt>Data</dt><dd>${escapeText(s.date)}</dd><dt>Provenienza</dt><dd>${escapeText(s.origin)}</dd></dl>
-    <div class="record-links">${s.view ? externalLink(s.view.url,s.view.label) : ""}${externalLink(s.url,s.link)}${s.alternate ? externalLink(s.alternate.url,s.alternate.label) : ""}</div></article>`;
+  return `<article class="record" data-source-id="${escapeText(id)}"><h3>${escapeText(s.title)}</h3><dl><dt>Autore o ente</dt><dd>${escapeText(s.by)}</dd><dt>Data</dt><dd>${escapeText(s.date)}</dd><dt>Provenienza</dt><dd>${escapeText(s.origin)}</dd></dl>
+    <div class="record-links">${s.view ? externalLink(s.view.url,s.view.label) : ""}${externalLink(s.url,s.link)}${s.alternate ? externalLink(s.alternate.url,s.alternate.label) : ""}${documentBySource[id] ? `<a class="text-action record-document-link" href="#documenti/${documentBySource[id]}">Guarda il documento ${icon("right")}</a>` : ""}</div></article>`;
 }
 function quoteBlock(passage, credit) {
   return `<figure class="quote"><blockquote>«${escapeText(passage)}»</blockquote><figcaption>${escapeText(credit)}</figcaption></figure>`;
@@ -338,14 +338,36 @@ function cataloguePage() {
     ["Pola e l’esodo",["photo","harbor","silvio","rai","film","objects","museumFilm","margotti","monfalcone","editPress"]],
     ["Norma Cossetto",["file","thesis","letter","senate","award","ceremony","recoveryStudy"]],
     ["Trieste e il Narodni dom",["triesteSquare","triesteLife","musicTeacher","triesteAttack","triesteFire","borisVoice","borisPortrait","protocol","transfer","basovizza"]],
-    ["La Transalpina",["railCard","railHistory","squareHistory","squareReport","square2010","mayors","pandemicPhoto"]],
-    ["Persone, testimonianze e archivi",Object.keys(storySources)]
+    ["La Transalpina",["railCard","railHistory","squareHistory","squareReport","square2010","mayors","pandemicPhoto"]]
   ];
-  const listed = new Set(groups.flatMap(([,ids])=>ids));
-  const other = Object.keys(sources).filter(id=>!listed.has(id));
-  if (other.length) groups.push(["Altri riferimenti",other]);
+  const listed = new Set();
+  const uniqueGroups = groups.map(([title,ids])=>[title,ids.filter(id=>{
+    if (!Object.hasOwn(sources,id) || listed.has(id)) return false;
+    listed.add(id);
+    return true;
+  })]);
+  const remainderTopics = [
+    ["Giuseppina Martinuzzi e Albona",id=>/martinuzzi|vipacco/.test(id)],
+    ["Isonzo e campi di internamento",id=>/isonzo|campo-|gonars|kampor|frontierTrial|lazio900/.test(id)],
+    ["Fiume, Zara e le partenze",id=>/bucci|zara|rijeka|fiume|vellenich|laterina|karaula|lovrovich|unizd|croatia|dazd|pontani/.test(id)],
+    ["Pola e le biografie dell’esodo",id=>/bronzin|vergarolla|pola|milani|silvio|arena|robusti|museum-memorial|villa-study|exodus|harbor/.test(id)],
+    ["Gorizia e le scuole del Litorale",id=>/mandic|pisino|goriz|wagna|hofer|crali|fiser|marica|slovenka|ficur|school|teaching|opassi|borderobs|gect|tonzar|monfalcone|isola|gorisk|kamra|24ur|anpiBio/.test(id)],
+    ["Trieste, lavoro e memoria",id=>/morpurgo|trieste|boris|ressel|toncic|risiera|sazu|oznsk|sbl-|museum|protocol|transfer|basovizza|triestePhoto/.test(id)],
+    ["Porti, carte e viaggi",id=>/assemani|coronelli|porto|freePort|maritime|ship|museo-mare|priv-746|murko|unesco|patenti/.test(id)],
+    ["Archivi, testimonianze e inventari",()=>true]
+  ];
+  const remainder = Object.keys(sources).filter(id=>!listed.has(id));
+  const groupedRemainder = new Map(remainderTopics.map(([title])=>[title,[]]));
+  for (const id of remainder) {
+    const topic = remainderTopics.find(([,matches])=>matches(id))?.[0] || remainderTopics.at(-1)[0];
+    groupedRemainder.get(topic).push(id);
+    listed.add(id);
+  }
+  groups.splice(0,groups.length,...uniqueGroups,...[...groupedRemainder].filter(([,ids])=>ids.length));
+  const sourceTotal = Object.keys(sources).length;
   main.innerHTML = `<div class="wrap inner-page"><nav class="crumbs" aria-label="Posizione"><a href="#inizio">Atlante</a></nav><article class="catalogue">
     <header class="essay-head"><p class="micro overline">Catalogo documentario</p><h1 tabindex="-1">Fonti e bibliografia</h1><p class="lead">Atti, testimonianze, immagini, studi storici e inventari con autore, data, provenienza e collegamento all’originale.</p></header>
+    <div class="catalog-feature"><div><p class="micro">Pagine, fotografie e atti</p><strong>Documenti da vedere</strong><span>${visualDocuments.length} schede con data, diritti e storie collegate.</span></div><a class="button warm" href="#documenti">Apri la raccolta ${icon("right")}</a></div>
     <div role="search" class="catalog-search"><label for="catalog-find">Cerca per autore, luogo, titolo o data</label>
       <input id="catalog-find" type="search" placeholder="Es. Pola, Osimo, 1947"><p id="catalog-count" role="status" aria-live="polite"></p></div>
     <div id="catalog-results"></div></article></div>`;
@@ -361,7 +383,7 @@ function cataloguePage() {
       count += matches.length;
       return matches.length ? `<details class="reading-detail catalog-group" ${words.length ? "open" : ""}><summary><span>${title} <small>(${matches.length})</small></span>${icon("plus")}</summary><div>${matches.map(recordCard).join("")}</div></details>` : "";
     }).join("");
-    main.querySelector("#catalog-count").textContent = count ? count + (count===1 ? " riferimento" : " riferimenti") : "Nessun riferimento corrisponde alla ricerca.";
+    main.querySelector("#catalog-count").textContent = count ? `${count} di ${sourceTotal} ${count===1 ? "riferimento" : "riferimenti"}` : "Nessun riferimento corrisponde alla ricerca.";
   }
   input.addEventListener("input",filterCatalogue);
   filterCatalogue();
@@ -554,6 +576,15 @@ function route() {
       readingsIndexPage();
       title = "Letture incrociate";
     }
+  } else if (key === "documenti") {
+    if (section && Object.hasOwn(visualDocumentsById,section)) {
+      target = documentCollectionPage(section,subsection || 1,previous);
+      title = visualDocumentsById[section].title;
+    } else {
+      documentCollectionIndex();
+      title = "Documenti da vedere";
+      target = "documenti-title";
+    }
   } else if (key === "fonti") {
     cataloguePage();
     title = "Fonti e bibliografia";
@@ -642,8 +673,8 @@ document.addEventListener("click", event => {
     }
     return;
   }
-  if (link.hash === location.hash && (["#vite","#vite/golfo","#percorsi","#atlante","#luoghi","#inizio","#letture","#carta/1688"].includes(link.hash) ||
-      link.hash.startsWith("#vite/luogo/") || link.hash.startsWith("#vite/golfo/") || link.hash.startsWith("#letture/") || link.hash.startsWith("#carta/1688/"))) { event.preventDefault(); route(); }
+  if (link.hash === location.hash && (["#vite","#vite/golfo","#percorsi","#atlante","#luoghi","#inizio","#letture","#documenti","#carta/1688"].includes(link.hash) ||
+      link.hash.startsWith("#vite/luogo/") || link.hash.startsWith("#vite/golfo/") || link.hash.startsWith("#letture/") || link.hash.startsWith("#documenti/") || link.hash.startsWith("#carta/1688/"))) { event.preventDefault(); route(); }
 });
 window.addEventListener("hashchange",route);
 insertIcons(document);

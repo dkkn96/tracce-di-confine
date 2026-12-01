@@ -8,9 +8,10 @@ const storyPlaces = {
   capodistria: {label:"Capodistria",scale:"golfo"},
   isola: {label:"Isola / Izola",scale:"golfo"},
   istria:  {label:"Labinci", x:35.443, y:39.284, lx:29, ly:34, align:"end"},
+  pisino:  {label:"Pisino", x:41.982, y:42.084, lx:29, ly:51.8, align:"end"},
   fiume:   {label:"Fiume", x:55.946, y:37.865, lx:65, ly:32.5, align:"start"},
   albona:  {label:"Albona", x:47.019, y:48.111, lx:49.5, ly:50, align:"start"},
-  pola:    {label:"Pola", x:39.678, y:57.937, lx:32, ly:62.2, align:"end"},
+  pola:    {label:"Pola", x:39.678, y:57.937, lx:32, ly:70.2, align:"end"},
   arbe:    {label:"Kampor", x:62.981, y:61.25, lx:72, ly:69, align:"start"},
   zara:    {label:"Zara", x:76.896, y:90.359, lx:70, ly:90.2, align:"end"}
 };
@@ -202,7 +203,7 @@ function personPage(id) {
   const ids = [...new Set([...p.sections.flatMap(section=>section.refs),...record.refs,...imageRefs])];
   const related = p.pair || storyPairings[id];
   const relatedReadings = readingLinksFor(id);
-  const recordQuote = record.quote ? `<figure class="evidence-quote"><blockquote${record.quoteLang ? ' lang="' + escapeText(record.quoteLang) + '"' : ""}>«${escapeText(record.quote)}»</blockquote>
+  const recordQuote = record.quote ? `<figure class="evidence-quote"><blockquote dir="auto"${record.quoteLang ? ' lang="' + escapeText(record.quoteLang) + '"' : ""}>«${escapeText(record.quote)}»</blockquote>
     ${record.translation ? '<p>«' + escapeText(record.translation) + '» <small>Traduzione italiana</small></p>' : ""}<figcaption>${escapeText(record.quoteCredit)}</figcaption></figure>` : "";
   const evidence = `<aside class="story-evidence" aria-labelledby="evidence-title"><p class="micro overline">Leggere la fonte</p>
     <h2 id="evidence-title">${escapeText(record.title)}</h2>${recordQuote}<p>${escapeText(record.body)}</p>${storyReferences(record.refs,ids)}</aside>`;
