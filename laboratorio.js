@@ -365,10 +365,12 @@ function cataloguePage() {
     return true;
   })]);
   const remainderTopics = [
+    ["Campagnuzza, il villaggio dell’esule",id=>/^(campagnuzza-|sirotti-|manzin-)/.test(id)],
+    ["Maria Pasquinelli e Robert de Winton",id=>/^(pasquinelli-|de-winton-)/.test(id)],
     ["Giuseppina Martinuzzi e Albona",id=>/martinuzzi|vipacco/.test(id)],
     ["Isonzo e campi di internamento",id=>/isonzo|campo-|gonars|kampor|frontierTrial|lazio900/.test(id)],
     ["Fiume, Zara e le partenze",id=>/bucci|zara|rijeka|fiume|vellenich|laterina|karaula|lovrovich|unizd|croatia|dazd|pontani/.test(id)],
-    ["Pola e le biografie dell’esodo",id=>/micheletti|bronzin|berdini|crasti|vergarolla|pola|milani|silvio|arena|robusti|museum-memorial|villa-study|exodus|harbor/.test(id)],
+    ["Pola e le biografie dell’esodo",id=>/micheletti|bronzin|berdini|vivoda|crasti|vergarolla|pola|milani|silvio|arena|robusti|museum-memorial|villa-study|exodus|harbor/.test(id)],
     ["Gorizia e le scuole del Litorale",id=>/quai-|mandic|pisino|goriz|wagna|hofer|crali|fiser|marica|slovenka|ficur|school|teaching|opassi|borderobs|gect|tonzar|monfalcone|isola|gorisk|kamra|24ur|anpiBio/.test(id)],
     ["Trieste, lavoro e memoria",id=>/morpurgo|trieste|boris|ressel|toncic|risiera|sazu|oznsk|sbl-|museum|protocol|transfer|basovizza|triestePhoto/.test(id)],
     ["Porti, carte e viaggi",id=>/assemani|coronelli|porto|freePort|maritime|ship|museo-mare|priv-746|murko|unesco|patenti/.test(id)],

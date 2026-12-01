@@ -4,6 +4,34 @@ const visualDocuments = [
   ...medievalDocuments,
   ...carsoDocumentEntries,
   {
+    id:"vivoda-riconoscimento",title:"Lino e Sergio Vivoda nel decreto",date:"30 novembre 2012",
+    plates:["vivodaRow","vivodaPage"],viewLabels:["La riga dei Vivoda","La pagina intera"],sourceId:"vivoda-decreto",topic:"Atti e lettere",
+    note:"A pagina 4 dell’elenco la riga dei Vivoda attraversa tre colonne. La prima nomina chi riceve il riconoscimento, quella centrale specifica il grado di parentela, l’ultima identifica la vittima. Puoi passare dal particolare alla pagina intera.",
+    related:[{href:"#vite/lino-sergio-vivoda",label:"Il ricordo di Lino e la vita di Sergio"},{href:"dossier/vergarolla/index.html#famiglia-vivoda",label:"La famiglia nel dossier su Vergarolla"}],
+    rightsNote:"Testo di atto ufficiale dello Stato italiano, art. 5 della legge 633/1941. Particolare e riproduzione integrale della quarta pagina dell’elenco."
+  },
+  {
+    id:"campagnuzza-piazza-fiume",title:"Piazza Fiume nel villaggio di Campagnuzza",date:"26 dicembre 2024",
+    plates:["campagnuzzaSquare"],sourceId:"campagnuzza-piazza",topic:"Ritratti e luoghi",
+    note:"Erardo Galbi ha fotografato la piazza nel quartiere costruito a partire dal dopoguerra. I prati, gli alberi adulti e le abitazioni appartengono al paesaggio del 2024.",
+    related:[{href:"#vite/brunetta-sirotti",label:"La casa e il quartiere di Brunetta Sirotti"},{href:"#letture/campagnuzza-case-e-parrocchia",label:"Le case e la prima cappella"}],
+    rightsNote:"Erardo Galbi, opera propria, CC BY-SA 4.0. Fotografia ridimensionata integralmente, con la stessa licenza."
+  },
+  {
+    id:"campagnuzza-parrocchia",title:"Il riconoscimento civile della parrocchia",date:"21 marzo 1956",
+    plates:["campagnuzzaDecree"],sourceId:"campagnuzza-atto",topic:"Atti e lettere",
+    note:"Il testo distingue il decreto della diocesi dal successivo riconoscimento statale. Nel frattempo don Manzin celebrava già le funzioni in un edificio provvisorio.",
+    related:[{href:"#vite/luciano-manzin",label:"Le cronache di Luciano Manzin"},{href:"#letture/campagnuzza-case-e-parrocchia",label:"Le date del quartiere"}],
+    rightsNote:"Gazzetta Ufficiale della Repubblica Italiana, riproduzione non autentica e gratuita del decreto n. 339. Sul sito della Gazzetta è disponibile l’intero fascicolo."
+  },
+  {
+    id:"pasquinelli-camera-1960",title:"Il governo italiano risponde sul caso Pasquinelli",date:"2 dicembre 1960",
+    plates:["pasquinelliChamber"],sourceId:"pasquinelli-camera",topic:"Atti e lettere",
+    note:"Il ritaglio inizia con il nome del sottosegretario Dominedò. Nel resoconto della seduta si può risalire all’interrogazione dei deputati e leggere come Dominedò distingueva fra l’assenza di una domanda e l’opposizione alla grazia.",
+    related:[{href:"#vite/maria-pasquinelli",label:"Maria Pasquinelli e Robert de Winton"}],
+    rightsNote:"Testo di atto ufficiale della Camera dei deputati, art. 5 della legge 633/1941. Particolare della pagina 18077."
+  },
+  {
     id:"berdini-riconoscimento", title:"Quattro nomi della famiglia Berdini", date:"25 gennaio 2017 · allegato al decreto",
     plates:["berdiniDecreto"],sourceId:"berdini-decreto",topic:"Atti e lettere",
     note:"A pagina 2 l’elenco indica Giuseppe come «nipote» di Amalia, figlio di Emilio e Ornella e fratello di Luciana. Per Ornella registra il cognome Mihaljevich. L’atto è del 2017, oltre settant’anni dopo la strage.",
@@ -206,11 +234,11 @@ function documentCollectionPage(id,pageNumber=1,previousRoute="") {
   const plateId = item.plates[pageIndex];
   const plate = plates[plateId];
   const source = sources[item.sourceId];
-  const controls = item.plates.length > 1 ? `<nav class="view-switch document-page-switch" role="group" aria-label="Pagine della trascrizione">${item.plates.map((key,index)=>`<a id="document-page-${id}-${index+1}" href="#documenti/${id}${index ? "/"+(index+1) : ""}" ${index===pageIndex?'aria-current="page"':''}>Pagina ${index+1}</a>`).join("")}</nav>` : "";
+  const controls = item.plates.length > 1 ? `<nav class="view-switch document-page-switch" role="group" aria-label="Viste del documento">${item.plates.map((key,index)=>`<a id="document-page-${id}-${index+1}" href="#documenti/${id}${index ? "/"+(index+1) : ""}" ${index===pageIndex?'aria-current="page"':''}>${escapeText(item.viewLabels?.[index] || "Pagina "+(index+1))}</a>`).join("")}</nav>` : "";
   const pageChanged = previousRoute.startsWith("documenti/"+id) && previousRoute !== "documenti/"+id+(pageIndex ? "/"+(pageIndex+1) : "");
   const target = pageChanged ? `document-page-${id}-${pageIndex+1}` : "documenti-title";
   const storyLinks = item.related.map(link=>`<a class="document-related-link" href="${escapeText(link.href)}">${escapeText(link.label)} ${icon("right")}</a>`).join("");
-  const pageCount = item.plates.length > 1 ? `<span class="document-page-count">Pagina ${pageIndex+1} di ${item.plates.length}</span>` : "";
+  const pageCount = item.plates.length > 1 && !item.viewLabels ? `<span class="document-page-count">Pagina ${pageIndex+1} di ${item.plates.length}</span>` : "";
   const pdf = item.pdf ? `<a class="button outline document-pdf" href="${escapeText(item.pdf)}" download>${escapeText(item.pdfLabel)} ${icon("right")}</a>` : "";
   main.innerHTML = `<div class="wrap inner-page document-collection"><nav class="crumbs" aria-label="Posizione"><a href="#inizio">Atlante</a><span aria-hidden="true">/</span><a href="#documenti">Documenti da vedere</a></nav>
     <article class="document-detail" aria-labelledby="documenti-title"><header class="document-detail-head"><p class="micro overline">${escapeText(item.topic)} · ${escapeText(item.date)}</p><h1 id="documenti-title" tabindex="-1">${escapeText(item.title)}</h1>

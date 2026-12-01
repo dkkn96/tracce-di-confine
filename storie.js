@@ -143,7 +143,7 @@ function paintStoryPlace(id, scale = "adriatico") {
   }
   const entries = peopleWith("placeId",id);
   if (id === "pola") {
-    const featured = ["claudio-bronzin","geppino-micheletti","giuseppe-berdini"];
+    const featured = ["claudio-bronzin","geppino-micheletti","giuseppe-berdini","lino-sergio-vivoda"];
     entries.sort(([a],[b]) => Number(featured.includes(b)) - Number(featured.includes(a)));
   }
   const place = places[id] || {name:storyPlaces[id]?.label || id,region:"Luogo sulla carta",intro:""};
@@ -168,6 +168,11 @@ function foldStoryText(value) {
 
 function fillPeopleHome(selected = "pola", scale = "adriatico", showAll = false) {
   paintStoryPlace(selected,scale);
+  const recent = Object.entries(people).filter(([,person])=>person.publishedOn)
+    .sort(([,a],[,b])=>b.publishedOn.localeCompare(a.publishedOn)).slice(0,4);
+  main.querySelector("#recent-stories").innerHTML = recent.map(([id,person]) =>
+    `<li><a href="#vite/${id}"><small>${escapeText(person.place)}</small><strong>${escapeText(person.name)}</strong><span>${escapeText(person.headline)}</span>${icon("right")}</a></li>`
+  ).join("");
   main.querySelector("#reading-home-cards").innerHTML = readingCards(Object.entries(parallelReadings));
   const input = main.querySelector("#people-find");
   input.value = peopleQuery;
@@ -307,7 +312,7 @@ function personPage(id) {
     ${folio}<details class="reading-detail person-bibliography"><summary><span>Fonti della storia (${ids.length})</span>${icon("plus")}</summary><div>${ids.map(recordCard).join("")}</div></details></div>
     <aside class="person-aside">${p.secondPlate ? plateFigure(p.secondPlate) : ""}${relatedReadings}
     <h2>Luogo e periodo</h2>${entryLinks(more)}
-    ${["claudio-bronzin","giuseppe-berdini","geppino-micheletti","magda-rover","giovanni-marotti"].includes(id) ? '<h2>Dossier documentario</h2><a class="text-action" href="dossier/vergarolla/index.html">Vergarolla, 18 agosto 1946</a>' : ""}
+    ${["claudio-bronzin","giuseppe-berdini","geppino-micheletti","magda-rover","giovanni-marotti","lino-sergio-vivoda"].includes(id) ? '<h2>Dossier documentario</h2><a class="text-action" href="dossier/vergarolla/index.html">Vergarolla, 18 agosto 1946</a>' : ""}
     ${itineraryLink}${related ? `<h2>Un’altra storia</h2>${entryLinks([["vite/"+related,escapeText(people[related].name) + " · " + escapeText(people[related].headline)]])}` : ""}</aside></div>
     </article><a class="text-action" href="#vite">${icon("left")} Tutte le storie personali</a></div>`;
   positionPersonImage();
