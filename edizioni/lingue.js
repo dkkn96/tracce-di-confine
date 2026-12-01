@@ -125,20 +125,45 @@
     if (!form) return;
     const input = form.querySelector("input");
     const status = form.querySelector("[role=status]");
+    const stories = document.querySelector(".name-story-index");
     const fold = value => value.normalize("NFD").replace(/\p{M}/gu,"").toLocaleLowerCase(lang).trim();
-    const entries = [...document.querySelectorAll("[data-name-entry]")].map(node=>[node,fold(node.dataset.search)]);
+    const entries = [...document.querySelectorAll("[data-name-entry],[data-name-story]")].map(node=>[node,fold(node.dataset.search)]);
+    const fragment = document.getElementById(location.hash.slice(1));
+    if (stories && (fragment === stories || (fragment && stories.contains(fragment)))) stories.open = true;
+    let openBeforeSearch = stories?.open || false;
+    let searching = false;
+    input.value = new URLSearchParams(location.search).get("nome") || "";
     function filter() {
       const search = fold(input.value);
       let found = 0;
+      let related = 0;
       for (const [node,names] of entries) {
         node.hidden = !names.includes(search);
-        if (!node.hidden) found++;
+        if (!node.hidden) {
+          found++;
+          if (node.hasAttribute("data-name-story")) related++;
+        }
       }
+      if (stories) {
+        if (search && !searching) openBeforeSearch = stories.open;
+        stories.hidden = related === 0;
+        if (search || searching) stories.open = search ? related > 0 : openBeforeSearch;
+      }
+      searching = Boolean(search);
       const labels = {it:["Località trovate","Nessuna località corrisponde al nome cercato."],en:["Places found","No place matches this name."],sl:["Število najdenih krajev","Noben kraj ne ustreza iskanemu imenu."]};
       status.textContent = found ? labels[lang][0] + " · " + found : labels[lang][1];
     }
     form.hidden = false;
-    input.addEventListener("input",filter);
+    input.addEventListener("input",() => {
+      filter();
+      if (location.protocol === "file:") return;
+      const url = new URL(location.href);
+      if (input.value.trim()) url.searchParams.set("nome",input.value.trim());
+      else url.searchParams.delete("nome");
+      url.hash = "";
+      history.replaceState(null,"",url);
+      updateSwitch();
+    });
     filter();
   }
   for (const button of document.querySelectorAll(".facsimile-zoom")) {

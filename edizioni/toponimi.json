@@ -683,9 +683,57 @@
         "Prevacina",
         "Prvačina"
       ]
+    },
+    {
+      "it": "Macarsca",
+      "sl": "Makarska",
+      "en": "Makarska / Macarsca",
+      "forms": [
+        "Macarsca",
+        "Makarska"
+      ]
+    },
+    {
+      "it": "Marburgo sulla Drava",
+      "sl": "Maribor",
+      "en": "Maribor / Marburgo sulla Drava",
+      "forms": [
+        "Marburgo sulla Drava",
+        "Maribor",
+        "Marburg an der Drau"
+      ]
+    },
+    {
+      "it": "Circhina",
+      "sl": "Cerkno",
+      "en": "Cerkno / Circhina",
+      "forms": [
+        "Circhina",
+        "Cerkno"
+      ]
+    },
+    {
+      "it": "Idria",
+      "sl": "Idrija",
+      "en": "Idrija / Idria",
+      "forms": [
+        "Idria",
+        "Idrija"
+      ]
+    },
+    {
+      "it": "Sebreglie",
+      "sl": "Šebrelje",
+      "en": "Šebrelje / Sebreglie",
+      "forms": [
+        "Sebreglie",
+        "Šebrelje"
+      ]
     }
   ],
   "protected": [
+    "Gradski muzej Makarska",
+    "Makarska Town Museum",
     "L’Arena di Pola",
     "L’Arena di Fiume",
     "Arena di Pola",
@@ -734,7 +782,8 @@
     "Rijeka Crnojevića",
     "Isonzo–Soča",
     "Pismo 362 · Aleksandrija–Bilje",
-    "Ljubezen v pismih: dopisovanje med Felicito Koglot in Francem Pericem: Aleksandrija–Bilje: 1921–1931"
+    "Ljubezen v pismih: dopisovanje med Felicito Koglot in Francem Pericem: Aleksandrija–Bilje: 1921–1931",
+    "Mestni muzej Idrija"
   ],
   "phrases": {
     "it": {

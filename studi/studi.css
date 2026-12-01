@@ -84,3 +84,11 @@
 .journey-map .sea-name.adriatic{left:36%;top:24%;transform:translate(-50%,-50%) rotate(31deg)}
 .journey-scale{position:absolute;left:5%;bottom:8%;width:11.25%;height:.3rem;border:1px solid #435f60;border-top:0}
 .journey-scale span{position:absolute;top:.35rem;left:0;white-space:nowrap;font:.66rem/1.1 var(--sans,Arial,sans-serif);color:#354b50}
+.name-story-index{border-block:1px solid var(--line);margin:1rem 0 1.5rem}
+.name-story-index>summary{cursor:pointer;padding:.85rem 0;font:500 clamp(1.25rem,2.4vw,1.7rem)/1.25 var(--serif)}
+.name-story-list{list-style:none;padding:.25rem 0 1rem;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1.15rem 2rem}
+.name-story-list>li{border-top:1px solid var(--line);padding:.75rem 0 0;scroll-margin-top:1rem}
+.name-story-list h3{margin:0 0 .35rem;font:500 1.36rem/1.2 var(--serif)}
+.name-story-list p{margin:0 0 .45rem}
+.name-story-list li ul{list-style:none;padding:0;margin:0}
+.name-story-list a{display:inline-flex;align-items:center;min-height:44px}

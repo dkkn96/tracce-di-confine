@@ -136,7 +136,37 @@ def chapters_page(data, names):
         sections.append(f'<section id="{escape(c["id"])}"><p class="micro overline">{escape(c["years"])}</p><h2>{escape(line(c["title"]))}</h2>{paragraphs}<aside class="study-reading"><h3>Documenti e studi</h3>{refs(c["sources"])}</aside><nav class="study-people" aria-label="Luoghi e persone">{"".join(links)}</nav></section>')
     return shell(data,f'<div class="study-layout"><nav class="study-index" aria-label="Indice del percorso"><h2>In questo percorso</h2><ol>{toc}</ol></nav><div class="study-chapters">{"".join(sections)}</div></div>')
 
-def gazetteer(data):
+def name_story_index(rows, people, chapter_titles):
+    if not rows:
+        return ""
+    places = json.loads((SITE / "edizioni/toponimi.json").read_text())["places"]
+    lexicon = {place["it"]: place for place in places}
+    entries = []
+    seen = set()
+    for row in rows:
+        identifier = row["id"]
+        if identifier in seen:
+            raise ValueError(f"Duplicate story place: {identifier}")
+        seen.add(identifier)
+        place = lexicon[row["place"]]
+        forms = dict.fromkeys([place["it"], place["sl"], *place["forms"]])
+        search = escape(" / ".join(forms), quote=True)
+        label = " / ".join(dict.fromkeys([place["it"], place["sl"]]))
+        links = [a(f'../../persone/{pid}/index.html', people[pid], ' translate="no"') for pid in row.get("people", [])]
+        if route := row.get("study"):
+            slug, anchor = route
+            links.append(a(f'../../studi/{slug}/index.html#{anchor}', chapter_titles[slug, anchor]))
+        if not links:
+            raise ValueError(f"Story place has no narrative destination: {identifier}")
+        if source := row.get("nameSource"):
+            links.append(a(source["url"], source["title"], ' translate="no"'))
+        items = "".join(f"<li>{link}</li>" for link in links)
+        entries.append(f'<li id="nome-{escape(identifier, quote=True)}" data-name-story data-search="{search}">'
+                       f'<h3>{escape(label)}</h3><p>{escape(line(row["note"]))}</p><ul>{items}</ul></li>')
+    return ('<details id="luoghi-nelle-storie" class="name-story-index"><summary>Altri luoghi nelle storie</summary>'
+            f'<ul class="name-story-list">{"".join(entries)}</ul></details>')
+
+def gazetteer(data, people, chapter_titles):
     cards = []
     for p in data["places"]:
         forms = p["forms"]
@@ -151,7 +181,8 @@ def gazetteer(data):
         label = "Arbe e Campora" if place == "arbe" else PLACE_LABELS.get(place, forms[0]["name"])
         map_link = p.get("mapEntry",{}).get("mapHref") or ("index.html#vite/luogo/"+place)
         cards.append(f'<article class="name-entry" id="{place}" data-name-entry data-search="{escape(display,quote=True)}"><h2>{escape(label)}</h2>{"".join(tables)}<p data-original-names>{escape(line(p["note"]))}</p><div data-original-names>{refs(p["sources"])}</div><nav class="study-people" aria-label="Esplora il luogo">{a("../../"+map_link,"Storie sulla carta")}{a("../../index.html#luoghi/"+place,"Storia del luogo")}</nav></article>')
-    return shell(data,'<div class="name-filter" hidden data-name-filter><label for="name-query">Cerca un nome in qualsiasi lingua</label><input id="name-query" type="search" autocomplete="off"><p role="status" aria-live="polite"></p></div><div class="name-grid">'+''.join(cards)+'</div>')
+    related = name_story_index(data.get("storyPlaces", []), people, chapter_titles)
+    return shell(data,'<div class="name-filter" hidden data-name-filter><label for="name-query">Cerca un nome in qualsiasi lingua</label><input id="name-query" type="search" autocomplete="off"><p role="status" aria-live="polite"></p></div>'+related+'<div class="name-grid">'+''.join(cards)+'</div>')
 
 def replace_region(doc, region, markup, before):
     start,end = '<!-- '+region+' -->','<!-- /'+region+' -->'
@@ -186,6 +217,7 @@ def shelf(data, prefix):
 def build():
     data = [json.loads((DATA/(s+".json")).read_text()) for s in ORDER if (DATA/(s+".json")).exists()]
     names = {p["id"]:p["name"] for d in data for p in d.get("people",[])}
+    chapter_titles = {(d["id"],c["id"]):line(c["title"]) for d in data for c in d.get("chapters",[])}
     for f in (SITE/"persone").glob("*/index.html"):
         from html import unescape
         title = re.search(r'<title>(.*?) · Tracce di confine</title>',f.read_text(),re.S)
@@ -263,7 +295,7 @@ def build():
             gallery.append({"id":record["id"],"title":title,"date":record["date"],"plates":[key],"sourceId":source,"topic":record["topic"],"note":line(record["note"]),"related":[{"href":href,"label":line(section_title)}],"rightsNote":line(record["rights"])})
         path = SITE/"studi"/slug/"index.html"
         path.parent.mkdir(parents=True,exist_ok=True)
-        path.write_text(gazetteer(d) if "places" in d else chapters_page(d,names))
+        path.write_text(gazetteer(d,names,chapter_titles) if "places" in d else chapters_page(d,names))
     payload = lambda d:json.dumps(d,ensure_ascii=False,indent=2)
     # Resolve duplicate URLs against the existing catalogue before creating new records.
     js = '''"use strict";

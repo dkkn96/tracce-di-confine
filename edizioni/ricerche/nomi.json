@@ -1127,5 +1127,234 @@
         "mapHref": "studi/el-shatt/index.html#scalo-3"
       }
     }
+  ],
+  "storyPlaces": [
+    {
+      "place": "Bainsizza",
+      "id": "bainsizza",
+      "note": {
+        "it": "Il 16 agosto 1917 le autorità militari ordinarono ai civili di lasciare la Bainsizza. Le famiglie partirono più tardi passando per Tribussa Superiore.",
+        "en": "On 16 August 1917 the military authorities ordered civilians to leave the Banjšice Plateau. Families later fled via Gorenja Trebuša.",
+        "sl": "Vojaške oblasti so 16. avgusta 1917 odredile evakuacijo civilistov z Banjške planote. Družine so odšle pozneje prek Gorenje Trebuše."
+      },
+      "people": [],
+      "study": [
+        "profughi",
+        "ritorni-a-tappe"
+      ]
+    },
+    {
+      "place": "Battuglia",
+      "id": "battuglia",
+      "note": {
+        "it": "Marija Koron veniva da Battuglia. Un avviso del 1947 registra Alojzija Čebron come madre e tutrice residente nel paese.",
+        "en": "Marija Koron came from Batuje. A 1947 notice names Alojzija Čebron as a mother and guardian living in the village.",
+        "sl": "Marija Koron je bila iz Batuj. Uradni list iz leta 1947 omenja Alojzijo Čebron kot mater in skrbnico s prebivališčem v vasi."
+      },
+      "people": [
+        "alojzija-cebron",
+        "marija-koron"
+      ],
+      "study": [
+        "alessandria",
+        "marija-koron"
+      ]
+    },
+    {
+      "place": "Biglia",
+      "id": "biglia",
+      "note": {
+        "it": "Da Biglia, Felicita partì per Alessandria nel 1921. Le lettere a Franc raccontano i tre anni in cui lavorò come bambinaia.",
+        "en": "Felicita left Bilje for Alexandria in 1921. Her letters to Franc describe the three years she spent working as a nanny.",
+        "sl": "Leta 1921 je Felicita iz Bilj odšla v Aleksandrijo. V pismih Francu je opisovala tri leta svojega dela kot varuška."
+      },
+      "people": [
+        "felicita-koglot-peric"
+      ],
+      "study": [
+        "alessandria",
+        "lettere-tra-alessandria-e-bilje"
+      ]
+    },
+    {
+      "place": "Circhina",
+      "id": "circhina",
+      "note": {
+        "it": "Le famiglie evacuate dalla Bainsizza nel 1917 trovarono rifugio anche nei dintorni di Circhina. Una cartolina del museo locale conserva il nome italiano.",
+        "en": "Families evacuated from the Banjšice Plateau in 1917 found refuge around Cerkno. A postcard in the local museum preserves the Italian place name.",
+        "sl": "Leta 1917 so begunci z Banjške planote našli zatočišče tudi na Cerkljanskem. Na razglednici v muzejski zbirki se je ohranilo italijansko krajevno ime."
+      },
+      "study": [
+        "profughi",
+        "ritorni-a-tappe"
+      ],
+      "nameSource": {
+        "title": "Mestni muzej Idrija · Zbirka razglednic",
+        "url": "https://www.muzej-idrija-cerkno.si/zbirka/zbirka-razglednic/"
+      }
+    },
+    {
+      "place": "Comisa",
+      "id": "comisa",
+      "note": {
+        "it": "Kuzma Vitaljić nacque a Comisa, sull’isola di Lissa. A El Shatt organizzò le lezioni per i bambini e dipinse.",
+        "en": "Kuzma Vitaljić was born in Komiža (Comisa) on Vis (Lissa). At El Shatt he organised lessons for children and painted.",
+        "sl": "Kuzma Vitaljić se je rodil v Komiži na Visu. V El Shattu je organiziral pouk za otroke in slikal."
+      },
+      "people": [
+        "kuzma-vitaljic"
+      ]
+    },
+    {
+      "place": "Idria",
+      "id": "idria",
+      "note": {
+        "it": "Nel 1917 la zona di Idria accolse famiglie in fuga dalla Bainsizza. Nelle cartoline del museo cittadino compaiono entrambe le forme del nome.",
+        "en": "In 1917 families fleeing the Banjšice Plateau found shelter around Idrija. The town museum’s postcards record both forms of the name.",
+        "sl": "Leta 1917 so družine z Banjške planote našle zatočišče na Idrijskem. Obe obliki krajevnega imena sta ohranjeni na razglednicah v muzejski zbirki."
+      },
+      "study": [
+        "profughi",
+        "ritorni-a-tappe"
+      ],
+      "nameSource": {
+        "title": "Mestni muzej Idrija · Zbirka razglednic",
+        "url": "https://www.muzej-idrija-cerkno.si/zbirka/zbirka-razglednic/"
+      }
+    },
+    {
+      "place": "Lesina",
+      "id": "lesina-hvar",
+      "note": {
+        "it": "Nel 1943 Vojka Ružić lavorò a Lesina nell’organizzazione giovanile dalmata. Nel 1944 raggiunse l’Egitto per accogliere i profughi.",
+        "en": "In 1943 Vojka Ružić worked for the Dalmatian youth organisation on Hvar (Lesina). In 1944 she went to Egypt to receive refugees.",
+        "sl": "Leta 1943 je Vojka Ružić delala v dalmatinski mladinski organizaciji na Hvaru. Leta 1944 je odšla v Egipt, da bi sprejemala begunce."
+      },
+      "people": [
+        "vojka-ruzic"
+      ],
+      "study": [
+        "el-shatt",
+        "isole-italia-egitto"
+      ]
+    },
+    {
+      "place": "Lissa",
+      "id": "lissa",
+      "note": {
+        "it": "Il 31 dicembre 1943 iniziò da Lissa il trasferimento collettivo dei profughi verso l’Italia, soprattutto via Bari.",
+        "en": "The collective transfer of refugees from Vis (Lissa) to Italy began on 31 December 1943, mainly via Bari.",
+        "sl": "Organizirani prevoz beguncev z Visa v Italijo se je začel zadnji dan leta 1943, večinoma prek Barija."
+      },
+      "people": [],
+      "study": [
+        "el-shatt",
+        "isole-italia-egitto"
+      ]
+    },
+    {
+      "place": "Macarsca",
+      "id": "macarsca",
+      "note": {
+        "it": "Nel 1943 Vojka Ružić lavorava nell’ufficio tecnico del comitato di Macarsca. Il quaderno di Ante Nola ne indica la provenienza da Podgora, sulla stessa costa.",
+        "en": "In 1943 Vojka Ružić worked in the Makarska committee’s technical office. Ante Nola came from Podgora on the same coast.",
+        "sl": "Leta 1943 je Vojka Ružić delala v tehničnem oddelku odbora za Makarsko. Ante Nola je bil iz Podgore na isti obali."
+      },
+      "people": [
+        "vojka-ruzic",
+        "ante-nola"
+      ],
+      "nameSource": {
+        "title": "Mithad Kozličić · Giuseppe Rieger ed i suoi panorami della Dalmazia, p. 344",
+        "url": "https://hrcak.srce.hr/file/352574#page=58"
+      }
+    },
+    {
+      "place": "Marburgo sulla Drava",
+      "id": "maribor",
+      "note": {
+        "it": "Andrej Bahun lavorò alla ferrovia qui e a Trieste. Divenne poi consigliere comunale socialista nella città sulla Drava.",
+        "en": "Andrej Bahun worked on the railway here and in Trieste. He later served as a socialist councillor in the city on the Drava.",
+        "sl": "Andrej Bahun je delal na železnici v Mariboru in Trstu. Pozneje je bil socialistični mestni svetnik v Mariboru."
+      },
+      "people": [
+        "andrej-bahun"
+      ],
+      "nameSource": {
+        "title": "Enciclopedia Italiana (1934) · Marburgo",
+        "url": "https://www.treccani.it/enciclopedia/marburgo_res-c49f7935-8bb1-11dc-8e9d-0016357eee51_(Enciclopedia-Italiana)/"
+      }
+    },
+    {
+      "place": "Santa Croce",
+      "id": "santa-croce-trieste",
+      "note": {
+        "it": "Danilo Sedmak nacque a Santa Croce nel 1937. Divenne psicologo e lavorò all’ospedale psichiatrico di San Giovanni a Trieste.",
+        "en": "Danilo Sedmak was born in Santa Croce / Križ in 1937. He became a psychologist and worked at the San Giovanni psychiatric hospital in Trieste.",
+        "sl": "Danilo Sedmak se je rodil leta 1937 v Križu. Postal je psiholog in delal v psihiatrični bolnišnici pri Svetem Ivanu v Trstu."
+      },
+      "people": [
+        "danilo-sedmak"
+      ],
+      "study": [
+        "san-giovanni",
+        "lavoro-e-cooperativa-trieste"
+      ]
+    },
+    {
+      "place": "Sebreglie",
+      "id": "sebreglie",
+      "note": {
+        "it": "L’ordine di evacuazione del 16 agosto 1917 indicava Sebreglie come destinazione. Durante l’offensiva le famiglie lasciarono la Bainsizza passando per Tribussa Superiore.",
+        "en": "The evacuation order of 16 August 1917 named Šebrelje as the destination. During the offensive, families left the plateau via Gorenja Trebuša.",
+        "sl": "Evakuacijski ukaz z dne 16. avgusta 1917 je kot cilj določal Šebrelje. Družine so med ofenzivo zapustile planoto prek Gorenje Trebuše."
+      },
+      "study": [
+        "profughi",
+        "ritorni-a-tappe"
+      ],
+      "nameSource": {
+        "title": "Archivio di Stato di Gorizia · Denominazioni italiane e slovene dei comuni",
+        "url": "https://archiviodistatogorizia.cultura.gov.it/wp-content/uploads/2023/08/Tabella-di-corrispondenza-delle-localita.pdf"
+      }
+    },
+    {
+      "place": "Valmazzinghi",
+      "id": "valmazzinghi",
+      "note": {
+        "it": "Anita nacque ad Albona e crebbe a Valmazzinghi, villaggio costiero sorto intorno al cementificio.",
+        "en": "Anita was born in Labin and grew up at Koromačno / Valmazzinghi, a coastal village built around its cement works.",
+        "sl": "Anita se je rodila v Labinu in odraščala v Koromačnu, obmorskem naselju ob cementarni."
+      },
+      "people": [
+        "anita-glavicich"
+      ]
+    },
+    {
+      "place": "Verbosca",
+      "id": "verbosca",
+      "note": {
+        "it": "Nel novembre 1943 a Verbosca, sull’isola di Lesina, fu eletto il comitato centrale dei profughi.",
+        "en": "In November 1943 the Central Refugee Committee was elected at Vrboska on Hvar (Lesina).",
+        "sl": "Novembra 1943 so Centralni odbor zbega izvolili v Vrboski na otoku Hvar."
+      },
+      "people": [],
+      "study": [
+        "el-shatt",
+        "isole-italia-egitto"
+      ]
+    },
+    {
+      "place": "Vines",
+      "id": "vines",
+      "note": {
+        "it": "Nel 1920 Giovanni Pippan viveva a Vines mentre dirigeva la sezione locale della federazione dei minatori.",
+        "en": "In 1920 Giovanni Pippan lived in Vinež (Vines) while leading the local miners’ federation section.",
+        "sl": "Giovanni Pippan je leta 1920 živel v Vinežu in vodil krajevno sekcijo rudarske zveze."
+      },
+      "people": [
+        "giovanni-pippan"
+      ]
+    }
   ]
 }
