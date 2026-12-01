@@ -49,7 +49,9 @@ const satelliteMap = {
     {id:"arbe",label:"Kampor",x:68.411,y:62.154,lx:73,ly:64,align:"start"},
     {id:"zara",label:"Zara",x:89.006,y:94.501,lx:85,ly:92,align:"end"},
     {id:"monfalcone",label:"Monfalcone",x:19.653,y:13.093,lx:15.5,ly:17,align:"end",hideLabelMobile:true},
-    {id:"isola",label:"Isola / Izola",x:25.819,y:26.05,lx:32,ly:38,align:"start",hideLabelMobile:true}
+    {id:"isola",label:"Isola / Izola",x:25.819,y:26.05,lx:32,ly:38,align:"start",hideLabelMobile:true},
+    {id:"lipa",label:"Lipa · museo",x:52.173,y:29.533,lx:62,ly:19,align:"start",manifestId:"lipa-memorial"},
+    {id:"jurandvor",label:"Jurandvor",ariaLabel:"Jurandvor · chiesa Sv. Lucija",x:69.525,y:53.217,lx:74,ly:48,align:"start"}
   ]
 };
 
@@ -67,11 +69,33 @@ const storyGulfMap = {
 };
 
 function storyGulfPosition(spot) {
+  return storyPosition(spot,storyGulfMap.bounds);
+}
+
+const storyRegionalMap = {
+  src:"assets/istria-quarnaro-eox-2025.jpg", small:"assets/istria-quarnaro-eox-2025-750.webp", width:1280, height:1200,
+  alt:"Mosaico satellitare dell’Istria e del Quarnaro, con Labinci, Pisino, Pola, Albona, Fiume, Lipa, Kampor e Jurandvor. Nord in alto.",
+  bounds:{west:13.5382088,south:44.690395,east:14.8634601,north:45.5669201},
+  attribution:"EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2025)",
+  licenseUrl:"https://creativecommons.org/licenses/by-nc-sa/4.0/", licenseText:"CC BY-NC-SA 4.0",
+  spots:[
+    {id:"istria",label:"Labinci",lon:13.6913889,lat:45.2975,lx:4,ly:27,align:"start",mobile:{lx:4,ly:19,align:"start"}},
+    {id:"pisino",label:"Pisino",lon:13.93945,lat:45.23917,lx:22,ly:46,align:"end",mobile:{lx:4,ly:31,align:"start"}},
+    {id:"albona",label:"Albona",lon:14.11972,lat:45.095,lx:52,ly:58,align:"start",mobile:{lx:4,ly:55,align:"start"}},
+    {id:"pola",label:"Pola",lon:13.84806,lat:44.86833,lx:15,ly:87,align:"end",mobile:{lx:4,ly:79,align:"start"}},
+    {id:"lipa",label:"Lipa · museo",lon:14.30432,lat:45.46647,lx:63,ly:8,align:"start",manifestId:"lipa-memorial",mobile:{lx:4,ly:7,align:"start"}},
+    {id:"fiume",label:"Fiume",lon:14.44241,lat:45.32673,lx:77,ly:23,align:"start",mobile:{lx:96,ly:43,align:"end"}},
+    {id:"jurandvor",label:"Jurandvor · Sv. Lucija",lon:14.73812,lat:44.97774,lx:96,ly:69,align:"end",mobile:{lx:96,ly:67,align:"end"}},
+    {id:"arbe",label:"Kampor",lon:14.71028,lat:44.79222,lx:95,ly:93,align:"end",mobile:{lx:96,ly:91,align:"end"}}
+  ]
+};
+
+function storyPosition(spot,bounds) {
   const radius = 6378137;
   const project = (lon,lat) => [radius*lon*Math.PI/180,
     radius*Math.log(Math.tan(Math.PI/4 + Math.max(-85.05112878,Math.min(85.05112878,lat))*Math.PI/360))];
-  const [west,south] = project(storyGulfMap.bounds.west,storyGulfMap.bounds.south);
-  const [east,north] = project(storyGulfMap.bounds.east,storyGulfMap.bounds.north);
+  const [west,south] = project(bounds.west,bounds.south);
+  const [east,north] = project(bounds.east,bounds.north);
   const [x,y] = project(spot.lon,spot.lat);
   return {x:(x-west)/(east-west)*100,y:(north-y)/(north-south)*100};
 }
@@ -178,7 +202,7 @@ function satelliteLabels(focus) {
     '<span class="map-dot" aria-hidden="true" style="left:' + spot.x + '%;top:' + spot.y + '%"></span>' +
     '<a class="map-place-name align-' + spot.align + (focus === spot.id ? ' is-selected' : '') + (spot.hideLabelMobile ? ' mobile-label-hidden' : '') +
     '" style="left:' + spot.lx + '%;top:' + spot.ly + '%" href="#luoghi/' + spot.id +
-    '" aria-label="' + escapeText(places[spot.id].name) + '">' + spot.label + '</a>').join("");
+    '" aria-label="' + escapeText(places[spot.id]?.name || spot.ariaLabel || storyPlaces[spot.id]?.label || spot.label) + '">' + spot.label + '</a>').join("");
   return '<svg class="map-leaders" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">' +
     lines + '</svg>' + names;
 }
@@ -186,7 +210,7 @@ function satelliteLabels(focus) {
 function satelliteReader(focus) {
   const place = Object.hasOwn(places, focus) ? places[focus] : null;
   const list = satelliteMap.spots.map(spot => '<li><a href="#luoghi/' + spot.id + '">' +
-    escapeText(places[spot.id].name) + icon("right") + '</a></li>').join("");
+    escapeText(places[spot.id]?.name || storyPlaces[spot.id]?.label || spot.label) + icon("right") + '</a></li>').join("");
   return '<section aria-labelledby="satellite-title"><header class="map-intro"><div><p class="map-byline">Sentinel-2 · Adriatico orientale</p>' +
     '<h2 id="satellite-title">Dall’Isonzo alle isole dalmate</h2></div><p>' + satelliteMap.caption +
     '</p></header><div class="satellite-reader"><figure><div class="satellite-image"><img src="' + satelliteMap.src +

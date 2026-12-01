@@ -1,6 +1,8 @@
 "use strict";
 
 const visualDocuments = [
+  ...medievalDocuments,
+  ...carsoDocumentEntries,
   {
     id:"berdini-riconoscimento", title:"Quattro nomi della famiglia Berdini", date:"25 gennaio 2017 · allegato al decreto",
     plates:["berdiniDecreto"],sourceId:"berdini-decreto",topic:"Atti e lettere",

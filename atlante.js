@@ -91,6 +91,7 @@ Object.assign(sources, {
 });
 
 const eras = {
+  medioevo: null,
   porti:{
     dates:"1688–1847",plate:"coronelliIstria",title:"Una costa, più sovranità. I porti dell’Adriatico",
     dek:"Nel 1688 un cartografo veneziano disegnò l’Adriatico da una sponda all’altra. A Trieste e a Fiume il secolo successivo portò nuovi privilegi commerciali. Seguire una carta nautica, una lettera di lavoro e una nave sperimentale permette di vedere come si costruirono le rotte fra città governate da autorità diverse.",
@@ -165,13 +166,14 @@ const eras = {
     ],links:[["gorizia/confine","Il confine del 1947 nel piazzale della Transalpina"],["luoghi/capodistria","Capodistria e la zona B"]]
   },
   frontiera:{
-    dates:"1955–2025",plate:"square2010",title:"Abitare e attraversare la frontiera",dek:"La frontiera italo-jugoslava divenne attraversabile per gradi e con regole diverse per residenti e viaggiatori. Dal 1991 l’Italia si trovò di fronte un nuovo Stato, la Slovenia.",
+    dates:"1955–2026",plate:"square2010",title:"Abitare e attraversare la frontiera",dek:"La frontiera italo-jugoslava divenne attraversabile per gradi e con regole diverse per residenti e viaggiatori. Dal 1991 l’Italia si trovò di fronte un nuovo Stato, la Slovenia.",
     sections:[
       {title:"I lasciapassare di Udine",text:"Gli accordi del 20 agosto 1955 regolarono il traffico locale di frontiera. Per chi risiedeva nella fascia interessata, un lasciapassare consentiva di usare determinati valichi. La storia locale di Nova Gorica registra il commercio minuto, con beni industriali e di consumo in arrivo dall’Italia e alimentari dalla Jugoslavia. Gli attraversamenti avevano orari, percorsi e condizioni. Un documento destinato al traffico locale poteva fare la differenza per chi voleva raggiungere parenti o lavorare dall’altra parte.",refs:["localPass","squareHistory"]},
       {title:"Un ospedale sul margine di Gorizia",text:"Il muro del parco dell’ospedale psichiatrico provinciale costeggiava il confine con la Jugoslavia. Enzo Quai, infermiere dal 1962, ricordava le pattuglie che vedeva dall’altra parte. Dentro l’ospedale le assemblee riunivano i ricoverati e chi vi lavorava. Nei fascicoli del giornale Il Picchio si trova anche la domanda su chi prendesse davvero la parola quando i medici erano presenti.",refs:["quai-unita","quai-picchio","quai-setaro"]},
       {title:"Dopo la dissoluzione della Jugoslavia",text:"Nel giugno 1991 Slovenia e Croazia proclamarono l’indipendenza. Il territorio dell’antica Venezia Giulia si trova oggi in tre Stati. Trieste e Gorizia sono in Italia, Nova Gorica e Capodistria in Slovenia, Pola e Fiume in Croazia. L’Italia condivide la frontiera terrestre orientale con la Slovenia. In Italia la legge n. 38 del 2001 riconosce e tutela i cittadini italiani appartenenti alla minoranza linguistica slovena nelle province di Trieste, Gorizia e Udine. La vicenda del Narodni dom a Trieste è parte anche di questa storia recente.",refs:["slovenia","independence","minority","transfer"]},
-      {title:"Una piazza europea",text:"Nel 2004 i sindaci di Gorizia e Nova Gorica iniziarono a smontare la recinzione della Transalpina. L’adesione slovena all’Unione europea, il 1° maggio, e l’ingresso nello spazio Schengen, il 21 dicembre 2007 per le frontiere terrestri, ebbero effetti distinti. Nel 2020 una barriera provvisoria tornò a tagliare il piazzale durante la pandemia. Nel 2025 Nova Gorica, in collaborazione con Gorizia, fu Capitale europea della cultura. Nel giro di una generazione lo stesso spazio ha ospitato celebrazioni, limitazioni alla mobilità e discussioni su come conservare la memoria materiale del confine.",refs:["mayors","schengen","pandemicPhoto","go2025"]}
-    ],links:[["vite/enzo-quai","Enzo Quai e le assemblee nell’ospedale"],["gorizia/rete","La Transalpina dopo Schengen"],["trieste/restituzione","La restituzione del Narodni dom"]]
+      {title:"Una piazza europea",text:"Nel 2004 i sindaci di Gorizia e Nova Gorica iniziarono a smontare la recinzione della Transalpina. L’adesione slovena all’Unione europea, il 1° maggio, e l’ingresso nello spazio Schengen, il 21 dicembre 2007 per le frontiere terrestri, ebbero effetti distinti. Nel 2020 una barriera provvisoria tornò a tagliare il piazzale durante la pandemia. Nel 2025 Nova Gorica, in collaborazione con Gorizia, fu Capitale europea della cultura. Nel giro di una generazione lo stesso spazio ha ospitato celebrazioni, limitazioni alla mobilità e discussioni su come conservare la memoria materiale del confine.",refs:["mayors","schengen","pandemicPhoto","go2025"]},
+      {title:"Due commemorazioni per Vergarolla",text:"Il 6 agosto 2026 la Camera dei deputati riunita a Roma osservò un minuto di silenzio per le vittime della strage. Il 18 agosto, a Pola, i familiari raggiunsero in battello il punto davanti alla spiaggia. Fra loro c’era Giuseppe Berdini, che a otto anni aveva assistito all’esplosione dal mare. Nel resoconto di Montecitorio si possono leggere gli interventi dei parlamentari. La cronaca da Pola registra i nomi di chi tornò sul luogo.",refs:["vergarolla-camera","berdini-ritorno"]}
+    ],links:[["letture/vergarolla-barca-pontile","Tre ricordi della giornata di Vergarolla"],["vite/enzo-quai","Enzo Quai e le assemblee nell’ospedale"],["gorizia/rete","La Transalpina dopo Schengen"],["trieste/restituzione","La restituzione del Narodni dom"]]
   }
 };
 const places = {
@@ -257,6 +259,7 @@ const chronology = [
   ["1920 e 1924","Rapallo e Roma","Il trattato di Rapallo assegna all’Italia gran parte dell’Istria e Zara e prevede uno Stato libero a Fiume. Nel gennaio 1924 il patto di Roma assegna Fiume all’Italia e Porto Baross al regno sud-slavo.","grandeGuerra","fiumeArchive"],
   ["Anni Venti e Trenta","Italianizzazione e repressione","Scuole, associazioni, stampa e cognomi sloveni e croati entrano nel campo d’intervento del regime fascista.","fascismo","commission"],
   ["Settembre 1930","Il primo processo di Trieste","Il Tribunale speciale fascista pronuncia quattro condanne a morte. Le fucilazioni avvengono a Basovizza.","fascismo","frontierTrial"],
+  ["27 dicembre 1936 – 16 febbraio 1937","L’aggressione al direttore di coro Lojze Bratuž","Dopo la messa a Podgora i fascisti avvelenano il direttore di un coro che canta in sloveno. Bratuž muore a Gorizia il 16 febbraio. La Questura sorveglia il funerale.","fascismo","sorli-ufficio"],
   ["18 settembre 1938","Mussolini a Trieste","In piazza dell’Unità Mussolini rivendica pubblicamente la politica razzista del regime. I primi provvedimenti antiebraici hanno già colpito la scuola e gli ebrei stranieri.","fascismo","antisemitism"],
   ["Aprile 1941","Invasione della Jugoslavia","L’Italia partecipa all’attacco dell’Asse. Occupazione e annessioni si accompagnano alla repressione della resistenza e all’internamento di civili.","occupazioni","vademecum"],
   ["Settembre–ottobre 1943","Crisi del potere italiano e occupazione tedesca","In Istria, dopo l’armistizio, arresti ed esecuzioni accompagnano il potere assunto dal movimento partigiano jugoslavo. L’offensiva tedesca impone un nuovo regime di occupazione.","violenze","pupoviolence"],
@@ -273,7 +276,9 @@ const chronology = [
   ["30 marzo 2004","Il Giorno del ricordo","La legge n. 92 istituisce la ricorrenza del 10 febbraio, anniversario della firma del trattato di pace.","violenze","remembrance"],
   ["2004 e 2007","Adesione europea e Schengen","La Slovenia entra nell’UE il 1° maggio 2004. I controlli ordinari alle frontiere terrestri interne Schengen sono aboliti dal 21 dicembre 2007.","frontiera","schengen"],
   ["2020–2022","La restituzione del Narodni dom","Al protocollo del centenario segue, nel marzo 2022, il trasferimento della proprietà alla Fondazione Narodni Dom.","fascismo","transfer"],
-  ["2025","Una capitale europea transfrontaliera","Nova Gorica, in collaborazione con Gorizia, è Capitale europea della cultura.","frontiera","go2025"]
+  ["2025","Una capitale europea transfrontaliera","Nova Gorica, in collaborazione con Gorizia, è Capitale europea della cultura.","frontiera","go2025"],
+  ["6 agosto 2026","Vergarolla nell’aula di Montecitorio","A ottant’anni dalla strage la Camera dei deputati commemora le vittime in Assemblea.","frontiera","vergarolla-camera"],
+  ["18 agosto 2026","Una corona sul mare di Vergarolla","A Pola familiari e sopravvissuti raggiungono in battello il mare davanti alla spiaggia. Fra loro c’è Giuseppe Berdini.","frontiera","berdini-ritorno"]
 ];
 
 

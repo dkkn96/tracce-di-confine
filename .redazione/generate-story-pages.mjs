@@ -76,7 +76,7 @@ function documentFor(id, person) {
   const canonical = new URL("persone/"+id+"/",rootAddress).href;
   const title = person.name + " · Tracce di confine";
   const isBronzin = id === "claudio-bronzin";
-  const image = new URL(isBronzin ? "assets/claudio-bronzin-condivisione.jpg" : "assets/atlante-condivisione.jpg", rootAddress).href;
+  const image = new URL(isBronzin ? "assets/claudio-bronzin-condivisione.jpg" : "assets/atlante-condivisione-medievale.jpg", rootAddress).href;
   const imageAlt = isBronzin ? "Claudio Bronzin, da Pola a Firenze. Fotografia del cippo di Vergarolla a Pola nel 2016." : "Carta dell’Adriatico tratta dal Golfo di Venezia di Vincenzo Maria Coronelli, 1688.";
   const metadata = [
     meta("og:type","article"), meta("og:site_name","Tracce di confine"), meta("og:locale","it_IT"), meta("og:url",canonical),
@@ -96,6 +96,6 @@ function documentFor(id, person) {
 for (const [id, person] of Object.entries(people)) {
   const folder = path.join(output, "persone", id);
   await mkdir(folder, {recursive:true});
-  await writeFile(path.join(folder, "index.html"), documentFor(id,person));
+  await writeFile(path.join(folder, "index.html"), documentFor(id,person).replace(/[ \t]+$/gm,""));
 }
 console.log("Prepared " + Object.keys(people).length + " personal pages.");

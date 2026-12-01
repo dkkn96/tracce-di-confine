@@ -1,6 +1,34 @@
 "use strict";
 
 Object.assign(sources, {
+  "vergarolla-camera": {
+    "title": "Resoconto stenografico dell’Assemblea, seduta n. 705",
+    "by": "Camera dei deputati",
+    "date": "6 agosto 2026",
+    "origin": "Il resoconto della seduta n. 705 trascrive la commemorazione, il minuto di silenzio e gli interventi dei deputati. Il collegamento porta alla commemorazione.",
+    "url": "https://documenti.camera.it/apps/commonServices/getDocumento.ashx?idLegislatura=19&sezione=assemblea&tipoDoc=stenografico&idSeduta=0705&nomefile=stenografico&ancora=sed0705.stenografico.avv00060#sed0705.stenografico.avv00060",
+    "link": "Leggi il resoconto della commemorazione",
+    "alternate": {
+      "url": "https://webtv.camera.it/archivio?NumeroLegislatura=19&NumeroSeduta=705",
+      "label": "Registrazione e resoconto nella WebTV della Camera"
+    }
+  },
+  "vergarolla-proposta": {
+    "title": "A.C. 2072 — Disposizioni per la tutela e la promozione della memoria delle vittime della strage di Vergarolla e istituzione della Giornata nazionale del ricordo dei martiri di Vergarolla",
+    "by": "Camera dei deputati",
+    "date": "4 ottobre 2024, iter consultato il 1 dicembre 2026",
+    "origin": "L’iter dell’atto parlamentare A.C. 2072 documenta la data di presentazione e quella di assegnazione alla I Commissione.",
+    "url": "https://www.camera.it/leg19/126?idDocumento=2072&leg=19",
+    "link": "Consulta l’iter sul sito della Camera"
+  },
+  "vergarolla-camera-anvgd": {
+    "title": "La Camera dei Deputati ha commemorato la strage di Vergarolla",
+    "by": "Associazione Nazionale Venezia Giulia e Dalmazia",
+    "date": "7 agosto 2026",
+    "origin": "La notizia dell’associazione uscì il giorno successivo alla seduta. Riporta il legame con la proposta di istituire una giornata del ricordo.",
+    "url": "https://www.anvgd.it/la-camera-dei-deputati-ha-commemorato-la-strage-di-vergarolla/",
+    "link": "Leggi il resoconto dell’ANVGD"
+  },
   "berdini-barca": {
     title:"Vergarolla, così iniziò lo stragismo",
     by:"Lucia Bellaspiga, Avvenire. Ripubblicazione su Arcipelago Adriatico",
@@ -95,7 +123,8 @@ parallelReadings["vergarolla-barca-pontile"] = {
   sequence:[
     ["17 agosto 1946","Nel ricordo trasmesso da Crasti, il padre rinuncia a portare i figli al cinema Nazionale dopo una discussione sulla spiaggia dove fare il bagno l’indomani.",["crasti-cinema"]],
     ["18 agosto 1946","Giuseppe è in barca. Claudio è sul pontile con Marisa. La famiglia del racconto raccolto da Crasti quel giorno rimane lontana da Vergarolla.",["berdini-barca","bronzin-pontile","crasti-cinema"]],
-    ["20 agosto 1946","Nel registro del cimitero civile studiato da Tea Čonč compare la sepoltura di Luciana Berdini.",["berdini-conc"]]
+    ["20 agosto 1946","Nel registro del cimitero civile studiato da Tea Čonč compare la sepoltura di Luciana Berdini.",["berdini-conc"]],
+    ["6 agosto 2026","A Roma il presidente della Camera apre la commemorazione di Vergarolla. L’Assemblea osserva un minuto di silenzio. La proposta di istituire una giornata nazionale per il 18 agosto, presentata nel 2024, al 29 novembre 2026 risulta assegnata alla Commissione Affari costituzionali.",["vergarolla-camera","vergarolla-proposta","vergarolla-camera-anvgd"]]
   ],
   closingTitle:"Di chi è la voce che ricorda il cinema?",
   closing:"Il testo pubblicato dall’ANVGD fa parlare una bambina che con i fratelli avrebbe preferito la spiaggia di Valcane. La famiglia saltò l’appuntamento di Vergarolla. Solo nelle ultime righe Anna Maria Crasti, che firma la pagina, spiega di aver scritto a partire dal ricordo di un’amica. La narratrice resta senza nome. Possiamo attribuire alla sua famiglia l’episodio del cinema e a Crasti la forma scritta con cui lo leggiamo ottant’anni dopo.",

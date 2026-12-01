@@ -518,11 +518,13 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
 .story-scale a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.42rem .85rem;border:1px solid #87978b;border-radius:2px;color:var(--green);font-weight:650;text-decoration:none}
 .story-scale a[aria-current=page]{background:var(--forest);border-color:var(--forest);color:#fff}
 .story-scale a:is(:hover,:focus-visible){text-decoration:underline;text-underline-offset:.18em}
+.story-scale:focus-visible{outline:2px solid #9a5c2f;outline-offset:4px}
 .people-spread{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,.88fr);align-items:start;gap:clamp(1.6rem,4vw,4.5rem)}
 .people-map-figure{min-width:0;margin:0}
 .people-map{position:relative;isolation:isolate;overflow:hidden;background:#134b54;border:1px solid #536459;color:white}
 .people-map>img{display:block;width:100%;height:auto;aspect-ratio:1440/1267}
 .people-map.map-gulf>img{aspect-ratio:1200/1116}
+.people-map.map-regional>img{aspect-ratio:1280/1200}
 .people-points{position:absolute;inset:0}
 .people-map .map-place-name{font-size:clamp(.86rem,1.45vw,1.27rem);font-weight:700;letter-spacing:.015em}
 .people-map .is-selected{color:#fff3b7}
@@ -536,6 +538,7 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
 .story-place-index li a:is(:hover,:focus-visible){color:var(--green);text-decoration:underline;text-underline-offset:.16em}
 .story-place-index li small{flex:none;color:var(--mute);font-size:.72rem;text-align:right}
 .story-place-index span.go-to-gulf-name::after{content:" · Golfo";font-size:.75em;color:var(--mute)}
+.story-place-index span.go-to-regional-name::after{content:" · Istria e Quarnaro";font-size:.75em;color:var(--mute)}
 .story-selection{min-width:0;border-top:3px solid var(--forest);padding-top:clamp(.85rem,2vw,1.5rem)}
 .story-selection h2{font-size:clamp(2.15rem,4.2vw,4.25rem);line-height:1.03;margin:.39rem 0 .65rem}
 .selection-intro{max-width:48ch;color:#394a41;font-size:clamp(1rem,1.22vw,1.15rem);line-height:1.55}
@@ -603,6 +606,9 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
 @media(max-width:850px){
   .people-opening{gap:1.15rem 3%}
   .people-spread{gap:1.4rem}
+  .people-map.map-regional{aspect-ratio:3/4}
+  .people-map.map-regional>img{width:100%;height:100%;aspect-ratio:auto;object-fit:contain}
+  .people-map.map-regional .map-place-name{font-size:clamp(.78rem,2.7vw,1.05rem)}
   #people-list a{grid-template-columns:minmax(0,1fr) auto}
   #people-list .directory-date{grid-column:1}
   #people-list .directory-body{grid-column:1}

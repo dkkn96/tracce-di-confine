@@ -174,7 +174,7 @@ function plateFigure(id) {
   const item = plates[id];
   const credit = `<span>${escapeText(item.caption)}</span><small>${plateCredit(item)}</small>`;
   const imageSrc = item.previewSrc || item.src;
-  const imageSet = item.previewSrc ? ` srcset="${escapeText(item.previewSrc)} ${Math.min(item.width,750)}w, ${escapeText(item.src)} ${item.width}w" sizes="(max-width:760px) 100vw, 58vw"` : "";
+  const imageSet = item.previewSrc ? ` srcset="${escapeText(item.previewSrc)} ${item.previewWidth || Math.min(item.width,750)}w, ${escapeText(item.src)} ${item.width}w" sizes="(max-width:760px) 100vw, 58vw"` : "";
   const image = `<img src="${imageSrc}"${imageSet} width="${item.width}" height="${item.height}" alt="${escapeText(item.alt)}" decoding="async">`;
   return `<figure class="document-plate">
     <div class="plate-image">
@@ -237,10 +237,8 @@ function togglePlayer(button, selectedChapter) {
     frame.allowFullscreen = true;
     frame.referrerPolicy = "strict-origin-when-cross-origin";
     const embed = new URL(player.url);
-    if (chapter) {
-      embed.searchParams.set("start", String(chapter.seconds));
-      embed.searchParams.set("autoplay", "1");
-    }
+    embed.searchParams.set("autoplay", "1");
+    if (chapter) embed.searchParams.set("start", String(chapter.seconds));
     frame.src = embed.href;
     screen.append(frame);
     const link = document.createElement("p");
@@ -347,7 +345,7 @@ function placePage(id) {
 }
 function chronologyPage() {
   main.innerHTML = `<div class="wrap inner-page"><nav class="crumbs" aria-label="Posizione"><a href="#inizio">Atlante</a></nav>
-    <article class="chronicle"><header class="essay-head"><p class="micro overline">1688–2025</p><h1 tabindex="-1">Cronologia del confine orientale</h1><p class="lead">Eventi politici, passaggi di amministrazione e vicende locali. Per ogni data sono indicati un riferimento e il periodo in cui approfondirla.</p></header>
+    <article class="chronicle"><header class="essay-head"><p class="micro overline">Dal Medioevo al 2026</p><h1 tabindex="-1">Cronologia del confine orientale</h1><p class="lead">Eventi politici, passaggi di amministrazione e vicende locali. Per ogni data sono indicati un riferimento e il periodo in cui approfondirla.</p></header>
     <ol class="timeline">${chronology.map(([date,title,description,era,source])=>`<li><span class="time-tag">${date}</span><div><h2>${title}</h2><p>${description}</p><div class="time-links"><a href="#atlante/${era}">Nel contesto</a>${externalLink(sources[source].url,sources[source].title)}</div></div></li>`).join("")}</ol></article></div>`;
 }
 function cataloguePage() {
@@ -427,7 +425,7 @@ function showReference(id, trigger) {
       <h3>I filmati</h3><p>Il cinegiornale è pubblicato sul canale di Archivio Luce. Il servizio sul Magazzino 26 è di Telequattro. I lettori dei due editori si caricano attraverso YouTube quando chi legge li apre. ${externalLink(sources.film.alternate.url,"Canale di Archivio Luce")} ${externalLink(sources.museumFilm.url,"Servizio di Telequattro")}</p>
       <h3 id="cartographic-credits" tabindex="-1">Carte e vedute satellitari</h3><p>${historicalMap.introduction} ${historicalMap.sourceNote} ${externalLink(historicalMap.catalog,"Scheda e provenienza della tavola")}</p>
       <p>L’atlante riproduce tre particolari commentati. Il foglio integrale si apre dal servizio immagini di Princeton. La biblioteca indica «Copyright Not Evaluated» per l’esemplare. ${externalLink(historicalMap.rights,"Condizioni indicate da Princeton")}</p>
-      <p>${satelliteCredit()}. La panoramica Adriatico mostra la scala ampia delle storie; il dettaglio Golfo di Trieste ingrandisce Gorizia, Monfalcone, Trieste, Capodistria e Isola. La carta dei luoghi usa una terza inquadratura del mosaico. I nomi e i punti sono sovrapposti dall’atlante.</p>
+      <p>${satelliteCredit()}. La panoramica Adriatico copre la costa da Gorizia a Zara. Il dettaglio Golfo di Trieste ingrandisce Gorizia, Monfalcone, Trieste, Capodistria e Isola. La scala Istria e Quarnaro segue la penisola e le isole da Lipa a Kampor. Le coordinate dei punti si riferiscono ai luoghi descritti in ciascuna veduta.</p>
       <h3>Caratteri tipografici</h3><p>Baskervville e DM Sans sono inclusi con le rispettive licenze SIL Open Font License.</p>`;
   referenceBody.innerHTML = `<h2 id="reference-title" tabindex="-1">${source ? "Scheda della fonte" : "Crediti, pagine e fotografie"}</h2>${body}`;
   reference.showModal();
@@ -562,10 +560,12 @@ function route() {
   stopPanorama = () => {};
   let title, target;
   const gulfMapPage = key === "vite" && section === "golfo";
-  const gulfPlace = gulfMapPage && Object.hasOwn(storyPlaces,subsection);
-  const selectedPlace = key === "vite" && ((section === "luogo" && Object.hasOwn(storyPlaces,subsection)) || gulfPlace);
+  const regionalMapPage = key === "vite" && section === "istria-quarnaro";
+  const gulfPlace = gulfMapPage && storyGulfMap.spots.some(point=>point.id === subsection);
+  const regionalPlace = regionalMapPage && storyRegionalMap.spots.some(point=>point.id === subsection);
+  const selectedPlace = key === "vite" && ((section === "luogo" && Object.hasOwn(storyPlaces,subsection)) || gulfPlace || regionalPlace);
   if (selectedPlace) {
-    const scale = gulfPlace ? "golfo" : (storyPlaces[subsection].scale || "adriatico");
+    const scale = gulfPlace ? "golfo" : regionalPlace ? "istria-quarnaro" : (storyPlaces[subsection].scale || "adriatico");
     if (main.querySelector(".people-map")) paintStoryPlace(subsection,scale);
     else homePage(subsection,scale);
     title = "Le storie sulla carta · " + storyPlaces[subsection].label;
@@ -574,6 +574,10 @@ function route() {
     homePage(null,"golfo");
     title = "Le storie del Golfo di Trieste";
     target = "story-scale-golfo";
+  } else if (regionalMapPage) {
+    homePage(null,"istria-quarnaro");
+    title = "Le storie di Istria e Quarnaro";
+    target = "story-scale-istria-quarnaro";
   } else if (key === "vite" && Object.hasOwn(people,section)) {
     personPage(section);
     title = people[section].name;
@@ -652,9 +656,20 @@ function route() {
   const heading = target ? document.getElementById(target) : main.querySelector("h1");
   const origin = sceneOrigins[key];
   let sectionTarget = key === "atlante" && subsection ? document.getElementById("s-" + subsection) : null;
-  if (selectedPlace || gulfMapPage) {
+  const previousRegionalPlace = regionalMapPage && previous.startsWith("vite/istria-quarnaro/") ?
+    document.getElementById("story-point-" + previous.split("/")[2]) : null;
+  const previousGulfPlace = gulfMapPage && previous.startsWith("vite/golfo/") ?
+    document.getElementById("story-point-" + previous.split("/")[2]) : null;
+  if (previousRegionalPlace?.getClientRects().length) {
+    previousRegionalPlace.focus({preventScroll:true});
+    previousRegionalPlace.scrollIntoView({block:"center"});
+  } else if (previousGulfPlace?.getClientRects().length) {
+    previousGulfPlace.focus({preventScroll:true});
+    previousGulfPlace.scrollIntoView({block:"center"});
+  } else if (selectedPlace || gulfMapPage || regionalMapPage) {
     heading.focus({preventScroll:true});
-    heading.scrollIntoView({block:window.matchMedia("(max-width:760px)").matches || gulfMapPage ? "start" : "nearest"});
+    const scrollTarget = (!selectedPlace && (gulfMapPage || regionalMapPage)) ? heading.closest(".story-scale") : heading;
+    scrollTarget.scrollIntoView({block:window.matchMedia("(max-width:760px)").matches || gulfMapPage || regionalMapPage ? "start" : "nearest"});
   } else if (sectionTarget) {
     sectionTarget.focus({preventScroll:true});
     sectionTarget.scrollIntoView({block:"start"});
@@ -721,12 +736,16 @@ document.addEventListener("click", event => {
     }
     return;
   }
-  if (link.hash === location.hash && (["#vite","#vite/golfo","#percorsi","#atlante","#luoghi","#inizio","#letture","#documenti","#itinerari","#carta/1688","#carta/1784","#carta/confronto"].includes(link.hash) ||
-      link.hash.startsWith("#vite/luogo/") || link.hash.startsWith("#vite/golfo/") || link.hash.startsWith("#letture/") || link.hash.startsWith("#documenti/") || link.hash.startsWith("#itinerari/") || link.hash.startsWith("#carta/1688/") || link.hash.startsWith("#carta/1784/") || link.hash.startsWith("#carta/confronto/"))) { event.preventDefault(); route(); }
+  if (link.hash === location.hash && (["#vite","#vite/golfo","#vite/istria-quarnaro","#percorsi","#atlante","#luoghi","#inizio","#letture","#documenti","#itinerari","#carta/1688","#carta/1784","#carta/confronto"].includes(link.hash) ||
+      link.hash.startsWith("#vite/luogo/") || link.hash.startsWith("#vite/golfo/") || link.hash.startsWith("#vite/istria-quarnaro/") || link.hash.startsWith("#letture/") || link.hash.startsWith("#documenti/") || link.hash.startsWith("#itinerari/") || link.hash.startsWith("#carta/1688/") || link.hash.startsWith("#carta/1784/") || link.hash.startsWith("#carta/confronto/"))) { event.preventDefault(); route(); }
 });
 window.addEventListener("hashchange",route);
 window.matchMedia("(max-width:760px)").addEventListener("change",()=>{
   if (location.hash.startsWith("#itinerari/")) route();
+});
+window.matchMedia("(max-width:850px)").addEventListener("change",()=>{
+  if (location.hash.startsWith("#vite/istria-quarnaro") ||
+      location.hash === "#vite/luogo/lipa" || location.hash === "#vite/luogo/jurandvor") route();
 });
 insertIcons(document);
 route();
