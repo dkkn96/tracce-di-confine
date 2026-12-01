@@ -67,6 +67,12 @@ const atlasVideosByRoute = {
       "title": "Il vescovo Santin e il seminario di Gorizia"
     }
   ],
+  "persone/anita-glavicich/index.html": [
+    {
+      "slug": "campagnuzza",
+      "title": "Campagnuzza, storia del villaggio dell’esule"
+    }
+  ],
   "persone/brunetta-sirotti/index.html": [
     {
       "slug": "campagnuzza",

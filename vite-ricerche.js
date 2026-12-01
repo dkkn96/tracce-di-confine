@@ -35,6 +35,10 @@ const researchConnections = {
       "title": "Passare, incontrarsi, fare provvista"
     },
     {
+      "href": "studi/abitare/index.html#anita-glavicich",
+      "title": "Una casa a Campagnuzza, una famiglia a New York"
+    },
+    {
       "href": "studi/nomi/index.html#gorizia",
       "title": "Repertorio dei nomi dei luoghi"
     }
@@ -69,6 +73,24 @@ const researchConnections = {
     {
       "href": "studi/abitare/index.html#prehodi-e-permessi",
       "title": "Passare, incontrarsi, fare provvista"
+    }
+  ],
+  "vite/anita-glavicich": [
+    {
+      "href": "studi/abitare/index.html#anita-glavicich",
+      "title": "Una casa a Campagnuzza, una famiglia a New York"
+    }
+  ],
+  "vite/brunetta-sirotti": [
+    {
+      "href": "studi/abitare/index.html#anita-glavicich",
+      "title": "Una casa a Campagnuzza, una famiglia a New York"
+    }
+  ],
+  "vite/luciano-manzin": [
+    {
+      "href": "studi/abitare/index.html#anita-glavicich",
+      "title": "Una casa a Campagnuzza, una famiglia a New York"
     }
   ],
   "luoghi/zara": [
@@ -467,6 +489,24 @@ const researchPlaceNames = {
 };
 const researchDocuments = [
   {
+    "id": "glavicich-arena-1988",
+    "title": "Un annuncio fra Gorizia e New York",
+    "date": "26.03.1988",
+    "plates": [
+      "studio-abitare-anita-glavicich"
+    ],
+    "sourceId": "ricerca-6e1daa09ba59dd",
+    "topic": "Atti e lettere",
+    "note": "Numero 2533, pagina 4. L’annuncio di nascita nomina Anita fra i nonni residenti a Gorizia e il fratello Nazario fra i parenti residenti a New York.",
+    "related": [
+      {
+        "href": "studi/abitare/index.html#anita-glavicich",
+        "label": "Una casa a Campagnuzza, una famiglia a New York"
+      }
+    ],
+    "rightsNote": "L’Arena di Pola, 26 marzo 1988, n. 2533, p. 4. Ritaglio della pagina digitalizzata, CC BY 4.0."
+  },
+  {
     "id": "anna-salen-1953",
     "title": "L’Anna Salén ormeggiata a Bremerhaven",
     "date": "10.1953",
@@ -777,6 +817,38 @@ const researchDocuments = [
     "origin": "L’indice d’archivio registra la testimonianza di Darko Bratina nel n. 13 (primavera 1994), con il titolo «La domenica delle scope. Una testimonianza del candidato al Senato (Gorizia 13 agosto 1950) / Metle pometle mejo», e una nuova edizione bilingue illustrata nel n. 56 (febbraio–marzo 2004). Il PDF è un indice dei contenuti, non il testo integrale dei due fascicoli. La versione integrale leggibile fra le fonti di questa scheda è la scansione del Primorski dnevnik del 14 agosto 2005, collegata separatamente.",
     "link": "Apri la fonte"
   },
+  "ricerca-6e1daa09ba59dd": {
+    "title": "E’ nato Francesco",
+    "url": "https://arenadipola.com/articoli/35791",
+    "by": "L’Arena di Pola",
+    "date": "26.03.1988",
+    "origin": "Numero 2533, pagina 4. L’annuncio di nascita nomina Anita fra i nonni residenti a Gorizia e il fratello Nazario fra i parenti residenti a New York.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-0e7bd64d12403a": {
+    "title": "Lutto nel comitato di Gorizia dell’Anvgd per la famiglia Ziberna",
+    "url": "https://www.anvgd.it/lutto-nel-comitato-di-gorizia-dellanvgd-per-la-famiglia-ziberna/",
+    "by": "ANVGD",
+    "date": "2022",
+    "origin": "Il ricordo dell’associazione è seguito dalla testimonianza di Anita in prima persona. Da qui vengono i nomi dei familiari che viaggiarono con lei e le date degli studi e delle traversate. In fondo all’articolo la didascalia identifica Anita nella fotografia del raduno.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-15ebbb100aa84f": {
+    "title": "Lacrime d’esilio · Mario Ziberna",
+    "url": "https://arenadipola.com/articoli/28194",
+    "by": "L’Arena di Pola",
+    "date": "1997",
+    "origin": "Nel ricordo del marito Anita figura come maestra di scuola materna originaria di Albona. Il testo nomina anche Nazario a New York.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9af5eb0a8bf28b": {
+    "title": "Gorizia, pranzo sociale interregionale dell’ANVGD",
+    "url": "https://www.anvgd.it/gorizia-pranzo-sociale-interregionale-dellanvgd/",
+    "by": "Elio Varutti · ANVGD",
+    "date": "2021",
+    "origin": "Il resoconto della presentazione del volume del 2019 su Campagnuzza cita Anita fra le persone delle quali Francesca Santoro ha raccolto la testimonianza.",
+    "link": "Apri la fonte"
+  },
   "ricerca-5d615a3b202b60": {
     "title": "Razmislek o biografskem odtisu Edvarda Ravnikarja (1907–1993) v povezavi z Novo Gorico",
     "url": "https://ojs.zrc-sazu.si/izvestje/article/view/13554",
@@ -799,6 +871,22 @@ const researchDocuments = [
     "by": "Senato della Repubblica",
     "date": "XIII legislatura · 1996–2001",
     "origin": "Senato della Repubblica italiana: nascita a Gorizia il 30 marzo 1942 e attività parlamentare.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-48b63c24426967": {
+    "title": "Koromačno",
+    "url": "https://istra.lzmk.hr/clanak/koromacno",
+    "by": "Istarska enciklopedija · Leksikografski zavod Miroslav Krleža",
+    "date": "2005",
+    "origin": "La voce croata descrive l’insenatura e spiega come l’abitato si sviluppò intorno al cementificio circa diciannove chilometri a sud di Albona.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ece554f377123b": {
+    "title": "Muore a 89 anni la mamma del sindaco di Gorizia, Anita Glavicich",
+    "url": "https://www.ilgoriziano.it/articolo/muore-89-anni-anita-glavicich-mamma-sindaco-gorizia-2-luglio-2022",
+    "by": "Timothy Dissegna · Il Goriziano",
+    "date": "02.07.2022",
+    "origin": "La cronaca locale ricorda più generazioni di bambini cui Anita insegnò. Il passo citato sulla fuga proviene dal racconto raccolto dall’ANVGD.",
     "link": "Apri la fonte"
   },
   "ricerca-30937f9a5d348a": {
@@ -2140,6 +2228,71 @@ const researchDocuments = [
       ]
     }
   },
+  "anita-glavicich": {
+    "name": "Anita Glavicich",
+    "placeId": "albona",
+    "otherPlaceIds": [
+      "gorizia",
+      "monfalcone",
+      "trieste"
+    ],
+    "eraId": "esodo",
+    "years": "1932–2022",
+    "place": "Albona, Monfalcone, Trieste e Gorizia",
+    "headline": "Una maestra fra l’Istria, l’America e Gorizia",
+    "teaser": "Nell’estate del 1946 Anita lasciò i libri e i vestiti nel collegio di Gorizia. Contava di ritrovarli dopo le vacanze a casa, sulla costa di Albona. Per tornare a studiare attraversò di nascosto l’Adriatico. Anni dopo sarebbe tornata da un viaggio assai più lungo per riprendere la propria vita a Gorizia.",
+    "sections": [
+      {
+        "title": "La bottega di Amalia",
+        "text": "Anita nacque ad Albona il 21 settembre 1932 e crebbe a Valmazzinghi, il paese sorto sul mare intorno al cementificio. Mentre il padre Stanislao Glavicich navigava, la madre Amalia Glussich vendeva stoffe e cuciva. Nel racconto di Anita il cambiamento entrò anche in aula. Durante la guerra la sua maestra tornò a Parma e le lezioni si interruppero. Nel 1945 i genitori iscrissero Anita dalle Orsoline di Gorizia per finire la quinta elementare, e il fratello Nazario dai Salesiani.",
+        "refs": [
+          "ricerca-0e7bd64d12403a",
+          "ricerca-48b63c24426967"
+        ]
+      },
+      {
+        "title": "La traversata del 1947",
+        "text": "Dopo le vacanze estive del 1946 i ragazzi rimasero bloccati in Istria. Nella primavera seguente, raccontò Anita, Amalia preparò due borse di biancheria. Anita, quattordicenne, Nazario e il cugino Bruno raggiunsero il padre di notte, nella zona di Santa Marina. Passarono dalla sua barca a remi alla stiva di un mercantile. Sbarcarono a Monfalcone e proseguirono in treno per Gorizia. Amalia era rimasta a casa. Anita ricordava che poté raggiungerli all’inizio del 1950.",
+        "refs": [
+          "ricerca-0e7bd64d12403a",
+          "ricerca-ece554f377123b"
+        ]
+      },
+      {
+        "title": "Prima in classe, poi dietro un banco di negozio",
+        "text": "Nel 1952 Anita conseguì il diploma di maestra d’asilo. Lavorò dalle Orsoline e poi a San Giusto, a Trieste. Il 20 maggio 1956 partì con la famiglia per gli Stati Uniti, lasciando a Gorizia il fidanzato Mario Ziberna. A Milwaukee una conoscente di Albona aiutò i nuovi arrivati a trovare lavoro. Amalia entrò in una sartoria, Nazario in fabbrica e Anita fece la commessa. Più tardi raggiunsero Stanislao a New York e andarono ad abitare ad Astoria.",
+        "refs": [
+          "ricerca-0e7bd64d12403a"
+        ]
+      },
+      {
+        "title": "Tornare per Mario",
+        "text": "Nell’autunno 1957 Anita tornò a Gorizia per sposare Mario, esule da Pola. Per cinque anni vissero in casa dei suoceri in via San Michele. Anita ricordava che dormivano in quattro nella stessa camera. Dopo il trasloco in via Pasubio e gli anni dedicati ai figli, riprese a insegnare nella scuola materna. Nel luglio 2022 il giornale cittadino ricordò le generazioni di bambini che l’avevano conosciuta come maestra.",
+        "refs": [
+          "ricerca-0e7bd64d12403a",
+          "ricerca-15ebbb100aa84f",
+          "ricerca-ece554f377123b"
+        ]
+      },
+      {
+        "title": "Dove vivevano Anita e Nazario",
+        "text": "L’annuncio di una nascita, stampato nel marzo 1988 sull’Arena di Pola, conserva la geografia della famiglia a trent’anni dal ritorno di Anita. Accanto ai nonni di Gorizia compaiono la bisnonna e il prozio di New York. È Nazario, il fratello che aveva attraversato con lei l’Adriatico. Nel 1997, nelle pagine dello stesso giornale, la qualifica con cui Anita viene ricordata accanto al nome del marito è ancora quella di insegnante di scuola materna.",
+        "refs": [
+          "ricerca-6e1daa09ba59dd",
+          "ricerca-15ebbb100aa84f"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "Ottobre o novembre 1957?",
+      "body": "Nel testo raccolto dall’ANVGD Anita colloca la fine del soggiorno americano in novembre, poi ricorda la traversata di ritorno in ottobre. Per questo la scheda indica l’autunno. L’annuncio del 1988 documenta dove vivevano allora i familiari. Il porto e la data di sbarco del 1957 restano da verificare su un documento di viaggio.",
+      "refs": [
+        "ricerca-0e7bd64d12403a"
+      ]
+    },
+    "plateId": "studio-abitare-anita-glavicich"
+  },
   "ave-maria-bavcevich-vodopia": {
     "name": "Ave Maria Bavcevich Vodopia",
     "placeId": "zara",
@@ -2435,6 +2588,22 @@ const researchDocuments = [
   }
 };
   const illustrations = {
+  "studio-abitare-anita-glavicich": {
+    "src": "assets/glavicich-arena-1988.jpg",
+    "width": 370,
+    "height": 400,
+    "url": "https://arenadipola.com/articoli/35791",
+    "title": "Un annuncio fra Gorizia e New York",
+    "alt": "Ritaglio della rubrica delle nascite. Nel testo si leggono i nomi di Anita e Nazario e delle due città in cui vivono.",
+    "caption": "L’Arena di Pola, 26 marzo 1988, n. 2533, p. 4. Ritaglio della pagina digitalizzata, CC BY 4.0.",
+    "credit": "L’Arena di Pola",
+    "sourceId": "ricerca-6e1daa09ba59dd",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
   "studio-rotte": {
     "src": "assets/anna-salen-bremerhaven-1953.webp",
     "width": 1500,

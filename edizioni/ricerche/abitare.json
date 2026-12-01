@@ -311,6 +311,137 @@
       "people": [
         "darko-bratina"
       ]
+    },
+    {
+      "id": "anita-glavicich",
+      "years": "1957–1988",
+      "placeId": "gorizia",
+      "title": {
+        "it": "Una casa a Campagnuzza, una famiglia a New York",
+        "en": "A home in Campagnuzza, a family in New York",
+        "sl": "Dom v goriškem naselju Campagnuzza in družina v New Yorku"
+      },
+      "paragraphs": [
+        {
+          "it": "A Gorizia Anita Glavicich e Mario Ziberna condivisero per cinque anni l’alloggio dei genitori di lui. Nella sua testimonianza Anita ricordava una casa di due stanze e quattro persone in una camera da letto. Il passaggio a un appartamento proprio, in via Pasubio, fu per lei un momento preciso della vita del quartiere.",
+          "en": "Anita Glavicich and Mario Ziberna shared his parents’ home in Gorizia for five years. Anita remembered a two-room flat with four people sleeping in one room. Moving into their own flat in Via Pasubio marked a turning point in the way she remembered the neighbourhood.",
+          "sl": "Anita Glavicich in Mario Ziberna sta v Gorici pet let stanovala pri njegovih starših. Anita se je spominjala dveh sob in štirih ljudi v eni spalnici. Selitev v lastno stanovanje v ulici Pasubio se ji je vtisnila v spomin kot prelomnica v življenju v naselju."
+        },
+        {
+          "it": "Il 26 marzo 1988 L’Arena di Pola accostò due rami della famiglia sulla stessa pagina. A Gorizia c’erano Anita e Mario, a New York la madre e il fratello di Anita. Il piccolo annuncio era destinato a lettori fra i quali il nome di un paese istriano aiutava ancora a riconoscersi.",
+          "en": "On 26 March 1988 L’Arena di Pola brought two branches of the family together on the printed page. Anita and Mario lived in Gorizia, her mother and brother in New York. The announcement gave the grandparents’ Istrian home towns as well as the cities where their relatives now lived.",
+          "sl": "Časopis L’Arena di Pola je 26. marca 1988 na isti strani povezal dve veji družine. V Gorici sta živela Anita in Mario, v New Yorku pa Anitina mati in brat. Kratko obvestilo je poleg takratnih krajev bivanja navedlo tudi istranska kraja, od koder sta prihajala stara starša."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://arenadipola.com/articoli/35791",
+          "title": "E’ nato Francesco",
+          "by": "L’Arena di Pola",
+          "date": "26.03.1988",
+          "detail": {
+            "it": "Numero 2533, pagina 4. L’annuncio di nascita nomina Anita fra i nonni residenti a Gorizia e il fratello Nazario fra i parenti residenti a New York.",
+            "en": "Issue 2533, page 4. A birth announcement names Anita among the grandparents in Gorizia and her brother Nazario among the relatives in New York.",
+            "sl": "Številka 2533, stran 4. Obvestilo o rojstvu omenja Anito med starimi starši v Gorici, njenega brata Nazarija pa med sorodniki v New Yorku."
+          }
+        },
+        {
+          "url": "https://www.anvgd.it/lutto-nel-comitato-di-gorizia-dellanvgd-per-la-famiglia-ziberna/",
+          "title": "Lutto nel comitato di Gorizia dell’Anvgd per la famiglia Ziberna",
+          "by": "ANVGD",
+          "date": "2022",
+          "detail": {
+            "it": "Il ricordo dell’associazione è seguito dalla testimonianza di Anita in prima persona. Da qui vengono i nomi dei familiari che viaggiarono con lei e le date degli studi e delle traversate. In fondo all’articolo la didascalia identifica Anita nella fotografia del raduno.",
+            "en": "The association’s obituary is followed by Anita’s own account. It names her travelling companions and dates her schooling and crossings. A caption at the end identifies Anita in a photograph of an association gathering.",
+            "sl": "Spominskemu zapisu društva sledi Anitino pričevanje. V njem je imenovala ljudi, ki so z njo potovali, in navedla čas šolanja in poti. Podpis pod fotografijo ob koncu članka pove, kje na sliki z društvenega srečanja je Anita."
+          }
+        },
+        {
+          "url": "https://arenadipola.com/articoli/28194",
+          "title": "Lacrime d’esilio · Mario Ziberna",
+          "by": "L’Arena di Pola",
+          "date": "1997",
+          "detail": {
+            "it": "Nel ricordo del marito Anita figura come maestra di scuola materna originaria di Albona. Il testo nomina anche Nazario a New York.",
+            "en": "The obituary for Anita’s husband identifies her as a nursery-school teacher from Labin. It also mentions Nazario in New York.",
+            "sl": "V osmrtnici za možem je Anita navedena kot vzgojiteljica iz Labina. Omenjen je tudi Nazario v New Yorku."
+          }
+        },
+        {
+          "url": "https://www.anvgd.it/gorizia-pranzo-sociale-interregionale-dellanvgd/",
+          "title": "Gorizia, pranzo sociale interregionale dell’ANVGD",
+          "by": "Elio Varutti · ANVGD",
+          "date": "2021",
+          "detail": {
+            "it": "Il resoconto della presentazione del volume del 2019 su Campagnuzza cita Anita fra le persone delle quali Francesca Santoro ha raccolto la testimonianza.",
+            "en": "This account of the presentation of the 2019 book about Campagnuzza lists Anita among the people whose testimony Francesca Santoro collected.",
+            "sl": "Poročilo s predstavitve knjige o naselju Campagnuzza iz leta 2019 med ljudmi, katerih spomine je zbrala Francesca Santoro, omenja Anito."
+          }
+        }
+      ],
+      "people": [
+        "anita-glavicich",
+        "brunetta-sirotti",
+        "luciano-manzin"
+      ],
+      "extraRoutes": [
+        {
+          "href": "video/campagnuzza/index.html",
+          "title": {
+            "it": "Il documentario sul villaggio di Campagnuzza",
+            "en": "The documentary about Campagnuzza",
+            "sl": "Dokumentarni film o naselju Campagnuzza"
+          }
+        }
+      ],
+      "facsimile": {
+        "forPeople": [
+          "anita-glavicich"
+        ],
+        "src": "assets/glavicich-arena-1988.jpg",
+        "width": 370,
+        "height": 400,
+        "title": {
+          "it": "Un annuncio fra Gorizia e New York",
+          "en": "A birth announcement linking Gorizia and New York",
+          "sl": "Oznanilo o rojstvu med Gorico in New Yorkom"
+        },
+        "alt": {
+          "it": "Ritaglio della rubrica delle nascite. Nel testo si leggono i nomi di Anita e Nazario e delle due città in cui vivono.",
+          "en": "Clipping from the births column. Anita and Nazario are named, along with the cities where they live.",
+          "sl": "Izrezek iz rubrike o rojstvih. V besedilu sta navedena Anita in Nazario ter mesti, v katerih živita."
+        },
+        "caption": {
+          "it": "L’Arena di Pola, 26 marzo 1988, n. 2533, p. 4. Ritaglio della pagina digitalizzata, CC BY 4.0.",
+          "en": "L’Arena di Pola, 26 March 1988, no. 2533, p. 4. Cropped from the digitised page, CC BY 4.0.",
+          "sl": "L’Arena di Pola, 26. marec 1988, št. 2533, str. 4. Izrez digitalizirane strani, CC BY 4.0."
+        },
+        "url": "https://arenadipola.com/articoli/35791",
+        "catalogue": {
+          "id": "glavicich-arena-1988",
+          "topic": "Atti e lettere",
+          "originalTitle": "E’ nato Francesco",
+          "date": "26.03.1988",
+          "by": "L’Arena di Pola",
+          "title": {
+            "it": "Un annuncio fra Gorizia e New York",
+            "en": "A birth announcement linking Gorizia and New York",
+            "sl": "Oznanilo o rojstvu med Gorico in New Yorkom"
+          },
+          "note": {
+            "it": "Numero 2533, pagina 4. L’annuncio di nascita nomina Anita fra i nonni residenti a Gorizia e il fratello Nazario fra i parenti residenti a New York.",
+            "en": "Issue 2533, page 4. A birth announcement names Anita among the grandparents in Gorizia and her brother Nazario among the relatives in New York.",
+            "sl": "Številka 2533, stran 4. Obvestilo o rojstvu omenja Anito med starimi starši v Gorici, njenega brata Nazarija pa med sorodniki v New Yorku."
+          },
+          "rights": {
+            "it": "L’Arena di Pola, 26 marzo 1988, n. 2533, p. 4. Ritaglio della pagina digitalizzata, CC BY 4.0.",
+            "en": "L’Arena di Pola, 26 March 1988, no. 2533, p. 4. Cropped from the digitised page, CC BY 4.0.",
+            "sl": "L’Arena di Pola, 26. marec 1988, št. 2533, str. 4. Izrez digitalizirane strani, CC BY 4.0."
+          },
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      }
     }
   ],
   "people": [
@@ -525,6 +656,190 @@
           "https://www.isonzo-soca.it/2019/wp-content/uploads/2019/05/archivioIsonzoSoca-compresso-1.pdf"
         ]
       ]
+    },
+    {
+      "id": "anita-glavicich",
+      "name": "Anita Glavicich",
+      "placeId": "albona",
+      "otherPlaceIds": [
+        "gorizia",
+        "monfalcone",
+        "trieste"
+      ],
+      "era": "esodo",
+      "when": "1932–2022",
+      "place": {
+        "it": "Albona, Monfalcone, Trieste e Gorizia",
+        "en": "Labin / Albona, Monfalcone, Trieste and Gorizia",
+        "sl": "Labin, Tržič, Trst in Gorica"
+      },
+      "title": {
+        "it": "Una maestra fra l’Istria, l’America e Gorizia",
+        "en": "A teacher between Istria, America and Gorizia",
+        "sl": "Vzgojiteljica med Istro, Ameriko in Gorico"
+      },
+      "intro": {
+        "it": "Nell’estate del 1946 Anita lasciò i libri e i vestiti nel collegio di Gorizia. Contava di ritrovarli dopo le vacanze a casa, sulla costa di Albona. Per tornare a studiare attraversò di nascosto l’Adriatico. Anni dopo sarebbe tornata da un viaggio assai più lungo per riprendere la propria vita a Gorizia.",
+        "en": "In the summer of 1946 Anita left her books and clothes at boarding school in Gorizia / Gorica, expecting to find them there after the holidays on the coast near Labin / Albona. By the time she could resume her schooling, she had crossed the Adriatic in secret. Years later she would make her way back from the other side of the Atlantic.",
+        "sl": "Poleti 1946 je Anita v goriškem internatu pustila knjige in obleko. Po počitnicah doma na obali pri Labinu se je nameravala vrniti ponje. Preden je lahko nadaljevala šolanje, je morala skrivaj prečkati Jadran. Čez leta se je v Gorico vrnila še z druge strani Atlantika."
+      },
+      "headings": [
+        {
+          "it": "La bottega di Amalia",
+          "en": "Amalia’s fabric shop",
+          "sl": "Amalijina trgovina z blagom"
+        },
+        {
+          "it": "La traversata del 1947",
+          "en": "The crossing in 1947",
+          "sl": "Pot čez morje leta 1947"
+        },
+        {
+          "it": "Prima in classe, poi dietro un banco di negozio",
+          "en": "From the classroom to a shop counter",
+          "sl": "Iz vrtca za prodajni pult"
+        },
+        {
+          "it": "Tornare per Mario",
+          "en": "Coming back for Mario",
+          "sl": "Vrnitev k Mariu"
+        },
+        {
+          "it": "Dove vivevano Anita e Nazario",
+          "en": "Where Anita and Nazario lived",
+          "sl": "Kje sta živela Anita in Nazario"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Anita nacque ad Albona il 21 settembre 1932 e crebbe a Valmazzinghi, il paese sorto sul mare intorno al cementificio. Mentre il padre Stanislao Glavicich navigava, la madre Amalia Glussich vendeva stoffe e cuciva. Nel racconto di Anita il cambiamento entrò anche in aula. Durante la guerra la sua maestra tornò a Parma e le lezioni si interruppero. Nel 1945 i genitori iscrissero Anita dalle Orsoline di Gorizia per finire la quinta elementare, e il fratello Nazario dai Salesiani.",
+          "en": "Anita was born in Labin / Albona on 21 September 1932. She grew up at Koromačno / Valmazzinghi, a coastal village built around a cement works. Her father Stanislao Glavicich went to sea. Her mother Amalia Glussich sold cloth and sewed. Anita recalled the war reaching her classroom as well. Her teacher went home to Parma and lessons stopped. In 1945 her parents sent Anita to finish primary school with the Ursulines in Gorizia and her brother Nazario to the Salesians.",
+          "sl": "Anita se je rodila 21. septembra 1932 v Labinu. Odraščala je v Koromačnu, obmorskem naselju, ki je zraslo ob cementarni. Oče Stanislao Glavicich je bil pomorščak, mati Amalia Glussich je prodajala blago in šivala. Anita je pripovedovala, kako je vojna spremenila tudi pouk. Učiteljica se je vrnila domov v Parmo in pouk je zastal. Leta 1945 sta starša Anito vpisala k uršulinkam v Gorici, da bi dokončala peti razred, brata Nazarija pa k salezijancem."
+        },
+        {
+          "it": "Dopo le vacanze estive del 1946 i ragazzi rimasero bloccati in Istria. Nella primavera seguente, raccontò Anita, Amalia preparò due borse di biancheria. Anita, quattordicenne, Nazario e il cugino Bruno raggiunsero il padre di notte, nella zona di Santa Marina. Passarono dalla sua barca a remi alla stiva di un mercantile. Sbarcarono a Monfalcone e proseguirono in treno per Gorizia. Amalia era rimasta a casa. Anita ricordava che poté raggiungerli all’inizio del 1950.",
+          "en": "After the summer holidays of 1946 the two children could not leave Istria. The following spring, Anita recalled, Amalia packed two bags of linen. Fourteen-year-old Anita, Nazario and their cousin Bruno met her father at night near Sveta Marina / Santa Marina. They climbed from his rowing boat into the hold of a cargo ship, landed at Monfalcone and continued to Gorizia by train. Amalia stayed behind. Anita remembered her mother being able to join them early in 1950.",
+          "sl": "Po počitnicah leta 1946 se otroka iz Istre nista mogla vrniti v šolo. Naslednjo pomlad je Amalia po Anitinih besedah pripravila dve torbi s perilom. Štirinajstletna Anita, Nazario in bratranec Bruno so očeta ponoči našli blizu Svete Marine. Iz njegovega čolna na vesla so se vkrcali v podpalubje tovorne ladje. Izkrcali so se v Tržiču in šli z vlakom v Gorico. Amalia je ostala doma. Anita se je spominjala, da se jim je mati lahko pridružila v začetku leta 1950."
+        },
+        {
+          "it": "Nel 1952 Anita conseguì il diploma di maestra d’asilo. Lavorò dalle Orsoline e poi a San Giusto, a Trieste. Il 20 maggio 1956 partì con la famiglia per gli Stati Uniti, lasciando a Gorizia il fidanzato Mario Ziberna. A Milwaukee una conoscente di Albona aiutò i nuovi arrivati a trovare lavoro. Amalia entrò in una sartoria, Nazario in fabbrica e Anita fece la commessa. Più tardi raggiunsero Stanislao a New York e andarono ad abitare ad Astoria.",
+          "en": "Anita qualified as a nursery-school teacher in 1952 and taught with the Ursulines and then at San Giusto in Trieste. On 20 May 1956 she left for the United States with her family. Her fiancé Mario Ziberna stayed in Gorizia. In Milwaukee a woman from Labin helped them find work. Amalia joined a dressmaking shop, Nazario went to a factory and Anita worked as a sales assistant. They later joined Stanislao in New York and settled in Astoria.",
+          "sl": "Leta 1952 je Anita dokončala šolanje za vzgojiteljico. Delala je pri uršulinkah in nato pri Svetem Justu v Trstu. Z družino je 20. maja 1956 odpotovala v ZDA, njen zaročenec Mario Ziberna pa je ostal v Gorici. V Milwaukeeju jim je pri iskanju dela pomagala znanka iz Labina. Mati se je zaposlila v krojaški delavnici, Nazario v tovarni in Anita kot prodajalka. Pozneje so odšli za Stanislaom v New York in se naselili v Astorii."
+        },
+        {
+          "it": "Nell’autunno 1957 Anita tornò a Gorizia per sposare Mario, esule da Pola. Per cinque anni vissero in casa dei suoceri in via San Michele. Anita ricordava che dormivano in quattro nella stessa camera. Dopo il trasloco in via Pasubio e gli anni dedicati ai figli, riprese a insegnare nella scuola materna. Nel luglio 2022 il giornale cittadino ricordò le generazioni di bambini che l’avevano conosciuta come maestra.",
+          "en": "In autumn 1957 Anita returned to Gorizia to marry Mario, an exile from Pula / Pola. The couple spent five years with his parents in Via San Michele. Anita recalled four people sleeping in one room. The family eventually had a flat in Via Pasubio. After raising her children she returned to teaching. In July 2022 the town newspaper recalled the generations of children she had taught.",
+          "sl": "Jeseni 1957 se je Anita vrnila v Gorico in se poročila z Mariem, ki je kot begunec prišel iz Pulja. Pet let sta živela pri njegovih starših v ulici San Michele. Anita se je spominjala, da so štirje spali v eni sobi. Družina je pozneje dobila lastno stanovanje v ulici Pasubio. Ko so otroci zrasli, se je vrnila v vrtec kot vzgojiteljica. Julija 2022 je goriški časopis spomnil na rodove otrok, ki so jo poznali iz vrtca."
+        },
+        {
+          "it": "L’annuncio di una nascita, stampato nel marzo 1988 sull’Arena di Pola, conserva la geografia della famiglia a trent’anni dal ritorno di Anita. Accanto ai nonni di Gorizia compaiono la bisnonna e il prozio di New York. È Nazario, il fratello che aveva attraversato con lei l’Adriatico. Nel 1997, nelle pagine dello stesso giornale, la qualifica con cui Anita viene ricordata accanto al nome del marito è ancora quella di insegnante di scuola materna.",
+          "en": "A birth announcement in L’Arena di Pola in March 1988 shows where the family lived thirty years after Anita’s return. The grandparents in Gorizia appear alongside the great-grandmother and great-uncle in New York. The great-uncle is Nazario, the brother who crossed the Adriatic with Anita. In 1997 the same newspaper identified Anita as a nursery-school teacher in its obituary for Mario.",
+          "sl": "Obvestilo o rojstvu v časopisu L’Arena di Pola iz marca 1988 pokaže, kje so trideset let po Anitini vrnitvi živeli njeni domači. Ob starih starših iz Gorice sta v njem še prababica in prastric iz New Yorka. Prastric je Nazario, brat, s katerim je Anita prečkala Jadran. Ko je časopis leta 1997 objavil osmrtnico za Mariem, je Anito predstavil kot vzgojiteljico."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.anvgd.it/lutto-nel-comitato-di-gorizia-dellanvgd-per-la-famiglia-ziberna/",
+          "https://istra.lzmk.hr/clanak/koromacno"
+        ],
+        [
+          "https://www.anvgd.it/lutto-nel-comitato-di-gorizia-dellanvgd-per-la-famiglia-ziberna/",
+          "https://www.ilgoriziano.it/articolo/muore-89-anni-anita-glavicich-mamma-sindaco-gorizia-2-luglio-2022"
+        ],
+        [
+          "https://www.anvgd.it/lutto-nel-comitato-di-gorizia-dellanvgd-per-la-famiglia-ziberna/"
+        ],
+        [
+          "https://www.anvgd.it/lutto-nel-comitato-di-gorizia-dellanvgd-per-la-famiglia-ziberna/",
+          "https://arenadipola.com/articoli/28194",
+          "https://www.ilgoriziano.it/articolo/muore-89-anni-anita-glavicich-mamma-sindaco-gorizia-2-luglio-2022"
+        ],
+        [
+          "https://arenadipola.com/articoli/35791",
+          "https://arenadipola.com/articoli/28194"
+        ]
+      ],
+      "sources": [
+        {
+          "url": "https://www.anvgd.it/lutto-nel-comitato-di-gorizia-dellanvgd-per-la-famiglia-ziberna/",
+          "title": "Lutto nel comitato di Gorizia dell’Anvgd per la famiglia Ziberna",
+          "by": "ANVGD",
+          "date": "2022",
+          "detail": {
+            "it": "Il ricordo dell’associazione è seguito dalla testimonianza di Anita in prima persona. Da qui vengono i nomi dei familiari che viaggiarono con lei e le date degli studi e delle traversate. In fondo all’articolo la didascalia identifica Anita nella fotografia del raduno.",
+            "en": "The association’s obituary is followed by Anita’s own account. It names her travelling companions and dates her schooling and crossings. A caption at the end identifies Anita in a photograph of an association gathering.",
+            "sl": "Spominskemu zapisu društva sledi Anitino pričevanje. V njem je imenovala ljudi, ki so z njo potovali, in navedla čas šolanja in poti. Podpis pod fotografijo ob koncu članka pove, kje na sliki z društvenega srečanja je Anita."
+          }
+        },
+        {
+          "url": "https://istra.lzmk.hr/clanak/koromacno",
+          "title": "Koromačno",
+          "by": "Istarska enciklopedija · Leksikografski zavod Miroslav Krleža",
+          "date": "2005",
+          "detail": {
+            "it": "La voce croata descrive l’insenatura e spiega come l’abitato si sviluppò intorno al cementificio circa diciannove chilometri a sud di Albona.",
+            "en": "The Croatian encyclopaedia locates the bay about nineteen kilometres south of Labin and explains how a settlement grew around the cement factory.",
+            "sl": "Hrvaška enciklopedija opisuje zaliv približno devetnajst kilometrov južno od Labina in nastanek naselja ob cementarni."
+          }
+        },
+        {
+          "url": "https://arenadipola.com/articoli/35791",
+          "title": "E’ nato Francesco",
+          "by": "L’Arena di Pola",
+          "date": "26.03.1988",
+          "detail": {
+            "it": "Numero 2533, pagina 4. L’annuncio di nascita nomina Anita fra i nonni residenti a Gorizia e il fratello Nazario fra i parenti residenti a New York.",
+            "en": "Issue 2533, page 4. A birth announcement names Anita among the grandparents in Gorizia and her brother Nazario among the relatives in New York.",
+            "sl": "Številka 2533, stran 4. Obvestilo o rojstvu omenja Anito med starimi starši v Gorici, njenega brata Nazarija pa med sorodniki v New Yorku."
+          }
+        },
+        {
+          "url": "https://arenadipola.com/articoli/28194",
+          "title": "Lacrime d’esilio · Mario Ziberna",
+          "by": "L’Arena di Pola",
+          "date": "1997",
+          "detail": {
+            "it": "Nel ricordo del marito Anita figura come maestra di scuola materna originaria di Albona. Il testo nomina anche Nazario a New York.",
+            "en": "The obituary for Anita’s husband identifies her as a nursery-school teacher from Labin. It also mentions Nazario in New York.",
+            "sl": "V osmrtnici za možem je Anita navedena kot vzgojiteljica iz Labina. Omenjen je tudi Nazario v New Yorku."
+          }
+        },
+        {
+          "url": "https://www.ilgoriziano.it/articolo/muore-89-anni-anita-glavicich-mamma-sindaco-gorizia-2-luglio-2022",
+          "title": "Muore a 89 anni la mamma del sindaco di Gorizia, Anita Glavicich",
+          "by": "Timothy Dissegna · Il Goriziano",
+          "date": "02.07.2022",
+          "detail": {
+            "it": "La cronaca locale ricorda più generazioni di bambini cui Anita insegnò. Il passo citato sulla fuga proviene dal racconto raccolto dall’ANVGD.",
+            "en": "The local report remembers the generations of children Anita taught. Its quotation about her departure is taken from the account collected by the ANVGD.",
+            "sl": "Lokalni časopis se spominja več generacij otrok, ki jim je bila Anita vzgojiteljica. Odlomek o begu je povzet po pričevanju, ki ga je zabeležilo društvo ANVGD."
+          }
+        },
+        {
+          "url": "https://www.anvgd.it/gorizia-pranzo-sociale-interregionale-dellanvgd/",
+          "title": "Gorizia, pranzo sociale interregionale dell’ANVGD",
+          "by": "Elio Varutti · ANVGD",
+          "date": "2021",
+          "detail": {
+            "it": "Il resoconto della presentazione del volume del 2019 su Campagnuzza cita Anita fra le persone delle quali Francesca Santoro ha raccolto la testimonianza.",
+            "en": "This account of the presentation of the 2019 book about Campagnuzza lists Anita among the people whose testimony Francesca Santoro collected.",
+            "sl": "Poročilo s predstavitve knjige o naselju Campagnuzza iz leta 2019 med ljudmi, katerih spomine je zbrala Francesca Santoro, omenja Anito."
+          }
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Ottobre o novembre 1957?",
+          "en": "October or November 1957?",
+          "sl": "Oktobra ali novembra 1957?"
+        },
+        "body": {
+          "it": "Nel testo raccolto dall’ANVGD Anita colloca la fine del soggiorno americano in novembre, poi ricorda la traversata di ritorno in ottobre. Per questo la scheda indica l’autunno. L’annuncio del 1988 documenta dove vivevano allora i familiari. Il porto e la data di sbarco del 1957 restano da verificare su un documento di viaggio.",
+          "en": "In her published testimony Anita dated the end of her American stay to November, then placed the return crossing in October. This account therefore gives the season. The 1988 announcement establishes where the relatives lived at that later date. A travel record would be needed to establish the port and date of arrival in 1957.",
+          "sl": "V objavljenem pričevanju je Anita konec bivanja v ZDA postavila v november, povratno plovbo pa v oktober. Zato je tu navedena jesen. Oznanilo iz leta 1988 priča o takratnih bivališčih sorodnikov. Datum in pristanišče prihoda leta 1957 bi lahko potrdila potna listina."
+        },
+        "sourceUrl": "https://www.anvgd.it/lutto-nel-comitato-di-gorizia-dellanvgd-per-la-famiglia-ziberna/"
+      }
     }
   ],
   "image": {

@@ -199,6 +199,10 @@ def build():
             plate={**{field:photo[field] for field in ("src","width","height","url")},"title":title,"alt":line(photo["alt"]),"caption":caption,"credit":credit,"sourceId":source,"nativeZoom":True}
             if record.get("licenseUrl"): plate["license"]={"label":record["license"],"url":record["licenseUrl"]}
             illustrations[key]=plate
+            for person_id in photo.get("forPeople", []):
+                if person_id not in {p["id"] for p in d.get("people", [])}:
+                    raise ValueError(f'Unknown person for {key}: {person_id}')
+                people[person_id]["plateId"] = key
             href=f'studi/{slug}/index.html'+('#'+chapter if chapter else '')
             gallery.append({"id":record["id"],"title":title,"date":record["date"],"plates":[key],"sourceId":source,"topic":record["topic"],"note":line(record["note"]),"related":[{"href":href,"label":line(section_title)}],"rightsNote":line(record["rights"])})
         path = SITE/"studi"/slug/"index.html"
