@@ -43,7 +43,7 @@ function sourceList(ids) {
   return ids.map(id => {
     const source = sources[id];
     if (!source) throw new Error("Missing story reference " + id);
-    return `<li><a translate="no" href="${escapeHtml(source.url)}">${escapeHtml(source.title)}</a> · ${escapeHtml(source.by)} · ${escapeHtml(source.date)}</li>`;
+    return `<li><a translate="no" href="${escapeHtml(source.url)}">${escapeHtml(source.title)}</a> · <span translate="no">${escapeHtml(source.by)}</span> · <span>${escapeHtml(source.date)}</span></li>`;
   }).join("\n");
 }
 

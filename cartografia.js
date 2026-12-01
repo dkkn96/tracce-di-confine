@@ -203,6 +203,14 @@ function showMapDetail(id) {
     escapeText(detail.caption) + '</figcaption></figure>';
 }
 
+// Keep long bilingual names in the index and accessible label. The map uses the
+// local form when the pair would cover a neighbouring point.
+function mapPlaceLabel(label) {
+  const full = window.atlasEdition?.t(label) || label;
+  const compact = document.documentElement.lang === "en" && full.length > 18 ? full.split(" / ")[0] : full;
+  return '<span translate="no" class="map-label-copy">' + escapeText(compact) + '</span>';
+}
+
 function satelliteLabels(focus) {
   const narrow = window.matchMedia("(max-width:850px)").matches;
   const lines = satelliteMap.spots.map(spot => {
@@ -217,7 +225,7 @@ function satelliteLabels(focus) {
     return '<span class="map-dot" aria-hidden="true" style="left:' + point.x + '%;top:' + point.y + '%"></span>' +
     '<a class="map-place-name align-' + label.align + (focus === spot.id ? ' is-selected' : '') +
     '" style="left:' + label.lx + '%;top:' + label.ly + '%;min-height:' + (narrow ? '24px' : '38px') + '" href="#luoghi/' + spot.id +
-    '" aria-label="' + escapeText(spot.ariaLabel || places[spot.id]?.name || storyPlaces[spot.id]?.label || spot.label) + '">' + spot.label + '</a>';
+    '" aria-label="' + escapeText(spot.ariaLabel || places[spot.id]?.name || storyPlaces[spot.id]?.label || spot.label) + '">' + mapPlaceLabel(spot.label) + '</a>';
   }).join("");
   return '<svg class="map-leaders" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">' +
     lines + '</svg>' + names;

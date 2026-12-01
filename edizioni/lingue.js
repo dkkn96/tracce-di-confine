@@ -12,8 +12,22 @@
   const storyCount = n => lang === "en" ? (n === 1 ? "story" : "stories") : slStories(n);
   const translated = text => Object.hasOwn(words, text) ? words[text] : text;
 
-  function t(value) {
-    if (!localised || typeof value !== "string") return value;
+  const nameData = window.ATLAS_PLACE_NAMES || {rules:{},labels:{}};
+  const literal = word => word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const alternatives = Object.keys(nameData.rules).sort((a,b)=>b.length-a.length)
+    .map(word=>word.split(" / ").map(literal).join("\\s*/\\s*")).join("|");
+  const namePattern = alternatives && new RegExp(
+    "«[^«»\\n]*»|“[^“”\\n]*”|(?<![\\p{L}\\p{N}_])(?:" + alternatives + ")(?![\\p{L}\\p{N}_])", "gu");
+  function placeNames(value) {
+    if (!namePattern || typeof value !== "string") return value;
+    const label = value.trim();
+    if (Object.hasOwn(nameData.labels,label)) return value.replace(label,()=>nameData.labels[label]);
+    return value.replace(namePattern, match => nameData.rules[match.replace(/\s*\/\s*/gu," / ")] ?? match);
+  }
+
+  function t(value, preserveNames=false) {
+    if (typeof value !== "string") return value;
+    if (!localised) return preserveNames ? value : placeNames(value);
     const text = norm(value);
     if (!text) return value;
     let m, result;
@@ -59,7 +73,8 @@
     } else {
       result = translated(text);
     }
-    return value.slice(0, value.indexOf(value.trimStart())) + result + value.slice(value.trimEnd().length);
+    const rendered = preserveNames || /^Fonte \d+\. /u.test(text) ? result : placeNames(result);
+    return value.slice(0, value.indexOf(value.trimStart())) + rendered + value.slice(value.trimEnd().length);
   }
 
   const protectedTag = "script,style,code,blockquote,[translate=no],.edition-switch,[lang]:not(html)";
@@ -69,7 +84,7 @@
   function translateNode(node) {
     if (node.nodeType === Node.TEXT_NODE) {
       if (!node.parentElement || node.parentElement.closest(protectedTag) || textSeen.get(node) === node.data) return;
-      const value = t(node.data);
+      const value = t(node.data,Boolean(node.parentElement.closest("[data-original-names]")));
       if (value !== node.data) node.data = value;
       textSeen.set(node,value);
       return;
@@ -79,14 +94,14 @@
     for (const attr of translatedAttrs) {
       const original = node.getAttribute(attr);
       if (!original || previous[attr] === original) continue;
-      const value = t(original);
+      const value = t(original,Boolean(node.closest("[data-original-names]")));
       if (original !== value) node.setAttribute(attr,value);
       previous[attr] = value;
     }
     attrSeen.set(node,previous);
   }
   function apply(root) {
-    if (!localised || !root) return;
+    if (!root) return;
     translateNode(root);
     if (root.nodeType !== Node.ELEMENT_NODE) return;
     const tree = document.createTreeWalker(root,NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT,{
@@ -148,12 +163,15 @@
     }
     groups.forEach(walk);
   }
-  window.atlasEdition = {lang,t,apply,asset,prepareMedia,updateSwitch};
+  const searchKey = value => String(value).normalize("NFD").replace(/\p{M}/gu,"").trim().toLowerCase();
+  const placeAliases = new Map((nameData.search || []).flatMap(forms=>forms.map(form=>[searchKey(form),forms])));
+  const searchForms = query => placeAliases.get(searchKey(query)) || [query];
+  window.atlasEdition = {lang,t,apply,asset,prepareMedia,updateSwitch,searchForms};
   updateSwitch();
   enableNameSearch();
   window.addEventListener("hashchange",updateSwitch);
   window.addEventListener("pageshow",updateSwitch);
-  if (localised) {
+  {
     const observer = new MutationObserver(records => {
       for (const record of records) {
         if (record.type === "childList") record.addedNodes.forEach(apply);

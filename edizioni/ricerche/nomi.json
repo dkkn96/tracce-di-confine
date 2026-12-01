@@ -6,9 +6,9 @@
     "sl": "Imenoslovje krajev"
   },
   "intro": {
-    "it": "La carta e le testimonianze usano nomi formati in tempi e lingue diversi. Le forme sono trascritte dalle fonti citate: da sole non indicano ufficialità, diffusione o prevalenza storica. Alcuni punti individuano un edificio o un sito memoriale, mentre il nome storico di un’isola o di un’area può riferirsi a uno spazio molto più ampio. Gorizia e Nova Gorica sono città distinte.",
-    "en": "The map and testimonies use names formed in different periods and languages. The forms are transcribed from the cited sources; by themselves, they do not establish official status, prevalence or historical predominance. Some map points mark a building or memorial site, while a historical island or area name may refer to a much wider space. Gorizia and Nova Gorica are distinct cities.",
-    "sl": "Zemljevid in pričevanja uporabljajo imena, nastala v različnih obdobjih in jezikih. Oblike so prepisane iz navedenih virov; same po sebi ne dokazujejo uradnega statusa, razširjenosti ali zgodovinske prevlade. Nekatere točke označujejo stavbo ali spominsko območje, zgodovinsko ime otoka ali pokrajine pa lahko zajema precej širši prostor. Gorica in Nova Gorica sta različni mesti."
+    "it": "Cerca un luogo con il nome che trovi in una lettera, su una carta o in un registro. Le schede dell’atlante usano le forme italiane in questa edizione, quelle slovene nell’edizione slovena e spesso entrambe in inglese. Qui puoi confrontare le grafie dei documenti e capire che cosa indicavano all’epoca. A Gorizia e ad Arbe il punto sulla carta richiede una distinzione in più.",
+    "en": "Search with the name you find in a letter, on a map or in a register. The English atlas often gives two names for a place. Its Italian and Slovenian editions use the names customary in those languages. This gazetteer preserves the spellings found in documents and explains what they referred to. The entries for Gorizia and Rab also distinguish between neighbouring places.",
+    "sl": "Kraj poiščite z imenom, ki ste ga prebrali v pismu, na zemljevidu ali v registru. V tej izdaji atlas uporablja slovenska krajevna imena, italijanska izdaja uporablja italijanska, angleška pa pogosto navaja dve obliki. Tu lahko primerjate zapise v dokumentih in ugotovite, kateri kraj je posamezno ime označevalo. Pri Gorici in Rabu sta posebej navedena tudi sosednja kraja."
   },
   "image": {
     "src": "assets/trieste-1959-golfo.webp",
@@ -60,6 +60,52 @@
         {
           "title": "GO2025: The City Yet to Become",
           "url": "https://culture.gov.si/en/GO2025_The_City_Yet_to_Become"
+        },
+        {
+          "title": "Denominazioni italiane e slovene dei comuni",
+          "url": "https://archiviodistatogorizia.cultura.gov.it/wp-content/uploads/2023/08/Tabella-di-corrispondenza-delle-localita.pdf",
+          "by": "Archivio di Stato di Gorizia",
+          "detail": {
+            "it": "La tabella di corrispondenza riporta Nuova Gorizia e Nova Gorica per la città costruita sul lato jugoslavo.",
+            "en": "The archival concordance records Nuova Gorizia and Nova Gorica for the city built on the Yugoslav side.",
+            "sl": "Arhivska tabela navaja imeni Nuova Gorizia in Nova Gorica za mesto, zgrajeno na jugoslovanski strani."
+          }
+        }
+      ],
+      "formGroups": [
+        {
+          "label": {
+            "it": "La città storica",
+            "en": "The historic city",
+            "sl": "Zgodovinsko mesto"
+          },
+          "forms": [
+            {
+              "lang": "it",
+              "name": "Gorizia"
+            },
+            {
+              "lang": "sl",
+              "name": "Gorica"
+            }
+          ]
+        },
+        {
+          "label": {
+            "it": "La città costruita dopo il 1947",
+            "en": "The city built after 1947",
+            "sl": "Mesto, zgrajeno po letu 1947"
+          },
+          "forms": [
+            {
+              "lang": "it",
+              "name": "Nuova Gorizia"
+            },
+            {
+              "lang": "sl",
+              "name": "Nova Gorica"
+            }
+          ]
         }
       ]
     },
@@ -271,6 +317,10 @@
         {
           "lang": "it",
           "name": "Pola"
+        },
+        {
+          "lang": "sl",
+          "name": "Pulj"
         }
       ],
       "note": {
@@ -290,6 +340,16 @@
         {
           "title": "Trattato di pace fra l’Italia e le Potenze Alleate ed Associate, articolo 3",
           "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=047U1430&art.dataPubblicazioneGazzetta=1947-12-24&art.flagTipoArticolo=2&art.idArticolo=3&art.idGruppo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1"
+        },
+        {
+          "title": "Slovenski eksonimi",
+          "url": "https://giam.zrc-sazu.si/sl/zbirka/zemljepisna-imena",
+          "by": "Geografski inštitut Antona Melika ZRC SAZU",
+          "detail": {
+            "it": "Il repertorio sloveno permette di distinguere gli esonimi dalle forme ufficiali croate.",
+            "en": "The Slovenian register distinguishes exonyms from official Croatian forms.",
+            "sl": "Zbirka ločuje slovenske eksonime od uradnih hrvaških imen."
+          }
         }
       ]
     },
@@ -366,6 +426,42 @@
         {
           "title": "Svečano obilježena 81. obljetnica oslobođenja Koncentracijskog logora Kampor",
           "url": "https://www.rab.hr/uncategorized/svecano-obiljezena-81-obljetnica-oslobodenja-koncentracijskog-logora-kampor/"
+        }
+      ],
+      "formGroups": [
+        {
+          "label": {
+            "it": "Isola e capoluogo",
+            "en": "Island and principal town",
+            "sl": "Otok in osrednje mesto"
+          },
+          "forms": [
+            {
+              "lang": "it",
+              "name": "Arbe"
+            },
+            {
+              "lang": "hr",
+              "name": "Rab"
+            }
+          ]
+        },
+        {
+          "label": {
+            "it": "Località del campo",
+            "en": "Site of the camp",
+            "sl": "Kraj taborišča"
+          },
+          "forms": [
+            {
+              "lang": "hr",
+              "name": "Kampor"
+            },
+            {
+              "lang": "it",
+              "name": "Campora"
+            }
+          ]
         }
       ]
     },

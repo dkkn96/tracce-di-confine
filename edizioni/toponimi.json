@@ -1,0 +1,607 @@
+{
+  "places": [
+    {
+      "it": "Gorizia",
+      "sl": "Gorica",
+      "en": "Gorizia / Gorica",
+      "forms": [
+        "Gorizia",
+        "Gorica"
+      ]
+    },
+    {
+      "it": "Nuova Gorizia",
+      "sl": "Nova Gorica",
+      "en": "Nova Gorica",
+      "forms": [
+        "Nuova Gorizia",
+        "Nova Gorica"
+      ]
+    },
+    {
+      "it": "Trieste",
+      "sl": "Trst",
+      "en": "Trieste / Trst",
+      "forms": [
+        "Trieste",
+        "Trst",
+        "Triest"
+      ]
+    },
+    {
+      "it": "Monfalcone",
+      "sl": "Tržič",
+      "en": "Monfalcone / Tržič",
+      "forms": [
+        "Monfalcone",
+        "Tržič"
+      ]
+    },
+    {
+      "it": "Capodistria",
+      "sl": "Koper",
+      "en": "Koper / Capodistria",
+      "forms": [
+        "Capodistria",
+        "Koper"
+      ]
+    },
+    {
+      "it": "Isola",
+      "sl": "Izola",
+      "en": "Izola / Isola",
+      "forms": [
+        "Isola",
+        "Izola"
+      ]
+    },
+    {
+      "it": "Pirano",
+      "sl": "Piran",
+      "en": "Piran / Pirano",
+      "forms": [
+        "Pirano",
+        "Piran"
+      ]
+    },
+    {
+      "it": "Portorose",
+      "sl": "Portorož",
+      "en": "Portorož / Portorose",
+      "forms": [
+        "Portorose",
+        "Portorož"
+      ]
+    },
+    {
+      "it": "Pola",
+      "sl": "Pulj",
+      "en": "Pula / Pola",
+      "forms": [
+        "Pola",
+        "Pulj",
+        "Pula"
+      ]
+    },
+    {
+      "it": "Fiume",
+      "sl": "Reka",
+      "en": "Rijeka / Fiume",
+      "forms": [
+        "Fiume",
+        "Reka",
+        "Rijeka"
+      ]
+    },
+    {
+      "it": "Abbazia",
+      "sl": "Opatija",
+      "en": "Opatija / Abbazia",
+      "forms": [
+        "Abbazia",
+        "Opatija"
+      ]
+    },
+    {
+      "it": "Santa Domenica di Visinada",
+      "sl": "Labinci",
+      "en": "Labinci / Santa Domenica di Visinada",
+      "forms": [
+        "Santa Domenica di Visinada",
+        "Labinci",
+        "Sveta Nedelja pri Vižinadi"
+      ]
+    },
+    {
+      "it": "Visinada",
+      "sl": "Vižinada",
+      "en": "Vižinada / Visinada",
+      "forms": [
+        "Visinada",
+        "Vižinada"
+      ]
+    },
+    {
+      "it": "Pisino",
+      "sl": "Pazin",
+      "en": "Pazin / Pisino",
+      "forms": [
+        "Pisino",
+        "Pazin"
+      ]
+    },
+    {
+      "it": "Pedena",
+      "sl": "Pićan",
+      "en": "Pićan / Pedena",
+      "forms": [
+        "Pedena",
+        "Pićan"
+      ]
+    },
+    {
+      "it": "Albona",
+      "sl": "Labin",
+      "en": "Labin / Albona",
+      "forms": [
+        "Albona",
+        "Labin"
+      ]
+    },
+    {
+      "it": "Arbe",
+      "sl": "Rab",
+      "en": "Rab / Arbe",
+      "forms": [
+        "Arbe",
+        "Rab"
+      ]
+    },
+    {
+      "it": "Campora",
+      "sl": "Kampor",
+      "en": "Kampor / Campora",
+      "forms": [
+        "Campora",
+        "Kampor"
+      ]
+    },
+    {
+      "it": "Zara",
+      "sl": "Zadar",
+      "en": "Zadar / Zara",
+      "forms": [
+        "Zara",
+        "Zadar"
+      ]
+    },
+    {
+      "it": "Spalato",
+      "sl": "Split",
+      "en": "Split / Spalato",
+      "forms": [
+        "Spalato",
+        "Split"
+      ]
+    },
+    {
+      "it": "Lippa di Elsane",
+      "sl": "Lipa",
+      "en": "Lipa / Lippa di Elsane",
+      "forms": [
+        "Lippa di Elsane",
+        "Lipa",
+        "Lippa"
+      ]
+    },
+    {
+      "it": "Parenzo",
+      "sl": "Poreč",
+      "en": "Poreč / Parenzo",
+      "forms": [
+        "Parenzo",
+        "Poreč"
+      ]
+    },
+    {
+      "it": "Vermo",
+      "sl": "Beram",
+      "en": "Beram / Vermo",
+      "forms": [
+        "Vermo",
+        "Beram"
+      ]
+    },
+    {
+      "it": "Rovigno",
+      "sl": "Rovinj",
+      "en": "Rovinj / Rovigno",
+      "forms": [
+        "Rovigno",
+        "Rovinj"
+      ]
+    },
+    {
+      "it": "Antignana",
+      "sl": "Tinjan",
+      "en": "Tinjan / Antignana",
+      "forms": [
+        "Antignana",
+        "Tinjan"
+      ]
+    },
+    {
+      "it": "Buie",
+      "sl": "Buje",
+      "en": "Buje / Buie",
+      "forms": [
+        "Buie",
+        "Buje"
+      ]
+    },
+    {
+      "it": "Arsia",
+      "sl": "Raša",
+      "en": "Raša / Arsia",
+      "forms": [
+        "Arsia",
+        "Raša",
+        "Arsija"
+      ]
+    },
+    {
+      "it": "Pinguente",
+      "sl": "Buzet",
+      "en": "Buzet / Pinguente",
+      "forms": [
+        "Pinguente",
+        "Buzet"
+      ]
+    },
+    {
+      "it": "Veglia",
+      "sl": "Krk",
+      "en": "Krk / Veglia",
+      "forms": [
+        "Veglia",
+        "Krk"
+      ]
+    },
+    {
+      "it": "Lussinpiccolo",
+      "sl": "Mali Lošinj",
+      "en": "Mali Lošinj / Lussinpiccolo",
+      "forms": [
+        "Lussinpiccolo",
+        "Mali Lošinj"
+      ]
+    },
+    {
+      "it": "Tolmino",
+      "sl": "Tolmin",
+      "en": "Tolmin / Tolmino",
+      "forms": [
+        "Tolmino",
+        "Tolmin"
+      ]
+    },
+    {
+      "it": "Aidussina",
+      "sl": "Ajdovščina",
+      "en": "Ajdovščina / Aidussina",
+      "forms": [
+        "Aidussina",
+        "Ajdovščina"
+      ]
+    },
+    {
+      "it": "Basovizza",
+      "sl": "Bazovica",
+      "en": "Basovizza / Bazovica",
+      "forms": [
+        "Basovizza",
+        "Bazovica"
+      ]
+    },
+    {
+      "it": "Marcottini",
+      "sl": "Poljane",
+      "en": "Marcottini / Poljane",
+      "forms": [
+        "Marcottini",
+        "Poljane"
+      ]
+    },
+    {
+      "it": "Salcano",
+      "sl": "Solkan",
+      "en": "Solkan / Salcano",
+      "forms": [
+        "Salcano",
+        "Solkan"
+      ]
+    },
+    {
+      "it": "Valvociana",
+      "sl": "Volčja Draga",
+      "en": "Volčja Draga / Valvociana",
+      "forms": [
+        "Valvociana",
+        "Volčja Draga"
+      ]
+    },
+    {
+      "it": "Valmazzinghi",
+      "sl": "Koromačno",
+      "en": "Koromačno / Valmazzinghi",
+      "forms": [
+        "Valmazzinghi",
+        "Koromačno"
+      ]
+    },
+    {
+      "it": "Santa Marina di Albona",
+      "sl": "Sveta Marina",
+      "en": "Sveta Marina / Santa Marina di Albona",
+      "forms": [
+        "Santa Marina di Albona",
+        "Sveta Marina"
+      ]
+    },
+    {
+      "it": "Lubiana",
+      "sl": "Ljubljana",
+      "en": "Ljubljana",
+      "forms": [
+        "Lubiana",
+        "Ljubljana"
+      ]
+    },
+    {
+      "it": "Postumia",
+      "sl": "Postojna",
+      "en": "Postojna",
+      "forms": [
+        "Postumia",
+        "Postojna"
+      ]
+    },
+    {
+      "it": "Caporetto",
+      "sl": "Kobarid",
+      "en": "Kobarid / Caporetto",
+      "forms": [
+        "Caporetto",
+        "Kobarid"
+      ]
+    },
+    {
+      "it": "Muggia",
+      "sl": "Milje",
+      "en": "Muggia / Milje",
+      "forms": [
+        "Muggia",
+        "Milje"
+      ]
+    },
+    {
+      "it": "Duino",
+      "sl": "Devin",
+      "en": "Duino / Devin",
+      "forms": [
+        "Duino",
+        "Devin"
+      ]
+    },
+    {
+      "it": "Aurisina",
+      "sl": "Nabrežina",
+      "en": "Aurisina / Nabrežina",
+      "forms": [
+        "Aurisina",
+        "Nabrežina"
+      ]
+    },
+    {
+      "it": "Doberdò del Lago",
+      "sl": "Doberdob",
+      "en": "Doberdò del Lago / Doberdob",
+      "forms": [
+        "Doberdò del Lago",
+        "Doberdob"
+      ]
+    },
+    {
+      "it": "Vipacco",
+      "sl": "Vipava",
+      "en": "Vipava / Vipacco",
+      "forms": [
+        "Vipacco",
+        "Vipava"
+      ]
+    },
+    {
+      "it": "Comeno",
+      "sl": "Komen",
+      "en": "Komen / Comeno",
+      "forms": [
+        "Comeno",
+        "Komen"
+      ]
+    },
+    {
+      "it": "Zagabria",
+      "sl": "Zagreb",
+      "en": "Zagreb",
+      "forms": [
+        "Zagabria",
+        "Zagreb"
+      ]
+    },
+    {
+      "it": "Belgrado",
+      "sl": "Beograd",
+      "en": "Belgrade",
+      "forms": [
+        "Belgrado",
+        "Beograd",
+        "Belgrade"
+      ]
+    },
+    {
+      "it": "Ragusa di Dalmazia",
+      "sl": "Dubrovnik",
+      "en": "Dubrovnik",
+      "forms": [
+        "Ragusa di Dalmazia",
+        "Dubrovnik"
+      ]
+    },
+    {
+      "it": "Sebenico",
+      "sl": "Šibenik",
+      "en": "Šibenik",
+      "forms": [
+        "Sebenico",
+        "Šibenik"
+      ]
+    },
+    {
+      "it": "Venezia",
+      "sl": "Benetke",
+      "en": "Venice",
+      "forms": [
+        "Venezia",
+        "Benetke",
+        "Venice"
+      ]
+    },
+    {
+      "it": "Vienna",
+      "sl": "Dunaj",
+      "en": "Vienna",
+      "forms": [
+        "Vienna",
+        "Dunaj",
+        "Wien"
+      ]
+    },
+    {
+      "it": "Udine",
+      "sl": "Videm",
+      "en": "Udine",
+      "forms": [
+        "Udine",
+        "Videm"
+      ]
+    },
+    {
+      "it": "Gonars",
+      "sl": "Gonars",
+      "en": "Gonars",
+      "forms": [
+        "Gonars"
+      ]
+    },
+    {
+      "it": "Borovnica",
+      "sl": "Borovnica",
+      "en": "Borovnica",
+      "forms": [
+        "Borovnica"
+      ]
+    }
+  ],
+  "protected": [
+    "L’Arena di Pola",
+    "L’Arena di Fiume",
+    "Arena di Pola",
+    "La Voce del Popolo",
+    "Il Piccolo di Trieste",
+    "Gazzetta di Fiume",
+    "La Vedetta d’Italia",
+    "Società di Studi Fiumani",
+    "Istria e Dalmazia",
+    "Istituto regionale per la storia della Resistenza e dell’età contemporanea nel Friuli Venezia Giulia",
+    "Venezia Giulia",
+    "Litorale austro-illirico",
+    "Friuli Venezia Giulia",
+    "Friuli-Venezia Giulia",
+    "Friuli Venezia Julia",
+    "GO! 2025",
+    "Muzej novejše in sodobne zgodovine Slovenije",
+    "Slovenska akademija znanosti in umetnosti",
+    "Goriški muzej",
+    "Museo della Civiltà Istriana, Fiumana e Dalmata",
+    "Archivio di Stato di Trieste",
+    "Archivio di Stato di Gorizia",
+    "Archivio di Stato di Venezia",
+    "Biblioteca civica Attilio Hortis di Trieste",
+    "Biblioteca civica di Trieste",
+    "Museo Revoltella",
+    "Muzej grada Rijeke",
+    "Državni arhiv u Rijeci",
+    "Državni arhiv u Pazinu",
+    "Gradska knjižnica Zadar",
+    "Istituto regionale per la cultura istriano-fiumano-dalmata",
+    "Il lavoro dei fanciulli nelle zolfare della Sicilia",
+    "Distretto culturale del Monfalconese",
+    "via Pola",
+    "Via Pola",
+    "via Trieste",
+    "Via Trieste",
+    "via Gorizia",
+    "Via Gorizia",
+    "Via Fiume",
+    "via Fiume",
+    "via Zara",
+    "Via Zara",
+    "Golfo di Venezia",
+    "Nova Gorica 2025",
+    "Rijeka Crnojevića"
+  ],
+  "phrases": {
+    "it": {
+      "Santa Domenica di Visinada, oggi Labinci. Il nome storico distingue la località da Visinada, oggi Vižinada.": "Santa Domenica di Visinada, una località distinta dalla vicina Visinada.",
+      "Santa Domenica di Visinada, oggi Labinci": "Santa Domenica di Visinada",
+      "Piedimonte del Calvario (Podgora)": "Piedimonte del Calvario",
+      "Gorizia e Podgora": "Gorizia e Piedimonte del Calvario"
+    },
+    "sl": {
+      "Gorizia / Gorica e Nova Gorica": "Gorica in Nova Gorica",
+      "Lipa · museo": "Lipa · muzej",
+      "Trst / Trst": "Trst",
+      "v Puli": "v Pulju",
+      "iz Pule": "iz Pulja",
+      "v Pulo": "v Pulj",
+      "blizu Pule": "blizu Pulja",
+      "iz Rijeke": "z Reke",
+      "v Rijeki": "na Reki",
+      "v Reki": "na Reki",
+      "v Rijeko": "na Reko",
+      "iz Reke": "z Reke",
+      "Reki / Rijeki": "Reki",
+      "Reka / Grad Rijeka": "Reka",
+      "Pulja / Pole": "Pulja",
+      "Arsije / Raše": "Raše",
+      "Pazina / Pisina": "Pazina",
+      "Gorico / Gorizio": "Gorico",
+      "Pićan / Pedeno": "Pićan",
+      "Pula / Pola": "Pulj",
+      "Rijeke": "Reke",
+      "Rijeki": "Reki",
+      "Rijeko": "Reko",
+      "Puli": "Pulju",
+      "Pulo": "Pulj",
+      "Pule": "Pulja",
+      "Mesto Zadar / Zara": "Mesto Zadar",
+      "v kraju Santa Domenica di Visinada, danes Labinci": "v Labincih",
+      "iz kraja Santa Domenica di Visinada, danes Labinci. Zgodovinsko ime kraj loči od Vižinade, danes Vižinada.": "iz Labincev, kraja v bližini Vižinade.",
+      "Trst, Koper in Isola": "Trst, Koper in Izola"
+    },
+    "en": {
+      "Gorizia / Gorica e Nova Gorica": "Gorizia / Gorica and Nova Gorica",
+      "Lipa · museo": "Lipa / Lippa di Elsane · museum"
+    }
+  }
+}

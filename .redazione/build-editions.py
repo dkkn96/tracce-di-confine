@@ -10,8 +10,10 @@ from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 
 from lxml import etree, html
+from place_names import PlaceNames
 
 SITE = Path(__file__).resolve().parents[1]
+NAMES = PlaceNames(SITE)
 PUBLIC = 'https://dkkn96.github.io/tracce-di-confine/'
 LANGS = {'it':'Italiano', 'sl':'Slovenščina', 'en':'English'}
 FOOTER = {
@@ -98,6 +100,12 @@ def build_table(lang, incoming):
     if incoming and (incoming/'retired.json').is_file():
         for key in read_json(incoming/'retired.json'): table.pop(norm(key),None)
     table={key:value for key,value in table.items() if not CODE_FRAGMENT.match(key)}
+    # Some Italian static pages are also build inputs. Keep their edited Italian
+    # place names usable as translation keys on the next build.
+    for key, value in tuple(table.items()):
+        updated = NAMES.apply(key, 'it')
+        if updated != key:
+            table.setdefault(updated, value)
     # Source titles are searchable and reusable as they appear in library catalogues.
     raw = json.dumps(dict(sorted(table.items())),ensure_ascii=False,indent=1)
     path.write_text('window.ATLAS_TRANSLATIONS = '+raw+';\n',encoding='utf-8')
@@ -141,6 +149,8 @@ def prepare(source,lang,page,base):
     if lang!='it':
         name=f'edizioni/testi-{lang}.js'
         head+=f'<script data-editions defer src="{relative(name,locbase)}?v={version(name)}"></script>\n'
+    name=f'edizioni/nomi-{lang}.js'
+    head+=f'<script data-editions defer src="{relative(name,locbase)}?v={version(name)}"></script>\n'
     name='edizioni/lingue.js'
     head+=f'<script data-editions defer src="{relative(name,locbase)}?v={version(name)}"></script>\n'
     first=re.search(r'<script\b|</head>',source)
@@ -163,26 +173,30 @@ def prepare(source,lang,page,base):
 def localized(source,lang,page,base,table):
     doc=html.fromstring(source,parser=html.HTMLParser(encoding='utf-8'))
     doc.set('lang',lang)
-    locbase=posixpath.join(lang,base)
-    def visit(node,parent_protected=False):
+    locbase=posixpath.join('' if lang=='it' else lang,base)
+    def render(value, preserve_names=False):
+        edited = translated(value,table) if lang!='it' else value
+        return edited if preserve_names else NAMES.apply(edited,lang)
+    def visit(node,parent_protected=False,preserve_names=False):
         if not isinstance(node.tag,str): return
         tag=node.tag
         protected=parent_protected or tag in {'script','style','blockquote','code'} or node.get('translate')=='no' or (tag!='html' and 'lang' in node.attrib)
+        preserve_names = preserve_names or 'data-original-names' in node.attrib
         if not protected:
-            if node.text: node.text=translated(node.text,table)
+            if node.text: node.text=render(node.text,preserve_names)
             for attr in ATTRS:
-                if attr in node.attrib: node.set(attr,translated(node.get(attr),table))
+                if attr in node.attrib: node.set(attr,render(node.get(attr),preserve_names))
         for child in node:
-            visit(child,protected)
-            if not protected and child.tail: child.tail=translated(child.tail,table)
+            visit(child,protected,preserve_names)
+            if not protected and child.tail: child.tail=render(child.tail,preserve_names)
         if tag=='link' and node.get('rel')=='home': node.set('href',canonical(lang,'index.html'))
         if tag=='link' and node.get('rel')=='canonical': node.set('href',canonical(lang,page))
         if tag=='meta':
             field=node.get('property') or node.get('name')
-            if field=='og:locale': node.set('content',{'en':'en_GB','sl':'sl_SI'}[lang])
+            if field=='og:locale': node.set('content',{'it':'it_IT','en':'en_GB','sl':'sl_SI'}[lang])
             elif field=='og:url': node.set('content',canonical(lang,page))
-            elif field in {'description','og:description','og:title','og:image:alt','twitter:title','twitter:description'}: node.set('content',translated(node.get('content',''),table))
-        if 'data-editions' in node.attrib or 'data-page' in node.attrib or tag=='base': return
+            elif field in {'description','og:description','og:title','og:image:alt','twitter:title','twitter:description'}: node.set('content',render(node.get('content','')))
+        if lang=='it' or 'data-editions' in node.attrib or 'data-page' in node.attrib or tag=='base': return
         def asset(url):
             parts=urlsplit(url)
             if parts.scheme or parts.netloc or not parts.path or parts.path.startswith('/'): return url
@@ -201,11 +215,12 @@ def localized(source,lang,page,base,table):
     visit(doc)
     for nav in doc.xpath('//header[contains(concat(" ",normalize-space(@class)," ")," masthead " )]//nav'):
         for anchor in nav.xpath('./a[contains(@href,"video/index.html")]'):
-            anchor.text='Videoteka' if lang=='sl' else 'Videos'
+            anchor.text={'it':'Video','sl':'Videoteka','en':'Videos'}[lang]
     return '<!doctype html>\n'+etree.tostring(doc,method='html',encoding='unicode')+'\n'
 
 
 def build(incoming):
+    NAMES.publish(SITE)
     tables={l:build_table(l,incoming) for l in ('en','sl')}
     pages=sorted(p for p in SITE.rglob('index.html') if p.relative_to(SITE).parts[0] not in {'sl','en','.git'})
     for file in pages:
@@ -221,7 +236,7 @@ def build(incoming):
         for lang in LANGS:
             rendered=prepare(clean,lang,page,base)
             dest=SITE/edition_path(lang,page)
-            if lang!='it': rendered=localized(rendered,lang,page,base,tables[lang])
+            rendered=localized(rendered,lang,page,base,tables.get(lang,{}))
             dest.parent.mkdir(parents=True,exist_ok=True)
             dest.write_text(rendered,encoding='utf-8')
     print(f'{len(pages)} pages per edition; '+', '.join(f'{l}: {len(t)} entries' for l,t in tables.items()))

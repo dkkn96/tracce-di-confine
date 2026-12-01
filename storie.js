@@ -59,7 +59,7 @@ function storyMapLinks(selected, scale) {
     }
     points.push(`<span aria-hidden="true" data-story-dot="${id}" class="map-dot${active ? " active-dot" : ""}" style="left:${spot.x}%;top:${pointY}%"></span>${showLabel ? `
       <a id="story-point-${id}" class="map-place-name align-${labelPosition.align}${active ? " is-selected" : ""}" href="${href}"
-      style="left:${labelPosition.lx}%;top:${labelPosition.ly}%;${labelHeight ? `min-height:${labelHeight}px` : ""}" ${active ? 'aria-current="location"' : ""} aria-label="${escapeText(spot.label)}, esplora le storie">${escapeText(spot.label)}</a>` : ""}`);
+      style="left:${labelPosition.lx}%;top:${labelPosition.ly}%;${labelHeight ? `min-height:${labelHeight}px` : ""}" ${active ? 'aria-current="location"' : ""} aria-label="${escapeText(spot.label)}, esplora le storie">${mapPlaceLabel(spot.label)}</a>` : ""}`);
   }
   return `<svg class="map-leaders" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">${lines.join("")}</svg>${points.join("")}`;
 }
@@ -255,11 +255,13 @@ function fillPeopleHome(selected = "pola", scale = "adriatico", showAll = false)
   function filter() {
     peopleQuery = input.value;
     peopleEraFilter = era.value;
-    const words = foldStoryText(peopleQuery.trim()).split(/[^a-z0-9]+/).filter(Boolean);
-    const activeFilters = words.length > 0 || Boolean(peopleEraFilter);
+    const forms = window.atlasEdition?.searchForms(peopleQuery) || [peopleQuery];
+    const queries = forms.map(form=>foldStoryText(form).split(/[^a-z0-9]+/).filter(Boolean));
+    const activeFilters = queries[0].length > 0 || Boolean(peopleEraFilter);
     const matches = entries.filter(([,p]) => {
       const tokens = searchIndex.get(p);
-      return (!peopleEraFilter || p.eraId === peopleEraFilter) && words.every(word => tokens.some(token => token.startsWith(word)));
+      return (!peopleEraFilter || p.eraId === peopleEraFilter) &&
+        queries.some(words=>words.every(word=>tokens.some(token=>token.startsWith(word))));
     });
     const visible = showAllStories || activeFilters ? matches : matches.slice(0,6);
     count.textContent = matches.length === 0 ? "Nessuna storia trovata. Prova con un altro nome, luogo o periodo." :

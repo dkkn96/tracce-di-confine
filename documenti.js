@@ -247,7 +247,7 @@ function documentCollectionPage(id,pageNumber=1,previousRoute="") {
       <p class="document-detail-note">${escapeText(item.note)}</p><div class="document-detail-related">${storyLinks}</div>${controls}</header>
       <div class="document-detail-view" id="document-detail-view">${plateFigure(plateId)}${pageCount}</div>
       ${pdf ? `<div class="document-pdf-wrap">${pdf}</div>` : ""}
-      <details class="reading-detail document-provenance"><summary><span>Provenienza e riuso</span>${icon("plus")}</summary><div><dl><dt>Autore o ente</dt><dd>${escapeText(source.by)}</dd><dt>Data</dt><dd>${escapeText(source.date)}</dd><dt>Provenienza</dt><dd>${escapeText(source.origin)}</dd><dt>Diritti</dt><dd>${escapeText(item.rightsNote)}</dd></dl><div class="record-links">${externalLink(source.url,source.link)}${plates[plateId].license ? externalLink(plates[plateId].license.url,plates[plateId].license.label) : ""}</div></div></details>
+      <details class="reading-detail document-provenance"><summary><span>Provenienza e riuso</span>${icon("plus")}</summary><div><dl><dt>Autore o ente</dt><dd translate="no">${escapeText(source.by)}</dd><dt>Data</dt><dd>${escapeText(source.date)}</dd><dt>Provenienza</dt><dd>${escapeText(source.origin)}</dd><dt>Diritti</dt><dd>${escapeText(item.rightsNote)}</dd></dl><div class="record-links">${externalLink(source.url,source.link)}${plates[plateId].license ? externalLink(plates[plateId].license.url,plates[plateId].license.label) : ""}</div></div></details>
       <nav class="document-detail-nav" aria-label="Altri documenti"><a class="text-action" href="#documenti">Tutti i documenti ${icon("right")}</a><a class="text-action" href="#fonti">Fonti e bibliografia ${icon("right")}</a></nav>
     </article></div>`;
   return target;

@@ -409,7 +409,9 @@ const researchConnections = {
 const researchPlaceNames = {
   "gorizia": [
     "Gorizia",
-    "Gorica"
+    "Gorica",
+    "Nuova Gorizia",
+    "Nova Gorica"
   ],
   "borovnica": [
     "Borovnica"
@@ -440,7 +442,8 @@ const researchPlaceNames = {
   ],
   "pola": [
     "Pula",
-    "Pola"
+    "Pola",
+    "Pulj"
   ],
   "fiume": [
     "Rijeka",
@@ -1689,6 +1692,14 @@ const researchDocuments = [
     "origin": "La voce riguarda Gorizia/Gorica, città sul lato italiano. Nova Gorica è un’altra città, costruita sul lato jugoslavo dopo che il confine del 1947 lasciò la stazione della Transalpina oltre la linea. Oggi le due amministrazioni collaborano sul piazzale europeo e in progetti transfrontalieri: Nova Gorica non è una variante del nome Gorizia.",
     "link": "Apri la fonte"
   },
+  "ricerca-853c1bf4d22d0e": {
+    "title": "Denominazioni italiane e slovene dei comuni",
+    "url": "https://archiviodistatogorizia.cultura.gov.it/wp-content/uploads/2023/08/Tabella-di-corrispondenza-delle-localita.pdf",
+    "by": "Archivio di Stato di Gorizia",
+    "date": "",
+    "origin": "La tabella di corrispondenza riporta Nuova Gorizia e Nova Gorica per la città costruita sul lato jugoslavo.",
+    "link": "Apri la fonte"
+  },
   "ricerca-732f2b0c481cc8": {
     "title": "Borovnica – Slovenske regije in občine v številkah",
     "url": "https://www.stat.si/obcine/sI/Municip/Index/9",
@@ -1799,6 +1810,14 @@ const researchDocuments = [
     "by": "Gazzetta Ufficiale",
     "date": "",
     "origin": "Le fonti turistiche croate accoppiano Pula e Pola e descrivono l’Arena romana nel centro storico. Nel dossier, il porto è anche il punto d’imbarco ricordato da Silvio Zulle: la sua data testimoniale del 2 febbraio 1947 precede la firma del trattato di pace, avvenuta il 10 febbraio. La partenza e la decisione diplomatica sono eventi distinti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-3fc075849b15d2": {
+    "title": "Slovenski eksonimi",
+    "url": "https://giam.zrc-sazu.si/sl/zbirka/zemljepisna-imena",
+    "by": "Geografski inštitut Antona Melika ZRC SAZU",
+    "date": "",
+    "origin": "Il repertorio sloveno permette di distinguere gli esonimi dalle forme ufficiali croate.",
     "link": "Apri la fonte"
   },
   "ricerca-b17e0ac3ab8d8d": {

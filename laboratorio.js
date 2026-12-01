@@ -160,7 +160,7 @@ function preparePanorama(key) {
 }
 function recordCard(id) {
   const s = sources[id];
-  return `<article class="record" data-source-id="${escapeText(id)}"><h3 translate="no">${escapeText(s.title)}</h3><dl><dt>Autore o ente</dt><dd>${escapeText(s.by)}</dd><dt>Data</dt><dd>${escapeText(s.date)}</dd><dt>Provenienza</dt><dd>${escapeText(s.origin)}</dd></dl>
+  return `<article class="record" data-source-id="${escapeText(id)}"><h3 translate="no">${escapeText(s.title)}</h3><dl><dt>Autore o ente</dt><dd translate="no">${escapeText(s.by)}</dd><dt>Data</dt><dd>${escapeText(s.date)}</dd><dt>Provenienza</dt><dd>${escapeText(s.origin)}</dd></dl>
     <div class="record-links">${s.view ? externalLink(s.view.url,s.view.label) : ""}${externalLink(s.url,s.link)}${s.alternate ? externalLink(s.alternate.url,s.alternate.label) : ""}${documentBySource[id] ? `<a class="text-action record-document-link" href="#documenti/${documentBySource[id]}">Guarda il documento ${icon("right")}</a>` : ""}</div></article>`;
 }
 function quoteBlock(passage, credit) {
@@ -409,12 +409,13 @@ function cataloguePage() {
   const searchText = value => [value,window.atlasEdition?.t(value)].filter(Boolean).join(" ");
   const entries = new Map(Object.entries(sources).map(([id,source])=>[id,fold([source.title,source.by,source.date,source.origin].map(searchText).join(" "))]));
   function filterCatalogue() {
-    const words = fold(input.value).trim().split(/\s+/).filter(Boolean);
+    const queries = (window.atlasEdition?.searchForms(input.value) || [input.value])
+      .map(form=>fold(form).trim().split(/\s+/).filter(Boolean));
     let count = 0;
     results.innerHTML = groups.map(([title,ids])=>{
-      const matches = ids.filter(id=>words.every(word=>(entries.get(id)+" "+fold(searchText(title))).includes(word)));
+      const matches = ids.filter(id=>queries.some(words=>words.every(word=>(entries.get(id)+" "+fold(searchText(title))).includes(word))));
       count += matches.length;
-      return matches.length ? `<details class="reading-detail catalog-group" ${words.length ? "open" : ""}><summary><span>${title} <small>(${matches.length})</small></span>${icon("plus")}</summary><div>${matches.map(recordCard).join("")}</div></details>` : "";
+      return matches.length ? `<details class="reading-detail catalog-group" ${queries[0].length ? "open" : ""}><summary><span>${title} <small>(${matches.length})</small></span>${icon("plus")}</summary><div>${matches.map(recordCard).join("")}</div></details>` : "";
     }).join("");
     main.querySelector("#catalog-count").textContent = count ? `${count} di ${sourceTotal} ${count===1 ? "riferimento" : "riferimenti"}` : "Nessun riferimento corrisponde alla ricerca.";
   }

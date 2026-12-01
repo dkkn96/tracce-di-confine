@@ -51,7 +51,7 @@ def refs(items):
         annotation = f'<p>{escape(detail)}</p>' if detail else ""
         link = a(source["url"],source["title"],' translate="no"')
         attribution = [line(source.get(field)) for field in ("by","date")]
-        credit = " · ".join(f'<span>{escape(part)}</span>' for part in attribution if part)
+        credit = " · ".join((('<span translate="no">' if i==0 else '<span>') + escape(part) + '</span>') for i,part in enumerate(attribution) if part)
         author = f'<small class="research-citation">{credit}</small>' if credit else ""
         out.append(f'<li>{link}{author}{annotation}</li>')
     return '<ul class="research-sources">' + "".join(out) + "</ul>"
@@ -109,10 +109,16 @@ def gazetteer(data):
     cards = []
     for p in data["places"]:
         forms = p["forms"]
-        display = " / ".join(dict.fromkeys(f["name"] for f in forms))
-        names = "".join(f'<div><dt lang="{escape(f["lang"],quote=True)}" translate="no">{escape(LANGS.get(f["lang"],f["lang"]))}</dt><dd lang="{escape(f["lang"],quote=True)}" translate="no">{escape(f["name"])}</dd></div>' for f in forms)
+        groups = p.get("formGroups", [{"forms":forms}])
+        display = " / ".join(dict.fromkeys(f["name"] for group in groups for f in group["forms"]))
+        tables = []
+        for group in groups:
+            heading = f'<h3>{escape(line(group["label"]))}</h3>' if "label" in group else ""
+            rows = "".join(f'<div><dt lang="{escape(f["lang"],quote=True)}" translate="no">{escape(LANGS.get(f["lang"],f["lang"]))}</dt><dd lang="{escape(f["lang"],quote=True)}" translate="no">{escape(f["name"])}</dd></div>' for f in group["forms"])
+            tables.append(f'{heading}<dl>{rows}</dl>')
         place = escape(p["id"],quote=True)
-        cards.append(f'<article class="name-entry" id="{place}" data-name-entry data-search="{escape(display,quote=True)}"><h2 translate="no">{escape(display)}</h2><dl>{names}</dl><p>{escape(line(p["note"]))}</p>{refs(p["sources"])}<nav class="study-people" aria-label="Esplora il luogo">{a("../../index.html#vite/luogo/"+place,"Storie sulla carta")}{a("../../index.html#luoghi/"+place,"Storia del luogo")}</nav></article>')
+        label = "Arbe e Campora" if place == "arbe" else PLACE_LABELS.get(place, forms[0]["name"])
+        cards.append(f'<article class="name-entry" id="{place}" data-name-entry data-search="{escape(display,quote=True)}"><h2>{escape(label)}</h2>{"".join(tables)}<p data-original-names>{escape(line(p["note"]))}</p><div data-original-names>{refs(p["sources"])}</div><nav class="study-people" aria-label="Esplora il luogo">{a("../../index.html#vite/luogo/"+place,"Storie sulla carta")}{a("../../index.html#luoghi/"+place,"Storia del luogo")}</nav></article>')
     return shell(data,'<div class="name-filter" hidden data-name-filter><label for="name-query">Cerca un nome in qualsiasi lingua</label><input id="name-query" type="search" autocomplete="off"><p role="status" aria-live="polite"></p></div><div class="name-grid">'+''.join(cards)+'</div>')
 
 def replace_region(doc, region, markup, before):
@@ -186,7 +192,8 @@ def build():
             if event := c.get("timeline"):
                 events.append({"before":event["before"],"row":[line(event["when"]),line(event["title"]),line(event["description"]),event["era"],src_id(c["sources"][0]["url"]),link]})
         for place in d.get("places",[]):
-            names_by_place[place["id"]] = list(dict.fromkeys(f["name"] for f in place["forms"]))
+            groups = place.get("formGroups", [{"forms":place["forms"]}])
+            names_by_place[place["id"]] = list(dict.fromkeys(f["name"] for group in groups for f in group["forms"]))
             connections.setdefault("luoghi/"+place["id"],[]).append({"href":f'studi/nomi/index.html#{place["id"]}',"title":line(d["title"])})
         images = [(d.get("image",{}),"",d["title"])]+[(c.get("facsimile",{}),c["id"],c["title"]) for c in d.get("chapters",[])]
         for photo,chapter,section_title in images:
