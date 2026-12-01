@@ -1,0 +1,219 @@
+"use strict";
+
+const historicalMap = {
+  title: "Trieste e l’Istria settentrionale",
+  date: "1959",
+  by: "U.S. Department of State, Map Division",
+  catalog: "https://catalog.princeton.edu/catalog/99131562859406421",
+  full: "https://iiif-cloud.princeton.edu/iiif/2/bd%2F4f%2F91%2Fbd4f919ac10d4551b6b49523c34bd72e%2Fintermediate_file/full/1850,/0/default.jpg",
+  original: "https://iiif-cloud.princeton.edu/iiif/2/bd%2F4f%2F91%2Fbd4f919ac10d4551b6b49523c34bd72e%2Fintermediate_file/full/full/0/default.jpg",
+  rights: "https://maps.princeton.edu/catalog/princeton-dcwp988z99v",
+  width: 1850,
+  height: 3399,
+  alt: "Foglio topografico americano con i toponimi in nero e le aree di amministrazione italiana e jugoslava indicate in rosso.",
+  introduction: "Nel 1959 il Dipartimento di Stato americano segnò in rosso le due aree di amministrazione dell’ex Territorio Libero di Trieste. Sotto il rosso si leggono le strade, i rilievi e i nomi di luogo di una carta militare del 1946.",
+  sourceNote: "Scansione della Princeton University Library, scala originale 1:100.000.",
+  views: [
+    {id:"golfo", label:"Trieste e Muggia", file:"assets/trieste-1959-golfo.webp", small:"assets/trieste-1959-golfo-768.webp", width:1800, height:1157,
+      alt:"Trieste sul golfo, Muggia sulla sponda meridionale e le indicazioni americane in rosso sopra la topografia in nero.",
+      caption:"Trieste e Muggia figurano nell’area amministrata dall’Italia. A sud di Punta Sottile la linea rossa raggiunge il mare. Chi proseguiva lungo la costa verso Capodistria passava dall’amministrazione civile italiana a quella jugoslava."},
+    {id:"quieto", label:"Il fiume Quieto", file:"assets/trieste-1959-quieto.webp", small:"assets/trieste-1959-quieto-768.webp", width:1800, height:1165,
+      alt:"Il tratto rosso presso Porto del Quieto, alla foce del fiume nell’Istria occidentale.",
+      caption:"Alla foce del Quieto (Mirna), il tratteggio rosso corre vicino al fiume. Segna il margine meridionale dell’ex Territorio Libero. Sia a nord sia a sud di questo tratto, nel 1959 amministrava la Jugoslavia."},
+    {id:"cartiglio", label:"Il cartiglio", file:"assets/trieste-1959-cartiglio.webp", small:"assets/trieste-1959-cartiglio-768.webp", width:1500, height:1473,
+      alt:"Titolo e nota in inglese che spiegano l’uso della carta per le quote di immigrazione negli Stati Uniti.",
+      caption:"Perché agli Stati Uniti serviva questa carta? Le quote d’immigrazione dipendevano dal luogo di nascita. Per chi era nato nel Territorio Libero, la nota prescriveva di applicare la quota italiana o jugoslava secondo l’amministrazione della località."}
+  ]
+};
+
+const satelliteMap = {
+  src: "assets/adriatico-atlante.webp",
+  small: "assets/adriatico-atlante-mobile.webp",
+  width: 1600,
+  height: 1840,
+  alt: "Veduta satellitare dell’Adriatico orientale, con l’Istria, le isole del Quarnaro e l’arcipelago davanti a Zara.",
+  caption: "La costa nel mosaico Sentinel-2 del 2025. Seguila dal golfo di Trieste fino a Zara, passando per l’Istria e le isole del Quarnaro. Ogni nome apre la storia del luogo.",
+  credit: "EOxCloudless",
+  url: "https://cloudless.eox.at/",
+  licenseUrl: "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  licenseText: "CC BY-NC-SA 4.0",
+  spots: [
+    {id:"gorizia",label:"Gorizia",x:25.401,y:5.973,lx:22,ly:7.5,align:"end"},
+    {id:"trieste",label:"Trieste",x:31.071,y:20.609,lx:38,ly:18,align:"start"},
+    {id:"capodistria",label:"Capodistria",x:29.185,y:25.552,lx:32,ly:28,align:"end"},
+    {id:"istria",label:"Labinci",x:27.656,y:37.744,lx:24,ly:45,align:"end"},
+    {id:"pola",label:"Pola",x:33.923,y:58.472,lx:28,ly:60,align:"end"},
+    {id:"fiume",label:"Fiume",x:58,y:36.167,lx:64,ly:34,align:"start"},
+    {id:"arbe",label:"Kampor",x:68.411,y:62.154,lx:73,ly:64,align:"start"},
+    {id:"zara",label:"Zara",x:89.006,y:94.501,lx:85,ly:92,align:"end"}
+  ]
+};
+
+function satelliteCredit() {
+  return 'EOxCloudless <a href="' + satelliteMap.url + '">https://cloudless.eox.at</a> by ' +
+    '<a href="https://eox.at/">EOX IT Services GmbH</a> (Contains modified Copernicus Sentinel data 2025) · ' +
+    externalLink(satelliteMap.licenseUrl,satelliteMap.licenseText);
+}
+
+sources.sheetTrieste = {
+  title: "Areas of Italian and Yugoslav administration in the former free territory of Trieste",
+  by: historicalMap.by, date: historicalMap.date,
+  origin: "Princeton University Library, collezione cartografica. Base dell’Army Map Service del 1946, dai fogli 40A, 53A e 65A della serie GSGS 4164.",
+  url: historicalMap.catalog, link: "Scheda della carta a Princeton",
+  alternate: {url:"https://geodiscovery.uwm.edu/catalog/princeton-dcwp988z99v",label:"Scheda cartografica in AGSL GeoDiscovery"}
+};
+sources.satelliteAdriatic = {
+  title: "L’Adriatico orientale nelle immagini Sentinel-2",
+  by: "Copernicus Sentinel-2 · EOX IT Services GmbH", date: "2025",
+  origin: "Ritaglio del mosaico Sentinel-2 cloudless. I punti di consultazione sono aggiunti dall’atlante.",
+  url: satelliteMap.url, link: "Il mosaico e i suoi dati"
+};
+sources.londonMap = {
+  title: "Allegato I al Memorandum di Londra. Carta delle aree di amministrazione civile",
+  by: "Siglata da Italia, Jugoslavia, Regno Unito e Stati Uniti. Base cartografica dell’U.S. Army Map Service.", date: "5 ottobre 1954",
+  origin: "Tavola di Londra in scala 1:25.000, pubblicata nella United Nations Treaty Series, vol. 235, fra le pagine 120 e 121. Una nota indica come preliminare il tracciato del confine esterno fra Jugoslavia e Territorio Libero.",
+  url: "https://treaties.un.org/doc/Treaties/1956/04/19560425%2009-09%20AM/I-3297-vol-235-map-.color.pdf",
+  link: "Carta dell’Allegato I (PDF)",
+  alternate: {url:"https://tile.loc.gov/storage-services/service/ll/lltreaties/lltreaties-5-3/lltreaties-5-3.pdf#page=49",label:"Esemplare della Library of Congress (PDF, tavola a p. 49 del file)"}
+};
+
+plates.historicSheet = {
+  title: "La tavola completa · " + historicalMap.date, src: historicalMap.full,
+  width: historicalMap.width, height: historicalMap.height, alt: historicalMap.alt,
+  caption: historicalMap.introduction, credit: historicalMap.by + " · Princeton University Library",
+  url: historicalMap.catalog, nativeZoom: true, center: [.59, .39]
+};
+for (const view of historicalMap.views) {
+  plates["map-" + view.id] = {
+    title: view.label + " · " + historicalMap.date, src: view.file,
+    width: view.width, height: view.height, alt: view.alt, caption: view.caption,
+    credit: plates.historicSheet.credit, url: historicalMap.catalog, nativeZoom: true
+  };
+}
+plates.atlas = {
+  title: "L’Adriatico orientale dal satellite", src: satelliteMap.src,
+  width: satelliteMap.width, height: satelliteMap.height, alt: satelliteMap.alt,
+  caption: satelliteMap.caption, credit: satelliteMap.credit, url: satelliteMap.url,
+  license: {url:satelliteMap.licenseUrl, label:satelliteMap.licenseText}, nativeZoom:true
+};
+
+function mapNavigation(view) {
+  const tabs = [
+    ["sheet", "carta", "Carta storica"],
+    ["places", "carta/luoghi", "Dal satellite"],
+    ["years", "carta/1947", "1945–1954"]
+  ];
+  return '<nav class="map-navigation" aria-label="Sezioni della cartografia">' +
+    tabs.map(([key,route,label]) => '<a href="#' + route + '"' +
+      (view === key ? ' aria-current="page"' : '') + '>' + label + '</a>').join("") + '</nav>';
+}
+
+function historicalReader() {
+  const controls = historicalMap.views.map((view,i) =>
+    '<button type="button" data-map-detail="' + view.id + '" aria-pressed="' + (i===0) +
+    '" aria-controls="map-detail-content">' + view.label + '</button>').join("");
+  return '<section class="historical-reader" aria-labelledby="historical-title">' +
+    '<header class="map-intro"><div><p class="map-byline">' + historicalMap.date + ' · ' + historicalMap.by +
+    '</p><h2 id="historical-title">' + historicalMap.title +
+    '</h2></div><p>' + historicalMap.introduction + '</p></header>' +
+    '<div class="detail-choices" role="group" aria-label="Particolari della carta"><h3>Dettagli della tavola</h3>' + controls + '</div>' +
+    '<div id="map-detail-content" class="map-detail-content" aria-live="polite"></div>' +
+    '<div class="map-source-row"><p>' + historicalMap.sourceNote + ' ' + externalLink(historicalMap.catalog,"Scheda originale") + '</p>' +
+    '<button type="button" class="text-action" data-open-plate="historicSheet" aria-haspopup="dialog">' +
+    icon("focus") + 'Tavola completa</button>' + externalLink(historicalMap.original,"Scansione originale (20 MB)") + '</div>' +
+    '<aside class="map-context"><h3>Il documento del 1954</h3><p>Il dettaglio di Trieste e Muggia si può confrontare con la carta in scala 1:25.000 siglata a Londra cinque anni prima. Il paragrafo 3 del Memorandum affidava a una commissione il compito di precisare la linea fra le due amministrazioni.</p>' +
+    externalLink(sources.londonMap.url,sources.londonMap.link) + '</aside></section>';
+}
+
+function showMapDetail(id) {
+  const detail = historicalMap.views.find(item => item.id === id);
+  if (!detail) return;
+  main.querySelectorAll("[data-map-detail]").forEach(button => {
+    button.setAttribute("aria-pressed", String(button.dataset.mapDetail === id));
+  });
+  const result = main.querySelector("#map-detail-content");
+  result.innerHTML = '<figure class="historical-window"><button type="button" class="map-detail-photo" data-open-plate="map-' +
+    detail.id + '" aria-haspopup="dialog" aria-label="Ingrandisci il dettaglio ' + escapeText(detail.label) + '">' +
+    '<img src="' + detail.file + '" srcset="' + detail.small + ' 768w, ' + detail.file + ' ' + detail.width +
+    'w" sizes="(max-width:760px) 100vw, (max-width:1280px) 72vw, 60rem" width="' + detail.width + '" height="' + detail.height + '" alt="' +
+    escapeText(detail.alt) + '"><span>' + icon("focus") + ' Ingrandisci</span></button><figcaption>' +
+    escapeText(detail.caption) + '</figcaption></figure>';
+}
+
+function satelliteLabels(focus) {
+  const lines = satelliteMap.spots.map(spot =>
+    '<line x1="' + spot.x*10 + '" y1="' + spot.y*10 + '" x2="' + spot.lx*10 + '" y2="' + spot.ly*10 +
+    '" vector-effect="non-scaling-stroke"/>').join("");
+  const names = satelliteMap.spots.map(spot =>
+    '<span class="map-dot" aria-hidden="true" style="left:' + spot.x + '%;top:' + spot.y + '%"></span>' +
+    '<a class="map-place-name align-' + spot.align + (focus === spot.id ? ' is-selected' : '') +
+    '" style="left:' + spot.lx + '%;top:' + spot.ly + '%" href="#luoghi/' + spot.id +
+    '" aria-label="' + escapeText(places[spot.id].name) + '">' + spot.label + '</a>').join("");
+  return '<svg class="map-leaders" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">' +
+    lines + '</svg>' + names;
+}
+
+function satelliteReader(focus) {
+  const place = Object.hasOwn(places, focus) ? places[focus] : null;
+  const list = satelliteMap.spots.map(spot => '<li><a href="#luoghi/' + spot.id + '">' +
+    escapeText(places[spot.id].name) + icon("right") + '</a></li>').join("");
+  return '<section aria-labelledby="satellite-title"><header class="map-intro"><div><p class="map-byline">Sentinel-2 · Adriatico orientale</p>' +
+    '<h2 id="satellite-title">Dall’Isonzo alle isole dalmate</h2></div><p>' + satelliteMap.caption +
+    '</p></header><div class="satellite-reader"><figure><div class="satellite-image"><img src="' + satelliteMap.src +
+    '" srcset="' + satelliteMap.small + ' 840w, ' + satelliteMap.src + ' ' + satelliteMap.width +
+    'w" sizes="(max-width: 760px) 100vw, 65vw" width="' + satelliteMap.width + '" height="' + satelliteMap.height +
+    '" alt="' + satelliteMap.alt + '"><div class="satellite-labels">' + satelliteLabels(focus) +
+    '</div></div><figcaption class="satellite-credit">' + satelliteCredit() +
+    '</figcaption></figure><aside class="satellite-index">' +
+    (place ? '<p class="map-byline">Luogo selezionato</p><h3>' + escapeText(place.name) +
+    '</h3><p>' + escapeText(place.intro) + '</p><a class="text-action" href="#luoghi/' + focus + '">Leggi la scheda ' + icon("right") + '</a>' : '') +
+    '<h3>Luoghi da esplorare</h3><ul>' + list + '</ul><button type="button" class="text-action" data-open-plate="atlas" aria-haspopup="dialog">' +
+    icon("focus") + 'Ingrandisci la veduta</button></aside></div></section>';
+}
+
+function readYear(index, updateAddress) {
+  const snap = borderSnapshots[index];
+  main.querySelectorAll("[data-map-year]").forEach(button =>
+    button.setAttribute("aria-pressed", String(Number(button.dataset.mapYear) === index)));
+  const reading = main.querySelector("#border-reading");
+  reading.innerHTML = '<h3>' + snap.title + '</h3><p>' + snap.text + '</p><dl>' +
+    snap.entries.map(([id,text])=>'<div><dt><a href="#luoghi/' + id + '">' +
+      places[id].name + '</a></dt><dd>' + text + '</dd></div>').join("") +
+    '</dl>' + sourceLinks(snap.year === "1954" ? [...snap.refs,"londonMap"] : snap.refs) + '<a class="text-action" href="#atlante/trattati">Il Territorio Libero e Osimo ' + icon("right") + '</a>';
+  if (updateAddress) {
+    const route = "carta/" + snap.year;
+    try {
+      history.replaceState(null,"","#"+route);
+      currentRoute = route;
+    } catch {}
+  }
+}
+
+function cityComparison() {
+  return '<section class="boundaries map-comparison" aria-labelledby="border-title"><h2 id="border-title" tabindex="-1">Cinque città fra il 1945 e il 1954</h2>' +
+    '<p>Scegli un anno per confrontare chi amministrava Trieste, Gorizia, Capodistria, Pola e Fiume.</p>' +
+    '<div class="view-switch" role="group" aria-label="Anno del confronto">' +
+    borderSnapshots.map((snap,i)=>'<button type="button" data-map-year="' + i + '" aria-controls="border-reading" aria-pressed="false">' +
+      snap.year + '</button>').join("") + '</div><div id="border-reading" aria-live="polite"></div></section>';
+}
+
+function mapPage(section, focus) {
+  const yearIndex = borderSnapshots.findIndex(snap => snap.year === section);
+  const view = yearIndex >= 0 ? "years" : section === "luoghi" ? "places" : "sheet";
+  const content = view === "years" ? cityComparison() : view === "places" ? satelliteReader(focus) : historicalReader();
+  main.innerHTML = '<div class="wrap inner-page map-page"><nav class="crumbs" aria-label="Posizione"><a href="#inizio">Atlante</a>' +
+    '<span aria-hidden="true">/</span><span aria-current="page">Cartografia</span></nav>' +
+    '<header class="map-heading"><h1 tabindex="-1">Il confine sulla carta</h1></header>' +
+    mapNavigation(view) + content + '</div>';
+  if (view === "sheet") {
+    showMapDetail(historicalMap.views[0].id);
+    main.querySelectorAll("[data-map-detail]").forEach(button => {
+      button.addEventListener("click", () => showMapDetail(button.dataset.mapDetail));
+    });
+  } else if (view === "years") {
+    readYear(yearIndex, false);
+    main.querySelectorAll("[data-map-year]").forEach(button => {
+      button.addEventListener("click", () => readYear(Number(button.dataset.mapYear), true));
+    });
+  }
+}
