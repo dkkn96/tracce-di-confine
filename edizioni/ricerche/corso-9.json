@@ -1,0 +1,644 @@
+{
+  "id": "corso-9",
+  "title": {
+    "it": "Fiume, Corso 9",
+    "en": "9 Korzo, Rijeka / Fiume",
+    "sl": "Korzo 9 na Reki"
+  },
+  "intro": {
+    "it": "Nel 1937 al numero 9 del Corso si vendeva seta. Nel 1956, allo stesso indirizzo, si telefonava all’ufficio crediti dei magazzini Na-Ma. Nel 2024 una libraia accolse i lettori. Franco Papetti, tornando davanti alle vetrine, vi riconosceva ancora una parola del mestiere di famiglia.",
+    "en": "In 1937 people came to 9 Corso to buy silk. In 1956 they could telephone the Na-Ma credit office at the same address. In 2024 a bookseller welcomed readers there. When Franco Papetti returned to these windows, he could still recognise a word from his family’s trade.",
+    "sl": "Leta 1937 so na Korzu 9 prodajali svilene tkanine. Leta 1956 se je na tem naslovu na telefon oglašal kreditni oddelek Name. Leta 2024 je tu bralce sprejela prodajalka knjig. Ko se je Franco Papetti vračal pred izložbe, je še prepoznal besedo, povezano z delom svoje družine."
+  },
+  "chapters": [
+    {
+      "id": "le-vetrine",
+      "years": "1906–1937",
+      "placeId": "fiume",
+      "title": {
+        "it": "Le vetrine sul Corso, l’albergo sul retro",
+        "en": "Shop windows on the Corso, a hotel entrance behind",
+        "sl": "Izložbe na Korzu, hotelski vhod na drugi strani"
+      },
+      "paragraphs": [
+        {
+          "it": "Il 2 ottobre 1907 La Bilancia raccontò l’apertura del negozio di Francesco Rauschel. Il giornale riservò spazio anche a chi aveva lavorato all’edificio. Il falegname Calogjera aveva eseguito i lavori in legno, il fabbro Dumicich i corrimano. Le vetrine correvano lungo il pianterreno e il mezzanino. Dalla passeggiata si potevano vedere le stoffe su entrambi i livelli.",
+          "en": "On 2 October 1907 La Bilancia reported the opening of Francesco Rauschel’s shop. The paper also named the people who had fitted it out. Calogjera was responsible for the woodwork and the blacksmith Dumicich for the handrails. The windows spanned the ground floor and the mezzanine. People on the promenade could see fabric on display on both levels.",
+          "sl": "Časnik La Bilancia je 2. oktobra 1907 poročal o odprtju trgovine Francesca Rauschela. Omenil je tudi mojstre, ki so opremili stavbo. Mizar Calogjera je izdelal lesene dele, kovač Dumicich pa stopniščna oprijemala. Izložbe so segale čez pritličje in medetažo. Sprehajalci so lahko videli razstavljene tkanine v obeh nadstropjih."
+        },
+        {
+          "it": "Il commerciante aveva affidato il progetto a Emilio Ambrosini nel 1906. Chi comprava stoffe entrava dal Corso. Chi cercava una camera all’Hotel Royal arrivava dal lato sud, dalla strada oggi chiamata Adamićeva. I fratelli Umberto e Demetrio Papetti avrebbero poi gestito il negozio sul Corso.",
+          "en": "Rauschel had commissioned Emilio Ambrosini to design the building in 1906. Fabric shoppers came in from the Corso. Guests looking for a room at the Hotel Royal entered on the south side, from the street now called Adamićeva. Brothers Umberto and Demetrio Papetti later ran the shop facing the promenade.",
+          "sl": "Rauschel je leta 1906 načrt zaupal Emiliu Ambrosiniju. Kupci blaga so vstopali s Korza. Gostje hotela Royal so prihajali z južne strani, z današnje Adamićeve ulice. Trgovino na Korzu sta pozneje vodila brata Umberto in Demetrio Papetti."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Secesijska arhitektura Emilija Ambrosinija na riječkom Korzu",
+          "url": "https://hrcak.srce.hr/en/file/293823#page=6",
+          "by": "Branko Metzger-Šober · Peristil 53",
+          "date": "2010",
+          "detail": {
+            "it": "A pagina 80 lo storico dell’arte riprende la cronaca di apertura da La Bilancia del 2 ottobre 1907 e riproduce una pubblicità della ditta Rauschel uscita su Il Popolo nel 1909.",
+            "en": "On page 80 the art historian draws on the opening-day report in La Bilancia of 2 October 1907 and reproduces a Rauschel advertisement from Il Popolo in 1909.",
+            "sl": "Na strani 80 umetnostni zgodovinar navaja poročilo o odprtju iz časnika La Bilancia z dne 2. oktobra 1907 in objavlja Rauschlov oglas iz časnika Il Popolo iz leta 1909."
+          }
+        },
+        {
+          "title": "Emilio Ambrosini · Hotel Royal",
+          "url": "https://www.muzej-rijeka.hr/online-arhiva/ambrosini/ostvarenja-1902-1912.html",
+          "by": "Muzej grada Rijeke",
+          "date": "1902–1912",
+          "detail": {
+            "it": "La mostra del Museo civico identifica casa Rauschel al numero 9. Spiega come l’architetto usò le travi in ferro per aprire ampie vetrine su due livelli.",
+            "en": "The city museum’s exhibition identifies Rauschel House at no. 9. It describes the iron beams that allowed for broad shop windows on two levels.",
+            "sl": "Mestni muzej umešča Rauschlovo hišo na številko 9 in pojasni, kako so železni nosilci omogočili široke izložbe v dveh nadstropjih."
+          }
+        },
+        {
+          "title": "Šetnja kroz povijest – Riječki hoteli",
+          "url": "https://www.rijeka.hr/setnja-kroz-povijest-rijecki-hoteli/",
+          "by": "Grad Rijeka",
+          "date": "2019",
+          "detail": {
+            "it": "Resoconto della visita guidata da Theodor de Canziani. Distingue l’ingresso del negozio sul Corso da quello dell’albergo sul lato sud e nomina Umberto e Demetrio Papetti.",
+            "en": "Account of a walk led by Theodor de Canziani. It distinguishes the shop entrance on the Korzo from the hotel entrance on the south side and names Umberto and Demetrio Papetti.",
+            "sl": "Poročilo s sprehoda pod vodstvom Theodorja de Canzianija. Loči vhod v trgovino s Korza od hotelskega vhoda na južni strani ter imenuje Umberta in Demetria Papettija."
+          }
+        }
+      ],
+      "facsimile": {
+        "src": "assets/fiume-rauschel-reclame-1909.webp",
+        "width": 278,
+        "height": 453,
+        "compact": true,
+        "title": {
+          "it": "Guarda la pubblicità del 1909",
+          "en": "View the 1909 advertisement",
+          "sl": "Oglejte si oglas iz leta 1909"
+        },
+        "sourceLabel": {
+          "it": "Riproduzione in Peristil, p. 80",
+          "en": "Reproduction in Peristil, p. 80",
+          "sl": "Reprodukcija v reviji Peristil, str. 80"
+        },
+        "alt": {
+          "it": "Annuncio illustrato in bianco e nero. Il nome Francesco Rauschel è ripetuto sulle due fasce delle vetrine. Sopra l’edificio compaiono due stemmi e sotto si vedono persone e carrozze.",
+          "en": "Black-and-white illustrated advertisement. The name Francesco Rauschel appears on two bands across the shop windows. Two coats of arms sit above the building, with figures and carriages below.",
+          "sl": "Črno-bel ilustriran oglas. Ime Francesco Rauschel je dvakrat izpisano na pasovih med izložbami. Na vrhu sta grba, pod stavbo so ljudje in kočije."
+        },
+        "caption": {
+          "it": "Annuncio della ditta Rauschel nel giornale fiumano Il Popolo, 1909. Il negoziante faceva stampare il proprio nome sulle vetrine disegnate. Riproduzione da Branko Metzger-Šober, Peristil 53 (2010), p. 80.",
+          "en": "Rauschel’s advertisement in the Rijeka newspaper Il Popolo, 1909. The retailer had his name printed across the illustrated windows. Reproduced from Branko Metzger-Šober, Peristil 53 (2010), p. 80.",
+          "sl": "Rauschlov oglas v reškem časniku Il Popolo, 1909. Na narisanih izložbah je trgovec dal natisniti svoje ime. Vir reprodukcije: Branko Metzger-Šober, Peristil 53 (2010), str. 80."
+        },
+        "url": "https://hrcak.srce.hr/en/file/293823#page=6",
+        "license": "CC BY",
+        "licenseUrl": "https://hrcak.srce.hr/en/peristil",
+        "catalogue": {
+          "id": "fiume-rauschel-oglas-1909",
+          "originalTitle": "Francesco Rauschel · Il Popolo, 1909",
+          "title": {
+            "it": "La pubblicità del negozio di Francesco Rauschel",
+            "en": "Francesco Rauschel’s shop advertisement",
+            "sl": "Oglas za trgovino Francesca Rauschela"
+          },
+          "by": "Francesco Rauschel · Il Popolo",
+          "date": "1909",
+          "topic": "Giornali e libri",
+          "note": {
+            "it": "Il nome sulle vetrine disegnate è quello del commerciante che commissionò l’edificio ad Ambrosini.",
+            "en": "The name on the illustrated windows belongs to the merchant who commissioned the building from Ambrosini.",
+            "sl": "Na narisanih izložbah je ime trgovca, ki je načrte za stavbo naročil pri Ambrosiniju."
+          },
+          "rights": {
+            "it": "Annuncio del 1909 riprodotto da Branko Metzger-Šober in Peristil 53 (2010), p. 80. La rivista indica la licenza CC BY.",
+            "en": "1909 advertisement reproduced by Branko Metzger-Šober in Peristil 53 (2010), p. 80. The journal specifies the CC BY licence.",
+            "sl": "Oglas iz leta 1909 je objavil Branko Metzger-Šober v reviji Peristil 53 (2010), str. 80. Revija navaja licenco CC BY."
+          },
+          "license": "CC BY",
+          "licenseUrl": "https://hrcak.srce.hr/en/peristil"
+        }
+      }
+    },
+    {
+      "id": "due-annuari",
+      "years": "1937–1956",
+      "placeId": "fiume",
+      "title": {
+        "it": "Due registri per lo stesso civico",
+        "en": "Two directories, one street address",
+        "sl": "Dva imenika, isti naslov"
+      },
+      "paragraphs": [
+        {
+          "it": "Nella guida italiana del 1937–38 si cerca per merce. Sotto «Seterie», a pagina 149, compaiono due ditte Papetti. Achille & Figli sono in piazza Santa Barbara 4. Umberto & Demetrio sono in Corso 9. Alla riga successiva anche Pietro Pasquali, con l’insegna La Rinascente, dà il civico 9. Un numero poteva servire a più attività.",
+          "en": "The 1937–38 Italian directory lists traders by what they sold. On page 149, under “Seterie” (silk fabrics), two Papetti firms appear. Achille & Figli traded at 4 Piazza Santa Barbara, Umberto & Demetrio at 9 Corso. The very next line gives the same number for Pietro Pasquali’s La Rinascente. More than one business could use the address.",
+          "sl": "V italijanskem imeniku za leti 1937–38 so trgovci razvrščeni po blagu. Na strani 149 sta pod geslom »Seterie« (trgovine s svilo) vpisani dve podjetji Papetti. Achille & Figli je imelo trgovino na trgu Santa Barbara 4, Umberto & Demetrio pa na Korzu 9. V naslednji vrstici je pod isto številko navedena tudi trgovina La Rinascente Pietra Pasqualija. Isti naslov je uporabljalo več podjetij."
+        },
+        {
+          "it": "Tra i due elenchi cambiarono i confini. Fiume apparteneva al Regno d’Italia quando uscì la guida di Sterni. Il 3 maggio 1945 finì l’occupazione tedesca. Con il trattato di pace di Parigi del 1947 la città passò alla Jugoslavia, nella repubblica di Croazia.",
+          "en": "The border changed between the two editions. Rijeka was part of the Kingdom of Italy when Sterni’s directory appeared. The German occupation ended on 3 May 1945. Under the 1947 Paris Peace Treaty, the city became part of the republic of Croatia within Yugoslavia.",
+          "sl": "Med izidom obeh imenikov se je spremenila meja. Ob izidu Sternijevega imenika je bila Reka del Kraljevine Italije. Nemška okupacija se je končala 3. maja 1945. S pariško mirovno pogodbo leta 1947 je mesto pripadlo Jugoslaviji in je bilo del republike Hrvaške."
+        },
+        {
+          "it": "Nel 1956 si cerca invece per abbonato al telefono. Alla voce Narodni magazin «Na-Ma» la colonna centrale distingue gli uffici. Al 9 di Korzo Narodne Revolucije rispondeva l’ufficio crediti, al 40-25. La direzione era in un’altra via. I due elenchi registrano attività diverse allo stesso civico e due nomi della strada. Per stabilire quali stanze occupasse ciascuna attività e quando fossero passate di mano servirebbero una planimetria e gli atti relativi ai locali.",
+          "en": "The 1956 telephone directory lists subscribers. Under Narodni magazin “Na-Ma”, the middle column gives separate numbers for individual departments. At 9 Korzo Narodne Revolucije, the credit office answered on 40-25. The director’s office was on another street. The entries record different activities at the same street number and a change of street name. To find out which rooms each business occupied and when they changed hands, we would need a floor plan and the property records.",
+          "sl": "Leta 1956 je bilo treba iskati po telefonskem naročniku. Pod geslom Narodni magazin »Na-Ma« so v srednjem stolpcu ločeno navedeni oddelki. Na naslovu Korzo Narodne Revolucije 9 se je na številko 40-25 oglašal kreditni oddelek. Vodstvo je bilo na drugi ulici. Imenika navajata različni dejavnosti na isti hišni številki in dve imeni ulice. Katere prostore je zasedalo posamezno podjetje in kdaj so prešli v druge roke, bi lahko ugotovili s tlorisom in listinami o nepremičnini."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Guida generale di Fiume e Provincia del Carnaro",
+          "url": "https://www.fiumemondo.com/wp-content/uploads/2020/07/GuidaGeneraleDiFiumeProvinciaDelCarnaro1937.pdf#page=185",
+          "by": "Oscar Sterni · Stabilimento tipografico de «La Vedetta d’Italia»",
+          "date": "1937–1938",
+          "detail": {
+            "it": "Pagina stampata 149, colonna destra, rubrica «Seterie». La guida fu stampata a Fiume nel 1937. La scansione si apre al foglio 185.",
+            "en": "Printed page 149, right column, under “Seterie” (silk fabrics). The directory was printed in Rijeka in 1937. The link opens scan 185.",
+            "sl": "Tiskana stran 149, desni stolpec, rubrika »Seterie« (trgovine s svilo). Imenik je izšel na Reki leta 1937. Povezava vodi na 185. stran digitalnega izvoda."
+          }
+        },
+        {
+          "title": "Telefonski imenik i almanah grada Rijeke sa planom",
+          "url": "https://tile.loc.gov/storage-services/service/eur/eurbb/00290020335/00290020335.pdf#page=64",
+          "by": "Turističko društvo Rijeka · Library of Congress",
+          "date": "1956",
+          "detail": {
+            "it": "Pagina stampata 55, colonna centrale, voce Narodni magazin. Il frontespizio data l’aggiornamento al 1º marzo 1956. Nella scansione la voce è al foglio 64.",
+            "en": "Printed page 55, centre column, under Narodni magazin. The title page dates the listings to 1 March 1956. The entry is on scan 64.",
+            "sl": "Tiskana stran 55, srednji stolpec, geslo Narodni magazin. Po podatkih na naslovnici imenik prikazuje stanje 1. marca 1956. Geslo je na 64. strani digitalnega izvoda."
+          }
+        },
+        {
+          "title": "History of Rijeka",
+          "url": "https://www.rijeka.hr/en/city-government/history-of-rijeka/",
+          "by": "Grad Rijeka",
+          "detail": {
+            "it": "La cronologia del Comune ricostruisce la fine dell’occupazione tedesca il 3 maggio 1945 e il passaggio della città alla Jugoslavia con il trattato del 1947.",
+            "en": "The city’s historical account dates the end of the German occupation to 3 May 1945 and traces the transfer to Yugoslavia under the 1947 peace treaty.",
+            "sl": "Mestni zgodovinski pregled opisuje konec nemške okupacije 3. maja 1945 in prehod mesta pod Jugoslavijo z mirovno pogodbo leta 1947."
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "label": {
+            "it": "1937–38 · guida commerciale, p. 149",
+            "en": "1937–38 · trade directory, p. 149",
+            "sl": "1937–38 · trgovski imenik, str. 149"
+          },
+          "value": "Papetti Umberto & Demetrio, Corso, 9",
+          "originalLang": "it"
+        },
+        {
+          "label": {
+            "it": "1956 · elenco telefonico, p. 55",
+            "en": "1956 · telephone directory, p. 55",
+            "sl": "1956 · telefonski imenik, str. 55"
+          },
+          "value": "kredit. odjeljenje  Korzo Narodne Revolucije 9  40-25",
+          "originalLang": "hr"
+        }
+      ]
+    },
+    {
+      "id": "la-famiglia",
+      "years": "1945–2026",
+      "placeId": "fiume",
+      "title": {
+        "it": "La parola che Franco riconosceva",
+        "en": "The word Franco recognised",
+        "sl": "Beseda, ki jo je prepoznal Franco"
+      },
+      "paragraphs": [
+        {
+          "it": "Nel 2021 Franco Papetti raccontò al Consiglio regionale ligure che la nazionalizzazione dell’impresa di famiglia nel 1945 aveva portato i suoi a lasciare Fiume. Cinque anni dopo, intervistato da Rosanna Turcinovich Giuricin, spiegò come si erano divisi. Il nonno andò a Sanremo. I genitori portarono Franco, che aveva due anni, in Umbria. Alcuni cugini rimasero a Fiume.",
+          "en": "In 2021 Franco Papetti told Liguria’s regional council that the nationalisation of the family business in 1945 had led his family to leave Fiume. Five years later, in an interview with Rosanna Turcinovich Giuricin, he described where they went. His grandfather moved to Sanremo. His parents took Franco, then two years old, to Umbria. Some of his cousins stayed in Rijeka.",
+          "sl": "Franco Papetti je leta 2021 v ligurijskem deželnem svetu povedal, da je nacionalizacija družinskega podjetja leta 1945 njegovo družino prisilila v odhod z Reke. Pet let pozneje je v pogovoru z Rosanno Turcinovich Giuricin opisal, kam so odšli. Ded se je preselil v Sanremo. Starša sta takrat dveletnega Franca odpeljala v Umbrijo. Nekateri bratranci in sestrične so ostali na Reki."
+        },
+        {
+          "it": "Da bambino Franco tornava con i genitori, poi fece visita ai cugini anche da solo. Ai raduni di famiglia gli adulti parlavano fiumano. Tra i bambini si sentivano gli accenti dei diversi luoghi in cui erano cresciuti. Nell’intervista ricorda ancora una parola italiana sulla facciata, «Tappeti». La stessa parola compare nella guida del 1937, due pagine dopo le seterie. Sotto «Tappeti», nella categoria «Comuni», si ritrovano i nomi di Umberto e Demetrio e l’indirizzo Corso 9.",
+          "en": "Franco came back with his parents as a child and later visited his cousins on his own. At family gatherings the adults spoke the Fiuman dialect while the children spoke with the accents of the places where they had grown up. In the interview he recalls an Italian word on the façade: “Tappeti”, carpets. The same word appears in the 1937 directory, two pages after the silk merchants. Under “Tappeti”, in the category for ordinary carpets, it lists Umberto and Demetrio at 9 Corso.",
+          "sl": "Kot otrok se je Franco vračal s starši, pozneje je sorodnike obiskoval tudi sam. Na družinskih srečanjih so odrasli govorili v fiumanskem narečju, pri otrocih pa so se slišali različni naglasi. V intervjuju se spominja italijanskega napisa »Tappeti« (preproge) na pročelju. Ista beseda je zapisana tudi v imeniku iz leta 1937, dve strani za prodajalci svile. V rubriki »Tappeti«, med prodajalci navadnih preprog, sta navedena Umberto in Demetrio z naslovom Korzo 9."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Consiglio regionale della Liguria · Seduta n. 6 del 4 febbraio 2021",
+          "url": "https://www.regione.liguria.it/components/com_publiccompetitions/includes/download.php?id=48435%3Aseduta-4-febbraio-2021.pdf#page=7",
+          "by": "Consiglio regionale della Liguria",
+          "date": "2021-02-04",
+          "detail": {
+            "it": "Pagina stampata 5 del resoconto della seduta. Franco Papetti racconta ai consiglieri liguri in quali circostanze cessò l’attività della famiglia.",
+            "en": "Printed page 5 records Franco Papetti’s account of the end of the family business. The proceedings preserve his statement about nationalisation.",
+            "sl": "Na tiskani strani 5 je zapisana izjava Franca Papettija o prenehanju poslovanja družinskega podjetja. Zapisnik ohranja njegovo pričevanje o nacionalizaciji."
+          }
+        },
+        {
+          "title": "Il fiumano riconosciuto: lingua, identità, ritorno",
+          "url": "https://lavoce.hr/cronaca/cronaca-fiumana/il-fiumano-riconosciuto-lingua-identita-ritorno",
+          "by": "Rosanna Turcinovich Giuricin · La Voce del popolo",
+          "date": "2026-05-02",
+          "detail": {
+            "it": "Intervista a Franco Papetti. Racconta la partenza a due anni, le visite ai parenti rimasti e la scritta che riconosceva sul palazzo.",
+            "en": "Interview with Franco Papetti about leaving at the age of two, visiting relatives who stayed and recognising a word on the building.",
+            "sl": "Franco Papetti v intervjuju pripoveduje o odhodu pri dveh letih, obiskih pri sorodnikih, ki so ostali na Reki, in napisu, ki ga je prepoznal na stavbi."
+          }
+        },
+        {
+          "title": "Guida generale di Fiume e Provincia del Carnaro",
+          "url": "https://www.fiumemondo.com/wp-content/uploads/2020/07/GuidaGeneraleDiFiumeProvinciaDelCarnaro1937.pdf#page=187",
+          "by": "Oscar Sterni · Stabilimento tipografico de «La Vedetta d’Italia»",
+          "date": "1937–1938",
+          "detail": {
+            "it": "Pagina stampata 151, colonna destra. Sotto «Tappeti», alla sottovoce «Comuni», si ritrovano Umberto e Demetrio Papetti in Corso 9.",
+            "en": "Printed page 151, right column. Under “Tappeti” (carpets), in the “Comuni” (ordinary) category, the directory again lists Umberto and Demetrio Papetti at 9 Corso.",
+            "sl": "Tiskana stran 151, desni stolpec. Pod geslom »Tappeti« (preproge), v razdelku »Comuni« (navadne), sta Umberto in Demetrio Papetti spet navedena na Korzu 9."
+          }
+        }
+      ],
+      "people": [
+        "franco-papetti"
+      ]
+    },
+    {
+      "id": "la-libreria",
+      "years": "2023–2024",
+      "placeId": "fiume",
+      "title": {
+        "it": "Una libraia apre le porte",
+        "en": "A bookseller opens the doors",
+        "sl": "Vrata odpre prodajalka knjig"
+      },
+      "paragraphs": [
+        {
+          "it": "Nel 2023 una mostra occupò gli spazi che il Comune chiamava ancora vecchia Nama o Karolina. L’indirizzo dell’esposizione comprendeva il 9 e l’11. Per l’apertura della libreria V.B.Z., il 5 luglio 2024, il Comune diede appuntamento al numero 9. È l’ingresso che possiamo seguire attraverso i documenti anche quando gli spazi interni si estendono a più civici.",
+          "en": "In 2023 an exhibition occupied the premises the city still called the old Nama or Karolina. The exhibition address covered numbers 9 and 11. When the V.B.Z. bookshop opened on 5 July 2024, the city directed visitors to number 9. The entrance can be traced in the records even as the premises span more than one street number.",
+          "sl": "Leta 2023 je bila razstava v prostorih, ki jih je mesto še imenovalo stara Nama ali Karolina. Naslov razstavišča je obsegal številki 9 in 11. Ob odprtju knjigarne V.B.Z. 5. julija 2024 je mesto obiskovalce povabilo na številko 9. Vhodu tako lahko sledimo v različnih virih, tudi ko se prostori raztezajo čez več hišnih številk."
+        },
+        {
+          "it": "Quel giorno la giornalista Tatjana Sandalj raccolse le voci di chi lavorava e di chi entrava per la prima volta. Nel servizio di Radio Fiume si può ascoltare la libraia Željka Dragaš. A poca distanza nel tempo, Franco Papetti e Dragaš raccontano lo stesso luogo da due posizioni diverse: lui è tornato a guardare una vecchia insegna, lei vi accoglie nuovi lettori.",
+          "en": "That day reporter Tatjana Sandalj recorded both staff and people walking in for the first time. Bookseller Željka Dragaš can be heard in the Radio Rijeka report. Her voice and Franco Papetti’s recollection place two people at the same entrance: one welcomed new readers there, the other returned to look at an old sign.",
+          "sl": "Novinarka Tatjana Sandalj je tisti dan posnela zaposlene in obiskovalce, ki so prvič vstopili v knjigarno. V prispevku Radia Reka lahko slišimo prodajalko knjig Željko Dragaš. Njen glas in spomini Franca Papettija nas pripeljejo pred isti vhod. Ona je tam sprejemala bralce, on se je vračal pogledat stari napis."
+        }
+      ],
+      "sources": [
+        {
+          "title": "U staroj Nami na Korzu otvorena izložba Mi.Ona.Coco",
+          "url": "https://www.rijeka.hr/u-staroj-nami-na-korzu-otvorena-izlozba-mi-ona-coco/",
+          "by": "Grad Rijeka",
+          "date": "2023-06-01",
+          "detail": {
+            "it": "Il Comune identifica lo spazio espositivo come ex Nama, conosciuto anche come Karolina, e ne indica l’estensione ai numeri 9–11.",
+            "en": "The city identifies the exhibition venue as the former Nama, also known as Karolina, and gives its address as nos. 9–11.",
+            "sl": "Mesto navaja, da je razstava v nekdanji Nami, znani tudi kot Karolina, in da prostor obsega številki 9 in 11."
+          }
+        },
+        {
+          "title": "V.B.Z. na riječkom Korzu otvorio najveću knjižaru u Hrvatskoj",
+          "url": "https://www.rijeka.hr/v-b-z-na-rijeckom-korzu-otvorio-najvecu-knjizaru-u-hrvatskoj/",
+          "by": "Grad Rijeka",
+          "date": "2024-07-05",
+          "detail": {
+            "it": "Il comunicato d’apertura della libreria indica Korzo 9. Fra i presenti figura la scrittrice fiumana Tea Tulić.",
+            "en": "The city’s opening-day report gives the bookshop’s address as Korzo 9. Rijeka writer Tea Tulić was among those present.",
+            "sl": "Mestno poročilo o odprtju knjigarne navaja naslov Korzo 9. Med navzočimi je bila reška pisateljica Tea Tulić."
+          }
+        },
+        {
+          "title": "Rijeka: u centru grada svečano otvorena najveća knjižara u Hrvatskoj",
+          "url": "https://radio.hrt.hr/radio-rijeka/kultura/rijeka-opet-rastura-u-centru-grada-svecano-otvorenje-najvece-knjizare-u-hrvatskoj-11644909",
+          "by": "Tatjana Sandalj · HRT, Radio Rijeka",
+          "date": "2024-07-05",
+          "detail": {
+            "it": "Servizio radiofonico in croato con registrazioni sul posto. Nel primo audio interviene la libraia Željka Dragaš. Nel secondo si sentono i clienti del giorno dell’apertura.",
+            "en": "Croatian radio report recorded on site. Bookseller Željka Dragaš speaks in the first recording. The second features customers on opening day.",
+            "sl": "Radijski prispevek v hrvaščini s posnetki z odprtja. V prvem govori tudi prodajalka knjig Željka Dragaš, v drugem pa obiskovalci knjigarne."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sulle-carte",
+      "placeId": "fiume",
+      "years": "≈ 1900 · 1956",
+      "title": {
+        "it": "Ritrovare il Corso su due carte",
+        "en": "Finding the Corso on two maps",
+        "sl": "Korzo na dveh načrtih mesta"
+      },
+      "paragraphs": [
+        {
+          "it": "Sulla pianta del 1900 circa il porto aiuta a orientarsi. A un isolato da via Andrássy compare la parola «Corso». La torre civica, uno dei punti di riferimento elencati nella legenda tedesca, aiuta a ritrovare la passeggiata fra il porto e la Cittavecchia. Il disegno precede di qualche anno il progetto di casa Rauschel.",
+          "en": "The harbour gives a bearing on the plan from around 1900. One block inland from Via Andrássy is the word “Corso”. The city tower, listed in the German key, helps locate the promenade between the harbour and the old town. The plan was drawn a few years before Rauschel House was designed.",
+          "sl": "Na načrtu iz časa okoli leta 1900 se lahko orientiramo po pristanišču. Ulico više od ulice Andrássy je vpisano ime »Corso«. V nemški legendi je naveden tudi mestni stolp, po katerem lahko prepoznamo sprehajališče med pristaniščem in starim mestnim jedrom. Načrt je nastal nekaj let pred načrti za Rauschlovo hišo."
+        },
+        {
+          "it": "L’elenco telefonico del 1956 aveva una carta ripiegata in fondo al volume. Nel suo indice delle strade la voce si cerca sotto «Narodne Revolucije». È lo stesso nome che si legge accanto al telefono dell’ufficio crediti. La carta individua la via, l’elenco fornisce il civico e il numero di telefono.",
+          "en": "The 1956 telephone directory came with a fold-out map. The street index on the sheet lists the promenade under “Narodne Revolucije”, the name printed next to the credit office’s telephone number. The map locates the street. The directory supplies the house and telephone numbers.",
+          "sl": "Telefonskemu imeniku iz leta 1956 je bil na koncu priložen zložen načrt mesta. V kazalu ulic na njem najdemo Korzo pod imenom »Narodne Revolucije«, ki je natisnjeno tudi ob telefonu kreditnega oddelka. Načrt nam pokaže ulico, imenik pa navede še hišno in telefonsko številko."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Stadtplan von Fiume",
+          "url": "https://commons.wikimedia.org/wiki/File:Fiume_1900.jpg",
+          "by": {
+            "it": "Autore non identificato · Wikimedia Commons",
+            "en": "Unidentified cartographer · Wikimedia Commons",
+            "sl": "Neznani kartograf · Wikimedia Commons"
+          },
+          "date": {
+            "it": "Circa 1900",
+            "en": "Around 1900",
+            "sl": "Okoli leta 1900"
+          },
+          "detail": {
+            "it": "Pianta in bianco e nero con legenda in tedesco. Si leggono il Corso, via Andrássy e il porto. L’archivio digitale attribuisce alla pianta una data approssimativa.",
+            "en": "Black-and-white plan with a German key. It names the Corso, Via Andrássy and the harbour. The digital record gives an approximate date.",
+            "sl": "Črno-beli načrt z nemško legendo. Označeni so Korzo, ulica Andrássy in pristanišče. Digitalni katalog navaja okvirno letnico."
+          }
+        },
+        {
+          "title": "Telefonski imenik i almanah grada Rijeke sa planom · Plan Rijeke",
+          "url": "https://tile.loc.gov/storage-services/service/eur/eurbb/00290020335/00290020335.pdf#page=231",
+          "by": "Turističko društvo Rijeka · Library of Congress",
+          "date": "1956",
+          "detail": {
+            "it": "Foglio ripiegato in fondo al volume, scansione 231. L’indice delle vie a fianco della pianta permette di rintracciare il nome usato nell’elenco telefonico.",
+            "en": "Fold-out sheet at the back of the directory, scan 231. The street index alongside the map helps locate the name used in the telephone listing.",
+            "sl": "Zložen list na koncu imenika, stran 231 digitalnega izvoda. V kazalu ulic ob načrtu je mogoče poiskati ime, uporabljeno v telefonskem imeniku."
+          }
+        },
+        {
+          "title": "Telefonski imenik i almanah grada Rijeke sa planom",
+          "url": "https://tile.loc.gov/storage-services/service/eur/eurbb/00290020335/00290020335.pdf#page=64",
+          "by": "Turističko društvo Rijeka · Library of Congress",
+          "date": "1956",
+          "detail": {
+            "it": "Pagina stampata 55, colonna centrale, voce Narodni magazin. Il frontespizio data l’aggiornamento al 1º marzo 1956. Nella scansione la voce è al foglio 64.",
+            "en": "Printed page 55, centre column, under Narodni magazin. The title page dates the listings to 1 March 1956. The entry is on scan 64.",
+            "sl": "Tiskana stran 55, srednji stolpec, geslo Narodni magazin. Po podatkih na naslovnici imenik prikazuje stanje 1. marca 1956. Geslo je na 64. strani digitalnega izvoda."
+          }
+        }
+      ],
+      "facsimile": {
+        "src": "assets/fiume-pianta-1900.webp",
+        "width": 2216,
+        "height": 1070,
+        "url": "https://commons.wikimedia.org/wiki/File:Fiume_1900.jpg",
+        "title": {
+          "it": "Apri la pianta di Fiume del 1900 circa",
+          "en": "Open the plan of Rijeka from around 1900",
+          "sl": "Odpri načrt Reke iz časa okoli leta 1900"
+        },
+        "alt": {
+          "it": "Pianta del centro di Fiume. Il Corso corre tra la Cittavecchia e la strada parallela al fronte del porto. A destra la legenda tedesca indica anche la torre civica.",
+          "en": "Plan of central Rijeka. The Corso runs between the old town and the street parallel to the waterfront. The German key on the right includes the city tower.",
+          "sl": "Načrt središča Reke. Korzo poteka med starim mestom in ulico, vzporedno s pristaniško obalo. V nemški legendi na desni je naveden tudi mestni stolp."
+        },
+        "caption": {
+          "it": "Fiume, circa 1900. Cerca «Corso» sopra via Andrássy. La pianta precede il progetto di Ambrosini e mostra la strada senza numeri civici. Autore non identificato, pubblico dominio.",
+          "en": "Rijeka / Fiume, around 1900. Look for “Corso” above Via Andrássy. The plan predates Ambrosini’s design and shows streets without house numbers. Unidentified cartographer, public domain.",
+          "sl": "Reka okoli leta 1900. Poišči napis »Corso« nad ulico Andrássy. Načrt je starejši od Ambrosinijevega projekta in prikazuje ulice brez hišnih številk. Neznani kartograf, javna domena."
+        },
+        "sourceLabel": {
+          "it": "Scheda della pianta",
+          "en": "Map catalogue record",
+          "sl": "Kataložni zapis načrta"
+        },
+        "catalogue": {
+          "id": "corso-fiume-pianta-1900",
+          "title": {
+            "it": "Il Corso prima di casa Rauschel",
+            "en": "The Corso before Rauschel House",
+            "sl": "Korzo pred gradnjo Rauschlove hiše"
+          },
+          "originalTitle": "Stadtplan von Fiume",
+          "by": {
+            "it": "Autore non identificato · Wikimedia Commons",
+            "en": "Unidentified cartographer · Wikimedia Commons",
+            "sl": "Neznani kartograf · Wikimedia Commons"
+          },
+          "date": "≈ 1900",
+          "topic": "Carte geografiche",
+          "note": {
+            "it": "La legenda permette di ritrovare la torre civica e di orientarsi tra Cittavecchia e porto.",
+            "en": "Use the key to find the city tower and the stretch between the old town and the harbour.",
+            "sl": "V legendi poišči mestni stolp in del mesta med starim jedrom in pristaniščem."
+          },
+          "rights": {
+            "it": "Pianta in pubblico dominio, riprodotta da Wikimedia Commons.",
+            "en": "Public-domain map reproduced from Wikimedia Commons.",
+            "sl": "Načrt v javni domeni, vir je Wikimedijina zbirka."
+          },
+          "license": "Public Domain Mark 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+        },
+        "license": "Public Domain Mark 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    }
+  ],
+  "people": [
+    {
+      "id": "franco-papetti",
+      "name": "Franco Papetti",
+      "placeId": "fiume",
+      "era": "esodo",
+      "when": "2021 · 2026",
+      "place": {
+        "it": "Fiume e l’Umbria",
+        "en": "Rijeka / Fiume and Umbria",
+        "sl": "Reka in Umbrija"
+      },
+      "title": {
+        "it": "Franco Papetti e l’insegna dei tappeti",
+        "en": "Franco Papetti and the carpet sign",
+        "sl": "Franco Papetti in napis na trgovini s preprogami"
+      },
+      "intro": {
+        "it": "Da bambino tornava a Fiume per ritrovare i cugini. Due testimonianze pubbliche permettono di seguire il suo legame con la città e con il negozio di famiglia.",
+        "en": "As a child he returned to Rijeka to visit his cousins. In two public accounts he recalls his ties to the city and the family shop.",
+        "sl": "Kot otrok se je vračal na Reko na obisk k sorodnikom. V dveh javnih pričevanjih je pripovedoval o svojih vezeh z mestom in družinsko trgovino."
+      },
+      "headings": [
+        {
+          "it": "Lasciare Fiume a due anni",
+          "en": "Leaving Fiume at two",
+          "sl": "Odhod z Reke pri dveh letih"
+        },
+        {
+          "it": "Le visite ai cugini",
+          "en": "Visiting his cousins",
+          "sl": "Na obisk k sorodnikom"
+        },
+        {
+          "it": "Un nome cercato sulla carta",
+          "en": "Looking up the family name",
+          "sl": "Priimek v trgovskem imeniku"
+        },
+        {
+          "it": "Una risposta in classe",
+          "en": "A word he used at school",
+          "sl": "Beseda, ki jo je uporabljal v šoli"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Franco Papetti era nato a Fiume. Quando i suoi genitori si trasferirono in Umbria aveva due anni. In un’intervista del 2026 ha ricordato perché scelsero quella regione: il padre conosceva Angelo Moratti, che aveva lavorato nella zona mineraria del Trasimeno. Il nonno prese invece la strada di Sanremo.",
+          "en": "Franco Papetti was born in Fiume. He was two when his parents moved to Umbria. In a 2026 interview he explained why they chose the region: his father knew Angelo Moratti, who had worked in the mining industry near Lake Trasimeno. His grandfather went to Sanremo.",
+          "sl": "Franco Papetti se je rodil na Reki. Ko se je s starši preselil v Umbrijo, je bil star dve leti. V intervjuju leta 2026 je pojasnil, zakaj so odšli prav tja. Njegov oče je poznal Angela Morattija, ki je delal v rudarstvu blizu Trazimenskega jezera. Ded se je preselil v Sanremo."
+        },
+        {
+          "it": "A Fiume c’erano ancora i cugini. Franco li raggiungeva dapprima con i genitori, poi da solo. Durante i raduni di famiglia sentiva gli adulti parlare il dialetto della città. Nei bambini riconosceva gli accenti dei luoghi d’Italia in cui erano cresciuti.",
+          "en": "His cousins were still in Rijeka. Franco visited with his parents at first, then on his own. At family gatherings he heard the adults speak the city’s dialect. The children had grown up in different parts of Italy, and he remembered hearing those different accents when they were together.",
+          "sl": "Na Reki so ostali bratranci in sestrične. Franco jih je sprva obiskoval s starši, pozneje sam. Na družinskih srečanjih je poslušal odrasle, ki so govorili v mestnem narečju. Otroci so odraščali v različnih koncih Italije in to je bilo, kot se spominja, slišati v njihovem govoru."
+        },
+        {
+          "it": "Nella testimonianza resa in Liguria nel 2021 Franco legò la partenza della famiglia alla nazionalizzazione dell’impresa. La guida commerciale stampata prima della guerra permette di ritrovare due indirizzi del cognome Papetti tra i mercanti di seta. Una delle voci porta al numero 9 del Corso, dove Franco riconosceva ancora la scritta «Tappeti».",
+          "en": "Speaking to the regional council in Liguria in 2021, Franco linked his family’s departure to the nationalisation of its business. A trade directory printed before the war gives two addresses for silk merchants named Papetti. One leads to number 9 on the Corso, where Franco recalled seeing the word “Tappeti” (carpets).",
+          "sl": "Leta 2021 je Franco pred ligurijskim deželnim svetom odhod družine povezal z nacionalizacijo podjetja. Predvojni trgovski imenik pri prodajalcih svile s priimkom Papetti navaja dva naslova. Eden vodi na Korzo 9, kjer je Franco še prepoznaval napis »Tappeti« (preproge)."
+        },
+        {
+          "it": "Franco ricordava anche una parola che gli usciva spontanea a scuola in Italia. Quando il maestro lo chiamava, rispondeva «comandi», come si usava a Fiume. In famiglia gli raccomandavano di usare l’italiano comune per farsi capire. Intanto i suoi genitori aspettavano tutto l’anno il momento di tornare in città e sentir parlare fiumano.",
+          "en": "Franco also remembered a word that came to him instinctively at school in Italy. When the teacher called on him he would reply “comandi”, the formal acknowledgement he was used to hearing in Fiume. At home the family encouraged him to use standard Italian so people would understand him. His parents looked forward all year to going back and hearing the city’s dialect again.",
+          "sl": "Franco se je spominjal tudi besede, ki mu je v šoli v Italiji sama prišla na jezik. Ko ga je učitelj poklical, se je odzval z besedo »comandi«, kot je bilo v navadi na Reki. Doma so mu svetovali, naj govori knjižno italijanščino, da ga bodo razumeli. Starša pa sta vse leto čakala na vrnitev v mesto, kjer bi spet slišala reško narečje."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Il fiumano riconosciuto: lingua, identità, ritorno",
+          "url": "https://lavoce.hr/cronaca/cronaca-fiumana/il-fiumano-riconosciuto-lingua-identita-ritorno",
+          "by": "Rosanna Turcinovich Giuricin · La Voce del popolo",
+          "date": "2026-05-02",
+          "detail": {
+            "it": "Intervista a Franco Papetti. Racconta la partenza a due anni, le visite ai parenti rimasti e la scritta che riconosceva sul palazzo.",
+            "en": "Interview with Franco Papetti about leaving at the age of two, visiting relatives who stayed and recognising a word on the building.",
+            "sl": "Franco Papetti v intervjuju pripoveduje o odhodu pri dveh letih, obiskih pri sorodnikih, ki so ostali na Reki, in napisu, ki ga je prepoznal na stavbi."
+          }
+        },
+        {
+          "title": "Consiglio regionale della Liguria · Seduta n. 6 del 4 febbraio 2021",
+          "url": "https://www.regione.liguria.it/components/com_publiccompetitions/includes/download.php?id=48435%3Aseduta-4-febbraio-2021.pdf#page=7",
+          "by": "Consiglio regionale della Liguria",
+          "date": "2021-02-04",
+          "detail": {
+            "it": "Pagina stampata 5 del resoconto della seduta. Franco Papetti racconta ai consiglieri liguri in quali circostanze cessò l’attività della famiglia.",
+            "en": "Printed page 5 records Franco Papetti’s account of the end of the family business. The proceedings preserve his statement about nationalisation.",
+            "sl": "Na tiskani strani 5 je zapisana izjava Franca Papettija o prenehanju poslovanja družinskega podjetja. Zapisnik ohranja njegovo pričevanje o nacionalizaciji."
+          }
+        },
+        {
+          "title": "Guida generale di Fiume e Provincia del Carnaro",
+          "url": "https://www.fiumemondo.com/wp-content/uploads/2020/07/GuidaGeneraleDiFiumeProvinciaDelCarnaro1937.pdf#page=185",
+          "by": "Oscar Sterni · Stabilimento tipografico de «La Vedetta d’Italia»",
+          "date": "1937–1938",
+          "detail": {
+            "it": "Pagina stampata 149, colonna destra, rubrica «Seterie». La guida fu stampata a Fiume nel 1937. La scansione si apre al foglio 185.",
+            "en": "Printed page 149, right column, under “Seterie” (silk fabrics). The directory was printed in Rijeka in 1937. The link opens scan 185.",
+            "sl": "Tiskana stran 149, desni stolpec, rubrika »Seterie« (trgovine s svilo). Imenik je izšel na Reki leta 1937. Povezava vodi na 185. stran digitalnega izvoda."
+          }
+        },
+        {
+          "title": "Guida generale di Fiume e Provincia del Carnaro",
+          "url": "https://www.fiumemondo.com/wp-content/uploads/2020/07/GuidaGeneraleDiFiumeProvinciaDelCarnaro1937.pdf#page=187",
+          "by": "Oscar Sterni · Stabilimento tipografico de «La Vedetta d’Italia»",
+          "date": "1937–1938",
+          "detail": {
+            "it": "Pagina stampata 151, colonna destra. Sotto «Tappeti», alla sottovoce «Comuni», si ritrovano Umberto e Demetrio Papetti in Corso 9.",
+            "en": "Printed page 151, right column. Under “Tappeti” (carpets), in the “Comuni” (ordinary) category, the directory again lists Umberto and Demetrio Papetti at 9 Corso.",
+            "sl": "Tiskana stran 151, desni stolpec. Pod geslom »Tappeti« (preproge), v razdelku »Comuni« (navadne), sta Umberto in Demetrio Papetti spet navedena na Korzu 9."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://lavoce.hr/cronaca/cronaca-fiumana/il-fiumano-riconosciuto-lingua-identita-ritorno"
+        ],
+        [
+          "https://lavoce.hr/cronaca/cronaca-fiumana/il-fiumano-riconosciuto-lingua-identita-ritorno"
+        ],
+        [
+          "https://www.regione.liguria.it/components/com_publiccompetitions/includes/download.php?id=48435%3Aseduta-4-febbraio-2021.pdf#page=7",
+          "https://www.fiumemondo.com/wp-content/uploads/2020/07/GuidaGeneraleDiFiumeProvinciaDelCarnaro1937.pdf#page=185",
+          "https://lavoce.hr/cronaca/cronaca-fiumana/il-fiumano-riconosciuto-lingua-identita-ritorno",
+          "https://www.fiumemondo.com/wp-content/uploads/2020/07/GuidaGeneraleDiFiumeProvinciaDelCarnaro1937.pdf#page=187"
+        ],
+        [
+          "https://lavoce.hr/cronaca/cronaca-fiumana/il-fiumano-riconosciuto-lingua-identita-ritorno"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "Il nome della ditta sotto «Tappeti»",
+          "en": "The firm listed under “Tappeti”",
+          "sl": "Ime podjetja pod geslom »Tappeti«"
+        },
+        "body": {
+          "it": "A pagina 151, nella colonna di destra, Umberto e Demetrio figurano fra i venditori di tappeti comuni. La parola che Franco riconosceva sul palazzo è la stessa che il compilatore usava per indicare la merce nel 1937.",
+          "en": "On page 151, in the right column, Umberto and Demetrio are listed as dealers in ordinary carpets. The word Franco recognised on the building is the one the directory used for the goods they sold in 1937.",
+          "sl": "Na strani 151 sta v desnem stolpcu Umberto in Demetrio navedena med prodajalci navadnih preprog. Besedo, ki jo je Franco prepoznal na stavbi, je sestavljavec imenika leta 1937 uporabil za blago, ki sta ga prodajala."
+        },
+        "sourceUrl": "https://www.fiumemondo.com/wp-content/uploads/2020/07/GuidaGeneraleDiFiumeProvinciaDelCarnaro1937.pdf#page=187"
+      },
+      "useStudyImage": true
+    }
+  ],
+  "image": {
+    "src": "assets/fiume-corso-9.webp",
+    "width": 900,
+    "height": 1200,
+    "portrait": true,
+    "title": {
+      "it": "Le vetrine di casa Rauschel nel 2008",
+      "en": "The shopfront of Rauschel House in 2008",
+      "sl": "Izložbe Rauschlove hiše leta 2008"
+    },
+    "credit": {
+      "it": "Le vetrine su due livelli di casa Rauschel, sul Corso, il 6 febbraio 2008. Foto di Грищук ЮН, Wikimedia Commons.",
+      "en": "The shop windows on two floors of Rauschel House on the Korzo, 6 February 2008. Photograph by Грищук ЮН, Wikimedia Commons.",
+      "sl": "Dvonadstropne izložbe Rauschlove hiše na Korzu, 6. februarja 2008. Foto: Грищук ЮН, Wikimedijina zbirka."
+    },
+    "creator": "Грищук ЮН",
+    "shareSrc": "assets/fiume-corso-9-condivisione.jpg",
+    "shareAlt": {
+      "it": "Le vetrine di casa Rauschel sul Corso a Fiume, fotografate nel 2008.",
+      "en": "Shop windows at Rauschel House on the Korzo in Rijeka / Fiume, photographed in 2008.",
+      "sl": "Izložbe Rauschlove hiše na reški ulici Korzo leta 2008."
+    },
+    "alt": {
+      "it": "Casa Rauschel vista dal Corso. Due file di vetrine scure si aprono sotto i balconi in ferro della facciata chiara. Alcuni passanti attraversano la strada.",
+      "en": "Rauschel House seen from the Korzo. Two tiers of dark-framed shop windows sit below the iron balconies of the pale façade. Pedestrians cross the foreground.",
+      "sl": "Pogled s Korza na Rauschlovo hišo. Pod železnimi balkoni na svetlem pročelju sta dve vrsti izložb s temnimi okvirji. V ospredju so mimoidoči."
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Karolina_Rije%C4%8Dka_commercial_centre_on_Korzo_street_001.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "catalogue": {
+      "id": "casa-rauschel-2008",
+      "title": {
+        "it": "Le vetrine di casa Rauschel nel 2008",
+        "en": "The shopfront of Rauschel House in 2008",
+        "sl": "Izložbe Rauschlove hiše leta 2008"
+      },
+      "originalTitle": "Karolina Riječka commercial centre on Korzo street 001",
+      "by": "Грищук ЮН",
+      "date": "2008-02-06",
+      "topic": "Ritratti e luoghi",
+      "rights": {
+        "it": "Foto di Грищук ЮН, ridimensionata per l’atlante. L’anteprima di condivisione è un ritaglio della stessa fotografia.",
+        "en": "Photograph by Грищук ЮН, resized for the atlas. The link preview uses a crop of the same photograph.",
+        "sl": "Foto: Грищук ЮН. Za atlas je fotografija pomanjšana, v predogledu povezave je prikazan njen izrez."
+      },
+      "note": {
+        "it": "Fra le vetrine si legge l’insegna Magma. La foto documenta il palazzo sedici anni prima dell’apertura della libreria.",
+        "en": "The name Magma can be read between the two rows of windows. The photograph shows the building sixteen years before the bookshop opened.",
+        "sl": "Med vrstama izložb je viden napis Magma. Fotografija prikazuje hišo šestnajst let pred odprtjem knjigarne."
+      },
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  }
+}

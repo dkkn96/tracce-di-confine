@@ -89,8 +89,10 @@ function documentFor(id, person) {
   const canonical = new URL("persone/"+id+"/",rootAddress).href;
   const title = person.name + " · Tracce di confine";
   const isBronzin = id === "claudio-bronzin";
-  const image = new URL(isBronzin ? "assets/claudio-bronzin-condivisione.jpg" : "assets/atlante-1800.jpg", rootAddress).href;
-  const imageAlt = isBronzin ? "Claudio Bronzin, da Pola a Firenze. Fotografia del cippo di Vergarolla a Pola nel 2016." : "La Riva di Spalato in un fotocromo di fine Ottocento. Photoglob Zürich, Library of Congress.";
+  const defaultImage = isBronzin ? "assets/claudio-bronzin-condivisione.jpg" : "assets/atlante-1800.jpg";
+  const defaultAlt = isBronzin ? "Claudio Bronzin, da Pola a Firenze. Fotografia del cippo di Vergarolla a Pola nel 2016." : "La Riva di Spalato in un fotocromo di fine Ottocento. Photoglob Zürich, Library of Congress.";
+  const image = new URL(person.shareImage?.src || defaultImage, rootAddress).href;
+  const imageAlt = person.shareImage?.alt || defaultAlt;
   const metadata = [
     meta("og:type","article"), meta("og:site_name","Tracce di confine"), meta("og:locale","it_IT"), meta("og:url",canonical),
     meta("og:title",title), meta("og:description",person.teaser), meta("og:image",image), meta("og:image:type","image/jpeg"),

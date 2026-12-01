@@ -265,6 +265,26 @@ const researchConnections = {
       "title": "La Neptunia da Genova a Melbourne"
     },
     {
+      "href": "studi/corso-9/index.html#le-vetrine",
+      "title": "Le vetrine sul Corso, l’albergo sul retro"
+    },
+    {
+      "href": "studi/corso-9/index.html#due-annuari",
+      "title": "Due registri per lo stesso civico"
+    },
+    {
+      "href": "studi/corso-9/index.html#la-famiglia",
+      "title": "La parola che Franco riconosceva"
+    },
+    {
+      "href": "studi/corso-9/index.html#la-libreria",
+      "title": "Una libraia apre le porte"
+    },
+    {
+      "href": "studi/corso-9/index.html#sulle-carte",
+      "title": "Ritrovare il Corso su due carte"
+    },
+    {
       "href": "studi/porti/index.html#lo-splendido",
       "title": "Lo Splendido, dal cantiere di Fiume al porto di Trieste"
     },
@@ -305,6 +325,12 @@ const researchConnections = {
     {
       "href": "studi/rotte/index.html#da-udine-a-bonegilla",
       "title": "La Neptunia da Genova a Melbourne"
+    }
+  ],
+  "vite/franco-papetti": [
+    {
+      "href": "studi/corso-9/index.html#la-famiglia",
+      "title": "La parola che Franco riconosceva"
     }
   ],
   "luoghi/capodistria": [
@@ -927,6 +953,60 @@ const researchDocuments = [
       }
     ],
     "rightsNote": "Wolfgang Fricke. CC BY 3.0. Fotografia ridimensionata e convertita in WebP."
+  },
+  {
+    "id": "casa-rauschel-2008",
+    "title": "Le vetrine di casa Rauschel nel 2008",
+    "date": "2008-02-06",
+    "plates": [
+      "studio-corso-9"
+    ],
+    "sourceId": "ricerca-61e6c28be04190",
+    "topic": "Ritratti e luoghi",
+    "note": "Fra le vetrine si legge l’insegna Magma. La foto documenta il palazzo sedici anni prima dell’apertura della libreria.",
+    "related": [
+      {
+        "href": "studi/corso-9/index.html",
+        "label": "Fiume, Corso 9"
+      }
+    ],
+    "rightsNote": "Foto di Грищук ЮН, ridimensionata per l’atlante. L’anteprima di condivisione è un ritaglio della stessa fotografia."
+  },
+  {
+    "id": "fiume-rauschel-oglas-1909",
+    "title": "La pubblicità del negozio di Francesco Rauschel",
+    "date": "1909",
+    "plates": [
+      "studio-corso-9-le-vetrine"
+    ],
+    "sourceId": "ricerca-99677f51a20a5f",
+    "topic": "Giornali e libri",
+    "note": "Il nome sulle vetrine disegnate è quello del commerciante che commissionò l’edificio ad Ambrosini.",
+    "related": [
+      {
+        "href": "studi/corso-9/index.html#le-vetrine",
+        "label": "Le vetrine sul Corso, l’albergo sul retro"
+      }
+    ],
+    "rightsNote": "Annuncio del 1909 riprodotto da Branko Metzger-Šober in Peristil 53 (2010), p. 80. La rivista indica la licenza CC BY."
+  },
+  {
+    "id": "corso-fiume-pianta-1900",
+    "title": "Il Corso prima di casa Rauschel",
+    "date": "≈ 1900",
+    "plates": [
+      "studio-corso-9-sulle-carte"
+    ],
+    "sourceId": "ricerca-14266d8534b87e",
+    "topic": "Carte geografiche",
+    "note": "La legenda permette di ritrovare la torre civica e di orientarsi tra Cittavecchia e porto.",
+    "related": [
+      {
+        "href": "studi/corso-9/index.html#sulle-carte",
+        "label": "Ritrovare il Corso su due carte"
+      }
+    ],
+    "rightsNote": "Pianta in pubblico dominio, riprodotta da Wikimedia Commons."
   },
   {
     "id": "legge-180-1978",
@@ -1869,6 +1949,127 @@ const researchDocuments = [
     "origin": "Tavola pubblicata da IstriaNet sulla base del Cadastre national de l’Istrie del 1946, pp. 208–209 secondo la scheda. Sotto Jesenovik la tabella elenca a Paroni due famiglie Soldatić, con le varianti Soldati e Soldatich. I soli cognomi non identificano la famiglia di Gina.",
     "link": "Apri la fonte",
     "localizedBy": true
+  },
+  "ricerca-99677f51a20a5f": {
+    "title": "Secesijska arhitektura Emilija Ambrosinija na riječkom Korzu",
+    "url": "https://hrcak.srce.hr/en/file/293823#page=6",
+    "by": "Branko Metzger-Šober · Peristil 53",
+    "date": "2010",
+    "origin": "A pagina 80 lo storico dell’arte riprende la cronaca di apertura da La Bilancia del 2 ottobre 1907 e riproduce una pubblicità della ditta Rauschel uscita su Il Popolo nel 1909.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-17b6aee900b6fe": {
+    "title": "Emilio Ambrosini · Hotel Royal",
+    "url": "https://www.muzej-rijeka.hr/online-arhiva/ambrosini/ostvarenja-1902-1912.html",
+    "by": "Muzej grada Rijeke",
+    "date": "1902–1912",
+    "origin": "La mostra del Museo civico identifica casa Rauschel al numero 9. Spiega come l’architetto usò le travi in ferro per aprire ampie vetrine su due livelli.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-32501388abc332": {
+    "title": "Šetnja kroz povijest – Riječki hoteli",
+    "url": "https://www.rijeka.hr/setnja-kroz-povijest-rijecki-hoteli/",
+    "by": "Grad Rijeka",
+    "date": "2019",
+    "origin": "Resoconto della visita guidata da Theodor de Canziani. Distingue l’ingresso del negozio sul Corso da quello dell’albergo sul lato sud e nomina Umberto e Demetrio Papetti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-abc99162cbcda5": {
+    "title": "Guida generale di Fiume e Provincia del Carnaro",
+    "url": "https://www.fiumemondo.com/wp-content/uploads/2020/07/GuidaGeneraleDiFiumeProvinciaDelCarnaro1937.pdf#page=185",
+    "by": "Oscar Sterni · Stabilimento tipografico de «La Vedetta d’Italia»",
+    "date": "1937–1938",
+    "origin": "Pagina stampata 149, colonna destra, rubrica «Seterie». La guida fu stampata a Fiume nel 1937. La scansione si apre al foglio 185.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-3b4c7ab290a06b": {
+    "title": "Telefonski imenik i almanah grada Rijeke sa planom",
+    "url": "https://tile.loc.gov/storage-services/service/eur/eurbb/00290020335/00290020335.pdf#page=64",
+    "by": "Turističko društvo Rijeka · Library of Congress",
+    "date": "1956",
+    "origin": "Pagina stampata 55, colonna centrale, voce Narodni magazin. Il frontespizio data l’aggiornamento al 1º marzo 1956. Nella scansione la voce è al foglio 64.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6fab39d415cefd": {
+    "title": "History of Rijeka",
+    "url": "https://www.rijeka.hr/en/city-government/history-of-rijeka/",
+    "by": "Grad Rijeka",
+    "date": "",
+    "origin": "La cronologia del Comune ricostruisce la fine dell’occupazione tedesca il 3 maggio 1945 e il passaggio della città alla Jugoslavia con il trattato del 1947.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-0ff461831dd0ff": {
+    "title": "Consiglio regionale della Liguria · Seduta n. 6 del 4 febbraio 2021",
+    "url": "https://www.regione.liguria.it/components/com_publiccompetitions/includes/download.php?id=48435%3Aseduta-4-febbraio-2021.pdf#page=7",
+    "by": "Consiglio regionale della Liguria",
+    "date": "2021-02-04",
+    "origin": "Pagina stampata 5 del resoconto della seduta. Franco Papetti racconta ai consiglieri liguri in quali circostanze cessò l’attività della famiglia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c45683131af714": {
+    "title": "Il fiumano riconosciuto: lingua, identità, ritorno",
+    "url": "https://lavoce.hr/cronaca/cronaca-fiumana/il-fiumano-riconosciuto-lingua-identita-ritorno",
+    "by": "Rosanna Turcinovich Giuricin · La Voce del popolo",
+    "date": "2026-05-02",
+    "origin": "Intervista a Franco Papetti. Racconta la partenza a due anni, le visite ai parenti rimasti e la scritta che riconosceva sul palazzo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-27c854f8a1103f": {
+    "title": "Guida generale di Fiume e Provincia del Carnaro",
+    "url": "https://www.fiumemondo.com/wp-content/uploads/2020/07/GuidaGeneraleDiFiumeProvinciaDelCarnaro1937.pdf#page=187",
+    "by": "Oscar Sterni · Stabilimento tipografico de «La Vedetta d’Italia»",
+    "date": "1937–1938",
+    "origin": "Pagina stampata 151, colonna destra. Sotto «Tappeti», alla sottovoce «Comuni», si ritrovano Umberto e Demetrio Papetti in Corso 9.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b44fbcf19a8768": {
+    "title": "U staroj Nami na Korzu otvorena izložba Mi.Ona.Coco",
+    "url": "https://www.rijeka.hr/u-staroj-nami-na-korzu-otvorena-izlozba-mi-ona-coco/",
+    "by": "Grad Rijeka",
+    "date": "2023-06-01",
+    "origin": "Il Comune identifica lo spazio espositivo come ex Nama, conosciuto anche come Karolina, e ne indica l’estensione ai numeri 9–11.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7eeced17e27319": {
+    "title": "V.B.Z. na riječkom Korzu otvorio najveću knjižaru u Hrvatskoj",
+    "url": "https://www.rijeka.hr/v-b-z-na-rijeckom-korzu-otvorio-najvecu-knjizaru-u-hrvatskoj/",
+    "by": "Grad Rijeka",
+    "date": "2024-07-05",
+    "origin": "Il comunicato d’apertura della libreria indica Korzo 9. Fra i presenti figura la scrittrice fiumana Tea Tulić.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2ce740de295a72": {
+    "title": "Rijeka: u centru grada svečano otvorena najveća knjižara u Hrvatskoj",
+    "url": "https://radio.hrt.hr/radio-rijeka/kultura/rijeka-opet-rastura-u-centru-grada-svecano-otvorenje-najvece-knjizare-u-hrvatskoj-11644909",
+    "by": "Tatjana Sandalj · HRT, Radio Rijeka",
+    "date": "2024-07-05",
+    "origin": "Servizio radiofonico in croato con registrazioni sul posto. Nel primo audio interviene la libraia Željka Dragaš. Nel secondo si sentono i clienti del giorno dell’apertura.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-14266d8534b87e": {
+    "title": "Stadtplan von Fiume",
+    "url": "https://commons.wikimedia.org/wiki/File:Fiume_1900.jpg",
+    "by": "Autore non identificato · Wikimedia Commons",
+    "date": "Circa 1900",
+    "origin": "Pianta in bianco e nero con legenda in tedesco. Si leggono il Corso, via Andrássy e il porto. L’archivio digitale attribuisce alla pianta una data approssimativa.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-648b7d48c8f309": {
+    "title": "Telefonski imenik i almanah grada Rijeke sa planom · Plan Rijeke",
+    "url": "https://tile.loc.gov/storage-services/service/eur/eurbb/00290020335/00290020335.pdf#page=231",
+    "by": "Turističko društvo Rijeka · Library of Congress",
+    "date": "1956",
+    "origin": "Foglio ripiegato in fondo al volume, scansione 231. L’indice delle vie a fianco della pianta permette di rintracciare il nome usato nell’elenco telefonico.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-61e6c28be04190": {
+    "title": "Karolina Riječka commercial centre on Korzo street 001",
+    "url": "https://commons.wikimedia.org/wiki/File:Karolina_Rije%C4%8Dka_commercial_centre_on_Korzo_street_001.jpg",
+    "by": "Грищук ЮН",
+    "date": "2008-02-06",
+    "origin": "Le vetrine su due livelli di casa Rauschel, sul Corso, il 6 febbraio 2008. Foto di Грищук ЮН, Wikimedia Commons.",
+    "link": "Apri la fonte"
   },
   "ricerca-752fdd7fe5e107": {
     "title": "Šavrinka, Šavrini in Šavrinija v etnografiji in literaturi",
@@ -4492,6 +4693,62 @@ const researchDocuments = [
       ]
     }
   },
+  "franco-papetti": {
+    "name": "Franco Papetti",
+    "placeId": "fiume",
+    "otherPlaceIds": [],
+    "eraId": "esodo",
+    "years": "2021 · 2026",
+    "place": "Fiume e l’Umbria",
+    "headline": "Franco Papetti e l’insegna dei tappeti",
+    "teaser": "Da bambino tornava a Fiume per ritrovare i cugini. Due testimonianze pubbliche permettono di seguire il suo legame con la città e con il negozio di famiglia.",
+    "sections": [
+      {
+        "title": "Lasciare Fiume a due anni",
+        "text": "Franco Papetti era nato a Fiume. Quando i suoi genitori si trasferirono in Umbria aveva due anni. In un’intervista del 2026 ha ricordato perché scelsero quella regione: il padre conosceva Angelo Moratti, che aveva lavorato nella zona mineraria del Trasimeno. Il nonno prese invece la strada di Sanremo.",
+        "refs": [
+          "ricerca-c45683131af714"
+        ]
+      },
+      {
+        "title": "Le visite ai cugini",
+        "text": "A Fiume c’erano ancora i cugini. Franco li raggiungeva dapprima con i genitori, poi da solo. Durante i raduni di famiglia sentiva gli adulti parlare il dialetto della città. Nei bambini riconosceva gli accenti dei luoghi d’Italia in cui erano cresciuti.",
+        "refs": [
+          "ricerca-c45683131af714"
+        ]
+      },
+      {
+        "title": "Un nome cercato sulla carta",
+        "text": "Nella testimonianza resa in Liguria nel 2021 Franco legò la partenza della famiglia alla nazionalizzazione dell’impresa. La guida commerciale stampata prima della guerra permette di ritrovare due indirizzi del cognome Papetti tra i mercanti di seta. Una delle voci porta al numero 9 del Corso, dove Franco riconosceva ancora la scritta «Tappeti».",
+        "refs": [
+          "ricerca-0ff461831dd0ff",
+          "ricerca-abc99162cbcda5",
+          "ricerca-c45683131af714",
+          "ricerca-27c854f8a1103f"
+        ]
+      },
+      {
+        "title": "Una risposta in classe",
+        "text": "Franco ricordava anche una parola che gli usciva spontanea a scuola in Italia. Quando il maestro lo chiamava, rispondeva «comandi», come si usava a Fiume. In famiglia gli raccomandavano di usare l’italiano comune per farsi capire. Intanto i suoi genitori aspettavano tutto l’anno il momento di tornare in città e sentir parlare fiumano.",
+        "refs": [
+          "ricerca-c45683131af714"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "Il nome della ditta sotto «Tappeti»",
+      "body": "A pagina 151, nella colonna di destra, Umberto e Demetrio figurano fra i venditori di tappeti comuni. La parola che Franco riconosceva sul palazzo è la stessa che il compilatore usava per indicare la merce nel 1937.",
+      "refs": [
+        "ricerca-27c854f8a1103f"
+      ]
+    },
+    "shareImage": {
+      "src": "assets/fiume-corso-9-condivisione.jpg",
+      "alt": "Le vetrine di casa Rauschel sul Corso a Fiume, fotografate nel 2008."
+    },
+    "plateId": "studio-corso-9"
+  },
   "marija-franca": {
     "name": "Marija Franca",
     "placeId": "capodistria",
@@ -5524,6 +5781,54 @@ const researchDocuments = [
     "license": {
       "label": "CC BY 3.0",
       "url": "https://creativecommons.org/licenses/by/3.0/"
+    }
+  },
+  "studio-corso-9": {
+    "src": "assets/fiume-corso-9.webp",
+    "width": 900,
+    "height": 1200,
+    "url": "https://commons.wikimedia.org/wiki/File:Karolina_Rije%C4%8Dka_commercial_centre_on_Korzo_street_001.jpg",
+    "title": "Le vetrine di casa Rauschel nel 2008",
+    "alt": "Casa Rauschel vista dal Corso. Due file di vetrine scure si aprono sotto i balconi in ferro della facciata chiara. Alcuni passanti attraversano la strada.",
+    "caption": "Le vetrine su due livelli di casa Rauschel, sul Corso, il 6 febbraio 2008. Foto di Грищук ЮН, Wikimedia Commons.",
+    "credit": "Грищук ЮН",
+    "sourceId": "ricerca-61e6c28be04190",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  "studio-corso-9-le-vetrine": {
+    "src": "assets/fiume-rauschel-reclame-1909.webp",
+    "width": 278,
+    "height": 453,
+    "url": "https://hrcak.srce.hr/en/file/293823#page=6",
+    "title": "La pubblicità del negozio di Francesco Rauschel",
+    "alt": "Annuncio illustrato in bianco e nero. Il nome Francesco Rauschel è ripetuto sulle due fasce delle vetrine. Sopra l’edificio compaiono due stemmi e sotto si vedono persone e carrozze.",
+    "caption": "Annuncio della ditta Rauschel nel giornale fiumano Il Popolo, 1909. Il negoziante faceva stampare il proprio nome sulle vetrine disegnate. Riproduzione da Branko Metzger-Šober, Peristil 53 (2010), p. 80.",
+    "credit": "Francesco Rauschel · Il Popolo",
+    "sourceId": "ricerca-99677f51a20a5f",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY",
+      "url": "https://hrcak.srce.hr/en/peristil"
+    }
+  },
+  "studio-corso-9-sulle-carte": {
+    "src": "assets/fiume-pianta-1900.webp",
+    "width": 2216,
+    "height": 1070,
+    "url": "https://commons.wikimedia.org/wiki/File:Fiume_1900.jpg",
+    "title": "Il Corso prima di casa Rauschel",
+    "alt": "Pianta del centro di Fiume. Il Corso corre tra la Cittavecchia e la strada parallela al fronte del porto. A destra la legenda tedesca indica anche la torre civica.",
+    "caption": "Fiume, circa 1900. Cerca «Corso» sopra via Andrássy. La pianta precede il progetto di Ambrosini e mostra la strada senza numeri civici. Autore non identificato, pubblico dominio.",
+    "credit": "Autore non identificato · Wikimedia Commons",
+    "sourceId": "ricerca-14266d8534b87e",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public Domain Mark 1.0",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
     }
   },
   "studio-san-giovanni-diritti-e-leggi": {

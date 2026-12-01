@@ -13,14 +13,15 @@ DATA = SITE / "edizioni/ricerche"
 BASE = "https://dkkn96.github.io/tracce-di-confine/"
 GROUPS = {
     "Famiglie e spostamenti": ("campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
-    "Lavoro e città": ("savrinke", "servola", "ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
+    "Lavoro e città": ("corso-9", "savrinke", "servola", "ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
     "Scuola e lingue": ("radio-capodistria", "scuole", "voci-istriane"),
     "Guerra e persecuzioni": ("persecuzioni", "el-shatt"),
     "Leggere le fonti": ("confronti", "trattati", "archivi", "nomi", "lessico"),
 }
 ORDER = [slug for group in GROUPS.values() for slug in group]
-FEATURED = ("servola", "radio-capodistria", "alessandria", "el-shatt")
+FEATURED = ("corso-9", "servola", "radio-capodistria", "alessandria")
 HOME = {
+    "corso-9": ("1906–2026", "Fiume, Corso 9", "assets/fiume-corso-9.webp"),
     "savrinke": ("XX secolo", "Marija Franca", "assets/trieste-molo-fronte.webp"),
     "servola": ("1822–1846", "Il catasto di Servola", "assets/trieste-1959-golfo-768.webp"),
     "campagnuzza": ("Gorizia", "Campagnuzza", "assets/campagnuzza-piazza-fiume-750.webp"),
@@ -92,12 +93,18 @@ def shell(data, content):
         src, credit = escape(image["src"]), escape(line(image["credit"]))
         if image.get("url"): credit = a(image["url"],line(image["credit"]))
         if image.get("licenseUrl"): credit += " · " + a(image["licenseUrl"],image.get("license","Licenza"))
-        figure = f'<figure><a href="../../{src}"><img fetchpriority="high" src="../../{src}" alt="{escape(line(image["alt"]),quote=True)}"></a><figcaption>{credit}</figcaption></figure>'
-    photo = image["src"] if image else HOME[slug][2]
+        frame = ' class="portrait-plate"' if image.get("portrait") else ""
+        figure = f'<figure{frame}><a href="../../{src}"><img fetchpriority="high" src="../../{src}" alt="{escape(line(image["alt"]),quote=True)}"></a><figcaption>{credit}</figcaption></figure>'
+    photo = (image.get("shareSrc") or image["src"]) if image else HOME[slug][2]
+    sharing = ""
+    if image and image.get("shareSrc"):
+        sharing = ('<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200">'
+                   '<meta property="og:image:height" content="630"><meta property="og:image:alt" content="'
+                   + escape(line(image["shareAlt"]), quote=True) + '">')
     return f'''<!doctype html>
 <html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(title)} · Tracce di confine</title><link rel="home" href="{BASE}"><link rel="canonical" href="{url}">
-<meta name="description" content="{escape(intro,quote=True)}"><meta property="og:type" content="article"><meta property="og:title" content="{escape(title,quote=True)}"><meta property="og:description" content="{escape(intro,quote=True)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}{photo}"><meta property="og:locale" content="it_IT">
+<meta name="description" content="{escape(intro,quote=True)}"><meta property="og:type" content="article"><meta property="og:title" content="{escape(title,quote=True)}"><meta property="og:description" content="{escape(intro,quote=True)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}{photo}">{sharing}<meta property="og:locale" content="it_IT">
 <link rel="icon" href="../../assets/segno.svg" type="image/svg+xml"><link rel="stylesheet" href="../../stile.css"><link rel="stylesheet" href="../studi.css"></head>
 <body><a class="skip" href="#contenuto">Vai al contenuto</a><header class="masthead"><div class="wrap header-inner"><a class="brand" href="../../index.html"><img src="../../assets/segno.svg" alt="" width="39" height="39"><span>Tracce di confine</span></a><span class="brand-sub">Atlante storico<br>dell’Adriatico orientale</span><nav aria-label="Navigazione principale">{links}</nav></div></header>
 <main class="wrap study-page{pack_class}" id="contenuto" tabindex="-1"><nav class="crumbs" aria-label="Posizione">{a("../index.html","Studi")}<span aria-hidden="true">/</span><span>{escape(title)}</span></nav>
@@ -142,13 +149,22 @@ def chapters_page(data, names):
         if c.get("worksheet") and c.get("instructorKey"):
             paragraphs += classroom.worksheet(c["worksheet"], c["instructorKey"])
         if c.get("evidence"):
-            pairs = "".join(f'<div><dt>{escape(line(e["label"]))}</dt><dd>{escape(line(e["value"]))}</dd></div>' for e in c["evidence"])
-            paragraphs = '<dl class="source-comparison">' + pairs + '</dl>' + paragraphs
+            pairs = []
+            for entry in c["evidence"]:
+                original_lang = entry.get("originalLang")
+                if original_lang and original_lang not in LANGS:
+                    raise ValueError(f'Unknown source language in {data["id"]}/{c["id"]}: {original_lang}')
+                attrs = f' lang="{original_lang}" translate="no"' if original_lang else ""
+                pairs.append(f'<div><dt>{escape(line(entry["label"]))}</dt><dd{attrs}>{escape(line(entry["value"]))}</dd></div>')
+            paragraphs = '<dl class="source-comparison">' + "".join(pairs) + '</dl>' + paragraphs
         if "facsimile" in c:
             image = c["facsimile"]
             src = "../../" + image["src"]
-            source = a(image["url"], "Fascicolo originale")
-            paragraphs += (f'<details class="chapter-facsimile"><summary>{escape(line(image["title"]))}</summary>'
+            source = a(image["url"], line(image.get("sourceLabel")) or "Fascicolo originale")
+            if image.get("licenseUrl"):
+                source += " · " + a(image["licenseUrl"], image["license"], ' translate="no"')
+            frame = " compact-facsimile" if image.get("compact") else ""
+            paragraphs += (f'<details class="chapter-facsimile{frame}"><summary>{escape(line(image["title"]))}</summary>'
                            f'<figure><button type="button" class="facsimile-zoom" aria-pressed="false" hidden>Ingrandisci il documento</button><div class="facsimile-sheet" tabindex="0"><img loading="lazy" src="{escape(src,quote=True)}" alt="{escape(line(image["alt"]),quote=True)}"></div>'
                            f'<figcaption>{escape(line(image["caption"]))} {source}</figcaption></figure></details>')
         people = [a("../../persone/"+slug+"/index.html",names[slug]) for slug in c.get("people",[]) if slug in names]
@@ -286,6 +302,8 @@ def build():
                 people[p["id"]]["editorialImage"] = {key:line(value) if isinstance(value,dict) else value for key,value in art.items()}
             if p.get("useStudyImage"):
                 photo = d["image"]
+                if photo.get("shareSrc"):
+                    people[p["id"]]["shareImage"] = {"src":photo["shareSrc"], "alt":line(photo["shareAlt"])}
                 key = "studio-"+slug
                 illustration = {**{field:photo[field] for field in ("src","width","height","url")}, "title":line(photo["title"]), "alt":line(photo["alt"]), "caption":line(photo["credit"]), "credit":line(photo["creator"]), "sourceId":src_id(photo["url"]), "nativeZoom":True}
                 if photo.get("licenseUrl"): illustration["license"]={"label":photo["license"],"url":photo["licenseUrl"]}
