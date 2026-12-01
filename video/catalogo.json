@@ -1,0 +1,508 @@
+{
+  "channel": {
+    "name": "ANVGD Comitato provinciale di Gorizia",
+    "url": "https://www.youtube.com/@anvgdgorizia"
+  },
+  "films": [
+    {
+      "slug": "nino-ceccarelli-borovnica",
+      "id": "ISIc8aql60w",
+      "title": "Borovnica nella voce di Nino Ceccarelli",
+      "date": "2026-05-20",
+      "seconds": 621,
+      "category": "Testimonianze",
+      "place": "Borovnica, Slovenia",
+      "credit": "Nino Ceccarelli, testimone. Alberto Urizio ha raccolto la sua voce. Introduzione di Maria Grazia Ziberna.",
+      "summary": "Un giovane romagnolo in servizio alla frontiera finisce prigioniero in Slovenia nel 1945. A distanza di decenni torna su quel periodo in dieci minuti di testimonianza.",
+      "context": "Ascolta quali episodi Ceccarelli lega alla propria esperienza. Nel saggio di Urška Lampe, le lettere e gli elenchi dei dispersi fanno emergere anche il punto di vista delle famiglie che cercavano i prigionieri.",
+      "related": [
+        {
+          "label": "Nino Ceccarelli e il campo di Borovnica",
+          "href": "persone/nino-ceccarelli/index.html"
+        },
+        {
+          "label": "Borovnica sulla carta dell’atlante",
+          "href": "index.html#luoghi/borovnica"
+        }
+      ],
+      "references": [
+        {
+          "label": "ANVGD · l’incontro con Franco Gobbato e la testimonianza di Ceccarelli",
+          "url": "https://www.anvgd.it/le-ricerche-di-franco-gobbato-e-la-testimonianza-di-nino-ceccarelli-presentate-dallanvgd-gorizia/"
+        },
+        {
+          "label": "Urška Lampe · Borovnica nella memoria dei prigionieri, Acta Histriae",
+          "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-64FANEGX?language=eng"
+        }
+      ]
+    },
+    {
+      "slug": "erminia-dionis",
+      "id": "S0s7tqyBx7M",
+      "title": "Una vita appesa a un filo",
+      "date": "2024-03-27",
+      "seconds": 4670,
+      "category": "Libri e ricerche",
+      "place": "Visinada e Trieste",
+      "credit": "Erminia Dionis Bernobi, testimone intervistata nel volume. Rossana B. Mondoni, curatrice.",
+      "summary": "Da adolescente Erminia lasciò l’Istria. A Trieste la sua vita riprese in una sartoria. Rossana Mondoni ha raccolto la sua voce in una lunga intervista per il libro presentato nell’incontro.",
+      "context": "Nella scheda biografica puoi leggere anche il racconto che Dionis firmò per un giornale della comunità giuliana. Confronta gli episodi che sceglie di narrare in prima persona con il ritratto costruito dalla curatrice.",
+      "related": [
+        {
+          "label": "Erminia Dionis e la sartoria a Trieste",
+          "href": "persone/erminia-dionis/index.html"
+        },
+        {
+          "label": "Norma Cossetto e le carte della famiglia",
+          "href": "persone/norma-cossetto/index.html"
+        },
+        {
+          "label": "Trieste nel Novecento",
+          "href": "index.html#luoghi/trieste"
+        }
+      ],
+      "references": [
+        {
+          "label": "ANVGD · Erminia Dionis consegna il libro al sindaco di Trieste",
+          "url": "https://www.anvgd.it/erminia-dionis-ha-regalato-al-sindaco-di-trieste-il-suo-libro-di-memorie/"
+        }
+      ]
+    },
+    {
+      "slug": "pedena-pietro-rensi",
+      "id": "P7lgx2kVcik",
+      "title": "Pedena, un borgo istriano tra guerra e dopoguerra",
+      "date": "2023-03-03",
+      "seconds": 3357,
+      "category": "Libri e ricerche",
+      "place": "Pedena / Pićan",
+      "credit": "Guido Rumici, autore. Marco Rensi interviene, Tullio Svettini legge. Introduce Maria Grazia Ziberna.",
+      "summary": "Una parrocchia dell’Istria interna attraversa la guerra e il passaggio alla Jugoslavia. Il diario di don Pietro Rensi offre a Guido Rumici una traccia per seguire che cosa cambiò nel paese.",
+      "context": "Rensi mise per iscritto i ricordi del 1943–1948 alla fine degli anni Cinquanta. Rumici ricevette il manoscritto dal nipote Tullio e segnalò nelle note le correzioni di date e nomi. Nel filmato Tullio Svettini presta la voce ai brani scelti per la presentazione.",
+      "related": [
+        {
+          "label": "Pietro Rensi e il diario di Pedena",
+          "href": "persone/pietro-rensi/index.html"
+        },
+        {
+          "label": "Il borgo di Pedena / Pićan",
+          "href": "index.html#luoghi/pedena"
+        },
+        {
+          "label": "Un altro quaderno parrocchiale, a Gorizia",
+          "href": "persone/luciano-manzin/index.html"
+        }
+      ],
+      "references": [
+        {
+          "label": "ANVGD · il libro, il diario e i partecipanti all’incontro",
+          "url": "https://www.anvgd.it/pedena-borgo-istriano-travolto-dalla-storia/"
+        },
+        {
+          "label": "Diocesi di Trento · don Pietro Rensi tra Trentino e Istria",
+          "url": "https://www.diocesitn.it/wp-content/uploads/2025/05/VOLANTINO-RENSI.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "campagnuzza",
+      "id": "qqaFlbUe6Ag",
+      "title": "Campagnuzza, storia del villaggio dell’esule",
+      "date": "2023-02-19",
+      "seconds": 1428,
+      "category": "Documentari",
+      "place": "Gorizia",
+      "credit": "Giovanni Ziberna e Valeria Baldan, regia. ANVGD Gorizia con il Centro di Documentazione Multimediale.",
+      "summary": "L’esodo entra nella storia di Gorizia attraverso le vie e le case di un quartiere. Il documentario ricostruisce la nascita del villaggio e il trasferimento del collegio Fabio Filzi in via Pola.",
+      "context": "Brunetta Sirotti ricordava quando sua madre andava ad arieggiare la nuova casa. Don Luciano Manzin teneva un quaderno sui primi anni della parrocchia. Le due storie permettono di datare passaggi diversi della vita del quartiere.",
+      "related": [
+        {
+          "label": "Brunetta Sirotti e il trasloco a Campagnuzza",
+          "href": "persone/brunetta-sirotti/index.html"
+        },
+        {
+          "label": "Luciano Manzin e la prima cappella",
+          "href": "persone/luciano-manzin/index.html"
+        },
+        {
+          "label": "Le case e la parrocchia, due cronologie a confronto",
+          "href": "index.html#letture/campagnuzza-case-e-parrocchia"
+        }
+      ],
+      "references": [
+        {
+          "label": "ANVGD · origine e realizzazione del documentario",
+          "url": "https://www.anvgd.it/campagnuzza-storia-del-villaggio-dellesule-di-gorizia/"
+        }
+      ]
+    },
+    {
+      "slug": "laterina",
+      "id": "CR6Z3HDB6l4",
+      "title": "La patria perduta. Vita nel campo profughi di Laterina",
+      "date": "2022-03-26",
+      "seconds": 4885,
+      "category": "Libri e ricerche",
+      "place": "Laterina, Arezzo",
+      "credit": "Elio Varutti, autore. Con Rosalba Meneghini e Maria Grazia Ziberna.",
+      "summary": "Dopo l’arrivo in Italia molte famiglie passarono anni in un centro di raccolta. A Laterina, in Toscana, i registri conservarono i nomi degli ospiti. Le testimonianze restituiscono la vita nelle baracche e a scuola.",
+      "context": "La scheda di Silvana Vellenich segue una delle bambine che vissero nel campo. L’elenco nominale e il suo ricordo della scuola permettono di passare dalla storia dell’istituzione a quella di un’alunna.",
+      "related": [
+        {
+          "label": "Silvana Vellenich, un’alunna a Laterina",
+          "href": "persone/silvana-vellenich/index.html"
+        },
+        {
+          "label": "Le partenze dall’Istria, da Fiume e dalla Dalmazia",
+          "href": "index.html#atlante/esodo"
+        }
+      ],
+      "references": [
+        {
+          "label": "FederEsuli · elenco di Laterina, lettera V",
+          "url": "https://www.federesuli.org/memoria/campi-di-raccolta-profughi-ed-insediamenti-in-italia/laterina-arezzo/campo-di-raccolta-profughi-di-laterina/lettera-v/"
+        },
+        {
+          "label": "ANVGD · la ricerca di Elio Varutti a Laterina",
+          "url": "https://www.anvgd.it/presentato-a-laterina-il-libro-di-varutti-sul-campo-profughi/"
+        }
+      ]
+    },
+    {
+      "slug": "norma-cossetto-vergarolla",
+      "id": "jketwoc1u_4",
+      "title": "Norma Cossetto e Vergarolla",
+      "date": "2021-05-30",
+      "seconds": 1917,
+      "category": "Lezioni e incontri",
+      "place": "Istria e Pola",
+      "credit": "Maria Grazia Ziberna, lezione per la scuola Locchi.",
+      "summary": "Una conferenza accosta la vicenda della studentessa Norma Cossetto nell’autunno 1943 alla strage di Vergarolla dell’agosto 1946. I due episodi appartengono a momenti diversi della storia istriana.",
+      "context": "Per il 1943 il dossier di Norma conserva una lettera della sorella Licia. Per il 1946 Claudio Bronzin racconta la giornata sul pontile. Mettere accanto queste fonti aiuta a riconoscere il punto di vista di una familiare, di un sopravvissuto e di chi racconta a scuola molti anni dopo.",
+      "related": [
+        {
+          "label": "Le carte e la storia di Norma Cossetto",
+          "href": "persone/norma-cossetto/index.html"
+        },
+        {
+          "label": "Claudio Bronzin sul pontile di Vergarolla",
+          "href": "persone/claudio-bronzin/index.html"
+        },
+        {
+          "label": "Il dossier sulla strage di Vergarolla",
+          "href": "dossier/vergarolla/index.html"
+        }
+      ],
+      "references": [
+        {
+          "label": "Università di Padova · le carte di Norma Cossetto",
+          "url": "https://ilbolive.unipd.it/it/news/cultura/colpa-fatale-essere-italiana"
+        }
+      ]
+    },
+    {
+      "slug": "maria-pasquinelli",
+      "id": "Xvc6M0Nzuqk",
+      "title": "Tutto ciò che vidi. Parla Maria Pasquinelli",
+      "date": "2021-05-07",
+      "seconds": 5044,
+      "category": "Libri e ricerche",
+      "place": "Pola e Trieste",
+      "credit": "Rosanna Turcinovich e Rossana Poletti, autrici.",
+      "summary": "Le autrici presentano le carte di Maria Pasquinelli, che il 10 febbraio 1947 a Pola uccise l’ufficiale britannico Robert de Winton. Il libro nasce da documenti che Pasquinelli affidò loro.",
+      "context": "Affianca alle parole di Pasquinelli le risposte che i parlamentari ottennero a Londra e a Roma. Cambiano la domanda, il destinatario e ciò che ciascun documento dice sull’uccisione, sul processo e sulla grazia.",
+      "related": [
+        {
+          "label": "Maria Pasquinelli e Robert de Winton",
+          "href": "persone/maria-pasquinelli/index.html"
+        },
+        {
+          "label": "Il trattato di pace e i nuovi confini",
+          "href": "index.html#atlante/trattati"
+        }
+      ],
+      "references": [
+        {
+          "label": "Camera dei Comuni · la risposta sull’uccisione di de Winton, 18 febbraio 1947",
+          "url": "https://api.parliament.uk/historic-hansard/commons/1947/feb/18/brigadier-de-winton-murder"
+        },
+        {
+          "label": "Camera dei deputati · la discussione sulla grazia",
+          "url": "https://documenti.camera.it/_dati/leg03/lavori/stenografici/sed0369/sed0369.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "slug": "amministrare-il-dopoguerra",
+      "id": "HdSnyF1G47U",
+      "title": "Nazionalizzazione e amministrazione tra le due guerre",
+      "date": "2022-06-04",
+      "seconds": 3681,
+      "category": "Libri e ricerche",
+      "place": "Gorizia e le nuove province italiane",
+      "credit": "Davide Rossi e Giuseppe Parlato all’incontro di èStoria. Modera Lorenzo Salimbeni. Volume a cura di Davide Lo Presti e Davide Rossi.",
+      "summary": "Alla fine della Grande guerra lo Stato italiano dovette organizzare il rientro degli sfollati, la ricostruzione e l’amministrazione dei territori appena occupati. Il Ministero per le Terre Liberate fu uno degli strumenti di questa transizione.",
+      "context": "Il libro documenta problemi concreti di governo già presenti nel 1919. La storia di Maria Hofer, sfollata goriziana, permette di osservare lo stesso dopoguerra dal punto di vista di chi voleva rientrare a casa.",
+      "related": [
+        {
+          "label": "La fine della monarchia asburgica",
+          "href": "index.html#atlante/grandeGuerra"
+        },
+        {
+          "label": "Maria Hofer e l’esperienza dello sfollamento",
+          "href": "persone/maria-hofer/index.html"
+        },
+        {
+          "label": "Il passaggio dall’annessione all’italianizzazione",
+          "href": "index.html#atlante/fascismo"
+        }
+      ],
+      "references": [
+        {
+          "label": "FrancoAngeli · indice e introduzione dei curatori",
+          "url": "https://static.francoangeli.it/fa-contenuti/area_pdfdemo/1590.2.8_demo.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "radici-irredentismo",
+      "id": "NkAICy1UC_U",
+      "title": "Alle radici dell’irredentismo",
+      "date": "2023-03-24",
+      "seconds": 3425,
+      "category": "Libri e ricerche",
+      "place": "Trieste e Istria",
+      "credit": "Pamela Tedesco, autrice. Con Fulvio Salimbeni. Introduce Maria Grazia Ziberna.",
+      "summary": "Nella Venezia Giulia dell’Ottocento anche una disputa su chi avesse abitato per primo una terra poteva diventare un argomento politico. Pamela Tedesco ricostruisce l’uso della storia da parte degli irredentisti.",
+      "context": "Giuseppina Martinuzzi è fra le figure studiate dall’autrice. La sua successiva adesione al socialismo permette di seguire come mutarono, nel corso di una vita, i rapporti fra appartenenza nazionale e solidarietà operaia.",
+      "related": [
+        {
+          "label": "Giuseppina Martinuzzi, maestra ad Albona e Trieste",
+          "href": "persone/giuseppina-martinuzzi/index.html"
+        },
+        {
+          "label": "Porti e società della monarchia asburgica",
+          "href": "index.html#atlante/impero"
+        }
+      ],
+      "references": [
+        {
+          "label": "CDM · i protagonisti della ricerca di Pamela Tedesco",
+          "url": "https://www.arcipelagoadriatico.it/alle-radici-dellirredentismo/"
+        }
+      ]
+    },
+    {
+      "slug": "le-tabacchine",
+      "id": "PgW0YuPm5Jw",
+      "title": "Le tabacchine",
+      "date": "2022-07-11",
+      "seconds": 4456,
+      "category": "Teatro e poesia",
+      "place": "Grado",
+      "credit": "Associazione Grado Teatro. Testo di Giorgio Amodeo e Tullio Svettini, regia di Giorgio Amodeo.",
+      "summary": "Quante sigarette bisognava confezionare per guadagnarsi la paga? Grado Teatro porta in scena il lavoro delle donne nelle manifatture di tabacco, fra salario a rendimento, rischi per la salute e autonomia economica.",
+      "context": "Quadri recitati e canzoni sono una scelta degli autori contemporanei. Nella storia di Giuseppina Martinuzzi puoi incontrare un’altra voce sul lavoro femminile, attraverso gli scritti di una militante attiva fra Otto e Novecento.",
+      "related": [
+        {
+          "label": "Giuseppina Martinuzzi e il mondo del lavoro",
+          "href": "persone/giuseppina-martinuzzi/index.html"
+        },
+        {
+          "label": "Le città e i ceti sociali della costa",
+          "href": "index.html#atlante/impero"
+        }
+      ],
+      "references": [
+        {
+          "label": "Ente Regionale Teatrale del Friuli Venezia Giulia · scheda di sala",
+          "url": "https://ertfvg.it/spettacoli/le-tabacchine/"
+        }
+      ]
+    },
+    {
+      "slug": "bepi-nider",
+      "id": "YuJv-oQCggA",
+      "title": "Istria e No dimentichemo",
+      "date": "2023-04-25",
+      "seconds": 250,
+      "category": "Teatro e poesia",
+      "place": "Rovigno / Rovinj",
+      "credit": "Poesie di Giuseppe «Bepi» Nider, lette da Tullio Svettini. Grafiche di Maria Grazia Ziberna.",
+      "summary": "Due liriche del rovignese Bepi Nider affidano al dialetto il ricordo dell’Istria. Tullio Svettini, nato a Rovigno e vissuto a Grado, le rilegge per il comitato di Gorizia.",
+      "context": "La lettura conserva suoni e inflessioni che sulla pagina si possono soltanto immaginare. Accostala alla scrittura di Nelida Milani, rimasta a Pola, per confrontare due modi di ricordare in italiano l’Istria del dopoguerra.",
+      "related": [
+        {
+          "label": "Nelida Milani e la lingua di chi è rimasto a Pola",
+          "href": "persone/nelida-milani/index.html"
+        },
+        {
+          "label": "Le partenze dall’Istria, da Fiume e dalla Dalmazia",
+          "href": "index.html#atlante/esodo"
+        }
+      ],
+      "references": [
+        {
+          "label": "ANVGD · autore, interprete e testi letti",
+          "url": "https://www.anvgd.it/istria-e-no-dimentichemo-di-bepi-nider/"
+        }
+      ]
+    },
+    {
+      "slug": "esuli-due-volte",
+      "id": "2UTp8_kMbvQ",
+      "title": "Esuli due volte",
+      "date": "2023-03-08",
+      "seconds": 2892,
+      "category": "Libri e ricerche",
+      "place": "Istria, Italia e diaspora oltreoceano",
+      "credit": "Rosanna Turcinovich, autrice. Introduce Maria Grazia Ziberna.",
+      "summary": "Per alcune famiglie l’arrivo in Italia fu soltanto la prima partenza. Rosanna Turcinovich ha raccolto interviste sulla successiva emigrazione oltreoceano e sui legami ricostruiti a distanza.",
+      "context": "Le pagine su Laterina raccontano il periodo trascorso nel centro di raccolta. Le voci riunite da Turcinovich allargano la prospettiva a chi dovette cercare ancora una casa e un lavoro in un altro paese.",
+      "related": [
+        {
+          "label": "Le partenze dall’Istria, da Fiume e dalla Dalmazia",
+          "href": "index.html#atlante/esodo"
+        },
+        {
+          "label": "L’attesa di una famiglia nel campo di Laterina",
+          "href": "persone/silvana-vellenich/index.html"
+        }
+      ],
+      "references": [
+        {
+          "label": "ANVGD · l’incontro di Gorizia con Rosanna Turcinovich",
+          "url": "https://www.anvgd.it/anvgd-gorizia-ha-presentato-esuli-due-volte-dalle-proprie-case-dalla-propria-patria/"
+        }
+      ]
+    },
+    {
+      "slug": "franco-gobbato-borovnica",
+      "id": "gqZUXeQDlW4",
+      "title": "Borovnica e altri campi di Tito. La patria sconfitta",
+      "date": "2026-07-02",
+      "seconds": 4704,
+      "category": "Libri e ricerche",
+      "place": "Borovnica e l’Adriatico settentrionale",
+      "credit": "Franco Gobbato, autore. Introduce Maria Grazia Ziberna. Nell’incontro viene presentata la testimonianza di Nino Ceccarelli.",
+      "summary": "Gobbato presenta le ricerche da cui sono nati due suoi volumi. La prigionia di Nino Ceccarelli fa entrare una vicenda individuale nella discussione sui campi jugoslavi del dopoguerra.",
+      "context": "Si possono ascoltare separatamente i dieci minuti della testimonianza di Ceccarelli e l’incontro più ampio con Gobbato. Lo studio di Lampe aiuta a capire che cosa si può ricostruire dagli elenchi parziali dei dispersi.",
+      "related": [
+        {
+          "label": "Nino Ceccarelli e il campo di Borovnica",
+          "href": "persone/nino-ceccarelli/index.html"
+        },
+        {
+          "label": "Le repressioni del 1943 e del 1945",
+          "href": "index.html#atlante/violenze"
+        }
+      ],
+      "references": [
+        {
+          "label": "ANVGD · l’incontro con Franco Gobbato e la testimonianza di Ceccarelli",
+          "url": "https://www.anvgd.it/le-ricerche-di-franco-gobbato-e-la-testimonianza-di-nino-ceccarelli-presentate-dallanvgd-gorizia/"
+        },
+        {
+          "label": "Urška Lampe · Borovnica nella memoria dei prigionieri, Acta Histriae",
+          "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-64FANEGX?language=eng"
+        }
+      ]
+    },
+    {
+      "slug": "santin-seminario-gorizia",
+      "id": "ez0vW47Hhs8",
+      "title": "Il vescovo Santin e il seminario di Gorizia",
+      "date": "2021-06-24",
+      "seconds": 5574,
+      "category": "Lezioni e incontri",
+      "place": "Gorizia, Trieste e Capodistria",
+      "credit": "Ivan Portelli sul seminario, Ettore Malnati su Antonio Santin. Introduce Maria Grazia Ziberna.",
+      "summary": "Nel seminario del Litorale austriaco si incontravano giovani italiani, sloveni e croati. L’incontro attraversa gli anni della loro formazione e l’episcopato novecentesco di Antonio Santin.",
+      "context": "Segui i due interventi tenendo presenti i diversi periodi. Le biografie di Pietro Rensi e Luciano Manzin permettono di ricostruire, su scala parrocchiale, come preti e fedeli vissero i cambi di sovranità e gli spostamenti di popolazione.",
+      "related": [
+        {
+          "label": "Pietro Rensi e il diario di Pedena",
+          "href": "persone/pietro-rensi/index.html"
+        },
+        {
+          "label": "Luciano Manzin e la prima cappella",
+          "href": "persone/luciano-manzin/index.html"
+        },
+        {
+          "label": "La frontiera a Gorizia",
+          "href": "index.html#luoghi/gorizia"
+        }
+      ],
+      "references": [
+        {
+          "label": "Diocesi di Trieste · cronologia dei vescovi",
+          "url": "https://www.diocesi.trieste.it/cronotassi-dei-vescovi-di-trieste/"
+        },
+        {
+          "label": "Dizionario Biografico degli Italiani · Antonio Santin",
+          "url": "https://www.treccani.it/enciclopedia/antonio-santin_%28Dizionario-Biografico%29/"
+        }
+      ]
+    },
+    {
+      "slug": "polle-il-figlio-unico",
+      "id": "jDN_CJu_iNY",
+      "title": "Polle, il figlio unico",
+      "date": "2024-07-11",
+      "seconds": 4696,
+      "category": "Libri e ricerche",
+      "place": "Parenzo / Poreč",
+      "credit": "Gian Paolo Polesini con Margherita Reguitti. Letture di Tullio Svettini, introduzione di Maria Grazia Ziberna.",
+      "summary": "Gian Paolo Polesini rielabora in un romanzo le vicende della propria famiglia, legata a Parenzo. Le letture di Tullio Svettini permettono di ascoltare la voce narrativa accanto a quella dell’autore.",
+      "context": "Il Museo del territorio parentino conserva un fondo della famiglia Polesini. Il suo inventario offre un punto di confronto per chi vuole passare dalla narrazione familiare alle carte conservate nella città.",
+      "related": [
+        {
+          "label": "Le partenze dall’Istria, da Fiume e dalla Dalmazia",
+          "href": "index.html#atlante/esodo"
+        },
+        {
+          "label": "Un’altra scrittura istriana, a Pola",
+          "href": "persone/nelida-milani/index.html"
+        }
+      ],
+      "references": [
+        {
+          "label": "Museo del territorio parentino · archivio Polesini",
+          "url": "https://www.muzejporec.hr/it/progetti/archivio-polesini/"
+        },
+        {
+          "label": "ANVGD · incontro con Gian Paolo Polesini",
+          "url": "https://www.anvgd.it/lanvgd-gorizia-ha-presentato-polle-il-figlio-unico-di-gian-paolo-polesini/"
+        }
+      ]
+    },
+    {
+      "slug": "occhi-mediterranei",
+      "id": "MdJ4EEAUaQc",
+      "title": "Occhi mediterranei",
+      "date": "2021-05-07",
+      "seconds": 3628,
+      "category": "Libri e ricerche",
+      "place": "Istria, Dalmazia e Mediterraneo",
+      "credit": "Christophe Palomar, Dario Fertilio e Rosanna Turcinovich, autori.",
+      "summary": "Tre autori con storie familiari diverse presentano un libro costruito attorno agli spostamenti nel Mediterraneo. L’incontro integrale restituisce spazio alle loro voci e alle diverse geografie dei racconti.",
+      "context": "La storia di Ottavio Missoni fa seguire un itinerario adriatico preciso, da Ragusa a Zara e poi in Italia. Il dialogo fra gli autori consente di confrontare quella traiettoria con migrazioni che superarono il bacino dell’Adriatico.",
+      "related": [
+        {
+          "label": "Ottavio Missoni fra Ragusa, Zara e l’Italia",
+          "href": "persone/ottavio-missoni/index.html"
+        },
+        {
+          "label": "La città di Zara / Zadar",
+          "href": "index.html#luoghi/zara"
+        }
+      ],
+      "references": [
+        {
+          "label": "ANVGD · il progetto e l’incontro con i tre autori",
+          "url": "https://www.anvgd.it/anvgd-gorizia-pronti-al-futuro-tramandando-il-passato/"
+        }
+      ]
+    }
+  ]
+}

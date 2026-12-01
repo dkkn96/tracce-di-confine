@@ -1,0 +1,301 @@
+import { readFile, mkdir, writeFile } from "node:fs/promises";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+// Usage: node .redazione/generate-video-pages.mjs [site-root] [output-root] [catalog.json]
+const scriptDir = path.dirname(fileURLToPath(import.meta.url));
+const [siteArg, outputArg, catalogArg] = process.argv.slice(2);
+const site = path.resolve(siteArg || path.join(scriptDir, ".."));
+const output = path.resolve(outputArg || site);
+const catalogPath = path.resolve(catalogArg || path.join(site, "video", "catalogo.json"));
+const catalog = JSON.parse(await readFile(catalogPath, "utf8"));
+const homeHtml = await readFile(path.join(site, "index.html"), "utf8");
+const homeMatch = homeHtml.match(/<link\s+rel="home"\s+href="([^"]+)"\s*>/i);
+if (!homeMatch) throw new Error("Could not find the site's rel=home URL in index.html");
+const siteUrl = new URL(homeMatch[1]);
+
+function requiredText(value, label) {
+  if (typeof value !== "string" || !value.trim()) throw new Error(`${label} must be a non-empty string`);
+  return value.trim();
+}
+
+function webUrl(value, label) {
+  const parsed = new URL(requiredText(value, label));
+  if (parsed.protocol !== "https:" && parsed.protocol !== "http:") throw new Error(`${label} must use http or https`);
+  return parsed.href;
+}
+
+function escapeHtml(value) {
+  return String(value).replace(/[&<>"']/g, char => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+  })[char]);
+}
+
+function cleanSlug(value, label) {
+  const slug = requiredText(value, label);
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) throw new Error(`${label} has an invalid slug: ${slug}`);
+  return slug;
+}
+
+function validDate(value, label) {
+  const date = requiredText(value, label);
+  const parsed = /^\d{4}-\d{2}-\d{2}$/.test(date) ? new Date(`${date}T00:00:00Z`) : null;
+  if (!parsed || !Number.isFinite(parsed.getTime()) || parsed.toISOString().slice(0, 10) !== date) {
+    throw new Error(`${label} must be a valid YYYY-MM-DD date`);
+  }
+  return date;
+}
+
+function dateLabel(date) {
+  return new Intl.DateTimeFormat("it-IT", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })
+    .format(new Date(`${date}T00:00:00Z`));
+}
+
+function durationLabel(seconds) {
+  if (seconds < 60) return `${seconds} secondi`;
+  const hours = Math.floor(seconds / 3600);
+  const minutes = Math.floor((seconds % 3600) / 60);
+  const remaining = seconds % 60;
+  if (hours) return `${hours} h${minutes ? ` ${minutes} min` : ""}${remaining ? ` ${remaining} s` : ""}`;
+  return `${minutes} min${remaining ? ` ${remaining} s` : ""}`;
+}
+
+function categoryId(value) {
+  const base = value.normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "tema";
+  return base;
+}
+
+function routeFromRoot(fromDir, href) {
+  const raw = requiredText(href, "related.href");
+  if (raw.startsWith("/") || raw.startsWith("\\") || /^[a-z][a-z0-9+.-]*:/i.test(raw)) {
+    throw new Error(`related.href must be relative to the site root: ${raw}`);
+  }
+  const pathPart = raw.split(/[?#]/, 1)[0];
+  let decodedPath;
+  try { decodedPath = decodeURIComponent(pathPart); }
+  catch { throw new Error(`related.href has an invalid encoded path: ${raw}`); }
+  if (!pathPart || decodedPath.includes("\\") || decodedPath.split("/").some(segment => segment === ".." || segment === ".")) {
+    throw new Error(`related.href cannot leave the site root: ${raw}`);
+  }
+  const target = new URL(raw, "https://site.invalid/");
+  if (target.origin !== "https://site.invalid" || !target.pathname.startsWith("/")) {
+    throw new Error(`related.href must stay inside the site: ${raw}`);
+  }
+  const from = fromDir ? fromDir.split("/") : [];
+  const to = decodeURIComponent(target.pathname.slice(1)).split("/");
+  let common = 0;
+  while (common < from.length && common < to.length && from[common] === to[common]) common++;
+  const relative = [...Array(from.length - common).fill(".."), ...to.slice(common)].join("/") || "index.html";
+  return relative + target.search + target.hash;
+}
+
+function normalizedFilms(data) {
+  if (!data || typeof data !== "object") throw new Error("Catalog must be an object");
+  if (!data.channel || typeof data.channel !== "object") throw new Error("Catalog must contain channel");
+  const channel = {
+    name: requiredText(data.channel.name, "channel.name"),
+    url: webUrl(data.channel.url, "channel.url")
+  };
+  if (!Array.isArray(data.films)) throw new Error("Catalog films must be an array");
+  const slugs = new Set();
+  const ids = new Set();
+  const films = data.films.map((raw, index) => {
+    const label = `films[${index}]`;
+    const film = {
+      slug: cleanSlug(raw?.slug, `${label}.slug`),
+      id: requiredText(raw?.id, `${label}.id`),
+      title: requiredText(raw?.title, `${label}.title`),
+      date: validDate(raw?.date, `${label}.date`),
+      seconds: raw?.seconds,
+      category: requiredText(raw?.category, `${label}.category`),
+      place: requiredText(raw?.place, `${label}.place`),
+      credit: requiredText(raw?.credit, `${label}.credit`),
+      summary: requiredText(raw?.summary, `${label}.summary`),
+      context: requiredText(raw?.context, `${label}.context`),
+      related: raw?.related ?? [],
+      references: raw?.references ?? []
+    };
+    if (!/^[A-Za-z0-9_-]{11}$/.test(film.id)) throw new Error(`${label}.id must be an 11-character YouTube video ID`);
+    if (!Number.isSafeInteger(film.seconds) || film.seconds < 0) throw new Error(`${label}.seconds must be a non-negative integer`);
+    if (slugs.has(film.slug)) throw new Error(`Duplicate film slug: ${film.slug}`);
+    if (ids.has(film.id)) throw new Error(`Duplicate YouTube video ID: ${film.id}`);
+    slugs.add(film.slug);
+    ids.add(film.id);
+    if (!Array.isArray(film.related) || !Array.isArray(film.references)) throw new Error(`${label}.related and ${label}.references must be arrays`);
+    const relatedSeen = new Set();
+    film.related = film.related.map((item, relIndex) => {
+      const relLabel = `${label}.related[${relIndex}]`;
+      const relation = {
+        label: requiredText(item?.label, `${relLabel}.label`),
+        href: requiredText(item?.href, `${relLabel}.href`)
+      };
+      // Validate now, before rendering any output. Keep the first meaningful label for a route.
+      routeFromRoot("video", relation.href);
+      return relation;
+    }).filter(relation => {
+      if (relatedSeen.has(relation.href)) return false;
+      relatedSeen.add(relation.href);
+      return true;
+    });
+    const referenceSeen = new Set();
+    film.references = film.references.map((item, refIndex) => {
+      const refLabel = `${label}.references[${refIndex}]`;
+      return {
+        label: requiredText(item?.label, `${refLabel}.label`),
+        url: webUrl(item?.url, `${refLabel}.url`)
+      };
+    }).filter(reference => {
+      if (referenceSeen.has(reference.url)) return false;
+      referenceSeen.add(reference.url);
+      return true;
+    });
+    return film;
+  });
+  return { channel, films };
+}
+
+const { channel, films } = normalizedFilms(catalog);
+
+function pageHeader({ article }) {
+  const root = article ? "../../index.html" : "../index.html";
+  const catalogHref = article ? "../index.html" : "index.html";
+  const logo = article ? "../../assets/segno.svg" : "../assets/segno.svg";
+  return `<a class="skip" href="#contenuto">Salta al contenuto</a>
+  <header class="masthead">
+    <div class="wrap header-inner">
+      <a class="brand" href="${root}#inizio" aria-label="Tracce di confine, inizio"><img src="${logo}" alt="" width="39" height="39"><span>Tracce di confine</span></a>
+      <span class="brand-sub">Atlante storico<br>dell’Adriatico orientale</span>
+      <nav aria-label="Navigazione principale">
+        <a href="${root}#vite">Storie</a><a href="${root}#atlante">Periodi</a><a href="${root}#luoghi">Luoghi</a><a href="${root}#carta">Carta</a><a href="${catalogHref}" aria-current="page">Video</a><a href="${root}#percorsi">Dossier</a><a href="${root}#fonti">Fonti</a>
+      </nav>
+    </div>
+  </header>`;
+}
+
+function pageFooter({ article }) {
+  const root = article ? "../../index.html" : "../index.html";
+  const catalogHref = article ? "../index.html" : "index.html";
+  return `<footer class="page-foot"><div class="wrap foot-inner">
+    <a href="${root}#inizio" class="foot-brand"><img src="${article ? "../../assets/segno.svg" : "../assets/segno.svg"}" alt="" width="25" height="25">Tracce di confine</a>
+    <span>Atlante storico e documentario</span><a class="foot-return" href="${catalogHref}">${article ? "Tutti i film" : "Apri la videoteca"}</a>
+  </div></footer>`;
+}
+
+function filmMetadata(film) {
+  return `<p class="film-meta"><span>${escapeHtml(film.place)}</span><span>${escapeHtml(film.category)}</span><time datetime="${film.date}">${dateLabel(film.date)}</time><span>Durata: ${durationLabel(film.seconds)}</span></p>`;
+}
+
+function thumbnail(film, fallbackPath) {
+  const url = `https://i.ytimg.com/vi/${film.id}/hqdefault.jpg`;
+  return `<div class="film-thumb" role="img" aria-label="Anteprima del film: ${escapeHtml(film.title)}" style="background-image:url('${url}'),url('${fallbackPath}')"></div>`;
+}
+
+function originalLink(film) {
+  return `<a class="external-film" href="https://www.youtube.com/watch?v=${film.id}">Video originale su YouTube<span aria-hidden="true"> ↗</span></a>`;
+}
+
+function card(film, { featured = false } = {}) {
+  const id = categoryIds.get(film.category);
+  return `<article class="film-card${featured ? " film-card-featured" : ""}" data-film-card data-category="${escapeHtml(film.category)}">
+    <a class="film-card-main" href="${film.slug}/index.html">${thumbnail(film, "anteprima.svg")}<div class="film-card-copy"><h3>${escapeHtml(film.title)}</h3><p>${escapeHtml(film.summary)}</p>${filmMetadata(film)}</div></a>
+    ${originalLink(film)}
+  </article>`;
+}
+
+const categoryIds = new Map();
+const usedCategoryIds = new Set();
+for (const film of films) {
+  if (!categoryIds.has(film.category)) {
+    const base = categoryId(film.category);
+    let current = base;
+    let suffix = 2;
+    while (usedCategoryIds.has(current)) current = `${base}-${suffix++}`;
+    usedCategoryIds.add(current);
+    categoryIds.set(film.category, current);
+  }
+}
+
+function catalogDocument() {
+  const categories = [...new Set(films.map(film => film.category))];
+  const groups = categories.map(category => {
+    const groupFilms = films.filter(film => film.category === category);
+    return `<section class="film-theme" id="tema-${categoryIds.get(category)}" aria-labelledby="tema-title-${categoryIds.get(category)}" data-film-theme>
+      <h2 id="tema-title-${categoryIds.get(category)}">${escapeHtml(category)}</h2><div class="film-grid">${groupFilms.map((film, index) => card(film, { featured: film === films[0] })).join("\n")}</div>
+    </section>`;
+  }).join("\n");
+  const topicLinks = films.length > 8 && categories.length > 1 ? `<nav class="topic-index" aria-label="Indice dei tipi di filmato"><span class="topic-label">Tipo di filmato</span><ul>${categories.map(category => `<li><a href="#tema-${categoryIds.get(category)}">${escapeHtml(category)}</a></li>`).join("")}</ul></nav>` : "";
+  const filter = films.length > 8 && categories.length > 1 ? `<div class="film-filter" data-category-filter hidden><label for="film-theme-select">Tipo di filmato</label><select id="film-theme-select"><option value="">Tutti i tipi</option>${categories.map(category => `<option value="${escapeHtml(category)}">${escapeHtml(category)}</option>`).join("")}</select><p class="filter-status" role="status" aria-live="polite"></p></div>` : "";
+  const content = films.length ? `${topicLinks}${filter}<div class="film-catalog" id="film-catalog">${groups}</div>` : `<p class="catalog-empty">La videoteca è in preparazione.</p>`;
+  const intro = `Le voci di chi ha vissuto l’esodo e la prigionia, le letture di un diario istriano e i filmati sulla vita nei villaggi dei profughi. Una selezione dal <a href="${escapeHtml(channel.url)}">canale ${escapeHtml(channel.name)}</a>.`;
+  const convegno = films.length ? `<section class="catalog-related-resource" aria-labelledby="convegno-heading"><p class="resource-origin">Un altro canale · CDM Arcipelago Adriatico</p><h2 id="convegno-heading">Il convegno su Vergarolla, in tre sessioni</h2><p>Il Centro di Documentazione Multimediale ha pubblicato le tre parti del convegno ANVGD sulla strage di Vergarolla. Le sessioni sono raccolte nel dossier e non fanno parte dei ${films.length} filmati della videoteca.</p><a href="../dossier/vergarolla/index.html#convegno-anvgd">Apri le tre sessioni del convegno nel dossier</a></section>` : "";
+  return `<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f6f3eb">
+  <link rel="home" href="${escapeHtml(siteUrl.href)}"><link rel="canonical" href="${escapeHtml(new URL("video/", siteUrl).href)}">
+  <meta name="description" content="Filmati, testimonianze e documenti audiovisivi dell’Adriatico orientale, raccolti nell’atlante Tracce di confine.">
+  <meta property="og:type" content="website"><meta property="og:site_name" content="Tracce di confine"><meta property="og:locale" content="it_IT"><meta property="og:title" content="Videoteca del confine orientale · Tracce di confine"><meta property="og:description" content="Filmati, testimonianze e documenti audiovisivi dell’Adriatico orientale.">
+  <title>Videoteca del confine orientale · Tracce di confine</title><link rel="icon" href="../assets/segno.svg" type="image/svg+xml"><link rel="stylesheet" href="../stile.css?v=18"><link rel="stylesheet" href="videoteca.css?v=1"><script defer src="lettore.js?v=1"></script>
+</head>
+<body>${pageHeader({ article: false })}
+  <main id="contenuto" class="wrap video-page" tabindex="-1">
+    <nav class="video-crumbs" aria-label="Percorso"><a href="../index.html#inizio">Atlante storico</a><span aria-hidden="true">/</span><span aria-current="page">Videoteca</span></nav>
+    <header class="video-opening"><h1>Videoteca del confine orientale</h1><p class="video-lead">${intro}</p></header>
+    <section class="catalog-content" aria-label="Filmati della videoteca">${content}${convegno}</section>
+  </main>
+${pageFooter({ article: false })}
+</body>
+</html>`;
+}
+
+function articleDocument(film) {
+  const canonical = new URL(`video/${film.slug}/`, siteUrl).href;
+  const watchUrl = `https://www.youtube.com/watch?v=${film.id}`;
+  const playerTitle = `${film.title} · ${film.credit}`;
+  const related = film.related.length ? `<section class="film-related" aria-labelledby="related-heading"><h2 id="related-heading">Rileggi le storie collegate</h2><ul>${film.related.map(item => `<li><a href="${escapeHtml(routeFromRoot(`video/${film.slug}`, item.href))}">${escapeHtml(item.label)}</a></li>`).join("\n")}</ul></section>` : "";
+  const references = film.references.length ? `<section class="film-references" aria-labelledby="references-heading"><h2 id="references-heading">Riferimenti</h2><ul>${film.references.map(item => `<li><a href="${escapeHtml(item.url)}">${escapeHtml(item.label)}</a></li>`).join("\n")}</ul></section>` : "";
+  return `<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f6f3eb">
+  <link rel="home" href="${escapeHtml(siteUrl.href)}"><link rel="canonical" href="${escapeHtml(canonical)}">
+  <meta name="description" content="${escapeHtml(film.summary)}">
+  <meta property="og:type" content="video.other"><meta property="og:site_name" content="Tracce di confine"><meta property="og:locale" content="it_IT"><meta property="og:url" content="${escapeHtml(canonical)}"><meta property="og:title" content="${escapeHtml(film.title)} · Tracce di confine"><meta property="og:description" content="${escapeHtml(film.summary)}"><meta property="og:image" content="https://i.ytimg.com/vi/${film.id}/hqdefault.jpg">
+  <title>${escapeHtml(film.title)} · Videoteca · Tracce di confine</title><link rel="icon" href="../../assets/segno.svg" type="image/svg+xml"><link rel="stylesheet" href="../../stile.css?v=18"><link rel="stylesheet" href="../videoteca.css?v=1"><script defer src="../lettore.js?v=1"></script>
+</head>
+<body>${pageHeader({ article: true })}
+  <main id="contenuto" class="wrap video-page film-page" tabindex="-1">
+    <nav class="video-crumbs" aria-label="Percorso"><a href="../../index.html#inizio">Atlante storico</a><span aria-hidden="true">/</span><a href="../index.html">Videoteca</a><span aria-hidden="true">/</span><span aria-current="page">${escapeHtml(film.title)}</span></nav>
+    <article>
+      <header class="film-opening"><h1>${escapeHtml(film.title)}</h1><p class="film-lead">${escapeHtml(film.summary)}</p>${filmMetadata(film)}<p class="film-credit">Crediti: ${escapeHtml(film.credit)}</p></header>
+      <section class="film-viewing" aria-labelledby="film-viewing-heading"><h2 id="film-viewing-heading">Guarda il filmato</h2><div class="film-player-frame" data-player-frame>${thumbnail(film, "../anteprima.svg")}<button class="player-start" type="button" data-youtube-player data-video-id="${film.id}" data-title="${escapeHtml(playerTitle)}" hidden>Riproduci qui il filmato</button></div><p class="player-note">Il player si carica solo quando scegli di riprodurre il filmato. <a href="${watchUrl}">Guarda il video originale su YouTube</a>.</p></section>
+      <section class="film-context" aria-labelledby="film-context-heading"><h2 id="film-context-heading">Per leggere il filmato</h2><p>${escapeHtml(film.context)}</p><p class="channel-line">Pubblicato sul canale <a href="${escapeHtml(channel.url)}">${escapeHtml(channel.name)}</a>.</p></section>
+      ${related}${references}
+    </article>
+    <nav class="film-return" aria-label="Altri percorsi"><a class="return-catalog" href="../index.html">← Tutti i film</a><a href="../../index.html#vite">Torna alle storie dell’atlante</a><a href="../../index.html#percorsi">Apri i dossier</a></nav>
+  </main>
+${pageFooter({ article: true })}
+</body>
+</html>`;
+}
+
+const videoOutput = path.join(output, "video");
+await mkdir(videoOutput, { recursive: true });
+await writeFile(path.join(videoOutput, "index.html"), catalogDocument().replace(/[ \t]+$/gm, ""));
+for (const film of films) {
+  const folder = path.join(videoOutput, film.slug);
+  await mkdir(folder, { recursive: true });
+  await writeFile(path.join(folder, "index.html"), articleDocument(film).replace(/[ \t]+$/gm, ""));
+}
+const routeIndex = new Map();
+for (const film of films) {
+  for (const relation of film.related) {
+    const entries = routeIndex.get(relation.href) || [];
+    if (!entries.some(entry => entry.slug === film.slug)) entries.push({ slug: film.slug, title: film.title });
+    routeIndex.set(relation.href, entries);
+  }
+}
+const manifest = `const atlasVideosByRoute = ${JSON.stringify(Object.fromEntries(routeIndex), null, 2)};\n`;
+await writeFile(path.join(videoOutput, "collegamenti.js"), manifest);
+console.log(`Prepared one catalog and ${films.length} film pages in ${videoOutput}.`);

@@ -4,6 +4,13 @@ const visualDocuments = [
   ...medievalDocuments,
   ...carsoDocumentEntries,
   {
+    id:"vergarolla-nomi-arena",title:"Francesco, Maria e Sergio nell’elenco di Lino Vivoda",date:"30 agosto 2009",
+    plates:["vivodaArena"],sourceId:"vivoda-arena-elenco",topic:"Giornali e libri",
+    note:"L’Arena di Pola riprese l’elenco che Lino Vivoda aveva pubblicato nel suo libro del 1989. Nelle ultime righe Francesco Toniolo e Maria Novak in Toniolo precedono Sergio Vivoda. Nel libro Lino spiegava il legame dei due coniugi con suo fratello.",
+    related:[{href:"#vite/lino-sergio-vivoda",label:"Il racconto di Lino e l’identificazione dei padrini"},{href:"dossier/vergarolla/index.html#nomi",label:"Come si ricostruiscono i nomi delle vittime"}],
+    rightsNote:"L’Arena di Pola, CC BY 4.0. Ritaglio della colonna «Le vittime di Vergarolla», p. 2."
+  },
+  {
     id:"vivoda-riconoscimento",title:"Lino e Sergio Vivoda nel decreto",date:"30 novembre 2012",
     plates:["vivodaRow","vivodaPage"],viewLabels:["La riga dei Vivoda","La pagina intera"],sourceId:"vivoda-decreto",topic:"Atti e lettere",
     note:"A pagina 4 dell’elenco la riga dei Vivoda attraversa tre colonne. La prima nomina chi riceve il riconoscimento, quella centrale specifica il grado di parentela, l’ultima identifica la vittima. Puoi passare dal particolare alla pagina intera.",

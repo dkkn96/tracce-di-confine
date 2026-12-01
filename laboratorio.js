@@ -318,6 +318,12 @@ function entryLinks(links) {
 function sourceLinks(ids) {
   return `<div class="study-refs"><span>Riferimenti</span>${ids.map(id=>externalLink(sources[id].url,sources[id].title)).join("")}</div>`;
 }
+function linkedFilms(route) {
+  const films = atlasVideosByRoute[route];
+  if (!films?.length) return "";
+  const links = films.map(film => `<li><a href="video/${escapeText(film.slug)}/index.html">${escapeText(film.title)}</a></li>`);
+  return `<section class="atlas-films"><h2>Video collegati</h2><ul class="entry-links">${links.join("")}</ul></section>`;
+}
 function readerCrumbs(route,label,last) {
   return `<nav class="crumbs" aria-label="Posizione"><a href="#inizio">Atlante</a><span aria-hidden="true">/</span><a href="#${route}">${label}</a><span aria-hidden="true">/</span><span aria-current="page">${last}</span></nav>`;
 }
@@ -333,14 +339,14 @@ function eraPage(id) {
     <details class="section-index"><summary>In questo saggio</summary><ol>${era.sections.map(section=>`<li><a href="#atlante/${id}/${sectionSlug(section.title)}">${section.title}</a></li>`).join("")}</ol></details>
     ${era.sections.map(section=>`<section class="essay-section"><h2 id="s-${sectionSlug(section.title)}" tabindex="-1">${section.title}</h2><p>${section.text}</p>${sourceLinks(section.refs)}</section>`).join("")}
     <nav class="essay-next" aria-label="Navigazione del periodo">${next ? `<a class="button outline" href="#atlante/${next}">${eras[next].dates} · ${eras[next].title}</a>` : '<a class="button outline" href="#cronologia">Torna alla cronologia</a>'}</nav></article>
-    <aside class="article-related">${era.plate ? `<div class="essay-plate">${plateFigure(era.plate)}</div>` : ""}${storiesAlong("eraId",id)}<h2>Documenti e luoghi</h2>${entryLinks(era.links)}<h2>Nell’atlante</h2>${entryLinks([["atlante","Indice dei periodi"],["carta","La carta e i confini"],["cronologia","Cronologia degli eventi"],["fonti","Fonti e bibliografia"]])}</aside></div></div>`;
+    <aside class="article-related">${era.plate ? `<div class="essay-plate">${plateFigure(era.plate)}</div>` : ""}${storiesAlong("eraId",id)}${linkedFilms("index.html#atlante/"+id)}<h2>Documenti e luoghi</h2>${entryLinks(era.links)}<h2>Nell’atlante</h2>${entryLinks([["atlante","Indice dei periodi"],["carta","La carta e i confini"],["cronologia","Cronologia degli eventi"],["fonti","Fonti e bibliografia"]])}</aside></div></div>`;
 }
 function placePage(id) {
   const place = places[id];
   main.innerHTML = `<div class="wrap inner-page">${readerCrumbs("luoghi","Luoghi",place.region)}
     <div class="atlas-reader"><article><header class="essay-head"><p class="micro overline">${place.region}</p><h1 tabindex="-1">${place.name}</h1><p class="lead">${place.intro}</p></header>
     <section class="essay-section"><h2>${place.years}</h2><p>${place.text}</p>${sourceLinks(place.refs)}</section></article>
-    <aside class="article-related">${storiesAlong("placeId",id)}<h2>Nella storia del luogo</h2>${entryLinks(place.links)}<a class="text-action" href="#carta/luoghi/${id}">${icon("location")}Trova il luogo sulla veduta satellitare</a><a class="text-action map-to-history" href="#carta/1945">I confini nel 1945, 1947 e 1954</a></aside></div>
+    <aside class="article-related">${storiesAlong("placeId",id)}${linkedFilms("index.html#luoghi/"+id)}<h2>Nella storia del luogo</h2>${entryLinks(place.links)}<a class="text-action" href="#carta/luoghi/${id}">${icon("location")}Trova il luogo sulla veduta satellitare</a><a class="text-action map-to-history" href="#carta/1945">I confini nel 1945, 1947 e 1954</a></aside></div>
     <section class="other-places"><h2>Altri luoghi</h2><div class="place-list">${placeRows()}</div></section></div>`;
 }
 function chronologyPage() {

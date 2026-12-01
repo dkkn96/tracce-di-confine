@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Anteprima non disponibile offline</title>
+  <desc id="desc">Fondo editoriale verde e avorio con un segno che ricorda una traccia su una carta.</desc>
+  <rect width="960" height="540" fill="#e7e3d8"/>
+  <path d="M0 398C151 336 270 431 420 366S711 318 960 402v138H0z" fill="#d5d9cd"/>
+  <path d="M0 449c161-73 285-4 423-59s327-75 537-5" fill="none" stroke="#1b5349" stroke-width="3" opacity=".55"/>
+  <path d="M100 92h760M100 112h440" stroke="#9a592f" stroke-width="2" opacity=".34"/>
+  <circle cx="480" cy="270" r="47" fill="#153d35"/>
+  <path d="m465 242 45 28-45 28z" fill="#fcfaf4"/>
+  <text x="100" y="82" fill="#202e29" font-family="Georgia,serif" font-size="25" letter-spacing="3">TRACCE DI CONFINE</text>
+  <text x="100" y="493" fill="#556259" font-family="Arial,sans-serif" font-size="19">Anteprima disponibile quando si è online</text>
+</svg>

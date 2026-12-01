@@ -15,6 +15,16 @@ Object.assign(sources, {
     origin:"Nello studio croato su Vergarolla, la tabella trascrive i dati dell’ottavo registro delle sepolture e li confronta con la stampa del tempo. Alla riga di Sergio compaiono i nomi dei genitori, l’indirizzo e l’ora della sepoltura.",
     url:"https://hrcak.srce.hr/en/file/122728#page=30",link:"Vai alla voce 152 della tabella"
   },
+  "vivoda-padrini": {
+    title:"Maria Novak e Francesco Toniolo nelle fonti del 1946",by:"Tea Čonč, Povijest u nastavi, VII, n. 14",
+    date:"2009, p. 164 · tabella 2",origin:"La storica confronta i nomi pubblicati sui giornali con le informazioni sui cimiteri di Pola. Distingue le sepolture accertate da quelle ipotizzate in base alle notizie di stampa.",
+    url:"https://hrcak.srce.hr/en/file/122728#page=32",link:"Leggi la tabella e la nota sul cimitero militare"
+  },
+  "vivoda-arena-elenco": {
+    title:"Le vittime di Vergarolla",by:"L’Arena di Pola, dall’elenco pubblicato da Lino Vivoda",
+    date:"30 agosto 2009, p. 2",origin:"Il giornale ripubblica dal volume di Vivoda i nomi e le età delle vittime. In fondo all’elenco compaiono i padrini di Sergio. La scheda dell’archivio rimanda alla scansione integrale.",
+    url:"https://arenadipola.com/articoli/6604",link:"Consulta la scheda e la scansione del giornale"
+  },
   "vivoda-decreto": {
     title:"Elenco degli insigniti, allegato al D.P.R. del 30 novembre 2012",
     by:"Presidente della Repubblica · copia pubblicata dalla Presidenza del Consiglio dei ministri",
@@ -59,6 +69,13 @@ plates.vivodaPage = {
   caption:"Pagina 4 dell’elenco. Le intestazioni spiegano come leggere i nomi di ogni famiglia.",
   credit:"Presidenza del Consiglio dei ministri · D.P.R. 30 novembre 2012 · p. 4 dell’elenco, integrale"
 };
+plates.vivodaArena = {
+  title:"La colonna con i nomi dei padrini",src:"assets/vivoda-arena-2009.webp",width:647,height:600,sourceId:"vivoda-arena-elenco",
+  alt:"Ritaglio della seconda pagina dell’Arena di Pola. Nelle righe finali dell’elenco compaiono Francesco Toniolo, Maria Novak in Toniolo e Sergio Vivoda.",
+  caption:"Il giornale riprese nel 2009 l’elenco del libro di Lino. Il riconoscimento del legame fra i tre nomi viene dal racconto dello stesso Lino.",
+  credit:"L’Arena di Pola · 30 agosto 2009, p. 2 · ritaglio della colonna «Le vittime di Vergarolla»",url:sources["vivoda-arena-elenco"].url,
+  license:{label:"CC BY 4.0",url:"https://creativecommons.org/licenses/by/4.0/"}
+};
 
 people["lino-sergio-vivoda"] = {
   publishedOn:"2026-12-01",
@@ -68,10 +85,11 @@ people["lino-sergio-vivoda"] = {
   sections:[
     {title:"Un compagno di scuola",text:"Sergio frequentava la Dante Alighieri di Pola. Uno dei figli del chirurgo Geppino Micheletti era suo compagno di classe. Il 17 agosto 1946, quando li incontrò in clivo San Francesco, Sergio raccontò ai due bambini che l’indomani avrebbe passato la giornata al mare. Lo avrebbero portato a Vergarolla i suoi padrini di battesimo, Francesco Toniolo e sua moglie, che Lino ricorda come Mery. Un tempo abitavano al piano di sotto. Lino conservò quel ricordo e lo mise per iscritto più di quarant’anni dopo.",refs:["vivoda-sergio","micheletti_arena_1956"]},
     {title:"La domenica, fra casa e ospedale",text:"Quel pomeriggio Lino rimase a casa a leggere Vent’anni dopo di Alexandre Dumas. All’esplosione corse al Castello. Vide il fumo e partì con suo padre alla ricerca dei familiari. Trovarono la cugina a Stoia, su un’altra spiaggia. Di Sergio ebbero notizia grazie a Nora Oberdorfer, un’infermiera amica di famiglia che lo aveva riconosciuto all’ospedale. Morirono anche i suoi padrini. Nel registro del cimitero civile la sepoltura di Sergio è annotata il 20 agosto, alle cinque del pomeriggio.",refs:["vivoda-sergio","vivoda-registro"]},
+    {title:"Francesco e Maria, i padrini di Sergio",text:"Per Lino erano i «santoli» di Sergio. Nel descrivere i funerali dà a Mery il suo nome per esteso, Maria Novak in Toniolo. Nella tabella compilata da Tea Čonč, Maria è nata a Vienna nel 1898. Per lei e per Francesco risulta lo stesso indirizzo a Pola, in via Sergia. Maria aveva quarantotto anni, Francesco quarantacinque. La ricerca incontra qui un limite preciso. Per i due coniugi la storica dispone delle notizie di stampa e indica come presunta la sepoltura nel cimitero militare. Per Sergio ha invece potuto leggere la registrazione nel cimitero civile.",refs:["vivoda-sergio","vivoda-padrini","vivoda-arena-elenco","vivoda-registro"]},
     {title:"Dalla nave al campo della Spezia",text:"Nei primi mesi del 1947 Lino lasciò Pola a bordo della motonave Toscana. Sbarcò ad Ancona e proseguì in treno fino alla Spezia. Visse nel campo profughi allestito nella caserma Ugo Botti. Tornò su entrambi i luoghi da adulto. Nel 1989 pubblicò il libro su Pola da cui proviene il ritratto di Sergio. Nel 1998 dedicò un volume al campo. A Rovigno, nel settembre 2014, raccontò ancora Vergarolla davanti agli esuli riuniti per il raduno della Famìa Ruvignisa.",refs:["vivoda-esodo","vivoda-sergio","vivoda-rovigno"]}
   ],
   record:{title:"Il nome di Sergio in due elenchi",body:"La storica Tea Čonč ha rintracciato Sergio alla voce 152 del registro delle sepolture. Accanto al nome figurano i genitori Riccardo e Francesca Scubla, la nascita a Pola il 23 maggio 1938 e l’indirizzo di via Castropola. Nel decreto italiano del 2012 ricompare suo fratello. È Lino a ricevere il riconoscimento in memoria di Sergio. Fra il registro dell’agosto 1946 e la cerimonia al Quirinale dell’11 febbraio 2013 erano passati più di sessantasei anni.",refs:["vivoda-registro","vivoda-decreto","vivoda-quirinale"]},
-  plateId:"vivodaRow",playerSource:"vivoda-rovigno",pair:"geppino-micheletti"
+  plateId:"vivodaRow",secondPlate:"vivodaArena",playerSource:"vivoda-rovigno",pair:"geppino-micheletti"
 };
 
 Object.assign(sources, {
@@ -191,7 +209,7 @@ Object.assign(sources, {
     title:"Brigadier De Winton (Murder)",by:"Regno Unito, Camera dei Comuni · Hansard, vol. 433",
     date:"18 febbraio 1947",
     origin:"All’interrogazione sull’uccisione del comandante della 13ª brigata di fanteria britannica rispose il ministro della Guerra Frederick Bellenger. Comunicò che era ancora in attesa dei risultati dell’indagine sul posto.",
-    url:"https://hansard.parliament.uk/commons/1947-02-18/debates/c5f1b14a-25be-4a07-9ad0-a3ac9ade9505/BrigadierDeWinton%28Murder%29",link:"Leggi la risposta a Westminster"
+    url:"https://api.parliament.uk/historic-hansard/commons/1947/feb/18/brigadier-de-winton-murder",link:"Leggi la risposta a Westminster"
   },
   "pasquinelli-processo": {
     title:"Italian Woman Kills British Brigadier",by:"Northern Advocate · conservato dalla National Library of New Zealand, Papers Past",

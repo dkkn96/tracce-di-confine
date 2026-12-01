@@ -3,12 +3,14 @@
 // Coordinates and label positions in the EPSG:3857 extent of the 2025 mosaic.
 const storyPlaces = {
   gorizia: {label:"Gorizia", x:33.919, y:10.694, lx:29.5, ly:10, align:"end"},
+  borovnica:{label:"Borovnica",x:53.60,y:12.135,lx:64,ly:7,align:"start"},
   trieste: {label:"Trieste", x:37.751, y:23.864, lx:45.2, ly:18.5, align:"start"},
   monfalcone: {label:"Monfalcone",scale:"golfo"},
   capodistria: {label:"Capodistria",scale:"golfo"},
   isola: {label:"Isola / Izola",scale:"golfo"},
   istria:  {label:"Labinci", x:35.443, y:39.284, lx:29, ly:34, align:"end"},
   pisino:  {label:"Pisino", x:41.982, y:42.084, lx:29, ly:51.8, align:"end"},
+  pedena:  {label:"Pedena / Pićan",scale:"istria-quarnaro"},
   fiume:   {label:"Fiume", x:55.946, y:37.865, lx:65, ly:32.5, align:"start"},
   albona:  {label:"Albona", x:47.019, y:48.111, lx:49.5, ly:50, align:"start"},
   pola:    {label:"Pola", x:39.678, y:57.937, lx:32, ly:70.2, align:"end"},
@@ -133,7 +135,7 @@ function paintStoryPlace(id, scale = "adriatico") {
   if (!id) {
     const title = scale === "golfo" ? "Golfo di Trieste" : scale === "istria-quarnaro" ? "Istria e Quarnaro" : "Adriatico orientale";
     const description = scale === "golfo" ? "Questa inquadratura ingrandisce Gorizia, Monfalcone, Trieste, Capodistria e Isola. Scegli un nome nell’elenco per leggere le storie documentate in ciascun luogo." :
-      scale === "istria-quarnaro" ? "Questa inquadratura mostra Labinci, Pisino, Albona, Pola, Lipa, Fiume, Kampor e Jurandvor. Scegli un nome sulla carta o nell’elenco per leggere le storie documentate." :
+      scale === "istria-quarnaro" ? "Dalle parrocchie di Labinci e Pedena alle isole di Arbe e Veglia. Scegli un nome sulla carta o nell’elenco per leggere le storie del luogo." :
       "Scegli un luogo sulla carta o nell’elenco per aprire le storie documentate.";
     selection.innerHTML = `<p class="micro overline">Carta delle storie · Sentinel-2 2025 · nord in alto</p>
       <h2 tabindex="-1" id="selection-title">${title}</h2>
@@ -168,7 +170,7 @@ function foldStoryText(value) {
 
 function fillPeopleHome(selected = "pola", scale = "adriatico", showAll = false) {
   paintStoryPlace(selected,scale);
-  const recent = Object.entries(people).filter(([,person])=>person.publishedOn)
+  const recent = Object.entries(people).reverse().filter(([,person])=>person.publishedOn)
     .sort(([,a],[,b])=>b.publishedOn.localeCompare(a.publishedOn)).slice(0,4);
   main.querySelector("#recent-stories").innerHTML = recent.map(([id,person]) =>
     `<li><a href="#vite/${id}"><small>${escapeText(person.place)}</small><strong>${escapeText(person.name)}</strong><span>${escapeText(person.headline)}</span>${icon("right")}</a></li>`
@@ -310,7 +312,7 @@ function personPage(id) {
     <span role="status" aria-live="polite"></span><label hidden>Link da copiare <input type="url" readonly></label></div></header>
     <div class="person-layout">${p.plateId ? `<div class="person-media">${plateFigure(p.plateId)}</div>` : ""}<div class="person-essay">${essay}${dossier}
     ${folio}<details class="reading-detail person-bibliography"><summary><span>Fonti della storia (${ids.length})</span>${icon("plus")}</summary><div>${ids.map(recordCard).join("")}</div></details></div>
-    <aside class="person-aside">${p.secondPlate ? plateFigure(p.secondPlate) : ""}${relatedReadings}
+    <aside class="person-aside">${p.secondPlate ? plateFigure(p.secondPlate) : ""}${linkedFilms("persone/"+id+"/index.html")}${relatedReadings}
     <h2>Luogo e periodo</h2>${entryLinks(more)}
     ${["claudio-bronzin","giuseppe-berdini","geppino-micheletti","magda-rover","giovanni-marotti","lino-sergio-vivoda"].includes(id) ? '<h2>Dossier documentario</h2><a class="text-action" href="dossier/vergarolla/index.html">Vergarolla, 18 agosto 1946</a>' : ""}
     ${itineraryLink}${related ? `<h2>Un’altra storia</h2>${entryLinks([["vite/"+related,escapeText(people[related].name) + " · " + escapeText(people[related].headline)]])}` : ""}</aside></div>

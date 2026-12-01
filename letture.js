@@ -229,7 +229,7 @@ function parallelPage(key) {
     <div class="reading-voices">${panels}</div>
     <div class="reading-bottom"><div><section class="reading-interpretation"><h2>${escapeText(item.closingTitle)}</h2><p>${escapeText(item.closing)}</p>${storyReferences(item.closingRefs,refs)}</section>
     <details class="reading-detail person-bibliography"><summary><span>Fonti della lettura (${refs.length})</span>${icon("plus")}</summary><div>${refs.map(recordCard).join("")}</div></details>
-    <a class="text-action" href="#atlante/${item.era}">${escapeText(eras[item.era].title)} ${icon("right")}</a></div>
+    ${linkedFilms("index.html#letture/"+key)}<a class="text-action" href="#atlante/${item.era}">${escapeText(eras[item.era].title)} ${icon("right")}</a></div>
     <section class="reading-time"><h2>Le date</h2><ol>${sequence}</ol></section></div>
     <a class="text-action" href="#letture">${icon("left")} Tutte le letture incrociate</a></article>`;
 }

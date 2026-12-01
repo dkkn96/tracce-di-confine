@@ -39,10 +39,12 @@ const satelliteMap = {
   licenseText: "CC BY-NC-SA 4.0",
   spots: [
     {id:"gorizia",label:"Gorizia",x:25.401,y:5.973,lx:22,ly:7.5,align:"end"},
+    {id:"borovnica",label:"Borovnica",x:54.522,y:7.574,lx:60,ly:6,align:"start"},
     {id:"trieste",label:"Trieste",x:31.071,y:20.609,lx:38,ly:18,align:"start"},
     {id:"capodistria",label:"Capodistria",x:29.185,y:25.552,lx:32,ly:28,align:"end"},
     {id:"istria",label:"Labinci",x:27.656,y:37.744,lx:24,ly:45,align:"end"},
     {id:"pisino",label:"Pisino",x:37.333,y:40.856,lx:30.5,ly:46,align:"start"},
+    {id:"pedena",label:"Pedena",x:42,y:42.471,lx:57,ly:41,align:"start"},
     {id:"albona",label:"Albona",x:44.789,y:47.553,lx:48,ly:49,align:"start"},
     {id:"pola",label:"Pola",x:33.923,y:58.472,lx:28,ly:60,align:"end"},
     {id:"fiume",label:"Fiume",x:58,y:36.167,lx:64,ly:34,align:"start"},
@@ -81,6 +83,7 @@ const storyRegionalMap = {
   spots:[
     {id:"istria",label:"Labinci",lon:13.6913889,lat:45.2975,lx:4,ly:27,align:"start",mobile:{lx:4,ly:19,align:"start"}},
     {id:"pisino",label:"Pisino",lon:13.93945,lat:45.23917,lx:22,ly:46,align:"end",mobile:{lx:4,ly:31,align:"start"}},
+    {id:"pedena",label:"Pedena",lon:14.05,lat:45.2,lx:58,ly:37,align:"start",mobile:{lx:96,ly:55,align:"end"}},
     {id:"albona",label:"Albona",lon:14.11972,lat:45.095,lx:52,ly:58,align:"start",mobile:{lx:4,ly:55,align:"start"}},
     {id:"pola",label:"Pola",lon:13.84806,lat:44.86833,lx:15,ly:87,align:"end",mobile:{lx:4,ly:79,align:"start"}},
     {id:"lipa",label:"Lipa · museo",lon:14.30432,lat:45.46647,lx:63,ly:8,align:"start",manifestId:"lipa-memorial",mobile:{lx:4,ly:7,align:"start"}},

@@ -19,7 +19,7 @@ for (const match of html.matchAll(/<script defer src="([^"?]+)(?:\?[^"]*)?"><\/s
   const code = await readFile(path.join(site, name), "utf8");
   vm.runInContext(code, dataContext, {filename: name});
 }
-const {people, plates, sources} = vm.runInContext("({people, plates, sources})", dataContext);
+const {people, plates, sources, atlasVideosByRoute} = vm.runInContext("({people, plates, sources, atlasVideosByRoute})", dataContext);
 
 function escapeHtml(text) {
   return String(text).replace(/[&<>"']/g, char => ({
@@ -46,7 +46,7 @@ function stillImage(id) {
   return `<figure class="document-plate"><a href="${escapeHtml(object.src)}"><img src="${escapeHtml(object.src)}" width="${Number(object.width)}" height="${Number(object.height)}" alt="${escapeHtml(object.alt)}"></a><figcaption>${escapeHtml(object.caption)} <a href="${escapeHtml(object.url)}">${escapeHtml(object.credit)}</a>${license}</figcaption></figure>`;
 }
 
-function staticArticle(person) {
+function staticArticle(id, person) {
   const used = new Set(person.sections.flatMap(section => section.refs));
   for (const id of person.record.refs) used.add(id);
   if (person.playerSource) used.add(person.playerSource);
@@ -64,11 +64,13 @@ function staticArticle(person) {
   }).join("");
   const sections = person.sections.map(section => `<section class="person-section"><h2>${escapeHtml(section.title)}</h2><p>${escapeHtml(section.text)}</p></section>`).join("\n");
   const record = person.record;
+  const films = atlasVideosByRoute[`persone/${id}/index.html`] || [];
+  const videoLinks = films.length ? `<section class="atlas-films"><h2>Video collegati</h2><ul class="entry-links">${films.map(film=>`<li><a href="video/${escapeHtml(film.slug)}/index.html">${escapeHtml(film.title)}</a></li>`).join("")}</ul></section>` : "";
   const quote = record.quote ? `<figure class="evidence-quote"><blockquote dir="auto"${record.quoteLang ? ' lang="'+escapeHtml(record.quoteLang)+'"' : ""}>«${escapeHtml(record.quote)}»</blockquote>${record.translation ? '<p>«'+escapeHtml(record.translation)+'» <small>Traduzione italiana</small></p>' : ""}<figcaption>${escapeHtml(record.quoteCredit)}</figcaption></figure>` : "";
   return `<article class="wrap inner-page person-reader"><header class="person-head"><p class="micro overline">${escapeHtml(person.years)} · ${escapeHtml(person.place)}</p><h1>${escapeHtml(person.name)}</h1><p class="person-headline">${escapeHtml(person.headline)}</p><p class="lead">${escapeHtml(person.teaser)}</p></header>
   <div class="person-essay">${stillImage(person.plateId)}${sections}<section class="story-evidence"><h2>${escapeHtml(record.title)}</h2>${quote}<p>${escapeHtml(record.body)}</p></section>${stillImage(person.secondPlate)}${folio}
   ${chapters ? `<section class="person-section"><h2>Passaggi da ascoltare</h2><ol>${chapters}</ol></section>` : ""}
-  <section class="person-section"><h2>Fonti della storia</h2><ul class="static-references">${sourceList([...used])}</ul></section></div></article>`;
+  ${videoLinks}<section class="person-section"><h2>Fonti della storia</h2><ul class="static-references">${sourceList([...used])}</ul></section></div></article>`;
 }
 
 function documentFor(id, person) {
@@ -89,7 +91,7 @@ function documentFor(id, person) {
     .replace('  <meta name="viewport"',metadata+'\n  <meta name="viewport"')
     .replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="'+escapeHtml(person.teaser)+'">')
     .replace(/<title>[^<]*<\/title>/, '<title>'+escapeHtml(title)+'</title>')
-    .replace('<main id="contenuto" tabindex="-1"></main>', '<main id="contenuto" tabindex="-1">'+staticArticle(person)+'</main>')
+    .replace('<main id="contenuto" tabindex="-1"></main>', '<main id="contenuto" tabindex="-1">'+staticArticle(id,person)+'</main>')
     .replace(/  <noscript>[\s\S]*?<\/noscript>/, "");
 }
 

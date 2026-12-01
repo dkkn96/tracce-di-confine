@@ -693,6 +693,21 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
 .reading-time li p{line-height:1.55;margin:.35rem 0}
 .reading-home{padding-top:clamp(1.5rem,3vw,2.5rem);padding-bottom:clamp(1.3rem,3vw,2.4rem)}
 .reading-home h2{font:400 clamp(1.8rem,3vw,2.45rem)/1.15 var(--serif);margin-bottom:.65rem}
+.home-video{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,4vw,4rem);padding:clamp(1.2rem,3vw,2.5rem);background:#edf0e7;border-block:1px solid var(--line);align-items:center}
+.home-video h2{font:400 clamp(2.15rem,4vw,3.8rem)/1.08 var(--serif);letter-spacing:-.04em;margin:.25rem 0 .65rem}
+.home-video p:not(.micro){max-width:48ch;line-height:1.55}
+.home-video ul,.atlas-films ul{list-style:none;padding:0}
+.home-video li+li{border-top:1px solid var(--line)}
+.home-video li a{display:flex;align-items:center;gap:.8rem;padding:.65rem .15rem;color:var(--ink);text-decoration:none}
+.home-video li a:hover strong{text-decoration:underline}
+.home-video small,.home-video strong{display:block}
+.home-video small{color:var(--mute);font-size:.82rem}
+.home-video strong{font:500 1.2rem/1.35 var(--serif)}
+.atlas-films{margin:1rem 0 1.5rem}
+.atlas-films .entry-links a{overflow-wrap:anywhere;display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:680px){.home-video{grid-template-columns:minmax(0,1fr);gap:.6rem}}
+@media(min-width:355px) and (max-width:420px){.header-inner nav{justify-content:space-between;column-gap:0}.header-inner nav a{min-width:42px;padding-inline:0}}
+@media(max-width:354px){.header-inner nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:.35rem}.header-inner nav a{justify-content:flex-start}}
 @media(max-width:760px){
   .nautical-layout{grid-template-columns:minmax(0,1fr);gap:1rem}
   .nautical-layout .map-detail-photo img{max-height:min(76vh,48rem)}

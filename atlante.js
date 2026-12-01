@@ -176,7 +176,24 @@ const eras = {
     ],links:[["letture/vergarolla-barca-pontile","Tre ricordi della giornata di Vergarolla"],["vite/enzo-quai","Enzo Quai e le assemblee nell’ospedale"],["gorizia/rete","La Transalpina dopo Schengen"],["trieste/restituzione","La restituzione del Narodni dom"]]
   }
 };
+Object.assign(sources,{
+  "borovnica-luogo":{title:"Borovnica, il territorio comunale",by:"Ufficio statistico della Repubblica di Slovenia",date:"Scheda territoriale, comune di Borovnica",origin:"Il repertorio statistico sloveno identifica il comune. Il punto sulla carta dell’atlante indica il centro abitato.",url:"https://www.stat.si/obcine/en/Municip/Index/9",link:"Consulta la scheda del comune"},
+  "pedena-luogo":{title:"Pićan, il centro storico e il territorio",by:"Općina Pićan · Comune di Pedena",date:"Scheda del percorso di San Rocco",origin:"Il Comune descrive la posizione del borgo e le tracce dell’antica sede episcopale, con coordinate del centro arrotondate al minuto.",url:"https://www.pican.hr/kultura-i-turizam/sport-i-rekrecija/staza-sv-roka/start/",link:"La descrizione del Comune, in croato"}
+});
+
 const places = {
+  borovnica:{
+    name:"Borovnica",region:"Slovenia, a sud-ovest di Lubiana",years:"La prigionia dopo il maggio 1945",
+    intro:"Per le famiglie che cercavano notizie dei prigionieri italiani, Borovnica divenne il nome di un campo jugoslavo. Nino Ceccarelli vi arrivò dopo la cattura in Istria. Il punto sulla carta indica l’abitato.",
+    text:"Nei primi mesi del dopoguerra arrivavano agli uffici italiani elenchi di dispersi e richieste dei parenti. La storica slovena Urška Lampe ha messo a confronto queste tracce con le testimonianze di chi tornò. Un nome segnalato come disperso poteva comparire prima che i familiari sapessero dove si trovasse il prigioniero. Ceccarelli poté invece raccontare in prima persona la propria detenzione.",
+    refs:["borovnica-luogo","lampe-archivi-deportazioni","anvgd-ceccarelli"],links:[["vite/nino-ceccarelli","Il racconto di Nino Ceccarelli"],["atlante/violenze","Le repressioni nella primavera del 1945"]]
+  },
+  pedena:{
+    name:"Pedena / Pićan",region:"Istria centrale",years:"La parrocchia nella guerra e nel dopoguerra",
+    intro:"Sulla strada fra Pisino e Chersano, Pedena sorge su un’altura dell’Istria interna. Don Pietro Rensi vi fu parroco dal 1927. Anni dopo aver lasciato il paese mise per iscritto i ricordi della guerra e del dopoguerra.",
+    text:"Nel borgo si riconoscono ancora le tracce dell’antica sede vescovile. Per gli anni dal 1943 al 1948 disponiamo anche del racconto di Rensi. Il nipote Tullio ne conservò il manoscritto e lo mostrò a Guido Rumici. Le note dello storico aiutano a distinguere la cronologia degli avvenimenti dal modo in cui il parroco li ricordava alla fine degli anni Cinquanta.",
+    refs:["pedena-luogo","rensi-rumici-2019","rensi-pedena-video"],links:[["vite/pietro-rensi","La storia e il diario di Pietro Rensi"],["atlante/occupazioni","Gli anni della guerra in Istria"],["atlante/esodo","Il dopoguerra e le partenze"]]
+  },
   trieste:{
     name:"Trieste / Trst",region:"Porto e Carso",years:"Monarchia asburgica · Litorale adriatico · Territorio Libero",
     intro:"Nella stessa città si possono seguire la crescita del porto asburgico, la distruzione delle istituzioni slovene, la persecuzione nazista e la crisi diplomatica del dopoguerra.",

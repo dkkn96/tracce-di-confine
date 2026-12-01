@@ -1,6 +1,17 @@
 "use strict";
 
 const furtherSources = {
+  "bronzin-libro-scuola": {
+    title:"In tempo di pace. Il progetto nato a Scandicci",by:"Beatrice Raveggi e Daniela Velli",date:"La nave dei sogni, Treviso, 2023",
+    origin:"Le autrici raccontano come nacque il libro a partire dall’incontro scolastico del 2022. Nella sezione «La testimonianza» pubblicano il racconto di Claudio e le didascalie dell’album di famiglia.",
+    url:"https://sites.google.com/view/in-tempo-di-pace/la-testimonianza",link:"Sfoglia le fotografie sul sito delle autrici",
+    alternate:{url:"https://sites.google.com/view/in-tempo-di-pace/home-page",label:"Come è nato il libro"}
+  },
+  "bronzin-presentazione": {
+    title:"Vergarolla, la testimonianza di Claudio Bronzin diventa un libro",by:"Associazione Nazionale Venezia Giulia e Dalmazia",date:"1 dicembre 2023",
+    origin:"Il resoconto della presentazione a Scandicci identifica le due autrici, l’editore e la partecipazione del testimone.",
+    url:"https://www.anvgd.it/vergarolla-in-un-libro-la-testimonianza-di-claudio-bronzin-esule-da-pola/",link:"La presentazione di Scandicci"
+  },
   "bronzin-pontile": {
     "title": "Il 18 agosto ricordato da Claudio Bronzin",
     "by": "Claudio Bronzin intervistato da Lucia Bellaspiga per Avvenire",
@@ -477,8 +488,13 @@ Object.assign(people, {
       },
       {
         "title": "Dalla voce in Consiglio al racconto scritto",
-        "text": "Nel 2019, davanti al Consiglio comunale di Cascina, Claudio ricordò che lui e la cugina erano a un’ottantina di metri. Suo padre corse verso la pineta, dove si trovavano le zie. Nel testo intitolato Io c’ero raccontò di nuovo quel pranzo di famiglia e la pesca con Marisa. La prima data che si legge è quella di Vergarolla, 18 agosto 1946. La firma in fondo alla pagina è di Firenze, agosto 2025. Nel testo del 2025 Bronzin discute anche i resoconti pubblicati sulla strage.",
-        "refs": ["bronzin-cascina","bronzin-io-cero"]
+        "text": "Nel 2019, davanti al Consiglio comunale di Cascina, Claudio ricordò che lui e la cugina erano a un’ottantina di metri. Suo padre corse verso la pineta, dove si trovavano le zie. Il 23 febbraio 2024 Claudio comparve a Cinque minuti su Rai 1 insieme a Franco Luxardo, che era cresciuto a Zara. Nel testo intitolato Io c’ero raccontò di nuovo quel pranzo di famiglia e la pesca con Marisa. La prima data che si legge è quella di Vergarolla, 18 agosto 1946. La firma in fondo alla pagina è di Firenze, agosto 2025. Nel testo del 2025 Bronzin discute anche i resoconti pubblicati sulla strage.",
+        "refs": ["bronzin-cascina","zara-pola-cinque-minuti","bronzin-io-cero"]
+      },
+      {
+        "title":"Claudio nell’album e nel libro di Scandicci",
+        "text":"Nel 2022 la scuola Altiero Spinelli di Scandicci dedicò un progetto al Giorno del Ricordo. Da quell’esperienza Beatrice Raveggi e Daniela Velli ricavarono In tempo di pace, pubblicato nel 2023. Le autrici affidano la narrazione al Claudio ragazzo. Nell’album che accompagna il libro si può invece seguire la famiglia fotografia dopo fotografia, da Claudio con i genitori a Stoia nel 1942 al negozio di Firenze. Il racconto scritto dalle insegnanti e i nomi sotto le fotografie offrono due modi diversi di riconoscere le persone che Claudio ricordava.",
+        "refs":["bronzin-libro-scuola","bronzin-presentazione","bronzin-varutti"]
       }
     ],
     "record": {
