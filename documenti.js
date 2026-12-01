@@ -9,6 +9,13 @@ const visualDocuments = [
     rightsNote:"Attribuzione a Vincenzo Maria Coronelli e David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries. CC BY-NC-SA 3.0."
   },
   {
+    id:"furlanetto-1784", title:"La carta marittima di Lodovico Furlanetto", date:"1784 · Venezia",
+    plates:["furlanettoWhole"], sourceId:"furlanetto1784", topic:"Carte geografiche",
+    note:"Foglio recto della carta marittima di Lodovico Furlanetto, incisa da Andrea Fornari e datata 1784. Il disegno registra coste, porti, isole e sondaggi; il cartiglio nomina Corfù, Ceffalonia, S. Maura e Zante.",
+    related:[{href:"#carta/1784",label:"Apri le cinque inquadrature della carta"},{href:"#carta/confronto",label:"Confronta Coronelli e Furlanetto"},{href:"#atlante/porti",label:"Leggi il periodo dei porti"}],
+    rightsNote:"Riuso non commerciale secondo le condizioni di Gallica, con la menzione «Source gallica.bnf.fr / Bibliothèque nationale de France». Il riuso commerciale richiede una licenza BnF."
+  },
+  {
     id:"assemani-1790", title:"Il frontespizio del libro di Simone Assemani", date:"1790 · Padova",
     plates:["assemaniTitle"], sourceId:"assemani-frontespizio", topic:"Giornali e libri",
     note:"Il titolo latino nomina il globo celeste arabo-cufico del Museo Borgiano. È un libro pubblicato sette anni dopo la lettera di Assemani sui mercanti di Trieste.",
@@ -129,7 +136,7 @@ const documentBySource = Object.fromEntries(visualDocuments.map(item => [item.so
 function documentCollectionCard(item) {
   const plate = plates[item.plates[0]];
   return `<a class="document-card" href="#documenti/${item.id}" aria-label="Apri ${escapeText(item.title)}">
-    <img src="${escapeText(plate.src)}" width="${plate.width}" height="${plate.height}" alt="" loading="lazy" decoding="async">
+    <img src="${escapeText(plate.previewSrc || plate.src)}" width="${plate.width}" height="${plate.height}" alt="" loading="lazy" decoding="async">
     <span class="document-card-copy"><span class="micro">${escapeText(item.date)}</span><strong>${escapeText(item.title)}</strong><span>${escapeText(item.topic)}</span></span>
     <span class="document-card-arrow" aria-hidden="true">${icon("right")}</span>
   </a>`;

@@ -172,7 +172,9 @@ function plateCredit(item) {
 function plateFigure(id) {
   const item = plates[id];
   const credit = `<span>${escapeText(item.caption)}</span><small>${plateCredit(item)}</small>`;
-  const image = `<img src="${item.src}" width="${item.width}" height="${item.height}" alt="${escapeText(item.alt)}" decoding="async">`;
+  const imageSrc = item.previewSrc || item.src;
+  const imageSet = item.previewSrc ? ` srcset="${escapeText(item.previewSrc)} ${Math.min(item.width,750)}w, ${escapeText(item.src)} ${item.width}w" sizes="(max-width:760px) 100vw, 58vw"` : "";
+  const image = `<img src="${imageSrc}"${imageSet} width="${item.width}" height="${item.height}" alt="${escapeText(item.alt)}" decoding="async">`;
   return `<figure class="document-plate">
     <div class="plate-image">
       ${image}
@@ -333,7 +335,7 @@ function chronologyPage() {
 function cataloguePage() {
   const groups = [
     ["Studi e sintesi storiche",["stampa1848","commission","bresciani","vademecum","exodusStudy","pupoviolence","basovizzaShaft","frontierTrial","remembrance","antisemitism","jewishTrieste","kampor","isonzoFront","isonzo","gonars","risiera","rijeka","slovenia"]],
-    ["Carte e immagini del territorio",["londonMap","sheetTrieste","satelliteAdriatic"]],
+    ["Carte e immagini del territorio",["coronelli1688","furlanetto1784","londonMap","sheetTrieste","satelliteAdriatic"]],
     ["Trattati, amministrazioni e frontiere",["freePort","fiumeArchive","borderTreaty","treaty","ftt","london","localPass","osimo","independence","minority","schengen","go2025"]],
     ["Pola e l’esodo",["photo","harbor","silvio","rai","film","objects","museumFilm","margotti","monfalcone","editPress"]],
     ["Norma Cossetto",["file","thesis","letter","senate","award","ceremony","recoveryStudy"]],
@@ -533,7 +535,7 @@ function route() {
   if (raw === "contenuto" && initialized) return;
   if (viewer.open) viewer.close();
   if (reference.open) { returnFocus = null; reference.close(); }
-  const [key,section,subsection] = raw.split("/");
+  const [key,section,subsection,subsubsection] = raw.split("/");
   const path = Object.hasOwn(paths,key) ? paths[key] : null;
   const previous = currentRoute;
   currentRoute = raw;
@@ -565,6 +567,12 @@ function route() {
   } else if (key === "carta" && section === "1688") {
     target = coronelliPage(subsection);
     title = "Il Golfo di Venezia di Coronelli";
+  } else if (key === "carta" && section === "1784") {
+    target = furlanettoPage(subsection);
+    title = "La carta marittima di Furlanetto";
+  } else if (key === "carta" && section === "confronto") {
+    target = comparisonPage(subsection,subsubsection);
+    title = "Due carte, una costa";
   } else if (key === "carta") {
     mapPage(section,subsection);
     title = "Il confine sulla carta";
@@ -625,7 +633,7 @@ function route() {
     const sectionTitle = document.querySelector("#" + raw + " h2");
     sectionTitle.focus({preventScroll:true});
     sectionTitle.scrollIntoView({block:"start"});
-  } else if (key === "carta" && section === "1688") {
+  } else if (key === "carta" && ["1688","1784","confronto"].includes(section)) {
     if (target) {
       document.getElementById(target)?.focus({preventScroll:true});
       document.getElementById(target)?.scrollIntoView({block:"start"});
@@ -673,8 +681,8 @@ document.addEventListener("click", event => {
     }
     return;
   }
-  if (link.hash === location.hash && (["#vite","#vite/golfo","#percorsi","#atlante","#luoghi","#inizio","#letture","#documenti","#carta/1688"].includes(link.hash) ||
-      link.hash.startsWith("#vite/luogo/") || link.hash.startsWith("#vite/golfo/") || link.hash.startsWith("#letture/") || link.hash.startsWith("#documenti/") || link.hash.startsWith("#carta/1688/"))) { event.preventDefault(); route(); }
+  if (link.hash === location.hash && (["#vite","#vite/golfo","#percorsi","#atlante","#luoghi","#inizio","#letture","#documenti","#carta/1688","#carta/1784","#carta/confronto"].includes(link.hash) ||
+      link.hash.startsWith("#vite/luogo/") || link.hash.startsWith("#vite/golfo/") || link.hash.startsWith("#letture/") || link.hash.startsWith("#documenti/") || link.hash.startsWith("#carta/1688/") || link.hash.startsWith("#carta/1784/") || link.hash.startsWith("#carta/confronto/"))) { event.preventDefault(); route(); }
 });
 window.addEventListener("hashchange",route);
 insertIcons(document);

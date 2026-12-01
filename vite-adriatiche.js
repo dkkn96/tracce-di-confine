@@ -203,7 +203,7 @@ Object.assign(places, {
     "name": "Monfalcone",
     "region": "Golfo di Trieste",
     "years": "Cantieri navali e migrazioni operaie",
-    "intro": "Nel 1935 Mario Tonzar, figlio di contadini di Turriaco, entrò come apprendista nel cantiere di Monfalcone. Dopo la guerra partì per lavorare in Jugoslavia.",
+    "intro": "Nel 1935 Mario Tonzar, figlio di contadini di Turriaco, entrò come apprendista nel cantiere di Monfalcone. Nel 1947 partì per la Jugoslavia. Nell’intervista spiegò la sua scelta con le convinzioni politiche di quegli anni.",
     "text": "Fra la fine del 1946 e il 1948 operai e tecnici del Monfalconese passarono a est. A Fiume alcuni trovarono un cantiere, altri ricevettero un incarico altrove. Tonzar cominciò in una falegnameria di Zenica, in Bosnia. Altri operai, come Emilio Cristian, raccontarono la ricerca di un alloggio a Fiume. Le loro testimonianze permettono di seguire dove andarono le competenze apprese nei cantieri e come pesarono sugli emigrati le scelte politiche del 1948.",
     "refs": [
       "monfalcone",

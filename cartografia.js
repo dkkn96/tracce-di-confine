@@ -128,6 +128,8 @@ function mapNavigation(view) {
   const tabs = [
     ["sheet", "carta", "Trieste 1959"],
     ["coronelli", "carta/1688", "Adriatico 1688"],
+    ["furlanetto", "carta/1784", "Furlanetto 1784"],
+    ["comparison", "carta/confronto", "Confronto"],
     ["places", "carta/luoghi", "Dal satellite"],
     ["years", "carta/1947", "1945–1954"]
   ];
