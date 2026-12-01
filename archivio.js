@@ -70,6 +70,15 @@ const sources = {
     link: "Guarda i documenti su Il Bo Live",
     alternate: { url: "https://ilbolive.unipd.it/sites/default/files/2021-02/iscrizioneunipd_0.jpg", label: "Consulta la scansione dell’iscrizione su Il Bo Live" }
   },
+  "locchi-conferenza": {
+    title: "Norma Cossetto e Vergarolla. La conferenza alla scuola Locchi",
+    by: "Maria Grazia Ziberna · Comitato provinciale ANVGD di Gorizia",
+    date: "Registrazione pubblicata il 30 maggio 2021",
+    origin: "Il comitato goriziano ha pubblicato sul proprio canale l’incontro con gli studenti. Per il Giorno del Ricordo 2022 il programma di Novi Ligure annunciò la diffusione online della conferenza con un’introduzione dell’assessore alla cultura Andrea Sisti.",
+    url: "https://www.youtube.com/watch?v=jketwoc1u_4", link: "Guarda la conferenza sul canale ANVGD Gorizia",
+    alternate: {url:"https://www.anvgd.it/giorno-del-ricordo-2022-le-iniziative-dellanvgd-in-piemonte/",label:"Il programma di Novi Ligure del 2022"},
+    player: {title:"La conferenza alla scuola Locchi su Norma Cossetto e Vergarolla",credit:"Maria Grazia Ziberna · canale ANVGD Gorizia · pubblicato il 30 maggio 2021",url:"https://www.youtube-nocookie.com/embed/jketwoc1u_4?playsinline=1&rel=0"}
+  },
   letter: {
     title: "La lettera di Licia al rettore",
     by: "Licia Cossetto a Egidio Meneghetti, rettore dell’Università di Padova",
@@ -301,9 +310,10 @@ const paths = {
           {label:"La consegna", heading:"8 febbraio 2006 · la cerimonia", plate:"handover", quote:"alla memoria della Sig.ra Norma Cossetto (ritira la sorella Licia).", credit:"Estratto del Diario storico, 8 febbraio 2006 · Archivio storico della Presidenza della Repubblica, EVENT-002-019174", text:"La parentesi del diario identifica la persona accanto a Ciampi. È la stessa Licia che nel 1948 aveva scritto al rettore.", source:"ceremony"}
         ],
         storyTitle:"Sessant’anni fra la morte e il riconoscimento",
-        story:["Nel dicembre 1943 i vigili del fuoco ritrovarono il corpo di Norma. Il 9 dicembre 2005 la Repubblica le conferì la medaglia alla memoria. L’8 febbraio 2006 Ciampi la consegnò a Licia. Una mostra che accosti il decreto e la fotografia può seguire il passaggio dalla decisione pubblica al gesto con cui una famiglia riceve il riconoscimento."],
+        story:["Nel dicembre 1943 i vigili del fuoco ritrovarono il corpo di Norma. Il 9 dicembre 2005 la Repubblica le conferì la medaglia alla memoria. L’8 febbraio 2006 Ciampi la consegnò a Licia. Il decreto e la fotografia permettono di seguire il passaggio dalla decisione dello Stato al gesto con cui la famiglia riceve il riconoscimento.", "Nel 2021 il comitato ANVGD di Gorizia pubblicò una conferenza di Maria Grazia Ziberna per la scuola Locchi. Nell’incontro la storia di Norma è accostata alla strage di Vergarolla, avvenuta tre anni dopo la sua morte. Il fascicolo di Padova conserva la firma della studentessa. La registrazione permette di ascoltare quali aspetti della sua vita furono scelti, molti decenni dopo, per presentarla a una classe."],
+        storyPlayer:"locchi-conferenza",
         bridge:"La vicenda di Norma si colloca nella crisi dell’Istria seguita all’armistizio del settembre 1943.",
-        nextLabel:"Concludi la storia di Norma", primary:"award", extra:["ceremony","file"]
+        nextLabel:"Concludi la storia di Norma", primary:"award", extra:["ceremony","file","locchi-conferenza"]
       }
     ]
   }

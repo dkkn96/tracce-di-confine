@@ -282,7 +282,7 @@ function documentPage(key, doc, index) {
         }).join("")}</div>
       </section>
       <div class="chapter-lower"><section class="chapter-story"><h2>${doc.storyTitle}</h2><p>${doc.story[0]}</p>
-        ${doc.storyPlate ? plateFigure(doc.storyPlate) : ""}${doc.story.slice(1).map(p=>`<p>${p}</p>`).join("")}${doc.related ? `<a class="text-action related-story" href="#${doc.related.route}">${icon("layers")}${escapeText(doc.related.label)}</a>` : ""}</section>
+        ${doc.storyPlate ? plateFigure(doc.storyPlate) : ""}${doc.story.slice(1).map(p=>`<p>${p}</p>`).join("")}${doc.storyPlayer ? filmPlayer(doc.storyPlayer) : ""}${doc.related ? `<a class="text-action related-story" href="#${doc.related.route}">${icon("layers")}${escapeText(doc.related.label)}</a>` : ""}</section>
         ${sourceComment(doc.id)}</div>
       <details class="reading-detail chapter-sources"><summary>${icon("book")}<span>Riferimenti e collocazioni</span>${icon("plus")}</summary><div>${[doc.primary,...doc.extra].map(recordCard).join("")}</div></details>
       <nav class="chapter-next" aria-label="Prosegui nella storia"><p>${doc.bridge}</p>
