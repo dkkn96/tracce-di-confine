@@ -236,6 +236,7 @@ function personPage(id) {
   const imageRefs = [p.plateId,p.secondPlate,...(p.folio?.pages || [])].filter(Boolean).map(key=>plates[key].sourceId || key).filter(key=>Object.hasOwn(sources,key));
   const ids = [...new Set([...p.sections.flatMap(section=>section.refs),...record.refs,...imageRefs])];
   const related = p.pair || storyPairings[id];
+  const itineraryLink = Object.hasOwn(itineraryStories,id) ? `<h2>Un itinerario documentato</h2>${entryLinks([["itinerari/"+id,"Segui le tappe sulla carta · "+escapeText(itineraryStories[id].years)]])}` : "";
   const relatedReadings = readingLinksFor(id);
   const recordQuote = record.quote ? `<figure class="evidence-quote"><blockquote dir="auto"${record.quoteLang ? ' lang="' + escapeText(record.quoteLang) + '"' : ""}>«${escapeText(record.quote)}»</blockquote>
     ${record.translation ? '<p>«' + escapeText(record.translation) + '» <small>Traduzione italiana</small></p>' : ""}<figcaption>${escapeText(record.quoteCredit)}</figcaption></figure>` : "";
@@ -260,7 +261,7 @@ function personPage(id) {
     ${folio}<details class="reading-detail person-bibliography"><summary><span>Fonti della storia (${ids.length})</span>${icon("plus")}</summary><div>${ids.map(recordCard).join("")}</div></details></div>
     <aside class="person-aside">${p.secondPlate ? plateFigure(p.secondPlate) : ""}${relatedReadings}
     <h2>Luogo e periodo</h2>${entryLinks(more)}
-    ${related ? `<h2>Un’altra storia</h2>${entryLinks([["vite/"+related,escapeText(people[related].name) + " · " + escapeText(people[related].headline)]])}` : ""}</aside></div>
+    ${itineraryLink}${related ? `<h2>Un’altra storia</h2>${entryLinks([["vite/"+related,escapeText(people[related].name) + " · " + escapeText(people[related].headline)]])}` : ""}</aside></div>
     </article><a class="text-action" href="#vite">${icon("left")} Tutte le storie personali</a></div>`;
   positionPersonImage();
 }

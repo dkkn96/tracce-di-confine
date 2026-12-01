@@ -612,6 +612,18 @@ function route() {
       title = "Documenti da vedere";
       target = "documenti-title";
     }
+  } else if (key === "itinerari") {
+    if (section && Object.hasOwn(itineraryStories,section)) {
+      const story = itineraryStories[section];
+      const validStop = story.stops.some(stop=>stop.id===subsection);
+      itineraryPage(section,validStop ? subsection : null);
+      title = people[section].name + " · itinerario";
+      target = validStop ? "itinerary-stop-" + subsection + "-title" : "itinerary-title";
+    } else {
+      itinerariesIndexPage();
+      title = "Itinerari biografici";
+      target = "itineraries-title";
+    }
   } else if (key === "fonti") {
     cataloguePage();
     title = "Fonti e bibliografia";
@@ -652,6 +664,11 @@ function route() {
     const sectionTitle = document.querySelector("#" + raw + " h2");
     sectionTitle.focus({preventScroll:true});
     sectionTitle.scrollIntoView({block:"start"});
+  } else if (key === "itinerari") {
+    if (target) {
+      document.getElementById(target)?.focus({preventScroll:true});
+      document.getElementById(target)?.scrollIntoView({block:section ? "center" : "start"});
+    } else window.scrollTo(0,0);
   } else if (key === "carta" && ["1688","1784","confronto"].includes(section)) {
     if (target) {
       document.getElementById(target)?.focus({preventScroll:true});
@@ -704,9 +721,12 @@ document.addEventListener("click", event => {
     }
     return;
   }
-  if (link.hash === location.hash && (["#vite","#vite/golfo","#percorsi","#atlante","#luoghi","#inizio","#letture","#documenti","#carta/1688","#carta/1784","#carta/confronto"].includes(link.hash) ||
-      link.hash.startsWith("#vite/luogo/") || link.hash.startsWith("#vite/golfo/") || link.hash.startsWith("#letture/") || link.hash.startsWith("#documenti/") || link.hash.startsWith("#carta/1688/") || link.hash.startsWith("#carta/1784/") || link.hash.startsWith("#carta/confronto/"))) { event.preventDefault(); route(); }
+  if (link.hash === location.hash && (["#vite","#vite/golfo","#percorsi","#atlante","#luoghi","#inizio","#letture","#documenti","#itinerari","#carta/1688","#carta/1784","#carta/confronto"].includes(link.hash) ||
+      link.hash.startsWith("#vite/luogo/") || link.hash.startsWith("#vite/golfo/") || link.hash.startsWith("#letture/") || link.hash.startsWith("#documenti/") || link.hash.startsWith("#itinerari/") || link.hash.startsWith("#carta/1688/") || link.hash.startsWith("#carta/1784/") || link.hash.startsWith("#carta/confronto/"))) { event.preventDefault(); route(); }
 });
 window.addEventListener("hashchange",route);
+window.matchMedia("(max-width:760px)").addEventListener("change",()=>{
+  if (location.hash.startsWith("#itinerari/")) route();
+});
 insertIcons(document);
 route();

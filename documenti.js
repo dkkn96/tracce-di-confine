@@ -4,7 +4,7 @@ const visualDocuments = [
   {
     id:"berdini-riconoscimento", title:"Quattro nomi della famiglia Berdini", date:"25 gennaio 2017 · allegato al decreto",
     plates:["berdiniDecreto"],sourceId:"berdini-decreto",topic:"Atti e lettere",
-    note:"A pagina 2 l’elenco mette in relazione Giuseppe con la zia, il padre, la sorella e la madre. Per Ornella registra il cognome Mihaljevich. L’atto è del 2017, oltre settant’anni dopo la strage.",
+    note:"A pagina 2 l’elenco indica Giuseppe come «nipote» di Amalia, figlio di Emilio e Ornella e fratello di Luciana. Per Ornella registra il cognome Mihaljevich. L’atto è del 2017, oltre settant’anni dopo la strage.",
     related:[{href:"#vite/giuseppe-berdini",label:"La storia di Giuseppe Berdini"},{href:"#letture/vergarolla-barca-pontile",label:"Vergarolla dalla barca e dal pontile"}],
     rightsNote:"Testo di atto ufficiale dello Stato italiano, art. 5 della legge 633/1941. Riproduzione di un particolare della pagina."
   },
