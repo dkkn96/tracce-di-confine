@@ -212,7 +212,7 @@ function readingLinksFor(personId) {
 function readingsIndexPage() {
   main.innerHTML = `<div class="wrap inner-page readings-index">${readerCrumbs("vite","Storie","Letture incrociate")}
     <header class="person-head"><h1 tabindex="-1">Letture incrociate</h1>
-    <p class="lead">Chi partì e chi rimase a Pola, chi lasciò Gorizia e chi ottenne il permesso di raggiungerla. Ogni lettura affianca due testimonianze e i documenti che permettono di collocarle nel tempo.</p></header>
+    <p class="lead">A Vergarolla un ragazzo vide l’esplosione dal pontile. In città un chirurgo ne conobbe le conseguenze all’arrivo dei feriti. Ogni lettura affianca due persone e permette di confrontare ciò che ciascuna poté vedere, sapere e ricordare.</p></header>
     ${readingCards(Object.entries(parallelReadings))}</div>`;
 }
 

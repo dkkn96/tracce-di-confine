@@ -97,6 +97,10 @@ function paintStoryPlace(id, scale = "adriatico") {
     return;
   }
   const entries = peopleWith("placeId",id);
+  if (id === "pola") {
+    const featured = ["claudio-bronzin","geppino-micheletti"];
+    entries.sort(([a],[b]) => Number(featured.includes(b)) - Number(featured.includes(a)));
+  }
   const place = places[id];
   const isPola = id === "pola";
   const previewSize = isPola ? 4 : 3;
@@ -106,7 +110,7 @@ function paintStoryPlace(id, scale = "adriatico") {
     <strong>${escapeText(p.name)}</strong><span>${escapeText(p.headline)}</span>${icon("right")}</a></li>`).join("")}</ul></details>` : "";
   selection.innerHTML = `<p class="micro overline">${escapeText(place.region)}</p>
     <h2 tabindex="-1" id="selection-title">${isPola ? "Le storie di Pola" : escapeText(storyPlaces[id].label)}</h2>
-    <p class="selection-intro">${isPola ? "Claudio Bronzin racconta la strage di Vergarolla e il viaggio verso Firenze. Silvio Zulle ricorda l’imbarco, Nelida Milani i compagni che partirono, Silvana Vellenich la scuola nel centro profughi di Laterina." : escapeText(place.name) + ". " + escapeText(place.intro)}</p>
+    <p class="selection-intro">${isPola ? "Il 18 agosto 1946 Claudio Bronzin era sul pontile di Vergarolla. Geppino Micheletti soccorreva i feriti all’ospedale. Silvio Zulle ricorda l’imbarco, Nelida Milani la scuola di Pola e Silvana Vellenich quella del campo di Laterina." : escapeText(place.name) + ". " + escapeText(place.intro)}</p>
     <ul class="selected-stories">${visible}</ul>${additional}
     <button type="button" class="back-to-mark" data-story-point="${id}">${icon("location")} Scegli un altro luogo</button>
     ${scale === "golfo" ? '<a class="text-action selection-gulf-link" href="#vite/golfo">Tutti i luoghi del golfo ' + icon("right") + '</a>' : ""}`;

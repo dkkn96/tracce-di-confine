@@ -114,6 +114,46 @@ const visualDocuments = [
     rightsNote:"Ianpoclen, CC BY-SA 4.0."
   },
   {
+  "id": "micheletti-encomio-1947",
+  "title": "L’encomio a Geppino Micheletti per i soccorsi a Pola",
+  "date": "19 dicembre 1947 · pubblicazione",
+  "plates": [
+    "michelettiEncomio"
+  ],
+  "sourceId": "micheletti_gu_1947",
+  "topic": "Atti e lettere",
+  "note": "La voce del chirurgo nella rubrica delle ricompense al valor civile descrive il suo lavoro dopo l’esplosione di Vergarolla. Nel ritaglio è visibile l’intestazione della pagina 3717.",
+  "related": [
+    {
+      "href": "#vite/geppino-micheletti",
+      "label": "Il chirurgo tra Pola e Narni"
+    },
+    {
+      "href": "#letture/vergarolla-due-testimonianze",
+      "label": "Vergarolla nel ricordo di Bronzin e di Micheletti"
+    }
+  ],
+  "rightsNote": "Gazzetta Ufficiale della Repubblica Italiana, tramite l’Istituto Poligrafico e Zecca dello Stato. Ritaglio dal PDF ufficiale. Riproduzione non autentica e gratuita."
+},
+  {
+  "id": "micheletti-narni-1948",
+  "title": "Il decreto che nomina Micheletti nella commissione di Terni",
+  "date": "22 marzo 1948 · pubblicazione",
+  "plates": [
+    "michelettiNarni"
+  ],
+  "sourceId": "micheletti_gu_1948",
+  "topic": "Atti e lettere",
+  "note": "Fra i componenti della commissione per l’assunzione di ostetriche nei comuni della provincia compare il chirurgo che aveva soccorso i feriti di Vergarolla. L’atto permette di ritrovarlo un anno e mezzo dopo, in servizio a Narni.",
+  "related": [
+    {
+      "href": "#vite/geppino-micheletti",
+      "label": "Il lavoro di Micheletti a Narni"
+    }
+  ],
+  "rightsNote": "Gazzetta Ufficiale della Repubblica Italiana, tramite l’Istituto Poligrafico e Zecca dello Stato. Ritaglio dal PDF ufficiale. Riproduzione non autentica e gratuita."
+},
+  {
     id:"trattato-1947", title:"La linea di frontiera nel Trattato di pace", date:"24 dicembre 1947 · Gazzetta Ufficiale",
     plates:["borderTreaty"], sourceId:"borderTreaty", topic:"Atti e lettere",
     note:"L’estratto dell’articolo 3, punto vi, usa il corso dell’Isonzo e la ferrovia come riferimenti per descrivere il confine presso Gorizia.",
