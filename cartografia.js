@@ -42,6 +42,7 @@ const satelliteMap = {
     {id:"trieste",label:"Trieste",x:31.071,y:20.609,lx:38,ly:18,align:"start"},
     {id:"capodistria",label:"Capodistria",x:29.185,y:25.552,lx:32,ly:28,align:"end"},
     {id:"istria",label:"Labinci",x:27.656,y:37.744,lx:24,ly:45,align:"end"},
+    {id:"albona",label:"Albona",x:44.789,y:47.553,lx:48,ly:49,align:"start"},
     {id:"pola",label:"Pola",x:33.923,y:58.472,lx:28,ly:60,align:"end"},
     {id:"fiume",label:"Fiume",x:58,y:36.167,lx:64,ly:34,align:"start"},
     {id:"arbe",label:"Kampor",x:68.411,y:62.154,lx:73,ly:64,align:"start"},

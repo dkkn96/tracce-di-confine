@@ -58,10 +58,11 @@ function saveSession() {
 }
 const pad = n => String(n).padStart(2, "0");
 
-function homePage() {
+function homePage(selected) {
   main.replaceChildren(document.querySelector("#home-template").content.cloneNode(true));
   main.querySelector("#era-list").innerHTML = eraRows();
   main.querySelector("#place-list").innerHTML = placeRows();
+  fillPeopleHome(selected);
   insertIcons(main);
 }
 function breadcrumb(key, inChapter = false) {
@@ -87,7 +88,7 @@ function scenePage(key) {
         <div class="opening-image">${plateFigure(path.coverPlate)}</div></div>
       <section class="archive-stages" aria-labelledby="archive-stages-title"><h2 id="archive-stages-title">Documenti del dossier</h2>
         <ol class="source-list">${sourceRows(key)}</ol>
-        <div class="scene-after"><p class="scene-note">${path.scope}</p><a class="text-action" href="#${path.atlas}">Contesto storico</a></div></section></div>`;
+        <div class="scene-after"><p class="scene-note">${path.scope}</p>${dossierPersonLink(key)}<a class="text-action" href="#${path.atlas}">Contesto storico</a></div></section></div>`;
     return;
   }
   const pins = path.docs.map((doc,i) => `<a class="pin ${doc.x > 82 ? "pin-end" : ""}" id="pin-${doc.id}" style="--x:${doc.x}%;--y:${doc.y}%;--dy:${(doc.y-50)/2}cqw" href="#${key}/${doc.id}" aria-label="Tappa ${i+1}, ${doc.title}">
@@ -108,7 +109,7 @@ function scenePage(key) {
     </div>
     <section id="list-panel" aria-label="Tre tappe in elenco" ${state.view === "list" ? "" : "hidden"}><ol class="source-list">${sourceRows(key)}</ol></section>
     <div class="scene-after"><div class="scene-note"><p>${path.scope}</p></div>
-       <a class="text-action" href="#${path.atlas}">Contesto storico</a></div></section>
+       ${dossierPersonLink(key)}<a class="text-action" href="#${path.atlas}">Contesto storico</a></div></section>
     </div>`;
   preparePanorama(key);
 }
@@ -314,14 +315,14 @@ function eraPage(id) {
     <details class="section-index"><summary>In questo saggio</summary><ol>${era.sections.map(section=>`<li><a href="#atlante/${id}/${sectionSlug(section.title)}">${section.title}</a></li>`).join("")}</ol></details>
     ${era.sections.map(section=>`<section class="essay-section"><h2 id="s-${sectionSlug(section.title)}" tabindex="-1">${section.title}</h2><p>${section.text}</p>${sourceLinks(section.refs)}</section>`).join("")}
     <nav class="essay-next" aria-label="Navigazione del periodo">${next ? `<a class="button outline" href="#atlante/${next}">${eras[next].dates} · ${eras[next].title}</a>` : '<a class="button outline" href="#cronologia">Torna alla cronologia</a>'}</nav></article>
-    <aside class="article-related">${era.plate ? `<div class="essay-plate">${plateFigure(era.plate)}</div>` : ""}<h2>Documenti e luoghi</h2>${entryLinks(era.links)}<h2>Nell’atlante</h2>${entryLinks([["atlante","Indice dei periodi"],["carta","La carta e i confini"],["cronologia","Cronologia degli eventi"],["fonti","Fonti e bibliografia"]])}</aside></div></div>`;
+    <aside class="article-related">${era.plate ? `<div class="essay-plate">${plateFigure(era.plate)}</div>` : ""}${storiesAlong("eraId",id)}<h2>Documenti e luoghi</h2>${entryLinks(era.links)}<h2>Nell’atlante</h2>${entryLinks([["atlante","Indice dei periodi"],["carta","La carta e i confini"],["cronologia","Cronologia degli eventi"],["fonti","Fonti e bibliografia"]])}</aside></div></div>`;
 }
 function placePage(id) {
   const place = places[id];
   main.innerHTML = `<div class="wrap inner-page">${readerCrumbs("luoghi","Luoghi",place.region)}
     <div class="atlas-reader"><article><header class="essay-head"><p class="micro overline">${place.region}</p><h1 tabindex="-1">${place.name}</h1><p class="lead">${place.intro}</p></header>
     <section class="essay-section"><h2>${place.years}</h2><p>${place.text}</p>${sourceLinks(place.refs)}</section></article>
-    <aside class="article-related"><h2>Nella storia del luogo</h2>${entryLinks(place.links)}<a class="text-action" href="#carta/luoghi/${id}">${icon("location")}Trova il luogo sulla veduta satellitare</a><a class="text-action map-to-history" href="#carta">I confini nel 1945, 1947 e 1954</a></aside></div>
+    <aside class="article-related">${storiesAlong("placeId",id)}<h2>Nella storia del luogo</h2>${entryLinks(place.links)}<a class="text-action" href="#carta/luoghi/${id}">${icon("location")}Trova il luogo sulla veduta satellitare</a><a class="text-action map-to-history" href="#carta/1945">I confini nel 1945, 1947 e 1954</a></aside></div>
     <section class="other-places"><h2>Altri luoghi</h2><div class="place-list">${placeRows()}</div></section></div>`;
 }
 function chronologyPage() {
@@ -337,7 +338,8 @@ function cataloguePage() {
     ["Pola e l’esodo",["photo","harbor","silvio","rai","film","objects","museumFilm","margotti","monfalcone","editPress"]],
     ["Norma Cossetto",["file","thesis","letter","senate","award","ceremony","recoveryStudy"]],
     ["Trieste e il Narodni dom",["triesteSquare","triesteLife","musicTeacher","triesteAttack","triesteFire","borisVoice","borisPortrait","protocol","transfer","basovizza"]],
-    ["La Transalpina",["railCard","railHistory","squareHistory","squareReport","square2010","mayors","pandemicPhoto"]]
+    ["La Transalpina",["railCard","railHistory","squareHistory","squareReport","square2010","mayors","pandemicPhoto"]],
+    ["Persone, testimonianze e archivi",Object.keys(storySources)]
   ];
   const listed = new Set(groups.flatMap(([,ids])=>ids));
   const other = Object.keys(sources).filter(id=>!listed.has(id));
@@ -365,7 +367,9 @@ function cataloguePage() {
   filterCatalogue();
 }
 function showReference(id, trigger) {
-  const body = `<p class="lead">Atlante storico e documentario sull’Adriatico orientale, per la scuola superiore, l’università e la consultazione pubblica.</p>
+  const sourceId = id.startsWith("fonte:") ? id.slice(6) : "";
+  const source = Object.hasOwn(sources,sourceId);
+  const body = source ? recordCard(sourceId) : `<p class="lead">Atlante storico e documentario sull’Adriatico orientale, per la scuola superiore, l’università e la consultazione pubblica.</p>
       <h3>Le due scenografie</h3><p>Il deposito e il tavolo sono illustrazioni contemporanee generate con IA per i dossier su Silvio Zulle e Norma Cossetto. La disposizione degli oggetti serve a scegliere le tappe. Ogni scheda indica la provenienza conosciuta e dove consultare il materiale. Per alcuni documenti sono disponibili riproduzioni o estratti.</p>
       <h3>Le fotografie</h3><p>Andrea Benedetti fotografò le masserizie sulla banchina di Pola. La riproduzione integrale viene dall’archivio de L’Arena di Pola. ${plateCredit(plates.harbor)}</p>
       <p>La fotografia integrale di Ciampi che consegna la medaglia a Licia proviene dalla galleria della Presidenza della Repubblica. La Presidenza consente il riuso per un’opera di pubblico interesse senza fini di lucro, con attribuzione e rispetto dell’integrità. ${plateCredit(plates.handover)}</p>
@@ -373,6 +377,7 @@ function showReference(id, trigger) {
       <p>La veduta del Narodni dom e la cartolina di Gorizia sono riprodotte integralmente con i crediti indicati nelle rispettive schede Kamra. ${plateCredit(plates.triesteSquare)} · ${plateCredit(plates.railCard)}</p>
       <p>Per la foto del palazzo in fiamme, Wikimedia Commons indica il numero del 18 luglio 1952 di Slovenski Jadran, digitalizzato da dLib.si. ${plateCredit(plates.triesteFire)}</p>
       <p>Il ritratto di Boris Pahor del 2015 è di Claude Truong-Ngoc. ${plateCredit(plates.borisPortrait)}</p>
+      ${Object.values(personImages).map(item=>`<p>${escapeText(item.caption)} ${plateCredit(item)}</p>`).join("")}
       <p>La veduta della Transalpina del 2010 è di Ajznponar. ${plateCredit(plates.square2010)}</p>
       <p>La fotografia della rete è riprodotta integralmente. ${plateCredit(plates.pandemicPhoto)}</p>
       <h3>I documenti</h3><p>Le immagini degli atti ufficiali riproducono parti delle pagine originali della Gazzetta Ufficiale del 24 dicembre 1947 e del 31 agosto 2006 e del fascicolo del Senato del 12 giugno 2002. Ogni didascalia rinvia alla pagina completa.</p>
@@ -380,9 +385,9 @@ function showReference(id, trigger) {
       <h3>I filmati</h3><p>Il cinegiornale è pubblicato sul canale di Archivio Luce. Il servizio sul Magazzino 26 è di Telequattro. I lettori dei due editori si caricano attraverso YouTube quando chi legge li apre. ${externalLink(sources.film.alternate.url,"Canale di Archivio Luce")} ${externalLink(sources.museumFilm.url,"Servizio di Telequattro")}</p>
       <h3 id="cartographic-credits" tabindex="-1">Carte e vedute satellitari</h3><p>${historicalMap.introduction} ${historicalMap.sourceNote} ${externalLink(historicalMap.catalog,"Scheda e provenienza della tavola")}</p>
       <p>L’atlante riproduce tre particolari commentati. Il foglio integrale si apre dal servizio immagini di Princeton. La biblioteca indica «Copyright Not Evaluated» per l’esemplare. ${externalLink(historicalMap.rights,"Condizioni indicate da Princeton")}</p>
-      <p>${satelliteCredit()}. L’atlante presenta un ritaglio del mosaico annuale con otto località. Anche il ritaglio e la sovrapposizione con i nomi sono distribuiti con la licenza indicata.</p>
+      <p>${satelliteCredit()}. La carta delle storie e la carta dei luoghi usano due inquadrature del mosaico annuale. I ritagli e la sovrapposizione dei nomi seguono la stessa licenza.</p>
       <h3>Caratteri tipografici</h3><p>Baskervville e DM Sans sono inclusi con le rispettive licenze SIL Open Font License.</p>`;
-  referenceBody.innerHTML = `<h2 id="reference-title" tabindex="-1">Crediti e riproduzioni</h2>${body}`;
+  referenceBody.innerHTML = `<h2 id="reference-title" tabindex="-1">${source ? "Scheda della fonte" : "Crediti e riproduzioni"}</h2>${body}`;
   reference.showModal();
   reference.scrollTop = 0;
   document.documentElement.classList.add("dialog-open");
@@ -513,7 +518,16 @@ function route() {
   stopPanorama();
   stopPanorama = () => {};
   let title, target;
-  if (key === "atlante" && Object.hasOwn(eras,section)) {
+  const selectedPlace = key === "vite" && section === "luogo" && Object.hasOwn(storyPlaces,subsection);
+  if (selectedPlace) {
+    if (main.querySelector(".people-map")) paintStoryPlace(subsection);
+    else homePage(subsection);
+    title = "Le storie sulla carta · " + storyPlaces[subsection].label;
+    target = "selection-title";
+  } else if (key === "vite" && Object.hasOwn(people,section)) {
+    personPage(section);
+    title = people[section].name;
+  } else if (key === "atlante" && Object.hasOwn(eras,section)) {
     eraPage(section);
     title = eras[section].title;
   } else if (key === "luoghi" && Object.hasOwn(places,section)) {
@@ -530,7 +544,7 @@ function route() {
     title = "Cronologia del confine orientale";
   } else if (!path) {
     homePage();
-    title = "Atlante storico del confine orientale";
+    title = "Storie dal confine orientale";
     target = "home-title";
   } else if (section === "quaderno") {
     const period = path.atlas.split("/")[1];
@@ -550,12 +564,15 @@ function route() {
   const heading = target ? document.getElementById(target) : main.querySelector("h1");
   const origin = sceneOrigins[key];
   let sectionTarget = key === "atlante" && subsection ? document.getElementById("s-" + subsection) : null;
-  if (sectionTarget) {
+  if (selectedPlace) {
+    heading.focus({preventScroll:true});
+    heading.scrollIntoView({block:window.matchMedia("(max-width:760px)").matches ? "start" : "nearest"});
+  } else if (sectionTarget) {
     sectionTarget.focus({preventScroll:true});
     sectionTarget.scrollIntoView({block:"start"});
   } else if (path && !section && previous.startsWith(key + "/") && origin && document.getElementById(origin)?.getClientRects().length) {
     document.getElementById(origin).focus();
-  } else if (["percorsi","atlante","luoghi"].includes(raw)) {
+  } else if (["vite","percorsi","atlante","luoghi"].includes(raw)) {
     const sectionTitle = document.querySelector("#" + raw + " h2");
     sectionTitle.focus({preventScroll:true});
     sectionTitle.scrollIntoView({block:"start"});
@@ -566,6 +583,12 @@ function route() {
   initialized = true;
 }
 document.addEventListener("click", event => {
+  const marker = event.target.closest("[data-story-point]");
+  if (marker) {
+    const point = document.getElementById("story-point-" + marker.dataset.storyPoint);
+    if (point) { point.focus({preventScroll:true}); point.scrollIntoView({block:"center"}); }
+    return;
+  }
   const player = event.target.closest("[data-player]");
   if (player) { togglePlayer(player); return; }
   const image = event.target.closest("[data-open-plate]");
@@ -589,7 +612,7 @@ document.addEventListener("click", event => {
     }
     return;
   }
-  if (link.hash === location.hash && ["#percorsi","#atlante","#luoghi","#inizio"].includes(link.hash)) { event.preventDefault(); route(); }
+  if (link.hash === location.hash && (["#vite","#percorsi","#atlante","#luoghi","#inizio"].includes(link.hash) || link.hash.startsWith("#vite/luogo/"))) { event.preventDefault(); route(); }
 });
 window.addEventListener("hashchange",route);
 insertIcons(document);
