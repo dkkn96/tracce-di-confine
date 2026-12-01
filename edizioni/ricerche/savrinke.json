@@ -1,0 +1,313 @@
+{
+  "id": "savrinke",
+  "title": {
+    "it": "Marija Franca, lungo la via delle uova",
+    "en": "Marija Franca on the Egg Route",
+    "sl": "Marija Franca na poti z jajci"
+  },
+  "intro": {
+    "it": "Da Gračišče, nell’Istria nord-orientale, Marija Franca percorse per decenni le strade tra i villaggi dell’Istria centrale e Trieste. Le interviste, i suoi libri e la ricerca sul campo permettono di ricostruire una vita concreta; la sua rotta non rappresenta automaticamente quella di tutte le Šavrinke.",
+    "en": "From Gračišče in north-eastern Istria, Marija Franca travelled for decades between villages in central Istria and Trieste. Interviews, her books and field research make it possible to trace one documented life; her route does not stand for every Šavrinka.",
+    "sl": "Marija Franca je iz Gračišča na severovzhodu Istre desetletja hodila med vasmi v osrednji Istri in Trstom. Intervjuji, njene knjige in terenska raziskava omogočajo rekonstrukcijo konkretnega življenja; njena pot ni samodejno tudi pot vseh Šavrink."
+  },
+  "chapters": [
+    {
+      "id": "pot-med-vasmi-in-trstom",
+      "placeId": "capodistria",
+      "years": "1920–1940",
+      "title": {
+        "it": "Una strada fra i villaggi e Trieste",
+        "en": "A Road between Villages and Trieste",
+        "sl": "Pot med vasmi in Trstom"
+      },
+      "paragraphs": [
+        {
+          "it": "Marija Franca nacque a Gračišče nel 1907. Dopo la Prima guerra mondiale, a quattordici anni, partì con la sorella maggiore accompagnata dal padre per commerciare nei villaggi della Vrhovščina, sopra Buzet. Marija e la sorella raccoglievano uova, pollame, carne conservata e grappa; portavano queste merci a Trieste e riportavano in Istria beni richiesti dalle famiglie. Le clienti e i fornitori abituali rendevano il viaggio una rete di relazioni, non una semplice andata al mercato.",
+          "en": "Marija Franca was born in Gračišče in 1907. After the First World War, aged fourteen, she set out with her older sister, accompanied by their father, to trade in the villages of Vrhovščina above Buzet. Marija and her sister collected eggs, poultry, preserved meat and grappa; they carried these goods to Trieste and brought back items wanted by households in Istria. Regular suppliers and customers made the journey a network of relationships, not just a trip to market.",
+          "sl": "Marija Franca se je rodila leta 1907 v Gračišču. Po prvi svetovni vojni je pri štirinajstih letih z očetovim spremstvom in skupaj s starejšo sestro prvič odšla trgovat v vasi na Vrhovščini nad Buzetom. S sestro sta zbirali jajca, perutnino, mesnine in žganje; blago sta nosili v Trst, iz mesta pa prinašali izdelke, ki so jih potrebovale istrske družine. Stalne stranke in dobavitelji so pot spreminjali v mrežo odnosov, ne le v pot na tržnico."
+        },
+        {
+          "it": "La rotta descritta dagli etnografi collegava Gračišče e i villaggi della Vrhovščina, poi Trieste e il ritorno. Il circuito completo misurava circa 125 chilometri; tra il 1920 e il 1940 Marija lo percorse ogni settimana in tre o quattro giorni. Era un dato riferito alla sua rotta ricostruita: altre venditrici partivano da villaggi diversi e seguivano percorsi propri.",
+          "en": "The route documented by ethnographers connected Gračišče and the villages of Vrhovščina with Trieste and back. The full circuit was about 125 kilometres; from 1920 to 1940 Marija made it once a week, over three or four days. This figure describes her reconstructed route: other women started in different villages and followed their own paths.",
+          "sl": "Etnografi so rekonstruirali pot, ki je povezovala Gračišče in vasi na Vrhovščini s Trstom ter nazaj. Celoten krog je meril približno 125 kilometrov; med letoma 1920 in 1940 ga je Marija prehodila enkrat tedensko v treh ali štirih dneh. Podatek velja za njeno rekonstruirano pot: druge trgovke so odhajale iz drugih vasi in hodile po svojih poteh."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Šavrinka, Šavrini in Šavrinija v etnografiji in literaturi",
+          "url": "https://srl.si/sql_pdf/SRL_2012_3_21.pdf",
+          "detail": {
+            "it": "Špela Ledinek Lozej e Nataša Rogelja, Slavistična revija 60/3 (2012), pp. 537–560. La nota 4 attribuisce i passaggi non altrimenti specificati a interviste di campo del 1994–1996; le pp. 538–545 ricostruiscono la biografia e la rotta di Marija, inclusi distanza e durata settimanale.",
+            "en": "Špela Ledinek Lozej and Nataša Rogelja, Slavistična revija 60/3 (2012), pp. 537–560. Footnote 4 attributes passages not otherwise specified to field interviews from 1994–1996; pp. 538–545 reconstruct Marija’s life and route, including its distance and weekly duration.",
+            "sl": "Špela Ledinek Lozej in Nataša Rogelja, Slavistična revija 60/3 (2012), str. 537–560. Opomba 4 odlomke, pri katerih ni navedeno drugače, pripisuje terenskim intervjujem iz let 1994–1996; str. 538–545 rekonstruirajo Marijino življenje in pot, tudi razdaljo ter tedensko trajanje."
+          },
+          "by": "Špela Ledinek Lozej e Nataša Rogelja",
+          "date": "2012 · Slavistična revija 60/3, pp. 537–560"
+        },
+        {
+          "title": "Šavrinkas: Women work migrations in the first half of the 20th century in Istria and the popularization of Šavrinkas today",
+          "url": "https://razstave-isim.zrc-sazu.si/en/galleries/show/14/%C5%A0AVRINKAS",
+          "detail": {
+            "it": "Galleria documentaria dell’Istituto per la migrazione slovena, ZRC SAZU: conferma che il percorso fotografico si basa su ricerca e documentazione della rotta circolare di Marija tra Gračišče, i villaggi attorno a Buzet e Trieste.",
+            "en": "Documentary gallery of the Slovenian Migration Institute, ZRC SAZU: confirms that the photo narrative grew from research and documentation of Marija’s circular route between Gračišče, villages around Buzet and Trieste.",
+            "sl": "Dokumentarna galerija Inštituta za slovensko izseljenstvo in migracije ZRC SAZU potrjuje, da je fotostrip nastal na podlagi raziskave in dokumentiranja Marijine krožne poti med Gračiščem, vasmi okoli Buzeta in Trstom."
+          },
+          "by": "ZRC SAZU, Inštitut za slovensko izseljenstvo in migracije",
+          "date": "s.d."
+        }
+      ],
+      "people": ["marija-franca"]
+    },
+    {
+      "id": "dopo-la-guerra",
+      "placeId": "trieste",
+      "years": "1940–1987",
+      "title": {
+        "it": "Dopo la guerra, cambiano i confini e le merci",
+        "en": "After the War, Borders and Goods Change",
+        "sl": "Po vojni se spremenijo meje in blago"
+      },
+      "paragraphs": [
+        {
+          "it": "Marija rimase vedova durante la Seconda guerra mondiale e continuò a commerciare per mantenere la famiglia. La ricerca etnografica riferisce che, dopo la nuova divisione del territorio, ottenne talvolta permessi per attraversare il confine fra Zona A e Zona B; riferisce inoltre che nel 1947 fu accusata di aiutare persone a passare il confine e trascorse sette mesi nel carcere di Pola. Lo studio non pubblica un fascicolo giudiziario: qui si riporta ciò che la ricerca documenta, senza trasformare l’accusa in una condanna accertata.",
+          "en": "Marija was widowed during the Second World War and continued trading to support her family. The ethnographic study reports that, after the territory was divided, she sometimes received permits to cross between Zone A and Zone B; it also reports that in 1947 she was accused of helping people cross the border and spent seven months in Pula prison. The study does not reproduce a court file, so this account reports what the research documents without treating the accusation as a proven conviction.",
+          "sl": "Marija je med drugo svetovno vojno ovdovela in nadaljevala trgovanje, da bi preživljala družino. Etnografska raziskava navaja, da je po novi razdelitvi ozemlja občasno dobila dovoljenje za prehod med cono A in cono B; navaja tudi, da so jo leta 1947 obtožili pomoči ljudem pri prehodu meje in da je sedem mesecev preživela v puljskem zaporu. Študija ne objavlja sodnega spisa, zato povzemamo dokumentirano raziskovalno poročilo, obtožbe pa ne predstavljamo kot dokazano obsodbo."
+        },
+        {
+          "it": "Dopo il 1954 la merce cambiò: dalla città Marija riportava vestiti, stoffe, biancheria e stoviglie, che vendeva nei villaggi istriani. Secondo la ricostruzione etnografica continuò a commerciare fino a circa ottant’anni e a visitare conoscenti in Istria fino alla morte, nel 1996. Il suo percorso mostra come una pratica di sostentamento si adattò a nuovi controlli di frontiera e a un’economia mutata.",
+          "en": "After 1954 the goods changed: Marija brought clothes, fabric, underwear and tableware from the city to sell in Istrian villages. The ethnographic account says she continued trading until about the age of eighty and visiting acquaintances in Istria until her death in 1996. Her route shows how a livelihood adapted to new border controls and a changing economy.",
+          "sl": "Po letu 1954 se je spremenilo tudi blago: Marija je iz mesta v istrske vasi prinašala oblačila, tkanine, spodnje perilo in posodo. Po etnografski rekonstrukciji je trgovala približno do osemdesetega leta, znance v Istri pa obiskovala do smrti leta 1996. Njena pot kaže, kako se je način preživljanja prilagajal novim mejnim nadzorom in spremenjenemu gospodarstvu."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Šavrinka, Šavrini in Šavrinija v etnografiji in literaturi",
+          "url": "https://srl.si/sql_pdf/SRL_2012_3_21.pdf",
+          "detail": {
+            "it": "Studio di caso basato su interviste di campo e precedenti ricerche delle autrici. Le pp. 539–540 riferiscono vedovanza, passaggi fra le zone, accusa e carcere; le pp. 540–545 descrivono gli scambi dopo il 1954 e il protrarsi del commercio. Non cita né riproduce un fascicolo giudiziario del 1947.",
+            "en": "Case study based on field interviews and the authors’ earlier research. Pp. 539–540 report Marija’s widowhood, crossings between the zones, accusation and imprisonment; pp. 540–545 describe trade after 1954 and its continuation. The article does not cite or reproduce a 1947 court file.",
+            "sl": "Študija primera temelji na terenskih intervjujih in prejšnjih raziskavah avtoric. Str. 539–540 opisujejo Marijino ovdovelost, prehajanje med conama, obtožbo in zapor; str. 540–545 opisujejo trgovanje po letu 1954 in njegovo nadaljevanje. Članek ne navaja ali objavlja sodnega spisa iz leta 1947."
+          },
+          "by": "Špela Ledinek Lozej e Nataša Rogelja",
+          "date": "2012 · Slavistična revija 60/3, pp. 537–560"
+        },
+        {
+          "title": "Marija Franca in njene Šavrinske zgodbe",
+          "url": "https://arts.units.it/retrieve/e2913fdc-fb4c-f688-e053-3705fe0a67e0/zbornik_18%20%281%29.pdf#page=173",
+          "detail": {
+            "it": "Karin Radovič, contributo del 2018 negli atti del congresso di slavistica di Udine. Scritto da una parente di Franca, interpreta le sue opere e riassume la biografia; è una fonte familiare e critica, non un registro civile.",
+            "en": "Karin Radovič’s 2018 contribution to the proceedings of the Slavistics Congress in Udine. Written by a relative of Franca, it interprets her books and summarizes her life; it is a family and critical account, not a civil registry record.",
+            "sl": "Prispevek Karin Radovič iz leta 2018 v zborniku slavističnega kongresa v Vidmu. Napisala ga je Marijina sorodnica; interpretira njene knjige in povzema njeno življenje, zato gre za družinski in kritiški vir, ne za matični zapis."
+          },
+          "by": "Karin Radovič, Università degli Studi di Udine",
+          "date": "2018 · Slovenistika in slavistika v zamejstvu"
+        }
+      ],
+      "people": ["marija-franca"]
+    },
+    {
+      "id": "memoria-e-letteratura",
+      "placeId": "capodistria",
+      "years": "1986–1996",
+      "title": {
+        "it": "Una vita raccontata, una figura diventata simbolo",
+        "en": "A Life Told, a Figure Turned into a Symbol",
+        "sl": "Izpovedano življenje in simbolna podoba"
+      },
+      "paragraphs": [
+        {
+          "it": "Marija ricordò la propria vita nei tre volumi Šavrinske zgodbe, pubblicati nel 1990, 1992 e 1995. Lo scrittore Marjan Tomšič la incoraggiò a scrivere; il suo romanzo Šavrinke (1986) nacque dai racconti di Marija e di altre venditrici, ma è un’opera letteraria, non la trascrizione della biografia di Franca. Nel suo testo retrospettivo Tomšič distingue il lavoro sul romanzo dalle storie ascoltate e ricordate.",
+          "en": "Marija recorded memories of her life in three volumes of Šavrinske zgodbe, published in 1990, 1992 and 1995. The writer Marjan Tomšič encouraged her to write; his novel Šavrinke (1986) grew from accounts by Marija and other women traders, but it is a work of literature, not a transcript of Franca’s biography. In his later account, Tomšič describes how he turned the stories he heard and remembered into a novel.",
+          "sl": "Marija je svoje spomine zapisala v treh knjigah Šavrinske zgodbe, izdanih v letih 1990, 1992 in 1995. Pisatelj Marjan Tomšič jo je spodbudil k pisanju; njegov roman Šavrinke (1986) je nastal na podlagi pripovedi Marije in drugih trgovk, vendar je literarno delo, ne prepis Francinega življenjepisa. Tomšič je v poznejšem zapisu opisal, kako je slišane in zapomnjene zgodbe preoblikoval v roman."
+        },
+        {
+          "it": "Anche il nome richiede cautela. La ricerca del Museo etnografico sloveno distingue le venditrici storiche dalla Šavrinka diventata simbolo nell’Istria contemporanea; rileva inoltre che il nome professionale si diffuse attraverso i rapporti con l’Istria centrale. Marija è quindi una persona documentata e una fonte di memorie, mentre Katina nel romanzo e la successiva immagine pubblica delle Šavrinke appartengono a forme diverse di racconto.",
+          "en": "The name also needs care. Research published by the Slovene Ethnographic Museum distinguishes the historical women traders from the Šavrinka as a symbol in contemporary Istria; it also traces the occupational label to contact with central Istria. Marija is therefore a documented person and a source of memories, while Katina in the novel and the later public image of the Šavrinkas belong to different kinds of storytelling.",
+          "sl": "Tudi pri poimenovanju je potrebna previdnost. Raziskava Slovenskega etnografskega muzeja razlikuje med zgodovinskimi trgovkami in Šavrinko kot simbolom sodobne Istre; poklicno rabo imena povezuje s stiki z osrednjo Istro. Marija je dokumentirana oseba in vir spominov, Katina v romanu ter poznejša javna podoba Šavrink pa pripadata različnim oblikam pripovedovanja."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Kako je nastajal roman Šavrinke",
+          "url": "https://arhiv.acs.si/publikacije/Znamenja_trajnosti.pdf#page=19",
+          "detail": {
+            "it": "Marjan Tomšič, saggio autobiografico nel volume Znamenja trajnosti (2013), pp. 21–26. L’autore racconta il proprio soggiorno presso Marija e come le sue storie e quelle di altre donne alimentarono un romanzo; è la testimonianza dell’autore sulla genesi letteraria.",
+            "en": "Marjan Tomšič’s autobiographical essay in Znamenja trajnosti (2013), pp. 21–26. He recalls staying with Marija and how her stories and those of other women informed a novel; it is the author’s account of the book’s literary origins.",
+            "sl": "Avtobiografski zapis Marjana Tomšiča v zborniku Znamenja trajnosti (2013), str. 21–26. Avtor se spominja bivanja pri Mariji in tega, kako so njene ter pripovedi drugih žensk vplivale na roman; gre za avtorjev opis literarnega nastanka."
+          },
+          "by": "Marjan Tomšič",
+          "date": "2013 · Znamenja trajnosti, pp. 21–26"
+        },
+        {
+          "title": "The Šavrinka as a person and as a symbol",
+          "url": "https://www.etno-muzej.si/en/node/2125",
+          "detail": {
+            "it": "Nataša Rogelja e Špela Ledinek, Etnolog 7 (1997), pp. 131–145. Studio etnografico sulla tratta delle uova dall’ultimo scorcio del XIX secolo alla Seconda guerra mondiale e sulla trasformazione successiva della venditrice storica in simbolo.",
+            "en": "Nataša Rogelja and Špela Ledinek, Etnolog 7 (1997), pp. 131–145. Ethnographic study of the egg trade from the late nineteenth century to the Second World War and the later transformation of historical traders into a symbol.",
+            "sl": "Nataša Rogelja in Špela Ledinek, Etnolog 7 (1997), str. 131–145. Etnološka raziskava trgovanja z jajci od konca 19. stoletja do druge svetovne vojne ter poznejše preobrazbe zgodovinskih trgovk v simbol."
+          },
+          "by": "Nataša Rogelja e Špela Ledinek",
+          "date": "1997 · Etnolog 7, pp. 131–145"
+        },
+        {
+          "title": "Šavrinske zgodbe",
+          "url": "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/search?c=su%3D%C5%A0avrinke&db=sikpir&r1=0",
+          "detail": {
+            "it": "Catalogo COBISS della Biblioteca civica di Pirano: voce bibliografica per i tre volumi di Marija Franca (1990–1995). Il catalogo permette di rintracciare le edizioni, ma non offre il testo digitale.",
+            "en": "COBISS catalogue search for Piran City Library: bibliographic listing for Marija Franca’s three volumes (1990–1995). The catalogue helps locate the editions but does not provide their digital text.",
+            "sl": "Katalog COBISS Mestne knjižnice Piran: bibliografski zapis za tri knjige Marije Franca (1990–1995). Katalog pomaga najti izdaje, ne ponuja pa digitalnega besedila."
+          },
+          "by": "COBISS Plus · Mestna knjižnica Piran",
+          "date": "1990–1995 · edizioni catalogate"
+        }
+      ],
+      "people": ["marija-franca"]
+    }
+  ],
+  "people": [
+    {
+      "id": "marija-franca",
+      "name": "Marija Franca",
+      "placeId": "capodistria",
+      "otherPlaceIds": ["gracischie", "pinguente", "trieste"],
+      "era": "fascismo",
+      "when": "1907–1996 · Gračišče, 1921–1987",
+      "place": {
+        "it": "Gračišče, Istria nord-orientale; Istria centrale e Trieste",
+        "en": "Gračišče, north-eastern Istria; central Istria and Trieste",
+        "sl": "Gračišče na severovzhodu Istre; osrednja Istra in Trst"
+      },
+      "title": {
+        "it": "Una vita di lavoro fra l’Istria e Trieste",
+        "en": "A Working Life between Istria and Trieste",
+        "sl": "Delovno življenje med Istro in Trstom"
+      },
+      "intro": {
+        "it": "Nata nel 1907 a Gračišče, Marija Franca iniziò da adolescente il commercio fra i villaggi dell’Istria centrale e Trieste. Le interviste e i suoi libri documentano una donna che adattò la propria attività a guerre, frontiere e necessità familiari; la sua storia è specifica, non una biografia collettiva di tutte le Šavrinke.",
+        "en": "Born in Gračišče in 1907, Marija Franca began trading between villages in central Istria and Trieste as a teenager. Interviews and her books document a woman who adapted her work to war, borders and family needs; her life is one specific history, not a collective biography of all Šavrinkas.",
+        "sl": "Marija Franca se je rodila leta 1907 v Gračišču; kot najstnica je začela trgovati med vasmi v osrednji Istri in Trstom. Intervjuji in njene knjige dokumentirajo žensko, ki je delo prilagajala vojni, mejam in družinskim potrebam; njena zgodba je individualna, ne skupinski življenjepis vseh Šavrink."
+      },
+      "headings": [
+        {
+          "it": "Una casa numerosa",
+          "en": "A Large Household",
+          "sl": "Številno gospodinjstvo"
+        },
+        {
+          "it": "A quattordici anni, sulla strada",
+          "en": "On the Road at Fourteen",
+          "sl": "Na poti pri štirinajstih"
+        },
+        {
+          "it": "Quattro figli e un commercio che cambia",
+          "en": "Four Children and a Changing Trade",
+          "sl": "Štirje otroci in spreminjajoče se trgovanje"
+        },
+        {
+          "it": "Le sue storie e il romanzo di Tomšič",
+          "en": "Her Stories and Tomšič’s Novel",
+          "sl": "Njene zgodbe in Tomšičev roman"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Marija nacque il 5 febbraio 1907 a Gračišče e crebbe con otto fratelli e sorelle in una famiglia allargata. Frequentò la scuola elementare in parte in sloveno e in parte in italiano. Durante l’autunno raccoglieva castagne lungo il tragitto per la scuola; la vendita aiutava i genitori a comprare vestiti e scarpe invernali per i figli.",
+          "en": "Marija was born in Gračišče on 5 February 1907 and grew up with eight siblings in an extended household. She attended elementary school partly in Slovene and partly in Italian. In autumn she gathered chestnuts on her way to school; selling them helped her parents buy winter clothes and shoes for the children.",
+          "sl": "Marija se je rodila 5. februarja 1907 v Gračišču in odraščala z osmimi brati in sestrami v razširjeni družini. Osnovno šolo je obiskovala deloma v slovenščini in deloma v italijanščini. Jeseni je ob poti v šolo nabirala kostanj; z izkupičkom so starši otrokom kupili zimska oblačila in obutev."
+        },
+        {
+          "it": "Dopo la Prima guerra mondiale iniziò a guadagnarsi da vivere con i viaggi commerciali. A quattordici anni il padre accompagnò lei e la sorella maggiore verso le fattorie sopra Buzet; in seguito Marija e la sorella Ana alternarono le uscite e si aiutarono con la cura dei figli. Le loro merci comprendevano uova, pollame, carne conservata e grappa, vendute o scambiate a Trieste.",
+          "en": "After the First World War she began earning her living through trading trips. When she was fourteen, her father accompanied her and her older sister to the farms above Buzet; later, Marija and her sister Ana took turns travelling and helped each other with childcare. Their goods included eggs, poultry, preserved meat and grappa, which they sold or exchanged in Trieste.",
+          "sl": "Po prvi svetovni vojni si je začela služiti kruh s trgovskimi potmi. Pri štirinajstih letih jo je oče skupaj s starejšo sestro pospremil na kmetije nad Buzetom; pozneje sta si Marija in sestra Ana izmenjevali odhode ter si pomagali pri varstvu otrok. Med njunim blagom so bili jajca, perutnina, mesnine in žganje, ki sta jih prodajali ali menjali v Trstu."
+        },
+        {
+          "it": "Nel 1927 sposò Jožef Franca e la coppia ebbe quattro figli. Rimasta vedova durante la Seconda guerra mondiale, Marija continuò a lavorare per la famiglia; gli studi etnografici riferiscono che affrontò nuove regole di confine e che fu incarcerata a Pola nel 1947 dopo un’accusa legata al passaggio di persone oltreconfine. Non è stato individuato un fascicolo giudiziario online che permetta di verificare autonomamente quel caso.",
+          "en": "She married Jožef Franca in 1927, and they had four children. Widowed during the Second World War, Marija kept working to support her family. Ethnographic studies report that she faced new border rules and was imprisoned in Pula in 1947 after an accusation connected with helping people cross the border. No online court file was found that would independently verify this case.",
+          "sl": "Leta 1927 se je poročila z Jožefom Franca in imela sta štiri otroke. Med drugo svetovno vojno je ovdovela, vendar je še naprej delala za preživljanje družine. Etnografske raziskave navajajo, da se je srečevala z novimi mejnimi predpisi in da je bila leta 1947 po obtožbi pomoči pri prehodu ljudi čez mejo zaprta v Pulju. Spletnega sodnega spisa, ki bi ta primer neodvisno potrdil, nismo našli."
+        },
+        {
+          "it": "Con il tempo cambiò anche la merce: dopo la guerra portò da Trieste vestiti, stoffe e articoli per la casa da vendere nelle campagne istriane. Continuò a commerciare fino a circa ottant’anni. Incoraggiata da Marjan Tomšič, pubblicò tre raccolte di ricordi nel 1990, 1992 e 1995; morì nel 1996. Tomšič trasse dalle sue storie e da quelle di altre donne il materiale per il romanzo Šavrinke, che va letto come letteratura, non come resoconto letterale della vita di Marija.",
+          "en": "Over time the goods changed: after the war she brought clothes, fabric and household items from Trieste to sell in the Istrian countryside. She traded until about the age of eighty. Encouraged by Marjan Tomšič, she published three collections of memories in 1990, 1992 and 1995; she died in 1996. Tomšič drew on her stories and those of other women for his novel Šavrinke, which should be read as literature rather than a literal account of Marija’s life.",
+          "sl": "Sčasoma se je spremenilo tudi blago: po vojni je iz Trsta v istrsko podeželje prinašala oblačila, tkanine in gospodinjske izdelke. Trgovala je približno do osemdesetega leta. Na pobudo Marjana Tomšiča je v letih 1990, 1992 in 1995 izdala tri zbirke spominov; umrla je leta 1996. Tomšič je njene in pripovedi drugih žensk uporabil za roman Šavrinke, ki ga je treba brati kot literaturo, ne kot dobesedni zapis Marijinega življenja."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Fonti di una storia individuale",
+          "en": "Sources for an Individual Life",
+          "sl": "Viri za življenjsko zgodbo posameznice"
+        },
+        "body": {
+          "it": "La biografia confronta le tre raccolte di ricordi firmate da Marija con interviste di campo del 1994–1996 e la ricostruzione della rotta svolta da Ledinek Lozej e Rogelja. Il loro studio documenta il percorso di una donna, non un modello identico per tutte le venditrici. Il romanzo di Tomšič è trattato separatamente come letteratura; per il caso del carcere del 1947 la ricerca riferisce un’accusa e sette mesi di detenzione, ma non pubblica il fascicolo giudiziario.",
+          "en": "This profile compares Marija’s three collections of memories with field interviews from 1994–1996 and the route reconstruction by Ledinek Lozej and Rogelja. Their study documents one woman’s path, not a template for every trader. Tomšič’s novel is treated separately as literature; for the 1947 imprisonment, the study reports an accusation and seven months in custody but does not publish the court file.",
+          "sl": "Življenjepis primerja tri Marijine zbirke spominov s terenskimi intervjuji iz let 1994–1996 ter rekonstrukcijo poti Ledinek Lozej in Rogelje. Njuna raziskava dokumentira pot ene ženske, ne enakega vzorca za vse trgovke. Tomšičev roman obravnavamo ločeno kot literaturo; raziskava za zapor leta 1947 navaja obtožbo in sedem mesecev pripora, vendar ne objavlja sodnega spisa."
+        },
+        "sourceUrl": "https://srl.si/sql_pdf/SRL_2012_3_21.pdf"
+      },
+      "sources": [
+        {
+          "title": "Šavrinka, Šavrini in Šavrinija v etnografiji in literaturi",
+          "url": "https://srl.si/sql_pdf/SRL_2012_3_21.pdf",
+          "detail": {
+            "it": "Špela Ledinek Lozej e Nataša Rogelja, Slavistična revija 60/3 (2012), pp. 537–560. Ricostruzione etnografica della biografia e della rotta, con interviste a Marija (1994–1996) citate nella nota 4; fonte principale per date, lavoro e famiglia.",
+            "en": "Špela Ledinek Lozej and Nataša Rogelja, Slavistična revija 60/3 (2012), pp. 537–560. Ethnographic reconstruction of Marija’s life and route, with interviews from 1994–1996 identified in footnote 4; the main source for dates, work and family.",
+            "sl": "Špela Ledinek Lozej in Nataša Rogelja, Slavistična revija 60/3 (2012), str. 537–560. Etnografska rekonstrukcija Marijinega življenja in poti; opomba 4 navaja intervjuje iz let 1994–1996. Glavni vir za datume, delo in družino."
+          },
+          "by": "Špela Ledinek Lozej e Nataša Rogelja",
+          "date": "2012 · Slavistična revija 60/3, pp. 537–560"
+        },
+        {
+          "title": "Marija Franca in njene Šavrinske zgodbe",
+          "url": "https://arts.units.it/retrieve/e2913fdc-fb4c-f688-e053-3705fe0a67e0/zbornik_18%20%281%29.pdf#page=173",
+          "detail": {
+            "it": "Karin Radovič, saggio interpretativo del 2018 di una parente di Franca; controlla la data di nascita, il primo viaggio, il matrimonio, i quattro figli e le tre raccolte. Non sostituisce un registro civile o il testo integrale dei libri.",
+            "en": "Karin Radovič’s 2018 interpretive essay by a relative of Franca; cross-checks her birth date, first journey, marriage, four children and three collections. It is not a civil registry record or the full text of the books.",
+            "sl": "Interpretativni prispevek Marijine sorodnice Karin Radovič iz leta 2018 preverja datum rojstva, prvo pot, poroko, štiri otroke in tri zbirke. Ne gre za matični zapis ali celotno besedilo knjig."
+          },
+          "by": "Karin Radovič, Università degli Studi di Udine",
+          "date": "2018 · Slovenistika in slavistika v zamejstvu"
+        },
+        {
+          "title": "Šavrinske zgodbe",
+          "url": "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/search?c=su%3D%C5%A0avrinke&db=sikpir&r1=0",
+          "detail": {
+            "it": "Catalogo COBISS della Biblioteca civica di Pirano per le tre raccolte di Marija Franca (1990, 1992 e 1995). Riferimento bibliografico alle fonti autobiografiche, non testo digitalizzato.",
+            "en": "COBISS catalogue search for Piran City Library’s records of Marija Franca’s three collections (1990, 1992 and 1995). Bibliographic reference to her autobiographical sources, not a digitized text.",
+            "sl": "Iskanje v katalogu COBISS Mestne knjižnice Piran za tri zbirke Marije Franca (1990, 1992 in 1995). Bibliografski zapis za njene avtobiografske vire, ne digitalizirano besedilo."
+          },
+          "by": "COBISS Plus · Mestna knjižnica Piran",
+          "date": "1990–1995 · edizioni catalogate"
+        },
+        {
+          "title": "Kako je nastajal roman Šavrinke",
+          "url": "https://arhiv.acs.si/publikacije/Znamenja_trajnosti.pdf#page=19",
+          "detail": {
+            "it": "Marjan Tomšič, Znamenja trajnosti (2013), pp. 21–26. Resoconto dell’autore sul soggiorno presso Marija e sulla genesi del romanzo, utile per distinguere l’ispirazione letteraria dalla biografia.",
+            "en": "Marjan Tomšič, Znamenja trajnosti (2013), pp. 21–26. The author’s account of living with Marija and developing the novel, useful for distinguishing literary inspiration from biography.",
+            "sl": "Marjan Tomšič, Znamenja trajnosti (2013), str. 21–26. Avtorjev opis bivanja pri Mariji in nastajanja romana pomaga razlikovati med literarnim navdihom in življenjepisom."
+          },
+          "by": "Marjan Tomšič",
+          "date": "2013 · Znamenja trajnosti, pp. 21–26"
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://srl.si/sql_pdf/SRL_2012_3_21.pdf",
+          "https://arts.units.it/retrieve/e2913fdc-fb4c-f688-e053-3705fe0a67e0/zbornik_18%20%281%29.pdf#page=173"
+        ],
+        [
+          "https://srl.si/sql_pdf/SRL_2012_3_21.pdf",
+          "https://arts.units.it/retrieve/e2913fdc-fb4c-f688-e053-3705fe0a67e0/zbornik_18%20%281%29.pdf#page=173"
+        ],
+        [
+          "https://srl.si/sql_pdf/SRL_2012_3_21.pdf"
+        ],
+        [
+          "https://srl.si/sql_pdf/SRL_2012_3_21.pdf",
+          "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/search?c=su%3D%C5%A0avrinke&db=sikpir&r1=0",
+          "https://arhiv.acs.si/publikacije/Znamenja_trajnosti.pdf#page=19"
+        ]
+      ]
+    }
+  ]
+}

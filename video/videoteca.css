@@ -186,3 +186,8 @@
   .foot-inner{flex-wrap:wrap;padding-block:.65rem}
   .foot-return{margin-left:0}
 }
+
+.film-chapter-list li:has(>.cite-action){display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:.8rem}
+.film-chapter-list li>.citation-feedback{grid-column:1/-1}
+.film-chapter-list .cite-action{width:auto;font-size:.8rem;white-space:normal;max-width:9rem}
+@media(max-width:520px){.film-chapter-list li:has(>.cite-action){grid-template-columns:minmax(0,1fr)}.film-chapter-list .cite-action{justify-self:start;margin-left:4.65rem;max-width:none;padding-block:.3rem}}

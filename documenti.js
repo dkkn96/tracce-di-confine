@@ -1,6 +1,37 @@
 "use strict";
 
+const harbourCard = {
+  front:"https://commons.wikimedia.org/wiki/File:Trieste,_Panorama_della_Riva_e_Porto,_Fronte.jpg",
+  back:"https://commons.wikimedia.org/wiki/File:Trieste,_Panorama_della_Riva_e_Porto,_Retro.jpg"
+};
+sources["porto-cartolina"] = {
+  title:"Trieste – Panorama della Riva e Porto", by:"Archiv Riemann · Wikimedia Commons", date:"Prima del 1926",
+  origin:"Le schede dell’Archiv Riemann su Wikimedia Commons associano alla stessa cartolina una veduta del Molo dei Bersaglieri e un verso a stampa. Il fotografo è ignoto.",
+  url:harbourCard.front, link:"Apri la scheda della cartolina"
+};
+plates.portoFronte = {
+  title:"Il porto di Trieste sul fronte", src:"assets/trieste-molo-fronte.webp", width:1620, height:1075,
+  alt:"Navi ormeggiate al molo, persone sulla banchina e magazzini davanti alla città.",
+  caption:"Sul margine inferiore si leggono il numero 3015 e il titolo della veduta.",
+  sourceId:"porto-cartolina", url:harbourCard.front, credit:"Archiv Riemann · Wikimedia Commons",
+  license:{url:"https://creativecommons.org/publicdomain/mark/1.0/",label:"Pubblico dominio"}
+};
+plates.portoRetro = {
+  title:"Il verso della cartolina", src:"assets/trieste-molo-retro.webp", width:1624, height:1090,
+  alt:"Il verso con righe per l’indirizzo, spazio per il francobollo e un’indicazione di stampa bilingue.",
+  caption:"La dicitura verticale indica il paese di stampa in francese e in inglese. I campi per l’indirizzo e il francobollo sono vuoti.",
+  sourceId:"porto-cartolina", url:harbourCard.back, credit:"Archiv Riemann · Wikimedia Commons",
+  license:{url:"https://creativecommons.org/publicdomain/mark/1.0/",label:"Pubblico dominio"}
+};
+
 const visualDocuments = [
+  {
+    id:"trieste-cartolina-porto", title:"Una cartolina del porto, sui due lati", date:"Prima del 1926",
+    plates:["portoFronte","portoRetro"], viewLabels:["Fronte","Retro"], sourceId:"porto-cartolina", topic:"Fotografie storiche",
+    note:"Il fronte mostra le navi e i magazzini al Molo dei Bersaglieri. Sul verso, la scritta di tipografia consente di stabilire il paese di stampa. Per datare una spedizione servirebbe un altro indizio, come un annullo postale.",
+    related:[{href:"studi/porti/index.html",label:"Porti e lazzaretti"},{href:"#luoghi/trieste",label:"Trieste"}],
+    rightsNote:"Collezione Archiv Riemann. Wikimedia Commons indica entrambe le immagini come opere in pubblico dominio."
+  },
   ...researchDocuments,
   ...adriaticStudyDocuments,
   ...stampaDocumentEntries,
@@ -214,9 +245,9 @@ const documentBySource = Object.fromEntries(visualDocuments.map(item => [item.so
 
 function documentCollectionCard(item) {
   const plate = plates[item.plates[0]];
-  return `<a class="document-card" href="#documenti/${item.id}" aria-label="Apri ${escapeText(item.title)}">
+  return `<a class="document-card" href="#documenti/${item.id}" aria-labelledby="document-card-title-${item.id}">
     <img src="${escapeText(plate.previewSrc || plate.src)}" width="${plate.width}" height="${plate.height}" alt="" loading="lazy" decoding="async">
-    <span class="document-card-copy"><span class="micro">${escapeText(item.date)}</span><strong>${escapeText(item.title)}</strong><span>${escapeText(item.topic)}</span></span>
+    <span class="document-card-copy"><span class="micro">${escapeText(item.date)}</span><strong id="document-card-title-${item.id}">${escapeText(item.title)}</strong><span>${escapeText(item.topic)}</span></span>
     <span class="document-card-arrow" aria-hidden="true">${icon("right")}</span>
   </a>`;
 }
@@ -230,7 +261,7 @@ function documentCollectionIndex() {
     <p class="document-back-link"><a class="text-action" href="#fonti">Consulta tutte le fonti e la bibliografia ${icon("right")}</a></p></div>`;
 }
 
-function documentCollectionPage(id,pageNumber=1,previousRoute="") {
+function documentCollectionPage(id,pageNumber=1,previousRoute="",lineId="") {
   const item = visualDocumentsById[id];
   const pageIndex = Math.max(0,Math.min(item.plates.length-1,Math.trunc(Number(pageNumber))-1 || 0));
   const plateId = item.plates[pageIndex];
@@ -242,15 +273,29 @@ function documentCollectionPage(id,pageNumber=1,previousRoute="") {
   const storyLinks = item.related.map(link=>`<a class="document-related-link" href="${escapeText(link.href)}">${escapeText(link.label)} ${icon("right")}</a>`).join("");
   const pageCount = item.plates.length > 1 && !item.viewLabels ? `<span class="document-page-count">Pagina ${pageIndex+1} di ${item.plates.length}</span>` : "";
   const pdf = item.pdf ? `<a class="button outline document-pdf" href="${escapeText(item.pdf)}" download>${escapeText(item.pdfLabel)} ${icon("right")}</a>` : "";
+  const href = new URL("index.html#documenti/" + id + (pageIndex ? "/" + (pageIndex+1) : ""), publicSite()).href;
+  const line = id === "campagnuzza-parrocchia" && Object.hasOwn(campagnuzzaLines,lineId) ? campagnuzzaLines[lineId] : null;
+  const lines = id === "campagnuzza-parrocchia" ? documentLines(id,lineId,line) : "";
+  const selectionURL = line ? new URL("index.html#documenti/" + id + "/1/" + lineId, publicSite()).href : href;
+  const recognition = ["Fotografie storiche","Ritratti e luoghi"].includes(item.topic) ? recognitionForm(item,plate,href) : "";
   main.innerHTML = `<div class="wrap inner-page document-collection"><nav class="crumbs" aria-label="Posizione"><a href="#inizio">Atlante</a><span aria-hidden="true">/</span><a href="#documenti">Documenti da vedere</a></nav>
     <article class="document-detail" aria-labelledby="documenti-title"><header class="document-detail-head"><p class="micro overline">${escapeText(item.topic)} · ${escapeText(item.date)}</p><h1 id="documenti-title" tabindex="-1">${escapeText(item.title)}</h1>
       <p class="document-detail-note">${escapeText(item.note)}</p><div class="document-detail-related">${storyLinks}</div>${controls}</header>
       <div class="document-detail-view" id="document-detail-view">${plateFigure(plateId)}${pageCount}</div>
+      ${lines}<div class="source-actions"><button type="button" class="cite-action" data-document-cite data-address="${escapeText(selectionURL)}">Copia la citazione</button></div>${recognition}
       ${pdf ? `<div class="document-pdf-wrap">${pdf}</div>` : ""}
-      <details class="reading-detail document-provenance"><summary><span>Provenienza e riuso</span>${icon("plus")}</summary><div><dl><dt>Autore o ente</dt><dd translate="no">${escapeText(source.by)}</dd><dt>Data</dt><dd>${escapeText(source.date)}</dd><dt>Provenienza</dt><dd>${escapeText(source.origin)}</dd><dt>Diritti</dt><dd>${escapeText(item.rightsNote)}</dd></dl><div class="record-links">${externalLink(source.url,source.link)}${plates[plateId].license ? externalLink(plates[plateId].license.url,plates[plateId].license.label) : ""}</div></div></details>
+      <details class="reading-detail document-provenance"><summary><span>Provenienza e riuso</span>${icon("plus")}</summary><div><dl><dt>Autore o ente</dt><dd ${source.localizedBy ? "data-original-names" : 'translate="no"'}>${escapeText(source.by)}</dd><dt>Data</dt><dd>${escapeText(source.date)}</dd><dt>Provenienza</dt><dd>${escapeText(source.origin)}</dd><dt>Diritti</dt><dd>${escapeText(item.rightsNote)}</dd></dl><div class="record-links">${externalLink(source.url,source.link)}${plates[plateId].license ? externalLink(plates[plateId].license.url,plates[plateId].license.label) : ""}</div></div></details>
       <nav class="document-detail-nav" aria-label="Altri documenti"><a class="text-action" href="#documenti">Tutti i documenti ${icon("right")}</a><a class="text-action" href="#fonti">Fonti e bibliografia ${icon("right")}</a></nav>
     </article></div>`;
-  return target;
+  if (line) {
+    const marker = document.createElement("span");
+    marker.className = "document-line-marker";
+    marker.style.top = line.top + "%";
+    marker.style.height = line.height + "%";
+    marker.setAttribute("aria-hidden","true");
+    main.querySelector(".document-detail-view .plate-image").append(marker);
+  }
+  return line ? "source-line-" + lineId : target;
 }
 
 document.addEventListener("click",event=>{
@@ -263,3 +308,25 @@ document.addEventListener("click",event=>{
   heading.focus({preventScroll:true});
   heading.scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth"});
 });
+
+
+// Coordinates refer to the displayed crop of Gazzetta Ufficiale no. 112, p. 1602.
+const campagnuzzaLines = {
+  titolo:{label:"Il riconoscimento civile",top:13.6,height:17.2,quote:"Riconoscimento, agli effetti civili, dell’erezione della parrocchia"},
+  decreti:{label:"Le date dei decreti diocesani",top:48.2,height:16.5,quote:"20 giugno 1954, integrato con altro decreto dell’8 novembre 1955"},
+  registro:{label:"La registrazione",top:85.7,height:6.2,quote:"Registrato alla Corte dei conti, addì 26 aprile 1956"}
+};
+function documentLines(id, selected, line) {
+  const links = Object.entries(campagnuzzaLines).map(([key,row]) => `<a id="source-line-${key}" href="#documenti/${id}/1/${key}"${key === selected ? ' aria-current="true"' : ""}>${escapeText(row.label)}</a>`).join("");
+  return `<section class="source-lines"><h2>Leggi una riga del decreto</h2><nav aria-label="Righe della fonte">${links}</nav>${line ? `<blockquote lang="it" translate="no">${escapeText(line.quote)}</blockquote>` : ""}</section>`;
+}
+function recognitionForm(item, plate, url) {
+  const areas = ["In alto a sinistra","In alto al centro","In alto a destra","Al centro a sinistra","Al centro","Al centro a destra","In basso a sinistra","In basso al centro","In basso a destra"];
+  return `<details class="photo-recognition"><summary>Riconosci qualcuno o questo luogo?</summary>
+  <form data-recognition data-address="${escapeText(url)}"><p>Prepara una segnalazione privata per il Comitato di Gorizia. Potrai rileggerla nella tua applicazione di posta e concordare come attribuire il contributo.</p>
+  <button class="photo-point" type="button" data-pick-point aria-label="Segna un punto sulla fotografia"><img loading="lazy" src="${escapeText(plate.previewSrc || plate.src)}" width="${plate.width}" height="${plate.height}" alt="${escapeText(plate.alt)}"><i hidden></i></button>
+  <label><span>Indica la zona oppure tocca la foto</span><select name="area"><option value="">Immagine intera</option>${areas.map((area,i)=>`<option value="${i}">${area}</option>`).join("")}</select></label>
+  <label><span>Che cosa riconosci e da che cosa lo deduci?</span><textarea name="note" rows="3" maxlength="700" required></textarea></label>
+  <button type="submit" class="button outline">Prepara l’email</button>
+  <p class="recognition-contact"><a href="mailto:anvgd.gorizia@libero.it">anvgd.gorizia@libero.it</a></p></form></details>`;
+}

@@ -1,0 +1,231 @@
+{
+  "id": "servola",
+  "title": {
+    "it": "Ograda: un nome sulla mappa di Servola",
+    "en": "Ograda: a name on Servola’s map",
+    "sl": "Ograda: ime na zemljevidu Škednja"
+  },
+  "intro": {
+    "it": "Una mappa catastale di Servola reca il toponimo Ograda. Un inventario del 1846 descrive in Servola un fondo chiamato «ograda», proprietà della mensa vescovile. Le due fonti concordano sul nome, ma non identificano la stessa particella: il numero catastale e la proprietà nel 1822 restano da verificare nei registri e nel disegno originali. Il confronto con la città attuale si ferma quindi alla scala del rione.",
+    "en": "A cadastral map of Servola bears the place-name Ograda. An 1846 inventory describes a property in Servola called “ograda” and owned by the episcopal mensa, an ecclesiastical estate. The sources share a name, but they do not prove that they refer to the same parcel: the cadastral number and ownership in 1822 still need to be checked against the original registers and drawing. The comparison with the present-day city therefore stays at neighbourhood scale.",
+    "sl": "Na katastrskem zemljevidu Škednja je zapisano krajevno ime Ograda. Inventar iz leta 1846 v Škednju navaja zemljišče z imenom »ograda« v lasti škofijske menze. Vira imata skupno ime, vendar ne dokazujeta, da gre za isto parcelo: katastrsko številko in lastništvo leta 1822 je treba še preveriti v izvirnih registrih in načrtu. Primerjava z današnjim mestom zato ostaja na ravni četrti."
+  },
+  "chapters": [
+    {
+      "id": "ograda-na-karti",
+      "placeId": "servola",
+      "years": "1822–1823",
+      "title": {
+        "it": "Ograda sulla carta",
+        "en": "Ograda on the map",
+        "sl": "Ograda na zemljevidu"
+      },
+      "paragraphs": [
+        {
+          "it": "Il catalogo dell’Archivio di Stato di Trieste descrive il foglio I della mappa catastale di Servola, segnatura 689 a 01: un foglio manoscritto e acquerellato, in italiano, in scala 1:1440, con estremo remoto 1822 e datazione estesa fino alla seconda metà del XIX secolo. Sulla carta si legge Ograda. Il toponimo localizza un nome nel paesaggio catastale; da solo non dà il numero di una particella, chi la possedeva o chi vi abitava.",
+          "en": "The State Archives of Trieste catalogue describes sheet I of the Servola cadastral map, reference 689 a 01: a single handwritten and watercoloured sheet, in Italian, at 1:1,440 scale. Its catalogue date range begins in 1822 and extends to the second half of the nineteenth century. Ograda is legible on the map. The place-name locates a name in the cadastral landscape; by itself it gives neither a parcel number nor the identity of an owner or resident.",
+          "sl": "Katalog Državnega arhiva v Trstu opisuje list I katastrskega zemljevida Škednja, signaturo 689 a 01: en sam ročno narisan in akvareliran list v italijanščini, v merilu 1 : 1440. Kataloška datacija se začne leta 1822 in sega do druge polovice 19. stoletja. Na zemljevidu je mogoče prebrati Ograda. Krajevno ime umesti poimenovanje v katastrsko pokrajino, samo po sebi pa ne pove parcelne številke, lastnika ali prebivalca."
+        },
+        {
+          "it": "Per passare dal nome alla particella esistono riferimenti archivistici precisi. L’inventario degli elaborati catastali indica per Servola l’unità 1043, con una descrizione dei confini e il disegno allegato (1822–23), oltre a protocolli delle particelle e a un elenco alfabetico dei proprietari datati dal 1823. Un altro inventario segnala il protocollo d’impianto di Servola del 1823, busta 1293, fascicolo 1594. Sono strumenti per richiedere i registri: le descrizioni d’inventario non rivelano da sole il nome del proprietario di Ograda.",
+          "en": "There are precise archival references for moving from the place-name to a parcel. The cadastral finding aid lists Servola unit 1043, with a boundary description and attached drawing (1822–23), as well as parcel registers and an alphabetical owners’ list dated from 1823. A second finding aid lists Servola’s 1823 cadastral-establishment protocol, box 1293, file 1594. These references identify records to consult; the finding aids alone do not disclose Ograda’s owner.",
+          "sl": "Za prehod od krajevnega imena do parcele obstajajo natančni arhivski sklici. Inventar katastrskih elaboratov za Škedenj navaja enoto 1043 z opisom mej in priloženim načrtom (1822–23), pa tudi parcelne protokole in abecedni seznam lastnikov iz obdobja od leta 1823. Drugi inventar navaja protokol vzpostavitve katastra za Škedenj iz leta 1823, škatla 1293, spis 1594. Ti sklici pomagajo najti gradivo; opisi v inventarjih sami ne razkrivajo lastnika Ograde."
+        }
+      ],
+      "evidence": [
+        {
+          "label": {
+            "it": "Carta",
+            "en": "Map",
+            "sl": "Zemljevid"
+          },
+          "value": {
+            "it": "ASTS, Catasto franceschino, Comune di Servola, foglio I, 689 a 01; catalogo: estremo remoto 1822, scala 1:1440.",
+            "en": "ASTS, Catasto franceschino, Servola, sheet I, 689 a 01; catalogue: earliest date 1822, scale 1:1,440.",
+            "sl": "ASTS, Catasto franceschino, Škedenj, list I, 689 a 01; katalog: najzgodnejša letnica 1822, merilo 1 : 1440."
+          }
+        },
+        {
+          "label": {
+            "it": "Proprietà nel 1822",
+            "en": "Ownership in 1822",
+            "sl": "Lastništvo leta 1822"
+          },
+          "value": {
+            "it": "Non accertata. Le unità 1043 e b. 1293, fasc. 1594, sono riferimenti per la verifica, non trascrizioni dei registri.",
+            "en": "Not established. Units 1043 and box 1293, file 1594, are research references, not transcriptions of the registers.",
+            "sl": "Ni ugotovljeno. Enota 1043 in škatla 1293, spis 1594, sta sklica za nadaljnje preverjanje, ne prepisa registrov."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Archivio di Stato di Trieste, Catasto franceschino, 689 a 01: Mappa catastale del Comune di Servola, foglio I",
+          "url": "https://a4view.archiviodistatotrieste.it/patrimonio/7ba4a599-30c9-411a-92f0-c36670e001ff/689-a-01-mappa-catastale-del-comune-di-servola-foglio-i-1822-sec-xix-seconda-meta",
+          "by": "Archivio di Stato di Trieste",
+          "date": "Estremo remoto 1822; il catalogo estende la datazione alla seconda metà del XIX secolo",
+          "detail": {
+            "it": "Scheda e visualizzatore ufficiali. Un foglio, mappa censuaria originale, lingua italiana, scala 1:1440, con legenda. Il catalogo non indica un autore individuale. La riproduzione è consultabile sul sito dell’archivio; non viene incorporata perché la pagina dichiara protette le riproduzioni dei documenti.",
+            "en": "Official record and viewer. One sheet, original cadastral map, Italian, scale 1:1,440, with legend. The catalogue names no individual author. The scan can be consulted on the archive site; it is not embedded here because the site states that reproductions of archival documents are protected.",
+            "sl": "Uradni zapis in pregledovalnik. En list, izvirni katastrski zemljevid v italijanščini, merilo 1 : 1440, z legendo. Katalog ne navaja posameznega avtorja. Sken je dostopen na arhivskem spletišču; tukaj ni vdelan, ker spletišče navaja, da so reprodukcije arhivskega gradiva zaščitene."
+          }
+        },
+        {
+          "title": "Mariacarla Triadan, Catasto Franceschino – Elaborati catastali, parte seconda, inventario 89 B II, p. 17",
+          "url": "https://archiviodistatotrieste.it/wp-content/uploads/patrimonio/inventari/89BII_Catasto-franceschino-Elaborati-p.II_.pdf#page=31",
+          "by": "Mariacarla Triadan; Archivio di Stato di Trieste",
+          "date": "1999; unità 1043, documenti dal 1822",
+          "detail": {
+            "it": "L’inventario elenca a Servola, G.T. 22 e V.G. 621, l’unità 1043: descrizione dei confini con disegno allegato (1822–23), protocolli delle particelle di terreni ed edifici e elenco alfabetico dei proprietari (1823–37). È la descrizione dell’unità, non la lettura del suo contenuto.",
+            "en": "For Servola, G.T. 22 and V.G. 621, the finding aid lists unit 1043: a boundary description with attached drawing (1822–23), registers of land and building parcels, and an alphabetical owners’ list (1823–37). This is the unit description, not a reading of its contents.",
+            "sl": "Za Škedenj, G.T. 22 in V.G. 621, inventar navaja enoto 1043: opis mej s priloženim načrtom (1822–23), protokole parcel zemljišč in stavb ter abecedni seznam lastnikov (1823–37). To je opis enote, ne vsebina dokumentov."
+          }
+        },
+        {
+          "title": "Archivio di Stato di Trieste, Ufficio tavolare, inventario 47: Copia del protocollo di impianto catastale, N – Servola, busta 1293, fascicolo 1594",
+          "url": "https://archiviodistatotrieste.it/wp-content/uploads/patrimonio/inventari/47_Ufficio-tavolare-1773-1945.pdf#page=126",
+          "by": "Pierpaolo Dorsi; Archivio di Stato di Trieste",
+          "date": "1983; unità archivistica datata 1823",
+          "detail": {
+            "it": "L’inventario 47, p. 116, descrive il fascicolo come copia del protocollo d’impianto catastale di Servola, con rubrica e descrizione dei confini della villa. Il registro va consultato per verificare numeri e intestazioni.",
+            "en": "Finding aid 47, p. 116, describes the file as a copy of Servola’s cadastral-establishment protocol, with an index and a description of the villa’s boundaries. The register must be consulted to verify parcel numbers and names.",
+            "sl": "Inventar 47, str. 116, opisuje spis kot kopijo protokola vzpostavitve katastra za Škedenj, z abecednim kazalom in opisom meja vasi. Za preverjanje parcelnih številk in imen je treba pregledati register."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ograda-muro",
+      "placeId": "servola",
+      "years": "1846",
+      "title": {
+        "it": "Il fondo e il muro progettato",
+        "en": "The property and the proposed wall",
+        "sl": "Zemljišče in načrtovani zid"
+      },
+      "paragraphs": [
+        {
+          "it": "Un inventario dell’Archivio di Stato registra nel 1846 un progetto per un muro di cinta su un «fondo in Servola detto ograda», di proprietà della mensa vescovile. La voce 1054 riporta il protocollo 383/1846 e descrive un solo pezzo; non nomina il progettista. La scheda prova che nel 1846 l’archivio identificava così un terreno e il suo proprietario istituzionale. Non prova che il progetto fu realizzato né che quel fondo corrisponda a una specifica particella della mappa del 1822.",
+          "en": "A State Archives finding aid records an 1846 project for an enclosure wall on a “fondo in Servola detto ograda”, a property belonging to the episcopal mensa. Entry 1054 gives protocol 383/1846 and lists one item; it does not name the designer. The finding aid establishes how the archive described a property and its institutional owner in 1846. It does not show that the project was built or that the property was a particular parcel on the 1822 map.",
+          "sl": "Inventar Državnega arhiva leta 1846 navaja načrt za ograjni zid na »fondo in Servola detto ograda«, zemljišču v lasti škofijske menze. Zapis 1054 navaja protokol 383/1846 in en kos gradiva; projektanta ne imenuje. Inventar potrjuje, kako je arhiv leta 1846 opisal zemljišče in njegovega institucionalnega lastnika. Ne dokazuje, da je bil zid zgrajen ali da je zemljišče ista parcela kot na zemljevidu iz leta 1822."
+        },
+        {
+          "it": "Il nome offre un indizio, non una continuità catastale già dimostrata: «Ograda» compare sulla mappa del 1822 e nella descrizione del fondo del 1846. Per collegare i due record occorre confrontare il disegno allegato alla descrizione dei confini, il protocollo delle particelle e il progetto originale. Finché questo controllo non è fatto, il proprietario documentato è la mensa vescovile soltanto per il fondo descritto nel 1846; nessuna famiglia contemporanea è identificata.",
+          "en": "The shared name is a clue, not proof of cadastral continuity: “Ograda” appears on the 1822 map and in the 1846 property description. Connecting the two records requires comparing the boundary drawing, parcel register and original project. Until that check is made, the episcopal mensa is documented as owner only of the property described in 1846; no present-day family is identified.",
+          "sl": "Skupno ime je namig, ne dokaz katastrske kontinuitete: »Ograda« se pojavlja na zemljevidu iz leta 1822 in v opisu zemljišča iz leta 1846. Za povezavo zapisov je treba primerjati priloženi načrt meja, parcelni protokol in izvirni projekt. Dokler to ni preverjeno, je škofijska menza potrjena kot lastnica le zemljišča, opisanega leta 1846; nobena današnja družina ni identificirana."
+        }
+      ],
+      "evidence": [
+        {
+          "label": {
+            "it": "Proprietà attestata",
+            "en": "Documented ownership",
+            "sl": "Dokazano lastništvo"
+          },
+          "value": {
+            "it": "Mensa vescovile, soltanto per il fondo descritto nell’inventario alla voce 1054 (1846).",
+            "en": "Episcopal mensa, for the property described in finding-aid entry 1054 (1846) only.",
+            "sl": "Škofijska menza, vendar samo za zemljišče, opisano v zapisu 1054 (1846)."
+          }
+        },
+        {
+          "label": {
+            "it": "Limite della prova",
+            "en": "Limit of the evidence",
+            "sl": "Omejitev dokazov"
+          },
+          "value": {
+            "it": "Nessun numero di particella e nessuna prova che il muro sia stato costruito; manca l’esame del pezzo originale.",
+            "en": "No parcel number and no proof that the wall was built; the original item has not been examined.",
+            "sl": "Parcelna številka ni znana in ni dokaza, da je bil zid zgrajen; izvirno gradivo še ni bilo pregledano."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Archivio di Stato di Trieste, Inventario n. 37, voce 1054: Fondo in Servola detto “ograda”",
+          "url": "https://archiviodistatotrieste.it/wp-content/uploads/patrimonio/inventari/37_Direzione-delle-fabbriche_Archivio-Piani.pdf#page=107",
+          "by": "Archivio di Stato di Trieste",
+          "date": "1846; protocollo 383/1846",
+          "detail": {
+            "it": "La voce d’inventario descrive un fondo a Servola detto «ograda», proprietà della mensa vescovile, e un progetto per muro di cinta; indica un pezzo. È una descrizione archivistica del progetto, non una verifica della sua esecuzione o della corrispondenza con la particella 1822.",
+            "en": "The finding-aid entry describes a property in Servola called “ograda”, owned by the episcopal mensa, and a project for an enclosure wall; it lists one item. This is an archival description of the project, not proof of construction or of a match with a 1822 parcel.",
+            "sl": "Zapis v inventarju opisuje zemljišče v Škednju z imenom »ograda«, v lasti škofijske menze, in načrt za ograjni zid; naveden je en kos gradiva. Gre za arhivski opis projekta, ne za dokaz izvedbe ali povezave s parcelo iz leta 1822."
+          }
+        }
+      ]
+    },
+    {
+      "id": "servola-citta-pianificata",
+      "placeId": "servola",
+      "years": "2024–2025",
+      "title": {
+        "it": "Dal foglio catastale al rione pianificato",
+        "en": "From cadastral sheet to planned neighbourhood",
+        "sl": "Od katastrskega lista do načrtovane četrti"
+      },
+      "paragraphs": [
+        {
+          "it": "La scheda comunale PO3 dell’agosto 2024 affianca per Servola uno «stato di fatto» ricavato dalla Carta tecnica regionale e un estratto di zonizzazione. Alla scala del rione, la carta mostra un tessuto edificato e corridoi industriali e ferroviari, insieme a perimetri di intervento. È un confronto fra la geografia catastale disegnata nel XIX secolo e la lettura urbanistica recente, non una sovrapposizione delle particelle: la scheda non consente di collocare Ograda su un lotto odierno.",
+          "en": "The Municipality’s August 2024 PO3 planning sheet pairs a “state of the area” extract from the Regional Technical Map with a zoning extract for Servola. At neighbourhood scale, it shows built-up fabric, industrial and railway corridors, and planning boundaries. This compares nineteenth-century cadastral geography with a recent planning view; it is not a parcel overlay, and the sheet cannot place Ograda on a present-day lot.",
+          "sl": "Občinski načrt PO3 iz avgusta 2024 za Škedenj združuje prikaz »dejanskega stanja« iz Deželnega tehničnega zemljevida in izsek namenske rabe prostora. Na ravni četrti prikazuje pozidano tkivo, industrijske in železniške koridorje ter meje načrtovanih posegov. To je primerjava med katastrsko pokrajino iz 19. stoletja in novejšim urbanističnim pogledom, ne prekrivanje parcel; načrt ne omogoča umestitve Ograde na današnjo parcelo."
+        },
+        {
+          "it": "Nel luglio 2025 il Comune ha inoltre annunciato un percorso partecipativo per definire gli indirizzi del Masterplan di Valmaura-Giarizzole, invitando al confronto anche residenti di Servola. È un segnale dell’inquadramento amministrativo attuale dei rioni vicini, non un dato sul fondo Ograda. Il passo documentario successivo resta tornare alle unità 1043 e 1594 e leggere gli originali, prima di proporre qualsiasi equivalenza con un luogo contemporaneo.",
+          "en": "In July 2025 the Municipality also announced public participation to help set the direction of the Valmaura–Giarizzole masterplan, including residents of Servola in the invitation. This records the current administrative framing of neighbouring districts, not a fact about the Ograda property. The next archival step remains to consult units 1043 and 1594 and read the originals before proposing any match with a present-day site.",
+          "sl": "Julija 2025 je občina napovedala sodelovanje javnosti pri oblikovanju usmeritev za prostorski načrt Valmaura–Giarizzole in k sodelovanju povabila tudi prebivalce Škednja. To kaže današnjo upravno umestitev sosednjih četrti, ne pove pa ničesar o zemljišču Ograda. Naslednji arhivski korak je pregled enot 1043 in 1594 ter izvirnih dokumentov, preden bi Ogrado povezali s katerim koli današnjim krajem."
+        }
+      ],
+      "evidence": [
+        {
+          "label": {
+            "it": "Città nel piano comunale",
+            "en": "The city in the municipal plan",
+            "sl": "Mesto v občinskem načrtu"
+          },
+          "value": {
+            "it": "Comune di Trieste, PO3, agosto 2024, pp. 47–48: stato di fatto C.T.R. e zonizzazione per Servola e via Valmaura.",
+            "en": "Municipality of Trieste, PO3, August 2024, pp. 47–48: existing-condition Regional Technical Map and zoning for Servola and via Valmaura.",
+            "sl": "Občina Trst, PO3, avgust 2024, str. 47–48: prikaz dejanskega stanja iz Deželnega tehničnega zemljevida in namenske rabe za Škedenj in Via Valmaura."
+          }
+        },
+        {
+          "label": {
+            "it": "Quadro civico recente",
+            "en": "Recent local planning context",
+            "sl": "Novejši lokalni načrtovalski okvir"
+          },
+          "value": {
+            "it": "Nel 2025 il Comune ha incluso Servola nel percorso partecipativo collegato al Masterplan Valmaura-Giarizzole; l’annuncio non documenta la particella storica.",
+            "en": "In 2025 the Municipality included Servola in participation around the Valmaura–Giarizzole masterplan; the announcement does not document the historic parcel.",
+            "sl": "Leta 2025 je občina Škedenj vključila v sodelovanje pri načrtu Valmaura–Giarizzole; objava ne dokumentira zgodovinske parcele."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Comune di Trieste, Piano Regolatore Generale Comunale, PO3 Schede progetto, agosto 2024, Servola – Centro di Quartiere di via Valmaura",
+          "url": "https://urbanistica.online.trieste.it/wp-content/uploads/2024/11/PO3_SCHEDE_PROGETTO_agosto2024.pdf#page=48",
+          "by": "Comune di Trieste, Dipartimento Territorio, Economia, Ambiente e Mobilità",
+          "date": "Agosto 2024; Servola, p. 47",
+          "detail": {
+            "it": "La tavola riporta lo stato di fatto da C.T.R. e la zonizzazione per Servola; nelle pagine successive il piano tratta l’area di riqualificazione e riconversione dell’ex Ferriera. Estratti e perimetri servono al quadro urbanistico e non costituiscono un overlay catastale con il foglio del 1822.",
+            "en": "The sheet gives the existing condition from the Regional Technical Map and zoning for Servola; later pages address the ex Ferriera redevelopment area. The extracts and boundaries form a planning framework, not a cadastral overlay with the 1822 sheet.",
+            "sl": "List prikazuje dejansko stanje iz Deželnega tehničnega zemljevida in namensko rabo za Škedenj; naslednje strani obravnavajo območje prenove nekdanje železarne. Izseki in meje so urbanistični okvir, ne katastrsko prekrivanje z listom iz leta 1822."
+          }
+        },
+        {
+          "title": "Comune di Trieste, Settima Circoscrizione, Progetto Scintille: Masterplan del rione Valmaura-Giarizzole",
+          "url": "https://settimacircoscrizione.comune.trieste.it/page/9/",
+          "by": "Comune di Trieste, Settima Circoscrizione",
+          "date": "2 luglio 2025",
+          "detail": {
+            "it": "L’avviso annuncia un percorso per definire gli indirizzi del Masterplan di Valmaura-Giarizzole e invita residenti di Valmaura, Giarizzole, Poggi Sant’Anna e Servola a partecipare. Documenta l’iniziativa annunciata, non la sua conclusione o la continuità di un fondo storico.",
+            "en": "The notice announces a process to define the Valmaura–Giarizzole masterplan and invites residents of Valmaura, Giarizzole, Poggi Sant’Anna and Servola to participate. It documents the announced initiative, not its completion or continuity of a historic property.",
+            "sl": "Objava napoveduje postopek za oblikovanje usmeritev prostorskega načrta Valmaura–Giarizzole in k sodelovanju vabi prebivalce Valmaure, Giarizzole, Poggi Sant’Anna in Škednja. Dokumentira napovedano pobudo, ne njenega zaključka ali kontinuitete zgodovinskega zemljišča."
+          }
+        }
+      ]
+    }
+  ]
+}

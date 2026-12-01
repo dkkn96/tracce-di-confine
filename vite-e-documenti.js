@@ -268,6 +268,35 @@ const furtherSources = {
     "url": "https://www.kamra.si/it/collezioni-digitali/leonarda-sircelj/",
     "link": "Leggi la testimonianza in sloveno su Kamra"
   },
+  "leonarda-villa-goriskimuzej": (() => {
+    const lang = globalThis.window?.atlasEdition?.lang || "it";
+    const labels = {
+      it: {
+        title: "Villa Bartolomei",
+        date: "Scheda ufficiale senza data",
+        origin: "La scheda colloca la villa in Pod vinogradi 2 a Salcano.",
+        link: "Consulta la scheda ufficiale del Goriški muzej"
+      },
+      sl: {
+        title: "Vila Bartolomei",
+        date: "Uradna stran brez datuma",
+        origin: "V opisu je kot naslov vile naveden Pod vinogradi 2 v Solkanu.",
+        link: "Odpri uradno stran Goriškega muzeja"
+      },
+      en: {
+        title: "Villa Bartolomei",
+        date: "Undated official page",
+        origin: "The listing gives the villa’s address as Pod vinogradi 2 in Solkan / Salcano.",
+        link: "View the Goriški muzej context"
+      }
+    };
+    return {
+      ...labels[lang],
+      by: "Goriški muzej",
+      url: "https://goriskimuzej.si/stalne-zbirke/vila-bartolomei",
+      localizedTitle: true
+    };
+  })(),
   "goriskimuzej": {
     "title": "Muzejska zbirka Miren",
     "by": "Goriški muzej",
@@ -723,6 +752,7 @@ Object.assign(people, {
         "text": "Nella testimonianza raccolta dalla biblioteca di Nova Gorica, Leonarda racconta di un posto temporaneo a metà stipendio per aiutare a preparare i lasciapassare italiani. Con una collega lavorava a Villa Bartolomei, a Solkan. Entrambe avevano un documento che consentiva loro di muoversi in una fascia di cento metri. Per chi risiedeva lungo il confine, i permessi di passaggio avevano cominciato a diffondersi nel 1955.",
         "refs": [
           "kamraTestimony",
+          "leonarda-villa-goriskimuzej",
           "goriskimuzej"
         ]
       },

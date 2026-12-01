@@ -6,19 +6,25 @@ from html import escape
 from pathlib import Path
 from urllib.parse import urlparse
 
+import classroom
+
 SITE = Path(__file__).resolve().parents[1]
 DATA = SITE / "edizioni/ricerche"
 BASE = "https://dkkn96.github.io/tracce-di-confine/"
 GROUPS = {
-    "Famiglie e spostamenti": ("alessandria", "profughi", "abitare", "rotte"),
-    "Lavoro e città": ("ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
-    "Scuola e lingue": ("scuole", "voci-istriane"),
+    "Famiglie e spostamenti": ("campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
+    "Lavoro e città": ("savrinke", "servola", "ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
+    "Scuola e lingue": ("radio-capodistria", "scuole", "voci-istriane"),
     "Guerra e persecuzioni": ("persecuzioni", "el-shatt"),
     "Leggere le fonti": ("confronti", "trattati", "archivi", "nomi", "lessico"),
 }
 ORDER = [slug for group in GROUPS.values() for slug in group]
-FEATURED = ("alessandria", "el-shatt", "ferrovia", "voci-istriane")
+FEATURED = ("servola", "radio-capodistria", "alessandria", "el-shatt")
 HOME = {
+    "savrinke": ("XX secolo", "Marija Franca", "assets/trieste-molo-fronte.webp"),
+    "servola": ("1822–1846", "Il catasto di Servola", "assets/trieste-1959-golfo-768.webp"),
+    "campagnuzza": ("Gorizia", "Campagnuzza", "assets/campagnuzza-piazza-fiume-750.webp"),
+    "radio-capodistria": ("Dal 1949", "Radio Capodistria", "assets/istria-quarnaro-eox-2025-750.webp"),
     "alessandria": ("1869–1956", "Le lavoratrici goriziane in Egitto", "assets/atlante-1800.jpg"),
     "ferrovia": ("1850–1919", "La ferrovia verso Trieste", "assets/gorizia-stazione.jpg"),
     "san-giovanni": ("1908–1978", "Dentro gli ospedali psichiatrici", "assets/trieste-1959-golfo-768.webp"),
@@ -61,7 +67,8 @@ def refs(items):
         annotation = f'<p>{escape(detail)}</p>' if detail else ""
         link = a(source["url"],source["title"],' translate="no"')
         attribution = [line(source.get(field)) for field in ("by","date")]
-        credit = " · ".join((('<span translate="no">' if i==0 else '<span>') + escape(part) + '</span>') for i,part in enumerate(attribution) if part)
+        original_byline = not isinstance(source.get("by"), dict)
+        credit = " · ".join((('<span translate="no">' if i==0 and original_byline else '<span data-original-names>') + escape(part) + '</span>') for i,part in enumerate(attribution) if part)
         author = f'<small class="research-citation">{credit}</small>' if credit else ""
         out.append(f'<li>{link}{author}{annotation}</li>')
     return '<ul class="research-sources">' + "".join(out) + "</ul>"
@@ -69,6 +76,14 @@ def refs(items):
 def shell(data, content):
     slug, title, intro = data["id"],line(data["title"]),line(data["intro"])
     url = BASE+"studi/"+slug+"/"
+    pack_class = " classroom-pack" if slug == "campagnuzza" else ""
+    print_button = '<button type="button" class="button outline" data-print-pack hidden>Stampa il fascicolo</button>' if pack_class else ""
+    if pack_class:
+        print_button = ('<nav class="study-tools" aria-label="Fascicolo per la classe e per la visita">'
+                        '<a href="#lezione">Vai alla lezione</a><a href="#sosta-piazza-fiume">Inizia la passeggiata</a>'
+                        '<a data-edition-file href="fascicolo.pdf" download>Scarica il fascicolo in PDF</a>'
+                        '<a data-edition-file href="fascicolo.html" download>Scarica la pagina per il telefono</a>'
+                        + print_button + '</nav>')
     nav = [("index.html#vite","Storie"),("index.html#atlante","Periodi"),("index.html#luoghi","Luoghi"),("index.html#carta","Carta"),("video/index.html","Video"),("index.html#percorsi","Dossier"),("index.html#fonti","Fonti"),("studi/index.html","Studi")]
     links = "".join(a("../../"+href,label) for href,label in nav)
     figure = ""
@@ -85,8 +100,8 @@ def shell(data, content):
 <meta name="description" content="{escape(intro,quote=True)}"><meta property="og:type" content="article"><meta property="og:title" content="{escape(title,quote=True)}"><meta property="og:description" content="{escape(intro,quote=True)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}{photo}"><meta property="og:locale" content="it_IT">
 <link rel="icon" href="../../assets/segno.svg" type="image/svg+xml"><link rel="stylesheet" href="../../stile.css"><link rel="stylesheet" href="../studi.css"></head>
 <body><a class="skip" href="#contenuto">Vai al contenuto</a><header class="masthead"><div class="wrap header-inner"><a class="brand" href="../../index.html"><img src="../../assets/segno.svg" alt="" width="39" height="39"><span>Tracce di confine</span></a><span class="brand-sub">Atlante storico<br>dell’Adriatico orientale</span><nav aria-label="Navigazione principale">{links}</nav></div></header>
-<main class="wrap study-page" id="contenuto" tabindex="-1"><nav class="crumbs" aria-label="Posizione">{a("../index.html","Studi")}<span aria-hidden="true">/</span><span>{escape(title)}</span></nav>
-<header class="study-opening research-opening"><div><p class="micro overline">{escape(HOME[slug][0])}</p><h1>{escape(title)}</h1><p class="study-intro">{escape(intro)}</p></div>{figure}</header>
+<main class="wrap study-page{pack_class}" id="contenuto" tabindex="-1"><nav class="crumbs" aria-label="Posizione">{a("../index.html","Studi")}<span aria-hidden="true">/</span><span>{escape(title)}</span></nav>
+<header class="study-opening research-opening"><div><p class="micro overline">{escape(HOME[slug][0])}</p><h1>{escape(title)}</h1><p class="study-intro">{escape(intro)}</p>{print_button}</div>{figure}</header>
 {content}
 <footer class="study-footer">{a("../index.html#ricerche","Altri percorsi di ricerca")}{a("../../index.html#fonti","Fonti e bibliografia dell’atlante")}</footer></main>
 <footer class="page-foot"><div class="wrap foot-inner"><a class="foot-brand" href="../../index.html">Tracce di confine</a><span>Atlante storico e documentario</span></div></footer></body></html>
@@ -119,6 +134,13 @@ def chapters_page(data, names):
         toc = "<li>"+a("#itinerario",line(data["journey"]["title"]))+"</li>"+toc
     for c in chapters:
         paragraphs = "".join("<p>"+escape(line(p))+"</p>" for p in c["paragraphs"])
+        pack = data.get("lessonPack")
+        if pack and c["id"] == "lezione":
+            paragraphs += classroom.lesson(pack)
+        if pack and c["id"] == "universita":
+            paragraphs += classroom.seminar(pack)
+        if c.get("worksheet") and c.get("instructorKey"):
+            paragraphs += classroom.worksheet(c["worksheet"], c["instructorKey"])
         if c.get("evidence"):
             pairs = "".join(f'<div><dt>{escape(line(e["label"]))}</dt><dd>{escape(line(e["value"]))}</dd></div>' for e in c["evidence"])
             paragraphs = '<dl class="source-comparison">' + pairs + '</dl>' + paragraphs
@@ -203,7 +225,7 @@ def shelf(data, prefix):
         slug = book["id"]
         when,_,fallback = HOME[slug]
         img = book.get("image",{}).get("src") or next((c["facsimile"]["src"] for c in book.get("chapters",[]) if "facsimile" in c), None)
-        if not img and slug not in {"persecuzioni","alessandria","scuole","san-giovanni","ferrovia"}:
+        if not img and slug not in {"savrinke","radio-capodistria","persecuzioni","alessandria","scuole","san-giovanni","ferrovia"}:
             img = fallback
         picture = f'<img loading="lazy" src="{prefix}{escape(img,quote=True)}" alt="" width="320" height="180">' if img else ""
         names = " · ".join(p["name"] for p in book.get("people",[])[:3])
@@ -243,6 +265,8 @@ def build():
                 if urlparse(url).scheme not in {"https","http"}: raise ValueError(url)
                 host = urlparse(url).netloc.removeprefix("www.")
                 sources[src_id(url)] = {"title":s["title"],"url":url,"by":line(s.get("by")) or PUBLISHERS.get(host,host),"date":line(s.get("date")) or next((v for k,v in DATES.items() if k in url),""),"origin":line(s.get("detail")) or line(c.get("note")),"link":"Apri la fonte"}
+                if isinstance(s.get("by"), dict):
+                    sources[src_id(url)]["localizedBy"] = True
         for p in d.get("people",[]):
             ids = [src_id(s["url"]) for s in p["sources"]]
             rec = p.get("record") or {}
@@ -313,6 +337,7 @@ def build():
 // Generated from edizioni/ricerche by .redazione/build-research.py.
 const researchConnections = '''+payload(connections)+''';
 const researchPlaceNames = '''+payload(names_by_place)+''';
+const researchStoryPlaceNames = '''+payload({p["id"]:p["place"] for d in data for p in d.get("storyPlaces",[])})+''';
 const researchDocuments = '''+payload(gallery)+''';
 (() => {
   const bibliography = '''+payload(sources)+''';
@@ -324,6 +349,10 @@ const researchDocuments = '''+payload(gallery)+''';
     const existing = byURL.get(item.url);
     if (existing) aliases.set(id,existing);
     else { sources[id] = item; byURL.set(item.url,id); }
+  }
+  const editorialLabels = new Set('''+payload([row["it"] for row in json.loads((SITE/"edizioni/rimandi.json").read_text())])+''');
+  for (const item of Object.values(sources)) {
+    if (editorialLabels.has(item.title)) item.localizedTitle = true;
   }
   for (const [id,p] of Object.entries(additions)) {
     for (const section of [...p.sections,p.record]) section.refs = [...new Set(section.refs.map(ref=>aliases.get(ref) || ref))];

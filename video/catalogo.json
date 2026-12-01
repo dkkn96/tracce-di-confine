@@ -35,7 +35,17 @@
           "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-64FANEGX?language=eng"
         }
       ],
-      "cover": true
+      "cover": true,
+      "editions": {
+        "en": {
+          "title": "Nino Ceccarelli remembers Borovnica",
+          "credit": "Nino Ceccarelli gives his testimony, recorded by Alberto Urizio. Introduction by Maria Grazia Ziberna."
+        },
+        "sl": {
+          "title": "Nino Ceccarelli o Borovnici",
+          "credit": "Pričevanje Nina Ceccarellija je posnel Alberto Urizio. Uvodna beseda: Maria Grazia Ziberna."
+        }
+      }
     },
     {
       "slug": "erminia-dionis",
@@ -68,7 +78,17 @@
           "url": "https://www.anvgd.it/erminia-dionis-ha-regalato-al-sindaco-di-trieste-il-suo-libro-di-memorie/"
         }
       ],
-      "cover": true
+      "cover": true,
+      "editions": {
+        "en": {
+          "title": "A life hanging by a thread",
+          "credit": "Erminia Dionis Bernobi was interviewed for the book edited by Rossana B. Mondoni."
+        },
+        "sl": {
+          "title": "Življenje na nitki",
+          "credit": "V knjigi, ki jo je uredila Rossana B. Mondoni, je objavljen pogovor z Erminio Dionis Bernobi."
+        }
+      }
     },
     {
       "slug": "pedena-pietro-rensi",
@@ -105,7 +125,17 @@
           "url": "https://www.diocesitn.it/wp-content/uploads/2025/05/VOLANTINO-RENSI.pdf"
         }
       ],
-      "cover": true
+      "cover": true,
+      "editions": {
+        "en": {
+          "title": "Pićan / Pedena during and after the war",
+          "credit": "Author Guido Rumici with Marco Rensi. Readings by Tullio Svettini and introduction by Maria Grazia Ziberna."
+        },
+        "sl": {
+          "title": "Pićan med vojno in po njej",
+          "credit": "Sodelujeta avtor Guido Rumici in Marco Rensi. Bere Tullio Svettini, uvodno besedo ima Maria Grazia Ziberna."
+        }
+      }
     },
     {
       "slug": "campagnuzza",
@@ -142,7 +172,17 @@
           "url": "https://www.anvgd.it/campagnuzza-storia-del-villaggio-dellesule-di-gorizia/"
         }
       ],
-      "cover": true
+      "cover": true,
+      "editions": {
+        "en": {
+          "title": "Campagnuzza, the story of a refugee neighbourhood",
+          "credit": "Directed by Giovanni Ziberna and Valeria Baldan for ANVGD Gorizia and the Centro di Documentazione Multimediale."
+        },
+        "sl": {
+          "title": "Campagnuzza, zgodba begunskega naselja",
+          "credit": "Režija: Giovanni Ziberna in Valeria Baldan. Produkcija: goriški odbor ANVGD in Centro di Documentazione Multimediale."
+        }
+      }
     },
     {
       "slug": "laterina",
@@ -175,7 +215,17 @@
           "url": "https://www.anvgd.it/presentato-a-laterina-il-libro-di-varutti-sul-campo-profughi/"
         }
       ],
-      "cover": true
+      "cover": true,
+      "editions": {
+        "en": {
+          "title": "A lost homeland. Life in the Laterina refugee camp",
+          "credit": "Author Elio Varutti with Rosalba Meneghini and Maria Grazia Ziberna."
+        },
+        "sl": {
+          "title": "Izgubljena domovina. Življenje v begunskem taborišču v Laterini",
+          "credit": "Sodelujejo avtor Elio Varutti, Rosalba Meneghini in Maria Grazia Ziberna."
+        }
+      }
     },
     {
       "slug": "norma-cossetto-vergarolla",
@@ -208,7 +258,17 @@
           "url": "https://ilbolive.unipd.it/it/news/cultura/colpa-fatale-essere-italiana"
         }
       ],
-      "cover": true
+      "cover": true,
+      "editions": {
+        "en": {
+          "title": "Norma Cossetto and Vergarolla",
+          "credit": "Maria Grazia Ziberna gives a lesson for the Locchi school."
+        },
+        "sl": {
+          "title": "Norma Cossetto in Vergarolla",
+          "credit": "Predavanje Marie Grazie Ziberna za učence šole Locchi."
+        }
+      }
     },
     {
       "slug": "maria-pasquinelli",
@@ -241,7 +301,17 @@
           "url": "https://documenti.camera.it/_dati/leg03/lavori/stenografici/sed0369/sed0369.pdf#page=7"
         }
       ],
-      "cover": true
+      "cover": true,
+      "editions": {
+        "en": {
+          "title": "All that I saw. Maria Pasquinelli speaks",
+          "credit": "Authors Rosanna Turcinovich and Rossana Poletti."
+        },
+        "sl": {
+          "title": "Vse, kar sem videla. Pripoveduje Maria Pasquinelli",
+          "credit": "Avtorici: Rosanna Turcinovich in Rossana Poletti."
+        }
+      }
     },
     {
       "slug": "amministrare-il-dopoguerra",
@@ -274,7 +344,17 @@
           "url": "https://static.francoangeli.it/fa-contenuti/area_pdfdemo/1590.2.8_demo.pdf"
         }
       ],
-      "cover": true
+      "cover": true,
+      "editions": {
+        "en": {
+          "title": "Nationalisation and public administration between the world wars",
+          "credit": "Davide Rossi and Giuseppe Parlato at the èStoria festival, chaired by Lorenzo Salimbeni. The book was edited by Davide Lo Presti and Davide Rossi."
+        },
+        "sl": {
+          "title": "Nacionalizacija in javna uprava med svetovnima vojnama",
+          "credit": "Na festivalu èStoria se z Davidem Rossijem in Giuseppejem Parlatom pogovarja Lorenzo Salimbeni. Knjigo sta uredila Davide Lo Presti in Davide Rossi."
+        }
+      }
     },
     {
       "slug": "radici-irredentismo",
@@ -303,7 +383,17 @@
           "url": "https://www.arcipelagoadriatico.it/alle-radici-dellirredentismo/"
         }
       ],
-      "cover": true
+      "cover": true,
+      "editions": {
+        "en": {
+          "title": "The roots of irredentism",
+          "credit": "Author Pamela Tedesco with Fulvio Salimbeni. Introduction by Maria Grazia Ziberna."
+        },
+        "sl": {
+          "title": "Korenine iredentizma",
+          "credit": "Sodelujeta avtorica Pamela Tedesco in Fulvio Salimbeni. Uvodno besedo ima Maria Grazia Ziberna."
+        }
+      }
     },
     {
       "slug": "le-tabacchine",
@@ -332,7 +422,17 @@
           "url": "https://ertfvg.it/spettacoli/le-tabacchine/"
         }
       ],
-      "cover": true
+      "cover": true,
+      "editions": {
+        "en": {
+          "title": "The women of the tobacco factory",
+          "credit": "Performed by Associazione Grado Teatro. Written by Giorgio Amodeo and Tullio Svettini and directed by Giorgio Amodeo."
+        },
+        "sl": {
+          "title": "Delavke tobačne tovarne",
+          "credit": "Nastopa društvo Grado Teatro. Besedilo sta napisala Giorgio Amodeo in Tullio Svettini, režiral je Giorgio Amodeo."
+        }
+      }
     },
     {
       "slug": "bepi-nider",
@@ -361,7 +461,17 @@
           "url": "https://www.anvgd.it/istria-e-no-dimentichemo-di-bepi-nider/"
         }
       ],
-      "cover": true
+      "cover": true,
+      "editions": {
+        "en": {
+          "title": "Istria and the poetry of Bepi Nider",
+          "credit": "Poems by Giuseppe “Bepi” Nider, read by Tullio Svettini. Graphics by Maria Grazia Ziberna."
+        },
+        "sl": {
+          "title": "Istra in poezija Bepija Niderja",
+          "credit": "Pesmi Giuseppeja »Bepija« Niderja bere Tullio Svettini. Grafična podoba: Maria Grazia Ziberna."
+        }
+      }
     },
     {
       "slug": "esuli-due-volte",
@@ -390,7 +500,17 @@
           "url": "https://www.anvgd.it/anvgd-gorizia-ha-presentato-esuli-due-volte-dalle-proprie-case-dalla-propria-patria/"
         }
       ],
-      "cover": true
+      "cover": true,
+      "editions": {
+        "en": {
+          "title": "Twice exiled",
+          "credit": "Author Rosanna Turcinovich. Introduction by Maria Grazia Ziberna."
+        },
+        "sl": {
+          "title": "Dvakrat izgnani",
+          "credit": "Avtorica: Rosanna Turcinovich. Uvodno besedo ima Maria Grazia Ziberna."
+        }
+      }
     },
     {
       "slug": "franco-gobbato-borovnica",
@@ -423,7 +543,17 @@
           "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-64FANEGX?language=eng"
         }
       ],
-      "cover": true
+      "cover": true,
+      "editions": {
+        "en": {
+          "title": "Borovnica and other camps under Tito. A defeated homeland",
+          "credit": "Author Franco Gobbato, introduced by Maria Grazia Ziberna. The talk includes testimony from Nino Ceccarelli."
+        },
+        "sl": {
+          "title": "Borovnica in druga taborišča pod Titom. Poražena domovina",
+          "credit": "Avtorja Franca Gobbata predstavi Maria Grazia Ziberna. Srečanje vključuje pričevanje Nina Ceccarellija."
+        }
+      }
     },
     {
       "slug": "santin-seminario-gorizia",
@@ -460,7 +590,17 @@
           "url": "https://www.treccani.it/enciclopedia/antonio-santin_%28Dizionario-Biografico%29/"
         }
       ],
-      "cover": true
+      "cover": true,
+      "editions": {
+        "en": {
+          "title": "Bishop Santin and the Gorizia seminary",
+          "credit": "Ivan Portelli discusses the seminary and Ettore Malnati discusses Antonio Santin. Introduction by Maria Grazia Ziberna."
+        },
+        "sl": {
+          "title": "Škof Santin in goriško semenišče",
+          "credit": "Ivan Portelli govori o semenišču, Ettore Malnati pa o Antoniu Santinu. Uvodno besedo ima Maria Grazia Ziberna."
+        }
+      }
     },
     {
       "slug": "polle-il-figlio-unico",
@@ -493,7 +633,17 @@
           "url": "https://www.anvgd.it/lanvgd-gorizia-ha-presentato-polle-il-figlio-unico-di-gian-paolo-polesini/"
         }
       ],
-      "cover": true
+      "cover": true,
+      "editions": {
+        "en": {
+          "title": "Polle, the only child",
+          "credit": "Gian Paolo Polesini with Margherita Reguitti. Readings by Tullio Svettini and introduction by Maria Grazia Ziberna."
+        },
+        "sl": {
+          "title": "Polle, edinec",
+          "credit": "Sodelujeta Gian Paolo Polesini in Margherita Reguitti. Bere Tullio Svettini, uvodno besedo ima Maria Grazia Ziberna."
+        }
+      }
     },
     {
       "slug": "occhi-mediterranei",
@@ -522,7 +672,17 @@
           "url": "https://www.anvgd.it/anvgd-gorizia-pronti-al-futuro-tramandando-il-passato/"
         }
       ],
-      "cover": true
+      "cover": true,
+      "editions": {
+        "en": {
+          "title": "Mediterranean eyes",
+          "credit": "Authors Christophe Palomar, Dario Fertilio and Rosanna Turcinovich."
+        },
+        "sl": {
+          "title": "Sredozemske oči",
+          "credit": "Avtorji: Christophe Palomar, Dario Fertilio in Rosanna Turcinovich."
+        }
+      }
     }
   ]
 }

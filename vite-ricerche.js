@@ -3,6 +3,38 @@
 const researchConnections = {
   "luoghi/gorizia": [
     {
+      "href": "studi/campagnuzza/index.html#confine-e-casa",
+      "title": "Un nuovo confine e il bisogno di casa"
+    },
+    {
+      "href": "studi/campagnuzza/index.html#terreno-e-alloggi",
+      "title": "Una cessione di terreno, ventidue edifici, ottantotto alloggi"
+    },
+    {
+      "href": "studi/campagnuzza/index.html#parrocchia-e-memoria",
+      "title": "La parrocchia, il quartiere e le immagini"
+    },
+    {
+      "href": "studi/campagnuzza/index.html#lezione",
+      "title": "Leggere quattro fonti: decreto, immagini, testimonianza, film"
+    },
+    {
+      "href": "studi/campagnuzza/index.html#universita",
+      "title": "Date diverse, prove diverse: una nota per la traccia universitaria"
+    },
+    {
+      "href": "studi/campagnuzza/index.html#sosta-piazza-fiume",
+      "title": "Sosta 1 · Piazza Fiume / Reški trg"
+    },
+    {
+      "href": "studi/campagnuzza/index.html#sosta-collegio-filzi",
+      "title": "Sosta 2 · Il luogo dell’ex collegio Fabio Filzi"
+    },
+    {
+      "href": "studi/campagnuzza/index.html#sosta-chiesa",
+      "title": "Sosta 3 · Madonna della Misericordia"
+    },
+    {
       "href": "studi/alessandria/index.html#lavoro-di-cura",
       "title": "Una balia lontana da casa"
     },
@@ -149,6 +181,10 @@ const researchConnections = {
       "title": "Quattro passaggi da Trieste a Halifax"
     },
     {
+      "href": "studi/savrinke/index.html#dopo-la-guerra",
+      "title": "Dopo la guerra, cambiano i confini e le merci"
+    },
+    {
       "href": "studi/ferrovia/index.html#traccia-e-cantieri",
       "title": "Una linea, molti cantieri"
     },
@@ -271,6 +307,64 @@ const researchConnections = {
       "title": "La Neptunia da Genova a Melbourne"
     }
   ],
+  "luoghi/capodistria": [
+    {
+      "href": "studi/savrinke/index.html#pot-med-vasmi-in-trstom",
+      "title": "Una strada fra i villaggi e Trieste"
+    },
+    {
+      "href": "studi/savrinke/index.html#memoria-e-letteratura",
+      "title": "Una vita raccontata, una figura diventata simbolo"
+    },
+    {
+      "href": "studi/radio-capodistria/index.html#inizio-delle-trasmissioni",
+      "title": "Un primo segnale, poi il programma regolare"
+    },
+    {
+      "href": "studi/radio-capodistria/index.html#palinsesto-1951",
+      "title": "Un palinsesto sulla pagina del giornale"
+    },
+    {
+      "href": "studi/radio-capodistria/index.html#lavoro-archivio",
+      "title": "Il lavoro dietro la voce, e ciò che resta"
+    },
+    {
+      "href": "studi/trattati/index.html#londra",
+      "title": "Chi amministrava le due zone?"
+    },
+    {
+      "href": "studi/nomi/index.html#capodistria",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/marija-franca": [
+    {
+      "href": "studi/savrinke/index.html#pot-med-vasmi-in-trstom",
+      "title": "Una strada fra i villaggi e Trieste"
+    },
+    {
+      "href": "studi/savrinke/index.html#dopo-la-guerra",
+      "title": "Dopo la guerra, cambiano i confini e le merci"
+    },
+    {
+      "href": "studi/savrinke/index.html#memoria-e-letteratura",
+      "title": "Una vita raccontata, una figura diventata simbolo"
+    }
+  ],
+  "luoghi/servola": [
+    {
+      "href": "studi/servola/index.html#ograda-na-karti",
+      "title": "Ograda sulla carta"
+    },
+    {
+      "href": "studi/servola/index.html#ograda-muro",
+      "title": "Il fondo e il muro progettato"
+    },
+    {
+      "href": "studi/servola/index.html#servola-citta-pianificata",
+      "title": "Dal foglio catastale al rione pianificato"
+    }
+  ],
   "vite/carl-von-ghega": [
     {
       "href": "studi/ferrovia/index.html#traccia-e-cantieri",
@@ -361,6 +455,16 @@ const researchConnections = {
     {
       "href": "studi/budapest/index.html#un-ritratto-in-via-sant-andrea",
       "title": "Due sposi in via St. Andrea"
+    }
+  ],
+  "vite/mario-abram": [
+    {
+      "href": "studi/radio-capodistria/index.html#inizio-delle-trasmissioni",
+      "title": "Un primo segnale, poi il programma regolare"
+    },
+    {
+      "href": "studi/radio-capodistria/index.html#lavoro-archivio",
+      "title": "Il lavoro dietro la voce, e ciò che resta"
     }
   ],
   "luoghi/gimino": [
@@ -593,16 +697,6 @@ const researchConnections = {
       "title": "L’opzione dentro una famiglia"
     }
   ],
-  "luoghi/capodistria": [
-    {
-      "href": "studi/trattati/index.html#londra",
-      "title": "Chi amministrava le due zone?"
-    },
-    {
-      "href": "studi/nomi/index.html#capodistria",
-      "title": "Repertorio dei nomi dei luoghi"
-    }
-  ],
   "luoghi/pisino": [
     {
       "href": "studi/archivi/index.html#catasti-pisino-rovigno",
@@ -776,6 +870,26 @@ const researchPlaceNames = {
     "El Shatt",
     "الشط"
   ]
+};
+const researchStoryPlaceNames = {
+  "gracischie": "Gracischie",
+  "pinguente": "Pinguente",
+  "bainsizza": "Bainsizza",
+  "battuglia": "Battuglia",
+  "biglia": "Biglia",
+  "circhina": "Circhina",
+  "comisa": "Comisa",
+  "idria": "Idria",
+  "lesina-hvar": "Lesina",
+  "lissa": "Lissa",
+  "macarsca": "Macarsca",
+  "maribor": "Marburgo sulla Drava",
+  "rovigno": "Rovigno",
+  "santa-croce-trieste": "Santa Croce",
+  "sebreglie": "Sebreglie",
+  "valmazzinghi": "Valmazzinghi",
+  "verbosca": "Verbosca",
+  "vines": "Vines"
 };
 const researchDocuments = [
   {
@@ -961,13 +1075,206 @@ const researchDocuments = [
 ];
 (() => {
   const bibliography = {
+  "ricerca-8dcaa2fd3f9ea6": {
+    "title": "Trattato di pace fra l’Italia e le Potenze Alleate e Associate (1947), art. 3, punto (vi)",
+    "url": "https://www.gazzettaufficiale.it/eli/gu/1947/12/24/295/so/000/sg/pdf#page=43",
+    "by": "Repubblica Italiana, Gazzetta Ufficiale",
+    "date": "24 dicembre 1947; trattato firmato il 10 febbraio 1947",
+    "origin": "Testo ufficiale del trattato, art. 3(vi), nel supplemento ordinario della Gazzetta Ufficiale n. 295 del 24 dicembre 1947, p. stampata 43 (pagina PDF 43): descrive il confine presso Gorizia e la ferrovia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-22a81274a488e9": {
+    "title": "D.L.C.P.S. 28 novembre 1947, n. 1430",
+    "url": "https://www.gazzettaufficiale.it/eli/gu/1947/12/24/295/so/000/sg/pdf#page=2",
+    "by": "Repubblica Italiana, Gazzetta Ufficiale",
+    "date": "24 dicembre 1947",
+    "origin": "D.L.C.P.S. n. 1430, p. stampata 2 del supplemento: l’art. 1 indica il 16 settembre come data d’entrata in vigore del trattato; l’art. 3 fa decorrere da quel giorno l’efficacia dell’art. 1; l’art. 4 fissa l’entrata in vigore del decreto al 25 dicembre 1947.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-bd3311020c0cf0": {
+    "title": "United Nations Treaty Collection · Treaty of Peace with Italy, registration no. 747",
+    "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028028c6f9",
+    "by": "United Nations Treaty Collection",
+    "date": "1947",
+    "origin": "Scheda ufficiale: trattato firmato il 10 febbraio 1947 ed entrato in vigore il 15 settembre 1947.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-980b5baf67735a": {
+    "title": "Campagnuzza: da villaggio dell’esule a borgo di Gorizia",
+    "url": "https://www.anvgd.it/campagnuzza-da-villaggio-dellesule-a-borgo-di-gorizia/",
+    "by": "ANVGD Gorizia; Centro di Documentazione Multimediale",
+    "date": "5 ottobre 2021",
+    "origin": "Pagina dell’ANVGD Gorizia e del Centro di Documentazione Multimediale sul volume curato da Francesca Santoro e Maria Grazia Ziberna, presentato il 5 ottobre 2021; raccoglie storia, testimonianze e voci degli abitanti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-d30fd78d69341b": {
+    "title": "Christian Massaro, “1947–1969: don Luciano Manzin racconta il Villaggio dell’Esule”",
+    "url": "https://www.cataledit.it/pbfl/borcsanroc.it/editoria/articoli/20210930_213510_id_52.pdf#page=3",
+    "by": "Christian Massaro, BorcSanRoc",
+    "date": "2017",
+    "origin": "BorcSanRoc 29 (2017), p. 3 del PDF: l’autore cita le cronache parrocchiali e data al 19 febbraio 1950 la consegna ufficiale delle chiavi delle prime case.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7fc759365eea03": {
+    "title": "D.P.R. 21 marzo 1956, n. 339: riconoscimento civile della parrocchia della Madonna della Misericordia",
+    "url": "https://www.gazzettaufficiale.it/eli/gu/1956/05/08/112/sg/pdf#page=4",
+    "by": "Repubblica Italiana, Gazzetta Ufficiale",
+    "date": "8 maggio 1956",
+    "origin": "Fonte normativa primaria: il decreto riconosce agli effetti civili l’erezione della parrocchia e riporta gli atti diocesani precedenti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-41ef937dba5941": {
+    "title": "Campagnuzza, storia del villaggio dell’esule di Gorizia",
+    "url": "https://www.anvgd.it/campagnuzza-storia-del-villaggio-dellesule-di-gorizia/",
+    "by": "ANVGD Gorizia; Centro di Documentazione Multimediale",
+    "date": "19 febbraio 2023",
+    "origin": "Presentazione del documentario del 2023, diretto da Giovanni Ziberna e Valeria Baldan per ANVGD Gorizia con il Centro di Documentazione Multimediale; durata 23:48. Il testo di presentazione dichiara come fonte il volume del 2021.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-3d4df328b66c3a": {
+    "title": "Il villaggio dell’esule. Storia della Campagnuzza e della sua chiesa",
+    "url": "https://www.academia.edu/36044255/Il_villaggio_dellesule_storia_della_Campagnuzza_e_della_sua_chiesa",
+    "by": "Diego Kuzmin, Francesca Santoro · Edizioni ANVGD Gorizia",
+    "date": "2007",
+    "origin": "Diego Kuzmin e Francesca Santoro, Edizioni ANVGD Gorizia, 2007. La trascrizione della delibera n. 480-49 è alle pp. 16–18; l’intervista a Bruna Sirotti alle pp. 41–42. Il volume è una ricostruzione editoriale: la delibera originale e i registri nominativi restano da verificare in archivio.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-12fa2647b820a8": {
+    "title": "Gorizia - S. Andrea",
+    "url": "https://www.fondazionecarigo.it/it/22453/002733",
+    "by": "Fondazione Cassa di Risparmio di Gorizia",
+    "date": "Edizione circa 1969",
+    "origin": "Fondazione Carigo, collezione Mischou, inventario 02979: autore catalogato «Anonimo», verso con credito «Vera fotografia Omniafoto Torino», edizione circa 1969. La nota catalografica indica la chiesa visibile e fornisce il termine post quem; non nomina il fotografo e non data il giorno dello scatto.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-697345b29618bd": {
+    "title": "Campagnuzza, storia del villaggio dell’esule di Gorizia",
+    "url": "https://www.youtube.com/watch?v=qqaFlbUe6Ag",
+    "by": "Giovanni Ziberna e Valeria Baldan · ANVGD Gorizia e CDM",
+    "date": "19 febbraio 2023",
+    "origin": "Documentario di Giovanni Ziberna e Valeria Baldan, prodotto da ANVGD Gorizia con il Centro di Documentazione Multimediale, 2023, 23:48. I passaggi a 1:02, 6:43 e 19:31 sono indicati nella videoteca di Tracce di confine; i titoli sono redazionali.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a4b42402cec085": {
+    "title": "L’esodo attraverso gli occhi dei ragazzi di ieri e di oggi",
+    "url": "https://www.anvgd.it/lesodo-attraverso-gli-occhi-dei-ragazzi-di-ieri-e-di-oggi/",
+    "by": "ANVGD, Comitato provinciale di Gorizia",
+    "date": "Progetto scolastico 2023/24",
+    "origin": "La notizia ANVGD colloca l’incontro scolastico alla chiesa e all’oratorio di Campagnuzza, via Pola 20.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-0fb601f5b00575": {
+    "title": "1947–1969: don Luciano Manzin racconta il Villaggio dell’Esule",
+    "url": "https://www.cataledit.it/pbfl/borcsanroc.it/editoria/articoli/20210930_213510_id_52.pdf",
+    "by": "Christian Massaro, Borc San Roc",
+    "date": "2017, n. 29, pp. 20–25",
+    "origin": "Christian Massaro, Borc San Roc, n. 29, 2017, pp. 20–25. Le cronache parrocchiali documentano una cappella provvisoria e riti anteriori alla chiesa attuale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-33c2a0baef8cbd": {
+    "title": "Una sedia per ricordare. Itinerari goriziani nella memoria delle terre della Frontiera adriatica",
+    "url": "https://www.frontiera-adriatica.eu/una-sedia-per-ricordare/",
+    "by": "Progetto Frontiera Adriatica",
+    "date": "s.d.",
+    "origin": "Pagina di un progetto didattico più recente: riferisce 27 edifici e circa 100 famiglie, senza indicare la fonte archivistica del conteggio. Usarla come confronto sulla divulgazione e verificare la provenienza dei numeri prima di trattarli come dati edilizi.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a0e98e678d4ced": {
+    "title": "Archivio Storico",
+    "url": "https://www.diocesigorizia.it/curia/cancelleria/archivio-storico/",
+    "by": "Arcidiocesi di Gorizia",
+    "date": "s.d.",
+    "origin": "L’Arcidiocesi descrive i fondi della Curia, delle parrocchie e della vita diocesana. La pagina non sostituisce la verifica di consultabilità dei singoli atti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-dad582f20a730c": {
+    "title": "Comune di Gorizia. Materiale cartografico (1846–1953). Inventario",
+    "url": "https://archiviodistatogorizia.cultura.gov.it/wp-content/uploads/2021/05/Mater.-cart.-Comune-Gorizia-Inv.pdf#page=9",
+    "by": "Archivio di Stato di Gorizia",
+    "date": "Materiale 1846–1953",
+    "origin": "L’inventario dell’Archivio di Stato descrive, alla busta 66 a–d, una carta del Comune di Gorizia che riporta varianti slovene dei toponimi locali. L’inventario non identifica in quella voce il nome sloveno di Piazza Fiume.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-33a989265f6675": {
+    "title": "Nomi sloveni di vie e quartieri del Comune di Gorizia e denominazioni ufficiali in italiano",
+    "url": "https://www.zskd.eu/wp-content/uploads/2024/04/VodnikGO_IMP_ITA_compressed.pdf#page=30",
+    "by": "Zveza slovenskih kulturnih društev",
+    "date": "s.d.",
+    "origin": "La guida bilingue registra Campagnuzza / Rojce. La denominazione Piazza Fiume / Reški trg è riportata nella scheda fotografica di Erardo Galbi.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9f3ec81c1dce66": {
+    "title": "Elenco delle vie della zona 2: Campagnuzza",
+    "url": "https://comune.gorizia.it/media/files/031007/attachment/ici_acc_terr.pdf#page=11",
+    "by": "Comune di Gorizia",
+    "date": "s.d.",
+    "origin": "Documento pubblicato dal Comune di Gorizia: nella sezione Campagnuzza elenca piazza Fiume e via Pola.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-64ee96cebf61f3": {
+    "title": "Piazza Fiume a Campagnuzza",
+    "url": "https://commons.wikimedia.org/wiki/File:Re%C5%A1ki_trg_Piazza_Fiume_Reka_(Rojce_Campagnuzza_GO).jpg",
+    "by": "Erardo Galbi · Wikimedia Commons",
+    "date": "26 dicembre 2024",
+    "origin": "Erardo Galbi, 26 dicembre 2024. La fotografia mostra la piazza contemporanea; Wikimedia Commons indica la licenza CC BY-SA 4.0.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b7add4b2787104": {
+    "title": "Campagnuzza, storia del villaggio dell’esule di Gorizia",
+    "url": "https://www.youtube.com/watch?v=qqaFlbUe6Ag&t=403s",
+    "by": "Giovanni Ziberna e Valeria Baldan · ANVGD Gorizia e CDM",
+    "date": "2023, 23:48",
+    "origin": "L’estratto a 6:43 parla della vita familiare nei campi profughi; non è un passaggio specifico sul collegio Fabio Filzi.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-489a941878cb79": {
+    "title": "Bilancio di previsione 2025",
+    "url": "https://www.gorizia.aterfvg.it/media/files/A00087/attachment/BilancioPrevisione2025_A.pdf#page=7",
+    "by": "ATER Gorizia",
+    "date": "Bilancio di previsione 2025",
+    "origin": "ATER Gorizia identifica l’ex collegio Filzi in via Pola 5 e descrive l’intervento di demolizione e la successiva realizzazione prevista.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-11b022e6921fa5": {
+    "title": "Gorizia, 12 nuovi alloggi nell’ex Convitto Filzi: al via la demolizione parziale",
+    "url": "https://www.ilgoriziano.it/articolo/gorizia-12-nuovi-alloggi-nellex-convitto-filzi-al-via-la-demolizione-parziale-31-luglio-2026",
+    "by": "F.D. · Il Goriziano",
+    "date": "31 luglio 2026",
+    "origin": "Il Goriziano riferisce che i lavori di abbattimento in via Pola 5 iniziarono il 31 luglio 2026; il termine previsto nell’articolo non certifica lo stato attuale del cantiere.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ec2c9ea2f61cd3": {
+    "title": "The former Filzi boarding school, a training center for young exiles, has been demolished",
+    "url": "https://www.anvgd.it/en/demolito-lex-convitto-filzi-di-gorizia/",
+    "by": "ANVGD",
+    "date": "4 agosto 2026",
+    "origin": "ANVGD colloca l’ex convitto in via Pola 5, descrive l’uso per l’istruzione dei giovani esuli e riferisce l’avvio della demolizione nell’agosto 2026.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-3e837486072777": {
+    "title": "Madonna della Misericordia Gorizia",
+    "url": "https://www.diocesigorizia.it/wd-annuario-enti/decanato-gorizia-713/madonna-della-misericordia-gorizia-235/",
+    "by": "Arcidiocesi di Gorizia",
+    "date": "Consultato il 1 dicembre 2026",
+    "origin": "Annuario ufficiale dell’Arcidiocesi: indirizzo della parrocchia, via Pola 20.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-390cf51266995b": {
+    "title": "Campagnuzza, storia del villaggio dell’esule di Gorizia",
+    "url": "https://www.youtube.com/watch?v=qqaFlbUe6Ag&t=1171s",
+    "by": "Giovanni Ziberna e Valeria Baldan · ANVGD Gorizia e CDM",
+    "date": "2023, 23:48",
+    "origin": "L’estratto dedicato alla chiesa inizia a 19:31 nella videoteca di Tracce di confine. Il minutaggio individua un passaggio, non attesta la durata del brano.",
+    "link": "Apri la fonte"
+  },
   "ricerca-23661aa773e1b6": {
     "title": "Aleksandrinke – življenje v Egiptu in doma",
     "url": "https://www.etno-muzej.si/files/article/1_aleksandrinke_zivljenje_v_egiptu_in_doma1.pdf#page=19",
     "by": "Daša Koprivec · Slovenski etnografski muzej",
     "date": "2006",
     "origin": "Studio etnografico sulle donne emigrate dal Goriziano, sulle occupazioni in Egitto e sui ricordi familiari. Riferisce la ricerca sul campo in paesi come Prvačina e Bilje e distingue balie, bambinaie, governanti, cameriere e accompagnatrici.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-ca7216d56012d6": {
     "title": "Žensko delo in gospodarstvo v migracijskem kontekstu – zgodovinski primeri v luči sedanjosti",
@@ -975,7 +1282,8 @@ const researchDocuments = [
     "by": "Mirjam Milharčič Hladnik · Inštitut za novejšo zgodovino",
     "date": "2015",
     "origin": "Quadro storico del lavoro migrante femminile: colloca le aleksandrinke tra le lavoratrici domestiche e di cura partite dal Goriziano per l’Egitto, e avverte che le cifre complessive sono stime incerte.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-89386eb5646c7f": {
     "title": "Komaj sem čakala, da zrastem in postanem aleksandrinka",
@@ -983,7 +1291,8 @@ const researchDocuments = [
     "by": "Katja Škrlj · in Mirjam Milharčič-Hladnik (a cura di), Krila migracij",
     "date": "2009",
     "origin": "Ricostruzione basata anche sulla testimonianza orale della figlia Ivana Čebron, nata Furlan. Il volume riporta la foto di Alojzija presso la famiglia Lydis, il ricordo dell’anello e il racconto dei due periodi in Egitto.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-a6d7daa1dab84c": {
     "title": "Uradni list Poverjeništva PNOO za Slovensko Primorje · št. 23",
@@ -991,7 +1300,8 @@ const researchDocuments = [
     "by": "Okrajno narodno sodišče v Ajdovščini · Digitalna knjižnica Slovenije",
     "date": "19 febbraio 1947",
     "origin": "Avviso pubblico sul procedimento per dichiarare morto Avgust Čebron. Cita Alojzija come madre, tutrice e residente a Batuje. Non contiene informazioni sul lavoro migrante.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-2e564bb726f2e3": {
     "title": "Digitalna zbirka podatkov in fotografij o aleksandrinkah",
@@ -999,7 +1309,8 @@ const researchDocuments = [
     "by": "Goriški muzej",
     "date": "Consultata nel 2026",
     "origin": "La pagina del museo descrive una raccolta costruita anche su registri asburgici di entrata e uscita (1884–1905), registri egiziani dei decessi e fotografie familiari. La scheda non fornisce un record individuale verificabile per Alojzija.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-2d1a10c95c96bb": {
     "title": "Batuje",
@@ -1015,7 +1326,8 @@ const researchDocuments = [
     "by": "Daša Koprivec · Slovenski etnografski muzej",
     "date": "2008",
     "origin": "Studio basato su ricerca sul campo, materiali scritti, ricordi e patrimonio familiare. Per Marija Koron indica il servizio nella famiglia Douek dal 1934 al 1956, l’età di 32 anni all’arrivo e la sua vita nubile e senza figli.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-c7f726389ccd72": {
     "title": "Komaj sem čakala, da zrastem in postanem aleksandrinka",
@@ -1023,7 +1335,8 @@ const researchDocuments = [
     "by": "Katja Škrlj · in Mirjam Milharčič-Hladnik (a cura di), Krila migracij",
     "date": "2009",
     "origin": "Riporta la testimonianza di Ellis Douek sull’anno d’arrivo 1932, la fotografia con didascalia datata 1934 e il rientro di Marija a Fiume dopo la partenza della famiglia. La differenza fra 1932 e 1934 resta aperta.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-a5f19beae7d865": {
     "title": "Celebrated Middle Eastern Food Writer Claudia Roden Shares Stories and Recipes From Her Kitchen",
@@ -1031,7 +1344,8 @@ const researchDocuments = [
     "by": "Cathy Newman · Smithsonian Magazine",
     "date": "26 gennaio 2017",
     "origin": "Intervista indipendente in cui Roden ricorda la tata slovena della sua infanzia e la lingua italiana parlata con lei. Non riporta il cognome Koron, quindi non basta da sola a identificare la bambinaia.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-8504545c3b06ac": {
     "title": "Felicita Koglot Peric",
@@ -1039,7 +1353,8 @@ const researchDocuments = [
     "by": "Neja Vodopivec · Elektronska zbirka Pisma",
     "date": "Consultata nel 2026",
     "origin": "Il profilo ricostruisce due partenze per l’Egitto, il lavoro come bambinaia, il matrimonio, la nascita della figlia e il rientro definitivo. Si fonda anche sulla corrispondenza conservata dalla famiglia.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-3c59b5e49b3528": {
     "title": "Pismo 362 · Aleksandrija–Bilje",
@@ -1047,7 +1362,8 @@ const researchDocuments = [
     "by": "Felicita Koglot Peric · Archivio Neda Rusjan Bric",
     "date": "18 settembre 1923",
     "origin": "Lettera privata in sloveno, con originale trascritto e facsimile online. È una voce diretta di Felicita e non un quadro generale delle condizioni di lavoro. La raccolta indica licenza CC BY-NC-ND 4.0.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-cb3ba9766e6568": {
     "title": "Ljubezen v pismih: dopisovanje med Felicito Koglot in Francem Pericem: Aleksandrija–Bilje: 1921–1931",
@@ -1055,7 +1371,8 @@ const researchDocuments = [
     "by": "Lara Vončina, Maja Orel e Manca Koren (trascrizione e cura) · Založba Univerze v Novi Gorici",
     "date": "2022",
     "origin": "Edizione critica della corrispondenza tra i coniugi, con studi introduttivi. È una pubblicazione distinta dalle schede digitali, ma attinge allo stesso archivio familiare.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-9bdcbf8d3f2c31": {
     "title": "Družinsko drevo družine Čebron · Krila migracij",
@@ -1063,7 +1380,8 @@ const researchDocuments = [
     "by": "Katja Škrlj · in Mirjam Milharčič-Hladnik (a cura di), Krila migracij",
     "date": "2009",
     "origin": "L’albero familiare pubblicato nel volume data Alojzija Čebron 1887–1958 e la collega al marito Ivan; la narrazione sui viaggi in Egitto è invece riferita dalla figlia Ivana nelle pagine successive.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-dc68d8ce64b41d": {
     "title": "Komaj sem čakala, da zrastem in postanem aleksandrinka · PDF 166",
@@ -1071,7 +1389,8 @@ const researchDocuments = [
     "by": "Katja Škrlj · in Mirjam Milharčič-Hladnik (a cura di), Krila migracij",
     "date": "2009",
     "origin": "Ricostruzione basata anche sulla testimonianza orale della figlia Ivana Čebron, nata Furlan. Il volume riporta la foto di Alojzija presso la famiglia Lydis, il ricordo dell’anello e il racconto dei due periodi in Egitto.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-c8e345c555af47": {
     "title": "Komaj sem čakala, da zrastem in postanem aleksandrinka · PDF 167",
@@ -1079,7 +1398,8 @@ const researchDocuments = [
     "by": "Katja Škrlj · in Mirjam Milharčič-Hladnik (a cura di), Krila migracij",
     "date": "2009",
     "origin": "Ricostruzione basata anche sulla testimonianza orale della figlia Ivana Čebron, nata Furlan. Il volume riporta la foto di Alojzija presso la famiglia Lydis, il ricordo dell’anello e il racconto dei due periodi in Egitto.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-52cbd778226cbd": {
     "title": "The Refugee Experience of the Population of the Banjšice Plateau in 1917 and 1918",
@@ -1359,7 +1679,8 @@ const researchDocuments = [
     "by": "Organizzazione internazionale per i rifugiati (IRO)",
     "date": "25 luglio 1951",
     "origin": "Modulo di Bagnoli, numero di serie 178901. A p. 215 del volume di Facchinetti (p. 214 del PDF) si leggono le generalità della madre, la data di certificazione e la riga del figlio. La tavola riproduce anche il visto canadese.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-5b29ce7ca73686": {
     "title": "Ave Maria Bavcevich in Vodopia · …And Tears Wet Their Roots",
@@ -1367,7 +1688,8 @@ const researchDocuments = [
     "by": "Ave Maria Bavcevich Vodopia · Viviana Facchinetti",
     "date": "Intervista del 2004, edizione inglese del 2023",
     "origin": "Intervista raccolta in Canada nell’aprile–maggio 2004. Alle pp. 212–214 dell’edizione inglese (PDF pp. 211–213) si alternano la narrazione di Facchinetti e la voce di Ave sul viaggio, sul lavoro e sulla lingua di casa.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-5887005190e0c3": {
     "title": "Anna Salen · Bremerhaven–Halifax",
@@ -1375,7 +1697,8 @@ const researchDocuments = [
     "by": "Museo canadese dell’immigrazione al Pier 21",
     "date": "8 febbraio 1952",
     "origin": "La banca dati navale di Halifax registra uno scalo della Anna Salen l’8 febbraio 1952, provenienza Bremerhaven. I campi pubblicati identificano il viaggio della nave e la compagnia. Mancano i nomi dei passeggeri.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-540bb522ed5934": {
     "title": "Postwar Immigration through Pier 21",
@@ -1383,7 +1706,8 @@ const researchDocuments = [
     "by": "Jan Raska · Museo canadese dell’immigrazione al Pier 21",
     "date": "26 ottobre 2020",
     "origin": "Nella sezione sul dopoguerra lo storico spiega perché la domanda canadese di manodopera influì sulla selezione dei profughi europei. È il contesto per leggere il racconto sul lavoro in ferrovia.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-c973305487fa42": {
     "title": "Biglietto di passaggio · Saturnia · n. 1036210",
@@ -1391,7 +1715,8 @@ const researchDocuments = [
     "by": "Italia, Società per Azioni di Navigazione",
     "date": "Marzo 1957",
     "origin": "Copia del passeggero, riprodotta a p. 193 (PDF p. 192). Si leggono il n. 1036210, la tratta Trieste–Halifax, la data prevista di partenza, quattro righe di tariffa e la classe turistica. CIME compare fra i dati dell’intermediario e del pagamento.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-18b7dee5e9a8aa": {
     "title": "Saturnia · Trieste–Halifax · 21 mars 1957",
@@ -1399,7 +1724,8 @@ const researchDocuments = [
     "by": "Museo canadese dell’immigrazione al Pier 21, edizione francese",
     "date": "21 marzo 1957",
     "origin": "La scheda della nave registra il 21 marzo e 1.248 passeggeri. Nell’itinerario compaiono Trieste e Halifax. Il totale vale per la scheda della traversata e non indica quanti viaggiatori fossero istriani.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-795b7ea7347c43": {
     "title": "Giovanni and Aurelia Riosa · …And Tears Wet Their Roots",
@@ -1407,7 +1733,8 @@ const researchDocuments = [
     "by": "Aurelia Gorella Riosa · Giovanni Riosa · Viviana Facchinetti",
     "date": "Intervista del 2004, edizione inglese del 2023",
     "origin": "Intervista di coppia, raccolta in Canada nell’aprile–maggio 2004. Edizione inglese, pp. 192–195 (PDF pp. 191–194). Il brano sulla cucina nel campo e quello sul lavoro domestico in Canada sono attribuiti ad Aurelia.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-5ab30b1bc7b649": {
     "title": "L’emigrazione da Trieste nel dopoguerra",
@@ -1415,7 +1742,8 @@ const researchDocuments = [
     "by": "Piero Purini · Annales",
     "date": "1997",
     "origin": "Studio storico, pp. 251–262, in particolare pp. 252–253. Purini ricostruisce il ruolo del CIME a Trieste e mostra i limiti delle statistiche che raggruppano lavoratori e familiari. Digitalna knjižnica Slovenije, URN:NBN:SI:DOC-D8LCMG6U.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-7513bccca251b2": {
     "title": "From Istria to Australia: an immigration story",
@@ -1423,7 +1751,8 @@ const researchDocuments = [
     "by": "Museo marittimo nazionale australiano",
     "date": "Viaggio del 1956–1957, opere del 2001–2004",
     "origin": "Mostra digitale, sezioni «Imagined farewell», «Udine Hostel, Italy» e «Departure from Genoa». Il museo ricostruisce la vicenda dai lavori dell’artista e dalle sue parole. Qui l’imbarco è datato 19 luglio 1957. La mostra online non indica una data di pubblicazione.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-c920525c06e241": {
     "title": "Lloyd Triestino Ticket",
@@ -1431,7 +1760,8 @@ const researchDocuments = [
     "by": "Gina Sinozich · Museo marittimo nazionale australiano",
     "date": "2003",
     "origin": "Olio su tavola, dono dell’artista. La scheda riconduce i quattro nomi dipinti a Eugen, Giorgina e ai figli Vladimiro (Michael) ed Eugenia (Jenny). È la descrizione museale di un’opera realizzata 46 anni dopo il viaggio.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-31d2b544faa597": {
     "title": "We Arrive in Melbourne",
@@ -1439,7 +1769,8 @@ const researchDocuments = [
     "by": "Gina Sinozich · Museo marittimo nazionale australiano",
     "date": "2003",
     "origin": "La scheda di quest’altro dipinto indica il 19 giugno per la partenza e il 16 agosto 1957 per l’arrivo a Melbourne. Il primo mese differisce da quello indicato nella mostra dello stesso museo.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-accd1b473866a0": {
     "title": "Recently released records · July 2021 · D4879",
@@ -1447,7 +1778,8 @@ const researchDocuments = [
     "by": "Archivi nazionali australiani",
     "date": "Luglio 2021",
     "origin": "Elenco di pubblicazione, PDF p. 50. La voce D4879, NEPTUNIA 16 AUGUST 1957 MIGNONE F, descrive il fascicolo di Francesco Mignone. È un riscontro indipendente per la nave a Melbourne. In questa ricerca è stata letta la voce d’inventario.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-ca1c7c2ccdb349": {
     "title": "So much Sky. Bonegilla Migrant Camp",
@@ -1455,7 +1787,8 @@ const researchDocuments = [
     "by": "Virginia Macleod · Gina Sinozich · Phanfare",
     "date": "Intervista del 18 agosto 2006, estratto pubblicato nel 2009",
     "origin": "Phanfare, n. 238, p. 12, nota 4 (PDF p. 14). Macleod pubblica un estratto dell’intervista che fece a Gina al Casula Powerhouse Arts Centre il 18 agosto 2006. Il passo riguarda il latte disponibile per i bambini all’arrivo a Bonegilla.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-911c0cca683690": {
     "title": "Ricordiamoli · Ave Maria Vodopia",
@@ -1463,7 +1796,8 @@ const researchDocuments = [
     "by": "Club Giuliano-Dalmato di Toronto · El Boletin",
     "date": "Settembre 2015",
     "origin": "Necrologio della comunità, n. 163, p. 14. Nomina il marito Natale e il figlio Dario, attribuisce ad Ave l’idea della trapunta e ricorda che partecipò alla cucitura. Copia digitale presso l’Università di Guelph.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-6ac706a4405133": {
     "title": "I Giuliano-Dalmati in Canada",
@@ -1471,7 +1805,8 @@ const researchDocuments = [
     "by": "Konrad Eisenbichler · Italian Canadiana",
     "date": "1993",
     "origin": "Vol. 9, pp. 31–45. Alle pp. 31–33 l’autore descrive le interviste del 1992 ai dirigenti del club di Toronto e ricostruisce la nascita dell’associazione nel 1967. Il campione dà voce a chi partecipava alla vita del club.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-77beed0a972b2a": {
     "title": "Anna Salen 1953 in Bremerhaven",
@@ -1487,7 +1822,8 @@ const researchDocuments = [
     "by": "Jan Raska · Museo canadese dell’immigrazione al Pier 21",
     "date": "23 ottobre 2020",
     "origin": "Nella sezione «Evolution of Official Records of Immigration Over Time», lo storico del museo spiega che i fascicoli canadesi d’immigrazione successivi al 1935 sono conservati dal dipartimento federale competente. È una guida per individuare l’atto d’ingresso individuale.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-368bc4a0e0ef7b": {
     "title": "Guida per l’entroterra del Comune città di Capodistria",
@@ -1495,7 +1831,8 @@ const researchDocuments = [
     "by": "Comune città di Capodistria",
     "date": "2015, data del PDF",
     "origin": "La scheda 14, «Šmarje, Gažon, Pomjan», p. 39 del PDF, identifica Monte di Capodistria come nome di Šmarje sulle carte antiche. Il 2015 è l’anno di creazione del PDF.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-bb97dca0807c25": {
     "title": "Arrival at Bonegilla migrant camp, Victoria",
@@ -1503,7 +1840,8 @@ const researchDocuments = [
     "by": "Gina Sinozich · Australian War Memorial",
     "date": "Febbraio 2006",
     "origin": "Dipinto, inv. AWM2020.247.17. L’artista dispone quattro figure davanti a file di baracche numerate. La valigia a destra porta la data 16.8.1957. L’opera appartiene a un altro momento del suo lavoro rispetto al biglietto dipinto nel 2003.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-9308aae06ebbc8": {
     "title": "Neprežaljeni zavičaj",
@@ -1511,7 +1849,8 @@ const researchDocuments = [
     "by": "Barbara Buršić · Hrvatska matica iseljenika",
     "date": "Giugno 2021",
     "origin": "Matica, giugno 2021, p. 64. Il profilo commemorativo usa Soldatić per il cognome di nascita e Jesenovik per il paese. Colloca la giovinezza a Fiume, la partenza nel 1957 e la morte in Australia nel 2020.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-2113c75b59f2bb": {
     "title": "Donacija Gine Sinozich Muzeju",
@@ -1519,7 +1858,8 @@ const researchDocuments = [
     "by": "Museo marittimo e storico del Litorale croato di Fiume",
     "date": "Maggio 2018",
     "origin": "Il museo di Fiume annuncia la donazione di 24 opere nel maggio 2018 per la sua collezione sull’emigrazione. Chiama Paroni, presso Šušnjevica, la località d’origine della pittrice.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-67d0af7ad36b3a": {
     "title": "Jesenovik, Jessenovich – Iessenoviza (Sucodru)",
@@ -1527,6 +1867,103 @@ const researchDocuments = [
     "by": "IstriaNet · Institut Adriatique de Sušak",
     "date": "Censimento del 1945, volume del 1946, tabella online del 2010 aggiornata nel 2024",
     "origin": "Tavola pubblicata da IstriaNet sulla base del Cadastre national de l’Istrie del 1946, pp. 208–209 secondo la scheda. Sotto Jesenovik la tabella elenca a Paroni due famiglie Soldatić, con le varianti Soldati e Soldatich. I soli cognomi non identificano la famiglia di Gina.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-752fdd7fe5e107": {
+    "title": "Šavrinka, Šavrini in Šavrinija v etnografiji in literaturi",
+    "url": "https://srl.si/sql_pdf/SRL_2012_3_21.pdf",
+    "by": "Špela Ledinek Lozej e Nataša Rogelja",
+    "date": "2012 · Slavistična revija 60/3, pp. 537–560",
+    "origin": "Špela Ledinek Lozej e Nataša Rogelja, Slavistična revija 60/3 (2012), pp. 537–560. Ricostruzione etnografica della biografia e della rotta, con interviste a Marija (1994–1996) citate nella nota 4; fonte principale per date, lavoro e famiglia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9969b9f91b4539": {
+    "title": "Šavrinkas: Women work migrations in the first half of the 20th century in Istria and the popularization of Šavrinkas today",
+    "url": "https://razstave-isim.zrc-sazu.si/en/galleries/show/14/%C5%A0AVRINKAS",
+    "by": "ZRC SAZU, Inštitut za slovensko izseljenstvo in migracije",
+    "date": "s.d.",
+    "origin": "Galleria documentaria dell’Istituto per la migrazione slovena, ZRC SAZU: conferma che il percorso fotografico si basa su ricerca e documentazione della rotta circolare di Marija tra Gračišče, i villaggi attorno a Buzet e Trieste.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-37e9dac48c3b46": {
+    "title": "Marija Franca in njene Šavrinske zgodbe",
+    "url": "https://arts.units.it/retrieve/e2913fdc-fb4c-f688-e053-3705fe0a67e0/zbornik_18%20%281%29.pdf#page=173",
+    "by": "Karin Radovič, Università degli Studi di Udine",
+    "date": "2018 · Slovenistika in slavistika v zamejstvu",
+    "origin": "Karin Radovič, saggio interpretativo del 2018 di una parente di Franca; controlla la data di nascita, il primo viaggio, il matrimonio, i quattro figli e le tre raccolte. Non sostituisce un registro civile o il testo integrale dei libri.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1acba61c641ab9": {
+    "title": "Kako je nastajal roman Šavrinke",
+    "url": "https://arhiv.acs.si/publikacije/Znamenja_trajnosti.pdf#page=19",
+    "by": "Marjan Tomšič",
+    "date": "2013 · Znamenja trajnosti, pp. 21–26",
+    "origin": "Marjan Tomšič, Znamenja trajnosti (2013), pp. 21–26. Resoconto dell’autore sul soggiorno presso Marija e sulla genesi del romanzo, utile per distinguere l’ispirazione letteraria dalla biografia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-781fc964c4c05c": {
+    "title": "The Šavrinka as a person and as a symbol",
+    "url": "https://www.etno-muzej.si/en/node/2125",
+    "by": "Nataša Rogelja e Špela Ledinek",
+    "date": "1997 · Etnolog 7, pp. 131–145",
+    "origin": "Nataša Rogelja e Špela Ledinek, Etnolog 7 (1997), pp. 131–145. Studio etnografico sulla tratta delle uova dall’ultimo scorcio del XIX secolo alla Seconda guerra mondiale e sulla trasformazione successiva della venditrice storica in simbolo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6e608f1661f685": {
+    "title": "Šavrinske zgodbe",
+    "url": "https://plus-legacy.cobiss.net/cobiss/si/sl/bib/search?c=su%3D%C5%A0avrinke&db=sikpir&r1=0",
+    "by": "COBISS Plus · Mestna knjižnica Piran",
+    "date": "1990–1995 · edizioni catalogate",
+    "origin": "Catalogo COBISS della Biblioteca civica di Pirano per le tre raccolte di Marija Franca (1990, 1992 e 1995). Riferimento bibliografico alle fonti autobiografiche, non testo digitalizzato.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c8090d68775d9e": {
+    "title": "Archivio di Stato di Trieste, Catasto franceschino, 689 a 01: Mappa catastale del Comune di Servola, foglio I",
+    "url": "https://a4view.archiviodistatotrieste.it/patrimonio/7ba4a599-30c9-411a-92f0-c36670e001ff/689-a-01-mappa-catastale-del-comune-di-servola-foglio-i-1822-sec-xix-seconda-meta",
+    "by": "Archivio di Stato di Trieste",
+    "date": "Estremo remoto 1822; il catalogo estende la datazione alla seconda metà del XIX secolo",
+    "origin": "Scheda e visualizzatore ufficiali. Un foglio, mappa censuaria originale, lingua italiana, scala 1:1440, con legenda. Il catalogo non indica un autore individuale. La riproduzione è consultabile sul sito dell’archivio; non viene incorporata perché la pagina dichiara protette le riproduzioni dei documenti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9c09b417970367": {
+    "title": "Mariacarla Triadan, Catasto Franceschino – Elaborati catastali, parte seconda, inventario 89 B II, p. 17",
+    "url": "https://archiviodistatotrieste.it/wp-content/uploads/patrimonio/inventari/89BII_Catasto-franceschino-Elaborati-p.II_.pdf#page=31",
+    "by": "Mariacarla Triadan; Archivio di Stato di Trieste",
+    "date": "1999; unità 1043, documenti dal 1822",
+    "origin": "L’inventario elenca a Servola, G.T. 22 e V.G. 621, l’unità 1043: descrizione dei confini con disegno allegato (1822–23), protocolli delle particelle di terreni ed edifici e elenco alfabetico dei proprietari (1823–37). È la descrizione dell’unità, non la lettura del suo contenuto.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6e2b398ed019cf": {
+    "title": "Archivio di Stato di Trieste, Ufficio tavolare, inventario 47: Copia del protocollo di impianto catastale, N – Servola, busta 1293, fascicolo 1594",
+    "url": "https://archiviodistatotrieste.it/wp-content/uploads/patrimonio/inventari/47_Ufficio-tavolare-1773-1945.pdf#page=126",
+    "by": "Pierpaolo Dorsi; Archivio di Stato di Trieste",
+    "date": "1983; unità archivistica datata 1823",
+    "origin": "L’inventario 47, p. 116, descrive il fascicolo come copia del protocollo d’impianto catastale di Servola, con rubrica e descrizione dei confini della villa. Il registro va consultato per verificare numeri e intestazioni.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a25b9313f5fb28": {
+    "title": "Archivio di Stato di Trieste, Inventario n. 37, voce 1054: Fondo in Servola detto “ograda”",
+    "url": "https://archiviodistatotrieste.it/wp-content/uploads/patrimonio/inventari/37_Direzione-delle-fabbriche_Archivio-Piani.pdf#page=107",
+    "by": "Archivio di Stato di Trieste",
+    "date": "1846; protocollo 383/1846",
+    "origin": "La voce d’inventario descrive un fondo a Servola detto «ograda», proprietà della mensa vescovile, e un progetto per muro di cinta; indica un pezzo. È una descrizione archivistica del progetto, non una verifica della sua esecuzione o della corrispondenza con la particella 1822.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a97f44e551e346": {
+    "title": "Comune di Trieste, Piano Regolatore Generale Comunale, PO3 Schede progetto, agosto 2024, Servola – Centro di Quartiere di via Valmaura",
+    "url": "https://urbanistica.online.trieste.it/wp-content/uploads/2024/11/PO3_SCHEDE_PROGETTO_agosto2024.pdf#page=48",
+    "by": "Comune di Trieste, Dipartimento Territorio, Economia, Ambiente e Mobilità",
+    "date": "Agosto 2024; Servola, p. 47",
+    "origin": "La tavola riporta lo stato di fatto da C.T.R. e la zonizzazione per Servola; nelle pagine successive il piano tratta l’area di riqualificazione e riconversione dell’ex Ferriera. Estratti e perimetri servono al quadro urbanistico e non costituiscono un overlay catastale con il foglio del 1822.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-cf13d47a4b498e": {
+    "title": "Comune di Trieste, Settima Circoscrizione, Progetto Scintille: Masterplan del rione Valmaura-Giarizzole",
+    "url": "https://settimacircoscrizione.comune.trieste.it/page/9/",
+    "by": "Comune di Trieste, Settima Circoscrizione",
+    "date": "2 luglio 2025",
+    "origin": "L’avviso annuncia un percorso per definire gli indirizzi del Masterplan di Valmaura-Giarizzole e invita residenti di Valmaura, Giarizzole, Poggi Sant’Anna e Servola a partecipare. Documenta l’iniziativa annunciata, non la sua conclusione o la continuità di un fondo storico.",
     "link": "Apri la fonte"
   },
   "ricerca-91bc0a5106a2e6": {
@@ -1535,7 +1972,8 @@ const researchDocuments = [
     "by": "Archiv občine Borovnica, trascrizione di un opuscolo contemporaneo",
     "date": "1857",
     "origin": "Il memoriale descrive il tracciato Lubiana–Trieste, attribuisce la direzione immediata della tracciatura a Carl Ghega e ripartisce gli appalti del sottofondo fra diverse imprese. La pagina è una trascrizione, non un facsimile completo.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-365158b474cfc4": {
     "title": "Trieste, il suo porto e la ferrovia meridionale: 160 anni (1857–2017)",
@@ -1543,7 +1981,8 @@ const researchDocuments = [
     "by": "Comune di Trieste; FERSTORIA e Archivio di Stato di Trieste",
     "date": "Scheda della mostra del 2017",
     "origin": "La scheda comunale data al 27 luglio 1857 l’inaugurazione solenne della ferrovia Vienna–Trieste e segnala documenti esposti provenienti dall’Archivio di Stato.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-431f062ff1fe12": {
     "title": "Am Tage der Eröffnung der Eisenbahn von Wien nach Triest",
@@ -1551,7 +1990,8 @@ const researchDocuments = [
     "by": "Österreichischer Lloyd",
     "date": "1857",
     "origin": "Catalogo ÖNB di un album pubblicato a Trieste nel 1857. Il titolo documenta la giornata d’inaugurazione; la scheda indica ÖNB come titolare dei diritti, ma non specifica una licenza di riuso.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-c888f3f9b98bee": {
     "title": "Eröffnung der Eisenbahn Wien–Triest",
@@ -1559,7 +1999,8 @@ const researchDocuments = [
     "by": "Österreichischer Lloyd; Ferdinand Laufberger",
     "date": "1857",
     "origin": "Il Technisches Museum Wien cataloga il frontespizio dell’album Viribus unitis: un viaggio da Vienna via Semmering a Trieste e i collegamenti marittimi del Lloyd. Il catalogo descrive l’oggetto, non concede diritti di riuso.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-99a906b4304fbd": {
     "title": "Bau der Semmeringbahn",
@@ -1567,7 +2008,8 @@ const researchDocuments = [
     "by": "Ferdinand Tallachini; litografie di Imre Benkert",
     "date": "1854",
     "origin": "Il Technisches Museum Wien descrive quattordici vedute del cantiere del Semmering, comprese operaie e operai senza nome presso viadotti e cave. È una prova visiva del lavoro sul Semmering, non del cantiere carsico della tratta per Trieste.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-f5d0ea9d825711": {
     "title": "Compagnie ferroviarie austriache, 1865–1918",
@@ -1575,7 +2017,8 @@ const researchDocuments = [
     "by": "Archivio di Stato di Trieste",
     "date": "Guida aggiornata al 31 dicembre 2022",
     "origin": "La guida descrive il fondo delle compagnie ferroviarie austriache e gli atti delle direzioni triestine della Ferrovia Meridionale e della Ferrovia statale austriaca. La consistenza descritta è 54 buste; la guida non è un ruolo del personale.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-72695746d6cb0c": {
     "title": "Compagnie ferroviarie austriache · serie progetti",
@@ -1583,7 +2026,8 @@ const researchDocuments = [
     "by": "Archivio di Stato di Trieste",
     "date": "Inventario online, serie schedata nel 2020",
     "origin": "L’Archivio dichiara che la serie dei progetti è consultabile solo dopo un contatto telefonico preliminare. La segnalo come pista archivistica: non ho consultato i disegni né individuato qui fascicoli nominativi.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-87cb23aa80f941": {
     "title": "Železničar, letnik I, št. 2",
@@ -1591,7 +2035,8 @@ const researchDocuments = [
     "by": "Glasilo slovenskih železniških nastavljencev",
     "date": "15 marzo 1908; assemblea del 7 marzo",
     "origin": "La risoluzione degli impiegati delle ferrovie statali a Trieste chiede alloggi, un supplemento del 10% per le linee verso Podbrdo e Parenzo e quote di affitto differenziate. Il giornale riferisce anche l’intervento di Kopač e il termine del 1 aprile fissato al ministero.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-2ebc2d0f4e75b6": {
     "title": "Edinost, št. 134, stran VIII",
@@ -1599,7 +2044,8 @@ const researchDocuments = [
     "by": "Edinost, glasilo slovenskega političnega društva tržaške okolice",
     "date": "15 maggio 1910",
     "origin": "La pagina VIII stampa separatamente gli orari della ferrovia statale e della Južna železnica. Per quest’ultima elenca alle 7.55 un espresso da Trieste verso Lubiana, Vienna, Fiume, Zagabria e Budapest.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-2b8540308b2ad3": {
     "title": "Vozni red, veljaven od 1. maja 1914",
@@ -1607,7 +2053,8 @@ const researchDocuments = [
     "by": "Mestna knjižnica Ljubljana; Železniški muzej Slovenskih železnic",
     "date": "1 maggio 1914–1 maggio 1915",
     "origin": "La scheda del portale Kamra indica un orario della Ferrovia Meridionale valido dal 1 maggio 1914 al 1 maggio 1915 e lo collega al Museo ferroviario sloveno. Per l’orario trascritto qui uso invece il numero di Edinost del 1910, consultato pagina per pagina.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-1c997918dedfed": {
     "title": "Železničar, letnik VI, št. 20",
@@ -1615,7 +2062,8 @@ const researchDocuments = [
     "by": "Glasilo slovenskih železniških nastavljencev",
     "date": "15 ottobre 1913; riunione del 10 ottobre",
     "origin": "L’articolo Impozantna manifestacija tržaških železničarjev riferisce della riunione dei lavoratori della Ferrovia Meridionale, identifica il presidente della sezione solo come Bahun e dice che quasi tutte le richieste furono accolte. Il nome proprio non compare.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-9403fa05f0471a": {
     "title": "Železničar, letnik VI, št. 20 · naslovnica",
@@ -1623,7 +2071,8 @@ const researchDocuments = [
     "by": "Glasilo slovenskih železniških nastavljencev",
     "date": "15 ottobre 1913",
     "origin": "La gerenza del numero nomina Josip Kopač come editore e redattore responsabile.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-104dbfa423821b": {
     "title": "Bahun, Andrej (1874–1957)",
@@ -1631,7 +2080,8 @@ const researchDocuments = [
     "by": "Bernard Špacapan · Slovenska biografija · SAZU / ZRC",
     "date": "2013, voce dal Primorski slovenski biografski leksikon",
     "origin": "Il profilo documenta nascita, lavori giovanili, occupazione ferroviaria a Maribor e Trieste, attività sindacale e ricordi autobiografici di Bahun. Registra il lavoro a Trieste dal 1901 al gennaio 1919.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-ea41967ca91265": {
     "title": "Naprej, št. 113",
@@ -1639,7 +2089,8 @@ const researchDocuments = [
     "by": "Naprej, glasilo JSDS",
     "date": "19 luglio 1919; notizia da Trieste del 18 luglio",
     "origin": "Il giornale riferisce che i ferrovieri italiani avrebbero aderito allo sciopero generale proclamato per il 20–21 luglio e prevede che a Trieste lo sciopero sarebbe stato generale. È una notizia sull’adesione annunciata, non un registro dell’effettivo servizio interrotto.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-95bd672f8a611c": {
     "title": "Carl Ritter von Ghega",
@@ -1647,7 +2098,8 @@ const researchDocuments = [
     "by": "ÖBB-Konzern",
     "date": "Scheda biografica istituzionale, senza data",
     "origin": "La biografia dell’impresa ferroviaria data la vita di Ghega al 1802–1860, ricorda gli studi a Padova e la nomina del 1842 alla pianificazione complessiva della ferrovia statale meridionale; colloca nel 1855–1857 il completamento della tratta Lubiana–Trieste.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-fc5da4c256ab56": {
     "title": "Dolenjski list, št. 18–19 (1551–1552)",
@@ -1655,7 +2107,8 @@ const researchDocuments = [
     "by": "Dolenjski list",
     "date": "10 maggio 1979",
     "origin": "La pagina PDF 4 ricorda Josip Kopač: nascita nel 1863 a Kandija, formazione scolastica, impiego ferroviario, licenziamento per l’attività operaia, lavoro per il sindacato ferroviario e 58 comizi nel periodo elettorale descritto.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-094a3b984c7965": {
     "title": "Ustanovitev socialdemokratskega tajništva leta 1905 v Trstu",
@@ -1663,7 +2116,8 @@ const researchDocuments = [
     "by": "Miroslav Stiplovšek · Annales 5",
     "date": "1994, pp. 227–240",
     "origin": "Lo studio ricostruisce la formazione del segretariato sindacale a Trieste nel 1905 e riferisce che le organizzazioni ferroviarie proposero Josip Kopač alla guida.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-99279029f8cdd8": {
     "title": "Ospedale psichiatrico di Gorizia",
@@ -1671,7 +2125,8 @@ const researchDocuments = [
     "by": "SIUSA · Sistema informativo unificato per le soprintendenze archivistiche",
     "date": "Scheda archivistica",
     "origin": "La scheda colloca l’apertura dell’ospedale il 17 luglio 1933, descrive il complesso e l’archivio e ricostruisce la direzione di Basaglia e la trasformazione istituzionale. È una descrizione archivistica, non un registro nominativo dei ricoverati.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-ad0d05e35e502b": {
     "title": "Biografie · Archivio Basaglia",
@@ -1679,7 +2134,8 @@ const researchDocuments = [
     "by": "Archivio Basaglia",
     "date": "Ricostruzione storica online",
     "origin": "La pagina stima circa 550 ricoverati nel dopoguerra e circa 150 con nazionalità jugoslava, rimasti in Italia nel quadro delle riparazioni e descritti come inamovibili. La stima e la formulazione sono attribuite alla pagina; non viene fornita una lista di nomi o lingue.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-9527949d7f4e6b": {
     "title": "Il Picchio · Organo dei degenti dell’Ospedale Psich. Provinciale · Anno I, numero 1",
@@ -1687,7 +2143,8 @@ const researchDocuments = [
     "by": "Redazione de Il Picchio · riproduzione nell’Istituto Giuliano",
     "date": "7 agosto 1962 (data stampata nel numero; repertorio: 1 agosto)",
     "origin": "PDF p. 16; la riproduzione reca la paginazione interna 14. Il numero si intitola Il Picchio e invita i ricoverati, uomini e donne, a scrivere anche critiche e suggerimenti. La scheda bibliografica nello stesso PDF dà il 1 agosto, mentre la testata del facsimile reca 7 agosto: la discrepanza resta esplicita.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-4c477ecbb24fe9": {
     "title": "The Gorizia experiment: The genesis of therapeutic practices in Basaglia’s psychiatric community (1962–68)",
@@ -1695,7 +2152,8 @@ const researchDocuments = [
     "by": "Marica Setaro",
     "date": "2024",
     "origin": "Capitolo in Doing Psychiatry in Postwar Europe, pp. 70–75: ricostruisce la comunità del 1964, le differenze tra reparti, le donne del reparto D nel numero 38–39 de Il Picchio (1965), p. 19, le assemblee del 1966 e l’assenza dei relativi verbali nell’archivio ospedaliero.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-04612efe4e9767": {
     "title": "La cooperativa",
@@ -1703,7 +2161,8 @@ const researchDocuments = [
     "by": "Cooperativa Lavoratori Uniti Franco Basaglia",
     "date": "Ricostruzione storica della cooperativa",
     "origin": "La CLU attribuisce a Sedmak il sostegno alle richieste di sicurezza e la prima presidenza. La stessa pagina lo ricorda come volontario dal 1964; la data è mantenuta distinta dall’assunzione documentata dalla voce biografica slovena.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-049d08758eb984": {
     "title": "Verbale assemblea nascita della cooperativa",
@@ -1711,7 +2170,8 @@ const researchDocuments = [
     "by": "Cooperativa Lavoratori Uniti Franco Basaglia",
     "date": "1972 · scansione di una pagina",
     "origin": "Verbale riprodotto come scansione di una pagina nell’archivio di documenti storici della CLU. Il testo non è disponibile come trascrizione ricercabile; perciò date e contenuti sono qui attribuiti alla ricostruzione storica della cooperativa.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-01c5ea798c65bf": {
     "title": "Documenti storici",
@@ -1719,7 +2179,8 @@ const researchDocuments = [
     "by": "Cooperativa Lavoratori Uniti Franco Basaglia",
     "date": "Repertorio archivistico online",
     "origin": "Il repertorio elenca il verbale della nascita, la risoluzione provinciale del 27 settembre 1973 sul primo appalto e la lettera di protesta dei lavoratori del 13 novembre 1973. I titoli attestano l’esistenza dei documenti; la lettera non è qui citata come trascrizione integrale.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-0134c3a96b1bd2": {
     "title": "Danilo Sedmak",
@@ -1727,7 +2188,8 @@ const researchDocuments = [
     "by": "Slovenska biografija",
     "date": "Voce biografica",
     "origin": "La voce riporta le date di vita, la nascita a Križ, la formazione, il lavoro a Trieste tra il 1968 e il 1979, le pubblicazioni in sloveno e il servizio per la comunità slovena.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-8260efb5ae0a5f": {
     "title": "Il gran teatro di Marco Cavallo",
@@ -1735,7 +2197,8 @@ const researchDocuments = [
     "by": "Giuliano Scabia · Sipario, n. 323",
     "date": "Aprile 1973",
     "origin": "PDF p. 1, sezione sul progetto: nomina Vittorio Basaglia come pittore e scultore e descrive la proposta di costruire oggetti grandi di cartapesta con i ricoverati.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-25c6d680634751": {
     "title": "Marco Cavallo arriva in città",
@@ -1743,7 +2206,8 @@ const researchDocuments = [
     "by": "Ministero della cultura · Carte da legare",
     "date": "Scheda di approfondimento archivistico",
     "origin": "La scheda descrive il Laboratorio P, gli oggetti costruiti con i ricoverati, i testi collocati nel ventre del cavallo e la processione pubblica. È una ricostruzione istituzionale del Ministero della cultura.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-de68efbed876b3": {
     "title": "LEGGE 14 febbraio 1904, n. 36. Riguardante disposizioni sui manicomi e sugli alienati.",
@@ -1751,7 +2215,8 @@ const researchDocuments = [
     "by": "Repubblica italiana · Gazzetta Ufficiale",
     "date": "Pubblicata il 22 febbraio 1904 · in vigore dall’8 marzo",
     "origin": "La scheda ufficiale riporta il titolo storico dell’atto e la data di entrata in vigore. L’articolo 11 della legge 180 del 1978 specifica le disposizioni di questa legge che furono abrogate.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-961d65780968ee": {
     "title": "LEGGE 18 marzo 1968, n. 431. Provvidenze per l'assistenza psichiatrica.",
@@ -1759,7 +2224,8 @@ const researchDocuments = [
     "by": "Repubblica italiana · Gazzetta Ufficiale",
     "date": "20 aprile 1968",
     "origin": "Legge Mariotti; l’articolo 4 disciplina il ricovero volontario. Il testo integrale ufficiale permette di distinguere l’apertura di questa via dall’abolizione dell’ospedale psichiatrico, che la legge non dispone.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-d1810d04a8479b": {
     "title": "LEGGE 13 maggio 1978, n. 180. Accertamenti e trattamenti sanitari volontari e obbligatori.",
@@ -1767,7 +2233,8 @@ const researchDocuments = [
     "by": "Repubblica italiana · Gazzetta Ufficiale",
     "date": "Pubblicata il 16 maggio 1978",
     "origin": "Testo ufficiale della legge: art. 1 rende volontari gli accertamenti e i trattamenti come regola e impone di rispettare dignità e diritti nei casi obbligatori; art. 11 abroga disposizioni specificate della legge 36/1904 e regola il passaggio al nuovo ordinamento sanitario.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-289999b16c7b90": {
     "title": "GAZZETTA UFFICIALE DELLA REPUBBLICA ITALIANA, n. 133",
@@ -1775,7 +2242,8 @@ const researchDocuments = [
     "by": "Istituto Poligrafico e Zecca dello Stato · Gazzetta Ufficiale",
     "date": "16 maggio 1978 · p. 3491, PDF p. 3",
     "origin": "Riproduzione grafica del fascicolo ufficiale, PDF di 24 pagine. A p. 3491 (p. 3 del PDF) inizia la legge 13 maggio 1978, n. 180. Il sito consente la riproduzione dei testi elettronici citando la fonte e dichiarando che la copia è gratuita e non autentica.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-44f20b33b4813c": {
     "title": "LEGGE 23 dicembre 1978, n. 833. Istituzione del servizio sanitario nazionale.",
@@ -1783,7 +2251,8 @@ const researchDocuments = [
     "by": "Repubblica italiana · Gazzetta Ufficiale",
     "date": "28 dicembre 1978",
     "origin": "Legge istitutiva del Servizio sanitario nazionale, richiamata come passaggio legislativo successivo nella transizione prevista dall’articolo 11 della legge 180.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-7f1ff0bac38b0b": {
     "title": "È mancato a Trieste il dott. Danilo Sedmak",
@@ -1791,7 +2260,8 @@ const researchDocuments = [
     "by": "Duemilauno Agenzia Sociale",
     "date": "2022 · ricordo istituzionale",
     "origin": "Il ricordo pubblico lo definisce psicologo sloveno e primo presidente della Cooperativa Lavoratori Uniti Franco Basaglia; rinvia anche al suo racconto della nascita della cooperativa.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-b18f25098ba4ad": {
     "title": "Giuliano Scabia · biografia",
@@ -1799,7 +2269,8 @@ const researchDocuments = [
     "by": "Fondazione Giuliano Scabia",
     "date": "Biografia istituzionale",
     "origin": "La fondazione documenta le date di vita, il lavoro tra poesia e teatro partecipato e l’insegnamento di Drammaturgia II al DAMS di Bologna dal 1972 al 2005.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-43a1e2ef303cd7": {
     "title": "Basaglia Vittorio, XX · MCPN_CD1619",
@@ -1807,7 +2278,8 @@ const researchDocuments = [
     "by": "Patrimonio culturale della Regione Friuli Venezia Giulia",
     "date": "Scheda di catalogo · cronologia dell’opera 1990–1999",
     "origin": "La scheda identifica l’opera con il codice MCPN_CD1619, la classifica come stampa di invenzione, ne data la realizzazione al 1990–1999 e la colloca al Museo civico d’arte di Pordenone. La nota biografica riporta formazione e attività dell’artista.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-499993fa7ec5f3": {
     "title": "Kulturna baština · Rudarska baština",
@@ -2225,13 +2697,86 @@ const researchDocuments = [
     "origin": "Fiume, il molo, circa 1890–1900. Library of Congress, Prints and Photographs Division, Photochrom Prints, LC-DIG-ppmsc-09355. La biblioteca dichiara che non le sono note restrizioni alla pubblicazione.",
     "link": "Apri la fonte"
   },
+  "ricerca-1d27649258ac4d": {
+    "title": "Radio Koper in Radio Capodistria praznujeta 75 let",
+    "url": "https://img.rtvslo.si/_files/2024/12/13/26_544489238385656082_kricac-01-24.pdf#page=4",
+    "by": "RTV Slovenija, Kričač",
+    "date": "2024 · št. 1, str. 6",
+    "origin": "Kričač, periodico interno di RTV Slovenija, n. 1/2024, p. 6: separazione delle reti dal 1979 e riepilogo delle iniziative per il 75º anniversario.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-75cd740995eb0a": {
+    "title": "Radio Capodistria festeggia i suoi primi 75 anni",
+    "url": "https://www.rtvslo.si/capodistria/radio-capodistria/notizie/editoriale/radio-capodistria-festeggia-i-suoi-primi-75-anni",
+    "by": "RTV Slovenija, Radio Capodistria",
+    "date": "25 maggio 2024",
+    "origin": "Avviso RTV dell’anniversario: annuncia la diretta del 25 maggio 2024, dalle 8.00 alle 12.30, con porte aperte al pubblico.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-819b533c9ab861": {
+    "title": "Abram, Mario (1920–2004)",
+    "url": "https://www.slovenska-biografija.si/oseba/sbi917611/",
+    "by": "Branko Marušič, Slovenska biografija / SAZU–ZRC",
+    "date": "2013 · Novi Slovenski biografski leksikon",
+    "origin": "Branko Marušič, Novi Slovenski biografski leksikon: nascita e morte, percorso professionale, ruolo nella radio bilingue e incarichi fino alla direzione del 1970–1973.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-db42cb2678576f": {
+    "title": "Primorski dnevnik, 7. februarja 1951",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-7DACBWT6/30a6f293-91fa-4dca-9d08-a63a4637a778/PDF#page=2",
+    "by": "Primorski dnevnik",
+    "date": "7 febbraio 1951",
+    "origin": "Fascicolo VI, n. 31 (1719), p. 2: rubrica «Radio — Jugosl. cone Trsta» con frequenza, orari, generi e lingua previsti per mercoledì 7 febbraio 1951. È un palinsesto stampato, non una prova dell’esecuzione di ogni voce.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-fe812a0085ecf6": {
+    "title": "Uradni vestnik Okraja Koper, št. 1",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-YH0R8KPX/487f637d-cd31-412f-808c-c5d36787c766/PDF#page=13",
+    "by": "Uradni vestnik Okraja Koper",
+    "date": "16 gennaio 1959 · n. 1",
+    "origin": "Bollettino ufficiale del 16 gennaio 1959, p. 5 (PDF p. 13): Mario Abram è elencato come assistente direttore di Radio Koper.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4e3906b37b113a": {
+    "title": "Unione degli Italiani dell’Istria e di Fiume, 1948–1967",
+    "url": "https://crsrv.org/PDF/Etnia/Giovanni-Radossi-Unione-degli-Italiani-dell-Istria-e-di-Fiume-1948-1967.pdf#page=545",
+    "by": "Giovanni Radossi, Centro di ricerche storiche Rovigno",
+    "date": "2025 · doc. 62",
+    "origin": "Documento riprodotto n. 62: lettera del 9 marzo 1963, firmata «Il Direttore (Mario Abram)». Il documento attesta il titolo usato nel 1963, non chiarisce l’incarico in rapporto ai ruoli indicati dalle altre fonti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-0b24818e55cabf": {
+    "title": "Radio kot Radio Koper",
+    "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-GFKBMG0Y",
+    "by": "Miloš Ivančič",
+    "date": "2024 · p. 191",
+    "origin": "Scheda e repertorio di Miloš Ivančič: a p. 191, il programma della fonoteca Na valovih časa elenca l’intervista del 11 febbraio 1999 con Mario Abram e Alojz Vilhar. La scheda non dà accesso a un player dell’intervista né una licenza per riutilizzarla.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-201ceee839cc14": {
+    "title": "Realizacija programsko-produkcijskega načrta, januar–avgust 2024",
+    "url": "https://img.rtvslo.si/_files/2024/09/18/3_532041216812908556_ad-2-1-realizacija-programsko-produkcijskega-nacrta-jan-avgust-2024.pdf#page=12",
+    "by": "RTV Slovenija",
+    "date": "settembre 2024 · consuntivo gennaio–agosto",
+    "origin": "Consuntivo ufficiale RTV Slovenija, p. 12: riferisce che a maggio Radio Koper ha celebrato il 75º anniversario con una conversazione dal vivo e un concerto trasmesso; la presidente della Slovenia era fra gli interlocutori.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4b76510da895b6": {
+    "title": "12. Rai Capodistria - Barbara Urizzi | La mia radio in miniatura",
+    "url": "https://www.raiplaysound.it/audio/2024/04/La-mia-radio-in-miniatura-S1E12-Rai-Capodistria---Barbara-Urizzi-3ec81169-bdc1-4322-8cb3-32390d52afdd.html",
+    "by": "RaiPlay Sound · coproduzione Comunità radiotelevisiva italofona",
+    "date": "25 aprile 2024 · 9 min",
+    "origin": "Pagina audio ufficiale RaiPlay Sound, pubblicata il 25 aprile 2024; la serie indica una durata di 9 minuti. La scheda presenta i 75 anni dell’emittente attraverso il ricordo personale di Barbara Urizzi, inclusa l’ascolto familiare di «Musica per voi».",
+    "link": "Apri la fonte"
+  },
   "ricerca-9ebc22d066ef48": {
     "title": "Staatsgrundgesetz über die allgemeinen Rechte der Staatsbürger, Art. 19",
     "url": "https://www.ris.bka.gv.at/eli/rgbl/1867/142/A19/NOR12000058",
     "by": "Impero austriaco · Reichsgesetzblatt",
     "date": "21 dicembre 1867",
     "origin": "Testo ufficiale dell’articolo 19 della legge sui diritti generali dei cittadini. La norma riconosce l’uguaglianza linguistica e prevede mezzi educativi per ciascuna nazionalità; non documenta l’applicazione nelle singole scuole.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-1c0864b6485669": {
     "title": "Napredek v obeh c. kr. pripravnicah",
@@ -2239,7 +2784,8 @@ const researchDocuments = [
     "by": "Ferdo Kleinmayr · rapporto scolastico in periodico sloveno",
     "date": "1909–1910",
     "origin": "Scansione del fascicolo. Le pagine sul liceo femminile di Isola indicano lingua d’insegnamento, corsi facoltativi, numero delle allieve e categorie linguistiche usate dall’autore.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-6cded918aa69e1": {
     "title": "Več o naših ljudskih šolah, osobito okoliških",
@@ -2247,7 +2793,8 @@ const researchDocuments = [
     "by": "Periodico sloveno sulla scuola popolare",
     "date": "1909–1910",
     "origin": "Scansione con statistiche sulle scuole elementari comunali di Trieste e del suburbio, suddivise per classi indicate come slovene o italiane.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-b4da3b1c37335b": {
     "title": "Abecednik za slovenske ljudske šole",
@@ -2255,7 +2802,8 @@ const researchDocuments = [
     "by": "A. Razinger e A. Žumer",
     "date": "1891 · ottava edizione invariata",
     "origin": "Scansione del sillabario scolastico in sloveno. Il titolo originale è mantenuto; l’esemplare prova la pubblicazione del manuale, non la sua distribuzione o adozione in una specifica aula.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-bc6bcb0d024b6a": {
     "title": "Naša sloga · 11. rujna 1913 · br. 37",
@@ -2263,7 +2811,8 @@ const researchDocuments = [
     "by": "Redazione di Naša sloga",
     "date": "11 settembre 1913",
     "origin": "Numero digitalizzato del giornale istriano. Contiene una discussione della *Prva čitanka za hrvatske opće pučke škole*; l’articolo documenta il dibattito sul manuale, non il suo uso uniforme nelle scuole.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-e220a3dc33f0b6": {
     "title": "The pupils, ‘If treated too harshly, could probably return to the Croatian school next year.’ Educational transition in a small Istrian community, 1918–1921",
@@ -2271,7 +2820,8 @@ const researchDocuments = [
     "by": "Ivan Jeličić",
     "date": "Studio storico su documenti del 1918–1921",
     "origin": "Analizza rapporti scolastici del fondo Kotarsko školsko vijeće u Voloskom, DARI-618, scatole 53 e 56. Riporta la lettera del direttore del 8 luglio 1920 e la frase sulla possibile ripresa della scuola croata.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-c7566dfb5386da": {
     "title": "Roma è qui: Italianisation in Venezia Giulia from the Liberal Era to Fascism, 1918–1938",
@@ -2279,7 +2829,8 @@ const researchDocuments = [
     "by": "Manus Carlisle",
     "date": "Caso documentario del 1922",
     "origin": "Tesi universitaria di Manus Carlisle, che cita il fascicolo originale «Gimino - Scuola Croata», busta 130, Archivio di Stato di Trieste; la scansione pubblica della lettera non è stata trovata.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-1c871e6efc44cb": {
     "title": "Regio decreto 1° ottobre 1923, n. 2185 · Ordinamento dei gradi scolastici e dei programmi didattici dell’istruzione elementare",
@@ -2287,7 +2838,8 @@ const researchDocuments = [
     "by": "Regno d’Italia · Gazzetta Ufficiale",
     "date": "1 ottobre 1923 · pubblicato il 24 ottobre 1923",
     "origin": "Testo ufficiale, in particolare artt. 17 e 24. L’articolo 17 introduce l’italiano per gradi nelle scuole elementari «alloglotte»; l’articolo 24 stabilisce l’esame di italiano. La norma non documenta l’attuazione locale.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-5e28fd7dcda62d": {
     "title": "Ciril Zlobec",
@@ -2295,7 +2847,8 @@ const researchDocuments = [
     "by": "European Resistance Archive · testimonianza video trascritta in sloveno",
     "date": "Testimonianza organizzata",
     "origin": "Testimonianza pubblica in sloveno sui suoi anni scolastici, la resistenza e la scuola nel dopoguerra.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-520d53ae1a850a": {
     "title": "Ciril Zlobec",
@@ -2303,7 +2856,8 @@ const researchDocuments = [
     "by": "European Resistance Archive · trascrizione inglese",
     "date": "Versione inglese della testimonianza",
     "origin": "La traduzione diverge dalla versione slovena sul gesto avvenuto in classe; il contrasto è riportato nel racconto.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-eb5074bd16b8a9": {
     "title": "Ciril Zlobec, književnik",
@@ -2311,7 +2865,8 @@ const researchDocuments = [
     "by": "Mladina · intervista",
     "date": "2010",
     "origin": "Intervista indipendente sulla vita e la memoria di Zlobec. Concorda con la trascrizione slovena sull’incidente di scuola, ma non sostituisce una fonte contemporanea.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-c493cfe4729e47": {
     "title": "Hrvatsko školstvo u Istri 1943. - 1945. II. dio",
@@ -2319,7 +2874,8 @@ const researchDocuments = [
     "by": "Ante Cukrov · Anali za povijest odgoja",
     "date": "2005 · vol. 4, n. 4, pp. 51–100",
     "origin": "Seconda parte dello studio sulle scuole croate partigiane e del dopoguerra. Riporta la nomina di Ivan Brajković, i libri e i materiali usati a Brgudac e le testimonianze sui 51 alunni; discute anche carenze di insegnanti e attrezzature.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-7f50293bf1a13d": {
     "title": "Antifašistička borba",
@@ -2327,7 +2883,8 @@ const researchDocuments = [
     "by": "Božo Jakovljević · testo pubblicato dall’associazione Babucera",
     "date": "Ricostruzione locale",
     "origin": "Conferma apertura a metà dicembre 1943, Brajković come maestro e 51 alunni. La voce non basta a stabilire un primato regionale.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-ed47a01eeb7d9d": {
     "title": "Nacionalno školstvo u Istri",
@@ -2335,7 +2892,8 @@ const researchDocuments = [
     "by": "Paulo Gregorović · Istrapedia",
     "date": "Voce di sintesi consultata per il confronto delle cronologie",
     "origin": "Riporta una diversa tradizione sul primato della prima scuola croata partigiana, datata 1944 e associata a Dušan Tumpić.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-ab82e651244546": {
     "title": "Osnovna šola na Krasu pod Zavezniško vojaško upravo",
@@ -2343,7 +2901,8 @@ const researchDocuments = [
     "by": "Miroslava Cencič · Kronika",
     "date": "2015 · vol. 63, n. 3, pp. 627–644",
     "origin": "Studio storico sulle scuole del Carso sotto il Governo Militare Alleato. Riporta l’apertura delle scuole slovene l’8 ottobre 1945, dati sulle scuole di Trieste e i conflitti tra amministrazione e consigli dei genitori.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-f29ccf0bfa8465": {
     "title": "Slovensko šolstvo v coni A Julijske krajine 1945/46",
@@ -2351,7 +2910,8 @@ const researchDocuments = [
     "by": "Metka Gombač · Šolska kronika",
     "date": "2006",
     "origin": "Studio sul sistema scolastico sloveno nella zona A nel 1945–46. Distingue le amministrazioni e i programmi e registra le richieste dei consigli dei genitori.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-f0ba0fa798927d": {
     "title": "Education Policy and the National Question in Socialist Yugoslavia: Italian Language Schools in Istria and Rijeka",
@@ -2359,7 +2919,8 @@ const researchDocuments = [
     "by": "Vanni D’Alessio",
     "date": "2017",
     "origin": "Studio sulle scuole italiane di minoranza in Istria e a Fiume nella Jugoslavia socialista. Analizza le scelte familiari e la restrizione dell’accesso negli anni Cinquanta; il caso istituzionale è distinto dall’italianizzazione fascista.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-459dc19576aed6": {
     "title": "Primorski slovenski biografski leksikon · 18. zvezek",
@@ -2367,7 +2928,8 @@ const researchDocuments = [
     "by": "Primorski slovenski biografski leksikon",
     "date": "Voce biografica · vol. 18",
     "origin": "Biografia indipendente che registra nascita a Ponikve, sette anni di scuola italiana ad Avber, studi a Gorizia e Capodistria e successiva attività scolastica partigiana.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-a1322cd4d1c847": {
     "title": "Studii istroromâne. I. Texte, prefață, pp. 118–119",
@@ -2471,7 +3033,8 @@ const researchDocuments = [
     "by": "Archivio di Stato di Trieste",
     "date": "Censimento del 22 agosto 1938; trascrizione pubblicata nel 2020",
     "origin": "Fondo Prefettura di Trieste, Gabinetto. La trascrizione riporta i campi dei moduli e segnala che, per l’alto numero di nominativi, sono possibili errori di trascrizione.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-05ed71418129c6": {
     "title": "Regio decreto-legge 5 settembre 1938, n. 1390 · scuola fascista",
@@ -2479,7 +3042,8 @@ const researchDocuments = [
     "by": "Gazzetta Ufficiale del Regno d’Italia",
     "date": "13 settembre 1938",
     "origin": "Testo del decreto «Provvedimenti per la difesa della razza nella scuola fascista».",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-9e6b97950c913c": {
     "title": "Regio decreto-legge 17 novembre 1938, n. 1728",
@@ -2487,7 +3051,8 @@ const researchDocuments = [
     "by": "Gazzetta Ufficiale del Regno d’Italia",
     "date": "19 novembre 1938",
     "origin": "Testo del decreto «Provvedimenti per la difesa della razza italiana», compreso l’articolo 9 sulla registrazione anagrafica.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-18553be1a3b2ec": {
     "title": "25 aprile 2023 · Rita Rosani, ebrea partigiana",
@@ -2495,7 +3060,8 @@ const researchDocuments = [
     "by": "Archivio di Stato di Trieste",
     "date": "25 aprile 2023",
     "origin": "Cita il foglio matricolare del Distretto militare di Trieste, b. 101, e riassume famiglia, formazione e attività di Rita.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-d7e8dd0714cc13": {
     "title": "Rosani (ma Rosenzweig), Rita · Dizionario biografico",
@@ -2503,7 +3069,8 @@ const researchDocuments = [
     "by": "Fondazione CDEC · Liliana Picciotto",
     "date": "Scheda biografica consultata nel 2026",
     "origin": "La voce distingue dati anagrafici e archivistici da una ricostruzione basata anche su corrispondenza, memorie partigiane e bibliografia.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-f03b993a01074a": {
     "title": "Rosani, Rita · CDEC Digital Library",
@@ -2511,7 +3078,8 @@ const researchDocuments = [
     "by": "Fondazione CDEC · Digital Library",
     "date": "Catalogo archivistico",
     "origin": "Scheda di autorità: professione di insegnante, luogo e date di nascita e morte, rimando al Fondo CDEC b. 16, fasc. 353.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-f0badf0ebb7a1e": {
     "title": "Giorno della memoria 2023 · Arresto dell’ebreo Vittorio Hering",
@@ -2519,7 +3087,8 @@ const researchDocuments = [
     "by": "Archivio di Stato di Trieste",
     "date": "27 gennaio 2023",
     "origin": "Fonte principale per matricola Coroneo n. 16.106, lettere, trasferimenti, liberazione, rimpatrio e istanza del 1964.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-28c22ab95862db": {
     "title": "Hering, Vittorio · CDEC Digital Library",
@@ -2527,7 +3096,8 @@ const researchDocuments = [
     "by": "Fondazione CDEC · Digital Library",
     "date": "Catalogo archivistico",
     "origin": "Scheda di autorità con date e luoghi che divergono dall’articolo dell’Archivio di Stato. Viene mantenuta come descrizione indipendente e non armonizzata.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-eb68be5e065305": {
     "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
@@ -2535,7 +3105,8 @@ const researchDocuments = [
     "by": "Silva Bon · Società di Studi Fiumani",
     "date": "Trieste, 2004",
     "origin": "Capitolo II, pp. 51–60; p. 54 a stampa ricostruisce il censimento dalle copie comunitarie e archivistiche e discute l’inserimento dei dati successivi.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-57822292d0a41c": {
     "title": "Židovska općina Rijeka",
@@ -2543,7 +3114,8 @@ const researchDocuments = [
     "by": "CENDO · Istraživački i dokumentacijski centar",
     "date": "Scheda sulla comunità ebraica di Rijeka",
     "origin": "La sezione sulla comunità riporta separatamente 1.783 persone per Fiume con la provincia e 143 per Susak con il Primorje nel 1938.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-8cc2279ebc7c23": {
     "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
@@ -2551,7 +3123,8 @@ const researchDocuments = [
     "by": "Silva Bon · Società di Studi Fiumani",
     "date": "Trieste, 2004",
     "origin": "Capitolo II, p. 60 a stampa: tabelle sulle attività, le professioni e le posizioni lavorative delle 1.635 persone comprese nella ricostruzione.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-02e161d2385e06": {
     "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
@@ -2559,7 +3132,8 @@ const researchDocuments = [
     "by": "Silva Bon · Società di Studi Fiumani",
     "date": "Trieste, 2004",
     "origin": "Capitolo III, p. 89 a stampa: Prefettura, b. 264; 701 schede di lavoro e successive liste per individuare proprietà, ditte e attività economiche.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-40ed244c01858e": {
     "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
@@ -2567,7 +3141,8 @@ const researchDocuments = [
     "by": "Silva Bon · Società di Studi Fiumani",
     "date": "Trieste, 2004",
     "origin": "Capitolo III, p. 97 a stampa: prospetto prefettizio del 1942 con 49 uomini e 32 donne assegnati al lavoro nella provincia.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-7fabced705df75": {
     "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
@@ -2575,7 +3150,8 @@ const researchDocuments = [
     "by": "Silva Bon · Società di Studi Fiumani",
     "date": "Trieste, 2004",
     "origin": "Capitolo IV, p. 114 a stampa: Silva Bon riporta il ricordo postbellico di Arminio Klein sull’uso del registro comunale da parte della polizia tedesca; la nota 6 cita l’Archivio Centrale della Croazia, 2235/22a-45.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-901a8f4f932b76": {
     "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
@@ -2583,7 +3159,8 @@ const researchDocuments = [
     "by": "Silva Bon · Società di Studi Fiumani",
     "date": "Trieste, 2004",
     "origin": "Capitolo IV, p. 116 a stampa; nota 13 cita Archivio Centrale della Croazia, 2235/22a-45, verbale di Fiume del 3 giugno 1947 firmato da Arminio Klein e da Francesco, il cui cognome è illeggibile.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-9140f30274ec8e": {
     "title": "Fondovi · Riječka prefektura i Riječka kvestura",
@@ -2591,7 +3168,8 @@ const researchDocuments = [
     "by": "Državni arhiv u Rijeci",
     "date": "Guida ai fondi archivistici",
     "origin": "Il catalogo descrive la Prefettura di Fiume come HR-DARI-8 e la Questura come HR-DARI-53.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-c480b8c570bf25": {
     "title": "7 dicembre 1943 · Destinazione lager",
@@ -2599,7 +3177,8 @@ const researchDocuments = [
     "by": "Comune di Trieste · Civico Museo della Risiera di San Sabba",
     "date": "Catalogo della mostra, 2024",
     "origin": "La sezione metodologica ricostruisce i primi 157 deportati ebrei da Trieste attraverso documenti sloveni, registri del carcere, CDEC e Bad Arolsen.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-c4ec334c0d9573": {
     "title": "I deportati · convoglio del 7 dicembre 1943",
@@ -2607,7 +3186,8 @@ const researchDocuments = [
     "by": "Comune di Trieste · Civico Museo della Risiera di San Sabba",
     "date": "Catalogo della mostra, 2024",
     "origin": "Per Massimiliano Deutsch, arrestato a Fiume e aggiunto ai detenuti del Coroneo alla stazione di Trieste, si veda la ricostruzione del convoglio.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-fd1d6afb9ffdfa": {
     "title": "I nomi dei deportati ebrei del 7 dicembre 1943",
@@ -2615,7 +3195,8 @@ const researchDocuments = [
     "by": "Comune di Trieste · Civico Museo della Risiera di San Sabba",
     "date": "Catalogo della mostra, 2024",
     "origin": "Elenco nominativo del convoglio, presentato come risultato di una ricerca incrociata.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-f697804ef1af7c": {
     "title": "«Basta, qui siamo finiti!» 1938: le leggi razziste a Trieste",
@@ -2623,7 +3204,8 @@ const researchDocuments = [
     "by": "Tullia Catalan, Annalisa Di Fant, Matteo Perissinotto (a cura di) · EUT",
     "date": "2019",
     "origin": "P. 166 del PDF, catalogo EUT pubblicato nel 2019: facsimile e didascalia di una lettera clandestina di Hering indirizzata a Gina Rigo.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-299e6a0345cf86": {
     "title": "Sumarni inventar: Jugoslavenski zbjeg u Egiptu, 1944.–1946.",
@@ -2631,7 +3213,8 @@ const researchDocuments = [
     "by": "Državni arhiv u Splitu · Maja Kovačević Kuzmanić",
     "date": "Inventario, 2021; fondo 1943–1946",
     "origin": "L’inventario del fondo HR-DAST-23 descrive il trasferimento dalle isole, l’avvio del 31 dicembre 1943, il passaggio per Bari e la distinzione tra campi italiani e campi egiziani. È un inventario archivistico, non un diario individuale. Per riprodurre i documenti originali valgono le condizioni dell’archivio; qui si cita il catalogo senza riprodurne le carte.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-7ca28efad300e1": {
     "title": "El Shatt – Zbjeg iz Hrvatske u pustinji Sinaja, Egipat (1944. – 1946.)",
@@ -2639,7 +3222,8 @@ const researchDocuments = [
     "by": "Hrvatski povijesni muzej",
     "date": "Mostra 2007–2008",
     "origin": "Scheda istituzionale che inquadra il campo e il rimpatrio tra febbraio 1944 e marzo 1946 e indica oltre 30.000 evacuati. Conteggio e intervallo sono attribuiti al museo.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-cb9a3436aeed95": {
     "title": "What Becomes a Refugee Camp? Making Camps for European Refugees in North Africa and the Middle East, 1943–46",
@@ -2647,7 +3231,8 @@ const researchDocuments = [
     "by": "Katherine Mackinnon e Benjamin Thomas White",
     "date": "2023",
     "origin": "Studio storico sul funzionamento dei campi nordafricani e mediorientali; ricostruisce le procedure di trasferimento in Egitto da porti, ferrovia, canale e camion. Consultato come ricerca, non come testimonianza di un singolo profugo.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-3b612533663195": {
     "title": "Sumarni inventar: Jugoslavenski zbjeg u Egiptu, 1944.–1946.",
@@ -2655,7 +3240,8 @@ const researchDocuments = [
     "by": "Državni arhiv u Splitu · Maja Kovačević Kuzmanić",
     "date": "2021",
     "origin": "Descrive i sette campi, i distretti, le tende, i comitati e i servizi. Le carte originali sono soggette alle condizioni di accesso e riproduzione dell’archivio; qui si usa il testo dell’inventario come guida alla documentazione.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-326fe14193f38a": {
     "title": "Egipatska vlada i rješavanje izbjegličke problematike tijekom Drugoga svjetskog rata",
@@ -2663,7 +3249,8 @@ const researchDocuments = [
     "by": "Kornelija Ajlec",
     "date": "Časopis za suvremenu povijest, 46/2, 2014, pp. 295–318",
     "origin": "Articolo storico in croato con abstract in inglese. Esamina i negoziati tra il governo egiziano, le autorità britanniche e MERRA/UNRRA, incluse le condizioni egiziane sull’accoglienza e sul rimpatrio; non raccoglie una testimonianza araba di un residente del campo.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-c43d5c1b495746": {
     "title": "El Shatt, the United Nations Relief and Rehabilitation Administration's refugee camp for Yugoslavs",
@@ -2671,7 +3258,8 @@ const researchDocuments = [
     "by": "Otto Gilmore, fotografo",
     "date": "Settembre 1944",
     "origin": "Scheda della Prints and Photographs Division, Library of Congress, LCCN 2017870127, riproduzione LC-DIG-fsa-8d38046. Il catalogo riporta una didascalia d’epoca sulla banda di giovani rifugiati e sulla fisarmonica; non identifica i soggetti. La scheda indica nessuna restrizione nota e la collezione FSA/OWI come pubblico dominio.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-126010e0f4733f": {
     "title": "UNRRA Photographs · Middle East records",
@@ -2679,7 +3267,8 @@ const researchDocuments = [
     "by": "United Nations Archives · United Nations Relief and Rehabilitation Administration",
     "date": "Schede fotografiche, 1945–1948 (intervallo del catalogo)",
     "origin": "L’elenco archivistico comprende schede su scuola, fogli di notizie, tavoli per il bucato, botteghe e famiglie a El Shatt. Le date assegnate a molti record sono intervalli ampi, non date di scatto; la pagina è un repertorio, non una licenza per riutilizzare le fotografie. Nessuna immagine UN è riprodotta qui.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-72ba272885fcf6": {
     "title": "Makarski primorci u zbjegu, 1943.–1946. : Gradski muzej Makarska, listopad – prosinac, 2003.",
@@ -2687,7 +3276,8 @@ const researchDocuments = [
     "by": "Velimir Urlić · Gradski muzej Makarska",
     "date": "Catalogo della mostra, 2003",
     "origin": "Record bibliografico consultato nel catalogo della biblioteca del Museo etnografico di Spalato: identifica una mostra e un volume di 110 pagine sul litorale di Makarska e sullo zbjeg. La scheda bibliotecaria attesta il catalogo, non il contenuto di pagine non consultate.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-e245594842fb42": {
     "title": "Sumarni inventar: Jugoslavenski zbjeg u Egiptu, 1944.–1946.",
@@ -2695,7 +3285,8 @@ const researchDocuments = [
     "by": "Državni arhiv u Splitu · Maja Kovačević Kuzmanić",
     "date": "2021; serie sul rimpatrio 1945–1946",
     "origin": "Descrive la commissione, i trasporti I–XIX, i rapporti, i rientri fuori dai convogli e l’indice di oltre 29.000 persone. La data del fondo, la serie archivistica e le date individuali sono elementi distinti.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-65f2e84b4d8883": {
     "title": "Migracije u Italiju, El Shatt, Izrael",
@@ -2703,7 +3294,8 @@ const researchDocuments = [
     "by": "Archivio della Comunità ebraica di Spalato",
     "date": "1943–1944 · 69 fogli, serie archivistica",
     "origin": "La scheda cataloga elenchi di profughi ebrei jugoslavi distribuiti in regioni italiane, una lista danneggiata di Bari, assegnazioni di tende a El Shatt e una lista di partenze per la Palestina. Le carte non sono digitalizzate in questa scheda; non sono usate come lista generale degli evacuati.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-792cf39685bb16": {
     "title": "Žena u likovnoj umjetnosti narodne revolucije",
@@ -2711,7 +3303,8 @@ const researchDocuments = [
     "by": "Muzej revolucije naroda Hrvatske · catalogo della mostra",
     "date": "1978",
     "origin": "Le pagine 25–26 del catalogo registrano il profilo di Ružić, il suo lavoro nel comitato e l’opera «Djevojčice». Il PDF è consultato come fonte; non si riproduce il disegno, per il quale la scheda non dichiara una licenza aperta.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-c74241de9735a3": {
     "title": "Dizajn u ekstremnim uvjetima: O grafičkom oblikovanju u zbjegu El Shatt",
@@ -2719,7 +3312,8 @@ const researchDocuments = [
     "by": "Darko Fritz e Ivan Ramljak · Hrvatsko dizajnersko društvo",
     "date": "10 dicembre 2025",
     "origin": "Articolo basato sulla ricerca di Ivan Ramljak e su materiali del Museo della città di Spalato e della Library of Congress. Conferma le date di vita 1919–1992 di Ružić e il suo lavoro grafico con Kuzma Vitaljić. Le immagini dell’articolo non sono riprodotte in questa scheda.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-c3400d0608595a": {
     "title": "Žena u likovnoj umjetnosti narodne revolucije",
@@ -2727,7 +3321,8 @@ const researchDocuments = [
     "by": "Muzej revolucije naroda Hrvatske · catalogo della mostra",
     "date": "1978",
     "origin": "Il catalogo descrive gli studi di Vitaljić, l’invio in Egitto per preparare le lezioni e i dipinti «Šatori» e «Kantina». Il PDF è consultato per il testo e i dati d’inventario; le opere non sono riprodotte.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-249f89a590c1da": {
     "title": "Moji dopisi i pjesme, Nola Ante iz Podgore, El Shatt, II. a Srednje narodne škole",
@@ -2735,7 +3330,8 @@ const researchDocuments = [
     "by": "Ante Nola · voce dell’inventario del fondo HR-DAST-23",
     "date": "Data non indicata nell’inventario",
     "origin": "L’item 105 descrive un quaderno dell’alunno Ante Nola di Podgora, classe II.a a El Shatt, con componimenti e poesie. È stata consultata la descrizione archivistica; la scheda non offre la scansione dell’originale né una data biografica.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-9e73ed7bf6bea7": {
     "title": "L’intervento di Claudio Bronzin davanti al Consiglio comunale di Cascina",
@@ -2799,14 +3395,6 @@ const researchDocuments = [
     "by": "Gazzetta Ufficiale",
     "date": "1947",
     "origin": "Paragrafi 1–3 su domicilio, opzione e trasferimento della residenza. L’art. 21 tratta separatamente il Territorio Libero di Trieste.",
-    "link": "Apri la fonte"
-  },
-  "ricerca-bd3311020c0cf0": {
-    "title": "United Nations Treaty Collection · Treaty of Peace with Italy, registration no. 747",
-    "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028028c6f9",
-    "by": "United Nations Treaty Collection",
-    "date": "1947",
-    "origin": "Scheda ufficiale: trattato firmato il 10 febbraio 1947 ed entrato in vigore il 15 settembre 1947.",
     "link": "Apri la fonte"
   },
   "ricerca-43bbc7d3b98a24": {
@@ -3904,6 +4492,62 @@ const researchDocuments = [
       ]
     }
   },
+  "marija-franca": {
+    "name": "Marija Franca",
+    "placeId": "capodistria",
+    "otherPlaceIds": [
+      "gracischie",
+      "pinguente",
+      "trieste"
+    ],
+    "eraId": "fascismo",
+    "years": "1907–1996 · Gračišče, 1921–1987",
+    "place": "Gračišče, Istria nord-orientale; Istria centrale e Trieste",
+    "headline": "Una vita di lavoro fra l’Istria e Trieste",
+    "teaser": "Nata nel 1907 a Gračišče, Marija Franca iniziò da adolescente il commercio fra i villaggi dell’Istria centrale e Trieste. Le interviste e i suoi libri documentano una donna che adattò la propria attività a guerre, frontiere e necessità familiari; la sua storia è specifica, non una biografia collettiva di tutte le Šavrinke.",
+    "sections": [
+      {
+        "title": "Una casa numerosa",
+        "text": "Marija nacque il 5 febbraio 1907 a Gračišče e crebbe con otto fratelli e sorelle in una famiglia allargata. Frequentò la scuola elementare in parte in sloveno e in parte in italiano. Durante l’autunno raccoglieva castagne lungo il tragitto per la scuola; la vendita aiutava i genitori a comprare vestiti e scarpe invernali per i figli.",
+        "refs": [
+          "ricerca-752fdd7fe5e107",
+          "ricerca-37e9dac48c3b46"
+        ]
+      },
+      {
+        "title": "A quattordici anni, sulla strada",
+        "text": "Dopo la Prima guerra mondiale iniziò a guadagnarsi da vivere con i viaggi commerciali. A quattordici anni il padre accompagnò lei e la sorella maggiore verso le fattorie sopra Buzet; in seguito Marija e la sorella Ana alternarono le uscite e si aiutarono con la cura dei figli. Le loro merci comprendevano uova, pollame, carne conservata e grappa, vendute o scambiate a Trieste.",
+        "refs": [
+          "ricerca-752fdd7fe5e107",
+          "ricerca-37e9dac48c3b46"
+        ]
+      },
+      {
+        "title": "Quattro figli e un commercio che cambia",
+        "text": "Nel 1927 sposò Jožef Franca e la coppia ebbe quattro figli. Rimasta vedova durante la Seconda guerra mondiale, Marija continuò a lavorare per la famiglia; gli studi etnografici riferiscono che affrontò nuove regole di confine e che fu incarcerata a Pola nel 1947 dopo un’accusa legata al passaggio di persone oltreconfine. Non è stato individuato un fascicolo giudiziario online che permetta di verificare autonomamente quel caso.",
+        "refs": [
+          "ricerca-752fdd7fe5e107"
+        ]
+      },
+      {
+        "title": "Le sue storie e il romanzo di Tomšič",
+        "text": "Con il tempo cambiò anche la merce: dopo la guerra portò da Trieste vestiti, stoffe e articoli per la casa da vendere nelle campagne istriane. Continuò a commerciare fino a circa ottant’anni. Incoraggiata da Marjan Tomšič, pubblicò tre raccolte di ricordi nel 1990, 1992 e 1995; morì nel 1996. Tomšič trasse dalle sue storie e da quelle di altre donne il materiale per il romanzo Šavrinke, che va letto come letteratura, non come resoconto letterale della vita di Marija.",
+        "refs": [
+          "ricerca-752fdd7fe5e107",
+          "ricerca-6e608f1661f685",
+          "ricerca-1acba61c641ab9"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "Fonti di una storia individuale",
+      "body": "La biografia confronta le tre raccolte di ricordi firmate da Marija con interviste di campo del 1994–1996 e la ricostruzione della rotta svolta da Ledinek Lozej e Rogelja. Il loro studio documenta il percorso di una donna, non un modello identico per tutte le venditrici. Il romanzo di Tomšič è trattato separatamente come letteratura; per il caso del carcere del 1947 la ricerca riferisce un’accusa e sette mesi di detenzione, ma non pubblica il fascicolo giudiziario.",
+      "refs": [
+        "ricerca-752fdd7fe5e107"
+      ]
+    }
+  },
   "carl-von-ghega": {
     "name": "Carl Ritter von Ghega",
     "placeId": "trieste",
@@ -4316,6 +4960,44 @@ const researchDocuments = [
       "body": "Il museo di Fiume conserva Obnova Gradskog tornja, fotografia del 7 giugno 1890. Si vedono le impalcature e le persone ai piedi della torre. In basso si legge la parola italiana RICORDO. Pomorski i povijesni muzej Hrvatskog primorja Rijeka, Zbirka fotografija, PPMHP 101177/1. La scheda indica Javno dobro (PDM 1.0).",
       "refs": [
         "ricerca-675afaa29bbda8"
+      ]
+    }
+  },
+  "mario-abram": {
+    "name": "Mario Abram",
+    "placeId": "capodistria",
+    "otherPlaceIds": [
+      "trieste"
+    ],
+    "eraId": "frontiera",
+    "years": "1920–2004 · Radio 1950–1973",
+    "place": "Capodistria / Koper",
+    "headline": "Redattore e dirigente della radio",
+    "teaser": "Nato a Nabrežina/Aurisina nel 1920, Mario Abram entrò nel 1950 nella radio bilingue con sede a Koper. Curò il programma italiano e svolse incarichi di direzione; le fonti non concordano perfettamente sulle date dei suoi titoli.",
+    "sections": [
+      {
+        "title": "Dalla redazione italiana alla direzione",
+        "text": "Abram nacque il 18 luglio 1920 a Nabrežina, oggi Aurisina, e morì a Ljubljana il 9 luglio 2004. Nel 1950 fu assunto dalla Radio jugoslovanske cone Trsta, con sede a Koper. La biografia di Branko Marušič lo indica come redattore del programma italiano e assistente direttore fino al 1961; dopo il 1954, la stazione era diventata una ripetitrice di Radio Ljubljana.",
+        "refs": [
+          "ricerca-819b533c9ab861"
+        ]
+      },
+      {
+        "title": "Una cronologia da non appianare",
+        "text": "La biografia SAZU colloca il suo incarico di direttore di Radio Koper dal 1º gennaio 1970 al 1973. Un bollettino ufficiale del 1959 lo definisce assistente direttore; un documento riprodotto per il 1963 reca invece la firma «Il Direttore (Mario Abram)». Questi documenti confermano un percorso dirigenziale, ma non spiegano se titoli e funzioni fossero diversi nei due periodi. La cronologia resta aperta.",
+        "refs": [
+          "ricerca-819b533c9ab861",
+          "ricerca-fe812a0085ecf6",
+          "ricerca-4e3906b37b113a"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "I titoli non coincidono con una sola data",
+      "body": "La biografia SAZU colloca la direzione al 1970–1973. Il bollettino ufficiale del 1959 e la lettera del 1963 riprodotta nel volume di Radossi attestano titoli anteriori, ma non spiegano i passaggi fra gli incarichi. La scheda mantiene distinti i documenti senza dedurre una nomina o una promozione non provata.",
+      "refs": [
+        "ricerca-4e3906b37b113a"
       ]
     }
   },
@@ -4975,6 +5657,32 @@ const researchDocuments = [
     const existing = byURL.get(item.url);
     if (existing) aliases.set(id,existing);
     else { sources[id] = item; byURL.set(item.url,id); }
+  }
+  const editorialLabels = new Set([
+  "Borovnica, il territorio comunale",
+  "Catalogo della stampa istriana (PDF)",
+  "Il 18 agosto ricordato da Claudio Bronzin",
+  "Il 25 giugno e l’8 ottobre 1991",
+  "Il contratto di trasferimento del Narodni dom",
+  "La Voce del Popolo, storia del quotidiano",
+  "La carta relativa alla tesi di Norma",
+  "Le masserizie di «Magazzino 18»",
+  "L’articolo 19 del trattato di pace",
+  "L’assalto del 13 luglio 1920",
+  "Sentenza n. 36 e verbale di esecuzione",
+  "Trattato di pace, articolo 21 e allegati VI–VII",
+  "Trattato sulla delimitazione della frontiera",
+  "Comunicato del Quartier Generale del 13° Corpo sulle conclusioni dell’inchiesta militare",
+  "Elenco degli insigniti, allegato al decreto del 25 gennaio 2017",
+  "La commissione per i posti di ostetrica condotta in provincia di Terni",
+  "Vergarolla – La strage cancellata, scheda di programmazione",
+  "La frontiera lungo la ferrovia, articolo 3 (vi)",
+  "La piazza divisa, fotografie e relazione storica",
+  "Il rapporto al questore di Gorizia sul funerale di Lojze Bratuž",
+  "Il diario di monsignor Pietro Rensi e la sua edizione"
+]);
+  for (const item of Object.values(sources)) {
+    if (editorialLabels.has(item.title)) item.localizedTitle = true;
   }
   for (const [id,p] of Object.entries(additions)) {
     for (const section of [...p.sections,p.record]) section.refs = [...new Set(section.refs.map(ref=>aliases.get(ref) || ref))];

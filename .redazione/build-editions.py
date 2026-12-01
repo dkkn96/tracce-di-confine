@@ -4,8 +4,9 @@ import hashlib
 import json
 import posixpath
 import re
+import subprocess
 from functools import lru_cache
-from html import escape
+from html import escape, unescape
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 
@@ -24,10 +25,16 @@ COPY = [
  ('Famiglie e spostamenti','Families and migration','Družine in selitve'),('Lavoro e città','Work and cities','Delo in mesta'),('Leggere le fonti','Reading the sources','Branje virov'),('Tutti i percorsi di ricerca','All research guides','Vsi raziskovalni vodniki'),('Archivi e lingue','Archives and languages','Arhivi in jeziki'),('Migrazioni','Migration','Selitve'),('Navigazione e sanità','Shipping and public health','Plovba in javno zdravje'),('Il porto ungherese','The Hungarian port','Ogrsko pristanišče'),
  ('Fascicolo originale','Original issue','Izvirna številka'),('Confronta con il testo italiano','Compare with the Italian text','Primerjajte z italijanskim besedilom'),('Ingrandisci il documento','Magnify the document','Povečajte dokument'),('Storia del lavoro','Labour history','Zgodovina dela'),('Parole e documenti','Words and documents','Besede in dokumenti'),('Gazzetta Ufficiale · condizioni di riproduzione','Gazzetta Ufficiale · reproduction terms','Gazzetta Ufficiale · pogoji uporabe'),('Traduzione italiana','Italian translation','Italijanski prevod'),
  ('Percorsi di ricerca','Research guides','Raziskovalne poti'),('I confini nelle fonti','Borders in the sources','Meje v virih'),('Documenti e studi','Documents and scholarship','Dokumenti in študije'),('Luoghi e persone','Places and people','Kraji in ljudje'),('Altri percorsi di ricerca','More research guides','Druge raziskovalne poti'),('In questo percorso','In this guide','V tem vodniku'),('Indice del percorso','Guide contents','Kazalo vodnika'),('Cerca un nome in qualsiasi lingua','Find a place name in any language','Poiščite krajevno ime v katerem koli jeziku'),('Esplora il luogo','Explore this place','Raziščite kraj'),('Storia del luogo','History of this place','Zgodovina kraja'),('Storie sulla carta','Stories on the map','Zgodbe na zemljevidu'),('Toponomastica','Place names','Krajevna imena'),('Vai al contenuto','Skip to content','Preskoči na vsebino'),('Tracce di confine','Tracce di confine','Tracce di confine'),('Storie dal','Stories from the','Zgodbe z'),('confine orientale','eastern borderlands','vzhodne meje'),('Approfondisci negli studi','Explore the research guides','Več v raziskovalnih vodnikih'),('Atlante storico','Historical atlas','Zgodovinski atlas'),('dell’Adriatico orientale','of the eastern Adriatic','vzhodnega Jadrana'),('Leggere la fonte','Reading the source','Branje vira'),('Fonti e bibliografia dell’atlante','Atlas sources and bibliography','Viri in literatura atlasa'),('Apri la fonte','Open the source','Odprite vir'),('Atlante storico e documentario','Historical and documentary atlas','Zgodovinski in dokumentarni atlas')]
-ATTRS = ('alt','aria-label','aria-description','title','placeholder','data-title')
+ATTRS = ('alt','aria-label','aria-description','title','placeholder','data-title','data-credit')
 BLOCK = re.compile(r'<!-- lang:(head|switch|notice) -->.*?<!-- /lang:\1 -->\n?', re.S)
 SCRIPT_LINK = re.compile(r'(<script\b[^>]*?src="|<link\b[^>]*?href=")([^"?#]+\.(?:css|js))(?:\?[^"#]*)?(?=")', re.I)
 CODE_FRAGMENT = re.compile(r'''^\s*(?:["']?\s*(?:aria-[\w-]+|data-[\w-]+|alt|class|style|href|src|srcset|width|height|loading|role)\s*=|[.#][\w-]+(?:\s+[.#\w-]+|[:{>\[])|[);+]+\s*(?::|currentRoute)|(?:if\s*\(|(?:window|document|location)\.)|use strict$)''', re.I)
+
+
+SCRIPT_TAG = re.compile(r'<script\b(?P<attrs>[^>]*)>(?P<body>.*?)</script\s*>', re.I | re.S)
+SCRIPT_SRC = re.compile(r'\bsrc=["\']([^"\']+)["\']', re.I)
+HOME_CORE = {'archivio.js', 'trieste-gorizia.js', 'atlante.js', 'cartografia.js',
+             'storie.js', 'letture.js', 'laboratorio.js'}
 
 
 def region(kind,content):
@@ -50,6 +57,101 @@ def walk_strings(node, table, lang):
 
 def read_json(path):
     return json.loads(path.read_text(encoding='utf-8'))
+
+
+def script_sources(source):
+    result=[]
+    for match in SCRIPT_TAG.finditer(source):
+        attrs=match.group('attrs')
+        if not re.search(r'\bdefer\b',attrs,re.I): continue
+        if re.search(r'\bdata-(?:editions|tools|avvio-app)\b',attrs,re.I): continue
+        found=SCRIPT_SRC.search(attrs)
+        if found: result.append(found.group(1))
+    return result
+
+
+def expand_app_scripts(source):
+    def expand(match):
+        manifest = re.search(r'\bdata-app-srcs="([^"]*)"', match.group('attrs'))
+        if not manifest: return match.group(0)
+        paths = json.loads(unescape(manifest.group(1)))
+        return '\n'.join(f'<script defer src="{escape(path,quote=True)}"></script>' for path in paths)
+    return SCRIPT_TAG.sub(expand, source)
+
+
+def app_paths(source,base):
+    return {posixpath.normpath(posixpath.join(base,urlsplit(src).path))
+            for src in script_sources(source)}
+
+
+def mark_app_scripts(source,known_paths,base):
+    def mark(match):
+        attrs=match.group('attrs')
+        found=SCRIPT_SRC.search(attrs)
+        if not found or re.search(r'\bdata-(?:editions|tools|avvio-app)\b',attrs,re.I):
+            return match.group(0)
+        physical=posixpath.normpath(posixpath.join(base,urlsplit(found.group(1)).path))
+        if physical not in known_paths: return match.group(0)
+        return f'<script{attrs} data-avvio-app="">{match.group("body")}</script>'
+    return SCRIPT_TAG.sub(mark,source)
+
+
+def build_home_data():
+    result=subprocess.run(['node',str(SITE/'.redazione/build-home-data.mjs')],cwd=SITE,
+                          check=True,capture_output=True,text=True)
+    return json.loads(result.stdout)
+
+
+def collect_texts(value,found):
+    if isinstance(value,str): found.add(norm(value))
+    elif isinstance(value,dict):
+        for item in value.values(): collect_texts(item,found)
+    elif isinstance(value,list):
+        for item in value: collect_texts(item,found)
+
+
+def write_lexicons(tables,home_data):
+    home_text=set()
+    collect_texts(home_data,home_text)
+    home_sources = '\n'.join((SITE/name).read_text(encoding='utf-8') for name in HOME_CORE)
+    for lang in ('en','sl'):
+        localized_ui={}
+        for collection in ('strumenti','rimandi','interfaccia'):
+            source=SITE/'edizioni'/(collection+'.json')
+            if source.is_file(): walk_strings(read_json(source),localized_ui,lang)
+        for it,en,sl in COPY: localized_ui[it]=en if lang=='en' else sl
+        localized_ui={key:value for key,value in localized_ui.items() if not CODE_FRAGMENT.match(key)}
+        home=dict(localized_ui)
+        # The map controls, accessible labels and composed credits also come
+        # from the renderer. The editorial catalogue alone cannot supply them.
+        for key, value in tables[lang].items():
+            if key in home_text or key in home_sources: home[key]=value
+        for name,entries in (('lessico-ui',localized_ui),('lessico-home',home)):
+            path=SITE/'edizioni'/f'{name}-{lang}.js'
+            raw=json.dumps(dict(sorted(entries.items())),ensure_ascii=False,separators=(',',':'))
+            path.write_text('window.ATLAS_TRANSLATIONS = '+raw+';\n',encoding='utf-8')
+
+def video_labels(lang):
+    """Keep film headings, share previews and the accessible player title in the same edition."""
+    catalog = read_json(SITE / 'video/catalogo.json')
+    library = {'en': 'Video library', 'sl': 'Videoteka'}[lang]
+    credits = {'en': 'Credits', 'sl': 'Sodelujoči'}[lang]
+    labels = {}
+    for film in catalog['films']:
+        edition = film.get('editions', {}).get(lang)
+        if not edition:
+            continue
+        title, credit = film['title'], film['credit']
+        localized_title, localized_credit = edition['title'], edition['credit']
+        labels.update({
+            title: localized_title,
+            credit: localized_credit,
+            f'Crediti: {credit}': f'{credits}: {localized_credit}',
+            f'{title} · {credit}': f'{localized_title} · {localized_credit}',
+            f'{title} · Tracce di confine': f'{localized_title} · Tracce di confine',
+            f'{title} · Videoteca · Tracce di confine': f'{localized_title} · {library} · Tracce di confine',
+        })
+    return labels
 
 
 @lru_cache(maxsize=1)
@@ -77,7 +179,7 @@ def date_labels():
 
 def build_table(lang, incoming):
     path = SITE/'edizioni'/f'testi-{lang}.js'
-    table = json.loads(path.read_text().split(' = ',1)[1].rstrip('\n;')) if not incoming and path.exists() else {}
+    table = json.loads(path.read_text().split(' = ',1)[1].rstrip('\n;')) if path.exists() else {}
     if incoming:
         files = [incoming/f'mt-{lang}.json',incoming/f'editor-{lang}.json',*sorted(incoming.glob(f'review-*-{lang}.json'))]
         for file in files:
@@ -87,20 +189,28 @@ def build_table(lang, incoming):
                 table.update({norm(k):v for k,v in entries.items() if v.strip()})
         if (incoming/'originals.json').exists():
             for key in read_json(incoming/'originals.json'): table[norm(key)] = norm(key)
+    if lang == 'en':
+        table.update(read_json(SITE / 'edizioni/revisioni-en.json'))
     for file in sorted((SITE/'edizioni/ricerche').glob('*.json')):
         data = read_json(file)
         walk_strings(data,table,lang)
-        for group in ('chapters','people','places'):
-            for item in data.get(group,[]):
-                for source in item.get('sources',[]): table[norm(source['title'])]=source['title']
-                if 'name' in item: table[item['name']] = item['name']
     walk_strings(read_json(SITE/'edizioni/periodo.json'),table,lang)
     for collection in ('passaggi', 'percorsi', 'officina'):
         source = SITE / 'video' / (collection + '.json')
         if source.is_file():
             walk_strings(read_json(source),table,lang)
     table.update(date_labels()[lang])
+    table.update(video_labels(lang))
     for it,en,sl in COPY: table[it]=en if lang=='en' else sl
+    for collection in ('strumenti', 'rimandi', 'interfaccia'):
+        source=SITE/'edizioni'/(collection+'.json')
+        if source.is_file(): walk_strings(read_json(source),table,lang)
+    # Page titles are composed from the localized heading and the atlas brand.
+    for key in list(table):
+        if key.endswith(' · Tracce di confine'):
+            parts = key.split(' · ')
+            if all(part in table for part in parts):
+                table[key] = ' · '.join(table[part] for part in parts)
     if incoming and (incoming/'retired.json').is_file():
         for key in read_json(incoming/'retired.json'): table.pop(norm(key),None)
     table={key:value for key,value in table.items() if not CODE_FRAGMENT.match(key)}
@@ -151,7 +261,9 @@ def prepare(source,lang,page,base):
     if 'rel="canonical"' not in source: head+=f'<link rel="canonical" href="{canonical("it",page)}">\n'
     if 'property="og:url"' not in source: head+=f'<meta property="og:url" content="{canonical("it",page)}">\n'
     if lang!='it':
-        name=f'edizioni/testi-{lang}.js'
+        name=f'edizioni/lessico-{ "home" if page=="index.html" else "ui"}-{lang}.js'
+        if not (SITE / 'avvio-app.js').is_file() or not (SITE / name).is_file():
+            name=f'edizioni/testi-{lang}.js'
         head+=f'<script data-editions defer src="{relative(name,locbase)}?v={version(name)}"></script>\n'
     name=f'edizioni/nomi-{lang}.js'
     head+=f'<script data-editions defer src="{relative(name,locbase)}?v={version(name)}"></script>\n'
@@ -203,7 +315,7 @@ def localized(source,lang,page,base,table):
             if field=='og:locale': node.set('content',{'it':'it_IT','en':'en_GB','sl':'sl_SI'}[lang])
             elif field=='og:url': node.set('content',canonical(lang,page))
             elif field in {'description','og:description','og:title','og:image:alt','twitter:title','twitter:description'}: node.set('content',render(node.get('content','')))
-        if lang=='it' or 'data-editions' in node.attrib or 'data-page' in node.attrib or tag=='base': return
+        if lang=='it' or 'data-editions' in node.attrib or 'data-edition-file' in node.attrib or 'data-page' in node.attrib or tag=='base': return
         def asset(url):
             parts=urlsplit(url)
             if parts.scheme or parts.netloc or not parts.path or parts.path.startswith('/'): return url
@@ -226,24 +338,69 @@ def localized(source,lang,page,base,table):
     return '<!doctype html>\n'+etree.tostring(doc,method='html',encoding='unicode')+'\n'
 
 
+def optimize_app_scripts(source,lang,page,base):
+    app=[]
+    for match in SCRIPT_TAG.finditer(source):
+        attrs=match.group('attrs')
+        if not re.search(r'\bdata-avvio-app\b',attrs): continue
+        found=SCRIPT_SRC.search(attrs)
+        if found: app.append(found.group(1))
+    if not app: return source
+
+    locbase=posixpath.join('' if lang=='it' else lang,base)
+    def asset(file): return relative(file,locbase)+'?v='+version(file)
+    mode='home' if page=='index.html' else 'page'
+    attributes=[f'data-app-mode="{mode}"',
+                f'data-app-srcs="{escape(json.dumps(app,separators=(",",":")),quote=True)}"']
+    if mode=='home':
+        selected=[src for src in app if posixpath.basename(urlsplit(src).path) in HOME_CORE]
+        selected=[src for src in selected if posixpath.basename(urlsplit(src).path)!='laboratorio.js']
+        lab=next((src for src in app if posixpath.basename(urlsplit(src).path)=='laboratorio.js'),None)
+        if not lab: raise ValueError('Home app scripts do not include laboratorio.js')
+        core=[*selected,asset('avvio-home-merge.js'),lab]
+        attributes.extend([
+            f'data-app-core="{escape(json.dumps(core,separators=(",",":")),quote=True)}"',
+            f'data-app-home-data="{asset("avvio-dati-home.js")}"',
+            f'data-app-refresh="{asset("avvio-refresh-media.js")}"'])
+    if lang!='it':
+        attributes.append(f'data-app-lexicon="{asset(f"edizioni/testi-{lang}.js")}"')
+    loader=f'<script defer src="{asset("avvio-app.js")}" '+ ' '.join(attributes) +'></script>'
+    inserted=False
+    def replace(match):
+        nonlocal inserted
+        if not re.search(r'\bdata-avvio-app\b',match.group('attrs')): return match.group(0)
+        if inserted: return ''
+        inserted=True
+        return loader
+    head, end, body = SCRIPT_TAG.sub(replace,source).partition('</head>')
+    return '\n'.join(line for line in head.split('\n') if line.strip()) + end + body
+
+
 def build(incoming):
+    home_data=build_home_data()
+    data_raw=json.dumps(home_data,ensure_ascii=False,separators=(',',':'))
+    (SITE/'avvio-dati-home.js').write_text('window.ATLAS_HOME_DATA = '+data_raw+';\n',encoding='utf-8')
     NAMES.publish(SITE)
     tables={l:build_table(l,incoming) for l in ('en','sl')}
+    write_lexicons(tables,home_data)
+    root=expand_app_scripts((SITE/'index.html').read_text(encoding='utf-8'))
+    known_app_paths=app_paths(root,'.')
     pages=sorted(p for p in SITE.rglob('index.html') if p.relative_to(SITE).parts[0] not in {'sl','en','.git'})
     for file in pages:
         page=file.relative_to(SITE).as_posix()
-        original=BLOCK.sub('',file.read_text(encoding='utf-8'))
+        original=expand_app_scripts(BLOCK.sub('',file.read_text(encoding='utf-8')))
         base_tag=re.search(r'<base href="([^"]+)"',original)
         base=posixpath.dirname(posixpath.normpath(posixpath.join(posixpath.dirname(page),base_tag[1]))) if base_tag else posixpath.dirname(page)
         def hashed(match):
             url=match[2]
             path=posixpath.normpath(posixpath.join(base,url))
             return match[1]+url+'?v='+version(path)
-        clean=SCRIPT_LINK.sub(hashed,original)
+        clean=mark_app_scripts(SCRIPT_LINK.sub(hashed,original),known_app_paths,base)
         for lang in LANGS:
             rendered=prepare(clean,lang,page,base)
             dest=SITE/edition_path(lang,page)
             rendered=localized(rendered,lang,page,base,tables.get(lang,{}))
+            rendered=optimize_app_scripts(rendered,lang,page,base)
             dest.parent.mkdir(parents=True,exist_ok=True)
             dest.write_text(rendered,encoding='utf-8')
     print(f'{len(pages)} pages per edition; '+', '.join(f'{l}: {len(t)} entries' for l,t in tables.items()))

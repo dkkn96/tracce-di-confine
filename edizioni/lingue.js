@@ -3,14 +3,13 @@
 // Each language has its own public URLs. Navigation works without storage or a translation service.
 (() => {
   const lang = document.documentElement.lang;
-  const words = window.ATLAS_TRANSLATIONS || {};
+  let words = window.ATLAS_TRANSLATIONS || {};
   const localised = lang === "en" || lang === "sl";
   const norm = value => String(value).trim().replace(/\s+/gu, " ");
   const plural = new Intl.PluralRules(lang);
   const slStories = n => ({one:"zgodba",two:"zgodbi",few:"zgodbe",other:"zgodb"})[plural.select(n)];
   const sourceCount = n => ({one:"vir",two:"vira",few:"viri",other:"virov"})[plural.select(n)];
   const storyCount = n => lang === "en" ? (n === 1 ? "story" : "stories") : slStories(n);
-  const translated = text => Object.hasOwn(words, text) ? words[text] : text;
 
   const nameData = window.ATLAS_PLACE_NAMES || {rules:{},labels:{}};
   const literal = word => word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -68,23 +67,31 @@
       result = m[1] + " " + (lang === "en" ? (m[1] === "1" ? "reference" : "references") : sourceCount(Number(m[1])));
     } else if (Object.hasOwn(words,text)) {
       result = words[text];
+    } else if ((m = text.match(/^Ingrandisci il dettaglio (.+)$/u))) {
+      result = (lang === "en" ? "Enlarge map detail: " : "Povečajte izsek zemljevida: ") + t(m[1]);
+    } else if ((m = text.match(/^Ingrandisci [–-] (.+)$/u))) {
+      result = (lang === "en" ? "Enlarge: " : "Povečajte: ") + t(m[1]);
+    } else if ((m = text.match(/^Pagina (\d+) di (\d+)$/u))) {
+      result = lang === "en" ? `Page ${m[1]} of ${m[2]}` : `Stran ${m[1]} od ${m[2]}`;
+    } else if ((m = text.match(/^Percorso (\d+)$/u))) {
+      result = (lang === "en" ? "Dossier " : "Dosje ") + m[1];
     } else if ((m = text.match(/^(.+) \((\d+)\)$/u))) {
       result = t(m[1]) + " (" + m[2] + ")";
     } else if ((m = text.match(/^«(.+)»$/su))) {
       result = "«" + t(m[1]) + "»";
     } else if (text.includes(" · ")) {
-      result = text.split(" · ").map(t).join(" · ");
+      result = text.split(" · ").map(part => t(part,preserveNames)).join(" · ");
     } else {
-      result = translated(text);
+      result = words[originalItalian(text)] ?? text;
     }
     const rendered = preserveNames || /^Fonte \d+\. /u.test(text) ? result : placeNames(result);
     return value.slice(0, value.indexOf(value.trimStart())) + rendered + value.slice(value.trimEnd().length);
   }
 
   const protectedTag = "script,style,code,blockquote,[translate=no],.edition-switch,[lang]:not(html)";
-  const textSeen = new WeakMap();
-  const translatedAttrs = ["alt","aria-label","aria-description","placeholder","title","data-title"];
-  const attrSeen = new WeakMap();
+  let textSeen = new WeakMap();
+  const translatedAttrs = ["alt","aria-label","aria-description","placeholder","title","data-title","data-credit"];
+  let attrSeen = new WeakMap();
   function translateNode(node) {
     if (node.nodeType === Node.TEXT_NODE) {
       if (!node.parentElement || node.parentElement.closest(protectedTag) || textSeen.get(node) === node.data) return;
@@ -178,6 +185,20 @@
       else { sheet.removeAttribute("tabindex"); sheet.scrollTo(0,0); }
     });
   }
+  const printPack = document.querySelector("[data-print-pack]");
+  if (printPack) {
+    let folded = [];
+    window.addEventListener("beforeprint", () => {
+      folded = [...new Set([...folded, ...document.querySelectorAll(".classroom-pack details:not([open])")])];
+      folded.forEach(item => { item.open = true; });
+    });
+    window.addEventListener("afterprint", () => {
+      folded.forEach(item => { item.open = false; });
+      folded = [];
+    });
+    printPack.addEventListener("click", () => window.print());
+    printPack.hidden = false;
+  }
   const asset = value => localised && typeof value === "string" && value.startsWith("assets/") ? "../" + value : value;
   function prepareMedia(...groups) {
     if (!localised) return;
@@ -195,7 +216,14 @@
   const searchKey = value => String(value).normalize("NFD").replace(/\p{M}/gu,"").trim().toLowerCase();
   const placeAliases = new Map((nameData.search || []).flatMap(forms=>forms.map(form=>[searchKey(form),forms])));
   const searchForms = query => placeAliases.get(searchKey(query)) || [query];
-  window.atlasEdition = {lang,t,apply,asset,prepareMedia,updateSwitch,searchForms,originalItalian};
+  function setTranslations(dictionary) {
+    words = dictionary || {};
+    window.ATLAS_TRANSLATIONS = words;
+    textSeen = new WeakMap();
+    attrSeen = new WeakMap();
+    apply(document.body);
+  }
+  window.atlasEdition = {lang,t,apply,asset,prepareMedia,updateSwitch,searchForms,originalItalian,setTranslations};
   updateSwitch();
   enableNameSearch();
   window.addEventListener("hashchange",updateSwitch);

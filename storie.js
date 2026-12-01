@@ -123,10 +123,10 @@ function storyPlaceIndex(scale) {
     const label = place?.label || mapSpot?.label || id;
     const itemScale = place?.scale || (scale === "golfo" ? "golfo" : scale === "istria-quarnaro" ? "istria-quarnaro" : "adriatico");
     const route = itemScale === "golfo" ? "#vite/golfo/" : itemScale === "istria-quarnaro" ? "#vite/istria-quarnaro/" : "#vite/luogo/";
-    const otherScale = scale !== itemScale;
-    const moveClass = otherScale ? (itemScale === "golfo" ? "go-to-gulf" : itemScale === "istria-quarnaro" ? "go-to-regional" : "go-to-adriatico") : "";
-    return `<li><a id="story-place-link-${id}" href="${route}${id}"${moveClass ? ' class="' + moveClass + '"' : ""}>
-      <span${moveClass ? ' class="' + moveClass + '-name"' : ""}>${escapeText(label)}</span><small>${count} ${count === 1 ? "storia" : "storie"}</small></a></li>`;
+    const scaleName = itemScale === "golfo" ? "Golfo di Trieste" : itemScale === "istria-quarnaro" ? "Istria e Quarnaro" : "Adriatico";
+    const hint = scale !== itemScale ? ` <span class="place-scale-hint">${scaleName}</span>` : "";
+    return `<li><a id="story-place-link-${id}" href="${route}${id}">
+      <span><span>${escapeText(label)}</span>${hint}</span><small>${count} ${count === 1 ? "storia" : "storie"}</small></a></li>`;
   }).join("");
   const title = scale === "golfo" ? "Luoghi del golfo" : scale === "istria-quarnaro" ? "Luoghi dell’Istria e del Quarnaro" : "Tutti i luoghi con storie";
   return `<nav class="story-place-index" aria-label="Luoghi con storie"><h3>${title}</h3><ul>${list}</ul></nav>`;
@@ -224,16 +224,8 @@ function fillPeopleHome(selected = "pola", scale = "adriatico", showAll = false)
   paintStoryPlace(selected,scale);
   const publishedStories = Object.entries(people).reverse().filter(([,person])=>person.publishedOn)
     .sort(([,a],[,b])=>b.publishedOn.localeCompare(a.publishedOn));
-  const recent = publishedStories.slice(0,4);
-  const latestDate = publishedStories[0]?.[1].publishedOn;
-  const recentIds = new Set(recent.map(([id])=>id));
-  const moreLatestStories = latestDate ? publishedStories.filter(([id,person])=>person.publishedOn===latestDate && !recentIds.has(id)) : [];
-  const edition = document.documentElement.lang || "it";
-  const latestDateParts = latestDate ? new Intl.DateTimeFormat(edition==="en" ? "en-GB" : edition,{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"}).formatToParts(new Date(`${latestDate}T00:00:00Z`)) : [];
-  const latestDateLabel = latestDateParts.map(part=>edition==="it" && part.type==="day" && part.value==="1" ? "1º" : part.value).join("");
-  const storyCard = ([id,person]) => `<li><a href="#vite/${id}"><small>${escapeText(person.place)}</small><strong>${escapeText(person.name)}</strong><span>${escapeText(person.headline)}</span>${icon("right")}</a></li>`;
-  const latestDisclosure = moreLatestStories.length ? `<li class="recent-day-more"><details><summary>Mostra le altre ${moreLatestStories.length} storie del ${escapeText(latestDateLabel)}</summary><ul class="recent-day-list">${moreLatestStories.map(storyCard).join("")}</ul></details></li>` : "";
-  main.querySelector("#recent-stories").innerHTML = `${recent.map(storyCard).join("")}${latestDisclosure}`;
+  const storyCard = ([id,person]) => `<li><a href="persone/${encodeURIComponent(id)}/index.html"><strong>${escapeText(person.name)}</strong><span>${escapeText(person.headline)}</span></a></li>`;
+  main.querySelector("#recent-stories").innerHTML = publishedStories.slice(0,12).map(storyCard).join("");
   main.querySelector("#reading-home-cards").innerHTML = readingCards(Object.entries(parallelReadings));
   const input = main.querySelector("#people-find");
   input.value = peopleQuery;
@@ -311,7 +303,9 @@ function dossierPersonLink(key) {
 function storyReferences(refs,ids) {
   return `<div class="story-refs"><span>Fonti</span>${refs.map(id => {
     const n = ids.indexOf(id)+1;
-    return `<button type="button" data-reference="fonte:${id}" aria-haspopup="dialog" aria-label="Fonte ${n}. ${escapeText(sources[id].title)}">${n}</button>`;
+    const source = sources[id];
+    const label = source.localizedTitle && window.atlasEdition ? window.atlasEdition.t(source.title) : source.title;
+    return `<button type="button" data-reference="fonte:${id}" aria-haspopup="dialog" aria-label="Fonte ${n}. ${escapeText(label)}">${n}</button>`;
   }).join("")}</div>`;
 }
 
@@ -394,7 +388,8 @@ function personPage(id) {
   const imageRefs = [p.plateId,p.secondPlate,...(p.folio?.pages || [])].filter(Boolean).map(key=>plates[key].sourceId || key).filter(key=>Object.hasOwn(sources,key));
   const ids = [...new Set([...p.sections.flatMap(section=>section.refs),...record.refs,...imageRefs])];
   const related = p.pair || storyPairings[id];
-  const itineraryLink = Object.hasOwn(itineraryStories,id) ? `<h2>Un itinerario documentato</h2>${entryLinks([["itinerari/"+id,"Segui le tappe sulla carta · "+escapeText(itineraryStories[id].years)]])}` : "";
+  const itinerary = itineraryStories[id];
+  const itineraryLink = itinerary ? `<h2>Un itinerario documentato</h2>${entryLinks([[`itinerari/${id}/${itinerary.stops[0].id}`,"Segui le tappe sulla carta · "+escapeText(itinerary.years)]])}` : "";
   const relatedReadings = readingLinksFor(id);
   const recordQuote = record.quote ? `<figure class="evidence-quote"><blockquote dir="auto"${record.quoteLang ? ' lang="' + escapeText(record.quoteLang) + '"' : ""}>«${escapeText(record.quote)}»</blockquote>
     ${record.translation ? '<p><span lang="it" translate="no">«' + escapeText(record.translation) + '»</span> <small>Traduzione italiana</small></p>' : ""}<figcaption>${escapeText(record.quoteCredit)}</figcaption></figure>` : "";
@@ -409,7 +404,8 @@ function personPage(id) {
   const placeIds = [...new Set([p.placeId,...(p.otherPlaceIds || [])])];
   const placeLinks = placeIds.flatMap(placeId => [
     ...(storyPlaces[placeId] ? [["vite/luogo/" + placeId,"Storie sulla carta · " + storyPlaces[placeId].label]] : []),
-    ["luoghi/" + placeId,places[placeId].name]
+    ...(places[placeId] ? [["luoghi/" + placeId, places[placeId].name]] : []),
+    ...(!places[placeId] && researchStoryPlaceNames[placeId] ? [["studi/nomi/index.html#nome-" + placeId, researchStoryPlaceNames[placeId]]] : [])
   ]);
   const more = [...placeLinks,["atlante/" + p.eraId,eras[p.eraId].title]];
   const dossier = p.dossier ? `<section class="story-dossier"><h2>Il dossier documentario</h2>${entryLinks(paths[p.dossier].docs.map(d=>[p.dossier + "/" + d.id,escapeText(d.title)]))}</section>` : "";

@@ -1,6 +1,62 @@
 "use strict";
 
 const itineraryMaps = {
+  "salcano": {
+    label: {
+      it: "Stazione di Nuova Gorizia e Villa Bartolomei",
+      sl: "Železniška postaja Nova Gorica in Vila Bartolomei",
+      en: "Nova Gorica railway station and Villa Bartolomei"
+    },
+    heading: {
+      it: "Due luoghi localizzati, senza tracciare il percorso",
+      sl: "Dve lokaciji, brez narisane poti",
+      en: "Two locations, no route drawn"
+    },
+    src: "assets/itinerari/salcano.webp", small: "assets/itinerari/salcano.webp", width: 750, height: 678,
+    alt: {
+      it: "Veduta satellitare del 2025, orientata a nord. I punti indicano soltanto la stazione attuale di Nuova Gorizia e Villa Bartolomei a Salcano. Non è tracciato un percorso storico: Selo, il retro della stazione, le vie nominate e la fascia del permesso non sono localizzati.",
+      sl: "Satelitski posnetek iz leta 2025, s severom zgoraj. Točki označujeta le današnjo železniško postajo Nova Gorica in Vilo Bartolomei v Solkanu. Zgodovinska pot ni narisana: Selo, zadnji vhod postaje, omenjene ulice in območje dovolilnice niso umeščeni.",
+      en: "A north-up satellite view from 2025. The points mark only the present-day Nova Gorica railway station and Villa Bartolomei in Solkan. No historical route is drawn: Selo, the station's rear access, the named streets and the permit zone are not located."
+    },
+    credit: {
+      it: "Coordinate moderne: la stazione dal registro del patrimonio EŠD 488, ripreso da JavniPodatki; la villa dalla scheda GPS della Pot miru.",
+      sl: "Sodobni koordinati: postaja iz registra kulturne dediščine EŠD 488, kot ga prepisuje JavniPodatki; vila iz GPS-zapisa Poti miru.",
+      en: "Present-day coordinates: the station from heritage record EŠD 488 as transcribed by JavniPodatki; the villa from the Walk of Peace GPS listing."
+    },
+    pointOnly: true,
+    places: {
+      station: {
+        label: {
+          it: "Stazione di Nuova Gorizia",
+          sl: "Železniška postaja Nova Gorica",
+          en: "Nova Gorica railway station"
+        },
+        x:29.37, y:81.82, lx:9, ly:63, align:"start", stopId:"stazione",
+        lat:45.95535, lon:13.63541,
+        mapUrl:"https://www.openstreetmap.org/?mlat=45.95535&mlon=13.63541#map=17/45.95535/13.63541",
+        sourceUrl:"https://javnipoddata.si/kulturna-dediscina/enota/nova-gorica-zelezniska-postaja",
+        sourceLabel:{it:"coordinate trascritte dal registro, EŠD 488",sl:"koordinate, prepisane iz registra, EŠD 488",en:"coordinates transcribed from heritage record EŠD 488"},
+        officialSourceUrl:"https://www.zvkds.si/primeri-dobrih-praks/zelezniska-postaja-v-novi-gorici/",
+        officialSourceLabel:{it:"scheda dello ZVKDS sulla stazione",sl:"predstavitev postaje na ZVKDS",en:"ZVKDS station history"},
+        mapLinkLabel:{it:"Apri la stazione su OpenStreetMap",sl:"Odpri postajo na OpenStreetMap",en:"Open the station on OpenStreetMap"}
+      },
+      villa: {
+        label: {
+          it: "Villa Bartolomei, Salcano",
+          sl: "Vila Bartolomei, Solkan",
+          en: "Villa Bartolomei, Solkan"
+        },
+        x:73.29, y:29.14, lx:93, ly:12, align:"end", stopId:"vila-bartolomei",
+        lat:45.96719, lon:13.65043,
+        mapUrl:"https://www.openstreetmap.org/?mlat=45.96719&mlon=13.65043#map=17/45.96719/13.65043",
+        sourceUrl:"https://www.thewalkofpeace.com/sl/locations/goriski-muzej-villa-bartolomei/",
+        sourceLabel:{it:"scheda GPS della Pot miru",sl:"GPS-zapis Poti miru",en:"Walk of Peace GPS listing"},
+        officialSourceUrl:"https://goriskimuzej.si/stalne-zbirke/vila-bartolomei",
+        officialSourceLabel:{it:"scheda ufficiale del Goriški muzej",sl:"uradna stran Goriškega muzeja",en:"official Goriški muzej page"},
+        mapLinkLabel:{it:"Apri la villa su OpenStreetMap",sl:"Odpri vilo na OpenStreetMap",en:"Open the villa on OpenStreetMap"}
+      }
+    }
+  },
   "stiria": {
     "label": "Gorizia, la valle del Vipacco e la Stiria",
     "src": "assets/itinerari/stiria.jpg",
@@ -151,6 +207,16 @@ const itineraryMaps = {
       }
     }
   }
+};
+sources["leonarda-villa"] = {
+  title:"Villa Bartolomei", by:"Goriški muzej · GO! 2025", date:"Scheda del luogo",
+  origin:"La scheda colloca la villa in Pod vinogradi 2 a Salcano.",
+  url:"https://www.go2025.eu/en/imports/poi/no-sync/goriski-muzej/villa-bartolomei",link:"Apri la scheda della villa"
+};
+sources["leonarda-station"] = {
+  title:"Železniška postaja v Novi Gorici", by:"Zavod za varstvo kulturne dediščine Slovenije", date:"Predstavitev kulturne dediščine",
+  origin:"Uradna predstavitev opiše postajo na zahodnem robu mestnega jedra Nove Gorice in njen vpis v register nepremične kulturne dediščine.",
+  url:"https://www.zvkds.si/primeri-dobrih-praks/zelezniska-postaja-v-novi-gorici/",link:"Odpri predstavitev postaje na ZVKDS"
 };
 const itineraryStories = {
   "claudio-bronzin": {
@@ -389,8 +455,196 @@ const itineraryStories = {
         ]
       }
     ]
+  },
+  "leonarda-sircelj": {
+    title: {
+      it: "Da Selo a Salcano, senza tracciare la strada",
+      sl: "Vsak dan iz Sela v Solkan",
+      en: "A daily journey from Selo to Solkan"
+    },
+    years: "1956",
+    map: "salcano",
+    summary: {
+      it: "Dal 12 luglio 1956 Leonarda andava ogni giorno in treno da Selo a Nuova Gorizia e proseguiva a piedi verso Salcano, dove lavorava con una collega. La testimonianza nomina alcuni luoghi e vie, ma non permette di tracciare l’itinerario esatto.",
+      sl: "Od 12. julija 1956 se je Leonarda vsak dan z vlakom vozila iz Sela v Novo Gorico, nato pa peš nadaljevala proti Solkanu, kjer je delala s sodelavko. Pričevanje omenja kraje in ulice, ne določa pa natančne poti.",
+      en: "From 12 July 1956, Leonarda travelled each day by train from Selo to Nova Gorica / Nuova Gorizia, then walked on towards Solkan / Salcano, where she worked with a colleague. Her testimony names places and streets but does not let us plot her exact route."
+    },
+    stops: [
+      {
+        id: "stazione",
+        point: "station",
+        place: {
+          it: "Da Selo alla stazione di Nuova Gorizia",
+          sl: "Iz Sela do železniške postaje Nova Gorica",
+          en: "From Selo to Nova Gorica railway station"
+        },
+        date: {
+          it: "Dal 12 luglio 1956 · ogni giorno",
+          sl: "Od 12. julija 1956 · vsak dan",
+          en: "From 12 July 1956 · daily"
+        },
+        title: {
+          it: "Il treno da Selo",
+          sl: "Z vlakom iz Sela",
+          en: "The train from Selo"
+        },
+        text: {
+          it: "Nella testimonianza pubblicata su Kamra, Leonarda ricorda di aver iniziato il lavoro temporaneo il 12 luglio 1956 e di andare ogni giorno in treno da Selo a Nuova Gorizia. La testimonianza non identifica una stazione di partenza a Selo: sulla carta è indicata soltanto la stazione di Nuova Gorizia.",
+          sl: "V pričevanju, objavljenem na portalu Kamra, Leonarda pove, da je začasno delo začela 12. julija 1956 in se vsak dan z vlakom vozila iz Sela v Novo Gorico. Pričevanje ne navaja odhodne postaje v Selu, zato je na zemljevidu označena le železniška postaja v Novi Gorici.",
+          en: "In her testimony published by Kamra, Leonarda says she began the temporary job on 12 July 1956 and travelled by train from Selo to Nova Gorica each day. She does not identify a departure station in Selo, so only Nova Gorica railway station is plotted."
+        },
+        refs: ["kamraTestimony"]
+      },
+      {
+        id: "dostop-postaja",
+        point: "station",
+        place: {
+          it: "Stazione di Nuova Gorizia",
+          sl: "Železniška postaja Nova Gorica",
+          en: "Nova Gorica railway station"
+        },
+        date: {
+          it: "Ogni giorno",
+          sl: "Vsak dan",
+          en: "Daily"
+        },
+        title: {
+          it: "L’accesso anteriore era chiuso",
+          sl: "Sprednji dostop je bil zaprt",
+          en: "The front access was closed"
+        },
+        text: {
+          it: "Leonarda racconta che l’accesso anteriore della stazione era chiuso. Lei e la collega passavano dal lato posteriore per proseguire verso Salcano. Il punto indica il complesso della stazione attuale, non un ingresso preciso: la testimonianza non localizza il passaggio posteriore.",
+          sl: "Leonarda pripoveduje, da je bil dostop do sprednje strani železniške postaje zaprt. S sodelavko sta po zadnji strani nadaljevali proti Solkanu. Točka označuje današnji kompleks postaje, ne določenega vhoda: pričevanje zadnjega prehoda ne umešča natančneje.",
+          en: "Leonarda says access to the front of the station was closed. She and her colleague went along the back as they continued towards Solkan. The point identifies the present-day station complex, not an exact entrance: her testimony does not locate the rear passage."
+        },
+        refs: ["kamraTestimony", "leonarda-station", "square2010"],
+        document: "transalpina-2010"
+      },
+      {
+        id: "ulice",
+        point: null,
+        place: {
+          it: "Prvomajska · Partizanska · Kolodvorska",
+          sl: "Prvomajska · Partizanska · Kolodvorska",
+          en: "Prvomajska · Partizanska · Kolodvorska"
+        },
+        date: {
+          it: "Ogni giorno; talvolta via Kolodvorska",
+          sl: "Vsak dan; včasih po Kolodvorski",
+          en: "Daily; sometimes via Kolodvorska"
+        },
+        title: {
+          it: "Le vie nominate da Leonarda",
+          sl: "Ulice, ki jih omenja Leonarda",
+          en: "The streets Leonarda named"
+        },
+        text: {
+          it: "Leonarda nomina le vie Prvomajska e Partizanska nel cammino verso Salcano e ricorda che talvolta accorciavano passando per Kolodvorska. I nomi delle strade vengono dalla sua testimonianza in sloveno. Non è tracciata una linea: il racconto non specifica il percorso strada per strada né quanto siano cambiati gli accessi dal 1956.",
+          sl: "Leonarda pri hoji proti Solkanu omenja ulici Prvomajska in Partizanska ter se spominja, da sta pot včasih skrajšali po Kolodvorski. Imena ulic so povzeta iz njenega pričevanja. Pot ni narisana: pripoved ne določa natančnega poteka po ulicah, prav tako ni preverjeno, kako so se dostopi od leta 1956 spremenili.",
+          en: "Leonarda names Prvomajska and Partizanska streets on the walk towards Solkan and recalls that they sometimes took a shortcut via Kolodvorska. These names come from her Slovene testimony. No line is drawn: the account does not specify the street-by-street path or how access has changed since 1956."
+        },
+        refs: ["kamraTestimony"]
+      },
+      {
+        id: "vila-bartolomei",
+        point: "villa",
+        place: {
+          it: "Villa Bartolomei, Salcano",
+          sl: "Vila Bartolomei, Solkan",
+          en: "Villa Bartolomei, Solkan"
+        },
+        date: {
+          it: "Dal 12 luglio 1956",
+          sl: "Od 12. julija 1956",
+          en: "From 12 July 1956"
+        },
+        title: {
+          it: "Un ufficio a Villa Bartolomei",
+          sl: "Pisarna v Vili Bartolomei",
+          en: "An office at Villa Bartolomei"
+        },
+        text: {
+          it: "Leonarda racconta che lei e una collega avevano l’ufficio nella Villa Bartolomei. Il Goriški muzej la localizza a Žabji kraj, a Salcano, all’indirizzo Pod vinogradi 2. Il punto indica la villa oggi, non la stanza dell’ufficio del 1956.",
+          sl: "Leonarda pripoveduje, da sta s sodelavko imeli pisarno v Vili Bartolomei. Goriški muzej jo umešča v Žabji kraj v Solkanu, na naslovu Pod vinogradi 2. Točka označuje današnjo vilo, ne pisarniške sobe iz leta 1956.",
+          en: "Leonarda says she and a colleague had their office in Villa Bartolomei. Goriški muzej places the villa in Žabji kraj, Solkan, at Pod vinogradi 2. The point marks the present-day villa, not the room used as an office in 1956."
+        },
+        refs: ["kamraTestimony", "leonarda-villa-goriskimuzej", "leonarda-villa"]
+      },
+      {
+        id: "dovolilnica",
+        point: null,
+        place: {
+          it: "Fascia di 100 metri · non localizzata",
+          sl: "100-metrski pas · ni umeščen",
+          en: "100-metre strip · not located"
+        },
+        date: {
+          it: "Durante l’impiego temporaneo",
+          sl: "Med začasno zaposlitvijo",
+          en: "During the temporary job"
+        },
+        title: {
+          it: "Il permesso ricordato da Leonarda",
+          sl: "Dovolilnica, ki se je spominja Leonarda",
+          en: "The permit Leonarda remembered"
+        },
+        text: {
+          it: "Leonarda dice che lei e la collega avevano un permesso per muoversi nella fascia di cento metri e ne ricorda la formula. È una frase riportata nella testimonianza, non la riproduzione del documento. Il racconto non definisce i confini della fascia: non la disegniamo sulla carta.",
+          sl: "Leonarda pravi, da sta s sodelavko imeli dovolilnico za gibanje v sto metrov širokem pasu, in se spominja njenega besedila. To je navedek iz pričevanja, ne reprodukcija dokumenta. Pripoved ne določa meja pasu, zato ga ne rišemo na zemljevidu.",
+          en: "Leonarda says she and her colleague had a permit to move within a strip one hundred metres wide, and remembers its wording. This is wording recalled in her testimony, not a reproduction of the document. The account does not define the strip’s boundaries, so it is not drawn on the map."
+        },
+        quote: "Imeli sva dovoljenje »dozvola za kretanje v 100 meterskom pojasu«.",
+        quoteTranslation: {
+          it: "Avevamo un permesso «per muoverci nella fascia di cento metri».",
+          sl: "",
+          en: "We had a permit ‘to move within a strip one hundred metres wide.’"
+        },
+        quoteCredit: {
+          it: "Leonarda Šircelj, testimonianza in sloveno pubblicata dalla Goriška knjižnica Franceta Bevka su Kamra, 17 ottobre 2016.",
+          sl: "Leonarda Šircelj, pričevanje v slovenščini, ki ga je Goriška knjižnica Franceta Bevka objavila na portalu Kamra 17. oktobra 2016.",
+          en: "Leonarda Šircelj, testimony in Slovene published by Goriška knjižnica Franceta Bevka on Kamra, 17 October 2016."
+        },
+        refs: ["kamraTestimony"]
+      }
+    ]
   }
 };
+
+function itineraryLocale(value) {
+  if (value && typeof value === "object") {
+    return value[document.documentElement.lang] ?? value.it ?? value.en ?? "";
+  }
+  if (typeof value === "string" && document.documentElement.lang !== "it" && window.atlasEdition?.t) {
+    return window.atlasEdition.t(value);
+  }
+  return value ?? "";
+}
+
+function itineraryCount(count) {
+  const lang = document.documentElement.lang;
+  if (lang === "en") return `${count} ${count === 1 ? "stop" : "stops"}`;
+  if (lang === "sl") {
+    const form = new Intl.PluralRules("sl").select(count);
+    const word = {one:"postanek",two:"postanka",few:"postanki",other:"postankov"}[form];
+    return `${count} ${word}`;
+  }
+  return `${count} ${count === 1 ? "tappa" : "tappe"}`;
+}
+
+function itineraryStepLabel(index, total) {
+  const lang = document.documentElement.lang;
+  if (lang === "en") return `Stop ${index} of ${total}`;
+  if (lang === "sl") return `Postanek ${index} od ${total}`;
+  return `Tappa ${index} di ${total}`;
+}
+
+function itineraryBiographyLabel(name) {
+  const lang = document.documentElement.lang;
+  if (lang === "en") return `Read ${name}’s biography`;
+  if (lang === "sl") return `Preberite biografijo: ${name}`;
+  return `Leggi la biografia di ${name}`;
+}
 
 function itinerariesIndexPage() {
   const cards = Object.entries(itineraryStories).map(([id,story]) => {
@@ -398,8 +652,8 @@ function itinerariesIndexPage() {
     const map = itineraryMaps[story.map];
     return `<li><a class="itinerary-card" href="#itinerari/${id}">
       <img src="${escapeText(map.small)}" width="${map.width}" height="${map.height}" loading="lazy" alt="">
-      <span class="itinerary-card-copy"><span class="micro overline">${escapeText(story.years)} · ${story.stops.length} tappe</span>
-      <strong>${escapeText(person.name)}</strong><span>${escapeText(story.title)}</span><small>${escapeText(story.summary)}</small></span>
+      <span class="itinerary-card-copy"><span class="micro overline">${escapeText(itineraryLocale(story.years))} · ${escapeText(itineraryCount(story.stops.length))}</span>
+      <strong>${escapeText(person.name)}</strong><span>${escapeText(itineraryLocale(story.title))}</span><small>${escapeText(itineraryLocale(story.summary))}</small></span>
       <span class="itinerary-card-arrow" aria-hidden="true">↗</span>
     </a></li>`;
   }).join("");
@@ -412,6 +666,27 @@ function itinerariesIndexPage() {
 }
 
 function itineraryMapMarkup(id, story, map, activeId) {
+  if (map.pointOnly) {
+    const lang = document.documentElement.lang;
+    const activePoint = story.stops.find(stop => stop.id === activeId)?.point;
+    const labels = Object.entries(map.places).map(([placeId,place]) => {
+      const activeStop = story.stops.find(stop => stop.id === activeId && stop.point === placeId);
+      const associatedStop = activeStop || story.stops.find(stop => stop.id === place.stopId);
+      const associatedIndex = story.stops.indexOf(associatedStop);
+      const active = activePoint === placeId;
+      const action = lang === "en" ? "Read the related stop" : lang === "sl" ? "Preberite povezani postanek" : "Leggi la tappa collegata";
+      return `<span class="itinerary-map-point" aria-hidden="true" style="left:${place.x}%;top:${place.y}%"></span>
+        <a class="itinerary-map-label align-${place.align}${active ? " is-current" : ""}" href="#itinerari/${id}/${associatedStop.id}"
+          style="left:${place.lx}%;top:${place.ly}%"${active ? ' aria-current="step"' : ""}
+          aria-label="${escapeText(itineraryStepLabel(associatedIndex+1,story.stops.length))}: ${escapeText(itineraryLocale(place.label))}. ${escapeText(action)}: ${escapeText(itineraryLocale(associatedStop?.title))}">
+          <span class="itinerary-map-copy"><strong>${escapeText(itineraryLocale(place.label))}</strong><small>${escapeText(action)}</small></span>
+        </a>`;
+    }).join("");
+    return `<div class="itinerary-map" id="itinerary-map-${id}">
+      <img src="${escapeText(map.src)}" width="${map.width}" height="${map.height}" alt="${escapeText(itineraryLocale(map.alt))}" decoding="async">
+      <div class="itinerary-map-labels">${labels}</div><span class="atlas-map-scale" aria-hidden="true">500 m</span>
+    </div>`;
+  }
   const mapAspect = map.width / map.height;
   // Six dated stops share four positions on the Bosnia map. Put the labels
   // on separate rows and keep the raster centred at its native aspect ratio.
@@ -435,37 +710,48 @@ function itineraryMapMarkup(id, story, map, activeId) {
     lines.push(`<line x1="${place.x*10}" y1="${pointY*10}" x2="${lx*10}" y2="${ly*10}" vector-effect="non-scaling-stroke"/>`);
     const active = stop.id===activeId;
     const number = String(index+1).padStart(2,"0");
-    const title = `${number}. ${stop.place}, ${stop.date}: ${stop.title}`;
+    const title = `${number}. ${itineraryLocale(stop.place)}, ${itineraryLocale(stop.date)}: ${itineraryLocale(stop.title)}`;
     return `<span class="itinerary-map-point" aria-hidden="true" style="left:${place.x}%;top:${pointY}%"></span>
       <a class="itinerary-map-label align-${place.align}${active ? " is-current" : ""}" href="#itinerari/${id}/${stop.id}"
         style="left:${lx}%;top:${ly}%"${active ? ' aria-current="step"' : ""}
-        aria-label="Tappa ${index+1} di ${story.stops.length}: ${escapeText(title)}">
-        <span class="itinerary-map-number">${index+1}</span><span class="itinerary-map-copy"><strong>${escapeText(place.label)}</strong><small>${escapeText(stop.date)}</small></span>
+        aria-label="${escapeText(itineraryStepLabel(index+1,story.stops.length))}: ${escapeText(title)}">
+        <span class="itinerary-map-number">${index+1}</span><span class="itinerary-map-copy"><strong>${escapeText(itineraryLocale(place.label))}</strong><small>${escapeText(itineraryLocale(stop.date))}</small></span>
       </a>`;
   }).join("");
   return `<div class="itinerary-map${stackedLabels ? " itinerary-map--expanded" : ""}"${stackedLabels ? ' style="aspect-ratio:'+frameAspect+'"' : ""} id="itinerary-map-${id}">
-    <img src="${escapeText(map.src)}" srcset="${escapeText(map.small)} 750w, ${escapeText(map.src)} ${map.width}w" sizes="(max-width:760px) 100vw, (max-width:1100px) 52vw, 620px"
+    <img src="${escapeText(map.src)}" ${map.small !== map.src ? `srcset="${escapeText(map.small)} 750w, ${escapeText(map.src)} ${map.width}w"` : ""} sizes="(max-width:760px) 100vw, (max-width:1100px) 52vw, 620px"
       width="${map.width}" height="${map.height}" alt="${escapeText(map.alt)}" decoding="async">
     <svg class="itinerary-leaders" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">${lines.join("")}</svg>
-    <div class="itinerary-map-labels">${labels}</div>
+    <div class="itinerary-map-labels">${labels}</div>${map === itineraryMaps.salcano ? '<span class="atlas-map-scale" aria-hidden="true">500 m</span>' : ""}
   </div>`;
 }
 
 function itineraryStopMarkup(personId, story, stop, index, refs) {
-  const document = stop.document ? visualDocumentsById[stop.document] : null;
-  const documentPlate = document?.plates?.[0] && Object.hasOwn(plates,document.plates[0]) ?
-    `<section class="itinerary-document">${plateFigure(document.plates[0])}</section>` : "";
+  const visualDocument = stop.document ? visualDocumentsById[stop.document] : null;
+  const documentPlate = visualDocument?.plates?.[0] && Object.hasOwn(plates,visualDocument.plates[0]) ?
+    `<section class="itinerary-document">${plateFigure(visualDocument.plates[0])}</section>` : "";
   const previous = story.stops[index-1];
   const next = story.stops[index+1];
   const navigation = `<nav class="itinerary-step-nav" aria-label="Tappe vicine">
-    ${previous ? `<a href="#itinerari/${personId}/${previous.id}"><span aria-hidden="true">←</span> ${escapeText(previous.title)}</a>` : `<span class="itinerary-nav-spacer"></span>`}
-    ${next ? `<a href="#itinerari/${personId}/${next.id}">${escapeText(next.title)} <span aria-hidden="true">→</span></a>` : `<span class="itinerary-nav-spacer"></span>`}
+    ${previous ? `<a href="#itinerari/${personId}/${previous.id}"><span aria-hidden="true">←</span> ${escapeText(itineraryLocale(previous.title))}</a>` : `<span class="itinerary-nav-spacer"></span>`}
+    ${next ? `<a href="#itinerari/${personId}/${next.id}">${escapeText(itineraryLocale(next.title))} <span aria-hidden="true">→</span></a>` : `<span class="itinerary-nav-spacer"></span>`}
   </nav>`;
+  const quote = stop.quote ? `<figure class="evidence-quote">
+    <blockquote dir="auto" lang="sl" translate="no">${escapeText(stop.quote)}</blockquote>
+    ${itineraryLocale(stop.quoteTranslation) ? `<p><span lang="${document.documentElement.lang}" translate="no">${escapeText(itineraryLocale(stop.quoteTranslation))}</span></p>` : ""}
+    <figcaption>${escapeText(itineraryLocale(stop.quoteCredit))}</figcaption>
+  </figure>` : "";
   return `<article class="itinerary-stop" aria-labelledby="itinerary-stop-${stop.id}-title">
-    <p class="micro overline">Tappa ${index+1} di ${story.stops.length} · ${escapeText(stop.date)} · ${escapeText(stop.place)}</p>
-    <h2 tabindex="-1" id="itinerary-stop-${stop.id}-title">${escapeText(stop.title)}</h2>
-    <p>${escapeText(stop.text)}</p>${storyReferences(stop.refs,refs)}${documentPlate}${navigation}
+    <p class="micro overline">${escapeText(itineraryStepLabel(index+1,story.stops.length))} · ${escapeText(itineraryLocale(stop.date))} · ${escapeText(itineraryLocale(stop.place))}</p>
+    <h2 tabindex="-1" id="itinerary-stop-${stop.id}-title">${escapeText(itineraryLocale(stop.title))}</h2>
+    <p>${escapeText(itineraryLocale(stop.text))}</p>${quote}${stop.excerpt ? `<blockquote translate="no">${escapeText(stop.excerpt)}</blockquote><p class="itinerary-excerpt-credit">${escapeText(itineraryLocale(stop.edition))}</p>` : ""}${storyReferences(stop.refs,refs)}${documentPlate}${navigation}
   </article>`;
+}
+
+function itineraryMapCreditMarkup(map) {
+  if (!map.pointOnly) return satelliteCredit();
+  const coordinateLinks = Object.values(map.places).map(place => `<span><a class="external" href="${escapeText(place.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeText(itineraryLocale(place.sourceLabel))}<span class="sr-only"> (nuova scheda)</span></a>${place.officialSourceUrl ? ` · <a class="external" href="${escapeText(place.officialSourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeText(itineraryLocale(place.officialSourceLabel))}<span class="sr-only"> (nuova scheda)</span></a>` : ""} · <a class="external" href="${escapeText(place.mapUrl)}" target="_blank" rel="noopener noreferrer">${escapeText(itineraryLocale(place.mapLinkLabel))}<span class="sr-only"> (nuova scheda)</span></a></span>`).join(" ");
+  return `${satelliteCredit()}<br>${escapeText(itineraryLocale(map.credit))}<br>${coordinateLinks}`;
 }
 
 function itineraryPage(personId, requestedStop) {
@@ -476,22 +762,22 @@ function itineraryPage(personId, requestedStop) {
   const active = story.stops[activeIndex];
   const refs = [...new Set(story.stops.flatMap(stop=>stop.refs))];
   const list = story.stops.map((stop,index)=>`<li><a href="#itinerari/${personId}/${stop.id}" class="itinerary-timeline-link${stop.id===active.id ? " is-current" : ""}"${stop.id===active.id ? ' aria-current="step"' : ""}>
-    <span class="itinerary-timeline-number">${String(index+1).padStart(2,"0")}</span><span><small>${escapeText(stop.date)} · ${escapeText(stop.place)}</small><strong>${escapeText(stop.title)}</strong></span>
+    <span class="itinerary-timeline-number">${String(index+1).padStart(2,"0")}</span><span><small>${escapeText(itineraryLocale(stop.date))} · ${escapeText(itineraryLocale(stop.place))}</small><strong>${escapeText(itineraryLocale(stop.title))}</strong></span>
   </a></li>`).join("");
-  const related = story.related && itineraryStories[story.related] ? `<p class="itinerary-related">${story.map===itineraryStories[story.related].map ? "Altre tappe fra l’Istria e la Toscana" : "Un altro itinerario"} <a href="#itinerari/${story.related}">${escapeText(people[story.related].name)} · ${escapeText(itineraryStories[story.related].title)}</a></p>` : "";
+  const related = story.related && itineraryStories[story.related] ? `<p class="itinerary-related">${story.map===itineraryStories[story.related].map ? "Altre tappe fra l’Istria e la Toscana" : "Un altro itinerario"} <a href="#itinerari/${story.related}">${escapeText(people[story.related].name)} · ${escapeText(itineraryLocale(itineraryStories[story.related].title))}</a></p>` : "";
   main.innerHTML = `<div class="wrap inner-page itinerary-reader">
     <nav class="crumbs" aria-label="Percorso"><a href="#inizio">Inizio</a><span aria-hidden="true">›</span><a href="#itinerari">Itinerari</a><span aria-hidden="true">›</span><span>${escapeText(person.name)}</span></nav>
-    <header class="itinerary-head"><p class="micro overline">${escapeText(story.years)} · ${escapeText(map.label)}</p><h1 tabindex="-1" id="itinerary-title">${escapeText(person.name)}</h1>
-      <p class="itinerary-headline">${escapeText(story.title)}</p><p class="lead">${escapeText(story.summary)}</p>
-      <a class="text-action" href="#vite/${personId}">Leggi la biografia di ${escapeText(person.name)} ${icon("right")}</a></header>
+    <header class="itinerary-head"><p class="micro overline">${escapeText(itineraryLocale(story.years))} · ${escapeText(itineraryLocale(map.label))}</p><h1 tabindex="-1" id="itinerary-title">${escapeText(person.name)}</h1>
+      <p class="itinerary-headline">${escapeText(itineraryLocale(story.title))}</p><p class="lead">${escapeText(itineraryLocale(story.summary))}</p>
+      <a class="text-action" href="#vite/${personId}">${escapeText(itineraryBiographyLabel(person.name))} ${icon("right")}</a></header>
     <div class="itinerary-layout">
       <figure class="itinerary-map-figure" aria-describedby="itinerary-map-credit">
-        <p class="micro overline itinerary-map-heading">${escapeText(map.label)} · tappe documentate</p>
+        <p class="micro overline itinerary-map-heading">${escapeText(map.pointOnly ? itineraryLocale(map.heading) : `${itineraryLocale(map.label)} · ${document.documentElement.lang === "en" ? "documented stops" : document.documentElement.lang === "sl" ? "dokumentirani postanki" : "tappe documentate"}`)}</p>
         ${itineraryMapMarkup(personId,story,map,active.id)}
-        <figcaption id="itinerary-map-credit">${escapeText(map.alt)}<br>${satelliteCredit()}</figcaption>
+        <figcaption id="itinerary-map-credit">${escapeText(itineraryLocale(map.alt))}<br>${itineraryMapCreditMarkup(map)}</figcaption>
       </figure>
       <div class="itinerary-reading">
-        <nav class="itinerary-timeline" aria-label="Tappe in ordine cronologico"><h2>In ordine cronologico</h2><ol>${list}</ol></nav>
+        <nav class="itinerary-timeline" aria-label="${document.documentElement.lang === "en" ? "Stops in chronological order" : document.documentElement.lang === "sl" ? "Postanki v časovnem zaporedju" : "Tappe in ordine cronologico"}"><h2>${document.documentElement.lang === "en" ? "In chronological order" : document.documentElement.lang === "sl" ? "V časovnem zaporedju" : "In ordine cronologico"}</h2><ol>${list}</ol></nav>
         ${itineraryStopMarkup(personId,story,active,activeIndex,refs)}${related}
       </div>
     </div>

@@ -1,0 +1,437 @@
+{
+  "id": "radio-capodistria",
+  "title": {
+    "it": "Le frequenze del confine",
+    "en": "Frequencies Across the Border",
+    "sl": "Frekvence na meji"
+  },
+  "intro": {
+    "it": "Radio Capodistria nacque nel 1949 a Koper, in un territorio segnato dalla divisione del dopoguerra. Le fonti distinguono il primo segnale del 24 maggio dal programma regolare del giorno seguente; un palinsesto stampato nel 1951 mostra notiziari in tre lingue. La carriera di Mario Abram documenta il lavoro dietro quel servizio, mentre le fonti consultate non identificano una registrazione audio del 1949; RaiPlay Sound offre invece un racconto retrospettivo del 2024.",
+    "en": "Radio Capodistria began in 1949 in Koper, in a territory shaped by the postwar division. Sources distinguish the first signal on 24 May from the regular programme the following day; a 1951 printed schedule shows news bulletins in three languages. Mario Abram’s career documents the work behind the service, while the sources consulted do not identify a 1949 recording; RaiPlay Sound instead offers a retrospective account published in 2024.",
+    "sl": "Radio Capodistria je začel oddajati leta 1949 v Kopru, na ozemlju, ki ga je zaznamovala povojna razdelitev. Viri razlikujejo med prvim signalom 24. maja in začetkom rednega programa naslednji dan; natisnjena sporedna objava iz leta 1951 kaže poročila v treh jezikih. Kariera Maria Abrama dokumentira delo za tem programom. V pregledanih virih ni bil prepoznan zvočni posnetek iz leta 1949; RaiPlay Sound pa ponuja retrospektivno pripoved iz leta 2024."
+  },
+  "chapters": [
+    {
+      "id": "inizio-delle-trasmissioni",
+      "placeId": "capodistria",
+      "years": "1949–1954",
+      "title": {
+        "it": "Un primo segnale, poi il programma regolare",
+        "en": "A First Signal, Then Regular Programmes",
+        "sl": "Prvi signal, nato redni program"
+      },
+      "paragraphs": [
+        {
+          "it": "La rivista interna di RTV Slovenija, nel 2024, colloca il primo segnale del «primo radio della Primorska» al 24 maggio 1949, sulle frequenze allora condivise; aggiunge che il programma regolare iniziò il 25 maggio. Una pagina celebrativa dello stesso anno presenta invece il 25 maggio come nascita di Radio Capodistria. Le due date descrivono momenti diversi, non provano che sia sopravvissuto un audio del primo giorno.",
+          "en": "In 2024, RTV Slovenija’s internal magazine dated the first signal of the “first Primorska radio” to 24 May 1949, on shared frequencies, and said regular programmes began on 25 May. An anniversary page from the same year instead gives 25 May as Radio Capodistria’s founding date. The dates refer to different milestones; neither establishes that audio from the first day survives.",
+          "sl": "Interna revija RTV Slovenija je leta 2024 zapisala, da se je »prvi primorski radio« prvič oglasil 24. maja 1949 na skupnih frekvencah, redni program pa je stekel 25. maja. Jubilejna stran iz istega leta 25. maj navaja kot datum ustanovitve Radia Capodistria. Datuma označujeta različna mejnika; nobeden ne dokazuje, da se je ohranil zvočni posnetek prvega dne."
+        },
+        {
+          "it": "La voce aveva sede a Koper con il nome Radio jugoslovanske cone Trsta, affiancato dalla forma italiana Radio Trieste zona Jugoslava. La biografia di Mario Abram in Slovenska biografija descrive l’emittente come bilingue; indica che nel 1954 diventò una stazione ripetitrice di Radio Ljubljana. Il nome Radio Capodistria si affermò negli anni successivi.",
+          "en": "The station was based in Koper and called Radio jugoslovanske cone Trsta, alongside the Italian name Radio Trieste zona Jugoslava. Mario Abram’s biography in Slovenska biografija describes it as bilingual and says that in 1954 it became a relay station for Radio Ljubljana. The name Radio Capodistria took hold in the following years.",
+          "sl": "Radijska postaja je imela sedež v Kopru in se je imenovala Radio jugoslovanske cone Trsta; v italijanščini Radio Trieste zona Jugoslava. Biografija Maria Abrama v Slovenski biografiji jo opisuje kot dvojezično in navaja, da je leta 1954 postala relejna postaja Radia Ljubljana. Ime Radio Capodistria se je uveljavilo v naslednjih letih."
+        }
+      ],
+      "evidence": [
+        {
+          "label": {
+            "it": "Primo segnale",
+            "en": "First signal",
+            "sl": "Prvi signal"
+          },
+          "value": {
+            "it": "24 maggio 1949, secondo la retrospettiva RTV del 2024.",
+            "en": "24 May 1949, according to RTV’s 2024 retrospective.",
+            "sl": "24. maj 1949 po retrospektivi RTV iz leta 2024."
+          }
+        },
+        {
+          "label": {
+            "it": "Programma regolare",
+            "en": "Regular programmes",
+            "sl": "Redni program"
+          },
+          "value": {
+            "it": "Dal 25 maggio 1949. La pagina celebrativa RTV usa il 25 maggio come data di nascita.",
+            "en": "From 25 May 1949. RTV’s anniversary page uses 25 May as the founding date.",
+            "sl": "Od 25. maja 1949. Jubilejna stran RTV navaja 25. maj kot datum ustanovitve."
+          }
+        },
+        {
+          "label": {
+            "it": "Audio del 1949",
+            "en": "1949 audio",
+            "sl": "Zvočni posnetek iz leta 1949"
+          },
+          "value": {
+            "it": "Nessuna registrazione originale identificata nelle fonti consultate; non è stata ricreata né trascritta una voce d’epoca.",
+            "en": "No original recording was identified in the sources consulted; no period voice has been recreated or transcribed.",
+            "sl": "V pregledanih virih ni bil prepoznan noben izvirni posnetek; glas iz tistega časa ni bil poustvarjen ali prepisan."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Radio Koper in Radio Capodistria praznujeta 75 let",
+          "url": "https://img.rtvslo.si/_files/2024/12/13/26_544489238385656082_kricac-01-24.pdf#page=4",
+          "detail": {
+            "it": "Kričač, periodico interno di RTV Slovenija, n. 1/2024, p. 6: distingue il primo segnale del 24 maggio 1949 dall’avvio del programma regolare il 25 maggio; registra reti di trasmissione separate dal 1979.",
+            "en": "Kričač, RTV Slovenija’s internal magazine, issue 1/2024, p. 6: distinguishes the first signal on 24 May 1949 from the start of regular programmes on 25 May; records separate transmission networks from 1979.",
+            "sl": "Kričač, interno glasilo RTV Slovenija, št. 1/2024, str. 6: razlikuje med prvim signalom 24. maja 1949 in začetkom rednega programa 25. maja; navaja ločeni oddajni mreži od leta 1979."
+          },
+          "by": "RTV Slovenija, Kričač",
+          "date": "2024 · št. 1, str. 6"
+        },
+        {
+          "title": "Radio Capodistria festeggia i suoi primi 75 anni",
+          "url": "https://www.rtvslo.si/capodistria/radio-capodistria/notizie/editoriale/radio-capodistria-festeggia-i-suoi-primi-75-anni",
+          "detail": {
+            "it": "Pagina celebrativa RTV: presenta il 25 maggio 1949 come nascita dell’emittente e annuncia la diretta pubblica del 25 maggio 2024.",
+            "en": "RTV anniversary page: gives 25 May 1949 as the station’s founding date and announces the public live broadcast on 25 May 2024.",
+            "sl": "Jubilejna stran RTV: 25. maj 1949 navaja kot datum ustanovitve postaje in napoveduje javno oddajo v živo 25. maja 2024."
+          },
+          "by": "RTV Slovenija, Radio Capodistria",
+          "date": "25 maggio 2024"
+        },
+        {
+          "title": "Abram, Mario (1920–2004)",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi917611/",
+          "detail": {
+            "it": "Branko Marušič, Novi Slovenski biografski leksikon: denominazioni della stazione, sede a Koper, carattere bilingue e trasformazione in ripetitrice nel 1954.",
+            "en": "Branko Marušič, Novi Slovenski biografski leksikon: station names, Koper base, bilingual character and its change to a relay station in 1954.",
+            "sl": "Branko Marušič, Novi Slovenski biografski leksikon: imeni radijske postaje, sedež v Kopru, dvojezični značaj in preobrazba v relejno postajo leta 1954."
+          },
+          "by": "Branko Marušič, Slovenska biografija / SAZU–ZRC",
+          "date": "2013 · Novi Slovenski biografski leksikon"
+        }
+      ],
+      "people": [
+        "mario-abram"
+      ]
+    },
+    {
+      "id": "palinsesto-1951",
+      "placeId": "capodistria",
+      "years": "1951",
+      "title": {
+        "it": "Un palinsesto sulla pagina del giornale",
+        "en": "A Schedule Printed in the Newspaper",
+        "sl": "Spored na časopisni strani"
+      },
+      "paragraphs": [
+        {
+          "it": "Il 7 febbraio 1951 il Primorski dnevnik stampò il programma del giorno per la «Radio — Jugosl. cone Trsta», sulle onde medie a 212,4 metri o 1412 kHz. La pagina elenca musica dal mattino, il concerto di mezzogiorno con la Sinfonia n. 36 di Mozart, una rassegna stampa slovena alle 14.45 e, alle 17.30, attualità politica in italiano.",
+          "en": "On 7 February 1951, Primorski dnevnik printed that day’s schedule for “Radio — Jugosl. cone Trsta”, on medium wave at 212.4 metres or 1412 kHz. The page lists music from the morning, a noon concert featuring Mozart’s Symphony No. 36, a Slovenian press review at 14:45 and Italian political current affairs at 17:30.",
+          "sl": "Primorski dnevnik je 7. februarja 1951 objavil dnevni spored za »Radio — Jugosl. cone Trsta« na srednjih valovih 212,4 metra oziroma 1412 kHz. Na strani so navedeni jutranja glasba, opoldanski koncert z Mozartovo Simfonijo št. 36, slovenski pregled tiska ob 14.45 in italijanske politične aktualnosti ob 17.30."
+        },
+        {
+          "it": "La griglia prosegue con rubriche e notiziari in italiano, sloveno e croato: «Z našim ljudstvom» in italiano alle 18.00, notiziario croato alle 18.45, bollettino italiano alle 19.15 e sloveno alle 19.30. Alle 21.00 è annunciata una trasmissione letteraria su France Prešeren; gli ultimi notiziari sono previsti alle 23.00 e 23.05 e la chiusura alle 23.30. È un orario pubblicato, non un registro di ciò che andò effettivamente in onda.",
+          "en": "The listing continues with programmes and bulletins in Italian, Slovenian and Croatian: “Z našim ljudstvom” in Italian at 18:00, a Croatian bulletin at 18:45, Italian news at 19:15 and Slovenian news at 19:30. A literary programme on France Prešeren is listed for 21:00; final bulletins are scheduled for 23:00 and 23:05, with sign-off at 23:30. This is a published schedule, not a log of what actually went on air.",
+          "sl": "Spored se nadaljuje z oddajami in poročili v italijanščini, slovenščini in hrvaščini: »Z našim ljudstvom« v italijanščini ob 18.00, hrvaško poročilo ob 18.45, italijansko ob 19.15 in slovensko ob 19.30. Ob 21.00 je napovedana literarna oddaja o Francetu Prešernu; zadnji poročili sta predvideni ob 23.00 in 23.05, konec oddajanja pa ob 23.30. Gre za objavljeni spored, ne za zapis dejanskega predvajanja."
+        }
+      ],
+      "evidence": [
+        {
+          "label": {
+            "it": "Pubblicato il",
+            "en": "Published on",
+            "sl": "Objavljeno"
+          },
+          "value": {
+            "it": "Mercoledì 7 febbraio 1951; Primorski dnevnik, anno VI, n. 31 (1719), p. 2.",
+            "en": "Wednesday, 7 February 1951; Primorski dnevnik, year VI, no. 31 (1719), p. 2.",
+            "sl": "Sreda, 7. februarja 1951; Primorski dnevnik, VI. letnik, št. 31 (1719), str. 2."
+          }
+        },
+        {
+          "label": {
+            "it": "Orario effettivo",
+            "en": "Actual broadcast",
+            "sl": "Dejansko predvajanje"
+          },
+          "value": {
+            "it": "Non verificato: la fonte è un palinsesto di giornale, non un registro della stazione o una registrazione.",
+            "en": "Unverified: the source is a newspaper schedule, not a station log or recording.",
+            "sl": "Ni preverjeno: vir je časopisni spored, ne zapisnik radijske postaje ali posnetek."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Primorski dnevnik, 7. februarja 1951",
+          "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-7DACBWT6/30a6f293-91fa-4dca-9d08-a63a4637a778/PDF#page=2",
+          "detail": {
+            "it": "Fascicolo VI, n. 31 (1719), p. 2: rubrica «Radio — Jugosl. cone Trsta» con frequenza, orari, generi e lingua previsti per mercoledì 7 febbraio 1951. È un palinsesto stampato, non una prova dell’esecuzione di ogni voce.",
+            "en": "Issue VI, no. 31 (1719), p. 2: “Radio — Jugosl. cone Trsta” listing with frequency, times, programme types and languages for Wednesday, 7 February 1951. It is a printed schedule, not proof that each item aired.",
+            "sl": "VI. letnik, št. 31 (1719), str. 2: rubrika »Radio — Jugosl. cone Trsta« z navedbo frekvence, ur, zvrsti in jezikov za sredo, 7. februarja 1951. Gre za natisnjen spored, ne dokaz, da so bile vse oddaje izvedene."
+          },
+          "by": "Primorski dnevnik",
+          "date": "7 febbraio 1951"
+        }
+      ],
+      "people": []
+    },
+    {
+      "id": "lavoro-archivio",
+      "placeId": "capodistria",
+      "years": "1950–2024",
+      "title": {
+        "it": "Il lavoro dietro la voce, e ciò che resta",
+        "en": "The Work Behind the Voice, and What Remains",
+        "sl": "Delo za glasom in ohranjeni zapisi"
+      },
+      "paragraphs": [
+        {
+          "it": "Mario Abram entrò alla radio nel 1950 come redattore del programma italiano e assistente del direttore; secondo la biografia di SAZU rimase in quell’incarico fino al 1961. Dopo il 1954 lavorò nella gestione della stazione ripetitrice e, dal 1º gennaio 1970 al 1973, diresse Radio Koper. La radio continuò a trasformarsi: dal 1979 Radio Koper e Radio Capodistria ebbero reti di trasmissione separate.",
+          "en": "Mario Abram joined the station in 1950 as editor of the Italian programme and assistant director; according to his SAZU biography, he held that post until 1961. After 1954 he managed the relay station and, from 1 January 1970 to 1973, directed Radio Koper. The service continued to change: from 1979, Radio Koper and Radio Capodistria had separate transmission networks.",
+          "sl": "Mario Abram se je radijski postaji pridružil leta 1950 kot urednik italijanskega programa in pomočnik upravnika; po biografiji SAZU je to delo opravljal do leta 1961. Po letu 1954 je vodil relejno postajo, od 1. januarja 1970 do leta 1973 pa Radio Koper. Radio se je še naprej spreminjal: od leta 1979 sta imela Radio Koper in Radio Capodistria ločeni oddajni mreži."
+        },
+        {
+          "it": "Le fonti non ricostruiscono una cronologia perfettamente lineare: un bollettino ufficiale del 1959 elenca Abram come assistente direttore, mentre una lettera del 1963 riprodotta in un volume documentario lo firma come direttore. La biografia SAZU data la direzione di Radio Koper al 1970–1973; la differenza di titoli e incarichi resta da chiarire. Nel 2024 l’emittente ha celebrato il 75º anniversario con una diretta pubblica e una conversazione dal vivo; il consuntivo RTV conferma l’evento, ma nelle fonti consultate non compare un replay pubblico da incorporare.",
+          "en": "The sources do not provide a perfectly linear job chronology: an official bulletin from 1959 lists Abram as assistant director, while a 1963 letter reproduced in a documentary volume names him as director. His SAZU biography dates his directorship of Radio Koper to 1970–1973; the difference in titles and posts remains unresolved. In 2024 the station marked its 75th anniversary with a public live broadcast and discussion; RTV’s annual report confirms the event, but the sources consulted do not provide a public replay to embed.",
+          "sl": "Viri ne omogočajo povsem enotne kronologije funkcij: uradni bilten iz leta 1959 Abrama navaja kot pomočnika direktorja, v pismu iz leta 1963, objavljenem v dokumentarnem zborniku, pa je podpisan kot direktor. Biografija SAZU njegovo vodenje Radia Koper umešča v leta 1970–1973; razlika v nazivih in funkcijah ostaja nepojasnjena. Leta 2024 je postaja 75-letnico obeležila z javno oddajo v živo in pogovorom; letno poročilo RTV dogodek potrjuje, vendar pregledani viri ne ponujajo javnega posnetka za vdelavo."
+        },
+        {
+          "it": "La pagina RaiPlay Sound offre un ascolto successivo, non l’audio della nascita: l’episodio n. 12, pubblicato il 25 aprile 2024 e indicato come lungo 9 minuti, racconta i 75 anni di Radio Capodistria dal punto di vista personale di Barbara Urizzi, che ricorda l’ascolto familiare di «Musica per voi». La sinossi richiama anche «Romagna Mia» e la guerra d’indipendenza slovena. È una traccia utile per studiare come l’emittente viene ricordata; il 1949 resta qui un racconto retrospettivo. Il confronto con il palinsesto del 1951 aiuta a distinguere la memoria personale dagli orari annunciati, che non provano da soli che ogni trasmissione sia andata in onda.",
+          "en": "RaiPlay Sound offers a later listen, not the sound of the station’s beginning: episode 12, published on 25 April 2024 and listed as nine minutes, tells the story of Radio Capodistria’s 75 years from Barbara Urizzi’s personal perspective; she recalls listening to «Musica per voi» with her family. The synopsis also mentions «Romagna Mia» and Slovenia’s war of independence. This is a source for how the station is remembered; 1949 remains a retrospective account here. Comparing it with the 1951 schedule helps distinguish personal memory from announced programme times, which alone do not prove that every item went on air.",
+          "sl": "RaiPlay Sound ponuja poznejšo pripoved, ne posnetka začetkov: 12. epizoda, objavljena 25. aprila 2024 in navedena kot 9-minutna, 75-letno zgodovino Radia Capodistria predstavi z osebnega vidika Barbare Urizzi, ki se spominja družinskega poslušanja oddaje »Musica per voi«. Povzetek omenja tudi valček »Romagna Mia« in slovensko osamosvojitveno vojno. To je vir za razumevanje, kako se postajo spominjajo in kako pripovedujejo njeno zgodovino; leto 1949 je tu predstavljeno retrospektivno. Primerjava s sporedom iz leta 1951 pomaga ločiti osebni spomin od napovedanih ur, ki same po sebi ne dokazujejo, da je bila vsaka oddaja tudi predvajana."
+        }
+      ],
+      "evidence": [
+        {
+          "label": {
+            "it": "Archivio sonoro, 1999",
+            "en": "Sound archive, 1999",
+            "sl": "Zvočni arhiv, 1999"
+          },
+          "value": {
+            "it": "Il catalogo del libro Radio kot Radio Koper elenca un’intervista registrata di Miloš Ivančič con Mario Abram e Alojz Vilhar, 11 febbraio 1999. Non offre un player per il nastro; non è stata accertata una licenza di riuso.",
+            "en": "The catalogue in Radio kot Radio Koper lists a recorded interview by Miloš Ivančič with Mario Abram and Alojz Vilhar, 11 February 1999. It does not provide a player for the recording; reuse permission has not been established.",
+            "sl": "Kazalo knjige Radio kot Radio Koper navaja posnet intervju Miloša Ivančiča z Mariem Abramom in Alojzem Vilharjem z dne 11. februarja 1999. Knjiga ne ponuja predvajalnika posnetka; dovoljenje za ponovno uporabo ni bilo ugotovljeno."
+          }
+        },
+        {
+          "label": {
+            "it": "Diretta del 2024",
+            "en": "2024 live broadcast",
+            "sl": "Oddaja v živo leta 2024"
+          },
+          "value": {
+            "it": "L’annuncio RTV fissava la diretta del 25 maggio, 8.00–12.30; il consuntivo RTV conferma una conversazione dal vivo. Non è stato individuato un link alla registrazione di quella specifica diretta: l’episodio RaiPlay del 25 aprile è un contenuto distinto, non il suo replay.",
+            "en": "RTV scheduled the live broadcast for 25 May, 08:00–12:30; its report confirms a live discussion. No link to a recording of that specific broadcast was identified: the 25 April RaiPlay episode is a separate item, not its replay.",
+            "sl": "RTV je oddajo v živo napovedal za 25. maj med 8.00 in 12.30; poročilo potrjuje pogovor v živo. Povezava do posnetka te konkretne oddaje ni bila najdena: epizoda RaiPlay z dne 25. aprila je ločena vsebina, ne njen ponovni predvajani posnetek."
+          }
+        },
+        {
+          "label": {
+            "it": "Ascolto retrospettivo disponibile",
+            "en": "Available retrospective listening",
+            "sl": "Dostopen retrospektivni zvočni vir"
+          },
+          "value": {
+            "it": "RaiPlay Sound, La mia radio in miniatura, episodio 12 «Rai Capodistria - Barbara Urizzi», 25 aprile 2024, 9 min. È un racconto successivo, non una registrazione del 1949 né il replay della diretta anniversario del 25 maggio.",
+            "en": "RaiPlay Sound, La mia radio in miniatura, episode 12, «Rai Capodistria - Barbara Urizzi», 25 April 2024, 9 min. It is a later account, not a 1949 recording or a replay of the 25 May anniversary broadcast.",
+            "sl": "RaiPlay Sound, La mia radio in miniatura, 12. epizoda »Rai Capodistria - Barbara Urizzi«, 25. april 2024, 9 min. Gre za poznejšo pripoved, ne za posnetek iz leta 1949 ali ponovitev jubilejne oddaje z dne 25. maja."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Radio Koper in Radio Capodistria praznujeta 75 let",
+          "url": "https://img.rtvslo.si/_files/2024/12/13/26_544489238385656082_kricac-01-24.pdf#page=4",
+          "detail": {
+            "it": "Kričač, periodico interno di RTV Slovenija, n. 1/2024, p. 6: separazione delle reti dal 1979 e riepilogo delle iniziative per il 75º anniversario.",
+            "en": "Kričač, RTV Slovenija’s internal magazine, issue 1/2024, p. 6: separate networks from 1979 and a summary of events for the 75th anniversary.",
+            "sl": "Kričač, interno glasilo RTV Slovenija, št. 1/2024, str. 6: ločeni mreži od leta 1979 in pregled dogodkov ob 75-letnici."
+          },
+          "by": "RTV Slovenija, Kričač",
+          "date": "2024 · št. 1, str. 6"
+        },
+        {
+          "title": "Abram, Mario (1920–2004)",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi917611/",
+          "detail": {
+            "it": "Branko Marušič, Novi Slovenski biografski leksikon: assunzione nel 1950, incarico editoriale e gestionale, stazione ripetitrice dal 1954 e direzione dal 1970 al 1973.",
+            "en": "Branko Marušič, Novi Slovenski biografski leksikon: hired in 1950, editorial and management roles, relay station from 1954 and directorship from 1970 to 1973.",
+            "sl": "Branko Marušič, Novi Slovenski biografski leksikon: zaposlitev leta 1950, uredniško in vodstveno delo, relejna postaja od leta 1954 ter direktorstvo v letih 1970–1973."
+          },
+          "by": "Branko Marušič, Slovenska biografija / SAZU–ZRC",
+          "date": "2013 · Novi Slovenski biografski leksikon"
+        },
+        {
+          "title": "Uradni vestnik Okraja Koper, št. 1",
+          "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-YH0R8KPX/487f637d-cd31-412f-808c-c5d36787c766/PDF#page=13",
+          "detail": {
+            "it": "Bollettino ufficiale del 16 gennaio 1959, p. 5 (PDF p. 13): nomina/elenco che riporta Mario Abram come assistente direttore di Radio Koper.",
+            "en": "Official bulletin dated 16 January 1959, p. 5 (PDF p. 13): appointment/listing that identifies Mario Abram as assistant director of Radio Koper.",
+            "sl": "Uradni vestnik z dne 16. januarja 1959, str. 5 (PDF str. 13): imenovanje oziroma seznam, ki Maria Abrama navaja kot pomočnika direktorja Radia Koper."
+          },
+          "by": "Uradni vestnik Okraja Koper",
+          "date": "16 gennaio 1959 · n. 1"
+        },
+        {
+          "title": "Unione degli Italiani dell’Istria e di Fiume, 1948–1967",
+          "url": "https://crsrv.org/PDF/Etnia/Giovanni-Radossi-Unione-degli-Italiani-dell-Istria-e-di-Fiume-1948-1967.pdf#page=545",
+          "detail": {
+            "it": "Il documento 62 riproduce una lettera da Koper del 9 marzo 1963, firmata «Il Direttore (Mario Abram)». È una riproduzione documentaria e contrasta con le date della direzione riportate dalla biografia SAZU; il rapporto fra titolo e incarichi non è chiarito.",
+            "en": "Document 62 reproduces a letter from Koper dated 9 March 1963, signed “Il Direttore (Mario Abram)”. This is a documentary reproduction and differs from the directorship dates in the SAZU biography; the relationship between title and post is unresolved.",
+            "sl": "Dokument 62 je pismo iz Kopra z dne 9. marca 1963, podpisano »Il Direttore (Mario Abram)«. Gre za dokumentarno reprodukcijo, ki se razlikuje od obdobja direktorstva v biografiji SAZU; razmerje med nazivom in funkcijo ni pojasnjeno."
+          },
+          "by": "Giovanni Radossi, Centro di ricerche storiche Rovigno",
+          "date": "2025 · doc. 62"
+        },
+        {
+          "title": "Radio kot Radio Koper",
+          "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-GFKBMG0Y",
+          "detail": {
+            "it": "Scheda e repertorio di Miloš Ivančič: a p. 191, il programma della fonoteca Na valovih časa elenca l’intervista del 11 febbraio 1999 con Mario Abram e Alojz Vilhar. La scheda non dà accesso a un player dell’intervista né una licenza per riutilizzarla.",
+            "en": "Miloš Ivančič’s catalogue: on p. 191, the fonoteka programme Na valovih časa lists the 11 February 1999 interview with Mario Abram and Alojz Vilhar. The catalogue does not provide an interview player or a reuse licence.",
+            "sl": "Katalog Miloša Ivančiča: na str. 191 je v seznamu fonotečnega programa Na valovih časa navedena oddaja z Mariem Abramom in Alojzem Vilharjem z dne 11. februarja 1999. Katalog ne omogoča poslušanja intervjuja in ne navaja dovoljenja za ponovno uporabo."
+          },
+          "by": "Miloš Ivančič",
+          "date": "2024 · p. 191"
+        },
+        {
+          "title": "Radio Capodistria festeggia i suoi primi 75 anni",
+          "url": "https://www.rtvslo.si/capodistria/radio-capodistria/notizie/editoriale/radio-capodistria-festeggia-i-suoi-primi-75-anni",
+          "detail": {
+            "it": "Avviso RTV dell’anniversario: annuncia la diretta del 25 maggio 2024, dalle 8.00 alle 12.30, con porte aperte al pubblico.",
+            "en": "RTV anniversary announcement: schedules the live broadcast for 25 May 2024, 08:00–12:30, alongside a public open day.",
+            "sl": "RTV-jeva jubilejna napoved: oddajo v živo je napovedala za 25. maj 2024 med 8.00 in 12.30 ter odprta vrata za javnost."
+          },
+          "by": "RTV Slovenija, Radio Capodistria",
+          "date": "25 maggio 2024"
+        },
+        {
+          "title": "Realizacija programsko-produkcijskega načrta, januar–avgust 2024",
+          "url": "https://img.rtvslo.si/_files/2024/09/18/3_532041216812908556_ad-2-1-realizacija-programsko-produkcijskega-nacrta-jan-avgust-2024.pdf#page=12",
+          "detail": {
+            "it": "Consuntivo ufficiale RTV Slovenija, p. 12: riferisce che a maggio Radio Koper ha celebrato il 75º anniversario con una conversazione dal vivo e un concerto trasmesso; la presidente della Slovenia era fra gli interlocutori.",
+            "en": "RTV Slovenija’s official report, p. 12: says that in May Radio Koper marked its 75th anniversary with a live discussion and a concert transmission; the Slovenian president was among the guests.",
+            "sl": "Uradno poročilo RTV Slovenija, str. 12: navaja, da je Radio Koper maja 75-letnico obeležil s pogovorom v živo in prenosom koncerta; med sogovorniki je bila tudi predsednica Slovenije."
+          },
+          "by": "RTV Slovenija",
+          "date": "settembre 2024 · consuntivo gennaio–agosto"
+        },
+        {
+          "title": "12. Rai Capodistria - Barbara Urizzi | La mia radio in miniatura",
+          "url": "https://www.raiplaysound.it/audio/2024/04/La-mia-radio-in-miniatura-S1E12-Rai-Capodistria---Barbara-Urizzi-3ec81169-bdc1-4322-8cb3-32390d52afdd.html",
+          "detail": {
+            "it": "Pagina audio ufficiale RaiPlay Sound, pubblicata il 25 aprile 2024; la serie indica una durata di 9 minuti. La scheda presenta i 75 anni dell’emittente attraverso il ricordo personale di Barbara Urizzi, inclusa l’ascolto familiare di «Musica per voi».",
+            "en": "Official RaiPlay Sound episode page, published on 25 April 2024; the series page lists a duration of 9 minutes. Its synopsis presents the station’s 75 years through Barbara Urizzi’s personal memories, including listening to «Musica per voi» with her family.",
+            "sl": "Uradna stran zvočne epizode RaiPlay Sound, objavljena 25. aprila 2024; stran serije navaja 9-minutno trajanje. Povzetek predstavi 75-letno zgodovino postaje skozi osebne spomine Barbare Urizzi, tudi na družinsko poslušanje oddaje »Musica per voi«."
+          },
+          "by": "RaiPlay Sound · coproduzione Comunità radiotelevisiva italofona",
+          "date": "25 aprile 2024 · 9 min"
+        }
+      ],
+      "people": [
+        "mario-abram"
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "mario-abram",
+      "name": "Mario Abram",
+      "placeId": "capodistria",
+      "otherPlaceIds": [
+        "trieste"
+      ],
+      "era": "frontiera",
+      "when": "1920–2004 · Radio 1950–1973",
+      "title": {
+        "it": "Redattore e dirigente della radio",
+        "en": "Radio Editor and Director",
+        "sl": "Radijski urednik in direktor"
+      },
+      "intro": {
+        "it": "Nato a Nabrežina/Aurisina nel 1920, Mario Abram entrò nel 1950 nella radio bilingue con sede a Koper. Curò il programma italiano e svolse incarichi di direzione; le fonti non concordano perfettamente sulle date dei suoi titoli.",
+        "en": "Born in Nabrežina/Aurisina in 1920, Mario Abram joined the bilingual station based in Koper in 1950. He edited its Italian programme and held management posts; the sources do not fully align on the dates attached to his titles.",
+        "sl": "Mario Abram, rojen leta 1920 v Nabrežini/Aurisini, se je leta 1950 pridružil dvojezični radijski postaji s sedežem v Kopru. Urejal je italijanski program in opravljal vodstvene funkcije; viri se glede obdobij njegovih nazivov ne ujemajo povsem."
+      },
+      "headings": [
+        {
+          "it": "Dalla redazione italiana alla direzione",
+          "en": "From the Italian Desk to Management",
+          "sl": "Od italijanske redakcije do vodstva"
+        },
+        {
+          "it": "Una cronologia da non appianare",
+          "en": "A Timeline That Does Not Quite Align",
+          "sl": "Kronologija, ki se ne ujema povsem"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Abram nacque il 18 luglio 1920 a Nabrežina, oggi Aurisina, e morì a Ljubljana il 9 luglio 2004. Nel 1950 fu assunto dalla Radio jugoslovanske cone Trsta, con sede a Koper. La biografia di Branko Marušič lo indica come redattore del programma italiano e assistente direttore fino al 1961; dopo il 1954, la stazione era diventata una ripetitrice di Radio Ljubljana.",
+          "en": "Abram was born in Nabrežina, now Aurisina, on 18 July 1920 and died in Ljubljana on 9 July 2004. In 1950 he joined Radio jugoslovanske cone Trsta, based in Koper. Branko Marušič’s biography identifies him as editor of the Italian programme and assistant director until 1961; after 1954, the station had become a relay for Radio Ljubljana.",
+          "sl": "Abram se je rodil 18. julija 1920 v Nabrežini, današnji Aurisini, umrl pa je 9. julija 2004 v Ljubljani. Leta 1950 se je zaposlil pri Radiu jugoslovanske cone Trsta s sedežem v Kopru. Biografija Branka Marušiča ga navaja kot urednika italijanskega programa in pomočnika upravnika do leta 1961; po letu 1954 je postaja postala relejna postaja Radia Ljubljana."
+        },
+        {
+          "it": "La biografia SAZU colloca il suo incarico di direttore di Radio Koper dal 1º gennaio 1970 al 1973. Un bollettino ufficiale del 1959 lo definisce assistente direttore; un documento riprodotto per il 1963 reca invece la firma «Il Direttore (Mario Abram)». Questi documenti confermano un percorso dirigenziale, ma non spiegano se titoli e funzioni fossero diversi nei due periodi. La cronologia resta aperta.",
+          "en": "The SAZU biography dates his post as director of Radio Koper from 1 January 1970 to 1973. An official bulletin from 1959 calls him assistant director; a document reproduced for 1963 instead bears the signature “Il Direttore (Mario Abram)”. These sources confirm management work, but do not explain whether the titles and responsibilities differed between the periods. The chronology remains open.",
+          "sl": "Biografija SAZU njegovo direktorstvo Radia Koper umešča v obdobje od 1. januarja 1970 do leta 1973. Uradni bilten iz leta 1959 ga imenuje pomočnik direktorja; dokument, objavljen za leto 1963, pa je podpisan »Il Direttore (Mario Abram)«. Viri potrjujejo njegovo vodstveno delo, ne pojasnijo pa, ali so se nazivi in pristojnosti v teh obdobjih razlikovali. Kronologija ostaja odprta."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "I titoli non coincidono con una sola data",
+          "en": "The Titles Do Not Point to One Date",
+          "sl": "Nazivi ne kažejo na en sam datum"
+        },
+        "body": {
+          "it": "La biografia SAZU colloca la direzione al 1970–1973. Il bollettino ufficiale del 1959 e la lettera del 1963 riprodotta nel volume di Radossi attestano titoli anteriori, ma non spiegano i passaggi fra gli incarichi. La scheda mantiene distinti i documenti senza dedurre una nomina o una promozione non provata.",
+          "en": "The SAZU biography dates the directorship to 1970–1973. The 1959 official bulletin and the 1963 letter reproduced in Radossi’s volume attest earlier titles, but do not explain the transitions between posts. This profile keeps the documents distinct and does not infer an appointment or promotion that the sources do not establish.",
+          "sl": "Biografija SAZU direktorstvo umešča v leta 1970–1973. Uradni bilten iz leta 1959 in pismo iz leta 1963, objavljeno v Radossijevem zborniku, potrjujeta zgodnejša naziva, ne pojasnita pa prehodov med funkcijami. Profil ohranja dokumente ločene in ne sklepa o imenovanju ali napredovanju, ki ju viri ne dokazujejo."
+        },
+        "sourceUrl": "https://crsrv.org/PDF/Etnia/Giovanni-Radossi-Unione-degli-Italiani-dell-Istria-e-di-Fiume-1948-1967.pdf#page=545"
+      },
+      "sources": [
+        {
+          "title": "Abram, Mario (1920–2004)",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi917611/",
+          "detail": {
+            "it": "Branko Marušič, Novi Slovenski biografski leksikon: nascita e morte, percorso professionale, ruolo nella radio bilingue e incarichi fino alla direzione del 1970–1973.",
+            "en": "Branko Marušič, Novi Slovenski biografski leksikon: birth and death, career, role at the bilingual station and posts through the 1970–1973 directorship.",
+            "sl": "Branko Marušič, Novi Slovenski biografski leksikon: rojstvo in smrt, poklicna pot, delo na dvojezični postaji ter funkcije do direktorstva v letih 1970–1973."
+          },
+          "by": "Branko Marušič, Slovenska biografija / SAZU–ZRC",
+          "date": "2013 · Novi Slovenski biografski leksikon"
+        },
+        {
+          "title": "Uradni vestnik Okraja Koper, št. 1",
+          "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-YH0R8KPX/487f637d-cd31-412f-808c-c5d36787c766/PDF#page=13",
+          "detail": {
+            "it": "Bollettino ufficiale del 16 gennaio 1959, p. 5 (PDF p. 13): Mario Abram è elencato come assistente direttore di Radio Koper.",
+            "en": "Official bulletin dated 16 January 1959, p. 5 (PDF p. 13): Mario Abram is listed as assistant director of Radio Koper.",
+            "sl": "Uradni vestnik z dne 16. januarja 1959, str. 5 (PDF str. 13): Mario Abram je naveden kot pomočnik direktorja Radia Koper."
+          },
+          "by": "Uradni vestnik Okraja Koper",
+          "date": "16 gennaio 1959 · n. 1"
+        },
+        {
+          "title": "Unione degli Italiani dell’Istria e di Fiume, 1948–1967",
+          "url": "https://crsrv.org/PDF/Etnia/Giovanni-Radossi-Unione-degli-Italiani-dell-Istria-e-di-Fiume-1948-1967.pdf#page=545",
+          "detail": {
+            "it": "Documento riprodotto n. 62: lettera del 9 marzo 1963, firmata «Il Direttore (Mario Abram)». Il documento attesta il titolo usato nel 1963, non chiarisce l’incarico in rapporto ai ruoli indicati dalle altre fonti.",
+            "en": "Reproduced document no. 62: a letter dated 9 March 1963, signed “Il Direttore (Mario Abram)”. It attests the title used in 1963 but does not clarify how that post relates to the roles in other sources.",
+            "sl": "Objavljeni dokument št. 62: pismo z dne 9. marca 1963 s podpisom »Il Direttore (Mario Abram)«. Dokument potrjuje naziv, uporabljen leta 1963, ne pojasni pa razmerja do funkcij iz drugih virov."
+          },
+          "by": "Giovanni Radossi, Centro di ricerche storiche Rovigno",
+          "date": "2025 · doc. 62"
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi917611/"
+        ],
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi917611/",
+          "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-YH0R8KPX/487f637d-cd31-412f-808c-c5d36787c766/PDF#page=13",
+          "https://crsrv.org/PDF/Etnia/Giovanni-Radossi-Unione-degli-Italiani-dell-Istria-e-di-Fiume-1948-1967.pdf#page=545"
+        ]
+      ]
+    }
+  ]
+}

@@ -118,8 +118,8 @@ function storyPosition(spot,bounds) {
 }
 
 function satelliteCredit() {
-  return 'EOxCloudless <a href="' + satelliteMap.url + '">https://cloudless.eox.at</a> by ' +
-    '<a href="https://eox.at/">EOX IT Services GmbH</a> (Contains modified Copernicus Sentinel data 2025) · ' +
+  return 'EOxCloudless <a href="' + satelliteMap.url + '">https://cloudless.eox.at</a> · ' +
+    '<a href="https://eox.at/">EOX IT Services GmbH</a> <span lang="en" translate="no">(Contains modified Copernicus Sentinel data 2025)</span> · ' +
     externalLink(satelliteMap.licenseUrl,satelliteMap.licenseText);
 }
 

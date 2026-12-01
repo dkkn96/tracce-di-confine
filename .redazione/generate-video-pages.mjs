@@ -294,6 +294,10 @@ function clockTime(seconds) {
   return hours ? `${hours}:${String(minutes).padStart(2, "0")}:${last}` : `${minutes}:${last}`;
 }
 
+function citeMoment(film, seconds) {
+  return `<button type="button" class="cite-action" data-cite-seconds="${seconds}" data-credit="${escapeHtml(film.credit)}">Cita il passaggio</button>`;
+}
+
 function chapterList(film, forIndex=false) {
   return `<ol class="film-chapter-list">${film.chapters.map(({seconds,title}) => {
     const time = clockTime(seconds);
@@ -301,7 +305,7 @@ function chapterList(film, forIndex=false) {
       "https://www.youtube.com/watch?v=" + film.id + "&t=" + seconds + "s";
     const attrs = forIndex ? "" : ` id="passaggio-${seconds}"`;
     const action = forIndex ? "" : ` data-play-from="${seconds}"`;
-    return `<li${attrs} data-film-moment><a href="${escapeHtml(href)}"${action}><time datetime="PT${seconds}S">${time}</time><span>${escapeHtml(title.it)}</span></a></li>`;
+    return `<li${attrs} data-film-moment><a href="${escapeHtml(href)}"${action}><time datetime="PT${seconds}S">${time}</time><span>${escapeHtml(title.it)}</span></a>${forIndex ? "" : citeMoment(film,seconds)}</li>`;
   }).join("")}</ol>`;
 }
 
@@ -354,7 +358,7 @@ function articlePathwayStops(film) {
     const notes = matches.map(({ stop, pathway }) => `<p>${escapeHtml(stop.note.it)} <a class="pathway-return" href="../index.html#percorso-di-visione-${pathway.id}"><span>Torna al percorso</span> · <span>${escapeHtml(pathway.title.it)}</span></a></p>`).join("");
     const id = chapterTimes.has(seconds) ? "" : ` id="passaggio-${seconds}"`;
     const youtube = `https://www.youtube.com/watch?v=${film.id}&t=${seconds}s`;
-    return `<li${id}><a class="pathway-time" href="${youtube}" data-play-from="${seconds}"><span class="sr-only">Riproduci da </span><time datetime="PT${seconds}S">${time}</time></a><div class="pathway-stop-notes">${notes}</div></li>`;
+    return `<li${id}><a class="pathway-time" href="${youtube}" data-play-from="${seconds}"><span class="sr-only">Riproduci da </span><time datetime="PT${seconds}S">${time}</time></a><div class="pathway-stop-notes">${notes}${chapterTimes.has(seconds) ? "" : citeMoment(film,seconds)}</div></li>`;
   }).join("\n");
   return `<section class="film-pathway-stops" aria-labelledby="film-pathway-heading"><h2 id="film-pathway-heading">Passaggi nei percorsi di visione</h2><ol class="film-pathway-list">${rows}</ol></section>`;
 }
@@ -512,7 +516,7 @@ function articleDocument(film) {
   <meta name="description" content="${escapeHtml(film.summary)}">
   <meta property="og:type" content="video.other"><meta property="og:site_name" content="Tracce di confine"><meta property="og:locale" content="it_IT"><meta property="og:url" content="${escapeHtml(canonical)}"><meta property="og:title" content="${escapeHtml(film.title)} · Tracce di confine"><meta property="og:description" content="${escapeHtml(film.summary)}"><meta property="og:image" content="${escapeHtml(socialImage)}">
   <link rel="expect" href="#film-viewing-heading" blocking="render">
-  <title>${escapeHtml(film.title)} · Videoteca · Tracce di confine</title><link rel="icon" href="../../assets/segno.svg" type="image/svg+xml"><link rel="stylesheet" href="../../stile.css?v=18"><link rel="stylesheet" href="../videoteca.css?v=2"><script defer src="../lettore.js?v=2"></script>
+  <title>${escapeHtml(film.title)} · Videoteca · Tracce di confine</title><link rel="icon" href="../../assets/segno.svg" type="image/svg+xml"><link rel="stylesheet" href="../../stile.css?v=18"><link rel="stylesheet" href="../videoteca.css?v=2"><script data-tools defer src="../../strumenti-lettura.js"></script><script defer src="../lettore.js?v=2"></script>
 </head>
 <body>${pageHeader({ article: true })}
   <main id="contenuto" class="wrap video-page film-page" tabindex="-1">

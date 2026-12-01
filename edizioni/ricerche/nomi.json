@@ -1130,6 +1130,28 @@
   ],
   "storyPlaces": [
     {
+      "place": "Gracischie",
+      "id": "gracischie",
+      "note": {
+        "it": "Marija Franca nacque a Gracischie nel 1907. Nei suoi racconti il paese è uno dei punti di partenza del commercio con Trieste.",
+        "en": "Marija Franca was born in Gračišče in 1907. In her accounts the village was one of the starting points for trade with Trieste.",
+        "sl": "Marija Franca se je rodila leta 1907 v Gračišču. V svojih pripovedih vas omenja kot eno od izhodišč za trgovanje s Trstom."
+      },
+      "people": ["marija-franca"],
+      "study": ["savrinke", "pot-med-vasmi-in-trstom"]
+    },
+    {
+      "place": "Pinguente",
+      "id": "pinguente",
+      "note": {
+        "it": "Da adolescente Marija Franca andava con la sorella nei villaggi sopra Pinguente a raccogliere uova per il mercato di Trieste.",
+        "en": "As a teenager, Marija Franca went with her sister to villages above Buzet to collect eggs for the market in Trieste.",
+        "sl": "Kot najstnica je Marija Franca s sestro hodila po vaseh nad Buzetom in zbirala jajca za tržaško tržnico."
+      },
+      "people": ["marija-franca"],
+      "study": ["savrinke", "pot-med-vasmi-in-trstom"]
+    },
+    {
       "place": "Bainsizza",
       "id": "bainsizza",
       "note": {

@@ -255,6 +255,10 @@
     },
     {
       "id": "osimo",
+      "searchTerms": [
+        "Trattato di Osimo", "Trattati di Osimo", "Accordi di Osimo",
+        "Treaty of Osimo", "Osimo Agreements", "Osimski sporazumi", "Osimska pogodba"
+      ],
       "placeId": "trieste",
       "years": "10.11.1975 · 03.04.1977",
       "title": {

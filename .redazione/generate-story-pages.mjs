@@ -2,10 +2,11 @@ import { readFile, mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import vm from "node:vm";
+import {expandAppScripts} from "./atlas-shell.mjs";
 
 const site = path.resolve(process.argv[2] || path.join(path.dirname(fileURLToPath(import.meta.url)), ".."));
 const output = path.resolve(process.argv[3] || site);
-const html = await readFile(path.join(site, "index.html"), "utf8");
+const html = expandAppScripts(await readFile(path.join(site, "index.html"), "utf8"));
 const rootAddress = new URL(html.match(/<link rel="home" href="([^"]+)">/)[1]);
 // The data modules also register a few browser event handlers when loaded.
 const inertMediaQuery = {matches:false, addEventListener() {}};
@@ -19,7 +20,7 @@ for (const match of html.matchAll(/<script defer src="([^"?]+)(?:\?[^"]*)?"><\/s
   const code = await readFile(path.join(site, name), "utf8");
   vm.runInContext(code, dataContext, {filename: name});
 }
-const {people, plates, sources, eras, chronology, atlasVideosByRoute, studyLinkFor, storyIllustration, relatedFilmList} = vm.runInContext("({people, plates, sources, eras, chronology, atlasVideosByRoute, studyLinkFor, storyIllustration, relatedFilmList})", dataContext);
+const {people, plates, sources, eras, chronology, itineraryStories, atlasVideosByRoute, studyLinkFor, storyIllustration, relatedFilmList} = vm.runInContext("({people, plates, sources, eras, chronology, itineraryStories, atlasVideosByRoute, studyLinkFor, storyIllustration, relatedFilmList})", dataContext);
 for (const [label, period] of [
   ...Object.values(people).map(p => [p.name, p.years]),
   ...Object.values(eras).map(e => [e.title, e.dates]),
@@ -43,7 +44,7 @@ function sourceList(ids) {
   return ids.map(id => {
     const source = sources[id];
     if (!source) throw new Error("Missing story reference " + id);
-    return `<li><a translate="no" href="${escapeHtml(source.url)}">${escapeHtml(source.title)}</a> · <span translate="no">${escapeHtml(source.by)}</span> · <span>${escapeHtml(source.date)}</span></li>`;
+    return `<li><a${source.localizedTitle ? "" : ' translate="no"'} href="${escapeHtml(source.url)}">${escapeHtml(source.title)}</a> · <span ${source.localizedBy ? "data-original-names" : 'translate="no"'}>${escapeHtml(source.by)}</span> · <span>${escapeHtml(source.date)}</span></li>`;
   }).join("\n");
 }
 
@@ -74,11 +75,13 @@ function staticArticle(id, person) {
   const record = person.record;
   const films = atlasVideosByRoute[`persone/${id}/index.html`] || [];
   const videoLinks = relatedFilmList(films,escapeHtml);
+  const itinerary = itineraryStories[id];
+  const routeLink = itinerary ? `<section class="person-section"><h2>Un itinerario documentato</h2><a href="index.html#itinerari/${id}/${escapeHtml(itinerary.stops[0].id)}">Segui le tappe sulla carta</a></section>` : "";
   const quote = record.quote ? `<figure class="evidence-quote"><blockquote dir="auto"${record.quoteLang ? ' lang="'+escapeHtml(record.quoteLang)+'"' : ""}>«${escapeHtml(record.quote)}»</blockquote>${record.translation ? '<p><span lang="it" translate="no">«'+escapeHtml(record.translation)+'»</span> <small>Traduzione italiana</small></p>' : ""}<figcaption>${escapeHtml(record.quoteCredit)}</figcaption></figure>` : "";
   return `<article class="wrap inner-page person-reader"><header class="person-head"><p class="micro overline">${escapeHtml(person.years)} · ${escapeHtml(person.place)}</p><h1>${escapeHtml(person.name)}</h1><p class="person-headline">${escapeHtml(person.headline)}</p><p class="lead">${escapeHtml(person.teaser)}</p></header>
   <div class="person-essay">${stillImage(person.plateId)}${sections}<section class="story-evidence"><h2>${escapeHtml(record.title)}</h2>${quote}<p>${escapeHtml(record.body)}</p></section>${stillImage(person.secondPlate)}${folio}
   ${chapters ? `<section class="person-section"><h2>Passaggi da ascoltare</h2><ol>${chapters}</ol></section>` : ""}
-  ${videoLinks}${studyLinkFor(id)}<section class="person-section"><h2>Fonti della storia</h2><ul class="static-references">${sourceList([...used])}</ul></section></div></article>`;
+  ${routeLink}${videoLinks}${studyLinkFor(id)}<section class="person-section"><h2>Fonti della storia</h2><ul class="static-references">${sourceList([...used])}</ul></section></div></article>`;
 }
 
 function documentFor(id, person) {

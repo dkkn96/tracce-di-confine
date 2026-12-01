@@ -537,8 +537,7 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
 .story-place-index li a{display:flex;justify-content:space-between;align-items:center;gap:.35rem;min-height:44px;padding:.35rem 0;color:var(--ink);text-decoration:none}
 .story-place-index li a:is(:hover,:focus-visible){color:var(--green);text-decoration:underline;text-underline-offset:.16em}
 .story-place-index li small{flex:none;color:var(--mute);font-size:.72rem;text-align:right}
-.story-place-index span.go-to-gulf-name::after{content:" · Golfo";font-size:.75em;color:var(--mute)}
-.story-place-index span.go-to-regional-name::after{content:" · Istria e Quarnaro";font-size:.75em;color:var(--mute)}
+.story-place-index .place-scale-hint{display:block;font-size:.75em;color:var(--mute)}
 .story-selection{min-width:0;border-top:3px solid var(--forest);padding-top:clamp(.85rem,2vw,1.5rem)}
 .story-selection h2{font-size:clamp(2.15rem,4.2vw,4.25rem);line-height:1.03;margin:.39rem 0 .65rem}
 .selection-intro{max-width:48ch;color:#394a41;font-size:clamp(1rem,1.22vw,1.15rem);line-height:1.55}
@@ -1071,3 +1070,57 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
 @media (max-width:850px){.map-label-copy{max-width:8.6em}.map-regional .map-label-copy{max-width:6.5em}}
 .research-cards .shelf-names{display:block;color:var(--mute);font-size:.87rem;line-height:1.55;margin:.8rem 0 0}
 .research-cards a:not(:has(>img)){padding:.1rem .25rem 1rem;border-top:3px solid var(--line)}
+
+/* Search desk, reading tools and classroom sheets */
+.atlas-search-form{max-width:48rem}
+.atlas-search-form label,.photo-recognition label{display:block;font-weight:650;margin-bottom:.3rem}
+.home-atlas-search{margin:0 0 clamp(1.05rem,2.4vw,2.2rem)}
+.home-atlas-search label{font-size:.92rem}
+.atlas-search-box{display:flex;align-items:stretch;background:var(--sheet);border:1px solid var(--green);border-radius:var(--radius);overflow:visible}
+.atlas-search-box:focus-within{outline:2px solid var(--green);outline-offset:2px}
+.atlas-search-box input{background:transparent;min-width:0;flex:1;padding:.62rem .85rem;border:0;border-radius:var(--radius);font:inherit}
+.atlas-search-box input:focus{outline:none}
+.atlas-search-box button{min-height:44px;background:var(--forest);color:var(--sheet);font-weight:650;padding:.55rem 1.15rem}
+.atlas-finder{padding-block:clamp(2rem,5vw,5rem);min-height:66vh;max-width:62rem}
+.atlas-finder h1{font-size:clamp(2.6rem,6vw,5.3rem);margin:.5rem 0 1.6rem}
+.search-examples,.finder-browse,.source-lines nav{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem 1rem}
+.search-examples a,.finder-browse a,.atlas-recent summary,.source-lines a,.photo-recognition summary{padding-block:.65rem;min-height:44px}
+.search-examples,.finder-browse{color:var(--mute);font-size:.91rem}
+#search-status{font-weight:600;margin:1.55rem 0 .45rem}
+#search-results section{border-top:1px solid var(--line);margin:1rem 0 1.6rem;padding-top:1rem}
+#search-results h2,.source-lines h2{font-size:clamp(1.65rem,3vw,2.1rem);margin:0 0 .55rem}
+#search-results h2 small{font:500 .85rem var(--mono);color:var(--mute);margin-inline-start:.6rem;letter-spacing:0}
+#search-results ul{padding:0;list-style:none;max-width:47rem}
+#search-results li{padding:.52rem 0}
+#search-results li a{display:inline-block;font-weight:650;text-decoration-thickness:1px;padding-block:.12rem}
+#search-results li p{font-size:.93rem;color:var(--mute);line-height:1.45}
+#search-results summary,.atlas-recent summary,.photo-recognition summary{cursor:pointer;color:var(--green);font-weight:650}
+#search-results summary{min-height:44px;padding:.65rem 0}
+.finder-browse{margin-top:2rem;border-top:1px solid var(--line)}
+.atlas-recent{margin-top:.65rem;border-top:1px solid var(--line)}
+.starting-stories{margin-top:1.1rem}
+.starting-stories strong{color:var(--forest)}
+.starting-stories li{border-top:2px solid var(--copper)}
+.atlas-map-scale{position:absolute;bottom:.6rem;right:.7rem;width:18.5%;pointer-events:none;border:solid #fff;border-width:0 2px 2px;background:#203129bf;color:white;text-align:center;font:.72rem/1.6 var(--mono)}
+.itinerary-stop blockquote{margin:1.1rem 0 .3rem;border-left:3px solid var(--copper);padding-left:.8rem;font:italic 1.3rem/1.4 var(--serif)}
+.itinerary-excerpt-credit{color:var(--mute);font-size:.9rem}
+.itinerary-map-label.is-current{outline:2px solid #fff3da;outline-offset:2px}
+@media (prefers-reduced-motion:no-preference){.itinerary-stop{animation:read-stop .18s ease-out}@keyframes read-stop{from{opacity:.55;transform:translateY(.25rem)}to{opacity:1;transform:none}}}
+.source-lines,.photo-recognition,.source-actions{max-width:50rem;margin:1rem 0}
+.source-lines a[aria-current]{font-weight:700;color:var(--ink);text-decoration-thickness:3px}
+.source-lines blockquote{font:1.25rem/1.5 var(--serif);border-left:3px solid var(--copper);padding:.5rem .85rem;margin:.5rem 0;background:var(--sheet)}
+.document-line-marker{position:absolute;left:1%;width:98%;background:#eda92a33;border:2px solid #9a5019;pointer-events:none}
+.cite-action{display:inline-block;color:var(--green);min-height:44px;font:650 .88rem/1.3 var(--sans);text-align:left;text-decoration:underline;text-underline-offset:.2em;padding:.6rem .25rem}
+.citation-feedback{display:block;color:var(--mute);font-size:.87rem}
+.citation-feedback textarea,.photo-recognition textarea,.photo-recognition select{display:block;background:var(--sheet);border:1px solid var(--line);border-radius:var(--radius);font:inherit;max-width:100%;width:100%;padding:.55rem}
+.photo-recognition{padding-block:.35rem;border-block:1px solid var(--line)}
+.photo-recognition form{max-width:37rem;padding:.5rem 0 1rem}
+.photo-recognition form>p,.photo-recognition label{margin-bottom:1rem}
+.photo-recognition label span{display:block;margin-bottom:.3rem}
+.photo-point{padding:0;margin:0 0 .65rem;display:block;cursor:crosshair;position:relative;max-width:27rem}
+.photo-point img{width:100%;height:auto}
+.photo-point i{position:absolute;display:block;width:1.3rem;height:1.3rem;border-radius:50%;border:3px solid white;box-shadow:0 0 0 3px #8f451a;background:#8f451a70;transform:translate(-50%,-50%);pointer-events:none}
+.recognition-contact{font-size:.9rem;margin-top:.7rem}
+.study-tools{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin:1rem 0 1.8rem;border-block:1px solid var(--line);padding:.65rem 0}
+.study-tools a{min-height:44px;display:inline-flex;align-items:center;font-weight:650}
+@media print{.atlas-search-form,.photo-recognition,.source-actions,.cite-action,.citation-feedback,.study-tools,.atlas-recent{display:none!important}}

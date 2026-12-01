@@ -1,0 +1,605 @@
+"use strict";
+
+// Build compact, edition-specific search indexes from the published content data.
+// No private source material or third-party packages are used.
+import { readFile, readdir, mkdir, writeFile, access, rm } from "node:fs/promises";
+import path from "node:path";
+import vm from "node:vm";
+import { fileURLToPath } from "node:url";
+
+const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
+const SITE = path.resolve(SCRIPT_DIR, "..");
+const OUT = path.join(SITE, "ricerca");
+const LANGS = ["it", "en", "sl"];
+const KINDS = new Set(["person", "place", "study", "dossier", "document", "video", "period", "route", "source"]);
+
+const readText = file => readFile(file, "utf8");
+const readJSON = async file => JSON.parse(await readText(file));
+const norm = value => String(value ?? "").replace(/\s+/gu, " ").trim();
+const fold = value => norm(value).normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+const unique = values => [...new Set(values.flat(Infinity).map(norm).filter(Boolean))];
+
+function excerpt(value, limit = 210) {
+  const text = norm(value);
+  if (text.length <= limit) return text;
+  const candidate = text.slice(0, limit + 1);
+  const sentenceEnds = [...candidate.matchAll(/[.!?](?=\s|$)/gu)].map(match => match.index + 1).filter(end => end >= Math.floor(limit * 0.55));
+  if (sentenceEnds.length) return text.slice(0, sentenceEnds.at(-1)).trim();
+  const wordEnd = candidate.lastIndexOf(" ", limit - 1);
+  return `${text.slice(0, wordEnd > 0 ? wordEnd : limit).replace(/[,:;–—-]+$/u, "").trim()}…`;
+}
+
+function htmlDecode(value) {
+  return String(value ?? "")
+    .replace(/&#x([\da-f]+);?/giu, (_, code) => String.fromCodePoint(parseInt(code, 16)))
+    .replace(/&#(\d+);?/gu, (_, code) => String.fromCodePoint(Number(code)))
+    .replace(/&([a-z][a-z\d]+);/giu, (whole, name) => ({
+      amp: "&", apos: "'", quot: '"', lt: "<", gt: ">", nbsp: "\u00a0",
+      ndash: "–", mdash: "—", hellip: "…", rsquo: "’", lsquo: "‘",
+      rdquo: "”", ldquo: "“", middot: "·", copy: "©", bull: "•",
+    })[name.toLowerCase()] ?? whole);
+}
+
+function htmlText(fragment) {
+  return norm(htmlDecode(String(fragment ?? "").replace(/<[^>]*>/gu, " ")));
+}
+
+function attrs(tag) {
+  const found = {};
+  for (const match of tag.matchAll(/([\w:-]+)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/gu)) {
+    found[match[1].toLowerCase()] = htmlDecode(match[2] ?? match[3] ?? match[4] ?? "");
+  }
+  return found;
+}
+
+async function pageInfo(file) {
+  const html = await readText(file);
+  const meta = {};
+  for (const match of html.matchAll(/<meta\b[^>]*>/giu)) {
+    const tag = attrs(match[0]);
+    const key = tag.name?.toLowerCase() || tag.property?.toLowerCase();
+    if (key && tag.content) meta[key] = tag.content;
+  }
+  const headings = [...html.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/giu)].map(m => htmlText(m[1]));
+  const ids = new Set([...html.matchAll(/\bid="([^"]+)"/giu)].map(m => htmlDecode(m[1])));
+  const title = meta["og:title"] || headings.find(Boolean) || "";
+  return {
+    title: norm(title.replace(/\s+·\s+(?:Videoteca\s+·\s+)?Tracce di confine$/u, "")),
+    detail: norm(meta.description || meta["og:description"] || ""),
+    ids,
+  };
+}
+
+function balancedExpression(source, start) {
+  while (/\s/u.test(source[start] || "")) start++;
+  const opening = source[start];
+  if (opening !== "{" && opening !== "[") throw new Error(`Expected a literal at offset ${start}`);
+  const closing = opening === "{" ? "}" : "]";
+  let depth = 0, quote = "", escaped = false, lineComment = false, blockComment = false;
+  for (let i = start; i < source.length; i++) {
+    const c = source[i], next = source[i + 1];
+    if (lineComment) { if (c === "\n") lineComment = false; continue; }
+    if (blockComment) { if (c === "*" && next === "/") { blockComment = false; i++; } continue; }
+    if (quote) {
+      if (escaped) escaped = false;
+      else if (c === "\\") escaped = true;
+      else if (c === quote) quote = "";
+      continue;
+    }
+    if (c === "/" && next === "/") { lineComment = true; i++; continue; }
+    if (c === "/" && next === "*") { blockComment = true; i++; continue; }
+    if (c === "'" || c === '"' || c === "`") { quote = c; continue; }
+    if (c === opening) depth++;
+    else if (c === closing && --depth === 0) return source.slice(start, i + 1);
+  }
+  throw new Error(`Unclosed ${opening} literal`);
+}
+
+function evaluateLiteral(expression, sandbox = {}) {
+  const result = vm.runInNewContext(`(${expression})`, sandbox, { timeout: 1000 });
+  return JSON.parse(JSON.stringify(result));
+}
+
+async function expressionFrom(file, marker) {
+  const source = await readText(file);
+  const at = source.indexOf(marker);
+  if (at < 0) throw new Error(`Missing ${marker} in ${path.relative(SITE, file)}`);
+  return balancedExpression(source, at + marker.length);
+}
+
+async function variableFrom(file, name) {
+  const source = await readText(file);
+  const marker = new RegExp(`\\b(?:const|let|var)\\s+${name.replace(/[.*+?^${}()|[\]\\]/gu, "\\$&")}\\s*=`, "u");
+  const found = marker.exec(source);
+  if (!found) throw new Error(`Missing ${name} in ${path.relative(SITE, file)}`);
+  return balancedExpression(source, found.index + found[0].length);
+}
+
+function localize(value, lang, dictionaries) {
+  if (value && typeof value === "object" && !Array.isArray(value)) {
+    return norm(value[lang] ?? value.it ?? value.en ?? value.sl ?? "");
+  }
+  const raw = norm(value);
+  if (!raw || lang === "it") return raw;
+  if (dictionaries[lang][raw]) return norm(dictionaries[lang][raw]);
+  if (raw.includes(" · ")) {
+    const translated = raw.split(" · ").map(part => dictionaries[lang][part] || part).join(" · ");
+    return norm(translated);
+  }
+  return raw;
+}
+
+function allLocalized(value, dictionaries) {
+  return LANGS.map(lang => localize(value, lang, dictionaries));
+}
+
+function collectStrings(value, output = []) {
+  if (typeof value === "string") output.push(value);
+  else if (Array.isArray(value)) for (const part of value) collectStrings(part, output);
+  else if (value && typeof value === "object") for (const part of Object.values(value)) collectStrings(part, output);
+  return output;
+}
+
+function addHit(indexes, kind, titles, details, href, terms = [], aliases = []) {
+  if (!KINDS.has(kind)) throw new Error(`Unknown result kind: ${kind}`);
+  for (const lang of LANGS) {
+    const title = norm(titles[lang]);
+    const detail = excerpt(details[lang] || title);
+    const vocabulary = unique([...aliases, ...terms.flat(Infinity).map(v => localize(v, lang, indexes.dictionaries))])
+      .filter(term => fold(term) !== fold(title) && fold(term) !== fold(detail) && term.length <= 160)
+      .slice(0, 40);
+    if (!title || !detail) continue;
+    indexes[lang].push({ kind, title, detail, href, terms: vocabulary });
+  }
+}
+
+function internalHref(href) {
+  return typeof href === "string" && href.length > 0 && !href.startsWith("/") && !href.startsWith("\\") && !/^[a-z][a-z\d+.-]*:/iu.test(href) && !href.includes("\\");
+}
+
+async function assertTarget(href, lang) {
+  if (!internalHref(href)) throw new Error(`Search result href must be edition-relative: ${href}`);
+  const editionRoot = lang === "it" ? SITE : path.join(SITE, lang);
+  const filePart = href.split(/[?#]/u, 1)[0] || "index.html";
+  const file = path.resolve(editionRoot, decodeURIComponent(filePart));
+  if (!file.startsWith(`${editionRoot}${path.sep}`) && file !== path.join(editionRoot, "index.html")) throw new Error(`Href escapes edition root: ${href}`);
+  try { await access(file); }
+  catch { throw new Error(`Missing ${lang} destination for ${href}`); }
+  const hashAt = href.indexOf("#");
+  if (hashAt < 0) return;
+  const hash = decodeURIComponent(href.slice(hashAt + 1));
+  if (href.includes("/studi/") && !hash.includes("/")) {
+    const info = await pageInfo(file);
+    if (!info.ids.has(hash)) throw new Error(`Missing study anchor ${href} (${lang})`);
+  }
+  if (href.includes("/video/") && hash.startsWith("passaggio-")) {
+    const info = await pageInfo(file);
+    if (!info.ids.has(hash)) throw new Error(`Missing video segment anchor ${href} (${lang})`);
+  }
+}
+
+async function pagesBySlug(relativeDir) {
+  const dir = path.join(SITE, relativeDir);
+  const names = await readdir(dir, { withFileTypes: true });
+  return names.filter(item => item.isDirectory()).map(item => item.name).sort();
+}
+
+async function readEditionDictionaries() {
+  const dictionaries = { it: {} };
+  for (const lang of ["en", "sl"]) {
+    const source = await readText(path.join(SITE, "edizioni", `testi-${lang}.js`));
+    const start = source.indexOf("=");
+    dictionaries[lang] = JSON.parse(source.slice(start + 1).trim().replace(/;\s*$/u, ""));
+  }
+  return dictionaries;
+}
+
+async function appScripts() {
+  return (await readdir(SITE)).filter(name => name.endsWith(".js") && !name.startsWith("avvio-")).map(name => path.join(SITE, name));
+}
+
+async function sourceCatalog(scripts) {
+  const sources = {};
+  for (const file of scripts) {
+    const text = await readText(file);
+    const call = /\bObject\.assign\s*\(\s*sources\s*,\s*/gu;
+    for (const match of text.matchAll(call)) {
+      let start = match.index + match[0].length;
+      while (/\s/u.test(text[start] || "")) start++;
+      try {
+        if (text[start] === "{") Object.assign(sources, evaluateLiteral(balancedExpression(text, start)));
+        else {
+          const variable = /^[\w$]+/u.exec(text.slice(start))?.[0];
+          if (variable) {
+            const declaration = new RegExp(`\\b(?:const|let|var)\\s+${variable}\\s*=`, "u").exec(text);
+            if (declaration) Object.assign(sources, evaluateLiteral(balancedExpression(text, declaration.index + declaration[0].length)));
+          }
+        }
+      } catch (error) {
+        throw new Error(`Could not read source records in ${path.relative(SITE, file)}: ${error.message}`);
+      }
+    }
+  }
+  return sources;
+}
+
+async function peopleRecords(scripts) {
+  const people = new Map();
+  for (const file of scripts) {
+    const source = await readText(file);
+    const assignment = /\bpeople\s*\[\s*(["'])([^"']+)\1\s*\]\s*=\s*/gu;
+    for (const match of source.matchAll(assignment)) {
+      const start = match.index + match[0].length;
+      if (source[start] !== "{") continue;
+      try { people.set(match[2], evaluateLiteral(balancedExpression(source, start))); }
+      catch { /* Some app modules assign computed runtime records; page metadata remains authoritative. */ }
+    }
+  }
+  return people;
+}
+
+async function parallelReadingRecords(scripts) {
+  const readings = new Map();
+  for (const file of scripts) {
+    const source = await readText(file);
+    const assignment = /\bparallelReadings\s*\[\s*(["'])([^"']+)\1\s*\]\s*=\s*/gu;
+    for (const match of source.matchAll(assignment)) {
+      const start = match.index + match[0].length;
+      if (source[start] !== "{") continue;
+      try { readings.set(match[2], evaluateLiteral(balancedExpression(source, start))); }
+      catch (error) { throw new Error(`Could not read route ${match[2]}: ${error.message}`); }
+    }
+  }
+  return readings;
+}
+
+function addSourceUsage(usages, id, href, context, priority = 10) {
+  if (!id || !href) return;
+  const current = usages.get(id) || { href, priority, contexts: [] };
+  if (priority < current.priority) { current.href = href; current.priority = priority; }
+  current.contexts.push(context);
+  usages.set(id, current);
+}
+
+function sourceRefs(value, callback) {
+  if (Array.isArray(value)) {
+    for (const item of value) sourceRefs(item, callback);
+  } else if (value && typeof value === "object") {
+    for (const [key, item] of Object.entries(value)) {
+      if (key === "refs" && Array.isArray(item)) {
+        for (const ref of item) if (typeof ref === "string") callback(ref);
+      } else {
+        sourceRefs(item, callback);
+      }
+    }
+  }
+}
+
+function sourceDetail(item, lang, dictionaries, context) {
+  const supplied = localize(item.detail, lang, dictionaries) || localize(item.origin, lang, dictionaries);
+  if (supplied) return supplied;
+  const by = localize(item.by, lang, dictionaries);
+  const date = localize(item.date, lang, dictionaries);
+  const fallback = context.map(c => localize(c, lang, dictionaries)).filter(Boolean).slice(0, 2).join(" · ");
+  return [by, date, fallback].filter(Boolean).join(" · ") || "";
+}
+
+function addSourceHit(indexes, item, href, contexts, dictionaries, key) {
+  const titleValue = item.label || item.title || item.name || key;
+  const titles = Object.fromEntries(LANGS.map(lang => [lang, localize(titleValue, lang, dictionaries)]));
+  const details = Object.fromEntries(LANGS.map(lang => [lang, sourceDetail(item, lang, dictionaries, contexts)]));
+  const keyTerm = String(key).includes("://") ? "" : key;
+  const terms = [keyTerm, item.title, item.label, item.by, item.date, ...contexts, ...collectStrings(item.detail)];
+  addHit(indexes, "source", titles, details, href, terms);
+}
+
+async function main() {
+  const indexes = { it: [], en: [], sl: [], dictionaries: await readEditionDictionaries() };
+  const dictionaries = indexes.dictionaries;
+  const names = await readJSON(path.join(SITE, "edizioni", "toponimi.json"));
+  const studies = await Promise.all((await readdir(path.join(SITE, "edizioni", "ricerche")))
+    .filter(name => name.endsWith(".json"))
+    .sort()
+    .map(async name => ({ data: await readJSON(path.join(SITE, "edizioni", "ricerche", name)), file: name })));
+  const scripts = await appScripts();
+  const [globalSources, personData, readings] = await Promise.all([
+    sourceCatalog(scripts), peopleRecords(scripts), parallelReadingRecords(scripts),
+  ]);
+  const sourceUsages = new Map();
+  const sourceObjects = new Map();
+
+  // People use the generated page metadata so the title and description match each edition.
+  const people = await pagesBySlug("persone");
+  const peopleBySlug = new Map();
+  for (const slug of people) {
+    const editions = {};
+    let found = true;
+    for (const lang of LANGS) {
+      const file = path.join(SITE, lang === "it" ? "" : lang, "persone", slug, "index.html");
+      try { editions[lang] = await pageInfo(file); } catch { found = false; break; }
+    }
+    if (!found) continue;
+    peopleBySlug.set(slug, editions);
+    const titles = Object.fromEntries(LANGS.map(lang => [lang, editions[lang].title]));
+    const details = Object.fromEntries(LANGS.map(lang => [lang, editions[lang].detail]));
+    const person = personData.get(slug) || {};
+    const aliases = [
+      ...Object.values(editions).map(page => page.title), slug, person.name, person.place,
+      person.placeId, person.otherPlaceIds, person.years, person.when, person.eraId,
+      person.headline, person.teaser, person.record?.title,
+      ...(person.sections || []).map(section => section.title),
+      ...(person.paragraphs || []).map(paragraph => paragraph.title),
+    ];
+    addHit(indexes, "person", titles, details, `persone/${slug}/index.html`, aliases);
+    const data = personData.get(slug);
+    if (data) sourceRefs(data, id => addSourceUsage(sourceUsages, id, `persone/${slug}/index.html`, [titles.it, titles.en, titles.sl], 4));
+  }
+
+  // Thematic dossiers have their own result group instead of being mislabeled as studies or sources.
+  const dossiers = await pagesBySlug("dossier");
+  for (const slug of dossiers) {
+    const editions = {};
+    let found = true;
+    for (const lang of LANGS) {
+      const file = path.join(SITE, lang === "it" ? "" : lang, "dossier", slug, "index.html");
+      try { editions[lang] = await pageInfo(file); } catch { found = false; break; }
+    }
+    if (!found) continue;
+    const titles = Object.fromEntries(LANGS.map(lang => [lang, editions[lang].title]));
+    const details = Object.fromEntries(LANGS.map(lang => [lang, editions[lang].detail]));
+    const terms = [slug, ...Object.values(editions).flatMap(page => [page.title, page.detail])];
+    addHit(indexes, "dossier", titles, details, `dossier/${slug}/index.html`, terms);
+  }
+
+  // The atlas gazetteer groups historical names that sometimes refer to separate places.
+  // Split only its explicitly distinct city/camp groups so an alias cannot point at a neighbour.
+  const gazetteerByForm = new Map();
+  for (const place of names.places) {
+    for (const form of [...place.forms, place.it, place.en, place.sl]) {
+      if (!form) continue;
+      const key = fold(form);
+      const existing = gazetteerByForm.get(key);
+      if (!existing || existing === place) gazetteerByForm.set(key, place);
+    }
+  }
+  const nameGuide = studies.find(row => row.data.id === "nomi")?.data;
+  for (const place of nameGuide?.places || []) {
+    const groups = place.formGroups?.length ? place.formGroups : [{ forms: place.forms }];
+    for (let i = 0; i < groups.length; i++) {
+      const group = groups[i];
+      const groupNames = (group.forms || []).map(form => form.name).filter(Boolean);
+      const matchingGazetteer = groupNames.map(form => gazetteerByForm.get(fold(form))).find(Boolean);
+      const titleByLang = {};
+      for (const lang of LANGS) {
+        const preferred = matchingGazetteer?.[lang] || groupNames.find(name => (group.forms || []).some(form => form.lang === lang && form.name === name)) || groupNames[0] || place.id;
+        titleByLang[lang] = norm(preferred);
+      }
+      const groupedId = place.id === "gorizia" && i === 1 ? "nova-gorizia" : place.id === "arbe" && i === 1 ? "kampor" : place.id;
+      const details = {};
+      for (const lang of LANGS) {
+        let detail = localize(place.note, lang, dictionaries);
+        if (place.id === "gorizia" && i === 0) {
+          detail = {
+            it: "Gorizia, città sul lato italiano della frontiera.",
+            en: "Gorizia, the city on the Italian side of the border.",
+            sl: "Gorica, mesto na italijanski strani meje.",
+          }[lang];
+        } else if (place.id === "gorizia" && i === 1) {
+          detail = {
+            it: "Nuova Gorizia, oggi Nova Gorica, fu costruita sul lato jugoslavo dopo il confine del 1947. È una città distinta da Gorizia.",
+            en: "Nova Gorica, also called Nuova Gorizia in Italian, was built on the Yugoslav side after the 1947 border. It is separate from Gorizia.",
+            sl: "Nova Gorica je bila zgrajena na jugoslovanski strani po določitvi meje leta 1947. Je ločeno mesto od Gorice.",
+          }[lang];
+        } else if (place.id === "arbe" && i === 0) {
+          detail = {
+            it: "Arbe è il nome italiano dell’isola di Rab e del suo capoluogo.",
+            en: "Arbe is the Italian name for the island of Rab and its principal town.",
+            sl: "Arbe je italijansko ime za otok Rab in njegovo glavno mesto.",
+          }[lang];
+        } else if (place.id === "arbe" && i === 1) {
+          detail = {
+            it: "Kampor, detta anche Campora, è la località della baia dove fu allestito il campo italiano nel 1942.",
+            en: "Kampor, also called Campora, is the bay-side locality where the Italian camp was established in 1942.",
+            sl: "Kampor je kraj ob zalivu, kjer so leta 1942 postavili italijansko taborišče.",
+          }[lang];
+        }
+        details[lang] = detail;
+      }
+      const aliases = [groupNames, matchingGazetteer?.forms || [], matchingGazetteer?.it, matchingGazetteer?.en, matchingGazetteer?.sl, groupedId, place.id];
+      addHit(indexes, "place", titleByLang, details, `studi/nomi/index.html#${place.id}`, aliases);
+      for (const source of place.sources || []) {
+        addSourceHit(indexes, source, `studi/nomi/index.html#${place.id}`, [titleByLang.it, titleByLang.en, titleByLang.sl], dictionaries, source.url);
+      }
+    }
+  }
+
+  // Each guide and chapter is separately searchable; chapter hrefs are checked against real IDs.
+  for (const { data } of studies) {
+    const slug = data.id;
+    const page = `studi/${slug}/index.html`;
+    const pageExists = await Promise.all(LANGS.map(lang => access(path.join(SITE, lang === "it" ? "" : lang, page)).then(() => true, () => false)));
+    if (!pageExists.every(Boolean)) continue;
+    const titleByLang = Object.fromEntries(LANGS.map(lang => [lang, localize(data.title, lang, dictionaries)]));
+    const detailByLang = Object.fromEntries(LANGS.map(lang => [lang, localize(data.intro, lang, dictionaries)]));
+    addHit(indexes, "study", titleByLang, detailByLang, page, [slug, ...collectStrings(data.title)]);
+    for (const chapter of data.chapters || []) {
+      const href = `${page}#${chapter.id}`;
+      const titles = Object.fromEntries(LANGS.map(lang => [lang, localize(chapter.title, lang, dictionaries)]));
+      const details = Object.fromEntries(LANGS.map(lang => {
+        const paragraphs = (chapter.paragraphs || []).map(value => localize(value, lang, dictionaries));
+        const evidence = (chapter.evidence || []).flatMap(item => [localize(item.label, lang, dictionaries), localize(item.value, lang, dictionaries)]);
+        const body = [localize(chapter.years, lang, dictionaries), ...paragraphs, ...evidence].filter(Boolean).join(" ");
+        return [lang, norm(body)];
+      }));
+      const terms = [slug, chapter.id, chapter.years, ...collectStrings(chapter.title), chapter.people || [], chapter.placeId,
+        ...(chapter.sources || []).map(source => source.title)];
+      addHit(indexes, "study", titles, details, href, terms, chapter.searchTerms || []);
+      for (const source of chapter.sources || []) {
+        addSourceHit(indexes, source, href, [titleByLang.it, titles.it, titleByLang.en, titles.en, titleByLang.sl, titles.sl], dictionaries, source.url);
+      }
+      sourceRefs(chapter, id => addSourceUsage(sourceUsages, id, href, [...collectStrings(titles), ...collectStrings(titleByLang)], 2));
+    }
+    for (const person of data.people || []) {
+      const href = `persone/${person.id}/index.html`;
+      for (const source of person.sources || []) addSourceHit(indexes, source, href, [titleByLang.it, titleByLang.en, titleByLang.sl], dictionaries, source.url);
+    }
+    for (const place of data.places || []) {
+      const href = `${page}#${place.id}`;
+      for (const source of place.sources || []) addSourceHit(indexes, source, href, [titleByLang.it, titleByLang.en, titleByLang.sl], dictionaries, source.url);
+    }
+  }
+
+  // Actual document cards are assembled from the small JS data modules used by the atlas.
+  const documentModules = [
+    ["vite-ricerche.js", "researchDocuments"],
+    ["studi-adriatici.js", "adriaticStudyDocuments"],
+    ["studi-stampa.js", "stampaDocumentEntries"],
+    ["vite-carso.js", "carsoDocumentEntries"],
+  ];
+  const documentParts = {};
+  for (const [file, name] of documentModules) {
+    try { documentParts[name] = evaluateLiteral(await variableFrom(path.join(SITE, file), name)); }
+    catch { documentParts[name] = []; }
+  }
+  const docExpression = await expressionFrom(path.join(SITE, "documenti.js"), "const visualDocuments =");
+  const documents = evaluateLiteral(docExpression, {
+    researchDocuments: documentParts.researchDocuments || [],
+    adriaticStudyDocuments: documentParts.adriaticStudyDocuments || [],
+    stampaDocumentEntries: documentParts.stampaDocumentEntries || [],
+    carsoDocumentEntries: documentParts.carsoDocumentEntries || [],
+  });
+  const documentIds = new Set(documents.map(item => item.id));
+  const docBySource = new Map();
+  for (const item of documents) {
+    const href = `index.html#documenti/${item.id}`;
+    const titleByLang = item.id === "campagnuzza-parrocchia" ? {
+      it: "Campagnuzza: il decreto della parrocchia nella Gazzetta Ufficiale (1956)",
+      en: "Campagnuzza parish decree in the Official Gazette (1956)",
+      sl: "Odlok o župniji Campagnuzza v uradnem listu (1956)",
+    } : Object.fromEntries(LANGS.map(lang => [lang, localize(item.title, lang, dictionaries)]));
+    const details = Object.fromEntries(LANGS.map(lang => [lang, localize(item.note, lang, dictionaries)]));
+    const terms = [item.id, item.date, item.topic, item.sourceId, ...collectStrings(item.title), ...(item.related || []).map(x => x.label)];
+    addHit(indexes, "document", titleByLang, details, href, terms);
+    if (item.sourceId) {
+      docBySource.set(item.sourceId, href);
+      addSourceUsage(sourceUsages, item.sourceId, href, [titleByLang.it, titleByLang.en, titleByLang.sl], 1);
+    }
+  }
+
+  // Period records come from the atlas's own era data, including its language dictionary.
+  const eras = evaluateLiteral(await expressionFrom(path.join(SITE, "atlante.js"), "const eras ="));
+  for (const [id, era] of Object.entries(eras)) {
+    const titleByLang = Object.fromEntries(LANGS.map(lang => [lang, localize(era.title, lang, dictionaries)]));
+    const detailByLang = Object.fromEntries(LANGS.map(lang => [lang, [localize(era.dates, lang, dictionaries), localize(era.dek, lang, dictionaries)].filter(Boolean).join(" · ")]));
+    const href = `index.html#atlante/${id}`;
+    addHit(indexes, "period", titleByLang, detailByLang, href, [id, era.dates, ...collectStrings(era.title), ...collectStrings(era.sections || []).map(section => section.title)]);
+    sourceRefs(era, sourceId => addSourceUsage(sourceUsages, sourceId, href, [...collectStrings(titleByLang), era.dates], 5));
+  }
+
+  // Film pages and excerpt segments share the localized headings generated for the editions.
+  const catalog = await readJSON(path.join(SITE, "video", "catalogo.json"));
+  const filmById = new Map();
+  for (const film of catalog.films || []) {
+    filmById.set(film.id, film);
+    const titles = {}, details = {};
+    for (const lang of LANGS) {
+      const file = path.join(SITE, lang === "it" ? "" : lang, "video", film.slug, "index.html");
+      const page = await pageInfo(file);
+      titles[lang] = page.title || localize(film.title, lang, dictionaries);
+      details[lang] = page.detail || localize(film.summary, lang, dictionaries);
+    }
+    addHit(indexes, "video", titles, details, `video/${film.slug}/index.html`, [film.slug, film.id, film.date, film.place, film.category, film.credit, ...collectStrings(titles)]);
+    for (const source of film.references || []) {
+      const detail = { title: source.label, url: source.url, by: film.credit, date: film.date, detail: source.label };
+      addSourceHit(indexes, detail, `video/${film.slug}/index.html#references-heading`, [titles.it, titles.en, titles.sl], dictionaries, source.url);
+    }
+  }
+  const excerpts = await readJSON(path.join(SITE, "video", "passaggi.json"));
+  for (const [filmId, segments] of Object.entries(excerpts)) {
+    const film = filmById.get(filmId);
+    if (!film) continue;
+    for (const segment of segments) {
+      const titles = Object.fromEntries(LANGS.map(lang => [lang, localize(segment.title, lang, dictionaries)]));
+      const seconds = Number(segment.seconds);
+      const time = `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")}`;
+      const details = Object.fromEntries(LANGS.map(lang => [lang, `${localize(film.title, lang, dictionaries)} · ${time}`]));
+      addHit(indexes, "video", titles, details, `video/${film.slug}/index.html#passaggio-${seconds}`, [film.slug, film.id, film.title, segment.seconds, time, ...collectStrings(segment.title)]);
+    }
+  }
+
+  // Biographical itineraries and cross-readings are dynamic routes in the atlas application.
+  const itineraryMaps = evaluateLiteral(await expressionFrom(path.join(SITE, "viaggi.js"), "const itineraryMaps ="));
+  const itineraries = evaluateLiteral(await expressionFrom(path.join(SITE, "viaggi.js"), "const itineraryStories ="));
+  for (const [id, story] of Object.entries(itineraries)) {
+    const personNames = Object.fromEntries(LANGS.map(lang => [lang, peopleBySlug.get(id)?.[lang]?.title || personData.get(id)?.name || id]));
+    const map = itineraryMaps[story.map] || {};
+    const href = `index.html#itinerari/${id}`;
+    const titles = personNames;
+    const details = Object.fromEntries(LANGS.map(lang => [lang, [localize(story.title, lang, dictionaries), localize(story.summary, lang, dictionaries)].filter(Boolean).join(" · ")]));
+    addHit(indexes, "route", titles, details, href, [id, story.years, map.label, story.title, ...Object.values(personNames), ...(story.stops || []).map(stop => stop.place)]);
+    for (const stop of story.stops || []) {
+      const stopHref = `index.html#itinerari/${id}/${stop.id}`;
+      const stopTitles = Object.fromEntries(LANGS.map(lang => [lang, localize(stop.title, lang, dictionaries)]));
+      const stopDetails = Object.fromEntries(LANGS.map(lang => [lang, [localize(stop.date, lang, dictionaries), localize(stop.place, lang, dictionaries), localize(stop.text, lang, dictionaries)].filter(Boolean).join(" · ")]));
+      addHit(indexes, "route", stopTitles, stopDetails, stopHref, [id, story.title, story.years, ...Object.values(personNames), stop.id, stop.place, stop.date]);
+      for (const ref of stop.refs || []) addSourceUsage(sourceUsages, ref, href, [story.title, stop.title, stop.place], 3);
+    }
+  }
+  for (const [id, reading] of readings) {
+    const href = `index.html#letture/${id}`;
+    const titleByLang = Object.fromEntries(LANGS.map(lang => [lang, localize(reading.title, lang, dictionaries)]));
+    const detailByLang = Object.fromEntries(LANGS.map(lang => [lang, localize(reading.teaser, lang, dictionaries)]));
+    const peopleNames = (reading.people || []).flatMap(personId => LANGS.map(lang => peopleBySlug.get(personId)?.[lang]?.title || personId));
+    const documentTitles = (reading.documents || []).map(document => document.title);
+    addHit(indexes, "route", titleByLang, detailByLang, href, [id, reading.period, reading.places, peopleNames, documentTitles, ...collectStrings(reading.title)]);
+    sourceRefs(reading, sourceId => addSourceUsage(sourceUsages, sourceId, href, [...collectStrings(titleByLang), ...collectStrings(reading.places)], 3));
+  }
+
+  // Attach localized source records to the strongest internal page that cites them.
+  for (const [id, usage] of sourceUsages) {
+    const source = globalSources[id];
+    if (!source) continue;
+    const key = source.url || id;
+    sourceObjects.set(id, { source, usage, key });
+  }
+  const sourceRows = new Map();
+  for (const [id, row] of sourceObjects) {
+    const { source, usage, key } = row;
+    const current = sourceRows.get(key);
+    if (!current || usage.priority < current.usage.priority) sourceRows.set(key, { ...row, ids: [id] });
+    else current.ids.push(id);
+  }
+  for (const row of sourceRows.values()) {
+    const contexts = unique([...row.usage.contexts, ...row.ids]);
+    const source = row.ids.includes("campagnuzza-atto") ? {
+      ...row.source,
+      title: {
+        it: "Campagnuzza: decreto della parrocchia nella Gazzetta Ufficiale (1956)",
+        en: "Campagnuzza parish decree in the Official Gazette (1956)",
+        sl: "Odlok o župniji Campagnuzza v uradnem listu (1956)",
+      },
+    } : row.source;
+    addSourceHit(indexes, source, row.usage.href, contexts, dictionaries, row.key);
+  }
+
+  // Validate the contract and every generated destination before writing any index.
+  for (const lang of LANGS) {
+    for (const hit of indexes[lang]) {
+      if (Object.keys(hit).sort().join(",") !== "detail,href,kind,terms,title") throw new Error(`Invalid hit keys in ${lang}: ${hit.title}`);
+      if (typeof hit.title !== "string" || typeof hit.detail !== "string" || !Array.isArray(hit.terms) || hit.terms.some(term => typeof term !== "string")) throw new Error(`Invalid hit values in ${lang}: ${hit.title}`);
+      if (hit.detail.length > 220 || hit.terms.length > 40 || hit.terms.some(term => term.length > 160)) throw new Error(`Oversized search result text in ${lang}: ${hit.title}`);
+      await assertTarget(hit.href, lang);
+    }
+  }
+  await mkdir(OUT, { recursive: true });
+  for (const lang of LANGS) {
+    const target = path.join(OUT, `indice-${lang}.js`);
+    const payload = JSON.stringify({ lang, hits: indexes[lang] });
+    await writeFile(target, `window.TRACCE_SEARCH_INDEX = ${payload};\n`, "utf8");
+    await rm(path.join(OUT, `indice-${lang}.json`), { force: true });
+    const byKind = Object.fromEntries([...KINDS].map(kind => [kind, indexes[lang].filter(hit => hit.kind === kind).length]));
+    process.stdout.write(`${path.relative(SITE, target)}: ${indexes[lang].length} hits ${JSON.stringify(byKind)}\n`);
+  }
+}
+
+main().catch(error => { console.error(error.stack || error); process.exitCode = 1; });

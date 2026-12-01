@@ -1,0 +1,519 @@
+{
+  "labels": [
+    {
+      "it": "Cerca in tutto l’atlante",
+      "en": "Search the whole atlas",
+      "sl": "Iskanje po celotnem atlasu"
+    },
+    {
+      "it": "Cerca nell’atlante",
+      "en": "Search the atlas",
+      "sl": "Iskanje po atlasu"
+    },
+    {
+      "it": "Cerca nell’atlante · Tracce di confine",
+      "en": "Search the atlas · Tracce di confine",
+      "sl": "Iskanje po atlasu · Tracce di confine"
+    },
+    {
+      "it": "Cerca persone, luoghi, fonti, studi e passaggi video nella storia del confine orientale.",
+      "en": "Find people, places, sources, studies and video passages from the history of the eastern Adriatic borderlands.",
+      "sl": "Poiščite ljudi, kraje, vire, študije in posnetke iz zgodovine obmejnega prostora ob vzhodnem Jadranu."
+    },
+    {
+      "it": "Una persona, un luogo, un avvenimento…",
+      "en": "A person, a place, an event…",
+      "sl": "Oseba, kraj, dogodek …"
+    },
+    {
+      "it": "Una persona, un luogo o un avvenimento",
+      "en": "A person, a place or an event",
+      "sl": "Oseba, kraj ali dogodek"
+    },
+    {
+      "it": "Es. Trattato di Osimo",
+      "en": "e.g. Treaty of Osimo",
+      "sl": "Npr. Osimski sporazumi"
+    },
+    {
+      "it": "Cerca",
+      "en": "Search",
+      "sl": "Išči"
+    },
+    {
+      "it": "Prova con",
+      "en": "Try",
+      "sl": "Poskusite z"
+    },
+    {
+      "it": "Sfoglia le raccolte",
+      "en": "Browse the collections",
+      "sl": "Pregled zbirk"
+    },
+    {
+      "it": "Per cercare attiva JavaScript, oppure sfoglia le raccolte.",
+      "en": "Enable JavaScript to search, or browse the collections.",
+      "sl": "Za iskanje omogočite JavaScript ali prebrskajte zbirke."
+    },
+    {
+      "it": "Consultazione dell’indice in corso…",
+      "en": "Searching the index…",
+      "sl": "Iskanje po kazalu …"
+    },
+    {
+      "it": "Nessun risultato. Prova con un cognome, una località o una parola più breve.",
+      "en": "No matches. Try a surname, a place or a shorter word.",
+      "sl": "Ni zadetkov. Poskusite s priimkom, krajem ali krajšo besedo."
+    },
+    {
+      "it": "L’indice non è disponibile. Puoi riprovare o sfogliare le raccolte.",
+      "en": "The index is unavailable. Try again or browse the collections.",
+      "sl": "Kazalo ni na voljo. Poskusite znova ali prebrskajte zbirke."
+    },
+    {
+      "it": "Riprova",
+      "en": "Try again",
+      "sl": "Poskusi znova"
+    },
+    {
+      "it": "Risultati",
+      "en": "Results",
+      "sl": "Zadetki"
+    },
+    {
+      "it": "Mostra gli altri risultati",
+      "en": "Show more results",
+      "sl": "Prikaži preostale zadetke"
+    },
+    {
+      "it": "Studi e capitoli",
+      "en": "Studies and chapters",
+      "sl": "Študije in poglavja"
+    },
+    {
+      "it": "Video e passaggi",
+      "en": "Films and excerpts",
+      "sl": "Filmi in odlomki"
+    },
+    {
+      "it": "Documenti",
+      "en": "Documents",
+      "sl": "Dokumenti"
+    },
+    {
+      "it": "Persone",
+      "en": "People",
+      "sl": "Osebe"
+    },
+    {
+      "it": "Percorsi",
+      "en": "Routes",
+      "sl": "Poti"
+    },
+    {
+      "it": "Tre storie da cui iniziare",
+      "en": "Three stories to start with",
+      "sl": "Tri zgodbe za začetek"
+    },
+    {
+      "it": "Il lavoro delle donne",
+      "en": "Women at work",
+      "sl": "Delo žensk"
+    },
+    {
+      "it": "Attraversare la frontiera",
+      "en": "Crossing the border",
+      "sl": "Prečkanje meje"
+    },
+    {
+      "it": "Abitare dopo l’esodo",
+      "en": "Making a home after the exodus",
+      "sl": "Nov dom po eksodusu"
+    },
+    {
+      "it": "Un cesto di uova collega i villaggi istriani al mercato di Trieste.",
+      "en": "A basket of eggs connects Istrian villages with the market in Trieste / Trst.",
+      "sl": "Košara jajc povezuje istrske vasi s tržaško tržnico."
+    },
+    {
+      "it": "Per andare a preparare i lasciapassare, le serviva un permesso.",
+      "en": "She needed a permit to reach the office where she prepared border passes.",
+      "sl": "Za pot do urada, kjer je pripravljala prepustnice, je tudi sama potrebovala dovolilnico."
+    },
+    {
+      "it": "Il ricordo di un trasloco aiuta a leggere la storia di Campagnuzza.",
+      "en": "A memory of moving house opens up the history of Campagnuzza.",
+      "sl": "Spomin na selitev osvetljuje zgodovino goriške četrti Campagnuzza."
+    },
+    {
+      "it": "Le ultime biografie pubblicate",
+      "en": "Recently published biographies",
+      "sl": "Najnovejši življenjepisi"
+    },
+    {
+      "it": "Itinerari biografici",
+      "en": "Biographical routes",
+      "sl": "Življenjske poti"
+    },
+    {
+      "it": "Dalla Transalpina a Villa Bartolomei",
+      "en": "From the Transalpina station to Villa Bartolomei",
+      "sl": "Od železniške postaje do vile Bartolomei"
+    },
+    {
+      "it": "Stazione Transalpina",
+      "en": "Transalpina station",
+      "sl": "Novogoriška železniška postaja"
+    },
+    {
+      "it": "Il permesso per arrivare al lavoro",
+      "en": "The permit she needed to get to work",
+      "sl": "Dovolilnica za pot v službo"
+    },
+    {
+      "it": "Leonarda preparava lasciapassare a Salcano. Per raggiungere la sua scrivania le occorreva un permesso. Dalla stazione alla villa, il suo racconto segue gli orari dei treni e il lato della strada sul quale le era consentito camminare.",
+      "en": "Leonarda prepared border passes in Solkan / Salcano. She needed a permit to reach her own desk. Her account of the journey from the station to the villa follows the train timetable and the side of the road she was allowed to walk on.",
+      "sl": "Leonarda je v Solkanu pripravljala prepustnice. Da je prišla do svoje pisarne, je tudi sama potrebovala dovolilnico. Ko opisuje pot od postaje do vile, se spominja voznega reda in strani ceste, po kateri je smela hoditi."
+    },
+    {
+      "it": "Veduta del 2025, con il nord in alto. La stazione si trova a sud-ovest di Villa Bartolomei. I punti indicano gli edifici ricordati da Leonarda.",
+      "en": "A 2025 view, with north at the top. The station is south-west of Villa Bartolomei. The points locate the buildings Leonarda recalled.",
+      "sl": "Posnetek iz leta 2025, sever je zgoraj. Postaja je jugozahodno od vile Bartolomei. Točki označujeta stavbi, ki ju omenja Leonarda."
+    },
+    {
+      "it": "Dal luglio 1956",
+      "en": "From July 1956",
+      "sl": "Od julija 1956"
+    },
+    {
+      "it": "Dal 12 luglio 1956",
+      "en": "From 12 July 1956",
+      "sl": "Od 12. julija 1956"
+    },
+    {
+      "it": "Uscire dal retro della stazione",
+      "en": "Leaving by the back of the station",
+      "sl": "Skozi zadnji izhod s postaje"
+    },
+    {
+      "it": "Leonarda arrivava in treno da Selo. L’accesso sul piazzale era chiuso. Lei e una collega uscivano dal retro e proseguivano lungo Prvomajska e Partizanska, talvolta prendendo la scorciatoia di Kolodvorska. La fotografia mostra lo stesso edificio nel 2010. Il racconto di Leonarda permette di capire da quale parte uscivano nel 1956.",
+      "en": "Leonarda arrived by train from Selo. The entrance facing the square was closed. She and a colleague left by the back and walked along Prvomajska and Partizanska, sometimes taking a shortcut along Kolodvorska. The photograph shows the same building in 2010. Leonarda’s account tells us which way they left in 1956.",
+      "sl": "Leonarda se je s Sela pripeljala z vlakom. Izhod na trg je bil zaprt. S sodelavko sta šli skozi zadnji izhod, nato po Prvomajski in Partizanski, včasih po bližnjici čez Kolodvorsko. Fotografija prikazuje isto stavbo leta 2010. Iz pričevanja izvemo, po kateri poti sta odhajali s postaje leta 1956."
+    },
+    {
+      "it": "Due impiegate e un lasciapassare",
+      "en": "Two clerks and a border pass",
+      "sl": "Dve uslužbenki in prepustnica"
+    },
+    {
+      "it": "A Villa Bartolomei le due impiegate preparavano i lasciapassare. Per muoversi nella fascia dei cento metri avevano a loro volta un documento. Leonarda ricordava anche la fine del turno e il treno delle 15.20. Il confine si faceva sentire nella giornata di lavoro, anche quando il treno e l’ufficio erano dallo stesso lato.",
+      "en": "At Villa Bartolomei the two clerks prepared border passes. They had their own document allowing them into the hundred-metre strip. Leonarda also remembered the end of her shift and the 3.20 pm train. The border shaped the working day even though the train and the office were on the same side.",
+      "sl": "Uslužbenki sta v vili Bartolomei pripravljali prepustnice. Za gibanje v stometrskem obmejnem pasu sta imeli svojo dovolilnico. Leonarda se je spomnila tudi konca izmene in vlaka ob 15.20. Meja je krojila delovni dan, čeprav sta bila postaja in urad na isti strani."
+    },
+    {
+      "it": "La formula del permesso ricordata da Leonarda nella testimonianza pubblicata nel 2016.",
+      "en": "The wording Leonarda recalled in her account published in 2016.",
+      "sl": "Besede z dovolilnice, kakor jih je navedla Leonarda v pričevanju, objavljenem leta 2016."
+    },
+    {
+      "it": "Scheda del luogo",
+      "en": "Site record",
+      "sl": "Opis kraja"
+    },
+    {
+      "it": "La scheda colloca la villa in Pod vinogradi 2 a Salcano.",
+      "en": "The listing gives the villa’s address as Pod vinogradi 2 in Solkan / Salcano.",
+      "sl": "V opisu je kot naslov vile naveden Pod vinogradi 2 v Solkanu."
+    },
+    {
+      "it": "Apri la scheda della villa",
+      "en": "Open the record for the villa",
+      "sl": "Odprite opis vile"
+    },
+    {
+      "it": "Prima del 1926",
+      "en": "Before 1926",
+      "sl": "Pred letom 1926"
+    },
+    {
+      "it": "Le schede dell’Archiv Riemann su Wikimedia Commons associano alla stessa cartolina una veduta del Molo dei Bersaglieri e un verso a stampa. Il fotografo è ignoto.",
+      "en": "The Archiv Riemann records on Wikimedia Commons link a view of the Molo dei Bersaglieri and a printed reverse to the same postcard. The photographer is unidentified.",
+      "sl": "Zapisa zbirke Archiv Riemann na Wikimedijini zbirki povezujeta pogled na Bersaljerski pomol in tiskano hrbtno stran iste razglednice. Fotograf je neznan."
+    },
+    {
+      "it": "Apri la scheda della cartolina",
+      "en": "Open the postcard record",
+      "sl": "Odprite opis razglednice"
+    },
+    {
+      "it": "Il porto di Trieste sul fronte",
+      "en": "The port of Trieste / Trst on the front",
+      "sl": "Tržaško pristanišče na sprednji strani"
+    },
+    {
+      "it": "Navi ormeggiate al molo, persone sulla banchina e magazzini davanti alla città.",
+      "en": "Ships moored at the pier, people on the quay and warehouses in front of the city.",
+      "sl": "Ladje ob pomolu, ljudje na obrežju in skladišča pred mestom."
+    },
+    {
+      "it": "Sul margine inferiore si leggono il numero 3015 e il titolo della veduta.",
+      "en": "The number 3015 and the title of the view appear along the lower edge.",
+      "sl": "Na spodnjem robu sta vidna številka 3015 in naslov vedute."
+    },
+    {
+      "it": "Il verso della cartolina",
+      "en": "The reverse of the postcard",
+      "sl": "Hrbtna stran razglednice"
+    },
+    {
+      "it": "Il verso con righe per l’indirizzo, spazio per il francobollo e un’indicazione di stampa bilingue.",
+      "en": "The reverse with address lines, a box for the stamp and a bilingual printer’s inscription.",
+      "sl": "Hrbtna stran s črtami za naslov, prostorom za znamko in dvojezičnim podatkom o tisku."
+    },
+    {
+      "it": "La dicitura verticale indica il paese di stampa in francese e in inglese. I campi per l’indirizzo e il francobollo sono vuoti.",
+      "en": "The vertical inscription gives the country of printing in French and English. The address and stamp fields are blank.",
+      "sl": "Navpični napis v francoščini in angleščini navaja državo tiska. Polji za naslov in znamko sta prazni."
+    },
+    {
+      "it": "Una cartolina del porto, sui due lati",
+      "en": "Two sides of a harbour postcard",
+      "sl": "Dve strani pristaniške razglednice"
+    },
+    {
+      "it": "Fronte",
+      "en": "Front",
+      "sl": "Sprednja stran"
+    },
+    {
+      "it": "Retro",
+      "en": "Reverse",
+      "sl": "Hrbtna stran"
+    },
+    {
+      "it": "Il fronte mostra le navi e i magazzini al Molo dei Bersaglieri. Sul verso, la scritta di tipografia consente di stabilire il paese di stampa. Per datare una spedizione servirebbe un altro indizio, come un annullo postale.",
+      "en": "The front shows ships and warehouses at the Molo dei Bersaglieri. The printer’s inscription on the reverse identifies the country where the card was made. Dating a mailing would require another clue, such as a postmark.",
+      "sl": "Sprednja stran prikazuje ladje in skladišča na Bersaljerskem pomolu. Tiskarski napis na hrbtni strani pove, v kateri državi so razglednico natisnili. Za datiranje pošiljke bi potrebovali drug podatek, denimo poštni žig."
+    },
+    {
+      "it": "Collezione Archiv Riemann. Wikimedia Commons indica entrambe le immagini come opere in pubblico dominio.",
+      "en": "Archiv Riemann collection. Wikimedia Commons marks both images as public domain.",
+      "sl": "Zbirka Archiv Riemann. Obe sliki sta v Wikimedijini zbirki označeni kot javna domena."
+    },
+    {
+      "it": "Il riconoscimento civile",
+      "en": "Civil recognition",
+      "sl": "Civilno priznanje"
+    },
+    {
+      "it": "Le date dei decreti diocesani",
+      "en": "The dates of the diocesan decrees",
+      "sl": "Datuma škofijskih odlokov"
+    },
+    {
+      "it": "La registrazione",
+      "en": "The registration entry",
+      "sl": "Vpis v register"
+    },
+    {
+      "it": "Leggi una riga del decreto",
+      "en": "Read a line of the decree",
+      "sl": "Preberite vrstico odloka"
+    },
+    {
+      "it": "Righe della fonte",
+      "en": "Lines in the source",
+      "sl": "Vrstice vira"
+    },
+    {
+      "it": "Copia la citazione",
+      "en": "Copy citation",
+      "sl": "Kopiraj navedbo"
+    },
+    {
+      "it": "Cita il passaggio",
+      "en": "Cite this excerpt",
+      "sl": "Citiraj odlomek"
+    },
+    {
+      "it": "Riconosci qualcuno o questo luogo?",
+      "en": "Do you recognise someone or this place?",
+      "sl": "Prepoznate osebo ali kraj?"
+    },
+    {
+      "it": "Prepara una segnalazione privata per il Comitato di Gorizia. Potrai rileggerla nella tua applicazione di posta e concordare come attribuire il contributo.",
+      "en": "Prepare a private note to the Gorizia / Gorica committee. Review it in your email app and agree how your contribution should be credited.",
+      "sl": "Pripravite zasebno sporočilo goriškemu odboru. V svojem e-poštnem programu ga boste lahko pregledali in se z odborom dogovorili o navedbi vašega prispevka."
+    },
+    {
+      "it": "Segna un punto sulla fotografia",
+      "en": "Mark a point on the photograph",
+      "sl": "Označite točko na fotografiji"
+    },
+    {
+      "it": "Indica la zona oppure tocca la foto",
+      "en": "Choose an area or tap the photograph",
+      "sl": "Izberite območje ali se dotaknite fotografije"
+    },
+    {
+      "it": "Immagine intera",
+      "en": "Whole image",
+      "sl": "Celotna slika"
+    },
+    {
+      "it": "In alto a sinistra",
+      "en": "Top left",
+      "sl": "Zgoraj levo"
+    },
+    {
+      "it": "In alto al centro",
+      "en": "Top centre",
+      "sl": "Zgoraj na sredini"
+    },
+    {
+      "it": "In alto a destra",
+      "en": "Top right",
+      "sl": "Zgoraj desno"
+    },
+    {
+      "it": "Al centro a sinistra",
+      "en": "Middle left",
+      "sl": "Na sredini levo"
+    },
+    {
+      "it": "Al centro",
+      "en": "Centre",
+      "sl": "Na sredini"
+    },
+    {
+      "it": "Al centro a destra",
+      "en": "Middle right",
+      "sl": "Na sredini desno"
+    },
+    {
+      "it": "In basso a sinistra",
+      "en": "Bottom left",
+      "sl": "Spodaj levo"
+    },
+    {
+      "it": "In basso al centro",
+      "en": "Bottom centre",
+      "sl": "Spodaj na sredini"
+    },
+    {
+      "it": "In basso a destra",
+      "en": "Bottom right",
+      "sl": "Spodaj desno"
+    },
+    {
+      "it": "Che cosa riconosci e da che cosa lo deduci?",
+      "en": "What do you recognise, and what helped you identify it?",
+      "sl": "Kaj prepoznate in po čem ste to prepoznali?"
+    },
+    {
+      "it": "Prepara l’email",
+      "en": "Prepare email",
+      "sl": "Pripravi e-pošto"
+    },
+    {
+      "it": "Salva per leggere offline",
+      "en": "Save for offline reading",
+      "sl": "Shrani za branje brez povezave"
+    },
+    {
+      "it": "Scarica il fascicolo in PDF",
+      "en": "Download the PDF pack",
+      "sl": "Prenesi gradivo v PDF"
+    },
+    {
+      "it": "Fascicolo per la classe e per la visita",
+      "en": "Classroom and fieldwork pack",
+      "sl": "Gradivo za razred in terenski ogled"
+    },
+    {
+      "it": "Scarica la pagina per il telefono",
+      "en": "Download the guide for your phone",
+      "sl": "Prenesite vodnik za telefon"
+    },
+    {
+      "it": "Stampa il fascicolo",
+      "en": "Print the pack",
+      "sl": "Natisni gradivo"
+    },
+    {
+      "it": "Dal lavoro al mercato",
+      "en": "From work to market",
+      "sl": "Od dela do tržnice"
+    },
+    {
+      "it": "Storie, documenti e luoghi",
+      "en": "Stories, documents and places",
+      "sl": "Zgodbe, dokumenti in kraji"
+    },
+    {
+      "it": "Documenti in evidenza",
+      "en": "Featured documents",
+      "sl": "Izbrani dokumenti"
+    },
+    {
+      "it": "Preparare la lezione",
+      "en": "Preparing the lesson",
+      "sl": "Priprava na pouk"
+    },
+    {
+      "it": "La lezione in 50 minuti",
+      "en": "The 50-minute lesson",
+      "sl": "Potek 50-minutne ure"
+    },
+    {
+      "it": "Carte fonte",
+      "en": "Source cards",
+      "sl": "Kartice z viri"
+    },
+    {
+      "it": "Lavoro sulle fonti",
+      "en": "Working with the sources",
+      "sl": "Delo z viri"
+    },
+    {
+      "it": "Al termine della lezione",
+      "en": "At the end of the lesson",
+      "sl": "Ob koncu ure"
+    },
+    {
+      "it": "Note per chi insegna",
+      "en": "Notes for teachers",
+      "sl": "Opombe za učitelje"
+    },
+    {
+      "it": "Questioni da verificare",
+      "en": "Questions for further research",
+      "sl": "Vprašanja za nadaljnje preverjanje"
+    },
+    {
+      "it": "Vai alla lezione",
+      "en": "Go to the lesson",
+      "sl": "Odpri učno uro"
+    },
+    {
+      "it": "Inizia la passeggiata",
+      "en": "Start the walk",
+      "sl": "Začni sprehod"
+    },
+    {
+      "it": "Dal 1949",
+      "en": "From 1949",
+      "sl": "Od leta 1949"
+    },
+    {
+      "it": "XX secolo",
+      "en": "20th century",
+      "sl": "20. stoletje"
+    },
+    {
+      "it": "Perché una partitura diventò un fatto politico? Che cosa poteva provare una lettera su una persona scomparsa? I capitoli accostano documenti, testimonianze e studi, con un rimando alla fonte per chi vuole approfondire.",
+      "en": "How did a musical score become a political issue? What could a letter establish about a missing person? The chapters bring documents, testimonies and scholarship together, with references for further reading.",
+      "sl": "Kako je glasbena partitura postala politično vprašanje? Kaj je bilo mogoče iz pisma izvedeti o pogrešani osebi? Poglavja povezujejo dokumente, pričevanja in raziskave ter napotujejo k virom za nadaljnje branje."
+    }
+  ]
+}

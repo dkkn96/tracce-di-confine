@@ -92,3 +92,32 @@
 .name-story-list p{margin:0 0 .45rem}
 .name-story-list li ul{list-style:none;padding:0;margin:0}
 .name-story-list a{display:inline-flex;align-items:center;min-height:44px}
+
+@media print {
+  .worksheet-fields li { min-height: 14mm; border-bottom: 1px solid #aaa; break-inside: avoid; }
+  .classroom-pack { color: #141414; }
+  .classroom-pack :is(.study-index, .study-footer, .study-tools, .study-people, .facsimile-zoom) { display: none; }
+  .classroom-pack :is(.study-opening, .study-layout) { display: block; margin-block: 0 1rem; }
+  .classroom-pack .study-opening h1 { max-width: none; font-size: 26pt; }
+  .classroom-pack :is(h2,h3,summary) { break-after: avoid; }
+  .classroom-pack :is(p,li) { orphans: 3; widows: 3; }
+  .classroom-pack .study-chapters > section { margin: 0 0 1rem; padding: 0; }
+  .classroom-pack .study-chapters p { max-width: none; font-size: 10.5pt; line-height: 1.45; }
+  .classroom-pack .study-reading { padding: .5rem .8rem; background: transparent; }
+  .classroom-pack figure { break-inside: avoid; }
+  .classroom-pack .facsimile-sheet { max-height: none; overflow: visible; }
+  .classroom-pack :is(.facsimile-sheet,figure) img { max-width: 100%; max-height: 15cm; width: auto; height: auto; }
+}
+
+.lesson-work{margin:1.75rem 0 2rem}
+.lesson-work h3{margin:1.55rem 0 .6rem;font:500 clamp(1.45rem,2.1vw,1.9rem)/1.16 var(--serif)}
+.lesson-work h4{margin:.25rem 0 .4rem;font-size:1.02rem;line-height:1.35}
+.lesson-question{font:500 clamp(1.35rem,2.3vw,1.75rem)/1.35 var(--serif);border-left:3px solid var(--copper);padding-left:1rem}
+.lesson-order{list-style:none;padding:0}
+.lesson-order>li{display:grid;grid-template-columns:4.2rem minmax(0,1fr);gap:.65rem;border-top:1px solid var(--line);padding:.8rem 0}
+.lesson-minutes{color:var(--green);font:600 .85rem/1.5 var(--mono)}
+.lesson-source{scroll-margin:1rem;margin:.75rem 0;padding:.75rem .9rem;border-left:2px solid var(--green);background:var(--sheet)}
+.lesson-source p,.lesson-work li p{margin:.3rem 0}
+.lesson-source a,.lesson-work a{overflow-wrap:anywhere}
+.lesson-work summary{min-height:44px;padding:.65rem 0;cursor:pointer;color:var(--green);font-weight:650}
+@media print{.lesson-order>li,.lesson-source{break-inside:avoid}.lesson-work h3{break-after:avoid}}

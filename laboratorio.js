@@ -160,7 +160,7 @@ function preparePanorama(key) {
 }
 function recordCard(id) {
   const s = sources[id];
-  return `<article class="record" data-source-id="${escapeText(id)}"><h3 translate="no">${escapeText(s.title)}</h3><dl><dt>Autore o ente</dt><dd translate="no">${escapeText(s.by)}</dd><dt>Data</dt><dd>${escapeText(s.date)}</dd><dt>Provenienza</dt><dd>${escapeText(s.origin)}</dd></dl>
+  return `<article class="record" data-source-id="${escapeText(id)}"><h3${s.localizedTitle ? "" : ' translate="no"'}>${escapeText(s.title)}</h3><dl><dt>Autore o ente</dt><dd ${s.localizedBy ? "data-original-names" : 'translate="no"'}>${escapeText(s.by)}</dd><dt>Data</dt><dd>${escapeText(s.date)}</dd><dt>Provenienza</dt><dd>${escapeText(s.origin)}</dd></dl>
     <div class="record-links">${s.view ? externalLink(s.view.url,s.view.label) : ""}${externalLink(s.url,s.link)}${s.alternate ? externalLink(s.alternate.url,s.alternate.label) : ""}${documentBySource[id] ? `<a class="text-action record-document-link" href="#documenti/${documentBySource[id]}">Guarda il documento ${icon("right")}</a>` : ""}</div></article>`;
 }
 function quoteBlock(passage, credit) {
@@ -313,7 +313,7 @@ function placeRows() {
   return Object.entries(places).map(([id,place]) => `<a href="#luoghi/${id}"><strong>${place.name}</strong><span>${place.region}</span></a>`).join("");
 }
 function entryLinks(links) {
-  return `<ul class="entry-links">${links.map(([route,label])=>`<li><a href="#${route}">${label}</a></li>`).join("")}</ul>`;
+  return `<ul class="entry-links">${links.map(([route,label])=>`<li><a href="${route.includes(".html") ? route : "#"+route}">${label}</a></li>`).join("")}</ul>`;
 }
 function sourceLinks(ids) {
   return `<div class="study-refs"><span>Riferimenti</span>${ids.map(id=>externalLink(sources[id].url,sources[id].title)).join("")}</div>`;
@@ -626,7 +626,7 @@ function route() {
     }
   } else if (key === "documenti") {
     if (section && Object.hasOwn(visualDocumentsById,section)) {
-      target = documentCollectionPage(section,subsection || 1,previous);
+      target = documentCollectionPage(section,subsection || 1,previous,subsubsection);
       title = visualDocumentsById[section].title;
     } else {
       documentCollectionIndex();
@@ -697,6 +697,9 @@ function route() {
     const sectionTitle = document.querySelector("#" + raw + " h2");
     sectionTitle.focus({preventScroll:true});
     sectionTitle.scrollIntoView({block:"start"});
+  } else if (key === "documenti" && target?.startsWith("source-line-")) {
+    heading?.focus({preventScroll:true});
+    document.querySelector(".document-detail-view")?.scrollIntoView({block:"start"});
   } else if (key === "itinerari") {
     if (target) {
       document.getElementById(target)?.focus({preventScroll:true});
