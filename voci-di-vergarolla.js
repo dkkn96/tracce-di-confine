@@ -4,7 +4,7 @@ Object.assign(sources, {
   "marotti-diario-1946": {
     "title": "Il “Diario Polese” di Giovanni Marotti, 8 settembre 1943–16 settembre 1947",
     "by": "Giovanni Marotti; edizione e trascrizione a cura di Giovanni Radossi",
-    "date": "Voce del 23 agosto 1946; edizione 2022, p. 586",
+    "date": "23 agosto 1946 · edizione 2022, p. 590 (p. 593 del PDF)",
     "origin": "La trascrizione del manoscritto conserva una nota datata 23 agosto 1946: 63 scomparsi accertati e 39 salme identificate. È un quadro coevo alla data della nota, non il conteggio definitivo delle vittime. Radossi indica che il manoscritto è conservato alla Biblioteca nazionale e universitaria di Zagabria e che una fotocopia è depositata al Centro di ricerche storiche di Rovigno.",
     "url": "https://crsrv.org/PDF/Collana-degli-Atti/Giovanni-Radossi-Il-Diario-Polese-di-Giovanni-Marotti.pdf#page=593",
     "link": "Apri l’edizione al 23 agosto 1946"
@@ -71,7 +71,8 @@ Object.assign(sources, {
     "date": "2022, introduzione e nota sulle abitazioni del 1944 e 1947",
     "origin": "Radossi confronta le guide della città con le annotazioni in cui Marotti descrive che cosa accadde alla sua casa, ai mobili e ai libri dopo un bombardamento.",
     "url": "https://crsrv.org/PDF/Collana-degli-Atti/Giovanni-Radossi-Il-Diario-Polese-di-Giovanni-Marotti.pdf#page=16",
-    "link": "Leggi la ricostruzione e la nota sul trasloco"
+    "link": "Leggi la ricostruzione e la nota sul trasloco",
+    "alternate": {"url":"https://crsrv.org/PDF/Collana-degli-Atti/Giovanni-Radossi-Il-Diario-Polese-di-Giovanni-Marotti.pdf#page=155","label":"Vai al diario del 17 febbraio 1944, p. 152 (p. 155 del PDF)"}
   },
   "marotti-manoscritto": {
     "title": "Dove è conservato il Diario Polese",
@@ -222,7 +223,7 @@ people["giovanni-marotti"] = {
   "sections": [
     {
       "title": "Tre carri per cambiare casa",
-      "text": "Nato a Ragusa, oggi Dubrovnik, nel 1890, Marotti si era trasferito con la famiglia a Pola nel 1924. Il 17 febbraio 1944 impiegò tre carri per trasferire mobili, vestiario e libri. Le sue cose erano passate per Monte Paradiso e un magazzino. Arrivarono alla nuova casa e studio sopra una farmacia di piazza Foro, mescolate a cenere e sabbia. Il diarista inventariò anche le perdite. Fra gli oggetti che cercava c’era una pergamena legata alla storia di Ragusa.",
+      "text": "Nato a Ragusa, oggi Dubrovnik, nel 1890, Marotti si era trasferito con la famiglia a Pola nel 1924. Il 17 febbraio 1944 impiegò tre carri per trasferire mobili, vestiario e libri. Partirono dalla casa del genero a Monte Paradiso e dal magazzino della Carpi. Arrivarono alla nuova casa e studio sopra la farmacia Wasserman, in piazza Foro, mescolate a cenere e sabbia. Il diarista inventariò anche le perdite. Fra gli oggetti che cercava c’era una pergamena legata alla storia di Ragusa.",
       "refs": [
         "marotti-trasloco"
       ]
