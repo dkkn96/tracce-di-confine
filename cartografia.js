@@ -46,9 +46,34 @@ const satelliteMap = {
     {id:"pola",label:"Pola",x:33.923,y:58.472,lx:28,ly:60,align:"end"},
     {id:"fiume",label:"Fiume",x:58,y:36.167,lx:64,ly:34,align:"start"},
     {id:"arbe",label:"Kampor",x:68.411,y:62.154,lx:73,ly:64,align:"start"},
-    {id:"zara",label:"Zara",x:89.006,y:94.501,lx:85,ly:92,align:"end"}
+    {id:"zara",label:"Zara",x:89.006,y:94.501,lx:85,ly:92,align:"end"},
+    {id:"monfalcone",label:"Monfalcone",x:19.653,y:13.093,lx:15.5,ly:17,align:"end",hideLabelMobile:true},
+    {id:"isola",label:"Isola / Izola",x:25.819,y:26.05,lx:32,ly:38,align:"start",hideLabelMobile:true}
   ]
 };
+
+const storyGulfMap = {
+  src:"assets/golfo-storie.webp", small:"assets/golfo-storie-mobile.webp", width:1200, height:1116,
+  alt:"Veduta satellitare del golfo di Trieste, da Gorizia e Monfalcone a Trieste, Capodistria e Isola. Nord in alto.",
+  bounds:{west:13.12,south:45.42,east:14.06,north:46.03},
+  spots:[
+    {id:"gorizia",label:"Gorizia",lon:13.62381075,lat:45.94329995,lx:47,ly:10,align:"end"},
+    {id:"monfalcone",label:"Monfalcone",lon:13.53292,lat:45.80463,lx:35,ly:35,align:"end"},
+    {id:"trieste",label:"Trieste",lon:13.7685138889,lat:45.6493166667,lx:74,ly:56,align:"start"},
+    {id:"capodistria",label:"Capodistria",lon:13.7296,lat:45.54694,lx:68,ly:75,align:"start"},
+    {id:"isola",label:"Isola / Izola",lon:13.66014628,lat:45.53661379,lx:51,ly:88,align:"end"}
+  ]
+};
+
+function storyGulfPosition(spot) {
+  const radius = 6378137;
+  const project = (lon,lat) => [radius*lon*Math.PI/180,
+    radius*Math.log(Math.tan(Math.PI/4 + Math.max(-85.05112878,Math.min(85.05112878,lat))*Math.PI/360))];
+  const [west,south] = project(storyGulfMap.bounds.west,storyGulfMap.bounds.south);
+  const [east,north] = project(storyGulfMap.bounds.east,storyGulfMap.bounds.north);
+  const [x,y] = project(spot.lon,spot.lat);
+  return {x:(x-west)/(east-west)*100,y:(north-y)/(north-south)*100};
+}
 
 function satelliteCredit() {
   return 'EOxCloudless <a href="' + satelliteMap.url + '">https://cloudless.eox.at</a> by ' +
@@ -147,7 +172,7 @@ function satelliteLabels(focus) {
     '" vector-effect="non-scaling-stroke"/>').join("");
   const names = satelliteMap.spots.map(spot =>
     '<span class="map-dot" aria-hidden="true" style="left:' + spot.x + '%;top:' + spot.y + '%"></span>' +
-    '<a class="map-place-name align-' + spot.align + (focus === spot.id ? ' is-selected' : '') +
+    '<a class="map-place-name align-' + spot.align + (focus === spot.id ? ' is-selected' : '') + (spot.hideLabelMobile ? ' mobile-label-hidden' : '') +
     '" style="left:' + spot.lx + '%;top:' + spot.ly + '%" href="#luoghi/' + spot.id +
     '" aria-label="' + escapeText(places[spot.id].name) + '">' + spot.label + '</a>').join("");
   return '<svg class="map-leaders" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">' +

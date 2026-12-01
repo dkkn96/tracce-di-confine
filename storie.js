@@ -4,6 +4,9 @@
 const storyPlaces = {
   gorizia: {label:"Gorizia", x:33.919, y:10.694, lx:29.5, ly:10, align:"end"},
   trieste: {label:"Trieste", x:37.751, y:23.864, lx:45.2, ly:18.5, align:"start"},
+  monfalcone: {label:"Monfalcone",scale:"golfo"},
+  capodistria: {label:"Capodistria",scale:"golfo"},
+  isola: {label:"Isola / Izola",scale:"golfo"},
   istria:  {label:"Labinci", x:35.443, y:39.284, lx:29, ly:34, align:"end"},
   fiume:   {label:"Fiume", x:55.946, y:37.865, lx:65, ly:32.5, align:"start"},
   albona:  {label:"Albona", x:47.019, y:48.111, lx:49.5, ly:50, align:"start"},
@@ -27,43 +30,92 @@ const storyPairings = {
 let peopleQuery = "";
 
 function peopleWith(field, value) {
-  return Object.entries(people).filter(([,person]) => person[field] === value);
+  return Object.entries(people).filter(([,person]) => person[field] === value ||
+    field === "placeId" && Array.isArray(person.otherPlaceIds) && person.otherPlaceIds.includes(value));
 }
 
-function storyMapLinks(selected) {
+function storyMapLinks(selected, scale) {
   const lines = [];
   const points = [];
-  for (const [id, spot] of Object.entries(storyPlaces)) {
+  const spots = scale === "golfo" ? storyGulfMap.spots.map(spot => ({...spot,...storyGulfPosition(spot)})) :
+    Object.entries(storyPlaces).filter(([,spot])=>spot.scale !== "golfo").map(([id,spot])=>({id,...spot}));
+  for (const spot of spots) {
+    const id = spot.id;
     const active = selected === id;
+    const href = scale === "golfo" ? `#vite/golfo/${id}` : `#vite/luogo/${id}`;
     lines.push(`<line x1="${spot.x*10}" y1="${spot.y*10}" x2="${spot.lx*10}" y2="${spot.ly*10}" vector-effect="non-scaling-stroke"/>`);
     points.push(`<span aria-hidden="true" class="map-dot${active ? " active-dot" : ""}" style="left:${spot.x}%;top:${spot.y}%"></span>
-      <a id="story-point-${id}" class="map-place-name align-${spot.align}${active ? " is-selected" : ""}" href="#vite/luogo/${id}"
+      <a id="story-point-${id}" class="map-place-name align-${spot.align}${active ? " is-selected" : ""}" href="${href}"
       style="left:${spot.lx}%;top:${spot.ly}%" ${active ? 'aria-current="location"' : ""} aria-label="${escapeText(spot.label)}, esplora le storie">${escapeText(spot.label)}</a>`);
   }
   return `<svg class="map-leaders" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">${lines.join("")}</svg>${points.join("")}`;
 }
 
-function paintStoryPlace(id) {
+function storyPlaceIndex(scale) {
+  const ids = scale === "golfo" ? storyGulfMap.spots.map(spot=>spot.id) : Object.keys(storyPlaces);
+  const list = ids.map(id=>{
+    const count = peopleWith("placeId",id).length;
+    const gulfRoute = scale === "golfo" || storyPlaces[id]?.scale === "golfo";
+    return `<li><a id="story-place-link-${id}" href="${gulfRoute ? "#vite/golfo/" : "#vite/luogo/"}${id}"${storyPlaces[id]?.scale === "golfo" && scale !== "golfo" ? ' class="go-to-gulf"' : ""}>
+      <span${storyPlaces[id]?.scale === "golfo" && scale !== "golfo" ? ' class="go-to-gulf-name"' : ""}>${escapeText(storyPlaces[id].label)}</span><small>${count} ${count === 1 ? "storia" : "storie"}</small></a></li>`;
+  }).join("");
+  return `<nav class="story-place-index" aria-label="Luoghi con storie"><h3>${scale === "golfo" ? "Luoghi del golfo" : "Tutti i luoghi con storie"}</h3><ul>${list}</ul></nav>`;
+}
+
+function setStoryScale(scale) {
+  const gulf = scale === "golfo";
+  const map = main.querySelector("#story-map");
+  const image = map.querySelector("img");
+  map.classList.toggle("map-gulf",gulf);
+  image.src = gulf ? storyGulfMap.src : "assets/adriatico-storie.webp";
+  image.srcset = gulf ? `${storyGulfMap.small} 780w, ${storyGulfMap.src} ${storyGulfMap.width}w` :
+    "assets/adriatico-storie-mobile.webp 800w, assets/adriatico-storie.webp 1440w";
+  image.width = gulf ? storyGulfMap.width : 1440;
+  image.height = gulf ? storyGulfMap.height : 1267;
+  image.alt = gulf ? storyGulfMap.alt : "La costa dell’Adriatico orientale da Gorizia a Zara nel mosaico satellitare del 2025.";
+  main.querySelectorAll("[data-story-scale]").forEach(link=>{
+    if ((link.dataset.storyScale === "golfo") === gulf) link.setAttribute("aria-current","page");
+    else link.removeAttribute("aria-current");
+  });
+}
+
+function paintStoryPlace(id, scale = "adriatico") {
+  if (id && storyPlaces[id]?.scale === "golfo") scale = "golfo";
+  setStoryScale(scale);
+  const selection = main.querySelector(".story-selection");
+  main.querySelector(".people-points").innerHTML = storyMapLinks(id,scale);
+  main.querySelector(".story-place-index").outerHTML = storyPlaceIndex(scale);
+  const credit = scale === "golfo" ? "Veduta satellitare del Golfo di Trieste · Sentinel-2 2025 · nord in alto. " :
+    "Veduta satellitare dell’Adriatico orientale · Sentinel-2 2025 · nord in alto. ";
+  main.querySelector(".people-map-figure figcaption").innerHTML = credit + satelliteCredit();
+  if (!id) {
+    selection.innerHTML = `<p class="micro overline">Carta delle storie · Sentinel-2 2025 · nord in alto</p>
+      <h2 tabindex="-1" id="selection-title">Golfo di Trieste</h2>
+      <p class="selection-intro">Questa inquadratura ingrandisce Gorizia, Monfalcone, Trieste, Capodistria e Isola. Scegli un nome nell’elenco per leggere le storie documentate in ciascun luogo.</p>
+      <a class="text-action" href="#inizio">${icon("left")} Torna alla veduta dell’Adriatico</a>`;
+    return;
+  }
   const entries = peopleWith("placeId",id);
   const place = places[id];
   const pairs = id === "pola";
-  main.querySelector(".people-points").innerHTML = storyMapLinks(id);
-  const cards = entries.map(([key,p]) => `<li><a href="#vite/${key}"><span class="story-card-label">${escapeText(p.years)}</span>
+  const visible = entries.slice(0,3).map(([key,p]) => `<li><a href="#vite/${key}"><span class="story-card-label">${escapeText(p.years)}</span>
     <strong>${escapeText(p.name)}</strong><span>${escapeText(p.headline)}</span>${icon("right")}</a></li>`).join("");
-  main.querySelector(".story-selection").innerHTML = `<p class="micro overline">${escapeText(place.region)}</p>
+  const additional = entries.length > 3 ? `<details class="more-place-stories"><summary>Altre storie (${entries.length-3})</summary><ul class="selected-stories">${entries.slice(3).map(([key,p])=>`<li><a href="#vite/${key}"><span class="story-card-label">${escapeText(p.years)}</span>
+    <strong>${escapeText(p.name)}</strong><span>${escapeText(p.headline)}</span>${icon("right")}</a></li>`).join("")}</ul></details>` : "";
+  selection.innerHTML = `<p class="micro overline">${escapeText(place.region)}</p>
     <h2 tabindex="-1" id="selection-title">${pairs ? "Due infanzie a Pola" : escapeText(storyPlaces[id].label)}</h2>
     <p class="selection-intro">${pairs ? "Silvio Zulle portò con sé la cartella di scuola. Nelida Milani rimase in città e ne raccontò le voci in italiano. Le loro strade si dividono nella stessa Pola del dopoguerra." : escapeText(place.name) + ". " + escapeText(place.intro)}</p>
-    <ul class="selected-stories">${cards}</ul>
-    <button type="button" class="back-to-mark" data-story-point="${id}">${icon("location")} Scegli un altro luogo</button>`;
+    <ul class="selected-stories">${visible}</ul>${additional}
+    <button type="button" class="back-to-mark" data-story-point="${id}">${icon("location")} Scegli un altro luogo</button>
+    ${scale === "golfo" ? '<a class="text-action selection-gulf-link" href="#vite/golfo">Tutti i luoghi del golfo ' + icon("right") + '</a>' : ""}`;
 }
 
 function foldStoryText(value) {
   return value.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("it");
 }
 
-function fillPeopleHome(selected = "pola") {
-  paintStoryPlace(selected);
-  main.querySelector(".people-map-figure figcaption").innerHTML = "Mosaico satellitare contemporaneo, nord in alto. " + satelliteCredit();
+function fillPeopleHome(selected = "pola", scale = "adriatico") {
+  paintStoryPlace(selected,scale);
   const input = main.querySelector("#people-find");
   input.value = peopleQuery;
   const list = main.querySelector("#people-list");
@@ -108,14 +160,18 @@ function personPage(id) {
   const record = p.record;
   const imageRefs = [p.plateId,p.secondPlate].filter(Boolean).map(key=>plates[key].sourceId || key).filter(key=>Object.hasOwn(sources,key));
   const ids = [...new Set([...p.sections.flatMap(section=>section.refs),...record.refs,...imageRefs])];
-  const related = storyPairings[id];
+  const related = p.pair || storyPairings[id];
   const recordQuote = record.quote ? `<figure class="evidence-quote"><blockquote${record.quoteLang ? ' lang="' + escapeText(record.quoteLang) + '"' : ""}>«${escapeText(record.quote)}»</blockquote>
     ${record.translation ? '<p>«' + escapeText(record.translation) + '» <small>Traduzione italiana</small></p>' : ""}<figcaption>${escapeText(record.quoteCredit)}</figcaption></figure>` : "";
   const evidence = `<aside class="story-evidence" aria-labelledby="evidence-title"><p class="micro overline">Leggere la fonte</p>
     <h2 id="evidence-title">${escapeText(record.title)}</h2>${recordQuote}<p>${escapeText(record.body)}</p>${storyReferences(record.refs,ids)}</aside>`;
   const essay = p.sections.map((s,i)=>`<section class="person-section"><h2>${escapeText(s.title)}</h2><p>${escapeText(s.text)}</p>${storyReferences(s.refs,ids)}</section>${i===0 ? evidence : ""}`).join("");
-  const more = [["vite/luogo/" + p.placeId,"Sulla carta · " + storyPlaces[p.placeId].label],["luoghi/" + p.placeId,places[p.placeId].name],
-    ["atlante/" + p.eraId,eras[p.eraId].title]];
+  const placeIds = [...new Set([p.placeId,...(p.otherPlaceIds || [])])];
+  const placeLinks = placeIds.flatMap(placeId => [
+    ["vite/luogo/" + placeId,"Storie sulla carta · " + (storyPlaces[placeId]?.label || places[placeId].name)],
+    ["luoghi/" + placeId,places[placeId].name]
+  ]);
+  const more = [...placeLinks,["atlante/" + p.eraId,eras[p.eraId].title]];
   const dossier = p.dossier ? `<section class="story-dossier"><h2>Il dossier documentario</h2>${entryLinks(paths[p.dossier].docs.map(d=>[p.dossier + "/" + d.id,escapeText(d.title)]))}</section>` : "";
   main.innerHTML = `<div class="wrap inner-page person-reader">${readerCrumbs("vite","Storie",escapeText(p.name))}
     <article><header class="person-head"><p class="micro overline">${escapeText(p.years)} · ${escapeText(p.place)}</p>

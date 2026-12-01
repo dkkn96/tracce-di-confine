@@ -1,6 +1,14 @@
 "use strict";
 
 const storySources = {
+  "martinuzzi-labin-plaque": {
+    "title": "La lapide in italiano e croato sulla casa natale di Giuseppina Martinuzzi",
+    "by": "Janjko, fotografia originale",
+    "date": "24 luglio 2021, data riportata nei metadati della fotografia",
+    "origin": "Albona / Labin. In cima alla lapide una stella incisa sovrasta la dedica alla maestra in italiano e croato. La data dello scatto riguarda la fotografia. La scheda non data la posa della lapide.",
+    "url": "https://commons.wikimedia.org/wiki/File:Plaque_about_Giuseppina_Martinuzzi.jpg",
+    "link": "Fotografia originale e condizioni di riuso"
+  },
   "vipaccoPrefettura": {
     "title": "Dal Vipacco alle piramidi. Le carte di Anna Žbogar e di sua madre",
     "by": "Archivio di Stato di Gorizia, a cura di Elena De Vecchi",
@@ -37,7 +45,7 @@ const storySources = {
     "title": "Giuseppina Martinuzzi, positivo F022637",
     "by": "Foto Bettini–Bechtinger",
     "date": "Ante 1 settembre 1922",
-    "origin": "Fototeca dei Civici Musei di Storia ed Arte, Palazzo Gopcevich. La scheda descrive un positivo su carta alla gelatina ai sali d’argento. La pagina del catalogo consente di scaricare la bassa risoluzione per studio e finalità culturali non lucrative citando l’istituto. Le immagini per altri usi richiedono autorizzazione.",
+    "origin": "Fototeca dei Civici Musei di Storia ed Arte, Palazzo Gopcevich. Il catalogo descrive il positivo su carta alla gelatina ai sali d’argento e permette di vedere il ritratto nel sito del museo.",
     "url": "https://beniculturali.comune.trieste.it/fotografia/?s_id=160272",
     "link": "Scheda e immagine nel catalogo dei Musei Civici di Trieste"
   },
@@ -225,12 +233,12 @@ places.albona = {
 };
 
 const personImages = {
-  martinuzziPortrait:{
-    title:"Giuseppina Martinuzzi con un volume aperto",src:"assets/martinuzzi-f022637.webp",width:705,height:1100,sourceId:"martinuzzi-triestePhoto",
-    alt:"Ritratto in studio. Martinuzzi veste di scuro e tiene aperto un libro davanti a sé.",
-    caption:"Giuseppina Martinuzzi a Trieste, prima del 1º settembre 1922. Il catalogo data il positivo e lo identifica con il numero F022637.",
-    credit:"Foto Bettini–Bechtinger · Fototeca dei Civici Musei di Storia ed Arte di Trieste, Palazzo Gopcevich",
-    url:storySources["martinuzzi-triestePhoto"].url,license:{label:"Riuso culturale senza fini di lucro",url:"https://beniculturali.comune.trieste.it/richiesta-immagini/"}
+  martinuzziPlaque:{
+    title:"La lapide sulla casa natale di Martinuzzi ad Albona",src:"assets/martinuzzi-lapide-albona.webp",width:1500,height:844,sourceId:"martinuzzi-labin-plaque",
+    alt:"Sulla facciata in pietra una lapide con stella incisa reca due iscrizioni, italiana e croata. Sotto è appesa una corona di rose.",
+    caption:"Albona / Labin, fotografia del 24 luglio 2021. L’iscrizione presenta Martinuzzi come maestra e militante. La parte in italiano occupa le prime righe, quella in croato le successive.",
+    credit:"Janjko · Wikimedia Commons · fotografia integrale ridimensionata",url:storySources["martinuzzi-labin-plaque"].url,
+    license:{label:"CC BY-SA 4.0",url:"https://creativecommons.org/licenses/by-sa/4.0/"}
   },
   schalekPortrait:{
     title:"Alice Schalek nel ritratto di Franz Löwy",src:"assets/schalek-loewy.webp",width:857,height:1200,
@@ -299,7 +307,7 @@ const people = {
         "martinuzzi-viskovic2023"
       ]
     },
-    "plateId": "martinuzziPortrait"
+    "plateId": "martinuzziPlaque"
   },
   "alice-schalek": {
     "name": "Alice Schalek",

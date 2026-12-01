@@ -499,15 +499,28 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
 .people-opening h1 em{font-weight:400;color:var(--green)}
 .people-opening>p{max-width:52ch;margin-bottom:.1rem;color:#36483f;font-size:clamp(1.04rem,1.35vw,1.21rem);line-height:1.52}
 .people-opening>p a{font-weight:650;text-decoration-color:#8caa97}
+.story-scale{display:flex;flex-wrap:wrap;gap:.35rem;margin:0 0 .7rem}
+.story-scale a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.42rem .85rem;border:1px solid #87978b;border-radius:2px;color:var(--green);font-weight:650;text-decoration:none}
+.story-scale a[aria-current=page]{background:var(--forest);border-color:var(--forest);color:#fff}
+.story-scale a:is(:hover,:focus-visible){text-decoration:underline;text-underline-offset:.18em}
 .people-spread{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,.88fr);align-items:start;gap:clamp(1.6rem,4vw,4.5rem)}
 .people-map-figure{min-width:0;margin:0}
 .people-map{position:relative;isolation:isolate;overflow:hidden;background:#134b54;border:1px solid #536459;color:white}
 .people-map>img{display:block;width:100%;height:auto;aspect-ratio:1440/1267}
+.people-map.map-gulf>img{aspect-ratio:1200/1116}
 .people-points{position:absolute;inset:0}
 .people-map .map-place-name{font-size:clamp(.86rem,1.45vw,1.27rem);font-weight:700;letter-spacing:.015em}
 .people-map .is-selected{color:#fff3b7}
 .people-map .active-dot{width:.74rem;height:.74rem;box-shadow:0 0 0 1px #fff3cf,0 0 0 5px #ffe0a15e}
 .people-map-figure .satellite-credit{margin:.5rem 0 0;font-size:.73rem;line-height:1.4;overflow-wrap:anywhere}
+.story-place-index{border-top:1px solid var(--line);margin-top:.8rem;padding-top:.7rem}
+.story-place-index h3{margin:0 0 .38rem;font:500 1.32rem/1.2 var(--serif)}
+.story-place-index ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:0 .8rem;list-style:none;padding:0;margin:0}
+.story-place-index li{border-top:1px solid #d5d9d0}
+.story-place-index li a{display:flex;justify-content:space-between;align-items:center;gap:.35rem;min-height:44px;padding:.35rem 0;color:var(--ink);text-decoration:none}
+.story-place-index li a:is(:hover,:focus-visible){color:var(--green);text-decoration:underline;text-underline-offset:.16em}
+.story-place-index li small{flex:none;color:var(--mute);font-size:.72rem;text-align:right}
+.story-place-index span.go-to-gulf-name::after{content:" · Golfo";font-size:.75em;color:var(--mute)}
 .story-selection{min-width:0;border-top:3px solid var(--forest);padding-top:clamp(.85rem,2vw,1.5rem)}
 .story-selection h2{font-size:clamp(2.15rem,4.2vw,4.25rem);line-height:1.03;margin:.39rem 0 .65rem}
 .selection-intro{max-width:48ch;color:#394a41;font-size:clamp(1rem,1.22vw,1.15rem);line-height:1.55}
@@ -520,6 +533,10 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
 .selected-stories .icon{grid-column:2;grid-row:1/4;align-self:center;color:var(--green)}
 .selected-stories a:is(:hover,:focus-visible) strong,#people-list a:is(:hover,:focus-visible) strong{text-decoration:underline;text-underline-offset:.14em}
 .back-to-mark{display:inline-flex;align-items:center;gap:.4rem;padding:0;min-height:44px;color:var(--green);font-size:.91rem;text-decoration:underline;text-underline-offset:.2em}
+.more-place-stories{border-top:1px solid var(--line);margin-top:.25rem}
+.more-place-stories>summary{min-height:44px;display:flex;align-items:center;color:var(--green);font-weight:650;text-decoration:underline;text-underline-offset:.18em;cursor:pointer}
+.more-place-stories .selected-stories{margin-top:0}
+.selection-gulf-link{display:flex;width:fit-content;margin-top:.4rem}
 .archive-links{margin:1rem 0 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.4rem 1.5rem;border-block:1px solid var(--line);padding:.5rem 0}
 .archive-map-link{display:flex;align-items:center;gap:.75rem;min-height:44px;font-weight:600;text-decoration:none}
 .archive-map-link img{width:3.75rem;height:2.7rem;object-fit:cover}
@@ -592,6 +609,7 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
   .person-layout .person-media .plate-image img{max-height:19rem}
   .person-section>p,.story-evidence>p:not(.micro){font-size:1.02rem}
 }
+@media(max-width:850px){.satellite-labels .mobile-label-hidden{display:none}}
 @media(max-width:560px){
   #people-list{grid-template-columns:minmax(0,1fr)}
   .archive-links{display:grid;grid-template-columns:minmax(0,1fr)}

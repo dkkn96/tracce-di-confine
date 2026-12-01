@@ -58,11 +58,11 @@ function saveSession() {
 }
 const pad = n => String(n).padStart(2, "0");
 
-function homePage(selected) {
+function homePage(selected, scale) {
   main.replaceChildren(document.querySelector("#home-template").content.cloneNode(true));
   main.querySelector("#era-list").innerHTML = eraRows();
   main.querySelector("#place-list").innerHTML = placeRows();
-  fillPeopleHome(selected);
+  fillPeopleHome(selected,scale);
   insertIcons(main);
 }
 function breadcrumb(key, inChapter = false) {
@@ -385,9 +385,9 @@ function showReference(id, trigger) {
       <h3>I filmati</h3><p>Il cinegiornale è pubblicato sul canale di Archivio Luce. Il servizio sul Magazzino 26 è di Telequattro. I lettori dei due editori si caricano attraverso YouTube quando chi legge li apre. ${externalLink(sources.film.alternate.url,"Canale di Archivio Luce")} ${externalLink(sources.museumFilm.url,"Servizio di Telequattro")}</p>
       <h3 id="cartographic-credits" tabindex="-1">Carte e vedute satellitari</h3><p>${historicalMap.introduction} ${historicalMap.sourceNote} ${externalLink(historicalMap.catalog,"Scheda e provenienza della tavola")}</p>
       <p>L’atlante riproduce tre particolari commentati. Il foglio integrale si apre dal servizio immagini di Princeton. La biblioteca indica «Copyright Not Evaluated» per l’esemplare. ${externalLink(historicalMap.rights,"Condizioni indicate da Princeton")}</p>
-      <p>${satelliteCredit()}. La carta delle storie e la carta dei luoghi usano due inquadrature del mosaico annuale. I ritagli e la sovrapposizione dei nomi seguono la stessa licenza.</p>
+      <p>${satelliteCredit()}. La panoramica Adriatico mostra la scala ampia delle storie; il dettaglio Golfo di Trieste ingrandisce Gorizia, Monfalcone, Trieste, Capodistria e Isola. La carta dei luoghi usa una terza inquadratura del mosaico. I nomi e i punti sono sovrapposti dall’atlante.</p>
       <h3>Caratteri tipografici</h3><p>Baskervville e DM Sans sono inclusi con le rispettive licenze SIL Open Font License.</p>`;
-  referenceBody.innerHTML = `<h2 id="reference-title" tabindex="-1">${source ? "Scheda della fonte" : "Crediti e riproduzioni"}</h2>${body}`;
+  referenceBody.innerHTML = `<h2 id="reference-title" tabindex="-1">${source ? "Scheda della fonte" : "Crediti, pagine e fotografie"}</h2>${body}`;
   reference.showModal();
   reference.scrollTop = 0;
   document.documentElement.classList.add("dialog-open");
@@ -518,12 +518,19 @@ function route() {
   stopPanorama();
   stopPanorama = () => {};
   let title, target;
-  const selectedPlace = key === "vite" && section === "luogo" && Object.hasOwn(storyPlaces,subsection);
+  const gulfMapPage = key === "vite" && section === "golfo";
+  const gulfPlace = gulfMapPage && Object.hasOwn(storyPlaces,subsection);
+  const selectedPlace = key === "vite" && ((section === "luogo" && Object.hasOwn(storyPlaces,subsection)) || gulfPlace);
   if (selectedPlace) {
-    if (main.querySelector(".people-map")) paintStoryPlace(subsection);
-    else homePage(subsection);
+    const scale = gulfPlace ? "golfo" : (storyPlaces[subsection].scale || "adriatico");
+    if (main.querySelector(".people-map")) paintStoryPlace(subsection,scale);
+    else homePage(subsection,scale);
     title = "Le storie sulla carta · " + storyPlaces[subsection].label;
     target = "selection-title";
+  } else if (gulfMapPage) {
+    homePage(null,"golfo");
+    title = "Le storie del Golfo di Trieste";
+    target = "story-scale-golfo";
   } else if (key === "vite" && Object.hasOwn(people,section)) {
     personPage(section);
     title = people[section].name;
@@ -564,9 +571,9 @@ function route() {
   const heading = target ? document.getElementById(target) : main.querySelector("h1");
   const origin = sceneOrigins[key];
   let sectionTarget = key === "atlante" && subsection ? document.getElementById("s-" + subsection) : null;
-  if (selectedPlace) {
+  if (selectedPlace || gulfMapPage) {
     heading.focus({preventScroll:true});
-    heading.scrollIntoView({block:window.matchMedia("(max-width:760px)").matches ? "start" : "nearest"});
+    heading.scrollIntoView({block:window.matchMedia("(max-width:760px)").matches || gulfMapPage ? "start" : "nearest"});
   } else if (sectionTarget) {
     sectionTarget.focus({preventScroll:true});
     sectionTarget.scrollIntoView({block:"start"});
@@ -586,7 +593,9 @@ document.addEventListener("click", event => {
   const marker = event.target.closest("[data-story-point]");
   if (marker) {
     const point = document.getElementById("story-point-" + marker.dataset.storyPoint);
-    if (point) { point.focus({preventScroll:true}); point.scrollIntoView({block:"center"}); }
+    const fallback = document.getElementById("story-place-link-" + marker.dataset.storyPoint);
+    const destination = point?.getClientRects().length ? point : fallback;
+    if (destination) { destination.focus({preventScroll:true}); destination.scrollIntoView({block:"center"}); }
     return;
   }
   const player = event.target.closest("[data-player]");
@@ -612,7 +621,7 @@ document.addEventListener("click", event => {
     }
     return;
   }
-  if (link.hash === location.hash && (["#vite","#percorsi","#atlante","#luoghi","#inizio"].includes(link.hash) || link.hash.startsWith("#vite/luogo/"))) { event.preventDefault(); route(); }
+  if (link.hash === location.hash && (["#vite","#vite/golfo","#percorsi","#atlante","#luoghi","#inizio"].includes(link.hash) || link.hash.startsWith("#vite/luogo/") || link.hash.startsWith("#vite/golfo/"))) { event.preventDefault(); route(); }
 });
 window.addEventListener("hashchange",route);
 insertIcons(document);
