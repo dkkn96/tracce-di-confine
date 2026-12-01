@@ -307,7 +307,7 @@ function personPage(id) {
     ${folio}<details class="reading-detail person-bibliography"><summary><span>Fonti della storia (${ids.length})</span>${icon("plus")}</summary><div>${ids.map(recordCard).join("")}</div></details></div>
     <aside class="person-aside">${p.secondPlate ? plateFigure(p.secondPlate) : ""}${relatedReadings}
     <h2>Luogo e periodo</h2>${entryLinks(more)}
-    ${["claudio-bronzin","giuseppe-berdini","geppino-micheletti","magda-rover"].includes(id) ? '<h2>Dossier documentario</h2><a class="text-action" href="dossier/vergarolla/index.html">Vergarolla, 18 agosto 1946</a>' : ""}
+    ${["claudio-bronzin","giuseppe-berdini","geppino-micheletti","magda-rover","giovanni-marotti"].includes(id) ? '<h2>Dossier documentario</h2><a class="text-action" href="dossier/vergarolla/index.html">Vergarolla, 18 agosto 1946</a>' : ""}
     ${itineraryLink}${related ? `<h2>Un’altra storia</h2>${entryLinks([["vite/"+related,escapeText(people[related].name) + " · " + escapeText(people[related].headline)]])}` : ""}</aside></div>
     </article><a class="text-action" href="#vite">${icon("left")} Tutte le storie personali</a></div>`;
   positionPersonImage();

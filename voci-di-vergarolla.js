@@ -65,6 +65,22 @@ Object.assign(sources, {
   "url": "https://www.youtube.com/watch?v=XGvtm3qTj-A",
   "link": "Guarda il trailer di Videoest"
 },
+  "marotti-trasloco": {
+    "title": "Il Diario Polese. Le abitazioni e lo studio del diarista",
+    "by": "Giovanni Radossi, Centro di ricerche storiche di Rovigno",
+    "date": "2022, introduzione e nota sulle abitazioni del 1944 e 1947",
+    "origin": "Radossi confronta le guide della città con le annotazioni in cui Marotti descrive che cosa accadde alla sua casa, ai mobili e ai libri dopo un bombardamento.",
+    "url": "https://crsrv.org/PDF/Collana-degli-Atti/Giovanni-Radossi-Il-Diario-Polese-di-Giovanni-Marotti.pdf#page=16",
+    "link": "Leggi la ricostruzione e la nota sul trasloco"
+  },
+  "marotti-manoscritto": {
+    "title": "Dove è conservato il Diario Polese",
+    "by": "Giovanni Radossi, curatore dell’edizione del diario",
+    "date": "2022, introduzione, nota 10",
+    "origin": "La nota identifica i due studiosi che ritrovarono il manoscritto e la Biblioteca nazionale e universitaria di Zagabria dove è conservato. L’edizione del Centro di ricerche storiche reca in frontespizio le date di inizio e fine.",
+    "url": "https://crsrv.org/PDF/Collana-degli-Atti/Giovanni-Radossi-Il-Diario-Polese-di-Giovanni-Marotti.pdf#page=13",
+    "link": "Risalire dalla trascrizione al manoscritto"
+  },
   "vergarolla-camera": {
     "title": "Resoconto stenografico dell’Assemblea, seduta n. 705",
     "by": "Camera dei deputati",
@@ -193,4 +209,50 @@ parallelReadings["vergarolla-barca-pontile"] = {
   closingTitle:"Di chi è la voce che ricorda il cinema?",
   closing:"Il testo pubblicato dall’ANVGD fa parlare una bambina che con i fratelli avrebbe preferito la spiaggia di Valcane. La famiglia saltò l’appuntamento di Vergarolla. Solo nelle ultime righe Anna Maria Crasti, che firma la pagina, spiega di aver scritto a partire dal ricordo di un’amica. La narratrice resta senza nome. Possiamo attribuire alla sua famiglia l’episodio del cinema e a Crasti la forma scritta con cui lo leggiamo ottant’anni dopo.",
   closingRefs:["crasti-cinema"],era:"esodo"
+};
+
+people["giovanni-marotti"] = {
+  "name": "Giovanni Marotti",
+  "place": "Pola / Pula",
+  "placeId": "pola",
+  "eraId": "esodo",
+  "years": "Il diario · 1943–1947",
+  "headline": "I libri salvati e i giorni contati a Pola",
+  "teaser": "Dopo un bombardamento, Giovanni Marotti trasferì in piazza Foro ciò che restava della sua casa e del suo studio. Fra i mobili danneggiati ritrovò i libri di storia e la collezione di francobolli. Lo sappiamo perché a Pola, dall’8 settembre 1943, questo avvocato teneva un diario.",
+  "sections": [
+    {
+      "title": "Tre carri per cambiare casa",
+      "text": "Nel febbraio 1944 Marotti impiegò tre carri per trasferire mobili, vestiario e libri. Le sue cose erano passate per Monte Paradiso e un magazzino. Arrivarono alla nuova casa e studio sopra una farmacia di piazza Foro, mescolate a cenere e sabbia. Il diarista inventariò anche le perdite. Fra gli oggetti che cercava c’era una pergamena legata alla storia di Ragusa.",
+      "refs": [
+        "marotti-trasloco"
+      ]
+    },
+    {
+      "title": "Una pagina di agosto",
+      "text": "Il 23 agosto 1946, cinque giorni dopo l’esplosione di Vergarolla, Marotti annotò che risultavano 63 scomparsi e che erano state identificate 39 salme. Nella stessa pagina prese nota della distribuzione di pasta e zucchero. Affiancava così il lavoro ancora in corso per riconoscere le vittime alla necessità quotidiana di trovare il cibo. Le cifre fissano quello che gli risultava in quella data.",
+      "refs": [
+        "marotti-diario-1946",
+        "vergarolla-chonc-2009"
+      ]
+    },
+    {
+      "title": "Un carretto a mano per piazza Verdi",
+      "text": "Nel gennaio 1947 l’acqua entrava nelle stanze di piazza Foro. Marotti trovò alloggio in piazza Verdi, nell’abitazione lasciata da un dentista. Scrisse che camion e carri a cavalli erano già prenotati fino a metà febbraio. Questa volta dovette portar via i mobili poco alla volta, servendosi di un carretto a mano. Nella sua pagina si vede quanto fosse difficile organizzare anche un trasloco dentro la stessa città.",
+      "refs": [
+        "marotti-trasloco"
+      ]
+    }
+  ],
+  "record": {
+    "title": "Dal manoscritto di Zagabria all’edizione di Rovigno",
+    "quote": "Ho salvato i libri di storia",
+    "quoteCredit": "Giovanni Marotti, diario del febbraio 1944, nell’edizione curata da Giovanni Radossi.",
+    "body": "L’ultima data del Diario Polese è il 16 settembre 1947. Il manoscritto fu ritrovato a Zagabria da Davor Mandić e Mario Mikolić ed è conservato nella Biblioteca nazionale e universitaria della città. Nel 2022 il Centro di ricerche storiche di Rovigno ne pubblicò la trascrizione a cura di Giovanni Radossi. Le note del curatore aiutano a distinguere ciò che Marotti aveva davanti agli occhi dalle notizie che registrava.",
+    "refs": [
+      "marotti-manoscritto",
+      "marotti-trasloco",
+      "marotti-diario-1946"
+    ]
+  },
+  "pair": "giuseppe-berdini"
 };
