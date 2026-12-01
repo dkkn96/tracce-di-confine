@@ -43,8 +43,30 @@ const furtherSources = {
     "player": {
       "title": "La voce di Claudio Bronzin",
       "credit": "Florence TV · Intervista integrale, 18 ottobre 2022 · circa 25 minuti",
-      "url": "https://www.youtube-nocookie.com/embed/09Tkn_8kFAM?playsinline=1&rel=0"
+      "url": "https://www.youtube-nocookie.com/embed/09Tkn_8kFAM?playsinline=1&rel=0",
+      "chapters": [
+        {"seconds": 358, "label": "La spiaggia nei ricordi d’infanzia"},
+        {"seconds": 463, "label": "La partenza sulla motonave Pola"},
+        {"seconds": 621, "label": "Dove spedire i mobili di casa"},
+        {"seconds": 861, "label": "Il banco del padre a Firenze"}
+      ]
     }
+  },
+  "bronzin-io-cero": {
+    "title": "Io c’ero a Vergarolla",
+    "by": "Claudio Bronzin, Arcipelago Adriatico",
+    "date": "Firmato a Firenze nell’agosto 2025",
+    "origin": "Il testo si apre con la data della strage. In calce l’autore indica luogo e data di stesura. La parte sul pranzo di famiglia e sul pontile conserva i ricordi della giornata. Le pagine successive contengono le sue riflessioni sulle responsabilità.",
+    "url": "https://www.arcipelagoadriatico.it/io-cero-a-vergarolla-la-testimonianza-di-claudio-bronzin/",
+    "link": "Leggi il racconto firmato da Bronzin"
+  },
+  "bronzin-cascina": {
+    "title": "L’intervento di Claudio Bronzin davanti al Consiglio comunale di Cascina",
+    "by": "Comune di Cascina, resoconto della seduta consiliare",
+    "date": "13 febbraio 2019, pp. 32–33 del verbale",
+    "origin": "Intervento orale trascritto. A pagina 32 Bronzin riferisce da dove udì l’esplosione. A pagina 33 la trascrizione riporta per la partenza «14 agosto». Nell’intervista a Lucia Bellaspiga compare il 12 febbraio 1947.",
+    "url": "https://www.comune.cascina.pi.it/s3prod/uploads/ckeditor/attachments/6/7/9/0/5/Verbale_CC_13.Febbraio.2019.Approvato.pdf#page=32",
+    "link": "Apri il verbale all’intervento di Bronzin (PDF)"
   },
   "vergarolla-dukovski": {
     "title": "Povijesna ekspertiza tragedije na pulskoj Vargaroli (Vergarolla) 18. kolovoza 1946.",
@@ -405,7 +427,7 @@ Object.assign(plates, furtherImages);
 Object.assign(people, {
   "claudio-bronzin": {
     "name": "Claudio Bronzin",
-    "years": "1946–1948",
+    "years": "Infanzia 1946–1948 · Testimonianze 2019–2026",
     "place": "Pola / Pula e Firenze",
     "placeId": "pola",
     "eraId": "esodo",
@@ -439,6 +461,11 @@ Object.assign(people, {
         ]
       },
       {
+        "title": "Un saluto sull’album di scuola",
+        "text": "Tra le cose che Claudio mostrò a Lucia Bellaspiga c’è un piccolo album. Su una pagina, dietro l’Arena di Pola, appare la chiesa di Sant’Antonio. Un arcobaleno tricolore arriva fino a una colomba. Il saluto chiede a Claudio di ricordarsi della sua città quando sfoglierà quelle pagine. Bellaspiga attribuisce il disegno a Sergio Endrigo. Nell’intervista pubblicata a Firenze Claudio ricorda di averlo avuto in classe. L’attribuzione del disegno viene dal racconto che accompagna la fotografia dell’album.",
+        "refs": ["bronzin-pontile","bronzin-firenze"]
+      },
+      {
         "title": "Il negozio in una fotografia del 1948",
         "text": "A Pola i genitori vendevano generi alimentari. Nella fotografia che Claudio affidò a Elio Varutti, Anna e Bruno sono di nuovo dietro un banco, al mercato di San Lorenzo a Firenze. Secondo la didascalia di Claudio, i tre clienti ritratti con loro erano esuli polesani. Claudio diventò geometra e dagli anni Sessanta tornò più volte in Istria. Nel 2022 raccontò davanti alla telecamera di Florence TV il viaggio che aveva fatto da bambino.",
         "refs": [
@@ -447,6 +474,11 @@ Object.assign(people, {
           "bronzin-destinazione",
           "bronzin-voce"
         ]
+      },
+      {
+        "title": "Dalla voce in Consiglio al racconto scritto",
+        "text": "Nel 2019, davanti al Consiglio comunale di Cascina, Claudio ricordò che lui e la cugina erano a un’ottantina di metri. Suo padre corse verso la pineta, dove si trovavano le zie. Nel testo intitolato Io c’ero raccontò di nuovo quel pranzo di famiglia e la pesca con Marisa. La prima data che si legge è quella di Vergarolla, 18 agosto 1946. La firma in fondo alla pagina è di Firenze, agosto 2025. Nel testo del 2025 Bronzin discute anche i resoconti pubblicati sulla strage.",
+        "refs": ["bronzin-cascina","bronzin-io-cero"]
       }
     ],
     "record": {
@@ -896,3 +928,108 @@ Object.assign(people, {
     "pair": "giovanni-lovrovich"
   }
 });
+
+const zaraReturnSources = {
+  "zara-porta-terraferma": {
+    "title":"Zara Porta Terraferma, stampa fotocromatica n. 9953", "by":"P.Z., fotografo non identificato. File digitale di Snapshots Of The Past","date":"In catalogo entro il 1905",
+    "origin":"Il numero 9953 e il nome della porta sono stampati sul bordo inferiore. La descrizione catalografica della collezione identifica la stampa nel Catalogue J di Detroit Publishing Co. del 1905.",
+    "url":"https://commons.wikimedia.org/wiki/File:Zara_Arch_Terra_Firma_(i.e._Porta_di_Terraferma)_Dalmatia_Austro-Hungary.jpg","link":"Vedi la stampa con i dati di riuso",
+    "alternate":{"url":"https://loc.getarchive.net/media/zara-arch-terra-firma-ie-porta-di-terraferma-dalmatia-austro-hungary","label":"Scheda della stampa e riferimento al catalogo del 1905"}
+  },
+  "zara-luxardo-partenza": {
+    "title": "Franco Luxardo: «La vita a Zara e la fabbrica di maraschino, poi lo zio sparì»",
+    "by": "Dino Messina",
+    "date": "9 febbraio 2018",
+    "origin": "Dino Messina ricostruisce con Luxardo l’infanzia a Zara e la partenza dell’agosto 1943 per cure in Italia.",
+    "url": "https://www.corriere.it/cronache/cards/esilio-foibe-memoria-11-mila-morti-le-violenze-titine/franco-luxardo-la-vita-zara-fabbrica-maraschino-poi-zio-spari.shtml",
+    "link": "Leggi il profilo-intervista del Corriere"
+  },
+  "zara-luxardo-camera": {
+    "title": "La storia di una famiglia che è riuscita a rialzarsi. Intervista a Franco Luxardo",
+    "by": "Erik Moratto",
+    "date": "21 gennaio 2024",
+    "origin": "Il Domenicale di San Giusto, n. 111, pp. 5–6. Alla domanda sul suo primo ritorno in città, Luxardo racconta la visita al Barcagno, la camera al secondo piano e l’incontro con gli operai.",
+    "url": "https://www.diocesi.trieste.it/wp-content/uploads/2024/01/Il-Domenicale-dSG-111.pdf#page=6",
+    "link": "Leggi l’intervista a pagina 6 (PDF)"
+  },
+  "zara-biblioteca-cronologia": {
+    "title": "Povijesna bespuća — Zadar u raljama anglo-američkih bombardera",
+    "by": "Gradska knjižnica Zadar / Zadarska retro",
+    "date": "Pagina istituzionale, data editoriale non indicata",
+    "origin": "La cronologia della Biblioteca civica di Zara data l’occupazione tedesca al 10 settembre 1943 e i bombardamenti alleati fra il novembre 1943 e l’ottobre 1944.",
+    "url": "https://www.gkzd.hr/zadaretro/bombardiranje/povijesna-bespu%C4%87a",
+    "link": "Consulta la cronologia della Biblioteca civica di Zara"
+  },
+  "zara-ricostruzione-archivio": {
+    "title": "Zadar – poslijeratna urbanističko-arhitektonska obnova 1944–1958",
+    "by": "Dubravka Kisić e Antonija Mlikota",
+    "date": "2017",
+    "origin": "Il Ministero della Cultura croato presenta il volume dell’Archivio di Stato di Zara, uscito con l’omonima mostra. Contiene fotografie e disegni di progetto sulla ricostruzione della città fra il 1944 e il 1958.",
+    "url": "https://min-kulture.gov.hr/print.aspx?id=14374&url=print",
+    "link": "Vedi la pubblicazione dell’Archivio di Stato di Zara"
+  },
+  "zara-pola-cinque-minuti": {
+    "title": "Cinque Minuti 2023/24 — Claudio Bronzin, Franco Luxardo — 23/02/2024",
+    "by": "RaiPlay / RAI",
+    "date": "23 febbraio 2024",
+    "origin": "La scheda ufficiale di Cinque Minuti identifica gli ospiti della puntata di Bruno Vespa. Claudio Bronzin intervenne come esule istriano e Franco Luxardo come esule dalmata.",
+    "url": "https://www.raiplay.it/video/2024/02/Cinque-Minuti---Puntata-del-23022024-10d95a7d-5d39-432b-8c28-ac8995922bc8.html",
+    "link": "Guarda la puntata nell’archivio RaiPlay"
+  }
+};
+Object.assign(storySources, zaraReturnSources);
+Object.assign(sources, zaraReturnSources);
+
+plates.zaraTerraferma = {
+  title:"Porta Terraferma a Zara",src:"assets/zara-porta-terraferma.jpg",previewSrc:"assets/zara-porta-terraferma-750.webp",width:1054,height:828,sourceId:"zara-porta-terraferma",
+  alt:"Un cavallo e alcune persone sostano davanti alla porta monumentale di Zara. Sul bordo della stampa si leggono il numero 9953 e il nome della porta.",
+  caption:"Porta Terraferma, in una stampa fotocromatica presente nel catalogo Detroit Publishing Co. del 1905. Sessant’anni più tardi Franco e la moglie entrarono da questo varco. La veduta permette di riconoscere la porta che ricorre nel suo racconto.",
+  credit:"P.Z., n. 9953 · file digitale di Snapshots Of The Past, via Flickr e Wikimedia Commons · anteprima ridimensionata",url:zaraReturnSources["zara-porta-terraferma"].url,
+  license:{label:"CC BY-SA 2.0",url:"https://creativecommons.org/licenses/by-sa/2.0/"}
+};
+people["franco-luxardo"] = {
+  "plateId": "zaraTerraferma",
+  "name": "Franco Luxardo",
+  "years": "Partenza nel 1943 · Ritorno nel 1965",
+  "place": "Zara / Zadar",
+  "placeId": "zara",
+  "eraId": "occupazioni",
+  "headline": "La camera al secondo piano",
+  "teaser": "Nel 1965 Franco Luxardo tornò a Zara con la moglie. Una telefonata in albergo, alle sette del mattino, lo riportò nella fabbrica dove da bambino viveva con la famiglia. Nella camera che divideva con il fratello trovò l’ufficio di un dirigente.",
+  "sections": [
+    {
+      "title": "Sette anni, prima dei bombardamenti",
+      "text": "A sette anni Franco lasciò Zara per farsi curare in Italia. Nel profilo che Dino Messina gli dedicò sul Corriere della Sera la partenza è datata all’agosto 1943. In quel momento la città dove era cresciuto apparteneva ancora al Regno d’Italia. Le truppe tedesche la occuparono in settembre. La Biblioteca civica di Zara fa cominciare il ciclo dei bombardamenti alleati il 2 novembre. Quando cominciarono gli attacchi, il bambino era già partito.",
+      "refs": [
+        "zara-luxardo-partenza",
+        "zara-biblioteca-cronologia"
+      ]
+    },
+    {
+      "title": "Una stanza che qualcuno riconosce",
+      "text": "Nel 1965 Franco e la moglie entrarono in città da Porta Terraferma. Lei gli raccontò in seguito di averlo visto passare le dita sulle pietre della porta. Il mattino dopo arrivò l’invito a visitare l’ex casa e fabbrica familiare al Barcagno. Vi produceva liquori un’impresa statale. Un dirigente lo ricevette al secondo piano. Franco riconobbe la stanza in cui aveva dormito con suo fratello Paolo fino all’età di sette anni.",
+      "refs": [
+        "zara-luxardo-camera"
+      ]
+    },
+    {
+      "title": "La fabbrica al piano di sotto",
+      "text": "Scesi al piano terra, incontrarono gli operai. Alcuni dei più anziani avevano conosciuto Franco da bambino. Il lavoro si fermò, ci furono abbracci e domande su chi fosse ancora vivo. Quando nel 2024 Erik Moratto lo intervistò, fu questo incontro a dare un volto al ritorno. Per ritrovare la città in cui avvenne bisogna cambiare scala. Le fotografie e i disegni radunati dall’Archivio di Stato di Zara documentano i progetti di ricostruzione del dopoguerra.",
+      "refs": [
+        "zara-luxardo-camera",
+        "zara-ricostruzione-archivio"
+      ]
+    }
+  ],
+  "record": {
+    "title": "La memoria delle mani sulla pietra",
+    "body": "Nel 2024 Franco distinse due ricordi della stessa visita. Poteva raccontare in prima persona la sorpresa di entrare nell’ufficio ricavato nella sua camera. Per il gesto compiuto a Porta Terraferma, invece, raccontò ciò che sua moglie lo aveva visto fare. Nel febbraio dello stesso anno apparve in televisione insieme a Claudio Bronzin. La puntata Rai accosta due infanzie adriatiche, una a Zara e l’altra a Pola.",
+    "quote": "la camera da letto in cui avevo vissuto fino a 7 anni",
+    "quoteCredit": "Franco Luxardo a Erik Moratto, Il Domenicale di San Giusto, 21 gennaio 2024, p. 6.",
+    "refs": [
+      "zara-luxardo-camera",
+      "zara-pola-cinque-minuti"
+    ]
+  },
+  "pair": "claudio-bronzin"
+};

@@ -98,7 +98,7 @@ function paintStoryPlace(id, scale = "adriatico") {
   }
   const entries = peopleWith("placeId",id);
   if (id === "pola") {
-    const featured = ["claudio-bronzin","geppino-micheletti"];
+    const featured = ["claudio-bronzin","geppino-micheletti","giuseppe-berdini"];
     entries.sort(([a],[b]) => Number(featured.includes(b)) - Number(featured.includes(a)));
   }
   const place = places[id];
@@ -110,7 +110,7 @@ function paintStoryPlace(id, scale = "adriatico") {
     <strong>${escapeText(p.name)}</strong><span>${escapeText(p.headline)}</span>${icon("right")}</a></li>`).join("")}</ul></details>` : "";
   selection.innerHTML = `<p class="micro overline">${escapeText(place.region)}</p>
     <h2 tabindex="-1" id="selection-title">${isPola ? "Le storie di Pola" : escapeText(storyPlaces[id].label)}</h2>
-    <p class="selection-intro">${isPola ? "Il 18 agosto 1946 Claudio Bronzin era sul pontile di Vergarolla. Geppino Micheletti soccorreva i feriti all’ospedale. Silvio Zulle ricorda l’imbarco, Nelida Milani la scuola di Pola e Silvana Vellenich quella del campo di Laterina." : escapeText(place.name) + ". " + escapeText(place.intro)}</p>
+    <p class="selection-intro">${isPola ? "A Vergarolla Claudio Bronzin era sul pontile, Giuseppe Berdini in barca. In città Geppino Micheletti soccorreva i feriti. Nel dopoguerra Silvana Vellenich frequentò la scuola del campo di Laterina. Nelida Milani crebbe a Pola." : escapeText(place.name) + ". " + escapeText(place.intro)}</p>
     <ul class="selected-stories">${visible}</ul>${additional}
     <button type="button" class="back-to-mark" data-story-point="${id}">${icon("location")} Scegli un altro luogo</button>
     ${scale === "golfo" ? '<a class="text-action selection-gulf-link" href="#vite/golfo">Tutti i luoghi del golfo ' + icon("right") + '</a>' : ""}`;
@@ -128,7 +128,8 @@ function fillPeopleHome(selected = "pola", scale = "adriatico", showAll = false)
   const list = main.querySelector("#people-list");
   const count = main.querySelector("#people-count");
   const expand = main.querySelector("#people-expand");
-  const entries = Object.entries(people).sort(([,a],[,b])=>parseInt(a.years,10)-parseInt(b.years,10));
+  const firstYear = person => Number(person.years.match(/\d{3,4}/)?.[0] ?? Infinity);
+  const entries = Object.entries(people).sort(([,a],[,b])=>firstYear(a)-firstYear(b));
   let showAllStories = showAll;
   function filter() {
     peopleQuery = input.value;
@@ -200,6 +201,35 @@ function selectPersonFolioPage(button) {
   button.focus({preventScroll:true});
 }
 
+function publicSite() {
+  return document.querySelector('link[rel="home"]').href;
+}
+
+async function shareStory(button) {
+  const personId = button.dataset.shareStory;
+  const title = people[personId].name + " · Tracce di confine";
+  const url = new URL("persone/" + personId + "/", publicSite()).href;
+  const parent = button.closest(".story-sharing");
+  const status = parent.querySelector("[role=status]");
+  const manual = parent.querySelector("label");
+  status.textContent = "";
+  manual.hidden = true;
+  if (navigator.share) {
+    try { await navigator.share({title,url}); return; }
+    catch (error) { if (error.name === "AbortError") return; }
+  }
+  try {
+    await navigator.clipboard.writeText(url);
+    status.textContent = "Link copiato.";
+  } catch {
+    manual.hidden = false;
+    const field = manual.querySelector("input");
+    field.value = url;
+    field.focus();
+    field.select();
+  }
+}
+
 function personPage(id) {
   const p = people[id];
   const record = p.record;
@@ -223,7 +253,9 @@ function personPage(id) {
   const dossier = p.dossier ? `<section class="story-dossier"><h2>Il dossier documentario</h2>${entryLinks(paths[p.dossier].docs.map(d=>[p.dossier + "/" + d.id,escapeText(d.title)]))}</section>` : "";
   main.innerHTML = `<div class="wrap inner-page person-reader">${readerCrumbs("vite","Storie",escapeText(p.name))}
     <article><header class="person-head"><p class="micro overline">${escapeText(p.years)} · ${escapeText(p.place)}</p>
-    <h1 tabindex="-1">${escapeText(p.name)}</h1><p class="person-headline">${escapeText(p.headline)}</p><p class="lead">${escapeText(p.teaser)}</p></header>
+    <h1 tabindex="-1">${escapeText(p.name)}</h1><p class="person-headline">${escapeText(p.headline)}</p><p class="lead">${escapeText(p.teaser)}</p>
+    <div class="story-sharing"><button class="button outline" type="button" data-share-story="${id}">${icon("share")} Condividi la storia</button>
+    <span role="status" aria-live="polite"></span><label hidden>Link da copiare <input type="url" readonly></label></div></header>
     <div class="person-layout">${p.plateId ? `<div class="person-media">${plateFigure(p.plateId)}</div>` : ""}<div class="person-essay">${essay}${dossier}
     ${folio}<details class="reading-detail person-bibliography"><summary><span>Fonti della storia (${ids.length})</span>${icon("plus")}</summary><div>${ids.map(recordCard).join("")}</div></details></div>
     <aside class="person-aside">${p.secondPlate ? plateFigure(p.secondPlate) : ""}${relatedReadings}

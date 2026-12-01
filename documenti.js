@@ -2,6 +2,13 @@
 
 const visualDocuments = [
   {
+    id:"berdini-riconoscimento", title:"Quattro nomi della famiglia Berdini", date:"25 gennaio 2017 · allegato al decreto",
+    plates:["berdiniDecreto"],sourceId:"berdini-decreto",topic:"Atti e lettere",
+    note:"A pagina 2 l’elenco mette in relazione Giuseppe con la zia, il padre, la sorella e la madre. Per Ornella registra il cognome Mihaljevich. L’atto è del 2017, oltre settant’anni dopo la strage.",
+    related:[{href:"#vite/giuseppe-berdini",label:"La storia di Giuseppe Berdini"},{href:"#letture/vergarolla-barca-pontile",label:"Vergarolla dalla barca e dal pontile"}],
+    rightsNote:"Testo di atto ufficiale dello Stato italiano, art. 5 della legge 633/1941. Riproduzione di un particolare della pagina."
+  },
+  {
     id:"coronelli-1688", title:"La carta del Golfo di Venezia di Coronelli", date:"1688",
     plates:["coronelliIntero"], sourceId:"coronelli1688", topic:"Carte geografiche",
     note:"Il foglio inquadra l’Adriatico prima delle biografie moderne dell’atlante. Il dettaglio istriano e il cartiglio si possono confrontare nel percorso dedicato alla carta.",
@@ -40,7 +47,7 @@ const visualDocuments = [
     id:"vergarolla-cippo", title:"Il cippo di Vergarolla a Pola", date:"7 agosto 2016 · fotografia",
     plates:["vergarollaCippo"], sourceId:"vergarolla-cippo", topic:"Ritratti e luoghi",
     note:"Il cippo vicino alla cattedrale di Pola porta il nome di Vergarola e la data del 18 agosto 1946. La fotografia fu scattata settant’anni dopo la strage che Claudio Bronzin racconta nella sua testimonianza.",
-    related:[{href:"#vite/claudio-bronzin",label:"La testimonianza di Claudio Bronzin"}],
+    related:[{href:"#vite/claudio-bronzin",label:"La testimonianza di Claudio Bronzin"},{href:"#vite/giuseppe-berdini",label:"Il ritorno di Giuseppe Berdini a Pola"}],
     rightsNote:"Diabrotico, Wikimedia Commons, CC BY-SA 4.0."
   },
   {

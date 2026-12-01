@@ -81,6 +81,21 @@ const storySources = {
     "url": "https://encyclopedia.1914-1918-online.net/article/schalek-alice/",
     "link": "Leggi la biografia di Christian Rapp"
   },
+  "isonzo-sabotino-stampa": {
+    title:"Bei der Isonzoarmee. Eine Mondnacht auf dem Monte Sabotino",
+    by:"Alice Schalek, Neue Freie Presse, Morgenblatt",
+    date:"14 aprile 1916, n. 18551, pp. 1–4",
+    origin:"Reportage dal Sabotino nel quotidiano viennese. Il passaggio sull’arrivo in cima è a pagina 3. La Österreichische Nationalbibliothek conserva il numero nell’emeroteca ANNO.",
+    url:"https://anno.onb.ac.at/cgi-content/anno?aid=nfp&datum=19160414&seite=3&zoom=33",link:"Apri la pagina del quotidiano viennese",
+    alternate:{url:"https://hrcak.srce.hr/file/253771#page=8",label:"Il passaggio nell’articolo di Miladinović Zalaznik"}
+  },
+  "isonzo-sabotino-varianti": {
+    title:"Die Reporterin Alice Schalek bei der Isonzoarmee",
+    by:"Mira Miladinović Zalaznik",
+    date:"Zagreber Germanistische Beiträge, 25 (2016), pp. 271–290",
+    origin:"Alle pagine 278–279 la studiosa confronta l’articolo ripreso da Karl Kraus e la versione in volume. La nota 28 identifica la pagina del quotidiano.",
+    url:"https://hrcak.srce.hr/file/253771#page=8",link:"Leggi il confronto fra giornale e libro (PDF)"
+  },
   "campo-centropa": {
     "title": "Elvira Kohn",
     "by": "Elvira Kohn, intervistata da Lea Siljak",
@@ -193,6 +208,11 @@ const storySources = {
     "url": "https://tiracconto.icbsa.it/index.php?id=52&page=Browse.Activity&s=1034",
     "link": "Scheda didattica e indicazione della fonte"
   },
+  "schalek-paesaggio": {
+    title:"Isonzo – Soča, il fiume visto dal Sabotin", by:"T137, Wikimedia Commons", date:"2010",
+    origin:"L’autore ha fotografato il corso dell’Isonzo dalla montagna, con la centrale idroelettrica di Solkan in primo piano. Il paesaggio documenta l’aspetto della valle nel 2010.",
+    url:"https://commons.wikimedia.org/wiki/File:Isonzo_-_So%C4%8Da.jpg",link:"Consulta la fotografia e i dati dell’autore"
+  },
   "schalekPortrait": {
     "title": "Alice Schalek, ritratto di Franz Löwy",
     "by": "Franz Löwy, Österreichische Nationalbibliothek",
@@ -239,6 +259,13 @@ const personImages = {
     caption:"Albona / Labin, fotografia del 24 luglio 2021. L’iscrizione presenta Martinuzzi come maestra e militante. La parte in italiano occupa le prime righe, quella in croato le successive.",
     credit:"Janjko · Wikimedia Commons · fotografia integrale ridimensionata",url:storySources["martinuzzi-labin-plaque"].url,
     license:{label:"CC BY-SA 4.0",url:"https://creativecommons.org/licenses/by-sa/4.0/"}
+  },
+  schalekValley:{
+    title:"L’Isonzo visto dal Monte Sabotino",src:"assets/sabotino-isonzo-2010.jpg",previewSrc:"assets/sabotino-isonzo-2010-750.jpg",width:1600,height:1071,sourceId:"schalek-paesaggio",
+    alt:"L’Isonzo scorre tra due pendii boscosi. In primo piano si distinguono la diga e la centrale di Solkan.",
+    caption:"Il corso dell’Isonzo / Soča dal Monte Sabotino / Sabotin nel 2010. La centrale idroelettrica di Solkan occupa il primo piano. Il punto esatto da cui Schalek osservò la valle nel 1916 resta incerto.",
+    credit:"T137 · Wikimedia Commons · fotografia integrale ridimensionata",url:storySources["schalek-paesaggio"].url,
+    license:{label:"CC BY-SA 3.0",url:"https://creativecommons.org/licenses/by-sa/3.0/"}
   },
   schalekPortrait:{
     title:"Alice Schalek nel ritratto di Franz Löwy",src:"assets/schalek-loewy.webp",width:857,height:1200,
@@ -341,6 +368,11 @@ const people = {
           "isonzo-photo-catalog",
           "isonzo-book"
         ]
+      },
+      {
+        "title": "Chi sale sul Sabotino?",
+        "text": "Nella lettera del 24 marzo Schalek dice di essere già stata sul Sabotino di notte. Il 14 aprile la Neue Freie Presse di Vienna pubblicò il suo reportage su una notte di luna sullo stesso monte. In un passaggio la giornalista racconta in prima persona plurale l’arrivo in cima. Quando riprese la scena nel libro Am Isonzo, nominò invece il capo di Stato maggiore. La studiosa Mira Miladinović Zalaznik ha confrontato le due formulazioni. La lettera permette di documentare una visita notturna, ma non di identificarla con certezza con quella narrata sul giornale.",
+        "refs": ["isonzo-letter","isonzo-sabotino-stampa","isonzo-sabotino-varianti","isonzo-book"]
       }
     ],
     "record": {
@@ -354,7 +386,8 @@ const people = {
       "translation": "Qui è guerra vera!",
       "quoteLang": "de"
     },
-    "plateId": "schalekPortrait"
+    "plateId": "schalekPortrait",
+    "secondPlate": "schalekValley"
   },
   "boris-pahor": {
     "name": "Boris Pahor",

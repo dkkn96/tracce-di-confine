@@ -8,6 +8,7 @@ const glyphs = {
   image: '<rect x="3" y="4.5" width="18" height="15" rx="1.5"/><path d="m4 17 5.5-5.5 3.2 3.2 3-3 5 5"/><circle cx="15.7" cy="8.6" r="1"/>',
   photo: '<path d="M4 6h4l1.5-2h5L16 6h4v13H4z"/><circle cx="12" cy="12.5" r="3.4"/>',
   film: '<rect x="2.5" y="4" width="19" height="16" rx="1"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4m10-6h4m-4 6h4"/>',
+  share: '<path d="M12 15V3m-4 4 4-4 4 4M7 10H4v11h16V10h-3"/>',
   box: '<path d="m3 8 9-5 9 5v10l-9 4-9-4zM3 8l9 5 9-5m-9 5v9m-5-16 9 5"/>',
   folder: '<path d="M3 6h7l2 2h9v11H3zM3 10h18"/>',
   letter: '<rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 6 9 7 9-7"/>',
@@ -196,37 +197,54 @@ function lensTarget(lens) {
 }
 function filmPlayer(sourceId) {
   const {player} = sources[sourceId];
+  const chapters = player.chapters?.map(({seconds,label},i) => {
+    const time = String(Math.floor(seconds / 60)).padStart(2,"0") + ":" + String(seconds % 60).padStart(2,"0");
+    return `<li><button type="button" data-film-chapter="${i}" aria-pressed="false" aria-controls="film-screen"><span>${time}</span> ${escapeText(label)}</button></li>`;
+  }).join("");
   return `<figure class="film-player">
     <figcaption><strong>${escapeText(player.title)}</strong><span>${escapeText(player.credit)}</span></figcaption>
     <button class="button outline player-toggle" type="button" data-player="${sourceId}" aria-expanded="false" aria-controls="film-screen">${icon("film")}<span>Carica il filmato qui</span></button>
     <p class="player-note">Il lettore di YouTube richiede una connessione a Internet.</p>
+    ${chapters ? `<div class="film-chapters"><h3>Passaggi da ascoltare</h3><ol>${chapters}</ol></div>` : ""}
     <div id="film-screen" hidden></div></figure>`;
 }
-function togglePlayer(button) {
+function togglePlayer(button, selectedChapter) {
   const screen = document.getElementById(button.getAttribute("aria-controls"));
   const label = button.querySelector("span");
-  if (!screen.hidden) {
-    screen.replaceChildren();
+  const source = sources[button.dataset.player];
+  const chapter = source.player.chapters?.[selectedChapter];
+  const shouldClose = !screen.hidden && !chapter;
+  button.closest("figure").querySelectorAll("[data-film-chapter]").forEach(control => {
+    control.setAttribute("aria-pressed", String(Number(control.dataset.filmChapter) === selectedChapter));
+  });
+  screen.replaceChildren();
+  if (shouldClose) {
     screen.hidden = true;
     button.setAttribute("aria-expanded","false");
     label.textContent = "Carica il filmato qui";
     return;
   }
-  const player = sources[button.dataset.player].player;
+  const player = source.player;
+  const watch = new URL(source.url);
+  if (chapter) watch.searchParams.set("t", String(chapter.seconds) + "s");
   if (location.protocol === "file:" || !navigator.onLine) {
-    const publicLink = externalLink("https://dkkn96.github.io/tracce-di-confine/#" + currentRoute, "Apri questa tappa sul sito pubblico");
+    const publicLink = chapter ? externalLink(watch.href, "Apri questo passaggio su YouTube") : externalLink(publicSite() + "#" + currentRoute, "Apri questa tappa sul sito pubblico");
     screen.innerHTML = '<p role="status">Per vedere il filmato serve il sito online. Puoi proseguire con la descrizione qui sotto.</p>' + (location.protocol === "file:" ? publicLink : "");
   } else {
     const frame = document.createElement("iframe");
     frame.title = player.title;
-    frame.allow = "encrypted-media; picture-in-picture; fullscreen";
+    frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
     frame.allowFullscreen = true;
     frame.referrerPolicy = "strict-origin-when-cross-origin";
-    frame.src = player.url;
+    const embed = new URL(player.url);
+    if (chapter) {
+      embed.searchParams.set("start", String(chapter.seconds));
+      embed.searchParams.set("autoplay", "1");
+    }
+    frame.src = embed.href;
     screen.append(frame);
-    const source = sources[button.dataset.player];
     const link = document.createElement("p");
-    link.innerHTML = externalLink(source.url,source.link);
+    link.innerHTML = externalLink(watch.href, chapter ? "Apri questo passaggio su YouTube" : source.link);
     screen.append(link);
   }
   screen.hidden = false;
@@ -352,7 +370,7 @@ function cataloguePage() {
     ["Giuseppina Martinuzzi e Albona",id=>/martinuzzi|vipacco/.test(id)],
     ["Isonzo e campi di internamento",id=>/isonzo|campo-|gonars|kampor|frontierTrial|lazio900/.test(id)],
     ["Fiume, Zara e le partenze",id=>/bucci|zara|rijeka|fiume|vellenich|laterina|karaula|lovrovich|unizd|croatia|dazd|pontani/.test(id)],
-    ["Pola e le biografie dell’esodo",id=>/micheletti|bronzin|vergarolla|pola|milani|silvio|arena|robusti|museum-memorial|villa-study|exodus|harbor/.test(id)],
+    ["Pola e le biografie dell’esodo",id=>/micheletti|bronzin|berdini|crasti|vergarolla|pola|milani|silvio|arena|robusti|museum-memorial|villa-study|exodus|harbor/.test(id)],
     ["Gorizia e le scuole del Litorale",id=>/quai-|mandic|pisino|goriz|wagna|hofer|crali|fiser|marica|slovenka|ficur|school|teaching|opassi|borderobs|gect|tonzar|monfalcone|isola|gorisk|kamra|24ur|anpiBio/.test(id)],
     ["Trieste, lavoro e memoria",id=>/morpurgo|trieste|boris|ressel|toncic|risiera|sazu|oznsk|sbl-|museum|protocol|transfer|basovizza|triestePhoto/.test(id)],
     ["Porti, carte e viaggi",id=>/assemani|coronelli|porto|freePort|maritime|ship|museo-mare|priv-746|murko|unesco|patenti/.test(id)],
@@ -531,7 +549,8 @@ let currentRoute = "";
 let initialized = false;
 const sceneOrigins = {};
 function route() {
-  const raw = location.hash.slice(1) || "inizio";
+  const initialPerson = document.documentElement.dataset.story;
+  const raw = location.hash.slice(1) || (Object.hasOwn(people,initialPerson) ? "vite/" + initialPerson : "inizio");
   if (raw === "contenuto" && initialized) return;
   if (viewer.open) viewer.close();
   if (reference.open) { returnFocus = null; reference.close(); }
@@ -658,6 +677,10 @@ document.addEventListener("click", event => {
   }
   const player = event.target.closest("[data-player]");
   if (player) { togglePlayer(player); return; }
+  const chapter = event.target.closest("[data-film-chapter]");
+  if (chapter) { togglePlayer(chapter.closest("figure").querySelector("[data-player]"), Number(chapter.dataset.filmChapter)); return; }
+  const share = event.target.closest("[data-share-story]");
+  if (share) { shareStory(share); return; }
   const folioButton = event.target.closest("[data-person-folio]");
   if (folioButton) { selectPersonFolioPage(folioButton); return; }
   const image = event.target.closest("[data-open-plate]");

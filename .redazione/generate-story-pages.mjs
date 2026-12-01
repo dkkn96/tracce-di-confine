@@ -1,0 +1,101 @@
+import { readFile, mkdir, writeFile } from "node:fs/promises";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import vm from "node:vm";
+
+const site = path.resolve(process.argv[2] || path.join(path.dirname(fileURLToPath(import.meta.url)), ".."));
+const output = path.resolve(process.argv[3] || site);
+const html = await readFile(path.join(site, "index.html"), "utf8");
+const rootAddress = new URL(html.match(/<link rel="home" href="([^"]+)">/)[1]);
+// The data modules also register a few browser event handlers when loaded.
+const inertMediaQuery = {matches:false, addEventListener() {}};
+const dataContext = vm.createContext({
+  URL, document:{addEventListener() {}}, window:{matchMedia() {return inertMediaQuery;}}
+});
+
+for (const match of html.matchAll(/<script defer src="([^"?]+)(?:\?[^"]*)?"><\/script>/g)) {
+  const name = match[1];
+  if (name === "laboratorio.js") continue;
+  const code = await readFile(path.join(site, name), "utf8");
+  vm.runInContext(code, dataContext, {filename: name});
+}
+const {people, plates, sources} = vm.runInContext("({people, plates, sources})", dataContext);
+
+function escapeHtml(text) {
+  return String(text).replace(/[&<>"']/g, char => ({
+    "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"
+  })[char]);
+}
+
+function meta(property, value) {
+  return `<meta property="${property}" content="${escapeHtml(value)}">`;
+}
+
+function sourceList(ids) {
+  return ids.map(id => {
+    const source = sources[id];
+    if (!source) throw new Error("Missing story reference " + id);
+    return `<li><a href="${escapeHtml(source.url)}">${escapeHtml(source.title)}</a> · ${escapeHtml(source.by)} · ${escapeHtml(source.date)}</li>`;
+  }).join("\n");
+}
+
+function stillImage(id) {
+  const object = plates[id];
+  if (!object?.src?.startsWith("assets/")) return "";
+  const license = object.license ? ` · <a href="${escapeHtml(object.license.url)}">${escapeHtml(object.license.label)}</a>` : "";
+  return `<figure class="document-plate"><a href="${escapeHtml(object.src)}"><img src="${escapeHtml(object.src)}" width="${Number(object.width)}" height="${Number(object.height)}" alt="${escapeHtml(object.alt)}"></a><figcaption>${escapeHtml(object.caption)} <a href="${escapeHtml(object.url)}">${escapeHtml(object.credit)}</a>${license}</figcaption></figure>`;
+}
+
+function staticArticle(person) {
+  const used = new Set(person.sections.flatMap(section => section.refs));
+  for (const id of person.record.refs) used.add(id);
+  if (person.playerSource) used.add(person.playerSource);
+  const objectIds = [person.plateId,person.secondPlate,...(person.folio?.pages || [])].filter(Boolean);
+  for (const id of objectIds) {
+    const sourceId = plates[id]?.sourceId || id;
+    if (sources[sourceId]) used.add(sourceId);
+  }
+  const folio = (person.folio?.pages || []).map(stillImage).join("");
+  const recordPlayer = sources[person.playerSource];
+  const chapters = (recordPlayer?.player?.chapters || []).map(({seconds,label}) => {
+    const watch = new URL(recordPlayer.url);
+    watch.searchParams.set("t", String(seconds) + "s");
+    return `<li><a href="${escapeHtml(watch.href)}">${escapeHtml(label)}</a></li>`;
+  }).join("");
+  const sections = person.sections.map(section => `<section class="person-section"><h2>${escapeHtml(section.title)}</h2><p>${escapeHtml(section.text)}</p></section>`).join("\n");
+  const record = person.record;
+  const quote = record.quote ? `<figure class="evidence-quote"><blockquote dir="auto"${record.quoteLang ? ' lang="'+escapeHtml(record.quoteLang)+'"' : ""}>«${escapeHtml(record.quote)}»</blockquote>${record.translation ? '<p>«'+escapeHtml(record.translation)+'» <small>Traduzione italiana</small></p>' : ""}<figcaption>${escapeHtml(record.quoteCredit)}</figcaption></figure>` : "";
+  return `<article class="wrap inner-page person-reader"><header class="person-head"><p class="micro overline">${escapeHtml(person.years)} · ${escapeHtml(person.place)}</p><h1>${escapeHtml(person.name)}</h1><p class="person-headline">${escapeHtml(person.headline)}</p><p class="lead">${escapeHtml(person.teaser)}</p></header>
+  <div class="person-essay">${stillImage(person.plateId)}${sections}<section class="story-evidence"><h2>${escapeHtml(record.title)}</h2>${quote}<p>${escapeHtml(record.body)}</p></section>${stillImage(person.secondPlate)}${folio}
+  ${chapters ? `<section class="person-section"><h2>Passaggi da ascoltare</h2><ol>${chapters}</ol></section>` : ""}
+  <section class="person-section"><h2>Fonti della storia</h2><ul class="static-references">${sourceList([...used])}</ul></section></div></article>`;
+}
+
+function documentFor(id, person) {
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id)) throw new Error("Unexpected route " + id);
+  const canonical = new URL("persone/"+id+"/",rootAddress).href;
+  const title = person.name + " · Tracce di confine";
+  const isBronzin = id === "claudio-bronzin";
+  const image = new URL(isBronzin ? "assets/claudio-bronzin-condivisione.jpg" : "assets/atlante-condivisione.jpg", rootAddress).href;
+  const imageAlt = isBronzin ? "Claudio Bronzin, da Pola a Firenze. Fotografia del cippo di Vergarolla a Pola nel 2016." : "Carta dell’Adriatico tratta dal Golfo di Venezia di Vincenzo Maria Coronelli, 1688.";
+  const metadata = [
+    meta("og:type","article"), meta("og:site_name","Tracce di confine"), meta("og:locale","it_IT"), meta("og:url",canonical),
+    meta("og:title",title), meta("og:description",person.teaser), meta("og:image",image), meta("og:image:type","image/jpeg"),
+    meta("og:image:width","1200"), meta("og:image:height","630"), meta("og:image:alt",imageAlt)
+  ].map(item=>"  "+item).join("\n");
+  return html.replace('<html lang="it">','<html lang="it" data-story="'+escapeHtml(id)+'">')
+    .replace('<meta charset="utf-8">','<meta charset="utf-8">\n  <base href="../../index.html">\n  <link rel="canonical" href="'+canonical+'">')
+    .replace(/^\s*<meta property="og:[^\n]*\n?/gm,"")
+    .replace('  <meta name="viewport"',metadata+'\n  <meta name="viewport"')
+    .replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="'+escapeHtml(person.teaser)+'">')
+    .replace(/<title>[^<]*<\/title>/, '<title>'+escapeHtml(title)+'</title>')
+    .replace('<main id="contenuto" tabindex="-1"></main>', '<main id="contenuto" tabindex="-1">'+staticArticle(person)+'</main>')
+    .replace(/  <noscript>[\s\S]*?<\/noscript>/, "");
+}
+
+for (const [id, person] of Object.entries(people)) {
+  const folder = path.join(output, "persone", id);
+  await mkdir(folder, {recursive:true});
+  await writeFile(path.join(folder, "index.html"), documentFor(id,person));
+}
+console.log("Prepared " + Object.keys(people).length + " personal pages.");
