@@ -1,6 +1,20 @@
 "use strict";
 
 Object.assign(sources, {
+  portoFrancoPatenti:{
+    title:"Regolamenti riguardanti la franchigia del porto e la fiera di Trieste",
+    by:"Cesarea Regia Intendenza Commerciale per il Litorale. Edizione dell’Archivio di Stato di Trieste",
+    date:"Raccolta del 15 giugno 1755. Patenti richiamate del 1717, 1719 e 1725.",
+    origin:"La raccolta conserva la traduzione italiana della patente del 19 dicembre 1725 e dell’istruzione sui tribunali per il contrabbando. Nel preambolo Carlo VI fa risalire al 1717 la dichiarazione di franchigia per Trieste e Fiume. Presenta le patenti del marzo 1719 come conferma e ampliamento.",
+    url:"https://archiviodistatotrieste.it/documento-del-mese/marzo-2019-anniversario-del-porto-franco-di-trieste/",link:"Consulta il documento presentato dall’Archivio"
+  },
+  campoformio1797:{
+    title:"Trattato di Campoformio, articolo VI",by:"Repubblica francese e imperatore Francesco II",
+    date:"17 ottobre 1797 (26 vendemmiaio dell’anno VI)",
+    origin:"Edizione didattica dell’Universitat Autònoma de Barcelona a cura di Esteban Canales. Il testo tradotto in spagnolo riprende il Recueil des traités de la France di Jules de Clercq.",
+    url:"https://ddd.uab.cat/pub/recdoc/2005/81356/campoformio_canales_a1797.pdf",link:"Articolo VI nell’edizione dell’Universitat Autònoma de Barcelona (PDF)",
+    alternate:{url:"https://www.coordinamentoadriatico.it/1797-trattato-di-campoformido-2/",label:"Leggi la traduzione italiana"}
+  },
   commission:{
     title:"Relazioni italo-slovene 1880–1956",by:"Commissione storico-culturale italo-slovena",date:"Relazione approvata nel 2000, seconda edizione 2025",
     origin:"Edizioni dell’Università di Lubiana. Testo italiano alle pp. 45–76, periodo 1918–1941 alle pp. 54–57.",
@@ -77,6 +91,18 @@ Object.assign(sources, {
 });
 
 const eras = {
+  porti:{
+    dates:"1688–1847",plate:"coronelliIstria",title:"Una costa, più sovranità. I porti dell’Adriatico",
+    dek:"Nel 1688 un cartografo veneziano disegnò l’Adriatico da una sponda all’altra. A Trieste e a Fiume il secolo successivo portò nuovi privilegi commerciali. Seguire una carta nautica, una lettera di lavoro e una nave sperimentale permette di vedere come si costruirono le rotte fra città governate da autorità diverse.",
+    sections:[
+      {title:"Leggere i nomi incisi nel 1688",text:"Nel Golfo di Venezia di Vincenzo Maria Coronelli si leggono Trieste, Pirano, Pola e Fiume. Al largo della costa istriana compaiono le isole di Cherso e Veglia. Al nome Golfo di Venezia si affianca sulla carta la forma latina Mare Adriaticum. Chi consulta la tavola può seguire le coste o riconoscere scali e isole. Per sapere quali dazi si pagavano in uno scalo occorre anche la documentazione di chi lo amministrava.",refs:["coronelli1688"]},
+      {title:"Che cosa significava porto franco",text:"L’Archivio di Stato di Trieste data al 2 giugno 1717 il provvedimento sulla libertà di navigazione nell’Adriatico e al 18 marzo 1719 l’istituzione dei porti franchi di Trieste e Fiume. Che cosa cambiava per i mercanti? Potevano entrare e uscire dai porti senza chiedere uno speciale permesso. La concessione aveva anche dei limiti. Nella raccolta del 1755 si legge la patente del 1725 con le istruzioni per i tribunali che giudicavano il contrabbando.",refs:["portoFrancoPatenti","freePort","rijeka"]},
+      {title:"Lettere tra il porto e il Cairo",text:"Nel gennaio 1783 Simone Assemani scrisse da Trieste a Giuseppe Garampi. Se il mercante Zaccar fosse partito, alla casa commerciale sarebbe servito qualcuno che sapesse leggere e scrivere in arabo. L’offerta prevedeva duecento fiorini e l’invio gratuito delle lettere personali di Assemani. A Garampi confessò di essere tentato. Quando scrisse, doveva ancora decidere.",refs:["pontani","freePort"]},
+      {title:"Le terre della Repubblica di Venezia",text:"Il trattato di Campoformio del 1797 cambiò la carta politica. Nell’articolo VI la Francia acconsentiva a che l’imperatore ottenesse Venezia, l’Istria e la Dalmazia già veneziane, insieme alle isole adriatiche elencate nella clausola. Trieste e Fiume avevano già una storia asburgica. L’espressione «confine orientale italiano», usata per l’età degli Stati nazionali, richiede dunque cautela quando si torna a questa costa settecentesca.",refs:["campoformio1797","portoFrancoPatenti","rijeka"]},
+      {title:"Un’elica da provare nel porto",text:"Nel novembre 1826 Joseph Ressel presentò a Trieste una domanda relativa a una ruota motrice a vite. La descrizione si conserva nella raccolta dei privilegi di Vienna. Nel 1829 la Civetta, costruita per provare l’elica, uscì nel porto di Trieste. Un guasto al condotto del vapore fermò la nave e le autorità vietarono altre prove. La propulsione a vite si diffuse negli anni successivi grazie anche a progetti sviluppati in Inghilterra e in Francia.",refs:["priv-746","unesco-ressel","museo-mare"]}
+    ],
+    links:[["carta/1688","Esplora la tavola di Coronelli"],["luoghi/trieste","Il porto di Trieste"],["luoghi/fiume","Fiume fra porto franco e Corona ungherese"]]
+  },
   impero:{
     dates:"1848–1914",plate:"triesteSquare",title:"Porti e società della monarchia asburgica",dek:"Trieste e Fiume crebbero grazie ai rapporti con l’entroterra. Le loro popolazioni parlavano più lingue e vivevano entro ordinamenti diversi. Nell’Ottocento questi rapporti diventarono anche oggetto di competizione politica.",
     sections:[
@@ -213,6 +239,11 @@ const editorialNotes = {
 };
 
 const chronology = [
+  ["1688","Il Golfo di Venezia nella carta di Coronelli","La data incisa sulla tavola è 1688. Nel volume di Coronelli la tavola riunisce in un solo sguardo le due sponde dell’Adriatico.","porti","coronelli1688"],
+  ["2 giugno 1717 / 18 marzo 1719","Navigazione adriatica e porti franchi","Due provvedimenti di Carlo VI riguardano la libertà di navigazione e le franchigie concesse a Trieste e Fiume. La raccolta conservata a Trieste richiama entrambi.","porti","portoFrancoPatenti"],
+  ["10 gennaio 1783","Un traduttore per il commercio con il Levante","Da Trieste Simone Assemani scrive a Giuseppe Garampi a proposito dell’offerta di lavoro del banco Belletti-Zaccar.","porti","pontani"],
+  ["17 ottobre 1797","Trattato di Campoformio","L’articolo VI assegna all’imperatore territori già veneziani in Istria e Dalmazia. Trieste e Fiume erano già porti asburgici.","porti","campoformio1797"],
+  ["1826–1829","Una vite per la navigazione a vapore","Alla domanda presentata da Joseph Ressel a Trieste nel novembre 1826 segue la prova nel porto di Trieste a bordo della Civetta nel 1829.","porti","priv-746"],
   ["1848","La stampa istriana e le nazionalità","Il supplemento del 17 giugno a L’Istria pubblica in quattro lingue una deliberazione dell’Assemblea di Francoforte.","impero","stampa1848"],
   ["1904–1906","Il Narodni dom e la Transalpina","A Trieste entra in attività il Narodni dom. Nel 1906 l’apertura della linea Jesenice–Trieste dà a Gorizia una seconda stazione.","impero","railHistory"],
   ["1915–1917","Il fronte dell’Isonzo","Con l’entrata in guerra dell’Italia il fronte attraversa l’Isontino. Gorizia è presa dagli italiani nel 1916. L’offensiva di Caporetto nell’ottobre 1917 apre una nuova fase di ritirata ed evacuazioni.","grandeGuerra","isonzoFront"],

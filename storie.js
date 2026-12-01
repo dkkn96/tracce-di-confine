@@ -103,8 +103,8 @@ function paintStoryPlace(id, scale = "adriatico") {
   const additional = entries.length > 3 ? `<details class="more-place-stories"><summary>Altre storie (${entries.length-3})</summary><ul class="selected-stories">${entries.slice(3).map(([key,p])=>`<li><a href="#vite/${key}"><span class="story-card-label">${escapeText(p.years)}</span>
     <strong>${escapeText(p.name)}</strong><span>${escapeText(p.headline)}</span>${icon("right")}</a></li>`).join("")}</ul></details>` : "";
   selection.innerHTML = `<p class="micro overline">${escapeText(place.region)}</p>
-    <h2 tabindex="-1" id="selection-title">${pairs ? "Due infanzie a Pola" : escapeText(storyPlaces[id].label)}</h2>
-    <p class="selection-intro">${pairs ? "Silvio Zulle portò con sé la cartella di scuola. Nelida Milani rimase in città e ne raccontò le voci in italiano. Le loro strade si dividono nella stessa Pola del dopoguerra." : escapeText(place.name) + ". " + escapeText(place.intro)}</p>
+    <h2 tabindex="-1" id="selection-title">${pairs ? "Tre storie legate a Pola" : escapeText(storyPlaces[id].label)}</h2>
+    <p class="selection-intro">${pairs ? "Silvio Zulle partì con la cartella di scuola; Nelida Milani rimase a Pola e raccontò le partenze dei compagni. Silvana Vellenich, nata in città nel 1944, ricordò la scuola nel centro profughi di Laterina. Tre biografie seguono strade diverse prima e dopo l’esodo." : escapeText(place.name) + ". " + escapeText(place.intro)}</p>
     <ul class="selected-stories">${visible}</ul>${additional}
     <button type="button" class="back-to-mark" data-story-point="${id}">${icon("location")} Scegli un altro luogo</button>
     ${scale === "golfo" ? '<a class="text-action selection-gulf-link" href="#vite/golfo">Tutti i luoghi del golfo ' + icon("right") + '</a>' : ""}`;
@@ -114,13 +114,16 @@ function foldStoryText(value) {
   return value.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("it");
 }
 
-function fillPeopleHome(selected = "pola", scale = "adriatico") {
+function fillPeopleHome(selected = "pola", scale = "adriatico", showAll = false) {
   paintStoryPlace(selected,scale);
+  main.querySelector("#reading-home-cards").innerHTML = readingCards(Object.entries(parallelReadings));
   const input = main.querySelector("#people-find");
   input.value = peopleQuery;
   const list = main.querySelector("#people-list");
   const count = main.querySelector("#people-count");
+  const expand = main.querySelector("#people-expand");
   const entries = Object.entries(people).sort(([,a],[,b])=>parseInt(a.years,10)-parseInt(b.years,10));
+  let showAllStories = showAll;
   function filter() {
     peopleQuery = input.value;
     const words = foldStoryText(peopleQuery.trim()).split(/\s+/).filter(Boolean);
@@ -128,11 +131,22 @@ function fillPeopleHome(selected = "pola", scale = "adriatico") {
       const text = foldStoryText([p.name,p.place,p.years,p.headline,p.teaser,eras[p.eraId].title].join(" "));
       return words.every(word => text.includes(word));
     });
+    const visible = showAllStories || words.length ? matches : matches.slice(0,6);
     count.textContent = matches.length === 0 ? "Nessuna storia trovata. Prova con un altro nome o luogo." :
+      !words.length && !showAllStories ? `${matches.length} storie · mostrate ${visible.length}` :
       matches.length === 1 ? "1 storia" : matches.length + " storie";
-    list.innerHTML = matches.map(([key,p]) => `<li><a href="#vite/${key}"><span class="directory-date">${escapeText(p.years)}</span><span class="directory-body">
+    expand.hidden = showAllStories || words.length > 0 || matches.length <= 6;
+    expand.textContent = `Mostra tutte le ${entries.length} storie`;
+    list.innerHTML = visible.map(([key,p]) => `<li><a href="#vite/${key}"><span class="directory-date">${escapeText(p.years)}</span><span class="directory-body">
       <strong>${escapeText(p.name)}</strong><span>${escapeText(p.headline)}</span><small>${escapeText(p.place)}</small></span>${icon("right")}</a></li>`).join("");
   }
+  expand.addEventListener("click",()=>{
+    showAllStories = true;
+    filter();
+    const next = list.querySelector("li:nth-child(7) a") || list.querySelector("li a");
+    next?.focus({preventScroll:true});
+    next?.scrollIntoView({block:"center"});
+  });
   input.addEventListener("input",filter);
   filter();
 }
@@ -155,17 +169,44 @@ function storyReferences(refs,ids) {
   }).join("")}</div>`;
 }
 
+function personFolio(personId,folio) {
+  const firstPage = folio.pages[0];
+  const pageButtons = folio.pages.map((id,index)=>`<button type="button" data-person-folio="${escapeText(personId)}" data-folio-index="${index}"
+    aria-pressed="${index===0}" aria-controls="person-folio-${escapeText(personId)}-page">Pagina ${index+1}</button>`).join("");
+  return `<section class="person-folio" aria-labelledby="person-folio-${escapeText(personId)}-title">
+    <p class="micro overline">${escapeText(folio.kind || "Trascrizione diplomatica")}</p><h2 id="person-folio-${escapeText(personId)}-title">${escapeText(folio.title)}</h2>
+    <div class="view-switch person-folio-switch" role="group" aria-label="Pagine della lettera">${pageButtons}</div>
+    <div id="person-folio-${escapeText(personId)}-page" class="person-folio-page">${plateFigure(firstPage)}</div>
+    <a class="text-action person-folio-pdf" href="${escapeText(folio.pdf)}" target="_blank" rel="noopener noreferrer">${escapeText(folio.label)} ${icon("external")}<span class="sr-only"> (nuova scheda)</span></a>
+  </section>`;
+}
+
+function selectPersonFolioPage(button) {
+  const person = people[button.dataset.personFolio];
+  const index = Number(button.dataset.folioIndex);
+  const pageId = person?.folio?.pages[index];
+  if (!pageId || !Object.hasOwn(plates,pageId)) return;
+  const panel = main.querySelector(`#person-folio-${button.dataset.personFolio}-page`);
+  if (!panel) return;
+  panel.innerHTML = plateFigure(pageId);
+  main.querySelectorAll(`[data-person-folio="${button.dataset.personFolio}"]`).forEach(control=>
+    control.setAttribute("aria-pressed",String(control === button)));
+  button.focus({preventScroll:true});
+}
+
 function personPage(id) {
   const p = people[id];
   const record = p.record;
-  const imageRefs = [p.plateId,p.secondPlate].filter(Boolean).map(key=>plates[key].sourceId || key).filter(key=>Object.hasOwn(sources,key));
+  const imageRefs = [p.plateId,p.secondPlate,...(p.folio?.pages || [])].filter(Boolean).map(key=>plates[key].sourceId || key).filter(key=>Object.hasOwn(sources,key));
   const ids = [...new Set([...p.sections.flatMap(section=>section.refs),...record.refs,...imageRefs])];
   const related = p.pair || storyPairings[id];
+  const relatedReadings = readingLinksFor(id);
   const recordQuote = record.quote ? `<figure class="evidence-quote"><blockquote${record.quoteLang ? ' lang="' + escapeText(record.quoteLang) + '"' : ""}>«${escapeText(record.quote)}»</blockquote>
     ${record.translation ? '<p>«' + escapeText(record.translation) + '» <small>Traduzione italiana</small></p>' : ""}<figcaption>${escapeText(record.quoteCredit)}</figcaption></figure>` : "";
   const evidence = `<aside class="story-evidence" aria-labelledby="evidence-title"><p class="micro overline">Leggere la fonte</p>
     <h2 id="evidence-title">${escapeText(record.title)}</h2>${recordQuote}<p>${escapeText(record.body)}</p>${storyReferences(record.refs,ids)}</aside>`;
   const essay = p.sections.map((s,i)=>`<section class="person-section"><h2>${escapeText(s.title)}</h2><p>${escapeText(s.text)}</p>${storyReferences(s.refs,ids)}</section>${i===0 ? evidence : ""}`).join("");
+  const folio = p.folio ? personFolio(id,p.folio) : "";
   const placeIds = [...new Set([p.placeId,...(p.otherPlaceIds || [])])];
   const placeLinks = placeIds.flatMap(placeId => [
     ["vite/luogo/" + placeId,"Storie sulla carta · " + (storyPlaces[placeId]?.label || places[placeId].name)],
@@ -177,8 +218,8 @@ function personPage(id) {
     <article><header class="person-head"><p class="micro overline">${escapeText(p.years)} · ${escapeText(p.place)}</p>
     <h1 tabindex="-1">${escapeText(p.name)}</h1><p class="person-headline">${escapeText(p.headline)}</p><p class="lead">${escapeText(p.teaser)}</p></header>
     <div class="person-layout">${p.plateId ? `<div class="person-media">${plateFigure(p.plateId)}</div>` : ""}<div class="person-essay">${essay}${dossier}
-    <details class="reading-detail person-bibliography"><summary><span>Fonti della storia (${ids.length})</span>${icon("plus")}</summary><div>${ids.map(recordCard).join("")}</div></details></div>
-    <aside class="person-aside">${p.secondPlate ? plateFigure(p.secondPlate) : ""}
+    ${folio}<details class="reading-detail person-bibliography"><summary><span>Fonti della storia (${ids.length})</span>${icon("plus")}</summary><div>${ids.map(recordCard).join("")}</div></details></div>
+    <aside class="person-aside">${p.secondPlate ? plateFigure(p.secondPlate) : ""}${relatedReadings}
     <h2>Luogo e periodo</h2>${entryLinks(more)}
     ${related ? `<h2>Un’altra storia</h2>${entryLinks([["vite/"+related,escapeText(people[related].name) + " · " + escapeText(people[related].headline)]])}` : ""}</aside></div>
     </article><a class="text-action" href="#vite">${icon("left")} Tutte le storie personali</a></div>`;

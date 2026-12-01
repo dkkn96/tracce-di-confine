@@ -125,7 +125,8 @@ plates.atlas = {
 
 function mapNavigation(view) {
   const tabs = [
-    ["sheet", "carta", "Carta storica"],
+    ["sheet", "carta", "Trieste 1959"],
+    ["coronelli", "carta/1688", "Adriatico 1688"],
     ["places", "carta/luoghi", "Dal satellite"],
     ["years", "carta/1947", "1945–1954"]
   ];

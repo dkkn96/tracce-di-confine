@@ -58,11 +58,11 @@ function saveSession() {
 }
 const pad = n => String(n).padStart(2, "0");
 
-function homePage(selected, scale) {
+function homePage(selected, scale, showAll = false) {
   main.replaceChildren(document.querySelector("#home-template").content.cloneNode(true));
   main.querySelector("#era-list").innerHTML = eraRows();
   main.querySelector("#place-list").innerHTML = placeRows();
-  fillPeopleHome(selected,scale);
+  fillPeopleHome(selected,scale,showAll);
   insertIcons(main);
 }
 function breadcrumb(key, inChapter = false) {
@@ -327,7 +327,7 @@ function placePage(id) {
 }
 function chronologyPage() {
   main.innerHTML = `<div class="wrap inner-page"><nav class="crumbs" aria-label="Posizione"><a href="#inizio">Atlante</a></nav>
-    <article class="chronicle"><header class="essay-head"><p class="micro overline">1848–2025</p><h1 tabindex="-1">Cronologia del confine orientale</h1><p class="lead">Eventi politici, passaggi di amministrazione e vicende locali. Per ogni data sono indicati un riferimento e il periodo in cui approfondirla.</p></header>
+    <article class="chronicle"><header class="essay-head"><p class="micro overline">1688–2025</p><h1 tabindex="-1">Cronologia del confine orientale</h1><p class="lead">Eventi politici, passaggi di amministrazione e vicende locali. Per ogni data sono indicati un riferimento e il periodo in cui approfondirla.</p></header>
     <ol class="timeline">${chronology.map(([date,title,description,era,source])=>`<li><span class="time-tag">${date}</span><div><h2>${title}</h2><p>${description}</p><div class="time-links"><a href="#atlante/${era}">Nel contesto</a>${externalLink(sources[source].url,sources[source].title)}</div></div></li>`).join("")}</ol></article></div>`;
 }
 function cataloguePage() {
@@ -540,9 +540,20 @@ function route() {
   } else if (key === "luoghi" && Object.hasOwn(places,section)) {
     placePage(section);
     title = places[section].name;
+  } else if (key === "carta" && section === "1688") {
+    target = coronelliPage(subsection);
+    title = "Il Golfo di Venezia di Coronelli";
   } else if (key === "carta") {
     mapPage(section,subsection);
     title = "Il confine sulla carta";
+  } else if (key === "letture") {
+    if (section && Object.hasOwn(parallelReadings,section)) {
+      parallelPage(section);
+      title = parallelReadings[section].title;
+    } else {
+      readingsIndexPage();
+      title = "Letture incrociate";
+    }
   } else if (key === "fonti") {
     cataloguePage();
     title = "Fonti e bibliografia";
@@ -550,7 +561,7 @@ function route() {
     chronologyPage();
     title = "Cronologia del confine orientale";
   } else if (!path) {
-    homePage();
+    homePage(undefined,undefined,raw === "vite");
     title = "Storie dal confine orientale";
     target = "home-title";
   } else if (section === "quaderno") {
@@ -583,6 +594,14 @@ function route() {
     const sectionTitle = document.querySelector("#" + raw + " h2");
     sectionTitle.focus({preventScroll:true});
     sectionTitle.scrollIntoView({block:"start"});
+  } else if (key === "carta" && section === "1688") {
+    if (target) {
+      document.getElementById(target)?.focus({preventScroll:true});
+      document.getElementById(target)?.scrollIntoView({block:"start"});
+    } else {
+      window.scrollTo(0,0);
+      if (initialized) heading?.focus({preventScroll:true});
+    }
   } else {
     window.scrollTo(0,0);
     if (initialized) heading.focus({preventScroll:true});
@@ -600,6 +619,8 @@ document.addEventListener("click", event => {
   }
   const player = event.target.closest("[data-player]");
   if (player) { togglePlayer(player); return; }
+  const folioButton = event.target.closest("[data-person-folio]");
+  if (folioButton) { selectPersonFolioPage(folioButton); return; }
   const image = event.target.closest("[data-open-plate]");
   if (image) { openPlate(image); return; }
   const button = event.target.closest("[data-reference]");
@@ -621,7 +642,8 @@ document.addEventListener("click", event => {
     }
     return;
   }
-  if (link.hash === location.hash && (["#vite","#vite/golfo","#percorsi","#atlante","#luoghi","#inizio"].includes(link.hash) || link.hash.startsWith("#vite/luogo/") || link.hash.startsWith("#vite/golfo/"))) { event.preventDefault(); route(); }
+  if (link.hash === location.hash && (["#vite","#vite/golfo","#percorsi","#atlante","#luoghi","#inizio","#letture","#carta/1688"].includes(link.hash) ||
+      link.hash.startsWith("#vite/luogo/") || link.hash.startsWith("#vite/golfo/") || link.hash.startsWith("#letture/") || link.hash.startsWith("#carta/1688/"))) { event.preventDefault(); route(); }
 });
 window.addEventListener("hashchange",route);
 insertIcons(document);

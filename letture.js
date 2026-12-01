@@ -1,0 +1,235 @@
+"use strict";
+
+const parallelReadings = {
+  "pola-due-infanzie": {
+    "title": "Due infanzie nella stessa Pola",
+    "places": "Pola / Pula",
+    "period": "1947 e dopoguerra",
+    "teaser": "Silvio Zulle portò via da Pola i libri di prima elementare. Nelida Milani continuò a frequentare la scuola italiana in città. La cartella del primo e i banchi che si svuotarono attorno alla seconda raccontano due conseguenze dell’esodo per i bambini di Pola.",
+    "people": [
+      "silvio-zulle",
+      "nelida-milani"
+    ],
+    "documents": [
+      {
+        "person": "silvio-zulle",
+        "date": "2 febbraio 1947 · la partenza ricordata",
+        "title": "La cartella sotto il braccio",
+        "text": "A distanza di decenni Silvio riconobbe se stesso e i familiari in una fotografia. Si vede un bambino con una cartella. Per sapere che conteneva i libri di prima elementare e che nella cesta accanto c’era Giancarlo occorre la voce di Silvio. La cesta rimasta in famiglia permette di seguirne la storia anche dopo l’imbarco.",
+        "refs": [
+          "silvio",
+          "photo",
+          "rai"
+        ]
+      },
+      {
+        "person": "nelida-milani",
+        "date": "2011 · il racconto",
+        "title": "I compagni che mancavano",
+        "text": "Alla domanda su ciò che aveva perduto, Milani ricordò le partenze tra i parenti, nel quartiere e nella classe. Chi lasciava la città portava con sé un tratto della vita in comune di chi rimaneva. Il percorso scolastico di Nelida si può ricostruire dalle elementari italiane di Veruda al liceo Carducci di Pola.",
+        "refs": [
+          "milani-milani2011",
+          "milani-sambiChronology"
+        ]
+      }
+    ],
+    "sequence": [
+      [
+        "2 febbraio 1947",
+        "Silvio data così la partenza della sua famiglia. Pola era ancora amministrata dagli Alleati.",
+        [
+          "silvio",
+          "borderTreaty"
+        ]
+      ],
+      [
+        "10 febbraio 1947",
+        "A Parigi viene firmato il trattato di pace con l’Italia.",
+        [
+          "treaty"
+        ]
+      ],
+      [
+        "15 settembre 1947",
+        "Il trattato entra in vigore. Pola passa sotto la sovranità jugoslava.",
+        [
+          "borderTreaty",
+          "treaty"
+        ]
+      ]
+    ],
+    "closingTitle": "Il tempo di una famiglia",
+    "closing": "Per una cronologia diplomatica il passaggio decisivo dura un giorno. Per gli Zulle il 15 settembre arrivò quando avevano già lasciato Pola da mesi. Silvio contò undici anni prima di avere una casa. Per Nelida, rimasta a Pola, i cambiamenti ebbero il ritmo delle partenze dei compagni e quello degli anni di scuola. Le stesse date comuni si incontrano in punti diversi delle due vite.",
+    "closingRefs": [
+      "silvio",
+      "milani-sambiChronology",
+      "milani-milani2011"
+    ],
+    "era": "esodo"
+  },
+  "gorizia-in-guerra": {
+    "title": "Chi poteva muoversi sul fronte dell’Isonzo",
+    "places": "Gorizia, l’Isonzo e Wagna",
+    "period": "1915–1916",
+    "teaser": "Nell’estate 1915 Maria Hofer cercava una via d’uscita dalla città. Nel marzo 1916 la giornalista Alice Schalek aveva bisogno di un’autorizzazione per raggiungere il fronte. Per entrambe, la possibilità di scegliere dove andare dipendeva da decisioni militari.",
+    "people": [
+      "maria-hofer",
+      "alice-schalek"
+    ],
+    "documents": [
+      {
+        "person": "maria-hofer",
+        "date": "1915 · ricordo rielaborato negli anni Ottanta",
+        "title": "La destinazione del treno",
+        "text": "Maria ricorda che suo padre voleva andare a Trieste. Arrivati a piedi a Valvociana, trovarono chiusa quella possibilità. La stazione che la bambina aveva potuto raggiungere a piedi fu l’inizio di un viaggio fino in Stiria. A Wagna conobbe da vicino la baracca 83 e imparò l’orario entro cui riordinare i giacigli.",
+        "refs": [
+          "hofer-ricordi",
+          "frontiera-adriatica"
+        ]
+      },
+      {
+        "person": "alice-schalek",
+        "date": "24 marzo 1916 · lettera dal Parkhotel",
+        "title": "Chi poteva autorizzare il viaggio",
+        "text": "Schalek domandò al capo dell’ufficio stampa militare di confermare che aveva approvato il suo viaggio da Vienna. Nella stessa lettera elencò alcune postazioni visitate e una che sperava di vedere l’indomani. I nomi scritti sulla carta permettono di risalire al percorso di una giornalista e alle condizioni poste al suo lavoro.",
+        "refs": [
+          "isonzo-letter",
+          "isonzo-encyclopedia"
+        ]
+      }
+    ],
+    "sequence": [
+      [
+        "1915",
+        "La famiglia di Maria è trasferita nel campo di Wagna. Il passo che racconta il viaggio sarà pubblicato nel 1998.",
+        [
+          "hofer-ricordi",
+          "malni-2012"
+        ]
+      ],
+      [
+        "Dicembre 1915",
+        "A Graz esce il volume in cui è riprodotta la fotografia dell’ingresso di Wagna.",
+        [
+          "haimel-wagna-1915",
+          "wagna-ingresso"
+        ]
+      ],
+      [
+        "24 marzo 1916",
+        "Dal Parkhotel di Gorizia, Schalek scrive al generale von Hoen.",
+        [
+          "isonzo-letter"
+        ]
+      ]
+    ],
+    "closingTitle": "Un luogo a seconda di chi lo attraversava",
+    "closing": "Nella pubblicazione del 1915, il campo si presenta al lettore dal suo ingresso principale. Nella memoria di Maria comincia dai bagni, dalla paglia da mettere nei sacchi e dallo spazio che otto persone dovevano condividere. Anche Schalek sceglie che cosa raccontare. Sta scrivendo a un superiore che può decidere se lasciarla lavorare. Tenere presenti questi destinatari cambia il modo di leggere tanto la fotografia quanto la lettera.",
+    "closingRefs": [
+      "haimel-wagna-1915",
+      "hofer-ricordi",
+      "isonzo-letter"
+    ],
+    "era": "grandeGuerra"
+  },
+  "lavoro-due-rive": {
+    "title": "Lavorare sulle due rive",
+    "places": "Monfalcone, Fiume, Zenica e Isola",
+    "period": "1943–1955",
+    "teaser": "Un falegname cresciuto nei cantieri del Monfalconese andò a lavorare in Jugoslavia. A Isola una lavoratrice delle conserve vide partire molte compagne per l’Italia. Le interviste fanno seguire i movimenti delle persone attraverso officine, reparti e uffici del lavoro.",
+    "people": [
+      "mario-tonzar",
+      "angela-gombac-marija-hrvatin"
+    ],
+    "documents": [
+      {
+        "person": "mario-tonzar",
+        "date": "3 marzo 1947 · partenza",
+        "title": "Il lavoro assegnato a Fiume",
+        "text": "Mario Tonzar partì con altri tre giovani. Nel suo racconto l’ufficio del lavoro di Fiume serviva a distribuire i nuovi arrivati fra i diversi stabilimenti. Per lui la destinazione fu una falegnameria di Zenica, in Bosnia. Nella sua scelta entrarono convinzioni politiche, poi nelle successive decisioni entrarono anche la malattia e la possibilità di curarsi.",
+        "refs": [
+          "tonzarInterview",
+          "anpiBio"
+        ]
+      },
+      {
+        "person": "angela-gombac-marija-hrvatin",
+        "date": "1955 · un rapporto della direzione",
+        "title": "Imparare il mestiere a Isola",
+        "text": "Angela Gombač, assunta nel 1943, ricordò la partenza per l’Italia delle colleghe del tempo di guerra. Nel 1955 l’azienda doveva istruire molte nuove addette. Marija Hrvatin ricordò anche un’altra ragione per lasciare il reparto del pesce. Dopo la nascita di un figlio, il passaggio alla fabbrica di giocattoli le consentì un lavoro fisicamente meno pesante.",
+        "refs": [
+          "opassiChapter",
+          "oralArchive"
+        ]
+      }
+    ],
+    "sequence": [
+      [
+        "1943",
+        "Angela Gombač comincia a lavorare nella fabbrica di conserve di Isola.",
+        [
+          "opassiChapter"
+        ]
+      ],
+      [
+        "1947–1948",
+        "Tonzar passa da Fiume a Zenica, poi chiede di rientrare a Fiume per curarsi.",
+        [
+          "tonzarInterview"
+        ]
+      ],
+      [
+        "1955",
+        "A fine anno il personale della conserviera di Isola comprende 503 donne su 662 dipendenti.",
+        [
+          "opassiChapter"
+        ]
+      ]
+    ],
+    "closingTitle": "Chi si può contare",
+    "closing": "Nell’intervista Angela parla delle persone con cui aveva lavorato. Nel rapporto aziendale del 1955 si conta il personale presente in un momento preciso. Per stabilire quante lavoratrici lasciarono per sempre la città servirebbero anche i registri nominativi delle partenze. Anche il viaggio di Tonzar richiede più di una voce. La sua intervista documenta il suo trasferimento e il ritorno a Fiume per curarsi. Il ricordo biografico della sezione ANPI del suo paese consente di seguirlo fino al ritorno del 1953.",
+    "closingRefs": [
+      "opassiChapter",
+      "tonzarInterview",
+      "anpiBio"
+    ],
+    "era": "esodo"
+  }
+};
+
+function readingCards(entries) {
+  return `<ul class="reading-cards">${entries.map(([key,item])=>`
+    <li><a href="#letture/${key}"><small>${escapeText(item.places)}</small><strong>${escapeText(item.title)}</strong>
+      <span>${escapeText(item.people.map(slug=>people[slug].name).join(" · "))}</span>${icon("right")}</a></li>`).join("")}</ul>`;
+}
+
+function readingLinksFor(personId) {
+  const entries = Object.entries(parallelReadings).filter(([,item])=>item.people.includes(personId));
+  if (!entries.length) return "";
+  return `<h2>Letture incrociate</h2>${entryLinks(entries.map(([key,item])=>["letture/"+key,escapeText(item.title)]))}`;
+}
+
+function readingsIndexPage() {
+  main.innerHTML = `<div class="wrap inner-page readings-index">${readerCrumbs("vite","Storie","Letture incrociate")}
+    <header class="person-head"><h1 tabindex="-1">Letture incrociate</h1>
+    <p class="lead">Chi partì e chi rimase a Pola, chi lasciò Gorizia e chi ottenne il permesso di raggiungerla. Ogni lettura affianca due testimonianze e i documenti che permettono di collocarle nel tempo.</p></header>
+    ${readingCards(Object.entries(parallelReadings))}</div>`;
+}
+
+function parallelPage(key) {
+  const item = parallelReadings[key];
+  const refs = [...new Set([...item.documents.flatMap(doc=>doc.refs), ...item.sequence.flatMap(step=>step[2]), ...item.closingRefs])];
+  const panels = item.documents.map(doc=>`<section class="reading-voice"><p class="micro overline">${escapeText(doc.date)}</p>
+    <h2>${escapeText(doc.title)}</h2><p class="reading-name"><a href="#vite/${doc.person}">${escapeText(people[doc.person].name)}</a></p>
+    <p>${escapeText(doc.text)}</p>${storyReferences(doc.refs,refs)}</section>`).join("");
+  const sequence = item.sequence.map(([date,event,ids])=>`<li><strong>${escapeText(date)}</strong><div><p>${escapeText(event)}</p>${storyReferences(ids,refs)}</div></li>`).join("");
+  main.innerHTML = `<article class="wrap inner-page parallel-reading">${readerCrumbs("letture","Letture incrociate",escapeText(item.title))}
+    <header class="person-head"><p class="micro overline">${escapeText(item.period)} · ${escapeText(item.places)}</p>
+    <h1 tabindex="-1">${escapeText(item.title)}</h1><p class="lead">${escapeText(item.teaser)}</p></header>
+    <div class="reading-voices">${panels}</div>
+    <div class="reading-bottom"><div><section class="reading-interpretation"><h2>${escapeText(item.closingTitle)}</h2><p>${escapeText(item.closing)}</p>${storyReferences(item.closingRefs,refs)}</section>
+    <details class="reading-detail person-bibliography"><summary><span>Fonti della lettura (${refs.length})</span>${icon("plus")}</summary><div>${refs.map(recordCard).join("")}</div></details>
+    <a class="text-action" href="#atlante/${item.era}">${escapeText(eras[item.era].title)} ${icon("right")}</a></div>
+    <section class="reading-time"><h2>Le date</h2><ol>${sequence}</ol></section></div>
+    <a class="text-action" href="#letture">${icon("left")} Tutte le letture incrociate</a></article>`;
+}
