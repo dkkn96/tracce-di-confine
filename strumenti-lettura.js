@@ -8,6 +8,17 @@
     sl:{copied:"Navedba je kopirana.",manual:"Označite in kopirajte navedbo",subject:"Podatek o fotografiji",point:"Točka na fotografiji (z leve, od zgoraj)",selection:"Območje",message:"Sporočilo",copiedTime:"Čas"}
   }[language] || {};
   function citeText(button) {
+    if (button.hasAttribute("data-study-cite")) {
+      const figure = button.closest("figure");
+      const chapter = figure.closest("section").querySelector("h2").textContent;
+      const address = new URL(document.querySelector('link[rel="canonical"]').href);
+      address.hash = figure.id;
+      const title = button.dataset.originalTitle || figure.closest("details").querySelector("summary").textContent;
+      const source = [title, button.dataset.sourceDate].filter(Boolean).join(" · ");
+      const study = document.querySelector("main h1").textContent;
+      return [source, figure.querySelector("[data-original-source]").href,
+        [study, chapter, "Tracce di confine"].join(" · "), address.href].join("\n");
+    }
     if (button.hasAttribute("data-document-cite")) {
       const detail = button.closest("article");
       const heading = detail.querySelector("h1").textContent;
@@ -60,8 +71,9 @@
     form.dataset.position = x + "%, " + y + "%";
   }
 
+  for (const button of document.querySelectorAll("[data-study-cite]")) button.hidden = false;
   document.addEventListener("click", event => {
-    const cite = event.target.closest("[data-document-cite],[data-cite-seconds]");
+    const cite = event.target.closest("[data-document-cite],[data-cite-seconds],[data-study-cite]");
     if (cite) { copyCitation(cite); return; }
     const button = event.target.closest("[data-pick-point]");
     if (!button) return;

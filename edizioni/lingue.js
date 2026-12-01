@@ -90,7 +90,7 @@
 
   const protectedTag = "script,style,code,blockquote,[translate=no],.edition-switch,[lang]:not(html)";
   let textSeen = new WeakMap();
-  const translatedAttrs = ["alt","aria-label","aria-description","placeholder","title","data-title","data-credit"];
+  const translatedAttrs = ["alt","aria-label","aria-description","placeholder","title","data-title","data-credit","data-source-date"];
   let attrSeen = new WeakMap();
   function translateNode(node) {
     if (node.nodeType === Node.TEXT_NODE) {

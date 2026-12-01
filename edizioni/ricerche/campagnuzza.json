@@ -176,7 +176,11 @@
             "en": "Gazzetta Ufficiale, general series, no. 112, 8 May 1956, p. 1602: civil recognition of the parish. The digital reproduction is unofficial; the printed issue prevails in case of discrepancy."
           },
           "by": "Repubblica Italiana, Gazzetta Ufficiale",
-          "date": "21 marzo 1956; pubblicato l’8 maggio 1956",
+          "date": {
+            "it": "21 marzo 1956, pubblicato l’8 maggio 1956",
+            "en": "21 March 1956, published 8 May 1956",
+            "sl": "21. marca 1956, objava 8. maja 1956"
+          },
           "facsimile": {
             "src": "assets/campagnuzza-gazzetta-1956.webp",
             "title": {

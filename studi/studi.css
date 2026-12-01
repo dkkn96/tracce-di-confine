@@ -28,6 +28,10 @@
 }
 .paired-editions a span { display: block; padding-block: .55rem .15rem; }
 .chapter-facsimile figure[id] { scroll-margin-block-start: 5rem; }
+.facsimile-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1rem; margin-block-start: .35rem; }
+.facsimile-actions > a { display: inline-flex; min-height: 44px; align-items: center; font-weight: 650; }
+.facsimile-actions > .citation-feedback:not(:empty) { flex-basis: 100%; }
+@media print { .facsimile-actions { display: none; } }
 .study-page :is(figcaption,.study-reading) a,.study-footer a{color:var(--green);text-underline-offset:.18em}
 .study-layout{display:grid;grid-template-columns:minmax(170px,.38fr) minmax(0,1fr);align-items:start;gap:clamp(2rem,7vw,7.5rem);margin-top:2.4rem}
 .study-index{position:sticky;top:5rem;border-top:2px solid var(--forest);padding-top:1rem}

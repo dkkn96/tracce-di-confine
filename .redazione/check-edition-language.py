@@ -41,7 +41,7 @@ POLA_CARD_BAD_EN_LEAD = (
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
 PROTECTED_TAGS = {"blockquote", "q", "cite", "code", "pre", "script", "style"}
 TEXT_BLOCKS = {"p", "h1", "h2", "h3", "h4", "h5", "h6", "dt", "dd", "figcaption", "summary", "button", "label", "option"}
-CHECK_ATTRS = {"alt", "aria-label", "aria-description", "placeholder", "title", "data-title", "data-credit"}
+CHECK_ATTRS = {"alt", "aria-label", "aria-description", "placeholder", "title", "data-title", "data-credit", "data-source-date"}
 META_FIELDS = {"description", "og:title", "og:description", "og:image:alt", "twitter:title", "twitter:description"}
 CITATION_CLASSES = {"study-reading", "research-sources", "verg-sources", "film-references", "officina-references", "source-list", "bibliography", "references", "citation-list"}
 

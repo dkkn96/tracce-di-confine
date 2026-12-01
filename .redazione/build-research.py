@@ -114,6 +114,8 @@ def shell(data, content):
         image = data["openingPages"]
         photo = image["shareSrc"]
     sharing = ""
+    citation_tools = ('<script data-tools defer src="../../strumenti-lettura.js"></script>'
+                      if any("facsimile" in c for c in data.get("chapters", [])) else "")
     if image and image.get("shareSrc"):
         sharing = ('<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200">'
                    '<meta property="og:image:height" content="630"><meta property="og:image:alt" content="'
@@ -122,7 +124,7 @@ def shell(data, content):
 <html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(title)} · Tracce di confine</title><link rel="home" href="{BASE}"><link rel="canonical" href="{url}">
 <meta name="description" content="{escape(intro,quote=True)}"><meta property="og:type" content="article"><meta property="og:title" content="{escape(title,quote=True)}"><meta property="og:description" content="{escape(intro,quote=True)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}{photo}">{sharing}<meta property="og:locale" content="it_IT">
-<link rel="icon" href="../../assets/segno.svg" type="image/svg+xml"><link rel="stylesheet" href="../../stile.css"><link rel="stylesheet" href="../studi.css"></head>
+<link rel="icon" href="../../assets/segno.svg" type="image/svg+xml"><link rel="stylesheet" href="../../stile.css"><link rel="stylesheet" href="../studi.css">{citation_tools}</head>
 <body><a class="skip" href="#contenuto">Vai al contenuto</a><header class="masthead"><div class="wrap header-inner"><a class="brand" href="../../index.html"><img src="../../assets/segno.svg" alt="" width="39" height="39"><span>Tracce di confine</span></a><span class="brand-sub">Atlante storico<br>dell’Adriatico orientale</span><nav aria-label="Navigazione principale">{links}</nav></div></header>
 <main class="wrap study-page{pack_class}" id="contenuto" tabindex="-1"><nav class="crumbs" aria-label="Posizione">{a("../index.html","Studi")}<span aria-hidden="true">/</span><span>{escape(title)}</span></nav>
 <header class="study-opening research-opening"><div><p class="micro overline">{escape(HOME[slug][0])}</p><h1>{escape(title)}</h1><p class="study-intro">{escape(intro)}</p>{print_button}</div>{figure}</header>
@@ -177,14 +179,22 @@ def chapters_page(data, names):
         if "facsimile" in c:
             image = c["facsimile"]
             src = "../../" + image["src"]
-            source = a(image["url"], line(image.get("sourceLabel")) or "Fascicolo originale")
+            source = a(image["url"], line(image.get("sourceLabel")) or "Fascicolo originale", " data-original-source")
             if image.get("licenseUrl"):
                 source += " · " + a(image["licenseUrl"], image["license"], ' translate="no"')
             frame = " compact-facsimile" if image.get("compact") else ""
-            doc_anchor = f' id="documento-{c["id"]}" tabindex="-1"' if data.get("openingPages") else ""
+            doc_id = "documento-" + escape(c["id"], quote=True)
+            catalogue = image.get("catalogue", {})
+            reference = next((s for s in c["sources"] if s["url"] == image["url"]), {})
+            original_title = catalogue.get("originalTitle") or reference.get("title", "")
+            date = line(catalogue.get("date") or reference.get("date"))
+            actions = (f'<div class="facsimile-actions"><a href="#{doc_id}">Link a questo documento</a>'
+                       f'<button type="button" class="cite-action" hidden data-study-cite'
+                       f' data-original-title="{escape(original_title,quote=True)}" data-source-date="{escape(date,quote=True)}">'
+                       'Copia la citazione</button><span class="citation-feedback" role="status"></span></div>')
             paragraphs += (f'<details class="chapter-facsimile{frame}"><summary>{escape(line(image["title"]))}</summary>'
-                           f'<figure{doc_anchor}><button type="button" class="facsimile-zoom" aria-pressed="false" hidden>Ingrandisci il documento</button><div class="facsimile-sheet" tabindex="0"><img loading="lazy" src="{escape(src,quote=True)}" alt="{escape(line(image["alt"]),quote=True)}"></div>'
-                           f'<figcaption>{escape(line(image["caption"]))} {source}</figcaption></figure></details>')
+                           f'<figure id="{doc_id}" tabindex="-1"><button type="button" class="facsimile-zoom" aria-pressed="false" hidden>Ingrandisci il documento</button><div class="facsimile-sheet" tabindex="0"><img loading="lazy" src="{escape(src,quote=True)}" width="{image["width"]}" height="{image["height"]}" alt="{escape(line(image["alt"]),quote=True)}"></div>'
+                           f'<figcaption>{escape(line(image["caption"]))} {source}{actions}</figcaption></figure></details>')
         people = [a("../../persone/"+slug+"/index.html",names[slug]) for slug in c.get("people",[]) if slug in names]
         place = c["placeId"]
         links = [a("../../index.html#luoghi/"+place,PLACE_LABELS.get(place,place.capitalize())),*people]
