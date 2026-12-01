@@ -1,0 +1,98 @@
+{
+  "id": "officina-tabacchine",
+  "film": "le-tabacchine",
+  "title": {
+    "it": "Le tabacchine di Rovigno",
+    "en": "The tobacco workers of Rovinj / Rovigno",
+    "sl": "Tobačne delavke v Rovinju"
+  },
+  "paragraphs": [
+    {
+      "it": "Maria Longo e Maria Devescovi sono i primi due nomi femminili che l’etnologa Tamara Nikolić Đerić riporta dai registri della manifattura di Rovigno. La fabbrica aprì in piazza San Damiano nel 1872. Nel 1873 le donne erano 391 su 401 addetti. Fra loro lavoravano ragazze sotto i quattordici anni. Nel 1875 aprì il nuovo stabilimento sul mare.",
+      "en": "Maria Longo and Maria Devescovi are the first two women ethnologist Tamara Nikolić Đerić names from the Rovinj tobacco factory’s employee registers. The factory opened on St Damian’s Square in 1872. In 1873, 391 of its 401 workers were female, including girls under fourteen. The new waterfront factory opened in 1875.",
+      "sl": "Maria Longo in Maria Devescovi sta prvi delavki, ki ju etnologinja Tamara Nikolić Đerić navaja po matičnih knjigah rovinjske tobačne tovarne. Manufaktura je začela delovati leta 1872 na trgu sv. Damijana. Naslednje leto je bilo med 401 zaposlenimi 391 žensk. Med njimi so bila tudi dekleta, mlajša od štirinajst let. Novi tovarniški obrat ob morju so odprli leta 1875."
+    },
+    {
+      "it": "Le operaie sceglievano le foglie e lavoravano sedute una accanto all’altra. Una parte del salario dipendeva dal prodotto accettato al controllo. Una cartolina del 1911 circa mostra le donne all’uscita della fabbrica. Nel 2014 il Museo civico di Rovigno ha dedicato alle tabacchine una mostra con fotografie che risalgono fino al 1882.",
+      "en": "The women sorted tobacco leaves and worked seated side by side. Their earnings depended in part on how much of their work passed inspection. A postcard dating from around 1911 shows the women leaving the factory. In 2014 the town museum held an exhibition about them, with photographs dating back to 1882.",
+      "sl": "Delavke so prebirale tobačne liste in delale sede druga ob drugi. Na plačo je vplivalo tudi to, koliko izdelkov je prestalo pregled. Razglednica, nastala okoli leta 1911, prikazuje delavke ob odhodu iz tovarne. Mestni muzej v Rovinju jim je leta 2014 posvetil razstavo s fotografijami, med katerimi so bile najstarejše iz leta 1882."
+    },
+    {
+      "it": "Il 4 marzo 2022 Grado Teatro portò in scena a Grado uno spettacolo di Giorgio Amodeo e Tullio Svettini sui mestieri femminili della zona. Il copione ricostruisce gesti e voci. I registri di Rovigno conservano i nomi delle donne che lavoravano nella manifattura istriana.",
+      "en": "On 4 March 2022, Grado Teatro performed a play in Grado by Giorgio Amodeo and Tullio Svettini about local women’s work. The script brings their gestures and voices to the stage. In Rovinj, the factory registers preserve the names of the women who worked there.",
+      "sl": "Gledališka skupina Grado Teatro je 4. marca 2022 v Gradežu uprizorila predstavo Giorgia Amodea in Tullia Svettinija o delu žensk v domačih krajih. Besedilo na oder prinaša njihove kretnje in glasove. V rovinjskih tovarniških knjigah pa so se ohranila imena delavk istrske manufakture."
+    }
+  ],
+  "refs": [
+    {
+      "title": "Tobacco Industry Changing Lives: Women Workers at the Turn of the 20th Century — Tamara Nikolić Đerić (2015)",
+      "url": "https://ojs.srce.hr/index.php/nu/article/download/3438/1995#page=10",
+      "label": {
+        "it": "Tamara Nikolić Đerić, le operaie nei registri e nelle fotografie (2015)",
+        "en": "Tamara Nikolić Đerić, the workers in registers and photographs (2015)",
+        "sl": "Tamara Nikolić Đerić, delavke v matičnih knjigah in na fotografijah (2015)"
+      }
+    },
+    {
+      "title": "Le tabacchine — ERT FVG (2021/22)",
+      "url": "https://ertfvg.it/spettacoli/le-tabacchine/",
+      "label": {
+        "it": "ERT FVG, lo spettacolo a Grado (stagione 2021/22)",
+        "en": "ERT FVG, the performance in Grado (2021/22 season)",
+        "sl": "ERT FVG, predstava v Gradežu (sezona 2021/22)"
+      }
+    },
+    {
+      "title": "Rovinj Town Museum annual report 2014 — Croatian Museum Documentation Center",
+      "url": "https://mdc.hr/files/pdf/izvjesca/2014/040%20Zavicajni%20muzej%20grada%20Rovinja_mdc.pdf#page=13",
+      "label": {
+        "it": "Museo civico di Rovigno, relazione sulla mostra del 2014",
+        "en": "Rovinj Town Museum, report on the 2014 exhibition",
+        "sl": "Mestni muzej Rovinj, poročilo o razstavi leta 2014"
+      }
+    },
+    {
+      "title": "Exhibition review: E ciume, ciume, son tabacheïna — Histria (2015)",
+      "url": "https://hrcak.srce.hr/en/clanak/259190",
+      "label": {
+        "it": "Histria, recensione della mostra sulle tabacchine (2015)",
+        "en": "Histria, review of the exhibition on tobacco workers (2015)",
+        "sl": "Histria, ocena razstave o tobačnih delavkah (2015)"
+      }
+    },
+    {
+      "title": "Martina Ivančić · Rovinjske tabakine (Istrapedia)",
+      "url": "https://www.istrapedia.hr/en/natuknice/1732/rovinjske-tabacchine",
+      "label": {
+        "it": "Martina Ivančić, la voce sulle tabacchine in Istrapedia",
+        "en": "Martina Ivančić, the Istrapedia entry on tobacco workers",
+        "sl": "Martina Ivančić, geslo v Istrapediji o tobačnih delavkah"
+      }
+    }
+  ],
+  "related": {
+    "label": {
+      "it": "Rovigno nel repertorio dei luoghi",
+      "en": "Rovinj in the gazetteer",
+      "sl": "Rovinj v imeniku krajev"
+    },
+    "href": "studi/nomi/index.html?nome=Rovigno#nome-rovigno"
+  },
+  "image": {
+    "src": "assets/manifattura-rovigno-2021.webp",
+    "credit": "Georg Karl Ell · Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Croatia_Rovinj_Obala_Vladimira_Nazora_1_Alte_Tabakfabrik.jpg",
+    "alt": {
+      "it": "La lunga facciata ocra dell’ex manifattura di Rovigno, con file di finestre e un tetto in coppi rossi.",
+      "en": "The long ochre façade of the former tobacco factory, with rows of windows and a red tiled roof.",
+      "sl": "Dolgo okrasto pročelje nekdanje tobačne tovarne z vrstami oken in rdečo opečnato streho."
+    },
+    "caption": {
+      "it": "L’ex manifattura di Rovigno fotografata il 4 novembre 2021. Immagine ridimensionata per il sito.",
+      "en": "The former Rovinj tobacco factory on 4 November 2021. The photograph has been resized for this site.",
+      "sl": "Nekdanja tobačna tovarna v Rovinju na fotografiji z dne 4. novembra 2021. Fotografija je za spletno objavo pomanjšana."
+    }
+  }
+}

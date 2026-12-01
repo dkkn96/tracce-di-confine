@@ -95,8 +95,10 @@ def build_table(lang, incoming):
                 for source in item.get('sources',[]): table[norm(source['title'])]=source['title']
                 if 'name' in item: table[item['name']] = item['name']
     walk_strings(read_json(SITE/'edizioni/periodo.json'),table,lang)
-    if (SITE/'video/passaggi.json').is_file():
-        walk_strings(read_json(SITE/'video/passaggi.json'),table,lang)
+    for collection in ('passaggi', 'percorsi', 'officina'):
+        source = SITE / 'video' / (collection + '.json')
+        if source.is_file():
+            walk_strings(read_json(source),table,lang)
     table.update(date_labels()[lang])
     for it,en,sl in COPY: table[it]=en if lang=='en' else sl
     if incoming and (incoming/'retired.json').is_file():
@@ -185,7 +187,10 @@ def localized(source,lang,page,base,table):
         protected=parent_protected or tag in {'script','style','blockquote','code'} or node.get('translate')=='no' or (tag!='html' and 'lang' in node.attrib)
         preserve_names = preserve_names or 'data-original-names' in node.attrib
         if not protected:
-            if node.text: node.text=render(node.text,preserve_names)
+            if name_key := node.get('data-place-key'):
+                node.text = NAMES.by_italian[name_key][lang]
+            elif node.text:
+                node.text = render(node.text,preserve_names)
             for attr in ATTRS:
                 if attr in node.attrib: node.set(attr,render(node.get(attr),preserve_names))
         for child in node:

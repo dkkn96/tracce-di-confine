@@ -815,7 +815,28 @@
           "https://ung.si/media/publishing/2023/02/06/16/01/50/Knjiga_pisma_TISK_vzorcne_strani.pdf#page=5"
         ]
       ],
-      "useStudyImage": false
+      "useStudyImage": false,
+      "editorialImage": {
+        "section": 1,
+        "src": "assets/illustrazioni/felicita-koglot-peric-1024.webp",
+        "small": "assets/illustrazioni/felicita-koglot-peric-480.webp",
+        "alt": {
+          "it": "Un foglio e una busta accanto a una finestra aperta sul porto, in una stampa a quattro colori.",
+          "en": "A sheet of paper and an envelope by a window overlooking the harbour, in a four-colour print.",
+          "sl": "List papirja in ovojnica ob odprtem oknu s pogledom na pristanišče na štiribarvni ilustraciji."
+        },
+        "caption": {
+          "it": "Il 18 settembre 1923 Felicita scrisse da Alessandria a Franc, a Biglia. Gli raccontò anche quanto guadagnavano alcune ragazze che lavoravano nelle case.",
+          "en": "On 18 September 1923 Felicita wrote from Alexandria to Franc in Bilje. She told him what some young women earned in domestic service.",
+          "sl": "Felicita je 18. septembra 1923 iz Aleksandrije pisala Francu v Bilje. Poročala mu je tudi o zaslužku mladih deklet, ki so delala po gospodinjstvih."
+        },
+        "sourceLabel": {
+          "it": "Leggi la lettera del 18 settembre 1923",
+          "en": "Read the letter of 18 September 1923",
+          "sl": "Preberite pismo z dne 18. septembra 1923"
+        },
+        "sourceUrl": "https://pisma.org/pismo/362"
+      }
     }
   ]
 }

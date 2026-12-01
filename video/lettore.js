@@ -1,4 +1,27 @@
 (() => {
+  const openLinkedDetails = () => {
+    let id = location.hash.slice(1);
+    try { id = decodeURIComponent(id); } catch {}
+    const target = id && document.getElementById(id);
+    if (target instanceof HTMLDetailsElement) target.open = true;
+  };
+  openLinkedDetails();
+  window.addEventListener("hashchange",openLinkedDetails);
+
+  const catalog = document.querySelector(".video-hero");
+  if (catalog) {
+    // The feature and its catalogue card can show the same film on one page.
+    // Only the link being followed supplies the departing cover.
+    let origin;
+    document.addEventListener("click", event => {
+      const link = event.target.closest("a.video-hero-feature, a.film-card-main");
+      if (!link || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      origin?.removeAttribute("data-transition-origin");
+      link.setAttribute("data-transition-origin", "");
+      origin = link;
+    });
+  }
+
   const filter = document.querySelector("[data-category-filter]");
   if (filter) {
     const select = filter.querySelector("select");
@@ -22,7 +45,8 @@
     };
     select.addEventListener("change", applyFilter);
     filter.hidden = false;
-    document.querySelector(".topic-index").hidden = true;
+    const topicIndex = document.querySelector(".topic-index");
+    if (topicIndex) topicIndex.hidden = true;
     applyFilter();
   }
 
@@ -34,12 +58,6 @@
   }[lang];
   const search = document.querySelector("[data-moment-search]");
   if (search) {
-    const index = search.closest("details");
-    const openLinkedIndex = () => {
-      if (index && location.hash === "#" + index.id) index.open = true;
-    };
-    openLinkedIndex();
-    window.addEventListener("hashchange",openLinkedIndex);
     const input = search.querySelector("input");
     const status = search.querySelector("[role=status]");
     const fold = value => value.normalize("NFD").replace(/\p{M}/gu,"").toLowerCase().trim();
@@ -74,20 +92,42 @@
     if (!frame || !/^[A-Za-z0-9_-]{11}$/.test(id || "")) continue;
     const jumps = [...document.querySelectorAll("[data-play-from]")];
     const original = document.querySelector("[data-watch-original]");
-    let selected = jumps.find(link => link.dataset.playFrom === new URLSearchParams(location.search).get("t"));
+    const requested = new URLSearchParams(location.search).get("t");
+    const duration = Number(button.dataset.videoDuration);
+    const requestedSeconds = /^(?:0|[1-9]\d*)$/.test(requested || "")
+      ? Number(requested)
+      : null;
+    const validRequestedSeconds = Number.isSafeInteger(requestedSeconds)
+      && requestedSeconds >= 0
+      && (!Number.isSafeInteger(duration) || requestedSeconds < duration)
+      ? requestedSeconds
+      : null;
+    let selected = jumps.find(link => link.dataset.playFrom === requested) || null;
+    let selectedSeconds = selected ? Number(selected.dataset.playFrom) : validRequestedSeconds;
     let iframe;
-    function select(link) {
+    function formatClock(seconds) {
+      const hours = Math.floor(seconds / 3600);
+      const minutes = Math.floor(seconds / 60) % 60;
+      const remainder = String(seconds % 60).padStart(2, "0");
+      return hours ? `${hours}:${String(minutes).padStart(2, "0")}:${remainder}` : `${minutes}:${remainder}`;
+    }
+    function select(link, seconds = Number(link?.dataset.playFrom)) {
       selected = link;
+      selectedSeconds = seconds;
       for (const jump of jumps) {
         if (jump === link) jump.setAttribute("aria-current","time");
         else jump.removeAttribute("aria-current");
       }
-      if (original) original.href = link.href;
-      button.textContent = labels.from + " " + link.querySelector("time").textContent;
+      if (original) {
+        const url = new URL("https://www.youtube.com/watch?v=" + id);
+        url.searchParams.set("t", seconds + "s");
+        original.href = url.href;
+      }
+      button.textContent = labels.from + " " + formatClock(seconds);
     }
     function play(moveFocus) {
       const params = new URLSearchParams({autoplay:"1",playsinline:"1",rel:"0"});
-      if (selected) params.set("start",selected.dataset.playFrom);
+      if (selectedSeconds !== null) params.set("start",selectedSeconds);
       if (!iframe) {
         iframe = document.createElement("iframe");
         iframe.title = button.dataset.title;
@@ -118,6 +158,7 @@
       }
     });
     if (selected) select(selected);
+    else if (validRequestedSeconds !== null) select(null, validRequestedSeconds);
     button.hidden = false;
     button.addEventListener("click",event=>play(event.detail === 0));
   }

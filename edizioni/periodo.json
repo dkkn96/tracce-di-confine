@@ -333,5 +333,110 @@
     "it": "Altri luoghi nelle storie",
     "en": "Other places in the stories",
     "sl": "Drugi kraji v zgodbah"
+  },
+  {
+    "it": "Locandine illustrate con IA",
+    "en": "AI-generated editorial covers",
+    "sl": "Naslovne ilustracije, ustvarjene z umetno inteligenco"
+  },
+  {
+    "it": "Illustrazione editoriale generata con IA",
+    "en": "AI-generated editorial illustration",
+    "sl": "Uredniška ilustracija, ustvarjena z umetno inteligenco"
+  },
+  {
+    "it": "Santa Domenica di Visinada e Trieste",
+    "en": "Labinci / Santa Domenica di Visinada and Trieste / Trst",
+    "sl": "Labinci in Trst"
+  },
+  {
+    "it": "Percorsi di visione",
+    "en": "Viewing routes",
+    "sl": "Poti ogleda"
+  },
+  {
+    "it": "I percorsi di visione sono in preparazione.",
+    "en": "Viewing routes are being prepared.",
+    "sl": "Poti ogleda so v pripravi."
+  },
+  {
+    "it": "Per ogni tema puoi confrontare due passaggi al minuto indicato e leggere una fonte scritta.",
+    "en": "Each route pairs two excerpts, with their start times and a written source to read alongside them.",
+    "sl": "Na vsaki poti lahko primerjate dva odlomka z označenim začetnim časom in preberete pisni vir."
+  },
+  {
+    "it": "Fonte:",
+    "en": "Source:",
+    "sl": "Vir:"
+  },
+  {
+    "it": "Passaggi nei percorsi di visione",
+    "en": "Excerpts in the viewing routes",
+    "sl": "Odlomki na poteh ogleda"
+  },
+  {
+    "it": "Riproduci da",
+    "en": "Play from",
+    "sl": "Predvajaj od"
+  },
+  {
+    "it": "Durata:",
+    "en": "Duration:",
+    "sl": "Trajanje:"
+  },
+  {
+    "it": "Indice della videoteca",
+    "en": "Video library contents",
+    "sl": "Kazalo videoteke"
+  },
+  {
+    "it": "Catalogo",
+    "en": "Catalogue",
+    "sl": "Katalog"
+  },
+  {
+    "it": "In primo piano",
+    "en": "Featured film",
+    "sl": "Izpostavljeni posnetek"
+  },
+  {
+    "it": "Apri il filmato",
+    "en": "Open the film",
+    "sl": "Odpri posnetek"
+  },
+  {
+    "it": "Illustrazione editoriale generata con IA.",
+    "en": "AI-generated editorial illustration.",
+    "sl": "Uredniška ilustracija, ustvarjena z umetno inteligenco."
+  },
+  {
+    "it": ". Illustrazione editoriale generata con IA.",
+    "en": ". AI-generated editorial illustration.",
+    "sl": ". Uredniška ilustracija, ustvarjena z umetno inteligenco."
+  },
+  {
+    "it": "Filmati della videoteca",
+    "en": "Films in the catalogue",
+    "sl": "Posnetki v videoteki"
+  },
+  {
+    "it": "Fotografia originale",
+    "en": "Original photograph",
+    "sl": "Izvirna fotografija"
+  },
+  {
+    "it": "Torna al percorso",
+    "en": "Back to the route",
+    "sl": "Nazaj na pot ogleda"
+  },
+  {
+    "it": "Indice dei passaggi",
+    "en": "Index of excerpts",
+    "sl": "Kazalo odlomkov"
+  },
+  {
+    "it": "Fonti sulla fabbrica e sullo spettacolo",
+    "en": "Sources on the factory and the play",
+    "sl": "Viri o tovarni in predstavi"
   }
 ]

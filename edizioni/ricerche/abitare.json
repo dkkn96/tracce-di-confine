@@ -840,6 +840,27 @@
           "sl": "V objavljenem pričevanju je Anita konec bivanja v ZDA postavila v november, povratno plovbo pa v oktober. Zato je tu navedena jesen. Oznanilo iz leta 1988 priča o takratnih bivališčih sorodnikov. Datum in pristanišče prihoda leta 1957 bi lahko potrdila potna listina."
         },
         "sourceUrl": "https://www.anvgd.it/lutto-nel-comitato-di-gorizia-dellanvgd-per-la-famiglia-ziberna/"
+      },
+      "editorialImage": {
+        "section": 1,
+        "src": "assets/illustrazioni/anita-glavicich-1024.webp",
+        "small": "assets/illustrazioni/anita-glavicich-480.webp",
+        "alt": {
+          "it": "Due borse di tela aperte con biancheria ripiegata, in una stampa color petrolio e ruggine.",
+          "en": "Two open canvas bags of folded linen in a print in deep teal and rust.",
+          "sl": "Dve odprti platneni torbi z zloženim perilom na ilustraciji v petrolejski in rjasti barvi."
+        },
+        "caption": {
+          "it": "Anita ricorda le due borse di biancheria che sua madre Amalia preparò per la partenza nella primavera del 1947.",
+          "en": "Anita recalled the two bags of linen that her mother Amalia packed for the journey in the spring of 1947.",
+          "sl": "Anita se je spominjala dveh torb s perilom, ki ju je njena mati Amalia pripravila za odhod spomladi 1947."
+        },
+        "sourceLabel": {
+          "it": "Leggi la testimonianza di Anita",
+          "en": "Read Anita’s account",
+          "sl": "Preberite Anitino pričevanje"
+        },
+        "sourceUrl": "https://www.anvgd.it/lutto-nel-comitato-di-gorizia-dellanvgd-per-la-famiglia-ziberna/"
       }
     }
   ],

@@ -1,0 +1,125 @@
+[
+  {
+    "id": "prigionia-e-tracce-familiari",
+    "title": {
+      "it": "Borovnica, dalla voce ai nomi",
+      "en": "Borovnica, from one voice to a list of names",
+      "sl": "Borovnica skozi pričevanje in seznam imen"
+    },
+    "introduction": {
+      "it": "Nino Ceccarelli descrive le violenze subite durante la prigionia. La presentazione della ricerca di Franco Gobbato ricostruisce come altri nomi siano stati aggiunti al memoriale di Gorizia. La storica Urška Lampe segue anche il ritorno a casa dei prigionieri e la fatica di riprendere la vita familiare.",
+      "en": "Nino Ceccarelli describes the violence he suffered in captivity. The presentation of Franco Gobbato’s research explains how further names were added to the Gorizia / Gorica memorial. Historian Urška Lampe follows prisoners home and examines the difficulties they faced in resuming family life.",
+      "sl": "Nino Ceccarelli pripoveduje o nasilju, ki ga je doživel v ujetništvu. Ob predstavitvi raziskave Franca Gobbata izvemo, kako so na spominsko obeležje v Gorici dodali nova imena. Zgodovinarka Urška Lampe spremlja ujetnike tudi po vrnitvi domov in opisuje težave ob ponovnem vključevanju v družinsko življenje."
+    },
+    "stops": [
+      {
+        "film": "nino-ceccarelli-borovnica",
+        "seconds": 509,
+        "note": {
+          "it": "Ceccarelli ricorda il trasporto dei pezzi metallici di un ponte bombardato. Nel suo racconto il lavoro forzato e le percosse fanno parte della stessa esperienza.",
+          "en": "Ceccarelli remembers carrying metal pieces from a bombed bridge. In his account, forced labour and beatings were part of the same experience.",
+          "sl": "Ceccarelli se spominja, kako je prenašal kovinske dele bombardiranega mostu. V njegovi pripovedi sta bila prisilno delo in pretepanje del iste izkušnje."
+        }
+      },
+      {
+        "film": "franco-gobbato-borovnica",
+        "seconds": 940,
+        "note": {
+          "it": "Il secondo lapidario del Parco della Rimembranza a Gorizia reca i nomi di altri 97 deportati. La presentazione ne ricostruisce l’origine.",
+          "en": "The second memorial in Gorizia’s Parco della Rimembranza bears the names of another 97 deportees. The presentation explains how it came about.",
+          "sl": "Na drugem obeležju v goriškem Parku spomina so imena še 97 deportirancev. Na predstavitvi izvemo, kako je obeležje nastalo."
+        }
+      }
+    ],
+    "source": {
+      "url": "https://shs.zgodovinsko-drustvo-kovacic.si/sites/default/files/clanki/SHS-2020-3-22-Lampe%20%28scopus%29.pdf#page=7",
+      "label": {
+        "it": "Urška Lampe, lo studio su prigionia e vita familiare (2020, pp. 773–810)",
+        "en": "Urška Lampe, study of captivity and family life (2020, pp. 773–810)",
+        "sl": "Urška Lampe, Kako je ujetništvo spremenilo družinsko življenje (2020, str. 773–810)"
+      }
+    }
+  },
+  {
+    "id": "dal-campo-all-oltreoceano",
+    "title": {
+      "it": "Un campo in Italia, una nuova partenza",
+      "en": "A camp in Italy, another departure",
+      "sl": "Taborišče v Italiji in ponovni odhod"
+    },
+    "introduction": {
+      "it": "Il film su Laterina colloca il campo toscano nella rete italiana dei centri di raccolta. Le interviste di Rosanna Turcinovich seguono altri nuclei familiari che, dopo l’esodo, cercarono casa e lavoro oltreoceano. Accostare le due vicende fa emergere quanto potessero durare le conseguenze di una prima partenza.",
+      "en": "The film about Laterina places the Tuscan camp within Italy’s network of refugee centres. Rosanna Turcinovich’s interviews follow other families who crossed the ocean in search of a home and work after the exodus. Read together, the accounts show how far the consequences of a first departure could reach.",
+      "sl": "Film o Laterini umesti toskansko taborišče v italijansko mrežo begunskih zbirnih centrov. Intervjuji Rosanne Turcinovich spremljajo druge družine, ki so po eksodusu iskale dom in delo onkraj oceana. Obe pripovedi pokažeta, kako dolgo so ljudje čutili posledice prvega odhoda."
+    },
+    "stops": [
+      {
+        "film": "laterina",
+        "seconds": 209,
+        "note": {
+          "it": "Il quadro dei centri di accoglienza dà una scala nazionale alla storia di Laterina e delle famiglie che vi abitarono.",
+          "en": "The overview of reception centres puts Laterina and the families who lived there into a wider Italian context.",
+          "sl": "Pregled zbirnih centrov umesti Laterino in družine, ki so v njej živele, v širši italijanski okvir."
+        }
+      },
+      {
+        "film": "esuli-due-volte",
+        "seconds": 818,
+        "note": {
+          "it": "La partenza oltreoceano apre una seconda migrazione. Poco più avanti, il progetto di costruire una casa in Canada dà una destinazione concreta a questa storia.",
+          "en": "Crossing the ocean marks a second migration. A little later, the plan to build a house in Canada gives that journey a specific destination.",
+          "sl": "S potjo čez ocean se začne druga selitev. Malo pozneje načrt za gradnjo hiše v Kanadi razkrije, kam je nekatere vodila pot."
+        }
+      }
+    ],
+    "source": {
+      "label": {
+        "it": "ANVGD, presentazione del volume di Rosanna Turcinovich (2023)",
+        "en": "ANVGD, presentation of Rosanna Turcinovich’s book (2023)",
+        "sl": "ANVGD, predstavitev knjige Rosanne Turcinovich (2023)"
+      },
+      "url": "https://www.anvgd.it/anvgd-gorizia-ha-presentato-esuli-due-volte-dalle-proprie-case-dalla-propria-patria/"
+    }
+  },
+  {
+    "id": "diario-e-intervista",
+    "title": {
+      "it": "Il silenzio di Pedena e il ricordo di Erminia",
+      "en": "Postwar silence in Pićan / Pedena and Erminia’s memory",
+      "sl": "Povojni molk v Pićnu in Erminijini spomini"
+    },
+    "introduction": {
+      "it": "Alla presentazione del diario di Pietro Rensi si ascolta anche la testimonianza di Leo Mazzini. A Pedena il ricordo delle vittime prende poi forma su una lapide. Per Erminia Dionis Bernobi, originaria di Santa Domenica di Visinada, gli anni del dopoguerra si misurano nell’attesa di rivedere la madre.",
+      "en": "At a presentation of Pietro Rensi’s diary, the audience also hears Leo Mazzini’s account. In Pićan / Pedena, remembrance of the victims eventually took the form of a public plaque. For Erminia Dionis Bernobi, from Labinci / Santa Domenica di Visinada, the postwar years were marked by the wait to see her mother again.",
+      "sl": "Ob predstavitvi dnevnika Pietra Rensija preberejo tudi pričevanje Lea Mazzinija. V Pićnu je spomin na žrtve pozneje dobil svoje mesto na javni plošči. Erminia Dionis Bernobi iz Labincev je povojna leta doživljala predvsem kot čakanje na ponovno srečanje z materjo."
+    },
+    "stops": [
+      {
+        "film": "pedena-pietro-rensi",
+        "seconds": 2754,
+        "note": {
+          "it": "Dopo la lettura di Tullio Svettini, Guido Rumici collega il silenzio del dopoguerra alla lapide comunale che ricorda le vittime di Pedena.",
+          "en": "After Tullio Svettini’s reading, Guido Rumici connects the postwar silence with the municipal plaque commemorating the victims in Pićan / Pedena.",
+          "sl": "Po branju Tullia Svettinija Guido Rumici poveže povojni molk z občinsko spominsko ploščo žrtvam v Pićnu."
+        }
+      },
+      {
+        "film": "erminia-dionis",
+        "seconds": 2480,
+        "note": {
+          "it": "Il racconto arriva al momento in cui Erminia rivede la madre dopo cinque anni. La scheda biografica rimanda anche a una testimonianza firmata da lei.",
+          "en": "The account reaches the moment when Erminia saw her mother again after five years. Her biography also links to an account she wrote herself.",
+          "sl": "Pripoved se ustavi pri trenutku, ko je Erminia po petih letih spet videla mater. V njenem življenjepisu je povezava tudi do pričevanja, ki ga je napisala sama."
+        }
+      }
+    ],
+    "source": {
+      "label": {
+        "it": "ANVGD, l’incontro su Pedena con Rumici, Marco Rensi e Svettini (2023)",
+        "en": "ANVGD, the event on Pićan / Pedena with Rumici, Marco Rensi and Svettini (2023)",
+        "sl": "ANVGD, srečanje o Pićnu z Rumicijem, Marcom Rensijem in Svettinijem (2023)"
+      },
+      "url": "https://www.anvgd.it/pedena-borgo-istriano-travolto-dalla-storia/"
+    }
+  }
+]

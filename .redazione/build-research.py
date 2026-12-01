@@ -156,13 +156,18 @@ def name_story_index(rows, people, chapter_titles):
         if route := row.get("study"):
             slug, anchor = route
             links.append(a(f'../../studi/{slug}/index.html#{anchor}', chapter_titles[slug, anchor]))
+        if film := row.get("film"):
+            target = SITE / "video" / film["slug"] / "index.html"
+            if not all(re.fullmatch(r'[a-z0-9-]+', film[key]) for key in ("slug", "anchor")) or not target.is_file():
+                raise ValueError(f'Invalid film destination in {identifier}')
+            links.append(a(f'../../video/{film["slug"]}/index.html#{film["anchor"]}', line(film["label"])))
         if not links:
             raise ValueError(f"Story place has no narrative destination: {identifier}")
         if source := row.get("nameSource"):
             links.append(a(source["url"], source["title"], ' translate="no"'))
         items = "".join(f"<li>{link}</li>" for link in links)
         entries.append(f'<li id="nome-{escape(identifier, quote=True)}" data-name-story data-search="{search}">'
-                       f'<h3>{escape(label)}</h3><p>{escape(line(row["note"]))}</p><ul>{items}</ul></li>')
+                       f'<h3 data-place-key="{escape(place["it"], quote=True)}">{escape(label)}</h3><p>{escape(line(row["note"]))}</p><ul>{items}</ul></li>')
     return ('<details id="luoghi-nelle-storie" class="name-story-index"><summary>Altri luoghi nelle storie</summary>'
             f'<ul class="name-story-list">{"".join(entries)}</ul></details>')
 
@@ -249,6 +254,12 @@ def build():
                 raise ValueError(f'Unlisted document in {p["id"]}')
             sections = [{"title":line(headings[i]) if i < len(headings) else line(p["title"]), "text":line(q),"refs":section_refs[i]} for i,q in enumerate(p["paragraphs"])]
             people[p["id"]] = dict(name=p["name"],placeId=p["placeId"],otherPlaceIds=p.get("otherPlaceIds",[]),eraId=p["era"],years=p["when"],place=line(p.get("place")) or PLACE_LABELS.get(p["placeId"],p["placeId"]),headline=line(p["title"]),teaser=line(p["intro"]),sections=sections,publishedOn="2026-12-01",record={"title":line(rec.get("title")) or "Leggere la fonte","body":line(rec.get("body")) or line(p["sources"][0]["detail"]),"refs":[src_id(rec["sourceUrl"])] if rec.get("sourceUrl") and src_id(rec["sourceUrl"]) in sources else ids[:1]})
+            if art := p.get("editorialImage"):
+                if art["sourceUrl"] not in {s["url"] for s in p["sources"]} or not 0 <= art["section"] < len(sections):
+                    raise ValueError(f'Unmatched illustration or source in {p["id"]}')
+                if not all((SITE / art[key]).is_file() for key in ("src", "small")):
+                    raise ValueError(f'Missing illustration in {p["id"]}')
+                people[p["id"]]["editorialImage"] = {key:line(value) if isinstance(value,dict) else value for key,value in art.items()}
             if p.get("useStudyImage"):
                 photo = d["image"]
                 key = "studio-"+slug

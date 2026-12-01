@@ -157,6 +157,9 @@ function paintStoryPlace(id, scale = "adriatico") {
   if (id && storyPlaces[id]?.scale === "istria-quarnaro") scale = "istria-quarnaro";
   setStoryScale(scale);
   const selection = main.querySelector(".story-selection");
+  const placeKey = id || "";
+  selection.toggleAttribute("data-place-changed", selection.hasAttribute("data-place") && selection.dataset.place !== placeKey);
+  selection.dataset.place = placeKey;
   main.querySelector(".people-points").innerHTML = storyMapLinks(id,scale);
   const labelToggle = storyLabelsToggle();
   if (labelToggle) {
@@ -366,6 +369,25 @@ async function shareStory(button) {
   }
 }
 
+function storyIllustration(art, escape) {
+  return `<figure class="story-illustration"><img src="${escape(art.src)}"
+    srcset="${escape(art.small)} 480w, ${escape(art.src)} 1024w"
+    sizes="(max-width: 720px) 94vw, (max-width: 1100px) 65vw, 680px"
+    width="1024" height="576" loading="lazy" decoding="async" alt="${escape(art.alt)}">
+    <figcaption><small>Illustrazione editoriale generata con IA</small><span>${escape(art.caption)}</span>
+    <a href="${escape(art.sourceUrl)}">${escape(art.sourceLabel)}</a></figcaption></figure>`;
+}
+
+function relatedFilmList(films, escape, asset = value => value) {
+  if (!films?.length) return "";
+  const links = films.map(film => {
+    const cover = film.cover ? `<img src="${escape(asset("assets/locandine/"+film.slug+"-480.webp"))}" width="480" height="270" loading="lazy" decoding="async" alt="">` : "";
+    return `<li><a href="video/${escape(film.slug)}/index.html">${cover}<span>${escape(film.title)}</span></a></li>`;
+  });
+  const credit = films.some(film => film.cover) ? '<p class="poster-credit">Locandine illustrate con IA</p>' : "";
+  return `<section class="atlas-films"><h2>Video collegati</h2><ul class="related-film-list">${links.join("")}</ul>${credit}</section>`;
+}
+
 function personPage(id) {
   const p = people[id];
   const record = p.record;
@@ -382,7 +404,7 @@ function personPage(id) {
   const bilingual = ["en","sl"].includes(document.documentElement.lang);
   const original = text => bilingual ? `<div class="original-paragraph" lang="it" translate="no" hidden><span>Italiano</span><p>${escapeText(window.atlasEdition?.originalItalian(text) || text)}</p></div>` : "";
   const compare = bilingual ? '<button class="button outline" type="button" aria-pressed="false" aria-controls="story-essay" data-compare-italian>Confronta con il testo italiano</button>' : "";
-  const essay = p.sections.map((s,i)=>`<section class="person-section"><h2>${escapeText(s.title)}</h2><p>${escapeText(s.text)}</p>${original(s.text)}${storyReferences(s.refs,ids)}</section>${i===0 ? interview + evidence : ""}`).join("");
+  const essay = p.sections.map((s,i)=>`<section class="person-section"><h2>${escapeText(s.title)}</h2><p>${escapeText(s.text)}</p>${original(s.text)}${p.editorialImage?.section === i ? storyIllustration(p.editorialImage,escapeText) : ""}${storyReferences(s.refs,ids)}</section>${i===0 ? interview + evidence : ""}`).join("");
   const folio = p.folio ? personFolio(id,p.folio) : "";
   const placeIds = [...new Set([p.placeId,...(p.otherPlaceIds || [])])];
   const placeLinks = placeIds.flatMap(placeId => [

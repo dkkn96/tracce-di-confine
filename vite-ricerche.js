@@ -3539,6 +3539,15 @@ const researchDocuments = [
       "refs": [
         "ricerca-3c59b5e49b3528"
       ]
+    },
+    "editorialImage": {
+      "section": 1,
+      "src": "assets/illustrazioni/felicita-koglot-peric-1024.webp",
+      "small": "assets/illustrazioni/felicita-koglot-peric-480.webp",
+      "alt": "Un foglio e una busta accanto a una finestra aperta sul porto, in una stampa a quattro colori.",
+      "caption": "Il 18 settembre 1923 Felicita scrisse da Alessandria a Franc, a Biglia. Gli raccontò anche quanto guadagnavano alcune ragazze che lavoravano nelle case.",
+      "sourceLabel": "Leggi la lettera del 18 settembre 1923",
+      "sourceUrl": "https://pisma.org/pismo/362"
     }
   },
   "rosalia-devetak-juren": {
@@ -3748,6 +3757,15 @@ const researchDocuments = [
       "refs": [
         "ricerca-0e7bd64d12403a"
       ]
+    },
+    "editorialImage": {
+      "section": 1,
+      "src": "assets/illustrazioni/anita-glavicich-1024.webp",
+      "small": "assets/illustrazioni/anita-glavicich-480.webp",
+      "alt": "Due borse di tela aperte con biancheria ripiegata, in una stampa color petrolio e ruggine.",
+      "caption": "Anita ricorda le due borse di biancheria che sua madre Amalia preparò per la partenza nella primavera del 1947.",
+      "sourceLabel": "Leggi la testimonianza di Anita",
+      "sourceUrl": "https://www.anvgd.it/lutto-nel-comitato-di-gorizia-dellanvgd-per-la-famiglia-ziberna/"
     },
     "plateId": "studio-abitare-anita-glavicich"
   },

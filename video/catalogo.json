@@ -34,7 +34,8 @@
           "label": "Urška Lampe · Borovnica nella memoria dei prigionieri, Acta Histriae",
           "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-64FANEGX?language=eng"
         }
-      ]
+      ],
+      "cover": true
     },
     {
       "slug": "erminia-dionis",
@@ -43,7 +44,7 @@
       "date": "2024-03-27",
       "seconds": 4670,
       "category": "Libri e ricerche",
-      "place": "Visinada e Trieste",
+      "place": "Santa Domenica di Visinada e Trieste",
       "credit": "Erminia Dionis Bernobi, testimone intervistata nel volume. Rossana B. Mondoni, curatrice.",
       "summary": "Da adolescente Erminia lasciò l’Istria. A Trieste la sua vita riprese in una sartoria. Rossana Mondoni ha raccolto la sua voce in una lunga intervista per il libro presentato nell’incontro.",
       "context": "Nella scheda biografica puoi leggere anche il racconto che Dionis firmò per un giornale della comunità giuliana. Confronta gli episodi che sceglie di narrare in prima persona con il ritratto costruito dalla curatrice.",
@@ -66,7 +67,8 @@
           "label": "ANVGD · Erminia Dionis consegna il libro al sindaco di Trieste",
           "url": "https://www.anvgd.it/erminia-dionis-ha-regalato-al-sindaco-di-trieste-il-suo-libro-di-memorie/"
         }
-      ]
+      ],
+      "cover": true
     },
     {
       "slug": "pedena-pietro-rensi",
@@ -102,7 +104,8 @@
           "label": "Diocesi di Trento · don Pietro Rensi tra Trentino e Istria",
           "url": "https://www.diocesitn.it/wp-content/uploads/2025/05/VOLANTINO-RENSI.pdf"
         }
-      ]
+      ],
+      "cover": true
     },
     {
       "slug": "campagnuzza",
@@ -138,7 +141,8 @@
           "label": "ANVGD · origine e realizzazione del documentario",
           "url": "https://www.anvgd.it/campagnuzza-storia-del-villaggio-dellesule-di-gorizia/"
         }
-      ]
+      ],
+      "cover": true
     },
     {
       "slug": "laterina",
@@ -170,7 +174,8 @@
           "label": "ANVGD · la ricerca di Elio Varutti a Laterina",
           "url": "https://www.anvgd.it/presentato-a-laterina-il-libro-di-varutti-sul-campo-profughi/"
         }
-      ]
+      ],
+      "cover": true
     },
     {
       "slug": "norma-cossetto-vergarolla",
@@ -202,7 +207,8 @@
           "label": "Università di Padova · le carte di Norma Cossetto",
           "url": "https://ilbolive.unipd.it/it/news/cultura/colpa-fatale-essere-italiana"
         }
-      ]
+      ],
+      "cover": true
     },
     {
       "slug": "maria-pasquinelli",
@@ -234,7 +240,8 @@
           "label": "Camera dei deputati · la discussione sulla grazia",
           "url": "https://documenti.camera.it/_dati/leg03/lavori/stenografici/sed0369/sed0369.pdf#page=7"
         }
-      ]
+      ],
+      "cover": true
     },
     {
       "slug": "amministrare-il-dopoguerra",
@@ -266,7 +273,8 @@
           "label": "FrancoAngeli · indice e introduzione dei curatori",
           "url": "https://static.francoangeli.it/fa-contenuti/area_pdfdemo/1590.2.8_demo.pdf"
         }
-      ]
+      ],
+      "cover": true
     },
     {
       "slug": "radici-irredentismo",
@@ -294,7 +302,8 @@
           "label": "CDM · i protagonisti della ricerca di Pamela Tedesco",
           "url": "https://www.arcipelagoadriatico.it/alle-radici-dellirredentismo/"
         }
-      ]
+      ],
+      "cover": true
     },
     {
       "slug": "le-tabacchine",
@@ -322,7 +331,8 @@
           "label": "Ente Regionale Teatrale del Friuli Venezia Giulia · scheda di sala",
           "url": "https://ertfvg.it/spettacoli/le-tabacchine/"
         }
-      ]
+      ],
+      "cover": true
     },
     {
       "slug": "bepi-nider",
@@ -350,7 +360,8 @@
           "label": "ANVGD · autore, interprete e testi letti",
           "url": "https://www.anvgd.it/istria-e-no-dimentichemo-di-bepi-nider/"
         }
-      ]
+      ],
+      "cover": true
     },
     {
       "slug": "esuli-due-volte",
@@ -378,7 +389,8 @@
           "label": "ANVGD · l’incontro di Gorizia con Rosanna Turcinovich",
           "url": "https://www.anvgd.it/anvgd-gorizia-ha-presentato-esuli-due-volte-dalle-proprie-case-dalla-propria-patria/"
         }
-      ]
+      ],
+      "cover": true
     },
     {
       "slug": "franco-gobbato-borovnica",
@@ -410,7 +422,8 @@
           "label": "Urška Lampe · Borovnica nella memoria dei prigionieri, Acta Histriae",
           "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-64FANEGX?language=eng"
         }
-      ]
+      ],
+      "cover": true
     },
     {
       "slug": "santin-seminario-gorizia",
@@ -446,7 +459,8 @@
           "label": "Dizionario Biografico degli Italiani · Antonio Santin",
           "url": "https://www.treccani.it/enciclopedia/antonio-santin_%28Dizionario-Biografico%29/"
         }
-      ]
+      ],
+      "cover": true
     },
     {
       "slug": "polle-il-figlio-unico",
@@ -478,7 +492,8 @@
           "label": "ANVGD · incontro con Gian Paolo Polesini",
           "url": "https://www.anvgd.it/lanvgd-gorizia-ha-presentato-polle-il-figlio-unico-di-gian-paolo-polesini/"
         }
-      ]
+      ],
+      "cover": true
     },
     {
       "slug": "occhi-mediterranei",
@@ -506,7 +521,8 @@
           "label": "ANVGD · il progetto e l’incontro con i tre autori",
           "url": "https://www.anvgd.it/anvgd-gorizia-pronti-al-futuro-tramandando-il-passato/"
         }
-      ]
+      ],
+      "cover": true
     }
   ]
 }

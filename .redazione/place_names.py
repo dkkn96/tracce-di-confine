@@ -9,6 +9,7 @@ class PlaceNames:
     def __init__(self, site):
         data = json.loads((site / 'edizioni/toponimi.json').read_text())
         self.search = [p['forms'] for p in data['places']]
+        self.by_italian = {p['it']: p for p in data['places']}
         owners = {}
         for place in data['places']:
             for form in place['forms']:

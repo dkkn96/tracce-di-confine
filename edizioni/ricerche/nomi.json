@@ -1286,6 +1286,24 @@
       }
     },
     {
+      "place": "Rovigno",
+      "id": "rovigno",
+      "note": {
+        "it": "Maria Longo e Maria Devescovi figurano nei primi registri della manifattura tabacchi, aperta nel 1872.",
+        "en": "Maria Longo and Maria Devescovi appear in the early registers of the tobacco factory, opened in 1872.",
+        "sl": "Maria Longo in Maria Devescovi sta vpisani v zgodnje matične knjige tobačne tovarne, ki so jo odprli leta 1872."
+      },
+      "film": {
+        "slug": "le-tabacchine",
+        "anchor": "officina-tabacchine",
+        "label": {
+          "it": "Le tabacchine di Rovigno",
+          "en": "The tobacco workers of Rovinj / Rovigno",
+          "sl": "Tobačne delavke v Rovinju"
+        }
+      }
+    },
+    {
       "place": "Santa Croce",
       "id": "santa-croce-trieste",
       "note": {
