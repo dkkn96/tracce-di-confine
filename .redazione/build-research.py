@@ -10,13 +10,22 @@ SITE = Path(__file__).resolve().parents[1]
 DATA = SITE / "edizioni/ricerche"
 BASE = "https://dkkn96.github.io/tracce-di-confine/"
 GROUPS = {
-    "Famiglie e spostamenti": ("profughi", "abitare", "rotte"),
-    "Lavoro e città": ("miniere", "porti", "budapest"),
+    "Famiglie e spostamenti": ("alessandria", "profughi", "abitare", "rotte"),
+    "Lavoro e città": ("ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
+    "Scuola e lingue": ("scuole", "voci-istriane"),
+    "Guerra e persecuzioni": ("persecuzioni", "el-shatt"),
     "Leggere le fonti": ("confronti", "trattati", "archivi", "nomi", "lessico"),
 }
 ORDER = [slug for group in GROUPS.values() for slug in group]
-FEATURED = ("budapest", "profughi", "rotte", "confronti")
+FEATURED = ("alessandria", "el-shatt", "ferrovia", "voci-istriane")
 HOME = {
+    "alessandria": ("1869–1956", "Le lavoratrici goriziane in Egitto", "assets/atlante-1800.jpg"),
+    "ferrovia": ("1850–1919", "La ferrovia verso Trieste", "assets/gorizia-stazione.jpg"),
+    "san-giovanni": ("1908–1978", "Dentro gli ospedali psichiatrici", "assets/trieste-1959-golfo-768.webp"),
+    "scuole": ("Scuola e lingue", "La scuola di confine", "assets/atlante-1800.jpg"),
+    "persecuzioni": ("1938–1949", "Persecuzione e resistenza ebraica", "assets/trieste-1959-golfo-768.webp"),
+    "el-shatt": ("1943–1946", "Profughi dalmati a El Shatt", "assets/el-shatt-gilmore-band-1944.jpg"),
+    "voci-istriane": ("1904–2015", "Le voci istroromene", "assets/istroromeno-calindaru-1905.webp"),
     "profughi": ("1915–1919", "Famiglie in fuga dal fronte dell’Isonzo", "assets/wagna-ingresso-1915.webp"),
     "abitare": ("1947–2007", "Vivere tra Gorizia e Nova Gorica", "assets/gorizia-piazzale-2010.webp"),
     "trattati": ("1920–1977", "Il confine nei trattati", "assets/trattato-opzione.webp"),
@@ -31,7 +40,8 @@ HOME = {
 }
 PLACE_LABELS = {"trieste":"Trieste / Trst", "gorizia":"Gorizia / Gorica e Nova Gorica", "capodistria":"Capodistria / Koper", "pola":"Pola / Pula", "fiume":"Fiume / Rijeka", "monfalcone":"Monfalcone", "gonars":"Gonars", "istria":"Labinci", "isola":"Isola / Izola", "albona":"Albona / Labin"}
 PLACE_LABELS.update({"arbe":"Arbe / Rab", "pisino":"Pisino / Pazin", "split":"Spalato / Split", "zara":"Zara / Zadar", "pedena":"Pedena / Pićan", "parenzo":"Parenzo / Poreč", "lipa":"Lipa", "borovnica":"Borovnica", "beram":"Vermo / Beram"})
-LANGS = {"it":"Italiano","sl":"Slovenščina","hr":"Hrvatski","de":"Deutsch","en":"English","la":"Latina","fur":"Furlan","vec":"Vèneto","hu":"Magyar"}
+PLACE_LABELS.update({"seiane":"Seiane / Žejane", "susgnevizza":"Susgnevizza / Šušnjevica", "gimino":"Gimino / Žminj", "bergodaz":"Bergodaz / Brgudac", "el-shatt":"El Shatt"})
+LANGS = {"it":"Italiano","sl":"Slovenščina","hr":"Hrvatski","de":"Deutsch","en":"English","la":"Latina","fur":"Furlan","vec":"Vèneto","hu":"Magyar","ruo":"Vlaški / Žejanski","ar":"العربية"}
 PUBLISHERS = {"gazzettaufficiale.it":"Gazzetta Ufficiale", "treaties.un.org":"United Nations Treaty Collection", "digitallibrary.un.org":"United Nations Digital Library", "doi.org":"Benedetto Zaccaria · Cold War History"}
 DATES = {"gazzettaufficiale.it/eli/gu/1920":"1920", "gazzettaufficiale.it/eli/gu/1947":"1947", "080000028028c6f9":"1947", "080000028014704f":"1954", "record/593473":"1954", "08000002800cda20":"1975–1977", "10.1080/14682745":"2019–2020"}
 
@@ -82,10 +92,31 @@ def shell(data, content):
 <footer class="page-foot"><div class="wrap foot-inner"><a class="foot-brand" href="../../index.html">Tracce di confine</a><span>Atlante storico e documentario</span></div></footer></body></html>
 '''
 
+def journey_map(journey):
+    """Place source links on the corresponding points of the Natural Earth Mediterranean sheet."""
+    marks, rows = [], []
+    for number, stop in enumerate(journey["stops"], 1):
+        x, y = (stop["lon"] - 10) / 25 * 100, (46 - stop["lat"]) / 19 * 100
+        if not (0 <= x <= 100 and 0 <= y <= 100):
+            raise ValueError(f'Itinerary stop falls outside the Mediterranean sheet: {stop["name"]}')
+        label = escape(line(stop["short"]))
+        side = "left" if x > 62 or number == 2 else "right"
+        marks.append(f'<a href="#scalo-{number}" class="journey-marker {side}" style="left:{x:.4f}%;top:{y:.4f}%"><span class="stop-symbol">{number}</span><b>{label}</b></a>')
+        source = a(stop["sourceUrl"],"Fonte della tappa")
+        rows.append(f'<li id="scalo-{number}" tabindex="-1"><h3>{escape(line(stop["name"]))}</h3><p>{escape(line(stop["detail"]))}</p>{source}</li>')
+    credit = a("https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-land/","Natural Earth 1:10m",' translate="no"')
+    return (f'<section id="itinerario"><h2>{escape(line(journey["title"]))}</h2><p>{escape(line(journey["note"]))}</p>'
+            f'<div class="journey-layout"><figure><div class="journey-map"><img src="../../assets/mediterraneo-el-shatt.svg" width="750" height="720" alt="">'
+            '<span class="sea-name adriatic">Mare Adriatico</span><span class="sea-name ionian">Mar Ionio</span><span class="sea-name mediterranean">Mar Mediterraneo</span>'
+            f'{"".join(marks)}<span class="journey-scale"><span>250 km · 37° N</span></span></div><figcaption><span>Base cartografica</span> · {credit}</figcaption></figure><ol class="journey-stops">{"".join(rows)}</ol></div></section>')
+
 def chapters_page(data, names):
     chapters = data["chapters"]
     toc = "".join("<li>"+a("#"+c["id"],line(c["title"]))+"</li>" for c in chapters)
     sections = []
+    if "journey" in data:
+        sections.append(journey_map(data["journey"]))
+        toc = "<li>"+a("#itinerario",line(data["journey"]["title"]))+"</li>"+toc
     for c in chapters:
         paragraphs = "".join("<p>"+escape(line(p))+"</p>" for p in c["paragraphs"])
         if c.get("evidence"):
@@ -118,7 +149,8 @@ def gazetteer(data):
             tables.append(f'{heading}<dl>{rows}</dl>')
         place = escape(p["id"],quote=True)
         label = "Arbe e Campora" if place == "arbe" else PLACE_LABELS.get(place, forms[0]["name"])
-        cards.append(f'<article class="name-entry" id="{place}" data-name-entry data-search="{escape(display,quote=True)}"><h2>{escape(label)}</h2>{"".join(tables)}<p data-original-names>{escape(line(p["note"]))}</p><div data-original-names>{refs(p["sources"])}</div><nav class="study-people" aria-label="Esplora il luogo">{a("../../index.html#vite/luogo/"+place,"Storie sulla carta")}{a("../../index.html#luoghi/"+place,"Storia del luogo")}</nav></article>')
+        map_link = p.get("mapEntry",{}).get("mapHref") or ("index.html#vite/luogo/"+place)
+        cards.append(f'<article class="name-entry" id="{place}" data-name-entry data-search="{escape(display,quote=True)}"><h2>{escape(label)}</h2>{"".join(tables)}<p data-original-names>{escape(line(p["note"]))}</p><div data-original-names>{refs(p["sources"])}</div><nav class="study-people" aria-label="Esplora il luogo">{a("../../"+map_link,"Storie sulla carta")}{a("../../index.html#luoghi/"+place,"Storia del luogo")}</nav></article>')
     return shell(data,'<div class="name-filter" hidden data-name-filter><label for="name-query">Cerca un nome in qualsiasi lingua</label><input id="name-query" type="search" autocomplete="off"><p role="status" aria-live="polite"></p></div><div class="name-grid">'+''.join(cards)+'</div>')
 
 def replace_region(doc, region, markup, before):
@@ -134,8 +166,13 @@ def shelf(data, prefix):
     def card(book):
         slug = book["id"]
         when,_,fallback = HOME[slug]
-        img = book.get("image",{}).get("src",fallback)
-        return f'<a href="{prefix}studi/{slug}/index.html"><img loading="lazy" src="{prefix}{escape(img,quote=True)}" alt="" width="320" height="180"><span><small>{escape(when)}</small><strong>{escape(line(book["title"]))}</strong></span></a>'
+        img = book.get("image",{}).get("src") or next((c["facsimile"]["src"] for c in book.get("chapters",[]) if "facsimile" in c), None)
+        if not img and slug not in {"persecuzioni","alessandria","scuole","san-giovanni","ferrovia"}:
+            img = fallback
+        picture = f'<img loading="lazy" src="{prefix}{escape(img,quote=True)}" alt="" width="320" height="180">' if img else ""
+        names = " · ".join(p["name"] for p in book.get("people",[])[:3])
+        people = f'<span class="shelf-names" translate="no">{escape(names)}</span>' if names and not picture else ""
+        return f'<a href="{prefix}studi/{slug}/index.html">{picture}<span><small>{escape(when)}</small><strong>{escape(line(book["title"]))}</strong>{people}</span></a>'
     def row(slugs):
         return '<div class="research-cards">'+''.join(card(books[slug]) for slug in slugs if slug in books)+'</div>'
     heading = '<h2 id="research-title">Percorsi di ricerca</h2>'
@@ -154,6 +191,7 @@ def build():
         title = re.search(r'<title>(.*?) · Tracce di confine</title>',f.read_text(),re.S)
         if title: names[f.parent.name] = unescape(title[1])
     sources, people, connections, names_by_place, illustrations = {}, {}, {}, {}, {}
+    new_places = {}
     events = []
     gallery = []
     for d in data:
@@ -190,11 +228,22 @@ def build():
             link = {"href":f'studi/{slug}/index.html#{c["id"]}',"title":line(c["title"])}
             for key in ["luoghi/"+c["placeId"],*["vite/"+p for p in c.get("people",[])]]: connections.setdefault(key,[]).append(link)
             if event := c.get("timeline"):
-                events.append({"before":event["before"],"row":[line(event["when"]),line(event["title"]),line(event["description"]),event["era"],src_id(c["sources"][0]["url"]),link]})
+                references = [source["url"] for source in c["sources"]]
+                event_source = event.get("sourceUrl", references[0])
+                if event_source not in references:
+                    raise ValueError(f'Unlisted chronology source in {slug}/{c["id"]}')
+                events.append({"before":event["before"],"beforeWhen":event.get("beforeWhen"),"sortDate":event["sortDate"],
+                    "row":[line(event["when"]),line(event["title"]),line(event["description"]),event["era"],src_id(event_source),link]})
         for place in d.get("places",[]):
             groups = place.get("formGroups", [{"forms":place["forms"]}])
             names_by_place[place["id"]] = list(dict.fromkeys(f["name"] for group in groups for f in group["forms"]))
             connections.setdefault("luoghi/"+place["id"],[]).append({"href":f'studi/nomi/index.html#{place["id"]}',"title":line(d["title"])})
+            if card := place.get("mapEntry"):
+                new_places[place["id"]] = {field:line(card[field]) for field in ("region","years","intro","text")}
+                new_places[place["id"]].update(name=PLACE_LABELS[place["id"]], refs=[src_id(s["url"]) for s in place["sources"]],
+                    links=[["vite/"+person,names[person]] for person in card["people"]])
+                if "mapHref" in card:
+                    new_places[place["id"]]["mapHref"] = card["mapHref"]
         images = [(d.get("image",{}),"",d["title"])]+[(c.get("facsimile",{}),c["id"],c["title"]) for c in d.get("chapters",[])]
         for photo,chapter,section_title in images:
             record = photo.get("catalogue")
@@ -237,13 +286,17 @@ const researchDocuments = '''+payload(gallery)+''';
     for (const section of [...p.sections,p.record]) section.refs = [...new Set(section.refs.map(ref=>aliases.get(ref) || ref))];
     people[id] = p;
   }
+  for (const [id,place] of Object.entries('''+payload(new_places)+''')) {
+    place.refs = place.refs.map(ref=>aliases.get(ref) || ref);
+    places[id] = place;
+  }
   for (const [id,illustration] of Object.entries(illustrations)) {
     illustration.sourceId = aliases.get(illustration.sourceId) || illustration.sourceId;
     plates[id] = illustration;
   }
   for (const item of researchDocuments) item.sourceId = aliases.get(item.sourceId) || item.sourceId;
-  for (const event of '''+payload(events)+''') {
-    const position = chronology.findIndex(entry => entry[4] === event.before);
+  for (const event of '''+payload(sorted(events,key=lambda e:e["sortDate"]))+''') {
+    const position = chronology.findIndex(entry => entry[4] === event.before && (!event.beforeWhen || entry[0] === event.beforeWhen));
     if (position < 0) throw new Error("Missing chronology entry: " + event.before);
     event.row[4] = aliases.get(event.row[4]) || event.row[4];
     chronology.splice(position, 0, event.row);

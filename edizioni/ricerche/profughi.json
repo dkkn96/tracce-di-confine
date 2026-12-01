@@ -297,6 +297,7 @@
         "clelia-resen-cassanego"
       ],
       "timeline": {
+        "sortDate": "1917-08-16",
         "before": "fiumeArchive",
         "era": "grandeGuerra",
         "when": {

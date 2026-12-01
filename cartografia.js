@@ -43,7 +43,7 @@ const satelliteMap = {
     {id:"borovnica",label:"Borovnica",lon:14.36444,lat:45.91752,lx:48,ly:8,align:"start",mobile:{lx:98.5,ly:4,align:"end"}},
     {id:"trieste",label:"Trieste",lon:13.7685138889,lat:45.6493166667,lx:34,ly:17,align:"start",mobile:{lx:1.5,ly:34.6,align:"start"}},
     {id:"capodistria",label:"Capodistria",lon:13.7296,lat:45.54694,lx:29,ly:30,align:"end",mobile:{lx:1.5,ly:44.8,align:"start"}},
-    {id:"istria",label:"Labinci",lon:13.6913889,lat:45.2975,lx:18,ly:40,align:"end",mobile:{lx:1.5,ly:65,align:"start"}},
+    {id:"istria",label:"Labinci",mapLabels:{it:"Santa Domenica di Visinada",sl:"Labinci",en:"Labinci"},mapLabelLines:{it:["Santa Domenica","di Visinada"]},lon:13.6913889,lat:45.2975,lx:18,ly:40,align:"end",mobile:{lx:1.5,ly:65,align:"start"}},
     {id:"pisino",label:"Pisino",lon:13.93945,lat:45.23917,lx:31,ly:43,align:"end",mobile:{lx:98.5,ly:44.8,align:"end"}},
     {id:"pedena",label:"Pedena / Pićan",lon:14.05,lat:45.2,lx:44,ly:46,align:"start",mobile:{lx:98.5,ly:55,align:"end"}},
     {id:"albona",label:"Albona",lon:14.11972,lat:45.095,lx:49,ly:54,align:"start",mobile:{lx:1.5,ly:85.6,align:"start"}},
@@ -53,11 +53,15 @@ const satelliteMap = {
     {id:"zara",label:"Zara",lon:15.22514,lat:44.11578,lx:63,ly:73,align:"start",mobile:{lx:98.5,ly:85.6,align:"end"}},
     {id:"monfalcone",label:"Monfalcone",lon:13.53292,lat:45.80463,lx:17,ly:21,align:"end",mobile:{lx:1.5,ly:24.4,align:"start"}},
     {id:"isola",label:"Isola / Izola",lon:13.66014628,lat:45.53661379,lx:41,ly:26,align:"start",mobile:{lx:1.5,ly:55,align:"start"}},
-    {id:"lipa",label:"Lipa · museo",lon:14.30432,lat:45.46647,lx:48,ly:24,align:"start",manifestId:"lipa-memorial",mobile:{lx:98.5,ly:14.2,align:"end"}},
+    {id:"lipa",label:"Lipa · museo",mapLabels:{it:"Lippa",sl:"Lipa",en:"Lipa"},lon:14.30432,lat:45.46647,lx:48,ly:24,align:"start",manifestId:"lipa-memorial",mobile:{lx:98.5,ly:14.2,align:"end"}},
     {id:"parenzo",label:"Parenzo / Poreč",lon:13.59511,lat:45.225674,lx:18,ly:31,align:"end",mobile:{lx:1.5,ly:75.4,align:"start"}},
     {id:"beram",label:"Beram / Vermo",lon:13.89972,lat:45.25167,lx:39,ly:37,align:"start",mobile:{lx:98.5,ly:24.4,align:"end"}},
     {id:"gonars",label:"Gonars",lon:13.23713,lat:45.89592,lx:15,ly:8,align:"end",mobile:{lx:1.5,ly:4,align:"start"}},
-    {id:"split",label:"Spalato / Split",lon:16.43915,lat:43.50891,lx:86,ly:89,align:"start",mobile:{lx:98.5,ly:96,align:"end"}}
+    {id:"split",label:"Spalato / Split",lon:16.43915,lat:43.50891,lx:86,ly:89,align:"start",mobile:{lx:98.5,ly:96,align:"end"}},
+    {id:"seiane",label:"Seiane / Žejane",mapLabels:{it:"Seiane",sl:"Žejane",en:"Žejane"},lon:14.19528,lat:45.43944,lx:49,ly:14,align:"center",mobile:{lx:50,ly:84,align:"center"}},
+    {id:"susgnevizza",label:"Susgnevizza / Šušnjevica",mapLabels:{it:"Susgnevizza",sl:"Šušnjevica",en:"Šušnjevica"},lon:14.146111,lat:45.248056,lx:70,ly:37,align:"start",mobile:{lx:98.5,ly:65,align:"end"}},
+    {id:"gimino",label:"Gimino / Žminj",mapLabels:{it:"Gimino",sl:"Žminj",en:"Žminj"},lon:13.90868,lat:45.14391,lx:35,ly:50,align:"center",mobile:{lx:50,ly:50,align:"center"}},
+    {id:"bergodaz",label:"Bergodaz / Brgudac",mapLabels:{it:"Bergodaz",sl:"Brgudac",en:"Brgudac"},lon:14.14258,lat:45.38086,lx:30,ly:30,align:"center",mobile:{lx:50,ly:30,align:"center"}}
   ]
 };
 
@@ -81,21 +85,25 @@ function storyGulfPosition(spot) {
 
 const storyRegionalMap = {
   src:"assets/istria-quarnaro-eox-2025.jpg", small:"assets/istria-quarnaro-eox-2025-750.webp", width:1280, height:1200,
-  alt:"Mosaico satellitare dell’Istria e del Quarnaro, con Parenzo, Labinci, Beram, Pisino, Pola, Albona, Fiume, Lipa e Kampor. Nord in alto.",
+  alt:"Mosaico satellitare dell’Istria e del Quarnaro, con Parenzo, Santa Domenica di Visinada, Beram, Pisino, Pola, Albona, Fiume, Lipa e Kampor. Nord in alto.",
   bounds:{west:13.5382088,south:44.690395,east:14.8634601,north:45.5669201},
   attribution:"EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2025)",
   licenseUrl:"https://creativecommons.org/licenses/by-nc-sa/4.0/", licenseText:"CC BY-NC-SA 4.0",
   spots:[
-    {id:"istria",label:"Labinci",lon:13.6913889,lat:45.2975,lx:4,ly:27,align:"start",mobile:{lx:4,ly:19,align:"start"}},
+    {id:"istria",label:"Labinci",mapLabels:{it:"Santa Domenica di Visinada",sl:"Labinci",en:"Labinci"},mapLabelLines:{it:["Santa Domenica","di Visinada"]},lon:13.6913889,lat:45.2975,lx:4,ly:27,align:"start",mobile:{lx:4,ly:19,align:"start"}},
     {id:"parenzo",label:"Parenzo / Poreč",lon:13.59511,lat:45.225674,lx:4,ly:56,align:"start",mobile:{lx:96,ly:19,align:"end"}},
     {id:"pisino",label:"Pisino",lon:13.93945,lat:45.23917,lx:22,ly:46,align:"end",mobile:{lx:4,ly:31,align:"start"}},
     {id:"beram",label:"Beram / Vermo",lon:13.89972,lat:45.25167,lx:34,ly:34,align:"start",mobile:{lx:50,ly:31,align:"center"}},
     {id:"pedena",label:"Pedena",lon:14.05,lat:45.2,lx:58,ly:37,align:"start",mobile:{lx:96,ly:55,align:"end"}},
     {id:"albona",label:"Albona",lon:14.11972,lat:45.095,lx:52,ly:58,align:"start",mobile:{lx:4,ly:55,align:"start"}},
     {id:"pola",label:"Pola",lon:13.84806,lat:44.86833,lx:15,ly:87,align:"end",mobile:{lx:4,ly:79,align:"start"}},
-    {id:"lipa",label:"Lipa · museo",lon:14.30432,lat:45.46647,lx:63,ly:8,align:"start",manifestId:"lipa-memorial",mobile:{lx:4,ly:7,align:"start"}},
+    {id:"lipa",label:"Lipa · museo",mapLabels:{it:"Lippa",sl:"Lipa",en:"Lipa"},lon:14.30432,lat:45.46647,lx:63,ly:8,align:"start",manifestId:"lipa-memorial",mobile:{lx:4,ly:7,align:"start"}},
     {id:"fiume",label:"Fiume",lon:14.44241,lat:45.32673,lx:77,ly:23,align:"start",mobile:{lx:96,ly:43,align:"end"}},
-    {id:"arbe",label:"Kampor",lon:14.71028,lat:44.79222,lx:95,ly:93,align:"end",mobile:{lx:96,ly:91,align:"end"}}
+    {id:"arbe",label:"Kampor",lon:14.71028,lat:44.79222,lx:95,ly:93,align:"end",mobile:{lx:96,ly:91,align:"end"}},
+    {id:"seiane",label:"Seiane / Žejane",mapLabels:{it:"Seiane",sl:"Žejane",en:"Žejane"},lon:14.19528,lat:45.43944,lx:49,ly:14,align:"center",mobile:{lx:96,ly:7,align:"end"}},
+    {id:"susgnevizza",label:"Susgnevizza / Šušnjevica",mapLabels:{it:"Susgnevizza",sl:"Šušnjevica",en:"Šušnjevica"},lon:14.146111,lat:45.248056,lx:51,ly:46,align:"center",mobile:{lx:4,ly:67,align:"start"}},
+    {id:"gimino",label:"Gimino / Žminj",mapLabels:{it:"Gimino",sl:"Žminj",en:"Žminj"},lon:13.90868,lat:45.14391,lx:29,ly:54,align:"center",mobile:{lx:50,ly:49,align:"center"}},
+    {id:"bergodaz",label:"Bergodaz / Brgudac",mapLabels:{it:"Bergodaz",sl:"Brgudac",en:"Brgudac"},lon:14.14258,lat:45.38086,lx:64,ly:21,align:"center",mobile:{lx:70,ly:31,align:"center"}}
   ]
 };
 
@@ -203,12 +211,19 @@ function showMapDetail(id) {
     escapeText(detail.caption) + '</figcaption></figure>';
 }
 
-// Keep long bilingual names in the index and accessible label. The map uses the
-// local form when the pair would cover a neighbouring point.
+// The compact marker names leave room for nearby towns. The index, place
+// panel and accessible labels keep both names in the English edition.
 function mapPlaceLabel(label) {
   const full = window.atlasEdition?.t(label) || label;
-  const compact = document.documentElement.lang === "en" && full.length > 18 ? full.split(" / ")[0] : full;
+  const compact = document.documentElement.lang === "en" ? full.split(" / ")[0] : full;
   return '<span translate="no" class="map-label-copy">' + escapeText(compact) + '</span>';
+}
+
+function mapSpotLabel(spot) {
+  const short = spot.mapLabels?.[document.documentElement.lang];
+  if (!short) return mapPlaceLabel(spot.label);
+  const lines = spot.mapLabelLines?.[document.documentElement.lang] || [short];
+  return '<span translate="no" class="map-label-copy">' + lines.map(escapeText).join("<br>") + '</span>';
 }
 
 function satelliteLabels(focus) {
@@ -225,7 +240,7 @@ function satelliteLabels(focus) {
     return '<span class="map-dot" aria-hidden="true" style="left:' + point.x + '%;top:' + point.y + '%"></span>' +
     '<a class="map-place-name align-' + label.align + (focus === spot.id ? ' is-selected' : '') +
     '" style="left:' + label.lx + '%;top:' + label.ly + '%;min-height:' + (narrow ? '24px' : '38px') + '" href="#luoghi/' + spot.id +
-    '" aria-label="' + escapeText(spot.ariaLabel || places[spot.id]?.name || storyPlaces[spot.id]?.label || spot.label) + '">' + mapPlaceLabel(spot.label) + '</a>';
+    '" aria-label="' + escapeText(spot.ariaLabel || places[spot.id]?.name || storyPlaces[spot.id]?.label || spot.label) + '">' + mapSpotLabel(spot) + '</a>';
   }).join("");
   return '<svg class="map-leaders" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">' +
     lines + '</svg>' + names;

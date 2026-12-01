@@ -178,6 +178,7 @@
         "giuseppina-martinuzzi"
       ],
       "timeline": {
+        "sortDate": "1921-03-02",
         "before": "frontierTrial",
         "era": "fascismo",
         "when": {
@@ -270,7 +271,7 @@
         "trieste"
       ],
       "era": "grandeGuerra",
-      "when": "1894–1933 · Trieste, Albona / Vinež, Torino e Chicago",
+      "when": "1894–1933",
       "title": {
         "it": "Giovanni Pippan, sindacalista ad Albona",
         "en": "Giovanni Pippan, a Union Organizer in Albona",
@@ -374,7 +375,12 @@
           "https://hrcak.srce.hr/file/371290#page=1",
           "https://hrcak.srce.hr/file/371939#page=175"
         ]
-      ]
+      ],
+      "place": {
+        "it": "Trieste, Albona, Vines, Torino e Chicago",
+        "en": "Trieste, Labin / Albona, Vinež / Vines, Turin and Chicago",
+        "sl": "Trst, Labin, Vinež, Torino in Chicago"
+      }
     }
   ]
 }

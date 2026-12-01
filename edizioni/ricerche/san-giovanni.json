@@ -1,0 +1,908 @@
+{
+  "id": "san-giovanni",
+  "title": {
+    "it": "Vita, lavoro e parola nelle strutture psichiatriche di frontiera",
+    "sl": "Življenje, delo in glas v obmejnih psihiatričnih ustanovah",
+    "en": "Life, work and voice in borderland psychiatric institutions"
+  },
+  "intro": {
+    "it": "Che cosa cambiava, per chi viveva in ospedale, quando una porta si apriva? A Gorizia i ricoverati discussero dei reparti nelle assemblee e sulle pagine del giornale Il Picchio. A Trieste chi lavorava per l’ospedale organizzò una cooperativa. Nel 1973 un grande cavallo azzurro costruito nel laboratorio di San Giovanni attraversò la città.",
+    "en": "What changed for a patient when a hospital door opened? In Gorizia, residents discussed ward life at assemblies and in the newspaper Il Picchio. In Trieste, hospital workers formed a cooperative. In 1973 a large blue horse built in the San Giovanni workshop made its way into the city.",
+    "sl": "Kaj se je za človeka v bolnišnici spremenilo, ko so se odprla vrata? V Gorici so o življenju na oddelkih razpravljali na zborih in v časopisu Il Picchio. V Trstu so ljudje, ki so delali za bolnišnico, ustanovili zadrugo. Leta 1973 je velik moder konj, izdelan v delavnici pri Svetem Ivanu, šel skozi mesto."
+  },
+  "image": {
+    "src": "assets/san-giovanni-legge-180-p3491.png",
+    "credit": {
+      "it": "Gazzetta Ufficiale della Repubblica Italiana, n. 133, 16 maggio 1978, p. 3491 (PDF p. 3). Ritaglio della prima pagina dell’atto; riproduzione digitale gratuita e non autentica.",
+      "sl": "Gazzetta Ufficiale della Repubblica Italiana, št. 133, 16. maj 1978, str. 3491 (PDF, str. 3). Izrez prve strani zakona; brezplačna, neuradna digitalna reprodukcija.",
+      "en": "Gazzetta Ufficiale della Repubblica Italiana, no. 133, 16 May 1978, p. 3491 (PDF p. 3). Crop of the act’s first page; free, unofficial digital reproduction."
+    },
+    "alt": {
+      "it": "Pagina 3491 della Gazzetta Ufficiale del 16 maggio 1978: inizia la legge 180 del 1978.",
+      "sl": "Stran 3491 uradnega lista z dne 16. maja 1978: začetek zakona 180 iz leta 1978.",
+      "en": "Page 3491 of the 16 May 1978 Official Gazette, where Law 180 of 1978 begins."
+    },
+    "url": "https://www.gazzettaufficiale.it/eli/gu/1978/05/16/133/sg/pdf#page=3",
+    "license": "Gazzetta Ufficiale · condizioni di riproduzione",
+    "licenseUrl": "https://www.gazzettaufficiale.it/?wpmobileexternal=true",
+    "width": 1080,
+    "height": 1560,
+    "title": {
+      "it": "La prima pagina della legge 180",
+      "en": "The first page of Law 180",
+      "sl": "Prva stran zakona št. 180"
+    },
+    "creator": "Gazzetta Ufficiale della Repubblica Italiana"
+  },
+  "chapters": [
+    {
+      "id": "giornale-e-assemblee-gorizia",
+      "placeId": "gorizia",
+      "years": "1933–1968",
+      "title": {
+        "it": "Il giornale e le assemblee nei reparti di Gorizia",
+        "sl": "Časopis in zbori na oddelkih v Gorici",
+        "en": "A newspaper and assemblies inside Gorizia’s wards"
+      },
+      "paragraphs": [
+        {
+          "it": "L’ospedale psichiatrico di Gorizia aprì il 17 luglio 1933. Dopo la guerra la sua posizione di confine pesò anche sulle possibilità di lasciare l’istituto. L’Archivio Basaglia stima circa 550 ricoverati, tra cui circa 150 persone di nazionalità jugoslava che, secondo la sua ricostruzione, rimasero in Italia come conseguenza delle riparazioni di guerra e non potevano essere trasferite. La fonte non le identifica come slovene né ne fornisce i nomi: nazionalità jugoslava e appartenenza slovena non sono la stessa cosa.",
+          "sl": "Psihiatrična bolnišnica v Gorici je odprla vrata 17. julija 1933. Po vojni je zaradi obmejne lege postalo težje tudi zapuščati ustanovo. Po oceni Arhiva Basaglia je bilo v njej približno 550 ljudi, med njimi okoli 150 jugoslovanskih državljanov, ki naj bi po tej rekonstrukciji ostali v Italiji zaradi povojnih reparacij in jih ni bilo mogoče premestiti. Vir jih ne označi kot Slovence in ne navede njihovih imen: jugoslovansko državljanstvo ni isto kot slovenska narodna pripadnost.",
+          "en": "The Gorizia psychiatric hospital opened on 17 July 1933. After the war, its border location also affected residents’ ability to leave. Archivio Basaglia estimates about 550 residents, including around 150 Yugoslav nationals who, in its account, remained in Italy as a consequence of postwar reparations and could not be transferred. The source does not identify them as Slovene or give their names: Yugoslav nationality and Slovene identity are not the same thing."
+        },
+        {
+          "it": "Con l’arrivo di Franco Basaglia alla direzione nel 1961, l’équipe avviò cambiamenti nei reparti e nei rapporti con l’esterno. Il periodico dei ricoverati Il Picchio nacque nel 1962: il primo numero invita uomini e donne a scrivere articoli, critiche e suggerimenti per migliorare la vita comune. Nell’ottobre 1964 fu avviata una comunità terapeutica in un reparto maschile: comprendeva 53 persone su circa 600 ricoverati. La ricerca di Marica Setaro mostra che esperienze e condizioni variavano da reparto a reparto; il cambiamento non rese subito aperto l’intero ospedale.",
+          "sl": "Ko je leta 1961 vodenje prevzel Franco Basaglia, je ekipa začela spreminjati življenje na oddelkih in stike z zunanjostjo. Časopis hospitaliziranih Il Picchio je izšel leta 1962; prva številka je moške in ženske povabila k pisanju člankov, kritik in predlogov za izboljšanje skupnega življenja. Oktobra 1964 so v moškem oddelku ustanovili terapevtsko skupnost, v katero je bilo vključenih 53 od približno 600 hospitaliziranih. Raziskava Marice Setaro kaže, da so se izkušnje in razmere med oddelki razlikovale; spremembe niso takoj odprle celotne bolnišnice.",
+          "en": "When Franco Basaglia became director in 1961, his team began changing ward life and contact with the outside. The residents’ periodical Il Picchio began in 1962; its first issue invited men and women to submit articles, criticism and suggestions for improving shared life. In October 1964 a therapeutic community began in a men’s ward, involving 53 of about 600 residents. Marica Setaro’s research shows that conditions and experiences varied by ward; change did not make the whole hospital open at once."
+        },
+        {
+          "it": "Il giornale conserva anche una testimonianza delle donne del reparto D: nel 1965 scrissero che il lavoro era pagato poco e che il reparto restava chiuso, con accompagnamento ovunque. Le assemblee affrontavano questioni quotidiane e diritti, ma i verbali non sono conservati nell’archivio storico dell’ospedale; Setaro segnala che probabilmente sono andati perduti. Perciò il giornale è una traccia preziosa, ma parziale: registra la richiesta di essere ascoltate e la distanza tra le aperture dichiarate e la vita concreta nei reparti.",
+          "sl": "Časopis ohranja tudi pričevanje žensk z oddelka D: leta 1965 so zapisale, da je bilo njihovo delo slabo plačano in da je oddelek ostal zaprt; povsod jih je spremljalo osebje. Na zborih so razpravljali o vsakdanjem življenju in pravicah, vendar zapisnikov v zgodovinskem arhivu bolnišnice ni. Setaro navaja, da so se verjetno izgubili. Časopis je zato dragocena, vendar nepopolna sled: kaže zahtevo po glasu in razkorak med razglašenim odpiranjem ter vsakdanom na oddelkih.",
+          "en": "The journal also preserves testimony from women in ward D: in 1965 they wrote that their work was poorly paid and the ward remained closed, with staff accompanying them everywhere. Assemblies addressed daily conditions and rights, but no minutes survive in the hospital’s historical archive; Setaro says they were probably lost. The journal is therefore valuable but partial evidence. It records a demand to be heard and the gap between declared reforms and life inside the wards."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ospedale psichiatrico di Gorizia",
+          "url": "https://siusa-archivi.cultura.gov.it/cgi-bin/pagina.pl?Chiave=371&RicProgetto=carte&TipoPag=prodente",
+          "by": {
+            "it": "SIUSA · Sistema informativo unificato per le soprintendenze archivistiche",
+            "sl": "SIUSA · enotni informacijski sistem za arhivske nadzorne službe",
+            "en": "SIUSA · Unified Information System for Archival Superintendencies"
+          },
+          "date": {
+            "it": "Scheda archivistica",
+            "sl": "Arhivski opis",
+            "en": "Archival description"
+          },
+          "detail": {
+            "it": "La scheda colloca l’apertura dell’ospedale il 17 luglio 1933, descrive il complesso e l’archivio e ricostruisce la direzione di Basaglia e la trasformazione istituzionale. È una descrizione archivistica, non un registro nominativo dei ricoverati.",
+            "sl": "Opis navaja, da je bila bolnišnica odprta 17. julija 1933, ter predstavlja kompleks, arhivsko gradivo, Basaglievo vodenje in institucionalne spremembe. Ne gre za seznam hospitaliziranih oseb.",
+            "en": "The description dates the hospital’s opening to 17 July 1933 and outlines the complex, its archive, Basaglia’s directorship and institutional change. It is an archival description, not a named register of residents."
+          }
+        },
+        {
+          "title": "Biografie · Archivio Basaglia",
+          "url": "https://www.archiviobasaglia.org/it/biografie/",
+          "by": {
+            "it": "Archivio Basaglia",
+            "sl": "Arhiv Basaglia",
+            "en": "Archivio Basaglia"
+          },
+          "date": {
+            "it": "Ricostruzione storica online",
+            "sl": "Spletna zgodovinska rekonstrukcija",
+            "en": "Online historical account"
+          },
+          "detail": {
+            "it": "La pagina stima circa 550 ricoverati nel dopoguerra e circa 150 con nazionalità jugoslava, rimasti in Italia nel quadro delle riparazioni e descritti come inamovibili. La stima e la formulazione sono attribuite alla pagina; non viene fornita una lista di nomi o lingue.",
+            "sl": "Stran ocenjuje, da je bilo po vojni hospitaliziranih približno 550 ljudi, okoli 150 z jugoslovanskim državljanstvom pa naj bi zaradi reparacij ostalo v Italiji in jih ni bilo mogoče premestiti. Ocena in razlaga sta pripisani tej strani; seznam imen ali jezikov ni objavljen.",
+            "en": "The page estimates around 550 residents after the war, including about 150 Yugoslav nationals who remained in Italy in connection with reparations and were described as immovable. Both the estimate and the wording are attributed to the page; it provides no list of names or languages."
+          }
+        },
+        {
+          "title": "Il Picchio · Organo dei degenti dell’Ospedale Psich. Provinciale · Anno I, numero 1",
+          "url": "https://www.istitutogiuliano.it/pubblicazioni/QUADERNETTO/Quadernetto_Giuliano_2017.pdf#page=16",
+          "by": {
+            "it": "Redazione de Il Picchio · riproduzione nell’Istituto Giuliano",
+            "sl": "Uredništvo Il Picchio · reprodukcija v Istituto Giuliano",
+            "en": "Il Picchio editorial board · reproduction by Istituto Giuliano"
+          },
+          "date": {
+            "it": "7 agosto 1962 (data stampata nel numero; repertorio: 1 agosto)",
+            "sl": "7. avgust 1962 (datum na številki; seznam navaja 1. avgust)",
+            "en": "7 August 1962 (date printed in the issue; catalogue lists 1 August)"
+          },
+          "detail": {
+            "it": "PDF p. 16; la riproduzione reca la paginazione interna 14. Il numero si intitola Il Picchio e invita i ricoverati, uomini e donne, a scrivere anche critiche e suggerimenti. La scheda bibliografica nello stesso PDF dà il 1 agosto, mentre la testata del facsimile reca 7 agosto: la discrepanza resta esplicita.",
+            "sl": "PDF, str. 16; reprodukcija ima notranjo številko strani 14. Številka Il Picchio hospitalizirane, moške in ženske, povabi k pisanju kritik in predlogov. Bibliografski seznam v istem PDF-ju navaja 1. avgust, glava faksimila pa 7. avgust; razlika ostaja navedena.",
+            "en": "PDF p. 16; the reproduction bears internal page number 14. The issue is titled Il Picchio and invites residents, women and men, to submit criticism and suggestions as well as articles. The PDF’s bibliographic list says 1 August, while the facsimile masthead says 7 August; the discrepancy is retained."
+          }
+        },
+        {
+          "title": "The Gorizia experiment: The genesis of therapeutic practices in Basaglia’s psychiatric community (1962–68)",
+          "url": "https://uplopen.com/chapters/686/files/e86f83e0-2de8-4f54-8e9f-4a142d7e449b.pdf#page=2",
+          "by": {
+            "it": "Marica Setaro",
+            "sl": "Marica Setaro",
+            "en": "Marica Setaro"
+          },
+          "date": {
+            "it": "2024",
+            "sl": "2024",
+            "en": "2024"
+          },
+          "detail": {
+            "it": "Capitolo in Doing Psychiatry in Postwar Europe, pp. 70–75: ricostruisce la comunità del 1964, le differenze tra reparti, le donne del reparto D nel numero 38–39 de Il Picchio (1965), p. 19, le assemblee del 1966 e l’assenza dei relativi verbali nell’archivio ospedaliero.",
+            "sl": "Poglavje v knjigi Doing Psychiatry in Postwar Europe, str. 70–75: obravnava skupnost iz leta 1964, razlike med oddelki, pričevanje žensk z oddelka D v številki 38–39 časopisa Il Picchio (1965), str. 19, zbore leta 1966 in manjkajoče zapisnike v bolnišničnem arhivu.",
+            "en": "Chapter in Doing Psychiatry in Postwar Europe, pp. 70–75: it discusses the 1964 community, differences among wards, women in ward D in Il Picchio issue 38–39 (1965), p. 19, the 1966 assemblies and the absence of their minutes in the hospital archive."
+          }
+        }
+      ],
+      "people": []
+    },
+    {
+      "id": "lavoro-e-cooperativa-trieste",
+      "placeId": "trieste",
+      "years": "1908–1973",
+      "title": {
+        "it": "Dal lavoro imposto alla cooperativa a Trieste",
+        "sl": "Od dela v bolnišnici do zadruge v Trstu",
+        "en": "From hospital work crews to a cooperative in Trieste"
+      },
+      "paragraphs": [
+        {
+          "it": "L’ospedale psichiatrico provinciale di Trieste entrò in funzione nel 1908. La Cooperativa Lavoratori Uniti (CLU) ricorda che le squadre dei ricoverati svolgevano pulizie, cucina, lavanderia, agricoltura, allevamento, riparazioni e lavori di manutenzione; secondo la memoria della cooperativa, quel lavoro non era retribuito né protetto. Negli anni Sessanta le squadre iniziarono a organizzarsi collettivamente. La ricostruzione della CLU è una fonte istituzionale sulla propria storia e sulle rivendicazioni dei lavoratori.",
+          "sl": "Deželna psihiatrična bolnišnica v Trstu je začela delovati leta 1908. Zadruga Cooperativa Lavoratori Uniti (CLU) se spominja, da so delovne skupine hospitaliziranih opravljale čiščenje, kuhanje, pranje, kmetijska dela, skrb za živali, popravila in vzdrževanje; po zadružnem pričevanju za to delo niso prejemale plačila in niso bile zavarovane. V šestdesetih letih so se skupine začele organizirati. Zgodovinski prikaz CLU je institucionalni vir o lastni zgodovini in zahtevah delavcev.",
+          "en": "Trieste’s provincial psychiatric hospital began operating in 1908. The Cooperativa Lavoratori Uniti (CLU) recalls that residents’ work crews handled cleaning, cooking, laundry, agriculture, animal care, repairs and maintenance; in the cooperative’s account, this work was unpaid and unprotected. In the 1960s, the crews began organising collectively. CLU’s retrospective is an institutional source on its own history and the workers’ demands."
+        },
+        {
+          "it": "Danilo Sedmak, psicologo nato a Križ (Santa Croce) vicino a Trieste, sostenne le richieste di protezioni per chi lavorava nei reparti. La CLU lo ricorda come volontario dal 1964; la biografia slovena registra invece l’assunzione all’ospedale tra il 1968 e il 1979. Le due date descrivono ruoli diversi e vanno mantenute distinte. La sua presenza offre un legame documentato con la comunità slovena locale, non una prova che tutti i lavoratori o i ricoverati fossero sloveni.",
+          "sl": "Psiholog Danilo Sedmak, rojen v Križu pri Trstu, je podpiral zahteve po zaščitni opremi za ljudi, ki so delali na oddelkih. CLU ga navaja kot prostovoljca od leta 1964; slovenski biografski zapis pa beleži njegovo zaposlitev v bolnišnici med letoma 1968 in 1979. Datuma označujeta različni vlogi, zato ju je treba ločiti. Njegova pot dokumentira povezavo z lokalno slovensko skupnostjo, ne dokazuje pa, da so bili vsi delavci ali hospitalizirani Slovenci.",
+          "en": "Danilo Sedmak, a psychologist born in Križ (Santa Croce) near Trieste, supported workers’ requests for protective equipment. CLU remembers him as a volunteer from 1964; the Slovene biographical dictionary records his hospital employment from 1968 to 1979. These dates describe different roles and should remain distinct. His story documents a connection with the local Slovene community; it does not show that all workers or residents were Slovene."
+        },
+        {
+          "it": "Due assemblee, il 29 febbraio e il 10 marzo 1972, scelsero la cooperativa come forma per rivendicare salario, assicurazione e inserimento sociale. Dopo la firma dell’atto il 3 maggio, il tribunale respinse il primo riconoscimento; la CLU fu ricostituita il 16 dicembre con operatori e alcuni ricoverati indicati come volontari. Nell’archivio della cooperativa figurano il primo contratto provinciale del 1973 e una lettera del 13 novembre con cui i lavoratori protestavano e si astenevano dal lavoro. La cooperativa aprì una strada, ma le fonti mostrano che la disputa su paga e condizioni proseguì.",
+          "sl": "Na zborih 29. februarja in 10. marca 1972 so se odločili za zadrugo, ki naj bi uveljavljala plačilo, zavarovanje in vključevanje v družbo. Po podpisu ustanovitvene listine 3. maja je sodišče prvo priznanje zavrnilo; CLU je bila 16. decembra ustanovljena znova, skupaj z zaposlenimi in nekaterimi hospitaliziranimi, ki so bili označeni kot prostovoljci. V zadružnem arhivu sta navedena prva deželna pogodba iz leta 1973 in pismo z dne 13. novembra, v katerem so delavci protestirali in prekinili delo. Zadruga je odprla novo pot, vendar viri kažejo, da so se spori o plačilu in razmerah nadaljevali.",
+          "en": "Assemblies on 29 February and 10 March 1972 chose a cooperative as a way to demand wages, insurance and social inclusion. After the founding act was signed on 3 May, the court rejected the first application for recognition; CLU was reconstituted on 16 December with staff and some residents designated as volunteers. The cooperative’s archive lists its first provincial contract in 1973 and a letter dated 13 November in which workers protested and stopped work. The cooperative opened a new route, but the records show that disputes over pay and conditions continued."
+        }
+      ],
+      "sources": [
+        {
+          "title": "La cooperativa",
+          "url": "https://www.clufbasaglia.it/cooperativa/",
+          "by": {
+            "it": "Cooperativa Lavoratori Uniti Franco Basaglia",
+            "sl": "Cooperativa Lavoratori Uniti Franco Basaglia",
+            "en": "Cooperativa Lavoratori Uniti Franco Basaglia"
+          },
+          "date": {
+            "it": "Ricostruzione storica della cooperativa",
+            "sl": "Zgodovinski prikaz zadruge",
+            "en": "Cooperative history"
+          },
+          "detail": {
+            "it": "La pagina ripercorre il lavoro dei reparti, la nascita della CLU e le date delle assemblee del 1972, le successive difficoltà legali e la ricostituzione della cooperativa. Si tratta della memoria istituzionale della CLU.",
+            "sl": "Stran opisuje delo na oddelkih, ustanovitev CLU, zbore leta 1972, poznejše pravne ovire in ponovno ustanovitev zadruge. Gre za institucionalni spomin CLU.",
+            "en": "The page recounts ward work, CLU’s formation, the 1972 assemblies, later legal obstacles and the cooperative’s reconstitution. It is CLU’s institutional account."
+          }
+        },
+        {
+          "title": "Verbale assemblea nascita della cooperativa",
+          "url": "https://www.clufbasaglia.it/wp-content/uploads/2026/06/Verbale-assemblea-nascita-della-cooperativa.pdf",
+          "by": {
+            "it": "Cooperativa Lavoratori Uniti Franco Basaglia",
+            "sl": "Cooperativa Lavoratori Uniti Franco Basaglia",
+            "en": "Cooperativa Lavoratori Uniti Franco Basaglia"
+          },
+          "date": {
+            "it": "1972 · scansione di una pagina",
+            "sl": "1972 · enostranski sken",
+            "en": "1972 · one-page scan"
+          },
+          "detail": {
+            "it": "Verbale riprodotto come scansione di una pagina nell’archivio di documenti storici della CLU. Il testo non è disponibile come trascrizione ricercabile; perciò date e contenuti sono qui attribuiti alla ricostruzione storica della cooperativa.",
+            "sl": "Zapisnik je v arhivu zgodovinskih dokumentov CLU objavljen kot enostranski sken. Besedilo ni na voljo kot iskalni prepis, zato so datumi in vsebina povzeti po zgodovinskem prikazu zadruge.",
+            "en": "The CLU historical-documents archive reproduces this minute as a one-page scan. No searchable transcription is provided, so dates and content here are attributed to the cooperative’s historical account."
+          }
+        },
+        {
+          "title": "Documenti storici",
+          "url": "https://www.clufbasaglia.it/documenti-storici/",
+          "by": {
+            "it": "Cooperativa Lavoratori Uniti Franco Basaglia",
+            "sl": "Cooperativa Lavoratori Uniti Franco Basaglia",
+            "en": "Cooperativa Lavoratori Uniti Franco Basaglia"
+          },
+          "date": {
+            "it": "Repertorio archivistico online",
+            "sl": "Spletni arhivski seznam",
+            "en": "Online archival list"
+          },
+          "detail": {
+            "it": "Il repertorio elenca il verbale della nascita, la risoluzione provinciale del 27 settembre 1973 sul primo appalto e la lettera di protesta dei lavoratori del 13 novembre 1973. I titoli attestano l’esistenza dei documenti; la lettera non è qui citata come trascrizione integrale.",
+            "sl": "Seznam navaja zapisnik o ustanovitvi, deželni sklep z dne 27. septembra 1973 o prvem naročilu in protestno pismo delavcev z dne 13. novembra 1973. Naslovi potrjujejo obstoj dokumentov; pisma ne navajamo kot celoten prepis.",
+            "en": "The list includes the founding assembly minute, the 27 September 1973 provincial resolution on the first contract and workers’ protest letter of 13 November 1973. The entries establish that the documents exist; the letter is not presented here as a full transcription."
+          }
+        },
+        {
+          "title": "Danilo Sedmak",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi931380/",
+          "by": {
+            "it": "Slovenska biografija",
+            "sl": "Slovenska biografija",
+            "en": "Slovenska biografija"
+          },
+          "date": {
+            "it": "Voce biografica",
+            "sl": "Biografski zapis",
+            "en": "Biographical entry"
+          },
+          "detail": {
+            "it": "La voce documenta la nascita a Križ presso Trieste, la formazione, l’impiego nell’ospedale triestino dal 1968 al 1979, il servizio psicologico per i giovani sloveni e i suoi scritti in sloveno sulla psichiatria locale.",
+            "sl": "Zapis navaja rojstvo v Križu pri Trstu, izobraževanje, zaposlitev v tržaški bolnišnici med letoma 1968 in 1979, psihološko službo za slovensko mladino ter njegova slovenska besedila o lokalni psihiatriji.",
+            "en": "The entry documents his birth in Križ near Trieste, education, employment at the Trieste hospital from 1968 to 1979, psychological services for Slovene youth and his Slovene-language writing on local psychiatry."
+          }
+        }
+      ],
+      "people": [
+        "danilo-sedmak"
+      ]
+    },
+    {
+      "id": "marco-cavallo-trieste",
+      "placeId": "trieste",
+      "years": "1972–1973",
+      "title": {
+        "it": "Marco Cavallo: una storia fatta in comune",
+        "sl": "Marco Cavallo: zgodba, ki je nastala skupaj",
+        "en": "Marco Cavallo: a story made together"
+      },
+      "paragraphs": [
+        {
+          "it": "Nel 1972 Giuliano Scabia fu invitato a lavorare con i ricoverati dell’ospedale psichiatrico di Trieste. Con il pittore e scultore Vittorio Basaglia propose grandi figure di cartapesta costruite insieme; il Laboratorio P e i giornali murali portarono il lavoro nei reparti. Il progetto non partì da una sceneggiatura chiusa: disegni, incontri e proposte dei partecipanti ne cambiarono la direzione.",
+          "sl": "V psihiatrični bolnišnici v Trstu je leta 1972 sodeloval pesnik in dramatik Giuliano Scabia. S slikarjem in kiparjem Vittoriom Basaglio je predlagal velike figure iz kaširanega papirja, ki bi jih izdelovali skupaj; Laboratorij P in stenski časopisi so delavnico povezali z oddelki. Projekt ni izhajal iz dokončnega scenarija: risbe, srečanja in predlogi sodelujočih so spreminjali njegovo smer.",
+          "en": "In 1972, Giuliano Scabia was invited to work with residents of Trieste’s psychiatric hospital. With painter and sculptor Vittorio Basaglia, he proposed making large papier-mâché figures together; Laboratorio P and ward wall newspapers connected the work to life across the hospital. The project did not begin with a fixed script: drawings, meetings and participants’ proposals shaped its direction."
+        },
+        {
+          "it": "In una piccola assemblea alcuni ricoverati proposero un cavallo, ricordando Marco, l’animale che trasportava la biancheria su un carretto. Quando era stato venduto, una petizione di ricoverati, infermieri e medici aveva evitato che fosse ucciso. Nel racconto del 1973 Scabia chiama il cavallo un “vissuto collettivo”: la figura azzurra restituisce alla memoria un episodio condiviso e il lavoro di chi viveva e lavorava nell’ospedale.",
+          "sl": "Na manjšem zboru so nekateri hospitalizirani predlagali konja in se spomnili živali z imenom Marco, ki je z vozičkom prevažala perilo. Ko so ga prodali, je peticija hospitaliziranih, bolničarjev in zdravnikov preprečila, da bi ga ubili. Scabia v pripovedi iz leta 1973 konja imenuje »skupno doživetje«: modra figura je ohranila spomin na skupni dogodek in delo ljudi v bolnišnici.",
+          "en": "At a small assembly, some residents proposed a horse, recalling Marco, the animal that carried laundry on a cart. After he was sold, a petition by residents, nurses and doctors saved him from being killed. In his 1973 account, Scabia calls the horse a “collective experience”: the blue figure carried a shared memory of people who lived and worked inside the hospital."
+        },
+        {
+          "it": "Il 25 febbraio 1973 il grande cavallo azzurro attraversò Trieste in una processione con ricoverati, medici, infermieri, cittadini e studenti; i manifesti dipinti al laboratorio invitavano la città a partecipare. Scabia descrisse la giornata come un momento della lotta, non come la sua conclusione. Marco Cavallo rese visibile una rivendicazione di libertà e presenza pubblica, ma non fu l’atto amministrativo che chiuse gli ospedali psichiatrici.",
+          "sl": "Modri konj je 25. februarja 1973 v sprevodu prečkal Trst. Spremljali so ga hospitalizirani, zdravniki, bolničarji, meščani in študenti; ročno poslikani plakati iz delavnice so vabili k udeležbi. Scabia je dogodek opisal kot trenutek boja, ne kot njegov konec. Marco Cavallo je javno pokazal zahtevo po svobodi in prisotnosti v mestu, ni pa bil upravni akt, ki bi zaprl psihiatrične bolnišnice.",
+          "en": "On 25 February 1973, the blue horse crossed Trieste in a procession with residents, doctors, nurses, citizens and students; posters painted in the workshop invited the city to join. Scabia described the day as one moment in an ongoing struggle, not its conclusion. Marco Cavallo made a claim for freedom and public presence visible, but it was not the administrative act that closed psychiatric hospitals."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Il gran teatro di Marco Cavallo",
+          "url": "https://sciami.com/scm-content/uploads/sites/7/2017/07/Giuliano-Scabia-Gran-teatro-Marco-Cavallo-Sipario-aprile-1973.pdf#page=1",
+          "by": {
+            "it": "Giuliano Scabia · Sipario, n. 323",
+            "sl": "Giuliano Scabia · Sipario, št. 323",
+            "en": "Giuliano Scabia · Sipario, no. 323"
+          },
+          "date": {
+            "it": "Aprile 1973",
+            "sl": "April 1973",
+            "en": "April 1973"
+          },
+          "detail": {
+            "it": "Testimonianza in prima persona, PDF di tre pagine. La p. 1 documenta la processione del 25 febbraio, il progetto con Vittorio Basaglia e la proposta del cavallo nell’assemblea; le pp. 2–3 descrivono il lavoro collettivo e la costruzione. La riproduzione reca l’indicazione © tutti i diritti riservati.",
+            "sl": "Prvoosebno pričevanje v tristranskem PDF-ju. Stran 1 opisuje sprevod 25. februarja, projekt z Vittoriom Basaglio in predlog konja na zboru; strani 2–3 opisujeta skupno delo in izdelavo. Reprodukcija navaja, da so vse pravice pridržane.",
+            "en": "First-person account in a three-page PDF. Page 1 documents the 25 February procession, the project with Vittorio Basaglia and the assembly’s horse proposal; pages 2–3 describe the collective work and making process. The reproduction states that all rights are reserved."
+          }
+        },
+        {
+          "title": "Marco Cavallo arriva in città",
+          "url": "https://cartedalegare.cultura.gov.it/dettagli-notizia?cHash=ff4d931eafc5db7b1ac802b2fd32b362&navId=182&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=821",
+          "by": {
+            "it": "Ministero della cultura · Carte da legare",
+            "sl": "Ministrstvo za kulturo · Carte da legare",
+            "en": "Italian Ministry of Culture · Carte da legare"
+          },
+          "date": {
+            "it": "Scheda di approfondimento archivistico",
+            "sl": "Arhivski pregled",
+            "en": "Archival feature"
+          },
+          "detail": {
+            "it": "La scheda descrive il Laboratorio P, gli oggetti costruiti con i ricoverati, i testi collocati nel ventre del cavallo e la processione pubblica. È una ricostruzione istituzionale del Ministero della cultura.",
+            "sl": "Prispevek predstavlja Laboratorij P, predmete, izdelane s hospitaliziranimi, zapise v konjevem trebuhu in javni sprevod. Gre za prikaz Ministrstva za kulturo.",
+            "en": "The feature describes Laboratorio P, objects made with residents, texts placed inside the horse and the public procession. It is an account by the Ministry of Culture."
+          }
+        }
+      ],
+      "people": [
+        "giuliano-scabia",
+        "vittorio-basaglia"
+      ]
+    },
+    {
+      "id": "diritti-e-leggi",
+      "placeId": "trieste",
+      "years": "1968–1978",
+      "title": {
+        "it": "Diritti scritti e trasformazioni incompiute",
+        "sl": "Zapisane pravice in nedokončane spremembe",
+        "en": "Rights in law and change still under way"
+      },
+      "paragraphs": [
+        {
+          "it": "La legge 431 del 1968 introdusse una via di ricovero volontario accanto alle procedure di ricovero d’autorità. Fu un passaggio legislativo rilevante, ma non abolì gli ospedali psichiatrici. A Gorizia, le assemblee e Il Picchio mostrano che la possibilità di discutere e chiedere cambiamenti coesisteva con reparti chiusi e con ostacoli alle dimissioni. Le norme nazionali e la vita concreta negli istituti non cambiarono nello stesso momento.",
+          "sl": "Zakon 431 iz leta 1968 je poleg prisilnega sprejema uvedel tudi možnost prostovoljne hospitalizacije. Šlo je za pomembno pravno spremembo, vendar psihiatričnih bolnišnic ni odpravil. V Gorici časopis Il Picchio in zbori kažejo, da so se možnost razprave in zahteve po spremembah prepletale z zaprtimi oddelki in ovirami pri odpustu. Državni predpisi in vsakdanje življenje v ustanovah se niso spremenili hkrati.",
+          "en": "Law 431 of 1968 introduced a route for voluntary admission alongside authority-ordered admissions. It was a significant legal change, but it did not abolish psychiatric hospitals. At Gorizia, Il Picchio and the assemblies show that discussion and demands for change coexisted with closed wards and barriers to discharge. National legislation and daily life inside institutions did not change at the same time."
+        },
+        {
+          "it": "La legge 180 del 13 maggio 1978 rese il trattamento volontario la regola e stabilì che i trattamenti obbligatori dovessero rispettare dignità, diritti civili e politici, comunicazione e partecipazione della persona. L’articolo 11 abrogò disposizioni centrali della legge manicomiale del 1904 e regolò il passaggio al nuovo quadro sanitario. La formulazione dei diritti offre un criterio per leggere le rivendicazioni precedenti, dal lavoro pagato e sicuro alle assemblee e alla possibilità di essere ascoltati.",
+          "sl": "Zakon 180 z dne 13. maja 1978 je določil prostovoljno zdravljenje kot pravilo; obvezni ukrepi so morali spoštovati dostojanstvo, državljanske in politične pravice, komuniciranje ter sodelovanje osebe. 11. člen je razveljavil ključne določbe zakona o psihiatričnih ustanovah iz leta 1904 in uredil prehod v nov zdravstveni okvir. Zapisane pravice omogočajo razumevanje prejšnjih zahtev: za plačano in varno delo, zbore in možnost, da so ljudje slišani.",
+          "en": "Law 180 of 13 May 1978 made voluntary treatment the rule and required compulsory measures to respect dignity, civil and political rights, communication and participation. Article 11 repealed central provisions of the 1904 asylum law and set out the transition to the new health framework. Its rights language offers a way to read earlier demands for paid and safe work, assemblies and a chance to be heard."
+        },
+        {
+          "it": "La legge 833 del dicembre 1978 istituì il Servizio sanitario nazionale e proseguì l’attuazione del nuovo ordinamento. La cronologia non cancella le differenze locali: Gorizia aveva sperimentato giornale e assemblee negli anni Sessanta; a Trieste la cooperativa e Marco Cavallo resero pubbliche altre forme di partecipazione nei primi anni Settanta. Le fonti documentano conquiste e conflitti, non una liberazione uniforme né una chiusura immediata di ogni struttura il giorno della legge.",
+          "sl": "Zakon 833 iz decembra 1978 je ustanovil državno zdravstveno službo in nadaljeval uveljavljanje nove ureditve. Časovnica ne izbriše krajevnih razlik: v Gorici so časopis in zbori zaznamovali šestdeseta leta, v Trstu pa sta zadruga in Marco Cavallo v začetku sedemdesetih javno pokazala druge oblike sodelovanja. Viri dokumentirajo pridobitve in spore, ne pa enotne osvoboditve ali takojšnjega zaprtja vseh ustanov na dan sprejetja zakona.",
+          "en": "Law 833 of December 1978 established Italy’s National Health Service and continued implementation of the new framework. The timeline does not erase local differences: Gorizia had experimented with a newspaper and assemblies in the 1960s; in Trieste, the cooperative and Marco Cavallo made other forms of participation public in the early 1970s. The sources document gains and conflict, not a uniform liberation or the immediate closure of every institution on the day the law was passed."
+        }
+      ],
+      "sources": [
+        {
+          "title": "LEGGE 14 febbraio 1904, n. 36. Riguardante disposizioni sui manicomi e sugli alienati.",
+          "url": "https://www.gazzettaufficiale.it/eli/id/1904/02/22/004U0036/sg",
+          "by": {
+            "it": "Repubblica italiana · Gazzetta Ufficiale",
+            "sl": "Republika Italija · Uradni list",
+            "en": "Italian Republic · Official Gazette"
+          },
+          "date": {
+            "it": "Pubblicata il 22 febbraio 1904 · in vigore dall’8 marzo",
+            "sl": "Objavljen 22. februarja 1904 · v veljavi od 8. marca",
+            "en": "Published 22 February 1904 · in force from 8 March"
+          },
+          "detail": {
+            "it": "La scheda ufficiale riporta il titolo storico dell’atto e la data di entrata in vigore. L’articolo 11 della legge 180 del 1978 specifica le disposizioni di questa legge che furono abrogate.",
+            "sl": "Uradni zapis navaja zgodovinski naslov zakona in datum začetka veljavnosti. 11. člen zakona 180 iz leta 1978 določa, katere določbe tega zakona so bile razveljavljene.",
+            "en": "The official record gives the act’s historical title and its effective date. Article 11 of Law 180 of 1978 specifies which provisions of this law were repealed."
+          }
+        },
+        {
+          "title": "LEGGE 18 marzo 1968, n. 431. Provvidenze per l'assistenza psichiatrica.",
+          "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=068U0431&art.dataPubblicazioneGazzetta=1968-04-20&art.flagTipoArticolo=0&art.idArticolo=4&art.idGruppo=0&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
+          "by": {
+            "it": "Repubblica italiana · Gazzetta Ufficiale",
+            "sl": "Republika Italija · Uradni list",
+            "en": "Italian Republic · Official Gazette"
+          },
+          "date": {
+            "it": "20 aprile 1968",
+            "sl": "20. april 1968",
+            "en": "20 April 1968"
+          },
+          "detail": {
+            "it": "Legge Mariotti; l’articolo 4 disciplina il ricovero volontario. Il testo integrale ufficiale permette di distinguere l’apertura di questa via dall’abolizione dell’ospedale psichiatrico, che la legge non dispone.",
+            "sl": "Mariottijev zakon; 4. člen ureja prostovoljni sprejem. Uradno celotno besedilo omogoča razlikovanje med uvedbo te možnosti in odpravo psihiatričnih bolnišnic, ki je zakon ne določa.",
+            "en": "The Mariotti Law; Article 4 regulates voluntary admission. The full official text distinguishes this new route from abolition of psychiatric hospitals, which the law did not order."
+          }
+        },
+        {
+          "title": "LEGGE 13 maggio 1978, n. 180. Accertamenti e trattamenti sanitari volontari e obbligatori.",
+          "url": "https://www.gazzettaufficiale.it/eli/id/1978/05/16/078U0180/sg",
+          "by": {
+            "it": "Repubblica italiana · Gazzetta Ufficiale",
+            "sl": "Republika Italija · Uradni list",
+            "en": "Italian Republic · Official Gazette"
+          },
+          "date": {
+            "it": "Pubblicata il 16 maggio 1978",
+            "sl": "Objavljen 16. maja 1978",
+            "en": "Published 16 May 1978"
+          },
+          "detail": {
+            "it": "Testo ufficiale della legge: art. 1 rende volontari gli accertamenti e i trattamenti come regola e impone di rispettare dignità e diritti nei casi obbligatori; art. 11 abroga disposizioni specificate della legge 36/1904 e regola il passaggio al nuovo ordinamento sanitario.",
+            "sl": "Uradno besedilo zakona: 1. člen določa prostovoljnost pregledov in zdravljenja kot pravilo ter zahteva spoštovanje dostojanstva in pravic pri obveznih ukrepih; 11. člen razveljavi določene določbe zakona 36/1904 in uredi prehod v novo zdravstveno ureditev.",
+            "en": "Official law text: Article 1 makes voluntary assessment and treatment the rule and requires respect for dignity and rights during compulsory measures; Article 11 repeals specified provisions of Law 36/1904 and sets out the transition to the new health framework."
+          }
+        },
+        {
+          "title": "GAZZETTA UFFICIALE DELLA REPUBBLICA ITALIANA, n. 133",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/1978/05/16/133/sg/pdf#page=3",
+          "by": {
+            "it": "Istituto Poligrafico e Zecca dello Stato · Gazzetta Ufficiale",
+            "sl": "Istituto Poligrafico e Zecca dello Stato · Gazzetta Ufficiale",
+            "en": "Istituto Poligrafico e Zecca dello Stato · Gazzetta Ufficiale"
+          },
+          "date": {
+            "it": "16 maggio 1978 · p. 3491, PDF p. 3",
+            "sl": "16. maj 1978 · str. 3491, PDF str. 3",
+            "en": "16 May 1978 · p. 3491, PDF p. 3"
+          },
+          "detail": {
+            "it": "Riproduzione grafica del fascicolo ufficiale, PDF di 24 pagine. A p. 3491 (p. 3 del PDF) inizia la legge 13 maggio 1978, n. 180. Il sito consente la riproduzione dei testi elettronici citando la fonte e dichiarando che la copia è gratuita e non autentica.",
+            "sl": "Grafična reprodukcija uradne številke, PDF s 24 stranmi. Na str. 3491 (str. 3 PDF-ja) se začne zakon 180 z dne 13. maja 1978. Spletna stran dovoljuje reprodukcijo elektronskih besedil ob navedbi vira ter oznaki, da je kopija brezplačna in neuradna.",
+            "en": "Graphic reproduction of the official issue, a 24-page PDF. Law 180 of 13 May 1978 begins on p. 3491 (PDF p. 3). The site permits reproduction of electronic texts when the source is credited and the copy is identified as free and unofficial."
+          }
+        },
+        {
+          "title": "LEGGE 23 dicembre 1978, n. 833. Istituzione del servizio sanitario nazionale.",
+          "url": "https://www.gazzettaufficiale.it/eli/id/1978/12/28/078U0833/sg",
+          "by": {
+            "it": "Repubblica italiana · Gazzetta Ufficiale",
+            "sl": "Republika Italija · Uradni list",
+            "en": "Italian Republic · Official Gazette"
+          },
+          "date": {
+            "it": "28 dicembre 1978",
+            "sl": "28. december 1978",
+            "en": "28 December 1978"
+          },
+          "detail": {
+            "it": "Legge istitutiva del Servizio sanitario nazionale, richiamata come passaggio legislativo successivo nella transizione prevista dall’articolo 11 della legge 180.",
+            "sl": "Zakon o ustanovitvi državne zdravstvene službe, naveden kot naslednji zakonodajni korak v prehodu, ki ga predvideva 11. člen zakona 180.",
+            "en": "The law establishing the National Health Service, cited as the next legislative step in the transition provided for by Article 11 of Law 180."
+          }
+        }
+      ],
+      "people": [],
+      "facsimile": {
+        "src": "assets/san-giovanni-legge-180-p3491.png",
+        "credit": {
+          "it": "Gazzetta Ufficiale della Repubblica Italiana, n. 133, 16 maggio 1978, p. 3491 (PDF p. 3). Ritaglio della prima pagina dell’atto; riproduzione digitale gratuita e non autentica.",
+          "sl": "Gazzetta Ufficiale della Repubblica Italiana, št. 133, 16. maj 1978, str. 3491 (PDF, str. 3). Izrez prve strani zakona; brezplačna, neuradna digitalna reprodukcija.",
+          "en": "Gazzetta Ufficiale della Repubblica Italiana, no. 133, 16 May 1978, p. 3491 (PDF p. 3). Crop of the act’s first page; free, unofficial digital reproduction."
+        },
+        "alt": {
+          "it": "Pagina 3491 della Gazzetta Ufficiale del 16 maggio 1978: inizia la legge 180 del 1978.",
+          "sl": "Stran 3491 uradnega lista z dne 16. maja 1978: začetek zakona 180 iz leta 1978.",
+          "en": "Page 3491 of the 16 May 1978 Official Gazette, where Law 180 of 1978 begins."
+        },
+        "url": "https://www.gazzettaufficiale.it/eli/gu/1978/05/16/133/sg/pdf#page=3",
+        "license": "Gazzetta Ufficiale · condizioni di riproduzione",
+        "licenseUrl": "https://www.gazzettaufficiale.it/?wpmobileexternal=true",
+        "width": 1080,
+        "height": 1560,
+        "title": {
+          "it": "La prima pagina della legge 180",
+          "en": "The first page of Law 180",
+          "sl": "Prva stran zakona št. 180"
+        },
+        "creator": "Gazzetta Ufficiale della Repubblica Italiana",
+        "caption": {
+          "it": "Gazzetta Ufficiale della Repubblica Italiana, n. 133, 16 maggio 1978, p. 3491 (PDF p. 3). Ritaglio della prima pagina dell’atto; riproduzione digitale gratuita e non autentica.",
+          "sl": "Gazzetta Ufficiale della Repubblica Italiana, št. 133, 16. maj 1978, str. 3491 (PDF, str. 3). Izrez prve strani zakona; brezplačna, neuradna digitalna reprodukcija.",
+          "en": "Gazzetta Ufficiale della Repubblica Italiana, no. 133, 16 May 1978, p. 3491 (PDF p. 3). Crop of the act’s first page; free, unofficial digital reproduction."
+        },
+        "catalogue": {
+          "id": "legge-180-1978",
+          "topic": "Atti e lettere",
+          "date": "16 maggio 1978",
+          "originalTitle": "Gazzetta Ufficiale della Repubblica Italiana, n. 133, p. 3491",
+          "by": "Gazzetta Ufficiale della Repubblica Italiana",
+          "title": {
+            "it": "La prima pagina della legge 180",
+            "en": "The first page of Law 180",
+            "sl": "Prva stran zakona št. 180"
+          },
+          "note": {
+            "it": "La data di pubblicazione è il 16 maggio 1978. In alto si legge la data della legge, il 13 maggio.",
+            "en": "The issue appeared on 16 May 1978. The heading gives 13 May, the date of the law.",
+            "sl": "Številka je izšla 16. maja 1978. Na začetku zakona je kot njegov datum naveden 13. maj."
+          },
+          "rights": {
+            "it": "Gazzetta Ufficiale della Repubblica Italiana, n. 133, 16 maggio 1978, p. 3491 (PDF p. 3). Ritaglio della prima pagina dell’atto; riproduzione digitale gratuita e non autentica.",
+            "sl": "Gazzetta Ufficiale della Repubblica Italiana, št. 133, 16. maj 1978, str. 3491 (PDF, str. 3). Izrez prve strani zakona; brezplačna, neuradna digitalna reprodukcija.",
+            "en": "Gazzetta Ufficiale della Repubblica Italiana, no. 133, 16 May 1978, p. 3491 (PDF p. 3). Crop of the act’s first page; free, unofficial digital reproduction."
+          },
+          "license": "Gazzetta Ufficiale · condizioni di riproduzione",
+          "licenseUrl": "https://www.gazzettaufficiale.it/?wpmobileexternal=true"
+        }
+      },
+      "timeline": {
+        "before": "slovenia",
+        "sourceUrl": "https://www.gazzettaufficiale.it/eli/id/1978/05/16/078U0180/sg",
+        "sortDate": "1978-05-13",
+        "when": {
+          "it": "13 maggio 1978",
+          "sl": "13. maj 1978",
+          "en": "13 May 1978"
+        },
+        "title": {
+          "it": "La legge 180 viene promulgata",
+          "sl": "Razglasijo zakon št. 180",
+          "en": "Law no. 180 is enacted"
+        },
+        "era": "frontiera",
+        "description": {
+          "it": "La legge n. 180 disciplina gli accertamenti e i trattamenti sanitari volontari e obbligatori. Porta la data del 13 maggio. La Gazzetta Ufficiale la pubblica il 16 maggio ed entra in vigore il 17.",
+          "en": "Law no. 180 sets out rules for voluntary and compulsory medical examinations and treatment. The act is dated 13 May. It was published in the official gazette on 16 May and came into force on 17 May.",
+          "sl": "Zakon št. 180 ureja prostovoljne in obvezne zdravstvene preglede in zdravljenje. Zakon nosi datum 13. maj. V uradnem listu je bil objavljen 16. maja, veljati pa je začel 17. maja."
+        }
+      }
+    }
+  ],
+  "people": [
+    {
+      "id": "danilo-sedmak",
+      "name": "Danilo Sedmak",
+      "placeId": "trieste",
+      "era": "frontiera",
+      "when": "1937–2022",
+      "place": {
+        "it": "Križ (Santa Croce) e Trieste",
+        "sl": "Križ in Trst",
+        "en": "Križ (Santa Croce) and Trieste (Trst)"
+      },
+      "title": {
+        "it": "Danilo Sedmak, psicologo tra ospedale e comunità slovena",
+        "sl": "Danilo Sedmak, psiholog med bolnišnico in slovensko skupnostjo",
+        "en": "Danilo Sedmak, a psychologist between hospital and Slovene community"
+      },
+      "intro": {
+        "it": "La storia della cooperativa triestina conserva il nome di Danilo Sedmak come primo presidente. Biografie e scritti in sloveno documentano anche il suo lavoro con i servizi per la comunità slovena locale.",
+        "sl": "Zgodovina tržaške zadruge Danila Sedmaka navaja kot prvega predsednika. Biografski zapis in njegova slovenska besedila dokumentirajo tudi delo s službami za lokalno slovensko skupnost.",
+        "en": "The history of Trieste’s cooperative names Danilo Sedmak as its first president. His biography and Slovene-language publications also document work with services for the local Slovene community."
+      },
+      "headings": [
+        {
+          "it": "Da Križ all’ospedale di Trieste",
+          "sl": "Iz Križa v tržaško bolnišnico",
+          "en": "From Križ to Trieste hospital"
+        },
+        {
+          "it": "Una presidenza collettiva",
+          "sl": "Predsednik delavske zadruge",
+          "en": "A cooperative presidency"
+        },
+        {
+          "it": "Scrivere e lavorare in sloveno",
+          "sl": "Pisati in delati v slovenščini",
+          "en": "Working and writing in Slovene"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Sedmak nacque nel 1937 a Križ, oggi parte del comune di Trieste, e studiò psicologia a Lubiana, Milano e Torino. La cooperativa lo ricorda come volontario all’ospedale dal 1964; la voce biografica slovena colloca la sua assunzione dal 1968 al 1979. La distinzione fra volontariato e impiego aiuta a ricostruire una traiettoria che si sviluppò nel tempo, senza sovrapporre testimonianze diverse.",
+          "sl": "Sedmak se je rodil leta 1937 v Križu, danes delu tržaške občine, psihologijo pa je študiral v Ljubljani, Milanu in Torinu. Zadruga ga navaja kot prostovoljca v bolnišnici od leta 1964; slovenski biografski zapis njegovo zaposlitev umešča v obdobje 1968–1979. Razlika med prostovoljstvom in zaposlitvijo ohranja časovni potek njegove poti in ne združuje različnih pričevanj.",
+          "en": "Sedmak was born in 1937 in Križ, now part of the municipality of Trieste, and studied psychology in Ljubljana, Milan and Turin. The cooperative remembers him as a hospital volunteer from 1964; the Slovene biographical entry places his employment there from 1968 to 1979. Keeping volunteering and employment distinct preserves the chronology without merging separate accounts."
+        },
+        {
+          "it": "Nel racconto della CLU, Sedmak appoggiò le richieste dei lavoratori per avere protezioni durante le mansioni svolte nei reparti. Fu il primo presidente della cooperativa, scelta nelle assemblee del 1972 per rivendicare salario, assicurazione e un riconoscimento del lavoro. La sua funzione non sostituisce la voce collettiva dei lavoratori: la documentazione della CLU affianca il suo nome alle assemblee, ai documenti costitutivi e alle successive proteste.",
+          "sl": "Po pripovedi CLU je Sedmak podpiral zahteve delavcev po zaščiti pri opravljanju nalog na oddelkih. Postal je prvi predsednik zadruge, ki so jo na zborih leta 1972 izbrali kot pot do plačila, zavarovanja in priznanja dela. Njegova vloga ne nadomešča kolektivnega glasu delavcev: arhiv CLU njegovo ime postavlja ob zbore, ustanovitvene dokumente in poznejše proteste.",
+          "en": "In CLU’s account, Sedmak supported workers’ requests for protection while carrying out hospital tasks. He became the cooperative’s first president after the 1972 assemblies chose it as a route to wages, insurance and recognition of their work. His role does not stand in for the workers’ collective voice: CLU’s records place his name alongside the assemblies, founding documents and later protests."
+        },
+        {
+          "it": "La biografia di Sedmak documenta scritti in sloveno sulla psichiatria del territorio e il coordinamento di un servizio psicologico per i giovani sloveni. Questa parte della sua attività mostra un legame concreto con una comunità di lingua minoritaria dentro una città di frontiera. Non prova che la cooperativa o la popolazione dell’ospedale avessero un’identità slovena comune: è una connessione personale, pubblica e circoscritta alle fonti disponibili.",
+          "sl": "Sedmakov življenjepis navaja njegova slovenska besedila o psihiatriji na Tržaškem in vodenje psihološke službe za slovensko mladino. Ta del njegovega dela kaže konkretno povezavo z jezikovno manjšinsko skupnostjo v obmejnem mestu. Ne dokazuje, da bi imela zadruga ali prebivalstvo bolnišnice skupno slovensko identiteto: gre za osebno, javno dokumentirano povezavo, omejeno na razpoložljive vire.",
+          "en": "Sedmak’s biography documents Slovene-language writing on psychiatry in the Trieste area and his coordination of a psychological service for Slovene youth. This work shows a concrete connection with a minority-language community in a border city. It does not establish a shared Slovene identity for the cooperative or the hospital population; it is a personal, public connection documented by the available sources."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Scritti e servizio per la comunità slovena",
+          "sl": "Besedila in služba za slovensko skupnost",
+          "en": "Writing and services for the Slovene community"
+        },
+        "body": {
+          "it": "La voce biografica elenca gli studi, l’impiego nell’ospedale tra il 1968 e il 1979 e contributi in sloveno, fra cui Nič več »lager« – novo v psihiatrični bolnišnici pri Sv. Ivanu (1975) e Centri za umsko zdravljenje na Tržaškem (1976). Riporta anche il lavoro con il servizio psicologico per la gioventù slovena. I titoli sono riportati nella lingua in cui furono pubblicati.",
+          "sl": "Biografski zapis navaja izobrazbo, zaposlitev v bolnišnici med letoma 1968 in 1979 ter slovenske prispevke, med njimi Nič več »lager« – novo v psihiatrični bolnišnici pri Sv. Ivanu (1975) in Centri za umsko zdravljenje na Tržaškem (1976). Omenja tudi psihološko službo za slovensko mladino. Naslovi so navedeni v jeziku izvirnika.",
+          "en": "The biographical entry lists his education, hospital employment from 1968 to 1979 and Slovene-language publications, including Nič več »lager« – novo v psihiatrični bolnišnici pri Sv. Ivanu (1975) and Centri za umsko zdravljenje na Tržaškem (1976). It also describes his work with psychological services for Slovene youth. Titles remain in their original language."
+        },
+        "sourceUrl": "https://www.slovenska-biografija.si/oseba/sbi931380/"
+      },
+      "sources": [
+        {
+          "title": "Danilo Sedmak",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi931380/",
+          "by": {
+            "it": "Slovenska biografija",
+            "sl": "Slovenska biografija",
+            "en": "Slovenska biografija"
+          },
+          "date": {
+            "it": "Voce biografica",
+            "sl": "Biografski zapis",
+            "en": "Biographical entry"
+          },
+          "detail": {
+            "it": "La voce riporta le date di vita, la nascita a Križ, la formazione, il lavoro a Trieste tra il 1968 e il 1979, le pubblicazioni in sloveno e il servizio per la comunità slovena.",
+            "sl": "Zapis navaja življenjske letnice, rojstvo v Križu, izobrazbo, delo v Trstu med letoma 1968 in 1979, slovenske objave in službo za slovensko skupnost.",
+            "en": "The entry gives his life dates, birth in Križ, education, work in Trieste from 1968 to 1979, Slovene publications and service for the Slovene community."
+          }
+        },
+        {
+          "title": "La cooperativa",
+          "url": "https://www.clufbasaglia.it/cooperativa/",
+          "by": {
+            "it": "Cooperativa Lavoratori Uniti Franco Basaglia",
+            "sl": "Cooperativa Lavoratori Uniti Franco Basaglia",
+            "en": "Cooperativa Lavoratori Uniti Franco Basaglia"
+          },
+          "date": {
+            "it": "Ricostruzione storica della cooperativa",
+            "sl": "Zgodovinski prikaz zadruge",
+            "en": "Cooperative history"
+          },
+          "detail": {
+            "it": "La CLU attribuisce a Sedmak il sostegno alle richieste di sicurezza e la prima presidenza. La stessa pagina lo ricorda come volontario dal 1964; la data è mantenuta distinta dall’assunzione documentata dalla voce biografica slovena.",
+            "sl": "CLU mu pripisuje podporo zahtevam po varnosti in prvo predsedstvo. Ista stran ga omenja kot prostovoljca od leta 1964; ta datum je ločen od zaposlitve, navedene v slovenskem biografskem zapisu.",
+            "en": "CLU credits him with supporting safety demands and serving as its first president. The page remembers him as a volunteer from 1964; that date is kept distinct from the employment recorded in the Slovene biographical entry."
+          }
+        },
+        {
+          "title": "È mancato a Trieste il dott. Danilo Sedmak",
+          "url": "https://www.2001agsoc.it/newscoopold2022.asp",
+          "by": {
+            "it": "Duemilauno Agenzia Sociale",
+            "sl": "Duemilauno Agenzia Sociale",
+            "en": "Duemilauno Agenzia Sociale"
+          },
+          "date": {
+            "it": "2022 · ricordo istituzionale",
+            "sl": "2022 · institucionalni spomin",
+            "en": "2022 · institutional obituary"
+          },
+          "detail": {
+            "it": "Il ricordo pubblico lo definisce psicologo sloveno e primo presidente della Cooperativa Lavoratori Uniti Franco Basaglia; rinvia anche al suo racconto della nascita della cooperativa.",
+            "sl": "Javni nekrolog ga opredeli kot slovenskega psihologa in prvega predsednika zadruge Cooperativa Lavoratori Uniti Franco Basaglia; poveže ga tudi s pripovedjo o njenem nastanku.",
+            "en": "The public obituary identifies him as a Slovene psychologist and first president of the Cooperativa Lavoratori Uniti Franco Basaglia; it also links to his account of the cooperative’s founding."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi931380/",
+          "https://www.clufbasaglia.it/cooperativa/"
+        ],
+        [
+          "https://www.clufbasaglia.it/cooperativa/",
+          "https://www.2001agsoc.it/newscoopold2022.asp"
+        ],
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi931380/"
+        ]
+      ]
+    },
+    {
+      "id": "giuliano-scabia",
+      "name": "Giuliano Scabia",
+      "placeId": "trieste",
+      "era": "frontiera",
+      "when": "1935–2021",
+      "place": {
+        "it": "Trieste",
+        "sl": "Trst",
+        "en": "Trieste (Trst)"
+      },
+      "title": {
+        "it": "Giuliano Scabia, il teatro come assemblea",
+        "sl": "Giuliano Scabia, gledališče kot zbor",
+        "en": "Giuliano Scabia, theatre as assembly"
+      },
+      "intro": {
+        "it": "Poeta e drammaturgo, Scabia lavorò nel 1972–73 con gli abitanti dell’ospedale psichiatrico di Trieste. Nel suo racconto in prima persona il laboratorio, i giornali murali e le proposte dei ricoverati fanno parte della stessa azione teatrale.",
+        "sl": "Pesnik in dramatik Scabia je v letih 1972–1973 delal s prebivalci psihiatrične bolnišnice v Trstu. V njegovem prvoosebnem zapisu so delavnica, stenski časopisi in predlogi hospitaliziranih del iste gledališke akcije.",
+        "en": "The poet and playwright worked with residents of Trieste’s psychiatric hospital in 1972–73. In his first-person account, the workshop, ward newspapers and residents’ proposals all form part of the same theatrical action."
+      },
+      "headings": [
+        {
+          "it": "Una pratica partecipata",
+          "sl": "Skupno ustvarjanje",
+          "en": "A participatory practice"
+        },
+        {
+          "it": "La storia di un cavallo",
+          "sl": "Zgodba o konju",
+          "en": "A horse’s story"
+        },
+        {
+          "it": "Una processione in città",
+          "sl": "Sprehod skozi mesto",
+          "en": "A procession through the city"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Scabia nacque a Padova nel 1935 e costruì il proprio lavoro tra poesia, scrittura scenica e partecipazione pubblica. Nel 1972 fu invitato a lavorare all’ospedale psichiatrico di Trieste. In Il gran teatro di Marco Cavallo racconta di avere messo in comune le proprie pratiche teatrali con quelle dei residenti, del personale e degli artisti, senza assegnare ai ricoverati il ruolo di semplice pubblico.",
+          "sl": "Scabia se je rodil v Padovi leta 1935, njegovo delo pa je povezovalo poezijo, gledališko pisanje in javno sodelovanje. Leta 1972 so ga povabili k delu v psihiatrični bolnišnici v Trstu. V besedilu Il gran teatro di Marco Cavallo opisuje, kako je svoje gledališke prakse povezoval z delom hospitaliziranih, osebja in umetnikov, ne da bi hospitalizirane postavil v vlogo zgolj občinstva.",
+          "en": "Scabia was born in Padua in 1935 and developed a practice spanning poetry, dramatic writing and public participation. In 1972 he was invited to work at Trieste’s psychiatric hospital. In Il gran teatro di Marco Cavallo, he describes bringing his theatrical practice together with the work of residents, staff and artists, rather than assigning residents the role of an audience alone."
+        },
+        {
+          "it": "Nel suo resoconto, un’assemblea propone il cavallo dopo aver ricordato l’animale Marco, che trasportava la biancheria e fu salvato da una petizione collettiva. Scabia racconta il laboratorio come uno spazio dove disegni, cartelloni, testi e discussioni davano forma alla storia. Il suo articolo è una testimonianza autoriale, non la voce completa di tutte le persone che parteciparono.",
+          "sl": "Po njegovem zapisu je zbor predlagal konja po spominu na žival Marca, ki je prevažala perilo in jo je rešila skupna peticija. Scabia opisuje delavnico kot prostor, kjer so risbe, plakati, besedila in razprave oblikovali zgodbo. Njegov članek je avtorsko pričevanje, ne celovit glas vseh sodelujočih.",
+          "en": "In his account, an assembly proposed a horse after recalling Marco, the animal who carried laundry and was saved by a collective petition. Scabia describes the workshop as a place where drawings, posters, texts and discussion shaped the story. His article is an author’s testimony, not the complete voice of everyone who took part."
+        },
+        {
+          "it": "Il 25 febbraio 1973 il cavallo attraversò Trieste davanti a una folla che includeva ricoverati, personale, studenti e cittadini. Scabia presentò la processione come un momento di una lotta ancora in corso. Nel 1973 insegnava drammaturgia al DAMS di Bologna; la sua attività accademica e il lavoro nel laboratorio appartengono a due contesti distinti che qui si incontrano per un progetto pubblico.",
+          "sl": "Konj je 25. februarja 1973 šel skozi Trst pred množico hospitaliziranih, osebja, študentov in meščanov. Scabia je sprevod opisal kot trenutek nadaljujočega se boja. Leta 1973 je poučeval dramaturgijo na bolonjskem DAMS; njegovo akademsko delo in delavnica v bolnišnici sta različna konteksta, ki sta se srečala pri javnem projektu.",
+          "en": "On 25 February 1973, the horse moved through Trieste before a crowd that included residents, staff, students and citizens. Scabia presented the procession as one moment in an ongoing struggle. In 1973 he taught dramaturgy at Bologna’s DAMS; his academic work and the hospital workshop were separate contexts that met in a public project."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Il gran teatro di Marco Cavallo",
+          "sl": "Il gran teatro di Marco Cavallo",
+          "en": "Il gran teatro di Marco Cavallo"
+        },
+        "body": {
+          "it": "L’articolo uscito su Sipario nell’aprile 1973, in tre pagine digitalizzate, racconta la processione, il Laboratorio P, il contributo di Vittorio Basaglia e la proposta del cavallo da parte di alcuni ricoverati. Il titolo documentario è mantenuto nella lingua originale.",
+          "sl": "Članek, objavljen v reviji Sipario aprila 1973 in digitaliziran na treh straneh, opisuje sprevod, Laboratorij P, sodelovanje Vittoria Basaglie in predlog konja s strani nekaterih hospitaliziranih. Naslov dokumenta je ohranjen v izvirniku.",
+          "en": "The article published in Sipario in April 1973, digitised in three pages, recounts the procession, Laboratorio P, Vittorio Basaglia’s contribution and residents’ proposal for a horse. The documentary title remains in its original language."
+        },
+        "sourceUrl": "https://sciami.com/scm-content/uploads/sites/7/2017/07/Giuliano-Scabia-Gran-teatro-Marco-Cavallo-Sipario-aprile-1973.pdf#page=1"
+      },
+      "sources": [
+        {
+          "title": "Il gran teatro di Marco Cavallo",
+          "url": "https://sciami.com/scm-content/uploads/sites/7/2017/07/Giuliano-Scabia-Gran-teatro-Marco-Cavallo-Sipario-aprile-1973.pdf#page=1",
+          "by": {
+            "it": "Giuliano Scabia · Sipario, n. 323",
+            "sl": "Giuliano Scabia · Sipario, št. 323",
+            "en": "Giuliano Scabia · Sipario, no. 323"
+          },
+          "date": {
+            "it": "Aprile 1973",
+            "sl": "April 1973",
+            "en": "April 1973"
+          },
+          "detail": {
+            "it": "Testimonianza in prima persona, tre pagine digitalizzate. La p. 1 registra la processione e il progetto; le pp. 2–3 sviluppano il processo di lavoro. La pagina d’archivio indica che tutti i diritti sono riservati.",
+            "sl": "Prvoosebno pričevanje, digitalizirano na treh straneh. Stran 1 opisuje sprevod in projekt, strani 2–3 pa potek dela. Arhivska stran navaja, da so vse pravice pridržane.",
+            "en": "First-person account, digitised in three pages. Page 1 records the procession and project; pages 2–3 describe the working process. The archive page states that all rights are reserved."
+          }
+        },
+        {
+          "title": "Giuliano Scabia · biografia",
+          "url": "https://fondazionegiulianoscabia.it/text/docs/giuliano-scabia/biografia/",
+          "by": {
+            "it": "Fondazione Giuliano Scabia",
+            "sl": "Fundacija Giuliano Scabia",
+            "en": "Giuliano Scabia Foundation"
+          },
+          "date": {
+            "it": "Biografia istituzionale",
+            "sl": "Institucionalni življenjepis",
+            "en": "Institutional biography"
+          },
+          "detail": {
+            "it": "La fondazione documenta le date di vita, il lavoro tra poesia e teatro partecipato e l’insegnamento di Drammaturgia II al DAMS di Bologna dal 1972 al 2005.",
+            "sl": "Fundacija navaja življenjske letnice, delo na področju poezije in sodelovalnega gledališča ter poučevanje dramaturgije na bolonjskem DAMS med letoma 1972 in 2005.",
+            "en": "The foundation gives his life dates, work across poetry and participatory theatre, and teaching Dramaturgy II at Bologna’s DAMS from 1972 to 2005."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://fondazionegiulianoscabia.it/text/docs/giuliano-scabia/biografia/",
+          "https://sciami.com/scm-content/uploads/sites/7/2017/07/Giuliano-Scabia-Gran-teatro-Marco-Cavallo-Sipario-aprile-1973.pdf#page=1"
+        ],
+        [
+          "https://sciami.com/scm-content/uploads/sites/7/2017/07/Giuliano-Scabia-Gran-teatro-Marco-Cavallo-Sipario-aprile-1973.pdf#page=1"
+        ],
+        [
+          "https://sciami.com/scm-content/uploads/sites/7/2017/07/Giuliano-Scabia-Gran-teatro-Marco-Cavallo-Sipario-aprile-1973.pdf#page=1",
+          "https://fondazionegiulianoscabia.it/text/docs/giuliano-scabia/biografia/"
+        ]
+      ]
+    },
+    {
+      "id": "vittorio-basaglia",
+      "name": "Vittorio Basaglia",
+      "placeId": "trieste",
+      "era": "frontiera",
+      "when": "1936–2005",
+      "place": {
+        "it": "Trieste",
+        "sl": "Trst",
+        "en": "Trieste (Trst)"
+      },
+      "title": {
+        "it": "Vittorio Basaglia, forma e memoria condivisa",
+        "sl": "Vittorio Basaglia, skupna podoba in spomin",
+        "en": "Vittorio Basaglia, shared form and memory"
+      },
+      "intro": {
+        "it": "Pittore e scultore, Vittorio Basaglia elaborò con Giuliano Scabia il progetto che portò alla costruzione di Marco Cavallo. Le fonti documentano il suo ruolo artistico nel laboratorio dell’ospedale di Trieste, distinto da quello di Franco Basaglia nella direzione dell’istituto.",
+        "sl": "Slikar in kipar Vittorio Basaglia je z Giulianom Scabio razvil projekt, iz katerega je nastal Marco Cavallo. Viri dokumentirajo njegovo umetniško vlogo v bolnišnični delavnici v Trstu in jo ločujejo od vloge Franca Basaglie pri vodenju ustanove.",
+        "en": "Painter and sculptor, Vittorio Basaglia developed the project with Giuliano Scabia that led to Marco Cavallo. Sources document his artistic role in the Trieste hospital workshop, distinct from Franco Basaglia’s role in directing the institution."
+      },
+      "headings": [
+        {
+          "it": "Un artista tra pittura e scultura",
+          "sl": "Umetnik med slikarstvom in kiparstvom",
+          "en": "An artist between painting and sculpture"
+        },
+        {
+          "it": "Un progetto aperto",
+          "sl": "Odprt projekt",
+          "en": "An open project"
+        },
+        {
+          "it": "L’opera e il suo catalogo",
+          "sl": "Delo in njegov katalog",
+          "en": "The work and its catalogue"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Vittorio Basaglia nacque a Venezia nel 1936. Studiò all’Accademia di Brera con Marino Marini e lavorò come pittore, scultore e incisore; insegnò nelle accademie di Urbino e Venezia. Il suo profilo biografico è quello di un artista, distinto dalla funzione istituzionale di Franco Basaglia nell’ospedale di Trieste.",
+          "sl": "Vittorio Basaglia se je rodil v Benetkah leta 1936. Študiral je na akademiji Brera pri Marinu Mariniju, deloval kot slikar, kipar in grafik ter poučeval na akademijah v Urbinu in Benetkah. Njegova biografija je umetniška in se razlikuje od institucionalne vloge Franca Basaglie v tržaški bolnišnici.",
+          "en": "Vittorio Basaglia was born in Venice in 1936. He studied at Brera with Marino Marini and worked as a painter, sculptor and printmaker; he taught at art academies in Urbino and Venice. His biography is that of an artist, distinct from Franco Basaglia’s institutional role at Trieste’s hospital."
+        },
+        {
+          "it": "Per Marco Cavallo, Vittorio propose di costruire grandi oggetti di cartapesta insieme ai ricoverati; Scabia descrive questo punto nel suo articolo del 1973. Il progetto lasciava aperta la scelta delle figure e della storia da raccontare. La paternità dell’opera non si riduce così alla firma di un artista: il resoconto dà conto di una costruzione collettiva, nella quale l’idea iniziale incontrò le memorie e le proposte di chi partecipava.",
+          "sl": "Za Marca Cavalla je Vittorio predlagal izdelavo velikih predmetov iz kaširanega papirja skupaj s hospitaliziranimi; Scabia to opisuje v članku iz leta 1973. Projekt je puščal odprto izbiro podob in zgodbe. Avtorstva dela zato ne moremo skrčiti na podpis enega umetnika: zapis opisuje skupno ustvarjanje, pri katerem so se začetna zamisel srečala s spomini in predlogi sodelujočih.",
+          "en": "For Marco Cavallo, Vittorio proposed making large papier-mâché objects together with residents; Scabia describes this in his 1973 article. The project left the figures and story to be chosen. The work’s authorship therefore cannot be reduced to one artist’s signature: the account describes collective making, where an initial proposal met participants’ memories and ideas."
+        },
+        {
+          "it": "Un catalogo regionale conserva la scheda di un’incisione di Vittorio Basaglia, realizzata tra il 1990 e il 1999 e conservata al Museo civico d’arte di Pordenone. Il catalogo non la identifica come Marco Cavallo: è una traccia distinta della carriera dell’artista. Non vi è associata qui alcuna immagine, perché la scheda non attesta una licenza libera per riprodurla.",
+          "sl": "Deželni katalog hrani zapis o grafiki Vittoria Basaglie, nastali med letoma 1990 in 1999, ki jo hranijo v Mestnem umetnostnem muzeju v Pordenonu. Zapis je ne označuje kot Marca Cavalla, zato gre za ločeno sled umetnikovega dela. Slike tukaj ne objavljamo, saj zapis ne potrjuje odprte licence za reprodukcijo.",
+          "en": "A regional catalogue preserves a record of an etching by Vittorio Basaglia, made between 1990 and 1999 and held at Pordenone’s Civic Art Museum. The catalogue does not identify it as Marco Cavallo; it is a separate trace of the artist’s work. No image is included because the record does not establish an open reproduction licence."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Basaglia Vittorio, XX · MCPN_CD1619",
+          "sl": "Basaglia Vittorio, XX · MCPN_CD1619",
+          "en": "Basaglia Vittorio, XX · MCPN_CD1619"
+        },
+        "body": {
+          "it": "La scheda regionale MCPN_CD1619, intitolata «Basaglia Vittorio, XX», descrive una stampa di invenzione realizzata tra il 1990 e il 1999, conservata al Museo civico d’arte di Pordenone. La nota biografica riporta nascita a Venezia nel 1936, studi a Brera e insegnamento nelle accademie di Urbino e Venezia. Questa scheda non è il catalogo di Marco Cavallo.",
+          "sl": "Deželni zapis MCPN_CD1619 z naslovom »Basaglia Vittorio, XX« opisuje grafiko, nastalo med letoma 1990 in 1999, ki jo hranijo v Mestnem umetnostnem muzeju v Pordenonu. Biografska opomba navaja rojstvo v Benetkah leta 1936, študij na akademiji Brera ter poučevanje v Urbinu in Benetkah. Ta zapis ni katalog Marca Cavalla.",
+          "en": "Regional record MCPN_CD1619, titled “Basaglia Vittorio, XX,” describes an inventive print made between 1990 and 1999 and held at Pordenone’s Civic Art Museum. Its biographical note gives his birth in Venice in 1936, studies at Brera and teaching in Urbino and Venice. This record is not a catalogue entry for Marco Cavallo."
+        },
+        "sourceUrl": "https://patrimonioculturale.regione.fvg.it/stampa/?s_id=544552&s_tab=Museo%2F+Collezione%2F+Fondo"
+      },
+      "sources": [
+        {
+          "title": "Basaglia Vittorio, XX · MCPN_CD1619",
+          "url": "https://patrimonioculturale.regione.fvg.it/stampa/?s_id=544552&s_tab=Museo%2F+Collezione%2F+Fondo",
+          "by": {
+            "it": "Patrimonio culturale della Regione Friuli Venezia Giulia",
+            "sl": "Kulturna dediščina Furlanije - Julijske krajine",
+            "en": "Cultural Heritage of the Friuli Venezia Giulia Region"
+          },
+          "date": {
+            "it": "Scheda di catalogo · cronologia dell’opera 1990–1999",
+            "sl": "Kataloški zapis · datacija dela 1990–1999",
+            "en": "Catalogue record · work dated 1990–1999"
+          },
+          "detail": {
+            "it": "La scheda identifica l’opera con il codice MCPN_CD1619, la classifica come stampa di invenzione, ne data la realizzazione al 1990–1999 e la colloca al Museo civico d’arte di Pordenone. La nota biografica riporta formazione e attività dell’artista.",
+            "sl": "Zapis navaja oznako MCPN_CD1619, delo opredeli kot grafiko, nastanek datira v obdobje 1990–1999 in ga uvrsti v Mestni umetnostni muzej v Pordenonu. Biografska opomba predstavlja umetnikovo izobrazbo in delo.",
+            "en": "The record gives code MCPN_CD1619, classifies the work as an inventive print, dates it to 1990–1999 and places it at Pordenone’s Civic Art Museum. Its biographical note outlines the artist’s education and career."
+          }
+        },
+        {
+          "title": "Il gran teatro di Marco Cavallo",
+          "url": "https://sciami.com/scm-content/uploads/sites/7/2017/07/Giuliano-Scabia-Gran-teatro-Marco-Cavallo-Sipario-aprile-1973.pdf#page=1",
+          "by": {
+            "it": "Giuliano Scabia · Sipario, n. 323",
+            "sl": "Giuliano Scabia · Sipario, št. 323",
+            "en": "Giuliano Scabia · Sipario, no. 323"
+          },
+          "date": {
+            "it": "Aprile 1973",
+            "sl": "April 1973",
+            "en": "April 1973"
+          },
+          "detail": {
+            "it": "PDF p. 1, sezione sul progetto: nomina Vittorio Basaglia come pittore e scultore e descrive la proposta di costruire oggetti grandi di cartapesta con i ricoverati.",
+            "sl": "PDF, str. 1, del o projektu: Vittoria Basaglio predstavi kot slikarja in kiparja ter opiše predlog skupne izdelave velikih predmetov iz kaširanega papirja.",
+            "en": "PDF p. 1, project section: names Vittorio Basaglia as a painter and sculptor and describes the proposal to make large papier-mâché objects with residents."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://patrimonioculturale.regione.fvg.it/stampa/?s_id=544552&s_tab=Museo%2F+Collezione%2F+Fondo"
+        ],
+        [
+          "https://sciami.com/scm-content/uploads/sites/7/2017/07/Giuliano-Scabia-Gran-teatro-Marco-Cavallo-Sipario-aprile-1973.pdf#page=1"
+        ],
+        [
+          "https://patrimonioculturale.regione.fvg.it/stampa/?s_id=544552&s_tab=Museo%2F+Collezione%2F+Fondo"
+        ]
+      ]
+    }
+  ]
+}

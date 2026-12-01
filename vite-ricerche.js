@@ -3,6 +3,18 @@
 const researchConnections = {
   "luoghi/gorizia": [
     {
+      "href": "studi/alessandria/index.html#lavoro-di-cura",
+      "title": "Una balia lontana da casa"
+    },
+    {
+      "href": "studi/alessandria/index.html#marija-koron",
+      "title": "Marija Koron, la bambinaia dei Douek"
+    },
+    {
+      "href": "studi/alessandria/index.html#lettere-tra-alessandria-e-bilje",
+      "title": "Una lettera tra Alessandria e Bilje"
+    },
+    {
       "href": "studi/profughi/index.html#frontiera-in-movimento",
       "title": "Quando il confine divenne fronte"
     },
@@ -39,8 +51,30 @@ const researchConnections = {
       "title": "Una casa a Campagnuzza, una famiglia a New York"
     },
     {
+      "href": "studi/san-giovanni/index.html#giornale-e-assemblee-gorizia",
+      "title": "Il giornale e le assemblee nei reparti di Gorizia"
+    },
+    {
       "href": "studi/nomi/index.html#gorizia",
       "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/alojzija-cebron": [
+    {
+      "href": "studi/alessandria/index.html#lavoro-di-cura",
+      "title": "Una balia lontana da casa"
+    }
+  ],
+  "vite/marija-koron": [
+    {
+      "href": "studi/alessandria/index.html#marija-koron",
+      "title": "Marija Koron, la bambinaia dei Douek"
+    }
+  ],
+  "vite/felicita-koglot-peric": [
+    {
+      "href": "studi/alessandria/index.html#lettere-tra-alessandria-e-bilje",
+      "title": "Una lettera tra Alessandria e Bilje"
     }
   ],
   "vite/rosalia-devetak-juren": [
@@ -115,8 +149,44 @@ const researchConnections = {
       "title": "Quattro passaggi da Trieste a Halifax"
     },
     {
+      "href": "studi/ferrovia/index.html#traccia-e-cantieri",
+      "title": "Una linea, molti cantieri"
+    },
+    {
+      "href": "studi/ferrovia/index.html#alloggi-paga-orario",
+      "title": "Case, paghe e indennità per il Carso"
+    },
+    {
+      "href": "studi/ferrovia/index.html#mobilitazione-e-sciopero",
+      "title": "Una mobilitazione, poi lo sciopero generale"
+    },
+    {
+      "href": "studi/san-giovanni/index.html#lavoro-e-cooperativa-trieste",
+      "title": "Dal lavoro imposto alla cooperativa a Trieste"
+    },
+    {
+      "href": "studi/san-giovanni/index.html#marco-cavallo-trieste",
+      "title": "Marco Cavallo: una storia fatta in comune"
+    },
+    {
+      "href": "studi/san-giovanni/index.html#diritti-e-leggi",
+      "title": "Diritti scritti e trasformazioni incompiute"
+    },
+    {
       "href": "studi/porti/index.html#da-smirne-a-trieste",
       "title": "Da Smirne a Trieste con un permesso per un solo viaggio"
+    },
+    {
+      "href": "studi/scuole/index.html#lingue-impero",
+      "title": "Una promessa di uguaglianza, scuole molto diverse"
+    },
+    {
+      "href": "studi/persecuzioni/index.html#censimento-trieste",
+      "title": "Trieste: il censimento come strumento amministrativo"
+    },
+    {
+      "href": "studi/persecuzioni/index.html#trieste-voci-e-percorsi",
+      "title": "Trieste: voci e percorsi nelle carte"
     },
     {
       "href": "studi/trattati/index.html#osimo",
@@ -175,6 +245,14 @@ const researchConnections = {
       "title": "Due sposi in via St. Andrea"
     },
     {
+      "href": "studi/voci-istriane/index.html#fogli-di-famiglia",
+      "title": "Chi scrive quando la storia la racconta il padre?"
+    },
+    {
+      "href": "studi/persecuzioni/index.html#fiume-liste-lavoro",
+      "title": "Fiume: famiglie, mestieri e liste"
+    },
+    {
       "href": "studi/trattati/index.html#rapallo",
       "title": "Fiume e Zara sotto lo stesso trattato"
     },
@@ -191,6 +269,46 @@ const researchConnections = {
     {
       "href": "studi/rotte/index.html#da-udine-a-bonegilla",
       "title": "La Neptunia da Genova a Melbourne"
+    }
+  ],
+  "vite/carl-von-ghega": [
+    {
+      "href": "studi/ferrovia/index.html#traccia-e-cantieri",
+      "title": "Una linea, molti cantieri"
+    }
+  ],
+  "vite/josip-kopac": [
+    {
+      "href": "studi/ferrovia/index.html#alloggi-paga-orario",
+      "title": "Case, paghe e indennità per il Carso"
+    },
+    {
+      "href": "studi/ferrovia/index.html#mobilitazione-e-sciopero",
+      "title": "Una mobilitazione, poi lo sciopero generale"
+    }
+  ],
+  "vite/andrej-bahun": [
+    {
+      "href": "studi/ferrovia/index.html#mobilitazione-e-sciopero",
+      "title": "Una mobilitazione, poi lo sciopero generale"
+    }
+  ],
+  "vite/danilo-sedmak": [
+    {
+      "href": "studi/san-giovanni/index.html#lavoro-e-cooperativa-trieste",
+      "title": "Dal lavoro imposto alla cooperativa a Trieste"
+    }
+  ],
+  "vite/giuliano-scabia": [
+    {
+      "href": "studi/san-giovanni/index.html#marco-cavallo-trieste",
+      "title": "Marco Cavallo: una storia fatta in comune"
+    }
+  ],
+  "vite/vittorio-basaglia": [
+    {
+      "href": "studi/san-giovanni/index.html#marco-cavallo-trieste",
+      "title": "Marco Cavallo: una storia fatta in comune"
     }
   ],
   "luoghi/albona": [
@@ -243,6 +361,160 @@ const researchConnections = {
     {
       "href": "studi/budapest/index.html#un-ritratto-in-via-sant-andrea",
       "title": "Due sposi in via St. Andrea"
+    }
+  ],
+  "luoghi/gimino": [
+    {
+      "href": "studi/scuole/index.html#scuole-sotto-il-regno-ditalia",
+      "title": "Dalla scelta locale alla scuola italianizzata"
+    },
+    {
+      "href": "studi/nomi/index.html#gimino",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/maria-hrzic": [
+    {
+      "href": "studi/scuole/index.html#scuole-sotto-il-regno-ditalia",
+      "title": "Dalla scelta locale alla scuola italianizzata"
+    }
+  ],
+  "vite/ciril-zlobec": [
+    {
+      "href": "studi/scuole/index.html#scuole-sotto-il-regno-ditalia",
+      "title": "Dalla scelta locale alla scuola italianizzata"
+    },
+    {
+      "href": "studi/scuole/index.html#scuole-di-guerra-e-minoranza",
+      "title": "Scuole di guerra e scuole di minoranza nel dopoguerra"
+    }
+  ],
+  "luoghi/bergodaz": [
+    {
+      "href": "studi/scuole/index.html#scuole-di-guerra-e-minoranza",
+      "title": "Scuole di guerra e scuole di minoranza nel dopoguerra"
+    },
+    {
+      "href": "studi/nomi/index.html#bergodaz",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/ivan-brajkovic": [
+    {
+      "href": "studi/scuole/index.html#scuole-di-guerra-e-minoranza",
+      "title": "Scuole di guerra e scuole di minoranza nel dopoguerra"
+    }
+  ],
+  "vite/alois-e-iosif-belulovici": [
+    {
+      "href": "studi/voci-istriane/index.html#fogli-di-famiglia",
+      "title": "Chi scrive quando la storia la racconta il padre?"
+    }
+  ],
+  "luoghi/susgnevizza": [
+    {
+      "href": "studi/voci-istriane/index.html#calendario-e-scuola",
+      "title": "Un calendario per chi parlava istroromeno"
+    },
+    {
+      "href": "studi/voci-istriane/index.html#astoria-e-il-corpus",
+      "title": "Un archivio che comincia nel Queens"
+    },
+    {
+      "href": "studi/nomi/index.html#susgnevizza",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/andrei-glavina": [
+    {
+      "href": "studi/voci-istriane/index.html#calendario-e-scuola",
+      "title": "Un calendario per chi parlava istroromeno"
+    }
+  ],
+  "luoghi/seiane": [
+    {
+      "href": "studi/voci-istriane/index.html#due-voci-per-un-racconto",
+      "title": "Una capra scomparsa e una cornamusa"
+    },
+    {
+      "href": "studi/nomi/index.html#seiane",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/mate-doricic": [
+    {
+      "href": "studi/voci-istriane/index.html#due-voci-per-un-racconto",
+      "title": "Una capra scomparsa e una cornamusa"
+    }
+  ],
+  "vite/rita-rosani": [
+    {
+      "href": "studi/persecuzioni/index.html#censimento-trieste",
+      "title": "Trieste: il censimento come strumento amministrativo"
+    },
+    {
+      "href": "studi/persecuzioni/index.html#trieste-voci-e-percorsi",
+      "title": "Trieste: voci e percorsi nelle carte"
+    }
+  ],
+  "vite/vittorio-natale-hering": [
+    {
+      "href": "studi/persecuzioni/index.html#censimento-trieste",
+      "title": "Trieste: il censimento come strumento amministrativo"
+    },
+    {
+      "href": "studi/persecuzioni/index.html#trieste-voci-e-percorsi",
+      "title": "Trieste: voci e percorsi nelle carte"
+    }
+  ],
+  "luoghi/split": [
+    {
+      "href": "studi/el-shatt/index.html#isole-italia-egitto",
+      "title": "Dalle isole alla traversata verso l’Egitto"
+    },
+    {
+      "href": "studi/nomi/index.html#split",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/vojka-ruzic": [
+    {
+      "href": "studi/el-shatt/index.html#isole-italia-egitto",
+      "title": "Dalle isole alla traversata verso l’Egitto"
+    },
+    {
+      "href": "studi/el-shatt/index.html#vita-quotidiana",
+      "title": "Tende, scuola, lavoro e musica"
+    }
+  ],
+  "vite/kuzma-vitaljic": [
+    {
+      "href": "studi/el-shatt/index.html#isole-italia-egitto",
+      "title": "Dalle isole alla traversata verso l’Egitto"
+    },
+    {
+      "href": "studi/el-shatt/index.html#vita-quotidiana",
+      "title": "Tende, scuola, lavoro e musica"
+    }
+  ],
+  "luoghi/el-shatt": [
+    {
+      "href": "studi/el-shatt/index.html#vita-quotidiana",
+      "title": "Tende, scuola, lavoro e musica"
+    },
+    {
+      "href": "studi/el-shatt/index.html#ritorno-1945-46",
+      "title": "Il rimpatrio: liste, convogli e date diverse"
+    },
+    {
+      "href": "studi/nomi/index.html#el-shatt",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/ante-nola": [
+    {
+      "href": "studi/el-shatt/index.html#vita-quotidiana",
+      "title": "Tende, scuola, lavoro e musica"
     }
   ],
   "luoghi/pola": [
@@ -398,12 +670,6 @@ const researchConnections = {
       "href": "studi/nomi/index.html#beram",
       "title": "Repertorio dei nomi dei luoghi"
     }
-  ],
-  "luoghi/split": [
-    {
-      "href": "studi/nomi/index.html#split",
-      "title": "Repertorio dei nomi dei luoghi"
-    }
   ]
 };
 const researchPlaceNames = {
@@ -488,6 +754,27 @@ const researchPlaceNames = {
   "split": [
     "Split",
     "Spalato"
+  ],
+  "seiane": [
+    "Seiane",
+    "Žejane",
+    "Žeiân"
+  ],
+  "susgnevizza": [
+    "Susgnevizza",
+    "Šušnjevica"
+  ],
+  "gimino": [
+    "Gimino",
+    "Žminj"
+  ],
+  "bergodaz": [
+    "Bergodaz",
+    "Brgudac"
+  ],
+  "el-shatt": [
+    "El Shatt",
+    "الشط"
   ]
 };
 const researchDocuments = [
@@ -528,6 +815,24 @@ const researchDocuments = [
     "rightsNote": "Wolfgang Fricke. CC BY 3.0. Fotografia ridimensionata e convertita in WebP."
   },
   {
+    "id": "legge-180-1978",
+    "title": "La prima pagina della legge 180",
+    "date": "16 maggio 1978",
+    "plates": [
+      "studio-san-giovanni-diritti-e-leggi"
+    ],
+    "sourceId": "ricerca-289999b16c7b90",
+    "topic": "Atti e lettere",
+    "note": "La data di pubblicazione è il 16 maggio 1978. In alto si legge la data della legge, il 13 maggio.",
+    "related": [
+      {
+        "href": "studi/san-giovanni/index.html#diritti-e-leggi",
+        "label": "Diritti scritti e trasformazioni incompiute"
+      }
+    ],
+    "rightsNote": "Gazzetta Ufficiale della Repubblica Italiana, n. 133, 16 maggio 1978, p. 3491 (PDF p. 3). Ritaglio della prima pagina dell’atto; riproduzione digitale gratuita e non autentica."
+  },
+  {
     "id": "regolamento-quarantena-1844",
     "title": "Una pagina del regolamento di quarantena del Litorale",
     "date": "1844–1845",
@@ -562,6 +867,42 @@ const researchDocuments = [
       }
     ],
     "rightsNote": "Library of Congress, LC-DIG-ppmsc-09355. La scheda indica che non sono note restrizioni alla pubblicazione."
+  },
+  {
+    "id": "calindaru-1905",
+    "title": "Il calendario di Susgnevizza, 1905",
+    "date": "1905",
+    "plates": [
+      "studio-voci-istriane"
+    ],
+    "sourceId": "ricerca-e46140ae3c11b6",
+    "topic": "Giornali e libri",
+    "note": "Il titolo, i due autori e la città di stampa sono visibili sulla stessa pagina.",
+    "related": [
+      {
+        "href": "studi/voci-istriane/index.html",
+        "label": "Scrivere e ascoltare l’istroromeno"
+      }
+    ],
+    "rightsNote": "Frontespizio del 1905 in pubblico dominio. La pagina digitale è stata convertita in WebP, senza tagli."
+  },
+  {
+    "id": "LC-DIG-fsa-8d38046 · LCCN 2017870127",
+    "title": "Banda itinerante di giovani rifugiati",
+    "date": "09.1944",
+    "plates": [
+      "studio-el-shatt"
+    ],
+    "sourceId": "ricerca-c43d5c1b495746",
+    "topic": "Vita quotidiana",
+    "note": "La didascalia d’epoca allegata al catalogo descrive giovani rifugiati che viaggiano nel campo cantando con l’accompagnamento di una fisarmonica; menziona canti partigiani e canzoni anglofone. Non assegna nomi ai soggetti della fotografia.",
+    "related": [
+      {
+        "href": "studi/el-shatt/index.html",
+        "label": "Dalle isole dalmate a El Shatt: fuga, vita quotidiana e ritorno"
+      }
+    ],
+    "rightsNote": "La Library of Congress indica nessuna restrizione nota e dichiara che i negativi FSA/OWI sono nel pubblico dominio e liberi da usare e riutilizzare. Credito: Library of Congress, Prints and Photographs Division, FSA/OWI. File scaricato senza modifiche."
   },
   {
     "id": "rapallo-1920",
@@ -620,6 +961,126 @@ const researchDocuments = [
 ];
 (() => {
   const bibliography = {
+  "ricerca-23661aa773e1b6": {
+    "title": "Aleksandrinke – življenje v Egiptu in doma",
+    "url": "https://www.etno-muzej.si/files/article/1_aleksandrinke_zivljenje_v_egiptu_in_doma1.pdf#page=19",
+    "by": "Daša Koprivec · Slovenski etnografski muzej",
+    "date": "2006",
+    "origin": "Studio etnografico sulle donne emigrate dal Goriziano, sulle occupazioni in Egitto e sui ricordi familiari. Riferisce la ricerca sul campo in paesi come Prvačina e Bilje e distingue balie, bambinaie, governanti, cameriere e accompagnatrici.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ca7216d56012d6": {
+    "title": "Žensko delo in gospodarstvo v migracijskem kontekstu – zgodovinski primeri v luči sedanjosti",
+    "url": "https://omp.inz.si/index.php/zalozba/sl/catalog/download/60/123/735?inline=1#page=7",
+    "by": "Mirjam Milharčič Hladnik · Inštitut za novejšo zgodovino",
+    "date": "2015",
+    "origin": "Quadro storico del lavoro migrante femminile: colloca le aleksandrinke tra le lavoratrici domestiche e di cura partite dal Goriziano per l’Egitto, e avverte che le cifre complessive sono stime incerte.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-89386eb5646c7f": {
+    "title": "Komaj sem čakala, da zrastem in postanem aleksandrinka",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-J4Y5KQ8M/b950fdc9-08f8-4290-b20f-4f462766118f/PDF#page=165",
+    "by": "Katja Škrlj · in Mirjam Milharčič-Hladnik (a cura di), Krila migracij",
+    "date": "2009",
+    "origin": "Ricostruzione basata anche sulla testimonianza orale della figlia Ivana Čebron, nata Furlan. Il volume riporta la foto di Alojzija presso la famiglia Lydis, il ricordo dell’anello e il racconto dei due periodi in Egitto.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a6d7daa1dab84c": {
+    "title": "Uradni list Poverjeništva PNOO za Slovensko Primorje · št. 23",
+    "url": "https://www.dlib.si/stream/URN%3ANBN%3ASI%3ADOC-V2HRIK0N/9b8e8f64-6ca4-4415-9581-506c8f134c64/PDF#page=5",
+    "by": "Okrajno narodno sodišče v Ajdovščini · Digitalna knjižnica Slovenije",
+    "date": "19 febbraio 1947",
+    "origin": "Avviso pubblico sul procedimento per dichiarare morto Avgust Čebron. Cita Alojzija come madre, tutrice e residente a Batuje. Non contiene informazioni sul lavoro migrante.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2e564bb726f2e3": {
+    "title": "Digitalna zbirka podatkov in fotografij o aleksandrinkah",
+    "url": "https://goriskimuzej.si/stalne-zbirke/strokovni-nadzor-in-razstave-na-drugih-lokacijah/digitalna-zbirka-podatkov-in-fotografij-o-aleksandrinkah",
+    "by": "Goriški muzej",
+    "date": "Consultata nel 2026",
+    "origin": "La pagina del museo descrive una raccolta costruita anche su registri asburgici di entrata e uscita (1884–1905), registri egiziani dei decessi e fotografie familiari. La scheda non fornisce un record individuale verificabile per Alojzija.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2d1a10c95c96bb": {
+    "title": "Batuje",
+    "url": "https://data.matricula-online.eu/en/slovenia/koper/Batuje/",
+    "by": "Škofijski arhiv Koper · Matricula",
+    "date": "",
+    "origin": "L’archivio diocesano registra la parrocchia con il nome sloveno «Batuje» e dà «Battuglia» fra i nomi storici. La scheda aiuta a ritrovare nei cataloghi il paese delle famiglie Čebron e Koron.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-bfc2e7ec4424f8": {
+    "title": "Egiptovski otroci in njihove varuške aleksandrinke",
+    "url": "https://www.etno-muzej.si/files/article/2_aleksandrinke_in_njihovi_varovanci1.pdf#page=14",
+    "by": "Daša Koprivec · Slovenski etnografski muzej",
+    "date": "2008",
+    "origin": "Studio basato su ricerca sul campo, materiali scritti, ricordi e patrimonio familiare. Per Marija Koron indica il servizio nella famiglia Douek dal 1934 al 1956, l’età di 32 anni all’arrivo e la sua vita nubile e senza figli.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c7f726389ccd72": {
+    "title": "Komaj sem čakala, da zrastem in postanem aleksandrinka",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-J4Y5KQ8M/b950fdc9-08f8-4290-b20f-4f462766118f/PDF#page=145",
+    "by": "Katja Škrlj · in Mirjam Milharčič-Hladnik (a cura di), Krila migracij",
+    "date": "2009",
+    "origin": "Riporta la testimonianza di Ellis Douek sull’anno d’arrivo 1932, la fotografia con didascalia datata 1934 e il rientro di Marija a Fiume dopo la partenza della famiglia. La differenza fra 1932 e 1934 resta aperta.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a5f19beae7d865": {
+    "title": "Celebrated Middle Eastern Food Writer Claudia Roden Shares Stories and Recipes From Her Kitchen",
+    "url": "https://www.smithsonianmag.com/travel/claudia-roden-interview-middle-eastern-cooking-180961649/",
+    "by": "Cathy Newman · Smithsonian Magazine",
+    "date": "26 gennaio 2017",
+    "origin": "Intervista indipendente in cui Roden ricorda la tata slovena della sua infanzia e la lingua italiana parlata con lei. Non riporta il cognome Koron, quindi non basta da sola a identificare la bambinaia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-8504545c3b06ac": {
+    "title": "Felicita Koglot Peric",
+    "url": "https://pisma.org/avtor/14",
+    "by": "Neja Vodopivec · Elektronska zbirka Pisma",
+    "date": "Consultata nel 2026",
+    "origin": "Il profilo ricostruisce due partenze per l’Egitto, il lavoro come bambinaia, il matrimonio, la nascita della figlia e il rientro definitivo. Si fonda anche sulla corrispondenza conservata dalla famiglia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-3c59b5e49b3528": {
+    "title": "Pismo 362 · Aleksandrija–Bilje",
+    "url": "https://pisma.org/pismo/362",
+    "by": "Felicita Koglot Peric · Archivio Neda Rusjan Bric",
+    "date": "18 settembre 1923",
+    "origin": "Lettera privata in sloveno, con originale trascritto e facsimile online. È una voce diretta di Felicita e non un quadro generale delle condizioni di lavoro. La raccolta indica licenza CC BY-NC-ND 4.0.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-cb3ba9766e6568": {
+    "title": "Ljubezen v pismih: dopisovanje med Felicito Koglot in Francem Pericem: Aleksandrija–Bilje: 1921–1931",
+    "url": "https://ung.si/media/publishing/2023/02/06/16/01/50/Knjiga_pisma_TISK_vzorcne_strani.pdf#page=5",
+    "by": "Lara Vončina, Maja Orel e Manca Koren (trascrizione e cura) · Založba Univerze v Novi Gorici",
+    "date": "2022",
+    "origin": "Edizione critica della corrispondenza tra i coniugi, con studi introduttivi. È una pubblicazione distinta dalle schede digitali, ma attinge allo stesso archivio familiare.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9bdcbf8d3f2c31": {
+    "title": "Družinsko drevo družine Čebron · Krila migracij",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-J4Y5KQ8M/b950fdc9-08f8-4290-b20f-4f462766118f/PDF#page=160",
+    "by": "Katja Škrlj · in Mirjam Milharčič-Hladnik (a cura di), Krila migracij",
+    "date": "2009",
+    "origin": "L’albero familiare pubblicato nel volume data Alojzija Čebron 1887–1958 e la collega al marito Ivan; la narrazione sui viaggi in Egitto è invece riferita dalla figlia Ivana nelle pagine successive.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-dc68d8ce64b41d": {
+    "title": "Komaj sem čakala, da zrastem in postanem aleksandrinka · PDF 166",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-J4Y5KQ8M/b950fdc9-08f8-4290-b20f-4f462766118f/PDF#page=166",
+    "by": "Katja Škrlj · in Mirjam Milharčič-Hladnik (a cura di), Krila migracij",
+    "date": "2009",
+    "origin": "Ricostruzione basata anche sulla testimonianza orale della figlia Ivana Čebron, nata Furlan. Il volume riporta la foto di Alojzija presso la famiglia Lydis, il ricordo dell’anello e il racconto dei due periodi in Egitto.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c8e345c555af47": {
+    "title": "Komaj sem čakala, da zrastem in postanem aleksandrinka · PDF 167",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-J4Y5KQ8M/b950fdc9-08f8-4290-b20f-4f462766118f/PDF#page=167",
+    "by": "Katja Škrlj · in Mirjam Milharčič-Hladnik (a cura di), Krila migracij",
+    "date": "2009",
+    "origin": "Ricostruzione basata anche sulla testimonianza orale della figlia Ivana Čebron, nata Furlan. Il volume riporta la foto di Alojzija presso la famiglia Lydis, il ricordo dell’anello e il racconto dei due periodi in Egitto.",
+    "link": "Apri la fonte"
+  },
   "ricerca-52cbd778226cbd": {
     "title": "The Refugee Experience of the Population of the Banjšice Plateau in 1917 and 1918",
     "url": "https://ojs.inz.si/pnz/article/download/814/2378/",
@@ -1068,6 +1529,286 @@ const researchDocuments = [
     "origin": "Tavola pubblicata da IstriaNet sulla base del Cadastre national de l’Istrie del 1946, pp. 208–209 secondo la scheda. Sotto Jesenovik la tabella elenca a Paroni due famiglie Soldatić, con le varianti Soldati e Soldatich. I soli cognomi non identificano la famiglia di Gina.",
     "link": "Apri la fonte"
   },
+  "ricerca-91bc0a5106a2e6": {
+    "title": "Zur Erinnerung an die Eröffnung der Staats-Eisenbahn von Laibach bis Triest",
+    "url": "https://www.vborovnici.si/arhiv/arhiv/1857/1857_Zur_Erinnerung_an_die_eroffnung_der_staats_eisenbahn_von_laibach_bis_triest.htm",
+    "by": "Archiv občine Borovnica, trascrizione di un opuscolo contemporaneo",
+    "date": "1857",
+    "origin": "Il memoriale descrive il tracciato Lubiana–Trieste, attribuisce la direzione immediata della tracciatura a Carl Ghega e ripartisce gli appalti del sottofondo fra diverse imprese. La pagina è una trascrizione, non un facsimile completo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-365158b474cfc4": {
+    "title": "Trieste, il suo porto e la ferrovia meridionale: 160 anni (1857–2017)",
+    "url": "https://triestecultura.it/evento/trieste-il-suo-porto-e-la-ferrovia-meridionale-160-anni-1857-2017/",
+    "by": "Comune di Trieste; FERSTORIA e Archivio di Stato di Trieste",
+    "date": "Scheda della mostra del 2017",
+    "origin": "La scheda comunale data al 27 luglio 1857 l’inaugurazione solenne della ferrovia Vienna–Trieste e segnala documenti esposti provenienti dall’Archivio di Stato.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-431f062ff1fe12": {
+    "title": "Am Tage der Eröffnung der Eisenbahn von Wien nach Triest",
+    "url": "https://onb.digital/result/10D32880",
+    "by": "Österreichischer Lloyd",
+    "date": "1857",
+    "origin": "Catalogo ÖNB di un album pubblicato a Trieste nel 1857. Il titolo documenta la giornata d’inaugurazione; la scheda indica ÖNB come titolare dei diritti, ma non specifica una licenza di riuso.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c888f3f9b98bee": {
+    "title": "Eröffnung der Eisenbahn Wien–Triest",
+    "url": "https://forschung.tmw.at/archive/decolonial/content/titleinfo/75928",
+    "by": "Österreichischer Lloyd; Ferdinand Laufberger",
+    "date": "1857",
+    "origin": "Il Technisches Museum Wien cataloga il frontespizio dell’album Viribus unitis: un viaggio da Vienna via Semmering a Trieste e i collegamenti marittimi del Lloyd. Il catalogo descrive l’oggetto, non concede diritti di riuso.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-99a906b4304fbd": {
+    "title": "Bau der Semmeringbahn",
+    "url": "https://www.technischesmuseum.at/jart/prj3/tmw/main.jart?content-id=&getObjectDetailPdf=yes&id=111010240&rel=de&reserve-mode=active#page=1",
+    "by": "Ferdinand Tallachini; litografie di Imre Benkert",
+    "date": "1854",
+    "origin": "Il Technisches Museum Wien descrive quattordici vedute del cantiere del Semmering, comprese operaie e operai senza nome presso viadotti e cave. È una prova visiva del lavoro sul Semmering, non del cantiere carsico della tratta per Trieste.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f5d0ea9d825711": {
+    "title": "Compagnie ferroviarie austriache, 1865–1918",
+    "url": "https://archiviodistatotrieste.it/wp-content/uploads/patrimonio/guida-aggiornata-31-dicembre-2022.pdf#page=47",
+    "by": "Archivio di Stato di Trieste",
+    "date": "Guida aggiornata al 31 dicembre 2022",
+    "origin": "La guida descrive il fondo delle compagnie ferroviarie austriache e gli atti delle direzioni triestine della Ferrovia Meridionale e della Ferrovia statale austriaca. La consistenza descritta è 54 buste; la guida non è un ruolo del personale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-72695746d6cb0c": {
+    "title": "Compagnie ferroviarie austriache · serie progetti",
+    "url": "https://archiviodistatotrieste.it/patrimonio/inventari-on-line/",
+    "by": "Archivio di Stato di Trieste",
+    "date": "Inventario online, serie schedata nel 2020",
+    "origin": "L’Archivio dichiara che la serie dei progetti è consultabile solo dopo un contatto telefonico preliminare. La segnalo come pista archivistica: non ho consultato i disegni né individuato qui fascicoli nominativi.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-87cb23aa80f941": {
+    "title": "Železničar, letnik I, št. 2",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-23KWZVBA/77d1451a-b5b3-47ab-8e09-38ee5649ba74/PDF#page=2",
+    "by": "Glasilo slovenskih železniških nastavljencev",
+    "date": "15 marzo 1908; assemblea del 7 marzo",
+    "origin": "La risoluzione degli impiegati delle ferrovie statali a Trieste chiede alloggi, un supplemento del 10% per le linee verso Podbrdo e Parenzo e quote di affitto differenziate. Il giornale riferisce anche l’intervento di Kopač e il termine del 1 aprile fissato al ministero.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2ebc2d0f4e75b6": {
+    "title": "Edinost, št. 134, stran VIII",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-722M18Y5/1ba7253b-8353-4c07-83ff-5685a12dc306/PDF#page=8",
+    "by": "Edinost, glasilo slovenskega političnega društva tržaške okolice",
+    "date": "15 maggio 1910",
+    "origin": "La pagina VIII stampa separatamente gli orari della ferrovia statale e della Južna železnica. Per quest’ultima elenca alle 7.55 un espresso da Trieste verso Lubiana, Vienna, Fiume, Zagabria e Budapest.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2b8540308b2ad3": {
+    "title": "Vozni red, veljaven od 1. maja 1914",
+    "url": "https://www.kamra.si/de/multimediaelemente/vozni-red-veljaven-od-1-maja-1914/",
+    "by": "Mestna knjižnica Ljubljana; Železniški muzej Slovenskih železnic",
+    "date": "1 maggio 1914–1 maggio 1915",
+    "origin": "La scheda del portale Kamra indica un orario della Ferrovia Meridionale valido dal 1 maggio 1914 al 1 maggio 1915 e lo collega al Museo ferroviario sloveno. Per l’orario trascritto qui uso invece il numero di Edinost del 1910, consultato pagina per pagina.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1c997918dedfed": {
+    "title": "Železničar, letnik VI, št. 20",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-3UYB8ETK/4461f8d4-8c35-4a97-83e5-6c8f01cc5167/PDF#page=8",
+    "by": "Glasilo slovenskih železniških nastavljencev",
+    "date": "15 ottobre 1913; riunione del 10 ottobre",
+    "origin": "L’articolo Impozantna manifestacija tržaških železničarjev riferisce della riunione dei lavoratori della Ferrovia Meridionale, identifica il presidente della sezione solo come Bahun e dice che quasi tutte le richieste furono accolte. Il nome proprio non compare.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9403fa05f0471a": {
+    "title": "Železničar, letnik VI, št. 20 · naslovnica",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-3UYB8ETK/4461f8d4-8c35-4a97-83e5-6c8f01cc5167/PDF#page=1",
+    "by": "Glasilo slovenskih železniških nastavljencev",
+    "date": "15 ottobre 1913",
+    "origin": "La gerenza del numero nomina Josip Kopač come editore e redattore responsabile.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-104dbfa423821b": {
+    "title": "Bahun, Andrej (1874–1957)",
+    "url": "https://www.slovenska-biografija.si/oseba/sbi1001400/",
+    "by": "Bernard Špacapan · Slovenska biografija · SAZU / ZRC",
+    "date": "2013, voce dal Primorski slovenski biografski leksikon",
+    "origin": "Il profilo documenta nascita, lavori giovanili, occupazione ferroviaria a Maribor e Trieste, attività sindacale e ricordi autobiografici di Bahun. Registra il lavoro a Trieste dal 1901 al gennaio 1919.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ea41967ca91265": {
+    "title": "Naprej, št. 113",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-EPGCCH6D/b9218fd3-af7d-4e8f-adcb-cf8fb3c915ac/PDF#page=3",
+    "by": "Naprej, glasilo JSDS",
+    "date": "19 luglio 1919; notizia da Trieste del 18 luglio",
+    "origin": "Il giornale riferisce che i ferrovieri italiani avrebbero aderito allo sciopero generale proclamato per il 20–21 luglio e prevede che a Trieste lo sciopero sarebbe stato generale. È una notizia sull’adesione annunciata, non un registro dell’effettivo servizio interrotto.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-95bd672f8a611c": {
+    "title": "Carl Ritter von Ghega",
+    "url": "https://konzern.oebb.at/de/ueber-den-konzern/geschichte/pioniere/ghega",
+    "by": "ÖBB-Konzern",
+    "date": "Scheda biografica istituzionale, senza data",
+    "origin": "La biografia dell’impresa ferroviaria data la vita di Ghega al 1802–1860, ricorda gli studi a Padova e la nomina del 1842 alla pianificazione complessiva della ferrovia statale meridionale; colloca nel 1855–1857 il completamento della tratta Lubiana–Trieste.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-fc5da4c256ab56": {
+    "title": "Dolenjski list, št. 18–19 (1551–1552)",
+    "url": "https://dolenjskilist.svet24.si/media/arhiv-pdf/dl/1979/DL_1979_05_10_18-19_1551-1552.pdf#page=4",
+    "by": "Dolenjski list",
+    "date": "10 maggio 1979",
+    "origin": "La pagina PDF 4 ricorda Josip Kopač: nascita nel 1863 a Kandija, formazione scolastica, impiego ferroviario, licenziamento per l’attività operaia, lavoro per il sindacato ferroviario e 58 comizi nel periodo elettorale descritto.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-094a3b984c7965": {
+    "title": "Ustanovitev socialdemokratskega tajništva leta 1905 v Trstu",
+    "url": "https://zdjp.si/wp-content/uploads/1994/07/ANNALES5-94PDF-A.compressed.pdf#page=237",
+    "by": "Miroslav Stiplovšek · Annales 5",
+    "date": "1994, pp. 227–240",
+    "origin": "Lo studio ricostruisce la formazione del segretariato sindacale a Trieste nel 1905 e riferisce che le organizzazioni ferroviarie proposero Josip Kopač alla guida.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-99279029f8cdd8": {
+    "title": "Ospedale psichiatrico di Gorizia",
+    "url": "https://siusa-archivi.cultura.gov.it/cgi-bin/pagina.pl?Chiave=371&RicProgetto=carte&TipoPag=prodente",
+    "by": "SIUSA · Sistema informativo unificato per le soprintendenze archivistiche",
+    "date": "Scheda archivistica",
+    "origin": "La scheda colloca l’apertura dell’ospedale il 17 luglio 1933, descrive il complesso e l’archivio e ricostruisce la direzione di Basaglia e la trasformazione istituzionale. È una descrizione archivistica, non un registro nominativo dei ricoverati.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ad0d05e35e502b": {
+    "title": "Biografie · Archivio Basaglia",
+    "url": "https://www.archiviobasaglia.org/it/biografie/",
+    "by": "Archivio Basaglia",
+    "date": "Ricostruzione storica online",
+    "origin": "La pagina stima circa 550 ricoverati nel dopoguerra e circa 150 con nazionalità jugoslava, rimasti in Italia nel quadro delle riparazioni e descritti come inamovibili. La stima e la formulazione sono attribuite alla pagina; non viene fornita una lista di nomi o lingue.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9527949d7f4e6b": {
+    "title": "Il Picchio · Organo dei degenti dell’Ospedale Psich. Provinciale · Anno I, numero 1",
+    "url": "https://www.istitutogiuliano.it/pubblicazioni/QUADERNETTO/Quadernetto_Giuliano_2017.pdf#page=16",
+    "by": "Redazione de Il Picchio · riproduzione nell’Istituto Giuliano",
+    "date": "7 agosto 1962 (data stampata nel numero; repertorio: 1 agosto)",
+    "origin": "PDF p. 16; la riproduzione reca la paginazione interna 14. Il numero si intitola Il Picchio e invita i ricoverati, uomini e donne, a scrivere anche critiche e suggerimenti. La scheda bibliografica nello stesso PDF dà il 1 agosto, mentre la testata del facsimile reca 7 agosto: la discrepanza resta esplicita.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4c477ecbb24fe9": {
+    "title": "The Gorizia experiment: The genesis of therapeutic practices in Basaglia’s psychiatric community (1962–68)",
+    "url": "https://uplopen.com/chapters/686/files/e86f83e0-2de8-4f54-8e9f-4a142d7e449b.pdf#page=2",
+    "by": "Marica Setaro",
+    "date": "2024",
+    "origin": "Capitolo in Doing Psychiatry in Postwar Europe, pp. 70–75: ricostruisce la comunità del 1964, le differenze tra reparti, le donne del reparto D nel numero 38–39 de Il Picchio (1965), p. 19, le assemblee del 1966 e l’assenza dei relativi verbali nell’archivio ospedaliero.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-04612efe4e9767": {
+    "title": "La cooperativa",
+    "url": "https://www.clufbasaglia.it/cooperativa/",
+    "by": "Cooperativa Lavoratori Uniti Franco Basaglia",
+    "date": "Ricostruzione storica della cooperativa",
+    "origin": "La CLU attribuisce a Sedmak il sostegno alle richieste di sicurezza e la prima presidenza. La stessa pagina lo ricorda come volontario dal 1964; la data è mantenuta distinta dall’assunzione documentata dalla voce biografica slovena.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-049d08758eb984": {
+    "title": "Verbale assemblea nascita della cooperativa",
+    "url": "https://www.clufbasaglia.it/wp-content/uploads/2026/06/Verbale-assemblea-nascita-della-cooperativa.pdf",
+    "by": "Cooperativa Lavoratori Uniti Franco Basaglia",
+    "date": "1972 · scansione di una pagina",
+    "origin": "Verbale riprodotto come scansione di una pagina nell’archivio di documenti storici della CLU. Il testo non è disponibile come trascrizione ricercabile; perciò date e contenuti sono qui attribuiti alla ricostruzione storica della cooperativa.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-01c5ea798c65bf": {
+    "title": "Documenti storici",
+    "url": "https://www.clufbasaglia.it/documenti-storici/",
+    "by": "Cooperativa Lavoratori Uniti Franco Basaglia",
+    "date": "Repertorio archivistico online",
+    "origin": "Il repertorio elenca il verbale della nascita, la risoluzione provinciale del 27 settembre 1973 sul primo appalto e la lettera di protesta dei lavoratori del 13 novembre 1973. I titoli attestano l’esistenza dei documenti; la lettera non è qui citata come trascrizione integrale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-0134c3a96b1bd2": {
+    "title": "Danilo Sedmak",
+    "url": "https://www.slovenska-biografija.si/oseba/sbi931380/",
+    "by": "Slovenska biografija",
+    "date": "Voce biografica",
+    "origin": "La voce riporta le date di vita, la nascita a Križ, la formazione, il lavoro a Trieste tra il 1968 e il 1979, le pubblicazioni in sloveno e il servizio per la comunità slovena.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-8260efb5ae0a5f": {
+    "title": "Il gran teatro di Marco Cavallo",
+    "url": "https://sciami.com/scm-content/uploads/sites/7/2017/07/Giuliano-Scabia-Gran-teatro-Marco-Cavallo-Sipario-aprile-1973.pdf#page=1",
+    "by": "Giuliano Scabia · Sipario, n. 323",
+    "date": "Aprile 1973",
+    "origin": "PDF p. 1, sezione sul progetto: nomina Vittorio Basaglia come pittore e scultore e descrive la proposta di costruire oggetti grandi di cartapesta con i ricoverati.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-25c6d680634751": {
+    "title": "Marco Cavallo arriva in città",
+    "url": "https://cartedalegare.cultura.gov.it/dettagli-notizia?cHash=ff4d931eafc5db7b1ac802b2fd32b362&navId=182&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=821",
+    "by": "Ministero della cultura · Carte da legare",
+    "date": "Scheda di approfondimento archivistico",
+    "origin": "La scheda descrive il Laboratorio P, gli oggetti costruiti con i ricoverati, i testi collocati nel ventre del cavallo e la processione pubblica. È una ricostruzione istituzionale del Ministero della cultura.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-de68efbed876b3": {
+    "title": "LEGGE 14 febbraio 1904, n. 36. Riguardante disposizioni sui manicomi e sugli alienati.",
+    "url": "https://www.gazzettaufficiale.it/eli/id/1904/02/22/004U0036/sg",
+    "by": "Repubblica italiana · Gazzetta Ufficiale",
+    "date": "Pubblicata il 22 febbraio 1904 · in vigore dall’8 marzo",
+    "origin": "La scheda ufficiale riporta il titolo storico dell’atto e la data di entrata in vigore. L’articolo 11 della legge 180 del 1978 specifica le disposizioni di questa legge che furono abrogate.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-961d65780968ee": {
+    "title": "LEGGE 18 marzo 1968, n. 431. Provvidenze per l'assistenza psichiatrica.",
+    "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=068U0431&art.dataPubblicazioneGazzetta=1968-04-20&art.flagTipoArticolo=0&art.idArticolo=4&art.idGruppo=0&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
+    "by": "Repubblica italiana · Gazzetta Ufficiale",
+    "date": "20 aprile 1968",
+    "origin": "Legge Mariotti; l’articolo 4 disciplina il ricovero volontario. Il testo integrale ufficiale permette di distinguere l’apertura di questa via dall’abolizione dell’ospedale psichiatrico, che la legge non dispone.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-d1810d04a8479b": {
+    "title": "LEGGE 13 maggio 1978, n. 180. Accertamenti e trattamenti sanitari volontari e obbligatori.",
+    "url": "https://www.gazzettaufficiale.it/eli/id/1978/05/16/078U0180/sg",
+    "by": "Repubblica italiana · Gazzetta Ufficiale",
+    "date": "Pubblicata il 16 maggio 1978",
+    "origin": "Testo ufficiale della legge: art. 1 rende volontari gli accertamenti e i trattamenti come regola e impone di rispettare dignità e diritti nei casi obbligatori; art. 11 abroga disposizioni specificate della legge 36/1904 e regola il passaggio al nuovo ordinamento sanitario.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-289999b16c7b90": {
+    "title": "GAZZETTA UFFICIALE DELLA REPUBBLICA ITALIANA, n. 133",
+    "url": "https://www.gazzettaufficiale.it/eli/gu/1978/05/16/133/sg/pdf#page=3",
+    "by": "Istituto Poligrafico e Zecca dello Stato · Gazzetta Ufficiale",
+    "date": "16 maggio 1978 · p. 3491, PDF p. 3",
+    "origin": "Riproduzione grafica del fascicolo ufficiale, PDF di 24 pagine. A p. 3491 (p. 3 del PDF) inizia la legge 13 maggio 1978, n. 180. Il sito consente la riproduzione dei testi elettronici citando la fonte e dichiarando che la copia è gratuita e non autentica.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-44f20b33b4813c": {
+    "title": "LEGGE 23 dicembre 1978, n. 833. Istituzione del servizio sanitario nazionale.",
+    "url": "https://www.gazzettaufficiale.it/eli/id/1978/12/28/078U0833/sg",
+    "by": "Repubblica italiana · Gazzetta Ufficiale",
+    "date": "28 dicembre 1978",
+    "origin": "Legge istitutiva del Servizio sanitario nazionale, richiamata come passaggio legislativo successivo nella transizione prevista dall’articolo 11 della legge 180.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7f1ff0bac38b0b": {
+    "title": "È mancato a Trieste il dott. Danilo Sedmak",
+    "url": "https://www.2001agsoc.it/newscoopold2022.asp",
+    "by": "Duemilauno Agenzia Sociale",
+    "date": "2022 · ricordo istituzionale",
+    "origin": "Il ricordo pubblico lo definisce psicologo sloveno e primo presidente della Cooperativa Lavoratori Uniti Franco Basaglia; rinvia anche al suo racconto della nascita della cooperativa.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b18f25098ba4ad": {
+    "title": "Giuliano Scabia · biografia",
+    "url": "https://fondazionegiulianoscabia.it/text/docs/giuliano-scabia/biografia/",
+    "by": "Fondazione Giuliano Scabia",
+    "date": "Biografia istituzionale",
+    "origin": "La fondazione documenta le date di vita, il lavoro tra poesia e teatro partecipato e l’insegnamento di Drammaturgia II al DAMS di Bologna dal 1972 al 2005.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-43a1e2ef303cd7": {
+    "title": "Basaglia Vittorio, XX · MCPN_CD1619",
+    "url": "https://patrimonioculturale.regione.fvg.it/stampa/?s_id=544552&s_tab=Museo%2F+Collezione%2F+Fondo",
+    "by": "Patrimonio culturale della Regione Friuli Venezia Giulia",
+    "date": "Scheda di catalogo · cronologia dell’opera 1990–1999",
+    "origin": "La scheda identifica l’opera con il codice MCPN_CD1619, la classifica come stampa di invenzione, ne data la realizzazione al 1990–1999 e la colloca al Museo civico d’arte di Pordenone. La nota biografica riporta formazione e attività dell’artista.",
+    "link": "Apri la fonte"
+  },
   "ricerca-499993fa7ec5f3": {
     "title": "Kulturna baština · Rudarska baština",
     "url": "https://labin.hr/za-gradane/kultura-i-bastina/kulturna-bastina",
@@ -1484,6 +2225,518 @@ const researchDocuments = [
     "origin": "Fiume, il molo, circa 1890–1900. Library of Congress, Prints and Photographs Division, Photochrom Prints, LC-DIG-ppmsc-09355. La biblioteca dichiara che non le sono note restrizioni alla pubblicazione.",
     "link": "Apri la fonte"
   },
+  "ricerca-9ebc22d066ef48": {
+    "title": "Staatsgrundgesetz über die allgemeinen Rechte der Staatsbürger, Art. 19",
+    "url": "https://www.ris.bka.gv.at/eli/rgbl/1867/142/A19/NOR12000058",
+    "by": "Impero austriaco · Reichsgesetzblatt",
+    "date": "21 dicembre 1867",
+    "origin": "Testo ufficiale dell’articolo 19 della legge sui diritti generali dei cittadini. La norma riconosce l’uguaglianza linguistica e prevede mezzi educativi per ciascuna nazionalità; non documenta l’applicazione nelle singole scuole.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1c0864b6485669": {
+    "title": "Napredek v obeh c. kr. pripravnicah",
+    "url": "https://www.dlib.si/stream/URN%3ANBN%3ASI%3ADOC-J45CBDUZ/5007e65f-96ca-49cc-8e59-8e18342deb5b/PDF#page=1",
+    "by": "Ferdo Kleinmayr · rapporto scolastico in periodico sloveno",
+    "date": "1909–1910",
+    "origin": "Scansione del fascicolo. Le pagine sul liceo femminile di Isola indicano lingua d’insegnamento, corsi facoltativi, numero delle allieve e categorie linguistiche usate dall’autore.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6cded918aa69e1": {
+    "title": "Več o naših ljudskih šolah, osobito okoliških",
+    "url": "https://www.dlib.si/stream/URN%3ANBN%3ASI%3ADOC-G3R4J2JS/75369eb4-6640-418e-ab39-7d03d33b817e/PDF#page=1",
+    "by": "Periodico sloveno sulla scuola popolare",
+    "date": "1909–1910",
+    "origin": "Scansione con statistiche sulle scuole elementari comunali di Trieste e del suburbio, suddivise per classi indicate come slovene o italiane.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b4da3b1c37335b": {
+    "title": "Abecednik za slovenske ljudske šole",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-E3GNLVPL/c6a9d1f4-aa33-4d6e-982c-a4615aaadb79/PDF#page=1",
+    "by": "A. Razinger e A. Žumer",
+    "date": "1891 · ottava edizione invariata",
+    "origin": "Scansione del sillabario scolastico in sloveno. Il titolo originale è mantenuto; l’esemplare prova la pubblicazione del manuale, non la sua distribuzione o adozione in una specifica aula.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-bc6bcb0d024b6a": {
+    "title": "Naša sloga · 11. rujna 1913 · br. 37",
+    "url": "https://ino.unipu.hr/data/nasa_sloga/1913/37.pdf#page=1",
+    "by": "Redazione di Naša sloga",
+    "date": "11 settembre 1913",
+    "origin": "Numero digitalizzato del giornale istriano. Contiene una discussione della *Prva čitanka za hrvatske opće pučke škole*; l’articolo documenta il dibattito sul manuale, non il suo uso uniforme nelle scuole.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e220a3dc33f0b6": {
+    "title": "The pupils, ‘If treated too harshly, could probably return to the Croatian school next year.’ Educational transition in a small Istrian community, 1918–1921",
+    "url": "https://1918local.eu/ro/the-pupils-if-treated-too-harshly-could-probably-return-to-the-croatian-school-next-year-educational-transition-in-a-small-istrian-community-1918-1921/",
+    "by": "Ivan Jeličić",
+    "date": "Studio storico su documenti del 1918–1921",
+    "origin": "Analizza rapporti scolastici del fondo Kotarsko školsko vijeće u Voloskom, DARI-618, scatole 53 e 56. Riporta la lettera del direttore del 8 luglio 1920 e la frase sulla possibile ripresa della scuola croata.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c7566dfb5386da": {
+    "title": "Roma è qui: Italianisation in Venezia Giulia from the Liberal Era to Fascism, 1918–1938",
+    "url": "https://www.academia.edu/30936990/Roma_%C3%A8_qui_Italianisation_in_Venezia_Giulia_from_the_Liberal_Era_to_Fascism",
+    "by": "Manus Carlisle",
+    "date": "Caso documentario del 1922",
+    "origin": "Tesi universitaria di Manus Carlisle, che cita il fascicolo originale «Gimino - Scuola Croata», busta 130, Archivio di Stato di Trieste; la scansione pubblica della lettera non è stata trovata.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1c871e6efc44cb": {
+    "title": "Regio decreto 1° ottobre 1923, n. 2185 · Ordinamento dei gradi scolastici e dei programmi didattici dell’istruzione elementare",
+    "url": "https://www.gazzettaufficiale.it/eli/gu/1923/10/24/250/sg/pdf#page=7",
+    "by": "Regno d’Italia · Gazzetta Ufficiale",
+    "date": "1 ottobre 1923 · pubblicato il 24 ottobre 1923",
+    "origin": "Testo ufficiale, in particolare artt. 17 e 24. L’articolo 17 introduce l’italiano per gradi nelle scuole elementari «alloglotte»; l’articolo 24 stabilisce l’esame di italiano. La norma non documenta l’attuazione locale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-5e28fd7dcda62d": {
+    "title": "Ciril Zlobec",
+    "url": "https://www.resistance-archive.org/downloads/transcripts/ciril-zlobec-sl.pdf#page=1",
+    "by": "European Resistance Archive · testimonianza video trascritta in sloveno",
+    "date": "Testimonianza organizzata",
+    "origin": "Testimonianza pubblica in sloveno sui suoi anni scolastici, la resistenza e la scuola nel dopoguerra.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-520d53ae1a850a": {
+    "title": "Ciril Zlobec",
+    "url": "https://www.resistance-archive.org/downloads/transcripts/ciril-zlobec-en.pdf#page=1",
+    "by": "European Resistance Archive · trascrizione inglese",
+    "date": "Versione inglese della testimonianza",
+    "origin": "La traduzione diverge dalla versione slovena sul gesto avvenuto in classe; il contrasto è riportato nel racconto.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-eb5074bd16b8a9": {
+    "title": "Ciril Zlobec, književnik",
+    "url": "https://www.mladina.si/49517/ciril-zlobec-knjizevnik/",
+    "by": "Mladina · intervista",
+    "date": "2010",
+    "origin": "Intervista indipendente sulla vita e la memoria di Zlobec. Concorda con la trascrizione slovena sull’incidente di scuola, ma non sostituisce una fonte contemporanea.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c493cfe4729e47": {
+    "title": "Hrvatsko školstvo u Istri 1943. - 1945. II. dio",
+    "url": "https://hrcak.srce.hr/en/file/484185#page=19",
+    "by": "Ante Cukrov · Anali za povijest odgoja",
+    "date": "2005 · vol. 4, n. 4, pp. 51–100",
+    "origin": "Seconda parte dello studio sulle scuole croate partigiane e del dopoguerra. Riporta la nomina di Ivan Brajković, i libri e i materiali usati a Brgudac e le testimonianze sui 51 alunni; discute anche carenze di insegnanti e attrezzature.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7f50293bf1a13d": {
+    "title": "Antifašistička borba",
+    "url": "https://www.brgudac.com/povijest-brgudca/antifasisticka_borba/",
+    "by": "Božo Jakovljević · testo pubblicato dall’associazione Babucera",
+    "date": "Ricostruzione locale",
+    "origin": "Conferma apertura a metà dicembre 1943, Brajković come maestro e 51 alunni. La voce non basta a stabilire un primato regionale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ed47a01eeb7d9d": {
+    "title": "Nacionalno školstvo u Istri",
+    "url": "https://www.istrapedia.hr/en/teme/61/nacionalno-skolstvo-u-istri/",
+    "by": "Paulo Gregorović · Istrapedia",
+    "date": "Voce di sintesi consultata per il confronto delle cronologie",
+    "origin": "Riporta una diversa tradizione sul primato della prima scuola croata partigiana, datata 1944 e associata a Dušan Tumpić.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ab82e651244546": {
+    "title": "Osnovna šola na Krasu pod Zavezniško vojaško upravo",
+    "url": "https://www.sistory.si/cdn/publikacije/38001-39000/38291/kronika_2015-3-low.pdf#page=275",
+    "by": "Miroslava Cencič · Kronika",
+    "date": "2015 · vol. 63, n. 3, pp. 627–644",
+    "origin": "Studio storico sulle scuole del Carso sotto il Governo Militare Alleato. Riporta l’apertura delle scuole slovene l’8 ottobre 1945, dati sulle scuole di Trieste e i conflitti tra amministrazione e consigli dei genitori.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f29ccf0bfa8465": {
+    "title": "Slovensko šolstvo v coni A Julijske krajine 1945/46",
+    "url": "https://www.dlib.si/listalnik/URN_NBN_SI_DOC-DEG2MIZ7/index.html",
+    "by": "Metka Gombač · Šolska kronika",
+    "date": "2006",
+    "origin": "Studio sul sistema scolastico sloveno nella zona A nel 1945–46. Distingue le amministrazioni e i programmi e registra le richieste dei consigli dei genitori.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f0ba0fa798927d": {
+    "title": "Education Policy and the National Question in Socialist Yugoslavia: Italian Language Schools in Istria and Rijeka",
+    "url": "https://hrcak.srce.hr/en/file/275580#page=23",
+    "by": "Vanni D’Alessio",
+    "date": "2017",
+    "origin": "Studio sulle scuole italiane di minoranza in Istria e a Fiume nella Jugoslavia socialista. Analizza le scelte familiari e la restrizione dell’accesso negli anni Cinquanta; il caso istituzionale è distinto dall’italianizzazione fascista.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-459dc19576aed6": {
+    "title": "Primorski slovenski biografski leksikon · 18. zvezek",
+    "url": "https://www.sistory.si/cdn/publikacije/1-1000/274/Primorski_slovenski_biografski_leksikon_18.pdf#page=17",
+    "by": "Primorski slovenski biografski leksikon",
+    "date": "Voce biografica · vol. 18",
+    "origin": "Biografia indipendente che registra nascita a Ponikve, sette anni di scuola italiana ad Avber, studi a Gorizia e Capodistria e successiva attività scolastica partigiana.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a1322cd4d1c847": {
+    "title": "Studii istroromâne. I. Texte, prefață, pp. 118–119",
+    "url": "https://ebib.inst-puscariu.ro/bibliotecadigitala/operasextilpuscariu/pdf/ISP-Studii-istroromane-vol1-Puscariu-1906.pdf#page=6",
+    "by": "Sextil Pușcariu · Academia Română",
+    "date": "1906",
+    "origin": "Nella prefazione l’autore identifica i raccoglitori, i narratori e i criteri di trascrizione.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a52c3d48e1827d": {
+    "title": "Old Slavonic Influences in Istro-Romanian · Revue des études sud-est européennes, XXXII, 1–2, pp. 89–101",
+    "url": "https://revista.acadsudest.ro/Arhiv%C4%83/Revista%201994/RESEE%201994%2C%201-2.pdf#page=91",
+    "by": "Elena Scărlătoiu · Institutul de Studii Sud-Est Europene",
+    "date": "1994",
+    "origin": "Ricostruzione delle raccolte novecentesche. Il passo sui due fratelli e sui quaranta testi è a pagina 96 della rivista.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e46140ae3c11b6": {
+    "title": "Calindaru lu rumeri din Istrie. Anu 1905",
+    "url": "https://commons.wikimedia.org/wiki/File:Title_page_Calindaru_lu_rumeri_din_Istrie_1905.png",
+    "by": "Andrei Glavina e Constantin Diculescu · Gutenberg, Joseph Göbl",
+    "date": "1905",
+    "origin": "Il frontespizio conserva i nomi degli autori, la città di stampa e l’anno. La riproduzione digitale è contrassegnata come pubblico dominio.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b0f8620b7aca1a": {
+    "title": "Glavina, Andrej",
+    "url": "https://www.istrapedia.hr/en/natuknice/1662/glavina-andrej",
+    "by": "Istrapedia · Istarska županija",
+    "date": "",
+    "origin": "Voce biografica croata sull’insegnante, il calendario e il comune di Valdarsa.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-d35ca80388d086": {
+    "title": "Istro-Romanian Language: žejånski and vlåški",
+    "url": "https://istrox.ling-phil.ox.ac.uk/istro-romanian-language-zejanski-and-vlaski",
+    "by": "ISTROX · University of Oxford",
+    "date": "",
+    "origin": "Il progetto di Oxford descrive la scuola di Glavina, le due comunità di parlanti e le attività linguistiche dei primi anni Duemila.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-17e6bd3b78b6a4": {
+    "title": "Zbliževanja in odmiki. Medkulturni stiki v slovanskih jezikih in literaturah, str. 73",
+    "url": "https://zdsds.si/wp-content/uploads/2023/09/philoslavica_book_2022_v1.pdf#page=74",
+    "by": "Zveza društev Slavistično društvo Slovenije",
+    "date": "2022",
+    "origin": "Il contributo sloveno riproduce un brano della lettera aperta di Glavina del 1906 e propone per la scuola la cronologia 1919–1925.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-d769e1738982d5": {
+    "title": "Stories from the past",
+    "url": "https://www.vlaski-zejanski.com/en/price-iz-proslosti",
+    "by": "Očuvanje vlaškog i žejanskog jezika",
+    "date": "",
+    "origin": "Le schede distinguono chi raccontò la storia, chi la mise per iscritto e chi oggi la legge. Si può passare al testo e all’audio originale del progetto.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-8c5518e126bdf8": {
+    "title": "Cum ăs folele? – What is a Bagpipe Like?",
+    "url": "https://www.vlaski-zejanski.com/en/price-iz-proslost-audio/cum-s-folele-what-is-a-bagpipe-like-6",
+    "by": "Očuvanje vlaškog i žejanskog jezika",
+    "date": "",
+    "origin": "La pagina affianca la lettura del pronipote del musicista e la traduzione della descrizione dello strumento.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6488474f1b8189": {
+    "title": "Žejane",
+    "url": "https://www.istrapedia.hr/hr/natuknice/3193/zejane",
+    "by": "Istrapedia · Istarska županija",
+    "date": "",
+    "origin": "La scheda distingue il paese della Ciceria dall’area più meridionale in cui si parla il vlaški.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9de8df9ae03094": {
+    "title": "About this project",
+    "url": "https://www.vlaski-zejanski.com/en/o-projektu",
+    "by": "Očuvanje vlaškog i žejanskog jezika",
+    "date": "2005–2007",
+    "origin": "Il gruppo racconta l’incontro ad Astoria e la collaborazione con l’associazione Tragovi e il museo etnografico istriano.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-397c13686b6bfe": {
+    "title": "Dokumentiranje vlaškog/žejanskog jezika (ruo)",
+    "url": "https://cji.uniri.hr/hr/dokumentiranje-vlaskogzejanskog-jezika-ruo/",
+    "by": "Centar za jezična istraživanja · Sveučilište u Rijeci",
+    "date": "2015",
+    "origin": "La presentazione universitaria distingue registrazioni, testi trascritti e traduzioni progettate per il corpus.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b732af16756874": {
+    "title": "Istra. Kalendar godišnjica 2011",
+    "url": "https://vizz.gkc-pula.hr/media/filer_public/82/8f/828f64b7-5789-4b39-9141-25e711a9ed0d/istra_kalendar_godisnjica_2011.pdf#page=16",
+    "by": "Gradska knjižnica i čitaonica Pula",
+    "date": "2011",
+    "origin": "Il calendario della biblioteca registra la nascita a Susgnevizza e la morte a Pola.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-bbc0bde15fa419": {
+    "title": "Censimento ebrei 1938 · Prefettura di Trieste, Gabinetto",
+    "url": "https://archiviodistatotrieste.it/wp-content/uploads/patrimonio/inventari/Censimento-ebrei-1938_Prefettura-di-Trieste_Gabinetto.pdf#page=1",
+    "by": "Archivio di Stato di Trieste",
+    "date": "Censimento del 22 agosto 1938; trascrizione pubblicata nel 2020",
+    "origin": "Fondo Prefettura di Trieste, Gabinetto. La trascrizione riporta i campi dei moduli e segnala che, per l’alto numero di nominativi, sono possibili errori di trascrizione.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-05ed71418129c6": {
+    "title": "Regio decreto-legge 5 settembre 1938, n. 1390 · scuola fascista",
+    "url": "https://www.gazzettaufficiale.it/eli/gu/1938/09/13/209/sg/pdf#page=6",
+    "by": "Gazzetta Ufficiale del Regno d’Italia",
+    "date": "13 settembre 1938",
+    "origin": "Testo del decreto «Provvedimenti per la difesa della razza nella scuola fascista».",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9e6b97950c913c": {
+    "title": "Regio decreto-legge 17 novembre 1938, n. 1728",
+    "url": "https://www.gazzettaufficiale.it/eli/gu/1938/11/19/264/sg/pdf#page=2",
+    "by": "Gazzetta Ufficiale del Regno d’Italia",
+    "date": "19 novembre 1938",
+    "origin": "Testo del decreto «Provvedimenti per la difesa della razza italiana», compreso l’articolo 9 sulla registrazione anagrafica.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-18553be1a3b2ec": {
+    "title": "25 aprile 2023 · Rita Rosani, ebrea partigiana",
+    "url": "https://archiviodistatotrieste.it/documento-del-mese/25-aprile-2023-festa-della-liberazione-rita-rosani-ebrea-partigiana/",
+    "by": "Archivio di Stato di Trieste",
+    "date": "25 aprile 2023",
+    "origin": "Cita il foglio matricolare del Distretto militare di Trieste, b. 101, e riassume famiglia, formazione e attività di Rita.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-d7e8dd0714cc13": {
+    "title": "Rosani (ma Rosenzweig), Rita · Dizionario biografico",
+    "url": "https://resistentiebrei.cdec.it/dizionario-biografico/scheda/?r=IT-CDEC-EACCPF0002-000468",
+    "by": "Fondazione CDEC · Liliana Picciotto",
+    "date": "Scheda biografica consultata nel 2026",
+    "origin": "La voce distingue dati anagrafici e archivistici da una ricostruzione basata anche su corrispondenza, memorie partigiane e bibliografia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f03b993a01074a": {
+    "title": "Rosani, Rita · CDEC Digital Library",
+    "url": "https://digital-library.cdec.it/cdec-opac/person/detail/person-it-cdec-eaccpf0001-000423/rosani%20%28ma%20rosenzweig%29-rita",
+    "by": "Fondazione CDEC · Digital Library",
+    "date": "Catalogo archivistico",
+    "origin": "Scheda di autorità: professione di insegnante, luogo e date di nascita e morte, rimando al Fondo CDEC b. 16, fasc. 353.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f0badf0ebb7a1e": {
+    "title": "Giorno della memoria 2023 · Arresto dell’ebreo Vittorio Hering",
+    "url": "https://archiviodistatotrieste.it/documento-del-mese/giorno-della-memoria-2023-arresto-dellebreo-vittorio-hering/",
+    "by": "Archivio di Stato di Trieste",
+    "date": "27 gennaio 2023",
+    "origin": "Fonte principale per matricola Coroneo n. 16.106, lettere, trasferimenti, liberazione, rimpatrio e istanza del 1964.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-28c22ab95862db": {
+    "title": "Hering, Vittorio · CDEC Digital Library",
+    "url": "https://digital-library.cdec.it/cdec-opac/person/detail/person-7335/hering-vittorio",
+    "by": "Fondazione CDEC · Digital Library",
+    "date": "Catalogo archivistico",
+    "origin": "Scheda di autorità con date e luoghi che divergono dall’articolo dell’Archivio di Stato. Viene mantenuta come descrizione indipendente e non armonizzata.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-eb68be5e065305": {
+    "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
+    "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=56",
+    "by": "Silva Bon · Società di Studi Fiumani",
+    "date": "Trieste, 2004",
+    "origin": "Capitolo II, pp. 51–60; p. 54 a stampa ricostruisce il censimento dalle copie comunitarie e archivistiche e discute l’inserimento dei dati successivi.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-57822292d0a41c": {
+    "title": "Židovska općina Rijeka",
+    "url": "https://www.develop.cendo.hr/Opcine?id=20",
+    "by": "CENDO · Istraživački i dokumentacijski centar",
+    "date": "Scheda sulla comunità ebraica di Rijeka",
+    "origin": "La sezione sulla comunità riporta separatamente 1.783 persone per Fiume con la provincia e 143 per Susak con il Primorje nel 1938.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-8cc2279ebc7c23": {
+    "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
+    "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=62",
+    "by": "Silva Bon · Società di Studi Fiumani",
+    "date": "Trieste, 2004",
+    "origin": "Capitolo II, p. 60 a stampa: tabelle sulle attività, le professioni e le posizioni lavorative delle 1.635 persone comprese nella ricostruzione.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-02e161d2385e06": {
+    "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
+    "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=91",
+    "by": "Silva Bon · Società di Studi Fiumani",
+    "date": "Trieste, 2004",
+    "origin": "Capitolo III, p. 89 a stampa: Prefettura, b. 264; 701 schede di lavoro e successive liste per individuare proprietà, ditte e attività economiche.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-40ed244c01858e": {
+    "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
+    "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=99",
+    "by": "Silva Bon · Società di Studi Fiumani",
+    "date": "Trieste, 2004",
+    "origin": "Capitolo III, p. 97 a stampa: prospetto prefettizio del 1942 con 49 uomini e 32 donne assegnati al lavoro nella provincia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7fabced705df75": {
+    "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
+    "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=116",
+    "by": "Silva Bon · Società di Studi Fiumani",
+    "date": "Trieste, 2004",
+    "origin": "Capitolo IV, p. 114 a stampa: Silva Bon riporta il ricordo postbellico di Arminio Klein sull’uso del registro comunale da parte della polizia tedesca; la nota 6 cita l’Archivio Centrale della Croazia, 2235/22a-45.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-901a8f4f932b76": {
+    "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
+    "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=118",
+    "by": "Silva Bon · Società di Studi Fiumani",
+    "date": "Trieste, 2004",
+    "origin": "Capitolo IV, p. 116 a stampa; nota 13 cita Archivio Centrale della Croazia, 2235/22a-45, verbale di Fiume del 3 giugno 1947 firmato da Arminio Klein e da Francesco, il cui cognome è illeggibile.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9140f30274ec8e": {
+    "title": "Fondovi · Riječka prefektura i Riječka kvestura",
+    "url": "https://www.riarhiv.hr/fondovi.html",
+    "by": "Državni arhiv u Rijeci",
+    "date": "Guida ai fondi archivistici",
+    "origin": "Il catalogo descrive la Prefettura di Fiume come HR-DARI-8 e la Questura come HR-DARI-53.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c480b8c570bf25": {
+    "title": "7 dicembre 1943 · Destinazione lager",
+    "url": "https://www.comune.trieste.it/media/files/032006/attachment/Catalogo-Destinazione-lager-_-WEB.pdf#page=18",
+    "by": "Comune di Trieste · Civico Museo della Risiera di San Sabba",
+    "date": "Catalogo della mostra, 2024",
+    "origin": "La sezione metodologica ricostruisce i primi 157 deportati ebrei da Trieste attraverso documenti sloveni, registri del carcere, CDEC e Bad Arolsen.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c4ec334c0d9573": {
+    "title": "I deportati · convoglio del 7 dicembre 1943",
+    "url": "https://www.comune.trieste.it/media/files/032006/attachment/Catalogo-Destinazione-lager-_-WEB.pdf#page=37",
+    "by": "Comune di Trieste · Civico Museo della Risiera di San Sabba",
+    "date": "Catalogo della mostra, 2024",
+    "origin": "Per Massimiliano Deutsch, arrestato a Fiume e aggiunto ai detenuti del Coroneo alla stazione di Trieste, si veda la ricostruzione del convoglio.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-fd1d6afb9ffdfa": {
+    "title": "I nomi dei deportati ebrei del 7 dicembre 1943",
+    "url": "https://www.comune.trieste.it/media/files/032006/attachment/Catalogo-Destinazione-lager-_-WEB.pdf#page=42",
+    "by": "Comune di Trieste · Civico Museo della Risiera di San Sabba",
+    "date": "Catalogo della mostra, 2024",
+    "origin": "Elenco nominativo del convoglio, presentato come risultato di una ricerca incrociata.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f697804ef1af7c": {
+    "title": "«Basta, qui siamo finiti!» 1938: le leggi razziste a Trieste",
+    "url": "https://arts.units.it/retrieve/e2913fdd-9021-f688-e053-3705fe0a67e0/catalogo_mostra1938_SRb.pdf#page=166",
+    "by": "Tullia Catalan, Annalisa Di Fant, Matteo Perissinotto (a cura di) · EUT",
+    "date": "2019",
+    "origin": "P. 166 del PDF, catalogo EUT pubblicato nel 2019: facsimile e didascalia di una lettera clandestina di Hering indirizzata a Gina Rigo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-299e6a0345cf86": {
+    "title": "Sumarni inventar: Jugoslavenski zbjeg u Egiptu, 1944.–1946.",
+    "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=3",
+    "by": "Državni arhiv u Splitu · Maja Kovačević Kuzmanić",
+    "date": "Inventario, 2021; fondo 1943–1946",
+    "origin": "L’inventario del fondo HR-DAST-23 descrive il trasferimento dalle isole, l’avvio del 31 dicembre 1943, il passaggio per Bari e la distinzione tra campi italiani e campi egiziani. È un inventario archivistico, non un diario individuale. Per riprodurre i documenti originali valgono le condizioni dell’archivio; qui si cita il catalogo senza riprodurne le carte.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7ca28efad300e1": {
+    "title": "El Shatt – Zbjeg iz Hrvatske u pustinji Sinaja, Egipat (1944. – 1946.)",
+    "url": "https://www.hismus.hr/hr/izlozbe/arhiva-izlozbi/el-shatt-zbjeg-iz-hrvatske-u-pustinji-sinaja-egipat-1944-1946/",
+    "by": "Hrvatski povijesni muzej",
+    "date": "Mostra 2007–2008",
+    "origin": "Scheda istituzionale che inquadra il campo e il rimpatrio tra febbraio 1944 e marzo 1946 e indica oltre 30.000 evacuati. Conteggio e intervallo sono attribuiti al museo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-cb9a3436aeed95": {
+    "title": "What Becomes a Refugee Camp? Making Camps for European Refugees in North Africa and the Middle East, 1943–46",
+    "url": "https://academic.oup.com/jrs/advance-article/doi/10.1093/jrs/fead042/7223947",
+    "by": "Katherine Mackinnon e Benjamin Thomas White",
+    "date": "2023",
+    "origin": "Studio storico sul funzionamento dei campi nordafricani e mediorientali; ricostruisce le procedure di trasferimento in Egitto da porti, ferrovia, canale e camion. Consultato come ricerca, non come testimonianza di un singolo profugo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-3b612533663195": {
+    "title": "Sumarni inventar: Jugoslavenski zbjeg u Egiptu, 1944.–1946.",
+    "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=4",
+    "by": "Državni arhiv u Splitu · Maja Kovačević Kuzmanić",
+    "date": "2021",
+    "origin": "Descrive i sette campi, i distretti, le tende, i comitati e i servizi. Le carte originali sono soggette alle condizioni di accesso e riproduzione dell’archivio; qui si usa il testo dell’inventario come guida alla documentazione.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-326fe14193f38a": {
+    "title": "Egipatska vlada i rješavanje izbjegličke problematike tijekom Drugoga svjetskog rata",
+    "url": "https://hrcak.srce.hr/129065",
+    "by": "Kornelija Ajlec",
+    "date": "Časopis za suvremenu povijest, 46/2, 2014, pp. 295–318",
+    "origin": "Articolo storico in croato con abstract in inglese. Esamina i negoziati tra il governo egiziano, le autorità britanniche e MERRA/UNRRA, incluse le condizioni egiziane sull’accoglienza e sul rimpatrio; non raccoglie una testimonianza araba di un residente del campo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c43d5c1b495746": {
+    "title": "El Shatt, the United Nations Relief and Rehabilitation Administration's refugee camp for Yugoslavs",
+    "url": "https://www.loc.gov/item/2017870127/",
+    "by": "Otto Gilmore, fotografo",
+    "date": "Settembre 1944",
+    "origin": "Scheda della Prints and Photographs Division, Library of Congress, LCCN 2017870127, riproduzione LC-DIG-fsa-8d38046. Il catalogo riporta una didascalia d’epoca sulla banda di giovani rifugiati e sulla fisarmonica; non identifica i soggetti. La scheda indica nessuna restrizione nota e la collezione FSA/OWI come pubblico dominio.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-126010e0f4733f": {
+    "title": "UNRRA Photographs · Middle East records",
+    "url": "https://search.archives.un.org/downloads/reports/unrra-photographs-itemList.html",
+    "by": "United Nations Archives · United Nations Relief and Rehabilitation Administration",
+    "date": "Schede fotografiche, 1945–1948 (intervallo del catalogo)",
+    "origin": "L’elenco archivistico comprende schede su scuola, fogli di notizie, tavoli per il bucato, botteghe e famiglie a El Shatt. Le date assegnate a molti record sono intervalli ampi, non date di scatto; la pagina è un repertorio, non una licenza per riutilizzare le fotografie. Nessuna immagine UN è riprodotta qui.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-72ba272885fcf6": {
+    "title": "Makarski primorci u zbjegu, 1943.–1946. : Gradski muzej Makarska, listopad – prosinac, 2003.",
+    "url": "https://katalog-knjiznica.etnografski-muzej-split.hr/hr/Predmet/4874/7",
+    "by": "Velimir Urlić · Gradski muzej Makarska",
+    "date": "Catalogo della mostra, 2003",
+    "origin": "Record bibliografico consultato nel catalogo della biblioteca del Museo etnografico di Spalato: identifica una mostra e un volume di 110 pagine sul litorale di Makarska e sullo zbjeg. La scheda bibliotecaria attesta il catalogo, non il contenuto di pagine non consultate.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e245594842fb42": {
+    "title": "Sumarni inventar: Jugoslavenski zbjeg u Egiptu, 1944.–1946.",
+    "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=105",
+    "by": "Državni arhiv u Splitu · Maja Kovačević Kuzmanić",
+    "date": "2021; serie sul rimpatrio 1945–1946",
+    "origin": "Descrive la commissione, i trasporti I–XIX, i rapporti, i rientri fuori dai convogli e l’indice di oltre 29.000 persone. La data del fondo, la serie archivistica e le date individuali sono elementi distinti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-65f2e84b4d8883": {
+    "title": "Migracije u Italiju, El Shatt, Izrael",
+    "url": "https://archives.zost.hr/items/show/185",
+    "by": "Archivio della Comunità ebraica di Spalato",
+    "date": "1943–1944 · 69 fogli, serie archivistica",
+    "origin": "La scheda cataloga elenchi di profughi ebrei jugoslavi distribuiti in regioni italiane, una lista danneggiata di Bari, assegnazioni di tende a El Shatt e una lista di partenze per la Palestina. Le carte non sono digitalizzate in questa scheda; non sono usate come lista generale degli evacuati.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-792cf39685bb16": {
+    "title": "Žena u likovnoj umjetnosti narodne revolucije",
+    "url": "https://www.hismus.hr/media/documents/izdavastvo/ID-5-1978_%C5%BDena_u_likovnoj_umjetnosti_narodne_revolucij.pdf#page=26",
+    "by": "Muzej revolucije naroda Hrvatske · catalogo della mostra",
+    "date": "1978",
+    "origin": "Le pagine 25–26 del catalogo registrano il profilo di Ružić, il suo lavoro nel comitato e l’opera «Djevojčice». Il PDF è consultato come fonte; non si riproduce il disegno, per il quale la scheda non dichiara una licenza aperta.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c74241de9735a3": {
+    "title": "Dizajn u ekstremnim uvjetima: O grafičkom oblikovanju u zbjegu El Shatt",
+    "url": "https://dizajn.hr/blog/dizajn-u-ekstremnim-uvjetima-o-grafickom-oblikovanju-u-zbjegu-el-shatt/",
+    "by": "Darko Fritz e Ivan Ramljak · Hrvatsko dizajnersko društvo",
+    "date": "10 dicembre 2025",
+    "origin": "Articolo basato sulla ricerca di Ivan Ramljak e su materiali del Museo della città di Spalato e della Library of Congress. Conferma le date di vita 1919–1992 di Ružić e il suo lavoro grafico con Kuzma Vitaljić. Le immagini dell’articolo non sono riprodotte in questa scheda.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c3400d0608595a": {
+    "title": "Žena u likovnoj umjetnosti narodne revolucije",
+    "url": "https://www.hismus.hr/media/documents/izdavastvo/ID-5-1978_%C5%BDena_u_likovnoj_umjetnosti_narodne_revolucij.pdf#page=32",
+    "by": "Muzej revolucije naroda Hrvatske · catalogo della mostra",
+    "date": "1978",
+    "origin": "Il catalogo descrive gli studi di Vitaljić, l’invio in Egitto per preparare le lezioni e i dipinti «Šatori» e «Kantina». Il PDF è consultato per il testo e i dati d’inventario; le opere non sono riprodotte.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-249f89a590c1da": {
+    "title": "Moji dopisi i pjesme, Nola Ante iz Podgore, El Shatt, II. a Srednje narodne škole",
+    "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=25",
+    "by": "Ante Nola · voce dell’inventario del fondo HR-DAST-23",
+    "date": "Data non indicata nell’inventario",
+    "origin": "L’item 105 descrive un quaderno dell’alunno Ante Nola di Podgora, classe II.a a El Shatt, con componimenti e poesie. È stata consultata la descrizione archivistica; la scheda non offre la scansione dell’originale né una data biografica.",
+    "link": "Apri la fonte"
+  },
   "ricerca-9e73ed7bf6bea7": {
     "title": "L’intervento di Claudio Bronzin davanti al Consiglio comunale di Cascina",
     "url": "https://www.comune.cascina.pi.it/s3prod/uploads/ckeditor/attachments/6/7/9/0/5/Verbale_CC_13.Febbraio.2019.Approvato.pdf#page=33",
@@ -1732,6 +2985,14 @@ const researchDocuments = [
     "origin": "La strategia turistica comunale di Izola ricorda che il nucleo originario sorgeva su un’isola, poi collegata alla terraferma. Le forme Isola/Izola compaiono anche in cartografia istituzionale. Il dossier collega il porto e la lavorazione del pesce alle voci di Angela Gombač e Marija Hrvatin: testimonianze personali, non un’unica esperienza attribuibile a tutte le lavoratrici.",
     "link": "Apri la fonte"
   },
+  "ricerca-c5d3580fbfd048": {
+    "title": "La circoscrizione",
+    "url": "https://primacircoscrizione.comune.trieste.it/la-circoscrizione/",
+    "by": "Comune di Trieste · I Circoscrizione amministrativa",
+    "date": "",
+    "origin": "La circoscrizione dell’Altipiano Ovest elenca i borghi nelle due lingue. La coppia «Santa Croce» e «Križ» identifica il luogo di nascita di Danilo Sedmak sul Carso triestino.",
+    "link": "Apri la fonte"
+  },
   "ricerca-1c1242cfca11bc": {
     "title": "Statut Mestne občine Koper",
     "url": "https://www.koper.si/wp-content/uploads/2026/09/Statut-Mestne-obcine-Koper-NPB7.pdf#page=3",
@@ -1964,6 +3225,54 @@ const researchDocuments = [
     "origin": "Split e Spalato sono forme documentate dalla pagina bilingue della città turistica. Il portale descrive la crescita urbana attorno al palazzo di Diocleziano, avviato nel 293; la stessa istituzione avverte che l’origine ultima del nome Split resta incerta e presenta più ipotesi. La nota registra varianti senza trasformare una spiegazione etimologica in certezza.",
     "link": "Apri la fonte"
   },
+  "ricerca-978475931ef864": {
+    "title": "Šušnjevica",
+    "url": "https://istra.lzmk.hr/clanak/susnjevica",
+    "by": "Leksikografski zavod Miroslav Krleža",
+    "date": "",
+    "origin": "La voce localizza l’abitato del comune di Chersano.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-8206ba9cf76415": {
+    "title": "Seznam krajevnih imen v Avstrijskem primorju (1900)",
+    "url": "https://www.sistory.si/cdn/publikacije/36001-37000/36060/Primorska-1900.html",
+    "by": "SIstory · Inštitut za novejšo zgodovino",
+    "date": "",
+    "origin": "Il repertorio colloca Gimino nel distretto di Pisino.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2ce7d5d2003db1": {
+    "title": "Žminj",
+    "url": "https://www.istrapedia.hr/en/natuknice/1524/zminj",
+    "by": "Istrapedia · Istarska županija",
+    "date": "",
+    "origin": "Il centro dell’abitato si trova circa quindici chilometri a sud di Pisino.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9d37d539867595": {
+    "title": "Seznam krajevnih imen v slovenski Istri (1910)",
+    "url": "https://www.sistory.si/cdn/publikacije/36001-37000/36058/Istra-1910.html",
+    "by": "SIstory · Inštitut za novejšo zgodovino",
+    "date": "",
+    "origin": "Il repertorio registra le due grafie nell’area di Pinguente.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9605d869a2a369": {
+    "title": "Brgudac",
+    "url": "https://www.istrapedia.hr/hr/natuknice/302/brgudac",
+    "by": "Istrapedia · Istarska županija",
+    "date": "",
+    "origin": "La scheda colloca il paese nel comune di Lanischie.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f5c2151b2b39fb": {
+    "title": "Building Yugoslavia in the Sand: Dalmatian Refugees in Egypt, 1944–1946",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4088E6E6287587AC3477CB624B0E5DB2/S0037677920000856a.pdf/building_yugoslavia_in_the_sand_dalmatian_refugees_in_egypt_19441946.pdf#page=1",
+    "by": "Florian Bieber · Slavic Review",
+    "date": "",
+    "origin": "Lo studio localizza il cimitero di El Shatt.",
+    "link": "Apri la fonte"
+  },
   "ricerca-7ecd9bd25cd91f": {
     "title": "Emigrazione italiana verso l’Austria (1870–1914): Trieste come luogo di destinazione e di accoglienza",
     "url": "https://sa-fvg.cultura.gov.it/fileadmin/materiali/DORSI_Pierpaolo__Emigrazione_italiana_verso_l_Austria_1870-1914.pdf#page=8",
@@ -2102,6 +3411,136 @@ const researchDocuments = [
   }
 };
   const additions = {
+  "alojzija-cebron": {
+    "name": "Alojzija Čebron",
+    "placeId": "gorizia",
+    "otherPlaceIds": [],
+    "eraId": "impero",
+    "years": "1887–1958",
+    "place": "Batuje, Alessandria, Egitto",
+    "headline": "Alojzija Čebron, una balia che tornò due volte",
+    "teaser": "Nel racconto della figlia Ivana, Alojzija partì per Alessandria nel 1906 lasciando a casa una bambina ancora in fasce. Tornò una prima volta, poi riprese la via dell’Egitto nel 1925.",
+    "sections": [
+      {
+        "title": "La neonata affidata alla cognata",
+        "text": "Alojzija nacque nel 1887 e nel 1906 sposò Ivan Čebron. Nello stesso anno ebbe la figlia Marija e partì per Alessandria per lavorare come balia nella famiglia greca Lydis. La neonata restò con la cognata in un paese vicino. È la figlia Ivana, nata più tardi, a trasmettere questo ricordo: la partenza e la cura affidata a una parente sono documentate da una testimonianza familiare raccolta molti decenni dopo.",
+        "refs": [
+          "ricerca-9bdcbf8d3f2c31",
+          "ricerca-89386eb5646c7f"
+        ]
+      },
+      {
+        "title": "Un anello per il primo dentino",
+        "text": "Dopo aver allattato la primogenita, rimase come bambinaia anche per Despina. Quando la famiglia Lydis andava in vacanza in Grecia, Alojzija la accompagnava. Ivana ricordava che Fanny Lydis le regalò un anello per il primo dentino della bambina. Il racconto colloca quel dono in un rapporto di lavoro che poteva includere fiducia e vicinanza familiare; non cancella la separazione dalla figlia lasciata a casa.",
+        "refs": [
+          "ricerca-dc68d8ce64b41d"
+        ]
+      },
+      {
+        "title": "La seconda partenza",
+        "text": "Alojzija rientrò intorno al 1910 o 1911 e più tardi ebbe due figli maschi. Il ricordo familiare dice che il salario in Egitto servì a riparare la casa e acquistare terra. Nel 1925 partì di nuovo e rimase per cinque anni come bambinaia. Un avviso giudiziario del 1947, successivo ai viaggi, identifica Alojzija come madre e tutrice del figlio Avgust e come residente a Batuje. Questo atto indipendente rende verificabili nome e legame familiare, mentre le due migrazioni restano affidate alla testimonianza di Ivana.",
+        "refs": [
+          "ricerca-c8e345c555af47",
+          "ricerca-a6d7daa1dab84c"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "Un avviso giudiziario nomina madre e tutrice",
+      "body": "Il 19 febbraio 1947 l’Uradni list pubblicò l’avviso del Tribunale distrettuale popolare di Ajdovščina sul procedimento per dichiarare morto Avgust Čebron, scomparso durante la guerra. Il testo nomina Alojzija Čebron di Batuje come madre e tutrice. L’avviso verifica il rapporto familiare e la residenza, non la sua emigrazione.",
+      "refs": [
+        "ricerca-a6d7daa1dab84c"
+      ]
+    }
+  },
+  "marija-koron": {
+    "name": "Marija Koron",
+    "placeId": "gorizia",
+    "otherPlaceIds": [],
+    "eraId": "fascismo",
+    "years": "1932/1934–1956",
+    "place": "Batuje, Il Cairo, Egitto, Fiume",
+    "headline": "Marija Koron, una vita di cura al Cairo",
+    "teaser": "Claudia Roden ricordava la donna del Goriziano che si era presa cura di lei da bambina al Cairo. Si chiamava Marija Koron. Una fotografia di famiglia e la corrispondenza dei Douek permettono di seguire il suo lavoro in Egitto.",
+    "sections": [
+      {
+        "title": "Un’altra Marija del Goriziano",
+        "text": "Marija Koron veniva da Batuje ed è distinta da Marija Čebron, la figlia di Alojzija. La ricerca del SEM la presenta nubile e senza figli; riferisce che aveva 32 anni all’inizio del lavoro con la famiglia Douek. Katja Škrlj riporta un’email di Ellis Douek del 2006 che fa risalire l’arrivo al 1932. La ricerca del SEM data invece il servizio al 1934 e una fotografia reca la stessa data. Le fonti possono riferirsi all’arrivo in Egitto e all’inizio del servizio, ma non lo chiariscono.",
+        "refs": [
+          "ricerca-bfc2e7ec4424f8",
+          "ricerca-c7f726389ccd72"
+        ]
+      },
+      {
+        "title": "Vivere con i bambini",
+        "text": "Marija si occupò di Ellis, Claudia e Zaki e visse nella casa della famiglia per circa vent’anni. In un ricordo raccolto dal SEM, Claudia Roden la descrive come presenza quotidiana che le offriva sicurezza e compagnia, anche nei tragitti in città. Un’intervista pubblicata dallo Smithsonian conferma, con parole della stessa Roden, che la tata veniva dalla Slovenia e parlava italiano con i bambini; non ne riporta il cognome. Il nome completo si ricava dagli studi che collegano la testimone alla famiglia Koron.",
+        "refs": [
+          "ricerca-bfc2e7ec4424f8",
+          "ricerca-a5f19beae7d865"
+        ]
+      },
+      {
+        "title": "Una fotografia e un ritorno",
+        "text": "Nel 1956 i Douek partirono dall’Egitto durante la crisi di Suez. La testimonianza di Ellis riportata da Škrlj dice che Marija tornò a Fiume; l’articolo del SEM parla del suo ritorno a casa dopo circa vent’anni. Una fotografia datata 1934 la ritrae con Nelly ed Ellis Douek al Cairo. Nel 2008 Claudia incontrò la nipote di Marija, Jožica Vetrh. La fotografia e l’incontro del 2008 documentano due momenti del rapporto, ma nessuno dei due è un documento di viaggio o di assunzione.",
+        "refs": [
+          "ricerca-c7f726389ccd72",
+          "ricerca-bfc2e7ec4424f8"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "La didascalia di una fotografia del Cairo",
+      "body": "Nel volume Krila migracij una fotografia reca la didascalia “Marija Koron, Nelly in Ellis Douek, Kairo 1934”. La fonte attribuisce l’immagine all’archivio privato di Claudia Roden; non sono indicati fotografo né licenza di riuso. La fotografia è collegata come documento, senza riprodurla.",
+      "refs": [
+        "ricerca-c7f726389ccd72"
+      ]
+    }
+  },
+  "felicita-koglot-peric": {
+    "name": "Felicita Koglot Peric",
+    "placeId": "gorizia",
+    "otherPlaceIds": [],
+    "eraId": "fascismo",
+    "years": "1899–1975",
+    "place": "Bilje, Alessandria, Egitto",
+    "headline": "Felicita Koglot Peric, due partenze e una lettera",
+    "teaser": "Felicita partì per Alessandria per mettere da parte il denaro del matrimonio. Dopo il ritorno, si sposò e divenne madre; la necessità la riportò in Egitto. Le lettere fra lei e Franc fanno vedere i legami familiari da entrambe le sponde.",
+    "sections": [
+      {
+        "title": "Denaro per sposarsi",
+        "text": "Felicita Koglot Peric nacque a Bilje il 27 febbraio 1899 e si formò per il lavoro domestico. Nel 1921 partì per Alessandria con un progetto preciso: guadagnare per potersi sposare con Franc Peric. Per tre anni fu la bambinaia di Marika in una famiglia greca. Rientrò nel 1924 e sposò Franc; nel 1925 nacque la loro prima figlia, Danila. Il profilo pubblico della raccolta Pisma e l’edizione del carteggio dell’Università di Nova Gorica documentano questa sequenza.",
+        "refs": [
+          "ricerca-8504545c3b06ac",
+          "ricerca-cb3ba9766e6568"
+        ]
+      },
+      {
+        "title": "Una lettera sulle ragazze appena arrivate",
+        "text": "Il 18 settembre 1923 Felicita scrisse a Franc da Alessandria. La lettera parla dell’incertezza della guerra, della povertà e della distanza fra i due. Riferisce anche di ragazze arrivate da poco dalle campagne: alcune, secondo lei, ricevevano una paga molto bassa per accudire tre bambini e svolgere altre mansioni. Felicita concludeva che non si dovevano mandare all’estero ragazze di diciassette anni a quelle condizioni. Non è un rapporto ufficiale sul lavoro domestico, ma una lavoratrice che giudica ciò che vede e sceglie cosa raccontare al fidanzato.",
+        "refs": [
+          "ricerca-3c59b5e49b3528"
+        ]
+      },
+      {
+        "title": "Il ritorno e la separazione dalla figlia",
+        "text": "Dopo la nascita di Danila, la povertà spinse Felicita a ripartire nel 1927. Si prese cura di Fredi in una famiglia ebrea; Danila rimase con i nonni a Bilje e Franc, a sua volta, partì a periodi per lavorare in Svizzera. Nel 1930 Felicita tornò definitivamente. Le lettere e il profilo biografico documentano due migrazioni di lavoro e la cura della figlia affidata ai nonni. La lettera del 1923 conserva un avvertimento di una giovane donna; quella del 1928, scritta da Franc da Bilje, mostra invece l’attesa di rivederla.",
+        "refs": [
+          "ricerca-8504545c3b06ac",
+          "ricerca-cb3ba9766e6568"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "Lettera di Felicita da Alessandria, 18 settembre 1923",
+      "body": "La scheda 362 della raccolta Pisma registra Felicita Koglot Peric come mittente, Franc Peric come destinatario, Alessandria e Bilje come estremi del percorso e lo sloveno come lingua. La trascrizione restituisce il suo commento sulle condizioni delle ragazze appena arrivate. Il documento e il facsimile restano sul sito della raccolta.",
+      "refs": [
+        "ricerca-3c59b5e49b3528"
+      ]
+    }
+  },
   "rosalia-devetak-juren": {
     "name": "Rosalia Devetak Juren",
     "placeId": "gorizia",
@@ -2447,6 +3886,263 @@ const researchDocuments = [
       ]
     }
   },
+  "carl-von-ghega": {
+    "name": "Carl Ritter von Ghega",
+    "placeId": "trieste",
+    "otherPlaceIds": [],
+    "eraId": "impero",
+    "years": "1802–1860",
+    "place": "Venezia e Trieste",
+    "headline": "L’ingegnere della linea",
+    "teaser": "Ingegnere nato a Venezia, Ghega lavorò sulle ferrovie del Nord e del Sud dell’Impero. Le fonti distinguono la sua direzione tecnica da chi eseguì i lavori: il memoriale del 1857 lo nomina per il tracciamento e affida i lotti di cantiere a più imprese.",
+    "sections": [
+      {
+        "title": "Studi e primi incarichi",
+        "text": "Carl Ghega nacque a Venezia il 10 gennaio 1802. Frequentò il collegio militare e completò a Padova un dottorato in matematica a diciassette anni. Prima di dedicarsi alle ferrovie lavorò a opere stradali e idrauliche in Veneto; dal 1836 al 1840 diresse un tratto della ferrovia Ferdinandea fra Lundenburg e Brno.",
+        "refs": [
+          "ricerca-95bd672f8a611c"
+        ]
+      },
+      {
+        "title": "Pianificare il collegamento meridionale",
+        "text": "Nel 1842 divenne responsabile della pianificazione complessiva della ferrovia statale meridionale e compì un viaggio di studio negli Stati Uniti. Al suo ritorno progettò il collegamento da Gloggnitz attraverso Graz e Lubiana fino a Trieste, comprendendo la traversata del Semmering e la discesa verso il Carso.",
+        "refs": [
+          "ricerca-95bd672f8a611c",
+          "ricerca-91bc0a5106a2e6"
+        ]
+      },
+      {
+        "title": "Il tracciato e le imprese",
+        "text": "Fra il 1855 e il 1857 Ghega seguì la tratta conclusiva da Lubiana a Trieste. Il memoriale del 1857 gli attribuisce la direzione immediata del tracciamento, ma assegna i lavori di sottofondo a imprese distinte. Morì a Vienna nel 1860. Nei documenti esaminati compare il nome dell’ingegnere e degli appaltatori, non quello dei manovali.",
+        "refs": [
+          "ricerca-91bc0a5106a2e6",
+          "ricerca-95bd672f8a611c",
+          "ricerca-99a906b4304fbd"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "Il responsabile del tracciamento",
+      "body": "L’opuscolo del 1857 nomina «Dr. Carl Ghega» come direttore immediato della tracciatura e assegna i lotti del sottofondo a diverse imprese. È una distinzione documentaria: il progetto ha un responsabile tecnico, ma il lavoro materiale è affidato a più appaltatori.",
+      "refs": [
+        "ricerca-91bc0a5106a2e6"
+      ]
+    }
+  },
+  "josip-kopac": {
+    "name": "Josip Kopač",
+    "placeId": "trieste",
+    "otherPlaceIds": [],
+    "eraId": "impero",
+    "years": "1863–?",
+    "place": "Trieste",
+    "headline": "L’organizzatore dei ferrovieri",
+    "teaser": "Kopač passò dal lavoro ferroviario all’organizzazione sindacale. Le fonti lo seguono dalla formazione breve e dal licenziamento per attività operaia fino al segretariato di Trieste, ai giornali sindacali e alle assemblee per paghe e alloggi.",
+    "sections": [
+      {
+        "title": "Da Kandija alla ferrovia",
+        "text": "Un profilo pubblicato nel 1979 lo dà nato nel 1863 a Kandija, presso Novo mesto. Frequentò un anno di ginnasio a Novo mesto e un anno di formazione magistrale a Lubiana. La fonte non riporta una data di morte.",
+        "refs": [
+          "ricerca-fc5da4c256ab56"
+        ]
+      },
+      {
+        "title": "Un organizzatore professionale",
+        "text": "Si impiegò presso la ferrovia e aderì al movimento operaio. Il profilo dice che l’amministrazione lo licenziò per questa attività e che trovò poi lavoro nell’organizzazione sindacale ferroviaria, diventando un organizzatore professionale. Nel periodo elettorale descritto tenne 58 assemblee.",
+        "refs": [
+          "ricerca-fc5da4c256ab56"
+        ]
+      },
+      {
+        "title": "Il segretariato e il giornale",
+        "text": "Nel 1905 le organizzazioni ferroviarie proposero Kopač alla guida del segretariato sindacale jugoslavo aperto a Trieste. Nel 1908 intervenne su salari promessi e alloggi; nel 1913 il masthead di Železničar lo nomina editore e redattore responsabile e il resoconto della riunione dei ferrovieri meridionali gli attribuisce una relazione sul loro stato.",
+        "refs": [
+          "ricerca-094a3b984c7965",
+          "ricerca-87cb23aa80f941",
+          "ricerca-1c997918dedfed",
+          "ricerca-9403fa05f0471a"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "Il nome sulla gerenza",
+      "body": "Il numero del 15 ottobre 1913 riporta Josip Kopač come editore e redattore responsabile. Nello stesso numero una cronaca lo cita come relatore sulla condizione dei ferrovieri. Il ruolo è esplicito; non è una prova che in quel momento fosse ancora dipendente della ferrovia.",
+      "refs": [
+        "ricerca-9403fa05f0471a"
+      ]
+    }
+  },
+  "andrej-bahun": {
+    "name": "Andrej Bahun",
+    "placeId": "trieste",
+    "otherPlaceIds": [],
+    "eraId": "impero",
+    "years": "1874–1957",
+    "place": "Trieste e Maribor",
+    "headline": "Un ferroviere nell’organizzazione operaia",
+    "teaser": "Le fonti biografiche seguono Andrej Bahun dalla giovinezza di lavori manuali al servizio ferroviario a Maribor e Trieste, poi all’organizzazione sindacale. Un giornale del 1913 nomina un Bahun a capo dei ferrovieri della Meridionale a Trieste, ma non ne scrive il nome proprio.",
+    "sections": [
+      {
+        "title": "Un’infanzia di lavori",
+        "text": "Andrej Bahun nacque il 25 novembre 1874 a Dolnje Ladanje, nell’attuale Croazia. Rimasto orfano da bambino, lavorò come pastore, bracciante, apprendista mugnaio e fattorino di birra. Questa sequenza di mestieri, ricostruita dal biografo Bernard Špacapan, mostra quanto presto dovette guadagnarsi da vivere.",
+        "refs": [
+          "ricerca-104dbfa423821b"
+        ]
+      },
+      {
+        "title": "La ferrovia fra Maribor e Trieste",
+        "text": "Dopo il servizio militare lavorò in una cartiera, poi si impiegò sulla ferrovia, prima a Maribor e poi a Trieste. Il profilo biografico colloca il suo lavoro triestino dal 1901 al gennaio 1919, quando dovette trasferirsi nel nuovo Regno dei Serbi, Croati e Sloveni. Più tardi tornò a Maribor.",
+        "refs": [
+          "ricerca-104dbfa423821b"
+        ]
+      },
+      {
+        "title": "Organizzarsi e lasciare una testimonianza",
+        "text": "All’inizio del Novecento entrò nel movimento per i diritti dei lavoratori; in seguito fu dirigente sindacale e consigliere comunale socialista a Maribor. Scrisse memorie pubblicate in estratti nel 1969. Nel numero del 1913 di Železničar, un Bahun presiede la sezione della Meridionale a Trieste: la coincidenza di luogo, periodo e lavoro rende plausibile che fosse Andrej, ma la fonte non basta a provarlo.",
+        "refs": [
+          "ricerca-104dbfa423821b",
+          "ricerca-1c997918dedfed"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "Un presidente indicato solo come Bahun",
+      "body": "Nel resoconto della riunione del 10 ottobre 1913 il presidente della sezione della Meridionale è chiamato solo «Bahun». La biografia di Andrej lo colloca fra i ferrovieri di Trieste in quegli anni. L’incrocio è plausibile ma non conclusivo, perché il giornale non riporta il nome proprio.",
+      "refs": [
+        "ricerca-1c997918dedfed"
+      ]
+    }
+  },
+  "danilo-sedmak": {
+    "name": "Danilo Sedmak",
+    "placeId": "trieste",
+    "otherPlaceIds": [],
+    "eraId": "frontiera",
+    "years": "1937–2022",
+    "place": "Križ (Santa Croce) e Trieste",
+    "headline": "Danilo Sedmak, psicologo tra ospedale e comunità slovena",
+    "teaser": "La storia della cooperativa triestina conserva il nome di Danilo Sedmak come primo presidente. Biografie e scritti in sloveno documentano anche il suo lavoro con i servizi per la comunità slovena locale.",
+    "sections": [
+      {
+        "title": "Da Križ all’ospedale di Trieste",
+        "text": "Sedmak nacque nel 1937 a Križ, oggi parte del comune di Trieste, e studiò psicologia a Lubiana, Milano e Torino. La cooperativa lo ricorda come volontario all’ospedale dal 1964; la voce biografica slovena colloca la sua assunzione dal 1968 al 1979. La distinzione fra volontariato e impiego aiuta a ricostruire una traiettoria che si sviluppò nel tempo, senza sovrapporre testimonianze diverse.",
+        "refs": [
+          "ricerca-0134c3a96b1bd2",
+          "ricerca-04612efe4e9767"
+        ]
+      },
+      {
+        "title": "Una presidenza collettiva",
+        "text": "Nel racconto della CLU, Sedmak appoggiò le richieste dei lavoratori per avere protezioni durante le mansioni svolte nei reparti. Fu il primo presidente della cooperativa, scelta nelle assemblee del 1972 per rivendicare salario, assicurazione e un riconoscimento del lavoro. La sua funzione non sostituisce la voce collettiva dei lavoratori: la documentazione della CLU affianca il suo nome alle assemblee, ai documenti costitutivi e alle successive proteste.",
+        "refs": [
+          "ricerca-04612efe4e9767",
+          "ricerca-7f1ff0bac38b0b"
+        ]
+      },
+      {
+        "title": "Scrivere e lavorare in sloveno",
+        "text": "La biografia di Sedmak documenta scritti in sloveno sulla psichiatria del territorio e il coordinamento di un servizio psicologico per i giovani sloveni. Questa parte della sua attività mostra un legame concreto con una comunità di lingua minoritaria dentro una città di frontiera. Non prova che la cooperativa o la popolazione dell’ospedale avessero un’identità slovena comune: è una connessione personale, pubblica e circoscritta alle fonti disponibili.",
+        "refs": [
+          "ricerca-0134c3a96b1bd2"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "Scritti e servizio per la comunità slovena",
+      "body": "La voce biografica elenca gli studi, l’impiego nell’ospedale tra il 1968 e il 1979 e contributi in sloveno, fra cui Nič več »lager« – novo v psihiatrični bolnišnici pri Sv. Ivanu (1975) e Centri za umsko zdravljenje na Tržaškem (1976). Riporta anche il lavoro con il servizio psicologico per la gioventù slovena. I titoli sono riportati nella lingua in cui furono pubblicati.",
+      "refs": [
+        "ricerca-0134c3a96b1bd2"
+      ]
+    }
+  },
+  "giuliano-scabia": {
+    "name": "Giuliano Scabia",
+    "placeId": "trieste",
+    "otherPlaceIds": [],
+    "eraId": "frontiera",
+    "years": "1935–2021",
+    "place": "Trieste",
+    "headline": "Giuliano Scabia, il teatro come assemblea",
+    "teaser": "Poeta e drammaturgo, Scabia lavorò nel 1972–73 con gli abitanti dell’ospedale psichiatrico di Trieste. Nel suo racconto in prima persona il laboratorio, i giornali murali e le proposte dei ricoverati fanno parte della stessa azione teatrale.",
+    "sections": [
+      {
+        "title": "Una pratica partecipata",
+        "text": "Scabia nacque a Padova nel 1935 e costruì il proprio lavoro tra poesia, scrittura scenica e partecipazione pubblica. Nel 1972 fu invitato a lavorare all’ospedale psichiatrico di Trieste. In Il gran teatro di Marco Cavallo racconta di avere messo in comune le proprie pratiche teatrali con quelle dei residenti, del personale e degli artisti, senza assegnare ai ricoverati il ruolo di semplice pubblico.",
+        "refs": [
+          "ricerca-b18f25098ba4ad",
+          "ricerca-8260efb5ae0a5f"
+        ]
+      },
+      {
+        "title": "La storia di un cavallo",
+        "text": "Nel suo resoconto, un’assemblea propone il cavallo dopo aver ricordato l’animale Marco, che trasportava la biancheria e fu salvato da una petizione collettiva. Scabia racconta il laboratorio come uno spazio dove disegni, cartelloni, testi e discussioni davano forma alla storia. Il suo articolo è una testimonianza autoriale, non la voce completa di tutte le persone che parteciparono.",
+        "refs": [
+          "ricerca-8260efb5ae0a5f"
+        ]
+      },
+      {
+        "title": "Una processione in città",
+        "text": "Il 25 febbraio 1973 il cavallo attraversò Trieste davanti a una folla che includeva ricoverati, personale, studenti e cittadini. Scabia presentò la processione come un momento di una lotta ancora in corso. Nel 1973 insegnava drammaturgia al DAMS di Bologna; la sua attività accademica e il lavoro nel laboratorio appartengono a due contesti distinti che qui si incontrano per un progetto pubblico.",
+        "refs": [
+          "ricerca-8260efb5ae0a5f",
+          "ricerca-b18f25098ba4ad"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "Il gran teatro di Marco Cavallo",
+      "body": "L’articolo uscito su Sipario nell’aprile 1973, in tre pagine digitalizzate, racconta la processione, il Laboratorio P, il contributo di Vittorio Basaglia e la proposta del cavallo da parte di alcuni ricoverati. Il titolo documentario è mantenuto nella lingua originale.",
+      "refs": [
+        "ricerca-8260efb5ae0a5f"
+      ]
+    }
+  },
+  "vittorio-basaglia": {
+    "name": "Vittorio Basaglia",
+    "placeId": "trieste",
+    "otherPlaceIds": [],
+    "eraId": "frontiera",
+    "years": "1936–2005",
+    "place": "Trieste",
+    "headline": "Vittorio Basaglia, forma e memoria condivisa",
+    "teaser": "Pittore e scultore, Vittorio Basaglia elaborò con Giuliano Scabia il progetto che portò alla costruzione di Marco Cavallo. Le fonti documentano il suo ruolo artistico nel laboratorio dell’ospedale di Trieste, distinto da quello di Franco Basaglia nella direzione dell’istituto.",
+    "sections": [
+      {
+        "title": "Un artista tra pittura e scultura",
+        "text": "Vittorio Basaglia nacque a Venezia nel 1936. Studiò all’Accademia di Brera con Marino Marini e lavorò come pittore, scultore e incisore; insegnò nelle accademie di Urbino e Venezia. Il suo profilo biografico è quello di un artista, distinto dalla funzione istituzionale di Franco Basaglia nell’ospedale di Trieste.",
+        "refs": [
+          "ricerca-43a1e2ef303cd7"
+        ]
+      },
+      {
+        "title": "Un progetto aperto",
+        "text": "Per Marco Cavallo, Vittorio propose di costruire grandi oggetti di cartapesta insieme ai ricoverati; Scabia descrive questo punto nel suo articolo del 1973. Il progetto lasciava aperta la scelta delle figure e della storia da raccontare. La paternità dell’opera non si riduce così alla firma di un artista: il resoconto dà conto di una costruzione collettiva, nella quale l’idea iniziale incontrò le memorie e le proposte di chi partecipava.",
+        "refs": [
+          "ricerca-8260efb5ae0a5f"
+        ]
+      },
+      {
+        "title": "L’opera e il suo catalogo",
+        "text": "Un catalogo regionale conserva la scheda di un’incisione di Vittorio Basaglia, realizzata tra il 1990 e il 1999 e conservata al Museo civico d’arte di Pordenone. Il catalogo non la identifica come Marco Cavallo: è una traccia distinta della carriera dell’artista. Non vi è associata qui alcuna immagine, perché la scheda non attesta una licenza libera per riprodurla.",
+        "refs": [
+          "ricerca-43a1e2ef303cd7"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "Basaglia Vittorio, XX · MCPN_CD1619",
+      "body": "La scheda regionale MCPN_CD1619, intitolata «Basaglia Vittorio, XX», descrive una stampa di invenzione realizzata tra il 1990 e il 1999, conservata al Museo civico d’arte di Pordenone. La nota biografica riporta nascita a Venezia nel 1936, studi a Brera e insegnamento nelle accademie di Urbino e Venezia. Questa scheda non è il catalogo di Marco Cavallo.",
+      "refs": [
+        "ricerca-43a1e2ef303cd7"
+      ]
+    }
+  },
   "giovanni-pippan": {
     "name": "Giovanni Pippan",
     "placeId": "albona",
@@ -2454,8 +4150,8 @@ const researchDocuments = [
       "trieste"
     ],
     "eraId": "grandeGuerra",
-    "years": "1894–1933 · Trieste, Albona / Vinež, Torino e Chicago",
-    "place": "Albona / Labin",
+    "years": "1894–1933",
+    "place": "Trieste, Albona, Vines, Torino e Chicago",
     "headline": "Giovanni Pippan, sindacalista ad Albona",
     "teaser": "Nato a Trieste nel 1894, Pippan fu inviato ad Albona nel 1920 per rafforzare il movimento socialista e l’organizzazione sindacale. La Federazione dei minatori lo ricorda come segretario e dirigente dello sciopero del 1921; dopo arresto, processo e pressioni delle autorità lasciò l’Istria e continuò l’attività sindacale a Torino e negli Stati Uniti.",
     "sections": [
@@ -2604,6 +4300,497 @@ const researchDocuments = [
         "ricerca-675afaa29bbda8"
       ]
     }
+  },
+  "maria-hrzic": {
+    "name": "Maria Hrzic",
+    "placeId": "gimino",
+    "otherPlaceIds": [
+      "trieste"
+    ],
+    "eraId": "fascismo",
+    "years": "1922",
+    "place": "Gimino, nell’Istria centrale",
+    "headline": "Maria Hrzic e la scuola croata di Gimino",
+    "teaser": "Di Maria Hrzic resta una traccia in un fascicolo amministrativo del 1922: una lettera che attribuiva il suo licenziamento a «sentimenti filo-slavi» e trasferiva la gestione della scuola croata. Il documento originale non è disponibile in una scansione pubblica; il caso è ricostruibile attraverso la citazione di uno studio storico.",
+    "sections": [
+      {
+        "title": "Una maestra in un fascicolo amministrativo",
+        "text": "Il 9 maggio 1922 l’Ufficio Scolastico Regionale del Commissariato Generale Civile scrisse sul caso di Gimino. La ricerca che pubblica il riferimento identifica Maria Hrzic come maestra della scuola croata del paese. Non fornisce un suo ritratto biografico più ampio: non si possono aggiungere con sicurezza nascita, formazione o motivi personali.",
+        "refs": [
+          "ricerca-c7566dfb5386da"
+        ]
+      },
+      {
+        "title": "La frase dell’ufficio",
+        "text": "Secondo il testo citato, l’ufficio definì «filo-slavi» i sentimenti attribuiti a Hrzic, comunicò il licenziamento e trasferì la gestione scolastica alla scuola italiana. Sono parole di un’amministrazione che decideva sul posto di lavoro e sull’istituto; non una descrizione neutrale della maestra. Lo studio riferisce inoltre due incendi dell’edificio croato, ma non mette a disposizione le relative denunce in scansione.",
+        "refs": [
+          "ricerca-c7566dfb5386da"
+        ]
+      },
+      {
+        "title": "Che cosa non sappiamo",
+        "text": "Il caso risale all’occupazione italiana e precede sia il governo di Mussolini sia la riforma scolastica del 1923. Non va quindi presentato come un effetto di quella riforma: mostra invece che la pressione amministrativa sulle scuole croate era già attestata nel 1922. Il fascicolo «Gimino - Scuola Croata», busta 130 dell’Archivio di Stato di Trieste, è noto qui attraverso la citazione pubblicata, non da una verifica diretta dell’originale.",
+        "refs": [
+          "ricerca-c7566dfb5386da"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "Gimino - Scuola Croata",
+      "body": "Il riferimento archivistico identifica una lettera del 9 maggio 1922, fascicolo «Gimino - Scuola Croata», busta 130, Archivio di Stato di Trieste. Lo studio cita il licenziamento della maestra Maria Hrzic e il passaggio della gestione alla scuola italiana. Non è stata reperita una riproduzione digitale dell’originale.",
+      "refs": [
+        "ricerca-c7566dfb5386da"
+      ]
+    }
+  },
+  "ciril-zlobec": {
+    "name": "Ciril Zlobec",
+    "placeId": "gorizia",
+    "otherPlaceIds": [
+      "trieste",
+      "capodistria"
+    ],
+    "eraId": "fascismo",
+    "years": "1925–2018",
+    "place": "Ponikve e Avber sul Carso; Gorizia e Capodistria",
+    "headline": "Ciril Zlobec: imparare lo sloveno dopo una scuola italiana",
+    "teaser": "Nato a Ponikve nel 1925, Ciril Zlobec frequentò sette anni di scuola elementare in italiano ad Avber. In seguito ricordò il saluto fascista imposto in classe e, dopo la guerra, il desiderio di studiare sloveno perché non aveva frequentato scuole slovene. I suoi racconti sono testimonianze organizzate e pubbliche, non registri scolastici contemporanei.",
+    "sections": [
+      {
+        "title": "Sette anni ad Avber",
+        "text": "Il repertorio biografico sloveno registra che Zlobec, nato il 4 luglio 1925 a Ponikve sul Carso, frequentò sette anni di elementari italiane ad Avber. Nel 1938–39 proseguì nel seminario minore di Gorizia e poi a Capodistria. Nel dicembre 1941 fu espulso dopo la confisca e la distruzione di un giornale studentesco sloveno clandestino. Queste tappe sono documentate nella biografia; non abbiamo un registro completo dei suoi voti o delle lingue usate in ciascuna lezione.",
+        "refs": [
+          "ricerca-459dc19576aed6"
+        ]
+      },
+      {
+        "title": "Un ricordo con due versioni",
+        "text": "Zlobec raccontò che da bambino contestò il saluto romano chiesto dall’insegnante. La versione slovena della testimonianza e l’intervista di *Mladina* del 2010 dicono che colpì lui la maestra; la versione inglese dello stesso archivio dice che fu lei a schiaffeggiarlo. La differenza può dipendere dalla traduzione o dalla trascrizione, ma le fonti disponibili non permettono di stabilirlo. Conserviamo entrambe le versioni senza trasformare il ricordo in un fatto scolastico verificato.",
+        "refs": [
+          "ricerca-5e28fd7dcda62d",
+          "ricerca-520d53ae1a850a",
+          "ricerca-eb5074bd16b8a9"
+        ]
+      },
+      {
+        "title": "Studiare la lingua mancata",
+        "text": "In un’intervista organizzata dall’European Resistance Archive, Zlobec disse che dopo il 1945 voleva studiare sloveno perché non aveva mai frequentato una scuola in sloveno. La biografia ricorda anche che aiutò a organizzare l’istruzione partigiana sul Carso. Sono due esperienze diverse: prima un percorso scolastico in italiano, poi la ricerca della lingua slovena e l’insegnamento durante la guerra. Nessuna delle due, da sola, descrive tutte le scuole della regione.",
+        "refs": [
+          "ricerca-5e28fd7dcda62d",
+          "ricerca-459dc19576aed6"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "Ciril Zlobec · testimonianza organizzata",
+      "body": "La trascrizione slovena racconta il saluto imposto a scuola, la vita studentesca e il desiderio postbellico di studiare la lingua slovena. La traduzione inglese diverge sulla colluttazione in classe. Per la biografia scolastica, il repertorio *Primorski slovenski biografski leksikon* registra sette anni di elementari italiane ad Avber.",
+      "refs": [
+        "ricerca-5e28fd7dcda62d"
+      ]
+    }
+  },
+  "ivan-brajkovic": {
+    "name": "Ivan Brajković",
+    "placeId": "bergodaz",
+    "otherPlaceIds": [],
+    "eraId": "occupazioni",
+    "years": "Brgudac, dicembre 1943",
+    "place": "Brgudac, nell’Istria nord-orientale",
+    "headline": "Ivan Brajković, maestro contadino a Brgudac",
+    "teaser": "Quando il comitato locale aprì la scuola croata di Brgudac nel dicembre 1943, nominò maestro un contadino che aveva frequentato in croato le elementari sotto l’Austria. Ivan Brajković mise a disposizione i libri conservati da bambino e improvvisò materiali per la classe. Le fonti documentano l’insegnamento in condizioni di guerra, non una scuola già attrezzata o un percorso professionale da maestro.",
+    "sections": [
+      {
+        "title": "Un contadino scelto come maestro",
+        "text": "A Brgudac il comitato popolare nominò Ivan Brajković maestro nel dicembre 1943. Cukrov riferisce che era un contadino, non un insegnante qualificato, e che da bambino aveva frequentato una scuola elementare in croato nel periodo austriaco. Il suo precedente rapporto con la lingua della scuola emerge così da un dettaglio concreto, non da un ricordo di famiglia conservato per intero.",
+        "refs": [
+          "ricerca-c493cfe4729e47",
+          "ricerca-7f50293bf1a13d"
+        ]
+      },
+      {
+        "title": "Libri conservati, abaco di pigne",
+        "text": "Brajković aveva conservato la *Početnica* e il lettore di Vladimir Nazor del 1913 usati quando era alunno. Secondo il racconto ripreso da Cukrov, costruì un abaco con pigne raccolte sul posto. Gli oggetti permettevano di avviare lettura e aritmetica, ma non colmavano la mancanza di materiale didattico e di formazione: raccontarli come un gesto ingegnoso non deve nascondere la precarietà.",
+        "refs": [
+          "ricerca-c493cfe4729e47"
+        ]
+      },
+      {
+        "title": "Una classe in tempo di guerra",
+        "text": "Una testimonianza raccolta da Tone Crnobori attribuisce alla scuola 51 alunni. Cukrov e la storia locale di Brgudac concordano sulla data di apertura e su Brajković, mentre *Istrapedia* riporta una diversa tradizione sul primato delle scuole partigiane. Non è documentata qui la frequenza individuale di ciascun bambino né la durata esatta del servizio di Brajković: il dato scolastico racconta una comunità in guerra, non una biografia completa.",
+        "refs": [
+          "ricerca-c493cfe4729e47",
+          "ricerca-7f50293bf1a13d",
+          "ricerca-ed47a01eeb7d9d"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "Početnica",
+      "body": "Cukrov riferisce che Brajković conservava il sillabario e una lettura di Vladimir Nazor pubblicata nel 1913, libri che aveva usato da bambino e portò nella scuola di Brgudac. La stessa ricostruzione cita un abaco fatto con pigne. Il riferimento proviene da uno studio storico che riprende una testimonianza, non da una fotografia pubblica degli oggetti.",
+      "refs": [
+        "ricerca-c493cfe4729e47"
+      ]
+    }
+  },
+  "alois-e-iosif-belulovici": {
+    "name": "Alois e Iosif Belulovici",
+    "placeId": "fiume",
+    "otherPlaceIds": [
+      "susgnevizza"
+    ],
+    "eraId": "impero",
+    "years": "1904–1906",
+    "place": "Fiume, Susgnevizza e Vienna",
+    "headline": "Due fratelli mettono per iscritto i racconti del padre",
+    "teaser": "Mentre uno studiava a Vienna e l’altro a Fiume, Alois e Iosif raccolsero testi nella parlata di Susgnevizza. La prefazione al libro del 1906 conserva anche il nome di chi li aveva raccontati.",
+    "sections": [
+      {
+        "title": "Imparare a trascrivere",
+        "text": "All’università di Vienna Alois seguì lezioni private da Sextil Pușcariu. Per annotare la parlata di casa occorrevano segni capaci di distinguere suoni che la grafia abituale lasciava incerti. Dopo il Natale del 1904 Alois portò al linguista il lavoro svolto durante il ritorno a casa.",
+        "refs": [
+          "ricerca-a1322cd4d1c847"
+        ]
+      },
+      {
+        "title": "Tre persone, due nomi",
+        "text": "Anche suo fratello Iosif, studente liceale a Fiume, mise per iscritto dei racconti. Il padre, omonimo del ragazzo e dipendente di una banca, era la fonte orale della maggior parte della raccolta. Leggendo la sola copertina, che dà risalto ai collaboratori scientifici, si perderebbe il contributo di quest’uomo.",
+        "refs": [
+          "ricerca-a1322cd4d1c847",
+          "ricerca-a52c3d48e1827d"
+        ]
+      },
+      {
+        "title": "Una pagina per più lettori",
+        "text": "Nel volume del 1906 al testo istroromeno si affiancano, per alcuni racconti, versioni romene e una versione italiana. Si può seguire una stessa frase sulla pagina e riconoscere tre decisioni diverse: come la famiglia la ricordò, come il raccoglitore ne annotò i suoni e come l’editore scelse di tradurla. Solo le ultime due operazioni hanno lasciato un testo da confrontare.",
+        "refs": [
+          "ricerca-a1322cd4d1c847"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "Il padre e il figlio omonimi",
+      "body": "La pagina 118 qualifica l’uno come liceale e l’altro come inserviente. Questi due dettagli impediscono di attribuire a una sola persona il racconto e la sua trascrizione.",
+      "refs": [
+        "ricerca-a1322cd4d1c847"
+      ]
+    }
+  },
+  "andrei-glavina": {
+    "name": "Andrei Glavina",
+    "placeId": "susgnevizza",
+    "otherPlaceIds": [
+      "pola"
+    ],
+    "eraId": "impero",
+    "years": "1881–1925",
+    "place": "Susgnevizza, Bucarest e Pola",
+    "headline": "Dalla tipografia di Bucarest alla scuola del paese",
+    "teaser": "Il nome di Andrei Glavina si legge su un calendario del 1905 e nei documenti sulla scuola del suo paese istriano. Fra i due episodi cambiò anche lo Stato che governava l’Istria.",
+    "sections": [
+      {
+        "title": "Susgnevizza e la pagina stampata",
+        "text": "Glavina nacque il 30 novembre 1881 a Susgnevizza. Nel 1905 figurava insieme a Constantin Diculescu sul frontespizio di un calendario che riuniva anche racconti popolari. La pagina fa vedere come gli autori scrivevano il nome della propria lingua e come lo stampatore indicava luogo e data dell’edizione.",
+        "refs": [
+          "ricerca-e46140ae3c11b6",
+          "ricerca-b732af16756874",
+          "ricerca-b0f8620b7aca1a"
+        ]
+      },
+      {
+        "title": "Per quali alunni?",
+        "text": "Già in una lettera aperta del 1906 Glavina discuteva la richiesta di scuole nella lingua delle famiglie. Dopo la Grande guerra la scuola di Susgnevizza accolse ragazzi che a casa parlavano vlaški. Oxford descrive l’uso in aula dell’italiano e del romeno con un ruolo anche per la parlata locale. Il progetto di aprire un’analoga scuola a Seiane rimase sulla carta.",
+        "refs": [
+          "ricerca-d35ca80388d086",
+          "ricerca-17e6bd3b78b6a4"
+        ]
+      },
+      {
+        "title": "Le due date della scuola",
+        "text": "Il 1919 compare nello studio sloveno e il 1921 nella ricostruzione di Oxford. Le fonti qui raccolte lasciano aperto quale momento dell’avvio ciascun autore abbia datato. Nel 1922 Glavina divenne capo del nuovo comune di Valdarsa. Morì a Pola il 9 febbraio 1925, lo stesso anno in cui la scuola cessò l’attività.",
+        "refs": [
+          "ricerca-d35ca80388d086",
+          "ricerca-17e6bd3b78b6a4",
+          "ricerca-b0f8620b7aca1a",
+          "ricerca-b732af16756874"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "Un nome in tre cataloghi",
+      "body": "Sul frontespizio compare Andrei. Nei repertori croati si trova anche Andrej e nei testi italiani Andrea. Le varianti portano alla stessa persona quando coincidono paese, opera e date.",
+      "refs": [
+        "ricerca-e46140ae3c11b6"
+      ]
+    },
+    "plateId": "studio-voci-istriane"
+  },
+  "mate-doricic": {
+    "name": "Mate Doričić lu Martinina",
+    "placeId": "seiane",
+    "otherPlaceIds": [],
+    "eraId": "fascismo",
+    "years": "1927",
+    "place": "Seiane",
+    "headline": "Il narratore di Seiane e la voce di una parente",
+    "teaser": "Un catalogo conserva il giorno in cui Mate raccontò una storia a Leca Morariu. Molti anni dopo una sua parente ha dato di nuovo voce a quelle parole.",
+    "sections": [
+      {
+        "title": "Un incontro datato",
+        "text": "L’8 settembre 1927 Mate raccontò una storia nel suo paese della Ciceria. Nel racconto un ragazzo, nascosto sotto un letto, trova il modo di recuperare una capra. Il raccoglitore Leca Morariu pubblicò il testo nella raccolta Lu fraţi noştri. L’archivio della comunità conserva il nome esteso del narratore, Mate Doričić lu Martinina.",
+        "refs": [
+          "ricerca-d769e1738982d5",
+          "ricerca-6488474f1b8189"
+        ]
+      },
+      {
+        "title": "Chi parla nella registrazione",
+        "text": "La voce che il progetto mette a disposizione dei lettori è di Ivanka (Sonja) Doričić-Bačić. La scheda la indica come parente di Mate. Chi riascolta il racconto sente una parlante che legge una versione fissata anni prima. Per la cadenza e la pronuncia il documento testimonia direttamente la lettrice.",
+        "refs": [
+          "ricerca-d769e1738982d5",
+          "ricerca-9de8df9ae03094"
+        ]
+      },
+      {
+        "title": "Confrontare due schede",
+        "text": "Il catalogo presenta anche un uomo chiamato Mate Doričić che, nei primi anni Trenta, raccontò a Traian Cantemir la disavventura di un contadino al ristorante. Lì manca l’indicazione “lu Martinina”. Le due schede consentono di confrontare luoghi, editori e lettori, ma da sole non stabiliscono che i due narratori fossero la stessa persona.",
+        "refs": [
+          "ricerca-d769e1738982d5"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "La voce e la data",
+      "body": "Ascoltando l’audio del progetto, tieni accanto i tre nomi della scheda e la data del 1927. È la data della narrazione raccolta da Morariu. La registrazione è una lettura successiva.",
+      "refs": [
+        "ricerca-d769e1738982d5"
+      ]
+    }
+  },
+  "rita-rosani": {
+    "name": "Rita Rosani (Rita Rosenzweig)",
+    "placeId": "trieste",
+    "otherPlaceIds": [
+      "fiume"
+    ],
+    "eraId": "fascismo",
+    "years": "1920–1944",
+    "place": "Trieste, Fiume, Portogruaro e provincia di Verona",
+    "headline": "Rita Rosani, maestra tra Trieste e la Resistenza",
+    "teaser": "Rita Rosani si diplomò maestra a Trieste nel 1938, l’anno in cui le leggi fasciste esclusero gli ebrei dalla scuola pubblica. Il suo foglio matricolare da partigiana permette di seguire un altro tratto della sua vita, sui monti veronesi.",
+    "sections": [
+      {
+        "title": "Una famiglia in movimento",
+        "text": "Rita nacque a Trieste il 20 novembre 1920. I suoi genitori, di lingua tedesca e originari della Moravia, si erano trasferiti prima a Fiume e poi a Trieste; il padre, Ludwig Rosenzweig, diresse la società di spedizioni Intercontinentale. La famiglia cambiò cognome in Rosani nel 1927 per ottenere la cittadinanza italiana. Questi passaggi emergono nei documenti familiari e amministrativi, non da una memoria autobiografica di Rita.",
+        "refs": [
+          "ricerca-18553be1a3b2ec",
+          "ricerca-d7e8dd0714cc13"
+        ]
+      },
+      {
+        "title": "Un diploma senza accesso alla scuola pubblica",
+        "text": "Frequentò l’Istituto magistrale femminile Carducci e nel 1938 si diplomò maestra. Le leggi scolastiche fasciste le chiusero la scuola pubblica; Rita insegnò allora alla scuola elementare ebraica di Trieste. Le fonti la ricordano anche appassionata di montagna e sport: l’esclusione dai circoli nel 1938 investì quindi sia il lavoro sia una parte della sua vita sociale.",
+        "refs": [
+          "ricerca-d7e8dd0714cc13",
+          "ricerca-f03b993a01074a",
+          "ricerca-05ed71418129c6"
+        ]
+      },
+      {
+        "title": "Dalla scuola alla banda Aquila",
+        "text": "Dopo l’8 settembre 1943 la famiglia trovò riparo a Portogruaro; Rita svolse attività antifascista clandestina e poi raggiunse la Banda Aquila, nel gruppo autonomo Pasubio, come collegatrice e organizzatrice. Il 17 settembre 1944 morì durante uno scontro sul Monte Comune, nel Veronese. La ricostruzione biografica CDEC riprende anche il racconto postbellico del comandante Giuseppe Marozin; il foglio matricolare conservato a Trieste documenta invece il riconoscimento del suo servizio partigiano.",
+        "refs": [
+          "ricerca-18553be1a3b2ec",
+          "ricerca-d7e8dd0714cc13"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "Il fascicolo di una partigiana",
+      "body": "La scheda biografica del CDEC indica due nuclei archivistici distinti: Fondo Censimenti, b. 7, fasc. 30 e Fondo antifascisti e partigiani ebrei in Italia 1922–1945, b. 16, fasc. 353. L’Archivio di Stato di Trieste cita anche il foglio matricolare del Distretto militare, b. 101. Questi atti documentano rispettivamente la schedatura e il servizio partigiano; il racconto della vita di Rita è una ricostruzione che usa anche lettere e testimonianze postbelliche.",
+      "refs": [
+        "ricerca-d7e8dd0714cc13"
+      ]
+    }
+  },
+  "vittorio-natale-hering": {
+    "name": "Vittorio Natale Hering",
+    "placeId": "trieste",
+    "otherPlaceIds": [],
+    "eraId": "occupazioni",
+    "years": "1906–1949",
+    "place": "Trieste",
+    "headline": "Vittorio Hering, operaio e autore di lettere dal Coroneo",
+    "teaser": "Una lettera nascosta nel cibo attraversò il muro del Coroneo. Chi la scrisse si definiva un operaio e spiegava di essere stato arrestato per la propria identità ebraica. Le lettere raccontano il rapporto con Gina Rigo; i registri e una domanda d’indennizzo ricostruiscono la deportazione, il ritorno e gli anni successivi.",
+    "sections": [
+      {
+        "title": "Un operaio nella scheda",
+        "text": "Vittorio Natale Hering nacque a Trieste il 10 agosto 1906; il CDEC indica i genitori Enrico Hering e Allegra Levi. L’Archivio di Stato lo descrive come operaio, censito nel 1938 e poi registrato nel Comune dopo la dichiarazione richiesta nel gennaio 1939. Le sue schede amministrative danno luogo, data e categoria; il mestiere, in una riga, restituisce anche il posto che occupava nel lavoro cittadino.",
+        "refs": [
+          "ricerca-f0badf0ebb7a1e",
+          "ricerca-28c22ab95862db"
+        ]
+      },
+      {
+        "title": "Tredici lettere nel cibo",
+        "text": "L’Archivio di Stato di Trieste data l’arresto di Hering al 28 ottobre 1944. Al Coroneo fu registrato con la matricola 16.106. Dal carcere riuscì a far arrivare a Gina Rigo tredici lettere nascoste nel cibo portato dall’esterno. In una si definiva «povero operaio» e spiegava a Gina che lo avevano arrestato perché era ebreo.",
+        "refs": [
+          "ricerca-f0badf0ebb7a1e",
+          "ricerca-f697804ef1af7c"
+        ]
+      },
+      {
+        "title": "Il ritorno e l’istanza di Gina",
+        "text": "L’11 gennaio 1945 fu consegnato alle SS e deportato; le carte dell’Archivio di Stato indicano Ravensbrück, Dachau e Buchenwald. Fu liberato dalle truppe sovietiche nel maggio 1945, trattenuto per lavoro e rimpatriato il 28 ottobre. Gina presentò nel 1964 una domanda d’indennizzo come vedova: il documento colloca la morte di Vittorio nel 1949 e conserva una traccia amministrativa della loro vita dopo il ritorno.",
+        "refs": [
+          "ricerca-f0badf0ebb7a1e",
+          "ricerca-28c22ab95862db"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "Una lettera nascosta nel cibo",
+      "body": "Il catalogo EUT dell’Università di Trieste riproduce una delle tredici lettere e colloca la detenzione al Coroneo. Archivio di Stato e catalogo universitario indicano l’arresto il 28 ottobre 1944 e la deportazione nel gennaio 1945; l’articolo archivistico documenta anche il rientro nel 1945. Il CDEC registra invece il 30 settembre e una detenzione alla Risiera. L’istanza presentata da Gina Rigo nel 1964 colloca la morte nel 1949. Nei materiali consultati non compare un documento che concili le diverse date di arresto e i luoghi di detenzione; qui la narrazione segue i documenti descritti dall’Archivio di Stato e rende visibile la divergenza.",
+      "refs": [
+        "ricerca-f697804ef1af7c"
+      ]
+    }
+  },
+  "vojka-ruzic": {
+    "name": "Vojka Ružić",
+    "placeId": "split",
+    "otherPlaceIds": [
+      "el-shatt"
+    ],
+    "eraId": "esodo",
+    "years": "1919–1992",
+    "place": "Spalato, Lesina (Hvar), Lissa (Vis), Italia ed El Shatt",
+    "headline": "Vojka Ružić, artista tra le isole e la stampa di El Shatt",
+    "teaser": "La disegnatrice Vojka Ružić passò da Spalato alle isole dalmate e poi in Egitto. Nei campi di El Shatt aiutò a preparare i libri su cui i bambini imparavano a leggere.",
+    "sections": [
+      {
+        "title": "Gli studi interrotti a Zagabria",
+        "text": "Vojka Ružić nacque nel 1919 a Spalato. Il catalogo del Museo storico croato dice che iniziò a studiare pittura a Zagabria nel 1939 e dovette interrompere gli studi per l’attività nelle organizzazioni studentesche di sinistra. Il dato biografico colloca la città di nascita; non la confonde con le isole su cui avrebbe poi lavorato.",
+        "refs": [
+          "ricerca-792cf39685bb16",
+          "ricerca-c74241de9735a3"
+        ]
+      },
+      {
+        "title": "Da Lesina e Lissa all’Egitto",
+        "text": "Nel 1943 Ružić lavorò prima nell’ufficio tecnico del comitato di Makarska e poi a Lesina, nella struttura dell’organizzazione giovanile per la Dalmazia. Il catalogo la colloca a Lissa e Lesina prima dell’arrivo in Italia nel gennaio 1944, dove partecipò all’accoglienza e all’organizzazione dei profughi. Nel febbraio dello stesso anno partì per l’Egitto con il primo gruppo per ricevere i rifugiati dalmati.",
+        "refs": [
+          "ricerca-792cf39685bb16",
+          "ricerca-c74241de9735a3"
+        ]
+      },
+      {
+        "title": "Disegni e scuola nel campo",
+        "text": "A El Shatt lavorò nell’ufficio tecnico del Comitato centrale e illustrò con Kuzma Vitaljić la «Početnica», un testo per la scuola, e alcuni periodici del campo. Il catalogo registra anche il disegno «Djevojčice (El Shatt, 1944)»: inchiostro, penna e matita, 228 × 214 mm, firmato «Ružić Vojka». È il titolo originale dell’opera, non il nome di un luogo diverso da El Shatt.",
+        "refs": [
+          "ricerca-792cf39685bb16"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "«Djevojčice (El Shatt, 1944)» · scheda di catalogo",
+      "body": "La scheda nel catalogo Žena u likovnoj umjetnosti narodne revolucije descrive il disegno come inchiostro, penna e matita, 228 × 214 mm, firmato Ružić Vojka. Il catalogo del 1978 è consultabile in scansione; l’opera non è riprodotta qui e non le si attribuisce una licenza aperta.",
+      "refs": [
+        "ricerca-792cf39685bb16"
+      ]
+    }
+  },
+  "kuzma-vitaljic": {
+    "name": "Kuzma Vitaljić",
+    "placeId": "el-shatt",
+    "otherPlaceIds": [],
+    "eraId": "esodo",
+    "years": "1904 · El Shatt 1944",
+    "place": "Comisa (Komiža), sull’isola di Lissa (Vis), ed El Shatt",
+    "headline": "Kuzma Vitaljić, insegnante fra Komisa ed El Shatt",
+    "teaser": "Kuzma Vitaljić, maestro e pittore di Comisa, raggiunse l’Egitto con il compito di preparare le lezioni per i bambini dalmati. I suoi dipinti e i libri di scuola documentano due modi diversi di guardare al campo.",
+    "sections": [
+      {
+        "title": "Un maestro di Comisa",
+        "text": "Kuzma Vitaljić nacque nel 1904 a Comisa, sull’isola di Lissa (Vis), e completò la Scuola pedagogica superiore. Il catalogo del Museo della Rivoluzione dei popoli della Croazia non fornisce una data di morte. La città di Split non è la sua località natale: il documento indica Komiža, sull’isola.",
+        "refs": [
+          "ricerca-c3400d0608595a"
+        ]
+      },
+      {
+        "title": "Preparare le lezioni nel campo",
+        "text": "Secondo il catalogo, alla fine del 1943 fu inviato in Egitto passando per l’Italia, con l’incarico di preparare l’avvio delle lezioni per i bambini del rifugio dalmata. Questo riferimento personale aiuta a leggere le serie scolastiche del fondo: registri di classi e insegnanti documentano l’organizzazione delle lezioni, non la partenza di ogni famiglia.",
+        "refs": [
+          "ricerca-c3400d0608595a",
+          "ricerca-3b612533663195"
+        ]
+      },
+      {
+        "title": "La tenda e la cantina",
+        "text": "A El Shatt Vitaljić lavorò alle «Pionirske početnice» e contribuì a organizzare mostre al Cairo e ad Alessandria. Il catalogo registra due suoi dipinti del 1944, «Šatori» e «Kantina», entrambi a olio su tela. I titoli originali nominano oggetti del campo: tende e spaccio; non sono nomi di località lungo la rotta.",
+        "refs": [
+          "ricerca-c3400d0608595a"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "«Šatori» e «Kantina» · dipinti del 1944",
+      "body": "Il catalogo attribuisce a Kuzma Vitaljić «Šatori (El Shatt, 1944)», olio su tela, 430 × 545 mm, e «Kantina (El Shatt, 1944)», olio su tela, 510 × 405 mm. Sono registrazioni catalografiche consultate nel PDF; le opere non sono riprodotte e non si presume una licenza aperta.",
+      "refs": [
+        "ricerca-c3400d0608595a"
+      ]
+    }
+  },
+  "ante-nola": {
+    "name": "Ante Nola",
+    "placeId": "el-shatt",
+    "otherPlaceIds": [],
+    "eraId": "esodo",
+    "years": "1944–1946",
+    "place": "Podgora, sulla costa di Makarska, ed El Shatt",
+    "headline": "Ante Nola e il quaderno della scuola di El Shatt",
+    "teaser": "Nel fondo dei profughi dalmati conservato a Spalato c’è anche il quaderno di uno scolaro di Podgora. La voce 105 dell’inventario ne conserva il nome e la classe frequentata a El Shatt.",
+    "sections": [
+      {
+        "title": "Il nome nell’inventario",
+        "text": "L’inventario dell’Archivio di Stato di Spalato assegna il numero 105 al quaderno intitolato «Moji dopisi i pjesme, Nola Ante iz Podgore, El Shatt, II. a Srednje narodne škole». La formula «iz Podgore» indica la provenienza di Nola; «El Shatt» e «II. a» collocano il documento nella scuola del campo. Non sono un itinerario personale completo.",
+        "refs": [
+          "ricerca-249f89a590c1da"
+        ]
+      },
+      {
+        "title": "Componimenti e poesie",
+        "text": "Il catalogo spiega che il quaderno raccoglieva componimenti e poesie scritti dall’alunno Ante Nola, della classe II.a della scuola media. È una traccia individuale rara dentro un inventario che descrive anche registri scolastici, riunioni degli insegnanti e altri quaderni. La scheda non indica l’età, la data di nascita o il contenuto di singole poesie.",
+        "refs": [
+          "ricerca-249f89a590c1da"
+        ]
+      },
+      {
+        "title": "La misura della prova",
+        "text": "Il quaderno documenta Nola come alunno a El Shatt, non il momento in cui lasciò la costa, chi viaggiò con lui o quando tornò. Il fondo conserva liste nominative per i trasporti di rimpatrio, ma occorre confrontare quelle liste con la scheda individuale prima di attribuirgli una data. L’originale è descritto nell’inventario, non riprodotto nella pagina consultata.",
+        "refs": [
+          "ricerca-249f89a590c1da",
+          "ricerca-e245594842fb42"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "«Moji dopisi i pjesme» · item 105",
+      "body": "Il titolo originale dell’inventario nomina Ante Nola di Podgora, El Shatt e la classe II.a della scuola media. La descrizione archivistica dice che il quaderno contiene componimenti e poesie. La pagina consultata non include una scansione del quaderno; le condizioni di riproduzione del fondo dipendono dall’archivio.",
+      "refs": [
+        "ricerca-249f89a590c1da"
+      ]
+    }
   }
 };
   const illustrations = {
@@ -2639,6 +4826,22 @@ const researchDocuments = [
       "url": "https://creativecommons.org/licenses/by/3.0/"
     }
   },
+  "studio-san-giovanni-diritti-e-leggi": {
+    "src": "assets/san-giovanni-legge-180-p3491.png",
+    "width": 1080,
+    "height": 1560,
+    "url": "https://www.gazzettaufficiale.it/eli/gu/1978/05/16/133/sg/pdf#page=3",
+    "title": "La prima pagina della legge 180",
+    "alt": "Pagina 3491 della Gazzetta Ufficiale del 16 maggio 1978: inizia la legge 180 del 1978.",
+    "caption": "Gazzetta Ufficiale della Repubblica Italiana, n. 133, 16 maggio 1978, p. 3491 (PDF p. 3). Ritaglio della prima pagina dell’atto; riproduzione digitale gratuita e non autentica.",
+    "credit": "Gazzetta Ufficiale della Repubblica Italiana",
+    "sourceId": "ricerca-289999b16c7b90",
+    "nativeZoom": true,
+    "license": {
+      "label": "Gazzetta Ufficiale · condizioni di riproduzione",
+      "url": "https://www.gazzettaufficiale.it/?wpmobileexternal=true"
+    }
+  },
   "studio-porti-da-smirne-a-trieste": {
     "src": "assets/trieste-regolamento-1844.webp",
     "width": 1460,
@@ -2666,6 +4869,38 @@ const researchDocuments = [
     "credit": "Library of Congress · Prints and Photographs Division",
     "sourceId": "ricerca-911de17ddc3edd",
     "nativeZoom": true
+  },
+  "studio-voci-istriane": {
+    "src": "assets/istroromeno-calindaru-1905.webp",
+    "width": 846,
+    "height": 1240,
+    "url": "https://commons.wikimedia.org/wiki/File:Title_page_Calindaru_lu_rumeri_din_Istrie_1905.png",
+    "title": "Il calendario di Susgnevizza, 1905",
+    "alt": "Frontespizio in bianco e nero. Sotto il titolo del calendario si leggono i nomi di Glavina e Diculescu, l’anno e la tipografia di Bucarest.",
+    "caption": "Frontespizio dell’edizione di Bucarest, tipografia Gutenberg di Joseph Göbl, 1905. Riproduzione integrale da Wikimedia Commons.",
+    "credit": "Andrei Glavina · Constantin Diculescu",
+    "sourceId": "ricerca-e46140ae3c11b6",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public Domain Mark 1.0",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "studio-el-shatt": {
+    "src": "assets/el-shatt-gilmore-band-1944.jpg",
+    "width": 1007,
+    "height": 1024,
+    "url": "https://www.loc.gov/item/2017870127/",
+    "title": "Banda itinerante di giovani rifugiati",
+    "alt": "Un gruppo di persone posa all’aperto sulla sabbia; al centro una persona tiene una fisarmonica. La scheda non nomina le persone ritratte.",
+    "caption": "Otto Gilmore, settembre 1944 · Library of Congress, Prints and Photographs Division, Farm Security Administration/Office of War Information.",
+    "credit": "Otto Gilmore",
+    "sourceId": "ricerca-c43d5c1b495746",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public Domain · FSA/OWI",
+      "url": "https://www.loc.gov/rr/print/res/071_fsab.html"
+    }
   },
   "studio-trattati-rapallo": {
     "src": "assets/rapallo-articoli-1920.webp",
@@ -2727,6 +4962,114 @@ const researchDocuments = [
     for (const section of [...p.sections,p.record]) section.refs = [...new Set(section.refs.map(ref=>aliases.get(ref) || ref))];
     people[id] = p;
   }
+  for (const [id,place] of Object.entries({
+  "seiane": {
+    "region": "Ciceria, a nord-ovest di Fiume",
+    "years": "1927–1928 · Le voci dei narratori",
+    "intro": "Nel settembre del 1927 Leca Morariu raccolse qui un racconto di Mate Doričić lu Martinina. L’anno seguente trascrisse la descrizione di una cornamusa fatta dal musicista Mate Peloza.",
+    "text": "L’archivio della comunità presenta queste pagine con le letture di parenti dei narratori. Il villaggio costituisce il nucleo settentrionale della parlata chiamata localmente žejanski.",
+    "name": "Seiane / Žejane",
+    "refs": [
+      "ricerca-6488474f1b8189",
+      "ricerca-d769e1738982d5"
+    ],
+    "links": [
+      [
+        "vite/mate-doricic",
+        "Mate Doričić lu Martinina"
+      ]
+    ]
+  },
+  "susgnevizza": {
+    "region": "Istria orientale, ai piedi del Monte Maggiore",
+    "years": "1904–1925 · Dalla casa alla scuola",
+    "intro": "La parlata di questo paese compare nei racconti raccolti dai fratelli Belulovici all’inizio del Novecento. Andrei Glavina vi era nato nel 1881.",
+    "text": "Dopo la prima guerra mondiale la scuola avviata da Glavina fece entrare la parlata familiare in aula accanto all’italiano e al romeno. Quella scuola chiuse nel 1925. Le nuove attività documentate dal progetto ISTROX di Oxford ripresero nel 2011 grazie ad associazioni e volontari.",
+    "name": "Susgnevizza / Šušnjevica",
+    "refs": [
+      "ricerca-978475931ef864",
+      "ricerca-b0f8620b7aca1a",
+      "ricerca-d35ca80388d086"
+    ],
+    "links": [
+      [
+        "vite/andrei-glavina",
+        "Andrei Glavina"
+      ],
+      [
+        "vite/alois-e-iosif-belulovici",
+        "Alois e Iosif Belulovici"
+      ]
+    ]
+  },
+  "gimino": {
+    "region": "Istria centrale",
+    "years": "1922",
+    "intro": "Maria Hrzic insegnava in una scuola croata di Gimino. Una lettera del 9 maggio 1922 offre una traccia del suo allontanamento.",
+    "text": "Lo storico che cita la lettera la identifica nelle carte del Commissariato generale civile. Si possono così situare la scuola e la pratica amministrativa che ne discuteva il futuro.",
+    "name": "Gimino / Žminj",
+    "refs": [
+      "ricerca-8206ba9cf76415",
+      "ricerca-c7566dfb5386da",
+      "ricerca-2ce7d5d2003db1"
+    ],
+    "links": [
+      [
+        "vite/maria-hrzic",
+        "Maria Hrzic"
+      ]
+    ]
+  },
+  "bergodaz": {
+    "region": "Ciceria",
+    "years": "1943–1944",
+    "intro": "Nel dicembre 1943 il comitato locale affidò a Ivan Brajković il compito di insegnare nella scuola croata del paese.",
+    "text": "Le testimonianze sulla scuola raccontano come si procuravano libri e materiali in guerra. Gli studi non concordano sulla data e sul nome del maestro quando attribuiscono al paese il primato della prima scuola partigiana. Il dossier mette a confronto i riferimenti.",
+    "name": "Bergodaz / Brgudac",
+    "refs": [
+      "ricerca-9d37d539867595",
+      "ricerca-c493cfe4729e47",
+      "ricerca-7f50293bf1a13d",
+      "ricerca-9605d869a2a369"
+    ],
+    "links": [
+      [
+        "vite/ivan-brajkovic",
+        "Ivan Brajković"
+      ]
+    ]
+  },
+  "el-shatt": {
+    "region": "Sinai, a est del canale di Suez",
+    "years": "1944–1946",
+    "intro": "Profughi provenienti dalla Dalmazia furono accolti in quest’area del deserto egiziano durante la seconda guerra mondiale. Organizzarono scuole, illustrarono libri e tennero registri.",
+    "text": "A Spalato l’archivio conserva il fondo del campo. Al suo interno si trova il quaderno dell’alunno Ante Nola. Il catalogo del Museo storico croato permette di collegare la scuola al lavoro degli illustratori Vojka Ružić e Kuzma Vitaljić.",
+    "name": "El Shatt",
+    "refs": [
+      "ricerca-f5c2151b2b39fb",
+      "ricerca-249f89a590c1da",
+      "ricerca-792cf39685bb16"
+    ],
+    "links": [
+      [
+        "vite/ante-nola",
+        "Ante Nola"
+      ],
+      [
+        "vite/kuzma-vitaljic",
+        "Kuzma Vitaljić"
+      ],
+      [
+        "vite/vojka-ruzic",
+        "Vojka Ružić"
+      ]
+    ],
+    "mapHref": "studi/el-shatt/index.html#scalo-3"
+  }
+})) {
+    place.refs = place.refs.map(ref=>aliases.get(ref) || ref);
+    places[id] = place;
+  }
   for (const [id,illustration] of Object.entries(illustrations)) {
     illustration.sourceId = aliases.get(illustration.sourceId) || illustration.sourceId;
     plates[id] = illustration;
@@ -2734,7 +5077,41 @@ const researchDocuments = [
   for (const item of researchDocuments) item.sourceId = aliases.get(item.sourceId) || item.sourceId;
   for (const event of [
   {
+    "before": "mandic-giornale",
+    "beforeWhen": null,
+    "sortDate": "1857-07-27",
+    "row": [
+      "27 luglio 1857",
+      "La ferrovia da Vienna arriva a Trieste",
+      "Trieste celebra l’apertura del collegamento ferroviario con Vienna. L’ultima tratta scende da Lubiana attraverso il Carso fino al porto. Il volume pubblicato per l’inaugurazione descrive gli appalti che resero possibile il cantiere.",
+      "impero",
+      "ricerca-365158b474cfc4",
+      {
+        "href": "studi/ferrovia/index.html#traccia-e-cantieri",
+        "title": "Una linea, molti cantieri"
+      }
+    ]
+  },
+  {
+    "before": "isonzoFront",
+    "beforeWhen": null,
+    "sortDate": "1905",
+    "row": [
+      "1905",
+      "Esce Calindaru lu rumeri din Istrie",
+      "Sul frontespizio del calendario in istroromeno si leggono i nomi di Andrei Glavina e Constantin Diculescu e l’anno di edizione. Il calendario portava sulla pagina una lingua parlata nei paesi dell’Istria.",
+      "impero",
+      "ricerca-e46140ae3c11b6",
+      {
+        "href": "studi/voci-istriane/index.html#calendario-e-scuola",
+        "title": "Un calendario per chi parlava istroromeno"
+      }
+    ]
+  },
+  {
     "before": "fiumeArchive",
+    "beforeWhen": null,
+    "sortDate": "1917-08-16",
     "row": [
       "16 agosto 1917",
       "L’ordine di evacuare l’altopiano della Bainsizza",
@@ -2748,7 +5125,105 @@ const researchDocuments = [
     ]
   },
   {
+    "before": "frontierTrial",
+    "beforeWhen": null,
+    "sortDate": "1921-03-02",
+    "row": [
+      "2 marzo 1921",
+      "I minatori di Albona entrano in sciopero",
+      "Dopo l’aggressione al sindacalista Giovanni Pippan, i minatori del bacino di Albona si mobilitano. Le rivendicazioni salariali e il controllo del lavoro entrano nello stesso conflitto.",
+      "fascismo",
+      "ricerca-b5e1ba707a2319",
+      {
+        "href": "studi/miniere/index.html#sciopero-1921",
+        "title": "Sciopero, autogestione e repressione"
+      }
+    ]
+  },
+  {
+    "before": "frontierTrial",
+    "beforeWhen": null,
+    "sortDate": "1922-05-09",
+    "row": [
+      "9 maggio 1922",
+      "La lettera su Maria Hrzic e la scuola croata di Gimino",
+      "Una lettera dell’ufficio scolastico regionale riferisce il licenziamento di Maria Hrzic e il passaggio della scuola croata di Gimino alla gestione della scuola italiana. Il documento precede di alcuni mesi l’arrivo di Mussolini al governo.",
+      "fascismo",
+      "ricerca-c7566dfb5386da",
+      {
+        "href": "studi/scuole/index.html#scuole-sotto-il-regno-ditalia",
+        "title": "Dalla scelta locale alla scuola italianizzata"
+      }
+    ]
+  },
+  {
+    "before": "frontierTrial",
+    "beforeWhen": null,
+    "sortDate": "1923-09-18",
+    "row": [
+      "18 settembre 1923",
+      "Felicita Koglot Peric scrive da Alessandria",
+      "Felicita scrive al fidanzato Franc, rimasto a Biglia. Gli racconta delle giovani arrivate ad Alessandria da altri paesi e del lavoro che le aspetta nelle case. In una delle famiglie ci sono tre bambini da accudire.",
+      "fascismo",
+      "ricerca-3c59b5e49b3528",
+      {
+        "href": "studi/alessandria/index.html#lettere-tra-alessandria-e-bilje",
+        "title": "Una lettera tra Alessandria e Bilje"
+      }
+    ]
+  },
+  {
+    "before": "antisemitism",
+    "beforeWhen": null,
+    "sortDate": "1938-08-22",
+    "row": [
+      "22 agosto 1938",
+      "La Prefettura di Trieste censisce gli ebrei",
+      "Il censimento fascista raccoglie nomi, indirizzi, professioni e dati sulle famiglie. Nei registri della Prefettura si vede come l’amministrazione individuava le persone da colpire, già prima dei provvedimenti di settembre contro studenti e insegnanti ebrei.",
+      "fascismo",
+      "ricerca-bbc0bde15fa419",
+      {
+        "href": "studi/persecuzioni/index.html#censimento-trieste",
+        "title": "Trieste: il censimento come strumento amministrativo"
+      }
+    ]
+  },
+  {
+    "before": "pupoviolence",
+    "beforeWhen": "Maggio–giugno 1945",
+    "sortDate": "1943-12-31",
+    "row": [
+      "31 dicembre 1943",
+      "Inizia il trasferimento da Lissa all’Italia",
+      "Secondo l’inventario dell’Archivio di Stato di Spalato comincia il trasferimento sistematico dei profughi dall’isola di Lissa all’Italia. La maggior parte passa per Bari. La tappa egiziana del viaggio viene dopo.",
+      "occupazioni",
+      "ricerca-299e6a0345cf86",
+      {
+        "href": "studi/el-shatt/index.html#isole-italia-egitto",
+        "title": "Dalle isole alla traversata verso l’Egitto"
+      }
+    ]
+  },
+  {
+    "before": "pupoviolence",
+    "beforeWhen": "Maggio–giugno 1945",
+    "sortDate": "1944-06-15",
+    "row": [
+      "15 giugno 1944",
+      "Una conferenza nel campo di Khatatba",
+      "L’inventario dell’archivio dei profughi dalmati registra i verbali di una conferenza tenuta al campo IV di Khatatba, in Egitto. La segnatura permette di ritrovare i documenti e distingue il campo da quello di El Shatt.",
+      "occupazioni",
+      "ricerca-3b612533663195",
+      {
+        "href": "studi/el-shatt/index.html#vita-quotidiana",
+        "title": "Tende, scuola, lavoro e musica"
+      }
+    ]
+  },
+  {
     "before": "london",
+    "beforeWhen": null,
+    "sortDate": "1950",
     "row": [
       "Inizio del 1950",
       "Le prime famiglie nei nuovi isolati di Nova Gorica",
@@ -2762,21 +5237,23 @@ const researchDocuments = [
     ]
   },
   {
-    "before": "frontierTrial",
+    "before": "slovenia",
+    "beforeWhen": null,
+    "sortDate": "1978-05-13",
     "row": [
-      "2 marzo 1921",
-      "I minatori di Albona entrano in sciopero",
-      "Dopo l’aggressione al sindacalista Giovanni Pippan, i minatori del bacino di Albona si mobilitano. Le rivendicazioni salariali e il controllo del lavoro entrano nello stesso conflitto.",
-      "fascismo",
-      "ricerca-b5e1ba707a2319",
+      "13 maggio 1978",
+      "La legge 180 viene promulgata",
+      "La legge n. 180 disciplina gli accertamenti e i trattamenti sanitari volontari e obbligatori. Porta la data del 13 maggio. La Gazzetta Ufficiale la pubblica il 16 maggio ed entra in vigore il 17.",
+      "frontiera",
+      "ricerca-d1810d04a8479b",
       {
-        "href": "studi/miniere/index.html#sciopero-1921",
-        "title": "Sciopero, autogestione e repressione"
+        "href": "studi/san-giovanni/index.html#diritti-e-leggi",
+        "title": "Diritti scritti e trasformazioni incompiute"
       }
     ]
   }
 ]) {
-    const position = chronology.findIndex(entry => entry[4] === event.before);
+    const position = chronology.findIndex(entry => entry[4] === event.before && (!event.beforeWhen || entry[0] === event.beforeWhen));
     if (position < 0) throw new Error("Missing chronology entry: " + event.before);
     event.row[4] = aliases.get(event.row[4]) || event.row[4];
     chronology.splice(position, 0, event.row);

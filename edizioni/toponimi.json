@@ -510,6 +510,179 @@
       "forms": [
         "Borovnica"
       ]
+    },
+    {
+      "it": "Carso",
+      "sl": "Kras",
+      "en": "Karst",
+      "forms": [
+        "Carso",
+        "Kras",
+        "Karst"
+      ]
+    },
+    {
+      "it": "Valle del Vipacco",
+      "sl": "Vipavska dolina",
+      "en": "Vipava Valley",
+      "forms": [
+        "Valle del Vipacco",
+        "Vipavska dolina",
+        "Vipava Valley"
+      ]
+    },
+    {
+      "it": "Lesina",
+      "sl": "Hvar",
+      "en": "Hvar / Lesina",
+      "forms": [
+        "Hvar"
+      ]
+    },
+    {
+      "it": "Lissa",
+      "sl": "Vis",
+      "en": "Vis / Lissa",
+      "forms": [
+        "Lissa",
+        "Vis"
+      ]
+    },
+    {
+      "it": "Comisa",
+      "sl": "Komiža",
+      "en": "Komiža / Comisa",
+      "forms": [
+        "Comisa",
+        "Komiža"
+      ]
+    },
+    {
+      "it": "Verbosca",
+      "sl": "Vrboska",
+      "en": "Vrboska / Verbosca",
+      "forms": [
+        "Verbosca",
+        "Vrboska"
+      ]
+    },
+    {
+      "it": "Gimino",
+      "sl": "Žminj",
+      "en": "Žminj / Gimino",
+      "forms": [
+        "Gimino",
+        "Žminj"
+      ]
+    },
+    {
+      "it": "Bergodaz",
+      "sl": "Brgudac",
+      "en": "Brgudac / Bergodaz",
+      "forms": [
+        "Bergodaz",
+        "Brgudac"
+      ]
+    },
+    {
+      "it": "Susgnevizza",
+      "sl": "Šušnjevica",
+      "en": "Šušnjevica / Susgnevizza",
+      "forms": [
+        "Susgnevizza",
+        "Šušnjevica"
+      ]
+    },
+    {
+      "it": "Seiane",
+      "sl": "Žejane",
+      "en": "Žejane / Seiane",
+      "forms": [
+        "Seiane",
+        "Žejane"
+      ]
+    },
+    {
+      "it": "Vines",
+      "sl": "Vinež",
+      "en": "Vinež / Vines",
+      "forms": [
+        "Vines",
+        "Vinež"
+      ]
+    },
+    {
+      "it": "Isonzo",
+      "sl": "Soča",
+      "en": "Isonzo / Soča",
+      "forms": [
+        "Isonzo",
+        "Soča"
+      ]
+    },
+    {
+      "it": "Biglia",
+      "sl": "Bilje",
+      "en": "Bilje / Biglia",
+      "forms": [
+        "Biglia",
+        "Bilje"
+      ]
+    },
+    {
+      "it": "Bainsizza",
+      "sl": "Banjšice",
+      "en": "Banjšice / Bainsizza",
+      "forms": [
+        "Bainsizza",
+        "Banjšice"
+      ]
+    },
+    {
+      "it": "Tribussa Superiore",
+      "sl": "Gorenja Trebuša",
+      "en": "Gorenja Trebuša / Tribussa Superiore",
+      "forms": [
+        "Tribussa Superiore",
+        "Gorenja Trebuša"
+      ]
+    },
+    {
+      "it": "Auzza",
+      "sl": "Avče",
+      "en": "Avče / Auzza",
+      "forms": [
+        "Auzza",
+        "Avče"
+      ]
+    },
+    {
+      "it": "Santa Croce",
+      "sl": "Križ",
+      "en": "Santa Croce / Križ",
+      "forms": [
+        "Santa Croce",
+        "Križ"
+      ],
+      "contextOnly": true
+    },
+    {
+      "it": "Battuglia",
+      "sl": "Batuje",
+      "en": "Batuje / Battuglia",
+      "forms": [
+        "Battuglia",
+        "Batuje"
+      ]
+    },
+    {
+      "it": "Prevacina",
+      "sl": "Prvačina",
+      "en": "Prvačina / Prevacina",
+      "forms": [
+        "Prevacina",
+        "Prvačina"
+      ]
     }
   ],
   "protected": [
@@ -558,14 +731,29 @@
     "Via Zara",
     "Golfo di Venezia",
     "Nova Gorica 2025",
-    "Rijeka Crnojevića"
+    "Rijeka Crnojevića",
+    "Isonzo–Soča",
+    "Pismo 362 · Aleksandrija–Bilje",
+    "Ljubezen v pismih: dopisovanje med Felicito Koglot in Francem Pericem: Aleksandrija–Bilje: 1921–1931"
   ],
   "phrases": {
     "it": {
       "Santa Domenica di Visinada, oggi Labinci. Il nome storico distingue la località da Visinada, oggi Vižinada.": "Santa Domenica di Visinada, una località distinta dalla vicina Visinada.",
       "Santa Domenica di Visinada, oggi Labinci": "Santa Domenica di Visinada",
       "Piedimonte del Calvario (Podgora)": "Piedimonte del Calvario",
-      "Gorizia e Podgora": "Gorizia e Piedimonte del Calvario"
+      "Gorizia e Podgora": "Gorizia e Piedimonte del Calvario",
+      "Albona / Vinež": "Albona e Vines",
+      "Lesina (Hvar)": "Lesina",
+      "Hvar (Lesina)": "Lesina",
+      "su Banjšice": "sulla Bainsizza",
+      "del Banjšice": "della Bainsizza",
+      "su Bainsizza": "sulla Bainsizza",
+      "del Bainsizza": "della Bainsizza",
+      "Križ presso Trieste": "Santa Croce presso Trieste",
+      "a Križ,": "a Santa Croce,",
+      "a Križ vicino a Trieste": "a Santa Croce vicino a Trieste",
+      "Hvar / Lesina": "Lesina",
+      "Lesina / Hvar": "Lesina"
     },
     "sl": {
       "Gorizia / Gorica e Nova Gorica": "Gorica in Nova Gorica",
@@ -597,11 +785,23 @@
       "Mesto Zadar / Zara": "Mesto Zadar",
       "v kraju Santa Domenica di Visinada, danes Labinci": "v Labincih",
       "iz kraja Santa Domenica di Visinada, danes Labinci. Zgodovinsko ime kraj loči od Vižinade, danes Vižinada.": "iz Labincev, kraja v bližini Vižinade.",
-      "Trst, Koper in Isola": "Trst, Koper in Izola"
+      "Trst, Koper in Isola": "Trst, Koper in Izola",
+      "Labin z Vinežem": "Labin in Vinež",
+      "ob Soči / Isonzu": "ob Soči",
+      "Soča / Isonzu": "Soča",
+      "Lesina (Hvar)": "Hvar",
+      "Hvar (Lesina)": "Hvar",
+      "Hvar / Lesina": "Hvar",
+      "Lesina / Hvar": "Hvar"
     },
     "en": {
       "Gorizia / Gorica e Nova Gorica": "Gorizia / Gorica and Nova Gorica",
-      "Lipa · museo": "Lipa / Lippa di Elsane · museum"
+      "Lipa · museo": "Lipa / Lippa di Elsane · museum",
+      "the Labin area (Vinež)": "Labin and Vinež",
+      "Lesina (Hvar)": "Hvar / Lesina",
+      "Hvar (Lesina)": "Hvar / Lesina",
+      "Hvar / Lesina": "Hvar / Lesina",
+      "Lesina / Hvar": "Hvar / Lesina"
     }
   }
 }

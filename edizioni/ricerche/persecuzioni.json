@@ -1,0 +1,897 @@
+{
+  "id": "persecuzioni",
+  "title": {
+    "it": "Dai censimenti alle lettere: persecuzione e resistenza ebraica",
+    "sl": "Od popisov do pisem: preganjanje in odpor Judov",
+    "en": "From census records to letters: Jewish persecution and resistance"
+  },
+  "intro": {
+    "it": "A Trieste e a Fiume i registri di censimento, le pratiche di cittadinanza e gli elenchi professionali resero visibili famiglie e mestieri agli uffici che applicarono l’esclusione antiebraica. Due percorsi personali conducono dalla scuola e dal lavoro operaio alle lettere clandestine, al carcere e alla lotta partigiana. Un censimento non è una lista di deportati: cifre, atti amministrativi, lettere e ricostruzioni restano fonti diverse.",
+    "sl": "V Trstu in na Reki so popisni registri, postopki glede državljanstva in seznami poklicev upravnim uradom, ki so izvajali protijudovsko izključevanje, razkrili družine in njihove dejavnosti. Dve osebni zgodbi nas vodita od šolanja in dela do skrivnih pisem, zapora in partizanskega boja. Popis ni seznam deportiranih: številke, uradne listine, pisma in poznejše rekonstrukcije so različne vrste virov.",
+    "en": "In Trieste/Trst and Fiume/Rijeka, census lists, citizenship files and occupational records made Jewish families and their trades legible to offices enforcing antisemitic exclusion. Two lives lead from schooling and work to clandestine letters, prison and partisan resistance. A census is not a deportation list: counts, administrative files, letters and later reconstructions are different kinds of evidence."
+  },
+  "chapters": [
+    {
+      "id": "censimento-trieste",
+      "placeId": "trieste",
+      "years": "1938–1939",
+      "title": {
+        "it": "Trieste: il censimento come strumento amministrativo",
+        "sl": "Trst: popis kot upravno sredstvo",
+        "en": "Trieste/Trst: census taking as an administrative tool"
+      },
+      "paragraphs": [
+        {
+          "it": "Il 22 agosto 1938, tre mesi prima del regio decreto-legge 1728, la Prefettura di Trieste registrò le persone che il regime definiva ebree. L’Archivio di Stato pubblica la trascrizione dei registri conservati nel fondo Prefettura, Gabinetto: vi compaiono dati di famiglia, indirizzo, cittadinanza e professione. Non era un campione neutrale della città. Era una raccolta amministrativa nata per identificare le persone secondo categorie razziste.",
+          "sl": "Prefektura v Trstu je 22. avgusta 1938, tri mesece pred kraljevo uredbo-zakonom št. 1728, evidentirala ljudi, ki jih je režim označil za Jude. Državni arhiv objavlja prepis registrov iz fonda Prefekture, Kabinet: v njih so podatki o družini, naslovu, državljanstvu in poklicu. To ni bil nevtralen vzorec mestnega prebivalstva. Šlo je za upravno evidenco, namenjeno razvrščanju ljudi po rasističnih kategorijah.",
+          "en": "On 22 August 1938, three months before Royal Decree-Law 1728, the Prefecture of Trieste recorded people whom the regime classified as Jewish. The State Archive publishes a transcription of registers in the Prefecture’s Cabinet collection, with family details, addresses, citizenship and occupations. This was not a neutral sample of the city. It was an administrative record created to identify people through racist categories."
+        },
+        {
+          "it": "Una scheda non racconta da sola come si viveva sotto quelle regole. Rita Rosani si diplomò maestra nel 1938; la normativa scolastica fascista le impedì di insegnare nella scuola pubblica e lei lavorò alla scuola elementare ebraica di Trieste. Il passaggio dal diploma all’esclusione professionale si legge accostando il decreto per la scuola alla sua biografia e ai documenti del Distretto militare.",
+          "sl": "Posamezna kartica sama ne pove, kako so ljudje živeli pod temi pravili. Rita Rosani je leta 1938 končala učiteljišče; fašistična šolska zakonodaja ji je preprečila poučevanje v javni šoli, zato je delala v tržaški judovski osnovni šoli. Pot od diplome do poklicne izključitve je razvidna, ko šolsko uredbo beremo skupaj z njeno biografijo in dokumenti vojaškega okrožja.",
+          "en": "A single card cannot tell us what life under those rules was like. Rita Rosani qualified as a teacher in 1938, but fascist school regulations barred her from public schools, so she worked at Trieste’s Jewish elementary school. Reading the school decree alongside her biography and military district papers shows how a diploma led to professional exclusion."
+        },
+        {
+          "it": "Vittorio Hering fu censito nel 1938 e, secondo il suo fascicolo, dovette dichiarare la propria appartenenza nei registri comunali il 26 gennaio 1939, in applicazione dell’articolo 9 del decreto 1728. La scheda del censimento e l’iscrizione successiva non sono lo stesso documento: la prima appartiene al rilevamento prefettizio, la seconda alla registrazione anagrafica imposta dalla legge. Seguirne la successione rende visibile il passaggio dalla schedatura alla pratica quotidiana degli uffici.",
+          "sl": "Vittorio Hering je bil popisan leta 1938. Po podatkih iz njegovega dosjeja je moral 26. januarja 1939 svojo pripadnost prijaviti v občinskih registrih na podlagi 9. člena uredbe-zakona št. 1728. Popisni obrazec in poznejši vpis nista isti dokument: prvi je del prefekturnega popisa, drugi pa obvezne prijave v matični evidenci. Njuno zaporedje pokaže, kako je popis prešel v vsakdanje delo uradov.",
+          "en": "Vittorio Hering was recorded in the 1938 census and, according to his file, had to declare his status in the municipal registers on 26 January 1939 under Article 9 of Decree-Law 1728. The census form and the later registration are different documents: one belongs to the Prefecture’s survey, the other to the registration required by law. Their sequence shows how a census became part of the offices’ daily work."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Censimento ebrei 1938 · Prefettura di Trieste, Gabinetto",
+          "url": "https://archiviodistatotrieste.it/wp-content/uploads/patrimonio/inventari/Censimento-ebrei-1938_Prefettura-di-Trieste_Gabinetto.pdf#page=1",
+          "by": {
+            "it": "Archivio di Stato di Trieste",
+            "sl": "Državni arhiv v Trstu",
+            "en": "State Archive of Trieste"
+          },
+          "date": {
+            "it": "Censimento del 22 agosto 1938; trascrizione pubblicata nel 2020",
+            "sl": "Popis z 22. avgusta 1938; prepis objavljen leta 2020",
+            "en": "Census of 22 August 1938; transcription published in 2020"
+          },
+          "detail": {
+            "it": "Fondo Prefettura di Trieste, Gabinetto. La trascrizione riporta i campi dei moduli e segnala che, per l’alto numero di nominativi, sono possibili errori di trascrizione.",
+            "sl": "Fond Prefekture v Trstu, Kabinet. Prepis ohranja polja iz obrazcev in opozarja, da so zaradi velikega števila imen možne napake pri prepisovanju.",
+            "en": "Prefecture of Trieste, Cabinet collection. The transcription preserves the form fields and warns that the large number of names may have led to transcription errors."
+          }
+        },
+        {
+          "title": "Regio decreto-legge 5 settembre 1938, n. 1390 · scuola fascista",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/1938/09/13/209/sg/pdf#page=6",
+          "by": {
+            "it": "Gazzetta Ufficiale del Regno d’Italia",
+            "sl": "Uradni list Kraljevine Italije",
+            "en": "Official Gazette of the Kingdom of Italy"
+          },
+          "date": {
+            "it": "13 settembre 1938",
+            "sl": "13. september 1938",
+            "en": "13 September 1938"
+          },
+          "detail": {
+            "it": "Il decreto reca il titolo «Provvedimenti per la difesa della razza nella scuola fascista». La pagina 6 del PDF contiene il testo normativo.",
+            "sl": "Uredba nosi naslov »Ukrepi za obrambo rase v fašističnem šolstvu«. Besedilo predpisa je na 6. strani PDF-ja.",
+            "en": "The decree is titled “Measures for the defence of race in fascist schools”. The text appears on page 6 of the PDF."
+          }
+        },
+        {
+          "title": "Regio decreto-legge 17 novembre 1938, n. 1728",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/1938/11/19/264/sg/pdf#page=2",
+          "by": {
+            "it": "Gazzetta Ufficiale del Regno d’Italia",
+            "sl": "Uradni list Kraljevine Italije",
+            "en": "Official Gazette of the Kingdom of Italy"
+          },
+          "date": {
+            "it": "19 novembre 1938",
+            "sl": "19. november 1938",
+            "en": "19 November 1938"
+          },
+          "detail": {
+            "it": "Testo del decreto «Provvedimenti per la difesa della razza italiana», compreso l’articolo 9 sulla registrazione anagrafica.",
+            "sl": "Besedilo uredbe »Ukrepi za obrambo italijanske rase«, vključno z 9. členom o vpisu v matične evidence.",
+            "en": "Text of the decree “Measures for the defence of the Italian race”, including Article 9 on civil registration."
+          }
+        },
+        {
+          "title": "25 aprile 2023 · Rita Rosani, ebrea partigiana",
+          "url": "https://archiviodistatotrieste.it/documento-del-mese/25-aprile-2023-festa-della-liberazione-rita-rosani-ebrea-partigiana/",
+          "by": {
+            "it": "Archivio di Stato di Trieste",
+            "sl": "Državni arhiv v Trstu",
+            "en": "State Archive of Trieste"
+          },
+          "date": {
+            "it": "25 aprile 2023",
+            "sl": "25. april 2023",
+            "en": "25 April 2023"
+          },
+          "detail": {
+            "it": "Richiama il foglio matricolare di Rita: Distretto militare di Trieste, Fogli matricolari di patriote, partigiane e crocerossine, b. 101. Riassume inoltre famiglia, studi e lavoro nella scuola ebraica.",
+            "sl": "Navaja Ritin vojaški matični list: Vojaško okrožje Trst, Matični listi domoljubk, partizank in bolničark, šk. 101. Povzame tudi njeno družino, šolanje in delo v judovski šoli.",
+            "en": "Cites Rita’s service record: Trieste Military District, Service records of patriots, partisans and Red Cross nurses, box 101. It also summarises her family, education and work at the Jewish school."
+          }
+        },
+        {
+          "title": "Rosani (ma Rosenzweig), Rita · Dizionario biografico",
+          "url": "https://resistentiebrei.cdec.it/dizionario-biografico/scheda/?r=IT-CDEC-EACCPF0002-000468",
+          "by": {
+            "it": "Fondazione CDEC · Liliana Picciotto",
+            "sl": "Fundacija CDEC · Liliana Picciotto",
+            "en": "CDEC Foundation · Liliana Picciotto"
+          },
+          "date": {
+            "it": "Scheda biografica consultata nel 2026",
+            "sl": "Biografski zapis, pregledan leta 2026",
+            "en": "Biographical entry consulted in 2026"
+          },
+          "detail": {
+            "it": "La voce indica gli archivi consultati: Fondo Censimenti, b. 7, fasc. 30; Fondo antifascisti e partigiani ebrei in Italia 1922–1945, b. 16, fasc. 353; archivio del Gruppo Medaglie d’Oro.",
+            "sl": "Zapis navaja pregledano gradivo: Fond popisov, šk. 7, fasc. 30; Fond antifašistov in judovskih partizanov v Italiji 1922–1945, šk. 16, fasc. 353; arhiv skupine dobitnikov zlate medalje.",
+            "en": "The entry identifies the records consulted: Census collection, box 7, file 30; Jewish anti-fascists and partisans in Italy, 1922–1945, box 16, file 353; and the Gold Medal holders’ archive."
+          }
+        },
+        {
+          "title": "Rosani, Rita · CDEC Digital Library",
+          "url": "https://digital-library.cdec.it/cdec-opac/person/detail/person-it-cdec-eaccpf0001-000423/rosani%20%28ma%20rosenzweig%29-rita",
+          "by": {
+            "it": "Fondazione CDEC · Digital Library",
+            "sl": "Fundacija CDEC · Digital Library",
+            "en": "CDEC Foundation · Digital Library"
+          },
+          "date": {
+            "it": "Catalogo archivistico",
+            "sl": "Arhivski katalog",
+            "en": "Archival catalogue"
+          },
+          "detail": {
+            "it": "Scheda di autorità con professione di insegnante, date, luoghi e rimando al fascicolo CDEC b. 16, fasc. 353.",
+            "sl": "Normativni zapis z navedbo učiteljskega poklica, datumov, krajev in sklicem na fascikel CDEC, šk. 16, fasc. 353.",
+            "en": "Authority record listing her teaching profession, dates and places, with a reference to CDEC box 16, file 353."
+          }
+        },
+        {
+          "title": "Giorno della memoria 2023 · Arresto dell’ebreo Vittorio Hering",
+          "url": "https://archiviodistatotrieste.it/documento-del-mese/giorno-della-memoria-2023-arresto-dellebreo-vittorio-hering/",
+          "by": {
+            "it": "Archivio di Stato di Trieste",
+            "sl": "Državni arhiv v Trstu",
+            "en": "State Archive of Trieste"
+          },
+          "date": {
+            "it": "27 gennaio 2023",
+            "sl": "27. januar 2023",
+            "en": "27 January 2023"
+          },
+          "detail": {
+            "it": "La pagina riproduce e descrive la documentazione della Casa circondariale, la corrispondenza clandestina e l’istanza presentata nel 1964 dalla moglie Gina Rigo.",
+            "sl": "Stran opisuje dokumente iz tržaškega zapora, skrivno dopisovanje in prošnjo, ki jo je leta 1964 vložila njegova žena Gina Rigo.",
+            "en": "The page reproduces and describes prison records, clandestine correspondence and a 1964 compensation application filed by his wife, Gina Rigo."
+          }
+        },
+        {
+          "title": "Hering, Vittorio · CDEC Digital Library",
+          "url": "https://digital-library.cdec.it/cdec-opac/person/detail/person-7335/hering-vittorio",
+          "by": {
+            "it": "Fondazione CDEC · Digital Library",
+            "sl": "Fundacija CDEC · Digital Library",
+            "en": "CDEC Foundation · Digital Library"
+          },
+          "date": {
+            "it": "Catalogo archivistico",
+            "sl": "Arhivski katalog",
+            "en": "Archival catalogue"
+          },
+          "detail": {
+            "it": "Scheda di autorità che registra nascita a Trieste il 10 agosto 1906, arresto il 30 settembre 1944 e detenzione alla Risiera; arresto e luogo divergono dalla ricostruzione dell’Archivio di Stato.",
+            "sl": "Normativni zapis navaja rojstvo v Trstu 10. avgusta 1906, aretacijo 30. septembra 1944 in pridržanje v Rižarni; datum aretacije in kraj pridržanja se razlikujeta od rekonstrukcije Državnega arhiva.",
+            "en": "Authority record giving his birth in Trieste on 10 August 1906, arrest on 30 September 1944 and detention at the Risiera; its arrest date and detention site differ from the State Archive’s account."
+          }
+        }
+      ],
+      "people": [
+        "rita-rosani",
+        "vittorio-natale-hering"
+      ],
+      "timeline": {
+        "before": "antisemitism",
+        "era": "fascismo",
+        "sortDate": "1938-08-22",
+        "sourceUrl": "https://archiviodistatotrieste.it/wp-content/uploads/patrimonio/inventari/Censimento-ebrei-1938_Prefettura-di-Trieste_Gabinetto.pdf#page=1",
+        "when": {
+          "it": "22 agosto 1938",
+          "en": "22 August 1938",
+          "sl": "22. avgust 1938"
+        },
+        "title": {
+          "it": "La Prefettura di Trieste censisce gli ebrei",
+          "en": "The Trieste prefecture registers Jews",
+          "sl": "Tržaška prefektura popiše Jude"
+        },
+        "description": {
+          "it": "Il censimento fascista raccoglie nomi, indirizzi, professioni e dati sulle famiglie. Nei registri della Prefettura si vede come l’amministrazione individuava le persone da colpire, già prima dei provvedimenti di settembre contro studenti e insegnanti ebrei.",
+          "en": "The Fascist census records names, addresses, occupations and family details. The prefecture’s registers show how officials identified people for persecution even before the September measures against Jewish students and teachers.",
+          "sl": "Fašistični popis zajema imena, naslove, poklice in podatke o družinah. Registri prefekture kažejo, kako so oblasti ugotavljale, koga bodo preganjale, že pred septembrskimi ukrepi proti judovskim učencem in učiteljem."
+        }
+      }
+    },
+    {
+      "id": "fiume-liste-lavoro",
+      "placeId": "fiume",
+      "years": "1938–1944",
+      "title": {
+        "it": "Fiume: famiglie, mestieri e liste",
+        "sl": "Reka: družine, poklici in seznami",
+        "en": "Fiume/Rijeka: families, livelihoods and lists"
+      },
+      "paragraphs": [
+        {
+          "it": "Le ricostruzioni della popolazione ebraica nell’area di Fiume per il 1938 non restituiscono un totale concorde. Sulla base di una copia della comunità ebraica e dei registri dell’Archivio di Stato, Silva Bon ricostruisce 1.635 persone; la storia della comunità pubblicata da CENDO indica invece 1.783 persone per Fiume con la provincia e, separatamente, 143 per Susak e il Primorje. Le fonti consultate non esplicitano criteri e perimetri confrontabili: i numeri vanno attribuiti alle rispettive fonti, senza fonderli in un unico conteggio.",
+          "sl": "Različne rekonstrukcije judovskega prebivalstva na Reki in v okolici za leto 1938 ne dajejo enakega skupnega števila. Na podlagi kopije judovske skupnosti in registrov Državnega arhiva Silva Bon rekonstruira 1.635 oseb; zgodovina skupnosti, ki jo objavlja CENDO, pa navaja 1.783 oseb za Reko s pokrajino ter ločeno 143 oseb za Sušak in Primorje. Pregledani viri ne pojasnijo skupnih meril in območij štetja. Številke zato pripisujemo posameznim virom in jih ne združujemo v en seštevek.",
+          "en": "Different reconstructions of the Jewish population in and around Fiume/Rijeka in 1938 do not yield a single agreed total. Drawing on a copy held by the Jewish community and State Archive registers, Silva Bon reconstructs 1,635 people; CENDO’s community history gives 1,783 for Fiume and its province, and separately 143 for Sušak and the Littoral. The sources consulted do not establish shared criteria or boundaries, so each figure remains attached to its source rather than merged into one count."
+        },
+        {
+          "it": "Le schede registravano famiglie e persone, ma anche professione, attività e posizione nel lavoro. Nella tabella di Bon compaiono, tra le 1.635 persone ricostruite, 489 «casalinghe», 270 dipendenti, 246 lavoratori autonomi e 147 studenti. Dopo le leggi del 1938–1939, nuovi elenchi mirarono a identificare ditte, proprietari e rami di attività: il dato professionale diventò uno strumento per applicare le misure economiche di esclusione.",
+          "sl": "Kartice so beležile družine in posameznike, pa tudi poklic, dejavnost in zaposlitveni položaj. V Bonini preglednici je med 1.635 rekonstruiranimi osebami navedenih 489 gospodinj, 270 zaposlenih, 246 samozaposlenih in 147 študentov. Po zakonih iz let 1938–1939 so novi seznami iskali podjetja, lastnike in gospodarske dejavnosti: podatek o poklicu je postal sredstvo za izvajanje gospodarskega izključevanja.",
+          "en": "The cards recorded families and individuals, as well as occupations, economic activity and employment status. Bon’s table classifies 489 people as housewives, 270 as employees, 246 as self-employed and 147 as students among the 1,635 people reconstructed. After the 1938–1939 laws, new lists targeted businesses, owners and lines of work; occupational details became a tool for enforcing economic exclusion."
+        },
+        {
+          "it": "Nel 1942 un prospetto prefettizio contò 49 uomini e 32 donne assegnati al lavoro nella provincia. Poi la documentazione cambia di nuovo: in un verbale del 3 giugno 1947 Arminio Klein, già presidente della comunità, ricordò che la polizia tedesca si servì del registro comunale consegnato dalla Questura per rintracciare ebrei, persone con genitori ebrei e familiari di matrimoni misti. È una testimonianza postbellica citata da Silva Bon, non il registro di polizia stesso; il catalogo dell’Archivio di Stato a Rijeka distingue i fondi Prefettura HR-DARI-8 e Questura HR-DARI-53.",
+          "sl": "Prefekturni pregled iz leta 1942 navaja 49 moških in 32 žensk, razporejenih na delo v pokrajini. Nato se vrsta gradiva znova spremeni: v zapisniku z dne 3. junija 1947 se je Arminio Klein, nekdanji predsednik skupnosti, spominjal, da je nemška policija za iskanje Judov, oseb z judovskimi starši in svojcev v mešanih zakonih uporabljala občinski register, ki ji ga je izročila Questura. Gre za povojno pričevanje, ki ga navaja Silva Bon, ne za sam policijski register; katalog Državnega arhiva na Reki ločuje fonda Prefekture HR-DARI-8 in Questure HR-DARI-53.",
+          "en": "A 1942 Prefecture summary lists 49 men and 32 women assigned to work in the province. The evidence changes again in a report dated 3 June 1947: Arminio Klein, a former community president, recalled that German police used the municipal register supplied by the Questura to locate Jews, people with Jewish parents and relatives in mixed marriages. This is postwar testimony cited by Silva Bon, not the police register itself; the State Archive in Rijeka catalogues the Prefecture as HR-DARI-8 and the Questura as HR-DARI-53."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
+          "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=56",
+          "by": {
+            "it": "Silva Bon · Società di Studi Fiumani",
+            "sl": "Silva Bon · Društvo za reške študije",
+            "en": "Silva Bon · Society for Fiume Studies"
+          },
+          "date": {
+            "it": "Trieste, 2004",
+            "sl": "Trst, 2004",
+            "en": "Trieste, 2004"
+          },
+          "detail": {
+            "it": "Capitolo II, pp. 51–60; p. 54 a stampa ricostruisce il censimento dalle copie comunitarie e archivistiche e discute l’inserimento dei dati successivi.",
+            "sl": "Drugo poglavje, str. 51–60; tiskana str. 54 rekonstruira popis iz skupnostnih in arhivskih kopij ter obravnava poznejše dopolnitve.",
+            "en": "Chapter II, pp. 51–60; printed page 54 reconstructs the census from community and archival copies and discusses later additions."
+          }
+        },
+        {
+          "title": "Židovska općina Rijeka",
+          "url": "https://www.develop.cendo.hr/Opcine?id=20",
+          "by": {
+            "it": "CENDO · Istraživački i dokumentacijski centar",
+            "sl": "CENDO · Raziskovalno-dokumentacijski center",
+            "en": "CENDO · Research and Documentation Centre"
+          },
+          "date": {
+            "it": "Scheda sulla comunità ebraica di Rijeka",
+            "sl": "Zapis o judovski skupnosti na Reki",
+            "en": "Entry on the Jewish community of Rijeka"
+          },
+          "detail": {
+            "it": "La sezione sulla comunità riporta separatamente 1.783 persone per Fiume con la provincia e 143 per Susak con il Primorje nel 1938.",
+            "sl": "Razdelek o skupnosti za leto 1938 ločeno navaja 1.783 oseb za Reko s pokrajino in 143 oseb za Sušak s Primorjem.",
+            "en": "The community entry gives separate 1938 figures of 1,783 for Fiume and its province and 143 for Sušak and the Littoral."
+          }
+        },
+        {
+          "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
+          "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=62",
+          "by": {
+            "it": "Silva Bon · Società di Studi Fiumani",
+            "sl": "Silva Bon · Društvo za reške študije",
+            "en": "Silva Bon · Society for Fiume Studies"
+          },
+          "date": {
+            "it": "Trieste, 2004",
+            "sl": "Trst, 2004",
+            "en": "Trieste, 2004"
+          },
+          "detail": {
+            "it": "Capitolo II, p. 60 a stampa: tabelle sulle attività, le professioni e le posizioni lavorative delle 1.635 persone comprese nella ricostruzione.",
+            "sl": "Drugo poglavje, tiskana str. 60: preglednice o dejavnostih, poklicih in zaposlitvenem položaju 1.635 oseb v rekonstrukciji.",
+            "en": "Chapter II, printed page 60: tables of activities, occupations and employment status for the 1,635 people in the reconstruction."
+          }
+        },
+        {
+          "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
+          "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=91",
+          "by": {
+            "it": "Silva Bon · Società di Studi Fiumani",
+            "sl": "Silva Bon · Društvo za reške študije",
+            "en": "Silva Bon · Society for Fiume Studies"
+          },
+          "date": {
+            "it": "Trieste, 2004",
+            "sl": "Trst, 2004",
+            "en": "Trieste, 2004"
+          },
+          "detail": {
+            "it": "Capitolo III, p. 89 a stampa: Prefettura, b. 264; 701 schede di lavoro e successive liste per individuare proprietà, ditte e attività economiche.",
+            "sl": "Tretje poglavje, tiskana str. 89: Prefektura, šk. 264; 701 delovna kartica in poznejši seznami za evidentiranje premoženja, podjetij in gospodarskih dejavnosti.",
+            "en": "Chapter III, printed page 89: Prefecture, box 264; 701 working cards and later lists identifying property, businesses and economic activity."
+          }
+        },
+        {
+          "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
+          "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=99",
+          "by": {
+            "it": "Silva Bon · Società di Studi Fiumani",
+            "sl": "Silva Bon · Društvo za reške študije",
+            "en": "Silva Bon · Society for Fiume Studies"
+          },
+          "date": {
+            "it": "Trieste, 2004",
+            "sl": "Trst, 2004",
+            "en": "Trieste, 2004"
+          },
+          "detail": {
+            "it": "Capitolo III, p. 97 a stampa: prospetto prefettizio del 1942 con 49 uomini e 32 donne assegnati al lavoro nella provincia.",
+            "sl": "Tretje poglavje, tiskana str. 97: prefekturni pregled iz leta 1942 z 49 moškimi in 32 ženskami, razporejenimi na delo v pokrajini.",
+            "en": "Chapter III, printed page 97: a 1942 Prefecture summary listing 49 men and 32 women assigned to work in the province."
+          }
+        },
+        {
+          "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
+          "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=116",
+          "by": {
+            "it": "Silva Bon · Società di Studi Fiumani",
+            "sl": "Silva Bon · Društvo za reške študije",
+            "en": "Silva Bon · Society for Fiume Studies"
+          },
+          "date": {
+            "it": "Trieste, 2004",
+            "sl": "Trst, 2004",
+            "en": "Trieste, 2004"
+          },
+          "detail": {
+            "it": "Capitolo IV, p. 114 a stampa: Silva Bon riporta il ricordo postbellico di Arminio Klein sull’uso del registro comunale da parte della polizia tedesca; la nota 6 cita l’Archivio Centrale della Croazia, 2235/22a-45.",
+            "sl": "Četrto poglavje, tiskana str. 114: Silva Bon navaja povojni spomin Arminia Kleina o uporabi občinskega registra s strani nemške policije; opomba 6 se sklicuje na Hrvaški državni arhiv, 2235/22a-45.",
+            "en": "Chapter IV, printed page 114: Silva Bon quotes Arminio Klein’s postwar account of German police use of the municipal register; note 6 cites the Croatian State Archive, 2235/22a-45."
+          }
+        },
+        {
+          "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
+          "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=118",
+          "by": {
+            "it": "Silva Bon · Società di Studi Fiumani",
+            "sl": "Silva Bon · Društvo za reške študije",
+            "en": "Silva Bon · Society for Fiume Studies"
+          },
+          "date": {
+            "it": "Trieste, 2004",
+            "sl": "Trst, 2004",
+            "en": "Trieste, 2004"
+          },
+          "detail": {
+            "it": "Capitolo IV, p. 116 a stampa; nota 13 cita Archivio Centrale della Croazia, 2235/22a-45, verbale di Fiume del 3 giugno 1947 firmato da Arminio Klein e da Francesco, il cui cognome è illeggibile.",
+            "sl": "Četrto poglavje, tiskana str. 116; opomba 13 navaja Hrvaški državni arhiv, 2235/22a-45, zapisnik z Reke z dne 3. junija 1947, ki sta ga podpisala Arminio Klein in Francesco, katerega priimek je nečitljiv.",
+            "en": "Chapter IV, printed page 116; note 13 cites the Croatian State Archive, 2235/22a-45, a Fiume report dated 3 June 1947 and signed by Arminio Klein and a Francesco whose surname is illegible."
+          }
+        },
+        {
+          "title": "Fondovi · Riječka prefektura i Riječka kvestura",
+          "url": "https://www.riarhiv.hr/fondovi.html",
+          "by": {
+            "it": "Državni arhiv u Rijeci",
+            "sl": "Državni arhiv u Rijeci",
+            "en": "State Archive in Rijeka"
+          },
+          "date": {
+            "it": "Guida ai fondi archivistici",
+            "sl": "Vodnik po arhivskih fondih",
+            "en": "Guide to archival holdings"
+          },
+          "detail": {
+            "it": "Il catalogo descrive la Prefettura di Fiume come HR-DARI-8 e la Questura come HR-DARI-53.",
+            "sl": "Katalog vodi Prefekturo na Reki pod signaturo HR-DARI-8, Questuro pa pod HR-DARI-53.",
+            "en": "The catalogue identifies the Prefecture of Fiume as HR-DARI-8 and the Questura as HR-DARI-53."
+          }
+        }
+      ],
+      "people": []
+    },
+    {
+      "id": "trieste-voci-e-percorsi",
+      "placeId": "trieste",
+      "years": "1943–1949",
+      "title": {
+        "it": "Trieste: voci e percorsi nelle carte",
+        "sl": "Trst: glasovi in poti v dokumentih",
+        "en": "Trieste/Trst: voices and routes through the records"
+      },
+      "paragraphs": [
+        {
+          "it": "Il primo convoglio ebraico partito da Trieste, il 7 dicembre 1943, è stato ricostruito incrociando documenti dell’Archivio della Repubblica di Slovenia, del carcere di Trieste, del CDEC e di Bad Arolsen. Il catalogo della mostra identifica 157 deportati: è una ricostruzione nominativa fondata su archivi distinti, non un unico manifesto ferroviario ritrovato intatto.",
+          "sl": "Prvi judovski konvoj, ki je 7. decembra 1943 odpeljal iz Trsta, so rekonstruirali s primerjavo gradiva iz Arhiva Republike Slovenije, tržaškega zapora, CDEC in Bad Arolsena. Katalog razstave identificira 157 deportiranih. Gre za imenski seznam, sestavljen iz različnih arhivov, ne za en sam nepoškodovan železniški seznam potnikov.",
+          "en": "Researchers reconstructed the first Jewish convoy from Trieste, which left on 7 December 1943, by cross-checking records from the Archives of the Republic of Slovenia, Trieste prison, CDEC and Bad Arolsen. The exhibition catalogue identifies 157 deportees. This is a named reconstruction based on separate archives, not one intact railway manifest."
+        },
+        {
+          "it": "La lista descrive anche gli spostamenti fra arresto e partenza. Massimiliano Deutsch, arrestato a Fiume, fu portato direttamente alla stazione centrale di Trieste e aggiunto ai detenuti provenienti dal Coroneo. Il suo caso mostra perché luogo di arresto, carcere e stazione di partenza vanno letti come passaggi distinti, anche quando la ricostruzione restituisce una sola sequenza.",
+          "sl": "Seznam opisuje tudi premike med aretacijo in odhodom. Massimiliana Deutscha, aretiranega na Reki, so odpeljali naravnost na glavno postajo v Trstu in ga pridružili zapornikom iz Coronea. Njegov primer kaže, zakaj je treba kraj aretacije, zapor in odhodno postajo obravnavati kot ločene postaje, četudi rekonstrukcija povezuje njihovo zaporedje.",
+          "en": "The list also records movement between arrest and departure. Massimiliano Deutsch was arrested in Fiume, taken straight to Trieste Central Station and added to the prisoners from Coroneo. His case shows why the place of arrest, the prison and the departure station must be read as separate stages, even when researchers reconstruct them as one route."
+        },
+        {
+          "it": "Le carte personali aprono prospettive diverse da quelle del convoglio. Nel Coroneo Vittorio Hering affidò a tredici lettere clandestine la voce di un operaio e il legame con Gina Rigo; dopo la liberazione tornò a Trieste nel 1945. Rita Rosani, invece, lasciò la città con la famiglia e scelse la Resistenza nel Veronese. Lettere, registri e biografie archivistiche documentano vite e percorsi che un elenco di trasporto, da solo, non può contenere.",
+          "sl": "Osebni dokumenti pokažejo tudi drugo plat od konvoja. Vittorio Hering je iz zapora Coroneo v trinajstih skrivnih pismih ohranil glas delavca in vez z Gino Rigo; po osvoboditvi se je leta 1945 vrnil v Trst. Rita Rosani pa je z družino zapustila mesto in se pridružila odporu v okolici Verone. Pisma, registri in arhivske biografije osvetljujejo življenja in poti, ki jih sam seznam transporta ne more zajeti.",
+          "en": "Personal records open windows beyond the convoy. From Coroneo prison, Vittorio Hering sent thirteen clandestine letters that preserve a worker’s voice and his connection with Gina Rigo; after liberation he returned to Trieste in 1945. Rita Rosani left the city with her family and joined the Resistance in the Verona area. Letters, registers and archival biographies document lives and routes that a transport list alone cannot hold."
+        }
+      ],
+      "sources": [
+        {
+          "title": "7 dicembre 1943 · Destinazione lager",
+          "url": "https://www.comune.trieste.it/media/files/032006/attachment/Catalogo-Destinazione-lager-_-WEB.pdf#page=18",
+          "by": {
+            "it": "Comune di Trieste · Civico Museo della Risiera di San Sabba",
+            "sl": "Občina Trst · Mestni muzej Rižarna pri Sveti Soboti",
+            "en": "Municipality of Trieste · Civic Museum of the Risiera di San Sabba"
+          },
+          "date": {
+            "it": "Catalogo della mostra, 2024",
+            "sl": "Katalog razstave, 2024",
+            "en": "Exhibition catalogue, 2024"
+          },
+          "detail": {
+            "it": "La sezione metodologica ricostruisce i primi 157 deportati ebrei da Trieste attraverso documenti sloveni, registri del carcere, CDEC e Bad Arolsen.",
+            "sl": "Metodološki razdelek rekonstruira prvih 157 Judov, deportiranih iz Trsta, s pomočjo slovenskih dokumentov, zaporniških registrov, CDEC in Bad Arolsena.",
+            "en": "The methods section reconstructs the first 157 Jewish deportees from Trieste using Slovenian documents, prison registers, CDEC and Bad Arolsen."
+          }
+        },
+        {
+          "title": "I deportati · convoglio del 7 dicembre 1943",
+          "url": "https://www.comune.trieste.it/media/files/032006/attachment/Catalogo-Destinazione-lager-_-WEB.pdf#page=37",
+          "by": {
+            "it": "Comune di Trieste · Civico Museo della Risiera di San Sabba",
+            "sl": "Občina Trst · Mestni muzej Rižarna pri Sveti Soboti",
+            "en": "Municipality of Trieste · Civic Museum of the Risiera di San Sabba"
+          },
+          "date": {
+            "it": "Catalogo della mostra, 2024",
+            "sl": "Katalog razstave, 2024",
+            "en": "Exhibition catalogue, 2024"
+          },
+          "detail": {
+            "it": "Per Massimiliano Deutsch, arrestato a Fiume e aggiunto ai detenuti del Coroneo alla stazione di Trieste, si veda la ricostruzione del convoglio.",
+            "sl": "Rekonstrukcija konvoja opisuje Massimiliana Deutscha, aretiranega na Reki in na postaji v Trstu pridruženega zapornikom iz Coronea.",
+            "en": "The convoy reconstruction describes Massimiliano Deutsch, arrested in Fiume and added to the prisoners from Coroneo at Trieste station."
+          }
+        },
+        {
+          "title": "I nomi dei deportati ebrei del 7 dicembre 1943",
+          "url": "https://www.comune.trieste.it/media/files/032006/attachment/Catalogo-Destinazione-lager-_-WEB.pdf#page=42",
+          "by": {
+            "it": "Comune di Trieste · Civico Museo della Risiera di San Sabba",
+            "sl": "Občina Trst · Mestni muzej Rižarna pri Sveti Soboti",
+            "en": "Municipality of Trieste · Civic Museum of the Risiera di San Sabba"
+          },
+          "date": {
+            "it": "Catalogo della mostra, 2024",
+            "sl": "Katalog razstave, 2024",
+            "en": "Exhibition catalogue, 2024"
+          },
+          "detail": {
+            "it": "Elenco nominativo del convoglio, presentato come risultato di una ricerca incrociata.",
+            "sl": "Imenski seznam konvoja, predstavljen kot rezultat primerjalne raziskave.",
+            "en": "Named list of the convoy, presented as the outcome of cross-referenced research."
+          }
+        },
+        {
+          "title": "«Basta, qui siamo finiti!» 1938: le leggi razziste a Trieste",
+          "url": "https://arts.units.it/retrieve/e2913fdd-9021-f688-e053-3705fe0a67e0/catalogo_mostra1938_SRb.pdf#page=166",
+          "by": {
+            "it": "Tullia Catalan, Annalisa Di Fant, Matteo Perissinotto (a cura di) · EUT",
+            "sl": "Tullia Catalan, Annalisa Di Fant, Matteo Perissinotto (uredniki) · EUT",
+            "en": "Tullia Catalan, Annalisa Di Fant, Matteo Perissinotto (eds) · EUT"
+          },
+          "date": {
+            "it": "2019",
+            "sl": "2019",
+            "en": "2019"
+          },
+          "detail": {
+            "it": "P. 166 del PDF, catalogo EUT pubblicato nel 2019: facsimile e didascalia di una lettera clandestina di Hering indirizzata a Gina Rigo.",
+            "sl": "Stran 166 PDF-ja, katalog EUT iz leta 2019: faksimile in opis Heringovega skrivnega pisma, naslovljenega na Gino Rigo.",
+            "en": "PDF page 166, EUT catalogue published in 2019: facsimile and caption of a clandestine letter from Hering to Gina Rigo."
+          }
+        },
+        {
+          "title": "Giorno della memoria 2023 · Arresto dell’ebreo Vittorio Hering",
+          "url": "https://archiviodistatotrieste.it/documento-del-mese/giorno-della-memoria-2023-arresto-dellebreo-vittorio-hering/",
+          "by": {
+            "it": "Archivio di Stato di Trieste",
+            "sl": "Državni arhiv v Trstu",
+            "en": "State Archive of Trieste"
+          },
+          "date": {
+            "it": "27 gennaio 2023",
+            "sl": "27. januar 2023",
+            "en": "27 January 2023"
+          },
+          "detail": {
+            "it": "La pagina descrive il registro del Coroneo, le lettere e l’istanza di Gina Rigo del 1964, che attesta il ritorno di Hering in Italia nel 1945 e la sua morte nel 1949.",
+            "sl": "Stran opisuje register zapora Coroneo, pisma in prošnjo Gine Rigo iz leta 1964, ki potrjuje Heringovo vrnitev v Italijo leta 1945 in njegovo smrt leta 1949.",
+            "en": "The page describes the Coroneo register, the letters and Gina Rigo’s 1964 application, which records Hering’s return to Italy in 1945 and death in 1949."
+          }
+        },
+        {
+          "title": "Hering, Vittorio · CDEC Digital Library",
+          "url": "https://digital-library.cdec.it/cdec-opac/person/detail/person-7335/hering-vittorio",
+          "by": {
+            "it": "Fondazione CDEC · Digital Library",
+            "sl": "Fundacija CDEC · Digital Library",
+            "en": "CDEC Foundation · Digital Library"
+          },
+          "date": {
+            "it": "Catalogo archivistico",
+            "sl": "Arhivski katalog",
+            "en": "Archival catalogue"
+          },
+          "detail": {
+            "it": "La scheda registra una data di arresto e un luogo di detenzione diversi dall’articolo dell’Archivio di Stato; la discrepanza resta esplicita.",
+            "sl": "Zapis navaja drugačen datum aretacije in kraj pridržanja kot članek Državnega arhiva; razlika ostaja vidna.",
+            "en": "The entry gives a different arrest date and detention site from the State Archive article; the discrepancy is left visible."
+          }
+        },
+        {
+          "title": "Rosani (ma Rosenzweig), Rita · Dizionario biografico",
+          "url": "https://resistentiebrei.cdec.it/dizionario-biografico/scheda/?r=IT-CDEC-EACCPF0002-000468",
+          "by": {
+            "it": "Fondazione CDEC · Liliana Picciotto",
+            "sl": "Fundacija CDEC · Liliana Picciotto",
+            "en": "CDEC Foundation · Liliana Picciotto"
+          },
+          "date": {
+            "it": "Scheda biografica consultata nel 2026",
+            "sl": "Biografski zapis, pregledan leta 2026",
+            "en": "Biographical entry consulted in 2026"
+          },
+          "detail": {
+            "it": "Ricostruisce famiglia, insegnamento e attività partigiana di Rita sulla base di fascicoli CDEC, archivi della Resistenza e bibliografia.",
+            "sl": "Na podlagi fasciklov CDEC, arhivov odporniškega gibanja in literature rekonstruira Ritin družinski okvir, učiteljsko delo in partizansko dejavnost.",
+            "en": "Reconstructs Rita’s family, teaching and partisan activity from CDEC files, Resistance archives and published research."
+          }
+        },
+        {
+          "title": "25 aprile 2023 · Rita Rosani, ebrea partigiana",
+          "url": "https://archiviodistatotrieste.it/documento-del-mese/25-aprile-2023-festa-della-liberazione-rita-rosani-ebrea-partigiana/",
+          "by": {
+            "it": "Archivio di Stato di Trieste",
+            "sl": "Državni arhiv v Trstu",
+            "en": "State Archive of Trieste"
+          },
+          "date": {
+            "it": "25 aprile 2023",
+            "sl": "25. april 2023",
+            "en": "25 April 2023"
+          },
+          "detail": {
+            "it": "Richiama il foglio matricolare di Rita: Distretto militare di Trieste, Fogli matricolari di patriote, partigiane e crocerossine, b. 101.",
+            "sl": "Navaja Ritin vojaški matični list: Vojaško okrožje Trst, Matični listi domoljubk, partizank in bolničark, šk. 101.",
+            "en": "Cites Rita’s service record: Trieste Military District, Service records of patriots, partisans and Red Cross nurses, box 101."
+          }
+        }
+      ],
+      "people": [
+        "vittorio-natale-hering",
+        "rita-rosani"
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "rita-rosani",
+      "name": "Rita Rosani (Rita Rosenzweig)",
+      "placeId": "trieste",
+      "otherPlaceIds": [
+        "fiume"
+      ],
+      "era": "fascismo",
+      "when": "1920–1944",
+      "place": {
+        "it": "Trieste, Fiume, Portogruaro e provincia di Verona",
+        "sl": "Trst, Reka, Portogruaro in pokrajina Verona",
+        "en": "Trieste/Trst, Fiume/Rijeka, Portogruaro and the province of Verona"
+      },
+      "title": {
+        "it": "Rita Rosani, maestra tra Trieste e la Resistenza",
+        "sl": "Rita Rosani, učiteljica iz Trsta v odporniškem gibanju",
+        "en": "Rita Rosani, a teacher from Trieste who joined the Resistance"
+      },
+      "intro": {
+        "it": "Rita Rosani si diplomò maestra a Trieste nel 1938, l’anno in cui le leggi fasciste esclusero gli ebrei dalla scuola pubblica. Il suo foglio matricolare da partigiana permette di seguire un altro tratto della sua vita, sui monti veronesi.",
+        "en": "Rita Rosani qualified as a teacher in Trieste in 1938, the year Fascist legislation barred Jews from public schools. Her partisan service record traces another part of her life, in the mountains near Verona.",
+        "sl": "Rita Rosani je v Trstu opravila učiteljsko diplomo leta 1938, ko je fašistična zakonodaja Jude izključila iz javnih šol. Njen partizanski matični list omogoča vpogled v poznejše obdobje njenega življenja v hribih pri Veroni."
+      },
+      "headings": [
+        {
+          "it": "Una famiglia in movimento",
+          "sl": "Družina na poti",
+          "en": "A family on the move"
+        },
+        {
+          "it": "Un diploma senza accesso alla scuola pubblica",
+          "sl": "Diploma brez dostopa do javne šole",
+          "en": "A teaching diploma, but no public-school post"
+        },
+        {
+          "it": "Dalla scuola alla banda Aquila",
+          "sl": "Od šole do partizanske skupine Aquila",
+          "en": "From the classroom to the Aquila partisan group"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Rita nacque a Trieste il 20 novembre 1920. I suoi genitori, di lingua tedesca e originari della Moravia, si erano trasferiti prima a Fiume e poi a Trieste; il padre, Ludwig Rosenzweig, diresse la società di spedizioni Intercontinentale. La famiglia cambiò cognome in Rosani nel 1927 per ottenere la cittadinanza italiana. Questi passaggi emergono nei documenti familiari e amministrativi, non da una memoria autobiografica di Rita.",
+          "sl": "Rita se je rodila v Trstu 20. novembra 1920. Njena starša, nemško govoreča priseljenca z Moravske, sta se najprej preselila na Reko in nato v Trst. Oče Ludwig Rosenzweig je vodil špedicijsko družbo Intercontinentale. Družina je leta 1927 spremenila priimek v Rosani, da bi pridobila italijansko državljanstvo. O teh selitvah pričajo družinski in upravni dokumenti, ne Ritin avtobiografski zapis.",
+          "en": "Rita was born in Trieste on 20 November 1920. Her German-speaking parents had moved from Moravia first to Fiume/Rijeka and then to Trieste; her father, Ludwig Rosenzweig, directed the Intercontinentale shipping company. The family changed its surname to Rosani in 1927 to obtain Italian citizenship. These steps emerge from family and administrative records, not from an autobiography by Rita."
+        },
+        {
+          "it": "Frequentò l’Istituto magistrale femminile Carducci e nel 1938 si diplomò maestra. Le leggi scolastiche fasciste le chiusero la scuola pubblica; Rita insegnò allora alla scuola elementare ebraica di Trieste. Le fonti la ricordano anche appassionata di montagna e sport: l’esclusione dai circoli nel 1938 investì quindi sia il lavoro sia una parte della sua vita sociale.",
+          "sl": "Obiskovala je žensko učiteljišče Carducci in leta 1938 diplomirala. Fašistični šolski zakoni so ji zaprli pot do javne šole, zato je Rita poučevala na tržaški judovski osnovni šoli. Viri jo opisujejo tudi kot navdušenko nad gorami in športom. Izključitev iz društev leta 1938 je tako posegla v njeno poklicno in družabno življenje.",
+          "en": "She attended the Carducci women’s teacher-training institute and qualified in 1938. Fascist school laws closed the public-school system to her, so Rita taught at Trieste’s Jewish elementary school. Sources also describe her as keen on hiking and sport. Her exclusion from clubs in 1938 affected both her work and her social life."
+        },
+        {
+          "it": "Dopo l’8 settembre 1943 la famiglia trovò riparo a Portogruaro; Rita svolse attività antifascista clandestina e poi raggiunse la Banda Aquila, nel gruppo autonomo Pasubio, come collegatrice e organizzatrice. Il 17 settembre 1944 morì durante uno scontro sul Monte Comune, nel Veronese. La ricostruzione biografica CDEC riprende anche il racconto postbellico del comandante Giuseppe Marozin; il foglio matricolare conservato a Trieste documenta invece il riconoscimento del suo servizio partigiano.",
+          "sl": "Po 8. septembru 1943 se je družina zatekla v Portogruaro. Rita je skrivaj delovala proti fašizmu, nato pa se pridružila partizanski skupini Aquila v samostojni enoti Pasubio, kjer je povezovala in organizirala borce. 17. septembra 1944 je umrla med spopadom na Monte Comun v okolici Verone. Biografska rekonstrukcija CDEC povzema tudi povojni zapis poveljnika Giuseppeja Marozina; vojaški matični list v Trstu pa dokumentira priznanje njenega partizanskega delovanja.",
+          "en": "After 8 September 1943, the family found shelter in Portogruaro. Rita carried out clandestine anti-fascist work, then joined the Aquila group in the autonomous Pasubio formation as a courier and organiser. She died during a clash on Monte Comune, near Verona, on 17 September 1944. The CDEC biography also draws on a postwar account by commander Giuseppe Marozin; the military service record in Trieste documents the official recognition of her partisan service."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Il fascicolo di una partigiana",
+          "sl": "Dosje partizanke",
+          "en": "A partisan’s archival file"
+        },
+        "body": {
+          "it": "La scheda biografica del CDEC indica due nuclei archivistici distinti: Fondo Censimenti, b. 7, fasc. 30 e Fondo antifascisti e partigiani ebrei in Italia 1922–1945, b. 16, fasc. 353. L’Archivio di Stato di Trieste cita anche il foglio matricolare del Distretto militare, b. 101. Questi atti documentano rispettivamente la schedatura e il servizio partigiano; il racconto della vita di Rita è una ricostruzione che usa anche lettere e testimonianze postbelliche.",
+          "sl": "Biografski zapis CDEC navaja dve ločeni arhivski enoti: Fond popisov, šk. 7, fasc. 30, ter Fond antifašistov in judovskih partizanov v Italiji 1922–1945, šk. 16, fasc. 353. Državni arhiv v Trstu navaja tudi Ritin vojaški matični list, šk. 101. Ti dokumenti potrjujejo popisovanje in partizansko službo; življenjska zgodba je rekonstrukcija, ki uporablja tudi pisma in povojna pričevanja.",
+          "en": "The CDEC biography identifies two separate archival files: Census collection, box 7, file 30, and Jewish anti-fascists and partisans in Italy, 1922–1945, box 16, file 353. The State Archive of Trieste also cites Rita’s military service record, box 101. These records document registration and partisan service; her life story is a reconstruction that also draws on letters and postwar accounts."
+        },
+        "sourceUrl": "https://resistentiebrei.cdec.it/dizionario-biografico/scheda/?r=IT-CDEC-EACCPF0002-000468"
+      },
+      "sources": [
+        {
+          "title": "25 aprile 2023 · Rita Rosani, ebrea partigiana",
+          "url": "https://archiviodistatotrieste.it/documento-del-mese/25-aprile-2023-festa-della-liberazione-rita-rosani-ebrea-partigiana/",
+          "by": {
+            "it": "Archivio di Stato di Trieste",
+            "sl": "Državni arhiv v Trstu",
+            "en": "State Archive of Trieste"
+          },
+          "date": {
+            "it": "25 aprile 2023",
+            "sl": "25. april 2023",
+            "en": "25 April 2023"
+          },
+          "detail": {
+            "it": "Cita il foglio matricolare del Distretto militare di Trieste, b. 101, e riassume famiglia, formazione e attività di Rita.",
+            "sl": "Navaja vojaški matični list Tržaškega vojaškega okrožja, šk. 101, ter povzame Ritin družinski okvir, šolanje in delovanje.",
+            "en": "Cites the Trieste Military District service record, box 101, and summarises Rita’s family, education and activity."
+          }
+        },
+        {
+          "title": "Rosani (ma Rosenzweig), Rita · Dizionario biografico",
+          "url": "https://resistentiebrei.cdec.it/dizionario-biografico/scheda/?r=IT-CDEC-EACCPF0002-000468",
+          "by": {
+            "it": "Fondazione CDEC · Liliana Picciotto",
+            "sl": "Fundacija CDEC · Liliana Picciotto",
+            "en": "CDEC Foundation · Liliana Picciotto"
+          },
+          "date": {
+            "it": "Scheda biografica consultata nel 2026",
+            "sl": "Biografski zapis, pregledan leta 2026",
+            "en": "Biographical entry consulted in 2026"
+          },
+          "detail": {
+            "it": "La voce distingue dati anagrafici e archivistici da una ricostruzione basata anche su corrispondenza, memorie partigiane e bibliografia.",
+            "sl": "Zapis ločuje matične in arhivske podatke od rekonstrukcije, ki temelji tudi na korespondenci, partizanskih spominih in literaturi.",
+            "en": "The entry distinguishes biographical and archival data from a reconstruction that also uses correspondence, partisan memoirs and published research."
+          }
+        },
+        {
+          "title": "Rosani, Rita · CDEC Digital Library",
+          "url": "https://digital-library.cdec.it/cdec-opac/person/detail/person-it-cdec-eaccpf0001-000423/rosani%20%28ma%20rosenzweig%29-rita",
+          "by": {
+            "it": "Fondazione CDEC · Digital Library",
+            "sl": "Fundacija CDEC · Digital Library",
+            "en": "CDEC Foundation · Digital Library"
+          },
+          "date": {
+            "it": "Catalogo archivistico",
+            "sl": "Arhivski katalog",
+            "en": "Archival catalogue"
+          },
+          "detail": {
+            "it": "Scheda di autorità: professione di insegnante, luogo e date di nascita e morte, rimando al Fondo CDEC b. 16, fasc. 353.",
+            "sl": "Normativni zapis: učiteljski poklic, kraj in datum rojstva ter smrti, sklic na fond CDEC, šk. 16, fasc. 353.",
+            "en": "Authority record: teaching profession, birth and death details, and a reference to CDEC box 16, file 353."
+          }
+        },
+        {
+          "title": "Regio decreto-legge 5 settembre 1938, n. 1390 · scuola fascista",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/1938/09/13/209/sg/pdf#page=6",
+          "by": {
+            "it": "Gazzetta Ufficiale del Regno d’Italia",
+            "sl": "Uradni list Kraljevine Italije",
+            "en": "Official Gazette of the Kingdom of Italy"
+          },
+          "date": {
+            "it": "13 settembre 1938",
+            "sl": "13. september 1938",
+            "en": "13 September 1938"
+          },
+          "detail": {
+            "it": "Testo del decreto «Provvedimenti per la difesa della razza nella scuola fascista».",
+            "sl": "Besedilo uredbe »Ukrepi za obrambo rase v fašističnem šolstvu«.",
+            "en": "Text of the decree “Measures for the defence of race in fascist schools”."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://archiviodistatotrieste.it/documento-del-mese/25-aprile-2023-festa-della-liberazione-rita-rosani-ebrea-partigiana/",
+          "https://resistentiebrei.cdec.it/dizionario-biografico/scheda/?r=IT-CDEC-EACCPF0002-000468"
+        ],
+        [
+          "https://resistentiebrei.cdec.it/dizionario-biografico/scheda/?r=IT-CDEC-EACCPF0002-000468",
+          "https://digital-library.cdec.it/cdec-opac/person/detail/person-it-cdec-eaccpf0001-000423/rosani%20%28ma%20rosenzweig%29-rita",
+          "https://www.gazzettaufficiale.it/eli/gu/1938/09/13/209/sg/pdf#page=6"
+        ],
+        [
+          "https://archiviodistatotrieste.it/documento-del-mese/25-aprile-2023-festa-della-liberazione-rita-rosani-ebrea-partigiana/",
+          "https://resistentiebrei.cdec.it/dizionario-biografico/scheda/?r=IT-CDEC-EACCPF0002-000468"
+        ]
+      ]
+    },
+    {
+      "id": "vittorio-natale-hering",
+      "name": "Vittorio Natale Hering",
+      "placeId": "trieste",
+      "era": "occupazioni",
+      "when": "1906–1949",
+      "place": {
+        "it": "Trieste",
+        "sl": "Trst",
+        "en": "Trieste/Trst"
+      },
+      "title": {
+        "it": "Vittorio Hering, operaio e autore di lettere dal Coroneo",
+        "sl": "Vittorio Hering, delavec in avtor pisem iz Coronea",
+        "en": "Vittorio Hering, a worker who wrote from Coroneo prison"
+      },
+      "intro": {
+        "it": "Una lettera nascosta nel cibo attraversò il muro del Coroneo. Chi la scrisse si definiva un operaio e spiegava di essere stato arrestato per la propria identità ebraica. Le lettere raccontano il rapporto con Gina Rigo; i registri e una domanda d’indennizzo ricostruiscono la deportazione, il ritorno e gli anni successivi.",
+        "sl": "Pismo, skrito v hrani, je prešlo zidove zapora Coroneo. Pisec se je opisal kot delavec in zapisal, da so ga aretirali zaradi njegove judovske identitete. Pisma ohranjajo njegovo vez z Gino Rigo; registri in prošnja za odškodnino pa osvetljujejo deportacijo, vrnitev in poznejša leta.",
+        "en": "A letter hidden in food crossed the walls of Coroneo prison. Its author described himself as a worker arrested because of his Jewish identity. The letters preserve his connection with Gina Rigo; registers and a compensation claim document his deportation, return and later years."
+      },
+      "headings": [
+        {
+          "it": "Un operaio nella scheda",
+          "sl": "Delavec v evidenci",
+          "en": "A worker in the register"
+        },
+        {
+          "it": "Tredici lettere nel cibo",
+          "sl": "Trinajst pisem v hrani",
+          "en": "Thirteen letters in the food"
+        },
+        {
+          "it": "Il ritorno e l’istanza di Gina",
+          "sl": "Vrnitev in Ginina prošnja",
+          "en": "Return and Gina’s application"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Vittorio Natale Hering nacque a Trieste il 10 agosto 1906; il CDEC indica i genitori Enrico Hering e Allegra Levi. L’Archivio di Stato lo descrive come operaio, censito nel 1938 e poi registrato nel Comune dopo la dichiarazione richiesta nel gennaio 1939. Le sue schede amministrative danno luogo, data e categoria; il mestiere, in una riga, restituisce anche il posto che occupava nel lavoro cittadino.",
+          "sl": "Vittorio Natale Hering se je rodil v Trstu 10. avgusta 1906; CDEC navaja starša Enrica Heringa in Allegro Levi. Državni arhiv ga opisuje kot delavca, popisanega leta 1938 in nato vpisanega v občinski register po obvezni prijavi januarja 1939. Upravni zapisi določajo kraj, datum in kategorijo; podatek o poklicu pa v eni vrstici nakaže tudi njegovo mesto v mestnem delovnem okolju.",
+          "en": "Vittorio Natale Hering was born in Trieste on 10 August 1906; CDEC names his parents as Enrico Hering and Allegra Levi. The State Archive describes him as a worker, recorded in the 1938 census and later entered in the municipal register after the required declaration in January 1939. His administrative records give a place, a date and a category; the occupation line also places him within the city’s workforce."
+        },
+        {
+          "it": "L’Archivio di Stato di Trieste data l’arresto di Hering al 28 ottobre 1944. Al Coroneo fu registrato con la matricola 16.106. Dal carcere riuscì a far arrivare a Gina Rigo tredici lettere nascoste nel cibo portato dall’esterno. In una si definiva «povero operaio» e spiegava a Gina che lo avevano arrestato perché era ebreo.",
+          "sl": "Tržaški državni arhiv Heringovo aretacijo datira na 28. oktober 1944. V zaporu Coroneo je bil vpisan pod matično številko 16.106. Od tam je Gini Rigo poslal trinajst pisem, skritih v hrani, ki so jo prinašali od zunaj. V enem se je označil za revnega delavca in Gini pojasnil, da so ga aretirali, ker je bil Jud.",
+          "en": "The State Archives in Trieste date Hering’s arrest to 28 October 1944. At Coroneo prison he was registered under number 16,106. He managed to send Gina Rigo thirteen letters concealed in food brought from outside. In one he described himself as a poor worker and told Gina that he had been arrested because he was Jewish."
+        },
+        {
+          "it": "L’11 gennaio 1945 fu consegnato alle SS e deportato; le carte dell’Archivio di Stato indicano Ravensbrück, Dachau e Buchenwald. Fu liberato dalle truppe sovietiche nel maggio 1945, trattenuto per lavoro e rimpatriato il 28 ottobre. Gina presentò nel 1964 una domanda d’indennizzo come vedova: il documento colloca la morte di Vittorio nel 1949 e conserva una traccia amministrativa della loro vita dopo il ritorno.",
+          "sl": "11. januarja 1945 so ga izročili SS in deportirali; gradivo Državnega arhiva navaja Ravensbrück, Dachau in Buchenwald. Sovjetske enote so ga osvobodile maja 1945, nato pa so ga zadržali zaradi dela. V domovino se je vrnil 28. oktobra. Gina je leta 1964 kot vdova vložila prošnjo za odškodnino; listina navaja, da je Vittorio umrl leta 1949, in ohranja upravno sled njunega življenja po vrnitvi.",
+          "en": "On 11 January 1945 he was handed over to the SS and deported; the State Archive records Ravensbrück, Dachau and Buchenwald. Soviet troops liberated him in May 1945, after which he was held for work. He returned home on 28 October. In 1964 Gina applied for compensation as his widow; the document dates Vittorio’s death to 1949 and preserves an administrative trace of their life after his return."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Una lettera nascosta nel cibo",
+          "sl": "Pismo, skrito v hrani",
+          "en": "A letter concealed in food"
+        },
+        "body": {
+          "it": "Il catalogo EUT dell’Università di Trieste riproduce una delle tredici lettere e colloca la detenzione al Coroneo. Archivio di Stato e catalogo universitario indicano l’arresto il 28 ottobre 1944 e la deportazione nel gennaio 1945; l’articolo archivistico documenta anche il rientro nel 1945. Il CDEC registra invece il 30 settembre e una detenzione alla Risiera. L’istanza presentata da Gina Rigo nel 1964 colloca la morte nel 1949. Nei materiali consultati non compare un documento che concili le diverse date di arresto e i luoghi di detenzione; qui la narrazione segue i documenti descritti dall’Archivio di Stato e rende visibile la divergenza.",
+          "sl": "Katalog EUT Univerze v Trstu objavlja eno od trinajstih pisem in pridržanje povezuje z zaporom Coroneo. Državni arhiv in univerzitetni katalog navajata aretacijo 28. oktobra 1944 in deportacijo januarja 1945; arhivski članek dokumentira tudi vrnitev leta 1945. CDEC pa navaja 30. september in pridržanje v Rižarni. V prošnji, ki jo je Gina Rigo vložila leta 1964, je navedena Vittorijeva smrt leta 1949. Med pregledanim gradivom ni dokumenta, ki bi uskladil različna datuma aretacije in kraja pridržanja; pripoved zato sledi dokumentom Državnega arhiva in razliko ohranja vidno.",
+          "en": "The EUT catalogue of the University of Trieste reproduces one of the thirteen letters and places Hering’s detention at Coroneo. The State Archive and university catalogue date his arrest to 28 October 1944 and his deportation to January 1945; the archival article also documents his return in 1945. CDEC instead records 30 September and detention at the Risiera. Gina Rigo’s 1964 application gives his death as 1949. The materials consulted contain no document reconciling the different arrest dates and detention sites, so this account follows the records described by the State Archive while keeping the discrepancy visible."
+        },
+        "sourceUrl": "https://arts.units.it/retrieve/e2913fdd-9021-f688-e053-3705fe0a67e0/catalogo_mostra1938_SRb.pdf#page=166"
+      },
+      "sources": [
+        {
+          "title": "Giorno della memoria 2023 · Arresto dell’ebreo Vittorio Hering",
+          "url": "https://archiviodistatotrieste.it/documento-del-mese/giorno-della-memoria-2023-arresto-dellebreo-vittorio-hering/",
+          "by": {
+            "it": "Archivio di Stato di Trieste",
+            "sl": "Državni arhiv v Trstu",
+            "en": "State Archive of Trieste"
+          },
+          "date": {
+            "it": "27 gennaio 2023",
+            "sl": "27. januar 2023",
+            "en": "27 January 2023"
+          },
+          "detail": {
+            "it": "Fonte principale per matricola Coroneo n. 16.106, lettere, trasferimenti, liberazione, rimpatrio e istanza del 1964.",
+            "sl": "Glavni vir za matično številko Coroneo 16.106, pisma, premestitve, osvoboditev, vrnitev in prošnjo iz leta 1964.",
+            "en": "Main source for Coroneo number 16,106, the letters, transfers, liberation, return and 1964 application."
+          }
+        },
+        {
+          "title": "«Basta, qui siamo finiti!» 1938: le leggi razziste a Trieste",
+          "url": "https://arts.units.it/retrieve/e2913fdd-9021-f688-e053-3705fe0a67e0/catalogo_mostra1938_SRb.pdf#page=166",
+          "by": {
+            "it": "Tullia Catalan, Annalisa Di Fant, Matteo Perissinotto (a cura di) · EUT",
+            "sl": "Tullia Catalan, Annalisa Di Fant, Matteo Perissinotto (uredniki) · EUT",
+            "en": "Tullia Catalan, Annalisa Di Fant, Matteo Perissinotto (eds) · EUT"
+          },
+          "date": {
+            "it": "2019",
+            "sl": "2019",
+            "en": "2019"
+          },
+          "detail": {
+            "it": "P. 166 del PDF, catalogo EUT pubblicato nel 2019: facsimile e didascalia di una lettera clandestina di Hering indirizzata a Gina Rigo.",
+            "sl": "Stran 166 PDF-ja, katalog EUT iz leta 2019: faksimile in opis Heringovega skrivnega pisma, naslovljenega na Gino Rigo.",
+            "en": "PDF page 166, EUT catalogue published in 2019: facsimile and caption of a clandestine letter from Hering to Gina Rigo."
+          }
+        },
+        {
+          "title": "Hering, Vittorio · CDEC Digital Library",
+          "url": "https://digital-library.cdec.it/cdec-opac/person/detail/person-7335/hering-vittorio",
+          "by": {
+            "it": "Fondazione CDEC · Digital Library",
+            "sl": "Fundacija CDEC · Digital Library",
+            "en": "CDEC Foundation · Digital Library"
+          },
+          "date": {
+            "it": "Catalogo archivistico",
+            "sl": "Arhivski katalog",
+            "en": "Archival catalogue"
+          },
+          "detail": {
+            "it": "Scheda di autorità con date e luoghi che divergono dall’articolo dell’Archivio di Stato. Viene mantenuta come descrizione indipendente e non armonizzata.",
+            "sl": "Normativni zapis z datumi in kraji, ki se razlikujejo od članka Državnega arhiva. Ohranjen je kot ločen zapis, brez usklajevanja.",
+            "en": "Authority record with dates and places that differ from the State Archive article. It is retained as a separate description rather than harmonised."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://archiviodistatotrieste.it/documento-del-mese/giorno-della-memoria-2023-arresto-dellebreo-vittorio-hering/",
+          "https://digital-library.cdec.it/cdec-opac/person/detail/person-7335/hering-vittorio"
+        ],
+        [
+          "https://archiviodistatotrieste.it/documento-del-mese/giorno-della-memoria-2023-arresto-dellebreo-vittorio-hering/",
+          "https://arts.units.it/retrieve/e2913fdd-9021-f688-e053-3705fe0a67e0/catalogo_mostra1938_SRb.pdf#page=166"
+        ],
+        [
+          "https://archiviodistatotrieste.it/documento-del-mese/giorno-della-memoria-2023-arresto-dellebreo-vittorio-hering/",
+          "https://digital-library.cdec.it/cdec-opac/person/detail/person-7335/hering-vittorio"
+        ]
+      ]
+    }
+  ]
+}

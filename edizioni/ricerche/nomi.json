@@ -160,6 +160,16 @@
         {
           "title": "Profil kopalne vode Naravno kopališče Salinera",
           "url": "https://www.gov.si/assets/ministrstva/MOP/MNVP/Dokumenti/Voda/profili_kopalnih_voda/profil_KV_35_salinera.pdf#page=35"
+        },
+        {
+          "title": "La circoscrizione",
+          "url": "https://primacircoscrizione.comune.trieste.it/la-circoscrizione/",
+          "by": "Comune di Trieste · I Circoscrizione amministrativa",
+          "detail": {
+            "it": "La circoscrizione dell’Altipiano Ovest elenca i borghi nelle due lingue. La coppia «Santa Croce» e «Križ» identifica il luogo di nascita di Danilo Sedmak sul Carso triestino.",
+            "en": "The Western Plateau district lists its villages in both languages. “Santa Croce” and “Križ” identify Danilo Sedmak’s birthplace on the Karst above Trieste.",
+            "sl": "Zahodnokraški rajonski svet navaja vasi v obeh jezikih. Imeni «Križ» in «Santa Croce» označujeta rojstni kraj Danila Sedmaka na Tržaškem Krasu."
+          }
         }
       ]
     },
@@ -696,6 +706,426 @@
           "url": "https://visitsplit.com/en/2771/where-name-split-came-from"
         }
       ]
+    },
+    {
+      "id": "seiane",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Seiane"
+        },
+        {
+          "lang": "hr",
+          "name": "Žejane"
+        },
+        {
+          "lang": "ruo",
+          "name": "Žeiân"
+        }
+      ],
+      "note": {
+        "it": "Seiane e Žejane sono le forme italiana e croata. Le schede delle narrazioni riportano anche Žeiân, con la grafia scelta dal progetto della comunità. La carta indica il paese della Ciceria.",
+        "en": "Seiane and Žejane are the Italian and Croatian names. The narratives catalogue also uses Žeiân in the community project’s spelling. The point marks the village in Ćićarija.",
+        "sl": "Seiane je italijansko ime za Žejane. V katalogu pripovedi najdemo tudi domačo obliko Žeiân, zapisano po pravopisu projekta. Na zemljevidu je označena vas v Čičariji."
+      },
+      "sources": [
+        {
+          "title": "Žejane",
+          "url": "https://www.istrapedia.hr/hr/natuknice/3193/zejane",
+          "by": "Istrapedia · Istarska županija",
+          "date": "",
+          "detail": {
+            "it": "La scheda distingue il paese della Ciceria dall’area più meridionale in cui si parla il vlaški.",
+            "en": "The entry locates the northern Ćićarija village, distinct from the southern Vlaški-speaking area.",
+            "sl": "Geslo umešča vas na Čičarijo, ločeno od južnega območja govorcev vlaškega jezika."
+          }
+        },
+        {
+          "title": "Stories from the past",
+          "url": "https://www.vlaski-zejanski.com/en/price-iz-proslosti",
+          "by": "Očuvanje vlaškog i žejanskog jezika",
+          "date": "",
+          "detail": {
+            "it": "Le schede distinguono chi raccontò la storia, chi la mise per iscritto e chi oggi la legge. Si può passare al testo e all’audio originale del progetto.",
+            "en": "Each entry distinguishes the storyteller, transcriber and present-day reader. The project provides text and audio.",
+            "sl": "Pri vsakem besedilu so ločeno navedeni oseba, ki je zgodbo povedala, zapisovalec in današnji bralec. Na voljo sta besedilo in zvok."
+          }
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Ciceria, a nord-ovest di Fiume",
+          "en": "Ćićarija, northwest of Rijeka",
+          "sl": "Čičarija severozahodno od Reke"
+        },
+        "years": {
+          "it": "1927–1928 · Le voci dei narratori",
+          "en": "1927–1928 · Storytellers’ voices",
+          "sl": "1927–1928 · Glasovi pripovedovalcev"
+        },
+        "intro": {
+          "it": "Nel settembre del 1927 Leca Morariu raccolse qui un racconto di Mate Doričić lu Martinina. L’anno seguente trascrisse la descrizione di una cornamusa fatta dal musicista Mate Peloza.",
+          "en": "In September 1927 Leca Morariu collected a tale here from Mate Doričić lu Martinina. The following year he wrote down the musician Mate Peloza’s description of a bagpipe.",
+          "sl": "Septembra 1927 je Leca Morariu tu zapisal zgodbo, ki jo je povedal Mate Doričić lu Martinina. Naslednje leto je zapisal glasbenikov opis dud, ki mu ga je podal Mate Peloza."
+        },
+        "text": {
+          "it": "L’archivio della comunità presenta queste pagine con le letture di parenti dei narratori. Il villaggio costituisce il nucleo settentrionale della parlata chiamata localmente žejanski.",
+          "en": "The community archive pairs the texts with readings by relatives of the storytellers. The village is the northern centre of the variety its speakers call Žejanski.",
+          "sl": "Arhiv skupnosti besedila objavlja skupaj s posnetki branja sorodnikov pripovedovalcev. Vas je severno središče govora, ki ga domačini imenujejo žejanski."
+        },
+        "people": [
+          "mate-doricic"
+        ]
+      }
+    },
+    {
+      "id": "susgnevizza",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Susgnevizza"
+        },
+        {
+          "lang": "hr",
+          "name": "Šušnjevica"
+        }
+      ],
+      "note": {
+        "it": "Il paese ai piedi del Monte Maggiore divenne sede del comune di Valdarsa nel 1922. Le raccolte di lingua usano anche grafie locali e romene.",
+        "en": "The village beneath Mount Učka became the seat of the municipality of Valdarsa in 1922. Language collections also use local and Romanian spellings.",
+        "sl": "Vas ob vznožju Učke je leta 1922 postala sedež občine Valdarsa. V jezikovnih zbirkah najdemo tudi domače in romunske zapise imena."
+      },
+      "sources": [
+        {
+          "title": "Šušnjevica",
+          "url": "https://istra.lzmk.hr/clanak/susnjevica",
+          "by": "Leksikografski zavod Miroslav Krleža",
+          "detail": {
+            "it": "La voce localizza l’abitato del comune di Chersano.",
+            "en": "The entry locates the settlement in the municipality of Kršan.",
+            "sl": "Geslo umešča vas v občino Kršan."
+          }
+        },
+        {
+          "title": "Glavina, Andrej",
+          "url": "https://www.istrapedia.hr/en/natuknice/1662/glavina-andrej",
+          "by": "Istrapedia · Istarska županija",
+          "date": "",
+          "detail": {
+            "it": "Voce biografica croata sull’insegnante, il calendario e il comune di Valdarsa.",
+            "en": "Croatian biographical entry on the teacher, the calendar and the municipality of Valdarsa.",
+            "sl": "Hrvaško biografsko geslo o učitelju, koledarju in občini Valdarsa."
+          }
+        },
+        {
+          "title": "Istro-Romanian Language: žejånski and vlåški",
+          "url": "https://istrox.ling-phil.ox.ac.uk/istro-romanian-language-zejanski-and-vlaski",
+          "by": "ISTROX · University of Oxford",
+          "date": "",
+          "detail": {
+            "it": "Il progetto di Oxford descrive la scuola di Glavina, le due comunità di parlanti e le attività linguistiche dei primi anni Duemila.",
+            "en": "The Oxford project describes Glavina’s school, the two speech communities and more recent language groups.",
+            "sl": "Oxfordski projekt opisuje Glavinovo šolo, obe govorni skupnosti in novejše dejavnosti za otroke."
+          }
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Istria orientale, ai piedi del Monte Maggiore",
+          "en": "Eastern Istria, at the foot of Mount Učka",
+          "sl": "Vzhodna Istra ob vznožju Učke"
+        },
+        "years": {
+          "it": "1904–1925 · Dalla casa alla scuola",
+          "en": "1904–1925 · From home to school",
+          "sl": "1904–1925 · Od doma do šole"
+        },
+        "intro": {
+          "it": "La parlata di questo paese compare nei racconti raccolti dai fratelli Belulovici all’inizio del Novecento. Andrei Glavina vi era nato nel 1881.",
+          "en": "The speech of this village appears in the tales the Belulovici brothers collected in the early twentieth century. Andrei Glavina was born here in 1881.",
+          "sl": "Govor te vasi je ohranjen v pripovedih, ki sta jih brata Belulovici zapisala v začetku dvajsetega stoletja. Tu se je leta 1881 rodil tudi Andrej Glavina."
+        },
+        "text": {
+          "it": "Dopo la prima guerra mondiale la scuola avviata da Glavina fece entrare la parlata familiare in aula accanto all’italiano e al romeno. Quella scuola chiuse nel 1925. Le nuove attività documentate dal progetto ISTROX di Oxford ripresero nel 2011 grazie ad associazioni e volontari.",
+          "en": "After the First World War the school Glavina helped establish made room for pupils’ home speech alongside Italian and Romanian. It closed in 1925. Oxford’s ISTROX project records a new community and volunteer initiative in 2011.",
+          "sl": "Po prvi svetovni vojni je šola, ki jo je pomagal ustanoviti Glavina, poleg italijanščine in romunščine upoštevala domači govor. Leta 1925 je prenehala delovati. Oxfordski projekt ISTROX opisuje novo pobudo društev in prostovoljcev leta 2011."
+        },
+        "people": [
+          "andrei-glavina",
+          "alois-e-iosif-belulovici"
+        ]
+      }
+    },
+    {
+      "id": "gimino",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Gimino"
+        },
+        {
+          "lang": "hr",
+          "name": "Žminj"
+        }
+      ],
+      "note": {
+        "it": "I repertori attestano Gimino e Žminj. Il comune faceva parte del distretto di Pisino. Il punto indica il paese in cui lavorava la maestra Maria Hrzic.",
+        "en": "Registers attest the forms Gimino and Žminj. The municipality belonged to the Pazin district. The point marks the village where the teacher Maria Hrzic worked.",
+        "sl": "Krajevni imeniki navajajo obliki Gimino in Žminj. Občina je spadala v pazinski okraj. Točka označuje kraj, v katerem je delala učiteljica Maria Hrzic."
+      },
+      "sources": [
+        {
+          "title": "Seznam krajevnih imen v Avstrijskem primorju (1900)",
+          "url": "https://www.sistory.si/cdn/publikacije/36001-37000/36060/Primorska-1900.html",
+          "by": "SIstory · Inštitut za novejšo zgodovino",
+          "detail": {
+            "it": "Il repertorio colloca Gimino nel distretto di Pisino.",
+            "en": "The register places Žminj in the Pazin district.",
+            "sl": "Imenik uvršča Žminj v pazinski okraj."
+          }
+        },
+        {
+          "title": "Roma è qui: Italianisation in Venezia Giulia from the Liberal Era to Fascism, 1918–1938",
+          "url": "https://www.academia.edu/30936990/Roma_%C3%A8_qui_Italianisation_in_Venezia_Giulia_from_the_Liberal_Era_to_Fascism",
+          "by": {
+            "it": "Manus Carlisle",
+            "sl": "Manus Carlisle",
+            "en": "Manus Carlisle"
+          },
+          "date": {
+            "it": "Caso documentario del 1922",
+            "sl": "Dokumentarni primer iz leta 1922",
+            "en": "Documentary case from 1922"
+          },
+          "detail": {
+            "it": "Tesi universitaria di Manus Carlisle, che cita il fascicolo originale «Gimino - Scuola Croata», busta 130, Archivio di Stato di Trieste; la scansione pubblica della lettera non è stata trovata.",
+            "sl": "Univerzitetno delo Manusa Carlisleja navaja izvirni spis »Gimino - Scuola Croata«, ovoj 130, Državni arhiv v Trstu; javne skenirane kopije pisma nismo našli.",
+            "en": "Manus Carlisle’s university dissertation cites the original “Gimino - Scuola Croata” file, envelope 130, State Archives of Trieste; no public scan of the letter was found."
+          }
+        },
+        {
+          "title": "Žminj",
+          "url": "https://www.istrapedia.hr/en/natuknice/1524/zminj",
+          "by": "Istrapedia · Istarska županija",
+          "detail": {
+            "it": "Il centro dell’abitato si trova circa quindici chilometri a sud di Pisino.",
+            "en": "The village centre is about fifteen kilometres south of Pazin.",
+            "sl": "Vas leži približno petnajst kilometrov južno od Pazina."
+          }
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Istria centrale",
+          "en": "Central Istria",
+          "sl": "Osrednja Istra"
+        },
+        "years": "1922",
+        "intro": {
+          "it": "Maria Hrzic insegnava in una scuola croata di Gimino. Una lettera del 9 maggio 1922 offre una traccia del suo allontanamento.",
+          "en": "Maria Hrzic taught in a Croatian school in Žminj. A letter of 9 May 1922 records the intervention against her.",
+          "sl": "Maria Hrzic je poučevala v hrvaški šoli v Žminju. Pismo z dne 9. maja 1922 prinaša podatke o njeni odstranitvi."
+        },
+        "text": {
+          "it": "Lo storico che cita la lettera la identifica nelle carte del Commissariato generale civile. Si possono così situare la scuola e la pratica amministrativa che ne discuteva il futuro.",
+          "en": "The historian who cites the letter identifies it in the records of the General Civil Commissariat. The location of the school and the office discussing its future can thus be traced separately.",
+          "sl": "Zgodovinar, ki navaja pismo, ga je našel v dokumentih generalnega civilnega komisariata. Tako lahko posebej določimo kraj šole in sedež urada, ki je odločal o njeni prihodnosti."
+        },
+        "people": [
+          "maria-hrzic"
+        ]
+      }
+    },
+    {
+      "id": "bergodaz",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Bergodaz"
+        },
+        {
+          "lang": "hr",
+          "name": "Brgudac"
+        }
+      ],
+      "note": {
+        "it": "Il repertorio del 1910 riporta Bergodaz e Brgudac. Il punto individua il centro abitato della Ciceria.",
+        "en": "The 1910 register gives Bergodaz and Brgudac. The point marks the settlement in Ćićarija.",
+        "sl": "Imenik iz leta 1910 navaja Bergodaz in Brgudac. Točka označuje naselje v Čičariji."
+      },
+      "sources": [
+        {
+          "title": "Seznam krajevnih imen v slovenski Istri (1910)",
+          "url": "https://www.sistory.si/cdn/publikacije/36001-37000/36058/Istra-1910.html",
+          "by": "SIstory · Inštitut za novejšo zgodovino",
+          "detail": {
+            "it": "Il repertorio registra le due grafie nell’area di Pinguente.",
+            "en": "The register records both forms in the Buzet area.",
+            "sl": "Imenik navaja obe obliki imena na območju Buzeta."
+          }
+        },
+        {
+          "title": "Hrvatsko školstvo u Istri 1943. - 1945. II. dio",
+          "url": "https://hrcak.srce.hr/en/file/484185#page=19",
+          "by": {
+            "it": "Ante Cukrov · Anali za povijest odgoja",
+            "sl": "Ante Cukrov · Anali za povijest odgoja",
+            "en": "Ante Cukrov · Anali za povijest odgoja"
+          },
+          "date": {
+            "it": "2005 · vol. 4, n. 4, pp. 51–100",
+            "sl": "2005 · letn. 4, št. 4, str. 51–100",
+            "en": "2005 · vol. 4, no. 4, pp. 51–100"
+          },
+          "detail": {
+            "it": "Seconda parte dello studio sulle scuole croate partigiane e del dopoguerra. Riporta la nomina di Ivan Brajković, i libri e i materiali usati a Brgudac e le testimonianze sui 51 alunni; discute anche carenze di insegnanti e attrezzature.",
+            "sl": "Drugi del raziskave o hrvaških partizanskih in povojnih šolah. Navaja imenovanje Ivana Brajkovića, učbenike in pripomočke v Brgudcu ter pričevanja o 51 učencih; obravnava tudi pomanjkanje učiteljev in opreme.",
+            "en": "Second part of a study of Croatian partisan and postwar schools. It reports Ivan Brajković’s appointment, the books and materials used in Brgudac, and accounts of its 51 pupils; it also discusses shortages of teachers and equipment."
+          }
+        },
+        {
+          "title": "Antifašistička borba",
+          "url": "https://www.brgudac.com/povijest-brgudca/antifasisticka_borba/",
+          "by": {
+            "it": "Božo Jakovljević · testo pubblicato dall’associazione Babucera",
+            "sl": "Božo Jakovljević · besedilo, ki ga je objavilo društvo Babucera",
+            "en": "Božo Jakovljević · text published by the Babucera association"
+          },
+          "date": {
+            "it": "Ricostruzione locale",
+            "sl": "Lokalna rekonstrukcija",
+            "en": "Local account"
+          },
+          "detail": {
+            "it": "Conferma apertura a metà dicembre 1943, Brajković come maestro e 51 alunni. La voce non basta a stabilire un primato regionale.",
+            "sl": "Potrjuje odprtje sredi decembra 1943, Brajkovića kot učitelja in 51 učencev. Geslo ne zadošča za ugotovitev regionalnega prvenstva.",
+            "en": "Confirms the mid-December 1943 opening, Brajković as teacher and 51 pupils. The account alone does not establish regional priority."
+          }
+        },
+        {
+          "title": "Brgudac",
+          "url": "https://www.istrapedia.hr/hr/natuknice/302/brgudac",
+          "by": "Istrapedia · Istarska županija",
+          "detail": {
+            "it": "La scheda colloca il paese nel comune di Lanischie.",
+            "sl": "Geslo umešča vas v občino Lanišće.",
+            "en": "The entry places the village in the municipality of Lanišće."
+          }
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Ciceria",
+          "en": "Ćićarija",
+          "sl": "Čičarija"
+        },
+        "years": "1943–1944",
+        "intro": {
+          "it": "Nel dicembre 1943 il comitato locale affidò a Ivan Brajković il compito di insegnare nella scuola croata del paese.",
+          "en": "In December 1943 the local committee entrusted Ivan Brajković with teaching in the village’s Croatian school.",
+          "sl": "Decembra 1943 je krajevni odbor Ivanu Brajkoviću zaupal poučevanje v hrvaški vaški šoli."
+        },
+        "text": {
+          "it": "Le testimonianze sulla scuola raccontano come si procuravano libri e materiali in guerra. Gli studi non concordano sulla data e sul nome del maestro quando attribuiscono al paese il primato della prima scuola partigiana. Il dossier mette a confronto i riferimenti.",
+          "en": "Accounts of the school describe how books and materials were obtained in wartime. Studies differ on the date and the teacher when discussing the village’s claim to the first partisan school. The guide sets out the evidence.",
+          "sl": "Pričevanja o šoli opisujejo iskanje knjig in učnih pripomočkov med vojno. Poročila o prvi partizanski šoli v vasi se razlikujejo glede letnice in imena učitelja. Vodnik primerja navedbe virov."
+        },
+        "people": [
+          "ivan-brajkovic"
+        ]
+      }
+    },
+    {
+      "id": "el-shatt",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "El Shatt"
+        },
+        {
+          "lang": "ar",
+          "name": "الشط"
+        }
+      ],
+      "note": {
+        "it": "El Shatt indica l’area in cui sorsero più campi nel Sinai. Il punto sulla carta dell’itinerario localizza il cimitero dei profughi.",
+        "en": "El Shatt refers to an area of several camps in Sinai. The point on the route map locates the refugees’ cemetery.",
+        "sl": "El Shatt označuje območje več taborišč na Sinaju. Točka na zemljevidu poti označuje begunsko pokopališče."
+      },
+      "sources": [
+        {
+          "title": "Building Yugoslavia in the Sand: Dalmatian Refugees in Egypt, 1944–1946",
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4088E6E6287587AC3477CB624B0E5DB2/S0037677920000856a.pdf/building_yugoslavia_in_the_sand_dalmatian_refugees_in_egypt_19441946.pdf#page=1",
+          "by": "Florian Bieber · Slavic Review",
+          "detail": {
+            "it": "Lo studio localizza il cimitero di El Shatt.",
+            "en": "The study gives the location of the El Shatt cemetery.",
+            "sl": "Razprava navaja lego pokopališča v El Shattu."
+          }
+        },
+        {
+          "title": "Moji dopisi i pjesme, Nola Ante iz Podgore, El Shatt, II. a Srednje narodne škole",
+          "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=25",
+          "by": {
+            "it": "Ante Nola · voce dell’inventario del fondo HR-DAST-23",
+            "sl": "Ante Nola · zapis v popisu fonda HR-DAST-23",
+            "en": "Ante Nola · entry in the HR-DAST-23 inventory"
+          },
+          "date": {
+            "it": "Data non indicata nell’inventario",
+            "sl": "Datum v popisu ni naveden",
+            "en": "Date not given in the inventory"
+          },
+          "detail": {
+            "it": "L’item 105 descrive un quaderno dell’alunno Ante Nola di Podgora, classe II.a a El Shatt, con componimenti e poesie. È stata consultata la descrizione archivistica; la scheda non offre la scansione dell’originale né una data biografica.",
+            "sl": "Zapis 105 opisuje zvezek učenca Anta Nole iz Podgore, razred II.a v El Shattu, s spisi in pesmimi. Pregledan je bil arhivski opis; zapis ne ponuja skena izvirnika ali biografskega datuma.",
+            "en": "Item 105 describes a notebook by pupil Ante Nola of Podgora, class II.a at El Shatt, with compositions and poems. The archival description was consulted; the entry offers neither a scan of the original nor a biographical date."
+          }
+        },
+        {
+          "title": "Žena u likovnoj umjetnosti narodne revolucije",
+          "url": "https://www.hismus.hr/media/documents/izdavastvo/ID-5-1978_%C5%BDena_u_likovnoj_umjetnosti_narodne_revolucij.pdf#page=26",
+          "by": {
+            "it": "Muzej revolucije naroda Hrvatske · catalogo della mostra",
+            "sl": "Muzej revolucije naroda Hrvatske · katalog razstave",
+            "en": "Museum of the Revolution of the Peoples of Croatia · exhibition catalogue"
+          },
+          "date": {
+            "it": "1978",
+            "sl": "1978",
+            "en": "1978"
+          },
+          "detail": {
+            "it": "Le pagine 25–26 del catalogo registrano il profilo di Ružić, il suo lavoro nel comitato e l’opera «Djevojčice». Il PDF è consultato come fonte; non si riproduce il disegno, per il quale la scheda non dichiara una licenza aperta.",
+            "sl": "Strani 25–26 kataloga opisujeta Ružić, njeno delo v odboru in risbo »Djevojčice«. PDF je uporabljen kot vir; risba ni reproducirana, saj zapis ne navaja odprte licence.",
+            "en": "Pages 25–26 record Ružić’s biography, committee work and the drawing “Djevojčice.” The PDF is consulted as a source; the drawing is not reproduced, and the entry does not state an open licence."
+          }
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Sinai, a est del canale di Suez",
+          "en": "Sinai, east of the Suez Canal",
+          "sl": "Sinaj vzhodno od Sueškega prekopa"
+        },
+        "years": "1944–1946",
+        "intro": {
+          "it": "Profughi provenienti dalla Dalmazia furono accolti in quest’area del deserto egiziano durante la seconda guerra mondiale. Organizzarono scuole, illustrarono libri e tennero registri.",
+          "en": "Refugees from Dalmatia lived in this area of the Egyptian desert during the Second World War. They organised schools, illustrated books and kept records.",
+          "sl": "Na tem območju egiptovske puščave so med drugo svetovno vojno živeli begunci iz Dalmacije. Organizirali so šole, ilustrirali knjige in vodili evidence."
+        },
+        "text": {
+          "it": "A Spalato l’archivio conserva il fondo del campo. Al suo interno si trova il quaderno dell’alunno Ante Nola. Il catalogo del Museo storico croato permette di collegare la scuola al lavoro degli illustratori Vojka Ružić e Kuzma Vitaljić.",
+          "en": "The State Archives in Split hold the camp records, including the notebook of a pupil, Ante Nola. The Croatian History Museum catalogue connects the school to the work of the illustrators Vojka Ružić and Kuzma Vitaljić.",
+          "sl": "Državni arhiv v Splitu hrani taboriščni fond, v njem tudi zvezek učenca Anteja Nole. Katalog Hrvaškega zgodovinskega muzeja povezuje šolo z delom ilustratorjev Vojke Ružić in Kuzme Vitaljića."
+        },
+        "people": [
+          "ante-nola",
+          "kuzma-vitaljic",
+          "vojka-ruzic"
+        ],
+        "mapHref": "studi/el-shatt/index.html#scalo-3"
+      }
     }
   ]
 }

@@ -4,10 +4,12 @@
 const storyPlaceScales = {
   monfalcone:"golfo", capodistria:"golfo", isola:"golfo", gonars:"golfo",
   istria:"istria-quarnaro", pedena:"istria-quarnaro", lipa:"istria-quarnaro",
-  parenzo:"istria-quarnaro", beram:"istria-quarnaro"
+  parenzo:"istria-quarnaro", beram:"istria-quarnaro",
+  seiane:"istria-quarnaro", susgnevizza:"istria-quarnaro",
+  gimino:"istria-quarnaro", bergodaz:"istria-quarnaro"
 };
 const storyPlaces = Object.fromEntries(satelliteMap.spots.map(spot => [spot.id, {
-  label:spot.label, lon:spot.lon, lat:spot.lat,
+  label:spot.label, mapLabels:spot.mapLabels, lon:spot.lon, lat:spot.lat,
   ...(storyPlaceScales[spot.id] ? {scale:storyPlaceScales[spot.id]} : {}),
   ...(spot.manifestId ? {manifestId:spot.manifestId} : {})
 }]));
@@ -59,7 +61,7 @@ function storyMapLinks(selected, scale) {
     }
     points.push(`<span aria-hidden="true" data-story-dot="${id}" class="map-dot${active ? " active-dot" : ""}" style="left:${spot.x}%;top:${pointY}%"></span>${showLabel ? `
       <a id="story-point-${id}" class="map-place-name align-${labelPosition.align}${active ? " is-selected" : ""}" href="${href}"
-      style="left:${labelPosition.lx}%;top:${labelPosition.ly}%;${labelHeight ? `min-height:${labelHeight}px` : ""}" ${active ? 'aria-current="location"' : ""} aria-label="${escapeText(spot.label)}, esplora le storie">${mapPlaceLabel(spot.label)}</a>` : ""}`);
+      style="left:${labelPosition.lx}%;top:${labelPosition.ly}%;${labelHeight ? `min-height:${labelHeight}px` : ""}" ${active ? 'aria-current="location"' : ""} aria-label="${escapeText(spot.label)}, esplora le storie">${mapSpotLabel(spot)}</a>` : ""}`);
   }
   return `<svg class="map-leaders" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">${lines.join("")}</svg>${points.join("")}`;
 }
@@ -378,13 +380,13 @@ function personPage(id) {
     <h2 id="evidence-title">${escapeText(record.title)}</h2>${recordQuote}<p>${escapeText(record.body)}</p>${storyReferences(record.refs,ids)}</aside>`;
   const interview = p.playerSource ? filmPlayer(p.playerSource) : "";
   const bilingual = ["en","sl"].includes(document.documentElement.lang);
-  const original = text => bilingual ? `<div class="original-paragraph" lang="it" translate="no" hidden><span>Italiano</span><p>${escapeText(text)}</p></div>` : "";
+  const original = text => bilingual ? `<div class="original-paragraph" lang="it" translate="no" hidden><span>Italiano</span><p>${escapeText(window.atlasEdition?.originalItalian(text) || text)}</p></div>` : "";
   const compare = bilingual ? '<button class="button outline" type="button" aria-pressed="false" aria-controls="story-essay" data-compare-italian>Confronta con il testo italiano</button>' : "";
   const essay = p.sections.map((s,i)=>`<section class="person-section"><h2>${escapeText(s.title)}</h2><p>${escapeText(s.text)}</p>${original(s.text)}${storyReferences(s.refs,ids)}</section>${i===0 ? interview + evidence : ""}`).join("");
   const folio = p.folio ? personFolio(id,p.folio) : "";
   const placeIds = [...new Set([p.placeId,...(p.otherPlaceIds || [])])];
   const placeLinks = placeIds.flatMap(placeId => [
-    ["vite/luogo/" + placeId,"Storie sulla carta · " + (storyPlaces[placeId]?.label || places[placeId].name)],
+    ...(storyPlaces[placeId] ? [["vite/luogo/" + placeId,"Storie sulla carta · " + storyPlaces[placeId].label]] : []),
     ["luoghi/" + placeId,places[placeId].name]
   ]);
   const more = [...placeLinks,["atlante/" + p.eraId,eras[p.eraId].title]];

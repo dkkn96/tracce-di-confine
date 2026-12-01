@@ -1,0 +1,887 @@
+{
+  "id": "scuole",
+  "title": {
+    "it": "In che lingua si imparava? Scuole e famiglie nell’Adriatico orientale",
+    "sl": "V katerem jeziku so se učili? Šole in družine ob vzhodnem Jadranu",
+    "en": "What language did children learn in? Schools and families on the eastern Adriatic"
+  },
+  "intro": {
+    "it": "Dieci delle ventidue allieve classificate come slovene in una scuola di Trieste frequentavano le ore facoltative di sloveno. Nel 1922 una lettera propose di chiudere una scuola croata a Gimino. Nel 1943 un contadino della Ciceria insegnò con i libri che aveva conservato da bambino. Registri, carte amministrative e testimonianze permettono di entrare in tre aule diverse.",
+    "en": "Ten of the twenty-two girls recorded as Slovenian at one Trieste school attended optional Slovene lessons. In 1922 a letter proposed closing a Croatian school in Žminj. In 1943 a farmer in Ćićarija taught from books he had kept since childhood. Registers, administrative records and testimony take us into three different classrooms.",
+    "sl": "Na eni od tržaških šol je od dvaindvajsetih učenk, ki so jih uvrstili med Slovenke, deset obiskovalo neobvezni pouk slovenščine. Leta 1922 je pismo predlagalo zaprtje hrvaške šole v Žminju. Leta 1943 je kmet v Čičariji učil iz knjig, ki jih je hranil od otroštva. Registri, upravni spisi in pričevanja odpirajo pogled v tri različne učilnice."
+  },
+  "chapters": [
+    {
+      "id": "lingue-impero",
+      "placeId": "trieste",
+      "years": "1867–1914",
+      "title": {
+        "it": "Una promessa di uguaglianza, scuole molto diverse",
+        "sl": "Obljuba enakopravnosti, zelo različne šole",
+        "en": "A promise of equality, schools with unequal conditions"
+      },
+      "paragraphs": [
+        {
+          "it": "L’articolo 19 della legge fondamentale austriaca del 1867 riconosceva alle nazionalità dell’Impero il diritto di usare la propria lingua e chiedeva che ciascuna ricevesse mezzi adeguati per istruirsi nella propria lingua. È una norma importante, ma non un registro di scuole: non dice quante classi esistessero, quanti insegnanti fossero disponibili o quale lingua un bambino parlasse ogni giorno.",
+          "sl": "19. člen avstrijskega državnega temeljnega zakona iz leta 1867 je narodnostim monarhije priznaval pravico do lastnega jezika in zahteval, da ima vsaka skupina primerne možnosti za izobraževanje v svojem jeziku. To je pomemben predpis, ne pa šolska kronika: ne pove, koliko razredov je delovalo, koliko učiteljev je bilo na voljo ali kateri jezik je otrok govoril vsak dan.",
+          "en": "Article 19 of Austria’s 1867 Basic Law recognized the nationalities of the monarchy’s right to use their languages and called for suitable means to educate each group in its language. This is an important legal provision, not a school register: it does not tell us how many classes existed, how many teachers were available or which language a child spoke at home."
+        },
+        {
+          "it": "Un rapporto sloveno sulla scuola privata delle suore di Isola, aperta nel 1908 in via Pasquale Besenghi, descrive un liceo femminile quadriennale in tedesco con sloveno facoltativo. Nel 1909–10 il rapporto contava 59 allieve: ne classificava 22 come slovene, quattro croate, tredici italiane e venti tedesche; dieci delle ventidue classificate slovene seguivano il corso facoltativo di sloveno. Il dato attesta presenze e frequenza del corso secondo le categorie dell’autore, non le ragioni delle famiglie.",
+          "sl": "Slovensko poročilo o zasebni šoli redovnic v Izoli, odprti leta 1908 v Ulici Pasquala Besenghija, opisuje štiriletni dekliški licej z nemščino kot učnim jezikom in izbirno slovenščino. V šolskem letu 1909/10 je poročilo štelo 59 dijakinj: 22 jih je opredelilo kot Slovenke, štiri kot Hrvatice, trinajst kot Italijanke in dvajset kot Nemke; izbirno slovenščino jih je obiskovalo deset od dvaindvajsetih, opredeljenih kot Slovenke. Številke kažejo vpis in obiskovanje pouka po avtorjevih kategorijah, ne pa razlogov družin.",
+          "en": "A Slovenian report on the Sisters’ private school in Izola, opened on Pasquale Besenghi Street in 1908, describes a four-year girls’ lyceum taught in German with optional Slovenian. For 1909–10 it counted 59 pupils: the author classified 22 as Slovenian, four Croatian, 13 Italian and 20 German; ten of the 22 classified as Slovenian attended the optional Slovenian course. The figures record enrollment and course attendance using the author’s categories, not families’ reasons."
+        },
+        {
+          "it": "Lo stesso periodico riporta che nelle scuole elementari comunali di Trieste e del suburbio studiavano 21.649 alunni nel 1909–10. Nei sobborghi, 3.761 erano iscritti nelle scuole slovene e 1.172 in quelle italiane; il rapporto indicava 64 classi slovene con una media di 59 alunni e 28 classi italiane con una media di 42. Sono conteggi di un giornale impegnato nella difesa delle scuole slovene: non misurano da soli la lingua parlata in casa né la libertà concreta di ogni iscrizione.",
+          "sl": "Ista periodična publikacija navaja, da je bilo v tržaških občinskih osnovnih šolah v mestu in predmestjih v šolskem letu 1909/10 vpisanih 21.649 otrok. V predmestjih jih je 3.761 obiskovalo slovenske in 1.172 italijanske šole; poročilo navaja 64 slovenskih razredov s povprečno 59 učenci ter 28 italijanskih s povprečno 42 učenci. Gre za številke iz glasila, ki se je zavzemalo za slovenske šole: same ne povedo, kateri jezik so otroci govorili doma ali koliko svobode je imela vsaka družina pri vpisu.",
+          "en": "The same periodical reports 21,649 pupils in Trieste’s municipal elementary schools, in the city and suburbs, in 1909–10. In the suburbs, 3,761 were enrolled in Slovenian schools and 1,172 in Italian ones; the report lists 64 Slovenian classes averaging 59 pupils and 28 Italian classes averaging 42. These are figures published by a newspaper advocating for Slovenian schools. They do not by themselves measure the language spoken at home or the practical freedom each family had when enrolling a child."
+        },
+        {
+          "it": "I libri di lettura mostrano anche come si imparava a leggere. L’*Abecednik za slovenske ljudske šole* del 1891 è un sillabario per le scuole popolari slovene; un articolo del 1913 sulla *Naša sloga* discute la *Prva čitanka za hrvatske opće pučke škole* e l’ordine delle lettere stampate e corsive. I due esempi usano l’alfabeto latino, ma insegnano lingue e grafie diverse. Un manuale conservato non dimostra che ogni scuola lo adottasse o che ogni alunno lo possedesse.",
+          "sl": "Berila kažejo tudi, kako so se otroci učili brati. *Abecednik za slovenske ljudske šole* iz leta 1891 je začetnica za slovenske ljudske šole; članek v časopisu *Naša sloga* iz leta 1913 obravnava *Prva čitanka za hrvatske opće pučke škole* in zaporedje tiskanih ter pisanih črk. Oba primera uporabljata latinico, vendar poučujeta različna jezika in pravopisa. Ohranjen učbenik ne dokazuje, da so ga uporabljale vse šole ali da ga je imel vsak učenec.",
+          "en": "Readers also show how children learned to read. The 1891 *Abecednik za slovenske ljudske šole* is a primer for Slovenian public schools; a 1913 article in *Naša sloga* discusses the *Prva čitanka za hrvatske opće pučke škole* and the order of printed and handwritten letters. Both examples use the Latin alphabet, but teach different languages and spelling systems. A surviving textbook does not prove that every school adopted it or that every pupil owned a copy."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Staatsgrundgesetz über die allgemeinen Rechte der Staatsbürger, Art. 19",
+          "url": "https://www.ris.bka.gv.at/eli/rgbl/1867/142/A19/NOR12000058",
+          "by": {
+            "it": "Impero austriaco · Reichsgesetzblatt",
+            "sl": "Avstrijsko cesarstvo · Reichsgesetzblatt",
+            "en": "Austrian Empire · Reichsgesetzblatt"
+          },
+          "date": {
+            "it": "21 dicembre 1867",
+            "sl": "21. december 1867",
+            "en": "21 December 1867"
+          },
+          "detail": {
+            "it": "Testo ufficiale dell’articolo 19 della legge sui diritti generali dei cittadini. La norma riconosce l’uguaglianza linguistica e prevede mezzi educativi per ciascuna nazionalità; non documenta l’applicazione nelle singole scuole.",
+            "sl": "Uradno besedilo 19. člena zakona o splošnih pravicah državljanov. Določa jezikovno enakopravnost in izobraževalne možnosti za posamezne narodnosti; ne dokumentira izvajanja v posameznih šolah.",
+            "en": "Official text of Article 19 of the law on citizens’ general rights. It sets out linguistic equality and educational provision for each nationality; it does not document implementation in individual schools."
+          }
+        },
+        {
+          "title": "Napredek v obeh c. kr. pripravnicah",
+          "url": "https://www.dlib.si/stream/URN%3ANBN%3ASI%3ADOC-J45CBDUZ/5007e65f-96ca-49cc-8e59-8e18342deb5b/PDF#page=1",
+          "by": {
+            "it": "Ferdo Kleinmayr · rapporto scolastico in periodico sloveno",
+            "sl": "Ferdo Kleinmayr · šolsko poročilo v slovenskem glasilu",
+            "en": "Ferdo Kleinmayr · school report in a Slovenian periodical"
+          },
+          "date": {
+            "it": "1909–1910",
+            "sl": "1909–1910",
+            "en": "1909–1910"
+          },
+          "detail": {
+            "it": "Scansione del fascicolo. Le pagine sul liceo femminile di Isola indicano lingua d’insegnamento, corsi facoltativi, numero delle allieve e categorie linguistiche usate dall’autore.",
+            "sl": "Skenirana številka glasila. Strani o dekliškem liceju v Izoli navajajo učni jezik, izbirne predmete, število dijakinj in jezikovne kategorije, ki jih uporablja avtor.",
+            "en": "Scanned issue. The pages on the girls’ lyceum in Izola give its teaching language, optional courses, pupil count and the language categories used by the author."
+          }
+        },
+        {
+          "title": "Več o naših ljudskih šolah, osobito okoliških",
+          "url": "https://www.dlib.si/stream/URN%3ANBN%3ASI%3ADOC-G3R4J2JS/75369eb4-6640-418e-ab39-7d03d33b817e/PDF#page=1",
+          "by": {
+            "it": "Periodico sloveno sulla scuola popolare",
+            "sl": "Slovensko glasilo o ljudskih šolah",
+            "en": "Slovenian periodical on public elementary schools"
+          },
+          "date": {
+            "it": "1909–1910",
+            "sl": "1909–1910",
+            "en": "1909–1910"
+          },
+          "detail": {
+            "it": "Scansione con statistiche sulle scuole elementari comunali di Trieste e del suburbio, suddivise per classi indicate come slovene o italiane.",
+            "sl": "Skenirano glasilo s podatki o tržaških občinskih osnovnih šolah v mestu in predmestjih, razvrščenih v slovenske in italijanske razrede.",
+            "en": "Scanned periodical issue with statistics on municipal elementary schools in Trieste and its suburbs, divided into classes described as Slovenian or Italian."
+          }
+        },
+        {
+          "title": "Abecednik za slovenske ljudske šole",
+          "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-E3GNLVPL/c6a9d1f4-aa33-4d6e-982c-a4615aaadb79/PDF#page=1",
+          "by": {
+            "it": "A. Razinger e A. Žumer",
+            "sl": "A. Razinger in A. Žumer",
+            "en": "A. Razinger and A. Žumer"
+          },
+          "date": {
+            "it": "1891 · ottava edizione invariata",
+            "sl": "1891 · osmi nespremenjeni natis",
+            "en": "1891 · eighth unchanged edition"
+          },
+          "detail": {
+            "it": "Scansione del sillabario scolastico in sloveno. Il titolo originale è mantenuto; l’esemplare prova la pubblicazione del manuale, non la sua distribuzione o adozione in una specifica aula.",
+            "sl": "Skenirana slovenska šolska začetnica. Izvirni naslov je ohranjen; izvod dokazuje izdajo učbenika, ne njegove razdelitve ali uporabe v določeni učilnici.",
+            "en": "Scanned Slovenian school primer. The original title is retained; the copy documents publication, not distribution or use in a particular classroom."
+          }
+        },
+        {
+          "title": "Naša sloga · 11. rujna 1913 · br. 37",
+          "url": "https://ino.unipu.hr/data/nasa_sloga/1913/37.pdf#page=1",
+          "by": {
+            "it": "Redazione di Naša sloga",
+            "sl": "Uredništvo časopisa Naša sloga",
+            "en": "Naša sloga editorial staff"
+          },
+          "date": {
+            "it": "11 settembre 1913",
+            "sl": "11. september 1913",
+            "en": "11 September 1913"
+          },
+          "detail": {
+            "it": "Numero digitalizzato del giornale istriano. Contiene una discussione della *Prva čitanka za hrvatske opće pučke škole*; l’articolo documenta il dibattito sul manuale, non il suo uso uniforme nelle scuole.",
+            "sl": "Digitalizirana številka istrskega časopisa. Vsebuje razpravo o *Prva čitanka za hrvatske opće pučke škole*; članek dokumentira razpravo o berilu, ne njegove enotne uporabe po šolah.",
+            "en": "Digitized issue of the Istrian newspaper. It includes a discussion of the *Prva čitanka za hrvatske opće pučke škole*; the article documents debate about the reader, not uniform use in schools."
+          }
+        }
+      ],
+      "people": []
+    },
+    {
+      "id": "scuole-sotto-il-regno-ditalia",
+      "placeId": "gimino",
+      "years": "1918–1942",
+      "title": {
+        "it": "Dalla scelta locale alla scuola italianizzata",
+        "sl": "Od lokalne izbire do poitalijančenega šolstva",
+        "en": "From local choices to Italianisation"
+      },
+      "paragraphs": [
+        {
+          "it": "A Draga di Moschiena, nel 1919–20, le autorità italiane divisero in una sezione italiana la scuola croata di due classi, che continuò a funzionare. Il direttore della nuova scuola scrisse che evitava punizioni troppo dure perché gli alunni avrebbero potuto tornare l’anno successivo alla scuola croata: il rapporto contava 22 bambini in quattro classi. Lo studio di Ivan Jeličić ricostruisce anche richieste di capifamiglia per aprire scuole italiane a Draga e Icici. Questi atti documentano una competizione locale, non una scelta libera e uguale per tutti.",
+          "sl": "V Dragi pri Mošćenicah so italijanske oblasti v šolskem letu 1919/20 ob dvorazredni hrvaški šoli odprle italijanski oddelek; hrvaška šola je še naprej delovala. Ravnatelj nove šole je zapisal, da se je izogibal prestrogim kaznim, ker bi se učenci naslednje leto lahko vrnili v hrvaško šolo: poročilo je štelo 22 otrok v štirih razredih. Raziskava Ivana Jeličića navaja tudi prošnje družinskih poglavarjev za odprtje italijanskih šol v Dragi in Ičićih. Dokumenti kažejo lokalno tekmovanje med šolami, ne pa enake in neomejene izbire za vse.",
+          "en": "In Draga di Moschiena in 1919–20, the Italian authorities added an Italian section to the two-class Croatian school, which continued to operate. The new school’s director wrote that he avoided overly harsh punishment because pupils might return to the Croatian school the next year; his report counted 22 children across four classes. Ivan Jeličić’s study also traces requests by household heads for Italian schools in Draga and Icici. These records show local competition between schools, not equal and unrestricted choice for everyone."
+        },
+        {
+          "it": "Nel maggio 1922 il Commissariato Generale Civile trattò il caso della maestra Maria Hrzic a Gimino. Una lettera citata dallo storico afferma che era stata licenziata per «sentimenti filo-slavi» e che la gestione della scuola croata era passata alla scuola italiana. Lo stesso studio riferisce che l’edificio croato era stato attaccato e incendiato due volte nei due anni precedenti. Il fascicolo è conservato all’Archivio di Stato di Trieste, ma non ne è stata reperita una scansione pubblica: conosciamo questi dettagli attraverso la citazione dello storico.",
+          "sl": "Maja 1922 je civilno generalno komisariat obravnaval primer učiteljice Marie Hrzic v Žminju. Po pismu, ki ga navaja zgodovinar, je bila odpuščena zaradi »slovanskih simpatij«, upravljanje hrvaške šole pa je prevzela italijanska šola. Ista raziskava poroča, da so hrvaško šolsko poslopje v predhodnih dveh letih dvakrat napadli in požgali. Spis hranijo v Državnem arhivu v Trstu, vendar javne digitalizirane kopije nismo našli; podrobnosti poznamo prek zgodovinarjeve navedbe.",
+          "en": "In May 1922 the General Civil Commissariat dealt with teacher Maria Hrzic’s case in Gimino. A letter quoted by the historian says she was dismissed for “pro-Slavic sentiments” and that management of the Croatian school had passed to the Italian school. The same study reports that the Croatian schoolhouse had been attacked and burned twice in the previous two years. The file is held at the State Archives in Trieste, but no public scan was located; these details come through the historian’s quotation."
+        },
+        {
+          "it": "La riforma scolastica del 1923 ordinò di introdurre gradualmente l’italiano nelle scuole elementari delle località «alloglotte»: prima classe dall’anno 1923–24, seconda dal 1924–25 e poi le altre classi negli anni successivi. La legge impose inoltre un esame di italiano per la promozione. Il testo prova la direzione normativa del governo fascista, non la data in cui ogni comune la applicò né la reazione di ciascuna famiglia.",
+          "sl": "Šolska reforma iz leta 1923 je odredila postopno uvajanje italijanščine v osnovne šole v »drugojezičnih« krajih: prvi razred v šolskem letu 1923/24, drugi v 1924/25, nato pa še višje razrede v naslednjih letih. Zakon je za napredovanje določil tudi izpit iz italijanščine. Besedilo dokazuje smer fašistične državne politike, ne pa datuma izvajanja v posamezni občini ali odziva vsake družine.",
+          "en": "The 1923 school reform ordered Italian to be introduced gradually in elementary schools in “other-language” localities: first grade in 1923–24, second grade in 1924–25, then higher grades in subsequent years. The law also required an Italian examination for promotion. Its text establishes the Fascist government’s policy, not the date when each town applied it or how each family responded."
+        },
+        {
+          "it": "Ciril Zlobec, nato scolaro sul Carso, ricordò che la maestra pretendeva il saluto romano alzando il braccio. Le versioni del racconto non concordano su ciò che seguì: il testo sloveno dell’Archivio europeo della resistenza e un’intervista del 2010 a *Mladina* dicono che fu Ciril a colpire l’insegnante; la versione inglese dell’archivio dice che fu lei a schiaffeggiarlo. Non è stato trovato un registro scolastico coevo che risolva la divergenza.",
+          "sl": "Ciril Zlobec se je spominjal, da je učiteljica na Krasu od otrok zahtevala rimski pozdrav z dvignjeno roko. Viri se ne strinjajo o tem, kaj se je zgodilo zatem: slovenski prepis pričevanja v Evropskem arhivu odpora in intervju v reviji *Mladina* iz leta 2010 pravita, da je Ciril udaril učiteljico; angleška različica arhivskega prepisa pravi, da je ona udarila njega. Sodobnega šolskega zapisa, ki bi razjasnil razhajanje, nismo našli.",
+          "en": "Ciril Zlobec, then a schoolboy on the Karst, recalled that his teacher demanded the Roman salute with an upraised arm. The accounts differ on what happened next: the Slovenian transcript in the European Resistance Archive and a 2010 *Mladina* interview say Ciril struck the teacher; the archive’s English transcript says she slapped him. No contemporary school record has been located to resolve the discrepancy."
+        }
+      ],
+      "sources": [
+        {
+          "title": "The pupils, ‘If treated too harshly, could probably return to the Croatian school next year.’ Educational transition in a small Istrian community, 1918–1921",
+          "url": "https://1918local.eu/ro/the-pupils-if-treated-too-harshly-could-probably-return-to-the-croatian-school-next-year-educational-transition-in-a-small-istrian-community-1918-1921/",
+          "by": {
+            "it": "Ivan Jeličić",
+            "sl": "Ivan Jeličić",
+            "en": "Ivan Jeličić"
+          },
+          "date": {
+            "it": "Studio storico su documenti del 1918–1921",
+            "sl": "Zgodovinska raziskava dokumentov iz let 1918–1921",
+            "en": "Historical study of records from 1918–1921"
+          },
+          "detail": {
+            "it": "Analizza rapporti scolastici del fondo Kotarsko školsko vijeće u Voloskom, DARI-618, scatole 53 e 56. Riporta la lettera del direttore del 8 luglio 1920 e la frase sulla possibile ripresa della scuola croata.",
+            "sl": "Analizira šolska poročila iz fonda Kotarsko školsko vijeće u Voloskom, DARI-618, škatli 53 in 56. Navaja ravnateljevo pismo z dne 8. julija 1920 in omembo morebitne vrnitve v hrvaško šolo.",
+            "en": "Analyses school reports in the Kotarsko školsko vijeće u Voloskom collection, DARI-618, boxes 53 and 56. It quotes the director’s letter of 8 July 1920 and his comment about a possible return to the Croatian school."
+          }
+        },
+        {
+          "title": "Roma è qui: Italianisation in Venezia Giulia from the Liberal Era to Fascism, 1918–1938",
+          "url": "https://www.academia.edu/30936990/Roma_%C3%A8_qui_Italianisation_in_Venezia_Giulia_from_the_Liberal_Era_to_Fascism",
+          "by": {
+            "it": "Manus Carlisle",
+            "sl": "Manus Carlisle",
+            "en": "Manus Carlisle"
+          },
+          "date": {
+            "it": "1918–1938 · caso di Gimino, 1922",
+            "sl": "1918–1938 · primer Žminja, 1922",
+            "en": "1918–1938 · Gimino case, 1922"
+          },
+          "detail": {
+            "it": "Tesi universitaria di Manus Carlisle, che cita il fascicolo originale «Gimino - Scuola Croata», busta 130, Archivio di Stato di Trieste; la scansione pubblica della lettera non è stata trovata.",
+            "sl": "Univerzitetno delo Manusa Carlisleja navaja izvirni spis »Gimino - Scuola Croata«, ovoj 130, Državni arhiv v Trstu; javne skenirane kopije pisma nismo našli.",
+            "en": "Manus Carlisle’s university dissertation cites the original “Gimino - Scuola Croata” file, envelope 130, State Archives of Trieste; no public scan of the letter was found."
+          }
+        },
+        {
+          "title": "Regio decreto 1° ottobre 1923, n. 2185 · Ordinamento dei gradi scolastici e dei programmi didattici dell’istruzione elementare",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/1923/10/24/250/sg/pdf#page=7",
+          "by": {
+            "it": "Regno d’Italia · Gazzetta Ufficiale",
+            "sl": "Kraljevina Italija · Gazzetta Ufficiale",
+            "en": "Kingdom of Italy · Official Gazette"
+          },
+          "date": {
+            "it": "1 ottobre 1923 · pubblicato il 24 ottobre 1923",
+            "sl": "1. oktober 1923 · objavljeno 24. oktobra 1923",
+            "en": "1 October 1923 · published 24 October 1923"
+          },
+          "detail": {
+            "it": "Testo ufficiale, in particolare artt. 17 e 24. L’articolo 17 introduce l’italiano per gradi nelle scuole elementari «alloglotte»; l’articolo 24 stabilisce l’esame di italiano. La norma non documenta l’attuazione locale.",
+            "sl": "Uradno besedilo, zlasti 17. in 24. člen. 17. člen postopno uvaja italijanščino v osnovne šole v »drugojezičnih« krajih; 24. člen določa izpit iz italijanščine. Predpis ne dokumentira izvajanja na lokalni ravni.",
+            "en": "Official text, especially Articles 17 and 24. Article 17 phases Italian into elementary schools in “other-language” areas; Article 24 sets an Italian examination. The law does not document local implementation."
+          }
+        },
+        {
+          "title": "Ciril Zlobec",
+          "url": "https://www.resistance-archive.org/downloads/transcripts/ciril-zlobec-sl.pdf#page=1",
+          "by": {
+            "it": "European Resistance Archive · testimonianza video trascritta in sloveno",
+            "sl": "European Resistance Archive · video pričevanje, prepis v slovenščini",
+            "en": "European Resistance Archive · video testimony transcribed in Slovenian"
+          },
+          "date": {
+            "it": "Testimonianza organizzata, trascrizione slovena",
+            "sl": "Organizirano pričevanje, slovenski prepis",
+            "en": "Organized testimony, Slovenian transcript"
+          },
+          "detail": {
+            "it": "Trascrizione pubblica del racconto di Zlobec su scuola, fascismo e dopoguerra. Il suo ricordo va distinto da un registro scolastico contemporaneo.",
+            "sl": "Javni prepis Zlobčeve pripovedi o šoli, fašizmu in povojnem času. Njegov spomin je treba ločiti od sočasne šolske kronike.",
+            "en": "Public transcript of Zlobec’s account of school, Fascism and the postwar period. His recollection is distinct from a contemporary school register."
+          }
+        },
+        {
+          "title": "Ciril Zlobec",
+          "url": "https://www.resistance-archive.org/downloads/transcripts/ciril-zlobec-en.pdf#page=1",
+          "by": {
+            "it": "European Resistance Archive · trascrizione inglese",
+            "sl": "European Resistance Archive · angleški prepis",
+            "en": "European Resistance Archive · English transcript"
+          },
+          "date": {
+            "it": "Versione inglese della testimonianza",
+            "sl": "Angleška različica pričevanja",
+            "en": "English version of the testimony"
+          },
+          "detail": {
+            "it": "La versione inglese diverge da quella slovena sul gesto avvenuto in classe. Le due redazioni sono mantenute visibili, senza scegliere una versione come certa.",
+            "sl": "Angleška različica se glede dogodka v razredu razlikuje od slovenske. Obe besedili sta navedeni, nobeno pa ni predstavljeno kot dokončno.",
+            "en": "The English version differs from the Slovenian one about the classroom incident. Both accounts are retained without treating either as definitive."
+          }
+        },
+        {
+          "title": "Ciril Zlobec, književnik",
+          "url": "https://www.mladina.si/49517/ciril-zlobec-knjizevnik/",
+          "by": {
+            "it": "Mladina · intervista",
+            "sl": "Mladina · intervju",
+            "en": "Mladina · interview"
+          },
+          "date": {
+            "it": "2010",
+            "sl": "2010",
+            "en": "2010"
+          },
+          "detail": {
+            "it": "Intervista indipendente che concorda con la trascrizione slovena sul gesto attribuito al giovane Ciril; non è un documento scolastico del 1931.",
+            "sl": "Neodvisni intervju se glede dejanja, pripisanega mlademu Cirilu, ujema s slovenskim prepisom; ni šolski dokument iz leta 1931.",
+            "en": "Independent interview that agrees with the Slovenian transcript about the act attributed to young Ciril; it is not a school record from 1931."
+          }
+        }
+      ],
+      "people": [
+        "maria-hrzic",
+        "ciril-zlobec"
+      ],
+      "timeline": {
+        "before": "frontierTrial",
+        "sourceUrl": "https://www.academia.edu/30936990/Roma_%C3%A8_qui_Italianisation_in_Venezia_Giulia_from_the_Liberal_Era_to_Fascism",
+        "sortDate": "1922-05-09",
+        "when": {
+          "it": "9 maggio 1922",
+          "sl": "9. maj 1922",
+          "en": "9 May 1922"
+        },
+        "title": {
+          "it": "La lettera su Maria Hrzic e la scuola croata di Gimino",
+          "sl": "Pismo o Mariji Hrzic in hrvaški šoli v Žminju",
+          "en": "The letter on Maria Hrzic and the Croatian school in Gimino / Žminj"
+        },
+        "era": "fascismo",
+        "description": {
+          "it": "Una lettera dell’ufficio scolastico regionale riferisce il licenziamento di Maria Hrzic e il passaggio della scuola croata di Gimino alla gestione della scuola italiana. Il documento precede di alcuni mesi l’arrivo di Mussolini al governo.",
+          "en": "A regional school office letter records Maria Hrzic’s dismissal and the transfer of the Croatian school in Žminj / Gimino to the Italian school administration. It was written several months before Mussolini came to power.",
+          "sl": "Dopis deželnega šolskega urada poroča o odpustitvi Marije Hrzic in o tem, da je upravo hrvaške šole v Žminju prevzela italijanska šola. Nastal je nekaj mesecev pred Mussolinijevim prihodom na oblast."
+        }
+      }
+    },
+    {
+      "id": "scuole-di-guerra-e-minoranza",
+      "placeId": "bergodaz",
+      "years": "1943–1956",
+      "title": {
+        "it": "Scuole di guerra e scuole di minoranza nel dopoguerra",
+        "sl": "Vojne šole in manjšinsko šolstvo po vojni",
+        "en": "Wartime schools and postwar minority education"
+      },
+      "paragraphs": [
+        {
+          "it": "A Brgudac, nel dicembre 1943, il comitato popolare locale nominò maestro il contadino Ivan Brajković. Aveva frequentato da bambino una scuola elementare in croato durante il periodo austriaco; conservava la *Početnica* e la lettura di Vladimir Nazor che aveva usato da alunno. La testimonianza raccolta da Tone Crnobori ricordava anche un abaco improvvisato con pigne. Il corso affrontava lettura, racconto, aritmetica e canti: l’apertura di una scuola non significava disporre di un edificio attrezzato o di docenti formati.",
+          "sl": "V Brgudcu je lokalni narodnoosvobodilni odbor decembra 1943 za učitelja imenoval kmeta Ivana Brajkovića. Kot otrok je obiskoval hrvaško osnovno šolo v avstrijskem obdobju; ohranil je *Početnica* in berilo Vladimirja Nazorja, ki ju je uporabljal kot učenec. V pričevanju, ki ga je zbral Tone Crnobori, je omenjen tudi zasilni abakus iz borovih storžev. Pouk je obsegal branje, pripovedovanje, računstvo in pesmi: odprtje šole še ni pomenilo opremljene stavbe ali usposobljenih učiteljev.",
+          "en": "In Brgudac in December 1943, the local people’s committee appointed farmer Ivan Brajković as teacher. As a child he had attended a Croatian-language elementary school under Austrian rule; he had kept the *Početnica* and a reader by Vladimir Nazor that he used as a pupil. An account collected by Tone Crnobori also recalls an improvised abacus made from pine cones. Lessons covered reading, retelling, arithmetic and songs: opening a school did not mean having a well-equipped building or trained teachers."
+        },
+        {
+          "it": "Lo studio di Ante Cukrov e la storia locale di Brgudac concordano sul dicembre 1943, su Brajković e su 51 alunni, ma *Istrapedia* attribuisce ad altre fonti una data del 1944 e un diverso maestro per la «prima» scuola partigiana. Perciò qui non si assegna un primato: si descrive il caso documentato di Brgudac e si conserva il contrasto tra cronologie.",
+          "sl": "Raziskava Anteja Cukrova in lokalna zgodovina Brgudca se ujemata glede decembra 1943, Brajkovića in 51 učencev; *Istrapedia* pa po drugih virih za »prvo« partizansko šolo navaja leto 1944 in drugega učitelja. Zato ne razglašamo prvenstva, temveč opišemo primer Brgudca in ohranimo razhajanje med datacijami.",
+          "en": "Ante Cukrov’s study and Brgudac’s local history agree that the school opened in December 1943, that Brajković taught there and that it had 51 pupils; *Istrapedia* cites other sources dating the “first” partisan school to 1944 and naming a different teacher. This account does not claim priority: it describes the documented Brgudac case and preserves the disagreement over dates."
+        },
+        {
+          "it": "Nella zona A del territorio giuliano, l’amministrazione militare alleata autorizzò l’apertura delle scuole slovene l’8 ottobre 1945 con circolari specifiche. Uno studio di Miroslava Cencič registra tredici scuole elementari slovene a Trieste con 2.709 alunni e documenta anche dispute tra autorità e consigli dei genitori su iscrizioni e nomine. La ricostruzione di Metka Gombač mostra due amministrazioni con programmi diversi. Sono dati di una zona contesa, non una fotografia uniforme di tutto il dopoguerra.",
+          "sl": "V coni A Julijske krajine je zavezniška vojaška uprava 8. oktobra 1945 s posebnima okrožnicama dovolila odprtje slovenskih šol. Raziskava Miroslave Cencič navaja trinajst slovenskih osnovnih šol v Trstu z 2.709 učenci ter spore med oblastmi in sveti staršev glede vpisov in imenovanj. Metka Gombač opisuje dve upravi z različnimi učnimi načrti. To so podatki za območje pod sporno upravo, ne enoten prikaz vsega povojnega šolstva.",
+          "en": "In Zone A of the Julian March, the Allied Military Government authorized Slovenian schools to open on 8 October 1945 through two circulars. Miroslava Cencič’s study records thirteen Slovenian elementary schools in Trieste with 2,709 pupils and also documents disputes between officials and parents’ councils over enrollment and appointments. Metka Gombač describes two administrations with different curricula. These are findings from a contested zone, not a uniform picture of all postwar schooling."
+        },
+        {
+          "it": "In Istria e a Fiume, le scuole in italiano continuarono invece come scuole di minoranza nella Jugoslavia socialista. Lo studio di Vanni D’Alessio ricostruisce come, nei primi anni Cinquanta, la scelta fosse formalmente disponibile alle famiglie, ma poi l’accesso venisse ristretto agli alunni che si dichiaravano italiani; chiusero inoltre scuole elementari e gli istituti tecnici e professionali italiani di grado superiore. La ricerca mostra una politica mutevole e decisioni familiari anche strategiche: non abbiamo, in questo caso, il fascicolo di una singola iscrizione.",
+          "sl": "V Istri in na Reki so italijanske šole po vojni delovale kot manjšinske šole v socialistični Jugoslaviji. Raziskava Vannija D’Alessia opisuje, da je bila v začetku petdesetih let izbira za družine formalno mogoča, nato pa je bil dostop omejen na učence, ki so se opredelili za Italijane; zaprli so tudi nekatere osnovne šole ter višje italijanske tehniške in poklicne ustanove. Raziskava kaže spreminjajočo se politiko in tudi premišljene družinske odločitve; za ta primer nimamo spisa o vpisu posameznega otroka.",
+          "en": "In Istria and Rijeka, Italian-language schools continued as minority schools in socialist Yugoslavia. Vanni D’Alessio’s study traces how, in the early 1950s, families could formally choose them, but access was later restricted to pupils who declared themselves Italian; some elementary schools and all Italian technical and vocational upper schools also closed. The study describes changing policy and sometimes strategic family decisions; in this case we do not have an individual enrollment file."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Hrvatsko školstvo u Istri 1943. - 1945. II. dio",
+          "url": "https://hrcak.srce.hr/en/file/484185#page=19",
+          "by": {
+            "it": "Ante Cukrov · Anali za povijest odgoja",
+            "sl": "Ante Cukrov · Anali za povijest odgoja",
+            "en": "Ante Cukrov · Anali za povijest odgoja"
+          },
+          "date": {
+            "it": "2005 · vol. 4, n. 4, pp. 51–100",
+            "sl": "2005 · letn. 4, št. 4, str. 51–100",
+            "en": "2005 · vol. 4, no. 4, pp. 51–100"
+          },
+          "detail": {
+            "it": "Seconda parte dello studio sulle scuole croate partigiane e del dopoguerra. Riporta la nomina di Ivan Brajković, i libri e i materiali usati a Brgudac e le testimonianze sui 51 alunni; discute anche carenze di insegnanti e attrezzature.",
+            "sl": "Drugi del raziskave o hrvaških partizanskih in povojnih šolah. Navaja imenovanje Ivana Brajkovića, učbenike in pripomočke v Brgudcu ter pričevanja o 51 učencih; obravnava tudi pomanjkanje učiteljev in opreme.",
+            "en": "Second part of a study of Croatian partisan and postwar schools. It reports Ivan Brajković’s appointment, the books and materials used in Brgudac, and accounts of its 51 pupils; it also discusses shortages of teachers and equipment."
+          }
+        },
+        {
+          "title": "Antifašistička borba",
+          "url": "https://www.brgudac.com/povijest-brgudca/antifasisticka_borba/",
+          "by": {
+            "it": "Božo Jakovljević · testo pubblicato dall’associazione Babucera",
+            "sl": "Božo Jakovljević · besedilo, ki ga je objavilo društvo Babucera",
+            "en": "Božo Jakovljević · text published by the Babucera association"
+          },
+          "date": {
+            "it": "Ricostruzione locale consultata per la cronologia della scuola",
+            "sl": "Lokalna rekonstrukcija, uporabljena za datacijo šole",
+            "en": "Local account consulted for the school chronology"
+          },
+          "detail": {
+            "it": "Concorda con Cukrov sull’apertura della scuola a metà dicembre 1943, su Brajković e sui 51 alunni. Non usa questa convergenza per sciogliere ogni disputa su quale sia stata la prima scuola partigiana.",
+            "sl": "S Cukrovom se ujema glede odprtja šole sredi decembra 1943, Brajkovića in 51 učencev. To ujemanje ne razreši vseh sporov o tem, katera je bila prva partizanska šola.",
+            "en": "Agrees with Cukrov on the school’s mid-December 1943 opening, Brajković and its 51 pupils. This agreement does not settle every dispute over which partisan school was first."
+          }
+        },
+        {
+          "title": "Nacionalno školstvo u Istri",
+          "url": "https://www.istrapedia.hr/en/teme/61/nacionalno-skolstvo-u-istri/",
+          "by": {
+            "it": "Paulo Gregorović · Istrapedia",
+            "sl": "Paulo Gregorović · Istrapedia",
+            "en": "Paulo Gregorović · Istrapedia"
+          },
+          "date": {
+            "it": "Voce di sintesi sul periodo della guerra e del dopoguerra",
+            "sl": "Pregledno geslo o vojnem in povojnem obdobju",
+            "en": "Overview entry on the wartime and postwar period"
+          },
+          "detail": {
+            "it": "Registra una tradizione di fonti che data al 1944 la prima scuola partigiana croata e nomina Dušan Tumpić. È citata per rendere visibile il contrasto con le fonti su Brgudac.",
+            "sl": "Navaja vire, ki prvo hrvaško partizansko šolo datirajo v leto 1944 in omenjajo Dušana Tumpića. Navedena je zaradi razhajanja z viri o Brgudcu.",
+            "en": "Records a source tradition that dates the first Croatian partisan school to 1944 and names Dušan Tumpić. It is included to make the disagreement with accounts of Brgudac visible."
+          }
+        },
+        {
+          "title": "Osnovna šola na Krasu pod Zavezniško vojaško upravo",
+          "url": "https://www.sistory.si/cdn/publikacije/38001-39000/38291/kronika_2015-3-low.pdf#page=275",
+          "by": {
+            "it": "Miroslava Cencič · Kronika",
+            "sl": "Miroslava Cencič · Kronika",
+            "en": "Miroslava Cencič · Kronika"
+          },
+          "date": {
+            "it": "2015 · vol. 63, n. 3, pp. 627–644",
+            "sl": "2015 · letn. 63, št. 3, str. 627–644",
+            "en": "2015 · vol. 63, no. 3, pp. 627–644"
+          },
+          "detail": {
+            "it": "Studio storico sulle scuole del Carso sotto il Governo Militare Alleato. Riporta l’apertura delle scuole slovene l’8 ottobre 1945, dati sulle scuole di Trieste e i conflitti tra amministrazione e consigli dei genitori.",
+            "sl": "Zgodovinska raziskava o šolah na Krasu pod Zavezniško vojaško upravo. Navaja odprtje slovenskih šol 8. oktobra 1945, podatke o tržaških šolah in spore med upravo ter sveti staršev.",
+            "en": "Historical study of Karst schools under the Allied Military Government. It reports the opening of Slovenian schools on 8 October 1945, figures for Trieste schools and disputes between the administration and parents’ councils."
+          }
+        },
+        {
+          "title": "Slovensko šolstvo v coni A Julijske krajine 1945/46",
+          "url": "https://www.dlib.si/listalnik/URN_NBN_SI_DOC-DEG2MIZ7/index.html",
+          "by": {
+            "it": "Metka Gombač · Šolska kronika",
+            "sl": "Metka Gombač · Šolska kronika",
+            "en": "Metka Gombač · Šolska kronika"
+          },
+          "date": {
+            "it": "2006",
+            "sl": "2006",
+            "en": "2006"
+          },
+          "detail": {
+            "it": "Studio sul sistema scolastico sloveno nella zona A nel 1945–46. Distingue le amministrazioni e i programmi e registra le richieste dei consigli dei genitori.",
+            "sl": "Raziskava slovenskega šolstva v coni A v letih 1945/46. Razlikuje med upravama in učnimi načrti ter navaja prošnje svetov staršev.",
+            "en": "Study of Slovenian schooling in Zone A in 1945–46. It distinguishes the administrations and curricula and records requests made by parents’ councils."
+          }
+        },
+        {
+          "title": "Education Policy and the National Question in Socialist Yugoslavia: Italian Language Schools in Istria and Rijeka",
+          "url": "https://hrcak.srce.hr/en/file/275580#page=23",
+          "by": {
+            "it": "Vanni D’Alessio",
+            "sl": "Vanni D’Alessio",
+            "en": "Vanni D’Alessio"
+          },
+          "date": {
+            "it": "2017",
+            "sl": "2017",
+            "en": "2017"
+          },
+          "detail": {
+            "it": "Studio sulle scuole italiane di minoranza in Istria e a Fiume nella Jugoslavia socialista. Analizza le scelte familiari e la restrizione dell’accesso negli anni Cinquanta; il caso istituzionale è distinto dall’italianizzazione fascista.",
+            "sl": "Raziskava italijanskih manjšinskih šol v Istri in na Reki v socialistični Jugoslaviji. Obravnava odločitve družin in omejevanje vpisa v petdesetih letih; institucionalni okvir se razlikuje od fašističnega poitalijančevanja.",
+            "en": "Study of Italian minority schools in Istria and Rijeka under socialist Yugoslavia. It examines family choices and restrictions on access in the 1950s; this institutional context differs from Fascist Italianisation."
+          }
+        }
+      ],
+      "people": [
+        "ivan-brajkovic",
+        "ciril-zlobec"
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "maria-hrzic",
+      "name": "Maria Hrzic",
+      "placeId": "gimino",
+      "otherPlaceIds": [
+        "trieste"
+      ],
+      "era": "fascismo",
+      "when": "1922",
+      "place": {
+        "it": "Gimino, nell’Istria centrale",
+        "sl": "Žminj v osrednji Istri",
+        "en": "Gimino (Žminj), central Istria"
+      },
+      "title": {
+        "it": "Maria Hrzic e la scuola croata di Gimino",
+        "sl": "Maria Hrzic in hrvaška šola v Žminju",
+        "en": "Maria Hrzic and Gimino’s Croatian school"
+      },
+      "intro": {
+        "it": "Di Maria Hrzic resta una traccia in un fascicolo amministrativo del 1922: una lettera che attribuiva il suo licenziamento a «sentimenti filo-slavi» e trasferiva la gestione della scuola croata. Il documento originale non è disponibile in una scansione pubblica; il caso è ricostruibile attraverso la citazione di uno studio storico.",
+        "sl": "O Marii Hrzic se je ohranila sled v upravnem spisu iz leta 1922: pismo, ki je njeno odpustitev pripisalo »slovanskim simpatijam« in upravljanje hrvaške šole predalo drugi ustanovi. Izvirnik ni javno dostopen v digitalizirani obliki; primer poznamo prek navedka v zgodovinski raziskavi.",
+        "en": "The surviving trace of Maria Hrzic is in a 1922 administrative file: a letter that attributed her dismissal to “pro-Slavic sentiments” and transferred management of the Croatian school. The original is not publicly available as a scan; the case is known through a historical study’s quotation."
+      },
+      "headings": [
+        {
+          "it": "Una maestra in un fascicolo amministrativo",
+          "sl": "Učiteljica v upravnem spisu",
+          "en": "A teacher in an administrative file"
+        },
+        {
+          "it": "La frase dell’ufficio",
+          "sl": "Besede urada",
+          "en": "The office’s wording"
+        },
+        {
+          "it": "Che cosa non sappiamo",
+          "sl": "Česa ne vemo",
+          "en": "What remains unknown"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Il 9 maggio 1922 l’Ufficio Scolastico Regionale del Commissariato Generale Civile scrisse sul caso di Gimino. La ricerca che pubblica il riferimento identifica Maria Hrzic come maestra della scuola croata del paese. Non fornisce un suo ritratto biografico più ampio: non si possono aggiungere con sicurezza nascita, formazione o motivi personali.",
+          "sl": "Deželni šolski urad civilnega generalnega komisariata je 9. maja 1922 pisal o primeru v Žminju. Raziskava, ki navaja pismo, identificira Mario Hrzic kot učiteljico tamkajšnje hrvaške šole. Ne ponuja širšega življenjepisa: podatkov o rojstvu, izobrazbi ali osebnih razlogih ne moremo varno dodati.",
+          "en": "On 9 May 1922 the Regional School Office of the General Civil Commissariat wrote about the case in Gimino. The study that cites the letter identifies Maria Hrzic as a teacher at the town’s Croatian school. It does not provide a fuller biography, so her birth, training and personal motives cannot be established here."
+        },
+        {
+          "it": "Secondo il testo citato, l’ufficio definì «filo-slavi» i sentimenti attribuiti a Hrzic, comunicò il licenziamento e trasferì la gestione scolastica alla scuola italiana. Sono parole di un’amministrazione che decideva sul posto di lavoro e sull’istituto; non una descrizione neutrale della maestra. Lo studio riferisce inoltre due incendi dell’edificio croato, ma non mette a disposizione le relative denunce in scansione.",
+          "sl": "Po navedenem besedilu je urad občutke, pripisane Hrzic, označil za »slovanske«, sporočil odpustitev in upravljanje šole prenesel na italijansko šolo. To so besede oblasti, ki je odločala o zaposlitvi in šoli; niso nevtralen opis učiteljice. Raziskava poroča tudi o dveh požigih hrvaškega poslopja, vendar ne objavi prijav v skenirani obliki.",
+          "en": "In the quoted text, the office described Hrzic’s alleged views as “pro-Slavic,” communicated her dismissal and transferred the school’s management to the Italian school. These are the words of an administration deciding on a job and institution, not a neutral description of the teacher. The study also reports two arson attacks on the Croatian schoolhouse but does not publish scanned incident reports."
+        },
+        {
+          "it": "Il caso risale all’occupazione italiana e precede sia il governo di Mussolini sia la riforma scolastica del 1923. Non va quindi presentato come un effetto di quella riforma: mostra invece che la pressione amministrativa sulle scuole croate era già attestata nel 1922. Il fascicolo «Gimino - Scuola Croata», busta 130 dell’Archivio di Stato di Trieste, è noto qui attraverso la citazione pubblicata, non da una verifica diretta dell’originale.",
+          "sl": "Primer sodi v čas italijanske zasedbe, pred Mussolinijevo vlado in pred šolsko reformo leta 1923. Zato ga ne predstavljamo kot posledico te reforme: kaže, da je upravni pritisk na hrvaške šole dokumentiran že leta 1922. Spis »Gimino - Scuola Croata«, ovoj 130 Državnega arhiva v Trstu, poznamo prek objavljenega navedka, ne na podlagi neposrednega pregleda izvirnika.",
+          "en": "The case dates from the Italian occupation, before Mussolini’s government and before the 1923 school reform. It should not be presented as an effect of that reform; it shows that administrative pressure on Croatian schools was already recorded in 1922. The “Gimino - Scuola Croata” file, envelope 130 at the State Archives of Trieste, is known here through a published quotation, not direct examination of the original."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Gimino - Scuola Croata",
+          "sl": "Gimino - Scuola Croata",
+          "en": "Gimino - Scuola Croata"
+        },
+        "body": {
+          "it": "Il riferimento archivistico identifica una lettera del 9 maggio 1922, fascicolo «Gimino - Scuola Croata», busta 130, Archivio di Stato di Trieste. Lo studio cita il licenziamento della maestra Maria Hrzic e il passaggio della gestione alla scuola italiana. Non è stata reperita una riproduzione digitale dell’originale.",
+          "sl": "Arhivska navedba označuje pismo z dne 9. maja 1922, spis »Gimino - Scuola Croata«, ovoj 130, Državni arhiv v Trstu. Raziskava navaja odpustitev učiteljice Marie Hrzic in prenos upravljanja na italijansko šolo. Digitalne reprodukcije izvirnika nismo našli.",
+          "en": "The archival reference identifies a letter dated 9 May 1922, file “Gimino - Scuola Croata,” envelope 130, State Archives of Trieste. The study quotes the dismissal of teacher Maria Hrzic and transfer of management to the Italian school. No digital copy of the original was located."
+        },
+        "sourceUrl": "https://www.academia.edu/30936990/Roma_%C3%A8_qui_Italianisation_in_Venezia_Giulia_from_the_Liberal_Era_to_Fascism"
+      },
+      "sources": [
+        {
+          "title": "Roma è qui: Italianisation in Venezia Giulia from the Liberal Era to Fascism, 1918–1938",
+          "url": "https://www.academia.edu/30936990/Roma_%C3%A8_qui_Italianisation_in_Venezia_Giulia_from_the_Liberal_Era_to_Fascism",
+          "by": {
+            "it": "Manus Carlisle",
+            "sl": "Manus Carlisle",
+            "en": "Manus Carlisle"
+          },
+          "date": {
+            "it": "Caso documentario del 1922",
+            "sl": "Dokumentarni primer iz leta 1922",
+            "en": "Documentary case from 1922"
+          },
+          "detail": {
+            "it": "Tesi universitaria di Manus Carlisle, che cita il fascicolo originale «Gimino - Scuola Croata», busta 130, Archivio di Stato di Trieste; la scansione pubblica della lettera non è stata trovata.",
+            "sl": "Univerzitetno delo Manusa Carlisleja navaja izvirni spis »Gimino - Scuola Croata«, ovoj 130, Državni arhiv v Trstu; javne skenirane kopije pisma nismo našli.",
+            "en": "Manus Carlisle’s university dissertation cites the original “Gimino - Scuola Croata” file, envelope 130, State Archives of Trieste; no public scan of the letter was found."
+          }
+        }
+      ],
+      "useStudyImage": false,
+      "paragraphSources": [
+        [
+          "https://www.academia.edu/30936990/Roma_%C3%A8_qui_Italianisation_in_Venezia_Giulia_from_the_Liberal_Era_to_Fascism"
+        ],
+        [
+          "https://www.academia.edu/30936990/Roma_%C3%A8_qui_Italianisation_in_Venezia_Giulia_from_the_Liberal_Era_to_Fascism"
+        ],
+        [
+          "https://www.academia.edu/30936990/Roma_%C3%A8_qui_Italianisation_in_Venezia_Giulia_from_the_Liberal_Era_to_Fascism"
+        ]
+      ]
+    },
+    {
+      "id": "ciril-zlobec",
+      "name": "Ciril Zlobec",
+      "placeId": "gorizia",
+      "otherPlaceIds": [
+        "trieste",
+        "capodistria"
+      ],
+      "era": "fascismo",
+      "when": "1925–2018",
+      "place": {
+        "it": "Ponikve e Avber sul Carso; Gorizia e Capodistria",
+        "sl": "Ponikve in Avber na Krasu; Gorica in Koper",
+        "en": "Ponikve and Avber on the Karst; Gorizia and Koper"
+      },
+      "title": {
+        "it": "Ciril Zlobec: imparare lo sloveno dopo una scuola italiana",
+        "sl": "Ciril Zlobec: slovenščina po šolanju v italijanščini",
+        "en": "Ciril Zlobec: learning Slovenian after Italian schooling"
+      },
+      "intro": {
+        "it": "Nato a Ponikve nel 1925, Ciril Zlobec frequentò sette anni di scuola elementare in italiano ad Avber. In seguito ricordò il saluto fascista imposto in classe e, dopo la guerra, il desiderio di studiare sloveno perché non aveva frequentato scuole slovene. I suoi racconti sono testimonianze organizzate e pubbliche, non registri scolastici contemporanei.",
+        "sl": "Ciril Zlobec, rojen leta 1925 v Ponikvah, je sedem let obiskoval italijansko osnovno šolo v Avberju. Pozneje se je spominjal vsiljenega fašističnega pozdrava v razredu in povojne želje po učenju slovenščine, ker ni obiskoval slovenskih šol. Njegovi zapisi so javna, organizirano zbrana pričevanja, ne sočasne šolske kronike.",
+        "en": "Born in Ponikve in 1925, Ciril Zlobec spent seven years at an Italian-language elementary school in Avber. He later recalled the Fascist salute imposed in class and his postwar wish to study Slovenian because he had not attended Slovenian schools. His accounts are public, organized testimonies, not contemporary school registers."
+      },
+      "headings": [
+        {
+          "it": "Sette anni ad Avber",
+          "sl": "Sedem let v Avberju",
+          "en": "Seven years in Avber"
+        },
+        {
+          "it": "Un ricordo con due versioni",
+          "sl": "Spomin v dveh različicah",
+          "en": "One memory in two versions"
+        },
+        {
+          "it": "Studiare la lingua mancata",
+          "sl": "Učiti se jezika, ki ga ni bilo v šoli",
+          "en": "Learning the language absent from school"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Il repertorio biografico sloveno registra che Zlobec, nato il 4 luglio 1925 a Ponikve sul Carso, frequentò sette anni di elementari italiane ad Avber. Nel 1938–39 proseguì nel seminario minore di Gorizia e poi a Capodistria. Nel dicembre 1941 fu espulso dopo la confisca e la distruzione di un giornale studentesco sloveno clandestino. Queste tappe sono documentate nella biografia; non abbiamo un registro completo dei suoi voti o delle lingue usate in ciascuna lezione.",
+          "sl": "Slovenski biografski leksikon navaja, da se je Zlobec, rojen 4. julija 1925 v Ponikvah na Krasu, sedem let šolal na italijanski osnovni šoli v Avberju. V letih 1938/39 je nadaljeval v malem semenišču v Gorici, nato v Kopru. Decembra 1941 so ga izključili po zaplembi in uničenju prepovedanega slovenskega dijaškega časopisa. Te postaje so zapisane v biografiji; nimamo popolne evidence njegovih ocen ali učnega jezika pri vsakem predmetu.",
+          "en": "The Slovenian biographical lexicon records that Zlobec, born on 4 July 1925 in Ponikve on the Karst, spent seven years at an Italian elementary school in Avber. In 1938–39 he continued at the minor seminary in Gorizia and then in Koper. In December 1941 he was expelled after authorities confiscated and destroyed an illegal Slovenian student newspaper. The biography documents these stages; we do not have a full record of his grades or the language used in every lesson."
+        },
+        {
+          "it": "Zlobec raccontò che da bambino contestò il saluto romano chiesto dall’insegnante. La versione slovena della testimonianza e l’intervista di *Mladina* del 2010 dicono che colpì lui la maestra; la versione inglese dello stesso archivio dice che fu lei a schiaffeggiarlo. La differenza può dipendere dalla traduzione o dalla trascrizione, ma le fonti disponibili non permettono di stabilirlo. Conserviamo entrambe le versioni senza trasformare il ricordo in un fatto scolastico verificato.",
+          "sl": "Zlobec je pripovedoval, da je kot otrok nasprotoval učiteljičini zahtevi po rimskem pozdravu. Slovenski prepis pričevanja in intervju v reviji *Mladina* iz leta 2010 pravita, da je učiteljico udaril on; angleška različica istega arhiva pravi, da ga je ona klofnila. Razlika je lahko posledica prevoda ali prepisa, vendar tega razpoložljivi viri ne pojasnijo. Obe različici ohranjamo in spomina ne spreminjamo v preverjeno šolsko dejstvo.",
+          "en": "Zlobec said that as a child he objected to his teacher’s demand for the Roman salute. The Slovenian transcript and a 2010 *Mladina* interview say he struck the teacher; the English version of the same archive says she slapped him. The difference may come from translation or transcription, but the available sources do not establish that. Both versions are retained without turning a recollection into a verified school incident."
+        },
+        {
+          "it": "In un’intervista organizzata dall’European Resistance Archive, Zlobec disse che dopo il 1945 voleva studiare sloveno perché non aveva mai frequentato una scuola in sloveno. La biografia ricorda anche che aiutò a organizzare l’istruzione partigiana sul Carso. Sono due esperienze diverse: prima un percorso scolastico in italiano, poi la ricerca della lingua slovena e l’insegnamento durante la guerra. Nessuna delle due, da sola, descrive tutte le scuole della regione.",
+          "sl": "V pričevanju, ki ga je zbral European Resistance Archive, je Zlobec povedal, da se je po letu 1945 želel učiti slovenščine, ker ni nikoli obiskoval slovenske šole. Biografija omenja tudi njegovo pomoč pri organizaciji partizanskega šolstva na Krasu. Gre za dve različni izkušnji: najprej šolanje v italijanščini, nato iskanje slovenskega jezika in poučevanje med vojno. Nobena sama po sebi ne opisuje vseh šol v pokrajini.",
+          "en": "In a testimony organized by the European Resistance Archive, Zlobec said that after 1945 he wanted to study Slovenian because he had never attended a Slovenian-language school. His biography also notes that he helped organize partisan schooling on the Karst. These were different experiences: first schooling in Italian, then seeking Slovenian and teaching during the war. Neither account describes every school in the region."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Ciril Zlobec · testimonianza organizzata",
+          "sl": "Ciril Zlobec · organizirano pričevanje",
+          "en": "Ciril Zlobec · organized testimony"
+        },
+        "body": {
+          "it": "La trascrizione slovena racconta il saluto imposto a scuola, la vita studentesca e il desiderio postbellico di studiare la lingua slovena. La traduzione inglese diverge sulla colluttazione in classe. Per la biografia scolastica, il repertorio *Primorski slovenski biografski leksikon* registra sette anni di elementari italiane ad Avber.",
+          "sl": "Slovenski prepis opisuje vsiljeni pozdrav v šoli, dijaško življenje in povojno željo po učenju slovenščine. Angleški prevod se razlikuje pri opisu dogodka v razredu. Biografski leksikon *Primorski slovenski biografski leksikon* navaja sedem let italijanske osnovne šole v Avberju.",
+          "en": "The Slovenian transcript recalls the imposed school salute, student life and his postwar wish to study Slovenian. The English translation differs in its account of the classroom incident. For his schooling, the *Primorski slovenski biografski leksikon* records seven years at an Italian elementary school in Avber."
+        },
+        "sourceUrl": "https://www.resistance-archive.org/downloads/transcripts/ciril-zlobec-sl.pdf#page=1"
+      },
+      "sources": [
+        {
+          "title": "Ciril Zlobec",
+          "url": "https://www.resistance-archive.org/downloads/transcripts/ciril-zlobec-sl.pdf#page=1",
+          "by": {
+            "it": "European Resistance Archive · testimonianza video trascritta in sloveno",
+            "sl": "European Resistance Archive · video pričevanje, prepis v slovenščini",
+            "en": "European Resistance Archive · video testimony transcribed in Slovenian"
+          },
+          "date": {
+            "it": "Testimonianza organizzata",
+            "sl": "Organizirano pričevanje",
+            "en": "Organized testimony"
+          },
+          "detail": {
+            "it": "Testimonianza pubblica in sloveno sui suoi anni scolastici, la resistenza e la scuola nel dopoguerra.",
+            "sl": "Javno pričevanje v slovenščini o šolanju, odporu in povojnem šolstvu.",
+            "en": "Public Slovenian testimony about his school years, resistance and postwar education."
+          }
+        },
+        {
+          "title": "Ciril Zlobec",
+          "url": "https://www.resistance-archive.org/downloads/transcripts/ciril-zlobec-en.pdf#page=1",
+          "by": {
+            "it": "European Resistance Archive · trascrizione inglese",
+            "sl": "European Resistance Archive · angleški prepis",
+            "en": "European Resistance Archive · English transcript"
+          },
+          "date": {
+            "it": "Versione inglese della testimonianza",
+            "sl": "Angleška različica pričevanja",
+            "en": "English version of the testimony"
+          },
+          "detail": {
+            "it": "La traduzione diverge dalla versione slovena sul gesto avvenuto in classe; il contrasto è riportato nel racconto.",
+            "sl": "Prevod se glede dogodka v razredu razlikuje od slovenske različice; razhajanje je navedeno v pripovedi.",
+            "en": "The translation differs from the Slovenian account about the classroom incident; the discrepancy is noted in the narrative."
+          }
+        },
+        {
+          "title": "Ciril Zlobec, književnik",
+          "url": "https://www.mladina.si/49517/ciril-zlobec-knjizevnik/",
+          "by": {
+            "it": "Mladina · intervista",
+            "sl": "Mladina · intervju",
+            "en": "Mladina · interview"
+          },
+          "date": {
+            "it": "2010",
+            "sl": "2010",
+            "en": "2010"
+          },
+          "detail": {
+            "it": "Intervista indipendente sulla vita e la memoria di Zlobec. Concorda con la trascrizione slovena sull’incidente di scuola, ma non sostituisce una fonte contemporanea.",
+            "sl": "Neodvisni intervju o Zlobčevem življenju in spominih. Glede šolskega dogodka se ujema s slovenskim prepisom, ne nadomešča pa sočasnega vira.",
+            "en": "Independent interview on Zlobec’s life and memories. It agrees with the Slovenian transcript on the school incident but is not a contemporary source."
+          }
+        },
+        {
+          "title": "Primorski slovenski biografski leksikon · 18. zvezek",
+          "url": "https://www.sistory.si/cdn/publikacije/1-1000/274/Primorski_slovenski_biografski_leksikon_18.pdf#page=17",
+          "by": {
+            "it": "Primorski slovenski biografski leksikon",
+            "sl": "Primorski slovenski biografski leksikon",
+            "en": "Primorski slovenski biografski leksikon"
+          },
+          "date": {
+            "it": "Voce biografica · vol. 18",
+            "sl": "Biografsko geslo · 18. zvezek",
+            "en": "Biographical entry · vol. 18"
+          },
+          "detail": {
+            "it": "Biografia indipendente che registra nascita a Ponikve, sette anni di scuola italiana ad Avber, studi a Gorizia e Capodistria e successiva attività scolastica partigiana.",
+            "sl": "Neodvisna biografija navaja rojstvo v Ponikvah, sedem let italijanske šole v Avberju, šolanje v Gorici in Kopru ter poznejše partizansko šolstvo.",
+            "en": "Independent biography recording his birth in Ponikve, seven years at an Italian school in Avber, studies in Gorizia and Koper, and later partisan educational work."
+          }
+        }
+      ],
+      "useStudyImage": false,
+      "paragraphSources": [
+        [
+          "https://www.sistory.si/cdn/publikacije/1-1000/274/Primorski_slovenski_biografski_leksikon_18.pdf#page=17"
+        ],
+        [
+          "https://www.resistance-archive.org/downloads/transcripts/ciril-zlobec-sl.pdf#page=1",
+          "https://www.resistance-archive.org/downloads/transcripts/ciril-zlobec-en.pdf#page=1",
+          "https://www.mladina.si/49517/ciril-zlobec-knjizevnik/"
+        ],
+        [
+          "https://www.resistance-archive.org/downloads/transcripts/ciril-zlobec-sl.pdf#page=1",
+          "https://www.sistory.si/cdn/publikacije/1-1000/274/Primorski_slovenski_biografski_leksikon_18.pdf#page=17"
+        ]
+      ]
+    },
+    {
+      "id": "ivan-brajkovic",
+      "name": "Ivan Brajković",
+      "placeId": "bergodaz",
+      "otherPlaceIds": [],
+      "era": "occupazioni",
+      "when": "Brgudac, dicembre 1943",
+      "place": {
+        "it": "Brgudac, nell’Istria nord-orientale",
+        "sl": "Brgudac v severovzhodni Istri",
+        "en": "Brgudac, northeastern Istria"
+      },
+      "title": {
+        "it": "Ivan Brajković, maestro contadino a Brgudac",
+        "sl": "Ivan Brajković, kmet in učitelj v Brgudcu",
+        "en": "Ivan Brajković, farmer and teacher in Brgudac"
+      },
+      "intro": {
+        "it": "Quando il comitato locale aprì la scuola croata di Brgudac nel dicembre 1943, nominò maestro un contadino che aveva frequentato in croato le elementari sotto l’Austria. Ivan Brajković mise a disposizione i libri conservati da bambino e improvvisò materiali per la classe. Le fonti documentano l’insegnamento in condizioni di guerra, non una scuola già attrezzata o un percorso professionale da maestro.",
+        "sl": "Ko je lokalni odbor decembra 1943 odprl hrvaško šolo v Brgudcu, je za učitelja imenoval kmeta, ki je osnovno šolo v avstrijskem obdobju obiskoval v hrvaščini. Ivan Brajković je prinesel knjige, ki jih je ohranil iz otroštva, in za razred izdelal pripomočke. Viri opisujejo poučevanje v vojnih razmerah, ne opremljene šole ali poklicne učiteljske poti.",
+        "en": "When the local committee opened Brgudac’s Croatian school in December 1943, it appointed a farmer who had attended Croatian-language elementary school under Austria. Ivan Brajković brought in the books he had kept from childhood and improvised classroom materials. The sources document teaching under wartime conditions, not a fully equipped school or a professional teaching career."
+      },
+      "headings": [
+        {
+          "it": "Un contadino scelto come maestro",
+          "sl": "Kmet, imenovan za učitelja",
+          "en": "A farmer appointed as teacher"
+        },
+        {
+          "it": "Libri conservati, abaco di pigne",
+          "sl": "Ohranjene knjige in abakus iz storžev",
+          "en": "Saved books and a pine-cone abacus"
+        },
+        {
+          "it": "Una classe in tempo di guerra",
+          "sl": "Razred v času vojne",
+          "en": "A classroom during wartime"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "A Brgudac il comitato popolare nominò Ivan Brajković maestro nel dicembre 1943. Cukrov riferisce che era un contadino, non un insegnante qualificato, e che da bambino aveva frequentato una scuola elementare in croato nel periodo austriaco. Il suo precedente rapporto con la lingua della scuola emerge così da un dettaglio concreto, non da un ricordo di famiglia conservato per intero.",
+          "sl": "V Brgudcu je narodnoosvobodilni odbor decembra 1943 imenoval Ivana Brajkovića za učitelja. Cukrov navaja, da je bil kmet, ne poklicni učitelj, in da je kot otrok obiskoval hrvaško osnovno šolo v avstrijskem obdobju. Njegov prejšnji stik z učnim jezikom je tako razviden iz konkretnega podatka, ne iz ohranjene celotne družinske pripovedi.",
+          "en": "In Brgudac, the people’s committee appointed Ivan Brajković as teacher in December 1943. Cukrov reports that he was a farmer rather than a trained teacher and had attended a Croatian-language elementary school as a child under Austria. His earlier connection to the school language appears through a specific detail, not through a complete surviving family account."
+        },
+        {
+          "it": "Brajković aveva conservato la *Početnica* e il lettore di Vladimir Nazor del 1913 usati quando era alunno. Secondo il racconto ripreso da Cukrov, costruì un abaco con pigne raccolte sul posto. Gli oggetti permettevano di avviare lettura e aritmetica, ma non colmavano la mancanza di materiale didattico e di formazione: raccontarli come un gesto ingegnoso non deve nascondere la precarietà.",
+          "sl": "Brajković je ohranil *Početnica* in bralno knjigo Vladimirja Nazorja iz leta 1913, ki ju je uporabljal kot učenec. Po pripovedi, ki jo povzema Cukrov, je izdelal abakus iz borovih storžev. Pripomoček je omogočil začetek branja in računanja, ni pa nadomestil pomanjkanja učnih gradiv in usposabljanja; iznajdljivost ne sme zakriti negotovih razmer.",
+          "en": "Brajković had kept the *Početnica* and a 1913 reader by Vladimir Nazor that he had used as a pupil. In the account cited by Cukrov, he made an abacus from pine cones gathered nearby. The tool helped start reading and arithmetic lessons, but could not replace missing teaching materials and training; ingenuity should not obscure the hardship."
+        },
+        {
+          "it": "Una testimonianza raccolta da Tone Crnobori attribuisce alla scuola 51 alunni. Cukrov e la storia locale di Brgudac concordano sulla data di apertura e su Brajković, mentre *Istrapedia* riporta una diversa tradizione sul primato delle scuole partigiane. Non è documentata qui la frequenza individuale di ciascun bambino né la durata esatta del servizio di Brajković: il dato scolastico racconta una comunità in guerra, non una biografia completa.",
+          "sl": "Pričevanje, ki ga je zbral Tone Crnobori, navaja 51 učencev. Cukrov in lokalna zgodovina Brgudca se ujemata glede odprtja in Brajkovića, medtem ko *Istrapedia* navaja drugačno tradicijo o prvenstvu partizanskih šol. Tu niso dokumentirani obisk posameznega otroka ali natančno trajanje Brajkovićevega poučevanja: šolski podatek opisuje skupnost v vojni, ne celotnega življenjepisa.",
+          "en": "An account collected by Tone Crnobori gives the school 51 pupils. Cukrov and the local history of Brgudac agree on the opening date and Brajković, while *Istrapedia* records a different tradition about which partisan school came first. Individual attendance and the exact length of Brajković’s service are not documented here: the school figure describes a community at war, not a complete biography."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Početnica",
+          "sl": "Početnica",
+          "en": "Početnica"
+        },
+        "body": {
+          "it": "Cukrov riferisce che Brajković conservava il sillabario e una lettura di Vladimir Nazor pubblicata nel 1913, libri che aveva usato da bambino e portò nella scuola di Brgudac. La stessa ricostruzione cita un abaco fatto con pigne. Il riferimento proviene da uno studio storico che riprende una testimonianza, non da una fotografia pubblica degli oggetti.",
+          "sl": "Cukrov navaja, da je Brajković ohranil začetnico in bralno knjigo Vladimirja Nazorja iz leta 1913, ki ju je uporabljal kot otrok in prinesel v šolo v Brgudcu. Ista raziskava omenja abakus iz storžev. Podatek izvira iz zgodovinske raziskave, ki povzema pričevanje, ne iz javne fotografije predmetov.",
+          "en": "Cukrov reports that Brajković kept a primer and a 1913 reader by Vladimir Nazor that he had used as a child and brought to the Brgudac school. The same study mentions an abacus made from pine cones. This detail comes from a historical study citing testimony, not from a publicly available photograph of the objects."
+        },
+        "sourceUrl": "https://hrcak.srce.hr/en/file/484185#page=19"
+      },
+      "sources": [
+        {
+          "title": "Hrvatsko školstvo u Istri 1943. - 1945. II. dio",
+          "url": "https://hrcak.srce.hr/en/file/484185#page=19",
+          "by": {
+            "it": "Ante Cukrov · Anali za povijest odgoja",
+            "sl": "Ante Cukrov · Anali za povijest odgoja",
+            "en": "Ante Cukrov · Anali za povijest odgoja"
+          },
+          "date": {
+            "it": "2005 · vol. 4, n. 4, pp. 51–100",
+            "sl": "2005 · letn. 4, št. 4, str. 51–100",
+            "en": "2005 · vol. 4, no. 4, pp. 51–100"
+          },
+          "detail": {
+            "it": "Seconda parte dello studio sulle scuole croate partigiane e del dopoguerra. Riporta la nomina di Ivan Brajković, i libri e i materiali usati a Brgudac e le testimonianze sui 51 alunni; discute anche carenze di insegnanti e attrezzature.",
+            "sl": "Drugi del raziskave o hrvaških partizanskih in povojnih šolah. Navaja imenovanje Ivana Brajkovića, učbenike in pripomočke v Brgudcu ter pričevanja o 51 učencih; obravnava tudi pomanjkanje učiteljev in opreme.",
+            "en": "Second part of a study of Croatian partisan and postwar schools. It reports Ivan Brajković’s appointment, the books and materials used in Brgudac, and accounts of its 51 pupils; it also discusses shortages of teachers and equipment."
+          }
+        },
+        {
+          "title": "Antifašistička borba",
+          "url": "https://www.brgudac.com/povijest-brgudca/antifasisticka_borba/",
+          "by": {
+            "it": "Božo Jakovljević · testo pubblicato dall’associazione Babucera",
+            "sl": "Božo Jakovljević · besedilo, ki ga je objavilo društvo Babucera",
+            "en": "Božo Jakovljević · text published by the Babucera association"
+          },
+          "date": {
+            "it": "Ricostruzione locale",
+            "sl": "Lokalna rekonstrukcija",
+            "en": "Local account"
+          },
+          "detail": {
+            "it": "Conferma apertura a metà dicembre 1943, Brajković come maestro e 51 alunni. La voce non basta a stabilire un primato regionale.",
+            "sl": "Potrjuje odprtje sredi decembra 1943, Brajkovića kot učitelja in 51 učencev. Geslo ne zadošča za ugotovitev regionalnega prvenstva.",
+            "en": "Confirms the mid-December 1943 opening, Brajković as teacher and 51 pupils. The account alone does not establish regional priority."
+          }
+        },
+        {
+          "title": "Nacionalno školstvo u Istri",
+          "url": "https://www.istrapedia.hr/en/teme/61/nacionalno-skolstvo-u-istri/",
+          "by": {
+            "it": "Paulo Gregorović · Istrapedia",
+            "sl": "Paulo Gregorović · Istrapedia",
+            "en": "Paulo Gregorović · Istrapedia"
+          },
+          "date": {
+            "it": "Voce di sintesi consultata per il confronto delle cronologie",
+            "sl": "Pregledno geslo, uporabljeno za primerjavo datacij",
+            "en": "Overview entry consulted to compare chronologies"
+          },
+          "detail": {
+            "it": "Riporta una diversa tradizione sul primato della prima scuola croata partigiana, datata 1944 e associata a Dušan Tumpić.",
+            "sl": "Navaja drugo tradicijo o prvi hrvaški partizanski šoli, datirani v leto 1944 in povezani z Dušanom Tumpićem.",
+            "en": "Records a different tradition about the first Croatian partisan school, dated to 1944 and associated with Dušan Tumpić."
+          }
+        }
+      ],
+      "useStudyImage": false,
+      "paragraphSources": [
+        [
+          "https://hrcak.srce.hr/en/file/484185#page=19",
+          "https://www.brgudac.com/povijest-brgudca/antifasisticka_borba/"
+        ],
+        [
+          "https://hrcak.srce.hr/en/file/484185#page=19"
+        ],
+        [
+          "https://hrcak.srce.hr/en/file/484185#page=19",
+          "https://www.brgudac.com/povijest-brgudca/antifasisticka_borba/",
+          "https://www.istrapedia.hr/en/teme/61/nacionalno-skolstvo-u-istri/"
+        ]
+      ]
+    }
+  ]
+}

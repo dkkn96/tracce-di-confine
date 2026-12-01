@@ -14,16 +14,20 @@
 
   const nameData = window.ATLAS_PLACE_NAMES || {rules:{},labels:{}};
   const literal = word => word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  const alternatives = Object.keys(nameData.rules).sort((a,b)=>b.length-a.length)
-    .map(word=>word.split(" / ").map(literal).join("\\s*/\\s*")).join("|");
-  const namePattern = alternatives && new RegExp(
-    "«[^«»\\n]*»|“[^“”\\n]*”|(?<![\\p{L}\\p{N}_])(?:" + alternatives + ")(?![\\p{L}\\p{N}_])", "gu");
-  function placeNames(value) {
-    if (!namePattern || typeof value !== "string") return value;
-    const label = value.trim();
-    if (Object.hasOwn(nameData.labels,label)) return value.replace(label,()=>nameData.labels[label]);
-    return value.replace(namePattern, match => nameData.rules[match.replace(/\s*\/\s*/gu," / ")] ?? match);
+  function placeFormatter(data) {
+    const alternatives = Object.keys(data.rules).sort((a,b)=>b.length-a.length)
+      .map(word=>word.split(" / ").map(literal).join("\\s*/\\s*")).join("|");
+    const namePattern = alternatives && new RegExp(
+      "«[^«»\\n]*»|“[^“”\\n]*”|(?<![\\p{L}\\p{N}_])(?:" + alternatives + ")(?![\\p{L}\\p{N}_])", "gu");
+    return function format(value) {
+      if (!namePattern || typeof value !== "string") return value;
+      const label = value.trim();
+      if (Object.hasOwn(data.labels,label)) return value.replace(label,()=>data.labels[label]);
+      return value.replace(namePattern, match => data.rules[match.replace(/\s*\/\s*/gu," / ")] ?? match);
+    }
   }
+  const placeNames = placeFormatter(nameData);
+  const originalItalian = nameData.italian ? placeFormatter(nameData.italian) : placeNames;
 
   function t(value, preserveNames=false) {
     if (typeof value !== "string") return value;
@@ -166,7 +170,7 @@
   const searchKey = value => String(value).normalize("NFD").replace(/\p{M}/gu,"").trim().toLowerCase();
   const placeAliases = new Map((nameData.search || []).flatMap(forms=>forms.map(form=>[searchKey(form),forms])));
   const searchForms = query => placeAliases.get(searchKey(query)) || [query];
-  window.atlasEdition = {lang,t,apply,asset,prepareMedia,updateSwitch,searchForms};
+  window.atlasEdition = {lang,t,apply,asset,prepareMedia,updateSwitch,searchForms,originalItalian};
   updateSwitch();
   enableNameSearch();
   window.addEventListener("hashchange",updateSwitch);

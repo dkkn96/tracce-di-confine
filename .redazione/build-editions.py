@@ -95,6 +95,8 @@ def build_table(lang, incoming):
                 for source in item.get('sources',[]): table[norm(source['title'])]=source['title']
                 if 'name' in item: table[item['name']] = item['name']
     walk_strings(read_json(SITE/'edizioni/periodo.json'),table,lang)
+    if (SITE/'video/passaggi.json').is_file():
+        walk_strings(read_json(SITE/'video/passaggi.json'),table,lang)
     table.update(date_labels()[lang])
     for it,en,sl in COPY: table[it]=en if lang=='en' else sl
     if incoming and (incoming/'retired.json').is_file():

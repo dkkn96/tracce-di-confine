@@ -156,6 +156,60 @@ function normalizedFilms(data) {
 }
 
 const { channel, films } = normalizedFilms(catalog);
+const chapterPath = path.join(path.dirname(catalogPath), "passaggi.json");
+let chapterSource = {};
+try {
+  chapterSource = JSON.parse(await readFile(chapterPath, "utf8"));
+} catch (error) {
+  if (error.code !== "ENOENT" || !catalogArg) throw error;
+}
+const indexedFilms = new Map(films.map(film=>[film.id,film]));
+for (const [id, chapters] of Object.entries(chapterSource)) {
+  const film = indexedFilms.get(id);
+  if (!film || !Array.isArray(chapters) || !chapters.length) throw new Error("Unmatched video chapters: " + id);
+  let previous = -1;
+  for (const chapter of chapters) {
+    if (!Number.isInteger(chapter.seconds) || chapter.seconds <= previous || chapter.seconds >= film.seconds)
+      throw new Error("Invalid chapter time for " + film.slug);
+    for (const lang of ["it", "en", "sl"]) requiredText(chapter.title?.[lang], film.slug + " · " + lang);
+    previous = chapter.seconds;
+  }
+  film.chapters = chapters;
+}
+
+function clockTime(seconds) {
+  const hours = Math.floor(seconds/3600);
+  const minutes = Math.floor(seconds/60) % 60;
+  const last = String(seconds % 60).padStart(2, "0");
+  return hours ? `${hours}:${String(minutes).padStart(2, "0")}:${last}` : `${minutes}:${last}`;
+}
+
+function chapterList(film, forIndex=false) {
+  return `<ol class="film-chapter-list">${film.chapters.map(({seconds,title}) => {
+    const time = clockTime(seconds);
+    const href = forIndex ? film.slug + "/index.html?t=" + seconds + "#passaggio-" + seconds :
+      "https://www.youtube.com/watch?v=" + film.id + "&t=" + seconds + "s";
+    const attrs = forIndex ? "" : ` id="passaggio-${seconds}"`;
+    const action = forIndex ? "" : ` data-play-from="${seconds}"`;
+    return `<li${attrs} data-film-moment><a href="${escapeHtml(href)}"${action}><time datetime="PT${seconds}S">${time}</time><span>${escapeHtml(title.it)}</span></a></li>`;
+  }).join("")}</ol>`;
+}
+
+function chapterIndex() {
+  const indexed = films.filter(film=>film.chapters);
+  if (!indexed.length) return "";
+  const groups = indexed.map(film=>`<section class="film-moment-group" data-moment-group><h3>${escapeHtml(film.title)}</h3>${chapterList(film,true)}</section>`).join("");
+  return `<details class="film-moment-index" id="passaggi"><summary>Indice dei passaggi video</summary>
+    <div class="film-moment-content"><div data-moment-search hidden><label for="moment-query">Cerca per tema, persona o luogo</label><input id="moment-query" type="search" autocomplete="off"><p role="status" aria-live="polite"></p></div>
+    <div class="film-moment-groups">${groups}</div></div></details>`;
+}
+
+function articleChapters(film) {
+  if (!film.chapters) return "";
+  return `<section class="film-chapters" aria-labelledby="chapters-heading"><h2 id="chapters-heading">Passaggi del filmato</h2>
+    ${chapterList(film)}<p class="player-note">I minuti indicano l’inizio dei passaggi nella registrazione. I titoli redazionali si basano sui sottotitoli automatici italiani.</p></section>`;
+}
+
 
 function pageHeader({ article }) {
   const root = article ? "../../index.html" : "../index.html";
@@ -242,7 +296,7 @@ function catalogDocument() {
   <main id="contenuto" class="wrap video-page" tabindex="-1">
     <nav class="video-crumbs" aria-label="Percorso"><a href="../index.html#inizio">Atlante storico</a><span aria-hidden="true">/</span><span aria-current="page">Videoteca</span></nav>
     <header class="video-opening"><h1>Videoteca del confine orientale</h1><p class="video-lead">${intro}</p></header>
-    <section class="catalog-content" aria-label="Filmati della videoteca">${content}${convegno}</section>
+    <section class="catalog-content" aria-label="Filmati della videoteca">${chapterIndex()}${content}${convegno}</section>
   </main>
 ${pageFooter({ article: false })}
 </body>
@@ -269,7 +323,10 @@ function articleDocument(film) {
     <nav class="video-crumbs" aria-label="Percorso"><a href="../../index.html#inizio">Atlante storico</a><span aria-hidden="true">/</span><a href="../index.html">Videoteca</a><span aria-hidden="true">/</span><span aria-current="page">${escapeHtml(film.title)}</span></nav>
     <article>
       <header class="film-opening"><h1>${escapeHtml(film.title)}</h1><p class="film-lead">${escapeHtml(film.summary)}</p>${filmMetadata(film)}<p class="film-credit">Crediti: ${escapeHtml(film.credit)}</p></header>
-      <section class="film-viewing" aria-labelledby="film-viewing-heading"><h2 id="film-viewing-heading">Guarda il filmato</h2><div class="film-player-frame" data-player-frame>${thumbnail(film, "../anteprima.svg")}<button class="player-start" type="button" data-youtube-player data-video-id="${film.id}" data-title="${escapeHtml(playerTitle)}" hidden>Riproduci qui il filmato</button></div><p class="player-note">Il player si carica solo quando scegli di riprodurre il filmato. <a href="${watchUrl}">Guarda il video originale su YouTube</a>.</p></section>
+      <div class="film-playback">
+        <section class="film-viewing" aria-labelledby="film-viewing-heading"><h2 id="film-viewing-heading">Guarda il filmato</h2><div class="film-player-frame" data-player-frame>${thumbnail(film, "../anteprima.svg")}<button class="player-start" type="button" data-youtube-player data-video-id="${film.id}" data-title="${escapeHtml(playerTitle)}" hidden>Riproduci qui il filmato</button></div><p class="player-note">Il player si carica solo quando scegli di riprodurre il filmato. <a data-watch-original href="${watchUrl}">Guarda il video originale su YouTube</a>.</p></section>
+        ${articleChapters(film)}
+      </div>
       <section class="film-context" aria-labelledby="film-context-heading"><h2 id="film-context-heading">Per leggere il filmato</h2><p>${escapeHtml(film.context)}</p><p class="channel-line">Pubblicato sul canale <a href="${escapeHtml(channel.url)}">${escapeHtml(channel.name)}</a>.</p></section>
       ${related}${references}
     </article>

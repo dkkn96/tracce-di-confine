@@ -1,0 +1,709 @@
+{
+  "id": "voci-istriane",
+  "title": {
+    "it": "Scrivere e ascoltare l’istroromeno",
+    "en": "Writing and hearing Istro-Romanian",
+    "sl": "Istroromunščina v zapisu in zvoku"
+  },
+  "intro": {
+    "it": "Un padre racconta, i figli trascrivono. Un maestro porta la lingua di casa in tipografia. A Seiane, anni dopo, una donna legge ad alta voce la storia che un suo parente aveva raccontato nel 1927. Dai quaderni di famiglia alle registrazioni del Queens, ogni documento conserva una voce diversa.",
+    "en": "A father tells stories for his sons to write down. A teacher brings his home language into print. Years later, a woman from Žejane reads aloud a story her relative told in 1927. From family notebooks to recordings made in Queens, each source preserves a different voice.",
+    "sl": "Oče pripoveduje, sinova zapisujeta. Učitelj odnese domači jezik v tiskarno. Veliko pozneje ženska iz Žejan glasno prebere zgodbo, ki jo je njen sorodnik pripovedoval leta 1927. Od družinskih zvezkov do posnetkov v Queensu vsak dokument ohranja drug glas."
+  },
+  "image": {
+    "src": "assets/istroromeno-calindaru-1905.webp",
+    "width": 846,
+    "height": 1240,
+    "title": {
+      "it": "Il calendario di Susgnevizza, 1905",
+      "en": "The calendar from Šušnjevica, 1905",
+      "sl": "Koledar iz Šušnjevice, 1905"
+    },
+    "alt": {
+      "it": "Frontespizio in bianco e nero. Sotto il titolo del calendario si leggono i nomi di Glavina e Diculescu, l’anno e la tipografia di Bucarest.",
+      "en": "Black-and-white title page with Glavina and Diculescu’s names, date and Bucharest printer below the calendar’s title.",
+      "sl": "Črno-bela naslovnica koledarja z imenoma Glavine in Diculescuja, letnico in podatki o tiskarju iz Bukarešte."
+    },
+    "credit": {
+      "it": "Frontespizio dell’edizione di Bucarest, tipografia Gutenberg di Joseph Göbl, 1905. Riproduzione integrale da Wikimedia Commons.",
+      "en": "Title page of the Bucharest edition, printed by Joseph Göbl’s Gutenberg press in 1905. Complete page from Wikimedia Commons.",
+      "sl": "Naslovnica izdaje iz leta 1905, natisnjene v Gutenbergovi tiskarni Josepha Göbla v Bukarešti. Celotna stran iz Wikimedijine zbirke."
+    },
+    "creator": "Andrei Glavina · Constantin Diculescu",
+    "url": "https://commons.wikimedia.org/wiki/File:Title_page_Calindaru_lu_rumeri_din_Istrie_1905.png",
+    "license": "Public Domain Mark 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "forPeople": [
+      "andrei-glavina"
+    ],
+    "catalogue": {
+      "id": "calindaru-1905",
+      "topic": "Giornali e libri",
+      "date": "1905",
+      "originalTitle": "Calindaru lu rumeri din Istrie. Anu 1905",
+      "by": "Andrei Glavina · Constantin Diculescu",
+      "title": {
+        "it": "Il calendario di Susgnevizza, 1905",
+        "en": "The calendar from Šušnjevica, 1905",
+        "sl": "Koledar iz Šušnjevice, 1905"
+      },
+      "note": {
+        "it": "Il titolo, i due autori e la città di stampa sono visibili sulla stessa pagina.",
+        "en": "The title, both authors and the city of publication are visible on one page.",
+        "sl": "Na isti strani so razvidni naslov, oba avtorja in mesto izdaje."
+      },
+      "rights": {
+        "it": "Frontespizio del 1905 in pubblico dominio. La pagina digitale è stata convertita in WebP, senza tagli.",
+        "en": "The 1905 title page is in the public domain. The digital page was converted to WebP without cropping.",
+        "sl": "Naslovnica iz leta 1905 je v javni domeni. Digitalna stran je v celoti pretvorjena v obliko WebP."
+      },
+      "license": "Public Domain Mark 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "chapters": [
+    {
+      "id": "fogli-di-famiglia",
+      "placeId": "fiume",
+      "years": "1904–1906",
+      "title": {
+        "it": "Chi scrive quando la storia la racconta il padre?",
+        "en": "Who wrote down the father’s stories?",
+        "sl": "Kdo je zapisal očetove zgodbe?"
+      },
+      "paragraphs": [
+        {
+          "it": "A Vienna Alois Belulovici, studente di lettere originario dell’Istria, imparò dal linguista Sextil Pușcariu alcuni segni per trascrivere i suoni. Dopo le vacanze di Natale del 1904 riportò un fascio di fogli. A questi si aggiunsero i testi raccolti dal fratello Iosif, che frequentava il liceo a Fiume. Nella prefazione il linguista precisa chi aveva fornito le parole e chi le aveva scritte.",
+          "en": "In Vienna, Alois Belulovici, a literature student from Istria, learnt phonetic notation from the linguist Sextil Pușcariu. After the Christmas holidays of 1904 he brought back a bundle of manuscripts. His brother Iosif, a secondary-school pupil in Fiume, contributed a second collection. In his preface the linguist identified both the speakers and those who wrote down their words.",
+          "sl": "Istrski študent Alois Belulovici se je na Dunaju pri jezikoslovcu Sextilu Pușcariuju učil, kako zapisovati glasove. Po božičnih praznikih leta 1904 se je vrnil s svežnjem rokopisov. Besedila je prispeval tudi njegov brat Iosif, dijak na Reki. Jezikoslovec je v predgovoru navedel, kdo je pripovedoval in kdo je besede zapisoval."
+        },
+        {
+          "it": "Il padre dei due giovani si chiamava a sua volta Iosif e lavorava come inserviente in una banca di Fiume. Quasi tutti i racconti provenivano da lui. Per il quarto testo Pușcariu indica invece un marinaio di cognome Glavina, pure di Susgnevizza. Un cognome ricorrente nel paese è una traccia troppo debole per identificarlo con il maestro Andrei Glavina.",
+          "en": "The brothers’ father, also called Iosif, worked as an attendant in a bank in Fiume. He supplied nearly all the tales. For text number four, Pușcariu identified a sailor surnamed Glavina, likewise from Šušnjevica. A shared surname in the village would be too little evidence to identify him with the teacher Andrei Glavina.",
+          "sl": "Očetu bratov je bilo prav tako ime Iosif in na Reki je delal kot sluga v banki. Povedal je skoraj vse zgodbe. Za četrto besedilo je Pușcariu kot pripovedovalca navedel mornarja s priimkom Glavina, prav tako iz Šušnjevice. Zgolj priimek v isti vasi ne zadošča, da bi ga enačili z učiteljem Andrejem Glavino."
+        },
+        {
+          "it": "I primi cinque testi del volume hanno una traduzione romena, il sesto una italiana. Un lettore che apre il libro in punti diversi incontra dunque dispositivi di lettura differenti. Le indicazioni dell’editore permettono di ricostruire il passaggio dalla voce del padre al quaderno dei figli, poi alla pagina stampata.",
+          "en": "The first five texts have Romanian translations and the sixth an Italian one. Readers entering the volume at different points therefore receive different kinds of help. The editor’s notes let us follow the words from the father’s voice through his sons’ notebooks to the printed page.",
+          "sl": "Prvih pet besedil spremlja romunski prevod, šesto pa italijanski. Bralec je tako na različnih straneh dobil različno jezikovno pomoč. Iz urednikovih pojasnil lahko sledimo poti očetovih besed od ustnega pripovedovanja prek zapiskov sinov do tiska."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Studii istroromâne. I. Texte, prefață, pp. 118–119",
+          "url": "https://ebib.inst-puscariu.ro/bibliotecadigitala/operasextilpuscariu/pdf/ISP-Studii-istroromane-vol1-Puscariu-1906.pdf#page=6",
+          "by": "Sextil Pușcariu · Academia Română",
+          "date": "1906",
+          "detail": {
+            "it": "Nella prefazione l’autore identifica i raccoglitori, i narratori e i criteri di trascrizione.",
+            "en": "The preface names the collectors and storytellers and describes the transcription.",
+            "sl": "Avtor v predgovoru predstavi zapisovalce, pripovedovalce in pravila za zapis glasov."
+          }
+        },
+        {
+          "title": "Old Slavonic Influences in Istro-Romanian · Revue des études sud-est européennes, XXXII, 1–2, pp. 89–101",
+          "url": "https://revista.acadsudest.ro/Arhiv%C4%83/Revista%201994/RESEE%201994%2C%201-2.pdf#page=91",
+          "by": "Elena Scărlătoiu · Institutul de Studii Sud-Est Europene",
+          "date": "1994",
+          "detail": {
+            "it": "Ricostruzione delle raccolte novecentesche. Il passo sui due fratelli e sui quaranta testi è a pagina 96 della rivista.",
+            "en": "The survey traces the twentieth-century collections. The two brothers and forty texts appear on the journal’s printed page 96.",
+            "sl": "Pregled zbirk iz dvajsetega stoletja. O bratih in štiridesetih besedilih govori natisnjena stran 96."
+          }
+        }
+      ],
+      "people": [
+        "alois-e-iosif-belulovici"
+      ]
+    },
+    {
+      "id": "calendario-e-scuola",
+      "placeId": "susgnevizza",
+      "years": "1905–1925",
+      "title": {
+        "it": "Un calendario per chi parlava istroromeno",
+        "en": "A calendar for Istro-Romanian speakers",
+        "sl": "Koledar za govorce istroromunščine"
+      },
+      "paragraphs": [
+        {
+          "it": "A Bucarest nel 1905 uscì un calendario illustrato curato da Andrei Glavina e Constantin Diculescu. Fra le pagine del libro c’erano anche racconti popolari. Il titolo, i due nomi e l’indirizzo della tipografia si possono leggere sul frontespizio riprodotto qui. Il maestro di un paese istriano era riuscito a portare la lingua di casa nella bottega di uno stampatore romeno.",
+          "en": "In 1905 a Bucharest printer published an illustrated calendar prepared by Andrei Glavina and Constantin Diculescu. Its pages included folk tales. The title, the names of the two authors and the printer’s address can be read on the title page reproduced here. A teacher from an Istrian village had brought the language of home to a Romanian print shop.",
+          "sl": "Leta 1905 je v Bukarešti izšel ilustriran koledar, ki sta ga pripravila Andrej Glavina in Constantin Diculescu. Vseboval je tudi ljudske pripovedi. Na tukaj objavljeni naslovnici so razvidni naslov, obe imeni in naslov tiskarne. Učitelju iz istrske vasi je uspelo jezik domačega okolja prinesti do romunskega tiskarja."
+        },
+        {
+          "it": "Nel dopoguerra Glavina insegnò nella scuola di Susgnevizza. Le ricostruzioni accademiche divergono sulla data di avvio. Il progetto ISTROX di Oxford indica il 1921 e distingue l’italiano e il romeno usati nell’insegnamento dalla parlata familiare degli alunni, che entrò anch’essa in aula. Un contributo sloveno pubblicato nel 2022 fa risalire l’esperienza al 1919. Entrambi ne collocano la conclusione nel 1925.",
+          "en": "After the war Glavina taught at the school in Šušnjevica. Academic accounts differ on its starting date. Oxford’s ISTROX project gives 1921 and distinguishes Italian and Romanian as languages of instruction from the pupils’ home speech, which was also used in class. A Slovenian study published in 2022 dates the initiative to 1919. Both place its end in 1925.",
+          "sl": "Po vojni je Glavina poučeval na šoli v Šušnjevici. Akademski prikazi različno datirajo njen začetek. Oxfordski projekt ISTROX navaja leto 1921 ter razlikuje med italijanščino in romunščino kot učnima jezikoma in domačim govorom učencev, ki so ga uporabljali tudi v razredu. Slovenski prispevek iz leta 2022 postavlja začetek v leto 1919. Oba kot leto prenehanja navajata 1925."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Calindaru lu rumeri din Istrie. Anu 1905",
+          "url": "https://commons.wikimedia.org/wiki/File:Title_page_Calindaru_lu_rumeri_din_Istrie_1905.png",
+          "by": "Andrei Glavina e Constantin Diculescu · Gutenberg, Joseph Göbl",
+          "date": "1905",
+          "detail": {
+            "it": "Il frontespizio conserva i nomi degli autori, la città di stampa e l’anno. La riproduzione digitale è contrassegnata come pubblico dominio.",
+            "en": "The title page names both authors, the printer’s city and the year. Its digital reproduction is marked public domain.",
+            "sl": "Naslovnica navaja oba avtorja, kraj tiska in letnico. Digitalna reprodukcija je v javni domeni."
+          }
+        },
+        {
+          "title": "Glavina, Andrej",
+          "url": "https://www.istrapedia.hr/en/natuknice/1662/glavina-andrej",
+          "by": "Istrapedia · Istarska županija",
+          "date": "",
+          "detail": {
+            "it": "Voce biografica croata sull’insegnante, il calendario e il comune di Valdarsa.",
+            "en": "Croatian biographical entry on the teacher, the calendar and the municipality of Valdarsa.",
+            "sl": "Hrvaško biografsko geslo o učitelju, koledarju in občini Valdarsa."
+          }
+        },
+        {
+          "title": "Istro-Romanian Language: žejånski and vlåški",
+          "url": "https://istrox.ling-phil.ox.ac.uk/istro-romanian-language-zejanski-and-vlaski",
+          "by": "ISTROX · University of Oxford",
+          "date": "",
+          "detail": {
+            "it": "Il progetto di Oxford descrive la scuola di Glavina, le due comunità di parlanti e le attività linguistiche dei primi anni Duemila.",
+            "en": "The Oxford project describes Glavina’s school, the two speech communities and more recent language groups.",
+            "sl": "Oxfordski projekt opisuje Glavinovo šolo, obe govorni skupnosti in novejše dejavnosti za otroke."
+          }
+        },
+        {
+          "title": "Zbliževanja in odmiki. Medkulturni stiki v slovanskih jezikih in literaturah, str. 73",
+          "url": "https://zdsds.si/wp-content/uploads/2023/09/philoslavica_book_2022_v1.pdf#page=74",
+          "by": "Zveza društev Slavistično društvo Slovenije",
+          "date": "2022",
+          "detail": {
+            "it": "Il contributo sloveno riproduce un brano della lettera aperta di Glavina del 1906 e propone per la scuola la cronologia 1919–1925.",
+            "en": "The Slovenian contribution cites Glavina’s open letter of 1906 and dates the school to 1919–1925.",
+            "sl": "Prispevek navaja odlomek iz Glavinovega odprtega pisma iz leta 1906 in obstoj šole umešča v leta 1919–1925."
+          }
+        }
+      ],
+      "people": [
+        "andrei-glavina"
+      ],
+      "timeline": {
+        "before": "isonzoFront",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Title_page_Calindaru_lu_rumeri_din_Istrie_1905.png",
+        "sortDate": "1905",
+        "when": {
+          "it": "1905",
+          "sl": "1905",
+          "en": "1905"
+        },
+        "title": {
+          "it": "Esce Calindaru lu rumeri din Istrie",
+          "sl": "Izide Calindaru lu rumeri din Istrie",
+          "en": "Calindaru lu rumeri din Istrie is published"
+        },
+        "era": "impero",
+        "description": {
+          "it": "Sul frontespizio del calendario in istroromeno si leggono i nomi di Andrei Glavina e Constantin Diculescu e l’anno di edizione. Il calendario portava sulla pagina una lingua parlata nei paesi dell’Istria.",
+          "en": "The title page of this Istro-Romanian calendar gives the year of publication and names Andrei Glavina and Constantin Diculescu. It put into print a language spoken in Istrian villages.",
+          "sl": "Na naslovnici istroromunskega koledarja so natisnjeni leto izida ter imeni Andreija Glavine in Constantina Diculescuja. Koledar je v tisk prinesel jezik, ki so ga govorili v istrskih vaseh."
+        }
+      }
+    },
+    {
+      "id": "due-voci-per-un-racconto",
+      "placeId": "seiane",
+      "years": "1927–1967",
+      "title": {
+        "it": "Una capra scomparsa e una cornamusa",
+        "en": "A missing goat and a bagpipe",
+        "sl": "Izgubljena koza in dude"
+      },
+      "paragraphs": [
+        {
+          "it": "L’8 settembre 1927 Mate Doričić lu Martinina raccontò a Leca Morariu, a Seiane, come un ragazzo nascosto sotto il letto dei genitori fosse riuscito a ritrovare una capra. La scheda sonora del progetto comunitario nomina entrambi e indica una terza persona, Ivanka (Sonja) Doričić-Bačić. È una parente del narratore. La voce che si ascolta è la sua lettura del testo raccolto allora.",
+          "en": "On 8 September 1927 in Žejane, Mate Doričić lu Martinina told Leca Morariu how a boy hiding under his parents’ bed managed to find a missing goat. The community project’s audio catalogue names them both and a third person, Ivanka (Sonja) Doričić-Bačić. A relative of the storyteller, she is the reader heard on the recording.",
+          "sl": "V Žejanah je Mate Doričić lu Martinina 8. septembra 1927 Leci Morariu povedal zgodbo o dečku, ki se je skril pod posteljo staršev in našel izgubljeno kozo. Zvočni katalog skupnosti poleg njiju imenuje Ivanko (Sonjo) Doričić-Bačić. Na posnetku besedilo iz tistega časa bere ona, pripovedovalčeva sorodnica."
+        },
+        {
+          "it": "Un anno dopo il musicista Mate Peloza descrisse allo stesso raccoglitore le sue fole, le cornamuse. Ricordava di aver imparato a suonare al pascolo e di suonare anche mentre produceva carbone. Oggi il suo pronipote Mauro Doričić legge quella descrizione. Una testimonianza sul lavoro e sulla musica passa così attraverso due mestieri del suono, suonare e leggere ad alta voce.",
+          "en": "A year later the musician Mate Peloza described his bagpipe, or fole, to the same collector. He remembered learning to play while tending sheep and playing while making charcoal. Today it is his great-grandson Mauro Doričić who reads that account. The sound archive thus connects musical practice, work and the later act of reading aloud.",
+          "sl": "Leto pozneje je glasbenik Mate Peloza istemu zapisovalcu opisal svoje dude, imenovane fole. Nanje se je naučil igrati med pašo, igral je tudi pri kuhanju oglja. Danes opis bere njegov pravnuk Mauro Doričić. V arhivu se tako stikajo glasba, delo in poznejše glasno branje."
+        },
+        {
+          "it": "La raccolta conserva anche un passaggio da madre a figlia. Negli anni Sessanta Marija Gržić raccontò ad August Kovačec una storia su un castagno. La voce che oggi la legge è quella di sua figlia, Marija Vrzić. Chi confronta le registrazioni può annotare separatamente il narratore, il raccoglitore, la pubblicazione e il lettore di ciascun testo.",
+          "en": "There is also a mother–daughter pair. In the 1960s Marija Gržić told August Kovačec a tale about a chestnut tree. The reader on the recording is her daughter, Marija Vrzić. Comparing the recordings means identifying the teller, the collector, the published text and the reader for each item.",
+          "sl": "Zbirka ohranja tudi povezavo med materjo in hčerjo. V šestdesetih letih je Marija Gržić Augustu Kovačcu povedala zgodbo o kostanju. Na posnetku jo bere njena hči Marija Vrzić. Pri primerjavi posnetkov si lahko za vsako besedilo posebej izpišemo pripovedovalca, zapisovalca, tiskano izdajo in bralca."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Stories from the past",
+          "url": "https://www.vlaski-zejanski.com/en/price-iz-proslosti",
+          "by": "Očuvanje vlaškog i žejanskog jezika",
+          "date": "",
+          "detail": {
+            "it": "Le schede distinguono chi raccontò la storia, chi la mise per iscritto e chi oggi la legge. Si può passare al testo e all’audio originale del progetto.",
+            "en": "Each entry distinguishes the storyteller, transcriber and present-day reader. The project provides text and audio.",
+            "sl": "Pri vsakem besedilu so ločeno navedeni oseba, ki je zgodbo povedala, zapisovalec in današnji bralec. Na voljo sta besedilo in zvok."
+          }
+        },
+        {
+          "title": "Cum ăs folele? – What is a Bagpipe Like?",
+          "url": "https://www.vlaski-zejanski.com/en/price-iz-proslost-audio/cum-s-folele-what-is-a-bagpipe-like-6",
+          "by": "Očuvanje vlaškog i žejanskog jezika",
+          "date": "",
+          "detail": {
+            "it": "La pagina affianca la lettura del pronipote del musicista e la traduzione della descrizione dello strumento.",
+            "en": "The page presents the musician’s great-grandson reading his account, alongside a translation of the instrument description.",
+            "sl": "Na strani sta posnetek glasbenikovega pravnuka, ki bere opis glasbila, in prevod."
+          }
+        },
+        {
+          "title": "Žejane",
+          "url": "https://www.istrapedia.hr/hr/natuknice/3193/zejane",
+          "by": "Istrapedia · Istarska županija",
+          "date": "",
+          "detail": {
+            "it": "La scheda distingue il paese della Ciceria dall’area più meridionale in cui si parla il vlaški.",
+            "en": "The entry locates the northern Ćićarija village, distinct from the southern Vlaški-speaking area.",
+            "sl": "Geslo umešča vas na Čičarijo, ločeno od južnega območja govorcev vlaškega jezika."
+          }
+        }
+      ],
+      "people": [
+        "mate-doricic"
+      ]
+    },
+    {
+      "id": "astoria-e-il-corpus",
+      "placeId": "susgnevizza",
+      "years": "2005–2015",
+      "title": {
+        "it": "Un archivio che comincia nel Queens",
+        "en": "An archive that began in Queens",
+        "sl": "Arhiv, ki se je začel v Queensu"
+      },
+      "paragraphs": [
+        {
+          "it": "Nel 2005 il progetto per la conservazione del vlaški e dello žejanski fu presentato all’Istria Sports Club di Astoria, a New York. C’erano più di cento persone fra parlanti istriani e familiari. Dal 2007 collaborarono anche le comunità in Croazia con il museo etnografico istriano e l’associazione Tragovi. La geografia dell’archivio segue quella dell’emigrazione.",
+          "en": "In 2005 the project to preserve Vlaški and Žejanski was presented at the Istria Sports Club in Astoria, New York. More than a hundred Istrian speakers and relatives attended. In 2007 communities in Croatia joined through the Ethnographic Museum of Istria and the Traces Association. The geography of the archive follows the geography of migration.",
+          "sl": "Projekt ohranjanja vlaškega in žejanskega jezika so leta 2005 predstavili v društvu Istria Sports Club v newyorški Astorii. Prišlo je več kot sto istrskih govorcev in družinskih članov. Leta 2007 so se prek Etnografskega muzeja Istre in društva Tragovi vključile skupnosti na Hrvaškem. Razporeditev arhivskega gradiva tako sledi potem izseljevanja."
+        },
+        {
+          "it": "Nel 2015 l’Università di Fiume descrisse il lavoro su registrazioni sonore e video raccolte in Istria e a New York. Prevedeva trascrizioni annotate e traduzioni in croato e inglese. A Susgnevizza e nei paesi vicini i parlanti chiamano la lingua vlaški, a Seiane žejanski. Cercare solo “istroromeno” in un catalogo fa perdere materiali archiviati con i nomi usati dalle famiglie.",
+          "en": "In 2015 the University of Rijeka described its work on audio and video collected in Istria and New York. The project planned annotated transcriptions and translations into Croatian and English. Speakers use the name Vlaški in and around Šušnjevica and Žejanski in Žejane. Searching a catalogue only for “Istro-Romanian” can miss material filed under the names families use.",
+          "sl": "Univerza na Reki je leta 2015 predstavila delo z zvočnim in video gradivom, zbranim v Istri in New Yorku. Predvideli so jezikovno označene prepise ter prevode v hrvaščino in angleščino. V Šušnjevici in okoliških vaseh govorci uporabljajo poimenovanje vlaški, v Žejanah žejanski. Če v katalogu iščemo samo izraz »istroromunščina«, lahko spregledamo gradivo, vpisano pod domačima imenoma."
+        }
+      ],
+      "sources": [
+        {
+          "title": "About this project",
+          "url": "https://www.vlaski-zejanski.com/en/o-projektu",
+          "by": "Očuvanje vlaškog i žejanskog jezika",
+          "date": "2005–2007",
+          "detail": {
+            "it": "Il gruppo racconta l’incontro ad Astoria e la collaborazione con l’associazione Tragovi e il museo etnografico istriano.",
+            "en": "The group describes the meeting in Astoria and its collaboration with the Traces Association and the Ethnographic Museum of Istria.",
+            "sl": "Skupina opisuje srečanje v Astorii in sodelovanje z društvom Tragovi ter Etnografskim muzejem Istre."
+          }
+        },
+        {
+          "title": "Dokumentiranje vlaškog/žejanskog jezika (ruo)",
+          "url": "https://cji.uniri.hr/hr/dokumentiranje-vlaskogzejanskog-jezika-ruo/",
+          "by": "Centar za jezična istraživanja · Sveučilište u Rijeci",
+          "date": "2015",
+          "detail": {
+            "it": "La presentazione universitaria distingue registrazioni, testi trascritti e traduzioni progettate per il corpus.",
+            "en": "The university describes recorded speech, transcribed texts and planned translations in the corpus.",
+            "sl": "Univerza predstavlja posnetke govora, prepise besedil in načrtovane prevode za korpus."
+          }
+        },
+        {
+          "title": "Istro-Romanian Language: žejånski and vlåški",
+          "url": "https://istrox.ling-phil.ox.ac.uk/istro-romanian-language-zejanski-and-vlaski",
+          "by": "ISTROX · University of Oxford",
+          "date": "",
+          "detail": {
+            "it": "Il progetto di Oxford descrive la scuola di Glavina, le due comunità di parlanti e le attività linguistiche dei primi anni Duemila.",
+            "en": "The Oxford project describes Glavina’s school, the two speech communities and more recent language groups.",
+            "sl": "Oxfordski projekt opisuje Glavinovo šolo, obe govorni skupnosti in novejše dejavnosti za otroke."
+          }
+        }
+      ],
+      "people": []
+    }
+  ],
+  "people": [
+    {
+      "id": "alois-e-iosif-belulovici",
+      "name": "Alois e Iosif Belulovici",
+      "placeId": "fiume",
+      "otherPlaceIds": [
+        "susgnevizza"
+      ],
+      "era": "impero",
+      "when": "1904–1906",
+      "place": {
+        "it": "Fiume, Susgnevizza e Vienna",
+        "en": "Rijeka / Fiume, Šušnjevica and Vienna",
+        "sl": "Reka, Šušnjevica in Dunaj"
+      },
+      "title": {
+        "it": "Due fratelli mettono per iscritto i racconti del padre",
+        "en": "Two brothers wrote down their father’s stories",
+        "sl": "Brata sta zapisala očetove zgodbe"
+      },
+      "intro": {
+        "it": "Mentre uno studiava a Vienna e l’altro a Fiume, Alois e Iosif raccolsero testi nella parlata di Susgnevizza. La prefazione al libro del 1906 conserva anche il nome di chi li aveva raccontati.",
+        "en": "While one studied in Vienna and the other in Fiume, Alois and Iosif collected texts in the speech of Šušnjevica. The 1906 preface also preserves the name of the person who told them.",
+        "sl": "Alois je študiral na Dunaju, njegov brat Iosif pa je bil dijak na Reki. Zbirala sta besedila v govoru Šušnjevice. Predgovor knjige iz leta 1906 ohranja tudi ime pripovedovalca."
+      },
+      "headings": [
+        {
+          "it": "Imparare a trascrivere",
+          "en": "Learning to transcribe",
+          "sl": "Učenje zapisovanja"
+        },
+        {
+          "it": "Tre persone, due nomi",
+          "en": "Three people, two names",
+          "sl": "Tri osebe, dve imeni"
+        },
+        {
+          "it": "Una pagina per più lettori",
+          "en": "A page for different readers",
+          "sl": "Stran za različne bralce"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "All’università di Vienna Alois seguì lezioni private da Sextil Pușcariu. Per annotare la parlata di casa occorrevano segni capaci di distinguere suoni che la grafia abituale lasciava incerti. Dopo il Natale del 1904 Alois portò al linguista il lavoro svolto durante il ritorno a casa.",
+          "en": "At the University of Vienna Alois took private lessons with Sextil Pușcariu. To record the sounds of his home speech, he needed signs that conventional spelling did not readily provide. After Christmas 1904 he brought the linguist the work he had done on his visit home.",
+          "sl": "Na dunajski univerzi je Alois hodil na zasebne ure k Sextilu Pușcariuju. Za zapis domačega govora je potreboval znamenja, s katerimi je lahko razlikoval glasove, ki jih navadni pravopis težko prikaže. Po božiču leta 1904 je jezikoslovcu prinesel zapiske, nastale med obiskom doma."
+        },
+        {
+          "it": "Anche suo fratello Iosif, studente liceale a Fiume, mise per iscritto dei racconti. Il padre, omonimo del ragazzo e dipendente di una banca, era la fonte orale della maggior parte della raccolta. Leggendo la sola copertina, che dà risalto ai collaboratori scientifici, si perderebbe il contributo di quest’uomo.",
+          "en": "His brother Iosif, then at secondary school in Fiume, also wrote down tales. Their father, a bank employee with the same first name as the younger brother, told most of them. A reader consulting only the title page, where scientific collaborators are prominent, would miss his contribution.",
+          "sl": "Tudi mlajši brat Iosif, dijak na Reki, je zapisoval zgodbe. Večino jih je pripovedoval njun oče, bančni uslužbenec z istim imenom kakor mlajši sin. Če bi prebrali le naslovnico s seznamom znanstvenih sodelavcev, bi njegov prispevek spregledali."
+        },
+        {
+          "it": "Nel volume del 1906 al testo istroromeno si affiancano, per alcuni racconti, versioni romene e una versione italiana. Si può seguire una stessa frase sulla pagina e riconoscere tre decisioni diverse: come la famiglia la ricordò, come il raccoglitore ne annotò i suoni e come l’editore scelse di tradurla. Solo le ultime due operazioni hanno lasciato un testo da confrontare.",
+          "en": "In the 1906 volume some Istro-Romanian texts are accompanied by Romanian translations and one by an Italian version. Reading across a page reveals successive decisions about remembering, notating and translating the story. The written evidence lets us compare the transcriber’s and editor’s choices.",
+          "sl": "V knjigi iz leta 1906 nekatere istroromunske zapise spremljajo romunski prevodi, enega pa italijanski. Na isti strani lahko sledimo odločitvam pri pomnjenju, zapisovanju in prevajanju zgodbe. Pisno gradivo omogoča primerjavo med zapisovalčevimi in urednikovimi izbirami."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Studii istroromâne. I. Texte, prefață, pp. 118–119",
+          "url": "https://ebib.inst-puscariu.ro/bibliotecadigitala/operasextilpuscariu/pdf/ISP-Studii-istroromane-vol1-Puscariu-1906.pdf#page=6",
+          "by": "Sextil Pușcariu · Academia Română",
+          "date": "1906",
+          "detail": {
+            "it": "Nella prefazione l’autore identifica i raccoglitori, i narratori e i criteri di trascrizione.",
+            "en": "The preface names the collectors and storytellers and describes the transcription.",
+            "sl": "Avtor v predgovoru predstavi zapisovalce, pripovedovalce in pravila za zapis glasov."
+          }
+        },
+        {
+          "title": "Old Slavonic Influences in Istro-Romanian · Revue des études sud-est européennes, XXXII, 1–2, pp. 89–101",
+          "url": "https://revista.acadsudest.ro/Arhiv%C4%83/Revista%201994/RESEE%201994%2C%201-2.pdf#page=91",
+          "by": "Elena Scărlătoiu · Institutul de Studii Sud-Est Europene",
+          "date": "1994",
+          "detail": {
+            "it": "Ricostruzione delle raccolte novecentesche. Il passo sui due fratelli e sui quaranta testi è a pagina 96 della rivista.",
+            "en": "The survey traces the twentieth-century collections. The two brothers and forty texts appear on the journal’s printed page 96.",
+            "sl": "Pregled zbirk iz dvajsetega stoletja. O bratih in štiridesetih besedilih govori natisnjena stran 96."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://ebib.inst-puscariu.ro/bibliotecadigitala/operasextilpuscariu/pdf/ISP-Studii-istroromane-vol1-Puscariu-1906.pdf#page=6"
+        ],
+        [
+          "https://ebib.inst-puscariu.ro/bibliotecadigitala/operasextilpuscariu/pdf/ISP-Studii-istroromane-vol1-Puscariu-1906.pdf#page=6",
+          "https://revista.acadsudest.ro/Arhiv%C4%83/Revista%201994/RESEE%201994%2C%201-2.pdf#page=91"
+        ],
+        [
+          "https://ebib.inst-puscariu.ro/bibliotecadigitala/operasextilpuscariu/pdf/ISP-Studii-istroromane-vol1-Puscariu-1906.pdf#page=6"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "Il padre e il figlio omonimi",
+          "en": "Father and son with the same name",
+          "sl": "Oče in sin z istim imenom"
+        },
+        "body": {
+          "it": "La pagina 118 qualifica l’uno come liceale e l’altro come inserviente. Questi due dettagli impediscono di attribuire a una sola persona il racconto e la sua trascrizione.",
+          "en": "On printed page 118 one Iosif is a pupil and the other a bank attendant. These details tell us who supplied a story and who wrote it down.",
+          "sl": "Na natisnjeni strani 118 je eden od obeh Iosifov dijak, drugi bančni sluga. Podatka pomagata razlikovati pripovedovalca od zapisovalca."
+        },
+        "sourceUrl": "https://ebib.inst-puscariu.ro/bibliotecadigitala/operasextilpuscariu/pdf/ISP-Studii-istroromane-vol1-Puscariu-1906.pdf#page=6"
+      }
+    },
+    {
+      "id": "andrei-glavina",
+      "name": "Andrei Glavina",
+      "placeId": "susgnevizza",
+      "otherPlaceIds": [
+        "pola"
+      ],
+      "era": "impero",
+      "when": "1881–1925",
+      "place": {
+        "it": "Susgnevizza, Bucarest e Pola",
+        "en": "Šušnjevica, Bucharest and Pula",
+        "sl": "Šušnjevica, Bukarešta in Pulj"
+      },
+      "title": {
+        "it": "Dalla tipografia di Bucarest alla scuola del paese",
+        "en": "From a Bucharest print shop to the village school",
+        "sl": "Od bukareške tiskarne do vaške šole"
+      },
+      "intro": {
+        "it": "Il nome di Andrei Glavina si legge su un calendario del 1905 e nei documenti sulla scuola del suo paese istriano. Fra i due episodi cambiò anche lo Stato che governava l’Istria.",
+        "en": "Andrei Glavina appears on a 1905 calendar and in accounts of the school in his Istrian village. Between these episodes, the state governing Istria changed.",
+        "sl": "Ime Andreja Glavine najdemo na koledarju iz leta 1905 in v zapisih o šoli v njegovi rojstni istrski vasi. Med tema dogodkoma se je zamenjala tudi državna oblast v Istri."
+      },
+      "headings": [
+        {
+          "it": "Susgnevizza e la pagina stampata",
+          "en": "Šušnjevica in print",
+          "sl": "Šušnjevica v tisku"
+        },
+        {
+          "it": "Per quali alunni?",
+          "en": "Who attended the school?",
+          "sl": "Komu je bila šola namenjena?"
+        },
+        {
+          "it": "Le due date della scuola",
+          "en": "Two dates for the school",
+          "sl": "Dve letnici za šolo"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Glavina nacque il 30 novembre 1881 a Susgnevizza. Nel 1905 figurava insieme a Constantin Diculescu sul frontespizio di un calendario che riuniva anche racconti popolari. La pagina fa vedere come gli autori scrivevano il nome della propria lingua e come lo stampatore indicava luogo e data dell’edizione.",
+          "en": "Glavina was born in Šušnjevica on 30 November 1881. In 1905 his name appeared with Constantin Diculescu’s on a calendar that included folk tales. Its title page shows the authors’ own spelling and how the printer recorded the place and year of publication.",
+          "sl": "Glavina se je rodil 30. novembra 1881 v Šušnjevici. Leta 1905 je bil s Constantinom Diculescujem naveden na naslovnici koledarja z ljudskimi pripovedmi. Stran ohranja zapis, ki sta ga uporabljala avtorja, ter podatka tiskarja o kraju in letu izdaje."
+        },
+        {
+          "it": "Già in una lettera aperta del 1906 Glavina discuteva la richiesta di scuole nella lingua delle famiglie. Dopo la Grande guerra la scuola di Susgnevizza accolse ragazzi che a casa parlavano vlaški. Oxford descrive l’uso in aula dell’italiano e del romeno con un ruolo anche per la parlata locale. Il progetto di aprire un’analoga scuola a Seiane rimase sulla carta.",
+          "en": "In an open letter in 1906 Glavina discussed demands for schooling in the families’ language. After the First World War the school in Šušnjevica admitted children who spoke Vlaški at home. The Oxford project describes Italian and Romanian instruction with a role for local speech. A similar school proposed for Žejane never opened.",
+          "sl": "Glavina je v odprtem pismu že leta 1906 razpravljal o zahtevah po šoli v jeziku družin. Po prvi svetovni vojni so v šolo v Šušnjevici prihajali otroci, ki so doma govorili vlaško. Oxfordski projekt opisuje pouk v italijanščini in romunščini, v katerega so vključili tudi domači govor. Načrt za podobno šolo v Žejanah ni zaživel."
+        },
+        {
+          "it": "Il 1919 compare nello studio sloveno e il 1921 nella ricostruzione di Oxford. Le fonti qui raccolte lasciano aperto quale momento dell’avvio ciascun autore abbia datato. Nel 1922 Glavina divenne capo del nuovo comune di Valdarsa. Morì a Pola il 9 febbraio 1925, lo stesso anno in cui la scuola cessò l’attività.",
+          "en": "The Slovenian study gives 1919 and the Oxford account 1921. The sources assembled here do not specify which stage of the school’s beginnings each author dated. In 1922 Glavina became head of the new municipality of Valdarsa. He died in Pula on 9 February 1925, the year the school closed.",
+          "sl": "Slovenska študija navaja 1919, oxfordski prikaz pa 1921. Iz zbranih virov ni razvidno, katero stopnjo nastanka šole je datiral posamezen avtor. Leta 1922 je Glavina prevzel vodenje nove občine Valdarsa. Umrl je 9. februarja 1925 v Pulju, v letu prenehanja delovanja šole."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Calindaru lu rumeri din Istrie. Anu 1905",
+          "url": "https://commons.wikimedia.org/wiki/File:Title_page_Calindaru_lu_rumeri_din_Istrie_1905.png",
+          "by": "Andrei Glavina e Constantin Diculescu · Gutenberg, Joseph Göbl",
+          "date": "1905",
+          "detail": {
+            "it": "Il frontespizio conserva i nomi degli autori, la città di stampa e l’anno. La riproduzione digitale è contrassegnata come pubblico dominio.",
+            "en": "The title page names both authors, the printer’s city and the year. Its digital reproduction is marked public domain.",
+            "sl": "Naslovnica navaja oba avtorja, kraj tiska in letnico. Digitalna reprodukcija je v javni domeni."
+          }
+        },
+        {
+          "title": "Istra. Kalendar godišnjica 2011",
+          "url": "https://vizz.gkc-pula.hr/media/filer_public/82/8f/828f64b7-5789-4b39-9141-25e711a9ed0d/istra_kalendar_godisnjica_2011.pdf#page=16",
+          "by": "Gradska knjižnica i čitaonica Pula",
+          "date": "2011",
+          "detail": {
+            "it": "Il calendario della biblioteca registra la nascita a Susgnevizza e la morte a Pola.",
+            "en": "The library calendar records the birth in Šušnjevica and death in Pula.",
+            "sl": "Knjižnični koledar beleži rojstvo v Šušnjevici in smrt v Pulju."
+          }
+        },
+        {
+          "title": "Glavina, Andrej",
+          "url": "https://www.istrapedia.hr/en/natuknice/1662/glavina-andrej",
+          "by": "Istrapedia · Istarska županija",
+          "date": "",
+          "detail": {
+            "it": "Voce biografica croata sull’insegnante, il calendario e il comune di Valdarsa.",
+            "en": "Croatian biographical entry on the teacher, the calendar and the municipality of Valdarsa.",
+            "sl": "Hrvaško biografsko geslo o učitelju, koledarju in občini Valdarsa."
+          }
+        },
+        {
+          "title": "Istro-Romanian Language: žejånski and vlåški",
+          "url": "https://istrox.ling-phil.ox.ac.uk/istro-romanian-language-zejanski-and-vlaski",
+          "by": "ISTROX · University of Oxford",
+          "date": "",
+          "detail": {
+            "it": "Il progetto di Oxford descrive la scuola di Glavina, le due comunità di parlanti e le attività linguistiche dei primi anni Duemila.",
+            "en": "The Oxford project describes Glavina’s school, the two speech communities and more recent language groups.",
+            "sl": "Oxfordski projekt opisuje Glavinovo šolo, obe govorni skupnosti in novejše dejavnosti za otroke."
+          }
+        },
+        {
+          "title": "Zbliževanja in odmiki. Medkulturni stiki v slovanskih jezikih in literaturah, str. 73",
+          "url": "https://zdsds.si/wp-content/uploads/2023/09/philoslavica_book_2022_v1.pdf#page=74",
+          "by": "Zveza društev Slavistično društvo Slovenije",
+          "date": "2022",
+          "detail": {
+            "it": "Il contributo sloveno riproduce un brano della lettera aperta di Glavina del 1906 e propone per la scuola la cronologia 1919–1925.",
+            "en": "The Slovenian contribution cites Glavina’s open letter of 1906 and dates the school to 1919–1925.",
+            "sl": "Prispevek navaja odlomek iz Glavinovega odprtega pisma iz leta 1906 in obstoj šole umešča v leta 1919–1925."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://commons.wikimedia.org/wiki/File:Title_page_Calindaru_lu_rumeri_din_Istrie_1905.png",
+          "https://vizz.gkc-pula.hr/media/filer_public/82/8f/828f64b7-5789-4b39-9141-25e711a9ed0d/istra_kalendar_godisnjica_2011.pdf#page=16",
+          "https://www.istrapedia.hr/en/natuknice/1662/glavina-andrej"
+        ],
+        [
+          "https://istrox.ling-phil.ox.ac.uk/istro-romanian-language-zejanski-and-vlaski",
+          "https://zdsds.si/wp-content/uploads/2023/09/philoslavica_book_2022_v1.pdf#page=74"
+        ],
+        [
+          "https://istrox.ling-phil.ox.ac.uk/istro-romanian-language-zejanski-and-vlaski",
+          "https://zdsds.si/wp-content/uploads/2023/09/philoslavica_book_2022_v1.pdf#page=74",
+          "https://www.istrapedia.hr/en/natuknice/1662/glavina-andrej",
+          "https://vizz.gkc-pula.hr/media/filer_public/82/8f/828f64b7-5789-4b39-9141-25e711a9ed0d/istra_kalendar_godisnjica_2011.pdf#page=16"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "Un nome in tre cataloghi",
+          "en": "One name in three catalogues",
+          "sl": "Eno ime v treh katalogih"
+        },
+        "body": {
+          "it": "Sul frontespizio compare Andrei. Nei repertori croati si trova anche Andrej e nei testi italiani Andrea. Le varianti portano alla stessa persona quando coincidono paese, opera e date.",
+          "en": "The title page gives Andrei. Croatian reference works also use Andrej, and Italian accounts use Andrea. The village, the publication and the dates identify the same person.",
+          "sl": "Na naslovnici piše Andrei. V hrvaških priročnikih najdemo tudi Andrej, v italijanskih besedilih pa Andrea. Kraj, delo in letnice potrjujejo, da gre za isto osebo."
+        },
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Title_page_Calindaru_lu_rumeri_din_Istrie_1905.png"
+      }
+    },
+    {
+      "id": "mate-doricic",
+      "name": "Mate Doričić lu Martinina",
+      "placeId": "seiane",
+      "otherPlaceIds": [],
+      "era": "fascismo",
+      "when": "1927",
+      "place": {
+        "it": "Seiane",
+        "en": "Žejane / Seiane",
+        "sl": "Žejane"
+      },
+      "title": {
+        "it": "Il narratore di Seiane e la voce di una parente",
+        "en": "The Žejane storyteller and his relative’s voice",
+        "sl": "Žejanski pripovedovalec in glas njegove sorodnice"
+      },
+      "intro": {
+        "it": "Un catalogo conserva il giorno in cui Mate raccontò una storia a Leca Morariu. Molti anni dopo una sua parente ha dato di nuovo voce a quelle parole.",
+        "en": "A catalogue records the day Mate told a story to Leca Morariu. Many years later a relative gave the written words a voice again.",
+        "sl": "Katalog ohranja datum, ko je Mate Leci Morariu povedal zgodbo. Veliko pozneje je zapisanim besedam znova dala glas njegova sorodnica."
+      },
+      "headings": [
+        {
+          "it": "Un incontro datato",
+          "en": "A dated encounter",
+          "sl": "Srečanje z znanim datumom"
+        },
+        {
+          "it": "Chi parla nella registrazione",
+          "en": "Whose voice is on the recording?",
+          "sl": "Čigav glas poslušamo?"
+        },
+        {
+          "it": "Confrontare due schede",
+          "en": "Comparing two entries",
+          "sl": "Primerjava dveh zapisov"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "L’8 settembre 1927 Mate raccontò una storia nel suo paese della Ciceria. Nel racconto un ragazzo, nascosto sotto un letto, trova il modo di recuperare una capra. Il raccoglitore Leca Morariu pubblicò il testo nella raccolta Lu fraţi noştri. L’archivio della comunità conserva il nome esteso del narratore, Mate Doričić lu Martinina.",
+          "en": "On 8 September 1927 Mate told a story in his village in Ćićarija. A boy hiding under a bed finds a way to recover a missing goat. The collector, Leca Morariu, published the text in Lu fraţi noştri. The community archive records the storyteller’s fuller name, Mate Doričić lu Martinina.",
+          "sl": "Mate je 8. septembra 1927 pripovedoval v domači vasi v Čičariji. V njegovi zgodbi deček, skrit pod posteljo, najde način, da dobi nazaj izgubljeno kozo. Zapisovalec Leca Morariu je besedilo objavil v zbirki Lu fraţi noştri. Arhiv skupnosti ohranja pripovedovalčevo daljše ime, Mate Doričić lu Martinina."
+        },
+        {
+          "it": "La voce che il progetto mette a disposizione dei lettori è di Ivanka (Sonja) Doričić-Bačić. La scheda la indica come parente di Mate. Chi riascolta il racconto sente una parlante che legge una versione fissata anni prima. Per la cadenza e la pronuncia il documento testimonia direttamente la lettrice.",
+          "en": "The recording is voiced by Ivanka (Sonja) Doričić-Bačić, identified in the catalogue as a relative of Mate. We hear a speaker reading words written down many years earlier. The recording gives direct evidence of the reader’s own pronunciation and rhythm.",
+          "sl": "Besedilo na posnetku bere Ivanka (Sonja) Doričić-Bačić, ki jo katalog predstavi kot Matejevo sorodnico. Slišimo govorko, ki bere besede, zapisane mnogo let prej. Njena izgovorjava in ritem sta tisto, o čemer posnetek neposredno priča."
+        },
+        {
+          "it": "Il catalogo presenta anche un uomo chiamato Mate Doričić che, nei primi anni Trenta, raccontò a Traian Cantemir la disavventura di un contadino al ristorante. Lì manca l’indicazione “lu Martinina”. Le due schede consentono di confrontare luoghi, editori e lettori, ma da sole non stabiliscono che i due narratori fossero la stessa persona.",
+          "en": "The catalogue also names a Mate Doričić who told Traian Cantemir about a peasant’s misadventure in a restaurant in the early 1930s. That entry omits “lu Martinina”. We can compare places, editors and readers, but the two entries alone cannot establish that the narrators were one person.",
+          "sl": "Katalog navaja tudi pripovedovalca z imenom Mate Doričić, ki je na začetku tridesetih let Traianu Cantemirju povedal zgodbo o kmetovi prigodi v restavraciji. V tem zapisu manjka oznaka »lu Martinina«. Primerjamo lahko kraje, urednike in bralce, iz teh dveh zapisov pa še ni mogoče zanesljivo ugotoviti, ali gre za istega pripovedovalca."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Stories from the past",
+          "url": "https://www.vlaski-zejanski.com/en/price-iz-proslosti",
+          "by": "Očuvanje vlaškog i žejanskog jezika",
+          "date": "",
+          "detail": {
+            "it": "Le schede distinguono chi raccontò la storia, chi la mise per iscritto e chi oggi la legge. Si può passare al testo e all’audio originale del progetto.",
+            "en": "Each entry distinguishes the storyteller, transcriber and present-day reader. The project provides text and audio.",
+            "sl": "Pri vsakem besedilu so ločeno navedeni oseba, ki je zgodbo povedala, zapisovalec in današnji bralec. Na voljo sta besedilo in zvok."
+          }
+        },
+        {
+          "title": "Žejane",
+          "url": "https://www.istrapedia.hr/hr/natuknice/3193/zejane",
+          "by": "Istrapedia · Istarska županija",
+          "date": "",
+          "detail": {
+            "it": "La scheda distingue il paese della Ciceria dall’area più meridionale in cui si parla il vlaški.",
+            "en": "The entry locates the northern Ćićarija village, distinct from the southern Vlaški-speaking area.",
+            "sl": "Geslo umešča vas na Čičarijo, ločeno od južnega območja govorcev vlaškega jezika."
+          }
+        },
+        {
+          "title": "About this project",
+          "url": "https://www.vlaski-zejanski.com/en/o-projektu",
+          "by": "Očuvanje vlaškog i žejanskog jezika",
+          "date": "2005–2007",
+          "detail": {
+            "it": "Il gruppo racconta l’incontro ad Astoria e la collaborazione con l’associazione Tragovi e il museo etnografico istriano.",
+            "en": "The group describes the meeting in Astoria and its collaboration with the Traces Association and the Ethnographic Museum of Istria.",
+            "sl": "Skupina opisuje srečanje v Astorii in sodelovanje z društvom Tragovi ter Etnografskim muzejem Istre."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.vlaski-zejanski.com/en/price-iz-proslosti",
+          "https://www.istrapedia.hr/hr/natuknice/3193/zejane"
+        ],
+        [
+          "https://www.vlaski-zejanski.com/en/price-iz-proslosti",
+          "https://www.vlaski-zejanski.com/en/o-projektu"
+        ],
+        [
+          "https://www.vlaski-zejanski.com/en/price-iz-proslosti"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "La voce e la data",
+          "en": "Voice and date",
+          "sl": "Glas in datum"
+        },
+        "body": {
+          "it": "Ascoltando l’audio del progetto, tieni accanto i tre nomi della scheda e la data del 1927. È la data della narrazione raccolta da Morariu. La registrazione è una lettura successiva.",
+          "en": "Read the three names and the 1927 date alongside the project’s audio. The date belongs to the telling Morariu collected. The recording preserves a later reading.",
+          "sl": "Pri poslušanju imejte pred seboj tri imena in letnico 1927. Ta pomeni čas pripovedovanja, ki ga je zapisal Morariu. Posnetek ohranja poznejše branje."
+        },
+        "sourceUrl": "https://www.vlaski-zejanski.com/en/price-iz-proslosti"
+      }
+    }
+  ]
+}

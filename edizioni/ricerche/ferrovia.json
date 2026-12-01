@@ -1,0 +1,923 @@
+{
+  "id": "ferrovia",
+  "title": {
+    "it": "La ferrovia verso Trieste. Cantieri, orari e lavoro sulla Meridionale",
+    "sl": "Železnica do Trsta. Gradbišča, vozni redi in delo na Južni železnici",
+    "en": "The Railway to Trieste. Construction, timetables and work on the Southern line"
+  },
+  "intro": {
+    "it": "Il collegamento Vienna–Trieste si costruì per lotti e passò attraverso più amministrazioni. Il memoriale del 1857 attribuisce a Carl Ghega la direzione del tracciamento, ma elenca le imprese dei singoli cantieri. Anni dopo, i giornali dei ferrovieri parlano di case, paghe e indennità: nel 1908 i dipendenti della ferrovia statale a Trieste inviarono richieste al ministero; nel 1913 il personale della Ferrovia Meridionale riferì di aver ottenuto quasi tutte le sue. Una notizia del 1919 riguarda invece lo sciopero generale, in un diverso assetto politico e ferroviario. Le fonti conservano pochi nomi di manovali, ma permettono di seguire ingegneri, organizzatori e richieste del personale.",
+    "sl": "Proga Dunaj–Trst je bila zgrajena po odsekih in je prešla pod več uprav. Spominski zapis iz leta 1857 pripisuje Carlu Ghegi vodstvo trasiranja, hkrati pa navaja izvajalce posameznih gradbišč. Pozneje železničarski časniki pišejo o stanovanjih, plačah in dodatkih: leta 1908 so uslužbenci državne železnice v Trstu poslali zahteve ministrstvu; leta 1913 pa je osebje Južne železnice poročalo, da je doseglo skoraj vse svoje zahteve. Novica iz leta 1919 opisuje splošno stavko v drugem političnem in železniškem okviru. Viri ohranjajo malo imen fizičnih delavcev, omogočajo pa spremljanje inženirjev, organizatorjev in zahtev zaposlenih.",
+    "en": "The Vienna–Trieste connection was built in sections and passed through several administrations. The 1857 commemorative booklet credits Carl Ghega with directing the route survey but lists separate contractors for the construction sections. Later railway workers’ papers discuss housing, pay and allowances: in 1908, state railway employees in Trieste sent demands to the ministry; in 1913, Southern Railway staff reported that they had won almost all of theirs. A 1919 report concerns a general strike under a different political and railway system. The sources preserve few names of manual workers, but they let us trace engineers, organisers and workers’ demands."
+  },
+  "chapters": [
+    {
+      "id": "traccia-e-cantieri",
+      "placeId": "trieste",
+      "years": "1850–1857",
+      "title": {
+        "it": "Una linea, molti cantieri",
+        "sl": "Ena proga, mnoga gradbišča",
+        "en": "One line, many construction sites"
+      },
+      "paragraphs": [
+        {
+          "it": "La tratta conclusiva fra Lubiana e Trieste venne aperta nell’estate del 1857; la città celebrò l’inaugurazione il 27 luglio. Un album pubblicato a Trieste nello stesso anno si intitola Am Tage der Eröffnung der Eisenbahn von Wien nach Triest. Il memoriale coevo usa il nome Staats-Eisenbahn e presenta la ferrovia come opera dello Stato.",
+          "sl": "Zadnji odsek med Ljubljano in Trstom so odprli poleti 1857; mesto je otvoritev praznovalo 27. julija. Album, izdan v Trstu istega leta, nosi naslov Am Tage der Eröffnung der Eisenbahn von Wien nach Triest. Sočasni spominski zapis uporablja ime Staats-Eisenbahn in železnico predstavlja kot državno delo.",
+          "en": "The final section between Ljubljana and Trieste opened in the summer of 1857; the city marked the inauguration on 27 July. An album published in Trieste that year is titled Am Tage der Eröffnung der Eisenbahn von Wien nach Triest. The contemporary commemorative booklet calls the line Staats-Eisenbahn and presents it as a state project."
+        },
+        {
+          "it": "Il memoriale segue il tracciato da Lubiana attraverso il Carso fino a Trieste e divide il sottofondo in appalti distinti. Nomina, fra gli altri, Caccia e Martinetti, Arcari, i fratelli Klein e Kranner. Alla direzione immediata della tracciatura assegna il «Dr. Carl Ghega». Il documento rende visibili pianificazione e imprese appaltatrici, non il numero, il nome o il salario dei manovali.",
+          "sl": "Spominski zapis spremlja traso od Ljubljane čez Kras do Trsta in gradnjo spodnjega ustroja razdeli na ločene pogodbe. Med izvajalci navaja Caccio in Martinetta, Arcarija, brata Klein in Krannerja. Neposredno vodstvo trasiranja pripisuje »Dr. Carlu Ghegi«. Dokument razkriva načrtovanje in izvajalce, ne pa števila, imen ali plač fizičnih delavcev.",
+          "en": "The booklet follows the route from Ljubljana across the Karst to Trieste and divides the substructure into separate contracts. Among the contractors it names Caccia and Martinetti, Arcari, the Klein brothers and Kranner. It credits the immediate direction of the route survey to “Dr Carl Ghega.” The document reveals planning and contractors, but not the number, names or wages of manual workers."
+        },
+        {
+          "it": "Le tavole del cantiere del Semmering conservate al Technisches Museum Wien mostrano operaie e operai anonimi presso viadotti e cave; riguardano però il Semmering, non il Carso. L’Archivio di Stato di Trieste descrive poi il fondo Compagnie ferroviarie austriache (1865–1918), con atti delle direzioni locali e disegni. La serie dei progetti richiede un contatto preliminare per la consultazione; in questa ricerca non ho esaminato registri del personale.",
+          "sl": "Podobe gradbišča na Semmeringu, ki jih hrani Technisches Museum Wien, kažejo neimenovane delavke in delavce pri viaduktih in kamnolomih, vendar prikazujejo Semmering, ne Krasa. Državni arhiv v Trstu opisuje fond avstrijskih železniških družb (1865–1918) z dokumenti lokalnih direkcij in načrti. Za ogled načrtov je potreben predhodni dogovor; v tej raziskavi nisem pregledal kadrovskih evidenc.",
+          "en": "Views of the Semmering construction site held by the Technisches Museum Wien show unnamed women and men working at viaducts and quarries; they depict Semmering, not the Karst. The State Archive of Trieste also describes the Austrian railway companies fonds (1865–1918), with records of local directorates and drawings. The project series requires advance contact for consultation; I have not examined staff registers in this research."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Zur Erinnerung an die Eröffnung der Staats-Eisenbahn von Laibach bis Triest",
+          "url": "https://www.vborovnici.si/arhiv/arhiv/1857/1857_Zur_Erinnerung_an_die_eroffnung_der_staats_eisenbahn_von_laibach_bis_triest.htm",
+          "by": {
+            "it": "Archiv občine Borovnica, trascrizione di un opuscolo contemporaneo",
+            "sl": "Arhiv občine Borovnica, prepis sočasne brošure",
+            "en": "Borovnica Municipal Archive, transcription of a contemporary booklet"
+          },
+          "date": {
+            "it": "1857",
+            "sl": "1857",
+            "en": "1857"
+          },
+          "detail": {
+            "it": "Il memoriale descrive il tracciato Lubiana–Trieste, attribuisce la direzione immediata della tracciatura a Carl Ghega e ripartisce gli appalti del sottofondo fra diverse imprese. La pagina è una trascrizione, non un facsimile completo.",
+            "sl": "Spominski zapis opisuje traso Ljubljana–Trst, neposredno vodstvo trasiranja pripisuje Carlu Ghegi, gradnjo spodnjega ustroja pa razdeli med več izvajalcev. Spletna stran vsebuje prepis, ne celotnega faksimila.",
+            "en": "The commemorative booklet describes the Ljubljana–Trieste route, credits Carl Ghega with the immediate direction of route setting, and lists separate contractors for the substructure. The page is a transcription, not a complete facsimile."
+          }
+        },
+        {
+          "title": "Trieste, il suo porto e la ferrovia meridionale: 160 anni (1857–2017)",
+          "url": "https://triestecultura.it/evento/trieste-il-suo-porto-e-la-ferrovia-meridionale-160-anni-1857-2017/",
+          "by": {
+            "it": "Comune di Trieste; FERSTORIA e Archivio di Stato di Trieste",
+            "sl": "Občina Trst; FERSTORIA in Državni arhiv v Trstu",
+            "en": "City of Trieste; FERSTORIA and the State Archive of Trieste"
+          },
+          "date": {
+            "it": "Scheda della mostra del 2017",
+            "sl": "Zapis o razstavi iz leta 2017",
+            "en": "2017 exhibition record"
+          },
+          "detail": {
+            "it": "La scheda comunale data al 27 luglio 1857 l’inaugurazione solenne della ferrovia Vienna–Trieste e segnala documenti esposti provenienti dall’Archivio di Stato.",
+            "sl": "Občinska objava navaja, da so železnico Dunaj–Trst slovesno odprli 27. julija 1857, in omenja razstavljene dokumente iz Državnega arhiva.",
+            "en": "The municipal record dates the ceremonial opening of the Vienna–Trieste railway to 27 July 1857 and notes that documents from the State Archive were exhibited."
+          }
+        },
+        {
+          "title": "Am Tage der Eröffnung der Eisenbahn von Wien nach Triest",
+          "url": "https://onb.digital/result/10D32880",
+          "by": {
+            "it": "Österreichischer Lloyd",
+            "sl": "Österreichischer Lloyd",
+            "en": "Austrian Lloyd"
+          },
+          "date": {
+            "it": "1857",
+            "sl": "1857",
+            "en": "1857"
+          },
+          "detail": {
+            "it": "Catalogo ÖNB di un album pubblicato a Trieste nel 1857. Il titolo documenta la giornata d’inaugurazione; la scheda indica ÖNB come titolare dei diritti, ma non specifica una licenza di riuso.",
+            "sl": "Katalog ÖNB za album, izdan v Trstu leta 1857. Naslov potrjuje dan otvoritve; katalog navaja ÖNB kot imetnika pravic, ne določa pa licence za ponovno uporabo.",
+            "en": "ÖNB catalogue record for an album published in Trieste in 1857. Its title documents the opening day; the record names ÖNB as rights holder but gives no reuse licence."
+          }
+        },
+        {
+          "title": "Eröffnung der Eisenbahn Wien–Triest",
+          "url": "https://forschung.tmw.at/archive/decolonial/content/titleinfo/75928",
+          "by": {
+            "it": "Österreichischer Lloyd; Ferdinand Laufberger",
+            "sl": "Österreichischer Lloyd; Ferdinand Laufberger",
+            "en": "Austrian Lloyd; Ferdinand Laufberger"
+          },
+          "date": {
+            "it": "1857",
+            "sl": "1857",
+            "en": "1857"
+          },
+          "detail": {
+            "it": "Il Technisches Museum Wien cataloga il frontespizio dell’album Viribus unitis: un viaggio da Vienna via Semmering a Trieste e i collegamenti marittimi del Lloyd. Il catalogo descrive l’oggetto, non concede diritti di riuso.",
+            "sl": "Technisches Museum Wien katalogizira naslovnico albuma Viribus unitis: potovanje z vlakom z Dunaja čez Semmering v Trst in pomorske povezave družbe Lloyd. Katalog opisuje predmet, ne dovoljuje ponovne uporabe.",
+            "en": "The Technisches Museum Wien catalogues the title page of the Viribus unitis album: a rail journey from Vienna via Semmering to Trieste and Lloyd’s maritime connections. The record describes the item but grants no reuse rights."
+          }
+        },
+        {
+          "title": "Bau der Semmeringbahn",
+          "url": "https://www.technischesmuseum.at/jart/prj3/tmw/main.jart?content-id=&getObjectDetailPdf=yes&id=111010240&rel=de&reserve-mode=active#page=1",
+          "by": {
+            "it": "Ferdinand Tallachini; litografie di Imre Benkert",
+            "sl": "Ferdinand Tallachini; litografije Imreja Benkerta",
+            "en": "Ferdinand Tallachini; lithographs by Imre Benkert"
+          },
+          "date": {
+            "it": "1854",
+            "sl": "1854",
+            "en": "1854"
+          },
+          "detail": {
+            "it": "Il Technisches Museum Wien descrive quattordici vedute del cantiere del Semmering, comprese operaie e operai senza nome presso viadotti e cave. È una prova visiva del lavoro sul Semmering, non del cantiere carsico della tratta per Trieste.",
+            "sl": "Technisches Museum Wien opisuje štirinajst podob gradbišča na Semmeringu, med njimi neimenovane delavke in delavce pri viaduktih in kamnolomih. To je slikovni vir za delo na Semmeringu, ne za gradnjo kraškega odseka proti Trstu.",
+            "en": "The Technisches Museum Wien describes fourteen views of the Semmering construction site, including unnamed women and men working at viaducts and quarries. This is visual evidence of work at Semmering, not of the Karst section to Trieste."
+          }
+        },
+        {
+          "title": "Compagnie ferroviarie austriache, 1865–1918",
+          "url": "https://archiviodistatotrieste.it/wp-content/uploads/patrimonio/guida-aggiornata-31-dicembre-2022.pdf#page=47",
+          "by": {
+            "it": "Archivio di Stato di Trieste",
+            "sl": "Državni arhiv v Trstu",
+            "en": "State Archive of Trieste"
+          },
+          "date": {
+            "it": "Guida aggiornata al 31 dicembre 2022",
+            "sl": "Vodnik, posodobljen do 31. decembra 2022",
+            "en": "Guide updated to 31 December 2022"
+          },
+          "detail": {
+            "it": "La guida descrive il fondo delle compagnie ferroviarie austriache e gli atti delle direzioni triestine della Ferrovia Meridionale e della Ferrovia statale austriaca. La consistenza descritta è 54 buste; la guida non è un ruolo del personale.",
+            "sl": "Vodnik opisuje fond avstrijskih železniških družb in dokumente tržaških direkcij Južne železnice ter Avstrijske državne železnice. Navaja 54 arhivskih škatel; ne gre za seznam zaposlenih.",
+            "en": "The guide describes the Austrian railway companies fonds and records of the Trieste directorates of the Southern Railway and Austrian State Railway. It lists 54 archival boxes; it is not a staff register."
+          }
+        },
+        {
+          "title": "Compagnie ferroviarie austriache · serie progetti",
+          "url": "https://archiviodistatotrieste.it/patrimonio/inventari-on-line/",
+          "by": {
+            "it": "Archivio di Stato di Trieste",
+            "sl": "Državni arhiv v Trstu",
+            "en": "State Archive of Trieste"
+          },
+          "date": {
+            "it": "Inventario online, serie schedata nel 2020",
+            "sl": "Spletni inventar, serija popisana leta 2020",
+            "en": "Online finding aid, series indexed in 2020"
+          },
+          "detail": {
+            "it": "L’Archivio dichiara che la serie dei progetti è consultabile solo dopo un contatto telefonico preliminare. La segnalo come pista archivistica: non ho consultato i disegni né individuato qui fascicoli nominativi.",
+            "sl": "Arhiv navaja, da si je načrte mogoče ogledati le po predhodnem telefonskem dogovoru. Gre za arhivsko sled: načrtov nisem pregledal in tu nisem našel osebnih dosjejev.",
+            "en": "The Archive says the project series may be consulted only after a preliminary telephone contact. This is an archival lead: I have not examined the drawings or identified personnel files here."
+          }
+        }
+      ],
+      "people": [
+        "carl-von-ghega"
+      ],
+      "timeline": {
+        "before": "mandic-giornale",
+        "era": "impero",
+        "sortDate": "1857-07-27",
+        "sourceUrl": "https://triestecultura.it/evento/trieste-il-suo-porto-e-la-ferrovia-meridionale-160-anni-1857-2017/",
+        "when": {
+          "it": "27 luglio 1857",
+          "en": "27 July 1857",
+          "sl": "27. julij 1857"
+        },
+        "title": {
+          "it": "La ferrovia da Vienna arriva a Trieste",
+          "en": "The railway from Vienna reaches Trieste",
+          "sl": "Železnica z Dunaja doseže Trst"
+        },
+        "description": {
+          "it": "Trieste celebra l’apertura del collegamento ferroviario con Vienna. L’ultima tratta scende da Lubiana attraverso il Carso fino al porto. Il volume pubblicato per l’inaugurazione descrive gli appalti che resero possibile il cantiere.",
+          "en": "Trieste celebrates the opening of the railway connection to Vienna. Its final section runs from Ljubljana across the Karst to the port. A commemorative volume describes how work on the line was contracted out.",
+          "sl": "Trst praznuje odprtje železniške povezave z Dunajem. Zadnji odsek poteka iz Ljubljane prek Krasa do pristanišča. Spominska publikacija ob odprtju opisuje, kako so si izvajalci razdelili delo na progi."
+        }
+      }
+    },
+    {
+      "id": "alloggi-paga-orario",
+      "placeId": "trieste",
+      "years": "1908–1910",
+      "title": {
+        "it": "Case, paghe e indennità per il Carso",
+        "sl": "Stanovanja, plače in kraški dodatek",
+        "en": "Housing, pay and a Karst allowance"
+      },
+      "paragraphs": [
+        {
+          "it": "Il 7 marzo 1908 i dipendenti della ferrovia statale a Trieste si riunirono alla Casa del Lavoratore. La risoluzione chiese almeno 80 alloggi entro il 24 agosto, un supplemento del 10% per il personale delle linee da Trieste verso Podbrdo e Parenzo e quote di affitto del 100% a Trieste, del 90% a Gorizia e dell’80% a Jesenice. È una vertenza del personale statale, distinta da quella della società Meridionale.",
+          "sl": "Uslužbenci državne železnice v Trstu so se 7. marca 1908 zbrali v Delavskem domu. Resolucija je zahtevala najmanj 80 stanovanj do 24. avgusta, 10-odstotni dodatek za osebje na progah iz Trsta proti Podbrdu in Poreču ter stanovanjski dodatek v višini 100 odstotkov v Trstu, 90 odstotkov v Gorici in 80 odstotkov na Jesenicah. Šlo je za spor zaposlenih pri državni železnici, ločen od zahtev Južne železnice.",
+          "en": "On 7 March 1908, state railway employees in Trieste met at the Workers’ Hall. Their resolution demanded at least 80 homes by 24 August, a 10% supplement for staff on the lines from Trieste toward Podbrdo and Parenzo, and rent allowances of 100% in Trieste, 90% in Gorizia and 80% in Jesenice. This was a state railway dispute, separate from the Southern Railway company."
+        },
+        {
+          "it": "Josip Kopač parlò di salari promessi e non pagati e dei ritardi nella costruzione degli alloggi. I delegati chiesero al ministero di accogliere le richieste entro il 1º aprile, altrimenti dissero che non avrebbero risposto delle conseguenze. Il giornale nota che alla riunione parteciparono anche molte donne insieme ai mariti, ma non le identifica come dipendenti ferroviarie.",
+          "sl": "Josip Kopač je govoril o obljubljenih, a neizplačanih plačah in zamudah pri gradnji stanovanj. Delegata sta od ministrstva zahtevala, naj ugodi zahtevam do 1. aprila; sicer po njunih besedah ne bi več odgovarjala za posledice. Časnik navaja, da se je zborovanja skupaj z možmi udeležilo tudi veliko žensk, vendar jih ne označi kot železniške uslužbenke.",
+          "en": "Josip Kopač spoke about promised but unpaid wages and delays in building railway housing. The delegates asked the ministry to meet their demands by 1 April and said they would not answer for the consequences otherwise. The paper notes that many women attended with their husbands, but does not identify them as railway employees."
+        },
+        {
+          "it": "Il 15 maggio 1910 Edinost stampò orari distinti per la ferrovia statale e per la Južna železnica. Per quest’ultima segnò alle 7.55 un espresso da Trieste verso Lubiana, Vienna, Fiume, Zagabria e Budapest. L’orario mostra quali collegamenti offriva la linea in quel giorno, ma non dice quali turni o mansioni servirono a farlo partire.",
+          "sl": "Časnik Edinost je 15. maja 1910 objavil ločena vozna reda državne železnice in Južne železnice. Za slednjo je ob 7.55 navedel brzovlak iz Trsta proti Ljubljani, Dunaju, Reki, Zagrebu in Budimpešti. Vozni red pokaže povezave, ki jih je proga ponujala tega dne, ne pove pa, katere izmene in naloge so omogočile odhod.",
+          "en": "On 15 May 1910, Edinost printed separate timetables for the state railway and the Southern Railway. For the latter, it listed a 7:55 express from Trieste toward Ljubljana, Vienna, Rijeka, Zagreb and Budapest. The timetable shows the connections the line offered that day, but not the shifts or jobs that got the train moving."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Železničar, letnik I, št. 2",
+          "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-23KWZVBA/77d1451a-b5b3-47ab-8e09-38ee5649ba74/PDF#page=2",
+          "by": {
+            "it": "Glasilo slovenskih železniških nastavljencev",
+            "sl": "Glasilo slovenskih železniških nastavljencev",
+            "en": "Journal of Slovenian Railway Employees"
+          },
+          "date": {
+            "it": "15 marzo 1908; assemblea del 7 marzo",
+            "sl": "15. marec 1908; zbor 7. marca",
+            "en": "15 March 1908; meeting on 7 March"
+          },
+          "detail": {
+            "it": "La risoluzione degli impiegati delle ferrovie statali a Trieste chiede alloggi, un supplemento del 10% per le linee verso Podbrdo e Parenzo e quote di affitto differenziate. Il giornale riferisce anche l’intervento di Kopač e il termine del 1 aprile fissato al ministero.",
+            "sl": "Resolucija uslužbencev državne železnice v Trstu zahteva stanovanja, 10-odstotni dodatek za progi proti Podbrdu in Poreču ter različne stanovanjske dodatke. Časnik poroča tudi o Kopačevem govoru in roku 1. aprila, ki ga je skupina določila ministrstvu.",
+            "en": "The resolution by state railway employees in Trieste requests housing, a 10% supplement for the lines toward Podbrdo and Poreč, and differentiated rent allowances. The paper also records Kopač’s speech and the 1 April deadline set for the ministry."
+          }
+        },
+        {
+          "title": "Edinost, št. 134, stran VIII",
+          "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-722M18Y5/1ba7253b-8353-4c07-83ff-5685a12dc306/PDF#page=8",
+          "by": {
+            "it": "Edinost, glasilo slovenskega političnega društva tržaške okolice",
+            "sl": "Edinost, glasilo slovenskega političnega društva tržaške okolice",
+            "en": "Edinost, journal of the Slovenian political society of the Trieste area"
+          },
+          "date": {
+            "it": "15 maggio 1910",
+            "sl": "15. maj 1910",
+            "en": "15 May 1910"
+          },
+          "detail": {
+            "it": "La pagina VIII stampa separatamente gli orari della ferrovia statale e della Južna železnica. Per quest’ultima elenca alle 7.55 un espresso da Trieste verso Lubiana, Vienna, Fiume, Zagabria e Budapest.",
+            "sl": "Na strani VIII sta ločeno natisnjena vozna reda državne železnice in Južne železnice. Pri slednji je ob 7.55 naveden brzovlak iz Trsta proti Ljubljani, Dunaju, Reki, Zagrebu in Budimpešti.",
+            "en": "Page VIII prints separate timetables for the state railway and the Southern Railway. The latter lists a 7:55 express from Trieste toward Ljubljana, Vienna, Rijeka, Zagreb and Budapest."
+          }
+        },
+        {
+          "title": "Vozni red, veljaven od 1. maja 1914",
+          "url": "https://www.kamra.si/de/multimediaelemente/vozni-red-veljaven-od-1-maja-1914/",
+          "by": {
+            "it": "Mestna knjižnica Ljubljana; Železniški muzej Slovenskih železnic",
+            "sl": "Mestna knjižnica Ljubljana; Železniški muzej Slovenskih železnic",
+            "en": "Ljubljana City Library; Slovenian Railway Museum"
+          },
+          "date": {
+            "it": "1 maggio 1914–1 maggio 1915",
+            "sl": "1. maj 1914–1. maj 1915",
+            "en": "1 May 1914–1 May 1915"
+          },
+          "detail": {
+            "it": "La scheda del portale Kamra indica un orario della Ferrovia Meridionale valido dal 1 maggio 1914 al 1 maggio 1915 e lo collega al Museo ferroviario sloveno. Per l’orario trascritto qui uso invece il numero di Edinost del 1910, consultato pagina per pagina.",
+            "sl": "Zapis na portalu Kamra navaja vozni red Južne železnice, veljaven od 1. maja 1914 do 1. maja 1915, in ga povezuje s Slovenskim železniškim muzejem. Za tukaj prepisani vozni red uporabljam številko časnika Edinost iz leta 1910, ki sem jo pregledal po straneh.",
+            "en": "Kamra’s catalogue record identifies a Southern Railway timetable valid from 1 May 1914 to 1 May 1915 and links it to the Slovenian Railway Museum. The timetable transcribed here comes instead from the page-by-page-checked 1910 issue of Edinost."
+          }
+        }
+      ],
+      "people": [
+        "josip-kopac"
+      ]
+    },
+    {
+      "id": "mobilitazione-e-sciopero",
+      "placeId": "trieste",
+      "years": "1913–1919",
+      "title": {
+        "it": "Una mobilitazione, poi lo sciopero generale",
+        "sl": "Mobilizacija, nato splošna stavka",
+        "en": "A workers’ campaign, then a general strike"
+      },
+      "paragraphs": [
+        {
+          "it": "Il 10 ottobre 1913 i ferrovieri della Meridionale si riunirono alla Casa del Lavoratore di Trieste. Il numero di Železničar uscito cinque giorni dopo dice che Bahun, presidente della sezione, riferì i miglioramenti ottenuti e che quasi tutte le richieste erano state accolte. È il resoconto del giornale sindacale: documenta come l’organizzazione presentò l’esito ai lavoratori, non una verifica indipendente della direzione.",
+          "sl": "Železničar poroča, da so se železničarji Južne železnice 10. oktobra 1913 zbrali v Delavskem domu v Trstu. V številki, izdani pet dni pozneje, naj bi Bahun kot predsednik skupine predstavil dosežene izboljšave; časnik pravi, da so bile sprejete skoraj vse zahteve. Gre za poročilo sindikalnega glasila, ki dokumentira, kako je organizacija izid predstavila delavcem, ne za neodvisno potrditev uprave.",
+          "en": "Železničar reports that Southern Railway employees met at the Workers’ Hall in Trieste on 10 October 1913. The issue published five days later says Bahun, the group’s chair, described the gains and that almost all demands had been accepted. This is the union paper’s account: it documents how the organisation presented the outcome to workers, not an independent company record."
+        },
+        {
+          "it": "Il giornale attribuisce a Kopač la relazione sulla situazione dei ferrovieri austriaci e, in particolare, di quelli della Meridionale; la gerenza lo nomina editore e redattore responsabile. La biografia di Andrej Bahun lo colloca nello stesso periodo fra i ferrovieri di Trieste, ma il resoconto del 1913 riporta solo il cognome. L’identificazione del presidente della sezione con Andrej è quindi plausibile, non dimostrata.",
+          "sl": "Časnik Kopaču pripisuje poročilo o položaju avstrijskih železničarjev, zlasti zaposlenih pri Južni železnici; v gerenzi je naveden kot izdajatelj in odgovorni urednik. Biografija Andreja Bahuna ga v istem obdobju umešča med železničarje v Trstu, vendar poročilo iz leta 1913 navede le priimek. Poistovetenje predsednika skupine z Andrejem je zato verjetno, ne pa dokazano.",
+          "en": "The paper credits Kopač with reporting on Austrian railway workers, especially Southern Railway staff, and its masthead names him as publisher and responsible editor. Andrej Bahun’s biography places him among Trieste railway workers in the same period, but the 1913 report gives only a surname. Identifying the group chair as Andrej is therefore plausible, not proven."
+        },
+        {
+          "it": "Il 19 luglio 1919 Naprej riportò da Trieste che lo sciopero generale era stato proclamato per il 20 e 21 luglio e che i ferrovieri italiani avrebbero aderito. È una notizia su una mobilitazione annunciata, diversa dalla vertenza del 1913; da sola non prova quali treni si fermarono o quali dipendenti scioperarono. Il fondo ferroviario dell’Archivio di Stato di Trieste documenta le direzioni fino al 1918, ma per questa bozza non ho consultato registri di servizio.",
+          "sl": "Naprej je 19. julija 1919 iz Trsta poročal, da je bila splošna stavka napovedana za 20. in 21. julij ter da se ji bodo pridružili italijanski železničarji. Novica opisuje napovedano mobilizacijo, ločeno od spora leta 1913; sama po sebi ne dokazuje, kateri vlaki so obstali ali kateri zaposleni so stavkali. Fond železniških družb v Državnem arhivu v Trstu zajema direkcije do leta 1918, vendar v tej raziskavi nisem pregledal službenih evidenc.",
+          "en": "On 19 July 1919, Naprej reported from Trieste that a general strike had been called for 20 and 21 July and that Italian railway workers would join it. This is a report of an announced campaign, separate from the 1913 dispute; by itself it does not prove which trains stopped or which employees struck. The State Archive of Trieste’s railway fonds covers the directorates through 1918, but I have not examined service registers for this draft."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Železničar, letnik VI, št. 20",
+          "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-3UYB8ETK/4461f8d4-8c35-4a97-83e5-6c8f01cc5167/PDF#page=8",
+          "by": {
+            "it": "Glasilo slovenskih železniških nastavljencev",
+            "sl": "Glasilo slovenskih železniških nastavljencev",
+            "en": "Journal of Slovenian Railway Employees"
+          },
+          "date": {
+            "it": "15 ottobre 1913; riunione del 10 ottobre",
+            "sl": "15. oktober 1913; zbor 10. oktobra",
+            "en": "15 October 1913; meeting on 10 October"
+          },
+          "detail": {
+            "it": "L’articolo Impozantna manifestacija tržaških železničarjev riferisce della riunione dei lavoratori della Ferrovia Meridionale, identifica il presidente della sezione solo come Bahun e dice che quasi tutte le richieste furono accolte. Il nome proprio non compare.",
+            "sl": "Članek Impozantna manifestacija tržaških železničarjev opisuje zbor delavcev Južne železnice, predsednika skupine navaja le s priimkom Bahun in poroča, da so bile skoraj vse zahteve sprejete. Imena ne navede.",
+            "en": "The article Impozantna manifestacija tržaških železničarjev reports on the Southern Railway workers’ meeting, identifies the group chair only as Bahun and says almost all demands were accepted. It does not give a first name."
+          }
+        },
+        {
+          "title": "Železničar, letnik VI, št. 20 · naslovnica",
+          "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-3UYB8ETK/4461f8d4-8c35-4a97-83e5-6c8f01cc5167/PDF#page=1",
+          "by": {
+            "it": "Glasilo slovenskih železniških nastavljencev",
+            "sl": "Glasilo slovenskih železniških nastavljencev",
+            "en": "Journal of Slovenian Railway Employees"
+          },
+          "date": {
+            "it": "15 ottobre 1913",
+            "sl": "15. oktober 1913",
+            "en": "15 October 1913"
+          },
+          "detail": {
+            "it": "La gerenza del numero nomina Josip Kopač come editore e redattore responsabile.",
+            "sl": "Gerenza številke imenuje Josipa Kopača kot izdajatelja in odgovornega urednika.",
+            "en": "The issue’s masthead names Josip Kopač as publisher and responsible editor."
+          }
+        },
+        {
+          "title": "Bahun, Andrej (1874–1957)",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi1001400/",
+          "by": {
+            "it": "Bernard Špacapan · Slovenska biografija · SAZU / ZRC",
+            "sl": "Bernard Špacapan · Slovenska biografija · SAZU / ZRC",
+            "en": "Bernard Špacapan · Slovenska biografija · SAZU / ZRC"
+          },
+          "date": {
+            "it": "2013, voce dal Primorski slovenski biografski leksikon",
+            "sl": "2013, geslo iz Primorskega slovenskega biografskega leksikona",
+            "en": "2013, entry from the Primorski slovenski biografski leksikon"
+          },
+          "detail": {
+            "it": "Il profilo documenta nascita, lavori giovanili, occupazione ferroviaria a Maribor e Trieste, attività sindacale e ricordi autobiografici di Bahun. Registra il lavoro a Trieste dal 1901 al gennaio 1919.",
+            "sl": "Geslo opisuje Bahunovo rojstvo, zgodnja dela, zaposlitev na železnici v Mariboru in Trstu, sindikalno delovanje ter spomine. Navaja, da je v Trstu delal od leta 1901 do januarja 1919.",
+            "en": "The entry documents Bahun’s birth, early jobs, railway employment in Maribor and Trieste, union activity and memoirs. It records his work in Trieste from 1901 to January 1919."
+          }
+        },
+        {
+          "title": "Naprej, št. 113",
+          "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-EPGCCH6D/b9218fd3-af7d-4e8f-adcb-cf8fb3c915ac/PDF#page=3",
+          "by": {
+            "it": "Naprej, glasilo JSDS",
+            "sl": "Naprej, glasilo JSDS",
+            "en": "Naprej, journal of the Yugoslav Social Democratic Party"
+          },
+          "date": {
+            "it": "19 luglio 1919; notizia da Trieste del 18 luglio",
+            "sl": "19. julij 1919; novica iz Trsta 18. julija",
+            "en": "19 July 1919; report from Trieste on 18 July"
+          },
+          "detail": {
+            "it": "Il giornale riferisce che i ferrovieri italiani avrebbero aderito allo sciopero generale proclamato per il 20–21 luglio e prevede che a Trieste lo sciopero sarebbe stato generale. È una notizia sull’adesione annunciata, non un registro dell’effettivo servizio interrotto.",
+            "sl": "Časnik poroča, da se bodo italijanski železničarji pridružili napovedani splošni stavki 20. in 21. julija, v Trstu pa naj bi stavkali vsi delavci. Gre za poročilo o napovedani udeležbi, ne za evidenco dejansko ustavljenega prometa.",
+            "en": "The paper reports that Italian railway workers were expected to join the announced general strike of 20–21 July and predicts a general strike in Trieste. This is a report of intended participation, not a record of actual service stoppages."
+          }
+        },
+        {
+          "title": "Compagnie ferroviarie austriache, 1865–1918",
+          "url": "https://archiviodistatotrieste.it/wp-content/uploads/patrimonio/guida-aggiornata-31-dicembre-2022.pdf#page=47",
+          "by": {
+            "it": "Archivio di Stato di Trieste",
+            "sl": "Državni arhiv v Trstu",
+            "en": "State Archive of Trieste"
+          },
+          "date": {
+            "it": "Guida aggiornata al 31 dicembre 2022",
+            "sl": "Vodnik, posodobljen do 31. decembra 2022",
+            "en": "Guide updated to 31 December 2022"
+          },
+          "detail": {
+            "it": "La guida descrive il fondo delle compagnie ferroviarie austriache e gli atti delle direzioni triestine della Ferrovia Meridionale e della Ferrovia statale austriaca. La consistenza descritta è 54 buste; la guida non è un ruolo del personale.",
+            "sl": "Vodnik opisuje fond avstrijskih železniških družb in dokumente tržaških direkcij Južne železnice ter Avstrijske državne železnice. Navaja 54 arhivskih škatel; ne gre za seznam zaposlenih.",
+            "en": "The guide describes the Austrian railway companies fonds and records of the Trieste directorates of the Southern Railway and Austrian State Railway. It lists 54 archival boxes; it is not a staff register."
+          }
+        },
+        {
+          "title": "Compagnie ferroviarie austriache · serie progetti",
+          "url": "https://archiviodistatotrieste.it/patrimonio/inventari-on-line/",
+          "by": {
+            "it": "Archivio di Stato di Trieste",
+            "sl": "Državni arhiv v Trstu",
+            "en": "State Archive of Trieste"
+          },
+          "date": {
+            "it": "Inventario online, serie schedata nel 2020",
+            "sl": "Spletni inventar, serija popisana leta 2020",
+            "en": "Online finding aid, series indexed in 2020"
+          },
+          "detail": {
+            "it": "L’Archivio dichiara che la serie dei progetti è consultabile solo dopo un contatto telefonico preliminare. La segnalo come pista archivistica: non ho consultato i disegni né individuato qui fascicoli nominativi.",
+            "sl": "Arhiv navaja, da si je načrte mogoče ogledati le po predhodnem telefonskem dogovoru. Gre za arhivsko sled: načrtov nisem pregledal in tu nisem našel osebnih dosjejev.",
+            "en": "The Archive says the project series may be consulted only after a preliminary telephone contact. This is an archival lead: I have not examined the drawings or identified personnel files here."
+          }
+        }
+      ],
+      "people": [
+        "andrej-bahun",
+        "josip-kopac"
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "carl-von-ghega",
+      "name": "Carl Ritter von Ghega",
+      "when": "1802–1860",
+      "era": "impero",
+      "placeId": "trieste",
+      "place": {
+        "it": "Venezia e Trieste",
+        "sl": "Benetke in Trst",
+        "en": "Venice and Trieste"
+      },
+      "title": {
+        "it": "L’ingegnere della linea",
+        "sl": "Inženir železnice",
+        "en": "The engineer of the line"
+      },
+      "intro": {
+        "it": "Ingegnere nato a Venezia, Ghega lavorò sulle ferrovie del Nord e del Sud dell’Impero. Le fonti distinguono la sua direzione tecnica da chi eseguì i lavori: il memoriale del 1857 lo nomina per il tracciamento e affida i lotti di cantiere a più imprese.",
+        "sl": "Ghega, inženir iz Benetk, je delal na železnicah severnega in južnega dela cesarstva. Viri razlikujejo med njegovim tehničnim vodstvom in izvajalci: spominski zapis iz leta 1857 ga navaja kot vodjo trasiranja, gradbena dela pa razdeli med več podjetij.",
+        "en": "Born in Venice, Ghega worked on railways in the northern and southern parts of the Empire. The sources distinguish his technical direction from the people who carried out the work: the 1857 booklet names him as survey director and assigns construction sections to several firms."
+      },
+      "headings": [
+        {
+          "it": "Studi e primi incarichi",
+          "sl": "Študij in prva delovna mesta",
+          "en": "Studies and early posts"
+        },
+        {
+          "it": "Pianificare il collegamento meridionale",
+          "sl": "Načrtovanje južne povezave",
+          "en": "Planning the southern connection"
+        },
+        {
+          "it": "Il tracciato e le imprese",
+          "sl": "Trasa in izvajalci",
+          "en": "The route and its contractors"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Carl Ghega nacque a Venezia il 10 gennaio 1802. Frequentò il collegio militare e completò a Padova un dottorato in matematica a diciassette anni. Prima di dedicarsi alle ferrovie lavorò a opere stradali e idrauliche in Veneto; dal 1836 al 1840 diresse un tratto della ferrovia Ferdinandea fra Lundenburg e Brno.",
+          "sl": "Carl Ghega se je rodil v Benetkah 10. januarja 1802. Obiskoval je vojaški kolegij in pri sedemnajstih letih doktoriral iz matematike na univerzi v Padovi. Pred železnicami je delal pri cestnih in vodnih gradnjah v Benečiji; med letoma 1836 in 1840 je vodil odsek Ferdinandove železnice med Lundenburgom in Brnom.",
+          "en": "Carl Ghega was born in Venice on 10 January 1802. He attended a military college and completed a doctorate in mathematics at Padua at the age of seventeen. Before railway work, he worked on roads and water projects in Venetia; from 1836 to 1840 he directed a section of the Kaiser Ferdinands-Nordbahn between Lundenburg and Brno."
+        },
+        {
+          "it": "Nel 1842 divenne responsabile della pianificazione complessiva della ferrovia statale meridionale e compì un viaggio di studio negli Stati Uniti. Al suo ritorno progettò il collegamento da Gloggnitz attraverso Graz e Lubiana fino a Trieste, comprendendo la traversata del Semmering e la discesa verso il Carso.",
+          "sl": "Leta 1842 je postal vodja celotnega načrtovanja Južne državne železnice in se odpravil na študijsko potovanje v Združene države. Po vrnitvi je načrtoval povezavo od Gloggnitza prek Gradca in Ljubljane do Trsta, vključno s prečkanjem Semmeringa in nadaljevanjem proti Krasu.",
+          "en": "In 1842 he became the overall planning director of the Southern State Railway and travelled to the United States to study railway engineering. After his return, he planned the connection from Gloggnitz through Graz and Ljubljana to Trieste, including the Semmering crossing and the descent toward the Karst."
+        },
+        {
+          "it": "Fra il 1855 e il 1857 Ghega seguì la tratta conclusiva da Lubiana a Trieste. Il memoriale del 1857 gli attribuisce la direzione immediata del tracciamento, ma assegna i lavori di sottofondo a imprese distinte. Morì a Vienna nel 1860. Nei documenti esaminati compare il nome dell’ingegnere e degli appaltatori, non quello dei manovali.",
+          "sl": "Med letoma 1855 in 1857 je Ghega vodil zaključni odsek od Ljubljane do Trsta. Spominski zapis iz leta 1857 mu pripisuje neposredno vodstvo trasiranja, dela spodnjega ustroja pa dodeli različnim podjetjem. Umrl je na Dunaju leta 1860. V pregledanih virih so navedeni inženir in izvajalci, ne pa fizični delavci.",
+          "en": "Between 1855 and 1857 Ghega directed the final section from Ljubljana to Trieste. The 1857 booklet credits him with directing the route survey but assigns the substructure work to separate contractors. He died in Vienna in 1860. The sources examined name the engineer and contractors, but not the manual workers."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Il responsabile del tracciamento",
+          "sl": "Vodja trasiranja",
+          "en": "The route survey director"
+        },
+        "body": {
+          "it": "L’opuscolo del 1857 nomina «Dr. Carl Ghega» come direttore immediato della tracciatura e assegna i lotti del sottofondo a diverse imprese. È una distinzione documentaria: il progetto ha un responsabile tecnico, ma il lavoro materiale è affidato a più appaltatori.",
+          "sl": "Brošura iz leta 1857 navaja »Dr. Carla Ghego« kot neposrednega vodjo trasiranja, gradnjo spodnjega ustroja pa razdeli med več podjetij. Dokument tako loči tehnično odgovornost od izvajanja gradbenih del.",
+          "en": "The 1857 booklet names “Dr Carl Ghega” as the immediate director of the route survey and divides substructure work among several contractors. It distinguishes technical responsibility from construction work."
+        },
+        "sourceUrl": "https://www.vborovnici.si/arhiv/arhiv/1857/1857_Zur_Erinnerung_an_die_eroffnung_der_staats_eisenbahn_von_laibach_bis_triest.htm"
+      },
+      "sources": [
+        {
+          "title": "Carl Ritter von Ghega",
+          "url": "https://konzern.oebb.at/de/ueber-den-konzern/geschichte/pioniere/ghega",
+          "by": {
+            "it": "ÖBB-Konzern",
+            "sl": "ÖBB-Konzern",
+            "en": "ÖBB Group"
+          },
+          "date": {
+            "it": "Scheda biografica istituzionale, senza data",
+            "sl": "Institucionalni življenjepis, brez datuma",
+            "en": "Institutional biography, undated"
+          },
+          "detail": {
+            "it": "La biografia dell’impresa ferroviaria data la vita di Ghega al 1802–1860, ricorda gli studi a Padova e la nomina del 1842 alla pianificazione complessiva della ferrovia statale meridionale; colloca nel 1855–1857 il completamento della tratta Lubiana–Trieste.",
+            "sl": "Biografija železniške družbe navaja letnici Ghegivega rojstva in smrti, 1802–1860, študij v Padovi in imenovanje za vodjo celotnega načrtovanja Južne državne železnice leta 1842; zadnji odsek med Ljubljano in Trstom datira v leta 1855–1857.",
+            "en": "The railway company’s biography gives Ghega’s dates as 1802–1860, records his studies in Padua and his 1842 appointment to lead overall planning for the Southern State Railway, and dates the Ljubljana–Trieste section to 1855–1857."
+          }
+        },
+        {
+          "title": "Zur Erinnerung an die Eröffnung der Staats-Eisenbahn von Laibach bis Triest",
+          "url": "https://www.vborovnici.si/arhiv/arhiv/1857/1857_Zur_Erinnerung_an_die_eroffnung_der_staats_eisenbahn_von_laibach_bis_triest.htm",
+          "by": {
+            "it": "Archiv občine Borovnica, trascrizione di un opuscolo contemporaneo",
+            "sl": "Arhiv občine Borovnica, prepis sočasne brošure",
+            "en": "Borovnica Municipal Archive, transcription of a contemporary booklet"
+          },
+          "date": {
+            "it": "1857",
+            "sl": "1857",
+            "en": "1857"
+          },
+          "detail": {
+            "it": "Il memoriale descrive il tracciato Lubiana–Trieste, attribuisce la direzione immediata della tracciatura a Carl Ghega e ripartisce gli appalti del sottofondo fra diverse imprese. La pagina è una trascrizione, non un facsimile completo.",
+            "sl": "Spominski zapis opisuje traso Ljubljana–Trst, neposredno vodstvo trasiranja pripisuje Carlu Ghegi, gradnjo spodnjega ustroja pa razdeli med več izvajalcev. Spletna stran vsebuje prepis, ne celotnega faksimila.",
+            "en": "The commemorative booklet describes the Ljubljana–Trieste route, credits Carl Ghega with the immediate direction of route setting, and lists separate contractors for the substructure. The page is a transcription, not a complete facsimile."
+          }
+        },
+        {
+          "title": "Am Tage der Eröffnung der Eisenbahn von Wien nach Triest",
+          "url": "https://onb.digital/result/10D32880",
+          "by": {
+            "it": "Österreichischer Lloyd",
+            "sl": "Österreichischer Lloyd",
+            "en": "Austrian Lloyd"
+          },
+          "date": {
+            "it": "1857",
+            "sl": "1857",
+            "en": "1857"
+          },
+          "detail": {
+            "it": "Catalogo ÖNB di un album pubblicato a Trieste nel 1857. Il titolo documenta la giornata d’inaugurazione; la scheda indica ÖNB come titolare dei diritti, ma non specifica una licenza di riuso.",
+            "sl": "Katalog ÖNB za album, izdan v Trstu leta 1857. Naslov potrjuje dan otvoritve; katalog navaja ÖNB kot imetnika pravic, ne določa pa licence za ponovno uporabo.",
+            "en": "ÖNB catalogue record for an album published in Trieste in 1857. Its title documents the opening day; the record names ÖNB as rights holder but gives no reuse licence."
+          }
+        },
+        {
+          "title": "Eröffnung der Eisenbahn Wien–Triest",
+          "url": "https://forschung.tmw.at/archive/decolonial/content/titleinfo/75928",
+          "by": {
+            "it": "Österreichischer Lloyd; Ferdinand Laufberger",
+            "sl": "Österreichischer Lloyd; Ferdinand Laufberger",
+            "en": "Austrian Lloyd; Ferdinand Laufberger"
+          },
+          "date": {
+            "it": "1857",
+            "sl": "1857",
+            "en": "1857"
+          },
+          "detail": {
+            "it": "Il Technisches Museum Wien cataloga il frontespizio dell’album Viribus unitis: un viaggio da Vienna via Semmering a Trieste e i collegamenti marittimi del Lloyd. Il catalogo descrive l’oggetto, non concede diritti di riuso.",
+            "sl": "Technisches Museum Wien katalogizira naslovnico albuma Viribus unitis: potovanje z vlakom z Dunaja čez Semmering v Trst in pomorske povezave družbe Lloyd. Katalog opisuje predmet, ne dovoljuje ponovne uporabe.",
+            "en": "The Technisches Museum Wien catalogues the title page of the Viribus unitis album: a rail journey from Vienna via Semmering to Trieste and Lloyd’s maritime connections. The record describes the item but grants no reuse rights."
+          }
+        },
+        {
+          "title": "Bau der Semmeringbahn",
+          "url": "https://www.technischesmuseum.at/jart/prj3/tmw/main.jart?content-id=&getObjectDetailPdf=yes&id=111010240&rel=de&reserve-mode=active#page=1",
+          "by": {
+            "it": "Ferdinand Tallachini; litografie di Imre Benkert",
+            "sl": "Ferdinand Tallachini; litografije Imreja Benkerta",
+            "en": "Ferdinand Tallachini; lithographs by Imre Benkert"
+          },
+          "date": {
+            "it": "1854",
+            "sl": "1854",
+            "en": "1854"
+          },
+          "detail": {
+            "it": "Il Technisches Museum Wien descrive quattordici vedute del cantiere del Semmering, comprese operaie e operai senza nome presso viadotti e cave. È una prova visiva del lavoro sul Semmering, non del cantiere carsico della tratta per Trieste.",
+            "sl": "Technisches Museum Wien opisuje štirinajst podob gradbišča na Semmeringu, med njimi neimenovane delavke in delavce pri viaduktih in kamnolomih. To je slikovni vir za delo na Semmeringu, ne za gradnjo kraškega odseka proti Trstu.",
+            "en": "The Technisches Museum Wien describes fourteen views of the Semmering construction site, including unnamed women and men working at viaducts and quarries. This is visual evidence of work at Semmering, not of the Karst section to Trieste."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://konzern.oebb.at/de/ueber-den-konzern/geschichte/pioniere/ghega"
+        ],
+        [
+          "https://konzern.oebb.at/de/ueber-den-konzern/geschichte/pioniere/ghega",
+          "https://www.vborovnici.si/arhiv/arhiv/1857/1857_Zur_Erinnerung_an_die_eroffnung_der_staats_eisenbahn_von_laibach_bis_triest.htm"
+        ],
+        [
+          "https://www.vborovnici.si/arhiv/arhiv/1857/1857_Zur_Erinnerung_an_die_eroffnung_der_staats_eisenbahn_von_laibach_bis_triest.htm",
+          "https://konzern.oebb.at/de/ueber-den-konzern/geschichte/pioniere/ghega",
+          "https://www.technischesmuseum.at/jart/prj3/tmw/main.jart?content-id=&getObjectDetailPdf=yes&id=111010240&rel=de&reserve-mode=active#page=1"
+        ]
+      ],
+      "useStudyImage": false
+    },
+    {
+      "id": "josip-kopac",
+      "name": "Josip Kopač",
+      "when": "1863–?",
+      "era": "impero",
+      "placeId": "trieste",
+      "place": {
+        "it": "Trieste",
+        "sl": "Trst",
+        "en": "Trieste"
+      },
+      "title": {
+        "it": "L’organizzatore dei ferrovieri",
+        "sl": "Organizator železničarjev",
+        "en": "The railway workers’ organiser"
+      },
+      "intro": {
+        "it": "Kopač passò dal lavoro ferroviario all’organizzazione sindacale. Le fonti lo seguono dalla formazione breve e dal licenziamento per attività operaia fino al segretariato di Trieste, ai giornali sindacali e alle assemblee per paghe e alloggi.",
+        "sl": "Kopač je z železnice prešel v sindikalno organiziranje. Viri ga spremljajo od kratkega šolanja in odpustitve zaradi delavskega delovanja do tržaškega tajništva, železničarskih časnikov in zborovanj o plačah ter stanovanjih.",
+        "en": "Kopač moved from railway employment into trade union organising. The sources trace his brief schooling and dismissal for labour activism, then his work in Trieste’s trade union secretariat, railway papers and meetings over pay and housing."
+      },
+      "headings": [
+        {
+          "it": "Da Kandija alla ferrovia",
+          "sl": "Iz Kandije na železnico",
+          "en": "From Kandija to the railway"
+        },
+        {
+          "it": "Un organizzatore professionale",
+          "sl": "Poklicni organizator",
+          "en": "A professional organiser"
+        },
+        {
+          "it": "Il segretariato e il giornale",
+          "sl": "Tajništvo in časnik",
+          "en": "The secretariat and the paper"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Un profilo pubblicato nel 1979 lo dà nato nel 1863 a Kandija, presso Novo mesto. Frequentò un anno di ginnasio a Novo mesto e un anno di formazione magistrale a Lubiana. La fonte non riporta una data di morte.",
+          "sl": "Življenjepis iz leta 1979 navaja, da se je rodil leta 1863 v Kandiji pri Novem mestu. V Novem mestu je dokončal en razred gimnazije, v Ljubljani pa en razred učiteljišča. Vir ne navaja datuma smrti.",
+          "en": "A profile published in 1979 gives his birth as 1863 in Kandija, near Novo Mesto. He completed one year of secondary school in Novo Mesto and one year of teacher training in Ljubljana. The source does not give a death date."
+        },
+        {
+          "it": "Si impiegò presso la ferrovia e aderì al movimento operaio. Il profilo dice che l’amministrazione lo licenziò per questa attività e che trovò poi lavoro nell’organizzazione sindacale ferroviaria, diventando un organizzatore professionale. Nel periodo elettorale descritto tenne 58 assemblee.",
+          "sl": "Zaposlil se je na železnici in se pridružil delavskemu gibanju. Po zapisu ga je železniška uprava zaradi tega odpustila; nato se je zaposlil v železničarski sindikalni organizaciji in postal poklicni organizator. V opisani volilni kampanji je imel 58 zborovanj.",
+          "en": "He took a railway job and joined the labour movement. The profile says the railway administration dismissed him for this activity and that he later found work with the railway union, becoming a professional organiser. During the election campaign it describes, he held 58 meetings."
+        },
+        {
+          "it": "Nel 1905 le organizzazioni ferroviarie proposero Kopač alla guida del segretariato sindacale jugoslavo aperto a Trieste. Nel 1908 intervenne su salari promessi e alloggi; nel 1913 il masthead di Železničar lo nomina editore e redattore responsabile e il resoconto della riunione dei ferrovieri meridionali gli attribuisce una relazione sul loro stato.",
+          "sl": "Železničarske organizacije so leta 1905 Kopača predlagale za vodjo jugoslovanskega sindikalnega tajništva v Trstu. Leta 1908 je govoril o obljubljenih plačah in stanovanjih; leta 1913 ga gerenza časnika Železničar navaja kot izdajatelja in odgovornega urednika, poročilo z zbora južnih železničarjev pa mu pripisuje referat o njihovem položaju.",
+          "en": "In 1905, railway organisations proposed Kopač to lead the Yugoslav trade union secretariat established in Trieste. In 1908 he spoke about promised wages and housing; in 1913, Železničar’s masthead named him as publisher and responsible editor, and the report on Southern Railway employees’ meeting credited him with a presentation on their situation."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Il nome sulla gerenza",
+          "sl": "Ime v gerenzi",
+          "en": "The name in the masthead"
+        },
+        "body": {
+          "it": "Il numero del 15 ottobre 1913 riporta Josip Kopač come editore e redattore responsabile. Nello stesso numero una cronaca lo cita come relatore sulla condizione dei ferrovieri. Il ruolo è esplicito; non è una prova che in quel momento fosse ancora dipendente della ferrovia.",
+          "sl": "Številka z dne 15. oktobra 1913 navaja Josipa Kopača kot izdajatelja in odgovornega urednika. V istem časniku poročilo omenja njegov referat o položaju železničarjev. Funkcija je jasna, vendar to ne dokazuje, da je bil takrat še zaposlen na železnici.",
+          "en": "The issue of 15 October 1913 names Josip Kopač as publisher and responsible editor. A report in the same issue mentions his presentation on railway workers’ conditions. The role is clear; it does not prove he was still a railway employee at that time."
+        },
+        "sourceUrl": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-3UYB8ETK/4461f8d4-8c35-4a97-83e5-6c8f01cc5167/PDF#page=1"
+      },
+      "sources": [
+        {
+          "title": "Dolenjski list, št. 18–19 (1551–1552)",
+          "url": "https://dolenjskilist.svet24.si/media/arhiv-pdf/dl/1979/DL_1979_05_10_18-19_1551-1552.pdf#page=4",
+          "by": {
+            "it": "Dolenjski list",
+            "sl": "Dolenjski list",
+            "en": "Dolenjski list"
+          },
+          "date": {
+            "it": "10 maggio 1979",
+            "sl": "10. maj 1979",
+            "en": "10 May 1979"
+          },
+          "detail": {
+            "it": "La pagina PDF 4 ricorda Josip Kopač: nascita nel 1863 a Kandija, formazione scolastica, impiego ferroviario, licenziamento per l’attività operaia, lavoro per il sindacato ferroviario e 58 comizi nel periodo elettorale descritto.",
+            "sl": "Stran 4 v PDF-ju opisuje Josipa Kopača: rojstvo leta 1863 v Kandiji, šolanje, zaposlitev na železnici, odpustitev zaradi delavskega gibanja, zaposlitev v železničarskem sindikatu in 58 zborovanj v opisani volilni kampanji.",
+            "en": "PDF page 4 profiles Josip Kopač: born in Kandija in 1863, his schooling, railway employment, dismissal for labour activism, work for the railway union and 58 meetings during the election campaign described."
+          }
+        },
+        {
+          "title": "Ustanovitev socialdemokratskega tajništva leta 1905 v Trstu",
+          "url": "https://zdjp.si/wp-content/uploads/1994/07/ANNALES5-94PDF-A.compressed.pdf#page=237",
+          "by": {
+            "it": "Miroslav Stiplovšek · Annales 5",
+            "sl": "Miroslav Stiplovšek · Annales 5",
+            "en": "Miroslav Stiplovšek · Annales 5"
+          },
+          "date": {
+            "it": "1994, pp. 227–240",
+            "sl": "1994, str. 227–240",
+            "en": "1994, pp. 227–240"
+          },
+          "detail": {
+            "it": "Lo studio ricostruisce la formazione del segretariato sindacale a Trieste nel 1905 e riferisce che le organizzazioni ferroviarie proposero Josip Kopač alla guida.",
+            "sl": "Razprava opisuje ustanovitev sindikalnega tajništva v Trstu leta 1905 in navaja, da so železničarske organizacije za vodjo predlagale Josipa Kopača.",
+            "en": "The study reconstructs the establishment of the trade union secretariat in Trieste in 1905 and reports that railway organisations proposed Josip Kopač to lead it."
+          }
+        },
+        {
+          "title": "Železničar, letnik I, št. 2",
+          "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-23KWZVBA/77d1451a-b5b3-47ab-8e09-38ee5649ba74/PDF#page=2",
+          "by": {
+            "it": "Glasilo slovenskih železniških nastavljencev",
+            "sl": "Glasilo slovenskih železniških nastavljencev",
+            "en": "Journal of Slovenian Railway Employees"
+          },
+          "date": {
+            "it": "15 marzo 1908; assemblea del 7 marzo",
+            "sl": "15. marec 1908; zbor 7. marca",
+            "en": "15 March 1908; meeting on 7 March"
+          },
+          "detail": {
+            "it": "La risoluzione degli impiegati delle ferrovie statali a Trieste chiede alloggi, un supplemento del 10% per le linee verso Podbrdo e Parenzo e quote di affitto differenziate. Il giornale riferisce anche l’intervento di Kopač e il termine del 1 aprile fissato al ministero.",
+            "sl": "Resolucija uslužbencev državne železnice v Trstu zahteva stanovanja, 10-odstotni dodatek za progi proti Podbrdu in Poreču ter različne stanovanjske dodatke. Časnik poroča tudi o Kopačevem govoru in roku 1. aprila, ki ga je skupina določila ministrstvu.",
+            "en": "The resolution by state railway employees in Trieste requests housing, a 10% supplement for the lines toward Podbrdo and Poreč, and differentiated rent allowances. The paper also records Kopač’s speech and the 1 April deadline set for the ministry."
+          }
+        },
+        {
+          "title": "Železničar, letnik VI, št. 20",
+          "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-3UYB8ETK/4461f8d4-8c35-4a97-83e5-6c8f01cc5167/PDF#page=8",
+          "by": {
+            "it": "Glasilo slovenskih železniških nastavljencev",
+            "sl": "Glasilo slovenskih železniških nastavljencev",
+            "en": "Journal of Slovenian Railway Employees"
+          },
+          "date": {
+            "it": "15 ottobre 1913; riunione del 10 ottobre",
+            "sl": "15. oktober 1913; zbor 10. oktobra",
+            "en": "15 October 1913; meeting on 10 October"
+          },
+          "detail": {
+            "it": "L’articolo Impozantna manifestacija tržaških železničarjev riferisce della riunione dei lavoratori della Ferrovia Meridionale, identifica il presidente della sezione solo come Bahun e dice che quasi tutte le richieste furono accolte. Il nome proprio non compare.",
+            "sl": "Članek Impozantna manifestacija tržaških železničarjev opisuje zbor delavcev Južne železnice, predsednika skupine navaja le s priimkom Bahun in poroča, da so bile skoraj vse zahteve sprejete. Imena ne navede.",
+            "en": "The article Impozantna manifestacija tržaških železničarjev reports on the Southern Railway workers’ meeting, identifies the group chair only as Bahun and says almost all demands were accepted. It does not give a first name."
+          }
+        },
+        {
+          "title": "Železničar, letnik VI, št. 20 · naslovnica",
+          "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-3UYB8ETK/4461f8d4-8c35-4a97-83e5-6c8f01cc5167/PDF#page=1",
+          "by": {
+            "it": "Glasilo slovenskih železniških nastavljencev",
+            "sl": "Glasilo slovenskih železniških nastavljencev",
+            "en": "Journal of Slovenian Railway Employees"
+          },
+          "date": {
+            "it": "15 ottobre 1913",
+            "sl": "15. oktober 1913",
+            "en": "15 October 1913"
+          },
+          "detail": {
+            "it": "La gerenza del numero nomina Josip Kopač come editore e redattore responsabile.",
+            "sl": "Gerenza številke imenuje Josipa Kopača kot izdajatelja in odgovornega urednika.",
+            "en": "The issue’s masthead names Josip Kopač as publisher and responsible editor."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://dolenjskilist.svet24.si/media/arhiv-pdf/dl/1979/DL_1979_05_10_18-19_1551-1552.pdf#page=4"
+        ],
+        [
+          "https://dolenjskilist.svet24.si/media/arhiv-pdf/dl/1979/DL_1979_05_10_18-19_1551-1552.pdf#page=4"
+        ],
+        [
+          "https://zdjp.si/wp-content/uploads/1994/07/ANNALES5-94PDF-A.compressed.pdf#page=237",
+          "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-23KWZVBA/77d1451a-b5b3-47ab-8e09-38ee5649ba74/PDF#page=2",
+          "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-3UYB8ETK/4461f8d4-8c35-4a97-83e5-6c8f01cc5167/PDF#page=8",
+          "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-3UYB8ETK/4461f8d4-8c35-4a97-83e5-6c8f01cc5167/PDF#page=1"
+        ]
+      ],
+      "useStudyImage": false
+    },
+    {
+      "id": "andrej-bahun",
+      "name": "Andrej Bahun",
+      "when": "1874–1957",
+      "era": "impero",
+      "placeId": "trieste",
+      "place": {
+        "it": "Trieste e Maribor",
+        "sl": "Trst in Maribor",
+        "en": "Trieste and Maribor"
+      },
+      "title": {
+        "it": "Un ferroviere nell’organizzazione operaia",
+        "sl": "Železničar v delavski organizaciji",
+        "en": "A railway worker in the labour movement"
+      },
+      "intro": {
+        "it": "Le fonti biografiche seguono Andrej Bahun dalla giovinezza di lavori manuali al servizio ferroviario a Maribor e Trieste, poi all’organizzazione sindacale. Un giornale del 1913 nomina un Bahun a capo dei ferrovieri della Meridionale a Trieste, ma non ne scrive il nome proprio.",
+        "sl": "Biografski viri spremljajo Andreja Bahuna od zgodnjih fizičnih del do železniške službe v Mariboru in Trstu ter pozneje sindikalnega organiziranja. Časnik iz leta 1913 omenja Bahuna na čelu železničarjev Južne železnice v Trstu, ne navede pa njegovega imena.",
+        "en": "Biographical sources trace Andrej Bahun from early manual work to railway employment in Maribor and Trieste, then to union organising. A 1913 newspaper names a Bahun as head of Southern Railway workers in Trieste, but gives no first name."
+      },
+      "headings": [
+        {
+          "it": "Un’infanzia di lavori",
+          "sl": "Otroštvo, zaznamovano z delom",
+          "en": "A childhood of work"
+        },
+        {
+          "it": "La ferrovia fra Maribor e Trieste",
+          "sl": "Železnica med Mariborom in Trstom",
+          "en": "Railway work between Maribor and Trieste"
+        },
+        {
+          "it": "Organizzarsi e lasciare una testimonianza",
+          "sl": "Organiziranje in spomini",
+          "en": "Organising and leaving a record"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Andrej Bahun nacque il 25 novembre 1874 a Dolnje Ladanje, nell’attuale Croazia. Rimasto orfano da bambino, lavorò come pastore, bracciante, apprendista mugnaio e fattorino di birra. Questa sequenza di mestieri, ricostruita dal biografo Bernard Špacapan, mostra quanto presto dovette guadagnarsi da vivere.",
+          "sl": "Andrej Bahun se je rodil 25. novembra 1874 v Dolnjem Ladanju na današnjem Hrvaškem. Kot sirota je že zgodaj delal kot pastir, kmečki hlapec, mlinarski vajenec in raznašalec piva. Biograf Bernard Špacapan navaja te poklice kot dokaz, kako zgodaj si je moral služiti kruh.",
+          "en": "Andrej Bahun was born on 25 November 1874 in Dolnje Ladanje, in present-day Croatia. Orphaned as a child, he worked as a shepherd, farmhand, mill apprentice and beer carrier. Biographer Bernard Špacapan records these jobs as evidence of how early Bahun had to earn a living."
+        },
+        {
+          "it": "Dopo il servizio militare lavorò in una cartiera, poi si impiegò sulla ferrovia, prima a Maribor e poi a Trieste. Il profilo biografico colloca il suo lavoro triestino dal 1901 al gennaio 1919, quando dovette trasferirsi nel nuovo Regno dei Serbi, Croati e Sloveni. Più tardi tornò a Maribor.",
+          "sl": "Po vojaški službi je delal v papirnici, nato pa se zaposlil na železnici, najprej v Mariboru in nato v Trstu. Biografsko geslo navaja, da je v Trstu delal od leta 1901 do januarja 1919, ko se je moral preseliti v novo Kraljevino Srbov, Hrvatov in Slovencev. Pozneje se je vrnil v Maribor.",
+          "en": "After military service he worked in a paper mill, then joined the railway, first in Maribor and later in Trieste. The biographical entry places his Trieste employment from 1901 to January 1919, when he had to move to the new Kingdom of Serbs, Croats and Slovenes. He later returned to Maribor."
+        },
+        {
+          "it": "All’inizio del Novecento entrò nel movimento per i diritti dei lavoratori; in seguito fu dirigente sindacale e consigliere comunale socialista a Maribor. Scrisse memorie pubblicate in estratti nel 1969. Nel numero del 1913 di Železničar, un Bahun presiede la sezione della Meridionale a Trieste: la coincidenza di luogo, periodo e lavoro rende plausibile che fosse Andrej, ma la fonte non basta a provarlo.",
+          "sl": "V začetku 20. stoletja se je vključil v delavsko gibanje; pozneje je bil sindikalni vodja in socialistični mestni svetnik v Mariboru. Napisal je spomine, katerih odlomki so izšli leta 1969. V številki časnika Železničar iz leta 1913 predseduje tržaški skupini Južne železnice Bahun: kraj, čas in poklic govorijo v prid temu, da je šlo za Andreja, vendar vir tega ne dokazuje.",
+          "en": "In the early twentieth century he joined the movement for workers’ rights; later he was a union leader and socialist city councillor in Maribor. He wrote memoirs, excerpts of which appeared in 1969. In a 1913 issue of Železničar, a Bahun chairs the Southern Railway group in Trieste. The place, period and occupation make Andrej a plausible identification, but the source does not prove it."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Un presidente indicato solo come Bahun",
+          "sl": "Predsednik, naveden le kot Bahun",
+          "en": "A chair identified only as Bahun"
+        },
+        "body": {
+          "it": "Nel resoconto della riunione del 10 ottobre 1913 il presidente della sezione della Meridionale è chiamato solo «Bahun». La biografia di Andrej lo colloca fra i ferrovieri di Trieste in quegli anni. L’incrocio è plausibile ma non conclusivo, perché il giornale non riporta il nome proprio.",
+          "sl": "V poročilu o zboru 10. oktobra 1913 je predsednik skupine Južne železnice naveden le kot »Bahun«. Andrejev življenjepis ga v teh letih umešča med železničarje v Trstu. Povezava je verjetna, vendar ne dokončna, ker časnik ne navede imena.",
+          "en": "In the report on the 10 October 1913 meeting, the Southern Railway group chair is identified only as “Bahun.” Andrej’s biography places him among Trieste railway workers in those years. The link is plausible but not conclusive because the newspaper gives no first name."
+        },
+        "sourceUrl": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-3UYB8ETK/4461f8d4-8c35-4a97-83e5-6c8f01cc5167/PDF#page=8"
+      },
+      "sources": [
+        {
+          "title": "Bahun, Andrej (1874–1957)",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi1001400/",
+          "by": {
+            "it": "Bernard Špacapan · Slovenska biografija · SAZU / ZRC",
+            "sl": "Bernard Špacapan · Slovenska biografija · SAZU / ZRC",
+            "en": "Bernard Špacapan · Slovenska biografija · SAZU / ZRC"
+          },
+          "date": {
+            "it": "2013, voce dal Primorski slovenski biografski leksikon",
+            "sl": "2013, geslo iz Primorskega slovenskega biografskega leksikona",
+            "en": "2013, entry from the Primorski slovenski biografski leksikon"
+          },
+          "detail": {
+            "it": "Il profilo documenta nascita, lavori giovanili, occupazione ferroviaria a Maribor e Trieste, attività sindacale e ricordi autobiografici di Bahun. Registra il lavoro a Trieste dal 1901 al gennaio 1919.",
+            "sl": "Geslo opisuje Bahunovo rojstvo, zgodnja dela, zaposlitev na železnici v Mariboru in Trstu, sindikalno delovanje ter spomine. Navaja, da je v Trstu delal od leta 1901 do januarja 1919.",
+            "en": "The entry documents Bahun’s birth, early jobs, railway employment in Maribor and Trieste, union activity and memoirs. It records his work in Trieste from 1901 to January 1919."
+          }
+        },
+        {
+          "title": "Železničar, letnik VI, št. 20",
+          "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-3UYB8ETK/4461f8d4-8c35-4a97-83e5-6c8f01cc5167/PDF#page=8",
+          "by": {
+            "it": "Glasilo slovenskih železniških nastavljencev",
+            "sl": "Glasilo slovenskih železniških nastavljencev",
+            "en": "Journal of Slovenian Railway Employees"
+          },
+          "date": {
+            "it": "15 ottobre 1913; riunione del 10 ottobre",
+            "sl": "15. oktober 1913; zbor 10. oktobra",
+            "en": "15 October 1913; meeting on 10 October"
+          },
+          "detail": {
+            "it": "L’articolo Impozantna manifestacija tržaških železničarjev riferisce della riunione dei lavoratori della Ferrovia Meridionale, identifica il presidente della sezione solo come Bahun e dice che quasi tutte le richieste furono accolte. Il nome proprio non compare.",
+            "sl": "Članek Impozantna manifestacija tržaških železničarjev opisuje zbor delavcev Južne železnice, predsednika skupine navaja le s priimkom Bahun in poroča, da so bile skoraj vse zahteve sprejete. Imena ne navede.",
+            "en": "The article Impozantna manifestacija tržaških železničarjev reports on the Southern Railway workers’ meeting, identifies the group chair only as Bahun and says almost all demands were accepted. It does not give a first name."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi1001400/"
+        ],
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi1001400/"
+        ],
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi1001400/",
+          "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-3UYB8ETK/4461f8d4-8c35-4a97-83e5-6c8f01cc5167/PDF#page=8"
+        ]
+      ],
+      "useStudyImage": false
+    }
+  ]
+}

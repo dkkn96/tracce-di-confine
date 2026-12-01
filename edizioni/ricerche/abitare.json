@@ -200,6 +200,7 @@
       ],
       "people": [],
       "timeline": {
+        "sortDate": "1950",
         "before": "london",
         "era": "frontiera",
         "when": {

@@ -994,6 +994,7 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
 .verg-book-frame{height:clamp(23rem,64vh,42rem)}
 .verg-film-frame{aspect-ratio:16/9}
 .verg-section h3{margin:1.55rem 0 .45rem;font:600 clamp(1.35rem,2.1vw,1.8rem)/1.15 var(--serif)}
+.verg-section>.verg-radivo-pages{margin-top:.45rem;color:var(--mute);font-size:.92rem;line-height:1.7}
 
 .study-invitation{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.35fr);align-items:center;gap:clamp(1.4rem,4vw,4rem);padding:clamp(1.25rem,3vw,2.4rem);border-block:1px solid var(--line);margin:2.4rem 0;background:#f0ede3}
 .study-cover img{display:block;width:100%;height:auto}
@@ -1028,3 +1029,5 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
 
 .map-label-copy{max-width:12em;white-space:normal;text-align:center;line-height:1.13}
 @media (max-width:850px){.map-label-copy{max-width:8.6em}.map-regional .map-label-copy{max-width:6.5em}}
+.research-cards .shelf-names{display:block;color:var(--mute);font-size:.87rem;line-height:1.55;margin:.8rem 0 0}
+.research-cards a:not(:has(>img)){padding:.1rem .25rem 1rem;border-top:3px solid var(--line)}

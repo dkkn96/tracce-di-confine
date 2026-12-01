@@ -9,6 +9,12 @@ class PlaceNames:
     def __init__(self, site):
         data = json.loads((site / 'edizioni/toponimi.json').read_text())
         self.search = [p['forms'] for p in data['places']]
+        owners = {}
+        for place in data['places']:
+            for form in place['forms']:
+                if form in owners and owners[form] != place['it']:
+                    raise ValueError(f'Ambiguous place name {form!r}: {owners[form]} and {place["it"]}')
+                owners[form] = place['it']
         self.rules = {}
         self.labels = {}
         self.matches = {}
@@ -18,6 +24,8 @@ class PlaceNames:
             for place in data['places']:
                 forms = place['forms']
                 for form in forms:
+                    if place.get('contextOnly'):
+                        continue
                     labels[form] = place[lang]
                     if lang != 'en':
                         words[form] = place[lang]
@@ -52,5 +60,7 @@ class PlaceNames:
         # The browser compiles the very same literal rules with Unicode word boundaries.
         for lang, words in self.rules.items():
             payload = {'rules': words, 'labels': self.labels[lang], 'search': self.search}
+            if lang != 'it':
+                payload['italian'] = {'rules': self.rules['it'], 'labels': self.labels['it']}
             (site / 'edizioni' / ('nomi-' + lang + '.js')).write_text(
                 'window.ATLAS_PLACE_NAMES = ' + json.dumps(payload, ensure_ascii=False, separators=(',', ':')) + ';\n')

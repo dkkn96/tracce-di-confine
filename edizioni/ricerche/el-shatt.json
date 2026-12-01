@@ -1,0 +1,861 @@
+{
+  "id": "el-shatt",
+  "title": {
+    "it": "Dalle isole dalmate a El Shatt: fuga, vita quotidiana e ritorno",
+    "sl": "Z dalmatinskih otokov v El Shatt: beg, vsakdanje življenje in vrnitev",
+    "en": "From the Dalmatian islands to El Shatt: flight, daily life and return"
+  },
+  "intro": {
+    "it": "Alla fine del 1943 migliaia di civili dalmati cercarono scampo all’avanzata tedesca. Dalle isole raggiunsero l’Italia e molti proseguirono verso i campi di El Shatt, nel Sinai. Un quaderno di scuola, le illustrazioni di due artisti e le liste dei rimpatri raccontano come si visse in Egitto nell’attesa del ritorno.",
+    "en": "At the end of 1943 thousands of Dalmatian civilians fled the German advance. From the islands they reached Italy, and many went on to the camps of El Shatt in Sinai. A school notebook, the work of two illustrators and repatriation lists tell us how they lived in Egypt while waiting to return.",
+    "sl": "Konec leta 1943 so tisoči dalmatinskih civilistov bežali pred nemškim napredovanjem. Z otokov so prišli v Italijo, mnogi pa so odšli naprej v taborišča El Shatt na Sinaju. Šolski zvezek, delo dveh ilustratorjev in seznami povratnikov pričajo o njihovem življenju v Egiptu med čakanjem na vrnitev."
+  },
+  "journey": {
+    "title": {
+      "it": "Dalla Dalmazia al Sinai",
+      "en": "From Dalmatia to Sinai",
+      "sl": "Iz Dalmacije na Sinaj"
+    },
+    "note": {
+      "it": "L’inventario dell’Archivio di Stato di Spalato documenta i trasferimenti collettivi dalla Dalmazia all’Italia e poi in Egitto. I punti seguono l’ordine delle tappe. Per ricostruire il viaggio di una singola persona occorre confrontarli con una lista d’imbarco o di rimpatrio.",
+      "en": "The State Archives in Split document collective transfers from Dalmatia to Italy and then to Egypt. The points follow the order of the stops. An embarkation or repatriation list is needed to reconstruct an individual journey.",
+      "sl": "Inventar Državnega arhiva v Splitu dokumentira skupinske prevoze iz Dalmacije v Italijo in nato v Egipt. Točke si sledijo po vrstnem redu postaj. Za rekonstrukcijo poti posameznika potrebujemo tudi seznam vkrcanih oseb ali povratnikov."
+    },
+    "stops": [
+      {
+        "name": {
+          "it": "Isola di Lissa",
+          "en": "Island of Vis / Lissa",
+          "sl": "Otok Vis"
+        },
+        "detail": {
+          "it": "Dal 31 dicembre 1943 i profughi furono trasferiti dall’isola verso l’Italia. Il punto individua l’isola. L’inventario lascia aperta la posizione del molo d’imbarco.",
+          "en": "From 31 December 1943 refugees were transferred from the island to Italy. The point identifies the island. The inventory leaves the exact embarkation quay open.",
+          "sl": "Od 31. decembra 1943 so begunce z otoka prevažali v Italijo. Točka označuje otok. Natančno pristanišče vkrcanja v inventarju ni navedeno."
+        },
+        "lat": 43.045,
+        "lon": 16.15167,
+        "sourceUrl": "https://www.marineregions.org/gazetteer.php?id=20591&p=details",
+        "short": {
+          "it": "Lissa",
+          "en": "Vis / Lissa",
+          "sl": "Vis"
+        }
+      },
+      {
+        "name": {
+          "it": "Porto di Bari",
+          "en": "Port of Bari",
+          "sl": "Pristanišče v Bariju"
+        },
+        "detail": {
+          "it": "Bari fu il principale porto di arrivo indicato dal fondo archivistico. Il punto segue le coordinate generali del porto pubblicate dall’Istituto Idrografico della Marina.",
+          "en": "Bari was the main port of arrival named in the archive. The point uses the Italian Navy’s Hydrographic Institute reference for the harbour.",
+          "sl": "Bari je bil po arhivskem gradivu glavno pristanišče prihoda. Točka sledi koordinatam za pristanišče, ki jih je objavil hidrografski inštitut italijanske mornarice."
+        },
+        "lat": 41.15,
+        "lon": 16.85,
+        "sourceUrl": "https://www.marina.difesa.it/noi-siamo-la-marina/pilastro-logistico/scientifici/idrografico/Documents/idrografico/avvisi/2019/14_19.pdf#page=16",
+        "short": {
+          "it": "Bari",
+          "en": "Bari",
+          "sl": "Bari"
+        }
+      },
+      {
+        "name": {
+          "it": "Area dei campi di El Shatt, presso Suez",
+          "en": "El Shatt camp area, near Suez",
+          "sl": "Območje taborišč El Shatt pri Suezu"
+        },
+        "detail": {
+          "it": "La maggioranza proseguì per l’Egitto. A est del canale di Suez, il cimitero a forma di stella descritto da Florian Bieber permette di localizzare l’area dei campi, circa dieci chilometri a nord-est della città.",
+          "en": "Most refugees continued to Egypt. East of the Suez Canal, the star-shaped cemetery documented by Florian Bieber locates the camp area roughly ten kilometres northeast of the city.",
+          "sl": "Večina je nadaljevala pot v Egipt. Vzhodno od Sueškega prekopa zvezdasto pokopališče, ki ga opisuje Florian Bieber, označuje območje taborišč približno deset kilometrov severovzhodno od mesta."
+        },
+        "lat": 30.0361667,
+        "lon": 32.6133056,
+        "sourceUrl": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4088E6E6287587AC3477CB624B0E5DB2/S0037677920000856a.pdf/building_yugoslavia_in_the_sand_dalmatian_refugees_in_egypt_19441946.pdf#page=1",
+        "short": {
+          "it": "El Shatt",
+          "en": "El Shatt",
+          "sl": "El Shatt"
+        }
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": "isole-italia-egitto",
+      "placeId": "split",
+      "years": "1943–1944",
+      "title": {
+        "it": "Dalle isole alla traversata verso l’Egitto",
+        "sl": "Z otokov na pot proti Egiptu",
+        "en": "From the islands across to Egypt"
+      },
+      "paragraphs": [
+        {
+          "it": "L’inventario del fondo HR-DAST-23 racconta che, dopo la capitolazione italiana, le forze tedesche si avvicinarono a Spalato e alla Dalmazia. Per proteggere i civili non combattenti si decise di trasferirli sulle isole della Dalmazia centrale. Nel novembre 1943 il Comitato centrale del rifugio fu eletto a Vrboska, sull’isola di Lesina (Hvar); le fonti collocano quindi l’organizzazione sulle isole, non nella città di Spalato.",
+          "sl": "Popis fonda HR-DAST-23 navaja, da so se po italijanski kapitulaciji nemške sile približale Splitu in Dalmaciji. Civilno prebivalstvo, ki ni sodelovalo v bojih, so zato nameravali umakniti na otoke srednje Dalmacije. Novembra 1943 so Centralni odbor zbega izvolili v Vrboski na Hvaru; viri torej organizacijo umeščajo na otoke, ne v mesto Split.",
+          "en": "The HR-DAST-23 inventory says German forces advanced toward Split and Dalmatia after Italy’s capitulation. To protect non-combatants, the plan was to move civilians to the central Dalmatian islands. In November 1943 the Central Refugee Committee was elected at Vrboska on Hvar; the sources place this organization on the islands, not in the city of Split."
+        },
+        {
+          "it": "Il trasferimento organizzato da Lissa (Vis) all’Italia iniziò il 31 dicembre 1943, soprattutto attraverso il porto di Bari. L’inventario distingue due destinazioni: la maggioranza fu poi imbarcata su navi alleate per l’Egitto, mentre circa settemila persone rimasero nei campi dell’Italia meridionale. Il dato descrive gruppi e istituzioni; da solo non prova il porto o la data di partenza di una singola persona.",
+          "sl": "Organizirani prevoz z Visa v Italijo se je začel 31. decembra 1943, večinoma prek pristanišča v Bariju. Popis ločuje dve nadaljnji poti: večino so zavezniške ladje odpeljale v Egipt, približno sedem tisoč ljudi pa je ostalo v taboriščih južne Italije. Ta podatek opisuje skupine in ustanove; sam po sebi ne dokazuje pristanišča ali datuma odhoda posameznika.",
+          "en": "The organized transfer from Vis to Italy began on 31 December 1943, mainly through the port of Bari. The inventory distinguishes two destinations: most people were later carried by Allied ships to Egypt, while about seven thousand remained in camps in southern Italy. This describes groups and institutions; on its own, it does not establish an individual’s departure port or date."
+        },
+        {
+          "it": "Per il tratto egiziano, la ricerca di Mackinnon e White ricostruisce un itinerario di trasferimento via mare a Port Said, poi in treno verso Suez, attraverso il canale e infine in camion fino ai campi del Sinai. È una ricostruzione delle procedure di trasporto, non la prova che ogni famiglia abbia seguito ogni passaggio nello stesso ordine. Il titolo archivistico «Jugoslavenski zbjeg u Egiptu» è il nome del fondo documentario; i luoghi della rotta sono Lesina, Lissa, Bari, Port Said e il Sinai.",
+          "sl": "Za egiptovski del poti raziskava Mackinnonove in Whitea opisuje prevoz po morju do Port Saida, nato z vlakom proti Suezu, čez prekop in s tovornjaki do taborišč na Sinaju. Gre za rekonstrukcijo prevoznih postopkov, ne za dokaz, da je vsaka družina opravila vse etape v enakem zaporedju. Arhivski naslov »Jugoslavenski zbjeg u Egiptu« je ime fonda; kraji na poti so Hvar, Vis, Bari, Port Said in Sinaj.",
+          "en": "For the Egyptian leg, Mackinnon and White reconstruct a transfer by sea to Port Said, then by train toward Suez, across the canal and by truck to camps in Sinai. This describes transport procedures; it does not prove that every family followed every step in the same order. “Jugoslavenski zbjeg u Egiptu” is the archival fonds title; the route’s places are Hvar, Vis, Bari, Port Said and Sinai."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Sumarni inventar: Jugoslavenski zbjeg u Egiptu, 1944.–1946.",
+          "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=3",
+          "by": {
+            "it": "Državni arhiv u Splitu · Maja Kovačević Kuzmanić",
+            "sl": "Državni arhiv v Splitu · Maja Kovačević Kuzmanić",
+            "en": "State Archives in Split · Maja Kovačević Kuzmanić"
+          },
+          "date": {
+            "it": "Inventario, 2021; fondo 1943–1946",
+            "sl": "Popis, 2021; fond 1943–1946",
+            "en": "Inventory, 2021; fonds 1943–1946"
+          },
+          "detail": {
+            "it": "L’inventario del fondo HR-DAST-23 descrive il trasferimento dalle isole, l’avvio del 31 dicembre 1943, il passaggio per Bari e la distinzione tra campi italiani e campi egiziani. È un inventario archivistico, non un diario individuale. Per riprodurre i documenti originali valgono le condizioni dell’archivio; qui si cita il catalogo senza riprodurne le carte.",
+            "sl": "Popis fonda HR-DAST-23 opisuje prevoz z otokov, začetek 31. decembra 1943, pot prek Barija ter razliko med taborišči v Italiji in Egiptu. Gre za arhivski popis, ne za osebni dnevnik. Za reprodukcijo izvirnih dokumentov veljajo pogoji arhiva; tukaj je naveden katalog, listine pa niso reproducirane.",
+            "en": "The HR-DAST-23 inventory describes transfer from the islands, the start on 31 December 1943, the route through Bari, and the distinction between camps in Italy and Egypt. It is an archival inventory, not an individual diary. The archive’s rules govern reproduction of original records; this entry cites the finding aid without reproducing documents."
+          }
+        },
+        {
+          "title": "El Shatt – Zbjeg iz Hrvatske u pustinji Sinaja, Egipat (1944. – 1946.)",
+          "url": "https://www.hismus.hr/hr/izlozbe/arhiva-izlozbi/el-shatt-zbjeg-iz-hrvatske-u-pustinji-sinaja-egipat-1944-1946/",
+          "by": {
+            "it": "Hrvatski povijesni muzej",
+            "sl": "Hrvatski povijesni muzej",
+            "en": "Croatian History Museum"
+          },
+          "date": {
+            "it": "Mostra 2007–2008",
+            "sl": "Razstava 2007–2008",
+            "en": "Exhibition 2007–2008"
+          },
+          "detail": {
+            "it": "La scheda del museo presenta il percorso dalla costa dalmata e dalle isole, attraverso l’Italia meridionale, fino ai campi del Sinai; indica un periodo da febbraio 1944 a marzo 1946 e oltre 30.000 evacuati. Il dato è quello del museo e non sostituisce le liste nominative.",
+            "sl": "Muzejski zapis opisuje pot z dalmatinske obale in otokov prek južne Italije do taborišč na Sinaju; navaja obdobje od februarja 1944 do marca 1946 in več kot 30.000 evakuiranih. To je muzejski podatek, ki ne nadomešča poimenskih seznamov.",
+            "en": "The museum’s exhibition record presents a route from the Dalmatian coast and islands through southern Italy to the Sinai camps; it gives a period from February 1944 to March 1946 and more than 30,000 evacuees. This is the museum’s figure, not a substitute for named lists."
+          }
+        },
+        {
+          "title": "What Becomes a Refugee Camp? Making Camps for European Refugees in North Africa and the Middle East, 1943–46",
+          "url": "https://academic.oup.com/jrs/advance-article/doi/10.1093/jrs/fead042/7223947",
+          "by": {
+            "it": "Katherine Mackinnon e Benjamin Thomas White",
+            "sl": "Katherine Mackinnon in Benjamin Thomas White",
+            "en": "Katherine Mackinnon and Benjamin Thomas White"
+          },
+          "date": {
+            "it": "2023",
+            "sl": "2023",
+            "en": "2023"
+          },
+          "detail": {
+            "it": "Studio storico sul funzionamento dei campi nordafricani e mediorientali; ricostruisce le procedure di trasferimento in Egitto da porti, ferrovia, canale e camion. Consultato come ricerca, non come testimonianza di un singolo profugo.",
+            "sl": "Zgodovinska raziskava delovanja taborišč v severni Afriki in na Bližnjem vzhodu; opisuje prevoze v Egipt po morju, železnici, čez prekop in s tovornjaki. Uporabljena je kot raziskava, ne kot pričevanje posameznega begunca.",
+            "en": "A historical study of refugee camps in North Africa and the Middle East; it reconstructs transfers in Egypt by ship, rail, canal crossing and truck. Used here as research, not as the testimony of an individual refugee."
+          }
+        }
+      ],
+      "people": [
+        "vojka-ruzic",
+        "kuzma-vitaljic"
+      ],
+      "timeline": {
+        "before": "pupoviolence",
+        "sourceUrl": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=3",
+        "sortDate": "1943-12-31",
+        "when": {
+          "it": "31 dicembre 1943",
+          "sl": "31. december 1943",
+          "en": "31 December 1943"
+        },
+        "title": {
+          "it": "Inizia il trasferimento da Lissa all’Italia",
+          "sl": "Z Visa se začne prevoz beguncev v Italijo",
+          "en": "The transfer from Vis to Italy begins"
+        },
+        "era": "occupazioni",
+        "description": {
+          "it": "Secondo l’inventario dell’Archivio di Stato di Spalato comincia il trasferimento sistematico dei profughi dall’isola di Lissa all’Italia. La maggior parte passa per Bari. La tappa egiziana del viaggio viene dopo.",
+          "en": "The State Archives in Split date the start of the organised evacuation from Vis / Lissa to Italy to this day. Most refugees passed through Bari. The journey to Egypt came later.",
+          "sl": "Po podatkih inventarja Državnega arhiva v Splitu se tega dne začne organiziran prevoz beguncev z Visa v Italijo. Večina potuje prek Barija. Pot v Egipt sledi pozneje."
+        },
+        "beforeWhen": "Maggio–giugno 1945"
+      }
+    },
+    {
+      "id": "vita-quotidiana",
+      "placeId": "el-shatt",
+      "years": "1944–1945",
+      "title": {
+        "it": "Tende, scuola, lavoro e musica",
+        "sl": "Šotori, šola, delo in glasba",
+        "en": "Tents, school, work and music"
+      },
+      "paragraphs": [
+        {
+          "it": "L’inventario di Spalato descrive sette campi nel complesso, suddivisi in distretti: ciascun distretto comprendeva 50–70 tende e una tenda ospitava in genere 10–20 persone. I nomi registrati includono El Shatt, Khatatba e Tolumbat. Sono misure amministrative di un’organizzazione collettiva, non un’indicazione che tutte le tende avessero la stessa capienza o le stesse condizioni.",
+          "sl": "Popis iz Splita opisuje sedem taborišč v kompleksu, razdeljenih na okraje: vsak okraj je obsegal 50–70 šotorov, v posameznem šotoru pa je običajno živelo 10–20 ljudi. Zapisana imena vključujejo El Shatt, Khatatbo in Tolumbat. To so upravni podatki o skupni organizaciji, ne dokaz, da so bili vsi šotori enako veliki ali v enakih razmerah.",
+          "en": "The Split inventory describes seven camps in the complex, divided into districts: each district had 50–70 tents, and a tent usually housed 10–20 people. Recorded camp names include El Shatt, Khatatba and Tolumbat. These are administrative figures for a collective system, not proof that every tent had the same capacity or conditions."
+        },
+        {
+          "it": "I comitati del rifugio gestivano i campi e i distretti attraverso uffici amministrativi, economici, scolastici, culturali, sanitari e tecnici. Le carte elencano ambulatori, personale ospedaliero, distribuzione di vestiti e calzature, scuola e attività culturali. Lo studio di Kornelija Ajlec ricostruisce anche la politica del governo egiziano: l’accoglienza era condizionata da garanzie di rimpatrio, dalla scelta dei luoghi e da limiti alla pubblicità locale. È una ricostruzione storica della politica, non una voce egiziana in prima persona.",
+          "sl": "Odbori zbega so upravljali taborišča in okraje prek upravnih, gospodarskih, šolskih, kulturnih, zdravstvenih in tehničnih služb. Arhivski opis navaja ambulante, bolnišnično osebje, razdeljevanje oblačil in obutve, šolo ter kulturne dejavnosti. Raziskava Kornelije Ajlec obravnava tudi politiko egiptovske vlade: sprejem je bil pogojen z zagotovilom o repatriaciji, izbiro lokacij in omejitvami poročanja v lokalnih medijih. Gre za zgodovinsko rekonstrukcijo politike, ne za egiptovski osebni glas.",
+          "en": "Refugee committees managed camps and districts through administrative, economic, education, cultural, health and technical departments. The archive describes clinics, hospital staff, distribution of clothes and shoes, schools and cultural activities. Kornelija Ajlec’s study also reconstructs Egyptian government policy: admission involved conditions on repatriation guarantees, camp locations and local media coverage. This is a historical account of policy, not an Egyptian first-person voice."
+        },
+        {
+          "it": "Un quaderno di scuola e una fotografia danno due scale diverse della vita quotidiana. L’inventario registra il quaderno di Ante Nola, alunno della classe II.a, con componimenti e poesie; non specifica la sua data di evacuazione o di ritorno. Una foto di Otto Gilmore, del settembre 1944, mostra un gruppo che il catalogo della Library of Congress descrive come giovani rifugiati in una banda itinerante con fisarmonica. La didascalia non dà i nomi delle persone ritratte.",
+          "sl": "Šolski zvezek in fotografija kažeta dve različni plati vsakdanjega življenja. Popis omenja zvezek Anta Nole, učenca razreda II.a, s spisi in pesmimi; datuma njegove evakuacije ali vrnitve ne navaja. Fotografija Otta Gilmoreja iz septembra 1944 prikazuje skupino, ki jo katalog Kongresne knjižnice opisuje kot mlade begunce v potujoči glasbeni skupini s harmoniko. Podnapis oseb na fotografiji ne poimenuje.",
+          "en": "A school notebook and a photograph show two scales of daily life. The inventory lists a notebook by Ante Nola, a pupil in class II.a, with compositions and poems; it gives no date for his evacuation or return. An Otto Gilmore photograph from September 1944 shows a group the Library of Congress catalogue describes as younger refugees in a travelling band with an accordion. The caption does not name anyone pictured."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Sumarni inventar: Jugoslavenski zbjeg u Egiptu, 1944.–1946.",
+          "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=4",
+          "by": {
+            "it": "Državni arhiv u Splitu · Maja Kovačević Kuzmanić",
+            "sl": "Državni arhiv v Splitu · Maja Kovačević Kuzmanić",
+            "en": "State Archives in Split · Maja Kovačević Kuzmanić"
+          },
+          "date": {
+            "it": "2021",
+            "sl": "2021",
+            "en": "2021"
+          },
+          "detail": {
+            "it": "Descrive i sette campi, i distretti, le tende, i comitati e i servizi. Le carte originali sono soggette alle condizioni di accesso e riproduzione dell’archivio; qui si usa il testo dell’inventario come guida alla documentazione.",
+            "sl": "Opisuje sedem taborišč, okraje, šotore, odbore in službe. Za izvirne dokumente veljajo arhivski pogoji dostopa in reprodukcije; tukaj je inventar uporabljen kot vodnik po gradivu.",
+            "en": "Describes the seven camps, districts, tents, committees and departments. Original records remain subject to the archive’s access and reproduction rules; the inventory is used here as a guide to the fonds."
+          }
+        },
+        {
+          "title": "Egipatska vlada i rješavanje izbjegličke problematike tijekom Drugoga svjetskog rata",
+          "url": "https://hrcak.srce.hr/129065",
+          "by": {
+            "it": "Kornelija Ajlec",
+            "sl": "Kornelija Ajlec",
+            "en": "Kornelija Ajlec"
+          },
+          "date": {
+            "it": "Časopis za suvremenu povijest, 46/2, 2014, pp. 295–318",
+            "sl": "Časopis za suvremenu povijest, 46/2, 2014, str. 295–318",
+            "en": "Časopis za suvremenu povijest, 46/2, 2014, pp. 295–318"
+          },
+          "detail": {
+            "it": "Articolo storico in croato con abstract in inglese. Esamina i negoziati tra il governo egiziano, le autorità britanniche e MERRA/UNRRA, incluse le condizioni egiziane sull’accoglienza e sul rimpatrio; non raccoglie una testimonianza araba di un residente del campo.",
+            "sl": "Zgodovinski članek v hrvaščini z angleškim povzetkom. Obravnava pogovore med egiptovsko vlado, britanskimi oblastmi in MERRA/UNRRA, tudi egiptovske pogoje glede sprejema in repatriacije; ne prinaša arabskega pričevanja prebivalca taborišča.",
+            "en": "A Croatian-language historical article with an English abstract. It examines negotiations among the Egyptian government, British authorities and MERRA/UNRRA, including Egyptian conditions on admission and repatriation; it is not an Arabic testimony by a camp resident."
+          }
+        },
+        {
+          "title": "El Shatt, the United Nations Relief and Rehabilitation Administration's refugee camp for Yugoslavs",
+          "url": "https://www.loc.gov/item/2017870127/",
+          "by": {
+            "it": "Otto Gilmore, fotografo",
+            "sl": "Otto Gilmore, fotograf",
+            "en": "Otto Gilmore, photographer"
+          },
+          "date": {
+            "it": "Settembre 1944",
+            "sl": "September 1944",
+            "en": "September 1944"
+          },
+          "detail": {
+            "it": "Scheda della Prints and Photographs Division, Library of Congress, LCCN 2017870127, riproduzione LC-DIG-fsa-8d38046. Il catalogo riporta una didascalia d’epoca sulla banda di giovani rifugiati e sulla fisarmonica; non identifica i soggetti. La scheda indica nessuna restrizione nota e la collezione FSA/OWI come pubblico dominio.",
+            "sl": "Zapis oddelka Prints and Photographs Division pri Kongresni knjižnici, LCCN 2017870127, reprodukcija LC-DIG-fsa-8d38046. Katalog navaja sočasni podnapis o skupini mladih beguncev in harmoniki; oseb na fotografiji ne identificira. Zapis navaja, da omejitve niso znane, zbirka FSA/OWI pa je v javni domeni.",
+            "en": "Library of Congress Prints and Photographs Division record, LCCN 2017870127, reproduction LC-DIG-fsa-8d38046. The catalogue quotes a period caption about a band of younger refugees and an accordion; it does not identify the subjects. The record says no known restrictions and that the FSA/OWI collection is in the public domain."
+          }
+        },
+        {
+          "title": "UNRRA Photographs · Middle East records",
+          "url": "https://search.archives.un.org/downloads/reports/unrra-photographs-itemList.html",
+          "by": {
+            "it": "United Nations Archives · United Nations Relief and Rehabilitation Administration",
+            "sl": "Arhiv Združenih narodov · United Nations Relief and Rehabilitation Administration",
+            "en": "United Nations Archives · United Nations Relief and Rehabilitation Administration"
+          },
+          "date": {
+            "it": "Schede fotografiche, 1945–1948 (intervallo del catalogo)",
+            "sl": "Fotografski zapisi, 1945–1948 (kataloški razpon)",
+            "en": "Photograph records, 1945–1948 (catalogue date range)"
+          },
+          "detail": {
+            "it": "L’elenco archivistico comprende schede su scuola, fogli di notizie, tavoli per il bucato, botteghe e famiglie a El Shatt. Le date assegnate a molti record sono intervalli ampi, non date di scatto; la pagina è un repertorio, non una licenza per riutilizzare le fotografie. Nessuna immagine UN è riprodotta qui.",
+            "sl": "Arhivski seznam vključuje zapise o šoli, dnevnem biltenu, mizah za pranje, delavnicah in družinah v El Shattu. Datumi pri mnogih zapisih zajemajo široka obdobja in niso datumi fotografiranja; katalog ni licenca za ponovno uporabo fotografij. Tukaj ni reproducirana nobena fotografija ZN.",
+            "en": "The archival list includes records about school, a daily news sheet, washing tables, workshops and families at El Shatt. Many records carry broad date ranges rather than exact exposure dates; the catalogue is not a reuse licence. No UN photograph is reproduced here."
+          }
+        },
+        {
+          "title": "Makarski primorci u zbjegu, 1943.–1946. : Gradski muzej Makarska, listopad – prosinac, 2003.",
+          "url": "https://katalog-knjiznica.etnografski-muzej-split.hr/hr/Predmet/4874/7",
+          "by": {
+            "it": "Velimir Urlić · Gradski muzej Makarska",
+            "sl": "Velimir Urlić · Gradski muzej Makarska",
+            "en": "Velimir Urlić · Makarska Town Museum"
+          },
+          "date": {
+            "it": "Catalogo della mostra, 2003",
+            "sl": "Katalog razstave, 2003",
+            "en": "Exhibition catalogue, 2003"
+          },
+          "detail": {
+            "it": "Record bibliografico consultato nel catalogo della biblioteca del Museo etnografico di Spalato: identifica una mostra e un volume di 110 pagine sul litorale di Makarska e sullo zbjeg. La scheda bibliotecaria attesta il catalogo, non il contenuto di pagine non consultate.",
+            "sl": "Bibliografski zapis v katalogu knjižnice Etnografskega muzeja v Splitu: opisuje razstavo in 110-stransko publikacijo o makarski obali in zbegu. Knjižnični zapis potrjuje obstoj kataloga, ne pa vsebine strani, ki niso bile pregledane.",
+            "en": "A bibliographic record consulted in the Ethnographic Museum Split library catalogue identifies a 110-page exhibition volume about the Makarska littoral and the refugee exodus. The library record confirms the catalogue’s existence, not the contents of pages not consulted."
+          }
+        }
+      ],
+      "people": [
+        "vojka-ruzic",
+        "kuzma-vitaljic",
+        "ante-nola"
+      ],
+      "timeline": {
+        "before": "pupoviolence",
+        "sourceUrl": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=4",
+        "sortDate": "1944-06-15",
+        "when": {
+          "it": "15 giugno 1944",
+          "sl": "15. junij 1944",
+          "en": "15 June 1944"
+        },
+        "title": {
+          "it": "Una conferenza nel campo di Khatatba",
+          "sl": "Konferenca v taborišču Khatatba",
+          "en": "A conference at the Khatatba camp"
+        },
+        "era": "occupazioni",
+        "description": {
+          "it": "L’inventario dell’archivio dei profughi dalmati registra i verbali di una conferenza tenuta al campo IV di Khatatba, in Egitto. La segnatura permette di ritrovare i documenti e distingue il campo da quello di El Shatt.",
+          "en": "The inventory of the Dalmatian refugees’ records lists the minutes of a conference at Camp IV in Khatatba, Egypt. Its reference identifies the records and distinguishes Khatatba from El Shatt.",
+          "sl": "Inventar gradiva dalmatinskih beguncev navaja zapisnike konference v taborišču IV v kraju Khatatba v Egiptu. Signatura omogoča iskanje zapisnikov in razločevanje tega taborišča od El Shatta."
+        },
+        "beforeWhen": "Maggio–giugno 1945"
+      }
+    },
+    {
+      "id": "ritorno-1945-46",
+      "placeId": "el-shatt",
+      "years": "1945–1946",
+      "title": {
+        "it": "Il rimpatrio: liste, convogli e date diverse",
+        "sl": "Vrnitev: seznami, prevozi in različni datumi",
+        "en": "Repatriation: lists, convoys and different dates"
+      },
+      "paragraphs": [
+        {
+          "it": "Nel fondo di Spalato la commissione per il rimpatrio conserva piani e rapporti dal 1945 al 1946. L’inventario elenca preparativi e liste nominative per i trasporti I–XIX, elenchi per distretto, rientri fuori dai convogli regolari e registri di persone malate. Un rapporto copre il periodo dal 1º agosto 1945 al 1º marzo 1946: è una data documentaria precisa, non la data di ritorno di ogni profugo.",
+          "sl": "V fondu v Splitu komisija za repatriacijo hrani načrte in poročila iz let 1945–1946. Popis navaja priprave in poimenske sezname za prevoze I–XIX, sezname po okrajih, vrnitve zunaj rednih prevozov ter evidence bolnikov. Eno poročilo zajema čas od 1. avgusta 1945 do 1. marca 1946: to je natančno datirano gradivo, ne datum vrnitve vsakega begunca.",
+          "en": "The Split fonds preserve repatriation plans and reports from 1945 to 1946. The inventory lists preparations and named lists for transports I–XIX, district lists, returns outside regular convoys and registers of sick people. One report covers 1 August 1945 to 1 March 1946: that is a precise document date, not the return date of every refugee."
+        },
+        {
+          "it": "Il rimpatrio non seguì un solo calendario. L’inventario indica che i circa settemila rifugiati trattenuti nei campi dell’Italia meridionale rientrarono entro marzo 1945; le commissioni e i trasporti dai campi egiziani sono documentati fino al 1946. La mostra del Museo storico croato colloca la fine del complesso del Sinai a marzo 1946. Le due date descrivono gruppi e archivi diversi, non una contraddizione da risolvere inventando una partenza comune.",
+          "sl": "Vrnitev ni potekala po enem samem koledarju. Popis navaja, da se je približno sedem tisoč beguncev iz taborišč v južni Italiji vrnilo do marca 1945; komisije in prevozi iz egiptovskih taborišč so dokumentirani do leta 1946. Hrvaški zgodovinski muzej konec kompleksa na Sinaju umešča v marec 1946. Datuma opisujeta različne skupine in arhive, zato ju ne smemo zgladiti v izmišljeni skupni odhod.",
+          "en": "Repatriation did not follow one timetable. The inventory says the roughly seven thousand people held in camps in southern Italy had returned by March 1945; commissions and transports from the Egyptian camps are documented into 1946. The Croatian History Museum places the end of the Sinai complex in March 1946. These dates describe different groups and records; they should not be flattened into an invented common departure."
+        },
+        {
+          "it": "Anche i conteggi misurano cose diverse. Il Museo storico croato parla di oltre 30.000 evacuati; l’indice consultabile del fondo HR-DAST-23 registra oltre 29.000 persone collegando registri dei campi e trasporti di ritorno. L’Archivio della Comunità ebraica di Spalato conserva inoltre liste del 1943–44 su rifugiati ebrei in Italia, assegnazioni di tende a El Shatt e partenze verso la Palestina: sono serie specifiche, non un elenco generale dei dalmati. Nessuna di queste cifre basta da sola a ricostruire il percorso di una famiglia.",
+          "sl": "Tudi številke merijo različne stvari. Hrvaški zgodovinski muzej navaja več kot 30.000 evakuiranih; iskalni indeks fonda HR-DAST-23 vsebuje več kot 29.000 oseb, povezanih s popisi taborišč in povratnimi prevozi. Arhiv judovske skupnosti v Splitu hrani tudi sezname iz let 1943–1944 o judovskih beguncih v Italiji, razporeditvi šotorov v El Shattu in odhodih v Palestino: to so posebne serije, ne splošni seznam Dalmatincev. Nobena od teh številk sama ne razkrije poti posamezne družine.",
+          "en": "The totals also measure different things. The Croatian History Museum says more than 30,000 people were evacuated; the searchable HR-DAST-23 index records more than 29,000 people by linking camp registers and return transports. The Jewish Community of Split archive also holds 1943–44 lists of Jewish refugees in Italy, tent allocations at El Shatt and departures for Palestine: these are specific series, not a general list of Dalmatian evacuees. None of these totals alone reconstructs a family’s route."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Sumarni inventar: Jugoslavenski zbjeg u Egiptu, 1944.–1946.",
+          "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=105",
+          "by": {
+            "it": "Državni arhiv u Splitu · Maja Kovačević Kuzmanić",
+            "sl": "Državni arhiv v Splitu · Maja Kovačević Kuzmanić",
+            "en": "State Archives in Split · Maja Kovačević Kuzmanić"
+          },
+          "date": {
+            "it": "2021; serie sul rimpatrio 1945–1946",
+            "sl": "2021; serije o repatriaciji 1945–1946",
+            "en": "2021; repatriation series 1945–1946"
+          },
+          "detail": {
+            "it": "Descrive la commissione, i trasporti I–XIX, i rapporti, i rientri fuori dai convogli e l’indice di oltre 29.000 persone. La data del fondo, la serie archivistica e le date individuali sono elementi distinti.",
+            "sl": "Opisuje komisijo, prevoze I–XIX, poročila, vrnitve zunaj rednih prevozov in indeks z več kot 29.000 osebami. Datumi fonda, arhivske serije in posameznikov so različni podatki.",
+            "en": "Describes the commission, transports I–XIX, reports, returns outside regular convoys and an index of more than 29,000 people. Fonds dates, archival series dates and individual dates are separate facts."
+          }
+        },
+        {
+          "title": "El Shatt – Zbjeg iz Hrvatske u pustinji Sinaja, Egipat (1944. – 1946.)",
+          "url": "https://www.hismus.hr/hr/izlozbe/arhiva-izlozbi/el-shatt-zbjeg-iz-hrvatske-u-pustinji-sinaja-egipat-1944-1946/",
+          "by": {
+            "it": "Hrvatski povijesni muzej",
+            "sl": "Hrvatski povijesni muzej",
+            "en": "Croatian History Museum"
+          },
+          "date": {
+            "it": "Mostra 2007–2008",
+            "sl": "Razstava 2007–2008",
+            "en": "Exhibition 2007–2008"
+          },
+          "detail": {
+            "it": "Scheda istituzionale che inquadra il campo e il rimpatrio tra febbraio 1944 e marzo 1946 e indica oltre 30.000 evacuati. Conteggio e intervallo sono attribuiti al museo.",
+            "sl": "Institucionalni zapis, ki taborišče in repatriacijo umešča med februar 1944 in marec 1946 ter navaja več kot 30.000 evakuiranih. Število in časovni razpon sta podatka muzeja.",
+            "en": "Institutional record framing the camp and repatriation from February 1944 to March 1946 and giving more than 30,000 evacuees. The figure and date range are attributed to the museum."
+          }
+        },
+        {
+          "title": "Migracije u Italiju, El Shatt, Izrael",
+          "url": "https://archives.zost.hr/items/show/185",
+          "by": {
+            "it": "Archivio della Comunità ebraica di Spalato",
+            "sl": "Arhiv judovske skupnosti v Splitu",
+            "en": "Jewish Community of Split Archive"
+          },
+          "date": {
+            "it": "1943–1944 · 69 fogli, serie archivistica",
+            "sl": "1943–1944 · 69 listov, arhivska serija",
+            "en": "1943–1944 · 69 sheets, archival series"
+          },
+          "detail": {
+            "it": "La scheda cataloga elenchi di profughi ebrei jugoslavi distribuiti in regioni italiane, una lista danneggiata di Bari, assegnazioni di tende a El Shatt e una lista di partenze per la Palestina. Le carte non sono digitalizzate in questa scheda; non sono usate come lista generale degli evacuati.",
+            "sl": "Zapis katalogizira sezname jugoslovanskih judovskih beguncev v italijanskih regijah, poškodovan seznam iz Barija, razporeditev šotorov v El Shattu in seznam odhodov v Palestino. Listine v zapisu niso digitalizirane; ne obravnavam jih kot splošni seznam evakuiranih.",
+            "en": "The catalogue describes lists of Yugoslav Jewish refugees in Italian regions, a damaged Bari list, tent allocations at El Shatt and departures for Palestine. The documents are not digitized in this record; they are not treated as a general list of evacuees."
+          }
+        }
+      ],
+      "people": []
+    }
+  ],
+  "people": [
+    {
+      "id": "vojka-ruzic",
+      "name": "Vojka Ružić",
+      "placeId": "split",
+      "otherPlaceIds": [
+        "el-shatt"
+      ],
+      "era": "esodo",
+      "when": "1919–1992",
+      "place": {
+        "it": "Spalato, Lesina (Hvar), Lissa (Vis), Italia ed El Shatt",
+        "sl": "Split, Hvar, Vis, Italija in El Shatt",
+        "en": "Split (Spalato), Hvar (Lesina), Vis (Lissa), Italy and El Shatt"
+      },
+      "title": {
+        "it": "Vojka Ružić, artista tra le isole e la stampa di El Shatt",
+        "sl": "Umetnica Vojka Ružić med otoki in tiskarno v El Shattu",
+        "en": "Vojka Ružić, an artist between the islands and El Shatt’s press"
+      },
+      "intro": {
+        "it": "La disegnatrice Vojka Ružić passò da Spalato alle isole dalmate e poi in Egitto. Nei campi di El Shatt aiutò a preparare i libri su cui i bambini imparavano a leggere.",
+        "en": "The illustrator Vojka Ružić travelled from Split through the Dalmatian islands and on to Egypt. In the El Shatt camps she helped prepare the books from which children learnt to read.",
+        "sl": "Risarka Vojka Ružić je iz Splita prek dalmatinskih otokov potovala v Egipt. V taboriščih El Shatt je pomagala pripravljati knjige, iz katerih so se otroci učili branja."
+      },
+      "headings": [
+        {
+          "it": "Gli studi interrotti a Zagabria",
+          "sl": "Prekinjeni študij v Zagrebu",
+          "en": "Studies interrupted in Zagreb"
+        },
+        {
+          "it": "Da Lesina e Lissa all’Egitto",
+          "sl": "S Hvara in Visa v Egipt",
+          "en": "From Hvar and Vis to Egypt"
+        },
+        {
+          "it": "Disegni e scuola nel campo",
+          "sl": "Risbe in šola v taborišču",
+          "en": "Drawing and schooling in camp"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Vojka Ružić nacque nel 1919 a Spalato. Il catalogo del Museo storico croato dice che iniziò a studiare pittura a Zagabria nel 1939 e dovette interrompere gli studi per l’attività nelle organizzazioni studentesche di sinistra. Il dato biografico colloca la città di nascita; non la confonde con le isole su cui avrebbe poi lavorato.",
+          "sl": "Vojka Ružić se je rodila leta 1919 v Splitu. Katalog Hrvaškega zgodovinskega muzeja navaja, da je leta 1939 začela študirati slikarstvo v Zagrebu, študij pa prekinila zaradi delovanja v levičarskih študentskih organizacijah. Podatek o rojstnem kraju se nanaša na mesto Split, ne na otoke, na katerih je pozneje delala.",
+          "en": "Vojka Ružić was born in 1919 in Split (Spalato). The Croatian History Museum catalogue says she began painting studies in Zagreb in 1939 and had to interrupt them because of her work in left-wing student organizations. The birthplace is the city of Split, distinct from the islands where she later worked."
+        },
+        {
+          "it": "Nel 1943 Ružić lavorò prima nell’ufficio tecnico del comitato di Makarska e poi a Lesina, nella struttura dell’organizzazione giovanile per la Dalmazia. Il catalogo la colloca a Lissa e Lesina prima dell’arrivo in Italia nel gennaio 1944, dove partecipò all’accoglienza e all’organizzazione dei profughi. Nel febbraio dello stesso anno partì per l’Egitto con il primo gruppo per ricevere i rifugiati dalmati.",
+          "sl": "Leta 1943 je Ružić najprej delala v tehničnem oddelku odbora za Makarsko, nato pa na Hvaru v organizaciji mladinske zveze za Dalmacijo. Katalog jo umešča na Vis in Hvar pred prihodom v Italijo januarja 1944, kjer je sodelovala pri sprejemu in organizaciji beguncev. Februarja istega leta je s prvo skupino odšla v Egipt, da bi sprejela dalmatinske begunce.",
+          "en": "In 1943 Ružić first worked in the technical office of the Makarska committee and then on Hvar in the youth organization for Dalmatia. The catalogue places her on Vis and Hvar before her arrival in Italy in January 1944, where she helped receive and organize refugees. In February she went to Egypt with the first group to receive Dalmatian refugees."
+        },
+        {
+          "it": "A El Shatt lavorò nell’ufficio tecnico del Comitato centrale e illustrò con Kuzma Vitaljić la «Početnica», un testo per la scuola, e alcuni periodici del campo. Il catalogo registra anche il disegno «Djevojčice (El Shatt, 1944)»: inchiostro, penna e matita, 228 × 214 mm, firmato «Ružić Vojka». È il titolo originale dell’opera, non il nome di un luogo diverso da El Shatt.",
+          "sl": "V El Shattu je delala v tehničnem oddelku Centralnega odbora in s Kuzmo Vitaljićem ilustrirala »Početnico«, šolsko čitanko, ter več taboriščnih časopisov. Katalog navaja tudi risbo »Djevojčice (El Shatt, 1944)«: tuš, pero in svinčnik, 228 × 214 mm, podpisano »Ružić Vojka«. To je izvirni naslov dela, ne ime drugega kraja.",
+          "en": "At El Shatt she worked in the Central Committee’s technical office and illustrated the school primer “Početnica” with Kuzma Vitaljić, along with several camp periodicals. The catalogue also lists the drawing “Djevojčice (El Shatt, 1944)”: ink, pen and pencil, 228 × 214 mm, signed “Ružić Vojka.” That is the work’s original title, not a separate place name."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "«Djevojčice (El Shatt, 1944)» · scheda di catalogo",
+          "sl": "»Djevojčice (El Shatt, 1944)« · kataloški zapis",
+          "en": "“Djevojčice (El Shatt, 1944)” · catalogue entry"
+        },
+        "body": {
+          "it": "La scheda nel catalogo Žena u likovnoj umjetnosti narodne revolucije descrive il disegno come inchiostro, penna e matita, 228 × 214 mm, firmato Ružić Vojka. Il catalogo del 1978 è consultabile in scansione; l’opera non è riprodotta qui e non le si attribuisce una licenza aperta.",
+          "sl": "Zapis v katalogu Žena u likovnoj umjetnosti narodne revolucije opisuje risbo v tušu, s peresom in svinčnikom, velikosti 228 × 214 mm, podpisano Ružić Vojka. Katalog iz leta 1978 je dostopen kot sken; dela tukaj ne reproduciram in mu ne pripisujem odprte licence.",
+          "en": "The entry in Žena u likovnoj umjetnosti narodne revolucije describes the drawing as ink, pen and pencil, 228 × 214 mm, signed Ružić Vojka. The 1978 catalogue is available as a scan; the artwork is not reproduced here and no open licence is claimed for it."
+        },
+        "sourceUrl": "https://www.hismus.hr/media/documents/izdavastvo/ID-5-1978_%C5%BDena_u_likovnoj_umjetnosti_narodne_revolucij.pdf#page=26"
+      },
+      "sources": [
+        {
+          "title": "Žena u likovnoj umjetnosti narodne revolucije",
+          "url": "https://www.hismus.hr/media/documents/izdavastvo/ID-5-1978_%C5%BDena_u_likovnoj_umjetnosti_narodne_revolucij.pdf#page=26",
+          "by": {
+            "it": "Muzej revolucije naroda Hrvatske · catalogo della mostra",
+            "sl": "Muzej revolucije naroda Hrvatske · katalog razstave",
+            "en": "Museum of the Revolution of the Peoples of Croatia · exhibition catalogue"
+          },
+          "date": {
+            "it": "1978",
+            "sl": "1978",
+            "en": "1978"
+          },
+          "detail": {
+            "it": "Le pagine 25–26 del catalogo registrano il profilo di Ružić, il suo lavoro nel comitato e l’opera «Djevojčice». Il PDF è consultato come fonte; non si riproduce il disegno, per il quale la scheda non dichiara una licenza aperta.",
+            "sl": "Strani 25–26 kataloga opisujeta Ružić, njeno delo v odboru in risbo »Djevojčice«. PDF je uporabljen kot vir; risba ni reproducirana, saj zapis ne navaja odprte licence.",
+            "en": "Pages 25–26 record Ružić’s biography, committee work and the drawing “Djevojčice.” The PDF is consulted as a source; the drawing is not reproduced, and the entry does not state an open licence."
+          }
+        },
+        {
+          "title": "Dizajn u ekstremnim uvjetima: O grafičkom oblikovanju u zbjegu El Shatt",
+          "url": "https://dizajn.hr/blog/dizajn-u-ekstremnim-uvjetima-o-grafickom-oblikovanju-u-zbjegu-el-shatt/",
+          "by": {
+            "it": "Darko Fritz e Ivan Ramljak · Hrvatsko dizajnersko društvo",
+            "sl": "Darko Fritz in Ivan Ramljak · Hrvatsko dizajnersko društvo",
+            "en": "Darko Fritz and Ivan Ramljak · Croatian Designers Association"
+          },
+          "date": {
+            "it": "10 dicembre 2025",
+            "sl": "10. december 2025",
+            "en": "10 December 2025"
+          },
+          "detail": {
+            "it": "Articolo basato sulla ricerca di Ivan Ramljak e su materiali del Museo della città di Spalato e della Library of Congress. Conferma le date di vita 1919–1992 di Ružić e il suo lavoro grafico con Kuzma Vitaljić. Le immagini dell’articolo non sono riprodotte in questa scheda.",
+            "sl": "Članek temelji na raziskavi Ivana Ramljaka in gradivu Muzeja mesta Splita ter Kongresne knjižnice. Potrjuje letnici življenja Ružić 1919–1992 in njeno grafično delo s Kuzmo Vitaljićem. Slike iz članka v tej kartici niso reproducirane.",
+            "en": "An article based on Ivan Ramljak’s research and materials from the Split City Museum and Library of Congress. It confirms Ružić’s dates of life, 1919–1992, and her graphic work with Kuzma Vitaljić. Images from the article are not reproduced here."
+          }
+        }
+      ],
+      "useStudyImage": false,
+      "paragraphSources": [
+        [
+          "https://www.hismus.hr/media/documents/izdavastvo/ID-5-1978_%C5%BDena_u_likovnoj_umjetnosti_narodne_revolucij.pdf#page=26",
+          "https://dizajn.hr/blog/dizajn-u-ekstremnim-uvjetima-o-grafickom-oblikovanju-u-zbjegu-el-shatt/"
+        ],
+        [
+          "https://www.hismus.hr/media/documents/izdavastvo/ID-5-1978_%C5%BDena_u_likovnoj_umjetnosti_narodne_revolucij.pdf#page=26",
+          "https://dizajn.hr/blog/dizajn-u-ekstremnim-uvjetima-o-grafickom-oblikovanju-u-zbjegu-el-shatt/"
+        ],
+        [
+          "https://www.hismus.hr/media/documents/izdavastvo/ID-5-1978_%C5%BDena_u_likovnoj_umjetnosti_narodne_revolucij.pdf#page=26"
+        ]
+      ]
+    },
+    {
+      "id": "kuzma-vitaljic",
+      "name": "Kuzma Vitaljić",
+      "placeId": "el-shatt",
+      "otherPlaceIds": [],
+      "era": "esodo",
+      "when": "1904 · El Shatt 1944",
+      "place": {
+        "it": "Comisa (Komiža), sull’isola di Lissa (Vis), ed El Shatt",
+        "sl": "Komiža na otoku Visu in El Shatt",
+        "en": "Komiža on the island of Vis (Lissa) and El Shatt"
+      },
+      "title": {
+        "it": "Kuzma Vitaljić, insegnante fra Komisa ed El Shatt",
+        "sl": "Učitelj Kuzma Vitaljić med Komižo in El Shattom",
+        "en": "Kuzma Vitaljić, a teacher from Komiža to El Shatt"
+      },
+      "intro": {
+        "it": "Kuzma Vitaljić, maestro e pittore di Comisa, raggiunse l’Egitto con il compito di preparare le lezioni per i bambini dalmati. I suoi dipinti e i libri di scuola documentano due modi diversi di guardare al campo.",
+        "en": "Kuzma Vitaljić, a teacher and painter from Komiža, travelled to Egypt to prepare lessons for Dalmatian children. His paintings and schoolbooks offer two views of the camp.",
+        "sl": "Kuzma Vitaljić, učitelj in slikar iz Komiže, je v Egiptu pripravljal pouk za dalmatinske otroke. Njegove slike in šolske knjige ponujajo dva pogleda na taborišče."
+      },
+      "headings": [
+        {
+          "it": "Un maestro di Comisa",
+          "sl": "Učitelj iz Komiže",
+          "en": "A teacher from Komiža"
+        },
+        {
+          "it": "Preparare le lezioni nel campo",
+          "sl": "Priprava pouka v taborišču",
+          "en": "Preparing lessons in camp"
+        },
+        {
+          "it": "La tenda e la cantina",
+          "sl": "Šotori in kantina",
+          "en": "Tents and a canteen"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Kuzma Vitaljić nacque nel 1904 a Comisa, sull’isola di Lissa (Vis), e completò la Scuola pedagogica superiore. Il catalogo del Museo della Rivoluzione dei popoli della Croazia non fornisce una data di morte. La città di Split non è la sua località natale: il documento indica Komiža, sull’isola.",
+          "sl": "Kuzma Vitaljić se je rodil leta 1904 v Komiži na otoku Visu in končal višjo pedagoško šolo. Katalog Muzeja revolucije narodov Hrvaške ne navaja datuma njegove smrti. Mesto Split ni njegov rojstni kraj: dokument navaja Komižo na otoku.",
+          "en": "Kuzma Vitaljić was born in 1904 in Komiža on the island of Vis (Lissa) and completed higher teacher training. The Museum of the Revolution of the Peoples of Croatia catalogue gives no date of death. The city of Split is not his birthplace: the record names Komiža on the island."
+        },
+        {
+          "it": "Secondo il catalogo, alla fine del 1943 fu inviato in Egitto passando per l’Italia, con l’incarico di preparare l’avvio delle lezioni per i bambini del rifugio dalmata. Questo riferimento personale aiuta a leggere le serie scolastiche del fondo: registri di classi e insegnanti documentano l’organizzazione delle lezioni, non la partenza di ogni famiglia.",
+          "sl": "Po katalogu so ga konec leta 1943 prek Italije poslali v Egipt, da bi pripravil začetek pouka za otroke dalmatinskega zbega. Ta osebni podatek pomaga razumeti šolske serije v fondu: razredni in učiteljski zapisi dokumentirajo organizacijo pouka, ne pa odhoda vsake družine.",
+          "en": "The catalogue says he was sent to Egypt through Italy late in 1943 to prepare schooling for the children of the Dalmatian refugee group. This personal record helps explain the fonds’ school series: class and teacher records document how lessons were organized, not the departure of every family."
+        },
+        {
+          "it": "A El Shatt Vitaljić lavorò alle «Pionirske početnice» e contribuì a organizzare mostre al Cairo e ad Alessandria. Il catalogo registra due suoi dipinti del 1944, «Šatori» e «Kantina», entrambi a olio su tela. I titoli originali nominano oggetti del campo: tende e spaccio; non sono nomi di località lungo la rotta.",
+          "sl": "V El Shattu je Vitaljić sodeloval pri »Pionirske početnice« ter pri organizaciji razstav v Kairu in Aleksandriji. Katalog navaja njegovi oljni sliki na platnu iz leta 1944, »Šatori« in »Kantina«. Izvirna naslova poimenujeta predmeta iz taborišča: šotore in kantino; ne gre za kraje na poti.",
+          "en": "At El Shatt, Vitaljić worked on “Pionirske početnice” and helped organize exhibitions in Cairo and Alexandria. The catalogue lists two of his 1944 oil paintings on canvas, “Šatori” and “Kantina.” Their original titles name camp objects—tents and a canteen—not places along the route."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "«Šatori» e «Kantina» · dipinti del 1944",
+          "sl": "»Šatori« in »Kantina« · sliki iz leta 1944",
+          "en": "“Šatori” and “Kantina” · paintings from 1944"
+        },
+        "body": {
+          "it": "Il catalogo attribuisce a Kuzma Vitaljić «Šatori (El Shatt, 1944)», olio su tela, 430 × 545 mm, e «Kantina (El Shatt, 1944)», olio su tela, 510 × 405 mm. Sono registrazioni catalografiche consultate nel PDF; le opere non sono riprodotte e non si presume una licenza aperta.",
+          "sl": "Katalog pripisuje Kuzmi Vitaljiću sliki »Šatori (El Shatt, 1944)«, olje na platnu, 430 × 545 mm, in »Kantina (El Shatt, 1944)«, olje na platnu, 510 × 405 mm. Gre za kataloška zapisa v PDF-ju; del ne reproduciram in jima ne pripisujem odprte licence.",
+          "en": "The catalogue attributes “Šatori (El Shatt, 1944),” oil on canvas, 430 × 545 mm, and “Kantina (El Shatt, 1944),” oil on canvas, 510 × 405 mm, to Kuzma Vitaljić. These are catalogue entries consulted in the PDF; the paintings are not reproduced and no open licence is claimed."
+        },
+        "sourceUrl": "https://www.hismus.hr/media/documents/izdavastvo/ID-5-1978_%C5%BDena_u_likovnoj_umjetnosti_narodne_revolucij.pdf#page=32"
+      },
+      "sources": [
+        {
+          "title": "Žena u likovnoj umjetnosti narodne revolucije",
+          "url": "https://www.hismus.hr/media/documents/izdavastvo/ID-5-1978_%C5%BDena_u_likovnoj_umjetnosti_narodne_revolucij.pdf#page=32",
+          "by": {
+            "it": "Muzej revolucije naroda Hrvatske · catalogo della mostra",
+            "sl": "Muzej revolucije naroda Hrvatske · katalog razstave",
+            "en": "Museum of the Revolution of the Peoples of Croatia · exhibition catalogue"
+          },
+          "date": {
+            "it": "1978",
+            "sl": "1978",
+            "en": "1978"
+          },
+          "detail": {
+            "it": "Il catalogo descrive gli studi di Vitaljić, l’invio in Egitto per preparare le lezioni e i dipinti «Šatori» e «Kantina». Il PDF è consultato per il testo e i dati d’inventario; le opere non sono riprodotte.",
+            "sl": "Katalog opisuje Vitaljićevo izobrazbo, napotitev v Egipt za pripravo pouka ter sliki »Šatori« in »Kantina«. PDF je uporabljen za besedilo in inventarne podatke; umetnini nista reproducirani.",
+            "en": "The catalogue records Vitaljić’s training, his assignment to prepare lessons in Egypt and the paintings “Šatori” and “Kantina.” The PDF is used for text and catalogue data; the artworks are not reproduced."
+          }
+        },
+        {
+          "title": "Sumarni inventar: Jugoslavenski zbjeg u Egiptu, 1944.–1946.",
+          "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=4",
+          "by": {
+            "it": "Državni arhiv u Splitu · Maja Kovačević Kuzmanić",
+            "sl": "Državni arhiv v Splitu · Maja Kovačević Kuzmanić",
+            "en": "State Archives in Split · Maja Kovačević Kuzmanić"
+          },
+          "date": {
+            "it": "2021",
+            "sl": "2021",
+            "en": "2021"
+          },
+          "detail": {
+            "it": "Descrive i sette campi, i distretti, le tende, i comitati e i servizi. Le carte originali sono soggette alle condizioni di accesso e riproduzione dell’archivio; qui si usa il testo dell’inventario come guida alla documentazione.",
+            "sl": "Opisuje sedem taborišč, okraje, šotore, odbore in službe. Za izvirne dokumente veljajo arhivski pogoji dostopa in reprodukcije; tukaj je inventar uporabljen kot vodnik po gradivu.",
+            "en": "Describes the seven camps, districts, tents, committees and departments. Original records remain subject to the archive’s access and reproduction rules; the inventory is used here as a guide to the fonds."
+          }
+        }
+      ],
+      "useStudyImage": false,
+      "paragraphSources": [
+        [
+          "https://www.hismus.hr/media/documents/izdavastvo/ID-5-1978_%C5%BDena_u_likovnoj_umjetnosti_narodne_revolucij.pdf#page=32"
+        ],
+        [
+          "https://www.hismus.hr/media/documents/izdavastvo/ID-5-1978_%C5%BDena_u_likovnoj_umjetnosti_narodne_revolucij.pdf#page=32",
+          "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=4"
+        ],
+        [
+          "https://www.hismus.hr/media/documents/izdavastvo/ID-5-1978_%C5%BDena_u_likovnoj_umjetnosti_narodne_revolucij.pdf#page=32"
+        ]
+      ]
+    },
+    {
+      "id": "ante-nola",
+      "name": "Ante Nola",
+      "placeId": "el-shatt",
+      "otherPlaceIds": [],
+      "era": "esodo",
+      "when": "1944–1946",
+      "place": {
+        "it": "Podgora, sulla costa di Makarska, ed El Shatt",
+        "sl": "Podgora na makarski obali in El Shatt",
+        "en": "Podgora on the Makarska coast and El Shatt"
+      },
+      "title": {
+        "it": "Ante Nola e il quaderno della scuola di El Shatt",
+        "sl": "Ante Nola in šolski zvezek iz El Shatta",
+        "en": "Ante Nola and the school notebook from El Shatt"
+      },
+      "intro": {
+        "it": "Nel fondo dei profughi dalmati conservato a Spalato c’è anche il quaderno di uno scolaro di Podgora. La voce 105 dell’inventario ne conserva il nome e la classe frequentata a El Shatt.",
+        "en": "The Dalmatian refugee records in Split include the notebook of a pupil from Podgora. Entry 105 in the inventory preserves his name and class at El Shatt.",
+        "sl": "Fond dalmatinskih beguncev v Splitu vsebuje tudi zvezek učenca iz Podgore. Vpis 105 v inventarju navaja njegovo ime in razred v El Shattu."
+      },
+      "headings": [
+        {
+          "it": "Il nome nell’inventario",
+          "sl": "Ime v inventarnem popisu",
+          "en": "A name in the inventory"
+        },
+        {
+          "it": "Componimenti e poesie",
+          "sl": "Spisi in pesmi",
+          "en": "Compositions and poems"
+        },
+        {
+          "it": "La misura della prova",
+          "sl": "Kaj dokazuje zapis",
+          "en": "What the record can show"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "L’inventario dell’Archivio di Stato di Spalato assegna il numero 105 al quaderno intitolato «Moji dopisi i pjesme, Nola Ante iz Podgore, El Shatt, II. a Srednje narodne škole». La formula «iz Podgore» indica la provenienza di Nola; «El Shatt» e «II. a» collocano il documento nella scuola del campo. Non sono un itinerario personale completo.",
+          "sl": "Popis Državnega arhiva v Splitu uvršča zvezek št. 105 z naslovom »Moji dopisi i pjesme, Nola Ante iz Podgore, El Shatt, II. a Srednje narodne škole«. Zapis »iz Podgore« označuje Nolov izvor; »El Shatt« in »II. a« umeščata dokument v šolo v taborišču. Ne gre za popoln osebni itinerar.",
+          "en": "The State Archives in Split inventory numbers 105 a notebook titled “Moji dopisi i pjesme, Nola Ante iz Podgore, El Shatt, II. a Srednje narodne škole.” “Iz Podgore” identifies Nola’s origin; “El Shatt” and “II. a” place the record in the camp school. This is not a complete personal itinerary."
+        },
+        {
+          "it": "Il catalogo spiega che il quaderno raccoglieva componimenti e poesie scritti dall’alunno Ante Nola, della classe II.a della scuola media. È una traccia individuale rara dentro un inventario che descrive anche registri scolastici, riunioni degli insegnanti e altri quaderni. La scheda non indica l’età, la data di nascita o il contenuto di singole poesie.",
+          "sl": "Katalog pojasnjuje, da so v zvezku spisi in pesmi učenca Anta Nole iz razreda II.a srednje šole. To je redka osebna sled v popisu, ki opisuje tudi šolske evidence, sestanke učiteljev in druge zvezke. Zapis ne navaja starosti, rojstnega datuma ali vsebine posameznih pesmi.",
+          "en": "The catalogue explains that the notebook contains compositions and poems written by pupil Ante Nola of class II.a at the secondary school. It is a rare individual trace in an inventory that also describes school registers, teachers’ meetings and other notebooks. The record gives no age, birth date or text of individual poems."
+        },
+        {
+          "it": "Il quaderno documenta Nola come alunno a El Shatt, non il momento in cui lasciò la costa, chi viaggiò con lui o quando tornò. Il fondo conserva liste nominative per i trasporti di rimpatrio, ma occorre confrontare quelle liste con la scheda individuale prima di attribuirgli una data. L’originale è descritto nell’inventario, non riprodotto nella pagina consultata.",
+          "sl": "Zvezek dokumentira Nolo kot učenca v El Shattu, ne pa trenutka, ko je zapustil obalo, oseb, ki so potovale z njim, ali njegove vrnitve. Fond hrani poimenske sezname repatriacijskih prevozov, vendar bi bilo treba te sezname primerjati z njegovim osebnim zapisom, preden bi mu pripisali datum. Izvirnik je opisan v popisu, ne pa reproduciran na pregledani strani.",
+          "en": "The notebook documents Nola as a pupil at El Shatt, not when he left the coast, who travelled with him or when he returned. The fonds preserve named repatriation lists, but those lists must be matched to his individual record before assigning him a date. The inventory describes the original; the consulted page does not reproduce it."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "«Moji dopisi i pjesme» · item 105",
+          "sl": "»Moji dopisi i pjesme« · zapis 105",
+          "en": "“Moji dopisi i pjesme” · item 105"
+        },
+        "body": {
+          "it": "Il titolo originale dell’inventario nomina Ante Nola di Podgora, El Shatt e la classe II.a della scuola media. La descrizione archivistica dice che il quaderno contiene componimenti e poesie. La pagina consultata non include una scansione del quaderno; le condizioni di riproduzione del fondo dipendono dall’archivio.",
+          "sl": "Izvirni naslov v popisu navaja Anta Nolo iz Podgore, El Shatt in razred II.a srednje šole. Arhivski opis pravi, da zvezek vsebuje spise in pesmi. Pregledana stran ne vsebuje skena zvezka; pogoje za reprodukcijo gradiva določa arhiv.",
+          "en": "The inventory’s original title names Ante Nola of Podgora, El Shatt and class II.a at the secondary school. The archival description says the notebook contains compositions and poems. The consulted page does not include a scan of the notebook; the archive sets reproduction conditions for the fonds."
+        },
+        "sourceUrl": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=25"
+      },
+      "sources": [
+        {
+          "title": "Moji dopisi i pjesme, Nola Ante iz Podgore, El Shatt, II. a Srednje narodne škole",
+          "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=25",
+          "by": {
+            "it": "Ante Nola · voce dell’inventario del fondo HR-DAST-23",
+            "sl": "Ante Nola · zapis v popisu fonda HR-DAST-23",
+            "en": "Ante Nola · entry in the HR-DAST-23 inventory"
+          },
+          "date": {
+            "it": "Data non indicata nell’inventario",
+            "sl": "Datum v popisu ni naveden",
+            "en": "Date not given in the inventory"
+          },
+          "detail": {
+            "it": "L’item 105 descrive un quaderno dell’alunno Ante Nola di Podgora, classe II.a a El Shatt, con componimenti e poesie. È stata consultata la descrizione archivistica; la scheda non offre la scansione dell’originale né una data biografica.",
+            "sl": "Zapis 105 opisuje zvezek učenca Anta Nole iz Podgore, razred II.a v El Shattu, s spisi in pesmimi. Pregledan je bil arhivski opis; zapis ne ponuja skena izvirnika ali biografskega datuma.",
+            "en": "Item 105 describes a notebook by pupil Ante Nola of Podgora, class II.a at El Shatt, with compositions and poems. The archival description was consulted; the entry offers neither a scan of the original nor a biographical date."
+          }
+        },
+        {
+          "title": "Sumarni inventar: Jugoslavenski zbjeg u Egiptu, 1944.–1946.",
+          "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=105",
+          "by": {
+            "it": "Državni arhiv u Splitu · Maja Kovačević Kuzmanić",
+            "sl": "Državni arhiv v Splitu · Maja Kovačević Kuzmanić",
+            "en": "State Archives in Split · Maja Kovačević Kuzmanić"
+          },
+          "date": {
+            "it": "2021; serie sul rimpatrio 1945–1946",
+            "sl": "2021; serije o repatriaciji 1945–1946",
+            "en": "2021; repatriation series 1945–1946"
+          },
+          "detail": {
+            "it": "Descrive la commissione, i trasporti I–XIX, i rapporti, i rientri fuori dai convogli e l’indice di oltre 29.000 persone. La data del fondo, la serie archivistica e le date individuali sono elementi distinti.",
+            "sl": "Opisuje komisijo, prevoze I–XIX, poročila, vrnitve zunaj rednih prevozov in indeks z več kot 29.000 osebami. Datumi fonda, arhivske serije in posameznikov so različni podatki.",
+            "en": "Describes the commission, transports I–XIX, reports, returns outside regular convoys and an index of more than 29,000 people. Fonds dates, archival series dates and individual dates are separate facts."
+          }
+        }
+      ],
+      "useStudyImage": false,
+      "paragraphSources": [
+        [
+          "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=25"
+        ],
+        [
+          "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=25"
+        ],
+        [
+          "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=25",
+          "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=105"
+        ]
+      ]
+    }
+  ],
+  "image": {
+    "src": "assets/el-shatt-gilmore-band-1944.jpg",
+    "width": 1007,
+    "height": 1024,
+    "title": {
+      "it": "Giovani rifugiati con una fisarmonica",
+      "sl": "Mladi begunci s harmoniko",
+      "en": "Young refugees with an accordion"
+    },
+    "alt": {
+      "it": "Un gruppo di persone posa all’aperto sulla sabbia; al centro una persona tiene una fisarmonica. La scheda non nomina le persone ritratte.",
+      "sl": "Skupina ljudi pozira na prostem na pesku; oseba na sredini drži harmoniko. Zapis imen oseb na fotografiji ne navaja.",
+      "en": "A group poses outdoors on sand; a person near the centre holds an accordion. The catalogue does not name the people pictured."
+    },
+    "credit": {
+      "it": "Otto Gilmore, settembre 1944 · Library of Congress, Prints and Photographs Division, Farm Security Administration/Office of War Information.",
+      "sl": "Otto Gilmore, september 1944 · Library of Congress, Prints and Photographs Division, Farm Security Administration/Office of War Information.",
+      "en": "Otto Gilmore, September 1944 · Library of Congress, Prints and Photographs Division, Farm Security Administration/Office of War Information."
+    },
+    "creator": "Otto Gilmore · Office of War Information",
+    "url": "https://www.loc.gov/item/2017870127/",
+    "license": "Public Domain · FSA/OWI",
+    "licenseUrl": "https://www.loc.gov/rr/print/res/071_fsab.html",
+    "catalogue": {
+      "id": "LC-DIG-fsa-8d38046 · LCCN 2017870127",
+      "topic": "Vita quotidiana",
+      "date": "09.1944",
+      "originalTitle": "El Shatt, the United Nations Relief and Rehabilitation Administration's refugee camp for Yugoslavs",
+      "by": "Otto Gilmore",
+      "title": {
+        "it": "Banda itinerante di giovani rifugiati",
+        "sl": "Potujoča skupina mladih beguncev",
+        "en": "A travelling band of younger refugees"
+      },
+      "note": {
+        "it": "La didascalia d’epoca allegata al catalogo descrive giovani rifugiati che viaggiano nel campo cantando con l’accompagnamento di una fisarmonica; menziona canti partigiani e canzoni anglofone. Non assegna nomi ai soggetti della fotografia.",
+        "sl": "Sočasni podnapis ob katalogu opisuje mlade begunce, ki so potovali po taborišču in peli ob spremljavi harmonike; omenja partizanske in angleškojezične pesmi. Oseb na fotografiji ne poimenuje.",
+        "en": "The period caption associated with the catalogue describes younger refugees travelling around camp and singing to an accordion; it mentions Partisan and English-language songs. It does not name the people in the photograph."
+      },
+      "rights": {
+        "it": "La Library of Congress indica nessuna restrizione nota e dichiara che i negativi FSA/OWI sono nel pubblico dominio e liberi da usare e riutilizzare. Credito: Library of Congress, Prints and Photographs Division, FSA/OWI. File scaricato senza modifiche.",
+        "sl": "Kongresna knjižnica navaja, da omejitve niso znane, in da so negativi FSA/OWI v javni domeni ter jih je dovoljeno uporabljati in ponovno uporabiti. Navedba vira: Library of Congress, Prints and Photographs Division, FSA/OWI. Datoteka je prenesena brez sprememb.",
+        "en": "The Library of Congress states that no restrictions are known and that FSA/OWI negatives are in the public domain and free to use and reuse. Credit: Library of Congress, Prints and Photographs Division, FSA/OWI. File downloaded without alteration."
+      },
+      "license": "Public Domain · FSA/OWI",
+      "licenseUrl": "https://www.loc.gov/rr/print/res/071_fsab.html"
+    }
+  }
+}
