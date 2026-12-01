@@ -127,6 +127,15 @@
       link.href = link.dataset.page + location.search + location.hash;
     }
   }
+  function syncLocation() {
+    updateSwitch();
+    const target = document.getElementById(location.hash.slice(1));
+    const facsimile = target?.closest("details.chapter-facsimile");
+    if (facsimile && !facsimile.open) {
+      facsimile.open = true;
+      target.scrollIntoView({block:"start"});
+    }
+  }
   function enableNameSearch() {
     const form = document.querySelector("[data-name-filter]");
     if (!form) return;
@@ -224,10 +233,10 @@
     apply(document.body);
   }
   window.atlasEdition = {lang,t,apply,asset,prepareMedia,updateSwitch,searchForms,originalItalian,setTranslations};
-  updateSwitch();
+  syncLocation();
   enableNameSearch();
-  window.addEventListener("hashchange",updateSwitch);
-  window.addEventListener("pageshow",updateSwitch);
+  window.addEventListener("hashchange",syncLocation);
+  window.addEventListener("pageshow",syncLocation);
   {
     const observer = new MutationObserver(records => {
       for (const record of records) {

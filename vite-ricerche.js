@@ -256,7 +256,7 @@ const researchConnections = {
     },
     {
       "href": "studi/carso-in-pagina/index.html#trieste",
-      "title": "Dove dice di essere nato il narratore?"
+      "title": "Le tre nascite immaginate da Slataper"
     },
     {
       "href": "studi/scuole/index.html#lingue-impero",
@@ -548,7 +548,7 @@ const researchConnections = {
   "vite/scipio-slataper": [
     {
       "href": "studi/carso-in-pagina/index.html#trieste",
-      "title": "Dove dice di essere nato il narratore?"
+      "title": "Le tre nascite immaginate da Slataper"
     },
     {
       "href": "studi/carso-in-pagina/index.html#due-pagine",
@@ -1240,7 +1240,7 @@ const researchDocuments = [
     "related": [
       {
         "href": "studi/carso-in-pagina/index.html#trieste",
-        "label": "Dove dice di essere nato il narratore?"
+        "label": "Le tre nascite immaginate da Slataper"
       }
     ],
     "rightsNote": "Edizione del 1912 nel pubblico dominio; Wikimedia Commons classifica la riproduzione come PD-scan e applica il Public Domain Mark 1.0."
@@ -3315,7 +3315,7 @@ const researchDocuments = [
     "url": "https://www.dlib.si/details/URN:NBN:SI:IMG-NUENYA4J",
     "by": "Srečko Kosovel · Narodna in univerzitetna knjižnica",
     "date": "19??",
-    "origin": "La scheda dLib descrive un foglio, offre JPEG e trascrizione, indica NUK come istituto conservatore e non riporta alcuna voce nei diritti. Viewer IIIF: https://www.dlib.si/stream/URN:NBN:SI:IMG-NUENYA4J/18775c76-df15-489c-bc0e-8d879779c6db/WEB",
+    "origin": "La Biblioteca nazionale e universitaria slovena conserva il foglio. Nella scheda si possono aprire la fotografia del manoscritto e la sua trascrizione.",
     "link": "Apri la fonte"
   },
   "ricerca-28b16aa56131a6": {
@@ -6839,7 +6839,7 @@ const researchDocuments = [
     "height": 3104,
     "url": "https://www.dlib.si/stream/URN:NBN:SI:DOC-FCE150LV/399fd5bc-6dc2-46f8-a3e0-f7f15926d7d3/PDF#page=43",
     "title": "La pagina di Kraška jesen nella prima selezione postuma",
-    "alt": "Pagina ingiallita dell’edizione del 1927, con il titolo Kraška jesen in il numero di pagina 39 stampato in basso.",
+    "alt": "Pagina dell’edizione del 1927. In alto si legge il titolo Kraška jesen, in basso il numero 39.",
     "caption": "Srečko Kosovel, Kraška jesen, in Pesmi, a cura di Alfonz Gspan (Ljubljana: Odbor za izdajo pesmi Srečka Kosovela, 1927), p. 39; pagina digitale 43/104. Originale conservato dalla NUK e digitalizzato nel progetto DEDI. Credito richiesto: Digitalna knjižnica Slovenije – dLib.si.",
     "credit": "Srečko Kosovel · Alfonz Gspan · Digitalna knjižnica Slovenije – dLib.si",
     "sourceId": "ricerca-9e64897c5e31c1",

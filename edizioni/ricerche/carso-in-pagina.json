@@ -52,9 +52,9 @@
         "scipio-slataper"
       ],
       "title": {
-        "it": "Dove dice di essere nato il narratore?",
-        "en": "Where does the narrator say he was born?",
-        "sl": "Kje naj bi se rodil pripovedovalec?"
+        "it": "Le tre nascite immaginate da Slataper",
+        "en": "The three births Slataper imagines",
+        "sl": "Tri rojstva v Slataperjevi domišljiji"
       },
       "paragraphs": [
         {
@@ -290,7 +290,7 @@
           "sl": "Izdaja iz leta 1927 · tiskana stran 39 · PDF str. 43"
         },
         "alt": {
-          "it": "Pagina ingiallita dell’edizione del 1927, con il titolo Kraška jesen in il numero di pagina 39 stampato in basso.",
+          "it": "Pagina dell’edizione del 1927. In alto si legge il titolo Kraška jesen, in basso il numero 39.",
           "en": "A slightly yellowed page from the 1927 edition, headed Kraška jesen, with printed page number 39 at the bottom.",
           "sl": "Rahlo porumenel list iz izdaje iz leta 1927 z naslovom Kraška jesen in tiskano številko strani 39 na dnu."
         },
@@ -354,9 +354,9 @@
           "by": "Srečko Kosovel · Narodna in univerzitetna knjižnica",
           "date": "19??",
           "detail": {
-            "it": "La scheda dLib descrive un foglio, offre JPEG e trascrizione, indica NUK come istituto conservatore e non riporta alcuna voce nei diritti. Viewer IIIF: https://www.dlib.si/stream/URN:NBN:SI:IMG-NUENYA4J/18775c76-df15-489c-bc0e-8d879779c6db/WEB",
-            "en": "The dLib record describes one page, offers a JPEG and transcription, names NUK as holding institution and leaves the rights field blank. IIIF viewer: https://www.dlib.si/stream/URN:NBN:SI:IMG-NUENYA4J/18775c76-df15-489c-bc0e-8d879779c6db/WEB",
-            "sl": "Zapis dLib.si opisuje en list, ponuja JPEG in prepis, kot izvor navaja NUK, polje za pravice pa je prazno. Pregledovalnik IIIF: https://www.dlib.si/stream/URN:NBN:SI:IMG-NUENYA4J/18775c76-df15-489c-bc0e-8d879779c6db/WEB"
+            "it": "La Biblioteca nazionale e universitaria slovena conserva il foglio. Nella scheda si possono aprire la fotografia del manoscritto e la sua trascrizione.",
+            "en": "The National and University Library of Slovenia holds the sheet. The record gives access to a photograph of the manuscript and its transcription.",
+            "sl": "List hrani Narodna in univerzitetna knjižnica. V zapisu sta dostopna posnetek rokopisa in njegov prepis."
           }
         },
         {
