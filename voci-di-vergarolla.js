@@ -222,7 +222,7 @@ people["giovanni-marotti"] = {
   "sections": [
     {
       "title": "Tre carri per cambiare casa",
-      "text": "Nel febbraio 1944 Marotti impiegò tre carri per trasferire mobili, vestiario e libri. Le sue cose erano passate per Monte Paradiso e un magazzino. Arrivarono alla nuova casa e studio sopra una farmacia di piazza Foro, mescolate a cenere e sabbia. Il diarista inventariò anche le perdite. Fra gli oggetti che cercava c’era una pergamena legata alla storia di Ragusa.",
+      "text": "Nato a Ragusa, oggi Dubrovnik, nel 1890, Marotti si era trasferito con la famiglia a Pola nel 1924. Il 17 febbraio 1944 impiegò tre carri per trasferire mobili, vestiario e libri. Le sue cose erano passate per Monte Paradiso e un magazzino. Arrivarono alla nuova casa e studio sopra una farmacia di piazza Foro, mescolate a cenere e sabbia. Il diarista inventariò anche le perdite. Fra gli oggetti che cercava c’era una pergamena legata alla storia di Ragusa.",
       "refs": [
         "marotti-trasloco"
       ]
@@ -246,7 +246,7 @@ people["giovanni-marotti"] = {
   "record": {
     "title": "Dal manoscritto di Zagabria all’edizione di Rovigno",
     "quote": "Ho salvato i libri di storia",
-    "quoteCredit": "Giovanni Marotti, diario del febbraio 1944, nell’edizione curata da Giovanni Radossi.",
+    "quoteCredit": "Giovanni Marotti, diario del 17 febbraio 1944, nell’edizione curata da Giovanni Radossi.",
     "body": "L’ultima data del Diario Polese è il 16 settembre 1947. Il manoscritto fu ritrovato a Zagabria da Davor Mandić e Mario Mikolić ed è conservato nella Biblioteca nazionale e universitaria della città. Nel 2022 il Centro di ricerche storiche di Rovigno ne pubblicò la trascrizione a cura di Giovanni Radossi. Le note del curatore aiutano a distinguere ciò che Marotti aveva davanti agli occhi dalle notizie che registrava.",
     "refs": [
       "marotti-manoscritto",
