@@ -37,6 +37,21 @@ for (const file of files) {
   vm.runInContext(source, context, {filename: file});
 }
 
+for (const mapName of ["satelliteMap", "storyGulfMap", "storyRegionalMap"]) {
+  const spots = vm.runInContext(mapName, context).spots;
+  for (const layout of ["desktop", "mobile"]) {
+    const occupied = new Map();
+    for (const spot of spots) {
+      const label = layout === "mobile" ? (spot.mobile || spot) : spot;
+      const position = [label.lx, label.ly, label.align].join(",");
+      if (occupied.has(position)) {
+        throw new Error(`${mapName} (${layout}): ${spot.id} shares a map label position with ${occupied.get(position)}.`);
+      }
+      occupied.set(position, spot.id);
+    }
+  }
+}
+
 const full = vm.runInContext("({people, places, eras, parallelReadings, researchPlaceNames})", context);
 const personFields = ["name", "place", "placeId", "eraId", "years", "headline", "teaser",
   "otherPlaceIds", "publishedOn"];

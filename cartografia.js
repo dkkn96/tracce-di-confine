@@ -52,8 +52,8 @@ const satelliteMap = {
     {id:"arbe",label:"Kampor",lon:14.71028,lat:44.79222,lx:54,ly:56,align:"start",mobile:{lx:98.5,ly:75.4,align:"end"}},
     {id:"zara",label:"Zara",lon:15.22514,lat:44.11578,lx:63,ly:73,align:"start",mobile:{lx:98.5,ly:85.6,align:"end"}},
     {id:"monfalcone",label:"Monfalcone",lon:13.53292,lat:45.80463,lx:17,ly:21,align:"end",mobile:{lx:1.5,ly:24.4,align:"start"}},
-    {id:"grado",label:"Grado",mapLabels:{it:"Grado",sl:"Gradež",en:"Grado / Gradež"},lon:13.40323,lat:45.67774,lx:22,ly:31,align:"center",mobile:{lx:98.5,ly:24.4,align:"end"}},
-    {id:"tomaj",label:"Tomadio",mapLabels:{it:"Tomadio",sl:"Tomaj",en:"Tomadio / Tomaj"},lon:13.85306,lat:45.75583,lx:20,ly:14,align:"start",mobile:{lx:98.5,ly:34.6,align:"end"}},
+    {id:"grado",label:"Grado",mapLabels:{it:"Grado",sl:"Gradež",en:"Grado / Gradež"},lon:13.40323,lat:45.67774,lx:22,ly:31,align:"center",mobile:{lx:47,ly:19,align:"center"}},
+    {id:"tomaj",label:"Tomadio",mapLabels:{it:"Tomadio",sl:"Tomaj",en:"Tomadio / Tomaj"},lon:13.85306,lat:45.75583,lx:20,ly:14,align:"start",mobile:{lx:52,ly:8,align:"center"}},
     {id:"isola",label:"Isola / Izola",lon:13.66014628,lat:45.53661379,lx:41,ly:26,align:"start",mobile:{lx:1.5,ly:55,align:"start"}},
     {id:"lipa",label:"Lipa · museo",mapLabels:{it:"Lippa",sl:"Lipa",en:"Lipa"},lon:14.30432,lat:45.46647,lx:48,ly:24,align:"start",manifestId:"lipa-memorial",mobile:{lx:98.5,ly:14.2,align:"end"}},
     {id:"parenzo",label:"Parenzo / Poreč",lon:13.59511,lat:45.225674,lx:18,ly:31,align:"end",mobile:{lx:1.5,ly:75.4,align:"start"}},
@@ -77,7 +77,9 @@ const storyGulfMap = {
     {id:"trieste",label:"Trieste",lon:13.7685138889,lat:45.6493166667,lx:74,ly:56,align:"start",mobile:{lx:74,ly:54,align:"start"}},
     {id:"capodistria",label:"Capodistria",lon:13.7296,lat:45.54694,lx:68,ly:75,align:"start",mobile:{lx:68,ly:72,align:"start"}},
     {id:"isola",label:"Isola / Izola",lon:13.66014628,lat:45.53661379,lx:51,ly:88,align:"end",mobile:{lx:51,ly:91,align:"end"}},
-    {id:"gonars",label:"Gonars",lon:13.23713,lat:45.89592,lx:8,ly:23,align:"start",mobile:{lx:8,ly:23,align:"start"}}
+    {id:"gonars",label:"Gonars",lon:13.23713,lat:45.89592,lx:8,ly:23,align:"start",mobile:{lx:8,ly:23,align:"start"}},
+    {...satelliteMap.spots.find(spot=>spot.id==="grado"),lx:9,ly:61,align:"start",mobile:{lx:5,ly:63,align:"start"}},
+    {...satelliteMap.spots.find(spot=>spot.id==="tomaj"),lx:95,ly:27,align:"end",mobile:{lx:97,ly:26,align:"end"}}
   ]
 };
 
