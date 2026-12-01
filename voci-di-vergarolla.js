@@ -1,6 +1,70 @@
 "use strict";
 
 Object.assign(sources, {
+  "marotti-diario-1946": {
+    "title": "Il “Diario Polese” di Giovanni Marotti, 8 settembre 1943–16 settembre 1947",
+    "by": "Giovanni Marotti; edizione e trascrizione a cura di Giovanni Radossi",
+    "date": "Voce del 23 agosto 1946; edizione 2022, p. 586",
+    "origin": "La trascrizione del manoscritto conserva una nota datata 23 agosto 1946: 63 scomparsi accertati e 39 salme identificate. È un quadro coevo alla data della nota, non il conteggio definitivo delle vittime. Radossi indica che il manoscritto è conservato alla Biblioteca nazionale e universitaria di Zagabria e che una fotocopia è depositata al Centro di ricerche storiche di Rovigno.",
+    "url": "https://crsrv.org/PDF/Collana-degli-Atti/Giovanni-Radossi-Il-Diario-Polese-di-Giovanni-Marotti.pdf#page=593",
+    "link": "Apri l’edizione al 23 agosto 1946"
+  },
+  "vergarolla-chonc-2009": {
+    "title": "Eksplozija na Vergaroli u Puli 18. kolovoza 1946. godine: pokušaj rekonstrukcije i izazovi tumačenja",
+    "by": "Tea Čonč, Povijest u nastavi, VII, n. 14",
+    "date": "2009, pp. 168–171",
+    "origin": "Nelle conclusioni Čonč stima 65–70 morti dopo aver confrontato registri di sepoltura, liste dei dispersi, necrologi e stampa. La stessa autrice esplicita che le questioni sull’esplosione e sui responsabili restano controverse.",
+    "url": "https://hrcak.srce.hr/en/file/122728#page=37",
+    "link": "Apri le conclusioni dello studio croato (PDF)"
+  },
+  "vergarolla-comunicato-1946": {
+    "title": "Comunicato del Quartier Generale del 13° Corpo sulle conclusioni dell’inchiesta militare",
+    "by": "13° Corpo britannico; testo pubblicato dal Giornale Alleato e riprodotto da Paolo Radivo",
+    "date": "10 settembre 1946; pubblicato il giorno successivo",
+    "origin": "Il comunicato riferisce che la Commissione militare concluse che l’esplosione non poté essere accidentale e fu provocata deliberatamente da una o più persone rimaste sconosciute. Il collegamento dà una riproduzione e trascrizione in un dossier storico, non la scansione originale del comunicato.",
+    "url": "https://www.arcipelagoadriatico.it/wp-content/uploads/2023/08/radivo-paolo-la-strage-di-vergarolla-18-agosto-1946.pdf#page=86",
+    "link": "Leggi il comunicato riprodotto nel dossier (PDF)"
+  },
+  "vergarolla-catalogo-radivo": {
+    "title": "Produzione editoriale delle associazioni giuliano-dalmate, p. 8",
+    "by": "ANVGD · Salone Internazionale del Libro di Torino",
+    "date": "2023",
+    "origin": "La pagina dedicata all’Associazione Italiani di Pola e dell’Istria presenta il volume di Paolo Radivo e ne mostra la copertina. Il PDF è pubblicato sul sito dell’ANVGD.",
+    "url": "https://www.anvgd.it/wp-content/uploads/2023/05/salone-del-libro-2023-letteratura-esodo-produzione-editoriale-specialistica-associazioni-giuliano-dalmate.pdf#page=8",
+    "link": "Apri il catalogo ANVGD alla pagina 8"
+  },
+  "vergarolla-penco-rai": {
+    "title": "Vergarolla – La strage cancellata",
+    "by": "Giampaolo Penco, regia · Francesco Cenetiempo, soggetto · Videoest",
+    "date": "RaiPlay · programmi italiani RAI Friuli Venezia Giulia, agosto 2026",
+    "origin": "Documentario prodotto da Videoest. La scheda RaiPlay permette di consultare i crediti e il film nel lettore del servizio pubblico.",
+    "url": "https://www.raiplay.it/video/2026/08/FVG-PROGRAMMI-ITALIANI-VERGAROLLA-9880bef1-b814-4468-b14d-378866909a2c.html",
+    "link": "Apri il documentario su RaiPlay"
+  },
+  "vergarolla-penco-cdm": {
+    "title": "Vergarolla – La strage cancellata, scheda di programmazione",
+    "by": "Arcipelago Adriatico · Centro di Documentazione Multimediale",
+    "date": "13 agosto 2025",
+    "origin": "Annuncio della trasmissione regionale. Riporta i crediti del film e il sostegno dell’Associazione Italiani di Pola e dell’Istria e del Fondo Audiovisivo FVG.",
+    "url": "https://www.arcipelagoadriatico.it/vergarolla-la-strage-cancellata/",
+    "link": "Consulta la presentazione del documentario"
+  },
+  "radivo-descrizione": {
+    "title": "Un libro di Paolo Radivo sulla strage di Vergarolla",
+    "by": "ANVGD, con l’introduzione di Paolo Radivo",
+    "date": "15 giugno 2016",
+    "origin": "Presentazione del volume di 648 pagine edito dal Libero Comune di Pola in Esilio. Nel colophon figura il 2015. La presentazione dell’uscita fu pubblicata nel giugno 2016.",
+    "url": "https://www.anvgd.it/un-libro-di-paolo-radivo-sulla-strage-di-vergarolla-15giu16/",
+    "link": "Leggi l’introduzione dell’autore"
+  },
+  "vergarolla-penco-trailer": {
+  "title": "Vergarolla – La strage cancellata, trailer ufficiale",
+  "by": "Videoest, canale della casa di produzione",
+  "date": "Trailer del documentario, 2025",
+  "origin": "Il produttore ha pubblicato il trailer del film diretto da Giampaolo Penco. Il documentario integrale è disponibile nella scheda della RAI regionale.",
+  "url": "https://www.youtube.com/watch?v=XGvtm3qTj-A",
+  "link": "Guarda il trailer di Videoest"
+},
   "vergarolla-camera": {
     "title": "Resoconto stenografico dell’Assemblea, seduta n. 705",
     "by": "Camera dei deputati",
