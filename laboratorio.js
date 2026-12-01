@@ -656,9 +656,9 @@ function route() {
   const heading = target ? document.getElementById(target) : main.querySelector("h1");
   const origin = sceneOrigins[key];
   let sectionTarget = key === "atlante" && subsection ? document.getElementById("s-" + subsection) : null;
-  const previousRegionalPlace = regionalMapPage && previous.startsWith("vite/istria-quarnaro/") ?
+  const previousRegionalPlace = !selectedPlace && regionalMapPage && previous.startsWith("vite/istria-quarnaro/") ?
     document.getElementById("story-point-" + previous.split("/")[2]) : null;
-  const previousGulfPlace = gulfMapPage && previous.startsWith("vite/golfo/") ?
+  const previousGulfPlace = !selectedPlace && gulfMapPage && previous.startsWith("vite/golfo/") ?
     document.getElementById("story-point-" + previous.split("/")[2]) : null;
   if (previousRegionalPlace?.getClientRects().length) {
     previousRegionalPlace.focus({preventScroll:true});

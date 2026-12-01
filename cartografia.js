@@ -202,7 +202,7 @@ function satelliteLabels(focus) {
     '<span class="map-dot" aria-hidden="true" style="left:' + spot.x + '%;top:' + spot.y + '%"></span>' +
     '<a class="map-place-name align-' + spot.align + (focus === spot.id ? ' is-selected' : '') + (spot.hideLabelMobile ? ' mobile-label-hidden' : '') +
     '" style="left:' + spot.lx + '%;top:' + spot.ly + '%" href="#luoghi/' + spot.id +
-    '" aria-label="' + escapeText(places[spot.id]?.name || spot.ariaLabel || storyPlaces[spot.id]?.label || spot.label) + '">' + spot.label + '</a>').join("");
+    '" aria-label="' + escapeText(spot.ariaLabel || places[spot.id]?.name || storyPlaces[spot.id]?.label || spot.label) + '">' + spot.label + '</a>').join("");
   return '<svg class="map-leaders" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">' +
     lines + '</svg>' + names;
 }
