@@ -54,7 +54,6 @@ const satelliteMap = {
     {id:"monfalcone",label:"Monfalcone",lon:13.53292,lat:45.80463,lx:17,ly:21,align:"end",mobile:{lx:1.5,ly:24.4,align:"start"}},
     {id:"isola",label:"Isola / Izola",lon:13.66014628,lat:45.53661379,lx:41,ly:26,align:"start",mobile:{lx:1.5,ly:55,align:"start"}},
     {id:"lipa",label:"Lipa · museo",lon:14.30432,lat:45.46647,lx:48,ly:24,align:"start",manifestId:"lipa-memorial",mobile:{lx:98.5,ly:14.2,align:"end"}},
-    {id:"jurandvor",label:"Jurandvor · Sv. Lucija",ariaLabel:"Jurandvor · chiesa Sv. Lucija",lon:14.73812,lat:44.97774,lx:59,ly:44,align:"start",mobile:{lx:98.5,ly:65,align:"end"}},
     {id:"parenzo",label:"Parenzo / Poreč",lon:13.59511,lat:45.225674,lx:18,ly:31,align:"end",mobile:{lx:1.5,ly:75.4,align:"start"}},
     {id:"beram",label:"Beram / Vermo",lon:13.89972,lat:45.25167,lx:39,ly:37,align:"start",mobile:{lx:98.5,ly:24.4,align:"end"}},
     {id:"gonars",label:"Gonars",lon:13.23713,lat:45.89592,lx:15,ly:8,align:"end",mobile:{lx:1.5,ly:4,align:"start"}},
@@ -82,7 +81,7 @@ function storyGulfPosition(spot) {
 
 const storyRegionalMap = {
   src:"assets/istria-quarnaro-eox-2025.jpg", small:"assets/istria-quarnaro-eox-2025-750.webp", width:1280, height:1200,
-  alt:"Mosaico satellitare dell’Istria e del Quarnaro, con Parenzo, Labinci, Beram, Pisino, Pola, Albona, Fiume, Lipa, Kampor e Jurandvor. Nord in alto.",
+  alt:"Mosaico satellitare dell’Istria e del Quarnaro, con Parenzo, Labinci, Beram, Pisino, Pola, Albona, Fiume, Lipa e Kampor. Nord in alto.",
   bounds:{west:13.5382088,south:44.690395,east:14.8634601,north:45.5669201},
   attribution:"EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2025)",
   licenseUrl:"https://creativecommons.org/licenses/by-nc-sa/4.0/", licenseText:"CC BY-NC-SA 4.0",
@@ -96,7 +95,6 @@ const storyRegionalMap = {
     {id:"pola",label:"Pola",lon:13.84806,lat:44.86833,lx:15,ly:87,align:"end",mobile:{lx:4,ly:79,align:"start"}},
     {id:"lipa",label:"Lipa · museo",lon:14.30432,lat:45.46647,lx:63,ly:8,align:"start",manifestId:"lipa-memorial",mobile:{lx:4,ly:7,align:"start"}},
     {id:"fiume",label:"Fiume",lon:14.44241,lat:45.32673,lx:77,ly:23,align:"start",mobile:{lx:96,ly:43,align:"end"}},
-    {id:"jurandvor",label:"Jurandvor · Sv. Lucija",lon:14.73812,lat:44.97774,lx:96,ly:69,align:"end",mobile:{lx:96,ly:67,align:"end"}},
     {id:"arbe",label:"Kampor",lon:14.71028,lat:44.79222,lx:95,ly:93,align:"end",mobile:{lx:96,ly:91,align:"end"}}
   ]
 };
@@ -264,6 +262,7 @@ function readYear(index, updateAddress) {
 function cityComparison() {
   return '<section class="boundaries map-comparison" aria-labelledby="border-title"><h2 id="border-title" tabindex="-1">Cinque città fra il 1945 e il 1954</h2>' +
     '<p>Scegli un anno per confrontare chi amministrava Trieste, Gorizia, Capodistria, Pola e Fiume.</p>' +
+    '<a class="text-action" href="studi/trattati/index.html">Leggi gli articoli dei trattati</a>' +
     '<div class="view-switch" role="group" aria-label="Anno del confronto">' +
     borderSnapshots.map((snap,i)=>'<button type="button" data-map-year="' + i + '" aria-controls="border-reading" aria-pressed="false">' +
       snap.year + '</button>').join("") + '</div><div id="border-reading" aria-live="polite"></div></section>';

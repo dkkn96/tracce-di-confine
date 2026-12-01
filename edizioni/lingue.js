@@ -1,0 +1,165 @@
+"use strict";
+
+// Each language has its own public URLs. Navigation works without storage or a translation service.
+(() => {
+  const lang = document.documentElement.lang;
+  const words = window.ATLAS_TRANSLATIONS || {};
+  const localised = lang === "en" || lang === "sl";
+  const norm = value => String(value).trim().replace(/\s+/gu, " ");
+  const plural = new Intl.PluralRules(lang);
+  const slStories = n => ({one:"zgodba",two:"zgodbi",few:"zgodbe",other:"zgodb"})[plural.select(n)];
+  const sourceCount = n => ({one:"vir",two:"vira",few:"viri",other:"virov"})[plural.select(n)];
+  const storyCount = n => lang === "en" ? (n === 1 ? "story" : "stories") : slStories(n);
+  const translated = text => Object.hasOwn(words, text) ? words[text] : text;
+
+  function t(value) {
+    if (!localised || typeof value !== "string") return value;
+    const text = norm(value);
+    if (!text) return value;
+    let m, result;
+    if ((m = text.match(/^Fonte (\d+)\. (.+)$/u))) {
+      result = (lang === "en" ? "Source " : "Vir ") + m[1] + ". " + m[2];
+    } else if ((m = text.match(/^Durata:\s*(.+)$/u))) {
+      result = (lang === "en" ? "Duration: " : "Trajanje: ") + m[1];
+    } else if ((m = text.match(/^Anteprima del film:\s*(.+)$/u))) {
+      result = (lang === "en" ? "Video preview: " : "Predogled videoposnetka: ") + t(m[1]);
+    } else if ((m = text.match(/^Riproduci(?: il filmato)?[:\s]+(.+)$/u))) {
+      result = (lang === "en" ? "Play: " : "Predvajajte: ") + t(m[1]);
+    } else if ((m = text.match(/^(\d+) (?:storie|storia)(?: · mostrat[ae] (\d+))?$/u))) {
+      result = m[1] + " " + storyCount(Number(m[1]));
+      if (m[2]) result += lang === "en" ? " · " + m[2] + " shown" : " · prikaz: " + m[2];
+    } else if ((m = text.match(/^(\d+) di (\d+) riferiment[oi]$/u))) {
+      result = lang === "en" ? m[1] + " of " + m[2] + " references" : "Prikazani viri: " + m[1] + " od " + m[2];
+    } else if ((m = text.match(/^Mostra tutte le (\d+) storie$/u))) {
+      result = lang === "en" ? "Show all " + m[1] + " stories" : "Prikaži vse (" + m[1] + ")";
+    } else if ((m = text.match(/^Mostra le altre (\d+) storie del (.+)$/u))) {
+      result = lang === "en" ? "More stories published on " + t(m[2]) + " (" + m[1] + ")" : "Več zgodb z datumom " + t(m[2]) + " (" + m[1] + ")";
+    } else if ((m = text.match(/^(\d+) sched[ae] con data, diritti e storie collegate\.$/u))) {
+      result = lang === "en" ? m[1] + " records with dates, rights and related stories." : "Število zapisov z datumi, pravicami uporabe in povezanimi zgodbami: " + m[1] + ".";
+    } else if ((m = text.match(/^(\d+) filmat[oi] di tutti i tipi\.$/u))) {
+      result = lang === "en" ? "All videos: " + m[1] + "." : "Vsi videoposnetki: " + m[1] + ".";
+    } else if ((m = text.match(/^(\d+) filmat[oi] di tipo (.+)\.$/u))) {
+      result = lang === "en" ? "Videos in this category: " + m[1] + "." : "Videoposnetki v tej kategoriji: " + m[1] + ".";
+    } else if ((m = text.match(/^(.+), esplora le storie$/u))) {
+      result = lang === "en" ? "Explore stories from " + t(m[1]) : "Raziščite zgodbe: " + t(m[1]);
+    } else if ((m = text.match(/^Tappa (\d+), (.+)$/u))) {
+      result = (lang === "en" ? "Stop " : "Postaja ") + m[1] + ", " + t(m[2]);
+    } else if ((m = text.match(/^(\d+) oggetti e riproduzioni$/u))) {
+      result = lang === "en" ? m[1]+" objects and reproductions" : "Predmeti in reprodukcije: "+m[1];
+    } else if ((m = text.match(/^(\d+) riferiment[oi]$/u))) {
+      result = m[1] + " " + (lang === "en" ? (m[1] === "1" ? "reference" : "references") : sourceCount(Number(m[1])));
+    } else if (Object.hasOwn(words,text)) {
+      result = words[text];
+    } else if ((m = text.match(/^(.+) \((\d+)\)$/u))) {
+      result = t(m[1]) + " (" + m[2] + ")";
+    } else if ((m = text.match(/^«(.+)»$/su))) {
+      result = "«" + t(m[1]) + "»";
+    } else if (text.includes(" · ")) {
+      result = text.split(" · ").map(t).join(" · ");
+    } else {
+      result = translated(text);
+    }
+    return value.slice(0, value.indexOf(value.trimStart())) + result + value.slice(value.trimEnd().length);
+  }
+
+  const protectedTag = "script,style,code,blockquote,[translate=no],.edition-switch,[lang]:not(html)";
+  const textSeen = new WeakMap();
+  const translatedAttrs = ["alt","aria-label","aria-description","placeholder","title","data-title"];
+  const attrSeen = new WeakMap();
+  function translateNode(node) {
+    if (node.nodeType === Node.TEXT_NODE) {
+      if (!node.parentElement || node.parentElement.closest(protectedTag) || textSeen.get(node) === node.data) return;
+      const value = t(node.data);
+      if (value !== node.data) node.data = value;
+      textSeen.set(node,value);
+      return;
+    }
+    if (!(node instanceof Element) || node.closest(protectedTag)) return;
+    const previous = attrSeen.get(node) || {};
+    for (const attr of translatedAttrs) {
+      const original = node.getAttribute(attr);
+      if (!original || previous[attr] === original) continue;
+      const value = t(original);
+      if (original !== value) node.setAttribute(attr,value);
+      previous[attr] = value;
+    }
+    attrSeen.set(node,previous);
+  }
+  function apply(root) {
+    if (!localised || !root) return;
+    translateNode(root);
+    if (root.nodeType !== Node.ELEMENT_NODE) return;
+    const tree = document.createTreeWalker(root,NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT,{
+      acceptNode(node) {
+        return node.nodeType === Node.ELEMENT_NODE && node.matches(protectedTag) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    while (tree.nextNode()) translateNode(tree.currentNode);
+  }
+  function updateSwitch() {
+    for (const link of document.querySelectorAll(".edition-switch a[data-page]")) {
+      link.href = link.dataset.page + location.search + location.hash;
+    }
+  }
+  function enableNameSearch() {
+    const form = document.querySelector("[data-name-filter]");
+    if (!form) return;
+    const input = form.querySelector("input");
+    const status = form.querySelector("[role=status]");
+    const fold = value => value.normalize("NFD").replace(/\p{M}/gu,"").toLocaleLowerCase(lang).trim();
+    const entries = [...document.querySelectorAll("[data-name-entry]")].map(node=>[node,fold(node.dataset.search)]);
+    function filter() {
+      const search = fold(input.value);
+      let found = 0;
+      for (const [node,names] of entries) {
+        node.hidden = !names.includes(search);
+        if (!node.hidden) found++;
+      }
+      const labels = {it:["Località trovate","Nessuna località corrisponde al nome cercato."],en:["Places found","No place matches this name."],sl:["Število najdenih krajev","Noben kraj ne ustreza iskanemu imenu."]};
+      status.textContent = found ? labels[lang][0] + " · " + found : labels[lang][1];
+    }
+    form.hidden = false;
+    input.addEventListener("input",filter);
+    filter();
+  }
+  for (const button of document.querySelectorAll(".facsimile-zoom")) {
+    const sheet = button.nextElementSibling;
+    sheet.removeAttribute("tabindex");
+    button.hidden = false;
+    button.addEventListener("click",() => {
+      const zoomed = button.getAttribute("aria-pressed") !== "true";
+      button.setAttribute("aria-pressed",String(zoomed));
+      sheet.classList.toggle("zoomed",zoomed);
+      if (zoomed) sheet.tabIndex = 0;
+      else { sheet.removeAttribute("tabindex"); sheet.scrollTo(0,0); }
+    });
+  }
+  const asset = value => localised && typeof value === "string" && value.startsWith("assets/") ? "../" + value : value;
+  function prepareMedia(...groups) {
+    if (!localised) return;
+    const visited = new WeakSet();
+    function walk(record) {
+      if (!record || typeof record !== "object" || visited.has(record)) return;
+      visited.add(record);
+      for (const [key,value] of Object.entries(record)) {
+        if (typeof value === "string" && value.startsWith("assets/")) record[key] = asset(value);
+        else if (value && typeof value === "object") walk(value);
+      }
+    }
+    groups.forEach(walk);
+  }
+  window.atlasEdition = {lang,t,apply,asset,prepareMedia,updateSwitch};
+  updateSwitch();
+  enableNameSearch();
+  window.addEventListener("hashchange",updateSwitch);
+  window.addEventListener("pageshow",updateSwitch);
+  if (localised) {
+    const observer = new MutationObserver(records => {
+      for (const record of records) {
+        if (record.type === "childList") record.addedNodes.forEach(apply);
+        else translateNode(record.target);
+      }
+    });
+    observer.observe(document.body,{subtree:true,childList:true,attributes:true,characterData:true,attributeFilter:translatedAttrs});
+  }
+})();

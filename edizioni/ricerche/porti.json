@@ -1,0 +1,433 @@
+{
+  "id": "porti",
+  "title": {
+    "it": "Capitani, merci e lettere nei porti dell’Adriatico",
+    "en": "Captains, cargo and letters in Adriatic ports",
+    "sl": "Kapitani, tovor in pisma v jadranskih pristaniščih"
+  },
+  "intro": {
+    "it": "Il 30 agosto 1859 Giovanni Visin ricondusse a Trieste lo Splendido, il brigantino che aveva fatto costruire a Fiume. Un elenco compilato a Sydney conserva persino il nome di un suo passeggero. Più vicino a casa, un permesso rilasciato a Smirne e una lettera con i segni della disinfezione raccontano che cosa serviva per attraversare un porto asburgico nell’Ottocento.",
+    "en": "On 30 August 1859 Giovanni Visin brought Splendido into Trieste. He had commissioned the brig at Rijeka, and the surviving papers name even a passenger who travelled on it half a world away. Closer to the Adriatic, a permit issued in Smyrna and a letter bearing the marks of disinfection show what it took to pass through a Habsburg port in the nineteenth century.",
+    "sl": "Kapitan Ivan Visin je 30. avgusta 1859 priplul v Trst z brigom Splendido, ki ga je dal zgraditi na Reki. Iz ohranjenih dokumentov izvemo celo ime potnika, ki je z njim plul na drugem koncu sveta. Bliže Jadranu dovoljenje iz Smirne in pismo, ki je prestalo razkuževanje, pričata o tem, kako so ljudje in pošta v 19. stoletju prehajali skozi habsburško pristanišče."
+  },
+  "chapters": [
+    {
+      "id": "lo-splendido",
+      "placeId": "fiume",
+      "years": "1850–1859",
+      "title": {
+        "it": "Lo Splendido, dal cantiere di Fiume al porto di Trieste",
+        "en": "Splendido, from a Rijeka shipyard to the port of Trieste",
+        "sl": "Splendido od reške ladjedelnice do tržaškega pristanišča"
+      },
+      "paragraphs": [
+        {
+          "it": "Quando Giovanni Visin tornò a Trieste, spiegò perché sulla via del ritorno aveva fatto scalo in Inghilterra. Al largo di Gibilterra aveva appreso da una nave americana che l’Austria era in guerra con la Francia. Virò verso Plymouth. Solo dopo aver avuto notizia dell’accordo di Villafranca riprese la rotta per l’Adriatico. Il suo racconto colloca l’arrivo il 30 agosto 1859 (Maurel, pp. 599–600).",
+          "en": "Back in Trieste, Giovanni Visin explained why he had called at an English port on the way home. Off Gibraltar an American ship had brought him news that Austria was at war with France. He changed course for Plymouth. Once he heard of the agreement at Villafranca, he set sail again for the Adriatic. His account dates his arrival to 30 August 1859 (Maurel, pp. 599–600).",
+          "sl": "Ko se je Giovanni Visin vrnil v Trst, je pojasnil, zakaj je na poti domov zavil v Anglijo. V bližini Gibraltarja je od posadke ameriške ladje izvedel, da je Avstrija v vojni s Francijo. Obrnil je proti Plymouthu. Šele ko je tja prišla vest o dogovoru v Villafranci, je spet odplul proti Jadranu. Po njegovem poročilu je v Trst prispel 30. avgusta 1859 (Maurel, str. 599–600)."
+        },
+        {
+          "it": "La nave era nata a Fiume, oggi Rijeka. Nel 1850 Visin l’aveva commissionata ad Andrija Zanon. Era un brigantino, un veliero a due alberi. Nel febbraio 1852 salpò da Anversa per Valparaíso con un carico di manufatti. Nel 1854 imbarcò a Hong Kong tè e zucchero destinati a Sydney (Čučić, p. 83, e Maurel, pp. 596, 598).",
+          "en": "The vessel came from the shipyards of Fiume, now Rijeka. In 1850 Visin had ordered her from the shipbuilder Andrija Zanon. She was a brig, a two-masted sailing vessel. In February 1852 she sailed from Antwerp for Valparaíso with manufactured goods. In 1854 Visin took on tea and sugar at Hong Kong for Sydney (Čučić, p. 83, and Maurel, pp. 596, 598).",
+          "sl": "Ladjo je Visin leta 1850 naročil v ladjedelnici Andrije Zanona na Reki. Reka se v italijanskih virih imenuje Fiume, danes pa je uradno ime mesta Rijeka. Splendido je bil brig, jadrnica z dvema jamboroma. Februarja 1852 je iz Antwerpna odplul proti Valparaísu s tovorom obrtnih in industrijskih izdelkov. Leta 1854 je Visin v Hongkongu natovoril čaj in sladkor za Sydney (Čučić, str. 83, in Maurel, str. 596, 598)."
+        },
+        {
+          "it": "A Sydney l’elenco degli arrivi divide il foglio in colonne. Charles Wilson compare fra i marinai con la mansione di cuoco, George Fleming nella colonna dei passeggeri. Il foglio porta la data del 4 dicembre 1854. Nel resoconto di Visin si legge invece 2 dicembre. Il nome della nave, il comandante e la tratta permettono di riconoscere lo stesso scalo. La ragione dei due giorni di scarto resta aperta (NRS 13278, [X91], e Maurel, p. 598).",
+          "en": "The Sydney arrivals list has separate columns for different people on board. Charles Wilson appears among the crew as cook. George Fleming appears in the passenger column. The sheet is dated 4 December 1854. Visin’s account gives 2 December. The ship, master and route identify the same port call. The reason for the two-day difference is still unclear (NRS 13278, [X91], and Maurel, p. 598).",
+          "sl": "Na prihodnem seznamu v Sydneyju so ljudi na krovu razvrstili v stolpce. Charles Wilson je vpisan med člane posadke kot kuhar, George Fleming pa med potnike. Na poli je datum 4. december 1854, v Visinovem poročilu pa 2. december. Ime ladje, kapitan in smer plovbe kažejo, da oba zapisa govorita o istem prihodu. Zakaj se datuma razlikujeta za dva dni, ostaja odprto vprašanje (NRS 13278, [X91], in Maurel, str. 598)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "1851: un intraprendente dalmata apre al commercio triestino nuove relazioni transoceaniche",
+          "url": "https://hrcak.srce.hr/file/351579",
+          "by": "Sergio Maurel · Centro di ricerche storiche di Rovigno / Centar za povijesna istraživanja Rovinj",
+          "date": "Atti, XXXVII (2007), 589–603",
+          "detail": {
+            "it": "Pp. 592–596 per la domanda di Visin e la richiesta di informazioni della Camera di commercio, p. 598 per Sydney, pp. 599–600 per il rientro e le onorificenze. L’articolo in italiano pubblica brani della relazione preparata dal capitano dopo il viaggio.",
+            "en": "Pp. 592–596 cover Visin’s application and the Chamber of Commerce’s request for information, p. 598 the Sydney call, and pp. 599–600 the return and the awards. The Italian article reproduces passages from the captain’s account prepared after the voyage.",
+            "sl": "Na str. 592–596 sta obravnavani Visinova prošnja in zahteva trgovinske zbornice za dodatna pojasnila, na str. 598 prihod v Sydney, na str. 599–600 pa vrnitev in odlikovanji. V članku v italijanščini so objavljeni odlomki iz poročila, ki ga je kapitan sestavil po potovanju."
+          }
+        },
+        {
+          "title": "Bokelji između Boke i Trsta",
+          "url": "https://hrcak.srce.hr/file/12379#page=7",
+          "by": "Vesna Čučić · Naše more / Hrčak",
+          "date": "53 (1–2), 2006, 77–88",
+          "detail": {
+            "it": "P. 83, sezione 4 e note 30–31. Lo studio in croato ricostruisce la formazione di Ivo Visin, la commessa al cantiere di Andrija Zanon a Fiume e il ritorno a Trieste.",
+            "en": "P. 83, section 4 and notes 30–31. This Croatian study traces Ivo Visin’s training, his order at Andrija Zanon’s shipyard in Rijeka and his return to Trieste.",
+            "sl": "Str. 83, 4. razdelek in opombi 30–31. Študija v hrvaščini obravnava šolanje Iva Visina, njegovo naročilo v ladjedelnici Andrije Zanona na Reki in vrnitev v Trst."
+          }
+        },
+        {
+          "title": "Splendido · Inward list of crew and passengers, Hong Kong to Sydney",
+          "url": "https://www.marinersandships.com.au/1854/12/003spl.htm",
+          "by": "Shipping Master’s Office, New South Wales · State Archives Collection · trascr. Lyn Mulcahy",
+          "date": "04.12.1854 / 2004",
+          "detail": {
+            "it": "NRS 13278, [X91], microfilm 400, foglio «Inward», Splendido, 4 dicembre 1854. La pagina offre la trascrizione inglese e il facsimile del foglio con le colonne per equipaggio e passeggeri. L’indicazione di provenienza riguarda l’ultima tratta della nave.",
+            "en": "NRS 13278, [X91], reel 400, ‘Inward’ sheet for Splendido, 4 December 1854. The page links the English transcription to a facsimile with separate columns for crew and passengers. The port of departure refers to the ship’s last passage.",
+            "sl": "NRS 13278, [X91], mikrofilm 400, prihodna pola »Inward« za ladjo Splendido, 4. december 1854. Ob angleškem prepisu je povezava na posnetek z ločenimi stolpci za posadko in potnike. Odhodno pristanišče se nanaša na zadnji odsek plovbe."
+          }
+        }
+      ],
+      "people": [
+        "giovanni-visin"
+      ]
+    },
+    {
+      "id": "da-smirne-a-trieste",
+      "placeId": "trieste",
+      "years": "1831–1844",
+      "title": {
+        "it": "Da Smirne a Trieste con un permesso per un solo viaggio",
+        "en": "From Smyrna to Trieste on a single-voyage permit",
+        "sl": "Iz Smirne v Trst z dovoljenjem za eno plovbo"
+      },
+      "paragraphs": [
+        {
+          "it": "Il 21 settembre 1831 il consolato austriaco di Smirne, l’odierna İzmir, autorizzò Cristoforo Cizovich a condurre la goletta Elisabetta a Trieste. Il testo lo identifica come capitano e come suddito austriaco delle Bocche di Cattaro, la Boka kotorska. La clausola finale vale soltanto per quella traversata. Per stabilire se raggiunse Trieste servirebbe un’altra traccia, per esempio un elenco che lo registri all’arrivo (Archivio di Stato di Trieste, Governo del Litorale, b. 1305, c. 1277).",
+          "en": "On 21 September 1831 the Austrian consulate at Smyrna, now İzmir, authorised Cristoforo Cizovich to take the schooner Elisabetta to Trieste. The document identifies him as her captain and as an Austrian subject from the Bocche di Cattaro, the Bay of Kotor. Its final clause covers this one crossing. To establish whether Cizovich reached Trieste we would need another trace, such as an entry naming him on arrival (Archivio di Stato di Trieste, Governo del Litorale, b. 1305, c. 1277).",
+          "sl": "Avstrijski konzulat v Smirni, današnjem İzmirju, je 21. septembra 1831 dovolil Cristoforu Cizovichu, da škuno Elisabetta pripelje v Trst. Listina ga navaja kot kapitana in avstrijskega podanika iz Boke Kotorske, v italijanščini Bocche di Cattaro. Sklepna določba dovoljenje omejuje na to plovbo. Ali je Cizovich res priplul v Trst, bi bilo treba preveriti še v drugem viru, denimo v knjigi prihodov, v kateri bi bil naveden z imenom (Archivio di Stato di Trieste, Governo del Litorale, b. 1305, c. 1277)."
+        },
+        {
+          "it": "La patente di sanità accompagnava la nave. Per la peste, una patente «netta» attestava che nel porto di partenza non si erano segnalati casi recenti. All’arrivo decideva il magistrato di sanità. Nel porto descritto da Henrik Costa nel 1838, chi doveva trascorrere la quarantena poteva restare a bordo o alloggiare nel lazzaretto. In una galleria, a orari stabiliti, si poteva parlare d’affari attraverso una grata. I magazzini presso l’ufficio sanitario accoglievano anche merci giudicate innocue che arrivavano da luoghi considerati sospetti (Kuhnke, p. 93, e Holz, pp. 471–472).",
+          "en": "The ship carried a bill of health. For plague, a ‘clean’ bill meant that no recent cases had been reported at the port of departure. At Trieste the health magistrate decided who could go ashore. In Henrik Costa’s 1838 description, people placed in quarantine could stay aboard or lodge in the lazaret, the port’s quarantine station. At set hours they could discuss business across a grille in a gallery. Warehouses by the health office received goods considered harmless even when they came from places under suspicion (Kuhnke, p. 93, and Holz, pp. 471–472).",
+          "sl": "Ladjo je spremljalo zdravstveno spričevalo. Pri kugi je »čisto« spričevalo pomenilo, da v odhodnem pristanišču v zadnjem času niso zabeležili primera bolezni. V Trstu je o izkrcanju odločal sanitetni magistrat. Po opisu Henrika Coste iz leta 1838 so ljudje lahko prestali karanteno na ladji ali v lazaretu, pristaniški karantenski postaji. V pokriti galeriji so se ob določenih urah skozi rešetko pogovarjali tudi o poslih. V skladiščih pri sanitetnem uradu so sprejemali blago, ki je veljalo za nenevarno, četudi je prišlo iz zdravstveno sumljivih krajev (Kuhnke, str. 93, in Holz, str. 471–472)."
+        },
+        {
+          "it": "Quanto durava l’attesa? Il regolamento del 24 maggio 1844 prevedeva, anche con patente «netta», undici giorni per nave ed equipaggio in arrivo dalle province marittime ottomane dell’Asia Minore e diciassette per le merci ritenute capaci di trasmettere il contagio. Una nave dalle Isole Ionie con patente netta confermata dal console otteneva invece la libera pratica, cioè il permesso di avere contatti con la terraferma. Se portava stracci, questi dovevano essere sbarcati e arieggiati nel lazzaretto. Per gli stracci e per i passeggeri scattavano sette giorni di quarantena (§ C.I–II, pp. 133–134).",
+          "en": "How long was the wait? Under the rules of 24 May 1844, even with a ‘clean’ bill, a vessel and crew arriving from the Ottoman coastal provinces of Asia Minor faced eleven days, and goods thought capable of carrying infection faced seventeen. A ship from the Ionian Islands with a clean bill confirmed by a consul normally obtained free pratique, or permission for contact with the shore. If there were rags aboard, they had to be landed and aired in the lazaret. Both the rags and the passengers then faced seven days of quarantine (§ C.I–II, pp. 133–134).",
+          "sl": "Kako dolgo je bilo treba čakati? Predpis z dne 24. maja 1844 je za ladjo in posadko iz osmanskih obalnih pokrajin Male Azije tudi ob »čistem« spričevalu določal enajst dni, za blago, ki naj bi prenašalo okužbo, pa sedemnajst. Ladji z Jonskih otokov, ki je imela čisto spričevalo s konzularno potrditvijo, so praviloma dovolili prost stik z obalo. Če je prevažala krpe, so jih morali izkrcati in prezračiti v lazaretu. Za krpe in potnike je tedaj veljala sedemdnevna karantena (§ C.I–II, str. 133–134)."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Concessione del Consolato generale austriaco in Smirne a Cristoforo Cizovich",
+          "url": "https://archiviodistatotrieste.it/doc-mos/concessione-delli-r-consolato-generale-austriaco-in-smirne-a-cristoforo-cizovich-suddito-austriaco-nativo-delle-bocche-di-cattaro-perche-compia-il-viaggio-dal-porto-di-smirne-a-trieste-a-b/",
+          "by": "I. R. Consolato generale d’Austria in Smirne · Archivio di Stato di Trieste",
+          "date": "21.09.1831",
+          "detail": {
+            "it": "ASTS, Governo del Litorale in Trieste, b. 1305, c. 1277. Facsimile in italiano. La scheda moderna scrive «propria goletta». Il testo del 1831 menziona l’acquirente nelle prime righe e identifica Cizovich come capitano più sotto. La clausola finale limita il permesso al viaggio indicato.",
+            "en": "ASTS, Governo del Litorale in Trieste, b. 1305, c. 1277. The modern catalogue calls it his own schooner. The Italian document names the purchaser in its opening lines and identifies Cizovich as captain further down. Its closing clause limits the permit to the stated voyage.",
+            "sl": "ASTS, Governo del Litorale in Trieste, b. 1305, c. 1277. Sodobni arhivski opis govori o njegovi lastni škuni. Italijanski izvirnik v prvih vrsticah omenja kupca, v nadaljevanju pa Cizovicha izrecno označi za kapitana. Sklepna določba dovoljenje omejuje na navedeno pot."
+          }
+        },
+        {
+          "title": "Henrik Costa in njegov opis svobodnega pristanišča Trst leta 1838",
+          "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3Adoc-QUF35W60",
+          "by": "Eva Holz · Kronika / Digitalna knjižnica Slovenije",
+          "date": "67 (3), 2019, 465–480",
+          "detail": {
+            "it": "Pp. 471–472, soprattutto p. 472. Holz legge in sloveno la descrizione tedesca del porto di Henrik Costa e localizza l’ufficio sanitario, la galleria e i magazzini. URN:NBN:SI:DOC-QUF35W60.",
+            "en": "Pp. 471–472, especially p. 472. Drawing on Henrik Costa’s German account of the port, Holz describes the health office, gallery and warehouses in Slovenian. URN:NBN:SI:DOC-QUF35W60.",
+            "sl": "Str. 471–472, zlasti str. 472. Eva Holz v slovenski študiji po nemškem opisu Henrika Coste pojasni razporeditev sanitetnega urada, galerije in skladišč. URN:NBN:SI:DOC-QUF35W60."
+          }
+        },
+        {
+          "title": "Lives at Risk: Public Health in Nineteenth-Century Egypt",
+          "url": "https://publishing.cdlib.org/ucpressebooks/public/book/lives-at-risk-public-health-in-nineteenth-century-egypt.html",
+          "by": "LaVerne Kuhnke · University of California Press / California Digital Library",
+          "date": "1990",
+          "detail": {
+            "it": "Pp. 93–94, «The Maritime Quarantine System». Lo studio in inglese spiega quali informazioni il porto di partenza trasmetteva con una patente di sanità e come i porti del Mediterraneo classificavano le merci durante le epidemie di peste.",
+            "en": "Pp. 93–94, ‘The Maritime Quarantine System’. Kuhnke explains what the issuing port reported on a bill of health and how Mediterranean ports classified goods during plague outbreaks.",
+            "sl": "Str. 93–94, razdelek »The Maritime Quarantine System«. Študija v angleščini pojasni, katere podatke je odhodno pristanišče navedlo v zdravstvenem spričevalu in kako so v sredozemskih pristaniščih med izbruhi kuge razvrščali blago."
+          }
+        },
+        {
+          "title": "New quarantine regulations for the Littoral Austrian Illyrian ports",
+          "url": "https://www.govinfo.gov/content/pkg/SERIALSET-00456_00_00-039-0135-0000/pdf/SERIALSET-00456_00_00-039-0135-0000.pdf#page=133",
+          "by": "U.S. Senate · Congressional Serial Set / GovInfo",
+          "date": "24.05.1844 · S. Doc. 135, 28th Congress, 2nd session, 1845",
+          "detail": {
+            "it": "Pp. 133–134, § C.I, prima regione, e § C.II. La traduzione inglese riproduce le disposizioni per gli arrivi con patente netta. Le righe della tabella distinguono nave ed equipaggio, merci ritenute suscettibili di contagio e passeggeri.",
+            "en": "Pp. 133–134, § C.I, first region, and § C.II. The English translation sets out the regulations for arrivals with a clean bill of health. Separate rows cover vessel and crew, goods considered susceptible to contagion, and passengers.",
+            "sl": "Str. 133–134, § C.I, prvo območje, in § C.II. Angleški prevod prinaša predpise za prihode ladij s čistim zdravstvenim spričevalom. V razpredelnici so posebej obravnavani ladja s posadko, blago, ki so mu pripisovali tveganje za prenos okužbe, in potniki."
+          }
+        }
+      ],
+      "people": [],
+      "facsimile": {
+        "src": "assets/trieste-regolamento-1844.webp",
+        "url": "https://www.govinfo.gov/content/pkg/SERIALSET-00456_00_00-039-0135-0000/pdf/SERIALSET-00456_00_00-039-0135-0000.pdf#page=133",
+        "alt": {
+          "it": "Pagina 133. Il testo in inglese divide le disposizioni per tipo di patente sanitaria. La parte C inizia con le navi provenienti dai porti ottomani.",
+          "en": "Page 133. The English text groups regulations by type of bill of health. Part C begins with ships arriving from Ottoman ports.",
+          "sl": "Stran 133. Angleško besedilo razvršča določbe po vrsti zdravstvenega spričevala. Razdelek C se začne z ladjami iz osmanskih pristanišč."
+        },
+        "title": {
+          "it": "Ingrandisci la pagina del regolamento del 1844",
+          "en": "Read the page from the 1844 regulations",
+          "sl": "Povečajte stran s predpisi iz leta 1844"
+        },
+        "caption": {
+          "it": "Nel 1831 Cizovich ricevette il permesso di navigare. Questa pagina documenta le regole portuali di tredici anni dopo. U.S. Senate, S. Doc. 135, p. 133, GovInfo.",
+          "en": "Cizovich received permission to sail in 1831. This page documents port regulations thirteen years later. U.S. Senate, S. Doc. 135, p. 133, GovInfo.",
+          "sl": "Cizovich je dovoljenje za plovbo prejel leta 1831. Na tej strani so pristaniški predpisi iz časa trinajst let pozneje. U.S. Senate, S. Doc. 135, str. 133, GovInfo."
+        },
+        "width": 1460,
+        "height": 2311,
+        "catalogue": {
+          "id": "regolamento-quarantena-1844",
+          "topic": "Atti e lettere",
+          "date": "1844–1845",
+          "originalTitle": "New quarantine regulations for the Littoral Austrian Illyrian ports",
+          "by": "United States Senate · GovInfo",
+          "title": {
+            "it": "Una pagina del regolamento di quarantena del Litorale",
+            "en": "A page from the Littoral quarantine regulations",
+            "sl": "Stran iz karantenskih predpisov za Primorje"
+          },
+          "note": {
+            "it": "Le disposizioni distinguono la nave, l’equipaggio, le merci e i passeggeri. La prima pagina del testo inglese è la 133 del documento del Senato americano.",
+            "en": "The regulations distinguish between the vessel, crew, cargo and passengers. The English text begins on page 133 of the US Senate document.",
+            "sl": "Predpisi razlikujejo med ladjo, posadko, blagom in potniki. Angleško besedilo se začne na strani 133 dokumenta ameriškega senata."
+          },
+          "rights": {
+            "it": "U.S. Senate, S. Doc. 135, 1845. Scansione GovInfo della pagina storica, ridimensionata e convertita in WebP.",
+            "en": "U.S. Senate, S. Doc. 135, 1845. GovInfo scan of the historical page, resized and converted to WebP.",
+            "sl": "U.S. Senate, S. Doc. 135, 1845. Digitalni posnetek GovInfo je pomanjšan in pretvorjen v zapis WebP."
+          },
+          "license": "GovInfo",
+          "licenseUrl": "https://www.govinfo.gov/about/policies"
+        }
+      }
+    },
+    {
+      "id": "lettere-in-lazzaretto",
+      "placeId": "albona",
+      "years": "1805–1871",
+      "title": {
+        "it": "Una lettera poteva attraversare il lazzaretto col sigillo intatto?",
+        "en": "Could a letter pass through quarantine with its seal intact?",
+        "sl": "Ali je pismo lahko prestalo karanteno s celim pečatom?"
+      },
+      "paragraphs": [
+        {
+          "it": "A Pisino (Pazin), nel fondo del Comune istriano di Albona (Labin), si conservano due documenti arrivati da Trieste nel 1805. Le istruzioni di febbraio, stampate in italiano e tedesco, riguardavano la febbre gialla. Il regolamento di marzo spiegava come introdurre le merci nel lazzaretto, dove venivano arieggiate e poi fumigate in locali appositi. Lettere, scritture e stoffe tinte ponevano un problema concreto. Il trattamento doveva lasciare leggibili le parole e conservare i colori (Državni arhiv u Pazinu, HR-DAPA-15, s. 1, 19 febbraio e 5 marzo).",
+          "en": "In the State Archives at Pazin, the papers of the Istrian town of Albona (Labin) preserve two documents sent from Trieste in 1805. The February circular, printed in Italian and German, concerned yellow fever. The March regulations described how goods were to be taken into the lazaret, aired and then fumigated in special rooms. Letters, written papers and dyed fabrics posed a practical problem. The treatment had to leave the words legible and the colours intact (Državni arhiv u Pazinu, HR-DAPA-15, s. 1, 19 February and 5 March).",
+          "sl": "Državni arhiv v Pazinu v fondu istrske občine Labin, v italijanščini Albona, hrani dva dokumenta, ki sta leta 1805 prispela iz Trsta. Februarska navodila, natisnjena v italijanščini in nemščini, so zadevala rumeno mrzlico. Marčevski pravilnik je določal, da se blago prenese v lazaret, kjer ga je bilo treba prezračiti in nato v posebnih prostorih izpostaviti dimu. Pri pismih, listinah in barvanem blagu je bilo treba paziti, da je po obdelavi pisava ostala berljiva in da barve niso zbledele (Državni arhiv u Pazinu, HR-DAPA-15, s. 1, 19. februar in 5. marec)."
+        },
+        {
+          "it": "Quando una lettera dal Levante arrivava al lazzaretto di Trieste, nel 1849 la si esponeva al fumo dall’esterno, preservando il sigillo. Lo spiegò il ministro del Commercio al Consiglio dei ministri a Schönbrunn. Negli uffici di quarantena della Frontiera militare asburgica, lungo il confine terrestre, i plichi più spessi di mezzo pollice venivano aperti, fumigati all’interno e richiusi con un sigillo d’ufficio. In gioco c’era anche la segretezza della corrispondenza. Il verbale del 12 settembre autorizzò il ministro a estendere a quella frontiera il metodo di Trieste (n. 167, § IX, p. 684).",
+          "en": "In 1849 letters from the Levant were smoked on the outside at the Trieste lazaret, leaving their seals intact. The trade minister described the practice at a cabinet meeting in Schönbrunn. At the quarantine offices on the Habsburg Military Frontier inland, packets thicker than half an inch were opened, smoked inside and closed with an official seal. The privacy of correspondence was at stake. The minutes of 12 September record the minister’s authority to extend Trieste’s method to that frontier (no. 167, § IX, p. 684).",
+          "sl": "Leta 1849 so pisma iz Levante v tržaškem lazaretu od zunaj izpostavili dimu, tako da je pečat ostal cel. To je minister za trgovino pojasnil na seji vlade v Schönbrunnu. V karantenskih uradih Vojne krajine ob kopenski meji so pošiljke, debelejše od pol palca, odprli, jih od znotraj izpostavili dimu in zaprli z uradnim pečatom. Šlo je tudi za varovanje pisemske tajnosti. Na seji 12. septembra je minister dobil pooblastilo, da tržaški postopek razširi na Vojno krajino (zapisnik št. 167, IX. točka, str. 684)."
+        },
+        {
+          "it": "Nel 1871 il colera colpì Costantinopoli, oggi Istanbul. L’11 ottobre il corrispondente del Monde illustré riferì che il 20 settembre il consiglio di sanità aveva deciso di rilasciare alle navi in partenza una «patente brute», che segnalava il contagio nel porto (n. 760, p. 286). Un foglio azzurro mostra il viaggio di una lettera in quelle settimane. Impostata l’11 novembre all’ufficio postale austriaco di Costantinopoli e timbrata a Trieste il 17, porta l’indirizzo italiano «Trieste» e il bollo tedesco «Triest». Sul foglio aperto si vedono file di piccoli tagli. I bolli datano il percorso della lettera. I tagli sono la traccia del trattamento sanitario descritto da Laurent Veglio.",
+          "en": "Cholera struck Constantinople, now Istanbul, in 1871. On 11 October the correspondent for Le Monde illustré reported that on 20 September the health council had decided to issue departing ships with a ‘patente brute’, a bill warning of disease in the port (no. 760, p. 286). A blue sheet of paper records one letter’s journey that autumn. Posted at the Austrian post office in Constantinople on 11 November and stamped in Trieste on the 17th, it bears the Italian ‘Trieste’ in the address and the German ‘Triest’ in the postmark. Rows of small cuts are visible when the sheet is opened out. The postmarks date the journey. The cuts are traces of the disinfection described by Laurent Veglio.",
+          "sl": "Leta 1871 je v Carigradu, današnjem Istanbulu, izbruhnila kolera. Dopisnik časopisa Le Monde illustré je 11. oktobra poročal, da je zdravstveni svet 20. septembra za odhajajoče ladje odredil izdajanje spričevala »patente brute«, ki je opozarjalo na okužbo v pristanišču (št. 760, str. 286). Pot enega pisma tiste jeseni lahko razberemo z modrega lista papirja. Na avstrijski pošti v Carigradu so ga oddali 11. novembra, v Trstu pa so ga žigosali 17. novembra. V naslovu piše po italijansko »Trieste«, v poštnem žigu po nemško »Triest«. Na razgrnjenem listu so vidne vrste drobnih zarez. Žiga omogočata datacijo poti, zareze pa so sled razkuževanja, ki ga opisuje Laurent Veglio."
+        },
+        {
+          "it": "La lingua aiuta a ritrovare le fonti. A Trieste si conserva il permesso in italiano, a Pisino le istruzioni bilingui. Il verbale in tedesco si legge nell’edizione dell’Accademia austriaca, l’elenco in inglese nella raccolta del Nuovo Galles del Sud e il giornale in francese su L’Argonnaute. Per gli studi, Hrčak ospita Maurel in italiano e Čučić in croato. La Biblioteca digitale slovena dLib.si dà accesso al saggio di Holz in sloveno.",
+          "en": "The language of a document can help you find it. The Trieste and Pazin archives hold the Italian permit and the bilingual instructions. The Austrian Academy’s edition gives the German minutes, the New South Wales collection the English arrivals list, and L’Argonnaute the French newspaper. For the historical studies, Hrčak hosts Maurel in Italian and Čučić in Croatian, while dLib.si hosts Holz in Slovenian.",
+          "sl": "Pri iskanju virov pomaga podatek o jeziku. V tržaškem arhivu je dovoljenje v italijanščini, v pazinskem pa dvojezična navodila. V izdaji avstrijske akademije je zapisnik v nemščini, v zbirki Novega Južnega Walesa prihodna pola v angleščini, na portalu L’Argonnaute pa časopis v francoščini. Na portalu Hrčak sta Maurelova razprava v italijanščini in študija Vesne Čučić v hrvaščini, na dLib.si pa razprava Eve Holz v slovenščini."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Sistemi adriatici · Istruzioni per gli Uffizi di Sanità e Regolamento per le fumigazioni",
+          "url": "https://pric.unive.it/progetti/sistemi-adriatici/fonti",
+          "by": "Državni arhiv u Pazinu / Archivio di Stato di Pisino · Università Ca’ Foscari Venezia",
+          "date": "19.02.1805 · 05.03.1805",
+          "detail": {
+            "it": "HR-DAPA-15, Comune di Albona (Labin), 1802/1805, s. 1. Le schede datate 19 febbraio e 5 marzo identificano due distinti documenti di Trieste. Le istruzioni di febbraio sono stampate in italiano e tedesco. Il regolamento di marzo tratta anche le scritture e le merci tinte.",
+            "en": "HR-DAPA-15, Comune di Albona (Labin), 1802/1805, s. 1. The entries for 19 February and 5 March identify two documents issued at Trieste. The February instructions were printed in Italian and German. The March regulations also cover written papers and dyed goods.",
+            "sl": "HR-DAPA-15, Comune di Albona (Labin), 1802/1805, s. 1. Opisa z dne 19. februarja in 5. marca se nanašata na dva dokumenta iz Trsta. Februarska navodila so natisnjena v italijanščini in nemščini. Marčevski pravilnik obravnava tudi pisne dokumente in barvano blago."
+          }
+        },
+        {
+          "title": "Ministerrat vom 12. September 1849 · IX. Briefreinigung in den Kontumazämtern",
+          "url": "https://mrp.oeaw.ac.at/pages/show.html?directory=editions&document=MRP-1-2-01-0-18490912-P-0167.xml",
+          "by": "Die Ministerratsprotokolle Österreichs und der österreichisch-ungarischen Monarchie · Österreichische Akademie der Wissenschaften",
+          "date": "12.09.1849",
+          "detail": {
+            "it": "Verbale n. 167, Schönbrunn, § IX, p. 684, MRZ 3264 – KZ 3109. Il testo tedesco riporta l’intervento del ministro del Commercio e l’autorizzazione a modificare le regole della Frontiera militare sul modello triestino.",
+            "en": "Minutes no. 167, Schönbrunn, § IX, p. 684, MRZ 3264 – KZ 3109. The German text records the trade minister’s statement and his authority to bring the Military Frontier’s rules into line with those at Trieste.",
+            "sl": "Zapisnik št. 167, Schönbrunn, IX. točka, str. 684, MRZ 3264 – KZ 3109. Nemško besedilo povzema nastop ministra za trgovino in pooblastilo, da pravila v Vojni krajini uskladi s tržaškimi."
+          }
+        },
+        {
+          "title": "Le choléra à Constantinople",
+          "url": "https://argonnaute.parisnanterre.fr/media/dd1de243-d529-45c8-bdd7-49205d8eff03.pdf#page=6",
+          "by": "A. Dartiguenave · Le Monde illustré · La Contemporaine, L’Argonnaute",
+          "date": "04.11.1871 · nº 760",
+          "detail": {
+            "it": "P. 286. Corrispondenza in francese datata Costantinopoli, 11 ottobre 1871. Il giornalista riferisce la decisione del consiglio di sanità del 20 settembre sulle patenti delle navi in partenza.",
+            "en": "P. 286. A French dispatch dated Constantinople, 11 October 1871. The correspondent reports the health council’s decision of 20 September on bills of health for departing ships.",
+            "sl": "Str. 286. Dopis v francoščini z dne 11. oktobra 1871 iz Carigrada. Dopisnik poroča o odločitvi zdravstvenega sveta z dne 20. septembra glede spričeval za odhajajoče ladje."
+          }
+        },
+        {
+          "title": "Trieste, 1871… attenti al colera!",
+          "url": "https://www.ilpostalista.it/lv/lv79.htm",
+          "by": "Laurent Veglio · Il Postalista, Storie postali",
+          "date": "11–17.11.1871",
+          "detail": {
+            "it": "Storie postali, scheda lv79, immagini 05 (bolli e indirizzo) e 14 (foglio aperto). Veglio legge i bolli degli uffici di Costantinopoli e Trieste. Sul foglio si vedono i piccoli tagli della disinfezione.",
+            "en": "Storie postali, entry lv79, images 05 (postmarks and address) and 14 (opened sheet). Veglio reads the Constantinople and Trieste postmarks. The slits made for disinfection are visible on the sheet.",
+            "sl": "Storie postali, enota lv79, posnetka 05 (žiga in naslov) in 14 (razgrnjen list). Veglio razbere carigrajski in tržaški poštni žig. Na listu so vidne drobne zareze za razkuževanje."
+          }
+        }
+      ],
+      "people": []
+    }
+  ],
+  "people": [
+    {
+      "id": "giovanni-visin",
+      "name": "Giovanni (Ivan, Ivo) Visin",
+      "placeId": "trieste",
+      "otherPlaceIds": [
+        "fiume"
+      ],
+      "era": "impero",
+      "when": "1806–1868",
+      "title": {
+        "it": "Giovanni Visin, un capitano che commerciava in proprio",
+        "en": "Giovanni Visin, a captain trading on his own account",
+        "sl": "Ivan Visin, kapitan, ki je trgoval na svoj račun"
+      },
+      "intro": {
+        "it": "Nato nelle Bocche di Cattaro, Visin imparò il mestiere tra Prčanj e Trieste. Le carte del suo brigantino lo mostrano mentre noleggia spazio a bordo, acquista merci e risponde alle domande dei mercanti triestini.",
+        "en": "Born on the Bay of Kotor, Visin learnt his trade in Prčanj and Trieste. His brig’s papers show him carrying freight for others, buying cargo himself and answering questions put to him by Trieste’s merchants.",
+        "sl": "Visin se je rodil v Boki Kotorski, pomorskega poklica pa se je učil v Prčanju in Trstu. Zapisi o njegovem brigu kažejo, kako je za druge prevažal blago, sam kupoval tovor in odgovarjal na vprašanja tržaških trgovcev."
+      },
+      "headings": [
+        {
+          "it": "Da Prčanj all’esame di capitano",
+          "en": "From Prčanj to the master’s examination",
+          "sl": "Od Prčanja do kapitanskega izpita"
+        },
+        {
+          "it": "Chi pagava per il carico?",
+          "en": "Whose money bought the cargo?",
+          "sl": "Kdo je plačal tovor?"
+        },
+        {
+          "it": "Il ritorno davanti alla Camera di commercio",
+          "en": "Answering to the Chamber of Commerce",
+          "sl": "Pred tržaško trgovinsko zbornico"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Nacque nel 1806 a Prčanj, sul golfo di Kotor, e morì nel 1868. In croato lo si trova come Ivan o Ivo Visin. In una memoria italiana si presenta come Giovanni, di Perzagno nel distretto di Cattaro. Studiò navigazione nel paese natale e superò l’esame di capitano a Trieste, Trst nelle fonti slovene. Scrisse di esercitare il comando dal 1828 e si dichiarò proprietario dello Splendido (Hrvatska tehnička enciklopedija, «Visin, Ivan», Čučić, p. 83, e Maurel, p. 593).",
+          "en": "Born at Prčanj on the Bay of Kotor in 1806, he died in 1868. Croatian sources call him Ivan or Ivo Visin. In an Italian memorandum he calls himself Giovanni and gives his home as Perzagno in the district of Cattaro. He studied navigation in his home town and passed his master’s examination at Trieste, called Trst in Slovenian sources. By his own account he had held command since 1828 and owned Splendido (Hrvatska tehnička enciklopedija, ‘Visin, Ivan’, Čučić, p. 83, and Maurel, p. 593).",
+          "sl": "Rodil se je leta 1806 v Prčanju v Boki Kotorski, umrl pa je leta 1868. V hrvaških virih ga najdemo kot Ivana ali Iva Visina. V italijanski spomenici se je predstavil kot Giovanni iz Perzagna v okrožju Cattaro, kakor sta se v italijanščini imenovala Prčanj in Kotor. V domačem kraju se je učil plovbe, kapitanski izpit pa je opravil v Trstu. Zapisal je, da je ladjam poveljeval od leta 1828 in da je bil lastnik briga Splendido (Hrvatska tehnička enciklopedija, »Visin, Ivan«, Čučić, str. 83, in Maurel, str. 593)."
+        },
+        {
+          "it": "Talvolta i mercanti gli pagavano il trasporto. Altre volte rischiava il proprio denaro. Nel 1858, non trovando a Singapore un nolo soddisfacente, ritirò i fondi che vi aveva depositato e comprò a Bangkok un intero carico di riso. A Shanghai lo incontrò il comandante della fregata austriaca Novara. Nel rapporto del 12 agosto il comandante riferì il parere di Visin sulle possibilità di commerciare fra i porti asiatici e australiani (Maurel, pp. 598–599, e Weiss, pp. 22–23, nota 62).",
+          "en": "Merchants sometimes paid Visin to carry freight. At other times he put his own money at risk. In 1858, unable to find a satisfactory freight rate in Singapore, he withdrew the funds he had deposited there and bought a full cargo of rice in Bangkok. Another witness places him at Shanghai. In a report dated 12 August the commander of the Austrian frigate Novara names the brig and recounts Visin’s views on the prospects for trade between Asian and Australian ports (Maurel, pp. 598–599, and Weiss, pp. 22–23, note 62).",
+          "sl": "Včasih so trgovci Visinu plačali za prevoz. Drugič je tvegal lastni denar. Ko leta 1858 v Singapurju ni dobil prevoza, ki bi se mu izplačal, je dvignil tam shranjeni denar in v Bangkoku kupil poln ladijski tovor riža. V Šanghaju ga omenja še ena priča. Poveljnik avstrijske fregate Novara v poročilu z dne 12. avgusta navaja njegov brig in povzema Visinovo mnenje o možnostih za trgovanje med azijskimi in avstralskimi pristanišči (Maurel, str. 598–599, in Weiss, str. 22–23, op. 62)."
+        },
+        {
+          "it": "Dopo il rientro a Trieste nel 1859, Visin chiese la bandiera bianca d’onore della marina mercantile austriaca. Per valutare la domanda, la Camera di commercio gli chiese informazioni su noli, paghe e inoltro della posta. Visin raccomandò anche Federico Bellavita, lo scrivano di bordo, suo compaesano. Il 31 luglio 1860 sulla fregata Bellona, a Trieste, Visin ricevette la bandiera e Bellavita una croce d’oro al merito marittimo (Maurel, pp. 592, 594–596, 600).",
+          "en": "After returning to Trieste in 1859, Visin applied for the Austrian merchant marine’s white flag of honour. To assess his application, the Chamber of Commerce asked about freight rates, wages and the forwarding of mail. Visin also put in a word for Federico Bellavita, the ship’s clerk, who came from the same home town. On 31 July 1860, aboard the frigate Bellona at Trieste, Visin received the flag and Bellavita a gold cross for maritime merit (Maurel, pp. 592, 594–596, 600).",
+          "sl": "Po vrnitvi v Trst leta 1859 je Visin zaprosil za belo častno zastavo avstrijske trgovske mornarice. Trgovinska zbornica ga je ob obravnavi prošnje spraševala o vozninah, plačah in pošiljanju pošte. Za priznanje je priporočil tudi rojaka Federica Bellavito, ladijskega pisarja. Na fregati Bellona v Trstu je 31. julija 1860 Visin prejel zastavo, Bellavita pa zlati križ za pomorske zasluge (Maurel, str. 592, 594–596, 600)."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Leggere una domanda di onorificenza",
+          "en": "Reading an application for an honour",
+          "sl": "Kako brati prošnjo za odlikovanje"
+        },
+        "body": {
+          "it": "Visin scrisse di volere «lasciare alla mia famiglia una prova» del riconoscimento ottenuto (Maurel, p. 595). Nel leggere la relazione, conta sapere che accompagnava una domanda di onorificenza. Il foglio di Sydney rispondeva a un’altra esigenza, registrare chi era a bordo. Ecco perché conserva anche il nome del cuoco, che nel racconto di quello scalo resta anonimo.",
+          "en": "Visin wanted his family to have something to show for the honour, as he wrote in his application (Maurel, p. 595). That purpose matters when reading his account of the voyage. The Sydney sheet was drawn up to record the people aboard. Its columns preserve the name of the cook, who goes unnamed in the captain’s account of that port call.",
+          "sl": "Visin je v prošnji zapisal, da želi družini zapustiti dokaz o prejetem priznanju (Maurel, str. 595). Pri branju njegovega poročila o plovbi je pomembno vedeti, da je nastalo ob prošnji za odlikovanje. Namen prihodnega seznama v Sydneyju je bil popisati ljudi na krovu. Tako se je v njem ohranilo ime kuharja, ki ga kapitan v opisu tega postanka ne imenuje."
+        },
+        "sourceUrl": "https://hrcak.srce.hr/file/351579"
+      },
+      "sources": [
+        {
+          "title": "Visin, Ivan (Ivo)",
+          "url": "https://tehnika.lzmk.hr/visin-ivo/",
+          "by": "Hrvatska tehnička enciklopedija · Leksikografski zavod Miroslav Krleža",
+          "date": "2017 / 2019",
+          "detail": {
+            "it": "Voce in croato, capoverso biografico iniziale e scheda «Opći podatci». Danno le forme Ivan e Ivo, il luogo di nascita Prčanj e gli anni di vita. La didascalia del brigantino identifica il cantiere e l’anno 1850.",
+            "en": "The opening paragraph and the entry headed ‘Opći podatci’ in this Croatian reference work give the names Ivan and Ivo, Prčanj as his birthplace and the dates of his life. The caption for the brig identifies the shipyard and the year 1850.",
+            "sl": "Začetni odstavek in razdelek »Opći podatci« v hrvaški enciklopediji navajata obliki imena Ivan in Ivo, rojstni kraj Prčanj ter letnici rojstva in smrti. Podnapis k upodobitvi briga navaja ladjedelnico in leto 1850."
+          }
+        },
+        {
+          "title": "Bokelji između Boke i Trsta",
+          "url": "https://hrcak.srce.hr/file/12379#page=7",
+          "by": "Vesna Čučić · Naše more / Hrčak",
+          "date": "53 (1–2), 2006, 77–88",
+          "detail": {
+            "it": "P. 83, sezione 4 e note 30–31. Lo studio in croato ricostruisce la formazione di Ivo Visin, la commessa al cantiere di Andrija Zanon a Fiume e il ritorno a Trieste.",
+            "en": "P. 83, section 4 and notes 30–31. This Croatian study traces Ivo Visin’s training, his order at Andrija Zanon’s shipyard in Rijeka and his return to Trieste.",
+            "sl": "Str. 83, 4. razdelek in opombi 30–31. Študija v hrvaščini obravnava šolanje Iva Visina, njegovo naročilo v ladjedelnici Andrije Zanona na Reki in vrnitev v Trst."
+          }
+        },
+        {
+          "title": "1851: un intraprendente dalmata apre al commercio triestino nuove relazioni transoceaniche",
+          "url": "https://hrcak.srce.hr/file/351579",
+          "by": "Sergio Maurel · Centro di ricerche storiche di Rovigno / Centar za povijesna istraživanja Rovinj",
+          "date": "Atti, XXXVII (2007), 589–603",
+          "detail": {
+            "it": "Pp. 592–596 per la domanda di Visin e la richiesta di informazioni della Camera di commercio, p. 598 per Sydney, pp. 599–600 per il rientro e le onorificenze. L’articolo in italiano pubblica brani della relazione preparata dal capitano dopo il viaggio.",
+            "en": "Pp. 592–596 cover Visin’s application and the Chamber of Commerce’s request for information, p. 598 the Sydney call, and pp. 599–600 the return and the awards. The Italian article reproduces passages from the captain’s account prepared after the voyage.",
+            "sl": "Na str. 592–596 sta obravnavani Visinova prošnja in zahteva trgovinske zbornice za dodatna pojasnila, na str. 598 prihod v Sydney, na str. 599–600 pa vrnitev in odlikovanji. V članku v italijanščini so objavljeni odlomki iz poročila, ki ga je kapitan sestavil po potovanju."
+          }
+        },
+        {
+          "title": "Splendido · Inward list of crew and passengers, Hong Kong to Sydney",
+          "url": "https://www.marinersandships.com.au/1854/12/003spl.htm",
+          "by": "Shipping Master’s Office, New South Wales · State Archives Collection · trascr. Lyn Mulcahy",
+          "date": "04.12.1854 / 2004",
+          "detail": {
+            "it": "NRS 13278, [X91], microfilm 400, foglio «Inward», Splendido, 4 dicembre 1854. La pagina offre la trascrizione inglese e il facsimile del foglio con le colonne per equipaggio e passeggeri. L’indicazione di provenienza riguarda l’ultima tratta della nave.",
+            "en": "NRS 13278, [X91], reel 400, ‘Inward’ sheet for Splendido, 4 December 1854. The page links the English transcription to a facsimile with separate columns for crew and passengers. The port of departure refers to the ship’s last passage.",
+            "sl": "NRS 13278, [X91], mikrofilm 400, prihodna pola »Inward« za ladjo Splendido, 4. december 1854. Ob angleškem prepisu je povezava na posnetek z ločenimi stolpci za posadko in potnike. Odhodno pristanišče se nanaša na zadnji odsek plovbe."
+          }
+        },
+        {
+          "title": "Die Weltumseglung der österreichischen Fregatte SMS Novara in den Jahren 1857–1859",
+          "url": "https://utheses.univie.ac.at/detail/3658",
+          "by": "David Gustav Leopold Weiss · Universität Wien",
+          "date": "Diplomarbeit, 2009",
+          "detail": {
+            "it": "Pp. 22–23, nota 62. Weiss trascrive in tedesco il rapporto n. 194 di Wüllerstorf-Urbair, Wo-sung, 12 agosto 1858. Segnatura citata nell’edizione, Österreichisches Staatsarchiv, M/c 22 N 1858, Nr. 53a. Il comandante della Novara menziona Visin e lo Splendido a Shanghai.",
+            "en": "Pp. 22–23, note 62. Weiss prints the German text of Wüllerstorf-Urbair’s report no. 194, Wo-sung, 12 August 1858. The edition gives the reference Österreichisches Staatsarchiv, M/c 22 N 1858, Nr. 53a. The commander of Novara names Visin and Splendido at Shanghai.",
+            "sl": "Str. 22–23, op. 62. Weiss navaja nemško besedilo poročila poveljnika Wüllerstorf-Urbairja št. 194, Wo-sung, 12. avgusta 1858. V izdaji je navedena signatura Österreichisches Staatsarchiv, M/c 22 N 1858, Nr. 53a. Poveljnik Novare v Šanghaju izrecno omenja Visina in ladjo Splendido."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://tehnika.lzmk.hr/visin-ivo/",
+          "https://hrcak.srce.hr/file/12379#page=7"
+        ],
+        [
+          "https://hrcak.srce.hr/file/351579",
+          "https://www.marinersandships.com.au/1854/12/003spl.htm"
+        ],
+        [
+          "https://tehnika.lzmk.hr/visin-ivo/",
+          "https://hrcak.srce.hr/file/351579",
+          "https://utheses.univie.ac.at/detail/3658"
+        ]
+      ]
+    }
+  ],
+  "image": {
+    "src": "assets/trieste-regolamento-1844.webp",
+    "url": "https://www.govinfo.gov/content/pkg/SERIALSET-00456_00_00-039-0135-0000/pdf/SERIALSET-00456_00_00-039-0135-0000.pdf#page=133",
+    "alt": {
+      "it": "Pagina 133. Il testo in inglese divide le disposizioni per tipo di patente sanitaria. La parte C inizia con le navi provenienti dai porti ottomani.",
+      "en": "Page 133. The English text groups regulations by type of bill of health. Part C begins with ships arriving from Ottoman ports.",
+      "sl": "Stran 133. Angleško besedilo razvršča določbe po vrsti zdravstvenega spričevala. Razdelek C se začne z ladjami iz osmanskih pristanišč."
+    },
+    "credit": {
+      "it": "Regolamento del Litorale austriaco del 24 maggio 1844, nella versione inglese stampata dal Senato degli Stati Uniti nel 1845. Senate Document 135, p. 133. Scansione GovInfo, convertita in WebP.",
+      "en": "Austrian Littoral regulations of 24 May 1844, in the English version printed by the United States Senate in 1845. Senate Document 135, p. 133. GovInfo scan, converted to WebP.",
+      "sl": "Predpisi za Avstrijsko primorje z dne 24. maja 1844 v angleški različici, ki jo je leta 1845 natisnil senat Združenih držav Amerike. Senate Document 135, str. 133. Digitalni posnetek GovInfo, pretvorjen v zapis WebP."
+    }
+  }
+}

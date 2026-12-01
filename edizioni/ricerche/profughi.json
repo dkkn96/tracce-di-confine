@@ -1,0 +1,511 @@
+{
+  "id": "profughi",
+  "image": {
+    "src": "assets/wagna-ingresso-1915.webp",
+    "credit": {
+      "it": "Ingresso del campo di Wagna, 1915. Questa fotografia riguarda il campo di Wagna. Le testimonianze di Clelia e Rosalia rimandano ad altre destinazioni. Fotografo non identificato, Wienbibliothek im Rathaus, B-61803.",
+      "en": "Entrance to Wagna camp, 1915. The photograph shows Wagna. The accounts of Clelia and Rosalia concern other destinations. Photographer unidentified, Wienbibliothek im Rathaus, B-61803.",
+      "sl": "Vhod v begunsko taborišče v Wagni, 1915. Na posnetku je taborišče v Wagni. Pripovedi Clelie in Rosalie govorita o drugih krajih. Fotograf neznan, Wienbibliothek im Rathaus, B-61803."
+    },
+    "alt": {
+      "it": "Veduta in bianco e nero dell’ingresso recintato del campo di Wagna, con persone lungo la strada e gli edifici sullo sfondo.",
+      "en": "Black-and-white view of the fenced entrance to the Wagna camp, with people beside the road and buildings in the background.",
+      "sl": "Črno-bel posnetek ograjenega vhoda v taborišče Wagna, z ljudmi ob cesti in stavbami v ozadju."
+    },
+    "url": "https://digital.wienbibliothek.at/wbrobv/content/pageview/443601",
+    "license": "Public Domain Mark 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "title": {
+    "it": "Lontano dal fronte: civili, fughe e ritorni lungo l’Isonzo",
+    "en": "Away from the Front: Civilian Flight and Return along the Soča",
+    "sl": "Daleč od fronte: beg in vrnitve civilistov ob Soči"
+  },
+  "intro": {
+    "it": "Fra il 1915 e il dopoguerra, l’area dell’Isonzo / Soča conobbe evacuazioni su entrambe le sponde, spostamenti verso l’interno dell’Impero austro-ungarico e del Regno d’Italia, internamenti e rientri a tappe. Le fonti distinguono queste esperienze: una partenza ordinata dai militari non coincide con una fuga autonoma, e il ritorno poteva essere ritardato da permessi, case distrutte e campi minati. Quattro capitoli seguono le diverse direzioni; due testimonianze nuove mostrano percorsi individuali senza ridurli a un’unica storia.",
+    "en": "From 1915 into the post-war years, the Isonzo / Soča region saw evacuations on both sides of the front, movement into the interiors of Austria-Hungary and Italy, internment, and returns in stages. The sources distinguish these experiences: a military evacuation was not the same as a self-directed flight, and people could not return until permits were issued and damaged homes and mined fields made it possible. Four chapters follow these routes; two new testimonies show individual paths without treating them as one story.",
+    "sl": "Od leta 1915 do povojnih let so ob Soči / Isonzu potekale evakuacije na obeh straneh fronte, umiki v notranjost Avstro-Ogrske in Kraljevine Italije, internacije ter postopne vrnitve. Viri te izkušnje razlikujejo: vojaško odrejena evakuacija ni bila enaka samostojnemu begu, vrnitev pa so lahko odložili dovoljenja, porušeni domovi in zaminjena polja. Štiri poglavja sledijo različnim potem, dve novi pričevanji pa prikažeta posamezni usodi, ne da bi ju združili v eno samo zgodbo."
+  },
+  "chapters": [
+    {
+      "id": "frontiera-in-movimento",
+      "placeId": "gorizia",
+      "years": "1915–1916",
+      "title": {
+        "it": "Quando il confine divenne fronte",
+        "en": "When the Border Became a Front",
+        "sl": "Ko je meja postala fronta"
+      },
+      "paragraphs": [
+        {
+          "it": "Con l’ingresso dell’Italia in guerra nel maggio 1915, il territorio lungo l’Isonzo / Soča si trasformò in una zona di combattimento. Le autorità asburgiche avevano predisposto un piano per spostare i civili dal fronte verso le retrovie, ma gli ordini furono applicati a ridosso dell’apertura delle ostilità e, in alcuni luoghi, anche dopo. Le partenze si intrecciarono così con fughe autonome, soste forzate e decisioni di restare. Gli studi distinguono l’evacuazione militare dall’internamento di persone considerate sospette: condizioni difficili non rendono identici questi percorsi.",
+          "en": "When Italy entered the war in May 1915, the territory along the Isonzo / Soča became a combat zone. The Habsburg authorities had prepared a plan to move civilians away from the front, but the orders were carried out only shortly before hostilities opened and, in some places, afterwards. Military evacuations overlapped with self-directed flight, forced stops, and decisions to stay. Studies distinguish evacuation from the internment of people considered politically suspect: similar hardship did not make these routes the same.",
+          "sl": "Ko je Italija maja 1915 vstopila v vojno, se je območje ob Soči / Isonzu spremenilo v bojišče. Habsburške oblasti so pripravile načrt za umik civilistov s fronte v zaledje, vendar so ukaze izvajale šele tik pred začetkom spopadov, ponekod pa tudi pozneje. Vojaške evakuacije so se prepletale s samostojnimi begi, prisilnimi postanki in odločitvami, da ljudje ostanejo. Raziskave razlikujejo med evakuacijo in internacijo politično sumljivih oseb: podobne stiske teh poti ne izenačijo."
+        },
+        {
+          "it": "Lo storico Robert Devetak stima che circa 10.000–12.000 persone della riva destra della Soča e del Goriška brda dovettero rifugiarsi in Italia. Sul lato orientale del fronte, le autorità austriache trasferirono circa 80.000 civili verso zone non occupate del Litorale, la Carniola, la Stiria e la Carinzia, oppure in campi nell’interno della monarchia. Sono stime riferite a territori diversi: non si sommano e non descrivono un singolo comune. Dopo l’occupazione italiana di Gorizia, nell’agosto 1916, un’altra ondata coinvolse circa 6.000 sloveni della città e dei dintorni immediati.",
+          "en": "Historian Robert Devetak estimates that about 10,000–12,000 people from the right bank of the Soča and the Goriška Brda had to seek refuge in Italy. On the eastern side of the front, Austrian authorities moved about 80,000 civilians to unoccupied parts of the Littoral, Carniola, Styria and Carinthia, or to camps farther inside the monarchy. These estimates cover different areas; they should not be added together or assigned to one town. After Italy occupied Gorizia in August 1916, a further wave involved about 6,000 Slovenians from the city and its immediate surroundings.",
+          "sl": "Zgodovinar Robert Devetak ocenjuje, da je moralo v Italijo zbežati približno 10.000–12.000 ljudi z desnega brega Soče in iz Goriških brd. Na vzhodni strani fronte so avstrijske oblasti približno 80.000 civilistov preselile v nezasedene dele Primorja, na Kranjsko, Štajersko in Koroško ali v taborišča v notranjosti monarhije. Oceni zajemata različni območji, zato ju ne smemo seštevati ali pripisati enemu kraju. Po italijanski zasedbi Gorice avgusta 1916 je nov begunski val zajel še približno 6.000 Slovencev iz mesta in neposredne okolice."
+        },
+        {
+          "it": "Anche le destinazioni seguivano sistemi diversi. In Italia le autorità militari collocavano inizialmente gli sfollati nelle retrovie più vicine, per poi distribuirli in varie regioni; le fonti li attestano dal nord degli Appennini fino alla Sardegna e alla Sicilia. Nell’Impero austro-ungarico si affiancarono alloggiamenti in località non occupate e campi di raccolta. Una prospettiva europea aiuta a leggere questi trasferimenti come parte della storia dei civili in guerra, senza cancellare le differenze fra Stati, status giuridici e singole famiglie.",
+          "en": "Destinations also followed different systems. In Italy, military authorities first placed displaced people in nearby rear areas, then distributed them among several regions; sources trace them from the northern Apennines to Sardinia and Sicily. In Austria-Hungary, civilians were housed both in unoccupied towns and in refugee camps. A European perspective places these movements within the wider history of wartime civilians while preserving the differences between states, legal status, and family experience.",
+          "sl": "Tudi cilji umikov so bili organizirani različno. V Italiji so vojaške oblasti begunce najprej namestile v bližnje zaledje, nato pa jih razporedile po različnih deželah; viri jih omenjajo od severnega Apeninskega polotoka do Sardinije in Sicilije. V Avstro-Ogrski so jih nastanili v nezasedenih krajih in begunskih taboriščih. Evropski pogled te premike umešča v širšo zgodovino civilistov v vojni, ne da bi zabrisal razlike med državami, pravnim položajem in izkušnjami družin."
+        }
+      ],
+      "sources": [
+        {
+          "title": "The Refugee Experience of the Population of the Banjšice Plateau in 1917 and 1918",
+          "url": "https://ojs.inz.si/pnz/article/download/814/2378/",
+          "by": "Robert Devetak",
+          "date": "2020, Prispevki za novejšo zgodovino 60(2)",
+          "detail": {
+            "it": "Articolo scientifico basato su stampa e fonti archivistiche. Le tre stime dei profughi sui due lati del fronte sono riportate a p. 46 e riguardano ambiti diversi; non vanno sommate. Lo studio ricostruisce inoltre le successive ondate nell’area dell’Isonzo.",
+            "en": "A scholarly article based on newspapers and archival sources. Its three refugee estimates for the two sides of the front appear on p. 46 and cover different areas; they should not be added together. The study also traces later waves in the Isonzo region.",
+            "sl": "Znanstveni članek na podlagi časopisnih in arhivskih virov. Tri ocene števila beguncev na obeh straneh fronte so navedene na str. 46 in zajemajo različna območja, zato jih ne smemo seštevati. Raziskava obravnava tudi poznejše begunske valove ob Soči."
+          }
+        },
+        {
+          "title": "Profughe slovene tra Grande Guerra e ascesa del fascismo",
+          "url": "https://oaj.fupress.net/index.php/sdd/article/view/2508",
+          "by": "Marta Verginella",
+          "date": "2013, Storia delle donne 9(1), pp. 135–159; online 2014",
+          "detail": {
+            "it": "Studio di storia di genere fondato su autobiografie, memorie, corrispondenze e testimonianze orali delle profughe slovene da Gorizia e dall’Isontino, trasferite in Italia e in Austria-Ungheria.",
+            "en": "A gender-history study based on autobiographies, memoirs, correspondence and oral accounts by Slovene refugee women from Gorizia and the Isonzo area, displaced to Italy and Austria-Hungary.",
+            "sl": "Raziskava zgodovine žensk na podlagi avtobiografij, spominov, korespondence in ustnih pričevanj Slovenk iz Gorice in Posočja, ki so se umikale v Italijo in Avstro-Ogrsko."
+          }
+        },
+        {
+          "title": "Refugees and Exiles",
+          "url": "https://research.manchester.ac.uk/en/publications/refugees-and-exiles/",
+          "by": "Peter Gatrell and Philippe Nivet",
+          "date": "2014, The Cambridge History of the First World War, vol. 3, pp. 186–215",
+          "detail": {
+            "it": "Capitolo accademico di sintesi sulla popolazione civile in movimento durante la guerra; offre il quadro europeo, non dati specifici sull’Isonzo.",
+            "en": "A scholarly overview of civilian displacement during the war; it provides the European context, not Isonzo-specific figures.",
+            "sl": "Pregledno znanstveno poglavje o premikih civilnega prebivalstva med vojno; ponuja evropski okvir, ne podatkov posebej za Sočo."
+          }
+        },
+        {
+          "title": "Testimonianze da Gorizia il 23 e 24 maggio 1915",
+          "url": "https://goriziagrandeguerra.cultura.gov.it/testimonianze-da-gorizia-il-23-e-24-maggio-1915/",
+          "by": "Gorizia e la Grande Guerra",
+          "date": "23–24 maggio 1915 (testimonianze)",
+          "detail": {
+            "it": "Pagina istituzionale che raccoglie testimonianze sulla dichiarazione di guerra, l’arrivo dei primi profughi e le partenze da Gorizia.",
+            "en": "An institutional page bringing together testimonies about the declaration of war, the arrival of the first refugees and departures from Gorizia.",
+            "sl": "Uradna stran združuje pričevanja o napovedi vojne, prihodu prvih beguncev in odhodih iz Gorice."
+          }
+        }
+      ],
+      "people": []
+    },
+    {
+      "id": "zaledje-asburgico",
+      "placeId": "gorizia",
+      "years": "1915–1918",
+      "title": {
+        "it": "Nell’interno asburgico: campi, scuole e famiglie",
+        "en": "Inside the Habsburg Lands: Camps, Schools and Families",
+        "sl": "V habsburškem zaledju: taborišča, šole in družine"
+      },
+      "paragraphs": [
+        {
+          "it": "Wagna, presso Leibnitz in Stiria, fu uno dei principali campi per i civili sfollati dal Litorale. Dal 1915 al 1918 vi uscì una gazzetta bilingue tedesco-italiana, diretta dall’amministrazione del campo; il volume di Josip Vretenar e David Orlović ne riproduce e commenta una selezione insieme a elenchi e piani. La pubblicazione è preziosa per seguire date, organizzazione e notizie diffuse ai residenti, ma il giornale ufficiale non restituisce da solo le condizioni quotidiane di tutte le persone internate.",
+          "en": "Wagna, near Leibnitz in Styria, was one of the main camps for civilians displaced from the Austrian Littoral. From 1915 to 1918 it had a German-Italian bilingual newspaper edited by the camp administration. Josip Vretenar and David Orlović reproduce and discuss selections from it alongside lists and plans. The publication helps trace dates, organization and news circulated among residents, but an official camp newspaper cannot by itself show the daily conditions of everyone held there.",
+          "sl": "Wagna pri Leibnitzu na Štajerskem je bilo eno glavnih taborišč za civiliste, umaknjene iz Avstrijskega primorja. Med letoma 1915 in 1918 je tam izhajal dvojezični nemško-italijanski časopis pod uredništvom taboriščne uprave. Josip Vretenar in David Orlović objavljata in komentirata njegov izbor ter sezname in načrte. Časopis pomaga slediti datumom, organizaciji in novicam za prebivalce, vendar uradno glasilo samo po sebi ne pokaže vsakdanjih razmer vseh interniranih."
+        },
+        {
+          "it": "Il trasferimento non portava sempre in un campo. Le autorità collocavano anche le famiglie in località non occupate dell’Impero; le testimonianze mostrano che alcune donne e ragazze ricordavano la scuola, la chiesa e gli spazi di riunione accanto alla perdita dei familiari e alla vita in baracca. Rosalia Devetak Juren, originaria della località Poljane / Marcottini, è documentata a Bruck an der Leitha e in Stiria. Bruck, nella Bassa Austria, e la Stiria sono destinazioni diverse: le fonti consultate non precisano le date o l’ordine dei suoi trasferimenti.",
+          "en": "Displacement did not always lead to a camp. Authorities also placed families in unoccupied towns across the monarchy. Testimonies show women and girls remembering school, church and meeting spaces alongside the loss of relatives and life in barracks. Rosalia Devetak Juren, from the locality of Poljane / Marcottini, is documented in Bruck an der Leitha and Styria. Bruck, in Lower Austria, and Styria are separate destinations; the sources consulted do not give the dates or order of her moves.",
+          "sl": "Umik ni vedno vodil v taborišče. Oblasti so družine nastanile tudi v nezasedenih krajih po monarhiji. Pričevanja žensk in deklet omenjajo šolo, cerkev in prostore za srečevanje, pa tudi izgubo svojcev in življenje v barakah. Rosalia Devetak Juren je bila doma iz kraja Poljane / Marcottini, kot begunka pa je izpričana v Brucku an der Leithi in na Štajerskem. Bruck na Spodnjem Avstrijskem in Štajerska sta različni območji; pregledani viri ne navajajo datumov ali vrstnega reda njenih selitev."
+        },
+        {
+          "it": "Per i bambini la scuola era parte della vita nei luoghi di esilio, non una parentesi esterna alla guerra. Marta Verginella ricorda che le direttive prevedevano asili e scuole nei campi e che potevano insegnarvi anche maestre profughe. Il ricordo di Rosalia, che nomina scuola e chiesa a Bruck, fa intravedere come famiglie e istituzioni ricostruissero una quotidianità provvisoria. Il suo racconto, però, non autorizza a ricavare una biografia completa o un itinerario di ritorno.",
+          "en": "For children, school was part of life in exile, not separate from the war. Marta Verginella notes that official directives called for kindergartens and schools in the camps and allowed displaced teachers to work there. Rosalia’s recollection of school and church in Bruck shows how families and institutions rebuilt a temporary routine. Her testimony does not, however, provide a complete biography or a route home.",
+          "sl": "Za otroke je bila šola del življenja v pregnanstvu, ne od vojne ločeno obdobje. Marta Verginella navaja, da so navodila predvidevala vrtce in šole v taboriščih ter pouk z begunjskimi učiteljicami. Rosaliin spomin na šolo in cerkev v Brucku pokaže, kako so družine in ustanove vzpostavljale začasno vsakdanjost. Njeno pričevanje pa ne omogoča celovite biografije ali rekonstrukcije poti domov."
+        }
+      ],
+      "sources": [
+        {
+          "title": "I giorni a Wagna nella cronaca del Lagerzeitung (1915–1918): Piani e strutture dell’accampamento = Dani u Wagni prema pisanju lista Lagerzeitung (1915.–1918.): Planovi i struktura logora",
+          "url": "https://crsrv.org/PDF/Collana-degli-Atti/Josip-Vretenar-David-Orlovic-I-giorni-a-Wagna-1915-1918-Dani-u-Wagni.pdf",
+          "by": "Josip Vretenar and David Orlović",
+          "date": "2016, Collana degli Atti 42, 722 pp.",
+          "detail": {
+            "it": "Studio e raccolta di fonti sul campo di Wagna, con una selezione della gazzetta bilingue, elenchi dei profughi e piani. Il periodico era pubblicato dalla direzione del campo.",
+            "en": "A study and source collection on Wagna, including selections from its bilingual newspaper, refugee lists and plans. The newspaper was published by the camp administration.",
+            "sl": "Raziskava in zbirka virov o Wagnu, z izborom dvojezičnega časopisa, seznami beguncev in načrti. Glasilo je izdajala taboriščna uprava."
+          }
+        },
+        {
+          "title": "Flüchtlingslager Wagna bei Leibnitz: mit einer Abhandlung über die Alt-Römerstadt Flavia Solva",
+          "url": "https://digital.wienbibliothek.at/wbrobv/content/titleinfo/443539",
+          "by": "Franz Haimel",
+          "date": "1915, Graz",
+          "detail": {
+            "it": "Pubblicazione illustrata contemporanea sul campo; il catalogo della Wienbibliothek im Rathaus riporta l’edizione di Graz del 1915 e la licenza Public Domain Mark 1.0.",
+            "en": "A contemporary illustrated account of the camp; the Wienbibliothek im Rathaus catalogue records the 1915 Graz edition and its Public Domain Mark 1.0 status.",
+            "sl": "Sodobna ilustrirana publikacija o taborišču; katalog Wienbibliothek im Rathaus navaja graško izdajo iz leta 1915 in oznako Public Domain Mark 1.0."
+          }
+        },
+        {
+          "title": "Profughe slovene tra Grande Guerra e ascesa del fascismo",
+          "url": "https://oaj.fupress.net/index.php/sdd/article/view/2508",
+          "by": "Marta Verginella",
+          "date": "2013, Storia delle donne 9(1), pp. 135–159; online 2014",
+          "detail": {
+            "it": "Alle pp. 145–146 discute la testimonianza di Rosalia Devetak in Juren e richiama le direttive scolastiche per i campi profughi.",
+            "en": "Pages 145–146 discuss Rosalia Devetak in Juren’s testimony and the rules for schooling in refugee camps.",
+            "sl": "Na straneh 145–146 obravnava pričevanje Rosalie Devetak v Juren in navodila o šolanju v begunskih taboriščih."
+          }
+        },
+        {
+          "title": "Protagonisti",
+          "url": "https://goriziagrandeguerra.cultura.gov.it/protagonisti/",
+          "by": "Gorizia e la Grande Guerra",
+          "date": "Scheda biografica su una testimonianza della Grande Guerra",
+          "detail": {
+            "it": "La scheda scrive “Poljane presso Marcottini”, ricorda la profuganza a Bruck e in Stiria e cita la testimonianza pubblicata da Dorica Makuc.",
+            "en": "The entry says “Poljane near Marcottini”, records refuge in Bruck and Styria, and cites the testimony published by Dorica Makuc.",
+            "sl": "Geslo navaja »Poljane presso Marcottini«, begunstvo v Brucku in na Štajerskem ter pričevanje, objavljeno pri Dorici Makuc."
+          }
+        },
+        {
+          "title": "Statuto del Comune di Doberdò del Lago / Statut Občine Doberdob",
+          "url": "https://comune.doberdo.go.it/media/files/031003/attachment/STATUTO_COMUNE_DI_DOBERDOx_DEL_LAGO_STATUT_OBCINE_DOBERDOB_2nwEBUY.pdf",
+          "by": "Comune di Doberdò del Lago / Občina Doberdob",
+          "date": "Statuto comunale vigente",
+          "detail": {
+            "it": "Usa la forma accostata “Marcottini – Poljane” per la località, utile a chiarire che la scheda biografica non indica due luoghi d’origine distinti.",
+            "en": "It pairs the names “Marcottini – Poljane” for the locality, clarifying that the biographical entry does not indicate two separate places of origin.",
+            "sl": "Za kraj uporablja obliko »Marcottini – Poljane«, kar pojasnjuje, da biografsko geslo ne navaja dveh ločenih krajev izvora."
+          }
+        }
+      ],
+      "people": [
+        "rosalia-devetak-juren"
+      ]
+    },
+    {
+      "id": "rifugio-in-italia",
+      "placeId": "gorizia",
+      "years": "1917–1919",
+      "title": {
+        "it": "Verso l’Italia: una famiglia fra Lucca e Casale",
+        "en": "Into Italy: A Family between Lucca and Casale",
+        "sl": "V Italijo: družina med Lucco in Casalom"
+      },
+      "paragraphs": [
+        {
+          "it": "Per il 1915 Devetak descrive un sistema italiano di prima accoglienza nelle retrovie e successiva distribuzione in varie regioni; questo quadro generale non va attribuito automaticamente a Clelia. La memoria di Clelia Resen Cassanego, nata a Gorizia, attesta invece la sua presenza a Lucca fra il 1917 e il 1919 e il trasferimento di parte della famiglia a Casale Monferrato nella primavera 1918. Distingue così il luogo d’origine dalle destinazioni, senza documentare il tragitto o le modalità amministrative del suo arrivo.",
+          "en": "For 1915, Devetak describes an Italian system of initial reception in rear areas followed by distribution across several regions; this general pattern should not automatically be applied to Clelia. Clelia Resen Cassanego’s account instead documents her presence in Lucca from 1917 to 1919 and part of her family’s move to Casale Monferrato in spring 1918. It distinguishes her place of origin from her destinations, but does not document her route or the administrative arrangements for her arrival.",
+          "sl": "Za leto 1915 Devetak opisuje italijanski sistem začetne namestitve v zaledju in poznejše razporeditve po deželah; tega splošnega vzorca ne smemo samodejno pripisati Clelii. Cleliin spomin pa potrjuje njeno bivanje v Lucci med letoma 1917 in 1919 ter preselitev dela družine v Casale Monferrato spomladi 1918. Tako ločuje kraj izvora od krajev begunstva, ne dokumentira pa poti ali upravnih postopkov ob prihodu."
+        },
+        {
+          "it": "La cronaca del progetto Gorizia e la Grande Guerra data al 1917–1919 il soggiorno di Clelia a Lucca e riferisce che nella primavera del 1918 parte della famiglia si spostò a Casale Monferrato, mentre Clelia e la sorella Anita rimasero in Toscana. Il trasferimento mostra come una stessa famiglia potesse dividersi fra destinazioni diverse, non per una scelta definitiva ma dentro un esilio ancora in corso.",
+          "en": "The Gorizia e la Grande Guerra chronicle dates Clelia’s stay in Lucca to 1917–1919. It records that part of the family moved to Casale Monferrato in spring 1918, while Clelia and her sister Anita stayed in Tuscany. The move shows how one family could be split between destinations during an exile that was still unfolding.",
+          "sl": "Kronika portala Gorizia e la Grande Guerra Cleliino bivanje v Lucci umešča v obdobje 1917–1919. Navaja, da se je del družine spomladi 1918 preselil v Casale Monferrato, Clelia in njena sestra Anita pa sta ostali v Toskani. Družina je bila tako razdeljena med različna kraja, medtem ko se begunstvo še ni končalo."
+        }
+      ],
+      "sources": [
+        {
+          "title": "The Refugee Experience of the Population of the Banjšice Plateau in 1917 and 1918",
+          "url": "https://ojs.inz.si/pnz/article/download/814/2378/",
+          "by": "Robert Devetak",
+          "date": "2020, Prispevki za novejšo zgodovino 60(2)",
+          "detail": {
+            "it": "Per il 1915, p. 46 descrive l’evacuazione dalle zone occupate, l’accoglienza iniziale nelle retrovie e la successiva distribuzione in varie regioni. Il quadro non documenta il tragitto personale di Clelia.",
+            "en": "For 1915, p. 46 describes evacuation from occupied areas, initial reception in rear areas and subsequent distribution across regions. It does not document Clelia’s personal route.",
+            "sl": "Za leto 1915 na str. 46 opisuje evakuacijo z zasedenih območij, začetno namestitev v zaledju in poznejšo razporeditev po deželah. Ne dokumentira pa Cleliine osebne poti."
+          }
+        },
+        {
+          "title": "Rientro a casa. Ricordi di Clelia Resen Cassanego",
+          "url": "https://goriziagrandeguerra.cultura.gov.it/cronaca-goriziana-1919/",
+          "by": "Gorizia e la Grande Guerra",
+          "date": "1917–primavera 1919 (memoria)",
+          "detail": {
+            "it": "Testimonianza di Clelia: la famiglia è a Lucca; nella primavera 1918 alcuni si trasferiscono a Casale Monferrato, mentre Clelia e Anita restano in Toscana. La pagina documenta il rientro a Gorizia nella primavera 1919.",
+            "en": "Clelia’s testimony places the family in Lucca; in spring 1918 some relatives moved to Casale Monferrato while Clelia and Anita stayed in Tuscany. The page documents their return to Gorizia in spring 1919.",
+            "sl": "Cleliino pričevanje postavlja družino v Lucco; spomladi 1918 se je del sorodnikov preselil v Casale Monferrato, Clelia in Anita pa sta ostali v Toskani. Stran dokumentira njuno vrnitev v Gorico spomladi 1919."
+          }
+        },
+        {
+          "title": "Protagonisti",
+          "url": "https://goriziagrandeguerra.cultura.gov.it/protagonisti/",
+          "by": "Gorizia e la Grande Guerra",
+          "date": "Scheda biografica su Clelia Resen Cassanego",
+          "detail": {
+            "it": "Indica nascita a Gorizia nel 1909, profuganza con la famiglia a Lucca e Casale Monferrato, e rimanda a due testimonianze pubblicate.",
+            "en": "Records her birth in Gorizia in 1909, displacement with her family to Lucca and Casale Monferrato, and cites two published testimonies.",
+            "sl": "Navaja, da se je rodila v Gorici leta 1909, da je z družino begunsko pot nadaljevala v Lucco in Casale Monferrato, ter navaja objavljeni pričevanji."
+          }
+        }
+      ],
+      "people": [
+        "clelia-resen-cassanego"
+      ]
+    },
+    {
+      "id": "ritorni-a-tappe",
+      "placeId": "gorizia",
+      "years": "1917–1919",
+      "title": {
+        "it": "Il ritorno fu un’altra tappa",
+        "en": "Return Was Another Stage",
+        "sl": "Vrnitev je bila še ena etapa"
+      },
+      "paragraphs": [
+        {
+          "it": "Nell’agosto 1917, durante l’undicesima offensiva italiana, le truppe occuparono la parte occidentale dell’altopiano della Banjšice. Il 16 agosto le autorità militari ordinarono l’evacuazione dei civili verso Šebrelje; l’uscita avvenne però più tardi, nel caos dell’offensiva, attraversando Gorenja Trebuša. Una testimonianza trasmessa all’arcivescovo Sedej descrive una partenza compiuta in poche ore, famiglie divise fra le due parti del fronte e beni lasciati indietro. La maggioranza trovò rifugio nelle zone di Cerkno e Idrija, altri nella Carniola centrale e sud-orientale.",
+          "en": "In August 1917, during the Eleventh Battle of the Isonzo, Italian troops occupied the western part of the Banjšice Plateau. On 16 August the military authorities ordered civilians to evacuate towards Šebrelje; the departure came later, amid the chaos of the offensive, via Gorenja Trebuša. A report sent to Archbishop Sedej describes a flight completed within hours, families split across the front, and belongings left behind. Most people found refuge in the Cerkno and Idrija areas; others went to central and south-eastern Carniola.",
+          "sl": "Avgusta 1917 so italijanske enote med enajsto soško ofenzivo zasedle zahodni del Banjške planote. Vojaške oblasti so 16. avgusta odredile evakuacijo civilistov proti Šebreljam, vendar se je odhod zgodil pozneje, v kaosu ofenzive, čez Gorenjo Trebušo. Poročilo nadškofu Sedeju opisuje umik, ki je potekal v nekaj urah, družine, razdeljene med obe strani fronte, in premoženje, puščeno za seboj. Večina je zatočišče našla na Cerkljanskem in Idrijskem, drugi v osrednji in jugovzhodni Kranjski."
+        },
+        {
+          "it": "I primi abitanti tornarono su Banjšice già nel novembre 1917, ma trovarono case e fabbricati distrutti. Nel gennaio 1918 il Ministero dell’Interno divise i comuni in aree dove il rientro era libero, condizionato o vietato: la maggior parte dei comuni dell’altopiano ricadeva nella categoria condizionata, Avče in quella vietata. Case inagibili, campi devastati e munizioni inesplose obbligarono alcuni a tornare nel retroterra. Per Clelia Resen Cassanego, invece, il portale documenta il rientro da Lucca a Gorizia nella primavera 1919: un ritorno successivo e distinto da quello delle famiglie del Banjšice.",
+          "en": "The first residents returned to Banjšice as early as November 1917, but found homes and farm buildings destroyed. In January 1918 the Interior Ministry divided municipalities into areas where return was open, conditional or prohibited: most municipalities on the plateau faced conditional return, while Avče was in the prohibited category. Uninhabitable homes, ruined fields and unexploded ammunition forced some people back into the hinterland. For Clelia Resen Cassanego, the portal documents a return from Lucca to Gorizia in spring 1919, a later and distinct return from that of the Banjšice families.",
+          "sl": "Prvi prebivalci so se na Banjšice vrnili že novembra 1917, vendar so našli porušene hiše in gospodarska poslopja. Ministrstvo za notranje zadeve je januarja 1918 občine razdelilo na območja, kjer je bila vrnitev dovoljena, pogojna ali prepovedana: večina občin na planoti je bila v skupini s pogojno vrnitvijo, Avče pa v skupini s prepovedjo. Zaradi neprimernih bivališč, uničenih polj in neeksplodiranega streliva so se nekateri morali vrniti v zaledje. Portal Cleliino vrnitev iz Lucce v Gorico umešča v pomlad 1919; to je poznejša in drugačna pot od vrnitve družin z Banjšic."
+        }
+      ],
+      "sources": [
+        {
+          "title": "The Refugee Experience of the Population of the Banjšice Plateau in 1917 and 1918",
+          "url": "https://ojs.inz.si/pnz/article/download/814/2378/",
+          "by": "Robert Devetak",
+          "date": "2020, Prispevki za novejšo zgodovino 60(2)",
+          "detail": {
+            "it": "Le sezioni sulla partenza e sul rientro (pp. 49, 57–58) ricostruiscono l’ordine del 16 agosto 1917, il percorso via Gorenja Trebuša, le prime case di ritorno nel novembre 1917 e le restrizioni del gennaio 1918, sulla base di stampa e archivi.",
+            "en": "Its sections on departure and return (pp. 49, 57–58) document the 16 August 1917 order, the route via Gorenja Trebuša, the first returns in November 1917 and January 1918 restrictions, using newspapers and archival records.",
+            "sl": "Poglavji o odhodu in vrnitvi (str. 49, 57–58) na podlagi časopisov in arhivov obravnavata ukaz z dne 16. avgusta 1917, pot čez Gorenjo Trebušo, prve vrnitve novembra 1917 in omejitve januarja 1918."
+          }
+        },
+        {
+          "title": "Rientro a casa. Ricordi di Clelia Resen Cassanego",
+          "url": "https://goriziagrandeguerra.cultura.gov.it/cronaca-goriziana-1919/",
+          "by": "Gorizia e la Grande Guerra",
+          "date": "Primavera 1919 (rientro)",
+          "detail": {
+            "it": "La testimonianza situa il rientro di Clelia a Gorizia nella primavera 1919; non fornisce un giorno preciso né un itinerario completo.",
+            "en": "The testimony places Clelia’s return to Gorizia in spring 1919; it does not give an exact day or a complete itinerary.",
+            "sl": "Pričevanje Cleliino vrnitev v Gorico umešča v pomlad 1919; ne navaja natančnega dne ali celotne poti."
+          }
+        }
+      ],
+      "people": [
+        "clelia-resen-cassanego"
+      ],
+      "timeline": {
+        "before": "fiumeArchive",
+        "era": "grandeGuerra",
+        "when": {
+          "it": "16 agosto 1917",
+          "en": "16 August 1917",
+          "sl": "16. avgust 1917"
+        },
+        "title": {
+          "it": "L’ordine di evacuare l’altopiano della Bainsizza",
+          "en": "The order to evacuate the Banjšice Plateau",
+          "sl": "Ukaz za izselitev Banjške planote"
+        },
+        "description": {
+          "it": "Le autorità militari ordinano ai civili di raggiungere Šebrelje. Le famiglie partono più tardi, durante l’offensiva. Alcuni abitanti trovano rifugio presso Cerkno e Idrija.",
+          "en": "Military authorities order civilians to make their way to Šebrelje. The families leave later, during the offensive. Some find refuge near Cerkno and Idrija.",
+          "sl": "Vojaške oblasti civilistom ukažejo odhod proti Šebreljam. Družine odidejo pozneje, med ofenzivo. Nekateri prebivalci najdejo zatočišče v okolici Cerknega in Idrije."
+        }
+      }
+    }
+  ],
+  "people": [
+    {
+      "id": "rosalia-devetak-juren",
+      "name": "Rosalia Devetak Juren",
+      "placeId": "gorizia",
+      "otherPlaceIds": [],
+      "era": "grandeGuerra",
+      "when": "Prima guerra mondiale (date non precisate)",
+      "title": {
+        "it": "Rosalia Devetak Juren · famiglia, scuola e una perdita a Bruck",
+        "en": "Rosalia Devetak Juren · Family, School and Loss in Bruck",
+        "sl": "Rosalia Devetak Juren · družina, šola in izguba v Brucku"
+      },
+      "intro": {
+        "it": "Originaria della località bilingue Poljane / Marcottini, Rosalia è ricordata come profuga a Bruck an der Leitha e in Stiria. La sua breve testimonianza conserva uno scorcio della vita familiare in esilio.",
+        "en": "From Poljane / Marcottini, a locality with paired Italian and Slovene names, Rosalia is recorded as a refugee in Bruck an der Leitha and Styria. Her brief testimony preserves a glimpse of family life in exile.",
+        "sl": "Rosalia je izhajala iz kraja z dvojezičnim imenom Poljane / Marcottini; kot begunka je izpričana v Brucku an der Leithi in na Štajerskem. Njeno kratko pričevanje ohranja delček družinskega življenja v pregnanstvu."
+      },
+      "headings": [
+        {
+          "it": "Poljane / Marcottini, Bruck e la Stiria",
+          "en": "Poljane / Marcottini, Bruck and Styria",
+          "sl": "Poljane / Marcottini, Bruck in Štajerska"
+        },
+        {
+          "it": "Una baracca condivisa",
+          "en": "Sharing a Barrack",
+          "sl": "Skupna baraka"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Il portale Gorizia e la Grande Guerra scrive “Poljane presso Marcottini”; lo statuto comunale accosta i nomi “Marcottini – Poljane”. Trattiamo dunque la formula come due nomi della stessa località, non come paesi distinti. La scheda ricorda la profuganza a Bruck e in Stiria senza date. Bruck an der Leitha si trova nella Bassa Austria, non in Stiria: le fonti non precisano neppure l’ordine dei trasferimenti.",
+          "en": "The Gorizia e la Grande Guerra portal says “Poljane near Marcottini”; the municipal statute pairs the names “Marcottini – Poljane”. We therefore read the phrase as two names for one locality, not as separate villages. The entry records refuge in Bruck and Styria but gives no dates. Bruck an der Leitha is in Lower Austria, not Styria; the sources do not specify the order of her moves either.",
+          "sl": "Portal Gorizia e la Grande Guerra navaja »Poljane presso Marcottini«, občinski statut pa imeni združuje v obliko »Marcottini – Poljane«. Zato zapis razumemo kot dve imeni istega kraja, ne kot ločeni vasi. Geslo omenja begunstvo v Brucku in na Štajerskem, vendar ne navaja datumov. Bruck an der Leithi leži na Spodnjem Avstrijskem, ne na Štajerskem; viri ne določajo niti vrstnega reda njenih selitev."
+        },
+        {
+          "it": "La storica Marta Verginella cita la testimonianza orale raccolta da Dorica Makuc: a Bruck la famiglia di Rosalia condivideva una baracca con altre famiglie slovene dell’area goriziana. Rosalia ricordava la scuola, la chiesa e la “casa di Maria”, dove ci si ritrovava dopo la messa; nello stesso campo perse la sorella. La testimonianza non specifica il nome della sorella, la causa della morte o il percorso successivo della famiglia, e non permette di assegnare date precise.",
+          "en": "Historian Marta Verginella cites the oral testimony collected by Dorica Makuc: in Bruck, Rosalia’s family shared a barrack with other Slovene families from the Gorizia area. Rosalia remembered the school, church and the “house of Mary”, where people met after Mass; she also lost her sister in the camp. The testimony does not name her sister, state the cause of death or trace the family’s later movements, so it cannot support exact dates.",
+          "sl": "Zgodovinarka Marta Verginella navaja ustno pričevanje, ki ga je zbrala Dorica Makuc: v Brucku je Rosaliina družina delila barako z drugimi slovenskimi družinami z Goriškega. Rosalia se je spominjala šole, cerkve in »Marijine hiše«, kjer so se srečevali po maši; v taborišču je izgubila tudi sestro. Pričevanje ne navaja sestrinega imena ali vzroka smrti in ne sledi poznejšim selitvam družine, zato iz njega ni mogoče določiti natančnih datumov."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "La testimonianza di Rosalia",
+          "en": "Rosalia’s Testimony",
+          "sl": "Rosaliino pričevanje"
+        },
+        "body": {
+          "it": "Il portale culturale di Gorizia cita la testimonianza pubblicata da Dorica Makuc; Marta Verginella ne discute e riporta alcuni passaggi nel suo studio. La data di nascita appare incerta nel saggio, quindi non la trasformiamo in un dato certo. Le fonti consultate attestano origine e luoghi di profuganza, ma non l’ordine degli spostamenti, le date, il rientro o ulteriori dettagli sulla perdita della sorella.",
+          "en": "The Gorizia cultural portal cites the testimony published by Dorica Makuc; Marta Verginella discusses it and quotes passages in her study. The birth year is uncertain in the article, so this entry does not present it as fact. The sources establish Rosalia’s origin and places of refuge, but not the order or dates of her moves, her return, or further details about her sister’s death.",
+          "sl": "Goriški kulturni portal navaja pričevanje, objavljeno pri Dorici Makuc; Marta Verginella ga obravnava in citira v svoji raziskavi. Leto rojstva je v članku negotovo, zato ga ne navajamo kot zanesljiv podatek. Pregledani viri potrjujejo Rosaliin izvor in kraje begunstva, ne pa vrstnega reda ali datumov selitev, vrnitve ali podrobnosti o sestrini smrti."
+        },
+        "sourceUrl": "https://oaj.fupress.net/index.php/sdd/article/view/2508"
+      },
+      "sources": [
+        {
+          "title": "Profughe slovene tra Grande Guerra e ascesa del fascismo",
+          "url": "https://oaj.fupress.net/index.php/sdd/article/view/2508",
+          "by": "Marta Verginella",
+          "date": "2013, Storia delle donne 9(1), pp. 135–159; online 2014",
+          "detail": {
+            "it": "Alle pp. 145–146 riporta il ricordo di Rosalia su Bruck, la baracca, la sorella e gli spazi di comunità; la testimonianza originaria è citata da Dorica Makuc, Voci di guerra e di confine, pp. 255–258.",
+            "en": "Pages 145–146 discuss Rosalia’s memories of Bruck, the barrack, her sister and community spaces; the original testimony is cited from Dorica Makuc, Voci di guerra e di confine, pp. 255–258.",
+            "sl": "Strani 145–146 obravnavata Rosaliine spomine na Bruck, barako, sestro in skupnostne prostore; izvirno pričevanje je navedeno po knjigi Dorice Makuc Voci di guerra e di confine, str. 255–258."
+          }
+        },
+        {
+          "title": "Protagonisti",
+          "url": "https://goriziagrandeguerra.cultura.gov.it/protagonisti/",
+          "by": "Gorizia e la Grande Guerra",
+          "date": "Scheda biografica su una testimonianza della Grande Guerra",
+          "detail": {
+            "it": "Riporta l’origine con la formula “Poljane presso Marcottini”, i luoghi di profuganza a Bruck e in Stiria e il riferimento alla testimonianza pubblicata.",
+            "en": "It gives her origin as “Poljane near Marcottini”, lists refuge in Bruck and Styria, and cites the published testimony.",
+            "sl": "Kot kraj izvora navaja »Poljane presso Marcottini«, omenja begunstvo v Brucku in na Štajerskem ter navaja objavljeno pričevanje."
+          }
+        },
+        {
+          "title": "Statuto del Comune di Doberdò del Lago / Statut Občine Doberdob",
+          "url": "https://comune.doberdo.go.it/media/files/031003/attachment/STATUTO_COMUNE_DI_DOBERDOx_DEL_LAGO_STATUT_OBCINE_DOBERDOB_2nwEBUY.pdf",
+          "by": "Comune di Doberdò del Lago / Občina Doberdob",
+          "date": "Statuto comunale vigente",
+          "detail": {
+            "it": "La forma toponomastica “Marcottini – Poljane” è usata per l’unica località, qui distinta dai luoghi di profuganza citati nella testimonianza.",
+            "en": "The toponymic form “Marcottini – Poljane” is used for one locality, distinct from the refugee destinations named in the testimony.",
+            "sl": "Toponimska oblika »Marcottini – Poljane« označuje en kraj, ločen od krajev begunstva, navedenih v pričevanju."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://oaj.fupress.net/index.php/sdd/article/view/2508",
+          "https://goriziagrandeguerra.cultura.gov.it/protagonisti/",
+          "https://comune.doberdo.go.it/media/files/031003/attachment/STATUTO_COMUNE_DI_DOBERDOx_DEL_LAGO_STATUT_OBCINE_DOBERDOB_2nwEBUY.pdf"
+        ],
+        [
+          "https://oaj.fupress.net/index.php/sdd/article/view/2508"
+        ]
+      ]
+    },
+    {
+      "id": "clelia-resen-cassanego",
+      "name": "Clelia Resen Cassanego",
+      "placeId": "gorizia",
+      "otherPlaceIds": [],
+      "era": "grandeGuerra",
+      "when": "1917–primavera 1919",
+      "title": {
+        "it": "Clelia Resen Cassanego · l’infanzia fra Lucca e Gorizia",
+        "en": "Clelia Resen Cassanego · Childhood between Lucca and Gorizia",
+        "sl": "Clelia Resen Cassanego · otroštvo med Lucco in Gorico"
+      },
+      "intro": {
+        "it": "Nata a Gorizia nel 1909, Clelia fu profuga in Italia con la famiglia, prima a Lucca e poi, per alcuni familiari, a Casale Monferrato. La sua testimonianza segue anche il rientro a Gorizia nella primavera 1919.",
+        "en": "Born in Gorizia in 1909, Clelia became a refugee in Italy with her family, first in Lucca and then, for some relatives, in Casale Monferrato. Her testimony also follows her return to Gorizia in spring 1919.",
+        "sl": "Clelia, rojena v Gorici leta 1909, je z družino zbežala v Italijo, najprej v Lucco, del družine pa se je preselil še v Casale Monferrato. Njeno pričevanje spremlja tudi vrnitev v Gorico spomladi 1919."
+      },
+      "headings": [
+        {
+          "it": "Da Gorizia alla Toscana e al Piemonte",
+          "en": "From Gorizia to Tuscany and Piedmont",
+          "sl": "Iz Gorice v Toskano in Piemont"
+        },
+        {
+          "it": "Una famiglia, più destinazioni",
+          "en": "One Family, More Than One Destination",
+          "sl": "Ena družina, več ciljev"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Il portale Gorizia e la Grande Guerra identifica Clelia come nata a Gorizia nel 1909 e profuga con la famiglia in Italia. La testimonianza pubblicata colloca il soggiorno a Lucca fra il 1917 e il 1919; nella primavera 1918 alcuni familiari si trasferirono a Casale Monferrato. Gorizia è il luogo d’origine, Lucca e Casale Monferrato i luoghi di accoglienza, non tappe da confondere con il ritorno.",
+          "en": "The Gorizia e la Grande Guerra portal identifies Clelia as born in Gorizia in 1909 and displaced to Italy with her family. The published testimony places her stay in Lucca between 1917 and 1919; in spring 1918 some relatives moved to Casale Monferrato. Gorizia was her place of origin, while Lucca and Casale Monferrato were places of refuge, distinct from the later return.",
+          "sl": "Portal Gorizia e la Grande Guerra navaja, da se je Clelia rodila v Gorici leta 1909 in da je z družino odšla v Italijo. Objavljeno pričevanje njeno bivanje v Lucci umešča v leta 1917–1919; spomladi 1918 se je del sorodnikov preselil v Casale Monferrato. Gorica je bila kraj izvora, Lucca in Casale Monferrato pa kraja begunstva, ločena od poznejše vrnitve."
+        },
+        {
+          "it": "La cronaca riferisce che Clelia e la sorella Anita rimasero in Toscana mentre altri membri della famiglia vivevano a Casale. Questo dettaglio non permette di ricostruire ogni spostamento o la ragione della separazione, ma mostra che l’esilio poteva dividere un nucleo familiare per mesi. Il ricordo di Clelia non è la storia di tutte le profughe goriziane: è una voce individuale, resa pubblica da una fonte istituzionale.",
+          "en": "The chronicle says that Clelia and her sister Anita remained in Tuscany while other family members lived in Casale. This does not reveal every move or the reason for the separation, but it shows how exile could divide a household for months. Clelia’s account is not a story of all Gorizian refugees; it is one individual voice published by an institutional source.",
+          "sl": "Kronika navaja, da sta Clelia in sestra Anita ostali v Toskani, drugi člani družine pa so živeli v Casalu. Podatek ne razkrije vseh selitev ali vzroka za razdružitev, pokaže pa, da je beg lahko za več mesecev razdelil družino. Cleliina zgodba ni zgodba vseh goriških beguncev, temveč posamezno pričevanje, objavljeno pri ustanovnem viru."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Rientro a casa. Ricordi di Clelia Resen Cassanego",
+          "en": "Returning Home: Clelia Resen Cassanego’s Memories",
+          "sl": "Vrnitev domov: spomini Clelie Resen Cassanego"
+        },
+        "body": {
+          "it": "La cronaca istituzionale pubblica una memoria di Clelia e la colloca a Lucca dal 1917 al 1919; riporta il trasferimento di parte della famiglia a Casale Monferrato nella primavera 1918 e il rientro a Gorizia nella primavera 1919. Non indica il giorno della partenza né l’itinerario completo. Il testo era stato messo a disposizione del progetto da una familiare, come specifica la scheda biografica.",
+          "en": "The institutional chronicle publishes Clelia’s account and places her in Lucca from 1917 to 1919; it records part of the family moving to Casale Monferrato in spring 1918 and a return to Gorizia in spring 1919. It gives neither the departure day nor a complete itinerary. The biographical entry notes that a family member made the testimony available to the project.",
+          "sl": "Uradna kronika objavlja Cleliin spomin in jo umešča v Lucco med letoma 1917 in 1919; navaja preselitev dela družine v Casale Monferrato spomladi 1918 in vrnitev v Gorico spomladi 1919. Ne navaja dneva odhoda ali celotne poti. Biografsko geslo pojasni, da je pričevanje projektu posredovala sorodnica."
+        },
+        "sourceUrl": "https://goriziagrandeguerra.cultura.gov.it/cronaca-goriziana-1919/"
+      },
+      "sources": [
+        {
+          "title": "Rientro a casa. Ricordi di Clelia Resen Cassanego",
+          "url": "https://goriziagrandeguerra.cultura.gov.it/cronaca-goriziana-1919/",
+          "by": "Gorizia e la Grande Guerra",
+          "date": "1917–primavera 1919 (memoria)",
+          "detail": {
+            "it": "Testimonianza in prima persona sulla permanenza in Toscana, la separazione temporanea della famiglia e il rientro a Gorizia nella primavera 1919.",
+            "en": "First-person testimony about her stay in Tuscany, the family’s temporary separation and the return to Gorizia in spring 1919.",
+            "sl": "Prvoosebno pričevanje o bivanju v Toskani, začasni ločitvi družine in vrnitvi v Gorico spomladi 1919."
+          }
+        },
+        {
+          "title": "Protagonisti",
+          "url": "https://goriziagrandeguerra.cultura.gov.it/protagonisti/",
+          "by": "Gorizia e la Grande Guerra",
+          "date": "Scheda biografica su testimonianze del 1917–1919",
+          "detail": {
+            "it": "Indica nascita a Gorizia nel 1909, Lucca e Casale Monferrato come luoghi di profuganza e cita una testimonianza del 1986 e il ricordo sul rientro.",
+            "en": "Records her birth in Gorizia in 1909, Lucca and Casale Monferrato as refugee destinations, and cites a 1986 testimony and her account of returning.",
+            "sl": "Navaja rojstvo v Gorici leta 1909, Lucco in Casale Monferrato kot kraja begunstva ter citira pričevanje iz leta 1986 in spomin na vrnitev."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://goriziagrandeguerra.cultura.gov.it/cronaca-goriziana-1919/",
+          "https://goriziagrandeguerra.cultura.gov.it/protagonisti/"
+        ],
+        [
+          "https://goriziagrandeguerra.cultura.gov.it/cronaca-goriziana-1919/",
+          "https://goriziagrandeguerra.cultura.gov.it/protagonisti/"
+        ]
+      ]
+    }
+  ]
+}

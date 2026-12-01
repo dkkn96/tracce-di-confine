@@ -4,7 +4,7 @@
 const storyPlaceScales = {
   monfalcone:"golfo", capodistria:"golfo", isola:"golfo", gonars:"golfo",
   istria:"istria-quarnaro", pedena:"istria-quarnaro", lipa:"istria-quarnaro",
-  jurandvor:"istria-quarnaro", parenzo:"istria-quarnaro", beram:"istria-quarnaro"
+  parenzo:"istria-quarnaro", beram:"istria-quarnaro"
 };
 const storyPlaces = Object.fromEntries(satelliteMap.spots.map(spot => [spot.id, {
   label:spot.label, lon:spot.lon, lat:spot.lat,
@@ -211,7 +211,8 @@ const personPlaceSearchAliases = {
 
 function personPlaceSearchTerms(person) {
   const placeIds = [person.placeId,...(Array.isArray(person.otherPlaceIds) ? person.otherPlaceIds : [])].filter(Boolean);
-  return placeIds.flatMap(id => [id,storyPlaces[id]?.label,places[id]?.name,...(personPlaceSearchAliases[id] || [])]);
+  return placeIds.flatMap(id => [id,storyPlaces[id]?.label,places[id]?.name,
+    ...(personPlaceSearchAliases[id] || []),...(researchPlaceNames[id] || [])]);
 }
 
 function fillPeopleHome(selected = "pola", scale = "adriatico", showAll = false) {
@@ -222,8 +223,9 @@ function fillPeopleHome(selected = "pola", scale = "adriatico", showAll = false)
   const latestDate = publishedStories[0]?.[1].publishedOn;
   const recentIds = new Set(recent.map(([id])=>id));
   const moreLatestStories = latestDate ? publishedStories.filter(([id,person])=>person.publishedOn===latestDate && !recentIds.has(id)) : [];
-  const latestDateParts = latestDate ? new Intl.DateTimeFormat("it-IT",{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"}).formatToParts(new Date(`${latestDate}T00:00:00Z`)) : [];
-  const latestDateLabel = latestDateParts.map(part=>part.type==="day" && part.value==="1" ? "1º" : part.value).join("");
+  const edition = document.documentElement.lang || "it";
+  const latestDateParts = latestDate ? new Intl.DateTimeFormat(edition==="en" ? "en-GB" : edition,{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"}).formatToParts(new Date(`${latestDate}T00:00:00Z`)) : [];
+  const latestDateLabel = latestDateParts.map(part=>edition==="it" && part.type==="day" && part.value==="1" ? "1º" : part.value).join("");
   const storyCard = ([id,person]) => `<li><a href="#vite/${id}"><small>${escapeText(person.place)}</small><strong>${escapeText(person.name)}</strong><span>${escapeText(person.headline)}</span>${icon("right")}</a></li>`;
   const latestDisclosure = moreLatestStories.length ? `<li class="recent-day-more"><details><summary>Mostra le altre ${moreLatestStories.length} storie del ${escapeText(latestDateLabel)}</summary><ul class="recent-day-list">${moreLatestStories.map(storyCard).join("")}</ul></details></li>` : "";
   main.querySelector("#recent-stories").innerHTML = `${recent.map(storyCard).join("")}${latestDisclosure}`;
@@ -237,6 +239,11 @@ function fillPeopleHome(selected = "pola", scale = "adriatico", showAll = false)
   const reset = main.querySelector("#people-reset");
   const firstYear = person => Number(person.years.match(/\d{3,4}/)?.[0] ?? Infinity);
   const entries = Object.entries(people).sort(([,a],[,b])=>firstYear(a)-firstYear(b));
+  const searchIndex = new Map(entries.map(([,p])=>{
+    const fields = [p.name,p.place,p.years,p.headline,p.teaser,p.eraId,eras[p.eraId]?.title,...personPlaceSearchTerms(p)].filter(Boolean);
+    const searchText = fields.flatMap(value=>[value,window.atlasEdition?.t(value)].filter(Boolean));
+    return [p,foldStoryText(searchText.join(" ")).split(/[^a-z0-9]+/).filter(Boolean)];
+  }));
   const eraCounts = new Map();
   for (const [,person] of entries) if (person.eraId) eraCounts.set(person.eraId,(eraCounts.get(person.eraId) || 0) + 1);
   const eraIds = [...Object.keys(eras),...eraCounts.keys()].filter((id,index,all)=>all.indexOf(id)===index && eraCounts.has(id));
@@ -251,7 +258,7 @@ function fillPeopleHome(selected = "pola", scale = "adriatico", showAll = false)
     const words = foldStoryText(peopleQuery.trim()).split(/[^a-z0-9]+/).filter(Boolean);
     const activeFilters = words.length > 0 || Boolean(peopleEraFilter);
     const matches = entries.filter(([,p]) => {
-      const tokens = foldStoryText([p.name,p.place,p.years,p.headline,p.teaser,p.eraId,eras[p.eraId]?.title,...personPlaceSearchTerms(p)].filter(Boolean).join(" ")).split(/[^a-z0-9]+/).filter(Boolean);
+      const tokens = searchIndex.get(p);
       return (!peopleEraFilter || p.eraId === peopleEraFilter) && words.every(word => tokens.some(token => token.startsWith(word)));
     });
     const visible = showAllStories || activeFilters ? matches : matches.slice(0,6);
@@ -364,11 +371,14 @@ function personPage(id) {
   const itineraryLink = Object.hasOwn(itineraryStories,id) ? `<h2>Un itinerario documentato</h2>${entryLinks([["itinerari/"+id,"Segui le tappe sulla carta · "+escapeText(itineraryStories[id].years)]])}` : "";
   const relatedReadings = readingLinksFor(id);
   const recordQuote = record.quote ? `<figure class="evidence-quote"><blockquote dir="auto"${record.quoteLang ? ' lang="' + escapeText(record.quoteLang) + '"' : ""}>«${escapeText(record.quote)}»</blockquote>
-    ${record.translation ? '<p>«' + escapeText(record.translation) + '» <small>Traduzione italiana</small></p>' : ""}<figcaption>${escapeText(record.quoteCredit)}</figcaption></figure>` : "";
+    ${record.translation ? '<p><span lang="it" translate="no">«' + escapeText(record.translation) + '»</span> <small>Traduzione italiana</small></p>' : ""}<figcaption>${escapeText(record.quoteCredit)}</figcaption></figure>` : "";
   const evidence = `<aside class="story-evidence" aria-labelledby="evidence-title"><p class="micro overline">Leggere la fonte</p>
     <h2 id="evidence-title">${escapeText(record.title)}</h2>${recordQuote}<p>${escapeText(record.body)}</p>${storyReferences(record.refs,ids)}</aside>`;
   const interview = p.playerSource ? filmPlayer(p.playerSource) : "";
-  const essay = p.sections.map((s,i)=>`<section class="person-section"><h2>${escapeText(s.title)}</h2><p>${escapeText(s.text)}</p>${storyReferences(s.refs,ids)}</section>${i===0 ? interview + evidence : ""}`).join("");
+  const bilingual = ["en","sl"].includes(document.documentElement.lang);
+  const original = text => bilingual ? `<div class="original-paragraph" lang="it" translate="no" hidden><span>Italiano</span><p>${escapeText(text)}</p></div>` : "";
+  const compare = bilingual ? '<button class="button outline" type="button" aria-pressed="false" aria-controls="story-essay" data-compare-italian>Confronta con il testo italiano</button>' : "";
+  const essay = p.sections.map((s,i)=>`<section class="person-section"><h2>${escapeText(s.title)}</h2><p>${escapeText(s.text)}</p>${original(s.text)}${storyReferences(s.refs,ids)}</section>${i===0 ? interview + evidence : ""}`).join("");
   const folio = p.folio ? personFolio(id,p.folio) : "";
   const placeIds = [...new Set([p.placeId,...(p.otherPlaceIds || [])])];
   const placeLinks = placeIds.flatMap(placeId => [
@@ -381,14 +391,20 @@ function personPage(id) {
     <article><header class="person-head"><p class="micro overline">${escapeText(p.years)} · ${escapeText(p.place)}</p>
     <h1 tabindex="-1">${escapeText(p.name)}</h1><p class="person-headline">${escapeText(p.headline)}</p><p class="lead">${escapeText(p.teaser)}</p>
     <div class="story-sharing"><button class="button outline" type="button" data-share-story="${id}">${icon("share")} Condividi la storia</button>
-    <span role="status" aria-live="polite"></span><label hidden>Link da copiare <input type="url" readonly></label></div></header>
-    <div class="person-layout">${p.plateId ? `<div class="person-media">${plateFigure(p.plateId)}</div>` : ""}<div class="person-essay">${essay}${dossier}
+    <span role="status" aria-live="polite"></span><label hidden>Link da copiare <input type="url" readonly></label>${compare}</div></header>
+    <div class="person-layout">${p.plateId ? `<div class="person-media">${plateFigure(p.plateId)}</div>` : ""}<div class="person-essay" id="story-essay">${essay}${dossier}
     ${folio}<details class="reading-detail person-bibliography"><summary><span>Fonti della storia (${ids.length})</span>${icon("plus")}</summary><div>${ids.map(recordCard).join("")}</div></details></div>
     <aside class="person-aside">${p.secondPlate ? plateFigure(p.secondPlate) : ""}${linkedFilms("persone/"+id+"/index.html")}${relatedReadings}${studyLinkFor(id)}
     <h2>Luogo e periodo</h2>${entryLinks(more)}
     ${["claudio-bronzin","giuseppe-berdini","geppino-micheletti","magda-rover","giovanni-marotti","lino-sergio-vivoda"].includes(id) ? '<h2>Dossier documentario</h2><a class="text-action" href="dossier/vergarolla/index.html">Vergarolla, 18 agosto 1946</a>' : ""}
     ${itineraryLink}${related ? `<h2>Un’altra storia</h2>${entryLinks([["vite/"+related,escapeText(people[related].name) + " · " + escapeText(people[related].headline)]])}` : ""}</aside></div>
     </article><a class="text-action" href="#vite">${icon("left")} Tutte le storie personali</a></div>`;
+  main.querySelector("[data-compare-italian]")?.addEventListener("click",event=>{
+    const button = event.currentTarget;
+    const show = button.getAttribute("aria-pressed") !== "true";
+    button.setAttribute("aria-pressed",String(show));
+    for (const paragraph of main.querySelectorAll(".original-paragraph")) paragraph.hidden = !show;
+  });
   positionPersonImage();
 }
 

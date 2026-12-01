@@ -1,0 +1,247 @@
+"""Build the thematic reading pages and register their people and sources in the atlas."""
+import hashlib
+import json
+import re
+from html import escape
+from pathlib import Path
+from urllib.parse import urlparse
+
+SITE = Path(__file__).resolve().parents[1]
+DATA = SITE / "edizioni/ricerche"
+BASE = "https://dkkn96.github.io/tracce-di-confine/"
+GROUPS = {
+    "Famiglie e spostamenti": ("profughi", "abitare", "rotte"),
+    "Lavoro e città": ("miniere", "porti", "budapest"),
+    "Leggere le fonti": ("confronti", "trattati", "archivi", "nomi", "lessico"),
+}
+ORDER = [slug for group in GROUPS.values() for slug in group]
+FEATURED = ("budapest", "profughi", "rotte", "confronti")
+HOME = {
+    "profughi": ("1915–1919", "Famiglie in fuga dal fronte dell’Isonzo", "assets/wagna-ingresso-1915.webp"),
+    "abitare": ("1947–2007", "Vivere tra Gorizia e Nova Gorica", "assets/gorizia-piazzale-2010.webp"),
+    "trattati": ("1920–1977", "Il confine nei trattati", "assets/trattato-opzione.webp"),
+    "nomi": ("Toponomastica", "I nomi dei luoghi", "assets/trieste-1959-golfo-768.webp"),
+    "miniere": ("Storia del lavoro", "Le miniere dell’Istria", "assets/martinuzzi-lapide-albona.webp"),
+    "lessico": ("Parole e documenti", "Lessico del confine", "assets/confine-trattato.webp"),
+    "confronti": ("1942–1947", "Confrontare le testimonianze", "assets/micheletti-gu-1947-p3717.webp"),
+    "archivi": ("Archivi e lingue", "Leggere gli archivi", "assets/trieste-1959-golfo-768.webp"),
+    "rotte": ("Migrazioni", "Oltre l’oceano", "assets/pola-porto-benedetti.jpg"),
+    "porti": ("Navigazione e sanità", "Porti e lazzaretti", "assets/spalato-riva-photoglob-650.webp"),
+    "budapest": ("Il porto ungherese", "Fiume e Budapest", "assets/istria-quarnaro-eox-2025-750.webp"),
+}
+PLACE_LABELS = {"trieste":"Trieste / Trst", "gorizia":"Gorizia / Gorica e Nova Gorica", "capodistria":"Capodistria / Koper", "pola":"Pola / Pula", "fiume":"Fiume / Rijeka", "monfalcone":"Monfalcone", "gonars":"Gonars", "istria":"Labinci", "isola":"Isola / Izola", "albona":"Albona / Labin"}
+PLACE_LABELS.update({"arbe":"Arbe / Rab", "pisino":"Pisino / Pazin", "split":"Spalato / Split", "zara":"Zara / Zadar", "pedena":"Pedena / Pićan", "parenzo":"Parenzo / Poreč", "lipa":"Lipa", "borovnica":"Borovnica", "beram":"Vermo / Beram"})
+LANGS = {"it":"Italiano","sl":"Slovenščina","hr":"Hrvatski","de":"Deutsch","en":"English","la":"Latina","fur":"Furlan","vec":"Vèneto","hu":"Magyar"}
+PUBLISHERS = {"gazzettaufficiale.it":"Gazzetta Ufficiale", "treaties.un.org":"United Nations Treaty Collection", "digitallibrary.un.org":"United Nations Digital Library", "doi.org":"Benedetto Zaccaria · Cold War History"}
+DATES = {"gazzettaufficiale.it/eli/gu/1920":"1920", "gazzettaufficiale.it/eli/gu/1947":"1947", "080000028028c6f9":"1947", "080000028014704f":"1954", "record/593473":"1954", "08000002800cda20":"1975–1977", "10.1080/14682745":"2019–2020"}
+
+def src_id(url):
+    return "ricerca-" + hashlib.sha256(url.encode()).hexdigest()[:14]
+
+def line(item):
+    return item.get("it", "") if isinstance(item, dict) else str(item or "")
+
+def a(href, label, attrs=""):
+    return f'<a href="{escape(href,quote=True)}"{attrs}>{escape(label)}</a>'
+
+def refs(items):
+    out = []
+    for source in items:
+        detail = line(source.get("detail"))
+        annotation = f'<p>{escape(detail)}</p>' if detail else ""
+        link = a(source["url"],source["title"],' translate="no"')
+        attribution = [line(source.get(field)) for field in ("by","date")]
+        credit = " · ".join(f'<span>{escape(part)}</span>' for part in attribution if part)
+        author = f'<small class="research-citation">{credit}</small>' if credit else ""
+        out.append(f'<li>{link}{author}{annotation}</li>')
+    return '<ul class="research-sources">' + "".join(out) + "</ul>"
+
+def shell(data, content):
+    slug, title, intro = data["id"],line(data["title"]),line(data["intro"])
+    url = BASE+"studi/"+slug+"/"
+    nav = [("index.html#vite","Storie"),("index.html#atlante","Periodi"),("index.html#luoghi","Luoghi"),("index.html#carta","Carta"),("video/index.html","Video"),("index.html#percorsi","Dossier"),("index.html#fonti","Fonti"),("studi/index.html","Studi")]
+    links = "".join(a("../../"+href,label) for href,label in nav)
+    figure = ""
+    image = data.get("image")
+    if image and (SITE / image["src"]).is_file():
+        src, credit = escape(image["src"]), escape(line(image["credit"]))
+        if image.get("url"): credit = a(image["url"],line(image["credit"]))
+        if image.get("licenseUrl"): credit += " · " + a(image["licenseUrl"],image.get("license","Licenza"))
+        figure = f'<figure><a href="../../{src}"><img fetchpriority="high" src="../../{src}" alt="{escape(line(image["alt"]),quote=True)}"></a><figcaption>{credit}</figcaption></figure>'
+    photo = image["src"] if image else HOME[slug][2]
+    return f'''<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{escape(title)} · Tracce di confine</title><link rel="home" href="{BASE}"><link rel="canonical" href="{url}">
+<meta name="description" content="{escape(intro,quote=True)}"><meta property="og:type" content="article"><meta property="og:title" content="{escape(title,quote=True)}"><meta property="og:description" content="{escape(intro,quote=True)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}{photo}"><meta property="og:locale" content="it_IT">
+<link rel="icon" href="../../assets/segno.svg" type="image/svg+xml"><link rel="stylesheet" href="../../stile.css"><link rel="stylesheet" href="../studi.css"></head>
+<body><a class="skip" href="#contenuto">Vai al contenuto</a><header class="masthead"><div class="wrap header-inner"><a class="brand" href="../../index.html"><img src="../../assets/segno.svg" alt="" width="39" height="39"><span>Tracce di confine</span></a><span class="brand-sub">Atlante storico<br>dell’Adriatico orientale</span><nav aria-label="Navigazione principale">{links}</nav></div></header>
+<main class="wrap study-page" id="contenuto" tabindex="-1"><nav class="crumbs" aria-label="Posizione">{a("../index.html","Studi")}<span aria-hidden="true">/</span><span>{escape(title)}</span></nav>
+<header class="study-opening research-opening"><div><p class="micro overline">{escape(HOME[slug][0])}</p><h1>{escape(title)}</h1><p class="study-intro">{escape(intro)}</p></div>{figure}</header>
+{content}
+<footer class="study-footer">{a("../index.html#ricerche","Altri percorsi di ricerca")}{a("../../index.html#fonti","Fonti e bibliografia dell’atlante")}</footer></main>
+<footer class="page-foot"><div class="wrap foot-inner"><a class="foot-brand" href="../../index.html">Tracce di confine</a><span>Atlante storico e documentario</span></div></footer></body></html>
+'''
+
+def chapters_page(data, names):
+    chapters = data["chapters"]
+    toc = "".join("<li>"+a("#"+c["id"],line(c["title"]))+"</li>" for c in chapters)
+    sections = []
+    for c in chapters:
+        paragraphs = "".join("<p>"+escape(line(p))+"</p>" for p in c["paragraphs"])
+        if c.get("evidence"):
+            pairs = "".join(f'<div><dt>{escape(line(e["label"]))}</dt><dd>{escape(line(e["value"]))}</dd></div>' for e in c["evidence"])
+            paragraphs = '<dl class="source-comparison">' + pairs + '</dl>' + paragraphs
+        if "facsimile" in c:
+            image = c["facsimile"]
+            src = "../../" + image["src"]
+            source = a(image["url"], "Fascicolo originale")
+            paragraphs += (f'<details class="chapter-facsimile"><summary>{escape(line(image["title"]))}</summary>'
+                           f'<figure><button type="button" class="facsimile-zoom" aria-pressed="false" hidden>Ingrandisci il documento</button><div class="facsimile-sheet" tabindex="0"><img loading="lazy" src="{escape(src,quote=True)}" alt="{escape(line(image["alt"]),quote=True)}"></div>'
+                           f'<figcaption>{escape(line(image["caption"]))} {source}</figcaption></figure></details>')
+        people = [a("../../persone/"+slug+"/index.html",names[slug]) for slug in c.get("people",[]) if slug in names]
+        place = c["placeId"]
+        links = [a("../../index.html#luoghi/"+place,PLACE_LABELS.get(place,place.capitalize())),*people]
+        links.extend(a("../../"+item["href"],line(item["title"])) for item in c.get("extraRoutes",[]))
+        sections.append(f'<section id="{escape(c["id"])}"><p class="micro overline">{escape(c["years"])}</p><h2>{escape(line(c["title"]))}</h2>{paragraphs}<aside class="study-reading"><h3>Documenti e studi</h3>{refs(c["sources"])}</aside><nav class="study-people" aria-label="Luoghi e persone">{"".join(links)}</nav></section>')
+    return shell(data,f'<div class="study-layout"><nav class="study-index" aria-label="Indice del percorso"><h2>In questo percorso</h2><ol>{toc}</ol></nav><div class="study-chapters">{"".join(sections)}</div></div>')
+
+def gazetteer(data):
+    cards = []
+    for p in data["places"]:
+        forms = p["forms"]
+        display = " / ".join(dict.fromkeys(f["name"] for f in forms))
+        names = "".join(f'<div><dt lang="{escape(f["lang"],quote=True)}" translate="no">{escape(LANGS.get(f["lang"],f["lang"]))}</dt><dd lang="{escape(f["lang"],quote=True)}" translate="no">{escape(f["name"])}</dd></div>' for f in forms)
+        place = escape(p["id"],quote=True)
+        cards.append(f'<article class="name-entry" id="{place}" data-name-entry data-search="{escape(display,quote=True)}"><h2 translate="no">{escape(display)}</h2><dl>{names}</dl><p>{escape(line(p["note"]))}</p>{refs(p["sources"])}<nav class="study-people" aria-label="Esplora il luogo">{a("../../index.html#vite/luogo/"+place,"Storie sulla carta")}{a("../../index.html#luoghi/"+place,"Storia del luogo")}</nav></article>')
+    return shell(data,'<div class="name-filter" hidden data-name-filter><label for="name-query">Cerca un nome in qualsiasi lingua</label><input id="name-query" type="search" autocomplete="off"><p role="status" aria-live="polite"></p></div><div class="name-grid">'+''.join(cards)+'</div>')
+
+def replace_region(doc, region, markup, before):
+    start,end = '<!-- '+region+' -->','<!-- /'+region+' -->'
+    marked = start+'\n'+markup+'\n'+end
+    pattern = re.escape(start)+'.*?'+re.escape(end)
+    if start in doc: return re.sub(pattern,lambda _:marked,doc,flags=re.S)
+    if before not in doc: raise ValueError(f"Missing insertion point {before}")
+    return doc.replace(before,marked+'\n'+before,1)
+
+def shelf(data, prefix):
+    books = {book["id"]:book for book in data}
+    def card(book):
+        slug = book["id"]
+        when,_,fallback = HOME[slug]
+        img = book.get("image",{}).get("src",fallback)
+        return f'<a href="{prefix}studi/{slug}/index.html"><img loading="lazy" src="{prefix}{escape(img,quote=True)}" alt="" width="320" height="180"><span><small>{escape(when)}</small><strong>{escape(line(book["title"]))}</strong></span></a>'
+    def row(slugs):
+        return '<div class="research-cards">'+''.join(card(books[slug]) for slug in slugs if slug in books)+'</div>'
+    heading = '<h2 id="research-title">Percorsi di ricerca</h2>'
+    if prefix:
+        content = heading+''.join('<h3>'+escape(label)+'</h3>'+row(slugs) for label,slugs in GROUPS.items() if any(s in books for s in slugs))
+    else:
+        more = a('studi/index.html#ricerche','Tutti i percorsi di ricerca',' class="text-action"')
+        content = '<header class="shelf-head">'+heading+more+'</header>'+row(FEATURED)
+    return '<section class="research-shelf" id="ricerche" aria-labelledby="research-title">'+content+'</section>'
+
+def build():
+    data = [json.loads((DATA/(s+".json")).read_text()) for s in ORDER if (DATA/(s+".json")).exists()]
+    names = {p["id"]:p["name"] for d in data for p in d.get("people",[])}
+    for f in (SITE/"persone").glob("*/index.html"):
+        from html import unescape
+        title = re.search(r'<title>(.*?) · Tracce di confine</title>',f.read_text(),re.S)
+        if title: names[f.parent.name] = unescape(title[1])
+    sources, people, connections, names_by_place, illustrations = {}, {}, {}, {}, {}
+    events = []
+    gallery = []
+    for d in data:
+        slug = d["id"]
+        for item,field in [(c,"years") for c in d.get("chapters",[])]+[(p,"when") for p in d.get("people",[])]:
+            years = [int(year) for year in re.findall(r'\b\d{3,4}\b',item[field])]
+            if any(year < 1800 for year in years):
+                raise ValueError(f'{slug}/{item["id"]} predates the 1800 start of the atlas')
+        for c in [*d.get("chapters",[]),*d.get("people",[]),*d.get("places",[])]:
+            for s in c["sources"]:
+                url = s["url"]
+                if urlparse(url).scheme not in {"https","http"}: raise ValueError(url)
+                host = urlparse(url).netloc.removeprefix("www.")
+                sources[src_id(url)] = {"title":s["title"],"url":url,"by":line(s.get("by")) or PUBLISHERS.get(host,host),"date":line(s.get("date")) or next((v for k,v in DATES.items() if k in url),""),"origin":line(s.get("detail")) or line(c.get("note")),"link":"Apri la fonte"}
+        for p in d.get("people",[]):
+            ids = [src_id(s["url"]) for s in p["sources"]]
+            rec = p.get("record") or {}
+            headings = p.get("headings") or []
+            section_refs = [[src_id(url) for url in row] for row in p["paragraphSources"]] if p.get("paragraphSources") else [ids for q in p["paragraphs"]]
+            if len(section_refs) != len(p["paragraphs"]) or any(not row or not set(row).issubset(ids) for row in section_refs):
+                raise ValueError(f'Invalid paragraph references in {p["id"]}')
+            if rec.get("sourceUrl") and src_id(rec["sourceUrl"]) not in ids:
+                raise ValueError(f'Unlisted document in {p["id"]}')
+            sections = [{"title":line(headings[i]) if i < len(headings) else line(p["title"]), "text":line(q),"refs":section_refs[i]} for i,q in enumerate(p["paragraphs"])]
+            people[p["id"]] = dict(name=p["name"],placeId=p["placeId"],otherPlaceIds=p.get("otherPlaceIds",[]),eraId=p["era"],years=p["when"],place=line(p.get("place")) or PLACE_LABELS.get(p["placeId"],p["placeId"]),headline=line(p["title"]),teaser=line(p["intro"]),sections=sections,publishedOn="2026-12-01",record={"title":line(rec.get("title")) or "Leggere la fonte","body":line(rec.get("body")) or line(p["sources"][0]["detail"]),"refs":[src_id(rec["sourceUrl"])] if rec.get("sourceUrl") and src_id(rec["sourceUrl"]) in sources else ids[:1]})
+            if p.get("useStudyImage"):
+                photo = d["image"]
+                key = "studio-"+slug
+                illustration = {**{field:photo[field] for field in ("src","width","height","url")}, "title":line(photo["title"]), "alt":line(photo["alt"]), "caption":line(photo["credit"]), "credit":line(photo["creator"]), "sourceId":src_id(photo["url"]), "nativeZoom":True}
+                if photo.get("licenseUrl"): illustration["license"]={"label":photo["license"],"url":photo["licenseUrl"]}
+                illustrations[key] = illustration
+                people[p["id"]]["plateId"] = key
+        for c in d.get("chapters",[]):
+            link = {"href":f'studi/{slug}/index.html#{c["id"]}',"title":line(c["title"])}
+            for key in ["luoghi/"+c["placeId"],*["vite/"+p for p in c.get("people",[])]]: connections.setdefault(key,[]).append(link)
+            if event := c.get("timeline"):
+                events.append({"before":event["before"],"row":[line(event["when"]),line(event["title"]),line(event["description"]),event["era"],src_id(c["sources"][0]["url"]),link]})
+        for place in d.get("places",[]):
+            names_by_place[place["id"]] = list(dict.fromkeys(f["name"] for f in place["forms"]))
+            connections.setdefault("luoghi/"+place["id"],[]).append({"href":f'studi/nomi/index.html#{place["id"]}',"title":line(d["title"])})
+        images = [(d.get("image",{}),"",d["title"])]+[(c.get("facsimile",{}),c["id"],c["title"]) for c in d.get("chapters",[])]
+        for photo,chapter,section_title in images:
+            record = photo.get("catalogue")
+            if not record: continue
+            key = "studio-"+slug+("-"+chapter if chapter else "")
+            source = src_id(photo["url"])
+            credit,caption,title = line(record["by"]),line(photo.get("credit") or photo["caption"]),line(record["title"])
+            sources.setdefault(source,{"title":record["originalTitle"],"url":photo["url"],"by":credit,"date":record["date"],"origin":caption,"link":"Apri la fonte"})
+            plate={**{field:photo[field] for field in ("src","width","height","url")},"title":title,"alt":line(photo["alt"]),"caption":caption,"credit":credit,"sourceId":source,"nativeZoom":True}
+            if record.get("licenseUrl"): plate["license"]={"label":record["license"],"url":record["licenseUrl"]}
+            illustrations[key]=plate
+            href=f'studi/{slug}/index.html'+('#'+chapter if chapter else '')
+            gallery.append({"id":record["id"],"title":title,"date":record["date"],"plates":[key],"sourceId":source,"topic":record["topic"],"note":line(record["note"]),"related":[{"href":href,"label":line(section_title)}],"rightsNote":line(record["rights"])})
+        path = SITE/"studi"/slug/"index.html"
+        path.parent.mkdir(parents=True,exist_ok=True)
+        path.write_text(gazetteer(d) if "places" in d else chapters_page(d,names))
+    payload = lambda d:json.dumps(d,ensure_ascii=False,indent=2)
+    # Resolve duplicate URLs against the existing catalogue before creating new records.
+    js = '''"use strict";
+// Generated from edizioni/ricerche by .redazione/build-research.py.
+const researchConnections = '''+payload(connections)+''';
+const researchPlaceNames = '''+payload(names_by_place)+''';
+const researchDocuments = '''+payload(gallery)+''';
+(() => {
+  const bibliography = '''+payload(sources)+''';
+  const additions = '''+payload(people)+''';
+  const illustrations = '''+payload(illustrations)+''';
+  const byURL = new Map(Object.entries(sources).map(([id,item])=>[item.url,id]));
+  const aliases = new Map();
+  for (const [id,item] of Object.entries(bibliography)) {
+    const existing = byURL.get(item.url);
+    if (existing) aliases.set(id,existing);
+    else { sources[id] = item; byURL.set(item.url,id); }
+  }
+  for (const [id,p] of Object.entries(additions)) {
+    for (const section of [...p.sections,p.record]) section.refs = [...new Set(section.refs.map(ref=>aliases.get(ref) || ref))];
+    people[id] = p;
+  }
+  for (const [id,illustration] of Object.entries(illustrations)) {
+    illustration.sourceId = aliases.get(illustration.sourceId) || illustration.sourceId;
+    plates[id] = illustration;
+  }
+  for (const item of researchDocuments) item.sourceId = aliases.get(item.sourceId) || item.sourceId;
+  for (const event of '''+payload(events)+''') {
+    const position = chronology.findIndex(entry => entry[4] === event.before);
+    if (position < 0) throw new Error("Missing chronology entry: " + event.before);
+    event.row[4] = aliases.get(event.row[4]) || event.row[4];
+    chronology.splice(position, 0, event.row);
+  }
+})();
+'''
+    (SITE/"vite-ricerche.js").write_text(js)
+    for f,prefix,before in [(SITE/"index.html","","<section class=\"home-video\""),(SITE/"studi/index.html","../",'<div class="study-layout">')]:
+        f.write_text(replace_region(f.read_text(),"research-shelf",shelf(data,prefix),before))
+
+if __name__ == "__main__":
+    build()

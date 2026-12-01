@@ -19,7 +19,15 @@ for (const match of html.matchAll(/<script defer src="([^"?]+)(?:\?[^"]*)?"><\/s
   const code = await readFile(path.join(site, name), "utf8");
   vm.runInContext(code, dataContext, {filename: name});
 }
-const {people, plates, sources, atlasVideosByRoute, studyLinkFor} = vm.runInContext("({people, plates, sources, atlasVideosByRoute, studyLinkFor})", dataContext);
+const {people, plates, sources, eras, chronology, atlasVideosByRoute, studyLinkFor} = vm.runInContext("({people, plates, sources, eras, chronology, atlasVideosByRoute, studyLinkFor})", dataContext);
+for (const [label, period] of [
+  ...Object.values(people).map(p => [p.name, p.years]),
+  ...Object.values(eras).map(e => [e.title, e.dates]),
+  ...chronology.map(([when, title]) => [title, when])
+]) {
+  const years = [...String(period).matchAll(/\b\d{3,4}\b/g)].map(match => Number(match[0]));
+  if (years.some(year => year < 1800)) throw new Error(`Story outside the atlas period: ${label} (${period})`);
+}
 
 function escapeHtml(text) {
   return String(text).replace(/[&<>"']/g, char => ({
@@ -35,7 +43,7 @@ function sourceList(ids) {
   return ids.map(id => {
     const source = sources[id];
     if (!source) throw new Error("Missing story reference " + id);
-    return `<li><a href="${escapeHtml(source.url)}">${escapeHtml(source.title)}</a> · ${escapeHtml(source.by)} · ${escapeHtml(source.date)}</li>`;
+    return `<li><a translate="no" href="${escapeHtml(source.url)}">${escapeHtml(source.title)}</a> · ${escapeHtml(source.by)} · ${escapeHtml(source.date)}</li>`;
   }).join("\n");
 }
 
@@ -66,7 +74,7 @@ function staticArticle(id, person) {
   const record = person.record;
   const films = atlasVideosByRoute[`persone/${id}/index.html`] || [];
   const videoLinks = films.length ? `<section class="atlas-films"><h2>Video collegati</h2><ul class="entry-links">${films.map(film=>`<li><a href="video/${escapeHtml(film.slug)}/index.html">${escapeHtml(film.title)}</a></li>`).join("")}</ul></section>` : "";
-  const quote = record.quote ? `<figure class="evidence-quote"><blockquote dir="auto"${record.quoteLang ? ' lang="'+escapeHtml(record.quoteLang)+'"' : ""}>«${escapeHtml(record.quote)}»</blockquote>${record.translation ? '<p>«'+escapeHtml(record.translation)+'» <small>Traduzione italiana</small></p>' : ""}<figcaption>${escapeHtml(record.quoteCredit)}</figcaption></figure>` : "";
+  const quote = record.quote ? `<figure class="evidence-quote"><blockquote dir="auto"${record.quoteLang ? ' lang="'+escapeHtml(record.quoteLang)+'"' : ""}>«${escapeHtml(record.quote)}»</blockquote>${record.translation ? '<p><span lang="it" translate="no">«'+escapeHtml(record.translation)+'»</span> <small>Traduzione italiana</small></p>' : ""}<figcaption>${escapeHtml(record.quoteCredit)}</figcaption></figure>` : "";
   return `<article class="wrap inner-page person-reader"><header class="person-head"><p class="micro overline">${escapeHtml(person.years)} · ${escapeHtml(person.place)}</p><h1>${escapeHtml(person.name)}</h1><p class="person-headline">${escapeHtml(person.headline)}</p><p class="lead">${escapeHtml(person.teaser)}</p></header>
   <div class="person-essay">${stillImage(person.plateId)}${sections}<section class="story-evidence"><h2>${escapeHtml(record.title)}</h2>${quote}<p>${escapeHtml(record.body)}</p></section>${stillImage(person.secondPlate)}${folio}
   ${chapters ? `<section class="person-section"><h2>Passaggi da ascoltare</h2><ol>${chapters}</ol></section>` : ""}
@@ -78,8 +86,8 @@ function documentFor(id, person) {
   const canonical = new URL("persone/"+id+"/",rootAddress).href;
   const title = person.name + " · Tracce di confine";
   const isBronzin = id === "claudio-bronzin";
-  const image = new URL(isBronzin ? "assets/claudio-bronzin-condivisione.jpg" : "assets/atlante-condivisione-medievale.jpg", rootAddress).href;
-  const imageAlt = isBronzin ? "Claudio Bronzin, da Pola a Firenze. Fotografia del cippo di Vergarolla a Pola nel 2016." : "Carta dell’Adriatico tratta dal Golfo di Venezia di Vincenzo Maria Coronelli, 1688.";
+  const image = new URL(isBronzin ? "assets/claudio-bronzin-condivisione.jpg" : "assets/atlante-1800.jpg", rootAddress).href;
+  const imageAlt = isBronzin ? "Claudio Bronzin, da Pola a Firenze. Fotografia del cippo di Vergarolla a Pola nel 2016." : "La Riva di Spalato in un fotocromo di fine Ottocento. Photoglob Zürich, Library of Congress.";
   const metadata = [
     meta("og:type","article"), meta("og:site_name","Tracce di confine"), meta("og:locale","it_IT"), meta("og:url",canonical),
     meta("og:title",title), meta("og:description",person.teaser), meta("og:image",image), meta("og:image:type","image/jpeg"),

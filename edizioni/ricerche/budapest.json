@@ -1,0 +1,635 @@
+{
+  "id": "budapest",
+  "title": {
+    "it": "Vivere e lavorare a Fiume sotto la Corona ungherese",
+    "en": "Living and working in Fiume under the Hungarian Crown",
+    "sl": "Življenje in delo na Reki pod ogrsko krono"
+  },
+  "intro": {
+    "it": "Un vagone di legname diretto a Brajdica, una risoluzione operaia tradotta in tre lingue, due sposi davanti all’obiettivo. A Fiume, oggi Rijeka, il rapporto con la Corona ungherese si legge nelle leggi e nei luoghi dove le persone lavoravano e si incontravano.",
+    "en": "A timber train bound for Brajdica, a workers’ resolution translated into three languages, a couple sitting for their wedding portrait. In Fiume, now Rijeka, the connection to the Hungarian Crown can be traced through laws and through the places where people met and made a living.",
+    "sl": "Vlak z lesom je skozi predor pripeljal na Brajdico. Na delavskem zborovanju so sklep prevedli v tri jezike. V mestnem fotografskem ateljeju sta za poročni portret sedla vrtnar in dekle, ki je pomagalo pri sorodnikih. Ti prizori približajo življenje na Reki v času ogrske uprave."
+  },
+  "image": {
+    "src": "assets/fiume-molo-loc.jpg",
+    "alt": {
+      "it": "Sul molo di Fiume, un gruppo di persone accanto al piroscafo. I massi della scogliera corrono lungo il lato sinistro della banchina.",
+      "en": "People stand beside a steamship at the Rijeka pier. A stone breakwater runs along the left side of the quay.",
+      "sl": "Na reškem pomolu stojijo ljudje ob parniku. Ob levi strani obale poteka skalnat valobran."
+    },
+    "credit": {
+      "it": "Fiume, il molo, circa 1890–1900. Library of Congress, Prints and Photographs Division, Photochrom Prints, LC-DIG-ppmsc-09355. La biblioteca dichiara che non le sono note restrizioni alla pubblicazione.",
+      "en": "The pier at Fiume, c. 1890–1900. Library of Congress, Prints and Photographs Division, Photochrom Prints, LC-DIG-ppmsc-09355. The library lists no known restrictions on publication.",
+      "sl": "Reški pomol, okoli 1890–1900. Library of Congress, Prints and Photographs Division, Photochrom Prints, LC-DIG-ppmsc-09355. Po podatkih knjižnice ni znanih omejitev glede objave."
+    },
+    "url": "https://www.loc.gov/item/2002710742/",
+    "width": 1024,
+    "height": 758,
+    "catalogue": {
+      "id": "fiume-molo-1890",
+      "topic": "Ritratti e luoghi",
+      "date": "1890–1900",
+      "originalTitle": "Fiume, the Mole, Croatia, Austro-Hungary",
+      "by": "Library of Congress · Prints and Photographs Division",
+      "title": {
+        "it": "Una passeggiata sul molo di Fiume",
+        "en": "A walk on the pier in Rijeka",
+        "sl": "Sprehod po reškem pomolu"
+      },
+      "note": {
+        "it": "Il fotocromo mostra la banchina percorsa a piedi, i massi della scogliera e un piroscafo. Il colore veniva aggiunto durante la stampa.",
+        "en": "The photochrom shows people on the quay, a stone breakwater and a steamship. The colour was added in the printing process.",
+        "sl": "Fotokrom prikazuje sprehajalce na pomolu, skalnat valobran in parnik. Barve so dodali med tiskom."
+      },
+      "rights": {
+        "it": "Library of Congress, LC-DIG-ppmsc-09355. La scheda indica che non sono note restrizioni alla pubblicazione.",
+        "en": "Library of Congress, LC-DIG-ppmsc-09355. The catalogue lists no known restrictions on publication.",
+        "sl": "Library of Congress, LC-DIG-ppmsc-09355. Katalog ne navaja znanih omejitev glede objave."
+      },
+      "license": "",
+      "licenseUrl": ""
+    }
+  },
+  "chapters": [
+    {
+      "id": "chi-governava-fiume",
+      "placeId": "fiume",
+      "years": "1809–1920",
+      "title": {
+        "it": "Chi governava la città e il porto?",
+        "en": "Who governed the town and the port?",
+        "sl": "Kdo je upravljal mesto in pristanišče?"
+      },
+      "paragraphs": [
+        {
+          "it": "Dal 1809 al 1813 Fiume fece parte delle Province illiriche francesi. Con il ritorno degli Asburgo nel 1813 la città cambiò di nuovo amministrazione. Nel 1822 tornò sotto quella ungherese e nel 1848 subentrò quella croata. Nei documenti che discussero il futuro di Fiume ricorre una formula latina, corpus separatum, per indicare un territorio dotato di uno statuto proprio.",
+          "en": "From 1809 to 1813 Fiume belonged to the French Illyrian Provinces. The city changed administrations again when the Habsburgs returned in 1813. It came back under Hungarian administration in 1822, and under Croatian administration in 1848. Documents debating Fiume’s future use the Latin expression corpus separatum for a territory with a legal status of its own.",
+          "sl": "Med letoma 1809 in 1813 je Reka spadala v francoske Ilirske province. Po vrnitvi Habsburžanov leta 1813 se je njena uprava spet zamenjala. Leta 1822 je mesto znova prišlo pod ogrsko upravo, leta 1848 pa pod hrvaško. V dokumentih o prihodnosti Reke se pojavlja latinski izraz corpus separatum za ozemlje z lastnim pravnim položajem."
+        },
+        {
+          "it": "Nel 1867 la monarchia asburgica si divise in una parte austriaca e una ungherese. L’anno seguente, quando il Sabor di Zagabria e la Dieta ungherese regolarono i loro rapporti, il testo accolto dal Sabor croato lasciava aperta la questione di Fiume. Sull’originale croato fu incollata una nuova formulazione dell’articolo 66. Il foglietto, detto riječka krpica, si vede ancora. Il testo ungherese legava città, porto e distretto alla Corona e rinviava la definizione dell’autonomia a un accordo fra le due assemblee e Fiume.",
+          "en": "In 1867 the Habsburg monarchy was divided into Austrian and Hungarian halves. The following year the Croatian and Hungarian assemblies settled their relations. The version passed by the Croatian Sabor left Fiume’s position open. A slip carrying a new wording of Article 66 was pasted onto the Croatian original. Known as the riječka krpica, it is still visible. The Hungarian text attached the town, port and district to the Crown and left the terms of their autonomy to be agreed by the two assemblies and Fiume.",
+          "sl": "Habsburška monarhija se je leta 1867 razdelila na avstrijski in ogrski del. Leto pozneje sta sabor v Zagrebu in ogrski državni zbor urejala medsebojne odnose. Besedilo, ki ga je sprejel hrvaški sabor, je reško vprašanje pustilo odprto. Na hrvaškem izvirniku je še mogoče videti listič s spremenjenim 66. členom, znan kot riječka krpica. Ogrsko besedilo je mesto, pristanišče in okraj vezalo na krono. O podrobnostih avtonomije naj bi se dogovorili oba zbora in mesto."
+        },
+        {
+          "it": "L’accordo provvisorio del luglio 1870 affidò la città al governo ungherese. Il re nominava il governatore e il comune conservò la propria amministrazione, regolata dallo statuto del 1872. La lingua dipendeva dall’ufficio. Il tribunale regio di prima istanza, che dal 1871 giudicava anche cause marittime, lavorava in italiano. Nell’archivio del governatorato, che comprende i registri dell’ispettorato scolastico, si conservano carte in italiano e in ungherese. Nel 1892 Imre Donáth preparò per le scuole una pianta di Fiume. Per trovare un edificio si cercava il suo numero nell’elenco sulla copertina.",
+          "en": "A provisional agreement in July 1870 put Fiume under the Hungarian government. The king appointed the governor, and the municipality retained a local administration governed by its 1872 statute. Language varied by office. From 1871 the royal court of first instance heard cases, including maritime disputes, in Italian. The governor’s archive, which includes registers of the schools inspectorate, holds records in both Italian and Hungarian. In 1892 Imre Donáth drew a map of Fiume for schools. Pupils could use a numbered key on the cover to look up buildings.",
+          "sl": "Po začasni ureditvi iz julija 1870 je Reko upravljala ogrska vlada. Kralj je imenoval guvernerja, mesto pa je obdržalo lastno upravo, ki jo je uredil statut iz leta 1872. Poslovanje ni potekalo povsod v istem jeziku. Kraljevo prvostopenjsko sodišče je od leta 1871 tudi o pomorskih zadevah odločalo v italijanščini. Fond guvernerstva, v katerem so tudi vpisniki šolskega nadzorstva, hrani gradivo v italijanščini in madžarščini. Leta 1892 je Imre Donáth za šole pripravil načrt Reke. Posamezno stavbo je bilo mogoče po številki poiskati v seznamu na ovitku."
+        },
+        {
+          "it": "Questa sistemazione provvisoria durò fino al crollo dell’Austria-Ungheria. Il 29 ottobre 1918 Zoltán Jekelfalussy, ultimo governatore regio ungherese, consegnò il palazzo del governatore. Il quotidiano Tiszántúl ne diede notizia il giorno dopo. La rinuncia formale dell’Ungheria ai suoi diritti sulla città e sul territorio contiguo arrivò con l’articolo 53 del trattato di Trianon, firmato il 4 giugno 1920.",
+          "en": "The provisional arrangement lasted until Austria-Hungary broke up. On 29 October 1918 Zoltán Jekelfalussy, the last royal Hungarian governor, handed over the governor’s palace. The newspaper Tiszántúl carried the news the next day. Hungary formally renounced its rights over the city and the adjoining territory under Article 53 of the Treaty of Trianon, signed on 4 June 1920.",
+          "sl": "Začasna ureditev se je ohranila do razpada Avstro-Ogrske. Zadnji ogrski kraljevi guverner Zoltán Jekelfalussy je guvernerjevo palačo predal 29. oktobra 1918. Časnik Tiszántúl je o tem poročal naslednji dan. S 53. členom trianonske mirovne pogodbe, podpisane 4. junija 1920, se je Madžarska tudi formalno odpovedala svojim pravicam do mesta in sosednjega ozemlja."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Breve storia di Fiume",
+          "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/01/Giovanni-Stelli-BREVE-STORIA-DI-FIUME.pdf#page=12",
+          "detail": {
+            "it": "Pagine del PDF 12, 15, 18 e 29. Le Province illiriche francesi, il ritorno all’Ungheria nel 1822, l’amministrazione croata nel 1848 e la partenza del governatore nel 1918.",
+            "en": "PDF pages 12, 15, 18 and 29 cover the French Illyrian Provinces, the return to Hungary in 1822, Croatian administration in 1848 and the governor’s departure in 1918.",
+            "sl": "Strani 12, 15, 18 in 29 v datoteki PDF. Francoske Ilirske province, ponovna priključitev k Ogrski leta 1822, hrvaška uprava leta 1848 in odhod guvernerja leta 1918."
+          },
+          "by": "Giovanni Stelli · Società di Studi Fiumani",
+          "date": "s.d."
+        },
+        {
+          "title": "1868. évi XXX. törvénycikk",
+          "url": "https://net.jogtar.hu/ezer-ev-torveny?docid=86800030.TV",
+          "detail": {
+            "it": "§ 66, ultimi capoversi. La versione ungherese elenca la città, il porto e il distretto e nomina le tre parti chiamate ad accordarsi sulla loro autonomia.",
+            "en": "Section 66, final paragraphs. The Hungarian text names the town, port and district and the three parties charged with reaching an agreement on their autonomy.",
+            "sl": "Zadnji odstavki 66. člena. Ogrsko besedilo našteje mesto, pristanišče in okraj ter imenuje tri strani, ki naj bi se dogovorile o njihovi avtonomiji."
+          },
+          "by": "Magyar Országgyűlés · Ezer év törvényei",
+          "date": "1868"
+        },
+        {
+          "title": "Hrvatsko-ugarska nagodba",
+          "url": "https://enciklopedija.hr/clanak/hrvatsko-ugarska-nagodba",
+          "detail": {
+            "it": "Facsimile dell’art. 66, Hrvatski državni arhiv, HR-HDA-65-12. Il testo che il Sabor croato aveva accettato lasciava aperta la questione. Il foglietto incollato sulla versione croata è conosciuto come riječka krpica. Il credito fotografico è dell’archivio di Zagabria. La scheda non specifica una licenza per la riproduzione.",
+            "en": "Facsimile of Article 66, Hrvatski državni arhiv, HR-HDA-65-12. The text passed by the Croatian Sabor left Rijeka’s status open. The slip pasted over the Croatian version became known as the riječka krpica. The photograph is credited to the Zagreb archive. The entry does not specify a reproduction licence.",
+            "sl": "Faksimile 66. člena, Hrvatski državni arhiv, HR-HDA-65-12. Besedilo, ki ga je sprejel hrvaški sabor, je reško vprašanje pustilo odprto. Nalepljeni listič na hrvaškem besedilu je znan kot riječka krpica. Fotografija je pripisana zagrebškemu arhivu. Zapis ne navaja posebne licence za reprodukcijo."
+          },
+          "by": "Leksikografski zavod Miroslav Krleža · Hrvatski državni arhiv, Zagreb",
+          "date": "1868"
+        },
+        {
+          "title": "Corpus separatum",
+          "url": "https://www.enciklopedija.hr/clanak/corpus-separatum",
+          "detail": {
+            "it": "Voce Corpus separatum, § 66. Ricostruisce le due versioni dell’articolo, la riječka krpica e la durata dell’accordo provvisorio del 1870.",
+            "en": "The Corpus separatum entry traces both versions of section 66, the pasted slip and the duration of the provisional arrangement made in 1870.",
+            "sl": "Geslo Corpus separatum obravnava obe različici 66. člena, reško krpico in trajanje začasne ureditve iz leta 1870."
+          },
+          "by": "Leksikografski zavod Miroslav Krleža · Hrvatska enciklopedija",
+          "date": "1868–1918"
+        },
+        {
+          "title": "A Fiuméra vonatkozó autonómia terjedelme és intézményei az 1868-as magyar–horvát kiegyezést követő években (1868–1883)",
+          "url": "https://acta.bibl.u-szeged.hu/39748/1/kek_026_027.pdf#page=148",
+          "detail": {
+            "it": "Pp. 145–146. L’assetto provvisorio del luglio 1870, il governatore, lo statuto municipale e il tribunale regio di prima istanza, che dal 1871 lavorò in italiano e trattò anche cause marittime.",
+            "en": "Pages 145–146 describe the July 1870 provisional arrangement, the governor, the municipal statute and the royal court of first instance, which from 1871 used Italian and heard maritime cases.",
+            "sl": "Str. 145–146. Začasna ureditev iz julija 1870, guverner, mestni statut in kraljevo prvostopenjsko sodišče, ki je od leta 1871 uporabljalo italijanščino in obravnavalo tudi pomorske zadeve."
+          },
+          "by": "Andrási Dorottya · Közép-Európai Közlemények 7 (3–4)",
+          "date": "2014"
+        },
+        {
+          "title": "Kraljevski gubernij za Rijeku i Ugarsko-hrvatsko primorje",
+          "url": "https://www.riarhiv.hr/fondovi.html#7",
+          "detail": {
+            "it": "Fondo HR-DARI-7 (JU-5), Fiumei és magyar-horvát tengerparti királyi kormányzóság. L’inventario indica ungherese e italiano e descrive, fra le carte del governatorato, i registri dell’ispettorato scolastico regio.",
+            "en": "Fonds HR-DARI-7 (JU-5), Fiumei és magyar-horvát tengerparti királyi kormányzóság. The finding aid records Hungarian and Italian as languages of the fonds and lists registers of the royal schools inspectorate.",
+            "sl": "Fond HR-DARI-7 (JU-5), Fiumei és magyar-horvát tengerparti királyi kormányzóság. Popis navaja madžarščino in italijanščino ter med gradivom guvernerstva opisuje vpisnike kraljevega šolskega nadzorstva."
+          },
+          "by": "Državni arhiv u Rijeci",
+          "date": "1870–1918"
+        },
+        {
+          "title": "Fiume-város alaprajza",
+          "url": "https://dea.lib.unideb.hu/items/8ae82f2d-9519-4d4b-a17d-fd8b350b0158/full",
+          "by": "Donáth Imre · Spiess K. és Társa, Budapest · Debreceni Egyetem Egyetemi és Nemzeti Könyvtár",
+          "date": "1892",
+          "detail": {
+            "it": "Pianta per uso scolastico, scala 1:4000, 1 foglio. Scheda bibDEK00795287, Handle 2437/100390. Il catalogo descrive le strade con i loro nomi, gli edifici numerati e il relativo elenco sulla copertina.",
+            "en": "School map, scale 1:4,000, one sheet. Catalogue record bibDEK00795287, Handle 2437/100390. The record describes named streets, numbered buildings and a key to the numbers on the cover.",
+            "sl": "Načrt za šolsko rabo, merilo 1 : 4000, en list. Kataložni zapis bibDEK00795287, Handle 2437/100390. Opis navaja poimenovane ulice, oštevilčene stavbe in njihov seznam na ovitku."
+          }
+        },
+        {
+          "title": "Fiume elszakadása",
+          "url": "https://epa.oszk.hu/05500/05564/06936/pdf/EPA05564_tiszantul_1918_244.pdf#page=5",
+          "by": "Tiszántúl, XXIV. évf., 244. sz. · Országos Széchényi Könyvtár, Elektronikus Periodika Archívum",
+          "date": "1918-10-30",
+          "detail": {
+            "it": "P. 5. Il corrispondente da Budapest, senza firma, riferisce il 29 ottobre la consegna del palazzo da parte del governatore Jekelfalussy. Il giornale pubblicò il dispaccio il giorno seguente.",
+            "en": "Page 5. An unnamed Budapest correspondent reported on 29 October that Governor Jekelfalussy had handed over the governor’s palace. The dispatch appeared in the following day’s issue.",
+            "sl": "Str. 5. Nepodpisani dopisnik iz Budimpešte 29. oktobra poroča, da je guverner Jekelfalussy predal guvernerjevo palačo. Časnik je poročilo objavil naslednji dan."
+          }
+        },
+        {
+          "title": "1921. évi XXXIII. törvénycikk",
+          "url": "https://njt.jog.gov.hu/jogszabaly/1921-33-00-00.1",
+          "detail": {
+            "it": "Trattato di Trianon, firmato il 4 giugno 1920, parte III, titolo V, art. 53, pubblicato nella legge ungherese del 1921. L’Ungheria rinuncia ai diritti su Fiume e sul territorio contiguo già soggetto alla sua sovranità.",
+            "en": "Treaty of Trianon, signed on 4 June 1920, Part III, Title V, Article 53, as enacted in Hungary in 1921. Hungary renounced its rights over Fiume and the adjoining territory formerly under its sovereignty.",
+            "sl": "Trianonska mirovna pogodba, podpisana 4. junija 1920, III. del, V. naslov, 53. člen. Ogrska se je odpovedala pravicam do Reke in sosednjega ozemlja pod svojo nekdanjo suverenostjo. Besedilo je bilo objavljeno v madžarskem zakonu leta 1921."
+          },
+          "by": "Magyar Nemzetgyűlés · Nemzeti Jogszabálytár",
+          "date": "1920–1921"
+        }
+      ],
+      "people": []
+    },
+    {
+      "id": "binari-merci-e-assemblee",
+      "placeId": "fiume",
+      "years": "1871–1906",
+      "title": {
+        "it": "Dai vagoni ai moli, dai moli all’assemblea",
+        "en": "From the railway wagons to the piers and the workers’ meeting",
+        "sl": "Od železniških tirov do pomolov in na delavski zbor"
+      },
+      "paragraphs": [
+        {
+          "it": "Intorno al 1870 Josef Löwy fotografò le barche a vela ormeggiate a Fiume. Una carta del 1871 conservata a Budapest mostra il progetto per la stazione e per le opere del porto. Per salire su un treno bisognò attendere il 1873. Il 25 giugno aprì la linea da Št. Peter na Krasu, oggi Pivka, che dava accesso alla ferrovia Vienna–Trieste. Il 23 ottobre aprì la tratta da Karlovac. Chi partiva da Fiume poteva così raggiungere Zagabria e Budapest anche per questa via.",
+          "en": "Around 1870 Josef Löwy photographed sailing vessels moored in Fiume. A map held in Budapest shows the proposed layout of the station and harbour works in 1871. Trains began running in 1873. On 25 June the line from Št. Peter na Krasu, now Pivka, connected Fiume to the Vienna–Trieste railway. The section from Karlovac opened on 23 October, giving the city a rail route to Zagreb and Budapest in that direction too.",
+          "sl": "Okrog leta 1870 je Josef Löwy fotografiral jadrnice, privezane v reškem pristanišču. Na načrtu iz leta 1871, ki ga hranijo v Budimpešti, je prikazana predvidena ureditev postaje in pristanišča. Vlaki so začeli voziti leta 1873. Od 25. junija je proga iz Št. Petra na Krasu, današnje Pivke, povezovala Reko z železnico Dunaj–Trst. Dne 23. oktobra so odprli še odsek iz Karlovca in s tem pot proti Zagrebu in Budimpešti."
+        },
+        {
+          "it": "Un carico di legname e uno di farina seguivano percorsi diversi. Nel 1893 Kálmán Fest scrisse sul Magyar Tengerpart che il legname occupava piazzali aperti al Delta e a Brajdica. Grano e farina finivano al coperto sui moli Zichy e Rudolf e sulla riva Stefánia. Béla Gonda spiegò nel 1906 l’ultima parte del viaggio del legno. I ferrovieri componevano i treni a Buccari, oggi Bakar, e un binario che passava in galleria portava i vagoni al deposito di Brajdica. Altri binari univano i magazzini alla stazione.",
+          "en": "Timber and flour took different paths through the port. Writing in Magyar Tengerpart in 1893, Kálmán Fest described open timber yards on the Delta and at Brajdica. Grain and flour went under cover on the Zichy and Rudolf piers and the Stefánia quay. In 1906 Béla Gonda traced the timber wagons’ last stretch. Railway workers made up the trains at Buccari, now Bakar. A branch line through a tunnel brought the wagons into the Brajdica yard. Other tracks connected the warehouses to the station.",
+          "sl": "Les in moka sta skozi pristanišče potovala po različnih poteh. Kálmán Fest je leta 1893 v časniku Magyar Tengerpart zapisal, da so les skladiščili na prostem na Delti in Brajdici. Žito in moko so spravljali pod streho na pomolih Zichy in Rudolf ter na obali Stefánia. Béla Gonda je leta 1906 opisal še pot vagonov z lesom. Železničarji so vlake sestavili v Bakru, takratnem Buccariju, nato pa so vagoni po odcepu skozi predor prispeli na Brajdico. Drugi tiri so povezovali skladišča z železniško postajo."
+        },
+        {
+          "it": "Il 16 febbraio 1902 la Confederazione Operaia per Fiume e suo Territorio riunì i lavoratori alla Trattoria ai Pioppi per esprimere solidarietà agli scioperanti di Trieste. Il segretario E. Dalzott contò circa quattrocento compagni e segnalò la presenza di molte compagne, senza dare una cifra per loro. Rainer propose di inviare una risoluzione a Trieste. Il verbale è in italiano e registra che la risoluzione fu tradotta in tedesco, croato e ungherese prima dell’approvazione per acclamazione.",
+          "en": "On 16 February 1902 the workers’ association, Confederazione Operaia per Fiume e suo Territorio, held a meeting at the Trattoria ai Pioppi in support of strikers in Trieste. The secretary, E. Dalzott, counted about four hundred male comrades and recorded that many women comrades had come too, without giving a figure for them. Rainer proposed sending a resolution to Trieste. The Italian minutes say it was translated into German, Croatian and Hungarian before the meeting approved it by acclamation.",
+          "sl": "Delavsko združenje Confederazione Operaia per Fiume e suo Territorio je 16. februarja 1902 v gostilni Trattoria ai Pioppi sklicalo zborovanje v podporo stavkajočim v Trstu. Tajnik E. Dalzott je v zapisniku naštel približno štiristo tovarišev in omenil tudi številne tovarišice, ne da bi jih preštel. Rainer je predlagal, naj v Trst pošljejo resolucijo. V italijanskem zapisniku piše, da so jo pred potrditvijo z vzklikanjem prevedli v nemščino, hrvaščino in madžarščino."
+        },
+        {
+          "it": "Nel marzo successivo, nella stessa trattoria, si discusse dello sciopero degli operai dell’impresa di riparazioni navali Lazarus. Per andare da Fiume al cantiere di Kraljevica bisognava pagare il viaggio. I curatori dei verbali ricordano due motivi del conflitto con il datore di lavoro, il rimborso delle spese di trasporto e l’allungamento dell’orario.",
+          "en": "Workers met at the same inn that March to discuss a strike at the Lazarus ship repair firm. Getting from Fiume to the yard in Kraljevica cost money. The editors of the minutes identify two points at issue with the employer, reimbursement of travel costs and longer working hours.",
+          "sl": "Marca so v isti gostilni razpravljali o stavki delavcev podjetja Lazarus, ki je popravljalo ladje. Pot z Reke na delo v ladjedelnico v Kraljevici je delavce nekaj stala. Urednika zapisnikov med razlogi za spor z delodajalcem navajata povračilo potnih stroškov in podaljšanje delovnega časa."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Zgodovina železniške proge Št. Peter na Krasu (Pivka)—Reka. Odsek na hrvaškem ozemlju",
+          "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-JYBT08YQ",
+          "detail": {
+            "it": "Pp. 84 e 87. Date di apertura al traffico delle linee da Št. Peter na Krasu, oggi Pivka, e da Karlovac. L’autore distingue l’apertura delle due tratte nel 1873.",
+            "en": "Pages 84 and 87 give the separate opening dates for public traffic in 1873 on the lines from Št. Peter na Krasu, now Pivka, and from Karlovac.",
+            "sl": "Str. 84 in 87. Jenko loči začetek javnega prometa na progi iz Št. Petra na Krasu, današnje Pivke, od odprtja proge iz Karlovca istega leta."
+          },
+          "by": "Jože Jenko · Kronika 14 (2)",
+          "date": "1966"
+        },
+        {
+          "title": "Kikötőnk és tengeri forgalmunk fejlődése a lefolyt húsz évben. I.",
+          "url": "https://www.ffri.hr/kroatistika/files/HrMagFil/Magyar_Tengerpart.pdf#page=3",
+          "detail": {
+            "it": "Pp. 2–3, firma a p. 3. Fest distingue i depositi di legname al Delta e a Brajdica dai magazzini per grano e farina sui moli Zichy e Rudolf e sulla riva Stefánia. Descrive anche binari, gru e illuminazione elettrica.",
+            "en": "Pages 2–3, signed on page 3. Fest locates the timber yards on the Delta and at Brajdica and the grain and flour stores on the Zichy and Rudolf piers and the Stefánia quay. He also describes tracks, cranes and electric lighting.",
+            "sl": "Str. 2–3, podpis na str. 3. Fest loči lesni skladišči na Delti in Brajdici od skladišč žita in moke na pomolih Zichy in Rudolf ter na obali Stefánia. Opiše tudi tire, žerjave in električno razsvetljavo."
+          },
+          "by": "Fest Kálmán · Magyar Tengerpart, I. évf., 1. sz.",
+          "date": "1893-01-01"
+        },
+        {
+          "title": "A magyar tengerészet és a fiumei kikötő",
+          "url": "https://real-eod.mtak.hu/5218/",
+          "detail": {
+            "it": "Pp. 76 e 78, volume digitalizzato REAL-EOD 5218. I treni del legname si formavano a Buccari e raggiungevano Brajdica tramite una diramazione in galleria. Altri binari collegavano i magazzini alla stazione.",
+            "en": "Pages 76 and 78, digitised volume REAL-EOD 5218. Timber trains were made up at Buccari and reached Brajdica along a branch through a tunnel. Tracks also linked the warehouses to the railway station.",
+            "sl": "Str. 76 in 78, digitalizirana knjiga REAL-EOD 5218. V Bakru so sestavljali vlake z lesom, ki so po odcepu skozi predor prispeli na Brajdico. Tiri so povezovali tudi skladišča z železniško postajo."
+          },
+          "by": "Gonda Béla · Pátria, Budapest · MTA Könyvtár és Információs Központ",
+          "date": "1906"
+        },
+        {
+          "title": "Protocollo del comizio tenutosi nella Trattoria ai Pioppi ai 16. II 902.",
+          "url": "https://hrcak.srce.hr/en/file/187636#page=2",
+          "detail": {
+            "it": "Verbale italiano n. 7, pp. 70–71 e note 64, 67, in Zapisnici skupština Radničkog saveza za Rijeku i njeno područje 1901. i 1902. godine (II dio). Državni arhiv u Rijeci, HR-DARI-200, già DO-I, scatola 3. I curatori hanno confrontato due copie dell’atto.",
+            "en": "Italian minutes, document 7, pages 70–71 and notes 64 and 67, in Zapisnici skupština Radničkog saveza za Rijeku i njeno područje 1901. i 1902. godine (II dio). Državni arhiv u Rijeci, HR-DARI-200, formerly DO-I, box 3. The editors compared two copies.",
+            "sl": "Italijanski zapisnik št. 7, str. 70–71, opombi 64 in 67, v objavi Zapisnici skupština Radničkog saveza za Rijeku i njeno područje 1901. i 1902. godine (II dio). Državni arhiv u Rijeci, HR-DARI-200, prej DO-I, škatla 3. Urednika sta primerjala dva izvoda."
+          },
+          "by": "E. Dalzott · Ines Krota, Ive Zurak (ur.) · Vjesnik historijskih arhiva u Rijeci i Pazinu 24",
+          "date": "1902-02-16 · 1981"
+        },
+        {
+          "title": "Protocollo dell’adunanza tenutasi ai Pioppi il 17 Marzo 1902.",
+          "url": "https://hrcak.srce.hr/en/file/187636#page=5",
+          "detail": {
+            "it": "Verbale n. 9, pp. 73–74, Državni arhiv u Rijeci, HR-DARI-200, scatola 3. La nota 80 documenta le spese di viaggio al cantiere di Kraljevica e l’orario di lavoro. La nota 79 segnala che le fonti danno giorni diversi per l’assemblea.",
+            "en": "Minutes 9, pages 73–74, Državni arhiv u Rijeci, HR-DARI-200, box 3. Note 80 identifies the issues of fares to the Kraljevica shipyard and working hours. Note 79 records competing dates for the meeting.",
+            "sl": "Zapisnik št. 9, str. 73–74, Državni arhiv u Rijeci, HR-DARI-200, škatla 3. Opomba 80 pojasni spor o stroških prevoza v ladjedelnico v Kraljevici in delovnem času. Po opombi 79 se viri razhajajo glede dneva zborovanja."
+          },
+          "by": "Confederazione Operaia Fiume e suo Territorio · Ines Krota, Ive Zurak (ur.)",
+          "date": "1902-03 · 1981"
+        },
+        {
+          "title": "Urban Tissue Typology and Urban Typology (1868–1918); Special Cases: Zagreb and Rijeka",
+          "url": "https://hrcak.srce.hr/file/255237#page=14",
+          "detail": {
+            "it": "P. 212, fig. 6, e p. 214, fonti cartografiche 5–7. Per il progetto del 1871, Fiume térképe a pályaudvar és kikötő tervezetével, inciso dalla M. k. Államnyomda, Országos Széchényi Könyvtár, Budapest, ST 66 TM 487. La scheda 5 identifica la copia catastale del 1904.",
+            "en": "Page 212, fig. 6, and page 214, cartographic sources 5–7. The 1871 proposal, Fiume térképe a pályaudvar és kikötő tervezetével, was engraved by M. k. Államnyomda and is held by Országos Széchényi Könyvtár in Budapest, ST 66 TM 487. Entry 5 identifies the 1904 cadastral copy.",
+            "sl": "Str. 212, sl. 6, in str. 214, kartografski viri 5–7. Načrt iz leta 1871, Fiume térképe a pályaudvar és kikötő tervezetével, je izdelala M. k. Államnyomda. Hrani ga Országos Széchényi Könyvtár v Budimpešti, ST 66 TM 487. Vir 5 opredeli katastrsko kopijo iz leta 1904."
+          },
+          "by": "Éva Lovra · Prostor 24, 2 (52)",
+          "date": "2016"
+        },
+        {
+          "title": "Fiume város kataszteri térképének másolata az 1900. évi mérnöki helyszínelés szerint",
+          "url": "https://maps.hungaricana.hu/en/MOLTerkeptar/12591/",
+          "detail": {
+            "it": "MOL S 76 No. 340/1–16. Titolo, segnatura e collegamento della copia del 1904, basata sui rilievi del 1900, sono verificabili in Lovra, p. 214, voce 5. Il visualizzatore ha restituito HTTP 403. La descrizione si basa sul repertorio pubblicato da Lovra.",
+            "en": "MOL S 76 No. 340/1–16. Lovra, page 214, entry 5, supplies the title, reference and link for this 1904 copy of the 1900 survey. The viewer returned HTTP 403. The identification follows Lovra’s published inventory.",
+            "sl": "MOL S 76 No. 340/1–16. Naslov, signaturo in povezavo za kopijo iz leta 1904, izdelano po izmeri iz leta 1900, navaja Lovra na str. 214 pod št. 5. Pregledovalnik je vrnil HTTP 403. Opis temelji na njenem popisu."
+          },
+          "by": "Magyar Nemzeti Levéltár Országos Levéltára · Hungaricana",
+          "date": "1900 / 1904"
+        },
+        {
+          "title": "Hafen von Fiume",
+          "url": "https://sammlungenonline.albertina.at/objects/161608/hafen-von-fiume",
+          "detail": {
+            "it": "Fotografia stereoscopica all’albumina, FotoGLV2000/22253. Le due vedute affiancate mostrano le barche a vela in porto. La scheda offre il download e indica Gemeinfrei. Credito della collezione: ALBERTINA, Wien. Dauerleihgabe der Höheren Graphischen Bundes-Lehr- und Versuchsanstalt.",
+            "en": "Albumen stereograph, FotoGLV2000/22253. The paired views show sailing vessels in the harbour. The record offers a download and marks the work Gemeinfrei (public domain). Collection credit: ALBERTINA, Wien. Dauerleihgabe der Höheren Graphischen Bundes-Lehr- und Versuchsanstalt.",
+            "sl": "Stereoskopska albuminska fotografija, FotoGLV2000/22253. Vzporedni podobi prikazujeta jadrnice v pristanišču. Zapis omogoča prenos in navaja Gemeinfrei (javna domena). Navedba zbirke: ALBERTINA, Wien. Dauerleihgabe der Höheren Graphischen Bundes-Lehr- und Versuchsanstalt."
+          },
+          "by": "Josef Löwy · ALBERTINA, Wien",
+          "date": "ca. 1870"
+        },
+        {
+          "title": "Rijeka (Fiume). Prístav",
+          "url": "https://www.webumenia.sk/dielo/SVK:SNG.UP-DK_4823",
+          "by": "Neznámy autor · Slovenská národná galéria, Bratislava",
+          "date": "1890–1910",
+          "detail": {
+            "it": "Inv. UP-DK 4823, stereoscopia all’albumina. Sul cartoncino si legge in tedesco Fiume vom Hafen. Il nome dell’atelier sul retro è stato cancellato e la galleria registra l’autore come ignoto. La scheda slovacca permette il download e indica voľné dielo (pubblico dominio).",
+            "en": "Inv. UP-DK 4823, albumen stereograph. The mount bears the German inscription Fiume vom Hafen. The studio name on the back has been scratched out and the gallery records the photographer as unknown. The Slovak catalogue offers a download and marks the image voľné dielo (public domain).",
+            "sl": "Inv. UP-DK 4823, albuminska stereofotografija. Na kartonu je v nemščini natisnjeno Fiume vom Hafen. Ime ateljeja na hrbtni strani je spraskano, v galeriji vodijo avtorja kot neznanega. Slovaški zapis omogoča prenos in navaja voľné dielo (javna domena)."
+          }
+        }
+      ],
+      "people": []
+    },
+    {
+      "id": "un-ritratto-in-via-sant-andrea",
+      "placeId": "fiume",
+      "years": "1878–1896",
+      "title": {
+        "it": "Due sposi in via St. Andrea",
+        "en": "A wedding portrait on via St. Andrea",
+        "sl": "Mladoporočenca v ulici via St. Andrea"
+      },
+      "paragraphs": [
+        {
+          "it": "Sul davanti di un cartoncino di 10 × 15 centimetri due giovani portano fiori appuntati agli abiti. Lui guarda nell’obiettivo, lei guarda appena di lato. Sul retro il fotografo ha fatto stampare il proprio nome, Carposio, la città, Fiume, e l’indirizzo dell’atelier in via St. Andrea. Per sapere chi sono gli sposi bisogna seguire la fotografia fino alla famiglia che l’ha conservata nel Goriziano sloveno.",
+          "en": "On the front of a 10 × 15 centimetre card a couple wear flowers pinned to their clothes. He looks at the camera, she looks slightly to one side. The reverse bears the photographer’s name, Carposio, the city name, Fiume, and the address of his studio on via St. Andrea. To put names to the faces, one must follow the card to the family that kept it in the Goriška region of present-day Slovenia.",
+          "sl": "Na sprednji strani kartona velikosti 10 × 15 centimetrov sta ženska in moški s pripetim cvetjem. On gleda v objektiv, ona nekoliko vstran. Na hrbtni strani so natisnjeni ime fotografa Carposio, ime mesta Fiume in naslov ateljeja v ulici via St. Andrea. Imeni portretirancev je ohranila družina na Goriškem, pri kateri je ostala fotografija."
+        },
+        {
+          "it": "Lidija Tavčar li identifica come Katarina Stefanović e Jožef Šavor e data il ritratto al 1895–1896 circa. Le sue fonti sono anche la nuora e due nipoti della coppia. Katarina era arrivata a Fiume per aiutare dei parenti nei lavori di casa. Jožef lasciava il villaggio di Vogrsko, nel Goriziano, per lavorare in città come giardiniere stagionale. Si conobbero a Fiume. Nel loro caso il lavoro che portava verso il porto si svolgeva in una casa e nei giardini.",
+          "en": "Lidija Tavčar identifies the sitters as Katarina Stefanović and Jožef Šavor and dates the portrait to about 1895–1896. Her sources include the couple’s daughter-in-law and two granddaughters. Katarina had come to Fiume to help relatives with housework. Jožef came from the village of Vogrsko in the Goriška region for seasonal work as a gardener. They met in Fiume. The port city drew one of them into a household and the other into its gardens.",
+          "sl": "Lidija Tavčar je s pomočjo snahe in dveh vnukinj prepoznala Katarino Stefanović in Jožefa Šavorja. Njun poročni portret je datirala približno v leti 1895–1896. Katarina je prišla na Reko pomagat sorodnikom v gospodinjstvu. Jožef je domače Vogrsko na Goriškem sezonsko zapuščal zaradi vrtnarskega dela v mestu. Na Reki sta se spoznala. Oba je v pristaniško mesto pripeljalo delo, njo v hišo, njega na vrtove."
+        },
+        {
+          "it": "Anche fuori dall’atelier si incontravano le fotografie di Ilario Carposio. Il 7 giugno 1890 riprese la torre civica durante il restauro. Le impalcature ne coprono la facciata e ai piedi della torre si distinguono diverse persone. Altre vedute raggiunsero chi comprava una cartolina. Confrontando le immagini, Ivan Bogavčić e Iva Salopek Bogavčić hanno riconosciuto fotografie di Carposio come modelli per almeno sette soggetti della serie di cartoline fiumane in vendita nel settembre 1889.",
+          "en": "People encountered Ilario Carposio’s work beyond the studio. On 7 June 1890 he photographed the City Tower under repair. Scaffolding covers the façade and a group of people stands at the foot of the tower. Other views travelled on postcards. Comparing the images, Ivan Bogavčić and Iva Salopek Bogavčić identified Carposio photographs as the source for at least seven designs in the Fiume postcard series on sale in September 1889.",
+          "sl": "Carposieve fotografije so krožile tudi zunaj ateljeja. Dne 7. junija 1890 je posnel mestni stolp med obnovo. Na pročelju so gradbeni odri, ob vznožju stojijo ljudje. Druge podobe mesta so prišle v roke kupcem razglednic. Ivan Bogavčić in Iva Salopek Bogavčić sta s primerjavo prepoznala Carposieve fotografske predloge za vsaj sedem motivov na reških razglednicah, ki so jih prodajali septembra 1889."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Telo (v podobo) ujeto",
+          "url": "https://journals.uni-lj.si/arshumanitas/article/download/279/191#page=3",
+          "detail": {
+            "it": "Pp. 142–145, fig. 1 a p. 143 e nota 1. L’autrice identifica Katarina Stefanović e Jožef Šavor attraverso i ricordi della nuora Angela Šavor e delle nipoti Zorka Tavčar e Margarita Vanrechem. Registra due versioni del luogo natale di Katarina. Fotografia di Ilario Carposio, collezione familiare privata, Goriziano sloveno. La didascalia non indica una licenza di riuso per questa immagine.",
+            "en": "Pages 142–145, fig. 1 on page 143 and note 1. Tavčar identifies Katarina Stefanović and Jožef Šavor through the memories of their daughter-in-law Angela Šavor and granddaughters Zorka Tavčar and Margarita Vanrechem. She records two versions of Katarina’s birthplace. Photograph by Ilario Carposio, private family collection in the Goriška region. The caption gives no separate reuse licence for the photograph.",
+            "sl": "Str. 142–145, sl. 1 na str. 143 in op. 1. Lidija Tavčar prepozna Katarino Stefanović in Jožefa Šavorja s pomočjo pričevanj snahe Angele Šavor ter vnukinj Zorke Tavčar in Margarite Vanrechem. Zapiše dve različici Katarininega rojstnega kraja. Fotografija Ilaria Carposia, zasebna družinska zbirka na Goriškem. Ob sliki ni navedena licenca za njeno nadaljnjo uporabo."
+          },
+          "by": "Lidija Tavčar · Ars & Humanitas 2 (2)",
+          "date": "2008"
+        },
+        {
+          "title": "Telo (v podobo) ujeto, sl. 3",
+          "url": "https://journals.uni-lj.si/arshumanitas/article/download/279/191#page=11",
+          "detail": {
+            "it": "Pp. 150–151, fig. 3. Riproduzione pubblica del verso del ritratto di nozze. Il cartoncino reca il nome dello studio, Fiume, via St. Andrea e le medaglie. Originale nella collezione privata della famiglia, indicata come zasebna last. La figura non ha una propria licenza di riuso dichiarata.",
+            "en": "Pages 150–151, fig. 3. Public reproduction of the back of the wedding portrait. The mount carries the studio name, Fiume, its address on via St. Andrea and medals. The original is in the family collection, described as zasebna last (private property). No separate reuse licence is stated for the figure.",
+            "sl": "Str. 150–151, sl. 3. Javno objavljena hrbtna stran poročnega portreta. Na kartonu so ime ateljeja, Fiume, naslov v ulici via St. Andrea in medalje. Izvirnik je označen kot zasebna last družine. Za sliko ni posebej navedena licenca za ponovno uporabo."
+          },
+          "by": "Ilario Carposio · Lidija Tavčar · Ars & Humanitas 2 (2)",
+          "date": "1895–1896 / 2008"
+        },
+        {
+          "title": "Obnova Gradskog tornja",
+          "url": "https://digitalni.ppmhp.hr/?pr=i&id=16084",
+          "detail": {
+            "it": "Zbirka fotografija, inv. PPMHP 101177/1. Il museo identifica il restauro della torre civica e data la fotografia al 7 giugno 1890. La scheda indica Javno dobro (Public Domain Mark 1.0). Per riprodurla, citare istituzione, raccolta, autore, inventario e stato dei diritti, come specificano le condizioni del museo.",
+            "en": "Zbirka fotografija, inv. PPMHP 101177/1. The museum identifies the restoration of the City Tower and dates the photograph to 7 June 1890. The entry reads Javno dobro (Public Domain Mark 1.0). Reproductions should credit the institution, collection, photographer, inventory number and rights status under the museum’s terms.",
+            "sl": "Zbirka fotografija, inv. PPMHP 101177/1. Muzej prikazano obnovo mestnega stolpa datira na 7. junij 1890. Zapis navaja Javno dobro (Public Domain Mark 1.0). Ob ponovni objavi je treba po pogojih muzeja navesti ustanovo, zbirko, avtorja, inventarno številko in status pravic."
+          },
+          "by": "Ilario Carposio · Pomorski i povijesni muzej Hrvatskog primorja Rijeka",
+          "date": "1890-06-07"
+        },
+        {
+          "title": "Uvjeti korištenja digitalnih presnimki muzejske građe stranice Digitalni fundus",
+          "url": "https://digitalni.ppmhp.hr/?ct=&key=terms-of-use",
+          "detail": {
+            "it": "Condizioni di riuso del Digitalni fundus, punti 2–3. Spiegano la dicitura Javno dobro, il credito richiesto e la consegna al museo di una copia della pubblicazione che utilizza le riproduzioni.",
+            "en": "Digitalni fundus terms of use, sections 2–3. These explain the Javno dobro mark, the required credit and the requirement to supply the museum with a copy of a publication using its reproductions.",
+            "sl": "Pogoji uporabe zbirke Digitalni fundus, točki 2–3. Pojasnjujejo oznako Javno dobro, zahtevano navedbo vira in oddajo izvoda publikacije muzeju ob objavi reprodukcij."
+          },
+          "by": "Pomorski i povijesni muzej Hrvatskog primorja Rijeka",
+          "date": "s.d."
+        },
+        {
+          "title": "The First Croatian Series of Postcards of Rijeka and Surroundings Issued Between 1889 and 1891",
+          "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-CY4YDDV4",
+          "detail": {
+            "it": "P. 46 per l’attribuzione fotografica di almeno sette motivi della serie del 1889 a Carposio. A p. 52 gli autori descrivono la vendita in lotti da cento e il prezzo della singola cartolina, citando La Bilancia del 13 settembre 1889, p. 2.",
+            "en": "Page 46 attributes the photographic sources of at least seven motifs in the 1889 series to Carposio. On page 52 the authors describe sales in packs of a hundred and give the retail price, citing La Bilancia, 13 September 1889, page 2.",
+            "sl": "Str. 46 za pripis vsaj sedmih motivov iz serije razglednic iz leta 1889 Carposievim fotografijam. Na str. 52 avtorja opišeta prodajo svežnjev po sto kosov in ceno posamezne razglednice. Sklicujeta se na časnik La Bilancia z dne 13. septembra 1889, str. 2."
+          },
+          "by": "Ivan Bogavčić, Iva Salopek Bogavčić · Acta Histriae 31 (1)",
+          "date": "2023"
+        },
+        {
+          "title": "Carposio, Ilario",
+          "url": "https://beniculturali.comune.trieste.it/autore/?s_id=93641",
+          "detail": {
+            "it": "Scheda autore 93641, sezioni Dati anagrafici e Biografia. Documenta il nome Ilarione, l’acquisto dell’atelier di Giuseppe Luzzatto nel 1878, i premi, gli annunci sul Piccolo per fotografi e ritoccatori e il passaggio al figlio Renato.",
+            "en": "Author record 93641, Dati anagrafici and Biografia. The entry documents the registered name Ilarione, the purchase of Giuseppe Luzzatto’s studio in 1878, awards, adverts for photographers and retouchers in Il Piccolo, and succession by his son Renato.",
+            "sl": "Zapis o avtorju št. 93641, razdelka Dati anagrafici in Biografia. Navaja uradno ime Ilarione, nakup ateljeja Giuseppeja Luzzatta leta 1878, priznanja, oglase za fotografe in retušerje v časniku Il Piccolo ter prevzem ateljeja po sinu Renatu."
+          },
+          "by": "Musei Civici del Comune di Trieste",
+          "date": "1852–1921"
+        }
+      ],
+      "people": [
+        "katarina-stefanovic-savor",
+        "ilario-carposio"
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "katarina-stefanovic-savor",
+      "name": "Katarina Stefanović (Šavor)",
+      "placeId": "fiume",
+      "otherPlaceIds": [],
+      "era": "impero",
+      "when": "1895–1896",
+      "title": {
+        "it": "Katarina Stefanović, dal lavoro in casa al ritratto di nozze",
+        "en": "Katarina Stefanović, from household work to a wedding portrait",
+        "sl": "Katarina Stefanović, od gospodinjskega dela do poročnega portreta"
+      },
+      "intro": {
+        "it": "Nata nel 1877, Katarina arrivò a Fiume su invito di parenti che avevano bisogno di aiuto in casa. Qui conobbe Jožef Šavor, un giardiniere stagionale. Un ritratto di Ilario Carposio li mostra insieme intorno al 1895–1896.",
+        "en": "Born in 1877, Katarina went to Fiume at the invitation of relatives who needed help at home. In the city she met Jožef Šavor, a seasonal gardener. A portrait by Ilario Carposio shows them together around 1895–1896.",
+        "sl": "Katarina se je rodila leta 1877. Na Reko so jo povabili sorodniki, ki so potrebovali pomoč v gospodinjstvu. Tam je spoznala sezonskega vrtnarja Jožefa Šavorja. Skupaj ju vidimo na portretu Ilaria Carposia iz let 1895–1896."
+      },
+      "headings": [
+        {
+          "it": "Una famiglia, due luoghi di nascita ricordati",
+          "en": "Two memories of a birthplace",
+          "sl": "Dve pričevanji o rojstnem kraju"
+        },
+        {
+          "it": "La fotografia torna nel Goriziano",
+          "en": "A photograph kept in the Goriška region",
+          "sl": "Fotografija na Goriškem"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "La storia è giunta a Lidija Tavčar attraverso tre donne della famiglia. Una versione colloca la nascita di Katarina in Ciceria (Čičarija), un’altra sull’isola di Veglia (Krk). Il luogo preciso resta aperto. Le testimonianze permettono invece di seguire Jožef, nato nel 1865, dal suo paese di Vogrsko ai giardini di Fiume e di collocare in città il loro incontro.",
+          "en": "Lidija Tavčar gathered accounts from three women in the family. One placed Katarina’s birth in Čičarija, another on the island of Krk. Her birthplace remains uncertain. The accounts trace Jožef, born in 1865, from Vogrsko to gardening work in Fiume and place the couple’s first meeting in the city.",
+          "sl": "Lidija Tavčar je zbrala pripovedi treh žensk iz družine. Po enem pričevanju se je Katarina rodila v Čičariji, po drugem na otoku Krku. Njen rojstni kraj tako ostaja odprto vprašanje. Jožef je bil rojen leta 1865 in je prihajal z Vogrskega. Pripovedi ga povezujejo z vrtnarskim delom na Reki, kjer sta se s Katarino spoznala."
+        },
+        {
+          "it": "Dopo il matrimonio la coppia andò a vivere in una fattoria a Vogrsko. Katarina vi imparò il dialetto sloveno del paese. Nella storia tramandata in famiglia il primo figlio nacque nel 1900. Furono la nuora Angela Šavor e le nipoti Zorka Tavčar e Margarita Vanrechem a dare alla studiosa i ricordi che accompagnano il cartoncino.",
+          "en": "After their marriage the couple settled on a farm in Vogrsko, where Katarina learned the local Slovene dialect. Family tradition dates their first child’s birth to 1900. Their daughter-in-law Angela Šavor and granddaughters Zorka Tavčar and Margarita Vanrechem passed on the memories that give the portrait its family history.",
+          "sl": "Po poroki sta se naselila na kmetiji na Vogrskem. Katarina se je tam sčasoma naučila vogrinskega narečja. Po družinskem izročilu se je prvorojenec rodil leta 1900. Pričevanja, ki portret povezujejo z njunim življenjem, so Tavčarjevi posredovale snaha Angela Šavor ter vnukinji Zorka Tavčar in Margarita Vanrechem."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Il ritratto di nozze, intorno al 1895–1896",
+          "en": "The wedding portrait, about 1895–1896",
+          "sl": "Poročni portret, okrog 1895–1896"
+        },
+        "body": {
+          "it": "Ilario Carposio, stampa su cartoncino, 10 × 15 cm, collezione familiare privata nel Goriziano. Tavčar riproduce il recto a p. 143, fig. 1, e il verso a p. 151, fig. 3. La data proposta si basa sulla storia familiare, sulla moda delle maniche della sposa e sull’indirizzo stampato sul retro.",
+          "en": "Ilario Carposio, mounted photograph, 10 × 15 cm, private family collection in the Goriška region. Tavčar reproduces the front on page 143, fig. 1, and the back on page 151, fig. 3. Her dating draws on family memories, the fashion for the bride’s sleeves and the studio address on the reverse.",
+          "sl": "Ilario Carposio, fotografija na kartonu, 10 × 15 cm, zasebna družinska zbirka na Goriškem. Sprednja stran je objavljena pri Tavčarjevi na str. 143, sl. 1, hrbtna na str. 151, sl. 3. Avtorica datacijo opira na družinsko izročilo, takrat modni kroj nevestinih rokavov in naslov ateljeja na hrbtni strani."
+        },
+        "sourceUrl": "https://journals.uni-lj.si/arshumanitas/article/download/279/191#page=3"
+      },
+      "sources": [
+        {
+          "title": "Telo (v podobo) ujeto",
+          "url": "https://journals.uni-lj.si/arshumanitas/article/download/279/191#page=3",
+          "detail": {
+            "it": "Pp. 142–145, fig. 1 a p. 143 e nota 1. L’autrice identifica Katarina Stefanović e Jožef Šavor attraverso i ricordi della nuora Angela Šavor e delle nipoti Zorka Tavčar e Margarita Vanrechem. Registra due versioni del luogo natale di Katarina. Fotografia di Ilario Carposio, collezione familiare privata, Goriziano sloveno. La didascalia non indica una licenza di riuso per questa immagine.",
+            "en": "Pages 142–145, fig. 1 on page 143 and note 1. Tavčar identifies Katarina Stefanović and Jožef Šavor through the memories of their daughter-in-law Angela Šavor and granddaughters Zorka Tavčar and Margarita Vanrechem. She records two versions of Katarina’s birthplace. Photograph by Ilario Carposio, private family collection in the Goriška region. The caption gives no separate reuse licence for the photograph.",
+            "sl": "Str. 142–145, sl. 1 na str. 143 in op. 1. Lidija Tavčar prepozna Katarino Stefanović in Jožefa Šavorja s pomočjo pričevanj snahe Angele Šavor ter vnukinj Zorke Tavčar in Margarite Vanrechem. Zapiše dve različici Katarininega rojstnega kraja. Fotografija Ilaria Carposia, zasebna družinska zbirka na Goriškem. Ob sliki ni navedena licenca za njeno nadaljnjo uporabo."
+          },
+          "by": "Lidija Tavčar · Ars & Humanitas 2 (2)",
+          "date": "2008"
+        },
+        {
+          "title": "Telo (v podobo) ujeto, sl. 3",
+          "url": "https://journals.uni-lj.si/arshumanitas/article/download/279/191#page=11",
+          "detail": {
+            "it": "Pp. 150–151, fig. 3. Riproduzione pubblica del verso del ritratto di nozze. Il cartoncino reca il nome dello studio, Fiume, via St. Andrea e le medaglie. Originale nella collezione privata della famiglia, indicata come zasebna last. La figura non ha una propria licenza di riuso dichiarata.",
+            "en": "Pages 150–151, fig. 3. Public reproduction of the back of the wedding portrait. The mount carries the studio name, Fiume, its address on via St. Andrea and medals. The original is in the family collection, described as zasebna last (private property). No separate reuse licence is stated for the figure.",
+            "sl": "Str. 150–151, sl. 3. Javno objavljena hrbtna stran poročnega portreta. Na kartonu so ime ateljeja, Fiume, naslov v ulici via St. Andrea in medalje. Izvirnik je označen kot zasebna last družine. Za sliko ni posebej navedena licenca za ponovno uporabo."
+          },
+          "by": "Ilario Carposio · Lidija Tavčar · Ars & Humanitas 2 (2)",
+          "date": "1895–1896 / 2008"
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://journals.uni-lj.si/arshumanitas/article/download/279/191#page=3"
+        ],
+        [
+          "https://journals.uni-lj.si/arshumanitas/article/download/279/191#page=3",
+          "https://journals.uni-lj.si/arshumanitas/article/download/279/191#page=11"
+        ]
+      ]
+    },
+    {
+      "id": "ilario-carposio",
+      "name": "Ilario Carposio",
+      "placeId": "fiume",
+      "otherPlaceIds": [],
+      "era": "impero",
+      "when": "1852–1921",
+      "title": {
+        "it": "Ilario Carposio, il fotografo e il suo laboratorio",
+        "en": "Ilario Carposio and the work of a photographic studio",
+        "sl": "Ilario Carposio, fotograf in njegov atelje"
+      },
+      "intro": {
+        "it": "Nato a Trento nel 1852 e registrato all’anagrafe come Ilarione, Carposio lavorò a Fiume con il nome di Ilario. Nel suo atelier si facevano ritratti di famiglia. Le sue vedute di Fiume circolarono anche sotto forma di cartoline.",
+        "en": "Carposio was born in Trento in 1852 and registered as Ilarione. He worked in Fiume under the name Ilario. Families visited his studio for portraits, and his photographs of the town also reached buyers as postcard designs.",
+        "sl": "Carposio se je leta 1852 v Trentu rodil kot Ilarione. Na Reki je delal pod imenom Ilario. V atelje so prihajale družine po portrete, njegove podobe mesta pa so ljudje spoznavali tudi na razglednicah."
+      },
+      "headings": [
+        {
+          "it": "Un mestiere con più mani",
+          "en": "The people behind a studio portrait",
+          "sl": "Več poklicev v enem ateljeju"
+        },
+        {
+          "it": "Una veduta in vendita",
+          "en": "A city view for sale",
+          "sl": "Mestna veduta na prodaj"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Nel 1878 acquistò lo studio di Giuseppe Luzzatto a Dolac. Per trovare fotografi e ritoccatori pubblicava annunci sul quotidiano triestino Il Piccolo. Sul cartoncino degli sposi si legge il nome del titolare. Gli annunci fanno emergere anche chi lavorava sulle immagini dopo lo scatto. Quando Ilario morì a Fiume nel 1921, gli subentrò il figlio Renato.",
+          "en": "In 1878 he bought Giuseppe Luzzatto’s studio in Dolac. He advertised for photographers and retouchers in Trieste’s Il Piccolo. The wedding portrait bears the proprietor’s name. The adverts bring into view the people who worked on photographs after the exposure. When Ilario died in Fiume in 1921, his son Renato took over.",
+          "sl": "Leta 1878 je na Dolcu kupil atelje Giuseppeja Luzzatta. Fotografe in retušerje je iskal z oglasi v tržaškem časniku Il Piccolo. Na poročnem portretu je natisnjeno lastnikovo ime. Oglasi razkrivajo tudi delo tistih, ki so podobe obdelovali po fotografiranju. Ko je Ilario leta 1921 na Reki umrl, je atelje prevzel sin Renato."
+        },
+        {
+          "it": "Almeno sette soggetti di una serie di cartoline venduta nel 1889 derivano da sue fotografie. Il prezzo al dettaglio di una cartolina era di due kreuzer, ai quali andava aggiunta l’affrancatura. Lo sappiamo dall’annuncio della Bilancia del 13 settembre, citato nello studio di Ivan Bogavčić e Iva Salopek Bogavčić. Una veduta poteva così uscire dall’atelier, passare da una tipografia e mettersi in viaggio per posta.",
+          "en": "At least seven designs in a postcard series sold in 1889 were based on his photographs. A single card retailed at two kreuzer, plus postage. The price comes from a notice in La Bilancia on 13 September, cited by Ivan Bogavčić and Iva Salopek Bogavčić. From the photographer’s studio a city view could pass through a print shop and travel in the post.",
+          "sl": "Vsaj sedem motivov v seriji razglednic iz leta 1889 je nastalo po njegovih fotografijah. Posamična razglednica je stala dva krajcarja, poštnino je bilo treba prišteti. Ceno navajata Ivan Bogavčić in Iva Salopek Bogavčić po obvestilu, objavljenem 13. septembra v časniku La Bilancia. Tako je mestna veduta iz ateljeja prek tiskarne prišla do pošiljatelja razglednice."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "La torre civica durante i lavori",
+          "en": "The City Tower under repair",
+          "sl": "Mestni stolp med obnovo"
+        },
+        "body": {
+          "it": "Il museo di Fiume conserva Obnova Gradskog tornja, fotografia del 7 giugno 1890. Si vedono le impalcature e le persone ai piedi della torre. In basso si legge la parola italiana RICORDO. Pomorski i povijesni muzej Hrvatskog primorja Rijeka, Zbirka fotografija, PPMHP 101177/1. La scheda indica Javno dobro (PDM 1.0).",
+          "en": "The Rijeka museum holds Carposio’s Obnova Gradskog tornja, dated 7 June 1890. The print shows scaffolding and people at the foot of the tower. The Italian word RICORDO appears below. Pomorski i povijesni muzej Hrvatskog primorja Rijeka, Zbirka fotografija, PPMHP 101177/1. The item is marked Javno dobro (PDM 1.0).",
+          "sl": "Reški muzej hrani Carposievo fotografijo Obnova Gradskog tornja z dne 7. junija 1890. Na njej so gradbeni odri, ljudje ob vznožju stolpa in spodaj italijanska beseda RICORDO. Pomorski i povijesni muzej Hrvatskog primorja Rijeka, Zbirka fotografija, PPMHP 101177/1. Oznaka pravic je Javno dobro (PDM 1.0)."
+        },
+        "sourceUrl": "https://digitalni.ppmhp.hr/?pr=i&id=16084"
+      },
+      "sources": [
+        {
+          "title": "Carposio, Ilario",
+          "url": "https://beniculturali.comune.trieste.it/autore/?s_id=93641",
+          "detail": {
+            "it": "Scheda autore 93641, sezioni Dati anagrafici e Biografia. Documenta il nome Ilarione, l’acquisto dell’atelier di Giuseppe Luzzatto nel 1878, i premi, gli annunci sul Piccolo per fotografi e ritoccatori e il passaggio al figlio Renato.",
+            "en": "Author record 93641, Dati anagrafici and Biografia. The entry documents the registered name Ilarione, the purchase of Giuseppe Luzzatto’s studio in 1878, awards, adverts for photographers and retouchers in Il Piccolo, and succession by his son Renato.",
+            "sl": "Zapis o avtorju št. 93641, razdelka Dati anagrafici in Biografia. Navaja uradno ime Ilarione, nakup ateljeja Giuseppeja Luzzatta leta 1878, priznanja, oglase za fotografe in retušerje v časniku Il Piccolo ter prevzem ateljeja po sinu Renatu."
+          },
+          "by": "Musei Civici del Comune di Trieste",
+          "date": "1852–1921"
+        },
+        {
+          "title": "Obnova Gradskog tornja",
+          "url": "https://digitalni.ppmhp.hr/?pr=i&id=16084",
+          "detail": {
+            "it": "Zbirka fotografija, inv. PPMHP 101177/1. Il museo identifica il restauro della torre civica e data la fotografia al 7 giugno 1890. La scheda indica Javno dobro (Public Domain Mark 1.0). Per riprodurla, citare istituzione, raccolta, autore, inventario e stato dei diritti, come specificano le condizioni del museo.",
+            "en": "Zbirka fotografija, inv. PPMHP 101177/1. The museum identifies the restoration of the City Tower and dates the photograph to 7 June 1890. The entry reads Javno dobro (Public Domain Mark 1.0). Reproductions should credit the institution, collection, photographer, inventory number and rights status under the museum’s terms.",
+            "sl": "Zbirka fotografija, inv. PPMHP 101177/1. Muzej prikazano obnovo mestnega stolpa datira na 7. junij 1890. Zapis navaja Javno dobro (Public Domain Mark 1.0). Ob ponovni objavi je treba po pogojih muzeja navesti ustanovo, zbirko, avtorja, inventarno številko in status pravic."
+          },
+          "by": "Ilario Carposio · Pomorski i povijesni muzej Hrvatskog primorja Rijeka",
+          "date": "1890-06-07"
+        },
+        {
+          "title": "Uvjeti korištenja digitalnih presnimki muzejske građe stranice Digitalni fundus",
+          "url": "https://digitalni.ppmhp.hr/?ct=&key=terms-of-use",
+          "detail": {
+            "it": "Condizioni di riuso del Digitalni fundus, punti 2–3. Spiegano la dicitura Javno dobro, il credito richiesto e la consegna al museo di una copia della pubblicazione che utilizza le riproduzioni.",
+            "en": "Digitalni fundus terms of use, sections 2–3. These explain the Javno dobro mark, the required credit and the requirement to supply the museum with a copy of a publication using its reproductions.",
+            "sl": "Pogoji uporabe zbirke Digitalni fundus, točki 2–3. Pojasnjujejo oznako Javno dobro, zahtevano navedbo vira in oddajo izvoda publikacije muzeju ob objavi reprodukcij."
+          },
+          "by": "Pomorski i povijesni muzej Hrvatskog primorja Rijeka",
+          "date": "s.d."
+        },
+        {
+          "title": "The First Croatian Series of Postcards of Rijeka and Surroundings Issued Between 1889 and 1891",
+          "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-CY4YDDV4",
+          "detail": {
+            "it": "P. 46 per l’attribuzione fotografica di almeno sette motivi della serie del 1889 a Carposio. A p. 52 gli autori descrivono la vendita in lotti da cento e il prezzo della singola cartolina, citando La Bilancia del 13 settembre 1889, p. 2.",
+            "en": "Page 46 attributes the photographic sources of at least seven motifs in the 1889 series to Carposio. On page 52 the authors describe sales in packs of a hundred and give the retail price, citing La Bilancia, 13 September 1889, page 2.",
+            "sl": "Str. 46 za pripis vsaj sedmih motivov iz serije razglednic iz leta 1889 Carposievim fotografijam. Na str. 52 avtorja opišeta prodajo svežnjev po sto kosov in ceno posamezne razglednice. Sklicujeta se na časnik La Bilancia z dne 13. septembra 1889, str. 2."
+          },
+          "by": "Ivan Bogavčić, Iva Salopek Bogavčić · Acta Histriae 31 (1)",
+          "date": "2023"
+        },
+        {
+          "title": "Telo (v podobo) ujeto, sl. 3",
+          "url": "https://journals.uni-lj.si/arshumanitas/article/download/279/191#page=11",
+          "detail": {
+            "it": "Pp. 150–151, fig. 3. Riproduzione pubblica del verso del ritratto di nozze. Il cartoncino reca il nome dello studio, Fiume, via St. Andrea e le medaglie. Originale nella collezione privata della famiglia, indicata come zasebna last. La figura non ha una propria licenza di riuso dichiarata.",
+            "en": "Pages 150–151, fig. 3. Public reproduction of the back of the wedding portrait. The mount carries the studio name, Fiume, its address on via St. Andrea and medals. The original is in the family collection, described as zasebna last (private property). No separate reuse licence is stated for the figure.",
+            "sl": "Str. 150–151, sl. 3. Javno objavljena hrbtna stran poročnega portreta. Na kartonu so ime ateljeja, Fiume, naslov v ulici via St. Andrea in medalje. Izvirnik je označen kot zasebna last družine. Za sliko ni posebej navedena licenca za ponovno uporabo."
+          },
+          "by": "Ilario Carposio · Lidija Tavčar · Ars & Humanitas 2 (2)",
+          "date": "1895–1896 / 2008"
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://beniculturali.comune.trieste.it/autore/?s_id=93641",
+          "https://journals.uni-lj.si/arshumanitas/article/download/279/191#page=11"
+        ],
+        [
+          "https://digitalni.ppmhp.hr/?pr=i&id=16084",
+          "https://digitalni.ppmhp.hr/?ct=&key=terms-of-use",
+          "https://www.dlib.si/details/URN:NBN:SI:DOC-CY4YDDV4"
+        ]
+      ]
+    }
+  ]
+}

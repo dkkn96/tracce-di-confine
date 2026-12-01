@@ -284,38 +284,6 @@ const furtherSources = {
     "url": "https://www.24ur.com/novice/slovenija/rojstvo-nekega-mesta-ce-sem-zelela-kupiti-metlo-sem-ponjo-morala-v-staro-gorico.html",
     "link": "Leggi la versione pubblicata da 24ur"
   },
-  "pontani": {
-    "title": "Simone Assemani da Vienna a Trieste (1782–1783)",
-    "by": "Anna Pontani, Università degli Studi di Padova",
-    "date": "2015, atti del convegno di Trieste del settembre 2014",
-    "origin": "In 4th Simone Assemani Symposium, EUT Edizioni Università di Trieste, pp. 1–15. L’edizione trascrive la lettera n. 121 dal Fondo Garampi, volume 273. La domanda di lavoro è discussa a p. 5.",
-    "url": "https://www.openstarts.units.it/server/api/core/bitstreams/6b600887-d86c-4958-803c-9e61b0a59707/content#page=5",
-    "link": "Leggi la trascrizione e il commento della lettera 121"
-  },
-  "assemani-treccani": {
-    "title": "Assemani, Simone",
-    "by": "Giorgio Levi della Vida",
-    "date": "1962; Dizionario Biografico degli Italiani, vol. 4",
-    "origin": "Istituto della Enciclopedia Italiana Treccani. Voce biografica su Assemani, il suo ministero, gli studi e gli anni di insegnamento a Padova.",
-    "url": "https://www.treccani.it/enciclopedia/simone-assemani_(Dizionario-Biografico)/",
-    "link": "Leggi la biografia nel Dizionario Biografico degli Italiani"
-  },
-  "assemani-oebl": {
-    "title": "Assemani, Simone (1752–1821)",
-    "by": "Österreichisches Biographisches Lexikon",
-    "date": "Voce pubblicata nel 1954; edizione digitale",
-    "origin": "Österreichische Akademie der Wissenschaften, Austrian Centre for Digital Humanities and Cultural Heritage. La voce indica Tripoli e il 20 febbraio 1752, in divergenza dalla voce Treccani.",
-    "url": "https://www.biographien.ac.at/oebl/oebl_A/Assemani_Simone_1752_1821.xml",
-    "link": "Leggi la voce dell’Österreichisches Biographisches Lexikon"
-  },
-  "assemani-frontespizio": {
-    "title": "Globus caelestis Cufico-Arabicus Veliterni musei Borgiani",
-    "by": "Simone Assemani. Riproduzione digitale della Biblioteca Europea di Informazione e Cultura",
-    "date": "Padova, 1790",
-    "origin": "Frontespizio dell’opera sul globo celeste del Museo Borgiano, Padova, 1790. BEIC 3888614. Riproduzione in pubblico dominio.",
-    "url": "https://commons.wikimedia.org/wiki/File:Assemani,_Simone_%E2%80%93_Globus_caelestis_Cufico-Arabicus_Veliterni_musei_Borgiani,_1790_%E2%80%93_BEIC_3888614.jpg",
-    "link": "Apri il frontespizio digitale e le condizioni di riuso"
-  },
   "arena-di-pola-1949-11-16": {
     "title": "L’assassinio di Zara visto dall’alto di un campanile. Puntata: Natale e Capodanno tra freddo e fiamme",
     "by": "Giovanni Lovrovich, L’Arena di Pola",
@@ -385,21 +353,6 @@ const furtherImages = {
       "url": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
   },
-  "assemaniTitle": {
-    "title": "Il globo celeste studiato da Simone Assemani",
-    "src": "assets/assemani-globo-1790.webp",
-    "width": 1175,
-    "height": 1609,
-    "sourceId": "assemani-frontespizio",
-    "alt": "Frontespizio in latino. Al centro si legge il titolo Globus caelestis Cufico-Arabicus e più sotto il nome di Assemani.",
-    "caption": "Padova, 1790. È il frontespizio del libro di Assemani sul globo celeste del Museo Borgiano. Uscì sette anni dopo la lettera sui mercanti di Trieste.",
-    "credit": "Simone Assemani · Biblioteca Europea di Informazione e Cultura, BEIC 3888614 · Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Assemani,_Simone_%E2%80%93_Globus_caelestis_Cufico-Arabicus_Veliterni_musei_Borgiani,_1790_%E2%80%93_BEIC_3888614.jpg",
-    "license": {
-      "label": "Pubblico dominio (PDM 1.0)",
-      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
-    }
-  },
   "robustiPage1": {
     "title": "La lettera di Pino a Laura, pagina 1",
     "src": "assets/robusti-trascrizione-1.webp",
@@ -443,7 +396,7 @@ Object.assign(people, {
     "placeId": "pola",
     "eraId": "esodo",
     "headline": "Dal pontile di Vergarolla al mercato di San Lorenzo",
-    "teaser": "Il 18 agosto 1946 Claudio Bronzin aveva undici anni. Pescava con la cugina Marisa sul pontile di Vergarolla quando l’esplosione lo fece correre in cerca dei genitori. Sei mesi dopo lasciò Pola con loro e con il fratellino Fulvio.",
+    "teaser": "Il 18 agosto 1946 Claudio Bronzin aveva undici anni. Pescava con la cugina Marisa sul pontile di Vergarolla quando l’esplosione lo fece correre in cerca dei genitori. Più tardi lasciò Pola con la famiglia. A Firenze conservò un album di scuola che lo riportava alla città dell’infanzia.",
     "sections": [
       {
         "title": "Una domenica con la famiglia",
@@ -463,9 +416,10 @@ Object.assign(people, {
       },
       {
         "title": "Un indirizzo per i mobili",
-        "text": "Bronzin ricordava il nome della motonave su cui lasciò la sua città, la Pola. Nell’intervista ad Avvenire la partenza è datata al 12 febbraio 1947. La famiglia sbarcò a Trieste e proseguì in treno con il piccolo Fulvio. Anni dopo Claudio spiegò a La Nazione perché finirono a Firenze. Il ferroviere che doveva spedire i mobili chiese una destinazione. Bruno desiderava andare il più lontano possibile dal confine. Fu il ferroviere, nel racconto di Claudio, a scrivere Firenze sul modulo.",
+        "text": "Nell’intervista ad Avvenire la giornalista Lucia Bellaspiga colloca la partenza sulla motonave Pola il 12 febbraio 1947. Nel verbale di Cascina, invece, Claudio dice di essere partito il 14 agosto. La famiglia sbarcò a Trieste e proseguì in treno con il piccolo Fulvio. Anni dopo Claudio raccontò a La Nazione come Firenze entrò nella loro storia. Il ferroviere che doveva spedire i mobili chiese una destinazione. Bruno voleva andare il più lontano possibile dal confine. Fu il ferroviere, ricordava Claudio, a scrivere Firenze sul modulo.",
         "refs": [
           "bronzin-pontile",
+          "bronzin-cascina",
           "bronzin-destinazione",
           "bronzin-varutti",
           "bronzin-firenze"
@@ -522,7 +476,7 @@ Object.assign(people, {
     "sections": [
       {
         "title": "Un mestiere fra legno e mare",
-        "text": "Joseph Ressel, nato nel 1793 a Chrudim, nell’attuale Repubblica Ceca, si era formato per il servizio forestale asburgico. Il legno dei boschi costieri serviva anche alla marina. Quando sottoscrisse a Trieste la descrizione di una ruota motrice a vite, accanto al proprio nome indicò l’incarico nell’ispezione forestale del Litorale. È con questo titolo che compare nel documento conservato a Vienna.",
+        "text": "Joseph Ressel, nato a Chrudim, nell’attuale Repubblica Ceca, si era formato per il servizio forestale asburgico. Il legno dei boschi costieri serviva anche alla marina. Quando sottoscrisse a Trieste la descrizione di una ruota motrice a vite, accanto al proprio nome indicò l’incarico nell’ispezione forestale del Litorale. È con questo titolo che compare nel documento conservato a Vienna.",
         "refs": [
           "murko",
           "priv-746"
@@ -802,52 +756,6 @@ Object.assign(people, {
       "translation": "Avevamo un permesso «per muoverci nella fascia di cento metri»."
     },
     "pair": "gabrijel-fiser"
-  },
-  "simone-assemani": {
-    "name": "Simone Assemani",
-    "years": "1782–1783",
-    "place": "Trieste / Triest, con il Cairo nella corrispondenza",
-    "placeId": "trieste",
-    "eraId": "porti",
-    "headline": "Duecento fiorini per tradurre le lettere del Levante",
-    "teaser": "A Trieste nel gennaio 1783 Simone Assemani valutava un’offerta di lavoro. Un commerciante del Cairo e il suo socio cercavano qualcuno che leggesse le lettere in arabo e rispondesse nella stessa lingua. Paga, pasti e condizioni si leggono ancora nella lettera che Assemani mandò a un amico.",
-    "sections": [
-      {
-        "title": "Un viaggio via Graz",
-        "text": "Dopo un soggiorno a Vienna, dove aveva lavorato nella Biblioteca imperiale, Assemani arrivò a Trieste il 5 dicembre 1782. Aveva studiato le lingue orientali ed era vissuto in Siria. In una lettera all’arcivescovo Giuseppe Garampi raccontò anche il lato meno prestigioso del viaggio. Lungo il percorso via Graz gli si erano gonfiate le gambe, tanto da costringerlo quasi a letto.",
-        "refs": [
-          "pontani",
-          "assemani-treccani"
-        ]
-      },
-      {
-        "title": "Il mercante che poteva aver bisogno di lui",
-        "text": "Il 10 gennaio Assemani spiegò a Garampi come stavano le cose. Zaccar, suo amico e mercante del Cairo, era a Trieste per affari con Belletti. Finché Zaccar fosse rimasto in città, scrisse Assemani, la casa commerciale poteva fare a meno di lui. Se il mercante fosse ripartito, alla casa commerciale sarebbe servito un traduttore per la corrispondenza araba. L’offerta di lavoro dipendeva dalla decisione del mercante.",
-        "refs": [
-          "pontani"
-        ]
-      },
-      {
-        "title": "Chi avrebbe pagato la posta",
-        "text": "La proposta prevedeva duecento fiorini, un letto, i pasti e l’invio gratuito delle lettere personali di Assemani. Se avesse dovuto viaggiare per il banco, il viaggio sarebbe stato pagato. La franchigia del porto aveva attirato compagnie e mercanti. La lettera permette di vedere quali accordi quotidiani occorressero per tenere in contatto le due sponde del Mediterraneo. Assemani scrisse di essere tentato e ancora indeciso.",
-        "refs": [
-          "pontani",
-          "freePort"
-        ]
-      }
-    ],
-    "record": {
-      "title": "Lettera 121, Trieste, 10 gennaio 1783",
-      "body": "Le missive a Garampi sono conservate nel volume 273 del suo fondo nell’Archivio Apostolico Vaticano. Anna Pontani pubblica la lettera 121 e ne ricostruisce il contesto. Sette anni dopo il soggiorno a Trieste, il nome di Assemani apparve sul frontespizio latino di un suo libro su un globo celeste arabo. L’offerta di lavoro e il libro seguono due impieghi diversi delle sue conoscenze linguistiche.",
-      "refs": [
-        "pontani",
-        "assemani-frontespizio"
-      ],
-      "quote": "ancora non sono nell’impiego di cui fa menzione",
-      "quoteCredit": "Simone Assemani a Giuseppe Garampi, Trieste, 10 gennaio 1783, lettera 121, edizione di Anna Pontani, p. 5."
-    },
-    "pair": "joseph-ressel",
-    "plateId": "assemaniTitle"
   },
   "giovanni-lovrovich": {
     "name": "Giovanni Eleuterio Lovrovich",

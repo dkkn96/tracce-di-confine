@@ -160,7 +160,7 @@ function preparePanorama(key) {
 }
 function recordCard(id) {
   const s = sources[id];
-  return `<article class="record" data-source-id="${escapeText(id)}"><h3>${escapeText(s.title)}</h3><dl><dt>Autore o ente</dt><dd>${escapeText(s.by)}</dd><dt>Data</dt><dd>${escapeText(s.date)}</dd><dt>Provenienza</dt><dd>${escapeText(s.origin)}</dd></dl>
+  return `<article class="record" data-source-id="${escapeText(id)}"><h3 translate="no">${escapeText(s.title)}</h3><dl><dt>Autore o ente</dt><dd>${escapeText(s.by)}</dd><dt>Data</dt><dd>${escapeText(s.date)}</dd><dt>Provenienza</dt><dd>${escapeText(s.origin)}</dd></dl>
     <div class="record-links">${s.view ? externalLink(s.view.url,s.view.label) : ""}${externalLink(s.url,s.link)}${s.alternate ? externalLink(s.alternate.url,s.alternate.label) : ""}${documentBySource[id] ? `<a class="text-action record-document-link" href="#documenti/${documentBySource[id]}">Guarda il documento ${icon("right")}</a>` : ""}</div></article>`;
 }
 function quoteBlock(passage, credit) {
@@ -346,13 +346,13 @@ function placePage(id) {
   main.innerHTML = `<div class="wrap inner-page">${readerCrumbs("luoghi","Luoghi",place.region)}
     <div class="atlas-reader"><article><header class="essay-head"><p class="micro overline">${place.region}</p><h1 tabindex="-1">${place.name}</h1><p class="lead">${place.intro}</p></header>
     <section class="essay-section"><h2>${place.years}</h2><p>${place.text}</p>${sourceLinks(place.refs)}</section></article>
-    <aside class="article-related">${storiesAlong("placeId",id)}${linkedFilms("index.html#luoghi/"+id)}<h2>Nella storia del luogo</h2>${entryLinks(place.links)}<a class="text-action" href="#carta/luoghi/${id}">${icon("location")}Trova il luogo sulla veduta satellitare</a><a class="text-action map-to-history" href="#carta/1945">I confini nel 1945, 1947 e 1954</a></aside></div>
+    <aside class="article-related">${storiesAlong("placeId",id)}${researchLinksFor("luoghi/"+id)}${linkedFilms("index.html#luoghi/"+id)}<h2>Nella storia del luogo</h2>${entryLinks(place.links)}<a class="text-action" href="#carta/luoghi/${id}">${icon("location")}Trova il luogo sulla veduta satellitare</a><a class="text-action map-to-history" href="#carta/1945">I confini nel 1945, 1947 e 1954</a></aside></div>
     <section class="other-places"><h2>Altri luoghi</h2><div class="place-list">${placeRows()}</div></section></div>`;
 }
 function chronologyPage() {
   main.innerHTML = `<div class="wrap inner-page"><nav class="crumbs" aria-label="Posizione"><a href="#inizio">Atlante</a></nav>
-    <article class="chronicle"><header class="essay-head"><p class="micro overline">Dal Medioevo al 2026</p><h1 tabindex="-1">Cronologia del confine orientale</h1><p class="lead">Eventi politici, passaggi di amministrazione e vicende locali. Per ogni data sono indicati un riferimento e il periodo in cui approfondirla.</p></header>
-    <ol class="timeline">${chronology.map(([date,title,description,era,source])=>`<li><span class="time-tag">${date}</span><div><h2>${title}</h2><p>${description}</p><div class="time-links"><a href="#atlante/${era}">Nel contesto</a>${externalLink(sources[source].url,sources[source].title)}</div></div></li>`).join("")}</ol></article></div>`;
+    <article class="chronicle"><header class="essay-head"><p class="micro overline">Dal 1800 a oggi</p><h1 tabindex="-1">Cronologia del confine orientale</h1><p class="lead">Eventi politici, passaggi di amministrazione e vicende locali. Per ogni data sono indicati un riferimento e il periodo in cui approfondirla.</p></header>
+    <ol class="timeline">${chronology.map(([date,title,description,era,source,related])=>`<li><span class="time-tag">${date}</span><div><h2>${title}</h2><p>${description}</p><div class="time-links"><a href="#atlante/${era}">Nel contesto</a>${related ? `<a href="${escapeText(related.href)}">${escapeText(related.title)}</a>` : ""}${externalLink(sources[source].url,sources[source].title)}</div></div></li>`).join("")}</ol></article></div>`;
 }
 function cataloguePage() {
   const groups = [
@@ -406,12 +406,13 @@ function cataloguePage() {
   const input = main.querySelector("#catalog-find");
   const results = main.querySelector("#catalog-results");
   const fold = value => value.toLocaleLowerCase("it").normalize("NFD").replace(/[\u0300-\u036f]/g,"");
-  const entries = new Map(Object.entries(sources).map(([id,source])=>[id,fold([source.title,source.by,source.date,source.origin].join(" "))]));
+  const searchText = value => [value,window.atlasEdition?.t(value)].filter(Boolean).join(" ");
+  const entries = new Map(Object.entries(sources).map(([id,source])=>[id,fold([source.title,source.by,source.date,source.origin].map(searchText).join(" "))]));
   function filterCatalogue() {
     const words = fold(input.value).trim().split(/\s+/).filter(Boolean);
     let count = 0;
     results.innerHTML = groups.map(([title,ids])=>{
-      const matches = ids.filter(id=>words.every(word=>(entries.get(id)+" "+fold(title)).includes(word)));
+      const matches = ids.filter(id=>words.every(word=>(entries.get(id)+" "+fold(searchText(title))).includes(word)));
       count += matches.length;
       return matches.length ? `<details class="reading-detail catalog-group" ${words.length ? "open" : ""}><summary><span>${title} <small>(${matches.length})</small></span>${icon("plus")}</summary><div>${matches.map(recordCard).join("")}</div></details>` : "";
     }).join("");
@@ -668,7 +669,8 @@ function route() {
       title = path.title;
     }
   }
-  document.title = title + " · Tracce di confine";
+  document.title = (window.atlasEdition?.t(title) ?? title) + " · Tracce di confine";
+  window.atlasEdition?.apply(main);
   const heading = target ? document.getElementById(target) : main.querySelector("h1");
   const origin = sceneOrigins[key];
   let sectionTarget = key === "atlante" && subsection ? document.getElementById("s-" + subsection) : null;
@@ -761,7 +763,8 @@ window.matchMedia("(max-width:760px)").addEventListener("change",()=>{
 });
 window.matchMedia("(max-width:850px)").addEventListener("change",()=>{
   if (location.hash.startsWith("#vite/istria-quarnaro") ||
-      location.hash === "#vite/luogo/lipa" || location.hash === "#vite/luogo/jurandvor") route();
+      location.hash === "#vite/luogo/lipa") route();
 });
+window.atlasEdition?.prepareMedia(sources,plates,paths,people,visualDocuments,historicalMap,satelliteMap,storyGulfMap,storyRegionalMap,itineraryMaps,itineraryStories,coronelliViews,furlanettoViews,mapComparisons);
 insertIcons(document);
 route();

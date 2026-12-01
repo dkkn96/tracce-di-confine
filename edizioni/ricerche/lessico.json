@@ -1,0 +1,387 @@
+{
+  "id": "lessico",
+  "title": {
+    "it": "Lessico del confine",
+    "en": "A vocabulary of the border",
+    "sl": "Besednjak meje"
+  },
+  "intro": {
+    "it": "Sei termini, letti accanto a documenti di epoche diverse, mostrano che un confine non è soltanto una linea. Può decidere cittadinanza, amministrazione, libertà di movimento e memoria pubblica. Per ogni parola chiediti chi la usa, in quale anno e per quale scopo: lo stesso termine può cambiare significato con l’ufficio che lo scrive.",
+    "en": "Read beside documents from different periods, six terms show that a border is more than a line. It can determine citizenship, administration, freedom of movement and public memory. For each word, ask who uses it, when and for what purpose: the same term can mean something different in the hands of a different office.",
+    "sl": "Šest izrazov ob dokumentih iz različnih obdobij pokaže, da meja ni le črta. Določa lahko državljanstvo, upravo, svobodo gibanja in javni spomin. Pri vsakem izrazu se vprašajmo, kdo ga uporablja, kdaj in s kakšnim namenom: isti izraz lahko v zapisu drugega urada pomeni nekaj drugega."
+  },
+  "chapters": [
+    {
+      "id": "regnicoli-pertinenza",
+      "placeId": "trieste",
+      "years": "1870–1920",
+      "title": {
+        "it": "Regnicoli e pertinenza: quale legame con lo Stato?",
+        "en": "Regnicoli and pertinenza: a legal bond with the state",
+        "sl": "Regnicoli in pertinenza: pravna vez z državo"
+      },
+      "paragraphs": [
+        {
+          "it": "Negli atti della Trieste asburgica, regnicolo poteva indicare una persona suddita del Regno d’Italia che viveva in città. Non significava semplicemente «italiano»: molti abitanti italofoni erano sudditi dell’Impero. La parola registrava un rapporto giuridico con uno Stato, non una lingua o un’identità culturale.",
+          "en": "In records from Habsburg Trieste, regnicolo could mean a subject of the Kingdom of Italy living in the city. It did not simply mean “Italian”: many Italian-speaking residents were subjects of the Empire. The word recorded a legal relationship with a state, not a language or cultural identity.",
+          "sl": "V zapisih habsburškega Trsta je izraz regnicolo lahko označeval podanika Kraljevine Italije, ki je živel v mestu. Ni preprosto pomenil »Italijan«: številni italijansko govoreči prebivalci so bili podaniki monarhije. Izraz je označeval pravno vez z državo, ne jezika ali kulturne identitete."
+        },
+        {
+          "it": "La pertinenza (in tedesco Heimatrecht) era il legame amministrativo di una persona con un comune della Cisleitania, la parte austriaca dell’Impero. Si distingueva dalla cittadinanza statale, dal domicilio e dalla residenza: si poteva abitare a Trieste senza esservi pertinenti. Il trattato di Saint-Germain usò nascita e pertinenza per regolare il passaggio alla nuova cittadinanza, con condizioni specifiche per i territori attribuiti all’Italia (artt. 70–72). In un registro, dunque, lingua, cittadinanza, pertinenza e residenza sono indizi diversi.",
+          "en": "Pertinenza (German: Heimatrecht) was a person’s administrative link to a municipality in Cisleithania, the Austrian half of the Empire. It was distinct from state citizenship, domicile and residence: someone could live in Trieste without having pertinenza there. The Treaty of Saint-Germain used birthplace and pertinenza to regulate the transition to a new citizenship, with specific conditions for territories assigned to Italy (Articles 70–72). In a register, language, citizenship, pertinenza and residence are therefore different clues.",
+          "sl": "Pertinenza (nemško Heimatrecht) je pomenila upravno pripadnost osebe občini v Cislajtaniji, avstrijskem delu monarhije. Razlikovala se je od državnega državljanstva, stalnega prebivališča in kraja bivanja: nekdo je lahko živel v Trstu, ne da bi bil upravno pripaden tržaški občini. Mirovna pogodba iz Saint-Germaina je rojstvo in pertinenzo uporabila za ureditev prehoda v novo državljanstvo, za ozemlja, dodeljena Italiji, pa je določila posebne pogoje (70.–72. člen). V registru so zato jezik, državljanstvo, pertinenza in kraj bivanja različni podatki."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Emigrazione italiana verso l’Austria (1870–1914): Trieste come luogo di destinazione e di accoglienza",
+          "url": "https://sa-fvg.cultura.gov.it/fileadmin/materiali/DORSI_Pierpaolo__Emigrazione_italiana_verso_l_Austria_1870-1914.pdf#page=8",
+          "by": "Pierpaolo Dorsi",
+          "date": "2002",
+          "detail": {
+            "it": "In L’emigrazione italiana, 1870–1970, pp. 365–375; p. 371 distingue i regnicoli dai sudditi italofoni dell’Impero.",
+            "en": "In L’emigrazione italiana, 1870–1970, pp. 365–375; p. 371 distinguishes regnicoli from Italian-speaking subjects of the Empire.",
+            "sl": "V zborniku L’emigrazione italiana, 1870–1970, str. 365–375; na str. 371 razlikuje regnicole od italijansko govorečih podanikov monarhije."
+          }
+        },
+        {
+          "title": "Dalla pertinenza austriaca alla cittadinanza italiana",
+          "url": "https://media.agiati.org/page/attachments/agiati-atti-a-2010-%28ii%29-art-03-capuzzo.pdf#page=4",
+          "by": "Ester Capuzzo",
+          "date": "2010",
+          "detail": {
+            "it": "Atti Acc. Rov. Agiati, ser. VIII, vol. X, A, fasc. II, pp. 67–82; pp. 68–69 sulla pertinenza, la cittadinanza, il domicilio e la residenza.",
+            "en": "Atti Acc. Rov. Agiati, ser. VIII, vol. X, A, fasc. II, pp. 67–82; pp. 68–69 distinguish pertinenza, citizenship, domicile and residence.",
+            "sl": "Atti Acc. Rov. Agiati, ser. VIII, vol. X, A, fasc. II, str. 67–82; str. 68–69 obravnavajo pertinenzo, državljanstvo, stalno prebivališče in kraj bivanja."
+          }
+        },
+        {
+          "title": "Staatsvertrag von Saint-Germain-en-Laye, 10. September 1919, Art. 70–72",
+          "url": "https://ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000044",
+          "by": "Allied and Associated Powers and Austria",
+          "date": "1919",
+          "detail": {
+            "it": "Testo del trattato conservato nel repertorio legislativo ufficiale austriaco; gli artt. 70–72 disciplinano l’acquisto della cittadinanza e il diritto di opzione.",
+            "en": "Treaty text in Austria’s official legal database; Articles 70–72 govern acquisition of citizenship and the right of option.",
+            "sl": "Besedilo pogodbe v uradni avstrijski pravni zbirki; 70.–72. člen urejajo pridobitev državljanstva in pravico do opcije."
+          }
+        }
+      ],
+      "people": []
+    },
+    {
+      "id": "internamento",
+      "placeId": "gonars",
+      "years": "1919–1943",
+      "title": {
+        "it": "Internamento e «fascismo di confine»: due termini, due scale",
+        "en": "Internment and “border fascism”: different terms and scales",
+        "sl": "Internacija in »obmejni fašizem«: različna pojma in ravni"
+      },
+      "paragraphs": [
+        {
+          "it": "«Fascismo di confine» fu una formula simbolica scelta dal movimento fascista locale dal 1919 per marcare la propria identità in Friuli e Venezia Giulia. Oggi aiuta a leggere nazionalismo, propaganda e politiche rivolte contro le comunità slovene e croate; non è il nome di una singola legge né di ogni misura repressiva. L’internamento di guerra appartiene a un altro momento e a un diverso apparato.",
+          "en": "“Border fascism” was a symbolic phrase adopted by the local Fascist movement from 1919 to mark its identity in Friuli and the Julian March. Today it helps historians read nationalism, propaganda and policies directed against Slovene and Croatian communities; it is not the name of a single law or of every repressive measure. Wartime internment belongs to a later period and a different apparatus.",
+          "sl": "»Obmejni fašizem« je bila simbolna oznaka, ki jo je lokalno fašistično gibanje od leta 1919 uporabljalo za poudarjanje svoje identitete v Furlaniji in Julijski krajini. Z njo zgodovinarji danes opisujejo nacionalizem, propagando in ukrepe proti slovenskim in hrvaškim skupnostim; ne gre za ime enega zakona ali vseh represivnih ukrepov. Vojna internacija sodi v poznejše obdobje in v drug upravni aparat."
+        },
+        {
+          "it": "Nel 1942, durante l’occupazione italiana della provincia di Lubiana, la Circolare 3C del generale Mario Roatta prescrisse l’internamento anche di intere famiglie quando mancassero, senza chiaro motivo, uomini validi tra i sedici e i sessant’anni; contemplava inoltre la presa di ostaggi e la riduzione delle razioni. Qui internamento è una misura collettiva di controllo e repressione, non una pena inflitta dopo un processo. Per leggere un elenco di internati, verifica chi impartì l’ordine, quali criteri applicò e dove furono condotte le persone.",
+          "en": "In 1942, during Italy’s occupation of the Province of Ljubljana, General Mario Roatta’s Circular 3C ordered the internment of whole families when able-bodied men aged sixteen to sixty were absent without a clear reason. It also provided for taking hostages and reducing rations. Here, internment was a collective measure of control and repression, not a sentence imposed after a trial. When reading a list of internees, check who issued the order, which criteria it applied and where people were taken.",
+          "sl": "Leta 1942, med italijansko okupacijo Ljubljanske pokrajine, je general Mario Roatta v okrožnici 3C odredil internacijo celih družin, če so brez jasnega razloga manjkali za delo sposobni moški, stari od šestnajst do šestdeset let. Določila je tudi jemanje talcev in zmanjšanje obrokov. Internacija je tu kolektivni ukrep nadzora in represije, ne kazen po sodnem procesu. Pri seznamu internirancev preverimo, kdo je izdal ukaz, katera merila je uporabil in kam so ljudi odpeljali."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Fascismo di confine",
+          "url": "https://www.regionestoriafvg.eu/tematiche/tema/372/Fascismo-di-confine",
+          "by": "Anna Vinci",
+          "date": "s.d.",
+          "detail": {
+            "it": "Apertura del saggio: la formula nasce nel 1919 come autorappresentazione del movimento locale; i paragrafi iniziali ne spiegano l’uso politico.",
+            "en": "Opening of the essay: the phrase emerged in 1919 as the local movement’s self-description; the first paragraphs explain its political uses.",
+            "sl": "Uvod eseja: izraz se je leta 1919 pojavil kot samopoimenovanje lokalnega gibanja; uvodni odstavki pojasnijo njegovo politično rabo."
+          }
+        },
+        {
+          "title": "Circolare No. 3C. Distribuzione estesa sino ai comandanti di battaglione, e reparto o ente corrispondente",
+          "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-TUMAFD9U",
+          "by": "Comando Superiore FF. AA. Slovenia-Dalmazia",
+          "date": "1942",
+          "detail": {
+            "it": "Opuscolo originale digitalizzato dalla Narodna in univerzitetna knjižnica; il passaggio sull’internamento delle famiglie è citato da Teodoro Sala a p. 99.",
+            "en": "Original booklet digitised by the National and University Library of Slovenia; Teodoro Sala quotes the passage on family internment on p. 99.",
+            "sl": "Izvirno brošuro je digitalizirala Narodna in univerzitetna knjižnica; odlomek o internaciji družin navaja Teodoro Sala na str. 99."
+          }
+        },
+        {
+          "title": "1939–1943. Jugoslavia «neutrale» e Jugoslavia occupata",
+          "url": "https://www.reteparri.it/wp-content/uploads/ic/RAV0053532_1980_138-141_04.pdf#page=15",
+          "by": "Teodoro Sala",
+          "date": "1980",
+          "detail": {
+            "it": "Italia contemporanea, 32, pp. 85–105; p. 99 riporta le disposizioni della Circolare 3C su internamento, ostaggi e razionamento.",
+            "en": "Italia contemporanea, 32, pp. 85–105; p. 99 discusses Circular 3C’s provisions on internment, hostages and rations.",
+            "sl": "Italia contemporanea, 32, str. 85–105; str. 99 obravnava določila okrožnice 3C o internaciji, talcih in obrokih."
+          }
+        },
+        {
+          "title": "Relazioni italo-slovene 1880–1956. Relazione della Commissione storico-culturale italo-slovena",
+          "url": "https://aestovest.osservatoriobalcani.org/documenti/Relazione_CommMista_italo-slovena.pdf#page=16",
+          "by": "Commissione storico-culturale italo-slovena",
+          "date": "2000",
+          "detail": {
+            "it": "Periodo 1941–1945, § 3, pp. 15–16 del PDF: l’internamento nei campi di Arbe, Gonars e Renicci è collocato nel quadro delle misure repressive dell’occupazione.",
+            "en": "Period 1941–1945, § 3, PDF pp. 15–16: internment at Arbe, Gonars and Renicci is placed among the repressive measures of the occupation.",
+            "sl": "Obdobje 1941–1945, 3. odstavek, str. 15–16 PDF: internacija v taboriščih Arbe, Gonars in Renicci je umeščena med represivne ukrepe okupacije."
+          }
+        }
+      ],
+      "people": []
+    },
+    {
+      "id": "ozak-risiera",
+      "placeId": "trieste",
+      "years": "1943–1945",
+      "title": {
+        "it": "OZAK e Risiera: amministrare e reprimere sotto occupazione",
+        "en": "OZAK and San Sabba: administration and repression under occupation",
+        "sl": "OZAK in Rižarna: uprava in represija pod okupacijo"
+      },
+      "paragraphs": [
+        {
+          "it": "Dopo l’8 settembre 1943, Operationszone Adriatisches Küstenland (OZAK) indicò la zona d’operazioni del Litorale adriatico sottoposta al diretto controllo civile e amministrativo tedesco. Il Commissario supremo Friedrich Rainer rispondeva alle gerarchie del Reich. Un’ordinanza dell’ottobre 1943 disciplinò l’esercizio dei suoi poteri. L’amministrazione tedesca e i progetti di futura integrazione nel Reich non equivalgono, però, a un’annessione formalmente compiuta.",
+          "en": "After 8 September 1943, Operationszone Adriatisches Küstenland (OZAK) named the Adriatic Littoral operational zone placed under direct German civil and administrative control. High Commissioner Friedrich Rainer answered to the Reich leadership. An ordinance of October 1943 set out how he exercised his powers. German rule and plans for future incorporation into the Reich did not, however, amount to a completed formal annexation.",
+          "sl": "Po 8. septembru 1943 je Operationszone Adriatisches Küstenland (OZAK) označevala operacijsko območje Jadransko primorje pod neposredno nemško civilno in upravno oblastjo. Vrhovni komisar Friedrich Rainer je odgovarjal vodstvu Reicha. Oktobrska uredba iz leta 1943 je določila izvajanje njegovih pooblastil. Nemška uprava in načrti za prihodnjo vključitev v Reich pa niso pomenili formalno izvedene priključitve."
+        },
+        {
+          "it": "La Risiera di San Sabba mostra cosa significasse quel sistema sul terreno. La sua denominazione formale era Polizeihaftlager, campo di detenzione di polizia. Fu usata come centro di raccolta e transito per la deportazione degli ebrei, ma anche per detenere, torturare e uccidere partigiani e ostaggi civili; il forno crematorio servì a incenerire i corpi delle vittime. Chiamarla soltanto «campo di internamento» appiattisce funzioni diverse: la qualifica del documento orienta la ricerca su chi vi fu portato e perché.",
+          "en": "The San Sabba Rice Mill shows what this system meant on the ground. Its formal designation was Polizeihaftlager, a police detention camp. It served as a collection and transit site for the deportation of Jews, and also as a place to detain, torture and kill partisans and civilian hostages; its crematorium was used to dispose of victims’ bodies. Calling it only an “internment camp” flattens distinct functions. A document’s designation helps identify who was taken there and why.",
+          "sl": "Rižarna pri Sveti Soboti pokaže, kako je ta sistem deloval v praksi. Njeno uradno poimenovanje je bilo Polizeihaftlager, policijsko zaporno taborišče. Služila je kot zbirno in tranzitno mesto za deportacijo Judov, pa tudi za zapiranje, mučenje in ubijanje partizanov ter civilnih talcev; v krematoriju so sežigali trupla žrtev. Če jo imenujemo samo »internacijsko taborišče«, zabrišemo različne funkcije. Poimenovanje v dokumentu nam pomaga ugotoviti, kdo je bil tja odpeljan in zakaj."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Verordnung über die Ausübung der öffentlichen Gewalt durch den Obersten Kommissar in der Operationszone „Adriatisches Küstenland“",
+          "url": "https://www.sistory.si/cdn/publikacije/1-1000/245/Sluzbeni_list_1943.pdf#page=23",
+          "by": "Oberster Kommissar in der Operationszone Adriatisches Küstenland",
+          "date": "1 ottobre 1943",
+          "detail": {
+            "it": "Ordinanza n. 86, pubblicata nel Verordnungs- und Amtsblatt del 15 ottobre 1943, p. 419; il repertorio digitale rinvia al testo ufficiale.",
+            "en": "Ordinance no. 86, published in the Verordnungs- und Amtsblatt on 15 October 1943, p. 419; the digital index points to the official text.",
+            "sl": "Uredba št. 86, objavljena v Verordnungs- und Amtsblatt 15. oktobra 1943, str. 419; digitalni kazalnik napotuje na uradno besedilo."
+          }
+        },
+        {
+          "title": "OZAK – Zona di operazione Litorale Adriatico / Adriatisches Küstenland",
+          "url": "https://www.regionestoriafvg.eu/tematiche/tema/332/Ozak",
+          "by": "Tristano Matta",
+          "date": "s.d.",
+          "detail": {
+            "it": "Paragrafi 1–4: distinzione rispetto all’occupazione del resto d’Italia, autorità di Rainer e progetto politico tedesco.",
+            "en": "Paragraphs 1–4 distinguish the zone from the occupation regime elsewhere in Italy and discuss Rainer’s authority and German political aims.",
+            "sl": "Odstavki 1–4 ločujejo to območje od okupacijskega režima drugod po Italiji ter obravnavajo Rainerjeva pooblastila in nemške politične cilje."
+          }
+        },
+        {
+          "title": "Risiera di San Sabba",
+          "url": "https://www.regionestoriafvg.eu/tematiche/tema/290/Risiera-di-San-Sabba",
+          "by": "Tristano Matta",
+          "date": "s.d.",
+          "detail": {
+            "it": "Paragrafi 1–3 sulla qualifica Polizeihaftlager e sulle funzioni di transito, detenzione, tortura e uccisione.",
+            "en": "Paragraphs 1–3 on the Polizeihaftlager designation and the site’s roles in transit, detention, torture and killing.",
+            "sl": "Odstavki 1–3 obravnavajo oznako Polizeihaftlager ter vloge taborišča pri tranzitu, zapiranju, mučenju in ubijanju."
+          }
+        }
+      ],
+      "people": []
+    },
+    {
+      "id": "foiba-foibe",
+      "placeId": "istria",
+      "years": "1943–1945 · memoria dal 2004",
+      "title": {
+        "it": "Foiba, foibe, «infoibati»: luogo, violenza, memoria",
+        "en": "Foiba, foibe, “infoibati”: place, violence, memory",
+        "sl": "Foiba, foibe, »infoibati«: kraj, nasilje, spomin"
+      },
+      "paragraphs": [
+        {
+          "it": "In senso letterale, una foiba è un inghiottitoio dei terreni carsici; in sloveno e croato la cavità si chiama jama. Durante la guerra e nel dopoguerra, alcune cavità furono usate per occultare corpi. Nel linguaggio comune si chiamano «foibe» anche pozzi minerari, come quello di Basovizza: perciò il nome del luogo non basta a identificarne la natura geologica o la storia.",
+          "en": "Literally, a foiba is a sinkhole in karst terrain; in Slovene and Croatian the word for such a cavity is jama. During and after the war, some cavities were used to conceal bodies. In everyday usage, mine shafts such as the one at Basovizza are also called “foibe”. The place name alone therefore does not establish a site’s geology or history.",
+          "sl": "V dobesednem pomenu je foiba požiralnik v kraškem svetu; v slovenščini in hrvaščini takšno brezno imenujemo jama. Med vojno in po njej so nekatere jame uporabili za prikrivanje trupel. V vsakdanji rabi se »foibe« reče tudi rudniškim jaškom, denimo jašku pri Bazovici; samo ime zato ne pove, kakšne geološke značilnosti ima kraj ali kaj se je tam zgodilo."
+        },
+        {
+          "it": "Nel discorso pubblico, il plurale «foibe» è diventato anche una formula abbreviata per le violenze dell’autunno 1943 in Istria e della primavera-estate 1945 nella Venezia Giulia. Gli studi distinguono arresti, esecuzioni, deportazioni, morti in prigionia e persone scomparse: non tutte le vittime furono uccise dentro una cavità né vi furono gettate. La legge italiana del 2004 usa la formula «vittime delle foibe» nella memoria civile del 10 febbraio. In un documento contemporaneo e in uno commemorativo, la stessa parola svolge dunque funzioni diverse.",
+          "en": "In public discourse, the plural “foibe” has also become shorthand for the violence of autumn 1943 in Istria and spring and summer 1945 in the Julian March. Historical studies distinguish arrests, executions, deportations, deaths in detention and people who disappeared: not every victim was killed in a cavity or thrown into one. Italy’s 2004 law uses the phrase “victims of the foibe” in establishing the national day of remembrance on 10 February. The same word therefore serves different purposes in a contemporary record and a commemorative text.",
+          "sl": "V javnem govoru je množina »foibe« postala tudi okrajšano poimenovanje za nasilje v Istri jeseni 1943 ter v Julijski krajini spomladi in poleti 1945. Zgodovinopisje razlikuje med aretacijami, usmrtitvami, deportacijami, smrtmi v ujetništvu in pogrešanimi osebami: vse žrtve niso bile ubite v jami ali vržene vanjo. Italijanski zakon iz leta 2004 uporablja izraz »vittime delle foibe« pri uvedbi dneva spomina 10. februarja. Ista beseda ima zato v sodobnem zapisu in spominskem besedilu različni vlogi."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Foibe",
+          "url": "https://www.regionestoriafvg.eu/tematiche/tema/270/Foibe",
+          "by": "Raoul Pupo",
+          "date": "s.d.",
+          "detail": {
+            "it": "Paragrafi 1–4: significato geologico, usi delle cavità, differenze fra le violenze del 1943 e del 1945 e cautela nell’uso di «infoibati».",
+            "en": "Paragraphs 1–4 cover the geological meaning, uses of cavities, differences between the violence of 1943 and 1945, and caution in using “infoibati”.",
+            "sl": "Odstavki 1–4 obravnavajo geološki pomen, rabo brezen, razlike med nasiljem v letih 1943 in 1945 ter previdnost pri rabi izraza »infoibati«."
+          }
+        },
+        {
+          "title": "Legge 30 marzo 2004, n. 92",
+          "url": "https://www.gazzettaufficiale.it/eli/id/2004/04/13/004G0110/sg",
+          "by": "Repubblica italiana",
+          "date": "2004",
+          "detail": {
+            "it": "Art. 1: istituisce il Giorno del ricordo e ne definisce l’oggetto come memoria delle vittime delle foibe, dell’esodo e della vicenda del confine orientale.",
+            "en": "Article 1 establishes the national Day of Remembrance and defines its subject as the memory of foibe victims, the exodus and the history of the eastern border.",
+            "sl": "1. člen uvaja dan spomina ter določa, da je namenjen spominu na žrtve fojb, eksodus in zgodovino vzhodne meje."
+          }
+        },
+        {
+          "title": "Relazioni italo-slovene 1880–1956. Relazione della Commissione storico-culturale italo-slovena",
+          "url": "https://aestovest.osservatoriobalcani.org/documenti/Relazione_CommMista_italo-slovena.pdf#page=17",
+          "by": "Commissione storico-culturale italo-slovena",
+          "date": "2000",
+          "detail": {
+            "it": "Periodo 1941–1945, § 6: distingue gli eccidi dell’autunno 1943 in Istria dalla violenza e dalle deportazioni della primavera 1945.",
+            "en": "Period 1941–1945, § 6: distinguishes the killings in Istria in autumn 1943 from the violence and deportations of spring 1945.",
+            "sl": "Obdobje 1941–1945, 6. odstavek: razlikuje med poboji v Istri jeseni 1943 ter nasiljem in deportacijami spomladi 1945."
+          }
+        }
+      ],
+      "people": []
+    },
+    {
+      "id": "zone-a-b-1945-1947",
+      "placeId": "trieste",
+      "years": "1945–1947",
+      "title": {
+        "it": "Zone A e B: stessa lettera, diverso ordinamento",
+        "en": "Zones A and B: same labels, different arrangements",
+        "sl": "Coni A in B: isti oznaki, drugačna ureditev"
+      },
+      "paragraphs": [
+        {
+          "it": "Nel 1945 la linea Morgan divise la Venezia Giulia in due zone di occupazione amministrate dagli Alleati a ovest e dall’esercito jugoslavo a est. L’accordo del 9 giugno disciplinava un’amministrazione provvisoria; l’articolo 7 precisò che nessuna delle due occupazioni avrebbe pregiudicato la sistemazione territoriale definitiva. Le lettere A e B indicavano quindi chi amministrava un’area, non la sovranità futura.",
+          "en": "In 1945 the Morgan Line divided the Julian March into two occupation zones, administered by the Allies in the west and the Yugoslav army in the east. The agreement of 9 June set up a provisional administration; Article 7 specified that neither occupation would prejudice the final territorial settlement. The labels A and B therefore identified who administered an area, not its future sovereignty.",
+          "sl": "Leta 1945 je Morganova črta razdelila Julijsko krajino na dve okupacijski coni: zahodno so upravljali zavezniki, vzhodno jugoslovanska vojska. Sporazum z 9. junija je uredil začasno upravo; 7. člen je določil, da nobena od okupacij ne bo vplivala na dokončno teritorialno ureditev. Oznaki A in B sta torej povedali, kdo upravlja območje, ne komu bo pripadalo."
+        },
+        {
+          "it": "Il trattato di pace del 1947 istituì invece il Territorio Libero di Trieste e ne definì un regime provvisorio con proprie Zone A e B (artt. 21–22 e allegati VI–VII). I confini non coincidevano con quelli delle zone di occupazione del 1945: la zona B di allora si estendeva fra il confine di Rapallo e la linea Morgan; quella del TLT comprendeva la fascia costiera e il Buiese. Prima di leggere una carta, controlla la data e se rappresenta un’occupazione militare o il nuovo territorio previsto dal trattato.",
+          "en": "The 1947 peace treaty instead established the Free Territory of Trieste and defined a provisional regime with its own Zones A and B (Articles 21–22 and Annexes VI–VII). Their boundaries did not match those of the 1945 occupation zones: the earlier Zone B extended between the Rapallo boundary and the Morgan Line; the Free Territory’s Zone B comprised the coastal strip and the Buje area. Before reading a map, check its date and whether it shows military occupation or the territory created by the treaty.",
+          "sl": "Mirovna pogodba iz leta 1947 je ustanovila Svobodno tržaško ozemlje ter določila njegov začasni režim z lastnima conama A in B (21.–22. člen in prilogi VI–VII). Meji teh con se nista ujemali z mejama okupacijskih con iz leta 1945: tedanja cona B je segala od rapalske meje do Morganove črte, cona B Svobodnega tržaškega ozemlja pa je obsegala obalni pas in Buje. Pred branjem zemljevida preverimo datum in to, ali prikazuje vojaško okupacijo ali ozemlje, določeno s pogodbo."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Agreement for the Provisional Administration of Venezia Giulia",
+          "url": "https://avalon.law.yale.edu/wwii/venezia.asp",
+          "by": "Supreme Allied Commander and Yugoslav Army command",
+          "date": "9 June 1945",
+          "detail": {
+            "it": "Artt. 1, 3 e 7: linea di divisione, amministrazione militare e clausola che lascia impregiudicata la sistemazione territoriale definitiva.",
+            "en": "Articles 1, 3 and 7: the dividing line, military administration and the clause reserving the final territorial settlement.",
+            "sl": "1., 3. in 7. člen: razmejitvena črta, vojaška uprava in določba, da dokončna teritorialna ureditev ostaja odprta."
+          }
+        },
+        {
+          "title": "Decreto legislativo del Capo provvisorio dello Stato 28 novembre 1947, n. 1430 · Trattato di pace con l’Italia",
+          "url": "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=047U1430&atto.dataPubblicazioneGazzetta=1947-12-24&tipoSerie=serie_generale&tipoVigenza=originario",
+          "by": "Repubblica italiana; Allied and Associated Powers and Italy",
+          "date": "10 February 1947",
+          "detail": {
+            "it": "Art. 21 istituisce il Territorio Libero; l’art. 22 e gli allegati VI–VII ne disciplinano confini e regime provvisorio.",
+            "en": "Article 21 establishes the Free Territory; Article 22 and Annexes VI–VII define its boundaries and provisional regime.",
+            "sl": "21. člen ustanovi Svobodno ozemlje; 22. člen ter prilogi VI–VII določijo njegove meje in začasni režim."
+          }
+        },
+        {
+          "title": "Relazioni italo-slovene 1880–1956. Relazione della Commissione storico-culturale italo-slovena",
+          "url": "https://aestovest.osservatoriobalcani.org/documenti/Relazione_CommMista_italo-slovena.pdf#page=20",
+          "by": "Commissione storico-culturale italo-slovena",
+          "date": "2000",
+          "detail": {
+            "it": "Periodo 1945–1956, §§ 1 e 6: distingue le amministrazioni del 1945 dalla zona B del Territorio Libero e ne descrive l’estensione.",
+            "en": "Period 1945–1956, §§ 1 and 6: distinguishes the 1945 administrations from the Free Territory’s Zone B and describes its extent.",
+            "sl": "Obdobje 1945–1956, 1. in 6. odstavek: ločuje upravi iz leta 1945 od cone B Svobodnega ozemlja in opiše njen obseg."
+          }
+        }
+      ],
+      "people": []
+    },
+    {
+      "id": "esodo-opzione",
+      "placeId": "pola",
+      "years": "1943–1956",
+      "title": {
+        "it": "Esodo e opzione: un processo e una procedura",
+        "en": "Exodus and option: a process and a legal procedure",
+        "sl": "Eksodus in opcija: zgodovinski proces in pravni postopek"
+      },
+      "paragraphs": [
+        {
+          "it": "Esodo descrive un processo di partenze durato anni, con tempi, percorsi e ragioni diverse, dalle aree dell’Istria, del Quarnero e della Dalmazia passate sotto sovranità jugoslava. Non fu un singolo trasferimento né una scelta uguale per tutti: pressioni politiche, cambiamenti economici, timore per il futuro, legami familiari e decisioni individuali si combinarono in modi differenti. La Commissione italo-slovena ricostruisce questa pluralità e distingue le aree e i momenti.",
+          "en": "Exodus describes a process of departures that lasted for years, with different timings, routes and reasons, from areas of Istria, Kvarner and Dalmatia that came under Yugoslav sovereignty. It was neither a single transfer nor the same choice for everyone: political pressure, economic change, fear about the future, family ties and individual decisions combined in different ways. The Italian-Slovene Commission reconstructs this variety and distinguishes between places and periods.",
+          "sl": "Eksodus označuje večletni proces odhodov z območij Istre, Kvarnerja in Dalmacije, ki so prešla pod jugoslovansko suverenost; odhodi so potekali v različnih obdobjih, po različnih poteh in iz različnih razlogov. Niso bili enoten preselitveni dogodek ali enaka odločitev za vse: prepletali so se politični pritiski, gospodarske spremembe, strah pred prihodnostjo, družinske vezi in osebne odločitve. Italijansko-slovenska komisija ta razpon rekonstruira ter razlikuje med območji in obdobji."
+        },
+        {
+          "it": "L’opzione dell’articolo 19 del trattato di pace del 1947 era invece una procedura precisa: in determinate condizioni, persone domiciliate nei territori ceduti e di lingua usuale italiana potevano optare per conservare la cittadinanza italiana. Il Territorio Libero di Trieste era escluso dalla nozione di territorio ceduto ai fini di quell’articolo (art. 21, par. 4). Una fotografia documenta la partenza di Silvio Zulle da Pola nel febbraio 1947, mesi prima dell’entrata in vigore del trattato: prova un viaggio, non quale pratica amministrativa seguì la famiglia.",
+          "en": "The option under Article 19 of the 1947 peace treaty was a specific procedure: under stated conditions, people domiciled in the ceded territories whose customary language was Italian could opt to retain Italian citizenship. The Free Territory of Trieste was excluded from the meaning of “ceded territory” for this article (Article 21, paragraph 4). A photograph records Silvio Zulle’s departure from Pula in February 1947, months before the treaty entered into force. It proves a journey, not which administrative procedure his family followed.",
+          "sl": "Opcija po 19. členu mirovne pogodbe iz leta 1947 je bila natančno določen postopek: osebe s stalnim prebivališčem na odstopljenem ozemlju, katerih običajni jezik je bila italijanščina, so lahko pod določenimi pogoji izbrale ohranitev italijanskega državljanstva. Svobodno tržaško ozemlje za namene tega člena ni veljalo za odstopljeno ozemlje (21. člen, 4. odstavek). Fotografija dokumentira odhod Silvia Zulleja iz Pulja februarja 1947, več mesecev pred začetkom veljavnosti pogodbe. Dokazuje potovanje, ne pa tega, kateri upravni postopek je uporabila njegova družina."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Decreto legislativo del Capo provvisorio dello Stato 28 novembre 1947, n. 1430 · Trattato di pace con l’Italia",
+          "url": "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=047U1430&atto.dataPubblicazioneGazzetta=1947-12-24&tipoSerie=serie_generale&tipoVigenza=originario",
+          "by": "Repubblica italiana; Allied and Associated Powers and Italy",
+          "date": "10 February 1947",
+          "detail": {
+            "it": "Art. 19, parr. 1–3, su domicilio, opzione e trasferimento; art. 21, par. 4, esclude il Territorio Libero dalla nozione di territorio ceduto per questo articolo.",
+            "en": "Article 19, paragraphs 1–3, on domicile, the option and transfer; Article 21, paragraph 4, excludes the Free Territory from the meaning of ceded territory for this article.",
+            "sl": "19. člen, 1.–3. odstavek, o stalnem prebivališču, opciji in preselitvi; 21. člen, 4. odstavek, Svobodno ozemlje izključi iz pomena odstopljenega ozemlja za ta člen."
+          }
+        },
+        {
+          "title": "United Nations Treaty Collection · Treaty of Peace with Italy, registration no. 747",
+          "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028028c6f9",
+          "by": "United Nations Treaty Collection",
+          "date": "1947",
+          "detail": {
+            "it": "Scheda ufficiale: trattato firmato il 10 febbraio 1947 ed entrato in vigore il 15 settembre 1947.",
+            "en": "Official treaty record: signed on 10 February 1947 and entered into force on 15 September 1947.",
+            "sl": "Uradni zapis o pogodbi: podpisana 10. februarja 1947, veljati je začela 15. septembra 1947."
+          }
+        },
+        {
+          "title": "Relazioni italo-slovene 1880–1956. Relazione della Commissione storico-culturale italo-slovena",
+          "url": "https://aestovest.osservatoriobalcani.org/documenti/Relazione_CommMista_italo-slovena.pdf#page=24",
+          "by": "Commissione storico-culturale italo-slovena",
+          "date": "2000",
+          "detail": {
+            "it": "Periodo 1945–1956, §§ 6–8: partenze dai territori istriani oggi sotto sovranità slovena e croata, pluralità delle ragioni e valutazioni delle consistenze.",
+            "en": "Period 1945–1956, §§ 6–8: departures from Istrian territories now under Slovene and Croatian sovereignty, their varied causes and estimates of their scale.",
+            "sl": "Obdobje 1945–1956, 6.–8. odstavek: odhodi z istrskih ozemelj pod današnjo slovensko in hrvaško suverenostjo, različni razlogi in ocene obsega."
+          }
+        }
+      ],
+      "people": [
+        "silvio-zulle"
+      ],
+      "extraRoutes": [
+        {
+          "href": "studi/archivi/index.html#trattato-e-confine-1947",
+          "title": {
+            "it": "L’articolo 19 nel fascicolo ufficiale",
+            "en": "Article 19 in the official issue",
+            "sl": "19. člen v uradnem listu"
+          }
+        }
+      ]
+    }
+  ],
+  "people": []
+}

@@ -1,0 +1,303 @@
+{
+  "id": "trattati",
+  "title": {
+    "it": "Il confine nei trattati",
+    "en": "Reading the border treaties",
+    "sl": "Meja v meddržavnih pogodbah"
+  },
+  "intro": {
+    "it": "A Fiume nel 1920 un articolo riconobbe uno Stato. A Pola nel 1947 un altro toccò la cittadinanza delle famiglie. Leggere le clausole accanto alle biografie aiuta a capire perché la stessa data assumeva significati diversi da un porto all’altro.",
+    "en": "In 1920 a treaty article recognised a state in Rijeka. In 1947 another article affected the citizenship of families in Pula. Read alongside personal accounts, the clauses show why the same date could mean different things in neighbouring ports.",
+    "sl": "Leta 1920 je člen pogodbe na Reki priznal samostojno državo. Leta 1947 je drug člen posegel v državljanstvo puljskih družin. Ko določila beremo ob osebnih zgodbah, ugotovimo, zakaj je isti datum prebivalcem različnih pristanišč pomenil nekaj drugega."
+  },
+  "image": {
+    "src": "assets/trattato-opzione.webp",
+    "credit": {
+      "it": "Gazzetta Ufficiale della Repubblica Italiana, n. 295, supplemento ordinario del 24 dicembre 1947. Articolo 19. Riproduzione digitale gratuita e non autentica.",
+      "en": "Gazzetta Ufficiale della Repubblica Italiana, no. 295, ordinary supplement, 24 December 1947. Article 19. Free, unofficial digital reproduction.",
+      "sl": "Gazzetta Ufficiale della Repubblica Italiana, št. 295, redna priloga z dne 24. decembra 1947. 19. člen. Brezplačna neuradna digitalna reprodukcija."
+    },
+    "alt": {
+      "it": "L’articolo 19 del trattato di pace nell’edizione della Gazzetta Ufficiale del 1947.",
+      "en": "Article 19 of the peace treaty in the Italian Official Gazette of 1947.",
+      "sl": "19. člen mirovne pogodbe v italijanskem uradnem listu iz leta 1947."
+    },
+    "url": "https://www.gazzettaufficiale.it/eli/gu/1947/12/24/295/so/000/sg/pdf#page=46",
+    "license": "Gazzetta Ufficiale · condizioni di riproduzione",
+    "licenseUrl": "https://www.gazzettaufficiale.it/"
+  },
+  "chapters": [
+    {
+      "id": "rapallo",
+      "placeId": "fiume",
+      "years": "12.11.1920",
+      "title": {
+        "it": "Fiume e Zara sotto lo stesso trattato",
+        "en": "Rijeka and Zadar under the same treaty",
+        "sl": "Reka in Zadar v isti pogodbi"
+      },
+      "paragraphs": [
+        {
+          "it": "Il 12 novembre 1920 l’Italia e il Regno dei Serbi, Croati e Sloveni firmarono il trattato di Rapallo. Per leggere la parte dedicata alla costa basta accostare due articoli. L’articolo 2 riconosceva all’Italia Zara e un territorio definito anche attraverso comuni catastali e frazioni. L’articolo 4 impegnava entrambi i regni a rispettare l’indipendenza dello Stato di Fiume.",
+          "en": "Italy and the Kingdom of Serbs, Croats and Slovenes signed the Treaty of Rapallo on 12 November 1920. Two articles show how differently the treaty dealt with neighbouring ports. Article 2 recognised Italian sovereignty over Zadar and a territory described in terms of cadastral districts and settlements. Under Article 4 both kingdoms undertook to respect the independence of the State of Rijeka (Fiume).",
+          "sl": "Italija in Kraljevina Srbov, Hrvatov in Slovencev sta Rapalsko pogodbo podpisali 12. novembra 1920. Dva člena dobro pokažeta različno usodo sosednjih pristanišč. Drugi člen je Italiji priznal Zadar z ozemljem, opisanim tudi s katastrskimi občinami in naselji. V četrtem sta se obe kraljevini zavezali spoštovati neodvisnost reške države."
+        },
+        {
+          "it": "A Fiume la dichiarazione d’indipendenza lasciava agli abitanti il problema di costruire istituzioni capaci di governare il porto e la città. La breve esperienza di Riccardo Zanella alla presidenza dello Stato libero permette di seguire il passaggio dal testo diplomatico al conflitto politico locale.",
+          "en": "In Rijeka, recognition of independence left residents with the task of building institutions that could govern the port and the city. Riccardo Zanella’s short presidency of the Free State connects the diplomatic agreement to the political struggle on the ground.",
+          "sl": "Po priznanju neodvisnosti je bilo treba na Reki šele vzpostaviti ustanove, ki bi lahko upravljale mesto in pristanišče. Kratko predsedovanje Riccarda Zanelle Svobodni državi Reka povezuje diplomatski dogovor z lokalnim političnim bojem."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Trattato di Rapallo, artt. 2–4",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/1920/12/21/300/sg/pdf#page=2",
+          "detail": {
+            "it": "Testo della legge e del trattato nella Gazzetta Ufficiale del Regno d’Italia, n. 300 del 21 dicembre 1920.",
+            "en": "The law and treaty as printed in the Italian Royal Gazette, no. 300, 21 December 1920.",
+            "sl": "Zakon in pogodba v uradnem listu Kraljevine Italije, št. 300, 21. decembra 1920."
+          }
+        }
+      ],
+      "people": [
+        "riccardo-zanella"
+      ],
+      "facsimile": {
+        "src": "assets/rapallo-articoli-1920.webp",
+        "title": {
+          "it": "Leggi la pagina di Rapallo del 1920",
+          "en": "Read the 1920 Rapallo treaty page",
+          "sl": "Preberite stran Rapalske pogodbe iz leta 1920"
+        },
+        "caption": {
+          "it": "Nella colonna di destra l’articolo 2 descrive Zara. In basso l’articolo 4 riconosce lo Stato di Fiume, la cui descrizione prosegue nella pagina seguente. Gazzetta Ufficiale del Regno d’Italia, n. 300, 21 dicembre 1920, p. 3976. Riproduzione digitale gratuita e non autentica.",
+          "en": "In the right-hand column Article 2 describes Zadar. At the foot of the page Article 4 recognises the State of Fiume. Its territory is described here and on the next page. Gazzetta Ufficiale del Regno d’Italia, no. 300, 21 December 1920, p. 3976. Free, unofficial digital reproduction.",
+          "sl": "V desnem stolpcu 2. člen opisuje Zadar. Na dnu strani 4. člen priznava Reško državo. Opis njenega ozemlja se nadaljuje na naslednji strani. Gazzetta Ufficiale del Regno d’Italia, št. 300, 21. decembra 1920, str. 3976. Brezplačna neuradna digitalna reprodukcija."
+        },
+        "alt": {
+          "it": "Pagina 3976 con il titolo Trattato di Rapallo e gli articoli 2 e 4 nella colonna di destra.",
+          "en": "Page 3976 headed Trattato di Rapallo, with Articles 2 and 4 in the right column.",
+          "sl": "Stran 3976 z naslovom Trattato di Rapallo ter členoma 2 in 4 v desnem stolpcu."
+        },
+        "url": "https://www.gazzettaufficiale.it/eli/gu/1920/12/21/300/sg/pdf#page=2",
+        "width": 1617,
+        "height": 2100,
+        "catalogue": {
+          "id": "rapallo-1920",
+          "topic": "Atti e lettere",
+          "date": "1920",
+          "originalTitle": "Trattato di Rapallo, articoli 2 e 4",
+          "by": "Gazzetta Ufficiale del Regno d’Italia",
+          "title": {
+            "it": "Zara e Fiume negli articoli di Rapallo",
+            "en": "Zadar and Rijeka in the Treaty of Rapallo",
+            "sl": "Zadar in Reka v Rapalski pogodbi"
+          },
+          "note": {
+            "it": "A p. 3976 si leggono le diverse disposizioni per Zara e per Fiume. Due città vicine nello stesso atto ricevettero statuti diversi.",
+            "en": "Page 3976 sets out the separate provisions for Zadar and Rijeka. The same treaty assigned different statuses to the two cities.",
+            "sl": "Na strani 3976 sta določbi za Zadar in Reko. Ista pogodba je mestoma določila različen položaj."
+          },
+          "rights": {
+            "it": "Gazzetta Ufficiale del Regno d’Italia, 1920. Riproduzione gratuita e non autentica dal fascicolo ufficiale.",
+            "en": "Gazzetta Ufficiale del Regno d’Italia, 1920. Free, unofficial reproduction from the official issue.",
+            "sl": "Gazzetta Ufficiale del Regno d’Italia, 1920. Brezplačna neuradna reprodukcija iz uradnega lista."
+          },
+          "license": "Gazzetta Ufficiale · condizioni di riproduzione",
+          "licenseUrl": "https://www.gazzettaufficiale.it/"
+        }
+      }
+    },
+    {
+      "id": "parigi",
+      "placeId": "pola",
+      "years": "10.02.1947",
+      "title": {
+        "it": "L’opzione dentro una famiglia",
+        "en": "Citizenship choices within a family",
+        "sl": "Odločanje o državljanstvu znotraj družine"
+      },
+      "paragraphs": [
+        {
+          "it": "L’articolo 19 del trattato di pace prendeva come riferimento il domicilio al 10 giugno 1940 nei territori ceduti. Per conservare la cittadinanza italiana potevano optare, alle condizioni indicate, le persone di lingua usuale italiana che avevano superato i diciotto anni oppure erano sposate. Il testo prevedeva un termine di un anno dall’entrata in vigore. La scelta del marito lasciava alla moglie una decisione autonoma. Per i figli non sposati sotto i diciotto anni valeva l’opzione paterna, o quella della madre se il padre era morto.",
+          "en": "Article 19 of the peace treaty used domicile in the ceded territories on 10 June 1940 as its starting point. People whose customary language was Italian and who were over eighteen or married could opt to retain Italian citizenship under the stated conditions. The treaty allowed one year from its entry into force. A wife could decide independently of her husband. For unmarried children under eighteen, the father’s option applied, or the mother’s if the father had died.",
+          "sl": "Izhodišče 19. člena mirovne pogodbe je bilo stalno prebivališče na odstopljenem ozemlju na dan 10. junija 1940. Osebe, katerih običajni jezik je bila italijanščina in ki so bile starejše od osemnajst let ali poročene, so pod pogoji iz člena lahko optirale za ohranitev italijanskega državljanstva. Pogodba je določila enoletni rok od začetka veljavnosti. Žena se je odločala neodvisno od moža. Za neporočene otroke, mlajše od osemnajst let, je veljala očetova izbira, po očetovi smrti pa materina."
+        },
+        {
+          "it": "La firma del 10 febbraio e l’entrata in vigore del 15 settembre segnano due momenti distinti. Nel febbraio 1947 Silvio Zulle era già un bambino in partenza da Pola. La sua fotografia documenta un viaggio. Per stabilire quale procedura seguì la famiglia occorrerebbero le relative carte amministrative.",
+          "en": "The signature on 10 February and entry into force on 15 September mark different moments. In February 1947 Silvio Zulle was already leaving Pula as a child. His photograph documents a journey. Establishing which legal procedure the family followed would require their administrative records.",
+          "sl": "Podpis 10. februarja in začetek veljavnosti 15. septembra sta različna mejnika. Februarja 1947 je Silvio Zulle kot otrok že odhajal iz Pulja. Njegova fotografija dokumentira potovanje. Za razjasnitev upravnega postopka njegove družine bi potrebovali ustrezne spise."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Treaty of Peace with Italy, art. 19",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/1947/12/24/295/so/000/sg/pdf#page=6",
+          "detail": {
+            "it": "Paragrafi 1–3 su domicilio, opzione e trasferimento della residenza. L’art. 21 tratta separatamente il Territorio Libero di Trieste.",
+            "en": "Paragraphs 1–3 cover domicile, the option and transfer of residence. Article 21 deals separately with the Free Territory of Trieste.",
+            "sl": "Prvi trije odstavki urejajo stalno prebivališče, opcijo in preselitev. Svobodno tržaško ozemlje posebej obravnava 21. člen."
+          }
+        },
+        {
+          "title": "United Nations Treaty Collection · I-747",
+          "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028028c6f9",
+          "detail": {
+            "it": "Registrazione del trattato, testi autentici e data di entrata in vigore.",
+            "en": "Treaty record, authentic texts and entry into force.",
+            "sl": "Podatki o pogodbi, verodostojna besedila in začetek veljavnosti."
+          }
+        }
+      ],
+      "people": [
+        "silvio-zulle",
+        "nelida-milani"
+      ],
+      "facsimile": {
+        "src": "assets/parigi-articolo19-en.webp",
+        "title": {
+          "it": "Leggi l’articolo 19 nella versione inglese",
+          "en": "Read Article 19 in the English text",
+          "sl": "Preberite 19. člen v angleščini"
+        },
+        "alt": {
+          "it": "La pagina inglese del trattato con l’articolo 19 in basso a sinistra e il seguito in alto a destra.",
+          "en": "English text of the treaty. Article 19 starts at the foot of the left column and continues at the top right.",
+          "sl": "Angleško besedilo pogodbe. Začetek 19. člena je na dnu levega stolpca, nadaljevanje zgoraj desno."
+        },
+        "caption": {
+          "it": "Nel primo paragrafo compare la data del domicilio, 10 giugno 1940. Nel secondo si leggono le condizioni per l’opzione. Il terzo riguarda la possibilità che lo Stato richieda il trasferimento. Gazzetta Ufficiale, n. 295, supplemento ordinario del 24 dicembre 1947, p. 6. Riproduzione digitale gratuita e non autentica.",
+          "en": "Paragraph 1 gives the date of domicile, 10 June 1940. Paragraph 2 sets out who could opt for Italian citizenship. Paragraph 3 allowed the state to require those who opted to move. Gazzetta Ufficiale, no. 295, ordinary supplement, 24 December 1947, p. 6. Free, unofficial digital reproduction.",
+          "sl": "Prvi odstavek navaja datum stalnega prebivališča, 10. junij 1940. Drugi določa pogoje za izbiro italijanskega državljanstva. Tretji daje državi možnost, da od optantov zahteva preselitev. Gazzetta Ufficiale, št. 295, redna priloga z dne 24. decembra 1947, str. 6. Brezplačna neuradna digitalna reprodukcija."
+        },
+        "url": "https://www.gazzettaufficiale.it/eli/gu/1947/12/24/295/so/000/sg/pdf#page=6",
+        "width": 1196,
+        "height": 1700,
+        "catalogue": {
+          "id": "parigi-articolo-19-inglese",
+          "topic": "Atti e lettere",
+          "date": "1947",
+          "originalTitle": "Treaty of Peace with Italy, Article 19",
+          "by": "Gazzetta Ufficiale della Repubblica Italiana",
+          "title": {
+            "it": "La cittadinanza nei territori ceduti. Testo inglese",
+            "en": "Citizenship in the ceded territories. English text",
+            "sl": "Državljanstvo na odstopljenih ozemljih. Angleško besedilo"
+          },
+          "note": {
+            "it": "La versione inglese dell’articolo 19 compare a pagina 6 del PDF. Il testo italiano è a pagina 46 dello stesso fascicolo.",
+            "en": "The English version of Article 19 appears on page 6 of the PDF. The Italian text is on page 46 of the same issue.",
+            "sl": "Angleška različica 19. člena je na strani 6 datoteke PDF. Italijansko besedilo je na strani 46 iste številke."
+          },
+          "rights": {
+            "it": "Gazzetta Ufficiale della Repubblica Italiana. Riproduzione digitale gratuita e non autentica, tratta dal fascicolo ufficiale.",
+            "en": "Gazzetta Ufficiale della Repubblica Italiana. Free, unofficial digital reproduction from the official issue.",
+            "sl": "Gazzetta Ufficiale della Repubblica Italiana. Brezplačna neuradna digitalna reprodukcija iz uradnega lista."
+          },
+          "license": "Gazzetta Ufficiale · condizioni di riproduzione",
+          "licenseUrl": "https://www.gazzettaufficiale.it/"
+        }
+      }
+    },
+    {
+      "id": "londra",
+      "placeId": "capodistria",
+      "years": "05.10.1954",
+      "title": {
+        "it": "Chi amministrava le due zone?",
+        "en": "Who administered the two zones?",
+        "sl": "Kdo je upravljal obe coni?"
+      },
+      "paragraphs": [
+        {
+          "it": "Il Memorandum di Londra prevedeva che l’Italia e la Jugoslavia estendessero l’amministrazione civile ai settori indicati nella carta allegata. Il punto 2 riguarda il passaggio dei poteri, il punto 3 la linea fra le aree. Per seguire sul terreno il tratto presso Muggia servono entrambi. Nel testo del 1954 il verbo decisivo è amministrare.",
+          "en": "The London Memorandum provided for Italy and Yugoslavia to extend civil administration to the areas shown on its map. Paragraph 2 concerns the transfer of authority and paragraph 3 the line separating the areas. Reading the Muggia section on the map requires both. In this 1954 document the central issue is who would administer each area.",
+          "sl": "Londonski memorandum je predvidel, da bosta Italija in Jugoslavija razširili civilno upravo na območji, označeni na priloženem zemljevidu. Druga točka ureja prenos uprave, tretja pa črto med območjema. Za razumevanje njenega poteka pri Miljah je treba brati obe. Leta 1954 je bilo v ospredju vprašanje, kdo bo upravljal posamezno območje."
+        },
+        {
+          "it": "Il punto 4 rinvia allo Statuto speciale dell’allegato II. Vi si leggono impegni verso gli abitanti di lingua italiana nell’area amministrata dalla Jugoslavia e di lingua jugoslava nell’area amministrata dall’Italia, comprese disposizioni sull’istruzione e sull’uso della lingua nei rapporti con le autorità. La carta permette di situare una scuola. Per capire come vi si insegnasse occorrono registri, programmi e testimonianze locali.",
+          "en": "Paragraph 4 refers readers to the Special Statute in Annex II. It sets out commitments towards Italian speakers in the area administered by Yugoslavia and speakers of Yugoslav languages in the area administered by Italy, including education and the use of language in dealings with the authorities. A map can locate a school. Registers, syllabuses and local accounts can show how it actually taught.",
+          "sl": "Četrta točka napotuje na Posebni statut v prilogi II. V njem so določene obveznosti do italijansko govorečih na območju pod jugoslovansko upravo in do govorcev jugoslovanskih jezikov na območju pod italijansko upravo, tudi glede pouka in rabe jezika v stikih z oblastmi. Na zemljevidu lahko najdemo šolo. Kako je v njej potekal pouk, pa povedo šolske knjige, učni načrti in pričevanja."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Memorandum of Understanding regarding the Free Territory of Trieste · UNTS 3297",
+          "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028014704f",
+          "detail": {
+            "it": "Testo e allegati del Memorandum fra Italia, Regno Unito, Stati Uniti e Jugoslavia.",
+            "en": "Text and annexes of the memorandum between Italy, the United Kingdom, the United States and Yugoslavia.",
+            "sl": "Besedilo in priloge memoranduma med Italijo, Združenim kraljestvom, ZDA in Jugoslavijo."
+          }
+        },
+        {
+          "title": "United Nations Security Council · S/3301/Add.1",
+          "url": "https://digitallibrary.un.org/record/593473/files/S_3301_Add.1-EN.pdf",
+          "detail": {
+            "it": "Foglio di accompagnamento con la legenda inglese e i nomi dei firmatari. Il tracciato si consulta nella tavola a colori allegata al memorandum.",
+            "en": "Cover sheet with the English legend and the names of the signatories. The colour map attached to the memorandum shows the boundary lines.",
+            "sl": "Spremni list z angleško legendo in imeni podpisnikov. Potek mejnih črt prikazuje barvni zemljevid, priložen memorandumu."
+          }
+        },
+        {
+          "title": "Annex I · Memorandum of Understanding regarding the Free Territory of Trieste",
+          "url": "https://treaties.un.org/doc/Treaties/1956/04/19560425%2009-09%20AM/I-3297-vol-235-map-.color.pdf",
+          "by": "United Nations Treaty Collection · UNTS 3297",
+          "date": "1954",
+          "detail": {
+            "it": "Tavola originale a colori. La legenda distingue la linea fra le due amministrazioni civili dal confine fra la Jugoslavia e il Territorio Libero di Trieste.",
+            "en": "The original colour map. Its legend distinguishes the boundary between the two areas of civil administration from the border between Yugoslavia and the Free Territory of Trieste.",
+            "sl": "Izvirni barvni zemljevid. Legenda ločuje črto med območjema civilnih uprav od meje med Jugoslavijo in Svobodnim tržaškim ozemljem."
+          }
+        }
+      ],
+      "people": []
+    },
+    {
+      "id": "osimo",
+      "placeId": "trieste",
+      "years": "10.11.1975 · 03.04.1977",
+      "title": {
+        "it": "Osimo, dal confine alla protezione delle minoranze",
+        "en": "Osimo, the boundary and minority protection",
+        "sl": "Osimo, državna meja in varstvo manjšin"
+      },
+      "paragraphs": [
+        {
+          "it": "Il trattato firmato a Osimo nel 1975 ed entrato in vigore il 3 aprile 1977 definì il segmento di frontiera che il trattato di pace del 1947 aveva lasciato senza delimitazione fra i due Stati. L’articolo 1 rimanda a una descrizione e a carte allegate. L’articolo 8 impegna ciascuna parte a mantenere nel proprio ordinamento il livello di tutela dei gruppi etnici previsto dallo Statuto speciale del 1954.",
+          "en": "Signed at Osimo in 1975 and in force from 3 April 1977, the treaty defined the section of the frontier between the two states left undelimited by the 1947 peace treaty. Article 1 refers to a written description and maps. Under Article 8 each party undertook to maintain in its domestic law the level of protection for the ethnic groups provided by the 1954 Special Statute.",
+          "sl": "Pogodba, podpisana leta 1975 v Osimu, je začela veljati 3. aprila 1977. Določila je odsek državne meje, ki ga mirovna pogodba iz leta 1947 med državama še ni razmejila. Prvi člen napotuje na opis in zemljevide v prilogah. Z osmim členom se je vsaka pogodbenica zavezala, da bo v notranjem pravnem redu ohranila raven varstva narodnostnih skupin, kakršno je določal Posebni statut iz leta 1954."
+        },
+        {
+          "it": "Gli accordi di Osimo comprendevano anche la cooperazione economica. Lo storico Benedetto Zaccaria, seguendo il negoziato dal lato jugoslavo, mette in luce l’interesse di esponenti economici sloveni e croati per gli scambi con l’Italia e per l’accesso al Mercato comune europeo. Questa prospettiva aiuta a capire perché una trattativa sul confine parlasse anche di fabbriche e dogane.",
+          "en": "The Osimo agreements also addressed economic cooperation. Following the negotiations from the Yugoslav side, historian Benedetto Zaccaria shows the interest that Slovene and Croatian economic actors took in trade with Italy and access to the European Common Market. This helps explain why talks about a border also concerned factories and customs duties.",
+          "sl": "Osimski sporazumi so zajeli tudi gospodarsko sodelovanje. Zgodovinar Benedetto Zaccaria na jugoslovanski strani pogajanj pokaže zanimanje slovenskih in hrvaških gospodarskih krogov za trgovanje z Italijo in dostop do evropskega skupnega trga. Tako postane razumljivo, zakaj je ob pogajanjih o meji tekla beseda tudi o tovarnah in carinah."
+        }
+      ],
+      "sources": [
+        {
+          "title": "United Nations Treaty Collection · I-24848",
+          "url": "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=08000002800cda20",
+          "detail": {
+            "it": "Trattato di Osimo, artt. 1, 7 e 8, allegati e data di entrata in vigore.",
+            "en": "Treaty of Osimo, Articles 1, 7 and 8, annexes and entry into force.",
+            "sl": "Osimska pogodba, 1., 7. in 8. člen, priloge in začetek veljavnosti."
+          }
+        },
+        {
+          "title": "Benedetto Zaccaria, Yugoslavia, Italy, and European integration: was Osimo 1975 a Pyrrhic victory?",
+          "url": "https://research.unipd.it/handle/11577/3440944",
+          "detail": {
+            "it": "Cold War History, 20, pp. 503–520. Studio sul versante economico e diplomatico degli accordi.",
+            "en": "Cold War History, 20, pp. 503–520. A study of the economic and diplomatic aspects of the agreements.",
+            "sl": "Cold War History, 20, str. 503–520. Raziskava gospodarskih in diplomatskih vidikov sporazumov."
+          },
+          "by": "Benedetto Zaccaria · Cold War History, 20 (4), pp. 503–520",
+          "date": "2019–2020"
+        }
+      ],
+      "people": []
+    }
+  ],
+  "people": []
+}

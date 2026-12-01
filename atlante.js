@@ -91,23 +91,48 @@ Object.assign(sources, {
 });
 
 const eras = {
-  medioevo: null,
   porti:{
-    dates:"1688–1847",plate:"coronelliIstria",title:"Una costa, più sovranità. I porti dell’Adriatico",
-    dek:"Nel 1688 un cartografo veneziano disegnò l’Adriatico da una sponda all’altra. A Trieste e a Fiume il secolo successivo portò nuovi privilegi commerciali. Seguire una carta nautica, una lettera di lavoro e una nave sperimentale permette di vedere come si costruirono le rotte fra città governate da autorità diverse.",
-    sections:[
-      {title:"Leggere i nomi incisi nel 1688",text:"Nel Golfo di Venezia di Vincenzo Maria Coronelli si leggono Trieste, Pirano, Pola e Fiume. Al largo della costa istriana compaiono le isole di Cherso e Veglia. Al nome Golfo di Venezia si affianca sulla carta la forma latina Mare Adriaticum. Chi consulta la tavola può seguire le coste o riconoscere scali e isole. Per sapere quali dazi si pagavano in uno scalo occorre anche la documentazione di chi lo amministrava.",refs:["coronelli1688"]},
-      {title:"Che cosa significava porto franco",text:"L’Archivio di Stato di Trieste data al 2 giugno 1717 il provvedimento sulla libertà di navigazione nell’Adriatico e al 18 marzo 1719 l’istituzione dei porti franchi di Trieste e Fiume. Che cosa cambiava per i mercanti? Potevano entrare e uscire dai porti senza chiedere uno speciale permesso. La concessione aveva anche dei limiti. Nella raccolta del 1755 si legge la patente del 1725 con le istruzioni per i tribunali che giudicavano il contrabbando.",refs:["portoFrancoPatenti","freePort","rijeka"]},
-      {title:"Lettere tra il porto e il Cairo",text:"Nel gennaio 1783 Simone Assemani scrisse da Trieste a Giuseppe Garampi. Se il mercante Zaccar fosse partito, alla casa commerciale sarebbe servito qualcuno che sapesse leggere e scrivere in arabo. L’offerta prevedeva duecento fiorini e l’invio gratuito delle lettere personali di Assemani. A Garampi confessò di essere tentato. Quando scrisse, doveva ancora decidere.",refs:["pontani","freePort"]},
-      {title:"Le terre della Repubblica di Venezia",text:"Il trattato di Campoformio del 1797 cambiò la carta politica. Nell’articolo VI la Francia acconsentiva a che l’imperatore ottenesse Venezia, l’Istria e la Dalmazia già veneziane, insieme alle isole adriatiche elencate nella clausola. Trieste e Fiume avevano già una storia asburgica. L’espressione «confine orientale italiano», usata per l’età degli Stati nazionali, richiede dunque cautela quando si torna a questa costa settecentesca.",refs:["campoformio1797","portoFrancoPatenti","rijeka"]},
-      {title:"Un’elica da provare nel porto",text:"Nel novembre 1826 Joseph Ressel presentò a Trieste una domanda relativa a una ruota motrice a vite. La descrizione si conserva nella raccolta dei privilegi di Vienna. Nel 1829 la Civetta, costruita per provare l’elica, uscì nel porto di Trieste. Un guasto al condotto del vapore fermò la nave e le autorità vietarono altre prove. La propulsione a vite si diffuse negli anni successivi grazie anche a progetti sviluppati in Inghilterra e in Francia.",refs:["priv-746","unesco-ressel","museo-mare"]}
+  "dates": "1800–1847",
+  "plate": "morpurgo1890",
+  "title": "Trieste nella prima metà dell’Ottocento",
+  "dek": "Nel giro di dodici anni due abitanti di Trieste affidarono alla carta un progetto e una poesia. Il forestale Joseph Ressel cercava il riconoscimento del suo lavoro. Rachel Morpurgo chiedeva al cugino di leggere i suoi versi. I loro manoscritti permettono di entrare nella città attraverso due ambienti che nei registri del porto si vedono appena.",
+  "sections": [
+    {
+      "title": "Un forestale presenta un progetto",
+      "text": "Il 28 novembre 1826 Ressel depositò a Trieste la descrizione di una ruota motrice a vite. Sul documento indicò il proprio incarico nell’amministrazione dei boschi del Litorale. Nel 1829 la nave sperimentale Civetta uscì nel porto. Un guasto al condotto del vapore interruppe la prova. A Vienna si possono leggere le pagine del progetto accanto ai disegni.",
+      "refs": [
+        "priv-746",
+        "museo-mare"
+      ]
+    },
+    {
+      "title": "Un sonetto viaggia con una lettera",
+      "text": "Il 12 dicembre 1838 Rachel Morpurgo scrisse da Trieste a Samuel David Luzzatto. Sulla stessa carta si incontrano il messaggio in italiano e un sonetto in ebraico. Nel 1847 una sua poesia raggiunse i lettori della rivista viennese Kokheve Yitzḥak. Accostare la lettera alla pubblicazione fa vedere come i versi passarono dalla corrispondenza familiare alla stampa.",
+      "refs": [
+        "morpurgo-1838",
+        "morpurgo-stampa"
+      ]
+    }
+  ],
+  "links": [
+    [
+      "vite/joseph-ressel",
+      "Joseph Ressel"
     ],
-    links:[["carta/1688","Esplora la tavola di Coronelli"],["carta/1784","Esplora la carta di Furlanetto"],["carta/confronto","Confronta i toponimi sulle due carte"],["luoghi/trieste","Il porto di Trieste"],["luoghi/fiume","Fiume fra porto franco e Corona ungherese"]]
-  },
+    [
+      "vite/rachel-morpurgo",
+      "Rachel Morpurgo"
+    ],
+    [
+      "luoghi/trieste",
+      "Trieste / Trst"
+    ]
+  ]
+},
   impero:{
     dates:"1848–1914",plate:"triesteSquare",title:"Porti e società della monarchia asburgica",dek:"Trieste e Fiume crebbero grazie ai rapporti con l’entroterra. Le loro popolazioni parlavano più lingue e vivevano entro ordinamenti diversi. Nell’Ottocento questi rapporti diventarono anche oggetto di competizione politica.",
     sections:[
-      {title:"Due porti, due rapporti con l’Impero",text:"A Trieste l’istituzione del porto franco nel 1719 aveva dato ai mercanti una ragione per stabilirsi sulla costa asburgica. L’Archivio di Stato conserva le carte della Deputazione di Borsa, attraverso cui il ceto mercantile organizzò i propri interessi. Fiume fu anch’essa porto franco. Dal 1779 il suo rapporto con la Corona ungherese ne indirizzò lo sviluppo. Nella seconda metà dell’Ottocento ciò che accadeva nei due porti dipendeva tanto dalle decisioni di Vienna e Budapest quanto dalle loro relazioni con l’Istria e la costa croata.",refs:["freePort","rijeka"]},
+      {title:"Due porti, due rapporti con l’Impero",text:"Nell’Ottocento i mercanti di Trieste si rivolgevano alle autorità anche attraverso le proprie istituzioni. L’Archivio di Stato conserva le carte della Deputazione di Borsa. A Fiume il governo del porto dipendeva da accordi diversi. La città tornò sotto l’amministrazione ungherese nel 1822, passò a quella croata nel 1848 e dal 1870 ebbe un governatore legato a Budapest. Per ricostruire il lavoro sulle banchine occorrono anche i registri delle merci, gli orari dei treni e i verbali delle assemblee operaie.",refs:["freePort","rijeka"]},
       {title:"Le lingue contate e le vite che sfuggono al censimento",text:"Nel censimento del 1910 la lingua d’uso serviva a classificare la popolazione. Marco Bresciani riporta per Trieste circa 119.000 persone di lingua italiana e quasi 57.000 di lingua slovena, accanto a gruppi di lingua tedesca e serbo-croata. Vi vivevano inoltre decine di migliaia di cittadini del Regno d’Italia. Cittadinanza e lingua d’uso rispondevano a due domande diverse. Per capire una famiglia che parlava una lingua in casa e ne usava un’altra al lavoro occorrono fonti capaci di seguire quelle pratiche.",refs:["bresciani"]},
       {title:"La politica entra nelle istituzioni cittadine",text:"Il 17 giugno 1848 un supplemento del periodico L’Istria pubblicò in italiano, tedesco, sloveno e croato una deliberazione dell’Assemblea di Francoforte sulle nazionalità. Il catalogo storico compilato da Elio Apih registra l’uso delle quattro lingue nello stesso fascicolo. Nei decenni seguenti scuole, giornali, sale teatrali e associazioni sportive divennero luoghi in cui si affermavano programmi nazionali italiani, sloveni e croati. L’appartenenza sociale e il rapporto con la monarchia attraversavano questi schieramenti. Il Narodni dom di Trieste lo mostra in concreto. Una famiglia vi trovava un ambulatorio, uno studente un insegnante di musica e un’associazione una sala pubblica. Rivendicare il diritto di usare una lingua significava anche difendere l’accesso a questi servizi.",refs:["stampa1848","commission","triesteLife"]}
     ],links:[["trieste/piazza","Il Narodni dom prima dell’incendio"],["gorizia/cartolina","La Transalpina nella monarchia asburgica"]]
@@ -260,13 +285,8 @@ const editorialNotes = {
 };
 
 const chronology = [
-  ["1688","Il Golfo di Venezia nella carta di Coronelli","La data incisa sulla tavola è 1688. Nel volume di Coronelli la tavola riunisce in un solo sguardo le due sponde dell’Adriatico.","porti","coronelli1688"],
-  ["2 giugno 1717 / 18 marzo 1719","Navigazione adriatica e porti franchi","Due provvedimenti di Carlo VI riguardano la libertà di navigazione e le franchigie concesse a Trieste e Fiume. La raccolta conservata a Trieste richiama entrambi.","porti","portoFrancoPatenti"],
-  ["10 gennaio 1783","Un traduttore per il commercio con il Levante","Da Trieste Simone Assemani scrive a Giuseppe Garampi a proposito dell’offerta di lavoro del banco Belletti-Zaccar.","porti","pontani"],
-  ["1784","Una carta marittima del Golfo di Venezia","Lodovico Furlanetto pubblica a Venezia una carta per la navigazione nell’Adriatico. Il foglio porta la firma dell’incisore Andrea Fornari.","porti","furlanetto1784"],
-  ["17 ottobre 1797","Trattato di Campoformio","L’articolo VI assegna all’imperatore territori già veneziani in Istria e Dalmazia. Trieste e Fiume erano già porti asburgici.","porti","campoformio1797"],
-  ["1826–1829","Una vite per la navigazione a vapore","Alla domanda presentata da Joseph Ressel a Trieste nel novembre 1826 segue la prova nel porto di Trieste a bordo della Civetta nel 1829.","porti","priv-746"],
-  ["12 dicembre 1838","Una lettera in italiano e un sonetto in ebraico","Da Trieste Rachel Morpurgo scrive al cugino Samuel David Luzzatto. Il documento, oggi a Roma, conserva un sonetto nei caratteri ebraici detti rashì.","porti","morpurgo-1838"],
+  ["1826–1829","Una vite per la navigazione a vapore","Alla domanda presentata da Joseph Ressel a Trieste nel novembre 1826 segue la prova nel porto di Trieste a bordo della Civetta nel 1829.","porti","priv-746",{href:"persone/joseph-ressel/index.html",title:"Joseph Ressel"}],
+  ["12 dicembre 1838","Una lettera in italiano e un sonetto in ebraico","Da Trieste Rachel Morpurgo scrive al cugino Samuel David Luzzatto. Il documento, oggi a Roma, conserva un sonetto nei caratteri ebraici detti rashì.","porti","morpurgo-1838",{href:"persone/rachel-morpurgo/index.html",title:"Rachel Morpurgo"}],
   ["1848","La stampa istriana e le nazionalità","Il supplemento del 17 giugno a L’Istria pubblica in quattro lingue una deliberazione dell’Assemblea di Francoforte.","impero","stampa1848"],
   ["28 settembre 1899","Il ginnasio croato di Pisino","Naša sloga pubblica i risultati delle ammissioni. Su 128 candidati, 101 si iscrivono al nuovo ginnasio. Il giornale indica anche i luoghi da cui provengono.","impero","mandic-giornale"],
   ["1904–1906","Il Narodni dom e la Transalpina","A Trieste entra in attività il Narodni dom. Nel 1906 l’apertura della linea Jesenice–Trieste dà a Gorizia una seconda stazione.","impero","railHistory"],

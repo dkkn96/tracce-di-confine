@@ -1,9 +1,9 @@
 "use strict";
 
 const visualDocuments = [
+  ...researchDocuments,
   ...adriaticStudyDocuments,
   ...stampaDocumentEntries,
-  ...medievalDocuments,
   ...carsoDocumentEntries,
   {
     id:"vergarolla-nomi-arena",title:"Francesco, Maria e Sergio nell’elenco di Lino Vivoda",date:"30 agosto 2009",
@@ -60,13 +60,6 @@ const visualDocuments = [
     note:"Foglio recto della carta marittima di Lodovico Furlanetto, incisa da Andrea Fornari e datata 1784. Il disegno registra coste, porti, isole e sondaggi; il cartiglio nomina Corfù, Ceffalonia, S. Maura e Zante.",
     related:[{href:"#carta/1784",label:"Apri le cinque inquadrature della carta"},{href:"#carta/confronto",label:"Confronta Coronelli e Furlanetto"},{href:"#atlante/porti",label:"Leggi il periodo dei porti"}],
     rightsNote:"Riuso non commerciale secondo le condizioni di Gallica, con la menzione «Source gallica.bnf.fr / Bibliothèque nationale de France». Il riuso commerciale richiede una licenza BnF."
-  },
-  {
-    id:"assemani-1790", title:"Il frontespizio del libro di Simone Assemani", date:"1790 · Padova",
-    plates:["assemaniTitle"], sourceId:"assemani-frontespizio", topic:"Giornali e libri",
-    note:"Il titolo latino nomina il globo celeste arabo-cufico del Museo Borgiano. È un libro pubblicato sette anni dopo la lettera di Assemani sui mercanti di Trieste.",
-    related:[{href:"#vite/simone-assemani",label:"La storia di Simone Assemani"}],
-    rightsNote:"Pubblico dominio, Public Domain Mark 1.0. Riproduzione digitale BEIC."
   },
   {
     id:"morpurgo-1890", title:"Rachel Morpurgo nelle pagine di Ugav Rachel", date:"1890 · pubblicazione",

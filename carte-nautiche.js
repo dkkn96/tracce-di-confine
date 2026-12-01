@@ -17,7 +17,7 @@ const coronelliViews = {
     title:"L’Istria e le isole del Quarnaro",
     alt:"Particolare della carta incisa. L’Istria scende verso Pola. A est si leggono Cherso, Veglia e le altre isole.",
     caption:"Dal Friuli e dalla laguna veneta si segue la costa fino a Pola. Al largo compaiono le isole. Fra mare e terra Coronelli lascia nomi grandi per le regioni e una scrittura più minuta per scali, punte e centri abitati.",
-    links:[["vite/simone-assemani","Un’offerta di lavoro nel porto di Trieste, 1783"],["atlante/porti","Le istituzioni delle città portuali"]]
+    links:[["vite/joseph-ressel","Joseph Ressel"],["atlante/porti","Le istituzioni delle città portuali"]]
   },
   golfo:{
     label:"Trieste e Pirano",plate:"coronelliGolfo",size:[1050,603],smallWidth:850,
@@ -70,7 +70,7 @@ function coronelliPage(requested) {
     <p class="lead">Segui la costa da Trieste fino a Pola e a Fiume. Ingrandendo il foglio si leggono i nomi di scogli, isole e approdi che Coronelli incise nel 1688.</p>
     <nav class="nautical-views" aria-label="Inquadrature della tavola">${controls}</nav>
     <div class="nautical-layout"><figure class="historical-window"><button type="button" class="map-detail-photo" data-open-plate="${view.plate}" aria-haspopup="dialog" aria-label="Ingrandisci · ${escapeText(view.title)}">
-    <img src="${plate.src}" srcset="assets/coronelli-${id}-mobile.webp ${view.smallWidth}w, ${plate.src} ${plate.width}w" sizes="(max-width:760px) 100vw, 66vw" width="${plate.width}" height="${plate.height}" alt="${escapeText(plate.alt)}"><span>${icon("focus")} Ingrandisci</span></button>
+    <img src="${plate.src}" srcset="${window.atlasEdition?.asset('assets/coronelli-'+id+'-mobile.webp') || 'assets/coronelli-'+id+'-mobile.webp'} ${view.smallWidth}w, ${plate.src} ${plate.width}w" sizes="(max-width:760px) 100vw, 66vw" width="${plate.width}" height="${plate.height}" alt="${escapeText(plate.alt)}"><span>${icon("focus")} Ingrandisci</span></button>
     <figcaption>${plateCredit(plate)}</figcaption></figure>
     <section class="nautical-note"><h2>${escapeText(view.title)}</h2><p>${escapeText(view.caption)}</p>
     <h3>Segui questi luoghi</h3>${entryLinks(view.links)}</section></div>
@@ -100,7 +100,7 @@ const furlanettoViews = {
     title:"La carta e le rotte dell’Adriatico",
     alt:"Carta marittima del Golfo di Venezia con il bacino adriatico, le coste, le isole, le linee nautiche e una scala lineare.",
     caption:"Il foglio inquadra l’Adriatico e si estende verso le isole ioniche elencate nel cartiglio. Rombi e linee attraversano il mare; una scala lineare occupa il margine inferiore.",
-    links:[["carta/1688","La carta di Coronelli del 1688"],["carta/confronto","Confronta i toponimi sulle due carte"],["atlante/porti","Il periodo dei porti, 1688–1847"]]
+    links:[["carta/1688","La carta di Coronelli del 1688"],["carta/confronto","Confronta i toponimi sulle due carte"],["atlante/porti","Trieste nella prima metà dell’Ottocento"]]
   },
   "trieste-capodistria":{
     label:"Trieste e Capo d’Istria",plate:"furlanettoTrieste",size:[1700,1599],phoneSize:[750,706],
@@ -238,7 +238,7 @@ function comparisonPage(requestedArea,requestedYear) {
     <div class="comparison-figures" data-selected-year="${year}">${comparisonFigure("1688",area)}${comparisonFigure("1784",area)}</div>
     <p class="comparison-caveat">Coronelli disegnò la costa alla scala di circa 1:1.720.000 e la carta di Furlanetto la rappresenta a circa 1:822.000. Qui i particolari sono ingranditi per rendere leggibili i nomi.</p>
     <p class="comparison-context">Il cartiglio della carta di Coronelli porta la data 1688. Il volume dell’Atlante Veneto termina con MDCXCI (1691). La scheda Rumsey indica anche il 1693 nel campo «Pub Date».</p>
-    <nav class="comparison-next" aria-label="Altri percorsi cartografici">${entryLinks([["carta/1688","Esplora la carta completa di Coronelli"],["carta/1784","Esplora le cinque inquadrature di Furlanetto"],["atlante/porti","Leggi il periodo dei porti, 1688–1847"]])}</nav>
+    <nav class="comparison-next" aria-label="Altri percorsi cartografici">${entryLinks([["carta/1688","Esplora la carta completa di Coronelli"],["carta/1784","Esplora le cinque inquadrature di Furlanetto"],["atlante/porti","Trieste nella prima metà dell’Ottocento"]])}</nav>
     <details class="reading-detail person-bibliography"><summary><span>Provenienza, date e diritti</span>${icon("plus")}</summary><div>${recordCard("coronelli1688")}${recordCard("furlanetto1784")}<p>${escapeText(coronelliLicense)}</p></div></details>
     </article>`;
   if (requestedYear && (requestedYear==="1688" || requestedYear==="1784") && window.matchMedia("(max-width:899px)").matches) return `compare-year-${id}-${year}`;

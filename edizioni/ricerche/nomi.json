@@ -1,0 +1,605 @@
+{
+  "id": "nomi",
+  "title": {
+    "it": "Repertorio dei nomi dei luoghi",
+    "en": "Gazetteer of place names",
+    "sl": "Imenoslovje krajev"
+  },
+  "intro": {
+    "it": "La carta e le testimonianze usano nomi formati in tempi e lingue diversi. Le forme sono trascritte dalle fonti citate: da sole non indicano ufficialità, diffusione o prevalenza storica. Alcuni punti individuano un edificio o un sito memoriale, mentre il nome storico di un’isola o di un’area può riferirsi a uno spazio molto più ampio. Gorizia e Nova Gorica sono città distinte.",
+    "en": "The map and testimonies use names formed in different periods and languages. The forms are transcribed from the cited sources; by themselves, they do not establish official status, prevalence or historical predominance. Some map points mark a building or memorial site, while a historical island or area name may refer to a much wider space. Gorizia and Nova Gorica are distinct cities.",
+    "sl": "Zemljevid in pričevanja uporabljajo imena, nastala v različnih obdobjih in jezikih. Oblike so prepisane iz navedenih virov; same po sebi ne dokazujejo uradnega statusa, razširjenosti ali zgodovinske prevlade. Nekatere točke označujejo stavbo ali spominsko območje, zgodovinsko ime otoka ali pokrajine pa lahko zajema precej širši prostor. Gorica in Nova Gorica sta različni mesti."
+  },
+  "image": {
+    "src": "assets/trieste-1959-golfo.webp",
+    "alt": {
+      "it": "Trieste sul golfo, Muggia sulla sponda meridionale e le indicazioni americane in rosso sopra la topografia in nero.",
+      "en": "Trieste on the gulf, Muggia on the southern shore, and U.S. annotations in red over the black topography.",
+      "sl": "Trst ob zalivu, Milje na južni obali ter ameriške oznake v rdeči barvi na črni topografski podlagi."
+    },
+    "credit": {
+      "it": "U.S. Department of State, Map Division · base cartografica dell’Army Map Service del 1946 · Princeton University Library, foglio del 1959",
+      "en": "U.S. Department of State, Map Division · 1946 Army Map Service base map · Princeton University Library, 1959 sheet",
+      "sl": "U.S. Department of State, Map Division · kartografska osnova Army Map Service iz leta 1946 · Princeton University Library, list iz leta 1959"
+    },
+    "url": "https://catalog.princeton.edu/catalog/99131562859406421",
+    "license": "Copyright Not Evaluated",
+    "licenseUrl": "https://maps.princeton.edu/catalog/princeton-dcwp988z99v"
+  },
+  "places": [
+    {
+      "id": "gorizia",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Gorizia"
+        },
+        {
+          "lang": "sl",
+          "name": "Gorica"
+        }
+      ],
+      "note": {
+        "it": "La voce riguarda Gorizia/Gorica, città sul lato italiano. Nova Gorica è un’altra città, costruita sul lato jugoslavo dopo che il confine del 1947 lasciò la stazione della Transalpina oltre la linea. Oggi le due amministrazioni collaborano sul piazzale europeo e in progetti transfrontalieri: Nova Gorica non è una variante del nome Gorizia.",
+        "en": "This entry concerns Gorizia/Gorica, the city on the Italian side. Nova Gorica is a separate city, built on the Yugoslav side after the 1947 border left the Transalpina station across the line. Today the two municipalities cooperate on the European square and in cross-border projects; Nova Gorica is not a variant of the name Gorizia.",
+        "sl": "Zapis se nanaša na Gorico/Gorizio, mesto na italijanski strani. Nova Gorica je drugo mesto, zgrajeno na jugoslovanski strani, potem ko je meja leta 1947 postajo Transalpina pustila čez mejo. Danes občini sodelujeta pri Evropskem trgu in čezmejnih projektih; Nova Gorica ni različica imena Gorica."
+      },
+      "sources": [
+        {
+          "title": "Seznam tujih zemljepisnih imen",
+          "url": "https://www.gov.si/assets/organi-v-sestavi/GURS/Dokumenti/Delovna_telesa/KSZI/Publikacije/seznam_tujih_zemljepisnih_imen.pdf#page=15"
+        },
+        {
+          "title": "Piazza Transalpina – Trg Evrope",
+          "url": "https://app.go2025.eu/it/importazioni/pois/piazza-transalpina-trg-evrope"
+        },
+        {
+          "title": "Evropska sredstva za revitalizacijo Trga Evrope",
+          "url": "https://www.gov.si/novice/2024-10-25-evropska-sredstva-za-revitalizacijo-trga-evrope/"
+        },
+        {
+          "title": "GO2025: The City Yet to Become",
+          "url": "https://culture.gov.si/en/GO2025_The_City_Yet_to_Become"
+        }
+      ]
+    },
+    {
+      "id": "borovnica",
+      "forms": [
+        {
+          "lang": "sl",
+          "name": "Borovnica"
+        }
+      ],
+      "note": {
+        "it": "Il punto della carta indica il centro abitato di Borovnica, non il luogo preciso del campo postbellico: la ricerca di Urška Lampe colloca il campo nell’area di Dol pri Borovnici e tratta la reticenza locale che ne seguì. La scheda statistica slovena precisa che il comune comprende dodici insediamenti.",
+        "en": "The map point marks the settlement of Borovnica, not the precise site of the postwar camp: Urška Lampe’s study places the camp in the area of Dol pri Borovnici and examines the local silence that followed. Slovenia’s statistical profile notes that the municipality includes twelve settlements.",
+        "sl": "Točka na zemljevidu označuje naselje Borovnica, ne natančne lokacije povojnega taborišča: raziskava Urške Lampe taborišče umešča na območje Dola pri Borovnici in obravnava poznejši molk v lokalni skupnosti. Statistični profil Slovenije navaja, da občina obsega dvanajst naselij."
+      },
+      "sources": [
+        {
+          "title": "Borovnica – Slovenske regije in občine v številkah",
+          "url": "https://www.stat.si/obcine/sI/Municip/Index/9"
+        },
+        {
+          "title": "Spomin in pozaba v Jugoslaviji po drugi svetovni vojni: primer taborišča Borovnica v Sloveniji",
+          "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3ADOC-64FANEGX",
+          "by": "Urška Lampe · Acta Histriae",
+          "date": "2021 · 29 (1), 135–158"
+        }
+      ]
+    },
+    {
+      "id": "trieste",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Trieste"
+        },
+        {
+          "lang": "sl",
+          "name": "Trst"
+        }
+      ],
+      "note": {
+        "it": "Il repertorio geografico governativo sloveno registra Trst come esonimo sloveno corrispondente a Trieste; una carta istituzionale dello stesso Paese stampa insieme TRIESTE/TRST. Nell’atlante, il punto cittadino fa da riferimento a porto, Narodni dom e Risiera: luoghi distinti, con archivi e testimonianze proprie.",
+        "en": "Slovenia’s government gazetteer records Trst as the Slovene exonym for Trieste; another government map prints TRIESTE/TRST together. In the atlas, the city point frames stories about the port, the Narodni dom and the Risiera: separate sites with their own archives and testimonies.",
+        "sl": "Slovenski vladni imenik zemljepisnih imen beleži Trst kot slovensko ime za italijansko mesto Trieste; drug državni zemljevid navaja TRIESTE/TRST skupaj. V atlasu mestna točka povezuje zgodbe o pristanišču, Narodnem domu in Rižarni: gre za ločene kraje z lastnimi arhivi in pričevanji."
+      },
+      "sources": [
+        {
+          "title": "Imenik zemljepisnih imen Državne pregledne karte Republike Slovenije v merilu 1 : 250 000",
+          "url": "https://www.gov.si/assets/organi-v-sestavi/GURS/Dokumenti/Delovna_telesa/KSZI/Publikacije/imenik_DPK_250.pdf#page=1"
+        },
+        {
+          "title": "Profil kopalne vode Naravno kopališče Salinera",
+          "url": "https://www.gov.si/assets/ministrstva/MOP/MNVP/Dokumenti/Voda/profili_kopalnih_voda/profil_KV_35_salinera.pdf#page=35"
+        }
+      ]
+    },
+    {
+      "id": "capodistria",
+      "forms": [
+        {
+          "lang": "sl",
+          "name": "Koper"
+        },
+        {
+          "lang": "it",
+          "name": "Capodistria"
+        }
+      ],
+      "note": {
+        "it": "Lo statuto municipale affianca Koper e Capodistria nella denominazione della città e prescrive l’uso bilingue dei nomi di località e vie nell’area etnicamente mista definita dalla norma. La carta slovena li stampa insieme sulla costa. Questa attestazione documenta una cornice amministrativa specifica, non una regola da estendere automaticamente a tutte le località adriatiche.",
+        "en": "The municipal statute pairs Koper and Capodistria in the city’s name and requires place and street names to be used bilingually in the ethnically mixed area defined by the law. A Slovenian government map prints the pair together on the coast. This documents a specific administrative framework, not a rule that can be extended to every Adriatic locality.",
+        "sl": "Občinski statut v imenu mesta navaja Koper in Capodistrio ter določa dvojezično rabo krajevnih in uličnih imen na narodnostno mešanem območju, opredeljenem s predpisi. Slovenski državni zemljevid oba zapisa prikazuje skupaj na obali. To potrjuje poseben upravni okvir, ki ga ni mogoče samodejno razširiti na vse jadranske kraje."
+      },
+      "sources": [
+        {
+          "title": "Statut Mestne občine Koper",
+          "url": "https://www.koper.si/wp-content/uploads/2026/09/Statut-Mestne-obcine-Koper-NPB7.pdf#page=3"
+        },
+        {
+          "title": "Profil kopalne vode Naravno kopališče Salinera",
+          "url": "https://www.gov.si/assets/ministrstva/MOP/MNVP/Dokumenti/Voda/profili_kopalnih_voda/profil_KV_35_salinera.pdf#page=35"
+        }
+      ]
+    },
+    {
+      "id": "istria",
+      "forms": [
+        {
+          "lang": "hr",
+          "name": "Labinci"
+        },
+        {
+          "lang": "it",
+          "name": "Santa Domenica di Visinada"
+        }
+      ],
+      "note": {
+        "it": "L’ID cartografico `istria` punta a Labinci, non all’intera penisola: l’inventario dell’Archivio di Stato di Zara registra LABINCI (Santa Domenica di Visinada) e il suo piano catastale originale del 1820. Kaštelir e Labinci sono due villaggi oggi raccolti in un comune; questa Santa Domenica non è Sveta Nedelja presso Albona.",
+        "en": "Map ID `istria` points to Labinci, not to the whole peninsula: the Zadar State Archives inventory records LABINCI (Santa Domenica di Visinada) and its original cadastral plan from 1820. Kaštelir and Labinci are two villages now grouped in one municipality; this Santa Domenica is not Sveta Nedelja near Albona.",
+        "sl": "Kartografski ID `istria` kaže na Labince, ne na celoten polotok: inventar Državnega arhiva v Zadru navaja LABINCI (Santa Domenica di Visinada) in izvirni katastrski načrt iz leta 1820. Kaštelir in Labinci sta danes združena v eno občino; ta Santa Domenica ni Sveta Nedelja pri Labinu."
+      },
+      "sources": [
+        {
+          "title": "HR-DAST-152, Arhiv mapa za Istru i Dalmaciju",
+          "url": "https://www.das.hr/wp-content/uploads/2021/05/HR-DAST-152-Arhiv-mapa-za-Istru-i-Dalmaciju-Istra.pdf#page=11"
+        },
+        {
+          "title": "Kaštelir-Labinci, travel guide Istra",
+          "url": "https://www.istra.hr/en/destinations/kastelir-labinci"
+        }
+      ]
+    },
+    {
+      "id": "pisino",
+      "forms": [
+        {
+          "lang": "hr",
+          "name": "Pazin"
+        },
+        {
+          "lang": "it",
+          "name": "Pisino"
+        }
+      ],
+      "note": {
+        "it": "La mappa regionale accoppia PAZIN / PISINO e colloca nelle vicinanze Pićan/Pedena e Beram/Vermo, che sono località distinte. Beram appartenne alla contea storica di Pisino: nei testi, quindi, il nome può indicare il centro oppure, secondo il contesto, un territorio politico più ampio. Le testimonianze legate alla città non sostituiscono le coordinate dei villaggi vicini.",
+        "en": "The regional map pairs PAZIN / PISINO and shows nearby Pićan/Pedena and Beram/Vermo, which are separate settlements. Beram belonged to the historical County of Pazin; in texts, the name can therefore refer to the town or, depending on context, a wider political territory. Testimonies connected with the town do not replace the locations of nearby villages.",
+        "sl": "Regionalni zemljevid navaja PAZIN / PISINO ter bližnja Pićan/Pedeno in Beram/Vermo, ki sta ločeni naselji. Beram je pripadal zgodovinski Pazinski grofiji; v besedilih se ime zato lahko nanaša na mesto ali glede na kontekst na širše politično ozemlje. Pričevanja, povezana z mestom, ne nadomeščajo lokacij bližnjih vasi."
+      },
+      "sources": [
+        {
+          "title": "Istra: Otisak vremena = Odtis časa",
+          "url": "https://www.istra.hr/pbdownloadf/Istra_Imprint-of-Time_HR-SI.pdf#page=5"
+        },
+        {
+          "title": "Pazin (Pisino) guida turistica",
+          "url": "https://www.istra.hr/it/destinazioni/pazin"
+        }
+      ]
+    },
+    {
+      "id": "pedena",
+      "forms": [
+        {
+          "lang": "hr",
+          "name": "Pićan"
+        },
+        {
+          "lang": "it",
+          "name": "Pedena"
+        }
+      ],
+      "note": {
+        "it": "Le forme Pićan e Pedena sono affiancate dalla mappa regionale. Il portale turistico croato colloca qui una sede vescovile che, secondo la scheda, durò dalla tarda antichità fino alla fine del XVIII secolo. Il nome identifica il borgo sulla collina, non tutta l’Istria centrale percorsa dalle memorie del parroco Pietro Rensi.",
+        "en": "The regional map pairs Pićan and Pedena. Croatia’s tourist portal places an episcopal see here which, according to its entry, lasted from Late Antiquity to the end of the eighteenth century. The name identifies the hilltop settlement, not all of central Istria covered by the memories of parish priest Pietro Rensi.",
+        "sl": "Regionalni zemljevid navaja obliki Pićan in Pedena. Hrvaški turistični portal tu umešča škofijski sedež, ki je po navedeni razlagi trajal od pozne antike do konca 18. stoletja. Ime označuje naselje na hribu, ne celotne osrednje Istre, ki jo zajemajo spomini župnika Pietra Rensija."
+      },
+      "sources": [
+        {
+          "title": "Istra: Otisak vremena = Odtis časa",
+          "url": "https://www.istra.hr/pbdownloadf/Istra_Imprint-of-Time_HR-SI.pdf#page=5"
+        },
+        {
+          "title": "Pićan | Središnja Istra | Grad i okolica",
+          "url": "https://www.istra.hr/hr/destinacije/pazin/grad-i-okolica/887"
+        },
+        {
+          "title": "Il diario di monsignor Pietro Rensi e la sua edizione",
+          "url": "https://www.associazionedellecomunitaistriane.it/wp-content/uploads/2021/12/La-nuova-Voce-Giuliana-n.-392-16-novembre-2019.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "albona",
+      "forms": [
+        {
+          "lang": "hr",
+          "name": "Labin"
+        },
+        {
+          "lang": "it",
+          "name": "Albona"
+        }
+      ],
+      "note": {
+        "it": "La mappa turistica istriana riporta LABIN / ALBONA; l’inventario archivistico croato descrive piani catastali originali del 1820 e 1873 per la località e il suo centro urbano. Albona può quindi comparire nelle fonti come nome della città e in intestazioni catastali; non va confusa con Santa Domenica di Visinada, altra località dell’entroterra.",
+        "en": "The Istrian tourist map gives LABIN / ALBONA; the Croatian archival inventory lists original cadastral plans from 1820 and 1873 for the settlement and its urban centre. Albona may therefore appear in sources as a city name and in cadastral headings; it should not be confused with Santa Domenica di Visinada, another inland locality.",
+        "sl": "Istrski turistični zemljevid navaja LABIN / ALBONA; hrvaški arhivski inventar beleži izvirne katastrske načrte naselja in mestnega jedra iz let 1820 in 1873. Albona se zato lahko pojavlja kot ime mesta in v katastrskih naslovih; ne gre je zamenjati s Santa Domenico di Visinada, drugim krajem v notranjosti Istre."
+      },
+      "sources": [
+        {
+          "title": "Istra: Otisak vremena = Odtis časa",
+          "url": "https://www.istra.hr/pbdownloadf/Istra_Imprint-of-Time_HR-SI.pdf#page=5"
+        },
+        {
+          "title": "HR-DAST-152, Arhiv mapa za Istru i Dalmaciju",
+          "url": "https://www.das.hr/wp-content/uploads/2021/05/HR-DAST-152-Arhiv-mapa-za-Istru-i-Dalmaciju-Istra.pdf#page=11"
+        }
+      ]
+    },
+    {
+      "id": "pola",
+      "forms": [
+        {
+          "lang": "hr",
+          "name": "Pula"
+        },
+        {
+          "lang": "it",
+          "name": "Pola"
+        }
+      ],
+      "note": {
+        "it": "Le fonti turistiche croate accoppiano Pula e Pola e descrivono l’Arena romana nel centro storico. Nel dossier, il porto è anche il punto d’imbarco ricordato da Silvio Zulle: la sua data testimoniale del 2 febbraio 1947 precede la firma del trattato di pace, avvenuta il 10 febbraio. La partenza e la decisione diplomatica sono eventi distinti.",
+        "en": "Croatian tourism sources pair Pula and Pola and describe the Roman Arena in the historic centre. In the dossier, the port is also the embarkation point recalled by Silvio Zulle: his testimony dates the journey to 2 February 1947, before the peace treaty was signed on 10 February. The departure and the diplomatic decision are distinct events.",
+        "sl": "Hrvaški turistični viri navajajo Pulo in Pola skupaj ter opisujejo rimsko Areno v zgodovinskem središču. V dosjeju je pristanišče tudi kraj vkrcanja, ki se ga spominja Silvio Zulle: po njegovem pričevanju se je pot začela 2. februarja 1947, pred podpisom mirovne pogodbe 10. februarja. Odhod in diplomatska odločitev sta ločena dogodka."
+      },
+      "sources": [
+        {
+          "title": "Pula-Pola | Well-known tourist destinations",
+          "url": "https://www.istra.hr/en/destinations/855"
+        },
+        {
+          "title": "Foibe, storia di Silvio: dall’esodo alla vita da profugo",
+          "url": "https://www.avvenire.it/agora/cultura/foibe-storia-di-silvio-dallesodo-alla-vita-da-profugo_42926"
+        },
+        {
+          "title": "Trattato di pace fra l’Italia e le Potenze Alleate ed Associate, articolo 3",
+          "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=047U1430&art.dataPubblicazioneGazzetta=1947-12-24&art.flagTipoArticolo=2&art.idArticolo=3&art.idGruppo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1"
+        }
+      ]
+    },
+    {
+      "id": "fiume",
+      "forms": [
+        {
+          "lang": "hr",
+          "name": "Rijeka"
+        },
+        {
+          "lang": "it",
+          "name": "Fiume"
+        },
+        {
+          "lang": "sl",
+          "name": "Reka"
+        }
+      ],
+      "note": {
+        "it": "Le fonti del Comune affiancano Rijeka e Fiume; Rika è attestato come forma locale riferita al centro storico. Nel 1948 Sušak fu unita alla città. La testimonianza di Emilio Cristian conserva un episodio di lavoro e arresto a Fiume nel dopoguerra.",
+        "en": "Municipal sources pair Rijeka and Fiume; Rika is recorded as a local form for the historic centre. Sušak was incorporated into the city in 1948. Emilio Cristian’s testimony preserves an account of work and arrest in post-war Rijeka.",
+        "sl": "Občinski viri navajajo skupaj imeni Rijeka in Fiume; Rika je zabeležena kot lokalna oblika za staro mestno jedro. Sušak je bil mestu priključen leta 1948. Pričevanje Emilia Cristiana ohranja spomin na delo in aretacijo v povojni Reki."
+      },
+      "sources": [
+        {
+          "title": "Storia di Fiume",
+          "url": "https://www.rijeka.hr/it/amministrazione-cittadina/storia-di-fiume/?noredirect=it-IT"
+        },
+        {
+          "title": "Povijest Rijeke",
+          "url": "https://www.rijeka.hr/gradska-uprava/povijest-rijeke/"
+        },
+        {
+          "title": "Fuga dall’utopia. La tragedia dei «monfalconesi». 1947–1949",
+          "url": "https://www.novecento.org/dossier/italia-didattica/fuga-dallutopia-la-tragedia-dei-monfalconesi-1947-1949/"
+        }
+      ]
+    },
+    {
+      "id": "arbe",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Arbe"
+        },
+        {
+          "lang": "hr",
+          "name": "Rab"
+        },
+        {
+          "lang": "hr",
+          "name": "Kampor"
+        },
+        {
+          "lang": "it",
+          "name": "Campora"
+        }
+      ],
+      "note": {
+        "it": "Arbe è il nome italiano dell’isola di Rab e anche del suo capoluogo; il punto della carta, però, ricade a Kampor (Campora), località della baia dove fu allestito il campo italiano nel 1942. L’isola, il centro urbano e il sito commemorativo sono scale geografiche distinte: qui la mappa punta alla località del campo.",
+        "en": "Arbe is the Italian name for the island of Rab and also for its principal town; the map point, however, falls at Kampor (Campora), the bay-side locality where the Italian camp was established in 1942. The island, urban centre and memorial site are distinct geographic scales: here the map points to the camp locality.",
+        "sl": "Arbe je italijansko ime otoka Raba in tudi njegovega glavnega mesta; točka na zemljevidu pa leži v Kamporju (Campora), kraju ob zalivu, kjer so leta 1942 postavili italijansko taborišče. Otok, mestno središče in spominsko območje so različne prostorske ravni; tukaj zemljevid kaže kraj taborišča."
+      },
+      "sources": [
+        {
+          "title": "Arbe",
+          "url": "https://www.treccani.it/enciclopedia/arbe/"
+        },
+        {
+          "title": "Kampor",
+          "url": "https://www.enciklopedija.hr/clanak/kampor"
+        },
+        {
+          "title": "Svečano obilježena 81. obljetnica oslobođenja Koncentracijskog logora Kampor",
+          "url": "https://www.rab.hr/uncategorized/svecano-obiljezena-81-obljetnica-oslobodenja-koncentracijskog-logora-kampor/"
+        }
+      ]
+    },
+    {
+      "id": "zara",
+      "forms": [
+        {
+          "lang": "hr",
+          "name": "Zadar"
+        },
+        {
+          "lang": "it",
+          "name": "Zara"
+        }
+      ],
+      "note": {
+        "it": "Zara è una forma italiana documentata per la città oggi chiamata Zadar. L’ufficio statistico croato registra anche Jader, Idassa, Jadera e Diadora, e collega Zara alla dominazione veneziana e poi italiana. L’enciclopedia croata ricorda che i bombardamenti alleati del 1943–44 distrussero oltre il 60% del centro storico, contesto essenziale per leggere l’esodo.",
+        "en": "Zara is a documented Italian form for the city now called Zadar. Croatia’s statistical office also records Jader, Idassa, Jadera and Diadora, and links Zara to Venetian and later Italian rule. The Croatian Encyclopedia notes that Allied bombing in 1943–44 destroyed over 60% of the historic centre, an essential context for reading the exodus.",
+        "sl": "Zara je dokumentirana italijanska oblika imena mesta, ki se danes imenuje Zadar. Hrvaški statistični urad navaja tudi oblike Jader, Idassa, Jadera in Diadora ter ime Zara povezuje z beneško in poznejšo italijansko oblastjo. Hrvaška enciklopedija navaja, da je zavezniško bombardiranje v letih 1943–44 porušilo več kot 60 % starega mestnega jedra, kar je pomembno za razumevanje eksodusa."
+      },
+      "sources": [
+        {
+          "title": "Statistical Postcards of Cities: Zadar",
+          "url": "https://podaci.dzs.hr/media/qoapefdk/statistical-postcards-of-cities_eng.pdf#page=55"
+        },
+        {
+          "title": "Zadar – Hrvatska enciklopedija",
+          "url": "https://www.enciklopedija.hr/clanak/zadar"
+        }
+      ]
+    },
+    {
+      "id": "monfalcone",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Monfalcone"
+        },
+        {
+          "lang": "sl",
+          "name": "Tržič"
+        }
+      ],
+      "note": {
+        "it": "Tržič è l’esonimo sloveno registrato per Monfalcone nel repertorio geografico governativo. Nel saggio di Chiara Fragiacomo, “monfalconesi” designa soprattutto operai del cantiere navale e il loro controesodo verso la Jugoslavia; il termine è una categoria del racconto, non una prova che ogni lavoratore fosse nato in città.",
+        "en": "Tržič is the Slovene exonym for Monfalcone recorded in the government gazetteer. In Chiara Fragiacomo’s study, “Monfalconesi” mainly refers to shipyard workers and their counter-migration to Yugoslavia; the term is a narrative category, not proof that every worker was born in the town.",
+        "sl": "Tržič je slovensko ime za Monfalcone, navedeno v vladnem imeniku zemljepisnih imen. V študiji Chiare Fragiacomo se izraz »monfalconesi« nanaša predvsem na delavce v ladjedelnici in njihovo povojno selitev v Jugoslavijo; izraz je pripovedna kategorija, ne dokaz, da so bili vsi delavci rojeni v mestu."
+      },
+      "sources": [
+        {
+          "title": "Seznam tujih zemljepisnih imen",
+          "url": "https://www.gov.si/assets/organi-v-sestavi/GURS/Dokumenti/Delovna_telesa/KSZI/Publikacije/seznam_tujih_zemljepisnih_imen.pdf#page=15"
+        },
+        {
+          "title": "Fuga dall’utopia. La tragedia dei «monfalconesi». 1947–1949",
+          "url": "https://www.novecento.org/dossier/italia-didattica/fuga-dallutopia-la-tragedia-dei-monfalconesi-1947-1949/"
+        }
+      ]
+    },
+    {
+      "id": "isola",
+      "forms": [
+        {
+          "lang": "sl",
+          "name": "Izola"
+        },
+        {
+          "lang": "it",
+          "name": "Isola"
+        }
+      ],
+      "note": {
+        "it": "La strategia turistica comunale di Izola ricorda che il nucleo originario sorgeva su un’isola, poi collegata alla terraferma. Le forme Isola/Izola compaiono anche in cartografia istituzionale. Il dossier collega il porto e la lavorazione del pesce alle voci di Angela Gombač e Marija Hrvatin: testimonianze personali, non un’unica esperienza attribuibile a tutte le lavoratrici.",
+        "en": "Izola’s municipal tourism strategy notes that the original town centre stood on an island before it was joined to the mainland. The forms Isola/Izola also appear together on government mapping. The dossier connects the port and fish processing to the accounts of Angela Gombač and Marija Hrvatin: personal testimonies, not one experience that can be assigned to all women workers.",
+        "sl": "Občinska turistična strategija Izole navaja, da je prvotno mestno jedro stalo na otoku, ki so ga pozneje povezali s kopnim. Obliki Isola/Izola sta navedeni tudi na državnem zemljevidu. Dosje povezuje pristanišče in predelavo rib s pričevanjema Angele Gombač in Marije Hrvatin; gre za osebni izkušnji, ki ne predstavljata vseh delavk."
+      },
+      "sources": [
+        {
+          "title": "Strategija razvoja turizma v Občini Izola 2026–2030",
+          "url": "https://www.visitizola.com/datoteke/Izola_Strategija%20razvoja%20turizma_2026-2030.pdf#page=10"
+        },
+        {
+          "title": "Profil kopalne vode Naravno kopališče Salinera",
+          "url": "https://www.gov.si/assets/ministrstva/MOP/MNVP/Dokumenti/Voda/profili_kopalnih_voda/profil_KV_35_salinera.pdf#page=35"
+        },
+        {
+          "title": "Can a Can Empower? Female Workers at Izola's (Slovenia) Delamaris Fish Canning Factory, 1960s–1990s",
+          "url": "https://doi.org/10.1163/9789004744141_008"
+        }
+      ]
+    },
+    {
+      "id": "lipa",
+      "forms": [
+        {
+          "lang": "hr",
+          "name": "Lipa"
+        },
+        {
+          "lang": "it",
+          "name": "Lippa"
+        },
+        {
+          "lang": "it",
+          "name": "Lippa di Elsane"
+        }
+      ],
+      "note": {
+        "it": "Lipa/Lippa è una località del Carso liburnico; il punto cartografico indica il centro memoriale, non l’intero paese. Il Comune di Matulji conta 269 vittime per il massacro del 30 aprile 1944, mentre l’Ufficio del Presidente croato nel 2024 ne riporta 280. La discrepanza resta visibile come differenza tra fonti e non viene risolta qui.",
+        "en": "Lipa/Lippa is a locality in the Liburnian Karst; the map point marks its memorial centre, not the whole village. The Municipality of Matulji gives 269 victims of the massacre of 30 April 1944, while the Croatian President’s Office reported 280 in 2024. The difference remains visible as a discrepancy between sources and is not resolved here.",
+        "sl": "Lipa/Lippa je kraj na Liburnijskem krasu; točka na zemljevidu označuje spominski center, ne celotne vasi. Občina Matulji navaja 269 žrtev pokola 30. aprila 1944, urad hrvaškega predsednika pa je leta 2024 poročal o 280 žrtvah. Razlika ostaja vidna kot neskladje med viri in tukaj ni razrešena."
+      },
+      "sources": [
+        {
+          "title": "Lipa",
+          "url": "https://www.istrapedia.hr/it/natuknice/4330/lipa"
+        },
+        {
+          "title": "Memorijalni centar Lipa pamti",
+          "url": "https://matulji.hr/portal/lipa-pamti/"
+        },
+        {
+          "title": "President Milanović Pays Tribute to Civilian Victims of Nazi Crimes Committed in Lipa 80 Years Ago",
+          "url": "https://www.predsjednik.hr/en/news/president-milanovic-pays-tribute-to-civilian-victims-of-nazi-crimes-committed-in-lipa-80-years-ago/"
+        }
+      ]
+    },
+    {
+      "id": "parenzo",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Parenzo"
+        },
+        {
+          "lang": "hr",
+          "name": "Poreč"
+        }
+      ],
+      "note": {
+        "it": "Parenzo/Poreč è un centro costiero la cui storia municipale passa dalla colonia romana alla Repubblica di Venezia. Il Comune attribuisce alla Basilica Eufrasiana una diocesi attestata dal VI secolo. Nel repertorio, la forma italiana segue la pagina municipale di Parenzo, mentre Poreč è affiancata in una mappa bilingue della Regione istriana.",
+        "en": "Parenzo/Poreč is a coastal centre whose municipal history runs from the Roman colony to the Republic of Venice. The city attributes a diocese dating from the sixth century to the Euphrasian Basilica. This entry follows the Italian form on the municipal page, while Poreč appears alongside it on a bilingual Istrian regional map.",
+        "sl": "Parenzo/Poreč je obalno mesto, katerega občinska zgodovina sega od rimske kolonije do Beneške republike. Mesto pripisuje Evfrazijevi baziliki škofijo, izpričano od 6. stoletja. Zapis povzema italijansko obliko na občinski strani Parenza, medtem ko zemljevid Istrske županije uporablja tudi obliko Poreč."
+      },
+      "sources": [
+        {
+          "title": "La Città di Parenzo",
+          "url": "https://www.porec.hr/it-it/o-gradu"
+        },
+        {
+          "title": "Istra: Otisak vremena = Odtis časa",
+          "url": "https://www.istra.hr/pbdownloadf/Istra_Imprint-of-Time_HR-SI.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "id": "beram",
+      "forms": [
+        {
+          "lang": "hr",
+          "name": "Beram"
+        },
+        {
+          "lang": "it",
+          "name": "Vermo"
+        }
+      ],
+      "note": {
+        "it": "Beram/Vermo compare come borgo fortificato negli itinerari storici del centro istriano. Il portale turistico regionale indica il 911 come prima menzione documentaria e segue il ruolo del castello nella contea di Pisino. Il punto sulla carta riguarda il villaggio: la contea storica era un territorio più ampio e non coincideva con il singolo abitato.",
+        "en": "Beram/Vermo appears as a fortified settlement in historical guides to central Istria. The regional tourist portal gives 911 as its first documentary mention and traces the castle’s role in the County of Pazin. The map point concerns the village: the historical county was a wider territory and did not coincide with the settlement itself.",
+        "sl": "Beram/Vermo je v zgodovinskih opisih osrednje Istre predstavljen kot utrjeno naselje. Regionalni turistični portal navaja leto 911 kot prvo dokumentarno omembo in opisuje vlogo gradu v Pazinski grofiji. Točka na zemljevidu označuje vas; zgodovinska grofija je obsegala širše ozemlje in ni bila enaka naselju."
+      },
+      "sources": [
+        {
+          "title": "Pazin (Pisino) guida turistica",
+          "url": "https://www.istra.hr/it/destinazioni/pazin"
+        }
+      ]
+    },
+    {
+      "id": "gonars",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Gonars"
+        },
+        {
+          "lang": "fur",
+          "name": "Gonârs"
+        }
+      ],
+      "note": {
+        "it": "Il pannello comunale del sacrario riporta Gonârs in friulano. Il Comune distingue il campo, costruito fuori dal paese lungo la SR252 in due recinti distanti circa un chilometro, dal sacrario nel cimitero urbano. Il punto della carta indica l’abitato; i due luoghi della memoria richiedono coordinate e letture separate.",
+        "en": "The municipal memorial panel gives Gonârs in Friulian. The municipality distinguishes the camp, built outside the settlement along the SR252 in two compounds about a kilometre apart, from the memorial chapel in the town cemetery. The map point marks the settlement; the two commemorative places require separate locations and readings.",
+        "sl": "Občinska spominska plošča navaja furlansko obliko Gonârs. Občina razlikuje taborišče, zgrajeno zunaj naselja ob cesti SR252 v dveh območjih, oddaljenih približno kilometer, od spominske kapele na mestnem pokopališču. Točka na zemljevidu označuje naselje; obe spominski lokaciji je treba obravnavati ločeno."
+      },
+      "sources": [
+        {
+          "title": "Relazione illustrativa – Biciplan, Comune di Gonars",
+          "url": "https://www.comune.gonars.ud.it/media/files/030044/attachment/REL_GONARS_agg.pdf#page=11"
+        },
+        {
+          "title": "Sacrario memoriale di Gonars",
+          "url": "https://comune.gonars.ud.it/media/files/030044/attachment/sacrario.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "split",
+      "forms": [
+        {
+          "lang": "hr",
+          "name": "Split"
+        },
+        {
+          "lang": "it",
+          "name": "Spalato"
+        }
+      ],
+      "note": {
+        "it": "Split e Spalato sono forme documentate dalla pagina bilingue della città turistica. Il portale descrive la crescita urbana attorno al palazzo di Diocleziano, avviato nel 293; la stessa istituzione avverte che l’origine ultima del nome Split resta incerta e presenta più ipotesi. La nota registra varianti senza trasformare una spiegazione etimologica in certezza.",
+        "en": "Split and Spalato are forms documented by the city’s bilingual tourism portal. It describes urban growth around Diocletian’s Palace, begun in 293; the same institution cautions that the ultimate origin of the name Split is uncertain and presents several theories. This entry records name forms without turning an etymological explanation into a certainty.",
+        "sl": "Split in Spalato sta obliki, dokumentirani na večjezičnem turističnem portalu mesta. Portal opisuje razvoj mesta okoli Dioklecijanove palače, katere gradnjo so začeli leta 293; ista ustanova opozarja, da izvor imena Split ni zanesljivo pojasnjen, in navaja več razlag. Zapis beleži oblike, ne da bi etimološko razlago predstavil kot gotovost."
+      },
+      "sources": [
+        {
+          "title": "Storia di Spalato",
+          "url": "https://visitsplit.com/it/398/storia-di-spalato"
+        },
+        {
+          "title": "Where Name Split Came From?",
+          "url": "https://visitsplit.com/en/2771/where-name-split-came-from"
+        }
+      ]
+    }
+  ]
+}

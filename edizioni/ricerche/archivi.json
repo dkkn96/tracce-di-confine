@@ -1,0 +1,254 @@
+{
+  "id": "archivi",
+  "title": {
+    "it": "Archivi in più lingue",
+    "en": "Archives across languages",
+    "sl": "Arhivi v več jezikih"
+  },
+  "intro": {
+    "it": "La stessa costa cambia lingua da una fonte all’altra: il catalogo può essere in inglese o in croato mentre la carta, il giornale o il trattato è in un’altra lingua. Quattro esercizi, dal 1820 in avanti, distinguono la lingua dell’interfaccia da quella del documento e indicano il punto preciso da aprire.",
+    "en": "The same coast changes language from one source to the next: a catalogue may be in English or Croatian while the map, newspaper or treaty is in another language. These four exercises, all dated 1820 or later, distinguish the interface language from the document language and give a precise point to open.",
+    "sl": "Ista obala se v različnih virih pojavlja v različnih jezikih: katalog je lahko v angleščini ali hrvaščini, zemljevid, časopis ali pogodba pa v drugem jeziku. Te štiri vaje iz obdobja od leta 1820 naprej ločujejo jezik vmesnika od jezika dokumenta in navajajo točno mesto, ki ga je treba odpreti."
+  },
+  "chapters": [
+    {
+      "id": "catasti-pisino-rovigno",
+      "placeId": "pisino",
+      "years": "1820–1873",
+      "title": {
+        "it": "I nomi scritti sulle mappe catastali",
+        "en": "Names written on cadastral maps",
+        "sl": "Imena na katastrskih zemljevidih"
+      },
+      "paragraphs": [
+        {
+          "it": "La figura 9 dello studio croato di Mirela Slukan Altić riproduce una mappa catastale di Pisino / Pazin del 1820, appartenente al Catasto Franceschino e conservata all’Archivio di Stato di Trieste. Il riferimento certo è la figura a p. 227: l’articolo non riporta il numero del singolo foglio. Sulla carta si incontrano nomi italiani e indicazioni tedesche; sono tracce delle convenzioni cartografiche, non una prova della lingua parlata da ogni abitante.",
+          "en": "Figure 9 in Mirela Slukan Altić’s Croatian study reproduces an 1820 cadastral map of Pisino / Pazin from the Catasto Franceschino, held by the State Archives of Trieste. The precise locator is figure 9 on p. 227; the article does not give the individual sheet number. The map contains Italian names and German labels. These reflect cartographic conventions, not proof of the language spoken by each resident.",
+          "sl": "Slika 9 v hrvaški študiji Mirele Slukan Altić prikazuje katastrski zemljevid Pazina / Pisina iz leta 1820 iz fonda Catasto Franceschino, ki ga hrani Državni arhiv v Trstu. Točna oznaka je slika 9 na str. 227; članek ne navaja številke posameznega lista. Na zemljevidu so italijanska imena in nemške oznake. To so sledi kartografskih konvencij, ne dokaz o jeziku vsakega prebivalca."
+        },
+        {
+          "it": "Per Rovigno / Rovinj la riproduzione di una mappa del 1873 indica anche il foglio catastale 18 e la serie Mappe catastali di Rovigno dell’Archivio storico di Pisino. Il catalogo Hrčak è in croato, ma lo studio e le etichette della mappa sono in italiano. La carta permette di seguire luoghi e toponimi; da sola non stabilisce chi vi abitasse né quale lingua usasse.",
+          "en": "For Rovigno / Rovinj, a reproduction of an 1873 map gives the cadastral sheet number, 18, and the series Mappe catastali di Rovigno at the Historical Archive of Pazin. Hrčak’s catalogue is in Croatian, while the study and map labels are in Italian. The map helps trace places and names; by itself it cannot show who lived there or which language they used.",
+          "sl": "Za Rovinj / Rovigno reprodukcija zemljevida iz leta 1873 navaja tudi številko katastrskega lista 18 in serijo Mappe catastali di Rovigno v Zgodovinskem arhivu v Pazinu. Katalog Hrčak je v hrvaščini, študija in oznake na zemljevidu pa v italijanščini. Zemljevid pomaga slediti krajem in imenom; sam ne pove, kdo je tam živel ali kateri jezik je uporabljal."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Mirela Slukan Altić, “Historijsko-geografska osnova razvoja Pazina: kartografska analiza”, Tabula 12 (2014), fig. 9, p. 227",
+          "url": "https://hrcak.srce.hr/file/202582#page=11",
+          "by": "Mirela Slukan Altić; Državni arhiv u Trstu",
+          "date": "2014 · Tabula 12, pp. 217–232; mappa del 1820",
+          "detail": {
+            "it": "Interfaccia e scheda Hrčak in croato; studio in croato. La figura riproduce una mappa del Catasto Franceschino, fondo dell’Archivio di Stato di Trieste. Figura 9, p. 227; il numero del foglio catastale non è indicato.",
+            "en": "Hrčak’s interface and record are in Croatian; the study is in Croatian. The figure reproduces a map from the Catasto Franceschino, a fonds of the State Archives of Trieste. Figure 9, p. 227; no cadastral sheet number is given.",
+            "sl": "Vmesnik in zapis Hrčak sta v hrvaščini; študija je v hrvaščini. Slika prikazuje zemljevid iz fonda Catasto Franceschino v Državnem arhivu v Trstu. Slika 9, str. 227; številka katastrskega lista ni navedena."
+          }
+        },
+        {
+          "title": "Marino Budicin, “Lo sviluppo dell’abitato di Rovigno oltre il canale sulla terraferma”, Atti, vol. XXII, no. 1 (1992), fig. 8, PDF p. 18",
+          "url": "https://hrcak.srce.hr/file/352838#page=18",
+          "by": "Marino Budicin; Centro di ricerche storiche Rovigno",
+          "date": "1992 · Atti XXII/1, pp. 107–145; mappa del 1873",
+          "detail": {
+            "it": "La scheda Hrčak è in croato; il saggio e la mappa sono in italiano. La figura 8 riproduce la Mappa catastale di Rovigno, foglio 18, 1873, Archivio storico di Pisino, serie Mappe catastali di Rovigno.",
+            "en": "The Hrčak record is in Croatian; the paper and map are in Italian. Figure 8 reproduces the 1873 Mappa catastale di Rovigno, sheet 18, Historical Archive of Pazin, Mappe catastali di Rovigno series.",
+            "sl": "Zapis Hrčak je v hrvaščini; članek in zemljevid sta v italijanščini. Slika 8 prikazuje Mappa catastale di Rovigno iz leta 1873, list 18, Zgodovinski arhiv v Pazinu, serija Mappe catastali di Rovigno."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fiume-registri-giornali",
+      "placeId": "fiume",
+      "years": "1842–1924; 1906",
+      "title": {
+        "it": "Fiume nei registri e nei giornali",
+        "en": "Rijeka in court records and newspapers",
+        "sl": "Reka v sodnih evidencah in časopisih"
+      },
+      "paragraphs": [
+        {
+          "it": "L’inventario del tribunale di Fiume mostra come una ricerca per luogo attraversi nomi istituzionali diversi. La voce 1.2.2.7 descrive gli atti dell’ufficio fondiario del 1842–1924, scatola 27. L’inventario segnala italiano e croato come lingue dei documenti e conserva anche denominazioni d’ufficio in italiano e latino: queste ultime non vanno confuse con la lingua di ogni atto.",
+          "en": "The Rijeka court inventory shows how a place search can cross several institutional names. Entry 1.2.2.7 describes land-registry office files from 1842–1924, box 27. The inventory lists Italian and Croatian as document languages and preserves office names in Italian and Latin; those names do not establish the language of every record.",
+          "sl": "Inventar reškega sodišča pokaže, kako iskanje po kraju zajame več različnih uradnih imen. Zapis 1.2.2.7 opisuje spise zemljiškoknjižnega urada iz let 1842–1924, škatla 27. Inventar kot jezika dokumentov navaja italijanščino in hrvaščino ter ohranja tudi italijanska in latinska imena uradov; ta imena ne dokazujejo jezika vsake posamezne listine."
+        },
+        {
+          "it": "La prima pagina del Fiumei Hírlap del 13 novembre 1906 ospita in ungherese l’articolo “Unica volta” di Garády Viktor e un’epigrafe italiana di Dante. La prosa è un intervento politico sul rapporto fra Fiume e l’Ungheria: va letta come voce di un giornale, non come descrizione neutrale di tutta la città. Il catalogo EPA e la scansione sono in ungherese; le poche righe italiane restano parte del documento originale.",
+          "en": "The front page of Fiumei Hírlap on 13 November 1906 carries Garády Viktor’s Hungarian article “Unica volta” and an Italian epigraph from Dante. The prose is a political intervention on Rijeka’s relationship with Hungary: read it as one newspaper’s voice, not a neutral description of the whole city. The EPA catalogue and scan are in Hungarian; the Italian lines remain part of the original document.",
+          "sl": "Na prvi strani časopisa Fiumei Hírlap z dne 13. novembra 1906 sta madžarski članek Garádyja Viktorja »Unica volta« in italijanski Dantejev moto. Besedilo je politični poseg v razpravo o odnosu med Reko in Madžarsko: beremo ga kot glas enega časopisa, ne kot nevtralen opis celotnega mesta. Katalog EPA in sken sta v madžarščini; italijanske vrstice so del izvirnega dokumenta."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nikola Crnković, Mirjam Hinić, Ines Krota e Ive Zurak, “Arhivski fondovi i zbirke u Historijskom arhivu Rijeka”, entry 1.2.2.7–8, pp. 151–152",
+          "url": "https://hrcak.srce.hr/en/file/187608#page=49",
+          "by": "Nikola Crnković, Mirjam Hinić, Ines Krota e Ive Zurak",
+          "date": "1980 · Vjesnik historijskih arhiva u Rijeci i Pazinu 23, pp. 103–196",
+          "detail": {
+            "it": "Interfaccia Hrčak in inglese tramite /en; inventario in croato. Voce 1.2.2.7, p. 151: Kotarski sud Rijeka, lingue documentarie italiano e croato; ufficio fondiario, 1842–1924, scatola 27. La voce 1.2.2.8, p. 152, descrive il tribunale di Sušak (1861–1945) con documenti in croato, tedesco e italiano e scritture latina e gotica. L’inventario usa anche antiche forme latine e italiane nei nomi degli uffici.",
+            "en": "Hrčak’s interface is in English via /en; the inventory is in Croatian. Entry 1.2.2.7, p. 151: Kotarski sud Rijeka, document languages Italian and Croatian; land-registry office files, 1842–1924, box 27. Entry 1.2.2.8, p. 152, describes the Sušak court (1861–1945), with records in Croatian, German and Italian and Latin and Gothic scripts. The inventory also uses historic Latin and Italian office names.",
+            "sl": "Vmesnik Hrčak je prek /en v angleščini; inventar je v hrvaščini. Zapis 1.2.2.7, str. 151: Kotarski sud Rijeka, jezika dokumentov sta italijanščina in hrvaščina; spisi zemljiškoknjižnega urada, 1842–1924, škatla 27. Zapis 1.2.2.8, str. 152, opisuje sodišče v Sušaku (1861–1945) z dokumenti v hrvaščini, nemščini in italijanščini ter latinično in gotico. Inventar uporablja tudi starejša latinska in italijanska imena uradov."
+          }
+        },
+        {
+          "title": "Fiumei Hírlap, II. évfolyam, 256. szám, “Unica volta”, p. 1",
+          "url": "https://www.epa.oszk.hu/05700/05725/00225/pdf/EPA05725_fiumei_hirlap_1906_256.pdf#page=1",
+          "by": "Garády Viktor; Fiumei Hírlap",
+          "date": "13 novembre 1906",
+          "detail": {
+            "it": "Catalogo EPA in ungherese; fascicolo digitalizzato in ungherese. Pagina 1: articolo di Garády Viktor, intitolato in italiano, con epigrafe di Dante; le righe citate sono in italiano.",
+            "en": "EPA catalogue in Hungarian; digitised issue in Hungarian. Page 1: an article by Garády Viktor with an Italian title and an Italian Dante epigraph.",
+            "sl": "Katalog EPA je v madžarščini; digitalizirana številka je v madžarščini. Stran 1: članek Garádyja Viktorja z italijanskim naslovom in italijanskim Dantejevim motom."
+          }
+        }
+      ]
+    },
+    {
+      "id": "trattato-e-confine-1947",
+      "placeId": "trieste",
+      "years": "10.02.1947",
+      "title": {
+        "it": "Il confine e la cittadinanza nel trattato di pace",
+        "en": "Borders and citizenship in the peace treaty",
+        "sl": "Meja in državljanstvo v mirovni pogodbi"
+      },
+      "paragraphs": [
+        {
+          "it": "Il Trattato di pace con l’Italia del 1947 si può cercare per articolo e per lingua. Nel Treaty Series delle Nazioni Unite, l’articolo 3 in francese descrive la frontiera fra Italia e Jugoslavia; la pagina di catalogo è in inglese, mentre il volume presenta anche il testo francese. Il frontespizio precisa che francese, inglese e russo sono autentici e che l’italiano è un’altra versione ufficiale: la lingua della scheda non decide quale testo si sta leggendo.",
+          "en": "The 1947 Treaty of Peace with Italy can be searched by article and language. In the United Nations Treaty Series, French Article 3 describes the Italy–Yugoslavia frontier; the catalogue page is in English, while the volume also presents the French text. Its title page states that French, English and Russian are authentic and that Italian is another official text: the catalogue language does not tell you which version you are reading.",
+          "sl": "Mirovno pogodbo z Italijo iz leta 1947 lahko iščemo po členu in jeziku. V zbirki United Nations Treaty Series francoski 3. člen opisuje mejo med Italijo in Jugoslavijo; kataloška stran je v angleščini, zvezek pa vsebuje tudi francosko besedilo. Na naslovni strani piše, da so verodostojna besedila v francoščini, angleščini in ruščini, italijanščina pa je še eno uradno besedilo: jezik kataloga ne pove, katero različico beremo."
+        },
+        {
+          "it": "Per seguire gli effetti del trattato sulle famiglie si può aprire invece l’articolo 19 nella Gazzetta Ufficiale italiana, p. 46 del PDF: tratta domicilio e opzione di cittadinanza nei territori ceduti. Qui sia il portale sia il testo sono in italiano. Mettere accanto i due riferimenti aiuta a distinguere una clausola di delimitazione territoriale da una che regolava la scelta di cittadinanza.",
+          "en": "To trace the treaty’s effects on families, open Article 19 in the Italian Official Gazette, PDF p. 46: it deals with domicile and the option of citizenship in ceded territories. Here both the website and the text are in Italian. Reading the two references together distinguishes a territorial-boundary clause from one governing a choice of citizenship.",
+          "sl": "Za sledenje vplivu pogodbe na družine odprite 19. člen v italijanskem uradnem listu, str. 46 v PDF-ju: obravnava stalno prebivališče in izbiro državljanstva na odstopljenih ozemljih. Tu sta tako spletni portal kot besedilo v italijanščini. Primerjava obeh virov loči člen o ozemeljski meji od člena, ki ureja izbiro državljanstva."
+        }
+      ],
+      "sources": [
+        {
+          "title": "United Nations Treaty Series, vol. 49, no. 747, “Traité de paix avec l’Italie”, art. 3, p. 9",
+          "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%2049/v49.pdf#page=11",
+          "by": "United Nations Treaty Series",
+          "date": "Trattato firmato il 10 febbraio 1947 · registrato nel 1950",
+          "detail": {
+            "it": "Catalogo UN in inglese; il PDF comprende il testo in francese e in inglese. L’art. 3 francese inizia a p. 9 del volume (p. 11 del PDF) e descrive la frontiera italo-jugoslava. Il frontespizio elenca quattro testi ufficiali — francese, inglese, russo e italiano — e dichiara autentici i primi tre.",
+            "en": "UN catalogue in English; the PDF contains French and English texts. French Article 3 begins on p. 9 of the volume (PDF p. 11) and describes the Italy–Yugoslavia frontier. The title page lists four official texts—French, English, Russian and Italian—and identifies the first three as authentic.",
+            "sl": "Katalog ZN je v angleščini; PDF vsebuje francosko in angleško besedilo. Francoski 3. člen se začne na str. 9 zvezka (str. 11 v PDF-ju) in opisuje italijansko-jugoslovansko mejo. Naslovna stran navaja štiri uradna besedila — francosko, angleško, rusko in italijansko — ter prva tri označi kot verodostojna."
+          }
+        },
+        {
+          "title": "Trattato di pace con l’Italia, art. 19, Gazzetta Ufficiale, n. 295, supplemento ordinario, PDF p. 46",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/1947/12/24/295/so/000/sg/pdf#page=46",
+          "by": "Repubblica italiana, Gazzetta Ufficiale",
+          "date": "24 dicembre 1947",
+          "detail": {
+            "it": "Interfaccia e testo in italiano. Il testo italiano dell’articolo 19 si trova a p. 46 del PDF e tratta le condizioni di domicilio e opzione. Secondo la pagina iniziale dello United Nations Treaty Series, l’italiano è un testo ufficiale ma non uno dei tre testi autentici.",
+            "en": "Italian interface and text. The Italian text of Article 19 is on PDF p. 46 and covers domicile and the option of citizenship. The United Nations Treaty Series title page lists Italian as an official text, but not among the three authentic texts.",
+            "sl": "Vmesnik in besedilo sta v italijanščini. Italijansko besedilo 19. člena je na str. 46 v PDF-ju in obravnava stalno prebivališče ter izbiro državljanstva. Naslovna stran zbirke United Nations Treaty Series označi italijanščino kot uradno, ne pa kot eno od treh verodostojnih besedil."
+          }
+        }
+      ],
+      "facsimile": {
+        "title": {
+          "it": "Leggi l’articolo 19 in italiano",
+          "en": "Read Article 19 in Italian",
+          "sl": "Preberite 19. člen v italijanščini"
+        },
+        "src": "assets/trattato-opzione.webp",
+        "url": "https://www.gazzettaufficiale.it/eli/gu/1947/12/24/295/so/000/sg/pdf#page=46",
+        "alt": {
+          "it": "L’articolo 19 del trattato di pace nell’edizione della Gazzetta Ufficiale del 1947.",
+          "en": "Article 19 of the peace treaty in the Italian Official Gazette of 1947.",
+          "sl": "19. člen mirovne pogodbe v italijanskem uradnem listu iz leta 1947."
+        },
+        "caption": {
+          "it": "Gazzetta Ufficiale della Repubblica Italiana, n. 295, supplemento ordinario del 24 dicembre 1947. Articolo 19. Riproduzione digitale gratuita e non autentica.",
+          "en": "Gazzetta Ufficiale della Repubblica Italiana, no. 295, ordinary supplement, 24 December 1947. Article 19. Free, unofficial digital reproduction.",
+          "sl": "Gazzetta Ufficiale della Repubblica Italiana, št. 295, redna priloga z dne 24. decembra 1947. 19. člen. Brezplačna neuradna digitalna reprodukcija."
+        },
+        "width": 1236,
+        "height": 1772,
+        "catalogue": {
+          "id": "parigi-articolo-19-italiano",
+          "topic": "Atti e lettere",
+          "date": "1947",
+          "originalTitle": "Trattato di pace con l’Italia, articolo 19",
+          "by": "Gazzetta Ufficiale della Repubblica Italiana",
+          "title": {
+            "it": "La cittadinanza nei territori ceduti. Testo italiano",
+            "en": "Citizenship in the ceded territories. Italian text",
+            "sl": "Državljanstvo na odstopljenih ozemljih. Italijansko besedilo"
+          },
+          "note": {
+            "it": "Il testo italiano dell’articolo 19 distingue domicilio, cittadinanza e facoltà di opzione. Si legge a pagina 46 del PDF.",
+            "en": "The Italian text of Article 19 distinguishes domicile, citizenship and the right to opt. It appears on page 46 of the PDF.",
+            "sl": "Italijansko besedilo 19. člena razlikuje med stalnim prebivališčem, državljanstvom in pravico do opcije. Najdete ga na strani 46 datoteke PDF."
+          },
+          "rights": {
+            "it": "Gazzetta Ufficiale della Repubblica Italiana. Riproduzione digitale gratuita e non autentica, tratta dal fascicolo ufficiale.",
+            "en": "Gazzetta Ufficiale della Repubblica Italiana. Free, unofficial digital reproduction from the official issue.",
+            "sl": "Gazzetta Ufficiale della Repubblica Italiana. Brezplačna neuradna digitalna reprodukcija iz uradnega lista."
+          },
+          "license": "Gazzetta Ufficiale · condizioni di riproduzione",
+          "licenseUrl": "https://www.gazzettaufficiale.it/"
+        }
+      },
+      "extraRoutes": [
+        {
+          "href": "studi/trattati/index.html#parigi",
+          "title": {
+            "it": "Confronta l’edizione inglese del trattato",
+            "en": "Compare the English text of the treaty",
+            "sl": "Primerjajte angleško besedilo pogodbe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "giornali-e-dichiarazioni-1947",
+      "placeId": "trieste",
+      "years": "11.02–25.12.1947",
+      "title": {
+        "it": "Notizie e dichiarazioni dopo il trattato",
+        "en": "News and statements after the treaty",
+        "sl": "Novice in izjave po pogodbi"
+      },
+      "paragraphs": [
+        {
+          "it": "La prima pagina del Primorski dnevnik del 25 dicembre 1947 contiene un indice di notizie che annuncia un articolo sulla posizione jugoslava riguardo alla nomina del governatore. La scheda dLib e i comandi del sito sono in sloveno, con passaggio all’inglese; il giornale è sloveno. Qui è stato consultato l’indice di pagina 1, non il testo dell’articolo: il titolo permette di trovarlo, ma non di attribuirgli un argomento più preciso.",
+          "en": "The front page of Primorski dnevnik on 25 December 1947 has a news index announcing an article on Yugoslavia’s position regarding the appointment of a governor. The dLib record and site controls are in Slovenian, with an English option; the newspaper is in Slovenian. The item consulted here is the page 1 index, not the article itself: its headline helps locate the article but cannot support a more specific account of its argument.",
+          "sl": "Na prvi strani časopisa Primorski dnevnik z dne 25. decembra 1947 je kazalo novic, ki napoveduje članek o stališču Jugoslavije glede imenovanja guvernerja. Zapis dLib in upravljanje strani sta v slovenščini, na voljo je tudi angleščina; časopis je v slovenščini. Tu smo pregledali kazalo na prvi strani, ne članka: naslov pomaga najti članek, ne podpira pa podrobnejše razlage njegove vsebine."
+        },
+        {
+          "it": "Una dichiarazione del governo della FNRJ dell’11 febbraio 1947 è disponibile su Wikizvor come trascrizione digitale in serbo cirillico, distinta dal fascicolo originale. Il testo prende posizione sul trattato con l’Italia e sulle aree che, secondo il governo, restavano fuori dalla Jugoslavia. La pagina indica come riferimenti Politika n. 12.532, prima pagina del 12 febbraio, Borba n. 36 e una rivista giuridica del 1954; le scansioni di queste pubblicazioni non sono aperte qui. La dichiarazione è una fonte sulla posizione politica del governo, non una descrizione neutrale dei confini.",
+          "en": "A declaration by the FNRJ government dated 11 February 1947 is available on Wikisource as a digital Serbian Cyrillic transcription, distinct from the original issue. It takes a position on the treaty with Italy and on areas which, in the government’s view, remained outside Yugoslavia. The page cites Politika no. 12,532, front page of 12 February, Borba no. 36 and a 1954 legal journal; scans of those publications were not opened here. The declaration documents the government’s political position, not a neutral description of borders.",
+          "sl": "Izjava vlade FLRJ z dne 11. februarja 1947 je na Wikiviru objavljena kot digitalni prepis v srbski cirilici in je ločena od izvirne številke časopisa. Zavzema stališče do pogodbe z Italijo in območij, ki so po mnenju vlade ostala zunaj Jugoslavije. Stran navaja Politiko št. 12.532, prvo stran z dne 12. februarja, Borbo št. 36 in pravno revijo iz leta 1954; skeni teh publikacij tukaj niso bili odprti. Izjava dokumentira politično stališče vlade, ne nevtralnega opisa meja."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Primorski dnevnik, letnik III, št. 781, p. 1",
+          "url": "https://www.dlib.si/stream/URN%3ANBN%3ASI%3ADOC-P0KAXW9Z/1dec71b1-5a2d-4023-aff6-f755c86511df/PDF#page=1",
+          "by": "Primorski dnevnik; digitalizzazione dLib.si",
+          "date": "25 dicembre 1947",
+          "detail": {
+            "it": "Catalogo dLib in sloveno con opzione inglese; il metadato indica la lingua del fascicolo come slovena. Pagina 1: indice con il titolo “Stališče Jugoslavije glede imenovanja guvernerja”; non è la pagina dell’articolo completo.",
+            "en": "dLib catalogue in Slovenian with an English option; metadata identifies the issue language as Slovenian. Page 1 contains the headline “Stališče Jugoslavije glede imenovanja guvernerja” in its contents index; it is not the full article page.",
+            "sl": "Katalog dLib je v slovenščini in ponuja angleško možnost; metapodatki navajajo, da je številka v slovenščini. Na prvi strani je v kazalu naslov »Stališče Jugoslavije glede imenovanja guvernerja«; to ni stran s celotnim člankom."
+          }
+        },
+        {
+          "title": "Декларација Владе ФНРЈ од 11. фебруара 1947.",
+          "url": "https://sr.wikisource.org/sr/%D0%94%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%98%D0%B0_%D0%92%D0%BB%D0%B0%D0%B4%D0%B5_%D0%A4%D0%9D%D0%A0%D0%88_%D0%BE%D0%B4_11._%D1%84%D0%B5%D0%B1%D1%80%D1%83%D0%B0%D1%80%D0%B0_1947.",
+          "by": "Vlada Federativne Narodne Republike Jugoslavije; prepis Wikizvora",
+          "date": "11 febbraio 1947",
+          "detail": {
+            "it": "Pagina e trascrizione in serbo cirillico su Wikizvor. È stata aperta la trascrizione, non una scansione dell’originale. Le note bibliografiche citano Politika, n. 12.532 del 12 febbraio 1947, prima pagina; Borba, n. 36 dell’11 febbraio; Jugoslovenska revija za međunarodno pravo, n. 3 (1954), p. 144.",
+            "en": "Page and transcription in Serbian Cyrillic on Wikisource. The transcription was opened; a scan of the original was not. Its references cite Politika, no. 12,532, 12 February 1947, front page; Borba, no. 36, 11 February; and Jugoslovenska revija za međunarodno pravo, no. 3 (1954), p. 144.",
+            "sl": "Stran in prepis na Wikiviru sta v srbski cirilici. Odprli smo prepis, ne skena izvirnika. Bibliografske opombe navajajo Politiko, št. 12.532 z dne 12. februarja 1947, prvo stran; Borbo, št. 36 z dne 11. februarja; in Jugoslovensko revijo za međunarodno pravo, št. 3 (1954), str. 144."
+          }
+        }
+      ]
+    }
+  ]
+}

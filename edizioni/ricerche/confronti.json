@@ -1,0 +1,278 @@
+{
+  "id": "confronti",
+  "title": {
+    "it": "Quando le fonti danno date diverse",
+    "en": "When sources give different dates",
+    "sl": "Ko viri navajajo različne datume"
+  },
+  "intro": {
+    "it": "Quando partì la famiglia Bronzin da Pola? Quando arrivò Herman Janež a Gonars? A quale giorno risale la medaglia del chirurgo Geppino Micheletti? I tre casi insegnano a riconoscere chi dà una data e a quale evento la riferisce.",
+    "en": "When did the Bronzin family leave Pula? When did Herman Janež reach Gonars? What date does the surgeon Geppino Micheletti’s medal bear? These cases show how to establish who gives a date and which event it describes.",
+    "sl": "Kdaj je družina Bronzin zapustila Pulj? Kdaj je Herman Janež prišel v Gonars? Kateri datum nosi odlikovanje kirurga Geppina Michelettija? Ob teh treh primerih lahko ugotovimo, kdo navaja posamezen datum in na kateri dogodek se nanaša."
+  },
+  "image": {
+    "src": "assets/micheletti-gu-1947-p3717.webp",
+    "alt": {
+      "it": "Il nome di Geppino Micheletti e la data dei soccorsi nella motivazione pubblicata a pagina 3717.",
+      "en": "Geppino Micheletti’s name and the date of the rescue work in the citation on page 3717.",
+      "sl": "Ime Geppina Michelettija in datum zdravniške pomoči v obrazložitvi na strani 3717."
+    },
+    "credit": {
+      "it": "Gazzetta Ufficiale della Repubblica Italiana, n. 291 del 19 dicembre 1947, p. 3717. Ritaglio dal fascicolo ufficiale, riproduzione non autentica e gratuita.",
+      "en": "Gazzetta Ufficiale della Repubblica Italiana, no. 291, 19 December 1947, p. 3717. Detail from the official issue. Free, unofficial reproduction.",
+      "sl": "Gazzetta Ufficiale della Repubblica Italiana, št. 291, 19. december 1947, str. 3717. Izrez iz uradnega lista. Brezplačna neuradna reprodukcija."
+    },
+    "url": "https://www.gazzettaufficiale.it/eli/gu/1947/12/19/291/sg/pdf#page=5",
+    "license": "Gazzetta Ufficiale · condizioni di riproduzione",
+    "licenseUrl": "https://www.gazzettaufficiale.it/"
+  },
+  "chapters": [
+    {
+      "id": "bronzin",
+      "years": "1947 · 2019 · 2026",
+      "placeId": "pola",
+      "people": [
+        "claudio-bronzin"
+      ],
+      "title": {
+        "it": "Quando partì la famiglia Bronzin?",
+        "en": "When did the Bronzin family leave Pula?",
+        "sl": "Kdaj je družina Bronzin zapustila Pulj?"
+      },
+      "evidence": [
+        {
+          "label": {
+            "it": "Il verbale di Cascina, p. 33",
+            "en": "Cascina council minutes, p. 33",
+            "sl": "Zapisnik občinskega sveta v Cascini, str. 33"
+          },
+          "value": {
+            "it": "«io sono partito il 14 agosto»",
+            "en": "“io sono partito il 14 agosto” (I left on 14 August)",
+            "sl": "»io sono partito il 14 agosto« (odšel sem 14. avgusta)"
+          }
+        },
+        {
+          "label": {
+            "it": "Il racconto pubblicato su Avvenire",
+            "en": "The account in Avvenire",
+            "sl": "Pripoved v časopisu Avvenire"
+          },
+          "value": {
+            "it": "«Era il 12 febbraio 1947»",
+            "en": "“Era il 12 febbraio 1947” (it was 12 February 1947)",
+            "sl": "»Era il 12 febbraio 1947« (bilo je 12. februarja 1947)"
+          }
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Nel 2019 Claudio Bronzin intervenne al Consiglio comunale di Cascina. Il verbale conserva il passaggio in prima persona sulla partenza. Nel 2026 Lucia Bellaspiga tornò a intervistarlo per Avvenire. Qui la data del viaggio compare nella narrazione della giornalista, fuori dalle virgolette riservate alle parole di Bronzin. Entrambe le fonti riguardano la stessa famiglia, ma la voce che dà la data sulla pagina cambia.",
+          "en": "Claudio Bronzin spoke at a meeting of Cascina town council in 2019. The minutes preserve a first-person statement about his departure. In 2026 Lucia Bellaspiga interviewed him for Avvenire. In that account the date appears in the journalist’s narrative, outside the quotation marks used for Bronzin’s words. The sources concern the same family. The date on each page is given by a different voice.",
+          "sl": "Claudio Bronzin je leta 2019 nagovoril občinski svet v Cascini. Zapisnik ohranja njegove prvoosebne besede o odhodu. Leta 2026 je Lucia Bellaspiga z njim opravila intervju za Avvenire. Tam datum potovanja navede novinarka v svojem pripovednem besedilu zunaj narekovajev, s katerimi označuje Bronzinove besede. Oba vira govorita o isti družini, a datum navajata različna glasova."
+        },
+        {
+          "it": "Il verbale passa dal ricordo dell’esplosione di agosto ai preparativi della partenza. Il giornale indica anche la nave, la motonave Pola, e la destinazione, Trieste. Un manifesto passeggeri o un documento di accoglienza nominativo costituirebbe un riscontro indipendente per quella traversata. Le due pagine da sole lasciano aperta la ragione della discordanza.",
+          "en": "The minutes move from the August explosion to preparations for leaving. The newspaper also identifies the ship, the motor vessel Pola, and its destination, Trieste. A passenger manifest or a reception record naming the family could independently confirm that crossing. These two pages alone leave the reason for the discrepancy open.",
+          "sl": "Zapisnik od spomina na avgustovsko eksplozijo preide k pripravam na odhod. Časopis navede tudi ladjo, motorno ladjo Pola, in cilj plovbe, Trst. Neodvisno sled o tem potovanju bi lahko dala seznam potnikov ali sprejemni dokument z imeni družinskih članov. Iz obeh objavljenih strani ne moremo ugotoviti, od kod izvira razhajanje."
+        }
+      ],
+      "sources": [
+        {
+          "title": "L’intervento di Claudio Bronzin davanti al Consiglio comunale di Cascina",
+          "by": "Comune di Cascina, resoconto della seduta consiliare",
+          "date": "13 febbraio 2019, pp. 32–33 del verbale",
+          "url": "https://www.comune.cascina.pi.it/s3prod/uploads/ckeditor/attachments/6/7/9/0/5/Verbale_CC_13.Febbraio.2019.Approvato.pdf#page=33",
+          "detail": {
+            "it": "Seduta del 13 febbraio 2019. A p. 32 comincia la testimonianza. Il passaggio sulla partenza si legge a p. 33.",
+            "en": "Council meeting of 13 February 2019. The testimony begins on p. 32. The departure appears on p. 33.",
+            "sl": "Seja z dne 13. februarja 2019. Pričevanje se začne na str. 32, odhod pa je opisan na str. 33."
+          }
+        },
+        {
+          "title": "Il 18 agosto ricordato da Claudio Bronzin",
+          "by": "Claudio Bronzin intervistato da Lucia Bellaspiga per Avvenire",
+          "date": "18 agosto 2026",
+          "url": "https://www.avvenire.it/attualita/vergarolla-80-anni-dopo-nel-ricordo-di-un-bambino-giocavamo-sulle-bombe-prima-dellinferno_112047",
+          "detail": {
+            "it": "Intervista del 18 agosto 2026. Si cerchi il paragrafo sulla partenza dei treni con le masserizie.",
+            "en": "Interview published on 18 August 2026. The passage follows the account of the trains carrying household goods.",
+            "sl": "Intervju, objavljen 18. avgusta 2026. Podatek sledi opisu vlakov, ki so odpeljali gospodinjske predmete."
+          }
+        }
+      ]
+    },
+    {
+      "id": "janez",
+      "years": "1942 · 2005–2012",
+      "placeId": "gonars",
+      "people": [
+        "herman-janez"
+      ],
+      "title": {
+        "it": "Herman Janež fra due date di dicembre",
+        "en": "Two December dates in the life of Herman Janež",
+        "sl": "Dva decembrska datuma v življenju Hermana Janeža"
+      },
+      "evidence": [
+        {
+          "label": {
+            "it": "Il modulo sloveno, p. 1",
+            "en": "Slovenian record form, p. 1",
+            "sl": "Slovenski obrazec, str. 1"
+          },
+          "value": {
+            "it": "4 dicembre 1942",
+            "en": "4 December 1942",
+            "sl": "4. december 1942"
+          }
+        },
+        {
+          "label": {
+            "it": "Il ricordo dell’arrivo a Gonars",
+            "en": "Recollection of arriving in Gonars",
+            "sl": "Spomin na prihod v Gonars"
+          },
+          "value": {
+            "it": "6 dicembre 1942",
+            "en": "6 December 1942",
+            "sl": "6. december 1942"
+          }
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Da bambino Herman Janež fu internato dalle autorità italiane a Kampor, sull’isola di Rab, e poi a Gonars. Il modulo allegato a un’intervista in sloveno colloca al 4 dicembre 1942 sia la fine della prima tappa sia l’inizio della seconda. Nel colloquio raccolto da Boris Mario Gombač nel 2005, Janež lega invece il 6 dicembre al ricordo della pioggia gelata al suo arrivo a Gonars.",
+          "en": "As a child Herman Janež was interned by the Italian authorities at Kampor on Rab and then at Gonars. The form accompanying a Slovenian interview dates both the end of his time at the first camp and the start of his time at the second to 4 December 1942. In an interview recorded by Boris Mario Gombač in 2005, Janež associated 6 December with remembering the freezing rain when he arrived in Gonars.",
+          "sl": "Hermana Janeža so italijanske oblasti kot otroka internirale v Kamporju na Rabu, nato v Gonarsu. Obrazec ob slovenskem intervjuju navaja 4. december 1942 kot konec bivanja v prvem in začetek bivanja v drugem taborišču. V intervjuju, ki ga je leta 2005 z njim opravil Boris Mario Gombač, je Janež datum 6. december povezal s spominom na ledeni dež ob prihodu v Gonars."
+        },
+        {
+          "it": "Il modulo riassume l’internamento in due intervalli. Il racconto colloca nel tempo un’esperienza. La differenza fra i due giorni, da sola, non dimostra che il viaggio durò quarantotto ore. Nella cronologia del sito il passaggio fra i due campi è indicato all’inizio di dicembre 1942. I due giorni esatti restano attribuiti alle rispettive fonti.",
+          "en": "The form divides internment into two spans of time. The interview dates a remembered experience. The two-day difference alone cannot establish that the journey lasted forty-eight hours. The atlas dates the transfer to early December 1942 and keeps each precise date with the source that gives it.",
+          "sl": "Obrazec čas internacije povzema v dveh obdobjih. Pričevanje datira osebno doživetje. Dvodnevna razlika sama po sebi ne dokazuje, da je pot trajala oseminštirideset ur. V časovnici atlasa je premestitev umeščena na začetek decembra 1942. Oba natančna datuma sta navedena z virom, iz katerega izhajata."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Pričevanje Herman Janež",
+          "by": "Herman Janež · intervista di Saša Petejan · campifascisti.it",
+          "date": "Trascrizione slovena; il frontespizio cita il 5 dicembre 2011, mentre il campo dei metadati indica il 5 dicembre 2012 · Ljubljana",
+          "url": "https://www.campifascisti.it/file/media/Pricevanje%20Herman%20Janez.pdf#page=1",
+          "detail": {
+            "it": "Prima pagina, campi Internacije e Intervju: il frontespizio e i metadati divergono anche sull’anno del colloquio.",
+            "en": "First page, fields Internacije and Intervju. The title page and the metadata also give different years for the interview.",
+            "sl": "Prva stran, polji Internacije in Intervju. Tudi letnica pogovora se na naslovnici in v metapodatkih razlikuje."
+          }
+        },
+        {
+          "title": "Nei campi di concentramento fascisti di Rab–Arbe e Gonars. Intervista a Marija Poje e a Herman Janež",
+          "by": "Boris Mario Gombač, a cura · DEP, n. 7",
+          "date": "2007, pp. 199–215 · sezione di Janež, pp. 209–215; intervista condotta a Lubiana il 20 aprile 2005",
+          "url": "https://www.unive.it/pag/fileadmin/user_upload/dipartimenti/DSLCC/documenti/DEP/numeri/n7/Dep007.pdf#page=216",
+          "detail": {
+            "it": "DEP, n. 7, 2007, p. 213 (p. 216 del PDF). Nel dialogo la risposta di Janež segue una domanda di Gombač sulle morti nel campo.",
+            "en": "DEP, no. 7, 2007, p. 213 (PDF p. 216). Janež’s answer follows Gombač’s question about deaths in the camp.",
+            "sl": "DEP, št. 7, 2007, str. 213 (str. 216 v PDF-ju). Odgovor Janeža sledi vprašanju Gombača o smrtih v taborišču."
+          }
+        }
+      ]
+    },
+    {
+      "id": "micheletti",
+      "years": "1946–1947",
+      "placeId": "pola",
+      "people": [
+        "geppino-micheletti"
+      ],
+      "title": {
+        "it": "Tre date per una medaglia",
+        "en": "Three dates for a medal",
+        "sl": "Trije datumi za eno odlikovanje"
+      },
+      "evidence": [
+        {
+          "label": {
+            "it": "I soccorsi a Pola",
+            "en": "The rescue work in Pula",
+            "sl": "Pomoč ranjencem v Pulju"
+          },
+          "value": {
+            "it": "18 agosto 1946",
+            "en": "18 August 1946",
+            "sl": "18. avgust 1946"
+          }
+        },
+        {
+          "label": {
+            "it": "Il decreto",
+            "en": "The decree",
+            "sl": "Odlok"
+          },
+          "value": {
+            "it": "2 ottobre 1947",
+            "en": "2 October 1947",
+            "sl": "2. oktober 1947"
+          }
+        },
+        {
+          "label": {
+            "it": "La pubblicazione",
+            "en": "Publication",
+            "sl": "Objava"
+          },
+          "value": {
+            "it": "19 dicembre 1947",
+            "en": "19 December 1947",
+            "sl": "19. december 1947"
+          }
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Quando i feriti di Vergarolla arrivarono all’ospedale di Pola, Geppino Micheletti prestò le prime cure. Nella motivazione della sua medaglia d’argento al valor civile il nome del chirurgo è seguito dal luogo e dalla data dei soccorsi. Questa riga colloca il suo lavoro nel giorno dell’esplosione, il 18 agosto 1946.",
+          "en": "When the wounded from Vergarolla reached Pula hospital, Geppino Micheletti began treating them. In the citation for his silver medal for civilian valour, the place and date of the rescue work follow the surgeon’s name. That line places his work on the day of the explosion, 18 August 1946.",
+          "sl": "Ko so ranjenci iz Vergarolle prispeli v puljsko bolnišnico, jim je Geppino Micheletti nudil prvo pomoč. V obrazložitvi srebrne medalje za civilni pogum kirurškemu imenu sledita kraj in datum nudenja pomoči. Zapis umešča njegovo delo na dan eksplozije, 18. avgusta 1946."
+        },
+        {
+          "it": "Per datare il conferimento bisogna risalire di tre pagine nello stesso fascicolo. L’intestazione della rubrica, a pagina 3714, richiama il decreto del 2 ottobre 1947. La testata del fascicolo porta una terza data, il 19 dicembre, giorno della pubblicazione. Tutti e tre i riferimenti concordano quando si indica l’azione a cui ciascuno appartiene.",
+          "en": "To date the award, turn back three pages in the same issue. On page 3714 the heading cites the decree of 2 October 1947. The issue itself bears a third date, 19 December, the day of publication. All three dates fit once each is matched to the event it records.",
+          "sl": "Datum podelitve je mogoče razbrati tri strani prej v isti številki. Uvod na strani 3714 se sklicuje na odlok z dne 2. oktobra 1947. Številka uradnega lista nosi še tretji datum, 19. december, ko je izšla. Vsi trije datumi se ujemajo, ko jih povežemo z dogodki, ki jih označujejo."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ricompense al valor civile",
+          "by": "Gazzetta Ufficiale della Repubblica Italiana",
+          "date": "19.12.1947 · n. 291",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/1947/12/19/291/sg/pdf#page=2",
+          "detail": {
+            "it": "La rubrica inizia a p. 3714. L’intestazione precisa chi conferì le ricompense e la data del decreto.",
+            "en": "The awards section begins on p. 3714. Its heading gives the authority responsible for the awards and the date of the decree.",
+            "sl": "Rubrika o odlikovanjih se začne na str. 3714. V uvodu sta navedena pristojni organ in datum odloka."
+          }
+        },
+        {
+          "title": "Micheletti dott. Geppino, chirurgo",
+          "by": "Gazzetta Ufficiale della Repubblica Italiana",
+          "date": "19.12.1947 · n. 291",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/1947/12/19/291/sg/pdf#page=5",
+          "detail": {
+            "it": "A p. 3717 si leggono il nome, la professione, il luogo e la data dell’intervento.",
+            "en": "Page 3717 gives his name and profession, and the place and date of his medical work.",
+            "sl": "Na str. 3717 so navedeni ime, poklic ter kraj in datum nudenja pomoči."
+          }
+        }
+      ],
+      "extraRoutes": [
+        {
+          "href": "dossier/vergarolla/index.html",
+          "title": {
+            "it": "Il dossier su Vergarolla",
+            "en": "The Vergarolla dossier",
+            "sl": "Dosje o Vergarolli"
+          }
+        }
+      ]
+    }
+  ]
+}

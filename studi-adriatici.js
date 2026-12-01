@@ -145,5 +145,12 @@ const studyChapters = [
 
 function studyLinkFor(personId) {
   const chapter = studyChapters.find(chapter=>chapter.people.includes(personId));
-  return chapter ? '<section class="atlas-films"><h2>Guida alle fonti</h2><a class="text-action" href="studi/index.html#' + chapter.id + '">' + chapter.title + '</a></section>' : "";
+  const guide = chapter ? '<section class="atlas-films"><h2>Guida alle fonti</h2><a class="text-action" href="studi/index.html#' + chapter.id + '">' + chapter.title + '</a></section>' : "";
+  return guide + researchLinksFor("vite/"+personId);
+}
+
+function researchLinksFor(route) {
+  const items = typeof researchConnections === "undefined" ? [] : researchConnections[route] || [];
+  return items.length ? '<section class="atlas-films"><h2>Percorsi di ricerca</h2><ul class="entry-links">' +
+    items.map(item=>'<li><a href="'+item.href+'">'+item.title.replace(/&/g,"&amp;").replace(/</g,"&lt;")+'</a></li>').join("") + '</ul></section>' : "";
 }

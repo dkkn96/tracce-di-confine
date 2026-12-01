@@ -1,0 +1,546 @@
+{
+  "id": "abitare",
+  "title": {
+    "it": "Abitare il confine",
+    "en": "Living on the Border",
+    "sl": "Živeti na meji"
+  },
+  "intro": {
+    "it": "Nova Gorica nacque dopo che la frontiera del 1947 separò Gorizia da gran parte del suo retroterra. Fra il 1947 e il 1950, piani, cantieri e i primi appartamenti trasformarono campi e percorsi in un nuovo centro; oltre la linea, famiglie e contadini cercarono passaggi per lavorare, incontrarsi e procurarsi beni quotidiani.",
+    "en": "Nova Gorica took shape after the 1947 border separated Gorizia from much of its hinterland. Between 1947 and 1950, plans, building sites and the first flats turned fields and routes into a new centre; across the line, families and farmers sought ways to work, meet and obtain everyday goods.",
+    "sl": "Nova Gorica je začela nastajati po tem, ko je meja leta 1947 Gorico odrezala od velikega dela njenega zaledja. Med letoma 1947 in 1950 so načrti, gradbišča in prva stanovanja polja in poti preoblikovali v novo središče; čez mejo so družine in kmetje iskali poti za delo, srečanja in preskrbo z vsakdanjimi dobrinami."
+  },
+  "chapters": [
+    {
+      "id": "nuovo-centro",
+      "placeId": "gorizia",
+      "years": "1947",
+      "title": {
+        "it": "Un centro nuovo per un retroterra diviso",
+        "en": "A New Centre for a Divided Hinterland",
+        "sl": "Novo središče za razdeljeno zaledje"
+      },
+      "paragraphs": [
+        {
+          "it": "Il trattato di pace firmato a Parigi il 10 febbraio 1947 assegnò alla Jugoslavia la stazione ferroviaria e parte dei sobborghi di Gorizia, mentre il centro storico rimase all’Italia. La nuova frontiera entrò in vigore il 15 settembre. Per le autorità jugoslave, costruire un centro amministrativo vicino alla città avrebbe dato un nuovo polo al territorio rimasto senza il proprio capoluogo regionale.",
+          "en": "The peace treaty signed in Paris on 10 February 1947 assigned the railway station and some of Gorizia’s suburbs to Yugoslavia, while the historic centre remained in Italy. The new border took effect on 15 September. For the Yugoslav authorities, a new administrative centre near the city would give a regional hub to the territory left without its former capital.",
+          "sl": "Pariška mirovna pogodba, podpisana 10. februarja 1947, je Jugoslaviji namenila železniško postajo in del predmestij Gorice, zgodovinsko središče pa je ostalo Italiji. Nova meja je začela veljati 15. septembra. Jugoslovanske oblasti so se odločile zgraditi novo upravno središče blizu mesta, da bi ozemlju brez nekdanjega regionalnega središča zagotovile nov upravni in kulturni pol."
+        },
+        {
+          "it": "La scelta del sito non fu automatica. Il 24 aprile un comitato riunito ad Ajdovščina discusse una proposta di Božidar Gvardijančič per insediare la città presso Šempeter; Franc Marušič sostenne la pianura tra Solkan e Gorizia, a Blanče. Dopo un sopralluogo del ministro Ivan Maček, tre architetti — Gvardijančič, Edvard Ravnikar e Marko Župančič — ricevettero l’incarico di elaborare proposte. Fu scelta quella di Ravnikar.",
+          "en": "The site was not an automatic choice. On 24 April, a committee meeting in Ajdovščina discussed Božidar Gvardijančič’s proposal to place the town near Šempeter; Franc Marušič argued for the plain between Solkan and Gorizia, at Blanče. After Minister Ivan Maček inspected both sites, three architects—Gvardijančič, Edvard Ravnikar and Marko Župančič—were asked to prepare proposals. Ravnikar’s was selected.",
+          "sl": "Izbira lokacije ni bila samoumevna. Na seji odbora v Ajdovščini 24. aprila so obravnavali predlog Božidarja Gvardijančiča, ki je novo naselje umestil blizu Šempetra; Franc Marušič pa se je zavzel za ravnino med Solkanom in Gorico, na Blančah. Po ogledu obeh lokacij je minister Ivan Maček trem arhitektom — Gvardijančiču, Edvardu Ravnikarju in Marku Župančiču — naročil pripravo predlogov. Izbrali so Ravnikarjevega."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Trattato di pace fra l’Italia e le Potenze Alleate e Associate (1947)",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/1947/12/24/295/sg/pdf#page=43",
+          "detail": {
+            "it": "Testo ufficiale del trattato, art. 3, punto (vi): tracciato della frontiera presso Gorizia e la ferrovia.",
+            "en": "Official treaty text, Article 3(vi): the boundary route around Gorizia and the railway.",
+            "sl": "Uradno besedilo pogodbe, 3. člen, točka (vi): potek meje pri Gorici in železnici."
+          },
+          "by": "Repubblica Italiana, Gazzetta Ufficiale",
+          "date": "24 dicembre 1947; trattato firmato il 10 febbraio 1947"
+        },
+        {
+          "title": "Začetki gradnje Nove Gorice",
+          "url": "https://www.arhiv-novagorica.si/sl/poglavja/dogodki/zacetki-gradnje-nove-gorice/",
+          "detail": {
+            "it": "Archivio digitale di Nova Gorica: dibattito sulla localizzazione, sopralluogo di Ivan Maček e scelta del progetto di Ravnikar.",
+            "en": "Digital Archive of Nova Gorica: debate over the site, Ivan Maček’s visit and the selection of Ravnikar’s proposal.",
+            "sl": "Digitalni arhiv Nove Gorice: razprava o lokaciji, ogled Ivana Mačka in izbira Ravnikarjevega predloga."
+          },
+          "by": "Digitalni arhiv Nove Gorice",
+          "date": "s.d."
+        },
+        {
+          "title": "O Novi Gorici in o okoliščinah njenega nastajanja",
+          "url": "https://ojs.zrc-sazu.si/izvestje/article/view/9400",
+          "detail": {
+            "it": "Branko Marušič, Izvestje 17 (2020), passaggi su confine, sito e necessità di un nuovo centro regionale.",
+            "en": "Branko Marušič, Izvestje 17 (2020), sections on the border, the chosen site and the need for a new regional centre.",
+            "sl": "Branko Marušič, Izvestje 17 (2020), odlomki o meji, izbrani lokaciji in potrebi po novem regionalnem središču."
+          },
+          "by": "Branko Marušič, ZRC SAZU",
+          "date": "21 dicembre 2020 · Izvestje 17"
+        }
+      ],
+      "people": [
+        "edvard-ravnikar"
+      ]
+    },
+    {
+      "id": "disegno-cantiere",
+      "placeId": "gorizia",
+      "years": "1947–1950",
+      "title": {
+        "it": "Dal disegno al cantiere",
+        "en": "From Plan to Building Site",
+        "sl": "Od načrta do gradbišča"
+      },
+      "paragraphs": [
+        {
+          "it": "I primi disegni di Ravnikar non vanno confusi con tutto ciò che fu costruito. Le varianti si svilupparono fra il 1948 e il 1950: prevedevano una grande strada centrale, aree separate per funzioni e ampi spazi verdi. La rete stradale e alcuni isolati conservarono quell’impianto, ma soltanto undici edifici furono realizzati secondo il piano originale.",
+          "en": "Ravnikar’s first designs should not be confused with everything that was built. The plan evolved through several versions between 1948 and 1950. It proposed a main avenue, areas separated by function and large green spaces. The street grid and some blocks retained that layout, but only eleven buildings were built according to the original plan.",
+          "sl": "Ravnikarjevih prvih načrtov ne smemo zamenjati z vsem, kar je bilo pozneje zgrajeno. Načrt je med letoma 1948 in 1950 nastajal v več različicah. Predvidel je glavno magistralo, funkcionalno ločena območja in velike zelene površine. Ulično omrežje in nekateri bloki so ohranili to zasnovo, vendar je bilo po prvotnem načrtu zgrajenih le enajst stavb."
+        },
+        {
+          "it": "Le fonti ricordano due date d’inizio: il 3 dicembre 1947 fu affondata la prima vanga e avviarono i lavori preparatori; il 13 giugno 1948 fu posata la prima pietra del primo condominio. A quest’ultima giornata di lavoro parteciparono oltre 4.000 giovani organizzati in 76 brigate. Le date indicano fasi diverse: l’Archivio di Stato conserva i disegni di Ravnikar per il blocco, datati maggio 1948, mentre i primi residenti entrarono all’inizio del 1950, quando l’edificio era ancora incompleto.",
+          "en": "Two start dates are recorded: 3 December 1947, when the first spade was driven into the ground and preparatory work began, and 13 June 1948, when the foundation stone was laid for the first apartment block. More than 4,000 young people in 76 brigades took part in the latter work event. These dates mark different stages: the Slovenian National Archives hold Ravnikar’s block drawings dated May 1948, while the first residents moved in at the start of 1950, when the building was still unfinished.",
+          "sl": "Viri navajajo dva začetna datuma: 3. december 1947, ko so v zemljo zasadili prvo lopato in začeli pripravljalna dela, ter 13. junij 1948, ko so položili temeljni kamen prvega stanovanjskega bloka. Delovne akcije slednjega dne se je udeležilo več kot 4.000 mladih v 76 brigadah. Datumi označujejo različne faze: Arhiv Republike Slovenije hrani Ravnikarjeve načrte bloka iz maja 1948, prvi stanovalci pa so se vselili v začetku leta 1950, ko stavba še ni bila dokončana."
+        }
+      ],
+      "sources": [
+        {
+          "title": "The original plan of the new town",
+          "url": "https://www.arhiv-novagorica.si/en/chapters/town/the-original-plan-of-the-new-town/",
+          "detail": {
+            "it": "Archivio digitale di Nova Gorica: programma urbano di Ravnikar e distinzione fra progetto e opere realizzate; undici edifici costruiti secondo il piano originale.",
+            "en": "Digital Archive of Nova Gorica: Ravnikar’s urban scheme and the distinction between the plan and the built town; eleven buildings followed the original plan.",
+            "sl": "Digitalni arhiv Nove Gorice: Ravnikarjeva urbanistična zasnova in razlika med načrtom ter zgrajenim mestom; po prvotnem načrtu je bilo zgrajenih enajst stavb."
+          },
+          "by": "Blaž Kosovel, Digital Archive of Nova Gorica",
+          "date": "s.d."
+        },
+        {
+          "title": "Tlorisi in detajli Ravnikarjevega stanovanjskega bloka v Novi Gorici",
+          "url": "https://www.gov.si/en/news/2023-06-01-floor-plans-and-details-by-edvard-ravnikar-for-his-block-of-flats-in-nova-gorica/",
+          "detail": {
+            "it": "Archivio della Repubblica di Slovenia: elaborati originali del blocco, maggio 1948; segnatura SI AS 1966, Slovenijaprojekt, mappa 280, progetto 511.",
+            "en": "Archives of the Republic of Slovenia: original block drawings, May 1948; reference SI AS 1966, Slovenijaprojekt, folder 280, project 511.",
+            "sl": "Arhiv Republike Slovenije: izvirni načrti bloka, maj 1948; signatura SI AS 1966, Slovenijaprojekt, mapa 280, projekt 511."
+          },
+          "by": "Archives of the Republic of Slovenia, GOV.SI",
+          "date": "1 June 2023"
+        },
+        {
+          "title": "Mladinske delovne brigade v Novi Gorici – življenje brigadirjev",
+          "url": "https://www.arhiv-novagorica.si/sl/poglavja/dogodki/mladinske-delovne-brigade-v-novi-gorici-zivljenje-brigadirjev/",
+          "detail": {
+            "it": "Archivio digitale di Nova Gorica: avvio dei lavori del primo blocco e giornata del 13 giugno 1948 con 76 brigate e oltre 4.000 partecipanti.",
+            "en": "Digital Archive of Nova Gorica: start of work on the first block and the 13 June 1948 event with 76 brigades and more than 4,000 participants.",
+            "sl": "Digitalni arhiv Nove Gorice: začetek gradnje prvega bloka in delovna akcija 13. junija 1948 s 76 brigadami in več kot 4.000 udeleženci."
+          },
+          "by": "Jasna Fakin Bajec, Digitalni arhiv Nove Gorice",
+          "date": "s.d."
+        },
+        {
+          "title": "Nova odkritja pri raziskovanju Ravnikarjeve Nove Gorice in Trenzevega Velenja",
+          "url": "https://dlib.si/details/URN%3ANBN%3ASI%3Adoc-RWN4O4T1",
+          "detail": {
+            "it": "Alenka Di Battista, Zbornik za umetnostno zgodovino (nuova serie), 47 (2011), pp. 322–340: varianti di Ravnikar dalla primavera 1948 alla consegna del piano nella primavera 1950.",
+            "en": "Alenka Di Battista, Zbornik za umetnostno zgodovino (new series), 47 (2011), pp. 322–340: Ravnikar’s plan variants from spring 1948 to submission in spring 1950.",
+            "sl": "Alenka Di Battista, Zbornik za umetnostno zgodovino (nova vrsta), 47 (2011), str. 322–340: Ravnikarjeve različice od pomladi 1948 do oddaje načrta spomladi 1950."
+          },
+          "by": "Alenka Di Battista, Zbornik za umetnostno zgodovino (Nova vrsta)",
+          "date": "2011 · letnik 47 · str. 322–340"
+        }
+      ],
+      "people": [
+        "edvard-ravnikar"
+      ]
+    },
+    {
+      "id": "stanovanja-in-groblja",
+      "placeId": "gorizia",
+      "years": "1880–1950",
+      "title": {
+        "it": "Le prime case e le tombe in città",
+        "en": "First Homes and Graves beneath the City",
+        "sl": "Prva stanovanja in grobovi pod mestom"
+      },
+      "paragraphs": [
+        {
+          "it": "All’inizio del 1950 il primo blocco, ancora incompleto, ospitò i primi residenti e alcuni servizi del nuovo centro: uffici, posta, macelleria, negozio e asilo. La costruzione di appartamenti non teneva il passo con l’arrivo di lavoratori e istituzioni; per anni più famiglie condivisero lo stesso alloggio. Casa, servizi e lavoro si concentrarono così nei primi edifici, mentre chi arrivava dai paesi vicini si adattava alla vita in condominio.",
+          "en": "At the start of 1950, the first block—still unfinished—received its first residents and some services for the new centre: offices, a post office, a butcher, a shop and a kindergarten. Flats were built more slowly than workers and institutions arrived; several families shared the same apartment for years. Homes, services and work were therefore concentrated in the first buildings, as newcomers from nearby villages adapted to apartment life.",
+          "sl": "V začetku leta 1950 so se v še nedokončani prvi blok vselili prvi stanovalci, v njem pa so delovale tudi nekatere storitve novega središča: uradi, pošta, mesnica, trgovina in vrtec. Stanovanj niso gradili dovolj hitro, da bi sledili prihodu delavcev in ustanov; več družin je zato več let živelo v istem stanovanju. V prvih stavbah so se tako združili domovi, storitve in delo, prišleki iz okoliških vasi pa so se privajali na življenje v bloku."
+        },
+        {
+          "it": "Il cantiere si innestò in un paesaggio già usato: stazione, case ferroviarie, fornace, fattorie, campi, frutteti e il vecchio cimitero di Gorizia. Inaugurato nel 1880 e chiuso nel 1916, quando il fronte dell’Isonzo lo attraversò, il cimitero occupava l’area dell’attuale centro di Nova Gorica. Alcune tombe non furono trasferite perché mancavano parenti che se ne occupassero; la costruzione della città cancellò poi gran parte delle tracce, ma tre lapidi sono ancora visibili. Un altro luogo di sepoltura, il cimitero ebraico di Rožna Dolina, aveva formato un unico paesaggio comunitario con la sinagoga di Gorizia fino alla divisione del settembre 1947: la frontiera separò questo patrimonio fra due Stati.",
+          "en": "The building site entered an already used landscape: railway station and workers’ housing, a brickworks, farms, fields, orchards and Gorizia’s former cemetery. Opened in 1880 and closed in 1916, when the Isonzo Front crossed it, the cemetery occupied the area of today’s Nova Gorica centre. Some graves were not moved because no relatives could arrange their transfer; the city’s construction later erased most traces, though three headstones remain. Another burial place, the Jewish cemetery at Rožna Dolina, had formed one community landscape with Gorizia’s synagogue until the border was drawn in September 1947. The frontier separated this heritage between two states.",
+          "sl": "Gradbišče je poseglo v prostor, ki je bil že v rabi: ob železniški postaji so stala železničarska stanovanja, opekarna, kmetije, polja, sadovnjaki in nekdanje goriško pokopališče. Odprli so ga leta 1880, zaprli pa leta 1916, ko ga je prečkala soška fronta; ležalo je na območju današnjega središča Nove Gorice. Nekaterih grobov niso prenesli, ker ni bilo svojcev, ki bi poskrbeli za prekop; poznejša gradnja mesta je večino sledi izbrisala, ohranile pa so se tri nagrobne plošče. Drugo pokopališče, judovsko pokopališče v Rožni Dolini, je bilo do razmejitve septembra 1947 del istega skupnostnega prostora kot sinagoga v Gorici. Nova meja je to dediščino razdelila med dve državi."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ruski bloki – prva stanovanja v mestu",
+          "url": "https://www.arhiv-novagorica.si/sl/drzave/mesto/ruski-bloki-prva-stanovanja-v-mestu/",
+          "detail": {
+            "it": "Archivio digitale di Nova Gorica: primi residenti, servizi al piano terra e carenza di alloggi, sezione «13 giugno» e memorie sugli edifici.",
+            "en": "Digital Archive of Nova Gorica: first residents, ground-floor services and housing shortages; see the section on 13 June and the memories of the blocks.",
+            "sl": "Digitalni arhiv Nove Gorice: prvi stanovalci, storitve v pritličju in pomanjkanje stanovanj; glej poglavje o 13. juniju in spomine na bloke."
+          },
+          "by": "Blaž Kosovel, Digitalni arhiv Nove Gorice",
+          "date": "s.d."
+        },
+        {
+          "title": "L’ex cimitero di Gorizia",
+          "url": "https://www.arhiv-novagorica.si/it/paesi/citta/lex-cimitero-di-gorizia/",
+          "detail": {
+            "it": "Archivio digitale di Nova Gorica: cimitero del 1880–1916 nell’area del centro attuale, trasferimento incompleto delle tombe e tre lapidi rimaste.",
+            "en": "Digital Archive of Nova Gorica: the 1880–1916 cemetery beneath today’s centre, graves left behind during relocation and the three surviving headstones.",
+            "sl": "Digitalni arhiv Nove Gorice: pokopališče iz let 1880–1916 na območju današnjega središča, nepopoln prenos grobov in tri ohranjene nagrobne plošče."
+          },
+          "by": "Blaž Kosovel, Archivio digitale di Nova Gorica",
+          "date": "Inverno 2015 · articolo originale in Razpotja 22"
+        },
+        {
+          "title": "»Hiša živečih« v Rožni Dolini: Judovsko pokopališče med Gorico in Novo Gorico",
+          "url": "https://www.sistory.si/media/legacy/publikacije/44001-45000/44587/Kronika_2017-2-low.pdf#page=97",
+          "detail": {
+            "it": "Renato Podbersič, Kronika 65/2 (2017), pp. 221–232: il cimitero ebraico e la sinagoga costituivano un’unità comunitaria fino alla frontiera del settembre 1947.",
+            "en": "Renato Podbersič, Kronika 65/2 (2017), pp. 221–232: the Jewish cemetery and synagogue formed one community unit until the September 1947 border.",
+            "sl": "Renato Podbersič, Kronika 65/2 (2017), str. 221–232: judovsko pokopališče in sinagoga sta tvorila skupnostno celoto do meje septembra 1947."
+          },
+          "by": "Renato Podbersič, Kronika",
+          "date": "2017 · vol. 65, n. 2, pp. 221–232"
+        }
+      ],
+      "people": [],
+      "timeline": {
+        "before": "london",
+        "era": "frontiera",
+        "when": {
+          "it": "Inizio del 1950",
+          "en": "Early 1950",
+          "sl": "Začetek leta 1950"
+        },
+        "title": {
+          "it": "Le prime famiglie nei nuovi isolati di Nova Gorica",
+          "en": "The first families move into the new blocks in Nova Gorica",
+          "sl": "Prve družine se vselijo v nove bloke v Novi Gorici"
+        },
+        "description": {
+          "it": "Nel primo edificio, ancora incompleto, aprono la posta, alcuni negozi e un asilo. I ricordi dei residenti aiutano a situare appartamenti e servizi nel cantiere della nuova città.",
+          "en": "A post office, shops and a nursery open in the first block while work is still under way. Residents’ accounts locate homes and services within a town still under construction.",
+          "sl": "V prvem, še nedokončanem bloku začnejo delovati pošta, trgovine in vrtec. Spomini stanovalcev povedo, kje so bila stanovanja in storitve v mestu, ki je bilo še gradbišče."
+        }
+      }
+    },
+    {
+      "id": "prehodi-e-permessi",
+      "placeId": "gorizia",
+      "years": "1949–1980",
+      "title": {
+        "it": "Passare, incontrarsi, fare provvista",
+        "en": "Crossing, Meeting and Shopping",
+        "sl": "Prehajanje, srečanja in preskrba"
+      },
+      "paragraphs": [
+        {
+          "it": "L’accordo di Udine del 3 febbraio 1949 non aprì un passaggio generalizzato: consentiva ai proprietari con terreni dall’altra parte della frontiera di attraversarla per coltivarli. Per gran parte delle famiglie il confine restò chiuso. Nel ricordo pubblicato nel 2005, Darko Bratina racconta che il 13 agosto 1950, a otto anni, aspettò con il padre e il fratello al valico di Casa Rossa per rivedere parenti che non incontravano dal 1947; le famiglie venivano chiamate a piccoli gruppi e potevano parlarsi per poco sotto il ponte ferroviario. In seguito la folla attraversò la frontiera e si disperse nei negozi di Gorizia: l’Archivio digitale locale stima circa 5.000 persone e segnala che l’episodio fu raccontato in modi diversi dalla stampa dei due paesi. Scope e altri beni di casa, allora difficili da trovare in Jugoslavia, divennero il segno di quella giornata eccezionale, non di un traffico quotidiano autorizzato.",
+          "en": "The Udine agreement of 3 February 1949 did not open the border to everyone: it let owners with land on the other side cross to cultivate it. For most families, the frontier remained closed. In a recollection published in 2005, Darko Bratina describes waiting at the Casa Rossa crossing on 13 August 1950, aged eight, with his father and brother to see relatives they had not met since 1947. Families were called through in small groups and could speak briefly beneath the railway bridge. Later, the crowd crossed into Italy and spread through Gorizia’s shops. The local digital archive estimates around 5,000 people and notes that the two countries’ press reported the episode differently. Brooms and other household goods that were hard to find in Yugoslavia became the sign of this exceptional day, not of routine authorized travel.",
+          "sl": "Videmski sporazum z dne 3. februarja 1949 meje ni odprl vsem: prečkali so jo lahko lastniki zemljišč na drugi strani, da so jih obdelovali. Za večino družin je meja ostala zaprta. Darko Bratina je v spominu, objavljenem leta 2005, opisal čakanje na prehodu pri Rdeči hiši 13. avgusta 1950, ko je bil star osem let; z očetom in bratom je želel srečati sorodnike, ki jih niso videli od leta 1947. Družine so klicali v manjših skupinah in se pod železniškim mostom lahko na kratko pogovorile. Pozneje je množica prestopila mejo in se razpršila po trgovinah v Gorici. Digitalni arhiv Nove Gorice ocenjuje, da je bilo ljudi okoli 5.000, in opozarja, da sta tisk v obeh državah dogodek prikazovala različno. Metle in drugi gospodinjski predmeti, ki jih je bilo v Jugoslaviji težko dobiti, so postali znamenje tega izjemnega dne, ne pa vsakdanjega dovoljenega prometa."
+        },
+        {
+          "it": "Il traffico locale autorizzato si ampliò con l’accordo di Udine del 20 agosto 1955: i residenti nella fascia di dieci chilometri dal confine poterono ottenere lasciapassare, all’inizio per quattro passaggi al mese e con limiti su merci e denaro; i proprietari di terreni dall’altra parte potevano attraversare più spesso. Questo regime non aprì ogni strada urbana. La via Erjavčeva, oggi collegata a via San Gabriele sul lato italiano, divenne un passaggio diretto fra le due città solo nel 1980, dopo il trattato di Osimo del 1975. Fino ad allora, la vicinanza fra case, campi e parenti non bastava: contavano il permesso e il valico assegnato.",
+          "en": "Authorized local traffic expanded under the Udine agreement of 20 August 1955. Residents within ten kilometres of the border could obtain passes, initially allowing four crossings a month with limits on goods and money; owners with land across the border could cross more often. This regime did not open every street in the city. Erjavčeva Street, which meets Via San Gabriele on the Italian side, became a direct crossing between the two towns only in 1980, after the 1975 Treaty of Osimo. Until then, living near homes, fields or relatives across the line was not enough: the permit and designated crossing mattered.",
+          "sl": "Dovoljeni maloobmejni promet se je razširil z Videmskim sporazumom z dne 20. avgusta 1955: prebivalci v desetkilometrskem pasu ob meji so lahko pridobili prepustnice, ki so sprva dovoljevale štiri prehode na mesec in omejevale količino blaga ter denarja; dvolastniki so smeli mejo prečkati pogosteje. Ta ureditev ni odprla vseh mestnih ulic. Erjavčeva ulica, ki se na italijanski strani nadaljuje v ulico Via San Gabriele, je postala neposredni prehod med mestoma šele leta 1980, po Osimskem sporazumu iz leta 1975. Do takrat bližina domov, polj in sorodnikov na drugi strani ni zadoščala: odločala sta prepustnica in določen mejni prehod."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Esecuzione dell’Accordo per il piccolo traffico di frontiera fra Italia e Jugoslavia, Udine, 3 febbraio 1949",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/1950/03/03/52/sg/pdf#page=2",
+          "detail": {
+            "it": "Gazzetta Ufficiale, n. 52, 3 marzo 1950: pubblicazione ufficiale dell’accordo sul piccolo traffico di frontiera.",
+            "en": "Italian Official Gazette, no. 52, 3 March 1950: official publication of the minor frontier traffic agreement.",
+            "sl": "Italijanski uradni list, št. 52, 3. marec 1950: uradna objava sporazuma o maloobmejnem prometu."
+          },
+          "by": "Repubblica Italiana, Gazzetta Ufficiale",
+          "date": "3 marzo 1950 · accordo firmato il 3 febbraio 1949"
+        },
+        {
+          "title": "The brooms swept away the border. And then I started to dream about its abolishment.",
+          "url": "https://darkobratina.net/wp-content/uploads/2019/06/PD_2005-08-14.pdf",
+          "detail": {
+            "it": "Facsimile della pagina di Primorski dnevnik del 14 agosto 2005, con l’articolo firmato da Darko Bratina. L’articolo inizia con «Gorica, 13. avgusta 1950» e il ricordo di Bratina, allora otto anni; racconta l’incontro con i parenti alla Rdeča Hiša e il successivo attraversamento della folla. È una rievocazione in prima persona pubblicata postuma, non un verbale del 1950.",
+            "en": "Facsimile of the 14 August 2005 page of Primorski dnevnik, containing an article signed by Darko Bratina. It opens with “Gorica, 13. avgusta 1950” and Bratina’s recollection of being eight; he recounts meeting relatives at Rdeča Hiša and the crowd crossing the border afterwards. This is a first-person recollection published posthumously, not a record made in 1950.",
+            "sl": "Faksimile strani Primorskega dnevnika z dne 14. avgusta 2005 z zapisom Darka Bratine. Članek se začne z »Gorica, 13. avgusta 1950« in spominom, da je bil Bratina tedaj star osem let; opisuje srečanje s sorodniki pri Rdeči hiši in poznejši množični prehod meje. Gre za prvoosebni spomin, objavljen posthumno, ne za zapis iz leta 1950."
+          },
+          "by": "Darko Bratina, Fondazione Darko Bratina",
+          "date": "14 agosto 2005"
+        },
+        {
+          "title": "The Sunday of Sorghum Brooms",
+          "url": "https://www.arhiv-novagorica.si/en/chapters/events/the-sunday-of-sorghum-brooms/",
+          "detail": {
+            "it": "Jasna Fakin Bajec, Archivio digitale di Nova Gorica: cronologia del 13 agosto 1950 e, nel terzo capoverso narrativo, stima di circa 5.000 persone presenti al confine; riferimenti a stampa, film documentario e studio etnologico.",
+            "en": "Jasna Fakin Bajec, Digital Archive of Nova Gorica: chronology of 13 August 1950 and an estimate of around 5,000 people at the border in the third narrative paragraph; references to press, documentary film and ethnological study.",
+            "sl": "Jasna Fakin Bajec, Digitalni arhiv Nove Gorice: potek dogodkov 13. avgusta 1950 in ocena približno 5.000 ljudi na meji v tretjem pripovednem odstavku; navedbe tiska, dokumentarnega filma in etnološke študije."
+          },
+          "by": "Jasna Fakin Bajec, Digital Archive of Nova Gorica",
+          "date": "s.d."
+        },
+        {
+          "title": "Videmski sporazum – uvedba prepustnic",
+          "url": "https://www.arhiv-novagorica.si/sl/poglavja/dogodki/videmski-sporazum-uvedba-prepustnic/",
+          "detail": {
+            "it": "Archivio digitale di Nova Gorica: accordi del 1949 e del 1955; fascia di dieci chilometri, quattro attraversamenti mensili iniziali e limiti sulle merci.",
+            "en": "Digital Archive of Nova Gorica: the 1949 and 1955 agreements; ten-kilometre zone, initial four monthly crossings and limits on goods.",
+            "sl": "Digitalni arhiv Nove Gorice: sporazuma iz let 1949 in 1955; desetkilometrski pas, sprva štirje prehodi mesečno in omejitve pri blagu."
+          },
+          "by": "Digitalni arhiv Nove Gorice",
+          "date": "s.d."
+        },
+        {
+          "title": "Edini mejni prehod med Goricama",
+          "url": "https://www.arhiv-novagorica.si/sl/poglavja/mesto/edini-mejni-prehod-med-goricama/",
+          "detail": {
+            "it": "Archivio digitale di Nova Gorica: Erjavčeva come valico pedonale e locale, apertura nel 1980 e origine nel trattato di Osimo.",
+            "en": "Digital Archive of Nova Gorica: Erjavčeva as a local crossing, its 1980 opening and its basis in the Treaty of Osimo.",
+            "sl": "Digitalni arhiv Nove Gorice: Erjavčeva kot maloobmejni prehod, odprtje leta 1980 in povezava z Osimskim sporazumom."
+          },
+          "by": "Jasna Fakin Bajec, Digitalni arhiv Nove Gorice",
+          "date": "s.d."
+        },
+        {
+          "title": "Il percorso editoriale del ricordo",
+          "url": "https://www.isonzo-soca.it/2019/wp-content/uploads/2019/05/archivioIsonzoSoca-compresso-1.pdf",
+          "detail": {
+            "it": "L’indice d’archivio registra la testimonianza di Darko Bratina nel n. 13 (primavera 1994), con il titolo «La domenica delle scope. Una testimonianza del candidato al Senato (Gorizia 13 agosto 1950) / Metle pometle mejo», e una nuova edizione bilingue illustrata nel n. 56 (febbraio–marzo 2004). Il PDF è un indice dei contenuti, non il testo integrale dei due fascicoli. La versione integrale leggibile fra le fonti di questa scheda è la scansione del Primorski dnevnik del 14 agosto 2005, collegata separatamente.",
+            "en": "The archive index lists Darko Bratina’s testimony in no. 13 (spring 1994), under the title “La domenica delle scope. Una testimonianza del candidato al Senato (Gorizia 13 agosto 1950) / Metle pometle mejo”, and a new illustrated bilingual edition in no. 56 (February–March 2004). This PDF is a contents index, not the full text of either issue. The full readable version cited here is the scan of Primorski dnevnik dated 14 August 2005, linked separately.",
+            "sl": "Arhivski kazalo navaja pričevanje Darka Bratine v št. 13 (pomlad 1994) pod naslovom »La domenica delle scope. Una testimonianza del candidato al Senato (Gorizia 13 agosto 1950) / Metle pometle mejo« ter novo ilustrirano dvojezično izdajo v št. 56 (februar–marec 2004). PDF je kazalo vsebine, ne celotno besedilo nobene od obeh številk. V celoti je med tukaj navedenimi viri dostopen sken časopisa Primorski dnevnik z dne 14. avgusta 2005, povezan posebej."
+          },
+          "by": "Isonzo–Soča",
+          "date": "nn. 13 (1994) e 56 (2004)"
+        }
+      ],
+      "people": [
+        "darko-bratina"
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "edvard-ravnikar",
+      "name": "Edvard Ravnikar",
+      "placeId": "gorizia",
+      "otherPlaceIds": [],
+      "era": "frontiera",
+      "when": "1907–1993 · Nova Gorica, 1947–1950",
+      "title": {
+        "it": "Il progettista di una città nuova",
+        "en": "The Planner of a New City",
+        "sl": "Načrtovalec novega mesta"
+      },
+      "intro": {
+        "it": "Architetto e urbanista sloveno, Ravnikar elaborò il piano di Nova Gorica dopo la divisione di Gorizia. I suoi disegni del 1948–1950 definivano l’ossatura della città, ma non tutto ciò che aveva previsto fu realizzato.",
+        "en": "Slovenian architect and urban planner Edvard Ravnikar designed Nova Gorica after Gorizia was divided. His 1948–1950 plans set out the town’s structure, but not everything he proposed was built.",
+        "sl": "Slovenski arhitekt in urbanist Edvard Ravnikar je zasnoval Novo Gorico po razdelitvi Gorice. Njegovi načrti iz let 1948–1950 so določili mestno ogrodje, vendar ni bilo izvedeno vse, kar je predvidel."
+      },
+      "headings": [
+        {
+          "it": "Dalla formazione al cantiere",
+          "en": "From Training to the Building Site",
+          "sl": "Od izobraževanja do gradbišča"
+        },
+        {
+          "it": "Il progetto e ciò che fu costruito",
+          "en": "The Plan and What Was Built",
+          "sl": "Načrt in zgrajeno mesto"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Nato a Novo Mesto nel 1907, Ravnikar studiò con Jože Plečnik e lavorò per alcuni mesi con Le Corbusier a Parigi. Dopo la guerra, il Ministero sloveno delle costruzioni lo incaricò del nuovo centro sul confine. La sua attività per Nova Gorica attraversò più anni e più versioni del piano: non fu un unico progetto già definitivo nel 1947.",
+          "en": "Born in Novo Mesto in 1907, Ravnikar studied under Jože Plečnik and worked for several months with Le Corbusier in Paris. After the war, Slovenia’s Ministry of Construction commissioned him to design the new border town. His work on Nova Gorica extended over several years and versions of the plan; it was not one finished design produced in 1947.",
+          "sl": "Ravnikar se je rodil leta 1907 v Novem mestu, študiral pri Jožetu Plečniku in nekaj mesecev delal v pariškem ateljeju Le Corbusierja. Po vojni mu je slovensko ministrstvo za gradnje naročilo zasnovo novega obmejnega mesta. Na Novi Gorici je delal več let in pripravil več različic načrta; leta 1947 torej še ni nastal en sam dokončen projekt."
+        },
+        {
+          "it": "La sua idea organizzava la città intorno alla Magistrala, l’attuale via Kidričeva, con quartieri distinti e verde fra gli edifici. Gli isolati residenziali, alcuni edifici pubblici e la trama stradale conservarono parti del disegno; la costruzione fu però ridimensionata e cambiò nel tempo. I sei blocchi di via Kidričeva, progettati da Ravnikar nel 1948, furono fra le prime case del nuovo centro.",
+          "en": "His scheme organized the town around Magistrala, now Kidričeva Street, with separate districts and green space between buildings. The residential blocks, some public buildings and the street layout retained parts of the design, but construction was scaled back and changed over time. The six blocks on Kidričeva, designed by Ravnikar in 1948, were among the new centre’s first homes.",
+          "sl": "Zasnovo mesta je organiziral ob Magistrali, današnji Kidričevi ulici, z ločenimi mestnimi območji in zelenimi površinami med stavbami. Stanovanjski bloki, nekatere javne stavbe in ulično omrežje so ohranili dele načrta, vendar so gradnjo zmanjšali in jo sčasoma spreminjali. Šest blokov v Kidričevi ulici, ki jih je leta 1948 načrtoval Ravnikar, je sodilo med prva stanovanja novega središča."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Progetto e costruito non coincidono",
+          "en": "The Plan Is Not the Built City",
+          "sl": "Načrt ni isto kot zgrajeno mesto"
+        },
+        "body": {
+          "it": "La scheda distingue il programma urbanistico da ciò che fu realizzato: l’Archivio digitale di Nova Gorica segnala che soltanto undici edifici seguirono il piano originale. L’Archivio di Stato conserva inoltre disegni esecutivi del blocco datati maggio 1948, una prova materiale della fase di progettazione.",
+          "en": "This profile separates Ravnikar’s urban scheme from what was built: the Digital Archive of Nova Gorica reports that only eleven buildings followed the original plan. The National Archives also preserve block drawings dated May 1948, a material record of the design stage.",
+          "sl": "Profil ločuje med Ravnikarjevo urbanistično zasnovo in tem, kar je bilo zgrajeno: Digitalni arhiv Nove Gorice navaja, da je bilo po prvotnem načrtu zgrajenih le enajst stavb. Arhiv Republike Slovenije hrani načrte bloka iz maja 1948, materialni dokaz o fazi načrtovanja."
+        },
+        "sourceUrl": "https://www.arhiv-novagorica.si/en/chapters/town/the-original-plan-of-the-new-town/"
+      },
+      "sources": [
+        {
+          "title": "Tlorisi in detajli Ravnikarjevega stanovanjskega bloka v Novi Gorici",
+          "url": "https://www.gov.si/en/news/2023-06-01-floor-plans-and-details-by-edvard-ravnikar-for-his-block-of-flats-in-nova-gorica/",
+          "detail": {
+            "it": "Archivio della Repubblica di Slovenia: biografia e disegni del blocco, maggio 1948, con segnatura archivistica.",
+            "en": "Archives of the Republic of Slovenia: biography and block drawings dated May 1948, with archive reference.",
+            "sl": "Arhiv Republike Slovenije: biografija in načrti bloka iz maja 1948 z navedbo arhivske signature."
+          },
+          "by": "Archives of the Republic of Slovenia, GOV.SI",
+          "date": "1 June 2023"
+        },
+        {
+          "title": "The original plan of the new town",
+          "url": "https://www.arhiv-novagorica.si/en/chapters/town/the-original-plan-of-the-new-town/",
+          "detail": {
+            "it": "Archivio digitale di Nova Gorica: assi, zone funzionali, verde e numero di edifici costruiti secondo il piano originale.",
+            "en": "Digital Archive of Nova Gorica: axes, functional zones, green spaces and the number of buildings built to the original plan.",
+            "sl": "Digitalni arhiv Nove Gorice: mestne osi, funkcionalna območja, zelene površine in število stavb, zgrajenih po prvotnem načrtu."
+          },
+          "by": "Blaž Kosovel, Digital Archive of Nova Gorica",
+          "date": "s.d."
+        },
+        {
+          "title": "Razmislek o biografskem odtisu Edvarda Ravnikarja (1907–1993) v povezavi z Novo Gorico",
+          "url": "https://ojs.zrc-sazu.si/izvestje/article/view/13554",
+          "detail": {
+            "it": "Studio in Izvestje sulla biografia professionale di Ravnikar e sul rapporto fra il suo lavoro e Nova Gorica.",
+            "en": "Izvestje study of Ravnikar’s professional life and the relationship between his work and Nova Gorica.",
+            "sl": "Razprava v Izvestju o Ravnikarjevi poklicni biografiji in povezavi njegovega dela z Novo Gorico."
+          },
+          "by": "Petra Testen Koren, ZRC SAZU",
+          "date": "15 dicembre 2023 · Izvestje 20, pp. 21–23"
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.arhiv-novagorica.si/en/chapters/town/the-original-plan-of-the-new-town/",
+          "https://ojs.zrc-sazu.si/izvestje/article/view/13554"
+        ],
+        [
+          "https://www.gov.si/en/news/2023-06-01-floor-plans-and-details-by-edvard-ravnikar-for-his-block-of-flats-in-nova-gorica/",
+          "https://www.arhiv-novagorica.si/en/chapters/town/the-original-plan-of-the-new-town/"
+        ]
+      ]
+    },
+    {
+      "id": "darko-bratina",
+      "name": "Darko Bratina",
+      "placeId": "gorizia",
+      "otherPlaceIds": [],
+      "era": "frontiera",
+      "when": "1942–1997 · incontro di famiglia nel 1950",
+      "title": {
+        "it": "Un bambino alla frontiera di Casa Rossa",
+        "en": "A Child at the Casa Rossa Border",
+        "sl": "Deček na meji pri Rdeči hiši"
+      },
+      "intro": {
+        "it": "Sociologo, organizzatore culturale e senatore, Darko Bratina lasciò un ricordo in prima persona della «domenica delle scope». Aveva otto anni quando, il 13 agosto 1950, aspettò con la famiglia di incontrare parenti separati dalla nuova frontiera.",
+        "en": "Sociologist, cultural organizer and senator, Darko Bratina left a first-person account of Broom Sunday. He was eight when, on 13 August 1950, he waited with his family to meet relatives divided from them by the new border.",
+        "sl": "Darko Bratina, sociolog, kulturni organizator in senator, je zapustil osebni spomin na nedeljo sirkovih metel. Star je bil osem let, ko je 13. avgusta 1950 z družino čakal na srečanje s sorodniki, ki jih je ločila nova meja."
+      },
+      "headings": [
+        {
+          "it": "L’attesa dei parenti",
+          "en": "Waiting for Relatives",
+          "sl": "Čakanje na sorodnike"
+        },
+        {
+          "it": "La folla al valico di Casa Rossa",
+          "en": "The crowd at the Casa Rossa crossing",
+          "sl": "Množica ob prehodu v Rožni Dolini"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Nato a Gorizia nel 1942, Bratina fu sociologo e senatore della Repubblica italiana. Nel suo ricordo del 13 agosto 1950 racconta che il padre portò lui e il fratello al posto di controllo di Casa Rossa: attendevano parenti che non vedevano da tre anni. Le autorità chiamavano i nuclei familiari a piccoli gruppi; sotto il ponte ferroviario potevano incontrarsi per un tempo breve, scambiarsi notizie e poi tornare ciascuno dalla propria parte.",
+          "en": "Born in Gorizia in 1942, Bratina became a sociologist and a member of the Italian Senate. In his account of 13 August 1950, he recalls his father taking him and his brother to the Casa Rossa checkpoint to meet relatives they had not seen for three years. Officials called families through in small groups; beneath the railway bridge they could meet briefly, exchange news and then return to their respective sides.",
+          "sl": "Bratina, rojen leta 1942 v Gorici, je bil sociolog in član italijanskega senata. V spominu na 13. avgust 1950 opisuje, kako je oče njega in brata odpeljal do kontrolne točke pri Rdeči hiši, kjer so čakali na sorodnike, ki jih niso videli tri leta. Uradniki so družine klicali v manjših skupinah; pod železniškim mostom so se lahko za kratek čas srečali, izmenjali novice in se nato vrnili vsak na svojo stran."
+        },
+        {
+          "it": "Dopo l’incontro, Bratina e la sua famiglia rimasero ancora vicino al valico. Nel pomeriggio il rumore della folla annunciò che il confine veniva attraversato da molte persone, alcune dirette ai negozi di Gorizia. La sua memoria tiene insieme l’attesa privata per i parenti, lo scambio di notizie e il momento in cui un passaggio controllato lasciò spazio a una folla che si riversò in città.",
+          "en": "After the meeting, Bratina and his family stayed near the crossing. In the afternoon, the sound of the crowd announced that many people were crossing, some heading for Gorizia’s shops. His recollection holds together a private wait for relatives, the exchange of family news and the moment when a controlled passage gave way to a crowd moving into the city.",
+          "sl": "Po srečanju je Bratina z družino ostal blizu mejnega prehoda. Popoldne je hrup množice naznanil, da mejo prečka veliko ljudi, med njimi tudi taki, ki so se odpravili v trgovine v Gorici. Njegov spomin povezuje zasebno čakanje na sorodnike, izmenjavo družinskih novic in trenutek, ko je nadzorovano srečanje preraslo v množični prehod v mesto."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Una memoria retrospettiva, non un verbale",
+          "en": "A Retrospective Memory, Not an Official Record",
+          "sl": "Spomin za nazaj, ne uradni zapisnik"
+        },
+        "body": {
+          "it": "Il facsimile del Primorski dnevnik documenta una versione firmata da Bratina e pubblicata postuma il 14 agosto 2005. L’archivio di Isonzo–Soča registra la testimonianza nel n. 13 (1994) e una nuova edizione nel n. 56 (2004); il PDF d’archivio è un indice e non rende leggibili integralmente quei fascicoli. La data di composizione non è indicata. La scheda usa il ricordo per documentare il punto di vista di un bambino e della sua famiglia, non come resoconto completo di tutti i partecipanti. L’Archivio digitale di Nova Gorica offre separatamente una ricostruzione storica e le fonti.",
+          "en": "The Primorski dnevnik facsimile documents a version signed by Bratina and published posthumously on 14 August 2005. The Isonzo–Soča archive lists the testimony in no. 13 (1994) and a new edition in no. 56 (2004); its PDF is a contents index and does not provide the full text of those issues. The composition date is not stated. This profile uses Bratina’s recollection to document the perspective of a child and his family, not as a full account from all participants. The Digital Archive of Nova Gorica offers a separate historical reconstruction and sources.",
+          "sl": "Faksimile časopisa Primorski dnevnik dokumentira različico z Bratinovim podpisom, ki je bila posthumno objavljena 14. avgusta 2005. Arhiv Isonzo–Soča pričevanje beleži v št. 13 (1994) in novo izdajo v št. 56 (2004); njegov PDF je kazalo vsebine in ne vsebuje celotnih besedil teh številk. Datum nastanka ni naveden. Profil uporablja Bratinov spomin kot pričevanje o pogledu otroka in njegove družine, ne kot celovit opis izkušenj vseh udeležencev. Digitalni arhiv Nove Gorice ponuja ločeno zgodovinsko rekonstrukcijo in vire."
+        },
+        "sourceUrl": "https://darkobratina.net/wp-content/uploads/2019/06/PD_2005-08-14.pdf"
+      },
+      "sources": [
+        {
+          "title": "Bratina, Darko (1942–1997)",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi1004530/",
+          "detail": {
+            "it": "Voce biografica slovena: formazione, carriera di sociologo, direzione di SLORI e attività culturale e politica.",
+            "en": "Slovenian biographical entry: education, sociology career, leadership of SLORI and cultural and political work.",
+            "sl": "Biografski zapis: izobrazba, sociološko delo, vodenje SLORI ter kulturno in politično delovanje."
+          },
+          "by": "Slovenska biografija, SAZU",
+          "date": "s.d."
+        },
+        {
+          "title": "Scheda di attività di Diodato (Darko) Bratina",
+          "url": "https://www.senato.it/leg/13/BGT/Schede/Attsen/00000370.htm",
+          "detail": {
+            "it": "Senato della Repubblica italiana: nascita a Gorizia il 30 marzo 1942 e attività parlamentare.",
+            "en": "Italian Senate: birth in Gorizia on 30 March 1942 and parliamentary service.",
+            "sl": "Italijanski senat: rojstvo v Gorici 30. marca 1942 in poslansko delo."
+          },
+          "by": "Senato della Repubblica",
+          "date": "XIII legislatura · 1996–2001"
+        },
+        {
+          "title": "The brooms swept away the border. And then I started to dream about its abolishment.",
+          "url": "https://darkobratina.net/wp-content/uploads/2019/06/PD_2005-08-14.pdf",
+          "detail": {
+            "it": "Facsimile della pagina di Primorski dnevnik del 14 agosto 2005, con l’articolo firmato da Darko Bratina. L’articolo inizia con «Gorica, 13. avgusta 1950» e il ricordo di Bratina, allora otto anni; racconta l’incontro con i parenti alla Rdeča Hiša e il successivo attraversamento della folla. È una rievocazione in prima persona pubblicata postuma, non un verbale del 1950.",
+            "en": "Facsimile of the 14 August 2005 page of Primorski dnevnik, containing an article signed by Darko Bratina. It opens with “Gorica, 13. avgusta 1950” and Bratina’s recollection of being eight; he recounts meeting relatives at Rdeča Hiša and the crowd crossing the border afterwards. This is a first-person recollection published posthumously, not a record made in 1950.",
+            "sl": "Faksimile strani Primorskega dnevnika z dne 14. avgusta 2005 z zapisom Darka Bratine. Članek se začne z »Gorica, 13. avgusta 1950« in spominom, da je bil Bratina tedaj star osem let; opisuje srečanje s sorodniki pri Rdeči hiši in poznejši množični prehod meje. Gre za prvoosebni spomin, objavljen posthumno, ne za zapis iz leta 1950."
+          },
+          "by": "Darko Bratina, Fondazione Darko Bratina",
+          "date": "14 agosto 2005"
+        },
+        {
+          "title": "Il percorso editoriale del ricordo",
+          "url": "https://www.isonzo-soca.it/2019/wp-content/uploads/2019/05/archivioIsonzoSoca-compresso-1.pdf",
+          "detail": {
+            "it": "L’indice d’archivio registra la testimonianza di Darko Bratina nel n. 13 (primavera 1994), con il titolo «La domenica delle scope. Una testimonianza del candidato al Senato (Gorizia 13 agosto 1950) / Metle pometle mejo», e una nuova edizione bilingue illustrata nel n. 56 (febbraio–marzo 2004). Il PDF è un indice dei contenuti, non il testo integrale dei due fascicoli. La versione integrale leggibile fra le fonti di questa scheda è la scansione del Primorski dnevnik del 14 agosto 2005, collegata separatamente.",
+            "en": "The archive index lists Darko Bratina’s testimony in no. 13 (spring 1994), under the title “La domenica delle scope. Una testimonianza del candidato al Senato (Gorizia 13 agosto 1950) / Metle pometle mejo”, and a new illustrated bilingual edition in no. 56 (February–March 2004). This PDF is a contents index, not the full text of either issue. The full readable version cited here is the scan of Primorski dnevnik dated 14 August 2005, linked separately.",
+            "sl": "Arhivski kazalo navaja pričevanje Darka Bratine v št. 13 (pomlad 1994) pod naslovom »La domenica delle scope. Una testimonianza del candidato al Senato (Gorizia 13 agosto 1950) / Metle pometle mejo« ter novo ilustrirano dvojezično izdajo v št. 56 (februar–marec 2004). PDF je kazalo vsebine, ne celotno besedilo nobene od obeh številk. V celoti je med tukaj navedenimi viri dostopen sken časopisa Primorski dnevnik z dne 14. avgusta 2005, povezan posebej."
+          },
+          "by": "Isonzo–Soča",
+          "date": "nn. 13 (1994) e 56 (2004)"
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi1004530/",
+          "https://www.senato.it/leg/13/BGT/Schede/Attsen/00000370.htm",
+          "https://darkobratina.net/wp-content/uploads/2019/06/PD_2005-08-14.pdf"
+        ],
+        [
+          "https://darkobratina.net/wp-content/uploads/2019/06/PD_2005-08-14.pdf",
+          "https://www.isonzo-soca.it/2019/wp-content/uploads/2019/05/archivioIsonzoSoca-compresso-1.pdf"
+        ]
+      ]
+    }
+  ],
+  "image": {
+    "src": "assets/gorizia-piazzale-2010.webp",
+    "alt": {
+      "it": "La stazione di Nova Gorica affacciata sul piazzale della Transalpina nell’ottobre 2010.",
+      "en": "Nova Gorica railway station seen from Europe Square in October 2010.",
+      "sl": "Novogoriška železniška postaja s Trga Evrope oktobra 2010."
+    },
+    "credit": {
+      "it": "Ajznponar, 16 ottobre 2010. La stazione di Nova Gorica vista dal piazzale della Transalpina / Trg Evrope. Wikimedia Commons, riduzione WebP.",
+      "en": "Ajznponar, 16 October 2010. Nova Gorica station seen from Piazza della Transalpina / Trg Evrope. Wikimedia Commons, resized WebP.",
+      "sl": "Ajznponar, 16. oktobra 2010. Novogoriška železniška postaja s Trga Evrope / trga Transalpina. Wikimedia Commons, pomanjšani posnetek v zapisu WebP."
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Nova_Gorica-train_station-from_NW_corner_of_Piazza_Transalpina.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+}

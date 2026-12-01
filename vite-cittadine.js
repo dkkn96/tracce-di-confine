@@ -171,7 +171,7 @@ Object.assign(people, {
     "sections": [
       {
         "title": "Imparare l’ebraico in casa",
-        "text": "Rachel Luzzatto nacque a Trieste nel 1790. In casa studiò l’ebraico e le materie classiche, spesso con il cugino Samuel David Luzzatto, chiamato Shadal. Sposò Giacobbe Morpurgo ed ebbe tre figli. Il catalogo del Museo Nazionale dell’Ebraismo Italiano racconta che trovava il tempo di scrivere di notte. Affidava poesie e sonetti, in italiano e in ebraico, alle lettere che scambiava con Shadal e con altri amici.",
+        "text": "Rachel Luzzatto nacque a Trieste. In casa studiò l’ebraico e le materie classiche, spesso con il cugino Samuel David Luzzatto, chiamato Shadal. Sposò Giacobbe Morpurgo ed ebbe tre figli. Il catalogo del Museo Nazionale dell’Ebraismo Italiano racconta che trovava il tempo di scrivere di notte. Affidava poesie e sonetti, in italiano e in ebraico, alle lettere che scambiava con Shadal e con altri amici.",
         "refs": [
           "morpurgo-1838",
           "morpurgo-cohen"

@@ -1,0 +1,380 @@
+{
+  "id": "miniere",
+  "title": {
+    "it": "Le miniere dell’Istria",
+    "en": "The Mines of Istria",
+    "sl": "Istrski rudniki"
+  },
+  "intro": {
+    "it": "Il bacino carbonifero di Albona / Labin si legge attraverso miniere, case, lotte del lavoro e memorie familiari. Tre capitoli distinguono la vita quotidiana e gli alloggi, lo sciopero del 1921 e la costruzione di Arsia / Raša. Le fonti non sono intercambiabili: una testimonianza postbellica non descrive ogni epoca, e una ricostruzione museale non è una galleria mineraria attiva.",
+    "en": "The coal basin around Albona / Labin can be read through mines, housing, labour struggles and family memories. Three chapters distinguish daily work and homes, the 1921 strike, and the construction of Arsia / Raša. The sources are not interchangeable: a post-war testimony does not describe every period, and a museum reconstruction is not an operating mine gallery.",
+    "sl": "Premogovniško območje Albona / Labin spoznavamo skozi rudnike, stanovanja, delavske boje in družinske spomine. Tri poglavja ločujejo vsakdanje delo in bivanje, stavko leta 1921 ter gradnjo Arsije / Raše. Virov ne smemo enačiti: povojno pričevanje ne opisuje vseh obdobij, muzejska rekonstrukcija pa ni delujoč rudniški rov."
+  },
+  "image": {
+    "src": "assets/martinuzzi-lapide-albona.webp",
+    "alt": {
+      "it": "La lapide bilingue sulla casa natale di Giuseppina Martinuzzi ad Albona / Labin; una stella incisa sovrasta le righe in italiano e croato. È una lapide commemorativa, non un’immagine di miniera.",
+      "en": "The bilingual memorial plaque on Giuseppina Martinuzzi’s birthplace in Albona / Labin; an engraved star sits above the Italian and Croatian lines. This is a plaque, not a mine image.",
+      "sl": "Dvojezična spominska plošča na rojstni hiši Giuseppine Martinuzzi v Albona / Labin; nad italijanskimi in hrvaškimi vrsticami je vgravirana zvezda. To je plošča, ne podoba rudnika."
+    },
+    "credit": {
+      "it": "Janjko · Wikimedia Commons · fotografia integrale ridimensionata",
+      "en": "Janjko · Wikimedia Commons · resized full photograph",
+      "sl": "Janjko · Wikimedia Commons · pomanjšana celotna fotografija"
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Plaque_about_Giuseppina_Martinuzzi.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "chapters": [
+    {
+      "id": "lavoro-quotidiano",
+      "placeId": "albona",
+      "years": "Dagli anni 1830 al secondo dopoguerra",
+      "title": {
+        "it": "Sottoterra, tra turni e case",
+        "en": "Underground, Between Shifts and Homes",
+        "sl": "Pod zemljo, med izmenami in domovi"
+      },
+      "paragraphs": [
+        {
+          "it": "Dagli anni Trenta dell’Ottocento l’estrazione del carbone divenne un’attività continuativa nel bacino di Albona / Labin. Arrivarono lavoratori da altre parti dell’Istria e dall’Italia. Il termine croato Labinština, che ricorre nelle fonti, indica il territorio attorno alla città. Per seguire la vita dei minatori occorre spostarsi tra i pozzi, gli insediamenti operai e i paesi da cui ogni giorno raggiungevano il lavoro.",
+          "en": "From the 1830s coal was mined continuously in the Labin / Albona basin. Workers arrived from other parts of Istria and from Italy. The Croatian term Labinština, used in the sources, designates the area surrounding the town. Following the miners’ lives means moving between the shafts, the workers’ settlements and the villages from which they travelled to work each day.",
+          "sl": "Od tridesetih let 19. stoletja so v labinskem premogovnem bazenu neprekinjeno pridobivali premog. Prihajali so delavci iz drugih delov Istre in iz Italije. Hrvaški izraz Labinština, ki se pojavlja v virih, označuje območje okoli Labina. Življenju rudarjev sledimo med rudniškimi jaški, delavskimi naselji in vasmi, od koder so vsak dan prihajali na delo."
+        },
+        {
+          "it": "Le memorie raccolte dall’antropologo Andrea Matošević mostrano il lavoro sotterraneo come un’attività scandita da sostegni, ritmi di produzione e rischi. Un ex minatore ricordava gallerie lasciate senza adeguato puntellamento quando la pressione a estrarre carbone prevaleva sulla sicurezza. È una testimonianza retrospettiva sul lavoro del dopoguerra, non la descrizione di tutte le miniere o di ogni periodo.",
+          "en": "Anthropologist Andrea Matošević’s oral-history research shows underground work shaped by supports, production rhythms and hazards. A former miner recalled galleries left without adequate shoring when pressure to extract coal prevailed over safety. This is a retrospective testimony about post-war work, not a description of every mine or period.",
+          "sl": "Ustna pričevanja, ki jih je zbral antropolog Andrea Matošević, prikazujejo podzemno delo kot delo, ki so ga zaznamovali podporni tramovi, proizvodni ritmi in tveganja. Nekdanji rudar se je spominjal rovov, ki niso bili ustrezno podprti, kadar je pritisk po izkopu premoga prevladal nad varnostjo. Gre za povojno pričevanje, ne za opis vseh rudnikov ali obdobij."
+        },
+        {
+          "it": "Anche il tragitto e la casa facevano parte dell’organizzazione del lavoro. Manin e Čapo citano una lettera del sindaco di Labin del 1937 che chiedeva di considerare alcuni minatori del posto, esclusi dagli alloggi in costruzione ad Arsia, per la loro povertà e gli anni già trascorsi in miniera. Il portale turistico distingue la vicina Podlabin e descrive appartamenti e tipi di casa assegnati secondo la mansione, dai minatori ai tecnici e ingegneri. I progetti mostrano una gerarchia, non quali famiglie ottennero davvero un alloggio o come vissero ogni giorno.",
+          "en": "The commute and the home were part of the work system too. Manin and Čapo cite a 1937 letter in which Labin’s mayor asked that local miners excluded from the new housing in Arsia be considered, given their poverty and years already spent in the mine. The tourism board distinguishes nearby Podlabin and describes flats and house types divided by occupation, from miners to technicians and engineers. These plans show a hierarchy, not which families actually received a home or what each household experienced day to day.",
+          "sl": "V sistem dela sta spadala tudi pot v službo in stanovanje. Manin in Čapo navajata pismo labinskega župana iz leta 1937, ki je prosil, naj pri dodeljevanju novih stanovanj v Arsiji upoštevajo lokalne rudarje, ki so bili zavrnjeni, čeprav so bili revni in so že več let delali v rudniku. Turistični portal razlikuje bližnji Podlabin ter opisuje stanovanja in tipe hiš glede na poklic, od rudarjev do tehnikov in inženirjev. Načrti kažejo hierarhijo, ne pa tega, katere družine so stanovanje dejansko dobile ali kako so živele vsak dan."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Kulturna baština · Rudarska baština",
+          "url": "https://labin.hr/za-gradane/kultura-i-bastina/kulturna-bastina",
+          "detail": {
+            "it": "Pagina del Comune: avvio dell’estrazione a Krapan nel 1785 e continuità della produzione dagli anni Trenta dell’Ottocento.",
+            "en": "City page: mining began at Krapan in 1785 and continuous production dates from the 1830s.",
+            "sl": "Občinska stran: rudarjenje se je v Krapnu začelo leta 1785, neprekinjena proizvodnja pa sega v trideseta leta 19. stoletja."
+          },
+          "by": "Grad Labin",
+          "date": "s.d."
+        },
+        {
+          "title": "Podzemna zajednica: Antropologija rudarjenja i kultura podzemlja na području Raše",
+          "url": "https://hrcak.srce.hr/file/36036#page=12",
+          "detail": {
+            "it": "Andrea Matošević, Etnološka tribina 37/30 (2007), pp. 5–20: ricerca antropologica e testimonianze orali su lavoro sotterraneo, sicurezza, comunità e insediamenti minerari.",
+            "en": "Andrea Matošević, Etnološka tribina 37/30 (2007), pp. 5–20: anthropological research and oral testimony on underground work, safety, community and mining settlements.",
+            "sl": "Andrea Matošević, Etnološka tribina 37/30 (2007), str. 5–20: antropološka raziskava in ustna pričevanja o podzemnem delu, varnosti, skupnosti in rudarskih naseljih."
+          },
+          "by": "Andrea Matošević",
+          "date": "2007 · Etnološka tribina 37/30, pp. 5–20"
+        },
+        {
+          "title": "Construction of the Miners’ Town in Raša (1936/37)",
+          "url": "https://hrcak.srce.hr/242108",
+          "detail": {
+            "it": "Manin e Čapo, Review of Croatian History XVI/1 (2020), pp. 109–123: studio basato anche su archivi; ricostruisce la costruzione degli alloggi e cita la lettera del sindaco del 1937.",
+            "en": "Manin and Čapo, Review of Croatian History XVI/1 (2020), pp. 109–123: an archival study of the settlement’s construction that cites the mayor’s 1937 letter.",
+            "sl": "Manin in Čapo, Review of Croatian History XVI/1 (2020), str. 109–123: arhivska raziskava gradnje naselja, ki navaja županovo pismo iz leta 1937."
+          },
+          "by": "Marino Manin and Hrvoje Čapo, Croatian Institute of History",
+          "date": "2020 · Review of Croatian History XVI/1, pp. 109–123"
+        },
+        {
+          "title": "Podlabin",
+          "url": "https://rabac-labin.com/en/experience-and-explore/podlabin/",
+          "detail": {
+            "it": "Portale turistico della città: distingue Podlabin da Arsia / Raša e descrive alloggi e categorie abitative legate alle mansioni minerarie.",
+            "en": "City tourism board: distinguishes Podlabin from Arsia / Raša and describes housing types linked to mine occupations.",
+            "sl": "Mestni turistični portal: razlikuje Podlabin od Arsije / Raše ter opisuje stanovanja glede na rudarske poklice."
+          },
+          "by": "Tourist Board of the City of Labin",
+          "date": "s.d."
+        }
+      ],
+      "people": []
+    },
+    {
+      "id": "sciopero-1921",
+      "placeId": "albona",
+      "years": "1921",
+      "title": {
+        "it": "Sciopero, autogestione e repressione",
+        "en": "Strike, Self-Management and Repression",
+        "sl": "Stavka, samoupravljanje in represija"
+      },
+      "paragraphs": [
+        {
+          "it": "Lo sciopero maturò nell’Istria del dopoguerra, in un clima di lotte sociali e aggressioni fasciste. Jakov Jelinčić descrive l’avvio del 2 marzo 1921 come protesta contro la violenza ai danni del segretario sindacale Ivan / Giovanni Pippan; la mobilitazione si intrecciò poi con richieste economiche e il conflitto con la Società Arsa. Politica e paga non furono cause alternative: le fonti seguono come si alimentarono a vicenda.",
+          "en": "The strike took shape in post-war Istria amid social unrest and fascist attacks. Jakov Jelinčić describes its start on 2 March 1921 as a protest against violence toward union secretary Ivan / Giovanni Pippan; the mobilization then combined economic demands with conflict with the Arsa Company. Politics and pay were not separate causes: the sources show how they reinforced each other.",
+          "sl": "Stavka se je razvila v povojni Istri, med družbenimi boji in fašističnimi napadi. Jakov Jelinčić začetek 2. marca 1921 opisuje kot protest proti nasilju nad sindikalnim sekretarjem Ivanom / Giovannijem Pippanom; mobilizacija je nato združila gospodarske zahteve in spor z družbo Arsa. Politika in plača nista bili ločena razloga: viri kažejo, kako sta se prepletala."
+        },
+        {
+          "it": "Scotti e Giuricin distinguono un’agitazione iniziata in febbraio dallo sciopero politico del 2 marzo. Il certificato che la Federazione di Albona rilasciò a Pippan il 10 aprile 1923 indica invece il periodo dal 5 marzo all’8 aprile. L’atto d’accusa e lo studio del processo collocano il procedimento a Pola fra il 16 novembre e il 3 dicembre 1921. Le date non vanno uniformate: distinguono fasi, documenti e ciò che ciascuno definisce “sciopero”.",
+          "en": "Scotti and Giuricin distinguish an agitation that began in February from the political strike of 2 March. The certificate issued to Pippan by the Albona miners’ federation on 10 April 1923 instead dates the strike from 5 March to 8 April. The indictment and the study of the trial place the proceedings in Pola between 16 November and 3 December 1921. These dates should not be collapsed: they describe different phases, documents and definitions of “the strike”.",
+          "sl": "Scotti in Giuricin razlikujeta vznemirjenje, ki se je začelo februarja, od politične stavke 2. marca. Potrdilo, ki ga je albonaška rudarska zveza Pippanu izdala 10. aprila 1923, stavko datira med 5. marcem in 8. aprilom. Obtožnica in raziskava procesa umeščata sojenje v Pulj med 16. novembrom in 3. decembrom 1921. Datumov ne smemo poenotiti: opisujejo različne faze, dokumente in pomene besede »stavka«."
+        },
+        {
+          "it": "Dopo l’occupazione dei pozzi, i lavoratori organizzarono produzione, approvvigionamento e difesa; lo studio di Matošević descrive circa cinque settimane di autogestione e scontri con le autorità italiane. La memoria ha chiamato questa esperienza “Repubblica di Albona” / “Labinska republika”; la ricerca mette in rilievo solidarietà oltre le appartenenze nazionali e cooperazione con i contadini. Giuseppina Martinuzzi è pertinente al socialismo istriano, ma non partecipò sul posto: Scotti e Giuricin la collocano a Trieste durante quei giorni.",
+          "en": "After the miners occupied the shafts, they organized production, supplies and defence; Matošević’s study describes about five weeks of self-management and clashes with the Italian authorities. Later memory called the episode the “Republic of Albona” / “Labinska republika”; scholarship highlights solidarity across national affiliations and cooperation with peasants. Giuseppina Martinuzzi matters to the wider history of Istrian socialism, but she was not present at the site: Scotti and Giuricin place her in Trieste during those days.",
+          "sl": "Po zasedbi rudniških jaškov so delavci organizirali proizvodnjo, oskrbo in obrambo; Matoševićeva raziskava opisuje približno pet tednov samoupravljanja in spopadov z italijanskimi oblastmi. Poznejši spomin je to izkušnjo poimenoval »Republika Albona« / »Labinska republika«; raziskava poudarja solidarnost onkraj narodnih pripadnosti in sodelovanje s kmeti. Giuseppina Martinuzzi je pomembna za širšo zgodovino istrskega socializma, vendar na kraju ni sodelovala: Scotti in Giuricin jo v tistih dneh umeščata v Trst."
+        }
+      ],
+      "sources": [
+        {
+          "title": "La Repubblica di Albona e il movimento dell’occupazione delle fabbriche in Italia",
+          "url": "https://hrcak.srce.hr/file/371939#page=1",
+          "detail": {
+            "it": "Giacomo Scotti e Luciano Giuricin, Quaderni del Centro di Ricerche Storiche di Rovigno, vol. I (1971): ricostruzione dell’agitazione, dello sciopero e dell’autogestione; riproduce anche il certificato sindacale del 1923 conservato a Rovigno.",
+            "en": "Giacomo Scotti and Luciano Giuricin, Quaderni del Centro di Ricerche Storiche di Rovigno, vol. I (1971): account of the agitation, strike and self-management; it also reproduces the 1923 union certificate held in Rovinj.",
+            "sl": "Giacomo Scotti in Luciano Giuricin, Quaderni del Centro di Ricerche Storiche di Rovigno, zv. I (1971): prikaz vznemirjenja, stavke in samoupravljanja; objavlja tudi sindikalno potrdilo iz leta 1923, ki ga hrani Rovinj."
+          },
+          "by": "Giacomo Scotti and Luciano Giuricin",
+          "date": "1971 · Quaderni del Centro di Ricerche Storiche di Rovigno, vol. I"
+        },
+        {
+          "title": "Proces protiv labinskih rudara pred Okružnim sudom u Puli od 16. studenog do 3. prosinca 1921.",
+          "url": "https://hrcak.srce.hr/350326",
+          "detail": {
+            "it": "Jakov Jelinčić, Problemi sjevernog Jadrana 2 (1972), pp. 287–314: analisi del processo e delle fonti giudiziarie, fra cui atto d’accusa, deposizioni e argomenti delle parti; tutti i cinquanta imputati furono assolti.",
+            "en": "Jakov Jelinčić, Problemi sjevernog Jadrana 2 (1972), pp. 287–314: study of the trial and judicial sources, including the indictment, testimony and arguments; all fifty defendants were acquitted.",
+            "sl": "Jakov Jelinčić, Problemi sjevernog Jadrana 2 (1972), str. 287–314: obravnava sojenja in sodnih virov, med njimi obtožnice, izpovedi ter navedb obeh strani; vseh petdeset obtoženih je bilo oproščenih."
+          },
+          "by": "Jakov Jelinčić",
+          "date": "1972 · Problemi sjevernog Jadrana 2, pp. 287–314"
+        },
+        {
+          "title": "Labin Republic 1921: Anthropological-Historical Notes on the Centenary of the Workers’ Occupation of the Coal Mine, Self-Organization and Resistance",
+          "url": "https://hrcak.srce.hr/255586",
+          "detail": {
+            "it": "Andrea Matošević, Politička misao 58/1 (2021), pp. 7–26: studio del conflitto, dell’autogestione e della cooperazione fra minatori e contadini.",
+            "en": "Andrea Matošević, Politička misao 58/1 (2021), pp. 7–26: study of the conflict, self-management and cooperation between miners and peasants.",
+            "sl": "Andrea Matošević, Politička misao 58/1 (2021), str. 7–26: raziskava spopada, samoupravljanja in sodelovanja med rudarji in kmeti."
+          },
+          "by": "Andrea Matošević",
+          "date": "2021 · Politička misao 58/1, pp. 7–26"
+        },
+        {
+          "title": "Giuseppina Martinuzzi’s Political Activities and her Involvement in the Struggle for Women’s Suffrage",
+          "url": "https://hrcak.srce.hr/316261",
+          "detail": {
+            "it": "Olja Višković, Radovi Zavoda za hrvatsku povijest 55/1 (2023), pp. 73–86: attività politica, impegno per i minatori di Albona e diritto all’istruzione.",
+            "en": "Olja Višković, Radovi Zavoda za hrvatsku povijest 55/1 (2023), pp. 73–86: political activity, support for Albona’s miners and the right to education.",
+            "sl": "Olja Višković, Radovi Zavoda za hrvatsku povijest 55/1 (2023), str. 73–86: politično delovanje, podpora albonaškim rudarjem in pravica do izobraževanja."
+          },
+          "by": "Olja Višković",
+          "date": "2023 · Radovi Zavoda za hrvatsku povijest 55/1, pp. 73–86"
+        }
+      ],
+      "people": [
+        "giovanni-pippan",
+        "giuseppina-martinuzzi"
+      ],
+      "timeline": {
+        "before": "frontierTrial",
+        "era": "fascismo",
+        "when": {
+          "it": "2 marzo 1921",
+          "en": "2 March 1921",
+          "sl": "2. marec 1921"
+        },
+        "title": {
+          "it": "I minatori di Albona entrano in sciopero",
+          "en": "The Labin miners go on strike",
+          "sl": "Labinski rudarji začnejo stavko"
+        },
+        "description": {
+          "it": "Dopo l’aggressione al sindacalista Giovanni Pippan, i minatori del bacino di Albona si mobilitano. Le rivendicazioni salariali e il controllo del lavoro entrano nello stesso conflitto.",
+          "en": "After an assault on the trade unionist Giovanni Pippan, miners in the Labin coalfield take action. Pay demands and control over work become part of the same dispute.",
+          "sl": "Po napadu na sindikalista Giovannija Pippana se rudarji v labinskem premogovniku odločijo za stavko. Zahteve glede plač in nadzora nad delom postanejo del istega spora."
+        }
+      }
+    },
+    {
+      "id": "arsia-rasa-memoria",
+      "placeId": "albona",
+      "years": "1936–1937 · museo e memorie dal 1961",
+      "title": {
+        "it": "Arsia / Raša, città dei minatori",
+        "en": "Arsia / Raša, a Miners’ Town",
+        "sl": "Arsija / Raša, rudarsko mesto"
+      },
+      "paragraphs": [
+        {
+          "it": "Arsia / Raša fu costruita fra aprile 1936 e novembre 1937, quando l’Istria era nel Regno d’Italia. Manin e Čapo ricostruiscono il progetto con fonti d’archivio e lo interpretano soprattutto come risposta dell’amministrazione mineraria alla necessità di reclutare e alloggiare lavoratori durante l’espansione produttiva. Questa lettura qualifica le narrazioni che la presentano soltanto come vetrina del regime: il cantiere restò dentro l’Italia fascista, ma lo studio mette in primo piano le esigenze della miniera e del lavoro.",
+          "en": "Arsia / Raša was built between April 1936 and November 1937, when Istria belonged to the Kingdom of Italy. Manin and Čapo reconstruct the project from archival sources and interpret it chiefly as the mining administration’s response to the need to recruit and house workers during production expansion. This qualifies accounts that treat it only as a regime showcase: the construction still took place under Fascist rule, but the study foregrounds mine and labour needs.",
+          "sl": "Arsija / Raša je bila zgrajena med aprilom 1936 in novembrom 1937, ko je bila Istra del Kraljevine Italije. Manin in Čapo na podlagi arhivskih virov razlagata projekt predvsem kot odziv rudniške uprave na potrebo po zaposlovanju in nastanitvi delavcev med širjenjem proizvodnje. To dopolnjuje razlage, ki mesto prikazujejo le kot razkazovanje režima: gradnja je potekala pod fašizmom, vendar raziskava poudarja potrebe rudnika in dela."
+        },
+        {
+          "it": "Anche l’architettura dava forma al lavoro. Nel centro di Arsia la chiesa di Santa Barbara fu progettata con richiami a un carrello minerario rovesciato e la torre con la sagoma di una lampada da minatore. Sono segni progettati per una città costruita per il bacino carbonifero; non bastano, da soli, a descrivere come ogni abitante o famiglia la visse.",
+          "en": "Architecture also gave work a civic form. In Arsia’s centre, St Barbara’s church was designed with references to an overturned mine cart, and its tower to the shape of a miner’s lamp. These were planned symbols for a town built for the coal basin; by themselves, they do not tell us how each resident or family experienced it.",
+          "sl": "Tudi arhitektura je delu dala mestno podobo. V središču Arsije je bila cerkev svete Barbare zasnovana z oblikovnimi namigi na prevrnjen rudarski voziček, njen stolp pa spominja na rudarsko svetilko. To so bili načrtovani simboli mesta za premogovniško območje; sami po sebi ne povedo, kako so ga doživljale posamezne družine ali prebivalci."
+        },
+        {
+          "it": "Oggi il lavoro minerario è ricordato in forme che vanno distinte dalla miniera attiva. Il Museo popolare di Labin documenta un percorso sotterraneo simulato di circa 150 metri, allestito fra il 1961 e il 1964 con oggetti un tempo usati nel lavoro. Nel 2008 il progetto partecipativo “Rudarske uspomene” / “Miners’ Memories” raccolse ricordi, fotografie e oggetti di ex minatori e familiari; lo studio di Suzana Marjanić ne registra il valore documentario. Sono pratiche di memoria e interpretazione, non un campione completo di tutte le esperienze.",
+          "en": "Mining work is now remembered in forms that should be distinguished from an operating mine. The Labin National Museum documents a simulated underground route of about 150 metres, installed between 1961 and 1964 with objects once used in mining. In 2008, the participatory project “Rudarske uspomene” / “Miners’ Memories” gathered recollections, photographs and objects from former miners and family members; Suzana Marjanić’s study records its documentary value. These are acts of memory and interpretation, not a complete sample of every experience.",
+          "sl": "Rudarsko delo se danes ohranja v oblikah, ki jih moramo razlikovati od delujočega rudnika. Narodni muzej Labin opisuje približno 150 metrov dolgo simulirano podzemno pot, urejeno med letoma 1961 in 1964 s predmeti, ki so jih nekoč uporabljali pri delu. Leta 2008 je participativni projekt »Rudarske uspomene« / »Miners’ Memories« zbral spomine, fotografije in predmete nekdanjih rudarjev ter njihovih družinskih članov; Suzana Marjanić v študiji dokumentira njegovo dokazno vrednost. Gre za spominsko in interpretativno prakso, ne za popoln prikaz vseh izkušenj."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Construction of the Miners’ Town in Raša (1936/37)",
+          "url": "https://hrcak.srce.hr/242108",
+          "detail": {
+            "it": "Manin e Čapo, Review of Croatian History XVI/1 (2020), pp. 109–123: fonti d’archivio sulla costruzione di Arsia / Raša e lettura delle sue ragioni produttive e sociali.",
+            "en": "Manin and Čapo, Review of Croatian History XVI/1 (2020), pp. 109–123: archival sources on the construction of Arsia / Raša and its industrial and social context.",
+            "sl": "Manin in Čapo, Review of Croatian History XVI/1 (2020), str. 109–123: arhivski viri o gradnji Arsije / Raše ter njenem industrijskem in družbenem kontekstu."
+          },
+          "by": "Marino Manin and Hrvoje Čapo, Croatian Institute of History",
+          "date": "2020 · Review of Croatian History XVI/1, pp. 109–123"
+        },
+        {
+          "title": "Rudarska zbirka · Narodni muzej Labin",
+          "url": "https://hvm.mdc.hr/narodni-muzej-labin,510:LAB/hr/zbirke/?zbId=347",
+          "detail": {
+            "it": "Catalogo del Museo popolare di Labin: collezione mineraria e galleria simulata di circa 150 metri, allestita nel 1961–1964 con oggetti già usati in miniera.",
+            "en": "Labin National Museum catalogue: mining collection and a simulated gallery about 150 metres long, installed in 1961–1964 with objects formerly used in the mine.",
+            "sl": "Katalog Narodnega muzeja Labin: rudarska zbirka in simulirani rov, dolg približno 150 metrov, urejen v letih 1961–1964 s predmeti, ki so jih uporabljali v rudniku."
+          },
+          "by": "Muzejski dokumentacijski center, Hrvatski virtualni muzeji",
+          "date": "s.d."
+        },
+        {
+          "title": "Art Intervention in Industrial Cultural Heritage or, How Does Socially Useful Art Come About?",
+          "url": "https://hrcak.srce.hr/69345",
+          "detail": {
+            "it": "Suzana Marjanić, Narodna umjetnost 48/1 (2011), pp. 29–53: documenta la mostra partecipativa di Kristina Leko con ex minatori, ricordi, appunti, fotografie e oggetti personali.",
+            "en": "Suzana Marjanić, Narodna umjetnost 48/1 (2011), pp. 29–53: documents Kristina Leko’s participatory exhibition with former miners, including memories, notes, photographs and personal objects.",
+            "sl": "Suzana Marjanić, Narodna umjetnost 48/1 (2011), str. 29–53: dokumentira participativno razstavo Kristine Leko z nekdanjimi rudarji ter njihove spomine, zapiske, fotografije in osebne predmete."
+          },
+          "by": "Suzana Marjanić, Institute of Ethnology and Folklore Research, Zagreb",
+          "date": "2011 · Narodna umjetnost 48/1, pp. 29–53"
+        }
+      ],
+      "people": []
+    }
+  ],
+  "people": [
+    {
+      "id": "giovanni-pippan",
+      "name": "Giovanni Pippan",
+      "placeId": "albona",
+      "otherPlaceIds": [
+        "trieste"
+      ],
+      "era": "grandeGuerra",
+      "when": "1894–1933 · Trieste, Albona / Vinež, Torino e Chicago",
+      "title": {
+        "it": "Giovanni Pippan, sindacalista ad Albona",
+        "en": "Giovanni Pippan, a Union Organizer in Albona",
+        "sl": "Giovanni Pippan, sindikalist v Albona"
+      },
+      "intro": {
+        "it": "Nato a Trieste nel 1894, Pippan fu inviato ad Albona nel 1920 per rafforzare il movimento socialista e l’organizzazione sindacale. La Federazione dei minatori lo ricorda come segretario e dirigente dello sciopero del 1921; dopo arresto, processo e pressioni delle autorità lasciò l’Istria e continuò l’attività sindacale a Torino e negli Stati Uniti.",
+        "en": "Born in Trieste in 1894, Pippan was sent to Albona in 1920 to strengthen socialist and trade-union organization. The miners’ federation records him as a secretary and leader during the 1921 strike; after arrest, trial and pressure from the authorities, he left Istria and continued his union work in Turin and the United States.",
+        "sl": "Pippan, rojen leta 1894 v Trstu, je bil leta 1920 poslan v Albona, da bi okrepil socialistično in sindikalno organizacijo. Rudarska zveza ga navaja kot sekretarja in vodjo med stavko leta 1921; po aretaciji, sojenju in pritiskih oblasti je zapustil Istro ter nadaljeval sindikalno delo v Torinu in Združenih državah."
+      },
+      "headings": [
+        {
+          "it": "Un sindacato nel bacino minerario",
+          "en": "A Union in the Mining Basin",
+          "sl": "Sindikat v premogovniškem območju"
+        },
+        {
+          "it": "Dal processo all’emigrazione",
+          "en": "From Trial to Emigration",
+          "sl": "Od sojenja do izselitve"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Dopo la Prima guerra mondiale, il Partito socialista italiano lo trasferì da Trieste ad Albona, dove nell’ottobre 1920 assunse la segreteria della Federazione italiana degli addetti alle miniere, sezione locale, e visse a Vinež. La voce biografica di Istrapedia e il certificato sindacale del 1923 documentano questo incarico; il luogo di lavoro era il bacino minerario, non soltanto il centro cittadino di Albona.",
+          "en": "After the First World War, the Italian Socialist Party transferred him from Trieste to Albona. In October 1920 he became secretary of the local section of the Italian Federation of Mine Workers and lived in Vinež. Istrapedia’s biographical entry and the 1923 union certificate document the appointment; his work was in the mining basin, not only in Albona’s town centre.",
+          "sl": "Po prvi svetovni vojni ga je Italijanska socialistična stranka iz Trsta premestila v Albona. Oktobra 1920 je postal sekretar krajevne sekcije Italijanske zveze rudarskih delavcev in živel v Vinežu. Biografsko geslo v Istrapedii in sindikalno potrdilo iz leta 1923 dokumentirata njegov položaj; deloval je v rudarskem območju, ne le v mestnem središču Albona."
+        },
+        {
+          "it": "Il certificato della Federazione, redatto nel 1923, attribuisce a Pippan la direzione dello sciopero e ne registra l’arresto dell’8 aprile. Jakov Jelinčić ricostruisce il successivo processo a Pola, concluso con l’assoluzione di tutti gli imputati. Secondo il documento sindacale, Pippan tornò poi al lavoro organizzativo, ma le pressioni lo portarono a lasciare il bacino per Torino; studi biografici documentano la successiva attività fra i lavoratori italiani negli Stati Uniti.",
+          "en": "The federation’s 1923 certificate credits Pippan with leading the strike and records his arrest on 8 April. Jakov Jelinčić reconstructs the trial in Pola, which ended with all defendants acquitted. According to the union document, Pippan returned to organizing work, but pressure drove him from the basin to Turin; biographical studies document his later work among Italian labourers in the United States.",
+          "sl": "Potrdilo zveze iz leta 1923 Pippanu pripisuje vodenje stavke in beleži njegovo aretacijo 8. aprila. Jakov Jelinčić rekonstruira poznejše sojenje v Pulju, ki se je končalo z oprostitvijo vseh obtoženih. Po sindikalnem dokumentu se je Pippan vrnil k organizacijskemu delu, vendar so ga pritiski pregnali iz rudarskega območja v Torino; biografske raziskave dokumentirajo njegovo poznejše delo med italijanskimi delavci v Združenih državah."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Il certificato sindacale del 10 aprile 1923",
+          "en": "The Union Certificate of 10 April 1923",
+          "sl": "Sindikalno potrdilo z dne 10. aprila 1923"
+        },
+        "body": {
+          "it": "La riproduzione pubblicata da Scotti e Giuricin è il certificato della Federazione italiana degli addetti alle miniere, sezione di Albona, datato 10 aprile 1923. La didascalia dice che l’originale è conservato al Centro di ricerche storiche dell’Unione degli Italiani dell’Istria e di Fiume a Rovigno. È una fonte sindacale retrospettiva sul ruolo di Pippan; non sostituisce gli atti giudiziari e indica date diverse da alcune ricostruzioni dello sciopero.",
+          "en": "Scotti and Giuricin reproduce a certificate issued by the Albona section of the Italian Federation of Mine Workers and dated 10 April 1923. Its caption says the original is held at the Centre for Historical Research of the Union of Italians of Istria and Rijeka in Rovinj. It is a retrospective union source on Pippan’s role; it does not replace the court record and gives dates that differ from some accounts of the strike.",
+          "sl": "Scotti in Giuricin objavljata potrdilo sekcije Italijanske zveze rudarskih delavcev v Albona z dne 10. aprila 1923. Napis ob dokumentu navaja, da izvirnik hrani Center za zgodovinske raziskave Zveze Italijanov Istre in Reke v Rovinju. Gre za poznejši sindikalni vir o Pippanovi vlogi; ne nadomešča sodnih spisov in navaja drugačne datume kot nekatere razlage stavke."
+        },
+        "sourceUrl": "https://hrcak.srce.hr/file/371939#page=175"
+      },
+      "sources": [
+        {
+          "title": "Pippan, Giovanni",
+          "url": "https://www.istrapedia.hr/hr/natuknice/870/pippan-giovanni",
+          "detail": {
+            "it": "Voce biografica di Istrapedia: varianti del cognome, nascita a Trieste, attività sindacale ad Albona e successive esperienze in Italia e negli Stati Uniti.",
+            "en": "Istrapedia biographical entry: name variants, birth in Trieste, union work in Albona and later activity in Italy and the United States.",
+            "sl": "Biografsko geslo v Istrapedii: različice priimka, rojstvo v Trstu, sindikalno delo v Albona ter poznejše delovanje v Italiji in Združenih državah."
+          },
+          "by": "Istrapedia",
+          "date": "s.d."
+        },
+        {
+          "title": "Giovanni Pippan",
+          "url": "https://hrcak.srce.hr/350325",
+          "detail": {
+            "it": "Giacomo Scotti e Luciano Giuricin, Problemi sjevernog Jadrana 2 (1972), pp. 279–285: studio biografico sul ruolo di Pippan nel movimento operaio e nella vicenda di Albona.",
+            "en": "Giacomo Scotti and Luciano Giuricin, Problemi sjevernog Jadrana 2 (1972), pp. 279–285: biographical study of Pippan’s role in the labour movement and in the Albona events.",
+            "sl": "Giacomo Scotti in Luciano Giuricin, Problemi sjevernog Jadrana 2 (1972), str. 279–285: biografska raziskava Pippanove vloge v delavskem gibanju in dogodkih v Albona."
+          },
+          "by": "Giacomo Scotti and Luciano Giuricin",
+          "date": "1972 · Problemi sjevernog Jadrana 2, pp. 279–285"
+        },
+        {
+          "title": "L’organizzazione sindacale radicale italiana negli Stati Uniti: il contributo di Giovanni Pippan, 1924–1933",
+          "url": "https://hrcak.srce.hr/file/371290#page=1",
+          "detail": {
+            "it": "Eugene Miller e Gianna Sommi Panofsky, Quaderni VII/1 (1984), pp. 10–38: studio basato su stampa operaia e documenti dell’attività di Pippan negli Stati Uniti.",
+            "en": "Eugene Miller and Gianna Sommi Panofsky, Quaderni VII/1 (1984), pp. 10–38: study based on labour newspapers and documents on Pippan’s activity in the United States.",
+            "sl": "Eugene Miller in Gianna Sommi Panofsky, Quaderni VII/1 (1984), str. 10–38: raziskava, ki temelji na delavskem tisku in dokumentih o Pippanovem delovanju v Združenih državah."
+          },
+          "by": "Eugene Miller and Gianna Sommi Panofsky",
+          "date": "1984 · Quaderni VII/1, pp. 10–38"
+        },
+        {
+          "title": "Certificato rilasciato a Giovanni Pippan dalla Federazione Italiana degli addetti alle Miniere, Sezione di Albona",
+          "url": "https://hrcak.srce.hr/file/371939#page=175",
+          "detail": {
+            "it": "Documento primario del 10 aprile 1923, riprodotto da Scotti e Giuricin; la didascalia attribuisce l’originale all’archivio del Centro di ricerche storiche di Rovigno.",
+            "en": "Primary document dated 10 April 1923, reproduced by Scotti and Giuricin; its caption locates the original in the Rovinj Centre for Historical Research archive.",
+            "sl": "Primarni dokument z dne 10. aprila 1923, ki sta ga objavila Scotti in Giuricin; napis navaja, da izvirnik hrani arhiv Centra za zgodovinske raziskave v Rovinju."
+          },
+          "by": "Federazione Italiana degli addetti alle Miniere, Sezione di Albona",
+          "date": "10 aprile 1923"
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.istrapedia.hr/hr/natuknice/870/pippan-giovanni",
+          "https://hrcak.srce.hr/350325"
+        ],
+        [
+          "https://hrcak.srce.hr/350325",
+          "https://hrcak.srce.hr/file/371290#page=1",
+          "https://hrcak.srce.hr/file/371939#page=175"
+        ]
+      ]
+    }
+  ]
+}
