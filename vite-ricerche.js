@@ -45,6 +45,10 @@ const researchConnections = {
   ],
   "luoghi/gorizia": [
     {
+      "href": "studi/grado-profughi/index.html#cercare-una-famiglia",
+      "title": "Cercare le tracce di una famiglia"
+    },
+    {
       "href": "studi/campagnuzza/index.html#confine-e-casa",
       "title": "Un nuovo confine e il bisogno di casa"
     },
@@ -1436,6 +1440,30 @@ const researchDocuments = [
     "by": "ANVGD Gorizia",
     "date": "2023",
     "origin": "Nella terza pagina del programma gli organizzatori annunciano la lettura del 3 aprile alle ore 18 nella sala Dora Bassi, in via Garibaldi 7 a Gorizia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-fe32b609a3f9c0": {
+    "title": "Il biennio 1945-47 nelle fonti coeve dell’Archivio di Stato di Gorizia",
+    "url": "https://archiviodistatogorizia.cultura.gov.it/il-biennio-1945-47-nelle-fonti-coeve-dellarchivio-di-stato-di-gorizia/",
+    "by": "Archivio di Stato di Gorizia",
+    "date": "",
+    "origin": "La descrizione del fondo Prefettura indica il nome della serie, gli anni coperti, il numero di pratiche e il versamento del 2019.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-bf38cb1ace98a1": {
+    "title": "Ricerche su persone",
+    "url": "https://archiviodistatogorizia.cultura.gov.it/ricerche-su-persone/",
+    "by": "Archivio di Stato di Gorizia",
+    "date": "",
+    "origin": "Spiega quali dati biografici aiutano a identificare una persona fra più omonimi.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ad5d776a1b3071": {
+    "title": "Ricerche per corrispondenza",
+    "url": "https://archiviodistatogorizia.cultura.gov.it/ricerche-per-corrispondenza/",
+    "by": "Archivio di Stato di Gorizia",
+    "date": "",
+    "origin": "Requisiti e recapito per inviare una domanda circoscritta al personale dell’Archivio.",
     "link": "Apri la fonte"
   },
   "ricerca-64e629b85da41f": {

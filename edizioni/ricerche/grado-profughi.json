@@ -285,6 +285,71 @@
           }
         }
       ]
+    },
+    {
+      "id": "cercare-una-famiglia",
+      "years": "1948–2007",
+      "placeId": "gorizia",
+      "title": {
+        "it": "Cercare le tracce di una famiglia",
+        "en": "Tracing a family in the archives",
+        "sl": "Iskanje sledi družine v arhivu"
+      },
+      "evidence": [
+        {
+          "label": {
+            "it": "Nome della serie nell’inventario",
+            "en": "Series name to use in an enquiry",
+            "sl": "Ime serije, ki ga navedemo v poizvedbi"
+          },
+          "value": "Qualifica di profugo",
+          "originalLang": "it"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Un ricordo di famiglia può cominciare dal nome di una villa. Una pratica di prefettura nasceva da una domanda diversa. Chi chiedeva il riconoscimento della propria condizione di profugo poteva lasciare traccia nella serie «Qualifica di profugo». L’Archivio di Stato di Gorizia ha indicizzato 7.358 pratiche della Prefettura, datate dal 1948 al 2007 e versate nel 2019. Il conteggio riguarda i fascicoli dell’intera serie. Per sapere chi alloggiò a Grado in una determinata settimana occorrono documenti sulle presenze.",
+          "en": "A family memory might begin with the name of a villa. A prefecture file began with a different question. An application for official recognition as a refugee could leave a trace in the series named above. The Gorizia State Archives indexed 7,358 prefecture files dating from 1948 to 2007. The collection was transferred in 2019. That figure counts files across the whole series. Establishing who stayed in Grado during a particular week calls for local records of arrivals or occupancy.",
+          "sl": "Družinski spomin se lahko začne z imenom vile. Spis prefekture je nastal zaradi drugačnega vprašanja. Kdor je zaprosil za uradno priznanje statusa begunca, je lahko pustil sled v zgoraj navedeni seriji. Državni arhiv v Gorici je popisal 7.358 spisov prefekture iz obdobja 1948–2007. Gradivo je prevzel leta 2019. Številka zajema spise celotne serije. Podatek o tem, kdo je v določenem tednu bival v Gradežu, bi bilo treba poiskati v krajevnih evidencah prihodov ali nastanitev."
+        },
+        {
+          "it": "Per cercare una persona, accanto al nome e al cognome conviene annotare le grafie che compaiono sulle carte di famiglia, il luogo e la data di nascita e l’ultimo indirizzo conosciuto. I nomi dei genitori aiutano l’archivista a distinguere due omonimi. Nella richiesta si possono indicare la serie e la domanda precisa, per esempio se vi sia un fascicolo intestato alla persona. Le istruzioni dell’Archivio spiegano come inviare la richiesta a distanza.",
+          "en": "Record the person’s name as it appears in family papers, including spelling variants, along with their place and date of birth and last known address. The parents’ names can help the archivist distinguish two people with the same name. An enquiry can name the series and ask a specific question, such as whether it contains a file for that person. The archive explains how to make an enquiry from home.",
+          "sl": "Ob imenu in priimku si zapišite različne zapise, ki jih najdete na družinskih listinah, kraj in datum rojstva ter zadnji znani naslov. Imena staršev arhivistu pomagajo razlikovati med osebami z enakim imenom. V poizvedbi lahko navedete ime serije in konkretno vprašanje, denimo ali je v njej spis o iskani osebi. Navodila arhiva pojasnjujejo, kako oddati poizvedbo na daljavo."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Il biennio 1945-47 nelle fonti coeve dell’Archivio di Stato di Gorizia",
+          "by": "Archivio di Stato di Gorizia",
+          "url": "https://archiviodistatogorizia.cultura.gov.it/il-biennio-1945-47-nelle-fonti-coeve-dellarchivio-di-stato-di-gorizia/",
+          "detail": {
+            "it": "La descrizione del fondo Prefettura indica il nome della serie, gli anni coperti, il numero di pratiche e il versamento del 2019.",
+            "en": "The description of the prefecture records gives the series name, date range, file count and year of transfer.",
+            "sl": "Opis fonda prefekture navaja ime serije, časovni razpon, število spisov in leto prevzema."
+          }
+        },
+        {
+          "title": "Ricerche su persone",
+          "by": "Archivio di Stato di Gorizia",
+          "url": "https://archiviodistatogorizia.cultura.gov.it/ricerche-su-persone/",
+          "detail": {
+            "it": "Spiega quali dati biografici aiutano a identificare una persona fra più omonimi.",
+            "en": "Lists the biographical details that help distinguish people with the same name.",
+            "sl": "Pojasnjuje, kateri biografski podatki pomagajo razlikovati med soimenjaki."
+          }
+        },
+        {
+          "title": "Ricerche per corrispondenza",
+          "by": "Archivio di Stato di Gorizia",
+          "url": "https://archiviodistatogorizia.cultura.gov.it/ricerche-per-corrispondenza/",
+          "detail": {
+            "it": "Requisiti e recapito per inviare una domanda circoscritta al personale dell’Archivio.",
+            "en": "Gives contact details and instructions for submitting a specific research question.",
+            "sl": "Navaja kontaktne podatke in navodila za oddajo konkretnega raziskovalnega vprašanja."
+          }
+        }
+      ]
     }
   ],
   "people": [
