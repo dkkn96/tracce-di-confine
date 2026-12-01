@@ -376,10 +376,12 @@ function relatedFilmList(films, escape, asset = value => value) {
   if (!films?.length) return "";
   const links = films.map(film => {
     const cover = film.cover ? `<img src="${escape(asset("assets/locandine/"+film.slug+"-480.webp"))}" width="480" height="270" loading="lazy" decoding="async" alt="">` : "";
-    return `<li><a href="video/${escape(film.slug)}/index.html">${cover}<span>${escape(film.title)}</span></a></li>`;
+    const attribution = film.coverAttribution
+      ? `<p class="poster-credit">${escape(film.coverAttribution.caption.it)} · <a href="${escape(film.coverAttribution.sourceUrl)}">${escape(film.coverAttribution.sourceLabel.it)}</a></p>`
+      : film.cover ? '<p class="poster-credit">Illustrazione editoriale generata con IA</p>' : "";
+    return `<li><a href="video/${escape(film.slug)}/index.html">${cover}<span>${escape(film.title)}</span></a>${attribution}</li>`;
   });
-  const credit = films.some(film => film.cover) ? '<p class="poster-credit">Locandine illustrate con IA</p>' : "";
-  return `<section class="atlas-films"><h2>Video collegati</h2><ul class="related-film-list">${links.join("")}</ul>${credit}</section>`;
+  return `<section class="atlas-films"><h2>Video collegati</h2><ul class="related-film-list">${links.join("")}</ul></section>`;
 }
 
 function personPage(id) {

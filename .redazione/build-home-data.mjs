@@ -44,6 +44,9 @@ const people = Object.fromEntries(Object.entries(full.people).map(([id, person])
   const missing = personFields.filter(field => field !== "otherPlaceIds" && field !== "publishedOn" &&
     typeof person[field] !== "string");
   if (missing.length) throw new Error(`${id} is missing home fields: ${missing.join(", ")}`);
+  if (!Object.hasOwn(full.places, person.placeId)) {
+    throw new Error(`${id} links to an unknown primary place: ${person.placeId}`);
+  }
   const entry = {};
   for (const field of personFields) {
     if (person[field] !== undefined) entry[field] = person[field];

@@ -1,0 +1,421 @@
+{
+  "id": "fiume-1813",
+  "title": {
+    "it": "Karolina e la presa di Fiume",
+    "en": "Karolina and the capture of Rijeka / Fiume",
+    "sl": "Karolina in zavzetje Reke"
+  },
+  "intro": {
+    "it": "Quale documento conserva il nome di una donna che la città ricorda per averla salvata? Nel luglio 1813 l’ammiraglio britannico che occupò Fiume raccontò la presa del porto. Quattro anni dopo Karolina Belinić chiese un riconoscimento per il proprio intervento. Passare dal dispaccio alle carte del magistrato cittadino cambia la persona al centro della storia.",
+    "en": "Which document preserves the name of the woman the city remembers as its saviour? In July 1813 the British admiral who took Rijeka described the capture of the port. Four years later Karolina Belinić sought recognition for her intervention. Read the dispatch alongside the municipal records and a different person comes into focus.",
+    "sl": "V katerem dokumentu se pojavi ime ženske, ki se je mesto spominja kot svoje rešiteljice? Britanski admiral je julija 1813 opisal zavzetje reškega pristanišča. Štiri leta pozneje je Karolina Belinić zaprosila za priznanje za svoje posredovanje. Ko od vojaškega poročila preidemo k spisom mestnega magistrata, stopi v ospredje druga oseba."
+  },
+  "chapters": [
+    {
+      "id": "il-dispaccio",
+      "years": "1813–1814",
+      "placeId": "fiume",
+      "title": {
+        "it": "Il nome che manca nel dispaccio",
+        "en": "A name missing from the dispatch",
+        "sl": "Ime, ki ga v poročilu ni"
+      },
+      "paragraphs": [
+        {
+          "it": "Fiume era sotto amministrazione francese quando, il 3 luglio 1813, uno squadrone britannico prese il porto. Il contrammiraglio Thomas Fremantle scrisse al proprio superiore il 6 luglio, a bordo della Milford, al largo di Porto Re. Nel 1835 John Marshall riprodusse il dispaccio nella sua raccolta di biografie navali. A pagina 422 si distingue la voce dello storico da quella dell’ufficiale. Cambia il corpo dei caratteri e compare l’intestazione con la data e la nave.",
+          "en": "Rijeka was under French administration when a British squadron took the port on 3 July 1813. Rear-Admiral Thomas Fremantle wrote to his superior on 6 July aboard the Milford off Kraljevica / Porto Re. In 1835 John Marshall reproduced the dispatch in his collection of naval biographies. Page 422 shows where the historian gives way to the officer. The type becomes smaller and a heading identifies the ship and the date.",
+          "sl": "Ko je britanska eskadra 3. julija 1813 zavzela reško pristanišče, je bilo mesto pod francosko upravo. Kontraadmiral Thomas Fremantle je 6. julija z ladje Milford pri Kraljevici pisal nadrejenemu. John Marshall je leta 1835 njegovo poročilo objavil v zbirki življenjepisov pomorščakov. Na strani 422 vidimo, kje zgodovinar prepusti besedo častniku. Črke postanejo manjše, v glavi poročila sta ime ladje in datum."
+        },
+        {
+          "it": "Fremantle attribuisce ai propri uomini il merito di aver risparmiato i beni privati. Il nome di Karolina è assente dal suo racconto. Anche un secondo testo, datato 16 febbraio 1814 e pubblicato sulla London Gazette il 23 aprile, impiega il linguaggio di un resoconto navale. Fiume e Porto Re figurano sulla stessa riga e le imbarcazioni e i materiali presi nei due porti vengono contati insieme.",
+          "en": "Fremantle credits his own men with sparing private property. Karolina does not appear in his account. A second text, dated 16 February 1814 and published in the London Gazette on 23 April, uses the same language of naval reporting. Fiume and Porto Ré occupy a single entry. The vessels and stores captured in the two ports are counted together.",
+          "sl": "Fremantle zasluge za to, da so obvarovali zasebno imetje, pripiše svojim možem. Karoline v njegovem zapisu ni. Tudi drugo poročilo, datirano 16. februarja 1814 in objavljeno 23. aprila v časopisu London Gazette, je vojaški pregled. Reka in Kraljevica sta v istem vnosu, v katerem so zasežena plovila in material iz obeh pristanišč sešteti."
+        }
+      ],
+      "people": [
+        "karolina-belinic"
+      ],
+      "sources": [
+        {
+          "title": "Royal Naval Biography · Addenda to Flag-Officers, p. 422",
+          "url": "https://en.wikisource.org/wiki/Page:Royal_Naval_Biography_Marshall_v4p2.djvu/447",
+          "by": "Thomas F. Fremantle · John Marshall",
+          "date": "1813 · 1835",
+          "detail": {
+            "it": "Pagina digitale 447, pagina a stampa 422, voce su Sir Charles Rowley. Marshall la presenta come copia di un dispaccio ufficiale. La scansione del volume è libera; il manoscritto originale è distinto da questa trascrizione.",
+            "en": "Digital page 447, printed page 422, entry on Sir Charles Rowley. Marshall identifies it as a copy of an official dispatch. The scanned volume is freely available; the original manuscript is distinct from this transcription.",
+            "sl": "Digitalna stran 447, tiskana stran 422, geslo o siru Charlesu Rowleyju. Marshall besedilo označi kot prepis uradnega poročila. Digitalni posnetek zvezka je prosto dostopen; izvirni rokopis je ločen od tega prepisa."
+          }
+        },
+        {
+          "title": "The London Gazette, 16888, p. 858",
+          "url": "https://www.thegazette.co.uk/London/issue/16888/page/858",
+          "by": "Thomas F. Fremantle · The London Gazette",
+          "date": "1814-04-23",
+          "detail": {
+            "it": "Il fascicolo 16888 fu pubblicato il 23 aprile 1814. La lettera di Fremantle, datata al largo di Trieste 16 febbraio 1814, elenca Fiume e Porto Ré fra le località prese dallo squadrone e registra 67 cannoni, 90 navi, 500 armi e depositi militari. È un riepilogo retrospettivo, non il dispaccio dettagliato del 6 luglio 1813.",
+            "en": "Issue 16888 was published on 23 April 1814. Fremantle’s letter, dated off Trieste on 16 February 1814, lists Fiume and Porto Ré among the places captured by the squadron and records 67 guns, 90 vessels, 500 small arms and military stores. It is a retrospective summary, not the detailed dispatch of 6 July 1813.",
+            "sl": "Številka 16888 je izšla 23. aprila 1814. Fremantleovo pismo, datirano pred Trstom 16. februarja 1814, navaja Reko in Porto Ré med kraji, ki jih je zavzela eskadra, ter 67 topov, 90 plovil, 500 pušk in vojaške zaloge. Gre za retrospektivni povzetek, ne za podrobno poročilo z dne 6. julija 1813."
+          }
+        }
+      ],
+      "timeline": {
+        "before": "priv-746",
+        "beforeWhen": "1826–1829",
+        "sortDate": "1813-07-03",
+        "era": "porti",
+        "sourceUrl": "https://en.wikisource.org/wiki/Page:Royal_Naval_Biography_Marshall_v4p2.djvu/447",
+        "when": {
+          "it": "3 luglio 1813",
+          "en": "3 July 1813",
+          "sl": "3. julij 1813"
+        },
+        "title": {
+          "it": "La flotta britannica attacca Fiume",
+          "en": "The British squadron attacks Fiume",
+          "sl": "Britanska eskadra napade Reko"
+        },
+        "description": {
+          "it": "Il dispaccio di Fremantle documenta l’attacco e l’occupazione della città, ma non nomina Karolina Belinić.",
+          "en": "Fremantle’s dispatch records the attack and occupation of the town, but does not name Karolina Belinić.",
+          "sl": "Fremantlevo poročilo opisuje napad in zasedbo mesta, vendar ne omenja Karoline Belinić."
+        }
+      },
+      "facsimile": {
+        "src": "assets/fiume-marshall-1835.webp",
+        "width": 1280,
+        "height": 1739,
+        "title": {
+          "it": "Apri la pagina del dispaccio",
+          "en": "Open the dispatch in Marshall’s book",
+          "sl": "Odprite stran z besedilom poročila"
+        },
+        "alt": {
+          "it": "Pagina 422 del volume. Sotto una breve introduzione alla presa di Fiume è stampato, con un corpo di carattere più piccolo, il dispaccio del 6 luglio 1813.",
+          "en": "Page 422 of the volume. Beneath an introduction to the capture of Fiume, smaller type marks the start of the dispatch dated 6 July 1813.",
+          "sl": "Stran 422 knjige. Pod odstavkom o zavzetju Reke je z manjšimi črkami natisnjen začetek poročila s 6. julija 1813."
+        },
+        "caption": {
+          "it": "John Marshall, Royal Naval Biography, vol. IV, seconda parte, 1835, p. 422. L’intestazione individua la nave Milford al largo di Porto Re. L’attacco narrato risaliva a tre giorni prima. CIHM / Internet Archive, immagine 447.",
+          "en": "John Marshall, Royal Naval Biography, vol. IV, part two, 1835, p. 422. The heading places the Milford off Porto Ré / Kraljevica. The attack described had taken place three days earlier. CIHM / Internet Archive, scan 447.",
+          "sl": "John Marshall, Royal Naval Biography, IV. zvezek, drugi del, 1835, str. 422. Iz glave poročila izvemo, da je bila ladja Milford pri Kraljevici. Opisani napad se je zgodil tri dni prej. CIHM / Internet Archive, posnetek 447."
+        },
+        "sourceLabel": {
+          "it": "Trascrizione e scansione a fronte",
+          "en": "Transcription and facing scan",
+          "sl": "Prepis in posnetek strani"
+        },
+        "url": "https://en.wikisource.org/wiki/Page:Royal_Naval_Biography_Marshall_v4p2.djvu/447",
+        "license": "Public Domain Mark 1.0",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Royal_Naval_Biography_Marshall_v4p2.djvu",
+        "catalogue": {
+          "id": "fiume-marshall-dispaccio",
+          "title": {
+            "it": "La data in testa al dispaccio di Fremantle",
+            "en": "The date at the head of Fremantle’s dispatch",
+            "sl": "Datum na začetku Fremantlovega poročila"
+          },
+          "originalTitle": "Royal Naval Biography · Addenda to Flag-Officers",
+          "by": "John Marshall · Royal Naval Biography",
+          "date": "1835",
+          "topic": "Giornali e libri",
+          "note": {
+            "it": "La data del rapporto e l’anno in cui John Marshall ne pubblicò questa copia sono stampati in due luoghi diversi del libro.",
+            "en": "The date of the report and the year John Marshall published this copy appear in different parts of the book.",
+            "sl": "Datum poročila in leto, ko je John Marshall objavil njegov prepis, sta zapisana na različnih mestih v knjigi."
+          },
+          "rights": {
+            "it": "Wikimedia Commons classifica il volume e la sua riproduzione meccanica come opere di pubblico dominio. La pagina proviene dalla digitalizzazione CIHM presente in Internet Archive.",
+            "en": "Wikimedia Commons identifies the volume and its mechanical reproduction as public domain. The page comes from the CIHM scan held at the Internet Archive.",
+            "sl": "Wikimedijina zbirka knjigo in njen mehanski posnetek uvršča med dela v javni domeni. Stran je iz digitalnega izvoda CIHM v zbirki Internet Archive."
+          },
+          "license": "Public Domain Mark 1.0",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Royal_Naval_Biography_Marshall_v4p2.djvu"
+        }
+      }
+    },
+    {
+      "id": "richieste-e-riconoscimento",
+      "years": "1817–1829",
+      "placeId": "fiume",
+      "title": {
+        "it": "Le richieste e il riconoscimento della città",
+        "en": "Petitions and the city’s recognition",
+        "sl": "Prošnje in mestno priznanje"
+      },
+      "paragraphs": [
+        {
+          "it": "Nel 1817 Karolina fece preparare una domanda perché le fosse riconosciuto il merito di aver protetto Fiume. Due atti datati 21 febbraio e 6 marzo portano il numero 570 nell’archivio municipale. La ricercatrice Vjekoslava Jurdana ne dà il riferimento nella nota 101 del suo studio. La domanda presentata a Vienna non portò alla decorazione imperiale che Karolina desiderava.",
+          "en": "In 1817 Karolina pursued a claim for recognition of her part in protecting Rijeka. Two documents dated 21 February and 6 March carry the number 570 in the municipal archive. Vjekoslava Jurdana gives the reference in note 101 of her study. The application in Vienna did not bring the imperial decoration Karolina had sought.",
+          "sl": "Karolina je leta 1817 zaprosila za priznanje zaslug pri zaščiti Reke. Listini z datumoma 21. februar in 6. marec sta v mestnem arhivu navedeni pod številko 570. Vjekoslava Jurdana navaja arhivsko oznako v opombi 101 svoje razprave. Prošnja na Dunaju Karolini ni prinesla želenega cesarskega odlikovanja."
+        },
+        {
+          "it": "Fu la città a riconoscerle un ruolo nel 1829. Il suo magistrato le attribuì il merito di aver contribuito a fermare gli incendi e a salvare i beni degli abitanti. Hana Lencović ricostruisce anche la storia materiale di questo attestato. L’archivio di Fiume ne conserva una copia autenticata nel 1929, un secolo dopo. La voce che si ascolta attraverso quella copia è quella delle autorità municipali.",
+          "en": "It was the city that acknowledged her in 1829. The magistrate credited her with helping to stop the fires and save residents’ belongings. Hana Lencović also traces the history of the certificate itself. The Rijeka archive preserves a copy authenticated in 1929, a century later. The voice that reaches us through it is that of the municipal authorities.",
+          "sl": "Leta 1829 ji je zasluge priznalo mesto. Magistrat ji je pripisal, da je pomagala ustaviti požare in obvarovati imetje meščanov. Hana Lencović opisuje tudi zgodovino potrdila. Na reškem arhivu hranijo prepis, overjen leta 1929, celo stoletje pozneje. V njem je ohranjen pogled mestnih oblasti."
+        }
+      ],
+      "people": [
+        "karolina-belinic"
+      ],
+      "sources": [
+        {
+          "title": "Pisanje povijesti i pisanje književnosti. Dva riječka književnika",
+          "url": "https://hrcak.srce.hr/file/100767#page=30",
+          "by": "Vjekoslava Jurdana",
+          "date": "2010",
+          "detail": {
+            "it": "La nota 101 di Jurdana (2010) identifica i due atti. Il collegamento porta all’articolo che cita la segnatura, non a una scansione archivistica.",
+            "en": "Jurdana’s note 101 (2010) identifies the two records. The link leads to the article citing the reference, not to an archive scan.",
+            "sl": "Jurdana v opombi 101 (2010) navaja oba spisa. Povezava vodi na članek s signaturo, ne na arhivski posnetek."
+          }
+        },
+        {
+          "title": "Karolina Riječka – primjer mogućeg city branda kao rodnog stereotipa u kontekstu identitetskih vrijednosti postmodernog i kapitalističkog društva",
+          "url": "https://hrcak.srce.hr/file/225730#page=18",
+          "by": "Hana Lencović · Problemi sjevernog Jadrana 14",
+          "date": "2015",
+          "detail": {
+            "it": "Distingue la leggenda dalle fonti archivistiche, riferisce la copia autenticata conservata al DAR e cita la traslitterazione e traduzione di Zakošek, p. 147. La copia d’archivio è del 1929; non va confusa con il riconoscimento del 1829.",
+            "en": "Distinguishes legend from archival references, reports the certified copy held by the State Archive and cites Zakošek’s transliteration and translation, p. 147. The archival copy is from 1929; it is not the 1829 recognition itself.",
+            "sl": "Ločuje legendo od arhivskih navedb, poroča o overjenem prepisu v Državnem arhivu in navaja Zakošekovo transliteracijo in prevod, str. 147. Arhivski prepis je iz leta 1929; ne gre za samo priznanje iz leta 1829."
+          }
+        }
+      ]
+    },
+    {
+      "id": "stampa-e-memoria",
+      "years": "1844–2024",
+      "placeId": "fiume",
+      "title": {
+        "it": "Dalla prima cronaca alla leggenda del museo",
+        "en": "From the first newspaper account to the museum legend",
+        "sl": "Od prvega časopisnega zapisa do muzejske legende"
+      },
+      "paragraphs": [
+        {
+          "it": "Irvin Lukežić data al 1844 la prima narrazione giornalistica estesa che ha individuato: «Lo sbarco degl’Inglesi a Fiume (Brano di storia patria)», firmata dal maestro Gerolamo Brugetti nel n. 87 di Eco del Litorale Ungarico. L’articolo uscì trentun anni dopo l’attacco. Lukežić segnala ristampe nell’Almanacco fiumano per il 1855 (volume stampato nel 1854, pp. 76–80) e in Eco di Fiume, nn. 16–17 (1858). Il Hrvatski biografski leksikon cita invece «Girolamo Burghetti» e l’almanacco del 1855.",
+          "en": "Irvin Lukežić dates the earliest extended newspaper account he identified to 1844: “Lo sbarco degl’Inglesi a Fiume (Brano di storia patria)”, signed by teacher Gerolamo Brugetti in issue 87 of Eco del Litorale Ungarico. It appeared thirty-one years after the attack. Lukežić notes reprints in Almanacco fiumano per il 1855 (volume printed in 1854, pp. 76–80) and Eco di Fiume, nos. 16–17 (1858). Hrvatski biografski leksikon instead cites “Girolamo Burghetti” and the 1855 almanac.",
+          "sl": "Irvin Lukežić najzgodnejši obsežnejši časopisni zapis, ki ga je našel, datira v leto 1844: »Lo sbarco degl’Inglesi a Fiume (Brano di storia patria)«, ki ga je v 87. številki časopisa Eco del Litorale Ungarico podpisal učitelj Gerolamo Brugetti. Objavljen je bil enaintrideset let po napadu. Lukežić navaja ponatisa v Almanacco fiumano per il 1855 (zvezek je bil natisnjen leta 1854, str. 76–80) in v Eco di Fiume, št. 16–17 (1858). Hrvatski biografski leksikon pa navaja »Girolamo Burghetti« in almanah iz leta 1855."
+        },
+        {
+          "it": "Nel 2024 il blog del Museo marittimo e storico del Litorale croato ripropone il racconto dell’abito nero, del colloquio in francese e dell’arresto degli attacchi, ma lo presenta esplicitamente come leggenda. Il museo precisa che le fonti non attestano che cosa Fremantle pensò né che cosa Karolina gli disse. La pagina documenta così la memoria museale odierna; non è una testimonianza del 1813.",
+          "en": "In 2024 the Maritime and History Museum of the Croatian Littoral retold the story of the black dress, the conversation in French and the end of the attacks, while explicitly presenting it as legend. The museum says the sources do not establish what Fremantle thought or what Karolina told him. The page documents present-day museum memory; it is not a witness account from 1813.",
+          "sl": "Pomorski in zgodovinski muzej Hrvaškega primorja je leta 2024 znova objavil zgodbo o črni obleki, pogovoru v francoščini in koncu napadov, vendar jo izrecno predstavi kot legendo. Muzej poudarja, da viri ne potrjujejo, kaj je Fremantle mislil ali kaj mu je Karolina povedala. Objava dokumentira današnji muzejski spomin, ne pa pričevanja iz leta 1813."
+        }
+      ],
+      "people": [
+        "karolina-belinic"
+      ],
+      "sources": [
+        {
+          "title": "L’eco del litorale ungarico: Jeka talijanska primorja ugarskoga – prve moderne riječke novine",
+          "url": "https://ojs.srce.hr/index.php/fluminensia/article/download/24253/12737",
+          "by": "Irvin Lukežić · Fluminensia 14",
+          "date": "2002",
+          "detail": {
+            "it": "A p. 17 Lukežić identifica l’articolo di Brugetti nel n. 87 di Eco del Litorale Ungarico (1844) come prima narrazione estesa; la nota 64 registra le ristampe successive.",
+            "en": "On p. 17 Lukežić identifies Brugetti’s article in issue 87 of Eco del Litorale Ungarico (1844) as the first extended account; note 64 records later reprints.",
+            "sl": "Na str. 17 Lukežić opredeli Brugettijev članek v 87. številki časopisa Eco del Litorale Ungarico (1844) kot prvi obsežnejši zapis; opomba 64 navaja poznejša ponatisa."
+          }
+        },
+        {
+          "title": "BELINIĆ, Karolina",
+          "url": "https://hbl.lzmk.hr/clanak/belinic-karolina",
+          "by": "Mladen Švab · Hrvatski biografski leksikon",
+          "date": "1983 · 2021",
+          "detail": {
+            "it": "Voce biografica che riassume il tentativo di ottenere riconoscimento nel 1817 e quello municipale del 1829; cita la ristampa del 1855 con la grafia Girolamo Burghetti.",
+            "en": "Biographical entry summarising the 1817 attempt to obtain recognition and the municipal recognition of 1829; cites the 1855 reprint under the spelling Girolamo Burghetti.",
+            "sl": "Biografsko geslo povzema prošnjo za priznanje leta 1817 in mestno priznanje iz leta 1829; ponatis iz leta 1855 navaja z imenom Girolamo Burghetti."
+          }
+        },
+        {
+          "title": "Karolina Riječka – od legende do istine",
+          "url": "https://ppmhp.hr/karolina-rijecka-od-legende-do-istine/",
+          "by": "Pomorski i povijesni muzej Hrvatskog primorja Rijeka",
+          "date": "2024-03-07",
+          "detail": {
+            "it": "La pagina definisce esplicitamente la vicenda leggenda. La didascalia del ritratto la identifica come opera di autore ignoto del secondo decennio del XIX secolo e rimanda al record digitale 22092; la scheda del record e i diritti specifici dell’immagine sono da verificare.",
+            "en": "The page explicitly calls the account a legend. The portrait caption identifies an unknown artist and dates the work to the second decade of the nineteenth century; it links to digital record 22092, whose item-specific rights need verification.",
+            "sl": "Objava pripoved izrecno označi kot legendo. Opis portreta navaja neznanega avtorja in čas nastanka v drugem desetletju 19. stoletja ter vodi do digitalnega zapisa 22092; pravice za ta predmet je treba preveriti."
+          }
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "karolina-belinic",
+      "name": "Karolina (Carolina) Belinić / Kranjec",
+      "placeId": "fiume",
+      "era": "porti",
+      "when": "1813–1829",
+      "place": {
+        "it": "Fiume / Rijeka",
+        "en": "Fiume / Rijeka",
+        "sl": "Reka / Fiume"
+      },
+      "title": {
+        "it": "Karolina Belinić e il riconoscimento della città",
+        "en": "Karolina Belinić and the city’s recognition",
+        "sl": "Karolina Belinić in priznanje mesta"
+      },
+      "intro": {
+        "it": "Nel 1817 una cittadina di Fiume chiese che si riconoscesse il suo intervento durante l’occupazione britannica. La sua voce arriva attraverso una richiesta, una pratica e un attestato. Il celebre colloquio con l’ammiraglio entra nel racconto pubblico più tardi.",
+        "en": "In 1817 a woman from Rijeka sought recognition for her intervention during the British occupation. A petition, its administrative record and a municipal certificate preserve her claim. Her celebrated exchange with the admiral entered the public story later.",
+        "sl": "Leta 1817 je Rečanka zaprosila za priznanje svojega posredovanja med britansko zasedbo mesta. Njeno zahtevo poznamo iz prošnje, upravnega postopka in potrdila magistrata. Slavni pogovor z admiralom je postal del javne pripovedi pozneje."
+      },
+      "headings": [
+        {
+          "it": "Una domanda a Vienna",
+          "en": "An application in Vienna",
+          "sl": "Prošnja na Dunaju"
+        },
+        {
+          "it": "Il nome che la città ricordò",
+          "en": "The name the city remembered",
+          "sl": "Ime, ki si ga je mesto zapomnilo"
+        },
+        {
+          "it": "Un abito nero nella memoria cittadina",
+          "en": "A black dress in the city’s memory",
+          "sl": "Črna obleka v mestnem spominu"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Nel lessico biografico croato la si trova con il cognome Kranjec e quello da sposata, Belinić. Nel 1817 chiese un riconoscimento per aver interceduto a favore degli abitanti di Fiume quattro anni prima. La decorazione imperiale non le fu concessa. Restano le tracce della pratica che permise al suo nome di entrare nell’archivio.",
+          "en": "The Croatian Biographical Lexicon records her family name, Kranjec, and her married name, Belinić. In 1817 she sought recognition for having interceded on behalf of the people of Rijeka four years earlier. The imperial decoration was never awarded. The administrative file carried her name into the archive.",
+          "sl": "V Hrvaškem biografskem leksikonu najdemo njen dekliški priimek Kranjec in priimek po poroki, Belinić. Leta 1817 je zaprosila za priznanje, ker je pred štirimi leti posredovala v korist Rečanov. Cesarskega odlikovanja ni dobila. Njeno ime je ostalo zapisano v arhivskem gradivu tega postopka."
+        },
+        {
+          "it": "Nel 1829 il magistrato di Fiume riconobbe per iscritto il ruolo di Karolina nel proteggere persone e beni. L’attestato ebbe una vita più lunga della vicenda che raccontava. La copia autenticata un secolo dopo permise di conservare la versione che le autorità cittadine avevano fatto propria.",
+          "en": "In 1829 the city magistrate of Rijeka acknowledged Karolina’s role in protecting residents and their property. The certificate outlived the events it described. A copy authenticated a century later preserved the version to which the city authorities had put their name.",
+          "sl": "Leta 1829 je reški magistrat pisno priznal Karolinine zasluge pri zaščiti prebivalcev in njihovega imetja. Potrdilo je preživelo dogodke, ki jih opisuje. Stoletje pozneje overjeni prepis je ohranil različico, ki so jo sprejele mestne oblasti."
+        },
+        {
+          "it": "La città tramandò anche una scena precisa, con Karolina vestita di nero che si presenta all’ammiraglio e gli parla in francese. Il Museo marittimo e storico del Litorale croato la racconta come leggenda. Il dispaccio di Fremantle e l’attestazione cittadina consentono di collocare l’episodio e seguirne la memoria. Le parole che Karolina avrebbe pronunciato restano sconosciute.",
+          "en": "The city also handed down a vivid scene in which Karolina appears before the admiral dressed in black and addresses him in French. The Maritime and History Museum of the Croatian Littoral tells it as a legend. Fremantle’s dispatch and the municipal certificate place the episode in time and trace its remembrance. The words Karolina might have spoken remain unknown.",
+          "sl": "V mestnem izročilu je ostal živ prizor, v katerem v črno oblečena Karolina stopi pred admirala in ga nagovori v francoščini. Pomorski in zgodovinski muzej Hrvaškega primorja ga predstavi kot legendo. Fremantlovo poročilo in mestno potrdilo omogočata časovno umestitev dogodka in spremljanje spomina nanj. Katere besede naj bi Karolina izrekla, ostaja neznano."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://hbl.lzmk.hr/clanak/belinic-karolina",
+          "https://hrcak.srce.hr/file/100767#page=30",
+          "https://hrcak.srce.hr/file/225730#page=18"
+        ],
+        [
+          "https://hrcak.srce.hr/file/225730#page=18"
+        ],
+        [
+          "https://ppmhp.hr/karolina-rijecka-od-legende-do-istine/",
+          "https://en.wikisource.org/wiki/Page:Royal_Naval_Biography_Marshall_v4p2.djvu/447"
+        ]
+      ],
+      "useStudyImage": true,
+      "publishedOn": "2026-12-02",
+      "sources": [
+        {
+          "title": "BELINIĆ, Karolina",
+          "url": "https://hbl.lzmk.hr/clanak/belinic-karolina",
+          "by": "Mladen Švab · Hrvatski biografski leksikon",
+          "date": "1983 · 2021",
+          "detail": {
+            "it": "Voce biografica che riassume il tentativo di ottenere riconoscimento nel 1817 e quello municipale del 1829; cita la ristampa del 1855 con la grafia Girolamo Burghetti.",
+            "en": "Biographical entry summarising the 1817 attempt to obtain recognition and the municipal recognition of 1829; cites the 1855 reprint under the spelling Girolamo Burghetti.",
+            "sl": "Biografsko geslo povzema prošnjo za priznanje leta 1817 in mestno priznanje iz leta 1829; ponatis iz leta 1855 navaja z imenom Girolamo Burghetti."
+          }
+        },
+        {
+          "title": "Pisanje povijesti i pisanje književnosti. Dva riječka književnika",
+          "url": "https://hrcak.srce.hr/file/100767#page=30",
+          "by": "Vjekoslava Jurdana",
+          "date": "2010",
+          "detail": {
+            "it": "La nota 101 di Jurdana (2010) identifica i due atti. Il collegamento porta all’articolo che cita la segnatura, non a una scansione archivistica.",
+            "en": "Jurdana’s note 101 (2010) identifies the two records. The link leads to the article citing the reference, not to an archive scan.",
+            "sl": "Jurdana v opombi 101 (2010) navaja oba spisa. Povezava vodi na članek s signaturo, ne na arhivski posnetek."
+          }
+        },
+        {
+          "title": "Karolina Riječka – primjer mogućeg city branda kao rodnog stereotipa u kontekstu identitetskih vrijednosti postmodernog i kapitalističkog društva",
+          "url": "https://hrcak.srce.hr/file/225730#page=18",
+          "by": "Hana Lencović · Problemi sjevernog Jadrana 14",
+          "date": "2015",
+          "detail": {
+            "it": "Distingue la leggenda dalle fonti archivistiche, riferisce la copia autenticata conservata al DAR e cita la traslitterazione e traduzione di Zakošek, p. 147. La copia d’archivio è del 1929; non va confusa con il riconoscimento del 1829.",
+            "en": "Distinguishes legend from archival references, reports the certified copy held by the State Archive and cites Zakošek’s transliteration and translation, p. 147. The archival copy is from 1929; it is not the 1829 recognition itself.",
+            "sl": "Ločuje legendo od arhivskih navedb, poroča o overjenem prepisu v Državnem arhivu in navaja Zakošekovo transliteracijo in prevod, str. 147. Arhivski prepis je iz leta 1929; ne gre za samo priznanje iz leta 1829."
+          }
+        },
+        {
+          "title": "Royal Naval Biography · Addenda to Flag-Officers, p. 422",
+          "url": "https://en.wikisource.org/wiki/Page:Royal_Naval_Biography_Marshall_v4p2.djvu/447",
+          "by": "Thomas F. Fremantle · John Marshall",
+          "date": "1813 · 1835",
+          "detail": {
+            "it": "Pagina digitale 447, pagina a stampa 422, voce su Sir Charles Rowley. Marshall la presenta come copia di un dispaccio ufficiale. La scansione del volume è libera; il manoscritto originale è distinto da questa trascrizione.",
+            "en": "Digital page 447, printed page 422, entry on Sir Charles Rowley. Marshall identifies it as a copy of an official dispatch. The scanned volume is freely available; the original manuscript is distinct from this transcription.",
+            "sl": "Digitalna stran 447, tiskana stran 422, geslo o siru Charlesu Rowleyju. Marshall besedilo označi kot prepis uradnega poročila. Digitalni posnetek zvezka je prosto dostopen; izvirni rokopis je ločen od tega prepisa."
+          }
+        },
+        {
+          "title": "Karolina Riječka – od legende do istine",
+          "url": "https://ppmhp.hr/karolina-rijecka-od-legende-do-istine/",
+          "by": "Pomorski i povijesni muzej Hrvatskog primorja Rijeka",
+          "date": "2024-03-07",
+          "detail": {
+            "it": "La pagina definisce esplicitamente la vicenda leggenda. La didascalia del ritratto la identifica come opera di autore ignoto del secondo decennio del XIX secolo e rimanda al record digitale 22092; la scheda del record e i diritti specifici dell’immagine sono da verificare.",
+            "en": "The page explicitly calls the account a legend. The portrait caption identifies an unknown artist and dates the work to the second decade of the nineteenth century; it links to digital record 22092, whose item-specific rights need verification.",
+            "sl": "Objava pripoved izrecno označi kot legendo. Opis portreta navaja neznanega avtorja in čas nastanka v drugem desetletju 19. stoletja ter vodi do digitalnega zapisa 22092; pravice za ta predmet je treba preveriti."
+          }
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Due date per un attestato",
+          "en": "Two dates for one certificate",
+          "sl": "Dve letnici za eno potrdilo"
+        },
+        "body": {
+          "it": "Il 1829 è l’anno del riconoscimento cittadino. Il 1929 è l’anno in cui fu autenticata la copia descritta da Hana Lencović. Tenere distinte le date permette di seguire il documento tra il momento in cui fu redatto e quello in cui venne nuovamente ritenuto degno di essere conservato.",
+          "en": "The city acknowledged her in 1829. The copy described by Hana Lencović was certified in 1929. Keeping the two dates in view traces the document from its first purpose to a later decision to preserve it.",
+          "sl": "Leta 1829 je mesto Karolini priznalo zasluge. Leta 1929 so overili prepis, ki ga opisuje Hana Lencović. Obe letnici pomagata razumeti, kdaj je listina nastala in kdaj so jo sklenili ohraniti še v prepisu."
+        },
+        "sourceUrl": "https://hrcak.srce.hr/file/225730#page=18"
+      }
+    }
+  ],
+  "image": {
+    "src": "assets/fiume-marshall-dispaccio.webp",
+    "width": 780,
+    "height": 420,
+    "title": {
+      "it": "La data in testa al dispaccio di Fremantle",
+      "en": "The date at the head of Fremantle’s dispatch",
+      "sl": "Datum na začetku Fremantlovega poročila"
+    },
+    "alt": {
+      "it": "Nella pagina inglese del 1835 si distinguono il nome Fiume, la data della presa della città e l’intestazione del rapporto scritto a bordo della Milford.",
+      "en": "The English text printed in 1835 gives the name Fiume, the date of the town’s capture and the heading of a report written aboard the Milford.",
+      "sl": "V angleškem tisku iz leta 1835 so razvidni ime Fiume, datum zavzetja mesta in začetek poročila z ladje Milford."
+    },
+    "credit": {
+      "it": "Particolare della pagina 422 della Royal Naval Biography di John Marshall (1835). La data del 6 luglio 1813 compare sotto la frase che introduce la copia del dispaccio ufficiale. Digitalizzazione CIHM, Internet Archive e Wikimedia Commons.",
+      "en": "Detail of page 422 of John Marshall’s Royal Naval Biography (1835). The date 6 July 1813 appears beneath the line introducing the printed copy of the official dispatch. CIHM scan, Internet Archive and Wikimedia Commons.",
+      "sl": "Izrez s strani 422 v delu Royal Naval Biography Johna Marshalla (1835). Pod stavkom, ki uvaja prepis uradnega poročila, je datum 6. julij 1813. Digitalni posnetek CIHM, Internet Archive in Wikimedijina zbirka."
+    },
+    "creator": "John Marshall · Royal Naval Biography",
+    "shareSrc": "assets/fiume-dispaccio-condivisione.jpg",
+    "shareAlt": {
+      "it": "La data in testa al dispaccio di Fremantle",
+      "en": "The date at the head of Fremantle’s dispatch",
+      "sl": "Datum na začetku Fremantlovega poročila"
+    },
+    "url": "https://en.wikisource.org/wiki/Page:Royal_Naval_Biography_Marshall_v4p2.djvu/447",
+    "license": "Public Domain Mark 1.0",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Royal_Naval_Biography_Marshall_v4p2.djvu"
+  }
+}

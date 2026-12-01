@@ -94,9 +94,17 @@ const eras = {
   porti:{
   "dates": "1800–1847",
   "plate": "morpurgo1890",
-  "title": "Trieste nella prima metà dell’Ottocento",
-  "dek": "Nel giro di dodici anni due abitanti di Trieste affidarono alla carta un progetto e una poesia. Il forestale Joseph Ressel cercava il riconoscimento del suo lavoro. Rachel Morpurgo chiedeva al cugino di leggere i suoi versi. I loro manoscritti permettono di entrare nella città attraverso due ambienti che nei registri del porto si vedono appena.",
+  "title": "Trieste e Fiume nella prima metà dell’Ottocento",
+  "dek": "Nel 1813 un ufficiale britannico descrisse la presa del porto di Fiume. A Trieste, pochi decenni dopo, un forestale consegnò un progetto per un’elica e una poetessa affidò un sonetto a una lettera. Seguendo questi fogli si incontrano persone che nei registri del porto lasciano tracce molto diverse.",
   "sections": [
+    {
+      "title": "A chi va il merito di aver salvato Fiume?",
+      "text": "Fiume si trovava sotto amministrazione francese quando, il 3 luglio 1813, entrò in città una squadra britannica. Il comandante Thomas Fremantle descrisse l’accaduto in un dispaccio. Negli anni successivi furono le richieste di riconoscimento presentate da Karolina Belinić e un attestato del magistrato cittadino a mettere per iscritto un’altra versione. Quanto a lungo è stata ricordata la sua iniziativa si può seguire nella stampa fiumana dell’Ottocento.",
+      "refs": [
+        "ricerca-b211253900c93b",
+        "ricerca-a8e0270abb2550"
+      ]
+    },
     {
       "title": "Un forestale presenta un progetto",
       "text": "Il 28 novembre 1826 Ressel depositò a Trieste la descrizione di una ruota motrice a vite. Sul documento indicò il proprio incarico nell’amministrazione dei boschi del Litorale. Nel 1829 la nave sperimentale Civetta uscì nel porto. Un guasto al condotto del vapore interruppe la prova. A Vienna si possono leggere le pagine del progetto accanto ai disegni.",
@@ -115,6 +123,7 @@ const eras = {
     }
   ],
   "links": [
+    ["vite/karolina-belinic", "Karolina Belinić"],
     [
       "vite/joseph-ressel",
       "Joseph Ressel"

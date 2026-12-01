@@ -122,6 +122,120 @@
       }
     },
     {
+      "id": "dietro-le-vetrine",
+      "years": "1907–1928",
+      "placeId": "fiume",
+      "title": {
+        "it": "Dietro le vetrine, una pianta del 1928",
+        "en": "Behind the shop windows, a 1928 plan",
+        "sl": "Za izložbami: tloris iz leta 1928"
+      },
+      "paragraphs": [
+        {
+          "it": "Un progetto di ascensore per la casa Rauschel sul Corso è datato 29 maggio 1907. La nota 37 dell’articolo lo cita con il titolo «Progetto di un ascensore da construirsi nella casa Rauschel in Corso dalla parte di levante» e la segnatura storica JU-51, kut. 151, 58/2/1907. Il catalogo attuale identifica il fondo come HR-DARI-57, Tehnički uredi grada Rijeke.",
+          "en": "A project for a lift in the Rauschel House on the Corso is dated 29 May 1907. The article’s footnote 37 gives its title as «Progetto di un ascensore da construirsi nella casa Rauschel in Corso dalla parte di levante» and cites the historical reference JU-51, kut. 151, 58/2/1907. The current catalogue identifies the fonds as HR-DARI-57, Tehnički uredi grada Rijeke.",
+          "sl": "Projekt za dvigalo v Rauschelovem domu na Korzu je datiran 29. maja 1907. V opombi 37 članka je naveden z naslovom «Progetto di un ascensore da construirsi nella casa Rauschel in Corso dalla parte di levante» in staro signaturo JU-51, kut. 151, 58/2/1907. Današnji katalog fond vodi kot HR-DARI-57, Tehnički uredi grada Rijeke."
+        },
+        {
+          "it": "Il disegno qui riprodotto è datato 12 novembre 1928. Nel testo, l’autore attribuisce a Francesco Rauschel un progetto per modificare il piano terreno dell’hotel, collegandolo a un edificio contiguo e aprendo un nuovo ingresso. La nota 38 (p. 87) rinvia a HR-DARI, JU-51, kut. 170, 41/2/1928. Il Museo civico identifica casa Rauschel con l’edificio al Corso 9. Il progetto documenta un assetto architettonico, non chi possedesse o occupasse i locali dopo il 1945.",
+          "en": "The drawing reproduced here is dated 12 November 1928. The author links it to Francesco Rauschel’s plan to alter the hotel’s ground floor, connect it to the neighbouring building and open a new entrance. Footnote 38 (p. 87) cites HR-DARI, JU-51, kut. 170, 41/2/1928. The city museum identifies the Rauschel House as the building at 9 Corso. The project documents an architectural arrangement, not who owned or occupied the premises after 1945.",
+          "sl": "Tukaj prikazani načrt je datiran 12. novembra 1928. Avtor ga povezuje z načrtom Francesca Rauschela za predelavo hotelskega pritličja, povezavo s sosednjo stavbo in nov vhod. Opomba 38 (str. 87) navaja HR-DARI, JU-51, kut. 170, 41/2/1928. Mestni muzej Rauschelov dom umešča v stavbo na naslovu Korzo 9. Načrt dokumentira arhitekturno ureditev, ne pa tega, kdo je imel po letu 1945 v lasti ali uporabljal prostore."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Secesijska arhitektura Emilija Ambrosinija na riječkom Korzu",
+          "url": "https://hrcak.srce.hr/file/293823#page=10",
+          "by": "Branko Metzger-Šober · Peristil 53",
+          "date": "2010",
+          "detail": {
+            "it": "A p. 84 riproduce i dettagli del disegno di adattamento datato 12. 11. 1928; alle pp. 84–85 il testo lo riferisce alla casa Rauschel/Hotel Royal e al progetto chiesto da Francesco Rauschel. A p. 87, nota 37 cita il progetto dell’ascensore del 1907 (JU-51, kut. 151, 58/2/1907), mentre la nota 38 cita la pratica del 1928 (JU-51, kut. 170, 41/2/1928). È una riproduzione e una segnatura riportata dall’articolo, non una consultazione autonoma del fascicolo originale.",
+            "en": "Page 84 reproduces details of the adaptation drawing dated 12 November 1928; on pp. 84–85 the text links it to the Rauschel House/Royal Hotel and a project requested by Francesco Rauschel. On p. 87, footnote 37 cites the 1907 lift project (JU-51, kut. 151, 58/2/1907), and footnote 38 cites the 1928 file (JU-51, kut. 170, 41/2/1928). This is the article’s reproduction and archival reference, not an independent consultation of the original file.",
+            "sl": "Na strani 84 so objavljeni detajli načrta predelave z datumom 12. 11. 1928; besedilo na straneh 84–85 ga povezuje z Rauschelovim domom oziroma hotelom Royal in projektom, ki ga je naročil Francesco Rauschel. Opomba 37 na strani 87 navaja projekt dvigala iz leta 1907 (JU-51, kut. 151, 58/2/1907), opomba 38 pa spis iz leta 1928 (JU-51, kut. 170, 41/2/1928). Gre za reprodukcijo in arhivsko navedbo v članku, ne za samostojen pregled izvirnega spisa."
+          }
+        },
+        {
+          "title": "Tehnički uredi grada Rijeke",
+          "url": "https://www.riarhiv.hr/fondovi.html#57",
+          "by": "Državni arhiv u Rijeci",
+          "date": "1776–1949",
+          "detail": {
+            "it": "La scheda ufficiale identifica il fondo con HR-DARI-57 e riporta JU-051/JU-51 come segnature alternative; conferma il nome attuale da usare per individuare il fondo citato nelle note dell’articolo.",
+            "en": "The official record identifies the fonds as HR-DARI-57 and lists JU-051/JU-51 as alternative references; it confirms the current fonds name for the archival citations in the article.",
+            "sl": "Uradni opis fond označuje kot HR-DARI-57 in navaja JU-051/JU-51 kot alternativni oznaki; potrjuje današnje ime fonda, ki ga je treba iskati za arhivske navedbe v članku."
+          }
+        },
+        {
+          "title": "Emilio Ambrosini · Hotel Royal",
+          "url": "https://www.muzej-rijeka.hr/online-arhiva/ambrosini/ostvarenja-1902-1912.html",
+          "by": "Muzej grada Rijeke",
+          "date": "1902–1912",
+          "detail": {
+            "it": "La scheda del museo identifica casa Rauschel con il civico 9; insieme al testo dell’articolo, permette di riferire il progetto del 1928 al medesimo edificio del Corso.",
+            "en": "The museum’s entry identifies the Rauschel House as number 9; read with the article, it links the 1928 project to the same building on the Corso.",
+            "sl": "Muzejski zapis Rauschelov dom umešča na hišno številko 9; skupaj s člankom omogoča povezavo načrta iz leta 1928 z isto stavbo na Korzu."
+          }
+        }
+      ],
+      "facsimile": {
+        "src": "assets/fiume-corso-pianta-1928.webp",
+        "width": 586,
+        "height": 534,
+        "compact": true,
+        "title": {
+          "it": "Guarda la pianta d’adattamento del 1928",
+          "en": "View the 1928 adaptation plan",
+          "sl": "Oglejte si načrt predelave iz leta 1928"
+        },
+        "sourceLabel": {
+          "it": "Pianta d’adattamento · Peristil, p. 84",
+          "en": "Adaptation plan · Peristil, p. 84",
+          "sl": "Načrt predelave · Peristil, str. 84"
+        },
+        "alt": {
+          "it": "Pianta architettonica in bianco e nero con stanze, muri e passaggi disegnati a mano; dettaglio del progetto di adattamento datato 12 novembre 1928.",
+          "en": "Black-and-white architectural plan with rooms, walls and passages drawn by hand; detail from the adaptation project dated 12 November 1928.",
+          "sl": "Črno-bel arhitekturni tloris z ročno vrisanimi prostori, stenami in prehodi; detajl načrta predelave z datumom 12. november 1928."
+        },
+        "caption": {
+          "it": "Dettaglio della pianta d’adattamento tratta dalla documentazione di progetto datata 12. 11. 1928. Didascalia originale: «Detalji nacrta za adaptaciju iz projektne dokumentacije datirane 12. 11. 1928.» Branko Metzger-Šober, Peristil 53 (2010), p. 84; riferimento archivistico alla nota 38, p. 87: HR-DARI, JU-51, kut. 170, 41/2/1928. Licenza della rivista: CC BY.",
+          "en": "Detail of the adaptation plan reproduced from project documentation dated 12 November 1928. Original caption: «Detalji nacrta za adaptaciju iz projektne dokumentacije datirane 12. 11. 1928.» Branko Metzger-Šober, Peristil 53 (2010), p. 84; archival reference in footnote 38, p. 87: HR-DARI, JU-51, kut. 170, 41/2/1928. Journal licence: CC BY.",
+          "sl": "Detajl načrta predelave iz projektne dokumentacije z dne 12. 11. 1928. Izvirni napis: «Detalji nacrta za adaptaciju iz projektne dokumentacije datirane 12. 11. 1928.» Branko Metzger-Šober, Peristil 53 (2010), str. 84; arhivska navedba v opombi 38 na str. 87: HR-DARI, JU-51, kut. 170, 41/2/1928. Licenca revije: CC BY."
+        },
+        "url": "https://hrcak.srce.hr/file/293823#page=10",
+        "license": "CC BY",
+        "licenseUrl": "https://hrcak.srce.hr/en/peristil",
+        "catalogue": {
+          "id": "fiume-corso-pianta-1928",
+          "originalTitle": "Detalji nacrta za adaptaciju iz projektne dokumentacije datirane 12. 11. 1928.",
+          "title": {
+            "it": "Pianta d’adattamento della casa Rauschel, 1928",
+            "en": "Rauschel House adaptation plan, 1928",
+            "sl": "Načrt predelave Rauschelovega doma, 1928"
+          },
+          "by": {
+            "it": "G. Angyal & P. Fabbro (attribuzione nel testo dell’articolo)",
+            "en": "G. Angyal & P. Fabbro (attribution in the article)",
+            "sl": "G. Angyal in P. Fabbro (pripis avtorstva v članku)"
+          },
+          "date": "1928",
+          "topic": "Architettura",
+          "note": {
+            "it": "Ritaglio del disegno riprodotto a p. 84. L’articolo collega il progetto all’adattamento del pianterreno dell’Hotel Royal e cita la pratica DARI alla nota 38, p. 87. Non prova l’uso commerciale o la proprietà dopo il 1945.",
+            "en": "Crop of the drawing reproduced on p. 84. The article links the project to the Royal Hotel ground-floor adaptation and cites the DARI file in footnote 38, p. 87. It does not prove post-1945 business occupancy or ownership.",
+            "sl": "Izrez risbe, objavljene na strani 84. Članek načrt povezuje s predelavo pritličja hotela Royal in v opombi 38 na strani 87 navaja spis DARI. Ne dokazuje povojne uporabe prostorov za trgovino ali lastništva."
+          },
+          "rights": {
+            "it": "Riproduzione ritagliata da Branko Metzger-Šober, Peristil 53 (2010), p. 84. La pagina ufficiale della rivista indica la licenza CC BY.",
+            "en": "Cropped reproduction from Branko Metzger-Šober, Peristil 53 (2010), p. 84. The journal’s official page states the CC BY licence.",
+            "sl": "Izrez iz reprodukcije Branka Metzger-Šobra, Peristil 53 (2010), str. 84. Uradna stran revije navaja licenco CC BY."
+          },
+          "license": "CC BY",
+          "licenseUrl": "https://hrcak.srce.hr/en/peristil"
+        }
+      }
+    },
+    {
       "id": "due-annuari",
       "years": "1937–1956",
       "placeId": "fiume",
@@ -142,9 +256,9 @@
           "sl": "Med izidom obeh imenikov se je spremenila meja. Ob izidu Sternijevega imenika je bila Reka del Kraljevine Italije. Nemška okupacija se je končala 3. maja 1945. S pariško mirovno pogodbo leta 1947 je mesto pripadlo Jugoslaviji in je bilo del republike Hrvaške."
         },
         {
-          "it": "Nel 1956 si cerca invece per abbonato al telefono. Alla voce Narodni magazin «Na-Ma» la colonna centrale distingue gli uffici. Al 9 di Korzo Narodne Revolucije rispondeva l’ufficio crediti, al 40-25. La direzione era in un’altra via. I due elenchi registrano attività diverse allo stesso civico e due nomi della strada. Per stabilire quali stanze occupasse ciascuna attività e quando fossero passate di mano servirebbero una planimetria e gli atti relativi ai locali.",
-          "en": "The 1956 telephone directory lists subscribers. Under Narodni magazin “Na-Ma”, the middle column gives separate numbers for individual departments. At 9 Korzo Narodne Revolucije, the credit office answered on 40-25. The director’s office was on another street. The entries record different activities at the same street number and a change of street name. To find out which rooms each business occupied and when they changed hands, we would need a floor plan and the property records.",
-          "sl": "Leta 1956 je bilo treba iskati po telefonskem naročniku. Pod geslom Narodni magazin »Na-Ma« so v srednjem stolpcu ločeno navedeni oddelki. Na naslovu Korzo Narodne Revolucije 9 se je na številko 40-25 oglašal kreditni oddelek. Vodstvo je bilo na drugi ulici. Imenika navajata različni dejavnosti na isti hišni številki in dve imeni ulice. Katere prostore je zasedalo posamezno podjetje in kdaj so prešli v druge roke, bi lahko ugotovili s tlorisom in listinami o nepremičnini."
+          "it": "I due elenchi documentano attività diverse allo stesso civico e due denominazioni della strada. La pianta d’adattamento del 12 novembre 1928, descritta nel capitolo precedente, riguarda la casa Rauschel e l’Hotel Royal: documenta un progetto edilizio, non chi possedesse o occupasse i locali dopo il 1945. Per il passaggio postbellico, il catalogo DARI identifica il fondo HR-DARI-738, Gradsko poduzeće Uprava zgrada Rijeka (1947–1954). Un contributo archivistico descrive circa 1.700 dossier immobiliari, in gran parte ordinati sotto il nome del precedente proprietario, che possono contenere atti di consegna alla gestione, confisca o nazionalizzazione, dati catastali, inquilini e locazioni. Le descrizioni pubbliche non indicano un fascicolo Papetti o Corso 9: il fondo è una pista da verificare, non la prova che il negozio sia stato confiscato o trasferito con uno specifico provvedimento.",
+          "en": "The two directories record different businesses at the same street number and two names for the street. The 12 November 1928 adaptation plan discussed in the previous chapter concerns the Rauschel House and Royal Hotel: it documents a building project, not who owned or occupied the premises after 1945. For the postwar property history, DARI’s catalogue identifies fonds HR-DARI-738, Gradsko poduzeće Uprava zgrada Rijeka (1947–1954). An archival study describes about 1,700 property dossiers, most filed under the previous owner’s name; they may contain management handover, confiscation or nationalisation decisions, land-registry information, tenant lists and leases. The public descriptions do not identify a Papetti or 9 Korzo file: this fonds is a lead to check, not proof that the shop was confiscated or transferred by a specific decision.",
+          "sl": "Oba imenika navajata različni dejavnosti na isti hišni številki in dve imeni ulice. Načrt predelave z dne 12. novembra 1928, predstavljen v prejšnjem poglavju, se nanaša na Rauschelov dom in hotel Royal: dokumentira gradbeni projekt, ne pa tega, kdo je imel po letu 1945 v lasti ali uporabljal prostore. Za povojno lastništvo katalog DARI navaja fond HR-DARI-738, Gradsko poduzeće Uprava zgrada Rijeka (1947–1954). Arhivistična študija opisuje približno 1.700 nepremičninskih dosjejev, večinoma razvrščenih po imenu prejšnjega lastnika; vsebujejo lahko dokumente o predaji v upravljanje, odločbe o zaplembi ali nacionalizaciji, zemljiškoknjižne podatke, sezname najemnikov in najemne pogodbe. Javni opisi ne navajajo dosjeja Papetti ali Korzo 9: fond je treba še preveriti in sam po sebi ni dokaz o zaplembi ali prenosu s konkretnim sklepom."
         }
       ],
       "sources": [
@@ -178,6 +292,28 @@
             "it": "La cronologia del Comune ricostruisce la fine dell’occupazione tedesca il 3 maggio 1945 e il passaggio della città alla Jugoslavia con il trattato del 1947.",
             "en": "The city’s historical account dates the end of the German occupation to 3 May 1945 and traces the transfer to Yugoslavia under the 1947 peace treaty.",
             "sl": "Mestni zgodovinski pregled opisuje konec nemške okupacije 3. maja 1945 in prehod mesta pod Jugoslavijo z mirovno pogodbo leta 1947."
+          }
+        },
+        {
+          "title": "Gradsko poduzeće Uprava zgrada Rijeka",
+          "url": "https://www.riarhiv.hr/fondovi.html#738",
+          "by": "Državni arhiv u Rijeci",
+          "date": "1947–1954",
+          "detail": {
+            "it": "La scheda del fondo HR-DARI-738 riporta la denominazione ufficiale e gli anni di copertura; la descrizione individua dossier di immobili e atti di gestione, confisca o nazionalizzazione. Non indica un fascicolo nominativo Papetti o Corso 9.",
+            "en": "The HR-DARI-738 fonds entry gives the official name and date range; its description includes property dossiers and records of management, confiscation or nationalisation. It does not identify a Papetti or 9 Korzo file.",
+            "sl": "Opis fonda HR-DARI-738 navaja uradno ime in časovni razpon; med gradivom so nepremičninski dosjeji in dokumenti o upravljanju, zaplembi ali nacionalizaciji. Ne navaja dosjeja Papetti ali Korzo 9."
+          }
+        },
+        {
+          "title": "Javno upravljanje stambenim zgradama u gradivu Državnog arhiva u Rijeci (1926. — 1964.)",
+          "url": "https://z-a-d.net/arhol/javno-upravljanje-stambenim-zgradama-u-gradivu-drzavnog-arhiva-u-rijeci-1926-1964/",
+          "by": "Zorica Manojlović · Vjesnik Državnog arhiva u Rijeci 47–48",
+          "date": "2006–2007",
+          "detail": {
+            "it": "Alle pp. 25–58 descrive HR-DARI-738: 1.700 dossier immobiliari in 66 scatole, perlopiù registrati sotto il precedente proprietario. Possono contenere consegne alla gestione, decisioni di confisca o nazionalizzazione, dati catastali, inquilini e locazioni; non nomina Papetti o il Corso 9.",
+            "en": "On pp. 25–58, the article describes HR-DARI-738: 1,700 property dossiers in 66 boxes, mostly filed under the previous owner. They may contain handover, confiscation or nationalisation decisions, land-registry details, tenants and leases; it does not name Papetti or 9 Corso.",
+            "sl": "Na straneh 25–58 opisuje HR-DARI-738: 1.700 nepremičninskih dosjejev v 66 škatlah, večinoma razvrščenih po prejšnjem lastniku. Vsebujejo lahko dokumente o predaji v upravljanje, odločbe o zaplembi ali nacionalizaciji, zemljiškoknjižne podatke, najemnike in pogodbe; Papettija ali Korza 9 ne omenja."
           }
         }
       ],

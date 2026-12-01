@@ -12,15 +12,18 @@ SITE = Path(__file__).resolve().parents[1]
 DATA = SITE / "edizioni/ricerche"
 BASE = "https://dkkn96.github.io/tracce-di-confine/"
 GROUPS = {
-    "Famiglie e spostamenti": ("campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
+    "Famiglie e spostamenti": ("grado-profughi", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
     "Lavoro e città": ("corso-9", "savrinke", "servola", "ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
-    "Scuola e lingue": ("radio-capodistria", "scuole", "voci-istriane"),
-    "Guerra e persecuzioni": ("persecuzioni", "el-shatt"),
+    "Scuola e lingue": ("carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
+    "Guerra e persecuzioni": ("fiume-1813", "persecuzioni", "el-shatt"),
     "Leggere le fonti": ("confronti", "trattati", "archivi", "nomi", "lessico"),
 }
 ORDER = [slug for group in GROUPS.values() for slug in group]
-FEATURED = ("corso-9", "servola", "radio-capodistria", "alessandria")
+FEATURED = ("grado-profughi", "carso-in-pagina", "fiume-1813", "corso-9")
 HOME = {
+    "grado-profughi": ("1947–2023", "Grado", "assets/grado-porto-cartolina.webp"),
+    "carso-in-pagina": ("1912–1927", "Slataper e Kosovel", "assets/slataper-carso-1912.webp"),
+    "fiume-1813": ("1813–2024", "Fiume", "assets/fiume-marshall-dispaccio.webp"),
     "corso-9": ("1906–2026", "Fiume, Corso 9", "assets/fiume-corso-9.webp"),
     "savrinke": ("XX secolo", "Marija Franca", "assets/trieste-molo-fronte.webp"),
     "servola": ("1822–1846", "Il catasto di Servola", "assets/trieste-1959-golfo-768.webp"),
@@ -48,6 +51,7 @@ HOME = {
 PLACE_LABELS = {"trieste":"Trieste / Trst", "gorizia":"Gorizia / Gorica e Nova Gorica", "capodistria":"Capodistria / Koper", "pola":"Pola / Pula", "fiume":"Fiume / Rijeka", "monfalcone":"Monfalcone", "gonars":"Gonars", "istria":"Labinci", "isola":"Isola / Izola", "albona":"Albona / Labin"}
 PLACE_LABELS.update({"arbe":"Arbe / Rab", "pisino":"Pisino / Pazin", "split":"Spalato / Split", "zara":"Zara / Zadar", "pedena":"Pedena / Pićan", "parenzo":"Parenzo / Poreč", "lipa":"Lipa", "borovnica":"Borovnica", "beram":"Vermo / Beram"})
 PLACE_LABELS.update({"seiane":"Seiane / Žejane", "susgnevizza":"Susgnevizza / Šušnjevica", "gimino":"Gimino / Žminj", "bergodaz":"Bergodaz / Brgudac", "el-shatt":"El Shatt"})
+PLACE_LABELS.update({"tomaj":"Tomadio / Tomaj", "grado":"Grado / Gradež"})
 LANGS = {"it":"Italiano","sl":"Slovenščina","hr":"Hrvatski","de":"Deutsch","en":"English","la":"Latina","fur":"Furlan","vec":"Vèneto","hu":"Magyar","ruo":"Vlaški / Žejanski","ar":"العربية"}
 PUBLISHERS = {"gazzettaufficiale.it":"Gazzetta Ufficiale", "treaties.un.org":"United Nations Treaty Collection", "digitallibrary.un.org":"United Nations Digital Library", "doi.org":"Benedetto Zaccaria · Cold War History"}
 DATES = {"gazzettaufficiale.it/eli/gu/1920":"1920", "gazzettaufficiale.it/eli/gu/1947":"1947", "080000028028c6f9":"1947", "080000028014704f":"1954", "record/593473":"1954", "08000002800cda20":"1975–1977", "10.1080/14682745":"2019–2020"}
@@ -95,7 +99,20 @@ def shell(data, content):
         if image.get("licenseUrl"): credit += " · " + a(image["licenseUrl"],image.get("license","Licenza"))
         frame = ' class="portrait-plate"' if image.get("portrait") else ""
         figure = f'<figure{frame}><a href="../../{src}"><img fetchpriority="high" src="../../{src}" alt="{escape(line(image["alt"]),quote=True)}"></a><figcaption>{credit}</figcaption></figure>'
+    if pair := data.get("openingPages"):
+        chapters = {c["id"]: c for c in data["chapters"]}
+        pages = []
+        for item in pair["pages"]:
+            chapter = chapters[item["chapter"]]
+            plate = chapter["facsimile"]
+            thumb = escape(item["preview"], quote=True)
+            label = escape(line(item["label"]))
+            pages.append(f'<a href="#documento-{chapter["id"]}"><img width="{plate["width"]}" height="{plate["height"]}" src="../../{thumb}" alt=""><span>{label}</span></a>')
+        figure = f'<figure class="paired-editions"><div>{"".join(pages)}</div><figcaption>{escape(line(pair["caption"]))}</figcaption></figure>'
     photo = (image.get("shareSrc") or image["src"]) if image else HOME[slug][2]
+    if data.get("openingPages"):
+        image = data["openingPages"]
+        photo = image["shareSrc"]
     sharing = ""
     if image and image.get("shareSrc"):
         sharing = ('<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200">'
@@ -164,8 +181,9 @@ def chapters_page(data, names):
             if image.get("licenseUrl"):
                 source += " · " + a(image["licenseUrl"], image["license"], ' translate="no"')
             frame = " compact-facsimile" if image.get("compact") else ""
+            doc_anchor = f' id="documento-{c["id"]}" tabindex="-1"' if data.get("openingPages") else ""
             paragraphs += (f'<details class="chapter-facsimile{frame}"><summary>{escape(line(image["title"]))}</summary>'
-                           f'<figure><button type="button" class="facsimile-zoom" aria-pressed="false" hidden>Ingrandisci il documento</button><div class="facsimile-sheet" tabindex="0"><img loading="lazy" src="{escape(src,quote=True)}" alt="{escape(line(image["alt"]),quote=True)}"></div>'
+                           f'<figure{doc_anchor}><button type="button" class="facsimile-zoom" aria-pressed="false" hidden>Ingrandisci il documento</button><div class="facsimile-sheet" tabindex="0"><img loading="lazy" src="{escape(src,quote=True)}" alt="{escape(line(image["alt"]),quote=True)}"></div>'
                            f'<figcaption>{escape(line(image["caption"]))} {source}</figcaption></figure></details>')
         people = [a("../../persone/"+slug+"/index.html",names[slug]) for slug in c.get("people",[]) if slug in names]
         place = c["placeId"]
@@ -293,7 +311,7 @@ def build():
             if rec.get("sourceUrl") and src_id(rec["sourceUrl"]) not in ids:
                 raise ValueError(f'Unlisted document in {p["id"]}')
             sections = [{"title":line(headings[i]) if i < len(headings) else line(p["title"]), "text":line(q),"refs":section_refs[i]} for i,q in enumerate(p["paragraphs"])]
-            people[p["id"]] = dict(name=p["name"],placeId=p["placeId"],otherPlaceIds=p.get("otherPlaceIds",[]),eraId=p["era"],years=p["when"],place=line(p.get("place")) or PLACE_LABELS.get(p["placeId"],p["placeId"]),headline=line(p["title"]),teaser=line(p["intro"]),sections=sections,publishedOn="2026-12-01",record={"title":line(rec.get("title")) or "Leggere la fonte","body":line(rec.get("body")) or line(p["sources"][0]["detail"]),"refs":[src_id(rec["sourceUrl"])] if rec.get("sourceUrl") and src_id(rec["sourceUrl"]) in sources else ids[:1]})
+            people[p["id"]] = dict(name=p["name"],placeId=p["placeId"],otherPlaceIds=p.get("otherPlaceIds",[]),eraId=p["era"],years=p["when"],place=line(p.get("place")) or PLACE_LABELS.get(p["placeId"],p["placeId"]),headline=line(p["title"]),teaser=line(p["intro"]),sections=sections,publishedOn=p.get("publishedOn", "2026-12-01"),record={"title":line(rec.get("title")) or "Leggere la fonte","body":line(rec.get("body")) or line(p["sources"][0]["detail"]),"refs":[src_id(rec["sourceUrl"])] if rec.get("sourceUrl") and src_id(rec["sourceUrl"]) in sources else ids[:1]})
             if art := p.get("editorialImage"):
                 if art["sourceUrl"] not in {s["url"] for s in p["sources"]} or not 0 <= art["section"] < len(sections):
                     raise ValueError(f'Unmatched illustration or source in {p["id"]}')
@@ -337,6 +355,8 @@ def build():
             source = src_id(photo["url"])
             credit,caption,title = line(record["by"]),line(photo.get("credit") or photo["caption"]),line(record["title"])
             sources.setdefault(source,{"title":record["originalTitle"],"url":photo["url"],"by":credit,"date":record["date"],"origin":caption,"link":"Apri la fonte"})
+            if isinstance(record["by"], dict) and sources[source]["by"] == credit:
+                sources[source]["localizedBy"] = True
             plate={**{field:photo[field] for field in ("src","width","height","url")},"title":title,"alt":line(photo["alt"]),"caption":caption,"credit":credit,"sourceId":source,"nativeZoom":True}
             if record.get("licenseUrl"): plate["license"]={"label":record["license"],"url":record["licenseUrl"]}
             illustrations[key]=plate
@@ -344,6 +364,8 @@ def build():
                 if person_id not in {p["id"] for p in d.get("people", [])}:
                     raise ValueError(f'Unknown person for {key}: {person_id}')
                 people[person_id]["plateId"] = key
+                if opening := d.get("openingPages"):
+                    people[person_id]["shareImage"] = {"src":opening["shareSrc"], "alt":line(opening["shareAlt"])}
             href=f'studi/{slug}/index.html'+('#'+chapter if chapter else '')
             gallery.append({"id":record["id"],"title":title,"date":record["date"],"plates":[key],"sourceId":source,"topic":record["topic"],"note":line(record["note"]),"related":[{"href":href,"label":line(section_title)}],"rightsNote":line(record["rights"])})
         path = SITE/"studi"/slug/"index.html"

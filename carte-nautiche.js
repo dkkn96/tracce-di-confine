@@ -100,7 +100,7 @@ const furlanettoViews = {
     title:"La carta e le rotte dell’Adriatico",
     alt:"Carta marittima del Golfo di Venezia con il bacino adriatico, le coste, le isole, le linee nautiche e una scala lineare.",
     caption:"Il foglio inquadra l’Adriatico e si estende verso le isole ioniche elencate nel cartiglio. Rombi e linee attraversano il mare; una scala lineare occupa il margine inferiore.",
-    links:[["carta/1688","La carta di Coronelli del 1688"],["carta/confronto","Confronta i toponimi sulle due carte"],["atlante/porti","Trieste nella prima metà dell’Ottocento"]]
+    links:[["carta/1688","La carta di Coronelli del 1688"],["carta/confronto","Confronta i toponimi sulle due carte"],["atlante/porti","Trieste e Fiume nella prima metà dell’Ottocento"]]
   },
   "trieste-capodistria":{
     label:"Trieste e Capo d’Istria",plate:"furlanettoTrieste",size:[1700,1599],phoneSize:[750,706],
@@ -238,7 +238,7 @@ function comparisonPage(requestedArea,requestedYear) {
     <div class="comparison-figures" data-selected-year="${year}">${comparisonFigure("1688",area)}${comparisonFigure("1784",area)}</div>
     <p class="comparison-caveat">Coronelli disegnò la costa alla scala di circa 1:1.720.000 e la carta di Furlanetto la rappresenta a circa 1:822.000. Qui i particolari sono ingranditi per rendere leggibili i nomi.</p>
     <p class="comparison-context">Il cartiglio della carta di Coronelli porta la data 1688. Il volume dell’Atlante Veneto termina con MDCXCI (1691). La scheda Rumsey indica anche il 1693 nel campo «Pub Date».</p>
-    <nav class="comparison-next" aria-label="Altri percorsi cartografici">${entryLinks([["carta/1688","Esplora la carta completa di Coronelli"],["carta/1784","Esplora le cinque inquadrature di Furlanetto"],["atlante/porti","Trieste nella prima metà dell’Ottocento"]])}</nav>
+    <nav class="comparison-next" aria-label="Altri percorsi cartografici">${entryLinks([["carta/1688","Esplora la carta completa di Coronelli"],["carta/1784","Esplora le cinque inquadrature di Furlanetto"],["atlante/porti","Trieste e Fiume nella prima metà dell’Ottocento"]])}</nav>
     <details class="reading-detail person-bibliography"><summary><span>Provenienza, date e diritti</span>${icon("plus")}</summary><div>${recordCard("coronelli1688")}${recordCard("furlanetto1784")}<p>${escapeText(coronelliLicense)}</p></div></details>
     </article>`;
   if (requestedYear && (requestedYear==="1688" || requestedYear==="1784") && window.matchMedia("(max-width:899px)").matches) return `compare-year-${id}-${year}`;

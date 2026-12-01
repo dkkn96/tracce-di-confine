@@ -495,6 +495,11 @@ def classify_catalog(root: Path, tables: dict[str, dict[str, str]], protected: s
     def visit(value, path: Path, trail: tuple[str, ...] = ()) -> None:
         nonlocal catalog_fields
         if isinstance(value, dict):
+            if isinstance(value.get("it"), str) and all(re.fullmatch(r"[a-z]{2,3}", key) for key in value):
+                for lang in ("en", "sl"):
+                    if not isinstance(value.get(lang), str):
+                        findings.append(Finding("catalog-missing-language", lang, f"{path}:{'/'.join(trail)}",
+                                                "editorial field is missing this edition", norm(value["it"])[:160]))
             if all(isinstance(value.get(lang), str) for lang in ("it", "en", "sl")):
                 catalog_fields += 1
                 italian = norm(value["it"])
@@ -827,6 +832,11 @@ def run_self_test() -> int:
 
     with TemporaryDirectory() as temp:
         fixture_root = Path(temp)
+        research_dir = fixture_root / "edizioni" / "ricerche"
+        research_dir.mkdir(parents=True)
+        (research_dir / "missing-sl.json").write_text(json.dumps({"title": {"it": "Una storia", "en": "A story", "hr": "Priča"}}))
+        missing_language, _ = classify_catalog(fixture_root, {"en": {}, "sl": {}}, set())
+        assert any(item.category == "catalog-missing-language" and item.language == "sl" for item in missing_language)
         fixture = fixture_root / "en.html"
         fixture.write_text(
             '<!doctype html><html lang="en"><body>'

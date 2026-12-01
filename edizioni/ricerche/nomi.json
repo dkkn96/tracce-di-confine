@@ -1126,6 +1126,227 @@
         ],
         "mapHref": "studi/el-shatt/index.html#scalo-3"
       }
+    },
+    {
+      "id": "tomaj",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Tomadio"
+        },
+        {
+          "lang": "it",
+          "name": "Tomàdio"
+        },
+        {
+          "lang": "sl",
+          "name": "Tomaj"
+        }
+      ],
+      "formGroups": [
+        {
+          "label": {
+            "it": "Forme italiane",
+            "en": "Italian forms",
+            "sl": "Italijanski obliki"
+          },
+          "forms": [
+            {
+              "lang": "it",
+              "name": "Tomadio"
+            },
+            {
+              "lang": "it",
+              "name": "Tomàdio"
+            }
+          ]
+        },
+        {
+          "label": {
+            "it": "Forma slovena",
+            "en": "Slovene form",
+            "sl": "Slovenska oblika"
+          },
+          "forms": [
+            {
+              "lang": "sl",
+              "name": "Tomaj"
+            }
+          ]
+        }
+      ],
+      "note": {
+        "it": "Tomadio e Tomàdio sono le forme italiane del nome del paese. La carta ne indica il centro. Srečko Kosovel nacque a Sesana, dove la vecchia scuola ospita oggi una sala a lui dedicata. La casa della famiglia in cui il poeta morì nel 1926 si trova a Tomadio, al civico 39.",
+        "en": "Tomadio and Tomàdio are Italian forms of the village name. The marker shows the village centre. Srečko Kosovel was born in Sežana, where the former school now has a room devoted to him. The family home where he died in 1926 stands at number 39 in Tomaj.",
+        "sl": "Tomadio in Tomàdio sta italijanski obliki imena Tomaj. Točka na zemljevidu označuje središče vasi. Srečko Kosovel se je rodil v Sežani, kjer je danes v nekdanji šoli njegova spominska soba. Družinska hiša, v kateri je leta 1926 umrl, je na naslovu Tomaj 39."
+      },
+      "sources": [
+        {
+          "title": "Tomaj · GeoNames record 3189024",
+          "url": "https://www.geonames.org/3189024/tomaj.html",
+          "detail": {
+            "it": "Registra Tomaj come luogo abitato e riporta il punto 45.75583 N, 13.85306 E usato per il centro dell’abitato.",
+            "en": "Records Tomaj as a populated place and gives the 45.75583 N, 13.85306 E point used for the settlement centre.",
+            "sl": "Tomaj navaja kot naselje in za njegovo središče podaja točko 45.75583 N, 13.85306 E."
+          }
+        },
+        {
+          "title": "Concise Gazetteer of Slovenia",
+          "by": "Geodetska uprava Republike Slovenije",
+          "url": "https://www.gov.si/assets/organi-v-sestavi/GURS/Dokumenti/Delovna_telesa/KSZI/Publikacije/Zgosceni_imenik_DPK_1000.pdf#page=36",
+          "detail": {
+            "it": "Il repertorio governativo registra Tomaj come abitato e ne colloca il punto sulla carta nazionale.",
+            "en": "The government gazetteer records Tomaj as a settlement and locates it on the national map.",
+            "sl": "Vladni imenik navaja Tomaj kot naselje in ga umesti na državni zemljevid."
+          }
+        },
+        {
+          "title": "Kosovelova domačija v Tomaju",
+          "by": "Občina Sežana",
+          "url": "https://www.sezana.si/objava/301140"
+        },
+        {
+          "title": "Kosovelova domačija Tomaj",
+          "by": "Kosovelova knjižnica Sežana",
+          "url": "https://www.kosovelova.si/enote/kosovelova-domacija-tomaj/"
+        },
+        {
+          "title": "Srečko Kosovel (1904–1926)",
+          "by": "Kosovelova knjižnica Sežana",
+          "url": "https://www.kosovelova.si/srecko-kosovel-1904-1926/"
+        },
+        {
+          "title": "Sežana · Leto Srečka Kosovela",
+          "by": "Muzej novejše in sodobne zgodovine Slovenije",
+          "url": "https://www.muzej-nz.si/leto-srecka-kosovela/sezana/"
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Carso sloveno",
+          "en": "Slovene Karst",
+          "sl": "Slovenski Kras"
+        },
+        "years": "1904–1927",
+        "intro": {
+          "it": "A Tomadio Srečko Kosovel trascorse l’infanzia. Dopo gli anni di studio a Lubiana tornò dai genitori, nella cui casa morì nel 1926.",
+          "en": "Srečko Kosovel grew up in Tomaj. After his student years in Ljubljana he returned to his parents’ home, where he died in 1926.",
+          "sl": "Srečko Kosovel je otroštvo preživel v Tomaju. Po letih šolanja v Ljubljani se je vrnil k staršem, na njihovem domu pa je leta 1926 umrl."
+        },
+        "text": {
+          "it": "Nel 1927 i suoi amici pubblicarono Pesmi, la prima raccolta delle sue poesie. A pagina 39 si può leggere Kraška jesen, in cui il poeta guarda arrivare l’autunno sul Carso. La casa della famiglia si trova al civico 39 di Tomadio.",
+          "en": "In 1927 his friends published Pesmi, the first collection of his poems. On page 39, Kraška jesen follows the arrival of autumn on the Karst. The family home stands at number 39 in Tomaj.",
+          "sl": "Leta 1927 so njegovi prijatelji izdali Pesmi, prvo zbirko njegove poezije. Na strani 39 je Kraška jesen, pesem o prihodu jeseni na Kras. Družinska domačija je na naslovu Tomaj 39."
+        },
+        "people": [
+          "srecko-kosovel"
+        ]
+      }
+    },
+    {
+      "id": "grado",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Grado"
+        },
+        {
+          "lang": "sl",
+          "name": "Gradež"
+        }
+      ],
+      "formGroups": [
+        {
+          "label": {
+            "it": "Forma italiana",
+            "en": "Italian form",
+            "sl": "Italijanska oblika"
+          },
+          "forms": [
+            {
+              "lang": "it",
+              "name": "Grado"
+            }
+          ]
+        },
+        {
+          "label": {
+            "it": "Forma slovena",
+            "en": "Slovene form",
+            "sl": "Slovenska oblika"
+          },
+          "forms": [
+            {
+              "lang": "sl",
+              "name": "Gradež"
+            }
+          ]
+        }
+      ],
+      "note": {
+        "it": "Il repertorio geografico sloveno registra Gradež come nome di Grado. La carta indica il centro dell’abitato. Nei loro racconti Tullio Svettini e Claudio Giraldi ricordano due edifici distinti, rispettivamente Villa Teresa e Villa Minerva.",
+        "en": "Slovenia’s geographical names register records Gradež as the Slovene name for Grado. The map shows the town centre. Tullio Svettini and Claudio Giraldi describe two separate houses in their accounts, Villa Teresa and Villa Minerva respectively.",
+        "sl": "Slovenski imenik zemljepisnih imen navaja Gradež kot slovensko ime za italijanski Grado. Točka na zemljevidu označuje središče mesta. Tullio Svettini se spominja vile Teresa, Claudio Giraldi pa vile Minerva."
+      },
+      "sources": [
+        {
+          "title": "Slovenski eksonimi",
+          "by": "Geodetska uprava Republike Slovenije · Komisija za standardizacijo zemljepisnih imen",
+          "url": "https://www.gov.si/assets/organi-v-sestavi/GURS/Dokumenti/Delovna_telesa/KSZI/Publikacije/Slovenski_eksonimi1.pdf#page=108",
+          "detail": {
+            "it": "Il repertorio governativo registra Gradež come esonimo sloveno di Grado, centro abitato in Italia.",
+            "en": "The government gazetteer records Gradež as the Slovene exonym for Grado, a settlement in Italy.",
+            "sl": "Vladni imenik navaja Gradež kot slovenski eksonim za Grado, naselje v Italiji."
+          }
+        },
+        {
+          "title": "Grado · GeoNames record 3175960",
+          "url": "https://www.geonames.org/3175960/grado.html",
+          "detail": {
+            "it": "Repertoria Grado come sede municipale e riporta il punto 45.67774 N, 13.40323 E usato per il centro abitato.",
+            "en": "Records Grado as a municipal seat and gives the 45.67774 N, 13.40323 E point used for the settlement centre.",
+            "sl": "Grado navaja kot občinski sedež in za središče naselja podaja točko 45.67774 N, 13.40323 E."
+          }
+        },
+        {
+          "title": "Comune di Grado · Rapporto ambientale definitivo del PRGC",
+          "by": "Comune di Grado",
+          "url": "https://www.comune.grado.go.it/media/files/031009/attachment/R.A._definitivo_mod_2020_prgc_3LWYND6.pdf#page=25"
+        },
+        {
+          "title": "Comune di Grado. Categorie amministrative, 1950–1961",
+          "by": "Archivio di Stato di Gorizia · Cooperativa archivisti paleografi",
+          "date": "2012",
+          "url": "https://sa-fvg.cultura.gov.it/fileadmin/inventari/archivi_comunali/Comune_di_Grado._Categorie_amministrative__1950-1961___Cooperativa_archivisti_paleografi__2012_.pdf"
+        },
+        {
+          "title": "Duemila gli esuli istriani che si rifugiarono a Grado",
+          "by": "Il Piccolo",
+          "url": "https://www.ilpiccolo.it/cronaca/duemila-gli-esuli-istriani-che-si-rifugiarono-a-grado-sc1lu3ib"
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Laguna di Grado",
+          "en": "Grado Lagoon",
+          "sl": "Gradeška laguna"
+        },
+        "years": "1947–1958",
+        "intro": {
+          "it": "Le famiglie di Tullio Svettini e Claudio Giraldi arrivarono dall’Istria passando per il centro profughi di Udine. A Grado Tullio visse a Villa Teresa. Claudio ricordò la stanza in cui la sua famiglia alloggiò a Villa Minerva.",
+          "en": "The families of Tullio Svettini and Claudio Giraldi came from Istria by way of the refugee centre in Udine. Tullio lived at Villa Teresa in Grado. Claudio recalled the room where his family stayed at Villa Minerva.",
+          "sl": "Družini Tullia Svettinija in Claudia Giraldija sta iz Istre prišli prek begunskega centra v Vidmu. Tullio je v Gradežu živel v vili Teresa. Claudio se je spominjal sobe, v kateri je njegova družina stanovala v vili Minerva."
+        },
+        "text": {
+          "it": "Nelle interviste Tullio ricorda gli aquiloni che i bambini facevano volare dietro la villa. Claudio ricorda come la famiglia si arrangiava a tavola con due sole sedie. L’inventario comunale conserva altre tracce di quegli anni, dalle pratiche sugli affitti degli alloggi alle assegnazioni di poderi a Fossalon.",
+          "en": "Tullio recalls the kites the children flew behind the villa. Claudio remembers how his family managed at mealtimes with only two chairs. The municipal archive inventory records other traces of those years, from accommodation rents to the allocation of farms at Fossalon.",
+          "sl": "Tullio se spominja papirnatih zmajev, ki so jih otroci spuščali za vilo. Claudio pripoveduje, kako se je družina pri obrokih znašla z le dvema stoloma. V občinskem arhivskem popisu so še druge sledi iz tistih let, od najemnin za nastanitve do dodelitve kmetij v Fossalonu."
+        },
+        "people": [
+          "tullio-svettini",
+          "claudio-giraldi"
+        ]
+      }
     }
   ],
   "storyPlaces": [
@@ -1137,8 +1358,13 @@
         "en": "Marija Franca was born in Gračišče in 1907. In her accounts the village was one of the starting points for trade with Trieste.",
         "sl": "Marija Franca se je rodila leta 1907 v Gračišču. V svojih pripovedih vas omenja kot eno od izhodišč za trgovanje s Trstom."
       },
-      "people": ["marija-franca"],
-      "study": ["savrinke", "pot-med-vasmi-in-trstom"]
+      "people": [
+        "marija-franca"
+      ],
+      "study": [
+        "savrinke",
+        "pot-med-vasmi-in-trstom"
+      ]
     },
     {
       "place": "Pinguente",
@@ -1148,8 +1374,13 @@
         "en": "As a teenager, Marija Franca went with her sister to villages above Buzet to collect eggs for the market in Trieste.",
         "sl": "Kot najstnica je Marija Franca s sestro hodila po vaseh nad Buzetom in zbirala jajca za tržaško tržnico."
       },
-      "people": ["marija-franca"],
-      "study": ["savrinke", "pot-med-vasmi-in-trstom"]
+      "people": [
+        "marija-franca"
+      ],
+      "study": [
+        "savrinke",
+        "pot-med-vasmi-in-trstom"
+      ]
     },
     {
       "place": "Bainsizza",
@@ -1395,6 +1626,47 @@
       "people": [
         "giovanni-pippan"
       ]
+    },
+    {
+      "place": "Tomadio",
+      "id": "tomaj",
+      "note": {
+        "it": "La famiglia Kosovel si trasferì a Tomaj nel 1908. La biblioteca locale distingue il luogo di nascita a Sesana, la vecchia scuola di Sežana, la scuola primaria frequentata a Tomaj e la casa familiare di Tomaj 39, dove il poeta morì nel 1926.",
+        "en": "The Kosovel family moved to Tomaj in 1908. The local library distinguishes the birthplace in Sežana, the former school in Sežana, the primary school attended in Tomaj and the family home at Tomaj 39, where the poet died in 1926.",
+        "sl": "Družina Kosovel se je leta 1908 preselila v Tomaj. Krajevna knjižnica ločuje rojstni kraj v Sežani, staro šolo v Sežani, osnovno šolo v Tomaju in družinsko domačijo na naslovu Tomaj 39, kjer je pesnik leta 1926 umrl."
+      },
+      "people": [
+        "srecko-kosovel"
+      ],
+      "study": [
+        "carso-in-pagina",
+        "tomaj"
+      ],
+      "nameSource": {
+        "title": "Concise Gazetteer of Slovenia",
+        "url": "https://www.gov.si/assets/organi-v-sestavi/GURS/Dokumenti/Delovna_telesa/KSZI/Publikacije/Zgosceni_imenik_DPK_1000.pdf#page=36"
+      }
+    },
+    {
+      "place": "Grado",
+      "id": "grado",
+      "note": {
+        "it": "Grado/Gradež è il centro abitato comune. La storia distingue Villa Teresa, legata a Tullio Svettini, da Villa Minerva, legata a Claudio Giraldi; i due edifici non sono la coordinata del paese.",
+        "en": "Grado / Gradež is the shared settlement point. The account distinguishes Villa Teresa, associated with Tullio Svettini, from Villa Minerva, associated with Claudio Giraldi; neither building is the town coordinate.",
+        "sl": "Grado/Gradež je skupna točka naselja. Zgodba ločuje Vilo Teresa, povezano s Tulliem Svettinijem, od Ville Minerva, povezane s Claudiem Giraldijem; nobena stavba ni koordinata kraja."
+      },
+      "people": [
+        "tullio-svettini",
+        "claudio-giraldi"
+      ],
+      "study": [
+        "grado-profughi",
+        "villa-teresa"
+      ],
+      "nameSource": {
+        "title": "Slovenski eksonimi",
+        "url": "https://www.gov.si/assets/organi-v-sestavi/GURS/Dokumenti/Delovna_telesa/KSZI/Publikacije/Slovenski_eksonimi1.pdf#page=108"
+      }
     }
   ]
 }

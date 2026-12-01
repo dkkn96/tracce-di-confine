@@ -1,0 +1,785 @@
+{
+  "id": "carso-in-pagina",
+  "title": {
+    "it": "Il Carso in due libri",
+    "en": "The Karst in two books",
+    "sl": "Kras v dveh knjigah"
+  },
+  "intro": {
+    "it": "Scipio Slataper immagina tre luoghi di nascita. Srečko Kosovel guarda la pioggia sui grappoli e sente i pioppi sotto la collina. Due scrittori cresciuti a poca distanza arrivano al Carso attraverso l’italiano e lo sloveno. Le pagine delle prime edizioni conservano anche la storia di chi fece arrivare quei libri ai lettori.",
+    "en": "Scipio Slataper imagines three birthplaces. Srečko Kosovel sees rain on the grapes and hears the poplars below the hill. Two writers who grew up a short distance apart approach the Karst through Italian and Slovene. Their first editions also preserve the work of the people who brought these books to their readers.",
+    "sl": "Scipio Slataper si zamisli tri rojstne kraje. Srečko Kosovel opazuje grozdje v dežju in posluša topole pod hribom. Pisatelja, ki sta odraščala nedaleč drug od drugega, se Krasu približata v italijanščini in slovenščini. Prvi izdaji pripovedujeta tudi o ljudeh, ki so knjigi pospremili do bralcev."
+  },
+  "openingPages": {
+    "pages": [
+      {
+        "chapter": "trieste",
+        "preview": "assets/slataper-carso-1912-420.webp",
+        "label": {
+          "it": "1912 · Apri il frontespizio",
+          "en": "1912 · Open the title page",
+          "sl": "1912 · Odprite naslovno stran"
+        }
+      },
+      {
+        "chapter": "tomaj",
+        "preview": "assets/kosovel-kraska-jesen-1927-420.webp",
+        "label": {
+          "it": "1927 · Apri la poesia",
+          "en": "1927 · Open the poem",
+          "sl": "1927 · Odprite pesem"
+        }
+      }
+    ],
+    "caption": {
+      "it": "Scipio Slataper, Il mio Carso, Firenze. Srečko Kosovel, Pesmi, Lubiana. Tocca una pagina per leggerla e ingrandirla.",
+      "en": "Scipio Slataper, Il mio Carso, Florence. Srečko Kosovel, Pesmi, Ljubljana. Select a page to read and enlarge it.",
+      "sl": "Scipio Slataper, Il mio Carso, Firence. Srečko Kosovel, Pesmi, Ljubljana. Izberite stran za branje in povečavo."
+    },
+    "shareSrc": "assets/carso-libri-condivisione.jpg",
+    "shareAlt": {
+      "it": "Il frontespizio di Il mio Carso accanto alla pagina con Kraška jesen.",
+      "en": "The title page of Il mio Carso beside the printed poem Kraška jesen.",
+      "sl": "Naslovna stran knjige Il mio Carso ob natisnjeni pesmi Kraška jesen."
+    }
+  },
+  "chapters": [
+    {
+      "id": "trieste",
+      "years": "1912",
+      "placeId": "trieste",
+      "people": [
+        "scipio-slataper"
+      ],
+      "title": {
+        "it": "Dove dice di essere nato il narratore?",
+        "en": "Where does the narrator say he was born?",
+        "sl": "Kje naj bi se rodil pripovedovalec?"
+      },
+      "paragraphs": [
+        {
+          "it": "Per tre volte, all’inizio del libro, il narratore immagina di raccontare la propria nascita. Potrebbe essere nato sul Carso, in un bosco di querce della Croazia o nella pianura morava. A ciascuna possibilità corrisponde un paesaggio. La frase comincia ogni volta con «Vorrei dirvi». Quel condizionale invita il lettore a considerare tutte e tre le origini prima di credere a una sola.",
+          "en": "Three times at the beginning of the book, the narrator imagines telling the story of his birth. He might have been born on the Karst, in a Croatian oak forest or on the Moravian plain. Each possibility opens onto a different landscape. Each starts with the Italian words “Vorrei dirvi”, meaning “I would like to tell you”. The conditional asks the reader to entertain three origins before believing any one of them.",
+          "sl": "Na začetku knjige si pripovedovalec trikrat zamisli, kako bi povedal zgodbo o svojem rojstvu. Lahko bi se rodil na Krasu, v hrastovem gozdu na Hrvaškem ali v moravski ravnini. Vsak začetek odpre drugo pokrajino. Vsi trije se začnejo z italijanskima besedama »Vorrei dirvi«, torej »Rad bi vam povedal«. Pogojnik bralcu pušča odprte vse tri možnosti."
+        },
+        {
+          "it": "A pagina 121, dopo il lutto, torna la pietra del Carso. Tra calcare e ginepro il narratore cerca un’immagine di come si possa continuare a vivere. All’ultima pagina cambia il pronome. A parlare è ormai un «noi» che lega la possibilità di una vita comune al lavoro e all’amore.",
+          "en": "On page 121 the narrator returns to the stone of the Karst after a bereavement. Among limestone and juniper he looks for an image of how life can go on. On the final page the pronoun changes. The voice now speaks as “we” and imagines a life in common through work and love.",
+          "sl": "Na strani 121 se pripovedovalec po izgubi vrne h kraškemu kamnu. Med apnencem in brinjem išče podobo življenja, ki se po žalovanju lahko nadaljuje. Na zadnji strani spremeni zaimek. Zdaj govori v imenu skupnosti in upanje na skupno življenje poveže z delom in ljubeznijo."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Indice: Slataper - Il mio carso, 1912.djvu",
+          "url": "https://it.wikisource.org/wiki/Indice:Slataper_-_Il_mio_carso,_1912.djvu",
+          "by": "OPAL Libri Antichi · Wikisource",
+          "date": "1912",
+          "detail": {
+            "it": "Identifica l’edizione Firenze, La Voce, 1912; indica la fonte OPAL e assegna le parti I, II e III rispettivamente alle pp. 9, 51 e 83. Wikisource segnala le pagine come rilette e controllate.",
+            "en": "Identifies the Florence, La Voce, 1912 edition; names OPAL as the source and places Parts I, II and III on pp. 9, 51 and 83. Wikisource marks the pages as proofread and checked.",
+            "sl": "Navaja izdajo Firence, La Voce, 1912; kot vir označi OPAL in dele I, II in III umešča na strani 9, 51 in 83. Wikisource označuje strani kot pregledane in preverjene."
+          }
+        },
+        {
+          "title": "Pagina: Slataper - Il mio carso, 1912.djvu/2",
+          "url": "https://it.wikisource.org/wiki/Pagina:Slataper_-_Il_mio_carso,_1912.djvu/2",
+          "by": "Scipio Slataper · Libreria della Voce",
+          "date": "1912",
+          "detail": {
+            "it": "Sulla pagina si leggono il nome dello scrittore, il titolo, l’editore, la città e l’anno di pubblicazione.",
+            "en": "The page gives the writer’s name, the title and publisher, and the place and year of publication.",
+            "sl": "Na strani so navedeni pisateljevo ime, naslov, založba ter kraj in leto izida."
+          }
+        },
+        {
+          "title": "Pagina: Slataper - Il mio carso, 1912.djvu/8",
+          "url": "https://it.wikisource.org/wiki/Pagina:Slataper_-_Il_mio_carso,_1912.djvu/8",
+          "by": "Scipio Slataper · Libreria della Voce",
+          "date": "1912",
+          "detail": {
+            "it": "La trascrizione controllata apre con i tre «Vorrei dirvi»; la pagina digitale 8 corrisponde all’inizio della parte I, assegnato dall’indice alla pagina stampata 9.",
+            "en": "The checked transcription opens with the three “I would like to tell you” passages. Digital page 8 is the opening of Part I, which the index assigns to printed p. 9.",
+            "sl": "Pregledani prepis se začne s tremi odlomki «Rad bi vam povedal». Digitalna stran 8 je začetek prvega dela, ki ga kazalo umešča na tiskano stran 9."
+          }
+        },
+        {
+          "title": "Pagina: Slataper - Il mio carso, 1912.djvu/120",
+          "url": "https://it.wikisource.org/wiki/Pagina:Slataper_-_Il_mio_carso,_1912.djvu/120",
+          "by": "Scipio Slataper · Libreria della Voce",
+          "date": "1912",
+          "detail": {
+            "it": "La pagina reca il numero stampato 121 e descrive il Carso come una terra calcarea, aspra, ma capace di vita.",
+            "en": "The scan bears printed page number 121 and describes the Karst as limestone country, harsh yet capable of sustaining life.",
+            "sl": "Sken nosi tiskano številko 121 in Kras opiše kot apnenčasto, trdo pokrajino, v kateri vendarle vznikne življenje."
+          }
+        },
+        {
+          "title": "Pagina: Slataper - Il mio carso, 1912.djvu/123",
+          "url": "https://it.wikisource.org/wiki/Pagina:Slataper_-_Il_mio_carso,_1912.djvu/123",
+          "by": "Scipio Slataper · Libreria della Voce",
+          "date": "1912",
+          "detail": {
+            "it": "La pagina reca il numero stampato 124 e chiude il libro con un appello alla giustizia reciproca, alla fraternità, all’amore e al lavoro.",
+            "en": "The scan bears printed page number 124 and closes the book with an appeal to mutual justice, fraternity, love and work.",
+            "sl": "Sken nosi tiskano številko 124 in sklene knjigo s pozivom k vzajemni pravičnosti, bratstvu, ljubezni in delu."
+          }
+        }
+      ],
+      "facsimile": {
+        "src": "assets/slataper-carso-1912.webp",
+        "width": 767,
+        "height": 1112,
+        "compact": true,
+        "forPeople": [
+          "scipio-slataper"
+        ],
+        "title": {
+          "it": "Il frontespizio del 1912",
+          "en": "The 1912 title page",
+          "sl": "Naslovna stran iz leta 1912"
+        },
+        "sourceLabel": {
+          "it": "Scheda del frontespizio",
+          "en": "Title-page catalogue record",
+          "sl": "Kataložni zapis naslovne strani"
+        },
+        "alt": {
+          "it": "Frontespizio color avorio con il nome Scipio Slataper, il titolo Il mio Carso, l’emblema de La Voce e l’impronta editoriale di Firenze, 1912.",
+          "en": "Ivory title page with Scipio Slataper’s name, the title Il mio Carso, the La Voce emblem and the Florence, 1912 publisher’s imprint.",
+          "sl": "Naslovna stran slonokoščene barve z imenom Scipia Slataperja, naslovom Il mio Carso in znakom založbe La Voce. Spodaj sta zapisana kraj in leto izida, Firence 1912."
+        },
+        "caption": {
+          "it": "Frontespizio della prima edizione di Il mio Carso. Sotto l’emblema della Libreria della Voce si leggono il luogo e l’anno di pubblicazione, Firenze 1912. Esemplare digitalizzato nel progetto OPAL Libri Antichi.",
+          "en": "Title page of the first edition of Il mio Carso. Beneath the Libreria della Voce emblem are the place and year of publication, Florence, 1912. Copy digitised by the OPAL Libri Antichi project.",
+          "sl": "Naslovna stran prve izdaje knjige Il mio Carso. Pod znakom založbe Libreria della Voce sta navedena kraj in leto izida, Firence 1912. Izvod je bil digitaliziran v okviru projekta OPAL Libri Antichi."
+        },
+        "url": "https://commons.wikimedia.org/wiki/File:Slataper_-_Il_mio_carso,_1912_(page_2_crop).jpg",
+        "license": "Public Domain Mark 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "catalogue": {
+          "id": "slataper-frontespizio-1912",
+          "originalTitle": "Scipio Slataper, Il mio Carso (frontespizio)",
+          "title": {
+            "it": "Il frontespizio dell’edizione del 1912",
+            "en": "The 1912 edition’s title page",
+            "sl": "Naslovna stran izdaje iz leta 1912"
+          },
+          "by": "Scipio Slataper · Libreria della Voce",
+          "date": "1912",
+          "topic": "Giornali e libri",
+          "note": {
+            "it": "Sul frontespizio Slataper firma da solo. A Tomadio, nell’altro capitolo, il libro di Kosovel porterà anche i segni del lavoro svolto da un amico dopo la morte del poeta.",
+            "en": "Slataper’s name stands alone on this title page. The chapter on Tomaj traces the part a friend played in bringing Kosovel’s poems into print after the poet’s death.",
+            "sl": "Na naslovni strani je navedeno samo Slataperjevo ime. Poglavje o Tomaju pa pokaže, kako je pri knjižni izdaji Kosovelovih pesmi po pesnikovi smrti sodeloval njegov prijatelj."
+          },
+          "rights": {
+            "it": "Edizione del 1912 nel pubblico dominio; Wikimedia Commons classifica la riproduzione come PD-scan e applica il Public Domain Mark 1.0.",
+            "en": "The 1912 edition is in the public domain; Wikimedia Commons marks the reproduction PD-scan and applies the Public Domain Mark 1.0.",
+            "sl": "Izdaja iz leta 1912 je v javni domeni; Wikimedia Commons reprodukcijo označuje kot PD-scan in uporablja oznako Public Domain Mark 1.0."
+          },
+          "license": "Public Domain Mark 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+        }
+      },
+      "evidence": [
+        {
+          "label": {
+            "it": "Parte prima, p. 9",
+            "en": "Part one, p. 9",
+            "sl": "Prvi del, str. 9"
+          },
+          "value": "Vorrei dirvi",
+          "originalLang": "it"
+        },
+        {
+          "label": {
+            "it": "Ultima pagina, p. 124",
+            "en": "Final page, p. 124",
+            "sl": "Zadnja stran, str. 124"
+          },
+          "value": "Noi vogliamo amare e lavorare.",
+          "originalLang": "it"
+        }
+      ]
+    },
+    {
+      "id": "tomaj",
+      "years": "1926–1927",
+      "placeId": "tomaj",
+      "people": [
+        "srecko-kosovel"
+      ],
+      "title": {
+        "it": "La vigna in Kraška jesen",
+        "en": "The vineyard in Kraška jesen",
+        "sl": "Vinograd v Kraški jeseni"
+      },
+      "paragraphs": [
+        {
+          "it": "Nella prima strofa di Kraška jesen («Autunno carsico») la pioggia fa brillare gli acini. Più lontano il bosco di pini si scurisce. I pioppi sotto la collina entrano nel verso attraverso il loro rumore, con un verbo ripetuto due volte. Nella strofa successiva finalmente compare chi guarda. È un gruppo di persone nella vigna. Bastano otto versi per passare dal colore di un grappolo alla posizione di chi parla.",
+          "en": "In the opening stanza of Kraška jesen (“Karst Autumn”), rain makes the grapes shine. The pine wood darkens in the distance. The poplars below the hill enter the poem through their sound, in a verb the poet repeats. The second stanza at last locates the observers. They are a group in the vineyard. In eight lines Kosovel takes the reader from the colour of the grapes to the position of the people speaking.",
+          "sl": "V prvi kitici Kraške jeseni se jagode v dežju bleščijo, v daljavi pa se temni borov gozd. Topole pod hribom zaslišimo v dvakrat ponovljenem glagolu. Šele v naslednji kitici izvemo, od kod prihaja glas. V vinogradu je več ljudi. V osmih verzih nas Kosovel od barve grozda pripelje do mesta, s katerega opazujejo pokrajino."
+        },
+        {
+          "it": "Gli amici pubblicarono a Lubiana una scelta dei suoi versi nel 1927. La curò Alfonz Gspan. Il recensore Fran Albreht discusse l’ordine delle quattro sezioni e si domandò che cosa ne avrebbe pensato il poeta. In aula si possono affiancare la sua recensione e la pagina 39 del libro. Una parla delle scelte editoriali, l’altra conserva l’ordine delle parole di Kosovel.",
+          "en": "Kosovel’s friends published a selection of his poems in Ljubljana in 1927, edited by Alfonz Gspan. Reviewing the book, Fran Albreht discussed its arrangement in four sections and wondered whether the poet would have chosen the same form. Albreht’s contemporary review can be read beside page 39 of the book. One records a debate about editorial choices. The other preserves the sequence of Kosovel’s words.",
+          "sl": "Leta 1927 so pesnikovi prijatelji v Ljubljani izdali izbor njegovih pesmi, ki ga je uredil Alfonz Gspan. Fran Albreht je v takratni oceni razpravljal o razdelitvi na štiri razdelke in se spraševal, ali bi pesnik knjigi dal takšno obliko. Albrehtovo oceno lahko beremo ob strani 39. V oceni spremljamo razpravo o uredniških odločitvah, na knjižni strani pa zaporedje Kosovelovih besed."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Pesmi · dLib.si",
+          "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-FCE150LV",
+          "by": "Srečko Kosovel · Alfonz Gspan · Narodna in univerzitetna knjižnica",
+          "date": "1927",
+          "detail": {
+            "it": "Scheda del volume: 94 pagine, pubblicato da Odbor za izdajo pesmi, conservato dalla NUK e digitalizzato nel progetto DEDI. Il record indica javna domena. Il PDF completo apre alla pagina digitale 43.",
+            "en": "Volume record: 94 pages, published by Odbor za izdajo pesmi, held by NUK and digitised through the DEDI project. The record marks it javna domena. The full PDF opens at digital page 43.",
+            "sl": "Zapis za knjigo: 94 strani, založnik Odbor za izdajo pesmi, izvor Narodna in univerzitetna knjižnica, digitalizirano v projektu DEDI. Zapis ima oznako javna domena. PDF vodi na digitalno stran 43."
+          }
+        },
+        {
+          "title": "Srečko Kosovel: Pesmi · Ljubljanski zvon",
+          "url": "https://www.dlib.si/stream/URN:NBN:SI:DOC-YV0AN7LT/f1cb9fb8-9288-406f-94c7-2dcb99d11258/PDF#page=2",
+          "by": "Fran Albreht · Ljubljanski zvon",
+          "date": "1927",
+          "detail": {
+            "it": "Recensione pubblicata nel 1927: conferma editore Gspan, struttura in quattro sezioni e contiene il giudizio personale di Albreht sulla forma della raccolta.",
+            "en": "A review published in 1927: it names Gspan as editor, describes four sections and records Albreht’s personal judgment of the collection’s form.",
+            "sl": "Recenzija iz leta 1927: navaja Gspana kot urednika, opisuje štiri razdelke in ohranja Albrehtovo osebno sodbo o obliki zbirke."
+          }
+        },
+        {
+          "title": "Kosovel, Srečko (1904–1926) · Slovenska biografija",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi293661/",
+          "by": "France Koblar · Slovenski biografski leksikon",
+          "date": "1932 · 2013",
+          "detail": {
+            "it": "La voce del lessico biografico spiega che la prima selezione postuma uscì a Lubiana nel 1927, curata da Alfonz Gspan, e che nel 1931 seguì un’edizione riordinata da A. Ocvirk.",
+            "en": "The biographical lexicon says the first posthumous selection appeared in Ljubljana in 1927, edited by Alfonz Gspan, followed by a rearranged edition by A. Ocvirk in 1931.",
+            "sl": "Biografski leksikon navaja, da je prvi posmrtni izbor izšel v Ljubljani leta 1927, uredil ga je Alfonz Gspan, leta 1931 pa je sledila na novo urejena izdaja A. Ocvirka."
+          }
+        },
+        {
+          "title": "Pogoji uporabe gradiva · dLib.si",
+          "url": "https://www.dlib.si/Help.aspx",
+          "by": "Digitalna knjižnica Slovenije – dLib.si",
+          "detail": {
+            "it": "La pagina dLib dice che i materiali marcati javna domena sono riutilizzabili, anche per scopi commerciali; per ogni riproduzione va citata Digitalna knjižnica Slovenije – dLib.si.",
+            "en": "dLib says that material marked javna domena may be reused, including commercially; each reuse must credit Digitalna knjižnica Slovenije – dLib.si.",
+            "sl": "dLib.si navaja, da se gradivo z oznako javna domena lahko ponovno uporabi tudi v komercialne namene; pri vsaki objavi je treba navesti vir Digitalna knjižnica Slovenije – dLib.si."
+          }
+        }
+      ],
+      "facsimile": {
+        "src": "assets/kosovel-kraska-jesen-1927.webp",
+        "width": 2103,
+        "height": 3104,
+        "compact": false,
+        "forPeople": [
+          "srecko-kosovel"
+        ],
+        "title": {
+          "it": "Ingrandisci la pagina",
+          "en": "Open the page at full size",
+          "sl": "Povečaj stran"
+        },
+        "sourceLabel": {
+          "it": "Edizione del 1927 · pagina stampata 39 · PDF p. 43",
+          "en": "1927 edition · printed page 39 · PDF p. 43",
+          "sl": "Izdaja iz leta 1927 · tiskana stran 39 · PDF str. 43"
+        },
+        "alt": {
+          "it": "Pagina ingiallita dell’edizione del 1927, con il titolo Kraška jesen in il numero di pagina 39 stampato in basso.",
+          "en": "A slightly yellowed page from the 1927 edition, headed Kraška jesen, with printed page number 39 at the bottom.",
+          "sl": "Rahlo porumenel list iz izdaje iz leta 1927 z naslovom Kraška jesen in tiskano številko strani 39 na dnu."
+        },
+        "caption": {
+          "it": "Srečko Kosovel, Kraška jesen, in Pesmi, a cura di Alfonz Gspan (Ljubljana: Odbor za izdajo pesmi Srečka Kosovela, 1927), p. 39; pagina digitale 43/104. Originale conservato dalla NUK e digitalizzato nel progetto DEDI. Credito richiesto: Digitalna knjižnica Slovenije – dLib.si.",
+          "en": "Srečko Kosovel, Kraška jesen, in Pesmi, edited by Alfonz Gspan (Ljubljana: Odbor za izdajo pesmi Srečka Kosovela, 1927), p. 39; digital page 43/104. Original held by NUK and digitised through the DEDI project. Required credit: Digitalna knjižnica Slovenije – dLib.si.",
+          "sl": "Srečko Kosovel, Kraška jesen, v zbirki Pesmi, uredil Alfonz Gspan (Ljubljana: Odbor za izdajo pesmi Srečka Kosovela, 1927), str. 39; digitalna stran 43/104. Izvirnik hrani NUK, digitaliziran je bil v projektu DEDI. Obvezna navedba vira: Digitalna knjižnica Slovenije – dLib.si."
+        },
+        "url": "https://www.dlib.si/stream/URN:NBN:SI:DOC-FCE150LV/399fd5bc-6dc2-46f8-a3e0-f7f15926d7d3/PDF#page=43",
+        "license": "Public Domain Mark 1.0",
+        "licenseUrl": "https://www.dlib.si/Rights.aspx?q=PDM",
+        "catalogue": {
+          "id": "kosovel-kraska-jesen-1927-p39",
+          "originalTitle": "Kraška jesen · Srečko Kosovel, Pesmi",
+          "title": {
+            "it": "La pagina di Kraška jesen nella prima selezione postuma",
+            "en": "The Kraška jesen page in the first posthumous selection",
+            "sl": "Stran pesmi Kraška jesen v prvem posmrtnem izboru"
+          },
+          "by": "Srečko Kosovel · Alfonz Gspan · Digitalna knjižnica Slovenije – dLib.si",
+          "date": "1927",
+          "topic": "Giornali e libri",
+          "note": {
+            "it": "La nota dell’indice dice che l’asterisco marca le poesie pubblicate dal poeta. Kraška jesen è senza asterisco. La scheda non fornisce una data di composizione.",
+            "en": "The contents note says that an asterisk marks poems published by the poet. Kraška jesen has no asterisk. The record gives no composition date.",
+            "sl": "Opomba v kazalu pove, da zvezdica označuje pesmi, ki jih je objavil pesnik. Kraška jesen zvezdice nima. Zapis ne navaja datuma nastanka."
+          },
+          "rights": {
+            "it": "Il record dLib reca il marchio javna domena e la pagina ufficiale consente il riuso con credito a Digitalna knjižnica Slovenije – dLib.si. Il colophon cartaceo del 1927 conserva un avviso storico di diritti riservati.",
+            "en": "The dLib record carries the javna domena mark, and the official page allows reuse with credit to Digitalna knjižnica Slovenije – dLib.si. The 1927 printed colophon retains a historical rights-reserved notice.",
+            "sl": "Zapis dLib.si ima oznako javna domena, uradna stran pa dovoljuje ponovno uporabo z navedbo vira Digitalna knjižnica Slovenije – dLib.si. V tiskanem kolofonu iz leta 1927 je še zgodovinska navedba o pridržanih pravicah."
+          },
+          "license": "Public Domain Mark 1.0",
+          "licenseUrl": "https://www.dlib.si/Rights.aspx?q=PDM"
+        }
+      }
+    },
+    {
+      "id": "pesem-s-krasa-manuscript",
+      "years": "19??",
+      "placeId": "tomaj",
+      "people": [
+        "srecko-kosovel"
+      ],
+      "title": {
+        "it": "Un manoscritto e due poesie sui pini",
+        "en": "One manuscript, two poems about pines",
+        "sl": "Rokopis in dve pesmi o borih"
+      },
+      "paragraphs": [
+        {
+          "it": "La Biblioteca nazionale e universitaria slovena conserva Pesem s Krasa («Canto dal Carso») su un foglio manoscritto. Il catalogo lascia aperta la data. Nel visualizzatore si possono confrontare il foglio e la trascrizione in tre quartine. Compare di nuovo il paesaggio dei pini. Anche nella raccolta del 1927 c’è una poesia intitolata Bori («I pini»), a pagina 46. Leggendo l’inizio dei due testi ci si accorge che sono componimenti distinti. Un tema condiviso da solo non basta a stabilire che il manoscritto sia una prima stesura della poesia a stampa.",
+          "en": "The National and University Library of Slovenia holds a manuscript sheet titled Pesem s Krasa (“Song from the Karst”). The catalogue leaves its date open. The viewer lets readers compare the sheet with a transcription in three four-line stanzas. Pine trees appear again. There is also a poem titled Bori (“Pines”) on page 46 of the 1927 collection. Their opening lines make it clear that they are different poems. A common subject alone cannot establish that the manuscript was an early draft of the printed poem.",
+          "sl": "Narodna in univerzitetna knjižnica hrani rokopisni list z naslovom Pesem s Krasa. Leto nastanka v katalogu ni določeno. V spletnem pregledovalniku lahko list primerjamo s prepisom v treh štirivrstičnicah. Tudi tu se pojavi pokrajina z bori. Na strani 46 zbirke iz leta 1927 najdemo še pesem Bori. Že iz prvih vrstic je razvidno, da gre za dve različni pesmi. Zgolj iz skupne teme ne moremo sklepati, da je bil rokopis osnutek za pesem v knjigi."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Pesem s Krasa · Rokopisi Srečka Kosovela",
+          "url": "https://www.dlib.si/details/URN:NBN:SI:IMG-NUENYA4J",
+          "by": "Srečko Kosovel · Narodna in univerzitetna knjižnica",
+          "date": "19??",
+          "detail": {
+            "it": "La scheda dLib descrive un foglio, offre JPEG e trascrizione, indica NUK come istituto conservatore e non riporta alcuna voce nei diritti. Viewer IIIF: https://www.dlib.si/stream/URN:NBN:SI:IMG-NUENYA4J/18775c76-df15-489c-bc0e-8d879779c6db/WEB",
+            "en": "The dLib record describes one page, offers a JPEG and transcription, names NUK as holding institution and leaves the rights field blank. IIIF viewer: https://www.dlib.si/stream/URN:NBN:SI:IMG-NUENYA4J/18775c76-df15-489c-bc0e-8d879779c6db/WEB",
+            "sl": "Zapis dLib.si opisuje en list, ponuja JPEG in prepis, kot izvor navaja NUK, polje za pravice pa je prazno. Pregledovalnik IIIF: https://www.dlib.si/stream/URN:NBN:SI:IMG-NUENYA4J/18775c76-df15-489c-bc0e-8d879779c6db/WEB"
+          }
+        },
+        {
+          "title": "Od rokopisa do besede · dLib.si / NUK",
+          "url": "https://www.dlib.si/static/kosovel/kosovel.html",
+          "by": "Narodna in univerzitetna knjižnica",
+          "date": "2026",
+          "detail": {
+            "it": "NUK descrive il progetto di trascrizione con 101 volontari. I testi corretti sono liberamente accessibili e ricercabili; la pagina non concede una licenza per riutilizzare le scansioni dei manoscritti.",
+            "en": "NUK describes the transcription project with 101 volunteers. Corrected texts are freely accessible and searchable; the page does not grant a licence to reuse manuscript scans.",
+            "sl": "NUK opisuje projekt prepisa, v katerem je sodelovalo 101 prostovoljcev. Popravljena besedila so prosto dostopna in iskalna; stran ne podeljuje licence za ponovno uporabo skenov rokopisov."
+          }
+        },
+        {
+          "title": "Srečko Kosovel, Bori · Pesmi",
+          "url": "https://www.dlib.si/stream/URN:NBN:SI:DOC-FCE150LV/399fd5bc-6dc2-46f8-a3e0-f7f15926d7d3/PDF#page=50",
+          "by": "Srečko Kosovel · Alfonz Gspan",
+          "date": "1927",
+          "detail": {
+            "it": "La pagina stampata 46 del volume è la p. 50 del PDF. Il testo è diverso dal manoscritto Pesem s Krasa; la relazione tra i due non è documentata dalla scheda NUK.",
+            "en": "Printed page 46 of the volume is PDF page 50. Its text differs from the Pesem s Krasa manuscript; the NUK record does not document a relationship between them.",
+            "sl": "Tiskana stran 46 v knjigi je digitalna stran 50. Besedilo se razlikuje od rokopisa Pesem s Krasa; zapis NUK njunega razmerja ne dokumentira."
+          }
+        }
+      ]
+    },
+    {
+      "id": "due-pagine",
+      "placeId": "tomaj",
+      "years": "1912 · 1927",
+      "title": {
+        "it": "Chi è il «noi» nelle due pagine?",
+        "en": "Who are “we” on these two pages?",
+        "sl": "Kdo govori v prvi osebi množine?"
+      },
+      "paragraphs": [
+        {
+          "it": "Alla fine del libro di Slataper il verbo volere apre una prospettiva comune rivolta al futuro. Nella seconda strofa di Kosovel, la prima persona plurale colloca invece chi parla in un posto preciso, la vigna. Gli altri sono altrove. Nei due passi il Carso diventa un luogo dal quale si può parlare insieme a qualcuno. Cambia la risposta alla domanda più semplice, chi è qui con me?",
+          "en": "At the end of Slataper’s book the verb “want” looks towards a shared future. In Kosovel’s second stanza the first-person plural locates the speakers in a particular place, the vineyard. The others are somewhere else. In both passages the Karst is a place from which a voice can speak for more than one person. What changes is the answer to a simple question. Who is here with me?",
+          "sl": "Na koncu Slataperjeve knjige glagol hoteti izraža željo po skupni prihodnosti. V drugi Kosovelovi kitici prva oseba množine govorce postavi v določen prostor, v vinograd. Drugi so drugje. V obeh odlomkih Kras postane kraj, od koder lahko nekdo spregovori v imenu več ljudi. Razlikujeta se odgovora na preprosto vprašanje, kdo je tukaj z menoj."
+        },
+        {
+          "it": "Anche i libri hanno due storie. Slataper vide Il mio Carso uscire a Firenze nel 1912. Il volume di Kosovel uscì a Lubiana nel 1927, un anno dopo la sua morte. Nell’indice il curatore distingue con un asterisco i componimenti che il poeta aveva pubblicato in vita. La voce Kraška jesen è priva di quel segno. È un dettaglio dell’esemplare che una trascrizione isolata della poesia può facilmente perdere.",
+          "en": "The books themselves have different histories. Slataper saw Il mio Carso appear in Florence in 1912. Kosovel’s volume was published in Ljubljana in 1927, the year after his death. In the contents an asterisk marks poems the poet had published during his lifetime. The entry for Kraška jesen has no such mark. That detail of the book is easy to lose when a poem is copied on its own.",
+          "sl": "Različni sta tudi zgodbi obeh knjig. Slataper je leta 1912 dočakal izid knjige Il mio Carso v Firencah. Kosovelove Pesmi so izšle v Ljubljani leta 1927, leto po njegovi smrti. Urednik je v kazalu z zvezdico označil pesmi, ki jih je objavil že pesnik sam. Ob naslovu Kraška jesen zvezdice ni. Pri prepisu posamezne pesmi se takšna podrobnost zlahka izgubi."
+        }
+      ],
+      "evidence": [
+        {
+          "label": {
+            "it": "Slataper, p. 124",
+            "en": "Slataper, p. 124",
+            "sl": "Slataper, str. 124"
+          },
+          "value": "Noi vogliamo amare e lavorare.",
+          "originalLang": "it"
+        },
+        {
+          "label": {
+            "it": "Kosovel, p. 39",
+            "en": "Kosovel, p. 39",
+            "sl": "Kosovel, str. 39"
+          },
+          "value": "mi smo v vinogradu",
+          "originalLang": "sl"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Pagina: Slataper - Il mio carso, 1912.djvu/123",
+          "url": "https://it.wikisource.org/wiki/Pagina:Slataper_-_Il_mio_carso,_1912.djvu/123",
+          "by": "Scipio Slataper · Libreria della Voce",
+          "date": "1912",
+          "detail": {
+            "it": "La pagina reca il numero stampato 124 e chiude il libro con un appello alla giustizia reciproca, alla fraternità, all’amore e al lavoro.",
+            "en": "The scan bears printed page number 124 and closes the book with an appeal to mutual justice, fraternity, love and work.",
+            "sl": "Sken nosi tiskano številko 124 in sklene knjigo s pozivom k vzajemni pravičnosti, bratstvu, ljubezni in delu."
+          }
+        },
+        {
+          "title": "Pesmi · dLib.si",
+          "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-FCE150LV",
+          "by": "Srečko Kosovel · Alfonz Gspan · Narodna in univerzitetna knjižnica",
+          "date": "1927",
+          "detail": {
+            "it": "Scheda del volume: 94 pagine, pubblicato da Odbor za izdajo pesmi, conservato dalla NUK e digitalizzato nel progetto DEDI. Il record indica javna domena. Il PDF completo apre alla pagina digitale 43.",
+            "en": "Volume record: 94 pages, published by Odbor za izdajo pesmi, held by NUK and digitised through the DEDI project. The record marks it javna domena. The full PDF opens at digital page 43.",
+            "sl": "Zapis za knjigo: 94 strani, založnik Odbor za izdajo pesmi, izvor Narodna in univerzitetna knjižnica, digitalizirano v projektu DEDI. Zapis ima oznako javna domena. PDF vodi na digitalno stran 43."
+          }
+        }
+      ],
+      "people": [
+        "scipio-slataper",
+        "srecko-kosovel"
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "scipio-slataper",
+      "name": "Scipio Slataper",
+      "placeId": "trieste",
+      "otherPlaceIds": [
+        "gorizia"
+      ],
+      "era": "grandeGuerra",
+      "when": "1888–1915",
+      "place": {
+        "it": "Trieste e il monte Podgora, presso Gorizia",
+        "en": "Trieste / Trst and Mount Podgora near Gorizia / Gorica",
+        "sl": "Trst in hrib Kalvarija pri Gorici"
+      },
+      "title": {
+        "it": "Scipio Slataper, da una cartolina al suo Carso",
+        "en": "Scipio Slataper, from a postcard to a book about the Karst",
+        "sl": "Scipio Slataper, od razglednice do knjige o Krasu"
+      },
+      "intro": {
+        "it": "Nel 1909 scrisse da Messina che domenica sarebbe tornato a Trieste. Tre anni dopo cominciò un libro immaginando di essere nato in tre paesaggi diversi. Una cartolina conservata alla Biblioteca civica e il volume pubblicato a Firenze permettono di leggere due modi di parlare di casa.",
+        "en": "In a postcard from Messina in 1909 he said he would be back in Trieste on Sunday. Three years later he opened a book by imagining his birth in three different landscapes. The postcard in Trieste’s civic library and the volume printed in Florence offer two ways of writing about home.",
+        "sl": "Leta 1909 je iz Messine pisal, da se v nedeljo vrne v Trst. Tri leta pozneje je knjigo začel s predstavo, da se je rodil v treh različnih pokrajinah. Razglednica, ki jo hrani tržaška mestna knjižnica, in knjiga, izdana v Firencah, odstirata dva načina pisanja o domu."
+      },
+      "headings": [
+        {
+          "it": "Una cartolina da Messina",
+          "en": "A postcard from Messina",
+          "sl": "Razglednica iz Messine"
+        },
+        {
+          "it": "Il libro fiorentino",
+          "en": "A book published in Florence",
+          "sl": "Knjiga iz Firenc"
+        },
+        {
+          "it": "Il fronte vicino a Gorizia",
+          "en": "At the front near Gorizia",
+          "sl": "Na fronti pri Gorici"
+        },
+        {
+          "it": "Ascoltare Slataper in italiano",
+          "en": "Listening to Slataper in Italian",
+          "sl": "Poslušanje Slataperjevega dela v italijanščini"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Scipio Slataper nacque a Trieste nel 1888. Nel gennaio 1909 si trovava a Messina, colpita dal terremoto, come cronista del Resto del Carlino. Il 14 gennaio mandò una cartolina a Maria Spigolotto. In poche parole le dava appuntamento per la domenica a Trieste e le diceva quanto era stanco. Il documento è conservato alla Biblioteca civica Attilio Hortis.",
+          "en": "Scipio Slataper was born in Trieste in 1888. In January 1909 he was reporting for Il Resto del Carlino from Messina after the earthquake. On 14 January he sent Maria Spigolotto a postcard saying he would be back in Trieste on Sunday and telling her how tired he was. The card survives in the Attilio Hortis civic library.",
+          "sl": "Scipio Slataper se je leta 1888 rodil v Trstu. Januarja 1909 je iz Messine, ki jo je prizadel potres, poročal za časopis Il Resto del Carlino. Štirinajstega januarja je Marii Spigolotto poslal razglednico. Napisal ji je, da bo v nedeljo spet v Trstu in da je utrujen. Razglednico hrani tržaška mestna knjižnica Attilio Hortis."
+        },
+        {
+          "it": "Slataper lavorò nella redazione della rivista fiorentina La Voce. Nel 1912 la Libreria della Voce pubblicò Il mio Carso. Chi apre il volume trova un esordio in prima persona e tre possibili luoghi di nascita. Solo tornando all’inizio di ogni frase, a quel «vorrei», si vede quanta distanza il narratore ha lasciato fra sé e l’uomo nato a Trieste.",
+          "en": "Slataper worked on the editorial staff of the Florentine journal La Voce. In 1912 its publishing house brought out Il mio Carso. A reader opening the volume encounters a first-person voice and three possible birthplaces. The repeated conditional, “I would like”, marks the distance the narrator has put between himself and the man born in Trieste.",
+          "sl": "Slataper je delal v uredništvu florentinske revije La Voce. Leta 1912 je njena založba izdala Il mio Carso. Kdor knjigo odpre, naleti na prvoosebno pripoved in tri možne rojstne kraje. Šele ko se vrne k pogojniku na začetku vsake povedi, opazi razdaljo med pripovedovalcem in človekom, rojenim v Trstu."
+        },
+        {
+          "it": "Nella cerchia triestina di Slataper c’erano i fratelli Carlo e Giani Stuparich, Elody Oblath e Biagio Marin. Durante la Prima guerra mondiale scelse di vestire l’uniforme italiana. Morì il 3 dicembre 1915 sul monte Podgora, alle porte di Gorizia. La città natale apparteneva ancora all’Austria-Ungheria.",
+          "en": "In Trieste his circle included the brothers Carlo and Giani Stuparich, Elody Oblath and Biagio Marin. During the First World War he chose to serve in the Italian army. He died on 3 December 1915 on Mount Podgora outside Gorizia. The city where he had been born was still part of Austria-Hungary.",
+          "sl": "V njegovem tržaškem krogu so bili brata Carlo in Giani Stuparich, Elody Oblath in Biagio Marin. Med prvo svetovno vojno se je odločil za italijansko uniformo. Umrl je 3. decembra 1915 na Kalvariji pri Gorici. Njegov rodni Trst je takrat še pripadal Avstro-Ogrski."
+        },
+        {
+          "it": "Il Museo LETS di Trieste rende disponibile la lettura integrale di Davide Rossi in italiano. Le tre parti durano complessivamente tre ore e quarantuno minuti. Chi segue con il testo a fronte può ritrovare nella prima parte le tre formule che aprono il libro.",
+          "en": "Museo LETS in Trieste offers a complete Italian reading by Davide Rossi. The three parts run for three hours and forty-one minutes in all. Readers with the printed text can follow the three opening phrases in the first part.",
+          "sl": "Tržaški muzej LETS ponuja celotno delo v italijanščini v izvedbi Davida Rossija. Trije deli skupaj trajajo tri ure in enainštirideset minut. Ob poslušanju prvega dela lahko v knjigi spremljamo tri začetne povedi."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://lets.trieste.it/scipio-slataper-a-110-anni-da-quel-giorno-sul-podgora/",
+          "https://lets.trieste.it/lets-listen/il-mio-carso/"
+        ],
+        [
+          "https://lets.trieste.it/lets-listen/il-mio-carso/",
+          "https://it.wikisource.org/wiki/Pagina:Slataper_-_Il_mio_carso,_1912.djvu/2",
+          "https://it.wikisource.org/wiki/Pagina:Slataper_-_Il_mio_carso,_1912.djvu/8",
+          "https://it.wikisource.org/wiki/Indice:Slataper_-_Il_mio_carso,_1912.djvu"
+        ],
+        [
+          "https://lets.trieste.it/scipio-slataper-a-110-anni-da-quel-giorno-sul-podgora/",
+          "https://www.comune.gorizia.it/it/vivere-il-comune-265182/eventi-265184/crocevie-deuropa-232107"
+        ],
+        [
+          "https://lets.trieste.it/lets-listen/il-mio-carso/"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Il mio Carso",
+          "url": "https://lets.trieste.it/lets-listen/il-mio-carso/",
+          "by": "Museo LETS · Letteratura Trieste · Comune di Trieste",
+          "detail": {
+            "it": "Scheda istituzionale: 1888–1915; nato a Trieste, morto sul Monte Podgora (GO); lettura di Davide Rossi, in tre parti, durata totale 3h41; edizione citata: Firenze, Libreria della Voce, 1912.",
+            "en": "Institutional profile: 1888–1915; born in Trieste, died on Monte Podgora (GO); Davide Rossi’s reading is in three parts and runs 3h41 in total; edition cited: Florence, Libreria della Voce, 1912.",
+            "sl": "Institucionalna predstavitev: 1888–1915; rojen v Trstu, umrl na Monte Podgori (GO); branje Davida Rossija je razdeljeno na tri dele in traja skupaj 3h41; navedena izdaja: Firence, Libreria della Voce, 1912."
+          }
+        },
+        {
+          "title": "Scipio Slataper. A 110 anni da quel giorno sul Podgora",
+          "url": "https://lets.trieste.it/scipio-slataper-a-110-anni-da-quel-giorno-sul-podgora/",
+          "by": "Museo LETS · Letteratura Trieste · Comune di Trieste",
+          "date": "2025-12-01",
+          "detail": {
+            "it": "Ricordo istituzionale della morte sul Monte Podgora il 3 dicembre 1915 e dei documenti conservati nell’Archivio della Biblioteca Civica Attilio Hortis.",
+            "en": "Institutional memorial account of his death on Monte Podgora on 3 December 1915 and of documents held by the Attilio Hortis Civic Library archive.",
+            "sl": "Institucionalni zapis o njegovi smrti na Monte Podgori 3. decembra 1915 in o dokumentih v arhivu Mestne knjižnice Attilio Hortis."
+          }
+        },
+        {
+          "title": "Indice: Slataper - Il mio carso, 1912.djvu",
+          "url": "https://it.wikisource.org/wiki/Indice:Slataper_-_Il_mio_carso,_1912.djvu",
+          "by": "OPAL Libri Antichi · Wikisource",
+          "date": "1912",
+          "detail": {
+            "it": "Fonte per l’edizione Firenze, La Voce, 1912 e la paginazione delle tre parti; scansione riletta e controllata.",
+            "en": "Source for the Florence, La Voce, 1912 edition and the pagination of its three parts; the scan is marked proofread and checked.",
+            "sl": "Vir za izdajo Firence, La Voce, 1912, in paginacijo treh delov; sken je označen kot pregledan in preverjen."
+          }
+        },
+        {
+          "title": "Pagina: Slataper - Il mio carso, 1912.djvu/2",
+          "url": "https://it.wikisource.org/wiki/Pagina:Slataper_-_Il_mio_carso,_1912.djvu/2",
+          "by": "Scipio Slataper · Libreria della Voce",
+          "date": "1912",
+          "detail": {
+            "it": "Sulla pagina si leggono il nome dello scrittore, il titolo, l’editore, la città e l’anno di pubblicazione.",
+            "en": "The page gives the writer’s name, the title and publisher, and the place and year of publication.",
+            "sl": "Na strani so navedeni pisateljevo ime, naslov, založba ter kraj in leto izida."
+          }
+        },
+        {
+          "title": "Pagina: Slataper - Il mio carso, 1912.djvu/8",
+          "url": "https://it.wikisource.org/wiki/Pagina:Slataper_-_Il_mio_carso,_1912.djvu/8",
+          "by": "Scipio Slataper · Libreria della Voce",
+          "date": "1912",
+          "detail": {
+            "it": "L’incipit in facsimile apre con tre origini immaginate; è l’io narrante e non prova della nascita dell’autore sul Carso.",
+            "en": "The facsimile incipit opens with three imagined origins; it is the narrator’s voice, not evidence that the author was born in the Karst.",
+            "sl": "Faksimilirani začetek predstavi tri zamišljene izvore; to je glas pripovedovalca, ne dokaz, da se je avtor rodil na Krasu."
+          }
+        },
+        {
+          "title": "Crocevie d’Europa · Kalvarija (Podgora)",
+          "url": "https://www.comune.gorizia.it/it/vivere-il-comune-265182/eventi-265184/crocevie-deuropa-232107",
+          "by": "Comune di Gorizia",
+          "detail": {
+            "it": "Il Comune identifica in italiano e sloveno il monte Calvario e ricorda il monumento a Slataper.",
+            "en": "The city’s bilingual entry identifies Mount Calvario / Kalvarija and mentions the monument to Slataper.",
+            "sl": "Dvojezični občinski zapis navaja ime hriba Kalvarija in omenja Slataperjev spomenik."
+          }
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "La cartolina di gennaio",
+          "en": "The January postcard",
+          "sl": "Januarska razglednica"
+        },
+        "body": {
+          "it": "Il museo descrive la cartolina del 14 gennaio 1909 e ne trascrive il breve saluto. La destinataria, il luogo di invio e l’appuntamento per la domenica restituiscono una relazione concreta tra chi scrive e chi aspetta.",
+          "en": "The museum describes the postcard of 14 January 1909 and transcribes its brief greeting. The addressee, the place of writing and the reference to Sunday tell us about the relationship between the writer and the person waiting for him.",
+          "sl": "Muzej opisuje razglednico s 14. januarja 1909 in navaja kratek pozdrav. Ime prejemnice, kraj, od koder je bila poslana, in omemba nedelje pričajo o odnosu med piscem in osebo, ki ga je čakala."
+        },
+        "sourceUrl": "https://lets.trieste.it/scipio-slataper-a-110-anni-da-quel-giorno-sul-podgora/"
+      },
+      "publishedOn": "2026-12-02"
+    },
+    {
+      "id": "srecko-kosovel",
+      "name": "Srečko Kosovel",
+      "placeId": "tomaj",
+      "era": "fascismo",
+      "when": "1904–1926",
+      "place": {
+        "it": "Tomadio e altopiano del Carso",
+        "en": "Tomaj and the Karst",
+        "sl": "Tomaj in Kras"
+      },
+      "title": {
+        "it": "Srečko Kosovel tra Sesana, Tomadio e il Carso",
+        "en": "Srečko Kosovel between Sežana, Tomaj and the Karst",
+        "sl": "Srečko Kosovel med Sežano, Tomajem in Krasom"
+      },
+      "intro": {
+        "it": "La sorella Karmela lo accompagnò a Lubiana per l’esame di ammissione alla scuola secondaria. Quando si ammalò tornò dai genitori a Tomadio. Il primo libro delle sue poesie uscì un anno dopo la sua morte, per iniziativa degli amici.",
+        "en": "His sister Karmela took him to Ljubljana for his secondary-school entrance examination. When he fell ill he returned to his parents in Tomaj. A year after his death his friends published the first book of his poems.",
+        "sl": "Sestra Karmela ga je pospremila v Ljubljano na sprejemni izpit za srednjo šolo. Ko je zbolel, se je vrnil k staršem v Tomaj. Leto po njegovi smrti so prijatelji izdali prvo knjigo njegovih pesmi."
+      },
+      "headings": [
+        {
+          "it": "Un’infanzia tra Sesana e Tomadio",
+          "en": "Childhood between Sežana and Tomaj",
+          "sl": "Otroštvo med Sežano in Tomajem"
+        },
+        {
+          "it": "Dalla scuola ai teatri",
+          "en": "From school to the theatres",
+          "sl": "Od šole do gledališča"
+        },
+        {
+          "it": "L’ultimo ritorno a Tomadio",
+          "en": "His last return to Tomaj",
+          "sl": "Zadnja vrnitev v Tomaj"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Srečko Kosovel nacque a Sesana il 18 marzo 1904. Gli incarichi del padre Anton, maestro, portarono la famiglia da un paese all’altro del Carso. A Tomadio Srečko frequentò la scuola elementare. Nella memoria del paese la vecchia scuola della sua infanzia e la casa dove tornò più tardi sono due luoghi distinti.",
+          "en": "Srečko Kosovel was born in Sežana / Sesana on 18 March 1904. His father Anton’s teaching posts took the family from village to village on the Karst. Srečko attended primary school in Tomaj. The old school of his childhood and the family home he later returned to are two distinct places in the village.",
+          "sl": "Srečko Kosovel se je rodil v Sežani 18. marca 1904. Zaradi učiteljske službe očeta Antona se je družina selila med kraškimi vasmi. Osnovno šolo je Srečko obiskoval v Tomaju. Stara šola iz njegovega otroštva in hiša, kamor se je pozneje vrnil k staršem, sta v vasi dva različna kraja."
+        },
+        {
+          "it": "Nel settembre 1916 Karmela lo accompagnò a Lubiana. Srečko sostenne l’esame d’ammissione alla scuola secondaria a indirizzo scientifico e vi studiò fino al 1922. Dopo la guerra andava anche a Trieste, con il padre o con le sorelle, per assistere a spettacoli e concerti. Le visite triestine e gli anni di scuola a Lubiana raccontano due aspetti della sua formazione.",
+          "en": "In September 1916 Karmela took him to Ljubljana. Srečko sat the entrance examination for the secondary school specialising in sciences and studied there until 1922. After the war he also made trips to Trieste with his father or sisters to see plays and attend concerts. Those visits and his schooling in Ljubljana suggest something of the breadth of his education.",
+          "sl": "Septembra 1916 ga je Karmela pospremila v Ljubljano. Srečko je opravil sprejemni izpit na realki in jo obiskoval do leta 1922. Po vojni je z očetom ali sestrami hodil tudi v Trst na gledališke predstave in koncerte. Ti obiski in leta na ljubljanski realki osvetljujejo različne plati njegove izobrazbe."
+        },
+        {
+          "it": "Nel febbraio 1926 si ammalò a Lubiana. Quando si sentì meglio raggiunse i genitori a Tomadio. Vi morì il 27 maggio, a ventidue anni. La casa di famiglia porta oggi il civico 39 e conserva la memoria degli ultimi giorni del poeta. L’anno seguente i suoi versi raggiunsero lettori che non lo avevano mai incontrato.",
+          "en": "He fell ill in Ljubljana in February 1926 and made his way back to his parents in Tomaj when he felt better. He died there on 27 May, aged twenty-two. The family house, now number 39, preserves the memory of his final days. The following year his poems reached readers who had never met him.",
+          "sl": "Februarja 1926 je zbolel v Ljubljani. Ko se mu je zdravje nekoliko izboljšalo, se je vrnil k staršem v Tomaj. Tam je 27. maja umrl, star dvaindvajset let. Družinska hiša na današnjem naslovu Tomaj 39 ohranja spomin na njegove zadnje dni. Naslednje leto so pesmi prišle tudi do bralcev, ki ga niso nikoli srečali."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Kosovel, Srečko (1904–1926) · Slovenska biografija",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi293661/",
+          "by": "France Koblar · Slovenski biografski leksikon",
+          "date": "1932 · 2013",
+          "detail": {
+            "it": "Voce biografica indipendente: data e luoghi di nascita/morte, scuola primaria a Tomadio, esame alla realka di Lubiana nel 1916, maturità nel 1922 e studi universitari a Lubiana. La voce deriva dal Slovenski biografski leksikon del 1932.",
+            "en": "Independent biographical entry: birth and death dates and places, primary school in Tomaj, entrance exam to the Ljubljana realka in 1916, graduation in 1922 and university studies in Ljubljana. The entry originates in the 1932 Slovenski biografski leksikon.",
+            "sl": "Neodvisna biografska geselska stran navaja rojstvo in smrt, ljudsko šolo v Tomaju, izpit za realko v Ljubljani leta 1916, maturo leta 1922 in univerzitetni študij v Ljubljani. Geslo izvira iz Slovenskega biografskega leksikona iz leta 1932."
+          }
+        },
+        {
+          "title": "Srečko Kosovel · Prostor slovenske literarne kulture",
+          "url": "https://pslk.zrc-sazu.si/sl/literarni-atlas-ljubljane/srecko-kosovel/",
+          "by": "Inštitut za slovensko literaturo in literarne vede · ZRC SAZU",
+          "detail": {
+            "it": "Atlante letterario di ricerca: infanzia a Pliskovica e Tomadio; studi a Lubiana dal 1916 al 1922; Trieste non fu la sua scuola e le visite postbelliche sono descritte senza date puntuali.",
+            "en": "Research literary atlas: childhood in Pliskovica and Tomaj; schooling in Ljubljana from 1916 to 1922; Trieste was not his school location, and post-war visits are described without precise dates.",
+            "sl": "Raziskovalni literarni atlas: otroštvo v Pliskovici in Tomaju; šolanje v Ljubljani med letoma 1916 in 1922; Trst ni bil kraj njegovega šolanja, povojni obiski pa niso natančno datirani."
+          }
+        },
+        {
+          "title": "Kosovelova domačija v Tomaju · Občina Sežana",
+          "url": "https://www.sezana.si/objava/301140",
+          "by": "Občina Sežana",
+          "detail": {
+            "it": "La pagina del Comune identifica la casa di famiglia a Tomadio come il luogo in cui Srečko visse con i suoi e morì il 27 maggio 1926.",
+            "en": "The municipality identifies the family home in Tomaj as the place where Srečko lived with his family and died on 27 May 1926.",
+            "sl": "Občina družinsko domačijo v Tomaju navaja kot kraj, kjer je Srečko živel z družino in 27. maja 1926 umrl."
+          }
+        },
+        {
+          "title": "Kosovel Homestead · Culture.si",
+          "url": "https://culture.gov.si/en/Kosovel_Homestead",
+          "by": {
+            "it": "Ministero della cultura della Repubblica di Slovenia",
+            "en": "Ministry of Culture of the Republic of Slovenia",
+            "sl": "Ministrstvo za kulturo Republike Slovenije"
+          },
+          "date": "2026",
+          "detail": {
+            "it": "La scheda ministeriale dà l’indirizzo Tomaj 39 e afferma che la casa, costruita da Anton nei primi anni Venti, è quella in cui Srečko morì nel 1926.",
+            "en": "The ministry entry gives the address as Tomaj 39 and says that the house, built by Anton in the early 1920s, is where Srečko died in 1926.",
+            "sl": "Ministrska stran navaja naslov Tomaj 39 in pojasnjuje, da je hišo v začetku dvajsetih let zgradil Anton ter da je Srečko tam umrl leta 1926."
+          }
+        },
+        {
+          "title": "Varstvo spomenikov, 35 · entry 331",
+          "url": "https://www.zvkds.si/wp-content/uploads/2024/03/035_1994-95_varstvo_spomenikov.pdf#page=167",
+          "by": "Damjana Fortunat Černilogar · Zavod za varstvo kulturne dediščine Slovenije",
+          "date": "1994–1995",
+          "detail": {
+            "it": "Scheda del patrimonio protetto: casa di Srečko Kosovel, Tomaj 39; riporta la targa commemorativa e conferma che il poeta morì lì il 27 maggio 1926.",
+            "en": "Protected heritage entry: Srečko Kosovel’s house, Tomaj 39; it describes the memorial plaque and confirms that the poet died there on 27 May 1926.",
+            "sl": "Register varovane dediščine: hiša Srečka Kosovela, Tomaj 39; opisuje spominsko ploščo in potrjuje, da je pesnik tam umrl 27. maja 1926."
+          }
+        },
+        {
+          "title": "Pesmi · dLib.si",
+          "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-FCE150LV",
+          "by": "Srečko Kosovel · Alfonz Gspan · Narodna in univerzitetna knjižnica",
+          "date": "1927",
+          "detail": {
+            "it": "Scheda del volume: 94 pagine, pubblicato da Odbor za izdajo pesmi, conservato dalla NUK e digitalizzato nel progetto DEDI. Il record indica javna domena. Il PDF completo apre alla pagina digitale 43.",
+            "en": "Volume record: 94 pages, published by Odbor za izdajo pesmi, held by NUK and digitised through the DEDI project. The record marks it javna domena. The full PDF opens at digital page 43.",
+            "sl": "Zapis za knjigo: 94 strani, založnik Odbor za izdajo pesmi, izvor Narodna in univerzitetna knjižnica, digitalizirano v projektu DEDI. Zapis ima oznako javna domena. PDF vodi na digitalno stran 43."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi293661/",
+          "https://pslk.zrc-sazu.si/sl/literarni-atlas-ljubljane/srecko-kosovel/",
+          "https://www.sezana.si/objava/301140"
+        ],
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi293661/",
+          "https://pslk.zrc-sazu.si/sl/literarni-atlas-ljubljane/srecko-kosovel/"
+        ],
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi293661/",
+          "https://www.sezana.si/objava/301140",
+          "https://culture.gov.si/en/Kosovel_Homestead",
+          "https://www.zvkds.si/wp-content/uploads/2024/03/035_1994-95_varstvo_spomenikov.pdf#page=167",
+          "https://www.dlib.si/details/URN:NBN:SI:DOC-FCE150LV"
+        ]
+      ],
+      "publishedOn": "2026-12-02",
+      "record": {
+        "title": {
+          "it": "L’asterisco nell’indice",
+          "en": "The asterisk in the contents",
+          "sl": "Zvezdica v kazalu"
+        },
+        "body": {
+          "it": "Nel libro del 1927 la nota dell’indice spiega che le poesie già pubblicate dall’autore portano un asterisco. Kraška jesen compare senza quel segno. L’anno della raccolta ci dice quando il testo fu pubblicato in quel volume. La data in cui Kosovel lo compose rimane aperta.",
+          "en": "In the 1927 volume a note in the contents says that an asterisk marks poems already published by the poet. Kraška jesen appears without the mark. The year of the collection tells us when the poem appeared in this book. Its date of composition is still open.",
+          "sl": "Opomba v kazalu knjige iz leta 1927 pojasnjuje, da so z zvezdico označene pesmi, ki jih je objavil že pesnik sam. Ob Kraški jeseni zvezdice ni. Letnica zbirke nam pove, kdaj je pesem izšla v tej knjigi. Kdaj jo je Kosovel napisal, ostaja odprto."
+        },
+        "sourceUrl": "https://www.dlib.si/details/URN:NBN:SI:DOC-FCE150LV"
+      }
+    }
+  ]
+}

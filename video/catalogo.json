@@ -453,6 +453,10 @@
         {
           "label": "Le partenze dall’Istria, da Fiume e dalla Dalmazia",
           "href": "index.html#atlante/esodo"
+        },
+        {
+          "label": "Tullio Svettini, voce delle poesie di Bepi Nider",
+          "href": "persone/tullio-svettini/index.html"
         }
       ],
       "references": [
@@ -470,6 +474,79 @@
         "sl": {
           "title": "Istra in poezija Bepija Niderja",
           "credit": "Pesmi Giuseppeja »Bepija« Niderja bere Tullio Svettini. Grafična podoba: Maria Grazia Ziberna."
+        }
+      }
+    },
+    {
+      "slug": "otto-von-leitgeb-ondate",
+      "id": "0CFTx-hMuO8",
+      "title": "Ondate / Wellenschlag",
+      "date": "2023-04-21",
+      "seconds": 3101,
+      "category": "Teatro e poesia",
+      "place": "Grado",
+      "credit": "Novella di Otto von Leitgeb; traduzione e adattamento di Marina Bressan. Lettura dialogata a cura di Grado Teatro: Addis Brizi della Torre di Valsassina e Tullio Svettini; violino di Enriketa Cefa.",
+      "summary": "Una lettura dialogata, accompagnata dal violino, porta in scena la novella di Otto von Leitgeb ambientata a Grado. Marina Bressan ne ha tradotto e adattato il testo per Grado Teatro.",
+      "context": "La lettura fu registrata alla Sala Dora Bassi di Gorizia il 3 aprile 2023; il video è stato caricato il 21 aprile. La presentazione ANVGD collega la novella alla Grado che nell’Ottocento si affermò come luogo di cura e all’apertura dell’Ospizio marino nel 1873. Nicoletta Pozzar la inquadra come narrazione letteraria, non come documento: non è una testimonianza oculare. Tullio Svettini legge il testo; la sua esperienza di esule in città appartiene alla pagina biografica e allo studio sul dopoguerra, non alla voce della novella.",
+      "related": [
+        {
+          "label": "Tullio Svettini, dall’esodo a Grado",
+          "href": "persone/tullio-svettini/index.html"
+        },
+        {
+          "label": "Villa Teresa e gli esuli a Grado",
+          "href": "studi/grado-profughi/index.html#villa-teresa"
+        }
+      ],
+      "references": [
+        {
+          "label": "ANVGD · resoconto della lettura e contesto di Grado",
+          "url": "https://www.anvgd.it/grado-teatro-e-anvgd-gorizia-hanno-messo-in-scena-le-ondate-di-otto-von-leitgeb/"
+        },
+        {
+          "label": "Nicoletta Pozzar · Leitgeb e la novella nel Litorale",
+          "url": "https://www.nuovainiziativaisontina.it/site/index.php?area=4&formato=scheda&id=358&subarea=1"
+        },
+        {
+          "label": "Österreichische Nationalbibliothek · profilo biografico di Leitgeb",
+          "url": "https://data.onb.ac.at/nlv/nlv_lex/perslex/L/Leitgeb_Otto.htm"
+        },
+        {
+          "label": "Muzeum Historyczne w Lubinie · cartolina del porto di Grado",
+          "url": "https://bibliotekamiedziowa.pl/dlibra/publication/11650/edition/11141"
+        }
+      ],
+      "cover": true,
+      "coverAttribution": {
+        "caption": {
+          "it": "Cartolina «Grado – Porto – Hafen», autore ignoto, 1900–1914. Muzeum Historyczne w Lubinie, Biblioteka Cyfrowa Zagłębia Miedziowego · dominio pubblico.",
+          "en": "“Grado – Porto – Hafen” postcard, creator unknown, 1900–1914. Muzeum Historyczne w Lubinie, Biblioteka Cyfrowa Zagłębia Miedziowego · public domain.",
+          "sl": "Razglednica »Grado – Porto – Hafen«, avtor neznan, 1900–1914. Muzeum Historyczne w Lubinie, Biblioteka Cyfrowa Zagłębia Miedziowego · javna domena."
+        },
+        "sourceUrl": "https://bibliotekamiedziowa.pl/dlibra/publication/11650/edition/11141",
+        "sourceLabel": {
+          "it": "Scheda dell’oggetto",
+          "en": "Object record",
+          "sl": "Zapis o predmetu"
+        },
+        "alt": {
+          "it": "Cartolina colorata del porto di Grado: un battello a vapore con bandiere nel canale e persone sul molo.",
+          "en": "Colour postcard of Grado harbour: a flagged passenger steamer in the canal and people on the quay.",
+          "sl": "Barvna razglednica gradoškega pristanišča: potniški parnik z zastavami v kanalu in ljudje na pomolu."
+        }
+      },
+      "editions": {
+        "en": {
+          "title": "Waves / Wellenschlag",
+          "credit": "Short story by Otto von Leitgeb; translated and adapted by Marina Bressan. Dialogue reading by Grado Teatro with Addis Brizi della Torre di Valsassina and Tullio Svettini; violin by Enriketa Cefa.",
+          "summary": "A dialogue reading with violin brings Otto von Leitgeb’s short story about Grado to the stage. Marina Bressan translated and adapted the text for Grado Teatro.",
+          "context": "The reading was recorded at Sala Dora Bassi in Gorizia on 3 April 2023 and uploaded on 21 April. ANVGD links the novella to Grado’s emergence as a health resort and to the marine hospice opened in 1873. Nicoletta Pozzar places it in the period’s literary writing and notes that it is narrative rather than documentary. This is not eyewitness testimony. Tullio Svettini reads the text here; his experience as an exile in Grado belongs to the linked biography and postwar study, not to the novella’s voice."
+        },
+        "sl": {
+          "title": "Valovi / Wellenschlag",
+          "credit": "Novela Otta von Leitgeba; prevedla in priredila Marina Bressan. Dialogizirano branje društva Grado Teatro: Addis Brizi della Torre di Valsassina in Tullio Svettini; violina Enriketa Cefa.",
+          "summary": "Dialogizirano branje ob spremljavi violine predstavi novelo Otta von Leitgeba o Gradežu. Marina Bressan je besedilo prevedla in priredila za Grado Teatro.",
+          "context": "Branje je bilo posneto v dvorani Sala Dora Bassi v Gorici 3. aprila 2023, na YouTubu pa objavljeno 21. aprila. ANVGD novelo povezuje z razvojem Gradeža kot zdravilišča in z morskim hospicem, ustanovljenim leta 1873. Nicoletta Pozzar jo umešča v takratno književnost in poudarja, da je pripovedna, ne dokumentarna. To ni pričevanje očividca. Tullio Svettini tukaj bere besedilo; njegova izkušnja izgnanstva v Gradežu je predstavljena v povezani biografiji in študiji o povojnem času, ne v glasu novele."
         }
       }
     },

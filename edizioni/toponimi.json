@@ -747,6 +747,35 @@
         "Sebreglie",
         "Šebrelje"
       ]
+    },
+    {
+      "it": "Tomadio",
+      "sl": "Tomaj",
+      "en": "Tomadio / Tomaj",
+      "forms": [
+        "Tomadio",
+        "Tomàdio",
+        "Tomaj"
+      ]
+    },
+    {
+      "it": "Grado",
+      "sl": "Gradež",
+      "en": "Grado / Gradež",
+      "forms": [
+        "Grado",
+        "Gradež"
+      ],
+      "contextOnly": true
+    },
+    {
+      "it": "Sesana",
+      "en": "Sežana / Sesana",
+      "sl": "Sežana",
+      "forms": [
+        "Sesana",
+        "Sežana"
+      ]
     }
   ],
   "protected": [
@@ -801,7 +830,16 @@
     "Isonzo–Soča",
     "Pismo 362 · Aleksandrija–Bilje",
     "Ljubezen v pismih: dopisovanje med Felicito Koglot in Francem Pericem: Aleksandrija–Bilje: 1921–1931",
-    "Mestni muzej Idrija"
+    "Mestni muzej Idrija",
+    "Grado Teatro",
+    "Grado – Porto – Hafen",
+    "Il mio Carso",
+    "Kosovelova knjižnica Sežana",
+    "Občina Sežana",
+    "Sežana · Leto Srečka Kosovela",
+    "Comune di Grado",
+    "Laguna di Grado",
+    "Grado Lagoon"
   ],
   "phrases": {
     "it": {

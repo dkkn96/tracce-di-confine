@@ -134,10 +134,17 @@ function normalizedFilms(data) {
       summary: requiredText(raw?.summary, `${label}.summary`),
       context: requiredText(raw?.context, `${label}.context`),
       cover: raw?.cover ?? false,
+      coverAttribution: raw?.coverAttribution ? {
+        caption: localizedText(raw.coverAttribution.caption, `${label}.coverAttribution.caption`),
+        sourceUrl: webUrl(raw.coverAttribution.sourceUrl, `${label}.coverAttribution.sourceUrl`),
+        sourceLabel: localizedText(raw.coverAttribution.sourceLabel, `${label}.coverAttribution.sourceLabel`),
+        alt: localizedText(raw.coverAttribution.alt, `${label}.coverAttribution.alt`)
+      } : null,
       related: raw?.related ?? [],
       references: raw?.references ?? []
     };
     if (typeof film.cover !== "boolean") throw new Error(`${label}.cover must be a boolean when present`);
+    if (film.coverAttribution && !film.cover) throw new Error(`${label}.coverAttribution requires a cover image`);
     if (!/^[A-Za-z0-9_-]{11}$/.test(film.id)) throw new Error(`${label}.id must be an 11-character YouTube video ID`);
     if (!Number.isSafeInteger(film.seconds) || film.seconds < 0) throw new Error(`${label}.seconds must be a non-negative integer`);
     if (slugs.has(film.slug)) throw new Error(`Duplicate film slug: ${film.slug}`);
@@ -402,7 +409,17 @@ function posterDuration(film) {
 function coverImage(film, { relativeRoot, loading = "lazy", sizes, viewName } = {}) {
   if (!film.cover) return "";
   const stem = `${relativeRoot}assets/locandine/${film.slug}`;
-  return `<img class="film-cover" src="${stem}-896.webp" srcset="${stem}-480.webp 480w, ${stem}-896.webp 896w, ${stem}-1280.webp 1280w" sizes="${sizes}" width="1280" height="720" alt="" loading="${loading}" decoding="async"${loading === "eager" ? " fetchpriority=\"high\"" : ""}${viewName ? ` style="--cover-transition:${viewName}"` : ""}>`;
+  return `<img class="film-cover" src="${stem}-896.webp" srcset="${stem}-480.webp 480w, ${stem}-896.webp 896w, ${stem}-1280.webp 1280w" sizes="${sizes}" width="1280" height="720" alt="${escapeHtml(film.coverAttribution?.alt.it || "")}" loading="${loading}" decoding="async"${loading === "eager" ? " fetchpriority=\"high\"" : ""}${viewName ? ` style="--cover-transition:${viewName}"` : ""}>`;
+}
+
+function posterAttribution(film, className = "poster-credit") {
+  if (!film.coverAttribution) return "";
+  const { caption, sourceLabel, sourceUrl } = film.coverAttribution;
+  return `<p class="${className}">${escapeHtml(caption.it)} · <a href="${escapeHtml(sourceUrl)}">${escapeHtml(sourceLabel.it)}<span aria-hidden="true"> ↗</span></a></p>`;
+}
+
+function coverCredit(film, className = "poster-credit") {
+  return posterAttribution(film, className) || (film.cover ? `<p class="${className}">Illustrazione editoriale generata con IA.</p>` : "");
 }
 
 function thumbnail(film, { page = "catalog", loading = "lazy" } = {}) {
@@ -423,6 +440,7 @@ function originalLink(film) {
 function card(film) {
   return `<article class="film-card" data-film-card data-category="${escapeHtml(film.category)}">
     <a class="film-card-main" href="${film.slug}/index.html">${thumbnail(film)}<div class="film-card-copy"><h3>${escapeHtml(film.title)}</h3><p>${escapeHtml(film.summary)}</p>${filmMetadata(film, { showDuration: false })}</div></a>
+    ${posterAttribution(film)}
     ${originalLink(film)}
   </article>`;
 }
@@ -447,7 +465,7 @@ function catalogHero(intro, featured) {
   </a>` : "";
   return `<header class="video-hero${featured ? " video-hero-featured" : ""}">
     <h1 id="video-hero-title"><span>Videoteca del confine orientale</span></h1>
-    ${featured ? `<div class="video-hero-art">${featureLink}${featured.cover ? `<p class="video-art-credit">Illustrazione editoriale generata con IA.</p>` : ""}</div>` : ""}
+    ${featured ? `<div class="video-hero-art">${featureLink}${coverCredit(featured, "video-art-credit")}</div>` : ""}
     <div class="video-hero-copy"><p class="video-lead">${intro}</p>
       <nav class="video-shortcuts" aria-label="Indice della videoteca"><a href="#catalogo">Catalogo</a><a href="#percorsi-di-visione">Percorsi di visione</a><a href="#passaggi">Indice dei passaggi</a></nav>
     </div>
@@ -468,7 +486,7 @@ function catalogDocument() {
   const intro = `Le voci di chi ha vissuto l’esodo e la prigionia, le letture di un diario istriano e i filmati sulla vita nei villaggi dei profughi. Una selezione dal <a href="${escapeHtml(channel.url)}">canale ${escapeHtml(channel.name)}</a>.`;
   const featured = films.find(film => film.slug === "erminia-dionis") || films[0] || null;
   const socialImage = featured?.cover ? new URL(`assets/locandine/${featured.slug}-social.jpg`, siteUrl).href : "";
-  const convegno = films.length ? `<section class="catalog-related-resource" aria-labelledby="convegno-heading"><p class="resource-origin">Un altro canale · CDM Arcipelago Adriatico</p><h2 id="convegno-heading">Il convegno su Vergarolla, in tre sessioni</h2><p>Il Centro di Documentazione Multimediale ha pubblicato le tre parti del convegno ANVGD sulla strage di Vergarolla. Le sessioni sono raccolte nel dossier e non fanno parte dei ${films.length} filmati della videoteca.</p><a href="../dossier/vergarolla/index.html#convegno-anvgd">Apri le tre sessioni del convegno nel dossier</a></section>` : "";
+  const convegno = films.length ? `<section class="catalog-related-resource" aria-labelledby="convegno-heading"><p class="resource-origin">Un altro canale · CDM Arcipelago Adriatico</p><h2 id="convegno-heading">Il convegno su Vergarolla, in tre sessioni</h2><p>Il Centro di Documentazione Multimediale ha pubblicato le tre parti del convegno ANVGD sulla strage di Vergarolla. Il dossier raccoglie le registrazioni delle tre sessioni.</p><a href="../dossier/vergarolla/index.html#convegno-anvgd">Apri le tre sessioni del convegno nel dossier</a></section>` : "";
   return `<!doctype html>
 <html lang="it">
 <head>
@@ -524,7 +542,7 @@ function articleDocument(film) {
     <article>
       <header class="film-opening"><h1>${escapeHtml(film.title)}</h1><p class="film-lead">${escapeHtml(film.summary)}</p>${filmMetadata(film)}<p class="film-credit">Crediti: ${escapeHtml(film.credit)}</p></header>
       <div class="film-playback">
-        <section class="film-viewing" aria-labelledby="film-viewing-heading"><h2 id="film-viewing-heading">Guarda il filmato</h2><div class="film-player-frame" data-player-frame>${thumbnail(film, { page: "article", loading: "eager" })}<button class="player-start" type="button" data-youtube-player data-video-id="${film.id}" data-video-duration="${film.seconds}" data-title="${escapeHtml(playerTitle)}" hidden>Riproduci qui il filmato</button></div><p class="player-note">Il player si carica solo quando scegli di riprodurre il filmato. <a data-watch-original href="${watchUrl}">Guarda il video originale su YouTube</a>. ${film.cover ? "Illustrazione editoriale generata con IA." : ""}</p></section>
+        <section class="film-viewing" aria-labelledby="film-viewing-heading"><h2 id="film-viewing-heading">Guarda il filmato</h2><div class="film-player-frame" data-player-frame>${thumbnail(film, { page: "article", loading: "eager" })}<button class="player-start" type="button" data-youtube-player data-video-id="${film.id}" data-video-duration="${film.seconds}" data-title="${escapeHtml(playerTitle)}" hidden>Riproduci qui il filmato</button></div><p class="player-note">Il player si carica solo quando scegli di riprodurre il filmato. <a data-watch-original href="${watchUrl}">Guarda il video originale su YouTube</a>.</p>${film.coverAttribution ? posterAttribution(film) : film.cover ? `<p class="player-note">Illustrazione editoriale generata con IA.</p>` : ""}</section>
         ${articleChapters(film)}
       </div>
       ${articlePathwayStops(film)}
@@ -550,7 +568,7 @@ const routeIndex = new Map();
 for (const film of films) {
   for (const relation of film.related) {
     const entries = routeIndex.get(relation.href) || [];
-    if (!entries.some(entry => entry.slug === film.slug)) entries.push({ slug: film.slug, title: film.title, cover: film.cover });
+    if (!entries.some(entry => entry.slug === film.slug)) entries.push({ slug: film.slug, title: film.title, cover: film.cover, coverAttribution: film.coverAttribution });
     routeIndex.set(relation.href, entries);
   }
 }

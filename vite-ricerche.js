@@ -1,6 +1,48 @@
 "use strict";
 // Generated from edizioni/ricerche by .redazione/build-research.py.
 const researchConnections = {
+  "luoghi/grado": [
+    {
+      "href": "studi/grado-profughi/index.html#villa-teresa",
+      "title": "Gli aquiloni dietro Villa Teresa"
+    },
+    {
+      "href": "studi/grado-profughi/index.html#villa-minerva",
+      "title": "Due sedie a Villa Minerva"
+    },
+    {
+      "href": "studi/grado-profughi/index.html#il-limite-di-144",
+      "title": "Che cosa misurava il numero 144"
+    },
+    {
+      "href": "studi/grado-profughi/index.html#le-carte-del-comune",
+      "title": "Affitti e poderi nelle carte del Comune"
+    },
+    {
+      "href": "studi/grado-profughi/index.html#voci-in-scena",
+      "title": "La voce di Tullio, vent’anni di distanza"
+    },
+    {
+      "href": "studi/nomi/index.html#grado",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/tullio-svettini": [
+    {
+      "href": "studi/grado-profughi/index.html#villa-teresa",
+      "title": "Gli aquiloni dietro Villa Teresa"
+    },
+    {
+      "href": "studi/grado-profughi/index.html#voci-in-scena",
+      "title": "La voce di Tullio, vent’anni di distanza"
+    }
+  ],
+  "vite/claudio-giraldi": [
+    {
+      "href": "studi/grado-profughi/index.html#villa-minerva",
+      "title": "Due sedie a Villa Minerva"
+    }
+  ],
   "luoghi/gorizia": [
     {
       "href": "studi/campagnuzza/index.html#confine-e-casa",
@@ -213,6 +255,10 @@ const researchConnections = {
       "title": "Da Smirne a Trieste con un permesso per un solo viaggio"
     },
     {
+      "href": "studi/carso-in-pagina/index.html#trieste",
+      "title": "Dove dice di essere nato il narratore?"
+    },
+    {
       "href": "studi/scuole/index.html#lingue-impero",
       "title": "Una promessa di uguaglianza, scuole molto diverse"
     },
@@ -269,6 +315,10 @@ const researchConnections = {
       "title": "Le vetrine sul Corso, l’albergo sul retro"
     },
     {
+      "href": "studi/corso-9/index.html#dietro-le-vetrine",
+      "title": "Dietro le vetrine, una pianta del 1928"
+    },
+    {
       "href": "studi/corso-9/index.html#due-annuari",
       "title": "Due registri per lo stesso civico"
     },
@@ -303,6 +353,18 @@ const researchConnections = {
     {
       "href": "studi/voci-istriane/index.html#fogli-di-famiglia",
       "title": "Chi scrive quando la storia la racconta il padre?"
+    },
+    {
+      "href": "studi/fiume-1813/index.html#il-dispaccio",
+      "title": "Il nome che manca nel dispaccio"
+    },
+    {
+      "href": "studi/fiume-1813/index.html#richieste-e-riconoscimento",
+      "title": "Le richieste e il riconoscimento della città"
+    },
+    {
+      "href": "studi/fiume-1813/index.html#stampa-e-memoria",
+      "title": "Dalla prima cronaca alla leggenda del museo"
     },
     {
       "href": "studi/persecuzioni/index.html#fiume-liste-lavoro",
@@ -483,6 +545,48 @@ const researchConnections = {
       "title": "Due sposi in via St. Andrea"
     }
   ],
+  "vite/scipio-slataper": [
+    {
+      "href": "studi/carso-in-pagina/index.html#trieste",
+      "title": "Dove dice di essere nato il narratore?"
+    },
+    {
+      "href": "studi/carso-in-pagina/index.html#due-pagine",
+      "title": "Chi è il «noi» nelle due pagine?"
+    }
+  ],
+  "luoghi/tomaj": [
+    {
+      "href": "studi/carso-in-pagina/index.html#tomaj",
+      "title": "La vigna in Kraška jesen"
+    },
+    {
+      "href": "studi/carso-in-pagina/index.html#pesem-s-krasa-manuscript",
+      "title": "Un manoscritto e due poesie sui pini"
+    },
+    {
+      "href": "studi/carso-in-pagina/index.html#due-pagine",
+      "title": "Chi è il «noi» nelle due pagine?"
+    },
+    {
+      "href": "studi/nomi/index.html#tomaj",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/srecko-kosovel": [
+    {
+      "href": "studi/carso-in-pagina/index.html#tomaj",
+      "title": "La vigna in Kraška jesen"
+    },
+    {
+      "href": "studi/carso-in-pagina/index.html#pesem-s-krasa-manuscript",
+      "title": "Un manoscritto e due poesie sui pini"
+    },
+    {
+      "href": "studi/carso-in-pagina/index.html#due-pagine",
+      "title": "Chi è il «noi» nelle due pagine?"
+    }
+  ],
   "vite/mario-abram": [
     {
       "href": "studi/radio-capodistria/index.html#inizio-delle-trasmissioni",
@@ -575,6 +679,20 @@ const researchConnections = {
     {
       "href": "studi/voci-istriane/index.html#due-voci-per-un-racconto",
       "title": "Una capra scomparsa e una cornamusa"
+    }
+  ],
+  "vite/karolina-belinic": [
+    {
+      "href": "studi/fiume-1813/index.html#il-dispaccio",
+      "title": "Il nome che manca nel dispaccio"
+    },
+    {
+      "href": "studi/fiume-1813/index.html#richieste-e-riconoscimento",
+      "title": "Le richieste e il riconoscimento della città"
+    },
+    {
+      "href": "studi/fiume-1813/index.html#stampa-e-memoria",
+      "title": "Dalla prima cronaca alla leggenda del museo"
     }
   ],
   "vite/rita-rosani": [
@@ -895,6 +1013,15 @@ const researchPlaceNames = {
   "el-shatt": [
     "El Shatt",
     "الشط"
+  ],
+  "tomaj": [
+    "Tomadio",
+    "Tomàdio",
+    "Tomaj"
+  ],
+  "grado": [
+    "Grado",
+    "Gradež"
   ]
 };
 const researchStoryPlaceNames = {
@@ -915,9 +1042,29 @@ const researchStoryPlaceNames = {
   "sebreglie": "Sebreglie",
   "valmazzinghi": "Valmazzinghi",
   "verbosca": "Verbosca",
-  "vines": "Vines"
+  "vines": "Vines",
+  "tomaj": "Tomadio",
+  "grado": "Grado"
 };
 const researchDocuments = [
+  {
+    "id": "grado-porto-hafen",
+    "title": "Una cartolina del porto di Grado",
+    "date": "1900–1914",
+    "plates": [
+      "studio-grado-profughi"
+    ],
+    "sourceId": "ricerca-c3046acda48bad",
+    "topic": "Ritratti e luoghi",
+    "note": "La doppia scritta «Porto – Hafen» si rivolgeva ai lettori italiani e tedeschi che frequentavano la località balneare prima della Prima guerra mondiale.",
+    "related": [
+      {
+        "href": "studi/grado-profughi/index.html",
+        "label": "Grado, le stanze dei profughi"
+      }
+    ],
+    "rightsNote": "Il museo registra la cartolina come opera di pubblico dominio. La veduta è riprodotta dal recto della scansione. Per le anteprime è stato usato un ritaglio."
+  },
   {
     "id": "glavicich-arena-1988",
     "title": "Un annuncio fra Gorizia e New York",
@@ -989,6 +1136,24 @@ const researchDocuments = [
       }
     ],
     "rightsNote": "Annuncio del 1909 riprodotto da Branko Metzger-Šober in Peristil 53 (2010), p. 80. La rivista indica la licenza CC BY."
+  },
+  {
+    "id": "fiume-corso-pianta-1928",
+    "title": "Pianta d’adattamento della casa Rauschel, 1928",
+    "date": "1928",
+    "plates": [
+      "studio-corso-9-dietro-le-vetrine"
+    ],
+    "sourceId": "ricerca-e9e68390141f23",
+    "topic": "Architettura",
+    "note": "Ritaglio del disegno riprodotto a p. 84. L’articolo collega il progetto all’adattamento del pianterreno dell’Hotel Royal e cita la pratica DARI alla nota 38, p. 87. Non prova l’uso commerciale o la proprietà dopo il 1945.",
+    "related": [
+      {
+        "href": "studi/corso-9/index.html#dietro-le-vetrine",
+        "label": "Dietro le vetrine, una pianta del 1928"
+      }
+    ],
+    "rightsNote": "Riproduzione ritagliata da Branko Metzger-Šober, Peristil 53 (2010), p. 84. La pagina ufficiale della rivista indica la licenza CC BY."
   },
   {
     "id": "corso-fiume-pianta-1900",
@@ -1063,6 +1228,42 @@ const researchDocuments = [
     "rightsNote": "Library of Congress, LC-DIG-ppmsc-09355. La scheda indica che non sono note restrizioni alla pubblicazione."
   },
   {
+    "id": "slataper-frontespizio-1912",
+    "title": "Il frontespizio dell’edizione del 1912",
+    "date": "1912",
+    "plates": [
+      "studio-carso-in-pagina-trieste"
+    ],
+    "sourceId": "ricerca-c8eb1a120fe50e",
+    "topic": "Giornali e libri",
+    "note": "Sul frontespizio Slataper firma da solo. A Tomadio, nell’altro capitolo, il libro di Kosovel porterà anche i segni del lavoro svolto da un amico dopo la morte del poeta.",
+    "related": [
+      {
+        "href": "studi/carso-in-pagina/index.html#trieste",
+        "label": "Dove dice di essere nato il narratore?"
+      }
+    ],
+    "rightsNote": "Edizione del 1912 nel pubblico dominio; Wikimedia Commons classifica la riproduzione come PD-scan e applica il Public Domain Mark 1.0."
+  },
+  {
+    "id": "kosovel-kraska-jesen-1927-p39",
+    "title": "La pagina di Kraška jesen nella prima selezione postuma",
+    "date": "1927",
+    "plates": [
+      "studio-carso-in-pagina-tomaj"
+    ],
+    "sourceId": "ricerca-9e64897c5e31c1",
+    "topic": "Giornali e libri",
+    "note": "La nota dell’indice dice che l’asterisco marca le poesie pubblicate dal poeta. Kraška jesen è senza asterisco. La scheda non fornisce una data di composizione.",
+    "related": [
+      {
+        "href": "studi/carso-in-pagina/index.html#tomaj",
+        "label": "La vigna in Kraška jesen"
+      }
+    ],
+    "rightsNote": "Il record dLib reca il marchio javna domena e la pagina ufficiale consente il riuso con credito a Digitalna knjižnica Slovenije – dLib.si. Il colophon cartaceo del 1927 conserva un avviso storico di diritti riservati."
+  },
+  {
     "id": "calindaru-1905",
     "title": "Il calendario di Susgnevizza, 1905",
     "date": "1905",
@@ -1079,6 +1280,24 @@ const researchDocuments = [
       }
     ],
     "rightsNote": "Frontespizio del 1905 in pubblico dominio. La pagina digitale è stata convertita in WebP, senza tagli."
+  },
+  {
+    "id": "fiume-marshall-dispaccio",
+    "title": "La data in testa al dispaccio di Fremantle",
+    "date": "1835",
+    "plates": [
+      "studio-fiume-1813-il-dispaccio"
+    ],
+    "sourceId": "ricerca-b211253900c93b",
+    "topic": "Giornali e libri",
+    "note": "La data del rapporto e l’anno in cui John Marshall ne pubblicò questa copia sono stampati in due luoghi diversi del libro.",
+    "related": [
+      {
+        "href": "studi/fiume-1813/index.html#il-dispaccio",
+        "label": "Il nome che manca nel dispaccio"
+      }
+    ],
+    "rightsNote": "Wikimedia Commons classifica il volume e la sua riproduzione meccanica come opere di pubblico dominio. La pagina proviene dalla digitalizzazione CIHM presente in Internet Archive."
   },
   {
     "id": "LC-DIG-fsa-8d38046 · LCCN 2017870127",
@@ -1155,6 +1374,95 @@ const researchDocuments = [
 ];
 (() => {
   const bibliography = {
+  "ricerca-ed92b386838d9a": {
+    "title": "Duemila gli esuli istriani che si rifugiarono a Grado",
+    "url": "https://www.ilpiccolo.it/cronaca/duemila-gli-esuli-istriani-che-si-rifugiarono-a-grado-sc1lu3ib",
+    "by": "Il Piccolo",
+    "date": "",
+    "origin": "Il repertorio geografico sloveno registra Gradež come nome di Grado. La carta indica il centro dell’abitato. Nei loro racconti Tullio Svettini e Claudio Giraldi ricordano due edifici distinti, rispettivamente Villa Teresa e Villa Minerva.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-5a480de6a72ad2": {
+    "title": "I Centri Raccolta Profughi di Grado (GO) 1947–1958",
+    "url": "https://www.anvgd.it/i-centri-raccolta-profughi-di-grado-go-1947-1958/",
+    "by": "Elio Varutti · ANVGD",
+    "date": "2024-03-28",
+    "origin": "Claudio Giraldi fu intervistato per telefono il 24 marzo 2024 e per posta elettronica il 27. I passi su Villa Teresa citano invece l’intervista di Antonio Boemo a Tullio Svettini del 2014.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2e20903dbba00b": {
+    "title": "Istrian Refugees from Pola",
+    "url": "https://www.anvgd.it/wp-content/uploads/2024/04/crp-grado-national-archives.jpg",
+    "by": "J. Kitson-Harris · Allied Military Government",
+    "date": "1947-02-07",
+    "origin": "Dattiloscritto in inglese. I tre paragrafi fissano il limite, prescrivono un controllo quotidiano e indicano dove trasferire chi eventualmente lo superi. La riproduzione pubblicata dall’ANVGD reca la firma dell’ufficiale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-3bff4e6310980f": {
+    "title": "Archivio storico comunale di Grado · Categorie amministrative 1950–1961",
+    "url": "https://sa-fvg.cultura.gov.it/fileadmin/inventari/archivi_comunali/Comune_di_Grado._Categorie_amministrative__1950-1961___Cooperativa_archivisti_paleografi__2012_.pdf#page=7",
+    "by": "Cooperativa degli Archivisti e Paleografi di Trieste",
+    "date": "2012",
+    "origin": "Pagina 7. Nella busta 18 del 1953, categoria XIV, è descritto il fascicolo sugli affitti dal dicembre 1947 all’agosto 1948.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-0291b8bcf97012": {
+    "title": "Archivio storico comunale di Grado · Categorie amministrative 1950–1961",
+    "url": "https://sa-fvg.cultura.gov.it/fileadmin/inventari/archivi_comunali/Comune_di_Grado._Categorie_amministrative__1950-1961___Cooperativa_archivisti_paleografi__2012_.pdf#page=12",
+    "by": "Cooperativa degli Archivisti e Paleografi di Trieste",
+    "date": "2012",
+    "origin": "Pagina 12. Busta 43, categoria XII, anno 1958. La voce sui poderi di Fossalon riguarda persone uscite dai centri di raccolta.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-633e3c90a8635e": {
+    "title": "Tullio Svettini · Notiziario Bibliografico 43",
+    "url": "https://www.poligrafo.it/sites/default/files/notiziario_bibliografico/NB43.PDF#page=48",
+    "by": "Tullio Svettini · Giunta regionale del Veneto",
+    "date": "2003-09",
+    "origin": "L’intervento firmato da Svettini racconta quali registrazioni e libretti lasciò alla segreteria del congresso. Ricorda i canti di Rovigno e gli spettacoli in piazza a Grado.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f228ba68aa7811": {
+    "title": "Grado Teatro e ANVGD Gorizia hanno messo in scena le «Ondate» di Otto von Leitgeb",
+    "url": "https://www.anvgd.it/grado-teatro-e-anvgd-gorizia-hanno-messo-in-scena-le-ondate-di-otto-von-leitgeb/",
+    "by": "ANVGD Gorizia",
+    "date": "2023",
+    "origin": "Il resoconto indica gli interpreti, la traduttrice del racconto tedesco, la sala e la data della lettura.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4151f0ec3abed9": {
+    "title": "Alla scoperta del Giorno del Ricordo · Gennaio / marzo 2023",
+    "url": "https://www.anvgd.it/wp-content/uploads/2023/02/anvgd-gorizia-giorno-del-ricordo-2023.pdf#page=3",
+    "by": "ANVGD Gorizia",
+    "date": "2023",
+    "origin": "Nella terza pagina del programma gli organizzatori annunciano la lettura del 3 aprile alle ore 18 nella sala Dora Bassi, in via Garibaldi 7 a Gorizia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-64e629b85da41f": {
+    "title": "Teatro incontro premia Tullio Svettini, attore e dirigente dell’ANVGD Gorizia",
+    "url": "https://www.anvgd.it/teatro-incontro-premia-tullio-svettini-attore-e-dirigente-dellanvgd-gorizia/",
+    "by": "ANVGD",
+    "date": "2025-01-09",
+    "origin": "Il profilo redatto in occasione del premio indica l’anno e il luogo di nascita di Svettini e le associazioni in cui ha lavorato.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b4bf634a437df5": {
+    "title": "Giorno del Ricordo. La precisazione del Comune di Milano",
+    "url": "https://www.comune.milano.it/w/giorno-del-ricordo.-la-precisazione-del-comune-di-milano",
+    "by": "Comune di Milano",
+    "date": "2024-02-09",
+    "origin": "Nel comunicato del 9 febbraio il Comune identifica Giraldi come presidente del comitato milanese dell’ANVGD e referente delle associazioni nella preparazione della cerimonia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c3046acda48bad": {
+    "title": "Grado – Porto – Hafen",
+    "url": "https://bibliotekamiedziowa.pl/dlibra/publication/11650/edition/11141",
+    "by": "Autore ignoto · digitalizzazione del Muzeum Historyczne w Lubinie",
+    "date": "1900–1914",
+    "origin": "Il porto di Grado in una cartolina datata dal museo fra il 1900 e il 1914, alcuni decenni prima dell’arrivo delle famiglie Svettini e Giraldi. Collezione Andrzej Samek, Muzeum Historyczne w Lubinie. Autore ignoto.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
   "ricerca-8dcaa2fd3f9ea6": {
     "title": "Trattato di pace fra l’Italia e le Potenze Alleate e Associate (1947), art. 3, punto (vi)",
     "url": "https://www.gazzettaufficiale.it/eli/gu/1947/12/24/295/so/000/sg/pdf#page=43",
@@ -1963,7 +2271,7 @@ const researchDocuments = [
     "url": "https://www.muzej-rijeka.hr/online-arhiva/ambrosini/ostvarenja-1902-1912.html",
     "by": "Muzej grada Rijeke",
     "date": "1902–1912",
-    "origin": "La mostra del Museo civico identifica casa Rauschel al numero 9. Spiega come l’architetto usò le travi in ferro per aprire ampie vetrine su due livelli.",
+    "origin": "La scheda del museo identifica casa Rauschel con il civico 9; insieme al testo dell’articolo, permette di riferire il progetto del 1928 al medesimo edificio del Corso.",
     "link": "Apri la fonte"
   },
   "ricerca-32501388abc332": {
@@ -1972,6 +2280,22 @@ const researchDocuments = [
     "by": "Grad Rijeka",
     "date": "2019",
     "origin": "Resoconto della visita guidata da Theodor de Canziani. Distingue l’ingresso del negozio sul Corso da quello dell’albergo sul lato sud e nomina Umberto e Demetrio Papetti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e9e68390141f23": {
+    "title": "Secesijska arhitektura Emilija Ambrosinija na riječkom Korzu",
+    "url": "https://hrcak.srce.hr/file/293823#page=10",
+    "by": "Branko Metzger-Šober · Peristil 53",
+    "date": "2010",
+    "origin": "A p. 84 riproduce i dettagli del disegno di adattamento datato 12. 11. 1928; alle pp. 84–85 il testo lo riferisce alla casa Rauschel/Hotel Royal e al progetto chiesto da Francesco Rauschel. A p. 87, nota 37 cita il progetto dell’ascensore del 1907 (JU-51, kut. 151, 58/2/1907), mentre la nota 38 cita la pratica del 1928 (JU-51, kut. 170, 41/2/1928). È una riproduzione e una segnatura riportata dall’articolo, non una consultazione autonoma del fascicolo originale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-309db61eab7bc7": {
+    "title": "Tehnički uredi grada Rijeke",
+    "url": "https://www.riarhiv.hr/fondovi.html#57",
+    "by": "Državni arhiv u Rijeci",
+    "date": "1776–1949",
+    "origin": "La scheda ufficiale identifica il fondo con HR-DARI-57 e riporta JU-051/JU-51 come segnature alternative; conferma il nome attuale da usare per individuare il fondo citato nelle note dell’articolo.",
     "link": "Apri la fonte"
   },
   "ricerca-abc99162cbcda5": {
@@ -1996,6 +2320,22 @@ const researchDocuments = [
     "by": "Grad Rijeka",
     "date": "",
     "origin": "La cronologia del Comune ricostruisce la fine dell’occupazione tedesca il 3 maggio 1945 e il passaggio della città alla Jugoslavia con il trattato del 1947.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-511e4fe03f32e0": {
+    "title": "Gradsko poduzeće Uprava zgrada Rijeka",
+    "url": "https://www.riarhiv.hr/fondovi.html#738",
+    "by": "Državni arhiv u Rijeci",
+    "date": "1947–1954",
+    "origin": "La scheda del fondo HR-DARI-738 riporta la denominazione ufficiale e gli anni di copertura; la descrizione individua dossier di immobili e atti di gestione, confisca o nazionalizzazione. Non indica un fascicolo nominativo Papetti o Corso 9.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ade1ba031d1b87": {
+    "title": "Javno upravljanje stambenim zgradama u gradivu Državnog arhiva u Rijeci (1926. — 1964.)",
+    "url": "https://z-a-d.net/arhol/javno-upravljanje-stambenim-zgradama-u-gradivu-drzavnog-arhiva-u-rijeci-1926-1964/",
+    "by": "Zorica Manojlović · Vjesnik Državnog arhiva u Rijeci 47–48",
+    "date": "2006–2007",
+    "origin": "Alle pp. 25–58 descrive HR-DARI-738: 1.700 dossier immobiliari in 66 scatole, perlopiù registrati sotto il precedente proprietario. Possono contenere consegne alla gestione, decisioni di confisca o nazionalizzazione, dati catastali, inquilini e locazioni; non nomina Papetti o il Corso 9.",
     "link": "Apri la fonte"
   },
   "ricerca-0ff461831dd0ff": {
@@ -2898,6 +3238,175 @@ const researchDocuments = [
     "origin": "Fiume, il molo, circa 1890–1900. Library of Congress, Prints and Photographs Division, Photochrom Prints, LC-DIG-ppmsc-09355. La biblioteca dichiara che non le sono note restrizioni alla pubblicazione.",
     "link": "Apri la fonte"
   },
+  "ricerca-172df079a42e4e": {
+    "title": "Indice: Slataper - Il mio carso, 1912.djvu",
+    "url": "https://it.wikisource.org/wiki/Indice:Slataper_-_Il_mio_carso,_1912.djvu",
+    "by": "OPAL Libri Antichi · Wikisource",
+    "date": "1912",
+    "origin": "Fonte per l’edizione Firenze, La Voce, 1912 e la paginazione delle tre parti; scansione riletta e controllata.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ec6528a18611e5": {
+    "title": "Pagina: Slataper - Il mio carso, 1912.djvu/2",
+    "url": "https://it.wikisource.org/wiki/Pagina:Slataper_-_Il_mio_carso,_1912.djvu/2",
+    "by": "Scipio Slataper · Libreria della Voce",
+    "date": "1912",
+    "origin": "Sulla pagina si leggono il nome dello scrittore, il titolo, l’editore, la città e l’anno di pubblicazione.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-aa092b77a86478": {
+    "title": "Pagina: Slataper - Il mio carso, 1912.djvu/8",
+    "url": "https://it.wikisource.org/wiki/Pagina:Slataper_-_Il_mio_carso,_1912.djvu/8",
+    "by": "Scipio Slataper · Libreria della Voce",
+    "date": "1912",
+    "origin": "L’incipit in facsimile apre con tre origini immaginate; è l’io narrante e non prova della nascita dell’autore sul Carso.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-fa28a9e8d8820f": {
+    "title": "Pagina: Slataper - Il mio carso, 1912.djvu/120",
+    "url": "https://it.wikisource.org/wiki/Pagina:Slataper_-_Il_mio_carso,_1912.djvu/120",
+    "by": "Scipio Slataper · Libreria della Voce",
+    "date": "1912",
+    "origin": "La pagina reca il numero stampato 121 e descrive il Carso come una terra calcarea, aspra, ma capace di vita.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e1f791c7cdf638": {
+    "title": "Pagina: Slataper - Il mio carso, 1912.djvu/123",
+    "url": "https://it.wikisource.org/wiki/Pagina:Slataper_-_Il_mio_carso,_1912.djvu/123",
+    "by": "Scipio Slataper · Libreria della Voce",
+    "date": "1912",
+    "origin": "La pagina reca il numero stampato 124 e chiude il libro con un appello alla giustizia reciproca, alla fraternità, all’amore e al lavoro.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a068cf5caec7c1": {
+    "title": "Pesmi · dLib.si",
+    "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-FCE150LV",
+    "by": "Srečko Kosovel · Alfonz Gspan · Narodna in univerzitetna knjižnica",
+    "date": "1927",
+    "origin": "Scheda del volume: 94 pagine, pubblicato da Odbor za izdajo pesmi, conservato dalla NUK e digitalizzato nel progetto DEDI. Il record indica javna domena. Il PDF completo apre alla pagina digitale 43.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-d934cd7a6948cc": {
+    "title": "Srečko Kosovel: Pesmi · Ljubljanski zvon",
+    "url": "https://www.dlib.si/stream/URN:NBN:SI:DOC-YV0AN7LT/f1cb9fb8-9288-406f-94c7-2dcb99d11258/PDF#page=2",
+    "by": "Fran Albreht · Ljubljanski zvon",
+    "date": "1927",
+    "origin": "Recensione pubblicata nel 1927: conferma editore Gspan, struttura in quattro sezioni e contiene il giudizio personale di Albreht sulla forma della raccolta.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a96857de153588": {
+    "title": "Kosovel, Srečko (1904–1926) · Slovenska biografija",
+    "url": "https://www.slovenska-biografija.si/oseba/sbi293661/",
+    "by": "France Koblar · Slovenski biografski leksikon",
+    "date": "1932 · 2013",
+    "origin": "Voce biografica indipendente: data e luoghi di nascita/morte, scuola primaria a Tomadio, esame alla realka di Lubiana nel 1916, maturità nel 1922 e studi universitari a Lubiana. La voce deriva dal Slovenski biografski leksikon del 1932.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-418f55db0feb69": {
+    "title": "Pogoji uporabe gradiva · dLib.si",
+    "url": "https://www.dlib.si/Help.aspx",
+    "by": "Digitalna knjižnica Slovenije – dLib.si",
+    "date": "",
+    "origin": "La pagina dLib dice che i materiali marcati javna domena sono riutilizzabili, anche per scopi commerciali; per ogni riproduzione va citata Digitalna knjižnica Slovenije – dLib.si.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-8e8fc06e6c59e5": {
+    "title": "Pesem s Krasa · Rokopisi Srečka Kosovela",
+    "url": "https://www.dlib.si/details/URN:NBN:SI:IMG-NUENYA4J",
+    "by": "Srečko Kosovel · Narodna in univerzitetna knjižnica",
+    "date": "19??",
+    "origin": "La scheda dLib descrive un foglio, offre JPEG e trascrizione, indica NUK come istituto conservatore e non riporta alcuna voce nei diritti. Viewer IIIF: https://www.dlib.si/stream/URN:NBN:SI:IMG-NUENYA4J/18775c76-df15-489c-bc0e-8d879779c6db/WEB",
+    "link": "Apri la fonte"
+  },
+  "ricerca-28b16aa56131a6": {
+    "title": "Od rokopisa do besede · dLib.si / NUK",
+    "url": "https://www.dlib.si/static/kosovel/kosovel.html",
+    "by": "Narodna in univerzitetna knjižnica",
+    "date": "2026",
+    "origin": "NUK descrive il progetto di trascrizione con 101 volontari. I testi corretti sono liberamente accessibili e ricercabili; la pagina non concede una licenza per riutilizzare le scansioni dei manoscritti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-fef434fdcebad0": {
+    "title": "Srečko Kosovel, Bori · Pesmi",
+    "url": "https://www.dlib.si/stream/URN:NBN:SI:DOC-FCE150LV/399fd5bc-6dc2-46f8-a3e0-f7f15926d7d3/PDF#page=50",
+    "by": "Srečko Kosovel · Alfonz Gspan",
+    "date": "1927",
+    "origin": "La pagina stampata 46 del volume è la p. 50 del PDF. Il testo è diverso dal manoscritto Pesem s Krasa; la relazione tra i due non è documentata dalla scheda NUK.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b6f0b32b807661": {
+    "title": "Il mio Carso",
+    "url": "https://lets.trieste.it/lets-listen/il-mio-carso/",
+    "by": "Museo LETS · Letteratura Trieste · Comune di Trieste",
+    "date": "",
+    "origin": "Scheda istituzionale: 1888–1915; nato a Trieste, morto sul Monte Podgora (GO); lettura di Davide Rossi, in tre parti, durata totale 3h41; edizione citata: Firenze, Libreria della Voce, 1912.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ff66399ac3c63b": {
+    "title": "Scipio Slataper. A 110 anni da quel giorno sul Podgora",
+    "url": "https://lets.trieste.it/scipio-slataper-a-110-anni-da-quel-giorno-sul-podgora/",
+    "by": "Museo LETS · Letteratura Trieste · Comune di Trieste",
+    "date": "2025-12-01",
+    "origin": "Ricordo istituzionale della morte sul Monte Podgora il 3 dicembre 1915 e dei documenti conservati nell’Archivio della Biblioteca Civica Attilio Hortis.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-62a0e51918b32e": {
+    "title": "Crocevie d’Europa · Kalvarija (Podgora)",
+    "url": "https://www.comune.gorizia.it/it/vivere-il-comune-265182/eventi-265184/crocevie-deuropa-232107",
+    "by": "Comune di Gorizia",
+    "date": "",
+    "origin": "Il Comune identifica in italiano e sloveno il monte Calvario e ricorda il monumento a Slataper.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f5186a857622ee": {
+    "title": "Srečko Kosovel · Prostor slovenske literarne kulture",
+    "url": "https://pslk.zrc-sazu.si/sl/literarni-atlas-ljubljane/srecko-kosovel/",
+    "by": "Inštitut za slovensko literaturo in literarne vede · ZRC SAZU",
+    "date": "",
+    "origin": "Atlante letterario di ricerca: infanzia a Pliskovica e Tomadio; studi a Lubiana dal 1916 al 1922; Trieste non fu la sua scuola e le visite postbelliche sono descritte senza date puntuali.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2f464837a88c6d": {
+    "title": "Kosovelova domačija v Tomaju",
+    "url": "https://www.sezana.si/objava/301140",
+    "by": "Občina Sežana",
+    "date": "",
+    "origin": "Tomadio e Tomàdio sono le forme italiane del nome del paese. La carta ne indica il centro. Srečko Kosovel nacque a Sesana, dove la vecchia scuola ospita oggi una sala a lui dedicata. La casa della famiglia in cui il poeta morì nel 1926 si trova a Tomadio, al civico 39.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f577191be6c537": {
+    "title": "Kosovel Homestead · Culture.si",
+    "url": "https://culture.gov.si/en/Kosovel_Homestead",
+    "by": "Ministero della cultura della Repubblica di Slovenia",
+    "date": "2026",
+    "origin": "La scheda ministeriale dà l’indirizzo Tomaj 39 e afferma che la casa, costruita da Anton nei primi anni Venti, è quella in cui Srečko morì nel 1926.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-bd56a27389dd8e": {
+    "title": "Varstvo spomenikov, 35 · entry 331",
+    "url": "https://www.zvkds.si/wp-content/uploads/2024/03/035_1994-95_varstvo_spomenikov.pdf#page=167",
+    "by": "Damjana Fortunat Černilogar · Zavod za varstvo kulturne dediščine Slovenije",
+    "date": "1994–1995",
+    "origin": "Scheda del patrimonio protetto: casa di Srečko Kosovel, Tomaj 39; riporta la targa commemorativa e conferma che il poeta morì lì il 27 maggio 1926.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c8eb1a120fe50e": {
+    "title": "Scipio Slataper, Il mio Carso (frontespizio)",
+    "url": "https://commons.wikimedia.org/wiki/File:Slataper_-_Il_mio_carso,_1912_(page_2_crop).jpg",
+    "by": "Scipio Slataper · Libreria della Voce",
+    "date": "1912",
+    "origin": "Frontespizio della prima edizione di Il mio Carso. Sotto l’emblema della Libreria della Voce si leggono il luogo e l’anno di pubblicazione, Firenze 1912. Esemplare digitalizzato nel progetto OPAL Libri Antichi.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9e64897c5e31c1": {
+    "title": "Kraška jesen · Srečko Kosovel, Pesmi",
+    "url": "https://www.dlib.si/stream/URN:NBN:SI:DOC-FCE150LV/399fd5bc-6dc2-46f8-a3e0-f7f15926d7d3/PDF#page=43",
+    "by": "Srečko Kosovel · Alfonz Gspan · Digitalna knjižnica Slovenije – dLib.si",
+    "date": "1927",
+    "origin": "Srečko Kosovel, Kraška jesen, in Pesmi, a cura di Alfonz Gspan (Ljubljana: Odbor za izdajo pesmi Srečka Kosovela, 1927), p. 39; pagina digitale 43/104. Originale conservato dalla NUK e digitalizzato nel progetto DEDI. Credito richiesto: Digitalna knjižnica Slovenije – dLib.si.",
+    "link": "Apri la fonte"
+  },
   "ricerca-1d27649258ac4d": {
     "title": "Radio Koper in Radio Capodistria praznujeta 75 let",
     "url": "https://img.rtvslo.si/_files/2024/12/13/26_544489238385656082_kricac-01-24.pdf#page=4",
@@ -3226,6 +3735,62 @@ const researchDocuments = [
     "by": "Gradska knjižnica i čitaonica Pula",
     "date": "2011",
     "origin": "Il calendario della biblioteca registra la nascita a Susgnevizza e la morte a Pola.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b211253900c93b": {
+    "title": "Royal Naval Biography · Addenda to Flag-Officers, p. 422",
+    "url": "https://en.wikisource.org/wiki/Page:Royal_Naval_Biography_Marshall_v4p2.djvu/447",
+    "by": "Thomas F. Fremantle · John Marshall",
+    "date": "1813 · 1835",
+    "origin": "Pagina digitale 447, pagina a stampa 422, voce su Sir Charles Rowley. Marshall la presenta come copia di un dispaccio ufficiale. La scansione del volume è libera; il manoscritto originale è distinto da questa trascrizione.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-653b49c512410b": {
+    "title": "The London Gazette, 16888, p. 858",
+    "url": "https://www.thegazette.co.uk/London/issue/16888/page/858",
+    "by": "Thomas F. Fremantle · The London Gazette",
+    "date": "1814-04-23",
+    "origin": "Il fascicolo 16888 fu pubblicato il 23 aprile 1814. La lettera di Fremantle, datata al largo di Trieste 16 febbraio 1814, elenca Fiume e Porto Ré fra le località prese dallo squadrone e registra 67 cannoni, 90 navi, 500 armi e depositi militari. È un riepilogo retrospettivo, non il dispaccio dettagliato del 6 luglio 1813.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a8e0270abb2550": {
+    "title": "Pisanje povijesti i pisanje književnosti. Dva riječka književnika",
+    "url": "https://hrcak.srce.hr/file/100767#page=30",
+    "by": "Vjekoslava Jurdana",
+    "date": "2010",
+    "origin": "La nota 101 di Jurdana (2010) identifica i due atti. Il collegamento porta all’articolo che cita la segnatura, non a una scansione archivistica.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-dc213969780190": {
+    "title": "Karolina Riječka – primjer mogućeg city branda kao rodnog stereotipa u kontekstu identitetskih vrijednosti postmodernog i kapitalističkog društva",
+    "url": "https://hrcak.srce.hr/file/225730#page=18",
+    "by": "Hana Lencović · Problemi sjevernog Jadrana 14",
+    "date": "2015",
+    "origin": "Distingue la leggenda dalle fonti archivistiche, riferisce la copia autenticata conservata al DAR e cita la traslitterazione e traduzione di Zakošek, p. 147. La copia d’archivio è del 1929; non va confusa con il riconoscimento del 1829.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1ae07da0338819": {
+    "title": "L’eco del litorale ungarico: Jeka talijanska primorja ugarskoga – prve moderne riječke novine",
+    "url": "https://ojs.srce.hr/index.php/fluminensia/article/download/24253/12737",
+    "by": "Irvin Lukežić · Fluminensia 14",
+    "date": "2002",
+    "origin": "A p. 17 Lukežić identifica l’articolo di Brugetti nel n. 87 di Eco del Litorale Ungarico (1844) come prima narrazione estesa; la nota 64 registra le ristampe successive.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-df3e5817d1fab0": {
+    "title": "BELINIĆ, Karolina",
+    "url": "https://hbl.lzmk.hr/clanak/belinic-karolina",
+    "by": "Mladen Švab · Hrvatski biografski leksikon",
+    "date": "1983 · 2021",
+    "origin": "Voce biografica che riassume il tentativo di ottenere riconoscimento nel 1817 e quello municipale del 1829; cita la ristampa del 1855 con la grafia Girolamo Burghetti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-5246d83a411ee5": {
+    "title": "Karolina Riječka – od legende do istine",
+    "url": "https://ppmhp.hr/karolina-rijecka-od-legende-do-istine/",
+    "by": "Pomorski i povijesni muzej Hrvatskog primorja Rijeka",
+    "date": "2024-03-07",
+    "origin": "La pagina definisce esplicitamente la vicenda leggenda. La didascalia del ritratto la identifica come opera di autore ignoto del secondo decennio del XIX secolo e rimanda al record digitale 22092; la scheda del record e i diritti specifici dell’immagine sono da verificare.",
     "link": "Apri la fonte"
   },
   "ricerca-bbc0bde15fa419": {
@@ -4062,6 +4627,78 @@ const researchDocuments = [
     "origin": "Lo studio localizza il cimitero di El Shatt.",
     "link": "Apri la fonte"
   },
+  "ricerca-b0cbae5725d777": {
+    "title": "Tomaj · GeoNames record 3189024",
+    "url": "https://www.geonames.org/3189024/tomaj.html",
+    "by": "geonames.org",
+    "date": "",
+    "origin": "Registra Tomaj come luogo abitato e riporta il punto 45.75583 N, 13.85306 E usato per il centro dell’abitato.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-425e08bd05b6ba": {
+    "title": "Concise Gazetteer of Slovenia",
+    "url": "https://www.gov.si/assets/organi-v-sestavi/GURS/Dokumenti/Delovna_telesa/KSZI/Publikacije/Zgosceni_imenik_DPK_1000.pdf#page=36",
+    "by": "Geodetska uprava Republike Slovenije",
+    "date": "",
+    "origin": "Il repertorio governativo registra Tomaj come abitato e ne colloca il punto sulla carta nazionale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-855de9f45a9ab7": {
+    "title": "Kosovelova domačija Tomaj",
+    "url": "https://www.kosovelova.si/enote/kosovelova-domacija-tomaj/",
+    "by": "Kosovelova knjižnica Sežana",
+    "date": "",
+    "origin": "Tomadio e Tomàdio sono le forme italiane del nome del paese. La carta ne indica il centro. Srečko Kosovel nacque a Sesana, dove la vecchia scuola ospita oggi una sala a lui dedicata. La casa della famiglia in cui il poeta morì nel 1926 si trova a Tomadio, al civico 39.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-807af94a633fc5": {
+    "title": "Srečko Kosovel (1904–1926)",
+    "url": "https://www.kosovelova.si/srecko-kosovel-1904-1926/",
+    "by": "Kosovelova knjižnica Sežana",
+    "date": "",
+    "origin": "Tomadio e Tomàdio sono le forme italiane del nome del paese. La carta ne indica il centro. Srečko Kosovel nacque a Sesana, dove la vecchia scuola ospita oggi una sala a lui dedicata. La casa della famiglia in cui il poeta morì nel 1926 si trova a Tomadio, al civico 39.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e73c68e3d373ac": {
+    "title": "Sežana · Leto Srečka Kosovela",
+    "url": "https://www.muzej-nz.si/leto-srecka-kosovela/sezana/",
+    "by": "Muzej novejše in sodobne zgodovine Slovenije",
+    "date": "",
+    "origin": "Tomadio e Tomàdio sono le forme italiane del nome del paese. La carta ne indica il centro. Srečko Kosovel nacque a Sesana, dove la vecchia scuola ospita oggi una sala a lui dedicata. La casa della famiglia in cui il poeta morì nel 1926 si trova a Tomadio, al civico 39.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-bd2b679653e0a8": {
+    "title": "Slovenski eksonimi",
+    "url": "https://www.gov.si/assets/organi-v-sestavi/GURS/Dokumenti/Delovna_telesa/KSZI/Publikacije/Slovenski_eksonimi1.pdf#page=108",
+    "by": "Geodetska uprava Republike Slovenije · Komisija za standardizacijo zemljepisnih imen",
+    "date": "",
+    "origin": "Il repertorio governativo registra Gradež come esonimo sloveno di Grado, centro abitato in Italia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-8f3715f1990f4f": {
+    "title": "Grado · GeoNames record 3175960",
+    "url": "https://www.geonames.org/3175960/grado.html",
+    "by": "geonames.org",
+    "date": "",
+    "origin": "Repertoria Grado come sede municipale e riporta il punto 45.67774 N, 13.40323 E usato per il centro abitato.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4dfa47e962a3ee": {
+    "title": "Comune di Grado · Rapporto ambientale definitivo del PRGC",
+    "url": "https://www.comune.grado.go.it/media/files/031009/attachment/R.A._definitivo_mod_2020_prgc_3LWYND6.pdf#page=25",
+    "by": "Comune di Grado",
+    "date": "",
+    "origin": "Il repertorio geografico sloveno registra Gradež come nome di Grado. La carta indica il centro dell’abitato. Nei loro racconti Tullio Svettini e Claudio Giraldi ricordano due edifici distinti, rispettivamente Villa Teresa e Villa Minerva.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-46c30387d35ac9": {
+    "title": "Comune di Grado. Categorie amministrative, 1950–1961",
+    "url": "https://sa-fvg.cultura.gov.it/fileadmin/inventari/archivi_comunali/Comune_di_Grado._Categorie_amministrative__1950-1961___Cooperativa_archivisti_paleografi__2012_.pdf",
+    "by": "Archivio di Stato di Gorizia · Cooperativa archivisti paleografi",
+    "date": "2012",
+    "origin": "Il repertorio geografico sloveno registra Gradež come nome di Grado. La carta indica il centro dell’abitato. Nei loro racconti Tullio Svettini e Claudio Giraldi ricordano due edifici distinti, rispettivamente Villa Teresa e Villa Minerva.",
+    "link": "Apri la fonte"
+  },
   "ricerca-7ecd9bd25cd91f": {
     "title": "Emigrazione italiana verso l’Austria (1870–1914): Trieste come luogo di destinazione e di accoglienza",
     "url": "https://sa-fvg.cultura.gov.it/fileadmin/materiali/DORSI_Pierpaolo__Emigrazione_italiana_verso_l_Austria_1870-1914.pdf#page=8",
@@ -4200,6 +4837,117 @@ const researchDocuments = [
   }
 };
   const additions = {
+  "tullio-svettini": {
+    "name": "Tullio Svettini",
+    "placeId": "grado",
+    "otherPlaceIds": [
+      "gorizia"
+    ],
+    "eraId": "esodo",
+    "years": "1949 · 2003 · 2023",
+    "place": "Rovigno, Grado e Gorizia",
+    "headline": "Tullio Svettini, gli aquiloni e le voci di Grado",
+    "teaser": "Un bambino di Rovigno arrivò a Grado nel 1949. Divenuto attore, riportò in piazza le canzoni dell’isola. La sua voce si può ancora ascoltare in una lettura dell’ANVGD di Gorizia.",
+    "sections": [
+      {
+        "title": "La stanza dei cinque",
+        "text": "Tullio nacque nel 1941 a Rovigno. Nel 1949 la sua famiglia raggiunse Grado passando per Udine. Con il fratello Claudio, la nonna Emilia e i genitori Mario ed Eufemia si stabilì a Villa Teresa. Quando parlò con il giornalista Antonio Boemo fece i loro nomi uno per uno. Erano cinque persone a dividersi una stanza presa in affitto.",
+        "refs": [
+          "ricerca-64e629b85da41f",
+          "ricerca-ed92b386838d9a"
+        ]
+      },
+      {
+        "title": "Il campo dietro la villa",
+        "text": "Nel suo ricordo i campi dietro l’ultimo edificio di Grado erano il posto dove far volare gli aquiloni costruiti dai ragazzi. Per tenerli insieme bastava farina impastata con acqua. Quando nel 1954 la famiglia si trasferì in Colmata, anche il nuovo quartiere era a ridosso della palude. Lo sguardo di un bambino consente di ritrovare quel paesaggio ai margini della località balneare.",
+        "refs": [
+          "ricerca-ed92b386838d9a"
+        ]
+      },
+      {
+        "title": "I dischi consegnati al congresso",
+        "text": "Nel 2003, da direttore artistico di Grado Teatro, Svettini scrisse che ritrovava qualcosa della sua città natale ogni volta che ascoltava certi canti rovignesi. Al congresso sul canto popolare portò CD di Grado e Rovigno, un libretto di canti mariani e musiche composte su versi di Biagio Marin. Chiese che le voci degli anziani venissero registrate finché si potevano ancora ascoltare.",
+        "refs": [
+          "ricerca-633e3c90a8635e"
+        ]
+      },
+      {
+        "title": "Una voce in scena a Gorizia",
+        "text": "Il 3 aprile 2023 lesse a Gorizia Ondate, insieme ad Addis Brizi della Torre di Valsassina. Marina Bressan aveva tradotto e adattato per la scena la novella di Otto von Leitgeb. Nel filmato si può ascoltare come le voci dei due lettori e il violino di Enriketa Cefa si alternano nel raccontare un’altra epoca della città.",
+        "refs": [
+          "ricerca-f228ba68aa7811",
+          "ricerca-4151f0ec3abed9"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "Le canzoni che volle conservare",
+      "body": "Nell’ultima parte del suo intervento del 2003 Tullio elenca ciò che ha portato con sé. Per il lettore i CD, i canti a stampa e le poesie musicate sono tre tracce diverse del repertorio che circolava tra le due sponde.",
+      "refs": [
+        "ricerca-633e3c90a8635e"
+      ]
+    },
+    "shareImage": {
+      "src": "assets/grado-porto-condivisione.jpg",
+      "alt": "Una cartolina del porto di Grado"
+    },
+    "plateId": "studio-grado-profughi"
+  },
+  "claudio-giraldi": {
+    "name": "Claudio Giraldi",
+    "placeId": "grado",
+    "otherPlaceIds": [],
+    "eraId": "esodo",
+    "years": "1948–1958 · 2024",
+    "place": "Fasana, Grado e Abbiategrasso",
+    "headline": "Claudio Giraldi e la stanza di Villa Minerva",
+    "teaser": "Claudio passò dieci anni in una camera a Grado. Propose a suo padre di scrivere o registrare i ricordi della famiglia. Nel 2024 fu il figlio a raccontare la propria esperienza.",
+    "sections": [
+      {
+        "title": "Un viaggio in treno",
+        "text": "Claudio nacque a Fasana nel 1947. L’anno seguente Claudio e i suoi familiari arrivarono in treno al centro di smistamento di Udine. Nel suo racconto l’attesa durò circa un mese. Furono mandati a Villa Minerva, a Grado. Il padre Mario li raggiunse più tardi. I nonni materni presero un’altra strada. Dopo il centro di Bari andarono a vivere in Brasile.",
+        "refs": [
+          "ricerca-5a480de6a72ad2"
+        ]
+      },
+      {
+        "title": "Dove dormiva la famiglia",
+        "text": "Di quella stanza Claudio ricordava come ci si disponeva intorno al tavolo e poi nel letto. Le sedie erano due e il letto matrimoniale serviva a quattro persone, due da ciascun lato. Il bagno era comune. In camera c’era un lavandino che sua madre Argea considerava una fortuna. Durante il soggiorno a Grado nacque una sorella.",
+        "refs": [
+          "ricerca-5a480de6a72ad2"
+        ]
+      },
+      {
+        "title": "Un’altra casa in Lombardia",
+        "text": "Il padre Mario lavorava come pescatore. Dopo un grave infortunio accettò un posto da custode in un allevamento di trote ad Abbiategrasso, vicino a Milano. La famiglia lasciò Grado. Nella nuova abitazione trovò dei tavoli e dormì su quelli per sei mesi, senza luce né servizi igienici. Claudio raccontò che cosa significava dover ricominciare anche dopo aver trovato lavoro.",
+        "refs": [
+          "ricerca-5a480de6a72ad2"
+        ]
+      },
+      {
+        "title": "La memoria che Claudio raccolse",
+        "text": "A suo padre Claudio propose di scrivere o registrare i ricordi. Mario non lo fece. Nel marzo 2024 Claudio parlò per telefono con il ricercatore Elio Varutti e gli scrisse per e-mail. Da quello scambio nacque la testimonianza pubblicata dall’ANVGD. Poche settimane prima il Comune di Milano lo aveva indicato come referente delle associazioni degli esuli per la cerimonia del Giorno del Ricordo.",
+        "refs": [
+          "ricerca-5a480de6a72ad2",
+          "ricerca-b4bf634a437df5"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "Chi parlò con il ricercatore",
+      "body": "Nella nota «Fonte orale» Elio Varutti indica il colloquio telefonico del 24 marzo 2024 e la mail del 27. Il racconto di Claudio comprende anche parole di suo padre. Le esperienze in prima persona e ciò che Mario raccontò al figlio hanno due testimoni diversi.",
+      "refs": [
+        "ricerca-5a480de6a72ad2"
+      ]
+    },
+    "shareImage": {
+      "src": "assets/grado-porto-condivisione.jpg",
+      "alt": "Una cartolina del porto di Grado"
+    },
+    "plateId": "studio-grado-profughi"
+  },
   "alojzija-cebron": {
     "name": "Alojzija Čebron",
     "placeId": "gorizia",
@@ -5220,6 +5968,119 @@ const researchDocuments = [
       ]
     }
   },
+  "scipio-slataper": {
+    "name": "Scipio Slataper",
+    "placeId": "trieste",
+    "otherPlaceIds": [
+      "gorizia"
+    ],
+    "eraId": "grandeGuerra",
+    "years": "1888–1915",
+    "place": "Trieste e il monte Podgora, presso Gorizia",
+    "headline": "Scipio Slataper, da una cartolina al suo Carso",
+    "teaser": "Nel 1909 scrisse da Messina che domenica sarebbe tornato a Trieste. Tre anni dopo cominciò un libro immaginando di essere nato in tre paesaggi diversi. Una cartolina conservata alla Biblioteca civica e il volume pubblicato a Firenze permettono di leggere due modi di parlare di casa.",
+    "sections": [
+      {
+        "title": "Una cartolina da Messina",
+        "text": "Scipio Slataper nacque a Trieste nel 1888. Nel gennaio 1909 si trovava a Messina, colpita dal terremoto, come cronista del Resto del Carlino. Il 14 gennaio mandò una cartolina a Maria Spigolotto. In poche parole le dava appuntamento per la domenica a Trieste e le diceva quanto era stanco. Il documento è conservato alla Biblioteca civica Attilio Hortis.",
+        "refs": [
+          "ricerca-ff66399ac3c63b",
+          "ricerca-b6f0b32b807661"
+        ]
+      },
+      {
+        "title": "Il libro fiorentino",
+        "text": "Slataper lavorò nella redazione della rivista fiorentina La Voce. Nel 1912 la Libreria della Voce pubblicò Il mio Carso. Chi apre il volume trova un esordio in prima persona e tre possibili luoghi di nascita. Solo tornando all’inizio di ogni frase, a quel «vorrei», si vede quanta distanza il narratore ha lasciato fra sé e l’uomo nato a Trieste.",
+        "refs": [
+          "ricerca-b6f0b32b807661",
+          "ricerca-ec6528a18611e5",
+          "ricerca-aa092b77a86478",
+          "ricerca-172df079a42e4e"
+        ]
+      },
+      {
+        "title": "Il fronte vicino a Gorizia",
+        "text": "Nella cerchia triestina di Slataper c’erano i fratelli Carlo e Giani Stuparich, Elody Oblath e Biagio Marin. Durante la Prima guerra mondiale scelse di vestire l’uniforme italiana. Morì il 3 dicembre 1915 sul monte Podgora, alle porte di Gorizia. La città natale apparteneva ancora all’Austria-Ungheria.",
+        "refs": [
+          "ricerca-ff66399ac3c63b",
+          "ricerca-62a0e51918b32e"
+        ]
+      },
+      {
+        "title": "Ascoltare Slataper in italiano",
+        "text": "Il Museo LETS di Trieste rende disponibile la lettura integrale di Davide Rossi in italiano. Le tre parti durano complessivamente tre ore e quarantuno minuti. Chi segue con il testo a fronte può ritrovare nella prima parte le tre formule che aprono il libro.",
+        "refs": [
+          "ricerca-b6f0b32b807661"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "La cartolina di gennaio",
+      "body": "Il museo descrive la cartolina del 14 gennaio 1909 e ne trascrive il breve saluto. La destinataria, il luogo di invio e l’appuntamento per la domenica restituiscono una relazione concreta tra chi scrive e chi aspetta.",
+      "refs": [
+        "ricerca-ff66399ac3c63b"
+      ]
+    },
+    "plateId": "studio-carso-in-pagina-trieste",
+    "shareImage": {
+      "src": "assets/carso-libri-condivisione.jpg",
+      "alt": "Il frontespizio di Il mio Carso accanto alla pagina con Kraška jesen."
+    }
+  },
+  "srecko-kosovel": {
+    "name": "Srečko Kosovel",
+    "placeId": "tomaj",
+    "otherPlaceIds": [],
+    "eraId": "fascismo",
+    "years": "1904–1926",
+    "place": "Tomadio e altopiano del Carso",
+    "headline": "Srečko Kosovel tra Sesana, Tomadio e il Carso",
+    "teaser": "La sorella Karmela lo accompagnò a Lubiana per l’esame di ammissione alla scuola secondaria. Quando si ammalò tornò dai genitori a Tomadio. Il primo libro delle sue poesie uscì un anno dopo la sua morte, per iniziativa degli amici.",
+    "sections": [
+      {
+        "title": "Un’infanzia tra Sesana e Tomadio",
+        "text": "Srečko Kosovel nacque a Sesana il 18 marzo 1904. Gli incarichi del padre Anton, maestro, portarono la famiglia da un paese all’altro del Carso. A Tomadio Srečko frequentò la scuola elementare. Nella memoria del paese la vecchia scuola della sua infanzia e la casa dove tornò più tardi sono due luoghi distinti.",
+        "refs": [
+          "ricerca-a96857de153588",
+          "ricerca-f5186a857622ee",
+          "ricerca-2f464837a88c6d"
+        ]
+      },
+      {
+        "title": "Dalla scuola ai teatri",
+        "text": "Nel settembre 1916 Karmela lo accompagnò a Lubiana. Srečko sostenne l’esame d’ammissione alla scuola secondaria a indirizzo scientifico e vi studiò fino al 1922. Dopo la guerra andava anche a Trieste, con il padre o con le sorelle, per assistere a spettacoli e concerti. Le visite triestine e gli anni di scuola a Lubiana raccontano due aspetti della sua formazione.",
+        "refs": [
+          "ricerca-a96857de153588",
+          "ricerca-f5186a857622ee"
+        ]
+      },
+      {
+        "title": "L’ultimo ritorno a Tomadio",
+        "text": "Nel febbraio 1926 si ammalò a Lubiana. Quando si sentì meglio raggiunse i genitori a Tomadio. Vi morì il 27 maggio, a ventidue anni. La casa di famiglia porta oggi il civico 39 e conserva la memoria degli ultimi giorni del poeta. L’anno seguente i suoi versi raggiunsero lettori che non lo avevano mai incontrato.",
+        "refs": [
+          "ricerca-a96857de153588",
+          "ricerca-2f464837a88c6d",
+          "ricerca-f577191be6c537",
+          "ricerca-bd56a27389dd8e",
+          "ricerca-a068cf5caec7c1"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "L’asterisco nell’indice",
+      "body": "Nel libro del 1927 la nota dell’indice spiega che le poesie già pubblicate dall’autore portano un asterisco. Kraška jesen compare senza quel segno. L’anno della raccolta ci dice quando il testo fu pubblicato in quel volume. La data in cui Kosovel lo compose rimane aperta.",
+      "refs": [
+        "ricerca-a068cf5caec7c1"
+      ]
+    },
+    "plateId": "studio-carso-in-pagina-tomaj",
+    "shareImage": {
+      "src": "assets/carso-libri-condivisione.jpg",
+      "alt": "Il frontespizio di Il mio Carso accanto alla pagina con Kraška jesen."
+    }
+  },
   "mario-abram": {
     "name": "Mario Abram",
     "placeId": "capodistria",
@@ -5529,6 +6390,55 @@ const researchDocuments = [
       ]
     }
   },
+  "karolina-belinic": {
+    "name": "Karolina (Carolina) Belinić / Kranjec",
+    "placeId": "fiume",
+    "otherPlaceIds": [],
+    "eraId": "porti",
+    "years": "1813–1829",
+    "place": "Fiume / Rijeka",
+    "headline": "Karolina Belinić e il riconoscimento della città",
+    "teaser": "Nel 1817 una cittadina di Fiume chiese che si riconoscesse il suo intervento durante l’occupazione britannica. La sua voce arriva attraverso una richiesta, una pratica e un attestato. Il celebre colloquio con l’ammiraglio entra nel racconto pubblico più tardi.",
+    "sections": [
+      {
+        "title": "Una domanda a Vienna",
+        "text": "Nel lessico biografico croato la si trova con il cognome Kranjec e quello da sposata, Belinić. Nel 1817 chiese un riconoscimento per aver interceduto a favore degli abitanti di Fiume quattro anni prima. La decorazione imperiale non le fu concessa. Restano le tracce della pratica che permise al suo nome di entrare nell’archivio.",
+        "refs": [
+          "ricerca-df3e5817d1fab0",
+          "ricerca-a8e0270abb2550",
+          "ricerca-dc213969780190"
+        ]
+      },
+      {
+        "title": "Il nome che la città ricordò",
+        "text": "Nel 1829 il magistrato di Fiume riconobbe per iscritto il ruolo di Karolina nel proteggere persone e beni. L’attestato ebbe una vita più lunga della vicenda che raccontava. La copia autenticata un secolo dopo permise di conservare la versione che le autorità cittadine avevano fatto propria.",
+        "refs": [
+          "ricerca-dc213969780190"
+        ]
+      },
+      {
+        "title": "Un abito nero nella memoria cittadina",
+        "text": "La città tramandò anche una scena precisa, con Karolina vestita di nero che si presenta all’ammiraglio e gli parla in francese. Il Museo marittimo e storico del Litorale croato la racconta come leggenda. Il dispaccio di Fremantle e l’attestazione cittadina consentono di collocare l’episodio e seguirne la memoria. Le parole che Karolina avrebbe pronunciato restano sconosciute.",
+        "refs": [
+          "ricerca-5246d83a411ee5",
+          "ricerca-b211253900c93b"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "Due date per un attestato",
+      "body": "Il 1829 è l’anno del riconoscimento cittadino. Il 1929 è l’anno in cui fu autenticata la copia descritta da Hana Lencović. Tenere distinte le date permette di seguire il documento tra il momento in cui fu redatto e quello in cui venne nuovamente ritenuto degno di essere conservato.",
+      "refs": [
+        "ricerca-dc213969780190"
+      ]
+    },
+    "shareImage": {
+      "src": "assets/fiume-dispaccio-condivisione.jpg",
+      "alt": "La data in testa al dispaccio di Fremantle"
+    },
+    "plateId": "studio-fiume-1813"
+  },
   "rita-rosani": {
     "name": "Rita Rosani (Rita Rosenzweig)",
     "placeId": "trieste",
@@ -5751,6 +6661,22 @@ const researchDocuments = [
   }
 };
   const illustrations = {
+  "studio-grado-profughi": {
+    "src": "assets/grado-porto-cartolina.webp",
+    "width": 1200,
+    "height": 790,
+    "url": "https://bibliotekamiedziowa.pl/dlibra/publication/11650/edition/11141",
+    "title": "Una cartolina del porto di Grado",
+    "alt": "Veduta colorata del porto. Un piroscafo si accosta alla banchina, dove aspettano adulti e un bambino. In alto si legge «Grado – Porto – Hafen».",
+    "caption": "Il porto di Grado in una cartolina datata dal museo fra il 1900 e il 1914, alcuni decenni prima dell’arrivo delle famiglie Svettini e Giraldi. Collezione Andrzej Samek, Muzeum Historyczne w Lubinie. Autore ignoto.",
+    "credit": "Autore ignoto · digitalizzazione del Muzeum Historyczne w Lubinie",
+    "sourceId": "ricerca-c3046acda48bad",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public Domain",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
   "studio-abitare-anita-glavicich": {
     "src": "assets/glavicich-arena-1988.jpg",
     "width": 370,
@@ -5809,6 +6735,22 @@ const researchDocuments = [
     "caption": "Annuncio della ditta Rauschel nel giornale fiumano Il Popolo, 1909. Il negoziante faceva stampare il proprio nome sulle vetrine disegnate. Riproduzione da Branko Metzger-Šober, Peristil 53 (2010), p. 80.",
     "credit": "Francesco Rauschel · Il Popolo",
     "sourceId": "ricerca-99677f51a20a5f",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY",
+      "url": "https://hrcak.srce.hr/en/peristil"
+    }
+  },
+  "studio-corso-9-dietro-le-vetrine": {
+    "src": "assets/fiume-corso-pianta-1928.webp",
+    "width": 586,
+    "height": 534,
+    "url": "https://hrcak.srce.hr/file/293823#page=10",
+    "title": "Pianta d’adattamento della casa Rauschel, 1928",
+    "alt": "Pianta architettonica in bianco e nero con stanze, muri e passaggi disegnati a mano; dettaglio del progetto di adattamento datato 12 novembre 1928.",
+    "caption": "Dettaglio della pianta d’adattamento tratta dalla documentazione di progetto datata 12. 11. 1928. Didascalia originale: «Detalji nacrta za adaptaciju iz projektne dokumentacije datirane 12. 11. 1928.» Branko Metzger-Šober, Peristil 53 (2010), p. 84; riferimento archivistico alla nota 38, p. 87: HR-DARI, JU-51, kut. 170, 41/2/1928. Licenza della rivista: CC BY.",
+    "credit": "G. Angyal & P. Fabbro (attribuzione nel testo dell’articolo)",
+    "sourceId": "ricerca-e9e68390141f23",
     "nativeZoom": true,
     "license": {
       "label": "CC BY",
@@ -5875,6 +6817,38 @@ const researchDocuments = [
     "sourceId": "ricerca-911de17ddc3edd",
     "nativeZoom": true
   },
+  "studio-carso-in-pagina-trieste": {
+    "src": "assets/slataper-carso-1912.webp",
+    "width": 767,
+    "height": 1112,
+    "url": "https://commons.wikimedia.org/wiki/File:Slataper_-_Il_mio_carso,_1912_(page_2_crop).jpg",
+    "title": "Il frontespizio dell’edizione del 1912",
+    "alt": "Frontespizio color avorio con il nome Scipio Slataper, il titolo Il mio Carso, l’emblema de La Voce e l’impronta editoriale di Firenze, 1912.",
+    "caption": "Frontespizio della prima edizione di Il mio Carso. Sotto l’emblema della Libreria della Voce si leggono il luogo e l’anno di pubblicazione, Firenze 1912. Esemplare digitalizzato nel progetto OPAL Libri Antichi.",
+    "credit": "Scipio Slataper · Libreria della Voce",
+    "sourceId": "ricerca-c8eb1a120fe50e",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public Domain Mark 1.0",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "studio-carso-in-pagina-tomaj": {
+    "src": "assets/kosovel-kraska-jesen-1927.webp",
+    "width": 2103,
+    "height": 3104,
+    "url": "https://www.dlib.si/stream/URN:NBN:SI:DOC-FCE150LV/399fd5bc-6dc2-46f8-a3e0-f7f15926d7d3/PDF#page=43",
+    "title": "La pagina di Kraška jesen nella prima selezione postuma",
+    "alt": "Pagina ingiallita dell’edizione del 1927, con il titolo Kraška jesen in il numero di pagina 39 stampato in basso.",
+    "caption": "Srečko Kosovel, Kraška jesen, in Pesmi, a cura di Alfonz Gspan (Ljubljana: Odbor za izdajo pesmi Srečka Kosovela, 1927), p. 39; pagina digitale 43/104. Originale conservato dalla NUK e digitalizzato nel progetto DEDI. Credito richiesto: Digitalna knjižnica Slovenije – dLib.si.",
+    "credit": "Srečko Kosovel · Alfonz Gspan · Digitalna knjižnica Slovenije – dLib.si",
+    "sourceId": "ricerca-9e64897c5e31c1",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public Domain Mark 1.0",
+      "url": "https://www.dlib.si/Rights.aspx?q=PDM"
+    }
+  },
   "studio-voci-istriane": {
     "src": "assets/istroromeno-calindaru-1905.webp",
     "width": 846,
@@ -5889,6 +6863,38 @@ const researchDocuments = [
     "license": {
       "label": "Public Domain Mark 1.0",
       "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "studio-fiume-1813": {
+    "src": "assets/fiume-marshall-dispaccio.webp",
+    "width": 780,
+    "height": 420,
+    "url": "https://en.wikisource.org/wiki/Page:Royal_Naval_Biography_Marshall_v4p2.djvu/447",
+    "title": "La data in testa al dispaccio di Fremantle",
+    "alt": "Nella pagina inglese del 1835 si distinguono il nome Fiume, la data della presa della città e l’intestazione del rapporto scritto a bordo della Milford.",
+    "caption": "Particolare della pagina 422 della Royal Naval Biography di John Marshall (1835). La data del 6 luglio 1813 compare sotto la frase che introduce la copia del dispaccio ufficiale. Digitalizzazione CIHM, Internet Archive e Wikimedia Commons.",
+    "credit": "John Marshall · Royal Naval Biography",
+    "sourceId": "ricerca-b211253900c93b",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public Domain Mark 1.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Royal_Naval_Biography_Marshall_v4p2.djvu"
+    }
+  },
+  "studio-fiume-1813-il-dispaccio": {
+    "src": "assets/fiume-marshall-1835.webp",
+    "width": 1280,
+    "height": 1739,
+    "url": "https://en.wikisource.org/wiki/Page:Royal_Naval_Biography_Marshall_v4p2.djvu/447",
+    "title": "La data in testa al dispaccio di Fremantle",
+    "alt": "Pagina 422 del volume. Sotto una breve introduzione alla presa di Fiume è stampato, con un corpo di carattere più piccolo, il dispaccio del 6 luglio 1813.",
+    "caption": "John Marshall, Royal Naval Biography, vol. IV, seconda parte, 1835, p. 422. L’intestazione individua la nave Milford al largo di Porto Re. L’attacco narrato risaliva a tre giorni prima. CIHM / Internet Archive, immagine 447.",
+    "credit": "John Marshall · Royal Naval Biography",
+    "sourceId": "ricerca-b211253900c93b",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public Domain Mark 1.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Royal_Naval_Biography_Marshall_v4p2.djvu"
     }
   },
   "studio-el-shatt": {
@@ -5984,7 +6990,16 @@ const researchDocuments = [
   "La frontiera lungo la ferrovia, articolo 3 (vi)",
   "La piazza divisa, fotografie e relazione storica",
   "Il rapporto al questore di Gorizia sul funerale di Lojze Bratuž",
-  "Il diario di monsignor Pietro Rensi e la sua edizione"
+  "Il diario di monsignor Pietro Rensi e la sua edizione",
+  "Tullio Svettini, voce delle poesie di Bepi Nider",
+  "Tullio Svettini, dall’esodo a Grado",
+  "Villa Teresa e gli esuli a Grado",
+  "ANVGD · resoconto della lettura e contesto di Grado",
+  "Nicoletta Pozzar · Leitgeb e la novella nel Litorale",
+  "Österreichische Nationalbibliothek · profilo biografico di Leitgeb",
+  "Muzeum Historyczne w Lubinie · cartolina del porto di Grado",
+  "Il Centro di Documentazione Multimediale ha pubblicato le tre parti del convegno ANVGD sulla strage di Vergarolla. Il dossier raccoglie le registrazioni delle tre sessioni.",
+  "Leggi la scheda"
 ]);
   for (const item of Object.values(sources)) {
     if (editorialLabels.has(item.title)) item.localizedTitle = true;
@@ -6096,6 +7111,51 @@ const researchDocuments = [
       ]
     ],
     "mapHref": "studi/el-shatt/index.html#scalo-3"
+  },
+  "tomaj": {
+    "region": "Carso sloveno",
+    "years": "1904–1927",
+    "intro": "A Tomadio Srečko Kosovel trascorse l’infanzia. Dopo gli anni di studio a Lubiana tornò dai genitori, nella cui casa morì nel 1926.",
+    "text": "Nel 1927 i suoi amici pubblicarono Pesmi, la prima raccolta delle sue poesie. A pagina 39 si può leggere Kraška jesen, in cui il poeta guarda arrivare l’autunno sul Carso. La casa della famiglia si trova al civico 39 di Tomadio.",
+    "name": "Tomadio / Tomaj",
+    "refs": [
+      "ricerca-b0cbae5725d777",
+      "ricerca-425e08bd05b6ba",
+      "ricerca-2f464837a88c6d",
+      "ricerca-855de9f45a9ab7",
+      "ricerca-807af94a633fc5",
+      "ricerca-e73c68e3d373ac"
+    ],
+    "links": [
+      [
+        "vite/srecko-kosovel",
+        "Srečko Kosovel"
+      ]
+    ]
+  },
+  "grado": {
+    "region": "Laguna di Grado",
+    "years": "1947–1958",
+    "intro": "Le famiglie di Tullio Svettini e Claudio Giraldi arrivarono dall’Istria passando per il centro profughi di Udine. A Grado Tullio visse a Villa Teresa. Claudio ricordò la stanza in cui la sua famiglia alloggiò a Villa Minerva.",
+    "text": "Nelle interviste Tullio ricorda gli aquiloni che i bambini facevano volare dietro la villa. Claudio ricorda come la famiglia si arrangiava a tavola con due sole sedie. L’inventario comunale conserva altre tracce di quegli anni, dalle pratiche sugli affitti degli alloggi alle assegnazioni di poderi a Fossalon.",
+    "name": "Grado / Gradež",
+    "refs": [
+      "ricerca-bd2b679653e0a8",
+      "ricerca-8f3715f1990f4f",
+      "ricerca-4dfa47e962a3ee",
+      "ricerca-46c30387d35ac9",
+      "ricerca-ed92b386838d9a"
+    ],
+    "links": [
+      [
+        "vite/tullio-svettini",
+        "Tullio Svettini"
+      ],
+      [
+        "vite/claudio-giraldi",
+        "Claudio Giraldi"
+      ]
+    ]
   }
 })) {
     place.refs = place.refs.map(ref=>aliases.get(ref) || ref);
@@ -6107,6 +7167,22 @@ const researchDocuments = [
   }
   for (const item of researchDocuments) item.sourceId = aliases.get(item.sourceId) || item.sourceId;
   for (const event of [
+  {
+    "before": "priv-746",
+    "beforeWhen": "1826–1829",
+    "sortDate": "1813-07-03",
+    "row": [
+      "3 luglio 1813",
+      "La flotta britannica attacca Fiume",
+      "Il dispaccio di Fremantle documenta l’attacco e l’occupazione della città, ma non nomina Karolina Belinić.",
+      "porti",
+      "ricerca-b211253900c93b",
+      {
+        "href": "studi/fiume-1813/index.html#il-dispaccio",
+        "title": "Il nome che manca nel dispaccio"
+      }
+    ]
+  },
   {
     "before": "mandic-giornale",
     "beforeWhen": null,
@@ -6248,6 +7324,22 @@ const researchDocuments = [
       {
         "href": "studi/el-shatt/index.html#vita-quotidiana",
         "title": "Tende, scuola, lavoro e musica"
+      }
+    ]
+  },
+  {
+    "before": "ftt",
+    "beforeWhen": "10 febbraio / 15 settembre 1947",
+    "sortDate": "1947-02-07",
+    "row": [
+      "7 febbraio 1947",
+      "Gli sfollati di Pola a Grado",
+      "L’ufficio alleato di Monfalcone fissa a 144 il numero di persone da Pola che possono essere presenti a Grado nello stesso momento.",
+      "esodo",
+      "ricerca-2e20903dbba00b",
+      {
+        "href": "studi/grado-profughi/index.html#il-limite-di-144",
+        "title": "Che cosa misurava il numero 144"
       }
     ]
   },

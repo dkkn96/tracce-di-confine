@@ -151,6 +151,15 @@ def video_labels(lang):
             f'{title} · Tracce di confine': f'{localized_title} · Tracce di confine',
             f'{title} · Videoteca · Tracce di confine': f'{localized_title} · {library} · Tracce di confine',
         })
+        for field in ('summary', 'context'):
+            source, localized = film.get(field), edition.get(field)
+            if isinstance(source, str) and isinstance(localized, str):
+                labels[source] = localized
+        attribution = film.get('coverAttribution') or {}
+        for field in ('caption', 'sourceLabel', 'alt'):
+            value = attribution.get(field)
+            if isinstance(value, dict) and all(isinstance(value.get(key), str) for key in ('it', 'en', 'sl')):
+                labels[value['it']] = value[lang]
     return labels
 
 

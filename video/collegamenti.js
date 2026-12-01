@@ -3,249 +3,344 @@ const atlasVideosByRoute = {
     {
       "slug": "nino-ceccarelli-borovnica",
       "title": "Borovnica nella voce di Nino Ceccarelli",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     },
     {
       "slug": "franco-gobbato-borovnica",
       "title": "Borovnica e altri campi di Tito. La patria sconfitta",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     }
   ],
   "index.html#luoghi/borovnica": [
     {
       "slug": "nino-ceccarelli-borovnica",
       "title": "Borovnica nella voce di Nino Ceccarelli",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     }
   ],
   "persone/erminia-dionis/index.html": [
     {
       "slug": "erminia-dionis",
       "title": "Una vita appesa a un filo",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     }
   ],
   "persone/norma-cossetto/index.html": [
     {
       "slug": "erminia-dionis",
       "title": "Una vita appesa a un filo",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     },
     {
       "slug": "norma-cossetto-vergarolla",
       "title": "Norma Cossetto e Vergarolla",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     }
   ],
   "index.html#luoghi/trieste": [
     {
       "slug": "erminia-dionis",
       "title": "Una vita appesa a un filo",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     }
   ],
   "persone/pietro-rensi/index.html": [
     {
       "slug": "pedena-pietro-rensi",
       "title": "Pedena, un borgo istriano tra guerra e dopoguerra",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     },
     {
       "slug": "santin-seminario-gorizia",
       "title": "Il vescovo Santin e il seminario di Gorizia",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     }
   ],
   "index.html#luoghi/pedena": [
     {
       "slug": "pedena-pietro-rensi",
       "title": "Pedena, un borgo istriano tra guerra e dopoguerra",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     }
   ],
   "persone/luciano-manzin/index.html": [
     {
       "slug": "pedena-pietro-rensi",
       "title": "Pedena, un borgo istriano tra guerra e dopoguerra",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     },
     {
       "slug": "campagnuzza",
       "title": "Campagnuzza, storia del villaggio dell’esule",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     },
     {
       "slug": "santin-seminario-gorizia",
       "title": "Il vescovo Santin e il seminario di Gorizia",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     }
   ],
   "persone/anita-glavicich/index.html": [
     {
       "slug": "campagnuzza",
       "title": "Campagnuzza, storia del villaggio dell’esule",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     }
   ],
   "persone/brunetta-sirotti/index.html": [
     {
       "slug": "campagnuzza",
       "title": "Campagnuzza, storia del villaggio dell’esule",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     }
   ],
   "index.html#letture/campagnuzza-case-e-parrocchia": [
     {
       "slug": "campagnuzza",
       "title": "Campagnuzza, storia del villaggio dell’esule",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     }
   ],
   "persone/silvana-vellenich/index.html": [
     {
       "slug": "laterina",
       "title": "La patria perduta. Vita nel campo profughi di Laterina",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     },
     {
       "slug": "esuli-due-volte",
       "title": "Esuli due volte",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     }
   ],
   "index.html#atlante/esodo": [
     {
       "slug": "laterina",
       "title": "La patria perduta. Vita nel campo profughi di Laterina",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     },
     {
       "slug": "bepi-nider",
       "title": "Istria e No dimentichemo",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     },
     {
       "slug": "esuli-due-volte",
       "title": "Esuli due volte",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     },
     {
       "slug": "polle-il-figlio-unico",
       "title": "Polle, il figlio unico",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     }
   ],
   "persone/claudio-bronzin/index.html": [
     {
       "slug": "norma-cossetto-vergarolla",
       "title": "Norma Cossetto e Vergarolla",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     }
   ],
   "dossier/vergarolla/index.html": [
     {
       "slug": "norma-cossetto-vergarolla",
       "title": "Norma Cossetto e Vergarolla",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     }
   ],
   "persone/maria-pasquinelli/index.html": [
     {
       "slug": "maria-pasquinelli",
       "title": "Tutto ciò che vidi. Parla Maria Pasquinelli",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     }
   ],
   "index.html#atlante/trattati": [
     {
       "slug": "maria-pasquinelli",
       "title": "Tutto ciò che vidi. Parla Maria Pasquinelli",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     }
   ],
   "index.html#atlante/grandeGuerra": [
     {
       "slug": "amministrare-il-dopoguerra",
       "title": "Nazionalizzazione e amministrazione tra le due guerre",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     }
   ],
   "persone/maria-hofer/index.html": [
     {
       "slug": "amministrare-il-dopoguerra",
       "title": "Nazionalizzazione e amministrazione tra le due guerre",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     }
   ],
   "index.html#atlante/fascismo": [
     {
       "slug": "amministrare-il-dopoguerra",
       "title": "Nazionalizzazione e amministrazione tra le due guerre",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     }
   ],
   "persone/giuseppina-martinuzzi/index.html": [
     {
       "slug": "radici-irredentismo",
       "title": "Alle radici dell’irredentismo",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     },
     {
       "slug": "le-tabacchine",
       "title": "Le tabacchine",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     }
   ],
   "index.html#atlante/impero": [
     {
       "slug": "radici-irredentismo",
       "title": "Alle radici dell’irredentismo",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     },
     {
       "slug": "le-tabacchine",
       "title": "Le tabacchine",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     }
   ],
   "persone/nelida-milani/index.html": [
     {
       "slug": "bepi-nider",
       "title": "Istria e No dimentichemo",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     },
     {
       "slug": "polle-il-figlio-unico",
       "title": "Polle, il figlio unico",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
+    }
+  ],
+  "persone/tullio-svettini/index.html": [
+    {
+      "slug": "bepi-nider",
+      "title": "Istria e No dimentichemo",
+      "cover": true,
+      "coverAttribution": null
+    },
+    {
+      "slug": "otto-von-leitgeb-ondate",
+      "title": "Ondate / Wellenschlag",
+      "cover": true,
+      "coverAttribution": {
+        "caption": {
+          "it": "Cartolina «Grado – Porto – Hafen», autore ignoto, 1900–1914. Muzeum Historyczne w Lubinie, Biblioteka Cyfrowa Zagłębia Miedziowego · dominio pubblico.",
+          "en": "“Grado – Porto – Hafen” postcard, creator unknown, 1900–1914. Muzeum Historyczne w Lubinie, Biblioteka Cyfrowa Zagłębia Miedziowego · public domain.",
+          "sl": "Razglednica »Grado – Porto – Hafen«, avtor neznan, 1900–1914. Muzeum Historyczne w Lubinie, Biblioteka Cyfrowa Zagłębia Miedziowego · javna domena."
+        },
+        "sourceUrl": "https://bibliotekamiedziowa.pl/dlibra/publication/11650/edition/11141",
+        "sourceLabel": {
+          "it": "Scheda dell’oggetto",
+          "en": "Object record",
+          "sl": "Zapis o predmetu"
+        },
+        "alt": {
+          "it": "Cartolina colorata del porto di Grado: un battello a vapore con bandiere nel canale e persone sul molo.",
+          "en": "Colour postcard of Grado harbour: a flagged passenger steamer in the canal and people on the quay.",
+          "sl": "Barvna razglednica gradoškega pristanišča: potniški parnik z zastavami v kanalu in ljudje na pomolu."
+        }
+      }
+    }
+  ],
+  "studi/grado-profughi/index.html#villa-teresa": [
+    {
+      "slug": "otto-von-leitgeb-ondate",
+      "title": "Ondate / Wellenschlag",
+      "cover": true,
+      "coverAttribution": {
+        "caption": {
+          "it": "Cartolina «Grado – Porto – Hafen», autore ignoto, 1900–1914. Muzeum Historyczne w Lubinie, Biblioteka Cyfrowa Zagłębia Miedziowego · dominio pubblico.",
+          "en": "“Grado – Porto – Hafen” postcard, creator unknown, 1900–1914. Muzeum Historyczne w Lubinie, Biblioteka Cyfrowa Zagłębia Miedziowego · public domain.",
+          "sl": "Razglednica »Grado – Porto – Hafen«, avtor neznan, 1900–1914. Muzeum Historyczne w Lubinie, Biblioteka Cyfrowa Zagłębia Miedziowego · javna domena."
+        },
+        "sourceUrl": "https://bibliotekamiedziowa.pl/dlibra/publication/11650/edition/11141",
+        "sourceLabel": {
+          "it": "Scheda dell’oggetto",
+          "en": "Object record",
+          "sl": "Zapis o predmetu"
+        },
+        "alt": {
+          "it": "Cartolina colorata del porto di Grado: un battello a vapore con bandiere nel canale e persone sul molo.",
+          "en": "Colour postcard of Grado harbour: a flagged passenger steamer in the canal and people on the quay.",
+          "sl": "Barvna razglednica gradoškega pristanišča: potniški parnik z zastavami v kanalu in ljudje na pomolu."
+        }
+      }
     }
   ],
   "index.html#atlante/violenze": [
     {
       "slug": "franco-gobbato-borovnica",
       "title": "Borovnica e altri campi di Tito. La patria sconfitta",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     }
   ],
   "index.html#luoghi/gorizia": [
     {
       "slug": "santin-seminario-gorizia",
       "title": "Il vescovo Santin e il seminario di Gorizia",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     }
   ],
   "persone/ottavio-missoni/index.html": [
     {
       "slug": "occhi-mediterranei",
       "title": "Occhi mediterranei",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     }
   ],
   "index.html#luoghi/zara": [
     {
       "slug": "occhi-mediterranei",
       "title": "Occhi mediterranei",
-      "cover": true
+      "cover": true,
+      "coverAttribution": null
     }
   ]
 };

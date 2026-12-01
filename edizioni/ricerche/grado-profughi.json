@@ -1,0 +1,631 @@
+{
+  "id": "grado-profughi",
+  "title": {
+    "it": "Grado, le stanze dei profughi",
+    "en": "Refugee rooms in Grado / Gradež",
+    "sl": "Sobe za begunce v Gradežu"
+  },
+  "intro": {
+    "it": "Dietro Villa Teresa i bambini facevano volare gli aquiloni. A Villa Minerva, due familiari dovevano sedersi sul letto per mangiare. Tullio Svettini e Claudio Giraldi raccontano come due famiglie istriane abitarono la Grado del dopoguerra. Una lettera alleata fissa i limiti dell’accoglienza. L’inventario comunale indica dove cercare le pratiche sugli affitti e sull’assegnazione dei poderi.",
+    "en": "Children flew kites behind Villa Teresa. At Villa Minerva, two members of a family sat on the bed at mealtimes. Tullio Svettini and Claudio Giraldi tell how two Istrian families made a home in post-war Grado. An Allied letter sets out how many people from Pula could be in town at one time. The municipal inventory shows where to look for files on rent and the allocation of farms.",
+    "sl": "Za vilo Teresa so otroci spuščali zmaje. V vili Minerva sta dva člana družine pri jedi sedela na postelji. Tullio Svettini in Claudio Giraldi pripovedujeta, kako sta dve istrski družini živeli v povojnem Gradežu. Zavezniško pismo določa, koliko beguncev iz Pulja je smelo biti hkrati v mestu. Občinski arhivski popis pokaže, kje iskati spise o najemninah in dodeljevanju kmetij."
+  },
+  "chapters": [
+    {
+      "id": "villa-teresa",
+      "years": "1949–1954",
+      "placeId": "grado",
+      "title": {
+        "it": "Gli aquiloni dietro Villa Teresa",
+        "en": "The kites behind Villa Teresa",
+        "sl": "Zmaji za vilo Teresa"
+      },
+      "paragraphs": [
+        {
+          "it": "Per far volare un aquilone servivano canne leggere, un foglio colorato e colla preparata con la farina. Tullio Svettini raccontò ad Antonio Boemo che i bambini li lanciavano dai campi dietro Villa Teresa. Nel 1949 la villa segnava il limite dell’abitato. Più in là cominciava la palude.",
+          "en": "To make a kite the children needed light reeds, coloured paper and paste made from flour. Tullio Svettini told Antonio Boemo that they flew them in the fields behind Villa Teresa. In 1949 the villa stood at the edge of town. Beyond it lay marshland.",
+          "sl": "Za zmaja so otroci potrebovali trstiko, barvni papir in lepilo iz moke. Tullio Svettini je Antoniu Boemu povedal, da so zmaje spuščali na poljih za vilo Teresa. Leta 1949 je bila vila na robu naselja. Za njo se je začelo močvirje."
+        },
+        {
+          "it": "A Rovigno la famiglia aveva lasciato la propria casa. Dopo una breve sosta nel centro profughi di Udine, a Grado prese in affitto un’unica stanza. Vi abitavano i genitori Mario ed Eufemia, la nonna Emilia e i fratelli Tullio e Claudio. Nel 1954 si trasferirono in Colmata. Dove oggi si arriva alla spiaggia della Costa Azzurra c’erano allora fango e acquitrini.",
+          "en": "The family had left its home in Rovinj / Rovigno. After a short stay in the refugee centre in Udine they rented a single room in Grado. Mario and Eufemia shared it with their sons Tullio and Claudio and the boys’ grandmother Emilia. In 1954 they moved to the Colmata area. The approach to what is now Costa Azzurra beach was then mud and marsh.",
+          "sl": "Družina je zapustila dom v Rovinju. Po kratkem postanku v begunskem centru v Vidmu je v Gradežu najela eno samo sobo. V njej so živeli starša Mario in Eufemia, sinova Tullio in Claudio ter njuna babica Emilia. Leta 1954 so se preselili v predel Colmata. Kjer danes vodi pot do plaže Costa Azzurra, sta bila takrat blato in močvirje."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Duemila gli esuli istriani che si rifugiarono a Grado",
+          "url": "https://www.ilpiccolo.it/cronaca/duemila-gli-esuli-istriani-che-si-rifugiarono-a-grado-sc1lu3ib",
+          "by": "Antonio Boemo · Il Piccolo",
+          "date": "2014-03-16",
+          "detail": {
+            "it": "Svettini nomina le cinque persone della sua famiglia, descrive la stanza di Villa Teresa e racconta come si costruivano gli aquiloni.",
+            "en": "Svettini names the five members of his household, describes their room in Villa Teresa and recalls making kites.",
+            "sl": "Svettini našteje pet članov svoje družine, opiše sobo v vili Teresa in pojasni, kako so otroci izdelovali zmaje."
+          }
+        }
+      ],
+      "people": [
+        "tullio-svettini"
+      ]
+    },
+    {
+      "id": "villa-minerva",
+      "years": "1948–1958",
+      "placeId": "grado",
+      "title": {
+        "it": "Due sedie a Villa Minerva",
+        "en": "Two chairs at Villa Minerva",
+        "sl": "Dva stola v vili Minerva"
+      },
+      "paragraphs": [
+        {
+          "it": "Un altro bambino, Claudio Giraldi, arrivò dall’Istria nel 1948. Passò circa un mese nel centro di Udine prima di essere mandato a Villa Minerva. Nel 2024 ricordava le due sedie della stanza. A tavola due persone dovevano sedersi sul letto matrimoniale. Il bagno era in comune. Sua madre era contenta di poter usare un lavandino in camera.",
+          "en": "Another child, Claudio Giraldi, came from Istria in 1948. He spent about a month in the Udine transit centre before being sent to Villa Minerva. In 2024 he still remembered the two chairs. At mealtimes two members of the family had to sit on the double bed. They shared a bathroom with other residents. His mother appreciated having a washbasin in the room.",
+          "sl": "Claudio Giraldi je kot otrok prišel iz Istre leta 1948. Kakšen mesec je preživel v zbirnem centru v Vidmu, od koder so ga poslali v vilo Minerva. Leta 2024 se je še spominjal dveh stolov v sobi. Pri jedi sta morala dva člana družine sedeti na zakonski postelji. Kopalnico so si delili z drugimi stanovalci. Mati je bila vesela, da je imela v sobi umivalnik."
+        },
+        {
+          "it": "A Grado nacque una sua sorella. I nonni materni finirono invece in un centro di Bari e da lì emigrarono in Brasile. Dopo dieci anni a Villa Minerva suo padre Mario trovò lavoro in un allevamento di trote ad Abbiategrasso. Seguire questa famiglia sulla carta significa tracciare più di una rotta.",
+          "en": "A sister was born in Grado. His maternal grandparents were assigned to a centre in Bari and later emigrated to Brazil. After ten years at Villa Minerva his father Mario found work at a trout farm in Abbiategrasso. The paths of three generations of the same family lead to different destinations.",
+          "sl": "V Gradežu se mu je rodila sestra. Stara starša po materini strani sta bila napotena v begunski center v Bariju, od tam pa sta odšla v Brazilijo. Po desetih letih v vili Minerva je oče Mario dobil delo v ribogojnici postrvi v Abbiategrassu. Tri generacije iste družine so tako ubrale različne poti."
+        }
+      ],
+      "sources": [
+        {
+          "title": "I Centri Raccolta Profughi di Grado (GO) 1947–1958",
+          "url": "https://www.anvgd.it/i-centri-raccolta-profughi-di-grado-go-1947-1958/",
+          "by": "Elio Varutti · ANVGD",
+          "date": "2024-03-28",
+          "detail": {
+            "it": "Claudio Giraldi fu intervistato per telefono il 24 marzo 2024 e per posta elettronica il 27. I passi su Villa Teresa citano invece l’intervista di Antonio Boemo a Tullio Svettini del 2014.",
+            "en": "Claudio Giraldi gave a telephone interview on 24 March 2024 and followed up by email on 27 March. The passages about Villa Teresa quote Antonio Boemo’s 2014 interview with Tullio Svettini.",
+            "sl": "S Claudiem Giraldijem so se 24. marca 2024 pogovarjali po telefonu, 27. marca pa po elektronski pošti. Odlomki o vili Teresa so iz pogovora Antonia Boema s Tulliem Svettinijem iz leta 2014."
+          }
+        }
+      ],
+      "people": [
+        "claudio-giraldi"
+      ]
+    },
+    {
+      "id": "il-limite-di-144",
+      "years": "1947",
+      "placeId": "grado",
+      "title": {
+        "it": "Che cosa misurava il numero 144",
+        "en": "What the figure of 144 meant",
+        "sl": "Kaj je pomenilo število 144"
+      },
+      "paragraphs": [
+        {
+          "it": "Il 7 febbraio 1947 il maggiore britannico J. Kitson-Harris scrisse dall’ufficio alleato di Monfalcone al responsabile per gli affari civili di Grado. Per gli sfollati provenienti da Pola fissava un massimo di 144 persone presenti contemporaneamente. L’ufficio doveva contare le presenze ogni giorno e segnalare quante persone superavano la soglia, come si chiamavano e dove alloggiavano a Grado, per organizzare il trasporto al campo di Udine.",
+          "en": "On 7 February 1947 the British major J. Kitson-Harris wrote from the Allied office in Monfalcone / Tržič to the civil affairs officer in Grado. Up to 144 evacuees from Pula / Pola could be in town at one time. The officer had to check numbers each day and report how many people exceeded the limit, their names and where in Grado they were staying so that transport to the camp in Udine could be arranged.",
+          "sl": "Britanski major J. Kitson-Harris je 7. februarja 1947 iz zavezniškega urada v Tržiču pisal uradniku za civilne zadeve v Gradežu. Hkrati je smelo biti v mestu največ 144 beguncev iz Pulja. Uradnik je moral vsak dan preveriti število ljudi in sporočiti, koliko ljudi presega mejo, kako se imenujejo in kje v Gradežu bivajo, da bi lahko zanje organizirali prevoz v taborišče v Vidmu."
+        },
+        {
+          "it": "Il numero descrive una regola amministrativa in vigore quel febbraio. Per ricostruire quante persone dormirono a Grado una determinata sera occorrerebbe il rapporto giornaliero richiesto dall’ufficiale. La memoria di Tullio riguarda un arrivo da un’altra città, due anni più tardi.",
+          "en": "The number describes an administrative rule in force that February. To find out how many people actually slept in Grado on a particular night we would need the daily return the officer requested. Tullio’s account concerns an arrival from a different town two years later.",
+          "sl": "Število opisuje upravno pravilo, ki je veljalo tistega februarja. Koliko oseb je neko noč dejansko prespalo v Gradežu, bi bilo mogoče ugotoviti iz dnevnega poročila, ki ga je zahteval major. Tullio je pripovedoval o prihodu iz drugega mesta dve leti pozneje."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Istrian Refugees from Pola",
+          "url": "https://www.anvgd.it/wp-content/uploads/2024/04/crp-grado-national-archives.jpg",
+          "by": "J. Kitson-Harris · Allied Military Government",
+          "date": "1947-02-07",
+          "detail": {
+            "it": "Dattiloscritto in inglese. I tre paragrafi fissano il limite, prescrivono un controllo quotidiano e indicano dove trasferire chi eventualmente lo superi. La riproduzione pubblicata dall’ANVGD reca la firma dell’ufficiale.",
+            "en": "English typescript. Its three paragraphs set a limit, require a daily check and name the destination for any transfers. The copy published by ANVGD bears the officer’s signature.",
+            "sl": "Tipkopis v angleščini. Trije odstavki določajo zgornjo mejo, zahtevajo dnevno preverjanje in navajajo cilj morebitne premestitve. Na posnetku, ki ga je objavilo združenje ANVGD, je viden častnikov podpis."
+          }
+        },
+        {
+          "title": "I Centri Raccolta Profughi di Grado (GO) 1947–1958",
+          "url": "https://www.anvgd.it/i-centri-raccolta-profughi-di-grado-go-1947-1958/",
+          "by": "Elio Varutti · ANVGD",
+          "date": "2024-03-28",
+          "detail": {
+            "it": "Claudio Giraldi fu intervistato per telefono il 24 marzo 2024 e per posta elettronica il 27. I passi su Villa Teresa citano invece l’intervista di Antonio Boemo a Tullio Svettini del 2014.",
+            "en": "Claudio Giraldi gave a telephone interview on 24 March 2024 and followed up by email on 27 March. The passages about Villa Teresa quote Antonio Boemo’s 2014 interview with Tullio Svettini.",
+            "sl": "S Claudiem Giraldijem so se 24. marca 2024 pogovarjali po telefonu, 27. marca pa po elektronski pošti. Odlomki o vili Teresa so iz pogovora Antonia Boema s Tulliem Svettinijem iz leta 2014."
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "label": {
+            "it": "Oggetto della lettera, in inglese",
+            "en": "Subject line in the original",
+            "sl": "Zadeva v angleškem izvirniku"
+          },
+          "value": "Istrian Refugees from Pola.",
+          "originalLang": "en"
+        },
+        {
+          "label": {
+            "it": "Data del documento",
+            "en": "Date on the document",
+            "sl": "Datum na dokumentu"
+          },
+          "value": "7th February 1947",
+          "originalLang": "en"
+        }
+      ],
+      "timeline": {
+        "before": "ftt",
+        "beforeWhen": "10 febbraio / 15 settembre 1947",
+        "sortDate": "1947-02-07",
+        "era": "esodo",
+        "sourceUrl": "https://www.anvgd.it/wp-content/uploads/2024/04/crp-grado-national-archives.jpg",
+        "when": {
+          "it": "7 febbraio 1947",
+          "en": "7 February 1947",
+          "sl": "7. februar 1947"
+        },
+        "title": {
+          "it": "Gli sfollati di Pola a Grado",
+          "en": "Evacuees from Pula in Grado",
+          "sl": "Begunci iz Pulja v Gradežu"
+        },
+        "description": {
+          "it": "L’ufficio alleato di Monfalcone fissa a 144 il numero di persone da Pola che possono essere presenti a Grado nello stesso momento.",
+          "en": "The Allied office in Monfalcone limits the number of people from Pula who may be in Grado at any one time to 144.",
+          "sl": "Zavezniški urad v Tržiču omeji število beguncev iz Pulja, ki smejo biti hkrati v Gradežu, na 144."
+        }
+      }
+    },
+    {
+      "id": "le-carte-del-comune",
+      "years": "1947–1958",
+      "placeId": "grado",
+      "title": {
+        "it": "Affitti e poderi nelle carte del Comune",
+        "en": "Rents and farms in the municipal records",
+        "sl": "Najemnine in kmetije v občinskem arhivu"
+      },
+      "paragraphs": [
+        {
+          "it": "Il Comune conservò una pratica sui fitti dei profughi giuliani dal 1º dicembre 1947 al 31 agosto 1948. Per trovarla bisogna guardare l’annata 1953, busta 18, categoria XIV. Cercare solo tra i documenti del 1947 porterebbe a perderne la traccia. L’inventario registra l’oggetto della pratica. Per conoscere nomi e importi occorre consultare il fascicolo.",
+          "en": "Grado kept a file on rents for refugees from Venezia Giulia between 1 December 1947 and 31 August 1948. It is listed under 1953, in box 18, category XIV. A reader who looked only under 1947 would miss it. The inventory gives the subject of the file. The file itself is needed to look for names and amounts.",
+          "sl": "Občina je hranila spis o najemninah za begunce iz Julijske krajine za obdobje od 1. decembra 1947 do 31. avgusta 1948. V popisu je pod letom 1953, v škatli 18, kategoriji XIV. Če bi iskali le pod letom 1947, bi ga prezrli. Popis pove, o čem spis govori. Za podatke o imenih in zneskih bi morali pregledati spis."
+        },
+        {
+          "it": "Cinque annate più avanti compare un’altra possibilità per chi lasciava i centri. Nella busta 43, categoria XII del 1958, l’inventario segnala l’assegnazione di poderi dell’Ente Tre Venezie a Fossalon. Quel titolo apre una ricerca sulle famiglie che andarono a lavorare la terra. Delle famiglie Svettini e Giraldi conosciamo invece i successivi indirizzi grazie alle loro testimonianze.",
+          "en": "Five years further on, box 43, category XII for 1958, records another possibility for people leaving the centres. It lists a file on former refugees assigned farms at Fossalon by the Ente Tre Venezie. The entry offers a starting point for tracing households that went into farming. The later addresses of the Svettini and Giraldi families can be traced through their own accounts.",
+          "sl": "Pet let pozneje se v škatli 43, kategoriji XII za leto 1958, kaže še ena pot ljudi iz zbirnih centrov. Naveden je spis o beguncih, ki jim je ustanova Ente Tre Venezie dodelila kmetije v kraju Fossalon. Z njim se lahko začne raziskava družin, ki so se preživljale s kmetovanjem. Kam sta se nato odselili družini Svettini in Giraldi, vemo iz njunih pričevanj."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Archivio storico comunale di Grado · Categorie amministrative 1950–1961",
+          "url": "https://sa-fvg.cultura.gov.it/fileadmin/inventari/archivi_comunali/Comune_di_Grado._Categorie_amministrative__1950-1961___Cooperativa_archivisti_paleografi__2012_.pdf#page=7",
+          "by": "Cooperativa degli Archivisti e Paleografi di Trieste",
+          "date": "2012",
+          "detail": {
+            "it": "Pagina 7. Nella busta 18 del 1953, categoria XIV, è descritto il fascicolo sugli affitti dal dicembre 1947 all’agosto 1948.",
+            "en": "Page 7. The 1953 series, box 18, category XIV, lists a file on rent for December 1947 to August 1948.",
+            "sl": "Stran 7. V popisu za leto 1953 je pod številko 18 v kategoriji XIV naveden spis o najemninah od decembra 1947 do avgusta 1948."
+          }
+        },
+        {
+          "title": "Archivio storico comunale di Grado · Categorie amministrative 1950–1961",
+          "url": "https://sa-fvg.cultura.gov.it/fileadmin/inventari/archivi_comunali/Comune_di_Grado._Categorie_amministrative__1950-1961___Cooperativa_archivisti_paleografi__2012_.pdf#page=12",
+          "by": "Cooperativa degli Archivisti e Paleografi di Trieste",
+          "date": "2012",
+          "detail": {
+            "it": "Pagina 12. Busta 43, categoria XII, anno 1958. La voce sui poderi di Fossalon riguarda persone uscite dai centri di raccolta.",
+            "en": "Page 12. Box 43, category XII, 1958. The entry on the farms at Fossalon concerns people leaving refugee centres.",
+            "sl": "Stran 12. Škatla 43, kategorija XII, leto 1958. Zapis o kmetijah v kraju Fossalon se nanaša na begunce, ki so zapustili zbirne centre."
+          }
+        }
+      ]
+    },
+    {
+      "id": "voci-in-scena",
+      "years": "2003–2023",
+      "placeId": "grado",
+      "title": {
+        "it": "La voce di Tullio, vent’anni di distanza",
+        "en": "Tullio’s voice across twenty years",
+        "sl": "Tulliev glas v razmiku dvajsetih let"
+      },
+      "paragraphs": [
+        {
+          "it": "Nel 2003 Tullio firmò un intervento sul canto popolare di Grado. Spiegava di essersi emozionato nel sentire le bitinade e le arie da nuoto della sua Rovigno. Alla segreteria del congresso lasciò dischi con canti di entrambe le città. Vent’anni dopo, nella sala Dora Bassi di Gorizia, prestò la voce a un racconto sulla Grado delle cure di mare, scritto in tedesco da Otto von Leitgeb. La registrazione conserva il suo lavoro di interprete insieme ad Addis Brizi della Torre di Valsassina e alla violinista Enriketa Cefa.",
+          "en": "Writing about Grado’s folk songs in 2003, Tullio recalled the emotion of hearing the bitinade and arie da nuoto from his native Rovinj. He left the conference organisers discs of songs from both towns. Twenty years later, at the Dora Bassi hall in Gorizia / Gorica, he read from Otto von Leitgeb’s German story about Grado as a seaside resort, in Italian translation. The recording preserves his work alongside fellow reader Addis Brizi della Torre di Valsassina and violinist Enriketa Cefa.",
+          "sl": "Leta 2003 je Tullio v prispevku o gradeških ljudskih pesmih opisal, kako so ga ganile bitinade in arie da nuoto iz rodnega Rovinja. Organizatorjem kongresa je izročil zgoščenke s pesmimi iz obeh mest. Dvajset let pozneje je v goriški dvorani Dora Bassi nastopil z italijanskim prevodom nemške pripovedi Otta von Leitgeba o Gradežu kot obmorskem zdravilišču. Posnetek ohranja njegov nastop skupaj z bralcem Addisem Brizijem della Torre di Valsassina in violinistko Enriketo Cefa."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Tullio Svettini · Notiziario Bibliografico 43",
+          "url": "https://www.poligrafo.it/sites/default/files/notiziario_bibliografico/NB43.PDF#page=48",
+          "by": "Tullio Svettini · Giunta regionale del Veneto",
+          "date": "2003-09",
+          "detail": {
+            "it": "L’intervento firmato da Svettini racconta quali registrazioni e libretti lasciò alla segreteria del congresso. Ricorda i canti di Rovigno e gli spettacoli in piazza a Grado.",
+            "en": "In his own contribution Svettini lists the recordings and booklets he left with the conference organisers. He discusses songs from Rovinj and the performances held in the squares of Grado.",
+            "sl": "V podpisanem prispevku Svettini navaja posnetke in knjižice, ki jih je izročil organizatorjem kongresa. Spominja se pesmi iz Rovinja in gledališča na trgih v Gradežu."
+          }
+        },
+        {
+          "title": "Grado Teatro e ANVGD Gorizia hanno messo in scena le «Ondate» di Otto von Leitgeb",
+          "url": "https://www.anvgd.it/grado-teatro-e-anvgd-gorizia-hanno-messo-in-scena-le-ondate-di-otto-von-leitgeb/",
+          "by": "ANVGD Gorizia",
+          "date": "2023",
+          "detail": {
+            "it": "Il resoconto indica gli interpreti, la traduttrice del racconto tedesco, la sala e la data della lettura.",
+            "en": "The association identifies the performers, the translator of the German story and the venue and date of the reading.",
+            "sl": "Poročilo združenja navaja nastopajoče, prevajalko nemške pripovedi ter kraj in datum branja."
+          }
+        },
+        {
+          "title": "Alla scoperta del Giorno del Ricordo · Gennaio / marzo 2023",
+          "url": "https://www.anvgd.it/wp-content/uploads/2023/02/anvgd-gorizia-giorno-del-ricordo-2023.pdf#page=3",
+          "by": "ANVGD Gorizia",
+          "date": "2023",
+          "detail": {
+            "it": "Nella terza pagina del programma gli organizzatori annunciano la lettura del 3 aprile alle ore 18 nella sala Dora Bassi, in via Garibaldi 7 a Gorizia.",
+            "en": "On page three of the programme the organisers announce the reading for 6 pm on 3 April at the Dora Bassi hall, 7 Via Garibaldi, Gorizia.",
+            "sl": "Na tretji strani programa prireditelji napovedujejo branje 3. aprila ob 18. uri v dvorani Dora Bassi na ulici Garibaldi 7 v Gorici."
+          }
+        }
+      ],
+      "people": [
+        "tullio-svettini"
+      ],
+      "extraRoutes": [
+        {
+          "href": "video/otto-von-leitgeb-ondate/index.html",
+          "title": {
+            "it": "Guarda la lettura di Ondate",
+            "en": "Watch the reading of Wellenschlag",
+            "sl": "Oglejte si uprizorjeno branje novele Wellenschlag"
+          }
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "tullio-svettini",
+      "name": "Tullio Svettini",
+      "placeId": "grado",
+      "otherPlaceIds": [
+        "gorizia"
+      ],
+      "era": "esodo",
+      "when": "1949 · 2003 · 2023",
+      "publishedOn": "2026-12-02",
+      "place": {
+        "it": "Rovigno, Grado e Gorizia",
+        "en": "Rovinj / Rovigno, Grado / Gradež and Gorizia / Gorica",
+        "sl": "Rovinj, Gradež in Gorica"
+      },
+      "title": {
+        "it": "Tullio Svettini, gli aquiloni e le voci di Grado",
+        "en": "Tullio Svettini, kites and the voices of Grado",
+        "sl": "Tullio Svettini, zmaji in glasovi Gradeža"
+      },
+      "intro": {
+        "it": "Un bambino di Rovigno arrivò a Grado nel 1949. Divenuto attore, riportò in piazza le canzoni dell’isola. La sua voce si può ancora ascoltare in una lettura dell’ANVGD di Gorizia.",
+        "en": "A boy from Rovinj / Rovigno came to Grado in 1949. As an actor he brought the island’s songs to its squares. His voice can be heard in a reading recorded by ANVGD Gorizia.",
+        "sl": "Deček iz Rovinja je leta 1949 prišel v Gradež. Kot igralec je otoške pesmi znova ponesel na mestne trge. Njegov glas je mogoče slišati na posnetku branja, ki ga je objavilo goriško združenje ANVGD."
+      },
+      "headings": [
+        {
+          "it": "La stanza dei cinque",
+          "en": "Five people, one room",
+          "sl": "Pet ljudi v eni sobi"
+        },
+        {
+          "it": "Il campo dietro la villa",
+          "en": "The field behind the villa",
+          "sl": "Polje za vilo"
+        },
+        {
+          "it": "I dischi consegnati al congresso",
+          "en": "Recordings for the conference",
+          "sl": "Posnetki za kongres"
+        },
+        {
+          "it": "Una voce in scena a Gorizia",
+          "en": "Reading aloud in Gorizia",
+          "sl": "Branje na goriškem odru"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Tullio nacque nel 1941 a Rovigno. Nel 1949 la sua famiglia raggiunse Grado passando per Udine. Con il fratello Claudio, la nonna Emilia e i genitori Mario ed Eufemia si stabilì a Villa Teresa. Quando parlò con il giornalista Antonio Boemo fece i loro nomi uno per uno. Erano cinque persone a dividersi una stanza presa in affitto.",
+          "en": "Tullio was born in Rovinj / Rovigno in 1941. In 1949 his family travelled to Grado via Udine. He moved into Villa Teresa with his brother Claudio, his grandmother Emilia and his parents Mario and Eufemia. Speaking to journalist Antonio Boemo years later, he named them one by one. The five of them shared one rented room.",
+          "sl": "Tullio se je rodil v Rovinju leta 1941. Leta 1949 je njegova družina prek Vidma prišla v Gradež. Z bratom Claudiem, babico Emilio ter staršema Mariem in Eufemio se je naselil v vili Teresa. Ko je o tem pripovedoval novinarju Antoniu Boemu, je vsakega posebej imenoval. Vseh pet je živelo v eni najeti sobi."
+        },
+        {
+          "it": "Nel suo ricordo i campi dietro l’ultimo edificio di Grado erano il posto dove far volare gli aquiloni costruiti dai ragazzi. Per tenerli insieme bastava farina impastata con acqua. Quando nel 1954 la famiglia si trasferì in Colmata, anche il nuovo quartiere era a ridosso della palude. Lo sguardo di un bambino consente di ritrovare quel paesaggio ai margini della località balneare.",
+          "en": "In his account the fields beyond the last building in Grado were where children flew the kites they had made. They mixed flour paste to hold them together. In 1954 his family moved to the Colmata area, also on the edge of the marsh. A child’s memory preserves a view of the ground beyond the seaside resort.",
+          "sl": "Polja za zadnjo stavbo v Gradežu so bila po njegovem spominu kraj, kjer so otroci spuščali doma izdelane zmaje. Skupaj so jih lepili z lepilom iz moke. Leta 1954 se je družina preselila v predel Colmata, ki je prav tako mejil na močvirje. Otroški spomin je tako ohranil podobo pokrajine na robu letovišča."
+        },
+        {
+          "it": "Nel 2003, da direttore artistico di Grado Teatro, Svettini scrisse che ritrovava qualcosa della sua città natale ogni volta che ascoltava certi canti rovignesi. Al congresso sul canto popolare portò CD di Grado e Rovigno, un libretto di canti mariani e musiche composte su versi di Biagio Marin. Chiese che le voci degli anziani venissero registrate finché si potevano ancora ascoltare.",
+          "en": "In 2003 Svettini was the artistic director of Grado Teatro. He described the emotion of hearing songs from the town where he was born. At a conference on folk song he handed over CDs of music from Grado and Rovinj, a booklet of Marian hymns and settings of poems by Biagio Marin. He urged listeners to record older people’s singing while their voices could still be heard.",
+          "sl": "Kot umetniški vodja društva Grado Teatro je Svettini leta 2003 opisal, kako so ga ganile pesmi rodnega Rovinja. Na kongres o ljudskem petju je prinesel zgoščenke s pesmimi iz Gradeža in Rovinja, knjižico Marijinih pesmi in uglasbitve verzov Biagia Marina. Zavzel se je za to, da bi glasove starejših pevcev posneli, dokler jih je še mogoče slišati."
+        },
+        {
+          "it": "Il 3 aprile 2023 lesse a Gorizia Ondate, insieme ad Addis Brizi della Torre di Valsassina. Marina Bressan aveva tradotto e adattato per la scena la novella di Otto von Leitgeb. Nel filmato si può ascoltare come le voci dei due lettori e il violino di Enriketa Cefa si alternano nel raccontare un’altra epoca della città.",
+          "en": "On 3 April 2023 he joined Addis Brizi della Torre di Valsassina in Gorizia to read Wellenschlag. Marina Bressan had translated Otto von Leitgeb’s story into Italian and adapted it for the stage. In the recording the voices of the two readers and Enriketa Cefa’s violin take turns evoking an earlier Grado.",
+          "sl": "V Gorici je 3. aprila 2023 z Addisem Brizijem della Torre di Valsassina bral novelo Wellenschlag. Pripoved Otta von Leitgeba je v italijanščino prevedla in za oder priredila Marina Bressan. Na posnetku se glasova bralcev izmenjujeta z violino Enrikete Cefa in obujata podobo Gradeža iz drugega časa."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Duemila gli esuli istriani che si rifugiarono a Grado",
+          "url": "https://www.ilpiccolo.it/cronaca/duemila-gli-esuli-istriani-che-si-rifugiarono-a-grado-sc1lu3ib",
+          "by": "Antonio Boemo · Il Piccolo",
+          "date": "2014-03-16",
+          "detail": {
+            "it": "Svettini nomina le cinque persone della sua famiglia, descrive la stanza di Villa Teresa e racconta come si costruivano gli aquiloni.",
+            "en": "Svettini names the five members of his household, describes their room in Villa Teresa and recalls making kites.",
+            "sl": "Svettini našteje pet članov svoje družine, opiše sobo v vili Teresa in pojasni, kako so otroci izdelovali zmaje."
+          }
+        },
+        {
+          "title": "Teatro incontro premia Tullio Svettini, attore e dirigente dell’ANVGD Gorizia",
+          "url": "https://www.anvgd.it/teatro-incontro-premia-tullio-svettini-attore-e-dirigente-dellanvgd-gorizia/",
+          "by": "ANVGD",
+          "date": "2025-01-09",
+          "detail": {
+            "it": "Il profilo redatto in occasione del premio indica l’anno e il luogo di nascita di Svettini e le associazioni in cui ha lavorato.",
+            "en": "This profile, published to mark a theatre award, gives Svettini’s year and place of birth and names the associations he worked with.",
+            "sl": "Ob gledališki nagradi je združenje objavilo profil z letom in krajem Svettinijevega rojstva ter društvi, v katerih je deloval."
+          }
+        },
+        {
+          "title": "Tullio Svettini · Notiziario Bibliografico 43",
+          "url": "https://www.poligrafo.it/sites/default/files/notiziario_bibliografico/NB43.PDF#page=48",
+          "by": "Tullio Svettini · Giunta regionale del Veneto",
+          "date": "2003-09",
+          "detail": {
+            "it": "L’intervento firmato da Svettini racconta quali registrazioni e libretti lasciò alla segreteria del congresso. Ricorda i canti di Rovigno e gli spettacoli in piazza a Grado.",
+            "en": "In his own contribution Svettini lists the recordings and booklets he left with the conference organisers. He discusses songs from Rovinj and the performances held in the squares of Grado.",
+            "sl": "V podpisanem prispevku Svettini navaja posnetke in knjižice, ki jih je izročil organizatorjem kongresa. Spominja se pesmi iz Rovinja in gledališča na trgih v Gradežu."
+          }
+        },
+        {
+          "title": "Grado Teatro e ANVGD Gorizia hanno messo in scena le «Ondate» di Otto von Leitgeb",
+          "url": "https://www.anvgd.it/grado-teatro-e-anvgd-gorizia-hanno-messo-in-scena-le-ondate-di-otto-von-leitgeb/",
+          "by": "ANVGD Gorizia",
+          "date": "2023",
+          "detail": {
+            "it": "Il resoconto indica gli interpreti, la traduttrice del racconto tedesco, la sala e la data della lettura.",
+            "en": "The association identifies the performers, the translator of the German story and the venue and date of the reading.",
+            "sl": "Poročilo združenja navaja nastopajoče, prevajalko nemške pripovedi ter kraj in datum branja."
+          }
+        },
+        {
+          "title": "Alla scoperta del Giorno del Ricordo · Gennaio / marzo 2023",
+          "url": "https://www.anvgd.it/wp-content/uploads/2023/02/anvgd-gorizia-giorno-del-ricordo-2023.pdf#page=3",
+          "by": "ANVGD Gorizia",
+          "date": "2023",
+          "detail": {
+            "it": "Nella terza pagina del programma gli organizzatori annunciano la lettura del 3 aprile alle ore 18 nella sala Dora Bassi, in via Garibaldi 7 a Gorizia.",
+            "en": "On page three of the programme the organisers announce the reading for 6 pm on 3 April at the Dora Bassi hall, 7 Via Garibaldi, Gorizia.",
+            "sl": "Na tretji strani programa prireditelji napovedujejo branje 3. aprila ob 18. uri v dvorani Dora Bassi na ulici Garibaldi 7 v Gorici."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.anvgd.it/teatro-incontro-premia-tullio-svettini-attore-e-dirigente-dellanvgd-gorizia/",
+          "https://www.ilpiccolo.it/cronaca/duemila-gli-esuli-istriani-che-si-rifugiarono-a-grado-sc1lu3ib"
+        ],
+        [
+          "https://www.ilpiccolo.it/cronaca/duemila-gli-esuli-istriani-che-si-rifugiarono-a-grado-sc1lu3ib"
+        ],
+        [
+          "https://www.poligrafo.it/sites/default/files/notiziario_bibliografico/NB43.PDF#page=48"
+        ],
+        [
+          "https://www.anvgd.it/grado-teatro-e-anvgd-gorizia-hanno-messo-in-scena-le-ondate-di-otto-von-leitgeb/",
+          "https://www.anvgd.it/wp-content/uploads/2023/02/anvgd-gorizia-giorno-del-ricordo-2023.pdf#page=3"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "Le canzoni che volle conservare",
+          "en": "Songs he wanted to preserve",
+          "sl": "Pesmi, ki jih je želel ohraniti"
+        },
+        "body": {
+          "it": "Nell’ultima parte del suo intervento del 2003 Tullio elenca ciò che ha portato con sé. Per il lettore i CD, i canti a stampa e le poesie musicate sono tre tracce diverse del repertorio che circolava tra le due sponde.",
+          "en": "At the end of his 2003 contribution Tullio lists the material he brought with him. The discs, printed songbooks and poems set to music give a reader three ways of tracing the repertoire that circulated between the two shores.",
+          "sl": "Tullio na koncu prispevka iz leta 2003 našteje gradivo, ki ga je prinesel s seboj. Zgoščenke, natisnjene pesmi in uglasbena poezija bralcu ponujajo tri poti do repertoarja, ki je krožil med obema obalama."
+        },
+        "sourceUrl": "https://www.poligrafo.it/sites/default/files/notiziario_bibliografico/NB43.PDF#page=48"
+      },
+      "useStudyImage": true
+    },
+    {
+      "id": "claudio-giraldi",
+      "name": "Claudio Giraldi",
+      "placeId": "grado",
+      "era": "esodo",
+      "when": "1948–1958 · 2024",
+      "publishedOn": "2026-12-02",
+      "place": {
+        "it": "Fasana, Grado e Abbiategrasso",
+        "en": "Fažana / Fasana, Grado / Gradež and Abbiategrasso",
+        "sl": "Fažana, Gradež in Abbiategrasso"
+      },
+      "title": {
+        "it": "Claudio Giraldi e la stanza di Villa Minerva",
+        "en": "Claudio Giraldi and the room at Villa Minerva",
+        "sl": "Claudio Giraldi in soba v vili Minerva"
+      },
+      "intro": {
+        "it": "Claudio passò dieci anni in una camera a Grado. Propose a suo padre di scrivere o registrare i ricordi della famiglia. Nel 2024 fu il figlio a raccontare la propria esperienza.",
+        "en": "Claudio spent ten years in a room in Grado. He asked his father to write down or record what the family had lived through. In 2024 it was the son who told his own part of the story.",
+        "sl": "Claudio je deset let živel v eni sobi v Gradežu. Očetu je predlagal, naj spomine na družinsko življenje zapiše ali posname. Leta 2024 je o svoji izkušnji spregovoril sin."
+      },
+      "headings": [
+        {
+          "it": "Un viaggio in treno",
+          "en": "A journey by train",
+          "sl": "Potovanje z vlakom"
+        },
+        {
+          "it": "Dove dormiva la famiglia",
+          "en": "Where the family slept",
+          "sl": "Kje je spala družina"
+        },
+        {
+          "it": "Un’altra casa in Lombardia",
+          "en": "Another home in Lombardy",
+          "sl": "Novo bivališče v Lombardiji"
+        },
+        {
+          "it": "La memoria che Claudio raccolse",
+          "en": "The memories Claudio preserved",
+          "sl": "Spomini, ki jih je ohranil Claudio"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Claudio nacque a Fasana nel 1947. L’anno seguente Claudio e i suoi familiari arrivarono in treno al centro di smistamento di Udine. Nel suo racconto l’attesa durò circa un mese. Furono mandati a Villa Minerva, a Grado. Il padre Mario li raggiunse più tardi. I nonni materni presero un’altra strada. Dopo il centro di Bari andarono a vivere in Brasile.",
+          "en": "Claudio was born in Fažana / Fasana in 1947. The following year Claudio and his relatives reached the transit centre in Udine by train. He recalled a wait of about a month before they were sent to Villa Minerva in Grado. His father Mario joined them later. His maternal grandparents took another route, going on from the centre in Bari to live in Brazil.",
+          "sl": "Claudio se je leta 1947 rodil v Fažani. Leto pozneje so Claudio in njegovi svojci z vlakom prispeli v zbirni center v Vidmu. Po njegovem pripovedovanju so kakšen mesec čakali, preden so jih poslali v vilo Minerva v Gradežu. Oče Mario se jim je pridružil pozneje. Stara starša po materini strani sta ubrala drugo pot. Iz zbirnega centra v Bariju sta se preselila v Brazilijo."
+        },
+        {
+          "it": "Di quella stanza Claudio ricordava come ci si disponeva intorno al tavolo e poi nel letto. Le sedie erano due e il letto matrimoniale serviva a quattro persone, due da ciascun lato. Il bagno era comune. In camera c’era un lavandino che sua madre Argea considerava una fortuna. Durante il soggiorno a Grado nacque una sorella.",
+          "en": "Claudio remembered how everyone fitted around the table and into the bed. There were two chairs. Four people slept in the double bed, two at each end. The bathroom was shared, and his mother Argea considered herself fortunate to have a washbasin in the room. A sister was born during their stay in Grado.",
+          "sl": "Claudio se je spominjal, kako so se razporedili okoli mize in nato v postelji. Stola sta bila dva. Na zakonski postelji so spali štirje, po dva na vsakem koncu. Kopalnica je bila skupna. Njegova mati Argea je bila vesela, da je bil v sobi umivalnik. Med bivanjem v Gradežu se mu je rodila sestra."
+        },
+        {
+          "it": "Il padre Mario lavorava come pescatore. Dopo un grave infortunio accettò un posto da custode in un allevamento di trote ad Abbiategrasso, vicino a Milano. La famiglia lasciò Grado. Nella nuova abitazione trovò dei tavoli e dormì su quelli per sei mesi, senza luce né servizi igienici. Claudio raccontò che cosa significava dover ricominciare anche dopo aver trovato lavoro.",
+          "en": "His father Mario worked as a fisherman. After a serious injury he accepted a job as a caretaker at a trout farm in Abbiategrasso, near Milan. The family left Grado. They found tables in their new quarters and slept on them for six months, without lighting or sanitary facilities. In Claudio’s account, finding work was only the beginning of settling in.",
+          "sl": "Oče Mario je bil ribič. Po hudi poškodbi je sprejel delo oskrbnika v ribogojnici postrvi v Abbiategrassu pri Milanu. Družina je zapustila Gradež. V novem bivališču so našli mize in na njih spali šest mesecev, brez osvetljave in sanitarij. Claudio je opisal, koliko težav je družino še čakalo, čeprav je oče dobil delo."
+        },
+        {
+          "it": "A suo padre Claudio propose di scrivere o registrare i ricordi. Mario non lo fece. Nel marzo 2024 Claudio parlò per telefono con il ricercatore Elio Varutti e gli scrisse per e-mail. Da quello scambio nacque la testimonianza pubblicata dall’ANVGD. Poche settimane prima il Comune di Milano lo aveva indicato come referente delle associazioni degli esuli per la cerimonia del Giorno del Ricordo.",
+          "en": "Claudio suggested that his father write down or record his memories. Mario never did. It was his son whose account was put into writing, following a telephone conversation and an email exchange in March 2024. A few weeks earlier Milan’s city council had identified him as the exiles’ associations’ contact for the Giorno del Ricordo commemoration.",
+          "sl": "Claudio je očetu predlagal, naj svoje spomine zapiše ali posname. Mario tega ni storil. Sinovo pričevanje pa je bilo zapisano po telefonskem pogovoru in izmenjavi elektronskih sporočil marca 2024. Nekaj tednov pred tem je milanska mestna občina v sporočilu navedla, da je bil Claudio predstavnik društev izseljencev pri pripravi slovesnosti ob italijanskem dnevu spomina na fojbe in eksodus."
+        }
+      ],
+      "sources": [
+        {
+          "title": "I Centri Raccolta Profughi di Grado (GO) 1947–1958",
+          "url": "https://www.anvgd.it/i-centri-raccolta-profughi-di-grado-go-1947-1958/",
+          "by": "Elio Varutti · ANVGD",
+          "date": "2024-03-28",
+          "detail": {
+            "it": "Claudio Giraldi fu intervistato per telefono il 24 marzo 2024 e per posta elettronica il 27. I passi su Villa Teresa citano invece l’intervista di Antonio Boemo a Tullio Svettini del 2014.",
+            "en": "Claudio Giraldi gave a telephone interview on 24 March 2024 and followed up by email on 27 March. The passages about Villa Teresa quote Antonio Boemo’s 2014 interview with Tullio Svettini.",
+            "sl": "S Claudiem Giraldijem so se 24. marca 2024 pogovarjali po telefonu, 27. marca pa po elektronski pošti. Odlomki o vili Teresa so iz pogovora Antonia Boema s Tulliem Svettinijem iz leta 2014."
+          }
+        },
+        {
+          "title": "Giorno del Ricordo. La precisazione del Comune di Milano",
+          "by": "Comune di Milano",
+          "date": "2024-02-09",
+          "url": "https://www.comune.milano.it/w/giorno-del-ricordo.-la-precisazione-del-comune-di-milano",
+          "detail": {
+            "it": "Nel comunicato del 9 febbraio il Comune identifica Giraldi come presidente del comitato milanese dell’ANVGD e referente delle associazioni nella preparazione della cerimonia.",
+            "en": "In its statement of 9 February the city identifies Giraldi as the president of the Milan ANVGD committee and the associations’ contact in preparing the ceremony.",
+            "sl": "Mestna občina je v sporočilu z dne 9. februarja Giraldija navedla kot predsednika milanskega odbora ANVGD in predstavnika društev pri pripravi slovesnosti."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.anvgd.it/i-centri-raccolta-profughi-di-grado-go-1947-1958/"
+        ],
+        [
+          "https://www.anvgd.it/i-centri-raccolta-profughi-di-grado-go-1947-1958/"
+        ],
+        [
+          "https://www.anvgd.it/i-centri-raccolta-profughi-di-grado-go-1947-1958/"
+        ],
+        [
+          "https://www.anvgd.it/i-centri-raccolta-profughi-di-grado-go-1947-1958/",
+          "https://www.comune.milano.it/w/giorno-del-ricordo.-la-precisazione-del-comune-di-milano"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "Chi parlò con il ricercatore",
+          "en": "Who spoke to the researcher",
+          "sl": "Kdo se je pogovarjal z raziskovalcem"
+        },
+        "body": {
+          "it": "Nella nota «Fonte orale» Elio Varutti indica il colloquio telefonico del 24 marzo 2024 e la mail del 27. Il racconto di Claudio comprende anche parole di suo padre. Le esperienze in prima persona e ciò che Mario raccontò al figlio hanno due testimoni diversi.",
+          "en": "Under “Fonte orale” Elio Varutti dates the telephone interview to 24 March 2024 and the email to 27 March. Claudio also relays things his father told him. Identifying the speaker matters when following their different experiences.",
+          "sl": "Elio Varutti v opombi »Fonte orale« navaja telefonski pogovor 24. marca 2024 in elektronsko sporočilo 27. marca. Claudio pripoveduje tudi o tem, kar je slišal od očeta. Pri branju je pomembno vedeti, o katerih dogodkih govori sin iz lastne izkušnje in o katerih je pričal oče."
+        },
+        "sourceUrl": "https://www.anvgd.it/i-centri-raccolta-profughi-di-grado-go-1947-1958/"
+      },
+      "useStudyImage": true
+    }
+  ],
+  "image": {
+    "src": "assets/grado-porto-cartolina.webp",
+    "width": 1200,
+    "height": 790,
+    "title": {
+      "it": "Una cartolina del porto di Grado",
+      "en": "A postcard of Grado harbour",
+      "sl": "Razglednica gradeškega pristanišča"
+    },
+    "creator": {
+      "it": "Autore ignoto",
+      "en": "Unidentified creator",
+      "sl": "Neznani avtor"
+    },
+    "alt": {
+      "it": "Veduta colorata del porto. Un piroscafo si accosta alla banchina, dove aspettano adulti e un bambino. In alto si legge «Grado – Porto – Hafen».",
+      "en": "Coloured harbour view. A steamer approaches the quay where adults and a child are waiting. The inscription reads “Grado – Porto – Hafen”.",
+      "sl": "Barvni pogled na pristanišče. Parnik se približuje pomolu, kjer čakajo odrasli in otrok. Zgoraj je napis »Grado – Porto – Hafen«."
+    },
+    "credit": {
+      "it": "Il porto di Grado in una cartolina datata dal museo fra il 1900 e il 1914, alcuni decenni prima dell’arrivo delle famiglie Svettini e Giraldi. Collezione Andrzej Samek, Muzeum Historyczne w Lubinie. Autore ignoto.",
+      "en": "Grado harbour on a postcard dated by the museum to 1900–1914, several decades before the Svettini and Giraldi families arrived. Andrzej Samek collection, Muzeum Historyczne w Lubinie. Maker unknown.",
+      "sl": "Gradeško pristanišče na razglednici, ki jo muzej datira v obdobje 1900–1914, nekaj desetletij pred prihodom družin Svettini in Giraldi. Zbirka Andrzeja Sameka, Muzeum Historyczne w Lubinie. Avtor ni znan."
+    },
+    "shareSrc": "assets/grado-porto-condivisione.jpg",
+    "shareAlt": {
+      "it": "Una cartolina del porto di Grado",
+      "en": "A postcard of Grado harbour",
+      "sl": "Razglednica gradeškega pristanišča"
+    },
+    "url": "https://bibliotekamiedziowa.pl/dlibra/publication/11650/edition/11141",
+    "license": "Public Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "catalogue": {
+      "id": "grado-porto-hafen",
+      "title": {
+        "it": "Una cartolina del porto di Grado",
+        "en": "A postcard of Grado harbour",
+        "sl": "Razglednica gradeškega pristanišča"
+      },
+      "originalTitle": "Grado – Porto – Hafen",
+      "by": {
+        "it": "Autore ignoto · digitalizzazione del Muzeum Historyczne w Lubinie",
+        "en": "Unknown maker · digitised by Muzeum Historyczne w Lubinie",
+        "sl": "Neznani avtor · digitaliziral Muzeum Historyczne w Lubinie"
+      },
+      "date": "1900–1914",
+      "topic": "Ritratti e luoghi",
+      "rights": {
+        "it": "Il museo registra la cartolina come opera di pubblico dominio. La veduta è riprodotta dal recto della scansione. Per le anteprime è stato usato un ritaglio.",
+        "en": "The museum catalogues the postcard as public domain. The view comes from the front of the scan, with a crop used for previews.",
+        "sl": "Muzej razglednico uvršča med dela v javni domeni. Prikazana je sprednja stran digitalnega posnetka, v predogledih pa njen izrez."
+      },
+      "note": {
+        "it": "La doppia scritta «Porto – Hafen» si rivolgeva ai lettori italiani e tedeschi che frequentavano la località balneare prima della Prima guerra mondiale.",
+        "en": "The paired labels “Porto” and “Hafen” addressed Italian- and German-speaking readers in the years before the First World War.",
+        "sl": "Besedi »Porto« in »Hafen« sta pred prvo svetovno vojno nagovarjali italijansko in nemško govoreče bralce."
+      },
+      "license": "Public Domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  }
+}
