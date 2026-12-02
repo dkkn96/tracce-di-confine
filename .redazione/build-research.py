@@ -51,7 +51,7 @@ HOME = {
     "el-shatt": ("1943–1946", "Profughi dalmati a El Shatt", "assets/el-shatt-gilmore-band-1944.jpg"),
     "voci-istriane": ("1904–2015", "Le voci istroromene", "assets/istroromeno-calindaru-1905.webp"),
     "profughi": ("1915–1919", "Famiglie in fuga dal fronte dell’Isonzo", "assets/wagna-ingresso-1915.webp"),
-    "abitare": ("1947–2007", "Vivere tra Gorizia e Nova Gorica", "assets/gorizia-piazzale-2010.webp"),
+    "abitare": ("1947–2023", "Vivere tra Gorizia e Nuova Gorizia", "assets/gorizia-piazzale-2010.webp"),
     "trattati": ("1920–1977", "Il confine nei trattati", "assets/trattato-opzione.webp"),
     "nomi": ("Toponomastica", "I nomi dei luoghi", "assets/trieste-1959-golfo-768.webp"),
     "miniere": ("Storia del lavoro", "Le miniere dell’Istria", "assets/martinuzzi-lapide-albona.webp"),
@@ -331,6 +331,13 @@ def chapters_page(data, names):
                            f' aria-controls="{panel}" aria-expanded="false">{play_label}</button> '
                            + a(watch_url, external_label)
                            + f'<div id="{panel}" hidden></div></div>')
+        if broadcast := c.get("broadcast"):
+            watch_url = broadcast["watchUrl"]
+            if watch_url not in {source["url"] for source in c["sources"]}:
+                raise ValueError(f'Broadcast missing from chapter sources: {watch_url}')
+            paragraphs += (f'<aside class="verg-external chapter-interview"><h3>{escape(line(broadcast["title"]))}</h3>'
+                           f'<p>{escape(line(broadcast["credit"]))}</p>'
+                           + a(watch_url, "Apri il servizio su RaiNews") + '</aside>')
         if c.get("evidence"):
             pairs = []
             for entry in c["evidence"]:

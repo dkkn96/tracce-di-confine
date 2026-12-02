@@ -137,6 +137,10 @@ const researchConnections = {
       "title": "Una casa a Campagnuzza, una famiglia a New York"
     },
     {
+      "href": "studi/abitare/index.html#un-libro-per-sessantacinque-studenti",
+      "title": "Ljubka Šorli, un libro per sessantacinque studenti"
+    },
+    {
       "href": "studi/gorizia-in-volo/index.html#delavnica-via-cappella",
       "title": "Una bottega, due fratelli"
     },
@@ -239,6 +243,10 @@ const researchConnections = {
     {
       "href": "studi/abitare/index.html#marija-mercina-scuola-e-confine",
       "title": "Marija Mercina fra il ginnasio, i ciliegi e il confine"
+    },
+    {
+      "href": "studi/abitare/index.html#un-libro-per-sessantacinque-studenti",
+      "title": "Ljubka Šorli, un libro per sessantacinque studenti"
     }
   ],
   "vite/anita-glavicich": [
@@ -257,6 +265,12 @@ const researchConnections = {
     {
       "href": "studi/abitare/index.html#anita-glavicich",
       "title": "Una casa a Campagnuzza, una famiglia a New York"
+    }
+  ],
+  "vite/ljubka-sorli": [
+    {
+      "href": "studi/abitare/index.html#un-libro-per-sessantacinque-studenti",
+      "title": "Ljubka Šorli, un libro per sessantacinque studenti"
     }
   ],
   "luoghi/zara": [
@@ -3478,6 +3492,47 @@ const researchDocuments = [
     "origin": "Il resoconto della presentazione del volume del 2019 su Campagnuzza cita Anita fra le persone delle quali Francesca Santoro ha raccolto la testimonianza.",
     "link": "Apri la fonte"
   },
+  "ricerca-e321c5f55e1fdf": {
+    "title": "Spomin na Ljubko Šorli",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-8VBYIZDY/dd1576ab-6abb-4a27-8eae-8ee7eb731825/PDF#page=6",
+    "by": "Novi glas · dLib.si",
+    "date": "29. 5. 2003",
+    "origin": "Numero 21, pagina 6. La cronaca identifica i premiati, il luogo della cerimonia e il libro consegnato a ciascuno.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9ccae0875c5ee4": {
+    "title": "Bilten ob štiridesetletnici zveze pokrajinskih slavističnih društev",
+    "url": "https://zdsds.si/wp-content/uploads/2019/01/zbornik2015.pdf#page=59",
+    "by": "Zveza društev Slavistično društvo Slovenije",
+    "date": "2015",
+    "origin": "A pagina 59 l’associazione ricostruisce l’uscita del volume nel maggio 2002 e la presentazione del 17 marzo 2003.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a5bbea82769b34": {
+    "title": "Navdušujoča raznolikost: pogovori z goriškimi besednimi ustvarjalkami",
+    "url": "https://projects.ung.si/besedne-ustvarjalke/navdusujoca-raznolikost_ver0.2.pdf#page=18",
+    "by": "Katja Mihurko Poniž e Nejc Rožman Ivančič (a cura) · Università di Nuova Gorizia",
+    "date": "2014",
+    "origin": "Profilo e intervista di Ariana Šuligoj, pp. 18–27 del PDF. Mercina parla dello sloveno nella sua famiglia, della scelta di insegnare e della scrittura. Il volume uscì nel 2014.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-f28aeb228c2fb3": {
+    "title": "Ljubka (multimedijska monodrama)",
+    "url": "https://jasminkovic.com/sl/ljubka/",
+    "by": "Jasmin Kovic",
+    "date": "3. 11. 2023",
+    "origin": "Scheda della regista con interprete, autori delle proiezioni, musica e provenienza degli estratti radiofonici.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6dddd5d7299871": {
+    "title": "Poklon Občine Tolmin Ljubki Šorli",
+    "url": "https://www.rainews.it/tgr/fjk/video/2023/10/poklon-obcine-tolmin-ljubki-sorli-cbe37138-d694-40a4-a02e-cbbebbd27ffe.html",
+    "by": "Ines Škabar · Rai TGR Furlanija Julijska krajina",
+    "date": "18. 10. 2023",
+    "origin": "Servizio televisivo in sloveno di 3 minuti e 1 secondo, con interventi della regista e dei rappresentanti del comune di Tolmino.",
+    "link": "Apri la fonte"
+  },
   "ricerca-5d615a3b202b60": {
     "title": "Razmislek o biografskem odtisu Edvarda Ravnikarja (1907–1993) v povezavi z Novo Gorico",
     "url": "https://ojs.zrc-sazu.si/izvestje/article/view/13554",
@@ -3517,15 +3572,6 @@ const researchDocuments = [
     "date": "02.07.2022",
     "origin": "La cronaca locale ricorda più generazioni di bambini cui Anita insegnò. Il passo citato sulla fuga proviene dal racconto raccolto dall’ANVGD.",
     "link": "Apri la fonte"
-  },
-  "ricerca-a5bbea82769b34": {
-    "title": "Navdušujoča raznolikost: pogovori z goriškimi besednimi ustvarjalkami",
-    "url": "https://projects.ung.si/besedne-ustvarjalke/navdusujoca-raznolikost_ver0.2.pdf#page=18",
-    "by": "Katja Mihurko Poniž e Nejc Rožman Ivančič (a cura) · Università di Nuova Gorizia",
-    "date": "2014",
-    "origin": "Profilo e intervista di Ariana Šuligoj, pp. 18–27 del PDF. Mercina parla dello sloveno nella sua famiglia, della scelta di insegnare e della scrittura. Il volume uscì nel 2014.",
-    "link": "Apri la fonte",
-    "localizedBy": true
   },
   "ricerca-c4e4e204393f1d": {
     "title": "Vsakdo je vreden, da ga učiš slovenščino",
@@ -12245,6 +12291,23 @@ const researchDocuments = [
         "title": "Diritti scritti e trasformazioni incompiute"
       },
       "san-giovanni-diritti-e-leggi"
+    ]
+  },
+  {
+    "before": "remembrance",
+    "beforeWhen": null,
+    "sortDate": "2003-05-21",
+    "row": [
+      "21 maggio 2003",
+      "Gli studenti ricevono il libro su Ljubka Šorli",
+      "Nel municipio di Nuova Gorizia i 65 premiati della competizione Cankar ricevono Pogovori srca. Interviene la curatrice Marija Mercina.",
+      "frontiera",
+      "ricerca-e321c5f55e1fdf",
+      {
+        "href": "studi/abitare/index.html#un-libro-per-sessantacinque-studenti",
+        "title": "Ljubka Šorli, un libro per sessantacinque studenti"
+      },
+      "abitare-un-libro-per-sessantacinque-studenti"
     ]
   }
 ]) {
