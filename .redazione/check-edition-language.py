@@ -63,7 +63,7 @@ LEXICONS = {
         "will", "would", "should", "could", "these", "those", "not", "for", "by", "on", "at",
     },
     "sl": {
-        "zgodba", "zgodbe", "zgodbo", "zgodb", "iz", "je", "so", "se", "ki", "da", "v", "na", "za",
+        "viri", "zgodba", "zgodbe", "zgodbo", "zgodb", "iz", "je", "so", "se", "ki", "da", "v", "na", "za",
         "od", "pri", "kot", "tudi", "med", "ob", "po", "pred", "potem", "bila", "bilo", "bili",
         "bile", "bil", "bodo", "lahko", "kjer", "saj", "brez", "ter", "ali", "svoj", "svoja",
         "svoje", "svoji", "njen", "njegov", "njihov", "njihova", "njihove", "njegova", "njegove",
@@ -74,7 +74,7 @@ LEXICONS = {
 STRONG_CUES = {
     "it": {"il", "lo", "la", "gli", "le", "un", "uno", "una", "della", "delle", "degli", "dalla", "dalle", "che", "non", "sono", "era", "erano", "fu", "mentre", "dopo", "quando", "dove", "questa", "questo"},
     "en": {"the", "and", "of", "with", "from", "was", "were", "which", "who", "whose", "their", "because", "through", "between", "under", "into", "while", "when", "where", "has", "have", "had", "will", "would", "should", "could"},
-    "sl": {"zgodba", "zgodbe", "zgodbo", "zgodb", "je", "so", "se", "ki", "da", "iz", "bila", "bilo", "bili", "bile", "bil", "bodo", "lahko", "kjer", "saj", "brez", "ter", "svoj", "svoja", "svoje", "svoji", "njen", "njegov", "njihov", "mesto", "mesta", "mestu", "časa", "času", "članku", "časopis", "časopisa"},
+    "sl": {"viri", "zgodba", "zgodbe", "zgodbo", "zgodb", "je", "so", "se", "ki", "da", "iz", "bila", "bilo", "bili", "bile", "bil", "bodo", "lahko", "kjer", "saj", "brez", "ter", "svoj", "svoja", "svoje", "svoji", "njen", "njegov", "njihov", "mesto", "mesta", "mestu", "časa", "času", "članku", "časopis", "časopisa"},
 }
 UI_MARKERS = {
     "it": {"cerca", "cercare", "qualsiasi", "lingua", "lingue", "scegli", "seleziona", "mostra", "apri", "leggi", "torna", "vai", "contenuto", "ricerca", "ricerche", "storie", "storia", "tutti", "tutte", "altre", "altro", "confronta", "ingrandisci", "passaggi", "percorso", "luogo", "nome", "nomi"},
@@ -808,6 +808,8 @@ def run_self_test() -> int:
 
     wrong = "Zgodbe iz Pulja"
     assert foreign_language(wrong, "en") is not None, "Slovene phrase in English must be detected"
+    assert foreign_language("Viri za to zgodbo", "en") is not None, "A foreign bibliography heading must be detected"
+    assert foreign_language("Viri za to zgodbo", "sl") is None
     assert foreign_language(wrong, "sl") is None, "Correct Slovene phrase must pass for SL"
     assert foreign_language(POLA_CARD_BAD_EN_LEAD, "en") is not None
     assert foreign_language(POLA_CARD_BAD_EN_LEAD, "sl") is None

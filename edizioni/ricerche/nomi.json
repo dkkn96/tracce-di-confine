@@ -1469,6 +1469,17 @@
           "title": "Rovinjske tabakine",
           "by": "Martina Ivančić · Istrapedia",
           "url": "https://www.istrapedia.hr/en/natuknice/1732/rovinjske-tabacchine"
+        },
+        {
+          "title": "Renata Budicin, esule rovignese cresciuta nel campo profughi di Laterina",
+          "url": "https://www.anvgd.it/renata-budicin-esule-rovignese-cresciuta-nel-campo-profughi-di-laterina/",
+          "by": "Elio Varutti · ANVGD",
+          "date": "2024",
+          "detail": {
+            "it": "Intervista telefonica del 19 settembre 2024. L’autore distingue il racconto di Renata dai documenti del padre, dall’elenco comunale (fascicolo 115) e dai registri parrocchiali. La famiglia ha messo a disposizione anche fotografie e una tessera dell’associazione.",
+            "en": "Telephone interview on 19 September 2024. The author distinguishes Renata’s account from her father’s papers, the municipal list (file 115) and parish records. The family also supplied photographs and an association membership card.",
+            "sl": "Telefonski pogovor z dne 19. septembra 2024. Avtor loči Renatino pripoved od očetovih listin, občinskega seznama (spis 115) in župnijskih knjig. Družina je prispevala tudi fotografije in člansko izkaznico združenja."
+          }
         }
       ],
       "mapEntry": {
@@ -1484,11 +1495,94 @@
           "sl": "Leta 1872 so v Rovinju odprli tobačno tovarno. Med prvimi delavkami, vpisanimi v njene knjige, sta bili Maria Longo in Maria Devescovi. Več kot stoletje pozneje je njihovo delo našlo pot tudi na gledališki oder."
         },
         "text": {
-          "it": "La fabbrica impiegava soprattutto donne. Nei registri si possono seguire singole assunzioni, mentre le fotografie della collezione museale mostrano persone e spazi di lavoro. Lo spettacolo Le tabacchine riprende la memoria del mestiere dal punto di vista di una compagnia teatrale contemporanea.",
-          "en": "Most of the factory workers were women. Entries in the workforce registers can identify individual hires, while the museum’s photographs show people and workspaces. In Le tabacchine, a contemporary theatre company revisits the workers’ lives.",
-          "sl": "V tovarni so bile zaposlene predvsem ženske. V knjigah zaposlenih je mogoče slediti posameznim zaposlitvam, na muzejskih fotografijah pa vidimo ljudi in delovne prostore. V predstavi Le tabacchine sodobna gledališka skupina oživlja spomin na delo tobačnih delavk."
+          "it": "Dal racconto di Renata Budicin emerge il nome di sua madre, Giovanna Sestan, operaia della manifattura. Dopo la partenza del gennaio 1949 la storia continua in Toscana. Per le date si possono seguire i documenti di famiglia e l’elenco del Comune di Laterina. Per la vita nella baracca si torna alla voce di Renata.",
+          "en": "Renata Budicin’s account names her mother, Giovanna Sestan, as a factory worker. After the family left in January 1949 the story continues in Tuscany. Family papers and a list kept by the municipality of Laterina help date the journey. For life in the barrack, readers can turn to Renata’s own voice.",
+          "sl": "V pripovedi Renate Budicin izvemo za njeno mater Giovanno Sestan, delavko v tobačni tovarni. Po odhodu januarja 1949 se zgodba nadaljuje v Toskani. Datume lahko spremljamo v družinskih dokumentih in na občinskem seznamu v Laterini. O življenju v barakah pripoveduje Renata sama."
         },
-        "people": []
+        "people": [
+          "renata-budicin"
+        ]
+      }
+    },
+    {
+      "id": "santa-croce-trieste",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Santa Croce"
+        },
+        {
+          "lang": "sl",
+          "name": "Križ"
+        },
+        {
+          "lang": "sl",
+          "name": "Sveti Križ"
+        }
+      ],
+      "note": {
+        "it": "Alla voce n. 24 del censimento del 1910 si leggono Santa Croce e Sveti Križ. Il museo locale oggi usa Križ nell’indirizzo. La carta indica il centro dell’abitato sul ciglione carsico.",
+        "en": "Entry 24 in the 1910 census gives Santa Croce and Sveti Križ. The local museum uses Križ in its address today. The map marks the village on the edge of the Karst plateau.",
+        "sl": "V popisu leta 1910 sta v vrstici 24 navedeni imeni Santa Croce in Sveti Križ. Krajevni muzej danes v naslovu uporablja ime Križ. Na zemljevidu je označeno središče naselja na kraškem robu."
+      },
+      "sources": [
+        {
+          "title": "Spezialortsrepertorium für das Österreichisch-Illyrische Küstenland, S. 4",
+          "url": "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=18",
+          "by": "K. k. Statistische Zentralkommission · SIstory",
+          "date": "1918",
+          "detail": {
+            "it": "La riga 24 e il sottostante elenco delle località si leggono sulla stessa pagina. In basso il riepilogo distingue città, sobborghi e altipiano di Trieste.",
+            "en": "Row 24 and the corresponding list of component localities appear on the same page. At the foot of the page a summary distinguishes the city centre, suburbs and upland district of Trieste / Trst.",
+            "sl": "Vrstica 24 in pripadajoči seznam delov naselja sta na isti strani. Na dnu je povzetek, ki loči mesto, predmestja in tržaško okolico na planoti."
+          }
+        },
+        {
+          "title": "Il Museo della Pesca del Litorale Triestino",
+          "by": "Ribiški muzej tržaškega primorja / Museo della pesca del Litorale triestino",
+          "url": "https://www.ribiski-muzej.it/muzej/?lang=it",
+          "detail": {
+            "it": "La presentazione della collezione descrive attrezzi, documenti e fotografie esposti e l’uso di didascalie in italiano, sloveno e inglese.",
+            "en": "The museum introduces its collection of tools, documents and photographs, with captions in Italian, Slovene and English.",
+            "sl": "Muzej predstavlja zbirko orodja, dokumentov in fotografij ter pojasnjuje, da so opisi v italijanščini, slovenščini in angleščini."
+          }
+        },
+        {
+          "title": "Santa Croce di Trieste · Getty Thesaurus of Geographic Names 7040534",
+          "by": "Getty Research Institute",
+          "url": "https://www.getty.edu/vow/TGNFullDisplay?find=Santa+Croce&place=inhabited+place&nation=Italy&subjectid=7040534",
+          "detail": {
+            "it": "Il repertorio geografico indica il punto dell’abitato a 45,7347° N, 13,6928° E.",
+            "en": "The gazetteer gives the settlement point as 45.7347° N, 13.6928° E.",
+            "sl": "Imenik za naselje navaja točko 45,7347° s. š., 13,6928° v. d."
+          }
+        },
+        {
+          "title": "Visita / Obisk",
+          "by": "Ribiški muzej tržaškega primorja / Museo della pesca del Litorale triestino",
+          "url": "https://www.ribiski-muzej.it/visita-2/?lang=it"
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Carso triestino",
+          "en": "The Karst above Trieste",
+          "sl": "Tržaški Kras"
+        },
+        "years": "1910–2026",
+        "intro": {
+          "it": "A Santa Croce i nomi del paese compaiono su una tavola statistica austriaca e oggi all’ingresso di un museo. Nel 1910 il censimento distingueva il paese da Fonti di Aurisina. Il museo conserva le tracce del lavoro delle famiglie che scendevano dall’altopiano verso il mare.",
+          "en": "The names of Santa Croce / Križ appear in an Austrian statistical table and today at a museum entrance. In 1910 the census distinguished the village from Fonti di Aurisina. The museum preserves traces of the families who descended from the plateau to work along the coast.",
+          "sl": "Imena Križa najdemo v avstrijski statistični preglednici in danes pri vhodu v krajevni muzej. Popis iz leta 1910 je ločil vas od kraja, navedenega kot Fonti di Aurisina. Muzej hrani sledi dela družin, ki so se s planote spuščale na obalo."
+        },
+        "text": {
+          "it": "Il Museo della pesca del Litorale triestino si trova nella parte occidentale del paese. Nelle sale gli attrezzi, gli arnesi e le fotografie raccontano il lavoro delle comunità slovene sulla costa fra Trieste e le foci del Timavo.",
+          "en": "The fishing museum is on the western side of the village. Tools, equipment and photographs document the work of Slovene communities along the coast between Trieste and the mouth of the Timavo.",
+          "sl": "Ribiški muzej tržaškega primorja stoji v zahodnem delu vasi. Orodje, oprema in fotografije prikazujejo delo slovenskih skupnosti na obali med Trstom in izlivom Timave."
+        },
+        "people": [
+          "danilo-sedmak"
+        ]
       }
     }
   ],
@@ -1697,7 +1791,14 @@
           "en": "The tobacco workers of Rovinj / Rovigno",
           "sl": "Tobačne delavke v Rovinju"
         }
-      }
+      },
+      "study": [
+        "tabacco-adriatico",
+        "rovigno-1872"
+      ],
+      "people": [
+        "renata-budicin"
+      ]
     },
     {
       "place": "Santa Croce",

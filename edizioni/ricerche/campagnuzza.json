@@ -1098,7 +1098,11 @@
           "en": "Treaty and implementing decree, official legal sources",
           "sl": "Pogodba in izvedbeni odlok, uradna pravna vira"
         },
-        "date": "10 febbraio; 15–16 settembre; 28 novembre / 24 dicembre 1947",
+        "date": {
+          "it": "10 febbraio, 15–16 settembre, 28 novembre e 24 dicembre 1947",
+          "en": "10 February, 15–16 September, 28 November and 24 December 1947",
+          "sl": "10. februar, 15.–16. september, 28. november in 24. december 1947"
+        },
         "reference": {
           "it": "Trattato, art. 3(vi), supplemento ordinario alla Gazzetta Ufficiale n. 295, 24 dicembre 1947, p. stampata 43 (PDF p. 43); D.L.C.P.S. n. 1430, artt. 1, 3 e 4, supplemento ordinario, p. stampata 2 (PDF p. 2). La Raccolta dei Trattati ONU registra l’entrata in vigore internazionale il 15 settembre.",
           "en": "Treaty, Article 3(vi), ordinary supplement to Gazzetta Ufficiale no. 295, 24 December 1947, printed p. 43 (PDF p. 43); decree no. 1430, Articles 1, 3 and 4, ordinary supplement, printed p. 2 (PDF p. 2). The UN Treaty Collection records international entry into force on 15 September.",
@@ -1152,7 +1156,11 @@
           "sl": "Sekundarni prepis občinskega akta iz leta 1949",
           "en": "A secondary transcription of a 1949 municipal act"
         },
-        "date": "21 aprile 1949",
+        "date": {
+          "it": "21 aprile 1949",
+          "en": "21 April 1949",
+          "sl": "21. april 1949"
+        },
         "reference": {
           "it": "Giunta municipale di Gorizia, delibera n. 480-49, trascritta in Kuzmin e Santoro, Il villaggio dell’esule, 2007, pp. 16–18.",
           "sl": "Občinski odbor Gorice, sklep št. 480-49, prepisan v: Kuzmin in Santoro, Il villaggio dell’esule, 2007, str. 16–18.",
@@ -1188,7 +1196,11 @@
           "sl": "Zgodovinski članek, ki navaja sočasno župnijsko kroniko",
           "en": "A historical article citing a contemporary parish chronicle"
         },
-        "date": "19 febbraio 1950, citato nel 2017",
+        "date": {
+          "it": "19 febbraio 1950, citato nel 2017",
+          "en": "19 February 1950, quoted in 2017",
+          "sl": "19. februar 1950, citirano leta 2017"
+        },
         "reference": {
           "it": "Christian Massaro, “1947–1969: don Luciano Manzin racconta il Villaggio dell’Esule”, BorcSanRoc 29 (2017), PDF p. 3.",
           "sl": "Christian Massaro, “1947–1969: don Luciano Manzin racconta il Villaggio dell’Esule”, BorcSanRoc 29 (2017), str. 3 v PDF.",
@@ -1224,7 +1236,11 @@
           "sl": "Sočasni uradni odlok; digitalni izsek iz uradnega lista",
           "en": "A contemporary official decree; digital crop of the issue"
         },
-        "date": "21 marzo 1956; pubblicato l’8 maggio 1956",
+        "date": {
+          "it": "21 marzo 1956, pubblicato l’8 maggio 1956",
+          "en": "21 March 1956, published on 8 May 1956",
+          "sl": "21. marec 1956, objavljeno 8. maja 1956"
+        },
         "reference": {
           "it": "D.P.R. 21 marzo 1956, n. 339, Gazzetta Ufficiale n. 112, p. 1602.",
           "sl": "Odlok predsednika republike št. 339 z dne 21. marca 1956, Gazzetta Ufficiale št. 112, str. 1602.",
@@ -1296,7 +1312,11 @@
           "en": "Retrospective family testimony published in a local-history book",
           "sl": "Retrospektivno družinsko pričevanje, objavljeno v knjigi lokalne zgodovine"
         },
-        "date": "Intervista raccolta/pubblicata nel 2007; trasferimento ricordato: maggio 1950",
+        "date": {
+          "it": "Il trasferimento del maggio 1950 nel ricordo pubblicato nel 2007",
+          "en": "The May 1950 move as recalled in a testimony published in 2007",
+          "sl": "Selitev maja 1950 v pričevanju, objavljenem leta 2007"
+        },
         "reference": {
           "it": "Diego Kuzmin e Francesca Santoro, Il villaggio dell’esule. Storia della Campagnuzza e della sua chiesa, Gorizia: Edizioni ANVGD, 2007, pp. 41–42.",
           "en": "Diego Kuzmin and Francesca Santoro, Il villaggio dell’esule. Storia della Campagnuzza e della sua chiesa, Gorizia: Edizioni ANVGD, 2007, pp. 41–42.",

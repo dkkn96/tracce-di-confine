@@ -14,14 +14,16 @@ DATA = SITE / "edizioni/ricerche"
 BASE = "https://dkkn96.github.io/tracce-di-confine/"
 GROUPS = {
     "Famiglie e spostamenti": ("grado-profughi", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
-    "Lavoro e città": ("saline-di-pirano", "corso-9", "savrinke", "servola", "ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
-    "Scuola e lingue": ("carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
+    "Lavoro e città": ("tabacco-adriatico", "saline-di-pirano", "corso-9", "savrinke", "servola", "ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
+    "Scuola e lingue": ("carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
     "Guerra e persecuzioni": ("fiume-1813", "persecuzioni", "el-shatt"),
     "Leggere le fonti": ("censimento-1910", "confronti", "trattati", "archivi", "nomi", "lessico"),
 }
 ORDER = [slug for group in GROUPS.values() for slug in group]
-FEATURED = ("saline-di-pirano", "censimento-1910", "grado-profughi", "carso-in-pagina")
+FEATURED = ("tabacco-adriatico", "saline-di-pirano", "censimento-1910", "grado-profughi")
 HOME = {
+    "carolina-luzzatto-stampa": ("1883–1899", "Gorizia", "assets/luzzatto-soca-1889-cover.webp"),
+    "tabacco-adriatico": ("1872–2024", "Rovigno e Pola", "assets/manifattura-rovigno-2021.webp"),
     "censimento-1910": ("1910–1918", "Trieste e Gorizia", "assets/censimento-1910-trieste.webp"),
     "saline-di-pirano": ("1816–2026", "Pirano", "assets/saline-pirano-jarba-2010-480.webp"),
     "grado-profughi": ("1947–2023", "Grado", "assets/grado-porto-cartolina.webp"),
@@ -55,7 +57,8 @@ PLACE_LABELS = {"trieste":"Trieste / Trst", "gorizia":"Gorizia / Gorica e Nova G
 PLACE_LABELS.update({"arbe":"Arbe / Rab", "pisino":"Pisino / Pazin", "split":"Spalato / Split", "zara":"Zara / Zadar", "pedena":"Pedena / Pićan", "parenzo":"Parenzo / Poreč", "lipa":"Lipa", "borovnica":"Borovnica", "beram":"Vermo / Beram"})
 PLACE_LABELS.update({"seiane":"Seiane / Žejane", "susgnevizza":"Susgnevizza / Šušnjevica", "gimino":"Gimino / Žminj", "bergodaz":"Bergodaz / Brgudac", "el-shatt":"El Shatt"})
 PLACE_LABELS.update({"tomaj":"Tomadio / Tomaj", "grado":"Grado / Gradež",
-                     "pirano":"Pirano / Piran", "rovigno":"Rovigno / Rovinj"})
+                     "pirano":"Pirano / Piran", "rovigno":"Rovigno / Rovinj",
+                     "santa-croce-trieste":"Santa Croce / Križ"})
 LANGS = {"it":"Italiano","sl":"Slovenščina","hr":"Hrvatski","de":"Deutsch","en":"English","la":"Latina","fur":"Furlan","vec":"Vèneto","hu":"Magyar","ruo":"Vlaški / Žejanski","ar":"العربية"}
 PUBLISHERS = {"gazzettaufficiale.it":"Gazzetta Ufficiale", "treaties.un.org":"United Nations Treaty Collection", "digitallibrary.un.org":"United Nations Digital Library", "doi.org":"Benedetto Zaccaria · Cold War History"}
 DATES = {"gazzettaufficiale.it/eli/gu/1920":"1920", "gazzettaufficiale.it/eli/gu/1947":"1947", "080000028028c6f9":"1947", "080000028014704f":"1954", "record/593473":"1954", "08000002800cda20":"1975–1977", "10.1080/14682745":"2019–2020"}

@@ -73,7 +73,28 @@
           }
         }
       ],
-      "people": []
+      "people": [],
+      "timeline": {
+        "before": "priv-746",
+        "sortDate": "1816",
+        "when": {
+          "it": "1816",
+          "en": "1816",
+          "sl": "1816"
+        },
+        "era": "porti",
+        "title": {
+          "it": "Un catasto per le saline di Pirano",
+          "en": "A register for the Piran salt pans",
+          "sl": "Kataster piranskih solin"
+        },
+        "description": {
+          "it": "Il riepilogo dei fondi censiti riporta 148 proprietari. Consente di distinguere chi era titolare dei bacini dalle famiglie che vi lavoravano.",
+          "en": "The summary of the registered salt fields lists 148 owners. It distinguishes ownership of the basins from the work of the families who tended them.",
+          "sl": "V povzetku popisanih solnih polj je navedenih 148 lastnikov. Ta podatek omogoča razlikovanje med lastništvom bazenov in delom družin v solinah."
+        },
+        "sourceUrl": "https://dlib.si/details/URN:NBN:SI:DOC-N26D61ZL"
+      }
     },
     {
       "id": "modernizzazione-lera",

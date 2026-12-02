@@ -129,8 +129,28 @@ const researchConnections = {
       "title": "Una casa a Campagnuzza, una famiglia a New York"
     },
     {
+      "href": "studi/tabacco-adriatico/index.html#gorizia-proposta-1947",
+      "title": "Una proposta per Gorizia, poi una fabbrica distinta"
+    },
+    {
       "href": "studi/san-giovanni/index.html#giornale-e-assemblee-gorizia",
       "title": "Il giornale e le assemblee nei reparti di Gorizia"
+    },
+    {
+      "href": "studi/carolina-luzzatto-stampa/index.html#una-pagina-due-citta",
+      "title": "Una pagina, due città immaginate"
+    },
+    {
+      "href": "studi/carolina-luzzatto-stampa/index.html#firma-e-data",
+      "title": "Una firma che non è un nome"
+    },
+    {
+      "href": "studi/carolina-luzzatto-stampa/index.html#redattore-firma-responsabile",
+      "title": "Cronaca, firma e responsabilità"
+    },
+    {
+      "href": "studi/carolina-luzzatto-stampa/index.html#la-direttrice-e-la-prova",
+      "title": "La direttrice e la prova"
     },
     {
       "href": "studi/censimento-1910/index.html#gorizia",
@@ -409,6 +429,62 @@ const researchConnections = {
       "title": "La Neptunia da Genova a Melbourne"
     }
   ],
+  "luoghi/rovigno": [
+    {
+      "href": "studi/tabacco-adriatico/index.html#rovigno-1872",
+      "title": "La manifattura e le sue operaie"
+    },
+    {
+      "href": "studi/tabacco-adriatico/index.html#renata-budicin",
+      "title": "Le scarpe di Libera nel conto dell’assistenza"
+    },
+    {
+      "href": "studi/nomi/index.html#rovigno",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "luoghi/pola": [
+    {
+      "href": "studi/tabacco-adriatico/index.html#pola-1920",
+      "title": "Pola: una fabbrica statale e la chiusura del 1947"
+    },
+    {
+      "href": "studi/tabacco-adriatico/index.html#trasferimenti-italia",
+      "title": "Dalle manifatture istriane alle fabbriche italiane"
+    },
+    {
+      "href": "studi/confronti/index.html#bronzin",
+      "title": "Quando partì la famiglia Bronzin?"
+    },
+    {
+      "href": "studi/confronti/index.html#micheletti",
+      "title": "Tre date per una medaglia"
+    },
+    {
+      "href": "studi/trattati/index.html#parigi",
+      "title": "L’opzione dentro una famiglia"
+    },
+    {
+      "href": "studi/nomi/index.html#pola",
+      "title": "Repertorio dei nomi dei luoghi"
+    },
+    {
+      "href": "studi/lessico/index.html#esodo-opzione",
+      "title": "Esodo e opzione: un processo e una procedura"
+    }
+  ],
+  "vite/antonia-juricich-boni": [
+    {
+      "href": "studi/tabacco-adriatico/index.html#trasferimenti-italia",
+      "title": "Dalle manifatture istriane alle fabbriche italiane"
+    }
+  ],
+  "vite/renata-budicin": [
+    {
+      "href": "studi/tabacco-adriatico/index.html#renata-budicin",
+      "title": "Le scarpe di Libera nel conto dell’assistenza"
+    }
+  ],
   "luoghi/pirano": [
     {
       "href": "studi/saline-di-pirano/index.html#catasto-1816",
@@ -585,6 +661,24 @@ const researchConnections = {
     {
       "href": "studi/budapest/index.html#un-ritratto-in-via-sant-andrea",
       "title": "Due sposi in via St. Andrea"
+    }
+  ],
+  "vite/carolina-luzzatto": [
+    {
+      "href": "studi/carolina-luzzatto-stampa/index.html#una-pagina-due-citta",
+      "title": "Una pagina, due città immaginate"
+    },
+    {
+      "href": "studi/carolina-luzzatto-stampa/index.html#firma-e-data",
+      "title": "Una firma che non è un nome"
+    },
+    {
+      "href": "studi/carolina-luzzatto-stampa/index.html#redattore-firma-responsabile",
+      "title": "Cronaca, firma e responsabilità"
+    },
+    {
+      "href": "studi/carolina-luzzatto-stampa/index.html#la-direttrice-e-la-prova",
+      "title": "La direttrice e la prova"
     }
   ],
   "vite/scipio-slataper": [
@@ -815,26 +909,14 @@ const researchConnections = {
       "title": "Tende, scuola, lavoro e musica"
     }
   ],
-  "luoghi/pola": [
+  "luoghi/santa-croce-trieste": [
     {
-      "href": "studi/confronti/index.html#bronzin",
-      "title": "Quando partì la famiglia Bronzin?"
+      "href": "studi/censimento-1910/index.html#santa-croce",
+      "title": "Un paese, due conteggi"
     },
     {
-      "href": "studi/confronti/index.html#micheletti",
-      "title": "Tre date per una medaglia"
-    },
-    {
-      "href": "studi/trattati/index.html#parigi",
-      "title": "L’opzione dentro una famiglia"
-    },
-    {
-      "href": "studi/nomi/index.html#pola",
+      "href": "studi/nomi/index.html#santa-croce-trieste",
       "title": "Repertorio dei nomi dei luoghi"
-    },
-    {
-      "href": "studi/lessico/index.html#esodo-opzione",
-      "title": "Esodo e opzione: un processo e una procedura"
     }
   ],
   "vite/claudio-bronzin": [
@@ -958,12 +1040,6 @@ const researchConnections = {
       "href": "studi/nomi/index.html#beram",
       "title": "Repertorio dei nomi dei luoghi"
     }
-  ],
-  "luoghi/rovigno": [
-    {
-      "href": "studi/nomi/index.html#rovigno",
-      "title": "Repertorio dei nomi dei luoghi"
-    }
   ]
 };
 const placeStudyGuides = {
@@ -995,8 +1071,16 @@ const placeStudyGuides = {
       "href": "studi/abitare/index.html#nuovo-centro"
     },
     {
+      "title": "Le tabacchine fra Rovigno, Pola e l’Italia",
+      "href": "studi/tabacco-adriatico/index.html#gorizia-proposta-1947"
+    },
+    {
       "title": "Vita, lavoro e parola nelle strutture psichiatriche di frontiera",
       "href": "studi/san-giovanni/index.html#giornale-e-assemblee-gorizia"
+    },
+    {
+      "title": "Carolina Luzzatto e i giornali di Gorizia",
+      "href": "studi/carolina-luzzatto-stampa/index.html#una-pagina-due-citta"
     },
     {
       "title": "Contare le lingue nel 1910",
@@ -1097,6 +1181,30 @@ const placeStudyGuides = {
       "href": "studi/archivi/index.html#fiume-registri-giornali"
     }
   ],
+  "rovigno": [
+    {
+      "title": "Le tabacchine fra Rovigno, Pola e l’Italia",
+      "href": "studi/tabacco-adriatico/index.html#rovigno-1872"
+    }
+  ],
+  "pola": [
+    {
+      "title": "Le tabacchine fra Rovigno, Pola e l’Italia",
+      "href": "studi/tabacco-adriatico/index.html#pola-1920"
+    },
+    {
+      "title": "Quando le fonti danno date diverse",
+      "href": "studi/confronti/index.html#bronzin"
+    },
+    {
+      "title": "Il confine nei trattati",
+      "href": "studi/trattati/index.html#parigi"
+    },
+    {
+      "title": "Lessico del confine",
+      "href": "studi/lessico/index.html#esodo-opzione"
+    }
+  ],
   "pirano": [
     {
       "title": "Una stagione nelle saline di Pirano",
@@ -1175,18 +1283,10 @@ const placeStudyGuides = {
       "href": "studi/el-shatt/index.html#vita-quotidiana"
     }
   ],
-  "pola": [
+  "santa-croce-trieste": [
     {
-      "title": "Quando le fonti danno date diverse",
-      "href": "studi/confronti/index.html#bronzin"
-    },
-    {
-      "title": "Il confine nei trattati",
-      "href": "studi/trattati/index.html#parigi"
-    },
-    {
-      "title": "Lessico del confine",
-      "href": "studi/lessico/index.html#esodo-opzione"
+      "title": "Contare le lingue nel 1910",
+      "href": "studi/censimento-1910/index.html#santa-croce"
     }
   ],
   "gonars": [
@@ -1332,6 +1432,11 @@ const researchPlaceNames = {
   "rovigno": [
     "Rovigno",
     "Rovinj"
+  ],
+  "santa-croce-trieste": [
+    "Santa Croce",
+    "Križ",
+    "Sveti Križ"
   ]
 };
 const researchStoryPlaceNames = {
@@ -1411,6 +1516,24 @@ const researchDocuments = [
       }
     ],
     "rightsNote": "Wolfgang Fricke. CC BY 3.0. Fotografia ridimensionata e convertita in WebP."
+  },
+  {
+    "id": "manifattura-rovigno-2021",
+    "title": "L’ex manifattura di Rovigno",
+    "date": "2021-11-04",
+    "plates": [
+      "studio-tabacco-adriatico"
+    ],
+    "sourceId": "ricerca-8146a547736910",
+    "topic": "Ritratti e luoghi",
+    "note": "Fotografia documentaria dell’edificio scattata nel 2021; non è una fotografia storica delle tabacchine né prova delle condizioni di lavoro.",
+    "related": [
+      {
+        "href": "studi/tabacco-adriatico/index.html",
+        "label": "Le tabacchine fra Rovigno, Pola e l’Italia"
+      }
+    ],
+    "rightsNote": "La pagina Wikimedia Commons dichiara CC BY-SA 4.0. Il credito e il collegamento alla licenza sono mantenuti."
   },
   {
     "id": "secovlje-soline-jarba-2010",
@@ -1555,6 +1678,24 @@ const researchDocuments = [
       }
     ],
     "rightsNote": "Library of Congress, LC-DIG-ppmsc-09355. La scheda indica che non sono note restrizioni alla pubblicazione."
+  },
+  {
+    "id": "soca-gorica-1889-10-04-no39",
+    "title": "Soča, 4 ottobre 1889, n. 39",
+    "date": "1889-10-04",
+    "plates": [
+      "studio-carolina-luzzatto-stampa-una-pagina-due-citta"
+    ],
+    "sourceId": "ricerca-8a2d841dc40b3d",
+    "topic": "Giornali e libri",
+    "note": "Facsimile locale del numero completo; il collegamento al record ufficiale dLib è nella fonte del capitolo. La pagina contiene il titolo italiano «La Gorizia italiana» e un testo in sloveno.",
+    "related": [
+      {
+        "href": "studi/carolina-luzzatto-stampa/index.html#una-pagina-due-citta",
+        "label": "Una pagina, due città immaginate"
+      }
+    ],
+    "rightsNote": "dLib indica accesso pubblico e Public Domain Mark per il fascicolo."
   },
   {
     "id": "slataper-frontespizio-1912",
@@ -1737,6 +1878,24 @@ const researchDocuments = [
     "rightsNote": "SIstory applica il Public Domain Mark 1.0 al volume digitalizzato. Riproduzione di una pagina intera in scala di grigi."
   },
   {
+    "id": "censo-1910-santa-croce",
+    "title": "Le due righe di Santa Croce",
+    "date": "1918",
+    "plates": [
+      "studio-censimento-1910-santa-croce"
+    ],
+    "sourceId": "ricerca-92f3778e66acc9",
+    "topic": "Giornali e libri",
+    "note": "La riga 24 e il sottostante elenco delle località si leggono sulla stessa pagina. In basso il riepilogo distingue città, sobborghi e altipiano di Trieste.",
+    "related": [
+      {
+        "href": "studi/censimento-1910/index.html#santa-croce",
+        "label": "Un paese, due conteggi"
+      }
+    ],
+    "rightsNote": "SIstory applica il Public Domain Mark 1.0 al volume digitalizzato. Riproduzione di una pagina intera in scala di grigi."
+  },
+  {
     "id": "rapallo-1920",
     "title": "Zara e Fiume negli articoli di Rapallo",
     "date": "1920",
@@ -1858,11 +2017,11 @@ const researchDocuments = [
     "link": "Apri la fonte"
   },
   "ricerca-fe32b609a3f9c0": {
-    "title": "Il biennio 1945-47 nelle fonti coeve dell’Archivio di Stato di Gorizia",
+    "title": "Il biennio 1945–47 nelle fonti coeve",
     "url": "https://archiviodistatogorizia.cultura.gov.it/il-biennio-1945-47-nelle-fonti-coeve-dellarchivio-di-stato-di-gorizia/",
     "by": "Archivio di Stato di Gorizia",
     "date": "",
-    "origin": "La descrizione del fondo Prefettura indica il nome della serie, gli anni coperti, il numero di pratiche e il versamento del 2019.",
+    "origin": "La pagina dell’Archivio trascrive la lettera del 22 luglio 1947 di Anteo Lenzoni e riporta la segnatura ASGO, Archivio personale Pasquale De Simone, b. 16, f. 52. Riporta anche la lettera del 14 marzo 1947 sugli esuli di Pola: ASGO, Fondo Prefettura Gabinetto (1945–1986), b. 275, f. 619.",
     "link": "Apri la fonte"
   },
   "ricerca-bf38cb1ace98a1": {
@@ -2699,6 +2858,183 @@ const researchDocuments = [
     "by": "IstriaNet · Institut Adriatique de Sušak",
     "date": "Censimento del 1945, volume del 1946, tabella online del 2010 aggiornata nel 2024",
     "origin": "Tavola pubblicata da IstriaNet sulla base del Cadastre national de l’Istrie del 1946, pp. 208–209 secondo la scheda. Sotto Jesenovik la tabella elenca a Paroni due famiglie Soldatić, con le varianti Soldati e Soldatich. I soli cognomi non identificano la famiglia di Gina.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-f966d4b48881f3": {
+    "title": "Povijest | Grad Rovinj-Rovigno",
+    "url": "https://www.rovinj-rovigno.hr/o-rovinju/povijest/",
+    "by": "Grad Rovinj-Rovigno",
+    "date": "",
+    "origin": "La pagina ufficiale colloca la fabbrica di tabacco fra gli impianti cittadini del 1872. È una ricostruzione municipale attuale, non un documento d’archivio coevo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f08ef8d1b98e6d": {
+    "title": "Generalni urbanistički plan grada Rovinja-Rovigno, popis industrijskih zgrada",
+    "url": "https://www.rovinj-rovigno.hr/wp-content/uploads/2020/05/Pro%C4%8Di%C5%A1%C4%87eni-tekst-GUP-a-grada-Rovinja-Rovigno.pdf#page=91",
+    "by": "Grad Rovinj-Rovigno",
+    "date": "2019",
+    "origin": "Il GUP approvato nel 2019 elenca le fabbriche di tabacco e Istragrafika come edifici industriali fra il 1872 e l’inizio del Novecento. È una fonte municipale per la tutela e la memoria urbana, non un registro di fabbrica coevo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-75cc3ca05a45d1": {
+    "title": "Rovinjske tabakine",
+    "url": "https://www.istrapedia.hr/en/natuknice/1732/rovinjske-tabacchine",
+    "by": "Martina Ivančić · Istrapedia",
+    "date": "",
+    "origin": "Sul sito municipale compaiono le forme Rovinj e Rovigno. Per seguire una famiglia si può cercare l’una e l’altra. Per la storia del lavoro è altrettanto importante cercare la fabbrica nelle lingue dei suoi archivi.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1700cd24f94073": {
+    "title": "Tobacco Industry Changing Lives: Women Workers at the Turn of the 20th Century",
+    "url": "https://ojs.srce.hr/index.php/nu/article/download/3438/1995",
+    "by": "Tamara Nikolić Đerić · Narodna umjetnost 52/1",
+    "date": "2015",
+    "origin": "Studio basato su documenti e interviste; cita i registri del Museo del tabacco di Rovigno e distingue le memorie anonime dalle fonti scritte.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9dd780e4e111dd": {
+    "title": "Polaer Morgenblatt, n. 136, p. 2 · 2 marzo 1906",
+    "url": "https://ino.unipu.hr/data/polaer/1906/136.pdf#page=2",
+    "by": "Polaer Morgenblatt",
+    "date": "1906-03-02",
+    "origin": "Numero a stampa del 2 marzo 1906, p. 2; corrispondenza da Rovigno datata 1 marzo. Riporta oltre 1.600 lavoratrici e lavoratori, cifra diversa dagli 1.100 circa dell’enciclopedia tecnica croata.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c40618bab1ea93": {
+    "title": "Tvornica duhana Rovinj d. o. o.",
+    "url": "https://tehnika.lzmk.hr/tvornica-duhana-rovinj-d-d/",
+    "by": "Leksikografski zavod Miroslav Krleža",
+    "date": "",
+    "origin": "Sul sito municipale compaiono le forme Rovinj e Rovigno. Per seguire una famiglia si può cercare l’una e l’altra. Per la storia del lavoro è altrettanto importante cercare la fabbrica nelle lingue dei suoi archivi.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-8abe0ce275f55b": {
+    "title": "Izvješće o radu za 2014. godinu · Zavičajni muzej grada Rovinja",
+    "url": "https://mdc.hr/files/pdf/izvjesca/2014/040%20Zavicajni%20muzej%20grada%20Rovinja_mdc.pdf",
+    "by": "Zavičajni muzej grada Rovinja – Museo civico della città di Rovigno",
+    "date": "2014",
+    "origin": "Relazione municipale che documenta l’attività del museo; il catalogo della mostra del 2014 presenta foto di tabacchine conservate dal museo e dall’Adris Group, con immagini datate dal 1882 agli anni Trenta.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7ba4787641edde": {
+    "title": "La Regia Manifattura Tabacchi a Pola",
+    "url": "https://hrcak.srce.hr/clanak/251054",
+    "by": "Raul Marsetić · Quaderni XXVII, Centro di ricerche storiche di Rovigno",
+    "date": "2016",
+    "origin": "Studio d’archivio, pp. 81–139. Riporta il bando del 7 febbraio 1920 per 400 operaie, l’organico di 963 persone nel 1947, per la maggior parte donne, e la chiusura del 16 settembre 1947. Le note indicano carte del CRS Rovigno e dell’Archivio di Stato di Pisino.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-148464d271d888": {
+    "title": "Manifattura Tabacchi di Pola · Sala Studio",
+    "url": "https://archiviodistatotorino.cultura.gov.it/SalaStudio/fondi.php?id=284859",
+    "by": "Archivio di Stato di Torino",
+    "date": "",
+    "origin": "Il catalogo descrive 28 buste di documenti della Manifattura di Pola, datate 1929–1963, fra cui registri finanziari, rendiconti e prospetti di lavorazione.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-721abfd110fb92": {
+    "title": "Manifattura tabacchi a Straccis fra progetti falliti e demolizione",
+    "url": "https://www.ilpiccolo.it/cronaca/manifattura-tabacchi-a-straccis-fra-progetti-falliti-e-demolizione-ev3c2jvn",
+    "by": "Diego Kuzmin · Il Piccolo",
+    "date": "2021-07-26",
+    "origin": "L’articolo colloca nel 1953 la costruzione della manifattura a Straccis da parte del Genio Civile, su progetto dell’ingegnere Diego Corsani.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b2b381ae6f990d": {
+    "title": "Piano regionale di bonifica dei siti contaminati, scheda GO/BSI/48",
+    "url": "https://decreti.regione.fvg.it/Storage/2020_39/Allegato1%20al%20DPReg%20039-2020.pdf#page=182",
+    "by": "Regione Autonoma Friuli Venezia Giulia",
+    "date": "2020",
+    "origin": "La Regione registra il sito ex Manifattura Tabacchi nel Comune di Gorizia. Il piano ambientale conferma l’identificazione e la localizzazione attuali, non la storia lavorativa dell’impianto.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-32be629508d37a": {
+    "title": "Lavoro e produzione nella Manifattura Tabacchi di Firenze fra guerra e ricostruzione",
+    "url": "https://archiviodocumenti.cgiltoscana.it/files/tesi_mancini.pdf#page=95",
+    "by": "Lucilla Mancini · Università degli Studi di Firenze",
+    "date": "1998–1999",
+    "origin": "Fonte di contesto sui trasferimenti Pola–Firenze nel 1947; non collega Antonia agli ordini citati.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-157f38036cb537": {
+    "title": "Il libro d’oro del cuore degli istriani · Arena di Pola n. 596, p. 4",
+    "url": "https://arenadipola.com/articoli/122",
+    "by": "Arena di Pola",
+    "date": "1948-02-04",
+    "origin": "Numero a stampa del 4 febbraio 1948, n. 596, p. 4. La pagina nomina il personale esule da Pola e Rovigno alla Manifattura di Venezia e i sottoscrittori. Il sito dichiara CC BY 4.0 per i contenuti web; non riproduciamo la scansione originale, i cui diritti non sono specificati separatamente.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-d6a47d4d198b0a": {
+    "title": "«Vite di tabacco» nel contesto del doloroso capitolo dell’esodo",
+    "url": "https://lavoce.hr/esuli-e-rimasti-la-voce-del-popolo/vite-di-tabacco-nel-contesto-del-doloroso-capitolo-dellesodo",
+    "by": "Rosanna Turcinovich Giuricin · La Voce del Popolo",
+    "date": "2025-03-24",
+    "origin": "Intervista alla storica Cristina Andriolli sul progetto del Laboratorio di storia di Rovereto. I conteggi per la Manifattura di Sacco sono attribuiti all’archivio aziendale; non rappresentano solo le tabacchine di Pola e Rovigno.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6421d60cc5967e": {
+    "title": "Intervista sull’esodo a Renata Budicin di Rovigno, cresciuta al Campo profughi di Laterina",
+    "url": "https://eliovarutti.wordpress.com/2024/09/22/intervista-sullesodo-a-renata-budicin-di-rovigno-cresciuta-al-campo-profughi-di-laterina-1949/",
+    "by": "Elio Varutti · ANVGD Comitato provinciale di Udine",
+    "date": "2024-09-22",
+    "origin": "Renata racconta il lavoro e l’allontanamento della madre Giovanna Sestan e l’arrivo della famiglia in Italia. L’autore riferisce documenti familiari, ma non ne pubblica le riproduzioni: le cause dell’allontanamento restano un ricordo attribuito alla figlia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c1886dd3e28395": {
+    "title": "Esodo ed esodi",
+    "url": "https://www.istoreto.it/esodo-ed-esodi/",
+    "by": "Istoreto",
+    "date": "2009–2011",
+    "origin": "La pagina descrive un progetto piemontese costruito con testimonianze e fonti d’archivio, e collega a una banca dati testimonianze, album fotografico e mappe. I collegamenti alla vecchia banca dati non sono risultati accessibili in questa ricognizione; non si attribuiscono a Istoreto casi individuali non consultati.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-74c01496c764b6": {
+    "title": "LACRIME D’ESILIO: Antonia Juricich ved. Boni",
+    "url": "https://arenadipola.com/articoli/68601",
+    "by": "Arena di Pola",
+    "date": "1972-09-27",
+    "origin": "Numero 1805, p. 543; fonte contemporanea per nascita, luoghi di lavoro e decesso.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9709f297b4a126": {
+    "title": "Le tabacchine · rappresentazione teatrale di Grado Teatro",
+    "url": "https://ertfvg.it/spettacoli/le-tabacchine/",
+    "by": "Ente Regionale Teatrale del Friuli Venezia Giulia",
+    "date": "stagione 2021/2022",
+    "origin": "La scheda ERT classifica Le tabacchine come spettacolo teatrale di Grado Teatro; riporta testo di Giorgio Amodeo e Tullio Svettini e regia di Giorgio Amodeo. La registrazione su YouTube è una ripresa dello spettacolo, non un documentario storico.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-5f1c35bb625e4f": {
+    "title": "Le tabacchine · registrazione dello spettacolo",
+    "url": "https://www.youtube.com/watch?v=PgW0YuPm5Jw",
+    "by": "Grado Teatro",
+    "date": "2022-07-11",
+    "origin": "Registrazione integrale della rappresentazione teatrale; il video documenta lo spettacolo contemporaneo, non il lavoro storico nelle manifatture.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-603a597225b435": {
+    "title": "Renata Budicin, esule rovignese cresciuta nel campo profughi di Laterina",
+    "url": "https://www.anvgd.it/renata-budicin-esule-rovignese-cresciuta-nel-campo-profughi-di-laterina/",
+    "by": "Elio Varutti · ANVGD",
+    "date": "2024",
+    "origin": "Intervista telefonica del 19 settembre 2024. L’autore distingue il racconto di Renata dai documenti del padre, dall’elenco comunale (fascicolo 115) e dai registri parrocchiali. La famiglia ha messo a disposizione anche fotografie e una tessera dell’associazione.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e5c65fa1ab6ad2": {
+    "title": "Comune di Laterina Pergine Valdarno. Archivio storico",
+    "url": "https://ast.sns.it/public/sc/40/SC_ComuneLaterinaPergineValdarnoArchivioStorico",
+    "by": "Archivi storici toscani · Scuola Normale Superiore",
+    "date": "",
+    "origin": "Scheda dell’archivio comunale. Il riferimento al fascicolo familiare viene dall’intervista pubblicata da Varutti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-8146a547736910": {
+    "title": "Croatia Rovinj Obala Vladimira Nazora 1 Alte Tabakfabrik",
+    "url": "https://commons.wikimedia.org/wiki/File:Croatia_Rovinj_Obala_Vladimira_Nazora_1_Alte_Tabakfabrik.jpg",
+    "by": "Georg Karl Ell · Wikimedia Commons",
+    "date": "2021-11-04",
+    "origin": "Fotografia del 4 novembre 2021 di Georg Karl Ell. Wikimedia Commons, CC BY-SA 4.0. Mostra l’edificio, non le lavoratrici.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
@@ -3747,6 +4083,70 @@ const researchDocuments = [
     "origin": "Fiume, il molo, circa 1890–1900. Library of Congress, Prints and Photographs Division, Photochrom Prints, LC-DIG-ppmsc-09355. La biblioteca dichiara che non le sono note restrizioni alla pubblicazione.",
     "link": "Apri la fonte"
   },
+  "ricerca-8a2d841dc40b3d": {
+    "title": "Soča, 4. 10. 1889, št. 39, str. 1",
+    "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3ADOC-ZXRVKKK7",
+    "by": "Od tukaj bivajočega tujca",
+    "date": "1889-10-04",
+    "origin": "La nota in fondo alla prima pagina data al 1884 l’invio dell’articolo. Il testo in sloveno e il suo titolo italiano si possono leggere nel facsimile.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-97dcdc24a01147": {
+    "title": "Katjuša Arčon, “Judje niso sicer zanesljivi, in ne verjamemo jim radi”",
+    "url": "https://www.sistory.si/cdn/publikacije/1001-2000/1621/2008_1_Zgodovina%20za%20vse.pdf#page=111",
+    "by": "Katjuša Arčon · Zgodovina za vse 15 (1)",
+    "date": "2008",
+    "origin": "Studio in sloveno sui conflitti fra giornali e sull’antisemitismo nel Goriziano. È usato come interpretazione storica, non come prova della paternità del testo del 1889.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-348b636529d773": {
+    "title": "Corriere di Gorizia [Gorizia, 30.07.1896, anno XIV, n. 91]",
+    "url": "https://www.discovertartini.eu/archivi/dettaglio/1/452",
+    "by": "Corriere di Gorizia",
+    "date": "1896-07-30",
+    "origin": "Quattro pagine, lingua italiana; Archivio Regionale di Capodistria, Sezione Pirano, Collezione Giuseppe Tartini, segnatura ms. 366 (ex 189). La scheda collega il documento a Internet Culturale. La scansione è consultabile online ma senza dichiarazione esplicita di riuso aperto.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-48d2eea1c82c21": {
+    "title": "Biblioteca Statale Isontina · Elenco periodici",
+    "url": "https://isontina.beniculturali.it/getFile.php?id=4982#page=2",
+    "by": "Biblioteca Statale Isontina",
+    "date": "Consultato il 2 dicembre 2026",
+    "origin": "Il catalogo della biblioteca elenca Corriere di Gorizia per il 1883–1899 e Corriere friulano per il 1901–1914. La lista di posseduto non certifica che questo specifico fascicolo sia digitalizzato dalla BSI.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-53e0579b5904ba": {
+    "title": "Maddalena Del Bianco, “Luzzatto Coen Carolina” · Dizionario Biografico dei Friulani",
+    "url": "https://www.dizionariobiograficodeifriulani.it/luzzatto-coen-carolina",
+    "by": "Maddalena Del Bianco",
+    "date": "2016",
+    "origin": "Fonte principale per date, attività giornalistica, pseudonimi e internamento; la voce espone anche la discordanza fra 1837 e 1839 per l’anno di nascita.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-90c88db9ce2069": {
+    "title": "Katjuša Arčon, “Judje niso sicer zanesljivi, in ne verjamemo jim radi”",
+    "url": "https://www.sistory.si/publication/1621",
+    "by": "Katjuša Arčon · Zgodovina za vse 15 (1)",
+    "date": "2008",
+    "origin": "Studio in sloveno con riassunto tedesco, per la cronologia 1883–1899 e per il contesto dei conflitti fra stampa slovena e italiana e dell’antisemitismo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2c064c74f5fdc1": {
+    "title": "Tullia Catalan, “Carolina Coen Luzzatto: a Jewish Journalist in Gorizia at the End of the Habsburg Empire”",
+    "url": "https://www.jstor.org/stable/jj.6914763.9",
+    "by": "Tullia Catalan · Women, Nationalism, and Social Networks in the Habsburg Monarchy, 1848–1918",
+    "date": "2023",
+    "origin": "Studio accademico in inglese ad accesso aperto, consultato per il nesso fra identità ebraica, politica e giornalismo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-036ce128621597": {
+    "title": "Gorizia · Enciclopedia Italiana",
+    "url": "https://www.treccani.it/enciclopedia/gorizia_(Enciclopedia-Italiana)/",
+    "by": "Giulio Lorenzetti, Pier Silverio Leicht, Amedeo Tosti, Claudia Merlo · Treccani",
+    "date": "1933",
+    "origin": "Voce enciclopedica del 1933: ricorda il giornale diretto da Luzzatto come centro della battaglia per l’italianità. È una fonte sulla rappresentazione nazionale della città, non una biografia contemporanea.",
+    "link": "Apri la fonte"
+  },
   "ricerca-172df079a42e4e": {
     "title": "Indice: Slataper - Il mio carso, 1912.djvu",
     "url": "https://it.wikisource.org/wiki/Indice:Slataper_-_Il_mio_carso,_1912.djvu",
@@ -4672,6 +5072,22 @@ const researchDocuments = [
     "origin": "Nelle istruzioni, il paragrafo sulle cifre dopo il nome di una località spiega l’ordine di case e abitanti.",
     "link": "Apri la fonte"
   },
+  "ricerca-92f3778e66acc9": {
+    "title": "Spezialortsrepertorium für das Österreichisch-Illyrische Küstenland, S. 4",
+    "url": "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=18",
+    "by": "K. k. Statistische Zentralkommission · SIstory",
+    "date": "1918",
+    "origin": "La riga 24 e il sottostante elenco delle località si leggono sulla stessa pagina. In basso il riepilogo distingue città, sobborghi e altipiano di Trieste.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ba8136d7a8834f": {
+    "title": "Il Museo della Pesca del Litorale Triestino",
+    "url": "https://www.ribiski-muzej.it/muzej/?lang=it",
+    "by": "Ribiški muzej tržaškega primorja / Museo della pesca del Litorale triestino",
+    "date": "",
+    "origin": "La presentazione della collezione descrive attrezzi, documenti e fotografie esposti e l’uso di didascalie in italiano, sloveno e inglese.",
+    "link": "Apri la fonte"
+  },
   "ricerca-602e265b3653df": {
     "title": "Revizije popisa prebivalstva Trsta iz leta 1910",
     "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-1R7SDK28",
@@ -5320,20 +5736,20 @@ const researchDocuments = [
     "origin": "La carta usa il punto dell’abitato, 45,08268° N e 13,63457° E. Per trovare l’edificio della manifattura occorre consultare una pianta urbana.",
     "link": "Apri la fonte"
   },
-  "ricerca-c40618bab1ea93": {
-    "title": "Tvornica duhana Rovinj d. o. o.",
-    "url": "https://tehnika.lzmk.hr/tvornica-duhana-rovinj-d-d/",
-    "by": "Leksikografski zavod Miroslav Krleža",
+  "ricerca-49867edb9000c1": {
+    "title": "Santa Croce di Trieste · Getty Thesaurus of Geographic Names 7040534",
+    "url": "https://www.getty.edu/vow/TGNFullDisplay?find=Santa+Croce&place=inhabited+place&nation=Italy&subjectid=7040534",
+    "by": "Getty Research Institute",
     "date": "",
-    "origin": "Sul sito municipale compaiono le forme Rovinj e Rovigno. Per seguire una famiglia si può cercare l’una e l’altra. Per la storia del lavoro è altrettanto importante cercare la fabbrica nelle lingue dei suoi archivi.",
+    "origin": "Il repertorio geografico indica il punto dell’abitato a 45,7347° N, 13,6928° E.",
     "link": "Apri la fonte"
   },
-  "ricerca-75cc3ca05a45d1": {
-    "title": "Rovinjske tabakine",
-    "url": "https://www.istrapedia.hr/en/natuknice/1732/rovinjske-tabacchine",
-    "by": "Martina Ivančić · Istrapedia",
+  "ricerca-46b294a7df4ce2": {
+    "title": "Visita / Obisk",
+    "url": "https://www.ribiski-muzej.it/visita-2/?lang=it",
+    "by": "Ribiški muzej tržaškega primorja / Museo della pesca del Litorale triestino",
     "date": "",
-    "origin": "Sul sito municipale compaiono le forme Rovinj e Rovigno. Per seguire una famiglia si può cercare l’una e l’altra. Per la storia del lavoro è altrettanto importante cercare la fabbrica nelle lingue dei suoi archivi.",
+    "origin": "Alla voce n. 24 del censimento del 1910 si leggono Santa Croce e Sveti Križ. Il museo locale oggi usa Križ nell’indirizzo. La carta indica il centro dell’abitato sul ciglione carsico.",
     "link": "Apri la fonte"
   },
   "ricerca-7ecd9bd25cd91f": {
@@ -6078,6 +6494,85 @@ const researchDocuments = [
       ]
     }
   },
+  "antonia-juricich-boni": {
+    "name": "Antonia Juricich ved. Boni",
+    "placeId": "pola",
+    "otherPlaceIds": [],
+    "eraId": "esodo",
+    "years": "1919–1972",
+    "place": "Stignano, Pola e Firenze",
+    "headline": "Antonia Juricich ved. Boni: Pola, poi Firenze",
+    "teaser": "Un necrologio dell’Arena di Pola registra che lavorò alla Manifattura di Pola e, poi, a Firenze. È un raro collegamento nominativo fra un posto di lavoro istriano e uno nella penisola italiana. L’avviso non specifica l’anno o le modalità del trasferimento.",
+    "sections": [
+      {
+        "title": "Una riga di cronaca",
+        "text": "L’avviso funebre del 1972 dice che Antonia nacque a Stignano nel 1919, lavorò alla Manifattura dei Tabacchi prima a Pola e poi a Firenze, e morì a Firenze il 15 settembre 1972. Il giornale non spiega quando si trasferì né se il passaggio avvenne tramite gli ordini del Monopolio.",
+        "refs": [
+          "ricerca-74c01496c764b6"
+        ]
+      },
+      {
+        "title": "Che cosa resta da verificare",
+        "text": "Gli ordini di servizio del 25 febbraio 1947 citati da Lucilla Mancini riguardano trasferimenti da Pola a Firenze, ma non nominano Antonia nella trascrizione consultata. Il profilo resta quindi limitato a ciò che attesta il necrologio; un registro del personale o un documento familiare potrebbe precisare la sua traiettoria.",
+        "refs": [
+          "ricerca-74c01496c764b6",
+          "ricerca-32be629508d37a"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "Che cosa attesta la fonte",
+      "body": "L’Arena di Pola n. 1805 del 27 settembre 1972, p. 543, attesta la nascita a Stignano nel 1919, il lavoro prima a Pola e poi a Firenze e la morte il 15 settembre 1972. È il solo documento personale nominativo reperito per Antonia; il necrologio non specifica l’anno o le ragioni del trasferimento.",
+      "refs": [
+        "ricerca-74c01496c764b6"
+      ]
+    }
+  },
+  "renata-budicin": {
+    "name": "Renata Budicin",
+    "placeId": "rovigno",
+    "otherPlaceIds": [
+      "monfalcone"
+    ],
+    "eraId": "esodo",
+    "years": "1946–1956 · 2024",
+    "place": "Rovigno, Monfalcone e Laterina",
+    "headline": "La scuola nella baracca di Laterina",
+    "teaser": "Renata Budicin aveva due anni quando lasciò Rovigno. Per il viaggio si affida ai ricordi della madre Giovanna Sestan, operaia alla manifattura tabacchi. Quando parla della baracca in cui imparò a leggere, prende la parola come testimone della propria infanzia.",
+    "sections": [
+      {
+        "title": "La partenza raccontata dalla madre",
+        "text": "Nel 2024 Renata raccontò a Elio Varutti che la madre, Giovanna Sestan, aveva perso il lavoro dopo aver rifiutato con altre operaie di prestare alcune ore senza paga. Renata avvertì che la memoria della partenza era soprattutto quella materna. Accanto a quella voce, la famiglia conservava il passaporto provvisorio del padre Matteo, rilasciato dal consolato italiano a Zagabria l’8 dicembre 1948. Varutti colloca il passaggio a Monfalcone l’11 gennaio 1949.",
+        "refs": [
+          "ricerca-603a597225b435"
+        ]
+      },
+      {
+        "title": "Dalla scuola del campo alla quarta elementare",
+        "text": "A Laterina Renata ricorda l’acqua che ristagnava attorno alle baracche quando pioveva e i giochi con gli altri bambini. Frequentò la scuola del campo fino alla terza elementare. Per la quarta andò a Castiglion Fibocchi. Nell’elenco comunale dei profughi giuliani il fascicolo 115 registra il trasferimento della famiglia proprio in quel paese il 7 gennaio 1956.",
+        "refs": [
+          "ricerca-603a597225b435",
+          "ricerca-e5c65fa1ab6ad2"
+        ]
+      },
+      {
+        "title": "Un cavalluccio e un paio di scarpe",
+        "text": "Un piccolo oggetto della collezione familiare collega questi anni. Nella fotografia riprodotta da Varutti compare un cavalluccio a dondolo rotto e riparato per le bambine. Un’altra traccia viene dall’assistenza per il vestiario. Una registrazione del giugno 1949 specifica persino il numero di scarpe consegnate a Libera, la sorella maggiore di Renata. La voce della bambina e la scrittura dell’ufficio descrivono due momenti della stessa infanzia.",
+        "refs": [
+          "ricerca-603a597225b435"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "Un fascicolo per ritrovare una famiglia",
+      "body": "Varutti cita l’Elenco alfabetico profughi giuliani del Comune di Laterina, fascicolo 115. La scheda dell’archivio identifica l’istituto che conserva le carte. La data di uscita qui riportata proviene dalla lettura del fascicolo pubblicata nell’intervista.",
+      "refs": [
+        "ricerca-603a597225b435"
+      ]
+    }
+  },
   "franco-papetti": {
     "name": "Franco Papetti",
     "placeId": "fiume",
@@ -6602,6 +7097,58 @@ const researchDocuments = [
       "body": "Il museo di Fiume conserva Obnova Gradskog tornja, fotografia del 7 giugno 1890. Si vedono le impalcature e le persone ai piedi della torre. In basso si legge la parola italiana RICORDO. Pomorski i povijesni muzej Hrvatskog primorja Rijeka, Zbirka fotografija, PPMHP 101177/1. La scheda indica Javno dobro (PDM 1.0).",
       "refs": [
         "ricerca-675afaa29bbda8"
+      ]
+    }
+  },
+  "carolina-luzzatto": {
+    "name": "Carolina Luzzatto",
+    "placeId": "gorizia",
+    "otherPlaceIds": [
+      "trieste"
+    ],
+    "eraId": "impero",
+    "years": "1837 · 1856 · 1883–1899 · 1915 · 1919",
+    "place": "Trieste e Gorizia",
+    "headline": "Carolina Luzzatto, direttrice e giornalista nella Gorizia asburgica",
+    "teaser": "Carolina Sabbadini si trasferì da Trieste a Gorizia dopo il matrimonio. Sulle pagine del Corriere sostenne l’irredentismo italiano. Le rispose la stampa slovena della città, in una polemica che investì anche le sue origini ebraiche.",
+    "sections": [
+      {
+        "title": "Da Trieste a Gorizia",
+        "text": "Carolina Sabbadini nacque a Trieste il 29 novembre 1837 in una famiglia ebrea sefardita. Dopo il matrimonio con Salomon Girolamo Luzzatto Coen nel 1856 si trasferì a Gorizia, dove costruì una rete culturale fra casa, associazioni e giornali. Il Dizionario Biografico dei Friulani segnala che alcune fonti riportano il 1839, ma ritiene prevalente il 1837 sulla base della lapide nel cimitero ebraico di Valdirose.",
+        "refs": [
+          "ricerca-53e0579b5904ba"
+        ]
+      },
+      {
+        "title": "Imparare il mestiere della stampa",
+        "text": "Cominciò a scrivere per il giornale triestino Il Progresso e collaborò con testate giuliane e friulane. Nel 1878–1880 partecipò a L’Isonzo, chiuso dalle autorità; nel 1880 diresse L’Imparziale e fondò la rivista pedagogica Il Raccoglitore. Il suo lavoro attraversava la cronaca, la politica e la scrittura educativa per ragazzi: non era soltanto una presenza simbolica in redazione.",
+        "refs": [
+          "ricerca-53e0579b5904ba"
+        ]
+      },
+      {
+        "title": "Una direttrice in una città plurilingue",
+        "text": "Nel 1883 entrò nel Corriere di Gorizia come collaboratrice e poi ne assunse la direzione. La sua linea liberal-nazionale sosteneva l’irredentismo italiano; nella stessa città la Soča difendeva i diritti sloveni. Le polemiche non furono soltanto linguistiche: lo studio di Katjuša Arčon ricostruisce anche gli attacchi antisemiti rivolti al giornale e alla comunità ebraica. Carolina era ebrea e patriota italiana; la sua appartenenza non cancella le tensioni che le sue posizioni politiche produssero.",
+        "refs": [
+          "ricerca-53e0579b5904ba",
+          "ricerca-90c88db9ce2069",
+          "ricerca-2c064c74f5fdc1"
+        ]
+      },
+      {
+        "title": "Guerra, internamento e ritorno",
+        "text": "Nel novembre 1915, le autorità austriache la arrestarono e la internarono a Göllersdorf; in seguito fu confinata a Oberhollabrunn per ragioni di salute. Tornò dopo la guerra e morì a Gorizia il 24 gennaio 1919, nella casa della figlia Cornelia. La sua vicenda collega la libertà di stampa alle conseguenze personali dell’irredentismo e della guerra.",
+        "refs": [
+          "ricerca-53e0579b5904ba"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "Chi ha scritto questa pagina?",
+      "body": "La Soča reca la data del 4 ottobre 1889, ma la sua nota editoriale riconduce l’articolo al 1884 e a un mittente rimasto anonimo. Nel Corriere del 1896, una lettera è firmata da Eugenio Rota, mentre la responsabilità editoriale è intestata a Giuseppe Candutti. Le fonti biografiche documentano la direzione di Carolina Luzzatto e alcuni testi riconosciuti: non trasformano ogni firma assente in una firma sua.",
+      "refs": [
+        "ricerca-8a2d841dc40b3d"
       ]
     }
   },
@@ -7346,6 +7893,22 @@ const researchDocuments = [
       "url": "https://creativecommons.org/licenses/by/3.0/"
     }
   },
+  "studio-tabacco-adriatico": {
+    "src": "assets/manifattura-rovigno-2021.webp",
+    "width": 1040,
+    "height": 585,
+    "url": "https://commons.wikimedia.org/wiki/File:Croatia_Rovinj_Obala_Vladimira_Nazora_1_Alte_Tabakfabrik.jpg",
+    "title": "L’ex manifattura di Rovigno",
+    "alt": "Lunga facciata ocra dell’ex manifattura di Rovigno, con file di finestre e tetto di coppi rossi.",
+    "caption": "Fotografia del 4 novembre 2021 di Georg Karl Ell. Wikimedia Commons, CC BY-SA 4.0. Mostra l’edificio, non le lavoratrici.",
+    "credit": "Georg Karl Ell · Wikimedia Commons",
+    "sourceId": "ricerca-8146a547736910",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
   "studio-saline-di-pirano": {
     "src": "assets/saline-pirano-jarba-2010.jpg",
     "width": 2848,
@@ -7469,6 +8032,22 @@ const researchDocuments = [
     "credit": "Library of Congress · Prints and Photographs Division",
     "sourceId": "ricerca-911de17ddc3edd",
     "nativeZoom": true
+  },
+  "studio-carolina-luzzatto-stampa-una-pagina-due-citta": {
+    "src": "assets/luzzatto-soca-1889-page1.webp",
+    "width": 727,
+    "height": 1162,
+    "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3ADOC-ZXRVKKK7",
+    "title": "Soča, 4 ottobre 1889, n. 39",
+    "alt": "Facsimile in bianco e nero della prima pagina della Soča, n. 39; sotto la testata si legge La Gorizia italiana.",
+    "caption": "Prima delle quattro pagine del numero del 4 ottobre 1889, conservato dalla Biblioteca France Bevk di Nova Gorica e digitalizzato da dLib.si.",
+    "credit": "Goriška knjižnica Franceta Bevka Nova Gorica · dLib.si",
+    "sourceId": "ricerca-8a2d841dc40b3d",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public Domain Mark 1.0",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
   },
   "studio-carso-in-pagina-trieste": {
     "src": "assets/slataper-carso-1912.webp",
@@ -7640,6 +8219,22 @@ const researchDocuments = [
     "caption": "Gorizia, pagina stampata 5, pagina 19 del PDF. L’elenco di località ha una propria intestazione sopra i nomi in corpo piccolo. SIstory.",
     "credit": "K. k. Statistische Zentralkommission · SIstory",
     "sourceId": "ricerca-a695f600d97e32",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public Domain Mark 1.0",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "studio-censimento-1910-santa-croce": {
+    "src": "assets/censimento-1910-santa-croce.webp",
+    "width": 1748,
+    "height": 2600,
+    "url": "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=18",
+    "title": "Le due righe di Santa Croce",
+    "alt": "Tavola a pagina 4. La riga 24 nella metà superiore riporta Santa Croce e Sveti Križ. Più in basso, al numero 24, si distinguono Fonti di Aurisina e Santa Croce.",
+    "caption": "Il repertorio presenta a due livelli il territorio di Santa Croce. La riga statistica ha il n. 24. Il suo dettaglio si trova sotto la tabella, nell’elenco a sinistra. SIstory, p. 4 a stampa e p. 18 del PDF.",
+    "credit": "K. k. Statistische Zentralkommission · SIstory",
+    "sourceId": "ricerca-92f3778e66acc9",
     "nativeZoom": true,
     "license": {
       "label": "Public Domain Mark 1.0",
@@ -7908,15 +8503,40 @@ const researchDocuments = [
     "region": "Costa occidentale dell’Istria",
     "years": "1872–2022",
     "intro": "Nel 1872 aprì a Rovigno una manifattura tabacchi. Fra le prime operaie ricordate nei registri figurano Maria Longo e Maria Devescovi. A più di un secolo di distanza il loro mestiere è entrato anche nel repertorio teatrale.",
-    "text": "La fabbrica impiegava soprattutto donne. Nei registri si possono seguire singole assunzioni, mentre le fotografie della collezione museale mostrano persone e spazi di lavoro. Lo spettacolo Le tabacchine riprende la memoria del mestiere dal punto di vista di una compagnia teatrale contemporanea.",
+    "text": "Dal racconto di Renata Budicin emerge il nome di sua madre, Giovanna Sestan, operaia della manifattura. Dopo la partenza del gennaio 1949 la storia continua in Toscana. Per le date si possono seguire i documenti di famiglia e l’elenco del Comune di Laterina. Per la vita nella baracca si torna alla voce di Renata.",
     "name": "Rovigno / Rovinj",
     "refs": [
       "ricerca-87932d70c1942b",
       "ricerca-7741eb5ed540e1",
       "ricerca-c40618bab1ea93",
-      "ricerca-75cc3ca05a45d1"
+      "ricerca-75cc3ca05a45d1",
+      "ricerca-603a597225b435"
     ],
-    "links": []
+    "links": [
+      [
+        "vite/renata-budicin",
+        "Renata Budicin"
+      ]
+    ]
+  },
+  "santa-croce-trieste": {
+    "region": "Carso triestino",
+    "years": "1910–2026",
+    "intro": "A Santa Croce i nomi del paese compaiono su una tavola statistica austriaca e oggi all’ingresso di un museo. Nel 1910 il censimento distingueva il paese da Fonti di Aurisina. Il museo conserva le tracce del lavoro delle famiglie che scendevano dall’altopiano verso il mare.",
+    "text": "Il Museo della pesca del Litorale triestino si trova nella parte occidentale del paese. Nelle sale gli attrezzi, gli arnesi e le fotografie raccontano il lavoro delle comunità slovene sulla costa fra Trieste e le foci del Timavo.",
+    "name": "Santa Croce / Križ",
+    "refs": [
+      "ricerca-92f3778e66acc9",
+      "ricerca-ba8136d7a8834f",
+      "ricerca-49867edb9000c1",
+      "ricerca-46b294a7df4ce2"
+    ],
+    "links": [
+      [
+        "vite/danilo-sedmak",
+        "Danilo Sedmak"
+      ]
+    ]
   }
 })) {
     place.refs = place.refs.map(ref=>aliases.get(ref) || ref);
@@ -7945,6 +8565,22 @@ const researchDocuments = [
     ]
   },
   {
+    "before": "priv-746",
+    "beforeWhen": null,
+    "sortDate": "1816",
+    "row": [
+      "1816",
+      "Un catasto per le saline di Pirano",
+      "Il riepilogo dei fondi censiti riporta 148 proprietari. Consente di distinguere chi era titolare dei bacini dalle famiglie che vi lavoravano.",
+      "porti",
+      "ricerca-4696644281fceb",
+      {
+        "href": "studi/saline-di-pirano/index.html#catasto-1816",
+        "title": "Il catasto conta gli impianti"
+      }
+    ]
+  },
+  {
     "before": "mandic-giornale",
     "beforeWhen": null,
     "sortDate": "1857-07-27",
@@ -7961,6 +8597,38 @@ const researchDocuments = [
     ]
   },
   {
+    "before": "mandic-giornale",
+    "beforeWhen": null,
+    "sortDate": "1872-08-16",
+    "row": [
+      "16 agosto 1872",
+      "A Rovigno apre la manifattura tabacchi",
+      "I primi nomi femminili che la ricerca ha ricostruito nei registri sono Maria Longo e Maria Devescovi. Il lavoro salariato della manifattura entrò nella vita di intere famiglie.",
+      "impero",
+      "ricerca-75cc3ca05a45d1",
+      {
+        "href": "studi/tabacco-adriatico/index.html#rovigno-1872",
+        "title": "La manifattura e le sue operaie"
+      }
+    ]
+  },
+  {
+    "before": "mandic-giornale",
+    "beforeWhen": null,
+    "sortDate": "1889-10-04",
+    "row": [
+      "4 ottobre 1889",
+      "La Soča discute l’identità di Gorizia",
+      "Il titolo è italiano, il testo sloveno. Una nota dice che il giornale aveva ricevuto l’articolo già nel 1884. Il corrispondente si firma con uno pseudonimo.",
+      "impero",
+      "ricerca-8a2d841dc40b3d",
+      {
+        "href": "studi/carolina-luzzatto-stampa/index.html#una-pagina-due-citta",
+        "title": "Una pagina, due città immaginate"
+      }
+    ]
+  },
+  {
     "before": "isonzoFront",
     "beforeWhen": null,
     "sortDate": "1905",
@@ -7973,6 +8641,22 @@ const researchDocuments = [
       {
         "href": "studi/voci-istriane/index.html#calendario-e-scuola",
         "title": "Un calendario per chi parlava istroromeno"
+      }
+    ]
+  },
+  {
+    "before": "isonzoFront",
+    "beforeWhen": null,
+    "sortDate": "1910-12-31",
+    "row": [
+      "31 dicembre 1910",
+      "Il censimento della lingua d’uso",
+      "Il censimento asburgico distingue i presenti dalla popolazione classificata per lingua d’uso. Le due basi di calcolo si possono confrontare nelle tavole di Trieste e Gorizia pubblicate nel 1918.",
+      "impero",
+      "ricerca-a6fb1bab5f8d73",
+      {
+        "href": "studi/censimento-1910/index.html#trieste",
+        "title": "Trieste e i due denominatori"
       }
     ]
   },
@@ -8101,6 +8785,22 @@ const researchDocuments = [
       {
         "href": "studi/grado-profughi/index.html#il-limite-di-144",
         "title": "Che cosa misurava il numero 144"
+      }
+    ]
+  },
+  {
+    "before": "london",
+    "beforeWhen": null,
+    "sortDate": "1949-01-11",
+    "row": [
+      "11 gennaio 1949",
+      "La famiglia Budicin passa per Monfalcone",
+      "Elio Varutti ricostruisce il passaggio attraverso i documenti di famiglia e l’intervista a Renata. Da Udine la famiglia proseguì per il centro profughi di Laterina.",
+      "esodo",
+      "ricerca-603a597225b435",
+      {
+        "href": "studi/tabacco-adriatico/index.html#renata-budicin",
+        "title": "Le scarpe di Libera nel conto dell’assistenza"
       }
     ]
   },

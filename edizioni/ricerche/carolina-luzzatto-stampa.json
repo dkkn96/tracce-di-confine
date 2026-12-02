@@ -1,0 +1,605 @@
+{
+  "id": "carolina-luzzatto-stampa",
+  "title": {
+    "it": "Carolina Luzzatto e i giornali di Gorizia",
+    "sl": "Carolina Luzzatto in goriški časopisi",
+    "en": "Carolina Luzzatto and Gorizia’s newspapers"
+  },
+  "intro": {
+    "it": "Il 4 ottobre 1889 un lettore della Soča trovava in prima pagina un titolo italiano sopra un articolo in sloveno. Di chi era Gorizia? A poca distanza, nella redazione del Corriere di Gorizia, Carolina Luzzatto sosteneva la causa nazionale italiana. Due numeri di giornale permettono di seguire il dibattito e di riconoscere la voce di un corrispondente, quella di una direttrice e quella di chi firmava una lettera.",
+    "en": "On 4 October 1889, a reader of Soča found an Italian headline above an article in Slovene. To whom did Gorizia / Gorica belong? Nearby, at the offices of Corriere di Gorizia, Carolina Luzzatto supported the Italian national cause. Two newspaper issues reveal how a correspondent, an editor and the writer of a letter took part in the debate.",
+    "sl": "Bralec časopisa Soča je 4. oktobra 1889 na prvi strani zagledal italijanski naslov nad člankom v slovenščini. Komu je pripadala Gorica? Nedaleč stran je Carolina Luzzatto v uredništvu časopisa Corriere di Gorizia zagovarjala italijansko narodno gibanje. Dve časopisni številki nam omogočata razlikovati med glasovi dopisnika, urednice in pisca pisma."
+  },
+  "chapters": [
+    {
+      "id": "una-pagina-due-citta",
+      "years": "1889",
+      "placeId": "gorizia",
+      "title": {
+        "it": "Una pagina, due città immaginate",
+        "sl": "Ena stran, dve podobi mesta",
+        "en": "One page, two imagined cities"
+      },
+      "paragraphs": [
+        {
+          "it": "A pagina 1 del n. 39 della Soča, stampato a Gorizia il 4 ottobre 1889, il titolo «La Gorizia italiana» compare in italiano sopra un testo sloveno. L’articolo riferisce che il Corriere di Gorizia aveva presentato Gorizia come città esclusivamente italiana, discutendo la benedizione del vessillo di una società slovena di lettura e mutuo soccorso. Il suo autore contesta quella pretesa. La pagina documenta una polemica fra giornali; non è un censimento né una descrizione neutrale della città.",
+          "sl": "Na prvi strani 39. številke časopisa Soča, natisnjene v Gorici 4. oktobra 1889, stoji italijanski naslov »La Gorizia italiana« nad besedilom v slovenščini. Članek poroča, da je Corriere di Gorizia ob razpravi o blagoslovu zastave slovenskega bralnega in podpornega društva Gorico predstavil kot izključno italijansko mesto. Pisec tej trditvi nasprotuje. Stran priča o časopisnem sporu; ni popis prebivalstva niti nevtralen opis mesta.",
+          "en": "On page 1 of Soča no. 39, printed in Gorizia on 4 October 1889, the Italian headline “La Gorizia italiana” sits above a text in Slovene. The article says Corriere di Gorizia had described Gorizia as an exclusively Italian city while discussing the blessing of a Slovene reading and benevolent society’s flag. Its writer disputes that claim. The page records a newspaper polemic; it is neither a census nor a neutral description of the city."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Soča, 4. 10. 1889, št. 39, str. 1",
+          "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3ADOC-ZXRVKKK7",
+          "by": "Od tukaj bivajočega tujca",
+          "date": "1889-10-04",
+          "detail": {
+            "it": "La nota in fondo alla prima pagina data al 1884 l’invio dell’articolo. Il testo in sloveno e il suo titolo italiano si possono leggere nel facsimile.",
+            "en": "The footnote on the front page dates the submission to 1884. Both the Slovene text and its Italian headline are visible in the facsimile.",
+            "sl": "Opomba na dnu prve strani postavlja leto oddaje članka v 1884. Slovensko besedilo in njegov italijanski naslov sta vidna na faksimilu."
+          }
+        },
+        {
+          "title": "Katjuša Arčon, “Judje niso sicer zanesljivi, in ne verjamemo jim radi”",
+          "url": "https://www.sistory.si/cdn/publikacije/1001-2000/1621/2008_1_Zgodovina%20za%20vse.pdf#page=111",
+          "by": "Katjuša Arčon · Zgodovina za vse 15 (1)",
+          "date": "2008",
+          "detail": {
+            "it": "Studio in sloveno sui conflitti fra giornali e sull’antisemitismo nel Goriziano. È usato come interpretazione storica, non come prova della paternità del testo del 1889.",
+            "sl": "Slovenska študija o sporih med časopisi in antisemitizmu na Goriškem. Uporabljena je kot zgodovinska razlaga, ne kot dokaz avtorstva besedila iz leta 1889.",
+            "en": "A Slovene study of newspaper disputes and antisemitism in the Gorizia area. It is used as historical interpretation, not as evidence of who wrote the 1889 text."
+          }
+        }
+      ],
+      "people": [
+        "carolina-luzzatto"
+      ],
+      "paragraphSources": [
+        [
+          "https://www.dlib.si/details/URN%3ANBN%3ASI%3ADOC-ZXRVKKK7",
+          "https://www.sistory.si/cdn/publikacije/1001-2000/1621/2008_1_Zgodovina%20za%20vse.pdf#page=111"
+        ]
+      ],
+      "evidence": [
+        {
+          "label": {
+            "it": "Testata e data stampata",
+            "sl": "Časopis in natisnjeni datum",
+            "en": "Masthead and printed date"
+          },
+          "value": "St. 39. V Gorici, 4. oktobra 1889.",
+          "originalLang": "sl"
+        },
+        {
+          "label": {
+            "it": "Titolo dell’articolo (italiano)",
+            "sl": "Naslov članka (italijanščina)",
+            "en": "Article headline (Italian)"
+          },
+          "value": "La Gorizia italiana.",
+          "originalLang": "it"
+        },
+        {
+          "label": {
+            "it": "Firma pseudonima (sloveno)",
+            "sl": "Psevdonim (slovenščina)",
+            "en": "Pseudonymous byline (Slovene)"
+          },
+          "value": "Od tukaj bivajočega tujca.",
+          "originalLang": "sl"
+        },
+        {
+          "label": {
+            "it": "Nota: invio alla redazione",
+            "sl": "Opomba: pošiljanje uredništvu",
+            "en": "Footnote: submission to the editors"
+          },
+          "value": "že l. 1884",
+          "originalLang": "sl"
+        },
+        {
+          "label": {
+            "it": "Nota: il mittente non era sloveno",
+            "sl": "Opomba: pošiljatelj ni bil Slovenec",
+            "en": "Footnote: the sender was not Slovene"
+          },
+          "value": "ki ni slovenske krvi",
+          "originalLang": "sl"
+        }
+      ],
+      "facsimile": {
+        "src": "assets/luzzatto-soca-1889-page1.webp",
+        "width": 727,
+        "height": 1162,
+        "title": {
+          "it": "Apri la prima pagina della Soča",
+          "sl": "Odpri prvo stran časopisa Soča",
+          "en": "Open page 1 of Soča"
+        },
+        "sourceLabel": {
+          "it": "Il fascicolo nella Biblioteca digitale slovena",
+          "en": "The issue at the Digital Library of Slovenia",
+          "sl": "Številka v Digitalni knjižnici Slovenije"
+        },
+        "alt": {
+          "it": "Facsimile in bianco e nero della prima pagina della Soča, n. 39; sotto la testata si legge La Gorizia italiana.",
+          "sl": "Črno-beli faksimile prve strani časopisa Soča, št. 39; pod glavo časopisa je naslov La Gorizia italiana.",
+          "en": "Black-and-white facsimile of page 1 of Soča no. 39; La Gorizia italiana appears beneath the masthead."
+        },
+        "caption": {
+          "it": "Prima delle quattro pagine del numero del 4 ottobre 1889, conservato dalla Biblioteca France Bevk di Nova Gorica e digitalizzato da dLib.si.",
+          "en": "The first of four pages in the 4 October 1889 issue, held by the France Bevk Library in Nova Gorica and digitised by dLib.si.",
+          "sl": "Prva od štirih strani številke z dne 4. oktobra 1889. Izvod hrani Goriška knjižnica Franceta Bevka, digitalizirala ga je dLib.si."
+        },
+        "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3ADOC-ZXRVKKK7",
+        "license": "Public Domain Mark 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "catalogue": {
+          "id": "soca-gorica-1889-10-04-no39",
+          "originalTitle": "Soča : organ slovenskega političnega družtva goriškega za brambo narodnih pravic",
+          "title": {
+            "it": "Soča, 4 ottobre 1889, n. 39",
+            "sl": "Soča, 4. oktober 1889, št. 39",
+            "en": "Soča, 4 October 1889, no. 39"
+          },
+          "by": "Goriška knjižnica Franceta Bevka Nova Gorica · dLib.si",
+          "date": "1889-10-04",
+          "topic": "Giornali e libri",
+          "note": {
+            "it": "Facsimile locale del numero completo; il collegamento al record ufficiale dLib è nella fonte del capitolo. La pagina contiene il titolo italiano «La Gorizia italiana» e un testo in sloveno.",
+            "sl": "Lokalni faksimile celotne številke; povezava do uradnega zapisa dLib je v virih poglavja. Stran vsebuje italijanski naslov »La Gorizia italiana« in slovensko besedilo.",
+            "en": "Local facsimile of the full issue; the official dLib record is linked among the chapter sources. The page carries the Italian headline “La Gorizia italiana” and a Slovene text."
+          },
+          "rights": {
+            "it": "dLib indica accesso pubblico e Public Domain Mark per il fascicolo.",
+            "sl": "dLib za številko navaja javni dostop in oznako Public Domain Mark.",
+            "en": "dLib marks the issue public access and Public Domain Mark."
+          },
+          "license": "Public Domain Mark 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+        }
+      },
+      "extraRoutes": [
+        {
+          "href": "assets/luzzatto-soca-1889-no39.pdf",
+          "title": {
+            "it": "Sfoglia le quattro pagine della Soča (PDF)",
+            "en": "Read all four pages of Soča (PDF)",
+            "sl": "Prelistaj vse štiri strani časopisa Soča (PDF)"
+          }
+        }
+      ],
+      "timeline": {
+        "before": "mandic-giornale",
+        "sortDate": "1889-10-04",
+        "when": {
+          "it": "4 ottobre 1889",
+          "en": "4 October 1889",
+          "sl": "4. oktober 1889"
+        },
+        "era": "impero",
+        "title": {
+          "it": "La Soča discute l’identità di Gorizia",
+          "en": "Soča debates the identity of Gorizia / Gorica",
+          "sl": "Časopis Soča o narodni pripadnosti Gorice"
+        },
+        "description": {
+          "it": "Il titolo è italiano, il testo sloveno. Una nota dice che il giornale aveva ricevuto l’articolo già nel 1884. Il corrispondente si firma con uno pseudonimo.",
+          "en": "The headline is in Italian and the article in Slovene. An editorial note dates its submission to 1884. The correspondent used a pseudonym.",
+          "sl": "Naslov je v italijanščini, članek v slovenščini. Uredništvo v opombi pojasni, da ga je prejelo že leta 1884. Dopisnik se je podpisal s psevdonimom."
+        },
+        "sourceUrl": "https://www.dlib.si/details/URN%3ANBN%3ASI%3ADOC-ZXRVKKK7"
+      }
+    },
+    {
+      "id": "firma-e-data",
+      "years": "1884–1889",
+      "placeId": "gorizia",
+      "title": {
+        "it": "Una firma che non è un nome",
+        "sl": "Podpis, ki ni ime",
+        "en": "A byline that is not a name"
+      },
+      "paragraphs": [
+        {
+          "it": "Una nota a piè di pagina della stessa Soča dice che il testo era stato inviato alla redazione nel 1884 da un uomo «che non era di sangue sloveno». L’articolo venne pubblicato cinque anni dopo, perché l’editore lo riteneva ancora pertinente. Il 4 ottobre 1889 è quindi la data stampata del numero, non quella di composizione del testo.",
+          "sl": "Opomba pod črto v isti Soči pravi, da je besedilo leta 1884 uredništvu poslal gospod, ki »ni bil slovenske krvi«. Objavili so ga pet let pozneje, ker se je uredništvu še vedno zdel aktualen. Datum 4. oktober 1889 je torej datum natisnjene številke, ne nastanka besedila.",
+          "en": "A footnote in Soča says a man “not of Slovene blood” had sent the article to the editors in 1884. They printed it five years later because the editors considered it relevant to current circumstances. The issue is dated 4 October 1889; the article itself was submitted in 1884."
+        },
+        {
+          "it": "La firma stampata, «Od tukaj bivajočega tujca» («da un forestiero che vive qui»), è uno pseudonimo. La nota editoriale non rivela il nome del mittente. Nessuna delle fonti consultate identifica l’autore con Carolina Luzzatto: la somiglianza fra temi e ambienti giornalistici non basta per attribuire il testo.",
+          "sl": "Natisnjeni podpis »Od tukaj bivajočega tujca« je psevdonim. Uredniška opomba ne razkrije imena pošiljatelja. Noben pregledani vir avtorja ne enači s Carolino Luzzatto; podobnost tem ali časopisnega okolja ne zadošča za pripis avtorstva.",
+          "en": "The printed byline, “Od tukaj bivajočega tujca” (“from a foreigner living here”), is a pseudonym. The editors’ note does not identify the sender. None of the sources consulted identifies the author as Carolina Luzzatto; shared themes or a shared press circle are not enough to assign authorship."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Soča, 4. 10. 1889, št. 39, str. 1",
+          "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3ADOC-ZXRVKKK7",
+          "by": "Od tukaj bivajočega tujca",
+          "date": "1889-10-04",
+          "detail": {
+            "it": "La nota in fondo alla prima pagina data al 1884 l’invio dell’articolo. Il testo in sloveno e il suo titolo italiano si possono leggere nel facsimile.",
+            "en": "The footnote on the front page dates the submission to 1884. Both the Slovene text and its Italian headline are visible in the facsimile.",
+            "sl": "Opomba na dnu prve strani postavlja leto oddaje članka v 1884. Slovensko besedilo in njegov italijanski naslov sta vidna na faksimilu."
+          }
+        }
+      ],
+      "people": [
+        "carolina-luzzatto"
+      ],
+      "paragraphSources": [
+        [
+          "https://www.dlib.si/details/URN%3ANBN%3ASI%3ADOC-ZXRVKKK7"
+        ],
+        [
+          "https://www.dlib.si/details/URN%3ANBN%3ASI%3ADOC-ZXRVKKK7"
+        ]
+      ]
+    },
+    {
+      "id": "redattore-firma-responsabile",
+      "years": "1896",
+      "placeId": "gorizia",
+      "title": {
+        "it": "Cronaca, firma e responsabilità",
+        "sl": "Kronika, podpis in odgovornost",
+        "en": "Report, signature and responsibility"
+      },
+      "paragraphs": [
+        {
+          "it": "Il Corriere di Gorizia del 30 luglio 1896, anno XIV, n. 91, offre un confronto. Il breve pezzo «Il monumento a Tartini e la Lega Nazionale» è introdotto da «Si scrive da Pirano» e non reca una firma. Al suo interno è invece riprodotta una lettera datata Venezia, 25 luglio 1896 e firmata dall’avvocato Eugenio Rota, che accompagna un’offerta di cento lire alla Lega Nazionale.",
+          "sl": "Številka časopisa Corriere di Gorizia z dne 30. julija 1896, letnik XIV, št. 91, ponuja primerjavo. Kratki prispevek »Il monumento a Tartini e la Lega Nazionale« se začne z navedbo »Pišejo iz Pirana« in ni podpisan. V njem je objavljeno ločeno pismo z datumom Benetke, 25. julija 1896, ki ga je podpisal odvetnik Eugenio Rota ter ponudil prispevek v višini sto lir za Lega Nazionale.",
+          "en": "Corriere di Gorizia of 30 July 1896, year XIV, no. 91, offers a comparison. The short item “Il monumento a Tartini e la Lega Nazionale” begins “A correspondent writes from Piran” and carries no byline. It reproduces a separate letter dated Venice, 25 July 1896, and signed by advocate Eugenio Rota, who offered one hundred lire to the Lega Nazionale."
+        },
+        {
+          "it": "Il fascicolo reca inoltre il colophon: «Giuseppe Candutti, editore e redattore responsabile». Questa formula identifica il responsabile indicato nell’edizione; non dimostra chi scrisse la cronaca senza firma. La scheda archivistica descrive il fascicolo come quattro pagine conservate dalla Sezione di Pirano dell’Archivio Regionale di Capodistria e collega il documento a Internet Culturale. Non è dichiarata una licenza aperta per riutilizzare la scansione: qui la si collega, senza copiarla.",
+          "sl": "Številka vsebuje tudi kolofon: »Giuseppe Candutti, editore e redattore responsabile« (založnik in odgovorni urednik). Ta navedba določa odgovorno osebo, navedeno v številki, ne pa avtorja nepodpisane kronike. Arhivski zapis opisuje štiri strani, shranjene v Piranski sekciji Pokrajinskega arhiva Koper, in povezuje dokument z Internet Culturale. Odprta licenca za ponovno uporabo skena ni navedena, zato je priložena povezava, ne kopija.",
+          "en": "The issue also carries the colophon “Giuseppe Candutti, editore e redattore responsabile” (publisher and responsible editor). This identifies the person named as responsible for the edition; it does not identify the writer of the unsigned report. The catalogue describes a four-page issue held by the Piran section of the Regional Archives of Koper and links it to Internet Culturale. It states no open reuse licence for the scan, so this dossier links to it without copying it."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Corriere di Gorizia [Gorizia, 30.07.1896, anno XIV, n. 91]",
+          "url": "https://www.discovertartini.eu/archivi/dettaglio/1/452",
+          "by": "Corriere di Gorizia",
+          "date": "1896-07-30",
+          "detail": {
+            "it": "Quattro pagine, lingua italiana; Archivio Regionale di Capodistria, Sezione Pirano, Collezione Giuseppe Tartini, segnatura ms. 366 (ex 189). La scheda collega il documento a Internet Culturale. La scansione è consultabile online ma senza dichiarazione esplicita di riuso aperto.",
+            "sl": "Štiri strani v italijanščini; Pokrajinski arhiv Koper, Piranska sekcija, zbirka Giuseppe Tartini, signatura ms. 366 (ex 189). Zapis vodi do portala Internet Culturale. Sken je dostopen na spletu, vendar zanj ni izrecno navedena odprta licenca za ponovno uporabo.",
+            "en": "Four pages in Italian; Regional Archives of Koper, Piran section, Giuseppe Tartini collection, shelfmark ms. 366 (ex 189). The catalogue links the item to Internet Culturale. The scan is viewable online, but no open reuse licence is stated."
+          }
+        },
+        {
+          "title": "Biblioteca Statale Isontina · Elenco periodici",
+          "url": "https://isontina.beniculturali.it/getFile.php?id=4982#page=2",
+          "by": "Biblioteca Statale Isontina",
+          "date": {
+            "it": "Consultato il 2 dicembre 2026",
+            "en": "Accessed 2 December 2026",
+            "sl": "Ogled 2. decembra 2026"
+          },
+          "detail": {
+            "it": "Il catalogo della biblioteca elenca Corriere di Gorizia per il 1883–1899 e Corriere friulano per il 1901–1914. La lista di posseduto non certifica che questo specifico fascicolo sia digitalizzato dalla BSI.",
+            "sl": "Knjižnični katalog navaja Corriere di Gorizia za obdobje 1883–1899 in Corriere friulano za obdobje 1901–1914. Seznam fonda ne potrjuje, da je ta posamezna številka digitalizirana v BSI.",
+            "en": "The library catalogue lists Corriere di Gorizia for 1883–1899 and Corriere friulano for 1901–1914. The holdings list does not establish that this particular issue has been digitised by BSI."
+          }
+        }
+      ],
+      "people": [
+        "carolina-luzzatto"
+      ],
+      "paragraphSources": [
+        [
+          "https://www.discovertartini.eu/archivi/dettaglio/1/452"
+        ],
+        [
+          "https://www.discovertartini.eu/archivi/dettaglio/1/452",
+          "https://isontina.beniculturali.it/getFile.php?id=4982#page=2"
+        ]
+      ],
+      "evidence": [
+        {
+          "label": {
+            "it": "Testata e data stampata",
+            "sl": "Časopis in natisnjeni datum",
+            "en": "Masthead and printed date"
+          },
+          "value": "ANNO XIV. — GORIZIA, Giovedì 30 Luglio 1896",
+          "originalLang": "it"
+        },
+        {
+          "label": {
+            "it": "Introduzione della cronaca",
+            "sl": "Uvod v kroniko",
+            "en": "Report introduction"
+          },
+          "value": "Si scrive da Pirano:",
+          "originalLang": "it"
+        },
+        {
+          "label": {
+            "it": "Firma della lettera riprodotta",
+            "sl": "Podpis objavljenega pisma",
+            "en": "Signature on the reproduced letter"
+          },
+          "value": "avv. Eugenio Rota",
+          "originalLang": "it"
+        },
+        {
+          "label": {
+            "it": "Colophon: responsabile indicato",
+            "sl": "Kolofon: navedeni odgovorni urednik",
+            "en": "Colophon: named responsible editor"
+          },
+          "value": "Giuseppe Candutti, editore e redattore responsabile.",
+          "originalLang": "it"
+        }
+      ]
+    },
+    {
+      "id": "la-direttrice-e-la-prova",
+      "years": "1883–1899",
+      "placeId": "gorizia",
+      "title": {
+        "it": "La direttrice e la prova",
+        "sl": "Urednica in dokaz",
+        "en": "The editor and the evidence"
+      },
+      "paragraphs": [
+        {
+          "it": "Il Dizionario Biografico dei Friulani ricostruisce un percorso verificabile: Luzzatto collaborò al Corriere di Gorizia, poi ne assunse la direzione dopo la fondazione del giornale nel 1883. Lo studio di Katjuša Arčon indica il periodo 1883–1899. Luzzatto usò anche gli pseudonimi «Arcolani» e «Giusto Lando di Valdarsa»; il dizionario segnala, fra i testi a lei attribuiti, un profilo di Graziadio Isaia Ascoli pubblicato sul Corriere il 25 novembre 1886. Sono esempi che permettono di cercare firme e attribuzioni documentate, non di assegnarle ogni editoriale anonimo.",
+          "sl": "Dizionario Biografico dei Friulani opisuje preverljivo pot: Luzzatto je sodelovala pri časopisu Corriere di Gorizia, nato pa ga po ustanovitvi leta 1883 začela urejati. Študija Katjuše Arčon navaja obdobje 1883–1899. Luzzatto je uporabljala psevdonima »Arcolani« in »Giusto Lando di Valdarsa«; slovar med njenimi besedili navaja tudi prispevek o Graziadiu Isaia Ascoliju, objavljen v Corriere 25. novembra 1886. Ti primeri omogočajo preverjanje podpisov in pripisov, ne pa samodejnega pripisovanja vsakega nepodpisanega uvodnika.",
+          "en": "The Dizionario Biografico dei Friulani traces a documented path: Luzzatto contributed to Corriere di Gorizia and later became its editor after the paper was founded in 1883. Katjuša Arčon’s study gives her tenure as 1883–1899. Luzzatto also used the pseudonyms “Arcolani” and “Giusto Lando di Valdarsa”; the biographical dictionary cites her profile of Graziadio Isaia Ascoli in Corriere on 25 November 1886. These documented cases help us test signatures and attributions; they do not justify assigning every unsigned editorial to her."
+        },
+        {
+          "it": "La stampa liberal-nazionale difendeva una lettura italiana della città e sosteneva l’irredentismo; la Soča proponeva una lettura concorrente dei diritti sloveni. Lo studio di Arčon esamina anche l’antisemitismo che attraversò queste polemiche. Luzzatto era una giornalista ebrea e una patriota italiana: nessuna delle due parti della sua identità si lascia ridurre al ruolo che i giornali avversari le assegnavano.",
+          "sl": "Liberalno-nacionalno časopisje je zagovarjalo italijansko razlago mesta in iredentizem; Soča je poudarjala drugačno razumevanje slovenskih pravic. Študija Arčon obravnava tudi antisemitizem, ki je spremljal te polemike. Luzzatto je bila judovska novinarka in italijanska domoljubka: nobene od teh plati njene identitete ne moremo zvesti na vlogo, ki so ji jo pripisovali nasprotni časopisi.",
+          "en": "The liberal-national press defended an Italian reading of the city and supported irredentism; Soča argued from a competing account of Slovene rights. Arčon’s study also examines antisemitism within these disputes. Luzzatto was both a Jewish journalist and an Italian patriot. Neither part of her identity can be reduced to the role assigned to her by opposing newspapers."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Maddalena Del Bianco, “Luzzatto Coen Carolina” · Dizionario Biografico dei Friulani",
+          "url": "https://www.dizionariobiograficodeifriulani.it/luzzatto-coen-carolina",
+          "by": "Maddalena Del Bianco",
+          "date": "2016",
+          "detail": {
+            "it": "Biografia consultata per date, collaborazioni, direzione del Corriere, pseudonimi, articoli identificati e internamento. La voce avverte che la nascita compare in letteratura anche come 1839, ma data la lapide a Trieste, 29 novembre 1837.",
+            "sl": "Biografija je bila uporabljena za datume, sodelovanja, urednikovanje časopisa Corriere, psevdonime, prepoznane članke in internacijo. Navaja, da se v literaturi pojavlja tudi letnica rojstva 1839, vendar na podlagi nagrobnika kot datum navaja 29. november 1837 v Trstu.",
+            "en": "Used for dates, newspaper work, the Corriere editorship, pseudonyms, identified articles and internment. The entry notes that some literature gives 1839 as her birth year, but dates her birth to 29 November 1837 in Trieste based on her gravestone."
+          }
+        },
+        {
+          "title": "Katjuša Arčon, “Judje niso sicer zanesljivi, in ne verjamemo jim radi”",
+          "url": "https://www.sistory.si/publication/1621",
+          "by": "Katjuša Arčon · Zgodovina za vse 15 (1)",
+          "date": "2008",
+          "detail": {
+            "it": "Studio sloveno con riassunto in tedesco, utile per la cronologia della direzione e per il contesto dei conflitti fra stampa italiana e slovena e dell’antisemitismo.",
+            "sl": "Slovenska študija z nemškim povzetkom, uporabljena za kronologijo urednikovanja ter za kontekst sporov med italijanskim in slovenskim časopisjem in antisemitizma.",
+            "en": "A Slovene study with a German summary, used for the editorship dates and context on Italian–Slovene press disputes and antisemitism."
+          }
+        },
+        {
+          "title": "Tullia Catalan, “Carolina Coen Luzzatto: a Jewish Journalist in Gorizia at the End of the Habsburg Empire”",
+          "url": "https://www.jstor.org/stable/jj.6914763.9",
+          "by": "Tullia Catalan · Women, Nationalism, and Social Networks in the Habsburg Monarchy, 1848–1918",
+          "date": "2023",
+          "detail": {
+            "it": "Capitolo accademico in inglese ad accesso aperto sulla sua attività politica e sul rapporto con l’ebraismo; non è una fonte primaria per le singole pagine del Corriere.",
+            "sl": "Odprtodostopno angleško znanstveno poglavje o njenem političnem delovanju in odnosu do judovstva; ni primarni vir za posamezne strani časopisa Corriere.",
+            "en": "An open-access scholarly chapter in English on her political work and relationship to Judaism; it is not a primary source for individual Corriere pages."
+          }
+        },
+        {
+          "title": "Gorizia · Enciclopedia Italiana",
+          "url": "https://www.treccani.it/enciclopedia/gorizia_(Enciclopedia-Italiana)/",
+          "by": "Giulio Lorenzetti, Pier Silverio Leicht, Amedeo Tosti, Claudia Merlo · Treccani",
+          "date": "1933",
+          "detail": {
+            "it": "Voce enciclopedica del 1933: ricorda il giornale diretto da Luzzatto come centro della battaglia per l’italianità. È una fonte sulla rappresentazione nazionale della città, non una biografia contemporanea.",
+            "sl": "Enciklopedični zapis iz leta 1933 omenja časopis, ki ga je urejala Luzzatto, kot središče boja za italijansko narodno identiteto. Kaže tedanjo nacionalno razlago mesta, ni pa sodobna biografija.",
+            "en": "A 1933 encyclopaedia entry describes the paper directed by Luzzatto as a centre in the campaign for Gorizia’s Italian identity. It is evidence of a national framing of the city, not a modern biography."
+          }
+        }
+      ],
+      "people": [
+        "carolina-luzzatto"
+      ],
+      "paragraphSources": [
+        [
+          "https://www.dizionariobiograficodeifriulani.it/luzzatto-coen-carolina",
+          "https://www.sistory.si/publication/1621"
+        ],
+        [
+          "https://www.dizionariobiograficodeifriulani.it/luzzatto-coen-carolina",
+          "https://www.sistory.si/publication/1621",
+          "https://www.jstor.org/stable/jj.6914763.9"
+        ]
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "carolina-luzzatto",
+      "name": "Carolina Luzzatto",
+      "placeId": "gorizia",
+      "otherPlaceIds": [
+        "trieste"
+      ],
+      "era": "impero",
+      "when": "1837 · 1856 · 1883–1899 · 1915 · 1919",
+      "publishedOn": "2026-12-02",
+      "place": {
+        "it": "Trieste e Gorizia",
+        "sl": "Trst in Gorica",
+        "en": "Trieste and Gorizia"
+      },
+      "title": {
+        "it": "Carolina Luzzatto, direttrice e giornalista nella Gorizia asburgica",
+        "sl": "Carolina Luzzatto, urednica in novinarka v habsburški Gorici",
+        "en": "Carolina Luzzatto, editor and journalist in Habsburg Gorizia"
+      },
+      "intro": {
+        "it": "Carolina Sabbadini si trasferì da Trieste a Gorizia dopo il matrimonio. Sulle pagine del Corriere sostenne l’irredentismo italiano. Le rispose la stampa slovena della città, in una polemica che investì anche le sue origini ebraiche.",
+        "en": "Carolina Sabbadini moved from Trieste / Trst to Gorizia / Gorica after her marriage. At the Corriere she advocated Italian irredentism. The city’s Slovene press challenged her positions in a dispute that also touched on her Jewish origins.",
+        "sl": "Carolina Sabbadini se je po poroki iz Trsta preselila v Gorico. V časopisu Corriere je zagovarjala italijanski iredentizem. Na njena stališča se je odzval goriški slovenski tisk, polemika pa je segla tudi do njenega judovskega porekla."
+      },
+      "headings": [
+        {
+          "it": "Da Trieste a Gorizia",
+          "sl": "Iz Trsta v Gorico",
+          "en": "From Trieste to Gorizia"
+        },
+        {
+          "it": "Imparare il mestiere della stampa",
+          "sl": "Učenje časopisnega dela",
+          "en": "Learning the work of the press"
+        },
+        {
+          "it": "Una direttrice in una città plurilingue",
+          "sl": "Urednica v večjezičnem mestu",
+          "en": "An editor in a multilingual city"
+        },
+        {
+          "it": "Guerra, internamento e ritorno",
+          "sl": "Vojna, internacija in vrnitev",
+          "en": "War, internment and return"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Carolina Sabbadini nacque a Trieste il 29 novembre 1837 in una famiglia ebrea sefardita. Dopo il matrimonio con Salomon Girolamo Luzzatto Coen nel 1856 si trasferì a Gorizia, dove costruì una rete culturale fra casa, associazioni e giornali. Il Dizionario Biografico dei Friulani segnala che alcune fonti riportano il 1839, ma ritiene prevalente il 1837 sulla base della lapide nel cimitero ebraico di Valdirose.",
+          "sl": "Carolina Sabbadini se je rodila 29. novembra 1837 v Trstu v sefardski judovski družini. Po poroki s Salomonom Girolamom Luzzattom Coenom leta 1856 se je preselila v Gorico, kjer je spletla kulturno mrežo med domom, društvi in časopisjem. Dizionario Biografico dei Friulani navaja, da nekateri viri omenjajo leto 1839, vendar na podlagi nagrobnika na judovskem pokopališču v Rožni Dolini daje prednost letu 1837.",
+          "en": "Carolina Sabbadini was born in Trieste on 29 November 1837 to a Sephardic Jewish family. After marrying Salomon Girolamo Luzzatto Coen in 1856, she moved to Gorizia and built a cultural network around her home, local associations and newspapers. The Dizionario Biografico dei Friulani notes that some sources give 1839, but favours 1837 on the evidence of her gravestone in the Jewish cemetery at Valdirose."
+        },
+        {
+          "it": "Cominciò a scrivere per il giornale triestino Il Progresso e collaborò con testate giuliane e friulane. Nel 1878–1880 partecipò a L’Isonzo, chiuso dalle autorità; nel 1880 diresse L’Imparziale e fondò la rivista pedagogica Il Raccoglitore. Il suo lavoro attraversava la cronaca, la politica e la scrittura educativa per ragazzi: non era soltanto una presenza simbolica in redazione.",
+          "sl": "Pisati je začela za tržaški časopis Il Progresso, nato pa je sodelovala tudi z drugimi časopisi na Goriškem in v Furlaniji. V letih 1878–1880 je sodelovala pri časopisu L’Isonzo, ki so ga oblasti zaprle; leta 1880 je urejala L’Imparziale in ustanovila pedagoško revijo Il Raccoglitore. Njeno delo je obsegalo kroniko, politiko in vzgojno literaturo za otroke: v uredništvu ni bila zgolj simbolična navzočnost.",
+          "en": "She began writing for Trieste’s Il Progresso and contributed to other papers in the Julian region and Friuli. From 1878 to 1880 she worked with L’Isonzo, which the authorities closed; in 1880 she edited L’Imparziale and founded the educational review Il Raccoglitore. Her work crossed reporting, politics and writing for children: she was more than a symbolic presence in a newsroom."
+        },
+        {
+          "it": "Nel 1883 entrò nel Corriere di Gorizia come collaboratrice e poi ne assunse la direzione. La sua linea liberal-nazionale sosteneva l’irredentismo italiano; nella stessa città la Soča difendeva i diritti sloveni. Le polemiche non furono soltanto linguistiche: lo studio di Katjuša Arčon ricostruisce anche gli attacchi antisemiti rivolti al giornale e alla comunità ebraica. Carolina era ebrea e patriota italiana; la sua appartenenza non cancella le tensioni che le sue posizioni politiche produssero.",
+          "sl": "Leta 1883 je začela sodelovati pri časopisu Corriere di Gorizia, pozneje pa prevzela njegovo uredništvo. Njegova liberalno-nacionalna usmeritev je podpirala italijanski iredentizem; časopis Soča je v istem mestu zagovarjal slovenske pravice. Polemike niso bile le jezikovne: študija Katjuše Arčon opisuje tudi antisemitske napade na časopis in judovsko skupnost. Carolina je bila Judinja in italijanska domoljubka; njena pripadnost ne izbriše sporov, ki jih je povzročala njena politična usmeritev.",
+          "en": "In 1883 she joined Corriere di Gorizia as a contributor and later became its editor. Its liberal-national line supported Italian irredentism; in the same city, Soča defended Slovene rights. The polemics were not only about language: Katjuša Arčon’s study also traces antisemitic attacks on the paper and the Jewish community. Carolina was Jewish and an Italian patriot; her identity does not erase the disputes her politics produced."
+        },
+        {
+          "it": "Nel novembre 1915, le autorità austriache la arrestarono e la internarono a Göllersdorf; in seguito fu confinata a Oberhollabrunn per ragioni di salute. Tornò dopo la guerra e morì a Gorizia il 24 gennaio 1919, nella casa della figlia Cornelia. La sua vicenda collega la libertà di stampa alle conseguenze personali dell’irredentismo e della guerra.",
+          "sl": "Novembra 1915 so jo avstrijske oblasti aretirale in internirale v Göllersdorfu; pozneje so jo zaradi zdravstvenih razlogov premestile v Oberhollabrunn. Po vojni se je vrnila in 24. januarja 1919 umrla v Gorici, v hiši hčerke Cornelie. Njena življenjska pot povezuje svobodo tiska z osebnimi posledicami iredentizma in vojne.",
+          "en": "In November 1915 Austrian authorities arrested her and interned her at Göllersdorf; they later confined her in Oberhollabrunn for health reasons. She returned after the war and died in Gorizia on 24 January 1919, at her daughter Cornelia’s home. Her story links the press to the personal costs of irredentism and war."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Maddalena Del Bianco, “Luzzatto Coen Carolina” · Dizionario Biografico dei Friulani",
+          "url": "https://www.dizionariobiograficodeifriulani.it/luzzatto-coen-carolina",
+          "by": "Maddalena Del Bianco",
+          "date": "2016",
+          "detail": {
+            "it": "Fonte principale per date, attività giornalistica, pseudonimi e internamento; la voce espone anche la discordanza fra 1837 e 1839 per l’anno di nascita.",
+            "sl": "Glavni vir za datume, novinarsko delo, psevdonime in internacijo; zapis obravnava tudi neskladje med letoma 1837 in 1839 pri rojstvu.",
+            "en": "Main source for dates, journalism, pseudonyms and internment; the entry also discusses the 1837/1839 disagreement over her birth year."
+          }
+        },
+        {
+          "title": "Katjuša Arčon, “Judje niso sicer zanesljivi, in ne verjamemo jim radi”",
+          "url": "https://www.sistory.si/publication/1621",
+          "by": "Katjuša Arčon · Zgodovina za vse 15 (1)",
+          "date": "2008",
+          "detail": {
+            "it": "Studio in sloveno con riassunto tedesco, per la cronologia 1883–1899 e per il contesto dei conflitti fra stampa slovena e italiana e dell’antisemitismo.",
+            "sl": "Slovenska študija z nemškim povzetkom, uporabljena za kronologijo 1883–1899 in kontekst sporov med slovenskim in italijanskim časopisjem ter antisemitizma.",
+            "en": "A Slovene study with a German summary, used for the 1883–1899 chronology and context on Italian–Slovene press conflict and antisemitism."
+          }
+        },
+        {
+          "title": "Tullia Catalan, “Carolina Coen Luzzatto: a Jewish Journalist in Gorizia at the End of the Habsburg Empire”",
+          "url": "https://www.jstor.org/stable/jj.6914763.9",
+          "by": "Tullia Catalan · Women, Nationalism, and Social Networks in the Habsburg Monarchy, 1848–1918",
+          "date": "2023",
+          "detail": {
+            "it": "Studio accademico in inglese ad accesso aperto, consultato per il nesso fra identità ebraica, politica e giornalismo.",
+            "sl": "Odprtodostopna angleška znanstvena študija, uporabljena za povezavo med judovsko identiteto, politiko in novinarstvom.",
+            "en": "Open-access scholarly study in English, used for the relationship between Jewish identity, politics and journalism."
+          }
+        },
+        {
+          "title": "Soča, 4. 10. 1889, št. 39, str. 1",
+          "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3ADOC-ZXRVKKK7",
+          "by": "Od tukaj bivajočega tujca",
+          "date": "1889-10-04",
+          "detail": {
+            "it": "La nota in fondo alla prima pagina data al 1884 l’invio dell’articolo. Il testo in sloveno e il suo titolo italiano si possono leggere nel facsimile.",
+            "en": "The footnote on the front page dates the submission to 1884. Both the Slovene text and its Italian headline are visible in the facsimile.",
+            "sl": "Opomba na dnu prve strani postavlja leto oddaje članka v 1884. Slovensko besedilo in njegov italijanski naslov sta vidna na faksimilu."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.dizionariobiograficodeifriulani.it/luzzatto-coen-carolina"
+        ],
+        [
+          "https://www.dizionariobiograficodeifriulani.it/luzzatto-coen-carolina"
+        ],
+        [
+          "https://www.dizionariobiograficodeifriulani.it/luzzatto-coen-carolina",
+          "https://www.sistory.si/publication/1621",
+          "https://www.jstor.org/stable/jj.6914763.9"
+        ],
+        [
+          "https://www.dizionariobiograficodeifriulani.it/luzzatto-coen-carolina"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "Chi ha scritto questa pagina?",
+          "sl": "Kdo je napisal to stran?",
+          "en": "Who wrote this page?"
+        },
+        "body": {
+          "it": "La Soča reca la data del 4 ottobre 1889, ma la sua nota editoriale riconduce l’articolo al 1884 e a un mittente rimasto anonimo. Nel Corriere del 1896, una lettera è firmata da Eugenio Rota, mentre la responsabilità editoriale è intestata a Giuseppe Candutti. Le fonti biografiche documentano la direzione di Carolina Luzzatto e alcuni testi riconosciuti: non trasformano ogni firma assente in una firma sua.",
+          "sl": "Soča je datirana 4. oktobra 1889, vendar uredniška opomba članek povezuje z letom 1884 in anonimnim pošiljateljem. V časopisu Corriere iz leta 1896 je pismo podpisal Eugenio Rota, kot odgovorni urednik pa je naveden Giuseppe Candutti. Biografski viri potrjujejo urednikovanje Caroline Luzzatto in nekatera prepoznana besedila; avtorstvo nepodpisanih člankov pa ostaja odprto.",
+          "en": "Soča is dated 4 October 1889, but its editorial footnote traces the article to 1884 and an unnamed sender. In the 1896 Corriere issue, Eugenio Rota signs a letter while Giuseppe Candutti is named as responsible editor. Biographical sources document Carolina Luzzatto’s editorship and some identified texts; they do not turn every missing byline into hers."
+        },
+        "sourceUrl": "https://www.dlib.si/details/URN%3ANBN%3ASI%3ADOC-ZXRVKKK7"
+      },
+      "useStudyImage": false
+    }
+  ],
+  "image": {
+    "src": "assets/luzzatto-soca-1889-cover.webp",
+    "width": 727,
+    "height": 420,
+    "title": {
+      "it": "La testata e il titolo della Soča, 4 ottobre 1889",
+      "sl": "Časopis in naslov članka v Soči, 4. oktober 1889",
+      "en": "Soča’s masthead and article headline, 4 October 1889"
+    },
+    "creator": {
+      "it": "Digitalizzazione dLib.si · ritaglio editoriale",
+      "sl": "Digitalizacija dLib.si · uredniški izrez",
+      "en": "Digitised by dLib.si · editorial crop"
+    },
+    "alt": {
+      "it": "Ritaglio della prima pagina della Soča: la testata, la data e il titolo La Gorizia italiana.",
+      "sl": "Izrez prve strani Soče z glavo časopisa, datumom in naslovom La Gorizia italiana.",
+      "en": "Crop from page 1 of Soča showing the masthead, date and headline La Gorizia italiana."
+    },
+    "credit": {
+      "it": "Ritaglio dalla prima pagina di Soča, n. 39, 4 ottobre 1889. Goriška knjižnica Franceta Bevka, digitalizzazione dLib.si; scheda e diritti nel record dLib.",
+      "sl": "Izrez prve strani časopisa Soča, št. 39, 4. oktobra 1889. Goriška knjižnica Franceta Bevka; digitaliziral dLib.si. Zapis in pravice so navedeni v katalogu dLib.",
+      "en": "Crop from page 1 of Soča no. 39, 4 October 1889. Goriška knjižnica Franceta Bevka, digitised by dLib.si; see the dLib record for provenance and rights."
+    },
+    "shareSrc": "assets/luzzatto-soca-1889-share.jpg",
+    "shareAlt": {
+      "it": "La testata della Soča e il titolo La Gorizia italiana",
+      "sl": "Glava Soče in naslov La Gorizia italiana",
+      "en": "Soča’s masthead and the headline La Gorizia italiana"
+    },
+    "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3ADOC-ZXRVKKK7",
+    "license": "Public Domain Mark 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  }
+}

@@ -30,7 +30,7 @@ def lesson(pack):
         route = f'fonte-{escape(key, quote=True)}'
         source = source_link(card["url"], card.get("reference") or card["title"])
         sources.append(f'<article class="lesson-source" id="{route}"><h4>{txt(card["label"])} · {txt(card["title"])}</h4>'
-                       f'<p>{txt(card["kind"])} · {txt(card["date"])}</p><p>{txt(card["evidence"])}</p><p>{txt(card["limit"])}</p>'
+                       f'<p><span>{txt(card["kind"])}</span> · <span>{txt(card["date"])}</span></p><p>{txt(card["evidence"])}</p><p>{txt(card["limit"])}</p>'
                        f'<p>{txt(card["prompt"])}</p>{source}</article>')
     stages = []
     for row in pack["runningOrder"]:

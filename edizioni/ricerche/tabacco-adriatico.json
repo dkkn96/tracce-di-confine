@@ -1,0 +1,813 @@
+{
+  "id": "tabacco-adriatico",
+  "title": {
+    "it": "Le tabacchine fra Rovigno, Pola e l’Italia",
+    "en": "The tobacco workers of Rovinj / Rovigno and Pula / Pola",
+    "sl": "Tabakine med Rovinjem, Puljem in Italijo"
+  },
+  "intro": {
+    "it": "A Rovigno e a Pola le operaie entravano in due manifatture diverse. Nel 1947 quella di Pola chiuse. Negli anni successivi i nomi di lavoratrici istriane riappaiono fra Firenze, Venezia e Rovereto. Per seguire questi spostamenti si possono incrociare una proposta del 1947, un necrologio e i ricordi della figlia di una tabacchina.",
+    "en": "Women in Rovinj / Rovigno and Pula / Pola worked in two different tobacco factories. The Pula factory closed in 1947. In the years that followed, records in Florence, Venice and Rovereto mention workers from Istria. A proposed factory, an obituary and the memories of a tobacco worker’s daughter offer three ways to trace those journeys.",
+    "sl": "Tobačne delavke v Rovinju in Pulju so delale v dveh različnih tovarnah. Puljska tovarna se je leta 1947 zaprla. V naslednjih letih se v virih iz Firenc, Benetk in Rovereta pojavljajo delavke iz Istre. Njihovim potem lahko sledimo v predlogu za novo tovarno, v osmrtnici in v spominih hčere tobačne delavke."
+  },
+  "chapters": [
+    {
+      "id": "rovigno-1872",
+      "years": "1872–1914",
+      "placeId": "rovigno",
+      "title": {
+        "it": "La manifattura e le sue operaie",
+        "en": "The factory and its workers",
+        "sl": "Tovarna in njene delavke"
+      },
+      "paragraphs": [
+        {
+          "it": "Le pagine attuali del Comune di Rovinj-Rovigno collocano nel 1872 la fabbrica e il suo piano urbanistico riconosce le strutture superstiti come edifici industriali fra il 1872 e l’inizio del Novecento. Istrapedia scrive che il primo annuncio di assunzione attirò 700 donne; uno studio accademico, citando i registri del Museo del tabacco, nomina Maria Longo, nata Carlevaris, e Maria Devescovi, nata Abbà, fra le prime lavoratrici. La fonte municipale e quella museale attestano la memoria locale; non sono registri ottocenteschi.",
+          "en": "The City of Rovinj-Rovigno’s current history page dates the factory to 1872, and its urban plan records the surviving complex as industrial buildings from 1872 to the early twentieth century. Istrapedia says the first hiring call drew 700 women. An academic study, citing the Tobacco Museum’s employee books, names Maria Longo, née Carlevaris, and Maria Devescovi, née Abbà, among the first women workers. The municipal and museum sources document local heritage; they are not nineteenth-century records.",
+          "sl": "Sedanja zgodovinska stran Mestne občine Rovinj-Rovigno tovarno umešča v leto 1872, občinski prostorski načrt pa ohranjene stavbe označuje kot industrijsko arhitekturo iz obdobja od leta 1872 do začetka 20. stoletja. Istrapedia navaja, da se je na prvi razpis prijavilo 700 žensk. Akademska študija, ki se sklicuje na delovne evidence tobačnega muzeja, med prvimi delavkami omenja Mario Longo, rojeno Carlevaris, in Mario Devescovi, rojeno Abbà. Občinski in muzejski viri dokumentirajo lokalno dediščino, ne pa zapisov iz 19. stoletja."
+        },
+        {
+          "it": "Un giornale in tedesco pubblicato a Pola il 2 marzo 1906 riferì che nello stabilimento lavoravano oltre 1.600 donne e uomini. L’enciclopedia tecnica croata parla invece di circa 1.100 addetti prima della Prima guerra mondiale. Le cifre non coincidono e non vanno fuse senza controllare definizioni e registri. La discrepanza offre una domanda di ricerca: chi veniva contato come dipendente e in quale momento?",
+          "en": "A German-language newspaper published in Pula on 2 March 1906 reported more than 1,600 women and men working at the factory. The Croatian technical encyclopedia gives about 1,100 workers before the First World War. The figures differ and should not be combined without checking how each source counted workers and when. The gap raises a research question: who counted as an employee, and at what date?",
+          "sl": "Nemški časopis, ki je izšel v Pulju 2. marca 1906, je poročal, da je v tovarni delalo več kot 1.600 žensk in moških. Hrvaška tehnična enciklopedija navaja približno 1.100 zaposlenih pred prvo svetovno vojno. Številki se razlikujeta; brez preverjanja definicij in evidenc ju ne smemo združiti. Razlika odpira raziskovalno vprašanje: koga so šteli med zaposlene in kdaj?"
+        },
+        {
+          "it": "Tamara Nikolić Đerić unisce documenti storici e interviste a Rovigno e dintorni. Il suo studio descrive la lavorazione manuale e il reddito che accrebbe l’autonomia di molte donne, ma ricorda anche turni lunghi e lavoro domestico dopo la fabbrica. Le intervistate non sono nominate nel testo pubblicato: le memorie anonime possono spiegare un’esperienza, ma non autorizzano a costruire biografie individuali.",
+          "en": "Tamara Nikolić Đerić combines historical documents with interviews in Rovinj and nearby communities. Her study describes manual work and the income that gave many women greater independence, while also recording long shifts and housework after the factory. The interviewees are not named in the published article. Anonymous memories can illuminate an experience, but they cannot support individual biographies.",
+          "sl": "Tamara Nikolić Đerić povezuje zgodovinske dokumente z intervjuji v Rovinju in okolici. Njena študija opisuje ročno delo in zaslužek, ki je mnogim ženskam prinesel več samostojnosti, hkrati pa dolge izmene in gospodinjsko delo po službi. Intervjuvanke v objavljenem članku niso imenovane. Anonimni spomini lahko osvetlijo izkušnjo, ne morejo pa utemeljiti posameznih življenjepisov."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Povijest | Grad Rovinj-Rovigno",
+          "url": "https://www.rovinj-rovigno.hr/o-rovinju/povijest/",
+          "by": "Grad Rovinj-Rovigno",
+          "detail": {
+            "it": "La pagina ufficiale colloca la fabbrica di tabacco fra gli impianti cittadini del 1872. È una ricostruzione municipale attuale, non un documento d’archivio coevo.",
+            "en": "The city’s current history page lists the tobacco factory among the town’s 1872 industries. It is a present-day municipal account, not a contemporary archival record.",
+            "sl": "Sedanja občinska zgodovinska stran uvršča tobačno tovarno med mestne obrate iz leta 1872. Gre za današnji občinski pregled, ne za sočasen arhivski dokument."
+          }
+        },
+        {
+          "title": "Generalni urbanistički plan grada Rovinja-Rovigno, popis industrijskih zgrada",
+          "url": "https://www.rovinj-rovigno.hr/wp-content/uploads/2020/05/Pro%C4%8Di%C5%A1%C4%87eni-tekst-GUP-a-grada-Rovinja-Rovigno.pdf#page=91",
+          "by": "Grad Rovinj-Rovigno",
+          "date": "2019",
+          "detail": {
+            "it": "Il GUP approvato nel 2019 elenca le fabbriche di tabacco e Istragrafika come edifici industriali fra il 1872 e l’inizio del Novecento. È una fonte municipale per la tutela e la memoria urbana, non un registro di fabbrica coevo.",
+            "en": "The 2019 urban plan lists the tobacco factory and Istragrafika buildings as industrial structures dating from 1872 to the early twentieth century. It is a municipal heritage and planning source, not a contemporary factory record.",
+            "sl": "Občinski prostorski načrt iz leta 2019 navaja tobačno tovarno in stavbe Istragrafike kot industrijske stavbe iz obdobja med letom 1872 in začetkom 20. stoletja. Gre za občinski vir o dediščini in načrtovanju, ne za sočasno tovarniško evidenco."
+          }
+        },
+        {
+          "title": "Rovinjske tabakine",
+          "url": "https://www.istrapedia.hr/en/natuknice/1732/rovinjske-tabacchine",
+          "by": "Martina Ivančić · Istrapedia",
+          "date": "2010-03-16; aggiornata 2025-12-25",
+          "detail": {
+            "it": "La voce regionale dice che il primo concorso attirò 700 donne e nomina Longo e Devescovi. Rimanda a Džeba 1987, al catalogo della mostra del 2014 e allo studio di Nikolić Đerić del 2015: le cifre vanno verificate nelle opere e nei registri citati.",
+            "en": "This regional encyclopedia says the first hiring call drew 700 women and names Longo and Devescovi. It cites Džeba (1987), the 2014 exhibition catalogue and Nikolić Đerić (2015); its figures should be checked against those works and the records they cite.",
+            "sl": "Ta regionalna enciklopedija navaja, da se je na prvi razpis prijavilo 700 žensk, in imenuje Longo ter Devescovi. Navaja Džebo (1987), katalog razstave iz leta 2014 in študijo Nikolić Đerić (2015); podatke je treba preveriti v navedenih delih in evidencah."
+          }
+        },
+        {
+          "title": "Tobacco Industry Changing Lives: Women Workers at the Turn of the 20th Century",
+          "url": "https://ojs.srce.hr/index.php/nu/article/download/3438/1995",
+          "by": "Tamara Nikolić Đerić · Narodna umjetnost 52/1",
+          "date": "2015",
+          "detail": {
+            "it": "Studio basato su documenti e interviste; cita i registri del Museo del tabacco di Rovigno e distingue le memorie anonime dalle fonti scritte.",
+            "en": "A study based on documents and interviews; it cites the Rovinj Tobacco Museum’s employee books and distinguishes anonymous memories from written records.",
+            "sl": "Študija temelji na dokumentih in intervjujih; sklicuje se na delovne evidence rovinjskega tobačnega muzeja ter razlikuje anonimne spomine od pisnih virov."
+          }
+        },
+        {
+          "title": "Polaer Morgenblatt, n. 136, p. 2 · 2 marzo 1906",
+          "url": "https://ino.unipu.hr/data/polaer/1906/136.pdf#page=2",
+          "by": "Polaer Morgenblatt",
+          "date": "1906-03-02",
+          "detail": {
+            "it": "Numero a stampa del 2 marzo 1906, p. 2; corrispondenza da Rovigno datata 1 marzo. Riporta oltre 1.600 lavoratrici e lavoratori, cifra diversa dagli 1.100 circa dell’enciclopedia tecnica croata.",
+            "en": "Printed issue of 2 March 1906, p. 2; dispatch from Rovinj dated 1 March. It reports more than 1,600 women and men, unlike the Croatian technical encyclopedia’s figure of about 1,100.",
+            "sl": "Tiskana številka z dne 2. marca 1906, str. 2; dopis iz Rovinja z datumom 1. marec. Navaja več kot 1.600 delavk in delavcev, drugače kot približno 1.100 v hrvaški tehnični enciklopediji."
+          }
+        },
+        {
+          "title": "Tvornica duhana Rovinj d. o. o.",
+          "url": "https://tehnika.lzmk.hr/tvornica-duhana-rovinj-d-d/",
+          "by": "Hrvatska tehnička enciklopedija · Leksikografski zavod Miroslav Krleža",
+          "date": "2022-01-28; aggiornata 2026-11-02",
+          "detail": {
+            "it": "La voce riporta circa 1.100 addetti prima della guerra mondiale, circa 800 fra le due guerre e, dopo il 1945, la nazionalizzazione e il trasferimento a Rovigno di parte dei macchinari di Fiume.",
+            "en": "The entry gives about 1,100 workers before the First World War and about 800 between the wars. After 1945, it records nationalisation and the transfer of some machinery from Rijeka to Rovinj.",
+            "sl": "Geslo navaja približno 1.100 zaposlenih pred prvo svetovno vojno in približno 800 med vojnama. Po letu 1945 beleži nacionalizacijo in prenos dela strojev iz Reke v Rovinj."
+          }
+        },
+        {
+          "title": "Izvješće o radu za 2014. godinu · Zavičajni muzej grada Rovinja",
+          "url": "https://mdc.hr/files/pdf/izvjesca/2014/040%20Zavicajni%20muzej%20grada%20Rovinja_mdc.pdf",
+          "by": "Zavičajni muzej grada Rovinja – Museo civico della città di Rovigno",
+          "date": "2014",
+          "detail": {
+            "it": "Relazione municipale che documenta l’attività del museo; il catalogo della mostra del 2014 presenta foto di tabacchine conservate dal museo e dall’Adris Group, con immagini datate dal 1882 agli anni Trenta.",
+            "en": "A municipal museum report. The 2014 exhibition catalogue presents tobacco-worker photographs held by the museum and Adris Group, dating from 1882 to the 1930s.",
+            "sl": "Občinsko muzejsko poročilo. Katalog razstave iz leta 2014 predstavlja fotografije tabakin iz zbirk muzeja in skupine Adris, datirane od leta 1882 do tridesetih let 20. stoletja."
+          }
+        }
+      ],
+      "people": [],
+      "paragraphSources": [
+        [
+          "https://www.rovinj-rovigno.hr/o-rovinju/povijest/",
+          "https://www.rovinj-rovigno.hr/wp-content/uploads/2020/05/Pro%C4%8Di%C5%A1%C4%87eni-tekst-GUP-a-grada-Rovinja-Rovigno.pdf#page=91",
+          "https://www.istrapedia.hr/en/natuknice/1732/rovinjske-tabacchine",
+          "https://ojs.srce.hr/index.php/nu/article/download/3438/1995"
+        ],
+        [
+          "https://ino.unipu.hr/data/polaer/1906/136.pdf#page=2",
+          "https://tehnika.lzmk.hr/tvornica-duhana-rovinj-d-d/"
+        ],
+        [
+          "https://ojs.srce.hr/index.php/nu/article/download/3438/1995",
+          "https://mdc.hr/files/pdf/izvjesca/2014/040%20Zavicajni%20muzej%20grada%20Rovinja_mdc.pdf"
+        ]
+      ],
+      "timeline": {
+        "before": "mandic-giornale",
+        "sortDate": "1872-08-16",
+        "when": {
+          "it": "16 agosto 1872",
+          "en": "16 August 1872",
+          "sl": "16. avgust 1872"
+        },
+        "era": "impero",
+        "title": {
+          "it": "A Rovigno apre la manifattura tabacchi",
+          "en": "A tobacco factory opens in Rovinj / Rovigno",
+          "sl": "V Rovinju odprejo tobačno tovarno"
+        },
+        "description": {
+          "it": "I primi nomi femminili che la ricerca ha ricostruito nei registri sono Maria Longo e Maria Devescovi. Il lavoro salariato della manifattura entrò nella vita di intere famiglie.",
+          "en": "The earliest women traced in the registers include Maria Longo and Maria Devescovi. Wages from factory work became part of the lives of entire families.",
+          "sl": "Med prvimi delavkami, ki jih raziskovalci omenjajo na podlagi knjig zaposlenih, sta Maria Longo in Maria Devescovi. Plačano delo v tovarni je vplivalo na življenje celotnih družin."
+        },
+        "sourceUrl": "https://www.istrapedia.hr/en/natuknice/1732/rovinjske-tabacchine"
+      }
+    },
+    {
+      "id": "pola-1920",
+      "years": "1920–1947",
+      "placeId": "pola",
+      "title": {
+        "it": "Pola: una fabbrica statale e la chiusura del 1947",
+        "en": "Pula: a state factory and its 1947 closure",
+        "sl": "Pulj: državna tovarna in zaprtje leta 1947"
+      },
+      "paragraphs": [
+        {
+          "it": "Pola ebbe una manifattura distinta da quella di Rovigno. Fu avviata nel 1920, dopo la crisi economica seguita alla Prima guerra mondiale. Uno studio di Raul Marsetić, basato su carte del Centro di ricerche storiche di Rovigno e dell’Archivio di Stato di Pisino, cita un annuncio pubblicato da L’Azione il 7 febbraio 1920: cercava 400 operaie comuni per il nuovo stabilimento.",
+          "en": "Pula / Pola had a factory separate from Rovinj’s. It was established in 1920 after the economic crisis that followed the First World War. Raul Marsetić’s study, based on files at the Rovinj Centre for Historical Research and the Pazin State Archive, cites a notice in L’Azione on 7 February 1920 seeking 400 female common workers for the new factory.",
+          "sl": "Pulj je imel tovarno, ločeno od rovinjske. Ustanovili so jo leta 1920 po gospodarski krizi po prvi svetovni vojni. Študija Raula Marsetića, ki temelji na gradivu Centra za zgodovinske raziskave v Rovinju in Državnega arhiva v Pazinu, navaja razpis v časopisu L’Azione z dne 7. februarja 1920 za 400 navadnih delavk v novem obratu."
+        },
+        {
+          "it": "Nel 1947 la manifattura di Pola aveva 963 addetti, in maggioranza donne, secondo la ricostruzione archivistica di Marsetić. La nuova amministrazione jugoslava la chiuse il 16 settembre 1947. A Rovigno, invece, l’impianto restò in attività: nel dopoguerra la direzione del tabacco decise di liquidare gli stabilimenti di Pola, Fiume/Rijeka e Senj, trasferendo parte dei macchinari di Fiume a Rovigno. La chiusura di Pola non va attribuita alla fabbrica di Rovigno.",
+          "en": "In 1947 the Pula factory had 963 employees, most of them women, according to Marsetić’s archival study. The new Yugoslav administration closed it on 16 September 1947. The Rovinj factory, by contrast, remained in operation. After the war, the tobacco directorate decided to liquidate the factories in Pula, Rijeka and Senj, and moved some machinery from Rijeka to Rovinj. Pula’s closure should not be attributed to the Rovinj factory.",
+          "sl": "Po arhivski raziskavi Marsetića je bilo leta 1947 v puljski tovarni zaposlenih 963 ljudi, večinoma žensk. Nova jugoslovanska uprava jo je zaprla 16. septembra 1947. Rovinjska tovarna je medtem nadaljevala delo. Po vojni je tobačna uprava sklenila zapreti obrate v Pulju, Reki in Senju, del strojev iz Reke pa je preselila v Rovinj. Zaprtja v Pulju ne smemo pripisati rovinjski tovarni."
+        }
+      ],
+      "sources": [
+        {
+          "title": "La Regia Manifattura Tabacchi a Pola",
+          "url": "https://hrcak.srce.hr/clanak/251054",
+          "by": "Raul Marsetić · Quaderni XXVII, Centro di ricerche storiche di Rovigno",
+          "date": "2016",
+          "detail": {
+            "it": "Studio d’archivio, pp. 81–139. Riporta il bando del 7 febbraio 1920 per 400 operaie, l’organico di 963 persone nel 1947, per la maggior parte donne, e la chiusura del 16 settembre 1947. Le note indicano carte del CRS Rovigno e dell’Archivio di Stato di Pisino.",
+            "en": "Archival study, pp. 81–139. It cites the 7 February 1920 call for 400 women workers, a 1947 workforce of 963, mostly women, and closure on 16 September 1947. Its notes identify records at the Rovinj Centre for Historical Research and Pazin State Archive.",
+            "sl": "Arhivska študija, str. 81–139. Navaja razpis z dne 7. februarja 1920 za 400 delavk, 963 zaposlenih leta 1947, večinoma žensk, in zaprtje 16. septembra 1947. Opombe navajajo gradivo Centra za zgodovinske raziskave v Rovinju in Državnega arhiva v Pazinu."
+          }
+        },
+        {
+          "title": "Manifattura Tabacchi di Pola · Sala Studio",
+          "url": "https://archiviodistatotorino.cultura.gov.it/SalaStudio/fondi.php?id=284859",
+          "by": "Archivio di Stato di Torino",
+          "detail": {
+            "it": "Il catalogo descrive 28 buste di documenti della Manifattura di Pola, datate 1929–1963, fra cui registri finanziari, rendiconti e prospetti di lavorazione.",
+            "en": "The archive catalogue lists 28 boxes for the Pula factory, dated 1929–1963, including financial registers, accounts and production records.",
+            "sl": "Arhivski katalog opisuje 28 škatel gradiva puljske tovarne iz let 1929–1963, med drugim finančne registre, obračune in proizvodne evidence."
+          }
+        },
+        {
+          "title": "Tvornica duhana Rovinj d. o. o.",
+          "url": "https://tehnika.lzmk.hr/tvornica-duhana-rovinj-d-d/",
+          "by": "Hrvatska tehnička enciklopedija · Leksikografski zavod Miroslav Krleža",
+          "date": "2022-01-28; aggiornata 2026-11-02",
+          "detail": {
+            "it": "La voce riporta circa 1.100 addetti prima della guerra mondiale, circa 800 fra le due guerre e, dopo il 1945, la nazionalizzazione e il trasferimento a Rovigno di parte dei macchinari di Fiume.",
+            "en": "The entry gives about 1,100 workers before the First World War and about 800 between the wars. After 1945, it records nationalisation and the transfer of some machinery from Rijeka to Rovinj.",
+            "sl": "Geslo navaja približno 1.100 zaposlenih pred prvo svetovno vojno in približno 800 med vojnama. Po letu 1945 beleži nacionalizacijo in prenos dela strojev iz Reke v Rovinj."
+          }
+        }
+      ],
+      "people": [],
+      "paragraphSources": [
+        [
+          "https://hrcak.srce.hr/clanak/251054"
+        ],
+        [
+          "https://hrcak.srce.hr/clanak/251054",
+          "https://tehnika.lzmk.hr/tvornica-duhana-rovinj-d-d/"
+        ]
+      ]
+    },
+    {
+      "id": "gorizia-proposta-1947",
+      "years": "1947–1953",
+      "placeId": "gorizia",
+      "title": {
+        "it": "Una proposta per Gorizia, poi una fabbrica distinta",
+        "en": "A proposal for Gorizia, then a separate factory",
+        "sl": "Predlog za Gorico in poznejša, ločena tovarna"
+      },
+      "paragraphs": [
+        {
+          "it": "Il 14 marzo 1947 l’arcivescovo di Gorizia, Carlo Margotti, riferì alla Prefettura le difficoltà degli esuli di Pola già arrivati in città: non ricevevano i sussidi promessi e non trovavano lavoro. La lettera non identifica tabacchine, ma documenta la precarietà dell’accoglienza prima della proposta del CLN di Pola.",
+          "en": "On 14 March 1947 Gorizia’s archbishop, Carlo Margotti, told the prefecture that Pula exiles already in the city had not received promised support and could not find work. The letter does not identify tobacco workers, but it documents the precarious welcome before the Pula committee’s proposal.",
+          "sl": "Goriški nadškof Carlo Margotti je 14. marca 1947 prefekturo obvestil, da pregnanci iz Pulja, ki so že prišli v mesto, niso prejeli obljubljene pomoči in niso našli dela. Pismo ne omenja tabakin, potrjuje pa negotove razmere pred predlogom puljskega odbora."
+        },
+        {
+          "it": "Il 22 luglio 1947 Anteo Lenzoni, presidente di turno del Comitato di Liberazione Nazionale di Pola, propose a De Gasperi di collocare esuli nella provincia di Gorizia. Fra i punti indicò una manifattura tabacchi che raccogliesse esuli già impiegati e dispersi in altre fabbriche italiane. Lenzoni presentò il progetto come uno strumento per consolidare l’italianità di Gorizia e Monfalcone contro la “penetrazione slovena”. La lettera è citata dall’Archivio di Stato di Gorizia con segnatura Archivio personale Pasquale De Simone, b. 16, f. 52. È una proposta politica documentata, non la prova della sua attuazione.",
+          "en": "On 22 July 1947 Anteo Lenzoni, acting chair of Pula’s National Liberation Committee, proposed placing exiles in the province of Gorizia. One point called for a tobacco factory to gather exiles already employed and dispersed among other Italian factories. Lenzoni presented the project as a way to strengthen the Italian character of Gorizia and Monfalcone against what he called Slovene “penetration.” The State Archive of Gorizia cites the letter as Pasquale De Simone private archive, box 16, file 52. This documents a political proposal, not its implementation.",
+          "sl": "Anteo Lenzoni, tedanji predsednik puljskega Osvobodilnega odbora, je 22. julija 1947 De Gasperiju predlagal naselitev pregnancev v goriški pokrajini. Med predlogi je bila tobačna tovarna, ki bi združila pregnance, že zaposlene v drugih italijanskih obratih. Lenzoni je projekt predstavil kot sredstvo za utrditev italijanskega značaja Gorice in Tržiča proti temu, kar je imenoval slovenska »penetracija«. Državni arhiv v Gorici pismo navaja pod osebni arhiv Pasquala De Simoneja, škatla 16, mapa 52. Dokument potrjuje politični predlog, ne pa njegove uresničitve."
+        },
+        {
+          "it": "Un impianto di manifattura tabacchi a Straccis fu costruito nel 1953, secondo una ricostruzione del Piccolo. La Regione FVG identifica oggi l’area come ex Manifattura Tabacchi di Gorizia. Questi riferimenti attestano l’esistenza successiva del sito, ma non dimostrano che l’edificio discenda dal progetto del 1947 o che abbia assunto le operaie esuli di Pola e Rovigno. Per stabilire il nesso servono atti di costruzione, registri del personale e prove di produzione.",
+          "en": "A tobacco factory was built at Straccis in 1953, according to a later account in Il Piccolo. The Friuli Venezia Giulia regional plan identifies the site today as the former Gorizia Tobacco Factory. These sources document a later factory site, but do not show that the building resulted from the 1947 proposal or hired women exiles from Pula and Rovinj. Construction files, staff records and evidence of production would be needed to establish that link.",
+          "sl": "Po poznejši rekonstrukciji časopisa Il Piccolo so leta 1953 v Straccisu zgradili tobačno tovarno. Deželni načrt Furlanije-Julijske krajine danes območje označuje kot nekdanjo tobačno tovarno v Gorici. Vira potrjujeta poznejši obstoj tovarne, ne dokazujeta pa, da je bila stavba posledica predloga iz leta 1947 ali da je zaposlovala pregnane delavke iz Pulja in Rovinja. Za potrditev povezave bi potrebovali gradbene spise, kadrovske evidence in dokaze o proizvodnji."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Il biennio 1945–47 nelle fonti coeve",
+          "url": "https://archiviodistatogorizia.cultura.gov.it/il-biennio-1945-47-nelle-fonti-coeve-dellarchivio-di-stato-di-gorizia/",
+          "by": "Archivio di Stato di Gorizia",
+          "detail": {
+            "it": "La pagina dell’Archivio trascrive la lettera del 22 luglio 1947 di Anteo Lenzoni e riporta la segnatura ASGO, Archivio personale Pasquale De Simone, b. 16, f. 52. Riporta anche la lettera del 14 marzo 1947 sugli esuli di Pola: ASGO, Fondo Prefettura Gabinetto (1945–1986), b. 275, f. 619.",
+            "en": "The State Archive transcribes Anteo Lenzoni’s letter of 22 July 1947 and gives the reference ASGO, Pasquale De Simone private archive, box 16, file 52. It also cites the 14 March 1947 letter about Pula exiles: ASGO, Prefecture Cabinet fund (1945–1986), box 275, file 619.",
+            "sl": "Državni arhiv prepisuje pismo Antea Lenzonija z dne 22. julija 1947 in navaja sklic ASGO, osebni arhiv Pasquala De Simoneja, škatla 16, mapa 52. Navaja tudi pismo z dne 14. marca 1947 o puljskih pregnancih: ASGO, fond Prefektura, kabinet (1945–1986), škatla 275, mapa 619."
+          }
+        },
+        {
+          "title": "Manifattura tabacchi a Straccis fra progetti falliti e demolizione",
+          "url": "https://www.ilpiccolo.it/cronaca/manifattura-tabacchi-a-straccis-fra-progetti-falliti-e-demolizione-ev3c2jvn",
+          "by": "Diego Kuzmin · Il Piccolo",
+          "date": "2021-07-26",
+          "detail": {
+            "it": "L’articolo colloca nel 1953 la costruzione della manifattura a Straccis da parte del Genio Civile, su progetto dell’ingegnere Diego Corsani.",
+            "en": "The article dates the Straccis factory to 1953 and says it was built by the Civil Engineering Office to a design by Diego Corsani.",
+            "sl": "Članek datira gradnjo tovarne v Straccisu v leto 1953 in navaja, da jo je po načrtu Diega Corsanija zgradil gradbeni urad."
+          }
+        },
+        {
+          "title": "Piano regionale di bonifica dei siti contaminati, scheda GO/BSI/48",
+          "url": "https://decreti.regione.fvg.it/Storage/2020_39/Allegato1%20al%20DPReg%20039-2020.pdf#page=182",
+          "by": "Regione Autonoma Friuli Venezia Giulia",
+          "date": "2020",
+          "detail": {
+            "it": "La Regione registra il sito ex Manifattura Tabacchi nel Comune di Gorizia. Il piano ambientale conferma l’identificazione e la localizzazione attuali, non la storia lavorativa dell’impianto.",
+            "en": "The regional plan lists the former Tobacco Factory site in the municipality of Gorizia. It confirms the site’s current identification and location, not the factory’s employment history.",
+            "sl": "Deželni načrt navaja območje nekdanje tobačne tovarne v občini Gorica. Potrjuje današnjo identifikacijo in lokacijo območja, ne pa zgodovine zaposlovanja v tovarni."
+          }
+        }
+      ],
+      "people": [],
+      "paragraphSources": [
+        [
+          "https://archiviodistatogorizia.cultura.gov.it/il-biennio-1945-47-nelle-fonti-coeve-dellarchivio-di-stato-di-gorizia/"
+        ],
+        [
+          "https://archiviodistatogorizia.cultura.gov.it/il-biennio-1945-47-nelle-fonti-coeve-dellarchivio-di-stato-di-gorizia/"
+        ],
+        [
+          "https://www.ilpiccolo.it/cronaca/manifattura-tabacchi-a-straccis-fra-progetti-falliti-e-demolizione-ev3c2jvn",
+          "https://decreti.regione.fvg.it/Storage/2020_39/Allegato1%20al%20DPReg%20039-2020.pdf#page=182"
+        ]
+      ]
+    },
+    {
+      "id": "trasferimenti-italia",
+      "years": "1944–2022",
+      "placeId": "pola",
+      "title": {
+        "it": "Dalle manifatture istriane alle fabbriche italiane",
+        "en": "From Istrian factories to Italian factories",
+        "sl": "Iz istrskih v italijanske tovarne"
+      },
+      "paragraphs": [
+        {
+          "it": "A Firenze, gli ordini di servizio n. 85–128 del 1947, tutti datati 25 febbraio, riguardavano trasferimenti di personale da Pola alla Manifattura Tabacchi fiorentina: lo riferisce la tesi di Lucilla Mancini, che cita gli ordini del personale. La sequenza mostra che i trasferimenti iniziarono prima della chiusura definitiva di Pola, fissata al 16 settembre 1947. Per collegare una singola lavoratrice a un ordine occorre consultare gli originali.",
+          "en": "In Florence, staff service orders 85–128 for 1947, all dated 25 February, concerned transfers from Pula to the city’s tobacco factory, according to Lucilla Mancini’s thesis, which cites the personnel orders. Transfers therefore began before Pula’s final closure on 16 September 1947. The original orders must be checked before linking a named worker to one of them.",
+          "sl": "V Firencah so se službeni kadrovski ukazi št. 85–128 iz leta 1947, vsi z datumom 25. februar, nanašali na premestitve iz Pulja v firenško tobačno tovarno; to navaja diplomsko delo Lucille Mancini, ki se sklicuje na kadrovske ukaze. Premestitve so se torej začele pred dokončnim zaprtjem Pulja 16. septembra 1947. Za povezavo posamezne delavke z ukazom je treba pregledati izvirnike."
+        },
+        {
+          "it": "Il 4 febbraio 1948 l’Arena di Pola stampò una sottoscrizione del “personale esule da Pola e da Rovigno” della Manifattura di Venezia e ne pubblicò i nomi. È una traccia contemporanea della presenza di lavoratori esuli a Venezia; non assegna però ogni donatore a una città d’origine e non è un elenco completo del personale.",
+          "en": "On 4 February 1948 Arena di Pola printed a subscription by the “exiled staff from Pula and Rovinj” at the Venice factory and published their names. This is contemporary evidence of exiled workers in Venice. It does not assign every donor to a town of origin or provide a complete staff list.",
+          "sl": "Arena di Pola je 4. februarja 1948 objavila prispevke »pregnanega osebja iz Pulja in Rovinja« v beneški tovarni ter natisnila njihova imena. To je sočasen dokaz o pregnanih delavcih v Benetkah, ne pove pa, iz katerega mesta je bil vsak darovalec, in ni popoln kadrovski seznam."
+        },
+        {
+          "it": "A Rovereto, l’archivio della Manifattura di Sacco registra 122 inserimenti di profughi giuliano-dalmati fra il 1944 e la metà degli anni Cinquanta: 64 donne e 58 uomini. La storica Cristina Andriolli riassume i registri in un’intervista del 2025 e distingue le provenienze: 47 da Pola e 40 da Rovigno nel periodo 1944–1956, insieme a persone da Fiume, Pirano e Zara. I dati riguardano più stabilimenti e professioni, non soltanto le tabacchine.",
+          "en": "At Rovereto, the Sacco factory archive records 122 job placements of Julian-Dalmatian refugees from 1944 to the mid-1950s: 64 women and 58 men. Historian Cristina Andriolli summarized the records in a 2025 interview and broke down origins: 47 from Pula and 40 from Rovinj between 1944 and 1956, alongside people from Rijeka, Piran and Zadar. The figures cover several factories and occupations, not only tobacco workers.",
+          "sl": "Arhiv tovarne v Sacco pri Roveretu beleži 122 zaposlitev julijsko-dalmatinskih beguncev od leta 1944 do sredine petdesetih let: 64 žensk in 58 moških. Zgodovinarka Cristina Andriolli je evidence povzela v intervjuju leta 2025 in navedla kraje izvora: 47 oseb iz Pulja in 40 iz Rovinja v obdobju 1944–1956 ter še ljudi z Reke, iz Pirana in Zadra. Številke zajemajo več tovarn in poklicev, ne le tobačnih delavk."
+        },
+        {
+          "it": "Una storia orale nominativa arriva da Renata Budicin, intervistata da Elio Varutti. Renata ricorda che sua madre Giovanna Sestan, nata nel 1925, lavorava alla manifattura di Rovigno e fu allontanata dopo essersi rifiutata, con altre operaie, di lavorare alcune ore senza paga. La famiglia partì nel gennaio 1949; l’articolo riferisce che documenti familiari attestano l’ingresso in Italia l’11 gennaio e l’invio al centro di Laterina. È il ricordo della figlia, non una testimonianza registrata della madre, e non prova un successivo impiego in una manifattura italiana.",
+          "en": "A named oral account comes from Renata Budicin, interviewed by Elio Varutti. Renata recalls that her mother, Giovanna Sestan, born in 1925, worked at the Rovinj factory and was dismissed after refusing, with other workers, to do some hours without pay. The family left in January 1949. The article says family documents record entry into Italy on 11 January and assignment to the Laterina refugee centre. This is the daughter’s memory, not a recorded interview with her mother, and it does not prove that Giovanna later worked at an Italian tobacco factory.",
+          "sl": "Poimensko ustno pričevanje je podala Renata Budicin v intervjuju z Eliem Varuttijem. Renata se spominja, da je njena mati Giovanna Sestan, rojena leta 1925, delala v rovinjski tovarni in bila odpuščena, ker je skupaj z drugimi delavkami zavrnila nekaj ur neplačanega dela. Družina je odšla januarja 1949. Članek navaja, da družinski dokumenti potrjujejo prihod v Italijo 11. januarja in namestitev v begunskem centru Laterina. Gre za hčerin spomin, ne za posneto pričevanje njene matere; ne dokazuje, da je Giovanna pozneje delala v italijanski tobačni tovarni."
+        },
+        {
+          "it": "Per proseguire la ricerca nominativa, Istoreto presenta un progetto sull’esodo giuliano-dalmata in Piemonte che intreccia testimonianze e fonti archivistiche, con sezioni dedicate alle testimonianze, alle fotografie e ai luoghi. Non vi attribuiamo una specifica tabacchina senza una scheda verificabile. Nel 2021/22 Grado Teatro ha portato in scena Le tabacchine: la registrazione disponibile documenta una rappresentazione teatrale, non una ripresa d’archivio delle lavoratrici.",
+          "en": "For further named research, Istoreto describes a project on the Julian-Dalmatian exodus in Piedmont that combines testimony with archival sources and includes sections on testimony, photographs and places. We do not attribute a specific tobacco worker to it without a verifiable record. In 2021/22 Grado Teatro staged Le tabacchine: the available recording documents a theatrical performance, not archival footage of the workers.",
+          "sl": "Za nadaljnje poimensko raziskovanje Istoreto predstavlja projekt o julijsko-dalmatinskem eksodusu v Piemontu, ki povezuje pričevanja z arhivskimi viri ter vključuje rubrike o pričevanjih, fotografijah in krajih. Brez preverljivega zapisa mu ne pripisujemo posamezne tobačne delavke. V sezoni 2021/22 je Grado Teatro uprizorilo predstavo Le tabacchine; dostopni posnetek dokumentira gledališko predstavo, ne arhivskega posnetka delavk."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Lavoro e produzione nella Manifattura Tabacchi di Firenze fra guerra e ricostruzione",
+          "url": "https://archiviodocumenti.cgiltoscana.it/files/tesi_mancini.pdf#page=95",
+          "by": "Lucilla Mancini · Università degli Studi di Firenze",
+          "date": "1998–1999",
+          "detail": {
+            "it": "La nota 3 a p. 95 dichiara che gli ordini di servizio n. 85–128 del personale per il 1947, datati 25 febbraio, riguardavano trasferimenti da Pola alla Manifattura di Firenze. È una tesi che cita gli ordini, non la riproduzione integrale degli originali.",
+            "en": "Footnote 3 on p. 95 says staff orders 85–128 for 1947, dated 25 February, concerned transfers from Pula to the Florence factory. This thesis cites the orders; it does not reproduce the full originals.",
+            "sl": "Opomba 3 na str. 95 navaja, da so se kadrovski ukazi št. 85–128 za leto 1947 z datumom 25. februar nanašali na premestitve iz Pulja v firenško tovarno. Diplomsko delo se sklicuje na ukaze, ne objavlja pa njihovih celotnih izvirnikov."
+          }
+        },
+        {
+          "title": "Il libro d’oro del cuore degli istriani · Arena di Pola n. 596, p. 4",
+          "url": "https://arenadipola.com/articoli/122",
+          "by": "Arena di Pola",
+          "date": "1948-02-04",
+          "detail": {
+            "it": "Numero a stampa del 4 febbraio 1948, n. 596, p. 4. La pagina nomina il personale esule da Pola e Rovigno alla Manifattura di Venezia e i sottoscrittori. Il sito dichiara CC BY 4.0 per i contenuti web; non riproduciamo la scansione originale, i cui diritti non sono specificati separatamente.",
+            "en": "Printed issue of 4 February 1948, no. 596, p. 4. The page identifies exiled staff from Pula and Rovinj at the Venice factory and lists subscribers. The website declares CC BY 4.0 for its web content; we do not reproduce the original scan, whose rights are not specified separately.",
+            "sl": "Tiskana številka z dne 4. februarja 1948, št. 596, str. 4. Stran omenja pregnano osebje iz Pulja in Rovinja v beneški tovarni ter našteva naročnike. Spletna stran za spletno vsebino navaja CC BY 4.0; izvirnega skena ne reproduciramo, ker njegove pravice niso ločeno opredeljene."
+          }
+        },
+        {
+          "title": "«Vite di tabacco» nel contesto del doloroso capitolo dell’esodo",
+          "url": "https://lavoce.hr/esuli-e-rimasti-la-voce-del-popolo/vite-di-tabacco-nel-contesto-del-doloroso-capitolo-dellesodo",
+          "by": "Rosanna Turcinovich Giuricin · La Voce del Popolo",
+          "date": "2025-03-24",
+          "detail": {
+            "it": "Intervista alla storica Cristina Andriolli sul progetto del Laboratorio di storia di Rovereto. I conteggi per la Manifattura di Sacco sono attribuiti all’archivio aziendale; non rappresentano solo le tabacchine di Pola e Rovigno.",
+            "en": "Interview with historian Cristina Andriolli about Rovereto’s history laboratory project. The Sacco factory totals are attributed to the company archive; they do not cover only tobacco workers from Pula and Rovinj.",
+            "sl": "Intervju z zgodovinarko Cristino Andriolli o projektu roverskega zgodovinskega laboratorija. Število zaposlitev v tovarni Sacco je pripisano arhivu podjetja in ne zajema le tobačnih delavk iz Pulja in Rovinja."
+          }
+        },
+        {
+          "title": "Intervista sull’esodo a Renata Budicin di Rovigno, cresciuta al Campo profughi di Laterina",
+          "url": "https://eliovarutti.wordpress.com/2024/09/22/intervista-sullesodo-a-renata-budicin-di-rovigno-cresciuta-al-campo-profughi-di-laterina-1949/",
+          "by": "Elio Varutti · ANVGD Comitato provinciale di Udine",
+          "date": "2024-09-22",
+          "detail": {
+            "it": "Renata racconta il lavoro e l’allontanamento della madre Giovanna Sestan e l’arrivo della famiglia in Italia. L’autore riferisce documenti familiari, ma non ne pubblica le riproduzioni: le cause dell’allontanamento restano un ricordo attribuito alla figlia.",
+            "en": "Renata recounts her mother Giovanna Sestan’s work and dismissal and the family’s arrival in Italy. The author refers to family documents but does not publish copies; the reason for her dismissal remains the daughter’s attributed memory.",
+            "sl": "Renata pripoveduje o delu in odpustitvi svoje matere Giovanne Sestan ter prihodu družine v Italijo. Avtor omenja družinske dokumente, vendar ne objavi njihovih kopij; razlog za odpustitev ostaja hčerinemu spominu pripisana navedba."
+          }
+        },
+        {
+          "title": "Esodo ed esodi",
+          "url": "https://www.istoreto.it/esodo-ed-esodi/",
+          "by": "Istoreto",
+          "date": "2009–2011",
+          "detail": {
+            "it": "La pagina descrive un progetto piemontese costruito con testimonianze e fonti d’archivio, e collega a una banca dati testimonianze, album fotografico e mappe. I collegamenti alla vecchia banca dati non sono risultati accessibili in questa ricognizione; non si attribuiscono a Istoreto casi individuali non consultati.",
+            "en": "The page describes a Piedmont project combining testimony and archival sources, with database links to interviews, a photo album and maps. The legacy database links could not be opened in this review; no individual case is attributed to Istoreto without checking it.",
+            "sl": "Stran opisuje piemontski projekt, ki povezuje pričevanja in arhivske vire ter vodi do podatkovne zbirke, fotografskega albuma in zemljevidov. Povezave do stare zbirke med pregledom niso bile dosegljive; Istoretu ne pripisujemo nepreverjenih posameznih primerov."
+          }
+        },
+        {
+          "title": "Lacreme d’esilio: Antonia Juricich ved. Boni · Arena di Pola n. 1805, p. 543",
+          "url": "https://arenadipola.com/articoli/68601",
+          "by": "Arena di Pola",
+          "date": "1972-09-27",
+          "detail": {
+            "it": "Necrologio nell’edizione a stampa del 27 settembre 1972, n. 1805, p. 543. La pagina web dichiara CC BY 4.0 per i contenuti web; non riproduciamo la scansione originale, i cui diritti non sono specificati separatamente.",
+            "en": "Obituary in the printed issue of 27 September 1972, no. 1805, p. 543. The website declares CC BY 4.0 for its web content; we do not reproduce the original scan, whose rights are not specified separately.",
+            "sl": "Osmrtnica v tiskani številki z dne 27. septembra 1972, št. 1805, str. 543. Spletna stran za spletno vsebino navaja CC BY 4.0; izvirnega skena ne reproduciramo, ker njegove pravice niso ločeno opredeljene."
+          }
+        },
+        {
+          "title": "Le tabacchine · rappresentazione teatrale di Grado Teatro",
+          "url": "https://ertfvg.it/spettacoli/le-tabacchine/",
+          "by": "Ente Regionale Teatrale del Friuli Venezia Giulia",
+          "date": "stagione 2021/2022",
+          "detail": {
+            "it": "La scheda ERT classifica Le tabacchine come spettacolo teatrale di Grado Teatro; riporta testo di Giorgio Amodeo e Tullio Svettini e regia di Giorgio Amodeo. La registrazione su YouTube è una ripresa dello spettacolo, non un documentario storico.",
+            "en": "ERT lists Le tabacchine as a Grado Teatro stage production; it credits the text to Giorgio Amodeo and Tullio Svettini and direction to Giorgio Amodeo. The YouTube recording is a performance recording, not a historical documentary.",
+            "sl": "Stran ERT navaja Le tabacchine kot gledališko predstavo skupine Grado Teatro; besedilo pripisuje Giorgiu Amodeu in Tulliu Svettiniju, režijo pa Giorgiu Amodeu. Posnetek na YouTubu je posnetek predstave, ne zgodovinski dokumentarec."
+          }
+        },
+        {
+          "title": "Le tabacchine · registrazione dello spettacolo",
+          "url": "https://www.youtube.com/watch?v=PgW0YuPm5Jw",
+          "by": "Grado Teatro",
+          "date": "2022-07-11",
+          "detail": {
+            "it": "Registrazione integrale della rappresentazione teatrale; il video documenta lo spettacolo contemporaneo, non il lavoro storico nelle manifatture.",
+            "en": "Full recording of the stage production; it documents a contemporary performance, not historical factory work.",
+            "sl": "Celoten posnetek gledališke predstave; prikazuje sodobno uprizoritev, ne zgodovinskega dela v tovarnah."
+          }
+        }
+      ],
+      "people": [
+        "antonia-juricich-boni"
+      ],
+      "paragraphSources": [
+        [
+          "https://archiviodocumenti.cgiltoscana.it/files/tesi_mancini.pdf#page=95"
+        ],
+        [
+          "https://arenadipola.com/articoli/122"
+        ],
+        [
+          "https://lavoce.hr/esuli-e-rimasti-la-voce-del-popolo/vite-di-tabacco-nel-contesto-del-doloroso-capitolo-dellesodo"
+        ],
+        [
+          "https://eliovarutti.wordpress.com/2024/09/22/intervista-sullesodo-a-renata-budicin-di-rovigno-cresciuta-al-campo-profughi-di-laterina-1949/",
+          "https://www.istoreto.it/esodo-ed-esodi/"
+        ],
+        [
+          "https://www.istoreto.it/esodo-ed-esodi/",
+          "https://ertfvg.it/spettacoli/le-tabacchine/",
+          "https://www.youtube.com/watch?v=PgW0YuPm5Jw"
+        ]
+      ],
+      "extraRoutes": [
+        {
+          "href": "video/le-tabacchine/index.html",
+          "title": {
+            "it": "La rappresentazione teatrale Le tabacchine",
+            "en": "The stage production Le tabacchine",
+            "sl": "Gledališka uprizoritev Le tabacchine"
+          }
+        }
+      ]
+    },
+    {
+      "id": "renata-budicin",
+      "years": "1948–1956 · 2024",
+      "placeId": "rovigno",
+      "people": [
+        "renata-budicin"
+      ],
+      "title": {
+        "it": "Le scarpe di Libera nel conto dell’assistenza",
+        "en": "Libera’s shoes in the clothing record",
+        "sl": "Liberini čevlji v evidenci pomoči"
+      },
+      "paragraphs": [
+        {
+          "it": "Renata Budicin conservò le fotografie, i documenti e i ricordi di una famiglia che lasciò Rovigno nel gennaio 1949. Sua madre Giovanna Sestan aveva lavorato nella manifattura. Nella storia della figlia c’è un punto in cui cambia chi racconta. Per la partenza Renata si affida alla madre. Della scuola a Laterina e dei giochi vicino alle baracche si ricorda di persona.",
+          "en": "Renata Budicin kept photographs, papers and stories of a family that left Rovinj / Rovigno in January 1949. Her mother Giovanna Sestan had worked in the tobacco factory. The voice behind the daughter’s story changes along the way. Renata draws on her mother for the departure. She remembers the school at Laterina and playing by the barracks herself.",
+          "sl": "Renata Budicin je ohranila fotografije, listine in spomine družine, ki je januarja 1949 odšla iz Rovinja. Njena mati Giovanna Sestan je bila zaposlena v tobačni tovarni. V hčerini zgodbi se glas pripovedovalke spremeni. Odhod pozna iz materine pripovedi, šole v Laterini in iger ob barakah pa se spominja sama."
+        },
+        {
+          "it": "Elio Varutti ha trascritto anche alcune consegne di vestiario. Il 16 giugno 1949 la sorella Libera ricevette un paio di scarpe numero 25. Quel dettaglio permette di seguire una persona attraverso un documento nato per contabilizzare oggetti. Per il trasferimento successivo occorre un’altra serie di carte, l’elenco comunale nel quale la famiglia compare al fascicolo 115.",
+          "en": "Elio Varutti also transcribed some clothing issues. On 16 June 1949 Renata’s sister Libera received size 25 shoes. That entry lets us follow a particular person through a document written to account for goods. The next move is recorded in a different series, the municipality’s list in which the family occupies file 115.",
+          "sl": "Elio Varutti je prepisal tudi nekaj vpisov o razdeljevanju oblačil. Renatina sestra Libera je 16. junija 1949 dobila par čevljev številka 25. Zapis omogoča, da osebi sledimo v dokumentu, ki je nastal zaradi evidence predmetov. Naslednjo selitev beleži druga vrsta gradiva, občinski seznam, v katerem družino najdemo v spisu 115."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Renata Budicin, esule rovignese cresciuta nel campo profughi di Laterina",
+          "url": "https://www.anvgd.it/renata-budicin-esule-rovignese-cresciuta-nel-campo-profughi-di-laterina/",
+          "by": "Elio Varutti · ANVGD",
+          "date": "2024",
+          "detail": {
+            "it": "Intervista telefonica del 19 settembre 2024. L’autore distingue il racconto di Renata dai documenti del padre, dall’elenco comunale (fascicolo 115) e dai registri parrocchiali. La famiglia ha messo a disposizione anche fotografie e una tessera dell’associazione.",
+            "en": "Telephone interview on 19 September 2024. The author distinguishes Renata’s account from her father’s papers, the municipal list (file 115) and parish records. The family also supplied photographs and an association membership card.",
+            "sl": "Telefonski pogovor z dne 19. septembra 2024. Avtor loči Renatino pripoved od očetovih listin, občinskega seznama (spis 115) in župnijskih knjig. Družina je prispevala tudi fotografije in člansko izkaznico združenja."
+          }
+        },
+        {
+          "title": "Comune di Laterina Pergine Valdarno. Archivio storico",
+          "by": "Archivi storici toscani · Scuola Normale Superiore",
+          "url": "https://ast.sns.it/public/sc/40/SC_ComuneLaterinaPergineValdarnoArchivioStorico",
+          "detail": {
+            "it": "Scheda dell’archivio comunale. Il riferimento al fascicolo familiare viene dall’intervista pubblicata da Varutti.",
+            "en": "Record for the municipal archive. The reference to the family file comes from Varutti’s published interview.",
+            "sl": "Zapis o občinskem arhivu. Podatek o družinskem spisu je iz Varuttijeve objave pogovora."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.anvgd.it/renata-budicin-esule-rovignese-cresciuta-nel-campo-profughi-di-laterina/"
+        ],
+        [
+          "https://www.anvgd.it/renata-budicin-esule-rovignese-cresciuta-nel-campo-profughi-di-laterina/",
+          "https://ast.sns.it/public/sc/40/SC_ComuneLaterinaPergineValdarnoArchivioStorico"
+        ]
+      ],
+      "timeline": {
+        "before": "london",
+        "sortDate": "1949-01-11",
+        "when": {
+          "it": "11 gennaio 1949",
+          "en": "11 January 1949",
+          "sl": "11. januar 1949"
+        },
+        "era": "esodo",
+        "title": {
+          "it": "La famiglia Budicin passa per Monfalcone",
+          "en": "The Budicin family crosses at Monfalcone",
+          "sl": "Družina Budicin prečka mejo pri Tržiču"
+        },
+        "description": {
+          "it": "Elio Varutti ricostruisce il passaggio attraverso i documenti di famiglia e l’intervista a Renata. Da Udine la famiglia proseguì per il centro profughi di Laterina.",
+          "en": "Elio Varutti reconstructs the crossing from family papers and his interview with Renata. The family continued from Udine to the refugee centre at Laterina.",
+          "sl": "Elio Varutti je prehod rekonstruiral po družinskih dokumentih in pogovoru z Renato. Družina je iz Vidma pot nadaljevala v begunsko taborišče v Laterini."
+        },
+        "sourceUrl": "https://www.anvgd.it/renata-budicin-esule-rovignese-cresciuta-nel-campo-profughi-di-laterina/"
+      },
+      "extraRoutes": [
+        {
+          "href": "video/laterina/index.html",
+          "title": {
+            "it": "Guarda le testimonianze sul campo di Laterina",
+            "en": "Watch the testimonies about the camp at Laterina",
+            "sl": "Oglej si pričevanja o taborišču v Laterini"
+          }
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "antonia-juricich-boni",
+      "name": "Antonia Juricich ved. Boni",
+      "placeId": "pola",
+      "otherPlaceIds": [],
+      "era": "esodo",
+      "when": "1919–1972",
+      "publishedOn": "2026-12-02",
+      "place": {
+        "it": "Stignano, Pola e Firenze",
+        "en": "Stignano, Pula / Pola and Florence",
+        "sl": "Štinjan, Pulj in Firence"
+      },
+      "title": {
+        "it": "Antonia Juricich ved. Boni: Pola, poi Firenze",
+        "en": "Antonia Juricich ved. Boni: Pula, then Florence",
+        "sl": "Antonia Juricich ved. Boni: Pulj, nato Firence"
+      },
+      "intro": {
+        "it": "Un necrologio dell’Arena di Pola registra che lavorò alla Manifattura di Pola e, poi, a Firenze. È un raro collegamento nominativo fra un posto di lavoro istriano e uno nella penisola italiana. L’avviso non specifica l’anno o le modalità del trasferimento.",
+        "en": "An obituary in Arena di Pola records that she worked at the Pula tobacco factory and later in Florence. It is a rare named link between an Istrian workplace and one in Italy. The notice gives no date or account of how the move happened.",
+        "sl": "Osmrtnica v časopisu Arena di Pola navaja, da je delala v tobačni tovarni v Pulju, nato pa v Firencah. Gre za redko poimensko povezavo med istrskim in italijanskim delovnim mestom. Objavljeno besedilo ne navaja leta ali načina premestitve."
+      },
+      "headings": [
+        {
+          "it": "Una riga di cronaca",
+          "en": "One newspaper notice",
+          "sl": "En časopisni zapis"
+        },
+        {
+          "it": "Che cosa resta da verificare",
+          "en": "What remains to verify",
+          "sl": "Kaj je treba še preveriti"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "L’avviso funebre del 1972 dice che Antonia nacque a Stignano nel 1919, lavorò alla Manifattura dei Tabacchi prima a Pola e poi a Firenze, e morì a Firenze il 15 settembre 1972. Il giornale non spiega quando si trasferì né se il passaggio avvenne tramite gli ordini del Monopolio.",
+          "en": "The 1972 obituary says Antonia was born in Stignano in 1919, worked at the tobacco factory first in Pula and then in Florence, and died in Florence on 15 September 1972. It does not say when she moved or whether the State Monopoly orders arranged the transfer.",
+          "sl": "Osmrtnica iz leta 1972 navaja, da se je Antonia rodila v Stignanu leta 1919, delala v tobačni tovarni najprej v Pulju in nato v Firencah ter umrla v Firencah 15. septembra 1972. Ne pove, kdaj se je preselila ali ali je premestitev uredil državni monopol."
+        },
+        {
+          "it": "Gli ordini di servizio del 25 febbraio 1947 citati da Lucilla Mancini riguardano trasferimenti da Pola a Firenze, ma non nominano Antonia nella trascrizione consultata. Il profilo resta quindi limitato a ciò che attesta il necrologio; un registro del personale o un documento familiare potrebbe precisare la sua traiettoria.",
+          "en": "The service orders dated 25 February 1947, cited by Lucilla Mancini, concern transfers from Pula to Florence, but the version consulted does not name Antonia. This profile stays within the obituary’s evidence; a personnel register or family document could clarify her route.",
+          "sl": "Kadrovski ukazi z dne 25. februarja 1947, na katere se sklicuje Lucilla Mancini, zadevajo premestitve iz Pulja v Firence, vendar v pregledanem prepisu Antonia ni imenovana. Profil zato ostaja pri podatkih iz osmrtnice; kadrovska evidenca ali družinski dokument bi lahko pojasnil njeno pot."
+        }
+      ],
+      "sources": [
+        {
+          "title": "LACRIME D’ESILIO: Antonia Juricich ved. Boni",
+          "url": "https://arenadipola.com/articoli/68601",
+          "by": "Arena di Pola",
+          "date": "1972-09-27",
+          "detail": {
+            "it": "Numero 1805, p. 543; fonte contemporanea per nascita, luoghi di lavoro e decesso.",
+            "en": "Issue 1805, p. 543; a contemporary source for her birth, workplaces and death.",
+            "sl": "Številka 1805, str. 543; sočasen vir za rojstvo, delovni mesti in smrt."
+          }
+        },
+        {
+          "title": "Lavoro e produzione nella Manifattura Tabacchi di Firenze fra guerra e ricostruzione",
+          "url": "https://archiviodocumenti.cgiltoscana.it/files/tesi_mancini.pdf#page=95",
+          "by": "Lucilla Mancini · Università degli Studi di Firenze",
+          "date": "1998–1999",
+          "detail": {
+            "it": "Fonte di contesto sui trasferimenti Pola–Firenze nel 1947; non collega Antonia agli ordini citati.",
+            "en": "Context for Pula-to-Florence transfers in 1947; it does not link Antonia to the cited orders.",
+            "sl": "Kontekst za premestitve Pulj–Firence leta 1947; Antonie ne povezuje z navedenimi ukazi."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://arenadipola.com/articoli/68601"
+        ],
+        [
+          "https://arenadipola.com/articoli/68601",
+          "https://archiviodocumenti.cgiltoscana.it/files/tesi_mancini.pdf#page=95"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "Che cosa attesta la fonte",
+          "en": "What the source establishes",
+          "sl": "Kaj potrjuje vir"
+        },
+        "body": {
+          "it": "L’Arena di Pola n. 1805 del 27 settembre 1972, p. 543, attesta la nascita a Stignano nel 1919, il lavoro prima a Pola e poi a Firenze e la morte il 15 settembre 1972. È il solo documento personale nominativo reperito per Antonia; il necrologio non specifica l’anno o le ragioni del trasferimento.",
+          "en": "Arena di Pola no. 1805, 27 September 1972, p. 543, records her birth in Stignano in 1919, work first in Pula and then in Florence, and death on 15 September 1972. This is the only named personal record found for Antonia; the obituary does not give the date or reason for her move.",
+          "sl": "Arena di Pola št. 1805 z dne 27. septembra 1972, str. 543, potrjuje rojstvo v Stignanu leta 1919, delo najprej v Pulju in nato v Firencah ter smrt 15. septembra 1972. To je edini najdeni poimenski osebni zapis o Antonii; osmrtnica ne navaja leta ali razloga za preselitev."
+        },
+        "sourceUrl": "https://arenadipola.com/articoli/68601"
+      },
+      "useStudyImage": false
+    },
+    {
+      "id": "renata-budicin",
+      "name": "Renata Budicin",
+      "placeId": "rovigno",
+      "otherPlaceIds": [
+        "monfalcone"
+      ],
+      "era": "esodo",
+      "when": "1946–1956 · 2024",
+      "publishedOn": "2026-12-02",
+      "place": {
+        "it": "Rovigno, Monfalcone e Laterina",
+        "en": "Rovinj / Rovigno, Monfalcone and Laterina",
+        "sl": "Rovinj, Tržič in Laterina"
+      },
+      "title": {
+        "it": "La scuola nella baracca di Laterina",
+        "en": "The school in a barrack at Laterina",
+        "sl": "Šola v baraki v Laterini"
+      },
+      "intro": {
+        "it": "Renata Budicin aveva due anni quando lasciò Rovigno. Per il viaggio si affida ai ricordi della madre Giovanna Sestan, operaia alla manifattura tabacchi. Quando parla della baracca in cui imparò a leggere, prende la parola come testimone della propria infanzia.",
+        "en": "Renata Budicin was two when she left Rovinj / Rovigno. For the journey she draws on the memories of her mother Giovanna Sestan, a tobacco worker. When she describes the barrack where she learned to read, she is speaking from her own childhood.",
+        "sl": "Renata Budicin je imela dve leti, ko je zapustila Rovinj. Pot opisuje po pripovedovanju svoje matere Giovanne Sestan, delavke v tobačni tovarni. Ko pripoveduje o baraki, v kateri se je učila brati, se opira na lastne otroške spomine."
+      },
+      "headings": [
+        {
+          "it": "La partenza raccontata dalla madre",
+          "en": "The departure as her mother remembered it",
+          "sl": "Odhod po materinem pripovedovanju"
+        },
+        {
+          "it": "Dalla scuola del campo alla quarta elementare",
+          "en": "From the camp school to the fourth year",
+          "sl": "Iz taboriščne šole v četrti razred"
+        },
+        {
+          "it": "Un cavalluccio e un paio di scarpe",
+          "en": "A rocking horse and a pair of shoes",
+          "sl": "Gugalni konjiček in par čevljev"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Nel 2024 Renata raccontò a Elio Varutti che la madre, Giovanna Sestan, aveva perso il lavoro dopo aver rifiutato con altre operaie di prestare alcune ore senza paga. Renata avvertì che la memoria della partenza era soprattutto quella materna. Accanto a quella voce, la famiglia conservava il passaporto provvisorio del padre Matteo, rilasciato dal consolato italiano a Zagabria l’8 dicembre 1948. Varutti colloca il passaggio a Monfalcone l’11 gennaio 1949.",
+          "en": "In 2024 Renata told Elio Varutti that her mother, Giovanna Sestan, lost her job after she and other workers refused to put in unpaid hours. Renata explained that most of what she knew about the departure came from her mother. Alongside that account the family kept her father Matteo’s temporary passport, issued by the Italian consulate in Zagreb on 8 December 1948. Varutti dates their crossing at Monfalcone to 11 January 1949.",
+          "sl": "Leta 2024 je Renata Eliu Varuttiju povedala, da je njena mati Giovanna Sestan izgubila delo, potem ko je z drugimi delavkami odklonila nekaj ur neplačanega dela. Poudarila je, da odhod pozna predvsem iz materine pripovedi. Poleg nje je družina hranila začasni potni list očeta Mattea, ki ga je italijanski konzulat v Zagrebu izdal 8. decembra 1948. Varutti navaja, da so mejo pri Tržiču prestopili 11. januarja 1949."
+        },
+        {
+          "it": "A Laterina Renata ricorda l’acqua che ristagnava attorno alle baracche quando pioveva e i giochi con gli altri bambini. Frequentò la scuola del campo fino alla terza elementare. Per la quarta andò a Castiglion Fibocchi. Nell’elenco comunale dei profughi giuliani il fascicolo 115 registra il trasferimento della famiglia proprio in quel paese il 7 gennaio 1956.",
+          "en": "At Laterina, Renata remembers the rainwater standing around the barracks and games with the other children. She attended the camp school through the third year of primary school and went to Castiglion Fibocchi for the fourth. In the municipal list of refugees from the Julian March, file 115 records the family’s move to that town on 7 January 1956.",
+          "sl": "V Laterini se Renata spominja vode, ki je po dežju zastajala ob barakah, in iger z drugimi otroki. V taboriščni šoli je končala tretji razred, v četrti razred je hodila v Castiglion Fibocchi. V občinskem seznamu beguncev iz Julijske krajine je v spisu 115 zapisano, da se je družina tja preselila 7. januarja 1956."
+        },
+        {
+          "it": "Un piccolo oggetto della collezione familiare collega questi anni. Nella fotografia riprodotta da Varutti compare un cavalluccio a dondolo rotto e riparato per le bambine. Un’altra traccia viene dall’assistenza per il vestiario. Una registrazione del giugno 1949 specifica persino il numero di scarpe consegnate a Libera, la sorella maggiore di Renata. La voce della bambina e la scrittura dell’ufficio descrivono due momenti della stessa infanzia.",
+          "en": "One object in the family collection connects these years. A photograph reproduced by Varutti shows a broken rocking horse repaired for the girls. Another trace comes from clothing relief. An entry from June 1949 even gives the shoe size issued to Libera, Renata’s older sister. A child’s memory and an office record describe different moments in the same childhood.",
+          "sl": "Med predmeti iz družinske zbirke je gugalni konjiček. Na fotografiji, ki jo je objavil Varutti, vidimo, da so ga za deklici po poškodbi popravili. Drugačna sled je v evidenci pomoči pri oblačilih. Vpis iz junija 1949 navaja celo številko čevljev, ki jih je dobila Renatina starejša sestra Libera. Otroški spomin in uradni zapis opisujeta različna trenutka istega otroštva."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Renata Budicin, esule rovignese cresciuta nel campo profughi di Laterina",
+          "url": "https://www.anvgd.it/renata-budicin-esule-rovignese-cresciuta-nel-campo-profughi-di-laterina/",
+          "by": "Elio Varutti · ANVGD",
+          "date": "2024",
+          "detail": {
+            "it": "Intervista telefonica del 19 settembre 2024. L’autore distingue il racconto di Renata dai documenti del padre, dall’elenco comunale (fascicolo 115) e dai registri parrocchiali. La famiglia ha messo a disposizione anche fotografie e una tessera dell’associazione.",
+            "en": "Telephone interview on 19 September 2024. The author distinguishes Renata’s account from her father’s papers, the municipal list (file 115) and parish records. The family also supplied photographs and an association membership card.",
+            "sl": "Telefonski pogovor z dne 19. septembra 2024. Avtor loči Renatino pripoved od očetovih listin, občinskega seznama (spis 115) in župnijskih knjig. Družina je prispevala tudi fotografije in člansko izkaznico združenja."
+          }
+        },
+        {
+          "title": "Comune di Laterina Pergine Valdarno. Archivio storico",
+          "by": "Archivi storici toscani · Scuola Normale Superiore",
+          "url": "https://ast.sns.it/public/sc/40/SC_ComuneLaterinaPergineValdarnoArchivioStorico",
+          "detail": {
+            "it": "Scheda dell’archivio comunale. Il riferimento al fascicolo familiare viene dall’intervista pubblicata da Varutti.",
+            "en": "Record for the municipal archive. The reference to the family file comes from Varutti’s published interview.",
+            "sl": "Zapis o občinskem arhivu. Podatek o družinskem spisu je iz Varuttijeve objave pogovora."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.anvgd.it/renata-budicin-esule-rovignese-cresciuta-nel-campo-profughi-di-laterina/"
+        ],
+        [
+          "https://www.anvgd.it/renata-budicin-esule-rovignese-cresciuta-nel-campo-profughi-di-laterina/",
+          "https://ast.sns.it/public/sc/40/SC_ComuneLaterinaPergineValdarnoArchivioStorico"
+        ],
+        [
+          "https://www.anvgd.it/renata-budicin-esule-rovignese-cresciuta-nel-campo-profughi-di-laterina/"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "Un fascicolo per ritrovare una famiglia",
+          "en": "A family in a municipal file",
+          "sl": "Družina v občinskem spisu"
+        },
+        "body": {
+          "it": "Varutti cita l’Elenco alfabetico profughi giuliani del Comune di Laterina, fascicolo 115. La scheda dell’archivio identifica l’istituto che conserva le carte. La data di uscita qui riportata proviene dalla lettura del fascicolo pubblicata nell’intervista.",
+          "en": "Varutti cites file 115 of the municipal alphabetical list of refugees from the Julian March. The archive record identifies the holding institution. The departure date here comes from the reading of the file published with the interview.",
+          "sl": "Varutti navaja spis 115 v občinskem abecednem seznamu beguncev iz Julijske krajine. Arhivski zapis identificira ustanovo, ki gradivo hrani. Datum odhoda je povzet po Varuttijevem branju spisa, objavljenem ob pogovoru."
+        },
+        "sourceUrl": "https://www.anvgd.it/renata-budicin-esule-rovignese-cresciuta-nel-campo-profughi-di-laterina/"
+      }
+    }
+  ],
+  "image": {
+    "src": "assets/manifattura-rovigno-2021.webp",
+    "width": 1040,
+    "height": 585,
+    "title": {
+      "it": "L’ex manifattura di Rovigno",
+      "en": "The former Rovinj tobacco factory",
+      "sl": "Nekdanja rovinjska tobačna tovarna"
+    },
+    "creator": {
+      "it": "Georg Karl Ell",
+      "en": "Georg Karl Ell",
+      "sl": "Georg Karl Ell"
+    },
+    "alt": {
+      "it": "Lunga facciata ocra dell’ex manifattura di Rovigno, con file di finestre e tetto di coppi rossi.",
+      "en": "The long ochre façade of the former Rovinj factory, with rows of windows and a red-tiled roof.",
+      "sl": "Dolgo oker pročelje nekdanje rovinjske tovarne z vrstami oken in streho iz rdečih strešnikov."
+    },
+    "credit": {
+      "it": "Fotografia del 4 novembre 2021 di Georg Karl Ell. Wikimedia Commons, CC BY-SA 4.0. Mostra l’edificio, non le lavoratrici.",
+      "en": "Photographed by Georg Karl Ell on 4 November 2021. Wikimedia Commons, CC BY-SA 4.0. The image shows the building, not the workers.",
+      "sl": "Fotografija Georga Karla Ella z dne 4. novembra 2021. Wikimedia Commons, CC BY-SA 4.0. Prikazuje stavbo, ne delavk."
+    },
+    "shareSrc": "assets/manifattura-rovigno-2021.webp",
+    "shareAlt": {
+      "it": "L’ex manifattura di Rovigno",
+      "en": "The former Rovinj tobacco factory",
+      "sl": "Nekdanja rovinjska tobačna tovarna"
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Croatia_Rovinj_Obala_Vladimira_Nazora_1_Alte_Tabakfabrik.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "catalogue": {
+      "id": "manifattura-rovigno-2021",
+      "title": {
+        "it": "L’ex manifattura di Rovigno",
+        "en": "The former Rovinj tobacco factory",
+        "sl": "Nekdanja rovinjska tobačna tovarna"
+      },
+      "originalTitle": "Croatia Rovinj Obala Vladimira Nazora 1 Alte Tabakfabrik",
+      "by": {
+        "it": "Georg Karl Ell · Wikimedia Commons",
+        "en": "Georg Karl Ell · Wikimedia Commons",
+        "sl": "Georg Karl Ell · Wikimedia Commons"
+      },
+      "date": "2021-11-04",
+      "topic": "Ritratti e luoghi",
+      "rights": {
+        "it": "La pagina Wikimedia Commons dichiara CC BY-SA 4.0. Il credito e il collegamento alla licenza sono mantenuti.",
+        "en": "The Wikimedia Commons file page declares CC BY-SA 4.0. Credit and a link to the licence are retained.",
+        "sl": "Stran datoteke na Wikimedia Commons navaja licenco CC BY-SA 4.0. Ohranjen sta navedba avtorja in povezava do licence."
+      },
+      "note": {
+        "it": "Fotografia documentaria dell’edificio scattata nel 2021; non è una fotografia storica delle tabacchine né prova delle condizioni di lavoro.",
+        "en": "A documentary photograph of the building taken in 2021; it is not a historical image of the women workers or evidence of working conditions.",
+        "sl": "Dokumentarna fotografija stavbe iz leta 2021; ni zgodovinska fotografija delavk in ne dokazuje delovnih razmer."
+      },
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  }
+}

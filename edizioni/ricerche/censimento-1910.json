@@ -6,9 +6,9 @@
     "sl": "Štetje jezikov leta 1910"
   },
   "intro": {
-    "it": "Quante persone parlavano una lingua a Trieste o a Gorizia nel 1910? Prima di rispondere bisogna leggere le intestazioni, riconoscere il territorio e scegliere per chi calcolare la percentuale. Tre pagine del repertorio austriaco permettono di rifare i conti e scoprire che cosa sfugge alla tabella.",
-    "en": "How many people spoke a given language in Trieste / Trst or Gorizia / Gorica in 1910? The answer depends on the column heading, the territory and the population used to calculate the percentage. Three pages from the Austrian gazetteer let you work through the figures and see what the table leaves out.",
-    "sl": "Koliko ljudi je leta 1910 v Trstu ali Gorici govorilo določen jezik? Za odgovor je treba prebrati glavo preglednice, ugotoviti, katero območje zajema, in izbrati osnovo za izračun deleža. Na treh straneh avstrijskega imenika lahko sami preverite številke in vidite, česa preglednica ne pove."
+    "it": "Quante persone parlavano una lingua a Trieste o a Gorizia nel 1910? Prima di rispondere bisogna leggere le intestazioni, riconoscere il territorio e scegliere per chi calcolare la percentuale. Quattro pagine del repertorio austriaco permettono di rifare i conti e scoprire che cosa sfugge alla tabella.",
+    "en": "How many people spoke a given language in Trieste / Trst or Gorizia / Gorica in 1910? The answer depends on the column heading, the territory and the population used to calculate the percentage. Four pages from the Austrian gazetteer let you work through the figures and see what the table leaves out.",
+    "sl": "Koliko ljudi je leta 1910 v Trstu ali Gorici govorilo določen jezik? Za odgovor je treba prebrati glavo preglednice, ugotoviti, katero območje zajema, in izbrati osnovo za izračun deleža. Na štirih straneh avstrijskega imenika lahko sami preverite številke in vidite, česa preglednica ne pove."
   },
   "chapters": [
     {
@@ -297,6 +297,27 @@
           "license": "Public Domain Mark 1.0",
           "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
         }
+      },
+      "timeline": {
+        "before": "isonzoFront",
+        "sortDate": "1910-12-31",
+        "when": {
+          "it": "31 dicembre 1910",
+          "en": "31 December 1910",
+          "sl": "31. december 1910"
+        },
+        "era": "impero",
+        "title": {
+          "it": "Il censimento della lingua d’uso",
+          "en": "The census of everyday language",
+          "sl": "Popis občevalnega jezika"
+        },
+        "description": {
+          "it": "Il censimento asburgico distingue i presenti dalla popolazione classificata per lingua d’uso. Le due basi di calcolo si possono confrontare nelle tavole di Trieste e Gorizia pubblicate nel 1918.",
+          "en": "The Habsburg census distinguishes the population present from citizens grouped by everyday language. Both totals can be compared on the Trieste and Gorizia tables published in 1918.",
+          "sl": "Habsburški popis razlikuje med vsemi navzočimi in državljani, razvrščenimi po občevalnem jeziku. Obe osnovi lahko primerjamo v preglednicah za Trst in Gorico, objavljenih leta 1918."
+        },
+        "sourceUrl": "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=15"
       }
     },
     {
@@ -483,6 +504,126 @@
           "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
         }
       }
+    },
+    {
+      "id": "santa-croce",
+      "placeId": "santa-croce-trieste",
+      "years": "1910",
+      "people": [],
+      "title": {
+        "it": "Un paese, due conteggi",
+        "en": "One village, two counts",
+        "sl": "Ena vas, dva seštevka"
+      },
+      "paragraphs": [
+        {
+          "it": "Per Santa Croce la pagina 4 presenta due totali di popolazione. In alto, alla riga 24, ci sono 1.778 persone e 295 case. Più in basso, nell’elenco scritto in corpo piccolo, ricompare il nome del paese con 1.703 abitanti e 291 case. Accanto c’è Fonti di Aurisina, 75 abitanti in quattro case. La somma restituisce sia le persone sia le case della riga 24.",
+          "en": "Page 4 gives two population figures for Santa Croce / Križ. At the top, row 24 has 1,778 people and 295 houses. Further down, the village name appears again in smaller type with 1,703 people and 291 houses. Alongside it is Fonti di Aurisina with 75 people in four houses. Adding the two localities recovers both totals in row 24.",
+          "sl": "Na strani 4 najdemo za Križ dve števili prebivalcev. Zgoraj je v vrstici 24 zapisanih 1.778 ljudi in 295 hiš. Niže se v drobnem tisku znova pojavi ime vasi s 1.703 prebivalci in 291 hišami. Poleg nje je pod imenom Fonti di Aurisina navedenih še 75 prebivalcev v štirih hišah. Seštevek obeh delov se pri ljudeh in hišah ujema z vrstico 24."
+        },
+        {
+          "it": "Le istruzioni permettono di risolvere la differenza senza scegliere a intuito il numero più plausibile. Le colonne linguistiche valgono per l’insieme in alto. Per ricostruire la vita lavorativa delle famiglie del paese occorrono altre fonti. Il Museo della pesca di Santa Croce conserva attrezzi, documenti e fotografie delle comunità di pescatori del litorale triestino.",
+          "en": "The instructions account for the difference without having to guess which figure looks more plausible. The language columns apply to the larger unit at the top. Tracing how local families made a living takes other evidence. The fishing museum in Santa Croce / Križ holds tools, documents and photographs of the fishing communities along the Trieste coast.",
+          "sl": "Navodila pojasnijo razliko, zato nam ni treba ugibati, katero število je verjetnejše. Jezikovni stolpci veljajo za celotno enoto v zgornji vrstici. Za raziskovanje dela posameznih družin potrebujemo še druge vire. Ribiški muzej v Križu hrani orodje, dokumente in fotografije ribiških skupnosti s tržaške obale."
+        }
+      ],
+      "facsimile": {
+        "src": "assets/censimento-1910-santa-croce.webp",
+        "width": 1748,
+        "height": 2600,
+        "title": {
+          "it": "Le due righe di Santa Croce",
+          "en": "Two entries for Santa Croce / Križ",
+          "sl": "Dva zapisa za Križ"
+        },
+        "sourceLabel": {
+          "it": "Apri la pagina nel volume completo",
+          "en": "Open the page in the complete volume",
+          "sl": "Odpri stran v celotni knjigi"
+        },
+        "alt": {
+          "it": "Tavola a pagina 4. La riga 24 nella metà superiore riporta Santa Croce e Sveti Križ. Più in basso, al numero 24, si distinguono Fonti di Aurisina e Santa Croce.",
+          "en": "Printed page 4. Row 24 in the upper table gives the names Santa Croce and Sveti Križ. Lower down, entry 24 distinguishes Fonti di Aurisina from Santa Croce.",
+          "sl": "Tiskana stran 4. V zgornji preglednici sta pod številko 24 navedeni imeni Santa Croce in Sveti Križ. Spodaj sta pod isto številko ločeno navedena kraja Fonti di Aurisina in Sveti Križ."
+        },
+        "caption": {
+          "it": "Il repertorio presenta a due livelli il territorio di Santa Croce. La riga statistica ha il n. 24. Il suo dettaglio si trova sotto la tabella, nell’elenco a sinistra. SIstory, p. 4 a stampa e p. 18 del PDF.",
+          "en": "The gazetteer presents the area of Santa Croce / Križ at two levels. The statistical entry is row 24. Its components appear under the table, in the left-hand list. SIstory, printed p. 4, PDF p. 18.",
+          "sl": "V imeniku je ozemlje Križa prikazano na dveh ravneh. Statistični zapis je v vrstici 24. Njeni posamični deli so navedeni pod preglednico na levi. SIstory, tiskana str. 4, str. 18 v PDF-ju."
+        },
+        "url": "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=18",
+        "license": "Public Domain Mark 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "catalogue": {
+          "id": "censo-1910-santa-croce",
+          "originalTitle": "Spezialortsrepertorium für das Österreichisch-Illyrische Küstenland, S. 4",
+          "title": {
+            "it": "Le due righe di Santa Croce",
+            "en": "Two entries for Santa Croce / Križ",
+            "sl": "Dva zapisa za Križ"
+          },
+          "by": "K. k. Statistische Zentralkommission · SIstory",
+          "date": "1918",
+          "topic": "Giornali e libri",
+          "note": {
+            "it": "La riga 24 e il sottostante elenco delle località si leggono sulla stessa pagina. In basso il riepilogo distingue città, sobborghi e altipiano di Trieste.",
+            "en": "Row 24 and the corresponding list of component localities appear on the same page. At the foot of the page a summary distinguishes the city centre, suburbs and upland district of Trieste / Trst.",
+            "sl": "Vrstica 24 in pripadajoči seznam delov naselja sta na isti strani. Na dnu je povzetek, ki loči mesto, predmestja in tržaško okolico na planoti."
+          },
+          "rights": {
+            "it": "SIstory applica il Public Domain Mark 1.0 al volume digitalizzato. Riproduzione di una pagina intera in scala di grigi.",
+            "en": "SIstory applies the Public Domain Mark 1.0 to the digitised volume. A complete page is reproduced in greyscale.",
+            "sl": "SIstory digitaliziranemu delu pripisuje oznako Public Domain Mark 1.0. Prikazana je celotna stran v sivinskem prikazu."
+          },
+          "license": "Public Domain Mark 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+        }
+      },
+      "sources": [
+        {
+          "title": "Spezialortsrepertorium für das Österreichisch-Illyrische Küstenland, S. 4",
+          "url": "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=18",
+          "by": "K. k. Statistische Zentralkommission · SIstory",
+          "date": "1918",
+          "detail": {
+            "it": "La riga 24 e il sottostante elenco delle località si leggono sulla stessa pagina. In basso il riepilogo distingue città, sobborghi e altipiano di Trieste.",
+            "en": "Row 24 and the corresponding list of component localities appear on the same page. At the foot of the page a summary distinguishes the city centre, suburbs and upland district of Trieste / Trst.",
+            "sl": "Vrstica 24 in pripadajoči seznam delov naselja sta na isti strani. Na dnu je povzetek, ki loči mesto, predmestja in tržaško okolico na planoti."
+          }
+        },
+        {
+          "title": "Spezialortsrepertorium für das Österreichisch-Illyrische Küstenland, S. VII",
+          "url": "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=9",
+          "by": "K. k. Statistische Zentralkommission · SIstory",
+          "date": "1918",
+          "detail": {
+            "it": "Nelle istruzioni, il paragrafo sulle cifre dopo il nome di una località spiega l’ordine di case e abitanti.",
+            "en": "In the instructions, the paragraph on the numbers following the name of a locality explains the order of houses and inhabitants.",
+            "sl": "V navodilih je v odstavku o številkah za imenom kraja pojasnjeno zaporedje hiš in prebivalcev."
+          }
+        },
+        {
+          "title": "Il Museo della Pesca del Litorale Triestino",
+          "by": "Ribiški muzej tržaškega primorja / Museo della pesca del Litorale triestino",
+          "url": "https://www.ribiski-muzej.it/muzej/?lang=it",
+          "detail": {
+            "it": "La presentazione della collezione descrive attrezzi, documenti e fotografie esposti e l’uso di didascalie in italiano, sloveno e inglese.",
+            "en": "The museum introduces its collection of tools, documents and photographs, with captions in Italian, Slovene and English.",
+            "sl": "Muzej predstavlja zbirko orodja, dokumentov in fotografij ter pojasnjuje, da so opisi v italijanščini, slovenščini in angleščini."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=18",
+          "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=9"
+        ],
+        [
+          "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=18",
+          "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=9",
+          "https://www.ribiski-muzej.it/muzej/?lang=it"
+        ]
+      ]
     },
     {
       "id": "la-revisione",
