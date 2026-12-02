@@ -410,9 +410,9 @@ async function main() {
           }[lang];
         } else if (place.id === "gorizia" && i === 1) {
           detail = {
-            it: "Nuova Gorizia, oggi Nova Gorica, fu costruita sul lato jugoslavo dopo il confine del 1947. È una città distinta da Gorizia.",
-            en: "Nova Gorica, also called Nuova Gorizia in Italian, was built on the Yugoslav side after the 1947 border. It is separate from Gorizia.",
-            sl: "Nova Gorica je bila zgrajena na jugoslovanski strani po določitvi meje leta 1947. Je ločeno mesto od Gorice.",
+            it: "Nova Gorica sorse sul lato jugoslavo del confine fissato nel 1947. Oggi è la città slovena che confina con Gorizia.",
+            en: "Nova Gorica was built on the Yugoslav side of the border drawn in 1947. Today the Slovenian city borders Gorizia in Italy.",
+            sl: "Nova Gorica je zrasla na jugoslovanski strani meje, določene leta 1947. Danes slovensko mesto meji na Gorico v Italiji.",
           }[lang];
         } else if (place.id === "arbe" && i === 0) {
           detail = {

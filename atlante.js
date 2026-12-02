@@ -235,7 +235,7 @@ const places = {
     refs:["freePort","risiera","objects"],links:[["atlante/impero","La Trieste asburgica"],["trieste/rogo","L’assalto al Narodni dom"],["atlante/occupazioni","La Risiera nel sistema di occupazione"],["atlante/trattati","Trieste fra amministrazione alleata e italiana"]]
   },
   gorizia:{
-    name:"Gorizia / Gorica e Nova Gorica",region:"Valle dell’Isonzo",years:"Grande guerra · Frontiera del 1947 · Cooperazione europea",
+    name:"Gorizia e Nova Gorica",region:"Valle dell’Isonzo",years:"Grande guerra · Frontiera del 1947 · Cooperazione europea",
     intro:"La linea del 1947 lasciò il centro storico in Italia e la stazione della Transalpina in Jugoslavia. Sul lato jugoslavo fu costruita una città nuova. La posa della prima pietra di Nova Gorica risale al giugno 1948.",
     text:"Le due denominazioni della piazza davanti alla stazione, piazzale della Transalpina e Trg Evrope, convivono. La rimozione della vecchia recinzione nel 2004 si comprende alla luce dei permessi di passaggio che per decenni avevano regolato la vita di residenti, lavoratori e commercianti. Un’intervista ai due sindaci in carica nel 2004 documenta anche opinioni diverse sul destino della rete.",refs:["squareReport","localPass","mayors"],
     links:[["gorizia","Il dossier della Transalpina"],["atlante/grandeGuerra","Il fronte dell’Isonzo"],["atlante/frontiera","Lasciapassare, Schengen e cooperazione"]]

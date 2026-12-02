@@ -544,8 +544,13 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
 .people-opening{display:grid;grid-template-columns:1.04fr .96fr;align-items:end;gap:2rem 5%;padding:clamp(1.45rem,2.7vw,2.7rem) 0 clamp(1rem,2.2vw,2rem)}
 .people-opening h1{font-size:clamp(3rem,5.7vw,5.65rem);letter-spacing:-.063em;line-height:.98;margin:.45rem 0 0}
 .people-opening h1 em{font-weight:400;color:var(--green)}
-.people-opening>p{max-width:52ch;margin-bottom:.1rem;color:#36483f;font-size:clamp(1.04rem,1.35vw,1.21rem);line-height:1.52}
-.people-opening>p a{font-weight:650;text-decoration-color:#8caa97}
+.opening-map-intro{max-width:46ch;margin:.85rem 0 0;color:#36483f;font-size:1.05rem;line-height:1.45}
+.opening-questions{min-width:0;border-bottom:1px solid var(--line)}
+.opening-questions h2{margin:0 0 .45rem;font:600 .85rem/1.35 var(--sans);color:var(--green)}
+.opening-questions a{min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.48rem .08rem;border-top:1px solid var(--line);font:500 clamp(1.03rem,1.55vw,1.38rem)/1.2 var(--serif);text-decoration:none}
+.opening-questions a>span[aria-hidden]{flex:none;color:var(--green);font:400 1.12rem/1 var(--sans)}
+.opening-questions a:focus-visible span:first-child{text-decoration:underline;text-underline-offset:.18em}
+@media(hover:hover){.opening-questions a:hover span:first-child{text-decoration:underline;text-underline-offset:.18em}}
 .story-scale{display:flex;flex-wrap:wrap;gap:.35rem;margin:0 0 .7rem}
 .story-scale a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.42rem .85rem;border:1px solid #87978b;border-radius:2px;color:var(--green);font-weight:650;text-decoration:none}
 .story-scale a[aria-current=page]{background:var(--forest);border-color:var(--forest);color:#fff}
@@ -568,7 +573,8 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
 .story-place-index li{border-top:1px solid #d5d9d0}
 .story-place-index li a{display:flex;justify-content:space-between;align-items:center;gap:.35rem;min-height:44px;padding:.35rem 0;color:var(--ink);text-decoration:none}
 .story-place-index li a:is(:hover,:focus-visible){color:var(--green);text-decoration:underline;text-underline-offset:.16em}
-.story-place-index li small{flex:none;color:var(--mute);font-size:.72rem;text-align:right}
+.story-place-index li a>span{min-width:0;overflow-wrap:anywhere}
+.story-place-index li small{flex:0 1 auto;max-width:48%;overflow-wrap:anywhere;color:var(--mute);font-size:.72rem;text-align:right}
 .story-place-index .place-scale-hint{display:block;font-size:.75em;color:var(--mute)}
 .story-selection{min-width:0;border-top:3px solid var(--forest);padding-top:clamp(.85rem,2vw,1.5rem)}
 .story-selection h2{font-size:clamp(2.15rem,4.2vw,4.25rem);line-height:1.03;margin:.39rem 0 .65rem}
@@ -660,7 +666,7 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
   .people-opening,.people-spread,.person-layout{grid-template-columns:minmax(0,1fr)}
   .people-opening{padding-top:1.4rem;gap:.65rem}
   .people-opening h1{font-size:clamp(2.65rem,8vw,4.25rem);max-width:13ch}
-  .people-opening>p{max-width:63ch}
+  .opening-map-intro{margin-top:.45rem}
   .people-spread{gap:1.15rem}
   .people-map .map-place-name{font-size:clamp(.78rem,3vw,1.17rem)}
   .story-selection{padding-top:.7rem}

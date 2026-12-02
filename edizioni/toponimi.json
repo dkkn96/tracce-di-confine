@@ -10,7 +10,7 @@
       ]
     },
     {
-      "it": "Nuova Gorizia",
+      "it": "Nova Gorica",
       "sl": "Nova Gorica",
       "en": "Nova Gorica",
       "forms": [
@@ -815,6 +815,7 @@
     }
   ],
   "protected": [
+    "»Nuova Gorizia« in »Nova Gorica«",
     "Gradski muzej Makarska",
     "Makarska Town Museum",
     "L’Arena di Pola",
@@ -879,10 +880,12 @@
   ],
   "phrases": {
     "it": {
+      "Nova Gorizia": "Nova Gorica",
       "Santa Domenica di Visinada, oggi Labinci. Il nome storico distingue la località da Visinada, oggi Vižinada.": "Santa Domenica di Visinada, una località distinta dalla vicina Visinada.",
       "Santa Domenica di Visinada, oggi Labinci": "Santa Domenica di Visinada",
       "Piedimonte del Calvario (Podgora)": "Piedimonte del Calvario",
       "Gorizia e Podgora": "Gorizia e Piedimonte del Calvario",
+      "Gorizia / Gorica e Nova Gorica": "Gorizia e Nova Gorica",
       "Albona / Vinež": "Albona e Vines",
       "Lesina (Hvar)": "Lesina",
       "Hvar (Lesina)": "Lesina",
@@ -897,6 +900,7 @@
       "Lesina / Hvar": "Lesina"
     },
     "sl": {
+      "Nova Gorizia": "Nova Gorica",
       "Gorizia / Gorica e Nova Gorica": "Gorica in Nova Gorica",
       "Lipa · museo": "Lipa · muzej",
       "Trst / Trst": "Trst",
@@ -936,7 +940,10 @@
       "Lesina / Hvar": "Hvar"
     },
     "en": {
-      "Gorizia / Gorica e Nova Gorica": "Gorizia / Gorica and Nova Gorica",
+      "Nuova Gorizia": "Nova Gorica",
+      "Nova Gorizia": "Nova Gorica",
+      "Gorizia / Gorica e Nova Gorica": "Gorizia and Nova Gorica",
+      "Gorizia / Gorica and Nova Gorica": "Gorizia and Nova Gorica",
       "Lipa · museo": "Lipa / Lippa di Elsane · museum",
       "the Labin area (Vinež)": "Labin and Vinež",
       "Lesina (Hvar)": "Hvar / Lesina",

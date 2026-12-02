@@ -17,11 +17,12 @@ GROUPS = {
     "Lavoro e città": ("buccari-nuvole-e-terremoti", "scienza-sul-confine", "atelier-wulz", "trieste-e-le-maree", "gorizia-in-volo", "pescatori-del-carso", "tabacco-adriatico", "saline-di-pirano", "corso-9", "savrinke", "servola", "ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
     "Scuola e lingue": ("pola-in-un-disco", "tomizza-e-materada", "carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
     "Guerra e persecuzioni": ("rom-sinti-confine", "fiume-1813", "persecuzioni", "el-shatt"),
-    "Leggere le fonti": ("censimento-1910", "confronti", "trattati", "archivi", "nomi", "lessico"),
+    "Leggere le fonti": ("una-piazza-due-stati", "censimento-1910", "confronti", "trattati", "archivi", "nomi", "lessico"),
 }
 ORDER = [slug for group in GROUPS.values() for slug in group]
 FEATURED = ("tabacco-adriatico", "saline-di-pirano", "censimento-1910", "grado-profughi")
 HOME = {
+    "una-piazza-due-stati": ("1906–2026", "Gorizia e Nova Gorica", "assets/gorizia-stazione.jpg"),
     "buccari-nuvole-e-terremoti": ("1857–1992", "Buccari", "assets/buccari-nuvole-preview.webp"),
     "pola-in-un-disco": ("1933–2012", "Pola", "assets/endrigo-recanati-1999-preview.webp"),
     "tomizza-e-materada": ("1935–1999", "Giurizzani", "assets/tomizza-portrait-1975.jpg"),
@@ -51,7 +52,7 @@ HOME = {
     "el-shatt": ("1943–1946", "Profughi dalmati a El Shatt", "assets/el-shatt-gilmore-band-1944.jpg"),
     "voci-istriane": ("1904–2015", "Le voci istroromene", "assets/istroromeno-calindaru-1905.webp"),
     "profughi": ("1915–1919", "Famiglie in fuga dal fronte dell’Isonzo", "assets/wagna-ingresso-1915.webp"),
-    "abitare": ("1947–2023", "Vivere tra Gorizia e Nuova Gorizia", "assets/gorizia-piazzale-2010.webp"),
+    "abitare": ("1947–2023", "Vivere tra Gorizia e Nova Gorica", "assets/gorizia-piazzale-2010.webp"),
     "trattati": ("1920–1977", "Il confine nei trattati", "assets/trattato-opzione.webp"),
     "nomi": ("Toponomastica", "I nomi dei luoghi", "assets/trieste-1959-golfo-768.webp"),
     "miniere": ("Storia del lavoro", "Le miniere dell’Istria", "assets/martinuzzi-lapide-albona.webp"),
@@ -62,7 +63,7 @@ HOME = {
     "porti": ("Navigazione e sanità", "Porti e lazzaretti", "assets/spalato-riva-photoglob-650.webp"),
     "budapest": ("Il porto ungherese", "Fiume e Budapest", "assets/istria-quarnaro-eox-2025-750.webp"),
 }
-PLACE_LABELS = {"trieste":"Trieste / Trst", "gorizia":"Gorizia / Gorica e Nova Gorica", "capodistria":"Capodistria / Koper", "pola":"Pola / Pula", "fiume":"Fiume / Rijeka", "monfalcone":"Monfalcone", "gonars":"Gonars", "istria":"Labinci", "isola":"Isola / Izola", "albona":"Albona / Labin"}
+PLACE_LABELS = {"trieste":"Trieste / Trst", "gorizia":"Gorizia e Nova Gorica", "capodistria":"Capodistria / Koper", "pola":"Pola / Pula", "fiume":"Fiume / Rijeka", "monfalcone":"Monfalcone", "gonars":"Gonars", "istria":"Labinci", "isola":"Isola / Izola", "albona":"Albona / Labin"}
 PLACE_LABELS.update({"arbe":"Arbe / Rab", "pisino":"Pisino / Pazin", "split":"Spalato / Split", "zara":"Zara / Zadar", "pedena":"Pedena / Pićan", "parenzo":"Parenzo / Poreč", "lipa":"Lipa", "borovnica":"Borovnica", "beram":"Vermo / Beram"})
 PLACE_LABELS.update({"seiane":"Seiane / Žejane", "susgnevizza":"Susgnevizza / Šušnjevica", "gimino":"Gimino / Žminj", "bergodaz":"Bergodaz / Brgudac", "el-shatt":"El Shatt"})
 PLACE_LABELS.update({"tomaj":"Tomadio / Tomaj", "grado":"Grado / Gradež",
@@ -136,14 +137,23 @@ def refs(items, anchor_prefix=None):
 def shell(data, content):
     slug, title, intro = data["id"],line(data["title"]),line(data["intro"])
     url = BASE+"studi/"+slug+"/"
-    pack_class = " classroom-pack" if slug == "campagnuzza" else ""
-    print_button = '<button type="button" class="button outline" data-print-pack hidden>Stampa il fascicolo</button>' if pack_class else ""
-    if pack_class:
-        print_button = ('<nav class="study-tools" aria-label="Fascicolo per la classe e per la visita">'
-                        '<a href="#lezione">Vai alla lezione</a><a href="#sosta-piazza-fiume">Inizia la passeggiata</a>'
-                        '<a data-edition-file href="fascicolo.pdf" download>Scarica il fascicolo in PDF</a>'
+    lesson_id = data.get("handoutChapter") or ("lezione" if data.get("lessonPack") else None)
+    pack_class = " classroom-pack" if lesson_id else ""
+    print_button = ""
+    if lesson_id:
+        chapter_ids = {chapter["id"] for chapter in data["chapters"]}
+        if lesson_id not in chapter_ids:
+            raise ValueError(f"{slug}: missing classroom chapter {lesson_id}")
+        visit = a("#sosta-piazza-fiume", "Inizia la passeggiata") if "sosta-piazza-fiume" in chapter_ids else ""
+        tools_label = "Fascicolo per la classe e per la visita" if visit else "Fascicolo per la classe"
+        student_sheet = ""
+        if data.get("handoutChapter"):
+            student_sheet = '<a data-edition-file href="scheda-studente.pdf" download>Scheda per gli studenti (PDF)</a>'
+        print_button = (f'<nav class="study-tools" aria-label="{tools_label}">'
+                        + a("#" + lesson_id, "Vai alla lezione") + visit + student_sheet
+                        + '<a data-edition-file href="fascicolo.pdf" download>Scarica il fascicolo in PDF</a>'
                         '<a data-edition-file href="fascicolo.html" download>Scarica la pagina per il telefono</a>'
-                        + print_button + '</nav>')
+                        '<button type="button" class="button outline" data-print-pack hidden>Stampa il fascicolo</button></nav>')
     nav = [("index.html#vite","Storie"),("index.html#atlante","Periodi"),("index.html#luoghi","Luoghi"),("index.html#carta","Carta"),("video/index.html","Video"),("index.html#percorsi","Dossier"),("index.html#fonti","Fonti"),("studi/index.html","Studi")]
     links = "".join(a("../../"+href,label) for href,label in nav)
     figure = ""
@@ -358,6 +368,13 @@ def chapters_page(data, names):
             if image.get("licenseUrl"):
                 source += " · " + a(image["licenseUrl"], image["license"], ' translate="no"')
             frame = " compact-facsimile" if image.get("compact") else ""
+            if image.get("diagram"):
+                frame += " diagram-facsimile"
+            variants = ""
+            for language, path in image.get("srcLanguages", {}).items():
+                if language not in {"en", "sl"} or not (SITE / path).is_file():
+                    raise ValueError(f'Invalid localized image for {doc_slug}: {language} {path}')
+                variants += f' data-edition-src-{language}="../../{escape(path, quote=True)}"'
             doc_id = "documento-" + escape(doc_slug, quote=True)
             catalogue = image.get("catalogue", {})
             reference = next((s for s in c["sources"] if s["url"] == image["url"]), {})
@@ -367,8 +384,13 @@ def chapters_page(data, names):
                        f'<button type="button" class="cite-action" hidden data-study-cite'
                        f' data-original-title="{escape(original_title,quote=True)}" data-source-date="{escape(date,quote=True)}">'
                        'Copia la citazione</button><span class="citation-feedback" role="status"></span></div>')
-            paragraphs += (f'<details class="chapter-facsimile{frame}"><summary>{escape(line(image["title"]))}</summary>'
-                           f'<figure id="{doc_id}" tabindex="-1"><button type="button" class="facsimile-zoom" aria-pressed="false" hidden>Ingrandisci il documento</button><div class="facsimile-sheet" tabindex="0"><img loading="lazy" src="{escape(src,quote=True)}" width="{image["width"]}" height="{image["height"]}" alt="{escape(line(image["alt"]),quote=True)}"></div>'
+            expanded = " open" if image.get("showInline") else ""
+            reproduction = image.get("reproduction")
+            if reproduction and reproduction not in {"atlas-original", "official-text"}:
+                raise ValueError(f'Unknown reproduction terms for {doc_slug}')
+            terms = f' data-study-reproduction="{reproduction}"' if reproduction else ""
+            paragraphs += (f'<details class="chapter-facsimile{frame}"{expanded}><summary>{escape(line(image["title"]))}</summary>'
+                           f'<figure id="{doc_id}" tabindex="-1"{terms}><button type="button" class="facsimile-zoom" aria-pressed="false" hidden>Ingrandisci il documento</button><div class="facsimile-sheet" tabindex="0"><img loading="lazy" src="{escape(src,quote=True)}"{variants} width="{image["width"]}" height="{image["height"]}" alt="{escape(line(image["alt"]),quote=True)}"></div>'
                            f'<figcaption>{escape(line(image["caption"]))} {source}{actions}</figcaption></figure></details>')
         people = [a("../../persone/"+slug+"/index.html",names[slug]) for slug in c.get("people",[]) if slug in names]
         place = c["placeId"]

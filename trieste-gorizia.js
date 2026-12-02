@@ -194,6 +194,7 @@ paths.gorizia = {
   background:"L’archivio della biblioteca di Nova Gorica, il testo del trattato e le fotografie del 2010 e del 2020 permettono di seguire il rapporto fra la linea giuridica e le possibilità concrete di attraversarla.",
   scope:"La stazione offre un punto di vista fisso su tre momenti diversi della storia urbana.",
   start:"La stazione nella cartolina del 1910",
+  studyGuide:{href:"studi/una-piazza-due-stati/index.html",label:"La piazza dal 1906 a oggi e il fascicolo per la classe"},
   docs:[
     {
       id:"cartolina",short:"La cartolina",title:"Görz, la seconda stazione della città",type:"Cartolina postale",period:"Gorizia, fotografia del 1910",icon:"letter",
@@ -212,9 +213,9 @@ paths.gorizia = {
       evidenceTitle:"Il tracciato del trattato e la memoria degli abitanti",evidenceIntro:"Il punto (vi) dell’articolo 3 fa passare il confine a ovest della ferrovia. Vittorio Brancati, molti anni dopo, descrive quella stessa linea dall’interno della città.",plate:"borderTreaty",
       lenses:[
         {label:"La piazza nel 1947",heading:"Il centro da una parte, i binari dall’altra",text:"Il centro storico di Gorizia rimase in Italia. La stazione e alcuni quartieri periferici passarono alla Jugoslavia. La relazione del GECT GO mostra il filo spinato del 1947. Dopo il 1954 qui c’erano un basso muretto e una rete metallica.",source:"squareReport"},
-        {label:"La voce di un abitante",heading:"Il ricordo di Vittorio Brancati",quote:"abbiamo visto e vissuto quel confine tracciato in mezzo alle case",credit:"Vittorio Brancati, intervista a GoriziaEuropa, maggio 2024, p. 19",text:"Brancati, in seguito sindaco di Gorizia, ripensa alla linea anche come abitante. Nell’intervista a due voci parla con Mirko Brulc, sindaco di Nova Gorica all’epoca della rimozione della rete.",source:"mayors"}
+        {label:"La voce di un abitante",heading:"Vittorio Brancati, sindaco di Gorizia dal 2002 al 2007",quote:"abbiamo visto e vissuto quel confine tracciato in mezzo alle case",credit:"Vittorio Brancati, intervista a GoriziaEuropa, maggio 2024, p. 19",text:"Nel 2024 Rudi Pavšič e Marzio Lamberti intervistarono Brancati e Mirko Brulc, sindaco di Nova Gorica quando i due smontarono la rete. Brancati ricordava anche la frontiera che aveva conosciuto da abitante di Gorizia.",source:"mayors"}
       ],
-      storyTitle:"La nuova Gorizia sorse dall’altra parte",story:["Sul lato jugoslavo fu costruita Nova Gorica, la «nuova Gorizia». La vecchia stazione diventò un punto di riferimento per la nuova città. Negli anni successivi i lasciapassare locali, chiamati prepustnice in sloveno, consentirono agli abitanti autorizzati di attraversare la frontiera in determinati valichi.","A Pola, pochi mesi prima, Silvio Zulle era partito con la famiglia quando la città si preparava a passare alla Jugoslavia. A Gorizia la nuova frontiera tagliò lo spazio quotidiano anche di chi restò a casa."],
+      storyTitle:"Nova Gorica sorse dall’altra parte",story:["Sul lato jugoslavo fu costruita Nova Gorica, una città distinta da Gorizia. La vecchia stazione diventò un punto di riferimento per il nuovo centro. Negli anni successivi i lasciapassare locali, chiamati prepustnice in sloveno, consentirono agli abitanti autorizzati di attraversare la frontiera in determinati valichi.","A Pola, pochi mesi prima, Silvio Zulle era partito con la famiglia quando la città si preparava a passare alla Jugoslavia. A Gorizia la nuova frontiera tagliò lo spazio quotidiano anche di chi restò a casa."],
       related:{route:"esodo/fotografia",label:"Ritrova il febbraio 1947 di Silvio a Pola"},
       bridge:"Nel febbraio 2004 i sindaci di Gorizia e Nova Gorica cominciarono a smontare la vecchia recinzione.",nextLabel:"La piazza dal 2004 alla pandemia",primary:"borderTreaty",extra:["squareReport","mayors","squareHistory"]
     },

@@ -253,6 +253,8 @@ def local_page_from_url(url: str, site_root: Path) -> Path | None:
 
 
 def explicit_reuse(figure: Element) -> bool:
+    if figure.attrs.get("data-study-reproduction") in {"atlas-original", "official-text"}:
+        return True
     caption = figure.first("figcaption")
     if not caption:
         return False
@@ -305,13 +307,20 @@ def compact_image(path: Path, temp_dir: Path) -> tuple[bytes, str] | None:
 
 
 def image_figure(figure: Element, page: Path, site_root: Path, canonical: str, source_url: str, budget: dict, temp_dir: Path, labels: dict) -> str:
+    figure_id = figure.attrs.get("id")
+    identifier = f' id="{html.escape(figure_id, quote=True)}"' if figure_id else ""
     caption = figure.first("figcaption")
+    if caption:
+        caption.children = [child for child in caption.children if
+                            not isinstance(child, Element) or not child.has_class("facsimile-actions")]
     caption_markup = text_only_inline(caption, canonical, source_url) if caption else ""
     image = figure.first("img")
     if not image:
         return ""
     src = image.attrs.get("src") or ""
     alt = image.attrs.get("alt") or ""
+    wide_text = figure.attrs.get("data-study-reproduction") == "official-text"
+    figure_class = "licensed-image text-excerpt" if wide_text else "licensed-image"
     image_link = next((a.attrs.get("href") for a in figure.find_all("a") if a.attrs.get("href")), src)
     absolute_image_link = absolute_href(image_link, canonical, source_url)
     asset = local_asset(src, page, site_root)
@@ -325,11 +334,11 @@ def image_figure(figure: Element, page: Path, site_root: Path, canonical: str, s
             if encoded_size <= MAX_IMAGE_BYTES * 4 // 3 and budget["bytes"] + encoded_size <= MAX_BUNDLE_BYTES:
                 budget["bytes"] += encoded_size
                 return (
-                    '<figure class="licensed-image">'
+                    f'<figure class="{figure_class}"{identifier}>'
                     f'<img src="data:{mime};base64,{payload}" alt="{html.escape(alt, quote=True)}" loading="lazy">'
                     f"<figcaption>{caption_markup}</figcaption></figure>"
                 )
-    fallback = f'<p class="image-source"><a href="{html.escape(absolute_image_link, quote=True)}">{labels["fallback"]}</a></p>'
+    fallback = f'<p class="image-source"{identifier}><a href="{html.escape(absolute_image_link, quote=True)}">{labels["fallback"]}</a></p>'
     if caption_markup:
         fallback += f'<p class="image-credit">{caption_markup}</p>'
     return fallback
@@ -351,7 +360,9 @@ def citations_markup(reading: Element | None, canonical: str, source_url: str, l
         if credit and credit.text():
             body += f'<p class="credit">{html.escape(credit.text())}</p>'
         body += "".join(f"<p>{html.escape(note)}</p>" for note in notes)
-        items.append(f"<li>{body}</li>")
+        source_id = li.attrs.get("id")
+        list_id = f' id="{html.escape(source_id, quote=True)}"' if source_id else ""
+        items.append(f"<li{list_id}>{body}</li>")
     if not items:
         return ""
     heading = reading.first("h3")
@@ -390,6 +401,74 @@ def chapter_data(chapter: Element, page: Path, site_root: Path, canonical: str, 
         "title": heading.text() if heading else "",
         "body": "".join(pieces),
     }
+
+
+def restrict_to_student_chapter(doc: Element, chapter_id: str) -> None:
+    """Keep one student worksheet and its source list, dropping teacher notes and other chapters."""
+    main = doc.first("main", "study-page")
+    if not main:
+        raise ValueError("No main.study-page found")
+    opening = main.first("header", "research-opening") or main.first("header", "study-opening")
+    if not opening or not opening.first("h1"):
+        raise ValueError("Study title is missing")
+    layout = main.first("div", "study-layout")
+    chapters_container = main.first("div", "study-chapters")
+    if not layout or not chapters_container:
+        raise ValueError("Study chapters are missing")
+    matches = [
+        chapter for chapter in direct_children(chapters_container, "section")
+        if chapter.attrs.get("id") == chapter_id
+    ]
+    if len(matches) != 1:
+        raise ValueError(f"Expected one chapter #{chapter_id}; found {len(matches)}")
+
+    chapter = matches[0]
+    lesson = chapter.first("div", "lesson-work")
+    fields = lesson.first("ol", "worksheet-fields") if lesson else None
+    reading = chapter.first("aside", "study-reading")
+    if not chapter.first("h2") or not lesson or not fields:
+        raise ValueError(f"Chapter #{chapter_id} has no printable student worksheet")
+    if not reading or not reading.find_all("li"):
+        raise ValueError(f"Chapter #{chapter_id} has no source references")
+
+    def remove_details(node: Element) -> None:
+        node.children = [
+            child for child in node.children
+            if not (isinstance(child, Element) and child.tag == "details")
+        ]
+        for child in node.children:
+            if isinstance(child, Element):
+                remove_details(child)
+
+    remove_details(lesson)
+    chapter.children = [
+        child for child in chapter.children
+        if isinstance(child, Element) and (
+            child.tag == "h2"
+            or child.has_class("lesson-work")
+            or (child.tag == "aside" and child.has_class("study-reading"))
+        )
+    ]
+
+    def keep_study_title(node: Element) -> None:
+        kept = []
+        for child in node.children:
+            if not isinstance(child, Element):
+                continue
+            if child.tag == "h1" or (
+                child.tag == "p" and (child.has_class("micro") or child.has_class("overline"))
+            ):
+                kept.append(child)
+            elif child.tag in {"div", "header"}:
+                keep_study_title(child)
+                if child.children:
+                    kept.append(child)
+        node.children = kept
+
+    keep_study_title(opening)
+    layout.children = [child for child in layout.children if child is chapters_container]
+    chapters_container.children = [chapter]
+    main.children = [child for child in main.children if child is opening or child is layout]
 
 
 def journey_data(main: Element, canonical: str, source_url: str, labels: dict):
@@ -495,7 +574,16 @@ FILM_NOTES = {
 }
 
 
-def render_handout(doc: Element, page: Path, site_root: Path, slug: str, locale: str, budget: dict, temp_dir: Path) -> tuple[str, str, str]:
+def render_handout(
+    doc: Element,
+    page: Path,
+    site_root: Path,
+    slug: str,
+    locale: str,
+    budget: dict,
+    temp_dir: Path,
+    student_sheet: bool = False,
+) -> tuple[str, str, str]:
     labels = COPY[locale]
     main = doc.first("main", "study-page")
     if not main:
@@ -531,7 +619,8 @@ def render_handout(doc: Element, page: Path, site_root: Path, slug: str, locale:
         contents.append(f'<li><a href="#itinerario">{html.escape(journey["title"])}</a></li>')
     for chapter in chapters:
         contents.append(f'<li><a href="#{html.escape(chapter["id"], quote=True)}">{html.escape(chapter["title"])}</a></li>')
-    contents.append(f'<li><a href="#fonti-e-crediti">{labels["credits"]}</a></li>')
+    if not student_sheet:
+        contents.append(f'<li><a href="#fonti-e-crediti">{labels["credits"]}</a></li>')
 
     stops_html = ""
     if journey:
@@ -566,6 +655,10 @@ def render_handout(doc: Element, page: Path, site_root: Path, slug: str, locale:
 
     online = f'<a class="online" href="{html.escape(canonical, quote=True)}">{labels["online"]}</a>'
     locale_name = {"it": "Italiano", "en": "English", "sl": "Slovenščina"}[locale]
+    intro_markup = f'<p class="intro">{html.escape(intro)}</p>' if intro else ""
+    toc_markup = "" if student_sheet else f'<nav class="toc"><details open><summary>{labels["contents"]}</summary><ol>{"".join(contents)}</ol></details></nav>'
+    credits_markup = "" if student_sheet else f'<section class="credits" id="fonti-e-crediti"><h2>{labels["credits"]}</h2><p>{labels["rights"]}</p>{online}</section>'
+    footer_markup = "" if student_sheet else f'<footer class="footer"><span>{labels["footer"]} · {html.escape(locale_name)}</span><a href="{html.escape(canonical, quote=True)}">{html.escape(canonical)}</a></footer>'
     html_doc = f'''<!doctype html>
 <html lang="{locale}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)} · {labels["pack"]}</title><meta name="description" content="{html.escape(intro, quote=True)}">
@@ -574,11 +667,20 @@ def render_handout(doc: Element, page: Path, site_root: Path, slug: str, locale:
 .lesson-work h3,.lesson-work summary{{font-family:Georgia,serif;font-weight:650}}.lesson-work details{{margin-block:1rem}}
 @media print{{.chapter>.eyebrow{{break-after:avoid;page-break-after:avoid;margin-bottom:0}}.chapter>h2{{break-before:avoid;break-after:avoid;page-break-before:avoid;page-break-after:avoid}}.chapter>h2+p{{break-before:avoid;page-break-before:avoid}}.film-note{{font-size:8pt}}.reading{{break-inside:auto}}.reading li,.lesson-work li{{break-inside:avoid}}.worksheet-fields li{{min-height:14mm;border-bottom:1px solid #bbb}}.lesson-work h3,.lesson-work summary{{break-after:avoid}}}}
 @media print{{h1,h2,h3,h4,summary{{break-inside:avoid;page-break-inside:avoid;break-after:avoid;page-break-after:avoid}}}}
-</style></head><body><div class="page">
-<header class="masthead"><div><p class="brand">Tracce di confine · {html.escape(locale_name)}</p><p class="edition">{html.escape(period or labels["study"])}</p><h1>{html.escape(title)}</h1><p class="intro">{html.escape(intro)}</p>{online}</div>{cover}</header>
-<nav class="toc"><details open><summary>{labels["contents"]}</summary><ol>{"".join(contents)}</ol></details></nav>
-<main>{stops_html}{"".join(chapters_html)}{media_html}<section class="credits" id="fonti-e-crediti"><h2>{labels["credits"]}</h2><p>{labels["rights"]}</p>{online}</section></main>
-<footer class="footer"><span>{labels["footer"]} · {html.escape(locale_name)}</span><a href="{html.escape(canonical, quote=True)}">{html.escape(canonical)}</a></footer>
+@media print{{
+  .chapter .licensed-image{{display:grid;grid-template-columns:minmax(0,84mm) minmax(0,1fr);align-items:center;gap:6mm;max-width:100%;margin:3mm 0}}
+  .chapter .licensed-image img{{width:auto;max-width:100%;max-height:86mm;margin:0 auto}}
+  .chapter .licensed-image figcaption{{font-size:8pt;line-height:1.35}}
+  .chapter .text-excerpt{{display:block}} .chapter .text-excerpt img{{width:100%;max-height:none}}
+  .credits{{margin:3mm 0 0;padding:0;break-inside:avoid}} .credits .online,.footer{{display:none}}
+  .masthead .online:after{{content:" · " attr(href);font:7.5pt Arial,sans-serif;overflow-wrap:anywhere}}
+  .student-sheet .worksheet-fields li{{min-height:17mm}} .student-sheet .worksheet-fields+ol{{break-before:page}}
+}}
+</style></head><body class="{'student-sheet' if student_sheet else 'full-pack'}"><div class="page">
+<header class="masthead"><div><p class="brand">Tracce di confine · {html.escape(locale_name)}</p><p class="edition">{html.escape(period or labels["study"])}</p><h1>{html.escape(title)}</h1>{intro_markup}{online}</div>{cover}</header>
+{toc_markup}
+<main>{stops_html}{"".join(chapters_html)}{media_html}{credits_markup}</main>
+{footer_markup}
 </div></body></html>'''
     return html_doc, title, canonical
 
@@ -690,11 +792,19 @@ def output_dir(output_root: Path, locale: str, slug: str) -> Path:
 def build(args) -> int:
     site_root = args.site_root.resolve()
     output_root = args.output_root.resolve()
+    student_chapter = getattr(args, "student_chapter", None)
     missing = [locale for locale in LANGUAGES if not source_page(site_root, locale, args.slug).is_file()]
     if missing:
         missing_paths = ", ".join(str(source_page(site_root, locale, args.slug)) for locale in missing)
         print(f"Mancano le pagine finali richieste: {missing_paths}", file=sys.stderr)
         return 2
+    if student_chapter:
+        try:
+            for locale in LANGUAGES:
+                restrict_to_student_chapter(parse_document(source_page(site_root, locale, args.slug)), student_chapter)
+        except ValueError as exc:
+            print(f"Scheda studenti non disponibile: {exc}", file=sys.stderr)
+            return 2
     total_images = 0
     with tempfile.TemporaryDirectory(prefix="tracce-handout-images-") as tmp:
         temp_dir = Path(tmp)
@@ -716,7 +826,24 @@ def build(args) -> int:
                 else:
                     print(f"PDF  {locale}: ERRORE — {info}", file=sys.stderr)
                     return 3
-    print(f"Pronto: {args.slug}, {len(LANGUAGES)} edizioni · immagini incorporate totali ~{total_images / 1024:.0f} KB.")
+                if student_chapter:
+                    student_doc = parse_document(page)
+                    restrict_to_student_chapter(student_doc, student_chapter)
+                    student_html, _, _ = render_handout(
+                        student_doc, page, site_root, args.slug, locale, {"bytes": 0}, temp_dir,
+                        student_sheet=True,
+                    )
+                    student_html_path = temp_dir / f"scheda-studente-{locale}.html"
+                    student_html_path.write_text(student_html, encoding="utf-8")
+                    student_pdf_path = target_dir / "scheda-studente.pdf"
+                    ok, info = print_pdf(student_html_path, student_pdf_path)
+                    if ok:
+                        print(f"Studenti {locale}: {info}")
+                    else:
+                        print(f"Studenti {locale}: ERRORE — {info}", file=sys.stderr)
+                        return 3
+    extra = f" · scheda studenti #{student_chapter}" if student_chapter else ""
+    print(f"Pronto: {args.slug}, {len(LANGUAGES)} edizioni{extra} · immagini incorporate totali ~{total_images / 1024:.0f} KB.")
     return 0
 
 
@@ -727,7 +854,15 @@ def main() -> int:
     parser.add_argument("--site-root", type=Path, default=repo_root, help="Checkout che contiene le pagine studio già generate")
     parser.add_argument("--output-root", type=Path, default=repo_root, help="Destinazione; usare /tmp per i test")
     parser.add_argument("--no-pdf", action="store_true", help="Genera soltanto l’HTML")
-    return build(parser.parse_args())
+    parser.add_argument(
+        "--student-chapter",
+        metavar="ID",
+        help="Genera anche una scheda PDF dal capitolo indicato, senza le note per l’insegnante",
+    )
+    args = parser.parse_args()
+    if args.student_chapter and args.no_pdf:
+        parser.error("--student-chapter richiede la generazione dei PDF; rimuovere --no-pdf")
+    return build(args)
 
 
 if __name__ == "__main__":

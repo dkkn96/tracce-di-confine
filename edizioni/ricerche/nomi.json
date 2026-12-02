@@ -66,9 +66,9 @@
           "url": "https://archiviodistatogorizia.cultura.gov.it/wp-content/uploads/2023/08/Tabella-di-corrispondenza-delle-localita.pdf",
           "by": "Archivio di Stato di Gorizia",
           "detail": {
-            "it": "La tabella di corrispondenza riporta Nuova Gorizia e Nova Gorica per la città costruita sul lato jugoslavo.",
-            "en": "The archival concordance records Nuova Gorizia and Nova Gorica for the city built on the Yugoslav side.",
-            "sl": "Arhivska tabela navaja imeni Nuova Gorizia in Nova Gorica za mesto, zgrajeno na jugoslovanski strani."
+            "it": "La tabella di corrispondenza riporta «Nuova Gorizia» e «Nova Gorica» per la città costruita sul lato jugoslavo.",
+            "en": "The archival concordance records “Nuova Gorizia” and “Nova Gorica” for the city built on the Yugoslav side.",
+            "sl": "Arhivska tabela navaja imeni »Nuova Gorizia« in »Nova Gorica« za mesto, zgrajeno na jugoslovanski strani."
           }
         }
       ],
@@ -99,7 +99,7 @@
           "forms": [
             {
               "lang": "it",
-              "name": "Nuova Gorizia"
+              "name": "Nova Gorica"
             },
             {
               "lang": "sl",

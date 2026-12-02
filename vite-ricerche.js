@@ -181,6 +181,26 @@ const researchConnections = {
       "title": "La direttrice e la prova"
     },
     {
+      "href": "studi/una-piazza-due-stati/index.html#accesso-alla-stazione",
+      "title": "Una stazione aveva bisogno di una strada"
+    },
+    {
+      "href": "studi/una-piazza-due-stati/index.html#piazzale-1947",
+      "title": "Il confine attraversa il piazzale"
+    },
+    {
+      "href": "studi/una-piazza-due-stati/index.html#la-prima-apertura",
+      "title": "Aprire un varco non basta"
+    },
+    {
+      "href": "studi/una-piazza-due-stati/index.html#aprire-la-rete",
+      "title": "Un piazzale entra in una rete di città"
+    },
+    {
+      "href": "studi/una-piazza-due-stati/index.html#per-la-classe",
+      "title": "Due ore in classe. Come cambiò l’accesso alla stazione?"
+    },
+    {
       "href": "studi/censimento-1910/index.html#gorizia",
       "title": "Trentuno case a Campagnuzza"
     },
@@ -453,6 +473,10 @@ const researchConnections = {
     {
       "href": "studi/corso-9/index.html#le-vetrine",
       "title": "Le vetrine sul Corso, l’albergo sul retro"
+    },
+    {
+      "href": "studi/corso-9/index.html#raccontare-esodo",
+      "title": "Il negozio dei Papetti e l’esodo da Fiume"
     },
     {
       "href": "studi/corso-9/index.html#dietro-le-vetrine",
@@ -830,6 +854,10 @@ const researchConnections = {
     }
   ],
   "vite/franco-papetti": [
+    {
+      "href": "studi/corso-9/index.html#raccontare-esodo",
+      "title": "Il negozio dei Papetti e l’esodo da Fiume"
+    },
     {
       "href": "studi/corso-9/index.html#la-famiglia",
       "title": "La parola che Franco riconosceva"
@@ -1527,6 +1555,10 @@ const placeStudyGuides = {
       "href": "studi/carolina-luzzatto-stampa/index.html#una-pagina-due-citta"
     },
     {
+      "title": "Una piazza, due Stati",
+      "href": "studi/una-piazza-due-stati/index.html#accesso-alla-stazione"
+    },
+    {
       "title": "Contare le lingue nel 1910",
       "href": "studi/censimento-1910/index.html#gorizia"
     }
@@ -1838,7 +1870,6 @@ const researchPlaceNames = {
   "gorizia": [
     "Gorizia",
     "Gorica",
-    "Nuova Gorizia",
     "Nova Gorica"
   ],
   "borovnica": [
@@ -2039,14 +2070,14 @@ const researchDocuments = [
   },
   {
     "id": "novogoriska-gimnazija-1960s",
-    "title": "Il ginnasio di Nuova Gorizia negli anni Sessanta",
+    "title": "Il ginnasio di Nova Gorica negli anni Sessanta",
     "date": "1960–1969 · datazione catalografica dello scatto",
     "plates": [
       "studio-abitare-marija-mercina-scuola-e-confine"
     ],
     "sourceId": "ricerca-808dc06dec005b",
     "topic": "Edificio scolastico",
-    "note": "La scheda indica il luogo come Gimnazija Nuova Gorizia, l’archivio dello Šolski center Nova Gorica come fonte e lo Šolski center Nova Gorica come titolare dei diritti. La data si riferisce allo scatto, non alla digitalizzazione o alla catalogazione. La fotografia mostra l’edificio e non ritrae Marija Mercina. Il catalogo riporta CC BY-NC senza specificare la versione.",
+    "note": "La scheda indica il luogo come Gimnazija Nova Gorica, l’archivio dello Šolski center Nova Gorica come fonte e lo Šolski center Nova Gorica come titolare dei diritti. La data si riferisce allo scatto, non alla digitalizzazione o alla catalogazione. La fotografia mostra l’edificio e non ritrae Marija Mercina. Il catalogo riporta CC BY-NC senza specificare la versione.",
     "related": [
       {
         "href": "studi/abitare/index.html#marija-mercina-scuola-e-confine",
@@ -3285,7 +3316,7 @@ const researchDocuments = [
     "url": "https://www.arhiv-novagorica.si/sl/poglavja/dogodki/zacetki-gradnje-nove-gorice/",
     "by": "Digitalni arhiv Nove Gorice",
     "date": "s.d.",
-    "origin": "Archivio digitale di Nuova Gorizia: dibattito sulla localizzazione, sopralluogo di Ivan Maček e scelta del progetto di Ravnikar.",
+    "origin": "Archivio digitale di Nova Gorica: dibattito sulla localizzazione, sopralluogo di Ivan Maček e scelta del progetto di Ravnikar.",
     "link": "Apri la fonte"
   },
   "ricerca-cfd81fb23fec31": {
@@ -3301,7 +3332,7 @@ const researchDocuments = [
     "url": "https://www.arhiv-novagorica.si/en/chapters/town/the-original-plan-of-the-new-town/",
     "by": "Blaž Kosovel, Digital Archive of Nova Gorica",
     "date": "s.d.",
-    "origin": "Archivio digitale di Nuova Gorizia: assi, zone funzionali, verde e numero di edifici costruiti secondo il piano originale.",
+    "origin": "Archivio digitale di Nova Gorica: assi, zone funzionali, verde e numero di edifici costruiti secondo il piano originale.",
     "link": "Apri la fonte"
   },
   "ricerca-43fc7e6d6e7109": {
@@ -3317,7 +3348,7 @@ const researchDocuments = [
     "url": "https://www.arhiv-novagorica.si/sl/poglavja/dogodki/mladinske-delovne-brigade-v-novi-gorici-zivljenje-brigadirjev/",
     "by": "Jasna Fakin Bajec, Digitalni arhiv Nove Gorice",
     "date": "s.d.",
-    "origin": "Archivio digitale di Nuova Gorizia: avvio dei lavori del primo blocco e giornata del 13 giugno 1948 con 76 brigate e oltre 4.000 partecipanti.",
+    "origin": "Archivio digitale di Nova Gorica: avvio dei lavori del primo blocco e giornata del 13 giugno 1948 con 76 brigate e oltre 4.000 partecipanti.",
     "link": "Apri la fonte"
   },
   "ricerca-6563e1aba144dc": {
@@ -3333,7 +3364,7 @@ const researchDocuments = [
     "url": "https://www.arhiv-novagorica.si/sl/drzave/mesto/ruski-bloki-prva-stanovanja-v-mestu/",
     "by": "Blaž Kosovel, Digitalni arhiv Nove Gorice",
     "date": "s.d.",
-    "origin": "Archivio digitale di Nuova Gorizia: primi residenti, servizi al piano terra e carenza di alloggi, sezione «13 giugno» e memorie sugli edifici.",
+    "origin": "Archivio digitale di Nova Gorica: primi residenti, servizi al piano terra e carenza di alloggi, sezione «13 giugno» e memorie sugli edifici.",
     "link": "Apri la fonte"
   },
   "ricerca-1810f5da76639c": {
@@ -3341,7 +3372,7 @@ const researchDocuments = [
     "url": "https://www.arhiv-novagorica.si/it/paesi/citta/lex-cimitero-di-gorizia/",
     "by": "Blaž Kosovel, Archivio digitale di Nova Gorica",
     "date": "Inverno 2015 · articolo originale in Razpotja 22",
-    "origin": "Archivio digitale di Nuova Gorizia: cimitero del 1880–1916 nell’area del centro attuale, trasferimento incompleto delle tombe e tre lapidi rimaste.",
+    "origin": "Archivio digitale di Nova Gorica: cimitero del 1880–1916 nell’area del centro attuale, trasferimento incompleto delle tombe e tre lapidi rimaste.",
     "link": "Apri la fonte"
   },
   "ricerca-1b34fff3ecc8b7": {
@@ -3373,13 +3404,13 @@ const researchDocuments = [
     "url": "https://www.arhiv-novagorica.si/en/chapters/events/the-sunday-of-sorghum-brooms/",
     "by": "Jasna Fakin Bajec, Digital Archive of Nova Gorica",
     "date": "s.d.",
-    "origin": "Jasna Fakin Bajec, Archivio digitale di Nuova Gorizia: cronologia del 13 agosto 1950 e, nel terzo capoverso narrativo, stima di circa 5.000 persone presenti al confine; riferimenti a stampa, film documentario e studio etnologico.",
+    "origin": "Jasna Fakin Bajec, Archivio digitale di Nova Gorica: cronologia del 13 agosto 1950 e, nel terzo capoverso narrativo, stima di circa 5.000 persone presenti al confine; riferimenti a stampa, film documentario e studio etnologico.",
     "link": "Apri la fonte"
   },
   "ricerca-1f3eaa3d109204": {
     "title": "Videmski sporazum – uvedba prepustnic",
     "url": "https://www.arhiv-novagorica.si/sl/poglavja/dogodki/videmski-sporazum-uvedba-prepustnic/",
-    "by": "Jasna Fakin Bajec · Archivio digitale di Nuova Gorizia",
+    "by": "Jasna Fakin Bajec · Archivio digitale di Nova Gorica",
     "date": "Senza data",
     "origin": "Scheda slovena parallela per i termini e i limiti del regime di lasciapassare del 1955; non è una fonte sul documento di Mercina.",
     "link": "Apri la fonte",
@@ -3390,7 +3421,7 @@ const researchDocuments = [
     "url": "https://www.arhiv-novagorica.si/sl/poglavja/mesto/edini-mejni-prehod-med-goricama/",
     "by": "Jasna Fakin Bajec, Digitalni arhiv Nove Gorice",
     "date": "s.d.",
-    "origin": "Archivio digitale di Nuova Gorizia: Erjavčeva come valico pedonale e locale, apertura nel 1980 e origine nel trattato di Osimo.",
+    "origin": "Archivio digitale di Nova Gorica: Erjavčeva come valico pedonale e locale, apertura nel 1980 e origine nel trattato di Osimo.",
     "link": "Apri la fonte"
   },
   "ricerca-a795bb51a42beb": {
@@ -3406,7 +3437,7 @@ const researchDocuments = [
     "url": "https://www.kamra.si/de/digitalne-zbirke/marija-mercina/",
     "by": "Goriška knjižnica Franceta Bevka Nova Gorica · Kamra",
     "date": "2016-10-17 · aggiornato 2022-01-14",
-    "origin": "Memoria retrospettiva in prima persona pubblicata nella raccolta Nuova Gorizia: Zgradili smo mesto; descrive scuola, treno, via Erjavčeva, frutteti, lasciapassare e una rappresentazione a Gorizia. Non è un diario del 1963 e non data la rappresentazione.",
+    "origin": "Memoria retrospettiva in prima persona pubblicata nella raccolta Nova Gorica: Zgradili smo mesto; descrive scuola, treno, via Erjavčeva, frutteti, lasciapassare e una rappresentazione a Gorizia. Non è un diario del 1963 e non data la rappresentazione.",
     "link": "Apri la fonte"
   },
   "ricerca-73d861322478be": {
@@ -3414,14 +3445,14 @@ const researchDocuments = [
     "url": "https://www.slovenska-biografija.si/oseba/sbi925380/",
     "by": "Zoltan Jan · Slovenska biografija / Primorski slovenski biografski leksikon",
     "date": "2013 · edizione originale 1994",
-    "origin": "Voce biografica: nascita a Postumia il 31 dicembre 1948; famiglia residente ad Aidussina; ginnasio di Nuova Gorizia 1962–1967; laurea in sloveno e letteratura comparata a Lubiana nel 1974. La scheda non è la memoria in prima persona pubblicata da Kamra.",
+    "origin": "Voce biografica: nascita a Postumia il 31 dicembre 1948; famiglia residente ad Aidussina; ginnasio di Nova Gorica 1962–1967; laurea in sloveno e letteratura comparata a Lubiana nel 1974. La scheda non è la memoria in prima persona pubblicata da Kamra.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
   "ricerca-b68d93779a6c59": {
     "title": "Accordi di Udine – introduzione dei lasciapassare",
     "url": "https://www.arhiv-novagorica.si/it/capitoli/eventi/accordi-di-udine-introduzione-dei-lasciapassare/",
-    "by": "Jasna Fakin Bajec · Archivio digitale di Nuova Gorizia",
+    "by": "Jasna Fakin Bajec · Archivio digitale di Nova Gorica",
     "date": "Senza data",
     "origin": "Contestualizza l’accordo del 1955: lasciapassare per i residenti della fascia di dieci chilometri e restrizioni iniziali; la pagina non documenta la situazione personale di Mercina.",
     "link": "Apri la fonte",
@@ -3440,7 +3471,7 @@ const researchDocuments = [
     "url": "https://www.kamra.si/mm-elementi/novogoriska-gimnazija-v-sestdesetih-letih/",
     "by": "Goriška knjižnica Franceta Bevka · Archivio dello Šolski center Nova Gorica",
     "date": "1960–1969",
-    "origin": "Elemento multimediale catalogato il 19 marzo 2025: luogo indicato, Gimnazija Nuova Gorizia; datazione dello scatto 1960–1969. La scheda indica come fonte l’archivio dello Šolski center Nova Gorica e come titolare dei diritti lo Šolski center Nova Gorica; non nomina il fotografo e riporta soltanto «licenza CC BY-NC», senza una versione. Il JPEG del catalogo è stato convertito in WebP senza ritaglio; la fotografia mostra l’edificio, non Mercina o la scena delle ciliegie.",
+    "origin": "Elemento multimediale catalogato il 19 marzo 2025: luogo indicato, Gimnazija Nova Gorica; datazione dello scatto 1960–1969. La scheda indica come fonte l’archivio dello Šolski center Nova Gorica e come titolare dei diritti lo Šolski center Nova Gorica; non nomina il fotografo e riporta soltanto «licenza CC BY-NC», senza una versione. Il JPEG del catalogo è stato convertito in WebP senza ritaglio; la fotografia mostra l’edificio, non Mercina o la scena delle ciliegie.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
@@ -3449,7 +3480,7 @@ const researchDocuments = [
     "url": "https://www.kamra.si/digitalne-zbirke/nova-gorica-zgradili-smo-mesto/",
     "by": "Goriška knjižnica Franceta Bevka Nova Gorica · Goriški muzej · Pokrajinski arhiv v Novi Gorici",
     "date": "2016-10-18",
-    "origin": "La pagina documenta la provenienza della raccolta: nel 2015 le tre istituzioni raccolsero e digitalizzarono ricordi e immagini sulla nascita e la vita di Nuova Gorizia nel periodo 1947–1969; un secondo ciclo aggiunse nuove testimonianze. La scheda di Mercina è una memoria retrospettiva pubblicata nella raccolta, non un diario del 1963.",
+    "origin": "La pagina documenta la provenienza della raccolta: nel 2015 le tre istituzioni raccolsero e digitalizzarono ricordi e immagini sulla nascita e la vita di Nova Gorica nel periodo 1947–1969; un secondo ciclo aggiunse nuove testimonianze. La scheda di Mercina è una memoria retrospettiva pubblicata nella raccolta, non un diario del 1963.",
     "link": "Apri la fonte"
   },
   "ricerca-cf3926e24354c1": {
@@ -3511,7 +3542,7 @@ const researchDocuments = [
   "ricerca-a5bbea82769b34": {
     "title": "Navdušujoča raznolikost: pogovori z goriškimi besednimi ustvarjalkami",
     "url": "https://projects.ung.si/besedne-ustvarjalke/navdusujoca-raznolikost_ver0.2.pdf#page=18",
-    "by": "Katja Mihurko Poniž e Nejc Rožman Ivančič (a cura) · Università di Nuova Gorizia",
+    "by": "Katja Mihurko Poniž e Nejc Rožman Ivančič (a cura) · Università di Nova Gorica",
     "date": "2014",
     "origin": "Profilo e intervista di Ariana Šuligoj, pp. 18–27 del PDF. Mercina parla dello sloveno nella sua famiglia, della scelta di insegnare e della scrittura. Il volume uscì nel 2014.",
     "link": "Apri la fonte",
@@ -4662,6 +4693,54 @@ const researchDocuments = [
     "origin": "Resoconto della visita guidata da Theodor de Canziani. Distingue l’ingresso del negozio sul Corso da quello dell’albergo sul lato sud e nomina Umberto e Demetrio Papetti.",
     "link": "Apri la fonte"
   },
+  "ricerca-abc99162cbcda5": {
+    "title": "Guida generale di Fiume e Provincia del Carnaro",
+    "url": "https://www.fiumemondo.com/wp-content/uploads/2020/07/GuidaGeneraleDiFiumeProvinciaDelCarnaro1937.pdf#page=185",
+    "by": "Oscar Sterni · Stabilimento tipografico de «La Vedetta d’Italia»",
+    "date": "1937–1938",
+    "origin": "Pagina stampata 149, colonna destra, rubrica «Seterie». La guida fu stampata a Fiume nel 1937. La scansione si apre al foglio 185.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-27c854f8a1103f": {
+    "title": "Guida generale di Fiume e Provincia del Carnaro",
+    "url": "https://www.fiumemondo.com/wp-content/uploads/2020/07/GuidaGeneraleDiFiumeProvinciaDelCarnaro1937.pdf#page=187",
+    "by": "Oscar Sterni · Stabilimento tipografico de «La Vedetta d’Italia»",
+    "date": "1937–1938",
+    "origin": "Pagina stampata 151, colonna destra. Sotto «Tappeti», alla sottovoce «Comuni», si ritrovano Umberto e Demetrio Papetti in Corso 9.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-0ff461831dd0ff": {
+    "title": "Consiglio regionale della Liguria · Seduta n. 6 del 4 febbraio 2021",
+    "url": "https://www.regione.liguria.it/components/com_publiccompetitions/includes/download.php?id=48435%3Aseduta-4-febbraio-2021.pdf#page=7",
+    "by": "Consiglio regionale della Liguria",
+    "date": "2021-02-04",
+    "origin": "Pagina stampata 5 del resoconto della seduta. Franco Papetti racconta ai consiglieri liguri in quali circostanze cessò l’attività della famiglia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c45683131af714": {
+    "title": "Il fiumano riconosciuto: lingua, identità, ritorno",
+    "url": "https://lavoce.hr/cronaca/cronaca-fiumana/il-fiumano-riconosciuto-lingua-identita-ritorno",
+    "by": "Rosanna Turcinovich Giuricin · La Voce del popolo",
+    "date": "2026-05-02",
+    "origin": "Intervista a Franco Papetti. Racconta la partenza a due anni, le visite ai parenti rimasti e la scritta che riconosceva sul palazzo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-60f79e11bf420e": {
+    "title": "Violenza politica tra guerra e dopoguerra: foibe, deportazioni ed esodo delle popolazioni istriane e dalmate (1943–1956)",
+    "url": "https://heyjoe.fbk.eu/index.php/amusig/article/download/1706/1706/1707#page=11",
+    "by": "Raoul Pupo · Annali / Museo storico italiano della guerra 5–6",
+    "date": "1996–1997, pp. 51–64",
+    "origin": "Pagina 59 a stampa, pagina 11 del PDF. Pupo ricostruisce la cronologia della repressione economica e dell’esodo a Fiume.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-07b5d64639ca69": {
+    "title": "Storia di Fiume",
+    "url": "https://www.rijeka.hr/it/amministrazione-cittadina/storia-di-fiume/",
+    "by": "Città di Fiume",
+    "date": "s.d.",
+    "origin": "La sezione «Il tumultuoso XX secolo» segue i mutamenti politici e lo sviluppo industriale.",
+    "link": "Apri la fonte"
+  },
   "ricerca-e9e68390141f23": {
     "title": "Secesijska arhitektura Emilija Ambrosinija na riječkom Korzu",
     "url": "https://hrcak.srce.hr/file/293823#page=10",
@@ -4676,14 +4755,6 @@ const researchDocuments = [
     "by": "Državni arhiv u Rijeci",
     "date": "1776–1949",
     "origin": "La scheda ufficiale identifica il fondo con HR-DARI-57 e riporta JU-051/JU-51 come segnature alternative; conferma il nome attuale da usare per individuare il fondo citato nelle note dell’articolo.",
-    "link": "Apri la fonte"
-  },
-  "ricerca-abc99162cbcda5": {
-    "title": "Guida generale di Fiume e Provincia del Carnaro",
-    "url": "https://www.fiumemondo.com/wp-content/uploads/2020/07/GuidaGeneraleDiFiumeProvinciaDelCarnaro1937.pdf#page=185",
-    "by": "Oscar Sterni · Stabilimento tipografico de «La Vedetta d’Italia»",
-    "date": "1937–1938",
-    "origin": "Pagina stampata 149, colonna destra, rubrica «Seterie». La guida fu stampata a Fiume nel 1937. La scansione si apre al foglio 185.",
     "link": "Apri la fonte"
   },
   "ricerca-3b4c7ab290a06b": {
@@ -4716,30 +4787,6 @@ const researchDocuments = [
     "by": "Zorica Manojlović · Vjesnik Državnog arhiva u Rijeci 47–48",
     "date": "2006–2007",
     "origin": "Alle pp. 25–58 descrive HR-DARI-738: 1.700 dossier immobiliari in 66 scatole, perlopiù registrati sotto il precedente proprietario. Possono contenere consegne alla gestione, decisioni di confisca o nazionalizzazione, dati catastali, inquilini e locazioni; non nomina Papetti o il Corso 9.",
-    "link": "Apri la fonte"
-  },
-  "ricerca-0ff461831dd0ff": {
-    "title": "Consiglio regionale della Liguria · Seduta n. 6 del 4 febbraio 2021",
-    "url": "https://www.regione.liguria.it/components/com_publiccompetitions/includes/download.php?id=48435%3Aseduta-4-febbraio-2021.pdf#page=7",
-    "by": "Consiglio regionale della Liguria",
-    "date": "2021-02-04",
-    "origin": "Pagina stampata 5 del resoconto della seduta. Franco Papetti racconta ai consiglieri liguri in quali circostanze cessò l’attività della famiglia.",
-    "link": "Apri la fonte"
-  },
-  "ricerca-c45683131af714": {
-    "title": "Il fiumano riconosciuto: lingua, identità, ritorno",
-    "url": "https://lavoce.hr/cronaca/cronaca-fiumana/il-fiumano-riconosciuto-lingua-identita-ritorno",
-    "by": "Rosanna Turcinovich Giuricin · La Voce del popolo",
-    "date": "2026-05-02",
-    "origin": "Intervista a Franco Papetti. Racconta la partenza a due anni, le visite ai parenti rimasti e la scritta che riconosceva sul palazzo.",
-    "link": "Apri la fonte"
-  },
-  "ricerca-27c854f8a1103f": {
-    "title": "Guida generale di Fiume e Provincia del Carnaro",
-    "url": "https://www.fiumemondo.com/wp-content/uploads/2020/07/GuidaGeneraleDiFiumeProvinciaDelCarnaro1937.pdf#page=187",
-    "by": "Oscar Sterni · Stabilimento tipografico de «La Vedetta d’Italia»",
-    "date": "1937–1938",
-    "origin": "Pagina stampata 151, colonna destra. Sotto «Tappeti», alla sottovoce «Comuni», si ritrovano Umberto e Demetrio Papetti in Corso 9.",
     "link": "Apri la fonte"
   },
   "ricerca-b44fbcf19a8768": {
@@ -6925,6 +6972,150 @@ const researchDocuments = [
     "link": "Apri la fonte",
     "localizedBy": true
   },
+  "ricerca-fe178acbbbb042": {
+    "title": "Collezione museale Kolodvor",
+    "url": "https://www.goriskimuzej.si/it/collezioni-permanenti/il-museo-sul-confine/collezione-museale-kolodvor",
+    "by": "Goriški muzej",
+    "date": "",
+    "origin": "La scheda del museo data al 1906 la costruzione della stazione e registra la cerimonia del 19 luglio con la presenza dell’arciduca Francesco Ferdinando. Indica inoltre i nomi storici Gorizia Nord e Gorizia Montesanto.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c608b959b5c571": {
+    "title": "Progetto urbanistico per una strada alla stazione Transalpina di Gorizia, 24 agosto 1907",
+    "url": "https://zac.si/wp-content/uploads/2022/06/IAW22_railways_WEB.pdf#page=18",
+    "by": "Archivio di Stato di Gorizia · International Archives Week Challenge 2022",
+    "date": "24 agosto 1907 (documento riprodotto)",
+    "origin": "Fascicolo International Archives Week Challenge 2022, PDF p. 18; la riproduzione non riporta una foliazione stampata verificabile. L’Archivio di Stato di Gorizia fornisce la segnatura del documento: Archivio storico del Comune di Gorizia (1830–1956), b. 1421, fasc. 3076/I, doc. 7182/1.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4bdf23b4b0d20a": {
+    "title": "Relazione generale · Riqualificazione della piazza Transalpina / Trg Evrope",
+    "url": "https://euro-go.eu/documents/3051/10002.GECTGO.FTE.GEN.RR.01.pdf#page=7",
+    "by": "GECT GO",
+    "date": "",
+    "origin": "La relazione di fattibilità del GECT GO, p. 5, descrive il piazzale diviso fra i comuni di Gorizia e Nova Gorica. Per gli accessi sul bordo indica Kolodvorska pot in Slovenia e via Ugo Foscolo e via Caterina Percoto in Italia. Sono strade urbane, mentre i binari appartengono alla linea Transalpina.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e1f8dc6fe82685": {
+    "title": "Gorica: železniška postaja",
+    "url": "https://www.kamra.si/mm-elementi/gorica-zelezniska-postaja/",
+    "by": "Goriška knjižnica Franceta Bevka Nova Gorica · KAMRA",
+    "date": "1910 (data dello scatto)",
+    "origin": "La cartolina è catalogata come scatto del 1910, vista da ovest; la scheda nomina l’editore Anton Pertot e la Goriška knjižnica come titolare dei diritti, con licenza CC BY-NC. Il fotografo non è indicato. È un’immagine diversa dalla scena dell’inaugurazione del 1906 riprodotta a p. 46 da Kristjan Maver.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-29c476f521b699": {
+    "title": "Anton Jerkič – fotograf in založnik",
+    "url": "https://www.kfd.si/wp-content/uploads/2022/02/25__80__K__Kristjan_Maver__Anton-Jerkic-fotograf-in-zaloznik.pdf#page=46",
+    "by": "Kristjan Maver",
+    "date": "2022 · p. 46",
+    "origin": "A p. 46 lo studio riproduce il ricevimento ufficiale per l’inaugurazione della Transalpina il 19 luglio 1906, alla presenza di Francesco Ferdinando. La licenza della singola immagine non è indicata e la pagina non identifica con certezza il fotografo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-459458e5721ab5": {
+    "title": "Strategia di sviluppo urbano integrato sostenibile del Comune di Gorizia 2021–2027",
+    "url": "https://comune.gorizia.it/media/files/md/031007/Strategia_sviluppo_urbano_integrato_sostenibile_Comune_di_Gorizia_2021-2027.pdf#page=39",
+    "by": "Comune di Gorizia",
+    "date": "2021–2027 · p. 39",
+    "origin": "A p. 39 la strategia descrive la riqualificazione del piazzale e cita il Tridente di Max Fabiani. La nota 22 indica via Caprin, via Foscolo e via Luzzatto/Paternonli; il cognome toponimico è normalizzato qui come Paternolli.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1c41d2b96780b6": {
+    "title": "Trattato di pace con l’Italia, n. 747, art. 3(vi)",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%2049/v49.pdf#page=134",
+    "by": "United Nations Treaty Series",
+    "date": "Trattato firmato a Parigi il 10 febbraio 1947 · registrato il 15 marzo 1950",
+    "origin": "Raccolta dei trattati delle Nazioni Unite (United Nations Treaty Series), vol. 49 (1950), n. 747, art. 3(vi): pagina stampata 130, PDF p. 134. Il testo inglese colloca la linea immediatamente a ovest della ferrovia indicata; l’art. 5 disciplina la successiva delimitazione sul terreno.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b50ebd1c302204": {
+    "title": "Stazione Transalpina in Jugoslavia",
+    "url": "https://patrimonioculturale.regione.fvg.it/fotografia/?s_id=745715",
+    "by": "Lazzaro Gaetano · Musei Provinciali di Gorizia, Fototeca",
+    "date": "1947 · negativo F_151466",
+    "origin": "La scheda pubblica identifica il negativo, il titolo, il luogo e la data dello scatto: Gorizia, 1947; descrive il confine provvisorio Italia–Jugoslavia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-fb9f202ae8a882": {
+    "title": "Scheda catalografica integrale · F_151466 · Stazione Transalpina in Jugoslavia",
+    "url": "https://catalogazione-patrimonioculturale.regione.fvg.it/samira/api/print/card/745715/?profile=STAMPA_PDF_PORTALE",
+    "by": "Catalogazione del patrimonio culturale · Regione Autonoma Friuli Venezia Giulia",
+    "date": "1947 · negativo F_151466",
+    "origin": "La scheda integrale, in PDF pubblico, identifica come finanzieri gli uomini presenti nel negativo. È la fonte per questa identificazione, non la sola scheda sintetica.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-cc2de5e86cf083": {
+    "title": "Relazione generale · Riqualificazione della piazza Transalpina / Trg Evrope",
+    "url": "https://euro-go.eu/documents/3051/10002.GECTGO.FTE.GEN.RR.01.pdf#page=8",
+    "by": "GECT GO",
+    "date": "",
+    "origin": "La relazione di fattibilità per la riqualificazione della piazza, pp. 6–7, documenta il filo spinato fino al 1954, la recinzione successiva e l’abbattimento del 2004. È una relazione progettuale contemporanea che riassume la storia del sito.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-8fcd36df178287": {
+    "title": "Transalpina, 20 anni fa cadeva l’ultimo muro · intervista ai sindaci",
+    "url": "https://www.goriziaeuropa.it/wp-content/uploads/2024/05/goriziaeuropa_2024-3.pdf#page=19",
+    "by": "Rudi Pavšič e Marzio Lamberti · GoriziaEuropa",
+    "date": "Maggio 2024 · intervista retrospettiva su eventi del 2004",
+    "origin": "GoriziaEuropa, anno 15, n. 3, maggio 2024, pp. stampate 19–20 / PDF pp. 19–20. La cronologia degli eventi del 2004 precede l’intervista retrospettiva a Vittorio Brancati e Mirko Brulc, curata da Rudi Pavšič e Marzio Lamberti; il colloquio prosegue a p. 20.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e2bc258d1ea5f3": {
+    "title": "Pinacoteca dei sindaci",
+    "url": "https://www.comune.gorizia.it/it/amministrazione-trasparente-5819/altri-contenuti-5895/lamministrazione-5818/pinacoteca-dei-sindaci-59105",
+    "by": "Comune di Gorizia",
+    "date": "",
+    "origin": "La scheda comunale registra Vittorio Brancati sindaco dal 10 giugno 2002 al 30 maggio 2007.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-296627d26d3fe8": {
+    "title": "A Gorizia cade l’ultima cortina di ferro",
+    "url": "https://www.corriere.it/Primo_Piano/Cronache/2004/02_Febbraio/12/gorizia.shtml",
+    "by": "Corriere della Sera",
+    "date": "12 febbraio 2004",
+    "origin": "Cronaca pubblicata il giorno dell’evento: documenta l’inizio simbolico della rimozione della rete da parte dei sindaci Vittorio Brancati e Mirko Brulc.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6edd30bc10eca7": {
+    "title": "Council Decision 2007/801/EC of 6 December 2007",
+    "url": "https://eur-lex.europa.eu/eli/dec/2007/801/oj/eng",
+    "by": "Council of the European Union · Official Journal of the European Union",
+    "date": "21 December 2007",
+    "origin": "L’articolo 1 stabilisce dal 21 dicembre 2007 l’applicazione delle disposizioni Schengen indicate nell’atto fra la Slovenia e gli altri Stati membri interessati.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-3c4d64e682fad7": {
+    "title": "Nova Gorica – Gorizia, inaugurata dai Presidenti Mattarella e Pirc Musar la Prima Capitale europea della cultura transfrontaliera",
+    "url": "https://www.quirinale.it/it/notizie/nova-gorica-gorizia-inaugurata-presidenti-mattarella-pirc-musar-prima-capitale-europea-cultura-transfrontaliera",
+    "by": "Presidenza della Repubblica",
+    "date": "8 febbraio 2025",
+    "origin": "Il resoconto ufficiale documenta l’inaugurazione di GO! 2025 da parte di Mattarella e Pirc Musar in piazza Transalpina, tra Gorizia e Nova Gorica.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-51c71dcedaf647": {
+    "title": "Linea urbana internazionale Gorizia – Nova Gorica",
+    "url": "https://www.aptgorizia.it/linea-urbana-internazionale-gorizia-nova-gorica/",
+    "by": "APT Gorizia",
+    "date": "dal 1º aprile 2026",
+    "origin": "La pagina del gestore descrive il servizio urbano transfrontaliero e la data d’avvio, 1º aprile 2026; il collegamento passa per Gorizia Centrale, il piazzale della Transalpina e il centro di Nova Gorica.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1f78fedca3efec": {
+    "title": "La Ferrovia Transalpina: in viaggio tra mito, storia e cultura",
+    "url": "https://www.kadmos.info/kadmos_info/la-transalpina-una-ferrovia-ricca-di-fascino/",
+    "by": "Alessandro Puhali · Kadmos Info",
+    "date": "10 luglio 2021 · Anno I, n. 1 (21 settembre 2021)",
+    "origin": "Il contributo di Alessandro Puhali presenta storia, tracciato, paesaggi e valore culturale della Transalpina. La pagina riporta 10 luglio 2021 e indica Anno I, numero 1, datato 21 settembre 2021.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-270977588ebfb7": {
+    "title": "Negativo F_151466 · Stazione Transalpina in Jugoslavia",
+    "url": "https://catalogazione-patrimonioculturale.regione.fvg.it/samira/api/print/card/745715/?profile=STAMPA_PDF_PORTALE#page=2",
+    "by": "Gaetano Lazzaro · Fototeca dei Musei Provinciali di Gorizia / ERPAC FVG",
+    "date": "Gorizia, 1947 · scheda F_151466",
+    "origin": "Scheda catalografica integrale, PDF p. 2, campo «Soggetto/Identificazione»: persone classificate come «Finanzieri - Finanza». Il registro web conferma autore Gaetano Lazzaro, Gorizia, 1947, negativo, stazione e confine provvisorio Italia–Jugoslavia; la scheda non dà nomi individuali.",
+    "link": "Apri la fonte"
+  },
   "ricerca-e4264e13c16fc3": {
     "title": "Spezialortsrepertorium für das Österreichisch-Illyrische Küstenland, S. VI",
     "url": "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=8",
@@ -7266,7 +7457,7 @@ const researchDocuments = [
     "url": "https://archiviodistatogorizia.cultura.gov.it/wp-content/uploads/2023/08/Tabella-di-corrispondenza-delle-localita.pdf",
     "by": "Archivio di Stato di Gorizia",
     "date": "",
-    "origin": "La tabella di corrispondenza riporta Nuova Gorizia e Nova Gorica per la città costruita sul lato jugoslavo.",
+    "origin": "La tabella di corrispondenza riporta «Nuova Gorizia» e «Nova Gorica» per la città costruita sul lato jugoslavo.",
     "link": "Apri la fonte"
   },
   "ricerca-732f2b0c481cc8": {
@@ -8247,7 +8438,7 @@ const researchDocuments = [
     "otherPlaceIds": [],
     "eraId": "grandeGuerra",
     "years": "Prima guerra mondiale (date non precisate)",
-    "place": "Gorizia / Gorica e Nova Gorica",
+    "place": "Gorizia e Nova Gorica",
     "headline": "Rosalia Devetak Juren · famiglia, scuola e una perdita a Bruck",
     "teaser": "Originaria della località bilingue Poljane / Marcottini, Rosalia è ricordata come profuga a Bruck an der Leitha e in Stiria. La sua breve testimonianza conserva uno scorcio della vita familiare in esilio.",
     "sections": [
@@ -8283,7 +8474,7 @@ const researchDocuments = [
     "otherPlaceIds": [],
     "eraId": "grandeGuerra",
     "years": "1917–primavera 1919",
-    "place": "Gorizia / Gorica e Nova Gorica",
+    "place": "Gorizia e Nova Gorica",
     "headline": "Clelia Resen Cassanego · l’infanzia fra Lucca e Gorizia",
     "teaser": "Nata a Gorizia nel 1909, Clelia fu profuga in Italia con la famiglia, prima a Lucca e poi, per alcuni familiari, a Casale Monferrato. La sua testimonianza segue anche il rientro a Gorizia nella primavera 1919.",
     "sections": [
@@ -8319,9 +8510,9 @@ const researchDocuments = [
     "otherPlaceIds": [],
     "eraId": "frontiera",
     "years": "1907–1993 · Nova Gorica, 1947–1950",
-    "place": "Gorizia / Gorica e Nova Gorica",
+    "place": "Gorizia e Nova Gorica",
     "headline": "Il progettista di una città nuova",
-    "teaser": "Architetto e urbanista sloveno, Ravnikar elaborò il piano di Nuova Gorizia dopo la divisione di Gorizia. I suoi disegni del 1948–1950 definivano l’ossatura della città, ma non tutto ciò che aveva previsto fu realizzato.",
+    "teaser": "Architetto e urbanista sloveno, Ravnikar elaborò il piano di Nova Gorica dopo la divisione di Gorizia. I suoi disegni del 1948–1950 definivano l’ossatura della città, ma non tutto ciò che aveva previsto fu realizzato.",
     "sections": [
       {
         "title": "Dalla formazione al cantiere",
@@ -8343,7 +8534,7 @@ const researchDocuments = [
     "publishedOn": "2026-12-01",
     "record": {
       "title": "Progetto e costruito non coincidono",
-      "body": "La scheda distingue il programma urbanistico da ciò che fu realizzato: l’Archivio digitale di Nuova Gorizia segnala che soltanto undici edifici seguirono il piano originale. L’Archivio di Stato conserva inoltre disegni esecutivi del blocco datati maggio 1948, una prova materiale della fase di progettazione.",
+      "body": "La scheda distingue il programma urbanistico da ciò che fu realizzato: l’Archivio digitale di Nova Gorica segnala che soltanto undici edifici seguirono il piano originale. L’Archivio di Stato conserva inoltre disegni esecutivi del blocco datati maggio 1948, una prova materiale della fase di progettazione.",
       "refs": [
         "ricerca-2a1d51b25ed869"
       ]
@@ -8355,7 +8546,7 @@ const researchDocuments = [
     "otherPlaceIds": [],
     "eraId": "frontiera",
     "years": "1942–1997 · incontro di famiglia nel 1950",
-    "place": "Gorizia / Gorica e Nova Gorica",
+    "place": "Gorizia e Nova Gorica",
     "headline": "Un bambino alla frontiera di Casa Rossa",
     "teaser": "Sociologo, organizzatore culturale e senatore, Darko Bratina lasciò un ricordo in prima persona della «domenica delle scope». Aveva otto anni quando, il 13 agosto 1950, aspettò con la famiglia di incontrare parenti separati dalla nuova frontiera.",
     "sections": [
@@ -8380,7 +8571,7 @@ const researchDocuments = [
     "publishedOn": "2026-12-01",
     "record": {
       "title": "Una memoria retrospettiva, non un verbale",
-      "body": "Il facsimile del Primorski dnevnik documenta una versione firmata da Bratina e pubblicata postuma il 14 agosto 2005. L’archivio di Isonzo–Soča registra la testimonianza nel n. 13 (1994) e una nuova edizione nel n. 56 (2004); il PDF d’archivio è un indice e non rende leggibili integralmente quei fascicoli. La data di composizione non è indicata. La scheda usa il ricordo per documentare il punto di vista di un bambino e della sua famiglia, non come resoconto completo di tutti i partecipanti. L’Archivio digitale di Nuova Gorizia offre separatamente una ricostruzione storica e le fonti.",
+      "body": "Il facsimile del Primorski dnevnik documenta una versione firmata da Bratina e pubblicata postuma il 14 agosto 2005. L’archivio di Isonzo–Soča registra la testimonianza nel n. 13 (1994) e una nuova edizione nel n. 56 (2004); il PDF d’archivio è un indice e non rende leggibili integralmente quei fascicoli. La data di composizione non è indicata. La scheda usa il ricordo per documentare il punto di vista di un bambino e della sua famiglia, non come resoconto completo di tutti i partecipanti. L’Archivio digitale di Nova Gorica offre separatamente una ricostruzione storica e le fonti.",
       "refs": [
         "ricerca-7d5d3c7e9057af"
       ]
@@ -8466,13 +8657,13 @@ const researchDocuments = [
     "otherPlaceIds": [],
     "eraId": "frontiera",
     "years": "Nata nel 1948 · ginnasio 1962–1967",
-    "place": "Gorizia / Gorica e Nova Gorica",
-    "headline": "Dal ginnasio di Nuova Gorizia alle lezioni di sloveno oltre confine",
-    "teaser": "Da ragazza Marija Mercina prendeva il treno da Aidussina per andare a scuola a Nuova Gorizia. Anni dopo passò il confine come insegnante. Dal 1989 tenne corsi di sloveno per italiani a Gorizia e nella Slavia veneta.",
+    "place": "Gorizia e Nova Gorica",
+    "headline": "Dal ginnasio di Nova Gorica alle lezioni di sloveno oltre confine",
+    "teaser": "Da ragazza Marija Mercina prendeva il treno da Aidussina per andare a scuola a Nova Gorica. Anni dopo passò il confine come insegnante. Dal 1989 tenne corsi di sloveno per italiani a Gorizia e nella Slavia veneta.",
     "sections": [
       {
-        "title": "Una formazione fra Aidussina e Nuova Gorizia",
-        "text": "La voce biografica curata da Zoltan Jan colloca la nascita di Mercina a Postumia il 31 dicembre 1948 e la famiglia ad Aidussina; registra il ginnasio di Nuova Gorizia dal 1962 al 1967 e la laurea in sloveno e letteratura comparata a Lubiana nel 1974. La memoria pubblicata su Kamra aggiunge dettagli in prima persona sul viaggio in treno da Aidussina e sul paesaggio intorno alla scuola.",
+        "title": "Una formazione fra Aidussina e Nova Gorica",
+        "text": "La voce biografica curata da Zoltan Jan colloca la nascita di Mercina a Postumia il 31 dicembre 1948 e la famiglia ad Aidussina; registra il ginnasio di Nova Gorica dal 1962 al 1967 e la laurea in sloveno e letteratura comparata a Lubiana nel 1974. La memoria pubblicata su Kamra aggiunge dettagli in prima persona sul viaggio in treno da Aidussina e sul paesaggio intorno alla scuola.",
         "refs": [
           "ricerca-73d861322478be",
           "ricerca-7ffda907d22227"
@@ -8480,7 +8671,7 @@ const researchDocuments = [
       },
       {
         "title": "Insegnare e scrivere",
-        "text": "Le fonti successive descrivono una carriera distinta dagli anni del ginnasio: Mercina lavorò dapprima alla Biblioteca Lavričeva di Aidussina, poi insegnò sloveno nelle scuole secondarie di Idria e Nuova Gorizia e agli adulti come lingua seconda o straniera, anche in Italia. Nel 2014 l’Università di Nuova Gorizia pubblicò un’intervista con lei in un volume sulle scrittrici della regione; un profilo-intervista di Brane Maselj per Delo, del 1º ottobre 2024, conferma il suo lavoro di insegnante e scrittrice.",
+        "text": "Le fonti successive descrivono una carriera distinta dagli anni del ginnasio: Mercina lavorò dapprima alla Biblioteca Lavričeva di Aidussina, poi insegnò sloveno nelle scuole secondarie di Idria e Nova Gorica e agli adulti come lingua seconda o straniera, anche in Italia. Nel 2014 l’Università di Nova Gorica pubblicò un’intervista con lei in un volume sulle scrittrici della regione; un profilo-intervista di Brane Maselj per Delo, del 1º ottobre 2024, conferma il suo lavoro di insegnante e scrittrice.",
         "refs": [
           "ricerca-73d861322478be",
           "ricerca-a5bbea82769b34",
@@ -8507,7 +8698,7 @@ const researchDocuments = [
     "plateId": "studio-abitare-marija-mercina-scuola-e-confine",
     "shareImage": {
       "src": "assets/marija-mercina-ginnasio-share.jpg",
-      "alt": "Facciata del ginnasio di Nuova Gorizia, con file di finestre; il catalogo data la fotografia al decennio 1960–1969."
+      "alt": "Facciata del ginnasio di Nova Gorica, con file di finestre; il catalogo data la fotografia al decennio 1960–1969."
     }
   },
   "ave-maria-bavcevich-vodopia": {
@@ -10720,9 +10911,9 @@ const researchDocuments = [
     "width": 1000,
     "height": 661,
     "url": "https://www.kamra.si/mm-elementi/novogoriska-gimnazija-v-sestdesetih-letih/",
-    "title": "Il ginnasio di Nuova Gorizia negli anni Sessanta",
-    "alt": "Facciata del ginnasio di Nuova Gorizia, con file di finestre; il catalogo data la fotografia al decennio 1960–1969.",
-    "caption": "Il ginnasio di Nuova Gorizia negli anni Sessanta. L’archivio dello Šolski center Nova Gorica conserva la fotografia. Il catalogo Kamra indica il decennio e lascia aperti l’anno preciso e il nome del fotografo. CC BY-NC.",
+    "title": "Il ginnasio di Nova Gorica negli anni Sessanta",
+    "alt": "Facciata del ginnasio di Nova Gorica, con file di finestre; il catalogo data la fotografia al decennio 1960–1969.",
+    "caption": "Il ginnasio di Nova Gorica negli anni Sessanta. L’archivio dello Šolski center Nova Gorica conserva la fotografia. Il catalogo Kamra indica il decennio e lascia aperti l’anno preciso e il nome del fotografo. CC BY-NC.",
     "credit": "Fotografo non indicato; fonte e titolare dei diritti: archivio e Šolski center Nova Gorica",
     "sourceId": "ricerca-808dc06dec005b",
     "nativeZoom": true,
@@ -12214,7 +12405,7 @@ const researchDocuments = [
     "sortDate": "1950",
     "row": [
       "Inizio del 1950",
-      "Le prime famiglie nei nuovi isolati di Nuova Gorizia",
+      "Le prime famiglie nei nuovi isolati di Nova Gorica",
       "Nel primo edificio, ancora incompleto, aprono la posta, alcuni negozi e un asilo. I ricordi dei residenti aiutano a situare appartamenti e servizi nel cantiere della nuova città.",
       "frontiera",
       "ricerca-e3436194aab78f",
@@ -12232,7 +12423,7 @@ const researchDocuments = [
     "row": [
       "Primavera 1963",
       "Le ciliegie nell’intervallo di Marija Mercina",
-      "Marija Mercina ricorda i frutteti fra il ginnasio di Nuova Gorizia e Salcano. Per raggiungerli durante l’intervallo bisognava passare davanti al bidello che sorvegliava l’uscita.",
+      "Marija Mercina ricorda i frutteti fra il ginnasio di Nova Gorica e Salcano. Per raggiungerli durante l’intervallo bisognava passare davanti al bidello che sorvegliava l’uscita.",
       "frontiera",
       "ricerca-7ffda907d22227",
       {
@@ -12300,7 +12491,7 @@ const researchDocuments = [
     "row": [
       "21 maggio 2003",
       "Gli studenti ricevono il libro su Ljubka Šorli",
-      "Nel municipio di Nuova Gorizia i 65 premiati della competizione Cankar ricevono Pogovori srca. Interviene la curatrice Marija Mercina.",
+      "Nel municipio di Nova Gorica i 65 premiati della competizione Cankar ricevono Pogovori srca. Interviene la curatrice Marija Mercina.",
       "frontiera",
       "ricerca-e321c5f55e1fdf",
       {

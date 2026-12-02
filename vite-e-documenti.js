@@ -1,6 +1,11 @@
 "use strict";
 
 const furtherSources = {
+  "bronzin-arena-1955": {
+    title:"L’Arena di Pola · 27 aprile 1955, p. 2",by:"L’Arena di Pola · archivio dell’Università di Pola",
+    date:"27 aprile 1955",origin:"Pagina 2, fotografia nella metà destra. La didascalia identifica Bruno Bronzin accanto al proprio chiosco al mercato centrale di Firenze.",
+    url:"https://ino.unipu.hr/data/arena/1955/0427.pdf#page=2",link:"Apri la fotografia a pagina 2"
+  },
   "bronzin-libro-scuola": {
     title:"In tempo di pace. Il progetto nato a Scandicci",by:"Beatrice Raveggi e Daniela Velli",date:"La nave dei sogni, Treviso, 2023",
     origin:"Le autrici raccontano come nacque il libro a partire dall’incontro scolastico del 2022. Nella sezione «La testimonianza» pubblicano il racconto di Claudio e le didascalie dell’album di famiglia.",
@@ -468,6 +473,11 @@ Object.assign(people, {
           "bronzin-destinazione",
           "bronzin-voce"
         ]
+      },
+      {
+        "title": "Bruno Bronzin al mercato centrale di Firenze",
+        "text": "Il 27 aprile 1955 L’Arena di Pola pubblicò una fotografia di Bruno, padre di Claudio. La didascalia lo identifica come profugo da Pola e lo colloca accanto al suo chiosco di pizzicheria al mercato centrale di Firenze. Il giornale nomina anche due macellai polesani che lavoravano nello stesso mercato. Accostata all’album conservato da Claudio, quella pagina fa ritrovare a Firenze un piccolo pezzo della vita commerciale di Pola.",
+        "refs": ["bronzin-arena-1955", "bronzin-varutti"]
       },
       {
         "title": "Dalla voce in Consiglio al racconto scritto",

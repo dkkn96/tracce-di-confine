@@ -85,7 +85,8 @@ function scenePage(key) {
     main.innerHTML = `<div class="wrap inner-page">${breadcrumb(key)}
       <div class="archive-opening"><div class="scene-head"><p class="micro section-key"><span>${path.person}</span><i></i>${path.subject}</p>
         <h1 tabindex="-1">${path.headline}</h1><p class="lead">${path.intro}</p><p class="scene-context">${path.background}</p>
-        <a class="button primary" href="#${key}/${path.docs[0].id}">${path.start}</a></div>
+        <a class="button primary" href="#${key}/${path.docs[0].id}">${path.start}</a>
+        ${path.studyGuide ? `<p><a class="text-action" href="${escapeText(path.studyGuide.href)}">${escapeText(path.studyGuide.label)} ${icon("right")}</a></p>` : ""}</div>
         <div class="opening-image">${plateFigure(path.coverPlate)}</div></div>
       <section class="archive-stages" aria-labelledby="archive-stages-title"><h2 id="archive-stages-title">Documenti del dossier</h2>
         <ol class="source-list">${sourceRows(key)}</ol>
@@ -669,7 +670,7 @@ function route() {
     if (event) target = "evento-" + event[6];
   } else if (!path) {
     homePage(undefined,undefined,raw === "vite");
-    title = "Storie dal confine orientale";
+    title = "Vite sul confine orientale";
     target = "home-title";
   } else if (section === "quaderno") {
     const period = path.atlas.split("/")[1];

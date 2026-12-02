@@ -394,7 +394,7 @@ Object.assign(people, {
   },
   "gabrijel-fiser": {
     "name": "Gabrijel Fišer",
-    "place": "Gorizia / Gorica e Nova Gorica",
+    "place": "Gorizia e Nova Gorica",
     "placeId": "gorizia",
     "eraId": "frontiera",
     "years": "2020",

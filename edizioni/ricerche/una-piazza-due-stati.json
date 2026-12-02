@@ -1,0 +1,725 @@
+{
+  "id": "una-piazza-due-stati",
+  "title": {
+    "it": "Una piazza, due Stati",
+    "en": "One Square, Two States",
+    "sl": "En trg, dve državi"
+  },
+  "intro": {
+    "it": "Una strada porta dal centro di Gorizia alla stazione, oggi in territorio di Nova Gorica. Per decenni il confine ha diviso il piazzale. Quando i sindaci aprirono un varco nella rete, iniziò un nuovo modo di attraversare lo stesso spazio.",
+    "en": "A road leads from central Gorizia to a station now in Nova Gorica. For decades, the border divided the square. When the mayors opened a gap in the fence, a new way of crossing the same space began.",
+    "sl": "Cesta vodi iz središča Gorice do postaje, ki je danes na ozemlju Nove Gorice. Meja je desetletja delila trg. Ko sta župana odprla prehod v ograji, se je začel nov način prehajanja istega prostora."
+  },
+  "image": {
+    "src": "assets/gorizia-stazione.jpg",
+    "width": 640,
+    "height": 400,
+    "title": {
+      "it": "Gorica: železniška postaja, cartolina del 1910",
+      "en": "Gorica: railway station, 1910 postcard",
+      "sl": "Gorica: železniška postaja, razglednica iz leta 1910"
+    },
+    "alt": {
+      "it": "Cartolina della stazione della Transalpina vista da ovest. In alto si legge «Görz. — Staatsbahnhof».",
+      "en": "Postcard view of the Transalpina station from the west. The printed title reads “Görz. — Staatsbahnhof”.",
+      "sl": "Razglednica postaje Transalpina, posneta z zahodne strani. Zgoraj je napis »Görz. — Staatsbahnhof«."
+    },
+    "credit": {
+      "it": "Editore: Anton Pertot. Goriška knjižnica Franceta Bevka, KAMRA; licenza CC BY-NC.",
+      "en": "Publisher: Anton Pertot. Goriška knjižnica Franceta Bevka, KAMRA; CC BY-NC licence.",
+      "sl": "Izdajatelj: Anton Pertot. Goriška knjižnica Franceta Bevka, KAMRA; licenca CC BY-NC."
+    },
+    "url": "https://www.kamra.si/mm-elementi/gorica-zelezniska-postaja/",
+    "license": "CC BY-NC",
+    "licenseUrl": "https://www.kamra.si/pogoji-uporabe/"
+  },
+  "chapters": [
+    {
+      "id": "accesso-alla-stazione",
+      "years": "1906–1910",
+      "placeId": "gorizia",
+      "title": {
+        "it": "Una stazione aveva bisogno di una strada",
+        "en": "A station needed a road into town",
+        "sl": "Postaja je potrebovala cesto do mesta"
+      },
+      "paragraphs": [
+        {
+          "it": "Immagina di lasciare il centro di Gorizia e seguire via G. Caprin verso il grande edificio ferroviario. La Transalpina fu inaugurata il 19 luglio 1906 alla presenza dell’arciduca ed erede al trono Francesco Ferdinando. Allora si chiamava Gorizia Nord o Gorizia Montesanto. Oggi è la stazione di Nova Gorica. Gorizia aveva anche una stazione Meridionale, aperta il 3 ottobre 1860 e servita da un’altra linea ferroviaria.",
+          "en": "Imagine leaving central Gorizia along Via G. Caprin towards the large railway building. The Transalpine Railway opened on 19 July 1906 in the presence of Archduke and heir to the throne Franz Ferdinand. Then it was called Gorizia Nord or Gorizia Montesanto. Today it is Nova Gorica railway station. Gorizia also had a Southern Station, opened on 3 October 1860 and served by a different railway line.",
+          "sl": "Predstavljaj si, da iz središča Gorice po Via G. Caprin hodiš proti veliki železniški stavbi. Transalpinsko železnico so slovesno odprli 19. julija 1906 v navzočnosti nadvojvode in prestolonaslednika Franca Ferdinanda. Tedaj se je imenovala Gorizia Nord ali Gorizia Montesanto. Danes je to železniška postaja Nova Gorica. Gorica je imela tudi Južno postajo, odprto 3. oktobra 1860, do katere je vodila druga železniška proga."
+        },
+        {
+          "it": "Il progetto conservato nell’Archivio storico del Comune porta la data del 24 agosto 1907 e disegna la strada d’accesso alla stazione, l’attuale via G. Caprin. Lungo questa via si cammina dal centro verso il piazzale. La strategia comunale 2021–2027 chiama «Tridente di Max Fabiani» via Caprin, via Foscolo e via Luzzatto/Paternolli, tre assi ridisegnati negli anni Venti che convergono sulla piazza. Sul bordo del piazzale, la relazione del GECT nomina oggi Kolodvorska pot sul lato sloveno e via Ugo Foscolo e via Caterina Percoto sul lato italiano. Dalla piazza le strade riportano nella trama urbana, mentre i binari proseguono lungo la linea ferroviaria.",
+          "en": "The plan kept in Gorizia’s Municipal Historical Archive is dated 24 August 1907 and lays out the station access road, today’s Via G. Caprin. Follow it from the town centre towards the square. The municipal strategy for 2021–2027 calls Via Caprin, Via Foscolo and Via Luzzatto/Paternolli the “Max Fabiani Trident”, three axes redesigned in the 1920s that converge on the square. At the square’s edge, the GECT report names today’s adjoining streets as Kolodvorska pot on the Slovenian side and Via Ugo Foscolo and Via Caterina Percoto on the Italian side. From the square, streets lead back into the urban fabric while the railway tracks continue along the line.",
+          "sl": "Načrt, shranjen v Zgodovinskem arhivu Občine Gorica, je datiran 24. avgusta 1907 in prikazuje dostopno cesto do postaje, današnjo Via G. Caprin. Po njej se od središča hodi proti trgu. Občinska strategija za obdobje 2021–2027 imenuje Via Caprin, Via Foscolo in Via Luzzatto/Paternolli »Trizob Maxa Fabianija«. To so tri osi, urbanistično preoblikovane v dvajsetih letih 20. stoletja, ki se stekajo k trgu. Ob robu trga poročilo GECT navaja današnje sosednje ulice, Kolodvorska pot na slovenski strani ter Via Ugo Foscolo in Via Caterina Percoto na italijanski strani. S trga se po ulicah vrneš v mestno tkivo, tiri pa nadaljujejo po železniški progi."
+        },
+        {
+          "it": "La cartolina in apertura porta al 1910 e guarda la stazione da ovest. Per la scena del ricevimento ufficiale a Francesco Ferdinando durante l’inaugurazione del 1906, apri la riproduzione a p. 46 dello studio di Kristjan Maver, Anton Jerkič – fotograf in založnik.",
+          "en": "The postcard at the start takes us to 1910, looking at the station from the west. To see the official reception for Franz Ferdinand at the 1906 opening, open the reproduction on p. 46 of Kristjan Maver’s study, Anton Jerkič – fotograf in založnik.",
+          "sl": "Razglednica v uvodu nas popelje v leto 1910, ko je bila postaja fotografirana z zahodne strani. Prizor uradnega sprejema Franca Ferdinanda ob otvoritvi leta 1906 si oglej na strani 46 v študiji Kristjana Mavra Anton Jerkič – fotograf in založnik."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.goriskimuzej.si/it/collezioni-permanenti/il-museo-sul-confine/collezione-museale-kolodvor",
+          "https://zac.si/wp-content/uploads/2022/06/IAW22_railways_WEB.pdf#page=18"
+        ],
+        [
+          "https://zac.si/wp-content/uploads/2022/06/IAW22_railways_WEB.pdf#page=18",
+          "https://comune.gorizia.it/media/files/md/031007/Strategia_sviluppo_urbano_integrato_sostenibile_Comune_di_Gorizia_2021-2027.pdf#page=39",
+          "https://euro-go.eu/documents/3051/10002.GECTGO.FTE.GEN.RR.01.pdf#page=7"
+        ],
+        [
+          "https://www.kamra.si/mm-elementi/gorica-zelezniska-postaja/",
+          "https://www.kfd.si/wp-content/uploads/2022/02/25__80__K__Kristjan_Maver__Anton-Jerkic-fotograf-in-zaloznik.pdf#page=46"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Collezione museale Kolodvor",
+          "url": "https://www.goriskimuzej.si/it/collezioni-permanenti/il-museo-sul-confine/collezione-museale-kolodvor",
+          "by": "Goriški muzej",
+          "detail": {
+            "it": "La scheda del museo data al 1906 la costruzione della stazione e registra la cerimonia del 19 luglio con la presenza dell’arciduca Francesco Ferdinando. Indica inoltre i nomi storici Gorizia Nord e Gorizia Montesanto.",
+            "en": "The museum dates the station building to 1906 and records the 19 July opening ceremony attended by Archduke Franz Ferdinand. It also gives the historic names Gorizia Nord and Gorizia Montesanto.",
+            "sl": "Muzej umešča gradnjo postaje v leto 1906 in navaja otvoritveno slovesnost 19. julija ob navzočnosti nadvojvode Franca Ferdinanda. Zapiše tudi nekdanji imeni Gorizia Nord in Gorizia Montesanto."
+          }
+        },
+        {
+          "title": "RAILWAYS — Let the Journey Begin!",
+          "url": "https://zac.si/wp-content/uploads/2022/06/IAW22_railways_WEB.pdf#page=18",
+          "by": "International Archives Week 2022 · Archivio di Stato di Gorizia",
+          "date": "2022",
+          "detail": {
+            "it": "A p. 18 riproduce il progetto urbanistico del 24 agosto 1907 per una strada d’accesso alla stazione (l’attuale via G. Caprin). La scheda rinvia all’Archivio storico del Comune di Gorizia, busta 1421, fascicolo 3076/I, doc. 7182/1; ricorda anche l’apertura della stazione Meridionale nel 1860.",
+            "en": "Page 18 reproduces the 24 August 1907 urban plan for an access road to the station (today's Via G. Caprin). Its archival reference is Gorizia Municipal Historical Archive, box 1421, file 3076/I, document 7182/1; it also records the Southern Station's opening in 1860.",
+            "sl": "Na strani 18 objavlja urbanistični načrt z dne 24. avgusta 1907 za dostopno cesto do postaje (današnja Via G. Caprin). Arhivska navedba je Zgodovinski arhiv Občine Gorica, škatla 1421, fascikel 3076/I, dokument 7182/1; zabeleženo je tudi odprtje Južne postaje leta 1860."
+          }
+        },
+        {
+          "title": "Relazione generale · Riqualificazione della piazza Transalpina / Trg Evrope",
+          "url": "https://euro-go.eu/documents/3051/10002.GECTGO.FTE.GEN.RR.01.pdf#page=7",
+          "by": "GECT GO",
+          "detail": {
+            "it": "La relazione di fattibilità del GECT GO, p. 5, descrive il piazzale diviso fra i comuni di Gorizia e Nova Gorica. Per gli accessi sul bordo indica Kolodvorska pot in Slovenia e via Ugo Foscolo e via Caterina Percoto in Italia. Sono strade urbane, mentre i binari appartengono alla linea Transalpina.",
+            "en": "The GECT GO feasibility report, p. 5, describes the square shared by the municipalities of Gorizia and Nova Gorica. It names Kolodvorska pot in Slovenia and Via Ugo Foscolo and Via Caterina Percoto in Italy as adjoining streets. The streets serve the urban square, while the tracks belong to the Transalpine line.",
+            "sl": "Študija izvedljivosti GECT GO na strani 5 opisuje trg, ki si ga delita občini Gorica in Nova Gorica. Ob robu navaja Kolodvorska pot v Sloveniji ter Via Ugo Foscolo in Via Caterina Percoto v Italiji. Ulice vodijo na mestni trg, tiri pa so del Transalpinske železnice."
+          }
+        },
+        {
+          "title": "Gorica: železniška postaja",
+          "url": "https://www.kamra.si/mm-elementi/gorica-zelezniska-postaja/",
+          "by": "Goriška knjižnica Franceta Bevka Nova Gorica · KAMRA",
+          "date": "1910 (data dello scatto)",
+          "detail": {
+            "it": "La cartolina è catalogata come scatto del 1910, vista da ovest; la scheda nomina l’editore Anton Pertot e la Goriška knjižnica come titolare dei diritti, con licenza CC BY-NC. Il fotografo non è indicato. È un’immagine diversa dalla scena dell’inaugurazione del 1906 riprodotta a p. 46 da Kristjan Maver.",
+            "en": "The postcard is catalogued as a 1910 photograph, viewed from the west. The record names publisher Anton Pertot and Goriška knjižnica as rights holder, with a CC BY-NC licence; it does not name a photographer. This is a different image from the 1906 opening scene reproduced on p. 46 by Kristjan Maver.",
+            "sl": "Razglednica je katalogizirana kot posnetek iz leta 1910, posnet z zahodne strani. Zapis navaja izdajatelja Antona Pertota in Goriško knjižnico kot imetnico pravic ter licenco CC BY-NC; fotografa ne imenuje. Gre za drugo podobo kot prizor otvoritve leta 1906, ki ga Kristjan Maver objavlja na strani 46."
+          }
+        },
+        {
+          "title": "Anton Jerkič – fotograf in založnik",
+          "url": "https://www.kfd.si/wp-content/uploads/2022/02/25__80__K__Kristjan_Maver__Anton-Jerkic-fotograf-in-zaloznik.pdf#page=46",
+          "by": "Kristjan Maver",
+          "date": "2022 · p. 46",
+          "detail": {
+            "it": "A p. 46 lo studio riproduce il ricevimento ufficiale per l’inaugurazione della Transalpina il 19 luglio 1906, alla presenza di Francesco Ferdinando. La licenza della singola immagine non è indicata e la pagina non identifica con certezza il fotografo.",
+            "en": "Page 46 reproduces the official reception for the Transalpine opening on 19 July 1906, attended by Franz Ferdinand. The licence for this individual image is not stated, and the page does not identify the photographer with certainty.",
+            "sl": "Na strani 46 je objavljen uradni sprejem ob otvoritvi Transalpinske železnice 19. julija 1906, ki se ga je udeležil Franc Ferdinand. Licenca za to posamezno podobo ni navedena, stran pa zanesljivo ne opredeli fotografa."
+          }
+        },
+        {
+          "title": "Strategia di sviluppo urbano integrato sostenibile del Comune di Gorizia 2021–2027",
+          "url": "https://comune.gorizia.it/media/files/md/031007/Strategia_sviluppo_urbano_integrato_sostenibile_Comune_di_Gorizia_2021-2027.pdf#page=39",
+          "by": "Comune di Gorizia",
+          "date": "2021–2027 · p. 39",
+          "detail": {
+            "it": "A p. 39 la strategia descrive la riqualificazione del piazzale e cita il Tridente di Max Fabiani. La nota 22 indica via Caprin, via Foscolo e via Luzzatto/Paternonli; il cognome toponimico è normalizzato qui come Paternolli.",
+            "en": "Page 39 describes the square’s renewal and names the Max Fabiani Trident. Note 22 lists Via Caprin, Via Foscolo and Via Luzzatto/Paternonli; the street name is normalized here as Paternolli.",
+            "sl": "Stran 39 opisuje prenovo trga in omenja Trizob Maxa Fabianija. Opomba 22 navaja Via Caprin, Via Foscolo in Via Luzzatto/Paternonli; ime ulice je tukaj zapisano v obliki Paternolli."
+          }
+        }
+      ],
+      "searchTerms": [
+        "via Caprin",
+        "Tridente di Max Fabiani",
+        "Francesco Ferdinando",
+        "Franz Ferdinand",
+        "Franc Ferdinand",
+        "Transalpina",
+        "Bohinjska proga",
+        "Trg Evrope",
+        "Europe Square"
+      ],
+      "facsimile": {
+        "src": "assets/transalpina-orientamento-it.svg",
+        "srcLanguages": {
+          "en": "assets/transalpina-orientamento-en.svg",
+          "sl": "assets/transalpina-orientamento-sl.svg"
+        },
+        "width": 320,
+        "height": 510,
+        "showInline": true,
+        "diagram": true,
+        "reproduction": "atlas-original",
+        "title": {
+          "it": "Orientarsi tra le vie, il confine e la stazione",
+          "en": "Find the streets, the border and the station",
+          "sl": "Kako so povezani ulice, meja in postaja"
+        },
+        "alt": {
+          "it": "A ovest del piazzale convergono via Caprin, via Foscolo e via Luzzatto/Paternolli. La stazione e i binari sono a est. La fascia tratteggiata indica il confine del 1947.",
+          "en": "Three streets converge on the western side of the square. The station and tracks are on its eastern side. A dashed band marks the 1947 border.",
+          "sl": "Na zahodni strani trga se stikajo tri ulice. Na vzhodni strani so postaja in železniški tiri. Črtkani pas označuje mejo iz leta 1947."
+        },
+        "caption": {
+          "it": "Schema originale di Tracce di confine, con il nord in alto. Le tre strade arrivano dal lato di Gorizia. La linea continua segna il confine odierno, quella tratteggiata il tracciato indicativo del 1947. Lo schema è fuori scala.",
+          "en": "Original diagram by Tracce di confine, with north at the top. The three streets approach from Gorizia. The solid line marks the present border and the dashed line the approximate position of the 1947 boundary. The diagram is not to scale.",
+          "sl": "Izvirna shema atlasa Tracce di confine s severom zgoraj. Tri ulice vodijo na trg iz Gorice. Polna črta kaže današnjo mejo, črtkana pa približen potek meje leta 1947. Shema ni v merilu."
+        },
+        "url": "https://comune.gorizia.it/media/files/md/031007/Strategia_sviluppo_urbano_integrato_sostenibile_Comune_di_Gorizia_2021-2027.pdf#page=39",
+        "sourceLabel": {
+          "it": "Le tre vie nel documento del Comune",
+          "en": "The three streets in the city plan",
+          "sl": "Tri ulice v občinskem dokumentu"
+        }
+      }
+    },
+    {
+      "id": "piazzale-1947",
+      "years": "1947–1954",
+      "placeId": "gorizia",
+      "title": {
+        "it": "Il confine attraversa il piazzale",
+        "en": "The border cuts across the square",
+        "sl": "Meja razdeli trg"
+      },
+      "paragraphs": [
+        {
+          "it": "Nel 1947 chi andava dal centro di Gorizia alla stazione attraversava una frontiera internazionale, perché il fabbricato ferroviario si trovava in Jugoslavia. L’articolo 3(vi) del Trattato di pace con l’Italia, in vigore dal 15 settembre, descrive il confine dal Sabotino verso Salcano. La linea attraversava l’Isonzo, lasciava Salcano alla Jugoslavia e proseguiva subito a ovest della ferrovia Canale d’Isonzo–Montespino.",
+          "en": "In 1947, anyone walking from central Gorizia to the station crossed an international border because the railway building stood in Yugoslavia. Article 3(vi) of the Treaty of Peace with Italy, in force from 15 September, describes the border running south from Mount Sabotino towards Salcano. It crossed the Isonzo, left Salcano in Yugoslavia and continued immediately west of the Canale d’Isonzo–Montespino railway.",
+          "sl": "Leta 1947 je vsak, ki je iz središča Gorice hodil proti postaji, prečkal državno mejo, saj je bilo železniško poslopje v Jugoslaviji. Člen 3(vi) Mirovne pogodbe z Italijo, ki je začela veljati 15. septembra, opiše mejo od Sabotina proti Salcanu. Črta je prečkala Sočo, Salcano pustila Jugoslaviji in se nadaljevala neposredno zahodno od železnice Canale d’Isonzo–Montespino."
+        },
+        {
+          "it": "Il titolo del negativo di G. Lazzaro F_151466 colloca la stazione «in Jugoslavia». La scheda completa identifica gli uomini ritratti come finanzieri. Il catalogo non indica il punto esatto da cui Lazzaro fotografò la scena.",
+          "en": "The title of G. Lazzaro’s negative F_151466 places the station “in Yugoslavia”. The full catalogue record identifies the men in the photograph as members of the Guardia di Finanza, or finanzieri. The catalogue does not give Lazzaro’s exact position when he took the photograph.",
+          "sl": "Naslov negativa G. Lazzara F_151466 postajo umešča »v Jugoslavijo«. Celotni kataložni zapis moške na fotografiji opredeli kot pripadnike italijanske finančne straže oziroma finanzieri. Katalog ne navede natančnega mesta, s katerega je Lazzaro fotografiral prizor."
+        },
+        {
+          "it": "Il filo spinato corse lungo la linea di confine fino al 1954, quando fu sostituito da un muretto basso sormontato da una rete metallica. Sul piazzale la recinzione restò più a lungo e venne rimossa nel 2004. Chi arrivava dal centro vedeva la rete interrompere il cammino verso la stazione.",
+          "en": "Barbed wire ran along the border line until 1954, when a low wall topped with wire mesh replaced it. The square’s fence stayed in place longer and came down in 2004. Anyone arriving from the town centre saw the barrier interrupt the walk to the station.",
+          "sl": "Ob meji je bodeča žica potekala do leta 1954, ko jo je nadomestil nizek zid z žično ograjo. Ograja na trgu je ostala dlje in so jo odstranili leta 2004. Kdor je prihajal iz mestnega središča, je na poti do postaje naletel na pregrado."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://treaties.un.org/doc/Publication/UNTS/Volume%2049/v49.pdf#page=134",
+          "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028028c6f9"
+        ],
+        [
+          "https://patrimonioculturale.regione.fvg.it/fotografia/?s_id=745715",
+          "https://catalogazione-patrimonioculturale.regione.fvg.it/samira/api/print/card/745715/?profile=STAMPA_PDF_PORTALE"
+        ],
+        [
+          "https://euro-go.eu/documents/3051/10002.GECTGO.FTE.GEN.RR.01.pdf#page=8"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Treaty of Peace with Italy",
+          "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%2049/v49.pdf#page=134",
+          "by": "United Nations Treaty Series · vol. 49 · no. 747",
+          "date": "1947",
+          "detail": {
+            "it": "L’articolo 3(vi), p. 130 della paginazione stampata (PDF p. 134), descrive il confine a sud del Sabotino, Salcano e la ferrovia Canale d’Isonzo–Montespino.",
+            "en": "Article 3(vi), printed p. 130 (PDF p. 134), describes the boundary south of Mount Sabotino, Salcano and the Canale d’Isonzo–Montespino railway.",
+            "sl": "Člen 3(vi), natisnjena stran 130 (stran 134 v PDF), opiše mejo južno od Sabotina, Salcana in železnice Canale d’Isonzo–Montespino."
+          }
+        },
+        {
+          "title": "Treaty of Peace with Italy · United Nations Treaty Collection",
+          "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028028c6f9",
+          "by": "United Nations Treaty Collection",
+          "detail": {
+            "it": "La scheda ufficiale riporta l’entrata in vigore del Trattato il 15 settembre 1947, in conformità all’articolo 90.",
+            "en": "The official record gives 15 September 1947 as the Treaty’s entry into force, in accordance with Article 90.",
+            "sl": "Uradni zapis navaja, da je pogodba začela veljati 15. septembra 1947, v skladu z 90. členom."
+          }
+        },
+        {
+          "title": "Stazione Transalpina in Jugoslavia",
+          "url": "https://patrimonioculturale.regione.fvg.it/fotografia/?s_id=745715",
+          "by": "Lazzaro Gaetano · Musei Provinciali di Gorizia, Fototeca",
+          "date": "1947 · negativo F_151466",
+          "detail": {
+            "it": "La scheda pubblica identifica il negativo, il titolo, il luogo e la data dello scatto: Gorizia, 1947; descrive il confine provvisorio Italia–Jugoslavia.",
+            "en": "The public record identifies the negative, title, place and date: Gorizia, 1947; it describes the provisional Italy–Yugoslavia border.",
+            "sl": "Javni zapis navaja negativ, naslov, kraj in datum posnetka: Gorica, 1947; opisuje začasno italijansko-jugoslovansko mejo."
+          }
+        },
+        {
+          "title": "Scheda catalografica integrale · F_151466 · Stazione Transalpina in Jugoslavia",
+          "url": "https://catalogazione-patrimonioculturale.regione.fvg.it/samira/api/print/card/745715/?profile=STAMPA_PDF_PORTALE",
+          "by": "Catalogazione del patrimonio culturale · Regione Autonoma Friuli Venezia Giulia",
+          "date": "1947 · negativo F_151466",
+          "detail": {
+            "it": "La scheda integrale, in PDF pubblico, identifica come finanzieri gli uomini presenti nel negativo. È la fonte per questa identificazione, non la sola scheda sintetica.",
+            "en": "The full public PDF record identifies the men in the negative as members of the Guardia di Finanza (finanzieri). This is the source for that identification, beyond the brief catalogue entry.",
+            "sl": "Celotni javni zapis PDF moške na negativu opredeli kot pripadnike italijanske finančne straže (finanzieri). Prav ta zapis potrjuje njihovo identifikacijo, ne le kratki kataložni vnos."
+          }
+        },
+        {
+          "title": "Relazione generale · Riqualificazione della piazza Transalpina / Trg Evrope",
+          "url": "https://euro-go.eu/documents/3051/10002.GECTGO.FTE.GEN.RR.01.pdf#page=8",
+          "by": "GECT GO",
+          "detail": {
+            "it": "La relazione di fattibilità per la riqualificazione della piazza, pp. 6–7, documenta il filo spinato fino al 1954, la recinzione successiva e l’abbattimento del 2004. È una relazione progettuale contemporanea che riassume la storia del sito.",
+            "en": "The square's feasibility report, pp. 6–7, documents barbed wire until 1954, the later fence and its removal in 2004. It is a contemporary planning report that summarises the site's history.",
+            "sl": "Študija izvedljivosti prenove trga na straneh 6–7 dokumentira bodečo žico do leta 1954, poznejšo ograjo in njeno odstranitev leta 2004. Gre za sodobno projektno poročilo, ki povzema zgodovino prostora."
+          }
+        }
+      ],
+      "facsimile": {
+        "src": "assets/confine-trattato.webp",
+        "width": 1203,
+        "height": 303,
+        "showInline": true,
+        "reproduction": "official-text",
+        "url": "https://www.gazzettaufficiale.it/eli/gu/1947/12/24/295/so/000/sg/pdf#page=43",
+        "title": {
+          "it": "La ferrovia nelle parole del trattato",
+          "en": "The railway in the text of the treaty",
+          "sl": "Železnica v besedilu mirovne pogodbe"
+        },
+        "alt": {
+          "it": "Articolo 3, punto vi. La frontiera attraversa l’Isonzo all’altezza di Salcano e prosegue subito a ovest della ferrovia.",
+          "en": "Article 3(vi) in Italian. The frontier crosses the Soča (Isonzo) at Solkan and runs immediately west of the railway.",
+          "sl": "Italijansko besedilo 3. člena, točka vi. Meja prečka Sočo pri Solkanu in poteka tik zahodno od železnice."
+        },
+        "caption": {
+          "it": "Trattato di pace con l’Italia, articolo 3, punto vi. Particolare del supplemento alla Gazzetta Ufficiale n. 295 del 24 dicembre 1947, p. 43. Riproduzione digitale gratuita, priva di carattere autentico.",
+          "en": "Treaty of Peace with Italy, Article 3(vi). Detail from the supplement to the Gazzetta Ufficiale, no. 295, 24 December 1947, p. 43. Free, non-authentic digital reproduction.",
+          "sl": "Mirovna pogodba z Italijo, 3. člen, točka vi. Izsek iz priloge italijanskega uradnega lista Gazzetta Ufficiale, št. 295, 24. decembra 1947, str. 43. Brezplačna digitalna reprodukcija brez veljave avtentičnega besedila."
+        },
+        "sourceLabel": {
+          "it": "Pagina intera della Gazzetta Ufficiale",
+          "en": "Full page in the Italian official gazette",
+          "sl": "Cela stran italijanskega uradnega lista"
+        }
+      }
+    },
+    {
+      "id": "la-prima-apertura",
+      "years": "2004–2007",
+      "placeId": "gorizia",
+      "title": {
+        "it": "Aprire un varco non basta",
+        "en": "Opening a gap was not the end",
+        "sl": "Odprtje prehoda še ni pomenilo konca meje"
+      },
+      "paragraphs": [
+        {
+          "it": "Il 12 febbraio 2004 alle 10.36 la rete tagliava ancora piazza Transalpina, con l’Italia da una parte e la Slovenia dall’altra. Vittorio Brancati, sindaco di Gorizia, e Mirko Brulc, sindaco di Nova Gorica, usarono una chiave da 17 per svitare il primo tratto davanti a circa 500 persone. Il varco si aprì e la folla attraversò la piazza. Nel pomeriggio fu rimossa l’intera recinzione e venne abbattuto il muretto.",
+          "en": "At 10.36 a.m. on 12 February 2004, a fence still cut across Piazza Transalpina, with Italy on one side and Slovenia on the other. Vittorio Brancati, mayor of Gorizia, and Mirko Brulc, mayor of Nova Gorica, used a 17 mm wrench to unbolt the first section before a crowd of about 500 people. The gap opened and people crossed the square. That afternoon the entire fence was removed and the low wall was demolished.",
+          "sl": "12. februarja 2004 ob 10.36 je ograja še vedno ločevala trg Transalpina, na eni strani je bila Italija, na drugi Slovenija. Vittorio Brancati, župan Gorice, in Mirko Brulc, župan Nove Gorice, sta s ključem št. 17 odvila prvi del ograje pred približno 500 ljudmi. Odprl se je prehod in množica je prečkala trg. Popoldne so odstranili celotno ograjo in porušili nizki zid."
+        },
+        {
+          "it": "Il Comune di Gorizia registra il mandato di Brancati dal 10 giugno 2002 al 30 maggio 2007. La piazza riaprì il 30 aprile 2004. Il giorno seguente la Slovenia entrò nell’Unione europea.",
+          "en": "Gorizia’s municipal record dates Brancati’s term from 10 June 2002 to 30 May 2007. The square reopened on 30 April 2004. Slovenia joined the European Union the following day.",
+          "sl": "Občina Gorica navaja, da je Brancati županoval od 10. junija 2002 do 30. maja 2007. Trg so znova odprli 30. aprila 2004. Naslednji dan je Slovenija vstopila v Evropsko unijo."
+        },
+        {
+          "it": "GoriziaEuropa colloca la rimozione definitiva delle barriere fisiche al 20 dicembre 2007. La decisione del Consiglio dell’Unione europea stabilì l’applicazione delle disposizioni Schengen dal 21 dicembre. La cronologia locale e la data giuridica differiscono di un giorno.",
+          "en": "GoriziaEuropa dates the final removal of physical barriers to 20 December 2007. The Council of the European Union set the application of Schengen provisions from 21 December. The local chronology and the legal date differ by one day.",
+          "sl": "GoriziaEuropa navaja, da so fizične ovire dokončno odstranili 20. decembra 2007. Sklep Sveta Evropske unije določa začetek uporabe schengenskih določb 21. decembra. Lokalna kronologija in pravni datum se razlikujeta za en dan."
+        },
+        {
+          "it": "Nel numero di GoriziaEuropa del maggio 2024, Rudi Pavšič e Marzio Lamberti intervistano Brancati e Brulc. Alle pp. 19–20 i due ex sindaci raccontano a posteriori l’apertura del confine.",
+          "en": "In the May 2024 issue of GoriziaEuropa, Rudi Pavšič and Marzio Lamberti interview Brancati and Brulc. On pp. 19–20, the two former mayors look back on the border opening.",
+          "sl": "V majski številki GoriziaEuropa iz leta 2024 Rudi Pavšič in Marzio Lamberti intervjuvata Brancatija in Brulca. Na straneh 19–20 nekdanja župana za nazaj opisujeta odprtje meje."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.goriziaeuropa.it/wp-content/uploads/2024/05/goriziaeuropa_2024-3.pdf#page=19",
+          "https://www.corriere.it/Primo_Piano/Cronache/2004/02_Febbraio/12/gorizia.shtml"
+        ],
+        [
+          "https://www.comune.gorizia.it/it/amministrazione-trasparente-5819/altri-contenuti-5895/lamministrazione-5818/pinacoteca-dei-sindaci-59105",
+          "https://www.goriziaeuropa.it/wp-content/uploads/2024/05/goriziaeuropa_2024-3.pdf#page=19"
+        ],
+        [
+          "https://www.goriziaeuropa.it/wp-content/uploads/2024/05/goriziaeuropa_2024-3.pdf#page=19",
+          "https://eur-lex.europa.eu/eli/dec/2007/801/oj/eng"
+        ],
+        [
+          "https://www.goriziaeuropa.it/wp-content/uploads/2024/05/goriziaeuropa_2024-3.pdf#page=19"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Transalpina, 20 anni fa cadeva l’ultimo muro · A colloquio con i sindaci Vittorio Brancati e Mirko Brulc",
+          "url": "https://www.goriziaeuropa.it/wp-content/uploads/2024/05/goriziaeuropa_2024-3.pdf#page=19",
+          "by": "Rudi Pavšič e Marzio Lamberti · GoriziaEuropa",
+          "date": "maggio 2024 · pp. 19–20",
+          "detail": {
+            "it": "La cronologia a p. 19 riporta il 12 febbraio 2004, le 10.36, l’apertura della piazza del 30 aprile e il 20 dicembre 2007. A pp. 19–20 segue il testo delle interviste curate da Rudi Pavšič e Marzio Lamberti a Vittorio Brancati e Mirko Brulc. È un resoconto retrospettivo, non una registrazione o un verbale contemporaneo.",
+            "en": "The chronology on p. 19 gives 12 February 2004, 10:36, the square's reopening on 30 April and 20 December 2007. The written interviews conducted by Rudi Pavšič and Marzio Lamberti with Vittorio Brancati and Mirko Brulc follow on pp. 19–20. This is a retrospective account, not a recording or contemporaneous set of minutes.",
+            "sl": "Kronologija na strani 19 navaja 12. februar 2004, uro 10.36, ponovno odprtje trga 30. aprila in 20. december 2007. Na straneh 19–20 sledijo zapisani intervjuji Rudija Pavšiča in Marzia Lambertija z Vittoriem Brancatijem in Mirkom Brulcem. Gre za retrospektivni zapis, ne posnetek ali sočasni zapisnik."
+          }
+        },
+        {
+          "title": "Pinacoteca dei sindaci",
+          "url": "https://www.comune.gorizia.it/it/amministrazione-trasparente-5819/altri-contenuti-5895/lamministrazione-5818/pinacoteca-dei-sindaci-59105",
+          "by": "Comune di Gorizia",
+          "detail": {
+            "it": "La scheda comunale registra Vittorio Brancati sindaco dal 10 giugno 2002 al 30 maggio 2007.",
+            "en": "The municipal record lists Vittorio Brancati as mayor from 10 June 2002 to 30 May 2007.",
+            "sl": "Občinski zapis navaja, da je bil Vittorio Brancati župan od 10. junija 2002 do 30. maja 2007."
+          }
+        },
+        {
+          "title": "A Gorizia cade l’ultima cortina di ferro",
+          "url": "https://www.corriere.it/Primo_Piano/Cronache/2004/02_Febbraio/12/gorizia.shtml",
+          "by": "Corriere della Sera",
+          "date": "12 febbraio 2004",
+          "detail": {
+            "it": "Cronaca pubblicata il giorno dell’evento: documenta l’inizio simbolico della rimozione della rete da parte dei sindaci Vittorio Brancati e Mirko Brulc.",
+            "en": "A report published on the day of the event documents the mayors Vittorio Brancati and Mirko Brulc beginning the symbolic removal of the fence.",
+            "sl": "Poročilo, objavljeno na dan dogodka, dokumentira simbolični začetek odstranjevanja ograje, pri katerem sta sodelovala župana Vittorio Brancati in Mirko Brulc."
+          }
+        },
+        {
+          "title": "Council Decision 2007/801/EC of 6 December 2007",
+          "url": "https://eur-lex.europa.eu/eli/dec/2007/801/oj/eng",
+          "by": "Council of the European Union · Official Journal of the European Union",
+          "date": "21 December 2007",
+          "detail": {
+            "it": "L’articolo 1 stabilisce dal 21 dicembre 2007 l’applicazione delle disposizioni Schengen indicate nell’atto fra la Slovenia e gli altri Stati membri interessati.",
+            "en": "Article 1 makes the Schengen provisions specified in the decision applicable between Slovenia and the other concerned Member States from 21 December 2007.",
+            "sl": "1. člen določa uporabo v sklepu navedenih schengenskih določb med Slovenijo in drugimi zadevnimi državami članicami od 21. decembra 2007."
+          }
+        }
+      ],
+      "searchTerms": [
+        "Vittorio Brancati",
+        "Mirko Brulc",
+        "Marzio Lamberti",
+        "Rudi Pavšič",
+        "12 febbraio 2004",
+        "12. februar 2004"
+      ],
+      "facsimile": {
+        "src": "assets/gorizia-piazzale-2010.webp",
+        "width": 1250,
+        "height": 938,
+        "url": "https://commons.wikimedia.org/wiki/File:Nova_Gorica-train_station-from_NW_corner_of_Piazza_Transalpina.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "showInline": true,
+        "alt": {
+          "it": "La stazione di Nova Gorica affacciata sul piazzale della Transalpina nell’ottobre 2010.",
+          "en": "Nova Gorica railway station seen from Europe Square in October 2010.",
+          "sl": "Novogoriška železniška postaja s Trga Evrope oktobra 2010."
+        },
+        "title": {
+          "it": "Il piazzale dopo la rimozione della rete",
+          "en": "The square after the fence came down",
+          "sl": "Trg po odstranitvi ograje"
+        },
+        "caption": {
+          "it": "Ajznponar fotografò la stazione dall’angolo nord-occidentale del piazzale il 16 ottobre 2010. Sulla facciata, sopra l’ingresso, si legge «Nova Gorica». Immagine ridimensionata.",
+          "en": "Ajznponar photographed the station from the north-west corner of the square on 16 October 2010. The sign above the entrance reads “Nova Gorica”. Image resized.",
+          "sl": "Ajznponar je 16. oktobra 2010 posnel postajo s severozahodnega vogala trga. Nad vhodom je napis »Nova Gorica«. Slika je pomanjšana."
+        },
+        "sourceLabel": {
+          "it": "Fotografia originale",
+          "en": "Original photograph",
+          "sl": "Izvirna fotografija"
+        }
+      }
+    },
+    {
+      "id": "aprire-la-rete",
+      "years": "2025–2026",
+      "placeId": "gorizia",
+      "title": {
+        "it": "Un piazzale entra in una rete di città",
+        "en": "A square joins a network of cities",
+        "sl": "Trg postane del mestne mreže"
+      },
+      "paragraphs": [
+        {
+          "it": "Il piazzale della Transalpina / Trg Evrope continua a fare da soglia fra due città. L’8 febbraio 2025 i Presidenti Sergio Mattarella e Nataša Pirc Musar inaugurarono qui GO! 2025, la prima Capitale europea della cultura transfrontaliera. Gorizia e Nova Gorica restano due comuni distinti, riuniti da un programma culturale comune.",
+          "en": "Transalpina Square / Trg Evrope remains a threshold between two cities. On 8 February 2025, Presidents Sergio Mattarella and Nataša Pirc Musar inaugurated GO! 2025 here, the first cross-border European Capital of Culture. Gorizia and Nova Gorica remain separate municipalities, joined by a shared cultural programme.",
+          "sl": "Trg Transalpina / Piazza della Transalpina ostaja prag med dvema mestoma. 8. februarja 2025 sta predsednik Sergio Mattarella in predsednica Nataša Pirc Musar tukaj otvorila GO! 2025, prvo čezmejno evropsko prestolnico kulture. Gorica in Nova Gorica ostajata ločeni občini, ki ju povezuje skupni kulturni program."
+        },
+        {
+          "it": "Dal 1º aprile 2026 una linea urbana transfrontaliera collega Gorizia Centrale, il centro di Gorizia, la stazione Transalpina e il centro di Nova Gorica. Chi arriva in treno può proseguire in autobus attraverso le due città e raggiungere il piazzale lungo un tragitto quotidiano.",
+          "en": "From 1 April 2026, a cross-border urban bus route links Gorizia Centrale, central Gorizia, the Transalpina station and central Nova Gorica. Travellers can continue by bus between the two cities and reach the square as part of an everyday journey.",
+          "sl": "Od 1. aprila 2026 mestna čezmejna avtobusna linija povezuje postajo Gorizia Centrale, središče Gorice, postajo Transalpina in središče Nove Gorice. Potniki lahko z avtobusom nadaljujejo pot med mestoma in se do trga pripeljejo v okviru vsakodnevne vožnje."
+        },
+        {
+          "it": "Per seguire la ferrovia oltre le due città, apri il contributo di Alessandro Puhali su Kadmos Info. Il suo racconto accompagna i binari dalla conca di Gorizia verso Trieste, il Carso e le Alpi Giulie.",
+          "en": "To follow the railway beyond the two cities, open Alessandro Puhali’s article on Kadmos Info. His account follows the tracks from the Gorizia basin towards Trieste, the Karst and the Julian Alps.",
+          "sl": "Železnico onkraj obeh mest predstavi prispevek Alessandra Puhalija na Kadmos Info. Spremlja progo od Goriške kotline čez Trst in Kras proti Julijskim Alpam."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nova Gorica – Gorizia, inaugurata dai Presidenti Mattarella e Pirc Musar la Prima Capitale europea della cultura transfrontaliera",
+          "url": "https://www.quirinale.it/it/notizie/nova-gorica-gorizia-inaugurata-presidenti-mattarella-pirc-musar-prima-capitale-europea-cultura-transfrontaliera",
+          "by": "Presidenza della Repubblica",
+          "date": "8 febbraio 2025",
+          "detail": {
+            "it": "Il resoconto ufficiale documenta l’inaugurazione di GO! 2025 da parte di Mattarella e Pirc Musar in piazza Transalpina, tra Gorizia e Nova Gorica.",
+            "en": "The official account records Mattarella and Pirc Musar inaugurating GO! 2025 in Transalpina Square, between Gorizia and Nova Gorica.",
+            "sl": "Uradno poročilo dokumentira otvoritev GO! 2025, ki sta jo izvedla Mattarella in Pirc Musar na trgu Transalpina med Gorico in Novo Gorico."
+          }
+        },
+        {
+          "title": "Linea urbana internazionale Gorizia – Nova Gorica",
+          "url": "https://www.aptgorizia.it/linea-urbana-internazionale-gorizia-nova-gorica/",
+          "by": "APT Gorizia",
+          "date": "dal 1º aprile 2026",
+          "detail": {
+            "it": "La pagina del gestore descrive il servizio urbano transfrontaliero e la data d’avvio, 1º aprile 2026; il collegamento passa per Gorizia Centrale, il piazzale della Transalpina e il centro di Nova Gorica.",
+            "en": "The operator's page gives the cross-border urban service and its start date, 1 April 2026; the route links Gorizia Centrale, the Transalpina square and Nova Gorica centre.",
+            "sl": "Stran prevoznika opiše čezmejno mestno linijo in datum začetka, 1. april 2026; povezuje postajo Gorizia Centrale, trg Transalpina in središče Nove Gorice."
+          }
+        },
+        {
+          "title": "La Ferrovia Transalpina: in viaggio tra mito, storia e cultura",
+          "url": "https://www.kadmos.info/kadmos_info/la-transalpina-una-ferrovia-ricca-di-fascino/",
+          "by": "Alessandro Puhali · Kadmos Info",
+          "date": "10 luglio 2021 · Anno I, n. 1 (21 settembre 2021)",
+          "detail": {
+            "it": "Il contributo di Alessandro Puhali presenta storia, tracciato, paesaggi e valore culturale della Transalpina. La pagina riporta 10 luglio 2021 e indica Anno I, numero 1, datato 21 settembre 2021.",
+            "en": "Alessandro Puhali’s article covers the Transalpine Railway’s history, route, landscapes and cultural value. The page shows 10 July 2021 and identifies the issue as Year I, no. 1, dated 21 September 2021.",
+            "sl": "Prispevek Alessandra Puhalija predstavi zgodovino, traso, pokrajino in kulturni pomen Transalpinske železnice. Na strani je naveden 10. julij 2021, obenem pa letnik I, številka 1, z datumom 21. september 2021."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.quirinale.it/it/notizie/nova-gorica-gorizia-inaugurata-presidenti-mattarella-pirc-musar-prima-capitale-europea-cultura-transfrontaliera"
+        ],
+        [
+          "https://www.aptgorizia.it/linea-urbana-internazionale-gorizia-nova-gorica/"
+        ],
+        [
+          "https://www.kadmos.info/kadmos_info/la-transalpina-una-ferrovia-ricca-di-fascino/"
+        ]
+      ]
+    },
+    {
+      "id": "per-la-classe",
+      "placeId": "gorizia",
+      "years": "1907–2024",
+      "title": {
+        "it": "Due ore in classe. Come cambiò l’accesso alla stazione?",
+        "en": "Two hours in class. How did access to the station change?",
+        "sl": "Dve uri pouka. Kako se je spreminjal dostop do postaje?"
+      },
+      "paragraphs": [
+        {
+          "it": "Domanda guida: come si è trasformato il piazzale da accesso alla stazione a spazio di confine e poi di incontro? Usate le fonti per sostenere una risposta e dichiarate che cosa non possono provare.",
+          "en": "Guiding question: how did the square change from an approach to the station into a border space and then a place of encounter? Use the sources to support an answer and state what they cannot prove.",
+          "sl": "Vodilo: kako se je trg iz dostopa do postaje spremenil v obmejni prostor in nato v kraj srečevanja? S pomočjo virov utemeljite odgovor in navedite, česa ne morejo dokazati."
+        }
+      ],
+      "worksheet": {
+        "title": {
+          "it": "Appunti sulle quattro fonti",
+          "en": "Notes on the four sources",
+          "sl": "Zapiski o štirih virih"
+        },
+        "instructions": {
+          "it": "Lavorate in coppia e tenete aperte le quattro fonti. Per la pianta usate pagina 18 del PDF, per il negativo la pagina 2 della scheda F_151466. Il trattato è a pagina 130 del volume (134 del PDF), le interviste alle pagine 19–20 di GoriziaEuropa. Accanto a ogni osservazione indicate autore o ente, anno e pagina o segnatura. Negli ultimi venti minuti ciascuno scrive il proprio testo.",
+          "en": "Work in pairs and keep the four sources to hand. Use PDF page 18 for the street plan and page 2 of record F_151466 for the photographic negative. The treaty is on printed page 130 (PDF page 134) and the interviews on pages 19–20 of GoriziaEuropa. For each observation, give the author or institution, year and page or archival reference. Write your own account in the final twenty minutes.",
+          "sl": "Delajte v dvojicah in imejte pri roki štiri vire. Načrt ulice najdete na strani 18 v PDF-ju, opis negativa pa na strani 2 popisnega lista F_151466. Pogodba je na tiskani strani 130 (stran 134 v PDF-ju), intervjuja pa na straneh 19–20 revije GoriziaEuropa. Ob vsaki ugotovitvi navedite avtorja ali ustanovo, leto ter stran ali signaturo. Zadnjih dvajset minut vsak zase napišite svoj sestavek."
+        },
+        "columns": [
+          {
+            "it": "Progetto 1907 · elemento disegnato / limite della prova",
+            "en": "1907 plan · feature shown / evidential limit",
+            "sl": "Načrt iz leta 1907 · prikazani element / omejitev dokaza"
+          },
+          {
+            "it": "Negativo 1947 · elementi visibili / identificazione catalografica",
+            "en": "1947 negative · visible features / catalogue identification",
+            "sl": "Negativ iz leta 1947 · vidni elementi / katalogizacijska identifikacija"
+          },
+          {
+            "it": "Trattato · art. 3(vi), pagina precisa e rapporto con la ferrovia",
+            "en": "Treaty · Article 3(vi), exact page and relation to the railway",
+            "sl": "Pogodba · 6. točka 3. člena, natančna stran in razmerje do železnice"
+          },
+          {
+            "it": "GoriziaEuropa · evento del 2004 / intervista del 2024",
+            "en": "GoriziaEuropa · 2004 event / 2024 interview",
+            "sl": "GoriziaEuropa · dogodek iz leta 2004 / intervju iz leta 2024"
+          },
+          {
+            "it": "Tesi · una frase che risponde alla domanda guida",
+            "en": "Thesis · one sentence answering the guiding question",
+            "sl": "Teza · en stavek, ki odgovori na vodilno vprašanje"
+          },
+          {
+            "it": "Prova citata 1 · autore/ente, data, pagina o segnatura",
+            "en": "Cited evidence 1 · author/institution, date, page or archival reference",
+            "sl": "Navedeni dokaz 1 · avtor/ustanova, datum, stran ali arhivska oznaka"
+          },
+          {
+            "it": "Prova citata 2 · autore/ente, data, pagina o segnatura",
+            "en": "Cited evidence 2 · author/institution, date, page or archival reference",
+            "sl": "Navedeni dokaz 2 · avtor/ustanova, datum, stran ali arhivska oznaka"
+          },
+          {
+            "it": "Limite della tesi · quale fonte ulteriore servirebbe?",
+            "en": "Limit of the thesis · what further source would be needed?",
+            "sl": "Omejitev teze · kateri dodatni vir bi bil potreben?"
+          }
+        ],
+        "tasks": [
+          {
+            "it": "0–10 min · Avvio. Ogni coppia scrive una tesi provvisoria in una frase e una domanda da verificare nelle fonti.",
+            "en": "0–10 min · Opening. Each pair writes a provisional one-sentence thesis and one question to check against the sources.",
+            "sl": "0–10 min · Uvod. Vsaka dvojica zapiše začasno tezo v enem stavku in vprašanje, ki ga bo preverila v virih."
+          },
+          {
+            "it": "10–30 min · Pianta d’archivio. Esaminate titolo, data, segnatura e tracciato del progetto del 1907. Seguite il collegamento previsto fra l’area «La Bianca», la nuova strada e la stazione; separate ciò che il disegno pianifica da ciò che non prova sulla piazza successiva.",
+            "en": "10–30 min · Archival plan. Examine the title, date, archival reference and route in the 1907 project. Trace the intended connection between “La Bianca”, the new road and the station; separate what the drawing plans from what it cannot establish about the later square.",
+            "sl": "10–30 min · Arhivski načrt. Preglejte naslov, datum, arhivsko oznako in traso projekta iz leta 1907. Sledite predvideni povezavi med območjem »La Bianca«, novo cesto in postajo; ločite načrtovano od tega, česar risba ne dokazuje o poznejšem trgu."
+          },
+          {
+            "it": "30–50 min · Testo giuridico. Leggete l’art. 3(vi): Raccolta dei trattati delle Nazioni Unite (United Nations Treaty Series), vol. 49, n. 747, p. stampata 130 / PDF p. 134. Evidenziate il riferimento alla ferrovia e al punto finale della descrizione. Spiegate che cosa definisce la norma e quale carta o atto sul terreno manca per localizzare con precisione il confine nel piazzale.",
+            "en": "30–50 min · Legal text. Read Article 3(vi): United Nations Treaty Series, vol. 49, No. 747, printed p. 130 / PDF p. 134. Mark the reference to the railway and the endpoint in the description. Explain what the provision defines and what map or demarcation record is still needed to locate the border precisely in the square.",
+            "sl": "30–50 min · Pravno besedilo. Preberite 6. točko 3. člena: Zbirka pogodb Združenih narodov, zv. 49, št. 747, tiskana str. 130 / str. 134 v PDF-ju. Označite navedbo železnice in končno točko opisa. Pojasnite, kaj določa člen in kateri zemljevid ali zapis o označitvi na terenu še manjka za natančno umestitev meje na trgu."
+          },
+          {
+            "it": "50–65 min · Negativo del 1947. Confrontate la fotografia e la scheda integrale F_151466, PDF p. 2. Distinguete gli elementi visibili dalla classificazione catalografica «Finanzieri - Finanza»; verificate che il campo non fornisce nomi individuali. Formulate una conclusione circoscritta su ciò che l’immagine documenta.",
+            "en": "50–65 min · 1947 negative. Compare the photograph with the complete F_151466 record, PDF p. 2. Distinguish visible features from the catalogue classification “Finanzieri - Finanza”; note that the field gives no individual names. Make a carefully bounded claim about what the image documents.",
+            "sl": "50–65 min · Negativ iz leta 1947. Primerjajte fotografijo s celotnim zapisom F_151466, str. 2 v PDF-ju. Ločite vidne elemente od katalogizacijske oznake »Finanzieri - Finanza«; preverite, da polje ne navaja imen posameznikov. Oblikujte omejen sklep o tem, kaj fotografija dokumentira."
+          },
+          {
+            "it": "65–85 min · Relazione fra spazio e confine. Confrontate il progetto del 1907 con la formulazione dell’art. 3(vi) e con la fotografia del 1947. Quali relazioni fra accesso, stazione e ferrovia emergono? Dove finisce il dato documentato e inizia l’inferenza? Annotate una domanda cartografica ancora aperta.",
+            "en": "65–85 min · Space and border. Compare the 1907 plan with Article 3(vi) and the 1947 photograph. What relationships between access, station and railway emerge? Where does documented evidence end and inference begin? Record one cartographic question that remains open.",
+            "sl": "65–85 min · Prostor in meja. Primerjajte načrt iz leta 1907 s 6. točko 3. člena in fotografijo iz leta 1947. Kakšna razmerja med dostopom, postajo in železnico se pokažejo? Kje se konča dokumentirani podatek in začne sklepanje? Zapišite eno še odprto kartografsko vprašanje."
+          },
+          {
+            "it": "85–100 min · Cronologia e intervista. In GoriziaEuropa, maggio 2024, pp. 19–20, separate la cronologia redazionale degli eventi del 2004 dalle risposte di Brancati e Brulc all’intervista curata da Pavšič e Lamberti. Per ciascun passaggio annotate la data dell’evento, quella della pubblicazione e chi parla; confrontate i due ricordi senza trattarli come verbali contemporanei.",
+            "en": "85–100 min · Chronology and interview. In GoriziaEuropa, May 2024, pp. 19–20, separate the editorial chronology of 2004 events from Brancati and Brulc’s answers in the interview by Pavšič and Lamberti. For each passage, record the event date, publication date and speaker; compare the two recollections without treating them as contemporaneous records.",
+            "sl": "85–100 min · Kronologija in intervju. V GoriziaEuropa iz maja 2024, str. 19–20, ločite uredniško kronologijo dogodkov iz leta 2004 od odgovorov Brancatija in Brulca v intervjuju Pavšiča in Lambertija. Pri vsakem odlomku zabeležite datum dogodka, datum objave in govorca; primerjajte spomina, ne da bi ju obravnavali kot sočasna zapisnika."
+          },
+          {
+            "it": "100–120 min · Stesura individuale. Usate i venti minuti finali per scrivere, citare e consegnare l’argomentazione richiesta qui sotto.",
+            "en": "100–120 min · Individual writing. Use the final twenty minutes to write, cite and submit the argument specified below.",
+            "sl": "100–120 min · Samostojno pisanje. Zadnjih dvajset minut namenite pisanju, navajanju virov in oddaji spodaj opredeljene argumentacije."
+          }
+        ],
+        "exitTicket": {
+          "it": "Consegna individuale: in 180–220 parole rispondete alla domanda guida. Citare almeno tre fonti con autore o ente, data e pagina, articolo o segnatura; distinguere gli eventi del 2004 dall’intervista del 2024 e indicare un limite della conclusione.",
+          "en": "Individual submission: in 180–220 words, answer the guiding question. Cite at least three sources by author or institution, date and page, article or archival reference; distinguish the 2004 events from the 2024 interview and state one limit of the conclusion.",
+          "sl": "Samostojna oddaja: v 180–220 besedah odgovorite na vodilo. Navedite vsaj tri vire z avtorjem ali ustanovo, datumom ter stranjo, členom ali arhivsko oznako; ločite dogodke iz leta 2004 od intervjuja iz leta 2024 in navedite eno omejitev sklepa."
+        }
+      },
+      "instructorKey": {
+        "timeline": {
+          "it": "0–10: tesi iniziale; 10–30: progetto urbanistico e segnatura archivistica; 30–50: art. 3(vi), p. stampata 130 / PDF p. 134; 50–65: fotografia e scheda F_151466, p. 2 del PDF; 65–85: confronto fra disegno, norma e immagine; 85–100: cronologia 2004 e interviste pubblicate nel 2024; 100–120: argomentazione individuale con citazioni. Totale: 120 minuti.",
+          "en": "0–10: provisional thesis; 10–30: urban plan and archival reference; 30–50: Article 3(vi), printed p. 130 / PDF p. 134; 50–65: photograph and F_151466 record, PDF p. 2; 65–85: compare plan, legal text and image; 85–100: 2004 chronology and interviews published in 2024; 100–120: individual argument with citations. Total: 120 minutes.",
+          "sl": "0–10: začasna teza; 10–30: urbanistični načrt in arhivska oznaka; 30–50: 6. točka 3. člena, tiskana str. 130 / str. 134 v PDF-ju; 50–65: fotografija in zapis F_151466, str. 2 v PDF-ju; 65–85: primerjava načrta, pravnega besedila in podobe; 85–100: kronologija iz leta 2004 in intervjuja, objavljena leta 2024; 100–120: samostojna argumentacija z navedbami. Skupaj: 120 minut."
+        },
+        "answers": [
+          {
+            "it": "Il progetto del 1907 descrive una strada d’accesso alla stazione nella zona «La Bianca» e va letto come pianificazione; non attesta da solo né la realizzazione completa né il confine successivo. Segnatura riferita nel PDF: Archivio storico del Comune di Gorizia (1830–1956), b. 1421, fasc. 3076/I, doc. 7182/1.",
+            "en": "The 1907 project describes an access road to the station in the “La Bianca” area and should be read as a plan; by itself it establishes neither full construction nor the later border. Archival reference given in the PDF: Historical Archive of the Municipality of Gorizia (1830–1956), box 1421, file 3076/I, doc. 7182/1.",
+            "sl": "Načrt iz leta 1907 opisuje dostopno cesto do postaje na območju »La Bianca« in ga je treba brati kot načrt; sam ne potrjuje celotne izvedbe ali poznejše meje. Arhivska oznaka, navedena v PDF-ju: Zgodovinski arhiv Občine Gorica (1830–1956), škatla 1421, mapa 3076/I, dokument 7182/1."
+          },
+          {
+            "it": "La scheda integrale del negativo data la fotografia a Gorizia nel 1947, descrive il confine provvisorio e classifica i soggetti come finanzieri; non dà nomi individuali. L’immagine e la scheda documentano un luogo e una scena catalogata, non ogni procedura di controllo né l’esatta posizione metrica della linea sul piazzale.",
+            "en": "The complete negative record dates the photograph to Gorizia in 1947, describes the provisional border and classifies the people as finance guards; it gives no individual names. The image and record document a place and a catalogued scene, not every border-control procedure or the line’s exact measured position in the square.",
+            "sl": "Celoten zapis negativa fotografijo datira v Gorico leta 1947, opisuje začasno mejo in osebe opredeli kot finančne stražnike; posameznih imen ne navaja. Podoba in zapis dokumentirata kraj in katalogizirani prizor, ne vseh postopkov nadzora ali natančnega poteka meje na trgu."
+          },
+          {
+            "it": "L’art. 3(vi) stabilisce una relazione direzionale fra confine e ferrovia. Il suo testo non è una planimetria del piazzale; l’art. 5 prevede una successiva delimitazione sul terreno e consente limitati aggiustamenti secondo le condizioni locali. Una risposta solida non afferma che la sola frase individui ogni punto del confine nella piazza.",
+            "en": "Article 3(vi) establishes a directional relationship between the border and the railway. Its text is not a site plan of the square; Article 5 provides for later demarcation on the ground and permits limited adjustments for local conditions. A strong answer does not claim that this sentence alone locates every point of the border in the square.",
+            "sl": "6. točka 3. člena določa smerno razmerje med mejo in železnico. Besedilo ni načrt trga; 5. člen predvideva poznejšo označitev na terenu in dopušča omejene prilagoditve lokalnim razmeram. Dober odgovor ne trdi, da ta stavek sam določa vsako točko meje na trgu."
+          },
+          {
+            "it": "Esempio di risposta possibile (non unica): «Nel 1907 il progetto d’accesso alla stazione documenta un’intenzione urbanistica [Archivio storico del Comune di Gorizia, b. 1421, fasc. 3076/I, doc. 7182/1]. Nel 1947 la descrizione giuridica del confine rispetto alla ferrovia [Trattato di pace, art. 3(vi), Raccolta dei trattati delle Nazioni Unite, vol. 49, p. stampata 130 / PDF p. 134] e il negativo catalogato F_151466 (PDF p. 2) documentano aspetti diversi della frontiera. GoriziaEuropa, nel 2024, riporta ricordi retrospettivi dei sindaci sugli eventi del 2004 (pp. 19–20). Queste fonti non bastano a stabilire il punto metrico della linea sul piazzale: servono le carte e gli atti di delimitazione».",
+            "en": "Example of a possible answer (not the only one): “In 1907, the station access plan records an urban planning intention [Historical Archive of the Municipality of Gorizia, box 1421, file 3076/I, doc. 7182/1]. In 1947, the legal description of the border in relation to the railway [Treaty of Peace, Article 3(vi), United Nations Treaty Series, vol. 49, printed p. 130 / PDF p. 134] and catalogue record F_151466 (PDF p. 2) document different aspects of the frontier. In 2024, GoriziaEuropa published the mayors’ retrospective memories of events in 2004 (pp. 19–20). These sources do not establish the border line’s exact measured position in the square; the maps and demarcation records are still needed.”",
+            "sl": "Primer možnega odgovora (ne edini): »Načrt dostopa do postaje iz leta 1907 dokumentira urbanistično namero [Zgodovinski arhiv Občine Gorica, škatla 1421, mapa 3076/I, dokument 7182/1]. Leta 1947 pravni opis meje glede na železnico [mirovna pogodba, 6. točka 3. člena, United Nations Treaty Series, zv. 49, tiskana str. 130 / str. 134 v PDF-ju] in katalogizirani negativ F_151466 (str. 2 v PDF-ju) dokumentirata različna vidika meje. Leta 2024 je GoriziaEuropa objavila retrospektivne spomine županov na dogodke iz leta 2004 (str. 19–20). Ti viri ne določajo natančnega poteka meje na trgu; potrebni so še zemljevidi in dokumentacija o označitvi meje.«"
+          },
+          {
+            "it": "Criterio per valutare la consegna (0–2): precisione probatoria. Assegnate 2 punti se ogni affermazione centrale è collegata a un riferimento rintracciabile, se lo studente distingue la data dell’evento da quella della fonte (in particolare 2004/2024) e se dichiara un limite; 1 punto se compare solo una parte di questi elementi; 0 se prevale un racconto senza riferimenti o le date sono confuse.",
+            "en": "Assessment criterion (0–2): evidential precision. Award 2 points when each central claim is tied to a traceable reference, the student distinguishes event dates from the source date (especially 2004/2024) and states one limitation; award 1 when only some elements appear; award 0 when the response is mainly narrative without references or confuses the dates.",
+            "sl": "Merilo ocenjevanja (0–2): dokazna natančnost. Dodelite 2 točki, če je vsaka osrednja trditev povezana s preverljivo navedbo, če dijak loči datum dogodka od datuma vira (zlasti 2004/2024) in navede eno omejitev; 1 točko, če je prisoten le del teh elementov; 0 točk, če prevladuje pripoved brez navedb ali so datumi pomešani."
+          }
+        ],
+        "nextRecords": {
+          "it": "Per una localizzazione puntuale della linea servono le carte dell’allegato cartografico del trattato e gli atti della commissione di delimitazione prevista dall’art. 5. Per verificare la cronologia del febbraio 2004 con una fonte coeva, confrontare giornali locali, verbali municipali o registrazioni dell’evento. La scheda F_151466 non identifica individualmente i finanzieri.",
+          "en": "For a precise location of the line, consult the treaty’s attached maps and records of the boundary commission provided for in Article 5. To verify the February 2004 chronology with a contemporaneous source, compare local newspapers, municipal minutes or recordings of the event. Record F_151466 does not identify the finance guards individually.",
+          "sl": "Za natančno umestitev meje je treba pregledati priložene zemljevide k pogodbi in dokumentacijo komisije za določitev meje iz 5. člena. Za preverjanje kronologije februarja 2004 s sočasnim virom primerjajte lokalne časopise, občinske zapisnike ali posnetke dogodka. Zapis F_151466 finančnih stražnikov ne identificira poimensko."
+        }
+      },
+      "sources": [
+        {
+          "title": "Progetto urbanistico per una strada alla stazione Transalpina di Gorizia, 24 agosto 1907",
+          "url": "https://zac.si/wp-content/uploads/2022/06/IAW22_railways_WEB.pdf#page=18",
+          "detail": {
+            "it": "Fascicolo International Archives Week Challenge 2022, PDF p. 18; la riproduzione non riporta una foliazione stampata verificabile. L’Archivio di Stato di Gorizia fornisce la segnatura del documento: Archivio storico del Comune di Gorizia (1830–1956), b. 1421, fasc. 3076/I, doc. 7182/1.",
+            "en": "International Archives Week Challenge 2022 booklet, PDF p. 18; no verifiable printed page number is given with the reproduction. The State Archive of Gorizia supplies the document reference: Historical Archive of the Municipality of Gorizia (1830–1956), box 1421, file 3076/I, doc. 7182/1.",
+            "sl": "Zbornik International Archives Week Challenge 2022, str. 18 v PDF-ju; pri reprodukciji ni navedene preverljive tiskane strani. Državni arhiv v Gorici navaja oznako dokumenta: Zgodovinski arhiv Občine Gorica (1830–1956), škatla 1421, mapa 3076/I, dokument 7182/1."
+          },
+          "by": "Archivio di Stato di Gorizia · International Archives Week Challenge 2022",
+          "date": "24 agosto 1907 (documento riprodotto)"
+        },
+        {
+          "title": "Negativo F_151466 · Stazione Transalpina in Jugoslavia",
+          "url": "https://catalogazione-patrimonioculturale.regione.fvg.it/samira/api/print/card/745715/?profile=STAMPA_PDF_PORTALE#page=2",
+          "detail": {
+            "it": "Scheda catalografica integrale, PDF p. 2, campo «Soggetto/Identificazione»: persone classificate come «Finanzieri - Finanza». Il registro web conferma autore Gaetano Lazzaro, Gorizia, 1947, negativo, stazione e confine provvisorio Italia–Jugoslavia; la scheda non dà nomi individuali.",
+            "en": "Complete catalogue record, PDF p. 2, “Subject/Identification” field: people are classified as “Finanzieri - Finanza” (finance guards). The web record confirms photographer Gaetano Lazzaro, Gorizia, 1947, negative, station and provisional Italy–Yugoslavia border; the record gives no individual names.",
+            "sl": "Celoten katalogizacijski zapis, str. 2 v PDF-ju, polje »Soggetto/Identificazione«: osebe so opredeljene kot »Finanzieri - Finanza« (finančni stražniki). Spletni zapis potrjuje avtorja Gaetana Lazzara, Gorico, leto 1947, negativ, postajo in začasno italijansko-jugoslovansko mejo; imen posameznikov ne navaja."
+          },
+          "by": "Gaetano Lazzaro · Fototeca dei Musei Provinciali di Gorizia / ERPAC FVG",
+          "date": "Gorizia, 1947 · scheda F_151466"
+        },
+        {
+          "title": "Trattato di pace con l’Italia, n. 747, art. 3(vi)",
+          "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%2049/v49.pdf#page=134",
+          "detail": {
+            "it": "Raccolta dei trattati delle Nazioni Unite (United Nations Treaty Series), vol. 49 (1950), n. 747, art. 3(vi): pagina stampata 130, PDF p. 134. Il testo inglese colloca la linea immediatamente a ovest della ferrovia indicata; l’art. 5 disciplina la successiva delimitazione sul terreno.",
+            "en": "United Nations Treaty Series, vol. 49 (1950), No. 747, Article 3(vi): printed p. 130, PDF p. 134. The English text places the line immediately west of the railway named there; Article 5 governs its subsequent demarcation on the ground.",
+            "sl": "United Nations Treaty Series, zv. 49 (1950), št. 747, 6. točka 3. člena: tiskana str. 130, str. 134 v PDF-ju. Angleško besedilo mejo umešča neposredno zahodno od navedene železnice; 5. člen ureja poznejšo označitev na terenu."
+          },
+          "by": "United Nations Treaty Series",
+          "date": "Trattato firmato a Parigi il 10 febbraio 1947 · registrato il 15 marzo 1950"
+        },
+        {
+          "title": "Transalpina, 20 anni fa cadeva l’ultimo muro · intervista ai sindaci",
+          "url": "https://www.goriziaeuropa.it/wp-content/uploads/2024/05/goriziaeuropa_2024-3.pdf#page=19",
+          "detail": {
+            "it": "GoriziaEuropa, anno 15, n. 3, maggio 2024, pp. stampate 19–20 / PDF pp. 19–20. La cronologia degli eventi del 2004 precede l’intervista retrospettiva a Vittorio Brancati e Mirko Brulc, curata da Rudi Pavšič e Marzio Lamberti; il colloquio prosegue a p. 20.",
+            "en": "GoriziaEuropa, year 15, no. 3, May 2024, printed pp. 19–20 / PDF pp. 19–20. The chronology of 2004 events precedes the retrospective interview with Vittorio Brancati and Mirko Brulc, conducted by Rudi Pavšič and Marzio Lamberti; the interview continues on p. 20.",
+            "sl": "GoriziaEuropa, 15. letnik, št. 3, maj 2024, tiskani str. 19–20 / str. 19–20 v PDF-ju. Kronologiji dogodkov iz leta 2004 sledi retrospektivni intervju z Vittoriom Brancatijem in Mirkom Brulcem, ki sta ga pripravila Rudi Pavšič in Marzio Lamberti; pogovor se nadaljuje na str. 20."
+          },
+          "by": "Rudi Pavšič e Marzio Lamberti · GoriziaEuropa",
+          "date": "Maggio 2024 · intervista retrospettiva su eventi del 2004"
+        }
+      ],
+      "searchTerms": [
+        "scheda studenti",
+        "lezione di due ore",
+        "student worksheet",
+        "two-hour lesson",
+        "delovni list",
+        "učna ura",
+        "seminar"
+      ]
+    }
+  ],
+  "handoutChapter": "per-la-classe"
+}

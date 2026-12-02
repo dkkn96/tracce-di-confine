@@ -59,6 +59,12 @@ const parallelReadings = {
       ]
     ],
     "closingTitle": "Il tempo di una famiglia",
+    "further": {
+      "title": "Vergarolla, l’estate prima delle partenze",
+      "text": "Il 18 agosto 1946 Lino Vivoda, quindici anni, stava leggendo a casa quando l’esplosione fece tremare i vetri. Dal Castello vide il fumo. Poi raggiunse Vergarolla con suo padre, in cerca del fratello Sergio, otto anni, andato al mare con i padrini. Sergio morì quel giorno. Claudio Bronzin ricordava la stessa esplosione dal pontile. Leggere insieme i loro racconti permette di seguire quelle ore dalla spiaggia alle case di Pola.",
+      "people": ["lino-sergio-vivoda", "claudio-bronzin"],
+      "refs": ["vivoda-sergio", "bronzin-pontile"]
+    },
     "closing": "Per una cronologia diplomatica il passaggio decisivo dura un giorno. Per gli Zulle il 15 settembre arrivò quando avevano già lasciato Pola da mesi. Silvio contò undici anni prima di avere una casa. Per Nelida, rimasta a Pola, i cambiamenti ebbero il ritmo delle partenze dei compagni e quello degli anni di scuola. Le stesse date comuni si incontrano in punti diversi delle due vite.",
     "closingRefs": [
       "silvio",
@@ -204,7 +210,7 @@ function readingCards(entries) {
 }
 
 function readingLinksFor(personId) {
-  const entries = Object.entries(parallelReadings).filter(([,item])=>item.people.includes(personId));
+  const entries = Object.entries(parallelReadings).filter(([,item])=>item.people.includes(personId) || item.further?.people.includes(personId));
   if (!entries.length) return "";
   return `<h2>Letture incrociate</h2>${entryLinks(entries.map(([key,item])=>["letture/"+key,escapeText(item.title)]))}`;
 }
@@ -218,16 +224,19 @@ function readingsIndexPage() {
 
 function parallelPage(key) {
   const item = parallelReadings[key];
-  const refs = [...new Set([...item.documents.flatMap(doc=>doc.refs), ...item.sequence.flatMap(step=>step[2]), ...item.closingRefs])];
+  const refs = [...new Set([...item.documents.flatMap(doc=>doc.refs), ...item.sequence.flatMap(step=>step[2]), ...item.closingRefs, ...(item.further?.refs || [])])];
   const panels = item.documents.map(doc=>`<section class="reading-voice"><p class="micro overline">${escapeText(doc.date)}</p>
     <h2>${escapeText(doc.title)}</h2><p class="reading-name"><a href="#vite/${doc.person}">${escapeText(people[doc.person].name)}</a></p>
     <p>${escapeText(doc.text)}</p>${storyReferences(doc.refs,refs)}</section>`).join("");
   const sequence = item.sequence.map(([date,event,ids])=>`<li><strong>${escapeText(date)}</strong><div><p>${escapeText(event)}</p>${storyReferences(ids,refs)}</div></li>`).join("");
+  const further = item.further;
+  const relatedPeople = further ? `<section class="reading-interpretation"><h2>${escapeText(further.title)}</h2><p>${escapeText(further.text)}</p>${storyReferences(further.refs,refs)}${entryLinks(further.people.map(id=>["vite/"+id,escapeText(people[id].name)]))}</section>` : "";
   main.innerHTML = `<article class="wrap inner-page parallel-reading">${readerCrumbs("letture","Letture incrociate",escapeText(item.title))}
     <header class="person-head"><p class="micro overline">${escapeText(item.period)} · ${escapeText(item.places)}</p>
     <h1 tabindex="-1">${escapeText(item.title)}</h1><p class="lead">${escapeText(item.teaser)}</p></header>
     <div class="reading-voices">${panels}</div>
     <div class="reading-bottom"><div><section class="reading-interpretation"><h2>${escapeText(item.closingTitle)}</h2><p>${escapeText(item.closing)}</p>${storyReferences(item.closingRefs,refs)}</section>
+    ${relatedPeople}
     <details class="reading-detail person-bibliography"><summary><span>Fonti della lettura (${refs.length})</span>${icon("plus")}</summary><div>${refs.map(recordCard).join("")}</div></details>
     ${linkedFilms("index.html#letture/"+key)}<a class="text-action" href="#atlante/${item.era}">${escapeText(eras[item.era].title)} ${icon("right")}</a></div>
     <section class="reading-time"><h2>Le date</h2><ol>${sequence}</ol></section></div>

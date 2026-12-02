@@ -378,6 +378,8 @@ def localized(source,lang,page,base,table):
             else: node.attrib.pop('hidden',None)
         if percent := node.get('data-table-percent'):
             node.text = (percent if lang == 'en' else percent.replace('.', ',')) + '%'
+        if tag == 'img' and (edition_image := node.get('data-edition-src-' + lang)):
+            node.set('src', edition_image)
         if tag=='link' and node.get('rel')=='home': node.set('href',canonical(lang,'index.html'))
         if tag=='link' and node.get('rel')=='canonical': node.set('href',canonical(lang,page))
         if tag=='a' and 'data-citation-permalink' in node.attrib:

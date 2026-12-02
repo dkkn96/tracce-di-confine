@@ -12,7 +12,9 @@
   for (const [id, era] of Object.entries(data.eras || {})) {
     if (!Object.hasOwn(eras, id)) eras[id] = era;
   }
-  Object.assign(parallelReadings, data.parallelReadings || {});
+  for (const [id, reading] of Object.entries(data.parallelReadings || {})) {
+    if (!Object.hasOwn(parallelReadings, id)) parallelReadings[id] = reading;
+  }
 
   window.researchConnections = {};
   window.researchDocuments = [];

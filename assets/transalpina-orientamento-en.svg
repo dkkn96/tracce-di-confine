@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="510" viewBox="0 0 320 510" role="img" lang="en" aria-labelledby="title desc">
+<title id="title" xml:lang="en">From Gorizia to the Transalpina station</title>
+<desc id="desc" xml:lang="en">Orientation diagram, not to scale, north up. Gorizia and the three Fabiani Trident access streets lie west of the square; Nova Gorica station is just east, and the tracks belong to its railway complex. The 1947 boundary separated Italy and Yugoslavia; today this is the Italy–Slovenia border. Their marks overlap only schematically; the exact historic line is not reconstructed.</desc>
+<rect width="320" height="510" rx="18" fill="#fbfaf6"/>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#385767"/></marker>
+</defs>
+<!-- North and scale: all drawing below is a relational diagram, not a basemap. -->
+<path d="M25 57 L25 31" stroke="#243746" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="25" y="75" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#243746" >N</text>
+<text x="49" y="31" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#243746" >ORIENTATION DIAGRAM</text>
+<text x="49" y="51" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#66747b" >not to scale</text>
+
+<!-- Three access approaches from the Gorizia side, simplified and numbered. -->
+<text x="15" y="174" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#243746" >Gorizia</text>
+<path d="M18 202 C45 202 67 210 90 220" fill="none" stroke="#4d7888" stroke-width="3.5" marker-end="url(#arrow)"/>
+<path d="M18 237 C45 237 67 240 90 244" fill="none" stroke="#a66b36" stroke-width="3.5" marker-end="url(#arrow)"/>
+<path d="M18 272 C45 272 67 268 90 266" fill="none" stroke="#80627d" stroke-width="3.5" marker-end="url(#arrow)"/>
+
+<!-- The square is a labelled node, not an outline copied from a plan. -->
+<rect x="96" y="194" width="124" height="122" rx="13" fill="#f0eee6" stroke="#b9b8ad" stroke-width="1.5"/>
+<path d="M158 229 L158 279" stroke="#3d8983" stroke-width="2.5"/>
+<path d="M158 229 L158 279" stroke="#c45f4d" stroke-width="12" opacity=".15"/>
+<path d="M158 229 L158 279" stroke="#c45f4d" stroke-width="2.5" stroke-dasharray="8 7"/>
+<text x="158" y="163" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#243746" >Transalpina Square</text>
+<text x="158" y="182" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5e6b70" >/ Trg Evrope</text>
+<circle cx="80" cy="220" r="9" fill="#fbfaf6" stroke="#4d7888" stroke-width="2"/><text x="80" y="225" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#4d7888" >1</text>
+<circle cx="80" cy="244" r="9" fill="#fbfaf6" stroke="#a66b36" stroke-width="2"/><text x="80" y="249" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#a66b36" >2</text>
+<circle cx="80" cy="266" r="9" fill="#fbfaf6" stroke="#80627d" stroke-width="2"/><text x="80" y="271" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#80627d" >3</text>
+<text x="124" y="293" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#56636b" >Italy</text>
+<text x="191" y="293" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#56636b" >Slovenia</text>
+
+<!-- Station is east of the square. Track mark is schematic and not an alignment. -->
+<path d="M220 246 L224 246" stroke="#385767" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="225" y="204" width="84" height="83" rx="9" fill="#e6eeeb" stroke="#7f9993" stroke-width="1.5"/>
+<text x="267" y="226" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#243746" >Station</text>
+<text x="267" y="247" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#243746" >Nova Gorica</text>
+<!-- Abstract rail symbol: it denotes the station's tracks, not their geographic axis. -->
+<g stroke="#243746" stroke-width="2.2" stroke-linecap="round">
+  <path d="M249 263 L286 263"/><path d="M249 271 L286 271"/>
+  <path d="M253 259 L253 275"/><path d="M261 259 L261 275"/><path d="M269 259 L269 275"/><path d="M277 259 L277 275"/><path d="M285 259 L285 275"/>
+</g>
+<text x="267" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#243746" >TRACKS</text>
+
+<!-- Current border and historical boundary share one broad schematic corridor. -->
+<path d="M19 340 L48 340" stroke="#3d8983" stroke-width="3"/>
+<text x="58" y="345" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#243746" >Current border · Italy/Slovenia</text>
+<path d="M19 365 L48 365" stroke="#c45f4d" stroke-width="2.5" stroke-dasharray="6 5"/>
+<text x="58" y="370" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#66747b" >1947 · Italy/Yugoslavia, approx.</text>
+
+<text x="19" y="395" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#243746" >From Gorizia · Fabiani Trident</text>
+<g font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#243746">
+ <circle cx="28" cy="418" r="9" fill="#ffffff" stroke="#4d7888" stroke-width="2.5"/><text x="28" y="423" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#4d7888" >1</text>
+ <circle cx="28" cy="443" r="9" fill="#ffffff" stroke="#a66b36" stroke-width="2.5"/><text x="28" y="448" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#a66b36" >2</text>
+ <circle cx="28" cy="468" r="9" fill="#ffffff" stroke="#80627d" stroke-width="2.5"/><text x="28" y="473" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#80627d" >3</text>
+</g>
+<text x="49" y="423" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" fill="#243746" >Via Caprin</text>
+<text x="49" y="448" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" fill="#243746" >Via Foscolo</text>
+<text x="49" y="473" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" fill="#243746" >Via Luzzatto/Paternolli</text>
+</svg>

@@ -3,7 +3,7 @@
 const itineraryMaps = {
   "salcano": {
     label: {
-      it: "Stazione di Nuova Gorizia e Villa Bartolomei",
+      it: "Stazione di Nova Gorica e Villa Bartolomei",
       sl: "Železniška postaja Nova Gorica in Vila Bartolomei",
       en: "Nova Gorica railway station and Villa Bartolomei"
     },
@@ -14,7 +14,7 @@ const itineraryMaps = {
     },
     src: "assets/itinerari/salcano.webp", small: "assets/itinerari/salcano.webp", width: 750, height: 678,
     alt: {
-      it: "Veduta satellitare del 2025, orientata a nord. I punti indicano soltanto la stazione attuale di Nuova Gorizia e Villa Bartolomei a Salcano. Non è tracciato un percorso storico: Selo, il retro della stazione, le vie nominate e la fascia del permesso non sono localizzati.",
+      it: "Veduta satellitare del 2025, orientata a nord. I punti indicano soltanto la stazione attuale di Nova Gorica e Villa Bartolomei a Salcano. Non è tracciato un percorso storico: Selo, il retro della stazione, le vie nominate e la fascia del permesso non sono localizzati.",
       sl: "Satelitski posnetek iz leta 2025, s severom zgoraj. Točki označujeta le današnjo železniško postajo Nova Gorica in Vilo Bartolomei v Solkanu. Zgodovinska pot ni narisana: Selo, zadnji vhod postaje, omenjene ulice in območje dovolilnice niso umeščeni.",
       en: "A north-up satellite view from 2025. The points mark only the present-day Nova Gorica railway station and Villa Bartolomei in Solkan. No historical route is drawn: Selo, the station's rear access, the named streets and the permit zone are not located."
     },
@@ -27,7 +27,7 @@ const itineraryMaps = {
     places: {
       station: {
         label: {
-          it: "Stazione di Nuova Gorizia",
+          it: "Stazione di Nova Gorica",
           sl: "Železniška postaja Nova Gorica",
           en: "Nova Gorica railway station"
         },
@@ -465,16 +465,16 @@ const itineraryStories = {
     years: "1956",
     map: "salcano",
     summary: {
-      it: "Dal 12 luglio 1956 Leonarda andava ogni giorno in treno da Selo a Nuova Gorizia e proseguiva a piedi verso Salcano, dove lavorava con una collega. La testimonianza nomina alcuni luoghi e vie, ma non permette di tracciare l’itinerario esatto.",
+      it: "Dal 12 luglio 1956 Leonarda andava ogni giorno in treno da Selo a Nova Gorica e proseguiva a piedi verso Salcano, dove lavorava con una collega. La testimonianza nomina alcuni luoghi e vie, ma non permette di tracciare l’itinerario esatto.",
       sl: "Od 12. julija 1956 se je Leonarda vsak dan z vlakom vozila iz Sela v Novo Gorico, nato pa peš nadaljevala proti Solkanu, kjer je delala s sodelavko. Pričevanje omenja kraje in ulice, ne določa pa natančne poti.",
-      en: "From 12 July 1956, Leonarda travelled each day by train from Selo to Nova Gorica / Nuova Gorizia, then walked on towards Solkan / Salcano, where she worked with a colleague. Her testimony names places and streets but does not let us plot her exact route."
+      en: "From 12 July 1956, Leonarda travelled each day by train from Selo to Nova Gorica, then walked on towards Solkan / Salcano, where she worked with a colleague. Her testimony names places and streets but does not let us plot her exact route."
     },
     stops: [
       {
         id: "stazione",
         point: "station",
         place: {
-          it: "Da Selo alla stazione di Nuova Gorizia",
+          it: "Da Selo alla stazione di Nova Gorica",
           sl: "Iz Sela do železniške postaje Nova Gorica",
           en: "From Selo to Nova Gorica railway station"
         },
@@ -489,7 +489,7 @@ const itineraryStories = {
           en: "The train from Selo"
         },
         text: {
-          it: "Nella testimonianza pubblicata su Kamra, Leonarda ricorda di aver iniziato il lavoro temporaneo il 12 luglio 1956 e di andare ogni giorno in treno da Selo a Nuova Gorizia. La testimonianza non identifica una stazione di partenza a Selo: sulla carta è indicata soltanto la stazione di Nuova Gorizia.",
+          it: "Nella testimonianza pubblicata su Kamra, Leonarda ricorda di aver iniziato il lavoro temporaneo il 12 luglio 1956 e di andare ogni giorno in treno da Selo a Nova Gorica. La testimonianza non identifica una stazione di partenza a Selo: sulla carta è indicata soltanto la stazione di Nova Gorica.",
           sl: "V pričevanju, objavljenem na portalu Kamra, Leonarda pove, da je začasno delo začela 12. julija 1956 in se vsak dan z vlakom vozila iz Sela v Novo Gorico. Pričevanje ne navaja odhodne postaje v Selu, zato je na zemljevidu označena le železniška postaja v Novi Gorici.",
           en: "In her testimony published by Kamra, Leonarda says she began the temporary job on 12 July 1956 and travelled by train from Selo to Nova Gorica each day. She does not identify a departure station in Selo, so only Nova Gorica railway station is plotted."
         },
@@ -499,7 +499,7 @@ const itineraryStories = {
         id: "dostop-postaja",
         point: "station",
         place: {
-          it: "Stazione di Nuova Gorizia",
+          it: "Stazione di Nova Gorica",
           sl: "Železniška postaja Nova Gorica",
           en: "Nova Gorica railway station"
         },
