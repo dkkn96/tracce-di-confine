@@ -536,13 +536,13 @@ async function checkStoryPlaceSearch(browser, lang) {
           if (useEnter) await page.locator('#story-place-find').press('Enter');
           else await result.click();
           await assertFragmentRoute(page, ROUTES[lang].home, resultFragment, lang + ' Circhina search result');
+          const selection = page.locator('.story-selection[data-place="cerkno"]');
+          await selection.waitFor({ state: 'visible', timeout: 10000 });
           if (useEnter) {
-            const heading = page.locator('#selection-title');
+            const heading = selection.locator('#selection-title');
             await heading.waitFor({ state: 'visible', timeout: 10000 });
             assert.equal(await heading.evaluate(element => document.activeElement === element), true, lang + ' Enter must focus the single-result place heading');
           }
-          const selection = page.locator('.story-selection[data-place="cerkno"]');
-          await selection.waitFor({ state: 'visible', timeout: 10000 });
           const franjaLink = selection.locator('a[href="#vite/franja-bojc-bidovec"]');
           await franjaLink.waitFor({ state: 'visible', timeout: 10000 });
           assert.match((await franjaLink.innerText()).trim(), /Franja|Bojc/i, lang + ' Cerkno story link must identify Franja');
