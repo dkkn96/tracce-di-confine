@@ -1,0 +1,597 @@
+{
+  "id": "tomizza-e-materada",
+  "title": {
+    "it": "Tomizza e Materada: vita e finzione al confine",
+    "en": "Tomizza and Materada: life and fiction at the border",
+    "sl": "Tomizza in Materada: življenje in fikcija na meji"
+  },
+  "intro": {
+    "it": "Nato a Giurizzani, nella parrocchia di Materada, Fulvio Tomizza raccolse nel suo primo romanzo, Materada (1960), l’esperienza dello sradicamento e del confine. La storia corale non è un verbale autobiografico: fonti biografiche, cataloghi e studi letterari distinguono la vita dell’autore dall’invenzione narrativa.",
+    "en": "Born in Juricani in the parish of Materada, Fulvio Tomizza drew on displacement and borders in his first novel, Materada (1960). The choral story is not an autobiographical record: biographies, catalogues and literary studies distinguish the author’s life from the novel’s invention.",
+    "sl": "Fulvio Tomizza se je rodil v Juricanih, v župniji Materada. V prvem romanu Materada (1960) je obravnaval razselitev in meje. Zborovska pripoved ni avtobiografski zapis: biografije, katalogi in literarne študije ločujejo avtorjevo življenje od literarne fikcije."
+  },
+  "chapters": [
+    {
+      "id": "toponimi-giurizzani-materada",
+      "years": "1935–1984",
+      "placeId": "materada",
+      "title": {
+        "it": "Giurizzani, Materada e il nome di un romanzo",
+        "en": "Juricani, Materada and the title of a novel",
+        "sl": "Juricani, Materada in naslov romana"
+      },
+      "paragraphs": [
+        {
+          "it": "Giurizzani appartiene all’area di Materada, presso Umago. Istrapedia distingue la forma italiana ufficiale Matterada dall’uso locale Materada; Tomizza scelse Materada per il titolo del suo primo romanzo. Nella sua autorappresentazione del 1984 descrisse la parrocchia come un gruppo di villaggi raccolti attorno alla chiesa, a circa sette chilometri da Umago.",
+          "en": "Juricani belongs to the Materada area near Umag. Istrapedia distinguishes the official Italian form Matterada from the local form Materada; Tomizza used Materada as the title of his first novel. In his 1984 self-portrait he described the parish as a cluster of villages around its church, about seven kilometres from Umag.",
+          "sl": "Juricani spada v območje Materade pri Umagu. Istrapedia razlikuje uradno italijansko obliko Matterada od krajevne Materada; Tomizza je naslovu svojega prvega romana dal krajevno obliko. V avtobiografskem zapisu iz leta 1984 je župnijo opisal kot skupino vasi okoli cerkve, približno sedem kilometrov od Umaga."
+        },
+        {
+          "it": "La biografia slovena data la nascita al 26 gennaio 1935 e identifica il luogo come Juricani (Giurizzani), nella parrocchia di Materada. Il nome della località va quindi distinto dal titolo letterario, che conserva la forma Materada adottata dallo scrittore.",
+          "en": "The Slovene biography dates his birth to 26 January 1935 and identifies the place as Juricani, in the parish of Materada. The locality’s name should therefore be kept distinct from the literary title, which retains the form Materada chosen by the author.",
+          "sl": "Slovenska biografija navaja, da se je rodil 26. januarja 1935 v Juricanih (Giurizzanih), v župniji Materada. Ime kraja je zato treba ločiti od literarnega naslova, ki ohranja obliko Materada, kakršno je izbral pisatelj."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Materada",
+          "url": "https://www.istrapedia.hr/en/natuknice/230/materada",
+          "by": "Željko Bistrović · Istarska enciklopedija; aggiornamento Goran Prodan",
+          "date": "2005; pubblicato 2009, aggiornato 16 aprile 2024",
+          "detail": {
+            "it": "Voce enciclopedica croata: distingue l’italiano ufficiale Matterada dall’uso locale Materada, colloca Juricani/Giurizzani nell’area di Materada e indica Umag come comune attuale. Presenta il romanzo come finzione letteraria, non come cronaca del paese.",
+            "en": "Croatian encyclopedia entry: distinguishes official Italian Matterada from the local form Materada, places Juricani/Giurizzani in the Materada area and identifies Umag as the current municipality. It describes the novel as literary fiction, not a village chronicle.",
+            "sl": "Hrvaško enciklopedično geslo: razlikuje uradno italijansko obliko Matterada od krajevne Materada, Juricane/Giurizzani umešča v območje Materade in Umag navaja kot današnjo občino. Roman opredeli kot literarno fikcijo, ne kot kroniko kraja."
+          }
+        },
+        {
+          "title": "Autoritratto: uomo e scrittore di frontiera",
+          "url": "https://www.persee.fr/doc/cei_0752-2878_1984_num_3_1_910",
+          "by": "Fulvio Tomizza · Novecento / Filigrana (Cahiers d’études italiennes), n. 3",
+          "date": "1984, pp. 141–155",
+          "detail": {
+            "it": "Testo autobiografico firmato. Tomizza descrive la parrocchia di Materada, i villaggi attorno alla chiesa e la distanza da Umago. È una testimonianza dell’autore sui luoghi d’origine, non una conferma degli eventi del romanzo.",
+            "en": "Signed autobiographical essay. Tomizza describes the parish of Materada, the hamlets around its church and its distance from Umag. It is his account of his native landscape, not proof of the novel’s events.",
+            "sl": "Podpisani avtobiografski esej. Tomizza opiše župnijo Materada, vasi okoli cerkve in oddaljenost od Umaga. Gre za avtorjev opis domače pokrajine, ne za dokaz dogodkov v romanu."
+          }
+        },
+        {
+          "title": "Tomizza, Fulvio (1935–1999)",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi950280/",
+          "by": "Robert Petaros · Primorski slovenski biografski leksikon, zv. 16 (1990); spletna izdaja Slovenska biografija (2013)",
+          "date": {
+            "it": "1990; edizione web 2013",
+            "en": "1990; online edition 2013",
+            "sl": "1990; spletna izdaja 2013"
+          },
+          "detail": {
+            "it": "Voce firmata da Robert Petaros e basata sul PSBL. Registra la nascita e la morte, le tappe scolastiche, il trasferimento definitivo di Fulvio a Trieste alla fine del 1955 e la traduzione slovena di Materada del 1989. Segnala che la famiglia era giunta a Trieste prima del suo ritorno definitivo.",
+            "en": "Robert Petaros’s signed entry, based on the PSBL. It records birth and death dates, schooling, Fulvio’s permanent move to Trieste at the end of 1955 and a 1989 Slovene translation of Materada. It says the family had reached Trieste before his final return.",
+            "sl": "Podpisano geslo Roberta Petarosa po PSBL. Navaja rojstvo in smrt, šolanje, da se je Fulvio konec leta 1955 dokončno naselil v Trstu ter slovenski prevod Materade iz leta 1989. Družina se je v Trst preselila že prej."
+          }
+        }
+      ],
+      "people": [
+        "fulvio-tomizza"
+      ],
+      "paragraphSources": [
+        [
+          "https://www.istrapedia.hr/en/natuknice/230/materada",
+          "https://www.persee.fr/doc/cei_0752-2878_1984_num_3_1_910"
+        ],
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi950280/"
+        ]
+      ]
+    },
+    {
+      "id": "vita-e-famiglia-nel-romanzo",
+      "years": "1935–1960",
+      "placeId": "materada",
+      "title": {
+        "it": "La vita documentata e la famiglia del romanzo",
+        "en": "Documented life and the novel’s family",
+        "sl": "Dokumentirano življenje in romaneskna družina"
+      },
+      "paragraphs": [
+        {
+          "it": "Le biografie documentano una famiglia reale composta da Ferdinando e Margherita, dai figli Nerio e Fulvio. Treccani riferisce che Ferdinando fu denunciato, incarcerato due volte e privato dei beni; nel 1953 tornò a Materada con Fulvio, dove morì. Dopo aver studiato a Capodistria e Belgrado, Fulvio si stabilì a Trieste alla fine del 1955, secondo la voce slovena.",
+          "en": "The biographies document a real family: Ferdinando and Margherita, with their sons Nerio and Fulvio. Treccani reports that Ferdinando was denounced, imprisoned twice and dispossessed; in 1953 he returned to Materada with Fulvio and died there. After studies in Koper and Belgrade, Fulvio settled in Trieste at the end of 1955, according to the Slovene biography.",
+          "sl": "Biografije dokumentirajo resnično družino: Ferdinanda in Margherito ter njuna sinova Neria in Fulvia. Treccani poroča, da je bil Ferdinando ovaden, dvakrat zaprt in razlaščen; leta 1953 se je s Fulviem vrnil v Materado, kjer je umrl. Po šolanju v Kopru in študiju v Beogradu se je Fulvio konec leta 1955 naselil v Trstu, navaja slovenska biografija."
+        },
+        {
+          "it": "Il catalogo Braidense registra la prima edizione di Materada, pubblicata da A. Mondadori a Milano nel 1960. La trama non è un fascicolo biografico: il romanzo segue una famiglia contadina e una scelta di partenza, mentre Treccani descrive l’opera come corale e costruita intorno ai Kozlovich. Le esperienze dell’autore entrano nella narrazione, ma la sua famiglia reale e quella dei personaggi non sono intercambiabili.",
+          "en": "The Braidense catalogue records the first edition of Materada, published by A. Mondadori in Milan in 1960. The plot is not a biographical file: the novel follows a farming family and a decision to leave, while Treccani describes it as a choral work built around the Kozlovich family. The author’s experiences inform the narrative, but his real family and the characters’ family are not interchangeable.",
+          "sl": "Katalog Braidense beleži prvo izdajo Materade, ki jo je A. Mondadori objavil v Milanu leta 1960. Zgodba ni biografski spis: roman spremlja kmečko družino in odločitev za odhod, Treccani pa delo opiše kot zborovski roman o Kozlovichih. Avtorjeve izkušnje so del pripovednega ozadja, vendar njegova resnična družina ni istovetna z družino literarnih oseb."
+        },
+        {
+          "it": "La scheda inglese dell’editore ambienta la vicenda narrativa nella primavera del 1955 e la segue attraverso Francesco Koslovic. La recensione slovena del 1962 la definisce insieme testimonianza del tempo e opera letteraria. Queste letture aiutano a distinguere il contesto storico dalla finzione, senza usare gli eventi narrati come prova di ciò che accadde alla famiglia Tomizza.",
+          "en": "The English publisher’s record sets the fictional story in spring 1955 and follows Francesco Koslovic. A 1962 Slovene review describes it both as testimony to its time and as a literary work. These readings help separate historical context from fiction, without treating the narrated events as proof of what happened to the Tomizza family.",
+          "sl": "Zapis angleškega založnika postavi literarno dogajanje v pomlad 1955 in spremlja Francesca Koslovica. Slovenska recenzija iz leta 1962 Materado opredeli hkrati kot pričevanje o času in literarno delo. To pomaga ločevati zgodovinsko ozadje od fikcije, ne da bi dogodke v romanu uporabljali kot dokaz o družini Tomizza."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Tomizza, Fulvio",
+          "url": "https://www.treccani.it/enciclopedia/fulvio-tomizza_%28Dizionario-Biografico%29/",
+          "by": "Giona Tuccini · Dizionario Biografico degli Italiani, vol. 96",
+          "date": "2019",
+          "detail": {
+            "it": "Biografia firmata: nascita a Giurizzani, formazione, spostamenti, lavoro alla Radio Trieste/RAI e uscita di Materada nel 1960. Distingue la famiglia reale Tomizza dalla trama corale costruita attorno ai Kozlovich.",
+            "en": "Signed biography: birth at Giurizzani, education, relocations, work at Radio Trieste/RAI and the 1960 publication of Materada. It distinguishes the real Tomizza family from the choral plot built around the Kozlovich family.",
+            "sl": "Podpisana biografija: rojstvo v Juricanih, šolanje, selitve, delo na Radiu Trst/RAI in izid romana Materada leta 1960. Ločuje resnično družino Tomizza od zborovske pripovedi o družini Kozlovich."
+          }
+        },
+        {
+          "title": "Tomizza, Fulvio (1935–1999)",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi950280/",
+          "by": "Robert Petaros · Primorski slovenski biografski leksikon, zv. 16 (1990); spletna izdaja Slovenska biografija (2013)",
+          "date": {
+            "it": "1990; edizione web 2013",
+            "en": "1990; online edition 2013",
+            "sl": "1990; spletna izdaja 2013"
+          },
+          "detail": {
+            "it": "Voce firmata da Robert Petaros e basata sul PSBL. Registra la nascita e la morte, le tappe scolastiche, il trasferimento definitivo di Fulvio a Trieste alla fine del 1955 e la traduzione slovena di Materada del 1989. Segnala che la famiglia era giunta a Trieste prima del suo ritorno definitivo.",
+            "en": "Robert Petaros’s signed entry, based on the PSBL. It records birth and death dates, schooling, Fulvio’s permanent move to Trieste at the end of 1955 and a 1989 Slovene translation of Materada. It says the family had reached Trieste before his final return.",
+            "sl": "Podpisano geslo Roberta Petarosa po PSBL. Navaja rojstvo in smrt, šolanje, da se je Fulvio konec leta 1955 dokončno naselil v Trstu ter slovenski prevod Materade iz leta 1989. Družina se je v Trst preselila že prej."
+          }
+        },
+        {
+          "title": "Materada : romanzo",
+          "url": "https://opac.braidense.org/bid/CFI0000212",
+          "by": "Biblioteca Nazionale Braidense · OPAC SBN",
+          "date": "Milano : A. Mondadori, 1960",
+          "detail": {
+            "it": "Record bibliografico della prima edizione italiana: titolo, autore, luogo, editore e anno. Il catalogo non è il testo del romanzo e non certifica la verità storica della trama.",
+            "en": "Bibliographic record for the first Italian edition: title, author, place, publisher and year. The catalogue is not the novel’s text and does not certify the plot as historical fact.",
+            "sl": "Bibliografski zapis prve italijanske izdaje: naslov, avtor, kraj, založnik in leto. Katalog ni besedilo romana in ne potrjuje zgodovinske resničnosti zgodbe."
+          }
+        },
+        {
+          "title": "Materada",
+          "url": "https://nupress.northwestern.edu/9780810117594/materada/",
+          "by": "Northwestern University Press · trad. Russell Scott Valentino",
+          "date": "English edition, December 1999",
+          "detail": {
+            "it": "Scheda dell’edizione inglese: traduttore, editore, anno e sinossi. La sinossi situa la vicenda nella primavera del 1955 e la segue attraverso Francesco Koslovic; la voce non è una biografia dell’autore.",
+            "en": "English-edition record: translator, publisher, year and synopsis. The synopsis sets the story in spring 1955 and follows Francesco Koslovic; it is not a biography of the author.",
+            "sl": "Zapis angleške izdaje: prevajalec, založnik, leto in vsebina. Sinopsis postavi zgodbo v pomlad 1955 in spremlja Francesca Koslovica; ne gre za avtorjevo biografijo."
+          }
+        },
+        {
+          "title": "Fulvio Tomizza in MATERADA",
+          "url": "https://www.dlib.si/stream/URN%3ANBN%3ASI%3ADOC-KZQFDU9G/fc00310e-96c1-4940-b5a7-63eade506a73/PDF#page=1",
+          "by": "Josip Tavčar · Naša sodobnost, let. 10, št. 8/9",
+          "date": "1962, pp. 818–820; digitalizzato da NUK/dLib.si",
+          "detail": {
+            "it": "Recensione slovena firmata, consultabile nel facsimile dLib.si. Identifica l’esordio Mondadori nei primi giorni di dicembre 1960 e valuta Materada come opera letteraria oltre che documento del tempo. Propone il 1950 per il trasferimento della famiglia a Trieste; le biografie successive distinguono più spostamenti.",
+            "en": "Signed Slovene review available as a dLib.si facsimile. It dates the Mondadori debut to early December 1960 and reads Materada as literature as well as a document of its time. It gives 1950 for the family’s move to Trieste; later biographies distinguish several relocations.",
+            "sl": "Podpisana slovenska recenzija je dostopna kot faksimile na dLib.si. Izid pri Mondadoriju umešča v prve dni decembra 1960 in Materado obravnava kot literarno delo ter dokument časa. Za selitev družine v Trst navaja leto 1950; poznejše biografije ločujejo več selitev."
+          }
+        }
+      ],
+      "people": [
+        "fulvio-tomizza"
+      ],
+      "paragraphSources": [
+        [
+          "https://www.treccani.it/enciclopedia/fulvio-tomizza_%28Dizionario-Biografico%29/",
+          "https://www.slovenska-biografija.si/oseba/sbi950280/"
+        ],
+        [
+          "https://opac.braidense.org/bid/CFI0000212",
+          "https://www.treccani.it/enciclopedia/fulvio-tomizza_%28Dizionario-Biografico%29/"
+        ],
+        [
+          "https://nupress.northwestern.edu/9780810117594/materada/",
+          "https://www.dlib.si/stream/URN%3ANBN%3ASI%3ADOC-KZQFDU9G/fc00310e-96c1-4940-b5a7-63eade506a73/PDF#page=1"
+        ]
+      ]
+    },
+    {
+      "id": "partenze-e-voce-di-nerio",
+      "years": "1950–1955",
+      "placeId": "trieste",
+      "title": {
+        "it": "Più partenze, una memoria familiare",
+        "en": "Several departures, a family memory",
+        "sl": "Več selitev, družinski spomin"
+      },
+      "paragraphs": [
+        {
+          "it": "Le fonti non riducono la storia familiare a una sola partenza. La recensione slovena del 1962 colloca nel 1950 il trasferimento della famiglia a Trieste; la voce del PSBL dice che la famiglia era arrivata prima del ritorno definitivo di Fulvio, collocato alla fine del 1955. Treccani ricostruisce inoltre il ritorno di padre e figlio a Materada nel 1953 e il periodo di studio di Fulvio a Belgrado nel 1954. Manteniamo distinti questi passaggi, senza dedurre la data reale dal romanzo ambientato nella primavera 1955.",
+          "en": "The sources do not reduce the family’s history to one departure. The 1962 Slovene review dates the family’s move to Trieste to 1950; the PSBL says they had arrived before Fulvio’s final return, placed at the end of 1955. Treccani also recounts father and son returning to Materada in 1953 and Fulvio’s studies in Belgrade in 1954. We keep these movements distinct and do not infer a real date from a novel set in spring 1955.",
+          "sl": "Viri družinske zgodovine ne strnejo v en sam odhod. Slovenska recenzija iz leta 1962 postavi selitev družine v Trst v leto 1950; PSBL navaja, da je družina prišla prej kot Fulvio, ki se je dokončno naselil konec leta 1955. Treccani opisuje tudi vrnitev očeta in sina v Materado leta 1953; leta 1954 je Fulvio študiral v Beogradu. Te premike ohranjamo ločene in datuma iz romana, postavljenega v pomlad 1955, ne prenašamo na avtorjevo življenje."
+        },
+        {
+          "it": "Nel 2013 il Messaggero Veneto riportò i ricordi del fratello maggiore Nerio: i due leggevano gli stessi libri e il teatro contribuì alla vocazione di Fulvio. È una voce familiare raccolta dalla stampa, distinta sia dalla biografia critica sia dal narratore di Materada; non la trattiamo come documento d’archivio.",
+          "en": "In 2013, Messaggero Veneto reported memories from older brother Nerio: the two read the same books, and theatre helped shape Fulvio’s vocation. This is a family voice reported by a newspaper, distinct from both the critical biography and Materada’s narrator; we do not treat it as an archival document.",
+          "sl": "Leta 2013 je Messaggero Veneto objavil spomine starejšega brata Neria: brata sta brala iste knjige, Fulvio pa se je pozneje zanimal za gledališče. To je družinski glas, posredovan v časopisu, ločen od kritične biografije in pripovedovalca v Materadi; ne obravnavamo ga kot arhivski dokument."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Fulvio Tomizza in MATERADA",
+          "url": "https://www.dlib.si/stream/URN%3ANBN%3ASI%3ADOC-KZQFDU9G/fc00310e-96c1-4940-b5a7-63eade506a73/PDF#page=1",
+          "by": "Josip Tavčar · Naša sodobnost, let. 10, št. 8/9",
+          "date": "1962, pp. 818–820; digitalizzato da NUK/dLib.si",
+          "detail": {
+            "it": "Recensione slovena firmata, consultabile nel facsimile dLib.si. Identifica l’esordio Mondadori nei primi giorni di dicembre 1960 e valuta Materada come opera letteraria oltre che documento del tempo. Propone il 1950 per il trasferimento della famiglia a Trieste; le biografie successive distinguono più spostamenti.",
+            "en": "Signed Slovene review available as a dLib.si facsimile. It dates the Mondadori debut to early December 1960 and reads Materada as literature as well as a document of its time. It gives 1950 for the family’s move to Trieste; later biographies distinguish several relocations.",
+            "sl": "Podpisana slovenska recenzija je dostopna kot faksimile na dLib.si. Izid pri Mondadoriju umešča v prve dni decembra 1960 in Materado obravnava kot literarno delo ter dokument časa. Za selitev družine v Trst navaja leto 1950; poznejše biografije ločujejo več selitev."
+          }
+        },
+        {
+          "title": "Tomizza, Fulvio (1935–1999)",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi950280/",
+          "by": "Robert Petaros · Primorski slovenski biografski leksikon, zv. 16 (1990); spletna izdaja Slovenska biografija (2013)",
+          "date": {
+            "it": "1990; edizione web 2013",
+            "en": "1990; online edition 2013",
+            "sl": "1990; spletna izdaja 2013"
+          },
+          "detail": {
+            "it": "Voce firmata da Robert Petaros e basata sul PSBL. Registra la nascita e la morte, le tappe scolastiche, il trasferimento definitivo di Fulvio a Trieste alla fine del 1955 e la traduzione slovena di Materada del 1989. Segnala che la famiglia era giunta a Trieste prima del suo ritorno definitivo.",
+            "en": "Robert Petaros’s signed entry, based on the PSBL. It records birth and death dates, schooling, Fulvio’s permanent move to Trieste at the end of 1955 and a 1989 Slovene translation of Materada. It says the family had reached Trieste before his final return.",
+            "sl": "Podpisano geslo Roberta Petarosa po PSBL. Navaja rojstvo in smrt, šolanje, da se je Fulvio konec leta 1955 dokončno naselil v Trstu ter slovenski prevod Materade iz leta 1989. Družina se je v Trst preselila že prej."
+          }
+        },
+        {
+          "title": "Tomizza, Fulvio",
+          "url": "https://www.treccani.it/enciclopedia/fulvio-tomizza_%28Dizionario-Biografico%29/",
+          "by": "Giona Tuccini · Dizionario Biografico degli Italiani, vol. 96",
+          "date": "2019",
+          "detail": {
+            "it": "Biografia firmata: nascita a Giurizzani, formazione, spostamenti, lavoro alla Radio Trieste/RAI e uscita di Materada nel 1960. Distingue la famiglia reale Tomizza dalla trama corale costruita attorno ai Kozlovich.",
+            "en": "Signed biography: birth at Giurizzani, education, relocations, work at Radio Trieste/RAI and the 1960 publication of Materada. It distinguishes the real Tomizza family from the choral plot built around the Kozlovich family.",
+            "sl": "Podpisana biografija: rojstvo v Juricanih, šolanje, selitve, delo na Radiu Trst/RAI in izid romana Materada leta 1960. Ločuje resnično družino Tomizza od zborovske pripovedi o družini Kozlovich."
+          }
+        },
+        {
+          "title": "Fulvio Tomizza, il ricordo del fratello",
+          "url": "https://www.messaggeroveneto.it/cronaca/fulvio-tomizza-il-ricordo-del-fratello-x6di7ss7",
+          "by": "Messaggero Veneto · Nerio Tomizza, ricordo familiare riportato dalla testata",
+          "date": "5 novembre 2013",
+          "detail": {
+            "it": "Il fratello maggiore Nerio ricorda la lettura condivisa e il successivo interesse di Fulvio per il teatro. È una memoria familiare riferita dalla stampa, non un documento sul contenuto del romanzo.",
+            "en": "Older brother Nerio recalls their shared reading and Fulvio’s later interest in theatre. This is a family memory reported by the newspaper, not evidence about the novel’s plot.",
+            "sl": "Starejši brat Nerio se spominja skupnega branja in Fulvio pozneje zanimal za gledališče. Gre za družinski spomin v časopisnem poročilu, ne za dokaz o zgodbi romana."
+          }
+        }
+      ],
+      "people": [
+        "fulvio-tomizza"
+      ],
+      "paragraphSources": [
+        [
+          "https://www.dlib.si/stream/URN%3ANBN%3ASI%3ADOC-KZQFDU9G/fc00310e-96c1-4940-b5a7-63eade506a73/PDF#page=1",
+          "https://www.slovenska-biografija.si/oseba/sbi950280/",
+          "https://www.treccani.it/enciclopedia/fulvio-tomizza_%28Dizionario-Biografico%29/"
+        ],
+        [
+          "https://www.messaggeroveneto.it/cronaca/fulvio-tomizza-il-ricordo-del-fratello-x6di7ss7",
+          "https://www.treccani.it/enciclopedia/fulvio-tomizza_%28Dizionario-Biografico%29/"
+        ]
+      ]
+    },
+    {
+      "id": "italiano-e-voci-locali",
+      "years": "1960–1995",
+      "placeId": "materada",
+      "title": {
+        "it": "Scrivere in italiano, ascoltare più voci",
+        "en": "Writing in Italian, listening across languages",
+        "sl": "Pisati v italijanščini, poslušati več jezikov"
+      },
+      "paragraphs": [
+        {
+          "it": "Gli studi descrivono Materada come un romanzo in italiano neostandard: i personaggi usano voci croate e Sanja Roić conta oltre quaranta prestiti alloglotti complessivi. La ricerca di Roić e Ante Brala analizza questi prestiti anche in rapporto al cambio di codice; Cristina Benussi discute gli elementi slavi integrati nel contesto italiano. Sono scelte letterarie documentate, non la trascrizione di un’intera comunità che avrebbe parlato in modo uniforme.",
+          "en": "Studies describe Materada as a novel in neo-standard Italian: its characters use Croatian words, and Sanja Roić counts more than forty alloglot loans overall. Roić and Ante Brala examine these loans in relation to code-switching; Cristina Benussi discusses Slavic elements integrated into an Italian context. These are documented literary choices, not a transcript of an entire community speaking uniformly.",
+          "sl": "Študije opisujejo Materado kot roman v novostandardni italijanščini: osebe uporabljajo hrvaške izraze, Sanja Roić pa navaja več kot štirideset izposojenk iz drugih jezikov skupaj. Roić in Ante Brala te izposojenke obravnavata tudi v povezavi z menjavanjem kodov; Cristina Benussi razpravlja o slovanskih prvinah v italijanskem besedilnem okolju. Gre za dokumentirane literarne izbire, ne za prepis enotnega govora celotne skupnosti."
+        },
+        {
+          "it": "Nel saggio autobiografico «Uno scrittore tra due dialetti di matrice linguistica diversa», scritto nel 1995 e poi raccolto in «Alle spalle di Trieste», Tomizza descrive il dialetto dell’infanzia e il suo rapporto con italiano, croato e sloveno. Sanja Roić riprende il passo per chiedersi come parlassero fra loro i personaggi e perché il narratore racconti la loro storia in italiano.",
+          "en": "In a 1995 autobiographical essay later collected in «Alle spalle di Trieste», Tomizza described how the dialect he knew as a child related to Italian, Croatian and Slovene. Sanja Roić cites this passage when she asks how the characters might have spoken to each other and why the narrator tells their story in Italian.",
+          "sl": "V avtobiografskem eseju iz leta 1995, pozneje objavljenem v zbirki »Alle spalle di Trieste«, je Tomizza opisal narečje svojega otroštva in njegovo razmerje do italijanščine, hrvaščine in slovenščine. Sanja Roić se na ta odlomek opre ob vprašanju, kako bi se liki pogovarjali med seboj in zakaj pripovedovalec njihovo zgodbo pripoveduje v italijanščini."
+        },
+        {
+          "it": "La circolazione del libro ha attraversato più lingue: la biografia slovena registra estratti tradotti già nel 1961 e l’edizione slovena del 1989; negli Stati Uniti Northwestern University Press pubblicò nel 1999 la traduzione di Russell Scott Valentino. Questi cataloghi documentano le edizioni, non autorizzano a confondere traduzione e testimonianza diretta.",
+          "en": "The book circulated across languages: the Slovene biography records translated excerpts in 1961 and a full Slovene edition in 1989; Northwestern University Press published Russell Scott Valentino’s English translation in 1999. These records document editions, not a direct testimony about events.",
+          "sl": "Knjiga je krožila v več jezikih: slovenska biografija beleži prevedene odlomke že leta 1961 in slovensko izdajo iz leta 1989; Northwestern University Press je leta 1999 objavil prevod Russella Scotta Valentina v angleščino. Katalogi dokumentirajo izdaje, ne pa neposrednega pričevanja o dogodkih."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Personaggi e destino di frontiera in Fulvio Tomizza",
+          "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110640069-006/pdf#page=3",
+          "by": "Sanja Roić · in Confini, identità, appartenenze, a cura di Angela Fabris e Ilvano Caliaro",
+          "date": "2020, pp. 85–94 · De Gruyter, open access",
+          "detail": {
+            "it": "Studio accademico: distingue l’intreccio di motivi autobiografici e finzionali. Alle pp. 87–88 descrive l’italiano neostandard del romanzo e la presenza di voci croate; conta oltre quaranta prestiti alloglotti complessivi e cita il saggio dell’autore Uno scrittore tra due dialetti di matrice linguistica diversa.",
+            "en": "Scholarly chapter: distinguishes the interweaving of autobiographical and fictional motives. Pages 87–88 describe the novel’s neo-standard Italian and Croatian words; Roić counts more than forty alloglot loans overall and cites the author’s essay Uno scrittore tra due dialetti di matrice linguistica diversa.",
+            "sl": "Znanstveno poglavje ločuje preplet avtobiografskih in fikcijskih motivov. Na str. 87–88 opiše novostandardno italijanščino romana in hrvaške izraze; Roić navaja več kot štirideset neitalijanskih izposojenk skupaj ter omenja avtorjev esej Uno scrittore tra due dialetti di matrice linguistica diversa."
+          }
+        },
+        {
+          "title": "Materada oltre i confini linguistici",
+          "url": "https://www.croris.hr/crosbi/publikacija/prilog-casopis/193708",
+          "by": "Sanja Roić e Ante Brala · Italica Belgradensia, 1",
+          "date": "2013, pp. 70–82",
+          "detail": {
+            "it": "Scheda di contributo scientifico originale: studio sociolinguistico dei prestiti croati e della commutazione di codice nel romanzo. Il record non fornisce il testo integrale.",
+            "en": "Record of an original scholarly article: a sociolinguistic study of Croatian loanwords and code-switching in the novel. The record does not provide the full text.",
+            "sl": "Zapis izvirnega znanstvenega članka: sociolingvistična raziskava hrvaških izposojenk in menjavanja kodov v romanu. Zapis ne ponuja celotnega besedila."
+          }
+        },
+        {
+          "title": "Letterature e lingue sul confine orientale",
+          "url": "https://arts.units.it/bitstream/11368/2880701/1/Letterature%20e%20lingue%20sul%20confine%20orientale.pdf#page=5",
+          "by": "Cristina Benussi · Languages Cultures Media, 3(1)",
+          "date": "2016, printed p. 34",
+          "detail": {
+            "it": "Saggio in italiano dell’Università di Trieste. La pagina 34 discute Materada e gli elementi slavi integrati nel contesto italiano; gli esempi del romanzo non sono riprodotti nel dossier.",
+            "en": "Italian-language study from the University of Trieste. Page 34 discusses Materada and Slavic elements integrated into an Italian context; the novel’s examples are not reproduced here.",
+            "sl": "Italijanskojezična študija Univerze v Trstu. Stran 34 obravnava Materado in slovanske prvine v italijanskem besedilnem okolju; primerov iz romana v dosjeju ne prepisujemo."
+          }
+        },
+        {
+          "title": "Tomizza, Fulvio (1935–1999)",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi950280/",
+          "by": "Robert Petaros · Primorski slovenski biografski leksikon, zv. 16 (1990); spletna izdaja Slovenska biografija (2013)",
+          "date": {
+            "it": "1990; edizione web 2013",
+            "en": "1990; online edition 2013",
+            "sl": "1990; spletna izdaja 2013"
+          },
+          "detail": {
+            "it": "Voce firmata da Robert Petaros e basata sul PSBL. Registra la nascita e la morte, le tappe scolastiche, il trasferimento definitivo di Fulvio a Trieste alla fine del 1955 e la traduzione slovena di Materada del 1989. Segnala che la famiglia era giunta a Trieste prima del suo ritorno definitivo.",
+            "en": "Robert Petaros’s signed entry, based on the PSBL. It records birth and death dates, schooling, Fulvio’s permanent move to Trieste at the end of 1955 and a 1989 Slovene translation of Materada. It says the family had reached Trieste before his final return.",
+            "sl": "Podpisano geslo Roberta Petarosa po PSBL. Navaja rojstvo in smrt, šolanje, da se je Fulvio konec leta 1955 dokončno naselil v Trstu ter slovenski prevod Materade iz leta 1989. Družina se je v Trst preselila že prej."
+          }
+        },
+        {
+          "title": "Materada",
+          "url": "https://nupress.northwestern.edu/9780810117594/materada/",
+          "by": "Northwestern University Press · trad. Russell Scott Valentino",
+          "date": "English edition, December 1999",
+          "detail": {
+            "it": "Scheda dell’edizione inglese: traduttore, editore, anno e sinossi. La sinossi situa la vicenda nella primavera del 1955 e la segue attraverso Francesco Koslovic; la voce non è una biografia dell’autore.",
+            "en": "English-edition record: translator, publisher, year and synopsis. The synopsis sets the story in spring 1955 and follows Francesco Koslovic; it is not a biography of the author.",
+            "sl": "Zapis angleške izdaje: prevajalec, založnik, leto in vsebina. Sinopsis postavi zgodbo v pomlad 1955 in spremlja Francesca Koslovica; ne gre za avtorjevo biografijo."
+          }
+        }
+      ],
+      "people": [
+        "fulvio-tomizza"
+      ],
+      "paragraphSources": [
+        [
+          "https://www.degruyterbrill.com/document/doi/10.1515/9783110640069-006/pdf#page=3",
+          "https://www.croris.hr/crosbi/publikacija/prilog-casopis/193708",
+          "https://arts.units.it/bitstream/11368/2880701/1/Letterature%20e%20lingue%20sul%20confine%20orientale.pdf#page=5"
+        ],
+        [
+          "https://www.degruyterbrill.com/document/doi/10.1515/9783110640069-006/pdf#page=3"
+        ],
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi950280/",
+          "https://nupress.northwestern.edu/9780810117594/materada/"
+        ]
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "fulvio-tomizza",
+      "name": "Fulvio Tomizza",
+      "placeId": "giurizzani",
+      "otherPlaceIds": [
+        "materada",
+        "trieste"
+      ],
+      "era": "esodo",
+      "when": "1935–1999",
+      "publishedOn": "2026-12-02",
+      "place": {
+        "it": "Giurizzani, parrocchia di Materada; Umago e Trieste",
+        "en": "Juricani, Materada parish; Umag and Trieste",
+        "sl": "Juricani, župnija Materada; Umag in Trst"
+      },
+      "title": {
+        "it": "Uno scrittore tra Materada e Trieste",
+        "en": "A writer between Materada and Trieste",
+        "sl": "Pisatelj med Materado in Trst"
+      },
+      "intro": {
+        "it": "Nato a Giurizzani nel 1935, Fulvio Tomizza raggiunse Trieste dopo anni di studio, ritorni e separazioni familiari. Il primo romanzo Materada (1960) intreccia motivi autobiografici e finzione: la famiglia narrata non è un verbale della sua famiglia reale.",
+        "en": "Born in Juricani in 1935, Fulvio Tomizza reached Trieste after years of study, returns and family separations. His first novel, Materada (1960), interweaves autobiographical motives and fiction; its family is not a record of his own.",
+        "sl": "Fulvio Tomizza, rojen leta 1935 v naselju Juricani, se je po letih šolanja, vrnitev in družinskih ločitev naselil v Trstu. Prvi roman Materada (1960) prepleta avtobiografske motive in fikcijo; družina v njem ni zapis njegove lastne družine."
+      },
+      "headings": [
+        {
+          "it": "Giurizzani e la famiglia",
+          "en": "Giurizzani and his family",
+          "sl": "Juricani in družina"
+        },
+        {
+          "it": "Trieste, la scrittura, il confine",
+          "en": "Trieste, writing and the border",
+          "sl": "Trst, pisanje in meja"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Le biografie registrano la nascita il 26 gennaio 1935 a Giurizzani, nella parrocchia di Materada, e la morte a Trieste il 21 maggio 1999. I genitori erano Ferdinando e Margherita; il fratello maggiore Nerio. La famiglia attraversò più trasferimenti: il padre tornò a Materada nel 1953 con Fulvio, mentre il figlio dopo gli studi a Belgrado si stabilì a Trieste alla fine del 1955.",
+          "en": "The biographies record his birth on 26 January 1935 at Juricani, in the parish of Materada, and his death in Trieste on 21 May 1999. His parents were Ferdinando and Margherita; his older brother was Nerio. The family moved more than once: his father returned to Materada with Fulvio in 1953, while Fulvio settled in Trieste at the end of 1955 after studying in Belgrade.",
+          "sl": "Biografije navajajo rojstvo 26. januarja 1935 v naselju Juricani, v župniji Materada, in smrt v Trstu 21. maja 1999. Starša sta bila Ferdinando in Margherita, starejši brat Nerio. Družina se je selila večkrat: oče se je leta 1953 s Fulviom vrnil v Materado, Fulvio pa se je po študiju v Beogradu konec leta 1955 naselil v Trstu."
+        },
+        {
+          "it": "Dopo studi a Capodistria, Gorizia e Belgrado, Tomizza lavorò a Radio Trieste e poi alla RAI. La prima edizione di Materada uscì da Mondadori nel 1960. L’autore tornò spesso a scrivere della parlata e dei paesaggi istriani; le sue pagine autobiografiche aiutano a capire il luogo d’origine, mentre i personaggi del romanzo restano costruzioni letterarie.",
+          "en": "After studying in Koper, Gorizia and Belgrade, Tomizza worked at Radio Trieste and later for RAI. Mondadori published the first edition of Materada in 1960. He returned often to Istrian speech and landscapes; his autobiographical pages help describe his native place, while the novel’s characters remain literary constructions.",
+          "sl": "Po šolanju v Kopru, Gorici in Beogradu je Tomizza delal na Radiu Trst in pozneje pri RAI. Mondadori je prvo izdajo Materade objavil leta 1960. Pisatelj se je vračal k istrskemu govoru in pokrajini; avtobiografske strani osvetljujejo domači kraj, osebe v romanu pa ostajajo literarne konstrukcije."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.treccani.it/enciclopedia/fulvio-tomizza_%28Dizionario-Biografico%29/",
+          "https://www.slovenska-biografija.si/oseba/sbi950280/"
+        ],
+        [
+          "https://www.treccani.it/enciclopedia/fulvio-tomizza_%28Dizionario-Biografico%29/",
+          "https://opac.braidense.org/bid/CFI0000212",
+          "https://www.persee.fr/doc/cei_0752-2878_1984_num_3_1_910"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Tomizza, Fulvio",
+          "url": "https://www.treccani.it/enciclopedia/fulvio-tomizza_%28Dizionario-Biografico%29/",
+          "by": "Giona Tuccini · Dizionario Biografico degli Italiani, vol. 96",
+          "date": "2019",
+          "detail": {
+            "it": "Biografia firmata: nascita a Giurizzani, formazione, spostamenti, lavoro alla Radio Trieste/RAI e uscita di Materada nel 1960. Distingue la famiglia reale Tomizza dalla trama corale costruita attorno ai Kozlovich.",
+            "en": "Signed biography: birth at Giurizzani, education, relocations, work at Radio Trieste/RAI and the 1960 publication of Materada. It distinguishes the real Tomizza family from the choral plot built around the Kozlovich family.",
+            "sl": "Podpisana biografija: rojstvo v Juricanih, šolanje, selitve, delo na Radiu Trst/RAI in izid romana Materada leta 1960. Ločuje resnično družino Tomizza od zborovske pripovedi o družini Kozlovich."
+          }
+        },
+        {
+          "title": "Tomizza, Fulvio (1935–1999)",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi950280/",
+          "by": "Robert Petaros · Primorski slovenski biografski leksikon, zv. 16 (1990); spletna izdaja Slovenska biografija (2013)",
+          "date": {
+            "it": "1990; edizione web 2013",
+            "en": "1990; online edition 2013",
+            "sl": "1990; spletna izdaja 2013"
+          },
+          "detail": {
+            "it": "Voce firmata da Robert Petaros e basata sul PSBL. Registra la nascita e la morte, le tappe scolastiche, il trasferimento definitivo di Fulvio a Trieste alla fine del 1955 e la traduzione slovena di Materada del 1989. Segnala che la famiglia era giunta a Trieste prima del suo ritorno definitivo.",
+            "en": "Robert Petaros’s signed entry, based on the PSBL. It records birth and death dates, schooling, Fulvio’s permanent move to Trieste at the end of 1955 and a 1989 Slovene translation of Materada. It says the family had reached Trieste before his final return.",
+            "sl": "Podpisano geslo Roberta Petarosa po PSBL. Navaja rojstvo in smrt, šolanje, da se je Fulvio konec leta 1955 dokončno naselil v Trstu ter slovenski prevod Materade iz leta 1989. Družina se je v Trst preselila že prej."
+          }
+        },
+        {
+          "title": "Autoritratto: uomo e scrittore di frontiera",
+          "url": "https://www.persee.fr/doc/cei_0752-2878_1984_num_3_1_910",
+          "by": "Fulvio Tomizza · Novecento / Filigrana (Cahiers d’études italiennes), n. 3",
+          "date": "1984, pp. 141–155",
+          "detail": {
+            "it": "Testo autobiografico firmato. Tomizza descrive la parrocchia di Materada, i villaggi attorno alla chiesa e la distanza da Umago. È una testimonianza dell’autore sui luoghi d’origine, non una conferma degli eventi del romanzo.",
+            "en": "Signed autobiographical essay. Tomizza describes the parish of Materada, the hamlets around its church and its distance from Umag. It is his account of his native landscape, not proof of the novel’s events.",
+            "sl": "Podpisani avtobiografski esej. Tomizza opiše župnijo Materada, vasi okoli cerkve in oddaljenost od Umaga. Gre za avtorjev opis domače pokrajine, ne za dokaz dogodkov v romanu."
+          }
+        },
+        {
+          "title": "Materada : romanzo",
+          "url": "https://opac.braidense.org/bid/CFI0000212",
+          "by": "Biblioteca Nazionale Braidense · OPAC SBN",
+          "date": "Milano : A. Mondadori, 1960",
+          "detail": {
+            "it": "Record bibliografico della prima edizione italiana: titolo, autore, luogo, editore e anno. Il catalogo non è il testo del romanzo e non certifica la verità storica della trama.",
+            "en": "Bibliographic record for the first Italian edition: title, author, place, publisher and year. The catalogue is not the novel’s text and does not certify the plot as historical fact.",
+            "sl": "Bibliografski zapis prve italijanske izdaje: naslov, avtor, kraj, založnik in leto. Katalog ni besedilo romana in ne potrjuje zgodovinske resničnosti zgodbe."
+          }
+        },
+        {
+          "title": "Materada",
+          "url": "https://nupress.northwestern.edu/9780810117594/materada/",
+          "by": "Northwestern University Press · trad. Russell Scott Valentino",
+          "date": "English edition, December 1999",
+          "detail": {
+            "it": "Scheda dell’edizione inglese: traduttore, editore, anno e sinossi. La sinossi situa la vicenda nella primavera del 1955 e la segue attraverso Francesco Koslovic; la voce non è una biografia dell’autore.",
+            "en": "English-edition record: translator, publisher, year and synopsis. The synopsis sets the story in spring 1955 and follows Francesco Koslovic; it is not a biography of the author.",
+            "sl": "Zapis angleške izdaje: prevajalec, založnik, leto in vsebina. Sinopsis postavi zgodbo v pomlad 1955 in spremlja Francesca Koslovica; ne gre za avtorjevo biografijo."
+          }
+        },
+        {
+          "title": "Fulvio Tomizza.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Fulvio_Tomizza.jpg",
+          "by": "Autore non identificato nella scheda Commons; nota di caricamento: Vittoriano Rastelli",
+          "date": "25 gennaio 1975 · Epoca, n. 1268, anno XXVI, p. 64",
+          "detail": {
+            "it": "Ritratto riprodotto da una rivista italiana; la pagina Commons lo marca pubblico dominio in Italia (PD-Italy) e applica PD-1996 per gli Stati Uniti. La scheda dichiara autore ignoto, mentre la nota di caricamento cita Vittoriano Rastelli: l’attribuzione resta incerta.",
+            "en": "Portrait reproduced from an Italian magazine; the Commons page marks it public domain in Italy (PD-Italy) and applies PD-1996 for the United States. The page lists an unknown author, while the upload note names Vittoriano Rastelli; attribution remains uncertain.",
+            "sl": "Portret je objavila italijanska revija; stran Commons ga označuje kot javno domeno v Italiji (PD-Italy) in za ZDA navaja PD-1996. Stran navaja neznanega avtorja, opomba ob nalaganju pa omenja Vittoriana Rastellija; pripis avtorstva ostaja negotov."
+          }
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Una biografia e una finzione corale",
+          "en": "A life and a choral fiction",
+          "sl": "Življenje in zborovska fikcija"
+        },
+        "body": {
+          "it": "Treccani e il PSBL documentano la vita di Fulvio Tomizza; la prima edizione del 1960 e gli studi critici mostrano Materada come romanzo che intreccia esperienza e invenzione.",
+          "en": "Treccani and the PSBL document Fulvio Tomizza’s life; the 1960 first edition and literary studies present Materada as a novel that joins experience and invention.",
+          "sl": "Treccani in PSBL dokumentirata življenje Fulvia Tomizze; prva izdaja iz leta 1960 in literarne študije kažejo Materado kot roman, ki prepleta izkušnjo in izmišljijo."
+        },
+        "sourceUrl": "https://www.treccani.it/enciclopedia/fulvio-tomizza_%28Dizionario-Biografico%29/"
+      },
+      "useStudyImage": true
+    }
+  ],
+  "image": {
+    "src": "assets/tomizza-portrait-1975.jpg",
+    "width": 237,
+    "height": 341,
+    "title": {
+      "it": "Fulvio Tomizza, 25 gennaio 1975",
+      "en": "Fulvio Tomizza, 25 January 1975",
+      "sl": "Fulvio Tomizza, 25. januarja 1975"
+    },
+    "creator": {
+      "it": "Autore non identificato; la nota di caricamento Commons cita Vittoriano Rastelli",
+      "en": "Author unidentified; the Commons upload note names Vittoriano Rastelli",
+      "sl": "Avtor ni znan; opomba ob nalaganju Commons omenja Vittoriana Rastellija"
+    },
+    "alt": {
+      "it": "Ritratto fotografico in bianco e nero di Fulvio Tomizza, in giacca e cravatta.",
+      "en": "Black-and-white photographic portrait of Fulvio Tomizza in a jacket and tie.",
+      "sl": "Črno-beli fotografski portret Fulvia Tomizze v suknjiču in kravati."
+    },
+    "credit": {
+      "it": "Riproduzione da Epoca, n. 1268, anno XXVI, 25 gennaio 1975, p. 64. La pagina Commons dichiara il pubblico dominio in Italia (PD-Italy) e riporta PD-1996 per gli Stati Uniti. La scheda indica autore ignoto, mentre la nota di caricamento nomina Vittoriano Rastelli: l’attribuzione resta incerta.",
+      "en": "Reproduction from Epoca, no. 1268, year XXVI, 25 January 1975, p. 64. The Commons page marks it public domain in Italy (PD-Italy) and lists PD-1996 for the United States. The page gives no author, while the upload note names Vittoriano Rastelli; attribution remains uncertain.",
+      "sl": "Reprodukcija iz revije Epoca, št. 1268, letnik XXVI, 25. januar 1975, str. 64. Stran Commons navaja javno domeno v Italiji (PD-Italy) in PD-1996 za ZDA. Stran navaja neznanega avtorja, opomba ob nalaganju pa omenja Vittoriana Rastellija; pripis ostaja negotov."
+    },
+    "shareSrc": "assets/tomizza-1975-social.jpg",
+    "shareAlt": {
+      "it": "Ritratto fotografico di Fulvio Tomizza pubblicato sulla rivista Epoca nel 1975.",
+      "en": "Photographic portrait of Fulvio Tomizza published in Epoca magazine in 1975.",
+      "sl": "Fotografski portret Fulvia Tomizze, objavljen v reviji Epoca leta 1975."
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Fulvio_Tomizza.jpg",
+    "license": "Public domain per Commons PD-Italy and PD-1996 notices; attribution uncertain on source page",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-Italy",
+    "catalogue": {
+      "id": "fulvio-tomizza-epoca-1975-commons",
+      "title": {
+        "it": "Ritratto di Fulvio Tomizza",
+        "en": "Portrait of Fulvio Tomizza",
+        "sl": "Portret Fulvia Tomizze"
+      },
+      "originalTitle": "Fulvio Tomizza.jpg",
+      "by": {
+        "it": "Autore ignoto secondo la scheda Commons; Vittoriano Rastelli nella nota di caricamento",
+        "en": "Unknown author per the Commons page; Vittoriano Rastelli in the upload note",
+        "sl": "Neznani avtor po strani Commons; opomba ob nalaganju navaja Vittoriana Rastellija"
+      },
+      "date": "1975-01-25",
+      "topic": "Ritratto e luoghi",
+      "rights": {
+        "it": "Ritratto riprodotto da una rivista italiana; la pagina Commons lo marca pubblico dominio in Italia (PD-Italy) e applica PD-1996 per gli Stati Uniti. La scheda dichiara autore ignoto, mentre la nota di caricamento cita Vittoriano Rastelli: l’attribuzione resta incerta.",
+        "en": "Portrait reproduced from an Italian magazine; the Commons page marks it public domain in Italy (PD-Italy) and applies PD-1996 for the United States. The page lists an unknown author, while the upload note names Vittoriano Rastelli; attribution remains uncertain.",
+        "sl": "Portret je objavila italijanska revija; stran Commons ga označuje kot javno domeno v Italiji (PD-Italy) in za ZDA navaja PD-1996. Stran navaja neznanega avtorja, opomba ob nalaganju pa omenja Vittoriana Rastellija; pripis avtorstva ostaja negotov."
+      },
+      "note": {
+        "it": "La fotografia identifica l’autore, ma non documenta la trama di Materada.",
+        "en": "The photograph identifies the writer but does not document Materada’s plot.",
+        "sl": "Fotografija pomaga prepoznati pisatelja, ne dokazuje pa zgodbe Materade."
+      },
+      "license": "Public domain per Commons PD-Italy / PD-1996",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-Italy"
+    },
+    "portrait": true
+  }
+}

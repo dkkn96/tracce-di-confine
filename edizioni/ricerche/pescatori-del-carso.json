@@ -6,9 +6,9 @@
     "sl": "Ribiči in družine tržaškega Krasa"
   },
   "intro": {
-    "it": "Nel 1803 e nel 1804 cinque abitanti di Santa Croce furono contestati per aver pescato tonni in acque rivendicate da proprietari di Trieste. Un secolo dopo, un conto registra perfino quanto una vedova pagò per ripulire i fondali. Seguendo i soldi, le reti e la strada verso il mercato si incontrano persone che i registri nominano con precisione e altre di cui è rimasto solo il mestiere.",
-    "en": "In 1803 and 1804, five residents of Santa Croce / Križ were challenged for catching tuna in waters claimed by proprietors from Trieste / Trst. A century later, an account records what a widow paid to clear the seabed. The nets, the payments and the journey to market reveal some workers by name and others through their work alone.",
-    "sl": "V letih 1803 in 1804 so tržaški lastniki oporekali petim Križanom, ker so lovili tune v vodah, do katerih so si lastili pravico. Stoletje pozneje iz obračuna izvemo celo, koliko je vdova plačala za čiščenje morskega dna. Mreže, plačila in pot do trga razkrivajo imena nekaterih delavcev, o drugih pa pričajo le opisi njihovega dela."
+    "it": "Nel 1803 e nel 1804 cinque abitanti di Santa Croce furono contestati per aver pescato tonni in acque rivendicate da proprietari di Trieste. Un secolo dopo, un conto registra perfino quanto una vedova pagò per ripulire i fondali. Seguendo i soldi, le reti e la strada verso il mercato si incontrano persone che i registri nominano con precisione e altre di cui è rimasto solo il mestiere. Un capitolo segue la čupa Marija, costruita a Nabrežina nel 1898 e trasferita al Museo etnografico sloveno nel 1947.",
+    "en": "In 1803 and 1804, five residents of Santa Croce / Križ were challenged for catching tuna in waters claimed by proprietors from Trieste / Trst. A century later, an account records what a widow paid to clear the seabed. The nets, the payments and the journey to market reveal some workers by name and others through their work alone. One chapter follows the čupa Marija, built at Nabrežina in 1898 and transferred to the Slovene Ethnographic Museum in 1947.",
+    "sl": "V letih 1803 in 1804 so tržaški lastniki oporekali petim Križanom, ker so lovili tune v vodah, do katerih so si lastili pravico. Stoletje pozneje iz obračuna izvemo celo, koliko je vdova plačala za čiščenje morskega dna. Mreže, plačila in pot do trga razkrivajo imena nekaterih delavcev, o drugih pa pričajo le opisi njihovega dela. Eno poglavje sledi čupi Mariji, zgrajeni v Nabrežini leta 1898 in leta 1947 predani Slovenskemu etnografskemu muzeju."
   },
   "chapters": [
     {
@@ -343,6 +343,104 @@
             "it": "Gazzetta Ufficiale, p. 2055 (pagina 7 del PDF). Pubblica decreti sui cognomi Kosuta/Cossutta e indica date di nascita, residenze e familiari; nello stesso fascicolo compaiono più nuclei residenti a Santa Croce.",
             "en": "Official Gazette, printed p. 2055 (PDF page 7). It publishes decrees concerning Kosuta/Cossutta surnames and gives birth dates, addresses and family members; several households in Santa Croce appear in the same issue.",
             "sl": "Uradni list, tiskana str. 2055 (7. stran PDF-ja). Objavlja dekrete o priimkih Kosuta/Cossutta ter navaja rojstne datume, naslove in družinske člane; v isti številki je več gospodinjstev iz Santa Croce."
+          }
+        }
+      ],
+      "people": []
+    },
+    {
+      "id": "cupa-marija",
+      "years": "1898–2015",
+      "placeId": "aurisina-nabrezina",
+      "title": {
+        "it": "La čupa Marija: costruzione, pesca e percorso museale",
+        "en": "The čupa Marija: construction, fishing and museum history",
+        "sl": "Čupa Marija: izdelava, ribolov in muzejska pot"
+      },
+      "paragraphs": [
+        {
+          "it": "Nel 1898 Janez Avguštin Caharija, nato nel 1864, costruì la čupa Marija ricavandola da un tronco di abete bianco comprato a Bukovje, presso Postojna. La famiglia Caharija, detta Babčevi, trasportò il tronco con un carro trainato da buoi fino a Nabrežina. Poiché il cortile di casa era troppo piccolo, lavorò in quello di un vicino. Terminata la barca, la portò a Sesljan, la mise in mare e remò fino alla baia di Nabrežina. Misura 6,86 metri in lunghezza e 0,65 in larghezza. Il museo riferisce che la famiglia non conservò il nome del venditore del tronco.",
+          "en": "In 1898, Janez Avguštin Caharija, born in 1864, built the čupa Marija from a silver fir log bought in Bukovje near Postojna. The Caharija family, known as the Babčevi, hauled it to Nabrežina with an ox cart. Their own yard was too small, so they worked in a neighbour’s yard. They took the finished boat to Sesljan, launched it there and rowed to the bay at Nabrežina. It measures 6.86 metres long and 0.65 metres wide. The museum says the family did not retain the log seller’s name.",
+          "sl": "Janez Avguštin Caharija, rojen leta 1864, je čupo Marijo leta 1898 izdelal iz hloda hoje, kupljenega v Bukovju pri Postojni. Družina Caharija, po domače Babčevi, je hlod z volovsko vprego pripeljala v Nabrežino. Ker je bilo domače dvorišče premajhno, so delali na sosedovem. Končano čupo so odpeljali v Sesljan, jo tam spustili v morje in z vesli odpeljali v nabrežinski zaliv. Čupa meri 6,86 metra v dolžino in 0,65 metra v širino. Muzej navaja, da se ime prodajalca hloda v družini ni ohranilo."
+        },
+        {
+          "it": "Ribavano con la čupa Janez Avguštin Caharija, Avguštin Caharija e Zdravko Caharija. Catturavano pesci diversi, compresi tonni con la rete da tonni e calamari con la rete da calamari. La famiglia la usò per pescare fino al 1942; poi la impiegò ancora per tingere le reti con corteccia di pino e proteggerle dalla marcescenza. Per la manutenzione toglieva l’acqua con uno strumento chiamato *svjeslo*, tappava le fessure con stoppa e spalmava lo scafo di catrame. La barca veniva riposta inclinata in un *fasal*, una nicchia nel muro di sostegno: l’acqua si raccoglieva nella poppa più bassa, che col tempo marcì e dovette essere riparata.",
+          "en": "Janez Avguštin, Avguštin and Zdravko Caharija fished from the boat. They caught different fish, including tuna with a tuna net and squid with a squid net. The family used it for fishing until 1942; afterward, they still used it to dye nets with pine bark to protect them from rot. For maintenance, they bailed water with a tool called a *svjeslo*, plugged cracks with tow and coated the hull with tar. They stored the boat at an angle in a *fasal*, a niche in a retaining wall. Water collected at the lower stern, which eventually rotted and had to be repaired.",
+          "sl": "S čupo so ribarili Janez Avguštin Caharija, Avguštin Caharija in Zdravko Caharija. Lovili so različne ribe, tudi tune s pošto za tune in lignje s pošto za lignje. Z njo so ribarili do leta 1942; pozneje so z njo še barvali mreže z borovim lubjem, da bi preprečili gnitje. Vodo so odstranjevali z orodjem, imenovanim *svjeslo*, razpoke mašili s predivom in čupo mazali s katranom. Shranjevali so jo nagnjeno v *fasalu*, niši v podporni steni. Voda se je nabirala v nižji krmi, ki je sčasoma zgnila in jo je bilo treba popraviti."
+        },
+        {
+          "it": "Nel 1947 la famiglia Caharija consegnò la čupa al Museo etnografico sloveno (SEM) di Lubiana. La curatrice Polona Sketelj scrive che il museo la acquisì tramite il curatore Milko Matičetov e che i dati del registro inventariale derivano dalla ricerca svolta a Nabrežina al momento dell’acquisizione. L’articolo rimanda a quel registro, ma non ne pubblica il numero. Una didascalia descrive una fotografia come l’ultima volta in mare nel 1947 e identifica il proprietario e pescatore Avgust Caharija e suo figlio Zdravko. La didascalia documenta un’uscita in mare; la pagina museale colloca al 1942 la fine della pesca con la barca.",
+          "en": "In 1947, the Caharija family handed the čupa to the Slovene Ethnographic Museum (SEM) in Ljubljana. Curator Polona Sketelj writes that curator Milko Matičetov acquired it for the museum and that its inventory record draws on fieldwork in Nabrežina at the time of accession. Her article refers to that register but does not publish its number. A photograph is captioned as the boat’s last time at sea, in 1947, and identifies owner and fisherman Avgust Caharija and his son Zdravko. The caption records a voyage; the museum’s account separately dates the end of fishing from the boat to 1942.",
+          "sl": "Leta 1947 je družina Caharija čupo predala Slovenskemu etnografskemu muzeju (SEM) v Ljubljani. Kustodinja Polona Sketelj piše, da jo je za muzej pridobil kustos Milko Matičetov in da podatki v inventarni knjigi izvirajo iz terenskega raziskovanja v Nabrežini ob prevzemu. Članek se sklicuje na knjigo, vendar ne objavi njene inventarne številke. Družinska fotografija je opisana kot zadnja plovba čupe Marije leta 1947; na njej sta lastnik in ribič Avgust Caharija ter njegov sin Zdravko. Napis dokumentira plovbo, muzejska stran pa ločeno navaja, da se je ribolov s čupo končal leta 1942."
+        },
+        {
+          "it": "La čupa rimase nel deposito museale di Škofja Loka fino al 2004, poi fu esposta al SEM. Il 23 giugno 2015 il museo ritirò l’originale dalla sala e lo sostituì con una copia, così che i visitatori potessero interagire con l’allestimento. La pagina della mostra 2018–2019 dice che in quel periodo una rappresentazione della barca era esposta nella mostra permanente; l’originale resta nelle collezioni del museo. La copia in sala e l’oggetto storico conservato sono distinti.",
+          "en": "The boat remained in the museum depot in Škofja Loka until 2004, then went on display at SEM. On 23 June 2015 the museum removed the original from the gallery and replaced it with a copy that visitors could interact with. The 2018–2019 exhibition page says a representation of the boat was then on display in the permanent exhibition; the original remains in the museum collection. The displayed copy and the historical object in storage are distinct.",
+          "sl": "Čupa je bila do leta 2004 v muzejskem depoju v Škofji Loki, nato so jo razstavili v SEM-u. Muzej jo je 23. junija 2015 umaknil iz razstavnega prostora in original zamenjal s kopijo, ki obiskovalcem omogoča več interakcije z razstavo. Stran razstave iz let 2018–2019 navaja, da je bilo takrat ponazorilo čupe na ogled na stalni razstavi; original ostaja v muzejski zbirki. Razstavna kopija in hranjeni zgodovinski predmet sta različna."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.etno-muzej.si/sl/sem-z-zgodbami-predmetov/spominu-zapisana-cupa-marija",
+          "https://www.etno-muzej.si/sl/razstave/morje-nase-zivljenje-odstrti-spomini-s-podstresja-nabrezinske-ribiske-druzine"
+        ],
+        [
+          "https://www.etno-muzej.si/sl/razstave/morje-nase-zivljenje-odstrti-spomini-s-podstresja-nabrezinske-ribiske-druzine"
+        ],
+        [
+          "https://www.etno-muzej.si/sl/sem-z-zgodbami-predmetov/spominu-zapisana-cupa-marija",
+          "https://www.etno-muzej.si/sl/razstave/morje-nase-zivljenje-odstrti-spomini-s-podstresja-nabrezinske-ribiske-druzine",
+          "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_17_sketelj_cupa.pdf#page=3"
+        ],
+        [
+          "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_17_sketelj_cupa.pdf#page=3",
+          "https://www.etno-muzej.si/files/elaborat_dostopnost_sl.pdf#page=55",
+          "https://www.etno-muzej.si/sl/razstave/morje-nase-zivljenje-odstrti-spomini-s-podstresja-nabrezinske-ribiske-druzine"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Spominu zapisana čupa Marija",
+          "url": "https://www.etno-muzej.si/sl/sem-z-zgodbami-predmetov/spominu-zapisana-cupa-marija",
+          "by": "Polona Sketelj · Slovenski etnografski muzej",
+          "date": "2020",
+          "detail": {
+            "it": "Scheda museale sull’oggetto: data la costruzione al 1898, le misure, l’uso per la pesca fino al 1942, il trasferimento al SEM nel 1947 e il successivo dono del fondo familiare nel 2018.",
+            "en": "Museum item story: dates construction to 1898 and gives the dimensions, fishing use until 1942, transfer to SEM in 1947, and the later 2018 donation of the family collection.",
+            "sl": "Muzejska zgodba o predmetu: navaja izdelavo leta 1898, mere, ribolov do leta 1942, predajo SEM-u leta 1947 in poznejšo predajo družinske zbirke leta 2018."
+          }
+        },
+        {
+          "title": "Morje – naše življenje: Odstrti spomini s podstrešja nabrežinske ribiške družine",
+          "url": "https://www.etno-muzej.si/sl/razstave/morje-nase-zivljenje-odstrti-spomini-s-podstresja-nabrezinske-ribiske-druzine",
+          "by": "Slovenski etnografski muzej · kustosinja Polona Sketelj",
+          "date": "2018–2019",
+          "detail": {
+            "it": "Scheda della mostra sulla famiglia Caharija: nomina Janez Avguštin Caharija, nato nel 1864, descrive costruzione, varo, pesca e manutenzione e conferma che nel 2018–2019 era esposta una rappresentazione della barca.",
+            "en": "Exhibition page on the Caharija family: names Janez Avguštin Caharija, born in 1864, describes construction, launch, fishing and maintenance, and confirms that a representation of the boat was displayed in 2018–2019.",
+            "sl": "Stran razstave o družini Caharija: navaja Janeza Avguština Caharijo, rojenega leta 1864, opisuje izdelavo, splavitev, ribolov in vzdrževanje ter potrjuje, da je bilo ponazorilo čupe na ogled v letih 2018–2019."
+          }
+        },
+        {
+          "title": "Čupa, plovilo slovenskih ribičev: Film o in ob čupi Mariji",
+          "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_17_sketelj_cupa.pdf#page=3",
+          "by": "Polona Sketelj · Etnolog 17",
+          "date": "2007",
+          "detail": {
+            "it": "Articolo curatoriale SEM del 2007, Etnolog 17, pp. 299–302: attribuisce l’acquisizione a Milko Matičetov, spiega che il registro d’inventario si basa sulla ricerca sul campo a Nabrežina e riporta una didascalia del 1947 con Avgust e Zdravko Caharija. Non pubblica il numero d’inventario.",
+            "en": "SEM curatorial article from 2007, Etnolog 17, pp. 299–302: credits acquisition to Milko Matičetov, says the inventory book draws on fieldwork in Nabrežina, and reproduces a 1947 caption naming Avgust and Zdravko Caharija. It does not publish an accession number.",
+            "sl": "Kustosinjin članek SEM-a iz leta 2007, Etnolog 17, str. 299–302: zasluge za pridobitev pripisuje Milku Matičetovu, pravi, da inventarna knjiga temelji na terenskem delu v Nabrežini, ter navaja napis fotografije iz leta 1947 z Avgustom in Zdravkom Caharijo. Inventarne številke ne objavi."
+          }
+        },
+        {
+          "title": "Dostopnost do kulturne dediščine ranljivim skupinam",
+          "url": "https://www.etno-muzej.si/files/elaborat_dostopnost_sl.pdf#page=55",
+          "by": "Slovenski etnografski muzej",
+          "date": "2015",
+          "detail": {
+            "it": "Il rapporto del museo data al 23 giugno 2015 il ritiro dell’originale dalla mostra permanente e la sua sostituzione con una copia.",
+            "en": "The museum report dates removal of the original from the permanent exhibition and its replacement by a copy to 23 June 2015.",
+            "sl": "Muzejsko poročilo datira umik originala s stalne razstave in njegovo zamenjavo s kopijo na 23. junij 2015."
           }
         }
       ],

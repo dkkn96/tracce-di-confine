@@ -1584,6 +1584,344 @@
           "danilo-sedmak"
         ]
       }
+    },
+    {
+      "id": "aurisina-nabrezina",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Aurisina"
+        },
+        {
+          "lang": "sl",
+          "name": "Nabrežina"
+        }
+      ],
+      "note": {
+        "it": "Aurisina, con la forma slovena Nabrežina, è il paese costiero indicato dalla voce. Non va confuso con la vicina Aurisina Santa Croce / Nabrežina Križ, che ha un punto distinto sulla carta. Le coordinate Getty 45,7475 N, 13,6786 E indicano il centro abitato di Aurisina.",
+        "en": "Aurisina, with the Slovene form Nabrežina, is the coastal village marked here. It is distinct from nearby Aurisina Santa Croce / Nabrežina Križ, which has its own map point. Getty coordinates 45.7475 N, 13.6786 E mark the inhabited place of Aurisina.",
+        "sl": "Aurisina oziroma slovensko Nabrežina je obalno naselje na tej točki. Razlikuje se od bližnjega naselja Aurisina Santa Croce / Križ, ki ima svojo točko na zemljevidu. Koordinate Getty 45,7475 s. š., 13,6786 v. d. označujejo naselje Aurisina."
+      },
+      "sources": [
+        {
+          "title": "Aurisina · Getty Thesaurus of Geographic Names 1043337",
+          "url": "https://www.getty.edu/vow/TGNFullDisplay?english=N&find=new+york&nation=&place=state&subjectid=1043337",
+          "by": "Getty Research Institute",
+          "detail": {
+            "it": "Il repertorio classifica Aurisina come centro abitato, registra Nabrežina tra le varianti e indica il punto a 45,7475° N, 13,6786° E.",
+            "en": "The gazetteer classifies Aurisina as an inhabited place, lists Nabrežina among its variants and gives the point as 45.7475° N, 13.6786° E.",
+            "sl": "Imenik uvršča Aurisino med naselja, med različicami navaja Nabrežino in označuje točko 45,7475° s. š., 13,6786° v. d."
+          }
+        },
+        {
+          "title": "Spominu zapisana čupa Marija",
+          "url": "https://www.etno-muzej.si/sl/sem-z-zgodbami-predmetov/spominu-zapisana-cupa-marija",
+          "by": "Polona Sketelj · Slovenski etnografski muzej",
+          "date": "3 aprile 2020"
+        },
+        {
+          "title": "Morje – naše življenje: Odstrti spomini s podstrešja nabrežinske ribiške družine",
+          "url": "https://www.etno-muzej.si/sl/razstave/morje-nase-zivljenje-odstrti-spomini-s-podstresja-nabrezinske-ribiske-druzine",
+          "by": "Slovenski etnografski muzej · kustosinja Polona Sketelj",
+          "date": "2018–2019"
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Carso triestino",
+          "en": "Trieste Karst",
+          "sl": "Tržaški Kras"
+        },
+        "years": "1898–2015",
+        "intro": {
+          "it": "Nel 1898 Janez Avguštin Caharija costruì la čupa Marija a Nabrežina. La famiglia la varò a Sesljan e la portò a remi nella baia del paese. La carta indica il centro di Aurisina/Nabrežina, distinto da Santa Croce/Križ.",
+          "en": "In 1898, Janez Avguštin Caharija built the čupa Marija at Nabrežina. His family launched it at Sesljan and rowed it to the village bay. The map marks Aurisina/Nabrežina town centre, distinct from Santa Croce/Križ.",
+          "sl": "Janez Avguštin Caharija je leta 1898 v Nabrežini izdelal čupo Marijo. Družina jo je splavila v Sesljanu in z vesli odpeljala v nabrežinski zaliv. Točka označuje središče Nabrežine, ločeno od Križa/Santa Croce."
+        },
+        "text": {
+          "it": "La famiglia usò la barca per pescare fino al 1942 e la consegnò al Museo etnografico sloveno nel 1947. Il dossier segue la costruzione, il lavoro a bordo e la successiva storia museale della čupa.",
+          "en": "The family fished from the boat until 1942 and handed it to the Slovene Ethnographic Museum in 1947. The research guide follows its construction, work at sea and later museum history.",
+          "sl": "Družina je s čupo ribarila do leta 1942 in jo leta 1947 predala Slovenskemu etnografskemu muzeju. Študija spremlja njeno izdelavo, delo na morju in poznejšo muzejsko zgodovino."
+        },
+        "people": []
+      }
+    },
+    {
+      "id": "basovizza",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Basovizza"
+        },
+        {
+          "lang": "sl",
+          "name": "Bazovica"
+        }
+      ],
+      "note": {
+        "it": "Getty TGN classifica Basovizza come centro abitato e registra Bazovica come forma variante. Il punto in carta usa la coordinata riferita all’abitato: non indica la foiba, il monumento ai Caduti sloveni o la stazione osservativa dell’INAF.",
+        "en": "Getty TGN classifies Basovizza as an inhabited place and records Bazovica as a variant form. The map point uses the coordinate for the settlement; it does not mark the foiba, the memorial to Slovene fallen, or INAF’s observing station.",
+        "sl": "Getty TGN kot naselje navaja Basovizzo, z Bazovico kot različico imena. Točka na zemljevidu označuje naselje, ne fojbe, spomenika padlim Slovencem ali opazovalne postaje INAF."
+      },
+      "sources": [
+        {
+          "title": "Basovizza / Bazovica · Getty Thesaurus of Geographic Names 1043437",
+          "url": "https://www.getty.edu/vow/TGNFullDisplay?english=N&find=new+york&nation=&place=state&subjectid=1043437",
+          "by": "Getty Research Institute",
+          "detail": {
+            "it": "La scheda classifica Basovizza come centro abitato, registra Bazovica tra i nomi e dà il punto a 45,6439° N, 13,8639° E.",
+            "en": "The record classifies Basovizza as an inhabited place, records Bazovica among its names and gives the point as 45.6439° N, 13.8639° E.",
+            "sl": "Zapis kot naselje navaja Basovizzo, med oblikami imena pa tudi Bazovico, in označuje točko 45,6439° s. š., 13,8639° v. d."
+          }
+        },
+        {
+          "title": "Carta topografica dell’area di Basovizza (Bazovica)",
+          "url": "https://www.regione.fvg.it/rafvg/export/sites/default/RAFVG/ambiente-territorio/Centro_didattico-naturalistico_di_Basovizza/FOGLIA9/allegati/Abete_greco.pdf#page=8",
+          "by": "Regione Autonoma Friuli Venezia Giulia · Centro didattico naturalistico di Basovizza",
+          "detail": {
+            "it": "La carta topografica dell’area riporta il nome del centro abitato in italiano e sloveno.",
+            "en": "The topographic map of the area labels the inhabited locality in Italian and Slovene.",
+            "sl": "Topografski zemljevid območja označuje naselje v italijanščini in slovenščini."
+          }
+        },
+        {
+          "title": "Mattarella e Pahor a Trieste",
+          "url": "https://www.quirinale.it/it/notizie/mattarella-pahor-trieste",
+          "by": "Presidenza della Repubblica Italiana",
+          "date": "13 luglio 2020",
+          "detail": {
+            "it": "Il resoconto registra la deposizione di una corona prima presso la Foiba di Basovizza e poi presso il monumento ai Caduti sloveni.",
+            "en": "The report records wreath-laying first at the Basovizza foiba and then at the memorial to Slovene fallen.",
+            "sl": "Poročilo navaja polaganje vencev najprej pri bazoviški fojbi, nato pa pri spomeniku padlim Slovencem."
+          }
+        },
+        {
+          "title": "Incontro con il Presidente della Repubblica di Slovenia Borut Pahor · fotografie",
+          "url": "https://www.quirinale.it/it/foto/incontro-presidente-repubblica-slovenia-borut-pahor",
+          "by": "Presidenza della Repubblica Italiana",
+          "date": "13 luglio 2020",
+          "detail": {
+            "it": "Le didascalie delle fotografie distinguono la sosta alla foiba da quella al monumento ai Caduti sloveni.",
+            "en": "The photo captions distinguish the stop at the foiba from the one at the memorial to Slovene fallen.",
+            "sl": "Podnapisi fotografij ločijo postanek pri fojbi od postanka pri spomeniku padlim Slovencem."
+          }
+        },
+        {
+          "title": "Come raggiungere la Stazione Osservativa di Basovizza",
+          "url": "https://www.oats.inaf.it/index.php/it/come-raggiungerci",
+          "by": "INAF · Osservatorio Astronomico di Trieste",
+          "detail": {
+            "it": "INAF dà l’indirizzo della stazione osservativa e descrive un percorso che attraversa l’abitato prima di proseguire verso Pesek e l’osservatorio.",
+            "en": "INAF gives the observing station’s address and describes a route that passes through the village before continuing toward Pesek and the observatory.",
+            "sl": "INAF navaja naslov opazovalne postaje in opisuje pot, ki vodi skozi naselje, nato pa proti Pesku in observatoriju."
+          }
+        },
+        {
+          "title": "La nostra storia · INAF-Osservatorio Astronomico di Trieste",
+          "url": "https://www.oats.inaf.it/index.php/it/la-nostra-storia",
+          "by": "INAF · Osservatorio Astronomico di Trieste",
+          "detail": {
+            "it": "La storia dell’Osservatorio colloca la costruzione di una nuova stazione a Basovizza dopo il 1964 e descrive la Specola Margherita Hack.",
+            "en": "The observatory history places the construction of a new station at Basovizza after 1964 and describes the Specola Margherita Hack.",
+            "sl": "Zgodovina observatorija opisuje gradnjo nove postaje v Bazovici po letu 1964 in omenja Specolo Margherita Hack."
+          }
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Carso triestino",
+          "en": "Trieste Karst",
+          "sl": "Tržaški Kras"
+        },
+        "years": "1964–2020",
+        "intro": {
+          "it": "La carta colloca Basovizza/Bazovica come abitato: il Getty TGN registra entrambe le forme e la Regione Friuli Venezia Giulia le riporta sulla carta topografica. Il marker non coincide con la foiba, il monumento commemorativo o la stazione osservativa.",
+          "en": "The map marks Basovizza/Bazovica as a settlement: Getty TGN records both forms, and the Friuli Venezia Giulia regional map labels the locality. The marker is separate from the foiba, the memorial and the observing station.",
+          "sl": "Zemljevid označuje naselje Bazovica/Basovizza: Getty TGN navaja obe obliki, naselje pa je označeno tudi na topografskem zemljevidu Furlanije - Julijske krajine. Točka ni pri fojbi, spomeniku ali opazovalni postaji."
+        },
+        "text": {
+          "it": "Il 13 luglio 2020 il Quirinale registra due soste dei presidenti Mattarella e Pahor: prima alla foiba, poi al monumento ai Caduti sloveni. L’INAF indica la propria Stazione Osservativa a Località Basovizza 302 e spiega che vi si arriva passando per il paese; la sua storia colloca la costruzione della stazione dopo il 1964 e menziona la Specola Margherita Hack.",
+          "en": "On 13 July 2020, the Quirinale records two stops by Presidents Mattarella and Pahor: first at the Basovizza foiba site, then at the memorial to Slovene fallen. INAF lists its observing station at Località Basovizza 302 and directs visitors through the village; its history places the station’s construction after 1964 and mentions the Specola Margherita Hack.",
+          "sl": "Kvirinal navaja, da sta se predsednika Mattarella in Pahor 13. julija 2020 ustavila na dveh krajih: najprej pri bazoviški fojbi, nato pri spomeniku padlim Slovencem. INAF navaja naslov opazovalne postaje na Località Basovizza 302 in opisuje pot skozi naselje; v zgodovini observatorija je gradnja postaje umeščena po letu 1964, omenjena pa je tudi Specola Margherita Hack."
+        },
+        "people": [
+          "margherita-hack"
+        ]
+      }
+    },
+    {
+      "id": "giurizzani",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Giurizzani"
+        },
+        {
+          "lang": "hr",
+          "name": "Juricani"
+        }
+      ],
+      "note": {
+        "it": "Le fonti collocano a Giurizzani la nascita di Fulvio Tomizza. Il toponimo amministrativo italiano è Giurizzani, quello croato Juricani; il punto cartografico indica l’abitato, non una casa. Giurizzani appartiene all’area e alla parrocchia di Materada.",
+        "en": "The sources place Fulvio Tomizza’s birth in Juricani. The Italian administrative form is Giurizzani, the Croatian form Juricani; the map point marks the settlement, not a house. Juricani belongs to the Materada parish and area.",
+        "sl": "Viri navajajo, da se je Fulvio Tomizza rodil v Juricanih. Italijanska upravna oblika imena je Giurizzani, hrvaška Juricani; točka označuje naselje, ne določene hiše. Juricani spada v župnijsko območje Materade."
+      },
+      "sources": [
+        {
+          "title": "Tomizza, Fulvio (1935–1999)",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi950280/",
+          "by": "Robert Petaros · Primorski slovenski biografski leksikon, vol. 16 (1990); online edition Slovenska biografija (2013)",
+          "date": "1990; web edition 2013",
+          "detail": {
+            "it": "La voce indica il luogo di nascita a Juricani/Giurizzani e codifica il punto associato come 45.4064209 N, 13.5917108 E. È una localizzazione dell’abitato, non dell’edificio natale.",
+            "en": "The entry gives the birthplace as Juricani/Giurizzani and encodes the associated point as 45.4064209 N, 13.5917108 E. This locates the settlement, not a birth building.",
+            "sl": "Geslo navaja kraj rojstva Juricani/Giurizzani in pripadajočo točko 45.4064209 s. š., 13.5917108 v. d. Koordinata označuje naselje, ne rojstne hiše."
+          }
+        },
+        {
+          "title": "Jedinstvena baza podataka o nerazvrstanim cestama na području Grada Umaga-Umago",
+          "url": "https://umag.hr/uploaded/7.%20Jedinstvena%20baza%20podataka%20o%20nerazvrstanim%20cestama%20na%20podru%C4%8Dju%20Grada%20Umaga-Umago-1716798911739.pdf#page=5",
+          "by": "Grad Umag-Umago",
+          "date": "2024",
+          "detail": {
+            "it": "La banca comunale delle strade nomina “Juricani, L50008–Juricani mjesto” e colloca la strada nell’area Materada. Conferma il rapporto amministrativo fra abitato e area, non fornisce la coordinata del punto biografico.",
+            "en": "The municipal road database lists “Juricani, L50008–Juricani mjesto” and places the road in the Materada area. It confirms the administrative relationship, not the biographical point coordinate.",
+            "sl": "Občinska evidenca cest navaja “Juricani, L50008–Juricani mjesto” in cesto uvršča na območje Materade. Potrjuje upravno povezavo med naseljem in območjem, ne pa biografske koordinate."
+          }
+        },
+        {
+          "title": "200212 · Prilog – Karigador / regional settlement map",
+          "url": "https://www.istra-istria.hr/media/filer_public/3a/3c/3a3c6e8e-1bcc-448a-af31-67889e6a5881/200212_prilog_karigador_resize.pdf#page=64",
+          "by": "Istarska županija · administrative map",
+          "date": "2020",
+          "detail": {
+            "it": "La carta regionale bilingue etichetta separatamente “Juricani - Giurizzani” e “Materada - Matterada”. È una verifica toponomastica e amministrativa, non la fonte delle coordinate biografiche.",
+            "en": "The county’s bilingual map labels “Juricani - Giurizzani” and “Materada - Matterada” separately. It verifies the names and administrative geography, not the biographical coordinates.",
+            "sl": "Dvojezični zemljevid županije ločeno označuje “Juricani - Giurizzani” in “Materada - Matterada”. Potrjuje imena in upravno zemljepisno razmerje, ne biografskih koordinat."
+          }
+        },
+        {
+          "title": "Register of Geographic Names · DGU",
+          "url": "https://geoportal.dgu.hr/cms/en/data-and-services/",
+          "by": "Državna geodetska uprava Republike Hrvatske",
+          "date": "Accessed 2026-12-02",
+          "detail": {
+            "it": "La DGU dichiara che il registro nazionale dei nomi geografici deriva da carte ufficiali e altre fonti pubbliche e rende disponibili servizi WMS/WFS. La pagina documenta il registro, non la coordinata specifica del marker.",
+            "en": "DGU says its national gazetteer draws on official maps and other public sources and provides WMS/WFS services. This page documents the register, not the marker’s specific coordinate.",
+            "sl": "DGU navaja, da nacionalni register zemljepisnih imen temelji na uradnih kartah in drugih javnih virih ter ponuja storitve WMS/WFS. Stran opisuje register, ne konkretne koordinate označevalnika."
+          }
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Istria nord-occidentale, presso Umago",
+          "en": "Northwestern Istria, near Umag",
+          "sl": "Severozahodna Istra pri Umagu"
+        },
+        "years": "1935 · Nascita di Fulvio Tomizza",
+        "intro": {
+          "it": "Le biografie collocano la nascita dello scrittore nell’abitato di Giurizzani. La coordinata segnala il paese e non identifica una residenza o una casa natale.",
+          "en": "Biographies place the writer’s birth in the settlement of Juricani. The coordinate marks the village and does not identify a residence or birthplace building.",
+          "sl": "Biografije umeščajo pisateljevo rojstvo v naselje Juricani. Koordinata označuje vas, ne prebivališča ali rojstne hiše."
+        },
+        "text": {
+          "it": "Giurizzani è un abitato distinto dall’area e dalla parrocchia di Matterada. Il suo punto biografico va letto come localizzazione del centro del paese, non come indirizzo personale.",
+          "en": "Juricani is a settlement distinct from the wider Matterada area and parish. Its biographical point should be read as a village-centre location, not a personal address.",
+          "sl": "Juricani je naselje, ločeno od širšega območja in župnije Materade. Biografsko točko je treba razumeti kot približno lego središča vasi, ne kot osebni naslov."
+        },
+        "people": [
+          "fulvio-tomizza"
+        ]
+      }
+    },
+    {
+      "id": "materada",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Matterada"
+        },
+        {
+          "lang": "hr",
+          "name": "Materada"
+        },
+        {
+          "lang": "sl",
+          "name": "Materada"
+        }
+      ],
+      "note": {
+        "it": "La forma amministrativa italiana è Matterada; Materada è il nome croato e la forma italiana d’uso locale. È anche il titolo originale del romanzo di Tomizza del 1960; il luogo non coincide con Giurizzani, dove nacque lo scrittore.",
+        "en": "The administrative Italian form is Matterada; Materada is the Croatian name and local Italian form. It is also the original title of Tomizza’s 1960 novel; the area is distinct from Juricani, where the writer was born.",
+        "sl": "Uradna italijanska oblika je Matterada; Materada je hrvaško ime in krajevna italijanska oblika. Materada je tudi izvirni naslov Tomizzevega romana iz leta 1960; območje ni isto kot Juricani, kjer se je pisatelj rodil."
+      },
+      "sources": [
+        {
+          "title": "Materada",
+          "url": "https://www.istrapedia.hr/en/natuknice/230/materada",
+          "by": "Željko Bistrović · Istarska enciklopedija; updated by Goran Prodan",
+          "date": "2005; published 2009, updated 2024-04-16",
+          "detail": {
+            "it": "La voce dà per Materada le coordinate 45°24′ N, 13°37′ E e distingue l’italiano ufficiale Matterada dalla forma locale Materada; colloca Giurizzani nell’area della parrocchia.",
+            "en": "The entry gives Materada as 45°24′ N, 13°37′ E and distinguishes official Italian Matterada from the local form Materada; it places Juricani in the parish area.",
+            "sl": "Geslo navaja koordinate Materade 45°24′ s. š., 13°37′ v. d. in razlikuje uradno italijansko obliko Matterada od krajevne Materada; Juricane umešča v župnijsko območje."
+          }
+        },
+        {
+          "title": "4.5. K.o. MATERADA_DKP Model",
+          "url": "https://umag.hr/uploaded/4.5.%20K.o.%20MATERADA_DKP%20Model-1678261975618.pdf#page=1",
+          "by": "Grad Umag-Umago · cadastral and settlement map",
+          "date": "2023",
+          "detail": {
+            "it": "Carta comunale dell’area catastale di Materada: mostra l’assetto dei centri abitati e i loro confini. Permette di distinguere l’abitato di Giurizzani dall’area più ampia di Materada; non è una carta storica del 1955.",
+            "en": "Municipal cadastral map of the Materada area showing settlements and boundaries. It distinguishes Juricani from the wider Materada area; it is not a historical map of 1955.",
+            "sl": "Občinski katastrski zemljevid območja Materade prikazuje naselja in meje. Ločuje Juricane od širšega območja Materade; ne gre za zgodovinski zemljevid iz leta 1955."
+          }
+        },
+        {
+          "title": "200212 · Prilog – Karigador / regional settlement map",
+          "url": "https://www.istra-istria.hr/media/filer_public/3a/3c/3a3c6e8e-1bcc-448a-af31-67889e6a5881/200212_prilog_karigador_resize.pdf#page=64",
+          "by": "Istarska županija · administrative map",
+          "date": "2020",
+          "detail": {
+            "it": "La carta regionale in croato e italiano usa le coppie “Juricani - Giurizzani” e “Materada - Matterada” come località distinte.",
+            "en": "The regional map in Croatian and Italian uses the pairs “Juricani - Giurizzani” and “Materada - Matterada” for separate settlements.",
+            "sl": "Regionalni zemljevid v hrvaščini in italijanščini ločeno označuje “Juricani - Giurizzani” in “Materada - Matterada”."
+          }
+        },
+        {
+          "title": "Materada : romanzo",
+          "url": "https://opac.braidense.org/bid/CFI0000212",
+          "by": "Biblioteca Nazionale Braidense · OPAC SBN",
+          "date": "Milano : A. Mondadori, 1960",
+          "detail": {
+            "it": "Il catalogo registra il titolo originale Materada nella prima edizione italiana e la pubblicazione Mondadori del 1960.",
+            "en": "The catalogue records the original title Materada in the first Italian edition, published by Mondadori in 1960.",
+            "sl": "Katalog beleži izvirni naslov Materada v prvi italijanski izdaji, ki jo je Mondadori objavil leta 1960."
+          }
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Istria nord-occidentale, presso Umago",
+          "en": "Northwestern Istria, near Umag",
+          "sl": "Severozahodna Istra pri Umagu"
+        },
+        "years": "1960 · Il titolo del primo romanzo",
+        "intro": {
+          "it": "Matterada è il toponimo amministrativo italiano; Materada è la forma croata e locale italiana registrata dalle fonti. Tomizza scelse Materada per il titolo originale del suo primo romanzo.",
+          "en": "Matterada is the administrative Italian name; Materada is the Croatian and local Italian form recorded by the sources. Tomizza chose Materada as the original title of his first novel.",
+          "sl": "Matterada je uradno italijansko ime; Materada je hrvaška in krajevna italijanska oblika v virih. Tomizza je ime Materada izbral za izvirni naslov svojega prvega romana."
+        },
+        "text": {
+          "it": "La parrocchia e l’area rurale sono geograficamente più ampie del solo centro abitato. Il romanzo del 1960 prende il nome da questo paesaggio ma resta un’opera narrativa, non la prova che la sua trama sia accaduta alla famiglia Tomizza.",
+          "en": "The parish and rural area are wider than the settlement centre. The 1960 novel takes its title from this landscape but remains fiction, not proof that its plot happened to the Tomizza family.",
+          "sl": "Župnija in podeželsko območje sta širša od samega naselja. Roman iz leta 1960 nosi ime po tej pokrajini, vendar ostaja leposlovje, ne dokaz, da se je njegova zgodba zgodila družini Tomizza."
+        },
+        "people": [
+          "fulvio-tomizza"
+        ]
+      }
     }
   ],
   "storyPlaces": [

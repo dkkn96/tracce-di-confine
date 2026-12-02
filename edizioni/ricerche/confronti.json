@@ -6,9 +6,9 @@
     "sl": "Ko viri navajajo različne datume"
   },
   "intro": {
-    "it": "Quando partì la famiglia Bronzin da Pola? Quando arrivò Herman Janež a Gonars? A quale giorno risale la medaglia del chirurgo Geppino Micheletti? I tre casi insegnano a riconoscere chi dà una data e a quale evento la riferisce.",
-    "en": "When did the Bronzin family leave Pula? When did Herman Janež reach Gonars? What date does the surgeon Geppino Micheletti’s medal bear? These cases show how to establish who gives a date and which event it describes.",
-    "sl": "Kdaj je družina Bronzin zapustila Pulj? Kdaj je Herman Janež prišel v Gonars? Kateri datum nosi odlikovanje kirurga Geppina Michelettija? Ob teh treh primerih lahko ugotovimo, kdo navaja posamezen datum in na kateri dogodek se nanaša."
+    "it": "Quando lasciò Pola la famiglia Bronzin? Quale giorno ricorda Herman Janež per il suo arrivo a Gonars? A Fiume, una lista del dopoguerra e due schede personali attribuiscono date diverse all’arresto di Maurizio e Armida Halpern. Accostare i documenti aiuta a capire chi assegnò ciascuna data e a quale evento la riferì.",
+    "en": "When did the Bronzin family leave Pula / Pola? Which day did Herman Janež remember as his arrival at Gonars? In Rijeka / Fiume a postwar list and two individual records give different dates for the arrest of Maurizio and Armida Halpern. Reading the documents side by side shows who supplied each date and what event it describes.",
+    "sl": "Kdaj je družina Bronzin odšla iz Pulja? Katerega dne naj bi po spominu Hermana Janeža prispeli v Gonars? Na Reki povojni seznam in dva osebna zapisa navajajo različne datume aretacije Maurizia in Armide Halpern. Iz primerjave dokumentov lahko razberemo, kdo je navedel posamezni datum in na kateri dogodek se nanaša."
   },
   "image": {
     "src": "assets/micheletti-gu-1947-p3717.webp",
@@ -270,6 +270,126 @@
             "it": "Il dossier su Vergarolla",
             "en": "The Vergarolla dossier",
             "sl": "Dosje o Vergarolli"
+          }
+        }
+      ]
+    },
+    {
+      "id": "arresto-halpern",
+      "years": "1944–1945",
+      "placeId": "fiume",
+      "people": [
+        "maurizio-halpern",
+        "armida-aurelia-halpern"
+      ],
+      "title": {
+        "it": "18 o 20 marzo? La data dell’arresto degli Halpern",
+        "en": "18 or 20 March? Dating the arrest of the Halperns",
+        "sl": "18. ali 20. marec? Datum aretacije Maurizia in Armide Halpern"
+      },
+      "evidence": [
+        {
+          "label": {
+            "it": "Lista postbellica, accanto a Maurizio",
+            "en": "Postwar list, beside Maurizio’s name",
+            "sl": "Povojni seznam, ob Maurizievem imenu"
+          },
+          "value": "18 marzo 1944",
+          "originalLang": "it"
+        },
+        {
+          "label": {
+            "it": "Schede individuali del CDEC, campo «data di arresto»",
+            "en": "CDEC individual records, arrest-date field",
+            "sl": "Osebna zapisa CDEC, rubrika z datumom aretacije"
+          },
+          "value": "20/03/1944",
+          "originalLang": "it"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "A pagina 48 si vede una lista dattiloscritta. La riga di Maurizio riporta il 18 marzo. Nella riga immediatamente sotto si legge il nome Armida, seguito dall’età e da virgolette di ripetizione nelle colonne successive. La descrizione dell’archivio dice che la lista è postbellica e senza data. Dal foglio non si ricava chi abbia comunicato quel giorno alla commissione.",
+          "en": "On page 48 of the catalogue Maurizio’s line on a typewritten list gives 18 March. The next line gives Armida’s name and age, followed by ditto marks. The archival description calls this an undated postwar list. The sheet does not identify who supplied that particular date to the commission.",
+          "sl": "Na strani 48 kataloga je tipkani seznam. Ob Mauriziu je zapisan 18. marec. V naslednji vrstici sta Armidino ime in starost, v naslednjih stolpcih so znaki za ponovitev. Arhiv opisuje dokument kot nedatiran povojni seznam. Iz lista ni razvidno, kdo je komisiji sporočil ta datum."
+        },
+        {
+          "it": "Nel catalogo CDEC le due schede danno il 20 marzo. Entrambe citano la ricerca di Liliana Picciotto. Trattarle come due attestazioni indipendenti darebbe troppo peso alla ripetizione del dato. Per il 29 marzo e il 4 aprile le schede compilano altri campi, rispettivamente la partenza da Trieste e l’arrivo del convoglio ad Auschwitz. Quelle due date rispondono a domande diverse e non risolvono lo scarto fra 18 e 20 marzo.",
+          "en": "CDEC’s records for father and daughter both give 20 March. Both cite research by Liliana Picciotto. Counting the two entries as independent evidence would give undue weight to a repeated date. Separate fields record the departure from Trieste on 29 March and the convoy’s arrival at Auschwitz on 4 April. These answer different questions and cannot settle the discrepancy between 18 and 20 March.",
+          "sl": "Osebna zapisa za očeta in hčer pri CDEC navajata 20. marec. Oba se sklicujeta na raziskavo Liliane Picciotto. Če bi ju šteli za neodvisni pričevanji, bi ponovitvi datuma pripisali preveliko težo. V drugih rubrikah sta navedena odhod iz Trsta 29. marca in prihod transporta v Auschwitz 4. aprila. Ta datuma pojasnjujeta pot transporta, razlike med 18. in 20. marcem pa ne razrešita."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Judje v 20. stoletju v gradivu Arhiva Republike Slovenije, p. 48",
+          "url": "https://www.gov.si/assets/organi-v-sestavi/Arhiv-RS/Novice-in-dogodki/Publikacije/Arhiv-RS_Judje_katalog.pdf#page=48",
+          "by": {
+            "it": "Archivio della Repubblica di Slovenia",
+            "en": "Archives of the Republic of Slovenia",
+            "sl": "Arhiv Republike Slovenije"
+          },
+          "date": {
+            "it": "Elenco del dopoguerra, senza data · catalogo 2019",
+            "en": "Undated postwar list · catalogue 2019",
+            "sl": "Nedatiran povojni seznam · katalog 2019"
+          },
+          "detail": {
+            "it": "La scheda archivistica identifica l’originale come lista delle persone segnalate come deportate entro il 31 luglio 1945: fondo SI AS 220, Commissione per l’accertamento dei crimini degli occupanti e dei loro collaboratori presso il Presidium del Consiglio sloveno di liberazione nazionale, unità tecnica 20. La pagina riprodotta include una trascrizione.",
+            "en": "The archival caption identifies the original as a list of people reported deported by 31 July 1945: collection SI AS 220, Commission for the Investigation of Crimes by the Occupiers and Their Collaborators, Presidency of the Slovenian National Liberation Council, technical unit 20. The reproduced page includes a transcription.",
+            "sl": "Arhivski opis izvirnik označuje kot seznam oseb, za katere so poročali, da so bile deportirane do 31. julija 1945: fond SI AS 220, Komisija za ugotavljanje zločinov okupatorjev in njihovih pomagačev pri Predsedstvu Slovenskega narodnoosvobodilnega sveta, tehnična enota 20. Reproducirana stran vključuje prepis."
+          }
+        },
+        {
+          "title": "Halpern, Maurizio",
+          "url": "https://digital-library.cdec.it/cdec-opac/person/detail/person-4215/halpern-maurizio-1",
+          "by": {
+            "it": "Fondazione Centro di Documentazione Ebraica Contemporanea (CDEC)",
+            "en": "Foundation Center for Contemporary Jewish Documentation (CDEC)",
+            "sl": "Fundacija Center za sodobno judovsko dokumentacijo (CDEC)"
+          },
+          "date": {
+            "it": "Scheda online consultata il 2 dicembre 2026",
+            "en": "Online entry consulted on 2 December 2026",
+            "sl": "Spletni zapis pregledan 2. decembra 2026"
+          },
+          "detail": {
+            "it": "Collega Maurizio ad Armida Aurelia come padre e figlia e cita come fonte Liliana Picciotto, Il libro della memoria, edizione 2002, pp. 77–80. Non mostra la riproduzione di una scheda individuale.",
+            "en": "Identifies Maurizio and Armida Aurelia as father and daughter and cites Liliana Picciotto’s Il libro della memoria, 2002 edition, pp. 77–80. It does not display a scan of an individual record.",
+            "sl": "Maurizia in Armido Aurelio navaja kot očeta in hčer ter kot vir citira knjigo Liliane Picciotto Il libro della memoria, izdajo iz leta 2002, str. 77–80. Zapis ne prikazuje skena osebnega dokumenta."
+          }
+        },
+        {
+          "title": "Halpern, Armida Aurelia",
+          "by": "Fondazione CDEC · Digital Library",
+          "url": "https://digital-library.cdec.it/cdec-opac/person/detail/person-4214/halpern-armida-aurelia-1",
+          "date": {
+            "it": "Scheda personale · riferimento bibliografico 2002",
+            "en": "Individual record · bibliography 2002",
+            "sl": "Osebni zapis · bibliografska navedba iz leta 2002"
+          },
+          "detail": {
+            "it": "La scheda 4214 registra i genitori, la nascita, il convoglio 25T e le date di arresto e arrivo. Nei campi relativi alla morte, il luogo è indicato come non identificato e la data come non documentata.",
+            "en": "Record 4214 identifies her parents, birth, convoy 25T, date of arrest and date of arrival. Its death fields give the place as unidentified and the date as undocumented.",
+            "sl": "Zapis 4214 navaja starše, rojstvo, transport 25T ter datuma aretacije in prihoda. V rubrikah o smrti je kraj označen kot neugotovljen, datum pa kot nedokumentiran."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.gov.si/assets/organi-v-sestavi/Arhiv-RS/Novice-in-dogodki/Publikacije/Arhiv-RS_Judje_katalog.pdf#page=48"
+        ],
+        [
+          "https://digital-library.cdec.it/cdec-opac/person/detail/person-4215/halpern-maurizio-1",
+          "https://digital-library.cdec.it/cdec-opac/person/detail/person-4214/halpern-armida-aurelia-1"
+        ]
+      ],
+      "extraRoutes": [
+        {
+          "href": "studi/persecuzioni/index.html#maurizio-e-armida-halpern",
+          "title": {
+            "it": "La storia familiare nelle carte di Fiume",
+            "en": "The family history in the records of Rijeka / Fiume",
+            "sl": "Družinska zgodba v reških dokumentih"
           }
         }
       ]

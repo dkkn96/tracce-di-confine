@@ -554,13 +554,13 @@
       "publishedOn": "2026-12-02",
       "place": {
         "it": "Stignano, Pola e Firenze",
-        "en": "Stignano, Pula / Pola and Florence",
+        "en": "Štinjan / Stignano, Pula / Pola and Florence",
         "sl": "Štinjan, Pulj in Firence"
       },
       "title": {
         "it": "Antonia Juricich ved. Boni: Pola, poi Firenze",
-        "en": "Antonia Juricich ved. Boni: Pula, then Florence",
-        "sl": "Antonia Juricich ved. Boni: Pulj, nato Firence"
+        "en": "Antonia Juricich, widow of Boni — Pula, then Florence",
+        "sl": "Antonia Juricich, vdova po Boniju — Pulj, nato Firence"
       },
       "intro": {
         "it": "Un necrologio dell’Arena di Pola registra che lavorò alla Manifattura di Pola e, poi, a Firenze. È un raro collegamento nominativo fra un posto di lavoro istriano e uno nella penisola italiana. L’avviso non specifica l’anno o le modalità del trasferimento.",
@@ -582,8 +582,8 @@
       "paragraphs": [
         {
           "it": "L’avviso funebre del 1972 dice che Antonia nacque a Stignano nel 1919, lavorò alla Manifattura dei Tabacchi prima a Pola e poi a Firenze, e morì a Firenze il 15 settembre 1972. Il giornale non spiega quando si trasferì né se il passaggio avvenne tramite gli ordini del Monopolio.",
-          "en": "The 1972 obituary says Antonia was born in Stignano in 1919, worked at the tobacco factory first in Pula and then in Florence, and died in Florence on 15 September 1972. It does not say when she moved or whether the State Monopoly orders arranged the transfer.",
-          "sl": "Osmrtnica iz leta 1972 navaja, da se je Antonia rodila v Stignanu leta 1919, delala v tobačni tovarni najprej v Pulju in nato v Firencah ter umrla v Firencah 15. septembra 1972. Ne pove, kdaj se je preselila ali ali je premestitev uredil državni monopol."
+          "en": "The 1972 obituary says Antonia was born in Štinjan / Stignano in 1919, worked at the tobacco factory first in Pula and then in Florence, and died in Florence on 15 September 1972. It does not say when she moved or whether the State Monopoly orders arranged the transfer.",
+          "sl": "Osmrtnica iz leta 1972 navaja, da se je Antonia rodila v Štinjanu leta 1919, delala v tobačni tovarni najprej v Pulju in nato v Firencah ter umrla v Firencah 15. septembra 1972. Ne pove, kdaj se je preselila in ali je premestitev uredil državni monopol."
         },
         {
           "it": "Gli ordini di servizio del 25 febbraio 1947 citati da Lucilla Mancini riguardano trasferimenti da Pola a Firenze, ma non nominano Antonia nella trascrizione consultata. Il profilo resta quindi limitato a ciò che attesta il necrologio; un registro del personale o un documento familiare potrebbe precisare la sua traiettoria.",
@@ -613,11 +613,23 @@
             "en": "Context for Pula-to-Florence transfers in 1947; it does not link Antonia to the cited orders.",
             "sl": "Kontekst za premestitve Pulj–Firence leta 1947; Antonie ne povezuje z navedenimi ukazi."
           }
+        },
+        {
+          "title": "Special-Orts-Repertorium des Österreichisch-Illyrischen Küstenlandes",
+          "by": "K. K. Statistische Central-Commission · SIstory",
+          "date": "1894",
+          "url": "https://www.sistory.si/cdn/publikacije/1-1000/835/Specialni_repertorij_krajev_na_Avstrijsko-Ilirskem_primorju_1894.pdf#page=181",
+          "detail": {
+            "it": "Nel distretto di Pola il repertorio stampa insieme le forme «Stignano, Štinjan». Pagina 181 del PDF.",
+            "en": "The directory prints the forms “Stignano, Štinjan” together under Pula / Pola. PDF page 181.",
+            "sl": "V popisu krajev puljskega okraja sta skupaj natisnjeni obliki »Stignano, Štinjan«. Stran 181 v datoteki PDF."
+          }
         }
       ],
       "paragraphSources": [
         [
-          "https://arenadipola.com/articoli/68601"
+          "https://arenadipola.com/articoli/68601",
+          "https://www.sistory.si/cdn/publikacije/1-1000/835/Specialni_repertorij_krajev_na_Avstrijsko-Ilirskem_primorju_1894.pdf#page=181"
         ],
         [
           "https://arenadipola.com/articoli/68601",
@@ -632,8 +644,8 @@
         },
         "body": {
           "it": "L’Arena di Pola n. 1805 del 27 settembre 1972, p. 543, attesta la nascita a Stignano nel 1919, il lavoro prima a Pola e poi a Firenze e la morte il 15 settembre 1972. È il solo documento personale nominativo reperito per Antonia; il necrologio non specifica l’anno o le ragioni del trasferimento.",
-          "en": "Arena di Pola no. 1805, 27 September 1972, p. 543, records her birth in Stignano in 1919, work first in Pula and then in Florence, and death on 15 September 1972. This is the only named personal record found for Antonia; the obituary does not give the date or reason for her move.",
-          "sl": "Arena di Pola št. 1805 z dne 27. septembra 1972, str. 543, potrjuje rojstvo v Stignanu leta 1919, delo najprej v Pulju in nato v Firencah ter smrt 15. septembra 1972. To je edini najdeni poimenski osebni zapis o Antonii; osmrtnica ne navaja leta ali razloga za preselitev."
+          "en": "Arena di Pola no. 1805, 27 September 1972, p. 543, records her birth in Štinjan / Stignano in 1919, work first in Pula and then in Florence, and death on 15 September 1972. This is the only named personal record found for Antonia; the obituary does not give the date or reason for her move.",
+          "sl": "Arena di Pola št. 1805 z dne 27. septembra 1972, str. 543, potrjuje rojstvo v Štinjanu leta 1919, delo najprej v Pulju in nato v Firencah ter smrt 15. septembra 1972. To je edini najdeni poimenski osebni zapis o Antonii; osmrtnica ne navaja leta ali razloga za preselitev."
         },
         "sourceUrl": "https://arenadipola.com/articoli/68601"
       },

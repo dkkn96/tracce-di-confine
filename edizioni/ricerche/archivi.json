@@ -6,9 +6,9 @@
     "sl": "Arhivi v več jezikih"
   },
   "intro": {
-    "it": "La stessa costa cambia lingua da una fonte all’altra: il catalogo può essere in inglese o in croato mentre la carta, il giornale o il trattato è in un’altra lingua. Quattro esercizi, dal 1820 in avanti, distinguono la lingua dell’interfaccia da quella del documento e indicano il punto preciso da aprire.",
-    "en": "The same coast changes language from one source to the next: a catalogue may be in English or Croatian while the map, newspaper or treaty is in another language. These four exercises, all dated 1820 or later, distinguish the interface language from the document language and give a precise point to open.",
-    "sl": "Ista obala se v različnih virih pojavlja v različnih jezikih: katalog je lahko v angleščini ali hrvaščini, zemljevid, časopis ali pogodba pa v drugem jeziku. Te štiri vaje iz obdobja od leta 1820 naprej ločujejo jezik vmesnika od jezika dokumenta in navajajo točno mesto, ki ga je treba odpreti."
+    "it": "La stessa costa cambia lingua da una fonte all’altra: il catalogo può essere in inglese o in croato mentre la carta, il giornale o il trattato è in un’altra lingua. Cinque esercizi, dal 1820 al 1956, distinguono la lingua dell’interfaccia da quella del documento e indicano il punto preciso da aprire.",
+    "en": "The same coast changes language from one source to the next: a catalogue may be in English or Croatian while a map, newspaper or treaty is in another language. Five exercises, from 1820 to 1956, distinguish interface language from document language and point to the exact place to open.",
+    "sl": "Ista obala se v različnih virih pojavlja v različnih jezikih: katalog je lahko v angleščini ali hrvaščini, zemljevid, časopis ali pogodba pa v drugem jeziku. Pet vaj od leta 1820 do 1956 ločuje jezik vmesnika od jezika dokumenta in navaja točno mesto, ki ga je treba odpreti."
   },
   "chapters": [
     {
@@ -249,6 +249,155 @@
           }
         }
       ]
+    },
+    {
+      "id": "una-pratica-di-opzione",
+      "years": "1948–1956",
+      "title": {
+        "it": "Dove cercare le fonti sulle opzioni di cittadinanza",
+        "en": "Where to find sources on citizenship options",
+        "sl": "Kje iskati vire o državljanskih opcijah"
+      },
+      "paragraphs": [
+        {
+          "it": "A Zagabria, Mila Orlić cita HR-HDA (Hrvatski državni arhiv, Archivio di Stato croato), fondo 279, «Konzularni Odjel pri Predsjedništvu Vlade NR Hrvatske – Opcije» (1948–1953), busta 396, rješenje n. 2594. La segnatura passa dal fondo (insieme documentario) alla busta e al singolo provvedimento. «Rješenje» significa “provvedimento” in croato. L’articolo offre il riferimento; il testo resta da consultare e l’accesso online va verificato con l’archivio.",
+          "en": "In Zagreb, Mila Orlić cites HR-HDA (the Croatian State Archives), fonds 279, “Konzularni Odjel pri Predsjedništvu Vlade NR Hrvatske – Opcije” (1948–1953), box 396, decision no. 2594. The locator moves from the fonds (a group of records) to a box and then to a single decision. Croatian “rješenje” means an administrative decision. The article provides the reference; the text must be consulted in the archive, and online access remains unconfirmed.",
+          "sl": "V Zagrebu Mila Orlić navaja HR-HDA (Hrvaški državni arhiv), fond 279, »Konzularni Odjel pri Predsjedništvu Vlade NR Hrvatske – Opcije« (1948–1953), škatla 396, odločba št. 2594. Navedba vodi od fonda (skupine arhivskega gradiva) prek škatle do posamezne odločbe. Hrvaški izraz »rješenje« pomeni upravno odločbo. Članek navaja signaturo; besedilo je treba preveriti v arhivu, spletni dostop pa ostaja nepotrjen."
+        },
+        {
+          "it": "A Parenzo (Poreč), un’altra nota dell’articolo cita HR-DAPA-88, fondo «Kotarski Narodni Odbor Poreč» (1945–1955), busta 100, con l’intestazione originale “Optanti”, 1950. La citazione descrive una busta tematica: non nomina una persona né indica l’esito di una pratica individuale. Il fondo si conserva all’Archivio di Stato di Pisino (Pazin); l’inventario online si cerca per codice e la sala di consultazione verifica la disponibilità dei documenti.",
+          "en": "At Poreč, a separate note in the article cites HR-DAPA-88, fonds “Kotarski Narodni Odbor Poreč” (1945–1955), box 100, with the original heading “Optanti”, 1950. The citation describes a subject box; it names no individual and gives no personal outcome. The State Archives in Pazin holds the fonds. Its online inventory can be searched by code, while the reading room confirms access to the records.",
+          "sl": "V Poreču druga opomba v članku navaja HR-DAPA-88, fond »Kotarski Narodni Odbor Poreč« (1945–1955), škatla 100, z izvirnim naslovom »Optanti«, 1950. Navedba opisuje tematsko škatlo; ne imenuje posameznika in ne pove izida njegove zadeve. Fond hrani Državni arhiv v Pazinu. V spletnem inventarju lahko iščete po kodi, dostop do gradiva pa preverite v čitalnici."
+        },
+        {
+          "it": "A Fiume (Rijeka), l’inventario del Državni arhiv u Rijeci elenca HR-DARI-847, «Zbirka dokumenata o optantima 1948–1952» (“Raccolta di documenti sugli optanti”). “Optanti” è la denominazione d’archivio del dopoguerra per le persone legate alle procedure d’opzione. HR-DARI-847 identifica una raccolta documentaria, non una pratica individuale.",
+          "en": "At Rijeka, the State Archives’ inventory lists HR-DARI-847, “Zbirka dokumenata o optantima 1948–1952” (“Collection of documents on optants”). “Optanti” is the post-war archival label for people connected with option procedures. HR-DARI-847 identifies a document collection, not an individual case file.",
+          "sl": "Na Reki inventar Državnega arhiva u Rijeci navaja HR-DARI-847, »Zbirka dokumenata o optantima 1948–1952« (»Zbirka dokumentov o optantih«). »Optanti« je povojna arhivska oznaka za osebe, povezane s postopki opcije. HR-DARI-847 označuje zbirko dokumentov, ne posameznega spisa."
+        },
+        {
+          "it": "A Capodistria (Koper), gli studi di Gombač descrivono domande per emigrare in Italia dopo il Memorandum di Londra del 1954 e il permesso temporaneo «Začasna dovolilnica». È una procedura distinta dall’opzione di cittadinanza del dopoguerra, legata al trattato di pace e alla legge jugoslava del 1948. I riferimenti riguardano il Pokrajinski arhiv Koper (PAK) e il suo ufficio TNZ OLO: «Tajništvo za notranje zadeve Okrajnega ljudskega odbora Koper», cioè la segreteria per gli affari interni del comitato popolare distrettuale di Capodistria. L’articolo del 2000 cita “fasc. 24”; il libro del 2005 riporta “fond 24”: il primo indica un fascicolo, il secondo un fondo archivistico. Verifica nel catalogo ARIS quale livello designi il numero prima di richiedere il materiale. Queste citazioni non identificano una domanda individuale; per riprodurre immagini, consulta le regole dell’archivio.",
+          "en": "At Koper/Capodistria, Gombač’s studies describe applications to emigrate to Italy after the 1954 London Memorandum and the temporary “Začasna dovolilnica” (exit permit). This was a different procedure from the post-war citizenship option under the peace treaty and Yugoslav law of 1948. The references point to the Regional Archives of Koper (Pokrajinski arhiv Koper, PAK) and office TNZ OLO: “Tajništvo za notranje zadeve Okrajnega ljudskega odbora Koper”, the Secretariat for Internal Affairs of the Koper District People’s Committee. The 2000 article cites “fasc. 24”; the 2005 book gives “fond 24”. The first is a file unit; the second is a fonds, a group of records. Check in ARIS which level number 24 denotes before requesting material. These citations identify no individual application; consult the archive’s rules before reproducing images.",
+          "sl": "V Kopru Gombačevi študiji opisujeta prošnje za izselitev v Italijo po Londonskem memorandumu iz leta 1954 in začasno dovoljenje za prehod meje, imenovano »Začasna dovolilnica«. Ta postopek se razlikuje od povojne opcije državljanstva, povezane z mirovno pogodbo in jugoslovanskim zakonom iz leta 1948. Navedbe se nanašajo na Pokrajinski arhiv Koper (PAK) in urad TNZ OLO: »Tajništvo za notranje zadeve Okrajnega ljudskega odbora Koper«. Članek iz leta 2000 navaja »fasc. 24«, knjiga iz leta 2005 pa »fond 24«: prvi pomeni fascikel, drugi fond; gre za različni arhivski ravni. V katalogu ARIS preverite, katero raven označuje številka 24, preden naročite gradivo. Navedbi ne identificirata posamezne prošnje; pred objavo reprodukcij preverite pravila arhiva."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://sistory.si/media/uploads/2024-12-17/91da0c35efe597b0232d.pdf#page=230",
+          "https://www.arhiv.hr/hr-hr/Istrazite-gradivo",
+          "https://www.arhiv.hr/hr-hr/Kulturno-prosvjetne-aktivnosti/Posjetite-nas"
+        ],
+        [
+          "https://sistory.si/media/uploads/2024-12-17/91da0c35efe597b0232d.pdf#page=230",
+          "https://www.dapa.hr/pregled-fondova/"
+        ],
+        [
+          "https://www.riarhiv.hr/fondovi-tektonika.html"
+        ],
+        [
+          "https://sistory.si/media/uploads/2024-12-17/91da0c35efe597b0232d.pdf#page=230",
+          "https://www.dlib.si/details/URN%3ANBN%3ASI%3Adoc-IV0MU6AQ",
+          "https://omp.zrc-sazu.si/zalozba/catalog/download/614/2589/1390?inline=1#page=103",
+          "https://aris.arhiv-koper.si/",
+          "https://arhiv-koper.si/za-uporabnike/"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Mila Orlić, “Poslijeratna tranzicija na sjevernojadranskom pograničnom prostoru (1945–1954)”, Prispevki za novejšo zgodovino 64, no. 3 (2024), pp. 215–236",
+          "url": "https://sistory.si/media/uploads/2024-12-17/91da0c35efe597b0232d.pdf#page=230",
+          "by": "Mila Orlić · Filozofski fakultet, Sveučilište u Rijeci",
+          "date": "2024",
+          "detail": {
+            "it": "Articolo in croato con sintesi inglese, disponibile nell’archivio digitale SIstory. Le note 51 e 66 rinviano rispettivamente a HR-DAPA-88, fondo 88, busta 100, e a HR-HDA, fondo 279, busta 396, rješenje n. 2594 («provvedimento»). Il testo dell’articolo dà riferimenti archivistici, non riproduzioni dei documenti citati.",
+            "en": "Croatian article with an English abstract, available in the SIstory digital archive. Notes 51 and 66 refer respectively to HR-DAPA-88, fonds 88, box 100, and HR-HDA, fonds 279, box 396, decision no. 2594. The article gives archival references, not reproductions of the cited records.",
+            "sl": "Članek v hrvaščini z angleškim povzetkom je dostopen v digitalnem arhivu SIstory. Opombi 51 in 66 se nanašata na HR-DAPA-88, fond 88, škatla 100, in HR-HDA, fond 279, škatla 396, odločba št. 2594. Članek navaja arhivske oznake, ne reprodukcij navedenih dokumentov."
+          }
+        },
+        {
+          "title": "Hrvatski državni arhiv, “Istražite gradivo”",
+          "url": "https://www.arhiv.hr/hr-hr/Istrazite-gradivo",
+          "by": "Hrvatski državni arhiv",
+          "detail": {
+            "it": "Pagina ufficiale in croato che rinvia al sistema HAIS per cercare fondi, inventari e contenuti digitali. Cercare il fondo 279 usando il riferimento bibliografico come guida.",
+            "en": "Official Croatian-language page linking to the HAIS system for searching fonds, finding aids and digital content. Search fonds 279 using the published reference as a guide.",
+            "sl": "Uradna stran v hrvaščini vodi do sistema HAIS za iskanje fondov, inventarjev in digitalnih vsebin. Fond 279 poiščite s pomočjo objavljene arhivske navedbe."
+          }
+        },
+        {
+          "title": "Državni arhiv u Pazinu, “Pregled fondova i zbirki”",
+          "url": "https://www.dapa.hr/pregled-fondova/",
+          "by": "Državni arhiv u Pazinu",
+          "detail": {
+            "it": "Inventario ufficiale in croato, consultabile per codice o nome del fondo; cercare HR-DAPA-88. La pagina consiglia di contattare la sala di consultazione per verificare l’accesso.",
+            "en": "Official Croatian-language inventory, searchable by fonds code or name; search HR-DAPA-88. The page advises users to contact the reading room to check access.",
+            "sl": "Uradni inventar v hrvaščini omogoča iskanje po oznaki ali imenu fonda; poiščite HR-DAPA-88. Stran za preverjanje dostopnosti napoti na čitalnico."
+          }
+        },
+        {
+          "title": "Državni arhiv u Rijeci, “Arhivski fondovi i zbirke”",
+          "url": "https://www.riarhiv.hr/fondovi-tektonika.html",
+          "by": "Državni arhiv u Rijeci",
+          "detail": {
+            "it": "L’inventario ufficiale, in croato con opzione inglese, elenca HR-DARI-847, «Zbirka dokumenata o optantima 1948–1952» (“Raccolta di documenti sulle persone indicate negli atti come optanti”). È una raccolta, non il numero di una pratica individuale.",
+            "en": "The official inventory, in Croatian with an English option, lists HR-DARI-847, “Zbirka dokumenata o optantima 1948–1952” (“Collection of records on people classified in the archive as optants”). It is a collection, not an individual file number.",
+            "sl": "Uradni inventar v hrvaščini z možnostjo angleškega prikaza navaja HR-DARI-847, »Zbirka dokumenata o optantima 1948–1952« (»Zbirka dokumentov o osebah, ki jih arhiv označuje kot optante«). Gre za zbirko, ne številko posameznega spisa."
+          }
+        },
+        {
+          "title": "Jure Gombač, “Izseljevanje iz Kopra in okolice v letih 1954–1956”, Annales. Series Historia et Sociologia 10, no. 2 (2000)",
+          "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3Adoc-IV0MU6AQ",
+          "by": "Jure Gombač · Annales",
+          "date": "2000",
+          "detail": {
+            "it": "La scheda dLib identifica il documento come sloveno e offre PDF e testo. L’articolo cita PAK, TNZ OLO, fasc. 24: TNZ e OLO sono le sigle dell’ufficio per gli affari interni del comitato popolare distrettuale di Capodistria; “fasc.” significa fascicolo.",
+            "en": "The dLib record identifies the document language as Slovenian and provides PDF and text. The article cites PAK, TNZ OLO, fasc. 24: TNZ and OLO abbreviate the Koper district committee’s internal-affairs office; “fasc.” means a file unit.",
+            "sl": "Zapis dLib navaja slovenščino kot jezik dokumenta ter ponuja PDF in besedilo. Članek navaja PAK, TNZ OLO, fasc. 24; TNZ in OLO sta kratici za tajništvo za notranje zadeve okrajnega ljudskega odbora, »fasc.« pa pomeni fascikel."
+          }
+        },
+        {
+          "title": "Jure Gombač, Esuli ali optanti? Zgodovinski primer v luči sodobne teorije",
+          "url": "https://omp.zrc-sazu.si/zalozba/catalog/download/614/2589/1390?inline=1#page=103",
+          "by": "Inštitut za slovensko izseljenstvo ZRC SAZU · Založba ZRC",
+          "date": "2005",
+          "detail": {
+            "it": "Descrive il procedimento di emigrazione e nella bibliografia cita PAK, TNZ/OLO, fond 24. «Fond» significa fondo archivistico. La versione digitale riporta la licenza CC BY-NC-ND 4.0; la scheda collega il testo senza riprodurlo.",
+            "en": "Describes the emigration process and cites PAK, TNZ/OLO, fond 24 in its bibliography. “Fond” means fonds, a group of records. The digital edition is marked CC BY-NC-ND 4.0; this entry links to it without reproducing the text.",
+            "sl": "Opisuje postopek izseljevanja in v bibliografiji navaja PAK, TNZ/OLO, fond 24. »Fond« pomeni skupino arhivskega gradiva. Digitalna izdaja je označena z licenco CC BY-NC-ND 4.0; zapis vodi do besedila, ne da bi ga reproduciral."
+          }
+        },
+        {
+          "title": "Pokrajinski arhiv Koper, ARIS 2.0",
+          "url": "https://aris.arhiv-koper.si/",
+          "by": "Pokrajinski arhiv Koper",
+          "detail": {
+            "it": "Catalogo ufficiale online del Pokrajinski arhiv Koper. Cerca “TNZ OLO”, “Optanti” o “dovolilnice za izselitev”; chiedi all’archivio se il numero 24 indica un fascicolo o un fondo.",
+            "en": "Official online catalogue of the Regional Archives of Koper. Search “TNZ OLO”, “Optanti” or “dovolilnice za izselitev”; ask the archive whether number 24 denotes a file unit or a fonds.",
+            "sl": "Uradni spletni katalog Pokrajinskega arhiva Koper. Iščite »TNZ OLO«, »Optanti« ali »dovolilnice za izselitev«; pri arhivu preverite, ali številka 24 označuje fascikel ali fond."
+          }
+        },
+        {
+          "title": "Pokrajinski arhiv Koper, “Za uporabnike”",
+          "url": "https://arhiv-koper.si/za-uporabnike/",
+          "by": "Pokrajinski arhiv Koper",
+          "detail": {
+            "it": "Pagina ufficiale per gli utenti, in sloveno, con istruzioni sull’accesso al materiale e sulla pubblicazione di riproduzioni. Prima di pubblicare un’immagine, verifica le condizioni con l’archivio.",
+            "en": "Official user-information page in Slovenian, with guidance on access and publication of reproductions. Check the conditions with the archive before publishing an image.",
+            "sl": "Uradna stran z informacijami za uporabnike v slovenščini, vključno z dostopom do gradiva in objavljanjem reprodukcij. Pred objavo podobe preverite pogoje pri arhivu."
+          }
+        },
+        {
+          "title": "Hrvatski državni arhiv, “Posjetite nas”",
+          "url": "https://www.arhiv.hr/hr-hr/Kulturno-prosvjetne-aktivnosti/Posjetite-nas",
+          "by": "Hrvatski državni arhiv",
+          "detail": {
+            "it": "Pagina ufficiale in croato: la sede del Hrvatski državni arhiv è a Zagabria, piazza Marulić 21.",
+            "en": "Official Croatian-language page: the Croatian State Archives are based in Zagreb, at 21 Marulić Square.",
+            "sl": "Uradna stran v hrvaščini: sedež Hrvaškega državnega arhiva je v Zagrebu, na Marulićevem trgu 21."
+          }
+        }
+      ],
+      "people": [],
+      "placeId": "capodistria"
     }
   ]
 }

@@ -267,6 +267,22 @@ const researchConnections = {
       "title": "Quattro passaggi da Trieste a Halifax"
     },
     {
+      "href": "studi/scienza-sul-confine/index.html#da-lussingrande-a-miramare",
+      "title": "Dalla casa di Lussingrande al convegno di Miramare"
+    },
+    {
+      "href": "studi/scienza-sul-confine/index.html#due-date-nel-1964",
+      "title": "Dall’inaugurazione al primo seminario"
+    },
+    {
+      "href": "studi/scienza-sul-confine/index.html#ventuno-borse",
+      "title": "Chi poté venire a Trieste?"
+    },
+    {
+      "href": "studi/scienza-sul-confine/index.html#una-voce-a-washington",
+      "title": "Chi parla nel verbale di Washington?"
+    },
+    {
       "href": "studi/atelier-wulz/index.html#trieste-prima-del-1891",
       "title": "Una veduta, non un ritratto"
     },
@@ -333,6 +349,10 @@ const researchConnections = {
     {
       "href": "studi/porti/index.html#da-smirne-a-trieste",
       "title": "Da Smirne a Trieste con un permesso per un solo viaggio"
+    },
+    {
+      "href": "studi/tomizza-e-materada/index.html#partenze-e-voce-di-nerio",
+      "title": "Più partenze, una memoria familiare"
     },
     {
       "href": "studi/carso-in-pagina/index.html#trieste",
@@ -463,6 +483,14 @@ const researchConnections = {
       "title": "Fiume: famiglie, mestieri e liste"
     },
     {
+      "href": "studi/persecuzioni/index.html#maurizio-e-armida-halpern",
+      "title": "Maurizio e Armida Halpern, una famiglia nelle carte di Fiume"
+    },
+    {
+      "href": "studi/confronti/index.html#arresto-halpern",
+      "title": "18 o 20 marzo? La data dell’arresto degli Halpern"
+    },
+    {
       "href": "studi/trattati/index.html#rapallo",
       "title": "Fiume e Zara sotto lo stesso trattato"
     },
@@ -479,6 +507,50 @@ const researchConnections = {
     {
       "href": "studi/rotte/index.html#da-udine-a-bonegilla",
       "title": "La Neptunia da Genova a Melbourne"
+    }
+  ],
+  "vite/paolo-budinich": [
+    {
+      "href": "studi/scienza-sul-confine/index.html#da-lussingrande-a-miramare",
+      "title": "Dalla casa di Lussingrande al convegno di Miramare"
+    },
+    {
+      "href": "studi/scienza-sul-confine/index.html#due-date-nel-1964",
+      "title": "Dall’inaugurazione al primo seminario"
+    }
+  ],
+  "vite/abdus-salam": [
+    {
+      "href": "studi/scienza-sul-confine/index.html#da-lussingrande-a-miramare",
+      "title": "Dalla casa di Lussingrande al convegno di Miramare"
+    },
+    {
+      "href": "studi/scienza-sul-confine/index.html#due-date-nel-1964",
+      "title": "Dall’inaugurazione al primo seminario"
+    },
+    {
+      "href": "studi/scienza-sul-confine/index.html#ventuno-borse",
+      "title": "Chi poté venire a Trieste?"
+    },
+    {
+      "href": "studi/scienza-sul-confine/index.html#una-voce-a-washington",
+      "title": "Chi parla nel verbale di Washington?"
+    }
+  ],
+  "luoghi/basovizza": [
+    {
+      "href": "studi/scienza-sul-confine/index.html#una-scatola-per-asiago",
+      "title": "Una scatola da restituire ad Asiago"
+    },
+    {
+      "href": "studi/nomi/index.html#basovizza",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/margherita-hack": [
+    {
+      "href": "studi/scienza-sul-confine/index.html#una-scatola-per-asiago",
+      "title": "Una scatola da restituire ad Asiago"
     }
   ],
   "vite/giuseppe-wulz": [
@@ -576,6 +648,16 @@ const researchConnections = {
     },
     {
       "href": "studi/nomi/index.html#santa-croce-trieste",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "luoghi/aurisina-nabrezina": [
+    {
+      "href": "studi/pescatori-del-carso/index.html#cupa-marija",
+      "title": "La čupa Marija: costruzione, pesca e percorso museale"
+    },
+    {
+      "href": "studi/nomi/index.html#aurisina-nabrezina",
       "title": "Repertorio dei nomi dei luoghi"
     }
   ],
@@ -691,6 +773,10 @@ const researchConnections = {
     {
       "href": "studi/trattati/index.html#londra",
       "title": "Chi amministrava le due zone?"
+    },
+    {
+      "href": "studi/archivi/index.html#una-pratica-di-opzione",
+      "title": "Dove cercare le fonti sulle opzioni di cittadinanza"
     },
     {
       "href": "studi/nomi/index.html#capodistria",
@@ -815,6 +901,42 @@ const researchConnections = {
     {
       "href": "studi/budapest/index.html#un-ritratto-in-via-sant-andrea",
       "title": "Due sposi in via St. Andrea"
+    }
+  ],
+  "luoghi/materada": [
+    {
+      "href": "studi/tomizza-e-materada/index.html#toponimi-giurizzani-materada",
+      "title": "Giurizzani, Materada e il nome di un romanzo"
+    },
+    {
+      "href": "studi/tomizza-e-materada/index.html#vita-e-famiglia-nel-romanzo",
+      "title": "La vita documentata e la famiglia del romanzo"
+    },
+    {
+      "href": "studi/tomizza-e-materada/index.html#italiano-e-voci-locali",
+      "title": "Scrivere in italiano, ascoltare più voci"
+    },
+    {
+      "href": "studi/nomi/index.html#materada",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/fulvio-tomizza": [
+    {
+      "href": "studi/tomizza-e-materada/index.html#toponimi-giurizzani-materada",
+      "title": "Giurizzani, Materada e il nome di un romanzo"
+    },
+    {
+      "href": "studi/tomizza-e-materada/index.html#vita-e-famiglia-nel-romanzo",
+      "title": "La vita documentata e la famiglia del romanzo"
+    },
+    {
+      "href": "studi/tomizza-e-materada/index.html#partenze-e-voce-di-nerio",
+      "title": "Più partenze, una memoria familiare"
+    },
+    {
+      "href": "studi/tomizza-e-materada/index.html#italiano-e-voci-locali",
+      "title": "Scrivere in italiano, ascoltare più voci"
     }
   ],
   "vite/carolina-luzzatto": [
@@ -1049,6 +1171,26 @@ const researchConnections = {
       "title": "Trieste: voci e percorsi nelle carte"
     }
   ],
+  "vite/maurizio-halpern": [
+    {
+      "href": "studi/persecuzioni/index.html#maurizio-e-armida-halpern",
+      "title": "Maurizio e Armida Halpern, una famiglia nelle carte di Fiume"
+    },
+    {
+      "href": "studi/confronti/index.html#arresto-halpern",
+      "title": "18 o 20 marzo? La data dell’arresto degli Halpern"
+    }
+  ],
+  "vite/armida-aurelia-halpern": [
+    {
+      "href": "studi/persecuzioni/index.html#maurizio-e-armida-halpern",
+      "title": "Maurizio e Armida Halpern, una famiglia nelle carte di Fiume"
+    },
+    {
+      "href": "studi/confronti/index.html#arresto-halpern",
+      "title": "18 o 20 marzo? La data dell’arresto degli Halpern"
+    }
+  ],
   "luoghi/split": [
     {
       "href": "studi/el-shatt/index.html#isole-italia-egitto",
@@ -1206,6 +1348,12 @@ const researchConnections = {
       "href": "studi/nomi/index.html#beram",
       "title": "Repertorio dei nomi dei luoghi"
     }
+  ],
+  "luoghi/giurizzani": [
+    {
+      "href": "studi/nomi/index.html#giurizzani",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
   ]
 };
 const placeStudyGuides = {
@@ -1269,6 +1417,10 @@ const placeStudyGuides = {
       "href": "studi/rotte/index.html#quattro-posti-sul-saturnia"
     },
     {
+      "title": "Fare scienza sul confine",
+      "href": "studi/scienza-sul-confine/index.html#da-lussingrande-a-miramare"
+    },
+    {
       "title": "L’atelier Wulz: Trieste in posa",
       "href": "studi/atelier-wulz/index.html#trieste-prima-del-1891"
     },
@@ -1295,6 +1447,10 @@ const placeStudyGuides = {
     {
       "title": "Capitani, merci e lettere nei porti dell’Adriatico",
       "href": "studi/porti/index.html#da-smirne-a-trieste"
+    },
+    {
+      "title": "Tomizza e Materada: vita e finzione al confine",
+      "href": "studi/tomizza-e-materada/index.html#partenze-e-voce-di-nerio"
     },
     {
       "title": "Il Carso in due libri",
@@ -1355,12 +1511,22 @@ const placeStudyGuides = {
       "href": "studi/persecuzioni/index.html#fiume-liste-lavoro"
     },
     {
+      "title": "Quando le fonti danno date diverse",
+      "href": "studi/confronti/index.html#arresto-halpern"
+    },
+    {
       "title": "Il confine nei trattati",
       "href": "studi/trattati/index.html#rapallo"
     },
     {
       "title": "Archivi in più lingue",
       "href": "studi/archivi/index.html#fiume-registri-giornali"
+    }
+  ],
+  "basovizza": [
+    {
+      "title": "Fare scienza sul confine",
+      "href": "studi/scienza-sul-confine/index.html#una-scatola-per-asiago"
     }
   ],
   "santa-croce-trieste": [
@@ -1371,6 +1537,12 @@ const placeStudyGuides = {
     {
       "title": "Contare le lingue nel 1910",
       "href": "studi/censimento-1910/index.html#santa-croce"
+    }
+  ],
+  "aurisina-nabrezina": [
+    {
+      "title": "Pescatori e famiglie del Carso triestino",
+      "href": "studi/pescatori-del-carso/index.html#cupa-marija"
     }
   ],
   "rovigno": [
@@ -1419,6 +1591,10 @@ const placeStudyGuides = {
     {
       "title": "Il confine nei trattati",
       "href": "studi/trattati/index.html#londra"
+    },
+    {
+      "title": "Archivi in più lingue",
+      "href": "studi/archivi/index.html#una-pratica-di-opzione"
     }
   ],
   "servola": [
@@ -1435,6 +1611,12 @@ const placeStudyGuides = {
     {
       "title": "Capitani, merci e lettere nei porti dell’Adriatico",
       "href": "studi/porti/index.html#lettere-in-lazzaretto"
+    }
+  ],
+  "materada": [
+    {
+      "title": "Tomizza e Materada: vita e finzione al confine",
+      "href": "studi/tomizza-e-materada/index.html#toponimi-giurizzani-materada"
     }
   ],
   "tomaj": [
@@ -1631,6 +1813,22 @@ const researchPlaceNames = {
     "Santa Croce",
     "Križ",
     "Sveti Križ"
+  ],
+  "aurisina-nabrezina": [
+    "Aurisina",
+    "Nabrežina"
+  ],
+  "basovizza": [
+    "Basovizza",
+    "Bazovica"
+  ],
+  "giurizzani": [
+    "Giurizzani",
+    "Juricani"
+  ],
+  "materada": [
+    "Matterada",
+    "Materada"
   ]
 };
 const researchStoryPlaceNames = {
@@ -1712,6 +1910,42 @@ const researchDocuments = [
     "rightsNote": "Wolfgang Fricke. CC BY 3.0. Fotografia ridimensionata e convertita in WebP."
   },
   {
+    "id": "hack-zanotti-2006",
+    "title": "Margherita Hack, 23 novembre 2006",
+    "date": "2006-11-23",
+    "plates": [
+      "studio-scienza-sul-confine-una-scatola-per-asiago"
+    ],
+    "sourceId": "ricerca-0cb1b76836e576",
+    "topic": "Ritratti e luoghi",
+    "note": "Ritratto al microfono. Il nome della località dello scatto non compare nella scheda della fotografia.",
+    "related": [
+      {
+        "href": "studi/scienza-sul-confine/index.html#una-scatola-per-asiago",
+        "label": "Una scatola da restituire ad Asiago"
+      }
+    ],
+    "rightsNote": "Gianmaria Zanotti, 23 novembre 2006. La fotografia fu scattata dopo il periodo di direzione qui raccontato. Riduzione per lo schermo e ritaglio per la condivisione."
+  },
+  {
+    "id": "salam-washington-1971-p75",
+    "title": "L’apertura dell’audizione di Washington",
+    "date": "1971-01-26",
+    "plates": [
+      "studio-scienza-sul-confine-una-voce-a-washington"
+    ],
+    "sourceId": "ricerca-8fd58946eae7ef",
+    "topic": "Atti e lettere",
+    "note": "A p. 75 a stampa, Thomas N. Downing apre il gruppo di lavoro sulla cooperazione internazionale nelle scienze fisiche e introduce Salam. Si riproduce la sola pagina d’apertura della commissione.",
+    "related": [
+      {
+        "href": "studi/scienza-sul-confine/index.html#una-voce-a-washington",
+        "label": "Chi parla nel verbale di Washington?"
+      }
+    ],
+    "rightsNote": "Pagina d’apertura redatta dal Congresso degli Stati Uniti, di pubblico dominio negli Stati Uniti. Fonte GovInfo. La pagina e il ritaglio di condivisione provengono dal verbale della commissione."
+  },
+  {
     "id": "commons-wulz-trieste-before-1891",
     "title": "Veduta di Trieste attribuita a Giuseppe Wulz",
     "date": "prima del 1891",
@@ -1728,6 +1962,42 @@ const researchDocuments = [
       }
     ],
     "rightsNote": "La scheda di Wikimedia Commons indica il pubblico dominio (Public Domain Mark 1.0). Scansione accreditata a G. Dallorto. Il capitolo presenta la fotografia intera. Le anteprime ne mostrano un ritaglio."
+  },
+  {
+    "id": "gallo-trieste-1844-48",
+    "title": "21 marzo 1844. Leggi la pagina 48",
+    "date": "1844",
+    "plates": [
+      "studio-trieste-e-le-maree-osservazioni-1841"
+    ],
+    "sourceId": "ricerca-2438c2ca77ef55",
+    "topic": "Giornali e libri",
+    "note": "La prima delle due pagine qui riprodotte registra le misure del 21 marzo.",
+    "related": [
+      {
+        "href": "studi/trieste-e-le-maree/index.html#documento-osservazioni-1841",
+        "label": "Dalle misure personali al servizio regolare"
+      }
+    ],
+    "rightsNote": "München, Bayerische Staatsbibliothek, Phys.sp. 17 h-1844, p. 48. Digitalizzazione Google. Annalen für Meteorologie, fascicolo XI (1844). Riproduzione digitale per uso non commerciale."
+  },
+  {
+    "id": "gallo-trieste-1844-49",
+    "title": "22 marzo 1844. Leggi la pagina 49",
+    "date": "1844",
+    "plates": [
+      "studio-trieste-e-le-maree-osservazioni-1844-pagina-49"
+    ],
+    "sourceId": "ricerca-ecc0964b026a5a",
+    "topic": "Giornali e libri",
+    "note": "La nota a fine registro permette di verificare le unità di misura e il significato dei dati.",
+    "related": [
+      {
+        "href": "studi/trieste-e-le-maree/index.html#documento-osservazioni-1844-pagina-49",
+        "label": "Dalle misure personali al servizio regolare"
+      }
+    ],
+    "rightsNote": "München, Bayerische Staatsbibliothek, Phys.sp. 17 h-1844, p. 49. Digitalizzazione Google. Annalen für Meteorologie, fascicolo XI (1844). Riproduzione digitale per uso non commerciale."
   },
   {
     "id": "trieste-mareografo-1859",
@@ -1926,6 +2196,24 @@ const researchDocuments = [
       }
     ],
     "rightsNote": "Library of Congress, LC-DIG-ppmsc-09355. La scheda indica che non sono note restrizioni alla pubblicazione."
+  },
+  {
+    "id": "fulvio-tomizza-epoca-1975-commons",
+    "title": "Ritratto di Fulvio Tomizza",
+    "date": "1975-01-25",
+    "plates": [
+      "studio-tomizza-e-materada"
+    ],
+    "sourceId": "ricerca-5a8681ccafd5c8",
+    "topic": "Ritratto e luoghi",
+    "note": "La fotografia identifica l’autore, ma non documenta la trama di Materada.",
+    "related": [
+      {
+        "href": "studi/tomizza-e-materada/index.html",
+        "label": "Tomizza e Materada: vita e finzione al confine"
+      }
+    ],
+    "rightsNote": "Ritratto riprodotto da una rivista italiana; la pagina Commons lo marca pubblico dominio in Italia (PD-Italy) e applica PD-1996 per gli Stati Uniti. La scheda dichiara autore ignoto, mentre la nota di caricamento cita Vittoriano Rastelli: l’attribuzione resta incerta."
   },
   {
     "id": "soca-gorica-1889-10-04-no39",
@@ -3127,6 +3415,142 @@ const researchDocuments = [
     "link": "Apri la fonte",
     "localizedBy": true
   },
+  "ricerca-3d3fc10912867a": {
+    "title": "Budinich: da Lussino all’arcipelago della fisica",
+    "url": "https://www.anvgd.it/budinich-da-lussino-allarcipelago-della-fisica-il-piccolo-26-feb/",
+    "by": "Il Piccolo · ANVGD",
+    "date": "",
+    "origin": "Nell’intervista Budinich ricorda il trasferimento della famiglia a Trieste, i ritorni a Lussingrande, il primo esame per la Normale e il successivo ingresso.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-01135427691916": {
+    "title": "Budinich Paolo",
+    "url": "https://osiris.df.unipi.it/~rossi/Budinich%20Paolo#page=1",
+    "by": "Università di Pisa",
+    "date": "",
+    "origin": "Scheda bio-bibliografica con estremi anagrafici e incarichi all’ICTP e alla SISSA.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1442d9150f506c": {
+    "title": "In Memoriam",
+    "url": "https://www.ictp.it/news/2013/11/memoriam",
+    "by": "International Centre for Theoretical Physics",
+    "date": "2013",
+    "origin": "Il Centro ricostruisce il convegno di Miramare del giugno 1960, i contatti con il governo italiano e il ruolo di Budinich come vicedirettore.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4da09a0cd64f07": {
+    "title": "Abdus Salam",
+    "url": "https://www.ictp.it/sites/default/files/attachments/AbdusSalamBooklet-eng.pdf#page=6",
+    "by": "International Centre for Theoretical Physics",
+    "date": "",
+    "origin": "La cronologia del Centro ricostruisce i quattro anni di trattative e l’obiettivo di mantenere in contatto con la ricerca internazionale chi lavorava nei paesi in via di sviluppo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-5f0cbc074def35": {
+    "title": "1924–2024. Un secolo di storia dell’Università degli Studi di Trieste",
+    "url": "https://www.openstarts.units.it/server/api/core/bitstreams/f4e462a9-02f6-4bc2-a13b-0879aefdf848/content#page=150",
+    "by": "Università degli Studi di Trieste · EUT",
+    "date": "",
+    "origin": "Fotografia n. 6, Foto de Rota, Fototeca dei Civici Musei di Storia ed Arte, inv. RO011397_003. La didascalia data la cerimonia al 18 giugno 1964 e identifica la prima sede in piazza Oberdan 6. Le fotografie sono consultabili nel catalogo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-8ba46790bd17bf": {
+    "title": "Annual Report of the Board of Governors to the General Conference, 1 July 1964–30 June 1965",
+    "url": "https://www.iaea.org/sites/default/files/gc/gc09-299_en.pdf#page=41",
+    "by": "International Atomic Energy Agency · GC(IX)/299",
+    "date": "1965",
+    "origin": "Pagina 35 a stampa, pagina 41 del PDF, paragrafi 150–153. Vi compaiono le date di apertura, i direttori dei seminari, le presenze e le borse per l’anno accademico 1964–65.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-fc1119be9d6fdb": {
+    "title": "1924–2024. Un secolo di storia dell’Università degli Studi di Trieste",
+    "url": "https://www.openstarts.units.it/server/api/core/bitstreams/f4e462a9-02f6-4bc2-a13b-0879aefdf848/content#page=151",
+    "by": "Università degli Studi di Trieste · EUT",
+    "date": "",
+    "origin": "La didascalia dell’invito alla posa della prima pietra dice che la cerimonia a Miramare seguì subito l’inaugurazione ufficiale dell’ICTP.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4857485824de82": {
+    "title": "Muhammad Abdus Salam, K.B.E., 29 January 1926–21 November 1996",
+    "url": "https://www.imperial.ac.uk/media/imperial-college/administration-and-support-services/equality/public/history-group/Appendix-3----Abdus-Salam-Biographical-Information.pdf#page=7",
+    "by": "Biographical Memoirs of Fellows of the Royal Society · Imperial College London",
+    "date": "",
+    "origin": "Il profilo descrive le visite di ricerca a Trieste e la possibilità di continuare a lavorare nel paese d’origine.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7d057424abfc94": {
+    "title": "Stazione osservativa di Basovizza",
+    "url": "https://www.oats.inaf.it/index.php/it/stazione-osservativa-di-basovizza",
+    "by": "INAF · Osservatorio Astronomico di Trieste",
+    "date": "",
+    "origin": "Storia della stazione. Distingue l’acquisto del terreno nel 1965 dai primi padiglioni del 1966 e identifica i telescopi installati.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1cef5df4685714": {
+    "title": "Margherita Hack: non solo astronomia",
+    "url": "https://edu.inaf.it/approfondimenti/personaggi/margherita-hack-non-solo-astronomia/",
+    "by": "EduINAF · INAF",
+    "date": "",
+    "origin": "Le didascalie identificano la partita di pallavolo nella serie fotografica 13 e la nuova sistemazione del riflettore Zeiss nel 1966–67. Il testo ricorda i vincoli militari sul terreno vicino alla frontiera.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-68d13e4be7f526": {
+    "title": "Archivio storico dell’Osservatorio astronomico di Trieste · Direttori",
+    "url": "https://www.beniculturali.inaf.it/archivi/INAF/files/archivi/Trieste/INAF_TS_Introduzione%20inventario%20Archivio.pdf#page=7",
+    "by": "INAF · Osservatorio Astronomico di Trieste",
+    "date": "",
+    "origin": "L’elenco dei direttori indica il mandato di Margherita Hack dal 1964 al 1987.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-549aef367e6048": {
+    "title": "Archivio storico dell’Osservatorio astronomico di Trieste · Introduzione all’inventario",
+    "url": "https://www.beniculturali.inaf.it/archivi/INAF/files/archivi/Trieste/INAF_TS_Introduzione%20inventario%20Archivio.pdf#page=14",
+    "by": "INAF · Osservatorio Astronomico di Trieste",
+    "date": "",
+    "origin": "Fondo fotografico, sezione scientifica, serie 18A. La pagina 14 del PDF descrive la scatola 2, la scritta di restituzione ad Asiago e la lettera inviata a Hack il 10 dicembre 1966.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-8fd58946eae7ef": {
+    "title": "Twelfth Meeting with the Panel on Science and Technology · International Science Policy, p. 75",
+    "url": "https://www.govinfo.gov/content/pkg/CHRG-92hhrg56775/pdf/CHRG-92hhrg56775.pdf#page=85",
+    "by": "U.S. House of Representatives · Committee on Science and Astronautics",
+    "date": "1971-01-26",
+    "origin": "A p. 75 a stampa, Thomas N. Downing apre il gruppo di lavoro sulla cooperazione internazionale nelle scienze fisiche e introduce Salam. Si riproduce la sola pagina d’apertura della commissione.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e5352547d793ba": {
+    "title": "Statement of Prof. Abdus Salam (Pakistan), International Centre for Theoretical Physics, Trieste, Italy",
+    "url": "https://www.govinfo.gov/content/pkg/CHRG-92hhrg56775/pdf/CHRG-92hhrg56775.pdf#page=87",
+    "by": "Abdus Salam · U.S. House of Representatives",
+    "date": "1971-01-26",
+    "origin": "La dichiarazione di Salam inizia a p. 77 a stampa, p. 87 del PDF. Il verbale distingue la sua relazione dall’introduzione del presidente della seduta.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-0bc19d0714a262": {
+    "title": "Salam, Abdus (1926–1996)",
+    "url": "https://catalogues.royalsociety.org/CalmView/Record.aspx?id=NA6457&src=CalmView.Persons",
+    "by": "The Royal Society · NA6457",
+    "date": "",
+    "origin": "Il catalogo registra gli incarichi a Lahore, Cambridge, Londra e Trieste e indica dove si conservano le carte del fisico.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-0af0876f079fe7": {
+    "title": "Abdus Salam: Mnogi študenti so zaradi birokracije za zmeraj izgubljeni za znanost",
+    "url": "https://www.dlib.si/stream/URN%3ANBN%3ASI%3ADOC-GZF01MFC/9ae492bf-da39-4050-bfd7-115f78b6e83e/PDF#page=9",
+    "by": "Delo · Sobotna priloga",
+    "date": "1980-05-31",
+    "origin": "Articolo a p. 25 della Sobotna priloga del 31 maggio 1980, nella pagina “Obisk Nobelovega nagrajenca”. Il testo indicizzato non mostra una firma leggibile, quindi la fonte è attribuita alla testata, senza assegnarla a un autore. L’articolo menziona il Centro di Trieste; non documenta le date o i numeri del 1964–65.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-0cb1b76836e576": {
+    "title": "MHack.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:MHack.jpg",
+    "by": "Gianmaria Zanotti · Wikimedia Commons",
+    "date": "2006-11-23",
+    "origin": "Gianmaria Zanotti, 23 novembre 2006. La fotografia fu scattata dopo il periodo di direzione qui raccontato. Riduzione per lo schermo e ritaglio per la condivisione.",
+    "link": "Apri la fonte"
+  },
   "ricerca-599d1832fad8b2": {
     "title": "File: Wulz, Giuseppe (1868–1918) – Trieste.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Wulz,_Giuseppe_(1868-1918)_-_Trieste.jpg",
@@ -3247,28 +3671,36 @@ const researchDocuments = [
     "origin": "La cronologia identifica l’iniziativa di Vincenzo Gallo come origine del servizio regolare di rilevamenti iniziato il 1 gennaio 1841.",
     "link": "Apri la fonte"
   },
-  "ricerca-d720b06e7e4048": {
-    "title": "Trieste. Osservazioni meteorologiche fatte nell’I.R. Accademia di Nautica dal prof. Sig. V. Gallo",
-    "url": "https://download.digitale-sammlungen.de/BOOKS/download.pl?id=bsb10133287",
-    "by": "Vincenzo Gallo · Annalen für Meteorologie, Erdmagnetismus und verwandte Gegenstände, Jahrgang 1844, Band XI",
+  "ricerca-2438c2ca77ef55": {
+    "title": "Trieste. Osservazioni meteorologiche orarie fatte nell’I.R. Accademia di Nautica dal prof. Sig. V. Gallo · p. 48",
+    "url": "https://www.digitale-sammlungen.de/de/view/bsb10133287?page=498",
+    "by": "Vincenzo Gallo · Annalen für Meteorologie, Erdmagnetismus und verwandte Gegenstände, 1844, vol. XI",
     "date": "1844",
-    "origin": "Vincenzo Gallo, relazione delle osservazioni del 1844, vol. XI, pp. 48–49. La Bayerische Staatsbibliothek conserva il volume digitalizzato. La data delle due giornate di cui sono state recuperate le letture proviene da Fabio Raicich, sezione 2.1.",
+    "origin": "Esemplare digitalizzato BSB, segnatura Phys.sp. 17 h-1844; pagina stampata 48 (immagine 498). La tabella inizia con le letture del 21 marzo dalle 6 del mattino.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ecc0964b026a5a": {
+    "title": "Trieste. Osservazioni meteorologiche orarie fatte nell’I.R. Accademia di Nautica dal prof. Sig. V. Gallo · p. 49",
+    "url": "https://www.digitale-sammlungen.de/de/view/bsb10133287?page=499",
+    "by": "Vincenzo Gallo · Annalen für Meteorologie, Erdmagnetismus und verwandte Gegenstände, 1844, vol. XI",
+    "date": "1844",
+    "origin": "Esemplare digitalizzato BSB, segnatura Phys.sp. 17 h-1844; pagina stampata 49 (immagine 499). Prosegue con il 22 marzo dalle 8; la nota dà lo «stabilimento» a 10h 30m, l’unità di altezza a 0,922 m e chiama la scala termometrica «ottantigrada».",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4fa558d93ac13a": {
+    "title": "Almanacco nautico per l’anno 1841(-1846), volume 3 · Tavola XXII · previsione 1843 (p. 121)",
+    "url": "https://books.google.it/books?id=QkFSAAAAcAAJ&pg=PA121&hl=it",
+    "by": "Vincenzo Gallo · G. B. Merlo",
+    "date": "1842",
+    "origin": "Edizione del 1842, vol. 3. La pagina stampata 121 contiene la Tavola XXII sull’ora dell’alta marea nella rada di Trieste per il 1843: dato previsionale, non osservazione coeva al 1843.",
     "link": "Apri la fonte"
   },
   "ricerca-07e4d286f4bee1": {
-    "title": "Almanacco nautico per l’anno 1841(-1846), volume 3",
+    "title": "Almanacco nautico per l’anno 1841(-1846), volume 3 · spiegazione del metodo (p. 130)",
     "url": "https://books.google.it/books?id=QkFSAAAAcAAJ&pg=PA130&hl=it",
     "by": "Vincenzo Gallo · G. B. Merlo",
     "date": "1842",
-    "origin": "La scheda bibliografica attribuisce a Gallo la pubblicazione e data il volume 3 al 1842; l’indice include le tavole di marea per Trieste alle pp. 130 e 185.",
-    "link": "Apri la fonte"
-  },
-  "ricerca-9e182a0a69ad30": {
-    "title": "Almanacco nautico per l’anno 1841(-1846), volume 3 · p. 185",
-    "url": "https://books.google.it/books?id=QkFSAAAAcAAJ&pg=PA185&hl=it",
-    "by": "Vincenzo Gallo · G. B. Merlo",
-    "date": "1842",
-    "origin": "L’indice del volume registra a p. 185 la tavola «Più grandi maree nella rada di Trieste».",
+    "origin": "La pagina 130 spiega il metodo di calcolo delle previsioni per il 1843 e definisce lo «stabilimento» facendo riferimento all’alta marea nelle sizigie e alla distanza media della Luna.",
     "link": "Apri la fonte"
   },
   "ricerca-24f1e3d401aa41": {
@@ -3480,6 +3912,38 @@ const researchDocuments = [
     "origin": "Gazzetta Ufficiale, p. 2055 (pagina 7 del PDF). Pubblica decreti sui cognomi Kosuta/Cossutta e indica date di nascita, residenze e familiari; nello stesso fascicolo compaiono più nuclei residenti a Santa Croce.",
     "link": "Apri la fonte"
   },
+  "ricerca-3181eb0b31bf04": {
+    "title": "Spominu zapisana čupa Marija",
+    "url": "https://www.etno-muzej.si/sl/sem-z-zgodbami-predmetov/spominu-zapisana-cupa-marija",
+    "by": "Polona Sketelj · Slovenski etnografski muzej",
+    "date": "3 aprile 2020",
+    "origin": "Aurisina, con la forma slovena Nabrežina, è il paese costiero indicato dalla voce. Non va confuso con la vicina Aurisina Santa Croce / Nabrežina Križ, che ha un punto distinto sulla carta. Le coordinate Getty 45,7475 N, 13,6786 E indicano il centro abitato di Aurisina.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-191cb6ae15f586": {
+    "title": "Morje – naše življenje: Odstrti spomini s podstrešja nabrežinske ribiške družine",
+    "url": "https://www.etno-muzej.si/sl/razstave/morje-nase-zivljenje-odstrti-spomini-s-podstresja-nabrezinske-ribiske-druzine",
+    "by": "Slovenski etnografski muzej · kustosinja Polona Sketelj",
+    "date": "2018–2019",
+    "origin": "Aurisina, con la forma slovena Nabrežina, è il paese costiero indicato dalla voce. Non va confuso con la vicina Aurisina Santa Croce / Nabrežina Križ, che ha un punto distinto sulla carta. Le coordinate Getty 45,7475 N, 13,6786 E indicano il centro abitato di Aurisina.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-05644454907852": {
+    "title": "Čupa, plovilo slovenskih ribičev: Film o in ob čupi Mariji",
+    "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_17_sketelj_cupa.pdf#page=3",
+    "by": "Polona Sketelj · Etnolog 17",
+    "date": "2007",
+    "origin": "Articolo curatoriale SEM del 2007, Etnolog 17, pp. 299–302: attribuisce l’acquisizione a Milko Matičetov, spiega che il registro d’inventario si basa sulla ricerca sul campo a Nabrežina e riporta una didascalia del 1947 con Avgust e Zdravko Caharija. Non pubblica il numero d’inventario.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-fb8f197e71a1f9": {
+    "title": "Dostopnost do kulturne dediščine ranljivim skupinam",
+    "url": "https://www.etno-muzej.si/files/elaborat_dostopnost_sl.pdf#page=55",
+    "by": "Slovenski etnografski muzej",
+    "date": "2015",
+    "origin": "Il rapporto del museo data al 23 giugno 2015 il ritiro dell’originale dalla mostra permanente e la sua sostituzione con una copia.",
+    "link": "Apri la fonte"
+  },
   "ricerca-f966d4b48881f3": {
     "title": "Povijest | Grad Rovinj-Rovigno",
     "url": "https://www.rovinj-rovigno.hr/o-rovinju/povijest/",
@@ -3646,6 +4110,14 @@ const researchDocuments = [
     "by": "Archivi storici toscani · Scuola Normale Superiore",
     "date": "",
     "origin": "Scheda dell’archivio comunale. Il riferimento al fascicolo familiare viene dall’intervista pubblicata da Varutti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e573678ce98041": {
+    "title": "Special-Orts-Repertorium des Österreichisch-Illyrischen Küstenlandes",
+    "url": "https://www.sistory.si/cdn/publikacije/1-1000/835/Specialni_repertorij_krajev_na_Avstrijsko-Ilirskem_primorju_1894.pdf#page=181",
+    "by": "K. K. Statistische Central-Commission · SIstory",
+    "date": "1894",
+    "origin": "Nel distretto di Pola il repertorio stampa insieme le forme «Stignano, Štinjan». Pagina 181 del PDF.",
     "link": "Apri la fonte"
   },
   "ricerca-8146a547736910": {
@@ -4702,6 +5174,102 @@ const researchDocuments = [
     "origin": "Fiume, il molo, circa 1890–1900. Library of Congress, Prints and Photographs Division, Photochrom Prints, LC-DIG-ppmsc-09355. La biblioteca dichiara che non le sono note restrizioni alla pubblicazione.",
     "link": "Apri la fonte"
   },
+  "ricerca-99ef62eb7a0a48": {
+    "title": "Materada",
+    "url": "https://www.istrapedia.hr/en/natuknice/230/materada",
+    "by": "Željko Bistrović · Istarska enciklopedija; updated by Goran Prodan",
+    "date": "2005; published 2009, updated 2024-04-16",
+    "origin": "La voce dà per Materada le coordinate 45°24′ N, 13°37′ E e distingue l’italiano ufficiale Matterada dalla forma locale Materada; colloca Giurizzani nell’area della parrocchia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-208e80fb1ae67a": {
+    "title": "Autoritratto: uomo e scrittore di frontiera",
+    "url": "https://www.persee.fr/doc/cei_0752-2878_1984_num_3_1_910",
+    "by": "Fulvio Tomizza · Novecento / Filigrana (Cahiers d’études italiennes), n. 3",
+    "date": "1984, pp. 141–155",
+    "origin": "Testo autobiografico firmato. Tomizza descrive la parrocchia di Materada, i villaggi attorno alla chiesa e la distanza da Umago. È una testimonianza dell’autore sui luoghi d’origine, non una conferma degli eventi del romanzo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-50db53da09acc1": {
+    "title": "Tomizza, Fulvio (1935–1999)",
+    "url": "https://www.slovenska-biografija.si/oseba/sbi950280/",
+    "by": "Robert Petaros · Primorski slovenski biografski leksikon, vol. 16 (1990); online edition Slovenska biografija (2013)",
+    "date": "1990; web edition 2013",
+    "origin": "La voce indica il luogo di nascita a Juricani/Giurizzani e codifica il punto associato come 45.4064209 N, 13.5917108 E. È una localizzazione dell’abitato, non dell’edificio natale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9b7628e9660fe9": {
+    "title": "Tomizza, Fulvio",
+    "url": "https://www.treccani.it/enciclopedia/fulvio-tomizza_%28Dizionario-Biografico%29/",
+    "by": "Giona Tuccini · Dizionario Biografico degli Italiani, vol. 96",
+    "date": "2019",
+    "origin": "Biografia firmata: nascita a Giurizzani, formazione, spostamenti, lavoro alla Radio Trieste/RAI e uscita di Materada nel 1960. Distingue la famiglia reale Tomizza dalla trama corale costruita attorno ai Kozlovich.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ef860e3820f845": {
+    "title": "Materada : romanzo",
+    "url": "https://opac.braidense.org/bid/CFI0000212",
+    "by": "Biblioteca Nazionale Braidense · OPAC SBN",
+    "date": "Milano : A. Mondadori, 1960",
+    "origin": "Il catalogo registra il titolo originale Materada nella prima edizione italiana e la pubblicazione Mondadori del 1960.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2c72fd14cb015d": {
+    "title": "Materada",
+    "url": "https://nupress.northwestern.edu/9780810117594/materada/",
+    "by": "Northwestern University Press · trad. Russell Scott Valentino",
+    "date": "English edition, December 1999",
+    "origin": "Scheda dell’edizione inglese: traduttore, editore, anno e sinossi. La sinossi situa la vicenda nella primavera del 1955 e la segue attraverso Francesco Koslovic; la voce non è una biografia dell’autore.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b470223f461f44": {
+    "title": "Fulvio Tomizza in MATERADA",
+    "url": "https://www.dlib.si/stream/URN%3ANBN%3ASI%3ADOC-KZQFDU9G/fc00310e-96c1-4940-b5a7-63eade506a73/PDF#page=1",
+    "by": "Josip Tavčar · Naša sodobnost, let. 10, št. 8/9",
+    "date": "1962, pp. 818–820; digitalizzato da NUK/dLib.si",
+    "origin": "Recensione slovena firmata, consultabile nel facsimile dLib.si. Identifica l’esordio Mondadori nei primi giorni di dicembre 1960 e valuta Materada come opera letteraria oltre che documento del tempo. Propone il 1950 per il trasferimento della famiglia a Trieste; le biografie successive distinguono più spostamenti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b857f4c29ae0a7": {
+    "title": "Fulvio Tomizza, il ricordo del fratello",
+    "url": "https://www.messaggeroveneto.it/cronaca/fulvio-tomizza-il-ricordo-del-fratello-x6di7ss7",
+    "by": "Messaggero Veneto · Nerio Tomizza, ricordo familiare riportato dalla testata",
+    "date": "5 novembre 2013",
+    "origin": "Il fratello maggiore Nerio ricorda la lettura condivisa e il successivo interesse di Fulvio per il teatro. È una memoria familiare riferita dalla stampa, non un documento sul contenuto del romanzo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-32385b328262af": {
+    "title": "Personaggi e destino di frontiera in Fulvio Tomizza",
+    "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110640069-006/pdf#page=3",
+    "by": "Sanja Roić · in Confini, identità, appartenenze, a cura di Angela Fabris e Ilvano Caliaro",
+    "date": "2020, pp. 85–94 · De Gruyter, open access",
+    "origin": "Studio accademico: distingue l’intreccio di motivi autobiografici e finzionali. Alle pp. 87–88 descrive l’italiano neostandard del romanzo e la presenza di voci croate; conta oltre quaranta prestiti alloglotti complessivi e cita il saggio dell’autore Uno scrittore tra due dialetti di matrice linguistica diversa.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a38a2789b0152b": {
+    "title": "Materada oltre i confini linguistici",
+    "url": "https://www.croris.hr/crosbi/publikacija/prilog-casopis/193708",
+    "by": "Sanja Roić e Ante Brala · Italica Belgradensia, 1",
+    "date": "2013, pp. 70–82",
+    "origin": "Scheda di contributo scientifico originale: studio sociolinguistico dei prestiti croati e della commutazione di codice nel romanzo. Il record non fornisce il testo integrale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9d24715a444f94": {
+    "title": "Letterature e lingue sul confine orientale",
+    "url": "https://arts.units.it/bitstream/11368/2880701/1/Letterature%20e%20lingue%20sul%20confine%20orientale.pdf#page=5",
+    "by": "Cristina Benussi · Languages Cultures Media, 3(1)",
+    "date": "2016, printed p. 34",
+    "origin": "Saggio in italiano dell’Università di Trieste. La pagina 34 discute Materada e gli elementi slavi integrati nel contesto italiano; gli esempi del romanzo non sono riprodotti nel dossier.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-5a8681ccafd5c8": {
+    "title": "Fulvio Tomizza.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Fulvio_Tomizza.jpg",
+    "by": "Autore non identificato nella scheda Commons; nota di caricamento: Vittoriano Rastelli",
+    "date": "25 gennaio 1975 · Epoca, n. 1268, anno XXVI, p. 64",
+    "origin": "Ritratto riprodotto da una rivista italiana; la pagina Commons lo marca pubblico dominio in Italia (PD-Italy) e applica PD-1996 per gli Stati Uniti. La scheda dichiara autore ignoto, mentre la nota di caricamento cita Vittoriano Rastelli: l’attribuzione resta incerta.",
+    "link": "Apri la fonte"
+  },
   "ricerca-8a2d841dc40b3d": {
     "title": "Soča, 4. 10. 1889, št. 39, str. 1",
     "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3ADOC-ZXRVKKK7",
@@ -5552,6 +6120,77 @@ const researchDocuments = [
     "link": "Apri la fonte",
     "localizedBy": true
   },
+  "ricerca-ae49ada4e2b63b": {
+    "title": "Judje v 20. stoletju v gradivu Arhiva Republike Slovenije, p. 48",
+    "url": "https://www.gov.si/assets/organi-v-sestavi/Arhiv-RS/Novice-in-dogodki/Publikacije/Arhiv-RS_Judje_katalog.pdf#page=48",
+    "by": "Archivio della Repubblica di Slovenia",
+    "date": "Elenco del dopoguerra, senza data · catalogo 2019",
+    "origin": "La scheda archivistica identifica l’originale come lista delle persone segnalate come deportate entro il 31 luglio 1945: fondo SI AS 220, Commissione per l’accertamento dei crimini degli occupanti e dei loro collaboratori presso il Presidium del Consiglio sloveno di liberazione nazionale, unità tecnica 20. La pagina riprodotta include una trascrizione.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-bc827ce2bf2003": {
+    "title": "Halpern, Maurizio",
+    "url": "https://digital-library.cdec.it/cdec-opac/person/detail/person-4215/halpern-maurizio-1",
+    "by": "Fondazione Centro di Documentazione Ebraica Contemporanea (CDEC)",
+    "date": "Scheda online consultata il 2 dicembre 2026",
+    "origin": "Collega Maurizio ad Armida Aurelia come padre e figlia e cita come fonte Liliana Picciotto, Il libro della memoria, edizione 2002, pp. 77–80. Non mostra la riproduzione di una scheda individuale.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-ce5befa3bf9666": {
+    "title": "Ebrei a Fiume e Abbazia, scheda «Halpern»",
+    "url": "https://spotlight.anumuseum.org.il/fiume/?page_id=486",
+    "by": "Progetto «Ebrei a Fiume e Abbazia»; pagina ospitata sul dominio ANU Museum of the Jewish People",
+    "date": "Pagina online senza data editoriale indicata; consultata il 2 dicembre 2026",
+    "origin": "Scheda familiare con la nascita di Armida, la relazione con Maurizio e la ricostruzione della deportazione; non presenta una scansione della pratica personale.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-9afc4fd1aab0fc": {
+    "title": "Le vittime di nazionalità italiana a Fiume e dintorni (1939–1947)",
+    "url": "https://dgagaeta.cultura.gov.it/public/uploads/documents/Sussidi/Sussidi_12.pdf#page=425",
+    "by": "Amleto Ballarini e Mihael Sobolevski, a cura di; Direzione generale per gli Archivi",
+    "date": "2002",
+    "origin": "L’entrata «Aurelia o Armida» riporta una nascita a Fiume nel 1917 e segnala che giorno e mese della data di morte 31 dicembre 1944 sono presunti.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-0beafc1167ce0e": {
+    "title": "Fondo Questura dell’Archivio di Stato di Fiume, elenco completo, p. 92",
+    "url": "https://www.annapizzuti.it/public/dbfiume.pdf#page=92",
+    "by": "Anna Pizzuti",
+    "date": "Elenco online datato 15 novembre 2022; p. 92",
+    "origin": "La tabella indica per Maurizio un fascicolo con informazioni generiche e per lui e Armida riferimenti ad altri elenchi. È una trascrizione di dati archivistici, non la scansione dei fascicoli personali.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-2c482f7a589758": {
+    "title": "Database dei fascicoli del Fondo Questura di Fiume: metodo e sigle delle fonti",
+    "url": "https://www.annapizzuti.it/fiume/dbfiume.php",
+    "by": "Anna Pizzuti",
+    "date": "Pagina di metodo consultata il 2 dicembre 2026",
+    "origin": "La pagina spiega le sigle della tabella: tra le fonti archivistiche compaiono il fondo DARI HR-DARI-53, l’Archivio centrale dello Stato e gli elenchi del CDEC; distingue inoltre l’indice online dai fascicoli originali.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-eb1aa779292af5": {
+    "title": "Riječka kvestura, HR-DARI-53",
+    "url": "https://riarhiv.hr/fondovi.html",
+    "by": "Državni arhiv u Rijeci (Archivio di Stato di Fiume)",
+    "date": "Inventario online consultato il 2 dicembre 2026",
+    "origin": "L’inventario ufficiale descrive il fondo della Questura per il 1924–1945, con 915 scatole e l’Ufficio per gli stranieri, che conserva fascicoli personali e tematici. Indica un accesso parziale e non fornisce una segnatura di pratica per Maurizio o Armida.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-9dbc062527c0bf": {
+    "title": "Halpern, Armida Aurelia",
+    "url": "https://digital-library.cdec.it/cdec-opac/person/detail/person-4214/halpern-armida-aurelia-1",
+    "by": "Fondazione CDEC · Digital Library",
+    "date": "Scheda personale · riferimento bibliografico 2002",
+    "origin": "La scheda 4214 registra i genitori, la nascita, il convoglio 25T e le date di arresto e arrivo. Nei campi relativi alla morte, il luogo è indicato come non identificato e la data come non documentata.",
+    "link": "Apri la fonte"
+  },
   "ricerca-c480b8c570bf25": {
     "title": "7 dicembre 1943 · Destinazione lager",
     "url": "https://www.comune.trieste.it/media/files/032006/attachment/Catalogo-Destinazione-lager-_-WEB.pdf#page=18",
@@ -5952,6 +6591,78 @@ const researchDocuments = [
     "by": "Vlada Federativne Narodne Republike Jugoslavije; prepis Wikizvora",
     "date": "11 febbraio 1947",
     "origin": "Pagina e trascrizione in serbo cirillico su Wikizvor. È stata aperta la trascrizione, non una scansione dell’originale. Le note bibliografiche citano Politika, n. 12.532 del 12 febbraio 1947, prima pagina; Borba, n. 36 dell’11 febbraio; Jugoslovenska revija za međunarodno pravo, n. 3 (1954), p. 144.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-5aea3b47529a5c": {
+    "title": "Mila Orlić, “Poslijeratna tranzicija na sjevernojadranskom pograničnom prostoru (1945–1954)”, Prispevki za novejšo zgodovino 64, no. 3 (2024), pp. 215–236",
+    "url": "https://sistory.si/media/uploads/2024-12-17/91da0c35efe597b0232d.pdf#page=230",
+    "by": "Mila Orlić · Filozofski fakultet, Sveučilište u Rijeci",
+    "date": "2024",
+    "origin": "Articolo in croato con sintesi inglese, disponibile nell’archivio digitale SIstory. Le note 51 e 66 rinviano rispettivamente a HR-DAPA-88, fondo 88, busta 100, e a HR-HDA, fondo 279, busta 396, rješenje n. 2594 («provvedimento»). Il testo dell’articolo dà riferimenti archivistici, non riproduzioni dei documenti citati.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-66d545c94d7bcb": {
+    "title": "Hrvatski državni arhiv, “Istražite gradivo”",
+    "url": "https://www.arhiv.hr/hr-hr/Istrazite-gradivo",
+    "by": "Hrvatski državni arhiv",
+    "date": "",
+    "origin": "Pagina ufficiale in croato che rinvia al sistema HAIS per cercare fondi, inventari e contenuti digitali. Cercare il fondo 279 usando il riferimento bibliografico come guida.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-0dc96c8c84c4d5": {
+    "title": "Državni arhiv u Pazinu, “Pregled fondova i zbirki”",
+    "url": "https://www.dapa.hr/pregled-fondova/",
+    "by": "Državni arhiv u Pazinu",
+    "date": "",
+    "origin": "Inventario ufficiale in croato, consultabile per codice o nome del fondo; cercare HR-DAPA-88. La pagina consiglia di contattare la sala di consultazione per verificare l’accesso.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6eda09737d3e9c": {
+    "title": "Državni arhiv u Rijeci, “Arhivski fondovi i zbirke”",
+    "url": "https://www.riarhiv.hr/fondovi-tektonika.html",
+    "by": "Državni arhiv u Rijeci",
+    "date": "",
+    "origin": "L’inventario ufficiale, in croato con opzione inglese, elenca HR-DARI-847, «Zbirka dokumenata o optantima 1948–1952» (“Raccolta di documenti sulle persone indicate negli atti come optanti”). È una raccolta, non il numero di una pratica individuale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-0331a02df81cff": {
+    "title": "Jure Gombač, “Izseljevanje iz Kopra in okolice v letih 1954–1956”, Annales. Series Historia et Sociologia 10, no. 2 (2000)",
+    "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3Adoc-IV0MU6AQ",
+    "by": "Jure Gombač · Annales",
+    "date": "2000",
+    "origin": "La scheda dLib identifica il documento come sloveno e offre PDF e testo. L’articolo cita PAK, TNZ OLO, fasc. 24: TNZ e OLO sono le sigle dell’ufficio per gli affari interni del comitato popolare distrettuale di Capodistria; “fasc.” significa fascicolo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-13de4313fdea2f": {
+    "title": "Jure Gombač, Esuli ali optanti? Zgodovinski primer v luči sodobne teorije",
+    "url": "https://omp.zrc-sazu.si/zalozba/catalog/download/614/2589/1390?inline=1#page=103",
+    "by": "Inštitut za slovensko izseljenstvo ZRC SAZU · Založba ZRC",
+    "date": "2005",
+    "origin": "Descrive il procedimento di emigrazione e nella bibliografia cita PAK, TNZ/OLO, fond 24. «Fond» significa fondo archivistico. La versione digitale riporta la licenza CC BY-NC-ND 4.0; la scheda collega il testo senza riprodurlo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-335b809f579914": {
+    "title": "Pokrajinski arhiv Koper, ARIS 2.0",
+    "url": "https://aris.arhiv-koper.si/",
+    "by": "Pokrajinski arhiv Koper",
+    "date": "",
+    "origin": "Catalogo ufficiale online del Pokrajinski arhiv Koper. Cerca “TNZ OLO”, “Optanti” o “dovolilnice za izselitev”; chiedi all’archivio se il numero 24 indica un fascicolo o un fondo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c44f0395293b50": {
+    "title": "Pokrajinski arhiv Koper, “Za uporabnike”",
+    "url": "https://arhiv-koper.si/za-uporabnike/",
+    "by": "Pokrajinski arhiv Koper",
+    "date": "",
+    "origin": "Pagina ufficiale per gli utenti, in sloveno, con istruzioni sull’accesso al materiale e sulla pubblicazione di riproduzioni. Prima di pubblicare un’immagine, verifica le condizioni con l’archivio.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-8dd102c45c19ce": {
+    "title": "Hrvatski državni arhiv, “Posjetite nas”",
+    "url": "https://www.arhiv.hr/hr-hr/Kulturno-prosvjetne-aktivnosti/Posjetite-nas",
+    "by": "Hrvatski državni arhiv",
+    "date": "",
+    "origin": "Pagina ufficiale in croato: la sede del Hrvatski državni arhiv è a Zagabria, piazza Marulić 21.",
     "link": "Apri la fonte"
   },
   "ricerca-57fe75af9e12ad": {
@@ -6440,6 +7151,94 @@ const researchDocuments = [
     "by": "Ribiški muzej tržaškega primorja / Museo della pesca del Litorale triestino",
     "date": "",
     "origin": "Alla voce n. 24 del censimento del 1910 si leggono Santa Croce e Sveti Križ. Il museo locale oggi usa Križ nell’indirizzo. La carta indica il centro dell’abitato sul ciglione carsico.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9b0b62c72bf371": {
+    "title": "Aurisina · Getty Thesaurus of Geographic Names 1043337",
+    "url": "https://www.getty.edu/vow/TGNFullDisplay?english=N&find=new+york&nation=&place=state&subjectid=1043337",
+    "by": "Getty Research Institute",
+    "date": "",
+    "origin": "Il repertorio classifica Aurisina come centro abitato, registra Nabrežina tra le varianti e indica il punto a 45,7475° N, 13,6786° E.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a384c741381569": {
+    "title": "Basovizza / Bazovica · Getty Thesaurus of Geographic Names 1043437",
+    "url": "https://www.getty.edu/vow/TGNFullDisplay?english=N&find=new+york&nation=&place=state&subjectid=1043437",
+    "by": "Getty Research Institute",
+    "date": "",
+    "origin": "La scheda classifica Basovizza come centro abitato, registra Bazovica tra i nomi e dà il punto a 45,6439° N, 13,8639° E.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-8e9cafbe257d17": {
+    "title": "Carta topografica dell’area di Basovizza (Bazovica)",
+    "url": "https://www.regione.fvg.it/rafvg/export/sites/default/RAFVG/ambiente-territorio/Centro_didattico-naturalistico_di_Basovizza/FOGLIA9/allegati/Abete_greco.pdf#page=8",
+    "by": "Regione Autonoma Friuli Venezia Giulia · Centro didattico naturalistico di Basovizza",
+    "date": "",
+    "origin": "La carta topografica dell’area riporta il nome del centro abitato in italiano e sloveno.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e9828169d2aa32": {
+    "title": "Mattarella e Pahor a Trieste",
+    "url": "https://www.quirinale.it/it/notizie/mattarella-pahor-trieste",
+    "by": "Presidenza della Repubblica Italiana",
+    "date": "13 luglio 2020",
+    "origin": "Il resoconto registra la deposizione di una corona prima presso la Foiba di Basovizza e poi presso il monumento ai Caduti sloveni.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-347f1ffb3f7a2e": {
+    "title": "Incontro con il Presidente della Repubblica di Slovenia Borut Pahor · fotografie",
+    "url": "https://www.quirinale.it/it/foto/incontro-presidente-repubblica-slovenia-borut-pahor",
+    "by": "Presidenza della Repubblica Italiana",
+    "date": "13 luglio 2020",
+    "origin": "Le didascalie delle fotografie distinguono la sosta alla foiba da quella al monumento ai Caduti sloveni.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-48525080d9a0e6": {
+    "title": "Come raggiungere la Stazione Osservativa di Basovizza",
+    "url": "https://www.oats.inaf.it/index.php/it/come-raggiungerci",
+    "by": "INAF · Osservatorio Astronomico di Trieste",
+    "date": "",
+    "origin": "INAF dà l’indirizzo della stazione osservativa e descrive un percorso che attraversa l’abitato prima di proseguire verso Pesek e l’osservatorio.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-197ba367dbf567": {
+    "title": "La nostra storia · INAF-Osservatorio Astronomico di Trieste",
+    "url": "https://www.oats.inaf.it/index.php/it/la-nostra-storia",
+    "by": "INAF · Osservatorio Astronomico di Trieste",
+    "date": "",
+    "origin": "La storia dell’Osservatorio colloca la costruzione di una nuova stazione a Basovizza dopo il 1964 e descrive la Specola Margherita Hack.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1c3e35c5bab1e8": {
+    "title": "Jedinstvena baza podataka o nerazvrstanim cestama na području Grada Umaga-Umago",
+    "url": "https://umag.hr/uploaded/7.%20Jedinstvena%20baza%20podataka%20o%20nerazvrstanim%20cestama%20na%20podru%C4%8Dju%20Grada%20Umaga-Umago-1716798911739.pdf#page=5",
+    "by": "Grad Umag-Umago",
+    "date": "2024",
+    "origin": "La banca comunale delle strade nomina “Juricani, L50008–Juricani mjesto” e colloca la strada nell’area Materada. Conferma il rapporto amministrativo fra abitato e area, non fornisce la coordinata del punto biografico.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2d1ea7ec7e4449": {
+    "title": "200212 · Prilog – Karigador / regional settlement map",
+    "url": "https://www.istra-istria.hr/media/filer_public/3a/3c/3a3c6e8e-1bcc-448a-af31-67889e6a5881/200212_prilog_karigador_resize.pdf#page=64",
+    "by": "Istarska županija · administrative map",
+    "date": "2020",
+    "origin": "La carta regionale in croato e italiano usa le coppie “Juricani - Giurizzani” e “Materada - Matterada” come località distinte.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-52636c923d5bc1": {
+    "title": "Register of Geographic Names · DGU",
+    "url": "https://geoportal.dgu.hr/cms/en/data-and-services/",
+    "by": "Državna geodetska uprava Republike Hrvatske",
+    "date": "Accessed 2026-12-02",
+    "origin": "La DGU dichiara che il registro nazionale dei nomi geografici deriva da carte ufficiali e altre fonti pubbliche e rende disponibili servizi WMS/WFS. La pagina documenta il registro, non la coordinata specifica del marker.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-07500f16861054": {
+    "title": "4.5. K.o. MATERADA_DKP Model",
+    "url": "https://umag.hr/uploaded/4.5.%20K.o.%20MATERADA_DKP%20Model-1678261975618.pdf#page=1",
+    "by": "Grad Umag-Umago · cadastral and settlement map",
+    "date": "2023",
+    "origin": "Carta comunale dell’area catastale di Materada: mostra l’assetto dei centri abitati e i loro confini. Permette di distinguere l’abitato di Giurizzani dall’area più ampia di Materada; non è una carta storica del 1955.",
     "link": "Apri la fonte"
   },
   "ricerca-7ecd9bd25cd91f": {
@@ -7184,6 +7983,127 @@ const researchDocuments = [
       ]
     }
   },
+  "paolo-budinich": {
+    "name": "Paolo Budinich",
+    "placeId": "trieste",
+    "otherPlaceIds": [],
+    "eraId": "frontiera",
+    "years": "1916–2013",
+    "place": "Trieste",
+    "headline": "Un fisico tra Lussino, Trieste e Miramare",
+    "teaser": "Da bambino trascorreva le estati a Lussingrande e usciva sulla barca di famiglia. Da fisico si adoperò perché ricercatori di paesi diversi potessero lavorare insieme a Trieste.",
+    "sections": [
+      {
+        "title": "Due tentativi a Pisa",
+        "text": "Budinich nacque a Lussingrande nel 1916. Suo padre insegnava e si trasferì con la famiglia a Trieste. Al giornalista del Piccolo Budinich raccontò un insuccesso che nelle biografie accademiche si vede raramente. Non superò il primo esame di ammissione alla Scuola Normale di Pisa. Si iscrisse all’università e riuscì a entrare al secondo tentativo.",
+        "refs": [
+          "ricerca-3d3fc10912867a",
+          "ricerca-01135427691916"
+        ]
+      },
+      {
+        "title": "Dare una sede a un’idea",
+        "text": "Nel 1960 incontrò Abdus Salam a Miramare. Per portare a Trieste il centro proposto dal collega pakistano, Budinich cercò l’appoggio del governo italiano. Nel 1964 Salam ne divenne direttore e Budinich vicedirettore. Più tardi Budinich fu il primo direttore della Scuola internazionale superiore di studi avanzati, la SISSA. Le due istituzioni hanno storie e archivi distinti.",
+        "refs": [
+          "ricerca-1442d9150f506c",
+          "ricerca-01135427691916"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "La casa raccontata in un’intervista",
+      "body": "Nell’intervista riproposta dall’ANVGD, Budinich dice che il trasferimento a Trieste avvenne quando aveva tre anni. I libri del nonno e le estati sull’isola appartengono alla memoria familiare raccolta dal giornalista. La scheda bio-bibliografica permette di verificare separatamente date e incarichi.",
+      "refs": [
+        "ricerca-3d3fc10912867a"
+      ]
+    }
+  },
+  "abdus-salam": {
+    "name": "Abdus Salam",
+    "placeId": "trieste",
+    "otherPlaceIds": [],
+    "eraId": "frontiera",
+    "years": "1960–1993",
+    "place": "Trieste",
+    "headline": "Venire a Trieste e tornare a lavorare in patria",
+    "teaser": "Il fisico pakistano pensava ai colleghi che, rientrati in patria, rischiavano di perdere i contatti con la ricerca internazionale. Per loro immaginò un centro che potessero visitare più volte.",
+    "sections": [
+      {
+        "title": "Da Lahore a un progetto internazionale",
+        "text": "Salam aveva insegnato a Lahore e lavorava all’Imperial College di Londra. Nel 1960, mentre rappresentava il Pakistan presso l’Agenzia internazionale per l’energia atomica, propose di istituire un centro di fisica teorica. I ricercatori avrebbero potuto passare del tempo accanto ai colleghi di altri paesi e riprendere poi il lavoro nel proprio istituto.",
+        "refs": [
+          "ricerca-0bc19d0714a262",
+          "ricerca-4da09a0cd64f07",
+          "ricerca-4857485824de82"
+        ]
+      },
+      {
+        "title": "Dirigere il Centro",
+        "text": "Salam diresse il Centro di Trieste dal 1964 al 1993. Nel maggio e giugno 1965 guidò il seminario sulla fisica delle alte energie e delle particelle elementari, con 129 partecipanti da 25 paesi. Il rapporto dell’Agenzia ne dà i numeri e il nome del segretario scientifico, C. Fronsdal. Anche l’organizzazione scientifica si può ricostruire da firme e incarichi.",
+        "refs": [
+          "ricerca-0bc19d0714a262",
+          "ricerca-8ba46790bd17bf"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "Una fotografia di giugno",
+      "body": "La didascalia della fotografia RO011397_003 identifica l’inaugurazione ufficiale dell’ICTP il 18 giugno 1964, con Salam nell’Aula magna dell’Università. Attribuisce lo scatto allo studio de Rota e registra la Fototeca CMSA come depositaria; la proprietà è della Fondazione CRTrieste.",
+      "refs": [
+        "ricerca-5f0cbc074def35"
+      ]
+    },
+    "plateId": "studio-scienza-sul-confine-una-voce-a-washington",
+    "shareImage": {
+      "src": "assets/salam-audizione-1971-social.jpg",
+      "alt": "Pagina 75 del verbale della Camera statunitense. Sotto la data del 26 gennaio 1971 il presidente di seduta introduce Abdus Salam come direttore del Centro di Trieste."
+    }
+  },
+  "margherita-hack": {
+    "name": "Margherita Hack",
+    "placeId": "trieste",
+    "otherPlaceIds": [
+      "basovizza"
+    ],
+    "eraId": "frontiera",
+    "years": "1964–1987",
+    "place": "Trieste",
+    "headline": "Un osservatorio sul Carso",
+    "teaser": "A Trieste volle portare i telescopi fuori dalle luci della città. Una scatola di lastre e una fotografia di una partita di pallavolo permettono di entrare nella vita della stazione di Basovizza.",
+    "sections": [
+      {
+        "title": "Scegliere il terreno",
+        "text": "Hack assunse la direzione dell’Osservatorio nel 1964 e la mantenne fino al 1987. Nel 1965 acquistò per l’istituto tre ettari a Basovizza dalla Regione Friuli Venezia Giulia. Oltre alle condizioni del cielo contavano i limiti all’uso dei terreni vicini alla frontiera jugoslava. Un anno dopo i primi padiglioni accolsero il Cassegrain da 30 centimetri e il riflettore newtoniano Zeiss da 50.",
+        "refs": [
+          "ricerca-7d057424abfc94",
+          "ricerca-68d13e4be7f526",
+          "ricerca-1cef5df4685714"
+        ]
+      },
+      {
+        "title": "Il lavoro e il tempo libero",
+        "text": "Una fotografia custodita nell’archivio dell’Osservatorio, scattata verso la fine degli anni Sessanta, ritrae Hack pronta a ricevere la palla durante una partita di pallavolo a Basovizza. Si conserva nella serie 13, dedicata ai ritratti di persone. Nello stesso articolo di EduINAF, un’altra immagine la mostra alla nuova sistemazione del riflettore Zeiss nel 1966–67. Le due didascalie aiutano a distinguere la vita quotidiana della stazione dalla storia di uno strumento.",
+        "refs": [
+          "ricerca-1cef5df4685714"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "La lettera nella scatola 2",
+      "body": "L’inventario riporta una lettera di Ruggero Stagni a Hack, scritta ad Asiago il 10 dicembre 1966. Fu conservata assieme alle lastre sulle quali si registravano gli spettri. Sulla scatola era indicato il laboratorio a cui restituirle. L’inventario descrive il contenuto della lettera, consultabile in archivio.",
+      "refs": [
+        "ricerca-549aef367e6048"
+      ]
+    },
+    "shareImage": {
+      "src": "assets/hack-zanotti-2006-social.jpg",
+      "alt": "Margherita Hack, in maglia rossa, con le mani intrecciate davanti a un microfono."
+    },
+    "plateId": "studio-scienza-sul-confine"
+  },
   "giuseppe-wulz": {
     "name": "Giuseppe Wulz",
     "placeId": "trieste",
@@ -7335,7 +8255,7 @@ const researchDocuments = [
     "years": "1840–1844",
     "place": "Trieste / Trst",
     "headline": "Vincenzo Gallo: dalle misure alle tavole di marea",
-    "teaser": "Il 23 luglio 1840 il direttore dell’osservatorio meteorologico di Trieste cominciò a misurare il mare. Due anni più tardi, il suo almanacco dava ai naviganti un orario per l’alta marea.",
+    "teaser": "Il 23 luglio 1840 Vincenzo Gallo, direttore dell’osservatorio meteorologico di Trieste, cominciò personalmente a misurare il mare. La prima edizione del suo almanacco qui documentata, pubblicata nel 1842, includeva una previsione di marea per il 1843.",
     "sections": [
       {
         "title": "Misurare l’acqua nella rada",
@@ -7348,25 +8268,26 @@ const researchDocuments = [
       },
       {
         "title": "L’ora dell’alta marea, a stampa",
-        "text": "Nell’Almanacco nautico pubblicato a Venezia nel 1842, la tavola a pagina 130 dà l’ora prevista dell’alta marea a Trieste. A pagina 185 un’altra tavola indica le maree maggiori. Per il navigante la distinzione era concreta. La prima tavola rispondeva a una domanda sull’orario, la seconda sull’ampiezza della marea.",
+        "text": "Nell’edizione del 1842 dell’Almanacco nautico, la Tavola XXII a p. 121 riporta l’ora prevista dell’alta marea a Trieste per il 1843. La p. 130 spiega il metodo e il significato di «stabilimento». Si tratta di una previsione calcolata per l’anno seguente, non di una serie di letture osservate nel 1843.",
         "refs": [
-          "ricerca-07e4d286f4bee1",
-          "ricerca-9e182a0a69ad30"
+          "ricerca-4fa558d93ac13a",
+          "ricerca-07e4d286f4bee1"
         ]
       }
     ],
     "publishedOn": "2026-12-02",
     "record": {
       "title": "Una traccia delle osservazioni del 1844",
-      "body": "La bibliografia di Raicich identifica un contributo di Vincenzo Gallo intitolato «Trieste. Osservazioni meteorologiche fatte nell’I.R. Accademia di Nautica…», pubblicato nel volume XI del 1844 alle pp. 48–49. La ricerca moderna riferisce che sono state recuperate soltanto le osservazioni del 21–22 marzo. Il dato riguarda ciò che è oggi reperibile e non prova che Gallo osservò solo in quei due giorni.",
+      "body": "La bibliografia di Raicich identifica il contributo di Vincenzo Gallo «Trieste. Osservazioni meteorologiche orarie fatte nell’I.R. Accademia di Nautica…», alle pp. 48–49 del volume XI (1844). Nel facsimile BSB, la tabella a p. 48 inizia con il 21 marzo dalle 6 del mattino; p. 49 prosegue con il 22 marzo dalle 8. Le colonne comprendono barometro, termometri, igrometro a capello, umidità percentuale, altezza della marea, venti e cielo. La nota dà lo «stabilimento» della rada a 10h 30m, fissa l’unità di altezza a 0,922 m e stampa «scala ottantigrada», identificabile storicamente con la Réaumur. La formula «Alcuno asserisce» introduce una segnalazione non certa di lieve scossa sismica intorno alle 10:30. Raicich riferisce che sono state recuperate le osservazioni del 21–22 marzo; questo non prova che Gallo osservò solo in quei giorni o che sopravviva una serie continua.",
       "refs": [
-        "ricerca-d720b06e7e4048"
+        "ricerca-2438c2ca77ef55"
       ]
     },
     "shareImage": {
       "src": "assets/mareografo-sartorio-social.jpg",
       "alt": "Due vedute del meccanismo e una sezione del molo. Nel pozzo un galleggiante segue il livello dell’acqua. Sul lato del mare sono segnati i livelli medi di alta e bassa marea."
-    }
+    },
+    "plateId": "studio-trieste-e-le-maree-osservazioni-1841"
   },
   "edvard-rusjan": {
     "name": "Edvard Rusjan",
@@ -7458,7 +8379,8 @@ const researchDocuments = [
         "title": "Una riga di cronaca",
         "text": "L’avviso funebre del 1972 dice che Antonia nacque a Stignano nel 1919, lavorò alla Manifattura dei Tabacchi prima a Pola e poi a Firenze, e morì a Firenze il 15 settembre 1972. Il giornale non spiega quando si trasferì né se il passaggio avvenne tramite gli ordini del Monopolio.",
         "refs": [
-          "ricerca-74c01496c764b6"
+          "ricerca-74c01496c764b6",
+          "ricerca-e573678ce98041"
         ]
       },
       {
@@ -8049,6 +8971,51 @@ const researchDocuments = [
         "ricerca-675afaa29bbda8"
       ]
     }
+  },
+  "fulvio-tomizza": {
+    "name": "Fulvio Tomizza",
+    "placeId": "giurizzani",
+    "otherPlaceIds": [
+      "materada",
+      "trieste"
+    ],
+    "eraId": "esodo",
+    "years": "1935–1999",
+    "place": "Giurizzani, parrocchia di Materada; Umago e Trieste",
+    "headline": "Uno scrittore tra Materada e Trieste",
+    "teaser": "Nato a Giurizzani nel 1935, Fulvio Tomizza raggiunse Trieste dopo anni di studio, ritorni e separazioni familiari. Il primo romanzo Materada (1960) intreccia motivi autobiografici e finzione: la famiglia narrata non è un verbale della sua famiglia reale.",
+    "sections": [
+      {
+        "title": "Giurizzani e la famiglia",
+        "text": "Le biografie registrano la nascita il 26 gennaio 1935 a Giurizzani, nella parrocchia di Materada, e la morte a Trieste il 21 maggio 1999. I genitori erano Ferdinando e Margherita; il fratello maggiore Nerio. La famiglia attraversò più trasferimenti: il padre tornò a Materada nel 1953 con Fulvio, mentre il figlio dopo gli studi a Belgrado si stabilì a Trieste alla fine del 1955.",
+        "refs": [
+          "ricerca-9b7628e9660fe9",
+          "ricerca-50db53da09acc1"
+        ]
+      },
+      {
+        "title": "Trieste, la scrittura, il confine",
+        "text": "Dopo studi a Capodistria, Gorizia e Belgrado, Tomizza lavorò a Radio Trieste e poi alla RAI. La prima edizione di Materada uscì da Mondadori nel 1960. L’autore tornò spesso a scrivere della parlata e dei paesaggi istriani; le sue pagine autobiografiche aiutano a capire il luogo d’origine, mentre i personaggi del romanzo restano costruzioni letterarie.",
+        "refs": [
+          "ricerca-9b7628e9660fe9",
+          "ricerca-ef860e3820f845",
+          "ricerca-208e80fb1ae67a"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "Una biografia e una finzione corale",
+      "body": "Treccani e il PSBL documentano la vita di Fulvio Tomizza; la prima edizione del 1960 e gli studi critici mostrano Materada come romanzo che intreccia esperienza e invenzione.",
+      "refs": [
+        "ricerca-9b7628e9660fe9"
+      ]
+    },
+    "shareImage": {
+      "src": "assets/tomizza-1975-social.jpg",
+      "alt": "Ritratto fotografico di Fulvio Tomizza pubblicato sulla rivista Epoca nel 1975."
+    },
+    "plateId": "studio-tomizza-e-materada"
   },
   "carolina-luzzatto": {
     "name": "Carolina Luzzatto",
@@ -8729,6 +9696,102 @@ const researchDocuments = [
       ]
     }
   },
+  "maurizio-halpern": {
+    "name": "Maurizio Halpern",
+    "placeId": "fiume",
+    "otherPlaceIds": [
+      "trieste"
+    ],
+    "eraId": "occupazioni",
+    "years": "1901–1944",
+    "place": "Kosów Lacki, Fiume e Trieste",
+    "headline": "Maurizio Halpern, una vita a Fiume",
+    "teaser": "A Fiume Maurizio Halpern aveva una ditta di acque gassose. Vi lavorava anche suo figlio Massimiliano. La ricostruzione delle famiglie ebraiche conserva questa traccia di lavoro quotidiano accanto ai documenti che raccontano la deportazione di Maurizio con la figlia Armida.",
+    "sections": [
+      {
+        "title": "Dalla Polonia a Fiume",
+        "text": "Il progetto fiumano lo descrive come nato a Kosów Lacki il 1º aprile 1877, arrivato a Fiume nel 1901 e proprietario di un’industria di acque gassose. Indica anche la moglie Malvina Lipschitz, quattro figli e il rapporto padre-figlia con Armida Aurelia. CDEC conferma la parentela e riporta il 1º aprile 1877 come data di nascita.",
+        "refs": [
+          "ricerca-ce5befa3bf9666",
+          "ricerca-bc827ce2bf2003"
+        ]
+      },
+      {
+        "title": "La deportazione",
+        "text": "CDEC registra il suo arresto a Fiume il 20 marzo 1944, la detenzione nel carcere di Trieste, il convoglio 25T partito il 29 marzo e l’arrivo ad Auschwitz il 4 aprile. La scheda del progetto familiare fornisce lo stesso itinerario e dice che fu ucciso all’arrivo.",
+        "refs": [
+          "ricerca-bc827ce2bf2003",
+          "ricerca-ce5befa3bf9666"
+        ]
+      },
+      {
+        "title": "Le date incerte",
+        "text": "La lista postbellica riprodotta dall’Archivio della Repubblica di Slovenia lo indica come 68enne e arrestato il 18 marzo, senza dire a quale data si riferisca l’età. Il repertorio fiumano del 2002 stampa il 4 aprile 1875 come data principale, ma annota anche il 1º aprile 1877. La data di nascita resta quindi discordante tra le fonti.",
+        "refs": [
+          "ricerca-ae49ada4e2b63b",
+          "ricerca-9afc4fd1aab0fc"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "Le due righe dell’elenco",
+      "body": "Alla pagina 48 del catalogo sloveno i nomi di Maurizio e Armida sono consecutivi. La scheda dell’archivio descrive un elenco senza data di persone segnalate come deportate entro il 31 luglio 1945. Le virgolette di ripetizione vanno lette seguendo le colonne.",
+      "refs": [
+        "ricerca-ae49ada4e2b63b"
+      ]
+    }
+  },
+  "armida-aurelia-halpern": {
+    "name": "Armida Aurelia Halpern",
+    "placeId": "fiume",
+    "otherPlaceIds": [
+      "trieste"
+    ],
+    "eraId": "occupazioni",
+    "years": "1917–1944",
+    "place": "Fiume e Trieste",
+    "headline": "Armida Aurelia Halpern, figlia di Maurizio",
+    "teaser": "Armida Aurelia Halpern era la più giovane di quattro figli. Il repertorio delle famiglie ebraiche fiumane conserva il suo indirizzo di casa, via G. Carducci 12. Per ricostruire il suo percorso dal carcere di Trieste ad Auschwitz si possono leggere la sua scheda personale del CDEC e una lista postbellica conservata in Slovenia.",
+    "sections": [
+      {
+        "title": "Vivere a Fiume",
+        "text": "Armida Aurelia nacque a Fiume il 1º ottobre 1917. La sua scheda personale al CDEC la identifica come figlia di Maurizio Halpern e Malvina Lipschitz. Il progetto «Ebrei a Fiume e Abbazia» riporta per Armida l’indirizzo di via G. Carducci 12.",
+        "refs": [
+          "ricerca-ce5befa3bf9666",
+          "ricerca-bc827ce2bf2003",
+          "ricerca-9dbc062527c0bf"
+        ]
+      },
+      {
+        "title": "Arresto e deportazione",
+        "text": "Il CDEC registra l’arresto di Armida a Fiume il 20 marzo 1944 e la detenzione nel carcere di Trieste. Il convoglio 25T partì il 29 marzo e raggiunse Auschwitz il 4 aprile. La scheda di suo padre riporta gli stessi estremi del viaggio. Il 4 aprile indica l’arrivo del convoglio.",
+        "refs": [
+          "ricerca-ce5befa3bf9666",
+          "ricerca-9afc4fd1aab0fc",
+          "ricerca-9dbc062527c0bf"
+        ]
+      },
+      {
+        "title": "Un destino non ricostruito",
+        "text": "La lista postbellica dell’archivio sloveno assegna ad Armida 27 anni, senza precisare il giorno a cui si riferisce l’età. Il CDEC documenta che Armida non sopravvisse alla Shoah e lascia ignoti luogo e data della morte. Il repertorio pubblicato nel 2002 stampa il 31 dicembre 1944, con giorno e mese dichiarati presunti.",
+        "refs": [
+          "ricerca-ae49ada4e2b63b",
+          "ricerca-ce5befa3bf9666",
+          "ricerca-9afc4fd1aab0fc",
+          "ricerca-9dbc062527c0bf"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "Le due righe dell’elenco",
+      "body": "Alla pagina 48 del catalogo sloveno i nomi di Maurizio e Armida sono consecutivi. La scheda dell’archivio descrive un elenco senza data di persone segnalate come deportate entro il 31 luglio 1945. Le virgolette di ripetizione vanno lette seguendo le colonne.",
+      "refs": [
+        "ricerca-ae49ada4e2b63b"
+      ]
+    }
+  },
   "vojka-ruzic": {
     "name": "Vojka Ružić",
     "placeId": "split",
@@ -8908,6 +9971,54 @@ const researchDocuments = [
       "url": "https://creativecommons.org/licenses/by/3.0/"
     }
   },
+  "studio-scienza-sul-confine": {
+    "src": "assets/hack-zanotti-2006-1280.webp",
+    "width": 1280,
+    "height": 1162,
+    "url": "https://commons.wikimedia.org/wiki/File:MHack.jpg",
+    "title": "Margherita Hack, 23 novembre 2006",
+    "alt": "Margherita Hack, in maglia rossa, con le mani intrecciate davanti a un microfono.",
+    "caption": "Gianmaria Zanotti, 23 novembre 2006. La fotografia fu scattata dopo il periodo di direzione qui raccontato. Riduzione per lo schermo e ritaglio per la condivisione.",
+    "credit": "Gianmaria Zanotti",
+    "sourceId": "ricerca-0cb1b76836e576",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY 2.0",
+      "url": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  },
+  "studio-scienza-sul-confine-una-scatola-per-asiago": {
+    "src": "assets/hack-zanotti-2006-1280.webp",
+    "width": 1280,
+    "height": 1162,
+    "url": "https://commons.wikimedia.org/wiki/File:MHack.jpg",
+    "title": "Margherita Hack, 23 novembre 2006",
+    "alt": "Margherita Hack, in maglia rossa, con le mani intrecciate davanti a un microfono.",
+    "caption": "Gianmaria Zanotti, 23 novembre 2006. La fotografia fu scattata dopo il periodo di direzione qui raccontato. Riduzione per lo schermo e ritaglio per la condivisione.",
+    "credit": "Gianmaria Zanotti · Wikimedia Commons",
+    "sourceId": "ricerca-0cb1b76836e576",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY 2.0",
+      "url": "https://creativecommons.org/licenses/by/2.0/"
+    }
+  },
+  "studio-scienza-sul-confine-una-voce-a-washington": {
+    "src": "assets/salam-audizione-1971-p75.webp",
+    "width": 984,
+    "height": 1598,
+    "url": "https://www.govinfo.gov/content/pkg/CHRG-92hhrg56775/pdf/CHRG-92hhrg56775.pdf#page=85",
+    "title": "L’apertura dell’audizione di Washington",
+    "alt": "Pagina 75 del verbale della Camera statunitense. Sotto la data del 26 gennaio 1971 il presidente di seduta introduce Abdus Salam come direttore del Centro di Trieste.",
+    "caption": "U.S. House of Representatives, Committee on Science and Astronautics, 26 gennaio 1971, p. 75. Scansione GovInfo della pagina di apertura, ridotta per la lettura su schermo.",
+    "credit": "U.S. House of Representatives · Committee on Science and Astronautics",
+    "sourceId": "ricerca-8fd58946eae7ef",
+    "nativeZoom": true,
+    "license": {
+      "label": "U.S. Government work · 17 U.S.C. § 105",
+      "url": "https://www.govinfo.gov/about/policies#copyright"
+    }
+  },
   "studio-atelier-wulz": {
     "src": "assets/wulz-trieste-preview.jpg",
     "width": 680,
@@ -8938,6 +10049,38 @@ const researchDocuments = [
     "license": {
       "label": "Public Domain Mark 1.0",
       "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "studio-trieste-e-le-maree-osservazioni-1841": {
+    "src": "assets/gallo-1844-48.webp",
+    "width": 1800,
+    "height": 3124,
+    "url": "https://www.digitale-sammlungen.de/de/view/bsb10133287?page=498",
+    "title": "21 marzo 1844. Leggi la pagina 48",
+    "alt": "Tabella a stampa delle osservazioni del 21 marzo a Trieste. Le righe seguono le ore, dalla sesta. A destra Gallo annota direzione e forza del vento.",
+    "caption": "München, Bayerische Staatsbibliothek, Phys.sp. 17 h-1844, p. 48. Digitalizzazione Google. Annalen für Meteorologie, fascicolo XI (1844). Riproduzione digitale per uso non commerciale.",
+    "credit": "Vincenzo Gallo · Bayerische Staatsbibliothek",
+    "sourceId": "ricerca-2438c2ca77ef55",
+    "nativeZoom": true,
+    "license": {
+      "label": "NoC-NC 1.0",
+      "url": "https://rightsstatements.org/vocab/NoC-NC/1.0/"
+    }
+  },
+  "studio-trieste-e-le-maree-osservazioni-1844-pagina-49": {
+    "src": "assets/gallo-1844-49.webp",
+    "width": 1800,
+    "height": 3137,
+    "url": "https://www.digitale-sammlungen.de/de/view/bsb10133287?page=499",
+    "title": "22 marzo 1844. Leggi la pagina 49",
+    "alt": "Tabella del 22 marzo, dalle ore otto. Sotto le osservazioni, una nota indica 10 ore e 30 minuti come stabilimento della rada di Trieste.",
+    "caption": "München, Bayerische Staatsbibliothek, Phys.sp. 17 h-1844, p. 49. Digitalizzazione Google. Annalen für Meteorologie, fascicolo XI (1844). Riproduzione digitale per uso non commerciale.",
+    "credit": "Vincenzo Gallo · Bayerische Staatsbibliothek",
+    "sourceId": "ricerca-ecc0964b026a5a",
+    "nativeZoom": true,
+    "license": {
+      "label": "NoC-NC 1.0",
+      "url": "https://rightsstatements.org/vocab/NoC-NC/1.0/"
     }
   },
   "studio-trieste-e-le-maree-mareografo-1859": {
@@ -9111,6 +10254,22 @@ const researchDocuments = [
     "credit": "Library of Congress · Prints and Photographs Division",
     "sourceId": "ricerca-911de17ddc3edd",
     "nativeZoom": true
+  },
+  "studio-tomizza-e-materada": {
+    "src": "assets/tomizza-portrait-1975.jpg",
+    "width": 237,
+    "height": 341,
+    "url": "https://commons.wikimedia.org/wiki/File:Fulvio_Tomizza.jpg",
+    "title": "Ritratto di Fulvio Tomizza",
+    "alt": "Ritratto fotografico in bianco e nero di Fulvio Tomizza, in giacca e cravatta.",
+    "caption": "Riproduzione da Epoca, n. 1268, anno XXVI, 25 gennaio 1975, p. 64. La pagina Commons dichiara il pubblico dominio in Italia (PD-Italy) e riporta PD-1996 per gli Stati Uniti. La scheda indica autore ignoto, mentre la nota di caricamento nomina Vittoriano Rastelli: l’attribuzione resta incerta.",
+    "credit": "Autore ignoto secondo la scheda Commons; Vittoriano Rastelli nella nota di caricamento",
+    "sourceId": "ricerca-5a8681ccafd5c8",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public domain per Commons PD-Italy / PD-1996",
+      "url": "https://commons.wikimedia.org/wiki/Template:PD-Italy"
+    }
   },
   "studio-carolina-luzzatto-stampa-una-pagina-due-citta": {
     "src": "assets/luzzatto-soca-1889-page1.webp",
@@ -9632,6 +10791,78 @@ const researchDocuments = [
         "Danilo Sedmak"
       ]
     ]
+  },
+  "aurisina-nabrezina": {
+    "region": "Carso triestino",
+    "years": "1898–2015",
+    "intro": "Nel 1898 Janez Avguštin Caharija costruì la čupa Marija a Nabrežina. La famiglia la varò a Sesljan e la portò a remi nella baia del paese. La carta indica il centro di Aurisina/Nabrežina, distinto da Santa Croce/Križ.",
+    "text": "La famiglia usò la barca per pescare fino al 1942 e la consegnò al Museo etnografico sloveno nel 1947. Il dossier segue la costruzione, il lavoro a bordo e la successiva storia museale della čupa.",
+    "name": "Aurisina / Nabrežina",
+    "refs": [
+      "ricerca-9b0b62c72bf371",
+      "ricerca-3181eb0b31bf04",
+      "ricerca-191cb6ae15f586"
+    ],
+    "links": []
+  },
+  "basovizza": {
+    "region": "Carso triestino",
+    "years": "1964–2020",
+    "intro": "La carta colloca Basovizza/Bazovica come abitato: il Getty TGN registra entrambe le forme e la Regione Friuli Venezia Giulia le riporta sulla carta topografica. Il marker non coincide con la foiba, il monumento commemorativo o la stazione osservativa.",
+    "text": "Il 13 luglio 2020 il Quirinale registra due soste dei presidenti Mattarella e Pahor: prima alla foiba, poi al monumento ai Caduti sloveni. L’INAF indica la propria Stazione Osservativa a Località Basovizza 302 e spiega che vi si arriva passando per il paese; la sua storia colloca la costruzione della stazione dopo il 1964 e menziona la Specola Margherita Hack.",
+    "name": "Basovizza / Bazovica",
+    "refs": [
+      "ricerca-a384c741381569",
+      "ricerca-8e9cafbe257d17",
+      "ricerca-e9828169d2aa32",
+      "ricerca-347f1ffb3f7a2e",
+      "ricerca-48525080d9a0e6",
+      "ricerca-197ba367dbf567"
+    ],
+    "links": [
+      [
+        "vite/margherita-hack",
+        "Margherita Hack"
+      ]
+    ]
+  },
+  "giurizzani": {
+    "region": "Istria nord-occidentale, presso Umago",
+    "years": "1935 · Nascita di Fulvio Tomizza",
+    "intro": "Le biografie collocano la nascita dello scrittore nell’abitato di Giurizzani. La coordinata segnala il paese e non identifica una residenza o una casa natale.",
+    "text": "Giurizzani è un abitato distinto dall’area e dalla parrocchia di Matterada. Il suo punto biografico va letto come localizzazione del centro del paese, non come indirizzo personale.",
+    "name": "Giurizzani / Juricani",
+    "refs": [
+      "ricerca-50db53da09acc1",
+      "ricerca-1c3e35c5bab1e8",
+      "ricerca-2d1ea7ec7e4449",
+      "ricerca-52636c923d5bc1"
+    ],
+    "links": [
+      [
+        "vite/fulvio-tomizza",
+        "Fulvio Tomizza"
+      ]
+    ]
+  },
+  "materada": {
+    "region": "Istria nord-occidentale, presso Umago",
+    "years": "1960 · Il titolo del primo romanzo",
+    "intro": "Matterada è il toponimo amministrativo italiano; Materada è la forma croata e locale italiana registrata dalle fonti. Tomizza scelse Materada per il titolo originale del suo primo romanzo.",
+    "text": "La parrocchia e l’area rurale sono geograficamente più ampie del solo centro abitato. Il romanzo del 1960 prende il nome da questo paesaggio ma resta un’opera narrativa, non la prova che la sua trama sia accaduta alla famiglia Tomizza.",
+    "name": "Matterada / Materada",
+    "refs": [
+      "ricerca-99ef62eb7a0a48",
+      "ricerca-07500f16861054",
+      "ricerca-2d1ea7ec7e4449",
+      "ricerca-ef860e3820f845"
+    ],
+    "links": [
+      [
+        "vite/fulvio-tomizza",
+        "Fulvio Tomizza"
+      ]
+    ]
   }
 })) {
     place.refs = place.refs.map(ref=>aliases.get(ref) || ref);
@@ -9992,6 +11223,22 @@ const researchDocuments = [
       {
         "href": "studi/abitare/index.html#stanovanja-in-groblja",
         "title": "Le prime case e le tombe in città"
+      }
+    ]
+  },
+  {
+    "before": "osimo",
+    "beforeWhen": null,
+    "sortDate": "1964-10-05",
+    "row": [
+      "5 ottobre 1964",
+      "Il primo seminario del Centro di fisica teorica",
+      "Il §150 del rapporto IAEA indica il 5 ottobre come data del seminario inaugurale; il riepilogo iniziale dello stesso rapporto colloca al 1° ottobre l’avvio del Centro. La cronologia ICTP conferma il 5 ottobre per il workshop.",
+      "frontiera",
+      "ricerca-8ba46790bd17bf",
+      {
+        "href": "studi/scienza-sul-confine/index.html#due-date-nel-1964",
+        "title": "Dall’inaugurazione al primo seminario"
       }
     ]
   },

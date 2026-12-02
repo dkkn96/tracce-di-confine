@@ -21,10 +21,23 @@ for (const match of html.matchAll(/<script defer src="([^"?]+)(?:\?[^"]*)?"><\/s
   const code = await readFile(path.join(site, name), "utf8");
   vm.runInContext(code, dataContext, {filename: name});
 }
-const {people, plates, sources, eras, chronology, itineraryStories, atlasVideosByRoute, studyLinkFor, storyIllustration, relatedFilmList} = vm.runInContext("({people, plates, sources, eras, chronology, itineraryStories, atlasVideosByRoute, studyLinkFor, storyIllustration, relatedFilmList})", dataContext);
+const {people, plates, sources, eras, chronology, itineraryStories, atlasVideosByRoute, studyLinkFor, storyIllustration, relatedFilmList, evidenceQuotation} = vm.runInContext("({people, plates, sources, eras, chronology, itineraryStories, atlasVideosByRoute, studyLinkFor, storyIllustration, relatedFilmList, evidenceQuotation})", dataContext);
+const quoteEditions = JSON.parse(await readFile(path.join(site, "edizioni/citazioni.json"), "utf8"));
+const readingsByPerson = new Map(quoteEditions.map(entry => [entry.id, entry]));
+if (readingsByPerson.size !== quoteEditions.length) throw new Error("Duplicate quotation entry");
 for (const [id, person] of Object.entries(people)) {
   validateStoryPeriod(id, person.years, person.storyPeriod);
+  const reading = readingsByPerson.get(id);
+  const {quote, quoteLang = "it", translation} = person.record;
+  if (!quote && !reading) continue;
+  if (!quote || !reading || !["it", "en", "sl"].every(lang => typeof reading[lang] === "string" && reading[lang].trim())
+      || reading.it !== (translation || quote)
+      || (Object.hasOwn(reading, quoteLang) && reading[quoteLang] !== quote)) {
+    throw new Error("Check the original and the three quotation readings for " + id);
+  }
+  readingsByPerson.delete(id);
 }
+if (readingsByPerson.size) throw new Error("Unknown person for quotation: " + [...readingsByPerson.keys()].join(", "));
 
 for (const [label, period] of [
   ...Object.values(eras).map(e => [e.title, e.dates]),
@@ -87,7 +100,7 @@ function staticArticle(id, person) {
   const videoLinks = relatedFilmList(films,escapeHtml);
   const itinerary = itineraryStories[id];
   const routeLink = itinerary ? `<section class="person-section"><h2>Un itinerario documentato</h2><a href="index.html#itinerari/${id}/${escapeHtml(itinerary.stops[0].id)}">Segui le tappe sulla carta</a></section>` : "";
-  const quote = record.quote ? `<figure class="evidence-quote"><blockquote dir="auto"${record.quoteLang ? ' lang="'+escapeHtml(record.quoteLang)+'"' : ""}>«${escapeHtml(record.quote)}»</blockquote>${record.translation ? '<p><span lang="it" translate="no">«'+escapeHtml(record.translation)+'»</span> <small>Traduzione italiana</small></p>' : ""}<figcaption>${escapeHtml(record.quoteCredit)}</figcaption></figure>` : "";
+  const quote = evidenceQuotation(record,escapeHtml);
   return `<article class="wrap inner-page person-reader"><header class="person-head"><p class="micro overline"><span>${escapeHtml(person.years)}</span> · <span>${escapeHtml(person.place)}</span></p><h1>${escapeHtml(person.name)}</h1><p class="person-headline">${escapeHtml(person.headline)}</p><p class="lead">${escapeHtml(person.teaser)}</p></header>
   <div class="person-essay">${stillImage(person.plateId)}${sections}<section class="story-evidence"><h2>${escapeHtml(record.title)}</h2>${quote}<p>${escapeHtml(record.body)}</p>${paragraphReferences(record.refs)}</section>${stillImage(person.secondPlate)}${folio}
   ${chapters ? `<section class="person-section"><h2>Passaggi da ascoltare</h2><ol>${chapters}</ol></section>` : ""}

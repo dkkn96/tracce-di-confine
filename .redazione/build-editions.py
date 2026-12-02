@@ -22,6 +22,8 @@ FOOTER = {
     'en':'This edition was translated from Italian with machine assistance. Quotations, original documents and recordings retain the language of the source.'}
 LABELS = {'it':'Lingua dell’edizione', 'sl':'Jezik izdaje', 'en':'Edition language'}
 COPY = [
+ ('Pagine del documento','Document pages','Strani dokumenta'),
+ ('L’estratto in italiano','English translation','Slovenski prevod'),
  ('Famiglie e spostamenti','Families and migration','Družine in selitve'),('Lavoro e città','Work and cities','Delo in mesta'),('Leggere le fonti','Reading the sources','Branje virov'),('Tutti i percorsi di ricerca','All research guides','Vsi raziskovalni vodniki'),('Archivi e lingue','Archives and languages','Arhivi in jeziki'),('Migrazioni','Migration','Selitve'),('Navigazione e sanità','Shipping and public health','Plovba in javno zdravje'),('Il porto ungherese','The Hungarian port','Ogrsko pristanišče'),
  ('Fascicolo originale','Original issue','Izvirna številka'),('Confronta con il testo italiano','Compare with the Italian text','Primerjajte z italijanskim besedilom'),('Ingrandisci il documento','Magnify the document','Povečajte dokument'),('Storia del lavoro','Labour history','Zgodovina dela'),('Parole e documenti','Words and documents','Besede in dokumenti'),('Gazzetta Ufficiale · condizioni di riproduzione','Gazzetta Ufficiale · reproduction terms','Gazzetta Ufficiale · pogoji uporabe'),('Traduzione italiana','Italian translation','Italijanski prevod'),
  ('Percorsi di ricerca','Research guides','Raziskovalne poti'),('I confini nelle fonti','Borders in the sources','Meje v virih'),('Documenti e studi','Documents and scholarship','Dokumenti in študije'),('Luoghi e persone','Places and people','Kraji in ljudje'),('Altri percorsi di ricerca','More research guides','Druge raziskovalne poti'),('In questo percorso','In this guide','V tem vodniku'),('Indice del percorso','Guide contents','Kazalo vodnika'),('Cerca un nome in qualsiasi lingua','Find a place name in any language','Poiščite krajevno ime v katerem koli jeziku'),('Esplora il luogo','Explore this place','Raziščite kraj'),('Storia del luogo','History of this place','Zgodovina kraja'),('Storie sulla carta','Stories on the map','Zgodbe na zemljevidu'),('Toponomastica','Place names','Krajevna imena'),('Vai al contenuto','Skip to content','Preskoči na vsebino'),('Tracce di confine','Tracce di confine','Tracce di confine'),('Storie dal','Stories from the','Zgodbe z'),('confine orientale','eastern borderlands','vzhodne meje'),('Approfondisci negli studi','Explore the research guides','Več v raziskovalnih vodnikih'),('Atlante storico','Historical atlas','Zgodovinski atlas'),('dell’Adriatico orientale','of the eastern Adriatic','vzhodnega Jadrana'),('Leggere la fonte','Reading the source','Branje vira'),('Fonti e bibliografia dell’atlante','Atlas sources and bibliography','Viri in literatura atlasa'),('Apri la fonte','Open the source','Odprite vir'),('Atlante storico e documentario','Historical and documentary atlas','Zgodovinski in dokumentarni atlas')]
@@ -220,7 +222,7 @@ def build_table(lang, incoming):
     table.update(date_labels()[lang])
     table.update(video_labels(lang))
     for it,en,sl in COPY: table[it]=en if lang=='en' else sl
-    for collection in ('strumenti', 'rimandi', 'interfaccia'):
+    for collection in ('strumenti', 'rimandi', 'interfaccia', 'citazioni'):
         source=SITE/'edizioni'/(collection+'.json')
         if source.is_file(): walk_strings(read_json(source),table,lang)
     # Page titles are composed from the localized heading and the atlas brand.
@@ -343,6 +345,9 @@ def localized(source,lang,page,base,table):
         for child in node:
             visit(child,protected,preserve_names)
             if not protected and child.tail: child.tail=render(child.tail,preserve_names)
+        if source_lang := node.get('data-quote-reading'):
+            if source_lang == lang: node.set('hidden','')
+            else: node.attrib.pop('hidden',None)
         if percent := node.get('data-table-percent'):
             node.text = (percent if lang == 'en' else percent.replace('.', ',')) + '%'
         if tag=='link' and node.get('rel')=='home': node.set('href',canonical(lang,'index.html'))

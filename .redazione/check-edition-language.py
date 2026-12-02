@@ -408,9 +408,7 @@ def expand_protected_phrases(values: set[str]) -> set[str]:
 
 def locale_catalog_paths(root: Path) -> list[Path]:
     paths = sorted((root / "edizioni" / "ricerche").glob("*.json"))
-    period = root / "edizioni" / "periodo.json"
-    if period.is_file():
-        paths.append(period)
+    paths.extend(root / "edizioni" / filename for filename in ("periodo.json", "citazioni.json"))
     paths.extend(sorted((root / "video").glob("*.json")))
     return [path for path in paths if path.is_file()]
 
@@ -536,7 +534,7 @@ def classify_catalog(root: Path, tables: dict[str, dict[str, str]], protected: s
             by_value[localized].append(location)
         if len(by_value) > 1:
             preview = " | ".join(f"{value[:90]} ({len(locations)} catalog fields)" for value, locations in sorted(by_value.items()))
-            findings.append(Finding("catalog-translation-conflict", lang, ", ".join(location for _, location in records[:3]), "the same Italian narrative has unequal translations across catalogs", preview[:260]))
+            findings.append(Finding("catalog-translation-conflict", lang, ", ".join(location for _, location, _trail in records[:3]), "the same Italian narrative has unequal translations across catalogs", preview[:260]))
 
     # Compare each structured locale value with the live runtime translation map.
     # A mismatch matters only for long editorial strings; short labels and original
@@ -839,6 +837,13 @@ def run_self_test() -> int:
         (research_dir / "missing-sl.json").write_text(json.dumps({"title": {"it": "Una storia", "en": "A story", "hr": "Priča"}}))
         missing_language, _ = classify_catalog(fixture_root, {"en": {}, "sl": {}}, set())
         assert any(item.category == "catalog-missing-language" and item.language == "sl" for item in missing_language)
+        same_sentence = "La fonte racconta la storia della famiglia che abitava nella città prima della guerra."
+        (research_dir / "conflicting.json").write_text(json.dumps([
+            {"it":same_sentence, "en":"The source describes a family before the war.", "sl":"Vir opisuje družino pred vojno."},
+            {"it":same_sentence, "en":"A different account of the same family.", "sl":"Vir opisuje družino pred vojno."},
+        ]))
+        conflicts, _ = classify_catalog(fixture_root, {"en": {}, "sl": {}}, set())
+        assert any(item.category == "catalog-translation-conflict" and item.language == "en" for item in conflicts)
         fixture = fixture_root / "en.html"
         fixture.write_text(
             '<!doctype html><html lang="en"><body>'

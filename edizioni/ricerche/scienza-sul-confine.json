@@ -1,0 +1,967 @@
+{
+  "id": "scienza-sul-confine",
+  "publishedOn": "2026-12-02",
+  "title": {
+    "it": "Fare scienza sul confine",
+    "en": "Doing science at the border",
+    "sl": "Znanost ob meji"
+  },
+  "intro": {
+    "it": "Una foto di giugno, il registro di un seminario d’ottobre, una scatola di lastre trovata a Basovizza. Attraverso questi documenti si incontrano Abdus Salam, Paolo Budinich e Margherita Hack nella Trieste della guerra fredda. Chi poteva venire a studiare, chi decideva dove costruire, che cosa si conservava dopo un’osservazione?",
+    "en": "A photograph taken in June, an October seminar report, a box of glass plates found at Basovizza / Bazovica. These records introduce Abdus Salam, Paolo Budinich and Margherita Hack in Cold War Trieste. Who could come to study, who decided where to build, and what was kept after a night of observation?",
+    "sl": "Junijska fotografija, poročilo o oktobrskem seminarju, škatla steklenih plošč iz Bazovice. Ti viri pripovedujejo o Abdusu Salamu, Paolu Budinichu in Margheriti Hack v Trstu med hladno vojno. Kdo je lahko prišel na študij, kdo je odločal o gradnji in kaj so shranili po noči opazovanja?"
+  },
+  "image": {
+    "src": "assets/hack-zanotti-2006-1280.webp",
+    "width": 1280,
+    "height": 1162,
+    "alt": {
+      "it": "Margherita Hack, in maglia rossa, con le mani intrecciate davanti a un microfono.",
+      "en": "Margherita Hack in a red top, hands clasped in front of a microphone.",
+      "sl": "Margherita Hack v rdeči jopici, s sklenjenimi rokami pred mikrofonom."
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:MHack.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "title": {
+      "it": "Margherita Hack, 23 novembre 2006",
+      "en": "Margherita Hack, 23 November 2006",
+      "sl": "Margherita Hack, 23. november 2006"
+    },
+    "creator": "Gianmaria Zanotti",
+    "credit": {
+      "it": "Gianmaria Zanotti, 23 novembre 2006. La fotografia fu scattata dopo il periodo di direzione qui raccontato. Riduzione per lo schermo e ritaglio per la condivisione.",
+      "en": "Gianmaria Zanotti, 23 November 2006. The photograph was taken after the years of her directorship described here. Resized for display and cropped for sharing.",
+      "sl": "Gianmaria Zanotti, 23. november 2006. Fotografija je nastala po obdobju, ko je vodila observatorij. Za prikaz je pomanjšana, za deljenje izrezana."
+    },
+    "thumb": "assets/hack-zanotti-2006-480.webp",
+    "preview": {
+      "src": "assets/hack-zanotti-2006-480.webp",
+      "width": 480
+    },
+    "shareSrc": "assets/hack-zanotti-2006-social.jpg",
+    "shareAlt": {
+      "it": "Margherita Hack, in maglia rossa, con le mani intrecciate davanti a un microfono.",
+      "en": "Margherita Hack in a red top, hands clasped in front of a microphone.",
+      "sl": "Margherita Hack v rdeči jopici, s sklenjenimi rokami pred mikrofonom."
+    }
+  },
+  "chapters": [
+    {
+      "id": "da-lussingrande-a-miramare",
+      "title": {
+        "it": "Dalla casa di Lussingrande al convegno di Miramare",
+        "en": "From the family home on Lošinj to the Miramare symposium",
+        "sl": "Od družinske hiše na Lošinju do simpozija v Miramaru"
+      },
+      "years": "1916–1960",
+      "placeId": "trieste",
+      "people": [
+        "paolo-budinich",
+        "abdus-salam"
+      ],
+      "paragraphs": [
+        {
+          "it": "In un’intervista Paolo Budinich tornò alla casa del nonno Melchiade a Lussingrande, ai libri sulla scrivania e alle uscite in barca. La famiglia si era trasferita a Trieste quando lui aveva tre anni. I ritorni estivi sull’isola continuarono. Per il futuro fisico il tratto di mare fra le due case faceva parte dell’infanzia.",
+          "en": "In a newspaper interview Paolo Budinich recalled his grandfather Melchiade’s home in Lussingrande / Veli Lošinj, the books on his desk and their boat trips. The family had moved to Trieste when Paolo was three. They continued to return to the island in summer. The stretch of sea between the two homes was part of the future physicist’s childhood.",
+          "sl": "V časopisnem pogovoru se je Paolo Budinich spomnil hiše svojega deda Melchiadeja v Velem Lošinju, knjig na njegovi mizi in izletov z barko. Ko je bil Paolo star tri leta, se je družina preselila v Trst. Poleti so se še naprej vračali na otok. Morje med obema domovoma je bilo del otroštva bodočega fizika."
+        },
+        {
+          "it": "Fra il 22 e il 26 giugno 1960 un simposio sulle interazioni tra particelle elementari si tenne al Castelletto di Miramare. Il Centro internazionale di fisica teorica fa risalire a quei giorni il primo incontro fra Budinich e il fisico pakistano Abdus Salam. La proposta di creare un centro internazionale era di Salam. Budinich lavorò perché l’Italia presentasse Trieste come sede all’Agenzia internazionale per l’energia atomica.",
+          "en": "A symposium on elementary particle interactions took place at the Castelletto at Miramare on 22–26 June 1960. The International Centre for Theoretical Physics dates the first meeting between Budinich and Pakistani physicist Abdus Salam to those days. Salam proposed an international centre. Budinich worked to secure the Italian government’s nomination of Trieste as its site at the International Atomic Energy Agency.",
+          "sl": "Od 22. do 26. junija 1960 je v Castelletto pri Miramaru potekal simpozij o interakcijah osnovnih delcev. Mednarodni center za teoretično fiziko navaja, da sta se takrat prvič srečala Budinich in pakistanski fizik Abdus Salam. Salam je predlagal ustanovitev mednarodnega centra. Budinich si je prizadeval, da bi italijanska vlada pri Mednarodni agenciji za atomsko energijo za njegov sedež predlagala Trst."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.anvgd.it/budinich-da-lussino-allarcipelago-della-fisica-il-piccolo-26-feb/",
+          "https://osiris.df.unipi.it/~rossi/Budinich%20Paolo#page=1"
+        ],
+        [
+          "https://www.ictp.it/news/2013/11/memoriam",
+          "https://www.ictp.it/sites/default/files/attachments/AbdusSalamBooklet-eng.pdf#page=6"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Budinich: da Lussino all’arcipelago della fisica",
+          "by": "Il Piccolo · ANVGD",
+          "url": "https://www.anvgd.it/budinich-da-lussino-allarcipelago-della-fisica-il-piccolo-26-feb/",
+          "detail": {
+            "it": "Nell’intervista Budinich ricorda il trasferimento della famiglia a Trieste, i ritorni a Lussingrande, il primo esame per la Normale e il successivo ingresso.",
+            "en": "In this newspaper interview Budinich recalls moving to Trieste, returning to Lussingrande / Veli Lošinj, and his two attempts to get into the Scuola Normale.",
+            "sl": "V časopisnem pogovoru se Budinich spominja selitve v Trst, vračanja v Veli Lošinj in dveh poskusov sprejema na Scuolo Normale."
+          }
+        },
+        {
+          "title": "Budinich Paolo",
+          "by": "Università di Pisa",
+          "url": "https://osiris.df.unipi.it/~rossi/Budinich%20Paolo#page=1",
+          "detail": {
+            "it": "Scheda bio-bibliografica con estremi anagrafici e incarichi all’ICTP e alla SISSA.",
+            "en": "Biographical entry with dates of birth and death and positions at ICTP and SISSA.",
+            "sl": "Biografsko geslo z letnicami rojstva in smrti ter podatki o delu na ICTP in SISSA."
+          }
+        },
+        {
+          "title": "In Memoriam",
+          "by": "International Centre for Theoretical Physics",
+          "url": "https://www.ictp.it/news/2013/11/memoriam",
+          "detail": {
+            "it": "Il memoriale ICTP data il simposio sulle interazioni tra particelle elementari al 22–26 giugno 1960 e colloca in quei giorni il primo incontro fra Budinich e Salam.",
+            "en": "The ICTP memorial dates the Symposium on Elementary Particle Interactions to 22–26 June 1960 and places Budinich and Salam’s first meeting there.",
+            "sl": "Memorial ICTP datira simpozij o interakcijah osnovnih delcev na 22.–26. junij 1960 in navaja, da sta se Budinich in Salam prvič srečala na tem dogodku."
+          },
+          "date": "2013"
+        },
+        {
+          "title": "Abdus Salam",
+          "by": "International Centre for Theoretical Physics",
+          "url": "https://www.ictp.it/sites/default/files/attachments/AbdusSalamBooklet-eng.pdf#page=6",
+          "detail": {
+            "it": "La cronologia del Centro ricostruisce i quattro anni di trattative e l’obiettivo di mantenere in contatto con la ricerca internazionale chi lavorava nei paesi in via di sviluppo.",
+            "en": "The Centre’s chronology traces four years of negotiations and the aim of keeping researchers based in developing countries in contact with international science.",
+            "sl": "Kronologija centra opisuje štiriletna pogajanja in prizadevanja, da bi raziskovalci v državah v razvoju ohranili stik z mednarodno znanostjo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "due-date-nel-1964",
+      "title": {
+        "it": "Dall’inaugurazione al primo seminario",
+        "en": "From the opening ceremony to the first seminar",
+        "sl": "Od uradnega odprtja do prvega seminarja"
+      },
+      "years": "1964",
+      "placeId": "trieste",
+      "people": [
+        "paolo-budinich",
+        "abdus-salam"
+      ],
+      "paragraphs": [
+        {
+          "it": "La fotografia dello studio de Rota ritrae Abdus Salam mentre parla nell’Aula magna dell’Università di Trieste durante l’inaugurazione ufficiale dell’ICTP, il 18 giugno 1964. La didascalia identifica la Fototeca CMSA (inv. RO011397_003); la fotografia è proprietà della Fondazione CRTrieste, in deposito alla Fototeca. La prima sede di lavoro del Centro era in città, in piazza Oberdan 6. Subito dopo l’inaugurazione, a Miramare si tenne la cerimonia per la posa della prima pietra della sede futura.",
+          "en": "A photograph by the de Rota studio shows Abdus Salam speaking in the University of Trieste’s Great Hall during ICTP’s official opening on 18 June 1964. Its caption identifies the CMSA Photo Library (inv. RO011397_003); the photograph is owned by Fondazione CRTrieste and held on deposit by the Library. The Centre initially worked in town, at 6 Piazza Oberdan. The foundation-stone ceremony for its future premises at Miramare followed immediately after the opening.",
+          "sl": "Na fotografiji ateljeja de Rota Abdus Salam govori v veliki dvorani Univerze v Trstu na uradnem odprtju ICTP 18. junija 1964. Podnapis navaja fototeko CMSA (inv. RO011397_003); fotografija je last Fundacije CRTrieste in je shranjena v fototeki. Začasni sedež centra je bil v mestu na Oberdanovem trgu 6. Takoj po odprtju so v Miramaru slovesno položili temeljni kamen za prihodnji sedež."
+        },
+        {
+          "it": "Il §150 del rapporto IAEA data al 5 ottobre 1964 l’avvio del seminario inaugurale di quattro settimane sulla fisica teorica del plasma. Il riepilogo iniziale dello stesso rapporto dice invece che il Centro iniziò a operare il 1° ottobre, associando l’avvio a un seminario sul plasma. La cronologia ufficiale dell’ICTP colloca il workshop inaugurale al 5 ottobre. Il rapporto IAEA presenta dunque due date per l’avvio dell’attività; il 5 ottobre è la data indicata per il seminario.",
+          "en": "Paragraph 150 of the IAEA report dates the four-week inaugural seminar in theoretical plasma physics to 5 October 1964. The report’s opening summary instead says that the Centre began operating on 1 October, with a plasma-physics seminar. ICTP’s official chronology dates the inaugural workshop to 5 October. The IAEA report therefore gives two dates for the Centre’s start of activity; 5 October is the date it gives for the seminar.",
+          "sl": "Odstavek 150 poročila IAEA navaja, da se je štiritedenski uvodni seminar iz teoretične fizike plazme začel 5. oktobra 1964. Uvodni povzetek istega poročila pa pravi, da je center začel delovati 1. oktobra, ob začetku seminarja o fiziki plazme. Uradna kronologija ICTP navaja 5. oktober kot datum uvodne delavnice. Poročilo IAEA torej navaja dva datuma začetka delovanja centra; 5. oktober je datum seminarja."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.openstarts.units.it/server/api/core/bitstreams/f4e462a9-02f6-4bc2-a13b-0879aefdf848/content#page=150",
+          "https://www.openstarts.units.it/server/api/core/bitstreams/f4e462a9-02f6-4bc2-a13b-0879aefdf848/content#page=151"
+        ],
+        [
+          "https://www.iaea.org/sites/default/files/gc/gc09-299_en.pdf#page=41",
+          "https://www.openstarts.units.it/server/api/core/bitstreams/f4e462a9-02f6-4bc2-a13b-0879aefdf848/content#page=150",
+          "https://www.ictp.it/sites/default/files/attachments/AbdusSalamBooklet-eng.pdf#page=6"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "1924–2024. Un secolo di storia dell’Università degli Studi di Trieste",
+          "by": "Università degli Studi di Trieste · EUT",
+          "url": "https://www.openstarts.units.it/server/api/core/bitstreams/f4e462a9-02f6-4bc2-a13b-0879aefdf848/content#page=150",
+          "detail": {
+            "it": "Fotografia n. 6: Trieste, 18 giugno 1964, inaugurazione ufficiale dell’ICTP; Salam parla nell’Aula magna. Foto de Rota, Fototeca CMSA, inv. RO011397_003. Proprietà della Fondazione CRTrieste, in deposito alla Fototeca. La didascalia colloca subito dopo l’inaugurazione la posa della prima pietra a Miramare. La pagina non dichiara una licenza aperta per il riuso.",
+            "en": "Photograph 6: Trieste, 18 June 1964, official opening of ICTP; Salam speaks in the University Great Hall. Foto de Rota, CMSA Photo Library, inv. RO011397_003. Owned by Fondazione CRTrieste and held on deposit by the Photo Library. The caption places the laying of the foundation stone at Miramare immediately after the opening. The page does not state an open reuse licence.",
+            "sl": "Fotografija št. 6: Trst, 18. junij 1964, uradno odprtje ICTP; Salam govori v veliki dvorani univerze. Foto de Rota, fototeka CMSA, inv. RO011397_003. Last Fundacije CRTrieste, v hrambi fototeke. Podnapis položi slovesnost s temeljnim kamnom v Miramaru neposredno po odprtju. Na strani ni navedena odprta licenca za ponovno uporabo."
+          }
+        },
+        {
+          "title": "Annual Report of the Board of Governors to the General Conference, 1 July 1964–30 June 1965",
+          "by": "International Atomic Energy Agency · GC(IX)/299",
+          "url": "https://www.iaea.org/sites/default/files/gc/gc09-299_en.pdf#page=41",
+          "detail": {
+            "it": "§§150–153: p. 35 a stampa, p. 41 del PDF. Il §150 data al 5 ottobre il seminario inaugurale e ne registra le presenze; il §152 elenca 21 borse e i paesi di provenienza. Il riepilogo iniziale, p. 2 a stampa e p. 8 del PDF, indica invece il 1° ottobre come avvio del Centro.",
+            "en": "Sections 150–153: printed p. 35, PDF p. 41. Section 150 dates the inaugural seminar to 5 October and records attendance; §152 lists 21 fellowships and fellows’ countries of origin. The opening summary, printed p. 2, PDF p. 8, instead gives 1 October as the Centre’s start of activity.",
+            "sl": "Odstavki 150–153: tiskana str. 35, str. 41 v PDF-ju. Odstavek 150 datira uvodni seminar na 5. oktober in navaja udeležbo; odstavek 152 navaja 21 štipendij in države, iz katerih so prišli štipendisti. Uvodni povzetek, tiskana str. 2, str. 8 v PDF-ju, začetek delovanja centra postavlja na 1. oktober."
+          },
+          "date": "1965"
+        },
+        {
+          "title": "Abdus Salam",
+          "by": "International Centre for Theoretical Physics",
+          "url": "https://www.ictp.it/sites/default/files/attachments/AbdusSalamBooklet-eng.pdf#page=6",
+          "detail": {
+            "it": "La cronologia ufficiale dell’ICTP data al 5 ottobre 1964 il workshop inaugurale, denominato International Seminar on Plasma Physics.",
+            "en": "ICTP’s official chronology dates the inaugural workshop, the International Seminar on Plasma Physics, to 5 October 1964.",
+            "sl": "Uradna kronologija ICTP datira uvodno delavnico, International Seminar on Plasma Physics, na 5. oktober 1964."
+          }
+        },
+        {
+          "title": "1924–2024. Un secolo di storia dell’Università degli Studi di Trieste",
+          "by": "Università degli Studi di Trieste · EUT",
+          "url": "https://www.openstarts.units.it/server/api/core/bitstreams/f4e462a9-02f6-4bc2-a13b-0879aefdf848/content#page=151",
+          "detail": {
+            "it": "La didascalia dell’invito alla posa della prima pietra dice che la cerimonia a Miramare seguì subito l’inaugurazione ufficiale dell’ICTP.",
+            "en": "The caption to the invitation for the foundation-stone ceremony says the event at Miramare followed immediately after ICTP’s official opening.",
+            "sl": "Podnapis vabila na slovesnost s temeljnim kamnom navaja, da je dogodek v Miramaru sledil takoj po uradnem odprtju ICTP."
+          }
+        }
+      ],
+      "timeline": {
+        "before": "osimo",
+        "sortDate": "1964-10-05",
+        "era": "frontiera",
+        "when": {
+          "it": "5 ottobre 1964",
+          "en": "5 October 1964",
+          "sl": "5. oktober 1964"
+        },
+        "title": {
+          "it": "Il primo seminario del Centro di fisica teorica",
+          "en": "The Centre for Theoretical Physics holds its first seminar",
+          "sl": "Prvi seminar Centra za teoretično fiziko"
+        },
+        "description": {
+          "it": "Il §150 del rapporto IAEA indica il 5 ottobre come data del seminario inaugurale; il riepilogo iniziale dello stesso rapporto colloca al 1° ottobre l’avvio del Centro. La cronologia ICTP conferma il 5 ottobre per il workshop.",
+          "en": "Paragraph 150 of the IAEA report dates the inaugural seminar to 5 October; the report’s opening summary instead dates the Centre’s start of activity to 1 October. ICTP’s chronology confirms 5 October for the inaugural workshop.",
+          "sl": "Odstavek 150 poročila IAEA navaja 5. oktober kot datum uvodnega seminarja; uvodni povzetek istega poročila pa začetek delovanja centra postavlja na 1. oktober. Kronologija ICTP potrjuje 5. oktober kot datum uvodne delavnice."
+        },
+        "sourceUrl": "https://www.iaea.org/sites/default/files/gc/gc09-299_en.pdf#page=41"
+      }
+    },
+    {
+      "id": "ventuno-borse",
+      "title": {
+        "it": "Chi poté venire a Trieste?",
+        "en": "Who was able to come to Trieste?",
+        "sl": "Kdo je lahko prišel v Trst?"
+      },
+      "years": "1964–1965",
+      "placeId": "trieste",
+      "people": [
+        "abdus-salam"
+      ],
+      "paragraphs": [
+        {
+          "it": "Il rapporto separa le presenze ai singoli seminari dalle borse assegnate per l’intero anno accademico 1964–65. Il §150 conta chi partecipò al seminario inaugurale; il §152 elenca 21 borse e i paesi di provenienza dei borsisti. Quattro paesi figurano con due borsisti ciascuno e altri tredici con uno. L’elenco non riporta i nomi delle persone.",
+          "en": "The report separates attendance at individual seminars from fellowships awarded for the full 1964–65 academic year. Section 150 counts participants at the inaugural seminar; section 152 lists 21 fellowships and the fellows’ countries of origin. Four countries are represented by two fellows each, and thirteen by one. The list does not name the individuals.",
+          "sl": "Poročilo ločuje udeležbo na posameznih seminarjih od štipendij, podeljenih za celotno študijsko leto 1964–65. Odstavek 150 šteje udeležence uvodnega seminarja; odstavek 152 navaja 21 štipendij in države, iz katerih so prišli štipendisti. Iz štirih držav sta bila po dva štipendista, iz trinajstih po eden. Seznam ne navaja njihovih imen."
+        },
+        {
+          "it": "Salam voleva che un fisico potesse tornare periodicamente in un istituto internazionale pur mantenendo il proprio lavoro in patria. Il profilo pubblicato dalla Royal Society descrive le visite di studio. Il rapporto dell’Agenzia consente di porre una domanda diversa, relativa al primo anno di attività. Quante borse furono assegnate e da quanti paesi provenivano i beneficiari?",
+          "en": "Salam wanted physicists to be able to return to an international institute periodically while keeping their jobs at home. The Royal Society memoir describes these research visits. The Agency’s report answers a more specific question about the first academic year. How many fellowships were awarded and how many countries did their recipients come from?",
+          "sl": "Salam je želel fizikom omogočiti redne obiske mednarodnega inštituta, pri čemer bi obdržali službe doma. Biografski zapis britanske Kraljeve družbe opisuje raziskovalne obiske. Poročilo agencije odgovarja na ožje vprašanje o prvem študijskem letu. Koliko štipendij so podelili in iz koliko držav so prišli štipendisti?"
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.iaea.org/sites/default/files/gc/gc09-299_en.pdf#page=41"
+        ],
+        [
+          "https://www.imperial.ac.uk/media/imperial-college/administration-and-support-services/equality/public/history-group/Appendix-3----Abdus-Salam-Biographical-Information.pdf#page=7",
+          "https://www.iaea.org/sites/default/files/gc/gc09-299_en.pdf#page=41"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Annual Report of the Board of Governors to the General Conference, 1 July 1964–30 June 1965",
+          "by": "International Atomic Energy Agency · GC(IX)/299",
+          "url": "https://www.iaea.org/sites/default/files/gc/gc09-299_en.pdf#page=41",
+          "detail": {
+            "it": "§§150–153: p. 35 a stampa, p. 41 del PDF. Il §150 data al 5 ottobre il seminario inaugurale e ne registra le presenze; il §152 elenca 21 borse e i paesi di provenienza. Il riepilogo iniziale, p. 2 a stampa e p. 8 del PDF, indica invece il 1° ottobre come avvio del Centro.",
+            "en": "Sections 150–153: printed p. 35, PDF p. 41. Section 150 dates the inaugural seminar to 5 October and records attendance; §152 lists 21 fellowships and fellows’ countries of origin. The opening summary, printed p. 2, PDF p. 8, instead gives 1 October as the Centre’s start of activity.",
+            "sl": "Odstavki 150–153: tiskana str. 35, str. 41 v PDF-ju. Odstavek 150 datira uvodni seminar na 5. oktober in navaja udeležbo; odstavek 152 navaja 21 štipendij in države, iz katerih so prišli štipendisti. Uvodni povzetek, tiskana str. 2, str. 8 v PDF-ju, začetek delovanja centra postavlja na 1. oktober."
+          },
+          "date": "1965"
+        },
+        {
+          "title": "Muhammad Abdus Salam, K.B.E., 29 January 1926–21 November 1996",
+          "by": "Biographical Memoirs of Fellows of the Royal Society · Imperial College London",
+          "url": "https://www.imperial.ac.uk/media/imperial-college/administration-and-support-services/equality/public/history-group/Appendix-3----Abdus-Salam-Biographical-Information.pdf#page=7",
+          "detail": {
+            "it": "Il profilo descrive le visite di ricerca a Trieste e la possibilità di continuare a lavorare nel paese d’origine.",
+            "en": "The memoir describes research visits to Trieste and the possibility of continuing to work in one’s home country.",
+            "sl": "Zapis opisuje raziskovalne obiske v Trstu in možnost, da so raziskovalci še naprej delali v domači državi."
+          }
+        }
+      ],
+      "sourceTable": {
+        "caption": {
+          "it": "Il primo anno di lavoro nei numeri del rapporto AIEA",
+          "en": "The first year in figures from the IAEA report",
+          "sl": "Prvo leto v številkah iz poročila agencije"
+        },
+        "headers": [
+          {
+            "it": "Attività",
+            "en": "Activity",
+            "sl": "Dejavnost"
+          },
+          {
+            "it": "Quantità",
+            "en": "Number",
+            "sl": "Število"
+          },
+          {
+            "it": "Paesi",
+            "en": "Countries",
+            "sl": "Države"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "it": "Seminario di fisica teorica del plasma, ottobre 1964",
+              "en": "Theoretical plasma physics seminar, October 1964",
+              "sl": "Seminar iz teoretične fizike plazme, oktober 1964"
+            },
+            {
+              "it": "63 partecipanti",
+              "en": "63 participants",
+              "sl": "63 udeležencev"
+            },
+            "19"
+          ],
+          [
+            {
+              "it": "Seminario di fisica delle alte energie e delle particelle elementari, maggio–giugno 1965",
+              "en": "Seminar on high-energy physics and elementary particle physics, May–June 1965",
+              "sl": "Seminar o fiziki visokih energij in osnovnih delcev, maj–junij 1965"
+            },
+            {
+              "it": "129 partecipanti",
+              "en": "129 participants",
+              "sl": "129 udeležencev"
+            },
+            "25"
+          ],
+          [
+            {
+              "it": "Borse per l’anno 1964–65",
+              "en": "Fellowships for 1964–65",
+              "sl": "Štipendije za leto 1964–65"
+            },
+            {
+              "it": "21 borse",
+              "en": "21 fellowships",
+              "sl": "21 štipendij"
+            },
+            {
+              "it": "17 paesi elencati",
+              "en": "17 countries listed",
+              "sl": "17 držav na seznamu"
+            }
+          ]
+        ],
+        "note": {
+          "it": "Le prime due righe contano le presenze a singoli seminari. La terza conta le borse assegnate. Il totale dei paesi dell’ultima riga è ricavato dall’elenco del paragrafo 152.",
+          "en": "The first two rows count attendance at separate seminars. The third counts fellowship awards. The country total in the last row is a count of the entries in paragraph 152.",
+          "sl": "Prvi dve vrstici štejeta udeležence dveh seminarjev. Tretja šteje podeljene štipendije. Število držav v zadnji vrstici je izračunano po seznamu v odstavku 152."
+        },
+        "sourceUrl": "https://www.iaea.org/sites/default/files/gc/gc09-299_en.pdf#page=41"
+      }
+    },
+    {
+      "id": "una-scatola-per-asiago",
+      "title": {
+        "it": "Una scatola da restituire ad Asiago",
+        "en": "A box to be returned to Asiago",
+        "sl": "Škatla, namenjena vrnitvi v Asiago"
+      },
+      "years": "1964–1967",
+      "placeId": "basovizza",
+      "people": [
+        "margherita-hack"
+      ],
+      "paragraphs": [
+        {
+          "it": "Quando Margherita Hack arrivò a Trieste nel 1964, per allontanare i telescopi dalle luci cittadine serviva un altro terreno. A Basovizza, sul Carso, la vicinanza del confine jugoslavo comportava servitù militari. La storia della stazione registra l’acquisto di tre ettari nel 1965 e la costruzione dei primi padiglioni l’anno seguente. Uno ospitava un riflettore newtoniano Zeiss da 50 centimetri.",
+          "en": "When Margherita Hack arrived in Trieste in 1964, a site away from the city lights was needed for the telescopes. At Basovizza / Bazovica on the Karst, land near the Yugoslav border was subject to military restrictions. The station records the purchase of three hectares in 1965 and the construction of the first pavilions the following year. One housed a 50-centimetre Zeiss Newtonian reflector.",
+          "sl": "Ko je Margherita Hack leta 1964 prišla v Trst, je bilo za teleskope treba najti zemljišče proč od mestnih luči. V Bazovici na Krasu so zaradi bližine jugoslovanske meje veljale vojaške omejitve. V zgodovini postaje je zapisan nakup treh hektarjev leta 1965. Prva paviljona so zgradili naslednje leto. V enem je stal 50-centimetrski Newtonov reflektor Zeiss."
+        },
+        {
+          "it": "A Basovizza gli archivisti trovarono anche una scatola di lastre di vetro. Sull’etichetta si leggeva «Rendere ad Asiago…». Dentro c’era una lettera del 10 dicembre 1966, indirizzata a Hack, in cui Ruggero Stagni si impegnava a completare le osservazioni richieste. La segnatura è serie 18A, scatola 2; l’inventario identifica gli spettri come realizzati presso l’Osservatorio astronomico di Asiago. Il luogo del ritrovamento e quello delle osservazioni raccontano due passaggi diversi del lavoro.",
+          "en": "Archivists also found a box of glass plates at Basovizza / Bazovica. The label reads, “Return to Asiago…”. Inside was a letter dated 10 December 1966, addressed to Hack, in which Ruggero Stagni undertook to complete the observations she had requested. The reference is series 18A, box 2; the inventory identifies the spectra as made at the Asiago Astronomical Observatory. The place where the box was found and the place of observation mark two different stages of the work.",
+          "sl": "V Bazovici so arhivisti našli tudi škatlo steklenih plošč. Na nalepki piše: »Vrniti v Asiago …« V njej je bilo pismo z dne 10. decembra 1966, v katerem je Ruggero Stagni Margheriti Hack obljubil, da bo dokončal opazovanja, za katera ga je prosila. Signatura je serija 18A, škatla 2; inventar navaja, da so spektri nastali v astronomskem observatoriju v Asiagu. Kraj najdbe škatle in kraj opazovanj kažeta dve različni stopnji dela."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.oats.inaf.it/index.php/it/stazione-osservativa-di-basovizza",
+          "https://edu.inaf.it/approfondimenti/personaggi/margherita-hack-non-solo-astronomia/",
+          "https://www.beniculturali.inaf.it/archivi/INAF/files/archivi/Trieste/INAF_TS_Introduzione%20inventario%20Archivio.pdf#page=7"
+        ],
+        [
+          "https://www.beniculturali.inaf.it/archivi/INAF/files/archivi/Trieste/INAF_TS_Introduzione%20inventario%20Archivio.pdf#page=14"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Stazione osservativa di Basovizza",
+          "by": "INAF · Osservatorio Astronomico di Trieste",
+          "url": "https://www.oats.inaf.it/index.php/it/stazione-osservativa-di-basovizza",
+          "detail": {
+            "it": "La storia della stazione distingue l’acquisto del terreno nel 1965 dai primi padiglioni del 1966 e identifica gli strumenti: Cassegrain da 30 cm e riflettore newtoniano Zeiss da 50 cm.",
+            "en": "The station history distinguishes the 1965 land purchase from the first pavilions in 1966 and identifies the instruments: a 30 cm Cassegrain and a 50 cm Zeiss Newtonian reflector.",
+            "sl": "Zgodovina postaje ločuje nakup zemljišča leta 1965 od prvih paviljonov leta 1966 ter navaja instrumenta: Cassegrain s premerom 30 cm in 50-centimetrski Newtonov reflektor Zeiss."
+          }
+        },
+        {
+          "title": "Margherita Hack: non solo astronomia",
+          "by": "EduINAF · INAF",
+          "url": "https://edu.inaf.it/approfondimenti/personaggi/margherita-hack-non-solo-astronomia/",
+          "detail": {
+            "it": "Le didascalie identificano la partita di pallavolo nella serie fotografica 13 e la nuova sistemazione del riflettore Zeiss nel 1966–67. Il testo ricorda i vincoli militari sul terreno vicino alla frontiera.",
+            "en": "The captions identify the volleyball game in photographic series 13 and the installation of the Zeiss reflector in 1966–67. The account recalls military restrictions on land near the border.",
+            "sl": "Podnapisi uvrščajo fotografijo odbojke v fotografsko serijo 13 in novo namestitev teleskopa Zeiss v leti 1966–67. Besedilo omenja vojaške omejitve na zemljišču blizu meje."
+          }
+        },
+        {
+          "title": "Archivio storico dell’Osservatorio astronomico di Trieste · Direttori",
+          "by": "INAF · Osservatorio Astronomico di Trieste",
+          "url": "https://www.beniculturali.inaf.it/archivi/INAF/files/archivi/Trieste/INAF_TS_Introduzione%20inventario%20Archivio.pdf#page=7",
+          "detail": {
+            "it": "L’elenco dei direttori indica il mandato di Margherita Hack dal 1964 al 1987.",
+            "en": "The directors list records Margherita Hack’s term from 1964 to 1987.",
+            "sl": "Seznam direktorjev navaja, da je Margherita Hack vodila observatorij od leta 1964 do 1987."
+          }
+        },
+        {
+          "title": "Archivio storico dell’Osservatorio astronomico di Trieste · Introduzione all’inventario",
+          "by": "INAF · Osservatorio Astronomico di Trieste",
+          "url": "https://www.beniculturali.inaf.it/archivi/INAF/files/archivi/Trieste/INAF_TS_Introduzione%20inventario%20Archivio.pdf#page=14",
+          "detail": {
+            "it": "Fondo fotografico, sezione scientifica, serie 18A. La pagina 14 del PDF descrive la scatola 2, la scritta di restituzione ad Asiago e la lettera inviata a Hack il 10 dicembre 1966.",
+            "en": "Photographic collection, scientific section, series 18A. PDF p. 14 describes box 2, the instruction to return it to Asiago and the letter sent to Hack on 10 December 1966.",
+            "sl": "Fotografski fond, znanstveni oddelek, serija 18A. Na strani 14 PDF-ja so opisani škatla 2, napis o vrnitvi v Asiago in pismo, poslano 10. decembra 1966 Margheriti Hack."
+          }
+        }
+      ],
+      "facsimile": {
+        "src": "assets/hack-zanotti-2006-1280.webp",
+        "width": 1280,
+        "height": 1162,
+        "alt": {
+          "it": "Margherita Hack, in maglia rossa, con le mani intrecciate davanti a un microfono.",
+          "en": "Margherita Hack in a red top, hands clasped in front of a microphone.",
+          "sl": "Margherita Hack v rdeči jopici, s sklenjenimi rokami pred mikrofonom."
+        },
+        "url": "https://commons.wikimedia.org/wiki/File:MHack.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "title": {
+          "it": "Apri il ritratto di Margherita Hack",
+          "en": "Open the portrait of Margherita Hack",
+          "sl": "Odprite portret Margherite Hack"
+        },
+        "caption": {
+          "it": "Gianmaria Zanotti, 23 novembre 2006. La fotografia fu scattata dopo il periodo di direzione qui raccontato. Riduzione per lo schermo e ritaglio per la condivisione.",
+          "en": "Gianmaria Zanotti, 23 November 2006. The photograph was taken after the years of her directorship described here. Resized for display and cropped for sharing.",
+          "sl": "Gianmaria Zanotti, 23. november 2006. Fotografija je nastala po obdobju, ko je vodila observatorij. Za prikaz je pomanjšana, za deljenje izrezana."
+        },
+        "sourceLabel": {
+          "it": "Fotografia originale",
+          "en": "Original photograph",
+          "sl": "Izvirna fotografija"
+        },
+        "catalogue": {
+          "id": "hack-zanotti-2006",
+          "originalTitle": "MHack.jpg",
+          "title": {
+            "it": "Margherita Hack, 23 novembre 2006",
+            "en": "Margherita Hack, 23 November 2006",
+            "sl": "Margherita Hack, 23. november 2006"
+          },
+          "by": "Gianmaria Zanotti · Wikimedia Commons",
+          "date": "2006-11-23",
+          "topic": "Ritratti e luoghi",
+          "note": {
+            "it": "Ritratto al microfono. Il nome della località dello scatto non compare nella scheda della fotografia.",
+            "en": "Portrait at a microphone. The file record does not identify the location of the photograph.",
+            "sl": "Portret pred mikrofonom. V zapisu fotografije ni naveden kraj nastanka."
+          },
+          "rights": {
+            "it": "Gianmaria Zanotti, 23 novembre 2006. La fotografia fu scattata dopo il periodo di direzione qui raccontato. Riduzione per lo schermo e ritaglio per la condivisione.",
+            "en": "Gianmaria Zanotti, 23 November 2006. The photograph was taken after the years of her directorship described here. Resized for display and cropped for sharing.",
+            "sl": "Gianmaria Zanotti, 23. november 2006. Fotografija je nastala po obdobju, ko je vodila observatorij. Za prikaz je pomanjšana, za deljenje izrezana."
+          },
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        }
+      }
+    },
+    {
+      "id": "una-voce-a-washington",
+      "placeId": "trieste",
+      "years": "1971",
+      "title": {
+        "it": "Chi parla nel verbale di Washington?",
+        "en": "Who is speaking in the Washington hearing?",
+        "sl": "Kdo govori v washingtonskem zapisniku?"
+      },
+      "people": [
+        "abdus-salam"
+      ],
+      "sources": [
+        {
+          "title": "Twelfth Meeting with the Panel on Science and Technology · International Science Policy, p. 75",
+          "by": "U.S. House of Representatives · Committee on Science and Astronautics",
+          "date": "1971-01-26",
+          "url": "https://www.govinfo.gov/content/pkg/CHRG-92hhrg56775/pdf/CHRG-92hhrg56775.pdf#page=85",
+          "detail": {
+            "it": "A p. 75 a stampa, Thomas N. Downing apre il gruppo di lavoro sulla cooperazione internazionale nelle scienze fisiche e introduce Salam. Si riproduce la sola pagina d’apertura della commissione.",
+            "en": "On printed p. 75 Thomas N. Downing opens the working group on international cooperation in the physical sciences and introduces Salam. The facsimile shows this committee opening page.",
+            "sl": "Na tiskani str. 75 Thomas N. Downing odpre zasedanje skupine o mednarodnem sodelovanju v fizikalnih znanostih in predstavi Salama. Reprodukcija prikazuje uvodno stran odbora."
+          }
+        },
+        {
+          "title": "Statement of Prof. Abdus Salam (Pakistan), International Centre for Theoretical Physics, Trieste, Italy",
+          "by": "Abdus Salam · U.S. House of Representatives",
+          "date": "1971-01-26",
+          "url": "https://www.govinfo.gov/content/pkg/CHRG-92hhrg56775/pdf/CHRG-92hhrg56775.pdf#page=87",
+          "detail": {
+            "it": "La dichiarazione di Salam inizia a p. 77 a stampa, p. 87 del PDF. Il verbale distingue la sua relazione dall’introduzione del presidente della seduta.",
+            "en": "Salam’s statement starts on printed p. 77, PDF p. 87. The transcript distinguishes his address from the chair’s introduction.",
+            "sl": "Salamov nastop se začne na tiskani str. 77, na str. 87 v PDF-ju. Zapisnik ga ločuje od uvodnih besed predsedujočega."
+          }
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Sei anni dopo l’apertura del Centro, il suo direttore fu invitato a Washington a parlare della cooperazione scientifica. Il 26 gennaio 1971, alle 14.15, il deputato Thomas N. Downing aprì la seduta. Alla pagina 75 è lui a presentare Trieste come luogo d’incontro per fisici dell’Est e dell’Ovest. La sua descrizione esprime il punto di vista del deputato che presiedeva la seduta.",
+          "en": "Six years after the Centre opened, its director was invited to Washington to discuss scientific cooperation. On 26 January 1971 at 2:15 p.m., Representative Thomas N. Downing called the working group to order. On page 75 it is Downing who describes Trieste as a meeting place for physicists from East and West. The account gives the perspective of the American chair introducing his guest.",
+          "sl": "Šest let po odprtju centra so njegovega direktorja povabili v Washington na pogovor o znanstvenem sodelovanju. Zasedanje je 26. januarja 1971 ob 14.15 odprl kongresnik Thomas N. Downing. Na strani 75 Trst kot kraj srečevanja fizikov z Vzhoda in Zahoda predstavi prav Downing. Njegov opis kaže pogled ameriškega predsedujočega, ki je predstavljal gosta."
+        },
+        {
+          "it": "Due pagine più avanti compare l’intestazione della relazione di Salam. La numerazione stampata aiuta a ritrovare le due voci anche nel lungo PDF. Per citare la presentazione del Centro occorrono il nome di Downing e la pagina 75. Per citare le parole del fisico si parte dalla pagina 77.",
+          "en": "Two pages later a new heading introduces Salam’s own statement. Printed page numbers help locate the two voices in the long PDF. A citation for the introduction to the Centre should name Downing and page 75. Salam’s words begin on page 77.",
+          "sl": "Dve strani pozneje nov naslov uvaja Salamov nastop. Tiskane številke strani pomagajo v dolgem PDF-ju razločiti glasova. Ob navajanju predstavitve centra je treba navesti Downinga in stran 75. Salamove besede se začnejo na strani 77."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.govinfo.gov/content/pkg/CHRG-92hhrg56775/pdf/CHRG-92hhrg56775.pdf#page=85"
+        ],
+        [
+          "https://www.govinfo.gov/content/pkg/CHRG-92hhrg56775/pdf/CHRG-92hhrg56775.pdf#page=85",
+          "https://www.govinfo.gov/content/pkg/CHRG-92hhrg56775/pdf/CHRG-92hhrg56775.pdf#page=87"
+        ]
+      ],
+      "facsimile": {
+        "src": "assets/salam-audizione-1971-p75.webp",
+        "width": 984,
+        "height": 1598,
+        "title": {
+          "it": "Leggi la pagina di apertura",
+          "en": "Read the opening page",
+          "sl": "Preberite uvodno stran"
+        },
+        "alt": {
+          "it": "Pagina 75 del verbale della Camera statunitense. Sotto la data del 26 gennaio 1971 il presidente di seduta introduce Abdus Salam come direttore del Centro di Trieste.",
+          "en": "Page 75 of the US House hearing. Under the date 26 January 1971 the chair introduces Abdus Salam as director of the Trieste centre.",
+          "sl": "Stran 75 zapisnika predstavniškega doma ZDA. Pod datumom 26. januar 1971 predsedujoči predstavi Abdusa Salama kot direktorja tržaškega centra."
+        },
+        "caption": {
+          "it": "U.S. House of Representatives, Committee on Science and Astronautics, 26 gennaio 1971, p. 75. Scansione GovInfo della pagina di apertura, ridotta per la lettura su schermo.",
+          "en": "US House of Representatives, Committee on Science and Astronautics, 26 January 1971, p. 75. GovInfo scan of the opening page, resized for display.",
+          "sl": "Predstavniški dom ZDA, Committee on Science and Astronautics, 26. januar 1971, str. 75. Posnetek uvodne strani iz zbirke GovInfo, pomanjšan za ogled na zaslonu."
+        },
+        "url": "https://www.govinfo.gov/content/pkg/CHRG-92hhrg56775/pdf/CHRG-92hhrg56775.pdf#page=85",
+        "sourceLabel": {
+          "it": "Verbale originale",
+          "en": "Original hearing transcript",
+          "sl": "Izvirni zapisnik"
+        },
+        "license": "U.S. Government work · 17 U.S.C. § 105",
+        "licenseUrl": "https://www.govinfo.gov/about/policies#copyright",
+        "forPeople": [
+          "abdus-salam"
+        ],
+        "shareSrc": "assets/salam-audizione-1971-social.jpg",
+        "shareAlt": {
+          "it": "Pagina 75 del verbale della Camera statunitense. Sotto la data del 26 gennaio 1971 il presidente di seduta introduce Abdus Salam come direttore del Centro di Trieste.",
+          "en": "Page 75 of the US House hearing. Under the date 26 January 1971 the chair introduces Abdus Salam as director of the Trieste centre.",
+          "sl": "Stran 75 zapisnika predstavniškega doma ZDA. Pod datumom 26. januar 1971 predsedujoči predstavi Abdusa Salama kot direktorja tržaškega centra."
+        },
+        "catalogue": {
+          "id": "salam-washington-1971-p75",
+          "title": {
+            "it": "L’apertura dell’audizione di Washington",
+            "en": "The Washington hearing opens",
+            "sl": "Začetek zasedanja v Washingtonu"
+          },
+          "originalTitle": "Twelfth Meeting with the Panel on Science and Technology · International Science Policy, p. 75",
+          "by": "U.S. House of Representatives · Committee on Science and Astronautics",
+          "date": "1971-01-26",
+          "topic": "Atti e lettere",
+          "note": {
+            "it": "A p. 75 a stampa, Thomas N. Downing apre il gruppo di lavoro sulla cooperazione internazionale nelle scienze fisiche e introduce Salam. Si riproduce la sola pagina d’apertura della commissione.",
+            "en": "On printed p. 75 Thomas N. Downing opens the working group on international cooperation in the physical sciences and introduces Salam. The facsimile shows this committee opening page.",
+            "sl": "Na tiskani str. 75 Thomas N. Downing odpre zasedanje skupine o mednarodnem sodelovanju v fizikalnih znanostih in predstavi Salama. Reprodukcija prikazuje uvodno stran odbora."
+          },
+          "rights": {
+            "it": "Pagina d’apertura redatta dal Congresso degli Stati Uniti, di pubblico dominio negli Stati Uniti. Fonte GovInfo. La pagina e il ritaglio di condivisione provengono dal verbale della commissione.",
+            "en": "The congressional opening page is a US government work in the public domain in the United States. Source: GovInfo. The displayed page and the cropped sharing image come from the committee transcript.",
+            "sl": "Uvodna stran je delo Kongresa ZDA in je v Združenih državah v javni domeni. Vir je GovInfo. Prikazana stran in izrez za deljenje izvirata iz zapisnika odbora."
+          },
+          "license": "U.S. Government work · 17 U.S.C. § 105",
+          "licenseUrl": "https://www.govinfo.gov/about/policies#copyright"
+        }
+      }
+    }
+  ],
+  "people": [
+    {
+      "id": "paolo-budinich",
+      "title": {
+        "it": "Un fisico tra Lussino, Trieste e Miramare",
+        "en": "A physicist between Lošinj, Trieste and Miramare",
+        "sl": "Fizik med Lošinjem, Trstom in Miramarom"
+      },
+      "placeId": "trieste",
+      "paragraphs": [
+        {
+          "it": "Budinich nacque a Lussingrande nel 1916. Suo padre insegnava e si trasferì con la famiglia a Trieste. Al giornalista del Piccolo Budinich raccontò un insuccesso che nelle biografie accademiche si vede raramente. Non superò il primo esame di ammissione alla Scuola Normale di Pisa. Si iscrisse all’università e riuscì a entrare al secondo tentativo.",
+          "en": "Budinich was born in Lussingrande / Veli Lošinj in 1916. His father was a teacher and moved with the family to Trieste. In an interview with Il Piccolo, Budinich recalled an early setback. He failed his first entrance examination for the Scuola Normale in Pisa, enrolled at the university, and succeeded on his second attempt.",
+          "sl": "Budinich se je leta 1916 rodil v Velem Lošinju. Njegov oče je bil učitelj in se je z družino preselil v Trst. Novinarju časnika Il Piccolo je fizik pripovedoval tudi o neuspehu. Prvič ni opravil sprejemnega izpita za Scuolo Normale v Pisi. Vpisal se je na univerzo in v šolo mu je uspelo priti v drugem poskusu."
+        },
+        {
+          "it": "Nel 1960 incontrò Abdus Salam a Miramare. Per portare a Trieste il centro proposto dal collega pakistano, Budinich cercò l’appoggio del governo italiano. Nel 1964 Salam ne divenne direttore e Budinich vicedirettore. Più tardi Budinich fu il primo direttore della Scuola internazionale superiore di studi avanzati, la SISSA. Le due istituzioni hanno storie e archivi distinti.",
+          "en": "In 1960 he met Abdus Salam at Miramare. Budinich sought the Italian government’s backing to bring the centre proposed by his Pakistani colleague to Trieste. In 1964 Salam became director and Budinich deputy director. Later Budinich was the first director of the International School for Advanced Studies, SISSA. The two institutions have separate histories and archives.",
+          "sl": "Leta 1960 je v Miramaru spoznal Abdusa Salama. Za zamisel pakistanskega kolega o centru v Trstu je iskal podporo italijanske vlade. Salam je leta 1964 postal direktor, Budinich pa njegov namestnik. Pozneje je bil Budinich prvi direktor Mednarodne visoke šole za napredne študije, SISSA. Ustanovi imata ločeno zgodovino in arhiva."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.anvgd.it/budinich-da-lussino-allarcipelago-della-fisica-il-piccolo-26-feb/",
+          "https://osiris.df.unipi.it/~rossi/Budinich%20Paolo#page=1"
+        ],
+        [
+          "https://www.ictp.it/news/2013/11/memoriam",
+          "https://osiris.df.unipi.it/~rossi/Budinich%20Paolo#page=1"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Budinich: da Lussino all’arcipelago della fisica",
+          "by": "Il Piccolo · ANVGD",
+          "url": "https://www.anvgd.it/budinich-da-lussino-allarcipelago-della-fisica-il-piccolo-26-feb/",
+          "detail": {
+            "it": "Nell’intervista Budinich ricorda il trasferimento della famiglia a Trieste, i ritorni a Lussingrande, il primo esame per la Normale e il successivo ingresso.",
+            "en": "In this newspaper interview Budinich recalls moving to Trieste, returning to Lussingrande / Veli Lošinj, and his two attempts to get into the Scuola Normale.",
+            "sl": "V časopisnem pogovoru se Budinich spominja selitve v Trst, vračanja v Veli Lošinj in dveh poskusov sprejema na Scuolo Normale."
+          }
+        },
+        {
+          "title": "Budinich Paolo",
+          "by": "Università di Pisa",
+          "url": "https://osiris.df.unipi.it/~rossi/Budinich%20Paolo#page=1",
+          "detail": {
+            "it": "Scheda bio-bibliografica con estremi anagrafici e incarichi all’ICTP e alla SISSA.",
+            "en": "Biographical entry with dates of birth and death and positions at ICTP and SISSA.",
+            "sl": "Biografsko geslo z letnicami rojstva in smrti ter podatki o delu na ICTP in SISSA."
+          }
+        },
+        {
+          "title": "In Memoriam",
+          "by": "International Centre for Theoretical Physics",
+          "url": "https://www.ictp.it/news/2013/11/memoriam",
+          "detail": {
+            "it": "Il Centro ricostruisce il convegno di Miramare del giugno 1960, i contatti con il governo italiano e il ruolo di Budinich come vicedirettore.",
+            "en": "The Centre recounts the June 1960 Miramare symposium, contacts with the Italian government and Budinich’s work as deputy director.",
+            "sl": "Center opisuje simpozij v Miramaru junija 1960, stike z italijansko vlado in Budinichevo delo namestnika direktorja."
+          },
+          "date": "2013"
+        }
+      ],
+      "name": "Paolo Budinich",
+      "when": "1916–2013",
+      "headings": [
+        {
+          "it": "Due tentativi a Pisa",
+          "en": "Two attempts at Pisa",
+          "sl": "Dva poskusa v Pisi"
+        },
+        {
+          "it": "Dare una sede a un’idea",
+          "en": "Finding a home for an idea",
+          "sl": "Iskanje sedeža za novo središče"
+        }
+      ],
+      "intro": {
+        "it": "Da bambino trascorreva le estati a Lussingrande e usciva sulla barca di famiglia. Da fisico si adoperò perché ricercatori di paesi diversi potessero lavorare insieme a Trieste.",
+        "en": "As a child he returned to the island of Lošinj and went out in the family boat. As a physicist he helped bring researchers from different countries together in Trieste.",
+        "sl": "Kot otrok se je vračal na Lošinj in plul z družinsko barko. Kot fizik je pomagal v Trstu zbrati raziskovalce iz različnih držav."
+      },
+      "publishedOn": "2026-12-02",
+      "era": "frontiera",
+      "place": {
+        "it": "Trieste",
+        "en": "Trieste / Trst",
+        "sl": "Trst"
+      },
+      "record": {
+        "title": {
+          "it": "La casa raccontata in un’intervista",
+          "en": "A home recalled in an interview",
+          "sl": "Spomin na dom v intervjuju"
+        },
+        "body": {
+          "it": "Nell’intervista riproposta dall’ANVGD, Budinich dice che il trasferimento a Trieste avvenne quando aveva tre anni. I libri del nonno e le estati sull’isola appartengono alla memoria familiare raccolta dal giornalista. La scheda bio-bibliografica permette di verificare separatamente date e incarichi.",
+          "en": "In the interview republished by ANVGD, Budinich says he was three when the family moved to Trieste. His grandfather’s books and the summers on the island belong to the family memories recorded by the interviewer. Dates and appointments can be checked separately in the biographical entry.",
+          "sl": "V intervjuju, ki ga je ponovno objavilo združenje ANVGD, je Budinich povedal, da je bil ob selitvi v Trst star tri leta. Dedove knjige in poletja na otoku sodijo k družinskim spominom, ki jih je zapisal novinar. Letnice in službena mesta je mogoče neodvisno preveriti v biografskem geslu."
+        },
+        "sourceUrl": "https://www.anvgd.it/budinich-da-lussino-allarcipelago-della-fisica-il-piccolo-26-feb/"
+      }
+    },
+    {
+      "id": "abdus-salam",
+      "title": {
+        "it": "Venire a Trieste e tornare a lavorare in patria",
+        "en": "Coming to Trieste and returning to work at home",
+        "sl": "Priti v Trst in se vrniti na delo domov"
+      },
+      "placeId": "trieste",
+      "paragraphs": [
+        {
+          "it": "Salam aveva insegnato a Lahore e lavorava all’Imperial College di Londra. Nel 1960, mentre rappresentava il Pakistan presso l’Agenzia internazionale per l’energia atomica, propose di istituire un centro di fisica teorica. I ricercatori avrebbero potuto passare del tempo accanto ai colleghi di altri paesi e riprendere poi il lavoro nel proprio istituto.",
+          "en": "Salam had taught in Lahore and was working at Imperial College London. In 1960, while representing Pakistan at the International Atomic Energy Agency, he proposed setting up a centre for theoretical physics. Researchers would be able to spend time with colleagues from other countries and then resume work at their own institutions.",
+          "sl": "Salam je poučeval v Lahoreju in delal na londonskem Imperial College. Leta 1960 je kot predstavnik Pakistana pri Mednarodni agenciji za atomsko energijo predlagal ustanovitev centra za teoretično fiziko. Raziskovalci bi lahko del časa preživeli s kolegi iz drugih držav, nato pa se vrnili v svoje ustanove."
+        },
+        {
+          "it": "Salam diresse il Centro di Trieste dal 1964 al 1993. Nel maggio e giugno 1965 guidò il seminario sulla fisica delle alte energie e delle particelle elementari, con 129 partecipanti da 25 paesi. Il rapporto dell’Agenzia ne dà i numeri e il nome del segretario scientifico, C. Fronsdal. Anche l’organizzazione scientifica si può ricostruire da firme e incarichi.",
+          "en": "Salam directed the Trieste centre from 1964 to 1993. In May and June 1965 he led a seminar on high-energy and elementary particle physics attended by 129 people from 25 countries. The Agency’s report gives the figures and the name of the scientific secretary, C. Fronsdal. Those details identify who organised the scientific programme.",
+          "sl": "Salam je tržaški center vodil od leta 1964 do 1993. Maja in junija 1965 je vodil seminar o fiziki visokih energij in osnovnih delcev s 129 udeleženci iz 25 držav. Poročilo agencije poleg teh številk navaja tudi ime znanstvenega tajnika, C. Fronsdala. Takšni podatki omogočajo ugotoviti, kdo je oblikoval znanstveni program."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://catalogues.royalsociety.org/CalmView/Record.aspx?id=NA6457&src=CalmView.Persons",
+          "https://www.ictp.it/sites/default/files/attachments/AbdusSalamBooklet-eng.pdf#page=6",
+          "https://www.imperial.ac.uk/media/imperial-college/administration-and-support-services/equality/public/history-group/Appendix-3----Abdus-Salam-Biographical-Information.pdf#page=7"
+        ],
+        [
+          "https://catalogues.royalsociety.org/CalmView/Record.aspx?id=NA6457&src=CalmView.Persons",
+          "https://www.iaea.org/sites/default/files/gc/gc09-299_en.pdf#page=41"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Salam, Abdus (1926–1996)",
+          "by": "The Royal Society · NA6457",
+          "url": "https://catalogues.royalsociety.org/CalmView/Record.aspx?id=NA6457&src=CalmView.Persons",
+          "detail": {
+            "it": "Il catalogo registra gli incarichi a Lahore, Cambridge, Londra e Trieste e indica dove si conservano le carte del fisico.",
+            "en": "The catalogue lists appointments in Lahore, Cambridge, London and Trieste and identifies the repository of the physicist’s papers.",
+            "sl": "Katalog navaja zaposlitve v Lahoreju, Cambridgeu, Londonu in Trstu ter hrambo fizikove zapuščine."
+          }
+        },
+        {
+          "title": "Abdus Salam",
+          "by": "International Centre for Theoretical Physics",
+          "url": "https://www.ictp.it/sites/default/files/attachments/AbdusSalamBooklet-eng.pdf#page=6",
+          "detail": {
+            "it": "La cronologia del Centro ricostruisce i quattro anni di trattative e l’obiettivo di mantenere in contatto con la ricerca internazionale chi lavorava nei paesi in via di sviluppo.",
+            "en": "The Centre’s chronology traces four years of negotiations and the aim of keeping researchers based in developing countries in contact with international science.",
+            "sl": "Kronologija centra opisuje štiriletna pogajanja in prizadevanja, da bi raziskovalci v državah v razvoju ohranili stik z mednarodno znanostjo."
+          }
+        },
+        {
+          "title": "Muhammad Abdus Salam, K.B.E., 29 January 1926–21 November 1996",
+          "by": "Biographical Memoirs of Fellows of the Royal Society · Imperial College London",
+          "url": "https://www.imperial.ac.uk/media/imperial-college/administration-and-support-services/equality/public/history-group/Appendix-3----Abdus-Salam-Biographical-Information.pdf#page=7",
+          "detail": {
+            "it": "Il profilo descrive le visite di ricerca a Trieste e la possibilità di continuare a lavorare nel paese d’origine.",
+            "en": "The memoir describes research visits to Trieste and the possibility of continuing to work in one’s home country.",
+            "sl": "Zapis opisuje raziskovalne obiske v Trstu in možnost, da so raziskovalci še naprej delali v domači državi."
+          }
+        },
+        {
+          "title": "Annual Report of the Board of Governors to the General Conference, 1 July 1964–30 June 1965",
+          "by": "International Atomic Energy Agency · GC(IX)/299",
+          "url": "https://www.iaea.org/sites/default/files/gc/gc09-299_en.pdf#page=41",
+          "detail": {
+            "it": "Pagina 35 a stampa, pagina 41 del PDF, paragrafi 150–153. Vi compaiono le date di apertura, i direttori dei seminari, le presenze e le borse per l’anno accademico 1964–65.",
+            "en": "Printed p. 35, PDF p. 41, paragraphs 150–153. The report gives the starting date, seminar directors, attendance figures and fellowships for the 1964–65 academic year.",
+            "sl": "Tiskana str. 35, v PDF-ju str. 41, odstavki 150–153. Poročilo navaja začetek delovanja, vodje seminarjev, število udeležencev in štipendije za študijsko leto 1964–65."
+          },
+          "date": "1965"
+        },
+        {
+          "title": "1924–2024. Un secolo di storia dell’Università degli Studi di Trieste",
+          "by": "Università degli Studi di Trieste · EUT",
+          "url": "https://www.openstarts.units.it/server/api/core/bitstreams/f4e462a9-02f6-4bc2-a13b-0879aefdf848/content#page=150",
+          "detail": {
+            "it": "Fotografia n. 6, Foto de Rota, Fototeca dei Civici Musei di Storia ed Arte, inv. RO011397_003. La didascalia data la cerimonia al 18 giugno 1964 e identifica la prima sede in piazza Oberdan 6. Le fotografie sono consultabili nel catalogo.",
+            "en": "Photograph 6, Foto de Rota, municipal photo library, inv. RO011397_003. Its caption dates the ceremony to 18 June 1964 and identifies the first premises at 6 Piazza Oberdan. The photographs can be viewed in the catalogue.",
+            "sl": "Fotografija št. 6, Foto de Rota, fototeka tržaških mestnih muzejev, inv. RO011397_003. Podnapis slovesnost datira na 18. junij 1964 in prvi sedež umešča na Oberdanov trg 6. Fotografije so na ogled v katalogu."
+          }
+        },
+        {
+          "title": "Abdus Salam: Mnogi študenti so zaradi birokracije za zmeraj izgubljeni za znanost",
+          "by": "Delo · Sobotna priloga",
+          "url": "https://www.dlib.si/stream/URN%3ANBN%3ASI%3ADOC-GZF01MFC/9ae492bf-da39-4050-bfd7-115f78b6e83e/PDF#page=9",
+          "date": "1980-05-31",
+          "detail": {
+            "it": "Articolo a p. 25 della Sobotna priloga del 31 maggio 1980, nella pagina “Obisk Nobelovega nagrajenca”. Il testo indicizzato non mostra una firma leggibile, quindi la fonte è attribuita alla testata, senza assegnarla a un autore. L’articolo menziona il Centro di Trieste; non documenta le date o i numeri del 1964–65.",
+            "en": "Article on p. 25 of the 31 May 1980 Sobotna priloga, under “Obisk Nobelovega nagrajenca”. The indexed text does not show a readable byline, so it is attributed to the newspaper rather than to an individual. It mentions the Trieste Centre; it does not document the 1964–65 dates or figures.",
+            "sl": "Prispevek na str. 25 sobotne priloge z dne 31. maja 1980, na strani z naslovom »Obisk Nobelovega nagrajenca«. V indeksiranem besedilu podpis ni razviden, zato je vir naveden pod časopisom, brez osebnega avtorstva. Prispevek omenja tržaški center, ne potrjuje pa datumov ali številk iz let 1964–65."
+          }
+        }
+      ],
+      "name": "Abdus Salam",
+      "when": "1960–1993",
+      "headings": [
+        {
+          "it": "Da Lahore a un progetto internazionale",
+          "en": "From Lahore to an international project",
+          "sl": "Od Lahoreja do mednarodnega projekta"
+        },
+        {
+          "it": "Dirigere il Centro",
+          "en": "Directing the Centre",
+          "sl": "Na čelu centra"
+        }
+      ],
+      "intro": {
+        "it": "Il fisico pakistano pensava ai colleghi che, rientrati in patria, rischiavano di perdere i contatti con la ricerca internazionale. Per loro immaginò un centro che potessero visitare più volte.",
+        "en": "The Pakistani physicist was concerned about colleagues who risked losing touch with international research when they returned home. He envisaged a centre they could visit repeatedly.",
+        "sl": "Pakistanski fizik je mislil na kolege, ki so po vrnitvi domov težko ohranjali stike z raziskavami po svetu. Zamislil si je center, ki bi ga lahko večkrat obiskali."
+      },
+      "publishedOn": "2026-12-02",
+      "era": "frontiera",
+      "place": {
+        "it": "Trieste",
+        "en": "Trieste / Trst",
+        "sl": "Trst"
+      },
+      "record": {
+        "title": {
+          "it": "Una fotografia di giugno",
+          "en": "A photograph from June",
+          "sl": "Junijska fotografija"
+        },
+        "body": {
+          "it": "La didascalia della fotografia RO011397_003 identifica l’inaugurazione ufficiale dell’ICTP il 18 giugno 1964, con Salam nell’Aula magna dell’Università. Attribuisce lo scatto allo studio de Rota e registra la Fototeca CMSA come depositaria; la proprietà è della Fondazione CRTrieste.",
+          "en": "The caption for photograph RO011397_003 identifies ICTP’s official opening on 18 June 1964, with Salam in the University Great Hall. It credits the de Rota studio and lists the CMSA Photo Library as depositary; the owner is Fondazione CRTrieste.",
+          "sl": "Podnapis fotografije RO011397_003 navaja uradno odprtje ICTP 18. junija 1964, ko je Salam govoril v veliki dvorani univerze. Za posnetek je naveden atelje de Rota, za hrambo fototeka CMSA; lastnica je Fundacija CRTrieste."
+        },
+        "sourceUrl": "https://www.openstarts.units.it/server/api/core/bitstreams/f4e462a9-02f6-4bc2-a13b-0879aefdf848/content#page=150"
+      }
+    },
+    {
+      "id": "margherita-hack",
+      "title": {
+        "it": "Un osservatorio sul Carso",
+        "en": "An observatory on the Karst",
+        "sl": "Observatorij na Krasu"
+      },
+      "placeId": "trieste",
+      "paragraphs": [
+        {
+          "it": "Hack assunse la direzione dell’Osservatorio nel 1964 e la mantenne fino al 1987. Nel 1965 acquistò per l’istituto tre ettari a Basovizza dalla Regione Friuli Venezia Giulia. Oltre alle condizioni del cielo contavano i limiti all’uso dei terreni vicini alla frontiera jugoslava. Un anno dopo i primi padiglioni accolsero il Cassegrain da 30 centimetri e il riflettore newtoniano Zeiss da 50.",
+          "en": "Hack took charge of the Observatory in 1964 and remained director until 1987. In 1965 she acquired three hectares at Basovizza / Bazovica for the institute from the Friuli Venezia Giulia regional administration. The choice depended both on observing conditions and on restrictions on land near the Yugoslav border. A year later the first pavilions housed a 30-centimetre Cassegrain and a 50-centimetre Zeiss Newtonian reflector.",
+          "sl": "Hack je observatorij prevzela leta 1964 in ga vodila do leta 1987. Leta 1965 je za ustanovo od dežele Furlanije - Julijske krajine kupila tri hektarje zemljišča v Bazovici. Pri izbiri so poleg pogojev za opazovanje neba upoštevali omejitve za zemljišča ob jugoslovanski meji. Leto pozneje so v prvih paviljonih namestili 30-centimetrski teleskop Cassegrain in 50-centimetrski Newtonov reflektor Zeiss."
+        },
+        {
+          "it": "Una fotografia custodita nell’archivio dell’Osservatorio, scattata verso la fine degli anni Sessanta, ritrae Hack pronta a ricevere la palla durante una partita di pallavolo a Basovizza. Si conserva nella serie 13, dedicata ai ritratti di persone. Nello stesso articolo di EduINAF, un’altra immagine la mostra alla nuova sistemazione del riflettore Zeiss nel 1966–67. Le due didascalie aiutano a distinguere la vita quotidiana della stazione dalla storia di uno strumento.",
+          "en": "An Observatory archive photograph, taken towards the end of the 1960s, shows Hack ready to receive the ball during a volleyball game at Basovizza / Bazovica. It is held in series 13, portraits of people. In the same EduINAF article another photograph shows her at the newly installed Zeiss reflector in 1966–67. The two captions document everyday life at the station and the history of one of its instruments.",
+          "sl": "Fotografija iz arhiva observatorija, posneta proti koncu šestdesetih let, prikazuje Hack, ki med odbojkarsko tekmo v Bazovici čaka na žogo. Hranijo jo v seriji 13, posvečeni portretom. Na drugi fotografiji v istem članku EduINAF je ob na novo nameščenem reflektorju Zeiss v letih 1966–67. Podnapisa osvetljujeta vsakdanje življenje na postaji in zgodovino enega od instrumentov."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.oats.inaf.it/index.php/it/stazione-osservativa-di-basovizza",
+          "https://www.beniculturali.inaf.it/archivi/INAF/files/archivi/Trieste/INAF_TS_Introduzione%20inventario%20Archivio.pdf#page=7",
+          "https://edu.inaf.it/approfondimenti/personaggi/margherita-hack-non-solo-astronomia/"
+        ],
+        [
+          "https://edu.inaf.it/approfondimenti/personaggi/margherita-hack-non-solo-astronomia/"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Stazione osservativa di Basovizza",
+          "by": "INAF · Osservatorio Astronomico di Trieste",
+          "url": "https://www.oats.inaf.it/index.php/it/stazione-osservativa-di-basovizza",
+          "detail": {
+            "it": "Storia della stazione. Distingue l’acquisto del terreno nel 1965 dai primi padiglioni del 1966 e identifica i telescopi installati.",
+            "en": "Station history. It distinguishes the 1965 land purchase from the first buildings in 1966 and identifies the telescopes installed.",
+            "sl": "Zgodovina postaje ločeno navaja nakup zemljišča leta 1965, gradnjo prvih paviljonov leta 1966 in teleskope, ki so jih vanje namestili."
+          }
+        },
+        {
+          "title": "Archivio storico dell’Osservatorio astronomico di Trieste · Direttori",
+          "by": "INAF · Osservatorio Astronomico di Trieste",
+          "url": "https://www.beniculturali.inaf.it/archivi/INAF/files/archivi/Trieste/INAF_TS_Introduzione%20inventario%20Archivio.pdf#page=7",
+          "detail": {
+            "it": "L’elenco dei direttori indica il mandato di Margherita Hack dal 1964 al 1987.",
+            "en": "The list of directors gives Margherita Hack’s term as 1964 to 1987.",
+            "sl": "Seznam direktorjev navaja, da je Margherita Hack vodila observatorij od leta 1964 do leta 1987."
+          }
+        },
+        {
+          "title": "Margherita Hack: non solo astronomia",
+          "by": "EduINAF · INAF",
+          "url": "https://edu.inaf.it/approfondimenti/personaggi/margherita-hack-non-solo-astronomia/",
+          "detail": {
+            "it": "Le didascalie identificano la partita di pallavolo nella serie fotografica 13 e la nuova sistemazione del riflettore Zeiss nel 1966–67. Il testo ricorda i vincoli militari sul terreno vicino alla frontiera.",
+            "en": "The captions identify the volleyball game in photographic series 13 and the installation of the Zeiss reflector in 1966–67. The account recalls military restrictions on land near the border.",
+            "sl": "Podnapisi uvrščajo fotografijo odbojke v fotografsko serijo 13 in novo namestitev teleskopa Zeiss v leti 1966–67. Besedilo omenja vojaške omejitve na zemljišču blizu meje."
+          }
+        },
+        {
+          "title": "Archivio storico dell’Osservatorio astronomico di Trieste · Introduzione all’inventario",
+          "by": "INAF · Osservatorio Astronomico di Trieste",
+          "url": "https://www.beniculturali.inaf.it/archivi/INAF/files/archivi/Trieste/INAF_TS_Introduzione%20inventario%20Archivio.pdf#page=14",
+          "detail": {
+            "it": "Fondo fotografico, sezione scientifica, serie 18A. La pagina 14 del PDF descrive la scatola 2, la scritta di restituzione ad Asiago e la lettera inviata a Hack il 10 dicembre 1966.",
+            "en": "Photographic collection, scientific section, series 18A. PDF p. 14 describes box 2, the instruction to return it to Asiago and the letter sent to Hack on 10 December 1966.",
+            "sl": "Fotografski fond, znanstveni oddelek, serija 18A. Na strani 14 PDF-ja so opisani škatla 2, napis o vrnitvi v Asiago in pismo, poslano 10. decembra 1966 Margheriti Hack."
+          }
+        }
+      ],
+      "name": "Margherita Hack",
+      "when": "1964–1987",
+      "headings": [
+        {
+          "it": "Scegliere il terreno",
+          "en": "Choosing the site",
+          "sl": "Izbira zemljišča"
+        },
+        {
+          "it": "Il lavoro e il tempo libero",
+          "en": "Work and time off",
+          "sl": "Delo in prosti čas"
+        }
+      ],
+      "intro": {
+        "it": "A Trieste volle portare i telescopi fuori dalle luci della città. Una scatola di lastre e una fotografia di una partita di pallavolo permettono di entrare nella vita della stazione di Basovizza.",
+        "en": "In Trieste she wanted to move telescopes away from the city lights. A box of glass plates and a photograph of a volleyball game offer a glimpse of life at the Basovizza / Bazovica station.",
+        "sl": "V Trstu je hotela teleskope premakniti proč od mestnih luči. Škatla steklenih plošč in fotografija odbojkarske tekme ponujata vpogled v življenje na bazovski postaji."
+      },
+      "publishedOn": "2026-12-02",
+      "era": "frontiera",
+      "place": {
+        "it": "Trieste",
+        "en": "Trieste / Trst",
+        "sl": "Trst"
+      },
+      "record": {
+        "title": {
+          "it": "La lettera nella scatola 2",
+          "en": "The letter in box 2",
+          "sl": "Pismo v škatli 2"
+        },
+        "body": {
+          "it": "L’inventario riporta una lettera di Ruggero Stagni a Hack, scritta ad Asiago il 10 dicembre 1966. Fu conservata assieme alle lastre sulle quali si registravano gli spettri. Sulla scatola era indicato il laboratorio a cui restituirle. L’inventario descrive il contenuto della lettera, consultabile in archivio.",
+          "en": "The inventory describes a letter from Ruggero Stagni to Hack written in Asiago on 10 December 1966. It was kept with the glass plates used to record spectra. The box bore an instruction identifying where they were to be returned. The inventory describes the contents of the letter held in the archive.",
+          "sl": "V inventarju je opisano pismo Ruggera Stagnija, ki ga je 10. decembra 1966 iz Asiaga poslal Margheriti Hack. Hranili so ga skupaj s steklenimi ploščami za zapis spektrov. Na škatli je bilo navedeno, kam jih je treba vrniti. Inventar povzema vsebino pisma, ki ga hrani arhiv."
+        },
+        "sourceUrl": "https://www.beniculturali.inaf.it/archivi/INAF/files/archivi/Trieste/INAF_TS_Introduzione%20inventario%20Archivio.pdf#page=14"
+      },
+      "useStudyImage": true,
+      "otherPlaceIds": [
+        "basovizza"
+      ]
+    }
+  ]
+}

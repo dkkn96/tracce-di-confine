@@ -89,6 +89,7 @@ people["lojze-bratuz"] = {
     title:"Ena lučka, copertina della partitura del 1931",
     quote:"BOŽIČNA PESEM · za 2-gl. ženski zbor · z orglami",
     quoteLang:"sl",
+    translation:"CANTO NATALIZIO · per coro femminile a due voci · con organo",
     quoteCredit:"Lojze Bratuž, Ena lučka, Gorica, 1931; copertina riprodotta in Mladika, n. 1 (2024), p. 59.",
     body:"La copertina presenta l’opera come una canzone natalizia per coro femminile a due voci e organo e reca il nome del compositore. È un indizio concreto del repertorio che Bratuž pubblicava negli anni in cui la sua attività musicale era sottoposta a pressioni. La rivista mostra la copertina e un altro frammento di spartito; non rende disponibile un’edizione integrale della raccolta.",
     refs:["bratuz-križnar-2024","bratuz-nls"]

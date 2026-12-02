@@ -397,7 +397,296 @@
           }
         }
       ],
-      "people": []
+      "people": [],
+      "extraRoutes": [
+        {
+          "href": "studi/persecuzioni/index.html#maurizio-e-armida-halpern",
+          "title": {
+            "it": "Le carte di Maurizio e Armida Halpern",
+            "en": "The records of Maurizio and Armida Halpern",
+            "sl": "Dokumenti o Mauriziu in Armidi Halpern"
+          }
+        }
+      ]
+    },
+    {
+      "id": "maurizio-e-armida-halpern",
+      "placeId": "fiume",
+      "years": "1901–1945",
+      "title": {
+        "it": "Maurizio e Armida Halpern, una famiglia nelle carte di Fiume",
+        "en": "Maurizio and Armida Halpern, a family in the records of Rijeka / Fiume",
+        "sl": "Maurizio in Armida Halpern, družina v reških dokumentih"
+      },
+      "people": [
+        "maurizio-halpern",
+        "armida-aurelia-halpern"
+      ],
+      "paragraphs": [
+        {
+          "it": "In via Fratelli Branchetta 2 il repertorio delle famiglie ebraiche di Fiume colloca Maurizio Halpern. Era arrivato in città nel 1901. Il repertorio gli attribuisce una ditta di acque gassose in cui lavorava il figlio Massimiliano. Un altro figlio, Alfredo Arpad, faceva il falegname. Per la più giovane, Armida Aurelia, la scheda registra un domicilio distinto, in via G. Carducci 12. Il CDEC ne identifica i genitori in Maurizio e Malvina Lipschitz.",
+          "en": "The directory of Jewish families in Rijeka / Fiume places Maurizio Halpern at 2 Via Fratelli Branchetta. He had arrived in the city in 1901. The directory describes him as the owner of a carbonated-water business where his son Massimiliano worked. Another son, Alfredo Arpad, was a carpenter. It lists a separate home address for his youngest child, Armida Aurelia, at 12 Via G. Carducci. CDEC identifies her parents as Maurizio and Malvina Lipschitz.",
+          "sl": "Popis reških judovskih družin navaja za Maurizia Halperna naslov Via Fratelli Branchetta 2. Na Reko je prišel leta 1901. Po podatkih popisa je imel podjetje za proizvodnjo gazirane vode, v katerem je delal sin Massimiliano. Drugi sin Alfredo Arpad je bil mizar. Za najmlajšo hčer Armido Aurelijo je naveden drug domači naslov, Via G. Carducci 12. CDEC kot njena starša navaja Maurizia in Malvino Lipschitz."
+        },
+        {
+          "it": "Le schede individuali del CDEC registrano per padre e figlia l’arresto a Fiume il 20 marzo 1944 e la detenzione nel carcere di Trieste. Il convoglio 25T li portò ad Auschwitz, con partenza il 29 marzo e arrivo il 4 aprile. Il CDEC data al giorno dell’arrivo la morte di Maurizio. Per Armida registra che non sopravvisse e indica come ignoti il luogo e la data della morte.",
+          "en": "The individual CDEC records give both father and daughter’s arrest in Rijeka / Fiume on 20 March 1944 and their detention in Trieste prison. Convoy 25T took them to Auschwitz, leaving on 29 March and arriving on 4 April. CDEC dates Maurizio’s death to the day of arrival. It records that Armida did not survive and gives the place and date of her death as unknown.",
+          "sl": "Osebna zapisa CDEC navajata, da so očeta in hčer 20. marca 1944 aretirali na Reki in ju zaprli v tržaškem zaporu. Transport 25T je odpeljal 29. marca in 4. aprila prispel v Auschwitz. CDEC navaja dan prihoda kot očetov datum smrti. Za Armido navaja, da ni preživela, kraj in datum njene smrti pa ostajata neznana."
+        },
+        {
+          "it": "L’Archivio della Repubblica di Slovenia riproduce una lista postbellica senza data, conservata nel fondo SI AS 220, unità tecnica 20. Il titolo dice che raccoglie persone segnalate come deportate entro il 31 luglio 1945. Nella pagina 48 compaiono Maurizio, indicato come 68enne arrestato il 18 marzo, e Armida, indicata come 27enne. È una registrazione retrospettiva di nomi e informazioni ricevute, non un verbale d’arresto individuale.",
+          "en": "The Archives of the Republic of Slovenia reproduce an undated postwar list held in collection SI AS 220, technical unit 20. Its title says it records people reported deported by 31 July 1945. Page 48 lists Maurizio as 68 and arrested on 18 March, and Armida as 27. This is a retrospective list of names and reported information, not an individual arrest record.",
+          "sl": "Arhiv Republike Slovenije objavlja reprodukcijo nedatiranega povojnega seznama iz fonda SI AS 220, tehnična enota 20. Naslov pravi, da seznam zajema osebe, za katere so poročali, da so bile deportirane do 31. julija 1945. Na strani 48 je Maurizio naveden kot 68-letnik, aretiran 18. marca, Armida pa kot 27-letnica. Gre za povojni seznam imen in prejetih podatkov, ne za zapisnik o posamezni aretaciji."
+        },
+        {
+          "it": "Le date non coincidono: CDEC e il progetto fiumano indicano per Maurizio l’arresto il 20 marzo 1944; la lista slovena il 18 marzo. CDEC e il progetto fiumano danno il 1º aprile 1877 come nascita, mentre il repertorio del 2002 stampa il 4 aprile 1875 e annota anche il 1º aprile 1877. La lista postbellica indica Maurizio come 68enne, ma non specifica a quale data si riferisca l’età; il dato non basta a risolvere la discordanza.",
+          "en": "The dates do not match: CDEC and the Fiume project give 20 March 1944 for Maurizio’s arrest, while the Slovenian list gives 18 March. CDEC and the Fiume project report his birth as 1 April 1877, while the 2002 directory prints 4 April 1875 and also notes 1 April 1877. The postwar list gives Maurizio’s age as 68 but does not state the date to which that age refers; it cannot resolve the discrepancy.",
+          "sl": "Datumi se ne ujemajo: CDEC in reški projekt za Maurizijevo aretacijo navajata 20. marec 1944, slovenski seznam pa 18. marec. CDEC in reški projekt navajata rojstvo 1. aprila 1877, medtem ko imenik iz leta 2002 kot glavni datum navaja 4. april 1875 in v opombi tudi 1. april 1877. Povojni seznam Mauriziju pripisuje 68 let, vendar ne določa, na kateri datum se starost nanaša; zato ne razreši neskladja."
+        },
+        {
+          "it": "L’indice di Anna Pizzuti sul Fondo Questura registra per Maurizio un fascicolo con «informazioni generiche» e per entrambi riferimenti ad altre liste. L’inventario ufficiale croato identifica il fondo come Riječka kvestura, HR-DARI-53 (1924–1945), e descrive anche l’Ufficio per gli stranieri; non fornisce però qui una segnatura personale per i Halpern. L’indice online è una trascrizione, non la scansione del loro fascicolo.",
+          "en": "Anna Pizzuti’s index to the Questura collection records a file with “general information” for Maurizio and references to other lists for both family members. The official Croatian inventory identifies the collection as Riječka kvestura, HR-DARI-53 (1924–1945), and describes its Office for Foreigners, but it does not give a personal file reference for the Halperns here. The online index is a transcription, not a scan of their file.",
+          "sl": "Kazalo Anne Pizzuti za fond Questure pri Mauriziu navaja spis s »splošnimi informacijami«, pri obeh družinskih članih pa sklice na druge sezname. Uradni hrvaški inventar fond označuje kot Riječka kvestura, HR-DARI-53 (1924–1945), in opisuje tudi Urad za tujce, vendar za Halpernova tu ne navaja osebne signature. Spletno kazalo je prepis, ne sken njunega spisa."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://spotlight.anumuseum.org.il/fiume/?page_id=486",
+          "https://digital-library.cdec.it/cdec-opac/person/detail/person-4215/halpern-maurizio-1",
+          "https://digital-library.cdec.it/cdec-opac/person/detail/person-4214/halpern-armida-aurelia-1"
+        ],
+        [
+          "https://spotlight.anumuseum.org.il/fiume/?page_id=486",
+          "https://digital-library.cdec.it/cdec-opac/person/detail/person-4215/halpern-maurizio-1",
+          "https://dgagaeta.cultura.gov.it/public/uploads/documents/Sussidi/Sussidi_12.pdf#page=425",
+          "https://digital-library.cdec.it/cdec-opac/person/detail/person-4214/halpern-armida-aurelia-1"
+        ],
+        [
+          "https://www.gov.si/assets/organi-v-sestavi/Arhiv-RS/Novice-in-dogodki/Publikacije/Arhiv-RS_Judje_katalog.pdf#page=48"
+        ],
+        [
+          "https://digital-library.cdec.it/cdec-opac/person/detail/person-4215/halpern-maurizio-1",
+          "https://spotlight.anumuseum.org.il/fiume/?page_id=486",
+          "https://dgagaeta.cultura.gov.it/public/uploads/documents/Sussidi/Sussidi_12.pdf#page=425",
+          "https://www.gov.si/assets/organi-v-sestavi/Arhiv-RS/Novice-in-dogodki/Publikacije/Arhiv-RS_Judje_katalog.pdf#page=48",
+          "https://digital-library.cdec.it/cdec-opac/person/detail/person-4214/halpern-armida-aurelia-1"
+        ],
+        [
+          "https://www.annapizzuti.it/public/dbfiume.pdf#page=92",
+          "https://www.annapizzuti.it/fiume/dbfiume.php",
+          "https://riarhiv.hr/fondovi.html"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Judje v 20. stoletju v gradivu Arhiva Republike Slovenije, p. 48",
+          "url": "https://www.gov.si/assets/organi-v-sestavi/Arhiv-RS/Novice-in-dogodki/Publikacije/Arhiv-RS_Judje_katalog.pdf#page=48",
+          "by": {
+            "it": "Archivio della Repubblica di Slovenia",
+            "en": "Archives of the Republic of Slovenia",
+            "sl": "Arhiv Republike Slovenije"
+          },
+          "date": {
+            "it": "Elenco del dopoguerra, senza data · catalogo 2019",
+            "en": "Undated postwar list · catalogue 2019",
+            "sl": "Nedatiran povojni seznam · katalog 2019"
+          },
+          "detail": {
+            "it": "La scheda archivistica identifica l’originale come lista delle persone segnalate come deportate entro il 31 luglio 1945: fondo SI AS 220, Commissione per l’accertamento dei crimini degli occupanti e dei loro collaboratori presso il Presidium del Consiglio sloveno di liberazione nazionale, unità tecnica 20. La pagina riprodotta include una trascrizione.",
+            "en": "The archival caption identifies the original as a list of people reported deported by 31 July 1945: collection SI AS 220, Commission for the Investigation of Crimes by the Occupiers and Their Collaborators, Presidency of the Slovenian National Liberation Council, technical unit 20. The reproduced page includes a transcription.",
+            "sl": "Arhivski opis izvirnik označuje kot seznam oseb, za katere so poročali, da so bile deportirane do 31. julija 1945: fond SI AS 220, Komisija za ugotavljanje zločinov okupatorjev in njihovih pomagačev pri Predsedstvu Slovenskega narodnoosvobodilnega sveta, tehnična enota 20. Reproducirana stran vključuje prepis."
+          }
+        },
+        {
+          "title": "Halpern, Maurizio",
+          "url": "https://digital-library.cdec.it/cdec-opac/person/detail/person-4215/halpern-maurizio-1",
+          "by": {
+            "it": "Fondazione Centro di Documentazione Ebraica Contemporanea (CDEC)",
+            "en": "Foundation Center for Contemporary Jewish Documentation (CDEC)",
+            "sl": "Fundacija Center za sodobno judovsko dokumentacijo (CDEC)"
+          },
+          "date": {
+            "it": "Scheda online consultata il 2 dicembre 2026",
+            "en": "Online entry consulted on 2 December 2026",
+            "sl": "Spletni zapis pregledan 2. decembra 2026"
+          },
+          "detail": {
+            "it": "Collega Maurizio ad Armida Aurelia come padre e figlia e cita come fonte Liliana Picciotto, Il libro della memoria, edizione 2002, pp. 77–80. Non mostra la riproduzione di una scheda individuale.",
+            "en": "Identifies Maurizio and Armida Aurelia as father and daughter and cites Liliana Picciotto’s Il libro della memoria, 2002 edition, pp. 77–80. It does not display a scan of an individual record.",
+            "sl": "Maurizia in Armido Aurelio navaja kot očeta in hčer ter kot vir citira knjigo Liliane Picciotto Il libro della memoria, izdajo iz leta 2002, str. 77–80. Zapis ne prikazuje skena osebnega dokumenta."
+          }
+        },
+        {
+          "title": "Ebrei a Fiume e Abbazia, scheda «Halpern»",
+          "url": "https://spotlight.anumuseum.org.il/fiume/?page_id=486",
+          "by": {
+            "it": "Progetto «Ebrei a Fiume e Abbazia»; pagina ospitata sul dominio ANU Museum of the Jewish People",
+            "en": "“Jews in Fiume and Abbazia” project; page hosted on the ANU Museum of the Jewish People domain",
+            "sl": "Projekt »Judje na Reki in v Opatiji«; stran gostuje na domeni muzeja ANU Museum of the Jewish People"
+          },
+          "date": {
+            "it": "Pagina online senza data editoriale indicata; consultata il 2 dicembre 2026",
+            "en": "Undated online page; consulted on 2 December 2026",
+            "sl": "Nedatirana spletna stran; pregledana 2. decembra 2026"
+          },
+          "detail": {
+            "it": "La scheda familiare riporta nascita, residenza, lavoro, cittadinanza, relazioni familiari e deportazione. La pagina consultata non espone una nota bibliografica o una scansione dei documenti sottostanti.",
+            "en": "The family entry gives birth, residence, occupation, citizenship, family relationships and deportation details. The page consulted does not show a bibliography or scans of the underlying documents.",
+            "sl": "Družinski zapis navaja rojstvo, prebivališče, poklic, državljanstvo, družinske vezi in podatke o deportaciji. Pregledana stran ne vsebuje bibliografskih opomb ali skenov uporabljenih dokumentov."
+          }
+        },
+        {
+          "title": "Le vittime di nazionalità italiana a Fiume e dintorni (1939–1947)",
+          "url": "https://dgagaeta.cultura.gov.it/public/uploads/documents/Sussidi/Sussidi_12.pdf#page=425",
+          "by": {
+            "it": "Amleto Ballarini e Mihael Sobolevski, a cura di; Direzione generale per gli Archivi",
+            "en": "Edited by Amleto Ballarini and Mihael Sobolevski; Directorate-General for Archives",
+            "sl": "Uredila Amleto Ballarini in Mihael Sobolevski; Generalni direktorat za arhive"
+          },
+          "date": {
+            "it": "Roma–Zagabria, 2002",
+            "en": "Rome–Zagreb, 2002",
+            "sl": "Rim–Zagreb, 2002"
+          },
+          "detail": {
+            "it": "La voce «Aurelia o Armida» riporta nascita a Fiume nel 1917 e specifica che giorno e mese della data di morte del 31 dicembre 1944 sono presunti.",
+            "en": "The entry “Aurelia or Armida” gives a 1917 birth in Fiume and states that the day and month in the listed death date, 31 December 1944, are presumed.",
+            "sl": "Zapis »Aurelia ali Armida« navaja rojstvo na Reki leta 1917 in opozarja, da sta dan in mesec navedene smrti 31. decembra 1944 predpostavljena."
+          }
+        },
+        {
+          "title": "Fondo Questura dell’Archivio di Stato di Fiume, elenco completo, p. 92",
+          "url": "https://www.annapizzuti.it/public/dbfiume.pdf#page=92",
+          "by": {
+            "it": "Anna Pizzuti",
+            "en": "Anna Pizzuti",
+            "sl": "Anna Pizzuti"
+          },
+          "date": {
+            "it": "Elenco online datato 15 novembre 2022; p. 92",
+            "en": "Online list dated 15 November 2022; p. 92",
+            "sl": "Spletni seznam z dne 15. novembra 2022; str. 92"
+          },
+          "detail": {
+            "it": "La tabella indica per Maurizio un fascicolo con informazioni generiche e per lui e Armida riferimenti ad altri elenchi. È una trascrizione di dati archivistici, non la scansione dei fascicoli personali.",
+            "en": "The table describes Maurizio’s file as containing general information and gives references to other lists for him and Armida. It is a transcription of archival data, not a scan of the personal files.",
+            "sl": "Tabela Maurizijev spis označuje kot spis s splošnimi informacijami; pri njem in Armidi navaja sklice na druge sezname. Gre za prepis arhivskih podatkov, ne za sken osebnih spisov."
+          }
+        },
+        {
+          "title": "Database dei fascicoli del Fondo Questura di Fiume: metodo e sigle delle fonti",
+          "url": "https://www.annapizzuti.it/fiume/dbfiume.php",
+          "by": {
+            "it": "Anna Pizzuti",
+            "en": "Anna Pizzuti",
+            "sl": "Anna Pizzuti"
+          },
+          "date": {
+            "it": "Pagina di metodo consultata il 2 dicembre 2026",
+            "en": "Method page consulted on 2 December 2026",
+            "sl": "Metodološka stran pregledana 2. decembra 2026"
+          },
+          "detail": {
+            "it": "La pagina spiega le sigle della tabella: tra le fonti archivistiche compaiono il fondo DARI HR-DARI-53, l’Archivio centrale dello Stato e gli elenchi del CDEC; distingue inoltre l’indice online dai fascicoli originali.",
+            "en": "The page explains the table’s source codes, including the DARI collection HR-DARI-53, the Central State Archive and CDEC lists; it also distinguishes the online index from the original files.",
+            "sl": "Stran pojasnjuje kratice virov v tabeli, med njimi fond DARI HR-DARI-53, Osrednji državni arhiv in sezname CDEC; obenem ločuje spletno kazalo od izvirnih spisov."
+          }
+        },
+        {
+          "title": "Riječka kvestura, HR-DARI-53",
+          "url": "https://riarhiv.hr/fondovi.html",
+          "by": {
+            "it": "Državni arhiv u Rijeci (Archivio di Stato di Fiume)",
+            "en": "Državni arhiv u Rijeci (State Archives in Rijeka)",
+            "sl": "Državni arhiv u Rijeci"
+          },
+          "date": {
+            "it": "Inventario online consultato il 2 dicembre 2026",
+            "en": "Online inventory consulted on 2 December 2026",
+            "sl": "Spletni inventar pregledan 2. decembra 2026"
+          },
+          "detail": {
+            "it": "L’inventario ufficiale descrive il fondo della Questura per il 1924–1945, con 915 scatole e l’Ufficio per gli stranieri, che conserva fascicoli personali e tematici. Indica un accesso parziale e non fornisce una segnatura di pratica per Maurizio o Armida.",
+            "en": "The official inventory describes the Questura collection for 1924–1945, with 915 boxes and an Office for Foreigners holding personal and subject files. It states that access is partial and gives no file reference for Maurizio or Armida.",
+            "sl": "Uradni inventar opisuje fond Questure za obdobje 1924–1945, z 915 škatlami in Uradom za tujce, ki hrani osebne in tematske spise. Dostop je delno omejen; inventar ne navaja signature za Maurizia ali Armido."
+          }
+        },
+        {
+          "title": "Halpern, Armida Aurelia",
+          "by": "Fondazione CDEC · Digital Library",
+          "url": "https://digital-library.cdec.it/cdec-opac/person/detail/person-4214/halpern-armida-aurelia-1",
+          "date": {
+            "it": "Scheda personale · riferimento bibliografico 2002",
+            "en": "Individual record · bibliography 2002",
+            "sl": "Osebni zapis · bibliografska navedba iz leta 2002"
+          },
+          "detail": {
+            "it": "La scheda 4214 registra i genitori, la nascita, il convoglio 25T e le date di arresto e arrivo. Nei campi relativi alla morte, il luogo è indicato come non identificato e la data come non documentata.",
+            "en": "Record 4214 identifies her parents, birth, convoy 25T, date of arrest and date of arrival. Its death fields give the place as unidentified and the date as undocumented.",
+            "sl": "Zapis 4214 navaja starše, rojstvo, transport 25T ter datuma aretacije in prihoda. V rubrikah o smrti je kraj označen kot neugotovljen, datum pa kot nedokumentiran."
+          }
+        }
+      ],
+      "sourceTable": {
+        "caption": {
+          "it": "Due righe della lista postbellica",
+          "en": "Two entries from the postwar list",
+          "sl": "Dve vrstici povojnega seznama"
+        },
+        "headers": [
+          {
+            "it": "Nome sulla lista",
+            "en": "Name on the list",
+            "sl": "Ime na seznamu"
+          },
+          {
+            "it": "Età annotata",
+            "en": "Recorded age",
+            "sl": "Zapisana starost"
+          },
+          {
+            "it": "Campo dell’arresto",
+            "en": "Arrest entry",
+            "sl": "Rubrika o aretaciji"
+          }
+        ],
+        "rows": [
+          [
+            "Maurizio",
+            "68",
+            {
+              "it": "18 marzo 1944",
+              "en": "18 March 1944",
+              "sl": "18. marec 1944"
+            }
+          ],
+          [
+            "Armida",
+            "27",
+            {
+              "it": "Segni di ripetizione",
+              "en": "Ditto marks",
+              "sl": "Znaki za ponovitev"
+            }
+          ]
+        ],
+        "note": {
+          "it": "Lettura della pagina 48. Nella seconda riga la macchina da scrivere ripete i dati con virgolette. Il 20 marzo indicato nelle altre fonti resta consultabile nel testo.",
+          "en": "Reading of page 48. On the second line the typist used ditto marks. The account above identifies the sources that give 20 March.",
+          "sl": "Branje strani 48. V drugi vrstici so natipkani znaki za ponovitev podatkov. V besedilu so navedeni tudi viri, v katerih je zapisan 20. marec."
+        },
+        "sourceUrl": "https://www.gov.si/assets/organi-v-sestavi/Arhiv-RS/Novice-in-dogodki/Publikacije/Arhiv-RS_Judje_katalog.pdf#page=48"
+      },
+      "extraRoutes": [
+        {
+          "href": "studi/confronti/index.html#arresto-halpern",
+          "title": {
+            "it": "Confronta le due date di arresto",
+            "en": "Compare the two arrest dates",
+            "sl": "Primerjajte oba datuma aretacije"
+          }
+        }
+      ]
     },
     {
       "id": "trieste-voci-e-percorsi",
@@ -892,6 +1181,355 @@
           "https://digital-library.cdec.it/cdec-opac/person/detail/person-7335/hering-vittorio"
         ]
       ]
+    },
+    {
+      "id": "maurizio-halpern",
+      "name": "Maurizio Halpern",
+      "placeId": "fiume",
+      "otherPlaceIds": [
+        "trieste"
+      ],
+      "era": "occupazioni",
+      "when": "1901–1944",
+      "place": {
+        "it": "Kosów Lacki, Fiume e Trieste",
+        "en": "Kosów Lacki, Rijeka / Fiume and Trieste",
+        "sl": "Kosów Lacki, Reka in Trst"
+      },
+      "title": {
+        "it": "Maurizio Halpern, una vita a Fiume",
+        "en": "Maurizio Halpern: a life in Fiume/Rijeka",
+        "sl": "Maurizio Halpern: življenje na Reki"
+      },
+      "intro": {
+        "it": "A Fiume Maurizio Halpern aveva una ditta di acque gassose. Vi lavorava anche suo figlio Massimiliano. La ricostruzione delle famiglie ebraiche conserva questa traccia di lavoro quotidiano accanto ai documenti che raccontano la deportazione di Maurizio con la figlia Armida.",
+        "en": "In Rijeka / Fiume Maurizio Halpern owned a carbonated-water business that also employed his son Massimiliano. A register of Jewish families preserves this detail of their working lives alongside the records of Maurizio’s deportation with his daughter Armida.",
+        "sl": "Maurizio Halpern je imel na Reki podjetje za proizvodnjo gazirane vode, v katerem je delal tudi sin Massimiliano. Popis judovskih družin ohranja to sled njihovega vsakdanjega dela ob podatkih o deportaciji Maurizia in njegove hčere Armide."
+      },
+      "headings": [
+        {
+          "it": "Dalla Polonia a Fiume",
+          "en": "From Poland to Fiume/Rijeka",
+          "sl": "Iz Poljske na Reko"
+        },
+        {
+          "it": "La deportazione",
+          "en": "Deportation",
+          "sl": "Deportacija"
+        },
+        {
+          "it": "Le date incerte",
+          "en": "Dates that remain uncertain",
+          "sl": "Nezanesljivi datumi"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Il progetto fiumano lo descrive come nato a Kosów Lacki il 1º aprile 1877, arrivato a Fiume nel 1901 e proprietario di un’industria di acque gassose. Indica anche la moglie Malvina Lipschitz, quattro figli e il rapporto padre-figlia con Armida Aurelia. CDEC conferma la parentela e riporta il 1º aprile 1877 come data di nascita.",
+          "en": "The Fiume project describes him as born in Kosów Lacki on 1 April 1877, arriving in Fiume/Rijeka in 1901 and owning a soda-water factory. It names his wife, Malvina Lipschitz, four children and his father-daughter relationship with Armida Aurelia. CDEC confirms the relationship and gives 1 April 1877 as his birth date.",
+          "sl": "Reški projekt navaja, da se je rodil v kraju Kosów Lacki 1. aprila 1877, leta 1901 prišel na Reko in imel tovarno gaziranih pijač. Omenja ženo Malvino Lipschitz, štiri otroke in njegovo sorodstveno vez z Armido Aurelio. CDEC potrjuje očetovstvo in navaja datum rojstva 1. april 1877."
+        },
+        {
+          "it": "CDEC registra il suo arresto a Fiume il 20 marzo 1944, la detenzione nel carcere di Trieste, il convoglio 25T partito il 29 marzo e l’arrivo ad Auschwitz il 4 aprile. La scheda del progetto familiare fornisce lo stesso itinerario e dice che fu ucciso all’arrivo.",
+          "en": "CDEC records his arrest in Fiume/Rijeka on 20 March 1944, detention in Trieste prison, transport 25T departing on 29 March and arrival at Auschwitz on 4 April. The family entry gives the same route and says he was killed on arrival.",
+          "sl": "CDEC navaja aretacijo na Reki 20. marca 1944, zapor v Trstu, transport 25T z odhodom 29. marca in prihod v Auschwitz 4. aprila. Družinski zapis navaja isto pot in pravi, da je bil ubit ob prihodu."
+        },
+        {
+          "it": "La lista postbellica riprodotta dall’Archivio della Repubblica di Slovenia lo indica come 68enne e arrestato il 18 marzo, senza dire a quale data si riferisca l’età. Il repertorio fiumano del 2002 stampa il 4 aprile 1875 come data principale, ma annota anche il 1º aprile 1877. La data di nascita resta quindi discordante tra le fonti.",
+          "en": "The postwar list reproduced by the Archives of the Republic of Slovenia gives his age as 68 and his arrest date as 18 March, without saying when the age was measured. The 2002 Fiume directory prints 4 April 1875 as the main birth date but also notes 1 April 1877. The sources therefore disagree on his birth date.",
+          "sl": "Povojni seznam, ki ga objavlja Arhiv Republike Slovenije, ga navaja kot 68-letnika, aretiranega 18. marca, ne da bi določil datum, na katerega se starost nanaša. Reški imenik iz leta 2002 kot glavni datum rojstva navaja 4. april 1875, v opombi pa tudi 1. april 1877. Viri se torej ne strinjajo glede datuma rojstva."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://spotlight.anumuseum.org.il/fiume/?page_id=486",
+          "https://digital-library.cdec.it/cdec-opac/person/detail/person-4215/halpern-maurizio-1"
+        ],
+        [
+          "https://digital-library.cdec.it/cdec-opac/person/detail/person-4215/halpern-maurizio-1",
+          "https://spotlight.anumuseum.org.il/fiume/?page_id=486"
+        ],
+        [
+          "https://www.gov.si/assets/organi-v-sestavi/Arhiv-RS/Novice-in-dogodki/Publikacije/Arhiv-RS_Judje_katalog.pdf#page=48",
+          "https://dgagaeta.cultura.gov.it/public/uploads/documents/Sussidi/Sussidi_12.pdf#page=425"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Halpern, Maurizio · CDEC Digital Library",
+          "url": "https://digital-library.cdec.it/cdec-opac/person/detail/person-4215/halpern-maurizio-1",
+          "by": {
+            "it": "Fondazione Centro di Documentazione Ebraica Contemporanea (CDEC)",
+            "en": "Foundation Center for Contemporary Jewish Documentation (CDEC)",
+            "sl": "Fundacija Center za sodobno judovsko dokumentacijo (CDEC)"
+          },
+          "date": {
+            "it": "Scheda online consultata il 2 dicembre 2026",
+            "en": "Online entry consulted on 2 December 2026",
+            "sl": "Spletni zapis pregledan 2. decembra 2026"
+          },
+          "detail": {
+            "it": "La scheda cita Liliana Picciotto, Il libro della memoria, edizione 2002, pp. 77–80.",
+            "en": "The entry cites Liliana Picciotto, Il libro della memoria, 2002 edition, pp. 77–80.",
+            "sl": "Zapis citira Liliano Picciotto, Il libro della memoria, izdajo iz leta 2002, str. 77–80."
+          }
+        },
+        {
+          "title": "Ebrei a Fiume e Abbazia, scheda «Halpern»",
+          "url": "https://spotlight.anumuseum.org.il/fiume/?page_id=486",
+          "by": {
+            "it": "Progetto «Ebrei a Fiume e Abbazia»; pagina ospitata sul dominio ANU Museum of the Jewish People",
+            "en": "“Jews in Fiume and Abbazia” project; page hosted on the ANU Museum of the Jewish People domain",
+            "sl": "Projekt »Judje na Reki in v Opatiji«; stran gostuje na domeni muzeja ANU Museum of the Jewish People"
+          },
+          "date": {
+            "it": "Pagina online senza data editoriale indicata; consultata il 2 dicembre 2026",
+            "en": "Undated online page; consulted on 2 December 2026",
+            "sl": "Nedatirana spletna stran; pregledana 2. decembra 2026"
+          },
+          "detail": {
+            "it": "Scheda familiare con dati su nascita, residenza, lavoro, cittadinanza e deportazione; non presenta scansioni dei documenti di base.",
+            "en": "Family entry with birth, residence, occupation, citizenship and deportation details; it does not show scans of the source documents.",
+            "sl": "Družinski zapis s podatki o rojstvu, prebivališču, poklicu, državljanstvu in deportaciji; skenov izvornih dokumentov ne prikazuje."
+          }
+        },
+        {
+          "title": "Judje v 20. stoletju v gradivu Arhiva Republike Slovenije, p. 48",
+          "url": "https://www.gov.si/assets/organi-v-sestavi/Arhiv-RS/Novice-in-dogodki/Publikacije/Arhiv-RS_Judje_katalog.pdf#page=48",
+          "by": {
+            "it": "Archivio della Repubblica di Slovenia",
+            "en": "Archives of the Republic of Slovenia",
+            "sl": "Arhiv Republike Slovenije"
+          },
+          "date": {
+            "it": "Elenco del dopoguerra, senza data · catalogo 2019",
+            "en": "Undated postwar list · catalogue 2019",
+            "sl": "Nedatiran povojni seznam · katalog 2019"
+          },
+          "detail": {
+            "it": "Lista nominativa di persone segnalate come deportate entro il 31 luglio 1945; SI AS 220, unità tecnica 20.",
+            "en": "A named list of people reported deported by 31 July 1945; SI AS 220, technical unit 20.",
+            "sl": "Seznam oseb, za katere so poročali, da so bile deportirane do 31. julija 1945; SI AS 220, tehnična enota 20."
+          }
+        },
+        {
+          "title": "Le vittime di nazionalità italiana a Fiume e dintorni (1939–1947)",
+          "url": "https://dgagaeta.cultura.gov.it/public/uploads/documents/Sussidi/Sussidi_12.pdf#page=425",
+          "by": {
+            "it": "Amleto Ballarini e Mihael Sobolevski, a cura di; Direzione generale per gli Archivi",
+            "en": "Edited by Amleto Ballarini and Mihael Sobolevski; Directorate-General for Archives",
+            "sl": "Uredila Amleto Ballarini in Mihael Sobolevski; Generalni direktorat za arhive"
+          },
+          "date": {
+            "it": "2002",
+            "en": "2002",
+            "sl": "2002"
+          },
+          "detail": {
+            "it": "L’entrata «Aurelia o Armida» riporta una nascita a Fiume nel 1917 e segnala che giorno e mese della data di morte 31 dicembre 1944 sono presunti.",
+            "en": "The entry “Aurelia or Armida” gives a 1917 birth in Fiume and marks the day and month of the listed death date, 31 December 1944, as presumed.",
+            "sl": "Zapis »Aurelia ali Armida« navaja rojstvo na Reki leta 1917 in označuje dan ter mesec navedene smrti 31. decembra 1944 kot predpostavljena."
+          }
+        }
+      ],
+      "publishedOn": "2026-12-02",
+      "record": {
+        "title": {
+          "it": "Le due righe dell’elenco",
+          "en": "Two entries on the list",
+          "sl": "Dve vrstici seznama"
+        },
+        "body": {
+          "it": "Alla pagina 48 del catalogo sloveno i nomi di Maurizio e Armida sono consecutivi. La scheda dell’archivio descrive un elenco senza data di persone segnalate come deportate entro il 31 luglio 1945. Le virgolette di ripetizione vanno lette seguendo le colonne.",
+          "en": "Maurizio and Armida appear on consecutive lines on page 48 of the Slovenian catalogue. The archival description identifies this undated list as a record of people reported to have been deported by 31 July 1945. Ditto marks repeat information within a column.",
+          "sl": "Maurizio in Armida sta na strani 48 slovenskega kataloga zapisana v zaporednih vrsticah. Arhiv opisuje nedatirani seznam oseb, za katere so poročali, da so jih deportirali do 31. julija 1945. Znaki za ponovitev se nanašajo na podatek v isti koloni."
+        },
+        "sourceUrl": "https://www.gov.si/assets/organi-v-sestavi/Arhiv-RS/Novice-in-dogodki/Publikacije/Arhiv-RS_Judje_katalog.pdf#page=48"
+      }
+    },
+    {
+      "id": "armida-aurelia-halpern",
+      "name": "Armida Aurelia Halpern",
+      "placeId": "fiume",
+      "otherPlaceIds": [
+        "trieste"
+      ],
+      "era": "occupazioni",
+      "when": "1917–1944",
+      "place": {
+        "it": "Fiume e Trieste",
+        "en": "Rijeka / Fiume and Trieste",
+        "sl": "Reka in Trst"
+      },
+      "title": {
+        "it": "Armida Aurelia Halpern, figlia di Maurizio",
+        "en": "Armida Aurelia Halpern, Maurizio’s daughter",
+        "sl": "Armida Aurelia Halpern, Maurizijeva hči"
+      },
+      "intro": {
+        "it": "Armida Aurelia Halpern era la più giovane di quattro figli. Il repertorio delle famiglie ebraiche fiumane conserva il suo indirizzo di casa, via G. Carducci 12. Per ricostruire il suo percorso dal carcere di Trieste ad Auschwitz si possono leggere la sua scheda personale del CDEC e una lista postbellica conservata in Slovenia.",
+        "en": "Armida Aurelia Halpern was the youngest of four children. A directory of Jewish families in Rijeka / Fiume preserves her home address, 12 Via G. Carducci. Her own CDEC record and a postwar list preserved in Slovenia help trace her journey from Trieste prison to Auschwitz.",
+        "sl": "Armida Aurelia Halpern je bila najmlajša izmed štirih otrok. Popis reških judovskih družin ohranja njen domači naslov, Via G. Carducci 12. Njeno pot iz tržaškega zapora v Auschwitz lahko spremljamo v njenem osebnem zapisu pri CDEC in na povojnem seznamu v slovenskem arhivu."
+      },
+      "headings": [
+        {
+          "it": "Vivere a Fiume",
+          "en": "Life in Fiume/Rijeka",
+          "sl": "Življenje na Reki"
+        },
+        {
+          "it": "Arresto e deportazione",
+          "en": "Arrest and deportation",
+          "sl": "Aretacija in deportacija"
+        },
+        {
+          "it": "Un destino non ricostruito",
+          "en": "A fate that remains unknown",
+          "sl": "Neznan končni izid"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Armida Aurelia nacque a Fiume il 1º ottobre 1917. La sua scheda personale al CDEC la identifica come figlia di Maurizio Halpern e Malvina Lipschitz. Il progetto «Ebrei a Fiume e Abbazia» riporta per Armida l’indirizzo di via G. Carducci 12.",
+          "en": "Armida Aurelia was born in Rijeka / Fiume on 1 October 1917. Her own CDEC record names her parents as Maurizio Halpern and Malvina Lipschitz. The project on the Jewish communities of Rijeka and Opatija gives her address as 12 Via G. Carducci.",
+          "sl": "Armida Aurelia se je rodila 1. oktobra 1917 na Reki. Njen osebni zapis v zbirki CDEC navaja starša Maurizia Halperna in Malvino Lipschitz. V projektu o judovskih skupnostih na Reki in v Opatiji je naveden njen naslov, ulica G. Carducci 12."
+        },
+        {
+          "it": "Il CDEC registra l’arresto di Armida a Fiume il 20 marzo 1944 e la detenzione nel carcere di Trieste. Il convoglio 25T partì il 29 marzo e raggiunse Auschwitz il 4 aprile. La scheda di suo padre riporta gli stessi estremi del viaggio. Il 4 aprile indica l’arrivo del convoglio.",
+          "en": "CDEC records Armida’s arrest in Rijeka / Fiume on 20 March 1944 and her detention in Trieste prison. Convoy 25T left on 29 March and reached Auschwitz on 4 April. Her father’s record gives the same journey details. The April date marks the convoy’s arrival.",
+          "sl": "CDEC navaja, da so Armido 20. marca 1944 aretirali na Reki in jo zaprli v tržaškem zaporu. Transport 25T je odpeljal 29. marca in 4. aprila prispel v Auschwitz. Enaki podatki o poti so zapisani v očetovi kartoteki. Aprilski datum označuje prihod transporta."
+        },
+        {
+          "it": "La lista postbellica dell’archivio sloveno assegna ad Armida 27 anni, senza precisare il giorno a cui si riferisce l’età. Il CDEC documenta che Armida non sopravvisse alla Shoah e lascia ignoti luogo e data della morte. Il repertorio pubblicato nel 2002 stampa il 31 dicembre 1944, con giorno e mese dichiarati presunti.",
+          "en": "The postwar list in the Slovenian archive gives Armida’s age as 27 without specifying a reference date. CDEC records that she did not survive the Holocaust and identifies the place and date of death as unknown. A register published in 2002 gives 31 December 1944 and explicitly marks the day and month as presumed.",
+          "sl": "Na povojnem seznamu v slovenskem arhivu je ob Armidi navedena starost 27 let, brez datuma, na katerega se nanaša. Po podatkih CDEC holokavsta ni preživela, kraj in datum njene smrti pa ostajata neznana. V popisu iz leta 2002 je zapisan 31. december 1944 s pojasnilom, da sta dan in mesec domnevna."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://spotlight.anumuseum.org.il/fiume/?page_id=486",
+          "https://digital-library.cdec.it/cdec-opac/person/detail/person-4215/halpern-maurizio-1",
+          "https://digital-library.cdec.it/cdec-opac/person/detail/person-4214/halpern-armida-aurelia-1"
+        ],
+        [
+          "https://spotlight.anumuseum.org.il/fiume/?page_id=486",
+          "https://dgagaeta.cultura.gov.it/public/uploads/documents/Sussidi/Sussidi_12.pdf#page=425",
+          "https://digital-library.cdec.it/cdec-opac/person/detail/person-4214/halpern-armida-aurelia-1"
+        ],
+        [
+          "https://www.gov.si/assets/organi-v-sestavi/Arhiv-RS/Novice-in-dogodki/Publikacije/Arhiv-RS_Judje_katalog.pdf#page=48",
+          "https://spotlight.anumuseum.org.il/fiume/?page_id=486",
+          "https://dgagaeta.cultura.gov.it/public/uploads/documents/Sussidi/Sussidi_12.pdf#page=425",
+          "https://digital-library.cdec.it/cdec-opac/person/detail/person-4214/halpern-armida-aurelia-1"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Ebrei a Fiume e Abbazia, scheda «Halpern»",
+          "url": "https://spotlight.anumuseum.org.il/fiume/?page_id=486",
+          "by": {
+            "it": "Progetto «Ebrei a Fiume e Abbazia»; pagina ospitata sul dominio ANU Museum of the Jewish People",
+            "en": "“Jews in Fiume and Abbazia” project; page hosted on the ANU Museum of the Jewish People domain",
+            "sl": "Projekt »Judje na Reki in v Opatiji«; stran gostuje na domeni muzeja ANU Museum of the Jewish People"
+          },
+          "date": {
+            "it": "Pagina online senza data editoriale indicata; consultata il 2 dicembre 2026",
+            "en": "Undated online page; consulted on 2 December 2026",
+            "sl": "Nedatirana spletna stran; pregledana 2. decembra 2026"
+          },
+          "detail": {
+            "it": "Scheda familiare con la nascita di Armida, la relazione con Maurizio e la ricostruzione della deportazione; non presenta una scansione della pratica personale.",
+            "en": "Family entry with Armida’s birth, her relationship to Maurizio and a reconstruction of the deportation; it does not display a scan of her personal file.",
+            "sl": "Družinski zapis z Armidinim rojstvom, njeno povezavo z Mauriziem in opisom deportacije; skena njenega osebnega spisa ne prikazuje."
+          }
+        },
+        {
+          "title": "Judje v 20. stoletju v gradivu Arhiva Republike Slovenije, p. 48",
+          "url": "https://www.gov.si/assets/organi-v-sestavi/Arhiv-RS/Novice-in-dogodki/Publikacije/Arhiv-RS_Judje_katalog.pdf#page=48",
+          "by": {
+            "it": "Archivio della Repubblica di Slovenia",
+            "en": "Archives of the Republic of Slovenia",
+            "sl": "Arhiv Republike Slovenije"
+          },
+          "date": {
+            "it": "Elenco del dopoguerra, senza data · catalogo 2019",
+            "en": "Undated postwar list · catalogue 2019",
+            "sl": "Nedatiran povojni seznam · katalog 2019"
+          },
+          "detail": {
+            "it": "La voce riporta Armida, 27 anni, nell’elenco di persone segnalate come deportate entro il 31 luglio 1945.",
+            "en": "The entry lists Armida, aged 27, among people reported deported by 31 July 1945.",
+            "sl": "Zapis navaja Armido, staro 27 let, med osebami, za katere so poročali, da so bile deportirane do 31. julija 1945."
+          }
+        },
+        {
+          "title": "Le vittime di nazionalità italiana a Fiume e dintorni (1939–1947)",
+          "url": "https://dgagaeta.cultura.gov.it/public/uploads/documents/Sussidi/Sussidi_12.pdf#page=425",
+          "by": {
+            "it": "Amleto Ballarini e Mihael Sobolevski, a cura di; Direzione generale per gli Archivi",
+            "en": "Edited by Amleto Ballarini and Mihael Sobolevski; Directorate-General for Archives",
+            "sl": "Uredila Amleto Ballarini in Mihael Sobolevski; Generalni direktorat za arhive"
+          },
+          "date": {
+            "it": "2002",
+            "en": "2002",
+            "sl": "2002"
+          },
+          "detail": {
+            "it": "L’entrata «Aurelia o Armida» riporta una nascita a Fiume nel 1917 e segnala che giorno e mese della data di morte 31 dicembre 1944 sono presunti.",
+            "en": "The entry “Aurelia or Armida” gives a 1917 birth in Fiume and marks the day and month of the listed death date, 31 December 1944, as presumed.",
+            "sl": "Zapis »Aurelia ali Armida« navaja rojstvo na Reki leta 1917 in označuje dan ter mesec navedene smrti 31. decembra 1944 kot predpostavljena."
+          }
+        },
+        {
+          "title": "Halpern, Maurizio",
+          "url": "https://digital-library.cdec.it/cdec-opac/person/detail/person-4215/halpern-maurizio-1",
+          "by": {
+            "it": "Fondazione Centro di Documentazione Ebraica Contemporanea (CDEC)",
+            "en": "Foundation Center for Contemporary Jewish Documentation (CDEC)",
+            "sl": "Fundacija Center za sodobno judovsko dokumentacijo (CDEC)"
+          },
+          "date": {
+            "it": "Scheda online consultata il 2 dicembre 2026",
+            "en": "Online entry consulted on 2 December 2026",
+            "sl": "Spletni zapis pregledan 2. decembra 2026"
+          },
+          "detail": {
+            "it": "Collega Maurizio ad Armida Aurelia come padre e figlia e cita come fonte Liliana Picciotto, Il libro della memoria, edizione 2002, pp. 77–80. Non mostra la riproduzione di una scheda individuale.",
+            "en": "Identifies Maurizio and Armida Aurelia as father and daughter and cites Liliana Picciotto’s Il libro della memoria, 2002 edition, pp. 77–80. It does not display a scan of an individual record.",
+            "sl": "Maurizia in Armido Aurelio navaja kot očeta in hčer ter kot vir citira knjigo Liliane Picciotto Il libro della memoria, izdajo iz leta 2002, str. 77–80. Zapis ne prikazuje skena osebnega dokumenta."
+          }
+        },
+        {
+          "title": "Halpern, Armida Aurelia",
+          "by": "Fondazione CDEC · Digital Library",
+          "url": "https://digital-library.cdec.it/cdec-opac/person/detail/person-4214/halpern-armida-aurelia-1",
+          "date": {
+            "it": "Scheda personale · riferimento bibliografico 2002",
+            "en": "Individual record · bibliography 2002",
+            "sl": "Osebni zapis · bibliografska navedba iz leta 2002"
+          },
+          "detail": {
+            "it": "La scheda 4214 registra i genitori, la nascita, il convoglio 25T e le date di arresto e arrivo. Nei campi relativi alla morte, il luogo è indicato come non identificato e la data come non documentata.",
+            "en": "Record 4214 identifies her parents, birth, convoy 25T, date of arrest and date of arrival. Its death fields give the place as unidentified and the date as undocumented.",
+            "sl": "Zapis 4214 navaja starše, rojstvo, transport 25T ter datuma aretacije in prihoda. V rubrikah o smrti je kraj označen kot neugotovljen, datum pa kot nedokumentiran."
+          }
+        }
+      ],
+      "publishedOn": "2026-12-02",
+      "record": {
+        "title": {
+          "it": "Le due righe dell’elenco",
+          "en": "Two entries on the list",
+          "sl": "Dve vrstici seznama"
+        },
+        "body": {
+          "it": "Alla pagina 48 del catalogo sloveno i nomi di Maurizio e Armida sono consecutivi. La scheda dell’archivio descrive un elenco senza data di persone segnalate come deportate entro il 31 luglio 1945. Le virgolette di ripetizione vanno lette seguendo le colonne.",
+          "en": "Maurizio and Armida appear on consecutive lines on page 48 of the Slovenian catalogue. The archival description identifies this undated list as a record of people reported to have been deported by 31 July 1945. Ditto marks repeat information within a column.",
+          "sl": "Maurizio in Armida sta na strani 48 slovenskega kataloga zapisana v zaporednih vrsticah. Arhiv opisuje nedatirani seznam oseb, za katere so poročali, da so jih deportirali do 31. julija 1945. Znaki za ponovitev se nanašajo na podatek v isti koloni."
+        },
+        "sourceUrl": "https://www.gov.si/assets/organi-v-sestavi/Arhiv-RS/Novice-in-dogodki/Publikacije/Arhiv-RS_Judje_katalog.pdf#page=48"
+      }
     }
   ]
 }

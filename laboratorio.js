@@ -764,9 +764,16 @@ window.addEventListener("hashchange",route);
 window.matchMedia("(max-width:760px)").addEventListener("change",()=>{
   if (location.hash.startsWith("#itinerari/")) route();
 });
-window.matchMedia("(max-width:850px)").addEventListener("change",()=>{
-  if (location.hash.startsWith("#vite/istria-quarnaro") ||
-      location.hash === "#vite/luogo/lipa") route();
+window.matchMedia("(max-width:850px)").addEventListener("change", () => {
+  const points = main.querySelector("#story-map .people-points");
+  if (!points) return;
+  const scale = main.querySelector("[data-story-scale][aria-current='page']")?.dataset.storyScale || "adriatico";
+  const selected = main.querySelector(".story-selection")?.dataset.place || null;
+  const focusedId = points.contains(document.activeElement) ? document.activeElement.id : "";
+  points.innerHTML = storyMapLinks(selected, scale);
+  window.atlasEdition?.apply(points);
+  settleStoryMapLeaders();
+  if (focusedId) document.getElementById(focusedId)?.focus({preventScroll:true});
 });
 window.atlasEdition?.prepareMedia(sources,plates,paths,people,visualDocuments,historicalMap,satelliteMap,storyGulfMap,storyRegionalMap,itineraryMaps,itineraryStories,coronelliViews,furlanettoViews,mapComparisons);
 insertIcons(document);

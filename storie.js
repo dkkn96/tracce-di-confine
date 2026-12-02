@@ -3,11 +3,12 @@
 // The home map and atlas use the same centers and EPSG:3857 projection.
 const storyPlaceScales = {
   monfalcone:"golfo", capodistria:"golfo", isola:"golfo", gonars:"golfo", grado:"golfo", tomaj:"golfo", pirano:"golfo",
-  "santa-croce-trieste":"golfo",
+  "santa-croce-trieste":"golfo", "aurisina-nabrezina":"golfo", basovizza:"golfo",
   istria:"istria-quarnaro", pedena:"istria-quarnaro", lipa:"istria-quarnaro",
   parenzo:"istria-quarnaro", beram:"istria-quarnaro", rovigno:"istria-quarnaro",
   seiane:"istria-quarnaro", susgnevizza:"istria-quarnaro",
-  gimino:"istria-quarnaro", bergodaz:"istria-quarnaro"
+  gimino:"istria-quarnaro", bergodaz:"istria-quarnaro",
+  giurizzani:"istria-quarnaro", materada:"istria-quarnaro"
 };
 const storyPlaces = Object.fromEntries(satelliteMap.spots.map(spot => [spot.id, {
   label:spot.label, mapLabels:spot.mapLabels, lon:spot.lon, lat:spot.lat,
@@ -394,6 +395,16 @@ function relatedFilmList(films, escape, asset = value => value, lang = "it") {
   return `<section class="atlas-films"><h2>Video collegati</h2><ul class="related-film-list">${links.join("")}</ul></section>`;
 }
 
+function evidenceQuotation(record, escape, lang = "it") {
+  if (!record.quote) return "";
+  const sourceLang = record.quoteLang || "it";
+  const reading = record.translation || record.quote;
+  const hidden = lang === sourceLang ? " hidden" : "";
+  return `<figure class="evidence-quote"><blockquote dir="auto" lang="${escape(sourceLang)}">«${escape(record.quote)}»</blockquote>
+    <p data-quote-reading="${escape(sourceLang)}"${hidden}><small>L’estratto in italiano</small> <q data-original-names>${escape(reading)}</q></p>
+    <figcaption>${escape(record.quoteCredit)}</figcaption></figure>`;
+}
+
 function personPage(id) {
   const p = people[id];
   const record = p.record;
@@ -403,8 +414,7 @@ function personPage(id) {
   const itinerary = itineraryStories[id];
   const itineraryLink = itinerary ? `<h2>Un itinerario documentato</h2>${entryLinks([[`itinerari/${id}/${itinerary.stops[0].id}`,"Segui le tappe sulla carta · "+escapeText(itinerary.years)]])}` : "";
   const relatedReadings = readingLinksFor(id);
-  const recordQuote = record.quote ? `<figure class="evidence-quote"><blockquote dir="auto"${record.quoteLang ? ' lang="' + escapeText(record.quoteLang) + '"' : ""}>«${escapeText(record.quote)}»</blockquote>
-    ${record.translation ? '<p><span lang="it" translate="no">«' + escapeText(record.translation) + '»</span> <small>Traduzione italiana</small></p>' : ""}<figcaption>${escapeText(record.quoteCredit)}</figcaption></figure>` : "";
+  const recordQuote = evidenceQuotation(record,escapeText,document.documentElement.lang);
   const evidence = `<aside class="story-evidence" aria-labelledby="evidence-title"><p class="micro overline">Leggere la fonte</p>
     <h2 id="evidence-title">${escapeText(record.title)}</h2>${recordQuote}<p>${escapeText(record.body)}</p>${storyReferences(record.refs,ids)}</aside>`;
   const interview = p.playerSource ? filmPlayer(p.playerSource) : "";

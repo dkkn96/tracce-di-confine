@@ -14,14 +14,16 @@ DATA = SITE / "edizioni/ricerche"
 BASE = "https://dkkn96.github.io/tracce-di-confine/"
 GROUPS = {
     "Famiglie e spostamenti": ("grado-profughi", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
-    "Lavoro e città": ("atelier-wulz", "trieste-e-le-maree", "gorizia-in-volo", "pescatori-del-carso", "tabacco-adriatico", "saline-di-pirano", "corso-9", "savrinke", "servola", "ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
-    "Scuola e lingue": ("carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
+    "Lavoro e città": ("scienza-sul-confine", "atelier-wulz", "trieste-e-le-maree", "gorizia-in-volo", "pescatori-del-carso", "tabacco-adriatico", "saline-di-pirano", "corso-9", "savrinke", "servola", "ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
+    "Scuola e lingue": ("tomizza-e-materada", "carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
     "Guerra e persecuzioni": ("rom-sinti-confine", "fiume-1813", "persecuzioni", "el-shatt"),
     "Leggere le fonti": ("censimento-1910", "confronti", "trattati", "archivi", "nomi", "lessico"),
 }
 ORDER = [slug for group in GROUPS.values() for slug in group]
 FEATURED = ("tabacco-adriatico", "saline-di-pirano", "censimento-1910", "grado-profughi")
 HOME = {
+    "tomizza-e-materada": ("1935–1999", "Giurizzani", "assets/tomizza-portrait-1975.jpg"),
+    "scienza-sul-confine": ("1916–2006", "Trieste", "assets/hack-zanotti-2006-480.webp"),
     "atelier-wulz": ("1866–1981", "Trieste", "assets/wulz-trieste-preview.jpg"),
     "trieste-e-le-maree": ("1840–2018", "Trieste", "assets/mareografo-sartorio-480.webp"),
     "gorizia-in-volo": ("1897–1960", "Gorizia", "assets/rusjan-portrait-1911.jpg"),
@@ -63,7 +65,11 @@ PLACE_LABELS.update({"arbe":"Arbe / Rab", "pisino":"Pisino / Pazin", "split":"Sp
 PLACE_LABELS.update({"seiane":"Seiane / Žejane", "susgnevizza":"Susgnevizza / Šušnjevica", "gimino":"Gimino / Žminj", "bergodaz":"Bergodaz / Brgudac", "el-shatt":"El Shatt"})
 PLACE_LABELS.update({"tomaj":"Tomadio / Tomaj", "grado":"Grado / Gradež",
                      "pirano":"Pirano / Piran", "rovigno":"Rovigno / Rovinj",
-                     "santa-croce-trieste":"Santa Croce / Križ"})
+                     "santa-croce-trieste":"Santa Croce / Križ",
+                     "aurisina-nabrezina":"Aurisina / Nabrežina",
+                     "basovizza":"Basovizza / Bazovica",
+                     "giurizzani":"Giurizzani / Juricani",
+                     "materada":"Matterada / Materada"})
 LANGS = {"it":"Italiano","sl":"Slovenščina","hr":"Hrvatski","de":"Deutsch","en":"English","la":"Latina","fur":"Furlan","vec":"Vèneto","hu":"Magyar","ruo":"Vlaški / Žejanski","ar":"العربية"}
 PUBLISHERS = {"gazzettaufficiale.it":"Gazzetta Ufficiale", "treaties.un.org":"United Nations Treaty Collection", "digitallibrary.un.org":"United Nations Digital Library", "doi.org":"Benedetto Zaccaria · Cold War History"}
 DATES = {"gazzettaufficiale.it/eli/gu/1920":"1920", "gazzettaufficiale.it/eli/gu/1947":"1947", "080000028028c6f9":"1947", "080000028014704f":"1954", "record/593473":"1954", "08000002800cda20":"1975–1977", "10.1080/14682745":"2019–2020"}
@@ -143,7 +149,10 @@ def shell(data, content):
         src, credit = escape(image["src"]), escape(line(image["credit"]))
         if image.get("url"): credit = a(image["url"],line(image["credit"]))
         if image.get("licenseUrl"): credit += " · " + a(image["licenseUrl"],image.get("license","Licenza"))
-        frame = ' class="portrait-plate"' if image.get("portrait") else ""
+        frame = ""
+        if image.get("portrait"):
+            width = int(image["width"])
+            frame = f' class="portrait-plate" style="--original-width:{width}px"'
         preview = image.get("preview")
         rendition = escape(preview["src"], quote=True) if preview else src
         sizes = ""
@@ -206,8 +215,20 @@ def journey_map(journey):
             '<span class="sea-name adriatic">Mare Adriatico</span><span class="sea-name ionian">Mar Ionio</span><span class="sea-name mediterranean">Mar Mediterraneo</span>'
             f'{"".join(marks)}<span class="journey-scale"><span>250 km · 37° N</span></span></div><figcaption><span>Base cartografica</span> · {credit}</figcaption></figure><ol class="journey-stops">{"".join(rows)}</ol></div></section>')
 
+def document_pages(chapter):
+    if "facsimile" not in chapter:
+        if chapter.get("additionalFacsimiles"):
+            raise ValueError(f'Additional pages require a first facsimile in {chapter["id"]}')
+        return []
+    return [(chapter["id"], chapter["facsimile"]),
+            *((entry["id"], entry) for entry in chapter.get("additionalFacsimiles", []))]
+
+
 def chapters_page(data, names):
     chapters = data["chapters"]
+    document_ids = [slug for chapter in chapters for slug, _ in document_pages(chapter)]
+    if len(set(document_ids)) != len(document_ids) or any(not re.fullmatch(r"[a-z0-9-]+", doc_id) for doc_id in document_ids):
+        raise ValueError(f'Invalid or repeated facsimile identifier in {data["id"]}')
     toc = "".join("<li>"+a("#"+c["id"],line(c["title"]))+"</li>" for c in chapters)
     sections = []
     if "journey" in data:
@@ -257,6 +278,21 @@ def chapters_page(data, names):
             paragraphs += classroom.worksheet(c["worksheet"], c["instructorKey"])
         if "censusTable" in c:
             paragraphs += census_table.render(c["censusTable"], c["id"])
+        if table := c.get("sourceTable"):
+            columns = table["headers"]
+            rows = table["rows"]
+            if not columns or not rows or any(len(row) != len(columns) for row in rows):
+                raise ValueError(f'Invalid columns or rows for {data["id"]}/{c["id"]}')
+            if table["sourceUrl"] not in [s["url"] for s in c["sources"]]:
+                raise ValueError(f'Unlisted table source for {data["id"]}/{c["id"]}')
+            headings = "".join(f'<th scope="col">{escape(line(col))}</th>' for col in columns)
+            body = []
+            for label, *values in rows:
+                cells = "".join(f'<td>{escape(line(value))}</td>' for value in values)
+                body.append(f'<tr><th scope="row">{escape(line(label))}</th>{cells}</tr>')
+            paragraphs += (f'<figure class="study-source-table"><table><caption>{escape(line(table["caption"]))}</caption>'
+                           f'<thead><tr>{headings}</tr></thead><tbody>{"".join(body)}</tbody></table>'
+                           f'<figcaption>{escape(line(table["note"]))} {a(table["sourceUrl"],"Apri la fonte")}</figcaption></figure>')
         if interview := c.get("interview"):
             video_id = interview["youtubeId"]
             if not re.fullmatch(r'[A-Za-z0-9_-]{11}', video_id):
@@ -282,14 +318,18 @@ def chapters_page(data, names):
                 attrs = f' lang="{original_lang}" translate="no"' if original_lang else ""
                 pairs.append(f'<div><dt>{escape(line(entry["label"]))}</dt><dd{attrs}>{escape(line(entry["value"]))}</dd></div>')
             paragraphs = '<dl class="source-comparison">' + "".join(pairs) + '</dl>' + paragraphs
-        if "facsimile" in c:
-            image = c["facsimile"]
+        pages = document_pages(c)
+        if len(pages) > 1:
+            page_links = "".join(a("#documento-"+doc_id, line(plate["pageLabel"])) for doc_id, plate in pages)
+            paragraphs += ('<nav class="document-pages" aria-label="Pagine del documento">'
+                           f'<span>Pagine del documento</span>{page_links}</nav>')
+        for doc_slug, image in pages:
             src = "../../" + image["src"]
             source = a(image["url"], line(image.get("sourceLabel")) or "Fascicolo originale", " data-original-source")
             if image.get("licenseUrl"):
                 source += " · " + a(image["licenseUrl"], image["license"], ' translate="no"')
             frame = " compact-facsimile" if image.get("compact") else ""
-            doc_id = "documento-" + escape(c["id"], quote=True)
+            doc_id = "documento-" + escape(doc_slug, quote=True)
             catalogue = image.get("catalogue", {})
             reference = next((s for s in c["sources"] if s["url"] == image["url"]), {})
             original_title = catalogue.get("originalTitle") or reference.get("title", "")
@@ -506,14 +546,18 @@ def build():
                     links=[["vite/"+person,names[person]] for person in card["people"]])
                 if "mapHref" in card:
                     new_places[place["id"]]["mapHref"] = card["mapHref"]
-        images = [(d.get("image",{}),"",d["title"])]+[(c.get("facsimile",{}),c["id"],c["title"]) for c in d.get("chapters",[])]
-        for photo,chapter,section_title in images:
+        images = [(d.get("image",{}), "", d["title"], "")]
+        for chapter in d.get("chapters", []):
+            for doc_id, plate in document_pages(chapter):
+                anchor = "documento-" + doc_id if chapter.get("additionalFacsimiles") else chapter["id"]
+                images.append((plate, doc_id, chapter["title"], anchor))
+        for photo,chapter,section_title,anchor in images:
             record = photo.get("catalogue")
             if not record: continue
             key = "studio-"+slug+("-"+chapter if chapter else "")
             source = src_id(photo["url"])
             credit,caption,title = line(record["by"]),line(photo.get("credit") or photo["caption"]),line(record["title"])
-            sources.setdefault(source,{"title":record["originalTitle"],"url":photo["url"],"by":credit,"date":record["date"],"origin":caption,"link":"Apri la fonte"})
+            sources.setdefault(source,{"title":record["originalTitle"],"url":photo["url"],"by":credit,"date":line(record["date"]),"origin":caption,"link":"Apri la fonte"})
             if isinstance(record["by"], dict) and sources[source]["by"] == credit:
                 sources[source]["localizedBy"] = True
             plate={**{field:photo[field] for field in ("src","width","height","url")},"title":title,"alt":line(photo["alt"]),"caption":caption,"credit":credit,"sourceId":source,"nativeZoom":True}
@@ -523,10 +567,11 @@ def build():
                 if person_id not in {p["id"] for p in d.get("people", [])}:
                     raise ValueError(f'Unknown person for {key}: {person_id}')
                 people[person_id]["plateId"] = key
-                if opening := d.get("openingPages"):
-                    people[person_id]["shareImage"] = {"src":opening["shareSrc"], "alt":line(opening["shareAlt"])}
-            href=f'studi/{slug}/index.html'+('#'+chapter if chapter else '')
-            gallery.append({"id":record["id"],"title":title,"date":record["date"],"plates":[key],"sourceId":source,"topic":record["topic"],"note":line(record["note"]),"related":[{"href":href,"label":line(section_title)}],"rightsNote":line(record["rights"])})
+                sharing_image = photo if photo.get("shareSrc") else d.get("openingPages")
+                if sharing_image:
+                    people[person_id]["shareImage"] = {"src":sharing_image["shareSrc"], "alt":line(sharing_image["shareAlt"])}
+            href=f'studi/{slug}/index.html'+('#'+anchor if anchor else '')
+            gallery.append({"id":record["id"],"title":title,"date":line(record["date"]),"plates":[key],"sourceId":source,"topic":line(record["topic"]),"note":line(record["note"]),"related":[{"href":href,"label":line(section_title)}],"rightsNote":line(record["rights"])})
         path = SITE/"studi"/slug/"index.html"
         path.parent.mkdir(parents=True,exist_ok=True)
         path.write_text(gazetteer(d,names,chapter_titles) if "places" in d else chapters_page(d,names))

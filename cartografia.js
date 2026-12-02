@@ -42,6 +42,7 @@ const satelliteMap = {
     {id:"gorizia",label:"Gorizia",lon:13.62381075,lat:45.94329995,lx:30,ly:5,align:"start",mobile:{lx:1.5,ly:14.2,align:"start"}},
     {id:"borovnica",label:"Borovnica",lon:14.36444,lat:45.91752,lx:48,ly:8,align:"start",mobile:{lx:98.5,ly:4,align:"end"}},
     {id:"trieste",label:"Trieste",lon:13.7685138889,lat:45.6493166667,lx:34,ly:17,align:"start",mobile:{lx:1.5,ly:34.6,align:"start"}},
+    {id:"basovizza",label:"Basovizza / Bazovica",mapLabels:{it:"Basovizza",sl:"Bazovica",en:"Basovizza"},lon:13.8639,lat:45.6439,lx:52,ly:19,align:"start",mobile:{lx:98.5,ly:28,align:"end"}},
     {id:"capodistria",label:"Capodistria",lon:13.7296,lat:45.54694,lx:29,ly:41,align:"end",mobile:{lx:1.5,ly:44.8,align:"start"}},
     {id:"istria",label:"Labinci",mapLabels:{it:"Santa Domenica di Visinada",sl:"Labinci",en:"Labinci"},mapLabelLines:{it:["Santa Domenica","di Visinada"]},lon:13.6913889,lat:45.2975,lx:18,ly:40,align:"end",mobile:{lx:1.5,ly:65,align:"start"}},
     {id:"pisino",label:"Pisino",lon:13.93945,lat:45.23917,lx:31,ly:43,align:"end",mobile:{lx:98.5,ly:44.8,align:"end"}},
@@ -55,7 +56,10 @@ const satelliteMap = {
     {id:"grado",label:"Grado",mapLabels:{it:"Grado",sl:"Gradež",en:"Grado / Gradež"},lon:13.40323,lat:45.67774,lx:22,ly:31,align:"center",mobile:{lx:47,ly:19,align:"center"}},
     {id:"tomaj",label:"Tomadio",mapLabels:{it:"Tomadio",sl:"Tomaj",en:"Tomadio / Tomaj"},lon:13.85306,lat:45.75583,lx:20,ly:14,align:"start",mobile:{lx:52,ly:8,align:"center"}},
     {id:"pirano",label:"Pirano",mapLabels:{it:"Pirano",sl:"Piran",en:"Piran / Pirano"},lon:13.57056,lat:45.52778,lx:7,ly:44,align:"start",mobile:{lx:49,ly:40,align:"center"}},
+    {id:"giurizzani",label:"Giurizzani / Juricani",mapLabels:{it:"Giurizzani",sl:"Juricani",en:"Juricani"},lon:13.5917108,lat:45.4064209,lx:25,ly:26,align:"center",mobile:{lx:25,ly:31,align:"center"}},
+    {id:"materada",label:"Matterada / Materada",mapLabels:{it:"Matterada",sl:"Materada",en:"Materada"},lon:13.6166667,lat:45.4,lx:37,ly:28,align:"start",mobile:{lx:75,ly:28,align:"center"}},
     {id:"santa-croce-trieste",label:"Santa Croce / Križ",mapLabels:{it:"Santa Croce",sl:"Križ",en:"Santa Croce / Križ"},lon:13.6928,lat:45.7347,lx:29,ly:22,align:"center",mobile:{lx:49,ly:61,align:"center"}},
+    {id:"aurisina-nabrezina",label:"Aurisina / Nabrežina",mapLabels:{it:"Aurisina",sl:"Nabrežina",en:"Aurisina"},lon:13.6786,lat:45.7475,lx:40,ly:35,align:"center",mobile:{lx:48,ly:50,align:"center"}},
     {id:"rovigno",label:"Rovigno",mapLabels:{it:"Rovigno",sl:"Rovinj",en:"Rovinj / Rovigno"},lon:13.63457,lat:45.08268,lx:12,ly:52,align:"start",mobile:{lx:49,ly:72,align:"center"}},
     {id:"isola",label:"Isola / Izola",lon:13.66014628,lat:45.53661379,lx:41,ly:26,align:"start",mobile:{lx:1.5,ly:55,align:"start"}},
     {id:"lipa",label:"Lipa · museo",mapLabels:{it:"Lippa",sl:"Lipa",en:"Lipa"},lon:14.30432,lat:45.46647,lx:48,ly:24,align:"start",manifestId:"lipa-memorial",mobile:{lx:98.5,ly:14.2,align:"end"}},
@@ -78,12 +82,14 @@ const storyGulfMap = {
     {id:"gorizia",label:"Gorizia",lon:13.62381075,lat:45.94329995,lx:47,ly:10,align:"end",mobile:{lx:47,ly:10,align:"end"}},
     {id:"monfalcone",label:"Monfalcone",lon:13.53292,lat:45.80463,lx:35,ly:35,align:"end",mobile:{lx:35,ly:39,align:"end"}},
     {id:"trieste",label:"Trieste",lon:13.7685138889,lat:45.6493166667,lx:74,ly:56,align:"start",mobile:{lx:74,ly:54,align:"start"}},
+    {...satelliteMap.spots.find(spot=>spot.id==="basovizza"),lx:90,ly:68,align:"end",mobile:{lx:91,ly:64,align:"end"}},
     {id:"capodistria",label:"Capodistria",lon:13.7296,lat:45.54694,lx:68,ly:75,align:"start",mobile:{lx:68,ly:72,align:"start"}},
     {id:"isola",label:"Isola / Izola",lon:13.66014628,lat:45.53661379,lx:51,ly:88,align:"end",mobile:{lx:51,ly:91,align:"end"}},
     {id:"gonars",label:"Gonars",lon:13.23713,lat:45.89592,lx:8,ly:23,align:"start",mobile:{lx:8,ly:23,align:"start"}},
     {...satelliteMap.spots.find(spot=>spot.id==="grado"),lx:9,ly:61,align:"start",mobile:{lx:5,ly:63,align:"start"}},
     {...satelliteMap.spots.find(spot=>spot.id==="pirano"),lx:13,ly:80,align:"start",mobile:{lx:5,ly:81,align:"start"}},
     {...satelliteMap.spots.find(spot=>spot.id==="santa-croce-trieste"),lx:53,ly:48,align:"center",mobile:{lx:45,ly:48,align:"center"}},
+    {...satelliteMap.spots.find(spot=>spot.id==="aurisina-nabrezina"),lx:63,ly:40,align:"start",mobile:{lx:98.5,ly:40,align:"end"}},
     {...satelliteMap.spots.find(spot=>spot.id==="tomaj"),lx:95,ly:27,align:"end",mobile:{lx:97,ly:26,align:"end"}}
   ]
 };
@@ -101,6 +107,8 @@ const storyRegionalMap = {
   spots:[
     {id:"istria",label:"Labinci",mapLabels:{it:"Santa Domenica di Visinada",sl:"Labinci",en:"Labinci"},mapLabelLines:{it:["Santa Domenica","di Visinada"]},lon:13.6913889,lat:45.2975,lx:4,ly:27,align:"start",mobile:{lx:4,ly:19,align:"start"}},
     {...satelliteMap.spots.find(spot=>spot.id==="pirano"),lx:5,ly:9,align:"start",mobile:{lx:48,ly:13,align:"center"}},
+    {...satelliteMap.spots.find(spot=>spot.id==="giurizzani"),lx:18,ly:14,align:"start",mobile:{lx:31,ly:3,align:"center"}},
+    {...satelliteMap.spots.find(spot=>spot.id==="materada"),lx:30,ly:22,align:"start",mobile:{lx:96,ly:26,align:"end"}},
     {...satelliteMap.spots.find(spot=>spot.id==="rovigno"),lx:4,ly:69,align:"start",mobile:{lx:48,ly:73,align:"center"}},
     {id:"parenzo",label:"Parenzo / Poreč",lon:13.59511,lat:45.225674,lx:4,ly:56,align:"start",mobile:{lx:96,ly:19,align:"end"}},
     {id:"pisino",label:"Pisino",lon:13.93945,lat:45.23917,lx:22,ly:46,align:"end",mobile:{lx:4,ly:31,align:"start"}},
