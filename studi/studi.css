@@ -72,6 +72,32 @@
 .study-page .research-shelf h3{margin:1.75rem 0 .85rem;font-size:clamp(1.3rem,2.4vw,1.8rem)}
 .source-comparison{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));gap:.9rem;margin:1.25rem 0 1.5rem}
 .source-comparison>div{border-top:2px solid var(--green);padding:.65rem .15rem 0}
+.census-table{border:0;padding:0;min-width:0;margin:1.75rem 0}
+.census-table legend{font:500 1.4rem/1.2 var(--serif);margin-bottom:.65rem}
+.census-table>input{accent-color:var(--green);margin:0 .25rem 0 0}
+.census-table>label{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;margin-right:.85rem;cursor:pointer}
+.census-table>label b,.census-table td{font-variant-numeric:tabular-nums}
+.census-table>input:checked+label{color:var(--green);font-weight:650}
+.census-table table{border-collapse:collapse;width:100%;margin-top:.65rem}
+.census-table caption{text-align:left;color:var(--mute);font-size:.92rem;padding-bottom:.4rem}
+.census-table th,.census-table td{border-bottom:1px solid var(--line);padding:.55rem .3rem;text-align:right}
+.census-table th:first-child{text-align:left}
+.census-table thead th{font-weight:650;color:var(--green);border-top:2px solid var(--green)}
+.census-table tbody th{font-weight:450}
+.census-table td{white-space:nowrap}
+.census-table .foreign-count th,.census-table .foreign-count td{border-top:2px solid var(--line)}
+@media screen{
+  .census-present:checked~.census-figures .share-citizens,
+  .census-citizens:checked~.census-figures .share-present{display:none}
+}
+@media(max-width:540px){
+  .census-table{font-size:.9rem}
+  .census-table>label{width:calc(100% - 2rem);margin-right:0}
+}
+@media print{
+  .census-table>input,.census-table>label,.census-table legend{display:none}
+  .census-table tr{break-inside:avoid}
+}
 .source-comparison dt{color:var(--mute);font-size:.87rem;line-height:1.4}
 .source-comparison dd{margin:.35rem 0 0;color:var(--ink);font:500 1.22rem/1.35 var(--serif,Georgia,serif)}
 @media(min-width:781px){.study-page .research-shelf .research-cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -148,3 +174,6 @@
 .lesson-source a,.lesson-work a{overflow-wrap:anywhere}
 .lesson-work summary{min-height:44px;padding:.65rem 0;cursor:pointer;color:var(--green);font-weight:650}
 @media print{.lesson-order>li,.lesson-source{break-inside:avoid}.lesson-work h3{break-after:avoid}}
+.paragraph-citations{display:inline-flex;gap:.12em;margin-inline-start:.3em;white-space:nowrap;vertical-align:baseline;font-size:.82em}
+.paragraph-citation{display:inline-flex;align-items:center;justify-content:center;min-width:1.55em;min-height:1.55em;color:var(--green);font-weight:650;text-underline-offset:.14em}
+.paragraph-citation:focus-visible{outline:2px solid currentColor;outline-offset:2px}

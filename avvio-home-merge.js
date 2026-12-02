@@ -5,6 +5,7 @@
   if (!data) throw new Error("The home index data did not load.");
   window.people = data.people;
   window.researchPlaceNames = data.researchPlaceNames || {};
+  window.placeStudyGuides = data.placeStudyGuides || {};
   for (const [id, place] of Object.entries(data.places || {})) {
     if (!Object.hasOwn(places, id)) places[id] = place;
   }

@@ -519,6 +519,56 @@
       "it": "Perché una partitura diventò un fatto politico? Che cosa poteva provare una lettera su una persona scomparsa? I capitoli accostano documenti, testimonianze e studi, con un rimando alla fonte per chi vuole approfondire.",
       "en": "How did a musical score become a political issue? What could a letter establish about a missing person? The chapters bring documents, testimonies and scholarship together, with references for further reading.",
       "sl": "Kako je glasbena partitura postala politično vprašanje? Kaj je bilo mogoče iz pisma izvedeti o pogrešani osebi? Poglavja povezujejo dokumente, pričevanja in raziskave ter napotujejo k virom za nadaljnje branje."
+    },
+    {
+      "it": "Percorsi e fonti",
+      "en": "Studies and sources",
+      "sl": "Študije in viri"
+    },
+    {
+      "it": "Rimando alla fonte",
+      "en": "Source reference",
+      "sl": "Napotilo na vir"
+    },
+    {
+      "it": "Su quale popolazione calcolare la quota?",
+      "en": "Which population should the share be based on?",
+      "sl": "Za katero prebivalstvo želite izračunati delež?"
+    },
+    {
+      "it": "Tutti i presenti",
+      "en": "All people present",
+      "sl": "Vsi navzoči"
+    },
+    {
+      "it": "Cittadini classificati per lingua",
+      "en": "Citizens grouped by language",
+      "sl": "Državljani po jeziku"
+    },
+    {
+      "it": "Voce del censimento",
+      "en": "Census category",
+      "sl": "Popisna rubrika"
+    },
+    {
+      "it": "Sul totale dei presenti",
+      "en": "Share of all people present",
+      "sl": "Delež vseh navzočih"
+    },
+    {
+      "it": "Sui cittadini classificati per lingua",
+      "en": "Share of citizens grouped by language",
+      "sl": "Delež med državljani, razvrščenimi po jeziku"
+    },
+    {
+      "it": "Cittadini stranieri",
+      "en": "Foreign citizens",
+      "sl": "Tuji državljani"
+    },
+    {
+      "it": "Fuori da questa base di calcolo",
+      "en": "Outside this population base",
+      "sl": "Zunaj izbrane osnove"
     }
   ]
 }

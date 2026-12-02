@@ -2,9 +2,9 @@
 
 // The home map and atlas use the same centers and EPSG:3857 projection.
 const storyPlaceScales = {
-  monfalcone:"golfo", capodistria:"golfo", isola:"golfo", gonars:"golfo", grado:"golfo", tomaj:"golfo",
+  monfalcone:"golfo", capodistria:"golfo", isola:"golfo", gonars:"golfo", grado:"golfo", tomaj:"golfo", pirano:"golfo",
   istria:"istria-quarnaro", pedena:"istria-quarnaro", lipa:"istria-quarnaro",
-  parenzo:"istria-quarnaro", beram:"istria-quarnaro",
+  parenzo:"istria-quarnaro", beram:"istria-quarnaro", rovigno:"istria-quarnaro",
   seiane:"istria-quarnaro", susgnevizza:"istria-quarnaro",
   gimino:"istria-quarnaro", bergodaz:"istria-quarnaro"
 };
@@ -121,12 +121,14 @@ function storyPlaceIndex(scale) {
     const place = storyPlaces[id];
     const mapSpot = scale === "golfo" ? storyGulfMap.spots.find(spot=>spot.id===id) : storyRegionalMap.spots.find(spot=>spot.id===id);
     const label = place?.label || mapSpot?.label || id;
-    const itemScale = place?.scale || (scale === "golfo" ? "golfo" : scale === "istria-quarnaro" ? "istria-quarnaro" : "adriatico");
+    const itemScale = scale === "adriatico" ? (place?.scale || scale) : scale;
     const route = itemScale === "golfo" ? "#vite/golfo/" : itemScale === "istria-quarnaro" ? "#vite/istria-quarnaro/" : "#vite/luogo/";
     const scaleName = itemScale === "golfo" ? "Golfo di Trieste" : itemScale === "istria-quarnaro" ? "Istria e Quarnaro" : "Adriatico";
     const hint = scale !== itemScale ? ` <span class="place-scale-hint">${scaleName}</span>` : "";
+    const content = count ? `${count} ${count === 1 ? "storia" : "storie"}` :
+      (placeStudyGuides[id]?.length ? "Percorsi e fonti" : "Scheda del luogo");
     return `<li><a id="story-place-link-${id}" href="${route}${id}">
-      <span><span>${escapeText(label)}</span>${hint}</span><small>${count} ${count === 1 ? "storia" : "storie"}</small></a></li>`;
+      <span><span>${escapeText(label)}</span>${hint}</span><small>${content}</small></a></li>`;
   }).join("");
   const title = scale === "golfo" ? "Luoghi del golfo" : scale === "istria-quarnaro" ? "Luoghi dell’Istria e del Quarnaro" : "Tutti i luoghi con storie";
   return `<nav class="story-place-index" aria-label="Luoghi con storie"><h3>${title}</h3><ul>${list}</ul></nav>`;
@@ -153,8 +155,7 @@ function setStoryScale(scale) {
 }
 
 function paintStoryPlace(id, scale = "adriatico") {
-  if (id && storyPlaces[id]?.scale === "golfo") scale = "golfo";
-  if (id && storyPlaces[id]?.scale === "istria-quarnaro") scale = "istria-quarnaro";
+  if (scale === "adriatico" && storyPlaces[id]?.scale) scale = storyPlaces[id].scale;
   setStoryScale(scale);
   const selection = main.querySelector(".story-selection");
   const placeKey = id || "";
@@ -190,6 +191,9 @@ function paintStoryPlace(id, scale = "adriatico") {
   }
   const place = places[id] || {name:storyPlaces[id]?.label || id,region:"Luogo sulla carta",intro:""};
   const isPola = id === "pola";
+  const guides = placeStudyGuides[id] || [];
+  const guideLinks = guides.length ? `<details class="map-place-guides"${entries.length ? "" : " open"}>
+    <summary>Percorsi e fonti</summary><ul>${guides.map(item => `<li><a href="${escapeText(item.href)}">${escapeText(item.title)}</a></li>`).join("")}</ul></details>` : "";
   const previewSize = isPola ? 4 : 3;
   const visible = entries.slice(0,previewSize).map(([key,p]) => `<li><a href="#vite/${key}"><span class="story-card-label">${escapeText(p.years)}</span>
     <strong>${escapeText(p.name)}</strong><span>${escapeText(p.headline)}</span>${icon("right")}</a></li>`).join("");
@@ -199,7 +203,8 @@ function paintStoryPlace(id, scale = "adriatico") {
     <h2 tabindex="-1" id="selection-title">${isPola ? "Le storie di Pola" : escapeText(storyPlaces[id].label)}</h2>
     <p class="selection-intro">${isPola ? "A Vergarolla Claudio Bronzin era sul pontile, Giuseppe Berdini in barca. In città Geppino Micheletti soccorreva i feriti. Nel dopoguerra Silvana Vellenich frequentò la scuola del campo di Laterina. Nelida Milani crebbe a Pola." : escapeText(place.intro || place.name + ". Scegli una storia per approfondire questo luogo.")}</p>
     ${isPola ? '<a class="text-action" href="dossier/vergarolla/index.html">Il dossier su Vergarolla ' + icon("right") + '</a>' : ""}
-    <ul class="selected-stories">${visible}</ul>${additional}
+    ${visible ? '<ul class="selected-stories">' + visible + '</ul>' : ""}${additional}${guideLinks}
+    <a class="text-action" href="#luoghi/${id}">Scheda del luogo ${icon("right")}</a>
     <button type="button" class="back-to-mark" data-story-point="${id}">${icon("location")} Scegli un altro luogo</button>
     ${scale === "golfo" ? '<a class="text-action selection-gulf-link" href="#vite/golfo">Tutti i luoghi del golfo ' + icon("right") + '</a>' : scale === "istria-quarnaro" ? '<a class="text-action selection-regional-link" href="#vite/istria-quarnaro">Tutti i luoghi dell’Istria e del Quarnaro ' + icon("right") + '</a>' : ""}`;
 }
@@ -211,7 +216,7 @@ function foldStoryText(value) {
 const personPlaceSearchAliases = {
   trieste:["Triest","Trst"],gorizia:["Gorica"],monfalcone:["Tržič"],capodistria:["Koper"],isola:["Izola"],
   fiume:["Rijeka"],parenzo:["Poreč"],pola:["Pula"],pisino:["Pazin"],beram:["Vermo"],arbe:["Rab","Kampor"],
-  split:["Spalato"],zara:["Zadar"],pedena:["Pićan"],rovigno:["Rovinj"],albona:["Labin"],buie:["Buje"]
+  split:["Spalato"],zara:["Zadar"],pedena:["Pićan"],rovigno:["Rovinj"],pirano:["Piran"],albona:["Labin"],buie:["Buje"]
 };
 
 function personPlaceSearchTerms(person) {

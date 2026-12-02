@@ -1,0 +1,589 @@
+{
+  "id": "censimento-1910",
+  "title": {
+    "it": "Contare le lingue nel 1910",
+    "en": "Counting languages in 1910",
+    "sl": "Štetje jezikov leta 1910"
+  },
+  "intro": {
+    "it": "Quante persone parlavano una lingua a Trieste o a Gorizia nel 1910? Prima di rispondere bisogna leggere le intestazioni, riconoscere il territorio e scegliere per chi calcolare la percentuale. Tre pagine del repertorio austriaco permettono di rifare i conti e scoprire che cosa sfugge alla tabella.",
+    "en": "How many people spoke a given language in Trieste / Trst or Gorizia / Gorica in 1910? The answer depends on the column heading, the territory and the population used to calculate the percentage. Three pages from the Austrian gazetteer let you work through the figures and see what the table leaves out.",
+    "sl": "Koliko ljudi je leta 1910 v Trstu ali Gorici govorilo določen jezik? Za odgovor je treba prebrati glavo preglednice, ugotoviti, katero območje zajema, in izbrati osnovo za izračun deleža. Na treh straneh avstrijskega imenika lahko sami preverite številke in vidite, česa preglednica ne pove."
+  },
+  "chapters": [
+    {
+      "id": "istruzioni",
+      "years": "1910–1918",
+      "placeId": "trieste",
+      "people": [],
+      "title": {
+        "it": "Una parola nell’intestazione",
+        "en": "One word in the heading",
+        "sl": "Beseda v glavi preglednice"
+      },
+      "paragraphs": [
+        {
+          "it": "In cima alla tavola il repertorio distingue la popolazione presente, gli stranieri e i cittadini ripartiti per Umgangssprache, la lingua usata nei rapporti quotidiani. Una persona poteva cambiare lingua passando dalla cucina alla strada o al posto di lavoro. La tabella stampata le assegna una sola casella. Perciò da queste somme non si possono ricavare né il numero dei bilingui né le convinzioni nazionali di una famiglia.",
+          "en": "The heading distinguishes the population present, foreign citizens and citizens grouped by Umgangssprache, the language of everyday interaction. A person might use different languages in the kitchen, in the street or at work. On the printed table there is only one entry per person. Its totals cannot tell us how many people were bilingual or what national loyalties a family held.",
+          "sl": "Glava preglednice razlikuje med navzočim prebivalstvom, tujimi državljani in državljani, razvrščenimi po občevalnem jeziku (Umgangssprache). Človek je lahko doma, na ulici in pri delu uporabljal različne jezike. V natisnjeni preglednici mu pripada le eno polje. Iz seštevkov ne moremo ugotoviti, koliko ljudi je bilo dvojezičnih ali kako se je neka družina narodno opredeljevala."
+        },
+        {
+          "it": "C’è una seconda difficoltà. La pagina VI delle istruzioni spiega che chi parlava italiano, ladino o friulano veniva registrato in una rubrica comune. Nelle tavole successive l’intestazione è abbreviata in italiano. Il totale rimane lo stesso anche quando una parte del nome della categoria scompare dalla pagina.",
+          "en": "There is a second difficulty. Page VI of the instructions says that speakers of Italian, Ladin or Friulian were recorded in a common category. In the tables the heading is shortened to Italian. The total stays the same even though part of the category’s name disappears from view.",
+          "sl": "Na strani VI navodil je pojasnjena še ena podrobnost. Govorce italijanščine, ladinščine ali furlanščine so zajeli v skupni rubriki. V preglednicah je njeno ime skrajšano na italijanščino. Seštevek ostane enak, čeprav na strani dela imena rubrike ni več."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Spezialortsrepertorium für das Österreichisch-Illyrische Küstenland, S. VI",
+          "url": "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=8",
+          "by": "K. k. Statistische Zentralkommission · SIstory",
+          "date": "1918",
+          "detail": {
+            "it": "Nella parte inferiore della pagina le istruzioni spiegano che cosa comprende l’intestazione italienisch e come il volume la abbrevia.",
+            "en": "Towards the bottom of the page, the instructions explain what the heading italienisch covers and how the volume abbreviates it.",
+            "sl": "Na spodnjem delu strani je pojasnjeno, kaj zajema oznaka italienisch in kako jo je izdajatelj v preglednicah skrajšal."
+          }
+        },
+        {
+          "title": "Spezialortsrepertorium für das Österreichisch-Illyrische Küstenland, S. 1",
+          "url": "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=15",
+          "by": "K. k. Statistische Zentralkommission · SIstory",
+          "date": "1918",
+          "detail": {
+            "it": "A pagina 1 la riga dell’intero comune precede quella della città. La nota 2 registra a parte le persone a bordo delle navi.",
+            "en": "On printed page 1 the whole municipality appears before the row for the city proper. Footnote 2 records the people on board ships separately.",
+            "sl": "Na tiskani strani 1 je vrstica za celotno občino pred vrstico za samo mesto. Opomba 2 posebej navaja ljudi na ladjah."
+          }
+        },
+        {
+          "title": "Spezialortsrepertorium für das Österreichisch-Illyrische Küstenland",
+          "url": "https://www.sistory.si/eng/publication/836",
+          "by": "K. k. Statistische Zentralkommission · SIstory",
+          "date": "1918",
+          "detail": {
+            "it": "Il portale storico sloveno SIstory mette a disposizione il volume tedesco, lo collega al censimento del 31 dicembre 1910 e contrassegna la digitalizzazione come opera di pubblico dominio.",
+            "en": "The Slovenian history portal SIstory provides the German volume, identifies the census date as 31 December 1910 and marks the digitised work as public domain.",
+            "sl": "Slovenski zgodovinski portal SIstory objavlja nemško izdajo, jo povezuje s popisom 31. decembra 1910 in digitalizirano delo označuje kot javno domeno."
+          }
+        },
+        {
+          "title": "Zgodovinski pogledi na zadnje državno ljudsko štetje v Avstrijskem primorju 1910",
+          "by": "Založba ZRC · ZRC SAZU",
+          "url": "https://zalozba.zrc-sazu.si/sl/publikacije/zgodovinski-pogledi-na-zadnje-drzavno-ljudsko-stetje-v-avstrijskem-primorju-1910",
+          "detail": {
+            "it": "Il volume ricostruisce il dibattito sulla domanda linguistica prima del censimento, i controlli del 1911 e l’impiego successivo delle cifre nelle rivendicazioni territoriali.",
+            "en": "The volume follows the debate over the language question before the census, the reviews in 1911 and later uses of the figures in territorial claims.",
+            "sl": "Knjiga obravnava razprave o jezikovni rubriki pred popisom, preverjanja leta 1911 in poznejšo uporabo številk pri ozemeljskih zahtevah."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=15",
+          "https://zalozba.zrc-sazu.si/sl/publikacije/zgodovinski-pogledi-na-zadnje-drzavno-ljudsko-stetje-v-avstrijskem-primorju-1910"
+        ],
+        [
+          "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=8"
+        ]
+      ],
+      "facsimile": {
+        "src": "assets/censimento-1910-istruzioni.webp",
+        "width": 1621,
+        "height": 2400,
+        "title": {
+          "it": "Le istruzioni per la lingua d’uso",
+          "en": "The instructions for everyday language",
+          "sl": "Navodila za občevalni jezik"
+        },
+        "sourceLabel": {
+          "it": "Apri la pagina nel volume completo",
+          "en": "Open the page in the complete volume",
+          "sl": "Odpri stran v celotni knjigi"
+        },
+        "alt": {
+          "it": "Pagina VI delle istruzioni tedesche. Nel terzultimo capoverso compare l’espressione Italienisch-Ladinisch.",
+          "en": "Page VI of the German instructions. The third paragraph from the end includes the expression Italienisch-Ladinisch.",
+          "sl": "Stran VI nemških navodil. V tretjem odstavku od spodaj se pojavi izraz Italienisch-Ladinisch."
+        },
+        "caption": {
+          "it": "Istruzioni del repertorio, Vienna 1918, p. VI. L’indicazione sulle lingue si trova nella metà inferiore della pagina. Digitalizzazione SIstory.",
+          "en": "Instructions in the Vienna 1918 gazetteer, p. VI. The language note is in the lower half of the page. Digitisation by SIstory.",
+          "sl": "Navodila v imeniku, Dunaj 1918, str. VI. Pojasnilo o jezikih je v spodnji polovici strani. Digitalizacija SIstory."
+        },
+        "url": "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=8",
+        "license": "Public Domain Mark 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "catalogue": {
+          "id": "censo-1910-istruzioni",
+          "originalTitle": "Spezialortsrepertorium für das Österreichisch-Illyrische Küstenland, S. VI",
+          "title": {
+            "it": "Le istruzioni per la lingua d’uso",
+            "en": "The instructions for everyday language",
+            "sl": "Navodila za občevalni jezik"
+          },
+          "by": "K. k. Statistische Zentralkommission · SIstory",
+          "date": "1918",
+          "topic": "Giornali e libri",
+          "note": {
+            "it": "Nella parte inferiore della pagina le istruzioni spiegano che cosa comprende l’intestazione italienisch e come il volume la abbrevia.",
+            "en": "Towards the bottom of the page, the instructions explain what the heading italienisch covers and how the volume abbreviates it.",
+            "sl": "Na spodnjem delu strani je pojasnjeno, kaj zajema oznaka italienisch in kako jo je izdajatelj v preglednicah skrajšal."
+          },
+          "rights": {
+            "it": "SIstory applica il Public Domain Mark 1.0 al volume digitalizzato. Riproduzione di una pagina intera in scala di grigi.",
+            "en": "SIstory applies the Public Domain Mark 1.0 to the digitised volume. A complete page is reproduced in greyscale.",
+            "sl": "SIstory digitaliziranemu delu pripisuje oznako Public Domain Mark 1.0. Prikazana je celotna stran v sivinskem prikazu."
+          },
+          "license": "Public Domain Mark 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+        }
+      }
+    },
+    {
+      "id": "trieste",
+      "years": "1910",
+      "placeId": "trieste",
+      "people": [],
+      "title": {
+        "it": "Trieste e i due denominatori",
+        "en": "Trieste and its two denominators",
+        "sl": "Trst in dva imenovalca"
+      },
+      "paragraphs": [
+        {
+          "it": "Nella prima riga della pagina 1 si leggono 229.510 presenti nel comune di Trieste. La colonna all’estrema destra ne conta 38.597 fra gli stranieri. La somma delle cinque caselle linguistiche dà quindi 190.913. Nella riga seguente in grassetto il centro urbano da solo conta 160.993 persone. Quando si confrontano due statistiche, anche il confine del territorio deve coincidere.",
+          "en": "The first row on page 1 gives 229,510 people present in the municipality of Trieste / Trst. The far-right column counts 38,597 of them as foreign citizens. The five language columns therefore add up to 190,913. In the next bold row the city proper alone has 160,993 inhabitants. Comparing two statistics also requires checking that they cover the same territory.",
+          "sl": "Prva vrstica na strani 1 navaja 229.510 navzočih v tržaški občini. V skrajnem desnem stolpcu je med njimi 38.597 tujih državljanov. Seštevek petih jezikovnih stolpcev je zato 190.913. V naslednji krepko natisnjeni vrstici je za ožje mesto navedenih 160.993 ljudi. Kadar primerjamo dve statistiki, moramo preveriti tudi meje območja, na katero se nanašata."
+        },
+        {
+          "it": "La rubrica italiana comprende 118.959 persone. Cambiando la base qui sotto, la loro quota passa dal 51,8% dei presenti al 62,3% dei cittadini classificati per lingua. Il numero di persone è identico. Una nota a piè di pagina segnala inoltre 1.240 persone censite sulle navi, per le quali mancavano informazioni più dettagliate. Il repertorio le registra a parte.",
+          "en": "The Italian column has 118,959 people. Switching the base below changes their share from 51.8% of everyone present to 62.3% of citizens assigned a language. The number of people stays the same. A footnote records a further 1,240 people counted aboard ships, for whom more detailed information was unavailable. The gazetteer reports these separately.",
+          "sl": "V italijanski rubriki je 118.959 ljudi. S spremembo osnove spodaj se njihov delež spremeni z 51,8 % vseh navzočih na 62,3 % državljanov, razvrščenih po jeziku. Število oseb ostane enako. Opomba pod črto omenja še 1.240 ljudi, ki so jih popisali na ladjah in za katere ni bilo podrobnejših podatkov. V imeniku so navedeni posebej."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Spezialortsrepertorium für das Österreichisch-Illyrische Küstenland, S. 1",
+          "url": "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=15",
+          "by": "K. k. Statistische Zentralkommission · SIstory",
+          "date": "1918",
+          "detail": {
+            "it": "A pagina 1 la riga dell’intero comune precede quella della città. La nota 2 registra a parte le persone a bordo delle navi.",
+            "en": "On printed page 1 the whole municipality appears before the row for the city proper. Footnote 2 records the people on board ships separately.",
+            "sl": "Na tiskani strani 1 je vrstica za celotno občino pred vrstico za samo mesto. Opomba 2 posebej navaja ljudi na ladjah."
+          }
+        },
+        {
+          "title": "Spezialortsrepertorium für das Österreichisch-Illyrische Küstenland, S. VI",
+          "url": "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=8",
+          "by": "K. k. Statistische Zentralkommission · SIstory",
+          "date": "1918",
+          "detail": {
+            "it": "Nella parte inferiore della pagina le istruzioni spiegano che cosa comprende l’intestazione italienisch e come il volume la abbrevia.",
+            "en": "Towards the bottom of the page, the instructions explain what the heading italienisch covers and how the volume abbreviates it.",
+            "sl": "Na spodnjem delu strani je pojasnjeno, kaj zajema oznaka italienisch in kako jo je izdajatelj v preglednicah skrajšal."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=15"
+        ],
+        [
+          "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=15",
+          "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=8"
+        ]
+      ],
+      "censusTable": {
+        "present": 229510,
+        "foreign": 38597,
+        "languages": [
+          {
+            "label": {
+              "it": "Tedesco",
+              "en": "German",
+              "sl": "Nemščina"
+            },
+            "count": 11856
+          },
+          {
+            "label": {
+              "it": "Italiano, inclusa la categoria ladino-friulana",
+              "en": "Italian, including the Ladin–Friulian category",
+              "sl": "Italijanščina, vključno z ladinsko-furlansko skupino"
+            },
+            "count": 118959
+          },
+          {
+            "label": {
+              "it": "Sloveno",
+              "en": "Slovene",
+              "sl": "Slovenščina"
+            },
+            "count": 56916
+          },
+          {
+            "label": {
+              "it": "Serbo-croato",
+              "en": "Serbo-Croatian",
+              "sl": "Srbohrvaščina"
+            },
+            "count": 2403
+          },
+          {
+            "label": {
+              "it": "Altre lingue",
+              "en": "Other languages",
+              "sl": "Drugi jeziki"
+            },
+            "count": 779
+          }
+        ],
+        "caption": {
+          "it": "Comune di Trieste, 31 dicembre 1910",
+          "en": "Municipality of Trieste / Trst, 31 December 1910",
+          "sl": "Občina Trst, 31. december 1910"
+        }
+      },
+      "facsimile": {
+        "src": "assets/censimento-1910-trieste.webp",
+        "width": 1760,
+        "height": 2600,
+        "title": {
+          "it": "La tavola di Trieste",
+          "en": "The Trieste table",
+          "sl": "Preglednica za Trst"
+        },
+        "sourceLabel": {
+          "it": "Apri la pagina nel volume completo",
+          "en": "Open the page in the complete volume",
+          "sl": "Odpri stran v celotni knjigi"
+        },
+        "alt": {
+          "it": "Prima pagina delle tavole, con il comune di Trieste, la città e sei rioni. La colonna per gli stranieri è all’estrema destra.",
+          "en": "First page of tables with the municipality, city proper and six districts of Trieste. Foreign citizens have a separate column at far right.",
+          "sl": "Prva stran preglednic s tržaško občino, mestom in šestimi okraji. Skrajno desno je ločen stolpec za tuje državljane."
+        },
+        "caption": {
+          "it": "Trieste, pagina stampata 1, pagina 15 del PDF. Le persone a bordo delle navi compaiono nella nota 2. SIstory.",
+          "en": "Trieste / Trst, printed page 1, PDF page 15. The people aboard ships appear in footnote 2. SIstory.",
+          "sl": "Trst, tiskana stran 1, stran 15 v PDF-ju. Ljudje na ladjah so navedeni v opombi 2. SIstory."
+        },
+        "url": "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=15",
+        "license": "Public Domain Mark 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "catalogue": {
+          "id": "censo-1910-trieste",
+          "originalTitle": "Spezialortsrepertorium für das Österreichisch-Illyrische Küstenland, S. 1",
+          "title": {
+            "it": "La tavola di Trieste",
+            "en": "The Trieste table",
+            "sl": "Preglednica za Trst"
+          },
+          "by": "K. k. Statistische Zentralkommission · SIstory",
+          "date": "1918",
+          "topic": "Giornali e libri",
+          "note": {
+            "it": "A pagina 1 la riga dell’intero comune precede quella della città. La nota 2 registra a parte le persone a bordo delle navi.",
+            "en": "On printed page 1 the whole municipality appears before the row for the city proper. Footnote 2 records the people on board ships separately.",
+            "sl": "Na tiskani strani 1 je vrstica za celotno občino pred vrstico za samo mesto. Opomba 2 posebej navaja ljudi na ladjah."
+          },
+          "rights": {
+            "it": "SIstory applica il Public Domain Mark 1.0 al volume digitalizzato. Riproduzione di una pagina intera in scala di grigi.",
+            "en": "SIstory applies the Public Domain Mark 1.0 to the digitised volume. A complete page is reproduced in greyscale.",
+            "sl": "SIstory digitaliziranemu delu pripisuje oznako Public Domain Mark 1.0. Prikazana je celotna stran v sivinskem prikazu."
+          },
+          "license": "Public Domain Mark 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+        }
+      }
+    },
+    {
+      "id": "gorizia",
+      "years": "1910",
+      "placeId": "gorizia",
+      "people": [],
+      "title": {
+        "it": "Trentuno case a Campagnuzza",
+        "en": "Thirty-one houses in Campagnuzza",
+        "sl": "Enaintrideset hiš v Campagnuzzi"
+      },
+      "paragraphs": [
+        {
+          "it": "Il totale per la città statutaria di Gorizia è di 30.995 presenti. In basso, sotto i rioni, compare in corpo molto più piccolo il nome Campagnuzza seguito da due cifre, 31 e 238. La pagina VII delle istruzioni dà l’ordine di lettura. Il primo numero indica le case, il secondo gli abitanti. Per quella località il volume permette dunque di contare 31 case e 238 persone.",
+          "en": "The total for the statutory city of Gorizia / Gorica is 30,995 people present. Below the districts, set in much smaller type, is the name Campagnuzza followed by 31 and 238. Page VII of the instructions gives the reading order. The first figure counts houses, the second inhabitants. For this locality the volume therefore gives 31 houses and 238 people.",
+          "sl": "V statutarni Gorici so našteli 30.995 navzočih ljudi. Pod mestnimi predeli je v precej manjšem tisku zapisana Campagnuzza, za imenom pa številki 31 in 238. Na strani VII navodil izvemo njun vrstni red. Prva pomeni število hiš, druga število prebivalcev. Za ta del mesta lahko torej razberemo 31 hiš in 238 ljudi."
+        },
+        {
+          "it": "Le colonne per lingua d’uso appartengono alla tabella soprastante. Il piccolo elenco delle località non le ripete. Il dato cittadino non permette di assegnare una lingua ai 238 abitanti di Campagnuzza. Decenni dopo, i documenti sugli alloggi per gli esuli descriveranno nello stesso quartiere famiglie e case con tutt’altro scopo amministrativo.",
+          "en": "The language columns belong to the table above. The small list of localities does not repeat them. City figures therefore cannot assign a language to the 238 people in Campagnuzza. Decades later, records on housing for exiles in the same neighbourhood would describe families and homes for a different administrative purpose.",
+          "sl": "Jezikovni stolpci pripadajo zgornji preglednici. V krajšem seznamu krajev spodaj teh stolpcev ni. Iz mestnih podatkov zato ne moremo razbrati jezika 238 prebivalcev Campagnuzze. Desetletja pozneje so v isti četrti nastali dokumenti o nastanitvi beguncev, v katerih so upravni organi družine in stanovanja popisovali za drug namen."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Spezialortsrepertorium für das Österreichisch-Illyrische Küstenland, S. 5",
+          "url": "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=19",
+          "by": "K. k. Statistische Zentralkommission · SIstory",
+          "date": "1918",
+          "detail": {
+            "it": "La riga in grassetto dà i totali della città statutaria. Campagnuzza compare in basso, nell’elenco delle parti dell’abitato.",
+            "en": "The bold row gives the totals for the statutory city. Campagnuzza appears near the foot of the page in the list of constituent localities.",
+            "sl": "Krepko natisnjena vrstica podaja seštevek za statutarno mesto. Campagnuzza je pri dnu strani na seznamu delov naselja."
+          }
+        },
+        {
+          "title": "Spezialortsrepertorium für das Österreichisch-Illyrische Küstenland, S. VII",
+          "url": "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=9",
+          "by": "K. k. Statistische Zentralkommission · SIstory",
+          "date": "1918",
+          "detail": {
+            "it": "Nelle istruzioni, il paragrafo sulle cifre dopo il nome di una località spiega l’ordine di case e abitanti.",
+            "en": "In the instructions, the paragraph on the numbers following the name of a locality explains the order of houses and inhabitants.",
+            "sl": "V navodilih je v odstavku o številkah za imenom kraja pojasnjeno zaporedje hiš in prebivalcev."
+          }
+        },
+        {
+          "title": "Diego Kuzmin e Francesca Santoro, Il villaggio dell’esule. Storia della Campagnuzza e della sua chiesa",
+          "url": "https://www.anvgd.it/campagnuzza-da-villaggio-dellesule-a-borgo-di-gorizia/",
+          "detail": {
+            "it": "Edizioni ANVGD, Gorizia, 2007, pp. 16–18: il volume trascrive la delibera municipale n. 480-49 del 21 aprile 1949. La pagina ANVGD del volume del 2021 presenta la successiva ricostruzione e i suoi autori; non ospita il PDF del libro del 2007.",
+            "sl": "Edizioni ANVGD, Gorica, 2007, str. 16–18: knjiga objavlja prepis občinskega sklepa št. 480-49 z dne 21. aprila 1949. Stran ANVGD o knjigi iz leta 2021 predstavlja poznejšo raziskavo in njene avtorice; PDF knjige iz leta 2007 ni priložen.",
+            "en": "Edizioni ANVGD, Gorizia, 2007, pp. 16–18: the book transcribes municipal decision no. 480-49 of 21 April 1949. The ANVGD page for the 2021 book introduces the later study and its authors; it does not host the 2007 book PDF."
+          },
+          "by": {
+            "it": "Diego Kuzmin e Francesca Santoro",
+            "en": "Diego Kuzmin and Francesca Santoro",
+            "sl": "Diego Kuzmin in Francesca Santoro"
+          },
+          "date": "2007"
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=19",
+          "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=9"
+        ],
+        [
+          "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=19",
+          "https://www.anvgd.it/campagnuzza-da-villaggio-dellesule-a-borgo-di-gorizia/"
+        ]
+      ],
+      "extraRoutes": [
+        {
+          "href": "studi/campagnuzza/index.html#terreno-e-alloggi",
+          "title": {
+            "it": "Campagnuzza nel dopoguerra, il terreno e gli alloggi",
+            "en": "Campagnuzza after the war, land and housing",
+            "sl": "Campagnuzza po vojni, zemljišče in stanovanja"
+          }
+        }
+      ],
+      "censusTable": {
+        "present": 30995,
+        "foreign": 1704,
+        "languages": [
+          {
+            "label": {
+              "it": "Tedesco",
+              "en": "German",
+              "sl": "Nemščina"
+            },
+            "count": 3238
+          },
+          {
+            "label": {
+              "it": "Italiano, inclusa la categoria ladino-friulana",
+              "en": "Italian, including the Ladin–Friulian category",
+              "sl": "Italijanščina, vključno z ladinsko-furlansko skupino"
+            },
+            "count": 14812
+          },
+          {
+            "label": {
+              "it": "Sloveno",
+              "en": "Slovene",
+              "sl": "Slovenščina"
+            },
+            "count": 10790
+          },
+          {
+            "label": {
+              "it": "Serbo-croato",
+              "en": "Serbo-Croatian",
+              "sl": "Srbohrvaščina"
+            },
+            "count": 78
+          },
+          {
+            "label": {
+              "it": "Altre lingue",
+              "en": "Other languages",
+              "sl": "Drugi jeziki"
+            },
+            "count": 373
+          }
+        ],
+        "caption": {
+          "it": "Città statutaria di Gorizia, 31 dicembre 1910",
+          "en": "Statutory city of Gorizia / Gorica, 31 December 1910",
+          "sl": "Statutarno mesto Gorica, 31. december 1910"
+        }
+      },
+      "facsimile": {
+        "src": "assets/censimento-1910-gorizia.webp",
+        "width": 1771,
+        "height": 2600,
+        "title": {
+          "it": "La tavola di Gorizia",
+          "en": "The Gorizia table",
+          "sl": "Preglednica za Gorico"
+        },
+        "sourceLabel": {
+          "it": "Apri la pagina nel volume completo",
+          "en": "Open the page in the complete volume",
+          "sl": "Odpri stran v celotni knjigi"
+        },
+        "alt": {
+          "it": "Pagina 5 del repertorio, con i totali di Gorizia in alto. Sotto la tabella principale appare Campagnuzza con le cifre 31–238.",
+          "en": "Page 5 of the gazetteer, with totals for Gorizia at the top. Below the main table Campagnuzza is followed by 31–238.",
+          "sl": "Peta stran imenika s seštevki za Gorico na vrhu. Pod glavno preglednico je za imenom Campagnuzza zapisano 31–238."
+        },
+        "caption": {
+          "it": "Gorizia, pagina stampata 5, pagina 19 del PDF. L’elenco di località ha una propria intestazione sopra i nomi in corpo piccolo. SIstory.",
+          "en": "Gorizia / Gorica, printed page 5, PDF page 19. The list of localities has its own heading above the names in smaller type. SIstory.",
+          "sl": "Gorica, tiskana stran 5, stran 19 v PDF-ju. Seznam delov naselja ima svoj naslov nad imeni v manjšem tisku. SIstory."
+        },
+        "url": "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=19",
+        "license": "Public Domain Mark 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "catalogue": {
+          "id": "censo-1910-gorizia",
+          "originalTitle": "Spezialortsrepertorium für das Österreichisch-Illyrische Küstenland, S. 5",
+          "title": {
+            "it": "La tavola di Gorizia",
+            "en": "The Gorizia table",
+            "sl": "Preglednica za Gorico"
+          },
+          "by": "K. k. Statistische Zentralkommission · SIstory",
+          "date": "1918",
+          "topic": "Giornali e libri",
+          "note": {
+            "it": "La riga in grassetto dà i totali della città statutaria. Campagnuzza compare in basso, nell’elenco delle parti dell’abitato.",
+            "en": "The bold row gives the totals for the statutory city. Campagnuzza appears near the foot of the page in the list of constituent localities.",
+            "sl": "Krepko natisnjena vrstica podaja seštevek za statutarno mesto. Campagnuzza je pri dnu strani na seznamu delov naselja."
+          },
+          "rights": {
+            "it": "SIstory applica il Public Domain Mark 1.0 al volume digitalizzato. Riproduzione di una pagina intera in scala di grigi.",
+            "en": "SIstory applies the Public Domain Mark 1.0 to the digitised volume. A complete page is reproduced in greyscale.",
+            "sl": "SIstory digitaliziranemu delu pripisuje oznako Public Domain Mark 1.0. Prikazana je celotna stran v sivinskem prikazu."
+          },
+          "license": "Public Domain Mark 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+        }
+      }
+    },
+    {
+      "id": "la-revisione",
+      "years": "1910–1911",
+      "placeId": "trieste",
+      "people": [],
+      "title": {
+        "it": "Prima che i numeri andassero in stampa",
+        "en": "Before the figures went to press",
+        "sl": "Preden so številke šle v tisk"
+      },
+      "paragraphs": [
+        {
+          "it": "A Trieste ci fu una contestazione sul modo in cui l’amministrazione comunale aveva registrato la lingua d’uso. Seguirono verifiche municipali e una revisione delle autorità statali nell’autunno 1911. Il repertorio pubblicato a Vienna nel 1918 presenta i risultati finali. Le sue colonne, da sole, non mostrano quante rettifiche fossero passate per gli uffici.",
+          "en": "In Trieste / Trst the way the city administration had registered everyday language came under challenge. Municipal checks were followed by a state revision in autumn 1911. The gazetteer published in Vienna in 1918 gives the final results. Its columns alone do not show how many corrections went through the offices.",
+          "sl": "V Trstu je način, kako je občinska uprava evidentirala občevalni jezik, sprožil spor. Občinskemu preverjanju je jeseni 1911 sledila državna revizija. Imenik, ki je leta 1918 izšel na Dunaju, navaja končne rezultate. Iz samih stolpcev ni razvidno, koliko popravkov so obravnavali v uradih."
+        },
+        {
+          "it": "Lo storico Ivica Pletikosić ha studiato una scatola conservata nell’Archivio di Stato di Trieste. Vi ha contato 10.320 foglietti relativi a 22.791 persone e li ha messi in relazione con la revisione statale del 1911. Un foglietto poteva riguardare più di una persona. La scatola documenta il lavoro di revisione. Per leggere la storia di una famiglia occorrerebbe ritrovarla nei singoli atti.",
+          "en": "The historian Ivica Pletikosić examined a box at the State Archives of Trieste. He counted 10,320 slips concerning 22,791 people and related them to the state revision of 1911. A slip could cover more than one person. The box documents the process of revision. Tracing a particular family would mean locating its members in the individual records.",
+          "sl": "Zgodovinar Ivica Pletikosić je v Državnem arhivu v Trstu preučil škatlo z 10.320 listki, na katerih je navedenih 22.791 oseb. Gradivo je povezal z državno revizijo iz leta 1911. En listek se je lahko nanašal na več ljudi. Škatla osvetljuje potek revizije. Če bi hoteli slediti posamezni družini, bi morali njene člane poiskati v posameznih zapisih."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Revizije popisa prebivalstva Trsta iz leta 1910",
+          "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-1R7SDK28",
+          "by": "Ivica Pletikosić · Annales, Series historia et sociologia",
+          "date": "2006",
+          "detail": {
+            "it": "Alle pp. 477–482 Pletikosić ricostruisce le revisioni e data i foglietti di correzione conservati nell’Archivio di Stato di Trieste. La tabella 1 riassume il materiale della scatola esaminata.",
+            "en": "On pp. 477–482 Pletikosić reconstructs the revisions and dates the correction slips held by the State Archives of Trieste. Table 1 summarises the contents of the box examined.",
+            "sl": "Na str. 477–482 Pletikosić rekonstruira revizije in datira listke s popravki, ki jih hrani Državni arhiv v Trstu. V preglednici 1 povzame vsebino preučene škatle."
+          }
+        },
+        {
+          "title": "Zgodovinski pogledi na zadnje državno ljudsko štetje v Avstrijskem primorju 1910",
+          "by": "Založba ZRC · ZRC SAZU",
+          "url": "https://zalozba.zrc-sazu.si/sl/publikacije/zgodovinski-pogledi-na-zadnje-drzavno-ljudsko-stetje-v-avstrijskem-primorju-1910",
+          "detail": {
+            "it": "Il volume ricostruisce il dibattito sulla domanda linguistica prima del censimento, i controlli del 1911 e l’impiego successivo delle cifre nelle rivendicazioni territoriali.",
+            "en": "The volume follows the debate over the language question before the census, the reviews in 1911 and later uses of the figures in territorial claims.",
+            "sl": "Knjiga obravnava razprave o jezikovni rubriki pred popisom, preverjanja leta 1911 in poznejšo uporabo številk pri ozemeljskih zahtevah."
+          }
+        },
+        {
+          "title": "Spezialortsrepertorium für das Österreichisch-Illyrische Küstenland",
+          "url": "https://www.sistory.si/eng/publication/836",
+          "by": "K. k. Statistische Zentralkommission · SIstory",
+          "date": "1918",
+          "detail": {
+            "it": "Il portale storico sloveno SIstory mette a disposizione il volume tedesco, lo collega al censimento del 31 dicembre 1910 e contrassegna la digitalizzazione come opera di pubblico dominio.",
+            "en": "The Slovenian history portal SIstory provides the German volume, identifies the census date as 31 December 1910 and marks the digitised work as public domain.",
+            "sl": "Slovenski zgodovinski portal SIstory objavlja nemško izdajo, jo povezuje s popisom 31. decembra 1910 in digitalizirano delo označuje kot javno domeno."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.dlib.si/details/URN:NBN:SI:DOC-1R7SDK28",
+          "https://zalozba.zrc-sazu.si/sl/publikacije/zgodovinski-pogledi-na-zadnje-drzavno-ljudsko-stetje-v-avstrijskem-primorju-1910",
+          "https://www.sistory.si/eng/publication/836"
+        ],
+        [
+          "https://www.dlib.si/details/URN:NBN:SI:DOC-1R7SDK28"
+        ]
+      ]
+    }
+  ],
+  "people": [],
+  "openingPages": {
+    "pages": [
+      {
+        "chapter": "trieste",
+        "preview": "assets/censimento-1910-trieste-420.webp",
+        "label": {
+          "it": "Trieste · pagina 1",
+          "en": "Trieste / Trst · page 1",
+          "sl": "Trst · stran 1"
+        }
+      },
+      {
+        "chapter": "gorizia",
+        "preview": "assets/censimento-1910-gorizia-420.webp",
+        "label": {
+          "it": "Gorizia · pagina 5",
+          "en": "Gorizia / Gorica · page 5",
+          "sl": "Gorica · stran 5"
+        }
+      }
+    ],
+    "caption": {
+      "it": "Due tavole dello stesso repertorio, pubblicato a Vienna nel 1918. Scegli una pagina per leggerne le colonne.",
+      "en": "Two pages from the same gazetteer, published in Vienna in 1918. Choose a page to examine its columns.",
+      "sl": "Dve preglednici iz istega imenika, ki je izšel na Dunaju leta 1918. Izberite stran za ogled stolpcev."
+    },
+    "shareSrc": "assets/censimento-1910-condivisione.jpg",
+    "shareAlt": {
+      "it": "Le intestazioni e le prime righe delle tavole di Trieste e Gorizia.",
+      "en": "Headings and first rows of the Trieste and Gorizia census tables.",
+      "sl": "Glavi in prve vrstice preglednic za Trst in Gorico."
+    }
+  }
+}

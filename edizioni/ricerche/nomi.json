@@ -1347,6 +1347,149 @@
           "claudio-giraldi"
         ]
       }
+    },
+    {
+      "id": "pirano",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Pirano"
+        },
+        {
+          "lang": "sl",
+          "name": "Piran"
+        }
+      ],
+      "note": {
+        "it": "Il Comune usa le due forme sulla stessa riga dell’indirizzo. La carta indica il centro di Pirano. Il Museo delle Saline si trova più a sud, nel territorio di Sicciole, fra i bacini di Fontanigge.",
+        "en": "The municipality uses both names on the same line of its address. The map marks the town centre of Piran / Pirano. The Salt-making Museum lies further south in the Fontanigge salt fields at Sečovlje / Sicciole.",
+        "sl": "Občina v naslovu navaja obe imeni. Točka na zemljevidu označuje središče Pirana. Muzej solinarstva leži južneje, med solnimi polji v predelu Fontanigge v Sečovljah."
+      },
+      "sources": [
+        {
+          "title": "Katalog informacij javnega značaja",
+          "by": "Občina Piran / Comune di Pirano",
+          "url": "https://www.piran.si/katalogjavnegaznacaja",
+          "detail": {
+            "it": "L’indirizzo del municipio riporta in sloveno e italiano tanto la piazza quanto il nome del comune.",
+            "en": "The municipal address gives both the square and the town in Slovene and Italian.",
+            "sl": "V uradnem naslovu občine sta ime trga in ime kraja zapisana v slovenščini in italijanščini."
+          }
+        },
+        {
+          "title": "Piran · GeoNames 3193341",
+          "by": "GeoNames",
+          "url": "https://www.geonames.org/3193341",
+          "detail": {
+            "it": "Il punto dell’abitato è a 45,52778° N e 13,57056° E.",
+            "en": "The settlement point is at 45.52778° N, 13.57056° E.",
+            "sl": "Točka naselja je pri 45,52778° s. š. in 13,57056° v. d."
+          }
+        },
+        {
+          "title": "Muzej solinarstva",
+          "by": "Pomorski muzej Sergej Mašera Piran",
+          "url": "https://pomorskimuzej.si/sl/razstave/stalne/muzej-solinarstva",
+          "detail": {
+            "it": "Il museo individua le case dei salinai lungo il canale Giassi a Fontanigge e descrive la funzione dei locali.",
+            "en": "The museum locates the salt workers’ houses alongside the Giassi Canal in Fontanigge and describes how their rooms were used.",
+            "sl": "Muzej umešča solinarske hiše ob kanal Giassi v Fontaniggah in opisuje rabo njihovih prostorov."
+          }
+        },
+        {
+          "title": "Vzpostavitev katastra lastnikov piranskih solin leta 1816",
+          "by": "Marko Bonin · Arhivi",
+          "date": "2019",
+          "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-N26D61ZL"
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Costa istriana settentrionale",
+          "en": "Northern Istrian coast",
+          "sl": "Severna istrska obala"
+        },
+        "years": "1816–2026",
+        "intro": {
+          "it": "Per molte famiglie di Pirano l’estate si svolgeva fra due case. Dal centro costiero si partiva per abitare presso le vasche del sale a Sicciole. A Fontanigge alcune di quelle case si possono ancora leggere piano per piano.",
+          "en": "For many families from Piran / Pirano, summer meant moving between two homes. They left the coastal town to live beside the salt pans at Sečovlje / Sicciole. In Fontanigge some of those houses can still be read floor by floor.",
+          "sl": "Številne piranske družine so poleti zamenjale bivališče. Iz obalnega mesta so se preselile k solnim poljem v Sečovljah. V Fontaniggah nekatere od teh hiš še danes pripovedujejo o življenju solinarjev."
+        },
+        "text": {
+          "it": "Il museo conserva quattro case restaurate lungo il canale Giassi. Una era un magazzino. In altre tre le famiglie abitavano al piano superiore. Questa distribuzione degli spazi aiuta a capire perché lavoro, acqua e vita domestica lasciassero tracce negli stessi edifici.",
+          "en": "The museum preserves four restored houses beside the Giassi Canal. One was a storehouse. In the other three, families lived upstairs. The layout helps explain why work, water and domestic life left traces in the same buildings.",
+          "sl": "Ob kanalu Giassi muzej predstavlja štiri obnovljene hiše. Ena je bila skladišče, v drugih treh pa so družine prebivale v nadstropju. Razporeditev prostorov kaže, zakaj so delo, voda in domače življenje pustili sledi v istih stavbah."
+        },
+        "people": []
+      }
+    },
+    {
+      "id": "rovigno",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Rovigno"
+        },
+        {
+          "lang": "hr",
+          "name": "Rovinj"
+        },
+        {
+          "lang": "sl",
+          "name": "Rovinj"
+        }
+      ],
+      "note": {
+        "it": "Sul sito municipale compaiono le forme Rovinj e Rovigno. Per seguire una famiglia si può cercare l’una e l’altra. Per la storia del lavoro è altrettanto importante cercare la fabbrica nelle lingue dei suoi archivi.",
+        "en": "Rovinj and Rovigno both appear in the municipality’s name. Either can help trace a family. For labour history, it also helps to search for the tobacco factory in the languages used in the archives.",
+        "sl": "V imenu mesta se pojavljata obliki Rovinj in Rovigno. Pri iskanju sledi za družino sta uporabni obe. Pri zgodovini dela je koristno iskati tudi ime tobačne tovarne v jezikih arhivskih virov."
+      },
+      "sources": [
+        {
+          "title": "Grad Rovinj-Rovigno / Città di Rovinj-Rovigno",
+          "by": "Grad Rovinj-Rovigno / Città di Rovinj-Rovigno",
+          "url": "https://www.rovinj-rovigno.hr/it/"
+        },
+        {
+          "title": "Rovinj · GeoNames 3191518",
+          "by": "GeoNames",
+          "url": "https://www.geonames.org/3191518/rovinj.html",
+          "detail": {
+            "it": "La carta usa il punto dell’abitato, 45,08268° N e 13,63457° E. Per trovare l’edificio della manifattura occorre consultare una pianta urbana.",
+            "en": "The map uses the settlement point, 45.08268° N, 13.63457° E. Finding the factory building itself requires a town plan.",
+            "sl": "Zemljevid uporablja točko naselja, 45,08268° s. š. in 13,63457° v. d. Za lego same tovarniške stavbe je potreben mestni načrt."
+          }
+        },
+        {
+          "title": "Tvornica duhana Rovinj d. o. o.",
+          "by": "Leksikografski zavod Miroslav Krleža",
+          "url": "https://tehnika.lzmk.hr/tvornica-duhana-rovinj-d-d/"
+        },
+        {
+          "title": "Rovinjske tabakine",
+          "by": "Martina Ivančić · Istrapedia",
+          "url": "https://www.istrapedia.hr/en/natuknice/1732/rovinjske-tabacchine"
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Costa occidentale dell’Istria",
+          "en": "Western coast of Istria",
+          "sl": "Zahodna obala Istre"
+        },
+        "years": "1872–2022",
+        "intro": {
+          "it": "Nel 1872 aprì a Rovigno una manifattura tabacchi. Fra le prime operaie ricordate nei registri figurano Maria Longo e Maria Devescovi. A più di un secolo di distanza il loro mestiere è entrato anche nel repertorio teatrale.",
+          "en": "A tobacco factory opened in Rovinj / Rovigno in 1872. Maria Longo and Maria Devescovi were among the first women recorded on its workforce. More than a century later the workers’ trade also reached the stage.",
+          "sl": "Leta 1872 so v Rovinju odprli tobačno tovarno. Med prvimi delavkami, vpisanimi v njene knjige, sta bili Maria Longo in Maria Devescovi. Več kot stoletje pozneje je njihovo delo našlo pot tudi na gledališki oder."
+        },
+        "text": {
+          "it": "La fabbrica impiegava soprattutto donne. Nei registri si possono seguire singole assunzioni, mentre le fotografie della collezione museale mostrano persone e spazi di lavoro. Lo spettacolo Le tabacchine riprende la memoria del mestiere dal punto di vista di una compagnia teatrale contemporanea.",
+          "en": "Most of the factory workers were women. Entries in the workforce registers can identify individual hires, while the museum’s photographs show people and workspaces. In Le tabacchine, a contemporary theatre company revisits the workers’ lives.",
+          "sl": "V tovarni so bile zaposlene predvsem ženske. V knjigah zaposlenih je mogoče slediti posameznim zaposlitvam, na muzejskih fotografijah pa vidimo ljudi in delovne prostore. V predstavi Le tabacchine sodobna gledališka skupina oživlja spomin na delo tobačnih delavk."
+        },
+        "people": []
+      }
     }
   ],
   "storyPlaces": [
@@ -1666,6 +1809,23 @@
       "nameSource": {
         "title": "Slovenski eksonimi",
         "url": "https://www.gov.si/assets/organi-v-sestavi/GURS/Dokumenti/Delovna_telesa/KSZI/Publikacije/Slovenski_eksonimi1.pdf#page=108"
+      }
+    },
+    {
+      "place": "Pirano",
+      "id": "pirano",
+      "note": {
+        "it": "Dal porto di Pirano le famiglie raggiungevano in barca le saline. I racconti raccolti da Špela Pahor descrivono il trasferimento stagionale.",
+        "en": "Families travelled by boat from Piran / Pirano to the salt pans. Accounts collected by Špela Pahor describe the seasonal move.",
+        "sl": "Iz piranskega pristanišča so se družine s čolni preselile v soline. Zgodbe, ki jih je zbrala Špela Pahor, opisujejo to sezonsko selitev."
+      },
+      "study": [
+        "saline-di-pirano",
+        "casa-e-famiglia"
+      ],
+      "nameSource": {
+        "title": "Občina Piran / Comune di Pirano",
+        "url": "https://www.piran.si/katalogjavnegaznacaja"
       }
     }
   ]

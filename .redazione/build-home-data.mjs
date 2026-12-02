@@ -3,6 +3,7 @@ import {fileURLToPath} from "node:url";
 import path from "node:path";
 import vm from "node:vm";
 import {expandAppScripts} from "./atlas-shell.mjs";
+import {validateStoryPeriod} from "./story-period.mjs";
 
 const site = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const html = expandAppScripts(await readFile(path.join(site, "index.html"), "utf8"));
@@ -52,11 +53,13 @@ for (const mapName of ["satelliteMap", "storyGulfMap", "storyRegionalMap"]) {
   }
 }
 
-const full = vm.runInContext("({people, places, eras, parallelReadings, researchPlaceNames})", context);
+const full = vm.runInContext("({people, places, eras, parallelReadings, researchPlaceNames, placeStudyGuides})", context);
 const personFields = ["name", "place", "placeId", "eraId", "years", "headline", "teaser",
-  "otherPlaceIds", "publishedOn"];
+  "otherPlaceIds", "publishedOn", "storyPeriod"];
+const optionalPersonFields = new Set(["otherPlaceIds", "publishedOn", "storyPeriod"]);
 const people = Object.fromEntries(Object.entries(full.people).map(([id, person]) => {
-  const missing = personFields.filter(field => field !== "otherPlaceIds" && field !== "publishedOn" &&
+  const storyPeriod = validateStoryPeriod(id, person.years, person.storyPeriod);
+  const missing = personFields.filter(field => !optionalPersonFields.has(field) &&
     typeof person[field] !== "string");
   if (missing.length) throw new Error(`${id} is missing home fields: ${missing.join(", ")}`);
   if (!Object.hasOwn(full.places, person.placeId)) {
@@ -64,7 +67,8 @@ const people = Object.fromEntries(Object.entries(full.people).map(([id, person])
   }
   const entry = {};
   for (const field of personFields) {
-    if (person[field] !== undefined) entry[field] = person[field];
+    const value = field === "storyPeriod" ? storyPeriod : person[field];
+    if (value !== undefined) entry[field] = value;
   }
   if (!entry.otherPlaceIds) entry.otherPlaceIds = [];
   return [id, entry];
@@ -88,4 +92,4 @@ const parallelReadings = Object.fromEntries(Object.entries(full.parallelReadings
   [id, {title: item.title, places: item.places, people: item.people}]));
 
 process.stdout.write(JSON.stringify({people, places, eras, parallelReadings,
-  researchPlaceNames: full.researchPlaceNames}));
+  researchPlaceNames: full.researchPlaceNames, placeStudyGuides: full.placeStudyGuides}));

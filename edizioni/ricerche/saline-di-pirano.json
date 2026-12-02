@@ -1,0 +1,334 @@
+{
+  "id": "saline-di-pirano",
+  "title": {
+    "it": "Una stagione nelle saline di Pirano",
+    "en": "A season in the Piran salt pans",
+    "sl": "Sezona v piranskih solinah"
+  },
+  "intro": {
+    "it": "D’estate intere famiglie lasciavano Pirano in barca per abitare sui fondi delle saline. Un catasto del 1816 permette di contarne le vasche. I ricordi raccolti da Špela Pahor raccontano che cosa entrava in barca con le persone e quando i bambini tornavano a scuola. Nel 2026 la salinara Tia Friedel descrive il proprio turno di lavoro.",
+    "en": "In summer, whole families left Piran / Pirano by boat to live out at the salt pans. An 1816 register makes it possible to count the basins. Memories collected by Špela Pahor describe what the families took on board and when the children returned to school. In 2026 salt worker Tia Friedel describes her working day.",
+    "sl": "Cele družine so poleti iz Pirana s čolni odhajale živet v soline. Kataster iz leta 1816 omogoča štetje solnih bazenov. Iz spominov, ki jih je zbrala Špela Pahor, izvemo, kaj so družine naložile v čolne in kdaj so se otroci vrnili v šolo. Leta 2026 je svoj delovnik opisala solinarka Tia Friedel."
+  },
+  "chapters": [
+    {
+      "id": "catasto-1816",
+      "years": "1816–1825",
+      "placeId": "pirano",
+      "title": {
+        "it": "Il catasto conta gli impianti",
+        "en": "The cadastre counts the salt pans",
+        "sl": "Kataster šteje solna polja"
+      },
+      "paragraphs": [
+        {
+          "it": "Nel 1816 il «Catastico de Proprietari de Saline e Salineri del vecchio e nuovo Stabilimento delle Saline» registrò i fondi e i titolari delle saline di Pirano. Il riepilogo riprodotto da Marko Bonin conta 148 proprietari, 406 fondi e 4.854 kavedini, cioè bacini di cristallizzazione. È un inventario amministrativo: da solo non racconta la giornata di una famiglia.",
+          "en": "In 1816 the “Catastico de Proprietari de Saline e Salineri del vecchio e nuovo Stabilimento delle Saline” recorded the salt fields and their owners. Marko Bonin’s published summary counts 148 owners, 406 salt fields and 4,854 kavedini, or crystallisation basins. This is an administrative inventory; by itself it does not tell us how a family spent its day.",
+          "sl": "Leta 1816 je kataster »Catastico de Proprietari de Saline e Salineri del vecchio e nuovo Stabilimento delle Saline« popisal solne fonde in njihove lastnike. Povzetek, ki ga je objavil Marko Bonin, navaja 148 lastnikov, 406 fondov in 4.854 kavedinov oziroma kristalizacijskih bazenov. To je upravni popis, ki sam po sebi ne pove, kako je potekal dan posamezne družine."
+        },
+        {
+          "it": "Nel 1825 il quadro comprendeva 525 fondi, 7.054 kavedini e 512 case. Bonin ricava dalle carte circa 4.000 persone al lavoro: 1.297 salinai con brevetto, 293 senza, 1.210 donne e 1.200 bambini. Il totale rende visibile il contributo di donne e minori, ma non attribuisce a ciascuno un nome o una mansione precisa.",
+          "en": "By 1825 the records counted 525 salt fields, 7,054 kavedini and 512 houses. Bonin reports about 4,000 people working in the salt pans: 1,297 licensed salt-makers, 293 without a licence, 1,210 women and 1,200 children. The figures make women’s and children’s work visible, but do not give each person a name or a specific task.",
+          "sl": "Leta 1825 je popis zajemal 525 fondov, 7.054 kavedinov in 512 hiš. Bonin iz arhivskih virov navaja približno 4.000 ljudi, ki so delali v solinah: 1.297 solinarjev s patentom, 293 brez njega, 1.210 žensk in 1.200 otrok. Številke pokažejo delo žensk in otrok, ne povedo pa imen ali posameznih nalog."
+        },
+        {
+          "it": "Per il 1816 l’articolo presenta anche una somma per zone di 5.834 kavedini e un piano di ampliamento che avrebbe portato il totale a 6.345. Bonin ipotizza che la differenza dipenda da bacini appena costruiti ma non ancora pronti alla produzione. Qui i conteggi sono tenuti distinti: misurano impianti attivi, nuove costruzioni e progetto, non un’unica cifra equivalente.",
+          "en": "For 1816 the article also gives a zonal total of 5,834 kavedini and an expansion plan that would have brought the total to 6,345. Bonin suggests that the difference may include newly built basins that were not yet ready for production. The figures are kept separate here: they describe working basins, new construction and a plan, not one equivalent total.",
+          "sl": "Članek za leto 1816 navaja tudi seštevek po območjih, 5.834 kavedinov, ter načrt širitve, ki bi skupno število povečal na 6.345. Bonin domneva, da razlika vključuje na novo zgrajene bazene, ki še niso bili pripravljeni za pridelavo. Številke zato ostajajo ločene: opisujejo delujoče bazene, novogradnje in načrt, ne istega skupnega obsega."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://dlib.si/details/URN:NBN:SI:DOC-N26D61ZL",
+          "https://www.arhivsko-drustvo.si/wp-content/uploads/Arhivi_p/Arhivi_2019-1.pdf#page=111"
+        ],
+        [
+          "https://dlib.si/details/URN:NBN:SI:DOC-N26D61ZL"
+        ],
+        [
+          "https://dlib.si/details/URN:NBN:SI:DOC-N26D61ZL"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Vzpostavitev katastra lastnikov piranskih solin leta 1816",
+          "url": "https://dlib.si/details/URN:NBN:SI:DOC-N26D61ZL",
+          "by": "Marko Bonin · Arhivi 42, no. 1",
+          "date": "2019",
+          "detail": {
+            "it": "Articolo basato sul fondo SI PAK PI 225, unità archivistiche 33, 52 e 91 dell’unità di Pirano del Pokrajinski arhiv Koper. Il catasto è citato come «Catastico de Proprietari de Saline e Salineri del vecchio e nuovo Stabilimento delle Saline dell’anno 1816»; la pagina 109 dell’articolo riproduce un foglio e i riepiloghi dell’originale.",
+            "en": "Article based on fonds SI PAK PI 225, archival units 33, 52 and 91 at the Piran unit of Pokrajinski arhiv Koper. The cadastre is cited as “Catastico de Proprietari de Saline e Salineri del vecchio e nuovo Stabilimento delle Saline dell’anno 1816”; page 109 of the article reproduces a folio and summaries from the original.",
+            "sl": "Članek temelji na fondu SI PAK PI 225, arhivskih enotah 33, 52 in 91 v piranski enoti Pokrajinskega arhiva Koper. Kataster je naveden kot »Catastico de Proprietari de Saline e Salineri del vecchio e nuovo Stabilimento delle Saline dell’anno 1816«; na strani 109 članka sta prikazana list in povzetka iz izvirnika."
+          }
+        },
+        {
+          "title": "Arhivi, letnik 42, št. 1 · str. 109",
+          "url": "https://www.arhivsko-drustvo.si/wp-content/uploads/Arhivi_p/Arhivi_2019-1.pdf#page=111",
+          "by": "Marko Bonin · Arhivsko društvo Slovenije",
+          "date": "2019",
+          "detail": {
+            "it": "La pagina stampata 109 riproduce il riepilogo del catasto. La numerazione del PDF dell’editore lo colloca a pagina 111.",
+            "en": "Printed page 109 reproduces the cadastral summary. It is page 111 of the publisher’s PDF.",
+            "sl": "Na tiskani strani 109 je objavljen povzetek podatkov iz katastra. V založnikovem PDF-ju je to stran 111."
+          }
+        }
+      ],
+      "people": []
+    },
+    {
+      "id": "modernizzazione-lera",
+      "years": "1903–1904",
+      "placeId": "pirano",
+      "title": {
+        "it": "Lera cambia ritmo",
+        "en": "Lera changes its rhythm",
+        "sl": "Lera spremeni ritem"
+      },
+      "paragraphs": [
+        {
+          "it": "La ricostruzione delle saline non avvenne allo stesso modo in ogni settore. Il Parco di Sicciole colloca nel 1903 l’acquisto dei fondi dai piccoli proprietari e nel 1904 la riforma della Lera: più bacini di cristallizzazione furono riuniti in letti più grandi e il sale venne raccolto ogni sette o otto giorni, invece che ogni giorno. In seguito si tornò alla raccolta quotidiana.",
+          "en": "The salt pans were not rebuilt in the same way in every sector. The Sečovlje Park dates the purchase of salt fields from small owners to 1903 and the redesign of Lera to 1904: several crystallisation basins were joined into larger beds, and salt was harvested every seven or eight days instead of daily. Daily harvesting returned later.",
+          "sl": "Soline niso prenovili enako v vseh predelih. Krajinski park Sečovlje navaja, da je vlada leta 1903 odkupila fonde malih lastnikov, leta 1904 pa preuredila Lero: več kristalizacijskih gred so združili v večje, sol pa so pobirali vsakih sedem ali osem dni namesto vsak dan. Pozneje so znova uvedli dnevno pobiranje."
+        },
+        {
+          "it": "Il registro nazionale del patrimonio descrive l’introduzione del cosiddetto «metodo di Ston» a Lera all’inizio del Novecento: la salamoia arrivava già preparata e servivano meno bacini e meno addetti. La tecnica tradizionale rimase invece visibile a Fontanigge, dove oggi si trova il museo. Lera e Fontanigge appartengono alle saline di Pirano, ma non sono un unico campo né ebbero sempre lo stesso ritmo di lavoro.",
+          "en": "The national heritage register describes the introduction of the so-called “Ston method” at Lera in the early twentieth century: brine arrived already prepared, so fewer basins and fewer workers were needed. The traditional method remained visible at Fontanigge, where the museum stands today. Lera and Fontanigge belong to the Piran salt pans, but they are separate sectors and did not always share the same work rhythm.",
+          "sl": "Register žive dediščine opisuje uvedbo tako imenovanega »stonskega načina« na Leri na začetku 20. stoletja: solinarji so dobili že pripravljeno slanico, zato je bilo potrebnih manj bazenov in delavcev. Tradicionalni postopek je ostal predstavljen v Fontaniggeh, kjer danes stoji muzej. Lera in Fontanigge sta del piranskih solin, vendar sta ločena predela in nista imela vedno enakega delovnega ritma."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.kpss.si/kultura/soline-skozi-cas"
+        ],
+        [
+          "https://www.gov.si/assets/ministrstva/MK/DEDISCINA/NESNOVNA/RNSD_SI/Rzd-02_00042.pdf"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Soline skozi čas",
+          "url": "https://www.kpss.si/kultura/soline-skozi-cas",
+          "by": "Krajinski park Sečoveljske soline",
+          "detail": {
+            "it": "Cronologia del parco: acquisto dei fondi da piccoli proprietari nel 1903; riassetto di Lera nel 1904; raccolta ogni 7–8 giorni, in seguito di nuovo quotidiana.",
+            "en": "Park timeline: salt fields bought from small owners in 1903; Lera redesigned in 1904; harvesting every 7–8 days, later daily again.",
+            "sl": "Časovnica parka: odkup fondov od malih lastnikov leta 1903, preureditev Lere leta 1904, pobiranje soli vsakih 7–8 dni in pozneje znova vsak dan."
+          }
+        },
+        {
+          "title": "Tradicionalno pridelovanje morske soli · register žive kulturne dediščine, EID 2-00042",
+          "url": "https://www.gov.si/assets/ministrstva/MK/DEDISCINA/NESNOVNA/RNSD_SI/Rzd-02_00042.pdf",
+          "by": "Ministrstvo za kulturo Republike Slovenije",
+          "date": "2015-08-12",
+          "detail": {
+            "it": "Il registro colloca il metodo di Ston a Lera all’inizio del Novecento e descrive la riduzione delle fasi e dei lavoratori rispetto alla tecnica tradizionale.",
+            "en": "The register dates the Ston method at Lera to the early twentieth century and describes fewer stages and workers than under the traditional method.",
+            "sl": "Register postavlja stonski način na Lero na začetek 20. stoletja ter opisuje manj postopkov in delavcev kot pri tradicionalnem postopku."
+          }
+        }
+      ],
+      "people": [],
+      "extraRoutes": [
+        {
+          "href": "studi/nomi/index.html#pirano",
+          "title": {
+            "it": "Pirano nel repertorio dei luoghi",
+            "en": "Piran / Pirano in the gazetteer",
+            "sl": "Piran v imeniku krajev"
+          }
+        }
+      ]
+    },
+    {
+      "id": "casa-e-famiglia",
+      "years": "aprile–settembre, fino al 1955",
+      "placeId": "pirano",
+      "title": {
+        "it": "Una casa, una famiglia, una stagione",
+        "en": "A house, a family, a season",
+        "sl": "Hiša, družina in sezona"
+      },
+      "paragraphs": [
+        {
+          "it": "A Fontanigge la casa salinara serviva a due bisogni: il piano superiore ospitava la famiglia e quello inferiore custodiva il sale. I salinai lo raccoglievano ogni giorno e lo conservavano al piano terra; alla fine della stagione lo portavano al magazzino centrale. Il catasto del 1816 conta impianti e proprietari; la casa documentata dal museo mostra come il lavoro entrava nello spazio domestico, senza identificare una famiglia precisa.",
+          "en": "At Fontanigge, the salt-pan house served two needs: the upper floor housed the family and the lower floor stored the salt. Salt-makers harvested it daily and kept it on the ground floor; at the end of the season they carried it to the central warehouse. The 1816 cadastre counts installations and owners, while the museum’s documented house shows how work entered domestic space without identifying a particular family.",
+          "sl": "V Fontaniggeh je solinarska hiša služila dvema namenoma: v nadstropju je živela družina, v pritličju pa so hranili sol. Solinarji so jo pobirali vsak dan in shranjevali v pritličju; ob koncu sezone so jo odpeljali v osrednje skladišče. Kataster iz leta 1816 šteje naprave in lastnike, muzejsko predstavljena hiša pa pokaže, kako je delo vstopalo v dom, ne da bi razkrila posamezno družino."
+        },
+        {
+          "it": "Le storie di vita raccolte da Špela Pahor tra il 1982 e il 2009 descrivono famiglie che caricavano i propri beni sulle barche intorno alla festa di San Giorgio, il 24 aprile, e si trasferivano ai fondi per l’estate. I bambini aiutavano nei campi; con l’apertura della scuola la famiglia rientrava a Pirano. Pahor scrive che questo spostamento stagionale durò fino al 1955.",
+          "en": "The life stories collected by Špela Pahor between 1982 and 2009 describe families loading their belongings onto boats around St George’s feast day, 24 April, then moving to the salt fields for the summer. Children helped in the pans; when school reopened, the family returned to Piran. Pahor writes that this seasonal move continued until 1955.",
+          "sl": "Življenjske zgodbe, ki jih je Špela Pahor zbrala med letoma 1982 in 2009, opisujejo družine, ki so okoli praznika sv. Jurija, 24. aprila, naložile svoje stvari na barke in se za poletje preselile na soline. Otroci so pomagali pri delu; ob začetku šole se je družina vrnila v Piran. Pahor piše, da so se tako selili do leta 1955."
+        },
+        {
+          "it": "Dalle cucine delle saline provengono altri ricordi. Accanto agli orti e alle galline, Pahor ritrova il pesce, il radicchio e la polenta. In alcune case si cuoceva il pane. Queste memorie raccolte in momenti diversi permettono di ricostruire la stagione anche attraverso il cibo.",
+          "en": "The kitchens of the salt pans left their own memories. Alongside vegetable gardens and chickens, Pahor found accounts of fish, radicchio and polenta. Some houses baked their own bread. Together the memories collected over several years offer another way into a summer at the salt pans.",
+          "sl": "Svoj pečat so v spominih pustile tudi solinarske kuhinje. Špela Pahor ob vrtovih in kokoših omenja ribe, radič in polento. V nekaterih hišah so pekli kruh. Spomini, ki jih je zbirala več let, odkrivajo poletno sezono tudi skozi hrano."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://pomorskimuzej.si/sl/razstave/stalne/muzej-solinarstva",
+          "https://www.gov.si/assets/ministrstva/MK/DEDISCINA/NESNOVNA/RNSD_SI/Rzd-02_00042.pdf"
+        ],
+        [
+          "https://pomorskimuzej.si/uploads/files/Izvestja/izvestja-11.pdf"
+        ],
+        [
+          "https://pomorskimuzej.si/uploads/files/Izvestja/izvestja-11.pdf"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Muzej solinarstva",
+          "url": "https://pomorskimuzej.si/sl/razstave/stalne/muzej-solinarstva",
+          "by": "Pomorski muzej Sergej Mašera Piran",
+          "detail": {
+            "it": "Descrive quattro case restaurate alle Fontanigge lungo il canale Giassi: tre avevano al piano superiore spazi abitativi per famiglie di salinai; una fu adibita a magazzino del sale nel dopoguerra.",
+            "en": "Describes four restored houses at Fontanigge beside the Giassi channel: three had family living spaces upstairs; one became a salt store after the war.",
+            "sl": "Opisuje štiri obnovljene hiše v Fontaniggeh ob kanalu Giassi: v treh so bili v nadstropju bivalni prostori družin, ena pa je bila po vojni namenjena skladiščenju soli."
+          }
+        },
+        {
+          "title": "Tradicionalno pridelovanje morske soli · register žive kulturne dediščine, EID 2-00042",
+          "url": "https://www.gov.si/assets/ministrstva/MK/DEDISCINA/NESNOVNA/RNSD_SI/Rzd-02_00042.pdf",
+          "by": "Ministrstvo za kulturo Republike Slovenije",
+          "date": "2015-08-12",
+          "detail": {
+            "it": "La scheda spiega che il sale veniva raccolto ogni giorno, conservato al piano terra delle case salinare e trasferito al magazzino centrale dopo la stagione.",
+            "en": "The register says salt was harvested daily, stored on the ground floor of salt-maker houses and taken to the central warehouse after the season.",
+            "sl": "Register navaja, da so sol pobirali vsak dan, jo shranjevali v pritličju solinarskih hiš in jo po sezoni odpeljali v osrednje skladišče."
+          }
+        },
+        {
+          "title": "Piran, mesto paolanov in pripadnikov drugih agrarnih panog",
+          "url": "https://pomorskimuzej.si/uploads/files/Izvestja/izvestja-11.pdf",
+          "by": "Špela Pahor · Izvestja Pomorskega muzeja Piran, no. 3",
+          "date": "2011",
+          "detail": {
+            "it": "L’autrice dice che usa storie di vita raccolte fra il 1982 e il 2009. Le pagine 27–28 del PDF descrivono trasferimento stagionale, lavoro dei bambini, cucina e pane; quel passo non nomina l’informatore o la famiglia.",
+            "en": "The author states that she draws on life stories collected between 1982 and 2009. PDF pages 27–28 describe seasonal moves, children’s work, food and bread; the passage does not name its informant or household.",
+            "sl": "Avtorica navaja, da se opira na življenjske zgodbe, zbrane med letoma 1982 in 2009. Strani 27–28 v PDF-ju opisujejo sezonsko selitev, delo otrok, prehrano in peko kruha; odlomek ne navede imena informatorke ali družine."
+          }
+        }
+      ],
+      "people": [],
+      "yearsLabel": {
+        "it": "Da aprile a settembre, fino al 1955",
+        "en": "April to September, until 1955",
+        "sl": "Od aprila do septembra, do leta 1955"
+      }
+    },
+    {
+      "id": "glas-danesnje-solinarke",
+      "years": "2026",
+      "placeId": "pirano",
+      "title": {
+        "it": "Una salinara parla del lavoro di oggi",
+        "en": "A salt-maker speaks about work today",
+        "sl": "Solinarka govori o današnjem delu"
+      },
+      "paragraphs": [
+        {
+          "it": "Nel reportage di Urška Mlinarič pubblicato il 26 luglio 2026, Tia Friedel è presentata come una salinara di Pirano che lavora a Sicciole. Racconta di essere rientrata dall’Irlanda dopo dieci anni, di iniziare alle cinque del mattino e di riprendere il lavoro dopo le ore più calde; anche a casa continua a pensare all’acqua dei bacini e al sale in formazione.",
+          "en": "In Urška Mlinarič’s report, published on 26 July 2026, Tia Friedel is introduced as a salt-maker from Piran working at Sečovlje. She says she returned from Ireland after ten years, starts work at five in the morning and resumes after the hottest hours; at home she still thinks about the water in the basins and the salt forming there.",
+          "sl": "V reportaži Urške Mlinarič, objavljeni 26. julija 2026, je Tia Friedel predstavljena kot solinarka iz Pirana, ki dela v Sečovljah. Pove, da se je po desetih letih vrnila z Irske, da začne delati ob petih zjutraj in nadaljuje po najhujši vročini; tudi doma razmišlja o vodi v bazenih in nastajanju soli."
+        },
+        {
+          "it": "Friedel descrive anche una scelta personale. Di ritorno dall’Irlanda, cercava un lavoro che potesse affiancare alla sua attività di artista digitale. Nella stessa intervista la fatica dei turni convive con la soddisfazione di imparare il mestiere.",
+          "en": "Friedel also explains a personal choice. Back from Ireland, she wanted work she could combine with her practice as a digital artist. In the interview the physical strain of a shift sits alongside the satisfaction of learning the trade.",
+          "sl": "Friedel je opisala tudi osebno odločitev. Po vrnitvi z Irske je iskala delo, ki bi ga lahko združila z digitalno umetnostjo. V pogovoru poleg napora med izmeno občutimo tudi njeno zadovoljstvo ob učenju solinarskega dela."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://n1info.si/poglobljeno/vsakodnevni-maraton-s-taperini-na-nogah-in-z-gaverom-v-rokah/"
+        ],
+        [
+          "https://n1info.si/poglobljeno/vsakodnevni-maraton-s-taperini-na-nogah-in-z-gaverom-v-rokah/"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "‘Minsko polje’ v slovenskem morju, pod žgočim soncem",
+          "url": "https://n1info.si/poglobljeno/vsakodnevni-maraton-s-taperini-na-nogah-in-z-gaverom-v-rokah/",
+          "by": "Urška Mlinarič · N1 Poglobljeno",
+          "date": "2026-07-26",
+          "detail": {
+            "it": "Reportage con dichiarazioni dirette di Tia Friedel, salinara di Pirano presentata al lavoro nelle saline di Sečovlje. Racconta il rientro dall’Irlanda dopo dieci anni e il proprio ritmo di lavoro. Non è descritto come intervista registrata né come testimonianza storica.",
+            "en": "Report with direct statements by Tia Friedel, a salt-maker from Piran presented at work in the Sečovlje salt pans. She describes returning from Ireland after ten years and her work routine. It is not described as a recorded interview or historical testimony.",
+            "sl": "Reportaža z neposrednimi izjavami Tie Friedel, solinarke iz Pirana, ki dela v Sečoveljskih solinah. Opisuje vrnitev z Irske po desetih letih in svoj delovni ritem. Vir ni označen kot posnet intervju ali zgodovinsko pričevanje."
+          }
+        }
+      ],
+      "people": []
+    }
+  ],
+  "people": [],
+  "image": {
+    "src": "assets/saline-pirano-jarba-2010.jpg",
+    "width": 2848,
+    "height": 2134,
+    "title": {
+      "it": "I bacini delle saline di Sicciole",
+      "en": "The Sečovlje salt pans",
+      "sl": "Sečoveljske soline"
+    },
+    "creator": {
+      "it": "Jarba · Wikimedia Commons",
+      "en": "Jarba · Wikimedia Commons",
+      "sl": "Jarba · Wikimedia Commons"
+    },
+    "alt": {
+      "it": "Vasche rettangolari poco profonde, separate da argini; l’acqua riflette il cielo e una collina alberata chiude lo sfondo.",
+      "en": "Shallow rectangular basins separated by embankments; water reflects the sky, with a wooded hill behind them.",
+      "sl": "Plitvi pravokotni bazeni, ločeni z nasipi; voda odseva nebo, v ozadju je gozdnat hrib."
+    },
+    "credit": {
+      "it": "Saline di Sicciole, giugno 2010. Fotografia di Jarba, Wikimedia Commons. Anteprima ridimensionata, originale disponibile dalla foto.",
+      "en": "Sečovlje / Sicciole salt pans, June 2010. Photograph by Jarba, Wikimedia Commons. The preview has been resized. The photograph links to the full-size file.",
+      "sl": "Sečoveljske soline, junij 2010. Fotografija: Jarba, Wikimedia Commons. Predogled je pomanjšan, s klikom se odpre izvirna fotografija."
+    },
+    "shareSrc": "assets/saline-pirano-jarba-2010.jpg",
+    "shareAlt": {
+      "it": "I bacini delle saline di Sicciole",
+      "en": "The Sečovlje salt pans",
+      "sl": "Sečoveljske soline"
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Se%C4%8Doveljske_soline.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "catalogue": {
+      "id": "secovlje-soline-jarba-2010",
+      "title": {
+        "it": "I bacini delle saline di Sicciole",
+        "en": "The Sečovlje salt pans",
+        "sl": "Sečoveljske soline"
+      },
+      "originalTitle": "Sečoveljske soline (Slovenija)",
+      "by": {
+        "it": "Jarba · Wikimedia Commons",
+        "en": "Jarba · Wikimedia Commons",
+        "sl": "Jarba · Wikimedia Commons"
+      },
+      "date": "2010-06",
+      "topic": "Ritratti e luoghi",
+      "rights": {
+        "it": "La pagina Commons pubblica l’immagine con licenza CC BY 3.0 e, come alternativa, GNU FDL 1.2 o successiva. Per il riuso CC BY occorrono attribuzione, collegamento alla licenza e indicazione di eventuali modifiche; la copia in questo dossier non è stata modificata.",
+        "en": "The Commons page licenses the image under CC BY 3.0 and, alternatively, GNU FDL 1.2 or later. CC BY reuse requires attribution, a link to the licence and an indication of changes; the copy in this dossier is unmodified.",
+        "sl": "Stran Commons objavlja sliko pod licenco CC BY 3.0 in kot alternativo pod licenco GNU FDL 1.2 ali novejšo. Pri uporabi po CC BY je treba navesti avtorja, povezavo do licence in morebitne spremembe; kopija v tem dosjeju ni spremenjena."
+      },
+      "note": {
+        "it": "Nel 2010 gli argini separano vasche ancora visibili. Il catasto del 1816 permette di leggere altre caratteristiche del lavoro e dell’organizzazione dei fondi.",
+        "en": "The 2010 photograph shows embankments dividing visible basins. The 1816 register preserves different evidence about labour and the organisation of the salt fields.",
+        "sl": "Na fotografiji iz leta 2010 vidimo nasipe, ki razmejujejo posamezne bazene. Kataster iz leta 1816 omogoča drugačen vpogled v delo in razporeditev solnih polj."
+      },
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    "preview": {
+      "src": "assets/saline-pirano-jarba-2010-960.webp",
+      "width": 960
+    },
+    "thumb": "assets/saline-pirano-jarba-2010-480.webp"
+  }
+}

@@ -7,20 +7,23 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 import classroom
+import census_table
 
 SITE = Path(__file__).resolve().parents[1]
 DATA = SITE / "edizioni/ricerche"
 BASE = "https://dkkn96.github.io/tracce-di-confine/"
 GROUPS = {
     "Famiglie e spostamenti": ("grado-profughi", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
-    "Lavoro e città": ("corso-9", "savrinke", "servola", "ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
+    "Lavoro e città": ("saline-di-pirano", "corso-9", "savrinke", "servola", "ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
     "Scuola e lingue": ("carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
     "Guerra e persecuzioni": ("fiume-1813", "persecuzioni", "el-shatt"),
-    "Leggere le fonti": ("confronti", "trattati", "archivi", "nomi", "lessico"),
+    "Leggere le fonti": ("censimento-1910", "confronti", "trattati", "archivi", "nomi", "lessico"),
 }
 ORDER = [slug for group in GROUPS.values() for slug in group]
-FEATURED = ("grado-profughi", "carso-in-pagina", "fiume-1813", "corso-9")
+FEATURED = ("saline-di-pirano", "censimento-1910", "grado-profughi", "carso-in-pagina")
 HOME = {
+    "censimento-1910": ("1910–1918", "Trieste e Gorizia", "assets/censimento-1910-trieste.webp"),
+    "saline-di-pirano": ("1816–2026", "Pirano", "assets/saline-pirano-jarba-2010-480.webp"),
     "grado-profughi": ("1947–2023", "Grado", "assets/grado-porto-cartolina.webp"),
     "carso-in-pagina": ("1912–1927", "Slataper e Kosovel", "assets/slataper-carso-1912.webp"),
     "fiume-1813": ("1813–2024", "Fiume", "assets/fiume-marshall-dispaccio.webp"),
@@ -51,7 +54,8 @@ HOME = {
 PLACE_LABELS = {"trieste":"Trieste / Trst", "gorizia":"Gorizia / Gorica e Nova Gorica", "capodistria":"Capodistria / Koper", "pola":"Pola / Pula", "fiume":"Fiume / Rijeka", "monfalcone":"Monfalcone", "gonars":"Gonars", "istria":"Labinci", "isola":"Isola / Izola", "albona":"Albona / Labin"}
 PLACE_LABELS.update({"arbe":"Arbe / Rab", "pisino":"Pisino / Pazin", "split":"Spalato / Split", "zara":"Zara / Zadar", "pedena":"Pedena / Pićan", "parenzo":"Parenzo / Poreč", "lipa":"Lipa", "borovnica":"Borovnica", "beram":"Vermo / Beram"})
 PLACE_LABELS.update({"seiane":"Seiane / Žejane", "susgnevizza":"Susgnevizza / Šušnjevica", "gimino":"Gimino / Žminj", "bergodaz":"Bergodaz / Brgudac", "el-shatt":"El Shatt"})
-PLACE_LABELS.update({"tomaj":"Tomadio / Tomaj", "grado":"Grado / Gradež"})
+PLACE_LABELS.update({"tomaj":"Tomadio / Tomaj", "grado":"Grado / Gradež",
+                     "pirano":"Pirano / Piran", "rovigno":"Rovigno / Rovinj"})
 LANGS = {"it":"Italiano","sl":"Slovenščina","hr":"Hrvatski","de":"Deutsch","en":"English","la":"Latina","fur":"Furlan","vec":"Vèneto","hu":"Magyar","ruo":"Vlaški / Žejanski","ar":"العربية"}
 PUBLISHERS = {"gazzettaufficiale.it":"Gazzetta Ufficiale", "treaties.un.org":"United Nations Treaty Collection", "digitallibrary.un.org":"United Nations Digital Library", "doi.org":"Benedetto Zaccaria · Cold War History"}
 DATES = {"gazzettaufficiale.it/eli/gu/1920":"1920", "gazzettaufficiale.it/eli/gu/1947":"1947", "080000028028c6f9":"1947", "080000028014704f":"1954", "record/593473":"1954", "08000002800cda20":"1975–1977", "10.1080/14682745":"2019–2020"}
@@ -62,21 +66,55 @@ def src_id(url):
 def line(item):
     return item.get("it", "") if isinstance(item, dict) else str(item or "")
 
+def display_strings(value):
+    if isinstance(value, str):
+        return [value]
+    if isinstance(value, dict):
+        return [text for part in value.values() for text in display_strings(part)]
+    if isinstance(value, (list, tuple)):
+        return [text for part in value for text in display_strings(part)]
+    return [] if value is None else [str(value)]
+
+def validate_story_period(item_id, display_period, explicit_period=None):
+    if explicit_period is not None:
+        if not isinstance(explicit_period, dict):
+            raise ValueError(f'{item_id}: storyPeriod must be an object with a numeric startYear')
+        start_year = explicit_period.get("startYear")
+        end_year = explicit_period.get("endYear")
+        if type(start_year) is not int or (end_year is not None and type(end_year) is not int):
+            raise ValueError(f'{item_id}: storyPeriod must use integer startYear and optional endYear values')
+        if start_year < 1800:
+            raise ValueError(f'{item_id}: documented story period starts in {start_year}, before the 1800 atlas boundary')
+        if end_year is not None and end_year < start_year:
+            raise ValueError(f'{item_id}: storyPeriod endYear {end_year} precedes startYear {start_year}')
+        return dict(explicit_period)
+
+    years = [int(year) for value in display_strings(display_period)
+             for year in re.findall(r'(?<!\d)\d{3,4}(?!\d)', value)]
+    earlier_years = sorted({year for year in years if year < 1800})
+    if earlier_years:
+        found = ", ".join(str(year) for year in earlier_years)
+        raise ValueError(f'{item_id}: displayed dates {found} predate 1800. They may describe a person\'s life or an inventory item. Add an explicit storyPeriod={{"startYear": ..., "endYear": ...}} for the documented narrative; do not infer it from the era or display label.')
+    return None
+
 def a(href, label, attrs=""):
     return f'<a href="{escape(href,quote=True)}"{attrs}>{escape(label)}</a>'
 
-def refs(items):
+def refs(items, anchor_prefix=None):
     out = []
-    for source in items:
+    for number, source in enumerate(items, 1):
         detail = line(source.get("detail"))
         annotation = f'<p>{escape(detail)}</p>' if detail else ""
-        link = a(source["url"],source["title"],' translate="no"')
+        title_anchor = f' id="{escape(anchor_prefix + str(number) + "-titolo",quote=True)}"' if anchor_prefix else ""
+        link = a(source["url"],source["title"],title_anchor + ' translate="no"')
         attribution = [line(source.get(field)) for field in ("by","date")]
         original_byline = not isinstance(source.get("by"), dict)
         credit = " · ".join((('<span translate="no">' if i==0 and original_byline else '<span data-original-names>') + escape(part) + '</span>') for i,part in enumerate(attribution) if part)
         author = f'<small class="research-citation">{credit}</small>' if credit else ""
-        out.append(f'<li>{link}{author}{annotation}</li>')
-    return '<ul class="research-sources">' + "".join(out) + "</ul>"
+        anchor = f' id="{escape(anchor_prefix + str(number),quote=True)}"' if anchor_prefix else ""
+        out.append(f'<li{anchor}>{link}{author}{annotation}</li>')
+    tag = "ol" if anchor_prefix else "ul"
+    return f'<{tag} class="research-sources">' + "".join(out) + f"</{tag}>"
 
 def shell(data, content):
     slug, title, intro = data["id"],line(data["title"]),line(data["intro"])
@@ -98,7 +136,14 @@ def shell(data, content):
         if image.get("url"): credit = a(image["url"],line(image["credit"]))
         if image.get("licenseUrl"): credit += " · " + a(image["licenseUrl"],image.get("license","Licenza"))
         frame = ' class="portrait-plate"' if image.get("portrait") else ""
-        figure = f'<figure{frame}><a href="../../{src}"><img fetchpriority="high" src="../../{src}" alt="{escape(line(image["alt"]),quote=True)}"></a><figcaption>{credit}</figcaption></figure>'
+        preview = image.get("preview")
+        rendition = escape(preview["src"], quote=True) if preview else src
+        sizes = ""
+        if preview:
+            sizes = (f' srcset="../../{rendition} {preview["width"]}w, ../../{src} {image["width"]}w"'
+                     ' sizes="(max-width: 760px) 90vw, 42vw"')
+        dimensions = f' width="{image["width"]}" height="{image["height"]}"' if image.get("width") and image.get("height") else ""
+        figure = f'<figure{frame}><a href="../../{src}"><img fetchpriority="high" src="../../{rendition}"{sizes}{dimensions} alt="{escape(line(image["alt"]),quote=True)}"></a><figcaption>{credit}</figcaption></figure>'
     if pair := data.get("openingPages"):
         chapters = {c["id"]: c for c in data["chapters"]}
         pages = []
@@ -159,7 +204,40 @@ def chapters_page(data, names):
         sections.append(journey_map(data["journey"]))
         toc = "<li>"+a("#itinerario",line(data["journey"]["title"]))+"</li>"+toc
     for c in chapters:
-        paragraphs = "".join("<p>"+escape(line(p))+"</p>" for p in c["paragraphs"])
+        paragraph_sources = c.get("paragraphSources")
+        source_anchor_prefix = f'fonte-{data["id"]}-{c["id"]}-'
+        if paragraph_sources is None:
+            paragraphs = "".join("<p>"+escape(line(p))+"</p>" for p in c["paragraphs"])
+        else:
+            source_urls = [source["url"] for source in c["sources"]]
+            valid_source_urls = all(
+                isinstance(url, str) and urlparse(url).scheme in {"https", "http"} and urlparse(url).netloc
+                for url in source_urls
+            )
+            if (not isinstance(paragraph_sources, list)
+                    or len(paragraph_sources) != len(c["paragraphs"])
+                    or not valid_source_urls
+                    or len(set(source_urls)) != len(source_urls)):
+                raise ValueError(f'Invalid paragraph references in {data["id"]}/{c["id"]}')
+            source_numbers = {url: number for number, url in enumerate(source_urls, 1)}
+            rendered_paragraphs = []
+            for index, (paragraph, urls) in enumerate(zip(c["paragraphs"], paragraph_sources), 1):
+                if (not isinstance(urls, list) or not urls
+                        or any(not isinstance(url, str) or url not in source_numbers for url in urls)):
+                    raise ValueError(f'Invalid paragraph references in {data["id"]}/{c["id"]}/{index}')
+                citations = []
+                for url in dict.fromkeys(urls):
+                    number = source_numbers[url]
+                    target = f'{source_anchor_prefix}{number}'
+                    citations.append(
+                        f'<a class="paragraph-citation" href="#{escape(target,quote=True)}" '
+                        f'aria-label="Rimando alla fonte" aria-describedby="{escape(target + "-titolo",quote=True)}">'
+                        f'<span aria-hidden="true">[{number}]</span></a>'
+                    )
+                rendered_paragraphs.append(
+                    f'<p>{escape(line(paragraph))}<span class="paragraph-citations">{" ".join(citations)}</span></p>'
+                )
+            paragraphs = "".join(rendered_paragraphs)
         pack = data.get("lessonPack")
         if pack and c["id"] == "lezione":
             paragraphs += classroom.lesson(pack)
@@ -167,6 +245,8 @@ def chapters_page(data, names):
             paragraphs += classroom.seminar(pack)
         if c.get("worksheet") and c.get("instructorKey"):
             paragraphs += classroom.worksheet(c["worksheet"], c["instructorKey"])
+        if "censusTable" in c:
+            paragraphs += census_table.render(c["censusTable"], c["id"])
         if c.get("evidence"):
             pairs = []
             for entry in c["evidence"]:
@@ -199,7 +279,8 @@ def chapters_page(data, names):
         place = c["placeId"]
         links = [a("../../index.html#luoghi/"+place,PLACE_LABELS.get(place,place.capitalize())),*people]
         links.extend(a("../../"+item["href"],line(item["title"])) for item in c.get("extraRoutes",[]))
-        sections.append(f'<section id="{escape(c["id"])}"><p class="micro overline">{escape(c["years"])}</p><h2>{escape(line(c["title"]))}</h2>{paragraphs}<aside class="study-reading"><h3>Documenti e studi</h3>{refs(c["sources"])}</aside><nav class="study-people" aria-label="Luoghi e persone">{"".join(links)}</nav></section>')
+        years_label = line(c.get("yearsLabel") or c["years"])
+        sections.append(f'<section id="{escape(c["id"])}"><p class="micro overline">{escape(years_label)}</p><h2>{escape(line(c["title"]))}</h2>{paragraphs}<aside class="study-reading"><h3>Documenti e studi</h3>{refs(c["sources"], source_anchor_prefix if paragraph_sources is not None else None)}</aside><nav class="study-people" aria-label="Luoghi e persone">{"".join(links)}</nav></section>')
     return shell(data,f'<div class="study-layout"><nav class="study-index" aria-label="Indice del percorso"><h2>In questo percorso</h2><ol>{toc}</ol></nav><div class="study-chapters">{"".join(sections)}</div></div>')
 
 def name_story_index(rows, people, chapter_titles):
@@ -268,7 +349,11 @@ def shelf(data, prefix):
     def card(book):
         slug = book["id"]
         when,_,fallback = HOME[slug]
-        img = book.get("image",{}).get("src") or next((c["facsimile"]["src"] for c in book.get("chapters",[]) if "facsimile" in c), None)
+        cover = book.get("image", {})
+        opening = book.get("openingPages", {}).get("pages", [])
+        img = cover.get("thumb") or cover.get("src") or (opening[0]["preview"] if opening else None)
+        if not img:
+            img = next((c["facsimile"]["src"] for c in book.get("chapters",[]) if "facsimile" in c), None)
         if not img and slug not in {"savrinke","radio-capodistria","persecuzioni","alessandria","scuole","san-giovanni","ferrovia"}:
             img = fallback
         picture = f'<img loading="lazy" src="{prefix}{escape(img,quote=True)}" alt="" width="320" height="180">' if img else ""
@@ -295,14 +380,15 @@ def build():
         if title: names[f.parent.name] = unescape(title[1])
     sources, people, connections, names_by_place, illustrations = {}, {}, {}, {}, {}
     new_places = {}
+    place_guides = {}
     events = []
     gallery = []
     for d in data:
         slug = d["id"]
-        for item,field in [(c,"years") for c in d.get("chapters",[])]+[(p,"when") for p in d.get("people",[])]:
-            years = [int(year) for year in re.findall(r'\b\d{3,4}\b',item[field])]
-            if any(year < 1800 for year in years):
-                raise ValueError(f'{slug}/{item["id"]} predates the 1800 start of the atlas')
+        for chapter in d.get("chapters",[]):
+            validate_story_period(f'{slug}/{chapter["id"]}', chapter.get("years"), chapter.get("storyPeriod"))
+        for person in d.get("people",[]):
+            validate_story_period(f'{slug}/{person["id"]}', person.get("when"), person.get("storyPeriod"))
         for c in [*d.get("chapters",[]),*d.get("people",[]),*d.get("places",[])]:
             for s in c["sources"]:
                 url = s["url"]
@@ -312,6 +398,7 @@ def build():
                 if isinstance(s.get("by"), dict):
                     sources[src_id(url)]["localizedBy"] = True
         for p in d.get("people",[]):
+            story_period = validate_story_period(f'{slug}/{p["id"]}', p.get("when"), p.get("storyPeriod"))
             ids = [src_id(s["url"]) for s in p["sources"]]
             rec = p.get("record") or {}
             headings = p.get("headings") or []
@@ -322,6 +409,8 @@ def build():
                 raise ValueError(f'Unlisted document in {p["id"]}')
             sections = [{"title":line(headings[i]) if i < len(headings) else line(p["title"]), "text":line(q),"refs":section_refs[i]} for i,q in enumerate(p["paragraphs"])]
             people[p["id"]] = dict(name=p["name"],placeId=p["placeId"],otherPlaceIds=p.get("otherPlaceIds",[]),eraId=p["era"],years=p["when"],place=line(p.get("place")) or PLACE_LABELS.get(p["placeId"],p["placeId"]),headline=line(p["title"]),teaser=line(p["intro"]),sections=sections,publishedOn=p.get("publishedOn", "2026-12-01"),record={"title":line(rec.get("title")) or "Leggere la fonte","body":line(rec.get("body")) or line(p["sources"][0]["detail"]),"refs":[src_id(rec["sourceUrl"])] if rec.get("sourceUrl") and src_id(rec["sourceUrl"]) in sources else ids[:1]})
+            if story_period is not None:
+                people[p["id"]]["storyPeriod"] = story_period
             if art := p.get("editorialImage"):
                 if art["sourceUrl"] not in {s["url"] for s in p["sources"]} or not 0 <= art["section"] < len(sections):
                     raise ValueError(f'Unmatched illustration or source in {p["id"]}')
@@ -339,6 +428,9 @@ def build():
                 people[p["id"]]["plateId"] = key
         for c in d.get("chapters",[]):
             link = {"href":f'studi/{slug}/index.html#{c["id"]}',"title":line(c["title"])}
+            place_guides.setdefault(c["placeId"], {}).setdefault(slug, {
+                "title": line(d["title"]), "href": link["href"]
+            })
             for key in ["luoghi/"+c["placeId"],*["vite/"+p for p in c.get("people",[])]]: connections.setdefault(key,[]).append(link)
             if event := c.get("timeline"):
                 references = [source["url"] for source in c["sources"]]
@@ -386,6 +478,7 @@ def build():
     js = '''"use strict";
 // Generated from edizioni/ricerche by .redazione/build-research.py.
 const researchConnections = '''+payload(connections)+''';
+const placeStudyGuides = '''+payload({place:list(guides.values()) for place,guides in place_guides.items()})+''';
 const researchPlaceNames = '''+payload(names_by_place)+''';
 const researchStoryPlaceNames = '''+payload({p["id"]:p["place"] for d in data for p in d.get("storyPlaces",[])})+''';
 const researchDocuments = '''+payload(gallery)+''';

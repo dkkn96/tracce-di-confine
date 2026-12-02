@@ -133,6 +133,10 @@ const researchConnections = {
       "title": "Il giornale e le assemblee nei reparti di Gorizia"
     },
     {
+      "href": "studi/censimento-1910/index.html#gorizia",
+      "title": "Trentuno case a Campagnuzza"
+    },
+    {
       "href": "studi/nomi/index.html#gorizia",
       "title": "Repertorio dei nomi dei luoghi"
     }
@@ -275,6 +279,18 @@ const researchConnections = {
       "title": "Trieste: voci e percorsi nelle carte"
     },
     {
+      "href": "studi/censimento-1910/index.html#istruzioni",
+      "title": "Una parola nell’intestazione"
+    },
+    {
+      "href": "studi/censimento-1910/index.html#trieste",
+      "title": "Trieste e i due denominatori"
+    },
+    {
+      "href": "studi/censimento-1910/index.html#la-revisione",
+      "title": "Prima che i numeri andassero in stampa"
+    },
+    {
       "href": "studi/trattati/index.html#osimo",
       "title": "Osimo, dal confine alla protezione delle minoranze"
     },
@@ -391,6 +407,28 @@ const researchConnections = {
     {
       "href": "studi/rotte/index.html#da-udine-a-bonegilla",
       "title": "La Neptunia da Genova a Melbourne"
+    }
+  ],
+  "luoghi/pirano": [
+    {
+      "href": "studi/saline-di-pirano/index.html#catasto-1816",
+      "title": "Il catasto conta gli impianti"
+    },
+    {
+      "href": "studi/saline-di-pirano/index.html#modernizzazione-lera",
+      "title": "Lera cambia ritmo"
+    },
+    {
+      "href": "studi/saline-di-pirano/index.html#casa-e-famiglia",
+      "title": "Una casa, una famiglia, una stagione"
+    },
+    {
+      "href": "studi/saline-di-pirano/index.html#glas-danesnje-solinarke",
+      "title": "Una salinara parla del lavoro di oggi"
+    },
+    {
+      "href": "studi/nomi/index.html#pirano",
+      "title": "Repertorio dei nomi dei luoghi"
     }
   ],
   "vite/franco-papetti": [
@@ -920,6 +958,258 @@ const researchConnections = {
       "href": "studi/nomi/index.html#beram",
       "title": "Repertorio dei nomi dei luoghi"
     }
+  ],
+  "luoghi/rovigno": [
+    {
+      "href": "studi/nomi/index.html#rovigno",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ]
+};
+const placeStudyGuides = {
+  "grado": [
+    {
+      "title": "Grado, le stanze dei profughi",
+      "href": "studi/grado-profughi/index.html#villa-teresa"
+    }
+  ],
+  "gorizia": [
+    {
+      "title": "Grado, le stanze dei profughi",
+      "href": "studi/grado-profughi/index.html#cercare-una-famiglia"
+    },
+    {
+      "title": "Campagnuzza: dal terreno al villaggio, tra fonti e luoghi",
+      "href": "studi/campagnuzza/index.html#confine-e-casa"
+    },
+    {
+      "title": "Le aleksandrinke. Lavorare, curare, tornare",
+      "href": "studi/alessandria/index.html#lavoro-di-cura"
+    },
+    {
+      "title": "Lontano dal fronte: civili, fughe e ritorni lungo l’Isonzo",
+      "href": "studi/profughi/index.html#frontiera-in-movimento"
+    },
+    {
+      "title": "Abitare il confine",
+      "href": "studi/abitare/index.html#nuovo-centro"
+    },
+    {
+      "title": "Vita, lavoro e parola nelle strutture psichiatriche di frontiera",
+      "href": "studi/san-giovanni/index.html#giornale-e-assemblee-gorizia"
+    },
+    {
+      "title": "Contare le lingue nel 1910",
+      "href": "studi/censimento-1910/index.html#gorizia"
+    }
+  ],
+  "zara": [
+    {
+      "title": "Ripartire dall’Italia. Tre famiglie adriatiche verso Halifax e Melbourne",
+      "href": "studi/rotte/index.html#bagnoli-bremerhaven-halifax"
+    }
+  ],
+  "trieste": [
+    {
+      "title": "Ripartire dall’Italia. Tre famiglie adriatiche verso Halifax e Melbourne",
+      "href": "studi/rotte/index.html#quattro-posti-sul-saturnia"
+    },
+    {
+      "title": "Marija Franca, lungo la via delle uova",
+      "href": "studi/savrinke/index.html#dopo-la-guerra"
+    },
+    {
+      "title": "La ferrovia verso Trieste. Cantieri, orari e lavoro sulla Meridionale",
+      "href": "studi/ferrovia/index.html#traccia-e-cantieri"
+    },
+    {
+      "title": "Vita, lavoro e parola nelle strutture psichiatriche di frontiera",
+      "href": "studi/san-giovanni/index.html#lavoro-e-cooperativa-trieste"
+    },
+    {
+      "title": "Capitani, merci e lettere nei porti dell’Adriatico",
+      "href": "studi/porti/index.html#da-smirne-a-trieste"
+    },
+    {
+      "title": "Il Carso in due libri",
+      "href": "studi/carso-in-pagina/index.html#trieste"
+    },
+    {
+      "title": "In che lingua si imparava? Scuole e famiglie nell’Adriatico orientale",
+      "href": "studi/scuole/index.html#lingue-impero"
+    },
+    {
+      "title": "Dai censimenti alle lettere: persecuzione e resistenza ebraica",
+      "href": "studi/persecuzioni/index.html#censimento-trieste"
+    },
+    {
+      "title": "Contare le lingue nel 1910",
+      "href": "studi/censimento-1910/index.html#istruzioni"
+    },
+    {
+      "title": "Il confine nei trattati",
+      "href": "studi/trattati/index.html#osimo"
+    },
+    {
+      "title": "Archivi in più lingue",
+      "href": "studi/archivi/index.html#trattato-e-confine-1947"
+    },
+    {
+      "title": "Lessico del confine",
+      "href": "studi/lessico/index.html#regnicoli-pertinenza"
+    }
+  ],
+  "fiume": [
+    {
+      "title": "Ripartire dall’Italia. Tre famiglie adriatiche verso Halifax e Melbourne",
+      "href": "studi/rotte/index.html#da-udine-a-bonegilla"
+    },
+    {
+      "title": "Fiume, Corso 9",
+      "href": "studi/corso-9/index.html#le-vetrine"
+    },
+    {
+      "title": "Capitani, merci e lettere nei porti dell’Adriatico",
+      "href": "studi/porti/index.html#lo-splendido"
+    },
+    {
+      "title": "Vivere e lavorare a Fiume sotto la Corona ungherese",
+      "href": "studi/budapest/index.html#chi-governava-fiume"
+    },
+    {
+      "title": "Scrivere e ascoltare l’istroromeno",
+      "href": "studi/voci-istriane/index.html#fogli-di-famiglia"
+    },
+    {
+      "title": "Karolina e la presa di Fiume",
+      "href": "studi/fiume-1813/index.html#il-dispaccio"
+    },
+    {
+      "title": "Dai censimenti alle lettere: persecuzione e resistenza ebraica",
+      "href": "studi/persecuzioni/index.html#fiume-liste-lavoro"
+    },
+    {
+      "title": "Il confine nei trattati",
+      "href": "studi/trattati/index.html#rapallo"
+    },
+    {
+      "title": "Archivi in più lingue",
+      "href": "studi/archivi/index.html#fiume-registri-giornali"
+    }
+  ],
+  "pirano": [
+    {
+      "title": "Una stagione nelle saline di Pirano",
+      "href": "studi/saline-di-pirano/index.html#catasto-1816"
+    }
+  ],
+  "capodistria": [
+    {
+      "title": "Marija Franca, lungo la via delle uova",
+      "href": "studi/savrinke/index.html#pot-med-vasmi-in-trstom"
+    },
+    {
+      "title": "Le frequenze del confine",
+      "href": "studi/radio-capodistria/index.html#inizio-delle-trasmissioni"
+    },
+    {
+      "title": "Il confine nei trattati",
+      "href": "studi/trattati/index.html#londra"
+    }
+  ],
+  "servola": [
+    {
+      "title": "Ograda: un nome sulla mappa di Servola",
+      "href": "studi/servola/index.html#ograda-na-karti"
+    }
+  ],
+  "albona": [
+    {
+      "title": "Le miniere dell’Istria",
+      "href": "studi/miniere/index.html#lavoro-quotidiano"
+    },
+    {
+      "title": "Capitani, merci e lettere nei porti dell’Adriatico",
+      "href": "studi/porti/index.html#lettere-in-lazzaretto"
+    }
+  ],
+  "tomaj": [
+    {
+      "title": "Il Carso in due libri",
+      "href": "studi/carso-in-pagina/index.html#tomaj"
+    }
+  ],
+  "gimino": [
+    {
+      "title": "In che lingua si imparava? Scuole e famiglie nell’Adriatico orientale",
+      "href": "studi/scuole/index.html#scuole-sotto-il-regno-ditalia"
+    }
+  ],
+  "bergodaz": [
+    {
+      "title": "In che lingua si imparava? Scuole e famiglie nell’Adriatico orientale",
+      "href": "studi/scuole/index.html#scuole-di-guerra-e-minoranza"
+    }
+  ],
+  "susgnevizza": [
+    {
+      "title": "Scrivere e ascoltare l’istroromeno",
+      "href": "studi/voci-istriane/index.html#calendario-e-scuola"
+    }
+  ],
+  "seiane": [
+    {
+      "title": "Scrivere e ascoltare l’istroromeno",
+      "href": "studi/voci-istriane/index.html#due-voci-per-un-racconto"
+    }
+  ],
+  "split": [
+    {
+      "title": "Dalle isole dalmate a El Shatt: fuga, vita quotidiana e ritorno",
+      "href": "studi/el-shatt/index.html#isole-italia-egitto"
+    }
+  ],
+  "el-shatt": [
+    {
+      "title": "Dalle isole dalmate a El Shatt: fuga, vita quotidiana e ritorno",
+      "href": "studi/el-shatt/index.html#vita-quotidiana"
+    }
+  ],
+  "pola": [
+    {
+      "title": "Quando le fonti danno date diverse",
+      "href": "studi/confronti/index.html#bronzin"
+    },
+    {
+      "title": "Il confine nei trattati",
+      "href": "studi/trattati/index.html#parigi"
+    },
+    {
+      "title": "Lessico del confine",
+      "href": "studi/lessico/index.html#esodo-opzione"
+    }
+  ],
+  "gonars": [
+    {
+      "title": "Quando le fonti danno date diverse",
+      "href": "studi/confronti/index.html#janez"
+    },
+    {
+      "title": "Lessico del confine",
+      "href": "studi/lessico/index.html#internamento"
+    }
+  ],
+  "pisino": [
+    {
+      "title": "Archivi in più lingue",
+      "href": "studi/archivi/index.html#catasti-pisino-rovigno"
+    }
+  ],
+  "istria": [
+    {
+      "title": "Lessico del confine",
+      "href": "studi/lessico/index.html#foiba-foibe"
+    }
   ]
 };
 const researchPlaceNames = {
@@ -1034,6 +1324,14 @@ const researchPlaceNames = {
   "grado": [
     "Grado",
     "Gradež"
+  ],
+  "pirano": [
+    "Pirano",
+    "Piran"
+  ],
+  "rovigno": [
+    "Rovigno",
+    "Rovinj"
   ]
 };
 const researchStoryPlaceNames = {
@@ -1056,7 +1354,8 @@ const researchStoryPlaceNames = {
   "verbosca": "Verbosca",
   "vines": "Vines",
   "tomaj": "Tomadio",
-  "grado": "Grado"
+  "grado": "Grado",
+  "pirano": "Pirano"
 };
 const researchDocuments = [
   {
@@ -1112,6 +1411,24 @@ const researchDocuments = [
       }
     ],
     "rightsNote": "Wolfgang Fricke. CC BY 3.0. Fotografia ridimensionata e convertita in WebP."
+  },
+  {
+    "id": "secovlje-soline-jarba-2010",
+    "title": "I bacini delle saline di Sicciole",
+    "date": "2010-06",
+    "plates": [
+      "studio-saline-di-pirano"
+    ],
+    "sourceId": "ricerca-ecf7e0212875c5",
+    "topic": "Ritratti e luoghi",
+    "note": "Nel 2010 gli argini separano vasche ancora visibili. Il catasto del 1816 permette di leggere altre caratteristiche del lavoro e dell’organizzazione dei fondi.",
+    "related": [
+      {
+        "href": "studi/saline-di-pirano/index.html",
+        "label": "Una stagione nelle saline di Pirano"
+      }
+    ],
+    "rightsNote": "La pagina Commons pubblica l’immagine con licenza CC BY 3.0 e, come alternativa, GNU FDL 1.2 o successiva. Per il riuso CC BY occorrono attribuzione, collegamento alla licenza e indicazione di eventuali modifiche; la copia in questo dossier non è stata modificata."
   },
   {
     "id": "casa-rauschel-2008",
@@ -1366,6 +1683,60 @@ const researchDocuments = [
     "rightsNote": "La Library of Congress indica nessuna restrizione nota e dichiara che i negativi FSA/OWI sono nel pubblico dominio e liberi da usare e riutilizzare. Credito: Library of Congress, Prints and Photographs Division, FSA/OWI. File scaricato senza modifiche."
   },
   {
+    "id": "censo-1910-istruzioni",
+    "title": "Le istruzioni per la lingua d’uso",
+    "date": "1918",
+    "plates": [
+      "studio-censimento-1910-istruzioni"
+    ],
+    "sourceId": "ricerca-e4264e13c16fc3",
+    "topic": "Giornali e libri",
+    "note": "Nella parte inferiore della pagina le istruzioni spiegano che cosa comprende l’intestazione italienisch e come il volume la abbrevia.",
+    "related": [
+      {
+        "href": "studi/censimento-1910/index.html#istruzioni",
+        "label": "Una parola nell’intestazione"
+      }
+    ],
+    "rightsNote": "SIstory applica il Public Domain Mark 1.0 al volume digitalizzato. Riproduzione di una pagina intera in scala di grigi."
+  },
+  {
+    "id": "censo-1910-trieste",
+    "title": "La tavola di Trieste",
+    "date": "1918",
+    "plates": [
+      "studio-censimento-1910-trieste"
+    ],
+    "sourceId": "ricerca-a6fb1bab5f8d73",
+    "topic": "Giornali e libri",
+    "note": "A pagina 1 la riga dell’intero comune precede quella della città. La nota 2 registra a parte le persone a bordo delle navi.",
+    "related": [
+      {
+        "href": "studi/censimento-1910/index.html#trieste",
+        "label": "Trieste e i due denominatori"
+      }
+    ],
+    "rightsNote": "SIstory applica il Public Domain Mark 1.0 al volume digitalizzato. Riproduzione di una pagina intera in scala di grigi."
+  },
+  {
+    "id": "censo-1910-gorizia",
+    "title": "La tavola di Gorizia",
+    "date": "1918",
+    "plates": [
+      "studio-censimento-1910-gorizia"
+    ],
+    "sourceId": "ricerca-a695f600d97e32",
+    "topic": "Giornali e libri",
+    "note": "La riga in grassetto dà i totali della città statutaria. Campagnuzza compare in basso, nell’elenco delle parti dell’abitato.",
+    "related": [
+      {
+        "href": "studi/censimento-1910/index.html#gorizia",
+        "label": "Trentuno case a Campagnuzza"
+      }
+    ],
+    "rightsNote": "SIstory applica il Public Domain Mark 1.0 al volume digitalizzato. Riproduzione di una pagina intera in scala di grigi."
+  },
+  {
     "id": "rapallo-1920",
     "title": "Zara e Fiume negli articoli di Rapallo",
     "date": "1920",
@@ -1560,12 +1931,13 @@ const researchDocuments = [
     "link": "Apri la fonte"
   },
   "ricerca-980b5baf67735a": {
-    "title": "Campagnuzza: da villaggio dell’esule a borgo di Gorizia",
+    "title": "Diego Kuzmin e Francesca Santoro, Il villaggio dell’esule. Storia della Campagnuzza e della sua chiesa",
     "url": "https://www.anvgd.it/campagnuzza-da-villaggio-dellesule-a-borgo-di-gorizia/",
-    "by": "ANVGD Gorizia; Centro di Documentazione Multimediale",
-    "date": "5 ottobre 2021",
-    "origin": "Pagina dell’ANVGD Gorizia e del Centro di Documentazione Multimediale sul volume curato da Francesca Santoro e Maria Grazia Ziberna, presentato il 5 ottobre 2021; raccoglie storia, testimonianze e voci degli abitanti.",
-    "link": "Apri la fonte"
+    "by": "Diego Kuzmin e Francesca Santoro",
+    "date": "2007",
+    "origin": "Edizioni ANVGD, Gorizia, 2007, pp. 16–18: il volume trascrive la delibera municipale n. 480-49 del 21 aprile 1949. La pagina ANVGD del volume del 2021 presenta la successiva ricostruzione e i suoi autori; non ospita il PDF del libro del 2007.",
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-d30fd78d69341b": {
     "title": "Christian Massaro, “1947–1969: don Luciano Manzin racconta il Villaggio dell’Esule”",
@@ -2327,6 +2699,71 @@ const researchDocuments = [
     "by": "IstriaNet · Institut Adriatique de Sušak",
     "date": "Censimento del 1945, volume del 1946, tabella online del 2010 aggiornata nel 2024",
     "origin": "Tavola pubblicata da IstriaNet sulla base del Cadastre national de l’Istrie del 1946, pp. 208–209 secondo la scheda. Sotto Jesenovik la tabella elenca a Paroni due famiglie Soldatić, con le varianti Soldati e Soldatich. I soli cognomi non identificano la famiglia di Gina.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-4696644281fceb": {
+    "title": "Vzpostavitev katastra lastnikov piranskih solin leta 1816",
+    "url": "https://dlib.si/details/URN:NBN:SI:DOC-N26D61ZL",
+    "by": "Marko Bonin · Arhivi 42, no. 1",
+    "date": "2019",
+    "origin": "Articolo basato sul fondo SI PAK PI 225, unità archivistiche 33, 52 e 91 dell’unità di Pirano del Pokrajinski arhiv Koper. Il catasto è citato come «Catastico de Proprietari de Saline e Salineri del vecchio e nuovo Stabilimento delle Saline dell’anno 1816»; la pagina 109 dell’articolo riproduce un foglio e i riepiloghi dell’originale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-cc99abc9acdff0": {
+    "title": "Arhivi, letnik 42, št. 1 · str. 109",
+    "url": "https://www.arhivsko-drustvo.si/wp-content/uploads/Arhivi_p/Arhivi_2019-1.pdf#page=111",
+    "by": "Marko Bonin · Arhivsko društvo Slovenije",
+    "date": "2019",
+    "origin": "La pagina stampata 109 riproduce il riepilogo del catasto. La numerazione del PDF dell’editore lo colloca a pagina 111.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2248dfc2ea2b7f": {
+    "title": "Soline skozi čas",
+    "url": "https://www.kpss.si/kultura/soline-skozi-cas",
+    "by": "Krajinski park Sečoveljske soline",
+    "date": "",
+    "origin": "Cronologia del parco: acquisto dei fondi da piccoli proprietari nel 1903; riassetto di Lera nel 1904; raccolta ogni 7–8 giorni, in seguito di nuovo quotidiana.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4c6ce1f412b382": {
+    "title": "Tradicionalno pridelovanje morske soli · register žive kulturne dediščine, EID 2-00042",
+    "url": "https://www.gov.si/assets/ministrstva/MK/DEDISCINA/NESNOVNA/RNSD_SI/Rzd-02_00042.pdf",
+    "by": "Ministrstvo za kulturo Republike Slovenije",
+    "date": "2015-08-12",
+    "origin": "La scheda spiega che il sale veniva raccolto ogni giorno, conservato al piano terra delle case salinare e trasferito al magazzino centrale dopo la stagione.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e07f477199e727": {
+    "title": "Muzej solinarstva",
+    "url": "https://pomorskimuzej.si/sl/razstave/stalne/muzej-solinarstva",
+    "by": "Pomorski muzej Sergej Mašera Piran",
+    "date": "",
+    "origin": "Il museo individua le case dei salinai lungo il canale Giassi a Fontanigge e descrive la funzione dei locali.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1e0ef6c1938aca": {
+    "title": "Piran, mesto paolanov in pripadnikov drugih agrarnih panog",
+    "url": "https://pomorskimuzej.si/uploads/files/Izvestja/izvestja-11.pdf",
+    "by": "Špela Pahor · Izvestja Pomorskega muzeja Piran, no. 3",
+    "date": "2011",
+    "origin": "L’autrice dice che usa storie di vita raccolte fra il 1982 e il 2009. Le pagine 27–28 del PDF descrivono trasferimento stagionale, lavoro dei bambini, cucina e pane; quel passo non nomina l’informatore o la famiglia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2237a052ef57fd": {
+    "title": "‘Minsko polje’ v slovenskem morju, pod žgočim soncem",
+    "url": "https://n1info.si/poglobljeno/vsakodnevni-maraton-s-taperini-na-nogah-in-z-gaverom-v-rokah/",
+    "by": "Urška Mlinarič · N1 Poglobljeno",
+    "date": "2026-07-26",
+    "origin": "Reportage con dichiarazioni dirette di Tia Friedel, salinara di Pirano presentata al lavoro nelle saline di Sečovlje. Racconta il rientro dall’Irlanda dopo dieci anni e il proprio ritmo di lavoro. Non è descritto come intervista registrata né come testimonianza storica.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ecf7e0212875c5": {
+    "title": "Sečoveljske soline (Slovenija)",
+    "url": "https://commons.wikimedia.org/wiki/File:Se%C4%8Doveljske_soline.jpg",
+    "by": "Jarba · Wikimedia Commons",
+    "date": "2010-06",
+    "origin": "Saline di Sicciole, giugno 2010. Fotografia di Jarba, Wikimedia Commons. Anteprima ridimensionata, originale disponibile dalla foto.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
@@ -4187,6 +4624,62 @@ const researchDocuments = [
     "link": "Apri la fonte",
     "localizedBy": true
   },
+  "ricerca-e4264e13c16fc3": {
+    "title": "Spezialortsrepertorium für das Österreichisch-Illyrische Küstenland, S. VI",
+    "url": "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=8",
+    "by": "K. k. Statistische Zentralkommission · SIstory",
+    "date": "1918",
+    "origin": "Nella parte inferiore della pagina le istruzioni spiegano che cosa comprende l’intestazione italienisch e come il volume la abbrevia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a6fb1bab5f8d73": {
+    "title": "Spezialortsrepertorium für das Österreichisch-Illyrische Küstenland, S. 1",
+    "url": "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=15",
+    "by": "K. k. Statistische Zentralkommission · SIstory",
+    "date": "1918",
+    "origin": "A pagina 1 la riga dell’intero comune precede quella della città. La nota 2 registra a parte le persone a bordo delle navi.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-8bd5043017fab6": {
+    "title": "Spezialortsrepertorium für das Österreichisch-Illyrische Küstenland",
+    "url": "https://www.sistory.si/eng/publication/836",
+    "by": "K. k. Statistische Zentralkommission · SIstory",
+    "date": "1918",
+    "origin": "Il portale storico sloveno SIstory mette a disposizione il volume tedesco, lo collega al censimento del 31 dicembre 1910 e contrassegna la digitalizzazione come opera di pubblico dominio.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-448cdf3629c14d": {
+    "title": "Zgodovinski pogledi na zadnje državno ljudsko štetje v Avstrijskem primorju 1910",
+    "url": "https://zalozba.zrc-sazu.si/sl/publikacije/zgodovinski-pogledi-na-zadnje-drzavno-ljudsko-stetje-v-avstrijskem-primorju-1910",
+    "by": "Založba ZRC · ZRC SAZU",
+    "date": "",
+    "origin": "Il volume ricostruisce il dibattito sulla domanda linguistica prima del censimento, i controlli del 1911 e l’impiego successivo delle cifre nelle rivendicazioni territoriali.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a695f600d97e32": {
+    "title": "Spezialortsrepertorium für das Österreichisch-Illyrische Küstenland, S. 5",
+    "url": "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=19",
+    "by": "K. k. Statistische Zentralkommission · SIstory",
+    "date": "1918",
+    "origin": "La riga in grassetto dà i totali della città statutaria. Campagnuzza compare in basso, nell’elenco delle parti dell’abitato.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f1e4b692269884": {
+    "title": "Spezialortsrepertorium für das Österreichisch-Illyrische Küstenland, S. VII",
+    "url": "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=9",
+    "by": "K. k. Statistische Zentralkommission · SIstory",
+    "date": "1918",
+    "origin": "Nelle istruzioni, il paragrafo sulle cifre dopo il nome di una località spiega l’ordine di case e abitanti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-602e265b3653df": {
+    "title": "Revizije popisa prebivalstva Trsta iz leta 1910",
+    "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-1R7SDK28",
+    "by": "Ivica Pletikosić · Annales, Series historia et sociologia",
+    "date": "2006",
+    "origin": "Alle pp. 477–482 Pletikosić ricostruisce le revisioni e data i foglietti di correzione conservati nell’Archivio di Stato di Trieste. La tabella 1 riassume il materiale della scatola esaminata.",
+    "link": "Apri la fonte"
+  },
   "ricerca-9e73ed7bf6bea7": {
     "title": "L’intervento di Claudio Bronzin davanti al Consiglio comunale di Cascina",
     "url": "https://www.comune.cascina.pi.it/s3prod/uploads/ckeditor/attachments/6/7/9/0/5/Verbale_CC_13.Febbraio.2019.Approvato.pdf#page=33",
@@ -4785,6 +5278,62 @@ const researchDocuments = [
     "by": "Archivio di Stato di Gorizia · Cooperativa archivisti paleografi",
     "date": "2012",
     "origin": "Il repertorio geografico sloveno registra Gradež come nome di Grado. La carta indica il centro dell’abitato. Nei loro racconti Tullio Svettini e Claudio Giraldi ricordano due edifici distinti, rispettivamente Villa Teresa e Villa Minerva.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1f30d350b09c9d": {
+    "title": "Katalog informacij javnega značaja",
+    "url": "https://www.piran.si/katalogjavnegaznacaja",
+    "by": "Občina Piran / Comune di Pirano",
+    "date": "",
+    "origin": "L’indirizzo del municipio riporta in sloveno e italiano tanto la piazza quanto il nome del comune.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f28c350f15c0b4": {
+    "title": "Piran · GeoNames 3193341",
+    "url": "https://www.geonames.org/3193341",
+    "by": "GeoNames",
+    "date": "",
+    "origin": "Il punto dell’abitato è a 45,52778° N e 13,57056° E.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-0b4f94e114dc6b": {
+    "title": "Vzpostavitev katastra lastnikov piranskih solin leta 1816",
+    "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-N26D61ZL",
+    "by": "Marko Bonin · Arhivi",
+    "date": "2019",
+    "origin": "Il Comune usa le due forme sulla stessa riga dell’indirizzo. La carta indica il centro di Pirano. Il Museo delle Saline si trova più a sud, nel territorio di Sicciole, fra i bacini di Fontanigge.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-87932d70c1942b": {
+    "title": "Grad Rovinj-Rovigno / Città di Rovinj-Rovigno",
+    "url": "https://www.rovinj-rovigno.hr/it/",
+    "by": "Grad Rovinj-Rovigno / Città di Rovinj-Rovigno",
+    "date": "",
+    "origin": "Sul sito municipale compaiono le forme Rovinj e Rovigno. Per seguire una famiglia si può cercare l’una e l’altra. Per la storia del lavoro è altrettanto importante cercare la fabbrica nelle lingue dei suoi archivi.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7741eb5ed540e1": {
+    "title": "Rovinj · GeoNames 3191518",
+    "url": "https://www.geonames.org/3191518/rovinj.html",
+    "by": "GeoNames",
+    "date": "",
+    "origin": "La carta usa il punto dell’abitato, 45,08268° N e 13,63457° E. Per trovare l’edificio della manifattura occorre consultare una pianta urbana.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c40618bab1ea93": {
+    "title": "Tvornica duhana Rovinj d. o. o.",
+    "url": "https://tehnika.lzmk.hr/tvornica-duhana-rovinj-d-d/",
+    "by": "Leksikografski zavod Miroslav Krleža",
+    "date": "",
+    "origin": "Sul sito municipale compaiono le forme Rovinj e Rovigno. Per seguire una famiglia si può cercare l’una e l’altra. Per la storia del lavoro è altrettanto importante cercare la fabbrica nelle lingue dei suoi archivi.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-75cc3ca05a45d1": {
+    "title": "Rovinjske tabakine",
+    "url": "https://www.istrapedia.hr/en/natuknice/1732/rovinjske-tabacchine",
+    "by": "Martina Ivančić · Istrapedia",
+    "date": "",
+    "origin": "Sul sito municipale compaiono le forme Rovinj e Rovigno. Per seguire una famiglia si può cercare l’una e l’altra. Per la storia del lavoro è altrettanto importante cercare la fabbrica nelle lingue dei suoi archivi.",
     "link": "Apri la fonte"
   },
   "ricerca-7ecd9bd25cd91f": {
@@ -6797,6 +7346,22 @@ const researchDocuments = [
       "url": "https://creativecommons.org/licenses/by/3.0/"
     }
   },
+  "studio-saline-di-pirano": {
+    "src": "assets/saline-pirano-jarba-2010.jpg",
+    "width": 2848,
+    "height": 2134,
+    "url": "https://commons.wikimedia.org/wiki/File:Se%C4%8Doveljske_soline.jpg",
+    "title": "I bacini delle saline di Sicciole",
+    "alt": "Vasche rettangolari poco profonde, separate da argini; l’acqua riflette il cielo e una collina alberata chiude lo sfondo.",
+    "caption": "Saline di Sicciole, giugno 2010. Fotografia di Jarba, Wikimedia Commons. Anteprima ridimensionata, originale disponibile dalla foto.",
+    "credit": "Jarba · Wikimedia Commons",
+    "sourceId": "ricerca-ecf7e0212875c5",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY 3.0",
+      "url": "https://creativecommons.org/licenses/by/3.0/"
+    }
+  },
   "studio-corso-9": {
     "src": "assets/fiume-corso-9.webp",
     "width": 900,
@@ -7031,6 +7596,54 @@ const researchDocuments = [
     "license": {
       "label": "Public Domain · FSA/OWI",
       "url": "https://www.loc.gov/rr/print/res/071_fsab.html"
+    }
+  },
+  "studio-censimento-1910-istruzioni": {
+    "src": "assets/censimento-1910-istruzioni.webp",
+    "width": 1621,
+    "height": 2400,
+    "url": "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=8",
+    "title": "Le istruzioni per la lingua d’uso",
+    "alt": "Pagina VI delle istruzioni tedesche. Nel terzultimo capoverso compare l’espressione Italienisch-Ladinisch.",
+    "caption": "Istruzioni del repertorio, Vienna 1918, p. VI. L’indicazione sulle lingue si trova nella metà inferiore della pagina. Digitalizzazione SIstory.",
+    "credit": "K. k. Statistische Zentralkommission · SIstory",
+    "sourceId": "ricerca-e4264e13c16fc3",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public Domain Mark 1.0",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "studio-censimento-1910-trieste": {
+    "src": "assets/censimento-1910-trieste.webp",
+    "width": 1760,
+    "height": 2600,
+    "url": "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=15",
+    "title": "La tavola di Trieste",
+    "alt": "Prima pagina delle tavole, con il comune di Trieste, la città e sei rioni. La colonna per gli stranieri è all’estrema destra.",
+    "caption": "Trieste, pagina stampata 1, pagina 15 del PDF. Le persone a bordo delle navi compaiono nella nota 2. SIstory.",
+    "credit": "K. k. Statistische Zentralkommission · SIstory",
+    "sourceId": "ricerca-a6fb1bab5f8d73",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public Domain Mark 1.0",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "studio-censimento-1910-gorizia": {
+    "src": "assets/censimento-1910-gorizia.webp",
+    "width": 1771,
+    "height": 2600,
+    "url": "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=19",
+    "title": "La tavola di Gorizia",
+    "alt": "Pagina 5 del repertorio, con i totali di Gorizia in alto. Sotto la tabella principale appare Campagnuzza con le cifre 31–238.",
+    "caption": "Gorizia, pagina stampata 5, pagina 19 del PDF. L’elenco di località ha una propria intestazione sopra i nomi in corpo piccolo. SIstory.",
+    "credit": "K. k. Statistische Zentralkommission · SIstory",
+    "sourceId": "ricerca-a695f600d97e32",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public Domain Mark 1.0",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
     }
   },
   "studio-trattati-rapallo": {
@@ -7276,6 +7889,34 @@ const researchDocuments = [
         "Claudio Giraldi"
       ]
     ]
+  },
+  "pirano": {
+    "region": "Costa istriana settentrionale",
+    "years": "1816–2026",
+    "intro": "Per molte famiglie di Pirano l’estate si svolgeva fra due case. Dal centro costiero si partiva per abitare presso le vasche del sale a Sicciole. A Fontanigge alcune di quelle case si possono ancora leggere piano per piano.",
+    "text": "Il museo conserva quattro case restaurate lungo il canale Giassi. Una era un magazzino. In altre tre le famiglie abitavano al piano superiore. Questa distribuzione degli spazi aiuta a capire perché lavoro, acqua e vita domestica lasciassero tracce negli stessi edifici.",
+    "name": "Pirano / Piran",
+    "refs": [
+      "ricerca-1f30d350b09c9d",
+      "ricerca-f28c350f15c0b4",
+      "ricerca-e07f477199e727",
+      "ricerca-0b4f94e114dc6b"
+    ],
+    "links": []
+  },
+  "rovigno": {
+    "region": "Costa occidentale dell’Istria",
+    "years": "1872–2022",
+    "intro": "Nel 1872 aprì a Rovigno una manifattura tabacchi. Fra le prime operaie ricordate nei registri figurano Maria Longo e Maria Devescovi. A più di un secolo di distanza il loro mestiere è entrato anche nel repertorio teatrale.",
+    "text": "La fabbrica impiegava soprattutto donne. Nei registri si possono seguire singole assunzioni, mentre le fotografie della collezione museale mostrano persone e spazi di lavoro. Lo spettacolo Le tabacchine riprende la memoria del mestiere dal punto di vista di una compagnia teatrale contemporanea.",
+    "name": "Rovigno / Rovinj",
+    "refs": [
+      "ricerca-87932d70c1942b",
+      "ricerca-7741eb5ed540e1",
+      "ricerca-c40618bab1ea93",
+      "ricerca-75cc3ca05a45d1"
+    ],
+    "links": []
   }
 })) {
     place.refs = place.refs.map(ref=>aliases.get(ref) || ref);

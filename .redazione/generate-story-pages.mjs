@@ -3,6 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import vm from "node:vm";
 import {expandAppScripts} from "./atlas-shell.mjs";
+import {validateStoryPeriod} from "./story-period.mjs";
 
 const site = path.resolve(process.argv[2] || path.join(path.dirname(fileURLToPath(import.meta.url)), ".."));
 const output = path.resolve(process.argv[3] || site);
@@ -21,12 +22,15 @@ for (const match of html.matchAll(/<script defer src="([^"?]+)(?:\?[^"]*)?"><\/s
   vm.runInContext(code, dataContext, {filename: name});
 }
 const {people, plates, sources, eras, chronology, itineraryStories, atlasVideosByRoute, studyLinkFor, storyIllustration, relatedFilmList} = vm.runInContext("({people, plates, sources, eras, chronology, itineraryStories, atlasVideosByRoute, studyLinkFor, storyIllustration, relatedFilmList})", dataContext);
+for (const [id, person] of Object.entries(people)) {
+  validateStoryPeriod(id, person.years, person.storyPeriod);
+}
+
 for (const [label, period] of [
-  ...Object.values(people).map(p => [p.name, p.years]),
   ...Object.values(eras).map(e => [e.title, e.dates]),
   ...chronology.map(([when, title]) => [title, when])
 ]) {
-  const years = [...String(period).matchAll(/\b\d{3,4}\b/g)].map(match => Number(match[0]));
+  const years = [...String(period).matchAll(/(?<!\d)\d{3,4}(?!\d)/g)].map(match => Number(match[0]));
   if (years.some(year => year < 1800)) throw new Error(`Story outside the atlas period: ${label} (${period})`);
 }
 

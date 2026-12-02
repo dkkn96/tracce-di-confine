@@ -54,6 +54,8 @@ const satelliteMap = {
     {id:"monfalcone",label:"Monfalcone",lon:13.53292,lat:45.80463,lx:17,ly:21,align:"end",mobile:{lx:1.5,ly:24.4,align:"start"}},
     {id:"grado",label:"Grado",mapLabels:{it:"Grado",sl:"Gradež",en:"Grado / Gradež"},lon:13.40323,lat:45.67774,lx:22,ly:31,align:"center",mobile:{lx:47,ly:19,align:"center"}},
     {id:"tomaj",label:"Tomadio",mapLabels:{it:"Tomadio",sl:"Tomaj",en:"Tomadio / Tomaj"},lon:13.85306,lat:45.75583,lx:20,ly:14,align:"start",mobile:{lx:52,ly:8,align:"center"}},
+    {id:"pirano",label:"Pirano",mapLabels:{it:"Pirano",sl:"Piran",en:"Piran / Pirano"},lon:13.57056,lat:45.52778,lx:7,ly:44,align:"start",mobile:{lx:49,ly:40,align:"center"}},
+    {id:"rovigno",label:"Rovigno",mapLabels:{it:"Rovigno",sl:"Rovinj",en:"Rovinj / Rovigno"},lon:13.63457,lat:45.08268,lx:12,ly:52,align:"start",mobile:{lx:49,ly:72,align:"center"}},
     {id:"isola",label:"Isola / Izola",lon:13.66014628,lat:45.53661379,lx:41,ly:26,align:"start",mobile:{lx:1.5,ly:55,align:"start"}},
     {id:"lipa",label:"Lipa · museo",mapLabels:{it:"Lippa",sl:"Lipa",en:"Lipa"},lon:14.30432,lat:45.46647,lx:48,ly:24,align:"start",manifestId:"lipa-memorial",mobile:{lx:98.5,ly:14.2,align:"end"}},
     {id:"parenzo",label:"Parenzo / Poreč",lon:13.59511,lat:45.225674,lx:18,ly:31,align:"end",mobile:{lx:1.5,ly:75.4,align:"start"}},
@@ -79,6 +81,7 @@ const storyGulfMap = {
     {id:"isola",label:"Isola / Izola",lon:13.66014628,lat:45.53661379,lx:51,ly:88,align:"end",mobile:{lx:51,ly:91,align:"end"}},
     {id:"gonars",label:"Gonars",lon:13.23713,lat:45.89592,lx:8,ly:23,align:"start",mobile:{lx:8,ly:23,align:"start"}},
     {...satelliteMap.spots.find(spot=>spot.id==="grado"),lx:9,ly:61,align:"start",mobile:{lx:5,ly:63,align:"start"}},
+    {...satelliteMap.spots.find(spot=>spot.id==="pirano"),lx:13,ly:80,align:"start",mobile:{lx:5,ly:81,align:"start"}},
     {...satelliteMap.spots.find(spot=>spot.id==="tomaj"),lx:95,ly:27,align:"end",mobile:{lx:97,ly:26,align:"end"}}
   ]
 };
@@ -95,6 +98,8 @@ const storyRegionalMap = {
   licenseUrl:"https://creativecommons.org/licenses/by-nc-sa/4.0/", licenseText:"CC BY-NC-SA 4.0",
   spots:[
     {id:"istria",label:"Labinci",mapLabels:{it:"Santa Domenica di Visinada",sl:"Labinci",en:"Labinci"},mapLabelLines:{it:["Santa Domenica","di Visinada"]},lon:13.6913889,lat:45.2975,lx:4,ly:27,align:"start",mobile:{lx:4,ly:19,align:"start"}},
+    {...satelliteMap.spots.find(spot=>spot.id==="pirano"),lx:5,ly:9,align:"start",mobile:{lx:48,ly:13,align:"center"}},
+    {...satelliteMap.spots.find(spot=>spot.id==="rovigno"),lx:4,ly:69,align:"start",mobile:{lx:48,ly:73,align:"center"}},
     {id:"parenzo",label:"Parenzo / Poreč",lon:13.59511,lat:45.225674,lx:4,ly:56,align:"start",mobile:{lx:96,ly:19,align:"end"}},
     {id:"pisino",label:"Pisino",lon:13.93945,lat:45.23917,lx:22,ly:46,align:"end",mobile:{lx:4,ly:31,align:"start"}},
     {id:"beram",label:"Beram / Vermo",lon:13.89972,lat:45.25167,lx:34,ly:34,align:"start",mobile:{lx:50,ly:31,align:"center"}},

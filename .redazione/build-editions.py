@@ -317,6 +317,8 @@ def localized(source,lang,page,base,table):
         for child in node:
             visit(child,protected,preserve_names)
             if not protected and child.tail: child.tail=render(child.tail,preserve_names)
+        if percent := node.get('data-table-percent'):
+            node.text = (percent if lang == 'en' else percent.replace('.', ',')) + '%'
         if tag=='link' and node.get('rel')=='home': node.set('href',canonical(lang,'index.html'))
         if tag=='link' and node.get('rel')=='canonical': node.set('href',canonical(lang,page))
         if tag=='meta':
