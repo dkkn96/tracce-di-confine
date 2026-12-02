@@ -152,7 +152,11 @@
           "title": "Materada",
           "url": "https://nupress.northwestern.edu/9780810117594/materada/",
           "by": "Northwestern University Press · trad. Russell Scott Valentino",
-          "date": "English edition, December 1999",
+          "date": {
+            "it": "Edizione inglese, dicembre 1999",
+            "en": "English edition, December 1999",
+            "sl": "Angleška izdaja, december 1999"
+          },
           "detail": {
             "it": "Scheda dell’edizione inglese: traduttore, editore, anno e sinossi. La sinossi situa la vicenda nella primavera del 1955 e la segue attraverso Francesco Koslovic; la voce non è una biografia dell’autore.",
             "en": "English-edition record: translator, publisher, year and synopsis. The synopsis sets the story in spring 1955 and follows Francesco Koslovic; it is not a biography of the author.",
@@ -354,7 +358,11 @@
           "title": "Materada",
           "url": "https://nupress.northwestern.edu/9780810117594/materada/",
           "by": "Northwestern University Press · trad. Russell Scott Valentino",
-          "date": "English edition, December 1999",
+          "date": {
+            "it": "Edizione inglese, dicembre 1999",
+            "en": "English edition, December 1999",
+            "sl": "Angleška izdaja, december 1999"
+          },
           "detail": {
             "it": "Scheda dell’edizione inglese: traduttore, editore, anno e sinossi. La sinossi situa la vicenda nella primavera del 1955 e la segue attraverso Francesco Koslovic; la voce non è una biografia dell’autore.",
             "en": "English-edition record: translator, publisher, year and synopsis. The synopsis sets the story in spring 1955 and follows Francesco Koslovic; it is not a biography of the author.",
@@ -496,7 +504,11 @@
           "title": "Materada",
           "url": "https://nupress.northwestern.edu/9780810117594/materada/",
           "by": "Northwestern University Press · trad. Russell Scott Valentino",
-          "date": "English edition, December 1999",
+          "date": {
+            "it": "Edizione inglese, dicembre 1999",
+            "en": "English edition, December 1999",
+            "sl": "Angleška izdaja, december 1999"
+          },
           "detail": {
             "it": "Scheda dell’edizione inglese: traduttore, editore, anno e sinossi. La sinossi situa la vicenda nella primavera del 1955 e la segue attraverso Francesco Koslovic; la voce non è una biografia dell’autore.",
             "en": "English-edition record: translator, publisher, year and synopsis. The synopsis sets the story in spring 1955 and follows Francesco Koslovic; it is not a biography of the author.",

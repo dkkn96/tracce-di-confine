@@ -280,7 +280,11 @@
           "title": "Agreement for the Provisional Administration of Venezia Giulia",
           "url": "https://avalon.law.yale.edu/wwii/venezia.asp",
           "by": "Supreme Allied Commander and Yugoslav Army command",
-          "date": "9 June 1945",
+          "date": {
+            "it": "9 giugno 1945",
+            "en": "9 June 1945",
+            "sl": "9. junij 1945"
+          },
           "detail": {
             "it": "Artt. 1, 3 e 7: linea di divisione, amministrazione militare e clausola che lascia impregiudicata la sistemazione territoriale definitiva.",
             "en": "Articles 1, 3 and 7: the dividing line, military administration and the clause reserving the final territorial settlement.",
@@ -291,7 +295,11 @@
           "title": "Decreto legislativo del Capo provvisorio dello Stato 28 novembre 1947, n. 1430 · Trattato di pace con l’Italia",
           "url": "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=047U1430&atto.dataPubblicazioneGazzetta=1947-12-24&tipoSerie=serie_generale&tipoVigenza=originario",
           "by": "Repubblica italiana; Allied and Associated Powers and Italy",
-          "date": "10 February 1947",
+          "date": {
+            "it": "10 febbraio 1947",
+            "en": "10 February 1947",
+            "sl": "10. februar 1947"
+          },
           "detail": {
             "it": "Art. 21 istituisce il Territorio Libero; l’art. 22 e gli allegati VI–VII ne disciplinano confini e regime provvisorio.",
             "en": "Article 21 establishes the Free Territory; Article 22 and Annexes VI–VII define its boundaries and provisional regime.",
@@ -343,7 +351,11 @@
           "title": "Decreto legislativo del Capo provvisorio dello Stato 28 novembre 1947, n. 1430 · Trattato di pace con l’Italia",
           "url": "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=047U1430&atto.dataPubblicazioneGazzetta=1947-12-24&tipoSerie=serie_generale&tipoVigenza=originario",
           "by": "Repubblica italiana; Allied and Associated Powers and Italy",
-          "date": "10 February 1947",
+          "date": {
+            "it": "10 febbraio 1947",
+            "en": "10 February 1947",
+            "sl": "10. februar 1947"
+          },
           "detail": {
             "it": "Art. 19, parr. 1–3, su domicilio, opzione e trasferimento; art. 21, par. 4, esclude il Territorio Libero dalla nozione di territorio ceduto per questo articolo.",
             "en": "Article 19, paragraphs 1–3, on domicile, the option and transfer; Article 21, paragraph 4, excludes the Free Territory from the meaning of ceded territory for this article.",
@@ -376,7 +388,11 @@
           "title": "E fu esodo! E fu Friuli! Storie di libertà e di calcio",
           "url": "https://www.extramuros.it/barbacian/2021%202%20L.pdf#page=30",
           "by": "Delia Baselli",
-          "date": "2021, n. 2",
+          "date": {
+            "it": "2021, n. 2",
+            "en": "2021, no. 2",
+            "sl": "2021, št. 2"
+          },
           "detail": {
             "it": "L’articolo dichiara che il racconto deriva dai dialoghi di Baselli con Venier. Alle pp. 28–30 a stampa (PDF pp. 30–32) tratta l’arrivo a Travesio, il lavoro e l’elezione a capitano il 29 agosto 1953. La foto della squadra è a p. 28 a stampa (PDF p. 30). Non è riprodotta perché il fascicolo non indica una licenza di riuso.",
             "en": "The article says its account grew out of Baselli’s conversations with Venier. Print pp. 28–30 (PDF pp. 30–32) cover his arrival in Travesio, work and election as captain on 29 August 1953. The team photograph is on print p. 28 (PDF p. 30). It is not reproduced because the issue gives no reuse licence.",
@@ -411,11 +427,17 @@
   "people": [
     {
       "id": "veniero-venier",
+      "publishedOn": "2026-12-02T20:42:01Z",
       "name": "Veniero Venier",
       "placeId": "parenzo",
       "otherPlaceIds": [],
       "era": "esodo",
       "when": "Classe 1932 · Parenzo–Travesio, 1947–1953",
+      "whenLabel": {
+        "it": "Classe 1932 · Parenzo–Travesio, 1947–1953",
+        "en": "Born in 1932 · Poreč / Parenzo to Travesio, 1947–1953",
+        "sl": "Letnik 1932 · iz Poreča v Travesio, 1947–1953"
+      },
       "title": {
         "it": "Da Parenzo a Travesio",
         "en": "From Poreč / Parenzo to Travesio",
@@ -465,9 +487,9 @@
           "sl": "Na srečanju petnajstih mladeničev 29. avgusta 1953 je bil Venier izvoljen za kapetana. Takrat je nastalo društvo Associazione Sportiva Calcistica Travesio. Podpis pod fotografijo ekipe ga označuje kot kapetana na tiskani str. 28 (PDF str. 30)."
         },
         {
-          "it": "Nel 2022 firmò per Il Barbacian «I coscritti del 1932 di Travesio», ricordo in prima persona della visita di leva del 1952. Il suo libro «Istria, 1932–1947. Testimonianze di un esule» ricevette una menzione d’onore speciale nella sezione testimonianze del Premio Tanzella 2024. Una notizia ANVGD del 2026 annuncia un’intervista a Venier nel documentario di Alessandro Porro. Abbiamo consultato la notizia e non visto il film.",
-          "en": "In 2022 Venier signed “I coscritti del 1932 di Travesio” for Il Barbacian, a first-person recollection of the 1952 military-service medical examination. His book “Istria, 1932–1947. Testimonianze di un esule” received a special honourable mention in the testimony section of the 2024 Tanzella Prize. A 2026 ANVGD notice says Alessandro Porro’s documentary includes an interview with Venier. We consulted the notice and did not view the film.",
-          "sl": "Leta 2022 je za Il Barbacian podpisal »I coscritti del 1932 di Travesio«, prvoosebni spomin na naborniški zdravniški pregled leta 1952. Njegova knjiga »Istria, 1932–1947. Testimonianze di un esule« je leta 2024 prejela posebno častno omembo v sekciji pričevanj na natečaju Tanzella. Obvestilo ANVGD iz leta 2026 napoveduje intervju z Venierjem v dokumentarnem filmu Alessandra Porra. Pregledali smo obvestilo, filma pa nismo gledali."
+          "it": "Nel 2022 raccontò su Il Barbacian la sua visita di leva del 1952 nell’articolo «I coscritti del 1932 di Travesio». Due anni dopo, il suo libro «Istria, 1932–1947. Testimonianze di un esule» ricevette una menzione d’onore speciale nella sezione testimonianze del Premio Tanzella. Nell’aprile 2026 l’ANVGD di Gorizia annunciò la proiezione del documentario di Alessandro Porro «Dove si stava bene» e indicò Venier fra le persone intervistate.",
+          "en": "In 2022 Venier wrote about his 1952 military medical examination in an article for Il Barbacian, “I coscritti del 1932 di Travesio”. Two years later his book “Istria, 1932–1947. Testimonianze di un esule” received a special honourable mention in the testimony category of the Tanzella Prize. In April 2026 the Gorizia branch of the ANVGD announced a screening of Alessandro Porro’s documentary “Dove si stava bene” and named Venier among those interviewed.",
+          "sl": "Leta 2022 je v reviji Il Barbacian objavil članek »I coscritti del 1932 di Travesio«, v katerem se je spomnil zdravniškega pregleda ob naboru leta 1952. Dve leti pozneje je njegova knjiga »Istria, 1932–1947. Testimonianze di un esule« na natečaju za nagrado Tanzella prejela posebno častno omembo v kategoriji pričevanj. Goriški odbor ANVGD je aprila 2026 napovedal projekcijo dokumentarnega filma Alessandra Porra »Dove si stava bene« in med sogovorniki navedel Venierja."
         }
       ],
       "record": {
@@ -488,7 +510,11 @@
           "title": "E fu esodo! E fu Friuli! Storie di libertà e di calcio",
           "url": "https://www.extramuros.it/barbacian/2021%202%20L.pdf#page=30",
           "by": "Delia Baselli",
-          "date": "2021, n. 2 · stampa pp. 28–30; PDF pp. 30–32",
+          "date": {
+            "it": "2021, n. 2 · stampa pp. 28–30; PDF pp. 30–32",
+            "en": "2021, no. 2 · print pp. 28–30; PDF pp. 30–32",
+            "sl": "2021, št. 2 · tiskane str. 28–30; PDF str. 30–32"
+          },
           "detail": {
             "it": "Racconto basato sui dialoghi tra Baselli e Venier. Alle pp. 28–30 a stampa (PDF pp. 30–32) tratta partenza da Parenzo, arrivo a Travesio, lavoro e squadra. La foto della squadra è a p. 28 a stampa (PDF p. 30). Il fascicolo non indica una licenza di riuso e la foto non viene riprodotta.",
             "en": "Account based on conversations between Baselli and Venier. Print pp. 28–30 (PDF pp. 30–32) cover departure from Parenzo, arrival in Travesio, work and football. The team photo is on print p. 28 (PDF p. 30). The issue gives no reuse licence, so the photo is not reproduced.",
@@ -499,7 +525,11 @@
           "title": "I coscritti del 1932 di Travesio",
           "url": "https://www.extramuros.it/barbacian/2022%202%20L.pdf#page=99",
           "by": "Veniero Venier",
-          "date": "2022, n. 2",
+          "date": {
+            "it": "2022, n. 2",
+            "en": "2022, no. 2",
+            "sl": "2022, št. 2"
+          },
           "detail": {
             "it": "Articolo firmato da Venier in prima persona sulla visita di leva della classe 1932 a Spilimbergo il 30 gennaio 1952.",
             "en": "First-person article signed by Venier about the 1932 cohort’s military-service examination in Spilimbergo on 30 January 1952.",
@@ -521,7 +551,11 @@
           "title": "L’ANVGD Gorizia presenta “Dove si stava bene. Ricordi di esuli istriani”",
           "url": "https://www.anvgd.it/lanvgd-gorizia-presenta-dove-si-stava-bene-ricordi-di-esuli-istriani/",
           "by": "ANVGD",
-          "date": "11 April 2026",
+          "date": {
+            "it": "11 aprile 2026",
+            "en": "11 April 2026",
+            "sl": "11. april 2026"
+          },
           "detail": {
             "it": "L’annuncio dell’11 aprile 2026 indica che il film di Alessandro Porro contiene un’intervista a Veniero Venier e annunciava la proiezione del 13 aprile. È stata consultata la notizia, non il film.",
             "en": "The 11 April 2026 notice says Alessandro Porro’s film includes an interview with Veniero Venier and announces a screening on 13 April. The notice, not the film, was consulted.",

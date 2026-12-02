@@ -67,6 +67,11 @@ const POLA_MAP_COPY = {
   en: ['Stories from Pula', 'Silvio Zulle took his schoolbooks with him.'],
   sl: ['Zgodbe iz Pulja', 'Silvio Zulle je s seboj vzel šolske knjige.']
 };
+const VENIER_METADATA = {
+  it: { place: 'Grado', cohort: /^Classe 1932/, date: /^11 aprile 2026$/ },
+  en: { place: 'Grado / Gradež', cohort: /^Born in 1932/, date: /^11 April 2026$/ },
+  sl: { place: 'Gradež', cohort: /^Letnik 1932/, date: /^11\. aprila? 2026$/ }
+};
 const VIDEO_ID = 'hWRjMVX1Mo0';
 const FRANJA_VIDEO_ID = '4pWkjHoOLRw';
 const STUB_HTML = '<!doctype html><html lang="en"><meta charset="utf-8"><title>Local player stub</title><body>Remote player request intercepted by the local QA check.</body></html>';
@@ -799,6 +804,22 @@ async function main() {
             return panel?.querySelector('h2')?.textContent.trim().startsWith(heading)
               && panel.querySelector('.selection-intro')?.textContent.trim().startsWith(lead);
           }, POLA_MAP_COPY[lang], { timeout: 10000 });
+        });
+        await check(`Place list, biography search and source date ${lang.toUpperCase()}`, async () => {
+          const copy = VENIER_METADATA[lang];
+          await open(page, ROUTES[lang].home);
+          await mainReady(page, true);
+          await page.locator('#story-place-link-grado').getByText(copy.place, { exact: true }).waitFor();
+          await page.locator('#people-find').fill('Veniero Venier');
+          const hit = page.locator('#people-list a[href="#vite/veniero-venier"]');
+          await hit.getByText(copy.cohort).waitFor();
+          await hit.click();
+          const bibliography = page.locator('.person-bibliography');
+          await bibliography.locator('summary').click();
+          await bibliography.locator('dd').filter({ hasText: copy.date }).first().waitFor();
+          await open(page, ROUTES[lang].home.replace('index.html', 'persone/veniero-venier/index.html'));
+          await page.locator('.person-head').getByText(copy.cohort).waitFor();
+          await page.locator('.person-section > ul.static-references').getByText(copy.date).first().waitFor();
         });
         await check(`Skip link stays on reading page ${lang.toUpperCase()}`, async () => {
           await open(page, ROUTES[lang].reading);

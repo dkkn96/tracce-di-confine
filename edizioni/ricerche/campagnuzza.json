@@ -74,7 +74,11 @@
         {
           "title": "Treaty of Peace with Italy, United Nations Treaty Collection, No. 747",
           "by": "United Nations Treaty Collection",
-          "date": "15 September 1947",
+          "date": {
+            "it": "15 settembre 1947",
+            "en": "15 September 1947",
+            "sl": "15. september 1947"
+          },
           "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028028c6f9",
           "detail": {
             "it": "La scheda del depositario registra l’entrata in vigore internazionale il 15 settembre 1947, ai sensi dell’art. 90.",

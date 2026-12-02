@@ -3249,6 +3249,22 @@ const researchDocuments = [
     "origin": "Il resoconto dell’associazione che organizzò l’incontro riferisce l’intervento dei due studenti e le testimonianze di Erminia Dionis Bernobi ed Egea Haffner. La didascalia identifica le quattro donne nella fotografia di gruppo.",
     "link": "Apri la fonte"
   },
+  "ricerca-f2a4a42bad6fff": {
+    "title": "La storia del confine orientale al Festival èStoria di Gorizia",
+    "url": "https://www.arcipelagoadriatico.it/la-storia-del-confine-orientale-al-festival-estoria-di-gorizia/",
+    "by": "Lorenzo Salimbeni · Arcipelago Adriatico",
+    "date": "26 maggio 2023",
+    "origin": "L’annuncio precedente all’incontro indica che era previsto un contributo registrato di Lidia Bastianich.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f9f89c94cfd168": {
+    "title": "èStoria, la bambina Egea diventata nonna che ha raccontato l’esodo istriano",
+    "url": "https://www.ilgoriziano.it/articolo/estoria-bambina-egea-diventata-nonna-ha-raccontato-esodo-istriano-28-maggio-2023",
+    "by": "Eliana Mogorovich · Il Goriziano",
+    "date": "28 maggio 2023",
+    "origin": "La cronaca pubblicata il giorno dell’incontro riporta la riflessione conclusiva di Haffner e descrive l’apertura di Ziberna.",
+    "link": "Apri la fonte"
+  },
   "ricerca-ed92b386838d9a": {
     "title": "Duemila gli esuli istriani che si rifugiarono a Grado",
     "url": "https://www.ilpiccolo.it/cronaca/duemila-gli-esuli-istriani-che-si-rifugiarono-a-grado-sc1lu3ib",
@@ -3789,7 +3805,7 @@ const researchDocuments = [
     "title": "Tlorisi in detajli Ravnikarjevega stanovanjskega bloka v Novi Gorici",
     "url": "https://www.gov.si/en/news/2023-06-01-floor-plans-and-details-by-edvard-ravnikar-for-his-block-of-flats-in-nova-gorica/",
     "by": "Archives of the Republic of Slovenia, GOV.SI",
-    "date": "1 June 2023",
+    "date": "1 giugno 2023",
     "origin": "Archivio della Repubblica di Slovenia: biografia e disegni del blocco, maggio 1948, con segnatura archivistica.",
     "link": "Apri la fonte"
   },
@@ -6287,7 +6303,7 @@ const researchDocuments = [
     "title": "Materada",
     "url": "https://nupress.northwestern.edu/9780810117594/materada/",
     "by": "Northwestern University Press · trad. Russell Scott Valentino",
-    "date": "English edition, December 1999",
+    "date": "Edizione inglese, dicembre 1999",
     "origin": "Scheda dell’edizione inglese: traduttore, editore, anno e sinossi. La sinossi situa la vicenda nella primavera del 1955 e la segue attraverso Francesco Koslovic; la voce non è una biografia dell’autore.",
     "link": "Apri la fonte"
   },
@@ -7034,7 +7050,7 @@ const researchDocuments = [
     "title": "75 years since the unification of most of Primorska with Slovenia",
     "url": "https://www.gov.si/en/news/2022-09-16-75-years-since-the-unification-of-most-of-primorska-with-slovenia/",
     "by": "Government Communication Office · GOV.SI",
-    "date": "16 September 2022",
+    "date": "16 settembre 2022",
     "origin": "Spiega che il Trattato di pace con l’Italia entrò in vigore il 15 settembre 1947 e trasferì alla Jugoslavia la sovranità su gran parte della Primorska.",
     "link": "Apri la fonte"
   },
@@ -7762,7 +7778,7 @@ const researchDocuments = [
     "title": "Council Decision 2007/801/EC of 6 December 2007",
     "url": "https://eur-lex.europa.eu/eli/dec/2007/801/oj/eng",
     "by": "Council of the European Union · Official Journal of the European Union",
-    "date": "21 December 2007",
+    "date": "21 dicembre 2007",
     "origin": "L’articolo 1 stabilisce dal 21 dicembre 2007 l’applicazione delle disposizioni Schengen indicate nell’atto fra la Slovenia e gli altri Stati membri interessati.",
     "link": "Apri la fonte"
   },
@@ -8978,7 +8994,7 @@ const researchDocuments = [
     "title": "Agreement for the Provisional Administration of Venezia Giulia",
     "url": "https://avalon.law.yale.edu/wwii/venezia.asp",
     "by": "Supreme Allied Commander and Yugoslav Army command",
-    "date": "9 June 1945",
+    "date": "9 giugno 1945",
     "origin": "Artt. 1, 3 e 7: linea di divisione, amministrazione militare e clausola che lascia impregiudicata la sistemazione territoriale definitiva.",
     "link": "Apri la fonte"
   },
@@ -8986,7 +9002,7 @@ const researchDocuments = [
     "title": "Decreto legislativo del Capo provvisorio dello Stato 28 novembre 1947, n. 1430 · Trattato di pace con l’Italia",
     "url": "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=047U1430&atto.dataPubblicazioneGazzetta=1947-12-24&tipoSerie=serie_generale&tipoVigenza=originario",
     "by": "Repubblica italiana; Allied and Associated Powers and Italy",
-    "date": "10 February 1947",
+    "date": "10 febbraio 1947",
     "origin": "Art. 19, parr. 1–3, su domicilio, opzione e trasferimento; art. 21, par. 4, esclude il Territorio Libero dalla nozione di territorio ceduto per questo articolo.",
     "link": "Apri la fonte"
   },
@@ -9034,7 +9050,7 @@ const researchDocuments = [
     "title": "L’ANVGD Gorizia presenta “Dove si stava bene. Ricordi di esuli istriani”",
     "url": "https://www.anvgd.it/lanvgd-gorizia-presenta-dove-si-stava-bene-ricordi-di-esuli-istriani/",
     "by": "ANVGD",
-    "date": "11 April 2026",
+    "date": "11 aprile 2026",
     "origin": "L’annuncio dell’11 aprile 2026 indica che il film di Alessandro Porro contiene un’intervista a Veniero Venier e annunciava la proiezione del 13 aprile. È stata consultata la notizia, non il film.",
     "link": "Apri la fonte"
   }
@@ -11476,7 +11492,7 @@ const researchDocuments = [
         ]
       }
     ],
-    "publishedOn": "2026-12-02",
+    "publishedOn": "2026-12-02T19:53:44Z",
     "record": {
       "title": "Come una dottoressa arrivò a Franja",
       "body": "Franja Bojc Bidovec, nata nel 1913, si formò in medicina e lavorò prima a Bohinjska Bistrica e Ribnica. Dal gennaio 1944 al maggio 1945 fu amministratrice, medica e chirurga dell’ospedale partigiano nella gola Pasice; in seguito proseguì la carriera ospedaliera e la specializzazione in ginecologia.",
@@ -11967,7 +11983,7 @@ const researchDocuments = [
         ]
       }
     ],
-    "publishedOn": "2026-12-02",
+    "publishedOn": "2026-12-02T20:42:01Z",
     "record": {
       "title": "Il racconto autobiografico di Francesco Tromba",
       "body": "A pagina 7 Tromba ricorda il prelievo del padre a Rovigno il 16 settembre 1943, la notizia appresa su Vines nel marzo 2007 e la partenza da Pola il 12 febbraio 1947. Il testo distingue il ricordo diretto dagli eventi appresi in seguito.",
@@ -12009,7 +12025,7 @@ const researchDocuments = [
       },
       {
         "title": "Scrittura e memoria",
-        "text": "Nel 2022 firmò per Il Barbacian «I coscritti del 1932 di Travesio», ricordo in prima persona della visita di leva del 1952. Il suo libro «Istria, 1932–1947. Testimonianze di un esule» ricevette una menzione d’onore speciale nella sezione testimonianze del Premio Tanzella 2024. Una notizia ANVGD del 2026 annuncia un’intervista a Venier nel documentario di Alessandro Porro. Abbiamo consultato la notizia e non visto il film.",
+        "text": "Nel 2022 raccontò su Il Barbacian la sua visita di leva del 1952 nell’articolo «I coscritti del 1932 di Travesio». Due anni dopo, il suo libro «Istria, 1932–1947. Testimonianze di un esule» ricevette una menzione d’onore speciale nella sezione testimonianze del Premio Tanzella. Nell’aprile 2026 l’ANVGD di Gorizia annunciò la proiezione del documentario di Alessandro Porro «Dove si stava bene» e indicò Venier fra le persone intervistate.",
         "refs": [
           "ricerca-1d9c11b062675c",
           "ricerca-2d265dcf6055da",
@@ -12017,7 +12033,7 @@ const researchDocuments = [
         ]
       }
     ],
-    "publishedOn": "2026-12-01",
+    "publishedOn": "2026-12-02T20:42:01Z",
     "record": {
       "title": "Che cosa documenta il racconto",
       "body": "L’articolo di Delia Baselli dichiara che il racconto nasce dai dialoghi con Venier e documenta la partenza da Parenzo e l’arrivo a Travesio. Le fonti consultate non precisano il luogo di nascita. Per accertare un’eventuale pratica individuale di opzione occorrerebbe la relativa domanda. Il testo firmato da Venier nel 2022 riguarda la leva del 1952. L’annuncio ANVGD del 2026 riferisce che il documentario di Alessandro Porro include un’intervista a Venier. Il film non è stato consultato.",

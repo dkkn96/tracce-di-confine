@@ -113,7 +113,11 @@
             "sl": "Arhiv Republike Slovenije: izvirni načrti bloka, maj 1948; signatura SI AS 1966, Slovenijaprojekt, mapa 280, projekt 511."
           },
           "by": "Archives of the Republic of Slovenia, GOV.SI",
-          "date": "1 June 2023"
+          "date": {
+            "it": "1 giugno 2023",
+            "en": "1 June 2023",
+            "sl": "1. junij 2023"
+          }
         },
         {
           "title": "Mladinske delovne brigade v Novi Gorici – življenje brigadirjev",
@@ -921,7 +925,11 @@
             "sl": "Arhiv Republike Slovenije: biografija in načrti bloka iz maja 1948 z navedbo arhivske signature."
           },
           "by": "Archives of the Republic of Slovenia, GOV.SI",
-          "date": "1 June 2023"
+          "date": {
+            "it": "1 giugno 2023",
+            "en": "1 June 2023",
+            "sl": "1. junij 2023"
+          }
         },
         {
           "title": "The original plan of the new town",

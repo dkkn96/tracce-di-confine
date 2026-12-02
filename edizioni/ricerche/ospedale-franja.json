@@ -407,7 +407,11 @@
         {
           "title": "75 years since the unification of most of Primorska with Slovenia",
           "by": "Government Communication Office · GOV.SI",
-          "date": "16 September 2022",
+          "date": {
+            "it": "16 settembre 2022",
+            "en": "16 September 2022",
+            "sl": "16. september 2022"
+          },
           "url": "https://www.gov.si/en/news/2022-09-16-75-years-since-the-unification-of-most-of-primorska-with-slovenia/",
           "detail": {
             "it": "Spiega che il Trattato di pace con l’Italia entrò in vigore il 15 settembre 1947 e trasferì alla Jugoslavia la sovranità su gran parte della Primorska.",
@@ -418,7 +422,11 @@
         {
           "title": "Treaty of Peace with Italy, signed at Paris, 10 February 1947",
           "by": "United Nations Treaty Series · No. 747",
-          "date": "10 February 1947; in force 15 September 1947",
+          "date": {
+            "it": "10 febbraio 1947; entrata in vigore il 15 settembre 1947",
+            "en": "10 February 1947; in force 15 September 1947",
+            "sl": "10. februar 1947; začetek veljavnosti 15. september 1947"
+          },
           "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028028c6f9",
           "detail": {
             "it": "Riferimento ufficiale delle Nazioni Unite al trattato, alle date di firma ed entrata in vigore e alle mappe allegate.",
@@ -553,7 +561,7 @@
       "placeId": "cerkno",
       "era": "occupazioni",
       "when": "1913–1985",
-      "publishedOn": "2026-12-02",
+      "publishedOn": "2026-12-02T19:53:44Z",
       "useStudyImage": true,
       "place": {
         "it": "Nemška vas, Ribnica, Lubiana e Circhina",
