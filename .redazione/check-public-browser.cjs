@@ -17,6 +17,7 @@ const path = require('node:path');
 const { chromium } = require('playwright');
 
 const ROOT = path.resolve(__dirname, '..');
+const PUBLISHED_BASE = 'https://dkkn96.github.io/tracce-di-confine/';
 const CHROME = process.env.CHROME_BIN || '/usr/bin/google-chrome';
 const EXPECTED_PLAYWRIGHT = '1.62.1';
 const WIDTHS = [320, 375, 768, 1024, 1440];
@@ -248,8 +249,9 @@ async function checkMetadata(page, lang, route, label) {
   assert.ok(meta.title.length > 10, `${label}: document title is missing`);
   assert.ok(meta.canonical, `${label}: canonical link is missing`);
   assert.ok(meta.ogURL, `${label}: og:url is missing`);
-  assert.equal(routeKey(new URL(meta.canonical).pathname), routeKey(route), `${label}: canonical points to ${meta.canonical}`);
-  assert.equal(routeKey(new URL(meta.ogURL).pathname), routeKey(route), `${label}: og:url points to ${meta.ogURL}`);
+  const published = new URL(route.slice(1).replace(/index\.html$/, ''), PUBLISHED_BASE).href;
+  assert.equal(meta.canonical, published, `${label}: canonical points to ${meta.canonical}`);
+  assert.equal(meta.ogURL, published, `${label}: og:url points to ${meta.ogURL}`);
   assert.match(meta.ogLocale.toLowerCase(), new RegExp(`^${lang}_`), `${label}: og:locale=${meta.ogLocale}`);
   assert.ok(meta.ogTitle.trim().length > 8, `${label}: og:title is missing`);
   const heading = meta.heading.toLocaleLowerCase();
@@ -296,7 +298,8 @@ async function checkSkipLink(page, lang) {
   assert.equal(routeKey(target.pathname), routeKey(currentPath), `${lang} skip link resolves away from this page: ${destination}`);
   assert.equal(target.hash, '#contenuto', `${lang} skip link target is ${target.hash}`);
   assert.equal(await page.locator('#contenuto').count(), 1, `${lang} skip target #contenuto is missing`);
-  await skip.click();
+  await skip.focus();
+  await skip.press('Enter');
   await page.waitForFunction(expected => location.hash === '#contenuto' && location.pathname === expected, currentPath, { timeout: 10000 });
   return `skip target stays on ${currentPath}#contenuto`;
 }
