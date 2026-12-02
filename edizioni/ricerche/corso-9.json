@@ -248,6 +248,47 @@
         "Fiume esodo",
         "Rijeka exodus",
         "reški eksodus"
+      ],
+      "originals": [
+        {
+          "url": "https://www.fiumemondo.com/wp-content/uploads/2020/07/GuidaGeneraleDiFiumeProvinciaDelCarnaro1937.pdf#page=185",
+          "label": {
+            "it": "Guida commerciale, p. 149 · Cercare i Papetti",
+            "en": "Trade directory, p. 149 · Find the Papetti firms",
+            "sl": "Trgovski imenik, str. 149 · Poiščite podjetji Papetti"
+          },
+          "note": {
+            "it": "Nella colonna di destra, sotto «Seterie», confronta i due indirizzi. Il negozio di Umberto e Demetrio è sul Corso. Quello di Achille e figli è in piazza Santa Barbara.",
+            "en": "In the right column under “Seterie” (silks), compare the two addresses. Umberto and Demetrio’s shop was on the Corso. Achille and his sons traded in Piazza Santa Barbara.",
+            "sl": "V desnem stolpcu pod geslom »Seterie« (svila) primerjajte naslova. Trgovina Umberta in Demetria je bila na Korzu, trgovina Achilleja in sinov pa na trgu Santa Barbara."
+          }
+        },
+        {
+          "url": "https://www.regione.liguria.it/components/com_publiccompetitions/includes/download.php?id=48435%3Aseduta-4-febbraio-2021.pdf#page=7",
+          "label": {
+            "it": "Resoconto del 2021, p. 5 · Leggere la testimonianza",
+            "en": "2021 proceedings, p. 5 · Read the witness’s account",
+            "sl": "Zapisnik iz leta 2021, str. 5 · Preberite pričevanje"
+          },
+          "note": {
+            "it": "A pagina 7 del PDF inizia l’intervento di Franco. Cerca il punto in cui collega la partenza alla sorte della ditta di famiglia.",
+            "en": "Franco’s address begins on PDF page 7. Find the passage where he connects the family’s departure to the fate of its business.",
+            "sl": "Francov govor se začne na 7. strani datoteke PDF. Poiščite odlomek, v katerem poveže odhod družine z usodo njenega podjetja."
+          }
+        },
+        {
+          "url": "https://heyjoe.fbk.eu/index.php/amusig/article/download/1706/1706/1707#page=11",
+          "label": {
+            "it": "Raoul Pupo · PDF da scaricare · p. 59 a stampa (p. 11 del file)",
+            "en": "Raoul Pupo · PDF download · printed p. 59 (PDF p. 11)",
+            "sl": "Raoul Pupo · PDF za prenos · tiskana str. 59 (str. 11 v PDF-ju)"
+          },
+          "note": {
+            "it": "Il collegamento scarica il PDF. Apri il file scaricato e vai a pagina 11 del PDF, corrispondente alla pagina a stampa 59. Segui la sequenza dei provvedimenti economici e delle partenze; confronta la scala cittadina dello studio con la storia familiare raccontata da Franco.",
+            "en": "The link downloads the PDF. Open the downloaded file and go to PDF p. 11, corresponding to printed p. 59. Follow the sequence of economic measures and departures; compare the city-wide scale of the study with Franco’s family history.",
+            "sl": "Povezava prenese PDF. Odprite preneseno datoteko in poiščite 11. stran PDF-ja, ki ustreza tiskani strani 59. Sledite zaporedju gospodarskih ukrepov in odhodov; primerjajte dogajanje v mestu s Francovo družinsko zgodbo."
+          }
+        }
       ]
     },
     {

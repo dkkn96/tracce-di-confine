@@ -278,6 +278,16 @@
             "en": "The square's feasibility report, pp. 6–7, documents barbed wire until 1954, the later fence and its removal in 2004. It is a contemporary planning report that summarises the site's history.",
             "sl": "Študija izvedljivosti prenove trga na straneh 6–7 dokumentira bodečo žico do leta 1954, poznejšo ograjo in njeno odstranitev leta 2004. Gre za sodobno projektno poročilo, ki povzema zgodovino prostora."
           }
+        },
+        {
+          "title": "Relazione generale · Foto aerofotogrammetrica dell’area d’intervento",
+          "url": "https://euro-go.eu/documents/3051/10002.GECTGO.FTE.GEN.RR.01.pdf#page=6",
+          "by": "GECT GO / EZTS GO",
+          "detail": {
+            "it": "Pagina 6 del PDF. Il cerchio rosso individua l’area del progetto. La relazione non data lo scatto.",
+            "en": "PDF page 6. The red circle marks the project area. The report gives no date for the photograph.",
+            "sl": "Na 6. strani datoteke PDF je območje posega obkroženo z rdečo. Datum posnetka ni naveden."
+          }
         }
       ],
       "facsimile": {
@@ -307,7 +317,22 @@
           "en": "Full page in the Italian official gazette",
           "sl": "Cela stran italijanskega uradnega lista"
         }
-      }
+      },
+      "originals": [
+        {
+          "url": "https://euro-go.eu/documents/3051/10002.GECTGO.FTE.GEN.RR.01.pdf#page=6",
+          "label": {
+            "it": "La stazione vista dall’alto · p. 6 della relazione del GECT",
+            "en": "The station from above · p. 6 of the EGTC report",
+            "sl": "Postaja iz zraka · 6. stran poročila EZTS"
+          },
+          "note": {
+            "it": "Trova i binari paralleli e il lungo edificio della stazione. Il piazzale si apre sul lato opposto ai binari. Il cerchio rosso indica l’area del progetto recente. Per il tracciato del 1947 leggi l’articolo 3 del trattato qui sotto.",
+            "en": "Find the parallel tracks and the long station building. The square opens on the side facing away from the tracks. The red circle marks the modern project area. For the 1947 boundary, read Article 3 of the treaty below.",
+            "sl": "Poiščite vzporedne tire in dolgo postajno poslopje. Trg se odpira na nasprotni strani poslopja od tirov. Rdeči krog označuje območje sodobnega projekta. Potek meje leta 1947 opisuje 3. člen mirovne pogodbe spodaj."
+          }
+        }
+      ]
     },
     {
       "id": "la-prima-apertura",
@@ -333,11 +358,6 @@
           "it": "GoriziaEuropa colloca la rimozione definitiva delle barriere fisiche al 20 dicembre 2007. La decisione del Consiglio dell’Unione europea stabilì l’applicazione delle disposizioni Schengen dal 21 dicembre. La cronologia locale e la data giuridica differiscono di un giorno.",
           "en": "GoriziaEuropa dates the final removal of physical barriers to 20 December 2007. The Council of the European Union set the application of Schengen provisions from 21 December. The local chronology and the legal date differ by one day.",
           "sl": "GoriziaEuropa navaja, da so fizične ovire dokončno odstranili 20. decembra 2007. Sklep Sveta Evropske unije določa začetek uporabe schengenskih določb 21. decembra. Lokalna kronologija in pravni datum se razlikujeta za en dan."
-        },
-        {
-          "it": "Nel numero di GoriziaEuropa del maggio 2024, Rudi Pavšič e Marzio Lamberti intervistano Brancati e Brulc. Alle pp. 19–20 i due ex sindaci raccontano a posteriori l’apertura del confine.",
-          "en": "In the May 2024 issue of GoriziaEuropa, Rudi Pavšič and Marzio Lamberti interview Brancati and Brulc. On pp. 19–20, the two former mayors look back on the border opening.",
-          "sl": "V majski številki GoriziaEuropa iz leta 2024 Rudi Pavšič in Marzio Lamberti intervjuvata Brancatija in Brulca. Na straneh 19–20 nekdanja župana za nazaj opisujeta odprtje meje."
         }
       ],
       "paragraphSources": [
@@ -352,9 +372,6 @@
         [
           "https://www.goriziaeuropa.it/wp-content/uploads/2024/05/goriziaeuropa_2024-3.pdf#page=19",
           "https://eur-lex.europa.eu/eli/dec/2007/801/oj/eng"
-        ],
-        [
-          "https://www.goriziaeuropa.it/wp-content/uploads/2024/05/goriziaeuropa_2024-3.pdf#page=19"
         ]
       ],
       "sources": [
@@ -441,6 +458,129 @@
       }
     },
     {
+      "id": "due-sindaci",
+      "years": "2004–2024",
+      "placeId": "gorizia",
+      "title": {
+        "it": "Che cosa ricordavano i due sindaci",
+        "en": "What the two mayors remembered",
+        "sl": "Česa sta se spominjala župana"
+      },
+      "paragraphs": [
+        {
+          "it": "Il 30 aprile 2004 pioveva sulla piazza. Vent’anni dopo, Rudi Pavšič e Marzio Lamberti chiesero a Vittorio Brancati e a Mirko Brulc che cosa ricordassero di quella sera con Romano Prodi, presidente della Commissione europea. I due avevano già aperto il varco in febbraio. In aprile inauguravano la piazza alla vigilia dell’ingresso della Slovenia nell’Unione europea.",
+          "en": "It rained on the square on 30 April 2004. Twenty years later, Rudi Pavšič and Marzio Lamberti asked Vittorio Brancati and Mirko Brulc what they remembered about that evening with European Commission President Romano Prodi. The mayors had opened a gap in the fence in February. In April they inaugurated the square on the eve of Slovenia joining the European Union.",
+          "sl": "Na trgu je 30. aprila 2004 deževalo. Dvajset let pozneje sta Rudi Pavšič in Marzio Lamberti vprašala Vittoria Brancatija in Mirka Brulca, kako se spominjata tistega večera s predsednikom Evropske komisije Romanom Prodijem. Župana sta prehod v ograji odprla že februarja. Aprila sta odprla prenovljeni trg na predvečer vstopa Slovenije v Evropsko unijo."
+        },
+        {
+          "it": "Per Brulc, allora sindaco di Nova Gorica, la festa riconosceva il lavoro degli abitanti che avevano costruito rapporti oltreconfine. Nell’intervista si chiedeva però perché fosse stato necessario togliere la recinzione. Brancati, allora sindaco di Gorizia, ricordava la frontiera tracciata fra le case e vedeva nella piazza riaperta la realizzazione di un desiderio coltivato per tutta la vita.",
+          "en": "For Brulc, then mayor of Nova Gorica, the celebration recognised the work of residents who had built ties across the border. In the interview he also wondered why the fence itself had to be removed. Brancati, then mayor of Gorizia, remembered the frontier being drawn between houses. For him the reopened square fulfilled a lifelong hope.",
+          "sl": "Za Brulca, tedanjega novogoriškega župana, je bila slovesnost priznanje prebivalcem, ki so navezovali stike čez mejo. V pogovoru se je tudi vprašal, zakaj je bilo ograjo sploh treba odstraniti. Brancati, takratni goriški župan, se je spominjal meje, speljane med hišami. Odprtje trga je zanj pomenilo uresničitev dolgoletne želje."
+        },
+        {
+          "it": "A pagina 20 la conversazione passa agli ospedali e alle scuole. Brulc ricordava l’aiuto prestato dai chirurghi di Nova Gorica ai colleghi di Gorizia e il progetto di una tessera sanitaria comune. Brancati proponeva di conservare i due municipi e di progettare insieme trasporti, servizi e sviluppo urbano. Si può così distinguere un episodio che Brulc racconta come avvenuto da una proposta ancora aperta nel 2024.",
+          "en": "On page 20 the conversation turns to hospitals and schools. Brulc recalled surgeons from Nova Gorica helping their colleagues in Gorizia and plans for a shared health card. Brancati wanted to keep both municipal governments and plan transport, services and urban development together. Brulc described the surgeons’ visit as an event he remembered. Joint planning was a proposal still being discussed in 2024.",
+          "sl": "Na 20. strani pogovor preide k bolnišnicam in šolam. Brulc se je spomnil, kako so novogoriški kirurgi pomagali goriškim kolegom, in omenil zamisel o skupni zdravstveni kartici. Brancati se je zavzel za ohranitev obeh občin ter skupno načrtovanje prometa, storitev in razvoja mesta. Brulc je o pomoči kirurgov govoril kot o preteklem dogodku. O skupnem načrtovanju sta se leta 2024 pogovarjala kot o predlogu."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.goriziaeuropa.it/wp-content/uploads/2024/05/goriziaeuropa_2024-3.pdf#page=19",
+          "https://www.goriziaeuropa.it/mirko-brulc-e-vittorio-brancati-i-sindaci-chehanno-aperto-il-confine/",
+          "https://www.radioradicale.it/scheda/158102/cerimonia-per-lentrata-della-slovenia-dellunione-europea-presso-piazza-transalpina"
+        ],
+        [
+          "https://www.goriziaeuropa.it/wp-content/uploads/2024/05/goriziaeuropa_2024-3.pdf#page=19"
+        ],
+        [
+          "https://www.goriziaeuropa.it/wp-content/uploads/2024/05/goriziaeuropa_2024-3.pdf#page=20",
+          "https://www.goriziaeuropa.it/mirko-brulc-e-vittorio-brancati-i-sindaci-chehanno-aperto-il-confine/"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "A colloquio con i sindaci Vittorio Brancati e Mirko Brulc",
+          "url": "https://www.goriziaeuropa.it/wp-content/uploads/2024/05/goriziaeuropa_2024-3.pdf#page=19",
+          "by": "Rudi Pavšič · Marzio Lamberti · GoriziaEuropa",
+          "date": {
+            "it": "Maggio 2024 · p. 19",
+            "en": "May 2024 · p. 19",
+            "sl": "Maj 2024 · str. 19"
+          },
+          "detail": {
+            "it": "La cronologia precede la prima domanda sulla sera del 30 aprile. Brulc e Brancati rispondono separatamente.",
+            "en": "The chronology precedes the first question about the evening of 30 April. Brulc and Brancati answer separately.",
+            "sl": "Časovnici sledi prvo vprašanje o večeru 30. aprila. Brulc in Brancati odgovarjata vsak zase."
+          }
+        },
+        {
+          "title": "A colloquio con i sindaci Vittorio Brancati e Mirko Brulc",
+          "url": "https://www.goriziaeuropa.it/wp-content/uploads/2024/05/goriziaeuropa_2024-3.pdf#page=20",
+          "by": "Rudi Pavšič · Marzio Lamberti · GoriziaEuropa",
+          "date": {
+            "it": "Maggio 2024 · p. 20",
+            "en": "May 2024 · p. 20",
+            "sl": "Maj 2024 · str. 20"
+          },
+          "detail": {
+            "it": "Le risposte sui progetti realizzati e su quelli ancora da attuare proseguono sulla pagina successiva.",
+            "en": "The conversation continues with projects the mayors carried out and others they hoped to pursue.",
+            "sl": "Pogovor se nadaljuje z uresničenimi načrti in s projekti, ki bi jih župana še želela uresničiti."
+          }
+        },
+        {
+          "title": "Mirko Brulc e Vittorio Brancati, i sindaci che hanno aperto il confine",
+          "url": "https://www.goriziaeuropa.it/mirko-brulc-e-vittorio-brancati-i-sindaci-chehanno-aperto-il-confine/",
+          "by": "Rudi Pavšič · Marzio Lamberti · GoriziaEuropa",
+          "date": {
+            "it": "8 maggio 2024",
+            "en": "8 May 2024",
+            "sl": "8. maj 2024"
+          },
+          "detail": {
+            "it": "Il giornale pubblica le domande e le risposte anche in una pagina leggibile da telefono.",
+            "en": "The newspaper also publishes the questions and answers in a mobile-friendly web edition.",
+            "sl": "Časopis je vprašanja in odgovore objavil tudi na spletni strani, primerni za branje s telefonom."
+          }
+        },
+        {
+          "title": "Cerimonia per l’entrata della Slovenia nell’Unione Europea, presso Piazza Transalpina",
+          "url": "https://www.radioradicale.it/scheda/158102/cerimonia-per-lentrata-della-slovenia-dellunione-europea-presso-piazza-transalpina",
+          "by": "Radio Radicale · Alessio Grazioli",
+          "date": {
+            "it": "30 aprile 2004 · 49 min",
+            "en": "30 April 2004 · 49 min",
+            "sl": "30. april 2004 · 49 min"
+          },
+          "detail": {
+            "it": "Scheda 158102. L’indice degli interventi colloca Brulc a circa 7 minuti e Brancati a circa 11. La registrazione fu realizzata durante la cerimonia.",
+            "en": "Record 158102. The speaker index places Brulc at about 7 minutes and Brancati at about 11. The recording was made at the ceremony.",
+            "sl": "Zapis 158102. Kazalo govorcev navaja Brulca pri približno 7. minuti in Brancatija pri približno 11. minuti. Posnetek je nastal na slovesnosti."
+          }
+        }
+      ],
+      "searchTerms": [
+        "Brancati",
+        "Brulc",
+        "Romano Prodi",
+        "Pavšič",
+        "Lamberti"
+      ],
+      "archiveAudio": {
+        "url": "https://www.radioradicale.it/scheda/158102/cerimonia-per-lentrata-della-slovenia-dellunione-europea-presso-piazza-transalpina",
+        "title": {
+          "it": "Le voci sulla piazza nel 2004",
+          "en": "Voices in the square in 2004",
+          "sl": "Glasovi na trgu leta 2004"
+        },
+        "credit": {
+          "it": "Radio Radicale · 30 aprile 2004. Nell’indice della cerimonia, di 49 minuti, Brulc parla in sloveno intorno al minuto 7 e Brancati intorno al minuto 11. Il lettore raccoglie due file e mostra anche una durata più lunga. Le risposte pubblicate vent’anni dopo si leggono alle pp. 19–20 di GoriziaEuropa.",
+          "en": "Radio Radicale · 30 April 2004. The archive index for the 49-minute ceremony places Brulc’s speech in Slovenian at about 7 minutes and Brancati’s at about 11. The player groups two files and also shows a longer duration. Their answers twenty years later appear on pp. 19–20 of GoriziaEuropa.",
+          "sl": "Radio Radicale · 30. april 2004. Kazalo 49-minutne slovesnosti navaja Brulčev govor v slovenščini okoli 7. minute, Brancatijev nastop pa okoli 11. minute. Predvajalnik združuje dve datoteki in prikazuje tudi daljše trajanje. Odgovori županov dvajset let pozneje so na straneh 19–20 časopisa GoriziaEuropa."
+        }
+      }
+    },
+    {
       "id": "aprire-la-rete",
       "years": "2025–2026",
       "placeId": "gorizia",
@@ -454,6 +594,11 @@
           "it": "Il piazzale della Transalpina / Trg Evrope continua a fare da soglia fra due città. L’8 febbraio 2025 i Presidenti Sergio Mattarella e Nataša Pirc Musar inaugurarono qui GO! 2025, la prima Capitale europea della cultura transfrontaliera. Gorizia e Nova Gorica restano due comuni distinti, riuniti da un programma culturale comune.",
           "en": "Transalpina Square / Trg Evrope remains a threshold between two cities. On 8 February 2025, Presidents Sergio Mattarella and Nataša Pirc Musar inaugurated GO! 2025 here, the first cross-border European Capital of Culture. Gorizia and Nova Gorica remain separate municipalities, joined by a shared cultural programme.",
           "sl": "Trg Transalpina / Piazza della Transalpina ostaja prag med dvema mestoma. 8. februarja 2025 sta predsednik Sergio Mattarella in predsednica Nataša Pirc Musar tukaj otvorila GO! 2025, prvo čezmejno evropsko prestolnico kulture. Gorica in Nova Gorica ostajata ločeni občini, ki ju povezuje skupni kulturni program."
+        },
+        {
+          "it": "Nei programmi ufficiali lo stesso luogo compare come piazza della Transalpina per il Quirinale e Trg Evrope per la Presidenza slovena. Nel filmato del Quirinale si riconosce l’ingresso della stazione dietro la delegazione. Sulla pagina della Presidenza slovena si può leggere il discorso di Nataša Pirc Musar nelle tre lingue dell’atlante.",
+          "en": "The two presidencies give the same place different names. The Quirinale calls it Piazza della Transalpina and the Slovenian presidency calls it Trg Evrope. In the Quirinale film the station entrance is visible behind the delegation. The Slovenian presidency publishes Nataša Pirc Musar’s speech in all three languages of this atlas.",
+          "sl": "V programu Kvirinala se trg imenuje Piazza della Transalpina, v objavi Urada predsednice Republike Slovenije pa Trg Evrope. Na posnetku Kvirinala je za delegacijo viden vhod v železniško postajo. Na spletni strani slovenskega predsedniškega urada je govor Nataše Pirc Musar na voljo v vseh treh jezikih atlasa."
         },
         {
           "it": "Dal 1º aprile 2026 una linea urbana transfrontaliera collega Gorizia Centrale, il centro di Gorizia, la stazione Transalpina e il centro di Nova Gorica. Chi arriva in treno può proseguire in autobus attraverso le due città e raggiungere il piazzale lungo un tragitto quotidiano.",
@@ -499,6 +644,51 @@
             "en": "Alessandro Puhali’s article covers the Transalpine Railway’s history, route, landscapes and cultural value. The page shows 10 July 2021 and identifies the issue as Year I, no. 1, dated 21 September 2021.",
             "sl": "Prispevek Alessandra Puhalija predstavi zgodovino, traso, pokrajino in kulturni pomen Transalpinske železnice. Na strani je naveden 10. julij 2021, obenem pa letnik I, številka 1, z datumom 21. september 2021."
           }
+        },
+        {
+          "title": "I Presidenti Mattarella e Pirc Musar alla cerimonia di inaugurazione di GO! 2025",
+          "url": "https://www.quirinale.it/it/video/presidenti-mattarella-pirc-musar-cerimonia-inaugurazione-prima-capitale-europea-cultura-transfrontaliera-go-2025-1",
+          "by": "Presidenza della Repubblica",
+          "date": {
+            "it": "8 febbraio 2025",
+            "en": "8 February 2025",
+            "sl": "8. februar 2025"
+          },
+          "detail": {
+            "it": "Scheda del Quirinale per la cerimonia sul piazzale della stazione.",
+            "en": "The Quirinale’s archive entry for the ceremony in the station square.",
+            "sl": "Arhivska stran Kvirinala o slovesnosti na trgu pred postajo."
+          }
+        },
+        {
+          "title": "Mattarella at the inauguration of Nova Gorica-Gorizia",
+          "url": "https://www.youtube.com/watch?v=tDRpvpjQpEU",
+          "by": "Presidenza della Repubblica Italiana · Quirinale",
+          "date": {
+            "it": "8 febbraio 2025 · 8 min 48 s",
+            "en": "8 February 2025 · 8 min 48 sec",
+            "sl": "8. februar 2025 · 8 min 48 s"
+          },
+          "detail": {
+            "it": "Nel montaggio ufficiale si vedono l’arrivo davanti alla stazione (2:31) e Mattarella al leggio (4:32).",
+            "en": "The official edit shows the arrival outside the station (2:31) and Mattarella at the lectern (4:32).",
+            "sl": "Na uradnem posnetku sta vidna prihod pred postajo (2:31) in Mattarella za govorniškim pultom (4:32)."
+          }
+        },
+        {
+          "title": "Današnji dan, 8. februar 2025, se bo v naša srca vtisnil kot zgodovinski dan",
+          "url": "https://www.predsednica-slo.si/sl/objave/danasnji-dan-8-februar-2025-se-bo-v-nasa-srca-vtisnil-kot-zgodovinski-dan",
+          "by": "Predsednica Republike Slovenije",
+          "date": {
+            "it": "8 febbraio 2025",
+            "en": "8 February 2025",
+            "sl": "8. februar 2025"
+          },
+          "detail": {
+            "it": "La Presidenza slovena pubblica il discorso di Nataša Pirc Musar in sloveno, italiano e inglese.",
+            "en": "The Slovenian presidency publishes Nataša Pirc Musar’s speech in Slovenian, Italian and English.",
+            "sl": "Urad predsednice republike objavlja govor Nataše Pirc Musar v slovenščini, italijanščini in angleščini."
+          }
         }
       ],
       "paragraphSources": [
@@ -506,12 +696,49 @@
           "https://www.quirinale.it/it/notizie/nova-gorica-gorizia-inaugurata-presidenti-mattarella-pirc-musar-prima-capitale-europea-cultura-transfrontaliera"
         ],
         [
+          "https://www.quirinale.it/it/video/presidenti-mattarella-pirc-musar-cerimonia-inaugurazione-prima-capitale-europea-cultura-transfrontaliera-go-2025-1",
+          "https://www.youtube.com/watch?v=tDRpvpjQpEU",
+          "https://www.predsednica-slo.si/sl/objave/danasnji-dan-8-februar-2025-se-bo-v-nasa-srca-vtisnil-kot-zgodovinski-dan"
+        ],
+        [
           "https://www.aptgorizia.it/linea-urbana-internazionale-gorizia-nova-gorica/"
         ],
         [
           "https://www.kadmos.info/kadmos_info/la-transalpina-una-ferrovia-ricca-di-fascino/"
         ]
-      ]
+      ],
+      "film": {
+        "youtubeId": "tDRpvpjQpEU",
+        "durationSeconds": 528,
+        "title": {
+          "it": "Le immagini della cerimonia sulla piazza",
+          "en": "Watch the ceremony in the square",
+          "sl": "Posnetek slovesnosti na trgu"
+        },
+        "credit": {
+          "it": "Quirinale · 8 febbraio 2025 · 8 min 48 s. Nel menu audio di YouTube si può scegliere la traccia originale italiana.",
+          "en": "Quirinale · 8 February 2025 · 8 min 48 sec. The original Italian track is available in YouTube’s audio menu.",
+          "sl": "Kvirinal · 8. februar 2025 · 8 min 48 s. V zvočnih nastavitvah predvajalnika YouTube lahko izberete izvirni italijanski posnetek."
+        },
+        "moments": [
+          {
+            "seconds": 151,
+            "label": {
+              "it": "I saluti davanti all’ingresso della stazione",
+              "en": "Greetings outside the station entrance",
+              "sl": "Pozdravi pred vhodom v postajo"
+            }
+          },
+          {
+            "seconds": 272,
+            "label": {
+              "it": "Sergio Mattarella al leggio sulla piazza",
+              "en": "Sergio Mattarella at the lectern in the square",
+              "sl": "Sergio Mattarella za govorniškim pultom na trgu"
+            }
+          }
+        ]
+      }
     },
     {
       "id": "per-la-classe",

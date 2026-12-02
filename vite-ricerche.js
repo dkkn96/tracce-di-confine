@@ -1,6 +1,114 @@
 "use strict";
 // Generated from edizioni/ricerche by .redazione/build-research.py.
 const researchConnections = {
+  "luoghi/pola": [
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#silvio-zulle",
+      "title": "Silvio Zulle, i libri di prima elementare"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#claudio-bronzin",
+      "title": "Claudio Bronzin, dal pontile al banco di Firenze"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#egea-haffner",
+      "title": "Egea Haffner, la bambina con la valigia"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#lidia-bastianich",
+      "title": "La finestra del campo profughi"
+    },
+    {
+      "href": "studi/tabacco-adriatico/index.html#pola-1920",
+      "title": "Pola: una fabbrica statale e la chiusura del 1947"
+    },
+    {
+      "href": "studi/tabacco-adriatico/index.html#trasferimenti-italia",
+      "title": "Dalle manifatture istriane alle fabbriche italiane"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#pola-infanzia",
+      "title": "Nato a Pola, ricordato da un compagno"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#anno-che-diventa-titolo",
+      "title": "La partenza da Pola nel febbraio 1947"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#disco-e-memoria-pubblica",
+      "title": "Il ritorno, il 45 giri e la memoria pubblica di Pola"
+    },
+    {
+      "href": "studi/rom-sinti-confine/index.html#circolari-e-confino-1937-1938",
+      "title": "Le circolari e il confino"
+    },
+    {
+      "href": "studi/confronti/index.html#bronzin",
+      "title": "Quando partì la famiglia Bronzin?"
+    },
+    {
+      "href": "studi/confronti/index.html#micheletti",
+      "title": "Tre date per una medaglia"
+    },
+    {
+      "href": "studi/trattati/index.html#parigi",
+      "title": "L’opzione dentro una famiglia"
+    },
+    {
+      "href": "studi/nomi/index.html#pola",
+      "title": "Repertorio dei nomi dei luoghi"
+    },
+    {
+      "href": "studi/lessico/index.html#esodo-opzione",
+      "title": "Esodo e opzione: un processo e una procedura"
+    }
+  ],
+  "vite/silvio-zulle": [
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#silvio-zulle",
+      "title": "Silvio Zulle, i libri di prima elementare"
+    },
+    {
+      "href": "studi/trattati/index.html#parigi",
+      "title": "L’opzione dentro una famiglia"
+    },
+    {
+      "href": "studi/lessico/index.html#esodo-opzione",
+      "title": "Esodo e opzione: un processo e una procedura"
+    }
+  ],
+  "vite/claudio-bronzin": [
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#claudio-bronzin",
+      "title": "Claudio Bronzin, dal pontile al banco di Firenze"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#pola-infanzia",
+      "title": "Nato a Pola, ricordato da un compagno"
+    },
+    {
+      "href": "studi/confronti/index.html#bronzin",
+      "title": "Quando partì la famiglia Bronzin?"
+    }
+  ],
+  "vite/lino-sergio-vivoda": [
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#claudio-bronzin",
+      "title": "Claudio Bronzin, dal pontile al banco di Firenze"
+    }
+  ],
+  "vite/egea-haffner": [
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#egea-haffner",
+      "title": "Egea Haffner, la bambina con la valigia"
+    }
+  ],
+  "vite/lidia-bastianich": [
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#lidia-bastianich",
+      "title": "La finestra del campo profughi"
+    }
+  ],
   "luoghi/grado": [
     {
       "href": "studi/grado-profughi/index.html#villa-teresa",
@@ -191,6 +299,10 @@ const researchConnections = {
     {
       "href": "studi/una-piazza-due-stati/index.html#la-prima-apertura",
       "title": "Aprire un varco non basta"
+    },
+    {
+      "href": "studi/una-piazza-due-stati/index.html#due-sindaci",
+      "title": "Che cosa ricordavano i due sindaci"
     },
     {
       "href": "studi/una-piazza-due-stati/index.html#aprire-la-rete",
@@ -773,52 +885,6 @@ const researchConnections = {
       "title": "Repertorio dei nomi dei luoghi"
     }
   ],
-  "luoghi/pola": [
-    {
-      "href": "studi/tabacco-adriatico/index.html#pola-1920",
-      "title": "Pola: una fabbrica statale e la chiusura del 1947"
-    },
-    {
-      "href": "studi/tabacco-adriatico/index.html#trasferimenti-italia",
-      "title": "Dalle manifatture istriane alle fabbriche italiane"
-    },
-    {
-      "href": "studi/pola-in-un-disco/index.html#pola-infanzia",
-      "title": "Nato a Pola, ricordato da un compagno"
-    },
-    {
-      "href": "studi/pola-in-un-disco/index.html#anno-che-diventa-titolo",
-      "title": "La partenza da Pola nel febbraio 1947"
-    },
-    {
-      "href": "studi/pola-in-un-disco/index.html#disco-e-memoria-pubblica",
-      "title": "Il ritorno, il 45 giri e la memoria pubblica di Pola"
-    },
-    {
-      "href": "studi/rom-sinti-confine/index.html#circolari-e-confino-1937-1938",
-      "title": "Le circolari e il confino"
-    },
-    {
-      "href": "studi/confronti/index.html#bronzin",
-      "title": "Quando partì la famiglia Bronzin?"
-    },
-    {
-      "href": "studi/confronti/index.html#micheletti",
-      "title": "Tre date per una medaglia"
-    },
-    {
-      "href": "studi/trattati/index.html#parigi",
-      "title": "L’opzione dentro una famiglia"
-    },
-    {
-      "href": "studi/nomi/index.html#pola",
-      "title": "Repertorio dei nomi dei luoghi"
-    },
-    {
-      "href": "studi/lessico/index.html#esodo-opzione",
-      "title": "Esodo e opzione: un processo e una procedura"
-    }
-  ],
   "vite/antonia-juricich-boni": [
     {
       "href": "studi/tabacco-adriatico/index.html#trasferimenti-italia",
@@ -1037,16 +1103,6 @@ const researchConnections = {
     {
       "href": "studi/pola-in-un-disco/index.html#due-voci-a-spalato",
       "title": "Due voci per una canzone a Spalato"
-    }
-  ],
-  "vite/claudio-bronzin": [
-    {
-      "href": "studi/pola-in-un-disco/index.html#pola-infanzia",
-      "title": "Nato a Pola, ricordato da un compagno"
-    },
-    {
-      "href": "studi/confronti/index.html#bronzin",
-      "title": "Quando partì la famiglia Bronzin?"
     }
   ],
   "luoghi/split": [
@@ -1409,16 +1465,6 @@ const researchConnections = {
       "title": "Fiume e Zara sotto lo stesso trattato"
     }
   ],
-  "vite/silvio-zulle": [
-    {
-      "href": "studi/trattati/index.html#parigi",
-      "title": "L’opzione dentro una famiglia"
-    },
-    {
-      "href": "studi/lessico/index.html#esodo-opzione",
-      "title": "Esodo e opzione: un processo e una procedura"
-    }
-  ],
   "vite/nelida-milani": [
     {
       "href": "studi/trattati/index.html#parigi",
@@ -1507,6 +1553,36 @@ const researchConnections = {
   ]
 };
 const placeStudyGuides = {
+  "pola": [
+    {
+      "title": "Lasciare Pola da bambini",
+      "href": "studi/bambini-esuli-di-pola/index.html#silvio-zulle"
+    },
+    {
+      "title": "Le tabacchine fra Rovigno, Pola e l’Italia",
+      "href": "studi/tabacco-adriatico/index.html#pola-1920"
+    },
+    {
+      "title": "Sergio Endrigo, Pola in un disco",
+      "href": "studi/pola-in-un-disco/index.html#pola-infanzia"
+    },
+    {
+      "title": "Rom e Sinti sul confine orientale: confino, internamento e deportazione",
+      "href": "studi/rom-sinti-confine/index.html#circolari-e-confino-1937-1938"
+    },
+    {
+      "title": "Quando le fonti danno date diverse",
+      "href": "studi/confronti/index.html#bronzin"
+    },
+    {
+      "title": "Il confine nei trattati",
+      "href": "studi/trattati/index.html#parigi"
+    },
+    {
+      "title": "Lessico del confine",
+      "href": "studi/lessico/index.html#esodo-opzione"
+    }
+  ],
   "grado": [
     {
       "title": "Grado, le stanze dei profughi",
@@ -1719,32 +1795,6 @@ const placeStudyGuides = {
     {
       "title": "Le tabacchine fra Rovigno, Pola e l’Italia",
       "href": "studi/tabacco-adriatico/index.html#rovigno-1872"
-    }
-  ],
-  "pola": [
-    {
-      "title": "Le tabacchine fra Rovigno, Pola e l’Italia",
-      "href": "studi/tabacco-adriatico/index.html#pola-1920"
-    },
-    {
-      "title": "Sergio Endrigo, Pola in un disco",
-      "href": "studi/pola-in-un-disco/index.html#pola-infanzia"
-    },
-    {
-      "title": "Rom e Sinti sul confine orientale: confino, internamento e deportazione",
-      "href": "studi/rom-sinti-confine/index.html#circolari-e-confino-1937-1938"
-    },
-    {
-      "title": "Quando le fonti danno date diverse",
-      "href": "studi/confronti/index.html#bronzin"
-    },
-    {
-      "title": "Il confine nei trattati",
-      "href": "studi/trattati/index.html#parigi"
-    },
-    {
-      "title": "Lessico del confine",
-      "href": "studi/lessico/index.html#esodo-opzione"
     }
   ],
   "pirano": [
@@ -2791,6 +2841,214 @@ const researchDocuments = [
 ];
 (() => {
   const bibliography = {
+  "ricerca-7ff629f0f200fe": {
+    "title": "Foibe, storia di Silvio: dall’esodo alla vita da profugo",
+    "url": "https://www.avvenire.it/agora/cultura/foibe-storia-di-silvio-dallesodo-alla-vita-da-profugo_42926",
+    "by": "avvenire.it",
+    "date": "",
+    "origin": "Le fonti turistiche croate accoppiano Pula e Pola e descrivono l’Arena romana nel centro storico. Nel dossier, il porto è anche il punto d’imbarco ricordato da Silvio Zulle: la sua data testimoniale del 2 febbraio 1947 precede la firma del trattato di pace, avvenuta il 10 febbraio. La partenza e la decisione diplomatica sono eventi distinti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-5c9d014044815a": {
+    "title": "Il bimbo con la cartella, l’esodo da Pola",
+    "url": "https://www.rainews.it/tgr/piemonte/video/2025/02/il-bimbo-con-la-cartella-lesodo-da-pola-0c0f2a08-a5a3-4da9-a131-f2ea5c324b9f.html",
+    "by": "Francesca Nacini · Rai TGR Piemonte",
+    "date": "2025",
+    "origin": "Samanta Zulle mostra la cesta conservata dalla famiglia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1d8d4ce8fccee6": {
+    "title": "Lemmario · Esodo e profuganza nel secondo dopoguerra",
+    "url": "https://www.reteparri.it/esodiprofuganzeww2/lemmario/",
+    "by": "Istituto nazionale Ferruccio Parri",
+    "date": "Voci su Pola, 1946–1947",
+    "origin": "Le voci sulle dichiarazioni del 1946 e sulla partenza di massa tra dicembre 1946 e marzo 1947 stimano circa 28.000 partenze su 32.000 abitanti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-fcc8e385ca9220": {
+    "title": "Cronologia · Esodo e profuganza nel secondo dopoguerra",
+    "url": "https://www.reteparri.it/esodiprofuganzeww2/cronologia/",
+    "by": "Istituto nazionale Ferruccio Parri",
+    "date": "Voce Pola, 1946–1947",
+    "origin": "La cronologia data al 3 febbraio 1947 la partenza della Toscana verso Venezia; l’intervista ad Avvenire riferisce che Silvio si imbarcò il 2 febbraio.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-63e2e04f95f84f": {
+    "title": "Il porto di Pola sotto la neve",
+    "url": "https://arenadipola.com/articoli/23988",
+    "by": "Andrea Benedetti · L’Arena di Pola",
+    "date": "2 febbraio 1947 · pubblicata il 10 giugno 1995, p. 1",
+    "origin": "La fotografia di contesto di Andrea Benedetti mostra il porto di Pola sotto la neve. La didascalia pubblicata da L’Arena di Pola il 10 giugno 1995, p. 1, data lo scatto al 2 febbraio 1947 e identifica la nave Toscana sullo sfondo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-cce1892419e302": {
+    "title": "Claudio Bronzin · Io c’ero a Vergarolla",
+    "url": "https://www.anvgd.it/wp-content/uploads/2023/08/Claudio-Bronzin-IO-CERO-a-Vergarolla.pdf",
+    "by": "Claudio Bronzin · ANVGD",
+    "date": "2023",
+    "origin": "La testimonianza scritta ricostruisce la giornata con la cugina Marisa.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1d3059d68152f2": {
+    "title": "La strage di Vergarolla raccontata da Claudio Bronzin, esule da Pola a Firenze",
+    "url": "https://varutti.wordpress.com/2020/12/08/la-strage-di-vergarolla-raccontata-da-claudio-bronzin-esule-da-pola-a-firenze/",
+    "by": "Elio Varutti · Claudio Bronzin",
+    "date": "2020",
+    "origin": "La testimonianza e i materiali di famiglia permettono di seguire i genitori da Pola al mercato di Firenze.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-0f53d21625e099": {
+    "title": "L’Arena di Pola · 27 aprile 1955, p. 2",
+    "url": "https://ino.unipu.hr/data/arena/1955/0427.pdf#page=2",
+    "by": "L’Arena di Pola",
+    "date": "1955",
+    "origin": "Bruno è identificato nella didascalia della fotografia a destra della pagina.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a93e9d010eb8cc": {
+    "title": "In tempo di pace · La testimonianza",
+    "url": "https://sites.google.com/view/in-tempo-di-pace/la-testimonianza",
+    "by": "Beatrice Raveggi · Daniela Velli",
+    "date": "2023",
+    "origin": "Il percorso delle autrici pubblica il racconto e le immagini dell’album con le didascalie di Claudio.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a5c629d9d0d66c": {
+    "title": "La bambina con la valigia",
+    "url": "https://www.edizpiemme.it/libri/la-bambina-con-la-valigia/",
+    "by": "Edizioni Piemme · scheda del libro e dell’autrice",
+    "date": "Febbraio 2022",
+    "origin": "La biografia indica la nascita a Pola il 3 ottobre 1941, la partenza con la madre per Cagliari nel luglio 1946 e l’affidamento nel 1947 alla nonna e agli zii paterni a Bolzano. Non dà il giorno della partenza.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-942d2cfa6e2d0c": {
+    "title": "Egea Haffner, l’icona dell’esodo",
+    "url": "https://www.comune.bolzano.bz.it/Vivere-il-Comune/Approfondimenti/Egea-Haffner-l-icona-dell-esodo",
+    "by": "Comune di Bolzano · Servizio Archivio Storico",
+    "date": "22 dicembre 2021",
+    "origin": "Citando Album Egea, il Comune data la foto di rito al 6 luglio 1946, davanti a Villa Rodinis, e descrive la posa con ombrellino e valigetta. Il timbro sul retro identifica Giacomo Szentiványi.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b9c4c5c008abc5": {
+    "title": "Consegna della fotografia “La bambina con la valigia”",
+    "url": "https://ecomuseoegea.org/2022/consegna-della-fotografia-la-bambina-con-la-valigia/",
+    "by": "Ecomuseo Egea",
+    "date": "20 giugno 2022",
+    "origin": "Egea donò l’originale al museo il 17 giugno 2022. La pagina nomina lo zio Giovanni; l’intervista al Corriere lo chiama Alfonso. I due nomi restano attribuiti alle rispettive fonti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-3acc332b9a1343": {
+    "title": "Egea Haffner",
+    "url": "https://ecomuseoegea.org/museo/egea-haffner/",
+    "by": "Ecomuseo Egea",
+    "date": "Pagina istituzionale online",
+    "origin": "La pagina descrive l’ombrellino, la scritta Esule Giuliana 30.001, il fotografo Giacomo Szentiványi e la scelta dell’immagine per il manifesto della mostra del 1997.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-bdff020ebe39f5": {
+    "title": "Egea, la bimba con la valigia: «Lasciavo Pola quel giorno, mio zio volle la foto simbolo»",
+    "url": "https://roma.corriere.it/notizie/politica/25_febbraio_10/egea-haffner-foto-bimba-con-la-valigia-23e17771-36d7-4c90-bad4-c7e9db051xlk.shtml",
+    "by": "Fabrizio Caccia · Corriere della Sera, Roma",
+    "date": "10 febbraio 2025",
+    "origin": "Intervista diretta del 10 febbraio 2025: Egea associa il 6 luglio al giorno in cui lasciò Pola e attribuisce l’idea della valigia allo zio Alfonso. La data contrasta con Album Egea, citato dal Comune, che colloca la foto alcuni giorni prima della partenza.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-839d1ecabc4f3b": {
+    "title": "Interventi nel Giorno del Ricordo 2025",
+    "url": "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=29",
+    "by": "Presidenza della Repubblica",
+    "date": "10 febbraio 2025",
+    "origin": "Trascrizione ufficiale dell’intervento di Egea al Quirinale il 10 febbraio 2025. Racconta il prelievo del padre Kurt il 4 maggio 1945 e dice che la famiglia non seppe più nulla; sulle foibe usa il “forse”.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b99f0ddcbedf20": {
+    "title": "La testimonianza di Egea Haffner alla cerimonia del Giorno del Ricordo dell’Anvgd di Roma",
+    "url": "https://www.anvgd.it/la-testimonianza-di-egea-haffner-alla-cerimonia-del-giorno-del-ricordo-dellanvgd-di-roma/",
+    "by": "Lorenzo Salimbeni · ANVGD",
+    "date": "10 febbraio 2023",
+    "origin": "La cronaca ANVGD riferisce la testimonianza di Egea alla Protomoteca del Campidoglio nel Giorno del Ricordo 2023 e colloca la fotografia nel giorno della partenza. La data della foto e quella del viaggio sono attribuite in modo diverso anche da altre fonti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-92a1e5dae2a8da": {
+    "title": "Le parole di Egea Haffner la bambina con valigia simbolo dell’esodo",
+    "url": "https://www.youtube.com/watch?v=6soSRkYTvik",
+    "by": "Fondazione Giorgio Perlasca · YouTube",
+    "date": "Pubblicato il 13 febbraio 2025",
+    "origin": "Estratto del discorso di Egea al Quirinale il 10 febbraio 2025, pubblicato sul canale della Fondazione Giorgio Perlasca il 13 febbraio 2025.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2cfd3287a66510": {
+    "title": "Lidia Bastianich: «Il mio ritorno a casa. In Friuli»",
+    "url": "https://www.oggi.it/cucina/notizie/2014/06/03/lidia-bastianich-il-mio-ritorno-a-casa-in-friuli/",
+    "by": "Redazione Online · Oggi",
+    "date": "3 giugno 2014",
+    "origin": "Intervista diretta sulla nonna e la casa di campagna vicino a Pola, sul passaggio a Trieste con madre e fratello e sul successivo ricongiungimento con il padre. Lidia ricorda il pane fatto in casa, la biga, i fichi e il cibo come legame con le origini.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-00deec9262e35c": {
+    "title": "Lidia Bastianich: «Il divorzio da Felice, mia mamma e Julia Child: vi racconto i segreti del mio successo»",
+    "url": "https://www.corriere.it/cook/news/21_marzo_19/lidia-bastianich-mia-mamma-julia-child-vi-racconto-segreti-mio-successo-392a5936-88a1-11eb-9214-48facb37773c.shtml",
+    "by": "Isabella Fantigrossi · Cook / Corriere della Sera",
+    "date": "19 marzo 2021; riproposta 20 febbraio 2022",
+    "origin": "Intervista pubblicata su Cook nel 2021 e riproposta il 20 febbraio 2022. Lidia ricorda la partenza per Trieste nel 1956, il campo profughi di San Sabba per oltre due anni, il lavoro della madre nella cucina del campo e la migrazione negli Stati Uniti nel 1958. Racconta il primo pasto americano: banana, pane e latte.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-0f9adb72e3b8c5": {
+    "title": "Lidia Celebrates America: Overcoming The Odds",
+    "url": "https://www.pbs.org/video/lidia-celebrates-america-overcoming-the-odds-axtsgu/",
+    "by": "PBS · Lidia Celebrates America, Season 2021, Episode 2",
+    "date": "14 dicembre 2021 · 55 min 45 sec",
+    "origin": "Documentario del 14 dicembre 2021. Al ritorno alla Risiera Lidia indica la finestra della stanza della famiglia e ricorda la quarantena, gli spazi condivisi e la fila per il cibo. Racconta anche il trasferimento negli Stati Uniti con l’aiuto della Catholic Relief Services.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-934a2cef48e001": {
+    "title": "The art of Italian home cooking with Lidia Bastianich",
+    "url": "https://www.wbur.org/onpoint/2023/12/22/italian-home-cooking-lidia-bastianich",
+    "by": "Deborah Becker · WBUR On Point",
+    "date": "22 dicembre 2023 · audio 47 min 16 sec",
+    "origin": "Intervista radiofonica diretta con trascrizione, durata 47 minuti e 16 secondi. Lidia parla della nascita a Pola, del passaggio a Trieste, del campo profughi e del trasferimento negli Stati Uniti nel 1958.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6cc07257eec775": {
+    "title": "La Storia · Risiera di San Sabba",
+    "url": "https://risierasansabba.it/la-storia/",
+    "by": "Risiera di San Sabba · Comune di Trieste",
+    "date": "Pagina storica online",
+    "origin": "La storia istituzionale distingue il Lager nazista in tempo di guerra dall’uso della Risiera dopo la Liberazione come campo di raccolta per profughi, fino ai primi anni Sessanta.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-bd3311020c0cf0": {
+    "title": "United Nations Treaty Collection · Treaty of Peace with Italy, registration no. 747",
+    "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028028c6f9",
+    "by": "United Nations Treaty Collection",
+    "date": "1947",
+    "origin": "Scheda ufficiale: trattato firmato il 10 febbraio 1947 ed entrato in vigore il 15 settembre 1947.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c94f6e5550c85f": {
+    "title": "The Yugoslav Military Administration and the Economic Circumstances in the Croatian Part of Istria 1945–1947 · University of Zagreb Repository",
+    "url": "https://repozitorij.ffzg.unizg.hr/dissertations/ffzg%3A7871/download?file_number=0#page=6",
+    "by": "University of Zagreb, Faculty of Humanities and Social Sciences · dissertation abstract",
+    "date": "Tesi di dottorato · abstract",
+    "origin": "L’abstract colloca Pola nella Zona A sotto amministrazione militare alleata fino al 15 settembre 1947.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6d9bbc86a05e98": {
+    "title": "Historic overview · Istrian Region",
+    "url": "https://www.istra-istria.hr/en/region-of-istria/general-information/historic-review/historic-overview-more-details/",
+    "by": "Istrian Region · official regional administration",
+    "date": "Pagina storica online",
+    "origin": "La pagina istituzionale della Regione Istriana descrive l’amministrazione di Pola e il passaggio alla Jugoslavia con l’entrata in vigore del Trattato nel settembre 1947.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-351cc08649d753": {
+    "title": "Flight · Finding Your Roots",
+    "url": "https://www.pbs.org/video/flight-nfqs6l/",
+    "by": "PBS · Finding Your Roots, Season 6, Episode 14",
+    "date": "17 novembre 2020",
+    "origin": "Episodio del 17 novembre 2020 con testimonianza diretta di Lidia. La trascrizione riporta da un documento attribuito alla domanda di cittadinanza del padre la data del 23 gennaio 1958 per l’arrivo dei figli a Trieste; questo dato diverge dalle interviste in cui Lidia colloca il primo trasferimento a Trieste nel 1956.",
+    "link": "Apri la fonte"
+  },
   "ricerca-ed92b386838d9a": {
     "title": "Duemila gli esuli istriani che si rifugiarono a Grado",
     "url": "https://www.ilpiccolo.it/cronaca/duemila-gli-esuli-istriani-che-si-rifugiarono-a-grado-sc1lu3ib",
@@ -2918,14 +3176,6 @@ const researchDocuments = [
     "by": "Repubblica Italiana, Gazzetta Ufficiale",
     "date": "24 dicembre 1947",
     "origin": "D.L.C.P.S. n. 1430, p. stampata 2 del supplemento: l’art. 1 indica il 16 settembre come data d’entrata in vigore del trattato; l’art. 3 fa decorrere da quel giorno l’efficacia dell’art. 1; l’art. 4 fissa l’entrata in vigore del decreto al 25 dicembre 1947.",
-    "link": "Apri la fonte"
-  },
-  "ricerca-bd3311020c0cf0": {
-    "title": "United Nations Treaty Collection · Treaty of Peace with Italy, registration no. 747",
-    "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028028c6f9",
-    "by": "United Nations Treaty Collection",
-    "date": "1947",
-    "origin": "Scheda ufficiale: trattato firmato il 10 febbraio 1947 ed entrato in vigore il 15 settembre 1947.",
     "link": "Apri la fonte"
   },
   "ricerca-980b5baf67735a": {
@@ -6210,6 +6460,22 @@ const researchDocuments = [
     "origin": "Pagina audio ufficiale RaiPlay Sound, pubblicata il 25 aprile 2024; la serie indica una durata di 9 minuti. La scheda presenta i 75 anni dell’emittente attraverso il ricordo personale di Barbara Urizzi, inclusa l’ascolto familiare di «Musica per voi».",
     "link": "Apri la fonte"
   },
+  "ricerca-312692f8c07c54": {
+    "title": "Radio Capodistria rischia il ridimensionamento della sua attività. Intervista al caporedattore Aljosa Curavic",
+    "url": "https://www.radioradicale.it/scheda/597005/radio-capodistria-rischia-il-ridimensionamento-della-sua-attivita-intervista-al",
+    "by": "Roberto Spagnoli, Radio Radicale",
+    "date": "30 gennaio 2020 · 17.00 · 9 min 50 s",
+    "origin": "Radio Radicale: intervista di Roberto Spagnoli ad Aljoša Curavić, allora caporedattore di Radio Capodistria. Registrata il 30 gennaio 2020 alle 17.00; dura 9 min 50 s. La pagina pubblica un player e una trascrizione automatica; Curavić parla del pubblico transfrontaliero e dei messaggi di solidarietà ricevuti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a511c78b56584d": {
+    "title": "Realizacija programsko-produkcijskega načrta, januar–september 2024",
+    "url": "https://img.rtvslo.si/_files/2024/10/18/3_536411652573102092_ad-2-1-realizacija-programsko-produkcijskega-nacrta-jan-september-2024.pdf#page=93",
+    "by": "RTV Slovenija, Radijski program za italijansko narodno skupnost",
+    "date": "2024 · poročilo januar–september, str. 93",
+    "origin": "Rapporto ufficiale RTV Slovenija, p. 93: il 25 maggio 2024 Radio Capodistria trasmise uno speciale dal cortile della sede e diede agli ascoltatori modo di condividere i loro ricordi preferiti; il documento non include un replay.",
+    "link": "Apri la fonte"
+  },
   "ricerca-9ebc22d066ef48": {
     "title": "Staatsgrundgesetz über die allgemeinen Rechte der Staatsbürger, Art. 19",
     "url": "https://www.ris.bka.gv.at/eli/rgbl/1867/142/A19/NOR12000058",
@@ -7052,6 +7318,14 @@ const researchDocuments = [
     "origin": "La relazione di fattibilità per la riqualificazione della piazza, pp. 6–7, documenta il filo spinato fino al 1954, la recinzione successiva e l’abbattimento del 2004. È una relazione progettuale contemporanea che riassume la storia del sito.",
     "link": "Apri la fonte"
   },
+  "ricerca-6ce07fea739e4e": {
+    "title": "Relazione generale · Foto aerofotogrammetrica dell’area d’intervento",
+    "url": "https://euro-go.eu/documents/3051/10002.GECTGO.FTE.GEN.RR.01.pdf#page=6",
+    "by": "GECT GO / EZTS GO",
+    "date": "",
+    "origin": "Pagina 6 del PDF. Il cerchio rosso individua l’area del progetto. La relazione non data lo scatto.",
+    "link": "Apri la fonte"
+  },
   "ricerca-8fcd36df178287": {
     "title": "Transalpina, 20 anni fa cadeva l’ultimo muro · intervista ai sindaci",
     "url": "https://www.goriziaeuropa.it/wp-content/uploads/2024/05/goriziaeuropa_2024-3.pdf#page=19",
@@ -7084,6 +7358,30 @@ const researchDocuments = [
     "origin": "L’articolo 1 stabilisce dal 21 dicembre 2007 l’applicazione delle disposizioni Schengen indicate nell’atto fra la Slovenia e gli altri Stati membri interessati.",
     "link": "Apri la fonte"
   },
+  "ricerca-6cfcc8148cf988": {
+    "title": "A colloquio con i sindaci Vittorio Brancati e Mirko Brulc",
+    "url": "https://www.goriziaeuropa.it/wp-content/uploads/2024/05/goriziaeuropa_2024-3.pdf#page=20",
+    "by": "Rudi Pavšič · Marzio Lamberti · GoriziaEuropa",
+    "date": "Maggio 2024 · p. 20",
+    "origin": "Le risposte sui progetti realizzati e su quelli ancora da attuare proseguono sulla pagina successiva.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b6a4f90585dc44": {
+    "title": "Mirko Brulc e Vittorio Brancati, i sindaci che hanno aperto il confine",
+    "url": "https://www.goriziaeuropa.it/mirko-brulc-e-vittorio-brancati-i-sindaci-chehanno-aperto-il-confine/",
+    "by": "Rudi Pavšič · Marzio Lamberti · GoriziaEuropa",
+    "date": "8 maggio 2024",
+    "origin": "Il giornale pubblica le domande e le risposte anche in una pagina leggibile da telefono.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7f02634972316e": {
+    "title": "Cerimonia per l’entrata della Slovenia nell’Unione Europea, presso Piazza Transalpina",
+    "url": "https://www.radioradicale.it/scheda/158102/cerimonia-per-lentrata-della-slovenia-dellunione-europea-presso-piazza-transalpina",
+    "by": "Radio Radicale · Alessio Grazioli",
+    "date": "30 aprile 2004 · 49 min",
+    "origin": "Scheda 158102. L’indice degli interventi colloca Brulc a circa 7 minuti e Brancati a circa 11. La registrazione fu realizzata durante la cerimonia.",
+    "link": "Apri la fonte"
+  },
   "ricerca-3c4d64e682fad7": {
     "title": "Nova Gorica – Gorizia, inaugurata dai Presidenti Mattarella e Pirc Musar la Prima Capitale europea della cultura transfrontaliera",
     "url": "https://www.quirinale.it/it/notizie/nova-gorica-gorizia-inaugurata-presidenti-mattarella-pirc-musar-prima-capitale-europea-cultura-transfrontaliera",
@@ -7106,6 +7404,30 @@ const researchDocuments = [
     "by": "Alessandro Puhali · Kadmos Info",
     "date": "10 luglio 2021 · Anno I, n. 1 (21 settembre 2021)",
     "origin": "Il contributo di Alessandro Puhali presenta storia, tracciato, paesaggi e valore culturale della Transalpina. La pagina riporta 10 luglio 2021 e indica Anno I, numero 1, datato 21 settembre 2021.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-144e198dbf14e3": {
+    "title": "I Presidenti Mattarella e Pirc Musar alla cerimonia di inaugurazione di GO! 2025",
+    "url": "https://www.quirinale.it/it/video/presidenti-mattarella-pirc-musar-cerimonia-inaugurazione-prima-capitale-europea-cultura-transfrontaliera-go-2025-1",
+    "by": "Presidenza della Repubblica",
+    "date": "8 febbraio 2025",
+    "origin": "Scheda del Quirinale per la cerimonia sul piazzale della stazione.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-69f7b729745340": {
+    "title": "Mattarella at the inauguration of Nova Gorica-Gorizia",
+    "url": "https://www.youtube.com/watch?v=tDRpvpjQpEU",
+    "by": "Presidenza della Repubblica Italiana · Quirinale",
+    "date": "8 febbraio 2025 · 8 min 48 s",
+    "origin": "Nel montaggio ufficiale si vedono l’arrivo davanti alla stazione (2:31) e Mattarella al leggio (4:32).",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1568922fc2a0b7": {
+    "title": "Današnji dan, 8. februar 2025, se bo v naša srca vtisnil kot zgodovinski dan",
+    "url": "https://www.predsednica-slo.si/sl/objave/danasnji-dan-8-februar-2025-se-bo-v-nasa-srca-vtisnil-kot-zgodovinski-dan",
+    "by": "Predsednica Republike Slovenije",
+    "date": "8 febbraio 2025",
+    "origin": "La Presidenza slovena pubblica il discorso di Nataša Pirc Musar in sloveno, italiano e inglese.",
     "link": "Apri la fonte"
   },
   "ricerca-270977588ebfb7": {
@@ -7560,14 +7882,6 @@ const researchDocuments = [
     "title": "Pula-Pola | Well-known tourist destinations",
     "url": "https://www.istra.hr/en/destinations/855",
     "by": "istra.hr",
-    "date": "",
-    "origin": "Le fonti turistiche croate accoppiano Pula e Pola e descrivono l’Arena romana nel centro storico. Nel dossier, il porto è anche il punto d’imbarco ricordato da Silvio Zulle: la sua data testimoniale del 2 febbraio 1947 precede la firma del trattato di pace, avvenuta il 10 febbraio. La partenza e la decisione diplomatica sono eventi distinti.",
-    "link": "Apri la fonte"
-  },
-  "ricerca-7ff629f0f200fe": {
-    "title": "Foibe, storia di Silvio: dall’esodo alla vita da profugo",
-    "url": "https://www.avvenire.it/agora/cultura/foibe-storia-di-silvio-dallesodo-alla-vita-da-profugo_42926",
-    "by": "avvenire.it",
     "date": "",
     "origin": "Le fonti turistiche croate accoppiano Pula e Pola e descrivono l’Arena romana nel centro storico. Nel dossier, il porto è anche il punto d’imbarco ricordato da Silvio Zulle: la sua data testimoniale del 2 febbraio 1947 precede la firma del trattato di pace, avvenuta il 10 febbraio. La partenza e la decisione diplomatica sono eventi distinti.",
     "link": "Apri la fonte"
@@ -8182,6 +8496,129 @@ const researchDocuments = [
   }
 };
   const additions = {
+  "egea-haffner": {
+    "name": "Egea Haffner",
+    "placeId": "pola",
+    "otherPlaceIds": [],
+    "eraId": "esodo",
+    "years": "Pola, 3 ottobre 1941",
+    "place": "Pola",
+    "headline": "Egea Haffner, una foto prima della partenza",
+    "teaser": "Egea Haffner nacque a Pola nel 1941. La fotografia posata davanti a Villa Rodinis il 6 luglio 1946 è legata alla sua partenza, il cui giorno varia nelle fonti. La valigia con la scritta Esule Giuliana 30.001 e il destino incerto del padre sono al centro dei suoi ricordi.",
+    "sections": [
+      {
+        "title": "La famiglia e la scomparsa del padre",
+        "text": "Egea Haffner nacque a Pola il 3 ottobre 1941. Nella testimonianza al Quirinale del 10 febbraio 2025 raccontò che suo padre Kurt fu prelevato dall’OZNA la sera del 4 maggio 1945 e che la famiglia non seppe più nulla di lui. Disse che forse era finito nelle foibe.",
+        "refs": [
+          "ricerca-a5c629d9d0d66c",
+          "ricerca-839d1ecabc4f3b"
+        ]
+      },
+      {
+        "title": "La foto di Villa Rodinis",
+        "text": "Il Comune di Bolzano, citando Album Egea, colloca la posa davanti a Villa Rodinis, a Pola, il 6 luglio 1946. Nella foto Egea, quasi cinque anni, tiene un ombrellino e una valigetta con la scritta Esule Giuliana 30.001. Il timbro sul retro identifica il fotografo Giacomo Szentiványi. Nel 2025 Egea attribuì l’idea della valigia a uno zio: l’intervista al Corriere lo chiama Alfonso, la pagina dell’Ecomuseo Giovanni.",
+        "refs": [
+          "ricerca-942d2cfa6e2d0c",
+          "ricerca-3acc332b9a1343",
+          "ricerca-bdff020ebe39f5"
+        ]
+      },
+      {
+        "title": "Il viaggio e la fotografia",
+        "text": "Le fonti collocano in modo diverso il giorno della partenza. Il Comune, citando Album Egea, dice che la foto fu scattata alcuni giorni prima; nell’intervista al Corriere Egea associa il 6 luglio al giorno in cui lasciò Pola, mentre Edizioni Piemme indica soltanto il mese di luglio. Nel 1947 fu affidata alla nonna e agli zii paterni, già stabiliti a Bolzano. Il 17 giugno 2022 donò la fotografia originale all’Ecomuseo Egea.",
+        "refs": [
+          "ricerca-a5c629d9d0d66c",
+          "ricerca-b9c4c5c008abc5"
+        ]
+      },
+      {
+        "title": "Due testimonianze, due luoghi",
+        "text": "La testimonianza di Egea al Quirinale del 10 febbraio 2025 ricorda il prelievo del padre Kurt, la speranza della famiglia di rivederlo e il fatto che non ebbero più sue notizie. Egea presenta la possibilità delle foibe come un dubbio e conclude invitando a custodire e diffondere la memoria.",
+        "refs": [
+          "ricerca-b99f0ddcbedf20",
+          "ricerca-92a1e5dae2a8da",
+          "ricerca-839d1ecabc4f3b"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "La testimonianza di Egea Haffner al Quirinale",
+      "body": "Nel discorso al Quirinale del 10 febbraio 2025 Egea ricorda il prelievo del padre Kurt e la speranza della famiglia di rivederlo. Dice che non seppero più nulla di lui e formula come possibilità, non come certezza, l’ipotesi delle foibe.",
+      "refs": [
+        "ricerca-839d1ecabc4f3b"
+      ]
+    },
+    "shareImage": {
+      "src": "assets/pola-porto-benedetti.jpg",
+      "alt": "Il porto militare innevato di Pola, con masserizie sulla banchina e navi all’ormeggio; sullo sfondo la Toscana."
+    },
+    "plateId": "studio-bambini-esuli-di-pola"
+  },
+  "lidia-bastianich": {
+    "name": "Lidia Bastianich",
+    "placeId": "pola",
+    "otherPlaceIds": [
+      "trieste"
+    ],
+    "eraId": "esodo",
+    "years": "Pola, 1947 · Trieste, 1956 · Stati Uniti, 1958",
+    "place": "Pola",
+    "headline": "Lidia Bastianich: da Pola a Trieste, poi negli Stati Uniti",
+    "teaser": "Nata a Pola nel 1947, Lidia Bastianich racconta il trasferimento a Trieste nel 1956 e quello negli Stati Uniti nel 1958. Nei suoi ricordi restano la finestra della stanza nel campo profughi di San Sabba, la fila per il cibo e il primo pasto americano.",
+    "sections": [
+      {
+        "title": "Pola e la casa dei nonni a Busoler",
+        "text": "Lidia Bastianich racconta di essere nata a Pola nel 1947. In quell’anno la città era sotto amministrazione militare alleata, nella Zona A della Venezia Giulia: il Trattato di pace firmato il 10 febbraio entrò in vigore il 15 settembre; allora terminò l’amministrazione alleata e Pola passò sotto amministrazione jugoslava. Nei ricordi di Lidia, la casa dei nonni a Busoler è fatta di animali, orto, pane cotto nel forno comunale e fichi raccolti dall’albero.",
+        "refs": [
+          "ricerca-2cfd3287a66510",
+          "ricerca-bd3311020c0cf0",
+          "ricerca-c94f6e5550c85f",
+          "ricerca-6d9bbc86a05e98"
+        ]
+      },
+      {
+        "title": "Il primo trasferimento, a Trieste",
+        "text": "Nelle interviste Lidia colloca nel 1956 il primo trasferimento: lei, la madre Erminia e il fratello Franco raggiunsero Trieste fingendosi turisti in visita a una zia; il padre li seguì dopo aver attraversato il confine. La famiglia chiese asilo e visse per oltre due anni nel campo profughi postbellico della Risiera di San Sabba. Un episodio di Finding Your Roots del 2020 trascrive invece da un documento del padre la data del 23 gennaio 1958 per l’arrivo dei figli a Trieste. La data contrasta con i ricordi di Lidia e con le interviste che collocano negli Stati Uniti il trasferimento del 1958.",
+        "refs": [
+          "ricerca-00deec9262e35c",
+          "ricerca-2cfd3287a66510",
+          "ricerca-351cc08649d753",
+          "ricerca-934a2cef48e001"
+        ]
+      },
+      {
+        "title": "La finestra e la fila per il cibo",
+        "text": "Nel documentario PBS del 2021, tornata alla Risiera, Lidia indica una piccola finestra: era quella della stanza condivisa dalla famiglia. Ricorda le famiglie separate e messe in quarantena, la sala comune e la fila per ricevere il cibo. La storia istituzionale della Risiera distingue il Lager nazista in tempo di guerra dal successivo campo di raccolta per profughi, attivo dopo la Liberazione fino ai primi anni Sessanta: la permanenza dei Bastianich appartiene a questo secondo periodo.",
+        "refs": [
+          "ricerca-0f9adb72e3b8c5",
+          "ricerca-6cc07257eec775"
+        ]
+      },
+      {
+        "title": "Il secondo trasferimento, negli Stati Uniti",
+        "text": "Nel 1958 la famiglia si trasferì negli Stati Uniti. Nell’intervista a Cook Lidia ricorda il primo pasto americano: una banana, pane e un bicchiere di latte; dice che sua madre lavorava nella cucina del campo per procurare ai figli una fetta di pane in più o una seconda porzione di pasta. Cook racconta l’aiuto della Catholic Charities dopo l’arrivo; il documentario PBS attribuisce il trasferimento alla Catholic Relief Services. Lidia ha descritto i sapori di casa come un legame con la nonna e con il luogo lasciato.",
+        "refs": [
+          "ricerca-00deec9262e35c",
+          "ricerca-2cfd3287a66510",
+          "ricerca-0f9adb72e3b8c5"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "L’intervista di Lidia Bastianich a WBUR On Point",
+      "body": "Intervista radiofonica del 22 dicembre 2023. Lidia ripercorre la nascita a Pola, il trasferimento a Trieste, il soggiorno nel campo profughi e la partenza per gli Stati Uniti nel 1958. Il dialogo conserva la sua voce diretta sulla vita da bambina e sul legame tra cibo e memoria.",
+      "refs": [
+        "ricerca-934a2cef48e001"
+      ]
+    },
+    "shareImage": {
+      "src": "assets/pola-porto-benedetti.jpg",
+      "alt": "Il porto militare innevato di Pola, con masserizie sulla banchina e navi all’ormeggio; sullo sfondo la Toscana."
+    },
+    "plateId": "studio-bambini-esuli-di-pola"
+  },
   "tullio-svettini": {
     "name": "Tullio Svettini",
     "placeId": "grado",
@@ -10890,6 +11327,22 @@ const researchDocuments = [
   }
 };
   const illustrations = {
+  "studio-bambini-esuli-di-pola": {
+    "src": "assets/pola-porto-benedetti.jpg",
+    "width": 642,
+    "height": 463,
+    "url": "https://arenadipola.com/articoli/23988",
+    "title": "Il porto di Pola sotto la neve",
+    "alt": "Veduta dall’alto del porto militare di Pola. Le masserizie occupano la banchina innevata, le navi sono all’ormeggio.",
+    "caption": "Andrea Benedetti, porto di Pola. La didascalia de L’Arena di Pola data lo scatto al 2 febbraio 1947 e identifica la nave Toscana sullo sfondo. Pubblicato il 10 giugno 1995, p. 1.",
+    "credit": "Andrea Benedetti · L’Arena di Pola",
+    "sourceId": "ricerca-63e2e04f95f84f",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
   "studio-grado-profughi": {
     "src": "assets/grado-porto-cartolina.webp",
     "width": 1200,

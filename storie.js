@@ -189,8 +189,9 @@ function paintStoryPlace(id, scale = "adriatico") {
   }
   const entries = peopleWith("placeId",id);
   if (id === "pola") {
-    const featured = ["claudio-bronzin","geppino-micheletti","giuseppe-berdini","lino-sergio-vivoda"];
-    entries.sort(([a],[b]) => Number(featured.includes(b)) - Number(featured.includes(a)));
+    const featured = ["silvio-zulle","claudio-bronzin","egea-haffner","lidia-bastianich"];
+    const rank = new Map(featured.map((key, index) => [key, index]));
+    entries.sort(([a],[b]) => (rank.get(a) ?? featured.length) - (rank.get(b) ?? featured.length));
   }
   const place = places[id] || {name:storyPlaces[id]?.label || id,region:"Luogo sulla carta",intro:""};
   const isPola = id === "pola";
@@ -204,7 +205,8 @@ function paintStoryPlace(id, scale = "adriatico") {
     <strong>${escapeText(p.name)}</strong><span>${escapeText(p.headline)}</span>${icon("right")}</a></li>`).join("")}</ul></details>` : "";
   selection.innerHTML = `<p class="micro overline">${escapeText(place.region)}</p>
     <h2 tabindex="-1" id="selection-title">${isPola ? "Le storie di Pola" : escapeText(storyPlaces[id].label)}</h2>
-    <p class="selection-intro">${isPola ? "A Vergarolla Claudio Bronzin era sul pontile, Giuseppe Berdini in barca. In città Geppino Micheletti soccorreva i feriti. Nel dopoguerra Silvana Vellenich frequentò la scuola del campo di Laterina. Nelida Milani crebbe a Pola." : escapeText(place.intro || place.name + ". Scegli una storia per approfondire questo luogo.")}</p>
+    <p class="selection-intro">${isPola ? "Silvio Zulle portò con sé i libri di scuola. Claudio Bronzin conservò un album della città. Le loro storie aprono il percorso che segue anche Egea Haffner e Lidia Bastianich. Altre voci raccontano Vergarolla e la vita di chi rimase a Pola." : escapeText(place.intro || place.name + ". Scegli una storia per approfondire questo luogo.")}</p>
+    ${isPola ? '<a class="text-action" href="studi/bambini-esuli-di-pola/index.html">Lasciare Pola da bambini ' + icon("right") + '</a>' : ""}
     ${isPola ? '<a class="text-action" href="dossier/vergarolla/index.html">Il dossier su Vergarolla ' + icon("right") + '</a>' : ""}
     ${visible ? '<ul class="selected-stories">' + visible + '</ul>' : ""}${additional}${guideLinks}
     <a class="text-action" href="#luoghi/${id}">Scheda del luogo ${icon("right")}</a>

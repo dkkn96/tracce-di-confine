@@ -20,6 +20,7 @@ const furtherSources = {
   "bronzin-pontile": {
     "title": "Il 18 agosto ricordato da Claudio Bronzin",
     "by": "Claudio Bronzin intervistato da Lucia Bellaspiga per Avvenire",
+    localizedBy: true,
     "date": "18 agosto 2026",
     "origin": "Intervista a Firenze per l’ottantesimo anniversario della strage. Bronzin ricostruisce il pranzo della famiglia, la pesca con la cugina Marisa e la ricerca dei parenti dopo l’esplosione.",
     "url": "https://www.avvenire.it/attualita/vergarolla-80-anni-dopo-nel-ricordo-di-un-bambino-giocavamo-sulle-bombe-prima-dellinferno_112047",

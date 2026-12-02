@@ -29,7 +29,7 @@ COPY = [
  ('Fascicolo originale','Original issue','Izvirna številka'),('Confronta con il testo italiano','Compare with the Italian text','Primerjajte z italijanskim besedilom'),('Ingrandisci il documento','Magnify the document','Povečajte dokument'),('Storia del lavoro','Labour history','Zgodovina dela'),('Parole e documenti','Words and documents','Besede in dokumenti'),('Gazzetta Ufficiale · condizioni di riproduzione','Gazzetta Ufficiale · reproduction terms','Gazzetta Ufficiale · pogoji uporabe'),('Traduzione italiana','Italian translation','Italijanski prevod'),
  ('Percorsi di ricerca','Research guides','Raziskovalne poti'),('I confini nelle fonti','Borders in the sources','Meje v virih'),('Documenti e studi','Documents and scholarship','Dokumenti in študije'),('Luoghi e persone','Places and people','Kraji in ljudje'),('Altri percorsi di ricerca','More research guides','Druge raziskovalne poti'),('In questo percorso','In this guide','V tem vodniku'),('Indice del percorso','Guide contents','Kazalo vodnika'),('Cerca un nome in qualsiasi lingua','Find a place name in any language','Poiščite krajevno ime v katerem koli jeziku'),('Esplora il luogo','Explore this place','Raziščite kraj'),('Storia del luogo','History of this place','Zgodovina kraja'),('Storie sulla carta','Stories on the map','Zgodbe na zemljevidu'),('Toponomastica','Place names','Krajevna imena'),('Vai al contenuto','Skip to content','Preskoči na vsebino'),('Tracce di confine','Tracce di confine','Tracce di confine'),('Storie dal','Stories from the','Zgodbe z'),('confine orientale','eastern borderlands','vzhodne meje'),('Approfondisci negli studi','Explore the research guides','Več v raziskovalnih vodnikih'),('Atlante storico','Historical atlas','Zgodovinski atlas'),('dell’Adriatico orientale','of the eastern Adriatic','vzhodnega Jadrana'),('Leggere la fonte','Reading the source','Branje vira'),('Fonti e bibliografia dell’atlante','Atlas sources and bibliography','Viri in literatura atlasa'),('Apri la fonte','Open the source','Odprite vir'),('Atlante storico e documentario','Historical and documentary atlas','Zgodovinski in dokumentarni atlas')]
 ATTRS = ('alt','aria-label','aria-description','title','placeholder','data-title','data-credit','data-source-date')
-BLOCK = re.compile(r'<!-- lang:(head|switch|notice) -->.*?<!-- /lang:\1 -->\n?', re.S)
+BLOCK = re.compile(r'(?:^[ \t]*)?<!-- lang:(head|switch|notice) -->.*?<!-- /lang:\1 -->\n?', re.S | re.M)
 SCRIPT_LINK = re.compile(r'(<script\b[^>]*?src="|<link\b[^>]*?href=")([^"?#]+\.(?:css|js))(?:\?[^"#]*)?(?=")', re.I)
 CODE_FRAGMENT = re.compile(r'''^\s*(?:["']?\s*(?:aria-[\w-]+|data-[\w-]+|alt|class|style|href|src|srcset|width|height|loading|role)\s*=|[.#][\w-]+(?:\s+[.#\w-]+|[:{>\[])|[);+]+\s*(?::|currentRoute)|(?:if\s*\(|(?:window|document|location)\.)|use strict$)''', re.I)
 
@@ -355,6 +355,9 @@ def localized(source,lang,page,base,table):
     doc.set('lang',lang)
     locbase=posixpath.join('' if lang=='it' else lang,base)
     posters=localized_posters(lang)
+    if doc.find('head/base') is not None:
+        for skip in doc.xpath('//a[contains(concat(" ", normalize-space(@class), " "), " skip ")][starts-with(@href, "#")]'):
+            skip.set('href', relative(page, base) + skip.get('href'))
     def render(value, preserve_names=False):
         edited = translated(value,table) if lang!='it' else value
         return edited if preserve_names else NAMES.apply(edited,lang)
@@ -393,7 +396,7 @@ def localized(source,lang,page,base,table):
             elif field in {'og:image','twitter:image'} and node.get('content','').startswith(PUBLIC):
                 source_image=node.get('content')[len(PUBLIC):]
                 if source_image in posters: node.set('content',PUBLIC+posters[source_image])
-            elif field in {'description','og:description','og:title','og:image:alt','twitter:title','twitter:description'}: node.set('content',render(node.get('content','')))
+            elif field in {'description','og:description','og:title','og:image:alt','twitter:title','twitter:description','twitter:image:alt'}: node.set('content',render(node.get('content','')))
         if lang=='it' or 'data-editions' in node.attrib or 'data-edition-file' in node.attrib or 'data-page' in node.attrib or tag=='base': return
         def asset(url):
             parts=urlsplit(url)
@@ -468,7 +471,7 @@ def build(incoming):
     write_lexicons(tables,home_data)
     root=expand_app_scripts((SITE/'index.html').read_text(encoding='utf-8'))
     known_app_paths=app_paths(root,'.')
-    pages=sorted(p for p in SITE.rglob('index.html') if p.relative_to(SITE).parts[0] not in {'sl','en','.git'})
+    pages=sorted(p for p in SITE.rglob('index.html') if p.relative_to(SITE).parts[0] not in {'sl','en','.git','.redazione'})
     for file in pages:
         page=file.relative_to(SITE).as_posix()
         original=expand_app_scripts(BLOCK.sub('',file.read_text(encoding='utf-8')))

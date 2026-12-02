@@ -1,0 +1,36 @@
+name: Verifica browser Atlante
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  browser-check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install pinned Playwright package
+        env:
+          PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1'
+        run: npm install --no-save --ignore-scripts --no-audit --no-fund playwright@1.62.1
+
+      - name: Check runner Chrome
+        run: |
+          chrome_bin="$(command -v google-chrome)"
+          test -n "$chrome_bin"
+          test -x "$chrome_bin"
+          "$chrome_bin" --version
+          echo "CHROME_BIN=$chrome_bin" >> "$GITHUB_ENV"
+
+      - name: Check local public pages in Chrome
+        run: node .redazione/check-public-browser.cjs

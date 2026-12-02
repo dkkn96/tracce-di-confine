@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import vm from "node:vm";
 import {expandAppScripts} from "./atlas-shell.mjs";
 import {chronologyDocument} from "./static-chronology.mjs";
+import {staticReadingPages} from "./static-readings.mjs";
 import {validateStoryPeriod} from "./story-period.mjs";
 
 const site = path.resolve(process.argv[2] || path.join(path.dirname(fileURLToPath(import.meta.url)), ".."));
@@ -22,7 +23,7 @@ for (const match of html.matchAll(/<script defer src="([^"?]+)(?:\?[^"]*)?"><\/s
   const code = await readFile(path.join(site, name), "utf8");
   vm.runInContext(code, dataContext, {filename: name});
 }
-const {people, plates, sources, eras, chronology, itineraryStories, atlasVideosByRoute, studyLinkFor, storyIllustration, relatedFilmList, evidenceQuotation, readingCitationMarkup} = vm.runInContext("({people, plates, sources, eras, chronology, itineraryStories, atlasVideosByRoute, studyLinkFor, storyIllustration, relatedFilmList, evidenceQuotation, readingCitationMarkup})", dataContext);
+const {people, plates, sources, eras, chronology, itineraryStories, atlasVideosByRoute, parallelReadings, studyLinkFor, storyIllustration, relatedFilmList, evidenceQuotation, readingCitationMarkup, readingSourceShelf} = vm.runInContext("({people, plates, sources, eras, chronology, itineraryStories, atlasVideosByRoute, parallelReadings, studyLinkFor, storyIllustration, relatedFilmList, evidenceQuotation, readingCitationMarkup, readingSourceShelf: typeof readingSourceShelf === 'function' ? readingSourceShelf : null})", dataContext);
 const quoteEditions = JSON.parse(await readFile(path.join(site, "edizioni/citazioni.json"), "utf8"));
 const readingsByPerson = new Map(quoteEditions.map(entry => [entry.id, entry]));
 if (readingsByPerson.size !== quoteEditions.length) throw new Error("Duplicate quotation entry");
@@ -147,3 +148,14 @@ for (const [id, person] of Object.entries(people)) {
   await writeFile(path.join(folder, "index.html"), documentFor(id,person).replace(/[ \t]+$/gm,""));
 }
 console.log("Prepared " + Object.keys(people).length + " personal pages.");
+
+const readingPages = staticReadingPages({
+  template:html, rootAddress, readings:parallelReadings, people, sources, eras, plates,
+  atlasVideosByRoute, relatedFilmList, readingSourceShelf, escapeHtml,
+});
+for (const page of readingPages) {
+  const file = path.join(output, page.path);
+  await mkdir(path.dirname(file), {recursive:true});
+  await writeFile(file, page.html);
+}
+console.log("Prepared " + Object.keys(parallelReadings).length + " parallel readings and their index.");

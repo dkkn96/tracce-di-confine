@@ -3,7 +3,9 @@
 const sources = {
   photo: {
     title: "La fotografia in cui Silvio riconobbe la sua famiglia",
+    localizedTitle: true,
     by: "Fotografo non identificato per nome. Avvenire attribuisce lo scatto a un giornalista militare inglese.",
+    localizedBy: true,
     date: "Pola, febbraio 1947. Silvio data il viaggio al 2 febbraio. Il giorno esatto dello scatto resta da verificare.",
     origin: "Fotografia pubblicata da Avvenire nell’intervista a Silvio Zulle. La scheda archivistica dello scatto resta da identificare.",
     url: "https://www.avvenire.it/_ipx/f_webp%26s_1536x864/https%3A//avv-naxos-prod-cdn.azureedge.net/avvenire/stories/2020/02/10/1920x1080/abe6136f-fefc-4736-8f69-959a4f322604.jpg%3Fv%3D1778515990",
@@ -11,6 +13,7 @@ const sources = {
   },
   harbor: {
     title: "Il porto di Pola sotto la neve",
+    localizedTitle: true,
     by: "Andrea Benedetti",
     date: "2 febbraio 1947 secondo la didascalia · pubblicazione del 10 giugno 1995",
     origin: "Benedetti scattò la fotografia dall’Alberghetto Moncenisio. Lui e Stefi la inviarono da New York a L’Arena di Pola, che la pubblicò in prima pagina nel n. 2887.",
@@ -19,7 +22,9 @@ const sources = {
   },
   silvio: {
     title: "Il racconto di Silvio Zulle",
+    localizedTitle: true,
     by: "Silvio Zulle, intervistato da Lucia Bellaspiga",
+    localizedBy: true,
     date: "10 febbraio 2020",
     origin: "Avvenire, sezione Agorà. Intervista «Foibe, storia di Silvio: dall’esodo alla vita da profugo».",
     url: "https://www.avvenire.it/agora/cultura/foibe-storia-di-silvio-dallesodo-alla-vita-da-profugo_42926",
@@ -28,6 +33,7 @@ const sources = {
   rai: {
     title: "Il bimbo con la cartella, l’esodo da Pola",
     by: "Francesca Nacini intervista Samanta Zulle, nipote di Silvio",
+    localizedBy: true,
     date: "10 febbraio 2025",
     origin: "Rai TGR Piemonte. Servizio televisivo sulla fotografia e sulla cesta conservata dalla famiglia.",
     url: "https://www.rainews.it/tgr/piemonte/video/2025/02/il-bimbo-con-la-cartella-lesodo-da-pola-0c0f2a08-a5a3-4da9-a131-f2ea5c324b9f.html",
@@ -36,6 +42,7 @@ const sources = {
   film: {
     title: "«Pola, addio»",
     by: "Enrico Moretti, regia · Gianni Alberto Vitrotti, fotografia · La Settimana Incom, n. 46",
+    localizedBy: true,
     date: "21 febbraio 1947 · 8 min 43 s secondo la scheda di Ca’ Foscari",
     origin: "Copie presso l’Archivio storico Luce e la Cineteca del Friuli. Film e scheda critica nel progetto CBA TRIESTE dell’Università Ca’ Foscari Venezia. La scheda è in inglese, il film in italiano.",
     url: "https://pric.unive.it/projects/cbatrieste/digital-archive/pola-goodbye-1947",

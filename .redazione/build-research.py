@@ -13,7 +13,7 @@ SITE = Path(__file__).resolve().parents[1]
 DATA = SITE / "edizioni/ricerche"
 BASE = "https://dkkn96.github.io/tracce-di-confine/"
 GROUPS = {
-    "Famiglie e spostamenti": ("grado-profughi", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
+    "Famiglie e spostamenti": ("bambini-esuli-di-pola", "grado-profughi", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
     "Lavoro e città": ("buccari-nuvole-e-terremoti", "scienza-sul-confine", "atelier-wulz", "trieste-e-le-maree", "gorizia-in-volo", "pescatori-del-carso", "tabacco-adriatico", "saline-di-pirano", "corso-9", "savrinke", "servola", "ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
     "Scuola e lingue": ("pola-in-un-disco", "tomizza-e-materada", "carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
     "Guerra e persecuzioni": ("rom-sinti-confine", "fiume-1813", "persecuzioni", "el-shatt"),
@@ -22,6 +22,7 @@ GROUPS = {
 ORDER = [slug for group in GROUPS.values() for slug in group]
 FEATURED = ("tabacco-adriatico", "saline-di-pirano", "censimento-1910", "grado-profughi")
 HOME = {
+    "bambini-esuli-di-pola": ("1945–1958", "Lasciare Pola da bambini", "assets/pola-porto-benedetti.jpg"),
     "una-piazza-due-stati": ("1906–2026", "Gorizia e Nova Gorica", "assets/gorizia-stazione.jpg"),
     "buccari-nuvole-e-terremoti": ("1857–1992", "Buccari", "assets/buccari-nuvole-preview.webp"),
     "pola-in-un-disco": ("1933–2012", "Pola", "assets/endrigo-recanati-1999-preview.webp"),
@@ -196,7 +197,7 @@ def shell(data, content):
         photo = image["shareSrc"]
     sharing = ""
     citation_tools = '<script data-tools defer src="../../strumenti-lettura.js"></script>'
-    if any("interview" in c or "recording" in c for c in data.get("chapters", [])):
+    if any({"interview", "recording", "film", "archiveAudio", "wburAudio"} & c.keys() for c in data.get("chapters", [])):
         citation_tools += '<script data-tools defer src="../../lettori-dossier.js"></script>'
     if image and image.get("shareSrc"):
         sharing = ('<meta property="og:image:alt" content="'
@@ -294,6 +295,16 @@ def chapters_page(data, names):
                     f'<p>{escape(line(paragraph))}<span class="paragraph-citations">{" ".join(citations)}</span></p>'
                 )
             paragraphs = "".join(rendered_paragraphs)
+        if originals := c.get("originals"):
+            available = {source["url"] for source in c["sources"]}
+            links = []
+            for entry in originals:
+                if entry["url"] not in available:
+                    raise ValueError(f'Unlisted original in {data["id"]}/{c["id"]}: {entry["url"]}')
+                links.append('<li>' + a(entry["url"], line(entry["label"]))
+                             + f'<p>{escape(line(entry["note"]))}</p></li>')
+            paragraphs += ('<aside class="chapter-originals"><h3>Leggi gli originali</h3>'
+                           + '<ul>' + "".join(links) + '</ul></aside>')
         pack = data.get("lessonPack")
         if pack and c["id"] == "lezione":
             paragraphs += classroom.lesson(pack)
@@ -321,6 +332,7 @@ def chapters_page(data, names):
         media_readers = (
             ("interview", "intervista-", "Guarda l’intervista qui", "Apri l’intervista su YouTube"),
             ("recording", "registrazione-", "Ascolta la registrazione", "Apri la registrazione su YouTube"),
+            ("film", "film-", "Guarda il filmato qui", "Apri il filmato su YouTube"),
         )
         for field, prefix, play_label, external_label in media_readers:
             media = c.get(field)
@@ -334,12 +346,63 @@ def chapters_page(data, names):
                 raise ValueError(f'Recording missing from chapter sources: {watch_url}')
             panel = prefix + escape(c["id"], quote=True)
             title = escape(line(media["title"]), quote=True)
+            moments = []
+            last_second = -1
+            for moment in media.get("moments", []):
+                second = moment["seconds"]
+                if type(second) is not int or second <= last_second or second >= media["durationSeconds"]:
+                    raise ValueError(f'Invalid film time in {data["id"]}/{c["id"]}: {second}')
+                last_second = second
+                stamp = f'{second//60}:{second%60:02}'
+                moments.append(
+                    f'<li><a href="{escape(watch_url, quote=True)}&amp;t={second}s" data-film-moment="{second}"'
+                    f' aria-controls="{panel}"><time datetime="PT{second}S">{stamp}</time>'
+                    f'<span>{escape(line(moment["label"]))}</span></a></li>'
+                )
+            timeline = '<ol class="film-moments">' + "".join(moments) + '</ol>' if moments else ""
             paragraphs += (f'<div class="verg-external chapter-interview"><h3>{title}</h3>'
-                           f'<p>{escape(line(media["credit"]))}</p><button class="button outline" type="button"'
+                           f'<p>{escape(line(media["credit"]))}</p>{timeline}<button class="button outline" type="button"'
                            f' hidden data-remote-reader="film" data-title="{title}"'
                            f' data-url="https://www.youtube-nocookie.com/embed/{video_id}?playsinline=1&amp;rel=0"'
                            f' aria-controls="{panel}" aria-expanded="false">{play_label}</button> '
                            + a(watch_url, external_label)
+                           + f'<div id="{panel}" hidden></div></div>')
+        if audio := c.get("archiveAudio"):
+            record_url = audio["url"]
+            archive_id = re.fullmatch(r"https://www\.radioradicale\.it/scheda/(\d+)/[\w-]+/?", record_url)
+            if not archive_id or record_url not in {source["url"] for source in c["sources"]}:
+                raise ValueError(f'Unlisted Radio Radicale recording in {data["id"]}/{c["id"]}')
+            title = escape(line(audio["title"]), quote=True)
+            panel = 'ascolto-' + escape(c["id"], quote=True)
+            embed = f'https://www.radioradicale.it/scheda/{archive_id[1]}/iframe'
+            paragraphs += (f'<div class="verg-external chapter-interview"><h3>{title}</h3>'
+                           f'<p>{escape(line(audio["credit"]))}</p><button class="button outline" type="button"'
+                           f' hidden data-remote-reader="audio" data-title="{title}" data-url="{embed}"'
+                           f' aria-controls="{panel}" aria-expanded="false">Ascolta la registrazione</button> '
+                           + a(record_url, "Apri la scheda di Radio Radicale")
+                           + f'<div id="{panel}" hidden></div></div>')
+        if audio := c.get("wburAudio"):
+            record_url = audio["url"]
+            parsed_url = urlparse(record_url)
+            wbur_route = re.fullmatch(
+                r"/onpoint/(20\d{2})/(0[1-9]|1[0-2])/([0-2]\d|3[01])/([a-z0-9][a-z0-9-]*)/?",
+                parsed_url.path,
+            )
+            if (parsed_url.scheme != "https" or parsed_url.netloc != "www.wbur.org"
+                    or parsed_url.query or parsed_url.fragment or not wbur_route
+                    or record_url not in {source["url"] for source in c["sources"]}):
+                raise ValueError(f'Unlisted or invalid WBUR interview in {data["id"]}/{c["id"]}')
+            duration = audio.get("durationSeconds")
+            if type(duration) is not int or duration <= 0:
+                raise ValueError(f'Invalid WBUR audio duration in {data["id"]}/{c["id"]}')
+            embed = "https://player.wbur.org/onpoint/" + "/".join(wbur_route.groups())
+            title = escape(line(audio["title"]), quote=True)
+            panel = 'ascolto-wbur-' + escape(c["id"], quote=True)
+            paragraphs += (f'<div class="verg-external chapter-interview"><h3>{title}</h3>'
+                           f'<p>{escape(line(audio["credit"]))}</p><button class="button outline" type="button"'
+                           f' hidden data-remote-reader="audio" data-title="{title}" data-url="{embed}"'
+                           f' aria-controls="{panel}" aria-expanded="false">Ascolta l’intervista su WBUR</button> '
+                           + a(record_url, "Apri l’intervista su WBUR")
                            + f'<div id="{panel}" hidden></div></div>')
         if broadcast := c.get("broadcast"):
             watch_url = broadcast["watchUrl"]

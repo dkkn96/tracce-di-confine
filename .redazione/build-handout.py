@@ -379,6 +379,8 @@ def chapter_data(chapter: Element, page: Path, site_root: Path, canonical: str, 
             pieces.append(f"<p>{text_only_inline(child, canonical, source_url)}</p>")
         elif child.has_class("lesson-work"):
             pieces.append(f'<section class="lesson-work">{text_only_inline(child, canonical, source_url)}</section>')
+        elif child.has_class("chapter-originals") or child.has_class("chapter-interview"):
+            pieces.append(f'<aside class="reading">{text_only_inline(child, canonical, source_url)}</aside>')
         elif child.tag == "dl" and child.has_class("source-comparison"):
             rows = []
             for div in child.find_all("div"):
@@ -562,6 +564,17 @@ def time_hint(url: str, label: str) -> str:
     return ""
 
 
+def label_without_leading_time(label: str, minute: str) -> str:
+    """Avoid printing a time code both beside and inside a video link label."""
+    if not minute:
+        return label.strip()
+    match = re.match(r"\s*((?:\d{1,2}:)?\d{1,2}:\d{2})(?=$|\s|[·—–:])", label)
+    if not match or time_hint("", match.group(1)) != minute:
+        return label.strip()
+    remainder = label[match.end():].lstrip(" \t\u00a0·—–:|").strip()
+    return remainder or label.strip()
+
+
 FILM_CHAPTER_LABELS = {
     "it": {"1:02": "Cessione dei territori e esodo", "6:43": "Vita familiare nei campi profughi", "19:31": "La chiesa nel villaggio di Campagnuzza"},
     "en": {"1:02": "Territory transfer and exodus", "6:43": "Family life in refugee camps", "19:31": "The church in Campagnuzza village"},
@@ -647,7 +660,7 @@ def render_handout(
         media_items = []
         for item in sorted(media, key=lambda item: int(re.search(r"\d+", time_hint(item["url"], item["label"]) or "999999").group(0))):
             minute = time_hint(item["url"], item["label"])
-            label = FILM_CHAPTER_LABELS[locale].get(minute, item["label"])
+            label = FILM_CHAPTER_LABELS[locale].get(minute, item["label"]) if slug == "campagnuzza" else label_without_leading_time(item["label"], minute)
             timing = f'<span class="time">{html.escape(minute)}</span> ' if minute else ""
             media_items.append(f'<li>{timing}<a href="{html.escape(item["url"], quote=True)}">{html.escape(label)}</a></li>')
         note = f'<p class="film-note">{FILM_NOTES[locale]}</p>' if slug == "campagnuzza" and any(time_hint(item["url"], item["label"]) for item in media) else ""
@@ -663,7 +676,7 @@ def render_handout(
 <html lang="{locale}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)} · {labels["pack"]}</title><meta name="description" content="{html.escape(intro, quote=True)}">
 <style>
-*{{box-sizing:border-box}}html{{scroll-behavior:smooth}}body{{margin:0;background:#f7f5ef;color:#202725;font:17px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}}a{{color:#245c52;text-decoration-thickness:1px;text-underline-offset:.18em;overflow-wrap:anywhere}}a:focus-visible,summary:focus-visible{{outline:3px solid #bd7744;outline-offset:3px}}.page{{max-width:950px;margin:0 auto;padding:clamp(1rem,4vw,3rem)}}.masthead{{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(12rem,.7fr);align-items:end;gap:2rem;border-bottom:1px solid #9ea6a1;padding-bottom:1.5rem}}.brand,.eyebrow,.credit,.edition{{font-size:.83rem;letter-spacing:.06em;text-transform:uppercase;color:#52635e}}h1,h2,h3{{font-family:Georgia,"Times New Roman",serif;line-height:1.13}}h1{{font-size:clamp(2.4rem,7vw,4.7rem);margin:.35rem 0 1rem;max-width:19ch}}.intro{{font:1.28rem/1.42 Georgia,"Times New Roman",serif;max-width:60ch;margin:.5rem 0 1.4rem}}.licensed-image{{margin:0;max-width:38rem;justify-self:end}}.licensed-image img{{display:block;width:100%;height:auto;max-height:14cm;object-fit:contain;background:#fff}}figcaption{{font-size:.78rem;line-height:1.45;color:#455450;margin-top:.4rem}}.online{{display:inline-flex;min-height:44px;align-items:center;font-weight:650}}.toc{{margin:1.4rem 0;border-block:1px solid #9ea6a1;padding:.55rem 0}}.toc summary{{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}}.toc ol{{margin:.3rem 0 1rem;padding-left:1.5rem;columns:2;column-gap:2rem}}.toc li{{break-inside:avoid;padding:.15rem 0}}main{{margin-top:1.5rem}}.route,.chapter,.media,.credits{{margin:2.5rem 0;padding-bottom:1.5rem;border-bottom:1px solid #bdc3bd}}h2{{font-size:clamp(1.8rem,4vw,2.8rem);margin:.2rem 0 1rem}}h3{{font-size:1.35rem;margin:.2rem 0 .45rem}}.route-note{{max-width:68ch;color:#394844}}.route ol{{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem}}.route li{{border-top:2px solid #58746d;padding:.7rem .75rem 1rem;background:#efeee8;scroll-margin-top:1rem}}.route li:target{{outline:3px solid #bd7744}}.route li p{{margin:.35rem 0 .7rem}}.route .eyebrow{{margin:0;font-weight:700}}.chapter{{scroll-margin-top:1rem}}.chapter>p{{max-width:72ch;margin:.8rem 0}}.comparison{{display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:.7rem;margin:1.2rem 0}}.comparison>div{{border-top:2px solid #58746d;padding:.5rem 0}}.comparison dt{{font-size:.82rem;color:#52635e}}.comparison dd{{margin:.25rem 0;font:1.1rem Georgia,serif}}.reading{{margin:1.5rem 0;background:#ecebe5;padding:1rem 1.1rem;border-left:3px solid #a87b50}}.reading h3{{margin-top:0}}.reading ol{{padding-left:1.2rem;margin:.5rem 0}}.reading li{{margin:.8rem 0;overflow-wrap:anywhere}}.reading p{{font-size:.86rem;line-height:1.48;margin:.25rem 0}}.credit,.image-credit{{font-size:.82rem;color:#56645f;letter-spacing:0;text-transform:none}}.licensed-image{{margin:1.2rem auto}}.licensed-image figcaption a{{white-space:normal}}.image-source{{font-size:.95rem}}.image-credit{{font-size:.8rem}}.media ul{{padding-left:1.2rem}}.media li{{margin:.5rem 0}}.time{{font-variant-numeric:tabular-nums;font-weight:700}}.credits{{font-size:.9rem}}.footer{{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;color:#52635e;font-size:.85rem;padding:1rem 0}}@media(max-width:700px){{body{{font-size:16px}}.masthead{{grid-template-columns:1fr;gap:.6rem}}.licensed-image{{justify-self:start;max-width:none}}.toc ol{{columns:1}}.route ol{{grid-template-columns:1fr}}.route li{{min-height:7rem}}.footer{{align-items:flex-start}}}}@media print{{@page{{size:A4;margin:14mm 15mm 16mm}}html{{scroll-behavior:auto}}body{{background:#fff;font:9.5pt/1.43 Arial,Helvetica,sans-serif;color:#111}}.page{{max-width:none;padding:0}}.masthead{{grid-template-columns:1fr auto;gap:1rem;padding-bottom:4mm}}.brand,.eyebrow,.credit,.edition{{font-size:7.5pt}}h1{{font-size:25pt;margin:1mm 0 3mm}}.intro{{font-size:12pt;line-height:1.32;margin:2mm 0 4mm}}.licensed-image{{max-width:55mm;max-height:45mm}}.licensed-image img{{max-height:42mm}}.toc{{margin:4mm 0;padding:1mm 0}}.toc summary{{min-height:0}}.toc ol{{columns:2;margin:1mm 0 2mm;font-size:8.5pt}}.route,.chapter,.media,.credits{{margin:7mm 0;padding-bottom:3mm;break-inside:auto}}h2,h3{{break-after:avoid}}.route li{{background:#fff;padding:2mm 2mm 3mm;break-inside:avoid;font-size:8.7pt}}.route ol{{gap:2mm;grid-template-columns:repeat(2,minmax(0,1fr))}}.route-note,.chapter>p{{max-width:none}}.chapter>p{{margin:2mm 0;font-size:9.4pt;line-height:1.42;orphans:3;widows:3}}.reading{{padding:2mm 3mm;margin:3mm 0;background:#fff;break-inside:avoid}}.reading li{{margin:2mm 0}}.reading p{{font-size:7.5pt}}.comparison{{grid-template-columns:repeat(3,minmax(0,1fr));gap:2mm}}.licensed-image{{max-height:125mm;break-inside:avoid}}.licensed-image img{{max-height:120mm}}a{{color:#111;text-decoration:none}}.media a:after,.reading a:after,.image-source a:after{{content:""}}.footer{{border-top:1px solid #aaa;padding-top:2mm;font-size:7.5pt}}}}
+*{{box-sizing:border-box}}html{{scroll-behavior:smooth}}body{{margin:0;background:#f7f5ef;color:#202725;font:17px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}}a{{color:#245c52;text-decoration-thickness:1px;text-underline-offset:.18em;overflow-wrap:anywhere}}a:focus-visible,summary:focus-visible{{outline:3px solid #bd7744;outline-offset:3px}}.page{{max-width:950px;margin:0 auto;padding:clamp(1rem,4vw,3rem)}}.masthead{{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(12rem,.7fr);align-items:end;gap:2rem;border-bottom:1px solid #9ea6a1;padding-bottom:1.5rem}}.brand,.eyebrow,.credit,.edition{{font-size:.83rem;letter-spacing:.06em;text-transform:uppercase;color:#52635e}}h1,h2,h3{{font-family:Georgia,"Times New Roman",serif;line-height:1.13}}h1{{font-size:clamp(2.4rem,7vw,4.7rem);margin:.35rem 0 1rem;max-width:19ch}}.intro{{font:1.28rem/1.42 Georgia,"Times New Roman",serif;max-width:60ch;margin:.5rem 0 1.4rem}}.licensed-image{{margin:0;max-width:38rem;justify-self:end}}.licensed-image img{{display:block;width:100%;height:auto;max-height:14cm;object-fit:contain;background:#fff}}figcaption{{font-size:.78rem;line-height:1.45;color:#455450;margin-top:.4rem}}.online{{display:inline-flex;min-height:44px;align-items:center;font-weight:650}}.toc{{margin:1.4rem 0;border-block:1px solid #9ea6a1;padding:.55rem 0}}.toc summary{{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}}.toc ol{{margin:.3rem 0 1rem;padding-left:1.5rem;columns:2;column-gap:2rem}}.toc li{{break-inside:avoid;padding:.15rem 0}}main{{margin-top:1.5rem}}.route,.chapter,.media,.credits{{margin:2.5rem 0;padding-bottom:1.5rem;border-bottom:1px solid #bdc3bd}}h2{{font-size:clamp(1.8rem,4vw,2.8rem);margin:.2rem 0 1rem}}h3{{font-size:1.35rem;margin:.2rem 0 .45rem}}.route-note{{max-width:68ch;color:#394844}}.route ol{{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem}}.route li{{border-top:2px solid #58746d;padding:.7rem .75rem 1rem;background:#efeee8;scroll-margin-top:1rem}}.route li:target{{outline:3px solid #bd7744}}.route li p{{margin:.35rem 0 .7rem}}.route .eyebrow{{margin:0;font-weight:700}}.chapter{{scroll-margin-top:1rem}}.chapter>p{{max-width:72ch;margin:.8rem 0}}.comparison{{display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:.7rem;margin:1.2rem 0}}.comparison>div{{border-top:2px solid #58746d;padding:.5rem 0}}.comparison dt{{font-size:.82rem;color:#52635e}}.comparison dd{{margin:.25rem 0;font:1.1rem Georgia,serif}}.reading{{margin:1.5rem 0;background:#ecebe5;padding:1rem 1.1rem;border-left:3px solid #a87b50}}.reading h3{{margin-top:0}}.reading ol{{padding-left:1.2rem;margin:.5rem 0}}.reading li{{margin:.8rem 0;overflow-wrap:anywhere}}.reading p{{font-size:.86rem;line-height:1.48;margin:.25rem 0}}.credit,.image-credit{{font-size:.82rem;color:#56645f;letter-spacing:0;text-transform:none}}.licensed-image{{margin:1.2rem auto}}.licensed-image figcaption a{{white-space:normal}}.image-source{{font-size:.95rem}}.image-credit{{font-size:.8rem}}.media ul{{padding-left:1.2rem}}.media li{{margin:.5rem 0}}.time{{display:inline-block;margin-right:.28em;font-variant-numeric:tabular-nums;font-weight:700}}.credits{{font-size:.9rem}}.footer{{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;color:#52635e;font-size:.85rem;padding:1rem 0}}@media(max-width:700px){{body{{font-size:16px}}.masthead{{grid-template-columns:1fr;gap:.6rem}}.licensed-image{{justify-self:start;max-width:none}}.toc ol{{columns:1}}.route ol{{grid-template-columns:1fr}}.route li{{min-height:7rem}}.footer{{align-items:flex-start}}}}@media print{{@page{{size:A4;margin:14mm 15mm 16mm}}html{{scroll-behavior:auto}}body{{background:#fff;font:9.5pt/1.43 Arial,Helvetica,sans-serif;color:#111}}.page{{max-width:none;padding:0}}.masthead{{grid-template-columns:1fr auto;gap:1rem;padding-bottom:4mm}}.brand,.eyebrow,.credit,.edition{{font-size:7.5pt}}h1{{font-size:25pt;margin:1mm 0 3mm}}.intro{{font-size:12pt;line-height:1.32;margin:2mm 0 4mm}}.licensed-image{{max-width:55mm;max-height:45mm}}.licensed-image img{{max-height:42mm}}.toc{{margin:4mm 0;padding:1mm 0}}.toc summary{{min-height:0}}.toc ol{{columns:2;margin:1mm 0 2mm;font-size:8.5pt}}.route,.chapter,.media,.credits{{margin:7mm 0;padding-bottom:3mm;break-inside:auto}}h2,h3{{break-after:avoid}}.route li{{background:#fff;padding:2mm 2mm 3mm;break-inside:avoid;font-size:8.7pt}}.route ol{{gap:2mm;grid-template-columns:repeat(2,minmax(0,1fr))}}.route-note,.chapter>p{{max-width:none}}.chapter>p{{margin:2mm 0;font-size:9.4pt;line-height:1.42;orphans:3;widows:3}}.reading{{padding:2mm 3mm;margin:3mm 0;background:#fff;break-inside:avoid}}.reading li{{margin:2mm 0}}.reading p{{font-size:7.5pt}}.comparison{{grid-template-columns:repeat(3,minmax(0,1fr));gap:2mm}}.licensed-image{{max-height:125mm;break-inside:avoid}}.licensed-image img{{max-height:120mm}}a{{color:#111;text-decoration:none}}.media a:after,.reading a:after,.image-source a:after{{content:""}}.footer{{border-top:1px solid #aaa;padding-top:2mm;font-size:7.5pt}}}}
 .lesson-work h3,.lesson-work summary{{font-family:Georgia,serif;font-weight:650}}.lesson-work details{{margin-block:1rem}}
 @media print{{.chapter>.eyebrow{{break-after:avoid;page-break-after:avoid;margin-bottom:0}}.chapter>h2{{break-before:avoid;break-after:avoid;page-break-before:avoid;page-break-after:avoid}}.chapter>h2+p{{break-before:avoid;page-break-before:avoid}}.film-note{{font-size:8pt}}.reading{{break-inside:auto}}.reading li,.lesson-work li{{break-inside:avoid}}.worksheet-fields li{{min-height:14mm;border-bottom:1px solid #bbb}}.lesson-work h3,.lesson-work summary{{break-after:avoid}}}}
 @media print{{h1,h2,h3,h4,summary{{break-inside:avoid;page-break-inside:avoid;break-after:avoid;page-break-after:avoid}}}}
@@ -690,7 +703,6 @@ def chrome_path() -> str | None:
         shutil.which("chromium"),
         shutil.which("chromium-browser"),
         shutil.which("google-chrome"),
-        "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
     ]
     return next((candidate for candidate in candidates if candidate and Path(candidate).is_file()), None)
 
@@ -705,6 +717,8 @@ def playwright_module() -> Path | None:
 
 
 def print_pdf(html_path: Path, pdf_path: Path) -> tuple[bool, str]:
+    if sys.platform == "darwin":
+        return print_pdf_macos(html_path, pdf_path)
     chrome = chrome_path()
     if not chrome:
         return False, "Chrome/Chromium non disponibile; PDF saltato."
@@ -765,6 +779,31 @@ const { pathToFileURL } = require('node:url');
     if result.returncode != 0 or not pdf_path.is_file() or pdf_path.stat().st_size < 5000:
         error = (result.stderr or result.stdout or "Chrome non ha prodotto un PDF valido.").strip()
         return False, f"{playwright_error} · {error[-700:]}"
+    return pdf_status(pdf_path)
+
+
+def print_pdf_macos(html_path: Path, pdf_path: Path) -> tuple[bool, str]:
+    # A full Chrome bundle registers with the shared macOS desktop even in headless mode.
+    local_renderer = Path(__file__).parent / ".venv/bin/weasyprint"
+    renderer = str(local_renderer) if local_renderer.is_file() else shutil.which("weasyprint")
+    if not renderer:
+        return False, "Per i PDF su macOS installare WeasyPrint nel PATH o in .redazione/.venv."
+    pdf_path.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=pdf_path.parent, prefix=".stampa-") as directory:
+        candidate = Path(directory) / "document.pdf"
+        try:
+            result = subprocess.run(
+                [renderer, "--quiet", str(html_path.resolve()), str(candidate)],
+                capture_output=True, text=True, timeout=120,
+            )
+        except (OSError, subprocess.TimeoutExpired) as error:
+            return False, str(error)
+        if result.returncode or not candidate.is_file() or candidate.stat().st_size < 5000:
+            return False, result.stderr.strip()[-900:] or "WeasyPrint non ha generato un PDF valido."
+        with candidate.open("rb") as stream:
+            if stream.read(5) != b"%PDF-":
+                return False, "Il documento generato non ha una firma PDF valida."
+        candidate.replace(pdf_path)
     return pdf_status(pdf_path)
 
 

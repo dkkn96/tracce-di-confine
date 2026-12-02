@@ -38,6 +38,12 @@
 .study-index ol{padding:0 0 0 1.4rem;margin:0}
 .study-index li{padding:.32rem .15rem;color:var(--mute)}
 .study-index a,.study-back{color:var(--green);text-underline-offset:.18em}
+.chapter-originals{margin:1.35rem 0;padding:.1rem 0 .1rem 1rem;border-left:3px solid var(--green)}
+.chapter-originals h3{margin:0 0 .45rem;font:600 1rem/1.35 var(--sans)}
+.chapter-originals ul{list-style:none;padding:0;margin:0}
+.chapter-originals li+li{margin-top:.7rem}
+.chapter-originals a{color:var(--green);font-weight:600;text-underline-offset:.18em}
+.study-chapters .chapter-originals p{margin:.14rem 0 0;font-size:.95rem;line-height:1.4}
 .study-back{display:inline-block;margin-top:1rem}
 .study-chapters{min-width:0;max-width:50rem}
 .study-chapters section{scroll-margin-top:6rem;margin-bottom:3.4rem;padding-bottom:2.2rem;border-bottom:1px solid var(--line)}

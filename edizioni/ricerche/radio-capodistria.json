@@ -6,9 +6,9 @@
     "sl": "Frekvence na meji"
   },
   "intro": {
-    "it": "Radio Capodistria nacque nel 1949 a Koper, in un territorio segnato dalla divisione del dopoguerra. Le fonti distinguono il primo segnale del 24 maggio dal programma regolare del giorno seguente; un palinsesto stampato nel 1951 mostra notiziari in tre lingue. La carriera di Mario Abram documenta il lavoro dietro quel servizio, mentre le fonti consultate non identificano una registrazione audio del 1949; RaiPlay Sound offre invece un racconto retrospettivo del 2024.",
-    "en": "Radio Capodistria began in 1949 in Koper, in a territory shaped by the postwar division. Sources distinguish the first signal on 24 May from the regular programme the following day; a 1951 printed schedule shows news bulletins in three languages. Mario Abram’s career documents the work behind the service, while the sources consulted do not identify a 1949 recording; RaiPlay Sound instead offers a retrospective account published in 2024.",
-    "sl": "Radio Capodistria je začel oddajati leta 1949 v Kopru, na ozemlju, ki ga je zaznamovala povojna razdelitev. Viri razlikujejo med prvim signalom 24. maja in začetkom rednega programa naslednji dan; natisnjena sporedna objava iz leta 1951 kaže poročila v treh jezikih. Kariera Maria Abrama dokumentira delo za tem programom. V pregledanih virih ni bil prepoznan zvočni posnetek iz leta 1949; RaiPlay Sound pa ponuja retrospektivno pripoved iz leta 2024."
+    "it": "Radio Capodistria nacque nel 1949 a Koper, in un territorio segnato dalla divisione del dopoguerra. Le fonti distinguono il primo segnale del 24 maggio dal programma regolare del giorno seguente; il palinsesto del 1951 mostra gli orari in italiano, sloveno e croato. Le fonti successive documentano sia la voce della redazione sia i ricordi degli ascoltatori; nelle fonti consultate non è stato identificato un audio del 1949.",
+    "en": "Radio Capodistria began in 1949 in Koper, in a territory shaped by the postwar division. Sources distinguish the first signal on 24 May from regular programmes the following day; the 1951 schedule shows times in Italian, Slovene and Croatian. Later sources document both the newsroom’s perspective and listeners’ memories; no 1949 audio was identified in the sources consulted.",
+    "sl": "Radio Capodistria je začel oddajati leta 1949 v Kopru, na ozemlju, ki ga je zaznamovala povojna razdelitev. Viri razlikujejo med prvim signalom 24. maja in začetkom rednega programa naslednji dan; spored iz leta 1951 kaže termine v italijanščini, slovenščini in hrvaščini. Poznejši viri dokumentirajo tako pogled uredništva kot spomine poslušalcev; v pregledanih virih ni bil prepoznan zvočni posnetek iz leta 1949."
   },
   "chapters": [
     {
@@ -107,6 +107,15 @@
       ],
       "people": [
         "mario-abram"
+      ],
+      "paragraphSources": [
+        [
+          "https://img.rtvslo.si/_files/2024/12/13/26_544489238385656082_kricac-01-24.pdf#page=4",
+          "https://www.rtvslo.si/capodistria/radio-capodistria/notizie/editoriale/radio-capodistria-festeggia-i-suoi-primi-75-anni"
+        ],
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi917611/"
+        ]
       ]
     },
     {
@@ -169,7 +178,115 @@
           "date": "7 febbraio 1951"
         }
       ],
-      "people": []
+      "people": [],
+      "paragraphSources": [
+        [
+          "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-7DACBWT6/30a6f293-91fa-4dca-9d08-a63a4637a778/PDF#page=2"
+        ],
+        [
+          "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-7DACBWT6/30a6f293-91fa-4dca-9d08-a63a4637a778/PDF#page=2"
+        ]
+      ],
+      "sourceTable": {
+        "caption": {
+          "it": "Quattro appuntamenti, tre lingue",
+          "en": "Four entries, three languages",
+          "sl": "Štirje termini, trije jeziki"
+        },
+        "headers": [
+          {
+            "it": "Ora",
+            "en": "Time",
+            "sl": "Čas"
+          },
+          {
+            "it": "Voce del programma",
+            "en": "Programme item",
+            "sl": "Programska točka"
+          },
+          {
+            "it": "Lingua annunciata",
+            "en": "Announced language",
+            "sl": "Napovedani jezik"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "it": "17.30",
+              "en": "17:30",
+              "sl": "17.30"
+            },
+            {
+              "it": "Attualità politiche",
+              "en": "Political current affairs",
+              "sl": "Politične aktualnosti"
+            },
+            {
+              "it": "Italiano",
+              "en": "Italian",
+              "sl": "Italijanščina"
+            }
+          ],
+          [
+            {
+              "it": "18.45",
+              "en": "18:45",
+              "sl": "18.45"
+            },
+            {
+              "it": "Notiziario",
+              "en": "News bulletin",
+              "sl": "Poročila"
+            },
+            {
+              "it": "Croato",
+              "en": "Croatian",
+              "sl": "Hrvaščina"
+            }
+          ],
+          [
+            {
+              "it": "19.15",
+              "en": "19:15",
+              "sl": "19.15"
+            },
+            {
+              "it": "Notiziario",
+              "en": "News bulletin",
+              "sl": "Poročila"
+            },
+            {
+              "it": "Italiano",
+              "en": "Italian",
+              "sl": "Italijanščina"
+            }
+          ],
+          [
+            {
+              "it": "19.30",
+              "en": "19:30",
+              "sl": "19.30"
+            },
+            {
+              "it": "Previsioni del tempo e notiziario",
+              "en": "Weather forecast and news bulletin",
+              "sl": "Vremenska napoved in poročila"
+            },
+            {
+              "it": "Sloveno",
+              "en": "Slovene",
+              "sl": "Slovenščina"
+            }
+          ]
+        ],
+        "note": {
+          "it": "Sono quattro orari scelti dal programma annunciato per mercoledì 7 febbraio 1951: italiano, croato, italiano, sloveno. Il giornale pubblica il palinsesto previsto, non una registrazione di ciò che andò effettivamente in onda.",
+          "en": "These four times are selected from the schedule announced for Wednesday, 7 February 1951: Italian, Croatian, Italian, Slovene. The newspaper printed the planned schedule; it is not a recording of what actually went on air.",
+          "sl": "To so štirje izbrani termini iz sporeda za sredo, 7. februarja 1951: italijanščina, hrvaščina, italijanščina, slovenščina. Časopis je objavil načrtovani spored, ne posnetka oddaj, ki so bile dejansko predvajane."
+        },
+        "sourceUrl": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-7DACBWT6/30a6f293-91fa-4dca-9d08-a63a4637a778/PDF#page=2"
+      }
     },
     {
       "id": "lavoro-archivio",
@@ -187,14 +304,24 @@
           "sl": "Mario Abram se je radijski postaji pridružil leta 1950 kot urednik italijanskega programa in pomočnik upravnika; po biografiji SAZU je to delo opravljal do leta 1961. Po letu 1954 je vodil relejno postajo, od 1. januarja 1970 do leta 1973 pa Radio Koper. Radio se je še naprej spreminjal: od leta 1979 sta imela Radio Koper in Radio Capodistria ločeni oddajni mreži."
         },
         {
-          "it": "Le fonti non ricostruiscono una cronologia perfettamente lineare: un bollettino ufficiale del 1959 elenca Abram come assistente direttore, mentre una lettera del 1963 riprodotta in un volume documentario lo firma come direttore. La biografia SAZU data la direzione di Radio Koper al 1970–1973; la differenza di titoli e incarichi resta da chiarire. Nel 2024 l’emittente ha celebrato il 75º anniversario con una diretta pubblica e una conversazione dal vivo; il consuntivo RTV conferma l’evento, ma nelle fonti consultate non compare un replay pubblico da incorporare.",
-          "en": "The sources do not provide a perfectly linear job chronology: an official bulletin from 1959 lists Abram as assistant director, while a 1963 letter reproduced in a documentary volume names him as director. His SAZU biography dates his directorship of Radio Koper to 1970–1973; the difference in titles and posts remains unresolved. In 2024 the station marked its 75th anniversary with a public live broadcast and discussion; RTV’s annual report confirms the event, but the sources consulted do not provide a public replay to embed.",
-          "sl": "Viri ne omogočajo povsem enotne kronologije funkcij: uradni bilten iz leta 1959 Abrama navaja kot pomočnika direktorja, v pismu iz leta 1963, objavljenem v dokumentarnem zborniku, pa je podpisan kot direktor. Biografija SAZU njegovo vodenje Radia Koper umešča v leta 1970–1973; razlika v nazivih in funkcijah ostaja nepojasnjena. Leta 2024 je postaja 75-letnico obeležila z javno oddajo v živo in pogovorom; letno poročilo RTV dogodek potrjuje, vendar pregledani viri ne ponujajo javnega posnetka za vdelavo."
+          "it": "Le fonti non ricostruiscono una cronologia perfettamente lineare: un bollettino ufficiale del 1959 elenca Abram come assistente direttore, mentre una lettera del 1963 riprodotta in un volume documentario lo firma come direttore. La biografia SAZU data la direzione di Radio Koper al 1970–1973; il rapporto fra titolo e incarichi resta da chiarire.",
+          "en": "Sources do not give a perfectly linear timeline: an official bulletin in 1959 lists Abram as assistant director, while a 1963 letter reproduced in a documentary volume calls him director. SAZU’s biography dates his direction of Radio Koper to 1970–1973; how those titles and roles relate remains unclear.",
+          "sl": "Viri ne omogočajo povsem linearne kronologije: uradni vestnik iz leta 1959 Abrama navaja kot pomočnika direktorja, v pismu iz leta 1963, objavljenem v dokumentarni knjigi, pa je podpisan kot direktor. Biografija SAZU njegovo vodenje Radia Koper umešča v leta 1970–1973; razmerje med nazivi in funkcijami ostaja nepojasnjeno."
+        },
+        {
+          "it": "Il 30 gennaio 2020 Radio Radicale intervistò Aljoša Curavić, allora caporedattore di Radio Capodistria, sui rischi di ridimensionamento dell’emittente. Curavić descrisse la radio come una voce transfrontaliera ascoltata in Friuli Venezia Giulia e disse di aver ricevuto molti messaggi di solidarietà. La pagina offre una registrazione di 9 minuti e 50 secondi e una trascrizione automatica: è una testimonianza del 2020, non una voce del 1949.",
+          "en": "On 30 January 2020, Radio Radicale interviewed Aljoša Curavić, then editor-in-chief of Radio Capodistria, about possible cutbacks at the station. Curavić described it as a cross-border voice heard in Friuli Venezia Giulia and said it had received many messages of support. The page offers a 9-minute-50-second recording and an automatic transcript: this is testimony from 2020, not a voice from 1949.",
+          "sl": "Radio Radicale je 30. januarja 2020 intervjuval Aljošo Curavića, takratnega odgovornega urednika Radia Capodistria, o grožnji zmanjšanja obsega delovanja postaje. Curavić je radio opisal kot čezmejni glas, ki ga poslušajo v Furlaniji - Julijski krajini, in povedal, da so prejeli veliko sporočil podpore. Stran ponuja 9-minutni in 50-sekundni posnetek ter samodejni prepis: to je pričevanje iz leta 2020, ne glas iz leta 1949."
         },
         {
           "it": "La pagina RaiPlay Sound offre un ascolto successivo, non l’audio della nascita: l’episodio n. 12, pubblicato il 25 aprile 2024 e indicato come lungo 9 minuti, racconta i 75 anni di Radio Capodistria dal punto di vista personale di Barbara Urizzi, che ricorda l’ascolto familiare di «Musica per voi». La sinossi richiama anche «Romagna Mia» e la guerra d’indipendenza slovena. È una traccia utile per studiare come l’emittente viene ricordata; il 1949 resta qui un racconto retrospettivo. Il confronto con il palinsesto del 1951 aiuta a distinguere la memoria personale dagli orari annunciati, che non provano da soli che ogni trasmissione sia andata in onda.",
           "en": "RaiPlay Sound offers a later listen, not the sound of the station’s beginning: episode 12, published on 25 April 2024 and listed as nine minutes, tells the story of Radio Capodistria’s 75 years from Barbara Urizzi’s personal perspective; she recalls listening to «Musica per voi» with her family. The synopsis also mentions «Romagna Mia» and Slovenia’s war of independence. This is a source for how the station is remembered; 1949 remains a retrospective account here. Comparing it with the 1951 schedule helps distinguish personal memory from announced programme times, which alone do not prove that every item went on air.",
           "sl": "RaiPlay Sound ponuja poznejšo pripoved, ne posnetka začetkov: 12. epizoda, objavljena 25. aprila 2024 in navedena kot 9-minutna, 75-letno zgodovino Radia Capodistria predstavi z osebnega vidika Barbare Urizzi, ki se spominja družinskega poslušanja oddaje »Musica per voi«. Povzetek omenja tudi valček »Romagna Mia« in slovensko osamosvojitveno vojno. To je vir za razumevanje, kako se postajo spominjajo in kako pripovedujejo njeno zgodovino; leto 1949 je tu predstavljeno retrospektivno. Primerjava s sporedom iz leta 1951 pomaga ločiti osebni spomin od napovedanih ur, ki same po sebi ne dokazujejo, da je bila vsaka oddaja tudi predvajana."
+        },
+        {
+          "it": "Per il 75º anniversario, il 25 maggio 2024 Radio Capodistria trasmise uno speciale in diretta dal cortile della sede. Il rapporto annuale RTV riferisce che gli ascoltatori poterono conoscere il lavoro della radio e condividere i loro ricordi preferiti. È una traccia del punto di vista del pubblico, molti anni dopo il 1949; il rapporto non include il replay dello speciale.",
+          "en": "For its 75th anniversary, Radio Capodistria broadcast a live special from the station courtyard on 25 May 2024. RTV’s annual report says listeners could learn how the station worked and share their favourite radio memories. This records the audience’s perspective many years after 1949; the report does not include a replay of the special.",
+          "sl": "Ob 75. obletnici je Radio Capodistria 25. maja 2024 v živo oddajal poseben program z dvorišča postaje. Letno poročilo RTV pravi, da so poslušalci lahko spoznali delo postaje in z njo delili svoje najljubše spomine na radio. To je pogled občinstva mnogo let po letu 1949; poročilo ne vključuje posnetka posebne oddaje."
         }
       ],
       "evidence": [
@@ -323,11 +450,65 @@
           },
           "by": "RaiPlay Sound · coproduzione Comunità radiotelevisiva italofona",
           "date": "25 aprile 2024 · 9 min"
+        },
+        {
+          "title": "Radio Capodistria rischia il ridimensionamento della sua attività. Intervista al caporedattore Aljosa Curavic",
+          "url": "https://www.radioradicale.it/scheda/597005/radio-capodistria-rischia-il-ridimensionamento-della-sua-attivita-intervista-al",
+          "detail": {
+            "it": "Radio Radicale: intervista di Roberto Spagnoli ad Aljoša Curavić, allora caporedattore di Radio Capodistria. Registrata il 30 gennaio 2020 alle 17.00; dura 9 min 50 s. La pagina pubblica un player e una trascrizione automatica; Curavić parla del pubblico transfrontaliero e dei messaggi di solidarietà ricevuti.",
+            "en": "Radio Radicale: Roberto Spagnoli interviews Aljoša Curavić, then editor-in-chief of Radio Capodistria. Recorded on 30 January 2020 at 17:00; duration 9 min 50 sec. The page provides a player and an automatic transcript; Curavić discusses the cross-border audience and messages of support.",
+            "sl": "Radio Radicale: Roberto Spagnoli intervjuva Aljošo Curavića, takratnega odgovornega urednika Radia Capodistria. Posneto 30. januarja 2020 ob 17.00; traja 9 min 50 s. Stran ponuja predvajalnik in samodejni prepis; Curavić govori o čezmejnem občinstvu in prejetih sporočilih podpore."
+          },
+          "by": "Roberto Spagnoli, Radio Radicale",
+          "date": "30 gennaio 2020 · 17.00 · 9 min 50 s"
+        },
+        {
+          "title": "Realizacija programsko-produkcijskega načrta, januar–september 2024",
+          "url": "https://img.rtvslo.si/_files/2024/10/18/3_536411652573102092_ad-2-1-realizacija-programsko-produkcijskega-nacrta-jan-september-2024.pdf#page=93",
+          "detail": {
+            "it": "Rapporto ufficiale RTV Slovenija, p. 93: il 25 maggio 2024 Radio Capodistria trasmise uno speciale dal cortile della sede e diede agli ascoltatori modo di condividere i loro ricordi preferiti; il documento non include un replay.",
+            "en": "RTV Slovenija official report, p. 93: on 25 May 2024 Radio Capodistria aired a special from the station courtyard and let listeners share favourite memories; the report includes no replay.",
+            "sl": "Uradno poročilo RTV Slovenija, str. 93: Radio Capodistria je 25. maja 2024 oddajal posebno oddajo z dvorišča postaje in poslušalcem omogočil, da delijo najljubše spomine; poročilo ne vsebuje posnetka oddaje."
+          },
+          "by": "RTV Slovenija, Radijski program za italijansko narodno skupnost",
+          "date": "2024 · poročilo januar–september, str. 93"
         }
       ],
       "people": [
         "mario-abram"
-      ]
+      ],
+      "paragraphSources": [
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi917611/"
+        ],
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi917611/",
+          "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-YH0R8KPX/487f637d-cd31-412f-808c-c5d36787c766/PDF#page=13",
+          "https://crsrv.org/PDF/Etnia/Giovanni-Radossi-Unione-degli-Italiani-dell-Istria-e-di-Fiume-1948-1967.pdf#page=545"
+        ],
+        [
+          "https://www.radioradicale.it/scheda/597005/radio-capodistria-rischia-il-ridimensionamento-della-sua-attivita-intervista-al"
+        ],
+        [
+          "https://www.raiplaysound.it/audio/2024/04/La-mia-radio-in-miniatura-S1E12-Rai-Capodistria---Barbara-Urizzi-3ec81169-bdc1-4322-8cb3-32390d52afdd.html"
+        ],
+        [
+          "https://img.rtvslo.si/_files/2024/10/18/3_536411652573102092_ad-2-1-realizacija-programsko-produkcijskega-nacrta-jan-september-2024.pdf#page=93"
+        ]
+      ],
+      "archiveAudio": {
+        "url": "https://www.radioradicale.it/scheda/597005/radio-capodistria-rischia-il-ridimensionamento-della-sua-attivita-intervista-al",
+        "title": {
+          "it": "Aljoša Curavić al microfono, 2020",
+          "en": "Aljoša Curavić on air, 2020",
+          "sl": "Aljoša Curavić pred mikrofonom leta 2020"
+        },
+        "credit": {
+          "it": "Radio Radicale · 30 gennaio 2020 · 9 min 50 s. Il caporedattore di Radio Capodistria parla del futuro della redazione italiana. La scheda dell’archivio accompagna l’audio con una trascrizione automatica.",
+          "en": "Radio Radicale · 30 January 2020 · 9 min 50 sec. The editor-in-chief of Radio Capodistria discusses the future of its Italian-language service. The archive record includes an automatic transcript.",
+          "sl": "Radio Radicale · 30. januar 2020 · 9 min 50 s. Odgovorni urednik Radia Capodistria govori o prihodnosti italijanskega uredništva. Arhivski zapis vsebuje tudi samodejni prepis."
+        }
+      }
     }
   ],
   "people": [

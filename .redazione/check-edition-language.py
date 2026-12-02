@@ -29,9 +29,9 @@ SITE = Path(__file__).resolve().parents[1]
 LANGS = ("en", "sl")
 POLA_CARD_HEADING = "Le storie di Pola"
 POLA_CARD_LEAD = (
-    "A Vergarolla Claudio Bronzin era sul pontile, Giuseppe Berdini in barca. In città Geppino Micheletti "
-    "soccorreva i feriti. Nel dopoguerra Silvana Vellenich frequentò la scuola del campo di Laterina. "
-    "Nelida Milani crebbe a Pola."
+    "Silvio Zulle portò con sé i libri di scuola. Claudio Bronzin conservò un album della città. "
+    "Le loro storie aprono il percorso che segue anche Egea Haffner e Lidia Bastianich. "
+    "Altre voci raccontano Vergarolla e la vita di chi rimase a Pola."
 )
 POLA_CARD_BAD_EN_LEAD = (
     "V Vergarolli je bil Claudio Bronzin na pomolu, Giuseppe Berdini pa v čolnu. V mestu je Geppino "

@@ -207,7 +207,7 @@ async function appScripts() {
 }
 
 async function sourceCatalog(scripts) {
-  const sources = {};
+  const sources = evaluateLiteral(await variableFrom(path.join(SITE, "archivio.js"), "sources"));
   for (const file of scripts) {
     const text = await readText(file);
     const call = /\bObject\.assign\s*\(\s*sources\s*,\s*/gu;
@@ -247,9 +247,14 @@ async function peopleRecords(scripts) {
 }
 
 async function parallelReadingRecords(scripts) {
-  const readings = new Map();
+  const initial = evaluateLiteral(await variableFrom(path.join(SITE, "letture.js"), "parallelReadings"));
+  const readings = new Map(Object.entries(initial));
   for (const file of scripts) {
     const source = await readText(file);
+    for (const match of source.matchAll(/\bObject\.assign\s*\(\s*parallelReadings\s*,\s*/gu)) {
+      const additions = evaluateLiteral(balancedExpression(source, match.index + match[0].length));
+      for (const [id, reading] of Object.entries(additions)) readings.set(id, reading);
+    }
     const assignment = /\bparallelReadings\s*\[\s*(["'])([^"']+)\1\s*\]\s*=\s*/gu;
     for (const match of source.matchAll(assignment)) {
       const start = match.index + match[0].length;
@@ -567,7 +572,7 @@ async function main() {
     }
   }
 
-  // Biographical itineraries and cross-readings are dynamic routes in the atlas application.
+  // Biographical itineraries open on the interactive map.
   const itineraryMaps = evaluateLiteral(await expressionFrom(path.join(SITE, "viaggi.js"), "const itineraryMaps ="));
   const itineraries = evaluateLiteral(await expressionFrom(path.join(SITE, "viaggi.js"), "const itineraryStories ="));
   for (const [id, story] of Object.entries(itineraries)) {
@@ -586,10 +591,10 @@ async function main() {
     }
   }
   for (const [id, reading] of readings) {
-    const href = `index.html#letture/${id}`;
+    const href = `letture/${id}/index.html`;
     const titleByLang = Object.fromEntries(LANGS.map(lang => [lang, localize(reading.title, lang, dictionaries)]));
     const detailByLang = Object.fromEntries(LANGS.map(lang => [lang, localize(reading.teaser, lang, dictionaries)]));
-    const peopleNames = (reading.people || []).flatMap(personId => LANGS.map(lang => peopleBySlug.get(personId)?.[lang]?.title || personId));
+    const peopleNames = [...reading.people, ...(reading.further?.people || [])].map(personId => peopleBySlug.get(personId)?.it?.title || personId);
     const documentTitles = (reading.documents || []).map(document => document.title);
     addHit(indexes, "route", titleByLang, detailByLang, href, [id, reading.period, reading.places, peopleNames, documentTitles, ...collectStrings(reading.title)]);
     sourceRefs(reading, sourceId => addSourceUsage(sourceUsages, sourceId, href, [...collectStrings(titleByLang), ...collectStrings(reading.places)], 3));

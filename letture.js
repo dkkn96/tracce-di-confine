@@ -59,6 +59,35 @@ const parallelReadings = {
       ]
     ],
     "closingTitle": "Il tempo di una famiglia",
+    "sourceShelf": [
+      {
+        "id": "banchina",
+        "source": "harbor",
+        "plate": "harbor",
+        "title": "Il molo visto dall’alto",
+        "annotation": "Dal piano alto dell’Alberghetto Moncenisio, Andrea Benedetti fotografò le masserizie sotto la neve. Quando lo scatto apparve su L’Arena di Pola nel 1995, la didascalia lo datò al 2 febbraio 1947 e indicò la Toscana sullo sfondo. Il bambino con la cartella compare in un’altra fotografia, quella che Silvio riconobbe su una rivista nel 1994.",
+        "linkLabel": "La fotografia nell’archivio de L’Arena di Pola",
+        "relatedSource": "silvio",
+        "relatedLabel": "Silvio riconosce la famiglia nella foto d’imbarco"
+      },
+      {
+        "id": "classe",
+        "source": "milani-milani2011",
+        "title": "Le assenze in classe",
+        "annotation": "Nel febbraio 2011 Carlo Napoli chiese a Nelida Milani se l’esodo fosse stato per lei un fatto personale o collettivo. Rispose pensando alla classe, alla famiglia e al vicinato. La frazione che ripete dà la misura della perdita nel suo ricordo. Per conoscere il numero degli alunni partiti servirebbero i registri della scuola.",
+        "quotation": "ho perso tre quarti della mia classe",
+        "linkLabel": "Leggi la domanda e la risposta a pagina 63 del PDF"
+      },
+      {
+        "id": "cinegiornale",
+        "source": "film",
+        "title": "Dalle casse ai passeggeri",
+        "annotation": "Nel cinegiornale Pola, addio, uscito il 21 febbraio 1947, l’inquadratura passa dal carico di casse ai passeggeri sul ponte. Nella copia dell’Archivio Luce si vedono le casse a 7:43 e i passeggeri a 8:05. Il montaggio racconta una partenza collettiva. Per riconoscere la famiglia Zulle occorre tornare alla foto e alla testimonianza di Silvio.",
+        "from": 463, "until": 489,
+        "timedLink": "Apri dal minuto 7:43 su YouTube",
+        "linkLabel": "Il film integrale e la scheda di Ca’ Foscari"
+      }
+    ],
     "further": {
       "title": "Vergarolla, l’estate prima delle partenze",
       "text": "Il 18 agosto 1946 Lino Vivoda, quindici anni, stava leggendo a casa quando l’esplosione fece tremare i vetri. Dal Castello vide il fumo. Poi raggiunse Vergarolla con suo padre, in cerca del fratello Sergio, otto anni, andato al mare con i padrini. Sergio morì quel giorno. Claudio Bronzin ricordava la stessa esplosione dal pontile. Leggere insieme i loro racconti permette di seguire quelle ore dalla spiaggia alle case di Pola.",
@@ -203,16 +232,44 @@ const parallelReadings = {
   }
 };
 
+function readingSourceShelf(item, escape, asset = value => value) {
+  if (!item.sourceShelf) return "";
+  const cards = item.sourceShelf.map(row => {
+    const source = sources[row.source];
+    const plate = plates[row.plate];
+    const figure = plate ? `<figure class="reading-source-photo"><a href="${escape(asset(plate.src))}"><img loading="lazy"
+      width="${plate.width}" height="${plate.height}" src="${escape(asset(plate.src))}" alt="${escape(plate.alt)}"></a>
+      <figcaption><a href="${escape(plate.url)}">${escape(plate.credit)}</a> · <a href="${escape(plate.license.url)}" translate="no">${escape(plate.license.label)}</a></figcaption></figure>` : "";
+    const quote = row.quotation ? `<blockquote lang="it" translate="no">«${escape(row.quotation)}»</blockquote>` : "";
+    let film = "";
+    if (row.from !== undefined) {
+      const embed = new URL(source.player.url);
+      embed.searchParams.set("start", String(row.from));
+      embed.searchParams.set("end", String(row.until));
+      const watch = new URL(source.alternate.url);
+      watch.searchParams.set("t", String(row.from) + "s");
+      const control = `hidden data-remote-reader="film" data-url="${escape(embed.href)}"
+        data-title="${escape(row.title)}" aria-controls="lettore-${row.id}" aria-expanded="false"`;
+      film = `<div class="reading-film"><button type="button" class="button outline" ${control}>Guarda la sequenza qui</button>
+        <a href="${escape(watch.href)}">${escape(row.timedLink)}</a><div id="lettore-${row.id}" hidden></div></div>`;
+    }
+    const related = row.relatedSource ? `<a href="${escape(sources[row.relatedSource].url)}">${escape(row.relatedLabel)}</a>` : "";
+    return `<section class="reading-source" id="fonte-${row.id}"><h3>${escape(row.title)}</h3>${figure}${quote}
+      <p>${escape(row.annotation)}</p>${film}<div class="reading-source-links"><a href="${escape(source.url)}">${escape(row.linkLabel)}</a>${related}</div></section>`;
+  });
+  return `<section class="reading-shelf" aria-labelledby="titolo-documenti"><h2 id="titolo-documenti">Tre fonti da vicino</h2><div class="reading-shelf-grid">${cards.join("")}</div></section>`;
+}
+
 function readingCards(entries) {
   return `<ul class="reading-cards">${entries.map(([key,item])=>`
-    <li><a href="#letture/${key}"><small>${escapeText(item.places)}</small><strong>${escapeText(item.title)}</strong>
+    <li><a href="letture/${key}/index.html"><small>${escapeText(item.places)}</small><strong>${escapeText(item.title)}</strong>
       <span>${escapeText(item.people.map(slug=>people[slug].name).join(" · "))}</span>${icon("right")}</a></li>`).join("")}</ul>`;
 }
 
 function readingLinksFor(personId) {
   const entries = Object.entries(parallelReadings).filter(([,item])=>item.people.includes(personId) || item.further?.people.includes(personId));
   if (!entries.length) return "";
-  return `<h2>Letture incrociate</h2>${entryLinks(entries.map(([key,item])=>["letture/"+key,escapeText(item.title)]))}`;
+  return `<h2>Letture incrociate</h2>${entryLinks(entries.map(([key,item])=>["letture/"+key+"/index.html",escapeText(item.title)]))}`;
 }
 
 function readingsIndexPage() {
@@ -234,11 +291,12 @@ function parallelPage(key) {
   main.innerHTML = `<article class="wrap inner-page parallel-reading">${readerCrumbs("letture","Letture incrociate",escapeText(item.title))}
     <header class="person-head"><p class="micro overline">${escapeText(item.period)} · ${escapeText(item.places)}</p>
     <h1 tabindex="-1">${escapeText(item.title)}</h1><p class="lead">${escapeText(item.teaser)}</p></header>
-    <div class="reading-voices">${panels}</div>
+    <div class="reading-voices">${panels}</div>${readingSourceShelf(item, escapeText, window.atlasEdition?.asset)}
     <div class="reading-bottom"><div><section class="reading-interpretation"><h2>${escapeText(item.closingTitle)}</h2><p>${escapeText(item.closing)}</p>${storyReferences(item.closingRefs,refs)}</section>
     ${relatedPeople}
     <details class="reading-detail person-bibliography"><summary><span>Fonti della lettura (${refs.length})</span>${icon("plus")}</summary><div>${refs.map(recordCard).join("")}</div></details>
     ${linkedFilms("index.html#letture/"+key)}<a class="text-action" href="#atlante/${item.era}">${escapeText(eras[item.era].title)} ${icon("right")}</a></div>
     <section class="reading-time"><h2>Le date</h2><ol>${sequence}</ol></section></div>
     <a class="text-action" href="#letture">${icon("left")} Tutte le letture incrociate</a></article>`;
+  if (item.sourceShelf) prepareRemoteReaders(main);
 }
