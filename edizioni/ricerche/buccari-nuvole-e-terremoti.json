@@ -260,6 +260,27 @@
           "en": "View the plate in Winkler’s article",
           "sl": "Odprite risbo v Winklerjevem članku"
         }
+      },
+      "timeline": {
+        "sortDate": "1888-10-18",
+        "when": {
+          "it": "18 ottobre 1888",
+          "en": "18 October 1888",
+          "sl": "18. oktober 1888"
+        },
+        "era": "impero",
+        "before": "mandic-giornale",
+        "sourceUrl": "https://hgss.copernicus.org/articles/17/37/2026/#Ch1.F10",
+        "title": {
+          "it": "Le nubi sopra la baia di Buccari",
+          "en": "Clouds above Bakar Bay",
+          "sl": "Oblaki nad Bakarskim zalivom"
+        },
+        "description": {
+          "it": "Mentre insegna alla scuola nautica di Buccari, Andrija Mohorovičić osserva un cumulo che sembra fermo sopra la baia. Nel disegno pubblicato l’anno successivo distingue i venti osservati dai movimenti che ricava dalle misure.",
+          "en": "Andrija Mohorovičić follows an apparently stationary cloud over the bay where he teaches at the nautical school. The plate he publishes the next year distinguishes observed winds from airflow inferred from measurements.",
+          "sl": "Andrija Mohorovičić v zalivu, kjer poučuje na pomorski šoli, opazuje navidezno mirujoč kumulus. Na risbi, objavljeni naslednje leto, razloči opazovane vetrove od smeri gibanja zraka, ki jih izpelje iz meritev."
+        }
       }
     },
     {
@@ -393,6 +414,27 @@
           },
           "license": "CC BY-NC 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      },
+      "timeline": {
+        "sortDate": "1909-10-08",
+        "when": {
+          "it": "8 ottobre 1909",
+          "en": "8 October 1909",
+          "sl": "8. oktober 1909"
+        },
+        "era": "impero",
+        "before": "isonzoFront",
+        "sourceUrl": "https://ojs.srce.hr/geofizika/article/view/15978",
+        "title": {
+          "it": "Un terremoto nella valle della Kupa",
+          "en": "An earthquake in the Kupa valley",
+          "sl": "Potres v dolini Kolpe"
+        },
+        "description": {
+          "it": "A Zagabria Mohorovičić raccoglie i resoconti locali e i tempi di arrivo delle onde registrati dalle stazioni europee. Pubblicherà i risultati nel 1910.",
+          "en": "In Zagreb, Mohorovičić collects local reports and wave arrival times from European seismic stations. He publishes his findings in 1910.",
+          "sl": "Mohorovičić v Zagrebu zbira krajevna poročila in čase prihoda valov z evropskih potresnih opazovalnic. Izsledke objavi leta 1910."
         }
       }
     },

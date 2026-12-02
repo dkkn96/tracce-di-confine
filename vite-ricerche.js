@@ -129,6 +129,10 @@ const researchConnections = {
       "title": "Passare, incontrarsi, fare provvista"
     },
     {
+      "href": "studi/abitare/index.html#marija-mercina-scuola-e-confine",
+      "title": "Marija Mercina fra il ginnasio, i ciliegi e il confine"
+    },
+    {
       "href": "studi/abitare/index.html#anita-glavicich",
       "title": "Una casa a Campagnuzza, una famiglia a New York"
     },
@@ -229,6 +233,12 @@ const researchConnections = {
     {
       "href": "studi/abitare/index.html#prehodi-e-permessi",
       "title": "Passare, incontrarsi, fare provvista"
+    }
+  ],
+  "vite/marija-mercina": [
+    {
+      "href": "studi/abitare/index.html#marija-mercina-scuola-e-confine",
+      "title": "Marija Mercina fra il ginnasio, i ciliegi e il confine"
     }
   ],
   "vite/anita-glavicich": [
@@ -2014,6 +2024,24 @@ const researchDocuments = [
     "rightsNote": "Il museo registra la cartolina come opera di pubblico dominio. La veduta è riprodotta dal recto della scansione. Per le anteprime è stato usato un ritaglio."
   },
   {
+    "id": "novogoriska-gimnazija-1960s",
+    "title": "Il ginnasio di Nuova Gorizia negli anni Sessanta",
+    "date": "1960–1969 · datazione catalografica dello scatto",
+    "plates": [
+      "studio-abitare-marija-mercina-scuola-e-confine"
+    ],
+    "sourceId": "ricerca-808dc06dec005b",
+    "topic": "Edificio scolastico",
+    "note": "La scheda indica il luogo come Gimnazija Nuova Gorizia, l’archivio dello Šolski center Nova Gorica come fonte e lo Šolski center Nova Gorica come titolare dei diritti. La data si riferisce allo scatto, non alla digitalizzazione o alla catalogazione. La fotografia mostra l’edificio e non ritrae Marija Mercina. Il catalogo riporta CC BY-NC senza specificare la versione.",
+    "related": [
+      {
+        "href": "studi/abitare/index.html#marija-mercina-scuola-e-confine",
+        "label": "Marija Mercina fra il ginnasio, i ciliegi e il confine"
+      }
+    ],
+    "rightsNote": "Il catalogo dichiara CC BY-NC ma non indica il numero di versione né collega una licenza versionata. Il file ricevuto dal catalogo è stato convertito da JPEG a WebP senza ritaglio; credito: archivio dello Šolski center Nova Gorica / Šolski center Nova Gorica."
+  },
+  {
     "id": "glavicich-arena-1988",
     "title": "Un annuncio fra Gorizia e New York",
     "date": "26.03.1988",
@@ -3243,7 +3271,7 @@ const researchDocuments = [
     "url": "https://www.arhiv-novagorica.si/sl/poglavja/dogodki/zacetki-gradnje-nove-gorice/",
     "by": "Digitalni arhiv Nove Gorice",
     "date": "s.d.",
-    "origin": "Archivio digitale di Nova Gorica: dibattito sulla localizzazione, sopralluogo di Ivan Maček e scelta del progetto di Ravnikar.",
+    "origin": "Archivio digitale di Nuova Gorizia: dibattito sulla localizzazione, sopralluogo di Ivan Maček e scelta del progetto di Ravnikar.",
     "link": "Apri la fonte"
   },
   "ricerca-cfd81fb23fec31": {
@@ -3259,7 +3287,7 @@ const researchDocuments = [
     "url": "https://www.arhiv-novagorica.si/en/chapters/town/the-original-plan-of-the-new-town/",
     "by": "Blaž Kosovel, Digital Archive of Nova Gorica",
     "date": "s.d.",
-    "origin": "Archivio digitale di Nova Gorica: assi, zone funzionali, verde e numero di edifici costruiti secondo il piano originale.",
+    "origin": "Archivio digitale di Nuova Gorizia: assi, zone funzionali, verde e numero di edifici costruiti secondo il piano originale.",
     "link": "Apri la fonte"
   },
   "ricerca-43fc7e6d6e7109": {
@@ -3275,7 +3303,7 @@ const researchDocuments = [
     "url": "https://www.arhiv-novagorica.si/sl/poglavja/dogodki/mladinske-delovne-brigade-v-novi-gorici-zivljenje-brigadirjev/",
     "by": "Jasna Fakin Bajec, Digitalni arhiv Nove Gorice",
     "date": "s.d.",
-    "origin": "Archivio digitale di Nova Gorica: avvio dei lavori del primo blocco e giornata del 13 giugno 1948 con 76 brigate e oltre 4.000 partecipanti.",
+    "origin": "Archivio digitale di Nuova Gorizia: avvio dei lavori del primo blocco e giornata del 13 giugno 1948 con 76 brigate e oltre 4.000 partecipanti.",
     "link": "Apri la fonte"
   },
   "ricerca-6563e1aba144dc": {
@@ -3291,7 +3319,7 @@ const researchDocuments = [
     "url": "https://www.arhiv-novagorica.si/sl/drzave/mesto/ruski-bloki-prva-stanovanja-v-mestu/",
     "by": "Blaž Kosovel, Digitalni arhiv Nove Gorice",
     "date": "s.d.",
-    "origin": "Archivio digitale di Nova Gorica: primi residenti, servizi al piano terra e carenza di alloggi, sezione «13 giugno» e memorie sugli edifici.",
+    "origin": "Archivio digitale di Nuova Gorizia: primi residenti, servizi al piano terra e carenza di alloggi, sezione «13 giugno» e memorie sugli edifici.",
     "link": "Apri la fonte"
   },
   "ricerca-1810f5da76639c": {
@@ -3299,7 +3327,7 @@ const researchDocuments = [
     "url": "https://www.arhiv-novagorica.si/it/paesi/citta/lex-cimitero-di-gorizia/",
     "by": "Blaž Kosovel, Archivio digitale di Nova Gorica",
     "date": "Inverno 2015 · articolo originale in Razpotja 22",
-    "origin": "Archivio digitale di Nova Gorica: cimitero del 1880–1916 nell’area del centro attuale, trasferimento incompleto delle tombe e tre lapidi rimaste.",
+    "origin": "Archivio digitale di Nuova Gorizia: cimitero del 1880–1916 nell’area del centro attuale, trasferimento incompleto delle tombe e tre lapidi rimaste.",
     "link": "Apri la fonte"
   },
   "ricerca-1b34fff3ecc8b7": {
@@ -3331,23 +3359,24 @@ const researchDocuments = [
     "url": "https://www.arhiv-novagorica.si/en/chapters/events/the-sunday-of-sorghum-brooms/",
     "by": "Jasna Fakin Bajec, Digital Archive of Nova Gorica",
     "date": "s.d.",
-    "origin": "Jasna Fakin Bajec, Archivio digitale di Nova Gorica: cronologia del 13 agosto 1950 e, nel terzo capoverso narrativo, stima di circa 5.000 persone presenti al confine; riferimenti a stampa, film documentario e studio etnologico.",
+    "origin": "Jasna Fakin Bajec, Archivio digitale di Nuova Gorizia: cronologia del 13 agosto 1950 e, nel terzo capoverso narrativo, stima di circa 5.000 persone presenti al confine; riferimenti a stampa, film documentario e studio etnologico.",
     "link": "Apri la fonte"
   },
   "ricerca-1f3eaa3d109204": {
     "title": "Videmski sporazum – uvedba prepustnic",
     "url": "https://www.arhiv-novagorica.si/sl/poglavja/dogodki/videmski-sporazum-uvedba-prepustnic/",
-    "by": "Digitalni arhiv Nove Gorice",
-    "date": "s.d.",
-    "origin": "Archivio digitale di Nova Gorica: accordi del 1949 e del 1955; fascia di dieci chilometri, quattro attraversamenti mensili iniziali e limiti sulle merci.",
-    "link": "Apri la fonte"
+    "by": "Jasna Fakin Bajec · Archivio digitale di Nuova Gorizia",
+    "date": "Senza data",
+    "origin": "Scheda slovena parallela per i termini e i limiti del regime di lasciapassare del 1955; non è una fonte sul documento di Mercina.",
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-f0ac7b0e6c1080": {
     "title": "Edini mejni prehod med Goricama",
     "url": "https://www.arhiv-novagorica.si/sl/poglavja/mesto/edini-mejni-prehod-med-goricama/",
     "by": "Jasna Fakin Bajec, Digitalni arhiv Nove Gorice",
     "date": "s.d.",
-    "origin": "Archivio digitale di Nova Gorica: Erjavčeva come valico pedonale e locale, apertura nel 1980 e origine nel trattato di Osimo.",
+    "origin": "Archivio digitale di Nuova Gorizia: Erjavčeva come valico pedonale e locale, apertura nel 1980 e origine nel trattato di Osimo.",
     "link": "Apri la fonte"
   },
   "ricerca-a795bb51a42beb": {
@@ -3356,6 +3385,65 @@ const researchDocuments = [
     "by": "Isonzo–Soča",
     "date": "nn. 13 (1994) e 56 (2004)",
     "origin": "L’indice d’archivio registra la testimonianza di Darko Bratina nel n. 13 (primavera 1994), con il titolo «La domenica delle scope. Una testimonianza del candidato al Senato (Gorizia 13 agosto 1950) / Metle pometle mejo», e una nuova edizione bilingue illustrata nel n. 56 (febbraio–marzo 2004). Il PDF è un indice dei contenuti, non il testo integrale dei due fascicoli. La versione integrale leggibile fra le fonti di questa scheda è la scansione del Primorski dnevnik del 14 agosto 2005, collegata separatamente.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7ffda907d22227": {
+    "title": "Marija Mercina",
+    "url": "https://www.kamra.si/de/digitalne-zbirke/marija-mercina/",
+    "by": "Goriška knjižnica Franceta Bevka Nova Gorica · Kamra",
+    "date": "2016-10-17 · aggiornato 2022-01-14",
+    "origin": "Memoria retrospettiva in prima persona pubblicata nella raccolta Nuova Gorizia: Zgradili smo mesto; descrive scuola, treno, via Erjavčeva, frutteti, lasciapassare e una rappresentazione a Gorizia. Non è un diario del 1963 e non data la rappresentazione.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-73d861322478be": {
+    "title": "Mercina, Marija (1948–)",
+    "url": "https://www.slovenska-biografija.si/oseba/sbi925380/",
+    "by": "Zoltan Jan · Slovenska biografija / Primorski slovenski biografski leksikon",
+    "date": "2013 · edizione originale 1994",
+    "origin": "Voce biografica: nascita a Postumia il 31 dicembre 1948; famiglia residente ad Aidussina; ginnasio di Nuova Gorizia 1962–1967; laurea in sloveno e letteratura comparata a Lubiana nel 1974. La scheda non è la memoria in prima persona pubblicata da Kamra.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-b68d93779a6c59": {
+    "title": "Accordi di Udine – introduzione dei lasciapassare",
+    "url": "https://www.arhiv-novagorica.si/it/capitoli/eventi/accordi-di-udine-introduzione-dei-lasciapassare/",
+    "by": "Jasna Fakin Bajec · Archivio digitale di Nuova Gorizia",
+    "date": "Senza data",
+    "origin": "Contestualizza l’accordo del 1955: lasciapassare per i residenti della fascia di dieci chilometri e restrizioni iniziali; la pagina non documenta la situazione personale di Mercina.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-1d1d34b69db1f0": {
+    "title": "Prefettura Gabinetto (1945–1986). Inventario",
+    "url": "https://archiviodistatogorizia.cultura.gov.it/wp-content/uploads/2021/03/Pref-Gabinetto-1945-1986-Inv.pdf#page=64",
+    "by": "Archivio di Stato di Gorizia",
+    "date": "Sezione 1963 · atti dal 1955",
+    "origin": "L’inventario, alla pagina stampata 63 (PDF p. 64), elenca nella sezione 1963 il fascicolo «Confini dello Stato - Accordo di Udine - Accordo di Osimo», con atti dal 1955. È una descrizione archivistica della pratica prefettizia; il fascicolo non è stato consultato e non riguarda personalmente Mercina.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-808dc06dec005b": {
+    "title": "Novogoriška gimnazija v šestdesetih letih",
+    "url": "https://www.kamra.si/mm-elementi/novogoriska-gimnazija-v-sestdesetih-letih/",
+    "by": "Goriška knjižnica Franceta Bevka · Archivio dello Šolski center Nova Gorica",
+    "date": "1960–1969",
+    "origin": "Elemento multimediale catalogato il 19 marzo 2025: luogo indicato, Gimnazija Nuova Gorizia; datazione dello scatto 1960–1969. La scheda indica come fonte l’archivio dello Šolski center Nova Gorica e come titolare dei diritti lo Šolski center Nova Gorica; non nomina il fotografo e riporta soltanto «licenza CC BY-NC», senza una versione. Il JPEG del catalogo è stato convertito in WebP senza ritaglio; la fotografia mostra l’edificio, non Mercina o la scena delle ciliegie.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-e5ba6e8d0e518a": {
+    "title": "Nova Gorica: Zgradili smo mesto",
+    "url": "https://www.kamra.si/digitalne-zbirke/nova-gorica-zgradili-smo-mesto/",
+    "by": "Goriška knjižnica Franceta Bevka Nova Gorica · Goriški muzej · Pokrajinski arhiv v Novi Gorici",
+    "date": "2016-10-18",
+    "origin": "La pagina documenta la provenienza della raccolta: nel 2015 le tre istituzioni raccolsero e digitalizzarono ricordi e immagini sulla nascita e la vita di Nuova Gorizia nel periodo 1947–1969; un secondo ciclo aggiunse nuove testimonianze. La scheda di Mercina è una memoria retrospettiva pubblicata nella raccolta, non un diario del 1963.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-cf3926e24354c1": {
+    "title": "Gimnazija Nova Gorica (PANG 373)",
+    "url": "https://www.pa-ng.si/2009/07/22/pang373/",
+    "by": "Pokrajinski arhiv v Novi Gorici",
+    "date": "1947–2017",
+    "origin": "Strumento di ricerca del fondo scolastico: segnala registri giornalieri 1947–1984, elenchi di studenti 1964–1968 e fotografie. È un insieme archivistico aperto alla consultazione; non è stato esaminato alcun fascicolo individuale di Mercina.",
     "link": "Apri la fonte"
   },
   "ricerca-6e1daa09ba59dd": {
@@ -3429,6 +3517,24 @@ const researchDocuments = [
     "date": "02.07.2022",
     "origin": "La cronaca locale ricorda più generazioni di bambini cui Anita insegnò. Il passo citato sulla fuga proviene dal racconto raccolto dall’ANVGD.",
     "link": "Apri la fonte"
+  },
+  "ricerca-a5bbea82769b34": {
+    "title": "Navdušujoča raznolikost: pogovori z goriškimi besednimi ustvarjalkami",
+    "url": "https://projects.ung.si/besedne-ustvarjalke/navdusujoca-raznolikost_ver0.2.pdf#page=18",
+    "by": "Katja Mihurko Poniž e Nejc Rožman Ivančič (a cura) · Università di Nuova Gorizia",
+    "date": "2014",
+    "origin": "Profilo e intervista di Ariana Šuligoj, pp. 18–27 del PDF. Mercina parla dello sloveno nella sua famiglia, della scelta di insegnare e della scrittura. Il volume uscì nel 2014.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-c4e4e204393f1d": {
+    "title": "Vsakdo je vreden, da ga učiš slovenščino",
+    "url": "https://www.delo.si/magazin/generacija-plus/vsakdo-je-vreden-da-ga-ucis-slovenscino",
+    "by": "Brane Maselj · Delo",
+    "date": "2024-10-01",
+    "origin": "Intervista-profilo del 1º ottobre 2024: conferma la carriera di insegnante e scrittrice e il lavoro di Mercina con apprendenti adulti dello sloveno. È una fonte giornalistica tardiva, utile per la voce adulta ma non una prova contemporanea degli anni del ginnasio.",
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-30937f9a5d348a": {
     "title": "Certificate of Identity · No. 178901",
@@ -8169,7 +8275,7 @@ const researchDocuments = [
     "years": "1907–1993 · Nova Gorica, 1947–1950",
     "place": "Gorizia / Gorica e Nova Gorica",
     "headline": "Il progettista di una città nuova",
-    "teaser": "Architetto e urbanista sloveno, Ravnikar elaborò il piano di Nova Gorica dopo la divisione di Gorizia. I suoi disegni del 1948–1950 definivano l’ossatura della città, ma non tutto ciò che aveva previsto fu realizzato.",
+    "teaser": "Architetto e urbanista sloveno, Ravnikar elaborò il piano di Nuova Gorizia dopo la divisione di Gorizia. I suoi disegni del 1948–1950 definivano l’ossatura della città, ma non tutto ciò che aveva previsto fu realizzato.",
     "sections": [
       {
         "title": "Dalla formazione al cantiere",
@@ -8191,7 +8297,7 @@ const researchDocuments = [
     "publishedOn": "2026-12-01",
     "record": {
       "title": "Progetto e costruito non coincidono",
-      "body": "La scheda distingue il programma urbanistico da ciò che fu realizzato: l’Archivio digitale di Nova Gorica segnala che soltanto undici edifici seguirono il piano originale. L’Archivio di Stato conserva inoltre disegni esecutivi del blocco datati maggio 1948, una prova materiale della fase di progettazione.",
+      "body": "La scheda distingue il programma urbanistico da ciò che fu realizzato: l’Archivio digitale di Nuova Gorizia segnala che soltanto undici edifici seguirono il piano originale. L’Archivio di Stato conserva inoltre disegni esecutivi del blocco datati maggio 1948, una prova materiale della fase di progettazione.",
       "refs": [
         "ricerca-2a1d51b25ed869"
       ]
@@ -8228,7 +8334,7 @@ const researchDocuments = [
     "publishedOn": "2026-12-01",
     "record": {
       "title": "Una memoria retrospettiva, non un verbale",
-      "body": "Il facsimile del Primorski dnevnik documenta una versione firmata da Bratina e pubblicata postuma il 14 agosto 2005. L’archivio di Isonzo–Soča registra la testimonianza nel n. 13 (1994) e una nuova edizione nel n. 56 (2004); il PDF d’archivio è un indice e non rende leggibili integralmente quei fascicoli. La data di composizione non è indicata. La scheda usa il ricordo per documentare il punto di vista di un bambino e della sua famiglia, non come resoconto completo di tutti i partecipanti. L’Archivio digitale di Nova Gorica offre separatamente una ricostruzione storica e le fonti.",
+      "body": "Il facsimile del Primorski dnevnik documenta una versione firmata da Bratina e pubblicata postuma il 14 agosto 2005. L’archivio di Isonzo–Soča registra la testimonianza nel n. 13 (1994) e una nuova edizione nel n. 56 (2004); il PDF d’archivio è un indice e non rende leggibili integralmente quei fascicoli. La data di composizione non è indicata. La scheda usa il ricordo per documentare il punto di vista di un bambino e della sua famiglia, non come resoconto completo di tutti i partecipanti. L’Archivio digitale di Nuova Gorizia offre separatamente una ricostruzione storica e le fonti.",
       "refs": [
         "ricerca-7d5d3c7e9057af"
       ]
@@ -8307,6 +8413,56 @@ const researchDocuments = [
       "sourceUrl": "https://www.anvgd.it/lutto-nel-comitato-di-gorizia-dellanvgd-per-la-famiglia-ziberna/"
     },
     "plateId": "studio-abitare-anita-glavicich"
+  },
+  "marija-mercina": {
+    "name": "Marija Mercina",
+    "placeId": "gorizia",
+    "otherPlaceIds": [],
+    "eraId": "frontiera",
+    "years": "Nata nel 1948 · ginnasio 1962–1967",
+    "place": "Gorizia / Gorica e Nova Gorica",
+    "headline": "Dal ginnasio di Nuova Gorizia alle lezioni di sloveno oltre confine",
+    "teaser": "Da ragazza Marija Mercina prendeva il treno da Aidussina per andare a scuola a Nuova Gorizia. Anni dopo passò il confine come insegnante. Dal 1989 tenne corsi di sloveno per italiani a Gorizia e nella Slavia veneta.",
+    "sections": [
+      {
+        "title": "Una formazione fra Aidussina e Nuova Gorizia",
+        "text": "La voce biografica curata da Zoltan Jan colloca la nascita di Mercina a Postumia il 31 dicembre 1948 e la famiglia ad Aidussina; registra il ginnasio di Nuova Gorizia dal 1962 al 1967 e la laurea in sloveno e letteratura comparata a Lubiana nel 1974. La memoria pubblicata su Kamra aggiunge dettagli in prima persona sul viaggio in treno da Aidussina e sul paesaggio intorno alla scuola.",
+        "refs": [
+          "ricerca-73d861322478be",
+          "ricerca-7ffda907d22227"
+        ]
+      },
+      {
+        "title": "Insegnare e scrivere",
+        "text": "Le fonti successive descrivono una carriera distinta dagli anni del ginnasio: Mercina lavorò dapprima alla Biblioteca Lavričeva di Aidussina, poi insegnò sloveno nelle scuole secondarie di Idria e Nuova Gorizia e agli adulti come lingua seconda o straniera, anche in Italia. Nel 2014 l’Università di Nuova Gorizia pubblicò un’intervista con lei in un volume sulle scrittrici della regione; un profilo-intervista di Brane Maselj per Delo, del 1º ottobre 2024, conferma il suo lavoro di insegnante e scrittrice.",
+        "refs": [
+          "ricerca-73d861322478be",
+          "ricerca-a5bbea82769b34",
+          "ricerca-c4e4e204393f1d"
+        ]
+      },
+      {
+        "title": "Una lingua fra due generazioni",
+        "text": "Nel 2014, conversando con Ariana Šuligoj, Mercina spiegò che sotto il fascismo i suoi genitori non potevano parlare sloveno in pubblico. In famiglia si leggeva molto. Lei giocava a fare la maestra e già alle elementari dava lezioni di sloveno. Nel 1992 pubblicò Imena, il suo primo libro di racconti.",
+        "refs": [
+          "ricerca-a5bbea82769b34",
+          "ricerca-73d861322478be"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "L’intervista di Ariana Šuligoj",
+      "body": "L’intervista si apre a pagina 18 del PDF. Qui Mercina lega la scelta del mestiere alla storia linguistica dei genitori. A pagina 27 compare la firma di Ariana Šuligoj.",
+      "refs": [
+        "ricerca-a5bbea82769b34"
+      ]
+    },
+    "plateId": "studio-abitare-marija-mercina-scuola-e-confine",
+    "shareImage": {
+      "src": "assets/marija-mercina-ginnasio-share.jpg",
+      "alt": "Facciata del ginnasio di Nuova Gorizia, con file di finestre; il catalogo data la fotografia al decennio 1960–1969."
+    }
   },
   "ave-maria-bavcevich-vodopia": {
     "name": "Ave Maria Bavcevich Vodopia",
@@ -10513,6 +10669,22 @@ const researchDocuments = [
       "url": "https://creativecommons.org/publicdomain/mark/1.0/"
     }
   },
+  "studio-abitare-marija-mercina-scuola-e-confine": {
+    "src": "assets/marija-mercina-ginnasio.webp",
+    "width": 1000,
+    "height": 661,
+    "url": "https://www.kamra.si/mm-elementi/novogoriska-gimnazija-v-sestdesetih-letih/",
+    "title": "Il ginnasio di Nuova Gorizia negli anni Sessanta",
+    "alt": "Facciata del ginnasio di Nuova Gorizia, con file di finestre; il catalogo data la fotografia al decennio 1960–1969.",
+    "caption": "Il ginnasio di Nuova Gorizia negli anni Sessanta. L’archivio dello Šolski center Nova Gorica conserva la fotografia. Il catalogo Kamra indica il decennio e lascia aperti l’anno preciso e il nome del fotografo. CC BY-NC.",
+    "credit": "Fotografo non indicato; fonte e titolare dei diritti: archivio e Šolski center Nova Gorica",
+    "sourceId": "ricerca-808dc06dec005b",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY-NC",
+      "url": "https://creativecommons.org/share-your-work/use-remix/cc-licenses/"
+    }
+  },
   "studio-abitare-anita-glavicich": {
     "src": "assets/glavicich-arena-1988.jpg",
     "width": 370,
@@ -11615,7 +11787,8 @@ const researchDocuments = [
       {
         "href": "studi/fiume-1813/index.html#il-dispaccio",
         "title": "Il nome che manca nel dispaccio"
-      }
+      },
+      "fiume-1813-il-dispaccio"
     ]
   },
   {
@@ -11631,7 +11804,8 @@ const researchDocuments = [
       {
         "href": "studi/saline-di-pirano/index.html#catasto-1816",
         "title": "Il catasto conta gli impianti"
-      }
+      },
+      "saline-di-pirano-catasto-1816"
     ]
   },
   {
@@ -11647,7 +11821,8 @@ const researchDocuments = [
       {
         "href": "studi/trieste-e-le-maree/index.html#osservazioni-1841",
         "title": "Dalle misure personali al servizio regolare"
-      }
+      },
+      "trieste-e-le-maree-osservazioni-1841"
     ]
   },
   {
@@ -11663,7 +11838,8 @@ const researchDocuments = [
       {
         "href": "studi/ferrovia/index.html#traccia-e-cantieri",
         "title": "Una linea, molti cantieri"
-      }
+      },
+      "ferrovia-traccia-e-cantieri"
     ]
   },
   {
@@ -11679,7 +11855,8 @@ const researchDocuments = [
       {
         "href": "studi/trieste-e-le-maree/index.html#mareografo-1859",
         "title": "Il Molo Sartorio e due date"
-      }
+      },
+      "trieste-e-le-maree-mareografo-1859"
     ]
   },
   {
@@ -11695,7 +11872,8 @@ const researchDocuments = [
       {
         "href": "studi/tabacco-adriatico/index.html#rovigno-1872",
         "title": "La manifattura e le sue operaie"
-      }
+      },
+      "tabacco-adriatico-rovigno-1872"
     ]
   },
   {
@@ -11711,7 +11889,25 @@ const researchDocuments = [
       {
         "href": "studi/trieste-e-le-maree/index.html#datum-1875",
         "title": "Un solo anno diventa riferimento"
-      }
+      },
+      "trieste-e-le-maree-datum-1875"
+    ]
+  },
+  {
+    "before": "mandic-giornale",
+    "beforeWhen": null,
+    "sortDate": "1888-10-18",
+    "row": [
+      "18 ottobre 1888",
+      "Le nubi sopra la baia di Buccari",
+      "Mentre insegna alla scuola nautica di Buccari, Andrija Mohorovičić osserva un cumulo che sembra fermo sopra la baia. Nel disegno pubblicato l’anno successivo distingue i venti osservati dai movimenti che ricava dalle misure.",
+      "impero",
+      "ricerca-853443df6dbb7d",
+      {
+        "href": "studi/buccari-nuvole-e-terremoti/index.html#una-nuvola-ferma",
+        "title": "Perché la nuvola rimaneva ferma?"
+      },
+      "buccari-nuvole-e-terremoti-una-nuvola-ferma"
     ]
   },
   {
@@ -11727,7 +11923,8 @@ const researchDocuments = [
       {
         "href": "studi/carolina-luzzatto-stampa/index.html#una-pagina-due-citta",
         "title": "Una pagina, due città immaginate"
-      }
+      },
+      "carolina-luzzatto-stampa-una-pagina-due-citta"
     ]
   },
   {
@@ -11743,7 +11940,25 @@ const researchDocuments = [
       {
         "href": "studi/voci-istriane/index.html#calendario-e-scuola",
         "title": "Un calendario per chi parlava istroromeno"
-      }
+      },
+      "voci-istriane-calendario-e-scuola"
+    ]
+  },
+  {
+    "before": "isonzoFront",
+    "beforeWhen": null,
+    "sortDate": "1909-10-08",
+    "row": [
+      "8 ottobre 1909",
+      "Un terremoto nella valle della Kupa",
+      "A Zagabria Mohorovičić raccoglie i resoconti locali e i tempi di arrivo delle onde registrati dalle stazioni europee. Pubblicherà i risultati nel 1910.",
+      "impero",
+      "ricerca-2d03b9b4d598db",
+      {
+        "href": "studi/buccari-nuvole-e-terremoti/index.html#gli-orologi-delle-stazioni",
+        "title": "Quando gli orologi delle stazioni discordano"
+      },
+      "buccari-nuvole-e-terremoti-gli-orologi-delle-stazioni"
     ]
   },
   {
@@ -11759,7 +11974,8 @@ const researchDocuments = [
       {
         "href": "studi/gorizia-in-volo/index.html#novemberski-poleti",
         "title": "Il 25 novembre e il volo più lungo"
-      }
+      },
+      "gorizia-in-volo-novemberski-poleti"
     ]
   },
   {
@@ -11775,7 +11991,8 @@ const researchDocuments = [
       {
         "href": "studi/censimento-1910/index.html#trieste",
         "title": "Trieste e i due denominatori"
-      }
+      },
+      "censimento-1910-trieste"
     ]
   },
   {
@@ -11791,7 +12008,8 @@ const researchDocuments = [
       {
         "href": "studi/profughi/index.html#ritorni-a-tappe",
         "title": "Il ritorno fu un’altra tappa"
-      }
+      },
+      "profughi-ritorni-a-tappe"
     ]
   },
   {
@@ -11807,7 +12025,8 @@ const researchDocuments = [
       {
         "href": "studi/miniere/index.html#sciopero-1921",
         "title": "Sciopero, autogestione e repressione"
-      }
+      },
+      "miniere-sciopero-1921"
     ]
   },
   {
@@ -11823,7 +12042,8 @@ const researchDocuments = [
       {
         "href": "studi/scuole/index.html#scuole-sotto-il-regno-ditalia",
         "title": "Dalla scelta locale alla scuola italianizzata"
-      }
+      },
+      "scuole-scuole-sotto-il-regno-ditalia"
     ]
   },
   {
@@ -11839,7 +12059,8 @@ const researchDocuments = [
       {
         "href": "studi/alessandria/index.html#lettere-tra-alessandria-e-bilje",
         "title": "Una lettera tra Alessandria e Bilje"
-      }
+      },
+      "alessandria-lettere-tra-alessandria-e-bilje"
     ]
   },
   {
@@ -11855,7 +12076,8 @@ const researchDocuments = [
       {
         "href": "studi/persecuzioni/index.html#censimento-trieste",
         "title": "Trieste: il censimento come strumento amministrativo"
-      }
+      },
+      "persecuzioni-censimento-trieste"
     ]
   },
   {
@@ -11871,7 +12093,8 @@ const researchDocuments = [
       {
         "href": "studi/el-shatt/index.html#isole-italia-egitto",
         "title": "Dalle isole alla traversata verso l’Egitto"
-      }
+      },
+      "el-shatt-isole-italia-egitto"
     ]
   },
   {
@@ -11887,7 +12110,8 @@ const researchDocuments = [
       {
         "href": "studi/el-shatt/index.html#vita-quotidiana",
         "title": "Tende, scuola, lavoro e musica"
-      }
+      },
+      "el-shatt-vita-quotidiana"
     ]
   },
   {
@@ -11903,7 +12127,8 @@ const researchDocuments = [
       {
         "href": "studi/rom-sinti-confine/index.html#maria-braidich-da-gonars-a-ravensbruck",
         "title": "Maria Braidich: da Gonars a Ravensbrück"
-      }
+      },
+      "rom-sinti-confine-maria-braidich-da-gonars-a-ravensbruck"
     ]
   },
   {
@@ -11919,7 +12144,8 @@ const researchDocuments = [
       {
         "href": "studi/grado-profughi/index.html#il-limite-di-144",
         "title": "Che cosa misurava il numero 144"
-      }
+      },
+      "grado-profughi-il-limite-di-144"
     ]
   },
   {
@@ -11935,7 +12161,8 @@ const researchDocuments = [
       {
         "href": "studi/tabacco-adriatico/index.html#renata-budicin",
         "title": "Le scarpe di Libera nel conto dell’assistenza"
-      }
+      },
+      "tabacco-adriatico-renata-budicin"
     ]
   },
   {
@@ -11944,14 +12171,32 @@ const researchDocuments = [
     "sortDate": "1950",
     "row": [
       "Inizio del 1950",
-      "Le prime famiglie nei nuovi isolati di Nova Gorica",
+      "Le prime famiglie nei nuovi isolati di Nuova Gorizia",
       "Nel primo edificio, ancora incompleto, aprono la posta, alcuni negozi e un asilo. I ricordi dei residenti aiutano a situare appartamenti e servizi nel cantiere della nuova città.",
       "frontiera",
       "ricerca-e3436194aab78f",
       {
         "href": "studi/abitare/index.html#stanovanja-in-groblja",
         "title": "Le prime case e le tombe in città"
-      }
+      },
+      "abitare-stanovanja-in-groblja"
+    ]
+  },
+  {
+    "before": "osimo",
+    "beforeWhen": null,
+    "sortDate": "1963-03",
+    "row": [
+      "Primavera 1963",
+      "Le ciliegie nell’intervallo di Marija Mercina",
+      "Marija Mercina ricorda i frutteti fra il ginnasio di Nuova Gorizia e Salcano. Per raggiungerli durante l’intervallo bisognava passare davanti al bidello che sorvegliava l’uscita.",
+      "frontiera",
+      "ricerca-7ffda907d22227",
+      {
+        "href": "studi/abitare/index.html#marija-mercina-scuola-e-confine",
+        "title": "Marija Mercina fra il ginnasio, i ciliegi e il confine"
+      },
+      "abitare-marija-mercina-scuola-e-confine"
     ]
   },
   {
@@ -11967,7 +12212,25 @@ const researchDocuments = [
       {
         "href": "studi/scienza-sul-confine/index.html#due-date-nel-1964",
         "title": "Dall’inaugurazione al primo seminario"
-      }
+      },
+      "scienza-sul-confine-due-date-nel-1964"
+    ]
+  },
+  {
+    "before": "osimo",
+    "beforeWhen": null,
+    "sortDate": "1969",
+    "row": [
+      "1969",
+      "«1947» sul lato B di un disco",
+      "Cetra pubblica un 45 giri di Sergio Endrigo. Sul lato A si ascolta «Sophia», sul lato B la canzone che il cantautore dedica a Pola. Il numero di catalogo è SP 1403.",
+      "frontiera",
+      "ricerca-d77e2f79fa6766",
+      {
+        "href": "studi/pola-in-un-disco/index.html#disco-e-memoria-pubblica",
+        "title": "Il ritorno, il 45 giri e la memoria pubblica di Pola"
+      },
+      "pola-in-un-disco-disco-e-memoria-pubblica"
     ]
   },
   {
@@ -11983,7 +12246,8 @@ const researchDocuments = [
       {
         "href": "studi/san-giovanni/index.html#diritti-e-leggi",
         "title": "Diritti scritti e trasformazioni incompiute"
-      }
+      },
+      "san-giovanni-diritti-e-leggi"
     ]
   }
 ]) {

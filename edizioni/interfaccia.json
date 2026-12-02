@@ -723,5 +723,10 @@
     "it": "Copia la citazione",
     "en": "Copy citation",
     "sl": "Kopirajte navedbo"
+  },
+  {
+    "it": "Vai a un intervallo di anni",
+    "en": "Jump to a range of years",
+    "sl": "Pojdite na časovno obdobje"
   }
 ]

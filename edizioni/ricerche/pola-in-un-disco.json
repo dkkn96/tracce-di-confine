@@ -426,6 +426,27 @@
           "license": "NN 111/2021 · čl. 18(3)",
           "licenseUrl": "https://narodne-novine.nn.hr/clanci/sluzbeni/2021_10_111_1941.html"
         }
+      },
+      "timeline": {
+        "sortDate": "1969",
+        "when": {
+          "it": "1969",
+          "en": "1969",
+          "sl": "1969"
+        },
+        "era": "frontiera",
+        "before": "osimo",
+        "sourceUrl": "https://www.sergioendrigo.it/Discografia%20-%20Ita%20-%20Anni%2060.htm",
+        "title": {
+          "it": "«1947» sul lato B di un disco",
+          "en": "“1947” on the B-side of a single",
+          "sl": "»1947« na strani B male plošče"
+        },
+        "description": {
+          "it": "Cetra pubblica un 45 giri di Sergio Endrigo. Sul lato A si ascolta «Sophia», sul lato B la canzone che il cantautore dedica a Pola. Il numero di catalogo è SP 1403.",
+          "en": "Cetra issues a Sergio Endrigo single. Side A carries “Sophia” and side B his song for Pula. The catalogue number is SP 1403.",
+          "sl": "Cetra izda malo ploščo Sergia Endriga. Na strani A je pesem »Sophia«, na strani B njegova pesem za Pulj. Kataloška številka je SP 1403."
+        }
       }
     },
     {

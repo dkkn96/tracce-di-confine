@@ -9,7 +9,25 @@
   const form = input.form;
   const labels = Object.fromEntries([...document.getElementById("search-labels").content.querySelectorAll("[data-key]")]
     .map(node => [node.dataset.key, node.textContent]));
-  const extraKindLabels = { dossier: { it:"Dossier", en:"Dossiers", sl:"Dosjeji" } };
+  const extraKindLabels = {
+    dossier: { it:"Dossier", en:"Dossiers", sl:"Dosjeji" },
+    event: { it:"Date in cronologia", en:"Timeline events", sl:"Dogodki v kronologiji" }
+  };
+  const filterCopy = {
+    it: { label:"Tipo di risultato", all:"Tutti i risultati", empty:"Nessun risultato di questo tipo. Puoi scegliere un altro tipo." },
+    en: { label:"Result type", all:"All results", empty:"No matches of this type. You can choose another type." },
+    sl: { label:"Vrsta zadetka", all:"Vsi zadetki", empty:"Med zadetki ni izbrane vrste. Izberete lahko drugo vrsto." }
+  }[lang];
+  const kinds = ["person","place","study","dossier","document","video","event","period","route","source"];
+  const filterBox = document.createElement("div");
+  filterBox.className = "search-type";
+  filterBox.hidden = true;
+  const filter = document.createElement("select");
+  filter.id = "result-type";
+  const filterLabel = element("label", filterCopy.label);
+  filterLabel.htmlFor = filter.id;
+  filterBox.append(filterLabel, filter);
+  status.before(filterBox);
   const edition = new URL("../", location.href);
   const ignored = new Set("di del della dei delle gli il la le lo e a da in the of and at a an on v na iz za o ter".split(" "));
   const fold = text => String(text).normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
@@ -75,9 +93,13 @@
     return row;
   }
 
+  function kindLabel(kind) {
+    return labels[kind] || extraKindLabels[kind]?.[lang] || kind;
+  }
+
   function showGroup(kind, hits) {
     const section = document.createElement("section");
-    const heading = element("h2", labels[kind] || extraKindLabels[kind]?.[lang] || kind);
+    const heading = element("h2", kindLabel(kind));
     heading.append(" ", element("small", hits.length));
     const list = document.createElement("ul");
     list.append(...hits.slice(0, 5).map(resultRow));
@@ -95,12 +117,32 @@
     return section;
   }
 
-  async function show(raw) {
+  function showResults(groups, total, kind) {
+    filterBox.hidden = !kind && groups.size < 2;
+    const options = [new Option(filterCopy.all + " (" + total + ")", "")];
+    for (const key of kinds) {
+      if (groups.has(key) || key === kind) {
+        options.push(new Option(kindLabel(key) + " (" + (groups.get(key)?.length || 0) + ")", key));
+      }
+    }
+    filter.replaceChildren(...options);
+    filter.value = kind;
+    const count = kind ? groups.get(kind)?.length || 0 : total;
+    status.textContent = count ? labels.matches + " · " + count : total ? filterCopy.empty : labels.empty;
+    for (const [key, hits] of groups) {
+      if (!kind || kind === key) results.append(showGroup(key, hits));
+    }
+  }
+
+  async function show(raw, kind) {
     const id = ++revision;
     const phrase = fold(raw);
     results.replaceChildren();
     status.textContent = "";
-    if (!phrase) return;
+    if (!phrase) {
+      filterBox.hidden = true;
+      return;
+    }
     let words = phrase.split(" ").filter(word => !ignored.has(word));
     if (!words.length) words = [phrase];
     status.textContent = labels.loading;
@@ -109,27 +151,29 @@
       if (id !== revision) return;
       const matches = entries.map(entry => ({hit:entry.hit, score:score(entry, phrase, words)}))
         .filter(match => match.score).sort((a,b) => b.score-a.score || a.hit.title.localeCompare(b.hit.title, lang));
-      status.textContent = matches.length ? labels.matches + " · " + matches.length : labels.empty;
       const groups = new Map();
       for (const {hit} of matches) {
         if (!groups.has(hit.kind)) groups.set(hit.kind, []);
         groups.get(hit.kind).push(hit);
       }
-      for (const [kind,hits] of groups) results.append(showGroup(kind,hits));
+      showResults(groups, matches.length, kind);
     } catch {
       if (id !== revision) return;
+      filterBox.hidden = true;
       status.textContent = labels.failed;
       const retry = element("button", labels.retry);
       retry.type = "button";
       retry.className = "text-action";
-      retry.onclick = () => show(input.value);
+      retry.onclick = readURL;
       results.append(retry);
     }
   }
 
   function readURL() {
-    input.value = (new URLSearchParams(location.search).get("q") || "").slice(0,160);
-    show(input.value);
+    const params = new URLSearchParams(location.search);
+    input.value = (params.get("q") || "").slice(0,160);
+    const kind = params.get("type");
+    show(input.value, kinds.includes(kind) ? kind : "");
     syncEditionLinks(location.search);
   }
   function syncEditionLinks(search) {
@@ -137,24 +181,34 @@
       link.href = link.dataset.page + search;
     });
   }
-  form.addEventListener("submit", event => {
-    event.preventDefault();
-    const url = new URL(location.href);
-    const q = input.value.trim().slice(0,160);
-    if (q) url.searchParams.set("q", q); else url.searchParams.delete("q");
-    if (location.protocol === "file:") {
-      syncEditionLinks(url.search);
-      form.submit();
+  function navigate(url) {
+    if (location.protocol === "file:" && url.href !== location.href) {
+      location.assign(url.href);
       return;
     }
     if (url.href !== location.href) history.pushState(null, "", url);
-    // Keep the search when the reader switches edition after editing the query.
-    syncEditionLinks(url.search);
     readURL();
+  }
+  function queryURL() {
+    const url = new URL(location.href);
+    const q = input.value.trim().slice(0,160);
+    if (q) url.searchParams.set("q", q);
+    else {
+      url.searchParams.delete("q");
+      url.searchParams.delete("type");
+    }
+    return url;
+  }
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    navigate(queryURL());
   });
-  window.addEventListener("popstate", () => {
-    document.querySelectorAll(".edition-switch a").forEach(link => { link.href = link.dataset.page + location.search; });
-    readURL();
+  filter.addEventListener("change", () => {
+    const url = queryURL();
+    if (filter.value && url.searchParams.has("q")) url.searchParams.set("type", filter.value);
+    else url.searchParams.delete("type");
+    navigate(url);
   });
+  window.addEventListener("popstate", readURL);
   readURL();
 })();

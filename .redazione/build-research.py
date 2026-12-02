@@ -558,7 +558,7 @@ def build():
                 if event_source not in references:
                     raise ValueError(f'Unlisted chronology source in {slug}/{c["id"]}')
                 events.append({"before":event["before"],"beforeWhen":event.get("beforeWhen"),"sortDate":event["sortDate"],
-                    "row":[line(event["when"]),line(event["title"]),line(event["description"]),event["era"],src_id(event_source),link]})
+                               "row":[line(event["when"]),line(event["title"]),line(event["description"]),event["era"],src_id(event_source),link,slug+"-"+c["id"]]})
         for place in d.get("places",[]):
             groups = place.get("formGroups", [{"forms":place["forms"]}])
             names_by_place[place["id"]] = list(dict.fromkeys(f["name"] for group in groups for f in group["forms"]))

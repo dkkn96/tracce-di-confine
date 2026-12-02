@@ -348,10 +348,23 @@ function placePage(id) {
     <aside class="article-related">${storiesAlong("placeId",id)}${researchLinksFor("luoghi/"+id)}${linkedFilms("index.html#luoghi/"+id)}<h2>Nella storia del luogo</h2>${entryLinks(place.links)}${mapLink}<a class="text-action map-to-history" href="#carta/1945">I confini nel 1945, 1947 e 1954</a></aside></div>
     <section class="other-places"><h2>Altri luoghi</h2><div class="place-list">${placeRows()}</div></section></div>`;
 }
-function chronologyPage() {
+function chronologyPage(selected) {
+  const starts = [1800,1900,1919,1939,1946,1955,1991];
+  const yearOf = row => row[7] || Number(row[0].match(/\d{4}/)?.[0]);
+  const latest = Math.max(...chronology.map(yearOf).filter(Number.isFinite));
+  const jumps = starts.map((start, index) => {
+    const end = (starts[index + 1] || latest + 1) - 1;
+    const first = chronology.find(row => row[6] && yearOf(row) >= start && yearOf(row) <= end);
+    return first ? `<a href="#cronologia/${escapeText(first[6])}">${start}–${end}</a>` : "";
+  }).join("");
+  const rows = chronology.map(([date,title,description,era,source,related,id]) => {
+    const tag = id ? `<a class="time-tag" href="#cronologia/${escapeText(id)}">${escapeText(date)}</a>` : `<span class="time-tag">${escapeText(date)}</span>`;
+    const heading = id ? ` id="evento-${escapeText(id)}" tabindex="-1"` : "";
+    return `<li${id && id === selected ? ' class="current-event"' : ""}>${tag}<div><h2${heading}>${escapeText(title)}</h2><p>${escapeText(description)}</p><div class="time-links"><a href="#atlante/${escapeText(era)}">Nel contesto</a>${related ? `<a href="${escapeText(related.href)}">${escapeText(related.title)}</a>` : ""}${externalLink(sources[source].url,sources[source].title)}</div></div></li>`;
+  }).join("");
   main.innerHTML = `<div class="wrap inner-page"><nav class="crumbs" aria-label="Posizione"><a href="#inizio">Atlante</a></nav>
     <article class="chronicle"><header class="essay-head"><p class="micro overline">Dal 1800 a oggi</p><h1 tabindex="-1">Cronologia del confine orientale</h1><p class="lead">Eventi politici, passaggi di amministrazione e vicende locali. Per ogni data sono indicati un riferimento e il periodo in cui approfondirla.</p></header>
-    <ol class="timeline">${chronology.map(([date,title,description,era,source,related])=>`<li><span class="time-tag">${date}</span><div><h2>${title}</h2><p>${description}</p><div class="time-links"><a href="#atlante/${era}">Nel contesto</a>${related ? `<a href="${escapeText(related.href)}">${escapeText(related.title)}</a>` : ""}${externalLink(sources[source].url,sources[source].title)}</div></div></li>`).join("")}</ol></article></div>`;
+    <nav class="chronicle-jumps" aria-label="Vai a un intervallo di anni">${jumps}</nav><ol class="timeline">${rows}</ol></article></div>`;
 }
 function cataloguePage() {
   const groups = [
@@ -649,8 +662,10 @@ function route() {
     cataloguePage();
     title = "Fonti e bibliografia";
   } else if (key === "cronologia") {
-    chronologyPage();
-    title = "Cronologia del confine orientale";
+    const event = section && chronology.find(row => row[6] === section);
+    chronologyPage(event?.[6]);
+    title = event?.[1] || "Cronologia del confine orientale";
+    if (event) target = "evento-" + event[6];
   } else if (!path) {
     homePage(undefined,undefined,raw === "vite");
     title = "Storie dal confine orientale";
@@ -700,10 +715,10 @@ function route() {
   } else if (key === "documenti" && target?.startsWith("source-line-")) {
     heading?.focus({preventScroll:true});
     document.querySelector(".document-detail-view")?.scrollIntoView({block:"start"});
-  } else if (key === "itinerari") {
+  } else if (key === "itinerari" || key === "cronologia" && target) {
     if (target) {
       document.getElementById(target)?.focus({preventScroll:true});
-      document.getElementById(target)?.scrollIntoView({block:section ? "center" : "start"});
+      document.getElementById(target)?.scrollIntoView({block:key === "itinerari" && section ? "center" : "start"});
     } else window.scrollTo(0,0);
   } else if (key === "carta" && ["1688","1784","confronto"].includes(section)) {
     if (target) {

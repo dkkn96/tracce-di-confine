@@ -11,7 +11,7 @@ const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
 const SITE = path.resolve(SCRIPT_DIR, "..");
 const OUT = path.join(SITE, "ricerca");
 const LANGS = ["it", "en", "sl"];
-const KINDS = new Set(["person", "place", "study", "dossier", "document", "video", "period", "route", "source"]);
+const KINDS = new Set(["person", "place", "study", "dossier", "document", "video", "event", "period", "route", "source"]);
 
 const readText = file => readFile(file, "utf8");
 const readJSON = async file => JSON.parse(await readText(file));
@@ -315,6 +315,22 @@ async function main() {
   ]);
   const sourceUsages = new Map();
   const sourceObjects = new Map();
+  const eventIds = new Set();
+  function addEvent(id, date, title, description, terms) {
+    if (!/^[a-z0-9-]+$/u.test(id || "") || eventIds.has(id)) throw new Error(`Invalid or duplicated chronology event: ${id}`);
+    eventIds.add(id);
+    const titles = {}, details = {};
+    for (const lang of LANGS) {
+      titles[lang] = localize(title, lang, dictionaries);
+      details[lang] = [localize(date, lang, dictionaries), localize(description, lang, dictionaries)].join(" · ");
+    }
+    addHit(indexes, "event", titles, details, `index.html#cronologia/${id}`, [date, id, ...terms, ...collectStrings(title)]);
+  }
+  const chronology = evaluateLiteral(await variableFrom(path.join(SITE, "atlante.js"), "chronology"));
+  for (const [date, title, description, era, source, related, id, sortYear] of chronology) {
+    if (!sortYear && !/\d{4}/u.test(date)) throw new Error(`Missing chronology year for ${id}`);
+    addEvent(id, date, title, description, [era, source, related?.title, sortYear]);
+  }
 
   // People use the generated page metadata so the title and description match each edition.
   const people = await pagesBySlug("persone");
@@ -442,6 +458,10 @@ async function main() {
       }));
       const terms = [slug, chapter.id, chapter.years, ...collectStrings(chapter.title), chapter.people || [], chapter.placeId,
         ...(chapter.sources || []).map(source => source.title)];
+      if (chapter.timeline) {
+        const event = chapter.timeline;
+        addEvent(slug + "-" + chapter.id, event.when, event.title, event.description, [event.sortDate, chapter.people, chapter.placeId]);
+      }
       addHit(indexes, "study", titles, details, href, terms, chapter.searchTerms || []);
       if (chapter.facsimile) {
         for (const image of [chapter.facsimile, ...(chapter.additionalFacsimiles || [])]) {
