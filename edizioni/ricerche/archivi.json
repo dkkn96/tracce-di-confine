@@ -398,6 +398,141 @@
       ],
       "people": [],
       "placeId": "capodistria"
+    },
+    {
+      "id": "tre-voci-nel-film-di-porro",
+      "years": "2025–2026",
+      "placeId": "gorizia",
+      "people": [
+        "veniero-venier",
+        "francesco-tromba"
+      ],
+      "title": {
+        "it": "Livia Menis, Veniero Venier e Francesco Tromba nel film di Alessandro Porro",
+        "en": "Livia Menis, Veniero Venier and Francesco Tromba in Alessandro Porro’s documentary",
+        "sl": "Livia Menis, Veniero Venier in Francesco Tromba v dokumentarcu Alessandra Porra"
+      },
+      "paragraphs": [
+        {
+          "it": "Alessandro Porro ha intervistato Livia Menis, Veniero Venier e Francesco Tromba per il documentario Dove si stava bene. Ricordi di esuli istriani. Tutti e tre nacquero negli anni Trenta. La presentazione dell’ANVGD descrive l’ultima tappa del film, il Magazzino 26 del Porto Vecchio di Trieste, dove sono esposti mobili e oggetti portati dagli esuli.",
+          "en": "Alessandro Porro interviewed Livia Menis, Veniero Venier and Francesco Tromba for his documentary Dove si stava bene. Ricordi di esuli istriani. All three were born in the 1930s. The ANVGD’s account describes the film’s final stop at Warehouse 26 in the Old Port of Trieste (Trst), where furniture and possessions brought by the exiles are on display.",
+          "sl": "Alessandro Porro je za dokumentarni film Dove si stava bene. Ricordi di esuli istriani intervjuval Livio Menis, Veniera Venierja in Francesca Trombo. Vsi trije so se rodili v tridesetih letih 20. stoletja. Po opisu združenja ANVGD se film konča v Skladišču 26 v tržaškem Starem pristanišču, kjer so razstavljeni pohištvo in predmeti, ki so jih s seboj prinesli ezuli."
+        },
+        {
+          "it": "Porro aveva già raccolto i ricordi di suo padre Guido. Nel 2020 raccontò come avevano preparato insieme una serie di domande e risposte, scegliendo tredici acquerelli in cui Guido aveva dipinto la sua Capodistria. Suo padre aveva ventun anni quando, il 26 ottobre 1953, la famiglia raggiunse Trieste. Dopo la sua morte Alessandro portò a termine il libro Via, dobbiamo partire! Lo racconta in prima persona alle pagine 49 e 50 del periodico degli alpini di Pordenone.",
+          "en": "Porro had previously collected the memories of his father, Guido. Writing in 2020, he described how they drew up a series of questions and answers together and chose thirteen watercolours Guido had painted of his native Koper (Capodistria). Guido was twenty-one when the family reached Trieste (Trst) on 26 October 1953. After his death Alessandro completed the book Via, dobbiamo partire! His firsthand account appears on pages 49 and 50 of the Pordenone Alpine veterans’ magazine.",
+          "sl": "Porro je pred tem zapisal tudi spomine svojega očeta Guida. Leta 2020 je opisal, kako sta skupaj sestavila niz vprašanj in odgovorov ter izbrala trinajst akvarelov, na katerih je Guido upodobil rodni Koper. Ko je družina 26. oktobra 1953 prispela v Trst, je bil Guido star enaindvajset let. Po očetovi smrti je Alessandro dokončal knjigo Via, dobbiamo partire! O tem je pisal na straneh 49 in 50 glasila združenja alpinov v Pordenonu."
+        },
+        {
+          "it": "Il 1º marzo 2025 la trasmissione radiofonica Sconfinamenti dedicò una puntata al lavoro di Porro. Un anno dopo il comitato di Gorizia dell’ANVGD annunciò la proiezione del 13 aprile in Sala Dora Bassi, con l’introduzione di Maria Grazia Ziberna. Nell’aprile 2026 L’Arena di Pola riferì che il film era stato presentato. A pagina 20 si trovano insieme i tre nomi. Per Venier e Tromba sono disponibili anche scritti e testimonianze individuali, raggiungibili dalle due biografie.",
+          "en": "On 1 March 2025 the radio programme Sconfinamenti devoted an episode to Porro’s work. A year later the Gorizia committee of the ANVGD announced a screening on 13 April at Sala Dora Bassi, to be introduced by Maria Grazia Ziberna. In April 2026 L’Arena di Pola reported that the presentation had taken place. Page 20 brings the three names together. Venier and Tromba also left accounts of their own, linked from their biographies.",
+          "sl": "Radijska oddaja Sconfinamenti je 1. marca 2025 predstavila Porrovo delo. Leto pozneje je goriški odbor ANVGD za 13. april napovedal projekcijo v dvorani Dora Bassi z uvodnim nagovorom Marie Grazie Ziberna. Aprila 2026 je časopis L’Arena di Pola poročal, da so film predstavili. Na strani 20 so skupaj navedena vsa tri imena. Z biografskih strani Venierja in Trombe vodijo povezave tudi do njunih lastnih pričevanj."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.anvgd.it/lanvgd-gorizia-presenta-dove-si-stava-bene-ricordi-di-esuli-istriani/",
+          "https://www.federesuli.org/wp-content/uploads/2026/05/Arena-aprile-2026.pdf#page=20"
+        ],
+        [
+          "https://www.alpini-pordenone.it/sites/default/files/giornali/impaginato%20marzo%202020_0.pdf#page=49"
+        ],
+        [
+          "https://www.raiplaysound.it/audio/2025/02/Sconfinamenti-del-01032025-DOVE-SI-STAVA-BENE-765f2464-0f75-4e96-bac6-838ad12e8cf7.html",
+          "https://www.anvgd.it/lanvgd-gorizia-presenta-dove-si-stava-bene-ricordi-di-esuli-istriani/",
+          "https://www.federesuli.org/wp-content/uploads/2026/05/Arena-aprile-2026.pdf#page=20"
+        ]
+      ],
+      "originals": [
+        {
+          "url": "https://www.raiplaysound.it/audio/2025/02/Sconfinamenti-del-01032025-DOVE-SI-STAVA-BENE-765f2464-0f75-4e96-bac6-838ad12e8cf7.html",
+          "label": {
+            "it": "La puntata di Sconfinamenti",
+            "en": "The Sconfinamenti radio episode",
+            "sl": "Radijska oddaja Sconfinamenti"
+          },
+          "note": {
+            "it": "RaiPlay Sound, 1º marzo 2025. La scheda presenta la trasmissione dedicata al documentario.",
+            "en": "RaiPlay Sound, 1 March 2025. The programme page introduces the radio broadcast about the documentary.",
+            "sl": "RaiPlay Sound, 1. marec 2025. Stran predstavlja radijsko oddajo o dokumentarnem filmu."
+          }
+        },
+        {
+          "url": "https://www.federesuli.org/wp-content/uploads/2026/05/Arena-aprile-2026.pdf#page=20",
+          "label": {
+            "it": "La notizia su L’Arena di Pola, pagina 20",
+            "en": "The report in L’Arena di Pola, page 20",
+            "sl": "Poročilo v časopisu L’Arena di Pola, stran 20"
+          },
+          "note": {
+            "it": "Il trafiletto è nella rubrica di Gorizia del numero di aprile 2026.",
+            "en": "The short report is in the Gorizia column of the April 2026 issue.",
+            "sl": "Kratko poročilo je v goriški rubriki aprilske številke leta 2026."
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.anvgd.it/lanvgd-gorizia-presenta-dove-si-stava-bene-ricordi-di-esuli-istriani/",
+          "title": "L’ANVGD Gorizia presenta “Dove si stava bene. Ricordi di esuli istriani”",
+          "by": "ANVGD · Comitato provinciale di Gorizia",
+          "date": {
+            "it": "11 aprile 2026",
+            "en": "11 April 2026",
+            "sl": "11. april 2026"
+          },
+          "detail": {
+            "it": "L’avviso identifica le tre persone intervistate, il percorso del film e chi avrebbe introdotto la proiezione.",
+            "en": "The announcement identifies the three interviewees, the structure of the film and the scheduled speaker introducing it.",
+            "sl": "Napoved navaja tri osebe, ki nastopajo v filmu, opisuje njegov potek in predstavi uvodno govornico."
+          }
+        },
+        {
+          "url": "https://www.alpini-pordenone.it/sites/default/files/giornali/impaginato%20marzo%202020_0.pdf#page=49",
+          "title": "«Via, dobbiamo partire!» · La testimonianza di un esule istriano",
+          "by": "Alessandro Porro · La più bela fameja",
+          "date": {
+            "it": "15 marzo 2020, pp. 49–50",
+            "en": "15 March 2020, pp. 49–50",
+            "sl": "15. marec 2020, str. 49–50"
+          },
+          "detail": {
+            "it": "Il figlio di Guido descrive la preparazione del libro, i disegni di suo padre e la partenza della famiglia.",
+            "en": "Guido’s son describes working on the book, his father’s watercolours and the family’s departure.",
+            "sl": "Guidov sin opisuje nastajanje knjige, očetove akvarele in odhod družine."
+          }
+        },
+        {
+          "url": "https://www.federesuli.org/wp-content/uploads/2026/05/Arena-aprile-2026.pdf#page=20",
+          "title": "Gorizia · «Dove si stava bene. Ricordi di esuli istriani»",
+          "by": "L’Arena di Pola",
+          "date": {
+            "it": "Aprile 2026, p. 20",
+            "en": "April 2026, p. 20",
+            "sl": "April 2026, str. 20"
+          },
+          "detail": {
+            "it": "Il notiziario riferisce della presentazione avvenuta e nomina le tre voci del documentario.",
+            "en": "The newsletter reports that the screening took place and names the three interviewees.",
+            "sl": "Časopis poroča o predstavitvi in navaja imena vseh treh intervjuvancev."
+          }
+        },
+        {
+          "url": "https://www.raiplaysound.it/audio/2025/02/Sconfinamenti-del-01032025-DOVE-SI-STAVA-BENE-765f2464-0f75-4e96-bac6-838ad12e8cf7.html",
+          "title": "Sconfinamenti – Dove si stava bene",
+          "by": "Rai Friuli Venezia Giulia · RaiPlay Sound",
+          "date": {
+            "it": "1º marzo 2025",
+            "en": "1 March 2025",
+            "sl": "1. marec 2025"
+          },
+          "detail": {
+            "it": "Scheda della puntata radiofonica su Alessandro Porro e il suo documentario.",
+            "en": "Programme listing for the broadcast about Alessandro Porro and his documentary.",
+            "sl": "Zapis o radijski oddaji o Alessandru Porru in njegovem dokumentarcu."
+          }
+        }
+      ]
     }
   ]
 }

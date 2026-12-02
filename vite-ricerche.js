@@ -43,6 +43,10 @@ const researchConnections = {
       "title": "Le circolari e il confino"
     },
     {
+      "href": "studi/versi-memorie-disegni/index.html#pola-citta-porto",
+      "title": "Una città d’infanzia, un porto ricordato"
+    },
+    {
       "href": "studi/confronti/index.html#bronzin",
       "title": "Quando partì la famiglia Bronzin?"
     },
@@ -285,6 +289,10 @@ const researchConnections = {
     {
       "href": "studi/censimento-1910/index.html#gorizia",
       "title": "Trentuno case a Campagnuzza"
+    },
+    {
+      "href": "studi/archivi/index.html#tre-voci-nel-film-di-porro",
+      "title": "Livia Menis, Veniero Venier e Francesco Tromba nel film di Alessandro Porro"
     },
     {
       "href": "studi/nomi/index.html#gorizia",
@@ -545,6 +553,10 @@ const researchConnections = {
     {
       "href": "studi/persecuzioni/index.html#trieste-voci-e-percorsi",
       "title": "Trieste: voci e percorsi nelle carte"
+    },
+    {
+      "href": "studi/versi-memorie-disegni/index.html#mate-bastian-nebesa",
+      "title": "Chi portò i versi di Bastian al giornale?"
     },
     {
       "href": "studi/censimento-1910/index.html#istruzioni",
@@ -1503,6 +1515,34 @@ const researchConnections = {
       "title": "Tende, scuola, lavoro e musica"
     }
   ],
+  "vite/mate-bastian": [
+    {
+      "href": "studi/versi-memorie-disegni/index.html#mate-bastian-nebesa",
+      "title": "Chi portò i versi di Bastian al giornale?"
+    }
+  ],
+  "vite/paula-preradovic": [
+    {
+      "href": "studi/versi-memorie-disegni/index.html#pola-citta-porto",
+      "title": "Una città d’infanzia, un porto ricordato"
+    }
+  ],
+  "luoghi/bukovica": [
+    {
+      "href": "studi/versi-memorie-disegni/index.html#zoran-music",
+      "title": "Zoran Mušič, il foglio di Dachau e la tela del 1974"
+    },
+    {
+      "href": "studi/nomi/index.html#bukovica",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/zoran-music": [
+    {
+      "href": "studi/versi-memorie-disegni/index.html#zoran-music",
+      "title": "Zoran Mušič, il foglio di Dachau e la tela del 1974"
+    }
+  ],
   "vite/herman-janez": [
     {
       "href": "studi/confronti/index.html#janez",
@@ -1519,6 +1559,10 @@ const researchConnections = {
     {
       "href": "studi/confronti/index.html#tromba-ricordo-e-tracce",
       "title": "Quando Francesco seppe di Vines"
+    },
+    {
+      "href": "studi/archivi/index.html#tre-voci-nel-film-di-porro",
+      "title": "Livia Menis, Veniero Venier e Francesco Tromba nel film di Alessandro Porro"
     }
   ],
   "vite/riccardo-zanella": [
@@ -1541,6 +1585,16 @@ const researchConnections = {
     {
       "href": "studi/nomi/index.html#pisino",
       "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/veniero-venier": [
+    {
+      "href": "studi/archivi/index.html#tre-voci-nel-film-di-porro",
+      "title": "Livia Menis, Veniero Venier e Francesco Tromba nel film di Alessandro Porro"
+    },
+    {
+      "href": "studi/lessico/index.html#esodo-opzione",
+      "title": "Esodo e opzione: un processo e una procedura"
     }
   ],
   "luoghi/borovnica": [
@@ -1612,12 +1666,6 @@ const researchConnections = {
       "href": "studi/nomi/index.html#volosca",
       "title": "Repertorio dei nomi dei luoghi"
     }
-  ],
-  "vite/veniero-venier": [
-    {
-      "href": "studi/lessico/index.html#esodo-opzione",
-      "title": "Esodo e opzione: un processo e una procedura"
-    }
   ]
 };
 const placeStudyGuides = {
@@ -1637,6 +1685,10 @@ const placeStudyGuides = {
     {
       "title": "Rom e Sinti sul confine orientale: confino, internamento e deportazione",
       "href": "studi/rom-sinti-confine/index.html#circolari-e-confino-1937-1938"
+    },
+    {
+      "title": "Una pagina di giornale, due lettere, un disegno",
+      "href": "studi/versi-memorie-disegni/index.html#pola-citta-porto"
     },
     {
       "title": "Quando le fonti danno date diverse",
@@ -1699,6 +1751,10 @@ const placeStudyGuides = {
     {
       "title": "Contare le lingue nel 1910",
       "href": "studi/censimento-1910/index.html#gorizia"
+    },
+    {
+      "title": "Archivi in più lingue",
+      "href": "studi/archivi/index.html#tre-voci-nel-film-di-porro"
     }
   ],
   "grado": [
@@ -1769,6 +1825,10 @@ const placeStudyGuides = {
     {
       "title": "Dai censimenti alle lettere: persecuzione e resistenza ebraica",
       "href": "studi/persecuzioni/index.html#censimento-trieste"
+    },
+    {
+      "title": "Una pagina di giornale, due lettere, un disegno",
+      "href": "studi/versi-memorie-disegni/index.html#mate-bastian-nebesa"
     },
     {
       "title": "Contare le lingue nel 1910",
@@ -1985,6 +2045,12 @@ const placeStudyGuides = {
       "href": "studi/el-shatt/index.html#vita-quotidiana"
     }
   ],
+  "bukovica": [
+    {
+      "title": "Una pagina di giornale, due lettere, un disegno",
+      "href": "studi/versi-memorie-disegni/index.html#zoran-music"
+    }
+  ],
   "pisino": [
     {
       "title": "Archivi in più lingue",
@@ -2158,6 +2224,11 @@ const researchPlaceNames = {
     "Circhina",
     "Cerkno",
     "Cerkno / Circhina"
+  ],
+  "bukovica": [
+    "Boccavizza",
+    "Bukovica",
+    "Bukovica / Boccavizza"
   ]
 };
 const researchStoryPlaceNames = {
@@ -2185,7 +2256,8 @@ const researchStoryPlaceNames = {
   "pirano": "Pirano",
   "buccari": "Buccari",
   "volosca": "Volosca",
-  "zagabria": "Zagabria"
+  "zagabria": "Zagabria",
+  "bukovica": "Boccavizza"
 };
 const researchDocuments = [
   {
@@ -2871,6 +2943,24 @@ const researchDocuments = [
       }
     ],
     "rightsNote": "L’API della Biblioteca Nazionale Austriaca indica per le immagini digitali il riuso non commerciale. Il percorso mostra la pagina intera ridotta e un ritaglio del primo paragrafo."
+  },
+  {
+    "id": "pola-massimiliano-9974",
+    "title": "Il monumento a Massimiliano nella Pola di fine Ottocento",
+    "date": "1890–1900",
+    "plates": [
+      "studio-versi-memorie-disegni-pola-citta-porto"
+    ],
+    "sourceId": "ricerca-ac5424370ba727",
+    "topic": "Ritratti e luoghi",
+    "note": "Il monumento a Massimiliano nel parco della Marina a Pola, circa 1890–1900. Sulla stampa si legge la didascalia italiana. Fotocromia n. 9974, Library of Congress, LC-DIG-ppmsc-09550.",
+    "related": [
+      {
+        "href": "studi/versi-memorie-disegni/index.html#pola-citta-porto",
+        "label": "Una città d’infanzia, un porto ricordato"
+      }
+    ],
+    "rightsNote": "La Library of Congress indica che non sono note restrizioni alla pubblicazione."
   },
   {
     "id": "censo-1910-istruzioni",
@@ -7862,6 +7952,205 @@ const researchDocuments = [
     "origin": "Scheda catalografica integrale, PDF p. 2, campo «Soggetto/Identificazione»: persone classificate come «Finanzieri - Finanza». Il registro web conferma autore Gaetano Lazzaro, Gorizia, 1947, negativo, stazione e confine provvisorio Italia–Jugoslavia; la scheda non dà nomi individuali.",
     "link": "Apri la fonte"
   },
+  "ricerca-65b6eca77099c9": {
+    "title": "BASTIAN, Mate",
+    "url": "https://hbl.lzmk.hr/clanak/bastian-mate",
+    "by": "Dunja Detoni-Dujmić · Hrvatski biografski leksikon, Leksikografski zavod Miroslav Krleža",
+    "date": "Voce a stampa del 1983; edizione digitale",
+    "origin": "Fonte istituzionale per biografia, ruolo editoriale e attribuzione di «Nebesa» al poema «Trsat».",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-e6c1ee509ac5da": {
+    "title": "Bastian, Mate (1828–1885)",
+    "url": "https://www.slovenska-biografija.si/oseba/sbi1003770/",
+    "by": "Snježana Hozjan · Primorski slovenski biografski leksikon · Slovenska akademija znanosti in umetnosti, ZRC SAZU",
+    "date": "Edizione originaria nel 4° volume, 1992; profilo digitale 2013",
+    "origin": "Fonte biografica indipendente in sloveno.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-3c625f842ec0fc": {
+    "title": "Naša Sloga · godina XV., broj 52 · «Poučni, gospodarski i politični list»",
+    "url": "https://ino.unipu.hr/data/nasa_sloga/1884/52.pdf#page=1",
+    "by": "Uredništvo di Naša sloga · riproduzione digitale INO, Biblioteca universitaria di Pola",
+    "date": "Trieste, 25 dicembre 1884 · annata XV, n. 52 · pp. 1–2",
+    "origin": "Fonte primaria. «Nebesa» è nel supplemento; la nota a piè di pagina nomina soltanto un amico e reca la firma «Uredničtvo».",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-bb895654498c61": {
+    "title": "KNJIŽEVNO DJELO MATE BASTIANA",
+    "url": "https://hrcak.srce.hr/132660",
+    "by": "Mirjana Strčić · Fluminensia",
+    "date": "1990 · vol. 2, nn. 1–2, pp. 44–52",
+    "origin": "Studio accademico indipendente sulle poesie superstiti di Bastian.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-8f96c8a8f513d9": {
+    "title": "Digitalizirana građa - Naša sloga (Trst, Pula, 1870–1915)",
+    "url": "https://www.ino.com.hr/digitalizirana-gradja/info/nasa_sloga",
+    "by": "Istarske novine online · Sveučilišna knjižnica u Puli",
+    "date": "Scheda del progetto digitale, consultata il 2 dicembre 2026",
+    "origin": "Inquadra formato, periodicità, pubblico e collaboratori del giornale.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-084a0115cdd566": {
+    "title": "Preradović, Paula von · Istarska enciklopedija",
+    "url": "https://istra.lzmk.hr/clanak/preradovic-paula-von",
+    "by": "Boris Dobrić · Leksikografski zavod Miroslav Krleža",
+    "date": "Voce del 2005, edizione online",
+    "origin": "Ricostruisce le date della permanenza a Pola, la formazione, le prime poesie, le opere principali e la memoria autobiografica della città.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-09710315ed5f37": {
+    "title": "Brief von Paula von Preradović an Hermine Villinger, 05.11.1910–15.11.1910",
+    "url": "https://kalliope-verbund.info/DE-611-HS-600069",
+    "by": "Badische Landesbibliothek · Nachlaß Hermine Villinger · Kalliope",
+    "date": "5–15 novembre 1910 · record aggiornato il 6 maggio 2026",
+    "origin": "Il catalogo descrive due lettere in tedesco, manoscritte, da Pola a Hermine Villinger; segnatura K 1832,5. La scheda archivistica non include immagini né trascrizioni: non si attribuiscono alle lettere contenuti non verificati.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a185b35399e121": {
+    "title": "Das Lied von der Wiederkehr · Ritter, Tod und Teufel",
+    "url": "https://projekt-gutenberg.org/authors/paula-von-preradovi/books/ritter-tod-und-teufel/chapter/11/",
+    "by": "Paula von Preradović · Österreichische Verlagsanstalt",
+    "date": "Raccolta del 1946 · capitolo 11, testo digitalizzato",
+    "origin": "Testo primario della poesia sul ritorno via mare, con il porto, i cantieri, la gru, la casa paterna e la scelta di non sbarcare. La poesia non nomina direttamente Pola.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7efa5a9b765ce9": {
+    "title": "Bilder und Funktionen des Mittelmeeres bei Paula von Preradović",
+    "url": "https://hrcak.srce.hr/308748",
+    "by": "Johann Georg Lughofer · Germanistica Euromediterrae · University of Ljubljana",
+    "date": "15 luglio 2019 · vol. 1, n. 1, pp. 109–131",
+    "origin": "Studio indipendente su paesaggio marino, memoria e opere. Rinvii puntuali ai frammenti di Kindheit am Meer (Gesammelte Werke, 1967, pp. 937–941) e a Das Lied von der Wiederkehr (1938; raccolta del 1946, pp. 18–19).",
+    "link": "Apri la fonte"
+  },
+  "ricerca-33307ace5e3785": {
+    "title": "4 Ob 171/10s · Rechtssätze und Entscheidungstext",
+    "url": "https://www.ris.bka.gv.at/JustizEntscheidung.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20101215_OGH0002_0040OB00171_10S0000_000&IncludeSelf=True",
+    "by": "Oberster Gerichtshof · Rechtsinformationssystem des Bundes",
+    "date": "15 dicembre 2010",
+    "origin": "La decisione riporta le date della bozza e dell’approvazione dell’inno. Per la detenzione durante la guerra, la scheda della Österreichische Nationalbibliothek indica il 1944, mentre lo studio di Acta Histriae indica il 1945; il profilo evita di scegliere una data senza ulteriore verifica.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ac5424370ba727": {
+    "title": "Pola, Maximilian’s Monument, Istria, Austro-Hungary",
+    "url": "https://www.loc.gov/resource/ppmsc.09550/",
+    "by": "Library of Congress, Prints and Photographs Division · LC-DIG-ppmsc-09550",
+    "date": "1890–1900",
+    "origin": "Il monumento a Massimiliano nel parco della Marina a Pola, circa 1890–1900. Sulla stampa si legge la didascalia italiana. Fotocromia n. 9974, Library of Congress, LC-DIG-ppmsc-09550.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c935938ba05f9b": {
+    "title": "Pola : Maximilian Monument",
+    "url": "https://vizz.gkc-pula.hr/hr/gradja/eksponat/77/",
+    "by": "Gradska knjižnica i čitaonica Pula · Zavičajna zbirka, G-R73",
+    "date": "",
+    "origin": "La biblioteca civica conserva una cartolina dello stesso monumento. La scheda ne ricostruisce il trasferimento a Venezia nel 1919.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-13ba3b06024313": {
+    "title": "Zoran Mušič",
+    "url": "https://museums.si/sl-si/Domov/Avtorji/Avtor?id=17493",
+    "by": "Muzeji Slovenije",
+    "date": "Scheda online consultata il 2 dicembre 2026",
+    "origin": "Fonte principale per il villaggio di nascita e la cronologia degli spostamenti familiari.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b9560c9f005bed": {
+    "title": "Zoran Music",
+    "url": "https://archiviobcm.com/biografie/zoran-music/",
+    "by": "Archivio Barbarigo Cadorin Music",
+    "date": "Cronologia online consultata il 2 dicembre 2026",
+    "origin": "Identifica Bukovica (Boccavizza), presso Gorizia; riproduce passi del dialogo di Mušič con Paolo Levi, Dialogo con l’autoritratto, Electa, 1992, pp. 44–46. La formula autobiografica «nato a Gorizia» è distinta dal luogo preciso indicato nella stessa pagina.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-01752b7951f4ab": {
+    "title": "Zoran Mušič · Arte, memoria e testimonianza nelle opere di cinque artisti",
+    "url": "https://www.lombardiabeniculturali.it/blog/percorsi/arte-memoria-testimonianza-nelle-opere-di-cinque-artisti-italiani/3-5-zoran-music/",
+    "by": "Regione Lombardia · Lombardia Beni Culturali",
+    "date": "Percorso istituzionale online consultato il 2 dicembre 2026",
+    "origin": "Fonte italiana per arresto, trasferimento a Dachau il 18 novembre 1944 e ciclo del 1970.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1da0bd8e80c5c6": {
+    "title": "Zoran Mušič · Lebensgeschichtliches Zeitzeugeninterview",
+    "url": "https://hdbg.eu/zeitzeugen/detail/kz-dachau/zoran-music/183",
+    "by": "Haus der Bayerischen Geschichte",
+    "date": "Intervista biografica; la pagina riporta 13 ottobre 2000 e 13 ottobre 2001",
+    "origin": "Un’ora in tedesco e francese; la descrizione e i metadati discordano sull’anno, che qui resta irrisolto.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4457ce8970fe3e": {
+    "title": "Dachau · Zoran Music",
+    "url": "https://www.centrepompidou.fr/en/ressources/oeuvre/cx9ABg",
+    "by": "Centre Pompidou · Musée national d’art moderne",
+    "date": "Opera del 1945; scheda consultata il 2 dicembre 2026",
+    "origin": "Scheda AM 1995-336, iscrizione firmata «Music / Dachau / 1945»; il museo accredita © ADAGP, Paris e la fotografia d’archivio.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f3bf2734fa0f43": {
+    "title": "Zoran Music : Nous ne sommes pas les derniers · Dossier de presse",
+    "url": "https://www.mahj.org/sites/default/files/2025-01/DP%20Zoran%20Music_4.pdf#page=2",
+    "by": "Musée d’art et d’histoire du Judaïsme",
+    "date": "Dossier della mostra 28 gennaio–15 giugno 2025",
+    "origin": "Distingue i disegni di Dachau dal ciclo successivo e collega quest’ultimo anche a guerre e massacri degli anni Settanta.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e31cd9c728ab44": {
+    "title": "We Are Not the Last (Nous ne sommes pas les derniers) · Zoran Mušič",
+    "url": "https://www.ng-slo.si/en/permanent-collection/zoran-music/we-are-not-the-last-nous-ne-sommes-pas-les-derniers-zoran-music?workId=4019",
+    "by": "Narodna galerija Slovenije · collezione permanente",
+    "date": "Opera del 1974; scheda consultata il 2 dicembre 2026",
+    "origin": "Catalogo ZD 2014172: acrilico su tela, 46 × 33 cm, firmato e datato sul fronte e sul retro, proveniente dalla collezione Ljuban, Milada e Vanda Mušič.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-86b5077d2937d1": {
+    "title": "Paula von Preradović · Nachlassverzeichnis",
+    "url": "https://data.onb.ac.at/nlv/nlv_lex/perslex/PQ/Preradovic_Paula.htm",
+    "by": "Literaturarchiv der Österreichischen Nationalbibliothek",
+    "date": "Scheda biografica, gennaio 2010",
+    "origin": "Fonte istituzionale per date, legami familiari, attività letteraria e riconoscimento come autrice dell’inno; la pagina rimanda alla ricerca del lascito, non pubblica i manoscritti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-edf778e5221781": {
+    "title": "Cultural diversity vs. National-Socialist positions: Paula von Preradović",
+    "url": "https://zdjp.si/wp-content/uploads/2019/12/AH_27-2019-3-1.pdf#page=132",
+    "by": "Johann Georg Lughofer · Acta Histriae",
+    "date": "2019 · vol. 27, n. 3, pp. 495–512",
+    "origin": "Studio accademico che ricostruisce il rapporto della scrittrice con la Croazia e Pola e descrive la sua attività letteraria fra contesti nazionali e politici diversi.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-5360671c4b60e2": {
+    "title": "Preradović, Paula von · Enciclopedia on line",
+    "url": "https://www.treccani.it/enciclopedia/paula-von-preradovic/",
+    "by": "Istituto della Enciclopedia Italiana Treccani",
+    "date": "Voce enciclopedica online",
+    "origin": "Riferimento in italiano per la selezione delle opere poetiche e narrative e per la raccolta postuma Gesammelte Werke (1967).",
+    "link": "Apri la fonte"
+  },
+  "ricerca-8295fdcacad248": {
+    "title": "100-letnica rojstva slikarja Zorana Mušiča",
+    "url": "https://www.bsi.si/sl/gotovina/numizmatika/100-letnica-rojstva-slikarja-zorana-musica-2009",
+    "by": "Banka Slovenije",
+    "date": "2009",
+    "origin": "La Banca di Slovenia conferma la nascita a Bukovica presso Gorica, la doppia espulsione della famiglia e il ritorno in Slovenia nel 1945.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-540204369bd15c": {
+    "title": "Nismo poslednji (Nous ne sommes pas les derniers) · Zoran Mušič",
+    "url": "https://www.ng-slo.si/si/stalna-zbirka/od-1918-dalje/nismo-poslednji-nous-ne-sommes-pas-les-derniers-zoran-music?workId=4019",
+    "by": "Narodna galerija",
+    "date": "Opera del 1974; scheda consultata il 2 dicembre 2026",
+    "origin": "Acrilico su tela, 46 × 33 cm, firmato e datato «MUSIC 74», collezione Ljuban, Milada e Vanda Mušič.",
+    "link": "Apri la fonte"
+  },
   "ricerca-e4264e13c16fc3": {
     "title": "Spezialortsrepertorium für das Österreichisch-Illyrische Küstenland, S. VI",
     "url": "https://www.sistory.si/media/legacy/publikacije/1-1000/836/Spezialortsrepertorium_der_Osterreichischen_Lander_VII_1918.pdf#page=8",
@@ -8228,6 +8517,38 @@ const researchDocuments = [
     "by": "Hrvatski državni arhiv",
     "date": "",
     "origin": "Pagina ufficiale in croato: la sede del Hrvatski državni arhiv è a Zagabria, piazza Marulić 21.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1f906d303ef352": {
+    "title": "L’ANVGD Gorizia presenta “Dove si stava bene. Ricordi di esuli istriani”",
+    "url": "https://www.anvgd.it/lanvgd-gorizia-presenta-dove-si-stava-bene-ricordi-di-esuli-istriani/",
+    "by": "ANVGD",
+    "date": "11 aprile 2026",
+    "origin": "L’annuncio dell’11 aprile 2026 indica che il film di Alessandro Porro contiene un’intervista a Veniero Venier e annunciava la proiezione del 13 aprile. È stata consultata la notizia, non il film.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-20d00e7fbcd5c7": {
+    "title": "«Via, dobbiamo partire!» · La testimonianza di un esule istriano",
+    "url": "https://www.alpini-pordenone.it/sites/default/files/giornali/impaginato%20marzo%202020_0.pdf#page=49",
+    "by": "Alessandro Porro · La più bela fameja",
+    "date": "15 marzo 2020, pp. 49–50",
+    "origin": "Il figlio di Guido descrive la preparazione del libro, i disegni di suo padre e la partenza della famiglia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-78ba5a51fc6e83": {
+    "title": "Gorizia · «Dove si stava bene. Ricordi di esuli istriani»",
+    "url": "https://www.federesuli.org/wp-content/uploads/2026/05/Arena-aprile-2026.pdf#page=20",
+    "by": "L’Arena di Pola",
+    "date": "Aprile 2026, p. 20",
+    "origin": "Il notiziario riferisce della presentazione avvenuta e nomina le tre voci del documentario.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e905cca76ed5a8": {
+    "title": "Sconfinamenti – Dove si stava bene",
+    "url": "https://www.raiplaysound.it/audio/2025/02/Sconfinamenti-del-01032025-DOVE-SI-STAVA-BENE-765f2464-0f75-4e96-bac6-838ad12e8cf7.html",
+    "by": "Rai Friuli Venezia Giulia · RaiPlay Sound",
+    "date": "1º marzo 2025",
+    "origin": "Scheda della puntata radiofonica su Alessandro Porro e il suo documentario.",
     "link": "Apri la fonte"
   },
   "ricerca-57fe75af9e12ad": {
@@ -8886,6 +9207,46 @@ const researchDocuments = [
     "origin": "La voce «Novach inferiore (Novacchi di sotto)» registra anche le forme storiche dell’abitato.",
     "link": "Apri la fonte"
   },
+  "ricerca-ac59735dd2ff12": {
+    "title": "Bukovica · OpenStreetMap node 60952965",
+    "url": "https://www.openstreetmap.org/node/60952965",
+    "by": "OpenStreetMap contributors",
+    "date": "",
+    "origin": "Il nodo cartografico è classificato place=village; le coordinate pubblicate sono 45.90043° N, 13.66935° E e indicano il centro del paese.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-73d0d56e14e3df": {
+    "title": "Bukovica · public map and settlement record",
+    "url": "https://mapcarta.com/18751792",
+    "by": "Mapcarta · OpenStreetMap data",
+    "date": "",
+    "origin": "La scheda cartografica identifica Bukovica come villaggio nel comune di Renče-Vogrsko, riporta il nodo OpenStreetMap 60952965 e le coordinate usate nel punto.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-373ce6c71fc0bc": {
+    "title": "Pregledna karta Občine Renče-Vogrsko · sheet 3",
+    "url": "https://www.rence-vogrsko.si/mma/Grafi__ni_del.pdf/2026012907175718/?m=1769667477#page=3",
+    "by": "Občina Renče-Vogrsko · DTK 50, Geodetska uprava Republike Slovenije, 2025",
+    "date": "",
+    "origin": "La carta topografica comunale localizza Bukovica tra gli insediamenti del comune di Renče-Vogrsko.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f2355e62416609": {
+    "title": "Catasto Giuseppino · voce Boccavizza",
+    "url": "https://archiviodistatogorizia.cultura.gov.it/wp-content/uploads/2021/03/Catasto-Giuseppino-Schede-toponomastiche.pdf#page=9",
+    "by": "Archivio di Stato di Gorizia",
+    "date": "",
+    "origin": "La scheda registra il nome Boccavizza e le forme cartografiche «Boccavizza (Bukovica)» nelle carte del 1917 e del 1967.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2f7b751c2f99c9": {
+    "title": "Zoran Mušič · National Gallery of Slovenia",
+    "url": "https://www.ng-slo.si/en/permanent-collection/from-1918-onwards/zoran-music?authorId=520&tab=collections",
+    "by": "National Gallery of Slovenia",
+    "date": "",
+    "origin": "La scheda biografica della collezione indica Bukovica presso Gorizia come luogo di nascita di Mušič.",
+    "link": "Apri la fonte"
+  },
   "ricerca-7ecd9bd25cd91f": {
     "title": "Emigrazione italiana verso l’Austria (1870–1914): Trieste come luogo di destinazione e di accoglienza",
     "url": "https://sa-fvg.cultura.gov.it/fileadmin/materiali/DORSI_Pierpaolo__Emigrazione_italiana_verso_l_Austria_1870-1914.pdf#page=8",
@@ -9044,14 +9405,6 @@ const researchDocuments = [
     "by": "ANVGD",
     "date": "2024",
     "origin": "L’elenco dei premiati assegna a Veniero Venier la menzione d’onore speciale per «Istria, 1932–1947. Testimonianze di un esule».",
-    "link": "Apri la fonte"
-  },
-  "ricerca-1f906d303ef352": {
-    "title": "L’ANVGD Gorizia presenta “Dove si stava bene. Ricordi di esuli istriani”",
-    "url": "https://www.anvgd.it/lanvgd-gorizia-presenta-dove-si-stava-bene-ricordi-di-esuli-istriani/",
-    "by": "ANVGD",
-    "date": "11 aprile 2026",
-    "origin": "L’annuncio dell’11 aprile 2026 indica che il film di Alessandro Porro contiene un’intervista a Veniero Venier e annunciava la proiezione del 13 aprile. È stata consultata la notizia, non il film.",
     "link": "Apri la fonte"
   }
 };
@@ -11936,6 +12289,166 @@ const researchDocuments = [
       ]
     }
   },
+  "mate-bastian": {
+    "name": "Mate Bastian",
+    "placeId": "trieste",
+    "otherPlaceIds": [
+      "fiume",
+      "zagabria",
+      "gorizia"
+    ],
+    "eraId": "impero",
+    "years": "5 settembre 1828 – 25 novembre 1885",
+    "place": "Jugi, Fiume, Zagabria e Trieste",
+    "headline": "Mate Bastian, poeta e redattore a Trieste",
+    "teaser": "A Trieste insegnava religione agli scolari e scriveva in croato per i lettori dell’Istria. Per il giornale Naša sloga inventò dialoghi fra personaggi popolari. Suo fratello gemello Ivan diede un volto ad alcuni di loro.",
+    "sections": [
+      {
+        "title": "Da Jugi a Trieste",
+        "text": "Mate nacque il 5 settembre 1828 a Jugi, presso Castua. Suo fratello gemello si chiamava Ivan. Dal 1841 al 1846 Mate frequentò il ginnasio di Fiume, poi proseguì gli studi a Zagabria. A scuola ebbe per insegnante di croato il grammatico Vjekoslav Babukić.",
+        "refs": [
+          "ricerca-65b6eca77099c9",
+          "ricerca-e6c1ee509ac5da"
+        ]
+      },
+      {
+        "title": "Un sacerdote tra scuola e giornale",
+        "text": "Studiò teologia a Gorizia e a Trieste. Nel 1852 cominciò a lavorare come cappellano, anche a Umago. Dal 1856 insegnò religione a Trieste, prima nelle scuole delle Suore della Carità e poi al ginnasio italiano. Nel 1875 entrò alla scuola nautica.",
+        "refs": [
+          "ricerca-65b6eca77099c9",
+          "ricerca-e6c1ee509ac5da"
+        ]
+      },
+      {
+        "title": "Poesie in un giornale croato",
+        "text": "Nel 1870 partecipò alla fondazione di Naša sloga a Trieste su iniziativa del vescovo Juraj Dobrila. Fra le forme con cui portò il croato sulla pagina ci fu il dialogo. Scrisse conversazioni fra Marko e Grgo e fra Franina e Jurina. A Franina e Jurina diede un volto il gemello Ivan. Una voce pubblica nata dal lavoro di due fratelli raggiungeva così anche chi seguiva la conversazione attraverso i disegni.",
+        "refs": [
+          "ricerca-65b6eca77099c9",
+          "ricerca-e6c1ee509ac5da",
+          "ricerca-bb895654498c61"
+        ]
+      },
+      {
+        "title": "Il frammento «Nebesa»",
+        "text": "Nel Natale del 1884 il giornale pubblicò Nebesa. Bastian morì a Trieste il 25 novembre dell’anno successivo. Una raccolta di poesie che aveva preparato per la stampa è andata perduta. La storica della letteratura Mirjana Strčić ha potuto ricostruire parte del suo lavoro a partire dai testi sopravvissuti, fra cui quelli usciti sui periodici.",
+        "refs": [
+          "ricerca-65b6eca77099c9",
+          "ricerca-3c625f842ec0fc",
+          "ricerca-bb895654498c61"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "Il poema nel supplemento letterario",
+      "body": "La pagina 1 del n. 52, annata XV, presenta «Nebesa» come estratto da «Trsat». Il testo è collegato a Bastian dalla voce HBL; la nota del giornale non nomina l’autore e ringrazia soltanto un amico.",
+      "refs": [
+        "ricerca-3c625f842ec0fc"
+      ]
+    }
+  },
+  "paula-preradovic": {
+    "name": "Paula von Preradović",
+    "placeId": "pola",
+    "otherPlaceIds": [],
+    "eraId": "impero",
+    "years": "1887–1951",
+    "place": "Pola",
+    "headline": "La città dell’infanzia nei versi di una poetessa austriaca",
+    "teaser": "Figlia di un ufficiale di marina, Paula scrisse i primi versi a Pola. Anni dopo, in una poesia, immaginò di tornare in porto e di scorgere la casa paterna dalla nave. La scrittrice che ricordava il mare in tedesco sarebbe diventata l’autrice del testo dell’inno austriaco.",
+    "sections": [
+      {
+        "title": "La figlia di un ufficiale a Pola",
+        "text": "Paula nacque a Vienna il 12 ottobre 1887. Suo nonno Petar era stato un poeta croato, suo padre Dušan era ufficiale della Marina austro-ungarica. Fu il lavoro del padre a portare la famiglia a Pola. Paula vi frequentò la scuola elementare tedesca. Lasciò la città nel 1901 per il collegio di St. Pölten e nel 1905 tornò a vivere a Pola, allora uno dei porti della monarchia asburgica.",
+        "refs": [
+          "ricerca-86b5077d2937d1",
+          "ricerca-084a0115cdd566",
+          "ricerca-ac5424370ba727"
+        ]
+      },
+      {
+        "title": "I primi versi in traduzione croata",
+        "text": "Nel 1910 una traduzione croata dei suoi primi versi uscì a Zagabria. Nello stesso anno la giovane poetessa scrisse in tedesco da Pola a Hermine Villinger. Le due lettere si conservano a Karlsruhe, fra le carte della destinataria. Nel 1913 Paula lasciò Pola per Monaco, dove si formò come infermiera della Croce Rossa. Durante la prima guerra mondiale lavorò in un ospedale militare a Vienna.",
+        "refs": [
+          "ricerca-084a0115cdd566",
+          "ricerca-edf778e5221781",
+          "ricerca-09710315ed5f37"
+        ]
+      },
+      {
+        "title": "La memoria del mare e l’inno austriaco",
+        "text": "In Das Lied von der Wiederkehr una nave entra nel porto. La voce che parla vede la casa paterna e resta a bordo. La poesia uscì nel 1946, quando la città in cui Paula era cresciuta aveva già attraversato due guerre mondiali. Nel dicembre dello stesso anno la scrittrice inviò al ministero austriaco una proposta per le parole del nuovo inno. Il Consiglio dei ministri le approvò, con alcune modifiche, il 25 febbraio 1947. Paula morì a Vienna nel 1951. I frammenti autobiografici di Kindheit am Meer uscirono dopo la sua morte.",
+        "refs": [
+          "ricerca-86b5077d2937d1",
+          "ricerca-7efa5a9b765ce9",
+          "ricerca-edf778e5221781",
+          "ricerca-5360671c4b60e2",
+          "ricerca-33307ace5e3785",
+          "ricerca-a185b35399e121"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "Una biografia fra Pola, Vienna e il mare",
+      "body": "Il profilo distingue le fonti archivistiche e giudiziarie dalle ricostruzioni biografiche. Il catalogo Kalliope prova l’esistenza di due lettere spedite da Pola nel 1910, ma non ne rende disponibile il contenuto. Per il ritorno al porto, la poesia originale è affiancata a uno studio che la collega alla memoria di Pola.",
+      "refs": [
+        "ricerca-09710315ed5f37"
+      ]
+    },
+    "plateId": "studio-versi-memorie-disegni-pola-citta-porto",
+    "shareImage": {
+      "src": "assets/pola-monumento-massimiliano.webp",
+      "alt": "Una figura alata sopra una colonna ornata di prue di nave e ancore. Ai lati si vedono alberi e aiuole."
+    }
+  },
+  "zoran-music": {
+    "name": "Zoran Mušič",
+    "placeId": "bukovica",
+    "otherPlaceIds": [
+      "trieste"
+    ],
+    "eraId": "occupazioni",
+    "years": "1909–2005",
+    "place": "Boccavizza, Venezia e Dachau",
+    "headline": "I disegni di Dachau e il ritorno alla pittura",
+    "teaser": "Due guerre segnarono la vita del pittore sloveno nato a Boccavizza. Da bambino dovette lasciare il Goriziano con la famiglia. Nel 1944 fu deportato da Venezia a Dachau. Disegnò ciò che vedeva e, un quarto di secolo più tardi, tornò su quei corpi con i mezzi della pittura.",
+    "sections": [
+      {
+        "title": "Una famiglia di insegnanti sul fronte dell’Isonzo",
+        "text": "La scheda di Muzeji Slovenije colloca la nascita di Mušič il 12 febbraio 1909 a Bukovica, presso Gorica, e ricostruisce la famiglia degli insegnanti Anton e Marija. Nel 1915 il padre fu mobilitato in Galizia; Zoran, la madre e il fratello minore furono sfollati ad Arnače. Dopo il ritorno del 1918, la famiglia fu espulsa dal Litorale sloveno verso la Carinzia nel 1919 e, nel 1920, riparò nel Regno dei Serbi, Croati e Sloveni. Zoran proseguì gli studi a Maribor. Il racconto di questi trasferimenti deriva dal repertorio biografico museale, non da una singola testimonianza contemporanea.",
+        "refs": [
+          "ricerca-13ba3b06024313",
+          "ricerca-8295fdcacad248"
+        ]
+      },
+      {
+        "title": "Quattro corpi su un foglio",
+        "text": "Nel 1944 viveva a Venezia. La Gestapo lo arrestò in ottobre. Passò per il carcere di Trieste e il 18 novembre fu deportato a Dachau. Poco prima della liberazione cominciò a disegnare i corpi dei prigionieri. Continuò anche nei giorni successivi. Nel 1995 donò al museo nazionale d’arte moderna di Parigi il foglio che oggi porta il numero AM 1995-336. Vi si riconoscono quattro corpi tracciati a matita seppia.",
+        "refs": [
+          "ricerca-01752b7951f4ab",
+          "ricerca-4457ce8970fe3e"
+        ]
+      },
+      {
+        "title": "Un quadro a distanza di ventinove anni",
+        "text": "Nel 1970, tra Venezia e Parigi, riprese quei soggetti nel ciclo Nous ne sommes pas les derniers. La Narodna galerija conserva una tela firmata «MUSIC 74». Il pittore aveva cominciato il ciclo mentre nuove guerre rimettevano in discussione la speranza che il campo fosse stato l’ultimo episodio di violenza di massa. Morì a Venezia nel 2005.",
+        "refs": [
+          "ricerca-540204369bd15c",
+          "ricerca-f3bf2734fa0f43",
+          "ricerca-13ba3b06024313"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "Dachau · disegno firmato e datato 1945",
+      "body": "Il Centre Pompidou registra il foglio come AM 1995-336, matita seppia su carta, titolo principale Dachau e titolo dato Quatre corps. L’iscrizione in basso a sinistra è «Music / Dachau / 1945». La scheda non fornisce un giorno preciso di esecuzione.",
+      "refs": [
+        "ricerca-4457ce8970fe3e"
+      ]
+    }
+  },
   "francesco-tromba": {
     "name": "Francesco Tromba",
     "placeId": "rovigno",
@@ -12744,6 +13257,18 @@ const researchDocuments = [
       "url": "https://rightsstatements.org/vocab/NoC-NC/1.0/"
     }
   },
+  "studio-versi-memorie-disegni-pola-citta-porto": {
+    "src": "assets/pola-monumento-massimiliano.webp",
+    "width": 1262,
+    "height": 1700,
+    "url": "https://www.loc.gov/resource/ppmsc.09550/",
+    "title": "Il monumento a Massimiliano nella Pola di fine Ottocento",
+    "alt": "Una figura alata sopra una colonna ornata di prue di nave e ancore. Ai lati si vedono alberi e aiuole.",
+    "caption": "Il monumento a Massimiliano nel parco della Marina a Pola, circa 1890–1900. Sulla stampa si legge la didascalia italiana. Fotocromia n. 9974, Library of Congress, LC-DIG-ppmsc-09550. La Library of Congress indica che non sono note restrizioni alla pubblicazione.",
+    "credit": "Library of Congress, Prints and Photographs Division · LC-DIG-ppmsc-09550",
+    "sourceId": "ricerca-ac5424370ba727",
+    "nativeZoom": true
+  },
   "studio-censimento-1910-istruzioni": {
     "src": "assets/censimento-1910-istruzioni.webp",
     "width": 1621,
@@ -13251,6 +13776,26 @@ const researchDocuments = [
         "Franja Bojc Bidovec"
       ]
     ]
+  },
+  "bukovica": {
+    "region": "Bassa valle del Vipacco · Goriziano",
+    "years": "1909–1920 · Le origini e gli spostamenti di Zoran Mušič",
+    "intro": "Boccavizza è un paese della bassa valle del Vipacco, nel comune sloveno di Renče-Vogrsko. Vi nacque Zoran Mušič il 12 febbraio 1909. Il punto sulla carta indica il centro dell’abitato.",
+    "text": "La carta comunale permette di situare il paese rispetto a Gorizia. Per la posizione del segnaposto si è usato il centro di Boccavizza indicato in OpenStreetMap, a 45,90043° N e 13,66935° E.",
+    "name": "Boccavizza",
+    "refs": [
+      "ricerca-ac59735dd2ff12",
+      "ricerca-73d0d56e14e3df",
+      "ricerca-373ce6c71fc0bc",
+      "ricerca-f2355e62416609",
+      "ricerca-2f7b751c2f99c9"
+    ],
+    "links": [
+      [
+        "vite/zoran-music",
+        "Zoran Mušič"
+      ]
+    ]
   }
 })) {
     place.refs = place.refs.map(ref=>aliases.get(ref) || ref);
@@ -13384,6 +13929,23 @@ const researchDocuments = [
   {
     "before": "mandic-giornale",
     "beforeWhen": null,
+    "sortDate": "1884-12-25",
+    "row": [
+      "25 dicembre 1884",
+      "I versi di Mate Bastian nel giornale di Trieste",
+      "Naša sloga pubblica Nebesa. Una nota della redazione spiega come il frammento è arrivato in tipografia.",
+      "impero",
+      "ricerca-3c625f842ec0fc",
+      {
+        "href": "studi/versi-memorie-disegni/index.html#mate-bastian-nebesa",
+        "title": "Chi portò i versi di Bastian al giornale?"
+      },
+      "versi-memorie-disegni-mate-bastian-nebesa"
+    ]
+  },
+  {
+    "before": "mandic-giornale",
+    "beforeWhen": null,
     "sortDate": "1888-10-18",
     "row": [
       "18 ottobre 1888",
@@ -13464,6 +14026,23 @@ const researchDocuments = [
         "title": "Il 25 novembre e il volo più lungo"
       },
       "gorizia-in-volo-novemberski-poleti"
+    ]
+  },
+  {
+    "before": "isonzoFront",
+    "beforeWhen": null,
+    "sortDate": "1910-11-05",
+    "row": [
+      "5–15 novembre 1910",
+      "Due lettere da Pola a Hermine Villinger",
+      "Nel fondo della scrittrice tedesca si conservano due lettere in tedesco di Paula von Preradović, allora ventitreenne.",
+      "impero",
+      "ricerca-09710315ed5f37",
+      {
+        "href": "studi/versi-memorie-disegni/index.html#pola-citta-porto",
+        "title": "Una città d’infanzia, un porto ricordato"
+      },
+      "versi-memorie-disegni-pola-citta-porto"
     ]
   },
   {
@@ -13736,6 +14315,23 @@ const researchDocuments = [
         "title": "Il ritorno, il 45 giri e la memoria pubblica di Pola"
       },
       "pola-in-un-disco-disco-e-memoria-pubblica"
+    ]
+  },
+  {
+    "before": "osimo",
+    "beforeWhen": null,
+    "sortDate": "1974",
+    "row": [
+      "1974",
+      "Mušič dipinge una tela del ciclo Nous ne sommes pas les derniers",
+      "A ventinove anni dai disegni di Dachau, l’artista firma e data la tela oggi conservata a Lubiana.",
+      "frontiera",
+      "ricerca-e31cd9c728ab44",
+      {
+        "href": "studi/versi-memorie-disegni/index.html#zoran-music",
+        "title": "Zoran Mušič, il foglio di Dachau e la tela del 1974"
+      },
+      "versi-memorie-disegni-zoran-music"
     ]
   },
   {

@@ -67,6 +67,36 @@ const POLA_MAP_COPY = {
   en: ['Stories from Pula', 'Silvio Zulle took his schoolbooks with him.'],
   sl: ['Zgodbe iz Pulja', 'Silvio Zulle je s seboj vzel šolske knjige.']
 };
+const STORY_PLACE_SEARCH_COPY = {
+  it: {
+    label: 'Cerca un luogo sulla carta',
+    clear: 'Cancella',
+    found: 'Luoghi trovati',
+    noResults: 'Nessun luogo trovato. Prova un altro nome.',
+    names: { gorizia: /Gorizia/i, parenzo: /Parenzo/i, cerkno: /Circhina/i }
+  },
+  en: {
+    label: 'Find a place on the map',
+    clear: 'Clear',
+    found: 'Places found',
+    noResults: 'No places found. Try another name.',
+    names: { gorizia: /Gorizia|Gorica/i, parenzo: /Parenzo|Poreč/i, cerkno: /Circhina|Cerkno/i }
+  },
+  sl: {
+    label: 'Poiščite kraj na zemljevidu',
+    clear: 'Počisti',
+    found: 'Najdeni kraji',
+    noResults: 'Ni zadetkov. Poskusite z drugim imenom.',
+    names: { gorizia: /Gorica|Gorizia/i, parenzo: /Poreč|Parenzo/i, cerkno: /Cerkno/i }
+  }
+};
+const STORY_PLACE_SEARCH_CASES = [
+  { scale: 'istria-quarnaro', query: 'Görz', place: 'gorizia' },
+  { scale: 'golfo', query: 'Porec', place: 'parenzo' },
+  { scale: 'adriatico', query: 'Circhina', place: 'cerkno' },
+  { scale: 'golfo', query: 'Gorz', place: 'gorizia' }
+];
+const STORY_PLACE_SEARCH_WIDTHS = [375, 1440];
 const VENIER_METADATA = {
   it: { place: 'Grado', cohort: /^Classe 1932/, date: /^11 aprile 2026$/ },
   en: { place: 'Grado / Gradež', cohort: /^Born in 1932/, date: /^11 April 2026$/ },
@@ -378,6 +408,190 @@ async function checkResponsive(browser, lang) {
     }
     assert.deepEqual(network.external, [], `${lang} responsive pass made external requests: ${network.external.join(', ')}`);
     return `${WIDTHS.join('/')}px; no horizontal overflow`;
+  } finally {
+    await page.close();
+    await context.close();
+  }
+}
+
+async function waitForStoryPlaceIndex(page, lang, scale) {
+  const copy = STORY_PLACE_SEARCH_COPY[lang];
+  await page.locator('#story-place-find').waitFor({ state: 'visible', timeout: 20000 });
+  await page.waitForFunction(({ expectedScale, label }) => {
+    const nav = document.querySelector('.story-place-index');
+    const input = document.querySelector('#story-place-find');
+    const clear = document.querySelector('#story-place-clear');
+    const toggle = document.querySelector('#story-place-toggle');
+    const list = document.querySelector('#story-place-list');
+    const status = document.querySelector('#story-place-status');
+    const currentScale = document.querySelector('#story-scale-control [aria-current="page"]');
+    const searchLabel = document.querySelector('label[for="story-place-find"]');
+    return nav?.dataset.scale === expectedScale
+      && input?.tagName === 'INPUT'
+      && input?.getAttribute('aria-controls') === 'story-place-list'
+      && clear?.tagName === 'BUTTON'
+      && clear?.getAttribute('type') === 'button'
+      && toggle?.tagName === 'BUTTON'
+      && toggle?.getAttribute('type') === 'button'
+      && toggle?.getAttribute('aria-controls') === 'story-place-list'
+      && toggle?.hasAttribute('aria-expanded')
+      && list?.tagName === 'UL'
+      && status?.getAttribute('role') === 'status'
+      && status?.getAttribute('aria-live') === 'polite'
+      && status?.getAttribute('aria-atomic') === 'true'
+      && currentScale?.getAttribute('data-story-scale') === expectedScale
+      && searchLabel?.textContent.trim() === label
+      && list.querySelectorAll('a[id^="story-place-link-"]').length > 0;
+  }, { expectedScale: scale, label: copy.label }, { timeout: 20000 });
+}
+
+async function checkStoryPlaceSearch(browser, lang) {
+  const context = await browser.newContext({ viewport: { width: STORY_PLACE_SEARCH_WIDTHS[0], height: 900 }, locale: lang, serviceWorkers: 'block' });
+  const network = makeNetworkPolicy(context);
+  const page = await context.newPage();
+  instrument(page);
+  const copy = STORY_PLACE_SEARCH_COPY[lang];
+  try {
+    for (const width of STORY_PLACE_SEARCH_WIDTHS) {
+      await page.setViewportSize({ width, height: 900 });
+      await open(page, ROUTES[lang].home);
+      await mainReady(page, true);
+      await waitForStoryPlaceIndex(page, lang, 'adriatico');
+
+      const input = page.locator('#story-place-find');
+      const clear = page.locator('#story-place-clear');
+      const toggle = page.locator('#story-place-toggle');
+      const list = page.locator('#story-place-list');
+      const status = page.locator('#story-place-status');
+      assert.equal(await clear.isVisible(), false, lang + ' map clear button must start hidden');
+      assert.equal(await clear.evaluate(button => button.hidden), true, lang + ' empty map clear button must carry the hidden state');
+      assert.equal(await toggle.getAttribute('aria-expanded'), 'false', lang + ' map place list must start closed');
+      assert.equal(await status.innerText(), '', lang + ' map place status must start empty');
+
+      if (width <= 760) {
+        assert.equal(await toggle.isVisible(), true, lang + ' map place toggle must show at ' + width + 'px');
+        assert.equal(await list.isVisible(), false, lang + ' closed map place list must be hidden at ' + width + 'px');
+        await toggle.click();
+        await page.waitForFunction(() => document.querySelector('#story-place-toggle')?.getAttribute('aria-expanded') === 'true');
+        await list.waitFor({ state: 'visible', timeout: 10000 });
+        const firstLink = page.locator('#story-place-list a[id^="story-place-link-"]').first();
+        await firstLink.waitFor({ state: 'visible', timeout: 10000 });
+        assert.ok((await firstLink.innerText()).trim().length > 0, lang + ' expanded place list must show a usable place link');
+        await toggle.click();
+        await page.waitForFunction(() => document.querySelector('#story-place-toggle')?.getAttribute('aria-expanded') === 'false');
+        await list.waitFor({ state: 'hidden', timeout: 10000 });
+      } else {
+        assert.equal(await toggle.isVisible(), false, lang + ' map place toggle must be hidden at ' + width + 'px');
+        assert.equal(await list.isVisible(), true, lang + ' map place list must remain available at ' + width + 'px');
+      }
+
+      for (const search of STORY_PLACE_SEARCH_CASES) {
+        const scaleLink = page.locator('#story-scale-' + search.scale);
+        await scaleLink.waitFor({ state: 'visible', timeout: 10000 });
+        await scaleLink.click();
+        await waitForStoryPlaceIndex(page, lang, search.scale);
+        assert.equal(await page.locator('#story-scale-control [aria-current="page"]').getAttribute('data-story-scale'), search.scale,
+          lang + ' map scale control did not retain the selected ' + search.scale + ' view');
+        await assertNoHorizontalOverflow(page, lang + ' story map search', width);
+
+        // The scale control rebuilds the index DOM; locate the live input again before each fill.
+        await page.locator('#story-place-find').fill(search.query);
+        const foundStatus = copy.found + ' · 1';
+        await page.waitForFunction(({ query, place, expectedStatus }) => {
+          const currentInput = document.querySelector('#story-place-find');
+          const currentStatus = document.querySelector('#story-place-status');
+          const result = document.getElementById('story-place-link-' + place);
+          return currentInput?.value === query
+            && currentStatus?.textContent.trim() === expectedStatus
+            && result
+            && result.closest('li')?.hidden === false;
+        }, { query: search.query, place: search.place, expectedStatus: foundStatus }, { timeout: 10000 });
+        assert.equal(await page.locator('#story-place-clear').isVisible(), true, lang + ' clear button must show for ' + search.query);
+        assert.equal(await page.locator('#story-place-clear').evaluate(button => button.hidden), false, lang + ' active search clear button must not be hidden');
+        assert.equal((await page.locator('#story-place-clear').innerText()).trim(), copy.clear, lang + ' clear button is not localized');
+        assert.equal(await page.locator('#story-place-toggle').isVisible(), false, lang + ' place toggle must hide while a search is active');
+        assert.equal(await page.locator('#story-place-toggle').evaluate(button => button.hidden), true, lang + ' active search toggle must carry the hidden state');
+        assert.equal(await page.locator('#story-place-list').isVisible(), true, lang + ' search result list must be visible');
+        assert.equal(await page.locator('#story-place-list').evaluate(placeList => placeList.hidden), false, lang + ' matching place list must not be hidden');
+        const visibleItems = await page.locator('#story-place-list > li').evaluateAll(items => items.filter(item => !item.hidden).length);
+        assert.equal(visibleItems, 1, lang + ' ' + search.query + ' must return exactly one visible place');
+
+        const result = page.locator('#story-place-link-' + search.place);
+        assert.equal(await result.count(), 1, lang + ' ' + search.query + ' result link must be unique');
+        await result.waitFor({ state: 'visible', timeout: 10000 });
+        assert.match((await result.innerText()).trim(), copy.names[search.place], lang + ' ' + search.query + ' result label is not localized');
+        const resultHref = await result.getAttribute('href');
+        assert.ok(resultHref?.endsWith('/' + search.place), lang + ' ' + search.query + ' result has an unexpected place link: ' + resultHref);
+        await assertNoHorizontalOverflow(page, lang + ' story map search results', width);
+
+        if (search.place === 'cerkno') {
+          const resultFragment = new URL(resultHref, baseURL).hash;
+          const useEnter = lang === 'it' && width === STORY_PLACE_SEARCH_WIDTHS[0];
+          if (useEnter) await page.locator('#story-place-find').press('Enter');
+          else await result.click();
+          await assertFragmentRoute(page, ROUTES[lang].home, resultFragment, lang + ' Circhina search result');
+          if (useEnter) {
+            const heading = page.locator('#selection-title');
+            await heading.waitFor({ state: 'visible', timeout: 10000 });
+            assert.equal(await heading.evaluate(element => document.activeElement === element), true, lang + ' Enter must focus the single-result place heading');
+          }
+          const selection = page.locator('.story-selection[data-place="cerkno"]');
+          await selection.waitFor({ state: 'visible', timeout: 10000 });
+          const franjaLink = selection.locator('a[href="#vite/franja-bojc-bidovec"]');
+          await franjaLink.waitFor({ state: 'visible', timeout: 10000 });
+          assert.match((await franjaLink.innerText()).trim(), /Franja|Bojc/i, lang + ' Cerkno story link must identify Franja');
+          if (useEnter) {
+            await franjaLink.click();
+            await assertFragmentRoute(page, ROUTES[lang].home, '#vite/franja-bojc-bidovec', lang + ' search → Franja story');
+            assert.match(await mainReady(page), /Franja|Bojc/i, lang + ' activated map story does not show Franja');
+            await open(page, ROUTES[lang].home);
+            await mainReady(page, true);
+            await waitForStoryPlaceIndex(page, lang, 'adriatico');
+          }
+        }
+      }
+
+      await page.locator('#story-place-find').fill('Atlantis');
+      await page.waitForFunction(expectedText => document.querySelector('#story-place-status')?.textContent.trim() === expectedText,
+        copy.noResults, { timeout: 10000 });
+      assert.equal(await page.locator('#story-place-clear').isVisible(), true, lang + ' no-result search must offer Clear');
+      assert.equal(await page.locator('#story-place-clear').evaluate(button => button.hidden), false, lang + ' no-result clear button must not be hidden');
+      assert.equal((await page.locator('#story-place-clear').innerText()).trim(), copy.clear, lang + ' no-result clear button is not localized');
+      assert.equal(await page.locator('#story-place-toggle').isVisible(), false, lang + ' place toggle must hide during a no-result search');
+      assert.equal(await page.locator('#story-place-toggle').evaluate(button => button.hidden), true, lang + ' no-result search toggle must carry the hidden state');
+      assert.equal(await page.locator('#story-place-list').isVisible(), false, lang + ' no-result list must be hidden');
+      assert.equal(await page.locator('#story-place-list').evaluate(placeList => placeList.hidden), true, lang + ' no-result list must carry the hidden state');
+      assert.equal(await page.locator('#story-place-list > li').evaluateAll(items => items.filter(item => !item.hidden).length), 0,
+        lang + ' no-result search left visible place links');
+      await assertNoHorizontalOverflow(page, lang + ' story map no-result search', width);
+
+      await page.locator('#story-place-clear').click();
+      await page.waitForFunction(() => {
+        const currentInput = document.querySelector('#story-place-find');
+        const currentClear = document.querySelector('#story-place-clear');
+        const currentStatus = document.querySelector('#story-place-status');
+        return currentInput?.value === '' && currentClear?.hidden === true && currentStatus?.textContent.trim() === '';
+      }, null, { timeout: 10000 });
+      assert.equal(await input.evaluate(element => document.activeElement === element), true, lang + ' clearing the map search must restore input focus');
+      assert.equal(await toggle.isVisible(), width <= 760, lang + ' empty search toggle has the wrong visibility at ' + width + 'px');
+      assert.equal(await toggle.getAttribute('aria-expanded'), 'false', lang + ' cleared search must return to the closed state');
+      assert.equal(await list.isVisible(), width > 760, lang + ' cleared list has the wrong visibility at ' + width + 'px');
+
+      if (width === STORY_PLACE_SEARCH_WIDTHS[0]) {
+        await page.setViewportSize({ width: 760, height: 900 });
+        assert.equal(await toggle.isVisible(), true, lang + ' map place toggle must show at the 760px breakpoint');
+        assert.equal(await toggle.getAttribute('aria-expanded'), 'false', lang + ' map place list must remain closed at 760px');
+        assert.equal(await list.isVisible(), false, lang + ' closed map place list must be hidden at 760px');
+        await assertNoHorizontalOverflow(page, lang + ' story map search at breakpoint', 760);
+        await page.setViewportSize({ width: 761, height: 900 });
+        assert.equal(await toggle.isVisible(), false, lang + ' map place toggle must hide above 760px');
+        assert.equal(await list.isVisible(), true, lang + ' desktop map place list must show above 760px');
+        await assertNoHorizontalOverflow(page, lang + ' story map search above breakpoint', 761);
+      }
+    }
+
+    assert.deepEqual(network.external, [], lang + ' map place search made external requests: ' + network.external.join(', '));
+    return 'Görz/Gorz, Porec and Circhina from all map scales; localized results and no-result clear/focus; mobile, 760/761px boundary and desktop; Cerkno → Franja';
   } finally {
     await page.close();
     await context.close();
@@ -774,6 +988,7 @@ async function main() {
       await check(`Home → children study → Pola reading ${lang.toUpperCase()} with JavaScript`, () => checkJourney(browser, lang, true));
       await check(`Home → children study → Pola reading ${lang.toUpperCase()} without JavaScript`, () => checkJourney(browser, lang, false));
       await check(`Responsive routes ${lang.toUpperCase()}`, () => checkResponsive(browser, lang));
+      await check(`Story map name search ${lang.toUpperCase()} · responsive, aliases, clear and Franja`, () => checkStoryPlaceSearch(browser, lang));
       await check(`Newspaper chapter ${lang.toUpperCase()} · index, language and responsive layout`, () => checkNewspapersChapter(browser, lang));
       await check(`Cerkno → Franja → hospital ${lang.toUpperCase()} · player and responsive layout`, () => checkFranjaJourney(browser, lang));
 

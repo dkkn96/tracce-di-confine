@@ -2,7 +2,7 @@
 
 // The home map and atlas use the same centers and EPSG:3857 projection.
 const storyPlaceScales = {
-  monfalcone:"golfo", capodistria:"golfo", isola:"golfo", gonars:"golfo", grado:"golfo", tomaj:"golfo", pirano:"golfo",
+  monfalcone:"golfo", capodistria:"golfo", isola:"golfo", gonars:"golfo", grado:"golfo", tomaj:"golfo", pirano:"golfo", bukovica:"golfo",
   "santa-croce-trieste":"golfo", "aurisina-nabrezina":"golfo", basovizza:"golfo",
   istria:"istria-quarnaro", pedena:"istria-quarnaro", lipa:"istria-quarnaro",
   parenzo:"istria-quarnaro", beram:"istria-quarnaro", rovigno:"istria-quarnaro",
@@ -116,25 +116,71 @@ function settleStoryMapLeaders() {
   }
 }
 
-function storyPlaceIndex(scale) {
-  const ids = scale === "golfo" ? storyGulfMap.spots.map(spot=>spot.id) :
-    scale === "istria-quarnaro" ? storyRegionalMap.spots.map(spot=>spot.id) : Object.keys(storyPlaces);
-  const list = ids.map(id=>{
-    const count = peopleWith("placeId",id).length;
+function paintStoryPlaceIndex(scale) {
+  const nav = main.querySelector(".story-place-index");
+  if (nav.dataset.scale === scale) return;
+  const previousQuery = nav.querySelector("input")?.value || "";
+  nav.dataset.scale = scale;
+  const regionalSpots = scale === "golfo" ? storyGulfMap.spots : scale === "istria-quarnaro" ? storyRegionalMap.spots : satelliteMap.spots;
+  const localIds = new Set(regionalSpots.map(spot => spot.id));
+  const rows = [...new Set([...localIds,...Object.keys(storyPlaces)])].map(id => {
     const place = storyPlaces[id];
-    const mapSpot = scale === "golfo" ? storyGulfMap.spots.find(spot=>spot.id===id) : storyRegionalMap.spots.find(spot=>spot.id===id);
-    const label = place?.label || mapSpot?.label || id;
-    const itemScale = scale === "adriatico" ? (place?.scale || scale) : scale;
+    const label = place.label;
+    const itemScale = localIds.has(id) && scale !== "adriatico" ? scale : place.scale || "adriatico";
     const route = itemScale === "golfo" ? "#vite/golfo/" : itemScale === "istria-quarnaro" ? "#vite/istria-quarnaro/" : "#vite/luogo/";
     const scaleName = itemScale === "golfo" ? "Golfo di Trieste" : itemScale === "istria-quarnaro" ? "Istria e Quarnaro" : "Adriatico";
     const hint = scale !== itemScale ? ` <span class="place-scale-hint">${scaleName}</span>` : "";
+    const count = peopleWith("placeId",id).length;
     const content = count ? `${count} ${count === 1 ? "storia" : "storie"}` :
       (placeStudyGuides[id]?.length ? "Percorsi e fonti" : "Scheda del luogo");
-    return `<li><a id="story-place-link-${id}" href="${route}${id}">
-      <span><span>${escapeText(label)}</span>${hint}</span><small>${content}</small></a></li>`;
-  }).join("");
+    const names = [label,places[id]?.name,...Object.values(place.mapLabels || {}),...(researchPlaceNames[id] || []),...(personPlaceSearchAliases[id] || [])].filter(Boolean);
+    const aliases = names.flatMap(name => name.split(/\s*\/\s*/u)).flatMap(name => window.atlasEdition?.searchForms(name) || [name]);
+    return {id, words:placeSearchWords(aliases.join(" ")), html:`<li><a id="story-place-link-${id}" href="${route}${id}">
+      <span><span>${escapeText(label)}</span>${hint}</span><small>${content}</small></a></li>`};
+  });
   const title = scale === "golfo" ? "Luoghi del golfo" : scale === "istria-quarnaro" ? "Luoghi dell’Istria e del Quarnaro" : "Tutti i luoghi con storie";
-  return `<nav class="story-place-index" aria-label="Luoghi con storie"><h3>${title}</h3><ul>${list}</ul></nav>`;
+  nav.innerHTML = `<h3><label for="story-place-find">Cerca un luogo sulla carta</label></h3>
+    <div class="map-place-input"><input id="story-place-find" type="text" enterkeyhint="search" autocomplete="off" placeholder="Nome storico o in un’altra lingua" aria-controls="story-place-list">
+    <button id="story-place-clear" type="button" hidden>Cancella</button></div>
+    <p id="story-place-status" role="status" aria-live="polite" aria-atomic="true"></p>
+    <button id="story-place-toggle" type="button" aria-controls="story-place-list" aria-expanded="false"><span>${title}</span> <small>(${localIds.size})</small></button>
+    <ul id="story-place-list">${rows.map(row=>row.html).join("")}</ul>`;
+  const input = nav.querySelector("input");
+  const clear = nav.querySelector("#story-place-clear");
+  const toggle = nav.querySelector("#story-place-toggle");
+  const status = nav.querySelector("[role=status]");
+  const list = nav.querySelector("ul");
+  function filter() {
+    const active = Boolean(input.value.trim());
+    const words = placeSearchWords(input.value);
+    let matches = 0;
+    rows.forEach((row,i) => {
+      const visible = active ? words.length > 0 && words.every(word => row.words.some(name => name.startsWith(word))) : localIds.has(row.id);
+      list.children[i].hidden = !visible;
+      if (visible) matches++;
+    });
+    clear.hidden = !input.value;
+    toggle.hidden = active;
+    list.hidden = !matches;
+    status.textContent = !active ? "" : matches ? `Luoghi trovati · ${matches}` : "Nessun luogo trovato. Prova un altro nome.";
+  }
+  input.value = previousQuery;
+  input.addEventListener("input",filter);
+  input.addEventListener("keydown",event => {
+    if (event.key !== "Enter" || event.isComposing || !input.value.trim()) return;
+    const hits = list.querySelectorAll("li:not([hidden]) a");
+    if (!hits.length) return;
+    event.preventDefault();
+    if (hits.length === 1) hits[0].click();
+    else hits[0].focus();
+  });
+  clear.addEventListener("click",() => {input.value = ""; filter(); input.focus();});
+  toggle.addEventListener("click",() => toggle.setAttribute("aria-expanded",String(toggle.getAttribute("aria-expanded") !== "true")));
+  filter();
+}
+
+function placeSearchWords(value) {
+  return foldStoryText(value).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
 }
 
 function setStoryScale(scale) {
@@ -171,7 +217,7 @@ function paintStoryPlace(id, scale = "adriatico") {
     labelToggle.setAttribute("aria-pressed",String(showAllStoryMapLabels));
   }
   settleStoryMapLeaders();
-  main.querySelector(".story-place-index").outerHTML = storyPlaceIndex(scale);
+  paintStoryPlaceIndex(scale);
   const credit = scale === "golfo" ? "Veduta satellitare del Golfo di Trieste · Sentinel-2 2025 · nord in alto. " :
     scale === "istria-quarnaro" ? "Veduta satellitare dell’Istria e del Quarnaro · Sentinel-2 2025 · nord in alto. " :
     "Veduta satellitare dalla pianura friulana a Spalato · Sentinel-2 2025 · nord in alto. ";
@@ -219,7 +265,7 @@ function foldStoryText(value) {
 }
 
 const personPlaceSearchAliases = {
-  trieste:["Triest","Trst"],gorizia:["Gorica"],monfalcone:["Tržič"],capodistria:["Koper"],isola:["Izola"],
+  trieste:["Triest","Trst"],gorizia:["Gorica","Görz"],monfalcone:["Tržič"],capodistria:["Koper"],isola:["Izola"],
   fiume:["Rijeka"],parenzo:["Poreč"],pola:["Pula"],pisino:["Pazin"],beram:["Vermo"],arbe:["Rab","Kampor"],
   split:["Spalato"],zara:["Zadar"],pedena:["Pićan"],rovigno:["Rovinj"],pirano:["Piran"],albona:["Labin"],buie:["Buje"]
 };

@@ -10,6 +10,16 @@
       ]
     },
     {
+      "it": "Boccavizza",
+      "sl": "Bukovica",
+      "en": "Bukovica / Boccavizza",
+      "forms": [
+        "Boccavizza",
+        "Bukovica (Renče-Vogrsko)",
+        "Boccavizza (Renče-Vogrsko)"
+      ]
+    },
+    {
       "it": "Nova Gorica",
       "sl": "Nova Gorica",
       "en": "Nova Gorica",
@@ -886,7 +896,8 @@
     "Sežana · Leto Srečka Kosovela",
     "Comune di Grado",
     "Laguna di Grado",
-    "Grado Lagoon"
+    "Grado Lagoon",
+    "»Boccavizza«"
   ],
   "phrases": {
     "it": {
@@ -907,7 +918,11 @@
       "a Križ,": "a Santa Croce,",
       "a Križ vicino a Trieste": "a Santa Croce vicino a Trieste",
       "Hvar / Lesina": "Lesina",
-      "Lesina / Hvar": "Lesina"
+      "Lesina / Hvar": "Lesina",
+      "Boccavizza / Bukovica": "Boccavizza",
+      "Bukovica / Boccavizza": "Boccavizza",
+      "Bukovica (Boccavizza)": "Boccavizza",
+      "Boccavizza (Bukovica)": "Boccavizza"
     },
     "sl": {
       "Nova Gorizia": "Nova Gorica",
@@ -947,7 +962,11 @@
       "Lesina (Hvar)": "Hvar",
       "Hvar (Lesina)": "Hvar",
       "Hvar / Lesina": "Hvar",
-      "Lesina / Hvar": "Hvar"
+      "Lesina / Hvar": "Hvar",
+      "Boccavizza / Bukovica": "Bukovica",
+      "Bukovica / Boccavizza": "Bukovica",
+      "Bukovica (Boccavizza)": "Bukovica",
+      "Boccavizza (Bukovica)": "Bukovica"
     },
     "en": {
       "Nuova Gorizia": "Nova Gorica",
@@ -959,7 +978,11 @@
       "Lesina (Hvar)": "Hvar / Lesina",
       "Hvar (Lesina)": "Hvar / Lesina",
       "Hvar / Lesina": "Hvar / Lesina",
-      "Lesina / Hvar": "Hvar / Lesina"
+      "Lesina / Hvar": "Hvar / Lesina",
+      "Boccavizza / Bukovica": "Bukovica / Boccavizza",
+      "Bukovica / Boccavizza": "Bukovica / Boccavizza",
+      "Bukovica (Boccavizza)": "Bukovica / Boccavizza",
+      "Boccavizza (Bukovica)": "Bukovica / Boccavizza"
     }
   }
 }

@@ -17,11 +17,12 @@ GROUPS = {
     "Lavoro e città": ("buccari-nuvole-e-terremoti", "scienza-sul-confine", "atelier-wulz", "trieste-e-le-maree", "gorizia-in-volo", "pescatori-del-carso", "tabacco-adriatico", "saline-di-pirano", "corso-9", "savrinke", "servola", "ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
     "Scuola e lingue": ("pola-in-un-disco", "tomizza-e-materada", "carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
     "Guerra e persecuzioni": ("ospedale-franja", "rom-sinti-confine", "fiume-1813", "persecuzioni", "el-shatt"),
-    "Leggere le fonti": ("una-piazza-due-stati", "censimento-1910", "confronti", "trattati", "archivi", "nomi", "lessico"),
+    "Leggere le fonti": ("una-piazza-due-stati", "versi-memorie-disegni", "censimento-1910", "confronti", "trattati", "archivi", "nomi", "lessico"),
 }
 ORDER = [slug for group in GROUPS.values() for slug in group]
 FEATURED = ("tabacco-adriatico", "saline-di-pirano", "censimento-1910", "grado-profughi")
 HOME = {
+    "versi-memorie-disegni": ("1884–1974", "Trieste, Pola e Boccavizza", "assets/pola-monumento-massimiliano-anteprima.webp"),
     "bambini-esuli-di-pola": ("1945–1958", "Lasciare Pola da bambini", "assets/pola-porto-benedetti.jpg"),
     "una-piazza-due-stati": ("1906–2026", "Gorizia e Nova Gorica", "assets/gorizia-stazione.jpg"),
     "ospedale-franja": ("1918–1969", "Circhina", "assets/franja-pasice-2007-480.webp"),
@@ -77,6 +78,7 @@ PLACE_LABELS.update({"tomaj":"Tomadio / Tomaj", "grado":"Grado / Gradež",
                      "materada":"Matterada / Materada"})
 PLACE_LABELS.update({"buccari":"Buccari / Bakar", "volosca":"Volosca / Volosko", "zagabria":"Zagabria / Zagreb"})
 PLACE_LABELS["cerkno"] = "Circhina / Cerkno"
+PLACE_LABELS["bukovica"] = "Boccavizza"
 LANGS = {"it":"Italiano","sl":"Slovenščina","hr":"Hrvatski","de":"Deutsch","en":"English","la":"Latina","fur":"Furlan","vec":"Vèneto","hu":"Magyar","ruo":"Vlaški / Žejanski","ar":"العربية"}
 PUBLISHERS = {"gazzettaufficiale.it":"Gazzetta Ufficiale", "treaties.un.org":"United Nations Treaty Collection", "digitallibrary.un.org":"United Nations Digital Library", "doi.org":"Benedetto Zaccaria · Cold War History"}
 DATES = {"gazzettaufficiale.it/eli/gu/1920":"1920", "gazzettaufficiale.it/eli/gu/1947":"1947", "080000028028c6f9":"1947", "080000028014704f":"1954", "record/593473":"1954", "08000002800cda20":"1975–1977", "10.1080/14682745":"2019–2020"}
@@ -569,7 +571,7 @@ def shelf(data, prefix, person_names):
         opening = book.get("openingPages", {}).get("pages", [])
         img = cover.get("thumb") or cover.get("src") or (opening[0]["preview"] if opening else None)
         if not img:
-            img = next((c["facsimile"]["src"] for c in book.get("chapters",[]) if "facsimile" in c), None)
+            img = next((c["facsimile"].get("thumb") or c["facsimile"]["src"] for c in book.get("chapters",[]) if "facsimile" in c), None)
         if not img and slug not in {"savrinke","radio-capodistria","persecuzioni","alessandria","scuole","san-giovanni","ferrovia"}:
             img = fallback
         picture = f'<img loading="lazy" src="{prefix}{escape(img,quote=True)}" alt="" width="320" height="180">' if img else ""

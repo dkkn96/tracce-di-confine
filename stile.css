@@ -570,6 +570,13 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
 .people-map-figure .satellite-credit{margin:.5rem 0 0;font-size:.73rem;line-height:1.4;overflow-wrap:anywhere}
 .story-place-index{border-top:1px solid var(--line);margin-top:.8rem;padding-top:.7rem}
 .story-place-index h3{margin:0 0 .38rem;font:500 1.32rem/1.2 var(--serif)}
+.map-place-input{display:flex;align-items:stretch;gap:.45rem;margin-bottom:.5rem}
+.map-place-input input{flex:1;min-width:0;min-height:44px;padding:.5rem .7rem;border:1px solid #87978b;border-radius:var(--radius);background:var(--sheet);color:var(--ink);font:400 1rem/1.3 var(--sans)}
+.map-place-input button,#story-place-toggle{min-height:44px;color:var(--green);font:600 .9rem/1.35 var(--sans);cursor:pointer}
+.map-place-input button{padding:.35rem .7rem;border:1px solid var(--green);border-radius:var(--radius);background:transparent}
+#story-place-status{margin:0;color:var(--green);font-size:.875rem}
+#story-place-status:not(:empty){margin:.4rem 0 .55rem}
+#story-place-toggle{display:none}
 .story-place-index ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:0 .8rem;list-style:none;padding:0;margin:0}
 .story-place-index li{border-top:1px solid #d5d9d0}
 .story-place-index li a{display:flex;justify-content:space-between;align-items:center;gap:.35rem;min-height:44px;padding:.35rem 0;color:var(--ink);text-decoration:none}
@@ -664,6 +671,11 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
   #people-list .icon{grid-column:2;grid-row:1/3}
 }
 @media(max-width:760px){
+  #story-place-toggle{display:flex;align-items:center;gap:.4rem;width:100%;padding:.4rem 0;text-align:start;border-block:1px solid var(--line);background:transparent}
+  #story-place-toggle small{font:inherit;font-weight:400}
+  #story-place-toggle::after{content:"";width:.55rem;height:.55rem;margin-inline:.4rem;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-.1rem) rotate(45deg)}
+  #story-place-toggle[aria-expanded=true]::after{transform:translateY(.1rem) rotate(225deg)}
+  #story-place-toggle[aria-expanded=false]:not([hidden])~ul:not(:focus-within){display:none}
   .people-opening,.people-spread,.person-layout{grid-template-columns:minmax(0,1fr)}
   .people-opening{padding-top:1.4rem;gap:.65rem}
   .people-opening h1{font-size:clamp(2.65rem,8vw,4.25rem);max-width:13ch}

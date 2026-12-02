@@ -1,0 +1,1397 @@
+{
+  "id": "versi-memorie-disegni",
+  "publishedOn": "2026-12-02",
+  "title": {
+    "it": "Una pagina di giornale, due lettere, un disegno",
+    "en": "A newspaper page, two letters and a drawing",
+    "sl": "Časopisna stran, dve pismi in risba"
+  },
+  "intro": {
+    "it": "A Trieste nel 1884 uscì una poesia senza il nome dell’autore. Da Pola nel 1910 Paula von Preradović scrisse due lettere in tedesco. Nel 1945 Zoran Mušič scrisse «Dachau» su un foglio dove aveva disegnato quattro corpi. Per seguire queste tre vite servono indizi diversi. Si può cominciare dalla nota di una redazione croata, dall’indirizzo di una corrispondente o da una firma in basso a sinistra.",
+    "en": "In 1884 a poem appeared in Trieste (Trst) without its author’s name. In 1910 Paula von Preradović wrote two letters in German from Pula (Pola). In 1945 Zoran Mušič inscribed the name of Dachau on a drawing. Each life leaves different clues. Start with a note from a Croatian newspaper’s editors, the name of a correspondent or a signature in the lower left corner of a sheet.",
+    "sl": "V Trstu je leta 1884 izšla pesem brez avtorjevega imena. Leta 1910 je Paula von Preradović iz Pulja napisala dve pismi v nemščini. Leta 1945 je Zoran Mušič na risbo zapisal ime taborišča Dachau. Za vsako od teh treh življenjskih zgodb so se ohranile drugačne sledi. Začnemo lahko s pripisom uredništva hrvaškega časopisa, z imenom naslovnice ali s podpisom v spodnjem levem kotu lista."
+  },
+  "image": {
+    "src": "assets/pola-monumento-massimiliano.webp",
+    "thumb": "assets/pola-monumento-massimiliano-anteprima.webp",
+    "preview": {
+      "src": "assets/pola-monumento-massimiliano-anteprima.webp",
+      "width": 416
+    },
+    "width": 1262,
+    "height": 1700,
+    "portrait": true,
+    "alt": {
+      "it": "Una figura alata sopra una colonna ornata di prue di nave e ancore. Ai lati si vedono alberi e aiuole.",
+      "en": "A winged figure stands on a column decorated with ships’ prows and anchors, with trees and flower beds on either side.",
+      "sl": "Krilata figura stoji na stebru, okrašenem z ladijskimi premci in sidri. Ob straneh so drevesa in gredice."
+    },
+    "readInChapter": "pola-citta-porto",
+    "credit": {
+      "it": "Pola, il monumento a Massimiliano, circa 1890–1900. Library of Congress.",
+      "en": "Pula (Pola), Maximilian’s monument, about 1890–1900. Library of Congress.",
+      "sl": "Pulj, Maksimilijanov spomenik, okoli 1890–1900. Kongresna knjižnica ZDA."
+    },
+    "url": "https://www.loc.gov/resource/ppmsc.09550/"
+  },
+  "chapters": [
+    {
+      "id": "mate-bastian-nebesa",
+      "placeId": "trieste",
+      "years": "1884",
+      "people": [
+        "mate-bastian"
+      ],
+      "title": {
+        "it": "Chi portò i versi di Bastian al giornale?",
+        "en": "Who brought Bastian’s verse to the newspaper?",
+        "sl": "Kdo je Bastianove verze prinesel v uredništvo?"
+      },
+      "paragraphs": [
+        {
+          "it": "Aprendo il numero di Natale del 1884 di Naša sloga, giornale croato di Trieste, si trovano le istruzioni per abbonarsi, l’indirizzo della redazione e, nello spazio letterario in basso, una poesia. Il foglio circolava tra i lettori dell’Istria e del Quarnero. Fra chi lo preparava c’era Mate Bastian, sacerdote e insegnante nelle scuole di Trieste.",
+          "en": "Open the Christmas 1884 issue of Naša sloga, a Croatian-language paper printed in Trieste (Trst). Alongside subscription instructions and the address of the newspaper office is a poem in the literary section at the foot of the page. The paper reached readers in Istria and the Kvarner Gulf. One of its editors was Mate Bastian, a priest who taught in the city’s schools.",
+          "sl": "V božični številki tržaškega časopisa Naša sloga iz leta 1884 so navodila za naročnike in naslov uredništva, v podlistku na dnu strani pa pesem. Časopis je v hrvaščini nagovarjal bralce v Istri in Kvarnerju. Med njegovimi uredniki je bil Mate Bastian, duhovnik in učitelj na tržaških šolah."
+        },
+        {
+          "it": "Il testo si intitola Nebesa, «I cieli». Un angelo invita un vecchio ad alzare gli occhi verso le stelle. I versi proseguono sulla seconda pagina. Il sottotitolo li presenta come un frammento di Trsat. Per trovare il nome dell’autore occorre aprire il dizionario biografico croato, che identifica Nebesa come parte del poema religioso rimasto incompiuto alla morte di Bastian.",
+          "en": "The poem is called Nebesa, or ‘The Heavens’. An angel invites an old man to look up at the stars. The verses continue on the second page. The subtitle identifies them as a passage from Trsat. The author’s name comes from a second source. The Croatian Biographical Lexicon identifies Nebesa as part of the religious epic left unfinished at Bastian’s death.",
+          "sl": "Pesem nosi naslov Nebesa. Angel vabi starca, naj se ozre k zvezdam. Verzi se nadaljujejo na drugi strani. Podnaslov jih označuje kot odlomek iz Trsata. Ime avtorja izvemo iz Hrvaškega biografskega leksikona, ki Nebesa uvršča v verski ep, ob Bastianovi smrti še nedokončan."
+        },
+        {
+          "it": "Resta una domanda che il foglio permette di risolvere solo a metà. In una nota firmata «Uredničtvo», la redazione ringrazia un amico che le ha affidato il frammento. Si vede così un passaggio spesso invisibile fra manoscritto e stampa. Del tramite conosciamo il gesto, mentre il suo nome resta sconosciuto.",
+          "en": "A footnote explains how the manuscript reached the press. The editors sign collectively as ‘Uredničtvo’ and thank a friend who gave them the passage to print. That small note reveals a step in the poem’s journey from private hands into print. The friend’s name is still unknown.",
+          "sl": "Opomba pod črto razkriva, kako je rokopis prišel v tisk. Uredništvo se s skupnim podpisom »Uredničtvo« zahvaljuje prijatelju, ki mu je izročil odlomek za objavo. Tako lahko sledimo poti besedila iz zasebnih rok do časopisa. Ime tega posrednika ostaja neznano."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://hbl.lzmk.hr/clanak/bastian-mate",
+          "https://www.slovenska-biografija.si/oseba/sbi1003770/",
+          "https://www.ino.com.hr/digitalizirana-gradja/info/nasa_sloga",
+          "https://ino.unipu.hr/data/nasa_sloga/1884/52.pdf#page=1"
+        ],
+        [
+          "https://ino.unipu.hr/data/nasa_sloga/1884/52.pdf#page=1",
+          "https://hbl.lzmk.hr/clanak/bastian-mate"
+        ],
+        [
+          "https://ino.unipu.hr/data/nasa_sloga/1884/52.pdf#page=1"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "bastian-hbl",
+          "url": "https://hbl.lzmk.hr/clanak/bastian-mate",
+          "title": "BASTIAN, Mate",
+          "by": {
+            "it": "Dunja Detoni-Dujmić · Hrvatski biografski leksikon, Leksikografski zavod Miroslav Krleža",
+            "en": "Dunja Detoni-Dujmić · Croatian Biographical Lexicon, Miroslav Krleža Institute of Lexicography",
+            "sl": "Dunja Detoni-Dujmić · Hrvaški biografski leksikon, Leksikografski zavod Miroslava Krleže"
+          },
+          "date": {
+            "it": "Voce a stampa del 1983; edizione digitale",
+            "en": "Print entry from 1983; digital edition",
+            "sl": "Tiskana geselska objava iz leta 1983; digitalna izdaja"
+          },
+          "detail": {
+            "it": "La voce indica il ruolo editoriale di Bastian e identifica i frammenti di «Trsat» pubblicati nel 1884 su Naša sloga con il titolo «Nebesa».",
+            "en": "The entry describes Bastian’s editorial role and identifies the fragments of “Trsat” published in Naša sloga in 1884 under the title “Nebesa”.",
+            "sl": "Geslo opiše Bastianovo uredniško delo in odlomke iz »Trsata«, objavljene v Naši slozi leta 1884 pod naslovom »Nebesa«."
+          }
+        },
+        {
+          "id": "bastian-slovenska-biografija",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi1003770/",
+          "title": "Bastian, Mate (1828–1885)",
+          "by": {
+            "it": "Snježana Hozjan · Primorski slovenski biografski leksikon · Slovenska akademija znanosti in umetnosti, ZRC SAZU",
+            "en": "Snježana Hozjan · Primorski Slovenski Biografski Leksikon · Slovenian Academy of Sciences and Arts, ZRC SAZU",
+            "sl": "Snježana Hozjan · Primorski slovenski biografski leksikon · Slovenska akademija znanosti in umetnosti, ZRC SAZU"
+          },
+          "date": {
+            "it": "Edizione originaria nel 4° volume, 1992; profilo digitale 2013",
+            "en": "Original entry in volume 4, 1992; digital profile 2013",
+            "sl": "Izvirna objava v 4. knjigi leta 1992; digitalno geslo 2013"
+          },
+          "detail": {
+            "it": "Fonte biografica indipendente in sloveno, basata sulla voce del Primorski slovenski biografski leksikon.",
+            "en": "An independent Slovene biographical source based on the Primorski Slovenski Biografski Leksikon entry.",
+            "sl": "Neodvisen slovenski biografski vir, ki temelji na geslu Primorskega slovenskega biografskega leksikona."
+          }
+        },
+        {
+          "id": "nasa-sloga-1884-52",
+          "url": "https://ino.unipu.hr/data/nasa_sloga/1884/52.pdf#page=1",
+          "title": "Naša Sloga · godina XV., broj 52 · «Poučni, gospodarski i politični list»",
+          "by": {
+            "it": "Uredništvo di Naša sloga · riproduzione digitale INO, Biblioteca universitaria di Pola",
+            "en": "Naša sloga editorial office · INO digital reproduction, University Library of Pula",
+            "sl": "Uredništvo Naše sloge · digitalna reprodukcija INO, Univerzitetna knjižnica v Pulju"
+          },
+          "date": {
+            "it": "Trieste, 25 dicembre 1884 · annata XV, n. 52 · pp. 1–2",
+            "en": "Trieste/Trst, 25 December 1884 · year XV, no. 52 · pp. 1–2",
+            "sl": "Trst, 25. december 1884 · letnik XV, št. 52 · str. 1–2"
+          },
+          "detail": {
+            "it": "Fonte primaria: il podlistak «Nebesa» è indicato come estratto da «Trsat». La nota a piè di pagina nomina soltanto un amico e reca la firma collettiva «Uredničtvo».",
+            "en": "Primary source: the literary supplement “Nebesa” is identified as an excerpt from “Trsat”. Its footnote names only a friend and is signed “Uredničtvo” (the editorial office).",
+            "sl": "Primarni vir: literarna priloga »Nebesa« je označena kot odlomek iz »Trsata«. Opomba omenja le prijatelja in je podpisana z »Uredničtvo« (uredništvo)."
+          }
+        },
+        {
+          "id": "strcic-literary-work",
+          "url": "https://hrcak.srce.hr/132660",
+          "title": "KNJIŽEVNO DJELO MATE BASTIANA",
+          "by": {
+            "it": "Mirjana Strčić · Fluminensia",
+            "en": "Mirjana Strčić · Fluminensia",
+            "sl": "Mirjana Strčić · Fluminensia"
+          },
+          "date": {
+            "it": "1990 · vol. 2, nn. 1–2, pp. 44–52",
+            "en": "1990 · vol. 2, nos. 1–2, pp. 44–52",
+            "sl": "1990 · let. 2, št. 1–2, str. 44–52"
+          },
+          "detail": {
+            "it": "Studio accademico indipendente che ricostruisce e interpreta le poesie superstiti di Bastian e la sua posizione nella letteratura croata in Istria.",
+            "en": "Independent scholarly study that reconstructs and interprets Bastian’s surviving poems and his place in Croatian literature in Istria.",
+            "sl": "Neodvisna znanstvena študija, ki obravnava ohranjene Bastianove pesmi in njegov položaj v hrvaški književnosti v Istri."
+          }
+        },
+        {
+          "id": "nasa-sloga-context",
+          "url": "https://www.ino.com.hr/digitalizirana-gradja/info/nasa_sloga",
+          "title": "Digitalizirana građa - Naša sloga (Trst, Pula, 1870–1915)",
+          "by": {
+            "it": "Istarske novine online · Sveučilišna knjižnica u Puli",
+            "en": "Istrian Newspapers Online · University Library of Pula",
+            "sl": "Istrske spletne novice · Univerzitetna knjižnica v Pulju"
+          },
+          "date": {
+            "it": "Scheda del progetto digitale, consultata il 2 dicembre 2026",
+            "en": "Digital collection description, consulted 2 December 2026",
+            "sl": "Opis digitalne zbirke, pregledan 2. decembra 2026"
+          },
+          "detail": {
+            "it": "Inquadra formato, periodicità, pubblico e collaboratori del giornale.",
+            "en": "Describes the newspaper’s format, frequency, readership and contributors.",
+            "sl": "Opisuje obliko, pogostost izhajanja, bralce in sodelavce časopisa."
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "originalLang": "hr",
+          "value": "ustupio nam je za tisak ovaj ulomak",
+          "label": {
+            "it": "Sette parole della redazione",
+            "en": "Seven words from the editors",
+            "sl": "Sedem besed uredništva"
+          },
+          "translation": {
+            "it": "ci ha affidato questo brano per la stampa",
+            "en": "he gave us this passage to print",
+            "sl": "izročil nam je ta odlomek za tisk"
+          }
+        }
+      ],
+      "evidenceNote": {
+        "it": "Dalla nota in fondo alla prima pagina di Naša sloga, 25 dicembre 1884. Traduzione dell’atlante.",
+        "en": "From the footnote on page one of Naša sloga, 25 December 1884. Translation by the atlas editors.",
+        "sl": "Iz opombe na prvi strani časopisa Naša sloga, 25. decembra 1884. Prevod uredništva atlasa."
+      },
+      "originals": [
+        {
+          "url": "https://ino.unipu.hr/data/nasa_sloga/1884/52.pdf#page=1",
+          "label": {
+            "it": "Leggi il numero del 25 dicembre 1884",
+            "en": "Read the issue of 25 December 1884",
+            "sl": "Preberite številko z dne 25. decembra 1884"
+          },
+          "note": {
+            "it": "La poesia comincia in basso a pagina 1 e prosegue a pagina 2. Scansione della Biblioteca universitaria di Pola.",
+            "en": "The poem starts at the foot of page 1 and continues on page 2. Scan from Pula University Library.",
+            "sl": "Pesem se začne na dnu prve strani in nadaljuje na drugi. Sken hrani Univerzitetna knjižnica v Pulju."
+          }
+        }
+      ],
+      "timeline": {
+        "before": "mandic-giornale",
+        "sortDate": "1884-12-25",
+        "era": "impero",
+        "sourceUrl": "https://ino.unipu.hr/data/nasa_sloga/1884/52.pdf#page=1",
+        "when": {
+          "it": "25 dicembre 1884",
+          "en": "25 December 1884",
+          "sl": "25. december 1884"
+        },
+        "title": {
+          "it": "I versi di Mate Bastian nel giornale di Trieste",
+          "en": "Mate Bastian’s verse in a Trieste newspaper",
+          "sl": "Verzi Mateja Bastiana v tržaškem časopisu"
+        },
+        "description": {
+          "it": "Naša sloga pubblica Nebesa. Una nota della redazione spiega come il frammento è arrivato in tipografia.",
+          "en": "Naša sloga prints Nebesa. An editorial note explains how the passage reached the press.",
+          "sl": "Naša sloga objavi pesnitev Nebesa. Uredništvo v pripisu pojasni, kako je odlomek prišel v tisk."
+        }
+      }
+    },
+    {
+      "id": "pola-citta-porto",
+      "years": "1889–1947",
+      "placeId": "pola",
+      "people": [
+        "paula-preradovic"
+      ],
+      "title": {
+        "it": "Una città d’infanzia, un porto ricordato",
+        "en": "A childhood city, a remembered harbour",
+        "sl": "Mesto otroštva, pristanišče v spominu"
+      },
+      "paragraphs": [
+        {
+          "it": "Nata a Vienna nel 1887, Paula visse a Pola in due periodi: dal 1889 al 1901 e, dopo l’internato a St. Pölten, dal 1905 al 1913. Il padre Dušan prestava servizio come ufficiale della Marina austro-ungarica. A Pola scrisse i primi versi; il volume Iz pjesama Paule pl. Preradović uscì a Zagabria nel 1910 in traduzione croata. Il catalogo Kalliope descrive anche due lettere autografe inviate da Pola alla poetessa Hermine Villinger fra il 5 e il 15 novembre 1910. La scheda documenta mittente, destinataria, luogo e date, ma non trascrive il contenuto delle lettere.",
+          "en": "Born in Vienna in 1887, Paula lived in Pola in two periods: from 1889 to 1901 and, after boarding school in St. Pölten, from 1905 to 1913. Her father Dušan served there as an Austro-Hungarian naval officer. She wrote her first poems in Pola; Iz pjesama Paule pl. Preradović was published in Zagreb in 1910 in Croatian translation. The Kalliope catalogue also describes two handwritten letters she sent from Pola to the poet Hermine Villinger between 5 and 15 November 1910. The record documents sender, recipient, place and dates, but does not transcribe the letters.",
+          "sl": "Paula se je rodila na Dunaju leta 1887, v Pulju pa je živela v dveh obdobjih: od 1889 do 1901 ter po internatu v Sankt Pöltenu od 1905 do 1913. Njen oče Dušan je tam služil kot častnik avstro-ogrske mornarice. V Pulju je napisala prve pesmi; zbirka Iz pjesama Paule pl. Preradović je leta 1910 izšla v Zagrebu v hrvaškem prevodu. Katalog Kalliope opisuje tudi dve rokopisni pismi, ki ju je med 5. in 15. novembrom 1910 iz Pulja poslala pesnici Hermine Villinger. Zapis potrjuje pošiljateljico, naslovnico, kraj in datuma, vsebine pisem pa ne prepisuje."
+        },
+        {
+          "it": "Una stampa a colori venduta all’epoca mostra quale immagine di Pola poteva circolare fuori città. Al centro del parco della Marina si alza il monumento a Massimiliano. Anche da lontano lo si riconosce dalle prue di nave che sporgono dalla colonna. La Library of Congress data la fotocromia fra il 1890 e il 1900, negli anni in cui Paula viveva a Pola. La biblioteca civica conserva una seconda veduta e ricorda che il monumento fu portato a Venezia nel 1919.",
+          "en": "A colour print made for sale shows how Pula (Pola) could reach people who had never visited it. At the centre of the naval park stands the monument to Maximilian, recognisable by the ships’ prows projecting from the column. The Library of Congress dates the photochrom to about 1890–1900, during Paula’s childhood in the city. The city library holds a second view and records that the monument was taken to Venice in 1919.",
+          "sl": "Barvni odtis, namenjen prodaji, kaže, kakšno podobo Pulja so lahko spoznali ljudje, ki mesta niso nikoli obiskali. Sredi mornariškega parka stoji Maksimilijanov spomenik. Prepoznamo ga po ladijskih premcih, ki štrlijo iz stebra. Kongresna knjižnica ZDA datira fotokrom približno med letoma 1890 in 1900, ko je Paula živela v Pulju. Mestna knjižnica hrani še drugo upodobitev in navaja, da so spomenik leta 1919 odpeljali v Benetke."
+        },
+        {
+          "it": "Nel 1946 la raccolta Ritter, Tod und Teufel pubblicò Das Lied von der Wiederkehr, composto nel 1938 secondo lo studio di Johann Georg Lughofer. La voce poetica entra in porto su una nave, passa davanti a cantieri e gru, riconosce la casa paterna e non trova volti familiari; resta a bordo. Il componimento non nomina Pola, ma Lughofer lo legge come il mancato ritorno alla città dell’infanzia. Nei frammenti autobiografici di Kindheit am Meer, pubblicati dopo la morte dell’autrice, la memoria è più esplicita: conchiglie, baie, odore di sale e onde sono parte del paesaggio che, secondo il suo stesso racconto, formò la sua vocazione poetica.",
+          "en": "The collection Ritter, Tod und Teufel published Das Lied von der Wiederkehr in 1946; Johann Georg Lughofer dates the poem to 1938. Its speaker enters a harbour by ship, passes shipyards and a crane, recognizes her father’s house, finds no familiar faces and stays aboard. The poem does not name Pula, but Lughofer reads it as a failed return to the city of her childhood. In the autobiographical fragments Kindheit am Meer, published after her death, the memory is more direct: shells, coves, salt air and waves form the landscape that, in her own account, shaped her poetic gift.",
+          "sl": "Zbirka Ritter, Tod und Teufel je leta 1946 objavila pesem Das Lied von der Wiederkehr; Johann Georg Lughofer jo datira v leto 1938. Lirski glas z ladjo vpluje v pristanišče, gre mimo ladjedelnic in žerjava, prepozna očetovo hišo, ne pozna pa nobenega obraza; zato ostane na krovu. Pesem Pulja ne imenuje, vendar jo Lughofer bere kot neuspešno vrnitev v mesto otroštva. V avtobiografskih fragmentih Kindheit am Meer, objavljenih po njeni smrti, je spomin neposrednejši: školjke, zalivi, vonj po soli in valovi sestavljajo pokrajino, ki je po njenem lastnem pričevanju oblikovala njen pesniški dar."
+        },
+        {
+          "it": "Anche la storia del testo dell’inno è documentabile. La sentenza dell’Oberster Gerichtshof austriaco 4 Ob 171/10s ricostruisce i passaggi: il 22 ottobre 1946 il Consiglio dei ministri scelse la melodia del Bundeslied e giudicò non ancora adeguati i testi ricevuti; in seguito furono invitati poeti noti. Paula inviò la propria versione al ministero con lettera del 17 dicembre 1946. Il 25 febbraio 1947 il Consiglio approvò il suo testo dopo alcune piccole modifiche. La sentenza riproduce sia la bozza inviata sia la versione approvata; non attribuisce ogni modifica a una persona specifica.",
+          "en": "The history of the anthem text is also documented. Austria’s Supreme Court judgment 4 Ob 171/10s reconstructs the steps: on 22 October 1946 the cabinet selected the melody of the Bundeslied and found the submitted lyrics unsuitable; it then invited established poets to write to that melody. Paula sent her version to the ministry in a letter dated 17 December 1946. On 25 February 1947 the cabinet approved her text after a few small changes. The judgment reproduces both her submission and the approved version, but does not assign every change to a particular person.",
+          "sl": "Dokumentirati je mogoče tudi nastanek besedila himne. Sodba avstrijskega vrhovnega sodišča 4 Ob 171/10s rekonstruira zaporedje: 22. oktobra 1946 je vlada izbrala melodijo pesmi Bundeslied in sklenila, da prispela besedila še niso ustrezna; nato je povabila priznane pesnike, naj napišejo besedilo za to melodijo. Paula je ministrstvu svojo različico poslala v pismu z dne 17. decembra 1946. Vlada je 25. februarja 1947 njeno besedilo potrdila po nekaj manjših spremembah. Sodba navaja tako poslani osnutek kot potrjeno različico, ne pripisuje pa vseh sprememb določeni osebi."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://istra.lzmk.hr/clanak/preradovic-paula-von",
+          "https://kalliope-verbund.info/DE-611-HS-600069"
+        ],
+        [
+          "https://www.loc.gov/resource/ppmsc.09550/",
+          "https://vizz.gkc-pula.hr/hr/gradja/eksponat/77/",
+          "https://istra.lzmk.hr/clanak/preradovic-paula-von"
+        ],
+        [
+          "https://projekt-gutenberg.org/authors/paula-von-preradovi/books/ritter-tod-und-teufel/chapter/11/",
+          "https://hrcak.srce.hr/308748"
+        ],
+        [
+          "https://www.ris.bka.gv.at/JustizEntscheidung.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20101215_OGH0002_0040OB00171_10S0000_000&IncludeSelf=True"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Preradović, Paula von · Istarska enciklopedija",
+          "url": "https://istra.lzmk.hr/clanak/preradovic-paula-von",
+          "by": "Boris Dobrić · Leksikografski zavod Miroslav Krleža",
+          "date": {
+            "it": "Voce del 2005, edizione online",
+            "en": "2005 entry, online edition",
+            "sl": "Geslo iz leta 2005, spletna izdaja"
+          },
+          "detail": {
+            "it": "Voce enciclopedica di riferimento per i periodi vissuti a Pola, il servizio navale del padre, i primi versi, i titoli delle opere e i frammenti autobiografici. È una ricostruzione biografica, non una fonte contemporanea.",
+            "en": "Reference entry for her periods in Pola, her father’s naval service, first poems, works and autobiographical fragments. It is a biographical account, not a contemporary record.",
+            "sl": "Enciklopedični vir za obdobji življenja v Pulju, službo njenega očeta v mornarici, prve pesmi, naslove del in avtobiografske fragmente. Gre za biografski pregled, ne za sočasni zapis."
+          }
+        },
+        {
+          "title": "Brief von Paula von Preradović an Hermine Villinger, 05.11.1910–15.11.1910",
+          "url": "https://kalliope-verbund.info/DE-611-HS-600069",
+          "by": "Badische Landesbibliothek · Nachlaß Hermine Villinger · Kalliope",
+          "date": {
+            "it": "5–15 novembre 1910 · record aggiornato il 6 maggio 2026",
+            "en": "5–15 November 1910 · record updated 6 May 2026",
+            "sl": "5.–15. november 1910 · zapis posodobljen 6. maja 2026"
+          },
+          "detail": {
+            "it": "Il catalogo descrive due lettere in tedesco, manoscritte, da Pola a Hermine Villinger; segnatura K 1832,5. La scheda archivistica non include immagini né trascrizioni: non si attribuiscono alle lettere contenuti non verificati.",
+            "en": "The catalogue describes two handwritten letters in German from Pola to Hermine Villinger, shelf mark K 1832,5. The archival record includes no images or transcriptions, so no unverified content is attributed to the letters.",
+            "sl": "Katalog opisuje dve rokopisni pismi v nemščini iz Pulja Hermine Villinger; signatura K 1832,5. Arhivski zapis ne vsebuje podob ali prepisov, zato pismoma ne pripisujemo nepreverjene vsebine."
+          }
+        },
+        {
+          "title": "Das Lied von der Wiederkehr · Ritter, Tod und Teufel",
+          "url": "https://projekt-gutenberg.org/authors/paula-von-preradovi/books/ritter-tod-und-teufel/chapter/11/",
+          "by": "Paula von Preradović · Österreichische Verlagsanstalt",
+          "date": {
+            "it": "Raccolta del 1946 · capitolo 11, testo digitalizzato",
+            "en": "1946 collection · chapter 11, digital text",
+            "sl": "Zbirka iz leta 1946 · 11. poglavje, digitalno besedilo"
+          },
+          "detail": {
+            "it": "Testo primario della poesia sul ritorno via mare, con il porto, i cantieri, la gru, la casa paterna e la scelta di non sbarcare. La poesia non nomina direttamente Pola.",
+            "en": "Primary text of the poem about returning by sea, with its harbour, shipyards, crane, father’s house and decision not to go ashore. The poem does not name Pula directly.",
+            "sl": "Primarno besedilo pesmi o vrnitvi po morju, pristanišču, ladjedelnicah, žerjavu, očetovi hiši in odločitvi, da ne gre na kopno. Pesem Pulja ne imenuje neposredno."
+          }
+        },
+        {
+          "title": "Bilder und Funktionen des Mittelmeeres bei Paula von Preradović",
+          "url": "https://hrcak.srce.hr/308748",
+          "by": "Johann Georg Lughofer · Germanistica Euromediterrae · University of Ljubljana",
+          "date": {
+            "it": "15 luglio 2019 · vol. 1, n. 1, pp. 109–131",
+            "en": "15 July 2019 · vol. 1, no. 1, pp. 109–131",
+            "sl": "15. julij 2019 · letn. 1, št. 1, str. 109–131"
+          },
+          "detail": {
+            "it": "Studio scientifico indipendente. Alle pp. 116–117 collega il paesaggio marino alla memoria autobiografica; a p. 125 data Das Lied von der Wiederkehr al 1938 e interpreta il mancato sbarco come impossibilità del ritorno. Rinvii ai frammenti di Kindheit am Meer, Gesammelte Werke, 1967, pp. 937–941.",
+            "en": "Independent scholarly article. Pages 116–117 connect the sea landscape with autobiographical memory; page 125 dates Das Lied von der Wiederkehr to 1938 and reads the refusal to go ashore as an impossible return. It cites the Kindheit am Meer fragments in Gesammelte Werke (1967), pp. 937–941.",
+            "sl": "Neodvisna znanstvena razprava. Strani 116–117 povezujejo morsko pokrajino z avtobiografskim spominom; stran 125 pesem Das Lied von der Wiederkehr datira v leto 1938 in zavrnitev izkrcanja razlaga kot nemožnost vrnitve. Navaja fragmente Kindheit am Meer v Gesammelte Werke (1967), str. 937–941."
+          }
+        },
+        {
+          "title": "4 Ob 171/10s · Rechtssätze und Entscheidungstext",
+          "url": "https://www.ris.bka.gv.at/JustizEntscheidung.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20101215_OGH0002_0040OB00171_10S0000_000&IncludeSelf=True",
+          "by": "Oberster Gerichtshof · Rechtsinformationssystem des Bundes",
+          "date": {
+            "it": "15 dicembre 2010",
+            "en": "15 December 2010",
+            "sl": "15. december 2010"
+          },
+          "detail": {
+            "it": "Fonte giudiziaria ufficiale che ricostruisce il concorso, riporta la lettera inviata da Preradović il 17 dicembre 1946 e riferisce l’approvazione ministeriale del 25 febbraio 1947 dopo modifiche minori. Distingue la versione presentata da quella approvata.",
+            "en": "Official court record that reconstructs the competition, reproduces Preradović’s letter of 17 December 1946 and reports ministerial approval on 25 February 1947 after minor changes. It distinguishes the submitted draft from the approved version.",
+            "sl": "Uradna sodna odločba rekonstruira natečaj, navaja Preradovićevo pismo z dne 17. decembra 1946 ter poroča o potrditvi 25. februarja 1947 po manjših spremembah. Ločuje poslani osnutek od potrjene različice."
+          }
+        },
+        {
+          "url": "https://www.loc.gov/resource/ppmsc.09550/",
+          "title": "Pola, Maximilian’s Monument, Istria, Austro-Hungary",
+          "by": "Library of Congress, Prints and Photographs Division · LC-DIG-ppmsc-09550",
+          "date": "1890–1900",
+          "detail": {
+            "it": "Il monumento a Massimiliano nel parco della Marina a Pola, circa 1890–1900. Sulla stampa si legge la didascalia italiana. Fotocromia n. 9974, Library of Congress, LC-DIG-ppmsc-09550.",
+            "en": "The Maximilian monument in the naval park at Pula (Pola), about 1890–1900. The print carries an Italian caption. Photochrom no. 9974, Library of Congress, LC-DIG-ppmsc-09550.",
+            "sl": "Maksimilijanov spomenik v mornariškem parku v Pulju okoli let 1890–1900. Na spodnjem robu odtisa je italijanski napis. Fotokrom št. 9974, Kongresna knjižnica ZDA, LC-DIG-ppmsc-09550."
+          }
+        },
+        {
+          "url": "https://vizz.gkc-pula.hr/hr/gradja/eksponat/77/",
+          "title": "Pola : Maximilian Monument",
+          "by": "Gradska knjižnica i čitaonica Pula · Zavičajna zbirka, G-R73",
+          "detail": {
+            "it": "La biblioteca civica conserva una cartolina dello stesso monumento. La scheda ne ricostruisce il trasferimento a Venezia nel 1919.",
+            "en": "The city library holds a postcard of the same monument. Its catalogue entry records the monument’s transfer to Venice in 1919.",
+            "sl": "Mestna knjižnica hrani razglednico istega spomenika. Kataložni zapis navaja, da so spomenik leta 1919 odpeljali v Benetke."
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "label": {
+            "it": "Il modo in cui la poetessa si rivolge alla città",
+            "en": "How the poet addresses the city",
+            "sl": "Kako pesnica nagovori mesto"
+          },
+          "originalLang": "de",
+          "value": "Du Stadt zwischen Macchia und Meer,",
+          "translation": {
+            "it": "Tu, città fra la macchia e il mare,",
+            "en": "You, city between the scrubland and the sea,",
+            "sl": "Ti, mesto med makijo in morjem,"
+          }
+        }
+      ],
+      "evidenceNote": {
+        "it": "Paula von Preradović, Das Lied von der Wiederkehr, prima strofa. La traduzione del verso è dell’atlante.",
+        "en": "Paula von Preradović, Das Lied von der Wiederkehr, first stanza. Translation by the atlas editors.",
+        "sl": "Paula von Preradović, Das Lied von der Wiederkehr, prva kitica. Verz je prevedlo uredništvo atlasa."
+      },
+      "facsimile": {
+        "src": "assets/pola-monumento-massimiliano.webp",
+        "thumb": "assets/pola-monumento-massimiliano-anteprima.webp",
+        "width": 1262,
+        "height": 1700,
+        "forPeople": [
+          "paula-preradovic"
+        ],
+        "showInline": true,
+        "compact": true,
+        "title": {
+          "it": "Il monumento a Massimiliano nella Pola di fine Ottocento",
+          "en": "The Maximilian monument in late nineteenth-century Pula",
+          "sl": "Maksimilijanov spomenik v Pulju ob koncu 19. stoletja"
+        },
+        "alt": {
+          "it": "Una figura alata sopra una colonna ornata di prue di nave e ancore. Ai lati si vedono alberi e aiuole.",
+          "en": "A winged figure stands on a column decorated with ships’ prows and anchors, with trees and flower beds on either side.",
+          "sl": "Krilata figura stoji na stebru, okrašenem z ladijskimi premci in sidri. Ob straneh so drevesa in gredice."
+        },
+        "caption": {
+          "it": "Il monumento a Massimiliano nel parco della Marina a Pola, circa 1890–1900. Sulla stampa si legge la didascalia italiana. Fotocromia n. 9974, Library of Congress, LC-DIG-ppmsc-09550. La Library of Congress indica che non sono note restrizioni alla pubblicazione.",
+          "en": "The Maximilian monument in the naval park at Pula (Pola), about 1890–1900. The print carries an Italian caption. Photochrom no. 9974, Library of Congress, LC-DIG-ppmsc-09550. The Library of Congress records no known restrictions on publication.",
+          "sl": "Maksimilijanov spomenik v mornariškem parku v Pulju okoli let 1890–1900. Na spodnjem robu odtisa je italijanski napis. Fotokrom št. 9974, Kongresna knjižnica ZDA, LC-DIG-ppmsc-09550. Kongresni knjižnici ZDA niso znane omejitve za objavo."
+        },
+        "sourceLabel": {
+          "it": "Scheda della Library of Congress",
+          "en": "Library of Congress catalogue record",
+          "sl": "Zapis Kongresne knjižnice ZDA"
+        },
+        "url": "https://www.loc.gov/resource/ppmsc.09550/",
+        "shareSrc": "assets/pola-monumento-massimiliano.webp",
+        "shareAlt": {
+          "it": "Una figura alata sopra una colonna ornata di prue di nave e ancore. Ai lati si vedono alberi e aiuole.",
+          "en": "A winged figure stands on a column decorated with ships’ prows and anchors, with trees and flower beds on either side.",
+          "sl": "Krilata figura stoji na stebru, okrašenem z ladijskimi premci in sidri. Ob straneh so drevesa in gredice."
+        },
+        "catalogue": {
+          "id": "pola-massimiliano-9974",
+          "title": {
+            "it": "Il monumento a Massimiliano nella Pola di fine Ottocento",
+            "en": "The Maximilian monument in late nineteenth-century Pula",
+            "sl": "Maksimilijanov spomenik v Pulju ob koncu 19. stoletja"
+          },
+          "originalTitle": "Pola, Maximilian’s Monument, Istria, Austro-Hungary",
+          "by": "Library of Congress, Prints and Photographs Division · LC-DIG-ppmsc-09550",
+          "date": "1890–1900",
+          "topic": "Ritratti e luoghi",
+          "rights": {
+            "it": "La Library of Congress indica che non sono note restrizioni alla pubblicazione.",
+            "en": "The Library of Congress records no known restrictions on publication.",
+            "sl": "Kongresni knjižnici ZDA niso znane omejitve za objavo."
+          },
+          "note": {
+            "it": "Il monumento a Massimiliano nel parco della Marina a Pola, circa 1890–1900. Sulla stampa si legge la didascalia italiana. Fotocromia n. 9974, Library of Congress, LC-DIG-ppmsc-09550.",
+            "en": "The Maximilian monument in the naval park at Pula (Pola), about 1890–1900. The print carries an Italian caption. Photochrom no. 9974, Library of Congress, LC-DIG-ppmsc-09550.",
+            "sl": "Maksimilijanov spomenik v mornariškem parku v Pulju okoli let 1890–1900. Na spodnjem robu odtisa je italijanski napis. Fotokrom št. 9974, Kongresna knjižnica ZDA, LC-DIG-ppmsc-09550."
+          }
+        }
+      },
+      "timeline": {
+        "before": "isonzoFront",
+        "sortDate": "1910-11-05",
+        "era": "impero",
+        "sourceUrl": "https://kalliope-verbund.info/DE-611-HS-600069",
+        "when": {
+          "it": "5–15 novembre 1910",
+          "en": "5–15 November 1910",
+          "sl": "5.–15. november 1910"
+        },
+        "title": {
+          "it": "Due lettere da Pola a Hermine Villinger",
+          "en": "Two letters from Pula to Hermine Villinger",
+          "sl": "Dve pismi iz Pulja Hermini Villinger"
+        },
+        "description": {
+          "it": "Nel fondo della scrittrice tedesca si conservano due lettere in tedesco di Paula von Preradović, allora ventitreenne.",
+          "en": "The German writer’s papers preserve two letters in German from Paula von Preradović, then aged twenty-three.",
+          "sl": "V zapuščini nemške pisateljice sta ohranjeni dve pismi v nemščini, ki ji ju je napisala takrat triindvajsetletna Paula von Preradović."
+        }
+      }
+    },
+    {
+      "id": "zoran-music",
+      "years": "1909–1974",
+      "placeId": "bukovica",
+      "people": [
+        "zoran-music"
+      ],
+      "title": {
+        "it": "Zoran Mušič, il foglio di Dachau e la tela del 1974",
+        "en": "Zoran Mušič, a drawing from Dachau and a canvas from 1974",
+        "sl": "Zoran Mušič, risba iz Dachaua in slika iz leta 1974"
+      },
+      "paragraphs": [
+        {
+          "it": "Zoran Mušič nacque nel 1909 a Boccavizza, un paese vicino a Gorizia. Il padre dirigeva una scuola e la madre insegnava. Nel giugno 1915 il fronte dell’Isonzo costrinse Zoran, la madre e il fratello a lasciare il paese per Arnače, presso Velenje. Tornarono nel 1918. L’anno seguente la famiglia dovette spostarsi ancora, verso la Carinzia. In seguito Zoran studiò a Maribor.",
+          "en": "Zoran Mušič was born in 1909 in Bukovica (Boccavizza), a village near Gorizia (Gorica). His father ran a school and his mother taught. In June 1915 the opening of the Isonzo front forced Zoran, his mother and his brother to leave for Arnače, near Velenje. They returned in 1918. A year later the family had to move again, this time to Carinthia. Zoran later went to school in Maribor.",
+          "sl": "Zoran Mušič se je rodil leta 1909 v Bukovici pri Gorici. Oče je vodil šolo, mati je bila učiteljica. Ko se je junija 1915 odprla soška fronta, so morali Zoran, njegova mati in brat v begunstvo v Arnače pri Velenju. Vrnili so se leta 1918. Že naslednje leto se je morala družina znova preseliti, tokrat na Koroško. Zoran se je pozneje šolal v Mariboru."
+        },
+        {
+          "it": "A Venezia, nell’ottobre 1944, la Gestapo arrestò Mušič, sospettato di avere contatti con la Resistenza. Dopo la detenzione a Trieste fu deportato a Dachau. Di quell’esperienza restano fogli che aiutano a capire come lavorava anche in prigionia. Uno misura 21 per 29,7 centimetri. In basso a sinistra si leggono il cognome, il nome del campo e l’anno 1945. Nel catalogo del Centre Pompidou porta il titolo Dachau e la denominazione Quatre corps. Il museo riferisce che Mušič disegnò sia prima sia dopo la liberazione del campo.",
+          "en": "In Venice in October 1944 the Gestapo arrested Mušič on suspicion of contact with the Resistance. He was held in Trieste (Trst) and deported to Dachau. Surviving sheets show how he continued to draw in captivity. One measures 21 by 29.7 centimetres. In the lower left corner are his surname, the name of the camp and the year 1945. The Centre Pompidou catalogues it as Dachau, with the additional title Quatre corps. The museum records that Mušič drew both before and after the liberation of the camp.",
+          "sl": "V Benetkah je oktobra 1944 gestapo aretiral Mušiča zaradi suma, da je bil v stiku z odporniškim gibanjem. Po zaporu v Trstu so ga odpeljali v Dachau. Ohranjeni listi pričajo, da je risal tudi v ujetništvu. Eden od njih meri 21 krat 29,7 centimetra. Levo spodaj so njegov priimek, ime taborišča in letnica 1945. Centre Pompidou ga vodi pod naslovom Dachau in dodatnim naslovom Quatre corps. Muzej navaja, da je Mušič risal pred osvoboditvijo taborišča in po njej."
+        },
+        {
+          "it": "Nel 1970 iniziò il ciclo Nous ne sommes pas les derniers. Un’opera del 1974 conservata alla Narodna galerija di Lubiana è un acrilico su tela, 46 per 33 centimetri. Fra il disegno e la tela passano ventinove anni. Il museo ebraico di Parigi mette in relazione questo ritorno a Dachau con le notizie delle guerre e dei massacri contemporanei all’artista. Il titolo al plurale apre il ricordo dei prigionieri a chi avrebbe subito violenza dopo di loro.",
+          "en": "In 1970 Mušič began the series Nous ne sommes pas les derniers. A work from 1974 in the National Gallery of Slovenia in Ljubljana is an acrylic on canvas, 46 by 33 centimetres. Twenty-nine years separate it from the drawing. The Jewish museum in Paris connects this return to Dachau with reports of wars and massacres reaching Mušič at the time. The plural title links the memory of the prisoners with people who would suffer violence after them.",
+          "sl": "Leta 1970 je Mušič začel cikel Nismo poslednji. Narodna galerija v Ljubljani hrani delo iz leta 1974, izdelano v akrilu na platnu velikosti 46 krat 33 centimetrov. Med risbo in to sliko je minilo devetindvajset let. Pariški judovski muzej to vrnitev k Dachauu povezuje z novicami o vojnah in pokolih, ki so takrat prihajale do umetnika. Množinski naslov povezuje spomin na taboriščnike z ljudmi, ki jih je nasilje doletelo pozneje."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://museums.si/sl-si/Domov/Avtorji/Avtor?id=17493",
+          "https://archiviobcm.com/biografie/zoran-music/"
+        ],
+        [
+          "https://www.lombardiabeniculturali.it/blog/percorsi/arte-memoria-testimonianza-nelle-opere-di-cinque-artisti-italiani/3-5-zoran-music/",
+          "https://hdbg.eu/zeitzeugen/detail/kz-dachau/zoran-music/183",
+          "https://www.centrepompidou.fr/en/ressources/oeuvre/cx9ABg"
+        ],
+        [
+          "https://www.mahj.org/sites/default/files/2025-01/DP%20Zoran%20Music_4.pdf#page=2",
+          "https://www.ng-slo.si/en/permanent-collection/zoran-music/we-are-not-the-last-nous-ne-sommes-pas-les-derniers-zoran-music?workId=4019"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "museums-si-music",
+          "title": "Zoran Mušič",
+          "url": "https://museums.si/sl-si/Domov/Avtorji/Avtor?id=17493",
+          "by": {
+            "it": "Muzeji Slovenije · repertorio biografico",
+            "sl": "Muzeji Slovenije · biografski register",
+            "en": "Museums of Slovenia · biographical register"
+          },
+          "date": {
+            "it": "Scheda online consultata il 2 dicembre 2026",
+            "sl": "Spletni zapis, pregledan 2. decembra 2026",
+            "en": "Online record consulted 2 December 2026"
+          },
+          "detail": {
+            "it": "Registra la nascita a Bukovica presso Gorica, i genitori insegnanti e gli spostamenti familiari del 1915, 1918, 1919 e 1920.",
+            "sl": "Navaja rojstvo v Bukovici pri Gorici, starša učitelja in družinske premike v letih 1915, 1918, 1919 in 1920.",
+            "en": "Records his birth in Bukovica near Gorica, his teacher parents and the family’s movements in 1915, 1918, 1919 and 1920."
+          }
+        },
+        {
+          "id": "archive-bcm-music",
+          "title": "Zoran Music",
+          "url": "https://archiviobcm.com/biografie/zoran-music/",
+          "by": {
+            "it": "Archivio Barbarigo Cadorin Music",
+            "sl": "Arhiv Barbarigo Cadorin Music",
+            "en": "Barbarigo Cadorin Music Archive"
+          },
+          "date": {
+            "it": "Cronologia online consultata il 2 dicembre 2026",
+            "sl": "Spletna kronologija, pregledana 2. decembra 2026",
+            "en": "Online chronology consulted 2 December 2026"
+          },
+          "detail": {
+            "it": "Identifica Bukovica (Boccavizza), presso Gorizia; riproduce passi del dialogo di Mušič con Paolo Levi, Dialogo con l’autoritratto, Electa, 1992, pp. 44–46. La formula autobiografica «nato a Gorizia» è distinta dal luogo preciso indicato nella stessa pagina.",
+            "sl": "Navaja Bukovico (Boccavizzo) pri Gorici in odlomke Mušičevega pogovora s Paolom Levijem v knjigi Dialogo con l’autoritratto, Electa, 1992, str. 44–46. Avtobiografska omemba rojstva »v Gorici« je ločena od natančnega kraja, navedenega na isti strani.",
+            "en": "Identifies Bukovica (Boccavizza) near Gorizia and reproduces passages from Mušič’s conversation with Paolo Levi, Dialogo con l’autoritratto, Electa, 1992, pp. 44–46. The autobiographical phrase “born in Gorizia” is kept distinct from the precise village named on the same page."
+          }
+        },
+        {
+          "id": "lombardia-beni-culturali-music",
+          "title": "Zoran Mušič · Arte, memoria e testimonianza nelle opere di cinque artisti",
+          "url": "https://www.lombardiabeniculturali.it/blog/percorsi/arte-memoria-testimonianza-nelle-opere-di-cinque-artisti-italiani/3-5-zoran-music/",
+          "by": {
+            "it": "Regione Lombardia · Lombardia Beni Culturali",
+            "sl": "Dežela Lombardija · Lombardia Beni Culturali",
+            "en": "Lombardy Region · Lombardia Beni Culturali"
+          },
+          "date": {
+            "it": "Percorso istituzionale online consultato il 2 dicembre 2026",
+            "sl": "Institucionalna spletna predstavitev, pregledana 2. decembra 2026",
+            "en": "Institutional online feature consulted 2 December 2026"
+          },
+          "detail": {
+            "it": "La biografia colloca l’arresto a Venezia nel 1944 e la deportazione a Dachau il 18 novembre; ricostruisce inoltre i disegni clandestini e il ciclo iniziato nel 1970.",
+            "sl": "Biografija navaja aretacijo v Benetkah leta 1944 in deportacijo v Dachau 18. novembra; opisuje tudi skrivne risbe in cikel, začet leta 1970.",
+            "en": "The biography places his arrest in Venice in 1944 and deportation to Dachau on 18 November; it also discusses the secret drawings and the cycle begun in 1970."
+          }
+        },
+        {
+          "id": "hdbg-interview-music",
+          "title": "Zoran Mušič · Lebensgeschichtliches Zeitzeugeninterview",
+          "url": "https://hdbg.eu/zeitzeugen/detail/kz-dachau/zoran-music/183",
+          "by": {
+            "it": "Haus der Bayerischen Geschichte",
+            "sl": "Haus der Bayerischen Geschichte",
+            "en": "Haus der Bayerischen Geschichte"
+          },
+          "date": {
+            "it": "Intervista biografica; la scheda riporta due date di registrazione, 13 ottobre 2000 e 13 ottobre 2001",
+            "sl": "Biografski intervju; stran navaja dva datuma snemanja, 13. oktober 2000 in 13. oktober 2001",
+            "en": "Biographical interview; the page gives two recording dates, 13 October 2000 and 13 October 2001"
+          },
+          "detail": {
+            "it": "Intervista di un’ora in tedesco e francese. La descrizione e i metadati discordano sull’anno della registrazione; il testo qui non assume una delle due date.",
+            "sl": "Enourni intervju v nemščini in francoščini. Opis in metapodatki se ne ujemajo glede leta snemanja; besedilo ne izbira enega od datumov.",
+            "en": "One-hour interview in German and French. The description and metadata disagree on the recording year; the chapter does not choose between the two dates."
+          }
+        },
+        {
+          "id": "pompidou-dachau-1945",
+          "title": "Dachau · Zoran Music",
+          "url": "https://www.centrepompidou.fr/en/ressources/oeuvre/cx9ABg",
+          "by": {
+            "it": "Centre Pompidou · Musée national d’art moderne",
+            "sl": "Centre Pompidou · Musée national d’art moderne",
+            "en": "Centre Pompidou · Musée national d’art moderne"
+          },
+          "date": {
+            "it": "Disegno datato 1945; scheda consultata il 2 dicembre 2026",
+            "sl": "Risba z letnico 1945; zapis pregledan 2. decembra 2026",
+            "en": "Drawing dated 1945; record consulted 2 December 2026"
+          },
+          "detail": {
+            "it": "Scheda AM 1995-336: Dachau (titolo dato: Quatre corps), matita seppia su carta, 21 × 29,7 cm; firmato e datato «Music / Dachau / 1945». Il museo attribuisce il copyright ad ADAGP, Paris, e la fotografia a Centre Pompidou/MNAM-CCI/Jean-Claude Planchet/Dist. GrandPalaisRmn. Il record non prova da solo il giorno o il luogo esatto di esecuzione.",
+            "sl": "Zapis AM 1995-336: Dachau (dani naslov Quatre corps), sepija na papirju, 21 × 29,7 cm; podpisano in datirano »Music / Dachau / 1945«. Muzej navaja avtorske pravice ADAGP, Paris, fotografijo pa pripisuje Centre Pompidou/MNAM-CCI/Jean-Claude Planchet/Dist. GrandPalaisRmn. Zapis sam ne potrjuje točnega dneva ali kraja nastanka.",
+            "en": "Record AM 1995-336: Dachau (given title Quatre corps), sepia pencil on paper, 21 × 29.7 cm, signed and dated “Music / Dachau / 1945.” The museum credits copyright to ADAGP, Paris, and the photograph to Centre Pompidou/MNAM-CCI/Jean-Claude Planchet/Dist. GrandPalaisRmn. The record alone does not establish the exact day or place of execution."
+          },
+          "rights": {
+            "it": "Nessuna licenza aperta per la riproduzione riscontrata. Il record contiene crediti di copyright e fotografici; non includere il file immagine senza autorizzazioni.",
+            "sl": "Odprta licenca za reprodukcijo ni navedena. Zapis vsebuje avtorske in fotografske navedbe; slikovne datoteke ne vključiti brez dovoljenj.",
+            "en": "No open reproduction licence was identified. The record gives copyright and photo credits; do not include the image file without permission."
+          }
+        },
+        {
+          "id": "mahj-music-2025",
+          "title": "Zoran Music : Nous ne sommes pas les derniers · Dossier de presse",
+          "url": "https://www.mahj.org/sites/default/files/2025-01/DP%20Zoran%20Music_4.pdf#page=2",
+          "by": {
+            "it": "Musée d’art et d’histoire du Judaïsme",
+            "sl": "Musée d’art et d’histoire du Judaïsme",
+            "en": "Musée d’art et d’histoire du Judaïsme"
+          },
+          "date": {
+            "it": "Dossier della mostra 28 gennaio–15 giugno 2025",
+            "sl": "Gradivo razstave 28. januar–15. junij 2025",
+            "en": "Exhibition dossier, 28 January–15 June 2025"
+          },
+          "detail": {
+            "it": "Riporta l’avvio del ciclo nel 1970, descrive il dono di un dipinto al museo e distingue i disegni realizzati durante la deportazione dalla rielaborazione successiva influenzata dagli eventi degli anni Settanta.",
+            "sl": "Navaja začetek cikla leta 1970, opisuje podarjeno sliko v muzejski zbirki in ločuje risbe iz časa deportacije od poznejše predelave, na katero so vplivali dogodki sedemdesetih let.",
+            "en": "Dates the cycle’s beginning to 1970, describes a painting donated to the museum and distinguishes drawings made during deportation from later reworking influenced by events of the 1970s."
+          }
+        },
+        {
+          "id": "ngs-music-1974",
+          "title": "We Are Not the Last (Nous ne sommes pas les derniers) · Zoran Mušič",
+          "url": "https://www.ng-slo.si/en/permanent-collection/zoran-music/we-are-not-the-last-nous-ne-sommes-pas-les-derniers-zoran-music?workId=4019",
+          "by": {
+            "it": "Narodna galerija Slovenije · collezione permanente",
+            "sl": "Narodna galerija · stalna zbirka",
+            "en": "National Gallery of Slovenia · Permanent Collection"
+          },
+          "date": {
+            "it": "Opera del 1974; scheda consultata il 2 dicembre 2026",
+            "sl": "Delo iz leta 1974; zapis pregledan 2. decembra 2026",
+            "en": "Work dated 1974; record consulted 2 December 2026"
+          },
+          "detail": {
+            "it": "Catalogo ZD 2014172: acrilico su tela, 46 × 33 cm, firmato e datato sul fronte e sul retro, proveniente dalla collezione Ljuban, Milada e Vanda Mušič.",
+            "sl": "Katalog ZD 2014172: akril na platnu, 46 × 33 cm, podpisan in datiran spredaj in zadaj, iz zbirke Ljubana, Milade in Vande Mušič.",
+            "en": "Catalogue ZD 2014172: acrylic on canvas, 46 × 33 cm, signed and dated on the front and verso, from the Ljuban, Milada and Vanda Mušič Collection."
+          },
+          "rights": {
+            "it": "La National Gallery of Slovenia dichiara che le opere riprodotte sul sito non possono essere riutilizzate senza permesso della Galleria o dei proprietari.",
+            "sl": "Narodna galerija navaja, da se umetnin, objavljenih na spletnem mestu, ne sme uporabiti brez dovoljenja galerije ali lastnikov.",
+            "en": "The National Gallery of Slovenia says works reproduced on its website may not be reused without permission from the Gallery or the owners."
+          },
+          "licenseUrl": "https://www.ng-slo.si/en/about-the-national-gallery-of-slovenia/terms-of-use"
+        }
+      ],
+      "originals": [
+        {
+          "url": "https://www.centrepompidou.fr/en/ressources/oeuvre/cx9ABg",
+          "label": {
+            "it": "Il disegno del 1945 a Parigi",
+            "en": "The 1945 drawing in Paris",
+            "sl": "Risba iz leta 1945 v Parizu"
+          },
+          "note": {
+            "it": "Nel catalogo si può ingrandire il foglio e leggere l’iscrizione. Numero d’inventario AM 1995-336.",
+            "en": "The catalogue shows the sheet and transcribes the inscription. Inventory number AM 1995-336.",
+            "sl": "V katalogu sta prikazana list in prepis napisa. Inventarna številka AM 1995-336."
+          }
+        },
+        {
+          "url": "https://www.ng-slo.si/en/permanent-collection/zoran-music/we-are-not-the-last-nous-ne-sommes-pas-les-derniers-zoran-music?workId=4019",
+          "label": {
+            "it": "La tela del 1974 a Lubiana",
+            "en": "The 1974 canvas in Ljubljana",
+            "sl": "Slika iz leta 1974 v Ljubljani"
+          },
+          "note": {
+            "it": "La scheda indica tecnica, dimensioni e firma dell’artista.",
+            "en": "The record lists the medium, dimensions and artist’s signature.",
+            "sl": "Zapis navaja tehniko, mere in umetnikov podpis."
+          }
+        }
+      ],
+      "timeline": {
+        "before": "osimo",
+        "sortDate": "1974",
+        "era": "frontiera",
+        "sourceUrl": "https://www.ng-slo.si/en/permanent-collection/zoran-music/we-are-not-the-last-nous-ne-sommes-pas-les-derniers-zoran-music?workId=4019",
+        "when": {
+          "it": "1974",
+          "en": "1974",
+          "sl": "1974"
+        },
+        "title": {
+          "it": "Mušič dipinge una tela del ciclo Nous ne sommes pas les derniers",
+          "en": "Mušič paints a canvas in the series Nous ne sommes pas les derniers",
+          "sl": "Mušič naslika eno od platen cikla Nismo poslednji"
+        },
+        "description": {
+          "it": "A ventinove anni dai disegni di Dachau, l’artista firma e data la tela oggi conservata a Lubiana.",
+          "en": "Twenty-nine years after the Dachau drawings, the artist signs and dates the canvas now held in Ljubljana.",
+          "sl": "Devetindvajset let po risbah iz Dachaua umetnik podpiše in datira sliko, ki jo danes hrani Narodna galerija v Ljubljani."
+        }
+      }
+    }
+  ],
+  "people": [
+    {
+      "id": "mate-bastian",
+      "name": "Mate Bastian",
+      "placeId": "trieste",
+      "otherPlaceIds": [
+        "fiume",
+        "zagabria",
+        "gorizia"
+      ],
+      "era": "impero",
+      "when": {
+        "it": "5 settembre 1828 – 25 novembre 1885",
+        "en": "5 September 1828 – 25 November 1885",
+        "sl": "5. september 1828 – 25. november 1885"
+      },
+      "place": {
+        "it": "Jugi, Fiume, Zagabria e Trieste",
+        "en": "Jugi, Rijeka (Fiume), Zagreb and Trieste (Trst)",
+        "sl": "Jugi, Reka, Zagreb in Trst"
+      },
+      "title": {
+        "it": "Mate Bastian, poeta e redattore a Trieste",
+        "en": "Mate Bastian, poet and editor in Trieste/Trst",
+        "sl": "Mate Bastian, pesnik in urednik v Trstu"
+      },
+      "intro": {
+        "it": "A Trieste insegnava religione agli scolari e scriveva in croato per i lettori dell’Istria. Per il giornale Naša sloga inventò dialoghi fra personaggi popolari. Suo fratello gemello Ivan diede un volto ad alcuni di loro.",
+        "en": "In Trieste (Trst), Mate Bastian taught religion in schools and wrote in Croatian for readers across Istria. He created dialogues for the newspaper Naša sloga. His twin brother Ivan drew some of the characters.",
+        "sl": "V Trstu je Mate Bastian poučeval verouk in pisal v hrvaščini za bralce po vsej Istri. Za časopis Naša sloga je ustvarjal dialoge. Nekatere od njegovih likov je narisal brat dvojček Ivan."
+      },
+      "headings": [
+        {
+          "it": "Da Jugi a Trieste",
+          "en": "From Jugi to Trieste/Trst",
+          "sl": "Od Jugija do Trsta"
+        },
+        {
+          "it": "Un sacerdote tra scuola e giornale",
+          "en": "A priest between schools and the press",
+          "sl": "Duhovnik med šolo in časopisom"
+        },
+        {
+          "it": "Poesie in un giornale croato",
+          "en": "Poetry in a Croatian-language newspaper",
+          "sl": "Pesmi v hrvaškem časopisu"
+        },
+        {
+          "it": "Il frammento «Nebesa»",
+          "en": "The excerpt “Nebesa”",
+          "sl": "Odlomek »Nebesa«"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Mate nacque il 5 settembre 1828 a Jugi, presso Castua. Suo fratello gemello si chiamava Ivan. Dal 1841 al 1846 Mate frequentò il ginnasio di Fiume, poi proseguì gli studi a Zagabria. A scuola ebbe per insegnante di croato il grammatico Vjekoslav Babukić.",
+          "en": "Mate was born on 5 September 1828 in Jugi near Kastav (Castua). His twin brother was called Ivan. Mate attended secondary school in Rijeka (Fiume) from 1841 to 1846 before moving on to Zagreb, where the grammarian Vjekoslav Babukić taught him Croatian.",
+          "sl": "Mate se je rodil 5. septembra 1828 v zaselku Jugi pri Kastvu. Njegovemu bratu dvojčku je bilo ime Ivan. Od leta 1841 do 1846 je Mate hodil v gimnazijo na Reki, nato pa se je šolal v Zagrebu. Hrvaščino ga je učil slovničar Vjekoslav Babukić."
+        },
+        {
+          "it": "Studiò teologia a Gorizia e a Trieste. Nel 1852 cominciò a lavorare come cappellano, anche a Umago. Dal 1856 insegnò religione a Trieste, prima nelle scuole delle Suore della Carità e poi al ginnasio italiano. Nel 1875 entrò alla scuola nautica.",
+          "en": "He studied theology in Gorizia (Gorica) and Trieste (Trst). He began working as a chaplain in 1852, serving for a time in Umag (Umago). In 1856 he moved to Trieste, where he taught religion in schools run by the Sisters of Charity and later at the Italian grammar school. In 1875 he began teaching at the nautical school.",
+          "sl": "Študiral je bogoslovje v Gorici in Trstu. Leta 1852 je začel delati kot kaplan in med drugim služboval v Umagu. Od leta 1856 je poučeval verouk v Trstu, najprej v šolah sester usmiljenk, pozneje na italijanski gimnaziji. Leta 1875 je začel poučevati na pomorski šoli."
+        },
+        {
+          "it": "Nel 1870 partecipò alla fondazione di Naša sloga a Trieste su iniziativa del vescovo Juraj Dobrila. Fra le forme con cui portò il croato sulla pagina ci fu il dialogo. Scrisse conversazioni fra Marko e Grgo e fra Franina e Jurina. A Franina e Jurina diede un volto il gemello Ivan. Una voce pubblica nata dal lavoro di due fratelli raggiungeva così anche chi seguiva la conversazione attraverso i disegni.",
+          "en": "In 1870 he helped launch Naša sloga in Trieste at the initiative of Bishop Juraj Dobrila. Dialogue was one way he brought spoken Croatian onto the page. He wrote conversations between Marko and Grgo and between Franina and Jurina. His twin Ivan drew Franina and Jurina. Readers could follow an exchange through the brothers’ words and illustrations.",
+          "sl": "Leta 1870 je na pobudo škofa Juraja Dobrile pomagal ustanoviti tržaški časopis Naša sloga. Govorjeno hrvaščino je na njegove strani prenesel tudi z dialogi. Pisal je pogovore med Markom in Grgom ter med Franino in Jurino. Zadnjima dvema je podobo dal njegov dvojček Ivan. Bralci so tako pogovoru lahko sledili skozi besedilo in risbe obeh bratov."
+        },
+        {
+          "it": "Nel Natale del 1884 il giornale pubblicò Nebesa. Bastian morì a Trieste il 25 novembre dell’anno successivo. Una raccolta di poesie che aveva preparato per la stampa è andata perduta. La storica della letteratura Mirjana Strčić ha potuto ricostruire parte del suo lavoro a partire dai testi sopravvissuti, fra cui quelli usciti sui periodici.",
+          "en": "Naša sloga printed Nebesa at Christmas 1884. Bastian died in Trieste on 25 November the following year. A poetry collection he had prepared for publication was lost. The literary historian Mirjana Strčić was able to study what remained of his work, including poems preserved in periodicals.",
+          "sl": "Časopis Naša sloga je ob božiču leta 1884 objavil Nebesa. Bastian je umrl v Trstu 25. novembra naslednje leto. Zbirka pesmi, ki jo je pripravil za tisk, se je izgubila. Literarna zgodovinarka Mirjana Strčić je njegovo delo lahko proučevala prek ohranjenih besedil, med njimi pesmi, objavljenih v periodiki."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://hbl.lzmk.hr/clanak/bastian-mate",
+          "https://www.slovenska-biografija.si/oseba/sbi1003770/"
+        ],
+        [
+          "https://hbl.lzmk.hr/clanak/bastian-mate",
+          "https://www.slovenska-biografija.si/oseba/sbi1003770/"
+        ],
+        [
+          "https://hbl.lzmk.hr/clanak/bastian-mate",
+          "https://www.slovenska-biografija.si/oseba/sbi1003770/",
+          "https://hrcak.srce.hr/132660"
+        ],
+        [
+          "https://hbl.lzmk.hr/clanak/bastian-mate",
+          "https://ino.unipu.hr/data/nasa_sloga/1884/52.pdf#page=1",
+          "https://hrcak.srce.hr/132660"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "Il poema nel supplemento letterario",
+          "en": "The poem in the literary supplement",
+          "sl": "Pesnitev v literarni prilogi"
+        },
+        "body": {
+          "it": "La pagina 1 del n. 52, annata XV, presenta «Nebesa» come estratto da «Trsat». Il testo è collegato a Bastian dalla voce HBL; la nota del giornale non nomina l’autore e ringrazia soltanto un amico.",
+          "en": "Page 1 of issue 52, year XV, presents “Nebesa” as an excerpt from “Trsat”. The HBL entry connects the text to Bastian; the newspaper’s note does not name the author and refers only to a friend.",
+          "sl": "Prva stran 52. številke letnika XV predstavi »Nebesa« kot odlomek iz »Trsata«. Geslo HBL besedilo poveže z Bastianom; časopisna opomba avtorja ne imenuje in omenja le prijatelja."
+        },
+        "sourceUrl": "https://ino.unipu.hr/data/nasa_sloga/1884/52.pdf#page=1"
+      },
+      "sources": [
+        {
+          "id": "bastian-hbl",
+          "url": "https://hbl.lzmk.hr/clanak/bastian-mate",
+          "title": "BASTIAN, Mate",
+          "by": {
+            "it": "Dunja Detoni-Dujmić · Hrvatski biografski leksikon, Leksikografski zavod Miroslav Krleža",
+            "en": "Dunja Detoni-Dujmić · Croatian Biographical Lexicon, Miroslav Krleža Institute of Lexicography",
+            "sl": "Dunja Detoni-Dujmić · Hrvaški biografski leksikon, Leksikografski zavod Miroslava Krleže"
+          },
+          "date": {
+            "it": "Voce a stampa del 1983; edizione digitale",
+            "en": "Print entry from 1983; digital edition",
+            "sl": "Tiskana geselska objava iz leta 1983; digitalna izdaja"
+          },
+          "detail": {
+            "it": "Fonte istituzionale per biografia, ruolo editoriale e attribuzione di «Nebesa» al poema «Trsat».",
+            "en": "Institutional source for Bastian’s biography, editorial role and the identification of “Nebesa” as an excerpt from “Trsat”.",
+            "sl": "Institucionalni vir za Bastianovo biografijo, uredniško delo in povezavo »Nebes« z »Trsatom«."
+          }
+        },
+        {
+          "id": "bastian-slovenska-biografija",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi1003770/",
+          "title": "Bastian, Mate (1828–1885)",
+          "by": {
+            "it": "Snježana Hozjan · Primorski slovenski biografski leksikon · Slovenska akademija znanosti in umetnosti, ZRC SAZU",
+            "en": "Snježana Hozjan · Primorski Slovenski Biografski Leksikon · Slovenian Academy of Sciences and Arts, ZRC SAZU",
+            "sl": "Snježana Hozjan · Primorski slovenski biografski leksikon · Slovenska akademija znanosti in umetnosti, ZRC SAZU"
+          },
+          "date": {
+            "it": "Edizione originaria nel 4° volume, 1992; profilo digitale 2013",
+            "en": "Original entry in volume 4, 1992; digital profile 2013",
+            "sl": "Izvirna objava v 4. knjigi leta 1992; digitalno geslo 2013"
+          },
+          "detail": {
+            "it": "Fonte biografica indipendente in sloveno.",
+            "en": "Independent Slovene biographical source.",
+            "sl": "Neodvisen slovenski biografski vir."
+          }
+        },
+        {
+          "id": "strcic-literary-work",
+          "url": "https://hrcak.srce.hr/132660",
+          "title": "KNJIŽEVNO DJELO MATE BASTIANA",
+          "by": {
+            "it": "Mirjana Strčić · Fluminensia",
+            "en": "Mirjana Strčić · Fluminensia",
+            "sl": "Mirjana Strčić · Fluminensia"
+          },
+          "date": {
+            "it": "1990 · vol. 2, nn. 1–2, pp. 44–52",
+            "en": "1990 · vol. 2, nos. 1–2, pp. 44–52",
+            "sl": "1990 · let. 2, št. 1–2, str. 44–52"
+          },
+          "detail": {
+            "it": "Studio accademico indipendente sulle poesie superstiti di Bastian.",
+            "en": "Independent scholarly study of Bastian’s surviving poems.",
+            "sl": "Neodvisna znanstvena študija o ohranjenih Bastianovih pesmih."
+          }
+        },
+        {
+          "id": "nasa-sloga-1884-52",
+          "url": "https://ino.unipu.hr/data/nasa_sloga/1884/52.pdf#page=1",
+          "title": "Naša Sloga · godina XV., broj 52 · «Poučni, gospodarski i politični list»",
+          "by": {
+            "it": "Uredništvo di Naša sloga · riproduzione digitale INO, Biblioteca universitaria di Pola",
+            "en": "Naša sloga editorial office · INO digital reproduction, University Library of Pula",
+            "sl": "Uredništvo Naše sloge · digitalna reprodukcija INO, Univerzitetna knjižnica v Pulju"
+          },
+          "date": {
+            "it": "Trieste, 25 dicembre 1884 · annata XV, n. 52 · pp. 1–2",
+            "en": "Trieste/Trst, 25 December 1884 · year XV, no. 52 · pp. 1–2",
+            "sl": "Trst, 25. december 1884 · letnik XV, št. 52 · str. 1–2"
+          },
+          "detail": {
+            "it": "Fonte primaria. «Nebesa» è nel supplemento; la nota a piè di pagina nomina soltanto un amico e reca la firma «Uredničtvo».",
+            "en": "Primary source. “Nebesa” appears in the literary supplement; its footnote names only a friend and is signed “Uredničtvo”.",
+            "sl": "Primarni vir. »Nebesa« je v literarni prilogi; opomba omenja le prijatelja in je podpisana z »Uredničtvo«."
+          }
+        },
+        {
+          "id": "nasa-sloga-context",
+          "url": "https://www.ino.com.hr/digitalizirana-gradja/info/nasa_sloga",
+          "title": "Digitalizirana građa - Naša sloga (Trst, Pula, 1870–1915)",
+          "by": {
+            "it": "Istarske novine online · Sveučilišna knjižnica u Puli",
+            "en": "Istrian Newspapers Online · University Library of Pula",
+            "sl": "Istrske spletne novice · Univerzitetna knjižnica v Pulju"
+          },
+          "date": {
+            "it": "Scheda del progetto digitale, consultata il 2 dicembre 2026",
+            "en": "Digital collection description, consulted 2 December 2026",
+            "sl": "Opis digitalne zbirke, pregledan 2. decembra 2026"
+          },
+          "detail": {
+            "it": "Inquadra formato, periodicità, pubblico e collaboratori del giornale.",
+            "en": "Describes the newspaper’s format, frequency, readership and contributors.",
+            "sl": "Opisuje obliko, pogostost izhajanja, bralce in sodelavce časopisa."
+          }
+        }
+      ],
+      "publishedOn": "2026-12-02"
+    },
+    {
+      "id": "paula-preradovic",
+      "name": "Paula von Preradović",
+      "placeId": "pola",
+      "otherPlaceIds": [],
+      "era": "impero",
+      "when": "1887–1951",
+      "publishedOn": "2026-12-02",
+      "place": {
+        "it": "Pola",
+        "en": "Pula / Pola",
+        "sl": "Pulj"
+      },
+      "title": {
+        "it": "La città dell’infanzia nei versi di una poetessa austriaca",
+        "en": "An Austrian poet remembers the city of her childhood",
+        "sl": "Mesto otroštva v verzih avstrijske pesnice"
+      },
+      "intro": {
+        "it": "Figlia di un ufficiale di marina, Paula scrisse i primi versi a Pola. Anni dopo, in una poesia, immaginò di tornare in porto e di scorgere la casa paterna dalla nave. La scrittrice che ricordava il mare in tedesco sarebbe diventata l’autrice del testo dell’inno austriaco.",
+        "en": "The daughter of a naval officer, Paula wrote her first poems in Pula (Pola). Years later she imagined returning by ship and seeing her father’s house from the harbour. The writer who remembered the Adriatic in German would go on to write the words of the Austrian national anthem.",
+        "sl": "Paula, hči mornariškega častnika, je prve pesmi napisala v Pulju. Leta pozneje si je v pesmi zamislila vrnitev z ladjo in pogled na očetovo hišo iz pristanišča. Pesnica, ki je o Jadranu pisala v nemščini, je pozneje napisala besedilo avstrijske himne."
+      },
+      "headings": [
+        {
+          "it": "La figlia di un ufficiale a Pola",
+          "en": "A naval officer’s daughter in Pula",
+          "sl": "Hči mornariškega častnika v Pulju"
+        },
+        {
+          "it": "I primi versi in traduzione croata",
+          "en": "Her first poems in Croatian translation",
+          "sl": "Prve pesmi v hrvaškem prevodu"
+        },
+        {
+          "it": "La memoria del mare e l’inno austriaco",
+          "en": "Memories of the sea and the Austrian anthem",
+          "sl": "Spomin na morje in avstrijska himna"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Paula nacque a Vienna il 12 ottobre 1887. Suo nonno Petar era stato un poeta croato, suo padre Dušan era ufficiale della Marina austro-ungarica. Fu il lavoro del padre a portare la famiglia a Pola. Paula vi frequentò la scuola elementare tedesca. Lasciò la città nel 1901 per il collegio di St. Pölten e nel 1905 tornò a vivere a Pola, allora uno dei porti della monarchia asburgica.",
+          "en": "Paula was born in Vienna on 12 October 1887. Her grandfather Petar was a Croatian poet and her father Dušan was an Austro-Hungarian naval officer. His posting took the family to Pula (Pola), where Paula went to a German-language primary school. She left for boarding school in St. Pölten in 1901. In 1905 she returned to Pula, then a port of the Habsburg monarchy.",
+          "sl": "Paula se je rodila 12. oktobra 1887 na Dunaju. Njen ded Petar je bil hrvaški pesnik, oče Dušan pa častnik avstro-ogrske mornarice. Zaradi njegove službe se je družina preselila v Pulj, kjer je Paula obiskovala nemško osnovno šolo. Leta 1901 je odšla v internat v St. Pöltnu. Leta 1905 se je vrnila v Pulj, tedaj pristanišče habsburške monarhije."
+        },
+        {
+          "it": "Nel 1910 una traduzione croata dei suoi primi versi uscì a Zagabria. Nello stesso anno la giovane poetessa scrisse in tedesco da Pola a Hermine Villinger. Le due lettere si conservano a Karlsruhe, fra le carte della destinataria. Nel 1913 Paula lasciò Pola per Monaco, dove si formò come infermiera della Croce Rossa. Durante la prima guerra mondiale lavorò in un ospedale militare a Vienna.",
+          "en": "A Croatian translation of her early verse appeared in Zagreb in 1910. That same year the young poet wrote to Hermine Villinger in German from Pula (Pola). The two letters are held in Karlsruhe among Villinger’s papers. In 1913 Paula left for Munich to train as a Red Cross nurse. During the First World War she worked at a military hospital in Vienna.",
+          "sl": "Leta 1910 je v Zagrebu izšel hrvaški prevod njenih zgodnjih pesmi. Istega leta je mlada pesnica iz Pulja v nemščini pisala Hermini Villinger. Pismi hranijo v Karlsruheju v zapuščini naslovnice. Leta 1913 je Paula odšla v München na šolanje za medicinsko sestro Rdečega križa. Med prvo svetovno vojno je delala v vojaški bolnišnici na Dunaju."
+        },
+        {
+          "it": "In Das Lied von der Wiederkehr una nave entra nel porto. La voce che parla vede la casa paterna e resta a bordo. La poesia uscì nel 1946, quando la città in cui Paula era cresciuta aveva già attraversato due guerre mondiali. Nel dicembre dello stesso anno la scrittrice inviò al ministero austriaco una proposta per le parole del nuovo inno. Il Consiglio dei ministri le approvò, con alcune modifiche, il 25 febbraio 1947. Paula morì a Vienna nel 1951. I frammenti autobiografici di Kindheit am Meer uscirono dopo la sua morte.",
+          "en": "In Das Lied von der Wiederkehr a ship enters a harbour. The speaker sees her father’s house and stays on board. The poem appeared in 1946, by which time the city where Paula had grown up had lived through two world wars. That December the writer sent the Austrian ministry her proposed words for the new national anthem. The cabinet adopted them, with some changes, on 25 February 1947. Paula died in Vienna in 1951. Her autobiographical fragments Kindheit am Meer appeared after her death.",
+          "sl": "V pesmi Das Lied von der Wiederkehr ladja pripluje v pristanišče. Lirski glas zagleda očetovo hišo in ostane na krovu. Pesem je izšla leta 1946, ko je mesto Paulinega otroštva preživelo že dve svetovni vojni. Decembra istega leta je pesnica avstrijskemu ministrstvu poslala predlog besedila nove himne. Vlada ga je z nekaj spremembami sprejela 25. februarja 1947. Paula je leta 1951 umrla na Dunaju. Njeni avtobiografski zapisi Kindheit am Meer so izšli po njeni smrti."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://data.onb.ac.at/nlv/nlv_lex/perslex/PQ/Preradovic_Paula.htm",
+          "https://istra.lzmk.hr/clanak/preradovic-paula-von",
+          "https://www.loc.gov/resource/ppmsc.09550/"
+        ],
+        [
+          "https://istra.lzmk.hr/clanak/preradovic-paula-von",
+          "https://zdjp.si/wp-content/uploads/2019/12/AH_27-2019-3-1.pdf#page=132",
+          "https://kalliope-verbund.info/DE-611-HS-600069"
+        ],
+        [
+          "https://data.onb.ac.at/nlv/nlv_lex/perslex/PQ/Preradovic_Paula.htm",
+          "https://hrcak.srce.hr/308748",
+          "https://zdjp.si/wp-content/uploads/2019/12/AH_27-2019-3-1.pdf#page=132",
+          "https://www.treccani.it/enciclopedia/paula-von-preradovic/",
+          "https://www.ris.bka.gv.at/JustizEntscheidung.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20101215_OGH0002_0040OB00171_10S0000_000&IncludeSelf=True",
+          "https://projekt-gutenberg.org/authors/paula-von-preradovi/books/ritter-tod-und-teufel/chapter/11/"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "Una biografia fra Pola, Vienna e il mare",
+          "en": "A life between Pula, Vienna and the sea",
+          "sl": "Življenje med Puljem, Dunajem in morjem"
+        },
+        "body": {
+          "it": "Il profilo distingue le fonti archivistiche e giudiziarie dalle ricostruzioni biografiche. Il catalogo Kalliope prova l’esistenza di due lettere spedite da Pola nel 1910, ma non ne rende disponibile il contenuto. Per il ritorno al porto, la poesia originale è affiancata a uno studio che la collega alla memoria di Pola.",
+          "en": "This profile separates archival and court records from later biographies. The Kalliope catalogue confirms two letters sent from Pola in 1910 but does not make their contents available. The original harbour poem is paired with scholarship that connects it to memories of Pula.",
+          "sl": "Profil ločuje arhivske in sodne zapise od poznejših biografskih pregledov. Katalog Kalliope potrjuje dve pismi, poslani iz Pulja leta 1910, njune vsebine pa ne razkriva. Izvirna pesem o pristanišču je povezana z raziskavo, ki jo umešča v spomin na Pulj."
+        },
+        "sourceUrl": "https://kalliope-verbund.info/DE-611-HS-600069"
+      },
+      "sources": [
+        {
+          "title": "Paula von Preradović · Nachlassverzeichnis",
+          "url": "https://data.onb.ac.at/nlv/nlv_lex/perslex/PQ/Preradovic_Paula.htm",
+          "by": "Literaturarchiv der Österreichischen Nationalbibliothek",
+          "date": {
+            "it": "Scheda biografica, gennaio 2010",
+            "en": "Biographical entry, January 2010",
+            "sl": "Biografsko geslo, januar 2010"
+          },
+          "detail": {
+            "it": "Fonte istituzionale per date, legami familiari, attività letteraria e riconoscimento come autrice dell’inno; la pagina rimanda alla ricerca del lascito, non pubblica i manoscritti.",
+            "en": "Institutional source for dates, family connections, literary work and her authorship of the anthem; the page links to the estate catalogue but does not publish manuscripts.",
+            "sl": "Institucionalni vir za datume, družinske vezi, literarno delo in avtorstvo himne; stran vodi do kataloga zapuščine, ne objavlja pa rokopisov."
+          }
+        },
+        {
+          "title": "Preradović, Paula von · Istarska enciklopedija",
+          "url": "https://istra.lzmk.hr/clanak/preradovic-paula-von",
+          "by": "Boris Dobrić · Leksikografski zavod Miroslav Krleža",
+          "date": {
+            "it": "Voce del 2005, edizione online",
+            "en": "2005 entry, online edition",
+            "sl": "Geslo iz leta 2005, spletna izdaja"
+          },
+          "detail": {
+            "it": "Ricostruisce le date della permanenza a Pola, la formazione, le prime poesie, le opere principali e la memoria autobiografica della città.",
+            "en": "Reconstructs her dates in Pola, education, first poems, major works and autobiographical memory of the city.",
+            "sl": "Rekonstruira obdobja bivanja v Pulju, šolanje, prve pesmi, glavna dela in avtobiografski spomin na mesto."
+          }
+        },
+        {
+          "title": "Cultural diversity vs. National-Socialist positions: Paula von Preradović",
+          "url": "https://zdjp.si/wp-content/uploads/2019/12/AH_27-2019-3-1.pdf#page=132",
+          "by": "Johann Georg Lughofer · Acta Histriae",
+          "date": {
+            "it": "2019 · vol. 27, n. 3, pp. 495–512",
+            "en": "2019 · vol. 27, no. 3, pp. 495–512",
+            "sl": "2019 · letn. 27, št. 3, str. 495–512"
+          },
+          "detail": {
+            "it": "Studio accademico che ricostruisce il rapporto della scrittrice con la Croazia e Pola e descrive la sua attività letteraria fra contesti nazionali e politici diversi.",
+            "en": "Academic study of the writer’s ties to Croatia and Pula and her literary work across different national and political contexts.",
+            "sl": "Znanstvena študija o pisateljičinih vezeh s Hrvaško in Puljem ter njenem literarnem delu v različnih narodnih in političnih okoliščinah."
+          }
+        },
+        {
+          "title": "Preradović, Paula von · Enciclopedia on line",
+          "url": "https://www.treccani.it/enciclopedia/paula-von-preradovic/",
+          "by": "Istituto della Enciclopedia Italiana Treccani",
+          "date": {
+            "it": "Voce enciclopedica online",
+            "en": "Online encyclopaedia entry",
+            "sl": "Spletno enciklopedično geslo"
+          },
+          "detail": {
+            "it": "Riferimento in italiano per la selezione delle opere poetiche e narrative e per la raccolta postuma Gesammelte Werke (1967).",
+            "en": "Italian-language reference for her poetry and prose titles and the posthumous collected works Gesammelte Werke (1967).",
+            "sl": "Italijanski enciklopedični vir za naslove pesniških in proznih del ter posmrtno zbirko Gesammelte Werke (1967)."
+          }
+        },
+        {
+          "title": "Bilder und Funktionen des Mittelmeeres bei Paula von Preradović",
+          "url": "https://hrcak.srce.hr/308748",
+          "by": "Johann Georg Lughofer · Germanistica Euromediterrae · University of Ljubljana",
+          "date": {
+            "it": "15 luglio 2019 · vol. 1, n. 1, pp. 109–131",
+            "en": "15 July 2019 · vol. 1, no. 1, pp. 109–131",
+            "sl": "15. julij 2019 · letn. 1, št. 1, str. 109–131"
+          },
+          "detail": {
+            "it": "Studio indipendente su paesaggio marino, memoria e opere. Rinvii puntuali ai frammenti di Kindheit am Meer (Gesammelte Werke, 1967, pp. 937–941) e a Das Lied von der Wiederkehr (1938; raccolta del 1946, pp. 18–19).",
+            "en": "Independent study of seascape, memory and literary work. It gives exact references to the Kindheit am Meer fragments (Gesammelte Werke, 1967, pp. 937–941) and Das Lied von der Wiederkehr (1938; 1946 collection, pp. 18–19).",
+            "sl": "Neodvisna študija morske pokrajine, spomina in literarnega dela. Navaja točne strani fragmentov Kindheit am Meer (Gesammelte Werke, 1967, str. 937–941) in pesmi Das Lied von der Wiederkehr (1938; zbirka iz leta 1946, str. 18–19)."
+          }
+        },
+        {
+          "title": "4 Ob 171/10s · Rechtssätze und Entscheidungstext",
+          "url": "https://www.ris.bka.gv.at/JustizEntscheidung.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20101215_OGH0002_0040OB00171_10S0000_000&IncludeSelf=True",
+          "by": "Oberster Gerichtshof · Rechtsinformationssystem des Bundes",
+          "date": {
+            "it": "15 dicembre 2010",
+            "en": "15 December 2010",
+            "sl": "15. december 2010"
+          },
+          "detail": {
+            "it": "La decisione riporta le date della bozza e dell’approvazione dell’inno. Per la detenzione durante la guerra, la scheda della Österreichische Nationalbibliothek indica il 1944, mentre lo studio di Acta Histriae indica il 1945; il profilo evita di scegliere una data senza ulteriore verifica.",
+            "en": "The judgment records the draft and approval dates for the anthem. On her wartime detention, the Austrian National Library gives 1944 while the Acta Histriae study gives 1945; this profile avoids choosing a year without further verification.",
+            "sl": "Sodba beleži datuma osnutka in potrditve himne. Glede vojne aretacije Avstrijska narodna knjižnica navaja leto 1944, študija Acta Histriae pa 1945; profil brez dodatnega preverjanja ne izbira enega leta."
+          }
+        },
+        {
+          "url": "https://www.loc.gov/resource/ppmsc.09550/",
+          "title": "Pola, Maximilian’s Monument, Istria, Austro-Hungary",
+          "by": "Library of Congress, Prints and Photographs Division · LC-DIG-ppmsc-09550",
+          "date": "1890–1900",
+          "detail": {
+            "it": "Il monumento a Massimiliano nel parco della Marina a Pola, circa 1890–1900. Sulla stampa si legge la didascalia italiana. Fotocromia n. 9974, Library of Congress, LC-DIG-ppmsc-09550.",
+            "en": "The Maximilian monument in the naval park at Pula (Pola), about 1890–1900. The print carries an Italian caption. Photochrom no. 9974, Library of Congress, LC-DIG-ppmsc-09550.",
+            "sl": "Maksimilijanov spomenik v mornariškem parku v Pulju okoli let 1890–1900. Na spodnjem robu odtisa je italijanski napis. Fotokrom št. 9974, Kongresna knjižnica ZDA, LC-DIG-ppmsc-09550."
+          }
+        },
+        {
+          "title": "Brief von Paula von Preradović an Hermine Villinger, 05.11.1910–15.11.1910",
+          "url": "https://kalliope-verbund.info/DE-611-HS-600069",
+          "by": "Badische Landesbibliothek · Nachlaß Hermine Villinger · Kalliope",
+          "date": {
+            "it": "5–15 novembre 1910 · record aggiornato il 6 maggio 2026",
+            "en": "5–15 November 1910 · record updated 6 May 2026",
+            "sl": "5.–15. november 1910 · zapis posodobljen 6. maja 2026"
+          },
+          "detail": {
+            "it": "Il catalogo descrive due lettere in tedesco, manoscritte, da Pola a Hermine Villinger; segnatura K 1832,5. La scheda archivistica non include immagini né trascrizioni: non si attribuiscono alle lettere contenuti non verificati.",
+            "en": "The catalogue describes two handwritten letters in German from Pola to Hermine Villinger, shelf mark K 1832,5. The archival record includes no images or transcriptions, so no unverified content is attributed to the letters.",
+            "sl": "Katalog opisuje dve rokopisni pismi v nemščini iz Pulja Hermine Villinger; signatura K 1832,5. Arhivski zapis ne vsebuje podob ali prepisov, zato pismoma ne pripisujemo nepreverjene vsebine."
+          }
+        },
+        {
+          "title": "Das Lied von der Wiederkehr · Ritter, Tod und Teufel",
+          "url": "https://projekt-gutenberg.org/authors/paula-von-preradovi/books/ritter-tod-und-teufel/chapter/11/",
+          "by": "Paula von Preradović · Österreichische Verlagsanstalt",
+          "date": {
+            "it": "Raccolta del 1946 · capitolo 11, testo digitalizzato",
+            "en": "1946 collection · chapter 11, digital text",
+            "sl": "Zbirka iz leta 1946 · 11. poglavje, digitalno besedilo"
+          },
+          "detail": {
+            "it": "Testo primario della poesia sul ritorno via mare, con il porto, i cantieri, la gru, la casa paterna e la scelta di non sbarcare. La poesia non nomina direttamente Pola.",
+            "en": "Primary text of the poem about returning by sea, with its harbour, shipyards, crane, father’s house and decision not to go ashore. The poem does not name Pula directly.",
+            "sl": "Primarno besedilo pesmi o vrnitvi po morju, pristanišču, ladjedelnicah, žerjavu, očetovi hiši in odločitvi, da ne gre na kopno. Pesem Pulja ne imenuje neposredno."
+          }
+        }
+      ]
+    },
+    {
+      "id": "zoran-music",
+      "name": "Zoran Mušič",
+      "placeId": "bukovica",
+      "otherPlaceIds": [
+        "trieste"
+      ],
+      "era": "occupazioni",
+      "when": {
+        "it": "1909–2005",
+        "sl": "1909–2005",
+        "en": "1909–2005"
+      },
+      "place": {
+        "it": "Boccavizza, Venezia e Dachau",
+        "en": "Bukovica (Boccavizza), Venice and Dachau",
+        "sl": "Bukovica, Benetke in Dachau"
+      },
+      "title": {
+        "it": "I disegni di Dachau e il ritorno alla pittura",
+        "en": "Drawing at Dachau and returning to paint",
+        "sl": "Risbe iz Dachaua in vrnitev k slikanju"
+      },
+      "intro": {
+        "it": "Due guerre segnarono la vita del pittore sloveno nato a Boccavizza. Da bambino dovette lasciare il Goriziano con la famiglia. Nel 1944 fu deportato da Venezia a Dachau. Disegnò ciò che vedeva e, un quarto di secolo più tardi, tornò su quei corpi con i mezzi della pittura.",
+        "en": "Two wars shaped the life of this Slovenian painter from Bukovica (Boccavizza). As a child he fled the Gorizia region with his family. In 1944 he was deported from Venice to Dachau. He drew what he saw and returned to those bodies in paint a quarter of a century later.",
+        "sl": "Slovenskemu slikarju iz Bukovice sta življenje zaznamovali dve vojni. Kot otrok je moral z družino zapustiti Goriško. Leta 1944 so ga iz Benetk deportirali v Dachau. Risal je, kar je videl, in se četrt stoletja pozneje k tem telesom vrnil v slikarstvu."
+      },
+      "headings": [
+        {
+          "it": "Una famiglia di insegnanti sul fronte dell’Isonzo",
+          "en": "A family of teachers on the Isonzo front",
+          "sl": "Učiteljska družina na soški fronti"
+        },
+        {
+          "it": "Quattro corpi su un foglio",
+          "en": "Four bodies on a sheet of paper",
+          "sl": "Štiri telesa na listu papirja"
+        },
+        {
+          "it": "Un quadro a distanza di ventinove anni",
+          "en": "A painting twenty-nine years later",
+          "sl": "Slika devetindvajset let pozneje"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "La scheda di Muzeji Slovenije colloca la nascita di Mušič il 12 febbraio 1909 a Bukovica, presso Gorica, e ricostruisce la famiglia degli insegnanti Anton e Marija. Nel 1915 il padre fu mobilitato in Galizia; Zoran, la madre e il fratello minore furono sfollati ad Arnače. Dopo il ritorno del 1918, la famiglia fu espulsa dal Litorale sloveno verso la Carinzia nel 1919 e, nel 1920, riparò nel Regno dei Serbi, Croati e Sloveni. Zoran proseguì gli studi a Maribor. Il racconto di questi trasferimenti deriva dal repertorio biografico museale, non da una singola testimonianza contemporanea.",
+          "sl": "Zapis Muzejev Slovenije navaja, da se je Mušič rodil 12. februarja 1909 v Bukovici pri Gorici, ter opisuje družino učiteljev Antona in Marije. Leta 1915 so očeta mobilizirali in poslali v Galicijo; Zorana, mater in mlajšega brata so razselili v Arnače. Po vrnitvi leta 1918 so družino leta 1919 izgnali s Primorske na Koroško, leta 1920 pa je zatočišče našla v Kraljevini Srbov, Hrvatov in Slovencev. Zoran je šolanje nadaljeval v Mariboru. Opis teh premikov temelji na muzejskem biografskem registru, ne na enem samem sočasnem pričevanju.",
+          "en": "The Museums of Slovenia record places Mušič’s birth on 12 February 1909 in Bukovica near Gorica and describes his teacher parents, Anton and Marija. In 1915 his father was mobilised to Galicia; Zoran, his mother and younger brother were displaced to Arnače. After their return in 1918, the family was expelled from the Slovene Littoral to Carinthia in 1919 and found refuge in the Kingdom of Serbs, Croats and Slovenes in 1920. Zoran continued his schooling in Maribor. This account of the movements comes from a museum biography, not a single contemporary testimony."
+        },
+        {
+          "it": "Nel 1944 viveva a Venezia. La Gestapo lo arrestò in ottobre. Passò per il carcere di Trieste e il 18 novembre fu deportato a Dachau. Poco prima della liberazione cominciò a disegnare i corpi dei prigionieri. Continuò anche nei giorni successivi. Nel 1995 donò al museo nazionale d’arte moderna di Parigi il foglio che oggi porta il numero AM 1995-336. Vi si riconoscono quattro corpi tracciati a matita seppia.",
+          "en": "In 1944 Mušič was living in Venice. The Gestapo arrested him in October. He was held in Trieste (Trst) and deported to Dachau on 18 November. Shortly before liberation he began to draw the prisoners’ bodies and continued in the days that followed. In 1995 he gave the French national museum of modern art the sheet now numbered AM 1995-336. It depicts four bodies in sepia pencil.",
+          "sl": "Leta 1944 je živel v Benetkah. Gestapo ga je oktobra aretiral. Zaprli so ga v Trstu in ga 18. novembra odpeljali v Dachau. Malo pred osvoboditvijo je začel risati telesa taboriščnikov in s tem nadaljeval tudi v naslednjih dneh. Leta 1995 je francoskemu nacionalnemu muzeju moderne umetnosti podaril list, ki nosi inventarno številko AM 1995-336. Na njem so s svinčnikom v barvi sepije narisana štiri telesa."
+        },
+        {
+          "it": "Nel 1970, tra Venezia e Parigi, riprese quei soggetti nel ciclo Nous ne sommes pas les derniers. La Narodna galerija conserva una tela firmata «MUSIC 74». Il pittore aveva cominciato il ciclo mentre nuove guerre rimettevano in discussione la speranza che il campo fosse stato l’ultimo episodio di violenza di massa. Morì a Venezia nel 2005.",
+          "en": "In 1970, working between Venice and Paris, Mušič returned to these figures in the series Nous ne sommes pas les derniers. The National Gallery of Slovenia holds a canvas signed “MUSIC 74”. He began the series as new wars called into question the hope that the camps would mark the end of mass violence. He died in Venice in 2005.",
+          "sl": "Leta 1970, ko je delal med Benetkami in Parizom, se je k tem figuram vrnil s ciklom Nismo poslednji. Narodna galerija hrani platno s podpisom »MUSIC 74«. Cikel je začel v času, ko so nove vojne omajale upanje, da se bo s taborišči končalo tudi množično nasilje. Umrl je leta 2005 v Benetkah."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://museums.si/sl-si/Domov/Avtorji/Avtor?id=17493",
+          "https://www.bsi.si/sl/gotovina/numizmatika/100-letnica-rojstva-slikarja-zorana-musica-2009"
+        ],
+        [
+          "https://www.lombardiabeniculturali.it/blog/percorsi/arte-memoria-testimonianza-nelle-opere-di-cinque-artisti-italiani/3-5-zoran-music/",
+          "https://www.centrepompidou.fr/en/ressources/oeuvre/cx9ABg"
+        ],
+        [
+          "https://www.ng-slo.si/si/stalna-zbirka/od-1918-dalje/nismo-poslednji-nous-ne-sommes-pas-les-derniers-zoran-music?workId=4019",
+          "https://www.mahj.org/sites/default/files/2025-01/DP%20Zoran%20Music_4.pdf#page=2",
+          "https://museums.si/sl-si/Domov/Avtorji/Avtor?id=17493"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "Dachau · disegno firmato e datato 1945",
+          "sl": "Dachau · risba s podpisom in letnico 1945",
+          "en": "Dachau · drawing signed and dated 1945"
+        },
+        "body": {
+          "it": "Il Centre Pompidou registra il foglio come AM 1995-336, matita seppia su carta, titolo principale Dachau e titolo dato Quatre corps. L’iscrizione in basso a sinistra è «Music / Dachau / 1945». La scheda non fornisce un giorno preciso di esecuzione.",
+          "sl": "Centre Pompidou vodi list pod oznako AM 1995-336, sepija na papirju, z glavnim naslovom Dachau in danim naslovom Quatre corps. Napis spodaj levo se glasi »Music / Dachau / 1945«. Zapis ne navaja točnega dneva nastanka.",
+          "en": "The Centre Pompidou records the sheet as AM 1995-336, sepia pencil on paper, main title Dachau and given title Quatre corps. The lower-left inscription reads “Music / Dachau / 1945.” The record gives no exact execution date."
+        },
+        "sourceUrl": "https://www.centrepompidou.fr/en/ressources/oeuvre/cx9ABg"
+      },
+      "sources": [
+        {
+          "id": "museums-si-music",
+          "title": "Zoran Mušič",
+          "url": "https://museums.si/sl-si/Domov/Avtorji/Avtor?id=17493",
+          "by": "Muzeji Slovenije",
+          "date": {
+            "it": "Scheda online consultata il 2 dicembre 2026",
+            "sl": "Spletni zapis, pregledan 2. decembra 2026",
+            "en": "Online record consulted 2 December 2026"
+          },
+          "detail": {
+            "it": "Fonte principale per il villaggio di nascita e la cronologia degli spostamenti familiari.",
+            "sl": "Osrednji vir za rojstno vas in kronologijo družinskih premikov.",
+            "en": "Primary source for the birthplace village and chronology of family movements."
+          }
+        },
+        {
+          "id": "bsi-music",
+          "title": "100-letnica rojstva slikarja Zorana Mušiča",
+          "url": "https://www.bsi.si/sl/gotovina/numizmatika/100-letnica-rojstva-slikarja-zorana-musica-2009",
+          "by": "Banka Slovenije",
+          "date": {
+            "it": "2009",
+            "sl": "2009",
+            "en": "2009"
+          },
+          "detail": {
+            "it": "La Banca di Slovenia conferma la nascita a Bukovica presso Gorica, la doppia espulsione della famiglia e il ritorno in Slovenia nel 1945.",
+            "sl": "Banka Slovenije potrjuje rojstvo v Bukovici pri Gorici, dvojno izselitev družine in Mušičevo vrnitev v Slovenijo leta 1945.",
+            "en": "The Bank of Slovenia confirms his birth in Bukovica near Gorica, the family’s repeated displacement and his return to Slovenia in 1945."
+          }
+        },
+        {
+          "id": "lombardia-beni-culturali-music",
+          "title": "Zoran Mušič · Arte, memoria e testimonianza nelle opere di cinque artisti",
+          "url": "https://www.lombardiabeniculturali.it/blog/percorsi/arte-memoria-testimonianza-nelle-opere-di-cinque-artisti-italiani/3-5-zoran-music/",
+          "by": "Regione Lombardia · Lombardia Beni Culturali",
+          "date": {
+            "it": "Percorso istituzionale online consultato il 2 dicembre 2026",
+            "sl": "Institucionalna spletna predstavitev, pregledana 2. decembra 2026",
+            "en": "Institutional online feature consulted 2 December 2026"
+          },
+          "detail": {
+            "it": "Fonte italiana per arresto, trasferimento a Dachau il 18 novembre 1944 e ciclo del 1970.",
+            "sl": "Italijanski vir za aretacijo, deportacijo v Dachau 18. novembra 1944 in cikel iz leta 1970.",
+            "en": "Italian source for the arrest, deportation to Dachau on 18 November 1944 and the 1970 cycle."
+          }
+        },
+        {
+          "id": "pompidou-dachau-1945",
+          "title": "Dachau · Zoran Music",
+          "url": "https://www.centrepompidou.fr/en/ressources/oeuvre/cx9ABg",
+          "by": "Centre Pompidou · Musée national d’art moderne",
+          "date": {
+            "it": "Opera del 1945; scheda consultata il 2 dicembre 2026",
+            "sl": "Delo iz leta 1945; zapis pregledan 2. decembra 2026",
+            "en": "Work dated 1945; record consulted 2 December 2026"
+          },
+          "detail": {
+            "it": "Scheda AM 1995-336, iscrizione firmata «Music / Dachau / 1945»; il museo accredita © ADAGP, Paris e la fotografia d’archivio.",
+            "sl": "Zapis AM 1995-336, podpis »Music / Dachau / 1945«; muzej navaja © ADAGP, Paris in fotografske kredite.",
+            "en": "Record AM 1995-336, signed inscription “Music / Dachau / 1945”; the museum credits © ADAGP, Paris and the archival photograph."
+          },
+          "rights": {
+            "it": "Nessuna licenza aperta individuata; non incorporare la riproduzione senza permesso.",
+            "sl": "Odprta licenca ni navedena; reprodukcije ne vključiti brez dovoljenja.",
+            "en": "No open licence identified; do not embed the reproduction without permission."
+          }
+        },
+        {
+          "id": "hdbg-interview-music",
+          "title": "Zoran Mušič · Lebensgeschichtliches Zeitzeugeninterview",
+          "url": "https://hdbg.eu/zeitzeugen/detail/kz-dachau/zoran-music/183",
+          "by": "Haus der Bayerischen Geschichte",
+          "date": {
+            "it": "Intervista biografica; la pagina riporta 13 ottobre 2000 e 13 ottobre 2001",
+            "sl": "Biografski intervju; stran navaja 13. oktober 2000 in 13. oktober 2001",
+            "en": "Biographical interview; the page gives 13 October 2000 and 13 October 2001"
+          },
+          "detail": {
+            "it": "Un’ora in tedesco e francese; la descrizione e i metadati discordano sull’anno, che qui resta irrisolto.",
+            "sl": "Enourni intervju v nemščini in francoščini; opis in metapodatki se ne ujemajo glede leta, ki tu ostaja nerešeno.",
+            "en": "One hour in German and French; the description and metadata disagree on the year, which remains unresolved here."
+          }
+        },
+        {
+          "id": "mahj-music-2025",
+          "title": "Zoran Music : Nous ne sommes pas les derniers · Dossier de presse",
+          "url": "https://www.mahj.org/sites/default/files/2025-01/DP%20Zoran%20Music_4.pdf#page=2",
+          "by": "Musée d’art et d’histoire du Judaïsme",
+          "date": {
+            "it": "Dossier della mostra 28 gennaio–15 giugno 2025",
+            "sl": "Gradivo razstave 28. januar–15. junij 2025",
+            "en": "Exhibition dossier, 28 January–15 June 2025"
+          },
+          "detail": {
+            "it": "Distingue i disegni di Dachau dal ciclo successivo e collega quest’ultimo anche a guerre e massacri degli anni Settanta.",
+            "sl": "Ločuje dachavske risbe od poznejšega cikla in slednjega povezuje tudi z vojnami in množičnimi poboji sedemdesetih let.",
+            "en": "Distinguishes the Dachau drawings from the later cycle and also relates the latter to wars and massacres of the 1970s."
+          }
+        },
+        {
+          "id": "ngs-music-1974",
+          "title": "Nismo poslednji (Nous ne sommes pas les derniers) · Zoran Mušič",
+          "url": "https://www.ng-slo.si/si/stalna-zbirka/od-1918-dalje/nismo-poslednji-nous-ne-sommes-pas-les-derniers-zoran-music?workId=4019",
+          "by": "Narodna galerija",
+          "date": {
+            "it": "Opera del 1974; scheda consultata il 2 dicembre 2026",
+            "sl": "Delo iz leta 1974; zapis pregledan 2. decembra 2026",
+            "en": "Work dated 1974; record consulted 2 December 2026"
+          },
+          "detail": {
+            "it": "Acrilico su tela, 46 × 33 cm, firmato e datato «MUSIC 74», collezione Ljuban, Milada e Vanda Mušič.",
+            "sl": "Akril na platnu, 46 × 33 cm, podpisan in datiran »MUSIC 74«, zbirka Ljubana, Milade in Vande Mušič.",
+            "en": "Acrylic on canvas, 46 × 33 cm, signed and dated “MUSIC 74,” Ljuban, Milada and Vanda Mušič Collection."
+          },
+          "rights": {
+            "it": "La Galleria richiede il permesso della Galleria o dei proprietari per riutilizzare le opere riprodotte sul sito.",
+            "sl": "Galerija za ponovno uporabo objavljenih umetnin zahteva dovoljenje galerije ali lastnikov.",
+            "en": "The Gallery requires permission from the Gallery or owners to reuse artworks reproduced on its website."
+          },
+          "licenseUrl": "https://www.ng-slo.si/en/about-the-national-gallery-of-slovenia/terms-of-use"
+        }
+      ],
+      "publishedOn": "2026-12-02"
+    }
+  ]
+}

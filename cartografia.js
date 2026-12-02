@@ -40,6 +40,7 @@ const satelliteMap = {
   licenseText: "CC BY-NC-SA 4.0",
   spots: [
     {id:"gorizia",label:"Gorizia",lon:13.62381075,lat:45.94329995,lx:30,ly:5,align:"start",mobile:{lx:1.5,ly:14.2,align:"start"}},
+    {id:"bukovica",label:"Boccavizza",mapLabels:{it:"Boccavizza",sl:"Bukovica",en:"Bukovica / Boccavizza"},mapLabelLines:{en:["Bukovica /","Boccavizza"]},lon:13.66935,lat:45.90043,lx:22,ly:16,align:"end",mobile:{lx:50,ly:22,align:"center"}},
     {id:"borovnica",label:"Borovnica",lon:14.36444,lat:45.91752,lx:48,ly:8,align:"start",mobile:{lx:98.5,ly:4,align:"end"}},
     {id:"cerkno",label:"Circhina",mapLabels:{it:"Circhina",sl:"Cerkno",en:"Cerkno / Circhina"},lon:13.9833333,lat:46.1166667,lx:36,ly:10,align:"start",mobile:{lx:50,ly:14.2,align:"center"}},
     {id:"trieste",label:"Trieste",lon:13.7685138889,lat:45.6493166667,lx:34,ly:17,align:"start",mobile:{lx:1.5,ly:34.6,align:"start"}},
@@ -80,10 +81,11 @@ const satelliteMap = {
 
 const storyGulfMap = {
   src:"assets/golfo-storie.webp", small:"assets/golfo-storie-mobile.webp", width:1200, height:1116,
-  alt:"Veduta satellitare del golfo di Trieste, da Gorizia e Monfalcone a Trieste, Capodistria e Isola. Nord in alto.",
+  alt:"Veduta satellitare del golfo di Trieste, da Gorizia e Boccavizza alla costa tra Monfalcone e Isola. Nord in alto.",
   bounds:{west:13.12,south:45.42,east:14.06,north:46.03},
   spots:[
     {id:"gorizia",label:"Gorizia",lon:13.62381075,lat:45.94329995,lx:47,ly:10,align:"end",mobile:{lx:47,ly:10,align:"end"}},
+    {...satelliteMap.spots.find(spot=>spot.id==="bukovica"),lx:66,ly:20,align:"start",mobile:{lx:67,ly:20,align:"start"}},
     {id:"monfalcone",label:"Monfalcone",lon:13.53292,lat:45.80463,lx:35,ly:35,align:"end",mobile:{lx:35,ly:39,align:"end"}},
     {id:"trieste",label:"Trieste",lon:13.7685138889,lat:45.6493166667,lx:74,ly:56,align:"start",mobile:{lx:74,ly:54,align:"start"}},
     {...satelliteMap.spots.find(spot=>spot.id==="basovizza"),lx:90,ly:68,align:"end",mobile:{lx:91,ly:64,align:"end"}},

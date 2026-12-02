@@ -1,5 +1,35 @@
 [
   {
+    "it": "Veduta satellitare del golfo di Trieste, da Gorizia e Boccavizza alla costa tra Monfalcone e Isola. Nord in alto.",
+    "en": "Satellite view of the Gulf of Trieste, from Gorizia (Gorica) and Bukovica (Boccavizza) to the coast between Monfalcone (Tržič) and Izola (Isola). North is at the top.",
+    "sl": "Satelitski posnetek Tržaškega zaliva, od Gorice in Bukovice do obale med Tržičem in Izolo. Sever je zgoraj."
+  },
+  {
+    "it": "Cerca un luogo sulla carta",
+    "en": "Find a place on the map",
+    "sl": "Poiščite kraj na zemljevidu"
+  },
+  {
+    "it": "Nome storico o in un’altra lingua",
+    "en": "Historical name or name in another language",
+    "sl": "Staro ime ali ime v drugem jeziku"
+  },
+  {
+    "it": "Cancella",
+    "en": "Clear",
+    "sl": "Počisti"
+  },
+  {
+    "it": "Luoghi trovati",
+    "en": "Places found",
+    "sl": "Najdeni kraji"
+  },
+  {
+    "it": "Nessun luogo trovato. Prova un altro nome.",
+    "en": "No places found. Try another name.",
+    "sl": "Ni zadetkov. Poskusite z drugim imenom."
+  },
+  {
     "it": "Che cosa ricordavano i bambini che lasciarono Pola?",
     "en": "What did the children who left Pula (Pola) remember?",
     "sl": "Česa so se spominjali otroci, ki so zapustili Pulj?"

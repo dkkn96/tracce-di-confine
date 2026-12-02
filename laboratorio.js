@@ -757,7 +757,8 @@ document.addEventListener("click", event => {
   if (marker) {
     const point = document.getElementById("story-point-" + marker.dataset.storyPoint);
     const fallback = document.getElementById("story-place-link-" + marker.dataset.storyPoint);
-    const destination = point?.getClientRects().length ? point : fallback;
+    const destination = point?.getClientRects().length ? point :
+      fallback?.getClientRects().length ? fallback : document.getElementById("story-place-find");
     if (destination) { destination.focus({preventScroll:true}); destination.scrollIntoView({block:"center"}); }
     return;
   }

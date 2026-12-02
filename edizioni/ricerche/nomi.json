@@ -2198,6 +2198,105 @@
           }
         }
       ]
+    },
+    {
+      "id": "bukovica",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Boccavizza"
+        },
+        {
+          "lang": "sl",
+          "name": "Bukovica"
+        },
+        {
+          "lang": "en",
+          "name": "Bukovica / Boccavizza"
+        }
+      ],
+      "note": {
+        "it": "Il catasto giuseppino registra il paese con il nome «Boccavizza». Oggi il comune sloveno di Renče-Vogrsko lo indica come «Bukovica». Si trova nella bassa valle del Vipacco, dove Zoran Mušič nacque nel 1909.",
+        "en": "The Josephine cadastre records the village as “Boccavizza”. Today the Slovenian municipality of Renče-Vogrsko lists it as “Bukovica”. Zoran Mušič was born in this village in the lower Vipava Valley in 1909.",
+        "sl": "V jožefinskem katastru je naselje vpisano kot »Boccavizza«. Občina Renče-Vogrsko ga danes vodi pod imenom Bukovica. V tej vasi v spodnji Vipavski dolini se je leta 1909 rodil Zoran Mušič."
+      },
+      "mapEntry": {
+        "region": {
+          "it": "Bassa valle del Vipacco · Goriziano",
+          "en": "Lower Vipava Valley · Goriška / Gorizia region",
+          "sl": "Spodnja Vipavska dolina · Goriška"
+        },
+        "years": {
+          "it": "1909–1920 · Le origini e gli spostamenti di Zoran Mušič",
+          "en": "1909–1920 · Zoran Mušič’s roots and family displacements",
+          "sl": "1909–1920 · Korenine in premiki družine Zorana Mušiča"
+        },
+        "intro": {
+          "it": "Boccavizza è un paese della bassa valle del Vipacco, nel comune sloveno di Renče-Vogrsko. Vi nacque Zoran Mušič il 12 febbraio 1909. Il punto sulla carta indica il centro dell’abitato.",
+          "en": "Bukovica (Boccavizza) is a village in the lower Vipava Valley, in the Slovenian municipality of Renče-Vogrsko. Zoran Mušič was born here on 12 February 1909. The point on the map marks the village centre.",
+          "sl": "Bukovica je vas v spodnji Vipavski dolini, v občini Renče-Vogrsko. Tu se je 12. februarja 1909 rodil Zoran Mušič. Točka na zemljevidu označuje središče vasi."
+        },
+        "text": {
+          "it": "La carta comunale permette di situare il paese rispetto a Gorizia. Per la posizione del segnaposto si è usato il centro di Boccavizza indicato in OpenStreetMap, a 45,90043° N e 13,66935° E.",
+          "en": "The municipal map shows where the village lies in relation to Gorizia (Gorica). The marker follows the village centre recorded by OpenStreetMap at 45.90043° N, 13.66935° E.",
+          "sl": "Občinski zemljevid prikazuje lego Bukovice glede na Gorico. Oznaka na karti sledi koordinatam središča vasi v zbirki OpenStreetMap, 45,90043° severno in 13,66935° vzhodno."
+        },
+        "people": [
+          "zoran-music"
+        ]
+      },
+      "sources": [
+        {
+          "title": "Bukovica · OpenStreetMap node 60952965",
+          "url": "https://www.openstreetmap.org/node/60952965",
+          "by": "OpenStreetMap contributors",
+          "detail": {
+            "it": "Il nodo cartografico è classificato place=village; le coordinate pubblicate sono 45.90043° N, 13.66935° E e indicano il centro del paese.",
+            "en": "The mapped node is tagged place=village; its published coordinates are 45.90043° N, 13.66935° E and mark the village centre.",
+            "sl": "Kartografska točka ima oznako place=village; objavljeni koordinati sta 45,90043° N, 13,66935° E in označujeta središče naselja."
+          }
+        },
+        {
+          "title": "Bukovica · public map and settlement record",
+          "url": "https://mapcarta.com/18751792",
+          "by": "Mapcarta · OpenStreetMap data",
+          "detail": {
+            "it": "La scheda cartografica identifica Bukovica come villaggio nel comune di Renče-Vogrsko, riporta il nodo OpenStreetMap 60952965 e le coordinate usate nel punto.",
+            "en": "The map record identifies Bukovica as a village in Renče-Vogrsko, lists OpenStreetMap node 60952965 and gives the coordinates used for the marker.",
+            "sl": "Kartografski zapis označuje Bukovico kot naselje v občini Renče-Vogrsko, navaja točko OpenStreetMap 60952965 in koordinate uporabljene za označbo."
+          }
+        },
+        {
+          "title": "Pregledna karta Občine Renče-Vogrsko · sheet 3",
+          "url": "https://www.rence-vogrsko.si/mma/Grafi__ni_del.pdf/2026012907175718/?m=1769667477#page=3",
+          "by": "Občina Renče-Vogrsko · DTK 50, Geodetska uprava Republike Slovenije, 2025",
+          "detail": {
+            "it": "La carta topografica comunale localizza Bukovica tra gli insediamenti del comune di Renče-Vogrsko.",
+            "en": "The municipal topographic map locates Bukovica among the settlements in Renče-Vogrsko municipality.",
+            "sl": "Občinski topografski zemljevid umešča Bukovico med naselja v občini Renče-Vogrsko."
+          }
+        },
+        {
+          "title": "Catasto Giuseppino · voce Boccavizza",
+          "url": "https://archiviodistatogorizia.cultura.gov.it/wp-content/uploads/2021/03/Catasto-Giuseppino-Schede-toponomastiche.pdf#page=9",
+          "by": "Archivio di Stato di Gorizia",
+          "detail": {
+            "it": "La scheda registra il nome Boccavizza e le forme cartografiche «Boccavizza (Bukovica)» nelle carte del 1917 e del 1967.",
+            "en": "The entry records the name Boccavizza and the map forms “Boccavizza (Bukovica)” on the 1917 and 1967 sheets.",
+            "sl": "Geslo navaja ime Boccavizza in kartografski obliki »Boccavizza (Bukovica)« na listih iz let 1917 in 1967."
+          }
+        },
+        {
+          "title": "Zoran Mušič · National Gallery of Slovenia",
+          "url": "https://www.ng-slo.si/en/permanent-collection/from-1918-onwards/zoran-music?authorId=520&tab=collections",
+          "by": "National Gallery of Slovenia",
+          "detail": {
+            "it": "La scheda biografica della collezione indica Bukovica presso Gorizia come luogo di nascita di Mušič.",
+            "en": "The collection biography gives Bukovica near Gorizia as Mušič’s birthplace.",
+            "sl": "Biografski zapis zbirke navaja Bukovico pri Gorici kot Mušičev rojstni kraj."
+          }
+        }
+      ]
     }
   ],
   "storyPlaces": [
@@ -2621,6 +2720,26 @@
       "nameSource": {
         "title": "City Details – Zagreb",
         "url": "https://ungegn.un.org/dashboard/cities/details?id=153"
+      }
+    },
+    {
+      "place": "Boccavizza",
+      "id": "bukovica",
+      "note": {
+        "it": "Il catasto giuseppino registra il paese con il nome «Boccavizza». Oggi il comune sloveno di Renče-Vogrsko lo indica come «Bukovica». Si trova nella bassa valle del Vipacco, dove Zoran Mušič nacque nel 1909.",
+        "en": "The Josephine cadastre records the village as “Boccavizza”. Today the Slovenian municipality of Renče-Vogrsko lists it as “Bukovica”. Zoran Mušič was born in this village in the lower Vipava Valley in 1909.",
+        "sl": "V jožefinskem katastru je naselje vpisano kot »Boccavizza«. Občina Renče-Vogrsko ga danes vodi pod imenom Bukovica. V tej vasi v spodnji Vipavski dolini se je leta 1909 rodil Zoran Mušič."
+      },
+      "people": [
+        "zoran-music"
+      ],
+      "study": [
+        "versi-memorie-disegni",
+        "zoran-music"
+      ],
+      "nameSource": {
+        "title": "Catasto Giuseppino · voce Boccavizza",
+        "url": "https://archiviodistatogorizia.cultura.gov.it/wp-content/uploads/2021/03/Catasto-Giuseppino-Schede-toponomastiche.pdf#page=9"
       }
     }
   ]
