@@ -492,6 +492,10 @@ function positionMapLinks() {
   Object.assign(mapHotspots.style,{width:width+"px",height:height+"px",left:enlarged ? "0px" : (stage.clientWidth-width)/2+"px",top:enlarged ? "0px" : (stage.clientHeight-height)/2+"px"});
 }
 new ResizeObserver(positionMapLinks).observe(stage);
+function satellitePlaceInRoute() {
+  const [route, section, place] = currentRoute.split("/");
+  return route === "luoghi" ? section : place;
+}
 function setPlateZoom(enlarged) {
   if (enlarged) {
     const item = plates[plateTrigger.dataset.openPlate];
@@ -508,8 +512,9 @@ function setPlateZoom(enlarged) {
   const displayed = plateTrigger && plates[plateTrigger.dataset.openPlate];
   if (displayed?.nativeZoom) viewerZoom.textContent = enlarged ? "Adatta allo schermo" : "Leggi a piena risoluzione";
   if (enlarged && showingMap) {
-    const place = currentRoute.startsWith("luoghi/") ? currentRoute.split("/")[1] : currentRoute.split("/")[2];
-    const point = satelliteMap.spots.find(spot => spot.id === place) || satelliteMap.spots.find(spot => spot.id === "trieste");
+    const place = satellitePlaceInRoute();
+    const spot = satelliteMap.spots.find(spot => spot.id === place) || satelliteMap.spots.find(spot => spot.id === "trieste");
+    const point = storyPosition(spot,satelliteMap.bounds);
     stage.scrollTo(viewerImage.offsetWidth * point.x / 100 - stage.clientWidth / 2,
       viewerImage.offsetHeight * point.y / 100 - stage.clientHeight / 2);
   } else if (enlarged && displayed?.nativeZoom) {
@@ -529,7 +534,7 @@ function openPlate(button) {
   viewerZoom.textContent = isMap ? "Leggi i toponimi" : "Dettaglio 2×";
   const placesNav = viewer.querySelector(".viewer-places");
   placesNav.hidden = !isMap;
-  mapHotspots.innerHTML = isMap ? satelliteLabels(currentRoute.split("/")[2]) : "";
+  mapHotspots.innerHTML = isMap ? satelliteLabels(satellitePlaceInRoute()) : "";
   placesNav.innerHTML = isMap ? `<h3>Luoghi sulla carta</h3>${placeRows()}` : "";
   viewer.querySelector("#plate-title").textContent = item.title;
   viewer.querySelector(".viewer-caption").innerHTML = escapeText(item.caption) +

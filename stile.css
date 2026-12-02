@@ -480,9 +480,9 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
 .satellite-all{display:inline-flex;gap:.45rem;align-items:center;min-height:44px;cursor:pointer}
 .satellite-all input{width:1.1rem;height:1.1rem;accent-color:var(--green)}
 .satellite-section:not(:has([data-satellite-names]:checked)) .satellite-extra{display:none}
-.satellite-labels .satellite-current-dot{width:.84rem;height:.84rem;background:#fff2b3;outline:2px solid #132f29}
-.satellite-labels .map-place-name.is-selected{z-index:3;min-height:36px;padding:0 .4rem;color:#fff4bb;background:#16332ce8;border:1px solid #ffdc80}
-.satellite-labels .map-leaders .satellite-current{stroke:#ffe084;stroke-width:2}
+:is(.satellite-labels,.map-hotspots) .satellite-current-dot{width:.84rem;height:.84rem;background:#fff2b3;outline:2px solid #132f29}
+:is(.satellite-labels,.map-hotspots) .map-place-name.is-selected{z-index:3;min-height:36px;padding:0 .4rem;color:#fff4bb;background:#16332ce8;border:1px solid #ffdc80}
+:is(.satellite-labels,.map-hotspots) .map-leaders .satellite-current{stroke:#ffe084;stroke-width:2}
 @media(max-width:850px){.satellite-controls{align-items:flex-start}.satellite-controls>label:first-child{flex-basis:100%}.satellite-labels .map-place-name{min-height:26px}}
 .satellite-labels{position:absolute;inset:0;pointer-events:none}
 .map-hotspots{position:absolute;pointer-events:none}
