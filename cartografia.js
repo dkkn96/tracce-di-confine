@@ -106,7 +106,7 @@ function storyGulfPosition(spot) {
 
 const storyRegionalMap = {
   src:"assets/istria-quarnaro-eox-2025.jpg", small:"assets/istria-quarnaro-eox-2025-750.webp", width:1280, height:1200,
-  alt:"Mosaico satellitare dell’Istria e del Quarnaro, con Parenzo, Santa Domenica di Visinada, Beram, Pisino, Pola, Albona, Fiume, Lipa e Kampor. Nord in alto.",
+  alt:"Veduta satellitare dell’Istria e del Quarnaro. Parenzo è sulla costa occidentale, Pola a sud, Fiume e l’isola di Arbe a est. Nord in alto.",
   bounds:{west:13.5382088,south:44.690395,east:14.8634601,north:45.5669201},
   attribution:"EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2025)",
   licenseUrl:"https://creativecommons.org/licenses/by-nc-sa/4.0/", licenseText:"CC BY-NC-SA 4.0",

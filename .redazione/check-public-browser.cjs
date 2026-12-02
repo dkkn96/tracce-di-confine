@@ -443,6 +443,12 @@ async function waitForStoryPlaceIndex(page, lang, scale) {
       && searchLabel?.textContent.trim() === label
       && list.querySelectorAll('a[id^="story-place-link-"]').length > 0;
   }, { expectedScale: scale, label: copy.label }, { timeout: 20000 });
+  const caption = await page.locator('.people-map-figure figcaption > span').first().innerText();
+  const captionPrefix = { it: 'Veduta satellitare', en: 'Satellite view', sl: 'Satelitski posnetek' }[lang];
+  assert.ok(caption.startsWith(captionPrefix), lang + ' ' + scale + ' map caption uses the wrong language: ' + caption);
+  const alt = await page.locator('#story-map img').getAttribute('alt');
+  const altPrefix = { it: 'Veduta satellitare', en: 'Satellite view', sl: 'Satelitski' }[lang];
+  assert.ok(alt.startsWith(altPrefix), lang + ' ' + scale + ' map image description uses the wrong language: ' + alt);
 }
 
 async function checkStoryPlaceSearch(browser, lang) {

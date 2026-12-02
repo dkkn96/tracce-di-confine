@@ -218,10 +218,10 @@ function paintStoryPlace(id, scale = "adriatico") {
   }
   settleStoryMapLeaders();
   paintStoryPlaceIndex(scale);
-  const credit = scale === "golfo" ? "Veduta satellitare del Golfo di Trieste · Sentinel-2 2025 · nord in alto. " :
-    scale === "istria-quarnaro" ? "Veduta satellitare dell’Istria e del Quarnaro · Sentinel-2 2025 · nord in alto. " :
-    "Veduta satellitare dalla pianura friulana a Spalato · Sentinel-2 2025 · nord in alto. ";
-  main.querySelector(".people-map-figure figcaption").innerHTML = credit + satelliteCredit();
+  const credit = scale === "golfo" ? "Veduta satellitare del Golfo di Trieste · Sentinel-2 2025 · nord in alto." :
+    scale === "istria-quarnaro" ? "Veduta satellitare dell’Istria e del Quarnaro · Sentinel-2 2025 · nord in alto." :
+    "Veduta satellitare dalla pianura friulana a Spalato · Sentinel-2 2025 · nord in alto.";
+  main.querySelector(".people-map-figure figcaption").innerHTML = `<span>${credit}</span> ${satelliteCredit()}`;
   if (!id) {
     const title = scale === "golfo" ? "Golfo di Trieste" : scale === "istria-quarnaro" ? "Istria e Quarnaro" : "Adriatico orientale";
     const description = scale === "golfo" ? "Questa inquadratura ingrandisce Gorizia, Monfalcone, Trieste, Capodistria e Isola. Scegli un nome nell’elenco per leggere le storie documentate in ciascun luogo." :
