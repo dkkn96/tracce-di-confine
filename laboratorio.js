@@ -319,7 +319,7 @@ function sourceLinks(ids) {
   return `<div class="study-refs"><span>Riferimenti</span>${ids.map(id=>externalLink(sources[id].url,sources[id].title)).join("")}</div>`;
 }
 function linkedFilms(route) {
-  return relatedFilmList(atlasVideosByRoute[route], escapeText, window.atlasEdition?.asset);
+  return relatedFilmList(atlasVideosByRoute[route], escapeText, window.atlasEdition?.asset, document.documentElement.lang);
 }
 function readerCrumbs(route,label,last) {
   return `<nav class="crumbs" aria-label="Posizione"><a href="#inizio">Atlante</a><span aria-hidden="true">/</span><a href="#${route}">${label}</a><span aria-hidden="true">/</span><span aria-current="page">${last}</span></nav>`;

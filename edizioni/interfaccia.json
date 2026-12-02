@@ -633,5 +633,60 @@
     "it": "Vergarolla – La strage cancellata, scheda di programmazione",
     "en": "Programme listing for Vergarolla – La strage cancellata",
     "sl": "Spored s podatki o filmu Vergarolla – La strage cancellata"
+  },
+  {
+    "it": "Cerca negli studi",
+    "en": "Search the research guides",
+    "sl": "Iskanje po študijah"
+  },
+  {
+    "it": "Trova uno studio",
+    "en": "Find a research guide",
+    "sl": "Poiščite študijo"
+  },
+  {
+    "it": "Titolo, luogo, persona o fonte",
+    "en": "Title, place, person or source",
+    "sl": "Naslov, kraj, oseba ali vir"
+  },
+  {
+    "it": "Azzera la ricerca",
+    "en": "Clear search",
+    "sl": "Počisti iskanje"
+  },
+  {
+    "it": "Studi trovati",
+    "en": "Guides found",
+    "sl": "Število najdenih študij"
+  },
+  {
+    "it": "Nessuno studio corrisponde alla ricerca.",
+    "en": "No research guide matches your search.",
+    "sl": "Nobena študija ne ustreza vašemu iskanju."
+  },
+  {
+    "it": "Cerca fra gli studi per titolo, luogo o persona. Più sotto, la guida alle fonti riunisce sei letture tematiche, con le pagine dei documenti e le voci di chi visse gli eventi.",
+    "en": "Find a research guide by title, place or person. The six readings below the catalogue bring together original documents and accounts by people who lived through the events.",
+    "sl": "Študijo lahko poiščete po naslovu, kraju ali osebi. Pod katalogom je šest tematskih branj z izvirnimi dokumenti in pričevanji ljudi, ki so dogodke doživeli."
+  },
+  {
+    "it": "Studi sul confine orientale dal 1800 a oggi. Cerca per luogo o persona e consulta giornali, carte, fotografie e testimonianze nelle tappe.",
+    "en": "Research guides to the eastern Adriatic borderlands from 1800 to the present. Find a place or person and explore newspapers, maps, photographs and testimony in context.",
+    "sl": "Študije o vzhodnem Jadranu od leta 1800 do danes. Poiščite kraj ali osebo in raziščite časopise, zemljevide, fotografije in pričevanja."
+  },
+  {
+    "it": "Guarda l’intervista qui",
+    "en": "Watch the interview here",
+    "sl": "Oglejte si intervju na tej strani"
+  },
+  {
+    "it": "Apri l’intervista su YouTube",
+    "en": "Open the interview on YouTube",
+    "sl": "Odprite intervju na YouTubu"
+  },
+  {
+    "it": "Fonti del paragrafo",
+    "en": "Sources for this paragraph",
+    "sl": "Viri za ta odstavek"
   }
 ]

@@ -223,6 +223,50 @@
     groups.forEach(walk);
   }
   const searchKey = value => String(value).normalize("NFD").replace(/\p{M}/gu,"").trim().toLowerCase();
+  function enableGuideSearch() {
+    const form = document.querySelector("[data-guide-filter]");
+    if (!form) return;
+    const input = form.elements.studio;
+    const clear = form.querySelector("[data-guide-clear]");
+    const groups = [...document.querySelectorAll("[data-guide-group]")].map(group => ({
+      group,
+      cards: [...group.querySelectorAll("[data-guide-keywords]")].map(card =>
+        [card, searchKey(card.dataset.guideKeywords + " " + card.textContent)])
+    }));
+    function update() {
+      const words = searchKey(input.value).split(/\s+/u).filter(Boolean);
+      let total = 0;
+      for (const {group,cards} of groups) {
+        let visible = 0;
+        for (const [card, keywords] of cards) {
+          card.hidden = !words.every(word => keywords.includes(word));
+          if (!card.hidden) visible++;
+        }
+        group.hidden = visible === 0;
+        total += visible;
+      }
+      clear.hidden = !input.value;
+      form.querySelector("[data-guide-total]").textContent = String(total);
+      form.querySelector("[data-guide-count]").hidden = total === 0;
+      form.querySelector("[data-guide-empty]").hidden = total !== 0;
+    }
+    function change() {
+      update();
+      if (location.protocol === "file:") return;
+      const url = new URL(location.href);
+      if (input.value.trim()) url.searchParams.set("studio",input.value.trim());
+      else url.searchParams.delete("studio");
+      url.hash = "ricerche";
+      history.replaceState(null,"",url);
+      updateSwitch();
+    }
+    input.value = new URLSearchParams(location.search).get("studio") || "";
+    input.addEventListener("input",change);
+    clear.addEventListener("click",() => {input.value = ""; change(); input.focus();});
+    form.addEventListener("submit",event => {event.preventDefault(); change();});
+    update();
+    form.hidden = false;
+  }
   const placeAliases = new Map((nameData.search || []).flatMap(forms=>forms.map(form=>[searchKey(form),forms])));
   const searchForms = query => placeAliases.get(searchKey(query)) || [query];
   function setTranslations(dictionary) {
@@ -235,6 +279,7 @@
   window.atlasEdition = {lang,t,apply,asset,prepareMedia,updateSwitch,searchForms,originalItalian,setTranslations};
   syncLocation();
   enableNameSearch();
+  enableGuideSearch();
   window.addEventListener("hashchange",syncLocation);
   window.addEventListener("pageshow",syncLocation);
   {

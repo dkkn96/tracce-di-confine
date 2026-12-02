@@ -378,12 +378,16 @@ function storyIllustration(art, escape) {
     <a href="${escape(art.sourceUrl)}">${escape(art.sourceLabel)}</a></figcaption></figure>`;
 }
 
-function relatedFilmList(films, escape, asset = value => value) {
+function relatedFilmList(films, escape, asset = value => value, lang = "it") {
   if (!films?.length) return "";
   const links = films.map(film => {
-    const cover = film.cover ? `<img src="${escape(asset("assets/locandine/"+film.slug+"-480.webp"))}" width="480" height="270" loading="lazy" decoding="async" alt="">` : "";
+    const coverStem = film.slug + (film.coverLanguages?.includes(lang) ? "-" + lang : "");
+    const cover = film.cover ? `<img src="${escape(asset("assets/locandine/"+coverStem+"-480.webp"))}" width="480" height="270" loading="lazy" decoding="async" alt="">` : "";
+    const creditUrl = film.coverAttribution?.sourceUrl;
+    const editionUrl = creditUrl?.endsWith("/locandine/"+film.slug+"-1280.webp")
+      ? creditUrl.replace(film.slug+"-1280.webp",coverStem+"-1280.webp") : creditUrl;
     const attribution = film.coverAttribution
-      ? `<p class="poster-credit">${escape(film.coverAttribution.caption.it)} · <a href="${escape(film.coverAttribution.sourceUrl)}">${escape(film.coverAttribution.sourceLabel.it)}</a></p>`
+      ? `<p class="poster-credit">${escape(film.coverAttribution.caption.it)} · <a href="${escape(editionUrl)}">${escape(film.coverAttribution.sourceLabel.it)}</a></p>`
       : film.cover ? '<p class="poster-credit">Illustrazione editoriale generata con IA</p>' : "";
     return `<li><a href="video/${escape(film.slug)}/index.html">${cover}<span>${escape(film.title)}</span></a>${attribution}</li>`;
   });

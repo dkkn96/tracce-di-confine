@@ -194,7 +194,7 @@
       "place": "Laterina, Arezzo",
       "credit": "Elio Varutti, autore. Con Rosalba Meneghini e Maria Grazia Ziberna.",
       "summary": "Dopo l’arrivo in Italia molte famiglie passarono anni in un centro di raccolta. A Laterina, in Toscana, i registri conservarono i nomi degli ospiti. Le testimonianze restituiscono la vita nelle baracche e a scuola.",
-      "context": "La scheda di Silvana Vellenich segue una delle bambine che vissero nel campo. L’elenco nominale e il suo ricordo della scuola permettono di passare dalla storia dell’istituzione a quella di un’alunna.",
+      "context": "La scheda di Silvana Vellenich segue una delle bambine che vissero nel campo. L’elenco nominale e il suo ricordo della scuola permettono di passare dalla storia dell’istituzione a quella di un’alunna. Renata Budicin ricorda la scuola del campo fino alla terza elementare e il successivo trasferimento a Castiglion Fibocchi.",
       "related": [
         {
           "label": "Silvana Vellenich, un’alunna a Laterina",
@@ -203,6 +203,15 @@
         {
           "label": "Le partenze dall’Istria, da Fiume e dalla Dalmazia",
           "href": "index.html#atlante/esodo"
+        },
+        {
+          "label": "Renata Budicin: dalla scuola del campo a Castiglion Fibocchi",
+          "href": "persone/renata-budicin/index.html",
+          "labels": {
+            "it": "Renata Budicin: dalla scuola del campo a Castiglion Fibocchi",
+            "en": "Renata Budicin: from the camp school to Castiglion Fibocchi",
+            "sl": "Renata Budicin: od taboriščne šole do Castiglion Fibocchi"
+          }
         }
       ],
       "references": [
@@ -219,11 +228,13 @@
       "editions": {
         "en": {
           "title": "A lost homeland. Life in the Laterina refugee camp",
-          "credit": "Author Elio Varutti with Rosalba Meneghini and Maria Grazia Ziberna."
+          "credit": "Author Elio Varutti with Rosalba Meneghini and Maria Grazia Ziberna.",
+          "context": "Silvana Vellenich's profile follows one of the girls who lived in the camp. The nominal list and her memory of school move from the institution’s history to one pupil’s experience. Renata Budicin recalls attending the camp school through third grade and then moving to Castiglion Fibocchi."
         },
         "sl": {
           "title": "Izgubljena domovina. Življenje v begunskem taborišču v Laterini",
-          "credit": "Sodelujejo avtor Elio Varutti, Rosalba Meneghini in Maria Grazia Ziberna."
+          "credit": "Sodelujejo avtor Elio Varutti, Rosalba Meneghini in Maria Grazia Ziberna.",
+          "context": "Zgodba Silvane Vellenich spremlja eno od deklet, ki so živele v taborišču. Seznam imen in njen spomin na šolanje nas od zgodovine ustanove pripeljeta do izkušnje učenke. Renata Budicin se spominja, da je obiskovala taboriščno šolo do tretjega razreda, nato pa se je preselila v Castiglion Fibocchi."
         }
       }
     },
@@ -747,6 +758,15 @@
         {
           "label": "ANVGD · il progetto e l’incontro con i tre autori",
           "url": "https://www.anvgd.it/anvgd-gorizia-pronti-al-futuro-tramandando-il-passato/"
+        },
+        {
+          "label": "La clip dell’associazione, 1:20. Il Mediterraneo come luogo d’incontro",
+          "labels": {
+            "it": "La clip dell’associazione, 1:20. Il Mediterraneo come luogo d’incontro",
+            "en": "The association’s short clip, 1:20. The Mediterranean as a meeting place",
+            "sl": "Odlomek združenja, 1:20. Sredozemlje kot prostor srečevanja"
+          },
+          "url": "https://www.youtube.com/watch?v=ECYnKj4xxU4&t=80s"
         }
       ],
       "cover": true,
@@ -760,6 +780,104 @@
           "credit": "Avtorji: Christophe Palomar, Dario Fertilio in Rosanna Turcinovich."
         }
       }
+    },
+    {
+      "slug": "le-foibe-spiegate-ai-ragazzi",
+      "id": "gMoxsMVb9AQ",
+      "title": "Le foibe spiegate ai ragazzi · Greta Sclaunich",
+      "date": "2025-02-24",
+      "seconds": 3570,
+      "category": "Libri e ricerche",
+      "place": "Gorizia",
+      "credit": "Greta Sclaunich, autrice. Intervengono Lorenzo Salimbeni e Maria Grazia Ziberna.",
+      "summary": "La presentazione goriziana del libro di Greta Sclaunich. L’autrice lega la ricerca alla storia dello zio Franco, rimasto oltre il confine, e racconta come alcune fotografie di Orsera abbiano aiutato due famiglie a ritrovarsi dopo l’esodo.",
+      "context": "Greta Sclaunich presentò il libro nella Sala Dora Bassi di Gorizia il 19 febbraio 2025. L’associazione pubblicò l’incontro il 24 febbraio. Nel filmato si distinguono due episodi. Del legame con lo zio Franco l’autrice parla in prima persona. Di un’altra famiglia racconta invece il ritrovamento delle fotografie di Orsera. Il resoconto dell’incontro cita anche Erminia Dionis, la cui testimonianza si può ascoltare nella videoteca.",
+      "related": [
+        {
+          "label": "Erminia Dionis e la sartoria a Trieste",
+          "href": "persone/erminia-dionis/index.html",
+          "labels": {
+            "it": "Erminia Dionis e la sartoria a Trieste",
+            "en": "Erminia Dionis and the tailor's shop in Trieste",
+            "sl": "Erminia Dionis in krojaška delavnica v Trstu"
+          }
+        },
+        {
+          "label": "La testimonianza di Erminia Dionis",
+          "href": "video/erminia-dionis/index.html",
+          "labels": {
+            "it": "La testimonianza di Erminia Dionis",
+            "en": "Erminia Dionis's testimony",
+            "sl": "Pričevanje Erminie Dionis"
+          }
+        },
+        {
+          "label": "Gorizia",
+          "href": "index.html#luoghi/gorizia",
+          "labels": {
+            "it": "Gorizia",
+            "en": "Gorizia",
+            "sl": "Gorica"
+          }
+        }
+      ],
+      "references": [
+        {
+          "label": "Resoconto ANVGD della presentazione (inglese)",
+          "url": "https://www.anvgd.it/en/presentato-dallanvgd-gorizia-le-foibe-spiegate-ai-ragazzi-di-greta-sclaunich/",
+          "labels": {
+            "it": "Resoconto ANVGD della presentazione (inglese)",
+            "en": "ANVGD’s report on the book presentation (English)",
+            "sl": "Poročilo združenja ANVGD s predstavitve knjige (angleško)"
+          }
+        },
+        {
+          "label": "Registrazione dell’incontro sul canale ANVGD Gorizia",
+          "url": "https://www.youtube.com/watch?v=gMoxsMVb9AQ",
+          "labels": {
+            "it": "Registrazione dell’incontro sul canale ANVGD Gorizia",
+            "en": "Event recording on the ANVGD Gorizia channel",
+            "sl": "Posnetek srečanja na kanalu ANVGD Gorizia"
+          }
+        }
+      ],
+      "cover": true,
+      "coverAttribution": {
+        "caption": {
+          "it": "Locandina di Tracce di confine.",
+          "en": "Poster by Tracce di confine.",
+          "sl": "Plakat atlasa Tracce di confine."
+        },
+        "sourceUrl": "https://dkkn96.github.io/tracce-di-confine/assets/locandine/le-foibe-spiegate-ai-ragazzi-1280.webp",
+        "sourceLabel": {
+          "it": "Grafica editoriale originale",
+          "en": "Original editorial artwork",
+          "sl": "Izvirna uredniška grafika"
+        },
+        "alt": {
+          "it": "Copertina su fondo chiaro con il titolo Le foibe spiegate ai ragazzi, i nomi dei relatori e un motivo astratto di case collegate da una linea di confine.",
+          "en": "Light-background cover with the title The Foibe Explained to Young People, the speakers’ names and an abstract motif of houses connected across a border line.",
+          "sl": "Naslovnica na svetlem ozadju z naslovom Fojbe, pojasnjene mladim, imeni govorcev ter abstraktnim motivom hiš, povezanih čez mejno črto."
+        }
+      },
+      "editions": {
+        "en": {
+          "title": "The Foibe Explained to Young People · Greta Sclaunich",
+          "credit": "Author Greta Sclaunich, with contributions by Lorenzo Salimbeni and Maria Grazia Ziberna.",
+          "summary": "Greta Sclaunich presents her book in Gorizia. She links the research to the story of her uncle Franco, who remained across the border, and recounts how photographs from Orsera helped two families reconnect after the exodus.",
+          "context": "Greta Sclaunich presented the book at Sala Dora Bassi in Gorizia / Gorica on 19 February 2025. The association published the recording on 24 February. There are two separate family stories. Sclaunich remembers her own relationship with her uncle Franco. In a separate account, photographs from Vrsar / Orsera helped another family reconnect. The event report also mentions Erminia Dionis, whose testimony is available separately in the video library."
+        },
+        "sl": {
+          "title": "Fojbe, pojasnjene mladim · Greta Sclaunich",
+          "credit": "Avtorica Greta Sclaunich, sodelujeta Lorenzo Salimbeni in Maria Grazia Ziberna.",
+          "summary": "Greta Sclaunich v Gorici predstavi svojo knjigo. Raziskovanje povezuje z zgodbo strica Franca, ki je ostal onkraj meje, ter pripoveduje, kako so fotografije iz Vrsarja dvema družinama po eksodusu pomagale, da so se znova našle.",
+          "context": "Greta Sclaunich je knjigo predstavila 19. februarja 2025 v goriški dvorani Dora Bassi. Združenje je posnetek objavilo 24. februarja. Avtorica pripoveduje dve družinski zgodbi. O odnosu s stricem Francom govori iz lastnih spominov. V drugi pripovedi fotografije iz Vrsarja pomagajo drugi družini pri ponovnem srečanju. Poročilo s prireditve omenja tudi Erminio Dionis, katere pričevanje je posebej dostopno v videoteki."
+        }
+      },
+      "coverLanguages": [
+        "en",
+        "sl"
+      ]
     }
   ]
 }

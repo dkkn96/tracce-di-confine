@@ -155,6 +155,15 @@ def video_labels(lang):
             source, localized = film.get(field), edition.get(field)
             if isinstance(source, str) and isinstance(localized, str):
                 labels[source] = localized
+        for item in [*film.get('related', []), *film.get('references', [])]:
+            translations = item.get('labels')
+            if translations is None:
+                continue
+            if (not isinstance(translations, dict) or translations.get('it') != item['label']
+                    or not all(isinstance(translations.get(key), str) and translations[key].strip()
+                               for key in ('en', 'sl'))):
+                raise ValueError(f'Incomplete link labels in video/{film["slug"]}: {item["label"]}')
+            labels[item['label']] = translations[lang]
         attribution = film.get('coverAttribution') or {}
         for field in ('caption', 'sourceLabel', 'alt'):
             value = attribution.get(field)
@@ -295,10 +304,27 @@ def prepare(source,lang,page,base):
     return source
 
 
+@lru_cache(maxsize=3)
+def localized_posters(lang):
+    paths = {}
+    for film in read_json(SITE / 'video/catalogo.json')['films']:
+        if lang not in film.get('coverLanguages', []):
+            continue
+        prefix = 'assets/locandine/' + film['slug']
+        for size in ('480.webp', '896.webp', '1280.webp', 'social.jpg'):
+            original = prefix + '-' + size
+            rendition = prefix + '-' + lang + '-' + size
+            if not (SITE / rendition).is_file():
+                raise ValueError(f'Missing {lang} poster for {film["slug"]}: {rendition}')
+            paths[original] = rendition
+    return paths
+
+
 def localized(source,lang,page,base,table):
     doc=html.fromstring(source,parser=html.HTMLParser(encoding='utf-8'))
     doc.set('lang',lang)
     locbase=posixpath.join('' if lang=='it' else lang,base)
+    posters=localized_posters(lang)
     def render(value, preserve_names=False):
         edited = translated(value,table) if lang!='it' else value
         return edited if preserve_names else NAMES.apply(edited,lang)
@@ -325,14 +351,20 @@ def localized(source,lang,page,base,table):
             field=node.get('property') or node.get('name')
             if field=='og:locale': node.set('content',{'it':'it_IT','en':'en_GB','sl':'sl_SI'}[lang])
             elif field=='og:url': node.set('content',canonical(lang,page))
+            elif field in {'og:image','twitter:image'} and node.get('content','').startswith(PUBLIC):
+                source_image=node.get('content')[len(PUBLIC):]
+                if source_image in posters: node.set('content',PUBLIC+posters[source_image])
             elif field in {'description','og:description','og:title','og:image:alt','twitter:title','twitter:description'}: node.set('content',render(node.get('content','')))
         if lang=='it' or 'data-editions' in node.attrib or 'data-edition-file' in node.attrib or 'data-page' in node.attrib or tag=='base': return
         def asset(url):
             parts=urlsplit(url)
+            if url.startswith(PUBLIC) and url[len(PUBLIC):] in posters:
+                return PUBLIC+posters[url[len(PUBLIC):]]
             if parts.scheme or parts.netloc or not parts.path or parts.path.startswith('/'): return url
             ext=posixpath.splitext(parts.path)[1].lower()
             if not ext or ext in {'.html','.htm'}: return url
             physical=posixpath.normpath(posixpath.join(base,parts.path))
+            physical=posters.get(physical,physical)
             if not (SITE/physical).is_file(): return url
             return urlunsplit(('','',relative(physical,locbase),parts.query,parts.fragment))
         for attr in ('src','href','poster'):

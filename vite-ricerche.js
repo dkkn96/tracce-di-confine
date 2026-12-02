@@ -129,6 +129,22 @@ const researchConnections = {
       "title": "Una casa a Campagnuzza, una famiglia a New York"
     },
     {
+      "href": "studi/gorizia-in-volo/index.html#delavnica-via-cappella",
+      "title": "Una bottega, due fratelli"
+    },
+    {
+      "href": "studi/gorizia-in-volo/index.html#porocilo-septembra",
+      "title": "Un giornale prima dei voli"
+    },
+    {
+      "href": "studi/gorizia-in-volo/index.html#novemberski-poleti",
+      "title": "Il 25 novembre e il volo più lungo"
+    },
+    {
+      "href": "studi/gorizia-in-volo/index.html#poskus-in-spomin",
+      "title": "L’incidente, la memoria e i limiti del primato"
+    },
+    {
       "href": "studi/tabacco-adriatico/index.html#gorizia-proposta-1947",
       "title": "Una proposta per Gorizia, poi una fabbrica distinta"
     },
@@ -249,6 +265,42 @@ const researchConnections = {
     {
       "href": "studi/rotte/index.html#quattro-posti-sul-saturnia",
       "title": "Quattro passaggi da Trieste a Halifax"
+    },
+    {
+      "href": "studi/atelier-wulz/index.html#trieste-prima-del-1891",
+      "title": "Una veduta, non un ritratto"
+    },
+    {
+      "href": "studi/atelier-wulz/index.html#una-bottega-tre-generazioni",
+      "title": "Una bottega, più fotografi"
+    },
+    {
+      "href": "studi/atelier-wulz/index.html#wanda-due-negativi",
+      "title": "Wanda: due negativi e un volto"
+    },
+    {
+      "href": "studi/atelier-wulz/index.html#marion-ritratti-e-cronaca",
+      "title": "Marion: la sorella, la città, Irene Camber"
+    },
+    {
+      "href": "studi/trieste-e-le-maree/index.html#osservazioni-1841",
+      "title": "Dalle misure personali al servizio regolare"
+    },
+    {
+      "href": "studi/trieste-e-le-maree/index.html#almanacco-1842",
+      "title": "Le maree entrano nell’almanacco"
+    },
+    {
+      "href": "studi/trieste-e-le-maree/index.html#mareografo-1859",
+      "title": "Il Molo Sartorio e due date"
+    },
+    {
+      "href": "studi/trieste-e-le-maree/index.html#datum-1875",
+      "title": "Un solo anno diventa riferimento"
+    },
+    {
+      "href": "studi/pescatori-del-carso/index.html#dalla-costa-al-mercato",
+      "title": "Dalla costa al mercato: il lavoro delle donne"
     },
     {
       "href": "studi/savrinke/index.html#dopo-la-guerra",
@@ -429,6 +481,104 @@ const researchConnections = {
       "title": "La Neptunia da Genova a Melbourne"
     }
   ],
+  "vite/giuseppe-wulz": [
+    {
+      "href": "studi/atelier-wulz/index.html#trieste-prima-del-1891",
+      "title": "Una veduta, non un ritratto"
+    },
+    {
+      "href": "studi/atelier-wulz/index.html#una-bottega-tre-generazioni",
+      "title": "Una bottega, più fotografi"
+    }
+  ],
+  "vite/wanda-wulz": [
+    {
+      "href": "studi/atelier-wulz/index.html#una-bottega-tre-generazioni",
+      "title": "Una bottega, più fotografi"
+    },
+    {
+      "href": "studi/atelier-wulz/index.html#wanda-due-negativi",
+      "title": "Wanda: due negativi e un volto"
+    },
+    {
+      "href": "studi/atelier-wulz/index.html#marion-ritratti-e-cronaca",
+      "title": "Marion: la sorella, la città, Irene Camber"
+    }
+  ],
+  "vite/marion-wulz": [
+    {
+      "href": "studi/atelier-wulz/index.html#una-bottega-tre-generazioni",
+      "title": "Una bottega, più fotografi"
+    },
+    {
+      "href": "studi/atelier-wulz/index.html#wanda-due-negativi",
+      "title": "Wanda: due negativi e un volto"
+    },
+    {
+      "href": "studi/atelier-wulz/index.html#marion-ritratti-e-cronaca",
+      "title": "Marion: la sorella, la città, Irene Camber"
+    }
+  ],
+  "vite/vincenzo-gallo": [
+    {
+      "href": "studi/trieste-e-le-maree/index.html#osservazioni-1841",
+      "title": "Dalle misure personali al servizio regolare"
+    },
+    {
+      "href": "studi/trieste-e-le-maree/index.html#almanacco-1842",
+      "title": "Le maree entrano nell’almanacco"
+    }
+  ],
+  "vite/edvard-rusjan": [
+    {
+      "href": "studi/gorizia-in-volo/index.html#delavnica-via-cappella",
+      "title": "Una bottega, due fratelli"
+    },
+    {
+      "href": "studi/gorizia-in-volo/index.html#porocilo-septembra",
+      "title": "Un giornale prima dei voli"
+    },
+    {
+      "href": "studi/gorizia-in-volo/index.html#novemberski-poleti",
+      "title": "Il 25 novembre e il volo più lungo"
+    },
+    {
+      "href": "studi/gorizia-in-volo/index.html#poskus-in-spomin",
+      "title": "L’incidente, la memoria e i limiti del primato"
+    }
+  ],
+  "vite/joze-rusjan": [
+    {
+      "href": "studi/gorizia-in-volo/index.html#delavnica-via-cappella",
+      "title": "Una bottega, due fratelli"
+    },
+    {
+      "href": "studi/gorizia-in-volo/index.html#porocilo-septembra",
+      "title": "Un giornale prima dei voli"
+    }
+  ],
+  "luoghi/santa-croce-trieste": [
+    {
+      "href": "studi/pescatori-del-carso/index.html#diritti-e-luoghi-di-pesca",
+      "title": "Diritti di pesca, luoghi e persone"
+    },
+    {
+      "href": "studi/pescatori-del-carso/index.html#reti-e-lavoro-stagionale",
+      "title": "Reti, paghe e lavoro stagionale"
+    },
+    {
+      "href": "studi/pescatori-del-carso/index.html#kosuta-e-cossutta-nei-documenti",
+      "title": "Košuta e Cossutta: leggere due documenti insieme"
+    },
+    {
+      "href": "studi/censimento-1910/index.html#santa-croce",
+      "title": "Un paese, due conteggi"
+    },
+    {
+      "href": "studi/nomi/index.html#santa-croce-trieste",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
   "luoghi/rovigno": [
     {
       "href": "studi/tabacco-adriatico/index.html#rovigno-1872",
@@ -451,6 +601,10 @@ const researchConnections = {
     {
       "href": "studi/tabacco-adriatico/index.html#trasferimenti-italia",
       "title": "Dalle manifatture istriane alle fabbriche italiane"
+    },
+    {
+      "href": "studi/rom-sinti-confine/index.html#circolari-e-confino-1937-1938",
+      "title": "Le circolari e il confino"
     },
     {
       "href": "studi/confronti/index.html#bronzin",
@@ -825,6 +979,42 @@ const researchConnections = {
       "title": "Una capra scomparsa e una cornamusa"
     }
   ],
+  "luoghi/gonars": [
+    {
+      "href": "studi/rom-sinti-confine/index.html#tossicia-e-gonars-1942",
+      "title": "Tossicia e Gonars: itinerari diversi"
+    },
+    {
+      "href": "studi/rom-sinti-confine/index.html#maria-braidich-da-gonars-a-ravensbruck",
+      "title": "Maria Braidich: da Gonars a Ravensbrück"
+    },
+    {
+      "href": "studi/rom-sinti-confine/index.html#segnaletica-gonars",
+      "title": "Chi è nominato sul cartello di Gonars?"
+    },
+    {
+      "href": "studi/confronti/index.html#janez",
+      "title": "Herman Janež fra due date di dicembre"
+    },
+    {
+      "href": "studi/nomi/index.html#gonars",
+      "title": "Repertorio dei nomi dei luoghi"
+    },
+    {
+      "href": "studi/lessico/index.html#internamento",
+      "title": "Internamento e «fascismo di confine»: due termini, due scale"
+    }
+  ],
+  "vite/maria-braidich": [
+    {
+      "href": "studi/rom-sinti-confine/index.html#maria-braidich-da-gonars-a-ravensbruck",
+      "title": "Maria Braidich: da Gonars a Ravensbrück"
+    },
+    {
+      "href": "studi/rom-sinti-confine/index.html#segnaletica-gonars",
+      "title": "Chi è nominato sul cartello di Gonars?"
+    }
+  ],
   "vite/karolina-belinic": [
     {
       "href": "studi/fiume-1813/index.html#il-dispaccio",
@@ -909,34 +1099,10 @@ const researchConnections = {
       "title": "Tende, scuola, lavoro e musica"
     }
   ],
-  "luoghi/santa-croce-trieste": [
-    {
-      "href": "studi/censimento-1910/index.html#santa-croce",
-      "title": "Un paese, due conteggi"
-    },
-    {
-      "href": "studi/nomi/index.html#santa-croce-trieste",
-      "title": "Repertorio dei nomi dei luoghi"
-    }
-  ],
   "vite/claudio-bronzin": [
     {
       "href": "studi/confronti/index.html#bronzin",
       "title": "Quando partì la famiglia Bronzin?"
-    }
-  ],
-  "luoghi/gonars": [
-    {
-      "href": "studi/confronti/index.html#janez",
-      "title": "Herman Janež fra due date di dicembre"
-    },
-    {
-      "href": "studi/nomi/index.html#gonars",
-      "title": "Repertorio dei nomi dei luoghi"
-    },
-    {
-      "href": "studi/lessico/index.html#internamento",
-      "title": "Internamento e «fascismo di confine»: due termini, due scale"
     }
   ],
   "vite/herman-janez": [
@@ -1071,6 +1237,10 @@ const placeStudyGuides = {
       "href": "studi/abitare/index.html#nuovo-centro"
     },
     {
+      "title": "Gorizia in volo: i fratelli Rusjan e il 1909",
+      "href": "studi/gorizia-in-volo/index.html#delavnica-via-cappella"
+    },
+    {
       "title": "Le tabacchine fra Rovigno, Pola e l’Italia",
       "href": "studi/tabacco-adriatico/index.html#gorizia-proposta-1947"
     },
@@ -1097,6 +1267,18 @@ const placeStudyGuides = {
     {
       "title": "Ripartire dall’Italia. Tre famiglie adriatiche verso Halifax e Melbourne",
       "href": "studi/rotte/index.html#quattro-posti-sul-saturnia"
+    },
+    {
+      "title": "L’atelier Wulz: Trieste in posa",
+      "href": "studi/atelier-wulz/index.html#trieste-prima-del-1891"
+    },
+    {
+      "title": "A che ora sale il mare a Trieste?",
+      "href": "studi/trieste-e-le-maree/index.html#osservazioni-1841"
+    },
+    {
+      "title": "Pescatori e famiglie del Carso triestino",
+      "href": "studi/pescatori-del-carso/index.html#dalla-costa-al-mercato"
     },
     {
       "title": "Marija Franca, lungo la via delle uova",
@@ -1181,6 +1363,16 @@ const placeStudyGuides = {
       "href": "studi/archivi/index.html#fiume-registri-giornali"
     }
   ],
+  "santa-croce-trieste": [
+    {
+      "title": "Pescatori e famiglie del Carso triestino",
+      "href": "studi/pescatori-del-carso/index.html#diritti-e-luoghi-di-pesca"
+    },
+    {
+      "title": "Contare le lingue nel 1910",
+      "href": "studi/censimento-1910/index.html#santa-croce"
+    }
+  ],
   "rovigno": [
     {
       "title": "Le tabacchine fra Rovigno, Pola e l’Italia",
@@ -1191,6 +1383,10 @@ const placeStudyGuides = {
     {
       "title": "Le tabacchine fra Rovigno, Pola e l’Italia",
       "href": "studi/tabacco-adriatico/index.html#pola-1920"
+    },
+    {
+      "title": "Rom e Sinti sul confine orientale: confino, internamento e deportazione",
+      "href": "studi/rom-sinti-confine/index.html#circolari-e-confino-1937-1938"
     },
     {
       "title": "Quando le fonti danno date diverse",
@@ -1271,6 +1467,20 @@ const placeStudyGuides = {
       "href": "studi/voci-istriane/index.html#due-voci-per-un-racconto"
     }
   ],
+  "gonars": [
+    {
+      "title": "Rom e Sinti sul confine orientale: confino, internamento e deportazione",
+      "href": "studi/rom-sinti-confine/index.html#tossicia-e-gonars-1942"
+    },
+    {
+      "title": "Quando le fonti danno date diverse",
+      "href": "studi/confronti/index.html#janez"
+    },
+    {
+      "title": "Lessico del confine",
+      "href": "studi/lessico/index.html#internamento"
+    }
+  ],
   "split": [
     {
       "title": "Dalle isole dalmate a El Shatt: fuga, vita quotidiana e ritorno",
@@ -1281,22 +1491,6 @@ const placeStudyGuides = {
     {
       "title": "Dalle isole dalmate a El Shatt: fuga, vita quotidiana e ritorno",
       "href": "studi/el-shatt/index.html#vita-quotidiana"
-    }
-  ],
-  "santa-croce-trieste": [
-    {
-      "title": "Contare le lingue nel 1910",
-      "href": "studi/censimento-1910/index.html#santa-croce"
-    }
-  ],
-  "gonars": [
-    {
-      "title": "Quando le fonti danno date diverse",
-      "href": "studi/confronti/index.html#janez"
-    },
-    {
-      "title": "Lessico del confine",
-      "href": "studi/lessico/index.html#internamento"
     }
   ],
   "pisino": [
@@ -1516,6 +1710,60 @@ const researchDocuments = [
       }
     ],
     "rightsNote": "Wolfgang Fricke. CC BY 3.0. Fotografia ridimensionata e convertita in WebP."
+  },
+  {
+    "id": "commons-wulz-trieste-before-1891",
+    "title": "Veduta di Trieste attribuita a Giuseppe Wulz",
+    "date": "prima del 1891",
+    "plates": [
+      "studio-atelier-wulz-trieste-prima-del-1891"
+    ],
+    "sourceId": "ricerca-599d1832fad8b2",
+    "topic": "Ritratti e luoghi",
+    "note": "Il ritaglio di apertura non sostituisce la scansione integrale collegata nel capitolo. La scheda riporta una datazione anteriore al 1891, senza anno esatto né punto di ripresa identificato.",
+    "related": [
+      {
+        "href": "studi/atelier-wulz/index.html#trieste-prima-del-1891",
+        "label": "Una veduta, non un ritratto"
+      }
+    ],
+    "rightsNote": "La scheda di Wikimedia Commons indica il pubblico dominio (Public Domain Mark 1.0). Scansione accreditata a G. Dallorto. Il capitolo presenta la fotografia intera. Le anteprime ne mostrano un ritaglio."
+  },
+  {
+    "id": "trieste-mareografo-1859",
+    "title": "Il mareografo a galleggiante del Molo Sartorio",
+    "date": "1859 · 1865–1866 · 2023",
+    "plates": [
+      "studio-trieste-e-le-maree-mareografo-1859"
+    ],
+    "sourceId": "ricerca-3e56d71bc01dcc",
+    "topic": "Giornali e libri",
+    "note": "Lo strumento risale al 1859. I disegni apparvero negli anni Sessanta dell’Ottocento e furono accostati da Raicich nel 2023.",
+    "related": [
+      {
+        "href": "studi/trieste-e-le-maree/index.html#mareografo-1859",
+        "label": "Il Molo Sartorio e due date"
+      }
+    ],
+    "rightsNote": "Fabio Raicich, 2023, fig. 2, da disegni di von Chiolich-Löwensberg pubblicati nel 1865 e nel 1866. Riproduzione adattata al formato della pagina."
+  },
+  {
+    "id": "edvard-rusjan-1911-commons-7pj4hw4h",
+    "title": "Ritratto di Edvard Rusjan",
+    "date": "1911 (as stated on Wikimedia Commons)",
+    "plates": [
+      "studio-gorizia-in-volo"
+    ],
+    "sourceId": "ricerca-7b7a7f8c0d1a81",
+    "topic": "Ritratti e luoghi",
+    "note": "Il ritratto identifica la persona e la sua immagine pubblica; non documenta l’aeroplano o i voli del 1909.",
+    "related": [
+      {
+        "href": "studi/gorizia-in-volo/index.html",
+        "label": "Gorizia in volo: i fratelli Rusjan e il 1909"
+      }
+    ],
+    "rightsNote": "La pagina Wikimedia Commons indica il pubblico dominio in Slovenia e negli Stati Uniti tramite la nota PD-Slovenia e descrive la fotografia come anonima e del 1911. Attribuisce la provenienza digitale a dLib.si. Il file locale riproduce la revisione d’archivio di Commons del 2011."
   },
   {
     "id": "manifattura-rovigno-2021",
@@ -1786,6 +2034,24 @@ const researchDocuments = [
       }
     ],
     "rightsNote": "Frontespizio del 1905 in pubblico dominio. La pagina digitale è stata convertita in WebP, senza tagli."
+  },
+  {
+    "id": "gonars-sacrario-2009",
+    "title": "Il cartello per il sacrario di Gonars, 2009",
+    "date": "2009-09-09",
+    "plates": [
+      "studio-rom-sinti-confine-segnaletica-gonars"
+    ],
+    "sourceId": "ricerca-854f875ec0ff5d",
+    "topic": "Ritratti e luoghi",
+    "note": "Fotografia del cartello stradale scattata a Gonars. Il titolo del file è quello scelto dal fotografo. Il testo leggibile sulla freccia indica specificamente il sacrario.",
+    "related": [
+      {
+        "href": "studi/rom-sinti-confine/index.html#segnaletica-gonars",
+        "label": "Chi è nominato sul cartello di Gonars?"
+      }
+    ],
+    "rightsNote": "Svabo ha pubblicato il file con licenza CC BY-SA 3.0. Riduzione, conversione WebP e ritaglio della sola immagine di condivisione sono distribuiti con la stessa licenza."
   },
   {
     "id": "fiume-marshall-dispaccio",
@@ -2860,6 +3126,359 @@ const researchDocuments = [
     "origin": "Tavola pubblicata da IstriaNet sulla base del Cadastre national de l’Istrie del 1946, pp. 208–209 secondo la scheda. Sotto Jesenovik la tabella elenca a Paroni due famiglie Soldatić, con le varianti Soldati e Soldatich. I soli cognomi non identificano la famiglia di Gina.",
     "link": "Apri la fonte",
     "localizedBy": true
+  },
+  "ricerca-599d1832fad8b2": {
+    "title": "File: Wulz, Giuseppe (1868–1918) – Trieste.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Wulz,_Giuseppe_(1868-1918)_-_Trieste.jpg",
+    "by": "Wikimedia Commons · scansione accreditata a G. Dallorto",
+    "date": "prima del 1891",
+    "origin": "La scheda attribuisce la veduta a Giuseppe Wulz, la data prima del 1891 e indica la scansione come propria dell’utente. Il file è contrassegnato Public Domain Mark 1.0; la preview nel dossier è un ritaglio, mentre il file locale conserva l’immagine intera.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-72730a33e3ebcf": {
+    "title": "Wanda e Marion Wulz. Valorizzazione delle fotografe e del loro archivio",
+    "url": "https://www.alinari.it/cms/it/progetti/progetto-valorizzazione-wanda-e-marion-wulz",
+    "by": "Fondazione Alinari per la Fotografia",
+    "date": "",
+    "origin": "Data Marion al 1905–1993 e descrive le sue fotografie di guerra, distinte dall’attività di ritratto di Wanda.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f8717e58ce501f": {
+    "title": "Wulz, Giuseppe · Catalogo dei beni culturali dei Musei Civici di Trieste",
+    "url": "https://beniculturali.comune.trieste.it/autore/?s_id=94579",
+    "by": "Musei Civici del Comune di Trieste",
+    "date": "",
+    "origin": "Fonte biografica principale per nascita, apprendistato, sedi, attività e passaggio a Carlo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-307782b7009be0": {
+    "title": "Wulz, Carlo · Catalogo dei beni culturali dei Musei Civici di Trieste",
+    "url": "https://beniculturali.comune.trieste.it/autore/?s_id=94578",
+    "by": "Musei Civici del Comune di Trieste",
+    "date": "",
+    "origin": "Scheda del figlio di Giuseppe: continuità dello studio, ritratti e donazione al museo di quasi trecento fotografie del padre.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e647df9f38c7a4": {
+    "title": "Fotografie eines Gemäldes des Gebäudes für die Östereichisch-ungarische Industrie- und Landwirtschaftsausstellun in Triest 1882",
+    "url": "https://sammlung.mak.at/de/collect/fotografie-eines-gemaeldes-des-gebaeudes-fuer-die-oestereichisch-ungarische-industrie-und-landwirtschaftsausstellun-in-triest-1882_279070",
+    "by": "MAK Sammlung Online · Giuseppe Wulz / Ruggero Berlam",
+    "date": "1882–1886",
+    "origin": "Scheda tedesca dell’oggetto KI 4787: fotografo Giuseppe Wulz, Trieste, 1882–1886; opera dipinta raffigurata di Ruggero Berlam, 1882; stampa all’albumina. La scheda distingue il fotografo dall’autore del dipinto e offre l’immagine con Public Domain Mark 1.0.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-34141635835079": {
+    "title": "Stran 8 · Novi list · 3. decembra 1981",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-ARGCUNCU/a4ecca3a-8b74-416f-ac29-0a57da2cdf8e/PDF#page=8",
+    "by": "Novi list · avtor članka ni naveden",
+    "date": "1981-12-03",
+    "origin": "Recensione contemporanea della mostra triestina sulle tre generazioni Wulz; la pagina afferma che la rassegna copriva il periodo 1868–1981.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6457a212733cd7": {
+    "title": "Wulz, Wanda · Catalogo dei beni culturali dei Musei Civici di Trieste",
+    "url": "https://beniculturali.comune.trieste.it/autore/?s_id=61092",
+    "by": "Musei Civici del Comune di Trieste",
+    "date": "",
+    "origin": "Date biografiche, formazione nello studio di famiglia, successione del 1928 e attività di fotografa.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9f79fe7c00a055": {
+    "title": "Fotografe! · Marion Wulz",
+    "url": "https://www.alinari.it/cms/it/progetti/fotografe",
+    "by": "Fondazione Alinari per la Fotografia",
+    "date": "",
+    "origin": "Scheda opere per il ritratto di Wanda circa 1930 e il ritratto di Irene Camber del 1952, con tecnica, dimensioni e identificativi d’archivio.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-13076e297d6532": {
+    "title": "Io + gatto · Scheda arti visive ASAC",
+    "url": "https://asac.labiennale.org/attivita/arti-visive/170030",
+    "by": "Archivio Storico delle Arti Contemporanee · La Biennale di Venezia",
+    "date": "",
+    "origin": "Scheda dell’opera: Wanda Wulz, 1932, stampa alla gelatina bromuro d’argento da due negativi su lastra sovrapposti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ab11a0859b970a": {
+    "title": "L’insistenza dello sguardo · Catalogo generale dei Beni Culturali",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0500716099",
+    "by": "ICCD · Museo Nazionale Collezione Salce",
+    "date": "2021",
+    "origin": "La scheda riguarda una locandina del Museo Nazionale Collezione Salce; la nota cita un catalogo espositivo che documenta una stampa di Wanda del 1982 da negativi del 1932.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-765bbb67e1e46f": {
+    "title": "Fotografia Wulz · Exhibition text",
+    "url": "https://magazzinodelleidee.it/en/fotografia-wulz-exhibition-text/",
+    "by": "Magazzino delle Idee · ERPAC FVG",
+    "date": "",
+    "origin": "Ricostruisce i reportage urbani di Marion del 1945 e ricorda il suo ruolo nella conservazione dell’archivio.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-087d2156632a4a": {
+    "title": "Fotografe! Women Photographers: Alinari Archives to Contemporary Perspectives",
+    "url": "https://www.alinari.it/cms/en/projects/fotografe",
+    "by": "Alinari Foundation for Photography",
+    "date": "",
+    "origin": "Scheda in inglese che consente di confrontare i dati dei due oggetti e la loro attribuzione a Marion.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-cc73af5edf35b8": {
+    "title": "Wulz, Marion · Catalogo dei beni culturali dei Musei Civici di Trieste",
+    "url": "https://beniculturali.comune.trieste.it/autore/?s_id=94580",
+    "by": "Musei Civici del Comune di Trieste",
+    "date": "",
+    "origin": "I campi anagrafici e il testo narrativo non concordano sull’anno di nascita; la scheda registra inoltre attività a Trieste dal 1928 al 1981.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f49cb8687a1e59": {
+    "title": "The sea level time series of Trieste, Molo Sartorio, Italy (1869–2021)",
+    "url": "https://essd.copernicus.org/articles/15/1749/2023/",
+    "by": "Fabio Raicich · Earth System Science Data 15",
+    "date": "2023",
+    "origin": "Sezione 2.1 e bibliografia. Distingue l’inizio personale delle misure di Gallo (23 luglio 1840) dal successivo servizio regolare e riferisce quali osservazioni del 1844 sono state recuperate. Licenza CC BY 4.0.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7600c515ac07fd": {
+    "title": "L’Osservatorio 1840–1918",
+    "url": "https://www.ogs.it/it/storia/losservatorio-1840-1918",
+    "by": "Istituto Nazionale di Oceanografia e di Geofisica Sperimentale (OGS)",
+    "date": "",
+    "origin": "La cronologia identifica l’iniziativa di Vincenzo Gallo come origine del servizio regolare di rilevamenti iniziato il 1 gennaio 1841.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-d720b06e7e4048": {
+    "title": "Trieste. Osservazioni meteorologiche fatte nell’I.R. Accademia di Nautica dal prof. Sig. V. Gallo",
+    "url": "https://download.digitale-sammlungen.de/BOOKS/download.pl?id=bsb10133287",
+    "by": "Vincenzo Gallo · Annalen für Meteorologie, Erdmagnetismus und verwandte Gegenstände, Jahrgang 1844, Band XI",
+    "date": "1844",
+    "origin": "Vincenzo Gallo, relazione delle osservazioni del 1844, vol. XI, pp. 48–49. La Bayerische Staatsbibliothek conserva il volume digitalizzato. La data delle due giornate di cui sono state recuperate le letture proviene da Fabio Raicich, sezione 2.1.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-07e4d286f4bee1": {
+    "title": "Almanacco nautico per l’anno 1841(-1846), volume 3",
+    "url": "https://books.google.it/books?id=QkFSAAAAcAAJ&pg=PA130&hl=it",
+    "by": "Vincenzo Gallo · G. B. Merlo",
+    "date": "1842",
+    "origin": "La scheda bibliografica attribuisce a Gallo la pubblicazione e data il volume 3 al 1842; l’indice include le tavole di marea per Trieste alle pp. 130 e 185.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9e182a0a69ad30": {
+    "title": "Almanacco nautico per l’anno 1841(-1846), volume 3 · p. 185",
+    "url": "https://books.google.it/books?id=QkFSAAAAcAAJ&pg=PA185&hl=it",
+    "by": "Vincenzo Gallo · G. B. Merlo",
+    "date": "1842",
+    "origin": "L’indice del volume registra a p. 185 la tavola «Più grandi maree nella rada di Trieste».",
+    "link": "Apri la fonte"
+  },
+  "ricerca-24f1e3d401aa41": {
+    "title": "Ueber Ebbe und Fluth in der Rhede von Triest",
+    "url": "https://anno.onb.ac.at/cgi-content/anno-plus?aid=geo&datum=1860&size=45",
+    "by": "Franz von Schaub · Mittheilungen der kaiserlich-königlichen Geographischen Gesellschaft, anno IV",
+    "date": "1860",
+    "origin": "Fonte coeva in tedesco, pp. 78–82, consultabile nell’emeroteca digitale ANNO della Biblioteca nazionale austriaca. Il riferimento bibliografico e l’intervallo di pagine sono riportati da Raicich (2023).",
+    "link": "Apri la fonte"
+  },
+  "ricerca-de76043d3ddc17": {
+    "title": "Pregled višinskih datumov Slovenije",
+    "url": "https://fgg-web.fgg.uni-lj.si/SUGG/referati/2017/8%20SZGG_2017_Koler_in_drugi-povzetek.pdf#page=2",
+    "by": "Božo Koler, Tilen Urbančič, Miran Kuhar, Polona Pavlovčič Prešeren, Bojan Stopar, Oskar Sterle · Univerza v Ljubljani",
+    "date": "2017",
+    "origin": "Pp. 93–94, sezione «Višinski datum Trst 1875». Indica che i dati del 1875 furono pubblicati nel 1877; spiega la scelta di un anno di osservazioni, l’obiettivo di collegare i livelli medi del Mediterraneo e dei mari del Nord e il mancato conseguimento di un riferimento europeo unico.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e15b8db30d9fe2": {
+    "title": "Tehnično navodilo za uporabo novega državnega višinskega sistema",
+    "url": "https://www.gov.si/assets/organi-v-sestavi/GURS/Dokumenti/Zakonodaja-dokumenti/ZDGRS/Tehnicno-navodilo-za-uporabo-novega-drzavnega-visinskega-sistema.pdf#page=8",
+    "by": "Geodetska uprava Republike Slovenije · Univerza v Ljubljani, Fakulteta za gradbeništvo in geodezijo",
+    "date": "20.02.2020",
+    "origin": "Istruzioni tecniche, versione 1.0, pp. 8–9, sezione «Višinski datum Trst 1875». Registra l’uso di una sola annualità, la persistenza del datum di Trieste nel sistema sloveno SVS2000, le differenze di 8,93–18,5 cm rispetto a medie di serie più lunghe e la sostituzione del vecchio sistema nel 2018.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2e95f8bea7ed04": {
+    "title": "L’Osservatore Triestino, n. 496",
+    "url": "https://essd.copernicus.org/articles/15/1749/2023/#bib1.bib21",
+    "by": "Vincenzo Gallo",
+    "date": "1840-08-06",
+    "origin": "La bibliografia di Raicich cita l’articolo coevo come fonte di Gallo (6 agosto 1840, n. 496), ma non è stato individuato un collegamento verificabile alla scansione del giornale. L’URL porta alla bibliografia moderna, non al fascicolo originale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-3e56d71bc01dcc": {
+    "title": "The tide gauge installed in 1859",
+    "url": "https://essd.copernicus.org/articles/15/1749/2023/#Ch1.F2",
+    "by": "Fabio Raicich · Earth System Science Data",
+    "date": "1859 · 1865–1866 · 2023",
+    "origin": "Fabio Raicich, 2023, fig. 2, da disegni di von Chiolich-Löwensberg pubblicati nel 1865 e nel 1866. Riproduzione adattata al formato della pagina.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-87e04d0f890037": {
+    "title": "Rusjan, Edvard (1886–1911)",
+    "url": "https://www.slovenska-biografija.si/oseba/sbi528746/",
+    "by": "Sandi Sitar · Primorski slovenski biografski leksikon",
+    "date": "1987, edizione online 2013",
+    "origin": "Fonte per l’età relativa, l’interesse per il volo dal 1897, il modello del 1900, il lavoro del legno in collaborazione con Merćep e la partenza di Jože nel 1913.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-d7e9a6a9761988": {
+    "title": "Slovenski zrakoplovec",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-BKP8D8IY/5e0604c0-7e16-41d4-a03b-f355f4d08ff0/PDF#page=4",
+    "by": "Narodni Dnevnik, št. 205, Celje",
+    "date": "1909-09-09",
+    "origin": "Fonte coeva, pagina stampata 4; usa il nome Josip per il fratello di Edvard. Non documenta i successivi compiti di Jože nella costruzione.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4ca45e038019e2": {
+    "title": "Narodni dnevnik · dLib.si",
+    "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3Adoc-BKP8D8IY",
+    "by": "dLib.si · Narodna in univerzitetna knjižnica",
+    "date": "1909-09-09",
+    "origin": "Record bibliografico: Narodni dnevnik, anno I, n. 205, 9 settembre 1909; indica PDF e TXT. La scheda consultabile non espone una licenza di riuso per questa scansione.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1f994c42844823": {
+    "title": "Reuse of material from dLib.si",
+    "url": "https://www.dlib.si/Help.aspx?language=eng",
+    "by": "Digital Library of Slovenia · dLib.si / NUK",
+    "date": "Consultato il 2 dicembre 2026",
+    "origin": "La guida richiede di citare dLib per ogni riuso e spiega che alcuni record sono privi di condizioni d’uso; in caso di dubbio invita a contattare la NUK. Per questo dossier non si riproduce il facsimile del periodico senza un’autorizzazione o una licenza verificabile.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-fb32fda2690586": {
+    "title": "Prvi polet pred 50 leti",
+    "url": "https://arhiv.gorenjskiglas.si/digitar/54992384_1960_59_L.pdf#page=5",
+    "by": "Gorenjski glas, letnik XIII, št. 39",
+    "date": "1960-05-18",
+    "origin": "Pagina stampata 5; commemorazione del cinquantenario, non fonte coeva al volo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2505045911ff74": {
+    "title": "Icarus - Monument to Edvard Rusjan",
+    "url": "https://www.arhiv-novagorica.si/en/chapters/culture/icarus-monument-to-edvard-rusjan/",
+    "by": "Blaž Kosovel · Ab initio",
+    "date": "Consultato il 2 dicembre 2026",
+    "origin": "Pagina di storia locale: descrive il monumento Ikarus del 1960 e attribuisce le immagini storiche alla collezione del museo goriziano sloveno. È una fonte sulla memoria e sulla provenienza delle fotografie, non sui voli del 1909.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-0cece3e9742325": {
+    "title": "Aeronautics",
+    "url": "https://paperspast.natlib.govt.nz/periodicals/NZMCJ19110425.2.94",
+    "by": "NZ Motor & Cycle Journal, vol. VII, no. 101",
+    "date": "1911-04-25",
+    "origin": "Cronaca coeva in inglese, p. 69; riporta la morte di Rusjan a Belgrado e lo presenta come «Croatian aviator». Non attesta i voli del 1909 né la bottega di Gorizia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-18f3f04e7b74c2": {
+    "title": "Mihail Merćep (1864. – 1937.) – sportski pothvati, poslovni (ne)uspjesi i avijacijske kontroverze",
+    "url": "https://hrcak.srce.hr/en/file/465750#page=10",
+    "by": "Hrvoje Gržina · Časopis za suvremenu povijest, vol. 56, no. 1",
+    "date": "2024 · 41–69",
+    "origin": "Studio storico di fonte secondaria. A p. 50, nota 63, Gržina elenca cronache tedesche del gennaio 1911: Agramer Zeitung, 10 gennaio, pp. 5–6; Neue Freie Presse, 10 gennaio, p. 4; Agramer Zeitung, 11 gennaio, pp. 5–6; Reichspost, 11 gennaio, p. 7; Grazer Volksblatt, 11 gennaio, p. 5; Illustrierte Kronen-Zeitung, 11 gennaio, pp. 4–5. Il dossier usa questi riferimenti come tracce bibliografiche, non come prova diretta del contenuto degli articoli.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-3d8343a1a40dc0": {
+    "title": "Agramer Zeitung, 10. Jänner 1911, S. 5–6",
+    "url": "https://anno.onb.ac.at/cgi-content/anno?aid=apz&datum=19110110&seite=5&zoom=33",
+    "by": "Agramer Zeitung",
+    "date": "1911-01-10 · 5–6",
+    "origin": "Riferimento bibliografico registrato da Gržina, nota 63 (2024, p. 50). Il collegamento porta alla pagina digitalizzata in ANNO.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-fca159c14d3f5d": {
+    "title": "Neue Freie Presse, 10. Jänner 1911, S. 4",
+    "url": "https://anno.onb.ac.at/cgi-content/anno?aid=nfp&datum=19110110&seite=4&zoom=33",
+    "by": "Neue Freie Presse",
+    "date": "1911-01-10 · 4",
+    "origin": "Riferimento bibliografico registrato da Gržina, nota 63 (2024, p. 50). Il collegamento porta alla pagina digitalizzata in ANNO.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7b7a7f8c0d1a81": {
+    "title": "Edvard Rusjan 1911.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Edvard_Rusjan_1911.jpg",
+    "by": "Autore ignoto · Digital Library of Slovenia, ref. 7PJ4HW4H",
+    "date": "1911 (as stated on Wikimedia Commons)",
+    "origin": "Immagine digitalizzata dalla Digital Library of Slovenia (dLib.si), ref. 7PJ4HW4H; riproduzione consultabile su Wikimedia Commons. Autore ignoto. File locale della revisione d’archivio del 19 novembre 2011 (500 × 784 px). La copertina per la condivisione colloca lo stesso ritratto su un fondo color carta; il contenuto fotografico non è stato ritoccato o ricostruito.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-61ffda8eb90dce": {
+    "title": "Slovensko ribištvo v Tržaškem zalivu – lov na tone",
+    "url": "https://www.dlib.si/details/URN:NBN:SI:doc-SWJHXG7F",
+    "by": "Bruno Volpi Lisjak · Annales 8 (14)",
+    "date": "1998",
+    "origin": "Articolo in sloveno; alle pp. 35–48 cita un elenco della Capitaneria di porto del 1933 (AST, CP 316), con titolari e squadre per la pesca del tonno.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-76328120787dcd": {
+    "title": "Zgodovina slovenskega ribištva",
+    "url": "https://www.ribiski-muzej.it/storia-della-pesca-slovena/",
+    "by": "Ribiški muzej tržaškega primorja",
+    "date": "",
+    "origin": "Versione in sloveno. Colloca la costruzione dei porti alla fine del XIX secolo e collega il loro sviluppo alla crescita della pesca.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-bf042dcc753d24": {
+    "title": "Storia della pesca slovena",
+    "url": "https://www.ribiski-muzej.it/storia-della-pesca-slovena/?lang=it",
+    "by": "Museo della pesca del Litorale triestino",
+    "date": "",
+    "origin": "Versione in italiano. Dice che la maggior parte dei porti attuali fu costruita nel corso del Novecento; la diversa formulazione è segnalata senza scegliere una data non documentata nella pagina.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e8cf496c33431b": {
+    "title": "Dove mangiare",
+    "url": "https://www.ribiski-muzej.it/dove-mangiare/?lang=it",
+    "by": "Museo della pesca del Litorale triestino",
+    "date": "",
+    "origin": "Pagina ufficiale che descrive la vendita del pesce da parte delle peskadorke e la cucina delle famiglie di Santa Croce. Il sito indica che tutti i diritti sono riservati; non si riutilizzano le immagini.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-22e3d0e346b426": {
+    "title": "Tisti, ki živijo morje",
+    "url": "https://n1info.si/poglobljeno/o-morje-okno-v-svet-odprta-pot-in-njiva-ki-ima-vedno-kaj-za-jest/",
+    "by": "Jakob Murovec · N1",
+    "date": "2026-03-01",
+    "origin": "Articolo-intervista in sloveno; il passo sulle peskadorke attribuisce la memoria a Franko Košuta, responsabile del museo, e descrive la vendita a piedi verso Trieste e il Carso.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-5a7d045f31c53c": {
+    "title": "Programma delle attività per la Giornata europea del patrimonio e la Settimana dei beni culturali 2022",
+    "url": "https://www.gov.si/assets/ministrstva/MK/Novice/2022/Dediscina/dekd_in_tkd_2022_program_dogodkov_in_dejavnosti.pdf#page=78",
+    "by": "Ministero della Cultura della Repubblica di Slovenia",
+    "date": "2022",
+    "origin": "Scheda bilingue sloveno-italiano per un’attività scolastica legata al Museo della pesca di Križ/Santa Croce e alla raccolta di termini dialettali.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-72dd8250a51612": {
+    "title": "Museo della pesca del Litorale triestino · Video",
+    "url": "https://www.ribiski-muzej.it/storia-della-pesca-slovena/storia-della-pesca-slovena-video/?lang=it",
+    "by": "Museo della pesca del Litorale triestino · Erica Mezzoli",
+    "date": "2021",
+    "origin": "Indice ufficiale che attribuisce le interviste a Bruno Volpi Lisjak (Križ, 18 settembre 2021) e Franco Cossutta (Santa Croce, 18 ottobre 2021); indica i temi, ma non offre una trascrizione testuale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c5d5749b080c47": {
+    "title": "Franco Cossutta | 02 | Peskadorke",
+    "url": "https://www.youtube.com/watch?v=ZKdBo6Uo_yw",
+    "by": "Franco Cossutta, Erica Mezzoli · WeCanIt",
+    "date": "2021-10-18",
+    "origin": "Registrazione audiovisiva incorporata nell’indice del museo; intervista a Santa Croce sulle peskadorke. Non sono stati riutilizzati video, immagini o estratti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-0ecdab25f8f900": {
+    "title": "Franco Cossutta | Intervista integrale",
+    "url": "https://www.youtube.com/watch?v=2KBJl1s3Ht0",
+    "by": "Erica Mezzoli · WeCanIt",
+    "date": "2021-10-18",
+    "origin": "Registrazione completa indicizzata e incorporata dal Museo della pesca del Litorale triestino.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-db74a88141dbe4": {
+    "title": "Gazzetta Ufficiale del Regno d’Italia, n. 130",
+    "url": "https://www.gazzettaufficiale.it/eli/gu/1934/06/04/130/sg/pdf#page=7",
+    "by": "Prefettura della Provincia di Trieste · Gazzetta Ufficiale",
+    "date": "1934-06-04",
+    "origin": "Gazzetta Ufficiale, p. 2055 (pagina 7 del PDF). Pubblica decreti sui cognomi Kosuta/Cossutta e indica date di nascita, residenze e familiari; nello stesso fascicolo compaiono più nuclei residenti a Santa Croce.",
+    "link": "Apri la fonte"
   },
   "ricerca-f966d4b48881f3": {
     "title": "Povijest | Grad Rovinj-Rovigno",
@@ -4660,6 +5279,77 @@ const researchDocuments = [
     "by": "Gradska knjižnica i čitaonica Pula",
     "date": "2011",
     "origin": "Il calendario della biblioteca registra la nascita a Susgnevizza e la morte a Pola.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b9ac6fa3fe3cbb": {
+    "title": "Per una storia della normativa antizigana nell’Italia fascista: i testi delle circolari",
+    "url": "https://www.michelesarfatti.it/documenti-e-commenti/una-storia-della-normativa-antizigana-nellitalia-fascista-i-testi-delle-circolari",
+    "by": "Michele Sarfatti",
+    "date": "2017",
+    "origin": "Trascrive circolari conservate all’Archivio Centrale dello Stato, Ministero dell’Interno, fra cui quelle del 6 dicembre 1937 e del 17 gennaio 1938. Gli atti usano accuse e categorie razziste, qui riportate solo come linguaggio dell’amministrazione fascista.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-f369604a9f875b": {
+    "title": "Le scritture subalterne dei rom",
+    "url": "https://rivisteopen.unimc.it/index.php/spc/article/download/4095/7559/29351#page=6",
+    "by": "Chiara Nencioni · Storia e problemi contemporanei, 95",
+    "date": "2024 · 73–87",
+    "origin": "Ricostruisce il confino della famiglia Levakovich a Mangone dall’autobiografia del 1975, ne segnala la mediazione di Giorgio Ausenda e avverte che alcuni dettagli possono essere distorti.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-3c887268609569": {
+    "title": "Il Porrajmos in Italia. La persecuzione di rom e sinti durante il fascismo",
+    "url": "https://www.ilibridiemil.it/images/Image/Copertine_Emil/2013/2013_26_8Porrajmos.pdf",
+    "by": "Luca Bravi e Matteo Bassoli",
+    "date": "2013 · 77–78",
+    "origin": "Integra la ricostruzione della famiglia Brajdic a Gonars e distingue la madre di Stanka da una diversa Maria Brajdic registrata fra i morti del campo.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-f7f8badd373dfa": {
+    "title": "Maria Braidich",
+    "url": "https://encyclopaedia-gsr.eu/lemma/braidich-maria-en-1-0/",
+    "by": "Paola Trevisan · Forschungsstelle Antiziganismus, Università di Heidelberg",
+    "date": "2025-09-03",
+    "origin": "Voce biografica firmata da Paola Trevisan. Cita il fascicolo di ricerca Arolsen 1.119.626 per Maria Braidich e indica gli archivi consultati: ANED, Udine, intervista del 10 luglio 1981; testimonianza audio di Stanka Braidich del 2005.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-2e6c155f6daff8": {
+    "title": "Attraversare Auschwitz. Storie di rom e sinti: identità, memorie, antiziganismo",
+    "url": "https://unar.it/portale/documents/20125/2567bc23-6037-357c-6fe9-f4b1488092f6#page=38",
+    "by": "Eva Rizzin (a cura di) · UNAR",
+    "date": "2020, pp. 38–39 e 74",
+    "origin": "Il contributo di Giorgio Bezzecchi racconta l’arresto della famiglia in Slovenia, l’internamento a Tossicia e il cambio del cognome Hudorovic/Bezzecchi; una sezione riporta la testimonianza video di Goffredo Mirko Bezzecchi.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-9202488662043d": {
+    "title": "Le storie di Stanka e Maria",
+    "url": "https://www.librerie.coop/libri/9791280409034-le-storie-di-stanka-e-maria-traccestudio/",
+    "by": "Andrea Giuseppini · tracce.studio",
+    "date": "2021 · EAN 9791280409034",
+    "origin": "Catalogo del rivenditore per la versione MP3 scaricabile dell’audio-documentario. Serve qui come accesso alla testimonianza di Stanka Braidich: la seconda protagonista chiamata Maria è Maria Held, persona distinta da Maria Braidich. Edizione commerciale, non liberamente ripubblicabile.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-d182812369cf4d": {
+    "title": "Le storie di Stanka e Maria",
+    "url": "https://www.audible.it/pd/Le-storie-di-Stanka-e-Maria-Audiolibri/B09W37HG3M",
+    "by": "Andrea Giuseppini · voci: Stanka Braidich, Maria Held, Alessandra Kersevan, Rosa Cantoni e Boris Pahor",
+    "date": "2021",
+    "origin": "Pagina dell’audiolibro con anteprima e acquisto. L’audio include la testimonianza di Stanka Braidich; Maria Held, anch’essa tra le voci, è una persona distinta da Maria Braidich. Disponibilità e prezzo possono cambiare.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-854f875ec0ff5d": {
+    "title": "Directions to concentration camp.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Directions_to_concentration_camp.JPG",
+    "by": "Svabo · Wikimedia Commons",
+    "date": "2009-09-09",
+    "origin": "Fotografia del cartello stradale scattata a Gonars. Il titolo del file è quello scelto dal fotografo. Il testo leggibile sulla freccia indica specificamente il sacrario.",
     "link": "Apri la fonte"
   },
   "ricerca-b211253900c93b": {
@@ -6494,6 +7184,266 @@ const researchDocuments = [
       ]
     }
   },
+  "giuseppe-wulz": {
+    "name": "Giuseppe Wulz",
+    "placeId": "trieste",
+    "otherPlaceIds": [],
+    "eraId": "impero",
+    "years": "1843–1918",
+    "place": "Cave del Predil e Trieste",
+    "headline": "Giuseppe Wulz, fotografo e fondatore dell’atelier",
+    "teaser": "Giuseppe Wulz imparò il mestiere da Wilhelm Friedrich Engel e nel 1868 aprì uno studio con Luigi Boccalini. Dopo l’indipendenza professionale, le sue sedi sul Corso divennero il luogo di lavoro della famiglia per tre generazioni.",
+    "sections": [
+      {
+        "title": "Dall’apprendistato alla bottega",
+        "text": "Nato a Cave del Predil nel 1843, Giuseppe si trasferì a Trieste da bambino. Nel 1866 iniziò l’apprendistato presso il fotografo Wilhelm Friedrich Engel, legato al Lloyd austriaco. Nel 1868 aprì con Luigi Boccalini uno studio in Piazza della Borsa 10; dal 1874 operò da solo.",
+        "refs": [
+          "ricerca-f8717e58ce501f"
+        ]
+      },
+      {
+        "title": "Una fotografia al servizio della città",
+        "text": "Nel gennaio 1875 inaugurò lo Stabilimento fotografico G. Wulz al Corso 9. Nel 1891 trasferì l’attività a Palazzo Hirschl, Corso Italia 19, dove continuarono prima Carlo e poi Wanda e Marion. Il catalogo dei Musei Civici documenta ritratti di persone di classi diverse e vedute del porto, delle rive e della città.",
+        "refs": [
+          "ricerca-f8717e58ce501f",
+          "ricerca-72730a33e3ebcf"
+        ]
+      },
+      {
+        "title": "Il passaggio a Carlo",
+        "text": "Giuseppe cedette l’attività a Carlo nel 1914 e morì nel 1918. Nel 1927 Carlo donò al museo civico quasi trecento fotografie del padre. Una parte del fondo è oggi descritta negli archivi Alinari: la storia del fotografo è così ricostruibile attraverso indirizzi, immagini e passaggi di proprietà documentati.",
+        "refs": [
+          "ricerca-f8717e58ce501f",
+          "ricerca-72730a33e3ebcf"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "Chi fondò l’atelier?",
+      "body": "Giuseppe Wulz aprì il primo studio nel 1868 con Luigi Boccalini e dal 1874 lavorò autonomamente. La bottega cambiò sede e gestione, ma rimase attiva nella stessa città fino al 1981.",
+      "refs": [
+        "ricerca-f8717e58ce501f"
+      ]
+    },
+    "shareImage": {
+      "src": "assets/wulz-trieste-social.jpg",
+      "alt": "Veduta panoramica attribuita a Giuseppe Wulz: porto, città e alture, prima del 1891."
+    },
+    "plateId": "studio-atelier-wulz"
+  },
+  "wanda-wulz": {
+    "name": "Wanda Wulz",
+    "placeId": "trieste",
+    "otherPlaceIds": [],
+    "eraId": "fascismo",
+    "years": "1903–1984",
+    "place": "Trieste",
+    "headline": "Wanda Wulz, fotografa di studio e sperimentatrice",
+    "teaser": "Nipote di Giuseppe e figlia di Carlo, Wanda lavorò con la sorella Marion nell’atelier di famiglia. Accanto ai ritratti e alle commissioni, costruì una ricerca propria: la più nota è «Io + gatto», immagine composta da due negativi.",
+    "sections": [
+      {
+        "title": "Una formazione in famiglia",
+        "text": "Wanda nacque a Trieste nel 1903. Si formò nello studio del padre Carlo e del nonno Giuseppe; lavorò prima come modella e poi come fotografa. Quando Carlo morì nel 1928, lei e la sorella Marion assunsero la gestione dell’atelier, mantenendo le commissioni di ritratto e veduta.",
+        "refs": [
+          "ricerca-6457a212733cd7"
+        ]
+      },
+      {
+        "title": "La gestione dello studio",
+        "text": "Negli anni Venti e Trenta Wanda alternò il lavoro per la clientela all’esplorazione di tecniche sperimentali. Nell’aprile 1932 partecipò a Trieste alla Mostra nazionale di fotografia futurista; il testo del Magazzino delle Idee le attribuisce sei opere e la indica come unica fotografa donna della rassegna. L’esperienza artistica non cancellò la continuità del lavoro commerciale dell’atelier.",
+        "refs": [
+          "ricerca-765bbb67e1e46f",
+          "ricerca-6457a212733cd7"
+        ]
+      },
+      {
+        "title": "L’autoritratto composito",
+        "text": "«Io + gatto» unisce un autoritratto e la fotografia di un gatto attraverso due negativi su vetro. Alinari data i negativi al 1932; un catalogo di mostra del 1989, citato in una scheda ICCD relativa a una locandina, descrive una stampa di Wanda eseguita nel 1982. L’atelier chiuse nel 1981 e Wanda morì a Trieste nel 1984.",
+        "refs": [
+          "ricerca-9f79fe7c00a055",
+          "ricerca-ab11a0859b970a"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "Chi è la donna ritratta?",
+      "body": "In «Io + gatto» Wanda è insieme fotografa e soggetto umano: la sua immagine è sovrapposta a quella del gatto usando due negativi. Un catalogo di mostra del 1989, citato in una scheda ICCD relativa a una locandina, descrive una stampa eseguita da Wanda nel 1982.",
+      "refs": [
+        "ricerca-9f79fe7c00a055"
+      ]
+    },
+    "shareImage": {
+      "src": "assets/wulz-trieste-social.jpg",
+      "alt": "Veduta panoramica attribuita a Giuseppe Wulz: porto, città e alture, prima del 1891."
+    }
+  },
+  "marion-wulz": {
+    "name": "Marion Wulz",
+    "placeId": "trieste",
+    "otherPlaceIds": [],
+    "eraId": "trattati",
+    "years": "1905–1993",
+    "place": "Trieste",
+    "headline": "Marion Wulz, fotografa e custode dell’atelier",
+    "teaser": "Marion lavorò con la sorella Wanda nella gestione dell’atelier. I suoi ritratti includono una fotografia della sorella e una schermitrice olimpica; nel 1945 portò la macchina fotografica nelle strade di Trieste.",
+    "sections": [
+      {
+        "title": "Una data da verificare",
+        "text": "Marion nacque a Trieste il 25 marzo 1905 e morì nel 1993. La scheda dei Musei Civici riporta il 1905 nei campi anagrafici ma scrive 1908 nella biografia; Alinari indica 1905–1993. Qui seguiamo il dato strutturato, concorde con Alinari, e conserviamo nota della discordanza.",
+        "refs": [
+          "ricerca-cc73af5edf35b8",
+          "ricerca-72730a33e3ebcf"
+        ]
+      },
+      {
+        "title": "Lavorare con Wanda",
+        "text": "Lavorò nello studio del padre Carlo, spesso come fotografa e come modella; dopo la morte di lui nel 1928 continuò l’attività con Wanda. Nel ritratto di Wanda in abito da egiziana, circa 1930, Marion si trova dietro la macchina e la sorella davanti all’obiettivo. La scheda Alinari attribuisce a Marion anche «In guardia», il ritratto di Irene Camber del 1952.",
+        "refs": [
+          "ricerca-cc73af5edf35b8",
+          "ricerca-9f79fe7c00a055"
+        ]
+      },
+      {
+        "title": "Dall’atelier alla strada",
+        "text": "Nel 1945 Marion fotografò i cambiamenti politici e militari di Trieste dall’atelier e dalla strada; nel 1952 ritrasse Camber, campionessa olimpica di fioretto. La varietà dei soggetti mostra il passaggio dalla clientela del ritratto a una documentazione pubblica della città. Nel 1981 l’atelier chiuse; Marion continuò a custodire il patrimonio fotografico della famiglia fino alla morte.",
+        "refs": [
+          "ricerca-72730a33e3ebcf",
+          "ricerca-765bbb67e1e46f"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "Chi fotografò Wanda?",
+      "body": "In un ritratto di circa 1930 la fotografa è Marion e la persona ritratta è Wanda. Nel 1952 Marion fotografò anche Irene Camber; nel 1945 documentò gli eventi nelle strade di Trieste.",
+      "refs": [
+        "ricerca-9f79fe7c00a055"
+      ]
+    },
+    "shareImage": {
+      "src": "assets/wulz-trieste-social.jpg",
+      "alt": "Veduta panoramica attribuita a Giuseppe Wulz: porto, città e alture, prima del 1891."
+    }
+  },
+  "vincenzo-gallo": {
+    "name": "Vincenzo Gallo",
+    "placeId": "trieste",
+    "otherPlaceIds": [],
+    "eraId": "impero",
+    "years": "1840–1844",
+    "place": "Trieste / Trst",
+    "headline": "Vincenzo Gallo: dalle misure alle tavole di marea",
+    "teaser": "Il 23 luglio 1840 il direttore dell’osservatorio meteorologico di Trieste cominciò a misurare il mare. Due anni più tardi, il suo almanacco dava ai naviganti un orario per l’alta marea.",
+    "sections": [
+      {
+        "title": "Misurare l’acqua nella rada",
+        "text": "Gallo prese le prime misure per poter prevedere la marea nella rada di Trieste. Un articolo sull’Osservatore Triestino, datato 6 agosto 1840, è la fonte citata da Fabio Raicich per quei primi giorni. Dal 1º gennaio 1841, su iniziativa di Gallo, l’Accademia di Nautica avviò osservazioni regolari del mare e del tempo.",
+        "refs": [
+          "ricerca-f49cb8687a1e59",
+          "ricerca-7600c515ac07fd",
+          "ricerca-2e95f8bea7ed04"
+        ]
+      },
+      {
+        "title": "L’ora dell’alta marea, a stampa",
+        "text": "Nell’Almanacco nautico pubblicato a Venezia nel 1842, la tavola a pagina 130 dà l’ora prevista dell’alta marea a Trieste. A pagina 185 un’altra tavola indica le maree maggiori. Per il navigante la distinzione era concreta. La prima tavola rispondeva a una domanda sull’orario, la seconda sull’ampiezza della marea.",
+        "refs": [
+          "ricerca-07e4d286f4bee1",
+          "ricerca-9e182a0a69ad30"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "Una traccia delle osservazioni del 1844",
+      "body": "La bibliografia di Raicich identifica un contributo di Vincenzo Gallo intitolato «Trieste. Osservazioni meteorologiche fatte nell’I.R. Accademia di Nautica…», pubblicato nel volume XI del 1844 alle pp. 48–49. La ricerca moderna riferisce che sono state recuperate soltanto le osservazioni del 21–22 marzo. Il dato riguarda ciò che è oggi reperibile e non prova che Gallo osservò solo in quei due giorni.",
+      "refs": [
+        "ricerca-d720b06e7e4048"
+      ]
+    },
+    "shareImage": {
+      "src": "assets/mareografo-sartorio-social.jpg",
+      "alt": "Due vedute del meccanismo e una sezione del molo. Nel pozzo un galleggiante segue il livello dell’acqua. Sul lato del mare sono segnati i livelli medi di alta e bassa marea."
+    }
+  },
+  "edvard-rusjan": {
+    "name": "Edvard Rusjan",
+    "placeId": "gorizia",
+    "otherPlaceIds": [],
+    "eraId": "impero",
+    "years": "1886–1911",
+    "place": "Gorizia, Impero austro-ungarico (oggi Italia)",
+    "headline": "Edvard Rusjan e i primi voli a Gorizia",
+    "teaser": "Aviatore e artigiano, Edvard Rusjan lavorò con il fratello Jože nella bottega di famiglia a Gorizia. Le fonti collocano i suoi primi voli nel novembre 1909, ma le distanze sono stime e il primato della data si consolida nella memoria successiva.",
+    "sections": [
+      {
+        "title": "Una famiglia di artigiani",
+        "text": "Nato a Trieste nel 1886, Edvard si trasferì con la famiglia a Gorizia nel 1898. Si formò nel mestiere del bottaio nella bottega del padre Franc, in via Cappella 8. Con il fratello maggiore Jože condivise l’interesse per i modelli volanti e per la costruzione di un aeroplano.",
+        "refs": [
+          "ricerca-87e04d0f890037"
+        ]
+      },
+      {
+        "title": "I voli del 1909",
+        "text": "La biografia colloca i brevi voli al 25 novembre 1909 e un percorso di circa 600 metri al 29 novembre. Il giornale sloveno Narodni Dnevnik aveva scritto dei fratelli già il 9 settembre, ma attribuiva l’aeroplano a una fabbrica di Torino. Il 25 novembre è anche la data ricordata nel 1960 per il cinquantenario; le presunte prove di volo del 1908 restano prive di documentazione adeguata.",
+        "refs": [
+          "ricerca-87e04d0f890037",
+          "ricerca-d7e9a6a9761988",
+          "ricerca-fb32fda2690586"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "Leggere una notizia del 1909",
+      "body": "Nel numero del 9 settembre Narodni Dnevnik nomina Edvard e il fratello Josip/Jože e attribuisce la costruzione a una fabbrica torinese. La notizia precede i voli di novembre; non dimostra dove fu costruito ogni componente.",
+      "refs": [
+        "ricerca-d7e9a6a9761988"
+      ]
+    },
+    "shareImage": {
+      "src": "assets/rusjan-condivisione.jpg",
+      "alt": "Ritratto d’archivio di Edvard Rusjan del 1911 su fondo color carta chiara."
+    },
+    "plateId": "studio-gorizia-in-volo"
+  },
+  "joze-rusjan": {
+    "name": "Jože Rusjan",
+    "placeId": "gorizia",
+    "otherPlaceIds": [],
+    "eraId": "impero",
+    "years": "1897–1913",
+    "place": "Gorizia, Impero austro-ungarico (oggi Italia)",
+    "headline": "Jože Rusjan, fratello e collaboratore",
+    "teaser": "Le fonti documentano attività di Jože tra il 1897 e il 1913. Questo intervallo indica gli anni attestati dalle biografie, non la durata della sua vita: le fonti qui esaminate non stabiliscono date affidabili di nascita e morte.",
+    "sections": [
+      {
+        "title": "Un interesse condiviso",
+        "text": "La voce PSBL presenta Jože come fratello maggiore di Edvard, di due anni, e ritiene probabile che abbia dato impulso all’interesse per il volo. I due si interessarono all’aviazione dal 1897 e nel 1900 realizzarono un modello volante a molla. Il primo aeroplano a motore fu un lavoro dei fratelli; la biografia attribuisce a Edvard la progettazione e i voli. Narodni Dnevnik lo chiamò «Josip» nel 1909.",
+        "refs": [
+          "ricerca-87e04d0f890037",
+          "ricerca-d7e9a6a9761988"
+        ]
+      },
+      {
+        "title": "Il lavoro in officina",
+        "text": "Nel partenariato con Mihajlo Merćep, avviato nel 1910, Jože guidò il lavoro del legno e la costruzione delle strutture. Rimase a Gorizia quando Edvard partì per la tournée balcanica; dopo la morte del fratello continuò a collaborare con Merćep e ad altri velivoli. A metà 1913 lasciò la società, cercò lavoro nell’industria aeronautica francese e in seguito raggiunse le sorelle in Argentina.",
+        "refs": [
+          "ricerca-87e04d0f890037"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "Il ruolo di Jože nella bottega",
+      "body": "La voce PSBL attribuisce a Jože il lavoro in legno e la costruzione delle strutture nell’attività con Mihajlo Merćep. La datazione 1897–1913 riassume gli anni documentati, non una biografia completa.",
+      "refs": [
+        "ricerca-87e04d0f890037"
+      ]
+    }
+  },
   "antonia-juricich-boni": {
     "name": "Antonia Juricich ved. Boni",
     "placeId": "pola",
@@ -7574,6 +8524,71 @@ const researchDocuments = [
       ]
     }
   },
+  "maria-braidich": {
+    "name": "Maria Braidich",
+    "placeId": "gonars",
+    "otherPlaceIds": [],
+    "eraId": "occupazioni",
+    "years": "1903/04–?",
+    "place": "Gonars, Udine e Ravensbrück",
+    "headline": "Maria Braidich: una famiglia tra Gonars e Ravensbrück",
+    "teaser": "Romni nata a Gor Lakovnice, Maria fu internata con i figli nei campi fascisti di Arbe e Gonars. Dopo l’armistizio la polizia tedesca la arrestò di nuovo; nel 1945 fu deportata a Ravensbrück e poi trasferita a Bergen-Belsen. La voce della figlia Stanka e un’intervista conservata dall’ANED documentano la memoria della famiglia.",
+    "sections": [
+      {
+        "title": "Una famiglia a Gor Lakovnice",
+        "text": "Paola Trevisan colloca la nascita di Maria Braidich il 22 gennaio 1904 a Gor Lakovnice, oggi Gorenje Lakovnice presso Novo Mesto, in Slovenia; altre fonti indicano il 1903. I suoi genitori, Rom, erano commercianti itineranti nell’area di Lubiana. Maria sposò un uomo non rom, il cui nome non è documentato nella scheda: dopo l’annessione italiana della provincia di Lubiana, egli entrò nella Resistenza slovena. Trevisan riferisce che Maria si occupò della famiglia e dei figli.",
+        "refs": [
+          "ricerca-f7f8badd373dfa",
+          "ricerca-3c887268609569"
+        ]
+      },
+      {
+        "title": "Prigionia ad Arbe",
+        "text": "Nel 1942 i soldati italiani arrestarono Maria e i figli e li rinchiusero nel carcere di Lubiana. Da lì li trasferirono al campo fascista di Arbe, in Dalmazia. Trevisan ricostruisce circa quattro mesi di internamento: la famiglia dormiva su pagliericci in tende e riceveva poco cibo. Un cuoco del campo riuscì a passare agli adulti e ai bambini qualcosa da mangiare.",
+        "refs": [
+          "ricerca-f7f8badd373dfa"
+        ]
+      },
+      {
+        "title": "Quattro mesi a Gonars",
+        "text": "Nell’autunno 1942 Maria e i figli furono trasferiti a Gonars. Dormivano nelle baracche e ricevevano razioni insufficienti e di cattiva qualità. Trevisan indica Stanka come figlia di Maria; Bravi e Bassoli la identificano come una dei testimoni che raccontarono la propria esperienza nel campo. La madre di Stanka, Maria, è la protagonista di questa biografia.",
+        "refs": [
+          "ricerca-f7f8badd373dfa",
+          "ricerca-3c887268609569"
+        ]
+      },
+      {
+        "title": "Dopo l’armistizio",
+        "text": "Dopo l’armistizio dell’8 settembre 1943, gli internati poterono lasciare il campo. Maria e i figli percorsero a piedi le campagne friulane e si mantennero con il piccolo commercio. In seguito la polizia tedesca arrestò Maria, la condusse alle caserme “Piave” di Palmanova e la trasferì nel carcere di Udine, dove rimase circa un mese.",
+        "refs": [
+          "ricerca-f7f8badd373dfa"
+        ]
+      },
+      {
+        "title": "Da Trieste a Bergen-Belsen",
+        "text": "L’11 gennaio 1945 il trasporto per Ravensbrück partì da Trieste con una fermata a Udine. Sulla lista erano indicati circa quaranta deportati classificati come “politici”. Trevisan cita il fascicolo di ricerca Arolsen n. 1.119.626 per Maria Braidich; riferisce inoltre che fra febbraio e marzo le tre donne rom del trasporto furono trasferite a Bergen-Belsen e liberate il 15 aprile. Dopo la liberazione Maria tornò a Lubiana e poi in Italia, dove ritrovò i figli.",
+        "refs": [
+          "ricerca-f7f8badd373dfa"
+        ]
+      },
+      {
+        "title": "Le voci della madre e della figlia",
+        "text": "La figlia Stanka (1930–2005) raccontò la storia familiare ad Andrea Giuseppini nel 2005. Trevisan riferisce inoltre che Maria fu intervistata a Udine da Rosa Cantoni, partigiana e superstite di Ravensbrück, il 10 luglio 1981; l’intervista fu pubblicata nel 1984. La data e il luogo della morte di Maria restano ignoti.",
+        "refs": [
+          "ricerca-f7f8badd373dfa",
+          "ricerca-9202488662043d"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "Come si incrociano testimonianze e archivi",
+      "body": "Trevisan cita il fascicolo Arolsen 1.119.626 per Maria Braidich, l’intervista ANED del 10 luglio 1981 e la testimonianza audio di Stanka del 2005. L’audio Le storie di Stanka e Maria include anche Maria Held, una donna distinta da Maria Braidich; il collegamento è proposto per la voce di Stanka. Le fonti scrivono il cognome anche come Brajdic o Brajdich: qui si segue la forma della voce biografica. Trevisan indica otto figli; per Gonars Bravi e Bassoli nominano Stanka, Francesco e altri quattro fratelli, cioè sei figli. Le fonti danno quindi conteggi diversi per contesti diversi; non li uniformiamo. La data e il luogo della morte di Maria sono ignoti; un permalink pubblico diretto al fascicolo Arolsen non è stato verificato.",
+      "refs": [
+        "ricerca-f7f8badd373dfa"
+      ]
+    }
+  },
   "karolina-belinic": {
     "name": "Karolina (Carolina) Belinić / Kranjec",
     "placeId": "fiume",
@@ -7893,6 +8908,70 @@ const researchDocuments = [
       "url": "https://creativecommons.org/licenses/by/3.0/"
     }
   },
+  "studio-atelier-wulz": {
+    "src": "assets/wulz-trieste-preview.jpg",
+    "width": 680,
+    "height": 455,
+    "url": "https://commons.wikimedia.org/wiki/File:Wulz,_Giuseppe_(1868-1918)_-_Trieste.jpg",
+    "title": "Trieste, veduta attribuita a Giuseppe Wulz, prima del 1891",
+    "alt": "Veduta seppiata di Trieste: il porto, i tetti della città e le alture sullo sfondo. Il ritaglio lascia visibile parte del margine originale.",
+    "caption": "Giuseppe Wulz (attribuzione della scheda), veduta di Trieste, prima del 1891. Scansione accreditata a G. Dallorto; Wikimedia Commons, Public Domain Mark 1.0. Il facsimile completo si apre nel primo capitolo.",
+    "credit": "Giuseppe Wulz (attribuzione della scheda Wikimedia Commons); scansione accreditata a G. Dallorto",
+    "sourceId": "ricerca-599d1832fad8b2",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public Domain Mark 1.0",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "studio-atelier-wulz-trieste-prima-del-1891": {
+    "src": "assets/wulz-trieste-before-1891.jpg",
+    "width": 768,
+    "height": 523,
+    "url": "https://commons.wikimedia.org/wiki/File:Wulz,_Giuseppe_(1868-1918)_-_Trieste.jpg",
+    "title": "Veduta di Trieste attribuita a Giuseppe Wulz",
+    "alt": "Veduta panoramica seppiata di Trieste: in primo piano un pendio, al centro edifici fitti, sullo sfondo il porto e le alture. Il cartoncino reca la scritta TRIESTE DEPOSÉ.",
+    "caption": "Giuseppe Wulz, veduta di Trieste attribuita dalla scheda Commons, prima del 1891; scansione accreditata a G. Dallorto. La data riguarda l’immagine, non il caricamento digitale.",
+    "credit": "Giuseppe Wulz (attribuzione della scheda); scansione accreditata a G. Dallorto · Wikimedia Commons",
+    "sourceId": "ricerca-599d1832fad8b2",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public Domain Mark 1.0",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "studio-trieste-e-le-maree-mareografo-1859": {
+    "src": "assets/mareografo-sartorio-1859.webp",
+    "width": 1982,
+    "height": 1573,
+    "url": "https://essd.copernicus.org/articles/15/1749/2023/#Ch1.F2",
+    "title": "Il mareografo a galleggiante del Molo Sartorio",
+    "alt": "Due vedute del meccanismo e una sezione del molo. Nel pozzo un galleggiante segue il livello dell’acqua. Sul lato del mare sono segnati i livelli medi di alta e bassa marea.",
+    "caption": "Fabio Raicich, 2023, fig. 2, da disegni di von Chiolich-Löwensberg pubblicati nel 1865 e nel 1866. Riproduzione adattata al formato della pagina.",
+    "credit": "Fabio Raicich · Earth System Science Data",
+    "sourceId": "ricerca-3e56d71bc01dcc",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "studio-gorizia-in-volo": {
+    "src": "assets/rusjan-portrait-1911.jpg",
+    "width": 500,
+    "height": 784,
+    "url": "https://commons.wikimedia.org/wiki/File:Edvard_Rusjan_1911.jpg",
+    "title": "Ritratto di Edvard Rusjan",
+    "alt": "Ritratto di Edvard Rusjan con berretto da aviatore e cappotto; in basso un’iscrizione con il nome e le date.",
+    "caption": "Immagine digitalizzata dalla Digital Library of Slovenia (dLib.si), ref. 7PJ4HW4H; riproduzione consultabile su Wikimedia Commons. Autore ignoto. File locale della revisione d’archivio del 19 novembre 2011 (500 × 784 px). La copertina per la condivisione colloca lo stesso ritratto su un fondo color carta; il contenuto fotografico non è stato ritoccato o ricostruito.",
+    "credit": "Autore ignoto · Digital Library of Slovenia, ref. 7PJ4HW4H",
+    "sourceId": "ricerca-7b7a7f8c0d1a81",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public domain per Commons PD-Slovenia notice",
+      "url": "https://commons.wikimedia.org/wiki/Template:PD-Slovenia"
+    }
+  },
   "studio-tabacco-adriatico": {
     "src": "assets/manifattura-rovigno-2021.webp",
     "width": 1040,
@@ -8127,6 +9206,22 @@ const researchDocuments = [
     "license": {
       "label": "Public Domain Mark 1.0",
       "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "studio-rom-sinti-confine-segnaletica-gonars": {
+    "src": "assets/gonars-sacrario-2009-1280.webp",
+    "width": 1280,
+    "height": 960,
+    "url": "https://commons.wikimedia.org/wiki/File:Directions_to_concentration_camp.JPG",
+    "title": "Il cartello per il sacrario di Gonars, 2009",
+    "alt": "Tre frecce a destra per la scuola dell’infanzia, il cimitero e il sacrario. Sul cartello marrone si legge «Sacrario internati sloveni e croati 1942-43».",
+    "caption": "Svabo, Gonars, 9 settembre 2009. Fotografia ridimensionata per la lettura sul telefono.",
+    "credit": "Svabo · Wikimedia Commons",
+    "sourceId": "ricerca-854f875ec0ff5d",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/"
     }
   },
   "studio-fiume-1813": {
@@ -8581,6 +9676,22 @@ const researchDocuments = [
     ]
   },
   {
+    "before": "stampa1848",
+    "beforeWhen": null,
+    "sortDate": "1841-01-01",
+    "row": [
+      "1 gennaio 1841",
+      "Inizia il servizio regolare di osservazioni",
+      "L’Accademia avvia un servizio meteorologico e mareografico su iniziativa di Vincenzo Gallo.",
+      "impero",
+      "ricerca-7600c515ac07fd",
+      {
+        "href": "studi/trieste-e-le-maree/index.html#osservazioni-1841",
+        "title": "Dalle misure personali al servizio regolare"
+      }
+    ]
+  },
+  {
     "before": "mandic-giornale",
     "beforeWhen": null,
     "sortDate": "1857-07-27",
@@ -8599,6 +9710,22 @@ const researchDocuments = [
   {
     "before": "mandic-giornale",
     "beforeWhen": null,
+    "sortDate": "1859-10-16",
+    "row": [
+      "16 ottobre 1859; mareografo ufficiale dal 1869",
+      "Iniziano le registrazioni sistematiche al Molo Sartorio",
+      "Un mareografo autoregistratore avvia le osservazioni sistematiche nel 1859; il Governo Marittimo istituisce la stazione ufficiale nel 1869.",
+      "impero",
+      "ricerca-f49cb8687a1e59",
+      {
+        "href": "studi/trieste-e-le-maree/index.html#mareografo-1859",
+        "title": "Il Molo Sartorio e due date"
+      }
+    ]
+  },
+  {
+    "before": "mandic-giornale",
+    "beforeWhen": null,
     "sortDate": "1872-08-16",
     "row": [
       "16 agosto 1872",
@@ -8609,6 +9736,22 @@ const researchDocuments = [
       {
         "href": "studi/tabacco-adriatico/index.html#rovigno-1872",
         "title": "La manifattura e le sue operaie"
+      }
+    ]
+  },
+  {
+    "before": "mandic-giornale",
+    "beforeWhen": null,
+    "sortDate": "1875",
+    "row": [
+      "1875; pubblicato nel 1877",
+      "La quota di Trieste entra nelle reti di livellazione",
+      "Le osservazioni di un solo anno al Molo Sartorio definiscono il riferimento altimetrico di Trieste 1875, poi usato anche nelle reti slovene.",
+      "impero",
+      "ricerca-e15b8db30d9fe2",
+      {
+        "href": "studi/trieste-e-le-maree/index.html#datum-1875",
+        "title": "Un solo anno diventa riferimento"
       }
     ]
   },
@@ -8641,6 +9784,22 @@ const researchDocuments = [
       {
         "href": "studi/voci-istriane/index.html#calendario-e-scuola",
         "title": "Un calendario per chi parlava istroromeno"
+      }
+    ]
+  },
+  {
+    "before": "isonzoFront",
+    "beforeWhen": null,
+    "sortDate": "1909-11-25",
+    "row": [
+      "25 novembre 1909",
+      "Il volo di Edvard Rusjan presso Gorizia",
+      "Jože ed Edvard avevano sperimentato insieme nella bottega di famiglia. Una voce biografica confrontata con una rievocazione giornalistica colloca i primi brevi voli di Edvard in questa data.",
+      "impero",
+      "ricerca-87e04d0f890037",
+      {
+        "href": "studi/gorizia-in-volo/index.html#novemberski-poleti",
+        "title": "Il 25 novembre e il volo più lungo"
       }
     ]
   },
@@ -8769,6 +9928,22 @@ const researchDocuments = [
       {
         "href": "studi/el-shatt/index.html#vita-quotidiana",
         "title": "Tende, scuola, lavoro e musica"
+      }
+    ]
+  },
+  {
+    "before": "pupoviolence",
+    "beforeWhen": "Maggio–giugno 1945",
+    "sortDate": "1945-01-11",
+    "row": [
+      "11 gennaio 1945",
+      "Maria Braidich sul trasporto per Ravensbrück",
+      "Il convoglio partì da Trieste e fece sosta a Udine. La ricostruzione di Paola Trevisan identifica Maria attraverso la documentazione di ricerca del dopoguerra e la sua testimonianza.",
+      "occupazioni",
+      "ricerca-f7f8badd373dfa",
+      {
+        "href": "studi/rom-sinti-confine/index.html#maria-braidich-da-gonars-a-ravensbruck",
+        "title": "Maria Braidich: da Gonars a Ravensbrück"
       }
     ]
   },

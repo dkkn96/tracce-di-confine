@@ -52,6 +52,12 @@ function sourceList(ids) {
   }).join("\n");
 }
 
+function paragraphReferences(ids) {
+  const unique = [...new Set(ids || [])];
+  if (!unique.length) return "";
+  return `<details class="static-paragraph-refs"><summary><span>Fonti del paragrafo</span> (${unique.length})</summary><ul class="static-references">${sourceList(unique)}</ul></details>`;
+}
+
 function stillImage(id) {
   const object = plates[id];
   if (!object?.src?.startsWith("assets/")) return "";
@@ -75,7 +81,7 @@ function staticArticle(id, person) {
     watch.searchParams.set("t", String(seconds) + "s");
     return `<li><a href="${escapeHtml(watch.href)}">${escapeHtml(label)}</a></li>`;
   }).join("");
-  const sections = person.sections.map((section,i) => `<section class="person-section"><h2>${escapeHtml(section.title)}</h2><p>${escapeHtml(section.text)}</p>${person.editorialImage?.section === i ? storyIllustration(person.editorialImage,escapeHtml) : ""}</section>`).join("\n");
+  const sections = person.sections.map((section,i) => `<section class="person-section"><h2>${escapeHtml(section.title)}</h2><p>${escapeHtml(section.text)}</p>${person.editorialImage?.section === i ? storyIllustration(person.editorialImage,escapeHtml) : ""}${paragraphReferences(section.refs)}</section>`).join("\n");
   const record = person.record;
   const films = atlasVideosByRoute[`persone/${id}/index.html`] || [];
   const videoLinks = relatedFilmList(films,escapeHtml);
@@ -83,7 +89,7 @@ function staticArticle(id, person) {
   const routeLink = itinerary ? `<section class="person-section"><h2>Un itinerario documentato</h2><a href="index.html#itinerari/${id}/${escapeHtml(itinerary.stops[0].id)}">Segui le tappe sulla carta</a></section>` : "";
   const quote = record.quote ? `<figure class="evidence-quote"><blockquote dir="auto"${record.quoteLang ? ' lang="'+escapeHtml(record.quoteLang)+'"' : ""}>«${escapeHtml(record.quote)}»</blockquote>${record.translation ? '<p><span lang="it" translate="no">«'+escapeHtml(record.translation)+'»</span> <small>Traduzione italiana</small></p>' : ""}<figcaption>${escapeHtml(record.quoteCredit)}</figcaption></figure>` : "";
   return `<article class="wrap inner-page person-reader"><header class="person-head"><p class="micro overline"><span>${escapeHtml(person.years)}</span> · <span>${escapeHtml(person.place)}</span></p><h1>${escapeHtml(person.name)}</h1><p class="person-headline">${escapeHtml(person.headline)}</p><p class="lead">${escapeHtml(person.teaser)}</p></header>
-  <div class="person-essay">${stillImage(person.plateId)}${sections}<section class="story-evidence"><h2>${escapeHtml(record.title)}</h2>${quote}<p>${escapeHtml(record.body)}</p></section>${stillImage(person.secondPlate)}${folio}
+  <div class="person-essay">${stillImage(person.plateId)}${sections}<section class="story-evidence"><h2>${escapeHtml(record.title)}</h2>${quote}<p>${escapeHtml(record.body)}</p>${paragraphReferences(record.refs)}</section>${stillImage(person.secondPlate)}${folio}
   ${chapters ? `<section class="person-section"><h2>Passaggi da ascoltare</h2><ol>${chapters}</ol></section>` : ""}
   ${routeLink}${videoLinks}${studyLinkFor(id)}<section class="person-section"><h2>Fonti della storia</h2><ul class="static-references">${sourceList([...used])}</ul></section></div></article>`;
 }

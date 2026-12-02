@@ -14,14 +14,19 @@ DATA = SITE / "edizioni/ricerche"
 BASE = "https://dkkn96.github.io/tracce-di-confine/"
 GROUPS = {
     "Famiglie e spostamenti": ("grado-profughi", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
-    "Lavoro e città": ("tabacco-adriatico", "saline-di-pirano", "corso-9", "savrinke", "servola", "ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
+    "Lavoro e città": ("atelier-wulz", "trieste-e-le-maree", "gorizia-in-volo", "pescatori-del-carso", "tabacco-adriatico", "saline-di-pirano", "corso-9", "savrinke", "servola", "ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
     "Scuola e lingue": ("carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
-    "Guerra e persecuzioni": ("fiume-1813", "persecuzioni", "el-shatt"),
+    "Guerra e persecuzioni": ("rom-sinti-confine", "fiume-1813", "persecuzioni", "el-shatt"),
     "Leggere le fonti": ("censimento-1910", "confronti", "trattati", "archivi", "nomi", "lessico"),
 }
 ORDER = [slug for group in GROUPS.values() for slug in group]
 FEATURED = ("tabacco-adriatico", "saline-di-pirano", "censimento-1910", "grado-profughi")
 HOME = {
+    "atelier-wulz": ("1866–1981", "Trieste", "assets/wulz-trieste-preview.jpg"),
+    "trieste-e-le-maree": ("1840–2018", "Trieste", "assets/mareografo-sartorio-480.webp"),
+    "gorizia-in-volo": ("1897–1960", "Gorizia", "assets/rusjan-portrait-1911.jpg"),
+    "pescatori-del-carso": ("1803–2026", "Santa Croce", "assets/censimento-1910-santa-croce.webp"),
+    "rom-sinti-confine": ("1937–2009", "Gonars", "assets/gonars-sacrario-2009-480.webp"),
     "carolina-luzzatto-stampa": ("1883–1899", "Gorizia", "assets/luzzatto-soca-1889-cover.webp"),
     "tabacco-adriatico": ("1872–2024", "Rovigno e Pola", "assets/manifattura-rovigno-2021.webp"),
     "censimento-1910": ("1910–1918", "Trieste e Gorizia", "assets/censimento-1910-trieste.webp"),
@@ -164,6 +169,8 @@ def shell(data, content):
     sharing = ""
     citation_tools = ('<script data-tools defer src="../../strumenti-lettura.js"></script>'
                       if any("facsimile" in c for c in data.get("chapters", [])) else "")
+    if any("interview" in c for c in data.get("chapters", [])):
+        citation_tools += '<script data-tools defer src="../../lettori-dossier.js"></script>'
     if image and image.get("shareSrc"):
         sharing = ('<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200">'
                    '<meta property="og:image:height" content="630"><meta property="og:image:alt" content="'
@@ -250,6 +257,22 @@ def chapters_page(data, names):
             paragraphs += classroom.worksheet(c["worksheet"], c["instructorKey"])
         if "censusTable" in c:
             paragraphs += census_table.render(c["censusTable"], c["id"])
+        if interview := c.get("interview"):
+            video_id = interview["youtubeId"]
+            if not re.fullmatch(r'[A-Za-z0-9_-]{11}', video_id):
+                raise ValueError(f'Invalid interview identifier in {data["id"]}/{c["id"]}')
+            watch_url = "https://www.youtube.com/watch?v=" + video_id
+            if watch_url not in {source["url"] for source in c["sources"]}:
+                raise ValueError(f'Interview missing from chapter sources: {watch_url}')
+            panel = "intervista-" + escape(c["id"], quote=True)
+            title = escape(line(interview["title"]), quote=True)
+            paragraphs += (f'<div class="verg-external chapter-interview"><h3>{title}</h3>'
+                           f'<p>{escape(line(interview["credit"]))}</p><button class="button outline" type="button"'
+                           f' hidden data-remote-reader="film" data-title="{title}"'
+                           f' data-url="https://www.youtube-nocookie.com/embed/{video_id}?playsinline=1&amp;rel=0"'
+                           f' aria-controls="{panel}" aria-expanded="false">Guarda l’intervista qui</button> '
+                           + a(watch_url, "Apri l’intervista su YouTube")
+                           + f'<div id="{panel}" hidden></div></div>')
         if c.get("evidence"):
             pairs = []
             for entry in c["evidence"]:
@@ -347,8 +370,28 @@ def replace_region(doc, region, markup, before):
     if before not in doc: raise ValueError(f"Missing insertion point {before}")
     return doc.replace(before,marked+'\n'+before,1)
 
-def shelf(data, prefix):
+def shelf(data, prefix, person_names):
     books = {book["id"]:book for book in data}
+    place_forms = {
+        entry["id"]: [form["name"] for form in entry["forms"]]
+        for entry in books.get("nomi", {}).get("places", [])
+    }
+
+    def search_terms(book):
+        chapters = book.get("chapters", [])
+        people = book.get("people", [])
+        terms = [*book["title"].values(), *(person["name"] for person in people)]
+        terms.extend(person_names[pid] for chapter in chapters for pid in chapter.get("people", []) if pid in person_names)
+        places = [entry["placeId"] for entry in [*chapters, *people]]
+        places.extend(place for person in people for place in person.get("otherPlaceIds", []))
+        places.extend(entry["id"] for entry in book.get("places", []))
+        for place in dict.fromkeys(places):
+            terms.extend(place_forms.get(place, [PLACE_LABELS.get(place, place)]))
+        for chapter in chapters:
+            terms.extend(chapter["title"].values())
+            terms.extend(source["title"] for source in chapter["sources"])
+        return " ".join(dict.fromkeys(terms))
+
     def card(book):
         slug = book["id"]
         when,_,fallback = HOME[slug]
@@ -362,12 +405,23 @@ def shelf(data, prefix):
         picture = f'<img loading="lazy" src="{prefix}{escape(img,quote=True)}" alt="" width="320" height="180">' if img else ""
         names = " · ".join(p["name"] for p in book.get("people",[])[:3])
         people = f'<span class="shelf-names" translate="no">{escape(names)}</span>' if names and not picture else ""
-        return f'<a href="{prefix}studi/{slug}/index.html">{picture}<span><small>{escape(when)}</small><strong>{escape(line(book["title"]))}</strong>{people}</span></a>'
+        search = f' data-guide-keywords="{escape(search_terms(book),quote=True)}"' if prefix else ""
+        return f'<a href="{prefix}studi/{slug}/index.html"{search}>{picture}<span><small>{escape(when)}</small><strong>{escape(line(book["title"]))}</strong>{people}</span></a>'
     def row(slugs):
         return '<div class="research-cards">'+''.join(card(books[slug]) for slug in slugs if slug in books)+'</div>'
     heading = '<h2 id="research-title">Percorsi di ricerca</h2>'
     if prefix:
-        content = heading+''.join('<h3>'+escape(label)+'</h3>'+row(slugs) for label,slugs in GROUPS.items() if any(s in books for s in slugs))
+        controls = ('<form class="guide-filter" role="search" aria-label="Cerca negli studi" data-guide-filter hidden>'
+                    '<label for="guide-query">Trova uno studio</label><div class="guide-query">'
+                    '<input id="guide-query" name="studio" type="search" autocomplete="off"'
+                    ' aria-controls="guide-results" placeholder="Titolo, luogo, persona o fonte">'
+                    '<button type="button" data-guide-clear hidden>Azzera la ricerca</button></div>'
+                    '<p role="status" aria-live="polite" aria-atomic="true">'
+                    '<span data-guide-count><span>Studi trovati</span> · <span data-guide-total></span></span>'
+                    '<span data-guide-empty hidden>Nessuno studio corrisponde alla ricerca.</span></p></form>')
+        groups = ''.join('<section data-guide-group><h3>'+escape(label)+'</h3>'+row(slugs)+'</section>'
+                         for label,slugs in GROUPS.items() if any(s in books for s in slugs))
+        content = heading+controls+'<div id="guide-results">'+groups+'</div>'
     else:
         more = a('studi/index.html#ricerche','Tutti i percorsi di ricerca',' class="text-action"')
         content = '<header class="shelf-head">'+heading+more+'</header>'+row(FEATURED)
@@ -420,10 +474,10 @@ def build():
                 if not all((SITE / art[key]).is_file() for key in ("src", "small")):
                     raise ValueError(f'Missing illustration in {p["id"]}')
                 people[p["id"]]["editorialImage"] = {key:line(value) if isinstance(value,dict) else value for key,value in art.items()}
+            photo = d.get("image", {})
+            if (p.get("useStudyImage") or p.get("shareStudyImage")) and photo.get("shareSrc"):
+                people[p["id"]]["shareImage"] = {"src":photo["shareSrc"], "alt":line(photo["shareAlt"])}
             if p.get("useStudyImage"):
-                photo = d["image"]
-                if photo.get("shareSrc"):
-                    people[p["id"]]["shareImage"] = {"src":photo["shareSrc"], "alt":line(photo["shareAlt"])}
                 key = "studio-"+slug
                 illustration = {**{field:photo[field] for field in ("src","width","height","url")}, "title":line(photo["title"]), "alt":line(photo["alt"]), "caption":line(photo["credit"]), "credit":line(photo["creator"]), "sourceId":src_id(photo["url"]), "nativeZoom":True}
                 if photo.get("licenseUrl"): illustration["license"]={"label":photo["license"],"url":photo["licenseUrl"]}
@@ -523,7 +577,7 @@ const researchDocuments = '''+payload(gallery)+''';
 '''
     (SITE/"vite-ricerche.js").write_text(js)
     for f,prefix,before in [(SITE/"index.html","","<section class=\"home-video\""),(SITE/"studi/index.html","../",'<div class="study-layout">')]:
-        f.write_text(replace_region(f.read_text(),"research-shelf",shelf(data,prefix),before))
+        f.write_text(replace_region(f.read_text(),"research-shelf",shelf(data,prefix,names),before))
 
 if __name__ == "__main__":
     build()

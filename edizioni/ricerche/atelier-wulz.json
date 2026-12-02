@@ -1,0 +1,877 @@
+{
+  "id": "atelier-wulz",
+  "publishedOn": "2026-12-02",
+  "title": {
+    "it": "L’atelier Wulz: Trieste in posa",
+    "sl": "Atelje Wulz: Trst pred objektivom",
+    "en": "The Wulz studio: Trieste in view"
+  },
+  "intro": {
+    "it": "Una veduta attribuita a Giuseppe Wulz apre una storia fatta di luoghi, committenti e decisioni dietro l’obiettivo. Dal 1868 lo studio passò da Giuseppe al figlio Carlo e alle nipoti Wanda e Marion. Le schede di museo distinguono i loro nomi dai soggetti ritratti: una città, una sorella, una campionessa olimpica.",
+    "sl": "Panoramska fotografija, pripisana Giuseppeju Wulzu, odpira zgodbo o krajih, naročnikih in odločitvah za objektivom. Atelje je od leta 1868 prehajal od Giuseppeja na sina Carla ter vnukinji Wando in Marion. Muzejski zapisi ločujejo fotografe od upodobljenih: od mesta do sestre in olimpijske prvakinje.",
+    "en": "A panorama attributed to Giuseppe Wulz opens a story about places, clients and choices behind the camera. From 1868, the studio passed from Giuseppe to his son Carlo and granddaughters Wanda and Marion. Museum records distinguish the photographers from the people and places they pictured: a city, a sister and an Olympic champion."
+  },
+  "chapters": [
+    {
+      "id": "trieste-prima-del-1891",
+      "years": {
+        "it": "prima del 1891",
+        "en": "before 1891",
+        "sl": "pred letom 1891"
+      },
+      "placeId": "trieste",
+      "people": [
+        "giuseppe-wulz"
+      ],
+      "title": {
+        "it": "Una veduta, non un ritratto",
+        "sl": "Panorama, ne portret",
+        "en": "A city view, not a portrait"
+      },
+      "paragraphs": [
+        {
+          "it": "La stampa panoramica porta sul margine la scritta «TRIESTE DEPOSÉ». Wikimedia Commons la attribuisce a Giuseppe Wulz e la data soltanto «prima del 1891»: non assegna un anno preciso né identifica il punto da cui fu ripresa. Nell’immagine si distinguono il tessuto urbano, il porto e il rilievo alle spalle della città. Giuseppe è il fotografo indicato dalla scheda; Trieste è il soggetto.",
+          "sl": "Na robu panoramske fotografije je napis »TRIESTE DEPOSÉ«. Zapis na Wikimedia Commons jo pripisuje Giuseppeju Wulzu in jo datira le »pred letom 1891«: ne določa natančnejšega leta ali mesta, od koder je bila posneta. Na sliki so razpoznavni mestno tkivo, pristanišče in vzpetine za mestom. Giuseppe je fotograf, naveden v zapisu; Trst je motiv.",
+          "en": "The edge of this panoramic print bears the inscription “TRIESTE DEPOSÉ”. Wikimedia Commons attributes it to Giuseppe Wulz and dates it only as “before 1891”: the record gives neither an exact year nor a viewpoint. The built-up city, harbour and hills behind it are visible. Giuseppe is the photographer named in the record; Trieste is the subject."
+        },
+        {
+          "it": "L’archivio Alinari descrive Giuseppe come autore di vedute e documentazione urbana nella seconda metà dell’Ottocento. La scansione qui conservata è un oggetto diverso dalle fotografie di Wanda e Marion: apre il racconto con una città osservata dall’esterno dello studio.",
+          "sl": "Arhiv Alinari opisuje Giuseppeja kot avtorja mestnih vedut in dokumentarnih posnetkov iz druge polovice 19. stoletja. Tukajšnja digitalna reprodukcija je drug predmet kot fotografije Wande in Marion: zgodbo začenja s pogledom na mesto zunaj ateljeja.",
+          "en": "The Alinari archive describes Giuseppe’s work as including city views and urban documentation in the second half of the nineteenth century. This digitised image is a separate object from Wanda’s and Marion’s photographs; it opens the story with a view beyond the studio."
+        }
+      ],
+      "sources": [
+        {
+          "title": "File: Wulz, Giuseppe (1868–1918) – Trieste.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Wulz,_Giuseppe_(1868-1918)_-_Trieste.jpg",
+          "by": "Wikimedia Commons · scansione accreditata a G. Dallorto",
+          "date": "prima del 1891",
+          "detail": {
+            "it": "La scheda attribuisce la veduta a Giuseppe Wulz, la data prima del 1891 e indica la scansione come propria dell’utente. Il file è contrassegnato Public Domain Mark 1.0; la preview nel dossier è un ritaglio, mentre il file locale conserva l’immagine intera.",
+            "sl": "Zapis panoramsko fotografijo pripisuje Giuseppeju Wulzu, jo datira pred letom 1891 in navaja, da gre za uporabnikovo skeniranje. Datoteka je označena z Public Domain Mark 1.0; predogled v dosjeju je izrez, lokalna datoteka pa ohranja celotno sliko.",
+            "en": "The record attributes the view to Giuseppe Wulz, dates it before 1891 and identifies it as a user scan. The file carries Public Domain Mark 1.0; the dossier preview is a crop, while the local file preserves the full image."
+          }
+        },
+        {
+          "title": "Wanda e Marion Wulz. Valorizzazione delle fotografe e del loro archivio",
+          "url": "https://www.alinari.it/cms/it/progetti/progetto-valorizzazione-wanda-e-marion-wulz",
+          "by": "Fondazione Alinari per la Fotografia",
+          "detail": {
+            "it": "Il progetto descrive il fondo e distingue la documentazione urbana di Giuseppe, la ritrattistica di Carlo e Wanda e le fotografie di guerra di Marion.",
+            "sl": "Projekt opisuje zbirko ter ločuje Giuseppejeve mestne dokumentarne posnetke, portretno fotografijo Carla in Wande ter Marionine vojne fotografije.",
+            "en": "The project describes the archive and distinguishes Giuseppe’s urban documentation, Carlo and Wanda’s portraiture, and Marion’s wartime photographs."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://commons.wikimedia.org/wiki/File:Wulz,_Giuseppe_(1868-1918)_-_Trieste.jpg"
+        ],
+        [
+          "https://www.alinari.it/cms/it/progetti/progetto-valorizzazione-wanda-e-marion-wulz"
+        ]
+      ],
+      "facsimile": {
+        "src": "assets/wulz-trieste-before-1891.jpg",
+        "width": 768,
+        "height": 523,
+        "title": {
+          "it": "Apri la scansione completa della veduta",
+          "sl": "Odpri celoten sken panoramske fotografije",
+          "en": "Open the full scan of the city view"
+        },
+        "sourceLabel": {
+          "it": "File e dati su Wikimedia Commons",
+          "sl": "Datoteka in podatki na Wikimedia Commons",
+          "en": "File and record at Wikimedia Commons"
+        },
+        "alt": {
+          "it": "Veduta panoramica seppiata di Trieste: in primo piano un pendio, al centro edifici fitti, sullo sfondo il porto e le alture. Il cartoncino reca la scritta TRIESTE DEPOSÉ.",
+          "sl": "Sepijski panoramski pogled na Trst: v ospredju je pobočje, v sredini strnjene stavbe, v ozadju pristanišče in vzpetine. Na kartonu je napis TRIESTE DEPOSÉ.",
+          "en": "Sepia panorama of Trieste: a slope in front, dense buildings in the middle distance, and the harbour and hills beyond. The mount bears the inscription TRIESTE DEPOSÉ."
+        },
+        "caption": {
+          "it": "Giuseppe Wulz, veduta di Trieste attribuita dalla scheda Commons, prima del 1891; scansione accreditata a G. Dallorto. La data riguarda l’immagine, non il caricamento digitale.",
+          "sl": "Giuseppe Wulz, panoramski pogled na Trst, ki ga zapis Commons pripisuje fotografu, pred letom 1891; sken je pripisan G. Dallortu. Datum se nanaša na fotografijo, ne na digitalno objavo.",
+          "en": "Giuseppe Wulz, view of Trieste attributed by the Commons record, before 1891; scan credited to G. Dallorto. The date refers to the image, not its digital upload."
+        },
+        "url": "https://commons.wikimedia.org/wiki/File:Wulz,_Giuseppe_(1868-1918)_-_Trieste.jpg",
+        "license": "Public Domain Mark 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "catalogue": {
+          "id": "commons-wulz-trieste-before-1891",
+          "originalTitle": "Wulz, Giuseppe (1868-1918) - Trieste.jpg",
+          "title": {
+            "it": "Veduta di Trieste attribuita a Giuseppe Wulz",
+            "sl": "Panorama Trsta, pripisan Giuseppeju Wulzu",
+            "en": "View of Trieste attributed to Giuseppe Wulz"
+          },
+          "by": {
+            "it": "Giuseppe Wulz (attribuzione della scheda); scansione accreditata a G. Dallorto · Wikimedia Commons",
+            "sl": "Giuseppe Wulz (atribucija zapisa); sken pripisan G. Dallortu · Wikimedia Commons",
+            "en": "Giuseppe Wulz (record attribution); scan credited to G. Dallorto · Wikimedia Commons"
+          },
+          "date": "prima del 1891",
+          "topic": "Ritratti e luoghi",
+          "note": {
+            "it": "Il ritaglio di apertura non sostituisce la scansione integrale collegata nel capitolo. La scheda riporta una datazione anteriore al 1891, senza anno esatto né punto di ripresa identificato.",
+            "sl": "Uvodni izrez ne nadomešča celotnega skena, ki je povezan v poglavju. Zapis navaja datacijo pred letom 1891, brez natančnega leta ali mesta fotografiranja.",
+            "en": "The opening crop does not replace the full scan linked in the chapter. The record dates the photograph to before 1891, without an exact year or identified viewpoint."
+          },
+          "license": "Public Domain Mark 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "rights": {
+            "it": "La scheda di Wikimedia Commons indica il pubblico dominio (Public Domain Mark 1.0). Scansione accreditata a G. Dallorto. Il capitolo presenta la fotografia intera. Le anteprime ne mostrano un ritaglio.",
+            "en": "The Wikimedia Commons record marks the photograph as public domain (Public Domain Mark 1.0) and credits the scan to G. Dallorto. The chapter shows the full photograph. The previews are cropped.",
+            "sl": "Zapis Wikimedia Commons označuje fotografijo kot delo v javni domeni (Public Domain Mark 1.0). Sken je pripisan G. Dallortu. V poglavju je celotna fotografija. Predogledi so izrezi."
+          }
+        }
+      }
+    },
+    {
+      "id": "una-bottega-tre-generazioni",
+      "years": "1866–1981",
+      "placeId": "trieste",
+      "people": [
+        "giuseppe-wulz",
+        "wanda-wulz",
+        "marion-wulz"
+      ],
+      "title": {
+        "it": "Una bottega, più fotografi",
+        "sl": "En atelje, več fotografov",
+        "en": "One studio, several photographers"
+      },
+      "paragraphs": [
+        {
+          "it": "Secondo il catalogo dei Musei Civici di Trieste, Giuseppe Wulz iniziò l’apprendistato con Wilhelm Friedrich Engel nel 1866. Due anni dopo aprì uno studio con Luigi Boccalini in Piazza della Borsa 10: il nome «Allievi di G. Engel – G. Wulz e L. Boccalini» dichiarava il legame con il maestro. Il registro Alinari indica il 1868 come anno di fondazione dell’atelier.",
+          "sl": "Po katalogu Mestnih muzejev v Trstu se je Giuseppe Wulz leta 1866 začel učiti pri Wilhelmu Friedrichu Englu. Dve leti pozneje je z Luigijem Boccalinijem odprl atelje na Piazza della Borsa 10. Ime »Allievi di G. Engel – G. Wulz e L. Boccalini« je razkrivalo povezavo z učiteljem. Arhiv Alinari kot leto ustanovitve ateljeja navaja 1868.",
+          "en": "The Trieste Civic Museums’ catalogue says Giuseppe Wulz began his apprenticeship with Wilhelm Friedrich Engel in 1866. Two years later he opened a studio with Luigi Boccalini at Piazza della Borsa 10. Its name, “Allievi di G. Engel – G. Wulz e L. Boccalini”, advertised their connection to their teacher. Alinari dates the studio’s foundation to 1868."
+        },
+        {
+          "it": "Dal 1874 Giuseppe lavorò da solo. Nel 1875 inaugurò lo Stabilimento fotografico G. Wulz al Corso 9, di fronte all’Aquila Nera; nel 1891 trasferì lo studio a Palazzo Hirschl, Corso Italia 19. Cedette l’attività al figlio Carlo nel 1914. Queste date segnano cambi di gestione e indirizzo, non la data degli scatti conservati.",
+          "sl": "Od leta 1874 je Giuseppe delal samostojno. Leta 1875 je odprl fotografski zavod G. Wulz na Corso 9, nasproti gostilne Aquila Nera; leta 1891 je atelje preselil v palačo Hirschl na Corso Italia 19. Leta 1914 je dejavnost predal sinu Carlu. Ti datumi označujejo spremembe upravljanja in naslova, ne nastanka posameznih fotografij.",
+          "en": "Giuseppe worked independently from 1874. In 1875 he opened the Stabilimento fotografico G. Wulz at Corso 9, opposite the Aquila Nera; in 1891 he moved to Palazzo Hirschl at Corso Italia 19. He handed the business to his son Carlo in 1914. These dates mark changes of management and address, not the exposure dates of surviving photographs."
+        },
+        {
+          "it": "Un oggetto del MAK di Vienna mostra quanto contasse distinguere i ruoli: è una fotografia, datata 1882–1886, di un dipinto di Ruggero Berlam del 1882, che rappresenta gli edifici progettati per l’esposizione industriale e agricola austro-ungarica di Trieste. Giuseppe è il fotografo; Berlam è l’autore dell’opera dipinta che la fotografia riproduce. Sul cartoncino si legge «G. Wulz. allievo Engel / Trieste».",
+          "sl": "Predmet v dunajskem muzeju MAK pokaže, kako pomembno je ločevati vloge: gre za fotografijo, datirano v obdobje 1882–1886, ki prikazuje sliko Ruggera Berlama iz leta 1882 z načrtovanimi stavbami za avstro-ogrsko industrijsko in kmetijsko razstavo v Trstu. Giuseppe je fotograf; Berlam je avtor upodobljene slike. Na podlagi je napis »G. Wulz. allievo Engel / Trieste«.",
+          "en": "An object at Vienna’s MAK shows why roles matter: it is a photograph dated 1882–1886 of a painting by Ruggero Berlam, made in 1882, showing buildings designed for Trieste’s Austro-Hungarian Industrial and Agricultural Exhibition. Giuseppe is the photographer; Berlam made the painting that the photograph reproduces. The mount reads “G. Wulz. allievo Engel / Trieste”."
+        },
+        {
+          "it": "Carlo proseguì il lavoro del padre; dopo la sua morte nel 1928, Wanda e Marion assunsero la gestione dell’atelier. Lo studio chiuse nel 1981. Il 3 dicembre di quell’anno il quotidiano sloveno Novi list recensì a Trieste una mostra di fotografie delle tre generazioni, datata dal giornale dal 1868 al 1981: una cronaca contemporanea della fine dell’impresa.",
+          "sl": "Carlo je nadaljeval očetovo delo; po njegovi smrti leta 1928 sta vodenje ateljeja prevzeli Wanda in Marion. Studio se je zaprl leta 1981. Slovenski dnevnik Novi list je 3. decembra istega leta v Trstu poročal o razstavi fotografij treh generacij in njeno časovno razpon navedel kot 1868–1981: sodobno pričevanje o koncu podjetja.",
+          "en": "Carlo continued his father’s work. After Carlo died in 1928, Wanda and Marion took over the studio, which closed in 1981. On 3 December that year, the Slovene daily Novi list reviewed a Trieste exhibition of photographs by three generations, spanning 1868–1981 in the paper’s account: a contemporary record of the business’s end."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wulz, Giuseppe · Catalogo dei beni culturali dei Musei Civici di Trieste",
+          "url": "https://beniculturali.comune.trieste.it/autore/?s_id=94579",
+          "by": "Musei Civici del Comune di Trieste",
+          "detail": {
+            "it": "Scheda biografica per apprendistato, partnership con Boccalini, indirizzi dello studio e passaggio dell’attività a Carlo.",
+            "sl": "Biografski zapis o vajeništvu, sodelovanju z Boccalinijem, naslovih ateljeja in predaji dejavnosti Carlu.",
+            "en": "Biographical catalogue record for the apprenticeship, partnership with Boccalini, studio addresses and transfer of the business to Carlo."
+          }
+        },
+        {
+          "title": "Wulz, Carlo · Catalogo dei beni culturali dei Musei Civici di Trieste",
+          "url": "https://beniculturali.comune.trieste.it/autore/?s_id=94578",
+          "by": "Musei Civici del Comune di Trieste",
+          "detail": {
+            "it": "Scheda del figlio di Giuseppe: continuità dello studio, ritratti e donazione al museo di quasi trecento fotografie del padre.",
+            "sl": "Zapis o Giuseppejevem sinu: nadaljevanje ateljeja, portretiranje in darovanje skoraj tristo očetovih fotografij muzeju.",
+            "en": "Record for Giuseppe’s son: continuation of the studio, portrait work and donation of nearly three hundred of his father’s photographs to the museum."
+          }
+        },
+        {
+          "title": "Fotografie eines Gemäldes des Gebäudes für die Östereichisch-ungarische Industrie- und Landwirtschaftsausstellun in Triest 1882",
+          "url": "https://sammlung.mak.at/de/collect/fotografie-eines-gemaeldes-des-gebaeudes-fuer-die-oestereichisch-ungarische-industrie-und-landwirtschaftsausstellun-in-triest-1882_279070",
+          "by": "MAK Sammlung Online · Giuseppe Wulz / Ruggero Berlam",
+          "date": "1882–1886",
+          "detail": {
+            "it": "Scheda tedesca dell’oggetto KI 4787: fotografo Giuseppe Wulz, Trieste, 1882–1886; opera dipinta raffigurata di Ruggero Berlam, 1882; stampa all’albumina. La scheda distingue il fotografo dall’autore del dipinto e offre l’immagine con Public Domain Mark 1.0.",
+            "sl": "Nemški zapis predmeta KI 4787: fotograf Giuseppe Wulz, Trst, 1882–1886; upodobljena slika Ruggera Berlama, 1882; albuminski odtis. Zapis ločuje fotografa od avtorja slike in ponuja reprodukcijo z oznako Public Domain Mark 1.0.",
+            "en": "German record for object KI 4787: photographer Giuseppe Wulz in Trieste, 1882–1886; depicted painting by Ruggero Berlam, 1882; albumen print. The record distinguishes photographer from painter and offers the image under Public Domain Mark 1.0."
+          }
+        },
+        {
+          "title": "Stran 8 · Novi list · 3. decembra 1981",
+          "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-ARGCUNCU/a4ecca3a-8b74-416f-ac29-0a57da2cdf8e/PDF#page=8",
+          "by": "Novi list · avtor članka ni naveden",
+          "date": "1981-12-03",
+          "detail": {
+            "it": "Recensione contemporanea della mostra triestina sulle tre generazioni Wulz; la pagina afferma che la rassegna copriva il periodo 1868–1981.",
+            "sl": "Sodobna recenzija tržaške razstave o treh generacijah Wulzev; stran navaja, da je razstava zajela obdobje 1868–1981.",
+            "en": "Contemporary review of a Trieste exhibition on three Wulz generations; the page says the show covered 1868–1981."
+          }
+        },
+        {
+          "title": "Wanda e Marion Wulz. Valorizzazione delle fotografe e del loro archivio",
+          "url": "https://www.alinari.it/cms/it/progetti/progetto-valorizzazione-wanda-e-marion-wulz",
+          "by": "Fondazione Alinari per la Fotografia",
+          "detail": {
+            "it": "La descrizione dell’archivio ricostruisce la successione Giuseppe–Carlo–Wanda e Marion e censisce negativi, stampe, documenti e attrezzature.",
+            "sl": "Opis arhiva rekonstruira nasledstvo Giuseppe–Carlo–Wanda in Marion ter popisuje negative, odtise, dokumente in opremo.",
+            "en": "The archive description traces the Giuseppe–Carlo–Wanda and Marion succession and inventories negatives, prints, documents and equipment."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://beniculturali.comune.trieste.it/autore/?s_id=94579",
+          "https://www.alinari.it/cms/it/progetti/progetto-valorizzazione-wanda-e-marion-wulz"
+        ],
+        [
+          "https://beniculturali.comune.trieste.it/autore/?s_id=94579"
+        ],
+        [
+          "https://sammlung.mak.at/de/collect/fotografie-eines-gemaeldes-des-gebaeudes-fuer-die-oestereichisch-ungarische-industrie-und-landwirtschaftsausstellun-in-triest-1882_279070"
+        ],
+        [
+          "https://beniculturali.comune.trieste.it/autore/?s_id=94578",
+          "https://www.alinari.it/cms/it/progetti/progetto-valorizzazione-wanda-e-marion-wulz",
+          "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-ARGCUNCU/a4ecca3a-8b74-416f-ac29-0a57da2cdf8e/PDF#page=8"
+        ]
+      ],
+      "evidence": [
+        {
+          "label": {
+            "it": "Firma impressa sul cartoncino",
+            "sl": "Oznaka na podlagi",
+            "en": "Inscription on the mount"
+          },
+          "value": "G. Wulz. allievo Engel / Trieste.",
+          "originalLang": "it"
+        },
+        {
+          "label": {
+            "it": "Autore del dipinto riprodotto",
+            "sl": "Avtor upodobljene slike",
+            "en": "Painter of the reproduced work"
+          },
+          "value": "Architetto Roggero Berlam / Trieste",
+          "originalLang": "it"
+        },
+        {
+          "label": {
+            "it": "Titolo del catalogo MAK (tedesco)",
+            "sl": "Naslov zapisa MAK (nemščina)",
+            "en": "MAK catalogue title (German)"
+          },
+          "value": "Fotografie eines Gemäldes des Gebäudes für die Östereichisch-ungarische Industrie- und Landwirtschaftsausstellun in Triest 1882",
+          "originalLang": "de"
+        }
+      ]
+    },
+    {
+      "id": "wanda-due-negativi",
+      "years": "1928–1932",
+      "placeId": "trieste",
+      "people": [
+        "wanda-wulz",
+        "marion-wulz"
+      ],
+      "title": {
+        "it": "Wanda: due negativi e un volto",
+        "sl": "Wanda: dva negativa in en obraz",
+        "en": "Wanda: two negatives, one face"
+      },
+      "paragraphs": [
+        {
+          "it": "Alla morte del padre Carlo nel 1928, Wanda e Marion divennero titolari dello studio. Continuarono a fare ritratti, vedute cittadine e servizi per imprese, ma Wanda dedicò parte del suo lavoro anche alla ricerca sperimentale. La scheda comunale la colloca nella rete di artiste e clienti che frequentavano l’atelier; la storia del fondo non coincide quindi con la sola avanguardia futurista.",
+          "sl": "Po očetovi smrti leta 1928 sta Wanda in Marion prevzeli atelje. Nadaljevali sta s portreti, mestnimi vedutami in naročili za podjetja, Wanda pa se je posvečala tudi eksperimentalni fotografiji. Mestni zapis jo umešča v krog umetnic in naročnic, ki so obiskovale atelje; zgodovine zbirke zato ne predstavlja le futuristična avantgarda.",
+          "en": "After their father Carlo died in 1928, Wanda and Marion became the studio’s proprietors. They continued making portraits, city views and commercial commissions, while Wanda also pursued experimental work. The city catalogue places her among the artists and clients who visited the studio, so the archive’s history extends beyond Futurist experiment."
+        },
+        {
+          "it": "L’archivio Alinari cataloga «Io + gatto» come due negativi alla gelatina d’argento su vetro, sovrapposti, datati 1932. Wanda è la fotografa e il volto umano dell’immagine; il gatto è l’altro soggetto. Non si tratta di un singolo scatto che documenta una posa condivisa, ma di un’immagine composta in camera oscura.",
+          "sl": "Arhiv Alinari delo »Io + gatto« opisuje kot dva negativa na stekleni plošči z želatinskim srebrovim postopkom, združena v prekrivni podobi in datirana v leto 1932. Wanda je fotografinja in človeški obraz na sliki; drugi motiv je mačka. Ne gre za en sam posnetek skupne poze, temveč za podobo, sestavljeno v temnici.",
+          "en": "Alinari catalogues “Io + gatto” as two silver-gelatin glass negatives, superimposed and dated 1932. Wanda is both the photographer and the human face in the image; the cat is the other subject. It is a darkroom composite, not one exposure of the two posing together."
+        },
+        {
+          "it": "La scheda ICCD in cui compare questa informazione descrive una locandina conservata dal Museo Nazionale Collezione Salce e cita il catalogo di una mostra del 1989: quel catalogo data al 1982 una stampa di Wanda, tratta dai due negativi su vetro del 1932 e indicata nella collezione Italo Zannier. È la data di quella stampa, non dei negativi né dell’opera. La scheda ASAC della Biennale conferma l’opera nel 1932 e il procedimento di sovrapposizione.",
+          "sl": "Zapis ICCD, v katerem je ta podatek, opisuje razstavni plakat iz zbirke Museo Nazionale Collezione Salce in citira katalog razstave iz leta 1989: ta katalog datira Wandino fotografijo v leto 1982 ter jo povezuje z dvema steklenima negativoma iz leta 1932 in zbirko Itala Zannierja. To je datum tega odtisa, ne negativov ali dela. Zapis Beneškega bienala ASAC potrjuje delo iz leta 1932 in tehniko prekrivanja.",
+          "en": "The ICCD record that carries this information describes an exhibition poster held by the Museo Nazionale Collezione Salce and cites a 1989 exhibition catalogue: that catalogue dates a print by Wanda to 1982, made from the two 1932 glass negatives and listed in the Italo Zannier collection. That is the date of this print, not of the negatives or the work. The Venice Biennale’s ASAC record confirms the 1932 work and its superimposed-negative process."
+        },
+        {
+          "it": "Il Magazzino delle Idee, ente culturale della Regione Friuli Venezia Giulia, riferisce che Wanda partecipò alla Mostra nazionale di fotografia futurista di Trieste del 1–17 aprile 1932 con sei fotografie; fu l’unica fotografa donna presente. «Io + gatto» è una di quelle opere, ma le immagini Alinari non sono riutilizzate qui: la Fondazione dichiara il proprio patrimonio fotografico protetto dalla legge sul diritto d’autore.",
+          "sl": "Magazzino delle Idee, kulturna ustanova dežele Furlanije - Julijske krajine, navaja, da je Wanda sodelovala na Nacionalni razstavi futuristične fotografije v Trstu med 1. in 17. aprilom 1932 s šestimi fotografijami; bila je edina fotografinja. »Io + gatto« je bilo med njimi, vendar fotografij Alinari tukaj ne reproduciramo: fundacija navaja, da je njeno fotografsko gradivo zaščiteno z avtorskim pravom.",
+          "en": "Magazzino delle Idee, a cultural institution of Friuli Venezia Giulia, reports that Wanda showed six photographs at the National Exhibition of Futurist Photography in Trieste, 1–17 April 1932, as its only woman photographer. “Io + gatto” was one of them. The Alinari images are linked as records rather than reproduced here because the Foundation states that its photographic holdings are protected by copyright."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wulz, Wanda · Catalogo dei beni culturali dei Musei Civici di Trieste",
+          "url": "https://beniculturali.comune.trieste.it/autore/?s_id=61092",
+          "by": "Musei Civici del Comune di Trieste",
+          "detail": {
+            "it": "Scheda anagrafica e biografica: nascita nel 1903, lavoro nello studio di Carlo, gestione con Marion dal 1928 e attività sperimentale.",
+            "sl": "Biografski zapis: rojstvo leta 1903, delo v Carlovem ateljeju, vodenje z Marion od leta 1928 in eksperimentalna fotografija.",
+            "en": "Biographical catalogue record: born in 1903, worked in Carlo’s studio, ran it with Marion from 1928, and pursued experimental photography."
+          }
+        },
+        {
+          "title": "Fotografe! · Wanda e Marion Wulz",
+          "url": "https://www.alinari.it/cms/it/progetti/fotografe",
+          "by": "Fondazione Alinari per la Fotografia",
+          "detail": {
+            "it": "Catalogo Alinari: «Io + gatto», 1932, due negativi alla gelatina d’argento su vetro sovrapposti; sono identificati separatamente i negativi e la stampa.",
+            "sl": "Katalog Alinari: »Io + gatto«, 1932, dva prekrivna negativa na steklu z želatinskim srebrovim postopkom; negativa in odtis sta navedena ločeno.",
+            "en": "Alinari catalogue: “Io + gatto”, 1932, two superimposed silver-gelatin negatives on glass; the negatives and print are identified separately."
+          }
+        },
+        {
+          "title": "Io + gatto · Scheda arti visive ASAC",
+          "url": "https://asac.labiennale.org/attivita/arti-visive/170030",
+          "by": "Archivio Storico delle Arti Contemporanee · La Biennale di Venezia",
+          "detail": {
+            "it": "Scheda dell’opera: Wanda Wulz, 1932, stampa alla gelatina bromuro d’argento da due negativi su lastra sovrapposti.",
+            "sl": "Zapis dela: Wanda Wulz, 1932, želatinski srebrov odtis iz dveh prekrivnih negativov na plošči.",
+            "en": "Artwork record: Wanda Wulz, 1932, gelatin silver print made from two superimposed plate negatives."
+          }
+        },
+        {
+          "title": "L’insistenza dello sguardo · Catalogo generale dei Beni Culturali",
+          "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0500716099",
+          "by": "ICCD · Museo Nazionale Collezione Salce",
+          "date": "2021",
+          "detail": {
+            "it": "La scheda ICCD descrive una locandina del Museo Nazionale Collezione Salce. La nota storica cita il catalogo della mostra del 1989, che attribuisce al 1982 una stampa di Wanda da due negativi su vetro del 1932, nella collezione Italo Zannier.",
+            "sl": "Zapis ICCD opisuje plakat iz zbirke Museo Nazionale Collezione Salce. Zgodovinska opomba citira katalog razstave iz leta 1989, ki Wandino fotografijo iz zbirke Itala Zannierja datira v leto 1982 in jo povezuje z dvema steklenima negativoma iz leta 1932.",
+            "en": "The ICCD record describes a poster held by the Museo Nazionale Collezione Salce. Its historical note cites the 1989 exhibition catalogue, which dates a print by Wanda in the Italo Zannier collection to 1982 and links it to two 1932 glass negatives."
+          }
+        },
+        {
+          "title": "Fotografia Wulz · Exhibition text",
+          "url": "https://magazzinodelleidee.it/en/fotografia-wulz-exhibition-text/",
+          "by": "Magazzino delle Idee · ERPAC FVG",
+          "detail": {
+            "it": "Cronologia e testo della mostra: partecipazione di Wanda con sei opere alla rassegna futurista di Trieste nel 1932 e ruolo delle due sorelle nella storia del ritratto femminile.",
+            "sl": "Kronologija in razstavno besedilo: Wandino sodelovanje s šestimi deli na futuristični razstavi v Trstu leta 1932 ter pomen sester za zgodovino ženskega portreta.",
+            "en": "Exhibition timeline and essay: Wanda’s six works at Trieste’s Futurist exhibition in 1932 and the sisters’ place in the history of women’s portraiture."
+          }
+        },
+        {
+          "title": "Wanda e Marion Wulz. Valorizzazione delle fotografe e del loro archivio",
+          "url": "https://www.alinari.it/cms/it/progetti/progetto-valorizzazione-wanda-e-marion-wulz",
+          "by": "Fondazione Alinari per la Fotografia",
+          "detail": {
+            "it": "La scheda d’archivio descrive il patrimonio dello studio e distingue il lavoro urbano di Giuseppe, la ritrattistica di Carlo e Wanda e le fotografie di Marion.",
+            "sl": "Arhivski zapis opisuje gradivo ateljeja ter ločuje Giuseppejeve mestne fotografije, portrete Carla in Wande ter Marionine fotografije.",
+            "en": "The archive record describes the studio’s holdings and distinguishes Giuseppe’s city work, Carlo and Wanda’s portraiture, and Marion’s photographs."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://beniculturali.comune.trieste.it/autore/?s_id=61092",
+          "https://www.alinari.it/cms/it/progetti/progetto-valorizzazione-wanda-e-marion-wulz"
+        ],
+        [
+          "https://www.alinari.it/cms/it/progetti/fotografe"
+        ],
+        [
+          "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0500716099",
+          "https://asac.labiennale.org/attivita/arti-visive/170030"
+        ],
+        [
+          "https://magazzinodelleidee.it/en/fotografia-wulz-exhibition-text/",
+          "https://www.alinari.it/cms/it/progetti/progetto-valorizzazione-wanda-e-marion-wulz"
+        ]
+      ]
+    },
+    {
+      "id": "marion-ritratti-e-cronaca",
+      "years": "1930–1952",
+      "placeId": "trieste",
+      "people": [
+        "marion-wulz",
+        "wanda-wulz"
+      ],
+      "title": {
+        "it": "Marion: la sorella, la città, Irene Camber",
+        "sl": "Marion: sestra, mesto in Irene Camber",
+        "en": "Marion: her sister, the city and Irene Camber"
+      },
+      "paragraphs": [
+        {
+          "it": "Un ritratto datato circa 1930 reca un’attribuzione precisa: la fotografa è Marion Wulz, il soggetto è la sorella Wanda, che posa con un abito da egiziana. Non è dunque un autoritratto di Wanda. La scheda Alinari aiuta a leggere l’immagine distinguendo chi ha scattato da chi è stata fotografata.",
+          "sl": "Portret iz okoli leta 1930 ima jasno navedeno avtorstvo: fotografinja je Marion Wulz, upodobljenka pa njena sestra Wanda v egipčanskem kostumu. Torej ne gre za Wandin avtoportret. Zapis Alinari nam omogoča ločiti tisto, ki je fotografirala, od tiste, ki je bila fotografirana.",
+          "en": "A portrait dated around 1930 has a clear attribution: the photographer is Marion Wulz, and the subject is her sister Wanda in an Egyptian-style costume. It is not a self-portrait by Wanda. The Alinari record separates the person who made the photograph from the person pictured."
+        },
+        {
+          "it": "Nel maggio e giugno 1945 Marion portò la macchina fuori dallo studio. Il testo curatoriale del Magazzino delle Idee colloca i suoi scatti tra il 1º maggio e il 12 giugno, durante il passaggio dalla presenza dell’esercito jugoslavo all’arrivo delle truppe anglo-americane; alcune riprese partirono dalla terrazza dell’atelier, altre dalla strada. Sono date delle fotografie, non della successiva digitalizzazione dell’archivio.",
+          "sl": "Maja in junija 1945 je Marion fotografirala zunaj ateljeja. Kustosovo besedilo Magazzina delle Idee njene posnetke umešča med 1. majem in 12. junijem, v času prehoda od jugoslovanske vojaške navzočnosti do prihoda anglo-ameriških enot; fotografirala je s terase ateljeja in z ulice. To so datumi fotografiranja, ne poznejše digitalizacije arhiva.",
+          "en": "In May and June 1945 Marion took her camera outside the studio. The curatorial text at Magazzino delle Idee dates her photographs between 1 May and 12 June, during the change from Yugoslav military presence to the arrival of Anglo-American troops; she photographed from the studio terrace and from the street. These are image dates, not the later digitisation of the archive."
+        },
+        {
+          "it": "Nel 1952 Marion fotografò la schermitrice Irene Camber in «In guardia». Alinari distingue il negativo su lastra di vetro dalla stampa alla gelatina ai sali d’argento, entrambi datati 1952; per la stampa registra 294 × 212 mm. Camber, campionessa olimpica di fioretto quell’anno, è la persona ritratta; Marion è la fotografa.",
+          "sl": "Leta 1952 je Marion fotografirala sabljačico Irene Camber v delu »In guardia«. Alinari ločeno navaja negativ na stekleni plošči in želatinski srebrov odtis; oba datira v leto 1952, za odtis pa navede mere 294 × 212 mm. Camber, olimpijska prvakinja v floretu tistega leta, je upodobljenka; Marion je fotografinja.",
+          "en": "In 1952 Marion photographed fencer Irene Camber in “In guardia”. Alinari lists a glass-plate negative and a gelatin-silver print as separate objects, both dated 1952; the print measures 294 × 212 mm. Camber, that year’s Olympic foil champion, is the subject; Marion is the photographer."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Fotografe! · Marion Wulz",
+          "url": "https://www.alinari.it/cms/it/progetti/fotografe",
+          "by": "Fondazione Alinari per la Fotografia",
+          "detail": {
+            "it": "L’indice del progetto identifica Marion come fotografa del ritratto di Wanda in abito da egiziana, ca. 1930, e di «In guardia» con Irene Camber, 1952.",
+            "sl": "Kazalo projekta Marion navaja kot fotografinjo portreta Wande v egipčanskem kostumu, okoli 1930, in dela »In guardia« z Irene Camber, 1952.",
+            "en": "The project catalogue identifies Marion as the photographer of Wanda in Egyptian costume, c. 1930, and “In guardia” with Irene Camber, 1952."
+          }
+        },
+        {
+          "title": "Fotografia Wulz · Exhibition text",
+          "url": "https://magazzinodelleidee.it/en/fotografia-wulz-exhibition-text/",
+          "by": "Magazzino delle Idee · ERPAC FVG",
+          "detail": {
+            "it": "Testo curatoriale per le fotografie di Marion del 1945, comprese le riprese dalla terrazza dello studio e dalla strada.",
+            "sl": "Kustosovo besedilo o Marioninih fotografijah iz leta 1945, vključno s posnetki s terase ateljeja in z ulice.",
+            "en": "Curatorial text on Marion’s 1945 photographs, including images from the studio terrace and street."
+          }
+        },
+        {
+          "title": "Fotografe! Women Photographers: Alinari Archives to Contemporary Perspectives",
+          "url": "https://www.alinari.it/cms/en/projects/fotografe",
+          "by": "Alinari Foundation for Photography",
+          "detail": {
+            "it": "Scheda in inglese che consente di confrontare i dati dei due oggetti e la loro attribuzione a Marion.",
+            "sl": "Angleški zapis omogoča primerjavo podatkov o obeh predmetih in njuni pripisani avtorici Marion.",
+            "en": "English catalogue entry for checking the two objects and their attribution to Marion."
+          }
+        },
+        {
+          "title": "Wulz, Marion · Catalogo dei beni culturali dei Musei Civici di Trieste",
+          "url": "https://beniculturali.comune.trieste.it/autore/?s_id=94580",
+          "by": "Musei Civici del Comune di Trieste",
+          "detail": {
+            "it": "I campi anagrafici danno la nascita nel 1905 e l’attività a Trieste dal 1928 al 1981; la prosa biografica della stessa pagina scrive invece 1908. La data 1905 è coerente con Alinari.",
+            "sl": "Osebni podatki navajajo rojstvo leta 1905 in dejavnost v Trstu med letoma 1928 in 1981; biografsko besedilo na isti strani pa navaja 1908. Leto 1905 se ujema z Alinarijem.",
+            "en": "The personal-data fields give a 1905 birth and activity in Trieste from 1928 to 1981, while the prose biography on the same page says 1908. The 1905 date agrees with Alinari."
+          }
+        },
+        {
+          "title": "Wanda e Marion Wulz. Valorizzazione delle fotografe e del loro archivio",
+          "url": "https://www.alinari.it/cms/it/progetti/progetto-valorizzazione-wanda-e-marion-wulz",
+          "by": "Fondazione Alinari per la Fotografia",
+          "detail": {
+            "it": "Fonte per la successione familiare, la consistenza del fondo, la conservazione di Marion e la distinzione tra le attività dei quattro fotografi.",
+            "sl": "Vir za družinsko nasledstvo, obseg zbirke, Marionino skrbništvo nad arhivom in razlikovanje med delom štirih fotografov.",
+            "en": "Source for the family succession, archive contents, Marion’s stewardship and distinctions among the four photographers’ work."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.alinari.it/cms/it/progetti/fotografe"
+        ],
+        [
+          "https://magazzinodelleidee.it/en/fotografia-wulz-exhibition-text/"
+        ],
+        [
+          "https://www.alinari.it/cms/it/progetti/fotografe",
+          "https://www.alinari.it/cms/en/projects/fotografe",
+          "https://magazzinodelleidee.it/en/fotografia-wulz-exhibition-text/"
+        ]
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "giuseppe-wulz",
+      "name": "Giuseppe Wulz",
+      "placeId": "trieste",
+      "era": "impero",
+      "when": "1843–1918",
+      "publishedOn": "2026-12-02",
+      "place": {
+        "it": "Cave del Predil e Trieste",
+        "sl": "Rabelj in Trst",
+        "en": "Cave del Predil / Rabelj and Trieste / Trst"
+      },
+      "title": {
+        "it": "Giuseppe Wulz, fotografo e fondatore dell’atelier",
+        "sl": "Giuseppe Wulz, fotograf in ustanovitelj ateljeja",
+        "en": "Giuseppe Wulz, photographer and studio founder"
+      },
+      "intro": {
+        "it": "Giuseppe Wulz imparò il mestiere da Wilhelm Friedrich Engel e nel 1868 aprì uno studio con Luigi Boccalini. Dopo l’indipendenza professionale, le sue sedi sul Corso divennero il luogo di lavoro della famiglia per tre generazioni.",
+        "sl": "Giuseppe Wulz se je izučil pri Wilhelmu Friedrichu Englu in leta 1868 z Luigijem Boccalinijem odprl atelje. Pozneje je samostojno vodil studio, katerega prostori ob Corso so ostali delovno mesto družine treh generacij.",
+        "en": "Giuseppe Wulz trained with Wilhelm Friedrich Engel and opened a studio with Luigi Boccalini in 1868. He later ran it independently, and its premises on the Corso remained the family’s workplace for three generations."
+      },
+      "headings": [
+        {
+          "it": "Dall’apprendistato alla bottega",
+          "sl": "Od vajeništva do ateljeja",
+          "en": "From apprentice to studio owner"
+        },
+        {
+          "it": "Una fotografia al servizio della città",
+          "sl": "Fotografija za mesto",
+          "en": "Photography in the service of the city"
+        },
+        {
+          "it": "Il passaggio a Carlo",
+          "sl": "Predaja Carlu",
+          "en": "The handover to Carlo"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Nato a Cave del Predil nel 1843, Giuseppe si trasferì a Trieste da bambino. Nel 1866 iniziò l’apprendistato presso il fotografo Wilhelm Friedrich Engel, legato al Lloyd austriaco. Nel 1868 aprì con Luigi Boccalini uno studio in Piazza della Borsa 10; dal 1874 operò da solo.",
+          "sl": "Giuseppe, rojen leta 1843 v Rablju, se je kot otrok preselil v Trst. Leta 1866 je začel vajeništvo pri fotografu Wilhelmu Friedrichu Englu, povezanem z Avstrijskim Lloydu. Leta 1868 je z Luigijem Boccalinijem odprl atelje na Piazza della Borsa 10; od leta 1874 je delal samostojno.",
+          "en": "Born in Cave del Predil / Rabelj in 1843, Giuseppe moved to Trieste as a child. In 1866 he began an apprenticeship with photographer Wilhelm Friedrich Engel, who had been brought to the city by the Austrian Lloyd. In 1868 he opened a studio with Luigi Boccalini at Piazza della Borsa 10; from 1874 he worked independently."
+        },
+        {
+          "it": "Nel gennaio 1875 inaugurò lo Stabilimento fotografico G. Wulz al Corso 9. Nel 1891 trasferì l’attività a Palazzo Hirschl, Corso Italia 19, dove continuarono prima Carlo e poi Wanda e Marion. Il catalogo dei Musei Civici documenta ritratti di persone di classi diverse e vedute del porto, delle rive e della città.",
+          "sl": "Januarja 1875 je odprl fotografski zavod G. Wulz na Corso 9. Leta 1891 je dejavnost preselil v palačo Hirschl na Corso Italia 19, kjer sta najprej delala Carlo, nato pa Wanda in Marion. Katalog Mestnih muzejev dokumentira portrete ljudi različnih družbenih slojev ter vedute pristanišča, obale in mesta.",
+          "en": "In January 1875 he opened the Stabilimento fotografico G. Wulz at Corso 9. In 1891 he moved the business to Palazzo Hirschl, Corso Italia 19, where Carlo and later Wanda and Marion continued it. The Civic Museums catalogue documents portraits of people from different social groups and views of the harbour, waterfront and city."
+        },
+        {
+          "it": "Giuseppe cedette l’attività a Carlo nel 1914 e morì nel 1918. Nel 1927 Carlo donò al museo civico quasi trecento fotografie del padre. Una parte del fondo è oggi descritta negli archivi Alinari: la storia del fotografo è così ricostruibile attraverso indirizzi, immagini e passaggi di proprietà documentati.",
+          "sl": "Giuseppe je leta 1914 dejavnost predal Carlu in umrl leta 1918. Leta 1927 je Carlo mestnemu muzeju podaril skoraj tristo očetovih fotografij. Del zbirke je danes popisan v arhivu Alinari; fotografovo zgodbo tako razkrivajo naslovi, fotografije in dokumentirani prenosi lastništva.",
+          "en": "Giuseppe handed the business to Carlo in 1914 and died in 1918. In 1927 Carlo donated nearly three hundred of his father’s photographs to the civic museum. Part of the archive is now catalogued by Alinari; addresses, images and documented transfers of ownership help reconstruct the photographer’s story."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wulz, Giuseppe · Catalogo dei beni culturali dei Musei Civici di Trieste",
+          "url": "https://beniculturali.comune.trieste.it/autore/?s_id=94579",
+          "by": "Musei Civici del Comune di Trieste",
+          "detail": {
+            "it": "Fonte biografica principale per nascita, apprendistato, sedi, attività e passaggio a Carlo.",
+            "sl": "Glavni biografski vir za rojstvo, vajeništvo, lokacije, delo in predajo Carlu.",
+            "en": "Main biographical source for birth, apprenticeship, studio addresses, work and handover to Carlo."
+          }
+        },
+        {
+          "title": "Wanda e Marion Wulz. Valorizzazione delle fotografe e del loro archivio",
+          "url": "https://www.alinari.it/cms/it/progetti/progetto-valorizzazione-wanda-e-marion-wulz",
+          "by": "Fondazione Alinari per la Fotografia",
+          "detail": {
+            "it": "Inquadra Giuseppe come fondatore dell’atelier e autore della documentazione cittadina ottocentesca; descrive i materiali d’archivio conservati da Alinari.",
+            "sl": "Giuseppeja predstavi kot ustanovitelja ateljeja in avtorja mestne dokumentarne fotografije 19. stoletja; opisuje tudi gradivo v arhivu Alinari.",
+            "en": "Identifies Giuseppe as studio founder and photographer of nineteenth-century city documentation; describes the archival materials held by Alinari."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://beniculturali.comune.trieste.it/autore/?s_id=94579"
+        ],
+        [
+          "https://beniculturali.comune.trieste.it/autore/?s_id=94579",
+          "https://www.alinari.it/cms/it/progetti/progetto-valorizzazione-wanda-e-marion-wulz"
+        ],
+        [
+          "https://beniculturali.comune.trieste.it/autore/?s_id=94579",
+          "https://www.alinari.it/cms/it/progetti/progetto-valorizzazione-wanda-e-marion-wulz"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "Chi fondò l’atelier?",
+          "sl": "Kdo je ustanovil atelje?",
+          "en": "Who founded the studio?"
+        },
+        "body": {
+          "it": "Giuseppe Wulz aprì il primo studio nel 1868 con Luigi Boccalini e dal 1874 lavorò autonomamente. La bottega cambiò sede e gestione, ma rimase attiva nella stessa città fino al 1981.",
+          "sl": "Giuseppe Wulz je leta 1868 z Luigijem Boccalinijem odprl prvi atelje, od leta 1874 pa je deloval samostojno. Atelje je menjal lokacijo in vodstvo, a je v istem mestu deloval do leta 1981.",
+          "en": "Giuseppe Wulz opened the first studio with Luigi Boccalini in 1868 and worked independently from 1874. The business changed address and management but remained active in the same city until 1981."
+        },
+        "sourceUrl": "https://beniculturali.comune.trieste.it/autore/?s_id=94579"
+      },
+      "useStudyImage": true
+    },
+    {
+      "id": "wanda-wulz",
+      "name": "Wanda Wulz",
+      "placeId": "trieste",
+      "era": "fascismo",
+      "when": "1903–1984",
+      "publishedOn": "2026-12-02",
+      "place": {
+        "it": "Trieste",
+        "sl": "Trst",
+        "en": "Trieste / Trst"
+      },
+      "title": {
+        "it": "Wanda Wulz, fotografa di studio e sperimentatrice",
+        "sl": "Wanda Wulz, ateljejska in eksperimentalna fotografinja",
+        "en": "Wanda Wulz, studio photographer and experimenter"
+      },
+      "intro": {
+        "it": "Nipote di Giuseppe e figlia di Carlo, Wanda lavorò con la sorella Marion nell’atelier di famiglia. Accanto ai ritratti e alle commissioni, costruì una ricerca propria: la più nota è «Io + gatto», immagine composta da due negativi.",
+        "sl": "Giuseppejeva vnukinja in Carlova hči Wanda je s sestro Marion delala v družinskem ateljeju. Ob portretih in naročilih je razvijala tudi samostojno umetniško pot; najbolj znano delo je »Io + gatto«, sestavljeno iz dveh negativov.",
+        "en": "Giuseppe’s granddaughter and Carlo’s daughter, Wanda worked in the family studio with her sister Marion. Alongside portraits and commissions, she developed an independent practice; her best-known work, “Io + gatto”, combines two negatives."
+      },
+      "headings": [
+        {
+          "it": "Una formazione in famiglia",
+          "sl": "Družinsko usposabljanje",
+          "en": "A family training ground"
+        },
+        {
+          "it": "La gestione dello studio",
+          "sl": "Vodenje ateljeja",
+          "en": "Running the studio"
+        },
+        {
+          "it": "L’autoritratto composito",
+          "sl": "Sestavljeni avtoportret",
+          "en": "The composite self-portrait"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Wanda nacque a Trieste nel 1903. Si formò nello studio del padre Carlo e del nonno Giuseppe; lavorò prima come modella e poi come fotografa. Quando Carlo morì nel 1928, lei e la sorella Marion assunsero la gestione dell’atelier, mantenendo le commissioni di ritratto e veduta.",
+          "sl": "Wanda se je rodila v Trstu leta 1903. Usposabljala se je v ateljeju očeta Carla in deda Giuseppeja; najprej je pozirala, nato pa fotografirala. Po Carlovi smrti leta 1928 sta s sestro Marion prevzeli vodenje ateljeja ter nadaljevali s portreti in mestnimi vedutami.",
+          "en": "Wanda was born in Trieste in 1903. She trained in the studio of her father Carlo and grandfather Giuseppe, first appearing as a model and later working as a photographer. When Carlo died in 1928, she and her sister Marion took over the studio and continued its portrait and city-view commissions."
+        },
+        {
+          "it": "Negli anni Venti e Trenta Wanda alternò il lavoro per la clientela all’esplorazione di tecniche sperimentali. Nell’aprile 1932 partecipò a Trieste alla Mostra nazionale di fotografia futurista; il testo del Magazzino delle Idee le attribuisce sei opere e la indica come unica fotografa donna della rassegna. L’esperienza artistica non cancellò la continuità del lavoro commerciale dell’atelier.",
+          "sl": "V dvajsetih in tridesetih letih je Wanda izmenjevala delo za naročnike z raziskovanjem eksperimentalnih tehnik. Aprila 1932 je sodelovala na Nacionalni razstavi futuristične fotografije v Trstu; besedilo Magazzina delle Idee ji pripisuje šest del in jo navaja kot edino fotografinjo razstave. Umetniško raziskovanje ni prekinilo komercialnega dela ateljeja.",
+          "en": "In the 1920s and 1930s, Wanda balanced client work with experiments in photographic technique. In April 1932 she took part in Trieste’s National Exhibition of Futurist Photography; the Magazzino delle Idee text credits her with six works and identifies her as the only woman photographer in the show. Her artistic experiments took place alongside the studio’s commercial work."
+        },
+        {
+          "it": "«Io + gatto» unisce un autoritratto e la fotografia di un gatto attraverso due negativi su vetro. Alinari data i negativi al 1932; un catalogo di mostra del 1989, citato in una scheda ICCD relativa a una locandina, descrive una stampa di Wanda eseguita nel 1982. L’atelier chiuse nel 1981 e Wanda morì a Trieste nel 1984.",
+          "sl": "»Io + gatto« združuje avtoportret in fotografijo mačke s pomočjo dveh steklenih negativov. Alinari negativa datira v leto 1932; katalog razstave iz leta 1989, ki ga citira zapis ICCD o plakatu, opisuje Wandino fotografijo iz leta 1982. Atelje se je zaprl leta 1981, Wanda pa je umrla v Trstu leta 1984.",
+          "en": "“Io + gatto” joins a self-portrait and a photograph of a cat through two glass negatives. Alinari dates the negatives to 1932; a 1989 exhibition catalogue, cited in an ICCD record for a poster, describes a print by Wanda made in 1982. The studio closed in 1981 and Wanda died in Trieste in 1984."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wulz, Wanda · Catalogo dei beni culturali dei Musei Civici di Trieste",
+          "url": "https://beniculturali.comune.trieste.it/autore/?s_id=61092",
+          "by": "Musei Civici del Comune di Trieste",
+          "detail": {
+            "it": "Date biografiche, formazione nello studio di famiglia, successione del 1928 e attività di fotografa.",
+            "sl": "Biografski datumi, usposabljanje v družinskem ateljeju, prevzem leta 1928 in fotografsko delo.",
+            "en": "Biographical dates, training in the family studio, the 1928 succession and her photographic work."
+          }
+        },
+        {
+          "title": "Fotografia Wulz · Exhibition text",
+          "url": "https://magazzinodelleidee.it/en/fotografia-wulz-exhibition-text/",
+          "by": "Magazzino delle Idee · ERPAC FVG",
+          "detail": {
+            "it": "Ricostruisce la partecipazione di Wanda alla rassegna futurista del 1932 e i rapporti fra lavoro professionale e pratica artistica.",
+            "sl": "Opisuje Wandino sodelovanje na futuristični razstavi leta 1932 ter razmerje med poklicnim in umetniškim delom.",
+            "en": "Documents Wanda’s participation in the 1932 Futurist exhibition and the relationship between her professional and artistic practice."
+          }
+        },
+        {
+          "title": "Fotografe! · Wanda e Marion Wulz",
+          "url": "https://www.alinari.it/cms/it/progetti/fotografe",
+          "by": "Fondazione Alinari per la Fotografia",
+          "detail": {
+            "it": "Dati catalografici sui negativi del 1932 di «Io + gatto» e sull’autoritratto di Wanda.",
+            "sl": "Kataloški podatki o negativih dela »Io + gatto« iz leta 1932 in o Wandinem avtoportretu.",
+            "en": "Catalogue data for the 1932 negatives of “Io + gatto” and Wanda’s self-portrait."
+          }
+        },
+        {
+          "title": "L’insistenza dello sguardo · Catalogo generale dei Beni Culturali",
+          "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0500716099",
+          "by": "ICCD · Museo Nazionale Collezione Salce",
+          "date": "2021",
+          "detail": {
+            "it": "La scheda riguarda una locandina del Museo Nazionale Collezione Salce; la nota cita un catalogo espositivo che documenta una stampa di Wanda del 1982 da negativi del 1932.",
+            "sl": "Zapis obravnava plakat iz zbirke Museo Nazionale Collezione Salce; opomba citira razstavni katalog, ki dokumentira Wandino fotografijo iz leta 1982 iz negativov iz leta 1932.",
+            "en": "The record is for a poster in the Museo Nazionale Collezione Salce; its note cites an exhibition catalogue documenting a 1982 print by Wanda from 1932 negatives."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://beniculturali.comune.trieste.it/autore/?s_id=61092"
+        ],
+        [
+          "https://magazzinodelleidee.it/en/fotografia-wulz-exhibition-text/",
+          "https://beniculturali.comune.trieste.it/autore/?s_id=61092"
+        ],
+        [
+          "https://www.alinari.it/cms/it/progetti/fotografe",
+          "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0500716099"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "Chi è la donna ritratta?",
+          "sl": "Kdo je upodobljena ženska?",
+          "en": "Who is the woman in the photograph?"
+        },
+        "body": {
+          "it": "In «Io + gatto» Wanda è insieme fotografa e soggetto umano: la sua immagine è sovrapposta a quella del gatto usando due negativi. Un catalogo di mostra del 1989, citato in una scheda ICCD relativa a una locandina, descrive una stampa eseguita da Wanda nel 1982.",
+          "sl": "V delu »Io + gatto« je Wanda fotografinja in človeški motiv hkrati: njena podoba je z dvema negativoma prekrita s podobo mačke. Katalog razstave iz leta 1989, naveden v zapisu ICCD o plakatu, opisuje odtis, ki ga je Wanda izdelala leta 1982.",
+          "en": "In “Io + gatto”, Wanda is both photographer and human subject: her image is superimposed on a cat’s using two negatives. A 1989 exhibition catalogue, cited in an ICCD record for a poster, describes a print made by Wanda in 1982."
+        },
+        "sourceUrl": "https://www.alinari.it/cms/it/progetti/fotografe"
+      },
+      "shareStudyImage": true
+    },
+    {
+      "id": "marion-wulz",
+      "name": "Marion Wulz",
+      "placeId": "trieste",
+      "era": "trattati",
+      "when": "1905–1993",
+      "publishedOn": "2026-12-02",
+      "place": {
+        "it": "Trieste",
+        "sl": "Trst",
+        "en": "Trieste / Trst"
+      },
+      "title": {
+        "it": "Marion Wulz, fotografa e custode dell’atelier",
+        "sl": "Marion Wulz, fotografinja in skrbnica ateljeja",
+        "en": "Marion Wulz, photographer and steward of the studio"
+      },
+      "intro": {
+        "it": "Marion lavorò con la sorella Wanda nella gestione dell’atelier. I suoi ritratti includono una fotografia della sorella e una schermitrice olimpica; nel 1945 portò la macchina fotografica nelle strade di Trieste.",
+        "sl": "Marion je s sestro Wando vodila atelje. Med njenimi portreti sta fotografija sestre in olimpijske sabljačice; leta 1945 je s fotoaparatom odšla na tržaške ulice.",
+        "en": "Marion ran the studio with her sister Wanda. Her portraits include a photograph of her sister and an Olympic fencer; in 1945 she took her camera into the streets of Trieste."
+      },
+      "headings": [
+        {
+          "it": "Una data da verificare",
+          "sl": "Preverjanje datuma",
+          "en": "Checking the date"
+        },
+        {
+          "it": "Lavorare con Wanda",
+          "sl": "Delo z Wando",
+          "en": "Working with Wanda"
+        },
+        {
+          "it": "Dall’atelier alla strada",
+          "sl": "Iz ateljeja na ulico",
+          "en": "From the studio to the street"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Marion nacque a Trieste il 25 marzo 1905 e morì nel 1993. La scheda dei Musei Civici riporta il 1905 nei campi anagrafici ma scrive 1908 nella biografia; Alinari indica 1905–1993. Qui seguiamo il dato strutturato, concorde con Alinari, e conserviamo nota della discordanza.",
+          "sl": "Marion se je rodila v Trstu 25. marca 1905 in umrla leta 1993. Zapis Mestnih muzejev v osebnih podatkih navaja leto 1905, v biografskem besedilu pa 1908; Alinari navaja 1905–1993. Tu sledimo strukturiranemu podatku, ki se ujema z Alinarijem, in ohranjamo opombo o neskladju.",
+          "en": "Marion was born in Trieste on 25 March 1905 and died in 1993. The Civic Museums record gives 1905 in its personal-data fields but says 1908 in the biography; Alinari gives 1905–1993. This account follows the structured date, which agrees with Alinari, while preserving the discrepancy in the note."
+        },
+        {
+          "it": "Lavorò nello studio del padre Carlo, spesso come fotografa e come modella; dopo la morte di lui nel 1928 continuò l’attività con Wanda. Nel ritratto di Wanda in abito da egiziana, circa 1930, Marion si trova dietro la macchina e la sorella davanti all’obiettivo. La scheda Alinari attribuisce a Marion anche «In guardia», il ritratto di Irene Camber del 1952.",
+          "sl": "Delala je v ateljeju očeta Carla, kot fotografinja in kot model; po njegovi smrti leta 1928 je dejavnost nadaljevala z Wando. Na portretu Wande v egipčanskem kostumu, okoli leta 1930, je Marion za fotoaparatom, sestra pa pred objektivom. Zapis Alinari Marion pripisuje tudi portret Irene Camber »In guardia« iz leta 1952.",
+          "en": "She worked in her father Carlo’s studio, both as photographer and model; after his death in 1928 she continued the business with Wanda. In the c. 1930 portrait of Wanda in Egyptian costume, Marion is behind the camera and her sister is in front of it. Alinari also attributes “In guardia”, the 1952 portrait of Irene Camber, to Marion."
+        },
+        {
+          "it": "Nel 1945 Marion fotografò i cambiamenti politici e militari di Trieste dall’atelier e dalla strada; nel 1952 ritrasse Camber, campionessa olimpica di fioretto. La varietà dei soggetti mostra il passaggio dalla clientela del ritratto a una documentazione pubblica della città. Nel 1981 l’atelier chiuse; Marion continuò a custodire il patrimonio fotografico della famiglia fino alla morte.",
+          "sl": "Leta 1945 je Marion iz ateljeja in z ulice fotografirala politične in vojaške spremembe v Trstu; leta 1952 je portretirala Camber, olimpijsko prvakinjo v floretu. Različni motivi kažejo prehod od portretiranja naročnikov k javni dokumentaciji mesta. Atelje se je zaprl leta 1981; Marion je do smrti skrbela za družinsko fotografsko dediščino.",
+          "en": "In 1945 Marion photographed political and military changes in Trieste from the studio and the street; in 1952 she portrayed Camber, an Olympic foil champion. The range of subjects moves from studio clients to public documentation of the city. The studio closed in 1981; Marion continued to care for the family’s photographic archive until her death."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wulz, Marion · Catalogo dei beni culturali dei Musei Civici di Trieste",
+          "url": "https://beniculturali.comune.trieste.it/autore/?s_id=94580",
+          "by": "Musei Civici del Comune di Trieste",
+          "detail": {
+            "it": "I campi anagrafici e il testo narrativo non concordano sull’anno di nascita; la scheda registra inoltre attività a Trieste dal 1928 al 1981.",
+            "sl": "Osebni podatki in biografsko besedilo se ne ujemajo glede leta rojstva; zapis navaja tudi dejavnost v Trstu med letoma 1928 in 1981.",
+            "en": "The personal-data fields and biography disagree on her birth year; the record also gives her Trieste activity as 1928–1981."
+          }
+        },
+        {
+          "title": "Wanda e Marion Wulz. Valorizzazione delle fotografe e del loro archivio",
+          "url": "https://www.alinari.it/cms/it/progetti/progetto-valorizzazione-wanda-e-marion-wulz",
+          "by": "Fondazione Alinari per la Fotografia",
+          "detail": {
+            "it": "Data Marion al 1905–1993 e descrive le sue fotografie di guerra, distinte dall’attività di ritratto di Wanda.",
+            "sl": "Marion datira v obdobje 1905–1993 ter opisuje njene vojne fotografije, ločene od Wandinega portretnega dela.",
+            "en": "Dates Marion to 1905–1993 and describes her wartime photographs, distinct from Wanda’s portrait work."
+          }
+        },
+        {
+          "title": "Fotografe! · Marion Wulz",
+          "url": "https://www.alinari.it/cms/it/progetti/fotografe",
+          "by": "Fondazione Alinari per la Fotografia",
+          "detail": {
+            "it": "Scheda opere per il ritratto di Wanda circa 1930 e il ritratto di Irene Camber del 1952, con tecnica, dimensioni e identificativi d’archivio.",
+            "sl": "Katalog del za Wandin portret okoli 1930 in portret Irene Camber iz leta 1952; navaja tehniko, mere in arhivske oznake.",
+            "en": "Catalogue entries for the c. 1930 portrait of Wanda and the 1952 portrait of Irene Camber, including process, dimensions and archive identifiers."
+          }
+        },
+        {
+          "title": "Fotografia Wulz · Exhibition text",
+          "url": "https://magazzinodelleidee.it/en/fotografia-wulz-exhibition-text/",
+          "by": "Magazzino delle Idee · ERPAC FVG",
+          "detail": {
+            "it": "Ricostruisce i reportage urbani di Marion del 1945 e ricorda il suo ruolo nella conservazione dell’archivio.",
+            "sl": "Opisuje Marionine mestne reportaže iz leta 1945 in njeno vlogo pri ohranjanju arhiva.",
+            "en": "Documents Marion’s urban reportage in 1945 and her role in preserving the archive."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://beniculturali.comune.trieste.it/autore/?s_id=94580",
+          "https://www.alinari.it/cms/it/progetti/progetto-valorizzazione-wanda-e-marion-wulz"
+        ],
+        [
+          "https://beniculturali.comune.trieste.it/autore/?s_id=94580",
+          "https://www.alinari.it/cms/it/progetti/fotografe"
+        ],
+        [
+          "https://www.alinari.it/cms/it/progetti/progetto-valorizzazione-wanda-e-marion-wulz",
+          "https://magazzinodelleidee.it/en/fotografia-wulz-exhibition-text/"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "Chi fotografò Wanda?",
+          "sl": "Kdo je fotografiral Wando?",
+          "en": "Who photographed Wanda?"
+        },
+        "body": {
+          "it": "In un ritratto di circa 1930 la fotografa è Marion e la persona ritratta è Wanda. Nel 1952 Marion fotografò anche Irene Camber; nel 1945 documentò gli eventi nelle strade di Trieste.",
+          "sl": "Na portretu iz okoli leta 1930 je fotografinja Marion, upodobljenka pa Wanda. Leta 1952 je Marion fotografirala tudi Irene Camber; leta 1945 je dokumentirala dogodke na tržaških ulicah.",
+          "en": "In a portrait from around 1930, Marion is the photographer and Wanda is the subject. Marion also photographed Irene Camber in 1952 and documented events in Trieste’s streets in 1945."
+        },
+        "sourceUrl": "https://www.alinari.it/cms/it/progetti/fotografe"
+      },
+      "shareStudyImage": true
+    }
+  ],
+  "image": {
+    "src": "assets/wulz-trieste-preview.jpg",
+    "width": 680,
+    "height": 455,
+    "title": {
+      "it": "Trieste, veduta attribuita a Giuseppe Wulz, prima del 1891",
+      "sl": "Trst, panorama pripisan Giuseppeju Wulzu, pred letom 1891",
+      "en": "Trieste, view attributed to Giuseppe Wulz, before 1891"
+    },
+    "creator": {
+      "it": "Giuseppe Wulz (attribuzione della scheda Wikimedia Commons); scansione accreditata a G. Dallorto",
+      "sl": "Giuseppe Wulz (atribucija zapisa Wikimedia Commons); sken je pripisan G. Dallortu",
+      "en": "Giuseppe Wulz (attributed by the Wikimedia Commons record); scan credited to G. Dallorto"
+    },
+    "alt": {
+      "it": "Veduta seppiata di Trieste: il porto, i tetti della città e le alture sullo sfondo. Il ritaglio lascia visibile parte del margine originale.",
+      "sl": "Sepijski pogled na Trst: pristanišče, mestne strehe in vzpetine v ozadju. Izrez ohranja del prvotnega roba fotografije.",
+      "en": "Sepia view of Trieste showing the harbour, city rooftops and hills. The crop retains part of the original mount."
+    },
+    "credit": {
+      "it": "Giuseppe Wulz (attribuzione della scheda), veduta di Trieste, prima del 1891. Scansione accreditata a G. Dallorto; Wikimedia Commons, Public Domain Mark 1.0. Il facsimile completo si apre nel primo capitolo.",
+      "sl": "Giuseppe Wulz (atribucija zapisa), pogled na Trst pred letom 1891. Sken je pripisan G. Dallortu; Wikimedia Commons, Public Domain Mark 1.0. Celotna reprodukcija je v prvem poglavju.",
+      "en": "Giuseppe Wulz (record attribution), view of Trieste before 1891. Scan credited to G. Dallorto; Wikimedia Commons, Public Domain Mark 1.0. The full scan opens in chapter one."
+    },
+    "shareSrc": "assets/wulz-trieste-social.jpg",
+    "shareAlt": {
+      "it": "Veduta panoramica attribuita a Giuseppe Wulz: porto, città e alture, prima del 1891.",
+      "sl": "Panoramski pogled, pripisan Giuseppeju Wulzu: pristanišče, mesto in vzpetine, pred letom 1891.",
+      "en": "Panoramic view attributed to Giuseppe Wulz: harbour, city and hills, before 1891."
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Wulz,_Giuseppe_(1868-1918)_-_Trieste.jpg",
+    "license": "Public Domain Mark 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  }
+}

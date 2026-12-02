@@ -1,0 +1,553 @@
+{
+  "id": "trieste-e-le-maree",
+  "title": {
+    "it": "A che ora sale il mare a Trieste?",
+    "en": "When does high tide reach Trieste?",
+    "sl": "Kdaj v Trstu nastopi plima?"
+  },
+  "intro": {
+    "it": "Il 23 luglio 1840 Vincenzo Gallo cominciò a misurare il livello dell’acqua a Trieste. Due anni dopo chi entrava in porto poteva leggere nel suo almanacco l’ora prevista dell’alta marea. Le tavole, il disegno di un mareografo e le carte dei geodeti raccontano come le osservazioni sul molo arrivarono a determinare le quote dell’entroterra.",
+    "en": "On 23 July 1840 Vincenzo Gallo began measuring the water level at Trieste. Two years later his almanac told sailors when to expect high tide. Tide tables, a drawing of a recording gauge and surveyors’ records trace how measurements taken at the pier came to shape the heights marked on inland maps.",
+    "sl": "Vincenzo Gallo je 23. julija 1840 v Trstu začel meriti morsko gladino. Dve leti pozneje so pomorščaki v njegovem almanahu lahko prebrali, kdaj bo nastopila plima. Tabele, risba mareografa in zapisi geodetov razkrivajo, kako so meritve na pomolu pozneje služile za določanje nadmorskih višin v notranjosti."
+  },
+  "chapters": [
+    {
+      "id": "osservazioni-1841",
+      "years": "1840–1844",
+      "placeId": "trieste",
+      "title": {
+        "it": "Dalle misure personali al servizio regolare",
+        "en": "From personal measurements to a regular service",
+        "sl": "Od osebnih meritev do redne službe"
+      },
+      "paragraphs": [
+        {
+          "it": "Vincenzo Gallo dirigeva l’osservatorio meteorologico locale. Il 23 luglio 1840 cominciò a misurare il livello del mare per prevedere le maree nella rada di Trieste. Dal 1º gennaio 1841, su sua iniziativa, l’Accademia di Nautica organizzò osservazioni regolari del mare e del tempo. Nel 1843 fu installato un primo mareografo presso la Capitaneria di porto.",
+          "en": "Vincenzo Gallo directed the local meteorological observatory. On 23 July 1840 he began measuring sea level to predict the tides in the roadstead at Trieste. At his initiative the Nautical Academy began regular observations of tides and weather on 1 January 1841. In 1843 a first tide gauge was installed near the harbour office.",
+          "sl": "Vincenzo Gallo je vodil krajevni meteorološki observatorij. V Trstu je 23. julija 1840 začel meriti morsko gladino, da bi lahko napovedal plimovanje na sidrišču. Na njegovo pobudo so na navtični akademiji 1. januarja 1841 začeli redno spremljati plimovanje in vreme. Leta 1843 so blizu pristaniške kapitanije namestili prvi mareograf."
+        },
+        {
+          "it": "La bibliografia di Raicich cita poi il resoconto di Gallo «Trieste. Osservazioni meteorologiche fatte nell’I.R. Accademia di Nautica…», alle pp. 48–49 del volume XI del 1844. L’articolo moderno precisa che si sono potute recuperare le osservazioni del 21–22 marzo 1844. È un limite della documentazione oggi reperibile: non dimostra che Gallo osservò soltanto in quei due giorni né che si sia conservata una serie continua.",
+          "en": "Raicich’s bibliography also cites Gallo’s report, “Trieste. Osservazioni meteorologiche fatte nell’I.R. Accademia di Nautica…,” on pages 48–49 of volume XI (1844). The modern article says that observations for 21–22 March 1844 were the only ones recovered. This describes the records recovered so far; it does not show that Gallo observed only on those two days or that a continuous series survives.",
+          "sl": "Raicicheva bibliografija navaja tudi Gallovo poročilo »Trieste. Osservazioni meteorologiche fatte nell’I.R. Accademia di Nautica …« na straneh 48–49 enajstega zvezka iz leta 1844. Sodobni članek pojasnjuje, da so se ohranila le opazovanja za 21. in 22. marec 1844. To opisuje danes dostopno dokumentacijo; ne dokazuje, da je Gallo opazoval samo ta dva dneva ali da se je ohranila neprekinjena časovna vrsta."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://essd.copernicus.org/articles/15/1749/2023/",
+          "https://www.ogs.it/it/storia/losservatorio-1840-1918"
+        ],
+        [
+          "https://essd.copernicus.org/articles/15/1749/2023/",
+          "https://download.digitale-sammlungen.de/BOOKS/download.pl?id=bsb10133287"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "The sea level time series of Trieste, Molo Sartorio, Italy (1869–2021)",
+          "url": "https://essd.copernicus.org/articles/15/1749/2023/",
+          "by": "Fabio Raicich · Earth System Science Data 15",
+          "date": "2023",
+          "detail": {
+            "it": "Sezione 2.1: colloca al 23 luglio 1840 l’inizio delle misure personali di Gallo e ne indica lo scopo; riferisce inoltre che delle osservazioni del 1844 si sono potute recuperare soltanto quelle del 21–22 marzo. L’articolo è distribuito con licenza CC BY 4.0.",
+            "en": "Section 2.1 dates the start of Gallo’s personal measurements to 23 July 1840 and gives their purpose; it also reports that only the 21–22 March 1844 observations could be recovered. The article is distributed under CC BY 4.0.",
+            "sl": "Razdelek 2.1 začetek Gallovih osebnih meritev datira na 23. julij 1840 in navaja njihov namen; pove tudi, da so se ohranila le opazovanja z dne 21. in 22. marca 1844. Članek je objavljen pod licenco CC BY 4.0."
+          }
+        },
+        {
+          "title": "L’Osservatorio 1840–1918",
+          "url": "https://www.ogs.it/it/storia/losservatorio-1840-1918",
+          "by": "Istituto Nazionale di Oceanografia e di Geofisica Sperimentale (OGS)",
+          "detail": {
+            "it": "Cronologia istituzionale: attribuisce a Vincenzo Gallo l’iniziativa del servizio regolare dal 1 gennaio 1841 e colloca nel 1843 l’installazione del primo mareografo presso la Capitaneria di porto.",
+            "en": "Institutional chronology: it credits Vincenzo Gallo with initiating the regular service on 1 January 1841 and dates the installation of a first tide gauge near the Harbour Office to 1843.",
+            "sl": "Institucionalna kronologija: Vincenzu Gallu pripisuje pobudo za redno službo od 1. januarja 1841, namestitev prvega mareografa blizu pristaniške kapitanije pa datira v leto 1843."
+          }
+        },
+        {
+          "title": "Trieste. Osservazioni meteorologiche fatte nell’I.R. Accademia di Nautica dal prof. Sig. V. Gallo",
+          "url": "https://download.digitale-sammlungen.de/BOOKS/download.pl?id=bsb10133287",
+          "by": "Vincenzo Gallo · Annalen für Meteorologie, Erdmagnetismus und verwandte Gegenstände, Jahrgang 1844, Band XI",
+          "date": "1844",
+          "detail": {
+            "it": "Vincenzo Gallo, relazione delle osservazioni del 1844, vol. XI, pp. 48–49. La Bayerische Staatsbibliothek conserva il volume digitalizzato. La data delle due giornate di cui sono state recuperate le letture proviene da Fabio Raicich, sezione 2.1.",
+            "en": "Vincenzo Gallo’s report for 1844, vol. XI, pp. 48–49. The Bavarian State Library holds the digitised volume. Fabio Raicich identifies the two days for which readings have been recovered in section 2.1 of his study.",
+            "sl": "Poročilo Vincenza Galla za leto 1844, zv. XI, str. 48–49. Digitalizirani zvezek hrani Bavarska državna knjižnica. Datuma, za katera so raziskovalci našli odčitke, navaja Fabio Raicich v razdelku 2.1."
+          }
+        }
+      ],
+      "people": [
+        "vincenzo-gallo"
+      ],
+      "timeline": {
+        "sortDate": "1841-01-01",
+        "when": {
+          "it": "1 gennaio 1841",
+          "en": "1 January 1841",
+          "sl": "1. januar 1841"
+        },
+        "era": "impero",
+        "title": {
+          "it": "Inizia il servizio regolare di osservazioni",
+          "en": "Regular observations begin",
+          "sl": "Začnejo se redna opazovanja"
+        },
+        "description": {
+          "it": "L’Accademia avvia un servizio meteorologico e mareografico su iniziativa di Vincenzo Gallo.",
+          "en": "The Academy starts meteorological and sea-level observations at Vincenzo Gallo’s initiative.",
+          "sl": "Akademija na pobudo Vincenza Galla začne meteorološka in mareografska opazovanja."
+        },
+        "sourceUrl": "https://www.ogs.it/it/storia/losservatorio-1840-1918",
+        "before": "stampa1848"
+      }
+    },
+    {
+      "id": "almanacco-1842",
+      "years": "1842",
+      "placeId": "trieste",
+      "title": {
+        "it": "Le maree entrano nell’almanacco",
+        "en": "Tides enter the almanac",
+        "sl": "Plima in oseka v almanahu"
+      },
+      "paragraphs": [
+        {
+          "it": "Il volume 3 dell’Almanacco nautico pubblicato da Vincenzo Gallo a Venezia da G. B. Merlo nel 1842 riporta, a p. 130, la tavola «Ora dell’alta marea nella rada di Trieste» e, a p. 185, «Più grandi maree nella rada di Trieste». Sono tavole previsionali, non un registro di letture continue: mostrano come il sapere sulle maree venisse presentato in una forma utile alla navigazione.",
+          "en": "Volume 3 of the Almanacco nautico, published by Vincenzo Gallo in Venice by G. B. Merlo in 1842, includes a table titled “Time of high tide in the roadstead of Trieste” on page 130 and “Highest tides in the roadstead of Trieste” on page 185. These are prediction tables, not a continuous record of readings: they show how knowledge of the tides was presented in a form useful to navigation.",
+          "sl": "Tretji zvezek Navtičnega almanaha, ki ga je Vincenzo Gallo leta 1842 izdal pri G. B. Merlu v Benetkah, na strani 130 vsebuje tabelo »Ora dell’alta marea nella rada di Trieste«, na strani 185 pa »Più grandi maree nella rada di Trieste«. Gre za napovedne tabele, ne za neprekinjen zapis meritev: prikazujejo, kako so podatke o plimi in oseki predstavili v obliki, uporabni za plovbo."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://books.google.it/books?id=QkFSAAAAcAAJ&pg=PA130&hl=it",
+          "https://books.google.it/books?id=QkFSAAAAcAAJ&pg=PA185&hl=it"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Almanacco nautico per l’anno 1841(-1846), volume 3",
+          "url": "https://books.google.it/books?id=QkFSAAAAcAAJ&pg=PA130&hl=it",
+          "by": "Vincenzo Gallo · G. B. Merlo",
+          "date": "1842",
+          "detail": {
+            "it": "Edizione del 1842; la scheda Google Books indica come provenienza dell’originale la Biblioteca Nazionale austriaca. L’indice del volume colloca la tavola sull’ora dell’alta marea a p. 130 e quella sulle maree maggiori a p. 185. Link alle pagine dell’esemplare digitalizzato, senza riprodurne immagini nel progetto.",
+            "en": "1842 edition; the Google Books record identifies the Austrian National Library as the source of the original. The volume’s contents list the high-tide-time table on page 130 and the table of highest tides on page 185. Links point to the digitized copy; no images from it are reproduced in the project.",
+            "sl": "Izdaja iz leta 1842; zapis v Google Books kot izvor izvirnika navaja Avstrijsko narodno knjižnico. Kazalo zvezka tabelo ur visoke plime uvršča na str. 130, tabelo največjih plim pa na str. 185. Povezavi vodita do digitaliziranega izvoda; projekt ne reproducira njegovih slik."
+          }
+        },
+        {
+          "title": "Almanacco nautico per l’anno 1841(-1846), volume 3 · p. 185",
+          "url": "https://books.google.it/books?id=QkFSAAAAcAAJ&pg=PA185&hl=it",
+          "by": "Vincenzo Gallo · G. B. Merlo",
+          "date": "1842",
+          "detail": {
+            "it": "L’indice del volume registra a p. 185 la tavola «Più grandi maree nella rada di Trieste».",
+            "en": "The volume’s contents list “Highest tides in the roadstead of Trieste” on page 185.",
+            "sl": "Kazalo zvezka na strani 185 navaja tabelo »Più grandi maree nella rada di Trieste«."
+          }
+        }
+      ],
+      "people": [
+        "vincenzo-gallo"
+      ]
+    },
+    {
+      "id": "mareografo-1859",
+      "years": "1859–1869",
+      "placeId": "trieste",
+      "title": {
+        "it": "Il Molo Sartorio e due date",
+        "en": "Molo Sartorio and two dates",
+        "sl": "Pomol Sartorio in dva datuma"
+      },
+      "paragraphs": [
+        {
+          "it": "La ricostruzione di Fabio Raicich data al 16 ottobre 1859 l’avvio delle osservazioni sistematiche con un mareografo autoregistratore al Molo Sartorio. Franz von Schaub, alla direzione dell’Osservatorio astronomico-nautico dal 1850, pubblicò nel 1860 il contributo «Ueber Ebbe und Fluth in der Rhede von Triest». La cronologia dell’OGS assegna invece al 1869 la messa in opera del mareografo ufficiale al Molo Sartorio da parte del Governo Marittimo. Il 1859 e il 1869 descrivono dunque due tappe istituzionali distinte.",
+          "en": "Fabio Raicich’s reconstruction dates the start of systematic observations with a self-recording tide gauge at Molo Sartorio to 16 October 1859. Franz von Schaub, head of the Nautical-Astronomical Observatory from 1850, published “Ueber Ebbe und Fluth in der Rhede von Triest” in 1860. The OGS chronology, by contrast, dates the Maritime Government’s official gauge at Molo Sartorio to 1869. The years 1859 and 1869 therefore mark two distinct institutional steps.",
+          "sl": "Fabio Raicich v svoji rekonstrukciji začetek rednih opazovanj s samodejnim mareografom na pomolu Sartorio datira na 16. oktober 1859. Franz von Schaub, od leta 1850 predstojnik astronomskega in navtičnega observatorija, je leta 1860 objavil razpravo »Ueber Ebbe und Fluth in der Rhede von Triest«. Kronologija OGS pa postavitev uradnega mareografa na pomolu Sartorio s strani pomorske uprave umešča v leto 1869. Leto 1859 in leto 1869 torej označujeta dve različni institucionalni stopnji."
+        },
+        {
+          "it": "Nel disegno a destra segui il condotto dal mare fino al pozzo scavato nell’edificio. L’acqua raggiungeva il pozzo attraverso un sifone. Un galleggiante collegato al registratore saliva e scendeva con la marea. Intorno al 1860 si aggiunse sul lato del molo una scala graduata che consentiva di confrontare le letture dirette con quelle dello strumento.",
+          "en": "In the right-hand drawing, follow the passage from the sea to the well inside the building. A siphon carried water into the well. A float connected to the recorder rose and fell with the tide. Around 1860 a graduated scale was added on the side of the pier so direct readings could be checked against the instrument.",
+          "sl": "Na desni risbi sledite povezavi od morja do jaška v stavbi. Voda je skozi sifon pritekala v jašek. V njem se je s plimo in oseko dvigal in spuščal plovec, povezan z zapisovalnikom. Okoli leta 1860 so na stranico pomola pritrdili merilno lestvico, s katero so neposredno odčitano gladino primerjali z meritvijo instrumenta."
+        },
+        {
+          "it": "La lunghezza della serie non coincide con la conservazione di tutti i fogli originali. Raicich riferisce che i dati dal 1859 al 1904 sono stati rintracciati soprattutto nella letteratura, salvo poche carte originali relative a circa dieci giorni dell’agosto 1864. Il recupero moderno ricostruisce quindi una serie storica, ma non autorizza a immaginare un archivio continuo di registrazioni originali.",
+          "en": "The length of the time series does not mean that all original charts survive. Raicich reports that data from 1859 to 1904 were found mainly in published literature, apart from a few original charts covering about ten days in August 1864. Modern recovery therefore reconstructs a historical series; it does not imply that a continuous archive of original charts exists.",
+          "sl": "Dolžina časovne vrste ne pomeni, da so se ohranili vsi izvirni zapisi. Raicich navaja, da so podatke za obdobje 1859–1904 našli predvsem v objavljeni literaturi, razen nekaj izvirnih zapisov za približno deset dni avgusta 1864. Sodobna rekonstrukcija torej sestavi zgodovinsko časovno vrsto, ne dokazuje pa obstoja neprekinjenega arhiva izvirnih zapisov."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://essd.copernicus.org/articles/15/1749/2023/",
+          "https://anno.onb.ac.at/cgi-content/anno-plus?aid=geo&datum=1860&size=45",
+          "https://www.ogs.it/it/storia/losservatorio-1840-1918"
+        ],
+        [
+          "https://essd.copernicus.org/articles/15/1749/2023/"
+        ],
+        [
+          "https://essd.copernicus.org/articles/15/1749/2023/"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Ueber Ebbe und Fluth in der Rhede von Triest",
+          "url": "https://anno.onb.ac.at/cgi-content/anno-plus?aid=geo&datum=1860&size=45",
+          "by": "Franz von Schaub · Mittheilungen der kaiserlich-königlichen Geographischen Gesellschaft, anno IV",
+          "date": "1860",
+          "detail": {
+            "it": "Fonte coeva in tedesco, pp. 78–82, consultabile nell’emeroteca digitale ANNO della Biblioteca nazionale austriaca. Il riferimento bibliografico e l’intervallo di pagine sono riportati da Raicich (2023).",
+            "en": "Contemporary German-language source, pages 78–82, available through the Austrian National Library’s ANNO digital newspaper and periodical collection. Raicich (2023) gives the bibliographic reference and page range.",
+            "sl": "Sočasni vir v nemščini, str. 78–82, dostopen v digitalni zbirki časopisov in revij ANNO Avstrijske narodne knjižnice. Bibliografsko navedbo in obseg strani navaja Raicich (2023)."
+          }
+        },
+        {
+          "title": "The sea level time series of Trieste, Molo Sartorio, Italy (1869–2021)",
+          "url": "https://essd.copernicus.org/articles/15/1749/2023/",
+          "by": "Fabio Raicich · Earth System Science Data 15",
+          "date": "2023",
+          "detail": {
+            "it": "Sezioni 2.1 e 3. La sezione storica data al 16 ottobre 1859 l’avvio delle osservazioni sistematiche e riporta il riferimento allo studio di Schaub del 1860. La sezione sulle osservazioni precisa che per il periodo 1859–1904 i dati sono stati trovati nella letteratura, salvo poche carte originali per circa dieci giorni dell’agosto 1864. L’articolo tratta separatamente la serie rielaborata 1869–2021.",
+            "en": "Sections 2.1 and 3. The historical section dates the start of systematic observations to 16 October 1859 and cites Schaub’s 1860 paper. The observations section says that data for 1859–1904 were found in the literature, apart from a few original charts covering about ten days in August 1864. The article treats the revised 1869–2021 series separately.",
+            "sl": "Razdelka 2.1 in 3. Zgodovinski pregled začetek rednih opazovanj datira na 16. oktober 1859 in navaja Schaubovo razpravo iz leta 1860. Razdelek o opazovanjih pove, da so podatke za obdobje 1859–1904 našli v literaturi, razen nekaj izvirnih zapisov za približno deset dni avgusta 1864. Članek ločeno obravnava popravljeno časovno vrsto 1869–2021."
+          }
+        },
+        {
+          "title": "L’Osservatorio 1840–1918",
+          "url": "https://www.ogs.it/it/storia/losservatorio-1840-1918",
+          "by": "Istituto Nazionale di Oceanografia e di Geofisica Sperimentale (OGS)",
+          "detail": {
+            "it": "La cronologia indica che l’Osservatorio astronomico-nautico fu diretto da Franz von Schaub dal 20 settembre 1850 e che il Governo Marittimo mise in opera il mareografo ufficiale al Molo Sartorio nel 1869, affidandone la gestione all’Osservatorio.",
+            "en": "The chronology says Franz von Schaub led the Nautical-Astronomical Observatory from 20 September 1850 and that the Maritime Government put the official tide gauge into operation at Molo Sartorio in 1869, entrusting it to the Observatory.",
+            "sl": "Kronologija navaja, da je Franz von Schaub od 20. septembra 1850 vodil astronomsko-navtični observatorij, pomorska uprava pa je uradni mareograf na pomolu Sartorio vzpostavila leta 1869 in njegovo upravljanje zaupala observatoriju."
+          }
+        }
+      ],
+      "people": [],
+      "timeline": {
+        "sortDate": "1859-10-16",
+        "when": {
+          "it": "16 ottobre 1859; mareografo ufficiale dal 1869",
+          "en": "16 October 1859; official gauge from 1869",
+          "sl": "16. oktober 1859; uradni mareograf od leta 1869"
+        },
+        "era": "impero",
+        "title": {
+          "it": "Iniziano le registrazioni sistematiche al Molo Sartorio",
+          "en": "Systematic records begin at Molo Sartorio",
+          "sl": "Na pomolu Sartorio se začnejo redna opazovanja"
+        },
+        "description": {
+          "it": "Un mareografo autoregistratore avvia le osservazioni sistematiche nel 1859; il Governo Marittimo istituisce la stazione ufficiale nel 1869.",
+          "en": "A self-recording tide gauge starts systematic observations in 1859; the Maritime Government establishes the official station in 1869.",
+          "sl": "Samodejni mareograf leta 1859 začne redna opazovanja; pomorska uprava leta 1869 vzpostavi uradno postajo."
+        },
+        "sourceUrl": "https://essd.copernicus.org/articles/15/1749/2023/",
+        "before": "mandic-giornale"
+      },
+      "facsimile": {
+        "src": "assets/mareografo-sartorio-1859.webp",
+        "width": 1982,
+        "height": 1573,
+        "alt": {
+          "it": "Due vedute del meccanismo e una sezione del molo. Nel pozzo un galleggiante segue il livello dell’acqua. Sul lato del mare sono segnati i livelli medi di alta e bassa marea.",
+          "en": "Two views of the mechanism and a cross-section through the pier. A float follows the water level in a well. The mean high- and low-water levels are marked on the seaward side.",
+          "sl": "Dva pogleda na mehanizem in prerez pomola. Plovec v jašku sledi morski gladini. Na morski strani sta označeni srednji višini plime in oseke."
+        },
+        "url": "https://essd.copernicus.org/articles/15/1749/2023/#Ch1.F2",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "title": {
+          "it": "Esplora la sezione del molo",
+          "en": "Explore the cross-section of the pier",
+          "sl": "Oglejte si prerez pomola"
+        },
+        "caption": {
+          "it": "Fabio Raicich, 2023, fig. 2, da disegni di von Chiolich-Löwensberg pubblicati nel 1865 e nel 1866. Riproduzione adattata al formato della pagina.",
+          "en": "Fabio Raicich, 2023, fig. 2, adapted from drawings by von Chiolich-Löwensberg published in 1865 and 1866. Resized for display.",
+          "sl": "Fabio Raicich, 2023, sl. 2, po risbah von Chiolich-Löwensberga, objavljenih v letih 1865 in 1866. Velikost je prilagojena prikazu."
+        },
+        "sourceLabel": {
+          "it": "Figura e articolo originali",
+          "en": "Original figure and article",
+          "sl": "Izvirna slika in članek"
+        },
+        "catalogue": {
+          "id": "trieste-mareografo-1859",
+          "originalTitle": "The tide gauge installed in 1859",
+          "title": {
+            "it": "Il mareografo a galleggiante del Molo Sartorio",
+            "en": "The float tide gauge at Molo Sartorio",
+            "sl": "Mareograf s plovcem na pomolu Sartorio"
+          },
+          "by": "Fabio Raicich · Earth System Science Data",
+          "date": "1859 · 1865–1866 · 2023",
+          "topic": "Giornali e libri",
+          "note": {
+            "it": "Lo strumento risale al 1859. I disegni apparvero negli anni Sessanta dell’Ottocento e furono accostati da Raicich nel 2023.",
+            "en": "The instrument dates to 1859. The drawings appeared in the 1860s and were brought together by Raicich in 2023.",
+            "sl": "Instrument je iz leta 1859. Risbe so bile objavljene v šestdesetih letih 19. stoletja. Raicich jih je leta 2023 združil v eni ilustraciji."
+          },
+          "rights": {
+            "it": "Fabio Raicich, 2023, fig. 2, da disegni di von Chiolich-Löwensberg pubblicati nel 1865 e nel 1866. Riproduzione adattata al formato della pagina.",
+            "en": "Fabio Raicich, 2023, fig. 2, adapted from drawings by von Chiolich-Löwensberg published in 1865 and 1866. Resized for display.",
+            "sl": "Fabio Raicich, 2023, sl. 2, po risbah von Chiolich-Löwensberga, objavljenih v letih 1865 in 1866. Velikost je prilagojena prikazu."
+          },
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      }
+    },
+    {
+      "id": "datum-1875",
+      "years": "1875–2018",
+      "placeId": "trieste",
+      "title": {
+        "it": "Un solo anno diventa riferimento",
+        "en": "One year becomes a reference",
+        "sl": "Eno leto postane višinski datum"
+      },
+      "paragraphs": [
+        {
+          "it": "Il datum altimetrico di Trieste fu definito dal livello medio registrato nel 1875 al Molo Sartorio. I geodeti dell’Università di Lubiana precisano che i primi dati di quell’anno furono pubblicati nel 1877 e che si scelse una sola annualità, invece delle osservazioni continue di 18,6 anni allora ritenute necessarie, per collegare il livello medio del Mediterraneo a quello dei mari del Nord e cercare un riferimento comune europeo. Il progetto non produsse un datum europeo unico: i diversi livelli medi e i riferimenti nazionali rimasero distinti.",
+          "en": "Trieste’s height datum was defined from the mean sea level recorded at Molo Sartorio in 1875. Geodesists at the University of Ljubljana note that the first data for that year were published in 1877 and that one year was used instead of the 18.6 years of continuous observations then considered necessary. The stated aim was to connect mean Mediterranean and northern-sea levels and seek a common European reference. The project did not produce one European datum: national references remained distinct.",
+          "sl": "Tržaški višinski datum so določili na podlagi srednjega nivoja morja, izmerjenega leta 1875 na pomolu Sartorio. Geodeti Univerze v Ljubljani navajajo, da so prve podatke za to leto objavili leta 1877 in da so uporabili eno samo leto meritev namesto 18,6 leta neprekinjenih opazovanj, ki so jih tedaj imeli za potrebna. Namen je bil povezati srednji nivo Sredozemskega morja z nivojem severnih morij ter poiskati skupni evropski reper. Enotnega evropskega datuma niso vzpostavili: nacionalni višinski reperji so ostali različni."
+        },
+        {
+          "it": "La scelta ebbe una lunga vita oltre il porto: il sistema altimetrico sloveno SVS2000 era riferito a Trieste 1875, prima di essere sostituito nel 2018 dal sistema SVS2010 con datum Koper. La Geodetska uprava slovena confronta il valore originario con medie calcolate da serie più lunghe e rileva differenze tra 8,93 e 18,5 centimetri. Un dato annuale locale era così entrato nelle reti di livellazione e nelle quote usate sulla terraferma.",
+          "en": "The choice lasted well beyond the harbour: Slovenia’s SVS2000 height system referred to Trieste 1875 before it was replaced in 2018 by SVS2010, with a Koper datum. Slovenia’s Surveying and Mapping Authority compares the original value with means calculated from longer series and reports differences of 8.93 to 18.5 centimetres. A local annual reading had become part of levelling networks and the height values used inland.",
+          "sl": "Odločitev je imela dolg vpliv zunaj pristanišča: slovenski višinski sistem SVS2000 se je navezoval na Trst 1875, dokler ga leta 2018 ni nadomestil SVS2010 z višinskim datumom Koper. Geodetska uprava Republike Slovenije primerja prvotno vrednost s srednjimi nivoji, izračunanimi iz daljših nizov, in navaja razlike od 8,93 do 18,5 centimetra. Lokalna enoletna meritev je tako postala del nivelmanskih mrež in višinskih kot na kopnem."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://fgg-web.fgg.uni-lj.si/SUGG/referati/2017/8%20SZGG_2017_Koler_in_drugi-povzetek.pdf#page=2",
+          "https://www.gov.si/assets/organi-v-sestavi/GURS/Dokumenti/Zakonodaja-dokumenti/ZDGRS/Tehnicno-navodilo-za-uporabo-novega-drzavnega-visinskega-sistema.pdf#page=8"
+        ],
+        [
+          "https://www.gov.si/assets/organi-v-sestavi/GURS/Dokumenti/Zakonodaja-dokumenti/ZDGRS/Tehnicno-navodilo-za-uporabo-novega-drzavnega-visinskega-sistema.pdf#page=8"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Pregled višinskih datumov Slovenije",
+          "url": "https://fgg-web.fgg.uni-lj.si/SUGG/referati/2017/8%20SZGG_2017_Koler_in_drugi-povzetek.pdf#page=2",
+          "by": "Božo Koler, Tilen Urbančič, Miran Kuhar, Polona Pavlovčič Prešeren, Bojan Stopar, Oskar Sterle · Univerza v Ljubljani",
+          "date": "2017",
+          "detail": {
+            "it": "Pp. 93–94, sezione «Višinski datum Trst 1875». Indica che i dati del 1875 furono pubblicati nel 1877; spiega la scelta di un anno di osservazioni, l’obiettivo di collegare i livelli medi del Mediterraneo e dei mari del Nord e il mancato conseguimento di un riferimento europeo unico.",
+            "en": "Pages 93–94, section “Višinski datum Trst 1875”. It says the 1875 data were published in 1877, explains the choice of one year of observations and the aim of connecting Mediterranean and northern-sea mean levels, and notes that no single European reference was achieved.",
+            "sl": "Str. 93–94, razdelek »Višinski datum Trst 1875«. Navaja, da so podatke za leto 1875 objavili leta 1877; pojasnjuje izbiro enoletnih opazovanj in cilj povezati srednja nivoja Sredozemskega morja in severnih morij ter ugotavlja, da enotnega evropskega datuma niso dosegli."
+          }
+        },
+        {
+          "title": "Tehnično navodilo za uporabo novega državnega višinskega sistema",
+          "url": "https://www.gov.si/assets/organi-v-sestavi/GURS/Dokumenti/Zakonodaja-dokumenti/ZDGRS/Tehnicno-navodilo-za-uporabo-novega-drzavnega-visinskega-sistema.pdf#page=8",
+          "by": "Geodetska uprava Republike Slovenije · Univerza v Ljubljani, Fakulteta za gradbeništvo in geodezijo",
+          "date": "20.02.2020",
+          "detail": {
+            "it": "Istruzioni tecniche, versione 1.0, pp. 8–9, sezione «Višinski datum Trst 1875». Registra l’uso di una sola annualità, la persistenza del datum di Trieste nel sistema sloveno SVS2000, le differenze di 8,93–18,5 cm rispetto a medie di serie più lunghe e la sostituzione del vecchio sistema nel 2018.",
+            "en": "Technical instructions, version 1.0, pages 8–9, section “Višinski datum Trst 1875”. They document the use of one year of observations, the persistence of the Trieste datum in Slovenia’s SVS2000 system, differences of 8.93–18.5 cm from means based on longer series, and replacement of the old system in 2018.",
+            "sl": "Tehnično navodilo, različica 1.0, str. 8–9, razdelek »Višinski datum Trst 1875«. Dokumentira uporabo enega leta opazovanj, uporabo tržaškega datuma v slovenskem sistemu SVS2000, razlike 8,93–18,5 cm glede na srednje nivoje iz daljših nizov ter zamenjavo starega sistema leta 2018."
+          }
+        }
+      ],
+      "people": [],
+      "timeline": {
+        "sortDate": "1875",
+        "when": {
+          "it": "1875; pubblicato nel 1877",
+          "en": "1875; published in 1877",
+          "sl": "1875; objavljeno leta 1877"
+        },
+        "era": "impero",
+        "title": {
+          "it": "La quota di Trieste entra nelle reti di livellazione",
+          "en": "Trieste’s datum enters levelling networks",
+          "sl": "Tržaški datum vstopi v nivelmanske mreže"
+        },
+        "description": {
+          "it": "Le osservazioni di un solo anno al Molo Sartorio definiscono il riferimento altimetrico di Trieste 1875, poi usato anche nelle reti slovene.",
+          "en": "One year of observations at Molo Sartorio defines the Trieste 1875 height datum, later used in Slovenian networks as well.",
+          "sl": "Enoletna opazovanja na pomolu Sartorio določijo višinski datum Trst 1875, pozneje uporabljen tudi v slovenskih mrežah."
+        },
+        "sourceUrl": "https://www.gov.si/assets/organi-v-sestavi/GURS/Dokumenti/Zakonodaja-dokumenti/ZDGRS/Tehnicno-navodilo-za-uporabo-novega-drzavnega-visinskega-sistema.pdf#page=8",
+        "before": "mandic-giornale"
+      }
+    }
+  ],
+  "people": [
+    {
+      "id": "vincenzo-gallo",
+      "name": "Vincenzo Gallo",
+      "placeId": "trieste",
+      "otherPlaceIds": [],
+      "era": "impero",
+      "when": "1840–1844",
+      "publishedOn": "2026-12-02",
+      "title": {
+        "it": "Vincenzo Gallo: dalle misure alle tavole di marea",
+        "en": "Vincenzo Gallo: from measurements to tide tables",
+        "sl": "Vincenzo Gallo: od meritev do tabel plimovanja"
+      },
+      "intro": {
+        "it": "Il 23 luglio 1840 il direttore dell’osservatorio meteorologico di Trieste cominciò a misurare il mare. Due anni più tardi, il suo almanacco dava ai naviganti un orario per l’alta marea.",
+        "en": "On 23 July 1840 the director of the Trieste meteorological observatory began measuring the sea. Two years later his almanac told sailors when high tide was due.",
+        "sl": "Direktor tržaškega meteorološkega observatorija je 23. julija 1840 začel meriti morsko gladino. Dve leti pozneje so pomorščaki v njegovem almanahu lahko prebrali, kdaj bo nastopila plima."
+      },
+      "headings": [
+        {
+          "it": "Misurare l’acqua nella rada",
+          "en": "Measuring the water in the roadstead",
+          "sl": "Meritve gladine na sidrišču"
+        },
+        {
+          "it": "L’ora dell’alta marea, a stampa",
+          "en": "High tide in print",
+          "sl": "Čas plime v tiskanih tabelah"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Gallo prese le prime misure per poter prevedere la marea nella rada di Trieste. Un articolo sull’Osservatore Triestino, datato 6 agosto 1840, è la fonte citata da Fabio Raicich per quei primi giorni. Dal 1º gennaio 1841, su iniziativa di Gallo, l’Accademia di Nautica avviò osservazioni regolari del mare e del tempo.",
+          "en": "Gallo’s early measurements were intended to predict the tides in the roadstead at Trieste. Fabio Raicich traces them to an article in L’Osservatore Triestino dated 6 August 1840. At Gallo’s initiative, the Nautical Academy began regular observations of tides and weather on 1 January 1841.",
+          "sl": "Gallo je želel s prvimi meritvami napovedati plimovanje na tržaškem sidrišču. Fabio Raicich kot vir za prve dni meritev navaja članek v časopisu L’Osservatore Triestino z dne 6. avgusta 1840. Na Gallovo pobudo so 1. januarja 1841 na navtični akademiji začeli redno spremljati plimovanje in vreme."
+        },
+        {
+          "it": "Nell’Almanacco nautico pubblicato a Venezia nel 1842, la tavola a pagina 130 dà l’ora prevista dell’alta marea a Trieste. A pagina 185 un’altra tavola indica le maree maggiori. Per il navigante la distinzione era concreta. La prima tavola rispondeva a una domanda sull’orario, la seconda sull’ampiezza della marea.",
+          "en": "The Almanacco nautico, published in Venice in 1842, gave the predicted time of high water at Trieste on page 130. A second table on page 185 dealt with the highest tides. The distinction mattered to a navigator. One table answered a question about timing, the other about the size of the tide.",
+          "sl": "V Navtičnem almanahu, ki je izšel v Benetkah leta 1842, je tabela na strani 130 napovedovala čas plime v Trstu. Druga tabela na strani 185 je obravnavala najvišje plime. Za pomorščaka sta tabeli odgovarjali na različni vprašanji. Prva je napovedovala čas, druga je opozarjala na velikost plime."
+        }
+      ],
+      "sources": [
+        {
+          "title": "The sea level time series of Trieste, Molo Sartorio, Italy (1869–2021)",
+          "url": "https://essd.copernicus.org/articles/15/1749/2023/",
+          "by": "Fabio Raicich · Earth System Science Data 15",
+          "date": "2023",
+          "detail": {
+            "it": "Sezione 2.1 e bibliografia. Distingue l’inizio personale delle misure di Gallo (23 luglio 1840) dal successivo servizio regolare e riferisce quali osservazioni del 1844 sono state recuperate. Licenza CC BY 4.0.",
+            "en": "Section 2.1 and references. It distinguishes Gallo’s personal measurements (beginning 23 July 1840) from the later regular service and reports which 1844 observations were recovered. CC BY 4.0 license.",
+            "sl": "Razdelek 2.1 in bibliografija. Ločuje Gallove osebne meritve (začetek 23. julija 1840) od poznejše redne službe in navaja, katera opazovanja iz leta 1844 so bila obnovljena. Licenca CC BY 4.0."
+          }
+        },
+        {
+          "title": "L’Osservatorio 1840–1918",
+          "url": "https://www.ogs.it/it/storia/losservatorio-1840-1918",
+          "by": "Istituto Nazionale di Oceanografia e di Geofisica Sperimentale (OGS)",
+          "detail": {
+            "it": "La cronologia identifica l’iniziativa di Vincenzo Gallo come origine del servizio regolare di rilevamenti iniziato il 1 gennaio 1841.",
+            "en": "The chronology identifies Vincenzo Gallo’s initiative as the origin of the regular observing service that began on 1 January 1841.",
+            "sl": "Kronologija pobudo Vincenza Galla navaja kot začetek redne opazovalne službe, ki se je začela 1. januarja 1841."
+          }
+        },
+        {
+          "title": "Almanacco nautico per l’anno 1841(-1846), volume 3",
+          "url": "https://books.google.it/books?id=QkFSAAAAcAAJ&pg=PA130&hl=it",
+          "by": "Vincenzo Gallo · G. B. Merlo",
+          "date": "1842",
+          "detail": {
+            "it": "La scheda bibliografica attribuisce a Gallo la pubblicazione e data il volume 3 al 1842; l’indice include le tavole di marea per Trieste alle pp. 130 e 185.",
+            "en": "The bibliographic record credits Gallo as publisher and dates volume 3 to 1842; the contents list the Trieste tide tables on pages 130 and 185.",
+            "sl": "Bibliografski zapis Galla navaja kot izdajatelja in tretji zvezek datira v leto 1842; kazalo tabele plimovanja za Trst navaja na straneh 130 in 185."
+          }
+        },
+        {
+          "title": "Almanacco nautico per l’anno 1841(-1846), volume 3 · p. 185",
+          "url": "https://books.google.it/books?id=QkFSAAAAcAAJ&pg=PA185&hl=it",
+          "by": "Vincenzo Gallo · G. B. Merlo",
+          "date": "1842",
+          "detail": {
+            "it": "L’indice del volume registra a p. 185 la tavola «Più grandi maree nella rada di Trieste».",
+            "en": "The volume’s contents list “Highest tides in the roadstead of Trieste” on page 185.",
+            "sl": "Kazalo zvezka na strani 185 navaja tabelo »Più grandi maree nella rada di Trieste«."
+          }
+        },
+        {
+          "title": "L’Osservatore Triestino, n. 496",
+          "url": "https://essd.copernicus.org/articles/15/1749/2023/#bib1.bib21",
+          "by": "Vincenzo Gallo",
+          "date": "1840-08-06",
+          "detail": {
+            "it": "La bibliografia di Raicich cita l’articolo coevo come fonte di Gallo (6 agosto 1840, n. 496), ma non è stato individuato un collegamento verificabile alla scansione del giornale. L’URL porta alla bibliografia moderna, non al fascicolo originale.",
+            "en": "Raicich’s bibliography cites this contemporary item by Gallo (6 August 1840, no. 496), but a verifiable scan of the newspaper issue was not located. The URL leads to the modern reference, not to the original issue.",
+            "sl": "Raicicheva bibliografija navaja ta Gallov sočasni članek (6. avgust 1840, št. 496), vendar ni bila najdena preverljiva povezava do posnetka časopisa. URL vodi do sodobne bibliografije, ne do izvirne številke."
+          }
+        },
+        {
+          "title": "Trieste. Osservazioni meteorologiche fatte nell’I.R. Accademia di Nautica dal prof. Sig. V. Gallo",
+          "url": "https://download.digitale-sammlungen.de/BOOKS/download.pl?id=bsb10133287",
+          "by": "Vincenzo Gallo · Annalen für Meteorologie, Erdmagnetismus und verwandte Gegenstände, Jahrgang 1844, Band XI",
+          "date": "1844",
+          "detail": {
+            "it": "Vincenzo Gallo, relazione delle osservazioni del 1844, vol. XI, pp. 48–49. La Bayerische Staatsbibliothek conserva il volume digitalizzato. La data delle due giornate di cui sono state recuperate le letture proviene da Fabio Raicich, sezione 2.1.",
+            "en": "Vincenzo Gallo’s report for 1844, vol. XI, pp. 48–49. The Bavarian State Library holds the digitised volume. Fabio Raicich identifies the two days for which readings have been recovered in section 2.1 of his study.",
+            "sl": "Poročilo Vincenza Galla za leto 1844, zv. XI, str. 48–49. Digitalizirani zvezek hrani Bavarska državna knjižnica. Datuma, za katera so raziskovalci našli odčitke, navaja Fabio Raicich v razdelku 2.1."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://essd.copernicus.org/articles/15/1749/2023/",
+          "https://www.ogs.it/it/storia/losservatorio-1840-1918",
+          "https://essd.copernicus.org/articles/15/1749/2023/#bib1.bib21"
+        ],
+        [
+          "https://books.google.it/books?id=QkFSAAAAcAAJ&pg=PA130&hl=it",
+          "https://books.google.it/books?id=QkFSAAAAcAAJ&pg=PA185&hl=it"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "Una traccia delle osservazioni del 1844",
+          "en": "A trace of the 1844 observations",
+          "sl": "Sled opazovanj iz leta 1844"
+        },
+        "body": {
+          "it": "La bibliografia di Raicich identifica un contributo di Vincenzo Gallo intitolato «Trieste. Osservazioni meteorologiche fatte nell’I.R. Accademia di Nautica…», pubblicato nel volume XI del 1844 alle pp. 48–49. La ricerca moderna riferisce che sono state recuperate soltanto le osservazioni del 21–22 marzo. Il dato riguarda ciò che è oggi reperibile e non prova che Gallo osservò solo in quei due giorni.",
+          "en": "Raicich’s bibliography identifies a contribution by Vincenzo Gallo titled “Trieste. Osservazioni meteorologiche fatte nell’I.R. Accademia di Nautica…,” published in volume XI (1844), pages 48–49. The modern study reports that only observations for 21–22 March were recovered. This describes what can now be found; it does not prove that Gallo observed only on those two days.",
+          "sl": "Raicicheva bibliografija navaja prispevek Vincenza Galla z naslovom »Trieste. Osservazioni meteorologiche fatte nell’I.R. Accademia di Nautica …«, objavljen v enajstem zvezku leta 1844 na straneh 48–49. Sodobna študija navaja, da so se ohranila le opazovanja z dne 21. in 22. marca. To opisuje danes dosegljivo gradivo; ne dokazuje, da je Gallo opazoval samo ta dva dneva."
+        },
+        "sourceUrl": "https://download.digitale-sammlungen.de/BOOKS/download.pl?id=bsb10133287"
+      },
+      "shareStudyImage": true
+    }
+  ],
+  "publishedOn": "2026-12-02",
+  "image": {
+    "src": "assets/mareografo-sartorio-1859.webp",
+    "width": 1982,
+    "height": 1573,
+    "alt": {
+      "it": "Due vedute del meccanismo e una sezione del molo. Nel pozzo un galleggiante segue il livello dell’acqua. Sul lato del mare sono segnati i livelli medi di alta e bassa marea.",
+      "en": "Two views of the mechanism and a cross-section through the pier. A float follows the water level in a well. The mean high- and low-water levels are marked on the seaward side.",
+      "sl": "Dva pogleda na mehanizem in prerez pomola. Plovec v jašku sledi morski gladini. Na morski strani sta označeni srednji višini plime in oseke."
+    },
+    "url": "https://essd.copernicus.org/articles/15/1749/2023/#Ch1.F2",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": {
+      "it": "Il mareografo a galleggiante del Molo Sartorio",
+      "en": "The float tide gauge at Molo Sartorio",
+      "sl": "Mareograf s plovcem na pomolu Sartorio"
+    },
+    "creator": "Fabio Raicich",
+    "credit": {
+      "it": "Fabio Raicich, 2023, fig. 2, da disegni di von Chiolich-Löwensberg pubblicati nel 1865 e nel 1866. Riproduzione adattata al formato della pagina.",
+      "en": "Fabio Raicich, 2023, fig. 2, adapted from drawings by von Chiolich-Löwensberg published in 1865 and 1866. Resized for display.",
+      "sl": "Fabio Raicich, 2023, sl. 2, po risbah von Chiolich-Löwensberga, objavljenih v letih 1865 in 1866. Velikost je prilagojena prikazu."
+    },
+    "preview": {
+      "src": "assets/mareografo-sartorio-480.webp",
+      "width": 480
+    },
+    "thumb": "assets/mareografo-sartorio-480.webp",
+    "shareSrc": "assets/mareografo-sartorio-social.jpg",
+    "shareAlt": {
+      "it": "Due vedute del meccanismo e una sezione del molo. Nel pozzo un galleggiante segue il livello dell’acqua. Sul lato del mare sono segnati i livelli medi di alta e bassa marea.",
+      "en": "Two views of the mechanism and a cross-section through the pier. A float follows the water level in a well. The mean high- and low-water levels are marked on the seaward side.",
+      "sl": "Dva pogleda na mehanizem in prerez pomola. Plovec v jašku sledi morski gladini. Na morski strani sta označeni srednji višini plime in oseke."
+    }
+  }
+}

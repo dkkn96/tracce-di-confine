@@ -354,5 +354,31 @@
         "sl": "Cerkev v vasi Campagnuzza"
       }
     }
+  ],
+  "gMoxsMVb9AQ": [
+    {
+      "seconds": 2681,
+      "title": {
+        "it": "Lo zio Franco e la casa oltre il confine",
+        "en": "Uncle Franco and the family home across the border",
+        "sl": "Stric Franco in družinski dom onkraj meje"
+      }
+    },
+    {
+      "seconds": 2850,
+      "title": {
+        "it": "La casa e la scuola di famiglia",
+        "en": "The family home and school",
+        "sl": "Družinski dom in šola"
+      }
+    },
+    {
+      "seconds": 3257,
+      "title": {
+        "it": "Una fotografia di Orsera riunisce due famiglie",
+        "en": "A photograph from Orsera reunites two families",
+        "sl": "Fotografija iz Vrsarja ponovno združi dve družini"
+      }
+    }
   ]
 }

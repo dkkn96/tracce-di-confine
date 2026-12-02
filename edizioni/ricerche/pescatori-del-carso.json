@@ -1,0 +1,354 @@
+{
+  "id": "pescatori-del-carso",
+  "title": {
+    "it": "Pescatori e famiglie del Carso triestino",
+    "en": "Fishers and families of the Trieste Karst",
+    "sl": "Ribiči in družine tržaškega Krasa"
+  },
+  "intro": {
+    "it": "Nel 1803 e nel 1804 cinque abitanti di Santa Croce furono contestati per aver pescato tonni in acque rivendicate da proprietari di Trieste. Un secolo dopo, un conto registra perfino quanto una vedova pagò per ripulire i fondali. Seguendo i soldi, le reti e la strada verso il mercato si incontrano persone che i registri nominano con precisione e altre di cui è rimasto solo il mestiere.",
+    "en": "In 1803 and 1804, five residents of Santa Croce / Križ were challenged for catching tuna in waters claimed by proprietors from Trieste / Trst. A century later, an account records what a widow paid to clear the seabed. The nets, the payments and the journey to market reveal some workers by name and others through their work alone.",
+    "sl": "V letih 1803 in 1804 so tržaški lastniki oporekali petim Križanom, ker so lovili tune v vodah, do katerih so si lastili pravico. Stoletje pozneje iz obračuna izvemo celo, koliko je vdova plačala za čiščenje morskega dna. Mreže, plačila in pot do trga razkrivajo imena nekaterih delavcev, o drugih pa pričajo le opisi njihovega dela."
+  },
+  "chapters": [
+    {
+      "id": "diritti-e-luoghi-di-pesca",
+      "years": "1803–1838",
+      "placeId": "santa-croce-trieste",
+      "title": {
+        "it": "Diritti di pesca, luoghi e persone",
+        "en": "Fishing rights, places and people",
+        "sl": "Ribolovne pravice, kraji in ljudje"
+      },
+      "paragraphs": [
+        {
+          "it": "I registri della magistratura di Trieste del 1803–1804, come li riassume Bruno Volpi Lisjak, documentano cinque abitanti di Santa Croce che iniziarono in proprio la pesca del tonno in zone rivendicate da titolari cittadini. Erano membri della difesa territoriale e proprietari di terreni costieri. Dopo una richiesta di divieto, le autorità politiche decisero che potevano continuare.",
+          "en": "Trieste municipal records from 1803–1804, as summarised by Bruno Volpi Lisjak, document five residents of Križ who began tuna fishing on their own in grounds claimed by city rights-holders. They were members of the territorial defence and owned coastal land. After a ban was requested, the political authorities ruled that they could continue.",
+          "sl": "Tržaški upravni zapisi iz let 1803–1804, kot jih povzema Bruno Volpi Lisjak, omenjajo pet Križanov, ki so začeli samostojno loviti tune na območjih, do katerih so si pravice lastili mestni upravičenci. Bili so člani teritorialne obrambe in lastniki obalnih zemljišč. Po zahtevi za prepoved so politične oblasti odločile, da lahko nadaljujejo."
+        },
+        {
+          "it": "Lo studio descrive una mappa completata nel 1838 e conservata nell’Archivio diplomatico della Biblioteca civica di Trieste: segnava i luoghi di pesca sulla costa di Santa Croce da Vir a Draga presso Grignano, con nomi locali e titolari. La carta originale è descritta come un foglio ad acquerello; qui non ne riproduciamo l’immagine.",
+          "en": "The study describes a map completed in 1838 and held by the Diplomatic Archive of Trieste’s Civic Library. It marked fishing grounds along the Križ shore from Vir to Draga near Grljan, with local place-names and rights-holders. The original is described as a watercolour sheet; its image is not reproduced here.",
+          "sl": "Študija opisuje zemljevid, izdelan leta 1838 in hranjen v Diplomatskem arhivu tržaške Mestne knjižnice. Na njem so bila označena ribolovna območja ob kriški obali od Vira do Drage pri Grljanu, krajevna imena in upravičenci. Izvirnik je opisan kot akvarelni list; njegove podobe tu ne reproduciramo."
+        },
+        {
+          "it": "Una cronaca parrocchiale di Aurisina, trascritta dallo studio in bohoričica, colloca al 19° giorno di Kimovec 1836 una pesca a Ravne: 240 zentov di tonno, un compenso riportato di 180 goldinar per uomo e l’invio del pescato a Venezia. La cronaca dice che gli uomini erano di Santa Croce, tranne Martin Pertot di Aurisina, detto Ferlan. L’unità zent non viene convertita.",
+          "en": "A Nabrežina parish chronicle, transcribed in Bohoričica in the study, dates a catch at Ravne to the nineteenth day of Kimovec 1836: 240 zent of tuna, a reported payment of 180 goldinar per man, and a shipment to Venice. It says the men were from Križ except for Martin Pertot of Nabrežina, known as Ferlan. The unit zent is not converted.",
+          "sl": "Nabrežinska župnijska kronika, ki jo študija prepisuje v bohoričici, postavlja ulov pri Ravnah na 19. dan Kimovca 1836: 240 zentov tun, navedeno plačilo 180 goldinarjev na moža in pošiljko ulova v Benetke. Zapis pravi, da so bili možje iz Križa, razen Martina Pertota iz Nabrežine, imenovanega Ferlan. Enote zent ne pretvarjamo."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.dlib.si/details/URN:NBN:SI:doc-SWJHXG7F"
+        ],
+        [
+          "https://www.dlib.si/details/URN:NBN:SI:doc-SWJHXG7F"
+        ],
+        [
+          "https://www.dlib.si/details/URN:NBN:SI:doc-SWJHXG7F"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Slovensko ribištvo v Tržaškem zalivu – lov na tone",
+          "url": "https://www.dlib.si/details/URN:NBN:SI:doc-SWJHXG7F",
+          "by": "Bruno Volpi Lisjak · Annales 8 (14)",
+          "date": "1998",
+          "detail": {
+            "it": "Articolo scientifico in sloveno, pp. 35–48, basato su ricerche archivistiche e testimonianze. Per il 1803–04 riassume atti della magistratura di Trieste; descrive la mappa del 1838 del fondo diplomatico della Biblioteca civica; trascrive una cronaca della parrocchia di Nabrežina. I documenti originali non sono riprodotti in questo dossier.",
+            "en": "Slovenian-language research article, pp. 35–48, based on archival work and testimony. It summarises Trieste municipal records from 1803–04, describes the 1838 map in the Civic Library’s diplomatic archive, and transcribes a Nabrežina parish chronicle. The original records are not reproduced in this dossier.",
+            "sl": "Znanstveni članek v slovenščini, str. 35–48, ki temelji na arhivskem raziskovanju in pričevanjih. Povzema tržaške upravne zapise iz let 1803–04, opisuje zemljevid iz leta 1838 v diplomatskem arhivu Mestne knjižnice ter prepisuje nabrežinsko župnijsko kroniko. Izvirni dokumenti v tem dosjeju niso reproducirani."
+          }
+        }
+      ],
+      "people": [],
+      "extraRoutes": [
+        {
+          "href": "studi/censimento-1910/index.html#santa-croce",
+          "title": {
+            "it": "Le case e gli abitanti di Santa Croce nel censimento del 1910",
+            "en": "Homes and residents of Santa Croce / Križ in the 1910 census",
+            "sl": "Hiše in prebivalci Križa v popisu iz leta 1910"
+          }
+        }
+      ]
+    },
+    {
+      "id": "reti-e-lavoro-stagionale",
+      "years": "1904–1933",
+      "placeId": "santa-croce-trieste",
+      "title": {
+        "it": "Reti, paghe e lavoro stagionale",
+        "en": "Nets, pay and seasonal work",
+        "sl": "Mreže, plačilo in sezonsko delo"
+      },
+      "paragraphs": [
+        {
+          "it": "Prima della stagione, la preparazione delle kalade richiedeva di liberare il fondale almeno fino a otto metri, perché gli ostacoli potevano impigliare o strappare le reti. Lo studio cita una protesta del 22 agosto 1904: quattro proprietari, Franc, Jakob, Matej e la vedova Josipina Košuta, dichiaravano di aver pagato 24 corone ciascuno ai pescatori per la pulizia. Un decreto del 28 luglio aveva assegnato un aiuto di 57 corone a ciascuna tonera; i responsabili nominati per Ravne, Brojnica, Rendela e Sovnik erano Ivan Verginella, Lovre Verginella, Jernej Švab e Ivan Širk.",
+          "en": "Before the season, preparing the kalade meant clearing the seabed to a depth of at least eight metres, since obstacles could snag or tear the nets. The study cites a complaint dated 22 August 1904: four owners—Franc, Jakob, Matej and the widow Josipina Košuta—said they had each paid the fishers 24 crowns for the clearing. A decree of 28 July had granted 57 crowns to each tonera; the named leaders for Ravne, Brojnica, Rendela and Sovnik were Ivan Verginella, Lovre Verginella, Jernej Švab and Ivan Širk.",
+          "sl": "Pred sezono je priprava kalad zahtevala čiščenje morskega dna do globine najmanj osmih metrov, saj bi ovire lahko zataknile ali raztrgale mreže. Študija navaja pritožbo z dne 22. avgusta 1904: štirje lastniki Franc, Jakob, Matej in vdova Josipina Košuta so zapisali, da so ribičem za čiščenje plačali po 24 kron. Z dekretom 28. julija je bilo vsaki toneri dodeljenih 57 kron; kot vodje skupin za Ravne, Brojnico, Rendelo in Sovnik so navedeni Ivan Verginella, Lovre Verginella, Jernej Švab in Ivan Širk."
+        },
+        {
+          "it": "Una lettera della Capitaneria di porto del 1933, citata dallo studio dall’archivio AST, CP 316, elencava due reti ordinarie e otto unità per la pesca del tonno chiamate trate. Per ciascuna tratta indicava undici pescatori. Il conteggio documenta squadre e attrezzi registrati; non equivale a un censimento di tutti gli abitanti che pescavano.",
+          "en": "A 1933 letter from the Port Captaincy, cited in the study as AST, CP 316, listed two ordinary nets and eight tuna-fishing units called trate. It recorded eleven fishers for each tratta. The count documents registered crews and gear; it is not a census of everyone in the village who fished.",
+          "sl": "Dopis Luške kapitanije iz leta 1933, ki ga študija navaja z arhivsko oznako AST, CP 316, je našteval dve običajni mreži in osem enot za lov na tune, imenovanih trate. Za vsako trato je bilo navedenih enajst ribičev. Število prikazuje registrirane skupine in opremo, ne vseh vaščanov, ki so se ukvarjali z ribolovom."
+        },
+        {
+          "it": "Nella ricostruzione dell’autore, il ricavato della vendita del tonno veniva diviso in due metà: una alla rete e alla barca, quindi al proprietario; l’altra ai nove tratniki della squadra. Le fonti citate descrivono mansioni, quote e paghe, ma non stabiliscono un orario giornaliero per ciascuna famiglia: qui il lavoro stagionale resta distinto da un turno documentato.",
+          "en": "In the author’s reconstruction, income from tuna sales was split in two: one half went to the net and boat, and therefore to their owner; the other half was shared by the crew’s nine tratniki. The cited records describe roles, shares and payments, but do not establish daily hours for each family. Seasonal work is therefore distinct from a documented shift schedule.",
+          "sl": "Po avtorjevi rekonstrukciji so izkupiček od prodaje tun delili na dva dela: polovica je pripadla mreži in barki oziroma njunemu lastniku, druga polovica pa devetim tratnikom v skupini. Navedeni viri opisujejo vloge, deleže in plačila, ne določajo pa dnevnega urnika posamezne družine. Sezonsko delo zato ni enako dokumentirani izmeni."
+        },
+        {
+          "it": "Le due versioni linguistiche della pagina storica del museo non danno la stessa datazione dei porti: la versione slovena colloca la loro costruzione alla fine del XIX secolo, quella italiana parla della maggior parte dei porti attuali costruiti nel corso del Novecento. La stessa pagina attribuisce ai porti la crescita della flotta e il passaggio di alcuni contadini alla pesca. Volpi Lisjak riporta 240 tonnellate di stazza della flotta maggiore registrate nel 1911 a Santa Croce, Kontovel e Barcola: è un dato sul naviglio, non una data di costruzione dei porti.",
+          "en": "The museum’s two language versions date the harbours differently: the Slovene page places their construction at the end of the nineteenth century, while the Italian page says most of today’s harbours were built during the twentieth. Both link the harbours to fleet growth and some farmers becoming fishers. Volpi Lisjak reports 240 registered tons of larger vessels at Križ, Kontovel and Barcola in 1911. That is a fleet figure, not a date for harbour construction.",
+          "sl": "Jezikovni različici muzejske zgodovinske strani pristanišča datirata različno: slovenska navaja gradnjo ob koncu 19. stoletja, italijanska pa pravi, da je bila večina današnjih pristanišč zgrajena v 20. stoletju. Obe gradnjo povezujeta z rastjo flote in prehodom nekaterih kmetov v ribištvo. Volpi Lisjak navaja, da je bilo leta 1911 v Križu, Kontovelu in Barkovljah registriranih 240 ton večjih plovil. To je podatek o ladjevju, ne o datumu gradnje pristanišč."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.dlib.si/details/URN:NBN:SI:doc-SWJHXG7F"
+        ],
+        [
+          "https://www.dlib.si/details/URN:NBN:SI:doc-SWJHXG7F"
+        ],
+        [
+          "https://www.dlib.si/details/URN:NBN:SI:doc-SWJHXG7F"
+        ],
+        [
+          "https://www.ribiski-muzej.it/storia-della-pesca-slovena/",
+          "https://www.ribiski-muzej.it/storia-della-pesca-slovena/?lang=it",
+          "https://www.dlib.si/details/URN:NBN:SI:doc-SWJHXG7F"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Slovensko ribištvo v Tržaškem zalivu – lov na tone",
+          "url": "https://www.dlib.si/details/URN:NBN:SI:doc-SWJHXG7F",
+          "by": "Bruno Volpi Lisjak · Annales 8 (14)",
+          "date": "1998",
+          "detail": {
+            "it": "Articolo scientifico in sloveno, pp. 35–48, basato su ricerche archivistiche e testimonianze. Le sezioni sul 1904, sul registro del 1933 e sulla divisione del ricavato rinviano a documenti della Capitaneria di porto conservati nell’Archivio di Stato di Trieste.",
+            "en": "Slovenian-language research article, pp. 35–48, based on archival work and testimony. Its sections on 1904, the 1933 register and the division of proceeds cite Port Captaincy records held at the State Archives of Trieste.",
+            "sl": "Znanstveni članek v slovenščini, str. 35–48, ki temelji na arhivskem raziskovanju in pričevanjih. Poglavja o letu 1904, seznamu iz leta 1933 in delitvi izkupička se sklicujejo na dokumente Luške kapitanije v Državnem arhivu v Trstu."
+          }
+        },
+        {
+          "title": "Zgodovina slovenskega ribištva",
+          "url": "https://www.ribiski-muzej.it/storia-della-pesca-slovena/",
+          "by": "Ribiški muzej tržaškega primorja",
+          "detail": {
+            "it": "Versione in sloveno. Colloca la costruzione dei porti alla fine del XIX secolo e collega il loro sviluppo alla crescita della pesca.",
+            "en": "Slovene-language version. It places harbour construction at the end of the nineteenth century and links it to the growth of fishing.",
+            "sl": "Slovenska različica. Gradnjo pristanišč postavlja na konec 19. stoletja in jo povezuje z razvojem ribištva."
+          }
+        },
+        {
+          "title": "Storia della pesca slovena",
+          "url": "https://www.ribiski-muzej.it/storia-della-pesca-slovena/?lang=it",
+          "by": "Museo della pesca del Litorale triestino",
+          "detail": {
+            "it": "Versione in italiano. Dice che la maggior parte dei porti attuali fu costruita nel corso del Novecento; la diversa formulazione è segnalata senza scegliere una data non documentata nella pagina.",
+            "en": "Italian-language version. It says most of today’s harbours were built during the twentieth century. The difference in wording is reported without choosing a date unsupported by the page.",
+            "sl": "Italijanska različica. Navaja, da je bila večina današnjih pristanišč zgrajena v 20. stoletju. Različico zabeležimo, ne da bi izbrali datum, ki na strani ni podprt z navedbo vira."
+          }
+        }
+      ],
+      "people": []
+    },
+    {
+      "id": "dalla-costa-al-mercato",
+      "years": "1900–2026",
+      "placeId": "trieste",
+      "title": {
+        "it": "Dalla costa al mercato: il lavoro delle donne",
+        "en": "From shore to market: women’s work",
+        "sl": "Od obale do tržnice: delo žensk"
+      },
+      "paragraphs": [
+        {
+          "it": "La pagina del Museo della pesca descrive le peskadorke, venditrici di pesce delle famiglie di pescatori, che portavano il prodotto nei villaggi del Carso in ceste sulla testa. Dice anche che il pesce più pregiato veniva venduto e che in famiglia restavano l’invenduto e le specie più comuni. È una sintesi divulgativa dell’istituzione, non un registro di vendite o un diario domestico.",
+          "en": "The Fishing Museum describes the peškadorke, fish vendors from fishing families who carried fish to Karst villages in baskets on their heads. It also says the most valuable fish was sold, leaving unsold fish and common species for the household. This is the museum’s public summary, not a sales register or a household diary.",
+          "sl": "Ribiški muzej opisuje peškadorke, prodajalke rib iz ribiških družin, ki so ribe v košarah na glavi nosile v kraške vasi. Navaja tudi, da so najvrednejše ribe prodali, družini pa so ostale neprodane in običajnejše vrste. To je muzejski poljudni povzetek, ne prodajni register ali gospodinjski dnevnik."
+        },
+        {
+          "it": "In un articolo del 1° marzo 2026 il giornalista Jakob Murovec riporta il ricordo di Franko Košuta: da bambino vedeva le donne arrivare a Santa Croce e offrire pesce fresco; secondo la testimonianza, percorrevano a piedi fino a nove chilometri verso Trieste e il Carso per vendere o barattare il pescato. L’articolo non data l’infanzia del testimone: il racconto documenta una memoria, non un anno preciso.",
+          "en": "In an article dated 1 March 2026, journalist Jakob Murovec records Franko Košuta’s memory: as a child, he saw women arrive in Križ selling fresh fish; according to his account, they walked up to nine kilometres towards Trieste and the Karst to sell or barter their catch. The article does not date his childhood, so this is a memory rather than a precisely dated event.",
+          "sl": "Novinar Jakob Murovec je v članku z dne 1. marca 2026 zapisal spomin Franka Košute: kot otrok je videl, da so ženske prihajale v Križ in ponujale sveže ribe; po njegovih besedah so pešačile do devet kilometrov proti Trstu in Krasu, da bi ulov prodale ali zamenjale. Članek ne določa leta njegovega otroštva, zato gre za spomin, ne natančno datiran dogodek."
+        },
+        {
+          "it": "Un programma bilingue sloveno-italiano del Ministero sloveno della Cultura, pubblicato nel 2022, presenta un’attività del museo con gli alunni: raccogliere parole dialettali della pesca. La scheda dice che circa un secolo prima la pesca era il principale sostentamento di Santa Croce, gli uomini pescavano e le donne vendevano nei paesi vicini e a Trieste. È una descrizione educativa contemporanea, non una statistica storica.",
+          "en": "A Slovene–Italian bilingual programme published by Slovenia’s Ministry of Culture in 2022 describes a museum activity in which pupils collect dialect words about fishing. It says that about a century earlier fishing was Križ’s main livelihood, with men fishing and women selling in nearby villages and Trieste. This is a contemporary educational summary, not a historical statistic.",
+          "sl": "Dvojezični slovensko-italijanski program slovenskega ministrstva za kulturo iz leta 2022 predstavlja muzejsko dejavnost, pri kateri učenci zbirajo narečne izraze o ribištvu. Navaja, da je bilo pred približno stoletjem ribištvo glavni vir preživljanja v Križu, moški so lovili ribe, ženske pa so jih prodajale v bližnjih vaseh in Trstu. Gre za sodoben izobraževalni opis, ne zgodovinsko statistiko."
+        },
+        {
+          "it": "Due interviste di Erica Mezzoli permettono di ascoltare la testimonianza dei protagonisti del museo. Il 18 settembre 2021 intervistò Bruno Volpi Lisjak. Un mese dopo, il 18 ottobre, incontrò a Santa Croce il direttore Franco Cossutta. Nell’estratto qui sotto Cossutta parla delle peškadorke, le donne che portavano il pesce a vendere.",
+          "en": "Erica Mezzoli interviewed Bruno Volpi Lisjak on 18 September 2021. A month later, on 18 October, she spoke to the museum director Franco Cossutta in Santa Croce / Križ. In the excerpt below Cossutta talks about the peškadorke, the women who took fish to market.",
+          "sl": "Erica Mezzoli se je 18. septembra 2021 pogovarjala z Brunom Volpijem Lisjakom. Čez mesec dni, 18. oktobra, je v Križu posnela pogovor z direktorjem muzeja Francom Cossutto. V spodnjem odlomku Cossutta pripoveduje o peškadorkah, ženskah, ki so hodile prodajat ribe."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.ribiski-muzej.it/dove-mangiare/?lang=it"
+        ],
+        [
+          "https://n1info.si/poglobljeno/o-morje-okno-v-svet-odprta-pot-in-njiva-ki-ima-vedno-kaj-za-jest/"
+        ],
+        [
+          "https://www.gov.si/assets/ministrstva/MK/Novice/2022/Dediscina/dekd_in_tkd_2022_program_dogodkov_in_dejavnosti.pdf#page=78"
+        ],
+        [
+          "https://www.ribiski-muzej.it/storia-della-pesca-slovena/storia-della-pesca-slovena-video/?lang=it",
+          "https://www.youtube.com/watch?v=ZKdBo6Uo_yw",
+          "https://www.youtube.com/watch?v=2KBJl1s3Ht0"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Dove mangiare",
+          "url": "https://www.ribiski-muzej.it/dove-mangiare/?lang=it",
+          "by": "Museo della pesca del Litorale triestino",
+          "detail": {
+            "it": "Pagina ufficiale che descrive la vendita del pesce da parte delle peskadorke e la cucina delle famiglie di Santa Croce. Il sito indica che tutti i diritti sono riservati; non si riutilizzano le immagini.",
+            "en": "Official page describing fish sales by peškadorke and meals in Santa Croce fishing households. The site states that all rights are reserved; its images are not reused.",
+            "sl": "Uradna stran opisuje prodajo rib peškadork in prehrano ribiških družin v Santa Croce. Na strani so navedene pridržane vse pravice; podob ne prevzemamo."
+          }
+        },
+        {
+          "title": "Tisti, ki živijo morje",
+          "url": "https://n1info.si/poglobljeno/o-morje-okno-v-svet-odprta-pot-in-njiva-ki-ima-vedno-kaj-za-jest/",
+          "by": "Jakob Murovec · N1",
+          "date": "2026-03-01",
+          "detail": {
+            "it": "Articolo-intervista in sloveno; il passo sulle peskadorke attribuisce la memoria a Franko Košuta, responsabile del museo, e descrive la vendita a piedi verso Trieste e il Carso.",
+            "en": "Slovenian-language interview feature. Its passage on peškadorke attributes the memory to Franko Košuta, who cares for the museum, and describes walking to sell fish in Trieste and the Karst.",
+            "sl": "Intervjujski članek v slovenščini. Spomin o peškadorkah pripisuje Franku Košuti, ki skrbi za muzej, in opisuje pešačenje s prodajo rib v Trstu in na Krasu."
+          }
+        },
+        {
+          "title": "Programma delle attività per la Giornata europea del patrimonio e la Settimana dei beni culturali 2022",
+          "url": "https://www.gov.si/assets/ministrstva/MK/Novice/2022/Dediscina/dekd_in_tkd_2022_program_dogodkov_in_dejavnosti.pdf#page=78",
+          "by": "Ministero della Cultura della Repubblica di Slovenia",
+          "date": "2022",
+          "detail": {
+            "it": "Scheda bilingue sloveno-italiano per un’attività scolastica legata al Museo della pesca di Križ/Santa Croce e alla raccolta di termini dialettali.",
+            "en": "Slovene–Italian bilingual entry for a school activity linked to the Križ/Santa Croce Fishing Museum and the collection of dialect terms.",
+            "sl": "Dvojezični slovensko-italijanski opis šolske dejavnosti, povezane z Ribiškim muzejem v Križu/Santa Croce in zbiranjem narečnih izrazov."
+          }
+        },
+        {
+          "title": "Museo della pesca del Litorale triestino · Video",
+          "url": "https://www.ribiski-muzej.it/storia-della-pesca-slovena/storia-della-pesca-slovena-video/?lang=it",
+          "by": "Museo della pesca del Litorale triestino · Erica Mezzoli",
+          "date": "2021",
+          "detail": {
+            "it": "Indice ufficiale che attribuisce le interviste a Bruno Volpi Lisjak (Križ, 18 settembre 2021) e Franco Cossutta (Santa Croce, 18 ottobre 2021); indica i temi, ma non offre una trascrizione testuale.",
+            "en": "Official index attributing interviews to Bruno Volpi Lisjak (Križ, 18 September 2021) and Franco Cossutta (Santa Croce, 18 October 2021). It lists topics but provides no text transcript.",
+            "sl": "Uradni indeks pripisuje intervjuje Brunu Volpiju Lisjaku (Križ, 18. september 2021) in Francu Cossutti (Santa Croce, 18. oktober 2021). Navaja teme, ne ponuja pa prepisa."
+          }
+        },
+        {
+          "title": "Franco Cossutta | 02 | Peskadorke",
+          "url": "https://www.youtube.com/watch?v=ZKdBo6Uo_yw",
+          "by": "Franco Cossutta, Erica Mezzoli · WeCanIt",
+          "date": "2021-10-18",
+          "detail": {
+            "it": "Registrazione audiovisiva incorporata nell’indice del museo; intervista a Santa Croce sulle peskadorke. Non sono stati riutilizzati video, immagini o estratti.",
+            "en": "Audiovisual recording embedded in the museum index; interview recorded in Santa Croce about peškadorke. No video, image or excerpt is reused.",
+            "sl": "Avdiovizualni posnetek, vdelan v muzejski indeks; intervju o peškadorkah, posnet v Santa Croce. Videoposnetka, podob ali izsekov ne prevzemamo."
+          }
+        },
+        {
+          "title": "Franco Cossutta | Intervista integrale",
+          "url": "https://www.youtube.com/watch?v=2KBJl1s3Ht0",
+          "by": "Erica Mezzoli · WeCanIt",
+          "date": "2021-10-18",
+          "detail": {
+            "it": "Registrazione completa indicizzata e incorporata dal Museo della pesca del Litorale triestino.",
+            "en": "Full recording catalogued and embedded by the fishing museum in Santa Croce / Križ.",
+            "sl": "Celotni posnetek je objavljen v zbirki videoposnetkov Ribiškega muzeja tržaškega primorja."
+          }
+        }
+      ],
+      "people": [],
+      "interview": {
+        "youtubeId": "ZKdBo6Uo_yw",
+        "title": {
+          "it": "Franco Cossutta ricorda le peškadorke",
+          "en": "Franco Cossutta recalls the peškadorke",
+          "sl": "Franco Cossutta o peškadorkah"
+        },
+        "credit": {
+          "it": "Estratto dalla conversazione con Erica Mezzoli. Santa Croce, 18 ottobre 2021. Progetto WeCanIt.",
+          "en": "An excerpt from Erica Mezzoli’s interview. Santa Croce / Križ, 18 October 2021. WeCanIt project.",
+          "sl": "Odlomek iz pogovora z Erico Mezzoli. Križ, 18. oktober 2021. Projekt WeCanIt."
+        }
+      }
+    },
+    {
+      "id": "kosuta-e-cossutta-nei-documenti",
+      "years": "1933–1934",
+      "placeId": "santa-croce-trieste",
+      "title": {
+        "it": "Košuta e Cossutta: leggere due documenti insieme",
+        "en": "Košuta and Cossutta: reading two records together",
+        "sl": "Košuta in Cossutta: skupno branje dveh zapisov"
+      },
+      "paragraphs": [
+        {
+          "it": "Nel registro del 1933 trascritto da Volpi Lisjak, tra i titolari di una trata figura «Cossutta Francesco fu Francesco», insieme a Giuseppe Bisin. Il documento elenca anche Sirk Giovanni e, per un’altra tratta, Matteo e Giuseppina Cossutta. Sono nomi e ruoli registrati in un elenco della Capitaneria, non biografie.",
+          "en": "In the 1933 register transcribed by Volpi Lisjak, one trata is assigned to “Cossutta Francesco fu Francesco” and Giuseppe Bisin. The document also lists Giovanni Sirk and, for another trata, Matteo and Giuseppina Cossutta. These are names and roles in a Port Captaincy list, not biographies.",
+          "sl": "V seznamu iz leta 1933, ki ga prepisuje Volpi Lisjak, sta kot upravičenca do trate navedena »Cossutta Francesco fu Francesco« in Giuseppe Bisin. Dokument omenja tudi Giovannija Sirka ter pri drugi trati Mattea in Giuseppino Cossutta. Gre za imena in vloge v seznamu Luške kapitanije, ne za biografije."
+        },
+        {
+          "it": "La Gazzetta Ufficiale del 4 giugno 1934 pubblicò un decreto sul cognome di Kosuta Francesco fu Francesco, nato nel 1883 e residente a Santa Croce 41; elencava anche la moglie Maria Pipan e la figlia Antonia. La formula ufficiale dice che il cognome veniva «restituito nella forma italiana di Cossutta». Nello stesso fascicolo compare un diverso Francesco Kosuta di Matteo, residente al n. 214.",
+          "en": "The Gazzetta Ufficiale of 4 June 1934 published a decree concerning the surname of Kosuta Francesco fu Francesco, born in 1883 and living at Santa Croce 41; it also listed his wife, Maria Pipan, and daughter, Antonia. The official wording says the surname was “restored in the Italian form Cossutta”. The same issue lists a different Francesco Kosuta di Matteo at number 214.",
+          "sl": "Gazzetta Ufficiale je 4. junija 1934 objavila dekret o priimku Kosuta Francesca fu Francesco, rojenega leta 1883 in stanujočega na naslovu Santa Croce 41; navedena sta tudi žena Maria Pipan in hči Antonia. Uradna formulacija pravi, da je bil priimek »vrnjen v italijansko obliko Cossutta«. V isti številki je naveden drug Francesco Kosuta di Matteo, stanujoč na številki 214."
+        },
+        {
+          "it": "Il nome e il patronimico del registro del 1933 coincidono con quelli del decreto, perciò l’identificazione è possibile, ma il registro non dà né data di nascita né indirizzo. La Gazzetta, inoltre, mostra più famiglie Kosuta/Cossutta a Santa Croce. Senza un altro documento che colleghi l’uomo al numero civico o alla data di nascita, non fondiamo le due voci in un’unica persona.",
+          "en": "The 1933 list’s given name and patronymic match those in the decree, so the two entries may refer to the same man. But the list gives neither a birth date nor an address, and the Gazzetta shows several Kosuta/Cossutta households in Santa Croce. Without another record linking the fisherman to the address or birth date, we do not merge them into one person.",
+          "sl": "Ime in patronimik v seznamu iz leta 1933 se ujemata s podatkoma v dekretu, zato bi lahko šlo za istega človeka. Toda seznam ne navaja ne rojstnega datuma ne naslova, Gazzetta pa pokaže več družin Kosuta/Cossutta v Santa Croce. Brez dodatnega dokumenta, ki bi ribiča povezal z naslovom ali rojstnim datumom, zapisov ne združujemo v eno osebo."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.dlib.si/details/URN:NBN:SI:doc-SWJHXG7F"
+        ],
+        [
+          "https://www.gazzettaufficiale.it/eli/gu/1934/06/04/130/sg/pdf#page=7"
+        ],
+        [
+          "https://www.dlib.si/details/URN:NBN:SI:doc-SWJHXG7F",
+          "https://www.gazzettaufficiale.it/eli/gu/1934/06/04/130/sg/pdf#page=7"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Slovensko ribištvo v Tržaškem zalivu – lov na tone",
+          "url": "https://www.dlib.si/details/URN:NBN:SI:doc-SWJHXG7F",
+          "by": "Bruno Volpi Lisjak · Annales 8 (14)",
+          "date": "1998",
+          "detail": {
+            "it": "Articolo in sloveno; alle pp. 35–48 cita un elenco della Capitaneria di porto del 1933 (AST, CP 316), con titolari e squadre per la pesca del tonno.",
+            "en": "Slovenian-language article, pp. 35–48, citing a 1933 Port Captaincy list (AST, CP 316) of tuna-fishing holders and crews.",
+            "sl": "Članek v slovenščini, str. 35–48, ki navaja seznam Luške kapitanije iz leta 1933 (AST, CP 316) z upravičenci in skupinami za tunolov."
+          }
+        },
+        {
+          "title": "Gazzetta Ufficiale del Regno d’Italia, n. 130",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/1934/06/04/130/sg/pdf#page=7",
+          "by": "Prefettura della Provincia di Trieste · Gazzetta Ufficiale",
+          "date": "1934-06-04",
+          "detail": {
+            "it": "Gazzetta Ufficiale, p. 2055 (pagina 7 del PDF). Pubblica decreti sui cognomi Kosuta/Cossutta e indica date di nascita, residenze e familiari; nello stesso fascicolo compaiono più nuclei residenti a Santa Croce.",
+            "en": "Official Gazette, printed p. 2055 (PDF page 7). It publishes decrees concerning Kosuta/Cossutta surnames and gives birth dates, addresses and family members; several households in Santa Croce appear in the same issue.",
+            "sl": "Uradni list, tiskana str. 2055 (7. stran PDF-ja). Objavlja dekrete o priimkih Kosuta/Cossutta ter navaja rojstne datume, naslove in družinske člane; v isti številki je več gospodinjstev iz Santa Croce."
+          }
+        }
+      ],
+      "people": []
+    }
+  ],
+  "people": [],
+  "publishedOn": "2026-12-02"
+}

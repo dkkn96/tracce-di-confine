@@ -1,0 +1,639 @@
+{
+  "id": "gorizia-in-volo",
+  "title": {
+    "it": "Gorizia in volo: i fratelli Rusjan e il 1909",
+    "en": "Gorizia takes flight: the Rusjan brothers and 1909",
+    "sl": "Gorica v poletu: brata Rusjan in leto 1909"
+  },
+  "intro": {
+    "it": "Una bottega di famiglia a Gorizia, una notizia di giornale del settembre 1909 e i voli che una biografia slovena colloca a novembre: il percorso separa ciò che dicono i documenti da ciò che le ricostruzioni successive e la memoria hanno aggiunto.",
+    "en": "A family workshop in Gorizia, a newspaper report from September 1909 and flights dated to November by a Slovene biography: this account separates what documents say from later reconstruction and public memory.",
+    "sl": "Družinska delavnica v Gorici, časopisna novica iz septembra 1909 in poleti, ki jih slovenska biografija umešča v november: prispevek ločuje navedbe virov od poznejših rekonstrukcij in javnega spomina."
+  },
+  "chapters": [
+    {
+      "id": "delavnica-via-cappella",
+      "years": "1898–1909",
+      "placeId": "gorizia",
+      "title": {
+        "it": "Una bottega, due fratelli",
+        "en": "A workshop and two brothers",
+        "sl": "Delavnica in dva brata"
+      },
+      "paragraphs": [
+        {
+          "it": "La famiglia Rusjan si stabilì a Gorizia nel 1898. Edvard, nato a Trieste nel 1886, imparò il mestiere del bottaio nella bottega del padre Franc, in via Cappella 8. Con il fratello maggiore Jože coltivò l’interesse per il volo: la biografia slovena riferisce che i due costruirono un modello volante già nel 1900.",
+          "en": "The Rusjan family settled in Gorizia in 1898. Born in Trieste in 1886, Edvard learned cooperage in his father Franc’s workshop at 8 Via Cappella. He and his older brother Jože pursued an interest in flight; the Slovene biography says that the two had built a flying model by 1900.",
+          "sl": "Družina Rusjan se je leta 1898 ustalila v Gorici. Edvard, rojen v Trstu leta 1886, se je sodarstva učil v delavnici očeta Franca na naslovu via Cappella 8. S starejšim bratom Jožetom sta se zanimala za letenje; slovenska biografija navaja, da sta že leta 1900 izdelala leteči model."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Rusjan, Edvard",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi528746/",
+          "by": "Slovenska biografija · SAZU / ZRC SAZU",
+          "date": {
+            "it": "1960 e 1987, edizione online 2013",
+            "en": "1960 and 1987, online edition 2013",
+            "sl": "1960 in 1987, spletna izdaja 2013"
+          },
+          "detail": {
+            "it": "Le voci SBL e PSBL ricostruiscono la famiglia, la bottega di via Cappella 8 e l’attività dei due fratelli; la voce PSBL attribuisce a Jože l’iniziativa modellistica iniziale. Edizione digitale che riproduce le biografie del 1960 e 1987.",
+            "en": "The SBL and PSBL entries recount the family, the workshop at 8 Via Cappella and the brothers’ work; the PSBL entry assigns Jože an early role in model making. The digital edition reproduces biographies first published in 1960 and 1987.",
+            "sl": "Gesli SBL in PSBL opisujeta družino, delavnico na Kapeliški ulici 8 in delo bratov; geslo PSBL Jožetu pripisuje začetno pobudo pri izdelavi modelov. Spletna izdaja povzema biografiji iz let 1960 in 1987."
+          }
+        }
+      ],
+      "people": [
+        "edvard-rusjan",
+        "joze-rusjan"
+      ],
+      "paragraphSources": [
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi528746/"
+        ]
+      ]
+    },
+    {
+      "id": "porocilo-septembra",
+      "years": "1909",
+      "placeId": "gorizia",
+      "title": {
+        "it": "Un giornale prima dei voli",
+        "en": "A newspaper before the flights",
+        "sl": "Časopis pred poleti"
+      },
+      "paragraphs": [
+        {
+          "it": "Il 9 settembre 1909 il quotidiano sloveno Narodni Dnevnik presentò Edvard e il fratello Josip/Jože come costruttori di un aeroplano. L’articolo riferisce una costruzione in una fabbrica di Torino, mentre la ricostruzione biografica successiva colloca il lavoro dei fratelli nella bottega paterna a Gorizia. La notizia è coeva, ma da sola non stabilisce dove fu costruito ogni componente.",
+          "en": "On 9 September 1909 the Slovene daily Narodni Dnevnik introduced Edvard and his brother Josip/Jože as builders of an aeroplane. The article places construction in a Turin factory, while the later biographical account locates the brothers’ work in their father’s workshop in Gorizia. This is a contemporary report, but by itself it does not establish where each part was made.",
+          "sl": "Slovenski dnevnik Narodni Dnevnik je 9. septembra 1909 Edvarda in njegovega brata Josipa/Jožeta predstavil kot izdelovalca letala. Članek gradnjo umešča v tovarno v Torinu, poznejša biografska rekonstrukcija pa delo bratov v očetovo delavnico v Gorici. Sočasna novica sama ne določa, kje je bil izdelan vsak posamezen del."
+        },
+        {
+          "it": "Il fascicolo è consultabile su dLib.si come PDF e testo OCR. Nel record la voce «Diritti» non espone una licenza; la guida del portale spiega che alcuni record non riportano ancora i termini d’uso e invita a chiedere alla NUK in caso di dubbio. Qui si collega la fonte ma non si riproduce localmente la pagina del giornale.",
+          "en": "The issue can be consulted on dLib.si as a PDF and OCR text. The record’s “Rights” field shows no licence; the portal’s guidance says that some records still lack terms of use and directs users to NUK when in doubt. This page links to the source but does not reproduce the newspaper page locally.",
+          "sl": "Številko je na dLib.si mogoče pregledati kot PDF in besedilo OCR. Polje »Pravice« v zapisu ne navaja licence; navodila portala pojasnjujejo, da pri nekaterih zapisih pogoji uporabe še niso navedeni, zato se je treba ob dvomu obrniti na NUK. Stran vir povezuje, časopisne strani pa ne razmnožuje lokalno."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Slovenski zrakoplovec",
+          "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-BKP8D8IY/5e0604c0-7e16-41d4-a03b-f355f4d08ff0/PDF#page=4",
+          "by": "Narodni Dnevnik, št. 205, Celje",
+          "date": "1909-09-09",
+          "detail": {
+            "it": "Pagina stampata 4. Articolo coevo precedente ai voli pubblici di novembre; cita Edvard e il fratello Josip/Jože e attribuisce la costruzione a una fabbrica di Torino. La scansione PDF e il testo OCR sono raggiungibili via dLib.si.",
+            "en": "Printed page 4. Contemporary article published before the November flights; names Edvard and his brother Josip/Jože and attributes construction to a Turin factory. The PDF scan and OCR text are available through dLib.si.",
+            "sl": "Tiskana stran 4. Sočasni članek, objavljen pred novembrskimi poleti; omenja Edvarda in brata Josipa/Jožeta ter gradnjo pripisuje tovarni v Torinu. Sken PDF in OCR-besedilo sta dostopna prek dLib.si."
+          }
+        },
+        {
+          "title": "Narodni dnevnik · dLib.si",
+          "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3Adoc-BKP8D8IY",
+          "by": "dLib.si · Narodna in univerzitetna knjižnica",
+          "date": "1909-09-09",
+          "detail": {
+            "it": "Record bibliografico: Narodni dnevnik, anno I, n. 205, 9 settembre 1909; indica PDF e TXT. La scheda consultabile non espone una licenza di riuso per questa scansione.",
+            "en": "Bibliographic record: Narodni dnevnik, year I, no. 205, 9 September 1909; lists PDF and TXT files. The accessible record does not state a reuse licence for this scan.",
+            "sl": "Bibliografski zapis: Narodni dnevnik, letnik I, št. 205, 9. september 1909; navaja datoteki PDF in TXT. Dostopni zapis ne navaja licence za ponovno uporabo skena."
+          }
+        },
+        {
+          "title": "Reuse of material from dLib.si",
+          "url": "https://www.dlib.si/Help.aspx?language=eng",
+          "by": "Digital Library of Slovenia · dLib.si / NUK",
+          "date": {
+            "it": "Consultato il 2 dicembre 2026",
+            "en": "Accessed 2 December 2026",
+            "sl": "Ogled 2. decembra 2026"
+          },
+          "detail": {
+            "it": "La guida richiede di citare dLib per ogni riuso e spiega che alcuni record sono privi di condizioni d’uso; in caso di dubbio invita a contattare la NUK. Per questo dossier non si riproduce il facsimile del periodico senza un’autorizzazione o una licenza verificabile.",
+            "en": "The guidance requires citation to dLib for reuse and says some records lack terms of use; it directs users to contact NUK when in doubt. This dossier therefore does not reproduce a facsimile without verifiable permission or a licence.",
+            "sl": "Navodila zahtevajo navedbo dLib pri ponovni uporabi in pojasnjujejo, da pri nekaterih zapisih pogoji uporabe manjkajo; ob dvomu napotujejo na NUK. Zato prispevek časopisa ne reproducira brez preverljivega dovoljenja ali licence."
+          }
+        },
+        {
+          "title": "Rusjan, Edvard (1886–1911)",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi528746/",
+          "by": "Rudolf Andrejka, Alfonz Gspan; Sandi Sitar · Slovenska biografija",
+          "date": {
+            "it": "1960 e 1987, edizione online 2013",
+            "en": "1960 and 1987, online edition 2013",
+            "sl": "1960 in 1987, spletna izdaja 2013"
+          },
+          "detail": {
+            "it": "Ricostruzione biografica successiva, utile per confrontare la notizia sulla fabbrica torinese con quella della bottega di famiglia a Gorizia.",
+            "en": "Later biographical reconstruction, useful for comparing the Turin-factory report with the account of the family workshop in Gorizia.",
+            "sl": "Poznejša biografska rekonstrukcija za primerjavo navedbe o tovarni v Torinu z opisom družinske delavnice v Gorici."
+          }
+        }
+      ],
+      "people": [
+        "edvard-rusjan",
+        "joze-rusjan"
+      ],
+      "paragraphSources": [
+        [
+          "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-BKP8D8IY/5e0604c0-7e16-41d4-a03b-f355f4d08ff0/PDF#page=4",
+          "https://www.slovenska-biografija.si/oseba/sbi528746/"
+        ],
+        [
+          "https://www.dlib.si/details/URN%3ANBN%3ASI%3Adoc-BKP8D8IY",
+          "https://www.dlib.si/Help.aspx?language=eng"
+        ]
+      ]
+    },
+    {
+      "id": "novemberski-poleti",
+      "years": "25–29 novembre 1909",
+      "placeId": "gorizia",
+      "title": {
+        "it": "Il 25 novembre e il volo più lungo",
+        "en": "25 November and the longer flight",
+        "sl": "25. november in daljši polet"
+      },
+      "paragraphs": [
+        {
+          "it": "La voce biografica PSBL colloca i primi brevi voli di Edvard il 25 novembre 1909, nei pressi di Gorizia: il più lungo avrebbe raggiunto circa 60 metri, a una quota vicina a quella di una persona. Il 29 novembre Eda I avrebbe percorso circa 600 metri a un’altezza di 12 metri. Sono valori tramandati da una ricostruzione successiva, non letture di strumenti conservate.",
+          "en": "The PSBL biography dates Edvard’s first short flights to 25 November 1909, near Gorizia: the longest reportedly reached about 60 metres at roughly a person’s height. On 29 November, Eda I reportedly travelled about 600 metres at a height of 12 metres. These are figures transmitted by a later reconstruction, not surviving instrument readings.",
+          "sl": "Biografsko geslo PSBL prve Edvardove kratke polete umešča na 25. november 1909 v okolico Gorice: najdaljši naj bi meril približno 60 metrov, na višini človeka. Letalo Eda I naj bi 29. novembra preletelo približno 600 metrov na višini 12 metrov. To so podatki iz poznejše rekonstrukcije, ne ohranjene instrumentalne meritve."
+        },
+        {
+          "it": "Il 18 maggio 1960 il giornale sloveno Gorenjski glas tornò su quel giorno. Sotto il titolo «Prvi polet pred 50 leti» il lettore trovava la data del 25 novembre 1909. L’articolo documenta come l’impresa veniva ricordata mezzo secolo dopo.",
+          "en": "On 18 May 1960 the Slovene newspaper Gorenjski glas looked back at the flight. Its article “Prvi polet pred 50 leti” (The first flight fifty years ago) dated the event to 25 November 1909. The issue shows how it was remembered half a century later.",
+          "sl": "Gorenjski glas se je 18. maja 1960 vrnil k dogodku. Pod naslovom »Prvi polet pred 50 leti« je kot datum poleta navedel 25. november 1909. Članek kaže, kako so se podviga spominjali pol stoletja pozneje."
+        },
+        {
+          "it": "Questa cronologia non sostiene il primato del primo volo a motore nell’intera monarchia austro-ungarica: la stessa biografia ricorda un volo di Igo Etrich l’8 luglio 1909, precedente ai tentativi di Edvard. La voce segnala inoltre che i presunti voli dei Rusjan nel 1908 non hanno prove adeguate.",
+          "en": "This chronology does not support a claim that the flights were the first powered flight in the whole Austro-Hungarian monarchy: the same biography records Igo Etrich’s flight on 8 July 1909, before Edvard’s attempts. It also says alleged Rusjan flights in 1908 lack adequate evidence.",
+          "sl": "Ta kronologija ne potrjuje prvenstva prvega motornega poleta v vsej Avstro-Ogrski: ista biografija navaja polet Iga Etricha 8. julija 1909, pred Edvardovimi poskusi. Opozarja tudi, da domnevni poleti Rusjanov leta 1908 niso ustrezno dokazani."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Rusjan, Edvard (1886–1911)",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi528746/",
+          "by": "Sandi Sitar · Primorski slovenski biografski leksikon",
+          "date": {
+            "it": "1987, edizione online 2013",
+            "en": "1987, online edition 2013",
+            "sl": "1987, spletna izdaja 2013"
+          },
+          "detail": {
+            "it": "Ricostruzione successiva per le date del 25 e 29 novembre, le distanze e le altezze stimate, il volo di Etrich nel luglio 1909 e l’assenza di prove adeguate per i voli del 1908.",
+            "en": "Later reconstruction for the dates of 25 and 29 November, estimated distances and heights, Etrich’s July 1909 flight and the lack of adequate evidence for 1908 flights.",
+            "sl": "Poznejša rekonstrukcija datumov 25. in 29. novembra, ocenjenih razdalj in višin, Etrichovega poleta julija 1909 ter pomanjkanja ustreznih dokazov za polete leta 1908."
+          }
+        },
+        {
+          "title": "Prvi polet pred 50 leti",
+          "url": "https://arhiv.gorenjskiglas.si/digitar/54992384_1960_59_L.pdf#page=5",
+          "by": "Gorenjski glas, letnik XIII, št. 39",
+          "date": "1960-05-18",
+          "detail": {
+            "it": "Pagina stampata 5; articolo del cinquantenario. Mostra che il 25 novembre era ricordato come data del primo volo nel 1960, ma non è una fonte contemporanea al 1909. La didascalia dell’immagine riguarda un altro velivolo e non viene usata come prova del volo del 1909.",
+            "en": "Printed page 5; fiftieth-anniversary article. It shows that 25 November was remembered as the first-flight date in 1960, but it is not contemporary with 1909. The image caption concerns another aircraft and is not used as evidence for the 1909 flight.",
+            "sl": "Tiskana stran 5; članek ob petdesetletnici. Kaže, da so leta 1960 25. november pomnili kot datum prvega poleta, vendar ni sočasen vir iz leta 1909. Podpis k sliki se nanaša na drugo letalo in ni uporabljen kot dokaz za polet leta 1909."
+          }
+        }
+      ],
+      "people": [
+        "edvard-rusjan"
+      ],
+      "paragraphSources": [
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi528746/"
+        ],
+        [
+          "https://arhiv.gorenjskiglas.si/digitar/54992384_1960_59_L.pdf#page=5",
+          "https://www.slovenska-biografija.si/oseba/sbi528746/"
+        ],
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi528746/"
+        ]
+      ],
+      "timeline": {
+        "before": "isonzoFront",
+        "sortDate": "1909-11-25",
+        "when": {
+          "it": "25 novembre 1909",
+          "en": "25 November 1909",
+          "sl": "25. november 1909"
+        },
+        "era": "impero",
+        "title": {
+          "it": "Il volo di Edvard Rusjan presso Gorizia",
+          "en": "Edvard Rusjan flies near Gorizia / Gorica",
+          "sl": "Edvard Rusjan poleti pri Gorici"
+        },
+        "description": {
+          "it": "Jože ed Edvard avevano sperimentato insieme nella bottega di famiglia. Una voce biografica confrontata con una rievocazione giornalistica colloca i primi brevi voli di Edvard in questa data.",
+          "en": "Jože and Edvard had worked together in their family workshop. A biographical account and a later newspaper retrospective date Edvard’s first short flights to this day.",
+          "sl": "Jože in Edvard sta skupaj preskušala modele v družinski delavnici. Biografsko geslo in poznejši časopisni zapis postavljata Edvardove prve kratke polete na ta dan."
+        },
+        "sourceUrl": "https://www.slovenska-biografija.si/oseba/sbi528746/"
+      }
+    },
+    {
+      "id": "poskus-in-spomin",
+      "years": "1909–1960",
+      "placeId": "gorizia",
+      "title": {
+        "it": "L’incidente, la memoria e i limiti del primato",
+        "en": "The accident, remembrance and the limits of a first",
+        "sl": "Nesreča, spomin in meje prvenstva"
+      },
+      "paragraphs": [
+        {
+          "it": "Il 6 dicembre 1909 Eda I si schiantò durante una prova pubblica e fu distrutto. La biografia ricorda questo episodio insieme al volo di Igo Etrich del luglio precedente: perciò descrive i voli di Rusjan come un primato sloveno, non come il primo volo a motore di tutta la monarchia.",
+          "en": "On 6 December 1909 Eda I crashed during a public trial and was destroyed. The biography recounts this alongside Igo Etrich’s flight in the preceding July, so it presents Rusjan’s flights as a Slovene record, not the first powered flight in the whole monarchy.",
+          "sl": "Eda I se je 6. decembra 1909 med javnim poskusom zrušila in bila uničena. Biografija ta dogodek obravnava skupaj z Etrichovim poletom julija istega leta, zato Rusjanove polete predstavlja kot prvenstvo na Slovenskem, ne pa kot prvi motorni polet v vsej monarhiji."
+        },
+        {
+          "it": "La memoria locale ha lasciato una traccia monumentale: l’archivio digitale di Nova Gorica documenta l’opera «Ikarus», realizzata nel 1960 dallo scultore Janez Lenassi. La pagina attribuisce fotografie storiche alla collezione del Goriški muzej Kromberk–Nova Gorica. Il monumento a Nova Gorica testimonia la memoria civica, non l’evento del 1909.",
+          "en": "Local memory also left a monument: the Nova Gorica digital archive documents “Ikarus,” made in 1960 by sculptor Janez Lenassi. The page credits historical photographs to the Goriški muzej Kromberk–Nova Gorica collection. The monument in Nova Gorica documents civic memory, not the 1909 event.",
+          "sl": "Lokalni spomin je zaznamoval tudi spomenik: digitalni arhiv Nove Gorice opisuje »Ikarusa«, delo kiparja Janeza Lenassija iz leta 1960. Stran zgodovinske fotografije pripisuje zbirki Goriškega muzeja Kromberk–Nova Gorica. Spomenik v Novi Gorici priča o javnem spominu, ne o dogodku leta 1909."
+        },
+        {
+          "it": "Una cronaca inglese del 1911, uscita su NZ Motor & Cycle Journal, definiva Rusjan «Croatian aviator» e riferiva della sua morte a Belgrado. La formula documenta come una testata estera lo presentava dopo l’incidente; non è una fonte sui voli goriziani del 1909.",
+          "en": "An English-language report in NZ Motor & Cycle Journal in 1911 called Rusjan a “Croatian aviator” and reported his death in Belgrade. The wording shows how a foreign periodical presented him after the accident; it is not evidence about the 1909 Gorizia flights.",
+          "sl": "Angleško poročilo v reviji NZ Motor & Cycle Journal je leta 1911 Rusjana označilo za »Croatian aviator« in poročalo o njegovi smrti v Beogradu. Ta oznaka kaže, kako ga je tuji časopis predstavil po nesreči; ne dokazuje goriških poletov leta 1909."
+        },
+        {
+          "it": "Le piste in altre lingue restano distinte dalle fonti lette qui. La voce biografica slovena cita «Gazetta dello sport 1909» per il rapporto con il costruttore torinese Müller, ma non indica il fascicolo. Un articolo di Hrvoje Gržina elenca giornali tedeschi che riferirono della morte, fra cui Agramer Zeitung e Neue Freie Presse, con date e pagine. Non avendo consultato quelle scansioni, non attribuiamo loro altri contenuti.",
+          "en": "The leads in other languages remain distinct from the sources read here. The Slovene biography cites “Gazetta dello sport 1909” for Rusjan’s contact with Turin manufacturer Müller but gives no issue. An article by Hrvoje Gržina lists German newspapers that covered his death, including Agramer Zeitung and Neue Freie Presse, with dates and pages. As those scans were not consulted, we attribute no further content to them.",
+          "sl": "Viri v drugih jezikih ostajajo ločeni od tukaj pregledanih. Slovenska biografija pri povezavi s torinskim izdelovalcem Müllerjem navaja »Gazetta dello sport 1909«, vendar brez številke časopisa. Članek Hrvoja Gržine našteva nemške časopise, ki so poročali o smrti, med njimi Agramer Zeitung in Neue Freie Presse, z datumi in stranmi. Ker skenov nismo pregledali, jim ne pripisujemo dodatne vsebine."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Rusjan, Edvard (1886–1911)",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi528746/",
+          "by": "Sandi Sitar · Primorski slovenski biografski leksikon",
+          "date": {
+            "it": "1987, edizione online 2013",
+            "en": "1987, online edition 2013",
+            "sl": "1987, spletna izdaja 2013"
+          },
+          "detail": {
+            "it": "Fonte per l’incidente del 6 dicembre 1909, il precedente volo di Etrich e la distinzione tra primato sloveno e primato dell’intera monarchia. La stessa voce cita in bibliografia «Gazetta dello sport 1909» senza data o pagina precisa.",
+            "en": "Source for the 6 December 1909 accident, Etrich’s earlier flight and the distinction between a Slovene record and a record for the whole monarchy. The same entry cites “Gazetta dello sport 1909” without a precise date or page.",
+            "sl": "Vir za nesrečo 6. decembra 1909, Etrichov zgodnejši polet in razlikovanje med prvenstvom na Slovenskem ter v vsej monarhiji. Geslo v bibliografiji omenja »Gazetta dello sport 1909«, vendar brez točnega datuma ali strani."
+          }
+        },
+        {
+          "title": "Icarus - Monument to Edvard Rusjan",
+          "url": "https://www.arhiv-novagorica.si/en/chapters/culture/icarus-monument-to-edvard-rusjan/",
+          "by": "Blaž Kosovel · Ab initio",
+          "date": {
+            "it": "Consultato il 2 dicembre 2026",
+            "en": "Accessed 2 December 2026",
+            "sl": "Ogled 2. decembra 2026"
+          },
+          "detail": {
+            "it": "Pagina di storia locale: descrive il monumento Ikarus del 1960 e attribuisce le immagini storiche alla collezione del museo goriziano sloveno. È una fonte sulla memoria e sulla provenienza delle fotografie, non sui voli del 1909.",
+            "en": "Local-history page: describes the 1960 Ikarus monument and credits historical photographs to the Slovene Gorizia museum collection. It documents remembrance and photo provenance, not the 1909 flights.",
+            "sl": "Stran lokalne zgodovine: opisuje spomenik Ikarus iz leta 1960 in zgodovinske fotografije pripisuje zbirki Goriškega muzeja. Vir je za spomin in provenienco fotografij, ne za polete leta 1909."
+          }
+        },
+        {
+          "title": "Aeronautics",
+          "url": "https://paperspast.natlib.govt.nz/periodicals/NZMCJ19110425.2.94",
+          "by": "NZ Motor & Cycle Journal, vol. VII, no. 101",
+          "date": "1911-04-25",
+          "detail": {
+            "it": "Cronaca coeva in inglese, p. 69; riporta la morte di Rusjan a Belgrado e lo presenta come «Croatian aviator». Non attesta i voli del 1909 né la bottega di Gorizia.",
+            "en": "Contemporary English-language report, p. 69; reports Rusjan’s death in Belgrade and calls him a “Croatian aviator.” It does not attest the 1909 flights or the Gorizia workshop.",
+            "sl": "Sočasno angleško poročilo, str. 69; poroča o Rusjanovi smrti v Beogradu in ga označi za »Croatian aviator«. Ne potrjuje poletov leta 1909 ali goriške delavnice."
+          }
+        },
+        {
+          "title": "Mihail Merćep (1864. – 1937.) – sportski pothvati, poslovni (ne)uspjesi i avijacijske kontroverze",
+          "url": "https://hrcak.srce.hr/en/file/465750#page=10",
+          "by": "Hrvoje Gržina · Časopis za suvremenu povijest, vol. 56, no. 1",
+          "date": "2024 · 41–69",
+          "detail": {
+            "it": "Studio storico di fonte secondaria. A p. 50, nota 63, Gržina elenca cronache tedesche del gennaio 1911: Agramer Zeitung, 10 gennaio, pp. 5–6; Neue Freie Presse, 10 gennaio, p. 4; Agramer Zeitung, 11 gennaio, pp. 5–6; Reichspost, 11 gennaio, p. 7; Grazer Volksblatt, 11 gennaio, p. 5; Illustrierte Kronen-Zeitung, 11 gennaio, pp. 4–5. Il dossier usa questi riferimenti come tracce bibliografiche, non come prova diretta del contenuto degli articoli.",
+            "en": "Secondary historical study. On p. 50, footnote 63, Gržina lists German-language reports from January 1911: Agramer Zeitung, 10 January, pp. 5–6; Neue Freie Presse, 10 January, p. 4; Agramer Zeitung, 11 January, pp. 5–6; Reichspost, 11 January, p. 7; Grazer Volksblatt, 11 January, p. 5; Illustrierte Kronen-Zeitung, 11 January, pp. 4–5. The dossier uses these as bibliographic leads, not as direct evidence of the articles’ contents.",
+            "sl": "Sekundarna zgodovinska študija. Gržina na str. 50, v opombi 63, navaja časopisna poročila v nemščini iz januarja 1911: Agramer Zeitung, 10. januar, str. 5–6; Neue Freie Presse, 10. januar, str. 4; Agramer Zeitung, 11. januar, str. 5–6; Reichspost, 11. januar, str. 7; Grazer Volksblatt, 11. januar, str. 5; Illustrierte Kronen-Zeitung, 11. januar, str. 4–5. Dossier jih uporablja kot bibliografske sledi, ne kot neposreden dokaz vsebine člankov."
+          }
+        },
+        {
+          "title": "Agramer Zeitung, 10. Jänner 1911, S. 5–6",
+          "url": "https://anno.onb.ac.at/cgi-content/anno?aid=apz&datum=19110110&seite=5&zoom=33",
+          "by": "Agramer Zeitung",
+          "date": "1911-01-10 · 5–6",
+          "detail": {
+            "it": "Riferimento bibliografico registrato da Gržina, nota 63 (2024, p. 50). Il collegamento porta alla pagina digitalizzata in ANNO.",
+            "en": "Bibliographic reference recorded by Gržina, footnote 63 (2024, p. 50). The link points to the page digitised in ANNO.",
+            "sl": "Bibliografski podatek po Gržini, opomba 63 (2024, str. 50). Povezava vodi na digitalizirano stran v ANNO."
+          }
+        },
+        {
+          "title": "Neue Freie Presse, 10. Jänner 1911, S. 4",
+          "url": "https://anno.onb.ac.at/cgi-content/anno?aid=nfp&datum=19110110&seite=4&zoom=33",
+          "by": "Neue Freie Presse",
+          "date": "1911-01-10 · 4",
+          "detail": {
+            "it": "Riferimento bibliografico registrato da Gržina, nota 63 (2024, p. 50). Il collegamento porta alla pagina digitalizzata in ANNO.",
+            "en": "Bibliographic reference recorded by Gržina, footnote 63 (2024, p. 50). The link points to the page digitised in ANNO.",
+            "sl": "Bibliografski podatek po Gržini, opomba 63 (2024, str. 50). Povezava vodi na digitalizirano stran v ANNO."
+          }
+        }
+      ],
+      "people": [
+        "edvard-rusjan"
+      ],
+      "paragraphSources": [
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi528746/"
+        ],
+        [
+          "https://www.arhiv-novagorica.si/en/chapters/culture/icarus-monument-to-edvard-rusjan/"
+        ],
+        [
+          "https://paperspast.natlib.govt.nz/periodicals/NZMCJ19110425.2.94"
+        ],
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi528746/",
+          "https://hrcak.srce.hr/en/file/465750#page=10"
+        ]
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "edvard-rusjan",
+      "name": "Edvard Rusjan",
+      "placeId": "gorizia",
+      "era": "impero",
+      "when": "1886–1911",
+      "publishedOn": "2026-12-02",
+      "place": {
+        "it": "Gorizia, Impero austro-ungarico (oggi Italia)",
+        "en": "Gorizia, Austria-Hungary (now Italy)",
+        "sl": "Gorica, Avstro-Ogrska (danes Italija)"
+      },
+      "title": {
+        "it": "Edvard Rusjan e i primi voli a Gorizia",
+        "en": "Edvard Rusjan and the first flights in Gorizia",
+        "sl": "Edvard Rusjan in prvi poleti v Gorici"
+      },
+      "intro": {
+        "it": "Aviatore e artigiano, Edvard Rusjan lavorò con il fratello Jože nella bottega di famiglia a Gorizia. Le fonti collocano i suoi primi voli nel novembre 1909, ma le distanze sono stime e il primato della data si consolida nella memoria successiva.",
+        "en": "Aviator and craftsman, Edvard Rusjan worked with his brother Jože in their family workshop in Gorizia. Sources place his first flights in November 1909, but the distances are estimates and the anniversary date belongs to later public memory.",
+        "sl": "Letalec in obrtnik Edvard Rusjan je z bratom Jožetom delal v družinski delavnici v Gorici. Viri njegove prve polete umeščajo v november 1909, vendar so razdalje ocene, spominski datum pa se je utrdil pozneje."
+      },
+      "headings": [
+        {
+          "it": "Una famiglia di artigiani",
+          "en": "A family of craftspeople",
+          "sl": "Obrtniška družina"
+        },
+        {
+          "it": "I voli del 1909",
+          "en": "The 1909 flights",
+          "sl": "Poleti leta 1909"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Nato a Trieste nel 1886, Edvard si trasferì con la famiglia a Gorizia nel 1898. Si formò nel mestiere del bottaio nella bottega del padre Franc, in via Cappella 8. Con il fratello maggiore Jože condivise l’interesse per i modelli volanti e per la costruzione di un aeroplano.",
+          "en": "Born in Trieste in 1886, Edvard moved to Gorizia with his family in 1898. He trained as a cooper in his father Franc’s workshop at 8 Via Cappella. With his older brother Jože, he shared an interest in flying models and in building an aeroplane.",
+          "sl": "Edvard se je rodil v Trstu leta 1886, leta 1898 pa se je z družino preselil v Gorico. V očetovi delavnici na naslovu via Cappella 8 se je izučil za sodarja. S starejšim bratom Jožetom je delil zanimanje za modele letal in izdelavo letala."
+        },
+        {
+          "it": "La biografia colloca i brevi voli al 25 novembre 1909 e un percorso di circa 600 metri al 29 novembre. Il giornale sloveno Narodni Dnevnik aveva scritto dei fratelli già il 9 settembre, ma attribuiva l’aeroplano a una fabbrica di Torino. Il 25 novembre è anche la data ricordata nel 1960 per il cinquantenario; le presunte prove di volo del 1908 restano prive di documentazione adeguata.",
+          "en": "The biography dates the short flights to 25 November 1909 and a distance of about 600 metres to 29 November. The Slovene newspaper Narodni Dnevnik had reported on the brothers on 9 September, but attributed the aeroplane to a Turin factory. 25 November was also the date commemorated in 1960 for the fiftieth anniversary; alleged 1908 flight attempts remain inadequately documented.",
+          "sl": "Biografija kratke polete datira na 25. november 1909, približno 600-metrski polet pa na 29. november. Slovenski časopis Narodni Dnevnik je o bratih pisal že 9. septembra, vendar je letalo pripisal tovarni v Torinu. 25. november je bil leta 1960 tudi spominski datum ob petdesetletnici; domnevni poskusi letenja leta 1908 niso ustrezno dokumentirani."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi528746/"
+        ],
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi528746/",
+          "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-BKP8D8IY/5e0604c0-7e16-41d4-a03b-f355f4d08ff0/PDF#page=4",
+          "https://arhiv.gorenjskiglas.si/digitar/54992384_1960_59_L.pdf#page=5"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Rusjan, Edvard (1886–1911)",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi528746/",
+          "by": "Rudolf Andrejka, Alfonz Gspan; Sandi Sitar · Slovenska biografija",
+          "date": {
+            "it": "1960 e 1987, edizione online 2013",
+            "en": "1960 and 1987, online edition 2013",
+            "sl": "1960 in 1987, spletna izdaja 2013"
+          },
+          "detail": {
+            "it": "Biografie SBL e PSBL per famiglia, bottega, attività del 1909 e cautele cronologiche. La bibliografia del PSBL cita anche «Gazetta dello sport 1909» senza indicare il fascicolo preciso.",
+            "en": "SBL and PSBL biographies for family, workshop, 1909 activity and chronological cautions. The PSBL bibliography also cites “Gazetta dello sport 1909” without identifying the exact issue.",
+            "sl": "Biografiji SBL in PSBL za družino, delavnico, dejavnost leta 1909 in kronološka opozorila. Bibliografija PSBL omenja tudi »Gazetta dello sport 1909«, vendar ne navede točne številke."
+          }
+        },
+        {
+          "title": "Slovenski zrakoplovec",
+          "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-BKP8D8IY/5e0604c0-7e16-41d4-a03b-f355f4d08ff0/PDF#page=4",
+          "by": "Narodni Dnevnik, št. 205, Celje",
+          "date": "1909-09-09",
+          "detail": {
+            "it": "Articolo coevo, pagina stampata 4; presenta i fratelli prima dei voli e riporta una versione torinese. Non risolve dove fu realizzata ogni parte.",
+            "en": "Contemporary article, printed page 4; introduces the brothers before the flights and reports a Turin account. It does not settle where each part was made.",
+            "sl": "Sočasni članek, tiskana stran 4; brata predstavi pred poleti in navaja torinsko različico. Ne razreši kraja izdelave vsakega dela."
+          }
+        },
+        {
+          "title": "Prvi polet pred 50 leti",
+          "url": "https://arhiv.gorenjskiglas.si/digitar/54992384_1960_59_L.pdf#page=5",
+          "by": "Gorenjski glas, letnik XIII, št. 39",
+          "date": "1960-05-18",
+          "detail": {
+            "it": "Pagina stampata 5; commemorazione del cinquantenario, non fonte coeva al volo.",
+            "en": "Printed page 5; a fiftieth-anniversary commemoration, not a contemporary report of the flight.",
+            "sl": "Tiskana stran 5; spominski članek ob petdesetletnici, ne sočasno poročilo o poletu."
+          }
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Leggere una notizia del 1909",
+          "en": "Reading a 1909 report",
+          "sl": "Branje časopisne novice iz leta 1909"
+        },
+        "body": {
+          "it": "Nel numero del 9 settembre Narodni Dnevnik nomina Edvard e il fratello Josip/Jože e attribuisce la costruzione a una fabbrica torinese. La notizia precede i voli di novembre; non dimostra dove fu costruito ogni componente.",
+          "en": "In its 9 September issue, Narodni Dnevnik names Edvard and his brother Josip/Jože and attributes construction to a Turin factory. The report predates the November flights; it does not establish where every component was made.",
+          "sl": "Narodni Dnevnik v številki z dne 9. septembra omeni Edvarda in njegovega brata Josipa/Jožeta ter gradnjo pripiše tovarni v Torinu. Novica je izšla pred novembrskimi poleti in ne določa, kje je bil izdelan vsak del."
+        },
+        "sourceUrl": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-BKP8D8IY/5e0604c0-7e16-41d4-a03b-f355f4d08ff0/PDF#page=4"
+      },
+      "useStudyImage": true,
+      "otherPlaceIds": []
+    },
+    {
+      "id": "joze-rusjan",
+      "name": "Jože Rusjan",
+      "placeId": "gorizia",
+      "otherPlaceIds": [],
+      "era": "impero",
+      "when": "1897–1913",
+      "publishedOn": "2026-12-02",
+      "place": {
+        "it": "Gorizia, Impero austro-ungarico (oggi Italia)",
+        "en": "Gorizia, Austria-Hungary (now Italy)",
+        "sl": "Gorica, Avstro-Ogrska (danes Italija)"
+      },
+      "title": {
+        "it": "Jože Rusjan, fratello e collaboratore",
+        "en": "Jože Rusjan, brother and collaborator",
+        "sl": "Jože Rusjan, brat in sodelavec"
+      },
+      "intro": {
+        "it": "Le fonti documentano attività di Jože tra il 1897 e il 1913. Questo intervallo indica gli anni attestati dalle biografie, non la durata della sua vita: le fonti qui esaminate non stabiliscono date affidabili di nascita e morte.",
+        "en": "The sources document Jože’s activities from 1897 to 1913. This range describes years covered by the biographies, not his lifespan: the sources reviewed here do not establish reliable birth and death dates.",
+        "sl": "Viri dokumentirajo Jožetovo dejavnost med letoma 1897 in 1913. Razpon označuje leta, izpričana v biografijah, ne njegove življenjske dobe: pregledani viri ne potrjujejo zanesljivih datumov rojstva in smrti."
+      },
+      "headings": [
+        {
+          "it": "Un interesse condiviso",
+          "en": "A shared interest",
+          "sl": "Skupno zanimanje"
+        },
+        {
+          "it": "Il lavoro in officina",
+          "en": "Workshop work",
+          "sl": "Delo v delavnici"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "La voce PSBL presenta Jože come fratello maggiore di Edvard, di due anni, e ritiene probabile che abbia dato impulso all’interesse per il volo. I due si interessarono all’aviazione dal 1897 e nel 1900 realizzarono un modello volante a molla. Il primo aeroplano a motore fu un lavoro dei fratelli; la biografia attribuisce a Edvard la progettazione e i voli. Narodni Dnevnik lo chiamò «Josip» nel 1909.",
+          "en": "The PSBL entry describes Jože as Edvard’s older brother, two years his senior, and considers it likely that he initiated their interest in flight. They became interested in aviation in 1897 and built a spring-powered flying model in 1900. Their first powered aeroplane was a joint project; the biography attributes its design and the flights to Edvard. Narodni Dnevnik called Jože “Josip” in 1909.",
+          "sl": "Geslo PSBL Jožeta opisuje kot Edvardovega starejšega brata, dve leti starejšega, in dopušča, da je spodbudil zanimanje za letenje. Za letalstvo sta se začela zanimati leta 1897, leta 1900 pa izdelala leteči model na vzmet. Prvo motorno letalo je bilo delo obeh bratov; biografija načrt in polete pripisuje Edvardu. Narodni Dnevnik je Jožeta leta 1909 imenoval »Josip«."
+        },
+        {
+          "it": "Nel partenariato con Mihajlo Merćep, avviato nel 1910, Jože guidò il lavoro del legno e la costruzione delle strutture. Rimase a Gorizia quando Edvard partì per la tournée balcanica; dopo la morte del fratello continuò a collaborare con Merćep e ad altri velivoli. A metà 1913 lasciò la società, cercò lavoro nell’industria aeronautica francese e in seguito raggiunse le sorelle in Argentina.",
+          "en": "In the partnership with Mihajlo Merćep, formed in 1910, Jože led the woodworking and frame construction. He remained in Gorizia when Edvard left for the Balkan tour; after his brother’s death he continued to work with Merćep on other aircraft. In mid-1913 he left the partnership, sought work in the French aircraft industry and later joined his sisters in Argentina.",
+          "sl": "V partnerstvu z Mihajlom Merćepom, sklenjenem leta 1910, je Jože vodil lesarska dela in izdelavo ogrodja. Ko se je Edvard odpravil na balkansko turnejo, je Jože ostal v Gorici; po bratovi smrti je nadaljeval sodelovanje z Merćepom pri drugih letalih. Sredi leta 1913 je zapustil podjetje, iskal delo v francoski letalski industriji in pozneje odšel k sestram v Argentino."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi528746/",
+          "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-BKP8D8IY/5e0604c0-7e16-41d4-a03b-f355f4d08ff0/PDF#page=4"
+        ],
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi528746/"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Rusjan, Edvard (1886–1911)",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi528746/",
+          "by": "Sandi Sitar · Primorski slovenski biografski leksikon",
+          "date": {
+            "it": "1987, edizione online 2013",
+            "en": "1987, online edition 2013",
+            "sl": "1987, spletna izdaja 2013"
+          },
+          "detail": {
+            "it": "Fonte per l’età relativa, l’interesse per il volo dal 1897, il modello del 1900, il lavoro del legno in collaborazione con Merćep e la partenza di Jože nel 1913.",
+            "en": "Source for the reported age difference, interest in flight from 1897, 1900 model, woodworking with Merćep and Jože’s departure in 1913.",
+            "sl": "Vir za navedeno starostno razliko, zanimanje za letenje od leta 1897, model iz leta 1900, lesarsko delo z Merćepom in Jožetov odhod leta 1913."
+          }
+        },
+        {
+          "title": "Slovenski zrakoplovec",
+          "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-BKP8D8IY/5e0604c0-7e16-41d4-a03b-f355f4d08ff0/PDF#page=4",
+          "by": "Narodni Dnevnik, št. 205, Celje",
+          "date": "1909-09-09",
+          "detail": {
+            "it": "Fonte coeva, pagina stampata 4; usa il nome Josip per il fratello di Edvard. Non documenta i successivi compiti di Jože nella costruzione.",
+            "en": "Contemporary source, printed page 4; uses the name Josip for Edvard’s brother. It does not document Jože’s later construction role.",
+            "sl": "Sočasni vir, tiskana stran 4; za Edvardovega brata uporablja ime Josip. Ne opisuje Jožetove poznejše vloge pri gradnji."
+          }
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Il ruolo di Jože nella bottega",
+          "en": "Jože’s role in the workshop",
+          "sl": "Jožetova vloga v delavnici"
+        },
+        "body": {
+          "it": "La voce PSBL attribuisce a Jože il lavoro in legno e la costruzione delle strutture nell’attività con Mihajlo Merćep. La datazione 1897–1913 riassume gli anni documentati, non una biografia completa.",
+          "en": "The PSBL entry assigns Jože the woodworking and frame construction in the work with Mihajlo Merćep. The 1897–1913 date range summarizes documented activity, not a complete lifespan.",
+          "sl": "Geslo PSBL Jožetu pripisuje lesarsko delo in izdelavo ogrodja pri sodelovanju z Mihajlom Merćepom. Razpon 1897–1913 povzema dokumentirano dejavnost, ne celotnega življenja."
+        },
+        "sourceUrl": "https://www.slovenska-biografija.si/oseba/sbi528746/"
+      }
+    }
+  ],
+  "image": {
+    "src": "assets/rusjan-portrait-1911.jpg",
+    "width": 500,
+    "height": 784,
+    "title": {
+      "it": "Ritratto di Edvard Rusjan (1911)",
+      "en": "Portrait of Edvard Rusjan (1911)",
+      "sl": "Portret Edvarda Rusjana (1911)"
+    },
+    "creator": {
+      "it": "Autore ignoto · provenienza dLib.si, ref. 7PJ4HW4H",
+      "en": "Unknown author · dLib.si source, ref. 7PJ4HW4H",
+      "sl": "Neznani avtor · vir dLib.si, ref. 7PJ4HW4H"
+    },
+    "alt": {
+      "it": "Ritratto di Edvard Rusjan con berretto da aviatore e cappotto; in basso un’iscrizione con il nome e le date.",
+      "en": "Portrait of Edvard Rusjan in an aviator’s cap and coat; an inscription with his name and dates appears below.",
+      "sl": "Portret Edvarda Rusjana z letalsko kapo in plaščem; spodaj sta napis z imenom in datumi."
+    },
+    "credit": {
+      "it": "Immagine digitalizzata dalla Digital Library of Slovenia (dLib.si), ref. 7PJ4HW4H; riproduzione consultabile su Wikimedia Commons. Autore ignoto. File locale della revisione d’archivio del 19 novembre 2011 (500 × 784 px). La copertina per la condivisione colloca lo stesso ritratto su un fondo color carta; il contenuto fotografico non è stato ritoccato o ricostruito.",
+      "en": "Digitised image from the Digital Library of Slovenia (dLib.si), ref. 7PJ4HW4H; reproduction available on Wikimedia Commons. Author unknown. Local file from the archived 19 November 2011 revision (500 × 784 px). The sharing cover places this archived portrait on a light paper-colored field; the photograph has not been retouched or reconstructed.",
+      "sl": "Digitalizirana slika iz Digitalne knjižnice Slovenije (dLib.si), ref. 7PJ4HW4H; reprodukcija je dostopna na Wikimedia Commons. Avtor ni znan. Lokalna datoteka iz arhivske različice z dne 19. novembra 2011 (500 × 784 px). Slika za deljenje prikazuje arhivski portret na svetlem papirnatem ozadju; fotografija ni bila retuširana ali poustvarjena."
+    },
+    "shareSrc": "assets/rusjan-condivisione.jpg",
+    "shareAlt": {
+      "it": "Ritratto d’archivio di Edvard Rusjan del 1911 su fondo color carta chiara.",
+      "en": "Archived 1911 portrait of Edvard Rusjan on a light paper background.",
+      "sl": "Arhivski portret Edvarda Rusjana iz leta 1911 na svetlem papirnatem ozadju."
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Edvard_Rusjan_1911.jpg",
+    "license": "Public domain in Slovenia and the United States per Wikimedia Commons PD-Slovenia notice; anonymous photograph dated 1911",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-Slovenia",
+    "catalogue": {
+      "id": "edvard-rusjan-1911-commons-7pj4hw4h",
+      "title": {
+        "it": "Ritratto di Edvard Rusjan",
+        "en": "Portrait of Edvard Rusjan",
+        "sl": "Portret Edvarda Rusjana"
+      },
+      "originalTitle": "Edvard Rusjan 1911.jpg",
+      "by": {
+        "it": "Autore ignoto · Digital Library of Slovenia, ref. 7PJ4HW4H",
+        "en": "Unknown author · Digital Library of Slovenia, ref. 7PJ4HW4H",
+        "sl": "Neznani avtor · Digitalna knjižnica Slovenije, ref. 7PJ4HW4H"
+      },
+      "date": "1911 (as stated on Wikimedia Commons)",
+      "topic": "Ritratti e luoghi",
+      "rights": {
+        "it": "La pagina Wikimedia Commons indica il pubblico dominio in Slovenia e negli Stati Uniti tramite la nota PD-Slovenia e descrive la fotografia come anonima e del 1911. Attribuisce la provenienza digitale a dLib.si. Il file locale riproduce la revisione d’archivio di Commons del 2011.",
+        "en": "The Wikimedia Commons page marks the image public domain in Slovenia and the United States under PD-Slovenia, describes it as an anonymous 1911 photograph and attributes the digitised source to dLib.si. The local file reproduces the 2011 archived Commons revision.",
+        "sl": "Stran Wikimedia Commons z oznako PD-Slovenia navaja javno domeno v Sloveniji in ZDA, fotografijo opiše kot anonimno iz leta 1911 ter digitalizirano izvorno gradivo pripiše dLib.si. Lokalna datoteka povzema arhivsko različico Commons iz leta 2011."
+      },
+      "note": {
+        "it": "Il ritratto identifica la persona e la sua immagine pubblica; non documenta l’aeroplano o i voli del 1909.",
+        "en": "The portrait identifies the person and his public image; it does not document the aircraft or the 1909 flights.",
+        "sl": "Portret pomaga prepoznati osebo in njeno javno podobo; ne dokazuje letala ali poletov leta 1909."
+      },
+      "license": "Public domain per Commons PD-Slovenia notice",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-Slovenia"
+    },
+    "portrait": true
+  }
+}

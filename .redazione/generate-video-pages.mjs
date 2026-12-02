@@ -134,6 +134,7 @@ function normalizedFilms(data) {
       summary: requiredText(raw?.summary, `${label}.summary`),
       context: requiredText(raw?.context, `${label}.context`),
       cover: raw?.cover ?? false,
+      coverLanguages: raw?.coverLanguages ?? [],
       coverAttribution: raw?.coverAttribution ? {
         caption: localizedText(raw.coverAttribution.caption, `${label}.coverAttribution.caption`),
         sourceUrl: webUrl(raw.coverAttribution.sourceUrl, `${label}.coverAttribution.sourceUrl`),
@@ -144,6 +145,8 @@ function normalizedFilms(data) {
       references: raw?.references ?? []
     };
     if (typeof film.cover !== "boolean") throw new Error(`${label}.cover must be a boolean when present`);
+    if (!Array.isArray(film.coverLanguages) || film.coverLanguages.some(lang => !["en","sl"].includes(lang))
+        || (film.coverLanguages.length && !film.cover)) throw new Error(`${label}.coverLanguages requires a cover and supported editions`);
     if (film.coverAttribution && !film.cover) throw new Error(`${label}.coverAttribution requires a cover image`);
     if (!/^[A-Za-z0-9_-]{11}$/.test(film.id)) throw new Error(`${label}.id must be an 11-character YouTube video ID`);
     if (!Number.isSafeInteger(film.seconds) || film.seconds < 0) throw new Error(`${label}.seconds must be a non-negative integer`);
@@ -568,7 +571,10 @@ const routeIndex = new Map();
 for (const film of films) {
   for (const relation of film.related) {
     const entries = routeIndex.get(relation.href) || [];
-    if (!entries.some(entry => entry.slug === film.slug)) entries.push({ slug: film.slug, title: film.title, cover: film.cover, coverAttribution: film.coverAttribution });
+    if (!entries.some(entry => entry.slug === film.slug)) entries.push({
+      slug: film.slug, title: film.title, cover: film.cover, coverAttribution: film.coverAttribution,
+      ...(film.coverLanguages.length ? {coverLanguages:film.coverLanguages} : {})
+    });
     routeIndex.set(relation.href, entries);
   }
 }

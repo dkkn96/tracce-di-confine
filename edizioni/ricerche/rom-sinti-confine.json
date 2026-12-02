@@ -1,0 +1,668 @@
+{
+  "id": "rom-sinti-confine",
+  "title": {
+    "it": "Rom e Sinti sul confine orientale: confino, internamento e deportazione",
+    "en": "Roma and Sinti in the eastern borderlands: police confinement, internment and deportation",
+    "sl": "Romi in Sinti na vzhodnem obmejnem prostoru: konfinacija, internacija in deportacija"
+  },
+  "intro": {
+    "it": "Le fonti mostrano misure diverse nel tempo: le circolari di polizia del 1937–38, l’internamento di famiglie a Tossicia e Gonars durante l’occupazione e le deportazioni naziste del 1944–45. I percorsi di Giuseppe Levakovich, Rave Hudorovic, Goffredo Bezzecchi e Maria Braidich chiariscono perché provenienza, campo e forma della coercizione vanno verificati caso per caso. Le categorie razziste degli atti fascisti sono citate solo come parole dell’amministrazione persecutoria.",
+    "en": "The sources document different measures over time: police circulars of 1937–38, the internment of families at Tossicia and Gonars during the occupation, and Nazi deportations in 1944–45. The accounts of Giuseppe Levakovich, Rave Hudorovic, Goffredo Bezzecchi and Maria Braidich show why each person’s origin, camp and form of coercion must be checked separately. Racist labels in Fascist records are quoted only as the language of a persecuting administration.",
+    "sl": "Viri dokumentirajo različne ukrepe v različnih obdobjih: policijski okrožnici iz let 1937–1938, internacijo družin v Tossicii in Gonarsu med okupacijo ter nacistične deportacije v letih 1944–1945. Zgodbe Giuseppeja Levakovicha, Rava Hudorovica, Goffreda Bezzecchija in Marie Braidich kažejo, zakaj je treba izvor, taborišče in obliko prisile preverjati za vsako osebo posebej. Rasistične oznake iz fašističnih dokumentov navajamo le kot besede preganjajoče uprave."
+  },
+  "chapters": [
+    {
+      "id": "circolari-e-confino-1937-1938",
+      "years": "1937–1938",
+      "placeId": "pola",
+      "title": {
+        "it": "Le circolari e il confino",
+        "en": "Police circulars and internal exile",
+        "sl": "Okrožnici in policijska konfinacija"
+      },
+      "paragraphs": [
+        {
+          "it": "Il 6 dicembre 1937 il capo della Polizia Arturo Bocchini inviò una circolare ai prefetti di Trieste, Gorizia, Pola, Fiume, Zara, Bolzano e Trento. Accusava collettivamente i Rom di criminalità e ordinava rastrellamenti e concentrazione delle persone di cittadinanza italiana certa o presunta. La circolare del 17 gennaio 1938 distinse tre esiti: rilascio con diffida, invito a stabilire la residenza in un comune dell’Italia centrale o meridionale, oppure confino di polizia per chi aveva precedenti sfavorevoli o era ritenuto pericoloso. Sono categorie e accuse dell’amministrazione fascista, non descrizioni neutrali dei gruppi colpiti.",
+          "en": "On 6 December 1937, police chief Arturo Bocchini sent a circular to the prefects of Trieste, Gorizia, Pola, Fiume, Zara, Bolzano and Trento. It collectively accused Roma of criminality and ordered round-ups and confinement of people whose Italian citizenship was certain or presumed. The circular of 17 January 1938 set out three outcomes: release with a warning, an invitation to settle in a central or southern Italian municipality, or police banishment for people with adverse records or considered dangerous. These categories and accusations belong to the Fascist administration; they are not neutral descriptions of the people targeted.",
+          "sl": "Vodja policije Arturo Bocchini je 6. decembra 1937 poslal okrožnico prefektom v Trstu, Gorici, Pulju, Reki, Zadru, Bolzanu in Trentu. Rome je kolektivno obtožila kriminala ter odredila racije in pridržanje oseb z zanesljivim ali domnevnim italijanskim državljanstvom. Okrožnica z dne 17. januarja 1938 je določila tri možne ukrepe: izpustitev z opozorilom, poziv k naselitvi v občini v osrednji ali južni Italiji ali policijsko konfinacijo oseb z neugodnimi evidencami oziroma tistih, ki so jih oblasti ocenile kot nevarne. Te kategorije in obtožbe so del fašistične uprave; niso nevtralen opis preganjanih ljudi."
+        },
+        {
+          "it": "La ricerca di Chiara Nencioni ricostruisce che nel 1938 la famiglia del rom Giuseppe Levakovich, nato a Casarete di Buje nel 1902, fu mandata a Mangone, in provincia di Cosenza, mentre lui lavorava in Etiopia. Lo sappiamo dalla sua autobiografia Tzigari (1975), scritta con la mediazione di Giorgio Ausenda. Nencioni avverte che il racconto può distorcere alcuni particolari. Il caso documenta Mangone: non prova che la famiglia sia stata trasferita a Tossicia o Agnone.",
+          "en": "Chiara Nencioni’s research reconstructs how the family of Giuseppe Levakovich, a Roma born in Casarete di Buje in 1902, was sent to Mangone in Cosenza province in 1938 while he worked in Ethiopia. The account comes from his autobiography Tzigari (1975), written with Giorgio Ausenda’s mediation. Nencioni warns that some details may be distorted. This case documents Mangone; it does not show that the family was sent to Tossicia or Agnone.",
+          "sl": "Raziskava Chiare Nencioni rekonstruira, da so družino Roma Giuseppeja Levakovicha, rojenega leta 1902 v Casareteju pri Bujah, leta 1938 poslali v Mangone v pokrajini Cosenza, medtem ko je delal v Etiopiji. Podatek izhaja iz njegove avtobiografije Tzigari (1975), napisane ob posredovanju Giorgia Ausenda. Nencioni opozarja, da pripoved lahko izkrivlja nekatere podrobnosti. Primer dokumentira Mangone, ne dokazuje pa, da so družino poslali v Tossicio ali Agnone."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.michelesarfatti.it/documenti-e-commenti/una-storia-della-normativa-antizigana-nellitalia-fascista-i-testi-delle-circolari"
+        ],
+        [
+          "https://rivisteopen.unimc.it/index.php/spc/article/download/4095/7559/29351#page=6"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Per una storia della normativa antizigana nell’Italia fascista: i testi delle circolari",
+          "url": "https://www.michelesarfatti.it/documenti-e-commenti/una-storia-della-normativa-antizigana-nellitalia-fascista-i-testi-delle-circolari",
+          "by": {
+            "it": "Michele Sarfatti",
+            "en": "Michele Sarfatti",
+            "sl": "Michele Sarfatti"
+          },
+          "date": "2017",
+          "detail": {
+            "it": "Trascrive circolari conservate all’Archivio Centrale dello Stato, Ministero dell’Interno, fra cui quelle del 6 dicembre 1937 e del 17 gennaio 1938. Gli atti usano accuse e categorie razziste, qui riportate solo come linguaggio dell’amministrazione fascista.",
+            "en": "Transcribes circulars preserved at the Central State Archives, Ministry of the Interior, including those of 6 December 1937 and 17 January 1938. Their racist accusations and categories are treated here only as the language of the Fascist administration.",
+            "sl": "Objavlja prepise okrožnic iz Centralnega državnega arhiva, fonda Ministrstva za notranje zadeve, med njimi tistih z dne 6. decembra 1937 in 17. januarja 1938. Njihove rasistične obtožbe in kategorije navajamo le kot izrazje fašistične uprave."
+          }
+        },
+        {
+          "title": "Le scritture subalterne dei rom",
+          "url": "https://rivisteopen.unimc.it/index.php/spc/article/download/4095/7559/29351#page=6",
+          "by": {
+            "it": "Chiara Nencioni · Storia e problemi contemporanei, 95",
+            "en": "Chiara Nencioni · Storia e problemi contemporanei, 95",
+            "sl": "Chiara Nencioni · Storia e problemi contemporanei, 95"
+          },
+          "date": "2024 · 73–87",
+          "detail": {
+            "it": "Ricostruisce il confino della famiglia Levakovich a Mangone dall’autobiografia del 1975, ne segnala la mediazione di Giorgio Ausenda e avverte che alcuni dettagli possono essere distorti.",
+            "en": "Reconstructs the Levakovich family’s banishment to Mangone from the 1975 autobiography, notes Giorgio Ausenda’s mediation and warns that some details may be distorted.",
+            "sl": "Na podlagi avtobiografije iz leta 1975 rekonstruira konfinacijo družine Levakovich v Mangoneju, opozarja na posredovanje Giorgia Ausenda in na možnost, da so nekatere podrobnosti izkrivljene."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tossicia-e-gonars-1942",
+      "years": "1942–1943",
+      "placeId": "gonars",
+      "title": {
+        "it": "Tossicia e Gonars: itinerari diversi",
+        "en": "Tossicia and Gonars: different routes",
+        "sl": "Tossicia in Gonars: različni poti"
+      },
+      "paragraphs": [
+        {
+          "it": "Bravi e Bassoli collegano Tossicia al progetto fascista di allontanamento di Rom e Sinti dall’Istria e citano la testimonianza di Rave Hudorovic: un gruppo di circa cinquanta Sinti, con la famiglia della moglie, fu fermato a Rasuplje, condotto a Lubiana e poi trasferito in treno a Tossicia. Il passo non localizza Rasuplje né dimostra l’origine istriana della famiglia di Rave. Attesta il nesso più ampio formulato dagli autori, ma non consente di assegnare una provenienza precisa a ogni nucleo internato.",
+          "en": "Bravi and Bassoli link Tossicia to the Fascist campaign to remove Roma and Sinti from Istria, and cite Rave Hudorovic’s testimony: a group of about fifty Sinti, including his wife’s family, was stopped at Rasuplje, taken to Ljubljana and then transferred by train to Tossicia. The passage does not locate Rasuplje or establish that Rave’s family came from Istria. It supports the broader connection made by the authors, but not a precise origin for every family interned there.",
+          "sl": "Bravi in Bassoli povežeta Tossicio s fašistično politiko odstranjevanja Romov in Sintov iz Istre ter navedeta pričevanje Rava Hudorovica: skupino približno petdesetih Sintov, med njimi ženino družino, so ustavili v kraju Rasuplje, jo odpeljali v Ljubljano in nato z vlakom premestili v Tossicio. Odlomek ne določa, kje ležijo Rasuplje, niti ne dokazuje, da je bila Ravova družina iz Istre. Potrjuje širšo povezavo, ki jo opredelita avtorja, ne omogoča pa natančne določitve izvora vsake internirane družine."
+        },
+        {
+          "it": "Bravi e Bassoli indicano 35 arrivi da Lubiana a Tossicia il 22 giugno 1942, altri arrivi in luglio e 115 presenze nell’autunno. Riferiscono inoltre che una lista di 108 nomi del campo fu pubblicata per la prima volta nel 1985. Sono un primo arrivo, una stima delle presenze e un elenco nominativo: non sono misure intercambiabili e non danno un totale certo. Il prefetto istriano Berti dichiarò nello stesso anno che in Istria non restavano Rom; la frase è una dichiarazione amministrativa, non un elenco di destinazioni individuali.",
+          "en": "Bravi and Bassoli report 35 arrivals from Ljubljana at Tossicia on 22 June 1942, more arrivals in July, and 115 people present in autumn. They also note that a list of 108 names from the camp was first published in 1985. These are an initial arrival group, an autumn headcount and a nominal list; they are not interchangeable measures and do not establish one definitive total. That year, Istrian prefect Berti declared that no Roma remained in Istria; this was an administrative statement, not a list of individual destinations.",
+          "sl": "Bravi in Bassoli navajata, da je 22. junija 1942 iz Ljubljane v Tossicio prispelo 35 ljudi, julija pa še drugi; jeseni je bilo v taborišču 115 oseb. Omenita tudi seznam 108 imen iz taborišča, ki je bil prvič objavljen leta 1985. Gre za prvo skupino, jesensko število in imenski seznam, zato podatki niso neposredno primerljivi in ne določajo enega dokončnega skupnega števila. Istrski prefekt Berti je istega leta izjavil, da v Istri ni več Romov; to je upravna izjava, ne seznam posameznih destinacij."
+        },
+        {
+          "it": "Una seconda testimonianza riguarda la famiglia Hudorovic. Giorgio Bezzecchi raccontò che i suoi familiari furono arrestati in Slovenia e internati a Tossicia; identificò il padre come Mirko, registrato all’anagrafe con il nome Goffredo, nato a Postumia nel 1939. La memoria del pianto della madre nel campo è attribuita al padre, Goffredo. Il volume UNAR distingue così il racconto del figlio dall’esperienza vissuta dal genitore.",
+          "en": "A second account concerns the Hudorovic family. Giorgio Bezzecchi said that his family was arrested in Slovenia and interned at Tossicia; he identified his father as Mirko, registered under the name Goffredo and born in Postumia in 1939. The memory of his mother crying in the camp is attributed to Goffredo. The UNAR volume thus distinguishes the son’s account from his father’s lived experience.",
+          "sl": "Drugo pričevanje zadeva družino Hudorovic. Giorgio Bezzecchi je povedal, da so njegovo družino aretirali v Sloveniji in internirali v Tossicii; očeta je predstavil kot Mirka, v matičnem registru vpisanega z imenom Goffredo, rojenega leta 1939 v Postojni. Spomin na materin jok v taborišču pripisuje očetu Goffredu. Publikacija UNAR tako ločuje sinovo pripoved od očetove izkušnje."
+        },
+        {
+          "it": "Gonars documenta un percorso diverso: Stanka e Francesco Brajdic arrivarono dalla provincia di Lubiana nel 1942 insieme alla madre Maria e ad altri fratelli. Bravi e Bassoli e la biografia di Paola Trevisan collocano qui una fase dell’internamento della famiglia. Il campo ospitava anche migliaia di civili sloveni e croati: la presenza rom non lo rende un campo riservato ai Rom e ai Sinti, e questa internazione fascista va distinta dalla deportazione nazista successiva.",
+          "en": "Gonars documents a different route: Stanka and Francesco Brajdic arrived from the Province of Ljubljana in 1942 with their mother Maria and other siblings. Bravi and Bassoli and Paola Trevisan’s biography place one stage of the family’s internment here. The camp also held thousands of Slovenian and Croatian civilians: Roma presence did not make it a camp reserved for Roma and Sinti, and this Fascist internment must be distinguished from the later Nazi deportation.",
+          "sl": "Gonars dokumentira drugo pot: Stanka in Francesco Brajdic sta leta 1942 prišla iz Ljubljanske pokrajine z materjo Mario in drugimi sorojenci. Bravi in Bassoli ter biografija Paole Trevisan tu umestijo eno od obdobij internacije družine. V taborišču je bilo tudi več tisoč slovenskih in hrvaških civilistov: prisotnost Romov ni pomenila, da je bilo taborišče namenjeno samo Romom in Sintom. Fašistično internacijo je treba ločiti od poznejše nacistične deportacije."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.ilibridiemil.it/images/Image/Copertine_Emil/2013/2013_26_8Porrajmos.pdf"
+        ],
+        [
+          "https://www.ilibridiemil.it/images/Image/Copertine_Emil/2013/2013_26_8Porrajmos.pdf"
+        ],
+        [
+          "https://unar.it/portale/documents/20125/2567bc23-6037-357c-6fe9-f4b1488092f6#page=38"
+        ],
+        [
+          "https://www.ilibridiemil.it/images/Image/Copertine_Emil/2013/2013_26_8Porrajmos.pdf",
+          "https://encyclopaedia-gsr.eu/lemma/braidich-maria-en-1-0/"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Il Porrajmos in Italia. La persecuzione di rom e sinti durante il fascismo",
+          "url": "https://www.ilibridiemil.it/images/Image/Copertine_Emil/2013/2013_26_8Porrajmos.pdf",
+          "by": {
+            "it": "Luca Bravi e Matteo Bassoli",
+            "en": "Luca Bravi and Matteo Bassoli",
+            "sl": "Luca Bravi in Matteo Bassoli"
+          },
+          "date": "2013 · 75–79",
+          "detail": {
+            "it": "Alle pp. 75–78 tratta Tossicia e Gonars, riporta la testimonianza di Rave Hudorovic, gli arrivi da Lubiana, le presenze a Tossicia e l’elenco di 108 nomi; distingue inoltre Maria Brajdic, madre di Stanka, da una diversa persona omonima nell’elenco dei morti di Gonars.",
+            "en": "Pages 75–78 discuss Tossicia and Gonars, reproduce Rave Hudorovic’s testimony, report arrivals from Ljubljana and Tossicia headcounts, and identify a list of 108 names. The authors also distinguish Stanka’s mother Maria Brajdic from a different person of the same name in Gonars’s death register.",
+            "sl": "Strani 75–78 obravnavajo Tossicio in Gonars, navajajo pričevanje Rava Hudorovica, prihode iz Ljubljane, število interniranih v Tossicii in seznam 108 imen. Avtorja ločita tudi Stankino mater Mario Brajdic od druge osebe z enakim imenom v seznamu umrlih v Gonarsu."
+          }
+        },
+        {
+          "title": "Maria Braidich",
+          "url": "https://encyclopaedia-gsr.eu/lemma/braidich-maria-en-1-0/",
+          "by": {
+            "it": "Paola Trevisan · Forschungsstelle Antiziganismus, Università di Heidelberg",
+            "en": "Paola Trevisan · Research Centre on Antigypsyism, Heidelberg University",
+            "sl": "Paola Trevisan · Raziskovalno središče za antigipsizem, Univerza v Heidelbergu"
+          },
+          "date": "2025-09-03",
+          "detail": {
+            "it": "Voce biografica firmata da Paola Trevisan. Cita il fascicolo di ricerca Arolsen 1.119.626 per Maria Braidich e indica gli archivi consultati: ANED, Udine, intervista del 10 luglio 1981; testimonianza audio di Stanka Braidich del 2005.",
+            "en": "Biographical entry signed by Paola Trevisan. It cites Arolsen tracing file 1.119.626 for Maria Braidich and identifies its sources: ANED Udine, interview dated 10 July 1981, and Stanka Braidich’s 2005 audio testimony.",
+            "sl": "Biografski zapis s podpisom Paole Trevisan. Navaja iskalni spis Arolsen 1.119.626 za Mario Braidich ter uporabljene vire: intervju ANED v Vidmu z dne 10. julija 1981 in Stankino zvočno pričevanje iz leta 2005."
+          }
+        },
+        {
+          "title": "Attraversare Auschwitz. Storie di rom e sinti: identità, memorie, antiziganismo",
+          "url": "https://unar.it/portale/documents/20125/2567bc23-6037-357c-6fe9-f4b1488092f6#page=38",
+          "by": {
+            "it": "Eva Rizzin (a cura di) · UNAR",
+            "en": "Edited by Eva Rizzin · UNAR",
+            "sl": "Uredila Eva Rizzin · UNAR"
+          },
+          "date": {
+            "it": "2020, pp. 38–39 e 74",
+            "en": "2020, pp. 38–39 and 74",
+            "sl": "2020, str. 38–39 in 74"
+          },
+          "detail": {
+            "it": "Il contributo di Giorgio Bezzecchi racconta l’arresto della famiglia in Slovenia, l’internamento a Tossicia e il cambio del cognome Hudorovic/Bezzecchi; una sezione riporta la testimonianza video di Goffredo Mirko Bezzecchi.",
+            "en": "Giorgio Bezzecchi’s account describes his family’s arrest in Slovenia, internment at Tossicia and the Hudorovic/Bezzecchi surname change; another section cites Goffredo Mirko Bezzecchi’s video testimony.",
+            "sl": "Prispevek Giorgia Bezzecchija opisuje aretacijo družine v Sloveniji, internacijo v Tossicii in spremembo priimka Hudorovic/Bezzecchi; drug razdelek navaja videopričevanje Goffreda Mirka Bezzecchija."
+          }
+        }
+      ]
+    },
+    {
+      "id": "maria-braidich-da-gonars-a-ravensbruck",
+      "years": "1942–1945",
+      "placeId": "gonars",
+      "title": {
+        "it": "Maria Braidich: da Gonars a Ravensbrück",
+        "en": "Maria Braidich: from Gonars to Ravensbrück",
+        "sl": "Maria Braidich: iz Gonarsa v Ravensbrück"
+      },
+      "people": [
+        "maria-braidich"
+      ],
+      "paragraphs": [
+        {
+          "it": "Nel 1942 soldati italiani arrestarono Maria Braidich e i figli, li rinchiusero nel carcere di Lubiana e li trasferirono al campo fascista di Arbe (Rab). La famiglia vi rimase quattro mesi in tende e con poco cibo. La biografia di Trevisan attribuisce ai gesti di un cuoco del campo la sopravvivenza dei bambini.",
+          "en": "In 1942 Italian soldiers arrested Maria Braidich and her children, imprisoned them in Ljubljana prison and transferred them to the Fascist camp at Arbe (Rab). The family remained there for four months in tents with little food. Trevisan’s biography credits a camp cook’s help with the children’s survival.",
+          "sl": "Leta 1942 so italijanski vojaki aretirali Mario Braidich in njene otroke, jih zaprli v ljubljanski zapor in premestili v fašistično taborišče Arbe (Rab). Družina je tam štiri mesece živela v šotorih in z malo hrane. Po biografiji Trevisan so otroci preživeli tudi zaradi pomoči enega od kuharjev v taborišču."
+        },
+        {
+          "it": "Nell’autunno 1942 Maria e i figli furono trasferiti a Gonars. Dormivano in baracche e ricevevano razioni insufficienti e di cattiva qualità. Gonars fu un campo d’internamento fascista per civili di provenienze diverse, non un campo nazista; la presenza della famiglia Braidich si ricostruisce anche dalla testimonianza di Stanka.",
+          "en": "In autumn 1942 Maria and her children were transferred to Gonars. They slept in barracks and received insufficient, poor-quality food. Gonars was a Fascist internment camp for civilians from different places, not a Nazi camp; the Braidich family’s presence is also documented through Stanka’s testimony.",
+          "sl": "Jeseni 1942 so Mario in otroke premestili v Gonars. Spali so v barakah in dobivali premalo hrane slabe kakovosti. Gonars je bilo fašistično taborišče za internacijo civilistov z različnih območij, ne nacistično taborišče; prisotnost družine Braidich dokumentira tudi Stankino pričevanje."
+        },
+        {
+          "it": "Dopo l’armistizio dell’8 settembre 1943, gli internati poterono lasciare il campo. Maria e i figli percorsero a piedi le campagne friulane e si mantennero con il piccolo commercio. In seguito la polizia tedesca arrestò Maria, la condusse alle caserme “Piave” di Palmanova e la trasferì nel carcere di Udine, dove rimase circa un mese.",
+          "en": "After the armistice of 8 September 1943, internees were able to leave the camp. Maria and her children travelled on foot through the Friulian countryside and made a living by peddling. German police later arrested Maria, took her to the “Piave” barracks in Palmanova and transferred her to Udine prison, where she remained for about a month.",
+          "sl": "Po premirju 8. septembra 1943 so interniranci lahko zapustili taborišče. Maria in otroci so peš prehodili furlansko podeželje in se preživljali z drobno trgovino. Pozneje je nemška policija Mario aretirala, jo odpeljala v vojašnico »Piave« v Palmanovi in premestila v videmski zapor, kjer je ostala približno mesec dni."
+        },
+        {
+          "it": "L’11 gennaio 1945 il trasporto per Ravensbrück partì da Trieste con una fermata a Udine. Sulla lista erano indicati circa quaranta deportati classificati come “politici”. Trevisan cita il fascicolo di ricerca Arolsen n. 1.119.626 per Maria Braidich; riferisce inoltre che fra febbraio e marzo le tre donne rom del trasporto furono trasferite a Bergen-Belsen e liberate il 15 aprile. Dopo la liberazione Maria tornò a Lubiana e poi in Italia, dove ritrovò i figli.",
+          "en": "On 11 January 1945, the transport to Ravensbrück left Trieste with a stop in Udine. The list designated about forty deportees as “political.” Trevisan cites Arolsen tracing file no. 1.119.626 for Maria Braidich; she also reports that the three Roma women on the transport were transferred to Bergen-Belsen between February and March and liberated on 15 April. After liberation Maria returned to Ljubljana and then went to Italy, where she found her children.",
+          "sl": "11. januarja 1945 je transport za Ravensbrück odpeljal iz Trsta in se ustavil v Vidmu. Na seznamu je bilo približno štirideset deportirancev označenih kot »politični«. Trevisan navaja iskalni spis Arolsen št. 1.119.626 za Mario Braidich; poroča tudi, da so tri Romkinje s transporta med februarjem in marcem premestili v Bergen-Belsen in jih 15. aprila osvobodili. Po osvoboditvi se je Maria vrnila v Ljubljano, nato pa odšla v Italijo, kjer je našla otroke."
+        },
+        {
+          "it": "Negli anni Ottanta Maria fu intervistata a Udine dalla partigiana Rosa Cantoni, anche lei superstite di Ravensbrück. L’intervista ANED fu raccolta il 10 luglio 1981 e pubblicata nel 1984. Nel 2005 la figlia Stanka raccontò la storia della famiglia al documentarista Andrea Giuseppini, per l’audio-documentario Le storie di Stanka e Maria. Trevisan non conosce la data né il luogo della morte di Maria.",
+          "en": "In the 1980s Maria was interviewed in Udine by partisan Rosa Cantoni, also a Ravensbrück survivor. The ANED interview was collected on 10 July 1981 and published in 1984. In 2005, Maria’s daughter Stanka told the family’s story to documentarian Andrea Giuseppini for the audio documentary Le storie di Stanka e Maria. Trevisan does not know the date or place of Maria’s death.",
+          "sl": "V osemdesetih letih je Mario v Vidmu intervjuvala partizanka Rosa Cantoni, tudi sama preživela iz Ravensbrücka. Intervju ANED so zbrali 10. julija 1981 in objavili leta 1984. Leta 2005 je Mariina hči Stanka dokumentaristu Andrei Giuseppiniju povedala družinsko zgodbo za zvočni dokumentarec Le storie di Stanka e Maria. Trevisan ne pozna datuma ali kraja Mariine smrti."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://encyclopaedia-gsr.eu/lemma/braidich-maria-en-1-0/"
+        ],
+        [
+          "https://encyclopaedia-gsr.eu/lemma/braidich-maria-en-1-0/"
+        ],
+        [
+          "https://encyclopaedia-gsr.eu/lemma/braidich-maria-en-1-0/"
+        ],
+        [
+          "https://encyclopaedia-gsr.eu/lemma/braidich-maria-en-1-0/"
+        ],
+        [
+          "https://encyclopaedia-gsr.eu/lemma/braidich-maria-en-1-0/",
+          "https://www.librerie.coop/libri/9791280409034-le-storie-di-stanka-e-maria-traccestudio/"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Maria Braidich",
+          "url": "https://encyclopaedia-gsr.eu/lemma/braidich-maria-en-1-0/",
+          "by": {
+            "it": "Paola Trevisan · Forschungsstelle Antiziganismus, Università di Heidelberg",
+            "en": "Paola Trevisan · Research Centre on Antigypsyism, Heidelberg University",
+            "sl": "Paola Trevisan · Raziskovalno središče za antigipsizem, Univerza v Heidelbergu"
+          },
+          "date": "2025-09-03",
+          "detail": {
+            "it": "Voce biografica firmata da Paola Trevisan. Cita il fascicolo di ricerca Arolsen 1.119.626 per Maria Braidich e indica gli archivi consultati: ANED, Udine, intervista del 10 luglio 1981; testimonianza audio di Stanka Braidich del 2005.",
+            "en": "Biographical entry signed by Paola Trevisan. It cites Arolsen tracing file 1.119.626 for Maria Braidich and identifies its sources: ANED Udine, interview dated 10 July 1981, and Stanka Braidich’s 2005 audio testimony.",
+            "sl": "Biografski zapis s podpisom Paole Trevisan. Navaja iskalni spis Arolsen 1.119.626 za Mario Braidich ter uporabljene vire: intervju ANED v Vidmu z dne 10. julija 1981 in Stankino zvočno pričevanje iz leta 2005."
+          }
+        },
+        {
+          "title": "Le storie di Stanka e Maria",
+          "url": "https://www.librerie.coop/libri/9791280409034-le-storie-di-stanka-e-maria-traccestudio/",
+          "by": {
+            "it": "Andrea Giuseppini · tracce.studio",
+            "en": "Andrea Giuseppini · tracce.studio",
+            "sl": "Andrea Giuseppini · tracce.studio"
+          },
+          "date": "2021 · EAN 9791280409034",
+          "detail": {
+            "it": "Catalogo del rivenditore per l’edizione MP3 scaricabile dell’audio-documentario con le testimonianze di Stanka e Maria. È un’edizione commerciale, non un file libero da ripubblicare; la pagina è una destinazione navigabile per ascolto e acquisto.",
+            "en": "Retail catalogue for a downloadable MP3 edition of the audio documentary, including testimonies by Stanka and Maria. This is a commercial edition, not a file licensed for republication; the page provides a navigable listening and purchase destination.",
+            "sl": "Katalog prodajalca za prenosno izdajo MP3 zvočnega dokumentarca s pričevanjema Stanke in Marie. Gre za komercialno izdajo, ne za datoteko, ki bi jo bilo mogoče prosto ponovno objaviti; stran omogoča dostop do nakupa in poslušanja."
+          }
+        },
+        {
+          "title": "Le storie di Stanka e Maria",
+          "url": "https://www.audible.it/pd/Le-storie-di-Stanka-e-Maria-Audiolibri/B09W37HG3M",
+          "by": {
+            "it": "Andrea Giuseppini · tracce.studio / Audible",
+            "en": "Andrea Giuseppini · tracce.studio / Audible",
+            "sl": "Andrea Giuseppini · tracce.studio / Audible"
+          },
+          "date": "2022",
+          "detail": {
+            "it": "Pagina prodotto dell’audiolibro integrale, della durata di circa un’ora; la disponibilità e il prezzo possono cambiare.",
+            "en": "Product page for the full audiobook, about one hour long; availability and price may change.",
+            "sl": "Stran izdelka za celoten zvočni dokumentarec, dolg približno eno uro; razpoložljivost in cena se lahko spremenita."
+          }
+        },
+        {
+          "title": "Il Porrajmos in Italia. La persecuzione di rom e sinti durante il fascismo",
+          "url": "https://www.ilibridiemil.it/images/Image/Copertine_Emil/2013/2013_26_8Porrajmos.pdf",
+          "by": {
+            "it": "Luca Bravi e Matteo Bassoli",
+            "en": "Luca Bravi and Matteo Bassoli",
+            "sl": "Luca Bravi in Matteo Bassoli"
+          },
+          "date": "2013 · 77–78",
+          "detail": {
+            "it": "Integra la ricostruzione della famiglia Brajdic a Gonars e distingue la madre di Stanka da una diversa Maria Brajdic registrata fra i morti del campo.",
+            "en": "Adds context on the Brajdic family at Gonars and distinguishes Stanka’s mother from a different Maria Brajdic listed among the camp’s dead.",
+            "sl": "Dopolnjuje rekonstrukcijo družine Brajdic v Gonarsu in loči Stankino mater od druge Marie Brajdic v seznamu umrlih v taborišču."
+          }
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Come si incrociano testimonianze e archivi",
+          "en": "How testimony and records meet",
+          "sl": "Kako se povezujejo pričevanja in dokumenti"
+        },
+        "body": {
+          "it": "Trevisan cita il fascicolo Arolsen 1.119.626 per Maria Braidich e l’intervista ANED del 10 luglio 1981; riferisce inoltre la testimonianza audio di Stanka del 2005. Le fonti scrivono il cognome anche come Brajdic o Brajdich: qui si segue la forma della voce biografica. Trevisan indica che la data e il luogo della morte di Maria sono ignoti. Non è stato verificato un permalink pubblico diretto al fascicolo Arolsen.",
+          "en": "Trevisan cites Arolsen file 1.119.626 for Maria Braidich and the ANED interview dated 10 July 1981; she also records Stanka’s 2005 audio testimony. Sources also spell the surname Brajdic or Brajdich; this profile follows the spelling in Trevisan’s entry. The date and place of Maria’s death are unknown. A direct public permalink to the Arolsen file was not verified.",
+          "sl": "Trevisan navaja spis Arolsen 1.119.626 za Mario Braidich in intervju ANED z dne 10. julija 1981; zapiše tudi Stankino zvočno pričevanje iz leta 2005. Viri priimek zapisujejo tudi Brajdic ali Brajdich; ta profil sledi obliki v Trevisaninem zapisu. Datum in kraj Mariine smrti nista znana. Neposredne javne povezave do spisa Arolsen nismo preverili."
+        },
+        "sourceUrl": "https://encyclopaedia-gsr.eu/lemma/braidich-maria-en-1-0/"
+      },
+      "useStudyImage": false,
+      "timeline": {
+        "before": "pupoviolence",
+        "beforeWhen": "Maggio–giugno 1945",
+        "sortDate": "1945-01-11",
+        "when": {
+          "it": "11 gennaio 1945",
+          "en": "11 January 1945",
+          "sl": "11. januar 1945"
+        },
+        "era": "occupazioni",
+        "title": {
+          "it": "Maria Braidich sul trasporto per Ravensbrück",
+          "en": "Maria Braidich on the transport to Ravensbrück",
+          "sl": "Maria Braidich na transportu v Ravensbrück"
+        },
+        "description": {
+          "it": "Il convoglio partì da Trieste e fece sosta a Udine. La ricostruzione di Paola Trevisan identifica Maria attraverso la documentazione di ricerca del dopoguerra e la sua testimonianza.",
+          "en": "The train left Trieste / Trst and stopped in Udine / Videm. Paola Trevisan traces Maria’s deportation using postwar tracing records and Maria’s own testimony.",
+          "sl": "Vlak je odpeljal iz Trsta in se ustavil v Vidmu. Paola Trevisan je Mariino deportacijo raziskala s pomočjo povojnega iskalnega spisa in Mariinega pričevanja."
+        },
+        "sourceUrl": "https://encyclopaedia-gsr.eu/lemma/braidich-maria-en-1-0/"
+      }
+    },
+    {
+      "id": "segnaletica-gonars",
+      "placeId": "gonars",
+      "years": "2009",
+      "people": [
+        "maria-braidich"
+      ],
+      "title": {
+        "it": "Chi è nominato sul cartello di Gonars?",
+        "en": "Who does the sign in Gonars name?",
+        "sl": "Koga omenja kažipot v Gonarsu?"
+      },
+      "paragraphs": [
+        {
+          "it": "Una fotografia del 9 settembre 2009 mostra tre frecce affacciate sulla stessa strada. La scuola dell’infanzia e il cimitero sono indicati in italiano e friulano. Sulla terza freccia, marrone, il testo italiano indirizza al sacrario degli internati sloveni e croati e reca le date 1942–43.",
+          "en": "A photograph taken on 9 September 2009 shows three arrows pointing the same way. The nursery school and the cemetery are labelled in Italian and Friulian. The brown sign in Italian directs passers-by to a memorial for Slovene and Croatian internees and gives the dates 1942–43.",
+          "sl": "Fotografija z dne 9. septembra 2009 prikazuje tri puščice, obrnjene v isto smer. Vrtec in pokopališče sta označena v italijanščini in furlanščini. Rjava tabla v italijanščini usmerja obiskovalce k spomeniku slovenskim in hrvaškim internirancem ter navaja leti 1942–43."
+        },
+        {
+          "it": "Sul cartello non compaiono nomi di persone. Per seguire Maria e sua figlia Stanka occorre passare dalla memoria pubblica alle testimonianze e alle carte che Paola Trevisan identifica nella sua biografia. Ciascuna fonte risponde a una domanda diversa: dove si commemora il campo, chi vi fu rinchiuso, che cosa poté raccontare in seguito.",
+          "en": "The sign gives no personal names. Maria and her daughter Stanka can be traced through the testimony and records identified by Paola Trevisan. The photograph locates an act of public commemoration. The other sources identify people who were held in the camp and what they later recalled.",
+          "sl": "Na kažipotu ni osebnih imen. Mariini in Stankini poti lahko sledimo s pričevanji in dokumenti, ki jih v biografiji navaja Paola Trevisan. Fotografija kaže, kako se taborišča spominjajo v javnem prostoru. Drugi viri pripovedujejo, kdo je bil tam zaprt in česa se je spominjal."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Directions_to_concentration_camp.JPG",
+          "title": "Directions to concentration camp.JPG",
+          "by": "Svabo · Wikimedia Commons",
+          "date": "2009-09-09",
+          "detail": {
+            "it": "Fotografia del cartello stradale scattata a Gonars. Il titolo del file è quello scelto dal fotografo. Il testo leggibile sulla freccia indica specificamente il sacrario.",
+            "en": "Road sign photographed in Gonars. The photographer supplied the file title. The words visible on the arrow refer specifically to the memorial.",
+            "sl": "Fotografija kažipota v Gonarsu. Ime datoteke je izbral fotograf. Besedilo na puščici izrecno označuje spomenik."
+          }
+        },
+        {
+          "title": "Maria Braidich",
+          "url": "https://encyclopaedia-gsr.eu/lemma/braidich-maria-en-1-0/",
+          "by": {
+            "it": "Paola Trevisan · Forschungsstelle Antiziganismus, Università di Heidelberg",
+            "en": "Paola Trevisan · Research Centre on Antigypsyism, Heidelberg University",
+            "sl": "Paola Trevisan · Raziskovalno središče za antigipsizem, Univerza v Heidelbergu"
+          },
+          "date": "2025-09-03",
+          "detail": {
+            "it": "Voce biografica firmata da Paola Trevisan. Cita il fascicolo di ricerca Arolsen 1.119.626 per Maria Braidich e indica gli archivi consultati: ANED, Udine, intervista del 10 luglio 1981; testimonianza audio di Stanka Braidich del 2005.",
+            "en": "Biographical entry signed by Paola Trevisan. It cites Arolsen tracing file 1.119.626 for Maria Braidich and identifies its sources: ANED Udine, interview dated 10 July 1981, and Stanka Braidich’s 2005 audio testimony.",
+            "sl": "Biografski zapis s podpisom Paole Trevisan. Navaja iskalni spis Arolsen 1.119.626 za Mario Braidich ter uporabljene vire: intervju ANED v Vidmu z dne 10. julija 1981 in Stankino zvočno pričevanje iz leta 2005."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://commons.wikimedia.org/wiki/File:Directions_to_concentration_camp.JPG"
+        ],
+        [
+          "https://encyclopaedia-gsr.eu/lemma/braidich-maria-en-1-0/"
+        ]
+      ],
+      "facsimile": {
+        "src": "assets/gonars-sacrario-2009-1280.webp",
+        "width": 1280,
+        "height": 960,
+        "title": {
+          "it": "Leggi il cartello nella fotografia",
+          "en": "Read the wording on the sign",
+          "sl": "Preberite besedilo na kažipotu"
+        },
+        "alt": {
+          "it": "Tre frecce a destra per la scuola dell’infanzia, il cimitero e il sacrario. Sul cartello marrone si legge «Sacrario internati sloveni e croati 1942-43».",
+          "en": "Three right arrows point to a nursery school, the cemetery and a memorial. The brown sign reads “Sacrario internati sloveni e croati 1942-43”.",
+          "sl": "Tri puščice kažejo desno proti vrtcu, pokopališču in spomeniku. Na rjavi tabli piše »Sacrario internati sloveni e croati 1942-43«."
+        },
+        "url": "https://commons.wikimedia.org/wiki/File:Directions_to_concentration_camp.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "caption": {
+          "it": "Svabo, Gonars, 9 settembre 2009. Fotografia ridimensionata per la lettura sul telefono.",
+          "en": "Svabo, Gonars, 9 September 2009. Photograph resized for mobile viewing.",
+          "sl": "Svabo, Gonars, 9. september 2009. Fotografija je pomanjšana za ogled na telefonu."
+        },
+        "sourceLabel": {
+          "it": "Fotografia originale",
+          "en": "Original photograph",
+          "sl": "Izvirna fotografija"
+        },
+        "catalogue": {
+          "id": "gonars-sacrario-2009",
+          "originalTitle": "Directions to concentration camp.JPG",
+          "title": {
+            "it": "Il cartello per il sacrario di Gonars, 2009",
+            "en": "The sign for the Gonars memorial, 2009",
+            "sl": "Kažipot k spomeniku v Gonarsu, 2009"
+          },
+          "by": "Svabo · Wikimedia Commons",
+          "date": "2009-09-09",
+          "topic": "Ritratti e luoghi",
+          "note": {
+            "it": "Fotografia del cartello stradale scattata a Gonars. Il titolo del file è quello scelto dal fotografo. Il testo leggibile sulla freccia indica specificamente il sacrario.",
+            "en": "Road sign photographed in Gonars. The photographer supplied the file title. The words visible on the arrow refer specifically to the memorial.",
+            "sl": "Fotografija kažipota v Gonarsu. Ime datoteke je izbral fotograf. Besedilo na puščici izrecno označuje spomenik."
+          },
+          "rights": {
+            "it": "Svabo ha pubblicato il file con licenza CC BY-SA 3.0. Riduzione, conversione WebP e ritaglio della sola immagine di condivisione sono distribuiti con la stessa licenza.",
+            "en": "Svabo released the file under CC BY-SA 3.0. Resized WebP files and the cropped sharing image carry the same licence.",
+            "sl": "Svabo je fotografijo objavil z licenco CC BY-SA 3.0. Pomanjšani datoteki WebP in izrez za deljenje so objavljeni pod isto licenco."
+          },
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      }
+    }
+  ],
+  "publishedOn": "2026-12-02",
+  "people": [
+    {
+      "id": "maria-braidich",
+      "name": "Maria Braidich",
+      "placeId": "gonars",
+      "era": "occupazioni",
+      "when": "1903/04–?",
+      "publishedOn": "2026-12-02",
+      "place": {
+        "it": "Gonars, Udine e Ravensbrück",
+        "en": "Gonars, Udine / Videm and Ravensbrück",
+        "sl": "Gonars, Videm in Ravensbrück"
+      },
+      "title": {
+        "it": "Maria Braidich: una famiglia tra Gonars e Ravensbrück",
+        "en": "Maria Braidich: a family’s path from Gonars to Ravensbrück",
+        "sl": "Maria Braidich: družinska pot od Gonarsa do Ravensbrücka"
+      },
+      "intro": {
+        "it": "Romni nata a Gor Lakovnice, Maria fu internata con i figli nei campi fascisti di Arbe e Gonars. Dopo l’armistizio la polizia tedesca la arrestò di nuovo; nel 1945 fu deportata a Ravensbrück e poi trasferita a Bergen-Belsen. La voce della figlia Stanka e un’intervista conservata dall’ANED documentano la memoria della famiglia.",
+        "en": "A Roma woman born in Gor Lakovnice, Maria was interned with her children at the Fascist camps of Arbe and Gonars. After the armistice, German police arrested her again; in 1945 she was deported to Ravensbrück and later transferred to Bergen-Belsen. Her daughter Stanka’s testimony and an ANED interview document the family’s memory.",
+        "sl": "Romkinja, rojena v Gor Lakovnicah, je bila Maria z otroki internirana v fašističnih taboriščih Arbe in Gonars. Po premirju jo je znova aretirala nemška policija; leta 1945 so jo deportirali v Ravensbrück in nato premestili v Bergen-Belsen. Pričevanje njene hčere Stanke in intervju v arhivu ANED dokumentirata družinski spomin."
+      },
+      "headings": [
+        {
+          "it": "Una famiglia a Gor Lakovnice",
+          "en": "A family in Gor Lakovnice",
+          "sl": "Družina v Gor Lakovnicah"
+        },
+        {
+          "it": "Prigionia ad Arbe",
+          "en": "Imprisoned at Arbe",
+          "sl": "Ujetništvo v Arbeju"
+        },
+        {
+          "it": "Quattro mesi a Gonars",
+          "en": "Four months at Gonars",
+          "sl": "Štirje meseci v Gonarsu"
+        },
+        {
+          "it": "Dopo l’armistizio",
+          "en": "After the armistice",
+          "sl": "Po premirju"
+        },
+        {
+          "it": "Da Trieste a Bergen-Belsen",
+          "en": "From Trieste to Bergen-Belsen",
+          "sl": "Iz Trsta v Bergen-Belsen"
+        },
+        {
+          "it": "Le voci della madre e della figlia",
+          "en": "A mother’s and daughter’s testimony",
+          "sl": "Pričevanji matere in hčere"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Paola Trevisan colloca la nascita di Maria Braidich il 22 gennaio 1904 a Gor Lakovnice, oggi Gorenje Lakovnice presso Novo Mesto, in Slovenia; altre fonti indicano il 1903. I suoi genitori, Rom, erano commercianti itineranti nell’area di Lubiana. Maria sposò un uomo non rom, il cui nome non è documentato nella scheda: dopo l’annessione italiana della provincia di Lubiana, egli entrò nella Resistenza slovena. Trevisan riferisce che Maria si occupò della famiglia e dei figli.",
+          "en": "Paola Trevisan dates Maria Braidich’s birth to 22 January 1904 in Gor Lakovnice, now Gorenje Lakovnice near Novo Mesto, Slovenia; other sources give 1903. Her Roma parents were itinerant traders in the Ljubljana area. Maria married a non-Roma man whose name is not documented in the entry; after Italy annexed the Province of Ljubljana, he joined the Slovenian resistance. Trevisan says Maria cared for her family and children.",
+          "sl": "Paola Trevisan navaja, da se je Maria Braidich rodila 22. januarja 1904 v Gor Lakovnicah, današnjih Gorenjih Lakovnicah pri Novem mestu v Sloveniji; drugi viri navajajo leto 1903. Njena romska starša sta bila potujoča trgovca na območju Ljubljane. Maria se je poročila z neromskim moškim, čigar ime v zapisu ni navedeno; po italijanski priključitvi Ljubljanske pokrajine se je pridružil slovenskemu odporniškemu gibanju. Trevisan navaja, da je Maria skrbela za družino in otroke."
+        },
+        {
+          "it": "Nel 1942 i soldati italiani arrestarono Maria e i figli e li rinchiusero nel carcere di Lubiana. Da lì li trasferirono al campo fascista di Arbe, in Dalmazia. Trevisan ricostruisce circa quattro mesi di internamento: la famiglia dormiva su pagliericci in tende e riceveva poco cibo. Un cuoco del campo riuscì a passare agli adulti e ai bambini qualcosa da mangiare.",
+          "en": "In 1942 Italian soldiers arrested Maria and her children and imprisoned them in Ljubljana prison. From there they were transferred to the Fascist camp at Arbe (Rab), in Dalmatia. Trevisan reconstructs about four months of internment: the family slept on straw in tents and received little food. A camp cook managed to give them something to eat.",
+          "sl": "Leta 1942 so italijanski vojaki aretirali Mario in otroke ter jih zaprli v ljubljanski zapor. Od tam so jih premestili v fašistično taborišče Arbe (Rab) v Dalmaciji. Trevisan rekonstruira približno štiri mesece internacije: družina je spala na slamnjačah v šotorih in dobivala malo hrane. Eden od kuharjev jim je občasno uspel dati nekaj hrane."
+        },
+        {
+          "it": "Nell’autunno 1942 Maria e i figli furono trasferiti a Gonars. Dormivano nelle baracche e ricevevano razioni insufficienti e di cattiva qualità. Trevisan indica Stanka come figlia di Maria; Bravi e Bassoli la identificano come una dei testimoni che raccontarono la propria esperienza nel campo. La madre di Stanka, Maria, è la protagonista di questa biografia.",
+          "en": "In autumn 1942, Maria and her children were transferred to Gonars. They slept in barracks and received insufficient, poor-quality rations. Trevisan identifies Stanka as Maria’s daughter; Bravi and Bassoli identify her as one of the witnesses who recounted her experience at the camp. Stanka’s mother, Maria, is the subject of this biography.",
+          "sl": "Jeseni 1942 so Mario in otroke premestili v Gonars. Spali so v barakah in dobivali premalo hrane slabe kakovosti. Trevisan navaja Stanko kot Mariino hčer; Bravi in Bassoli jo predstavita kot eno od prič, ki so pripovedovale o svoji izkušnji v taborišču. Stankina mati Maria je osrednja oseba te biografije."
+        },
+        {
+          "it": "Dopo l’armistizio dell’8 settembre 1943, gli internati poterono lasciare il campo. Maria e i figli percorsero a piedi le campagne friulane e si mantennero con il piccolo commercio. In seguito la polizia tedesca arrestò Maria, la condusse alle caserme “Piave” di Palmanova e la trasferì nel carcere di Udine, dove rimase circa un mese.",
+          "en": "After the armistice of 8 September 1943, internees were able to leave the camp. Maria and her children travelled on foot through the Friulian countryside and made a living by peddling. German police later arrested Maria, took her to the “Piave” barracks in Palmanova and transferred her to Udine prison, where she remained for about a month.",
+          "sl": "Po premirju 8. septembra 1943 so interniranci lahko zapustili taborišče. Maria in otroci so peš prehodili furlansko podeželje in se preživljali z drobno trgovino. Pozneje je nemška policija Mario aretirala, jo odpeljala v vojašnico »Piave« v Palmanovi in premestila v videmski zapor, kjer je ostala približno mesec dni."
+        },
+        {
+          "it": "L’11 gennaio 1945 il trasporto per Ravensbrück partì da Trieste con una fermata a Udine. Sulla lista erano indicati circa quaranta deportati classificati come “politici”. Trevisan cita il fascicolo di ricerca Arolsen n. 1.119.626 per Maria Braidich; riferisce inoltre che fra febbraio e marzo le tre donne rom del trasporto furono trasferite a Bergen-Belsen e liberate il 15 aprile. Dopo la liberazione Maria tornò a Lubiana e poi in Italia, dove ritrovò i figli.",
+          "en": "On 11 January 1945, the transport to Ravensbrück left Trieste with a stop in Udine. The list designated about forty deportees as “political.” Trevisan cites Arolsen tracing file no. 1.119.626 for Maria Braidich; she also reports that the three Roma women on the transport were transferred to Bergen-Belsen between February and March and liberated on 15 April. After liberation Maria returned to Ljubljana and then went to Italy, where she found her children.",
+          "sl": "11. januarja 1945 je transport za Ravensbrück odpeljal iz Trsta in se ustavil v Vidmu. Na seznamu je bilo približno štirideset deportirancev označenih kot »politični«. Trevisan navaja iskalni spis Arolsen št. 1.119.626 za Mario Braidich; poroča tudi, da so tri Romkinje s transporta med februarjem in marcem premestili v Bergen-Belsen in jih 15. aprila osvobodili. Po osvoboditvi se je Maria vrnila v Ljubljano, nato pa odšla v Italijo, kjer je našla otroke."
+        },
+        {
+          "it": "La figlia Stanka (1930–2005) raccontò la storia familiare ad Andrea Giuseppini nel 2005. Trevisan riferisce inoltre che Maria fu intervistata a Udine da Rosa Cantoni, partigiana e superstite di Ravensbrück, il 10 luglio 1981; l’intervista fu pubblicata nel 1984. La data e il luogo della morte di Maria restano ignoti.",
+          "en": "Maria’s daughter Stanka (1930–2005) told the family’s story to Andrea Giuseppini in 2005. Trevisan also reports that Maria was interviewed in Udine by Rosa Cantoni, a partisan and Ravensbrück survivor, on 10 July 1981; the interview was published in 1984. The date and place of Maria’s death remain unknown.",
+          "sl": "Mariina hči Stanka (1930–2005) je leta 2005 Andrei Giuseppiniju povedala družinsko zgodbo. Trevisan navaja tudi, da je Mario 10. julija 1981 v Vidmu intervjuvala Rosa Cantoni, partizanka in preživela iz Ravensbrücka; intervju je bil objavljen leta 1984. Datum in kraj Mariine smrti ostajata neznana."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://encyclopaedia-gsr.eu/lemma/braidich-maria-en-1-0/",
+          "https://www.ilibridiemil.it/images/Image/Copertine_Emil/2013/2013_26_8Porrajmos.pdf"
+        ],
+        [
+          "https://encyclopaedia-gsr.eu/lemma/braidich-maria-en-1-0/"
+        ],
+        [
+          "https://encyclopaedia-gsr.eu/lemma/braidich-maria-en-1-0/",
+          "https://www.ilibridiemil.it/images/Image/Copertine_Emil/2013/2013_26_8Porrajmos.pdf"
+        ],
+        [
+          "https://encyclopaedia-gsr.eu/lemma/braidich-maria-en-1-0/"
+        ],
+        [
+          "https://encyclopaedia-gsr.eu/lemma/braidich-maria-en-1-0/"
+        ],
+        [
+          "https://encyclopaedia-gsr.eu/lemma/braidich-maria-en-1-0/",
+          "https://www.librerie.coop/libri/9791280409034-le-storie-di-stanka-e-maria-traccestudio/"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Maria Braidich",
+          "url": "https://encyclopaedia-gsr.eu/lemma/braidich-maria-en-1-0/",
+          "by": {
+            "it": "Paola Trevisan · Forschungsstelle Antiziganismus, Università di Heidelberg",
+            "en": "Paola Trevisan · Research Centre on Antigypsyism, Heidelberg University",
+            "sl": "Paola Trevisan · Raziskovalno središče za antigipsizem, Univerza v Heidelbergu"
+          },
+          "date": "2025-09-03",
+          "detail": {
+            "it": "Voce biografica firmata da Paola Trevisan. Cita il fascicolo di ricerca Arolsen 1.119.626 per Maria Braidich e indica gli archivi consultati: ANED, Udine, intervista del 10 luglio 1981; testimonianza audio di Stanka Braidich del 2005.",
+            "en": "Biographical entry signed by Paola Trevisan. It cites Arolsen tracing file 1.119.626 for Maria Braidich and identifies its sources: ANED Udine, interview dated 10 July 1981, and Stanka Braidich’s 2005 audio testimony.",
+            "sl": "Biografski zapis s podpisom Paole Trevisan. Navaja iskalni spis Arolsen 1.119.626 za Mario Braidich ter uporabljene vire: intervju ANED v Vidmu z dne 10. julija 1981 in Stankino zvočno pričevanje iz leta 2005."
+          }
+        },
+        {
+          "title": "Le storie di Stanka e Maria",
+          "url": "https://www.librerie.coop/libri/9791280409034-le-storie-di-stanka-e-maria-traccestudio/",
+          "by": {
+            "it": "Andrea Giuseppini · tracce.studio",
+            "en": "Andrea Giuseppini · tracce.studio",
+            "sl": "Andrea Giuseppini · tracce.studio"
+          },
+          "date": "2021 · EAN 9791280409034",
+          "detail": {
+            "it": "Catalogo del rivenditore per la versione MP3 scaricabile dell’audio-documentario. Serve qui come accesso alla testimonianza di Stanka Braidich: la seconda protagonista chiamata Maria è Maria Held, persona distinta da Maria Braidich. Edizione commerciale, non liberamente ripubblicabile.",
+            "en": "Retail catalogue for a downloadable MP3 edition of the audio documentary. It is cited here as an access point to Stanka Braidich’s testimony: the other central witness named Maria is Maria Held, a different person from Maria Braidich. Commercial edition, not licensed for free republication.",
+            "sl": "Katalog prodajalca za prenosno izdajo MP3 zvočnega dokumentarca. Navajamo ga kot dostop do pričevanja Stanke Braidich: druga osrednja priča z imenom Maria je Maria Held, druga oseba kot Maria Braidich. Komercialna izdaja ni prosto dostopna za ponovno objavo."
+          }
+        },
+        {
+          "title": "Le storie di Stanka e Maria",
+          "url": "https://www.audible.it/pd/Le-storie-di-Stanka-e-Maria-Audiolibri/B09W37HG3M",
+          "by": {
+            "it": "Andrea Giuseppini · voci: Stanka Braidich, Maria Held, Alessandra Kersevan, Rosa Cantoni e Boris Pahor",
+            "en": "Andrea Giuseppini · voices: Stanka Braidich, Maria Held, Alessandra Kersevan, Rosa Cantoni and Boris Pahor",
+            "sl": "Andrea Giuseppini · glasovi: Stanka Braidich, Maria Held, Alessandra Kersevan, Rosa Cantoni in Boris Pahor"
+          },
+          "date": "2021",
+          "detail": {
+            "it": "Pagina dell’audiolibro con anteprima e acquisto. L’audio include la testimonianza di Stanka Braidich; Maria Held, anch’essa tra le voci, è una persona distinta da Maria Braidich. Disponibilità e prezzo possono cambiare.",
+            "en": "Audiobook page with a preview and purchase option. The audio includes Stanka Braidich’s testimony; Maria Held, also among the voices, is a different person from Maria Braidich. Availability and price may change.",
+            "sl": "Stran zvočne knjige z vzorcem in možnostjo nakupa. Posnetek vključuje pričevanje Stanke Braidich; Maria Held, prav tako med pripovedovalkami, je druga oseba kot Maria Braidich. Razpoložljivost in cena se lahko spremenita."
+          }
+        },
+        {
+          "title": "Il Porrajmos in Italia. La persecuzione di rom e sinti durante il fascismo",
+          "url": "https://www.ilibridiemil.it/images/Image/Copertine_Emil/2013/2013_26_8Porrajmos.pdf",
+          "by": {
+            "it": "Luca Bravi e Matteo Bassoli",
+            "en": "Luca Bravi and Matteo Bassoli",
+            "sl": "Luca Bravi in Matteo Bassoli"
+          },
+          "date": "2013 · 77–78",
+          "detail": {
+            "it": "Integra la ricostruzione della famiglia Brajdic a Gonars e distingue la madre di Stanka da una diversa Maria Brajdic registrata fra i morti del campo.",
+            "en": "Adds context on the Brajdic family at Gonars and distinguishes Stanka’s mother from a different Maria Brajdic listed among the camp’s dead.",
+            "sl": "Dopolnjuje rekonstrukcijo družine Brajdic v Gonarsu in loči Stankino mater od druge Marie Brajdic v seznamu umrlih v taborišču."
+          }
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Come si incrociano testimonianze e archivi",
+          "en": "How testimony and records meet",
+          "sl": "Kako se povezujejo pričevanja in dokumenti"
+        },
+        "body": {
+          "it": "Trevisan cita il fascicolo Arolsen 1.119.626 per Maria Braidich, l’intervista ANED del 10 luglio 1981 e la testimonianza audio di Stanka del 2005. L’audio Le storie di Stanka e Maria include anche Maria Held, una donna distinta da Maria Braidich; il collegamento è proposto per la voce di Stanka. Le fonti scrivono il cognome anche come Brajdic o Brajdich: qui si segue la forma della voce biografica. Trevisan indica otto figli; per Gonars Bravi e Bassoli nominano Stanka, Francesco e altri quattro fratelli, cioè sei figli. Le fonti danno quindi conteggi diversi per contesti diversi; non li uniformiamo. La data e il luogo della morte di Maria sono ignoti; un permalink pubblico diretto al fascicolo Arolsen non è stato verificato.",
+          "en": "Trevisan cites Arolsen file 1.119.626 for Maria Braidich, the ANED interview dated 10 July 1981 and Stanka’s 2005 audio testimony. The audio documentary Le storie di Stanka e Maria also features Maria Held, a different woman from Maria Braidich; the link is included for Stanka’s account. Sources also spell the surname Brajdic or Brajdich; this profile follows the spelling in Trevisan’s entry. Trevisan gives eight children; for Gonars, Bravi and Bassoli name Stanka, Francesco and four other siblings, or six children. The sources therefore give different counts in different contexts; this account does not harmonise them. The date and place of Maria’s death are unknown; a direct public permalink to the Arolsen file was not verified.",
+          "sl": "Trevisan navaja spis Arolsen 1.119.626 za Mario Braidich, intervju ANED z dne 10. julija 1981 in Stankino zvočno pričevanje iz leta 2005. V zvočnem dokumentarcu Le storie di Stanka e Maria nastopa tudi Maria Held, druga ženska kot Maria Braidich; povezavo navajamo zaradi Stankine pripovedi. Viri priimek zapisujejo tudi Brajdic ali Brajdich; ta profil sledi obliki v Trevisaninem zapisu. Trevisan navaja osem otrok; za Gonars Bravi in Bassoli omenjata Stanko, Francesca in še štiri sorojence, skupaj šest otrok. Viri torej v različnih okoliščinah navajajo različna števila; v pripovedi jih ne poenotimo. Datum in kraj Mariine smrti nista znana; neposredne javne povezave do spisa Arolsen nismo preverili."
+        },
+        "sourceUrl": "https://encyclopaedia-gsr.eu/lemma/braidich-maria-en-1-0/"
+      },
+      "useStudyImage": false
+    }
+  ],
+  "image": {
+    "src": "assets/gonars-sacrario-2009-1280.webp",
+    "width": 1280,
+    "height": 960,
+    "title": {
+      "it": "Il cartello per il sacrario di Gonars, 2009",
+      "en": "The sign for the Gonars memorial, 2009",
+      "sl": "Kažipot k spomeniku v Gonarsu, 2009"
+    },
+    "creator": "Svabo",
+    "alt": {
+      "it": "Tre frecce a destra per la scuola dell’infanzia, il cimitero e il sacrario. Sul cartello marrone si legge «Sacrario internati sloveni e croati 1942-43».",
+      "en": "Three right arrows point to a nursery school, the cemetery and a memorial. The brown sign reads “Sacrario internati sloveni e croati 1942-43”.",
+      "sl": "Tri puščice kažejo desno proti vrtcu, pokopališču in spomeniku. Na rjavi tabli piše »Sacrario internati sloveni e croati 1942-43«."
+    },
+    "credit": {
+      "it": "Svabo, Gonars, 9 settembre 2009. Fotografia ridimensionata per la lettura sul telefono.",
+      "en": "Svabo, Gonars, 9 September 2009. Photograph resized for mobile viewing.",
+      "sl": "Svabo, Gonars, 9. september 2009. Fotografija je pomanjšana za ogled na telefonu."
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Directions_to_concentration_camp.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "preview": {
+      "src": "assets/gonars-sacrario-2009-480.webp",
+      "width": 480
+    },
+    "thumb": "assets/gonars-sacrario-2009-480.webp",
+    "shareSrc": "assets/gonars-sacrario-2009-social.jpg",
+    "shareAlt": {
+      "it": "Il cartello per il sacrario di Gonars, 2009",
+      "en": "The sign for the Gonars memorial, 2009",
+      "sl": "Kažipot k spomeniku v Gonarsu, 2009"
+    }
+  }
+}

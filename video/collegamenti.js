@@ -27,6 +27,33 @@ const atlasVideosByRoute = {
       "title": "Una vita appesa a un filo",
       "cover": true,
       "coverAttribution": null
+    },
+    {
+      "slug": "le-foibe-spiegate-ai-ragazzi",
+      "title": "Le foibe spiegate ai ragazzi · Greta Sclaunich",
+      "cover": true,
+      "coverAttribution": {
+        "caption": {
+          "it": "Locandina di Tracce di confine.",
+          "en": "Poster by Tracce di confine.",
+          "sl": "Plakat atlasa Tracce di confine."
+        },
+        "sourceUrl": "https://dkkn96.github.io/tracce-di-confine/assets/locandine/le-foibe-spiegate-ai-ragazzi-1280.webp",
+        "sourceLabel": {
+          "it": "Grafica editoriale originale",
+          "en": "Original editorial artwork",
+          "sl": "Izvirna uredniška grafika"
+        },
+        "alt": {
+          "it": "Copertina su fondo chiaro con il titolo Le foibe spiegate ai ragazzi, i nomi dei relatori e un motivo astratto di case collegate da una linea di confine.",
+          "en": "Light-background cover with the title The Foibe Explained to Young People, the speakers’ names and an abstract motif of houses connected across a border line.",
+          "sl": "Naslovnica na svetlem ozadju z naslovom Fojbe, pojasnjene mladim, imeni govorcev ter abstraktnim motivom hiš, povezanih čez mejno črto."
+        }
+      },
+      "coverLanguages": [
+        "en",
+        "sl"
+      ]
     }
   ],
   "persone/norma-cossetto/index.html": [
@@ -153,6 +180,14 @@ const atlasVideosByRoute = {
     {
       "slug": "polle-il-figlio-unico",
       "title": "Polle, il figlio unico",
+      "cover": true,
+      "coverAttribution": null
+    }
+  ],
+  "persone/renata-budicin/index.html": [
+    {
+      "slug": "laterina",
+      "title": "La patria perduta. Vita nel campo profughi di Laterina",
       "cover": true,
       "coverAttribution": null
     }
@@ -325,6 +360,33 @@ const atlasVideosByRoute = {
       "title": "Il vescovo Santin e il seminario di Gorizia",
       "cover": true,
       "coverAttribution": null
+    },
+    {
+      "slug": "le-foibe-spiegate-ai-ragazzi",
+      "title": "Le foibe spiegate ai ragazzi · Greta Sclaunich",
+      "cover": true,
+      "coverAttribution": {
+        "caption": {
+          "it": "Locandina di Tracce di confine.",
+          "en": "Poster by Tracce di confine.",
+          "sl": "Plakat atlasa Tracce di confine."
+        },
+        "sourceUrl": "https://dkkn96.github.io/tracce-di-confine/assets/locandine/le-foibe-spiegate-ai-ragazzi-1280.webp",
+        "sourceLabel": {
+          "it": "Grafica editoriale originale",
+          "en": "Original editorial artwork",
+          "sl": "Izvirna uredniška grafika"
+        },
+        "alt": {
+          "it": "Copertina su fondo chiaro con il titolo Le foibe spiegate ai ragazzi, i nomi dei relatori e un motivo astratto di case collegate da una linea di confine.",
+          "en": "Light-background cover with the title The Foibe Explained to Young People, the speakers’ names and an abstract motif of houses connected across a border line.",
+          "sl": "Naslovnica na svetlem ozadju z naslovom Fojbe, pojasnjene mladim, imeni govorcev ter abstraktnim motivom hiš, povezanih čez mejno črto."
+        }
+      },
+      "coverLanguages": [
+        "en",
+        "sl"
+      ]
     }
   ],
   "persone/ottavio-missoni/index.html": [
@@ -341,6 +403,35 @@ const atlasVideosByRoute = {
       "title": "Occhi mediterranei",
       "cover": true,
       "coverAttribution": null
+    }
+  ],
+  "video/erminia-dionis/index.html": [
+    {
+      "slug": "le-foibe-spiegate-ai-ragazzi",
+      "title": "Le foibe spiegate ai ragazzi · Greta Sclaunich",
+      "cover": true,
+      "coverAttribution": {
+        "caption": {
+          "it": "Locandina di Tracce di confine.",
+          "en": "Poster by Tracce di confine.",
+          "sl": "Plakat atlasa Tracce di confine."
+        },
+        "sourceUrl": "https://dkkn96.github.io/tracce-di-confine/assets/locandine/le-foibe-spiegate-ai-ragazzi-1280.webp",
+        "sourceLabel": {
+          "it": "Grafica editoriale originale",
+          "en": "Original editorial artwork",
+          "sl": "Izvirna uredniška grafika"
+        },
+        "alt": {
+          "it": "Copertina su fondo chiaro con il titolo Le foibe spiegate ai ragazzi, i nomi dei relatori e un motivo astratto di case collegate da una linea di confine.",
+          "en": "Light-background cover with the title The Foibe Explained to Young People, the speakers’ names and an abstract motif of houses connected across a border line.",
+          "sl": "Naslovnica na svetlem ozadju z naslovom Fojbe, pojasnjene mladim, imeni govorcev ter abstraktnim motivom hiš, povezanih čez mejno črto."
+        }
+      },
+      "coverLanguages": [
+        "en",
+        "sl"
+      ]
     }
   ]
 };
