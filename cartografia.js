@@ -250,33 +250,43 @@ function mapSpotLabel(spot) {
   return '<span translate="no" class="map-label-copy">' + lines.map(escapeText).join("<br>") + '</span>';
 }
 
+const satelliteOverview = new Set(["gorizia","trieste","pola","fiume","zara","split","zagabria"]);
 function satelliteLabels(focus) {
-  const narrow = window.matchMedia("(max-width:850px)").matches;
+  function emphasis(spot) {
+    if (spot.id === focus) return "satellite-current";
+    return satelliteOverview.has(spot.id) ? "satellite-major" : "satellite-extra";
+  }
   const lines = satelliteMap.spots.map(spot => {
     const point = storyPosition(spot,satelliteMap.bounds);
     const label = spot.mobile || spot;
-    return '<line x1="' + point.x*10 + '" y1="' + point.y*10 + '" x2="' + label.lx*10 + '" y2="' + label.ly*10 +
-    '" vector-effect="non-scaling-stroke"/>';
+    return `<line class="${emphasis(spot)}" x1="${point.x*10}" y1="${point.y*10}" x2="${label.lx*10}" y2="${label.ly*10}" vector-effect="non-scaling-stroke"/>`;
   }).join("");
   const names = satelliteMap.spots.map(spot => {
     const point = storyPosition(spot,satelliteMap.bounds);
     const label = spot.mobile || spot;
-    return '<span class="map-dot" aria-hidden="true" style="left:' + point.x + '%;top:' + point.y + '%"></span>' +
-    '<a class="map-place-name align-' + label.align + (focus === spot.id ? ' is-selected' : '') +
-    '" style="left:' + label.lx + '%;top:' + label.ly + '%;min-height:' + (narrow ? '24px' : '38px') + '" href="#luoghi/' + spot.id +
-    '" aria-label="' + escapeText(spot.ariaLabel || places[spot.id]?.name || storyPlaces[spot.id]?.label || spot.label) + '">' + mapSpotLabel(spot) + '</a>';
+    const active = focus === spot.id;
+    return `<span class="map-dot${active ? " satellite-current-dot" : ""}" aria-hidden="true" style="left:${point.x}%;top:${point.y}%"></span>
+      <a class="map-place-name align-${label.align} ${emphasis(spot)}${active ? " is-selected" : ""}" style="left:${label.lx}%;top:${label.ly}%" href="#luoghi/${spot.id}" aria-label="${escapeText(spot.ariaLabel || places[spot.id]?.name || storyPlaces[spot.id]?.label || spot.label)}">${mapSpotLabel(spot)}</a>`;
   }).join("");
   return '<svg class="map-leaders" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">' +
     lines + '</svg>' + names;
 }
 
 function satelliteReader(focus) {
-  const place = Object.hasOwn(places, focus) ? places[focus] : null;
+  const place = satelliteMap.spots.some(spot => spot.id === focus) ? places[focus] : null;
+  const options = satelliteMap.spots.map(spot => {
+    const name = places[spot.id]?.name || storyPlaces[spot.id]?.label || spot.label;
+    return {id:spot.id,name:window.atlasEdition?.t(name) || name};
+  }).sort((a,b) => a.name.localeCompare(b.name,document.documentElement.lang));
+  const controls = `<div class="satellite-controls"><label for="satellite-place">Luogo sulla veduta satellitare</label>
+    <select id="satellite-place"><option value="">Veduta generale</option>${options.map(({id,name}) =>
+      `<option value="${id}"${focus === id ? " selected" : ""}>${escapeText(name)}</option>`).join("")}</select>
+    <label class="satellite-all"><input type="checkbox" data-satellite-names> <span>Mostra tutti i nomi sulla carta</span></label></div>`;
   const list = satelliteMap.spots.map(spot => '<li><a href="#luoghi/' + spot.id + '">' +
     escapeText(places[spot.id]?.name || storyPlaces[spot.id]?.label || spot.label) + icon("right") + '</a></li>').join("");
-  return '<section aria-labelledby="satellite-title"><header class="map-intro"><div><p class="map-byline">Sentinel-2 · Adriatico orientale</p>' +
+  return '<section class="satellite-section" aria-labelledby="satellite-title"><header class="map-intro"><div><p class="map-byline">Sentinel-2 · Adriatico orientale</p>' +
     '<h2 id="satellite-title">Dalla pianura friulana a Spalato</h2></div><p>' + satelliteMap.caption +
-    '</p></header><div class="satellite-reader"><figure><div class="satellite-image"><img src="' + satelliteMap.src +
+    '</p></header>' + controls + '<div class="satellite-reader"><figure><div class="satellite-image"><img src="' + satelliteMap.src +
     '" srcset="' + satelliteMap.small + ' 840w, ' + satelliteMap.src + ' ' + satelliteMap.width +
     'w" sizes="(max-width: 760px) 100vw, 65vw" width="' + satelliteMap.width + '" height="' + satelliteMap.height +
     '" alt="' + satelliteMap.alt + '"><div class="satellite-labels">' + satelliteLabels(focus) +

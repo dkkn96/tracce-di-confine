@@ -728,5 +728,45 @@
     "it": "Vai a un intervallo di anni",
     "en": "Jump to a range of years",
     "sl": "Pojdite na časovno obdobje"
+  },
+  {
+    "it": "Stampa la cronologia",
+    "en": "Print the timeline",
+    "sl": "Natisni časovnico"
+  },
+  {
+    "it": "Versione da stampare",
+    "en": "Printable version",
+    "sl": "Različica za tisk"
+  },
+  {
+    "it": "Apri la cronologia completa",
+    "en": "Open the full timeline",
+    "sl": "Odpri celotno časovnico"
+  },
+  {
+    "it": "Apri la cronologia nell’atlante",
+    "en": "Open the timeline in the atlas",
+    "sl": "Odpri časovnico v atlasu"
+  },
+  {
+    "it": "Fonte",
+    "en": "Source",
+    "sl": "Vir"
+  },
+  {
+    "it": "Luogo sulla veduta satellitare",
+    "en": "Place on the satellite map",
+    "sl": "Kraj na satelitskem zemljevidu"
+  },
+  {
+    "it": "Veduta generale",
+    "en": "Overview",
+    "sl": "Pregled"
+  },
+  {
+    "it": "Mostra tutti i nomi sulla carta",
+    "en": "Show all map labels",
+    "sl": "Prikaži vsa imena na zemljevidu"
   }
 ]

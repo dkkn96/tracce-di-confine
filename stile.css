@@ -376,6 +376,18 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
 .chronicle-jumps{display:flex;flex-wrap:wrap;gap:.22rem 1rem;margin:1.6rem 0 .65rem}
 .chronicle-jumps a,.chronicle .time-tag{display:inline-flex;align-items:center;min-height:44px;width:fit-content}
 .chronicle .time-tag{align-self:start;color:var(--green);text-underline-offset:.2em}
+.chronology-tools{display:flex;align-items:center;flex-wrap:wrap;gap:.45rem 1.15rem;margin-top:1.15rem}
+.printable-timeline .timeline h2:target{outline:2px solid var(--green);outline-offset:.25rem}
+.printable-timeline .chronology-source{overflow-wrap:anywhere}
+@media print{
+  .printable-timeline .chronology-tools,.printable-timeline .chronicle-jumps{display:none}
+  .printable-timeline .timeline li{display:grid;grid-template-columns:7rem 1fr;gap:1rem;padding:.45rem 0;break-inside:avoid}
+  .printable-timeline .timeline h2{font-size:13pt;margin:0 0 .12rem}
+  .printable-timeline .timeline p,.printable-timeline .time-links{font-size:9pt;line-height:1.3}
+  .printable-timeline .time-links>a:not(.chronology-source){display:none}
+  .printable-timeline .time-tag{min-height:0;text-decoration:none}
+  .printable-timeline .timeline h2:target{outline:0}
+}
 .chronicle .current-event{border-top:2px solid var(--green)}
 .chronicle .timeline h2[id]{scroll-margin-top:6.5rem}
 .time-links{display:flex;align-items:baseline;gap:.3rem 1rem;flex-wrap:wrap;margin-top:.55rem;font-size:.88rem}
@@ -462,6 +474,16 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
 .satellite-reader{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(16rem,.7fr);align-items:start;gap:clamp(1rem,3.6vw,4rem)}
 .satellite-image{position:relative;isolation:isolate;border:1px solid #47584c;background:#12332f;max-width:46rem;overflow:hidden}
 .satellite-image>img{display:block;width:100%;height:auto}
+.satellite-controls{display:flex;align-items:center;gap:.45rem 1rem;flex-wrap:wrap;margin:.8rem 0 1.15rem;scroll-margin-top:6rem}
+.satellite-controls>label:first-child{font-weight:650}
+.satellite-controls select{max-width:100%;min-height:44px;padding:.3rem .6rem;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:0;font:inherit}
+.satellite-all{display:inline-flex;gap:.45rem;align-items:center;min-height:44px;cursor:pointer}
+.satellite-all input{width:1.1rem;height:1.1rem;accent-color:var(--green)}
+.satellite-section:not(:has([data-satellite-names]:checked)) .satellite-extra{display:none}
+.satellite-labels .satellite-current-dot{width:.84rem;height:.84rem;background:#fff2b3;outline:2px solid #132f29}
+.satellite-labels .map-place-name.is-selected{z-index:3;min-height:36px;padding:0 .4rem;color:#fff4bb;background:#16332ce8;border:1px solid #ffdc80}
+.satellite-labels .map-leaders .satellite-current{stroke:#ffe084;stroke-width:2}
+@media(max-width:850px){.satellite-controls{align-items:flex-start}.satellite-controls>label:first-child{flex-basis:100%}.satellite-labels .map-place-name{min-height:26px}}
 .satellite-labels{position:absolute;inset:0;pointer-events:none}
 .map-hotspots{position:absolute;pointer-events:none}
 .map-hotspots[hidden]{display:none}

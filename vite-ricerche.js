@@ -11721,8 +11721,7 @@ const researchDocuments = [
         "vite/andrija-mohorovicic",
         "Andrija Mohorovičić"
       ]
-    ],
-    "mapHref": "index.html#vite/luogo/buccari"
+    ]
   },
   "volosca": {
     "region": "Golfo del Quarnaro, presso Abbazia",
@@ -11741,8 +11740,7 @@ const researchDocuments = [
         "vite/andrija-mohorovicic",
         "Andrija Mohorovičić"
       ]
-    ],
-    "mapHref": "index.html#vite/luogo/volosca"
+    ]
   },
   "zagabria": {
     "region": "Croazia centrale",
@@ -11761,8 +11759,7 @@ const researchDocuments = [
         "vite/andrija-mohorovicic",
         "Andrija Mohorovičić"
       ]
-    ],
-    "mapHref": "index.html#vite/luogo/zagabria"
+    ]
   }
 })) {
     place.refs = place.refs.map(ref=>aliases.get(ref) || ref);

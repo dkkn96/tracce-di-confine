@@ -189,8 +189,7 @@ def shell(data, content):
     if any("interview" in c or "recording" in c for c in data.get("chapters", [])):
         citation_tools += '<script data-tools defer src="../../lettori-dossier.js"></script>'
     if image and image.get("shareSrc"):
-        sharing = ('<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200">'
-                   '<meta property="og:image:height" content="630"><meta property="og:image:alt" content="'
+        sharing = ('<meta property="og:image:alt" content="'
                    + escape(line(image["shareAlt"]), quote=True) + '">')
     citation = (f'<details class="reading-detail reading-citation" data-reading-citation data-citation-kind="study">'
                 f'<summary><span>Cita questo studio</span></summary><div>'
@@ -420,8 +419,10 @@ def gazetteer(data, people, chapter_titles):
             tables.append(f'{heading}<dl>{rows}</dl>')
         place = escape(p["id"],quote=True)
         label = "Arbe e Campora" if place == "arbe" else PLACE_LABELS.get(place, forms[0]["name"])
-        map_link = p.get("mapEntry",{}).get("mapHref") or ("index.html#vite/luogo/"+place)
-        cards.append(f'<article class="name-entry" id="{place}" data-name-entry data-search="{escape(display,quote=True)}"><h2>{escape(label)}</h2>{"".join(tables)}<p data-original-names>{escape(line(p["note"]))}</p><div data-original-names>{refs(p["sources"])}</div><nav class="study-people" aria-label="Esplora il luogo">{a("../../"+map_link,"Storie sulla carta")}{a("../../index.html#luoghi/"+place,"Storia del luogo")}</nav></article>')
+        itinerary = p.get("mapEntry",{}).get("mapHref")
+        map_link = itinerary or ("index.html#carta/luoghi/"+place)
+        map_label = "Trova il luogo sulla carta dell’itinerario" if itinerary else "Trova il luogo sulla veduta satellitare"
+        cards.append(f'<article class="name-entry" id="{place}" data-name-entry data-search="{escape(display,quote=True)}"><h2>{escape(label)}</h2>{"".join(tables)}<p data-original-names>{escape(line(p["note"]))}</p><div data-original-names>{refs(p["sources"])}</div><nav class="study-people" aria-label="Esplora il luogo">{a("../../"+map_link,map_label)}{a("../../index.html#luoghi/"+place,"Storia del luogo")}</nav></article>')
     related = name_story_index(data.get("storyPlaces", []), people, chapter_titles)
     return shell(data,'<div class="name-filter" hidden data-name-filter><label for="name-query">Cerca un nome in qualsiasi lingua</label><input id="name-query" type="search" autocomplete="off"><p role="status" aria-live="polite"></p></div>'+related+'<div class="name-grid">'+''.join(cards)+'</div>')
 

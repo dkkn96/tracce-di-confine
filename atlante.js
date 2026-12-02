@@ -328,6 +328,17 @@ const chronology = [
 ];
 
 
+function chronologyRanges(events) {
+  const starts = [1800,1900,1919,1939,1946,1955,1991];
+  const yearOf = row => row[7] || Number(row[0].match(/\d{4}/)?.[0]);
+  const latest = Math.max(...events.map(yearOf).filter(Number.isFinite));
+  return starts.flatMap((start, index) => {
+    const end = (starts[index + 1] || latest + 1) - 1;
+    const first = events.find(row => row[6] && yearOf(row) >= start && yearOf(row) <= end);
+    return first ? [{first:first[6],label:`${start}–${end}`}] : [];
+  });
+}
+
 const borderSnapshots = [
   {year:"1945",title:"Dopo l’accordo militare di giugno",text:"La linea Morgan separò due zone di occupazione della Venezia Giulia. Pola era un’enclave angloamericana sulla costa istriana. La frontiera di pace era ancora da negoziare.",
     entries:[["trieste","Zona A della Venezia Giulia, amministrazione militare angloamericana."],["gorizia","Il centro urbano ricade nella zona A angloamericana."],["capodistria","Zona B della Venezia Giulia, amministrazione militare jugoslava."],["pola","Enclave della zona A, amministrata dagli angloamericani."],["fiume","Sotto il controllo jugoslavo dal maggio 1945."]],

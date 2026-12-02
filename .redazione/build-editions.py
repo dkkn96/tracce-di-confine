@@ -11,6 +11,7 @@ from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 
 from lxml import etree, html
+from PIL import Image
 from place_names import PlaceNames
 
 SITE = Path(__file__).resolve().parents[1]
@@ -322,6 +323,33 @@ def localized_posters(lang):
     return paths
 
 
+@lru_cache(maxsize=None)
+def social_image_metadata(url):
+    if not url.startswith(PUBLIC + "assets/"):
+        return {}
+    parts = urlsplit(url).path.split("/assets/", 1)[1]
+    path = (SITE / "assets" / parts).resolve()
+    if not path.is_relative_to(SITE / "assets"):
+        raise ValueError(f"Sharing image is outside public assets: {url}")
+    with Image.open(path) as image:
+        width, height = image.size
+        return {"type": Image.MIME[image.format], "width": str(width), "height": str(height)}
+
+
+def describe_social_image(doc):
+    head = doc.find("head")
+    image = head.find('meta[@property="og:image"]')
+    if image is None:
+        return
+    for key, value in social_image_metadata(image.get("content", "")).items():
+        name = "og:image:" + key
+        field = head.find(f'meta[@property="{name}"]')
+        if field is None:
+            field = etree.Element("meta", property=name)
+            image.addnext(field)
+        field.set("content", value)
+
+
 def localized(source,lang,page,base,table):
     doc=html.fromstring(source,parser=html.HTMLParser(encoding='utf-8'))
     doc.set('lang',lang)
@@ -384,6 +412,7 @@ def localized(source,lang,page,base,table):
         if 'style' in node.attrib:
             node.set('style',re.sub(r'''url\((['"]?)([^)'"]+)\1\)''',lambda m:"url('"+asset(m[2])+"')",node.get('style')))
     visit(doc)
+    describe_social_image(doc)
     for nav in doc.xpath('//header[contains(concat(" ",normalize-space(@class)," ")," masthead " )]//nav'):
         for anchor in nav.xpath('./a[contains(@href,"video/index.html")]'):
             anchor.text={'it':'Video','sl':'Videoteka','en':'Videos'}[lang]

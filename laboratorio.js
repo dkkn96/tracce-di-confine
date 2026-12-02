@@ -349,14 +349,8 @@ function placePage(id) {
     <section class="other-places"><h2>Altri luoghi</h2><div class="place-list">${placeRows()}</div></section></div>`;
 }
 function chronologyPage(selected) {
-  const starts = [1800,1900,1919,1939,1946,1955,1991];
-  const yearOf = row => row[7] || Number(row[0].match(/\d{4}/)?.[0]);
-  const latest = Math.max(...chronology.map(yearOf).filter(Number.isFinite));
-  const jumps = starts.map((start, index) => {
-    const end = (starts[index + 1] || latest + 1) - 1;
-    const first = chronology.find(row => row[6] && yearOf(row) >= start && yearOf(row) <= end);
-    return first ? `<a href="#cronologia/${escapeText(first[6])}">${start}–${end}</a>` : "";
-  }).join("");
+  const jumps = chronologyRanges(chronology).map(({first,label}) =>
+    `<a href="#cronologia/${escapeText(first)}">${label}</a>`).join("");
   const rows = chronology.map(([date,title,description,era,source,related,id]) => {
     const tag = id ? `<a class="time-tag" href="#cronologia/${escapeText(id)}">${escapeText(date)}</a>` : `<span class="time-tag">${escapeText(date)}</span>`;
     const heading = id ? ` id="evento-${escapeText(id)}" tabindex="-1"` : "";
@@ -364,6 +358,7 @@ function chronologyPage(selected) {
   }).join("");
   main.innerHTML = `<div class="wrap inner-page"><nav class="crumbs" aria-label="Posizione"><a href="#inizio">Atlante</a></nav>
     <article class="chronicle"><header class="essay-head"><p class="micro overline">Dal 1800 a oggi</p><h1 tabindex="-1">Cronologia del confine orientale</h1><p class="lead">Eventi politici, passaggi di amministrazione e vicende locali. Per ogni data sono indicati un riferimento e il periodo in cui approfondirla.</p></header>
+    <div class="chronology-tools"><a class="text-action" href="cronologia/index.html${selected && chronology.some(row => row[6] === selected) ? '#evento-'+escapeText(selected) : ''}">Versione da stampare</a></div>
     <nav class="chronicle-jumps" aria-label="Vai a un intervallo di anni">${jumps}</nav><ol class="timeline">${rows}</ol></article></div>`;
 }
 function cataloguePage() {
@@ -577,6 +572,7 @@ let currentRoute = "";
 let initialized = false;
 const sceneOrigins = {};
 function route() {
+  const selectingSatellite = document.activeElement?.id === "satellite-place";
   const initialPerson = document.documentElement.dataset.story;
   const raw = location.hash.slice(1) || (Object.hasOwn(people,initialPerson) ? "vite/" + initialPerson : "inizio");
   if (raw === "contenuto" && initialized) return;
@@ -693,7 +689,17 @@ function route() {
     document.getElementById("story-point-" + previous.split("/")[2]) : null;
   const previousGulfPlace = !selectedPlace && gulfMapPage && previous.startsWith("vite/golfo/") ?
     document.getElementById("story-point-" + previous.split("/")[2]) : null;
-  if (previousRegionalPlace?.getClientRects().length) {
+  if (key === "carta" && section === "luoghi") {
+    const control = document.getElementById("satellite-place");
+    if (selectingSatellite) control?.focus({preventScroll:true});
+    else if (subsection && control) {
+      control.focus({preventScroll:true});
+      control.closest(".satellite-controls").scrollIntoView({block:"start"});
+    } else {
+      window.scrollTo(0,0);
+      if (initialized) heading?.focus({preventScroll:true});
+    }
+  } else if (previousRegionalPlace?.getClientRects().length) {
     previousRegionalPlace.focus({preventScroll:true});
     previousRegionalPlace.scrollIntoView({block:"center"});
   } else if (previousGulfPlace?.getClientRects().length) {
@@ -734,6 +740,12 @@ function route() {
   }
   initialized = true;
 }
+document.addEventListener("change", event => {
+  if (event.target.id !== "satellite-place") return;
+  const id = event.target.value;
+  location.hash = id ? "carta/luoghi/" + id : "carta/luoghi";
+});
+
 document.addEventListener("click", event => {
   const marker = event.target.closest("[data-story-point]");
   if (marker) {

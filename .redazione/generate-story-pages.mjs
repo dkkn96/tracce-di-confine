@@ -3,6 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import vm from "node:vm";
 import {expandAppScripts} from "./atlas-shell.mjs";
+import {chronologyDocument} from "./static-chronology.mjs";
 import {validateStoryPeriod} from "./story-period.mjs";
 
 const site = path.resolve(process.argv[2] || path.join(path.dirname(fileURLToPath(import.meta.url)), ".."));
@@ -119,8 +120,8 @@ function documentFor(id, person) {
   const imageAlt = person.shareImage?.alt || defaultAlt;
   const metadata = [
     meta("og:type","article"), meta("og:site_name","Tracce di confine"), meta("og:locale","it_IT"), meta("og:url",canonical),
-    meta("og:title",title), meta("og:description",person.teaser), meta("og:image",image), meta("og:image:type","image/jpeg"),
-    meta("og:image:width","1200"), meta("og:image:height","630"), meta("og:image:alt",imageAlt)
+    meta("og:title",title), meta("og:description",person.teaser), meta("og:image",image),
+     meta("og:image:alt",imageAlt)
   ].map(item=>"  "+item).join("\n");
   return html.replace('<html lang="it">','<html lang="it" data-story="'+escapeHtml(id)+'">')
     .replace('<meta charset="utf-8">','<meta charset="utf-8">\n  <base href="../../index.html">\n  <link rel="canonical" href="'+canonical+'">')
@@ -131,6 +132,14 @@ function documentFor(id, person) {
     .replace('<main id="contenuto" tabindex="-1"></main>', '<main id="contenuto" tabindex="-1">'+staticArticle(id,person,canonical)+'</main>')
     .replace(/  <noscript>[\s\S]*?<\/noscript>/, "");
 }
+
+const chronologyFolder = path.join(output,"cronologia");
+await mkdir(chronologyFolder,{recursive:true});
+const masthead = html.match(/<header class="masthead">[\s\S]*?<\/header>/)[0];
+const periods = vm.runInContext("chronologyRanges(chronology)",dataContext);
+await writeFile(path.join(chronologyFolder,"index.html"),chronologyDocument({
+  events:chronology, periods, sources, masthead, siteUrl:rootAddress.href, escapeHtml,
+}));
 
 for (const [id, person] of Object.entries(people)) {
   const folder = path.join(output, "persone", id);
