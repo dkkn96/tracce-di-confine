@@ -44,6 +44,11 @@ const READING_TITLES = {
   en: /two childhoods/i,
   sl: /dve otroštvi/i
 };
+const POLA_MAP_COPY = {
+  it: ['Le storie di Pola', 'Silvio Zulle portò con sé i libri di scuola.'],
+  en: ['Stories from Pula', 'Silvio Zulle took his schoolbooks with him.'],
+  sl: ['Zgodbe iz Pulja', 'Silvio Zulle je s seboj vzel šolske knjige.']
+};
 const VIDEO_ID = 'hWRjMVX1Mo0';
 const STUB_HTML = '<!doctype html><html lang="en"><meta charset="utf-8"><title>Local player stub</title><body>Remote player request intercepted by the local QA check.</body></html>';
 const results = [];
@@ -416,6 +421,14 @@ async function main() {
         await check(`Static source links and attribution ${lang.toUpperCase()}`, async () => {
           await open(page, ROUTES[lang].reading);
           return checkReadingSources(page, lang);
+        });
+        await check(`Language of the Pola map panel ${lang.toUpperCase()}`, async () => {
+          await open(page, ROUTES[lang].home + '#vite/luogo/pola');
+          await page.waitForFunction(([heading, lead]) => {
+            const panel = document.querySelector('.story-selection[data-place="pola"]');
+            return panel?.querySelector('h2')?.textContent.trim().startsWith(heading)
+              && panel.querySelector('.selection-intro')?.textContent.trim().startsWith(lead);
+          }, POLA_MAP_COPY[lang], { timeout: 10000 });
         });
         await check(`Skip link stays on reading page ${lang.toUpperCase()}`, async () => {
           await open(page, ROUTES[lang].reading);
