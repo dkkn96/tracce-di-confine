@@ -3049,6 +3049,22 @@ const researchDocuments = [
     "origin": "Episodio del 17 novembre 2020 con testimonianza diretta di Lidia. La trascrizione riporta da un documento attribuito alla domanda di cittadinanza del padre la data del 23 gennaio 1958 per l’arrivo dei figli a Trieste; questo dato diverge dalle interviste in cui Lidia colloca il primo trasferimento a Trieste nel 1956.",
     "link": "Apri la fonte"
   },
+  "ricerca-2c5771243fbea5": {
+    "title": "L’INTERVISTA L’icona newyorchese della cucina italiana non insegna in patria",
+    "url": "https://www.ilpiccolo.it/cronaca/lintervista-licona-newyorchese-della-cucina-italiana-non-insegna-in-patria-jiaqb2or",
+    "by": "Furio Baldassi · Il Piccolo",
+    "date": "25 marzo 2014",
+    "origin": "Intervista diretta. Bastianich ricorda la partenza da Pola senza il padre e attribuisce alle autorità jugoslave il timore che nessuno tornasse; racconta che il padre fuggì di notte, entrò in Italia nei pressi di Muggia e si ricongiunse con la famiglia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9b590d107cb9ef": {
+    "title": "Lidia Bastianich: «A Trieste ho vissuto per due anni in un campo profughi»",
+    "url": "https://www.ilpiccolo.it/cultura-e-spettacoli/lidia-bastianich-a-trieste-ho-vissuto-per-due-anni-in-un-campo-profughi-w2elpupr",
+    "by": "Corrado Premuda · Il Piccolo",
+    "date": "24 settembre 2021",
+    "origin": "Il titolo attribuisce a Bastianich due anni in un campo profughi a Trieste; l’anteprima accessibile dice che era profuga in città a dieci anni. Il resto dell’articolo è riservato agli abbonati.",
+    "link": "Apri la fonte"
+  },
   "ricerca-ed92b386838d9a": {
     "title": "Duemila gli esuli istriani che si rifugiarono a Grado",
     "url": "https://www.ilpiccolo.it/cronaca/duemila-gli-esuli-istriani-che-si-rifugiarono-a-grado-sc1lu3ib",
@@ -7286,6 +7302,54 @@ const researchDocuments = [
     "origin": "A p. 39 la strategia descrive la riqualificazione del piazzale e cita il Tridente di Max Fabiani. La nota 22 indica via Caprin, via Foscolo e via Luzzatto/Paternonli; il cognome toponimico è normalizzato qui come Paternolli.",
     "link": "Apri la fonte"
   },
+  "ricerca-4e07d96066488d": {
+    "title": "Slovenci, pozor!",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-LVZIPKN9/de61f598-53d0-46be-b59a-0688e42dae29/PDF#page=1",
+    "by": "Primorski list · Digitalna knjižnica Slovenije",
+    "date": "1906-07-12",
+    "origin": "Il numero 28 apre con la protesta per il nome della stazione e la proposta di astenersi dal ricevimento.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-bad2ffc78b6322": {
+    "title": "Soča",
+    "url": "https://www.dlib.si/stream/URN%3ANBN%3ASI%3Adoc-J9E1Q6CM/771d013a-39b5-4be5-8222-f288d150a07b/PDF#page=1",
+    "by": "Soča · Digitalna knjižnica Slovenije",
+    "date": "1906-07-18",
+    "origin": "L’editoriale della vigilia invita a partecipare alla cerimonia e spiega quale messaggio gli abitanti dovrebbero dare agli ospiti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a840c82c0b8c19": {
+    "title": "Eröffnung der Eisenbahnlinie Aßling–Görz–Triest",
+    "url": "https://ino.unipu.hr/data/polaer/1906/273.pdf#page=1",
+    "by": "Polaer Tagblatt · Sveučilišna knjižnica u Puli",
+    "date": "1906-07-19",
+    "origin": "La prima pagina del numero 273 indica la tratta e nomina Francesco Ferdinando come rappresentante dell’imperatore.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-78a3eb3aae094f": {
+    "title": "Il Crociato",
+    "url": "https://manoscrittisbhu.comune.udine.it/uploads/PERIODICI/crociato/1906/crociato_19060720.pdf#page=1",
+    "by": "Biblioteca civica Vincenzo Joppi · Udine",
+    "date": "1906-07-20",
+    "origin": "La prima pagina distingue la cerimonia del giorno prima dall’apertura al commercio annunciata per il lunedì successivo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4a57233525b6fd": {
+    "title": "Bohinjski predor",
+    "url": "https://drugitir.si/files/casopis/drugi_tir_oktober_2022.pdf#page=17",
+    "by": "Tomaž Willenpart · Drugi tir, št. 8",
+    "date": "2022-10",
+    "origin": "Nell’articolo sulla galleria di Piedicolle, l’autore distingue la consegna solenne della linea il 19 luglio dall’inizio del servizio regolare il 23.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7e10d2d609aac8": {
+    "title": "Nascosto dietro alla Transalpina il destino della storia e della città",
+    "url": "https://www.ilpiccolo.it/cronaca/nascosto-dietro-alla-transalpina-il-destino-della-storia-e-della-citta-evtjojq7",
+    "by": "Il Piccolo · Punti di vista",
+    "date": "2020-12-20",
+    "origin": "L’articolo ricostruisce la disputa sulle lingue dei cartelli. La sua data per l’inaugurazione va confrontata con i resoconti del luglio 1906.",
+    "link": "Apri la fonte"
+  },
   "ricerca-1c41d2b96780b6": {
     "title": "Trattato di pace con l’Italia, n. 747, art. 3(vi)",
     "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%2049/v49.pdf#page=134",
@@ -8579,12 +8643,14 @@ const researchDocuments = [
       },
       {
         "title": "Il primo trasferimento, a Trieste",
-        "text": "Nelle interviste Lidia colloca nel 1956 il primo trasferimento: lei, la madre Erminia e il fratello Franco raggiunsero Trieste fingendosi turisti in visita a una zia; il padre li seguì dopo aver attraversato il confine. La famiglia chiese asilo e visse per oltre due anni nel campo profughi postbellico della Risiera di San Sabba. Un episodio di Finding Your Roots del 2020 trascrive invece da un documento del padre la data del 23 gennaio 1958 per l’arrivo dei figli a Trieste. La data contrasta con i ricordi di Lidia e con le interviste che collocano negli Stati Uniti il trasferimento del 1958.",
+        "text": "Nelle interviste Lidia colloca nel 1956 il primo trasferimento: lei, la madre Erminia e il fratello Franco raggiunsero Trieste fingendosi turisti in visita a una zia. Nel 2014, al Piccolo, Lidia spiegò che la famiglia partì senza il padre perché, secondo il suo ricordo, le autorità jugoslave temevano che non tornasse nessuno; raccontò che lui fuggì di notte, entrò in Italia nei pressi di Muggia e si ricongiunse con loro. La famiglia chiese asilo e visse per oltre due anni nel campo profughi postbellico della Risiera di San Sabba. L’anteprima accessibile di un articolo del Piccolo del 2021 la descrive profuga a Trieste a dieci anni; il titolo parla di due anni in un campo profughi. Il testo è riservato agli abbonati, quindi non permette di verificare se si tratti della Risiera né di confrontare la durata con le fonti che parlano di oltre due anni. Un episodio di Finding Your Roots del 2020 trascrive invece da un documento del padre la data del 23 gennaio 1958 per l’arrivo dei figli a Trieste. La data contrasta con i ricordi di Lidia e con le interviste che collocano negli Stati Uniti il trasferimento del 1958.",
         "refs": [
           "ricerca-00deec9262e35c",
           "ricerca-2cfd3287a66510",
           "ricerca-351cc08649d753",
-          "ricerca-934a2cef48e001"
+          "ricerca-934a2cef48e001",
+          "ricerca-2c5771243fbea5",
+          "ricerca-9b590d107cb9ef"
         ]
       },
       {
