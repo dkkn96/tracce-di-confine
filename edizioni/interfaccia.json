@@ -1,5 +1,30 @@
 [
   {
+    "it": "Cerca nella cronologia",
+    "en": "Search the timeline",
+    "sl": "Iskanje po časovnici"
+  },
+  {
+    "it": "Trova un evento",
+    "en": "Find an event",
+    "sl": "Poiščite dogodek"
+  },
+  {
+    "it": "Anno, luogo o parola",
+    "en": "Year, place or keyword",
+    "sl": "Leto, kraj ali ključna beseda"
+  },
+  {
+    "it": "Eventi trovati",
+    "en": "Matching events",
+    "sl": "Število zadetkov"
+  },
+  {
+    "it": "Nessun evento corrisponde alla ricerca.",
+    "en": "No events match your search.",
+    "sl": "Noben dogodek ne ustreza vašemu iskanju."
+  },
+  {
     "it": "Veduta satellitare dell’Istria e del Quarnaro. Parenzo è sulla costa occidentale, Pola a sud, Fiume e l’isola di Arbe a est. Nord in alto.",
     "en": "Satellite view of Istria and the Kvarner Gulf. Poreč (Parenzo) is on the west coast, Pula (Pola) to the south, and Rijeka (Fiume) and the island of Rab (Arbe) to the east. North is at the top.",
     "sl": "Satelitski posnetek Istre in Kvarnerja. Poreč je na zahodni obali, Pulj na jugu, Reka in otok Rab pa na vzhodu. Sever je zgoraj."

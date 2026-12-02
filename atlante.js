@@ -303,7 +303,7 @@ const chronology = [
   ["1918–1919","Crollo asburgico e occupazione di Fiume","Alla fine della guerra l’occupazione militare italiana precede la sistemazione dei confini. Nel settembre 1919 i legionari di D’Annunzio entrano a Fiume.","grandeGuerra","fiumeArchive",null,"occupazione-fiume"],
   ["13 luglio 1920","L’incendio del Narodni dom","Squadre fasciste incendiano un centro della vita slovena a Trieste.","fascismo","triesteAttack",null,"incendio-narodni-dom"],
   ["1920 e 1924","Rapallo e Roma","Il trattato di Rapallo assegna all’Italia gran parte dell’Istria e Zara e prevede uno Stato libero a Fiume. Nel gennaio 1924 il patto di Roma assegna Fiume all’Italia e Porto Baross al regno sud-slavo.","grandeGuerra","fiumeArchive",null,"rapallo-roma"],
-  ["Anni Venti e Trenta","Italianizzazione e repressione","Scuole, associazioni, stampa e cognomi sloveni e croati entrano nel campo d’intervento del regime fascista.","fascismo","commission",null,"italianizzazione-fascista",1920],
+  ["Anni Venti e Trenta","Italianizzazione e repressione","Scuole, associazioni, stampa e cognomi sloveni e croati entrano nel campo d’intervento del regime fascista.","fascismo","commission",null,"italianizzazione-fascista",1920,"1920–1939"],
   ["Settembre 1930","Il primo processo di Trieste","Il Tribunale speciale fascista pronuncia quattro condanne a morte. Le fucilazioni avvengono a Basovizza.","fascismo","frontierTrial",null,"processo-trieste"],
   ["27 dicembre 1936 – 16 febbraio 1937","L’aggressione al direttore di coro Lojze Bratuž","Dopo la messa a Podgora i fascisti avvelenano il direttore di un coro che canta in sloveno. Bratuž muore a Gorizia il 16 febbraio. La Questura sorveglia il funerale.","fascismo","sorli-ufficio",null,"lojze-bratuz"],
   ["18 settembre 1938","Mussolini a Trieste","In piazza dell’Unità Mussolini rivendica pubblicamente la politica razzista del regime. I primi provvedimenti antiebraici hanno già colpito la scuola e gli ebrei stranieri.","fascismo","antisemitism",null,"mussolini-trieste"],
@@ -327,6 +327,22 @@ const chronology = [
   ["18 agosto 2026","Una corona sul mare di Vergarolla","A Pola familiari e sopravvissuti raggiungono in battello il mare davanti alla spiaggia. Fra loro c’è Giuseppe Berdini.","frontiera","berdini-ritorno",null,"vergarolla-ritorno"]
 ];
 
+
+// A dash denotes an interval. Dates joined by words or a semicolon remain separate.
+function chronologyYearKey(row) {
+  const date = row[8] || row[0];
+  const years = date.match(/\b\d{4}\b/g) || [];
+  if (years.length === 2 && /\d{4}\s*[–-]\s*(?:\d{1,2}\s+\p{L}+\s+)?\d{4}/u.test(date)) return years.join("-");
+  return [...new Set(years)].join(" ");
+}
+
+function chronologyFilterMarkup() {
+  return `<form class="guide-filter chronology-filter" role="search" aria-label="Cerca nella cronologia" data-chronology-filter hidden>
+  <label for="timeline-query">Trova un evento</label><div class="guide-query">
+  <input id="timeline-query" name="timeline" type="search" autocomplete="off" placeholder="Anno, luogo o parola" aria-controls="timeline-events">
+  <button type="button" data-chronology-clear hidden>Azzera la ricerca</button></div>
+  <p role="status" aria-atomic="true"><span data-chronology-count><span>Eventi trovati</span> · <span data-chronology-total></span></span><span data-chronology-empty hidden>Nessun evento corrisponde alla ricerca.</span></p></form>`;
+}
 
 function chronologyRanges(events) {
   const starts = [1800,1900,1919,1939,1946,1955,1991];

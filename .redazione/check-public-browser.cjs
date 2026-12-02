@@ -976,6 +976,69 @@ async function checkFranjaJourney(browser, lang) {
   }
 }
 
+async function checkTimelineSearch(browser, lang) {
+  const route = ROUTES[lang].home.replace('index.html','cronologia/index.html');
+  const label = {it:'Trova un evento',en:'Find an event',sl:'Poiščite dogodek'}[lang];
+  const context = await browser.newContext({viewport:{width:375,height:812},locale:lang,serviceWorkers:'block'});
+  const network = makeNetworkPolicy(context);
+  const page = await context.newPage();
+  instrument(page);
+  try {
+    await open(page, route);
+    const input = page.getByRole('searchbox',{name:label});
+    await input.waitFor();
+    const events = page.locator('#timeline-events > li');
+    const total = await events.count();
+    assert.ok(total >= 64);
+    await input.fill('1916');
+    assert.ok(await page.locator('#evento-fronte-isonzo').isVisible(), 'Year inside a range');
+    await input.fill('1922');
+    assert.ok(await page.locator('#evento-italianizzazione-fascista').isVisible(), 'Years written as decades');
+    assert.equal(await page.locator('#evento-rapallo-roma').isVisible(),false,'Two treaty dates are distinct');
+    await input.fill('1947 Pulj');
+    await page.locator('#evento-partenze-pola').waitFor();
+    assert.equal(await page.locator('#evento-pola-in-un-disco-disco-e-memoria-pubblica').isVisible(),false,'The record, titled 1947, is dated 1969');
+    assert.equal(new URL(page.url()).searchParams.get('timeline'),'1947 Pulj');
+    const shown = await page.locator('#timeline-events > li:visible').count();
+    assert.ok(shown > 0 && shown < total);
+    assert.equal(await page.locator('[data-chronology-total]').textContent(),String(shown));
+    await page.emulateMedia({media:'print'});
+    assert.equal(await page.locator('#timeline-events > li:visible').count(),total);
+    assert.equal(await input.isVisible(),false);
+    await page.emulateMedia({media:'screen'});
+    await assertNoHorizontalOverflow(page,'timeline query',375);
+    await page.locator('[data-chronology-view]').click();
+    await input.waitFor();
+    assert.equal(await input.inputValue(),'1947 Pulj');
+    await page.locator('#evento-partenze-pola').waitFor();
+    await page.locator('[data-chronology-view]').click();
+    await input.waitFor();
+    assert.equal(await input.inputValue(),'1947 Pulj');
+    const next = {it:'en',en:'sl',sl:'it'}[lang];
+    await page.locator(`.edition-switch a[hreflang="${next}"]`).click();
+    const translated = page.locator('#timeline-query');
+    await translated.waitFor();
+    assert.equal(await page.locator('html').getAttribute('lang'),next);
+    assert.equal(await translated.inputValue(),'1947 Pulj');
+    await page.locator('#evento-partenze-pola').waitFor();
+    await translated.fill('zzzzzz');
+    assert.ok(await page.locator('[data-chronology-empty]').isVisible());
+    await page.locator('[data-chronology-clear]').click();
+    assert.equal(await translated.evaluate(node => node === document.activeElement),true);
+    assert.equal(await page.locator('#timeline-events > li:visible').count(),total);
+    assert.equal(new URL(page.url()).searchParams.has('timeline'),false);
+    assert.deepEqual(network.external,[]);
+  } finally { await context.close(); }
+  const offline = await browser.newContext({javaScriptEnabled:false,viewport:{width:375,height:812}});
+  try {
+    const plain = await offline.newPage();
+    await open(plain, route + '#evento-fronte-isonzo');
+    assert.ok(await plain.locator('#evento-fronte-isonzo').isVisible());
+    assert.ok(await plain.locator('#timeline-events > li:visible').count() >= 64);
+    assert.equal(await plain.locator('[data-chronology-filter]').isVisible(),false);
+  } finally { await offline.close(); }
+}
+
 async function main() {
   assert.equal(process.platform, 'linux', 'The browser check is intentionally Linux-only.');
   const installedVersion = require('playwright/package.json').version;
@@ -995,6 +1058,7 @@ async function main() {
       await check(`Home → children study → Pola reading ${lang.toUpperCase()} without JavaScript`, () => checkJourney(browser, lang, false));
       await check(`Responsive routes ${lang.toUpperCase()}`, () => checkResponsive(browser, lang));
       await check(`Story map name search ${lang.toUpperCase()} · responsive, aliases, clear and Franja`, () => checkStoryPlaceSearch(browser, lang));
+      await check(`Timeline search ${lang.toUpperCase()} · dates, place aliases, sharing and print`, () => checkTimelineSearch(browser, lang));
       await check(`Newspaper chapter ${lang.toUpperCase()} · index, language and responsive layout`, () => checkNewspapersChapter(browser, lang));
       await check(`Cerkno → Franja → hospital ${lang.toUpperCase()} · player and responsive layout`, () => checkFranjaJourney(browser, lang));
 

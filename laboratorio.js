@@ -352,15 +352,16 @@ function placePage(id) {
 function chronologyPage(selected) {
   const jumps = chronologyRanges(chronology).map(({first,label}) =>
     `<a href="#cronologia/${escapeText(first)}">${label}</a>`).join("");
-  const rows = chronology.map(([date,title,description,era,source,related,id]) => {
+  const rows = chronology.map(row => {
+    const [date,title,description,era,source,related,id] = row;
     const tag = id ? `<a class="time-tag" href="#cronologia/${escapeText(id)}">${escapeText(date)}</a>` : `<span class="time-tag">${escapeText(date)}</span>`;
     const heading = id ? ` id="evento-${escapeText(id)}" tabindex="-1"` : "";
-    return `<li${id && id === selected ? ' class="current-event"' : ""}>${tag}<div><h2${heading}>${escapeText(title)}</h2><p>${escapeText(description)}</p><div class="time-links"><a href="#atlante/${escapeText(era)}">Nel contesto</a>${related ? `<a href="${escapeText(related.href)}">${escapeText(related.title)}</a>` : ""}${externalLink(sources[source].url,sources[source].title)}</div></div></li>`;
+    return `<li data-event-years="${escapeText(chronologyYearKey(row))}"${id && id === selected ? ' class="current-event"' : ""}>${tag}<div><h2${heading}>${escapeText(title)}</h2><p>${escapeText(description)}</p><div class="time-links"><a href="#atlante/${escapeText(era)}">Nel contesto</a>${related ? `<a href="${escapeText(related.href)}">${escapeText(related.title)}</a>` : ""}${externalLink(sources[source].url,sources[source].title)}</div></div></li>`;
   }).join("");
   main.innerHTML = `<div class="wrap inner-page"><nav class="crumbs" aria-label="Posizione"><a href="#inizio">Atlante</a></nav>
     <article class="chronicle"><header class="essay-head"><p class="micro overline">Dal 1800 a oggi</p><h1 tabindex="-1">Cronologia del confine orientale</h1><p class="lead">Eventi politici, passaggi di amministrazione e vicende locali. Per ogni data sono indicati un riferimento e il periodo in cui approfondirla.</p></header>
-    <div class="chronology-tools"><a class="text-action" href="cronologia/index.html${selected && chronology.some(row => row[6] === selected) ? '#evento-'+escapeText(selected) : ''}">Versione da stampare</a></div>
-    <nav class="chronicle-jumps" aria-label="Vai a un intervallo di anni">${jumps}</nav><ol class="timeline">${rows}</ol></article></div>`;
+    <div class="chronology-tools"><a class="text-action" data-chronology-view href="cronologia/index.html${selected && chronology.some(row => row[6] === selected) ? '#evento-'+escapeText(selected) : ''}">Versione da stampare</a></div>
+    ${chronologyFilterMarkup()}<nav class="chronicle-jumps" aria-label="Vai a un intervallo di anni">${jumps}</nav><ol class="timeline" id="timeline-events">${rows}</ol></article></div>`;
 }
 function cataloguePage() {
   const groups = [
@@ -688,6 +689,15 @@ function route() {
   }
   document.title = (window.atlasEdition?.t(title) ?? title) + " · Tracce di confine";
   window.atlasEdition?.apply(main);
+  if (key === "cronologia") window.atlasEdition?.enableChronologySearch();
+  else if (previous.split("/")[0] === "cronologia" && location.protocol !== "file:") {
+    const route = new URL(location.href);
+    if (route.searchParams.has("timeline")) {
+      route.searchParams.delete("timeline");
+      history.replaceState(history.state,"",route);
+      window.atlasEdition?.updateSwitch();
+    }
+  }
   const heading = target ? document.getElementById(target) : main.querySelector("h1");
   const origin = sceneOrigins[key];
   let sectionTarget = key === "atlante" && subsection ? document.getElementById("s-" + subsection) : null;

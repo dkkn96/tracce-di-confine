@@ -137,9 +137,9 @@ function documentFor(id, person) {
 const chronologyFolder = path.join(output,"cronologia");
 await mkdir(chronologyFolder,{recursive:true});
 const masthead = html.match(/<header class="masthead">[\s\S]*?<\/header>/)[0];
-const periods = vm.runInContext("chronologyRanges(chronology)",dataContext);
+const {periods, yearKey, filter} = vm.runInContext("({periods:chronologyRanges(chronology), yearKey:chronologyYearKey, filter:chronologyFilterMarkup()})",dataContext);
 await writeFile(path.join(chronologyFolder,"index.html"),chronologyDocument({
-  events:chronology, periods, sources, masthead, siteUrl:rootAddress.href, escapeHtml,
+  events:chronology, periods, yearKey, filter, sources, masthead, siteUrl:rootAddress.href, escapeHtml,
 }));
 
 for (const [id, person] of Object.entries(people)) {

@@ -1,5 +1,5 @@
 // Render the chronology as a regular document for print and script-free readers.
-export function chronologyDocument({events, periods, sources, masthead, siteUrl, escapeHtml}) {
+export function chronologyDocument({events, periods, yearKey, filter, sources, masthead, siteUrl, escapeHtml}) {
   const title = "Cronologia del confine orientale";
   const introduction = "Eventi politici, passaggi di amministrazione e vicende locali. Per ogni data sono indicati un riferimento e il periodo in cui approfondirla.";
   const canonical = new URL("cronologia/",siteUrl).href;
@@ -7,7 +7,8 @@ export function chronologyDocument({events, periods, sources, masthead, siteUrl,
     .replace(/(href|src)="(?!https?:)([^"]+)"/g,(_,attribute,value) =>
       `${attribute}="../${value.startsWith("#") ? "index.html" : ""}${value}"`);
   const jumps = periods.map(({first,label}) => `<a href="#evento-${escapeHtml(first)}">${label}</a>`).join("");
-  const rows = events.map(([date,heading,description,era,sourceKey,related,id]) => {
+  const rows = events.map(row => {
+    const [date,heading,description,era,sourceKey,related,id] = row;
     const source = sources[sourceKey];
     if (!source?.url || !source.title || !id) throw new Error("Missing chronology reference for " + heading);
     let further = "";
@@ -16,7 +17,7 @@ export function chronologyDocument({events, periods, sources, masthead, siteUrl,
       further = `<a href="../${escapeHtml(file)}">${escapeHtml(related.title)}</a>`;
     }
     const key = "evento-" + escapeHtml(id);
-    return `<li><a class="time-tag" href="#${key}">${escapeHtml(date)}</a>
+    return `<li data-event-years="${escapeHtml(yearKey(row))}"><a class="time-tag" href="#${key}">${escapeHtml(date)}</a>
       <div><h2 id="${key}" tabindex="-1">${escapeHtml(heading)}</h2><p>${escapeHtml(description)}</p>
       <div class="time-links"><a class="chronology-source" href="${escapeHtml(source.url)}"><span>Fonte</span> · <cite translate="no">${escapeHtml(source.title)}</cite></a>
       <a href="../index.html#atlante/${escapeHtml(era)}">Nel contesto</a>${further}</div></div></li>`;
@@ -31,8 +32,8 @@ export function chronologyDocument({events, periods, sources, masthead, siteUrl,
 <main id="contenuto" class="wrap inner-page" tabindex="-1"><article class="chronicle printable-timeline">
 <header class="essay-head"><p class="micro overline">Dal 1800 a oggi</p><h1>${title}</h1><p class="lead">${introduction}</p></header>
 <div class="chronology-tools"><button type="button" class="button outline" data-print-pack hidden>Stampa la cronologia</button>
-<a class="text-action" href="../index.html#cronologia">Apri la cronologia nell’atlante</a></div>
-<nav class="chronicle-jumps" aria-label="Vai a un intervallo di anni">${jumps}</nav><ol class="timeline">${rows}</ol></article></main>
+<a class="text-action" data-chronology-view href="../index.html#cronologia">Apri la cronologia nell’atlante</a></div>
+${filter}<nav class="chronicle-jumps" aria-label="Vai a un intervallo di anni">${jumps}</nav><ol class="timeline" id="timeline-events">${rows}</ol></article></main>
 <footer class="page-foot"><div class="wrap foot-inner"><a class="foot-brand" href="../index.html">Tracce di confine</a><span>Atlante storico e documentario</span></div></footer>
 </body></html>\n`;
 }

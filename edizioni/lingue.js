@@ -286,6 +286,59 @@
   }
   const placeAliases = new Map((nameData.search || []).flatMap(forms=>forms.map(form=>[searchKey(form),forms])));
   const searchForms = query => placeAliases.get(searchKey(query)) || [query];
+  function enableChronologySearch() {
+    const form = document.querySelector("[data-chronology-filter]");
+    if (!form || !form.hidden) return;
+    const article = form.closest(".chronicle");
+    const input = form.elements.timeline;
+    const clear = form.querySelector("[data-chronology-clear]");
+    const view = article.querySelector("[data-chronology-view]");
+    const jumps = article.querySelector(".chronicle-jumps");
+    const rows = [...article.querySelectorAll("[data-event-years]")].map(node => ({
+      node, text:searchKey(node.textContent),
+      periods:node.dataset.eventYears.split(" ").filter(Boolean).map(period => period.split("-").map(Number))
+    }));
+    function update() {
+      const terms = searchKey(input.value).match(/[\p{L}\p{N}]+/gu) || [];
+      const years = terms.filter(term => /^\d{4}$/u.test(term)).map(Number);
+      const words = terms.filter(term => !/^\d{4}$/u.test(term)).map(word => searchForms(word).map(searchKey));
+      let total = 0;
+      for (const {node,text,periods} of rows) {
+        const dated = years.every(year => periods.some(([start,end=start]) => start <= year && year <= end));
+        node.hidden = !dated || !words.every(forms => forms.some(word => text.includes(word)));
+        if (!node.hidden) total++;
+      }
+      form.querySelector("[data-chronology-total]").textContent = String(total);
+      form.querySelector("[data-chronology-count]").hidden = total === 0;
+      form.querySelector("[data-chronology-empty]").hidden = total !== 0;
+      clear.hidden = input.value.length === 0;
+      jumps.hidden = terms.length > 0;
+    }
+    function syncQuery(edited) {
+      const url = new URL(location.href);
+      const destination = new URL(view.href);
+      const query = input.value.trim();
+      for (const link of [url,destination]) {
+        if (query) link.searchParams.set("timeline",query);
+        else link.searchParams.delete("timeline");
+        if (edited && link.hash.startsWith("#evento-")) link.hash = "";
+        if (edited && link.hash.startsWith("#cronologia/")) link.hash = "cronologia";
+      }
+      view.href = destination.href;
+      if (location.protocol !== "file:" && url.href !== location.href) history.replaceState(history.state,"",url);
+      updateSwitch();
+    }
+    function change() { update(); syncQuery(true); }
+    input.value = new URLSearchParams(location.search).get("timeline") || "";
+    update();
+    const target = location.hash.replace(/^#cronologia\//u,"#evento-").slice(1);
+    if (document.getElementById(target)?.closest("li[hidden]")) { input.value = ""; update(); }
+    syncQuery(false);
+    input.addEventListener("input",change);
+    form.addEventListener("submit",event => {event.preventDefault(); change();});
+    clear.addEventListener("click",() => {input.value = ""; change(); input.focus();});
+    form.hidden = false;
+  }
   function setTranslations(dictionary) {
     words = dictionary || {};
     window.ATLAS_TRANSLATIONS = words;
@@ -293,10 +346,11 @@
     attrSeen = new WeakMap();
     apply(document.body);
   }
-  window.atlasEdition = {lang,t,apply,asset,prepareMedia,updateSwitch,searchForms,originalItalian,setTranslations};
+  window.atlasEdition = {lang,t,apply,asset,prepareMedia,updateSwitch,searchForms,originalItalian,setTranslations,enableChronologySearch};
   syncLocation();
   enableNameSearch();
   enableGuideSearch();
+  enableChronologySearch();
   window.addEventListener("hashchange",syncLocation);
   window.addEventListener("pageshow",syncLocation);
   {
