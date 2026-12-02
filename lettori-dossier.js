@@ -1,5 +1,11 @@
 "use strict";
 
+const readerCloseLabel = {
+  it: "Chiudi il lettore",
+  en: "Close player",
+  sl: "Zapri predvajalnik"
+}[document.documentElement.lang] || "Chiudi il lettore";
+
 for (const button of document.querySelectorAll("[data-remote-reader]")) {
   if (location.protocol === "file:") continue;
   const panel = document.getElementById(button.getAttribute("aria-controls"));
@@ -20,6 +26,6 @@ for (const button of document.querySelectorAll("[data-remote-reader]")) {
     }
     panel.hidden = !open;
     button.setAttribute("aria-expanded", String(open));
-    button.textContent = open ? "Chiudi il lettore" : initialLabel;
+    button.textContent = open ? readerCloseLabel : initialLabel;
   });
 }

@@ -23,6 +23,10 @@ const researchConnections = {
       "title": "La voce di Tullio, vent’anni di distanza"
     },
     {
+      "href": "studi/pola-in-un-disco/index.html#venezia-grado-brindisi",
+      "title": "Francobolli, una chitarra e il collegio"
+    },
+    {
       "href": "studi/nomi/index.html#grado",
       "title": "Repertorio dei nomi dei luoghi"
     }
@@ -509,6 +513,52 @@ const researchConnections = {
       "title": "La Neptunia da Genova a Melbourne"
     }
   ],
+  "luoghi/buccari": [
+    {
+      "href": "studi/buccari-nuvole-e-terremoti/index.html#una-scuola-che-osserva-il-cielo",
+      "title": "Una scuola nautica osserva il cielo"
+    },
+    {
+      "href": "studi/buccari-nuvole-e-terremoti/index.html#una-nuvola-ferma",
+      "title": "Perché la nuvola rimaneva ferma?"
+    },
+    {
+      "href": "studi/nomi/index.html#buccari",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/andrija-mohorovicic": [
+    {
+      "href": "studi/buccari-nuvole-e-terremoti/index.html#una-scuola-che-osserva-il-cielo",
+      "title": "Una scuola nautica osserva il cielo"
+    },
+    {
+      "href": "studi/buccari-nuvole-e-terremoti/index.html#una-nuvola-ferma",
+      "title": "Perché la nuvola rimaneva ferma?"
+    },
+    {
+      "href": "studi/buccari-nuvole-e-terremoti/index.html#gli-orologi-delle-stazioni",
+      "title": "Quando gli orologi delle stazioni discordano"
+    },
+    {
+      "href": "studi/buccari-nuvole-e-terremoti/index.html#leggere-i-tempi-di-arrivo",
+      "title": "Leggere un diagramma dei tempi di arrivo"
+    }
+  ],
+  "luoghi/zagabria": [
+    {
+      "href": "studi/buccari-nuvole-e-terremoti/index.html#gli-orologi-delle-stazioni",
+      "title": "Quando gli orologi delle stazioni discordano"
+    },
+    {
+      "href": "studi/buccari-nuvole-e-terremoti/index.html#leggere-i-tempi-di-arrivo",
+      "title": "Leggere un diagramma dei tempi di arrivo"
+    },
+    {
+      "href": "studi/nomi/index.html#zagabria",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
   "vite/paolo-budinich": [
     {
       "href": "studi/scienza-sul-confine/index.html#da-lussingrande-a-miramare",
@@ -683,6 +733,18 @@ const researchConnections = {
     {
       "href": "studi/tabacco-adriatico/index.html#trasferimenti-italia",
       "title": "Dalle manifatture istriane alle fabbriche italiane"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#pola-infanzia",
+      "title": "Nato a Pola, ricordato da un compagno"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#anno-che-diventa-titolo",
+      "title": "La partenza da Pola nel febbraio 1947"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#disco-e-memoria-pubblica",
+      "title": "Il ritorno, il 45 giri e la memoria pubblica di Pola"
     },
     {
       "href": "studi/rom-sinti-confine/index.html#circolari-e-confino-1937-1938",
@@ -901,6 +963,52 @@ const researchConnections = {
     {
       "href": "studi/budapest/index.html#un-ritratto-in-via-sant-andrea",
       "title": "Due sposi in via St. Andrea"
+    }
+  ],
+  "vite/sergio-endrigo": [
+    {
+      "href": "studi/pola-in-un-disco/index.html#pola-infanzia",
+      "title": "Nato a Pola, ricordato da un compagno"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#anno-che-diventa-titolo",
+      "title": "La partenza da Pola nel febbraio 1947"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#venezia-grado-brindisi",
+      "title": "Francobolli, una chitarra e il collegio"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#disco-e-memoria-pubblica",
+      "title": "Il ritorno, il 45 giri e la memoria pubblica di Pola"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#due-voci-a-spalato",
+      "title": "Due voci per una canzone a Spalato"
+    }
+  ],
+  "vite/claudio-bronzin": [
+    {
+      "href": "studi/pola-in-un-disco/index.html#pola-infanzia",
+      "title": "Nato a Pola, ricordato da un compagno"
+    },
+    {
+      "href": "studi/confronti/index.html#bronzin",
+      "title": "Quando partì la famiglia Bronzin?"
+    }
+  ],
+  "luoghi/split": [
+    {
+      "href": "studi/pola-in-un-disco/index.html#due-voci-a-spalato",
+      "title": "Due voci per una canzone a Spalato"
+    },
+    {
+      "href": "studi/el-shatt/index.html#isole-italia-egitto",
+      "title": "Dalle isole alla traversata verso l’Egitto"
+    },
+    {
+      "href": "studi/nomi/index.html#split",
+      "title": "Repertorio dei nomi dei luoghi"
     }
   ],
   "luoghi/materada": [
@@ -1191,16 +1299,6 @@ const researchConnections = {
       "title": "18 o 20 marzo? La data dell’arresto degli Halpern"
     }
   ],
-  "luoghi/split": [
-    {
-      "href": "studi/el-shatt/index.html#isole-italia-egitto",
-      "title": "Dalle isole alla traversata verso l’Egitto"
-    },
-    {
-      "href": "studi/nomi/index.html#split",
-      "title": "Repertorio dei nomi dei luoghi"
-    }
-  ],
   "vite/vojka-ruzic": [
     {
       "href": "studi/el-shatt/index.html#isole-italia-egitto",
@@ -1239,12 +1337,6 @@ const researchConnections = {
     {
       "href": "studi/el-shatt/index.html#vita-quotidiana",
       "title": "Tende, scuola, lavoro e musica"
-    }
-  ],
-  "vite/claudio-bronzin": [
-    {
-      "href": "studi/confronti/index.html#bronzin",
-      "title": "Quando partì la famiglia Bronzin?"
     }
   ],
   "vite/herman-janez": [
@@ -1354,6 +1446,12 @@ const researchConnections = {
       "href": "studi/nomi/index.html#giurizzani",
       "title": "Repertorio dei nomi dei luoghi"
     }
+  ],
+  "luoghi/volosca": [
+    {
+      "href": "studi/nomi/index.html#volosca",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
   ]
 };
 const placeStudyGuides = {
@@ -1361,6 +1459,10 @@ const placeStudyGuides = {
     {
       "title": "Grado, le stanze dei profughi",
       "href": "studi/grado-profughi/index.html#villa-teresa"
+    },
+    {
+      "title": "Sergio Endrigo, Pola in un disco",
+      "href": "studi/pola-in-un-disco/index.html#venezia-grado-brindisi"
     }
   ],
   "gorizia": [
@@ -1523,6 +1625,18 @@ const placeStudyGuides = {
       "href": "studi/archivi/index.html#fiume-registri-giornali"
     }
   ],
+  "buccari": [
+    {
+      "title": "Una nuvola sopra Buccari, un terremoto nella valle della Kupa",
+      "href": "studi/buccari-nuvole-e-terremoti/index.html#una-scuola-che-osserva-il-cielo"
+    }
+  ],
+  "zagabria": [
+    {
+      "title": "Una nuvola sopra Buccari, un terremoto nella valle della Kupa",
+      "href": "studi/buccari-nuvole-e-terremoti/index.html#gli-orologi-delle-stazioni"
+    }
+  ],
   "basovizza": [
     {
       "title": "Fare scienza sul confine",
@@ -1555,6 +1669,10 @@ const placeStudyGuides = {
     {
       "title": "Le tabacchine fra Rovigno, Pola e l’Italia",
       "href": "studi/tabacco-adriatico/index.html#pola-1920"
+    },
+    {
+      "title": "Sergio Endrigo, Pola in un disco",
+      "href": "studi/pola-in-un-disco/index.html#pola-infanzia"
     },
     {
       "title": "Rom e Sinti sul confine orientale: confino, internamento e deportazione",
@@ -1613,6 +1731,16 @@ const placeStudyGuides = {
       "href": "studi/porti/index.html#lettere-in-lazzaretto"
     }
   ],
+  "split": [
+    {
+      "title": "Sergio Endrigo, Pola in un disco",
+      "href": "studi/pola-in-un-disco/index.html#due-voci-a-spalato"
+    },
+    {
+      "title": "Dalle isole dalmate a El Shatt: fuga, vita quotidiana e ritorno",
+      "href": "studi/el-shatt/index.html#isole-italia-egitto"
+    }
+  ],
   "materada": [
     {
       "title": "Tomizza e Materada: vita e finzione al confine",
@@ -1661,12 +1789,6 @@ const placeStudyGuides = {
     {
       "title": "Lessico del confine",
       "href": "studi/lessico/index.html#internamento"
-    }
-  ],
-  "split": [
-    {
-      "title": "Dalle isole dalmate a El Shatt: fuga, vita quotidiana e ritorno",
-      "href": "studi/el-shatt/index.html#isole-italia-egitto"
     }
   ],
   "el-shatt": [
@@ -1829,6 +1951,21 @@ const researchPlaceNames = {
   "materada": [
     "Matterada",
     "Materada"
+  ],
+  "buccari": [
+    "Buccari",
+    "Bakar",
+    "Bakar / Buccari"
+  ],
+  "volosca": [
+    "Volosca",
+    "Volosko",
+    "Volosko / Volosca"
+  ],
+  "zagabria": [
+    "Zagabria",
+    "Zagreb",
+    "Zagreb / Zagabria"
   ]
 };
 const researchStoryPlaceNames = {
@@ -1852,7 +1989,10 @@ const researchStoryPlaceNames = {
   "vines": "Vines",
   "tomaj": "Tomadio",
   "grado": "Grado",
-  "pirano": "Pirano"
+  "pirano": "Pirano",
+  "buccari": "Buccari",
+  "volosca": "Volosca",
+  "zagabria": "Zagabria"
 };
 const researchDocuments = [
   {
@@ -1908,6 +2048,60 @@ const researchDocuments = [
       }
     ],
     "rightsNote": "Wolfgang Fricke. CC BY 3.0. Fotografia ridimensionata e convertita in WebP."
+  },
+  {
+    "id": "buccari-nuvole-1889",
+    "title": "Il disegno del 18 ottobre 1888",
+    "date": "1888–1889 · 2026",
+    "plates": [
+      "studio-buccari-nuvole-e-terremoti-una-nuvola-ferma"
+    ],
+    "sourceId": "ricerca-853443df6dbb7d",
+    "topic": "Giornali e libri",
+    "note": "Le frecce continue registrano i venti osservati. Le frecce tratteggiate completano il percorso dedotto dell’aria alla luce delle misure raccolte il 18 ottobre 1888.",
+    "related": [
+      {
+        "href": "studi/buccari-nuvole-e-terremoti/index.html#una-nuvola-ferma",
+        "label": "Perché la nuvola rimaneva ferma?"
+      }
+    ],
+    "rightsNote": "Andrija Mohorovičić, tavola III, Meteorologische Zeitschrift, 1889. Riproduzione di Peter Winkler, figura 10, 2026. Versione WebP."
+  },
+  {
+    "id": "geofizika-1992-mohorovicic-3",
+    "title": "Il terremoto del 1909, pagina 3",
+    "date": "1910 · 1992",
+    "plates": [
+      "studio-buccari-nuvole-e-terremoti-gli-orologi-delle-stazioni"
+    ],
+    "sourceId": "ricerca-b5973ed627d415",
+    "topic": "Giornali e libri",
+    "note": "Prima pagina della traduzione inglese. La prefazione nomina scuole, uffici, privati e stazioni sismiche.",
+    "related": [
+      {
+        "href": "studi/buccari-nuvole-e-terremoti/index.html#gli-orologi-delle-stazioni",
+        "label": "Quando gli orologi delle stazioni discordano"
+      }
+    ],
+    "rightsNote": "Andrija Mohorovičić, Geofizika 9, 1992, p. 3. La nota a piè di pagina identifica «Potres od 8. X. 1909» e «Das Beben vom 8. X. 1909», i testi croato e tedesco del 1910. Qui si legge la successiva traduzione inglese."
+  },
+  {
+    "id": "geofizika-1992-mohorovicic-55",
+    "title": "Il terremoto del 1909, pagina 55",
+    "date": "1910 · 1992",
+    "plates": [
+      "studio-buccari-nuvole-e-terremoti-leggere-i-tempi-di-arrivo"
+    ],
+    "sourceId": "ricerca-6f14e7e62735eb",
+    "topic": "Giornali e libri",
+    "note": "Diagramma ridisegnato dall’originale per la traduzione del 1992. Le curve delle fasi sismiche salgono con la distanza. In basso è indicata la distanza, a destra il tempo di percorso.",
+    "related": [
+      {
+        "href": "studi/buccari-nuvole-e-terremoti/index.html#leggere-i-tempi-di-arrivo",
+        "label": "Leggere un diagramma dei tempi di arrivo"
+      }
+    ],
+    "rightsNote": "Andrija Mohorovičić, Geofizika 9, 1992, p. 55. La nota sotto il grafico indica che si tratta di un ridisegno dall’originale. Pagina riprodotta in WebP."
   },
   {
     "id": "hack-zanotti-2006",
@@ -2196,6 +2390,24 @@ const researchDocuments = [
       }
     ],
     "rightsNote": "Library of Congress, LC-DIG-ppmsc-09355. La scheda indica che non sono note restrizioni alla pubblicazione."
+  },
+  {
+    "id": "endrigo-parco-pola-2008",
+    "title": "La delibera che dà il nome al parco di Pola",
+    "date": "2008-10-29",
+    "plates": [
+      "studio-pola-in-un-disco-disco-e-memoria-pubblica"
+    ],
+    "sourceId": "ricerca-7e31063fde616e",
+    "topic": "Atti e lettere",
+    "note": "Nella prima colonna l’articolo 1 introduce il nome del parco al punto 446. In calce è indicato il nome del presidente del Consiglio comunale. L’altro atto sulla pagina riguarda gli orari dei negozi.",
+    "related": [
+      {
+        "href": "studi/pola-in-un-disco/index.html#disco-e-memoria-pubblica",
+        "label": "Il ritorno, il 45 giri e la memoria pubblica di Pola"
+      }
+    ],
+    "rightsNote": "Città di Pola, Službene novine 10/08, p. 460. Atto ufficiale pubblicato per informare la cittadinanza. Articolo 18, comma 3, della legge croata sul diritto d’autore. Pagina integrale in WebP."
   },
   {
     "id": "fulvio-tomizza-epoca-1975-commons",
@@ -3414,6 +3626,86 @@ const researchDocuments = [
     "origin": "Tavola pubblicata da IstriaNet sulla base del Cadastre national de l’Istrie del 1946, pp. 208–209 secondo la scheda. Sotto Jesenovik la tabella elenca a Paroni due famiglie Soldatić, con le varianti Soldati e Soldatich. I soli cognomi non identificano la famiglia di Gina.",
     "link": "Apri la fonte",
     "localizedBy": true
+  },
+  "ricerca-4fd9f66446f0bf": {
+    "title": "Mohorovičić, Andrija",
+    "url": "https://hbl.lzmk.hr/clanak/mohorovicic-andrija",
+    "by": "Hrvatski biografski leksikon · Leksikografski zavod Miroslav Krleža",
+    "date": "",
+    "origin": "La voce croata ricostruisce gli studi, gli incarichi e le osservazioni sulla costa.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-af598a2695b678": {
+    "title": "Andrija Mohorovičić as a meteorologist",
+    "url": "https://hrcak.srce.hr/clanak/31184",
+    "by": "Mirko Orlić · Geofizika 24",
+    "date": "2007",
+    "origin": "Esamina il ruolo della scuola nautica e la costruzione del nefoscopio.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-26fb1293a7b326": {
+    "title": "Andrija Mohorovičić. Život u slikama",
+    "url": "https://info.hazu.hr/upload/File/FIN_18/JN/AM_zivot_u_slikama-2_compressed.pdf#page=12",
+    "by": "Hrvatska akademija znanosti i umjetnosti",
+    "date": "",
+    "origin": "Le pagine 10–13 del PDF mostrano il nefoscopio, l’articolo tedesco, la tavola e una citazione inglese dello stesso anno.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6e5bcb6f21b5ea": {
+    "title": "Early observations of rotor clouds by Andrija Mohorovičić",
+    "url": "https://archive.eol.ucar.edu/projects/trex/publications/papers/BAMS-2232-Final.pdf#page=3",
+    "by": "Vanda Grubišić · Mirko Orlić · Bulletin of the American Meteorological Society",
+    "date": "2007",
+    "origin": "Il riesame della figura 2 distingue le osservazioni da terra e dal piroscafo dalla circolazione dedotta.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-853443df6dbb7d": {
+    "title": "A 300-year history of understanding and classifying clouds, from a German language perspective",
+    "url": "https://hgss.copernicus.org/articles/17/37/2026/#Ch1.F10",
+    "by": "Peter Winkler · History of Geo- and Space Sciences",
+    "date": "2026",
+    "origin": "La figura 10 riproduce la tavola III dell’articolo del 1889. Si leggono i toponimi stampati e le frecce.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2d03b9b4d598db": {
+    "title": "Earthquake of 8 October 1909",
+    "url": "https://ojs.srce.hr/geofizika/article/view/15978",
+    "by": "Andrija Mohorovičić · Geofizika 9",
+    "date": "",
+    "origin": "Zagabria è l’esonimo italiano; il punto UNGEGN rappresenta una coordinata cittadina, non il confine comunale. Il capitolo riguarda l’Osservatorio meteorologico sul Grič 3; il terremoto del 1909 analizzato da Mohorovičić ebbe epicentro nella valle della Kupa, a sud-est della città.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-02f6f4bbe20314": {
+    "title": "Digitalizirana dokumentacija Geofizičkog odsjeka",
+    "url": "https://knjiznica.gfz.hr/bastina-geofizickog-odsjeka/digitalizirani-dokumentacija",
+    "by": "Sveučilište u Zagrebu · Geofizički odsjek",
+    "date": "",
+    "origin": "Nell’inventario compaiono la richiesta per un sismografo del 1901 e quella per un cronometro del 1904.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b5973ed627d415": {
+    "title": "Earthquake of 8 October 1909 · 3",
+    "url": "https://ojs.srce.hr/geofizika/article/download/15978/volume9_2#page=1",
+    "by": "Andrija Mohorovičić · Geofizika 9",
+    "date": "1992",
+    "origin": "Prima pagina della traduzione inglese. La prefazione nomina scuole, uffici, privati e stazioni sismiche.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-99b55cea6936d4": {
+    "title": "Andrija Mohorovičić – najznamenitiji hrvatski geofizičar",
+    "url": "https://meteo.hr/objave_najave_natjecaji.php?daj=zn22012021&el=zanimljivosti&param=objave&section=onn",
+    "by": "Državni hidrometeorološki zavod (DHMZ)",
+    "date": "",
+    "origin": "Zagabria è l’esonimo italiano; il punto UNGEGN rappresenta una coordinata cittadina, non il confine comunale. Il capitolo riguarda l’Osservatorio meteorologico sul Grič 3; il terremoto del 1909 analizzato da Mohorovičić ebbe epicentro nella valle della Kupa, a sud-est della città.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6f14e7e62735eb": {
+    "title": "Earthquake of 8 October 1909 · 55",
+    "url": "https://ojs.srce.hr/geofizika/article/download/15978/volume9_2#page=53",
+    "by": "Andrija Mohorovičić · Geofizika 9",
+    "date": "1992",
+    "origin": "Pagina finale con diagramma dei tempi di arrivo delle onde. Sull’asse orizzontale è indicata la distanza, su quello verticale il tempo.",
+    "link": "Apri la fonte"
   },
   "ricerca-3d3fc10912867a": {
     "title": "Budinich: da Lussino all’arcipelago della fisica",
@@ -5174,6 +5466,134 @@ const researchDocuments = [
     "origin": "Fiume, il molo, circa 1890–1900. Library of Congress, Prints and Photographs Division, Photochrom Prints, LC-DIG-ppmsc-09355. La biblioteca dichiara che non le sono note restrizioni alla pubblicazione.",
     "link": "Apri la fonte"
   },
+  "ricerca-2d492070b9d28f": {
+    "title": "Biografia · Sergio Endrigo",
+    "url": "https://www.sergioendrigo.it/biografia.htm",
+    "by": "Sergio Endrigo · sito ufficiale",
+    "date": "Memoria autobiografica pubblicata online",
+    "origin": "Fonte personale su nascita, adolescenza, trasferimento, Grado e Brindisi; da leggere come ricordo autobiografico, non come registro contemporaneo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-af4e32766c5b15": {
+    "title": "Il 18 agosto ricordato da Claudio Bronzin",
+    "url": "https://www.avvenire.it/attualita/vergarolla-80-anni-dopo-nel-ricordo-di-un-bambino-giocavamo-sulle-bombe-prima-dellinferno_112047",
+    "by": "Claudio Bronzin intervistato da Lucia Bellaspiga per Avvenire",
+    "date": "18 agosto 2026",
+    "origin": "Intervista del 18 agosto 2026. Si cerchi il paragrafo sulla partenza dei treni con le masserizie.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4324151705a206": {
+    "title": "Io, testimone della Strage di Vergarolla · Istriani e Fiorentini",
+    "url": "https://lafirenzechevorrei.it/wp-content/uploads/2026/03/LFCV_2026_Istriani_e_Fiorentini_BOOK.pdf#page=7",
+    "by": "La Firenze che Vorrei · intervista a Claudio Bronzin",
+    "date": "2026",
+    "origin": "PDF, pagina digitale 7 (pagina stampata 8): Bronzin mostra una fotografia di classe. Il fascicolo raccoglie la sua testimonianza retrospettiva.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-8ab26b34e13bc4": {
+    "title": "Endrigo, Sergio · Istrapedia",
+    "url": "https://www.istrapedia.hr/hr/natuknice/1561/endrigo-sergio",
+    "by": "Istrapedia · Istarska enciklopedija",
+    "date": "Voce enciclopedica online",
+    "origin": "Fonte regionale croata per la ricezione pubblica a Pola e il tributo del 2012.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-37a1dfdb3f46e5": {
+    "title": "Sergio Endrigo · Circolo Istria",
+    "url": "https://storage.circoloistria.com/eccellency/sergio-endrigo/",
+    "by": "Circolo Istria",
+    "date": "Voce biografica online",
+    "origin": "Fonte biografica istriana: indica la partenza da Pola con la madre nel febbraio 1947 e le tappe di Brindisi e Venezia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-536789135e8c4d": {
+    "title": "Sergio Endrigo se ne andava 8 anni fa, il suo ricordo di Pola",
+    "url": "https://www.anvgd.it/sergio-endrigo-se-ne-andava-8-anni-fa-il-suo-ricordo-di-pola-06set13/",
+    "by": "ANVGD · ripubblicazione di un estratto autobiografico",
+    "date": "6 settembre 2013",
+    "origin": "Ripubblica il racconto autobiografico su giovinezza, francobolli, Grado e Brindisi; non è una testimonianza indipendente.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-d77e2f79fa6766": {
+    "title": "Discografia · Italia · Anni ’60",
+    "url": "https://www.sergioendrigo.it/Discografia%20-%20Ita%20-%20Anni%2060.htm",
+    "by": "Sergio Endrigo · sito ufficiale",
+    "date": "1969",
+    "origin": "Scheda il singolo Cetra SP 1403 con «Sophia» sul lato A e «1947» sul lato B.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7df7860015e2fc": {
+    "title": "1947 · Sergio Endrigo · WM Italy",
+    "url": "https://www.youtube.com/watch?v=6yC0HivmdMY",
+    "by": "WM Italy · Fonit Cetra Spa",
+    "date": "℗ 1969 · pubblicato su YouTube nel 2017",
+    "origin": "Scheda di distribuzione ufficiale: WM Italy indica il fonogramma Fonit Cetra Spa ℗ 1969. Il collegamento consente l’ascolto, non autorizza il riuso della registrazione.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a06d2884a6a2aa": {
+    "title": "Izmjena Odluke o određivanju imena ulica i trgova · Grad Pula",
+    "url": "https://www.pula.hr/site_media/media/typo3/fileadmin/sadrzaji/dokumenti/Sjednice_Gradskog_vijeca/42_SJEDNICA_GV_29.10.2008/6._tocka_Izmjena_Odluke_o_odredivanju_imena_ulica_i_trgova.pdf#page=1",
+    "by": "Gradsko vijeće Grada Pule",
+    "date": "29 ottobre 2008",
+    "origin": "La proposta del comitato Arena è datata 1 settembre 2008; l’atto adottato il 29 ottobre aggiunge il parco dedicato a Sergio Endrigo all’elenco delle denominazioni. Il PDF è il testo deliberato, non la proposta iniziale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7e31063fde616e": {
+    "title": "Službene novine Grada Pule · 10/08",
+    "url": "https://www.pula.hr/media/typo3/uploads/media/SluzbeneNovine10-08.pdf#page=20",
+    "by": "Grad Pula · Službene novine",
+    "date": "10/08 · pagina stampata 460",
+    "origin": "Testo pubblicato della deliberazione sul Park Sergia Endriga, PDF pagina digitale 20, stampata 460. La data di pubblicazione non è dedotta dal numero del fascicolo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4c70d05f5d5433": {
+    "title": "Kakor ljubezen ne zna umreti",
+    "url": "https://primorske.si/kultura/kakor-ljubezen-ne-zna-umreti/",
+    "by": "Primorske novice",
+    "date": "2012",
+    "origin": "Fonte culturale slovena sul progetto musicale dedicato a Endrigo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-87a361fb2d431b": {
+    "title": "Mini-MIDEM Arranged For Split ’70",
+    "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/70s/1970/Billboard%201970-07-04.pdf#page=68",
+    "by": "Billboard · p. 68",
+    "date": "1970-07-04",
+    "origin": "L’annuncio di luglio descrive programma e partecipanti attesi per agosto.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-d768e58fac1fb2": {
+    "title": "Diskografija · Split 70",
+    "url": "https://www.radojkasverko.com/diskografija.htm",
+    "by": "Radojka Šverko",
+    "date": "1970",
+    "origin": "La discografia della cantante identifica il disco Jugoton del festival.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7412744f9a6aad": {
+    "title": "Radojka Šverko · Kud plovi ovaj brod",
+    "url": "https://www.cycle.hr/jankincl/discography/radojkasverko-kudploviovajbrod.html",
+    "by": "Cycle Records · Scardona",
+    "date": "2020",
+    "origin": "La scheda della riedizione distingue le registrazioni del 1970, 1990 e 2018.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-fddbb0eb55e602": {
+    "title": "Kud Plovi Ovaj Brod · Radojka Šverko",
+    "url": "https://www.youtube.com/watch?v=n4DrT8A5bTk",
+    "by": "Croatia Records · The Orchard Enterprises",
+    "date": "1970",
+    "origin": "Registrazione distribuita dal titolare per il catalogo dei festival spalatini.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-048a1a2059c92e": {
+    "title": "Francesco, Sergio & Vito",
+    "url": "https://commons.wikimedia.org/wiki/File:Francesco,_Sergio_%26_Vito.JPG",
+    "by": "Bieco blu · Wikimedia Commons",
+    "date": "1999",
+    "origin": "Sergio Endrigo, Francesco Di Giacomo e Vito Vita a Recanati, agosto 1999. Fotografia pubblicata da Bieco blu, che l’ha dedicata al pubblico dominio.",
+    "link": "Apri la fonte"
+  },
   "ricerca-99ef62eb7a0a48": {
     "title": "Materada",
     "url": "https://www.istrapedia.hr/en/natuknice/230/materada",
@@ -6433,14 +6853,6 @@ const researchDocuments = [
     "origin": "Seduta del 13 febbraio 2019. A p. 32 comincia la testimonianza. Il passaggio sulla partenza si legge a p. 33.",
     "link": "Apri la fonte"
   },
-  "ricerca-af4e32766c5b15": {
-    "title": "Il 18 agosto ricordato da Claudio Bronzin",
-    "url": "https://www.avvenire.it/attualita/vergarolla-80-anni-dopo-nel-ricordo-di-un-bambino-giocavamo-sulle-bombe-prima-dellinferno_112047",
-    "by": "Claudio Bronzin intervistato da Lucia Bellaspiga per Avvenire",
-    "date": "18 agosto 2026",
-    "origin": "Intervista del 18 agosto 2026. Si cerchi il paragrafo sulla partenza dei treni con le masserizie.",
-    "link": "Apri la fonte"
-  },
   "ricerca-1fa372fb6b7102": {
     "title": "Pričevanje Herman Janež",
     "url": "https://www.campifascisti.it/file/media/Pricevanje%20Herman%20Janez.pdf#page=1",
@@ -7241,6 +7653,54 @@ const researchDocuments = [
     "origin": "Carta comunale dell’area catastale di Materada: mostra l’assetto dei centri abitati e i loro confini. Permette di distinguere l’abitato di Giurizzani dall’area più ampia di Materada; non è una carta storica del 1955.",
     "link": "Apri la fonte"
   },
+  "ricerca-fe8cffff2de9a5": {
+    "title": "Bakar, Croatia",
+    "url": "https://www.geonames.org/3204612/bakar.html",
+    "by": "GeoNames",
+    "date": "",
+    "origin": "Buccari è il nome italiano della città sul golfo di Fiume. Il punto GeoNames indica la località, non i confini comunali. Mohorovičić insegnò alla scuola nautica di Buccari dal 1882 al 1891 e nel 1887 vi fondò una stazione meteorologica.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ce5b45c0364168": {
+    "title": "Volosko, Croatia",
+    "url": "https://www.geonames.org/3187413/volosko.html",
+    "by": "GeoNames",
+    "date": "",
+    "origin": "L’Enciclopedia croata descrive Volosca come insediamento costiero e dal 1932 parte dell’abitato di Abbazia; il punto GeoNames indica l’area abitata, non i confini comunali. Il centro interpretativo MOHO, in via Andrije Štangera 48, è un luogo distinto: la fonte turistica non lo identifica come casa natale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-55719f5696e8de": {
+    "title": "Volosko",
+    "url": "https://www.enciklopedija.hr/clanak/volosko",
+    "by": "Hrvatska enciklopedija · Leksikografski zavod Miroslav Krleža",
+    "date": "",
+    "origin": "L’Enciclopedia croata descrive Volosca come insediamento costiero e dal 1932 parte dell’abitato di Abbazia; il punto GeoNames indica l’area abitata, non i confini comunali. Il centro interpretativo MOHO, in via Andrije Štangera 48, è un luogo distinto: la fonte turistica non lo identifica come casa natale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6e7ce36e33cddb": {
+    "title": "MOHO Centre",
+    "url": "https://www.lungomare-opatija.eu/poi-location/moho-centre/",
+    "by": "Opatija Tourist Board",
+    "date": "",
+    "origin": "L’Enciclopedia croata descrive Volosca come insediamento costiero e dal 1932 parte dell’abitato di Abbazia; il punto GeoNames indica l’area abitata, non i confini comunali. Il centro interpretativo MOHO, in via Andrije Štangera 48, è un luogo distinto: la fonte turistica non lo identifica come casa natale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2864396790551b": {
+    "title": "City Details – Zagreb",
+    "url": "https://ungegn.un.org/dashboard/cities/details?id=153",
+    "by": "United Nations Group of Experts on Geographical Names",
+    "date": "",
+    "origin": "Zagabria è l’esonimo italiano; il punto UNGEGN rappresenta una coordinata cittadina, non il confine comunale. Il capitolo riguarda l’Osservatorio meteorologico sul Grič 3; il terremoto del 1909 analizzato da Mohorovičić ebbe epicentro nella valle della Kupa, a sud-est della città.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b622645544a31d": {
+    "title": "Zagabria",
+    "url": "https://www.treccani.it/enciclopedia/zagabria_%28Dizionario-di-Storia%29/",
+    "by": "Treccani · Dizionario di Storia",
+    "date": "",
+    "origin": "Zagabria è l’esonimo italiano; il punto UNGEGN rappresenta una coordinata cittadina, non il confine comunale. Il capitolo riguarda l’Osservatorio meteorologico sul Grič 3; il terremoto del 1909 analizzato da Mohorovičić ebbe epicentro nella valle della Kupa, a sud-est della città.",
+    "link": "Apri la fonte"
+  },
   "ricerca-7ecd9bd25cd91f": {
     "title": "Emigrazione italiana verso l’Austria (1870–1914): Trieste come luogo di destinazione e di accoglienza",
     "url": "https://sa-fvg.cultura.gov.it/fileadmin/materiali/DORSI_Pierpaolo__Emigrazione_italiana_verso_l_Austria_1870-1914.pdf#page=8",
@@ -7982,6 +8442,58 @@ const researchDocuments = [
         "ricerca-c920525c06e241"
       ]
     }
+  },
+  "andrija-mohorovicic": {
+    "name": "Andrija Mohorovičić",
+    "placeId": "buccari",
+    "otherPlaceIds": [
+      "volosca",
+      "fiume",
+      "zagabria"
+    ],
+    "eraId": "impero",
+    "years": "1857–1936",
+    "place": "Buccari / Bakar",
+    "headline": "Andrija Mohorovičić, professore alla scuola nautica",
+    "teaser": "Nato a Volosca e formatosi a Fiume e Praga, studiò prima la bora dal Quarnaro e poi il passaggio delle onde sismiche nel sottosuolo.",
+    "sections": [
+      {
+        "title": "Dall’aula alle osservazioni",
+        "text": "Si diplomò nel 1875 a Fiume e concluse gli studi a Praga nel 1879. Alla scuola nautica di Buccari insegnò matematica, fisica e meteorologia. Il lessico biografico croato distingue due tappe del suo dottorato a Zagabria. Nel 1893 tre articoli sulle nubi di Buccari furono riconosciuti come equivalenti alla tesi. Il lessico colloca il conseguimento del titolo nel 1894.",
+        "refs": [
+          "ricerca-4fd9f66446f0bf"
+        ]
+      },
+      {
+        "title": "Seguire le nubi senza muoversi",
+        "text": "Nel 1888 mise in relazione il moto dei lembi di una nuvola con le segnalazioni di vento dalla costa e da un piroscafo. Il resoconto uscì in tedesco nel 1889. Nella tavola che lo accompagna si possono ancora leggere i nomi dei luoghi dai quali osservò la bora.",
+        "refs": [
+          "ricerca-6e5bcb6f21b5ea",
+          "ricerca-853443df6dbb7d"
+        ]
+      },
+      {
+        "title": "Confrontare le stazioni sismiche",
+        "text": "Dopo il terremoto dell’8 ottobre 1909 raccolse segnalazioni dei danni e confrontò i tempi registrati dai sismografi. Nel 1910 pubblicò lo studio reso celebre dall’individuazione della discontinuità fra crosta e mantello. Morì a Zagabria nel 1936.",
+        "refs": [
+          "ricerca-2d03b9b4d598db",
+          "ricerca-4fd9f66446f0bf"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "Il disegno del 18 ottobre 1888",
+      "body": "Nella sezione della baia le frecce continue segnano i venti osservati. Le frecce tratteggiate rendono visibile il moto che Mohorovičić dedusse per spiegare la permanenza del cumulo. Il disegno comparve nel 1889, l’anno dopo l’osservazione.",
+      "refs": [
+        "ricerca-853443df6dbb7d"
+      ]
+    },
+    "shareImage": {
+      "src": "assets/buccari-nuvole-social.jpg",
+      "alt": "Sezione della baia di Buccari dal mare ai rilievi. Le frecce continue indicano i venti osservati, le tratteggiate il moto dell’aria dedotto attorno al cumulo."
+    },
+    "plateId": "studio-buccari-nuvole-e-terremoti"
   },
   "paolo-budinich": {
     "name": "Paolo Budinich",
@@ -8972,6 +9484,68 @@ const researchDocuments = [
       ]
     }
   },
+  "sergio-endrigo": {
+    "name": "Sergio Endrigo",
+    "placeId": "pola",
+    "otherPlaceIds": [
+      "grado",
+      "split"
+    ],
+    "eraId": "esodo",
+    "years": "1933–2005",
+    "place": "Pola",
+    "headline": "Sergio Endrigo, un cantautore tra Pola e l’Italia",
+    "teaser": "Nato a Pola nel 1933, Endrigo ricordò il trasferimento in Italia e gli anni di formazione in una pagina autobiografica. Nel 1969 intitolò «1947» un brano legato alla città in cui era nato.",
+    "sections": [
+      {
+        "title": "Nato a Pola",
+        "text": "La biografia ufficiale indica Pola e il 15 giugno 1933 come luogo e data di nascita. Endrigo colloca nel 1947 il passaggio della città alla Jugoslavia; Circolo Istria situa nel febbraio di quell’anno la sua partenza con la madre, prima per Brindisi e poi per Venezia. Lucia Bellaspiga colloca nello stesso mese l’esilio di Claudio Bronzin.",
+        "refs": [
+          "ricerca-2d492070b9d28f",
+          "ricerca-37a1dfdb3f46e5",
+          "ricerca-af4e32766c5b15"
+        ]
+      },
+      {
+        "title": "Gli anni della partenza e del collegio",
+        "text": "A quattordici anni, secondo il suo racconto, scambiò a Venezia una raccolta di francobolli per comprare una chitarra. Prima del collegio per profughi giuliani e dalmati a Brindisi visse presso uno zio materno a Grado. A 17 anni fu espulso dopo un tema d’italiano su un soggetto scelto da lui; nel 1950 interruppe gli studi ginnasiali e tornò a Venezia.",
+        "refs": [
+          "ricerca-2d492070b9d28f",
+          "ricerca-536789135e8c4d"
+        ]
+      },
+      {
+        "title": "Una sosta nel 1963",
+        "text": "Nel 1963, in vacanza con la moglie verso Lussinpiccolo, Endrigo si fermò a Pola. Nella sua autobiografia racconta di aver rivisto al cimitero le sculture e i bassorilievi marmorei realizzati dal padre Romeo.",
+        "refs": [
+          "ricerca-2d492070b9d28f"
+        ]
+      },
+      {
+        "title": "Il disco e la memoria pubblica",
+        "text": "Nel 1969 il catalogo ufficiale colloca «1947» sul lato B del singolo Cetra SP 1403, con «Sophia» sul lato A. Pola gli intitolò un parco nel 2008; nel 2012 fonti croate e slovene registrarono un omaggio musicale. Sono segni della ricezione pubblica del cantautore.",
+        "refs": [
+          "ricerca-d77e2f79fa6766",
+          "ricerca-8ab26b34e13bc4",
+          "ricerca-4c70d05f5d5433",
+          "ricerca-7e31063fde616e"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "Una scheda autobiografica di Sergio Endrigo",
+      "body": "La pagina ufficiale raccoglie la sua memoria personale e immagini corredate di didascalie: è il punto di partenza per la voce autobiografica di questo profilo. Le affermazioni su luoghi e date restano attribuite a Endrigo quando non sono confermate da registri indipendenti.",
+      "refs": [
+        "ricerca-2d492070b9d28f"
+      ]
+    },
+    "shareImage": {
+      "src": "assets/endrigo-recanati-1999.jpg",
+      "alt": "Tre musicisti posano insieme a Recanati, prima di una serata dedicata a Giacomo Leopardi."
+    },
+    "plateId": "studio-pola-in-un-disco"
+  },
   "fulvio-tomizza": {
     "name": "Fulvio Tomizza",
     "placeId": "giurizzani",
@@ -9703,7 +10277,7 @@ const researchDocuments = [
       "trieste"
     ],
     "eraId": "occupazioni",
-    "years": "1901–1944",
+    "years": "A Fiume dal 1901 · deportato nel 1944",
     "place": "Kosów Lacki, Fiume e Trieste",
     "headline": "Maurizio Halpern, una vita a Fiume",
     "teaser": "A Fiume Maurizio Halpern aveva una ditta di acque gassose. Vi lavorava anche suo figlio Massimiliano. La ricostruzione delle famiglie ebraiche conserva questa traccia di lavoro quotidiano accanto ai documenti che raccontano la deportazione di Maurizio con la figlia Armida.",
@@ -9749,7 +10323,7 @@ const researchDocuments = [
       "trieste"
     ],
     "eraId": "occupazioni",
-    "years": "1917–1944",
+    "years": "Nata nel 1917 · deportata nel 1944",
     "place": "Fiume e Trieste",
     "headline": "Armida Aurelia Halpern, figlia di Maurizio",
     "teaser": "Armida Aurelia Halpern era la più giovane di quattro figli. Il repertorio delle famiglie ebraiche fiumane conserva il suo indirizzo di casa, via G. Carducci 12. Per ricostruire il suo percorso dal carcere di Trieste ad Auschwitz si possono leggere la sua scheda personale del CDEC e una lista postbellica conservata in Slovenia.",
@@ -9969,6 +10543,70 @@ const researchDocuments = [
     "license": {
       "label": "CC BY 3.0",
       "url": "https://creativecommons.org/licenses/by/3.0/"
+    }
+  },
+  "studio-buccari-nuvole-e-terremoti": {
+    "src": "assets/buccari-nuvole-1889.webp",
+    "width": 1330,
+    "height": 830,
+    "url": "https://hgss.copernicus.org/articles/17/37/2026/#Ch1.F10",
+    "title": "Il disegno del 18 ottobre 1888",
+    "alt": "Sezione della baia di Buccari dal mare ai rilievi. Le frecce continue indicano i venti osservati, le tratteggiate il moto dell’aria dedotto attorno al cumulo.",
+    "caption": "Andrija Mohorovičić, tavola III, Meteorologische Zeitschrift, 1889. Riproduzione di Peter Winkler, figura 10, 2026. Versione WebP.",
+    "credit": "Andrija Mohorovičić",
+    "sourceId": "ricerca-853443df6dbb7d",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "studio-buccari-nuvole-e-terremoti-una-nuvola-ferma": {
+    "src": "assets/buccari-nuvole-1889.webp",
+    "width": 1330,
+    "height": 830,
+    "url": "https://hgss.copernicus.org/articles/17/37/2026/#Ch1.F10",
+    "title": "Il disegno del 18 ottobre 1888",
+    "alt": "Sezione della baia di Buccari dal mare ai rilievi. Le frecce continue indicano i venti osservati, le tratteggiate il moto dell’aria dedotto attorno al cumulo.",
+    "caption": "Sulla sinistra si legge «Meerbusen v. Fiume», al centro «Kostrena» e a destra «Buccari». Segui una freccia continua prima di cercare il tratto in cui l’autore ricostruisce il percorso dell’aria. Tavola III, pubblicata nel 1889. Riproduzione di Peter Winkler, figura 10 (2026).",
+    "credit": "Andrija Mohorovičić",
+    "sourceId": "ricerca-853443df6dbb7d",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "studio-buccari-nuvole-e-terremoti-gli-orologi-delle-stazioni": {
+    "src": "assets/mohorovicic-geofizika-1992-p3.webp",
+    "width": 1946,
+    "height": 2840,
+    "url": "https://ojs.srce.hr/geofizika/article/download/15978/volume9_2#page=1",
+    "title": "Il terremoto del 1909, pagina 3",
+    "alt": "Prima pagina della traduzione inglese. La prefazione nomina scuole, uffici, privati e stazioni sismiche.",
+    "caption": "Andrija Mohorovičić, Geofizika 9, 1992, p. 3. La nota a piè di pagina identifica «Potres od 8. X. 1909» e «Das Beben vom 8. X. 1909», i testi croato e tedesco del 1910. Qui si legge la successiva traduzione inglese.",
+    "credit": "Andrija Mohorovičić · Geofizika",
+    "sourceId": "ricerca-b5973ed627d415",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY-NC 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    }
+  },
+  "studio-buccari-nuvole-e-terremoti-leggere-i-tempi-di-arrivo": {
+    "src": "assets/mohorovicic-geofizika-1992-p55.webp",
+    "width": 1950,
+    "height": 2848,
+    "url": "https://ojs.srce.hr/geofizika/article/download/15978/volume9_2#page=53",
+    "title": "Il terremoto del 1909, pagina 55",
+    "alt": "Diagramma ridisegnato dall’originale per la traduzione del 1992. Le curve delle fasi sismiche salgono con la distanza. In basso è indicata la distanza, a destra il tempo di percorso.",
+    "caption": "Andrija Mohorovičić, Geofizika 9, 1992, p. 55. La nota sotto il grafico indica che si tratta di un ridisegno dall’originale. Pagina riprodotta in WebP.",
+    "credit": "Andrija Mohorovičić · Geofizika",
+    "sourceId": "ricerca-6f14e7e62735eb",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY-NC 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
     }
   },
   "studio-scienza-sul-confine": {
@@ -10254,6 +10892,38 @@ const researchDocuments = [
     "credit": "Library of Congress · Prints and Photographs Division",
     "sourceId": "ricerca-911de17ddc3edd",
     "nativeZoom": true
+  },
+  "studio-pola-in-un-disco": {
+    "src": "assets/endrigo-recanati-1999.jpg",
+    "width": 646,
+    "height": 431,
+    "url": "https://commons.wikimedia.org/wiki/File:Francesco,_Sergio_%26_Vito.JPG",
+    "title": "Endrigo a Recanati, agosto 1999",
+    "alt": "Tre musicisti posano insieme a Recanati, prima di una serata dedicata a Giacomo Leopardi.",
+    "caption": "Sergio Endrigo, Francesco Di Giacomo e Vito Vita a Recanati, agosto 1999. Fotografia pubblicata da Bieco blu, che l’ha dedicata al pubblico dominio.",
+    "credit": "Bieco blu",
+    "sourceId": "ricerca-048a1a2059c92e",
+    "nativeZoom": true,
+    "license": {
+      "label": "PD-author",
+      "url": "https://commons.wikimedia.org/wiki/File:Francesco,_Sergio_%26_Vito.JPG#Licensing"
+    }
+  },
+  "studio-pola-in-un-disco-disco-e-memoria-pubblica": {
+    "src": "assets/endrigo-parco-delibera-2008.webp",
+    "width": 1415,
+    "height": 2000,
+    "url": "https://www.pula.hr/media/typo3/uploads/media/SluzbeneNovine10-08.pdf#page=20",
+    "title": "La delibera che dà il nome al parco di Pola",
+    "alt": "Pagina 460 del bollettino di Pola in croato. A sinistra si leggono il nome del parco, gli anni 1933–2005 e la parola KANTAUTOR.",
+    "caption": "Nella prima colonna l’articolo 1 introduce il nome del parco al punto 446. In calce è indicato il nome del presidente del Consiglio comunale. L’altro atto sulla pagina riguarda gli orari dei negozi.",
+    "credit": "Gradsko vijeće Grada Pule",
+    "sourceId": "ricerca-7e31063fde616e",
+    "nativeZoom": true,
+    "license": {
+      "label": "NN 111/2021 · čl. 18(3)",
+      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2021_10_111_1941.html"
+    }
   },
   "studio-tomizza-e-materada": {
     "src": "assets/tomizza-portrait-1975.jpg",
@@ -10863,6 +11533,64 @@ const researchDocuments = [
         "Fulvio Tomizza"
       ]
     ]
+  },
+  "buccari": {
+    "region": "Golfo di Fiume, Croazia costiera",
+    "years": "1882–1891 · scuola nautica; stazione meteorologica dal 1887",
+    "intro": "Mohorovičić insegnò alla scuola nautica di Buccari dal 1882 al 1891. Nel 1887 vi fondò una stazione meteorologica e costruì un nefoscopio per seguire le nubi.",
+    "text": "Il 18 ottobre 1888, durante la bora, descrisse un cumulo quasi fermo sopra Costrena mentre gli strati più alti si muovevano. Nella tavola del 1889 separò i venti osservati da quelli dedotti: il disegno registra insieme dati e interpretazione.",
+    "name": "Buccari / Bakar",
+    "refs": [
+      "ricerca-fe8cffff2de9a5",
+      "ricerca-99b55cea6936d4"
+    ],
+    "links": [
+      [
+        "vite/andrija-mohorovicic",
+        "Andrija Mohorovičić"
+      ]
+    ],
+    "mapHref": "index.html#vite/luogo/buccari"
+  },
+  "volosca": {
+    "region": "Golfo del Quarnaro, presso Abbazia",
+    "years": "1857 · luogo di nascita",
+    "intro": "Mohorovičić nacque nel 1857 a Volosca. L’Enciclopedia croata la descrive come insediamento costiero e la colloca dal 1932 nell’abitato di Abbazia.",
+    "text": "Il punto della carta rappresenta l’area di Volosca, non una casa natale identificata. Il MOHO Centre di via Andrije Štangera 48 è un centro interpretativo distinto; la fonte turistica non lo descrive come casa natale.",
+    "name": "Volosca / Volosko",
+    "refs": [
+      "ricerca-ce5b45c0364168",
+      "ricerca-99b55cea6936d4",
+      "ricerca-55719f5696e8de",
+      "ricerca-6e7ce36e33cddb"
+    ],
+    "links": [
+      [
+        "vite/andrija-mohorovicic",
+        "Andrija Mohorovičić"
+      ]
+    ],
+    "mapHref": "index.html#vite/luogo/volosca"
+  },
+  "zagabria": {
+    "region": "Croazia centrale",
+    "years": "1901–1910 · Osservatorio meteorologico sul Grič 3",
+    "intro": "A Zagabria Mohorovičić diresse l’Osservatorio meteorologico in Grič 3. I registri citati nel capitolo documentano una richiesta di sismografo nel 1901 e una di cronometro nel 1904.",
+    "text": "Nel suo studio sul sisma dell’8 ottobre 1909 raccolse segnalazioni e confrontò gli orari delle registrazioni europee. L’epicentro era nella valle della Kupa, a sud-est: l’osservatorio di Zagabria è la sede di lavoro, non l’area epicentrale.",
+    "name": "Zagabria / Zagreb",
+    "refs": [
+      "ricerca-2864396790551b",
+      "ricerca-99b55cea6936d4",
+      "ricerca-2d03b9b4d598db",
+      "ricerca-b622645544a31d"
+    ],
+    "links": [
+      [
+        "vite/andrija-mohorovicic",
+        "Andrija Mohorovičić"
+      ]
+    ],
+    "mapHref": "index.html#vite/luogo/zagabria"
   }
 })) {
     place.refs = place.refs.map(ref=>aliases.get(ref) || ref);

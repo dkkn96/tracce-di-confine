@@ -1922,6 +1922,206 @@
           "fulvio-tomizza"
         ]
       }
+    },
+    {
+      "id": "buccari",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Buccari"
+        },
+        {
+          "lang": "hr",
+          "name": "Bakar"
+        },
+        {
+          "lang": "sl",
+          "name": "Bakar"
+        },
+        {
+          "lang": "en",
+          "name": "Bakar / Buccari"
+        }
+      ],
+      "note": {
+        "it": "Buccari è il nome italiano della città sul golfo di Fiume. Il punto GeoNames indica la località, non i confini comunali. Mohorovičić insegnò alla scuola nautica di Buccari dal 1882 al 1891 e nel 1887 vi fondò una stazione meteorologica.",
+        "en": "Buccari is the Italian form of the Croatian name Bakar, a town on Rijeka Bay. The GeoNames point marks the locality, not the administrative boundary of the Town of Bakar. Mohorovičić taught at the nautical school from 1882 to 1891 and established a weather station there in 1887.",
+        "sl": "Buccari je italijanska oblika hrvaškega imena Bakar, pristaniškega mesta ob Reškem zalivu. Točka GeoNames označuje naselje, ne upravnih meja mesta Bakar. Mohorovičić je na pomorski šoli poučeval od leta 1882 do 1891 in tam leta 1887 ustanovil meteorološko postajo."
+      },
+      "mapEntry": {
+        "region": {
+          "it": "Golfo di Fiume, Croazia costiera",
+          "en": "Rijeka Bay, coastal Croatia",
+          "sl": "Reški zaliv, hrvaška obala"
+        },
+        "years": "1882–1891 · scuola nautica; stazione meteorologica dal 1887",
+        "intro": {
+          "it": "Mohorovičić insegnò alla scuola nautica di Buccari dal 1882 al 1891. Nel 1887 vi fondò una stazione meteorologica e costruì un nefoscopio per seguire le nubi.",
+          "en": "Mohorovičić taught at Buccari’s nautical school from 1882 to 1891. In 1887 he founded a weather station there and built a nephoscope to track clouds.",
+          "sl": "Mohorovičić je na pomorski šoli v Bakru poučeval od leta 1882 do 1891. Leta 1887 je tam ustanovil meteorološko postajo in izdelal nefoskop za spremljanje oblakov."
+        },
+        "text": {
+          "it": "Il 18 ottobre 1888, durante la bora, descrisse un cumulo quasi fermo sopra Costrena mentre gli strati più alti si muovevano. Nella tavola del 1889 separò i venti osservati da quelli dedotti: il disegno registra insieme dati e interpretazione.",
+          "en": "On 18 October 1888, during a bora, he described a nearly stationary cumulus over Kostrena while higher cloud layers moved. In the 1889 plate he distinguished observed winds from inferred ones: the drawing records both data and interpretation.",
+          "sl": "Med burjo 18. oktobra 1888 je opisal skoraj negiben kumulus nad Kostreno, medtem ko so se višje plasti oblakov premikale. Na tabli iz leta 1889 je ločil opažene vetrove od izpeljanih: risba združuje podatke in razlago."
+        },
+        "people": [
+          "andrija-mohorovicic"
+        ],
+        "mapHref": "index.html#vite/luogo/buccari"
+      },
+      "sources": [
+        {
+          "title": "Bakar, Croatia",
+          "url": "https://www.geonames.org/3204612/bakar.html",
+          "by": "GeoNames"
+        },
+        {
+          "title": "Andrija Mohorovičić – najznamenitiji hrvatski geofizičar",
+          "url": "https://meteo.hr/objave_najave_natjecaji.php?daj=zn22012021&el=zanimljivosti&param=objave&section=onn",
+          "by": "Državni hidrometeorološki zavod (DHMZ)"
+        }
+      ]
+    },
+    {
+      "id": "volosca",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Volosca"
+        },
+        {
+          "lang": "hr",
+          "name": "Volosko"
+        },
+        {
+          "lang": "sl",
+          "name": "Volosko"
+        },
+        {
+          "lang": "en",
+          "name": "Volosko / Volosca"
+        }
+      ],
+      "note": {
+        "it": "L’Enciclopedia croata descrive Volosca come insediamento costiero e dal 1932 parte dell’abitato di Abbazia; il punto GeoNames indica l’area abitata, non i confini comunali. Il centro interpretativo MOHO, in via Andrije Štangera 48, è un luogo distinto: la fonte turistica non lo identifica come casa natale.",
+        "en": "Volosca is the Italian name for Volosko. The Croatian Encyclopaedia describes it as a coastal settlement and says it became part of the Opatija settlement in 1932; the GeoNames point marks the inhabited area, not an administrative boundary. The MOHO Centre at Andrije Štangera 48 is a separate interpretation centre; the tourism source does not identify it as the birth house.",
+        "sl": "Volosca je italijansko ime za Volosko. Hrvaška enciklopedija ga opisuje kot obalno naselje in navaja, da je od leta 1932 del naselja Opatija; točka GeoNames označuje poseljeno območje, ne upravne meje. MOHO Center na naslovu Andrije Štangera 48 je ločeno interpretacijsko središče; turistični vir ga ne označuje kot rojstno hišo."
+      },
+      "mapEntry": {
+        "region": {
+          "it": "Golfo del Quarnaro, presso Abbazia",
+          "en": "Kvarner Bay, near Opatija",
+          "sl": "Kvarnerski zaliv pri Opatiji"
+        },
+        "years": "1857 · luogo di nascita",
+        "intro": {
+          "it": "Mohorovičić nacque nel 1857 a Volosca. L’Enciclopedia croata la descrive come insediamento costiero e la colloca dal 1932 nell’abitato di Abbazia.",
+          "en": "Mohorovičić was born in 1857 in Volosko. The Croatian Encyclopaedia describes it as a coastal settlement and places it within the Opatija settlement from 1932.",
+          "sl": "Mohorovičić se je rodil leta 1857 v Voloskem. Hrvaška enciklopedija ga opisuje kot obalno naselje in ga od leta 1932 uvršča v naselje Opatija."
+        },
+        "text": {
+          "it": "Il punto della carta rappresenta l’area di Volosca, non una casa natale identificata. Il MOHO Centre di via Andrije Štangera 48 è un centro interpretativo distinto; la fonte turistica non lo descrive come casa natale.",
+          "en": "The map point marks the Volosko area, not an identified birth house. The MOHO Centre at Andrije Štangera 48 is a separate interpretation centre; the tourism source does not describe it as the birth house.",
+          "sl": "Točka na zemljevidu označuje območje Voloskega, ne določene rojstne hiše. MOHO Center na naslovu Andrije Štangera 48 je ločeno interpretacijsko središče; turistični vir ga ne opisuje kot rojstno hišo."
+        },
+        "people": [
+          "andrija-mohorovicic"
+        ],
+        "mapHref": "index.html#vite/luogo/volosca"
+      },
+      "sources": [
+        {
+          "title": "Volosko, Croatia",
+          "url": "https://www.geonames.org/3187413/volosko.html",
+          "by": "GeoNames"
+        },
+        {
+          "title": "Andrija Mohorovičić – najznamenitiji hrvatski geofizičar",
+          "url": "https://meteo.hr/objave_najave_natjecaji.php?daj=zn22012021&el=zanimljivosti&param=objave&section=onn",
+          "by": "Državni hidrometeorološki zavod (DHMZ)"
+        },
+        {
+          "title": "Volosko",
+          "url": "https://www.enciklopedija.hr/clanak/volosko",
+          "by": "Hrvatska enciklopedija · Leksikografski zavod Miroslav Krleža"
+        },
+        {
+          "title": "MOHO Centre",
+          "url": "https://www.lungomare-opatija.eu/poi-location/moho-centre/",
+          "by": "Opatija Tourist Board"
+        }
+      ]
+    },
+    {
+      "id": "zagabria",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Zagabria"
+        },
+        {
+          "lang": "hr",
+          "name": "Zagreb"
+        },
+        {
+          "lang": "sl",
+          "name": "Zagreb"
+        },
+        {
+          "lang": "en",
+          "name": "Zagreb / Zagabria"
+        }
+      ],
+      "note": {
+        "it": "Zagabria è l’esonimo italiano; il punto UNGEGN rappresenta una coordinata cittadina, non il confine comunale. Il capitolo riguarda l’Osservatorio meteorologico sul Grič 3; il terremoto del 1909 analizzato da Mohorovičić ebbe epicentro nella valle della Kupa, a sud-est della città.",
+        "en": "Zagabria is the Italian exonym; Zagreb is the Croatian and Slovenian name. The UNGEGN point is a city coordinate, not the administrative boundary. The chapter concerns the Meteorological Observatory at Grič 3; the 1909 earthquake Mohorovičić analyzed had its epicentre in the Kupa valley southeast of the city.",
+        "sl": "Zagabria je italijansko eksonimno ime; Zagreb je hrvaško in slovensko ime. Točka UNGEGN označuje mestno koordinato, ne upravne meje. Poglavje obravnava Meteorološki observatorij na naslovu Grič 3; potres, ki ga je Mohorovičić analiziral leta 1909, je imel epicenter v dolini Kolpe jugovzhodno od mesta."
+      },
+      "mapEntry": {
+        "region": {
+          "it": "Croazia centrale",
+          "en": "Central Croatia",
+          "sl": "Osrednja Hrvaška"
+        },
+        "years": "1901–1910 · Osservatorio meteorologico sul Grič 3",
+        "intro": {
+          "it": "A Zagabria Mohorovičić diresse l’Osservatorio meteorologico in Grič 3. I registri citati nel capitolo documentano una richiesta di sismografo nel 1901 e una di cronometro nel 1904.",
+          "en": "In Zagreb, Mohorovičić directed the Meteorological Observatory at Grič 3. The catalogues discussed in the chapter document a request for a seismograph in 1901 and for a chronometer in 1904.",
+          "sl": "Mohorovičić je v Zagrebu vodil Meteorološki observatorij na naslovu Grič 3. Katalogi, obravnavani v poglavju, dokumentirajo prošnjo za seizmograf leta 1901 in za kronometer leta 1904."
+        },
+        "text": {
+          "it": "Nel suo studio sul sisma dell’8 ottobre 1909 raccolse segnalazioni e confrontò gli orari delle registrazioni europee. L’epicentro era nella valle della Kupa, a sud-est: l’osservatorio di Zagabria è la sede di lavoro, non l’area epicentrale.",
+          "en": "In his study of the 8 October 1909 earthquake, he gathered reports and compared the times recorded by European stations. The epicentre was in the Kupa valley to the southeast: the Zagreb observatory was his work site, not the epicentral area.",
+          "sl": "V študiji potresa 8. oktobra 1909 je zbral poročila in primerjal čase zapisov evropskih postaj. Epicenter je bil v dolini Kolpe jugovzhodno od Zagreba: zagrebški observatorij je bil njegovo delovno mesto, ne epicentralno območje."
+        },
+        "people": [
+          "andrija-mohorovicic"
+        ],
+        "mapHref": "index.html#vite/luogo/zagabria"
+      },
+      "sources": [
+        {
+          "title": "City Details – Zagreb",
+          "url": "https://ungegn.un.org/dashboard/cities/details?id=153",
+          "by": "United Nations Group of Experts on Geographical Names"
+        },
+        {
+          "title": "Andrija Mohorovičić – najznamenitiji hrvatski geofizičar",
+          "url": "https://meteo.hr/objave_najave_natjecaji.php?daj=zn22012021&el=zanimljivosti&param=objave&section=onn",
+          "by": "Državni hidrometeorološki zavod (DHMZ)"
+        },
+        {
+          "title": "Earthquake of 8 October 1909",
+          "url": "https://ojs.srce.hr/geofizika/article/view/15978",
+          "by": "Andrija Mohorovičić · Geofizika 9"
+        },
+        {
+          "title": "Zagabria",
+          "url": "https://www.treccani.it/enciclopedia/zagabria_%28Dizionario-di-Storia%29/",
+          "by": "Treccani · Dizionario di Storia"
+        }
+      ]
     }
   ],
   "storyPlaces": [
@@ -2265,6 +2465,66 @@
       "nameSource": {
         "title": "Občina Piran / Comune di Pirano",
         "url": "https://www.piran.si/katalogjavnegaznacaja"
+      }
+    },
+    {
+      "place": "Buccari",
+      "id": "buccari",
+      "note": {
+        "it": "Mohorovičić insegnò alla scuola nautica di Buccari dal 1882 al 1891 e nel 1887 vi fondò una stazione meteorologica. Il punto cittadino non delimita i confini comunali.",
+        "en": "Mohorovičić taught at Bakar’s nautical school from 1882 to 1891 and established a weather station there in 1887. The town point is not the boundary of the Town of Bakar.",
+        "sl": "Mohorovičić je na pomorski šoli v Bakru poučeval od leta 1882 do 1891 in tam leta 1887 ustanovil meteorološko postajo. Točka naselja ne označuje meje mesta Bakar."
+      },
+      "people": [
+        "andrija-mohorovicic"
+      ],
+      "study": [
+        "buccari-nuvole-e-terremoti",
+        "una-scuola-che-osserva-il-cielo"
+      ],
+      "nameSource": {
+        "title": "Bakar, Croatia",
+        "url": "https://www.geonames.org/3204612/bakar.html"
+      }
+    },
+    {
+      "place": "Volosca",
+      "id": "volosca",
+      "note": {
+        "it": "Volosca è il luogo di nascita di Andrija Mohorovičić e dal 1932 è parte dell’abitato di Abbazia. Il punto indica l’area locale, non la casa natale né il centro interpretativo MOHO.",
+        "en": "Volosko / Volosca is Andrija Mohorovičić’s birthplace and has been part of the Opatija settlement since 1932. The point marks the locality, not the birth house or MOHO Centre.",
+        "sl": "Volosko/Volosca je rojstni kraj Andrije Mohorovičića in je od leta 1932 del naselja Opatija. Točka označuje kraj, ne rojstne hiše ali MOHO Centra."
+      },
+      "people": [
+        "andrija-mohorovicic"
+      ],
+      "study": [
+        "buccari-nuvole-e-terremoti",
+        "una-scuola-che-osserva-il-cielo"
+      ],
+      "nameSource": {
+        "title": "Volosko",
+        "url": "https://www.enciklopedija.hr/clanak/volosko"
+      }
+    },
+    {
+      "place": "Zagabria",
+      "id": "zagabria",
+      "note": {
+        "it": "L’Osservatorio meteorologico diretto da Mohorovičić si trovava sul Grič 3, a Zagabria. L’epicentro del terremoto del 1909 era nella valle della Kupa: sede di studio e area epicentrale sono luoghi distinti.",
+        "en": "The Meteorological Observatory directed by Mohorovičić stood at Grič 3 in Zagreb. The 1909 earthquake’s epicentre was in the Kupa valley: the study site and epicentral area are distinct places.",
+        "sl": "Meteorološki observatorij, ki ga je vodil Mohorovičić, je stal na naslovu Grič 3 v Zagrebu. Epicenter potresa iz leta 1909 je bil v dolini Kolpe: kraj raziskovanja in epicentralno območje sta različna kraja."
+      },
+      "people": [
+        "andrija-mohorovicic"
+      ],
+      "study": [
+        "buccari-nuvole-e-terremoti",
+        "gli-orologi-delle-stazioni"
+      ],
+      "nameSource": {
+        "title": "City Details – Zagreb",
+        "url": "https://ungegn.un.org/dashboard/cities/details?id=153"
       }
     }
   ]

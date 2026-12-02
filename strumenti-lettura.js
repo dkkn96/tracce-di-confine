@@ -3,11 +3,20 @@
 (() => {
   const language = document.documentElement.lang;
   const labels = {
-    it:{copied:"Citazione copiata.",manual:"Seleziona e copia la citazione",subject:"Segnalazione su una fotografia",point:"Punto sulla fotografia (da sinistra, dall’alto)",selection:"Zona",message:"Segnalazione",copiedTime:"Minuto"},
-    en:{copied:"Citation copied.",manual:"Select and copy the citation",subject:"Information about a photograph",point:"Point on the photograph (from the left, from the top)",selection:"Area",message:"Information",copiedTime:"Time"},
-    sl:{copied:"Navedba je kopirana.",manual:"Označite in kopirajte navedbo",subject:"Podatek o fotografiji",point:"Točka na fotografiji (z leve, od zgoraj)",selection:"Območje",message:"Sporočilo",copiedTime:"Čas"}
+    it:{copied:"Citazione copiata.",manual:"Seleziona e copia la citazione",subject:"Segnalazione su una fotografia",point:"Punto sulla fotografia (da sinistra, dall’alto)",selection:"Zona",message:"Segnalazione",copiedTime:"Minuto",accessed:"consultato il"},
+    en:{copied:"Citation copied.",manual:"Select and copy the citation",subject:"Information about a photograph",point:"Point on the photograph (from the left, from the top)",selection:"Area",message:"Information",copiedTime:"Time",accessed:"accessed"},
+    sl:{copied:"Navedba je kopirana.",manual:"Označite in kopirajte navedbo",subject:"Podatek o fotografiji",point:"Točka na fotografiji (z leve, od zgoraj)",selection:"Območje",message:"Sporočilo",copiedTime:"Čas",accessed:"dostopano"}
   }[language] || {};
   function citeText(button) {
+    if (button.hasAttribute("data-reading-cite")) {
+      const reading = button.closest("[data-reading-citation]");
+      const title = reading.querySelector("[data-citation-title]").textContent.trim();
+      const address = reading.querySelector("[data-citation-permalink]").href;
+      const now = new Date();
+      const date = [now.getFullYear(),String(now.getMonth()+1).padStart(2,"0"),String(now.getDate()).padStart(2,"0")].join("-");
+      const quoted = language === "sl" ? "»" + title + "«" : "“" + title + "”";
+      return [quoted, "Tracce di confine", labels.accessed + " " + date, address].join(", ");
+    }
     if (button.hasAttribute("data-study-cite")) {
       const figure = button.closest("figure");
       const chapter = figure.closest("section").querySelector("h2").textContent;
@@ -71,9 +80,9 @@
     form.dataset.position = x + "%, " + y + "%";
   }
 
-  for (const button of document.querySelectorAll("[data-study-cite]")) button.hidden = false;
+  for (const button of document.querySelectorAll("[data-study-cite],[data-reading-cite]")) button.hidden = false;
   document.addEventListener("click", event => {
-    const cite = event.target.closest("[data-document-cite],[data-cite-seconds],[data-study-cite]");
+    const cite = event.target.closest("[data-document-cite],[data-cite-seconds],[data-study-cite],[data-reading-cite]");
     if (cite) { copyCitation(cite); return; }
     const button = event.target.closest("[data-pick-point]");
     if (!button) return;

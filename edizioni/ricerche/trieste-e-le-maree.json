@@ -231,6 +231,16 @@
           },
           "id": "osservazioni-1844-pagina-49"
         }
+      ],
+      "extraRoutes": [
+        {
+          "href": "studi/buccari-nuvole-e-terremoti/index.html#una-scuola-che-osserva-il-cielo",
+          "title": {
+            "it": "Le osservazioni della scuola nautica di Buccari",
+            "en": "Observations at the Bakar nautical school",
+            "sl": "Opazovanja na pomorski šoli v Bakru"
+          }
+        }
       ]
     },
     {

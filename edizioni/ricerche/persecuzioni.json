@@ -1345,6 +1345,11 @@
           "sl": "Maurizio in Armida sta na strani 48 slovenskega kataloga zapisana v zaporednih vrsticah. Arhiv opisuje nedatirani seznam oseb, za katere so poročali, da so jih deportirali do 31. julija 1945. Znaki za ponovitev se nanašajo na podatek v isti koloni."
         },
         "sourceUrl": "https://www.gov.si/assets/organi-v-sestavi/Arhiv-RS/Novice-in-dogodki/Publikacije/Arhiv-RS_Judje_katalog.pdf#page=48"
+      },
+      "whenLabel": {
+        "it": "A Fiume dal 1901 · deportato nel 1944",
+        "en": "In Rijeka / Fiume from 1901 · deported in 1944",
+        "sl": "Na Reki od leta 1901 · deportiran leta 1944"
       }
     },
     {
@@ -1529,6 +1534,11 @@
           "sl": "Maurizio in Armida sta na strani 48 slovenskega kataloga zapisana v zaporednih vrsticah. Arhiv opisuje nedatirani seznam oseb, za katere so poročali, da so jih deportirali do 31. julija 1945. Znaki za ponovitev se nanašajo na podatek v isti koloni."
         },
         "sourceUrl": "https://www.gov.si/assets/organi-v-sestavi/Arhiv-RS/Novice-in-dogodki/Publikacije/Arhiv-RS_Judje_katalog.pdf#page=48"
+      },
+      "whenLabel": {
+        "it": "Nata nel 1917 · deportata nel 1944",
+        "en": "Born in 1917 · deported in 1944",
+        "sl": "Rojena leta 1917 · deportirana leta 1944"
       }
     }
   ]

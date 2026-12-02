@@ -352,6 +352,10 @@ def localized(source,lang,page,base,table):
             node.text = (percent if lang == 'en' else percent.replace('.', ',')) + '%'
         if tag=='link' and node.get('rel')=='home': node.set('href',canonical(lang,'index.html'))
         if tag=='link' and node.get('rel')=='canonical': node.set('href',canonical(lang,page))
+        if tag=='a' and 'data-citation-permalink' in node.attrib:
+            target=canonical(lang,page)
+            node.set('href',target)
+            node.text=target
         if tag=='meta':
             field=node.get('property') or node.get('name')
             if field=='og:locale': node.set('content',{'it':'it_IT','en':'en_GB','sl':'sl_SI'}[lang])

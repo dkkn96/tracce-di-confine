@@ -8,7 +8,8 @@ const storyPlaceScales = {
   parenzo:"istria-quarnaro", beram:"istria-quarnaro", rovigno:"istria-quarnaro",
   seiane:"istria-quarnaro", susgnevizza:"istria-quarnaro",
   gimino:"istria-quarnaro", bergodaz:"istria-quarnaro",
-  giurizzani:"istria-quarnaro", materada:"istria-quarnaro"
+  giurizzani:"istria-quarnaro", materada:"istria-quarnaro",
+  volosca:"istria-quarnaro", buccari:"istria-quarnaro"
 };
 const storyPlaces = Object.fromEntries(satelliteMap.spots.map(spot => [spot.id, {
   label:spot.label, mapLabels:spot.mapLabels, lon:spot.lon, lat:spot.lat,
@@ -405,6 +406,19 @@ function evidenceQuotation(record, escape, lang = "it") {
     <figcaption>${escape(record.quoteCredit)}</figcaption></figure>`;
 }
 
+function readingCitationMarkup(kind,title,permalink,escape=escapeText,lang="it") {
+  if (!new Set(["story","study"]).has(kind)) throw new Error("Unknown reading citation kind");
+  const translate = value => lang === "it" ? value : window.atlasEdition?.t(value) || value;
+  const label = kind === "story" ? "Cita questa storia" : "Cita questo studio";
+  const url = escape(permalink);
+  return `<details class="reading-detail reading-citation" data-reading-citation data-citation-kind="${kind}">
+    <summary><span>${escape(translate(label))}</span></summary>
+    <div><p><cite data-citation-title>${escape(title)}</cite>. Tracce di confine.</p>
+    <p class="citation-permalink"><span>${escape(translate("Collegamento permanente"))}: </span><a data-citation-permalink translate="no" href="${url}">${url}</a></p>
+    <button class="cite-action" type="button" data-reading-cite hidden>${escape(translate("Copia la citazione"))}</button><span class="citation-feedback" role="status" aria-live="polite"></span></div>
+  </details>`;
+}
+
 function personPage(id) {
   const p = people[id];
   const record = p.record;
@@ -431,13 +445,15 @@ function personPage(id) {
   ]);
   const more = [...placeLinks,["atlante/" + p.eraId,eras[p.eraId].title]];
   const dossier = p.dossier ? `<section class="story-dossier"><h2>Il dossier documentario</h2>${entryLinks(paths[p.dossier].docs.map(d=>[p.dossier + "/" + d.id,escapeText(d.title)]))}</section>` : "";
+  const citation = readingCitationMarkup("story",p.name + " · " + p.headline,
+    new URL("persone/" + id + "/",publicSite()).href,escapeText,document.documentElement.lang);
   main.innerHTML = `<div class="wrap inner-page person-reader">${readerCrumbs("vite","Storie",escapeText(p.name))}
     <article><header class="person-head"><p class="micro overline"><span>${escapeText(p.years)}</span> · <span>${escapeText(p.place)}</span></p>
     <h1 tabindex="-1">${escapeText(p.name)}</h1><p class="person-headline">${escapeText(p.headline)}</p><p class="lead">${escapeText(p.teaser)}</p>
     <div class="story-sharing"><button class="button outline" type="button" data-share-story="${id}">${icon("share")} Condividi la storia</button>
     <span role="status" aria-live="polite"></span><label hidden>Link da copiare <input type="url" readonly></label>${compare}</div></header>
     <div class="person-layout">${p.plateId ? `<div class="person-media">${plateFigure(p.plateId)}</div>` : ""}<div class="person-essay" id="story-essay">${essay}${dossier}
-    ${folio}<details class="reading-detail person-bibliography"><summary><span><span>Fonti della storia</span> (${ids.length})</span>${icon("plus")}</summary><div>${ids.map(recordCard).join("")}</div></details></div>
+    ${folio}<details class="reading-detail person-bibliography"><summary><span><span>Fonti della storia</span> (${ids.length})</span>${icon("plus")}</summary><div>${ids.map(recordCard).join("")}</div></details>${citation}</div>
     <aside class="person-aside">${p.secondPlate ? plateFigure(p.secondPlate) : ""}${linkedFilms("persone/"+id+"/index.html")}${relatedReadings}${studyLinkFor(id)}
     <h2>Luogo e periodo</h2>${entryLinks(more)}
     ${["claudio-bronzin","giuseppe-berdini","geppino-micheletti","magda-rover","giovanni-marotti","lino-sergio-vivoda"].includes(id) ? '<h2>Dossier documentario</h2><a class="text-action" href="dossier/vergarolla/index.html">Vergarolla, 18 agosto 1946</a>' : ""}

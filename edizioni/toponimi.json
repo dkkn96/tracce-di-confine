@@ -448,9 +448,27 @@
       ]
     },
     {
+      "it": "Buccari",
+      "sl": "Bakar",
+      "en": "Bakar / Buccari",
+      "forms": [
+        "Buccari",
+        "Bakar"
+      ]
+    },
+    {
+      "it": "Volosca",
+      "sl": "Volosko",
+      "en": "Volosko / Volosca",
+      "forms": [
+        "Volosca",
+        "Volosko"
+      ]
+    },
+    {
       "it": "Zagabria",
       "sl": "Zagreb",
-      "en": "Zagreb",
+      "en": "Zagreb / Zagabria",
       "forms": [
         "Zagabria",
         "Zagreb"

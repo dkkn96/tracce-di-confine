@@ -1,0 +1,654 @@
+{
+  "id": "buccari-nuvole-e-terremoti",
+  "publishedOn": "2026-12-02",
+  "title": {
+    "it": "Una nuvola sopra Buccari, un terremoto nella valle della Kupa",
+    "en": "A cloud over Bakar, an earthquake in the Kupa valley",
+    "sl": "Oblak nad Bakrom, potres v dolini Kolpe"
+  },
+  "intro": {
+    "it": "Una nuvola sembra immobile mentre la bora soffia. Ventun anni dopo, onde dello stesso terremoto raggiungono le stazioni in tempi inattesi. L’insegnante Andrija Mohorovičić affrontò i due problemi confrontando quello che avevano visto e misurato persone in luoghi diversi.",
+    "en": "A cloud appears motionless in a bora wind. Twenty-one years later, waves from the same earthquake reach stations at unexpected times. A teacher, Andrija Mohorovičić, tackled both problems by comparing what people in different places had seen and measured.",
+    "sl": "Oblak navidez miruje, čeprav piha burja. Enaindvajset let pozneje prispejo valovi istega potresa do opazovalnic ob nepričakovanih časih. Učitelj Andrija Mohorovičić je obe vprašanji raziskoval s primerjanjem opazovanj in meritev z različnih krajev."
+  },
+  "image": {
+    "src": "assets/buccari-nuvole-1889.webp",
+    "width": 1330,
+    "height": 830,
+    "preview": {
+      "src": "assets/buccari-nuvole-preview.webp",
+      "width": 500,
+      "height": 312
+    },
+    "title": {
+      "it": "Il disegno del 18 ottobre 1888",
+      "en": "The drawing of 18 October 1888",
+      "sl": "Risba z dne 18. oktobra 1888"
+    },
+    "creator": "Andrija Mohorovičić",
+    "alt": {
+      "it": "Sezione della baia di Buccari dal mare ai rilievi. Le frecce continue indicano i venti osservati, le tratteggiate il moto dell’aria dedotto attorno al cumulo.",
+      "en": "Cross-section of Bakar Bay from the sea to the hills. Solid arrows indicate observed winds and dashed arrows show inferred air movement around the cumulus.",
+      "sl": "Prerez Bakarskega zaliva od morja do hribov. Polne puščice označujejo opazovane vetrove, črtkane pa sklepanje o gibanju zraka okoli kumulusa."
+    },
+    "credit": {
+      "it": "Andrija Mohorovičić, tavola III, Meteorologische Zeitschrift, 1889. Riproduzione di Peter Winkler, figura 10, 2026. Versione WebP.",
+      "en": "Andrija Mohorovičić, plate III, Meteorologische Zeitschrift, 1889. Reproduced by Peter Winkler, figure 10, 2026. WebP version.",
+      "sl": "Andrija Mohorovičić, priloga III, Meteorologische Zeitschrift, 1889. Reprodukcija v članku Petra Winklerja, slika 10, 2026. Različica WebP."
+    },
+    "url": "https://hgss.copernicus.org/articles/17/37/2026/#Ch1.F10",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "shareSrc": "assets/buccari-nuvole-social.jpg",
+    "shareAlt": {
+      "it": "Sezione della baia di Buccari dal mare ai rilievi. Le frecce continue indicano i venti osservati, le tratteggiate il moto dell’aria dedotto attorno al cumulo.",
+      "en": "Cross-section of Bakar Bay from the sea to the hills. Solid arrows indicate observed winds and dashed arrows show inferred air movement around the cumulus.",
+      "sl": "Prerez Bakarskega zaliva od morja do hribov. Polne puščice označujejo opazovane vetrove, črtkane pa sklepanje o gibanju zraka okoli kumulusa."
+    },
+    "readInChapter": "una-nuvola-ferma"
+  },
+  "chapters": [
+    {
+      "id": "una-scuola-che-osserva-il-cielo",
+      "years": "1857–1891",
+      "placeId": "buccari",
+      "title": {
+        "it": "Una scuola nautica osserva il cielo",
+        "en": "A nautical school observes the sky",
+        "sl": "Pomorska šola opazuje nebo"
+      },
+      "people": [
+        "andrija-mohorovicic"
+      ],
+      "paragraphs": [
+        {
+          "it": "Andrija Mohorovičić nacque nel 1857 a Volosca. Frequentò il ginnasio di Fiume e studiò matematica e fisica a Praga. Nel 1882 arrivò come insegnante alla scuola nautica di Buccari. Da questa costa, chi insegnava a futuri naviganti poteva osservare insieme il vento tra i rilievi, le nubi sulla baia e le condizioni del mare.",
+          "en": "Andrija Mohorovičić was born in 1857 in Volosko / Volosca. He attended secondary school in Rijeka / Fiume and studied mathematics and physics in Prague. In 1882 he joined the nautical school at Bakar / Buccari as a teacher. From this stretch of coast, an instructor training future navigators could observe the wind in the hills, clouds above the bay and conditions at sea together.",
+          "sl": "Andrija Mohorovičić se je rodil leta 1857 v Voloskem. Obiskoval je gimnazijo na Reki ter v Pragi študiral matematiko in fiziko. Leta 1882 je začel poučevati na pomorski šoli v Bakru. S tega dela obale je lahko učitelj prihodnjih pomorščakov hkrati opazoval veter v hribih, oblake nad zalivom in razmere na morju."
+        },
+        {
+          "it": "Nel 1887 fondò una stazione meteorologica a scuola. Costruì anche una propria versione del nefoscopio, uno strumento per seguire lo spostamento apparente delle nuvole. Le osservazioni ripetute gli permisero di confrontare i venti misurati al suolo con le direzioni del movimento in quota. L’Accademia croata conserva in una mostra digitale l’immagine dello strumento accanto ai documenti scolastici.",
+          "en": "In 1887 he founded a weather station at the school. He also built his own version of a nephoscope, an instrument for tracking the apparent movement of clouds. Repeated observations enabled him to compare winds measured at ground level with the direction of motion aloft. A Croatian Academy digital exhibition displays the instrument alongside records from the school.",
+          "sl": "Leta 1887 je na šoli ustanovil meteorološko postajo. Izdelal je tudi lastno različico nefoskopa, naprave za spremljanje navideznega gibanja oblakov. S ponavljanjem opazovanj je lahko primerjal pri tleh izmerjeni veter s smerjo gibanja v višinah. Digitalna razstava Hrvaške akademije prikazuje napravo ob gradivu pomorske šole."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Mohorovičić, Andrija",
+          "by": "Hrvatski biografski leksikon · Leksikografski zavod Miroslav Krleža",
+          "date": "",
+          "url": "https://hbl.lzmk.hr/clanak/mohorovicic-andrija",
+          "detail": {
+            "it": "La voce croata ricostruisce gli studi, gli incarichi e le osservazioni sulla costa.",
+            "en": "The Croatian entry documents his education, appointments and coastal observations.",
+            "sl": "Hrvaško geslo opisuje njegovo šolanje, zaposlitve in opazovanja ob morju."
+          }
+        },
+        {
+          "title": "Andrija Mohorovičić as a meteorologist",
+          "by": "Mirko Orlić · Geofizika 24",
+          "date": "2007",
+          "url": "https://hrcak.srce.hr/clanak/31184",
+          "detail": {
+            "it": "Esamina il ruolo della scuola nautica e la costruzione del nefoscopio.",
+            "en": "Examines the role of the nautical school and the construction of the nephoscope.",
+            "sl": "Obravnava vlogo pomorske šole in izdelavo nefoskopa."
+          }
+        },
+        {
+          "title": "Andrija Mohorovičić. Život u slikama",
+          "by": "Hrvatska akademija znanosti i umjetnosti",
+          "date": "",
+          "url": "https://info.hazu.hr/upload/File/FIN_18/JN/AM_zivot_u_slikama-2_compressed.pdf#page=12",
+          "detail": {
+            "it": "Le pagine 10–13 del PDF mostrano il nefoscopio, l’articolo tedesco, la tavola e una citazione inglese dello stesso anno.",
+            "en": "PDF pages 10–13 show the nephoscope, the German article, its plate and an English citation from the same year.",
+            "sl": "Na straneh 10–13 so prikazani nefoskop, nemški članek, njegova priloga in angleška navedba iz istega leta."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://hbl.lzmk.hr/clanak/mohorovicic-andrija",
+          "https://hrcak.srce.hr/clanak/31184"
+        ],
+        [
+          "https://hrcak.srce.hr/clanak/31184",
+          "https://info.hazu.hr/upload/File/FIN_18/JN/AM_zivot_u_slikama-2_compressed.pdf#page=12"
+        ]
+      ],
+      "extraRoutes": [
+        {
+          "href": "studi/trieste-e-le-maree/index.html#osservazioni-1841",
+          "title": {
+            "it": "Alla scuola nautica di Trieste con Vincenzo Gallo",
+            "en": "At the Trieste Nautical Academy with Vincenzo Gallo",
+            "sl": "Na tržaški navtični akademiji z Vincenzem Gallom"
+          }
+        }
+      ]
+    },
+    {
+      "id": "una-nuvola-ferma",
+      "years": "1888–1889",
+      "placeId": "buccari",
+      "title": {
+        "it": "Perché la nuvola rimaneva ferma?",
+        "en": "Why did the cloud stay still?",
+        "sl": "Zakaj je oblak miroval?"
+      },
+      "people": [
+        "andrija-mohorovicic"
+      ],
+      "paragraphs": [
+        {
+          "it": "Il 18 ottobre 1888 soffiava la bora. Un grande cumulo rimase quasi fermo sopra Costrena, con il margine proteso sulla baia di Buccari. Più in alto gli stratocumuli correvano nel forte flusso da nord-est. Lungo il pendio alcuni frammenti di nube scendevano e svanivano. Da Buccari si vedevano piccoli cumuli muoversi verso la massa principale e confluire in essa. Per conoscere il vento al largo Mohorovičić si servì anche delle indicazioni di un piroscafo.",
+          "en": "The bora was blowing on 18 October 1888. A large cumulus remained nearly stationary over Kostrena, its leading edge extending over Bakar Bay. Higher stratocumulus clouds moved in the strong north-easterly flow. Fragments of cloud descended the slope and vanished. Seen from Bakar, small cumulus clouds moved towards the main mass and merged with it. For the offshore wind Mohorovičić also drew on a report from a steamer.",
+          "sl": "18. oktobra 1888 je pihala burja. Nad Kostreno je skoraj miroval velik kumulus, njegov sprednji rob pa je segal nad Bakarski zaliv. Višji stratokumulusi so se gibali v močnem severovzhodnem toku. Drobci oblakov so se spuščali po pobočju in izginjali. Iz Bakra je bilo videti manjše kumuluse, ki so se približevali glavni masi in se z njo zlivali. O vetru na odprtem morju je Mohorovičić dobil tudi podatke s parnika."
+        },
+        {
+          "it": "La tavola III, pubblicata nel febbraio 1889 con l’articolo tedesco «Interessante Wolkenbildung über der Bucht von Buccari», si legge dal mare a sinistra ai rilievi a destra. In basso compaiono «Meerbusen v. Fiume», «Kostrena» e «Buccari». Le frecce continue segnano venti osservati. Quelle tratteggiate completano la circolazione che l’autore dedusse dal movimento delle nubi e dalle misure al suolo. Si può così distinguere, nello stesso disegno, che cosa vide e come spiegò la persistenza della nube.",
+          "en": "Plate III accompanied the German article “Interessante Wolkenbildung über der Bucht von Buccari” in February 1889. The sea is on the left and the hills on the right. The printed labels read “Meerbusen v. Fiume”, “Kostrena” and “Buccari”. Solid arrows indicate observed winds. Dashed arrows complete the circulation Mohorovičić inferred from cloud movements and surface measurements. The same diagram shows what he observed and how he explained the cloud’s persistence.",
+          "sl": "Priloga III je februarja 1889 izšla ob nemškem članku »Interessante Wolkenbildung über der Bucht von Buccari«. Morje je na levi, hribi na desni. Spodaj so napisi »Meerbusen v. Fiume«, »Kostrena« in »Buccari«. Polne puščice označujejo opažene vetrove. Črtkane puščice dopolnjujejo kroženje zraka, o katerem je Mohorovičić sklepal iz gibanja oblakov in meritev pri tleh. Na isti risbi lahko tako razločimo opazovanja in razlago, zakaj je oblak vztrajal na mestu."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Mohorovičić, Andrija",
+          "by": "Hrvatski biografski leksikon · Leksikografski zavod Miroslav Krleža",
+          "date": "",
+          "url": "https://hbl.lzmk.hr/clanak/mohorovicic-andrija",
+          "detail": {
+            "it": "La voce croata ricostruisce gli studi, gli incarichi e le osservazioni sulla costa.",
+            "en": "The Croatian entry documents his education, appointments and coastal observations.",
+            "sl": "Hrvaško geslo opisuje njegovo šolanje, zaposlitve in opazovanja ob morju."
+          }
+        },
+        {
+          "title": "Early observations of rotor clouds by Andrija Mohorovičić",
+          "by": "Vanda Grubišić · Mirko Orlić · Bulletin of the American Meteorological Society",
+          "date": "2007",
+          "url": "https://archive.eol.ucar.edu/projects/trex/publications/papers/BAMS-2232-Final.pdf#page=3",
+          "detail": {
+            "it": "Il riesame della figura 2 distingue le osservazioni da terra e dal piroscafo dalla circolazione dedotta.",
+            "en": "The discussion of figure 2 distinguishes observations from land and from a steamer from the circulation inferred from them.",
+            "sl": "Besedilo ob sliki 2 ločuje opažanja s kopnega in parnika od sklepanja o kroženju zraka."
+          }
+        },
+        {
+          "title": "A 300-year history of understanding and classifying clouds, from a German language perspective",
+          "by": "Peter Winkler · History of Geo- and Space Sciences",
+          "date": "2026",
+          "url": "https://hgss.copernicus.org/articles/17/37/2026/#Ch1.F10",
+          "detail": {
+            "it": "La figura 10 riproduce la tavola III dell’articolo del 1889. Si leggono i toponimi stampati e le frecce.",
+            "en": "Figure 10 reproduces plate III of the 1889 article. The printed place names and arrows are legible.",
+            "sl": "Slika 10 prinaša prilogo III k članku iz leta 1889. Vidna so natisnjena krajevna imena in puščice."
+          }
+        },
+        {
+          "title": "Andrija Mohorovičić. Život u slikama",
+          "by": "Hrvatska akademija znanosti i umjetnosti",
+          "date": "",
+          "url": "https://info.hazu.hr/upload/File/FIN_18/JN/AM_zivot_u_slikama-2_compressed.pdf#page=12",
+          "detail": {
+            "it": "Le pagine 10–13 del PDF mostrano il nefoscopio, l’articolo tedesco, la tavola e una citazione inglese dello stesso anno.",
+            "en": "PDF pages 10–13 show the nephoscope, the German article, its plate and an English citation from the same year.",
+            "sl": "Na straneh 10–13 so prikazani nefoskop, nemški članek, njegova priloga in angleška navedba iz istega leta."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://hbl.lzmk.hr/clanak/mohorovicic-andrija",
+          "https://archive.eol.ucar.edu/projects/trex/publications/papers/BAMS-2232-Final.pdf#page=3"
+        ],
+        [
+          "https://hgss.copernicus.org/articles/17/37/2026/#Ch1.F10",
+          "https://info.hazu.hr/upload/File/FIN_18/JN/AM_zivot_u_slikama-2_compressed.pdf#page=12",
+          "https://archive.eol.ucar.edu/projects/trex/publications/papers/BAMS-2232-Final.pdf#page=3"
+        ]
+      ],
+      "facsimile": {
+        "src": "assets/buccari-nuvole-1889.webp",
+        "width": 1330,
+        "height": 830,
+        "url": "https://hgss.copernicus.org/articles/17/37/2026/#Ch1.F10",
+        "alt": {
+          "it": "Sezione della baia di Buccari dal mare ai rilievi. Le frecce continue indicano i venti osservati, le tratteggiate il moto dell’aria dedotto attorno al cumulo.",
+          "en": "Cross-section of Bakar Bay from the sea to the hills. Solid arrows indicate observed winds and dashed arrows show inferred air movement around the cumulus.",
+          "sl": "Prerez Bakarskega zaliva od morja do hribov. Polne puščice označujejo opazovane vetrove, črtkane pa sklepanje o gibanju zraka okoli kumulusa."
+        },
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "catalogue": {
+          "id": "buccari-nuvole-1889",
+          "title": {
+            "it": "Il disegno del 18 ottobre 1888",
+            "en": "The drawing of 18 October 1888",
+            "sl": "Risba z dne 18. oktobra 1888"
+          },
+          "originalTitle": "Windrichtungen u. Wolkenbildung zu Buccari am 18. Oct. 1888",
+          "by": "Andrija Mohorovičić",
+          "date": "1888–1889 · 2026",
+          "topic": "Giornali e libri",
+          "note": {
+            "it": "Le frecce continue registrano i venti osservati. Le frecce tratteggiate completano il percorso dedotto dell’aria alla luce delle misure raccolte il 18 ottobre 1888.",
+            "en": "Solid arrows record observed winds. Dashed arrows complete the path of the air inferred from measurements on 18 October 1888.",
+            "sl": "Polne puščice označujejo opazovane vetrove. Črtkane puščice dopolnjujejo pot zraka, o kateri je bilo mogoče sklepati na podlagi meritev 18. oktobra 1888."
+          },
+          "rights": {
+            "it": "Andrija Mohorovičić, tavola III, Meteorologische Zeitschrift, 1889. Riproduzione di Peter Winkler, figura 10, 2026. Versione WebP.",
+            "en": "Andrija Mohorovičić, plate III, Meteorologische Zeitschrift, 1889. Reproduced by Peter Winkler, figure 10, 2026. WebP version.",
+            "sl": "Andrija Mohorovičić, priloga III, Meteorologische Zeitschrift, 1889. Reprodukcija v članku Petra Winklerja, slika 10, 2026. Različica WebP."
+          },
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "title": {
+          "it": "Esamina i venti e le nubi sulla tavola originale",
+          "en": "Examine the winds and clouds on the original plate",
+          "sl": "Oglejte si vetrove in oblake na izvirni risbi"
+        },
+        "caption": {
+          "it": "Sulla sinistra si legge «Meerbusen v. Fiume», al centro «Kostrena» e a destra «Buccari». Segui una freccia continua prima di cercare il tratto in cui l’autore ricostruisce il percorso dell’aria. Tavola III, pubblicata nel 1889. Riproduzione di Peter Winkler, figura 10 (2026).",
+          "en": "The section runs from “Meerbusen v. Fiume” on the left through “Kostrena” to “Buccari” on the right. Follow a solid arrow before looking for the part of the airflow that the author had to infer. Plate III, published in 1889. Reproduced by Peter Winkler, figure 10 (2026).",
+          "sl": "Na levi je napis »Meerbusen v. Fiume«, na sredini »Kostrena«, na desni pa »Buccari«. Najprej sledite polni puščici, nato poiščite del poti zraka, o katerem je avtor sklepal iz opazovanj. Priloga III je izšla leta 1889. Reprodukcija v članku Petra Winklerja, slika 10 (2026)."
+        },
+        "sourceLabel": {
+          "it": "Apri la tavola nell’articolo di Winkler",
+          "en": "View the plate in Winkler’s article",
+          "sl": "Odprite risbo v Winklerjevem članku"
+        }
+      }
+    },
+    {
+      "id": "gli-orologi-delle-stazioni",
+      "years": "1901–1910",
+      "placeId": "zagabria",
+      "title": {
+        "it": "Quando gli orologi delle stazioni discordano",
+        "en": "When station clocks disagree",
+        "sl": "Ko se ure opazovalnic ne ujemajo"
+      },
+      "people": [
+        "andrija-mohorovicic"
+      ],
+      "paragraphs": [
+        {
+          "it": "L’8 ottobre 1909 un forte terremoto colpì la valle della Kupa, a sud-est di Zagabria. In città, al numero 3 di Grič, Mohorovičić dirigeva l’Osservatorio meteorologico. Nella prefazione al suo studio racconta come raccolse le osservazioni. Scuole, uffici e privati gli scrissero dove avevano avvertito le scosse e quali danni avevano visto. Dalle stazioni sismiche europee arrivò un’altra informazione, l’ora in cui ogni strumento aveva registrato il passaggio delle onde.",
+          "en": "On 8 October 1909 a strong earthquake struck the Kupa valley southeast of Zagreb. In the city, at 3 Grič, Mohorovičić directed the Meteorological Observatory. In the foreword to his study he describes how the observations reached him. Schools, public offices and individuals reported where they had felt the shaking and what damage they had seen. European seismic stations supplied a different observation, the time at which each instrument registered the arrival of the waves.",
+          "sl": "Močan potres je 8. oktobra 1909 prizadel dolino Kolpe jugovzhodno od Zagreba. V mestu je Mohorovičić vodil meteorološki observatorij na naslovu Grič 3. V predgovoru k razpravi je opisal, kako je zbiral podatke. Šole, uradi in posamezniki so mu sporočali, kje so občutili tresenje in kakšno škodo so opazili. Evropske potresne opazovalnice pa so prispevale še čase, ko so njihovi instrumenti zabeležili prihod potresnih valov."
+        },
+        {
+          "it": "A pagina 4 distingue l’orologio principale da quello che segna i minuti sul tracciato. Avverte che una sincronizzazione imprecisa può spostare l’ora di dieci secondi o più. Nel catalogo di Zagabria si trovano due richieste precedenti al sisma, una del 1901 per acquistare un sismografo e una del 1904 per un cronometro. La precisione aveva una storia amministrativa oltre che scientifica.",
+          "en": "On page 4 he distinguishes the main clock from the clock that marks minutes on the trace. He warns that a faulty time comparison can introduce an error of ten seconds or more. The Zagreb archive lists an application to buy a seismograph in 1901 and another for a chronometer in 1904. Precision had an administrative history as well as a scientific one.",
+          "sl": "Na strani 4 razlikuje glavno uro od ure, ki na zapisu označuje minute. Opozori, da lahko nenatančna primerjava ur povzroči napako desetih sekund ali več. V zagrebškem arhivskem popisu sta prošnja za nakup seizmografa iz leta 1901 in prošnja za kronometer iz leta 1904. Za natančnimi meritvami so bile tudi upravne odločitve."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Earthquake of 8 October 1909",
+          "by": "Andrija Mohorovičić · Geofizika 9",
+          "date": "1992",
+          "url": "https://ojs.srce.hr/geofizika/article/view/15978",
+          "detail": {
+            "it": "Traduzione inglese del lavoro pubblicato nel 1910. Pagine 3–4, prefazione e orologi delle stazioni. Pagine 54–55, richieste alle stazioni e diagramma dei tempi di arrivo.",
+            "en": "English translation of the study published in 1910. Pages 3–4 contain the foreword and a discussion of station clocks. Pages 54–55 give requests to stations and a travel-time diagram.",
+            "sl": "Angleški prevod razprave iz leta 1910. Na straneh 3–4 sta predgovor in razlaga o urah opazovalnic, na straneh 54–55 pa prošnje opazovalnicam in diagram potovalnih časov."
+          }
+        },
+        {
+          "title": "Digitalizirana dokumentacija Geofizičkog odsjeka",
+          "by": "Sveučilište u Zagrebu · Geofizički odsjek",
+          "date": "",
+          "url": "https://knjiznica.gfz.hr/bastina-geofizickog-odsjeka/digitalizirani-dokumentacija",
+          "detail": {
+            "it": "Nell’inventario compaiono la richiesta per un sismografo del 1901 e quella per un cronometro del 1904.",
+            "en": "The inventory lists a request concerning a seismograph in 1901 and one for a chronometer in 1904.",
+            "sl": "V popisu sta navedeni prošnja za seizmograf iz leta 1901 in prošnja za kronometer iz leta 1904."
+          }
+        },
+        {
+          "title": "Earthquake of 8 October 1909 · 3",
+          "by": "Andrija Mohorovičić · Geofizika 9",
+          "date": "1992",
+          "url": "https://ojs.srce.hr/geofizika/article/download/15978/volume9_2#page=1",
+          "detail": {
+            "it": "Prima pagina della traduzione inglese. La prefazione nomina scuole, uffici, privati e stazioni sismiche.",
+            "en": "First page of the English translation. The foreword names schools, offices, individuals and seismic stations.",
+            "sl": "Prva stran angleškega prevoda. Predgovor omenja šole, urade, posameznike in potresne opazovalnice."
+          }
+        },
+        {
+          "title": "Andrija Mohorovičić – najznamenitiji hrvatski geofizičar",
+          "by": "Državni hidrometeorološki zavod (DHMZ)",
+          "date": "2021",
+          "url": "https://meteo.hr/objave_najave_natjecaji.php?daj=zn22012021&el=zanimljivosti&param=objave&section=onn",
+          "detail": {
+            "it": "La biografia del servizio meteorologico croato documenta il trasferimento alla scuola nautica di Buccari, la fondazione della stazione nel 1887 e la direzione dell’Osservatorio di Zagabria sul Grič.",
+            "en": "Croatian Meteorological and Hydrological Service biography: transfer to the Bakar Nautical School, the 1887 weather station, and leadership of the Zagreb Observatory at Grič.",
+            "sl": "Življenjepis hrvaškega državnega meteorološkega zavoda: premestitev na pomorsko šolo v Bakru, meteorološka postaja iz leta 1887 in vodenje zagrebškega observatorija na Griču."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://ojs.srce.hr/geofizika/article/view/15978",
+          "https://ojs.srce.hr/geofizika/article/download/15978/volume9_2#page=1",
+          "https://meteo.hr/objave_najave_natjecaji.php?daj=zn22012021&el=zanimljivosti&param=objave&section=onn"
+        ],
+        [
+          "https://ojs.srce.hr/geofizika/article/view/15978",
+          "https://knjiznica.gfz.hr/bastina-geofizickog-odsjeka/digitalizirani-dokumentacija"
+        ]
+      ],
+      "facsimile": {
+        "src": "assets/mohorovicic-geofizika-1992-p3.webp",
+        "width": 1946,
+        "height": 2840,
+        "title": {
+          "it": "Apri la pagina 3",
+          "en": "Open page 3",
+          "sl": "Odprite stran 3"
+        },
+        "url": "https://ojs.srce.hr/geofizika/article/download/15978/volume9_2#page=1",
+        "alt": {
+          "it": "Prima pagina della traduzione inglese. La prefazione nomina scuole, uffici, privati e stazioni sismiche.",
+          "en": "First page of the English translation. The foreword names schools, offices, individuals and seismic stations.",
+          "sl": "Prva stran angleškega prevoda. Predgovor omenja šole, urade, posameznike in potresne opazovalnice."
+        },
+        "caption": {
+          "it": "Andrija Mohorovičić, Geofizika 9, 1992, p. 3. La nota a piè di pagina identifica «Potres od 8. X. 1909» e «Das Beben vom 8. X. 1909», i testi croato e tedesco del 1910. Qui si legge la successiva traduzione inglese.",
+          "en": "Andrija Mohorovičić, Geofizika 9, 1992, p. 3. The footnote names the 1910 Croatian and German texts, “Potres od 8. X. 1909” and “Das Beben vom 8. X. 1909”. This page belongs to the later English translation.",
+          "sl": "Andrija Mohorovičić, Geofizika 9, 1992, str. 3. V opombi sta naslova iz leta 1910, hrvaški »Potres od 8. X. 1909« in nemški »Das Beben vom 8. X. 1909«. Prikazana stran je iz poznejšega angleškega prevoda."
+        },
+        "sourceLabel": {
+          "it": "Pagina della rivista",
+          "en": "Journal page",
+          "sl": "Stran iz revije"
+        },
+        "license": "CC BY-NC 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "catalogue": {
+          "id": "geofizika-1992-mohorovicic-3",
+          "title": {
+            "it": "Il terremoto del 1909, pagina 3",
+            "en": "The 1909 earthquake, page 3",
+            "sl": "Potres leta 1909, stran 3"
+          },
+          "originalTitle": "Earthquake of 8 October 1909 · 3",
+          "by": "Andrija Mohorovičić · Geofizika",
+          "date": "1910 · 1992",
+          "topic": "Giornali e libri",
+          "note": {
+            "it": "Prima pagina della traduzione inglese. La prefazione nomina scuole, uffici, privati e stazioni sismiche.",
+            "en": "First page of the English translation. The foreword names schools, offices, individuals and seismic stations.",
+            "sl": "Prva stran angleškega prevoda. Predgovor omenja šole, urade, posameznike in potresne opazovalnice."
+          },
+          "rights": {
+            "it": "Andrija Mohorovičić, Geofizika 9, 1992, p. 3. La nota a piè di pagina identifica «Potres od 8. X. 1909» e «Das Beben vom 8. X. 1909», i testi croato e tedesco del 1910. Qui si legge la successiva traduzione inglese.",
+            "en": "Andrija Mohorovičić, Geofizika 9, 1992, p. 3. The footnote names the 1910 Croatian and German texts, “Potres od 8. X. 1909” and “Das Beben vom 8. X. 1909”. This page belongs to the later English translation.",
+            "sl": "Andrija Mohorovičić, Geofizika 9, 1992, str. 3. V opombi sta naslova iz leta 1910, hrvaški »Potres od 8. X. 1909« in nemški »Das Beben vom 8. X. 1909«. Prikazana stran je iz poznejšega angleškega prevoda."
+          },
+          "license": "CC BY-NC 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      }
+    },
+    {
+      "id": "leggere-i-tempi-di-arrivo",
+      "years": "1909–1992",
+      "placeId": "zagabria",
+      "title": {
+        "it": "Leggere un diagramma dei tempi di arrivo",
+        "en": "Reading a travel-time diagram",
+        "sl": "Kako brati diagram potovalnih časov"
+      },
+      "people": [
+        "andrija-mohorovicic"
+      ],
+      "paragraphs": [
+        {
+          "it": "A pagina 55 della traduzione inglese le curve rappresentano diverse fasi delle onde sismiche. L’asse orizzontale indica la distanza dall’epicentro in chilometri. A destra il tempo di percorso si legge in minuti e secondi. Le unità si ricavano dal contesto, mentre la pagina specifica che la figura è stata ridisegnata dall’originale. Per spiegare gli arrivi più precoci di alcune onde, Mohorovičić propose che una parte attraversasse uno strato più profondo in cui la velocità aumentava bruscamente. La discontinuità tra crosta e mantello porta oggi il suo nome.",
+          "en": "On page 55 of the English translation, the curves represent different seismic phases. The horizontal axis gives distance from the epicentre in kilometres. The scale on the right gives travel time in minutes and seconds. The units are understood from the context. The page identifies this diagram as a redrawing of the original. To account for the early arrival of some waves, Mohorovičić proposed that they passed through a deeper layer where their speed rose sharply. The discontinuity between crust and mantle now bears his name.",
+          "sl": "Na strani 55 angleškega prevoda krivulje prikazujejo različne faze potresnih valov. Vodoravna os kaže oddaljenost od nadžarišča v kilometrih. Na desni odčitamo potovalni čas v minutah in sekundah. Enote razberemo iz sobesedila. Na strani je navedeno, da je bil diagram prerisan po izvirniku. Zgodnje prihode nekaterih valov je Mohorovičić razložil s prehodom skozi globljo plast, v kateri se hitrost valov nenadoma poveča. Hitrostna diskontinuiteta med skorjo in plaščem se danes imenuje po njem."
+        },
+        {
+          "it": "Il terremoto avvenne nel 1909, il lavoro uscì nel 1910 e le pagine riprodotte appartengono alla traduzione del 1992. Alla fine del testo l’autore sollecita osservazioni su altri terremoti e chiede alle stazioni di far scorrere la carta ad almeno 15 millimetri al minuto. Tornare a questa richiesta aiuta a capire che il risultato dipendeva dal confronto tra strumenti diversi.",
+          "en": "The earthquake took place in 1909, the study appeared in 1910 and the pages reproduced here come from its 1992 translation. In the final pages the author calls for observations from other earthquakes and asks stations to run the recording paper at a minimum of 15 millimetres per minute. His request shows how much the result depended on the comparability of instruments at different sites.",
+          "sl": "Potres se je zgodil leta 1909, razprava je izšla leta 1910, tukaj prikazani strani pa sta iz prevoda iz leta 1992. Ob koncu avtor prosi za podatke o drugih potresih. Opazovalnice prosi tudi, naj se registrirni papir premika vsaj 15 milimetrov na minuto. Ta prošnja pokaže, kako pomembna je bila primerljivost zapisov različnih instrumentov."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Earthquake of 8 October 1909",
+          "by": "Andrija Mohorovičić · Geofizika 9",
+          "date": "1992",
+          "url": "https://ojs.srce.hr/geofizika/article/view/15978",
+          "detail": {
+            "it": "Traduzione inglese del lavoro pubblicato nel 1910. Pagine 3–4, prefazione e orologi delle stazioni. Pagine 54–55, richieste alle stazioni e diagramma dei tempi di arrivo.",
+            "en": "English translation of the study published in 1910. Pages 3–4 contain the foreword and a discussion of station clocks. Pages 54–55 give requests to stations and a travel-time diagram.",
+            "sl": "Angleški prevod razprave iz leta 1910. Na straneh 3–4 sta predgovor in razlaga o urah opazovalnic, na straneh 54–55 pa prošnje opazovalnicam in diagram potovalnih časov."
+          }
+        },
+        {
+          "title": "Mohorovičić, Andrija",
+          "by": "Hrvatski biografski leksikon · Leksikografski zavod Miroslav Krleža",
+          "date": "",
+          "url": "https://hbl.lzmk.hr/clanak/mohorovicic-andrija",
+          "detail": {
+            "it": "La voce croata ricostruisce gli studi, gli incarichi e le osservazioni sulla costa.",
+            "en": "The Croatian entry documents his education, appointments and coastal observations.",
+            "sl": "Hrvaško geslo opisuje njegovo šolanje, zaposlitve in opazovanja ob morju."
+          }
+        },
+        {
+          "title": "Earthquake of 8 October 1909 · 55",
+          "by": "Andrija Mohorovičić · Geofizika 9",
+          "date": "1992",
+          "url": "https://ojs.srce.hr/geofizika/article/download/15978/volume9_2#page=53",
+          "detail": {
+            "it": "Pagina finale con diagramma dei tempi di arrivo delle onde. Sull’asse orizzontale è indicata la distanza, su quello verticale il tempo.",
+            "en": "Last page with a travel-time diagram. Distance is plotted on the horizontal axis and time on the vertical axis.",
+            "sl": "Zadnja stran z diagramom potovalnih časov. Na vodoravni osi je razdalja, na navpični čas."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://ojs.srce.hr/geofizika/article/view/15978",
+          "https://hbl.lzmk.hr/clanak/mohorovicic-andrija",
+          "https://ojs.srce.hr/geofizika/article/download/15978/volume9_2#page=53"
+        ],
+        [
+          "https://ojs.srce.hr/geofizika/article/view/15978"
+        ]
+      ],
+      "facsimile": {
+        "src": "assets/mohorovicic-geofizika-1992-p55.webp",
+        "width": 1950,
+        "height": 2848,
+        "title": {
+          "it": "Apri la pagina 55",
+          "en": "Open page 55",
+          "sl": "Odprite stran 55"
+        },
+        "url": "https://ojs.srce.hr/geofizika/article/download/15978/volume9_2#page=53",
+        "alt": {
+          "it": "Diagramma ridisegnato dall’originale per la traduzione del 1992. Le curve delle fasi sismiche salgono con la distanza. In basso è indicata la distanza, a destra il tempo di percorso.",
+          "en": "Travel-time diagram redrawn in 1992 from the original, with different seismic phases rising across the graph. The bottom scale gives distance, the right-hand scale travel time.",
+          "sl": "Diagram potovalnih časov, leta 1992 prerisan po izvirniku. Spodnja os kaže razdaljo, desna čas potovanja posameznih faz potresnih valov."
+        },
+        "caption": {
+          "it": "Andrija Mohorovičić, Geofizika 9, 1992, p. 55. La nota sotto il grafico indica che si tratta di un ridisegno dall’originale. Pagina riprodotta in WebP.",
+          "en": "Andrija Mohorovičić, Geofizika 9, 1992, p. 55. The note below the diagram identifies it as a redrawing of the original. Page reproduced in WebP.",
+          "sl": "Andrija Mohorovičić, Geofizika 9, 1992, str. 55. Opomba pod diagramom pove, da je bil prerisan po izvirniku. Reprodukcija strani v zapisu WebP."
+        },
+        "sourceLabel": {
+          "it": "Pagina della rivista",
+          "en": "Journal page",
+          "sl": "Stran iz revije"
+        },
+        "license": "CC BY-NC 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "catalogue": {
+          "id": "geofizika-1992-mohorovicic-55",
+          "title": {
+            "it": "Il terremoto del 1909, pagina 55",
+            "en": "The 1909 earthquake, page 55",
+            "sl": "Potres leta 1909, stran 55"
+          },
+          "originalTitle": "Earthquake of 8 October 1909 · 55",
+          "by": "Andrija Mohorovičić · Geofizika",
+          "date": "1910 · 1992",
+          "topic": "Giornali e libri",
+          "note": {
+            "it": "Diagramma ridisegnato dall’originale per la traduzione del 1992. Le curve delle fasi sismiche salgono con la distanza. In basso è indicata la distanza, a destra il tempo di percorso.",
+            "en": "Travel-time diagram redrawn in 1992 from the original, with different seismic phases rising across the graph. The bottom scale gives distance, the right-hand scale travel time.",
+            "sl": "Diagram potovalnih časov, leta 1992 prerisan po izvirniku. Spodnja os kaže razdaljo, desna čas potovanja posameznih faz potresnih valov."
+          },
+          "rights": {
+            "it": "Andrija Mohorovičić, Geofizika 9, 1992, p. 55. La nota sotto il grafico indica che si tratta di un ridisegno dall’originale. Pagina riprodotta in WebP.",
+            "en": "Andrija Mohorovičić, Geofizika 9, 1992, p. 55. The note below the diagram identifies it as a redrawing of the original. Page reproduced in WebP.",
+            "sl": "Andrija Mohorovičić, Geofizika 9, 1992, str. 55. Opomba pod diagramom pove, da je bil prerisan po izvirniku. Reprodukcija strani v zapisu WebP."
+          },
+          "license": "CC BY-NC 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      }
+    }
+  ],
+  "people": [
+    {
+      "id": "andrija-mohorovicic",
+      "name": "Andrija Mohorovičić",
+      "placeId": "buccari",
+      "otherPlaceIds": [
+        "volosca",
+        "fiume",
+        "zagabria"
+      ],
+      "era": "impero",
+      "when": "1857–1936",
+      "publishedOn": "2026-12-02",
+      "useStudyImage": true,
+      "title": {
+        "it": "Andrija Mohorovičić, professore alla scuola nautica",
+        "en": "Andrija Mohorovičić, a teacher at the nautical school",
+        "sl": "Andrija Mohorovičić, učitelj na pomorski šoli"
+      },
+      "intro": {
+        "it": "Nato a Volosca e formatosi a Fiume e Praga, studiò prima la bora dal Quarnaro e poi il passaggio delle onde sismiche nel sottosuolo.",
+        "en": "Born in Volosko / Volosca and educated in Rijeka / Fiume and Prague, he studied the bora on the Kvarner coast before turning to the paths of seismic waves underground.",
+        "sl": "Rodil se je v Voloskem, šolal na Reki in v Pragi ter se najprej posvetil burji na Kvarnerju, nato pa še potovanju potresnih valov skozi Zemljo."
+      },
+      "headings": [
+        {
+          "it": "Dall’aula alle osservazioni",
+          "en": "From the classroom to observations",
+          "sl": "Iz učilnice k opazovanjem"
+        },
+        {
+          "it": "Seguire le nubi senza muoversi",
+          "en": "Following clouds from one spot",
+          "sl": "Spremljanje oblakov z enega mesta"
+        },
+        {
+          "it": "Confrontare le stazioni sismiche",
+          "en": "Comparing seismic stations",
+          "sl": "Primerjava potresnih opazovalnic"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Si diplomò nel 1875 a Fiume e concluse gli studi a Praga nel 1879. Alla scuola nautica di Buccari insegnò matematica, fisica e meteorologia. Il lessico biografico croato distingue due tappe del suo dottorato a Zagabria. Nel 1893 tre articoli sulle nubi di Buccari furono riconosciuti come equivalenti alla tesi. Il lessico colloca il conseguimento del titolo nel 1894.",
+          "en": "He completed secondary school in Rijeka / Fiume in 1875 and his studies in Prague in 1879. At the nautical school in Bakar / Buccari he taught mathematics, physics and meteorology. The Croatian Biographical Lexicon distinguishes two stages in his Zagreb doctorate. In 1893 three articles on the clouds of Bakar were accepted as equivalent to a thesis. The lexicon dates the award of the degree to 1894.",
+          "sl": "Na Reki je leta 1875 končal gimnazijo, leta 1879 pa študij v Pragi. Na pomorski šoli v Bakru je poučeval matematiko, fiziko in meteorologijo. Hrvaški biografski leksikon opisuje dva koraka na poti do doktorata v Zagrebu. Leta 1893 so mu tri članke o bakarskih oblakih priznali kot enakovredne disertaciji. Doktoriral je po navedbi leksikona leta 1894."
+        },
+        {
+          "it": "Nel 1888 mise in relazione il moto dei lembi di una nuvola con le segnalazioni di vento dalla costa e da un piroscafo. Il resoconto uscì in tedesco nel 1889. Nella tavola che lo accompagna si possono ancora leggere i nomi dei luoghi dai quali osservò la bora.",
+          "en": "In 1888 he related the motion of fragments of a cloud to wind reports from the coast and from a steamer. The account appeared in German in 1889. Place names along the coast are still legible on its accompanying plate.",
+          "sl": "Leta 1888 je povezal gibanje delov oblaka s poročili o vetru z obale in s parnika. Poročilo je izšlo v nemščini leta 1889. Na priloženi risbi so še vedno razločna imena krajev ob obali."
+        },
+        {
+          "it": "Dopo il terremoto dell’8 ottobre 1909 raccolse segnalazioni dei danni e confrontò i tempi registrati dai sismografi. Nel 1910 pubblicò lo studio reso celebre dall’individuazione della discontinuità fra crosta e mantello. Morì a Zagabria nel 1936.",
+          "en": "After the earthquake of 8 October 1909 he collected damage reports and compared the times recorded by seismographs. In 1910 he published the study known for identifying the discontinuity between crust and mantle. He died in Zagreb in 1936.",
+          "sl": "Po potresu 8. oktobra 1909 je zbiral poročila o škodi in primerjal čase, ki so jih zabeležili seizmografi. Leta 1910 je objavil razpravo, po kateri je zaslovel zaradi odkritja meje med skorjo in plaščem. Umrl je v Zagrebu leta 1936."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Mohorovičić, Andrija",
+          "by": "Hrvatski biografski leksikon · Leksikografski zavod Miroslav Krleža",
+          "date": "",
+          "url": "https://hbl.lzmk.hr/clanak/mohorovicic-andrija",
+          "detail": {
+            "it": "La voce croata ricostruisce gli studi, gli incarichi e le osservazioni sulla costa.",
+            "en": "The Croatian entry documents his education, appointments and coastal observations.",
+            "sl": "Hrvaško geslo opisuje njegovo šolanje, zaposlitve in opazovanja ob morju."
+          }
+        },
+        {
+          "title": "Early observations of rotor clouds by Andrija Mohorovičić",
+          "by": "Vanda Grubišić · Mirko Orlić · Bulletin of the American Meteorological Society",
+          "date": "2007",
+          "url": "https://archive.eol.ucar.edu/projects/trex/publications/papers/BAMS-2232-Final.pdf#page=3",
+          "detail": {
+            "it": "Il riesame della figura 2 distingue le osservazioni da terra e dal piroscafo dalla circolazione dedotta.",
+            "en": "The discussion of figure 2 distinguishes observations from land and from a steamer from the circulation inferred from them.",
+            "sl": "Besedilo ob sliki 2 ločuje opažanja s kopnega in parnika od sklepanja o kroženju zraka."
+          }
+        },
+        {
+          "title": "A 300-year history of understanding and classifying clouds, from a German language perspective",
+          "by": "Peter Winkler · History of Geo- and Space Sciences",
+          "date": "2026",
+          "url": "https://hgss.copernicus.org/articles/17/37/2026/#Ch1.F10",
+          "detail": {
+            "it": "La figura 10 riproduce la tavola III dell’articolo del 1889. Si leggono i toponimi stampati e le frecce.",
+            "en": "Figure 10 reproduces plate III of the 1889 article. The printed place names and arrows are legible.",
+            "sl": "Slika 10 prinaša prilogo III k članku iz leta 1889. Vidna so natisnjena krajevna imena in puščice."
+          }
+        },
+        {
+          "title": "Earthquake of 8 October 1909",
+          "by": "Andrija Mohorovičić · Geofizika 9",
+          "date": "1992",
+          "url": "https://ojs.srce.hr/geofizika/article/view/15978",
+          "detail": {
+            "it": "Traduzione inglese del lavoro pubblicato nel 1910. Pagine 3–4, prefazione e orologi delle stazioni. Pagine 54–55, richieste alle stazioni e diagramma dei tempi di arrivo.",
+            "en": "English translation of the study published in 1910. Pages 3–4 contain the foreword and a discussion of station clocks. Pages 54–55 give requests to stations and a travel-time diagram.",
+            "sl": "Angleški prevod razprave iz leta 1910. Na straneh 3–4 sta predgovor in razlaga o urah opazovalnic, na straneh 54–55 pa prošnje opazovalnicam in diagram potovalnih časov."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://hbl.lzmk.hr/clanak/mohorovicic-andrija"
+        ],
+        [
+          "https://archive.eol.ucar.edu/projects/trex/publications/papers/BAMS-2232-Final.pdf#page=3",
+          "https://hgss.copernicus.org/articles/17/37/2026/#Ch1.F10"
+        ],
+        [
+          "https://ojs.srce.hr/geofizika/article/view/15978",
+          "https://hbl.lzmk.hr/clanak/mohorovicic-andrija"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "Il disegno del 18 ottobre 1888",
+          "en": "The drawing of 18 October 1888",
+          "sl": "Risba z dne 18. oktobra 1888"
+        },
+        "body": {
+          "it": "Nella sezione della baia le frecce continue segnano i venti osservati. Le frecce tratteggiate rendono visibile il moto che Mohorovičić dedusse per spiegare la permanenza del cumulo. Il disegno comparve nel 1889, l’anno dopo l’osservazione.",
+          "en": "On the cross-section of the bay the solid arrows mark observed winds. Dashed arrows show the motion Mohorovičić inferred to explain why the cumulus stayed in place. The plate appeared in 1889, the year after the observation.",
+          "sl": "Na prerezu zaliva polne puščice označujejo opažene vetrove. Črtkane puščice ponazarjajo gibanje, s katerim je Mohorovičić razložil, zakaj je kumulus ostal na istem mestu. Risba je izšla leta 1889, leto po opazovanju."
+        },
+        "sourceUrl": "https://hgss.copernicus.org/articles/17/37/2026/#Ch1.F10"
+      }
+    }
+  ]
+}

@@ -1,0 +1,782 @@
+{
+  "id": "pola-in-un-disco",
+  "title": {
+    "it": "Sergio Endrigo, Pola in un disco",
+    "en": "Sergio Endrigo, Pula on a record",
+    "sl": "Sergio Endrigo in Pulj na plošči"
+  },
+  "intro": {
+    "it": "Claudio Bronzin conservò un disegno firmato dal suo compagno di banco Sergio Endrigo. I due ragazzi lasciarono Pola nel febbraio 1947. Ventidue anni dopo, sul lato B di un disco di Endrigo, comparve proprio quell’anno. L’album di scuola, una chitarra comprata a Venezia e due registrazioni fanno sentire che cosa sopravvisse alla partenza.",
+    "en": "Claudio Bronzin kept a drawing signed by his deskmate Sergio Endrigo. Both boys left Pula in February 1947. Twenty-two years later that year appeared as the title on the B-side of one of Endrigo’s records. A school album, a guitar bought in Venice and two recordings trace what the boys carried with them.",
+    "sl": "Claudio Bronzin je ohranil risbo s podpisom Sergia Endriga, s katerim sta sedela v isti šolski klopi. Oba sta februarja 1947 zapustila Pulj. Dvaindvajset let pozneje se je ta letnica pojavila kot naslov pesmi na strani B Endrigove plošče. Šolski spominski album, kitara iz Benetk in dva glasbena posnetka pripovedujejo, kaj je ostalo z njima po odhodu."
+  },
+  "chapters": [
+    {
+      "id": "pola-infanzia",
+      "years": "1933–1947",
+      "placeId": "pola",
+      "people": [
+        "sergio-endrigo",
+        "claudio-bronzin"
+      ],
+      "title": {
+        "it": "Nato a Pola, ricordato da un compagno",
+        "en": "Born in Pula, remembered by a classmate",
+        "sl": "Rojen v Pulju, v spominu sošolca"
+      },
+      "paragraphs": [
+        {
+          "it": "Sergio Endrigo nacque a Pola il 15 giugno 1933 da Claudia Smareglia e Romeo Endrigo. Fra i primi pubblici che ricordava c’erano gli operai a pranzo nell’osteria sotto casa. Il proprietario lo faceva salire su un tavolo per cantare un’aria di Verdi. Aveva circa dieci anni.",
+          "en": "Sergio Endrigo was born in Pula on 15 June 1933 to Claudia Smareglia and Romeo Endrigo. Among his earliest audiences, he recalled the workers who ate lunch in the tavern below his home. Its owner would lift him onto a table to sing an aria by Verdi. He was about ten.",
+          "sl": "Sergio Endrigo se je rodil 15. junija 1933 v Pulju Claudii Smareglia in Romeu Endrigu. Med svojimi prvimi poslušalci se je spominjal delavcev, ki so hodili na kosilo v gostilno pod njihovim stanovanjem. Gostilničar ga je dvignil na mizo, da jim je zapel Verdijevo arijo. Star je bil okoli deset let."
+        },
+        {
+          "it": "Nel fascicolo testimoniale fiorentino Bronzin mostra una fotografia di classe. Nell’intervista a Lucia Bellaspiga ricorda Endrigo come compagno di banco e mostra il proprio album: un disegno firmato da Sergio raffigura la chiesa di Sant’Antonio, un arcobaleno tricolore e una colomba. Bellaspiga colloca entrambi gli esuli nel febbraio 1947.",
+          "en": "In the Florence testimony booklet, Bronzin shows a class photograph. In his interview with Lucia Bellaspiga, he remembers Endrigo as his deskmate and shows his album: a drawing signed by Sergio depicts the church of Sant’Antonio, a tricolour rainbow and a dove. Bellaspiga places both men in exile in February 1947.",
+          "sl": "V florentinskem pričevanjskem zborniku Bronzin pokaže razredno fotografijo. V intervjuju z Lucio Bellaspigo se spominja Endriga kot sošolca iz iste klopi in pokaže svoj album: na risbi, ki jo je podpisal Sergio, so cerkev sv. Antona, trobarvna mavrica in golob. Bellaspiga oba umešča v izgnanstvo februarja 1947."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.sergioendrigo.it/biografia.htm"
+        ],
+        [
+          "https://www.avvenire.it/attualita/vergarolla-80-anni-dopo-nel-ricordo-di-un-bambino-giocavamo-sulle-bombe-prima-dellinferno_112047",
+          "https://lafirenzechevorrei.it/wp-content/uploads/2026/03/LFCV_2026_Istriani_e_Fiorentini_BOOK.pdf#page=7"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Biografia · Sergio Endrigo",
+          "url": "https://www.sergioendrigo.it/biografia.htm",
+          "by": "Sergio Endrigo · sito ufficiale",
+          "date": "Memoria autobiografica pubblicata online",
+          "detail": {
+            "it": "La pagina autobiografica indica nascita a Pola il 15 giugno 1933 e nomina Romeo e Claudia. Non è un certificato anagrafico.",
+            "en": "The autobiographical page gives 15 June 1933 as the birth date in Pula and names Romeo and Claudia. It is not a civil certificate.",
+            "sl": "Avtobiografska stran navaja rojstvo v Pulju 15. junija 1933 ter imeni Romea in Claudio. Ne gre za matično listino."
+          }
+        },
+        {
+          "title": "Vergarolla, 80 anni dopo: «Nel ricordo di un bambino giocavamo sulle bombe prima dell’inferno»",
+          "url": "https://www.avvenire.it/attualita/vergarolla-80-anni-dopo-nel-ricordo-di-un-bambino-giocavamo-sulle-bombe-prima-dellinferno_112047",
+          "by": "Lucia Bellaspiga · Avvenire",
+          "date": "18 agosto 2026",
+          "detail": {
+            "it": "Intervista a Claudio Bronzin: lo ricorda come compagno di banco di Endrigo e mostra il proprio album con un disegno firmato Sergio che raffigura la chiesa di Sant’Antonio, un arcobaleno tricolore e una colomba. Bellaspiga colloca entrambi gli esuli nel febbraio 1947.",
+            "en": "Interview with Claudio Bronzin: he remembers Endrigo as his deskmate and shows an album with a drawing signed Sergio, depicting the church of Sant’Antonio, a tricolour rainbow and a dove. Bellaspiga places both men in exile in February 1947.",
+            "sl": "Intervju s Claudiom Bronzinijem: Endriga se spominja kot sošolca iz iste klopi in pokaže album z risbo, podpisano Sergio, na kateri so cerkev sv. Antona, trobarvna mavrica in golob. Bellaspiga oba umešča v izgnanstvo februarja 1947."
+          }
+        },
+        {
+          "title": "Io, testimone della Strage di Vergarolla · Istriani e Fiorentini",
+          "url": "https://lafirenzechevorrei.it/wp-content/uploads/2026/03/LFCV_2026_Istriani_e_Fiorentini_BOOK.pdf#page=7",
+          "by": "La Firenze che Vorrei · intervista a Claudio Bronzin",
+          "date": "2026",
+          "detail": {
+            "it": "PDF, pagina digitale 7 (pagina stampata 8): Bronzin mostra una fotografia di classe. Il fascicolo raccoglie la sua testimonianza retrospettiva.",
+            "en": "PDF digital page 7 (printed page 8): Bronzin shows a class photograph. The booklet records his retrospective testimony.",
+            "sl": "PDF, digitalna stran 7 (tiskana stran 8): Bronzin pokaže razredno fotografijo. Zbornik beleži njegovo poznejše pričevanje."
+          }
+        }
+      ],
+      "extraRoutes": [
+        {
+          "href": "dossier/vergarolla/index.html",
+          "title": {
+            "it": "Il dossier su Vergarolla",
+            "en": "The Vergarolla dossier",
+            "sl": "Dosje o Vergaroli"
+          }
+        }
+      ]
+    },
+    {
+      "id": "anno-che-diventa-titolo",
+      "years": "1947",
+      "placeId": "pola",
+      "people": [
+        "sergio-endrigo"
+      ],
+      "title": {
+        "it": "La partenza da Pola nel febbraio 1947",
+        "en": "Leaving Pula in February 1947",
+        "sl": "Odhod iz Pulja februarja 1947"
+      },
+      "paragraphs": [
+        {
+          "it": "L’autobiografia colloca nel 1947 il passaggio di Pola alla Jugoslavia. La voce biografica del Circolo Istria riferisce che Sergio partì con la madre nel febbraio 1947, prima per Brindisi e poi per Venezia; Lucia Bellaspiga ricorda nello stesso mese anche l’esilio di Claudio Bronzin. Le fonti citate non indicano il giorno esatto della partenza.",
+          "en": "Endrigo’s autobiography places Pula’s transfer to Yugoslavia in 1947. Circolo Istria’s biographical entry says Sergio left with his mother in February 1947, first for Brindisi and then Venice; Lucia Bellaspiga also places Claudio Bronzin’s exile in that month. The cited sources do not give the exact day of departure.",
+          "sl": "Endrigova avtobiografija postavlja prehod Pulja pod Jugoslavijo v leto 1947. Biografski zapis Circolo Istria navaja, da je Sergio februarja 1947 z materjo odšel najprej v Brindisi, nato v Benetke; Lucia Bellaspiga v isti mesec umešča tudi izgnanstvo Claudia Bronzina. Navedeni viri ne določajo točnega dne odhoda."
+        },
+        {
+          "it": "Anche in famiglia le destinazioni furono diverse. La voce croata di Istrapedia racconta che il fratello Rolando emigrò in Australia dopo la seconda guerra mondiale e che i due si rividero una volta sola. La partenza di Sergio con la madre fu uno dei percorsi che divisero la famiglia.",
+          "en": "The family followed more than one route. According to the Croatian regional encyclopaedia Istrapedia, Sergio’s brother Rolando emigrated to Australia after the Second World War. The brothers saw one another only once again. Sergio and his mother’s move to Italy was one part of that separation.",
+          "sl": "Člani družine so odšli v različne kraje. Po podatkih hrvaške regionalne enciklopedije Istrapedia se je Sergiov brat Rolando po drugi svetovni vojni izselil v Avstralijo. Brata sta se nato srečala samo še enkrat. Odhod Sergia in matere v Italijo je bil del te družinske ločitve."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.sergioendrigo.it/biografia.htm",
+          "https://storage.circoloistria.com/eccellency/sergio-endrigo/",
+          "https://www.avvenire.it/attualita/vergarolla-80-anni-dopo-nel-ricordo-di-un-bambino-giocavamo-sulle-bombe-prima-dellinferno_112047"
+        ],
+        [
+          "https://www.istrapedia.hr/hr/natuknice/1561/endrigo-sergio"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Biografia · Sergio Endrigo",
+          "url": "https://www.sergioendrigo.it/biografia.htm",
+          "by": "Sergio Endrigo · sito ufficiale",
+          "date": "Memoria autobiografica pubblicata online",
+          "detail": {
+            "it": "La pagina colloca nel 1947 il mutamento di sovranità della città e racconta in seguito il trasferimento in Italia senza attestare una data esatta di partenza.",
+            "en": "The page places the change in the city’s sovereignty in 1947 and later recounts a move to Italy without giving an exact departure date.",
+            "sl": "Stran postavi spremembo suverenosti mesta v leto 1947 in pozneje pripoveduje o selitvi v Italijo, ne da bi navedla natančen datum odhoda."
+          }
+        },
+        {
+          "title": "Endrigo, Sergio · Istrapedia",
+          "url": "https://www.istrapedia.hr/hr/natuknice/1561/endrigo-sergio",
+          "by": "Istrapedia · Istarska enciklopedija",
+          "date": "Voce enciclopedica online",
+          "detail": {
+            "it": "La voce in croato riassume la biografia di Endrigo e la ricezione del brano dedicato a Pola. È una fonte regionale sulla memoria pubblica, non una testimonianza coeva alla partenza.",
+            "en": "This Croatian entry summarises Endrigo’s biography and the reception of his song associated with Pula. It documents regional public memory, not a contemporary account of his departure.",
+            "sl": "Hrvaški geselski članek povzema Endrigovo biografijo in sprejem pesmi, povezane s Puljem. Dokumentira regionalni javni spomin, ne sodobnega pričevanja o odhodu."
+          }
+        },
+        {
+          "title": "Sergio Endrigo · Circolo Istria",
+          "url": "https://storage.circoloistria.com/eccellency/sergio-endrigo/",
+          "by": "Circolo Istria",
+          "date": "Voce biografica online",
+          "detail": {
+            "it": "La biografia del Circolo Istria colloca nel febbraio 1947 la partenza di Endrigo da Pola con la madre e indica Brindisi e Venezia come successive tappe. Non specifica il giorno.",
+            "en": "Circolo Istria’s biography dates Endrigo’s departure from Pula with his mother to February 1947 and names Brindisi and Venice as subsequent destinations. It does not specify the day.",
+            "sl": "Biografija Circolo Istria postavlja Endrigov odhod iz Pulja z materjo v februar 1947 ter navaja Brindisi in Benetke kot naslednji postaji. Dneva ne določa."
+          }
+        },
+        {
+          "title": "Vergarolla, 80 anni dopo: «Nel ricordo di un bambino giocavamo sulle bombe prima dell’inferno»",
+          "url": "https://www.avvenire.it/attualita/vergarolla-80-anni-dopo-nel-ricordo-di-un-bambino-giocavamo-sulle-bombe-prima-dellinferno_112047",
+          "by": "Lucia Bellaspiga · Avvenire",
+          "date": "18 agosto 2026",
+          "detail": {
+            "it": "Intervista a Claudio Bronzin: Bellaspiga colloca lui e Sergio Endrigo in esilio da Pola nel febbraio 1947.",
+            "en": "Interview with Claudio Bronzin: Bellaspiga places both him and Sergio Endrigo in exile from Pula in February 1947.",
+            "sl": "Intervju s Claudiom Bronzinijem: Bellaspiga oba, njega in Sergia Endriga, umešča v izgnanstvo iz Pulja februarja 1947."
+          }
+        }
+      ]
+    },
+    {
+      "id": "venezia-grado-brindisi",
+      "years": "1947–1950",
+      "placeId": "grado",
+      "people": [
+        "sergio-endrigo"
+      ],
+      "title": {
+        "it": "Francobolli, una chitarra e il collegio",
+        "en": "Stamps, a guitar and boarding school",
+        "sl": "Znamke, kitara in internat"
+      },
+      "paragraphs": [
+        {
+          "it": "A quattordici anni, a Venezia, Endrigo scambiò i francobolli che gli aveva regalato uno zio con il denaro per una chitarra. Sua madre lavorava in casa del maresciallo che li comprò. Molto più tardi il musicista spiegò la scelta dello strumento ricordando il prezzo, la facilità di trasporto e la possibilità di accompagnarsi mentre cantava.",
+          "en": "At fourteen in Venice, Endrigo traded a stamp collection from an uncle for enough money to buy a guitar. The buyer was the officer for whom his mother worked. Recalling why he had chosen that instrument, the singer mentioned the cost, the ease of carrying it and the possibility of accompanying his own voice.",
+          "sl": "V Benetkah je pri štirinajstih zamenjal stričevo zbirko poštnih znamk za denar, s katerim si je kupil kitaro. Znamke je kupil uslužbenec finančne straže, pri katerem je delala njegova mati. Ko se je pevec pozneje spominjal izbire kitare, je omenil njeno ceno, kako preprosto jo je bilo prenašati in da se je z njo lahko spremljal pri petju."
+        },
+        {
+          "it": "Prima del collegio, Endrigo soggiornò presso lo zio materno, primario dell’ospedale di Grado. Una didascalia sul suo sito data al 1948 una fotografia del collegio di Brindisi. Nelle memorie racconta che a 17 anni fu espulso dopo aver svolto un tema d’italiano su un argomento scelto da lui; nel 1950 interruppe gli studi ginnasiali e tornò da Brindisi a Venezia. ANVGD ripubblica questo brano autobiografico.",
+          "en": "Before boarding school, Endrigo stayed with his maternal uncle, head physician at the hospital in Grado. A caption on his website dates a photograph at the Brindisi boarding school to 1948. In his memoir he says he was expelled at seventeen after writing an Italian composition on a subject of his own choosing; in 1950 he interrupted his gymnasium studies and returned from Brindisi to Venice. ANVGD republishes this autobiographical passage.",
+          "sl": "Pred odhodom v internat je Endrigo živel pri stricu po materini strani, primariju bolnišnice v Gradežu. Napis na njegovi spletni strani datira fotografijo iz internata v Brindisiju v leto 1948. V spominih pripoveduje, da so ga pri sedemnajstih izključili, ker je pri italijanskem spisu pisal o temi, ki si jo je izbral sam; leta 1950 je prekinil gimnazijsko šolanje in se iz Brindisija vrnil v Benetke. ANVGD ponatisne ta avtobiografski odlomek."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.sergioendrigo.it/biografia.htm",
+          "https://www.anvgd.it/sergio-endrigo-se-ne-andava-8-anni-fa-il-suo-ricordo-di-pola-06set13/"
+        ],
+        [
+          "https://www.sergioendrigo.it/biografia.htm",
+          "https://www.anvgd.it/sergio-endrigo-se-ne-andava-8-anni-fa-il-suo-ricordo-di-pola-06set13/"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Biografia · Sergio Endrigo",
+          "url": "https://www.sergioendrigo.it/biografia.htm",
+          "by": "Sergio Endrigo · sito ufficiale",
+          "date": "Memoria autobiografica pubblicata online",
+          "detail": {
+            "it": "Racconta in prima persona l’episodio dei francobolli scambiati a Venezia, il soggiorno presso lo zio a Grado e l’esperienza del collegio di Brindisi; la didascalia di una foto indica il 1948.",
+            "en": "In the first person, it recounts the stamps exchanged in Venice, the stay with an uncle in Grado and boarding school in Brindisi; a photograph caption gives 1948.",
+            "sl": "V prvi osebi pripoveduje o znamkah, zamenjanih v Benetkah, bivanju pri stricu v Gradežu in internatu v Brindisiju; napis na fotografiji navaja leto 1948."
+          }
+        },
+        {
+          "title": "Sergio Endrigo se ne andava 8 anni fa, il suo ricordo di Pola",
+          "url": "https://www.anvgd.it/sergio-endrigo-se-ne-andava-8-anni-fa-il-suo-ricordo-di-pola-06set13/",
+          "by": "ANVGD · ripubblicazione di un estratto autobiografico",
+          "date": "6 settembre 2013",
+          "detail": {
+            "it": "Dichiara di riprendere la parte autobiografica su Pola e giovinezza. Riferisce gli episodi dei francobolli, di Grado e di Brindisi, l’espulsione dal collegio a 17 anni e l’interruzione degli studi ginnasiali nel 1950; non è una seconda testimonianza indipendente.",
+            "en": "The article says it republishes the autobiographical section on Pula and Endrigo’s youth. It recounts the stamps, Grado and Brindisi, his expulsion from boarding school at seventeen and the interruption of gymnasium studies in 1950; it is not an independent second testimony.",
+            "sl": "Članek izrecno ponatisne avtobiografski odlomek o Pulju in Endrigovi mladosti. Navaja znamke, Gradež in Brindisi, izključitev iz internata pri sedemnajstih ter prekinitev gimnazijskega šolanja leta 1950; ne gre za drugo neodvisno pričevanje."
+          }
+        }
+      ]
+    },
+    {
+      "id": "disco-e-memoria-pubblica",
+      "years": "1963–2012",
+      "placeId": "pola",
+      "people": [
+        "sergio-endrigo"
+      ],
+      "title": {
+        "it": "Il ritorno, il 45 giri e la memoria pubblica di Pola",
+        "en": "A return, a single and Pula’s public memory",
+        "sl": "Vrnitev, mala plošča in javni spomin Pulja"
+      },
+      "paragraphs": [
+        {
+          "it": "Nel 1963, durante una vacanza con la moglie diretti a Lussinpiccolo, Endrigo si fermò a Pola. Nella sua autobiografia ricorda di aver rivisto al cimitero le sculture e i bassorilievi marmorei del padre Romeo.",
+          "en": "In 1963, while travelling with his wife for a holiday in Mali Lošinj, Endrigo stopped in Pula. His autobiography recalls seeing again at the cemetery the marble sculptures and reliefs made by his father, Romeo.",
+          "sl": "Leta 1963 se je Endrigo med počitniškim potovanjem z ženo proti Malemu Lošinju ustavil v Pulju. V avtobiografiji se spominja, da je na pokopališču znova videl marmorne skulpture in reliefe svojega očeta Romea."
+        },
+        {
+          "it": "La discografia ufficiale registra nel 1969 il 45 giri Cetra SP 1403: «Sophia» sul lato A e «1947» sul lato B. La scheda dimostra titolo, ordine dei lati e numero di catalogo; da sola non spiega il significato della canzone. La registrazione distribuita da WM Italy è indicata come produzione Fonit Cetra del 1969.",
+          "en": "Endrigo’s official discography lists the 1969 Cetra 45 rpm single SP 1403, with “Sophia” on side A and “1947” on side B. The entry establishes the titles, sides and catalogue number; it does not by itself explain the song’s meaning. WM Italy’s distributed recording identifies Fonit Cetra and 1969.",
+          "sl": "Uradna diskografija leta 1969 navaja malo ploščo Cetra SP 1403: »Sophia« na strani A in »1947« na strani B. Zapis potrjuje naslova, strani in kataloško številko, sam pa ne pojasni pomena pesmi. Posnetek, ki ga distribuira WM Italy, navaja Fonit Cetra in leto 1969."
+        },
+        {
+          "it": "Nel 2008 il consiglio comunale di Pola approvò l’intitolazione del parco a Sergio Endrigo. La proposta era stata presentata dal comitato locale Arena il 1° settembre; l’atto fu adottato il 29 ottobre e pubblicato nel bollettino ufficiale, n. 10/08, p. 460. Proposta e deliberazione sono passaggi distinti.",
+          "en": "In 2008 Pula’s city council approved naming the park after Sergio Endrigo. The Arena local committee had submitted the proposal on 1 September; the council adopted the act on 29 October, and the decision appeared in official gazette issue 10/08, p. 460. The proposal and the adopted decision are separate stages.",
+          "sl": "Mestni svet Pulja je leta 2008 potrdil poimenovanje parka po Sergiu Endrigu. Krajevni odbor Arena je predlog vložil 1. septembra; sklep je bil sprejet 29. oktobra in objavljen v uradnem glasilu št. 10/08 na strani 460. Predlog in sprejeti sklep sta ločena koraka."
+        },
+        {
+          "it": "L’omaggio tornò in musica nel 2012. A Pola uscì un doppio CD intitolato 1947 – Hommage a Sergio Endrigo. Musicisti istriani ripresero le sue canzoni e il quotidiano sloveno Primorske novice seguì il progetto. Accanto alla registrazione originale del 1969 si può così seguire una seconda storia, quella di chi scelse di cantarlo dopo la sua morte.",
+          "en": "In 2012 the tribute returned to music. A double CD called 1947 – Hommage a Sergio Endrigo came out in Pula. Istrian musicians revisited his songs and the Slovenian newspaper Primorske novice reported on the project. Alongside the original 1969 recording there is a second history to follow, that of the musicians who chose to sing his work after his death.",
+          "sl": "Leta 2012 je v Pulju izšla dvojna zgoščenka 1947 – Hommage a Sergio Endrigo. Istrski glasbeniki so na novo posneli njegove pesmi, o projektu pa so poročale tudi Primorske novice. Ob izvirnem posnetku iz leta 1969 je tako mogoče slediti še zgodbi izvajalcev, ki so po njegovi smrti peli njegove pesmi."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.sergioendrigo.it/biografia.htm"
+        ],
+        [
+          "https://www.sergioendrigo.it/Discografia%20-%20Ita%20-%20Anni%2060.htm",
+          "https://www.youtube.com/watch?v=6yC0HivmdMY"
+        ],
+        [
+          "https://www.pula.hr/site_media/media/typo3/fileadmin/sadrzaji/dokumenti/Sjednice_Gradskog_vijeca/42_SJEDNICA_GV_29.10.2008/6._tocka_Izmjena_Odluke_o_odredivanju_imena_ulica_i_trgova.pdf#page=1",
+          "https://www.pula.hr/media/typo3/uploads/media/SluzbeneNovine10-08.pdf#page=20"
+        ],
+        [
+          "https://www.istrapedia.hr/hr/natuknice/1561/endrigo-sergio",
+          "https://primorske.si/kultura/kakor-ljubezen-ne-zna-umreti/",
+          "https://www.youtube.com/watch?v=6yC0HivmdMY"
+        ]
+      ],
+      "recording": {
+        "youtubeId": "6yC0HivmdMY",
+        "title": {
+          "it": "1947 · Sergio Endrigo",
+          "en": "1947 · Sergio Endrigo",
+          "sl": "1947 · Sergio Endrigo"
+        },
+        "credit": {
+          "it": "WM Italy · Fonit Cetra Spa ℗ 1969",
+          "en": "WM Italy · Fonit Cetra Spa ℗ 1969",
+          "sl": "WM Italy · Fonit Cetra Spa ℗ 1969"
+        }
+      },
+      "sources": [
+        {
+          "title": "Discografia · Italia · Anni ’60",
+          "url": "https://www.sergioendrigo.it/Discografia%20-%20Ita%20-%20Anni%2060.htm",
+          "by": "Sergio Endrigo · sito ufficiale",
+          "date": "1969 · Cetra SP 1403",
+          "detail": {
+            "it": "Registra «Sophia» sul lato A e «1947» sul lato B del singolo Cetra SP 1403 del 1969.",
+            "en": "Lists “Sophia” on side A and “1947” on side B of the 1969 Cetra SP 1403 single.",
+            "sl": "Navaja »Sophia« na strani A in »1947« na strani B singla Cetra SP 1403 iz leta 1969."
+          }
+        },
+        {
+          "title": "1947 · Sergio Endrigo · WM Italy",
+          "url": "https://www.youtube.com/watch?v=6yC0HivmdMY",
+          "by": "WM Italy · Fonit Cetra Spa",
+          "date": "℗ 1969 · pubblicato su YouTube nel 2017",
+          "detail": {
+            "it": "Scheda di distribuzione ufficiale: WM Italy indica il fonogramma Fonit Cetra Spa ℗ 1969. Il collegamento consente l’ascolto, non autorizza il riuso della registrazione.",
+            "en": "Official distribution entry: WM Italy identifies the Fonit Cetra Spa ℗ 1969 recording. The link allows listening, not reuse of the recording.",
+            "sl": "Uradni distribucijski zapis: WM Italy navaja fonogram Fonit Cetra Spa ℗ 1969. Povezava omogoča poslušanje, ne pa ponovne uporabe posnetka."
+          }
+        },
+        {
+          "title": "Izmjena Odluke o određivanju imena ulica i trgova · Grad Pula",
+          "url": "https://www.pula.hr/site_media/media/typo3/fileadmin/sadrzaji/dokumenti/Sjednice_Gradskog_vijeca/42_SJEDNICA_GV_29.10.2008/6._tocka_Izmjena_Odluke_o_odredivanju_imena_ulica_i_trgova.pdf#page=1",
+          "by": "Gradsko vijeće Grada Pule",
+          "date": "29 ottobre 2008",
+          "detail": {
+            "it": "La proposta del comitato Arena è datata 1 settembre 2008; l’atto adottato il 29 ottobre aggiunge il parco dedicato a Sergio Endrigo all’elenco delle denominazioni. Il PDF è il testo deliberato, non la proposta iniziale.",
+            "en": "The Arena committee’s proposal is dated 1 September 2008; the act adopted on 29 October adds the Sergio Endrigo park to the list of names. This PDF is the adopted act, not the initial proposal.",
+            "sl": "Predlog odbora Arena je datiran 1. septembra 2008; sklep, sprejet 29. oktobra, doda park Sergia Endriga na seznam imen. PDF vsebuje sprejeti sklep, ne začetnega predloga."
+          }
+        },
+        {
+          "title": "Službene novine Grada Pule · 10/08",
+          "url": "https://www.pula.hr/media/typo3/uploads/media/SluzbeneNovine10-08.pdf#page=20",
+          "by": "Grad Pula · Službene novine",
+          "date": "10/08 · pagina stampata 460",
+          "detail": {
+            "it": "Il testo pubblicato intitola Park Sergia Endriga e riporta la deliberazione del 29 ottobre 2008; nel PDF il brano è alla pagina digitale 20, stampata 460. Si usa il numero del fascicolo senza dedurne qui un giorno di pubblicazione.",
+            "en": "The published text names Park Sergia Endriga and records the 29 October 2008 decision; it appears on digital PDF page 20, printed page 460. The issue number is given without inferring an exact publication day.",
+            "sl": "Objavljeno besedilo poimenuje Park Sergia Endriga in navaja sklep z dne 29. oktobra 2008; v PDF je na digitalni strani 20, tiskani strani 460. Navajamo številko glasila, ne da bi sklepali o točnem dnevu izida."
+          }
+        },
+        {
+          "title": "Endrigo, Sergio · Istrapedia",
+          "url": "https://www.istrapedia.hr/hr/natuknice/1561/endrigo-sergio",
+          "by": "Istrapedia · Istarska enciklopedija",
+          "date": "Voce enciclopedica online",
+          "detail": {
+            "it": "Voce regionale in croato su biografia, legame con Pola, intitolazione del parco e omaggio musicale del 2012.",
+            "en": "Croatian regional entry on Endrigo’s biography, connection with Pula, park naming and a 2012 musical tribute.",
+            "sl": "Hrvaški regionalni članek o Endrigovi biografiji, povezavi s Puljem, poimenovanju parka in glasbenem poklonu leta 2012."
+          }
+        },
+        {
+          "title": "Kakor ljubezen ne zna umreti",
+          "url": "https://primorske.si/kultura/kakor-ljubezen-ne-zna-umreti/",
+          "by": "Primorske novice",
+          "date": "2012",
+          "detail": {
+            "it": "Cronaca culturale slovena sul progetto discografico in omaggio a Endrigo, pubblicato da Menart nel 2012; presenta il coinvolgimento dei musicisti secondo il proprio articolo.",
+            "en": "A Slovene cultural report on the tribute recording project, released by Menart in 2012; its participant count follows the article’s account.",
+            "sl": "Slovensko kulturno poročilo o albumu v poklon Endrigu, ki ga je leta 2012 izdala Menart; podatek o sodelujočih povzema članek."
+          }
+        },
+        {
+          "title": "Biografia · Sergio Endrigo",
+          "url": "https://www.sergioendrigo.it/biografia.htm",
+          "by": "Sergio Endrigo · sito ufficiale",
+          "date": "Memoria autobiografica pubblicata online",
+          "detail": {
+            "it": "Endrigo scrive che nel 1963, durante un viaggio con la moglie verso Lussinpiccolo, si fermò a Pola e rivide al cimitero le sculture e i bassorilievi del padre Romeo.",
+            "en": "Endrigo writes that in 1963, while travelling with his wife toward Mali Lošinj, he stopped in Pula and saw his father Romeo’s sculptures and reliefs again at the cemetery.",
+            "sl": "Endrigo piše, da se je leta 1963 na poti z ženo proti Malemu Lošinju ustavil v Pulju ter na pokopališču znova videl skulpture in reliefe očeta Romea."
+          }
+        }
+      ],
+      "facsimile": {
+        "src": "assets/endrigo-parco-delibera-2008.webp",
+        "width": 1415,
+        "height": 2000,
+        "title": {
+          "it": "Leggi la delibera a pagina 460",
+          "en": "Read the decision on page 460",
+          "sl": "Preberite sklep na strani 460"
+        },
+        "url": "https://www.pula.hr/media/typo3/uploads/media/SluzbeneNovine10-08.pdf#page=20",
+        "alt": {
+          "it": "Pagina 460 del bollettino di Pola in croato. A sinistra si leggono il nome del parco, gli anni 1933–2005 e la parola KANTAUTOR.",
+          "en": "Page 460 of Pula’s municipal gazette in Croatian. The left column names the park, gives the years 1933–2005 and describes Endrigo as KANTAUTOR.",
+          "sl": "Stran 460 puljskega uradnega glasila v hrvaščini. V levem stolpcu so ime parka, letnici 1933–2005 in beseda KANTAUTOR."
+        },
+        "caption": {
+          "it": "Nella prima colonna l’articolo 1 introduce il nome del parco al punto 446. In calce è indicato il nome del presidente del Consiglio comunale. L’altro atto sulla pagina riguarda gli orari dei negozi.",
+          "en": "In the first column Article 1 adds the park’s name as entry 446. The president of the city council is named below. The other decision on this page concerns shop opening hours.",
+          "sl": "V prvem stolpcu prvi člen pod točko 446 določa novo ime parka. Pod besedilom je navedeno ime predsednika mestnega sveta. Drugi sklep na strani obravnava odpiralni čas trgovin."
+        },
+        "sourceLabel": {
+          "it": "Il bollettino comunale",
+          "en": "The municipal gazette",
+          "sl": "Občinsko uradno glasilo"
+        },
+        "license": "NN 111/2021 · čl. 18(3)",
+        "licenseUrl": "https://narodne-novine.nn.hr/clanci/sluzbeni/2021_10_111_1941.html",
+        "catalogue": {
+          "id": "endrigo-parco-pola-2008",
+          "originalTitle": "Odluka o izmjeni Odluke o određivanju imena ulica i trgova u Gradu Puli",
+          "title": {
+            "it": "La delibera che dà il nome al parco di Pola",
+            "en": "Pula’s decision to name the park",
+            "sl": "Sklep o poimenovanju parka v Pulju"
+          },
+          "by": "Gradsko vijeće Grada Pule",
+          "date": "2008-10-29",
+          "topic": "Atti e lettere",
+          "note": {
+            "it": "Nella prima colonna l’articolo 1 introduce il nome del parco al punto 446. In calce è indicato il nome del presidente del Consiglio comunale. L’altro atto sulla pagina riguarda gli orari dei negozi.",
+            "en": "In the first column Article 1 adds the park’s name as entry 446. The president of the city council is named below. The other decision on this page concerns shop opening hours.",
+            "sl": "V prvem stolpcu prvi člen pod točko 446 določa novo ime parka. Pod besedilom je navedeno ime predsednika mestnega sveta. Drugi sklep na strani obravnava odpiralni čas trgovin."
+          },
+          "rights": {
+            "it": "Città di Pola, Službene novine 10/08, p. 460. Atto ufficiale pubblicato per informare la cittadinanza. Articolo 18, comma 3, della legge croata sul diritto d’autore. Pagina integrale in WebP.",
+            "en": "City of Pula, Službene novine 10/08, p. 460. Official decision published to inform the public. Article 18(3) of Croatia’s Copyright and Related Rights Act. Complete page in WebP.",
+            "sl": "Mesto Pulj, Službene novine 10/08, str. 460. Uradni sklep, objavljen za obveščanje javnosti. Tretji odstavek 18. člena hrvaškega zakona o avtorski in sorodnih pravicah. Celotna stran v zapisu WebP."
+          },
+          "license": "NN 111/2021 · čl. 18(3)",
+          "licenseUrl": "https://narodne-novine.nn.hr/clanci/sluzbeni/2021_10_111_1941.html"
+        }
+      }
+    },
+    {
+      "id": "due-voci-a-spalato",
+      "years": "1970",
+      "placeId": "split",
+      "people": [
+        "sergio-endrigo"
+      ],
+      "title": {
+        "it": "Due voci per una canzone a Spalato",
+        "en": "Two voices for one song in Split",
+        "sl": "Dva glasova za eno pesem v Splitu"
+      },
+      "paragraphs": [
+        {
+          "it": "Nel luglio 1970 il settimanale statunitense Billboard annunciò che al festival di Spalato, in Jugoslavia, erano attesi sia Radojka Šverko sia Sergio Endrigo. Dal 5 al 9 agosto erano in programma un concorso di canzoni sul mare e una fiera discografica. Quell’elenco di artisti mostra come circolavano i nomi prima ancora delle esibizioni.",
+          "en": "In July 1970 the US trade paper Billboard named Radojka Šverko and Sergio Endrigo among the artists expected at the festival in Split, Yugoslavia. The programme announced for 5–9 August included a contest for songs about the sea and a music industry fair. The advance notice shows how the artists’ names circulated before they went on stage.",
+          "sl": "Ameriški glasbeni tednik Billboard je julija 1970 med nastopajočimi na festivalu v jugoslovanskem Splitu napovedal Radojko Šverko in Sergia Endriga. V programu od 5. do 9. avgusta sta bila natečaj za pesmi o morju in glasbeni sejem. Iz napovedi je razvidno, kako so imena izvajalcev krožila še pred nastopi."
+        },
+        {
+          "it": "Šverko ed Endrigo interpretarono separatamente lo stesso brano, Kud plovi ovaj brod. La musica era di Esad Arnautalić, le parole di Arsen Dedić, che firmò con lo pseudonimo Luka Juras. Qui si ascolta Šverko. Confrontarla con la voce di Endrigo in «1947» permette di riconoscere due interpreti e due occasioni diverse sulle due sponde dell’Adriatico.",
+          "en": "Šverko and Endrigo each performed their own version of Kud plovi ovaj brod. Esad Arnautalić wrote the music and Arsen Dedić supplied the words under the name Luka Juras. The recording here features Šverko. Listening alongside Endrigo’s “1947” brings together two voices and two distinct musical occasions on opposite shores of the Adriatic.",
+          "sl": "Šverko in Endrigo sta vsak zase zapela skladbo Kud plovi ovaj brod. Glasbo je napisal Esad Arnautalić, Arsen Dedić pa se je pod besedilo podpisal kot Luka Juras. Na tem posnetku poje Radojka Šverko. Ob Endrigovi pesmi »1947« tako slišimo dva izvajalca ob različnih priložnostih na nasprotnih bregovih Jadrana."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.worldradiohistory.com/Archive-All-Music/Billboard/70s/1970/Billboard%201970-07-04.pdf#page=68"
+        ],
+        [
+          "https://www.radojkasverko.com/diskografija.htm",
+          "https://www.istrapedia.hr/hr/natuknice/1561/endrigo-sergio",
+          "https://www.cycle.hr/jankincl/discography/radojkasverko-kudploviovajbrod.html",
+          "https://www.youtube.com/watch?v=n4DrT8A5bTk"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Mini-MIDEM Arranged For Split ’70",
+          "by": "Billboard · p. 68",
+          "date": "1970-07-04",
+          "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/70s/1970/Billboard%201970-07-04.pdf#page=68",
+          "detail": {
+            "it": "L’annuncio di luglio descrive programma e partecipanti attesi per agosto.",
+            "en": "The July announcement lists the programme and artists expected in August.",
+            "sl": "Julijska napoved navaja program in izvajalce, napovedane za avgust."
+          }
+        },
+        {
+          "title": "Diskografija · Split 70",
+          "by": "Radojka Šverko",
+          "date": "1970",
+          "url": "https://www.radojkasverko.com/diskografija.htm",
+          "detail": {
+            "it": "La discografia della cantante identifica il disco Jugoton del festival.",
+            "en": "The singer’s discography identifies the Jugoton festival record.",
+            "sl": "Diskografija pevke opredeljuje Jugotonovo festivalsko ploščo."
+          }
+        },
+        {
+          "title": "Endrigo, Sergio",
+          "by": "Istrapedia · Istarska županija",
+          "date": "",
+          "url": "https://www.istrapedia.hr/hr/natuknice/1561/endrigo-sergio",
+          "detail": {
+            "it": "La voce identifica i due interpreti e lo pseudonimo usato dal paroliere.",
+            "en": "The entry identifies the two performers and the lyricist’s pseudonym.",
+            "sl": "Geslo navaja oba izvajalca in psevdonim pisca besedila."
+          }
+        },
+        {
+          "title": "Radojka Šverko · Kud plovi ovaj brod",
+          "by": "Cycle Records · Scardona",
+          "date": "2020",
+          "url": "https://www.cycle.hr/jankincl/discography/radojkasverko-kudploviovajbrod.html",
+          "detail": {
+            "it": "La scheda della riedizione distingue le registrazioni del 1970, 1990 e 2018.",
+            "en": "The reissue distinguishes recordings made in 1970, 1990 and 2018.",
+            "sl": "Zapis o ponovni izdaji razločuje posnetke iz let 1970, 1990 in 2018."
+          }
+        },
+        {
+          "title": "Kud Plovi Ovaj Brod · Radojka Šverko",
+          "by": "Croatia Records · The Orchard Enterprises",
+          "date": "1970",
+          "url": "https://www.youtube.com/watch?v=n4DrT8A5bTk",
+          "detail": {
+            "it": "Registrazione distribuita dal titolare per il catalogo dei festival spalatini.",
+            "en": "The recording supplied for the catalogue of Split festivals.",
+            "sl": "Posnetek iz kataloga splitskih festivalov."
+          }
+        }
+      ],
+      "recording": {
+        "youtubeId": "n4DrT8A5bTk",
+        "title": {
+          "it": "Kud plovi ovaj brod · Radojka Šverko",
+          "en": "Kud plovi ovaj brod · Radojka Šverko",
+          "sl": "Kud plovi ovaj brod · Radojka Šverko"
+        },
+        "credit": {
+          "it": "Radojka Šverko · Croatia Records, ℗ 1970",
+          "en": "Radojka Šverko · Croatia Records, ℗ 1970",
+          "sl": "Radojka Šverko · Croatia Records, ℗ 1970"
+        }
+      }
+    }
+  ],
+  "people": [
+    {
+      "id": "sergio-endrigo",
+      "name": "Sergio Endrigo",
+      "placeId": "pola",
+      "otherPlaceIds": [
+        "grado",
+        "split"
+      ],
+      "era": "esodo",
+      "when": "1933–2005",
+      "publishedOn": "2026-12-02",
+      "place": {
+        "it": "Pola",
+        "en": "Pula / Pola",
+        "sl": "Pulj"
+      },
+      "title": {
+        "it": "Sergio Endrigo, un cantautore tra Pola e l’Italia",
+        "en": "Sergio Endrigo, a songwriter between Pula and Italy",
+        "sl": "Sergio Endrigo, kantavtor med Puljem in Italijo"
+      },
+      "intro": {
+        "it": "Nato a Pola nel 1933, Endrigo ricordò il trasferimento in Italia e gli anni di formazione in una pagina autobiografica. Nel 1969 intitolò «1947» un brano legato alla città in cui era nato.",
+        "en": "Born in Pula in 1933, Endrigo recalled moving to Italy and his formative years in an autobiographical account. In 1969 he gave the title “1947” to a song associated with his birthplace.",
+        "sl": "Endrigo, rojen v Pulju leta 1933, se je v avtobiografskem zapisu spominjal selitve v Italijo in let odraščanja. Leta 1969 je pesem, povezano z rojstnim mestom, naslovil »1947«."
+      },
+      "headings": [
+        {
+          "it": "Nato a Pola",
+          "en": "Born in Pula",
+          "sl": "Rojen v Pulju"
+        },
+        {
+          "it": "Gli anni della partenza e del collegio",
+          "en": "Departure and boarding-school years",
+          "sl": "Odhod in leta v internatu"
+        },
+        {
+          "it": "Una sosta nel 1963",
+          "en": "A stop in 1963",
+          "sl": "Postanek leta 1963"
+        },
+        {
+          "it": "Il disco e la memoria pubblica",
+          "en": "The record and public memory",
+          "sl": "Plošča in javni spomin"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "La biografia ufficiale indica Pola e il 15 giugno 1933 come luogo e data di nascita. Endrigo colloca nel 1947 il passaggio della città alla Jugoslavia; Circolo Istria situa nel febbraio di quell’anno la sua partenza con la madre, prima per Brindisi e poi per Venezia. Lucia Bellaspiga colloca nello stesso mese l’esilio di Claudio Bronzin.",
+          "en": "The official biography gives Pula and 15 June 1933 as Endrigo’s birthplace and birth date. He places the city’s transfer to Yugoslavia in 1947; Circolo Istria dates his departure with his mother, first for Brindisi and then Venice, to February of that year. Lucia Bellaspiga places Claudio Bronzin’s exile in the same month.",
+          "sl": "Uradna biografija navaja Pulj in 15. junij 1933 kot Endrigov kraj in datum rojstva. Prehod mesta pod Jugoslavijo postavlja v leto 1947; Circolo Istria njegov odhod z materjo, najprej v Brindisi in nato v Benetke, umešča v februar istega leta. Lucia Bellaspiga v isti mesec postavlja izgnanstvo Claudia Bronzina."
+        },
+        {
+          "it": "A quattordici anni, secondo il suo racconto, scambiò a Venezia una raccolta di francobolli per comprare una chitarra. Prima del collegio per profughi giuliani e dalmati a Brindisi visse presso uno zio materno a Grado. A 17 anni fu espulso dopo un tema d’italiano su un soggetto scelto da lui; nel 1950 interruppe gli studi ginnasiali e tornò a Venezia.",
+          "en": "In his own account, at fourteen he exchanged a stamp collection in Venice for money to buy a guitar. Before attending a boarding school for Giulian and Dalmatian refugees in Brindisi, he stayed with a maternal uncle in Grado. At seventeen he was expelled after writing an Italian composition on a subject of his own choosing; in 1950 he interrupted his gymnasium studies and returned to Venice.",
+          "sl": "Po lastnem pripovedovanju je pri štirinajstih v Benetkah zamenjal zbirko znamk za denar za kitaro. Pred internatom za istrske, reške in dalmatinske begunce v Brindisiju je živel pri stricu po materini strani v Gradežu. Pri sedemnajstih so ga izključili, ker je pri italijanskem spisu obravnaval temo po lastni izbiri; leta 1950 je prekinil gimnazijsko šolanje in se vrnil v Benetke."
+        },
+        {
+          "it": "Nel 1963, in vacanza con la moglie verso Lussinpiccolo, Endrigo si fermò a Pola. Nella sua autobiografia racconta di aver rivisto al cimitero le sculture e i bassorilievi marmorei realizzati dal padre Romeo.",
+          "en": "In 1963, while holidaying with his wife on the way to Mali Lošinj, Endrigo stopped in Pula. In his autobiography he recalls seeing the marble sculptures and reliefs made by his father Romeo again at the cemetery.",
+          "sl": "Leta 1963 se je Endrigo med počitnicami z ženo na poti proti Malemu Lošinju ustavil v Pulju. V avtobiografiji se spominja, da je na pokopališču znova videl marmorne skulpture in reliefe, ki jih je izdelal njegov oče Romeo."
+        },
+        {
+          "it": "Nel 1969 il catalogo ufficiale colloca «1947» sul lato B del singolo Cetra SP 1403, con «Sophia» sul lato A. Pola gli intitolò un parco nel 2008; nel 2012 fonti croate e slovene registrarono un omaggio musicale. Sono segni della ricezione pubblica del cantautore.",
+          "en": "In 1969 the official catalogue places “1947” on side B of the Cetra SP 1403 single, with “Sophia” on side A. Pula named a park after him in 2008; Croatian and Slovene sources recorded a musical tribute in 2012. These are traces of the songwriter’s public reception.",
+          "sl": "Leta 1969 uradni katalog uvršča »1947« na stran B singla Cetra SP 1403, »Sophia« pa na stran A. Pulj je leta 2008 po njem poimenoval park; hrvaški in slovenski viri so leta 2012 zabeležili glasbeni poklon. To so sledi javnega spomina na kantavtorja."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.sergioendrigo.it/biografia.htm",
+          "https://storage.circoloistria.com/eccellency/sergio-endrigo/",
+          "https://www.avvenire.it/attualita/vergarolla-80-anni-dopo-nel-ricordo-di-un-bambino-giocavamo-sulle-bombe-prima-dellinferno_112047"
+        ],
+        [
+          "https://www.sergioendrigo.it/biografia.htm",
+          "https://www.anvgd.it/sergio-endrigo-se-ne-andava-8-anni-fa-il-suo-ricordo-di-pola-06set13/"
+        ],
+        [
+          "https://www.sergioendrigo.it/biografia.htm"
+        ],
+        [
+          "https://www.sergioendrigo.it/Discografia%20-%20Ita%20-%20Anni%2060.htm",
+          "https://www.istrapedia.hr/hr/natuknice/1561/endrigo-sergio",
+          "https://primorske.si/kultura/kakor-ljubezen-ne-zna-umreti/",
+          "https://www.pula.hr/media/typo3/uploads/media/SluzbeneNovine10-08.pdf#page=20"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "Una scheda autobiografica di Sergio Endrigo",
+          "en": "Sergio Endrigo’s autobiographical account",
+          "sl": "Avtobiografski zapis Sergia Endriga"
+        },
+        "body": {
+          "it": "La pagina ufficiale raccoglie la sua memoria personale e immagini corredate di didascalie: è il punto di partenza per la voce autobiografica di questo profilo. Le affermazioni su luoghi e date restano attribuite a Endrigo quando non sono confermate da registri indipendenti.",
+          "en": "The official page gathers his personal recollections and captioned photographs; it is the starting point for the autobiographical voice in this profile. Claims about places and dates remain attributed to Endrigo where independent records do not confirm them.",
+          "sl": "Uradna stran združuje osebne spomine in fotografije z napisi; je izhodišče za avtobiografski glas v tem profilu. Trditve o krajih in datumih pripisujemo Endrigu, kadar jih ne potrjujejo neodvisne listine."
+        },
+        "sourceUrl": "https://www.sergioendrigo.it/biografia.htm"
+      },
+      "sources": [
+        {
+          "title": "Biografia · Sergio Endrigo",
+          "url": "https://www.sergioendrigo.it/biografia.htm",
+          "by": "Sergio Endrigo · sito ufficiale",
+          "date": "Memoria autobiografica pubblicata online",
+          "detail": {
+            "it": "Fonte personale su nascita, adolescenza, trasferimento, Grado e Brindisi; da leggere come ricordo autobiografico, non come registro contemporaneo.",
+            "en": "Personal account of birth, adolescence, relocation, Grado and Brindisi; read as memoir rather than as a contemporary register.",
+            "sl": "Osebni vir o rojstvu, mladosti, selitvi, Gradežu in Brindisiju; beremo ga kot spomin, ne kot sočasni register."
+          }
+        },
+        {
+          "title": "Discografia · Italia · Anni ’60",
+          "url": "https://www.sergioendrigo.it/Discografia%20-%20Ita%20-%20Anni%2060.htm",
+          "by": "Sergio Endrigo · sito ufficiale",
+          "date": "1969",
+          "detail": {
+            "it": "Scheda il singolo Cetra SP 1403 con «Sophia» sul lato A e «1947» sul lato B.",
+            "en": "Lists Cetra SP 1403 with “Sophia” on side A and “1947” on side B.",
+            "sl": "Navaja Cetra SP 1403 z »Sophia« na strani A in »1947« na strani B."
+          }
+        },
+        {
+          "title": "Endrigo, Sergio · Istrapedia",
+          "url": "https://www.istrapedia.hr/hr/natuknice/1561/endrigo-sergio",
+          "by": "Istrapedia · Istarska enciklopedija",
+          "date": "Voce enciclopedica online",
+          "detail": {
+            "it": "Fonte regionale croata per la ricezione pubblica a Pola e il tributo del 2012.",
+            "en": "Croatian regional source on public reception in Pula and the 2012 tribute.",
+            "sl": "Hrvaški regionalni vir o javnem spominu v Pulju in poklonu leta 2012."
+          }
+        },
+        {
+          "title": "Kakor ljubezen ne zna umreti",
+          "url": "https://primorske.si/kultura/kakor-ljubezen-ne-zna-umreti/",
+          "by": "Primorske novice",
+          "date": "2012",
+          "detail": {
+            "it": "Fonte culturale slovena sul progetto musicale dedicato a Endrigo.",
+            "en": "Slovene cultural source on the music project dedicated to Endrigo.",
+            "sl": "Slovenski kulturni vir o glasbenem projektu, posvečenem Endrigu."
+          }
+        },
+        {
+          "title": "Sergio Endrigo se ne andava 8 anni fa, il suo ricordo di Pola",
+          "url": "https://www.anvgd.it/sergio-endrigo-se-ne-andava-8-anni-fa-il-suo-ricordo-di-pola-06set13/",
+          "by": "ANVGD · ripubblicazione di un estratto autobiografico",
+          "date": "6 settembre 2013",
+          "detail": {
+            "it": "Ripubblica il racconto autobiografico su giovinezza, francobolli, Grado e Brindisi; non è una testimonianza indipendente.",
+            "en": "Republishes Endrigo’s autobiographical account of youth, stamps, Grado and Brindisi; it is not an independent testimony.",
+            "sl": "Ponatisne Endrigov avtobiografski zapis o mladosti, znamkah, Gradežu in Brindisiju; ne gre za neodvisno pričevanje."
+          }
+        },
+        {
+          "title": "Službene novine Grada Pule · 10/08",
+          "url": "https://www.pula.hr/media/typo3/uploads/media/SluzbeneNovine10-08.pdf#page=20",
+          "by": "Grad Pula · Službene novine",
+          "date": "10/08 · pagina stampata 460",
+          "detail": {
+            "it": "Testo pubblicato della deliberazione sul Park Sergia Endriga, PDF pagina digitale 20, stampata 460. La data di pubblicazione non è dedotta dal numero del fascicolo.",
+            "en": "Published text of the decision on Park Sergia Endriga, PDF digital page 20, printed page 460. The publication date is not inferred from the issue number.",
+            "sl": "Objavljeno besedilo sklepa o Parku Sergia Endriga, digitalna stran 20 oziroma tiskana stran 460. Datuma objave ne sklepamo iz številke glasila."
+          }
+        },
+        {
+          "title": "Sergio Endrigo · Circolo Istria",
+          "url": "https://storage.circoloistria.com/eccellency/sergio-endrigo/",
+          "by": "Circolo Istria",
+          "date": "Voce biografica online",
+          "detail": {
+            "it": "Fonte biografica istriana: indica la partenza da Pola con la madre nel febbraio 1947 e le tappe di Brindisi e Venezia.",
+            "en": "Istrian biographical source: dates his departure from Pula with his mother to February 1947 and names Brindisi and Venice as subsequent destinations.",
+            "sl": "Istrski biografski vir: odhod iz Pulja z materjo umešča v februar 1947 ter kot naslednji postaji navaja Brindisi in Benetke."
+          }
+        },
+        {
+          "title": "Vergarolla, 80 anni dopo: «Nel ricordo di un bambino giocavamo sulle bombe prima dell’inferno»",
+          "url": "https://www.avvenire.it/attualita/vergarolla-80-anni-dopo-nel-ricordo-di-un-bambino-giocavamo-sulle-bombe-prima-dellinferno_112047",
+          "by": "Lucia Bellaspiga · Avvenire",
+          "date": "18 agosto 2026",
+          "detail": {
+            "it": "Intervista a Claudio Bronzin, che ricorda Endrigo come compagno di banco; descrive il disegno firmato Sergio nell’album di famiglia e colloca entrambi gli esuli nel febbraio 1947.",
+            "en": "Interview with Claudio Bronzin: it recalls Endrigo as his deskmate, describes a drawing signed Sergio in the family album, and places both men in exile in February 1947.",
+            "sl": "Intervju s Claudiom Bronzinijem: Endriga predstavi kot sošolca iz iste klopi, opiše risbo s podpisom Sergio v družinskem albumu ter oba umešča v izgnanstvo februarja 1947."
+          }
+        },
+        {
+          "title": "Francesco, Sergio & Vito",
+          "by": "Bieco blu · Wikimedia Commons",
+          "date": "1999",
+          "url": "https://commons.wikimedia.org/wiki/File:Francesco,_Sergio_%26_Vito.JPG",
+          "detail": {
+            "it": "Sergio Endrigo, Francesco Di Giacomo e Vito Vita a Recanati, agosto 1999. Fotografia pubblicata da Bieco blu, che l’ha dedicata al pubblico dominio.",
+            "en": "Sergio Endrigo, Francesco Di Giacomo and Vito Vita in Recanati, August 1999. Bieco blu published the photograph and dedicated it to the public domain.",
+            "sl": "Sergio Endrigo, Francesco Di Giacomo in Vito Vita v Recanatiju avgusta 1999. Fotografijo je objavil uporabnik Bieco blu in jo predal v javno domeno."
+          }
+        }
+      ],
+      "useStudyImage": true
+    }
+  ],
+  "image": {
+    "src": "assets/endrigo-recanati-1999.jpg",
+    "width": 646,
+    "height": 431,
+    "preview": {
+      "src": "assets/endrigo-recanati-1999-preview.webp",
+      "width": 420,
+      "height": 280
+    },
+    "shareSrc": "assets/endrigo-recanati-1999.jpg",
+    "shareAlt": {
+      "it": "Tre musicisti posano insieme a Recanati, prima di una serata dedicata a Giacomo Leopardi.",
+      "en": "Three musicians pose together in Recanati before an evening performance dedicated to Giacomo Leopardi.",
+      "sl": "Trije glasbeniki v Recanatiju pred večerno prireditvijo, posvečeno Giacomu Leopardiju."
+    },
+    "alt": {
+      "it": "Tre musicisti posano insieme a Recanati, prima di una serata dedicata a Giacomo Leopardi.",
+      "en": "Three musicians pose together in Recanati before an evening performance dedicated to Giacomo Leopardi.",
+      "sl": "Trije glasbeniki v Recanatiju pred večerno prireditvijo, posvečeno Giacomu Leopardiju."
+    },
+    "title": {
+      "it": "Endrigo a Recanati, agosto 1999",
+      "en": "Endrigo in Recanati, August 1999",
+      "sl": "Endrigo v Recanatiju avgusta 1999"
+    },
+    "credit": {
+      "it": "Sergio Endrigo, Francesco Di Giacomo e Vito Vita a Recanati, agosto 1999. Fotografia pubblicata da Bieco blu, che l’ha dedicata al pubblico dominio.",
+      "en": "Sergio Endrigo, Francesco Di Giacomo and Vito Vita in Recanati, August 1999. Bieco blu published the photograph and dedicated it to the public domain.",
+      "sl": "Sergio Endrigo, Francesco Di Giacomo in Vito Vita v Recanatiju avgusta 1999. Fotografijo je objavil uporabnik Bieco blu in jo predal v javno domeno."
+    },
+    "creator": "Bieco blu",
+    "url": "https://commons.wikimedia.org/wiki/File:Francesco,_Sergio_%26_Vito.JPG",
+    "license": "PD-author",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Francesco,_Sergio_%26_Vito.JPG#Licensing"
+  },
+  "publishedOn": "2026-12-02"
+}

@@ -14,14 +14,16 @@ DATA = SITE / "edizioni/ricerche"
 BASE = "https://dkkn96.github.io/tracce-di-confine/"
 GROUPS = {
     "Famiglie e spostamenti": ("grado-profughi", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
-    "Lavoro e città": ("scienza-sul-confine", "atelier-wulz", "trieste-e-le-maree", "gorizia-in-volo", "pescatori-del-carso", "tabacco-adriatico", "saline-di-pirano", "corso-9", "savrinke", "servola", "ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
-    "Scuola e lingue": ("tomizza-e-materada", "carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
+    "Lavoro e città": ("buccari-nuvole-e-terremoti", "scienza-sul-confine", "atelier-wulz", "trieste-e-le-maree", "gorizia-in-volo", "pescatori-del-carso", "tabacco-adriatico", "saline-di-pirano", "corso-9", "savrinke", "servola", "ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
+    "Scuola e lingue": ("pola-in-un-disco", "tomizza-e-materada", "carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
     "Guerra e persecuzioni": ("rom-sinti-confine", "fiume-1813", "persecuzioni", "el-shatt"),
     "Leggere le fonti": ("censimento-1910", "confronti", "trattati", "archivi", "nomi", "lessico"),
 }
 ORDER = [slug for group in GROUPS.values() for slug in group]
 FEATURED = ("tabacco-adriatico", "saline-di-pirano", "censimento-1910", "grado-profughi")
 HOME = {
+    "buccari-nuvole-e-terremoti": ("1857–1992", "Buccari", "assets/buccari-nuvole-preview.webp"),
+    "pola-in-un-disco": ("1933–2012", "Pola", "assets/endrigo-recanati-1999-preview.webp"),
     "tomizza-e-materada": ("1935–1999", "Giurizzani", "assets/tomizza-portrait-1975.jpg"),
     "scienza-sul-confine": ("1916–2006", "Trieste", "assets/hack-zanotti-2006-480.webp"),
     "atelier-wulz": ("1866–1981", "Trieste", "assets/wulz-trieste-preview.jpg"),
@@ -70,6 +72,7 @@ PLACE_LABELS.update({"tomaj":"Tomadio / Tomaj", "grado":"Grado / Gradež",
                      "basovizza":"Basovizza / Bazovica",
                      "giurizzani":"Giurizzani / Juricani",
                      "materada":"Matterada / Materada"})
+PLACE_LABELS.update({"buccari":"Buccari / Bakar", "volosca":"Volosca / Volosko", "zagabria":"Zagabria / Zagreb"})
 LANGS = {"it":"Italiano","sl":"Slovenščina","hr":"Hrvatski","de":"Deutsch","en":"English","la":"Latina","fur":"Furlan","vec":"Vèneto","hu":"Magyar","ruo":"Vlaški / Žejanski","ar":"العربية"}
 PUBLISHERS = {"gazzettaufficiale.it":"Gazzetta Ufficiale", "treaties.un.org":"United Nations Treaty Collection", "digitallibrary.un.org":"United Nations Digital Library", "doi.org":"Benedetto Zaccaria · Cold War History"}
 DATES = {"gazzettaufficiale.it/eli/gu/1920":"1920", "gazzettaufficiale.it/eli/gu/1947":"1947", "080000028028c6f9":"1947", "080000028014704f":"1954", "record/593473":"1954", "08000002800cda20":"1975–1977", "10.1080/14682745":"2019–2020"}
@@ -160,7 +163,13 @@ def shell(data, content):
             sizes = (f' srcset="../../{rendition} {preview["width"]}w, ../../{src} {image["width"]}w"'
                      ' sizes="(max-width: 760px) 90vw, 42vw"')
         dimensions = f' width="{image["width"]}" height="{image["height"]}"' if image.get("width") and image.get("height") else ""
-        figure = f'<figure{frame}><a href="../../{src}"><img fetchpriority="high" src="../../{rendition}"{sizes}{dimensions} alt="{escape(line(image["alt"]),quote=True)}"></a><figcaption>{credit}</figcaption></figure>'
+        figure_url = "../../" + src
+        if chapter_id := image.get("readInChapter"):
+            chapter = next((c for c in data.get("chapters", []) if c["id"] == chapter_id), {})
+            if chapter.get("facsimile", {}).get("src") != image["src"]:
+                raise ValueError(f'Opening image missing from {slug}/{chapter_id}')
+            figure_url = "#documento-" + escape(chapter_id, quote=True)
+        figure = f'<figure{frame}><a href="{figure_url}"><img fetchpriority="high" src="../../{rendition}"{sizes}{dimensions} alt="{escape(line(image["alt"]),quote=True)}"></a><figcaption>{credit}</figcaption></figure>'
     if pair := data.get("openingPages"):
         chapters = {c["id"]: c for c in data["chapters"]}
         pages = []
@@ -176,14 +185,20 @@ def shell(data, content):
         image = data["openingPages"]
         photo = image["shareSrc"]
     sharing = ""
-    citation_tools = ('<script data-tools defer src="../../strumenti-lettura.js"></script>'
-                      if any("facsimile" in c for c in data.get("chapters", [])) else "")
-    if any("interview" in c for c in data.get("chapters", [])):
+    citation_tools = '<script data-tools defer src="../../strumenti-lettura.js"></script>'
+    if any("interview" in c or "recording" in c for c in data.get("chapters", [])):
         citation_tools += '<script data-tools defer src="../../lettori-dossier.js"></script>'
     if image and image.get("shareSrc"):
         sharing = ('<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200">'
                    '<meta property="og:image:height" content="630"><meta property="og:image:alt" content="'
                    + escape(line(image["shareAlt"]), quote=True) + '">')
+    citation = (f'<details class="reading-detail reading-citation" data-reading-citation data-citation-kind="study">'
+                f'<summary><span>Cita questo studio</span></summary><div>'
+                f'<p><cite data-citation-title>{escape(title)}</cite>. Tracce di confine.</p>'
+                f'<p class="citation-permalink"><span>Collegamento permanente: </span>'
+                f'<a data-citation-permalink translate="no" href="{escape(url,quote=True)}">{escape(url)}</a></p>'
+                f'<button class="cite-action" type="button" data-reading-cite hidden>Copia la citazione</button>'
+                f'<span class="citation-feedback" role="status" aria-live="polite"></span></div></details>')
     return f'''<!doctype html>
 <html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(title)} · Tracce di confine</title><link rel="home" href="{BASE}"><link rel="canonical" href="{url}">
@@ -193,6 +208,7 @@ def shell(data, content):
 <main class="wrap study-page{pack_class}" id="contenuto" tabindex="-1"><nav class="crumbs" aria-label="Posizione">{a("../index.html","Studi")}<span aria-hidden="true">/</span><span>{escape(title)}</span></nav>
 <header class="study-opening research-opening"><div><p class="micro overline">{escape(HOME[slug][0])}</p><h1>{escape(title)}</h1><p class="study-intro">{escape(intro)}</p>{print_button}</div>{figure}</header>
 {content}
+{citation}
 <footer class="study-footer">{a("../index.html#ricerche","Altri percorsi di ricerca")}{a("../../index.html#fonti","Fonti e bibliografia dell’atlante")}</footer></main>
 <footer class="page-foot"><div class="wrap foot-inner"><a class="foot-brand" href="../../index.html">Tracce di confine</a><span>Atlante storico e documentario</span></div></footer></body></html>
 '''
@@ -293,21 +309,28 @@ def chapters_page(data, names):
             paragraphs += (f'<figure class="study-source-table"><table><caption>{escape(line(table["caption"]))}</caption>'
                            f'<thead><tr>{headings}</tr></thead><tbody>{"".join(body)}</tbody></table>'
                            f'<figcaption>{escape(line(table["note"]))} {a(table["sourceUrl"],"Apri la fonte")}</figcaption></figure>')
-        if interview := c.get("interview"):
-            video_id = interview["youtubeId"]
+        media_readers = (
+            ("interview", "intervista-", "Guarda l’intervista qui", "Apri l’intervista su YouTube"),
+            ("recording", "registrazione-", "Ascolta la registrazione", "Apri la registrazione su YouTube"),
+        )
+        for field, prefix, play_label, external_label in media_readers:
+            media = c.get(field)
+            if not media:
+                continue
+            video_id = media["youtubeId"]
             if not re.fullmatch(r'[A-Za-z0-9_-]{11}', video_id):
-                raise ValueError(f'Invalid interview identifier in {data["id"]}/{c["id"]}')
+                raise ValueError(f'Invalid media identifier in {data["id"]}/{c["id"]}')
             watch_url = "https://www.youtube.com/watch?v=" + video_id
             if watch_url not in {source["url"] for source in c["sources"]}:
-                raise ValueError(f'Interview missing from chapter sources: {watch_url}')
-            panel = "intervista-" + escape(c["id"], quote=True)
-            title = escape(line(interview["title"]), quote=True)
+                raise ValueError(f'Recording missing from chapter sources: {watch_url}')
+            panel = prefix + escape(c["id"], quote=True)
+            title = escape(line(media["title"]), quote=True)
             paragraphs += (f'<div class="verg-external chapter-interview"><h3>{title}</h3>'
-                           f'<p>{escape(line(interview["credit"]))}</p><button class="button outline" type="button"'
+                           f'<p>{escape(line(media["credit"]))}</p><button class="button outline" type="button"'
                            f' hidden data-remote-reader="film" data-title="{title}"'
                            f' data-url="https://www.youtube-nocookie.com/embed/{video_id}?playsinline=1&amp;rel=0"'
-                           f' aria-controls="{panel}" aria-expanded="false">Guarda l’intervista qui</button> '
-                           + a(watch_url, "Apri l’intervista su YouTube")
+                           f' aria-controls="{panel}" aria-expanded="false">{play_label}</button> '
+                           + a(watch_url, external_label)
                            + f'<div id="{panel}" hidden></div></div>')
         if c.get("evidence"):
             pairs = []
@@ -505,7 +528,7 @@ def build():
             if rec.get("sourceUrl") and src_id(rec["sourceUrl"]) not in ids:
                 raise ValueError(f'Unlisted document in {p["id"]}')
             sections = [{"title":line(headings[i]) if i < len(headings) else line(p["title"]), "text":line(q),"refs":section_refs[i]} for i,q in enumerate(p["paragraphs"])]
-            people[p["id"]] = dict(name=p["name"],placeId=p["placeId"],otherPlaceIds=p.get("otherPlaceIds",[]),eraId=p["era"],years=p["when"],place=line(p.get("place")) or PLACE_LABELS.get(p["placeId"],p["placeId"]),headline=line(p["title"]),teaser=line(p["intro"]),sections=sections,publishedOn=p.get("publishedOn", "2026-12-01"),record={"title":line(rec.get("title")) or "Leggere la fonte","body":line(rec.get("body")) or line(p["sources"][0]["detail"]),"refs":[src_id(rec["sourceUrl"])] if rec.get("sourceUrl") and src_id(rec["sourceUrl"]) in sources else ids[:1]})
+            people[p["id"]] = dict(name=p["name"],placeId=p["placeId"],otherPlaceIds=p.get("otherPlaceIds",[]),eraId=p["era"],years=line(p.get("whenLabel") or p["when"]),place=line(p.get("place")) or PLACE_LABELS.get(p["placeId"],p["placeId"]),headline=line(p["title"]),teaser=line(p["intro"]),sections=sections,publishedOn=p.get("publishedOn", "2026-12-01"),record={"title":line(rec.get("title")) or "Leggere la fonte","body":line(rec.get("body")) or line(p["sources"][0]["detail"]),"refs":[src_id(rec["sourceUrl"])] if rec.get("sourceUrl") and src_id(rec["sourceUrl"]) in sources else ids[:1]})
             if story_period is not None:
                 people[p["id"]]["storyPeriod"] = story_period
             if art := p.get("editorialImage"):

@@ -21,7 +21,7 @@ for (const match of html.matchAll(/<script defer src="([^"?]+)(?:\?[^"]*)?"><\/s
   const code = await readFile(path.join(site, name), "utf8");
   vm.runInContext(code, dataContext, {filename: name});
 }
-const {people, plates, sources, eras, chronology, itineraryStories, atlasVideosByRoute, studyLinkFor, storyIllustration, relatedFilmList, evidenceQuotation} = vm.runInContext("({people, plates, sources, eras, chronology, itineraryStories, atlasVideosByRoute, studyLinkFor, storyIllustration, relatedFilmList, evidenceQuotation})", dataContext);
+const {people, plates, sources, eras, chronology, itineraryStories, atlasVideosByRoute, studyLinkFor, storyIllustration, relatedFilmList, evidenceQuotation, readingCitationMarkup} = vm.runInContext("({people, plates, sources, eras, chronology, itineraryStories, atlasVideosByRoute, studyLinkFor, storyIllustration, relatedFilmList, evidenceQuotation, readingCitationMarkup})", dataContext);
 const quoteEditions = JSON.parse(await readFile(path.join(site, "edizioni/citazioni.json"), "utf8"));
 const readingsByPerson = new Map(quoteEditions.map(entry => [entry.id, entry]));
 if (readingsByPerson.size !== quoteEditions.length) throw new Error("Duplicate quotation entry");
@@ -78,7 +78,7 @@ function stillImage(id) {
   return `<figure class="document-plate"><a href="${escapeHtml(object.src)}"><img src="${escapeHtml(object.src)}" width="${Number(object.width)}" height="${Number(object.height)}" alt="${escapeHtml(object.alt)}"></a><figcaption>${escapeHtml(object.caption)} <a href="${escapeHtml(object.url)}">${escapeHtml(object.credit)}</a>${license}</figcaption></figure>`;
 }
 
-function staticArticle(id, person) {
+function staticArticle(id, person, canonical) {
   const used = new Set(person.sections.flatMap(section => section.refs));
   for (const id of person.record.refs) used.add(id);
   if (person.playerSource) used.add(person.playerSource);
@@ -101,10 +101,11 @@ function staticArticle(id, person) {
   const itinerary = itineraryStories[id];
   const routeLink = itinerary ? `<section class="person-section"><h2>Un itinerario documentato</h2><a href="index.html#itinerari/${id}/${escapeHtml(itinerary.stops[0].id)}">Segui le tappe sulla carta</a></section>` : "";
   const quote = evidenceQuotation(record,escapeHtml);
+  const citation = readingCitationMarkup("story",person.name + " · " + person.headline,canonical,escapeHtml,"it");
   return `<article class="wrap inner-page person-reader"><header class="person-head"><p class="micro overline"><span>${escapeHtml(person.years)}</span> · <span>${escapeHtml(person.place)}</span></p><h1>${escapeHtml(person.name)}</h1><p class="person-headline">${escapeHtml(person.headline)}</p><p class="lead">${escapeHtml(person.teaser)}</p></header>
   <div class="person-essay">${stillImage(person.plateId)}${sections}<section class="story-evidence"><h2>${escapeHtml(record.title)}</h2>${quote}<p>${escapeHtml(record.body)}</p>${paragraphReferences(record.refs)}</section>${stillImage(person.secondPlate)}${folio}
   ${chapters ? `<section class="person-section"><h2>Passaggi da ascoltare</h2><ol>${chapters}</ol></section>` : ""}
-  ${routeLink}${videoLinks}${studyLinkFor(id)}<section class="person-section"><h2>Fonti della storia</h2><ul class="static-references">${sourceList([...used])}</ul></section></div></article>`;
+  ${routeLink}${videoLinks}${studyLinkFor(id)}<section class="person-section"><h2>Fonti della storia</h2><ul class="static-references">${sourceList([...used])}</ul></section>${citation}</div></article>`;
 }
 
 function documentFor(id, person) {
@@ -127,7 +128,7 @@ function documentFor(id, person) {
     .replace('  <meta name="viewport"',metadata+'\n  <meta name="viewport"')
     .replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="'+escapeHtml(person.teaser)+'">')
     .replace(/<title>[^<]*<\/title>/, '<title>'+escapeHtml(title)+'</title>')
-    .replace('<main id="contenuto" tabindex="-1"></main>', '<main id="contenuto" tabindex="-1">'+staticArticle(id,person)+'</main>')
+    .replace('<main id="contenuto" tabindex="-1"></main>', '<main id="contenuto" tabindex="-1">'+staticArticle(id,person,canonical)+'</main>')
     .replace(/  <noscript>[\s\S]*?<\/noscript>/, "");
 }
 
