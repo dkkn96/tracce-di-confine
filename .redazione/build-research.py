@@ -16,7 +16,7 @@ GROUPS = {
     "Famiglie e spostamenti": ("bambini-esuli-di-pola", "grado-profughi", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
     "Lavoro e città": ("buccari-nuvole-e-terremoti", "scienza-sul-confine", "atelier-wulz", "trieste-e-le-maree", "gorizia-in-volo", "pescatori-del-carso", "tabacco-adriatico", "saline-di-pirano", "corso-9", "savrinke", "servola", "ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
     "Scuola e lingue": ("pola-in-un-disco", "tomizza-e-materada", "carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
-    "Guerra e persecuzioni": ("rom-sinti-confine", "fiume-1813", "persecuzioni", "el-shatt"),
+    "Guerra e persecuzioni": ("ospedale-franja", "rom-sinti-confine", "fiume-1813", "persecuzioni", "el-shatt"),
     "Leggere le fonti": ("una-piazza-due-stati", "censimento-1910", "confronti", "trattati", "archivi", "nomi", "lessico"),
 }
 ORDER = [slug for group in GROUPS.values() for slug in group]
@@ -24,6 +24,7 @@ FEATURED = ("tabacco-adriatico", "saline-di-pirano", "censimento-1910", "grado-p
 HOME = {
     "bambini-esuli-di-pola": ("1945–1958", "Lasciare Pola da bambini", "assets/pola-porto-benedetti.jpg"),
     "una-piazza-due-stati": ("1906–2026", "Gorizia e Nova Gorica", "assets/gorizia-stazione.jpg"),
+    "ospedale-franja": ("1918–1969", "Circhina", "assets/franja-pasice-2007-480.webp"),
     "buccari-nuvole-e-terremoti": ("1857–1992", "Buccari", "assets/buccari-nuvole-preview.webp"),
     "pola-in-un-disco": ("1933–2012", "Pola", "assets/endrigo-recanati-1999-preview.webp"),
     "tomizza-e-materada": ("1935–1999", "Giurizzani", "assets/tomizza-portrait-1975.jpg"),
@@ -75,6 +76,7 @@ PLACE_LABELS.update({"tomaj":"Tomadio / Tomaj", "grado":"Grado / Gradež",
                      "giurizzani":"Giurizzani / Juricani",
                      "materada":"Matterada / Materada"})
 PLACE_LABELS.update({"buccari":"Buccari / Bakar", "volosca":"Volosca / Volosko", "zagabria":"Zagabria / Zagreb"})
+PLACE_LABELS["cerkno"] = "Circhina / Cerkno"
 LANGS = {"it":"Italiano","sl":"Slovenščina","hr":"Hrvatski","de":"Deutsch","en":"English","la":"Latina","fur":"Furlan","vec":"Vèneto","hu":"Magyar","ruo":"Vlaški / Žejanski","ar":"العربية"}
 PUBLISHERS = {"gazzettaufficiale.it":"Gazzetta Ufficiale", "treaties.un.org":"United Nations Treaty Collection", "digitallibrary.un.org":"United Nations Digital Library", "doi.org":"Benedetto Zaccaria · Cold War History"}
 DATES = {"gazzettaufficiale.it/eli/gu/1920":"1920", "gazzettaufficiale.it/eli/gu/1947":"1947", "080000028028c6f9":"1947", "080000028014704f":"1954", "record/593473":"1954", "08000002800cda20":"1975–1977", "10.1080/14682745":"2019–2020"}
@@ -418,8 +420,15 @@ def chapters_page(data, names):
                 if original_lang and original_lang not in LANGS:
                     raise ValueError(f'Unknown source language in {data["id"]}/{c["id"]}: {original_lang}')
                 attrs = f' lang="{original_lang}" translate="no"' if original_lang else ""
-                pairs.append(f'<div><dt>{escape(line(entry["label"]))}</dt><dd{attrs}>{escape(line(entry["value"]))}</dd></div>')
-            paragraphs = '<dl class="source-comparison">' + "".join(pairs) + '</dl>' + paragraphs
+                reading = ""
+                if translation := entry.get("translation"):
+                    if not original_lang:
+                        raise ValueError(f'Translated excerpt needs a source language in {data["id"]}/{c["id"]}')
+                    reading = (f'<dd class="excerpt-translation" data-quote-reading="{original_lang}">'
+                               f'{escape(line(translation))}</dd>')
+                pairs.append(f'<div><dt>{escape(line(entry["label"]))}</dt><dd{attrs}>{escape(line(entry["value"]))}</dd>{reading}</div>')
+            note = f'<p class="comparison-note">{escape(line(c["evidenceNote"]))}</p>' if c.get("evidenceNote") else ""
+            paragraphs = note + '<dl class="source-comparison">' + "".join(pairs) + '</dl>' + paragraphs
         pages = document_pages(c)
         if len(pages) > 1:
             page_links = "".join(a("#documento-"+doc_id, line(plate["pageLabel"])) for doc_id, plate in pages)

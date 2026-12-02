@@ -293,6 +293,10 @@ const researchConnections = {
       "title": "Una stazione aveva bisogno di una strada"
     },
     {
+      "href": "studi/una-piazza-due-stati/index.html#due-giornali-1906",
+      "title": "Due giornali sloveni davanti al nome della stazione"
+    },
+    {
       "href": "studi/una-piazza-due-stati/index.html#piazzale-1947",
       "title": "Il confine attraversa il piazzale"
     },
@@ -1317,6 +1321,42 @@ const researchConnections = {
       "title": "Una capra scomparsa e una cornamusa"
     }
   ],
+  "luoghi/cerkno": [
+    {
+      "href": "studi/ospedale-franja/index.html#i-primi-ricoveri",
+      "title": "Dall’occupazione italiana ai primi ricoveri"
+    },
+    {
+      "href": "studi/ospedale-franja/index.html#una-rete-di-cura",
+      "title": "Una rete di cura oltre le appartenenze"
+    },
+    {
+      "href": "studi/ospedale-franja/index.html#le-carte-della-cura",
+      "title": "Le carte del lavoro medico"
+    },
+    {
+      "href": "studi/ospedale-franja/index.html#dopo-la-partenza",
+      "title": "Dal memoriale a una cartolina per un ex paziente"
+    },
+    {
+      "href": "studi/nomi/index.html#cerkno",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/franja-bojc-bidovec": [
+    {
+      "href": "studi/ospedale-franja/index.html#i-primi-ricoveri",
+      "title": "Dall’occupazione italiana ai primi ricoveri"
+    },
+    {
+      "href": "studi/ospedale-franja/index.html#una-rete-di-cura",
+      "title": "Una rete di cura oltre le appartenenze"
+    },
+    {
+      "href": "studi/ospedale-franja/index.html#dopo-la-partenza",
+      "title": "Dal memoriale a una cartolina per un ex paziente"
+    }
+  ],
   "luoghi/gonars": [
     {
       "href": "studi/rom-sinti-confine/index.html#tossicia-e-gonars-1942",
@@ -1883,6 +1923,12 @@ const placeStudyGuides = {
       "href": "studi/voci-istriane/index.html#due-voci-per-un-racconto"
     }
   ],
+  "cerkno": [
+    {
+      "title": "L’ospedale partigiano Franja",
+      "href": "studi/ospedale-franja/index.html#i-primi-ricoveri"
+    }
+  ],
   "gonars": [
     {
       "title": "Rom e Sinti sul confine orientale: confino, internamento e deportazione",
@@ -2071,6 +2117,11 @@ const researchPlaceNames = {
     "Zagabria",
     "Zagreb",
     "Zagreb / Zagabria"
+  ],
+  "cerkno": [
+    "Circhina",
+    "Cerkno",
+    "Cerkno / Circhina"
   ]
 };
 const researchStoryPlaceNames = {
@@ -2080,6 +2131,7 @@ const researchStoryPlaceNames = {
   "battuglia": "Battuglia",
   "biglia": "Biglia",
   "circhina": "Circhina",
+  "cerkno": "Circhina",
   "comisa": "Comisa",
   "idria": "Idria",
   "lesina-hvar": "Lesina",
@@ -2552,7 +2604,7 @@ const researchDocuments = [
   },
   {
     "id": "soca-gorica-1889-10-04-no39",
-    "title": "Soča, 4 ottobre 1889, n. 39",
+    "title": "«Soča», 4 ottobre 1889, n. 39",
     "date": "1889-10-04",
     "plates": [
       "studio-carolina-luzzatto-stampa-una-pagina-due-citta"
@@ -2659,6 +2711,42 @@ const researchDocuments = [
     "rightsNote": "Frontespizio del 1905 in pubblico dominio. La pagina digitale è stata convertita in WebP, senza tagli."
   },
   {
+    "id": "franja-pasice-settembre-2007",
+    "title": "Le baracche di Pasice prima dell’alluvione",
+    "date": "2007-09-15",
+    "plates": [
+      "studio-ospedale-franja"
+    ],
+    "sourceId": "ricerca-50ebf5dacf5d72",
+    "topic": "Ritratti e luoghi",
+    "note": "Il museo ricostruisce le riparazioni dal 1949 in avanti. Questa veduta permette di datare ciò che compare nelle fotografie della gola.",
+    "related": [
+      {
+        "href": "studi/ospedale-franja/index.html",
+        "label": "L’ospedale partigiano Franja"
+      }
+    ],
+    "rightsNote": "L’autore ha rilasciato la fotografia nel pubblico dominio. L’atlante ne conserva l’inquadratura nelle pagine di lettura."
+  },
+  {
+    "id": "franja-bojc-bidovec-ritratto",
+    "title": "Ritratto di Franja Bojc Bidovec",
+    "date": "Data dello scatto sconosciuta",
+    "plates": [
+      "studio-ospedale-franja-una-rete-di-cura"
+    ],
+    "sourceId": "ricerca-b26392ddcef263",
+    "topic": "Ritratti e luoghi",
+    "note": "Culture.si identifica la donna ritratta come Franja Bojc Bidovec. La scheda non indica quando fu scattata la fotografia né chi la scattò.",
+    "related": [
+      {
+        "href": "studi/ospedale-franja/index.html#una-rete-di-cura",
+        "label": "Una rete di cura oltre le appartenenze"
+      }
+    ],
+    "rightsNote": "Fotografia riprodotta integralmente, con attribuzione a Culture.si, secondo la licenza pubblicata nella scheda del ritratto."
+  },
+  {
     "id": "gonars-sacrario-2009",
     "title": "Il cartello per il sacrario di Gonars, 2009",
     "date": "2009-09-09",
@@ -2711,6 +2799,24 @@ const researchDocuments = [
       }
     ],
     "rightsNote": "La Library of Congress indica nessuna restrizione nota e dichiara che i negativi FSA/OWI sono nel pubblico dominio e liberi da usare e riutilizzare. Credito: Library of Congress, Prints and Photographs Division, FSA/OWI. File scaricato senza modifiche."
+  },
+  {
+    "id": "grazer-tagblatt-ferrovia-1906",
+    "title": "La prima pagina del Grazer Tagblatt",
+    "date": "1906-07-19",
+    "plates": [
+      "studio-una-piazza-due-stati-grazer-1906-prima-pagina"
+    ],
+    "sourceId": "ricerca-f5c1597d5b15e3",
+    "topic": "Giornali e libri",
+    "note": "Il giornale di Graz annunciava il viaggio inaugurale nella sua edizione del mattino. La data di uscita e il tempo del verbo aiutano a situare la notizia.",
+    "related": [
+      {
+        "href": "studi/una-piazza-due-stati/index.html#documento-grazer-1906-prima-pagina",
+        "label": "Due giornali sloveni davanti al nome della stazione"
+      }
+    ],
+    "rightsNote": "L’API della Biblioteca Nazionale Austriaca indica per le immagini digitali il riuso non commerciale. Il percorso mostra la pagina intera ridotta e un ritaglio del primo paragrafo."
   },
   {
     "id": "censo-1910-istruzioni",
@@ -6750,6 +6856,142 @@ const researchDocuments = [
     "origin": "Il calendario della biblioteca registra la nascita a Susgnevizza e la morte a Pola.",
     "link": "Apri la fonte"
   },
+  "ricerca-1ee622376381e1": {
+    "title": "20. stoletje – Obdobje vojn in družbenih sprememb",
+    "url": "https://www.muzej-idrija-cerkno.si/zbirka/zgodovinska-zbirka/obdobje-nasilja-in-vojn-xx-stoletje/",
+    "by": "Mestni muzej Idrija",
+    "date": "",
+    "origin": "Inquadra nel contesto locale l’occupazione italiana, le politiche fasciste e l’occupazione tedesca dopo la capitolazione del 1943.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-bf9a9401b1d3f9": {
+    "title": "Trattato di Rapallo, artt. 2–4",
+    "url": "https://www.gazzettaufficiale.it/eli/gu/1920/12/21/300/sg/pdf#page=2",
+    "by": "Gazzetta Ufficiale",
+    "date": "1920",
+    "origin": "Testo della legge e del trattato nella Gazzetta Ufficiale del Regno d’Italia, n. 300 del 21 dicembre 1920.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6b28daeac0e68d": {
+    "title": "Franja – ospedale partigiano",
+    "url": "https://www.pb-franja.si/it/incontra-franja/franja-tra-gli-anni-1943-e-1945/",
+    "by": "Partizanska bolnica Franja · Mestni muzej Idrija",
+    "date": "",
+    "origin": "Descrive la nascita dell’ospedale, il primo ricovero del 23 dicembre 1943, il nome Franja e l’aiuto degli abitanti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f7eb30232d8b2a": {
+    "title": "Ospedale partigiano Franja",
+    "url": "https://www.muzej-idrija-cerkno.si/it/lokacija/ospedale-partigiano-franja/",
+    "by": "Mestni muzej Idrija",
+    "date": "",
+    "origin": "Descrive il lavoro medico, i gruppi di pazienti di diverse nazionalità e la presenza di soldati delle forze avversarie tra i feriti curati.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6559dd34580c96": {
+    "title": "Bojc Bidovec, Franja (1913–1985)",
+    "url": "https://www.slovenska-biografija.si/oseba/sbi1002570/",
+    "by": "Slovenska biografija · Novi Slovenski biografski leksikon",
+    "date": "",
+    "origin": "Documenta nascita, studi, sedi di lavoro, arresti, incarico a Franja e carriera medica nel dopoguerra.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-67ba314c8ff51b": {
+    "title": "They worked in Franja",
+    "url": "https://www.pb-franja.si/en/explore-franja/they-worked-in-franja/",
+    "by": "Partizanska bolnica Franja · Mestni muzej Idrija",
+    "date": "",
+    "origin": "Fonte museale per la data di arrivo di Franja, il matrimonio nell’ospedale e i racconti del personale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b26392ddcef263": {
+    "title": "Franja Partisan Hospital Dr Franja Bojc Bidovec Photo archive.jpg",
+    "url": "https://culture.gov.si/en/File:Franja_Partisan_Hospital_Dr_Franja_Bojc_Bidovec_Photo_archive.jpg",
+    "by": "Culture.si",
+    "date": "",
+    "origin": "Culture.si identifica la donna ritratta come Franja Bojc Bidovec. La scheda non indica quando fu scattata la fotografia né chi la scattò.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-d613f5e9ab13e1": {
+    "title": "Documents · Franja Partisan Hospital Collection",
+    "url": "https://www.pb-franja.si/en/collection/dokumenti/",
+    "by": "Partizanska bolnica Franja · Cerkno Museum",
+    "date": "",
+    "origin": "Il catalogo registra il verbale di matrimonio di Franja Bojc e Franc Bidovec del 20 febbraio 1945.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-5ef591da785e6f": {
+    "title": "Kirurški zahvati u partizanskoj bolnici Franja 1944–1945",
+    "url": "https://hrcak.srce.hr/file/397129#page=2",
+    "by": "Dubravko Habek · Acta Medica Croatica, 75 (3), 239–243",
+    "date": "2021",
+    "origin": "A p. 240 Habek distingue i ricoveri nel reparto centrale dalle operazioni registrate durante l’attività di Derganc. L’articolo in croato comprende un riassunto inglese a p. 243.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ac3c9fb4dc8af5": {
+    "title": "Franja – spomenik",
+    "url": "https://www.pb-franja.si/spoznajte-franjo/franja-spomenik/",
+    "by": "Partizanska bolnica Franja · Mestni muzej Idrija",
+    "date": "",
+    "origin": "La pagina originale slovena data al 7 luglio 1945 il primo libro dei visitatori e riferisce l’inaugurazione del 1946. La versione italiana del sito riporta giugno, mentre il testo inglese concorda con quello sloveno: qui si segue il 7 luglio.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-360668fa57d776": {
+    "title": "Franja – a monument",
+    "url": "https://www.pb-franja.si/en/explore-franja/franja-a-monument-of-immovable-heritage/",
+    "by": "Partizanska bolnica Franja · Mestni muzej Idrija",
+    "date": "",
+    "origin": "La versione inglese concorda con l’originale sloveno: il primo libro commemorativo per i visitatori risale al 7 luglio 1945; l’inaugurazione avvenne il 19 maggio 1946.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-78efdda0c57af5": {
+    "title": "Franja – monumento",
+    "url": "https://www.pb-franja.si/it/incontra-franja/franja-monumento-del-patrimonio-immobiliare/",
+    "by": "Partizanska bolnica Franja · Mestni muzej Idrija",
+    "date": "",
+    "origin": "La traduzione italiana della pagina riporta 7 giugno 1945, in contrasto con il testo originale sloveno e la versione inglese, che indicano 7 luglio.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7a1a92a6073b62": {
+    "title": "75 years since the unification of most of Primorska with Slovenia",
+    "url": "https://www.gov.si/en/news/2022-09-16-75-years-since-the-unification-of-most-of-primorska-with-slovenia/",
+    "by": "Government Communication Office · GOV.SI",
+    "date": "16 September 2022",
+    "origin": "Spiega che il Trattato di pace con l’Italia entrò in vigore il 15 settembre 1947 e trasferì alla Jugoslavia la sovranità su gran parte della Primorska.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6e8ad0c3cf059d": {
+    "title": "Photographs and postcards · Franja Partisan Hospital Collection",
+    "url": "https://www.pb-franja.si/en/collection/fotografije-in-razglednice/",
+    "by": "Partizanska bolnica Franja · Cerkno Museum",
+    "date": "",
+    "origin": "La scheda della cartolina inviata da Danilo Šuligoj a Harold Adams la data probabilmente tra il 1964 e il 1969 e riporta l’inventario 510:IDR;R-283.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e90daa4064d4c0": {
+    "title": "Partizanska bolnica Franja – Evropska antifašistična dediščina",
+    "url": "https://www.youtube.com/watch?v=4pWkjHoOLRw",
+    "by": "ZZB NOB Slovenije · Milojka Magajne",
+    "date": "2021-11-30",
+    "origin": "Il film intreccia un’intervista del museo, ritratti d’archivio e le iscrizioni commemorative. Le riprese a colori appartengono alla narrazione del 2021.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-0292f9774ef757": {
+    "title": "Partizanska bolnica Franja – Evropska antifašistična dediščina · Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Partizanska_bolnica_Franja_-_Evropska_antifa%C5%A1isti%C4%8Dna_dedi%C5%A1%C4%8Dina.webm",
+    "by": "ZZB NOB Slovenije · Wikimedia Commons",
+    "date": "2021",
+    "origin": "Copia integrale del film. La scheda riporta i formati disponibili e documenta la licenza CC BY 3.0 attribuita a ZZB NOB Slovenije.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-50ebf5dacf5d72": {
+    "title": "Franja-vhod-16-9-7.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Franja-vhod-16-9-7.jpg",
+    "by": "Sl-Ziga (Žiga)",
+    "date": "2007-09-15",
+    "origin": "Sl-Ziga fotografò le baracche il 15 settembre 2007. Tre giorni dopo un’alluvione investì la gola. La fotografia documenta l’aspetto dell’ospedale dopo decenni di manutenzioni.",
+    "link": "Apri la fonte"
+  },
   "ricerca-b9ac6fa3fe3cbb": {
     "title": "Per una storia della normativa antizigana nell’Italia fascista: i testi delle circolari",
     "url": "https://www.michelesarfatti.it/documenti-e-commenti/una-storia-della-normativa-antizigana-nellitalia-fascista-i-testi-delle-circolari",
@@ -7302,22 +7544,6 @@ const researchDocuments = [
     "origin": "A p. 39 la strategia descrive la riqualificazione del piazzale e cita il Tridente di Max Fabiani. La nota 22 indica via Caprin, via Foscolo e via Luzzatto/Paternonli; il cognome toponimico è normalizzato qui come Paternolli.",
     "link": "Apri la fonte"
   },
-  "ricerca-4e07d96066488d": {
-    "title": "Slovenci, pozor!",
-    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-LVZIPKN9/de61f598-53d0-46be-b59a-0688e42dae29/PDF#page=1",
-    "by": "Primorski list · Digitalna knjižnica Slovenije",
-    "date": "1906-07-12",
-    "origin": "Il numero 28 apre con la protesta per il nome della stazione e la proposta di astenersi dal ricevimento.",
-    "link": "Apri la fonte"
-  },
-  "ricerca-bad2ffc78b6322": {
-    "title": "Soča",
-    "url": "https://www.dlib.si/stream/URN%3ANBN%3ASI%3Adoc-J9E1Q6CM/771d013a-39b5-4be5-8222-f288d150a07b/PDF#page=1",
-    "by": "Soča · Digitalna knjižnica Slovenije",
-    "date": "1906-07-18",
-    "origin": "L’editoriale della vigilia invita a partecipare alla cerimonia e spiega quale messaggio gli abitanti dovrebbero dare agli ospiti.",
-    "link": "Apri la fonte"
-  },
   "ricerca-a840c82c0b8c19": {
     "title": "Eröffnung der Eisenbahnlinie Aßling–Görz–Triest",
     "url": "https://ino.unipu.hr/data/polaer/1906/273.pdf#page=1",
@@ -7348,6 +7574,30 @@ const researchDocuments = [
     "by": "Il Piccolo · Punti di vista",
     "date": "2020-12-20",
     "origin": "L’articolo ricostruisce la disputa sulle lingue dei cartelli. La sua data per l’inaugurazione va confrontata con i resoconti del luglio 1906.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4e07d96066488d": {
+    "title": "Slovenci, pozor!",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-LVZIPKN9/de61f598-53d0-46be-b59a-0688e42dae29/PDF#page=1",
+    "by": "Primorski list · Digitalna knjižnica Slovenije",
+    "date": "1906-07-12",
+    "origin": "Il numero 28 apre con la protesta per il nome della stazione e la proposta di astenersi dal ricevimento.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-bad2ffc78b6322": {
+    "title": "Soča",
+    "url": "https://www.dlib.si/stream/URN%3ANBN%3ASI%3Adoc-J9E1Q6CM/771d013a-39b5-4be5-8222-f288d150a07b/PDF#page=1",
+    "by": "Soča · Digitalna knjižnica Slovenije",
+    "date": "1906-07-18",
+    "origin": "L’editoriale della vigilia invita a partecipare alla cerimonia e spiega quale messaggio gli abitanti dovrebbero dare agli ospiti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f5c1597d5b15e3": {
+    "title": "Zur Eröffnung der Wocheiner Bahn.",
+    "url": "https://data.onb.ac.at/ANNO/gtb19060719?seite=1",
+    "by": "Grazer Tagblatt · ANNO, Österreichische Nationalbibliothek",
+    "date": "1906-07-19",
+    "origin": "Il giornale di Graz annunciava il viaggio inaugurale nella sua edizione del mattino. La data di uscita e il tempo del verbo aiutano a situare la notizia.",
     "link": "Apri la fonte"
   },
   "ricerca-1c41d2b96780b6": {
@@ -7612,14 +7862,6 @@ const researchDocuments = [
     "by": "Gazzetta Ufficiale della Repubblica Italiana",
     "date": "19.12.1947 · n. 291",
     "origin": "A p. 3717 si leggono il nome, la professione, il luogo e la data dell’intervento.",
-    "link": "Apri la fonte"
-  },
-  "ricerca-bf9a9401b1d3f9": {
-    "title": "Trattato di Rapallo, artt. 2–4",
-    "url": "https://www.gazzettaufficiale.it/eli/gu/1920/12/21/300/sg/pdf#page=2",
-    "by": "Gazzetta Ufficiale",
-    "date": "1920",
-    "origin": "Testo della legge e del trattato nella Gazzetta Ufficiale del Regno d’Italia, n. 300 del 21 dicembre 1920.",
     "link": "Apri la fonte"
   },
   "ricerca-707a6159e3bf1f": {
@@ -8420,6 +8662,46 @@ const researchDocuments = [
     "by": "Treccani · Dizionario di Storia",
     "date": "",
     "origin": "Zagabria è l’esonimo italiano; il punto UNGEGN rappresenta una coordinata cittadina, non il confine comunale. Il capitolo riguarda l’Osservatorio meteorologico sul Grič 3; il terremoto del 1909 analizzato da Mohorovičić ebbe epicentro nella valle della Kupa, a sud-est della città.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1c259b7776b0cc": {
+    "title": "Zgoščeni imenik zemljepisnih imen Slovenije",
+    "url": "https://www.gov.si/assets/organi-v-sestavi/GURS/Dokumenti/Delovna_telesa/KSZI/Publikacije/Zgosceni_imenik_DPK_1000.pdf#page=29",
+    "by": "Geodetska uprava Republike Slovenije (GURS)",
+    "date": "",
+    "origin": "Circhina è il centro del comune. La gola di Pasice si trova presso Novacchi di Sotto, un altro abitato dello stesso comune. Il nome italiano di quest’ultimo compare nel repertorio catastale dell’Archivio di Stato di Gorizia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-084d344cbd7a30": {
+    "title": "Cerkno – vojaštvo · Zbirka razglednic",
+    "url": "https://www.muzej-idrija-cerkno.si/zbirka/zbirka-razglednic/",
+    "by": "Mestni muzej Idrija",
+    "date": "",
+    "origin": "Circhina è il centro del comune. La gola di Pasice si trova presso Novacchi di Sotto, un altro abitato dello stesso comune. Il nome italiano di quest’ultimo compare nel repertorio catastale dell’Archivio di Stato di Gorizia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-bd284563738046": {
+    "title": "Partizanska bolnica Franja",
+    "url": "https://www.muzej-idrija-cerkno.si/lokacija/partizanska-bolnica-franja/",
+    "by": "Mestni muzej Idrija",
+    "date": "",
+    "origin": "Circhina è il centro del comune. La gola di Pasice si trova presso Novacchi di Sotto, un altro abitato dello stesso comune. Il nome italiano di quest’ultimo compare nel repertorio catastale dell’Archivio di Stato di Gorizia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-26d8ce6468f1c2": {
+    "title": "Predstavitev občine",
+    "url": "https://www.cerkno.si/predstavitev-obcine/",
+    "by": "Občina Cerkno",
+    "date": "",
+    "origin": "Circhina è il centro del comune. La gola di Pasice si trova presso Novacchi di Sotto, un altro abitato dello stesso comune. Il nome italiano di quest’ultimo compare nel repertorio catastale dell’Archivio di Stato di Gorizia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9b0e40013a2383": {
+    "title": "Catasto Giuseppino · Schede toponomastiche, nn. 116–117",
+    "url": "https://archiviodistatogorizia.cultura.gov.it/wp-content/uploads/2021/03/Catasto-Giuseppino-Schede-toponomastiche.pdf#page=56",
+    "by": "Archivio di Stato di Gorizia",
+    "date": "",
+    "origin": "La voce «Novach inferiore (Novacchi di sotto)» registra anche le forme storiche dell’abitato.",
     "link": "Apri la fonte"
   },
   "ricerca-7ecd9bd25cd91f": {
@@ -10515,7 +10797,7 @@ const researchDocuments = [
       },
       {
         "title": "Una direttrice in una città plurilingue",
-        "text": "Nel 1883 entrò nel Corriere di Gorizia come collaboratrice e poi ne assunse la direzione. La sua linea liberal-nazionale sosteneva l’irredentismo italiano; nella stessa città la Soča difendeva i diritti sloveni. Le polemiche non furono soltanto linguistiche: lo studio di Katjuša Arčon ricostruisce anche gli attacchi antisemiti rivolti al giornale e alla comunità ebraica. Carolina era ebrea e patriota italiana; la sua appartenenza non cancella le tensioni che le sue posizioni politiche produssero.",
+        "text": "Nel 1883 entrò nel Corriere di Gorizia come collaboratrice e poi ne assunse la direzione. La sua linea liberal-nazionale sosteneva l’irredentismo italiano; nella stessa città la «Soča» difendeva i diritti sloveni. Le polemiche non furono soltanto linguistiche: lo studio di Katjuša Arčon ricostruisce anche gli attacchi antisemiti rivolti al giornale e alla comunità ebraica. Carolina era ebrea e patriota italiana; la sua appartenenza non cancella le tensioni che le sue posizioni politiche produssero.",
         "refs": [
           "ricerca-53e0579b5904ba",
           "ricerca-90c88db9ce2069",
@@ -10533,7 +10815,7 @@ const researchDocuments = [
     "publishedOn": "2026-12-02",
     "record": {
       "title": "Chi ha scritto questa pagina?",
-      "body": "La Soča reca la data del 4 ottobre 1889, ma la sua nota editoriale riconduce l’articolo al 1884 e a un mittente rimasto anonimo. Nel Corriere del 1896, una lettera è firmata da Eugenio Rota, mentre la responsabilità editoriale è intestata a Giuseppe Candutti. Le fonti biografiche documentano la direzione di Carolina Luzzatto e alcuni testi riconosciuti: non trasformano ogni firma assente in una firma sua.",
+      "body": "La «Soča» reca la data del 4 ottobre 1889, ma la sua nota editoriale riconduce l’articolo al 1884 e a un mittente rimasto anonimo. Nel Corriere del 1896, una lettera è firmata da Eugenio Rota, mentre la responsabilità editoriale è intestata a Giuseppe Candutti. Le fonti biografiche documentano la direzione di Carolina Luzzatto e alcuni testi riconosciuti: non trasformano ogni firma assente in una firma sua.",
       "refs": [
         "ricerca-8a2d841dc40b3d"
       ]
@@ -10960,6 +11242,55 @@ const researchDocuments = [
         "ricerca-d769e1738982d5"
       ]
     }
+  },
+  "franja-bojc-bidovec": {
+    "name": "Franja Bojc Bidovec",
+    "placeId": "cerkno",
+    "otherPlaceIds": [],
+    "eraId": "occupazioni",
+    "years": "1913–1985",
+    "place": "Nemška vas, Ribnica, Lubiana e Circhina",
+    "headline": "Franja Bojc Bidovec, medica e responsabile dell’ospedale",
+    "teaser": "La dottoressa Franja Bojc Bidovec lavorò come medica e chirurga nell’ospedale partigiano che porta il suo nome. La sua biografia unisce formazione medica, pratica civile e responsabilità di cura in anni di occupazioni e guerra.",
+    "sections": [
+      {
+        "title": "Formazione e pratica medica",
+        "text": "Nata nel 1913 a Nemška vas, vicino a Ribnica, Franja Bojc studiò medicina a Lubiana e proseguì la formazione a Belgrado e Zagabria, dove si laureò nel 1939. Lavorò prima a Bohinjska Bistrica e poi aprì uno studio medico a Ribnica: la sua esperienza professionale iniziò nella cura ordinaria delle persone, prima di proseguire in condizioni di guerra.",
+        "refs": [
+          "ricerca-6559dd34580c96"
+        ]
+      },
+      {
+        "title": "Una dottoressa nella Slovenia occupata",
+        "text": "Dal 1941 al 1943 lavorò come medico a Ribnica e curò anche i feriti partigiani. Le autorità italiane la arrestarono tre volte nel 1942–43 e la rilasciarono per mancanza di prove. Il dato colloca la sua vicenda personale nel contesto della repressione fascista descritta dal Museo di Idria per questa parte del Litorale sloveno.",
+        "refs": [
+          "ricerca-6559dd34580c96",
+          "ricerca-1ee622376381e1"
+        ]
+      },
+      {
+        "title": "Dirigere e curare a Franja",
+        "text": "Iniziò a lavorare a Franja il 3 gennaio 1944. Le fonti la documentano come amministratrice, medica e chirurga dell’ospedale da gennaio 1944 a maggio 1945, senza precisare il giorno della nomina. Il 20 febbraio 1945 sposò il collega Franc Bidovec nell’ospedale; il museo conserva il verbale di matrimonio. Dopo la guerra diresse ospedali a Gorizia e Trieste e continuò la formazione in ginecologia.",
+        "refs": [
+          "ricerca-6559dd34580c96",
+          "ricerca-67ba314c8ff51b",
+          "ricerca-d613f5e9ab13e1"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "Come una dottoressa arrivò a Franja",
+      "body": "Franja Bojc Bidovec, nata nel 1913, si formò in medicina e lavorò prima a Bohinjska Bistrica e Ribnica. Dal gennaio 1944 al maggio 1945 fu amministratrice, medica e chirurga dell’ospedale partigiano nella gola Pasice; in seguito proseguì la carriera ospedaliera e la specializzazione in ginecologia.",
+      "refs": [
+        "ricerca-6559dd34580c96"
+      ]
+    },
+    "shareImage": {
+      "src": "assets/franja-bojc-bidovec.jpg",
+      "alt": "Franja Bojc Bidovec in uniforme. Ritratto da Culture.si, CC BY-ND 4.0."
+    },
+    "plateId": "studio-ospedale-franja-una-rete-di-cura"
   },
   "maria-braidich": {
     "name": "Maria Braidich",
@@ -11874,8 +12205,8 @@ const researchDocuments = [
     "width": 727,
     "height": 1162,
     "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3ADOC-ZXRVKKK7",
-    "title": "Soča, 4 ottobre 1889, n. 39",
-    "alt": "Facsimile in bianco e nero della prima pagina della Soča, n. 39; sotto la testata si legge La Gorizia italiana.",
+    "title": "«Soča», 4 ottobre 1889, n. 39",
+    "alt": "Facsimile in bianco e nero della prima pagina della «Soča», n. 39; sotto la testata si legge La Gorizia italiana.",
     "caption": "Prima delle quattro pagine del numero del 4 ottobre 1889, conservato dalla Biblioteca France Bevk di Nova Gorica e digitalizzato da dLib.si.",
     "credit": "Goriška knjižnica Franceta Bevka Nova Gorica · dLib.si",
     "sourceId": "ricerca-8a2d841dc40b3d",
@@ -11965,6 +12296,38 @@ const researchDocuments = [
       "url": "https://creativecommons.org/publicdomain/mark/1.0/"
     }
   },
+  "studio-ospedale-franja": {
+    "src": "assets/franja-pasice-2007.webp",
+    "width": 1280,
+    "height": 960,
+    "url": "https://commons.wikimedia.org/wiki/File:Franja-vhod-16-9-7.jpg",
+    "title": "Le baracche di Pasice prima dell’alluvione",
+    "alt": "Baracche in legno ai lati di uno spiazzo nella gola. Davanti alla panchina si vede un parapetto di legno.",
+    "caption": "Sl-Ziga fotografò le baracche il 15 settembre 2007. Tre giorni dopo un’alluvione investì la gola. La fotografia documenta l’aspetto dell’ospedale dopo decenni di manutenzioni.",
+    "credit": "Sl-Ziga (Žiga)",
+    "sourceId": "ricerca-50ebf5dacf5d72",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public Domain",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "studio-ospedale-franja-una-rete-di-cura": {
+    "src": "assets/franja-bojc-bidovec.jpg",
+    "width": 665,
+    "height": 886,
+    "url": "https://culture.gov.si/en/File:Franja_Partisan_Hospital_Dr_Franja_Bojc_Bidovec_Photo_archive.jpg",
+    "title": "Ritratto di Franja Bojc Bidovec",
+    "alt": "Ritratto in bianco e nero di Franja Bojc Bidovec con giacca d’uniforme e bustina, lo sguardo appena rivolto di lato.",
+    "caption": "Franja Bojc Bidovec. Fotografo e data dello scatto sconosciuti. Riproduzione integrale del ritratto conservato su Culture.si.",
+    "credit": "Culture.si",
+    "sourceId": "ricerca-b26392ddcef263",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY-ND 4.0",
+      "url": "https://creativecommons.org/licenses/by-nd/4.0/"
+    }
+  },
   "studio-rom-sinti-confine-segnaletica-gonars": {
     "src": "assets/gonars-sacrario-2009-1280.webp",
     "width": 1280,
@@ -12027,6 +12390,22 @@ const researchDocuments = [
     "license": {
       "label": "Public Domain · FSA/OWI",
       "url": "https://www.loc.gov/rr/print/res/071_fsab.html"
+    }
+  },
+  "studio-una-piazza-due-stati-grazer-1906-prima-pagina": {
+    "src": "assets/grazer-tagblatt-1906-07-19-pagina.webp",
+    "width": 1860,
+    "height": 2857,
+    "url": "https://data.onb.ac.at/ANNO/gtb19060719?seite=1",
+    "title": "La prima pagina del Grazer Tagblatt",
+    "alt": "Prima pagina a tre colonne. In alto, sotto la testata e la data, l’articolo sull’apertura della ferrovia.",
+    "caption": "Grazer Tagblatt, edizione del mattino, n. 196, 19 luglio 1906, p. 1. Sotto il nome del giornale si legge che era l’organo del Partito popolare tedesco per i paesi alpini. Digitalizzazione ANNO, Biblioteca Nazionale Austriaca.",
+    "credit": "ANNO · Österreichische Nationalbibliothek",
+    "sourceId": "ricerca-f5c1597d5b15e3",
+    "nativeZoom": true,
+    "license": {
+      "label": "No Copyright – Non-Commercial Use Only",
+      "url": "https://rightsstatements.org/vocab/NoC-NC/1.0/"
     }
   },
   "studio-censimento-1910-istruzioni": {
@@ -12516,6 +12895,26 @@ const researchDocuments = [
         "Andrija Mohorovičić"
       ]
     ]
+  },
+  "cerkno": {
+    "region": "Slovenia occidentale",
+    "years": "1943–1945 · L’ospedale partigiano Franja",
+    "intro": "Il punto indica il paese di Circhina. Nella gola di Pasice, presso Novacchi di Sotto, la prima baracca dell’ospedale accolse un ferito il 23 dicembre 1943.",
+    "text": "Da Circhina si può seguire la storia di Franja Bojc Bidovec e delle persone che lavorarono o furono curate nell’ospedale. Il repertorio geografico sloveno situa il centro del paese a 46°07′ N, 13°59′ E.",
+    "name": "Circhina / Cerkno",
+    "refs": [
+      "ricerca-1c259b7776b0cc",
+      "ricerca-084d344cbd7a30",
+      "ricerca-bd284563738046",
+      "ricerca-26d8ce6468f1c2",
+      "ricerca-9b0e40013a2383"
+    ],
+    "links": [
+      [
+        "vite/franja-bojc-bidovec",
+        "Franja Bojc Bidovec"
+      ]
+    ]
   }
 })) {
     place.refs = place.refs.map(ref=>aliases.get(ref) || ref);
@@ -12669,7 +13068,7 @@ const researchDocuments = [
     "sortDate": "1889-10-04",
     "row": [
       "4 ottobre 1889",
-      "La Soča discute l’identità di Gorizia",
+      "La «Soča» discute l’identità di Gorizia",
       "Il titolo è italiano, il testo sloveno. Una nota dice che il giornale aveva ricevuto l’articolo già nel 1884. Il corrispondente si firma con uno pseudonimo.",
       "impero",
       "ricerca-8a2d841dc40b3d",
@@ -12831,6 +13230,23 @@ const researchDocuments = [
         "title": "Trieste: il censimento come strumento amministrativo"
       },
       "persecuzioni-censimento-trieste"
+    ]
+  },
+  {
+    "before": "pupoviolence",
+    "beforeWhen": "Maggio–giugno 1945",
+    "sortDate": "1943-12-23",
+    "row": [
+      "23 dicembre 1943",
+      "Il primo ricovero nella gola di Pasice",
+      "La prima baracca dell’ospedale partigiano poi chiamato Franja accoglie il suo primo paziente a Novacchi di Sotto, vicino a Circhina.",
+      "occupazioni",
+      "ricerca-6b28daeac0e68d",
+      {
+        "href": "studi/ospedale-franja/index.html#i-primi-ricoveri",
+        "title": "Dall’occupazione italiana ai primi ricoveri"
+      },
+      "ospedale-franja-i-primi-ricoveri"
     ]
   },
   {

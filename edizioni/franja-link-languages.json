@@ -1,0 +1,32 @@
+[
+  {
+    "topic": "documents",
+    "it": "https://www.pb-franja.si/it/collezione/dokumenti/",
+    "en": "https://www.pb-franja.si/en/collection/dokumenti/",
+    "sl": "https://www.pb-franja.si/zbirka/dokumenti/"
+  },
+  {
+    "topic": "photographs-and-postcards",
+    "it": "https://www.pb-franja.si/it/collezione/fotografije-in-razglednice/",
+    "en": "https://www.pb-franja.si/en/collection/fotografije-in-razglednice/",
+    "sl": "https://www.pb-franja.si/zbirka/fotografije-in-razglednice/"
+  },
+  {
+    "topic": "hospital-history",
+    "it": "https://www.pb-franja.si/it/incontra-franja/franja-tra-gli-anni-1943-e-1945/",
+    "en": "https://www.pb-franja.si/en/explore-franja/franja-partisan-hospital-1943-1945/",
+    "sl": "https://www.pb-franja.si/spoznajte-franjo/franja-partizanska-bolnica/"
+  },
+  {
+    "topic": "personnel",
+    "it": "https://www.pb-franja.si/it/incontra-franja/lavoravano-a-franja/",
+    "en": "https://www.pb-franja.si/en/explore-franja/they-worked-in-franja/",
+    "sl": "https://www.pb-franja.si/spoznajte-franjo/delali-so-v-franji/"
+  },
+  {
+    "topic": "monument",
+    "it": "https://www.pb-franja.si/it/incontra-franja/franja-monumento-del-patrimonio-immobiliare/",
+    "en": "https://www.pb-franja.si/en/explore-franja/franja-a-monument-of-immovable-heritage/",
+    "sl": "https://www.pb-franja.si/spoznajte-franjo/franja-spomenik/"
+  }
+]

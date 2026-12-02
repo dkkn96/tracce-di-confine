@@ -116,6 +116,8 @@
 }
 .source-comparison dt{color:var(--mute);font-size:.87rem;line-height:1.4}
 .source-comparison dd{margin:.35rem 0 0;color:var(--ink);font:500 1.22rem/1.35 var(--serif,Georgia,serif)}
+.source-comparison .excerpt-translation{margin-top:.65rem;padding-left:.7rem;border-left:2px solid var(--line);font:400 1rem/1.5 var(--sans)}
+@media(max-width:600px){.source-comparison:has(.excerpt-translation){grid-template-columns:1fr}}
 @media(min-width:781px){.study-page .research-shelf .research-cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .research-sources{padding-inline-start:1.25rem}.research-sources p{margin:.35rem 0 .8rem!important}.research-sources li{overflow-wrap:anywhere}
 .name-filter{margin-block:2rem 1rem;max-width:40rem}.name-filter label{display:block;font-weight:650;margin-bottom:.5rem}.name-filter input{display:block;width:100%;min-height:46px;border:1px solid var(--mute);border-radius:0;background:#fffdf6;color:var(--ink);font:inherit;padding:.6rem .8rem}.name-filter [role=status]{min-height:1.6rem;margin:.5rem 0;color:var(--mute)}

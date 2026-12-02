@@ -62,6 +62,35 @@ def read_json(path):
     return json.loads(path.read_text(encoding='utf-8'))
 
 
+@lru_cache(maxsize=3)
+def franja_link_targets(lang):
+    """Map only verified Franja Museum page URLs to their published edition."""
+    targets = {}
+    for family in franja_link_families():
+        target = family.get(lang)
+        if not target:
+            continue
+        for source_lang in LANGS:
+            source = family.get(source_lang)
+            if source and source != target:
+                targets[source] = target
+    return targets
+
+
+@lru_cache(maxsize=1)
+def franja_link_families():
+    return read_json(SITE / 'edizioni/franja-link-languages.json')
+
+
+def franja_link_script():
+    data=json.dumps(franja_link_families(),ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
+    return 'window.ATLAS_EXTERNAL_LINK_FAMILIES='+data+';\n'
+
+
+def write_franja_link_script():
+    (SITE/'edizioni/franja-link-languages.js').write_text(franja_link_script(),encoding='utf-8')
+
+
 def script_sources(source):
     result=[]
     for match in SCRIPT_TAG.finditer(source):
@@ -281,6 +310,8 @@ def prepare(source,lang,page,base):
     head += f'<link rel="alternate" hreflang="x-default" href="{canonical("it",page)}">\n'
     if 'rel="canonical"' not in source: head+=f'<link rel="canonical" href="{canonical("it",page)}">\n'
     if 'property="og:url"' not in source: head+=f'<meta property="og:url" content="{canonical("it",page)}">\n'
+    name='edizioni/franja-link-languages.js'
+    head+=f'<script data-editions defer src="{relative(name,locbase)}?v={version(name)}"></script>\n'
     if lang!='it':
         name=f'edizioni/lessico-{ "home" if page=="index.html" else "ui"}-{lang}.js'
         if not (SITE / 'avvio-app.js').is_file() or not (SITE / name).is_file():
@@ -397,6 +428,7 @@ def localized(source,lang,page,base,table):
                 source_image=node.get('content')[len(PUBLIC):]
                 if source_image in posters: node.set('content',PUBLIC+posters[source_image])
             elif field in {'description','og:description','og:title','og:image:alt','twitter:title','twitter:description','twitter:image:alt'}: node.set('content',render(node.get('content','')))
+        if tag=='a' and (target:=franja_link_targets(lang).get(node.get('href'))): node.set('href',target)
         if lang=='it' or 'data-editions' in node.attrib or 'data-edition-file' in node.attrib or 'data-page' in node.attrib or tag=='base': return
         def asset(url):
             parts=urlsplit(url)
@@ -463,6 +495,7 @@ def optimize_app_scripts(source,lang,page,base):
 
 
 def build(incoming):
+    write_franja_link_script()
     home_data=build_home_data()
     data_raw=json.dumps(home_data,ensure_ascii=False,separators=(',',':'))
     (SITE/'avvio-dati-home.js').write_text('window.ATLAS_HOME_DATA = '+data_raw+';\n',encoding='utf-8')

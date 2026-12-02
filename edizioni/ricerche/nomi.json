@@ -2119,6 +2119,85 @@
           "by": "Treccani · Dizionario di Storia"
         }
       ]
+    },
+    {
+      "id": "cerkno",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Circhina"
+        },
+        {
+          "lang": "sl",
+          "name": "Cerkno"
+        },
+        {
+          "lang": "en",
+          "name": "Cerkno / Circhina"
+        }
+      ],
+      "note": {
+        "it": "Circhina è il centro del comune. La gola di Pasice si trova presso Novacchi di Sotto, un altro abitato dello stesso comune. Il nome italiano di quest’ultimo compare nel repertorio catastale dell’Archivio di Stato di Gorizia.",
+        "en": "Cerkno / Circhina is the municipal centre. The Pasice gorge lies by Dolenji Novaki / Novacchi di Sotto, another settlement in the same municipality. The Gorizia State Archive’s cadastral gazetteer records the latter’s Italian name.",
+        "sl": "Cerkno je občinsko središče. Soteska Pasice leži pri Dolenjih Novakih, drugem naselju v isti občini. Italijansko ime Dolenjih Novakov je navedeno v katastrskem imeniku goriškega državnega arhiva."
+      },
+      "mapEntry": {
+        "region": {
+          "it": "Slovenia occidentale",
+          "en": "Western Slovenia",
+          "sl": "Zahodna Slovenija"
+        },
+        "years": {
+          "it": "1943–1945 · L’ospedale partigiano Franja",
+          "en": "1943–1945 · Franja Partisan Hospital",
+          "sl": "1943–1945 · Partizanska bolnica Franja"
+        },
+        "intro": {
+          "it": "Il punto indica il paese di Circhina. Nella gola di Pasice, presso Novacchi di Sotto, la prima baracca dell’ospedale accolse un ferito il 23 dicembre 1943.",
+          "en": "The point marks the town of Cerkno / Circhina. In the Pasice gorge, near Dolenji Novaki / Novacchi di Sotto, the hospital’s first cabin admitted a wounded patient on 23 December 1943.",
+          "sl": "Točka na zemljevidu označuje naselje Cerkno. V soteski Pasice pri Dolenjih Novakih je prva bolniška baraka 23. decembra 1943 sprejela prvega ranjenca."
+        },
+        "text": {
+          "it": "Da Circhina si può seguire la storia di Franja Bojc Bidovec e delle persone che lavorarono o furono curate nell’ospedale. Il repertorio geografico sloveno situa il centro del paese a 46°07′ N, 13°59′ E.",
+          "en": "From Cerkno / Circhina you can follow Franja Bojc Bidovec and the people who worked at the hospital or came there for treatment. Slovenia’s gazetteer places the town centre at 46°07′ N, 13°59′ E.",
+          "sl": "Iz Cerknega lahko sledite zgodbi Franje Bojc Bidovec in ljudi, ki so v bolnišnici delali ali se tam zdravili. Slovenski zemljepisni imenik postavlja središče kraja na 46°07′ severne širine in 13°59′ vzhodne dolžine."
+        },
+        "people": [
+          "franja-bojc-bidovec"
+        ]
+      },
+      "sources": [
+        {
+          "title": "Zgoščeni imenik zemljepisnih imen Slovenije",
+          "url": "https://www.gov.si/assets/organi-v-sestavi/GURS/Dokumenti/Delovna_telesa/KSZI/Publikacije/Zgosceni_imenik_DPK_1000.pdf#page=29",
+          "by": "Geodetska uprava Republike Slovenije (GURS)"
+        },
+        {
+          "title": "Cerkno – vojaštvo · Zbirka razglednic",
+          "url": "https://www.muzej-idrija-cerkno.si/zbirka/zbirka-razglednic/",
+          "by": "Mestni muzej Idrija"
+        },
+        {
+          "title": "Partizanska bolnica Franja",
+          "url": "https://www.muzej-idrija-cerkno.si/lokacija/partizanska-bolnica-franja/",
+          "by": "Mestni muzej Idrija"
+        },
+        {
+          "title": "Predstavitev občine",
+          "url": "https://www.cerkno.si/predstavitev-obcine/",
+          "by": "Občina Cerkno"
+        },
+        {
+          "title": "Catasto Giuseppino · Schede toponomastiche, nn. 116–117",
+          "url": "https://archiviodistatogorizia.cultura.gov.it/wp-content/uploads/2021/03/Catasto-Giuseppino-Schede-toponomastiche.pdf#page=56",
+          "by": "Archivio di Stato di Gorizia",
+          "detail": {
+            "it": "La voce «Novach inferiore (Novacchi di sotto)» registra anche le forme storiche dell’abitato.",
+            "en": "The entry for “Novach inferiore (Novacchi di sotto)” also lists earlier forms of the settlement’s name.",
+            "sl": "Geslo »Novach inferiore (Novacchi di sotto)« navaja tudi zgodovinske oblike krajevnega imena."
+          }
+        }
+      ]
     }
   ],
   "storyPlaces": [
@@ -2215,6 +2294,26 @@
       ],
       "nameSource": {
         "title": "Mestni muzej Idrija · Zbirka razglednic",
+        "url": "https://www.muzej-idrija-cerkno.si/zbirka/zbirka-razglednic/"
+      }
+    },
+    {
+      "place": "Circhina",
+      "id": "cerkno",
+      "note": {
+        "it": "Il dossier segue l’ospedale partigiano che porta il nome di Franja Bojc Bidovec. La mappa segna il centro di Cerkno; l’ospedale era nella gola di Pasice, presso Dolenji Novaki.",
+        "en": "The dossier follows the Partisan hospital named for Franja Bojc Bidovec. The map marks Cerkno’s centre; the hospital stood in the Pasice gorge at Dolenji Novaki.",
+        "sl": "Dossier obravnava partizansko bolnico, poimenovano po Franji Bojc Bidovec. Zemljevid označuje središče Cerkna; bolnica je stala v soteski Pasice pri Dolenjih Novakih."
+      },
+      "people": [
+        "franja-bojc-bidovec"
+      ],
+      "study": [
+        "ospedale-franja",
+        "i-primi-ricoveri"
+      ],
+      "nameSource": {
+        "title": "Cerkno – vojaštvo · Zbirka razglednic",
         "url": "https://www.muzej-idrija-cerkno.si/zbirka/zbirka-razglednic/"
       }
     },

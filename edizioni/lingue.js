@@ -4,6 +4,15 @@
 (() => {
   const lang = document.documentElement.lang;
   let words = window.ATLAS_TRANSLATIONS || {};
+  const externalLinkTargets = Object.create(null);
+  for (const family of window.ATLAS_EXTERNAL_LINK_FAMILIES || []) {
+    const target = family[lang];
+    if (!target) continue;
+    for (const sourceLang of ["it","en","sl"]) {
+      const source = family[sourceLang];
+      if (source && source !== target) externalLinkTargets[source] = target;
+    }
+  }
   const localised = lang === "en" || lang === "sl";
   const norm = value => String(value).trim().replace(/\s+/gu, " ");
   const plural = new Intl.PluralRules(lang);
@@ -92,6 +101,12 @@
   let textSeen = new WeakMap();
   const translatedAttrs = ["alt","aria-label","aria-description","placeholder","title","data-title","data-credit","data-source-date"];
   let attrSeen = new WeakMap();
+  function localizeExternalLink(node) {
+    if (node.tagName !== "A") return;
+    const href = node.getAttribute("href");
+    const target = href && externalLinkTargets[href];
+    if (target && target !== href) node.setAttribute("href",target);
+  }
   function translateNode(node) {
     if (node.nodeType === Node.TEXT_NODE) {
       if (!node.parentElement || node.parentElement.closest(protectedTag) || textSeen.get(node) === node.data) return;
@@ -100,7 +115,9 @@
       textSeen.set(node,value);
       return;
     }
-    if (!(node instanceof Element) || node.closest(protectedTag)) return;
+    if (!(node instanceof Element)) return;
+    localizeExternalLink(node);
+    if (node.closest(protectedTag)) return;
     const previous = attrSeen.get(node) || {};
     for (const attr of translatedAttrs) {
       const original = node.getAttribute(attr);
@@ -289,6 +306,6 @@
         else translateNode(record.target);
       }
     });
-    observer.observe(document.body,{subtree:true,childList:true,attributes:true,characterData:true,attributeFilter:translatedAttrs});
+    observer.observe(document.body,{subtree:true,childList:true,attributes:true,characterData:true,attributeFilter:[...translatedAttrs,"href"]});
   }
 })();

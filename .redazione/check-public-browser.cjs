@@ -44,12 +44,31 @@ const READING_TITLES = {
   en: /two childhoods/i,
   sl: /dve otroštvi/i
 };
+const FOCUSED_ROUTES = {
+  it: {
+    newspapers: '/studi/una-piazza-due-stati/index.html',
+    franjaPerson: '/persone/franja-bojc-bidovec/index.html',
+    franjaDossier: '/studi/ospedale-franja/index.html'
+  },
+  en: {
+    newspapers: '/en/studi/una-piazza-due-stati/index.html',
+    franjaPerson: '/en/persone/franja-bojc-bidovec/index.html',
+    franjaDossier: '/en/studi/ospedale-franja/index.html'
+  },
+  sl: {
+    newspapers: '/sl/studi/una-piazza-due-stati/index.html',
+    franjaPerson: '/sl/persone/franja-bojc-bidovec/index.html',
+    franjaDossier: '/sl/studi/ospedale-franja/index.html'
+  }
+};
+const FOCUSED_WIDTHS = [375, 1440];
 const POLA_MAP_COPY = {
   it: ['Le storie di Pola', 'Silvio Zulle portò con sé i libri di scuola.'],
   en: ['Stories from Pula', 'Silvio Zulle took his schoolbooks with him.'],
   sl: ['Zgodbe iz Pulja', 'Silvio Zulle je s seboj vzel šolske knjige.']
 };
 const VIDEO_ID = 'hWRjMVX1Mo0';
+const FRANJA_VIDEO_ID = '4pWkjHoOLRw';
 const STUB_HTML = '<!doctype html><html lang="en"><meta charset="utf-8"><title>Local player stub</title><body>Remote player request intercepted by the local QA check.</body></html>';
 const results = [];
 const diagnostics = { pageErrors: [], localFailures: [], badLocalResponses: [] };
@@ -176,6 +195,23 @@ async function assertRoute(page, expected, label) {
   assert.equal(routeKey(actual.pathname), routeKey(expected), `${label}: unexpected route ${actual.pathname}`);
   assert.equal(actual.hash, '', `${label}: route unexpectedly depends on fragment ${actual.hash}`);
   return actual.pathname;
+}
+
+async function assertFragmentRoute(page, expected, hash, label) {
+  await page.waitForURL(url => routeKey(url.pathname) === routeKey(expected) && url.hash === hash, { timeout: 15000 });
+  const actual = new URL(page.url());
+  assert.equal(routeKey(actual.pathname), routeKey(expected), `${label}: unexpected route ${actual.pathname}`);
+  assert.equal(actual.hash, hash, `${label}: expected fragment ${hash}, received ${actual.hash}`);
+  return `${actual.pathname}${actual.hash}`;
+}
+
+async function assertNoHorizontalOverflow(page, label, width) {
+  const layout = await page.evaluate(() => ({
+    client: document.documentElement.clientWidth,
+    scroll: Math.max(document.documentElement.scrollWidth, document.body.scrollWidth)
+  }));
+  assert.ok(layout.scroll <= layout.client + 1, `${label} ${width}px overflows: ${layout.scroll}/${layout.client}`);
+  return `${width}px ${layout.scroll}/${layout.client}`;
 }
 
 async function mainReady(page, isHome = false) {
@@ -383,6 +419,159 @@ async function checkPlayer(browser, lang) {
   }
 }
 
+async function checkNewspapersChapter(browser, lang) {
+  const context = await browser.newContext({ viewport: { width: FOCUSED_WIDTHS[0], height: 900 }, locale: lang, serviceWorkers: 'block' });
+  const network = makeNetworkPolicy(context);
+  const page = await context.newPage();
+  instrument(page);
+  const chapterId = 'due-giornali-1906';
+  const route = FOCUSED_ROUTES[lang].newspapers;
+  try {
+    for (const width of FOCUSED_WIDTHS) {
+      await page.setViewportSize({ width, height: 900 });
+      await open(page, width === FOCUSED_WIDTHS[0] ? route : `${route}#${chapterId}`);
+      await mainReady(page);
+      const chapter = page.locator(`#${chapterId}`);
+      await chapter.waitFor({ state: 'visible', timeout: 10000 });
+      assert.equal(await chapter.count(), 1, `${lang} newspaper chapter anchor is not unique`);
+
+      if (width === FOCUSED_WIDTHS[0]) {
+        const indexLink = page.locator(`nav.study-index a[href="#${chapterId}"]`);
+        assert.equal(await indexLink.count(), 1, `${lang} study index lacks its newspaper chapter link`);
+        await indexLink.click();
+        await assertFragmentRoute(page, route, `#${chapterId}`, `${lang} index → newspaper chapter`);
+      }
+
+      const originalTerms = chapter.locator('dt');
+      const originalTexts = chapter.locator('dd[lang="sl"][translate="no"]');
+      assert.equal(await originalTerms.count(), 2, `${lang} chapter must retain both newspaper entries`);
+      assert.equal(await originalTexts.count(), 2, `${lang} chapter must retain both Slovene original texts`);
+      if (lang === 'it') {
+        const italianLabels = await originalTerms.allTextContents();
+        assert.ok(italianLabels.some(label => /\bSoča\b/.test(label)), 'Italian newspaper labels must preserve the title Soča');
+        assert.ok(italianLabels.every(label => !/\bIsonzo\b/.test(label)), 'Italian newspaper labels must not replace Soča with Isonzo');
+      }
+      const pairedOriginals = await originalTerms.evaluateAll(terms => terms.every(term => {
+        const definition = term.nextElementSibling;
+        return definition?.tagName === 'DD'
+          && definition.getAttribute('lang') === 'sl'
+          && definition.getAttribute('translate') === 'no'
+          && definition.textContent.trim().length > 0;
+      }));
+      assert.ok(pairedOriginals, `${lang} Slovene dt/dd originals are not paired and marked translate=no`);
+
+      const readings = chapter.locator('[data-quote-reading="sl"]');
+      assert.equal(await readings.count(), 2, `${lang} chapter must include both Slovene quote readings`);
+      for (const reading of await readings.all()) {
+        assert.equal(await reading.isVisible(), lang !== 'sl', `${lang} Slovene quote reading has the wrong visibility`);
+      }
+
+      const readableDocument = chapter.locator('#documento-due-giornali-1906');
+      assert.equal(await readableDocument.count(), 1, `${lang} chapter must include the readable newspaper detail`);
+      const readableState = await readableDocument.evaluate(element => ({
+        open: element.matches('details') ? element.open : element.closest('details')?.open === true,
+        hasImage: Boolean(element.querySelector('img'))
+      }));
+      assert.ok(readableState.open, `${lang} readable newspaper detail must start open`);
+      assert.ok(readableState.hasImage, `${lang} readable newspaper detail must contain its document image`);
+      const readableImage = readableDocument.locator('img').first();
+      await readableImage.scrollIntoViewIfNeeded();
+      await readableImage.evaluate(image => image.decode());
+      assert.ok(await readableImage.evaluate(image => image.naturalWidth > 0), `${lang} readable newspaper detail image did not load from the local site`);
+
+      const grazerDocument = chapter.locator('#documento-grazer-1906-prima-pagina');
+      assert.equal(await grazerDocument.count(), 1, `${lang} chapter must include the Grazer Tagblatt front page`);
+      const grazerDetails = grazerDocument.locator('xpath=ancestor::details[1]');
+      assert.equal(await grazerDetails.count(), 1, `${lang} Grazer Tagblatt page must be inside a details panel`);
+      if (!(await grazerDetails.evaluate(details => details.open))) {
+        await grazerDetails.locator('summary').first().click();
+      }
+      assert.ok(await grazerDetails.evaluate(details => details.open), `${lang} Grazer Tagblatt details panel did not open`);
+      const grazerImage = grazerDocument.locator('.facsimile-sheet img');
+      assert.equal(await grazerImage.count(), 1, `${lang} Grazer Tagblatt front page must have one facsimile image`);
+      await grazerDocument.scrollIntoViewIfNeeded();
+      await grazerImage.waitFor({ state: 'visible', timeout: 10000 });
+      await grazerImage.evaluate(image => image.decode());
+      const imageLoaded = await grazerImage.evaluate(image => image.complete && image.naturalWidth > 0);
+      assert.ok(imageLoaded, `${lang} Grazer Tagblatt front-page image did not load from the local site`);
+      const zoom = grazerDocument.locator('button.facsimile-zoom');
+      await zoom.waitFor({ state: 'visible', timeout: 10000 });
+      await zoom.click();
+      assert.equal(await zoom.getAttribute('aria-pressed'), 'true', `${lang} Grazer Tagblatt zoom button did not activate`);
+      assert.ok(await grazerDocument.locator('.facsimile-sheet.zoomed').count(), `${lang} Grazer Tagblatt image did not enter zoom mode`);
+      await assertNoHorizontalOverflow(page, `${lang} newspaper chapter`, width);
+    }
+    return `index jump; two Slovene originals; quote readings visible in IT/EN and hidden in SL; readable document open; Grazer Tagblatt zoom; ${FOCUSED_WIDTHS.join('/')}px without overflow`;
+  } finally {
+    await page.close();
+    await context.close();
+  }
+}
+
+async function checkFranjaPlayer(page, network, lang) {
+  const hasPlayer = await page.locator('body').evaluate((body, videoId) => {
+    const candidates = body.querySelectorAll('[data-youtube-player], [data-video-id], [data-remote-reader="film"], iframe, video, a[href*="youtube"], a[href*="youtu.be"]');
+    return Array.from(candidates).some(element => Array.from(element.attributes).some(attribute => attribute.value.includes(videoId)));
+  }, FRANJA_VIDEO_ID);
+  assert.ok(hasPlayer, `${lang} hospital dossier does not declare YouTube player ${FRANJA_VIDEO_ID}`);
+  const videoRequests = network.external.filter(url => url.includes(FRANJA_VIDEO_ID));
+  assert.deepEqual(videoRequests, [], `${lang} inspected the video through a remote request: ${videoRequests.join(', ')}`);
+  return `player ${FRANJA_VIDEO_ID} is present in local markup; no request for its media was made`;
+}
+
+async function checkFranjaJourney(browser, lang) {
+  const context = await browser.newContext({ viewport: { width: FOCUSED_WIDTHS[0], height: 900 }, locale: lang, serviceWorkers: 'block' });
+  const network = makeNetworkPolicy(context);
+  const page = await context.newPage();
+  instrument(page);
+  const target = FOCUSED_ROUTES[lang];
+  try {
+    for (const width of FOCUSED_WIDTHS) {
+      await page.setViewportSize({ width, height: 900 });
+      const entrances = [
+        { route: `${ROUTES[lang].home}#vite/luogo/cerkno`, scope: '.story-selection[data-place="cerkno"]', name: 'Cerkno story map' },
+        { route: `${ROUTES[lang].home}#luoghi/cerkno`, scope: 'main .article-related', name: 'Cerkno place page' }
+      ];
+      for (const entrance of entrances) {
+        await open(page, entrance.route);
+        await mainReady(page);
+        const source = page.locator(entrance.scope);
+        await source.waitFor({ state: 'visible', timeout: 15000 });
+        await assertNoHorizontalOverflow(page, `${lang} ${entrance.name}`, width);
+        const profileLink = source.locator('a[href="#vite/franja-bojc-bidovec"]').first();
+        await profileLink.waitFor({ state: 'visible', timeout: 10000 });
+        await profileLink.click();
+        await assertFragmentRoute(page, ROUTES[lang].home, '#vite/franja-bojc-bidovec', `${lang} ${entrance.name} → Franja profile`);
+        assert.match(await mainReady(page), /Franja|Bojc/i, `${lang} map profile does not identify Franja Bojc Bidovec`);
+        await assertNoHorizontalOverflow(page, `${lang} Franja map profile`, width);
+      }
+
+      const canonicalLink = page.locator('a[data-citation-permalink]').first();
+      const canonical = new URL(await canonicalLink.evaluate(anchor => anchor.href));
+      assert.equal(routeKey(canonical.pathname), routeKey(target.franjaPerson), `${lang} Franja profile has an unexpected canonical page ${canonical.href}`);
+      await open(page, target.franjaPerson);
+      assert.match(await mainReady(page), /Franja|Bojc/i, `${lang} standalone person page does not identify Franja Bojc Bidovec`);
+      await assertNoHorizontalOverflow(page, `${lang} standalone Franja person`, width);
+
+      const dossierLink = page.locator('main a[href*="ospedale-franja/index.html"][href*="i-primi-ricoveri"]').first();
+      await dossierLink.waitFor({ state: 'visible', timeout: 10000 });
+      const dossierHref = new URL(await dossierLink.evaluate(anchor => anchor.href));
+      assert.equal(routeKey(dossierHref.pathname), routeKey(target.franjaDossier), `${lang} person page points to ${dossierHref.href}`);
+      assert.equal(dossierHref.hash, '#i-primi-ricoveri', `${lang} person page link has the wrong dossier fragment`);
+      await dossierLink.click();
+      await assertFragmentRoute(page, target.franjaDossier, '#i-primi-ricoveri', `${lang} person → first admissions`);
+      await page.locator('#i-primi-ricoveri').waitFor({ state: 'visible', timeout: 10000 });
+      await mainReady(page);
+      await assertNoHorizontalOverflow(page, `${lang} Franja dossier`, width);
+      await checkFranjaPlayer(page, network, lang);
+    }
+    return `story map → Franja profile → canonical person page → first admissions; player ID checked without remote media; ${FOCUSED_WIDTHS.join('/')}px without overflow`;
+  } finally {
+    await page.close();
+    await context.close();
+  }
+}
+
 async function main() {
   assert.equal(process.platform, 'linux', 'The browser check is intentionally Linux-only.');
   const installedVersion = require('playwright/package.json').version;
@@ -401,6 +590,8 @@ async function main() {
       await check(`Home → children study → Pola reading ${lang.toUpperCase()} with JavaScript`, () => checkJourney(browser, lang, true));
       await check(`Home → children study → Pola reading ${lang.toUpperCase()} without JavaScript`, () => checkJourney(browser, lang, false));
       await check(`Responsive routes ${lang.toUpperCase()}`, () => checkResponsive(browser, lang));
+      await check(`Newspaper chapter ${lang.toUpperCase()} · index, language and responsive layout`, () => checkNewspapersChapter(browser, lang));
+      await check(`Cerkno → Franja → hospital ${lang.toUpperCase()} · player and responsive layout`, () => checkFranjaJourney(browser, lang));
 
       const context = await browser.newContext({ viewport: { width: 1024, height: 900 }, locale: lang, serviceWorkers: 'block' });
       const network = makeNetworkPolicy(context);

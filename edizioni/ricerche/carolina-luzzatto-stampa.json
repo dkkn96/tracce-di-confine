@@ -6,7 +6,7 @@
     "en": "Carolina Luzzatto and Gorizia’s newspapers"
   },
   "intro": {
-    "it": "Il 4 ottobre 1889 un lettore della Soča trovava in prima pagina un titolo italiano sopra un articolo in sloveno. Di chi era Gorizia? A poca distanza, nella redazione del Corriere di Gorizia, Carolina Luzzatto sosteneva la causa nazionale italiana. Due numeri di giornale permettono di seguire il dibattito e di riconoscere la voce di un corrispondente, quella di una direttrice e quella di chi firmava una lettera.",
+    "it": "Il 4 ottobre 1889 un lettore della «Soča» trovava in prima pagina un titolo italiano sopra un articolo in sloveno. Di chi era Gorizia? A poca distanza, nella redazione del Corriere di Gorizia, Carolina Luzzatto sosteneva la causa nazionale italiana. Due numeri di giornale permettono di seguire il dibattito e di riconoscere la voce di un corrispondente, quella di una direttrice e quella di chi firmava una lettera.",
     "en": "On 4 October 1889, a reader of Soča found an Italian headline above an article in Slovene. To whom did Gorizia / Gorica belong? Nearby, at the offices of Corriere di Gorizia, Carolina Luzzatto supported the Italian national cause. Two newspaper issues reveal how a correspondent, an editor and the writer of a letter took part in the debate.",
     "sl": "Bralec časopisa Soča je 4. oktobra 1889 na prvi strani zagledal italijanski naslov nad člankom v slovenščini. Komu je pripadala Gorica? Nedaleč stran je Carolina Luzzatto v uredništvu časopisa Corriere di Gorizia zagovarjala italijansko narodno gibanje. Dve časopisni številki nam omogočata razlikovati med glasovi dopisnika, urednice in pisca pisma."
   },
@@ -22,7 +22,7 @@
       },
       "paragraphs": [
         {
-          "it": "A pagina 1 del n. 39 della Soča, stampato a Gorizia il 4 ottobre 1889, il titolo «La Gorizia italiana» compare in italiano sopra un testo sloveno. L’articolo riferisce che il Corriere di Gorizia aveva presentato Gorizia come città esclusivamente italiana, discutendo la benedizione del vessillo di una società slovena di lettura e mutuo soccorso. Il suo autore contesta quella pretesa. La pagina documenta una polemica fra giornali; non è un censimento né una descrizione neutrale della città.",
+          "it": "A pagina 1 del n. 39 della «Soča», stampato a Gorizia il 4 ottobre 1889, il titolo «La Gorizia italiana» compare in italiano sopra un testo sloveno. L’articolo riferisce che il Corriere di Gorizia aveva presentato Gorizia come città esclusivamente italiana, discutendo la benedizione del vessillo di una società slovena di lettura e mutuo soccorso. Il suo autore contesta quella pretesa. La pagina documenta una polemica fra giornali; non è un censimento né una descrizione neutrale della città.",
           "sl": "Na prvi strani 39. številke časopisa Soča, natisnjene v Gorici 4. oktobra 1889, stoji italijanski naslov »La Gorizia italiana« nad besedilom v slovenščini. Članek poroča, da je Corriere di Gorizia ob razpravi o blagoslovu zastave slovenskega bralnega in podpornega društva Gorico predstavil kot izključno italijansko mesto. Pisec tej trditvi nasprotuje. Stran priča o časopisnem sporu; ni popis prebivalstva niti nevtralen opis mesta.",
           "en": "On page 1 of Soča no. 39, printed in Gorizia on 4 October 1889, the Italian headline “La Gorizia italiana” sits above a text in Slovene. The article says Corriere di Gorizia had described Gorizia as an exclusively Italian city while discussing the blessing of a Slovene reading and benevolent society’s flag. Its writer disputes that claim. The page records a newspaper polemic; it is neither a census nor a neutral description of the city."
         }
@@ -112,7 +112,7 @@
         "width": 727,
         "height": 1162,
         "title": {
-          "it": "Apri la prima pagina della Soča",
+          "it": "Apri la prima pagina della «Soča»",
           "sl": "Odpri prvo stran časopisa Soča",
           "en": "Open page 1 of Soča"
         },
@@ -122,7 +122,7 @@
           "sl": "Številka v Digitalni knjižnici Slovenije"
         },
         "alt": {
-          "it": "Facsimile in bianco e nero della prima pagina della Soča, n. 39; sotto la testata si legge La Gorizia italiana.",
+          "it": "Facsimile in bianco e nero della prima pagina della «Soča», n. 39; sotto la testata si legge La Gorizia italiana.",
           "sl": "Črno-beli faksimile prve strani časopisa Soča, št. 39; pod glavo časopisa je naslov La Gorizia italiana.",
           "en": "Black-and-white facsimile of page 1 of Soča no. 39; La Gorizia italiana appears beneath the masthead."
         },
@@ -138,7 +138,7 @@
           "id": "soca-gorica-1889-10-04-no39",
           "originalTitle": "Soča : organ slovenskega političnega družtva goriškega za brambo narodnih pravic",
           "title": {
-            "it": "Soča, 4 ottobre 1889, n. 39",
+            "it": "«Soča», 4 ottobre 1889, n. 39",
             "sl": "Soča, 4. oktober 1889, št. 39",
             "en": "Soča, 4 October 1889, no. 39"
           },
@@ -163,9 +163,17 @@
         {
           "href": "assets/luzzatto-soca-1889-no39.pdf",
           "title": {
-            "it": "Sfoglia le quattro pagine della Soča (PDF)",
+            "it": "Sfoglia le quattro pagine della «Soča» (PDF)",
             "en": "Read all four pages of Soča (PDF)",
             "sl": "Prelistaj vse štiri strani časopisa Soča (PDF)"
+          }
+        },
+        {
+          "href": "studi/una-piazza-due-stati/index.html#due-giornali-1906",
+          "title": {
+            "it": "I giornali di Gorizia e il nome della stazione nel 1906",
+            "en": "Gorizia’s newspapers and the station name in 1906",
+            "sl": "Goriški časniki in ime postaje leta 1906"
           }
         }
       ],
@@ -179,7 +187,7 @@
         },
         "era": "impero",
         "title": {
-          "it": "La Soča discute l’identità di Gorizia",
+          "it": "La «Soča» discute l’identità di Gorizia",
           "en": "Soča debates the identity of Gorizia / Gorica",
           "sl": "Časopis Soča o narodni pripadnosti Gorice"
         },
@@ -202,7 +210,7 @@
       },
       "paragraphs": [
         {
-          "it": "Una nota a piè di pagina della stessa Soča dice che il testo era stato inviato alla redazione nel 1884 da un uomo «che non era di sangue sloveno». L’articolo venne pubblicato cinque anni dopo, perché l’editore lo riteneva ancora pertinente. Il 4 ottobre 1889 è quindi la data stampata del numero, non quella di composizione del testo.",
+          "it": "Una nota a piè di pagina della stessa «Soča» dice che il testo era stato inviato alla redazione nel 1884 da un uomo «che non era di sangue sloveno». L’articolo venne pubblicato cinque anni dopo, perché l’editore lo riteneva ancora pertinente. Il 4 ottobre 1889 è quindi la data stampata del numero, non quella di composizione del testo.",
           "sl": "Opomba pod črto v isti Soči pravi, da je besedilo leta 1884 uredništvu poslal gospod, ki »ni bil slovenske krvi«. Objavili so ga pet let pozneje, ker se je uredništvu še vedno zdel aktualen. Datum 4. oktober 1889 je torej datum natisnjene številke, ne nastanka besedila.",
           "en": "A footnote in Soča says a man “not of Slovene blood” had sent the article to the editors in 1884. They printed it five years later because the editors considered it relevant to current circumstances. The issue is dated 4 October 1889; the article itself was submitted in 1884."
         },
@@ -353,7 +361,7 @@
           "en": "The Dizionario Biografico dei Friulani traces a documented path: Luzzatto contributed to Corriere di Gorizia and later became its editor after the paper was founded in 1883. Katjuša Arčon’s study gives her tenure as 1883–1899. Luzzatto also used the pseudonyms “Arcolani” and “Giusto Lando di Valdarsa”; the biographical dictionary cites her profile of Graziadio Isaia Ascoli in Corriere on 25 November 1886. These documented cases help us test signatures and attributions; they do not justify assigning every unsigned editorial to her."
         },
         {
-          "it": "La stampa liberal-nazionale difendeva una lettura italiana della città e sosteneva l’irredentismo; la Soča proponeva una lettura concorrente dei diritti sloveni. Lo studio di Arčon esamina anche l’antisemitismo che attraversò queste polemiche. Luzzatto era una giornalista ebrea e una patriota italiana: nessuna delle due parti della sua identità si lascia ridurre al ruolo che i giornali avversari le assegnavano.",
+          "it": "La stampa liberal-nazionale difendeva una lettura italiana della città e sosteneva l’irredentismo; la «Soča» proponeva una lettura concorrente dei diritti sloveni. Lo studio di Arčon esamina anche l’antisemitismo che attraversò queste polemiche. Luzzatto era una giornalista ebrea e una patriota italiana: nessuna delle due parti della sua identità si lascia ridurre al ruolo che i giornali avversari le assegnavano.",
           "sl": "Liberalno-nacionalno časopisje je zagovarjalo italijansko razlago mesta in iredentizem; Soča je poudarjala drugačno razumevanje slovenskih pravic. Študija Arčon obravnava tudi antisemitizem, ki je spremljal te polemike. Luzzatto je bila judovska novinarka in italijanska domoljubka: nobene od teh plati njene identitete ne moremo zvesti na vlogo, ki so ji jo pripisovali nasprotni časopisi.",
           "en": "The liberal-national press defended an Italian reading of the city and supported irredentism; Soča argued from a competing account of Slovene rights. Arčon’s study also examines antisemitism within these disputes. Luzzatto was both a Jewish journalist and an Italian patriot. Neither part of her identity can be reduced to the role assigned to her by opposing newspapers."
         }
@@ -480,7 +488,7 @@
           "en": "She began writing for Trieste’s Il Progresso and contributed to other papers in the Julian region and Friuli. From 1878 to 1880 she worked with L’Isonzo, which the authorities closed; in 1880 she edited L’Imparziale and founded the educational review Il Raccoglitore. Her work crossed reporting, politics and writing for children: she was more than a symbolic presence in a newsroom."
         },
         {
-          "it": "Nel 1883 entrò nel Corriere di Gorizia come collaboratrice e poi ne assunse la direzione. La sua linea liberal-nazionale sosteneva l’irredentismo italiano; nella stessa città la Soča difendeva i diritti sloveni. Le polemiche non furono soltanto linguistiche: lo studio di Katjuša Arčon ricostruisce anche gli attacchi antisemiti rivolti al giornale e alla comunità ebraica. Carolina era ebrea e patriota italiana; la sua appartenenza non cancella le tensioni che le sue posizioni politiche produssero.",
+          "it": "Nel 1883 entrò nel Corriere di Gorizia come collaboratrice e poi ne assunse la direzione. La sua linea liberal-nazionale sosteneva l’irredentismo italiano; nella stessa città la «Soča» difendeva i diritti sloveni. Le polemiche non furono soltanto linguistiche: lo studio di Katjuša Arčon ricostruisce anche gli attacchi antisemiti rivolti al giornale e alla comunità ebraica. Carolina era ebrea e patriota italiana; la sua appartenenza non cancella le tensioni che le sue posizioni politiche produssero.",
           "sl": "Leta 1883 je začela sodelovati pri časopisu Corriere di Gorizia, pozneje pa prevzela njegovo uredništvo. Njegova liberalno-nacionalna usmeritev je podpirala italijanski iredentizem; časopis Soča je v istem mestu zagovarjal slovenske pravice. Polemike niso bile le jezikovne: študija Katjuše Arčon opisuje tudi antisemitske napade na časopis in judovsko skupnost. Carolina je bila Judinja in italijanska domoljubka; njena pripadnost ne izbriše sporov, ki jih je povzročala njena politična usmeritev.",
           "en": "In 1883 she joined Corriere di Gorizia as a contributor and later became its editor. Its liberal-national line supported Italian irredentism; in the same city, Soča defended Slovene rights. The polemics were not only about language: Katjuša Arčon’s study also traces antisemitic attacks on the paper and the Jewish community. Carolina was Jewish and an Italian patriot; her identity does not erase the disputes her politics produced."
         },
@@ -559,7 +567,7 @@
           "en": "Who wrote this page?"
         },
         "body": {
-          "it": "La Soča reca la data del 4 ottobre 1889, ma la sua nota editoriale riconduce l’articolo al 1884 e a un mittente rimasto anonimo. Nel Corriere del 1896, una lettera è firmata da Eugenio Rota, mentre la responsabilità editoriale è intestata a Giuseppe Candutti. Le fonti biografiche documentano la direzione di Carolina Luzzatto e alcuni testi riconosciuti: non trasformano ogni firma assente in una firma sua.",
+          "it": "La «Soča» reca la data del 4 ottobre 1889, ma la sua nota editoriale riconduce l’articolo al 1884 e a un mittente rimasto anonimo. Nel Corriere del 1896, una lettera è firmata da Eugenio Rota, mentre la responsabilità editoriale è intestata a Giuseppe Candutti. Le fonti biografiche documentano la direzione di Carolina Luzzatto e alcuni testi riconosciuti: non trasformano ogni firma assente in una firma sua.",
           "sl": "Soča je datirana 4. oktobra 1889, vendar uredniška opomba članek povezuje z letom 1884 in anonimnim pošiljateljem. V časopisu Corriere iz leta 1896 je pismo podpisal Eugenio Rota, kot odgovorni urednik pa je naveden Giuseppe Candutti. Biografski viri potrjujejo urednikovanje Caroline Luzzatto in nekatera prepoznana besedila; avtorstvo nepodpisanih člankov pa ostaja odprto.",
           "en": "Soča is dated 4 October 1889, but its editorial footnote traces the article to 1884 and an unnamed sender. In the 1896 Corriere issue, Eugenio Rota signs a letter while Giuseppe Candutti is named as responsible editor. Biographical sources document Carolina Luzzatto’s editorship and some identified texts; they do not turn every missing byline into hers."
         },
@@ -573,7 +581,7 @@
     "width": 727,
     "height": 420,
     "title": {
-      "it": "La testata e il titolo della Soča, 4 ottobre 1889",
+      "it": "La testata e il titolo della «Soča», 4 ottobre 1889",
       "sl": "Časopis in naslov članka v Soči, 4. oktober 1889",
       "en": "Soča’s masthead and article headline, 4 October 1889"
     },
@@ -583,18 +591,18 @@
       "en": "Digitised by dLib.si · editorial crop"
     },
     "alt": {
-      "it": "Ritaglio della prima pagina della Soča: la testata, la data e il titolo La Gorizia italiana.",
+      "it": "Ritaglio della prima pagina della «Soča»: la testata, la data e il titolo La Gorizia italiana.",
       "sl": "Izrez prve strani Soče z glavo časopisa, datumom in naslovom La Gorizia italiana.",
       "en": "Crop from page 1 of Soča showing the masthead, date and headline La Gorizia italiana."
     },
     "credit": {
-      "it": "Ritaglio dalla prima pagina di Soča, n. 39, 4 ottobre 1889. Goriška knjižnica Franceta Bevka, digitalizzazione dLib.si; scheda e diritti nel record dLib.",
+      "it": "Ritaglio dalla prima pagina di «Soča», n. 39, 4 ottobre 1889. Goriška knjižnica Franceta Bevka, digitalizzazione dLib.si; scheda e diritti nel record dLib.",
       "sl": "Izrez prve strani časopisa Soča, št. 39, 4. oktobra 1889. Goriška knjižnica Franceta Bevka; digitaliziral dLib.si. Zapis in pravice so navedeni v katalogu dLib.",
       "en": "Crop from page 1 of Soča no. 39, 4 October 1889. Goriška knjižnica Franceta Bevka, digitised by dLib.si; see the dLib record for provenance and rights."
     },
     "shareSrc": "assets/luzzatto-soca-1889-share.jpg",
     "shareAlt": {
-      "it": "La testata della Soča e il titolo La Gorizia italiana",
+      "it": "La testata della «Soča» e il titolo La Gorizia italiana",
       "sl": "Glava Soče in naslov La Gorizia italiana",
       "en": "Soča’s masthead and the headline La Gorizia italiana"
     },

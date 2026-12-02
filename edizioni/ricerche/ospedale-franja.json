@@ -1,0 +1,751 @@
+{
+  "id": "ospedale-franja",
+  "publishedOn": "2026-12-02",
+  "title": {
+    "it": "L’ospedale partigiano Franja",
+    "en": "Franja Partisan Hospital",
+    "sl": "Partizanska bolnica Franja"
+  },
+  "intro": {
+    "it": "Tra il 1943 e il 1945, a Novacchi di Sotto, vicino a Circhina, medici, infermieri e famiglie del posto sostennero un ospedale partigiano nella gola Pasice. La sua storia emerge dal lavoro di cura, dalla biografia della dottoressa Franja Bojc Bidovec e dai documenti conservati dal Museo di Circhina.",
+    "en": "From 1943 to 1945, at Dolenji Novaki / Novacchi di Sotto near Cerkno / Circhina, doctors, nurses and local families kept a partisan hospital working in the Pasice gorge. Its history can be read through the work of care, Dr Franja Bojc Bidovec’s life, and documents preserved by the Cerkno Museum.",
+    "sl": "Med letoma 1943 in 1945 so zdravniki, bolničarji in domače družine v soteski Pasice pri Dolenjih Novakih podpirali partizansko bolnišnico. Njeno zgodbo razkrivajo zdravstveno delo, življenje zdravnice Franje Bojc Bidovec in dokumenti, ki jih hrani Cerkljanski muzej."
+  },
+  "chapters": [
+    {
+      "id": "i-primi-ricoveri",
+      "years": "1918–1943",
+      "placeId": "cerkno",
+      "title": {
+        "it": "Dall’occupazione italiana ai primi ricoveri",
+        "en": "From Italian occupation to the first patients",
+        "sl": "Od italijanske zasedbe do prvih ranjencev"
+      },
+      "people": [
+        "franja-bojc-bidovec"
+      ],
+      "paragraphs": [
+        {
+          "it": "Prima dell’ospedale cambiò il confine. Dopo la dissoluzione dell’Austria-Ungheria, l’esercito italiano occupò l’area di Idria e Circhina tra il 15 e il 18 novembre 1918; il Trattato di Rapallo del 12 novembre 1920 la assegnò al Regno d’Italia. Il Museo di Idria registra la successiva politica fascista di snazionalizzazione: associazioni slovene chiuse o sciolte e sloveno bandito dalla vita pubblica. Dopo la capitolazione italiana del 23 settembre 1943, l’esercito tedesco occupò l’area.",
+          "en": "Before the hospital came a border change. After Austria-Hungary broke apart, Italian forces occupied the Idrija and Cerkno area between 15 and 18 November 1918; the Treaty of Rapallo, signed on 12 November 1920, assigned it to the Kingdom of Italy. The Idrija Museum records the Fascist policy that followed: Slovene associations were closed or dissolved, and Slovene was banned from public life. German troops occupied the area after Italy capitulated on 23 September 1943.",
+          "sl": "Pred bolnišnico je prišlo do spremembe meje. Po razpadu Avstro-Ogrske je italijanska vojska med 15. in 18. novembrom 1918 zasedla Idrijsko in Cerkljansko; Rapalska pogodba z dne 12. novembra 1920 ju je priključila Kraljevini Italiji. Mestni muzej Idrija opisuje poznejšo fašistično raznarodovalno politiko: slovenska društva so bila ukinjena ali razpuščena, javna raba slovenščine pa prepovedana. Po kapitulaciji Italije 23. septembra 1943 je območje zasedla nemška vojska."
+        },
+        {
+          "it": "In questa fase prese forma l’ospedale partigiano della gola Pasice, presso Novacchi di Sotto, vicino a Circhina. La prima baracca infermieristica accolse il primo ferito il 23 dicembre 1943; il medico Viktor Volčjak aveva avviato il lavoro con l’aiuto degli abitanti. Durante la guerra la struttura prese il nome della dottoressa Franja Bojc, che in seguito ne divenne la responsabile.",
+          "en": "The partisan hospital took shape in the Pasice gorge near Dolenji Novaki / Novacchi di Sotto, close to Cerkno / Circhina. Its first nursing hut received a wounded patient on 23 December 1943; doctor Viktor Volčjak had begun the work with help from local residents. During the war the hospital took the name of Dr Franja Bojc, who later became its manager.",
+          "sl": "Partizanska bolnišnica je nastala v soteski Pasice pri Dolenjih Novakih v bližini Cerknega. Prva bolničarska baraka je sprejela ranjenca 23. decembra 1943; zdravnik Viktor Volčjak je delo začel s pomočjo domačinov. Med vojno je bolnišnica dobila ime po zdravnici Franji Bojc, ki je pozneje postala njena upravnica."
+        },
+        {
+          "it": "Le famiglie del territorio parteciparono alla costruzione e raccolsero cibo, medicinali e materiale sanitario. Il complesso si ampliò fino a comprendere quattordici edifici di legno; il museo racconta così una rete di lavoro condiviso tra personale medico e residenti, non l’opera di una sola persona.",
+          "en": "Families from the surrounding area helped build the hospital and gathered food, medicine and medical supplies. The complex grew to fourteen wooden buildings. The museum’s account presents it as shared work by medical staff and local residents, rather than the achievement of one person.",
+          "sl": "Družine iz okolice so sodelovale pri gradnji ter zbirale hrano, zdravila in sanitetni material. Kompleks je zrasel do štirinajstih lesenih stavb. Muzejski prikaz ga predstavlja kot skupno delo zdravstvenega osebja in domačinov, ne kot dosežek ene same osebe."
+        }
+      ],
+      "sources": [
+        {
+          "title": "20. stoletje – Obdobje vojn in družbenih sprememb",
+          "by": "Mestni muzej Idrija",
+          "date": "",
+          "url": "https://www.muzej-idrija-cerkno.si/zbirka/zgodovinska-zbirka/obdobje-nasilja-in-vojn-xx-stoletje/",
+          "detail": {
+            "it": "Ricostruisce per l’area di Idria e Circhina l’occupazione italiana del 1918, il Trattato di Rapallo, le politiche fasciste e l’occupazione tedesca del 1943.",
+            "en": "Documents the Italian occupation of the Idrija and Cerkno area in 1918, the Rapallo Treaty, Fascist policies and the German occupation in 1943.",
+            "sl": "Za Idrijsko in Cerkljansko opisuje italijansko zasedbo leta 1918, Rapalsko pogodbo, fašistično politiko in nemško zasedbo leta 1943."
+          }
+        },
+        {
+          "title": "Trattato di Rapallo, 12 novembre 1920",
+          "by": "Gazzetta Ufficiale del Regno d’Italia",
+          "date": "21 dicembre 1920",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/1920/12/21/300/sg/pdf#page=2",
+          "detail": {
+            "it": "Testo ufficiale del trattato che fissò la nuova frontiera tra il Regno d’Italia e il Regno dei Serbi, Croati e Sloveni.",
+            "en": "Official text of the treaty that fixed the new border between the Kingdom of Italy and the Kingdom of Serbs, Croats and Slovenes.",
+            "sl": "Uradno besedilo pogodbe, ki je določila novo mejo med Kraljevino Italijo ter Kraljevino Srbov, Hrvatov in Slovencev."
+          }
+        },
+        {
+          "title": "Franja – ospedale partigiano",
+          "by": "Partizanska bolnica Franja · Mestni muzej Idrija",
+          "date": "",
+          "url": "https://www.pb-franja.si/it/incontra-franja/franja-tra-gli-anni-1943-e-1945/",
+          "detail": {
+            "it": "Descrive la nascita dell’ospedale, il primo ricovero del 23 dicembre 1943, il nome Franja e l’aiuto degli abitanti.",
+            "en": "Describes the hospital’s beginnings, the first admission on 23 December 1943, the name Franja and local assistance.",
+            "sl": "Opisuje nastanek bolnišnice, prvi sprejem 23. decembra 1943, ime Franja in pomoč domačinov."
+          }
+        },
+        {
+          "title": "Ospedale partigiano Franja",
+          "by": "Mestni muzej Idrija",
+          "date": "",
+          "url": "https://www.muzej-idrija-cerkno.si/it/lokacija/ospedale-partigiano-franja/",
+          "detail": {
+            "it": "Scheda istituzionale sulla posizione presso Novacchi di Sotto, la direzione di Franja, la rete sanitaria, i pazienti e il sostegno civile.",
+            "en": "Institutional overview of the hospital near Dolenji Novaki / Novacchi di Sotto, Franja’s management, its medical network, patients and civilian support.",
+            "sl": "Institucionalni pregled bolnišnice pri Dolenjih Novakih, Franjinega vodenja, zdravstvene mreže, pacientov in pomoči civilistov."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.muzej-idrija-cerkno.si/zbirka/zgodovinska-zbirka/obdobje-nasilja-in-vojn-xx-stoletje/",
+          "https://www.gazzettaufficiale.it/eli/gu/1920/12/21/300/sg/pdf#page=2"
+        ],
+        [
+          "https://www.pb-franja.si/it/incontra-franja/franja-tra-gli-anni-1943-e-1945/",
+          "https://www.muzej-idrija-cerkno.si/it/lokacija/ospedale-partigiano-franja/"
+        ],
+        [
+          "https://www.muzej-idrija-cerkno.si/it/lokacija/ospedale-partigiano-franja/",
+          "https://www.pb-franja.si/it/incontra-franja/franja-tra-gli-anni-1943-e-1945/"
+        ]
+      ],
+      "timeline": {
+        "before": "pupoviolence",
+        "beforeWhen": "Maggio–giugno 1945",
+        "sortDate": "1943-12-23",
+        "when": {
+          "it": "23 dicembre 1943",
+          "en": "23 December 1943",
+          "sl": "23. december 1943"
+        },
+        "title": {
+          "it": "Il primo ricovero nella gola di Pasice",
+          "en": "The first patient in the Pasice gorge",
+          "sl": "Prvi ranjenec v soteski Pasice"
+        },
+        "description": {
+          "it": "La prima baracca dell’ospedale partigiano poi chiamato Franja accoglie il suo primo paziente a Novacchi di Sotto, vicino a Circhina.",
+          "en": "The first cabin of the partisan hospital later named Franja admits its first patient at Dolenji Novaki / Novacchi di Sotto, near Cerkno / Circhina.",
+          "sl": "Prva baraka poznejše partizanske bolnice Franja v Dolenjih Novakih pri Cerknem sprejme prvega ranjenca."
+        },
+        "era": "occupazioni",
+        "sourceUrl": "https://www.pb-franja.si/it/incontra-franja/franja-tra-gli-anni-1943-e-1945/"
+      }
+    },
+    {
+      "id": "una-rete-di-cura",
+      "years": "1944–1945",
+      "placeId": "cerkno",
+      "title": {
+        "it": "Una rete di cura oltre le appartenenze",
+        "en": "A network of care across national lines",
+        "sl": "Mreža oskrbe onkraj narodnih pripadnosti"
+      },
+      "people": [
+        "franja-bojc-bidovec"
+      ],
+      "paragraphs": [
+        {
+          "it": "Franja Bojc Bidovec arrivò nella gola il 3 gennaio 1944. Le fonti la documentano come responsabile, medica e chirurga dell’ospedale nel periodo da gennaio 1944 a maggio 1945, ma non indicano il giorno preciso in cui assunse la direzione.",
+          "en": "Franja Bojc Bidovec arrived in the gorge on 3 January 1944. Sources document her as the hospital’s manager, doctor and surgeon from January 1944 to May 1945, but do not give the exact day she took up the management role.",
+          "sl": "Franja Bojc Bidovec je v sotesko prišla 3. januarja 1944. Viri jo navajajo kot upravnico, zdravnico in kirurginjo bolnišnice v obdobju od januarja 1944 do maja 1945, ne podajajo pa točnega dneva, ko je prevzela vodenje."
+        },
+        {
+          "it": "Nel gruppo medico c’era anche Antonio Ciccarelli, un medico nato a Novara. Dopo la capitolazione italiana si unì ai partigiani sloveni; dall’aprile 1944 al gennaio 1945 diresse due reparti esterni amministrati da Franja. La sua biografia nel museo documenta una collaborazione sanitaria che attraversò i confini nazionali.",
+          "en": "The medical staff also included Antonio Ciccarelli, a doctor born in Novara. After Italy’s capitulation he joined the Slovene partisans; from April 1944 to January 1945 he managed two outlying wards administered by Franja. His story documents medical work that crossed national lines.",
+          "sl": "Med zdravstvenim osebjem je bil tudi zdravnik Antonio Ciccarelli, rojen v Novari. Po kapitulaciji Italije se je pridružil slovenskim partizanom; od aprila 1944 do januarja 1945 je vodil dva oddaljena oddelka pod upravo bolnišnice Franja. Njegova zgodba kaže, kako je zdravstveno delo preseglo državne meje."
+        },
+        {
+          "it": "Tra i pazienti non c’erano soltanto partigiani sloveni: il museo documenta feriti di diverse nazionalità e anche soldati delle forze nemiche. In quel contesto la cura seguiva le necessità mediche di chi arrivava, pur senza cancellare le diverse esperienze della guerra.",
+          "en": "The patients were not only Slovene partisans: the museum records wounded people of several nationalities, including soldiers from enemy forces. Medical care responded to the needs of those admitted, without erasing their different experiences of the war.",
+          "sl": "Med pacienti niso bili samo slovenski partizani: muzej navaja ranjence različnih narodnosti, tudi vojake nasprotnih sil. Zdravstvena oskrba je odgovarjala na potrebe sprejetih, ne da bi izbrisala njihove različne vojne izkušnje."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bojc Bidovec, Franja (1913–1985)",
+          "by": "Slovenska biografija · Novi Slovenski biografski leksikon",
+          "date": "",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi1002570/",
+          "detail": {
+            "it": "Fonte biografica per nome, date, formazione medica, arresti, attività a Franja e carriera successiva.",
+            "en": "Biographical source for her name, dates, medical training, arrests, work at Franja and later career.",
+            "sl": "Biografski vir za njeno ime, datume, medicinsko izobrazbo, aretacije, delo v Franji in poznejšo kariero."
+          }
+        },
+        {
+          "title": "They worked in Franja",
+          "by": "Partizanska bolnica Franja · Mestni muzej Idrija",
+          "date": "",
+          "url": "https://www.pb-franja.si/en/explore-franja/they-worked-in-franja/",
+          "detail": {
+            "it": "Racconta il personale sanitario, il ruolo di Franja e Antonio Ciccarelli, e il matrimonio di Franja con Franc Bidovec nel febbraio 1945.",
+            "en": "Documents the medical staff, Franja’s role, Antonio Ciccarelli’s work and her February 1945 marriage to Franc Bidovec.",
+            "sl": "Opisuje zdravstveno osebje, Franjino vlogo, delo Antonia Ciccarellija in njeno poroko s Francom Bidovcem februarja 1945."
+          }
+        },
+        {
+          "title": "Ospedale partigiano Franja",
+          "by": "Mestni muzej Idrija",
+          "date": "",
+          "url": "https://www.muzej-idrija-cerkno.si/it/lokacija/ospedale-partigiano-franja/",
+          "detail": {
+            "it": "Descrive il lavoro medico, i gruppi di pazienti di diverse nazionalità e la presenza di soldati delle forze avversarie tra i feriti curati.",
+            "en": "Describes the medical work, patients of different nationalities and enemy soldiers among those treated.",
+            "sl": "Opisuje zdravstveno delo, paciente različnih narodnosti in vojake nasprotnih sil med zdravljenimi."
+          }
+        },
+        {
+          "title": "Franja Partisan Hospital Dr Franja Bojc Bidovec Photo archive.jpg",
+          "url": "https://culture.gov.si/en/File:Franja_Partisan_Hospital_Dr_Franja_Bojc_Bidovec_Photo_archive.jpg",
+          "by": "Culture.si",
+          "detail": {
+            "it": "Culture.si identifica la donna ritratta come Franja Bojc Bidovec. La scheda non indica quando fu scattata la fotografia né chi la scattò.",
+            "en": "Culture.si identifies the sitter as Franja Bojc Bidovec. The catalogue gives neither a date for the photograph nor the photographer’s name.",
+            "sl": "Culture.si portretiranko prepoznava kot Franjo Bojc Bidovec. Datum nastanka posnetka in ime fotografa v zapisu nista navedena."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi1002570/",
+          "https://www.muzej-idrija-cerkno.si/it/lokacija/ospedale-partigiano-franja/"
+        ],
+        [
+          "https://www.pb-franja.si/en/explore-franja/they-worked-in-franja/"
+        ],
+        [
+          "https://www.muzej-idrija-cerkno.si/it/lokacija/ospedale-partigiano-franja/"
+        ]
+      ],
+      "facsimile": {
+        "src": "assets/franja-bojc-bidovec.jpg",
+        "width": 665,
+        "height": 886,
+        "compact": true,
+        "showInline": true,
+        "title": {
+          "it": "Ritratto di Franja Bojc Bidovec",
+          "en": "Portrait of Franja Bojc Bidovec",
+          "sl": "Portret Franje Bojc Bidovec"
+        },
+        "alt": {
+          "it": "Ritratto in bianco e nero di Franja Bojc Bidovec con giacca d’uniforme e bustina, lo sguardo appena rivolto di lato.",
+          "en": "Black-and-white portrait of Franja Bojc Bidovec in a uniform jacket and side cap, looking slightly to one side.",
+          "sl": "Črno-beli portret Franje Bojc Bidovec v uniformi in vojaški kapi. Gleda nekoliko vstran."
+        },
+        "caption": {
+          "it": "Franja Bojc Bidovec. Fotografo e data dello scatto sconosciuti. Riproduzione integrale del ritratto conservato su Culture.si.",
+          "en": "Franja Bojc Bidovec. The date and photographer are unknown. The image is reproduced in full from Culture.si.",
+          "sl": "Franja Bojc Bidovec. Datum fotografiranja in fotograf nista znana. Portret je v celoti povzet s portala Culture.si."
+        },
+        "url": "https://culture.gov.si/en/File:Franja_Partisan_Hospital_Dr_Franja_Bojc_Bidovec_Photo_archive.jpg",
+        "sourceLabel": {
+          "it": "Scheda della fotografia su Culture.si",
+          "en": "Photograph record on Culture.si",
+          "sl": "Zapis o fotografiji na Culture.si"
+        },
+        "license": "CC BY-ND 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nd/4.0/",
+        "catalogue": {
+          "id": "franja-bojc-bidovec-ritratto",
+          "title": {
+            "it": "Ritratto di Franja Bojc Bidovec",
+            "en": "Portrait of Franja Bojc Bidovec",
+            "sl": "Portret Franje Bojc Bidovec"
+          },
+          "originalTitle": "Franja Partisan Hospital Dr Franja Bojc Bidovec Photo archive.jpg",
+          "by": "Culture.si",
+          "date": {
+            "it": "Data dello scatto sconosciuta",
+            "en": "Date of photograph unknown",
+            "sl": "Datum nastanka posnetka ni znan"
+          },
+          "topic": "Ritratti e luoghi",
+          "rights": {
+            "it": "Fotografia riprodotta integralmente, con attribuzione a Culture.si, secondo la licenza pubblicata nella scheda del ritratto.",
+            "en": "The full photograph is reproduced with attribution to Culture.si under the licence on the file record.",
+            "sl": "Fotografija je v celoti objavljena z navedbo Culture.si v skladu z licenco, zapisano na strani datoteke."
+          },
+          "note": {
+            "it": "Culture.si identifica la donna ritratta come Franja Bojc Bidovec. La scheda non indica quando fu scattata la fotografia né chi la scattò.",
+            "en": "Culture.si identifies the sitter as Franja Bojc Bidovec. The catalogue gives neither a date for the photograph nor the photographer’s name.",
+            "sl": "Culture.si portretiranko prepoznava kot Franjo Bojc Bidovec. Datum nastanka posnetka in ime fotografa v zapisu nista navedena."
+          },
+          "license": "CC BY-ND 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nd/4.0/"
+        },
+        "forPeople": [
+          "franja-bojc-bidovec"
+        ],
+        "shareSrc": "assets/franja-bojc-bidovec.jpg",
+        "shareAlt": {
+          "it": "Franja Bojc Bidovec in uniforme. Ritratto da Culture.si, CC BY-ND 4.0.",
+          "en": "Franja Bojc Bidovec in uniform. Portrait from Culture.si, CC BY-ND 4.0.",
+          "sl": "Franja Bojc Bidovec v uniformi. Portret s portala Culture.si, CC BY-ND 4.0."
+        }
+      }
+    },
+    {
+      "id": "le-carte-della-cura",
+      "years": "1944–1945",
+      "placeId": "cerkno",
+      "title": {
+        "it": "Le carte del lavoro medico",
+        "en": "Records of medical work",
+        "sl": "Zapisi o zdravstvenem delu"
+      },
+      "people": [],
+      "paragraphs": [
+        {
+          "it": "Chi scriveva i rapporti dell’ospedale? Un promemoria conservato dal museo elenca undici tipi di rapporto, le scadenze e le figure incaricate di prepararli. In calce occorrevano le firme della direzione dell’ospedale e del commissario politico. Il foglio porta la segnatura ArhFr07_16-08. Nella stessa raccolta si possono leggere le due facciate della cartella del paziente Angelo Grasso, datata aprile 1945.",
+          "en": "Who wrote the hospital reports? A memorandum in the museum lists eleven types of report, their deadlines and the staff members responsible for drafting them. The hospital director and political commissar signed them. The memorandum has the reference ArhFr07_16-08. The same collection shows both sides of patient Angelo Grasso’s medical record from April 1945.",
+          "sl": "Kdo je pisal bolnišnična poročila? Muzej hrani seznam enajstih vrst poročil z roki in podatki o tem, kdo je bil odgovoren za njihovo pripravo. Podpisala sta jih upravnica bolnišnice in politični komisar. Seznam ima oznako ArhFr07_16-08. V isti zbirki sta objavljeni obe strani bolniškega lista pacienta Angela Grassa iz aprila 1945."
+        },
+        {
+          "it": "La collezione conserva un numero del Partizanski zdravstveni vestnik, bollettino medico dell’aprile 1945 rivolto a medici e personale sanitario e appartenuto a Franja. Il catalogo registra anche una poesia senza titolo di Anton Mlakar, identificato come paziente del reparto D. Un documento segue il lavoro professionale; l’altro conserva una traccia scritta da chi riceveva cure.",
+          "en": "The collection preserves an April 1945 issue of the Partizanski zdravstveni vestnik, a medical bulletin for doctors and health workers that belonged to Franja. Its catalogue also lists an untitled poem by Anton Mlakar, identified as a patient in Ward D. One item traces professional work; the other preserves writing by someone receiving care.",
+          "sl": "V isti zbirki je tudi številka Partizanskega zdravstvenega vestnika iz aprila 1945, zdravstvenega glasila za zdravnike in drugo osebje, ki je pripadala Franji. Katalog navaja še pesem brez naslova Antona Mlakarja, pacienta oddelka D. Prvi dokument priča o strokovnem delu, drugi pa o zapisu nekoga, ki je prejemal oskrbo."
+        },
+        {
+          "it": "Lavorando sul registro operatorio e sugli appunti personali del chirurgo Franci Derganc, lo storico della medicina Dubravko Habek ha contato 255 interventi fra il 23 settembre 1944 e l’aprile 1945. Nello stesso studio riporta 578 feriti e malati curati nel reparto centrale lungo l’intera attività dell’ospedale. Il primo conteggio riguarda ciò che fece una squadra chirurgica in alcuni mesi. Il secondo riguarda le persone accolte nel reparto. Dividere una cifra per l’altra darebbe una percentuale priva di significato.",
+          "en": "Working from surgeon Franci Derganc’s operating log and personal notes, medical historian Dubravko Habek counted 255 procedures from 23 September 1944 to April 1945. The same study gives 578 wounded or sick people treated in the central ward over the hospital’s lifetime. One count concerns a surgical team’s work over several months. The other concerns the people treated in a ward. Dividing the two figures would give a meaningless percentage.",
+          "sl": "Zgodovinar medicine Dubravko Habek je v operacijskem zapisniku in osebnih zapiskih kirurga Francija Derganca naštel 255 posegov od 23. septembra 1944 do aprila 1945. V isti študiji navaja 578 ranjencev in bolnikov, ki so jih v celotnem obdobju delovanja bolnišnice zdravili v centralnem oddelku. Prva številka zajema delo kirurške ekipe v nekaj mesecih, druga pa ljudi, ki so se zdravili na oddelku. Če bi prvo številko delili z drugo, dobljeni odstotek ne bi imel uporabnega pomena."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Documents · Franja Partisan Hospital Collection",
+          "by": "Partizanska bolnica Franja · Cerkno Museum",
+          "date": "",
+          "url": "https://www.pb-franja.si/en/collection/dokumenti/",
+          "detail": {
+            "it": "Catalogo con il documento sui rapporti ArhFr07_16-08, il bollettino medico ArhFr11_01-02 e la poesia del paziente Anton Mlakar.",
+            "en": "Catalogue entry for the reports document ArhFr07_16-08, medical bulletin ArhFr11_01-02 and patient Anton Mlakar’s poem.",
+            "sl": "Katalog dokumenta o poročilih ArhFr07_16-08, zdravstvenega glasila ArhFr11_01-02 in pesmi pacienta Antona Mlakarja."
+          }
+        },
+        {
+          "title": "Kirurški zahvati u partizanskoj bolnici Franja 1944–1945",
+          "by": "Dubravko Habek · Acta Medica Croatica, 75 (3), 239–243",
+          "date": "2021",
+          "url": "https://hrcak.srce.hr/file/397129#page=2",
+          "detail": {
+            "it": "A p. 240 Habek distingue i ricoveri nel reparto centrale dalle operazioni registrate durante l’attività di Derganc. L’articolo in croato comprende un riassunto inglese a p. 243.",
+            "en": "On p. 240 Habek distinguishes the number treated in the central ward from the procedures recorded during Derganc’s service. The article is in Croatian and includes an English summary on p. 243.",
+            "sl": "Na str. 240 Habek loči število zdravljenih v centralnem oddelku od posegov, zabeleženih v času Dergančevega delovanja. Članek je v hrvaščini, na str. 243 je povzetek v angleščini."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.pb-franja.si/en/collection/dokumenti/"
+        ],
+        [
+          "https://www.pb-franja.si/en/collection/dokumenti/"
+        ],
+        [
+          "https://hrcak.srce.hr/file/397129#page=2"
+        ]
+      ]
+    },
+    {
+      "id": "dopo-la-partenza",
+      "years": "1945–1969",
+      "placeId": "cerkno",
+      "title": {
+        "it": "Dal memoriale a una cartolina per un ex paziente",
+        "en": "From memorial to postcard for a former patient",
+        "sl": "Od spominskega kraja do razglednice nekdanjemu pacientu"
+      },
+      "people": [
+        "franja-bojc-bidovec"
+      ],
+      "paragraphs": [
+        {
+          "it": "Il personale medico lasciò la gola il 5 maggio 1945. Il primo libro commemorativo per i visitatori fu aperto il 7 luglio dello stesso anno; l’inaugurazione ufficiale si tenne il 19 maggio 1946 alla trattoria di Log, con la presenza di Franja. L’ospedale diventò così un luogo di memoria mentre alcuni dei suoi pazienti e operatori erano ancora in vita.",
+          "en": "The medical staff left the gorge on 5 May 1945. The first visitors’ memorial book was opened on 7 July that year; the official opening took place at the Log inn on 19 May 1946, with Franja present. The hospital became a place of memory while many of its patients and staff were still alive.",
+          "sl": "Zdravstveno osebje je sotesko zapustilo 5. maja 1945. Prvo spominsko knjigo za obiskovalce so odprli 7. julija istega leta; uradno odprtje je bilo 19. maja 1946 v gostilni v Logu, navzoča je bila tudi Franja. Bolnišnica je tako postala spominski kraj, ko so bili številni njeni pacienti in zaposleni še živi."
+        },
+        {
+          "it": "La posizione politica del territorio cambiò ancora nel dopoguerra. I biglietti d’ingresso in lire rimasero in uso fino all’annessione del Litorale sloveno nel 1947; il Trattato di pace con l’Italia entrò in vigore il 15 settembre di quell’anno e trasferì alla Jugoslavia la sovranità su gran parte della Primorska. La storia del luogo si svolse dunque tra confini e amministrazioni in cambiamento.",
+          "en": "The territory’s political status changed again after the war. Entrance tickets in lire remained in use until the Slovene Littoral’s annexation in 1947; the Peace Treaty with Italy came into force on 15 September that year and transferred sovereignty over much of Primorska to Yugoslavia. The hospital’s afterlife unfolded amid changing borders and administrations.",
+          "sl": "Povojni politični položaj območja se je znova spremenil. Vstopnice v lirah so uporabljali do priključitve Slovenskega primorja leta 1947; Mirovna pogodba z Italijo je začela veljati 15. septembra istega leta in Jugoslaviji prenesla suverenost nad večjim delom Primorske. Zgodovina bolnišnice se je tako nadaljevala med spreminjajočimi se mejami in upravami."
+        },
+        {
+          "it": "Un legame personale sopravvisse alla chiusura dell’ospedale. Il museo attribuisce all’infermiere Danilo Šuligoj la cura del paziente statunitense Harold Adams e registra una cartolina che Danilo gli inviò dopo la guerra: la scheda la data probabilmente tra il 1964 e il 1969 e la identifica con l’inventario 510:IDR;R-283. Non basta per ricostruire la vita di Adams, ma documenta che il rapporto tra infermiere e paziente continuò nel tempo.",
+          "en": "A personal bond lasted beyond the hospital’s closure. The museum records that nurse Danilo Šuligoj cared for the American patient Harold Adams and later sent him a postcard. The catalogue dates it probably to 1964–69 and identifies it as item 510:IDR;R-283. This record cannot reconstruct Adams’s life, but it does show that a relationship between nurse and patient continued after treatment ended.",
+          "sl": "Osebna vez je preživela zaprtje bolnišnice. Muzej navaja, da je bolničar Danilo Šuligoj skrbel za ameriškega pacienta Harolda Adamsa, po vojni pa mu poslal razglednico. Katalog jo verjetno datira v obdobje 1964–69 in vodi pod številko 510:IDR;R-283. Zapis ne zadošča za rekonstrukcijo Adamsovega življenja, priča pa, da se je odnos med bolničarjem in pacientom nadaljeval tudi po zdravljenju."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Franja – spomenik",
+          "by": "Partizanska bolnica Franja · Mestni muzej Idrija",
+          "date": "",
+          "url": "https://www.pb-franja.si/spoznajte-franjo/franja-spomenik/",
+          "detail": {
+            "it": "La pagina originale slovena data al 7 luglio 1945 il primo libro dei visitatori e riferisce l’inaugurazione del 1946. La versione italiana del sito riporta giugno, mentre il testo inglese concorda con quello sloveno: qui si segue il 7 luglio.",
+            "en": "The original Slovene page dates the first visitors’ book to 7 July 1945 and records the 1946 opening. The Italian version of the site says June, while the English text agrees with the Slovene one; this dossier follows 7 July.",
+            "sl": "Izvirna slovenska stran prvo knjigo obiskovalcev datira na 7. julij 1945 in opisuje odprtje leta 1946. Italijanska različica navaja junij, angleško besedilo pa se ujema s slovenskim; v tem dosjeju je uporabljen 7. julij."
+          }
+        },
+        {
+          "title": "Franja – a monument",
+          "by": "Partizanska bolnica Franja · Mestni muzej Idrija",
+          "date": "",
+          "url": "https://www.pb-franja.si/en/explore-franja/franja-a-monument-of-immovable-heritage/",
+          "detail": {
+            "it": "La versione inglese concorda con l’originale sloveno: il primo libro commemorativo per i visitatori risale al 7 luglio 1945; l’inaugurazione avvenne il 19 maggio 1946.",
+            "en": "The English version agrees with the original Slovene text: the first memorial book for visitors dates to 7 July 1945, and the opening ceremony took place on 19 May 1946.",
+            "sl": "Angleška različica se ujema z izvirnim slovenskim besedilom: prva spominska knjiga za obiskovalce je bila uvedena 7. julija 1945, odprtje pa je bilo 19. maja 1946."
+          }
+        },
+        {
+          "title": "Franja – monumento",
+          "by": "Partizanska bolnica Franja · Mestni muzej Idrija",
+          "date": "",
+          "url": "https://www.pb-franja.si/it/incontra-franja/franja-monumento-del-patrimonio-immobiliare/",
+          "detail": {
+            "it": "La traduzione italiana della pagina riporta 7 giugno 1945, in contrasto con il testo originale sloveno e la versione inglese, che indicano 7 luglio.",
+            "en": "The Italian translation of the page gives 7 June 1945, in conflict with the original Slovene text and English version, which state 7 July.",
+            "sl": "Italijanski prevod strani navaja 7. junij 1945, kar je v nasprotju z izvirnim slovenskim besedilom in angleško različico, ki navajata 7. julij."
+          }
+        },
+        {
+          "title": "75 years since the unification of most of Primorska with Slovenia",
+          "by": "Government Communication Office · GOV.SI",
+          "date": "16 September 2022",
+          "url": "https://www.gov.si/en/news/2022-09-16-75-years-since-the-unification-of-most-of-primorska-with-slovenia/",
+          "detail": {
+            "it": "Spiega che il Trattato di pace con l’Italia entrò in vigore il 15 settembre 1947 e trasferì alla Jugoslavia la sovranità su gran parte della Primorska.",
+            "en": "States that the Peace Treaty with Italy came into force on 15 September 1947 and transferred sovereignty over much of Primorska to Yugoslavia.",
+            "sl": "Navaja, da je Mirovna pogodba z Italijo začela veljati 15. septembra 1947 in Jugoslaviji prenesla suverenost nad večjim delom Primorske."
+          }
+        },
+        {
+          "title": "Treaty of Peace with Italy, signed at Paris, 10 February 1947",
+          "by": "United Nations Treaty Series · No. 747",
+          "date": "10 February 1947; in force 15 September 1947",
+          "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028028c6f9",
+          "detail": {
+            "it": "Riferimento ufficiale delle Nazioni Unite al trattato, alle date di firma ed entrata in vigore e alle mappe allegate.",
+            "en": "Official United Nations treaty record giving the signature and entry-into-force dates and attached maps.",
+            "sl": "Uradni zapis Združenih narodov o pogodbi, datumih podpisa in začetka veljavnosti ter priloženih zemljevidih."
+          }
+        },
+        {
+          "title": "Photographs and postcards · Franja Partisan Hospital Collection",
+          "by": "Partizanska bolnica Franja · Cerkno Museum",
+          "date": "",
+          "url": "https://www.pb-franja.si/en/collection/fotografije-in-razglednice/",
+          "detail": {
+            "it": "La scheda della cartolina inviata da Danilo Šuligoj a Harold Adams la data probabilmente tra il 1964 e il 1969 e riporta l’inventario 510:IDR;R-283.",
+            "en": "The catalogue entry for Danilo Šuligoj’s postcard to Harold Adams dates it probably to 1964–69 and gives inventory number 510:IDR;R-283.",
+            "sl": "Kataložni zapis za razglednico Danila Šuligoja Haroldu Adamsu jo verjetno datira v obdobje 1964–69 in navaja inventarno številko 510:IDR;R-283."
+          }
+        },
+        {
+          "title": "They worked in Franja",
+          "by": "Partizanska bolnica Franja · Mestni muzej Idrija",
+          "date": "",
+          "url": "https://www.pb-franja.si/en/explore-franja/they-worked-in-franja/",
+          "detail": {
+            "it": "La biografia museale di Danilo Šuligoj documenta che assistette Harold Adams, ex paziente, e che mantennero l’amicizia dopo la guerra.",
+            "en": "The museum biography of Danilo Šuligoj records that he cared for former patient Harold Adams and that they remained friends after the war.",
+            "sl": "Muzejski življenjepis Danila Šuligoja navaja, da je skrbel za nekdanjega pacienta Harolda Adamsa in da sta po vojni ostala prijatelja."
+          }
+        },
+        {
+          "title": "Partizanska bolnica Franja – Evropska antifašistična dediščina",
+          "url": "https://www.youtube.com/watch?v=4pWkjHoOLRw",
+          "by": "ZZB NOB Slovenije · Milojka Magajne",
+          "date": "2021-11-30",
+          "detail": {
+            "it": "Il film intreccia un’intervista del museo, ritratti d’archivio e le iscrizioni commemorative. Le riprese a colori appartengono alla narrazione del 2021.",
+            "en": "The film combines a museum interview, archival portraits and commemorative inscriptions. The colour footage belongs to the 2021 account.",
+            "sl": "Film povezuje muzejski intervju, arhivske portrete in spominske napise. Barvni posnetki so del pripovedi iz leta 2021."
+          }
+        },
+        {
+          "title": "Partizanska bolnica Franja – Evropska antifašistična dediščina · Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Partizanska_bolnica_Franja_-_Evropska_antifa%C5%A1isti%C4%8Dna_dedi%C5%A1%C4%8Dina.webm",
+          "by": "ZZB NOB Slovenije · Wikimedia Commons",
+          "date": "2021",
+          "detail": {
+            "it": "Copia integrale del film. La scheda riporta i formati disponibili e documenta la licenza CC BY 3.0 attribuita a ZZB NOB Slovenije.",
+            "en": "Full copy of the film. The record lists the available formats and documents the CC BY 3.0 licence with attribution to ZZB NOB Slovenije.",
+            "sl": "Celoten film. Na strani so navedeni razpoložljivi formati in licenca CC BY 3.0 z navedbo ZZB NOB Slovenije."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.pb-franja.si/spoznajte-franjo/franja-spomenik/",
+          "https://www.pb-franja.si/en/explore-franja/franja-a-monument-of-immovable-heritage/",
+          "https://www.pb-franja.si/it/incontra-franja/franja-monumento-del-patrimonio-immobiliare/"
+        ],
+        [
+          "https://www.pb-franja.si/spoznajte-franjo/franja-spomenik/",
+          "https://www.pb-franja.si/en/explore-franja/franja-a-monument-of-immovable-heritage/",
+          "https://www.pb-franja.si/it/incontra-franja/franja-monumento-del-patrimonio-immobiliare/",
+          "https://www.gov.si/en/news/2022-09-16-75-years-since-the-unification-of-most-of-primorska-with-slovenia/",
+          "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028028c6f9"
+        ],
+        [
+          "https://www.pb-franja.si/en/collection/fotografije-in-razglednice/",
+          "https://www.pb-franja.si/en/explore-franja/they-worked-in-franja/"
+        ]
+      ],
+      "film": {
+        "youtubeId": "4pWkjHoOLRw",
+        "durationSeconds": 319,
+        "title": {
+          "it": "Guardare Franja con Milojka Magajne",
+          "en": "A closer look at Franja with Milojka Magajne",
+          "sl": "Pogled na Franjo z Milojko Magajne"
+        },
+        "credit": {
+          "it": "Milojka Magajne, del Museo civico di Idria, racconta l’ospedale con fotografie d’archivio. Il film di ZZB NOB Slovenije dura 5 minuti e 19 secondi e ha sottotitoli inglesi impressi nell’immagine. Riprese e montaggio di Bojan Tavčar.",
+          "en": "Milojka Magajne of Idrija Municipal Museum recounts the hospital’s history using archive photographs. This film from ZZB NOB Slovenije runs for 5 minutes 19 seconds and has English subtitles on screen. Camera and editing by Bojan Tavčar.",
+          "sl": "Milojka Magajne iz Mestnega muzeja Idrija pripoveduje o bolnišnici ob arhivskih fotografijah. Film ZZB NOB Slovenije traja 5 minut in 19 sekund. Angleški podnapisi so del slike. Snemalec in montažer je Bojan Tavčar."
+        },
+        "moments": [
+          {
+            "seconds": 25,
+            "label": {
+              "it": "Milojka Magajne prende la parola",
+              "en": "Milojka Magajne introduces the hospital",
+              "sl": "Milojka Magajne spregovori o bolnišnici"
+            }
+          },
+          {
+            "seconds": 170,
+            "label": {
+              "it": "Due ritratti, Franja Bojc Bidovec e Viktor Volčjak",
+              "en": "Two portraits, Franja Bojc Bidovec and Viktor Volčjak",
+              "sl": "Dva portreta, Franja Bojc Bidovec in Viktor Volčjak"
+            }
+          },
+          {
+            "seconds": 220,
+            "label": {
+              "it": "I nomi sull’iscrizione commemorativa",
+              "en": "The names on the memorial inscription",
+              "sl": "Imena na spominskem napisu"
+            }
+          }
+        ]
+      },
+      "originals": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Partizanska_bolnica_Franja_-_Evropska_antifa%C5%A1isti%C4%8Dna_dedi%C5%A1%C4%8Dina.webm",
+          "label": {
+            "it": "Il film integrale su Wikimedia Commons",
+            "en": "The complete film on Wikimedia Commons",
+            "sl": "Celoten film na Wikimedia Commons"
+          },
+          "note": {
+            "it": "Qui puoi scegliere la risoluzione e scaricare il file con la licenza CC BY 3.0.",
+            "en": "This copy offers a choice of resolutions and a download under CC BY 3.0.",
+            "sl": "Tu lahko izberete ločljivost in prenesete datoteko z licenco CC BY 3.0."
+          }
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "franja-bojc-bidovec",
+      "name": "Franja Bojc Bidovec",
+      "placeId": "cerkno",
+      "era": "occupazioni",
+      "when": "1913–1985",
+      "publishedOn": "2026-12-02",
+      "useStudyImage": true,
+      "place": {
+        "it": "Nemška vas, Ribnica, Lubiana e Circhina",
+        "sl": "Nemška vas, Ribnica, Ljubljana in Cerkno",
+        "en": "Nemška vas, Ribnica, Ljubljana and Cerkno / Circhina"
+      },
+      "title": {
+        "it": "Franja Bojc Bidovec, medica e responsabile dell’ospedale",
+        "sl": "Franja Bojc Bidovec, zdravnica in upravnica bolnišnice",
+        "en": "Franja Bojc Bidovec, doctor and hospital manager"
+      },
+      "intro": {
+        "it": "La dottoressa Franja Bojc Bidovec lavorò come medica e chirurga nell’ospedale partigiano che porta il suo nome. La sua biografia unisce formazione medica, pratica civile e responsabilità di cura in anni di occupazioni e guerra.",
+        "sl": "Zdravnica Franja Bojc Bidovec je v partizanski bolnišnici, poimenovani po njej, delala kot zdravnica in kirurginja. Njena biografija povezuje medicinsko izobrazbo, civilno prakso in odgovornost za oskrbo v letih okupacij in vojne.",
+        "en": "Dr Franja Bojc Bidovec worked as a doctor and surgeon at the partisan hospital named after her. Her life connects medical training, civilian practice and responsibility for care during years of occupation and war."
+      },
+      "headings": [
+        {
+          "it": "Formazione e pratica medica",
+          "sl": "Izobrazba in zdravniško delo",
+          "en": "Medical training and practice"
+        },
+        {
+          "it": "Una dottoressa nella Slovenia occupata",
+          "sl": "Zdravnica v okupirani Sloveniji",
+          "en": "A doctor in occupied Slovenia"
+        },
+        {
+          "it": "Dirigere e curare a Franja",
+          "sl": "Vodenje in zdravljenje v Franji",
+          "en": "Managing and treating patients at Franja"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Nata nel 1913 a Nemška vas, vicino a Ribnica, Franja Bojc studiò medicina a Lubiana e proseguì la formazione a Belgrado e Zagabria, dove si laureò nel 1939. Lavorò prima a Bohinjska Bistrica e poi aprì uno studio medico a Ribnica: la sua esperienza professionale iniziò nella cura ordinaria delle persone, prima di proseguire in condizioni di guerra.",
+          "sl": "Franja Bojc se je rodila leta 1913 v Nemški vasi pri Ribnici. Medicino je študirala v Ljubljani, nato pa nadaljevala v Beogradu in Zagrebu, kjer je leta 1939 diplomirala. Najprej je delala v Bohinjski Bistrici, nato je odprla ambulanto v Ribnici; zdravniško pot je začela z vsakdanjo oskrbo ljudi.",
+          "en": "Born in 1913 in Nemška vas near Ribnica, Franja Bojc studied medicine in Ljubljana and continued her training in Belgrade and Zagreb, where she graduated in 1939. She worked first in Bohinjska Bistrica, then opened a medical practice in Ribnica. Her professional life began with everyday civilian care before the war changed her work."
+        },
+        {
+          "it": "Dal 1941 al 1943 lavorò come medico a Ribnica e curò anche i feriti partigiani. Le autorità italiane la arrestarono tre volte nel 1942–43 e la rilasciarono per mancanza di prove. Il dato colloca la sua vicenda personale nel contesto della repressione fascista descritta dal Museo di Idria per questa parte del Litorale sloveno.",
+          "sl": "Med letoma 1941 in 1943 je delala kot zdravnica v Ribnici in zdravila tudi ranjene partizane. Italijanske oblasti so jo v letih 1942–43 trikrat aretirale, nato pa zaradi pomanjkanja dokazov izpustile. Njena osebna izkušnja sodi v čas fašistične represije, ki jo za ta del Slovenskega primorja opisuje Mestni muzej Idrija.",
+          "en": "From 1941 to 1943 she practised medicine in Ribnica and also treated wounded partisans. Italian authorities arrested her three times in 1942–43 and released her for lack of evidence. Her experience belongs to the period of Fascist repression documented by the Idrija Museum for this part of the Slovene Littoral."
+        },
+        {
+          "it": "Iniziò a lavorare a Franja il 3 gennaio 1944. Le fonti la documentano come amministratrice, medica e chirurga dell’ospedale da gennaio 1944 a maggio 1945, senza precisare il giorno della nomina. Il 20 febbraio 1945 sposò il collega Franc Bidovec nell’ospedale; il museo conserva il verbale di matrimonio. Dopo la guerra diresse ospedali a Gorizia e Trieste e continuò la formazione in ginecologia.",
+          "sl": "V Franji je začela delati 3. januarja 1944. Viri jo navajajo kot upravnico, zdravnico in kirurginjo od januarja 1944 do maja 1945, ne da bi navedli točen dan imenovanja. S kolegom Francom Bidovcem se je poročila 20. februarja 1945 v bolnišnici; muzej hrani poročni zapisnik. Po vojni je vodila bolnišnici v Gorici in Trstu ter nadaljevala specializacijo iz ginekologije.",
+          "en": "She began working at Franja on 3 January 1944. Sources document her as manager, doctor and surgeon from January 1944 to May 1945, but do not give the exact day of her appointment. She married fellow physician Franc Bidovec at the hospital on 20 February 1945; the museum preserves the marriage record. After the war she managed hospitals in Gorizia and Trieste and continued her training in gynaecology."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bojc Bidovec, Franja (1913–1985)",
+          "by": "Slovenska biografija · Novi Slovenski biografski leksikon",
+          "date": "",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi1002570/",
+          "detail": {
+            "it": "Documenta nascita, studi, sedi di lavoro, arresti, incarico a Franja e carriera medica nel dopoguerra.",
+            "en": "Documents her birth, education, places of work, arrests, role at Franja and post-war medical career.",
+            "sl": "Dokumentira rojstvo, šolanje, delovna mesta, aretacije, vlogo v Franji in povojno zdravniško kariero."
+          }
+        },
+        {
+          "title": "20. stoletje – Obdobje vojn in družbenih sprememb",
+          "by": "Mestni muzej Idrija",
+          "date": "",
+          "url": "https://www.muzej-idrija-cerkno.si/zbirka/zgodovinska-zbirka/obdobje-nasilja-in-vojn-xx-stoletje/",
+          "detail": {
+            "it": "Inquadra nel contesto locale l’occupazione italiana, le politiche fasciste e l’occupazione tedesca dopo la capitolazione del 1943.",
+            "en": "Provides the local context of Italian occupation, Fascist policies and German occupation after Italy’s 1943 capitulation.",
+            "sl": "Ponuja lokalni okvir italijanske zasedbe, fašistične politike in nemške zasedbe po kapitulaciji Italije leta 1943."
+          }
+        },
+        {
+          "title": "They worked in Franja",
+          "by": "Partizanska bolnica Franja · Mestni muzej Idrija",
+          "date": "",
+          "url": "https://www.pb-franja.si/en/explore-franja/they-worked-in-franja/",
+          "detail": {
+            "it": "Fonte museale per la data di arrivo di Franja, il matrimonio nell’ospedale e i racconti del personale.",
+            "en": "Museum source for Franja’s arrival date, her hospital wedding and staff accounts.",
+            "sl": "Muzejski vir za Franjin prihod, poroko v bolnišnici in pričevanja osebja."
+          }
+        },
+        {
+          "title": "Documents · Franja Partisan Hospital Collection",
+          "by": "Partizanska bolnica Franja · Cerkno Museum",
+          "date": "",
+          "url": "https://www.pb-franja.si/en/collection/dokumenti/",
+          "detail": {
+            "it": "Il catalogo registra il verbale di matrimonio di Franja Bojc e Franc Bidovec del 20 febbraio 1945.",
+            "en": "The catalogue lists the marriage record of Franja Bojc and Franc Bidovec dated 20 February 1945.",
+            "sl": "Katalog navaja poročni zapisnik Franje Bojc in Franca Bidovca z dne 20. februarja 1945."
+          }
+        },
+        {
+          "title": "Franja Partisan Hospital Dr Franja Bojc Bidovec Photo archive.jpg",
+          "url": "https://culture.gov.si/en/File:Franja_Partisan_Hospital_Dr_Franja_Bojc_Bidovec_Photo_archive.jpg",
+          "by": "Culture.si",
+          "detail": {
+            "it": "Culture.si identifica la donna ritratta come Franja Bojc Bidovec. La scheda non indica quando fu scattata la fotografia né chi la scattò.",
+            "en": "Culture.si identifies the sitter as Franja Bojc Bidovec. The catalogue gives neither a date for the photograph nor the photographer’s name.",
+            "sl": "Culture.si portretiranko prepoznava kot Franjo Bojc Bidovec. Datum nastanka posnetka in ime fotografa v zapisu nista navedena."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi1002570/"
+        ],
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi1002570/",
+          "https://www.muzej-idrija-cerkno.si/zbirka/zgodovinska-zbirka/obdobje-nasilja-in-vojn-xx-stoletje/"
+        ],
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi1002570/",
+          "https://www.pb-franja.si/en/explore-franja/they-worked-in-franja/",
+          "https://www.pb-franja.si/en/collection/dokumenti/"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "Come una dottoressa arrivò a Franja",
+          "sl": "Kako je zdravnica prišla v Franjo",
+          "en": "How a doctor came to Franja"
+        },
+        "body": {
+          "it": "Franja Bojc Bidovec, nata nel 1913, si formò in medicina e lavorò prima a Bohinjska Bistrica e Ribnica. Dal gennaio 1944 al maggio 1945 fu amministratrice, medica e chirurga dell’ospedale partigiano nella gola Pasice; in seguito proseguì la carriera ospedaliera e la specializzazione in ginecologia.",
+          "sl": "Franja Bojc Bidovec, rojena leta 1913, se je izšolala za zdravnico in delala v Bohinjski Bistrici ter Ribnici. Od januarja 1944 do maja 1945 je bila upravnica, zdravnica in kirurginja partizanske bolnišnice v soteski Pasice; pozneje je nadaljevala bolnišnično delo in specializacijo iz ginekologije.",
+          "en": "Franja Bojc Bidovec, born in 1913, trained as a doctor and worked in Bohinjska Bistrica and Ribnica. From January 1944 to May 1945 she managed the partisan hospital in the Pasice gorge and worked as a doctor and surgeon; she later continued her hospital career and specialised in gynaecology."
+        },
+        "sourceUrl": "https://www.slovenska-biografija.si/oseba/sbi1002570/"
+      }
+    }
+  ],
+  "image": {
+    "src": "assets/franja-pasice-2007.webp",
+    "preview": {
+      "src": "assets/franja-pasice-2007-480.webp",
+      "width": 480,
+      "height": 360
+    },
+    "width": 1280,
+    "height": 960,
+    "title": {
+      "it": "Le baracche di Pasice prima dell’alluvione",
+      "en": "The Pasice cabins before the flood",
+      "sl": "Barake v soteski Pasice pred poplavo"
+    },
+    "creator": "Sl-Ziga (Žiga)",
+    "alt": {
+      "it": "Baracche in legno ai lati di uno spiazzo nella gola. Davanti alla panchina si vede un parapetto di legno.",
+      "en": "Timber cabins line a clearing in the gorge. A wooden railing runs in front of a bench.",
+      "sl": "Lesene barake ob jasi v soteski. Pred klopjo stoji lesena ograja."
+    },
+    "credit": {
+      "it": "Sl-Ziga fotografò le baracche il 15 settembre 2007. Tre giorni dopo un’alluvione investì la gola. La fotografia documenta l’aspetto dell’ospedale dopo decenni di manutenzioni.",
+      "en": "Sl-Ziga photographed the cabins on 15 September 2007. Three days later a flood swept through the gorge. The photograph shows the hospital after decades of maintenance.",
+      "sl": "Sl-Ziga je barake fotografiral 15. septembra 2007. Tri dni pozneje je sotesko prizadela poplava. Fotografija prikazuje bolnišnico po desetletjih vzdrževalnih del."
+    },
+    "shareSrc": "assets/franja-pasice-2007-social.jpg",
+    "shareAlt": {
+      "it": "Le baracche di Pasice prima dell’alluvione",
+      "en": "The Pasice cabins before the flood",
+      "sl": "Barake v soteski Pasice pred poplavo"
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Franja-vhod-16-9-7.jpg",
+    "license": "Public Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "catalogue": {
+      "id": "franja-pasice-settembre-2007",
+      "title": {
+        "it": "Le baracche di Pasice prima dell’alluvione",
+        "en": "The Pasice cabins before the flood",
+        "sl": "Barake v soteski Pasice pred poplavo"
+      },
+      "originalTitle": "Franja-vhod-16-9-7.jpg",
+      "by": "Sl-Ziga (Žiga)",
+      "date": "2007-09-15",
+      "topic": "Ritratti e luoghi",
+      "rights": {
+        "it": "L’autore ha rilasciato la fotografia nel pubblico dominio. L’atlante ne conserva l’inquadratura nelle pagine di lettura.",
+        "en": "The photographer released this image into the public domain. The reading pages retain the full frame.",
+        "sl": "Avtor je fotografijo dal v javno domeno. Na straneh za branje je prikazan celoten posnetek."
+      },
+      "note": {
+        "it": "Il museo ricostruisce le riparazioni dal 1949 in avanti. Questa veduta permette di datare ciò che compare nelle fotografie della gola.",
+        "en": "The museum traces repairs from 1949 onwards. This view gives a dated reference for interpreting photographs of the gorge.",
+        "sl": "Muzej opisuje obnovitvena dela od leta 1949 dalje. Ta datirani posnetek pomaga pri branju fotografij soteske."
+      },
+      "license": "Public Domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  }
+}

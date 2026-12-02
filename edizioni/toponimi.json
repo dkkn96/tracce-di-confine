@@ -812,6 +812,16 @@
         "Sesana",
         "Sežana"
       ]
+    },
+    {
+      "it": "Novacchi di Sotto",
+      "en": "Dolenji Novaki / Novacchi di Sotto",
+      "sl": "Dolenji Novaki",
+      "forms": [
+        "Novacchi di Sotto",
+        "Dolenji Novaki"
+      ],
+      "contextOnly": true
     }
   ],
   "protected": [

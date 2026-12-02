@@ -41,6 +41,7 @@ const satelliteMap = {
   spots: [
     {id:"gorizia",label:"Gorizia",lon:13.62381075,lat:45.94329995,lx:30,ly:5,align:"start",mobile:{lx:1.5,ly:14.2,align:"start"}},
     {id:"borovnica",label:"Borovnica",lon:14.36444,lat:45.91752,lx:48,ly:8,align:"start",mobile:{lx:98.5,ly:4,align:"end"}},
+    {id:"cerkno",label:"Circhina",mapLabels:{it:"Circhina",sl:"Cerkno",en:"Cerkno / Circhina"},lon:13.9833333,lat:46.1166667,lx:36,ly:10,align:"start",mobile:{lx:50,ly:14.2,align:"center"}},
     {id:"trieste",label:"Trieste",lon:13.7685138889,lat:45.6493166667,lx:34,ly:17,align:"start",mobile:{lx:1.5,ly:34.6,align:"start"}},
     {id:"basovizza",label:"Basovizza / Bazovica",mapLabels:{it:"Basovizza",sl:"Bazovica",en:"Basovizza"},lon:13.8639,lat:45.6439,lx:52,ly:19,align:"start",mobile:{lx:98.5,ly:28,align:"end"}},
     {id:"capodistria",label:"Capodistria",lon:13.7296,lat:45.54694,lx:29,ly:41,align:"end",mobile:{lx:1.5,ly:44.8,align:"start"}},
