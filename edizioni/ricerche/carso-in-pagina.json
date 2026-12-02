@@ -329,6 +329,118 @@
       }
     },
     {
+      "id": "indice-del-1927",
+      "years": "1927",
+      "placeId": "tomaj",
+      "people": [
+        "srecko-kosovel"
+      ],
+      "title": {
+        "it": "L’asterisco nell’indice di Kosovel",
+        "en": "An asterisk in Kosovel’s contents",
+        "sl": "Zvezdica v kazalu Kosovelovih pesmi"
+      },
+      "paragraphs": [
+        {
+          "it": "Per leggere la storia di Kraška jesen conviene tornare all’inizio del volume. Sotto il titolo Kazalo, «indice», una riga spiega che l’asterisco distingue le poesie pubblicate dal poeta stesso. In fondo alla pagina tre titoli si susseguono alle pagine 38, 39 e 40. Il primo e il terzo hanno l’asterisco. Quello di mezzo, Kraška jesen, ne è privo.",
+          "en": "To follow the publication history of Kraška jesen, turn back to the front of the book. Beneath Kazalo, meaning “contents”, a line explains that an asterisk marks poems published by the poet himself. Near the foot of the page, three consecutive titles are assigned to pages 38, 39 and 40. The first and third carry the mark. Kraška jesen, between them, has none.",
+          "sl": "Če hočemo slediti objavam Kraške jeseni, se vrnimo na začetek knjige. Pod naslovom Kazalo je pojasnilo, da zvezdica označuje pesmi, ki jih je objavil pesnik sam. Proti dnu strani so drug za drugim trije naslovi s številkami strani 38, 39 in 40. Prvi in tretji imata zvezdico. Vmesna Kraška jesen je nima."
+        },
+        {
+          "it": "Il segno registra una scelta del curatore Alfonz Gspan. Permette di dire come presentò la poesia ai lettori del 1927. Per stabilire quando Kosovel la scrisse servirebbe un’altra traccia, per esempio un manoscritto datato o una lettera. L’anno sul frontespizio data la raccolta.",
+          "en": "The mark records an editorial decision by Alfonz Gspan. It shows how he presented the poem to readers in 1927. Dating its composition would need another trace, such as a dated manuscript or a letter. The year on the title page dates the collection.",
+          "sl": "Znak priča o uredniški odločitvi Alfonza Gspana. Pove nam, kako je pesem predstavil bralcem leta 1927. Za datiranje nastanka bi potrebovali drugo sled, denimo datiran rokopis ali pismo. Letnica na naslovni strani datira zbirko."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Pesmi · Kazalo, str. 5",
+          "url": "https://www.dlib.si/stream/URN:NBN:SI:DOC-FCE150LV/399fd5bc-6dc2-46f8-a3e0-f7f15926d7d3/PDF#page=9",
+          "by": "Alfonz Gspan · Digitalna knjižnica Slovenije – dLib.si",
+          "date": "1927",
+          "detail": {
+            "it": "Nel PDF il foglio numerato 5 è la nona immagine. L’intestazione, la nota e i titoli sono leggibili nello stesso fotogramma.",
+            "en": "Printed page 5 is image 9 of the PDF. The heading, editorial note and entries are visible on the same scan.",
+            "sl": "Tiskana stran 5 je deveti posnetek v PDF-ju. Na istem posnetku so vidni naslov, pojasnilo in popis pesmi."
+          }
+        },
+        {
+          "title": "Pesmi · dLib.si",
+          "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-FCE150LV",
+          "by": "Srečko Kosovel · Alfonz Gspan · Narodna in univerzitetna knjižnica",
+          "date": "1927",
+          "detail": {
+            "it": "Scheda del volume: 94 pagine, pubblicato da Odbor za izdajo pesmi, conservato dalla NUK e digitalizzato nel progetto DEDI. Il record indica javna domena. Il PDF completo apre alla pagina digitale 43.",
+            "en": "Volume record: 94 pages, published by Odbor za izdajo pesmi, held by NUK and digitised through the DEDI project. The record marks it javna domena. The full PDF opens at digital page 43.",
+            "sl": "Zapis za knjigo: 94 strani, založnik Odbor za izdajo pesmi, izvor Narodna in univerzitetna knjižnica, digitalizirano v projektu DEDI. Zapis ima oznako javna domena. PDF vodi na digitalno stran 43."
+          }
+        }
+      ],
+      "facsimile": {
+        "src": "assets/kosovel-pesmi-1927-indice.webp",
+        "width": 1219,
+        "height": 1800,
+        "compact": false,
+        "title": {
+          "it": "Apri l’indice annotato di Pesmi",
+          "en": "Open the contents and its editorial note",
+          "sl": "Odpri kazalo z uredniškim pojasnilom"
+        },
+        "sourceLabel": {
+          "it": "Indice del 1927 · pagina stampata 5 · PDF p. 9",
+          "en": "1927 contents · printed page 5 · PDF p. 9",
+          "sl": "Kazalo iz leta 1927 · tiskana stran 5 · PDF str. 9"
+        },
+        "alt": {
+          "it": "Pagina 5 di Pesmi. Sotto il titolo Kazalo si trova una nota tra parentesi. Alcune voci hanno un asterisco. Fra due voci contrassegnate compare Kraška jesen, a pagina 39.",
+          "en": "Page 5 of Pesmi. A note in brackets follows the heading Kazalo. Some entries have an asterisk. Kraška jesen, page 39, falls between two marked entries.",
+          "sl": "Peta stran zbirke Pesmi. Pod naslovom Kazalo je pojasnilo v oklepaju. Nekateri naslovi so označeni z zvezdico. Med dvema označenima naslovoma je Kraška jesen s številko strani 39."
+        },
+        "caption": {
+          "it": "Prima pagina dell’indice di Pesmi, Lubiana, 1927. La nota sotto il titolo spiega il segno tipografico usato accanto a una parte delle poesie. Digitalna knjižnica Slovenije – dLib.si.",
+          "en": "First contents page of Pesmi, Ljubljana, 1927. The note beneath the heading explains the symbol beside some poem titles. Digitalna knjižnica Slovenije – dLib.si.",
+          "sl": "Prva stran kazala v zbirki Pesmi, Ljubljana, 1927. Opomba pod naslovom pojasnjuje znak ob nekaterih pesmih. Digitalna knjižnica Slovenije – dLib.si."
+        },
+        "url": "https://www.dlib.si/stream/URN:NBN:SI:DOC-FCE150LV/399fd5bc-6dc2-46f8-a3e0-f7f15926d7d3/PDF#page=9",
+        "license": "Public Domain Mark 1.0",
+        "licenseUrl": "https://www.dlib.si/Rights.aspx?q=PDM",
+        "catalogue": {
+          "id": "kosovel-pesmi-1927-kazalo",
+          "originalTitle": "Srečko Kosovel, Pesmi, Kazalo, str. 5",
+          "title": {
+            "it": "L’asterisco nell’indice di Pesmi",
+            "en": "The asterisk in the contents of Pesmi",
+            "sl": "Zvezdica v kazalu zbirke Pesmi"
+          },
+          "by": "Srečko Kosovel · Alfonz Gspan · Digitalna knjižnica Slovenije – dLib.si",
+          "date": "1927",
+          "topic": "Giornali e libri",
+          "note": {
+            "it": "La nota sopra l’indice distingue i testi che, secondo il curatore, il poeta aveva pubblicato personalmente.",
+            "en": "The note above the contents identifies the poems that the editor understood Kosovel had published himself.",
+            "sl": "Opomba nad kazalom pojasnjuje, katere pesmi je po urednikovih podatkih objavil pesnik sam."
+          },
+          "rights": {
+            "it": "Il record dLib reca il marchio javna domena e la pagina ufficiale consente il riuso con credito a Digitalna knjižnica Slovenije – dLib.si. Il colophon cartaceo del 1927 conserva un avviso storico di diritti riservati.",
+            "en": "The dLib record carries the javna domena mark, and the official page allows reuse with credit to Digitalna knjižnica Slovenije – dLib.si. The 1927 printed colophon retains a historical rights-reserved notice.",
+            "sl": "Zapis dLib.si ima oznako javna domena, uradna stran pa dovoljuje ponovno uporabo z navedbo vira Digitalna knjižnica Slovenije – dLib.si. V tiskanem kolofonu iz leta 1927 je še zgodovinska navedba o pridržanih pravicah."
+          },
+          "license": "Public Domain Mark 1.0",
+          "licenseUrl": "https://www.dlib.si/Rights.aspx?q=PDM"
+        }
+      },
+      "extraRoutes": [
+        {
+          "href": "studi/carso-in-pagina/index.html#documento-tomaj",
+          "title": {
+            "it": "Apri la poesia a pagina 39",
+            "en": "Open the poem on page 39",
+            "sl": "Odpri pesem na strani 39"
+          }
+        }
+      ]
+    },
+    {
       "id": "pesem-s-krasa-manuscript",
       "years": "19??",
       "placeId": "tomaj",
@@ -394,14 +506,14 @@
       },
       "paragraphs": [
         {
-          "it": "Alla fine del libro di Slataper il verbo volere apre una prospettiva comune rivolta al futuro. Nella seconda strofa di Kosovel, la prima persona plurale colloca invece chi parla in un posto preciso, la vigna. Gli altri sono altrove. Nei due passi il Carso diventa un luogo dal quale si può parlare insieme a qualcuno. Cambia la risposta alla domanda più semplice, chi è qui con me?",
-          "en": "At the end of Slataper’s book the verb “want” looks towards a shared future. In Kosovel’s second stanza the first-person plural locates the speakers in a particular place, the vineyard. The others are somewhere else. In both passages the Karst is a place from which a voice can speak for more than one person. What changes is the answer to a simple question. Who is here with me?",
-          "sl": "Na koncu Slataperjeve knjige glagol hoteti izraža željo po skupni prihodnosti. V drugi Kosovelovi kitici prva oseba množine govorce postavi v določen prostor, v vinograd. Drugi so drugje. V obeh odlomkih Kras postane kraj, od koder lahko nekdo spregovori v imenu več ljudi. Razlikujeta se odgovora na preprosto vprašanje, kdo je tukaj z menoj."
+          "it": "Alla fine del libro di Slataper ci sono due gruppi. Chi parla tende la mano, chiede giustizia e spera che qualcuno ricambi il gesto. Il «noi» dell’ultima riga si capisce meglio se si cerca il «voi» delle righe precedenti. Nella poesia di Kosovel «mi smo v vinogradu» significa «noi siamo nella vigna». Qui il pronome indica anzitutto il luogo in cui si trovano le persone che guardano.",
+          "en": "Two groups appear on Slataper’s final page. The speakers extend a hand, ask for justice and hope for an answer. “We want to love and work” takes on a different weight once we notice the plural “you” in the preceding lines. In Kosovel’s poem, “mi smo v vinogradu” means “we are in the vineyard”. Here the pronoun first tells us where the people looking out across the landscape are standing.",
+          "sl": "Na zadnji strani Slataperjeve knjige nastopata dve skupini. Govorci ponujajo roko, prosijo za pravičnost in upajo na odgovor. Stavek »Želimo ljubiti in delati« dobi drugačen pomen, ko v prejšnjih vrsticah opazimo, na koga se obračajo. Kosovel z besedami »mi smo v vinogradu« najprej pove, kje stojijo ljudje, ki opazujejo pokrajino."
         },
         {
-          "it": "Anche i libri hanno due storie. Slataper vide Il mio Carso uscire a Firenze nel 1912. Il volume di Kosovel uscì a Lubiana nel 1927, un anno dopo la sua morte. Nell’indice il curatore distingue con un asterisco i componimenti che il poeta aveva pubblicato in vita. La voce Kraška jesen è priva di quel segno. È un dettaglio dell’esemplare che una trascrizione isolata della poesia può facilmente perdere.",
-          "en": "The books themselves have different histories. Slataper saw Il mio Carso appear in Florence in 1912. Kosovel’s volume was published in Ljubljana in 1927, the year after his death. In the contents an asterisk marks poems the poet had published during his lifetime. The entry for Kraška jesen has no such mark. That detail of the book is easy to lose when a poem is copied on its own.",
-          "sl": "Različni sta tudi zgodbi obeh knjig. Slataper je leta 1912 dočakal izid knjige Il mio Carso v Firencah. Kosovelove Pesmi so izšle v Ljubljani leta 1927, leto po njegovi smrti. Urednik je v kazalu z zvezdico označil pesmi, ki jih je objavil že pesnik sam. Ob naslovu Kraška jesen zvezdice ni. Pri prepisu posamezne pesmi se takšna podrobnost zlahka izgubi."
+          "it": "Anche i libri hanno due storie. Slataper vide Il mio Carso uscire a Firenze nel 1912. La pagina di Kosovel arrivò in questa raccolta l’anno dopo la sua morte, in un ordine scelto da altri. Leggere le due voci insieme richiede anche questo dato su come sono arrivate fino a noi.",
+          "en": "The books also have different histories. Slataper saw Il mio Carso published in Florence in 1912. Kosovel’s page appeared in this collection the year after his death, in a sequence chosen by others. Reading the voices together means taking account of how each reached us.",
+          "sl": "Tudi knjigi imata različni zgodbi. Slataper je leta 1912 dočakal izid knjige Il mio Carso v Firencah. Kosovelova pesem je v tej zbirki izšla leto po njegovi smrti, v zaporedju, ki so ga izbrali drugi. Ko glasova beremo skupaj, je pomembno vedeti tudi, kako sta prišla do nas."
         }
       ],
       "evidence": [
@@ -446,11 +558,85 @@
             "en": "Volume record: 94 pages, published by Odbor za izdajo pesmi, held by NUK and digitised through the DEDI project. The record marks it javna domena. The full PDF opens at digital page 43.",
             "sl": "Zapis za knjigo: 94 strani, založnik Odbor za izdajo pesmi, izvor Narodna in univerzitetna knjižnica, digitalizirano v projektu DEDI. Zapis ima oznako javna domena. PDF vodi na digitalno stran 43."
           }
+        },
+        {
+          "title": "Il mio carso · OPAL Libri Antichi / Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Slataper_-_Il_mio_carso,_1912.djvu",
+          "by": "OPAL Libri Antichi · Wikimedia Commons",
+          "date": "1912",
+          "detail": {
+            "it": "La scheda del volume identifica l’editore fiorentino, il progetto di digitalizzazione e lo stato dei diritti.",
+            "en": "The volume record identifies the Florentine publisher, the digitisation project and the rights status.",
+            "sl": "Zapis knjige navaja florentinskega založnika, projekt digitalizacije in status avtorskih pravic."
+          }
         }
       ],
       "people": [
         "scipio-slataper",
         "srecko-kosovel"
+      ],
+      "facsimile": {
+        "src": "assets/slataper-carso-1912-p124.webp",
+        "width": 1280,
+        "height": 1782,
+        "compact": false,
+        "title": {
+          "it": "Apri l’ultima pagina di Slataper",
+          "en": "Open Slataper’s final page",
+          "sl": "Odpri zadnjo stran Slataperjeve knjige"
+        },
+        "sourceLabel": {
+          "it": "Scansione e trascrizione della pagina 124",
+          "en": "Scan and transcription of page 124",
+          "sl": "Sken in prepis strani 124"
+        },
+        "alt": {
+          "it": "Pagina ingiallita con il numero 124 in alto. Le ultime sei righe del libro lasciano vuota gran parte del foglio.",
+          "en": "Yellowed page numbered 124 at the top. The final six lines of the book leave most of the sheet blank.",
+          "sl": "Porumenela stran s številko 124 pri vrhu. Pod zadnjimi šestimi vrsticami knjige ostane večina lista prazna."
+        },
+        "caption": {
+          "it": "Scipio Slataper, Il mio Carso, Firenze, Libreria della Voce, 1912. Il numero impresso sulla carta è 124. Nel volume digitalizzato da OPAL Libri Antichi questa è l’immagine 123.",
+          "en": "Scipio Slataper, Il mio Carso, Florence, Libreria della Voce, 1912. The printed page is numbered 124. It is image 123 in the volume digitised by OPAL Libri Antichi.",
+          "sl": "Scipio Slataper, Il mio Carso, Firence, Libreria della Voce, 1912. Tiskana stran ima številko 124. V izvodu, ki ga je digitaliziral projekt OPAL Libri Antichi, je to posnetek 123."
+        },
+        "url": "https://it.wikisource.org/wiki/Pagina:Slataper_-_Il_mio_carso,_1912.djvu/123",
+        "license": "Public Domain Mark 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "catalogue": {
+          "id": "slataper-carso-1912-p124",
+          "originalTitle": "Scipio Slataper, Il mio Carso, p. 124",
+          "title": {
+            "it": "L’ultima pagina di Il mio Carso",
+            "en": "The final page of Il mio Carso",
+            "sl": "Zadnja stran knjige Il mio Carso"
+          },
+          "by": "Scipio Slataper · Libreria della Voce",
+          "date": "1912",
+          "topic": "Giornali e libri",
+          "note": {
+            "it": "Prima della frase conclusiva il narratore si rivolge a un «voi». Nella scansione si può seguire il passaggio da chi tende la mano a chi dovrebbe riceverla.",
+            "en": "Before the closing sentence the narrator addresses a plural “you”. The scan lets readers trace the exchange between the people extending a hand and those invited to take it.",
+            "sl": "Pred zadnjim stavkom se pripovedovalec obrača na skupino ljudi. Na skenu lahko sledimo prehodu od tistih, ki ponujajo roko, k tistim, ki naj bi jo sprejeli."
+          },
+          "rights": {
+            "it": "La prima edizione e la sua riproduzione meccanica sono in pubblico dominio secondo la scheda del volume su Wikimedia Commons.",
+            "en": "Wikimedia Commons identifies both the first edition and its mechanical reproduction as public domain.",
+            "sl": "Po zapisu na Wikimedia Commons sta prva izdaja in njena mehanska reprodukcija v javni domeni."
+          },
+          "license": "Public Domain Mark 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+        }
+      },
+      "extraRoutes": [
+        {
+          "href": "studi/carso-in-pagina/index.html#documento-tomaj",
+          "title": {
+            "it": "Confronta la pagina della vigna",
+            "en": "Compare the vineyard page",
+            "sl": "Primerjaj s stranjo o vinogradu"
+          }
+        }
       ]
     }
   ],

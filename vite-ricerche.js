@@ -565,6 +565,10 @@ const researchConnections = {
       "title": "La vigna in Kraška jesen"
     },
     {
+      "href": "studi/carso-in-pagina/index.html#indice-del-1927",
+      "title": "L’asterisco nell’indice di Kosovel"
+    },
+    {
       "href": "studi/carso-in-pagina/index.html#pesem-s-krasa-manuscript",
       "title": "Un manoscritto e due poesie sui pini"
     },
@@ -581,6 +585,10 @@ const researchConnections = {
     {
       "href": "studi/carso-in-pagina/index.html#tomaj",
       "title": "La vigna in Kraška jesen"
+    },
+    {
+      "href": "studi/carso-in-pagina/index.html#indice-del-1927",
+      "title": "L’asterisco nell’indice di Kosovel"
     },
     {
       "href": "studi/carso-in-pagina/index.html#pesem-s-krasa-manuscript",
@@ -1266,6 +1274,42 @@ const researchDocuments = [
       }
     ],
     "rightsNote": "Il record dLib reca il marchio javna domena e la pagina ufficiale consente il riuso con credito a Digitalna knjižnica Slovenije – dLib.si. Il colophon cartaceo del 1927 conserva un avviso storico di diritti riservati."
+  },
+  {
+    "id": "kosovel-pesmi-1927-kazalo",
+    "title": "L’asterisco nell’indice di Pesmi",
+    "date": "1927",
+    "plates": [
+      "studio-carso-in-pagina-indice-del-1927"
+    ],
+    "sourceId": "ricerca-0925da7f16f87d",
+    "topic": "Giornali e libri",
+    "note": "La nota sopra l’indice distingue i testi che, secondo il curatore, il poeta aveva pubblicato personalmente.",
+    "related": [
+      {
+        "href": "studi/carso-in-pagina/index.html#indice-del-1927",
+        "label": "L’asterisco nell’indice di Kosovel"
+      }
+    ],
+    "rightsNote": "Il record dLib reca il marchio javna domena e la pagina ufficiale consente il riuso con credito a Digitalna knjižnica Slovenije – dLib.si. Il colophon cartaceo del 1927 conserva un avviso storico di diritti riservati."
+  },
+  {
+    "id": "slataper-carso-1912-p124",
+    "title": "L’ultima pagina di Il mio Carso",
+    "date": "1912",
+    "plates": [
+      "studio-carso-in-pagina-due-pagine"
+    ],
+    "sourceId": "ricerca-e1f791c7cdf638",
+    "topic": "Giornali e libri",
+    "note": "Prima della frase conclusiva il narratore si rivolge a un «voi». Nella scansione si può seguire il passaggio da chi tende la mano a chi dovrebbe riceverla.",
+    "related": [
+      {
+        "href": "studi/carso-in-pagina/index.html#due-pagine",
+        "label": "Chi è il «noi» nelle due pagine?"
+      }
+    ],
+    "rightsNote": "La prima edizione e la sua riproduzione meccanica sono in pubblico dominio secondo la scheda del volume su Wikimedia Commons."
   },
   {
     "id": "calindaru-1905",
@@ -3338,6 +3382,14 @@ const researchDocuments = [
     "origin": "La pagina dLib dice che i materiali marcati javna domena sono riutilizzabili, anche per scopi commerciali; per ogni riproduzione va citata Digitalna knjižnica Slovenije – dLib.si.",
     "link": "Apri la fonte"
   },
+  "ricerca-0925da7f16f87d": {
+    "title": "Pesmi · Kazalo, str. 5",
+    "url": "https://www.dlib.si/stream/URN:NBN:SI:DOC-FCE150LV/399fd5bc-6dc2-46f8-a3e0-f7f15926d7d3/PDF#page=9",
+    "by": "Alfonz Gspan · Digitalna knjižnica Slovenije – dLib.si",
+    "date": "1927",
+    "origin": "Nel PDF il foglio numerato 5 è la nona immagine. L’intestazione, la nota e i titoli sono leggibili nello stesso fotogramma.",
+    "link": "Apri la fonte"
+  },
   "ricerca-8e8fc06e6c59e5": {
     "title": "Pesem s Krasa · Rokopisi Srečka Kosovela",
     "url": "https://www.dlib.si/details/URN:NBN:SI:IMG-NUENYA4J",
@@ -3360,6 +3412,14 @@ const researchDocuments = [
     "by": "Srečko Kosovel · Alfonz Gspan",
     "date": "1927",
     "origin": "La pagina stampata 46 del volume è la p. 50 del PDF. Il testo è diverso dal manoscritto Pesem s Krasa; la relazione tra i due non è documentata dalla scheda NUK.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e1183ef72961c8": {
+    "title": "Il mio carso · OPAL Libri Antichi / Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Slataper_-_Il_mio_carso,_1912.djvu",
+    "by": "OPAL Libri Antichi · Wikimedia Commons",
+    "date": "1912",
+    "origin": "La scheda del volume identifica l’editore fiorentino, il progetto di digitalizzazione e lo stato dei diritti.",
     "link": "Apri la fonte"
   },
   "ricerca-b6f0b32b807661": {
@@ -6875,6 +6935,38 @@ const researchDocuments = [
     "license": {
       "label": "Public Domain Mark 1.0",
       "url": "https://www.dlib.si/Rights.aspx?q=PDM"
+    }
+  },
+  "studio-carso-in-pagina-indice-del-1927": {
+    "src": "assets/kosovel-pesmi-1927-indice.webp",
+    "width": 1219,
+    "height": 1800,
+    "url": "https://www.dlib.si/stream/URN:NBN:SI:DOC-FCE150LV/399fd5bc-6dc2-46f8-a3e0-f7f15926d7d3/PDF#page=9",
+    "title": "L’asterisco nell’indice di Pesmi",
+    "alt": "Pagina 5 di Pesmi. Sotto il titolo Kazalo si trova una nota tra parentesi. Alcune voci hanno un asterisco. Fra due voci contrassegnate compare Kraška jesen, a pagina 39.",
+    "caption": "Prima pagina dell’indice di Pesmi, Lubiana, 1927. La nota sotto il titolo spiega il segno tipografico usato accanto a una parte delle poesie. Digitalna knjižnica Slovenije – dLib.si.",
+    "credit": "Srečko Kosovel · Alfonz Gspan · Digitalna knjižnica Slovenije – dLib.si",
+    "sourceId": "ricerca-0925da7f16f87d",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public Domain Mark 1.0",
+      "url": "https://www.dlib.si/Rights.aspx?q=PDM"
+    }
+  },
+  "studio-carso-in-pagina-due-pagine": {
+    "src": "assets/slataper-carso-1912-p124.webp",
+    "width": 1280,
+    "height": 1782,
+    "url": "https://it.wikisource.org/wiki/Pagina:Slataper_-_Il_mio_carso,_1912.djvu/123",
+    "title": "L’ultima pagina di Il mio Carso",
+    "alt": "Pagina ingiallita con il numero 124 in alto. Le ultime sei righe del libro lasciano vuota gran parte del foglio.",
+    "caption": "Scipio Slataper, Il mio Carso, Firenze, Libreria della Voce, 1912. Il numero impresso sulla carta è 124. Nel volume digitalizzato da OPAL Libri Antichi questa è l’immagine 123.",
+    "credit": "Scipio Slataper · Libreria della Voce",
+    "sourceId": "ricerca-e1f791c7cdf638",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public Domain Mark 1.0",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
     }
   },
   "studio-voci-istriane": {
