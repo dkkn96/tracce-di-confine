@@ -207,7 +207,7 @@ async function checkNamesAndReadingLink(page, lang) {
 async function checkJourney(browser, lang, javascriptEnabled) {
   const context = await browser.newContext({
     viewport: { width: 375, height: 900 },
-    javaScriptEnabled,
+    javaScriptEnabled: javascriptEnabled,
     locale: lang,
     serviceWorkers: 'block'
   });
