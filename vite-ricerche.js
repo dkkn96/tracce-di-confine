@@ -101,61 +101,27 @@ const researchConnections = {
     {
       "href": "studi/bambini-esuli-di-pola/index.html#egea-haffner",
       "title": "Egea Haffner, la bambina con la valigia"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#gorizia-2023",
+      "title": "Da un ricettario a un incontro a Gorizia"
     }
   ],
   "vite/lidia-bastianich": [
     {
       "href": "studi/bambini-esuli-di-pola/index.html#lidia-bastianich",
       "title": "La finestra del campo profughi"
-    }
-  ],
-  "luoghi/grado": [
-    {
-      "href": "studi/grado-profughi/index.html#villa-teresa",
-      "title": "Gli aquiloni dietro Villa Teresa"
     },
     {
-      "href": "studi/grado-profughi/index.html#villa-minerva",
-      "title": "Due sedie a Villa Minerva"
-    },
-    {
-      "href": "studi/grado-profughi/index.html#il-limite-di-144",
-      "title": "Che cosa misurava il numero 144"
-    },
-    {
-      "href": "studi/grado-profughi/index.html#le-carte-del-comune",
-      "title": "Affitti e poderi nelle carte del Comune"
-    },
-    {
-      "href": "studi/grado-profughi/index.html#voci-in-scena",
-      "title": "La voce di Tullio, vent’anni di distanza"
-    },
-    {
-      "href": "studi/pola-in-un-disco/index.html#venezia-grado-brindisi",
-      "title": "Francobolli, una chitarra e il collegio"
-    },
-    {
-      "href": "studi/nomi/index.html#grado",
-      "title": "Repertorio dei nomi dei luoghi"
-    }
-  ],
-  "vite/tullio-svettini": [
-    {
-      "href": "studi/grado-profughi/index.html#villa-teresa",
-      "title": "Gli aquiloni dietro Villa Teresa"
-    },
-    {
-      "href": "studi/grado-profughi/index.html#voci-in-scena",
-      "title": "La voce di Tullio, vent’anni di distanza"
-    }
-  ],
-  "vite/claudio-giraldi": [
-    {
-      "href": "studi/grado-profughi/index.html#villa-minerva",
-      "title": "Due sedie a Villa Minerva"
+      "href": "studi/bambini-esuli-di-pola/index.html#gorizia-2023",
+      "title": "Da un ricettario a un incontro a Gorizia"
     }
   ],
   "luoghi/gorizia": [
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#gorizia-2023",
+      "title": "Da un ricettario a un incontro a Gorizia"
+    },
     {
       "href": "studi/grado-profughi/index.html#cercare-una-famiglia",
       "title": "Cercare le tracce di una famiglia"
@@ -323,6 +289,52 @@ const researchConnections = {
     {
       "href": "studi/nomi/index.html#gorizia",
       "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "luoghi/grado": [
+    {
+      "href": "studi/grado-profughi/index.html#villa-teresa",
+      "title": "Gli aquiloni dietro Villa Teresa"
+    },
+    {
+      "href": "studi/grado-profughi/index.html#villa-minerva",
+      "title": "Due sedie a Villa Minerva"
+    },
+    {
+      "href": "studi/grado-profughi/index.html#il-limite-di-144",
+      "title": "Che cosa misurava il numero 144"
+    },
+    {
+      "href": "studi/grado-profughi/index.html#le-carte-del-comune",
+      "title": "Affitti e poderi nelle carte del Comune"
+    },
+    {
+      "href": "studi/grado-profughi/index.html#voci-in-scena",
+      "title": "La voce di Tullio, vent’anni di distanza"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#venezia-grado-brindisi",
+      "title": "Francobolli, una chitarra e il collegio"
+    },
+    {
+      "href": "studi/nomi/index.html#grado",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/tullio-svettini": [
+    {
+      "href": "studi/grado-profughi/index.html#villa-teresa",
+      "title": "Gli aquiloni dietro Villa Teresa"
+    },
+    {
+      "href": "studi/grado-profughi/index.html#voci-in-scena",
+      "title": "La voce di Tullio, vent’anni di distanza"
+    }
+  ],
+  "vite/claudio-giraldi": [
+    {
+      "href": "studi/grado-profughi/index.html#villa-minerva",
+      "title": "Due sedie a Villa Minerva"
     }
   ],
   "vite/alojzija-cebron": [
@@ -883,6 +895,10 @@ const researchConnections = {
     {
       "href": "studi/tabacco-adriatico/index.html#renata-budicin",
       "title": "Le scarpe di Libera nel conto dell’assistenza"
+    },
+    {
+      "href": "studi/confronti/index.html#tromba-ricordo-e-tracce",
+      "title": "Quando Francesco seppe di Vines"
     },
     {
       "href": "studi/nomi/index.html#rovigno",
@@ -1499,6 +1515,12 @@ const researchConnections = {
       "title": "Tre date per una medaglia"
     }
   ],
+  "vite/francesco-tromba": [
+    {
+      "href": "studi/confronti/index.html#tromba-ricordo-e-tracce",
+      "title": "Quando Francesco seppe di Vines"
+    }
+  ],
   "vite/riccardo-zanella": [
     {
       "href": "studi/trattati/index.html#rapallo",
@@ -1590,6 +1612,12 @@ const researchConnections = {
       "href": "studi/nomi/index.html#volosca",
       "title": "Repertorio dei nomi dei luoghi"
     }
+  ],
+  "vite/veniero-venier": [
+    {
+      "href": "studi/lessico/index.html#esodo-opzione",
+      "title": "Esodo e opzione: un processo e una procedura"
+    }
   ]
 };
 const placeStudyGuides = {
@@ -1623,17 +1651,11 @@ const placeStudyGuides = {
       "href": "studi/lessico/index.html#esodo-opzione"
     }
   ],
-  "grado": [
-    {
-      "title": "Grado, le stanze dei profughi",
-      "href": "studi/grado-profughi/index.html#villa-teresa"
-    },
-    {
-      "title": "Sergio Endrigo, Pola in un disco",
-      "href": "studi/pola-in-un-disco/index.html#venezia-grado-brindisi"
-    }
-  ],
   "gorizia": [
+    {
+      "title": "Lasciare Pola da bambini",
+      "href": "studi/bambini-esuli-di-pola/index.html#gorizia-2023"
+    },
     {
       "title": "Grado, le stanze dei profughi",
       "href": "studi/grado-profughi/index.html#cercare-una-famiglia"
@@ -1677,6 +1699,16 @@ const placeStudyGuides = {
     {
       "title": "Contare le lingue nel 1910",
       "href": "studi/censimento-1910/index.html#gorizia"
+    }
+  ],
+  "grado": [
+    {
+      "title": "Grado, le stanze dei profughi",
+      "href": "studi/grado-profughi/index.html#villa-teresa"
+    },
+    {
+      "title": "Sergio Endrigo, Pola in un disco",
+      "href": "studi/pola-in-un-disco/index.html#venezia-grado-brindisi"
     }
   ],
   "zara": [
@@ -1835,6 +1867,10 @@ const placeStudyGuides = {
     {
       "title": "Le tabacchine fra Rovigno, Pola e l’Italia",
       "href": "studi/tabacco-adriatico/index.html#rovigno-1872"
+    },
+    {
+      "title": "Quando le fonti danno date diverse",
+      "href": "studi/confronti/index.html#tromba-ricordo-e-tracce"
     }
   ],
   "pirano": [
@@ -2801,6 +2837,24 @@ const researchDocuments = [
     "rightsNote": "La Library of Congress indica nessuna restrizione nota e dichiara che i negativi FSA/OWI sono nel pubblico dominio e liberi da usare e riutilizzare. Credito: Library of Congress, Prints and Photographs Division, FSA/OWI. File scaricato senza modifiche."
   },
   {
+    "id": "primorski-list-gorica-1906",
+    "title": "L’appello del Primorski list",
+    "date": "1906-07-12",
+    "plates": [
+      "studio-una-piazza-due-stati-primorski-list-appello-1906"
+    ],
+    "sourceId": "ricerca-9c072ce12a3d67",
+    "topic": "Giornali e libri",
+    "note": "L’appello uscì una settimana prima del viaggio inaugurale. Il lettore può confrontare la frase citata con il testo che la precede nella colonna.",
+    "related": [
+      {
+        "href": "studi/una-piazza-due-stati/index.html#documento-primorski-list-appello-1906",
+        "label": "Due giornali sloveni davanti al nome della stazione"
+      }
+    ],
+    "rightsNote": "Europeana registra la digitalizzazione dLib.si con il marchio di pubblico dominio. Qui si riproducono un dettaglio e il PDF originale di quattro pagine."
+  },
+  {
     "id": "grazer-tagblatt-ferrovia-1906",
     "title": "La prima pagina del Grazer Tagblatt",
     "date": "1906-07-19",
@@ -3169,6 +3223,30 @@ const researchDocuments = [
     "by": "Corrado Premuda · Il Piccolo",
     "date": "24 settembre 2021",
     "origin": "Il titolo attribuisce a Bastianich due anni in un campo profughi a Trieste; l’anteprima accessibile dice che era profuga in città a dieci anni. Il resto dell’articolo è riservato agli abbonati.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ee8e976e835b25": {
+    "title": "Concorso nazionale «10 febbraio» 2020–2021. Elenco scuole vincitrici",
+    "url": "https://scuolaeconfineorientale.it/2021/premiati2021.php",
+    "by": "Scuola e confine orientale · Ministero dell’Istruzione",
+    "date": "2021",
+    "origin": "La motivazione della giuria per la scuola Ascoli identifica il diario e il ricettario realizzati dalla classe.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7039f51ec6bd74": {
+    "title": "èStoria 2023. Donne dell’esodo istriano",
+    "url": "https://www.storiairreer.it/sites/default/files/convegni/2023%2005%2022%20eStoria-donne-2023.pdf#page=39",
+    "by": "èStoria · XIX Festival internazionale della Storia",
+    "date": "2023",
+    "origin": "Programma della domenica pomeriggio. A pagina 39 del PDF si trovano l’aula, l’orario, le tre relatrici e la coordinatrice.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7195c9c199ba26": {
+    "title": "Donne dell’esodo istriano: Lidia, Erminia ed Egea",
+    "url": "https://www.anvgd.it/donne-dellesodo-istriano-lidia-erminia-ed-egea/",
+    "by": "Lorenzo Salimbeni · ANVGD",
+    "date": "2023",
+    "origin": "Il resoconto dell’associazione che organizzò l’incontro riferisce l’intervento dei due studenti e le testimonianze di Erminia Dionis Bernobi ed Egea Haffner. La didascalia identifica le quattro donne nella fotografia di gruppo.",
     "link": "Apri la fonte"
   },
   "ricerca-ed92b386838d9a": {
@@ -7576,12 +7654,20 @@ const researchDocuments = [
     "origin": "L’articolo ricostruisce la disputa sulle lingue dei cartelli. La sua data per l’inaugurazione va confrontata con i resoconti del luglio 1906.",
     "link": "Apri la fonte"
   },
-  "ricerca-4e07d96066488d": {
+  "ricerca-1041d0e94a2542": {
     "title": "Slovenci, pozor!",
-    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-LVZIPKN9/de61f598-53d0-46be-b59a-0688e42dae29/PDF#page=1",
+    "url": "https://web.archive.org/web/20230712112121id_/http://www.dlib.si/stream/URN:NBN:SI:DOC-LVZIPKN9/de61f598-53d0-46be-b59a-0688e42dae29/PDF#page=1",
     "by": "Primorski list · Digitalna knjižnica Slovenije",
     "date": "1906-07-12",
     "origin": "Il numero 28 apre con la protesta per il nome della stazione e la proposta di astenersi dal ricevimento.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9c072ce12a3d67": {
+    "title": "Primorski list, št. 28",
+    "url": "https://www.europeana.eu/item/2020128/URN_NBN_SI_doc_LVZIPKN9",
+    "by": "Narodna in univerzitetna knjižnica · Europeana",
+    "date": "12 luglio 1906",
+    "origin": "Europeana registra la digitalizzazione dLib.si con il marchio di pubblico dominio. Qui si riproducono un dettaglio e il PDF originale di quattro pagine.",
     "link": "Apri la fonte"
   },
   "ricerca-bad2ffc78b6322": {
@@ -7590,6 +7676,14 @@ const researchDocuments = [
     "by": "Soča · Digitalna knjižnica Slovenije",
     "date": "1906-07-18",
     "origin": "L’editoriale della vigilia invita a partecipare alla cerimonia e spiega quale messaggio gli abitanti dovrebbero dare agli ospiti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-94f9075d1db1cb": {
+    "title": "Soča",
+    "url": "https://www.europeana.eu/item/15/URN_NBN_SI_doc_J9E1Q6CM",
+    "by": "Goriška knjižnica Franceta Bevka · Europeana",
+    "date": "18 luglio 1906",
+    "origin": "La scheda del fascicolo identifica la Biblioteca France Bevk di Nova Gorica come ente che ha fornito la digitalizzazione e mostra una miniatura della prima pagina.",
     "link": "Apri la fonte"
   },
   "ricerca-f5c1597d5b15e3": {
@@ -7862,6 +7956,78 @@ const researchDocuments = [
     "by": "Gazzetta Ufficiale della Repubblica Italiana",
     "date": "19.12.1947 · n. 291",
     "origin": "A p. 3717 si leggono il nome, la professione, il luogo e la data dell’intervento.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7e273e914c2559": {
+    "title": "Dalla sponda dell’Istria alla sponda d’Italia, p. 7",
+    "url": "https://web.archive.org/web/20250319132046id_/http://propordenone.org/wp-content/uploads/2020/10/23-4.pdf#page=7",
+    "by": "Francesco Tromba · testimonianza autobiografica",
+    "date": "",
+    "origin": "Racconto in prima persona di eventi familiari a Rovigno, del prelievo del padre, dell’esodo da Pola e dei successivi spostamenti. La pagina riporta anche il marzo 2007 come data in cui Tromba apprese la notizia relativa a Vines.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2238cc4e68212e": {
+    "title": "Presentato a Udine il libro di Francesco Tromba, esule da Rovigno, con l’ANVGD",
+    "url": "https://anvgdud.it/presentato-a-udine-il-libro-di-francesco-tromba-esule-da-rovigno-con-lanvgd/",
+    "by": "Elio Varutti · Comitato ANVGD di Udine",
+    "date": "4 gennaio 2021",
+    "origin": "Resoconto dell’incontro di Udine con Tromba che conferma la nascita a Rovigno nel 1934 e il prelievo del padre Giuseppe il 16 settembre 1943. Colloca al 2006 la notizia sulla foiba di Vines.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7ef39ab4a055d8": {
+    "title": "History · City of Rovinj-Rovigno",
+    "url": "https://en.rovinj-rovigno.hr/about-rovinj/history/",
+    "by": "City of Rovinj-Rovigno",
+    "date": "",
+    "origin": "La storia istituzionale della città registra la fine del governo italiano nel settembre 1943, la successiva occupazione tedesca e l’inclusione di Rovigno in Croazia e Jugoslavia dopo il trattato di pace del 1947.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-79c2b4df592486": {
+    "title": "Resoconto del Giorno del Ricordo a Bibione · QZ, marzo 2015, p. 19",
+    "url": "https://www.alpinivenezia.it/sezione/Pubblicazioni/qz2015_1.pdf#page=19",
+    "by": "QZ · marzo 2015",
+    "date": "",
+    "origin": "Sintesi di una testimonianza pubblica di Tromba che riferisce gli orfanotrofi di Pola e Venezia, il ricongiungimento familiare nel 1953 e una visita a Vines nel 2003 con croce e tricolore.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9a5272749cfccb": {
+    "title": "Industrializacija in prostor, p. 104",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-G7WMVQKF/71a8a99d-48b4-426c-b0a7-e41f7efcfacf/PDF#page=104",
+    "by": "Hrvoje Ratkajec · Založba Univerze na Primorskem",
+    "date": "2015",
+    "origin": "La fonte slovena usa Vinež come toponimo dell’abitato vicino a Labin.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4dd68b934f9769": {
+    "title": "Vinež · Istrapedia",
+    "url": "https://www.istrapedia.hr/hr/natuknice/1339/vinez",
+    "by": "Istrapedia · enciklopedija Istre",
+    "date": "",
+    "origin": "Identifica Vinež (Vines in italiano) come toponimo locale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a768855a05da0d": {
+    "title": "Giorno del Ricordo · Marconi iunior, n. 67",
+    "url": "https://www.istitutomarconi.it/wp-content/uploads/2022/05/Giorn67agg8-6-2018c.pdf#page=5",
+    "by": "Alunni di classe terza · Scuola Media Collegio Marconi",
+    "date": "Giugno 2018 · PDF, p. 5",
+    "origin": "Ricordo scritto dagli alunni dell’incontro del 17 marzo e della testimonianza di Tromba dopo la lettura in classe di un brano del suo libro.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4a278141bde0e5": {
+    "title": "Elenco delle onorificenze conferite nell’anno 2012, p. 30",
+    "url": "https://presidenza.governo.it/onorificenze_araldica/onorificenze/documenti/anno_2012.pdf#page=30",
+    "by": "Presidenza del Consiglio dei Ministri · Ufficio Onorificenze e Araldica",
+    "date": "2012",
+    "origin": "La riga relativa a Francesco Tromba riporta Rovigno d’Istria e la data di nascita 23 agosto 1934.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e0af436370c170": {
+    "title": "Inaugurata Piazzetta Don Edoardo Gasperini",
+    "url": "https://www.anvgd.it/inaugurata-piazzetta-don-edoardo-gasperini/",
+    "by": "ANVGD · resoconto del Comitato di Gorizia",
+    "date": "",
+    "origin": "Il resoconto ricorda che Tromba visse l’esperienza di diversi collegi senza specificarne i nomi, le date o la durata.",
     "link": "Apri la fonte"
   },
   "ricerca-707a6159e3bf1f": {
@@ -8838,6 +9004,38 @@ const researchDocuments = [
     "by": "Commissione storico-culturale italo-slovena",
     "date": "2000",
     "origin": "Periodo 1945–1956, §§ 6–8: partenze dai territori istriani oggi sotto sovranità slovena e croata, pluralità delle ragioni e valutazioni delle consistenze.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e2d896969b3c13": {
+    "title": "E fu esodo! E fu Friuli! Storie di libertà e di calcio",
+    "url": "https://www.extramuros.it/barbacian/2021%202%20L.pdf#page=30",
+    "by": "Delia Baselli",
+    "date": "2021, n. 2 · stampa pp. 28–30; PDF pp. 30–32",
+    "origin": "Racconto basato sui dialoghi tra Baselli e Venier. Alle pp. 28–30 a stampa (PDF pp. 30–32) tratta partenza da Parenzo, arrivo a Travesio, lavoro e squadra. La foto della squadra è a p. 28 a stampa (PDF p. 30). Il fascicolo non indica una licenza di riuso e la foto non viene riprodotta.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1d9c11b062675c": {
+    "title": "I coscritti del 1932 di Travesio",
+    "url": "https://www.extramuros.it/barbacian/2022%202%20L.pdf#page=99",
+    "by": "Veniero Venier",
+    "date": "2022, n. 2",
+    "origin": "Articolo firmato da Venier in prima persona sulla visita di leva della classe 1932 a Spilimbergo il 30 gennaio 1952.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2d265dcf6055da": {
+    "title": "Il premio assoluto “Tanzella” 2024 alla biografia di Ottavio Missoni",
+    "url": "https://www.anvgd.it/il-premio-assoluto-tanzella-2024-alla-biografia-di-ottavio-missoni/",
+    "by": "ANVGD",
+    "date": "2024",
+    "origin": "L’elenco dei premiati assegna a Veniero Venier la menzione d’onore speciale per «Istria, 1932–1947. Testimonianze di un esule».",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1f906d303ef352": {
+    "title": "L’ANVGD Gorizia presenta “Dove si stava bene. Ricordi di esuli istriani”",
+    "url": "https://www.anvgd.it/lanvgd-gorizia-presenta-dove-si-stava-bene-ricordi-di-esuli-istriani/",
+    "by": "ANVGD",
+    "date": "11 April 2026",
+    "origin": "L’annuncio dell’11 aprile 2026 indica che il film di Alessandro Porro contiene un’intervista a Veniero Venier e annunciava la proiezione del 13 aprile. È stata consultata la notizia, non il film.",
     "link": "Apri la fonte"
   }
 };
@@ -11721,6 +11919,112 @@ const researchDocuments = [
         "ricerca-249f89a590c1da"
       ]
     }
+  },
+  "francesco-tromba": {
+    "name": "Francesco Tromba",
+    "placeId": "rovigno",
+    "otherPlaceIds": [
+      "pola"
+    ],
+    "eraId": "esodo",
+    "years": "Rovigno, 23 agosto 1934",
+    "place": "Rovigno",
+    "headline": "Francesco Tromba, da Rovigno all’esilio",
+    "teaser": "Nato a Rovigno nel 1934, Francesco Tromba ricordò il prelievo del padre il 16 settembre 1943 e l’esodo da Pola il 12 febbraio 1947. Il suo racconto segue gli spostamenti di una famiglia divisa e una memoria poi condivisa con gli studenti. Le fonti pubblicate non concordano sulla data in cui apprese la notizia su Vines.",
+    "sections": [
+      {
+        "title": "Infanzia a Rovigno e scomparsa del padre",
+        "text": "Francesco Tromba nacque a Rovigno il 23 agosto 1934. Nel suo testo in prima persona racconta che aveva nove anni quando, nella notte del 16 settembre 1943, il padre fu prelevato dalla casa di famiglia. Ricorda la madre Maria e le sorelle Luciana, di quattordici anni, ed Eleonora, di cinque. L’articolo dell’ANVGD di Udine identifica il padre come Giuseppe. Il suo racconto distingue ciò che vide da ciò che apprese in seguito.",
+        "refs": [
+          "ricerca-4a278141bde0e5",
+          "ricerca-7e273e914c2559",
+          "ricerca-2238cc4e68212e"
+        ]
+      },
+      {
+        "title": "Pola, l’esodo e i percorsi della famiglia",
+        "text": "Tromba scrive che la madre fu liberata dopo tredici mesi di prigionia. Il 12 febbraio 1947 lasciò Pola con l’esodo e raggiunse Trieste. Arrivò a Cittadella il 13 febbraio e il giorno successivo al Lido di Venezia. Passò poi da Marghera e si stabilì a San Michele al Tagliamento. Nel suo racconto la madre e le due sorelle si ritrovarono a Bari verso la fine del 1947. La partenza del 12 febbraio avvenne due giorni dopo la firma del trattato di pace a Parigi. Il trattato entrò in vigore il 15 settembre.",
+        "refs": [
+          "ricerca-7e273e914c2559",
+          "ricerca-bd3311020c0cf0",
+          "ricerca-7ef39ab4a055d8"
+        ]
+      },
+      {
+        "title": "Collegi e ricongiungimento",
+        "text": "Un resoconto del 2015 di una sua testimonianza pubblica riferisce che Tromba visse negli orfanotrofi di Pola e Venezia e colloca nel 1953 il ricongiungimento della famiglia. Anche l’ANVGD di Gorizia ricorda che passò per diversi collegi. Il suo testo in prima persona colloca la madre e le sorelle insieme a Bari nel 1947. I due resoconti possono riferirsi a fasi diverse. Il primo riguarda la madre e le sorelle a Bari, il secondo potrebbe riferirsi al successivo ricongiungimento con Francesco. Il resoconto del 2015 non precisa dove né come avvenne quest’ultimo.",
+        "refs": [
+          "ricerca-79c2b4df592486",
+          "ricerca-e0af436370c170",
+          "ricerca-7e273e914c2559"
+        ]
+      },
+      {
+        "title": "Una testimonianza ascoltata a scuola",
+        "text": "Nel giugno 2018 gli alunni della classe terza del Collegio Marconi scrissero di aver incontrato Tromba il 17 marzo, dopo aver letto un brano del suo libro. Il loro resoconto descrive l’incontro, la lettura in classe e la testimonianza che ascoltarono sul padre e sull’esodo con la madre e le sorelle.",
+        "refs": [
+          "ricerca-a768855a05da0d"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-02",
+    "record": {
+      "title": "Il racconto autobiografico di Francesco Tromba",
+      "body": "A pagina 7 Tromba ricorda il prelievo del padre a Rovigno il 16 settembre 1943, la notizia appresa su Vines nel marzo 2007 e la partenza da Pola il 12 febbraio 1947. Il testo distingue il ricordo diretto dagli eventi appresi in seguito.",
+      "refs": [
+        "ricerca-7e273e914c2559"
+      ]
+    }
+  },
+  "veniero-venier": {
+    "name": "Veniero Venier",
+    "placeId": "parenzo",
+    "otherPlaceIds": [],
+    "eraId": "esodo",
+    "years": "Classe 1932 · Parenzo–Travesio, 1947–1953",
+    "place": "Parenzo / Poreč",
+    "headline": "Da Parenzo a Travesio",
+    "teaser": "Il racconto raccolto da Delia Baselli segue Veniero Venier dalla partenza da Parenzo e dall’arrivo a Travesio nel 1947 fino al lavoro e al calcio del paese.",
+    "sections": [
+      {
+        "title": "L’arrivo a Travesio",
+        "text": "Classe 1932, Veniero Venier lasciò Parenzo con la famiglia e arrivò a Travesio a fine giugno 1947. Nei dialoghi raccolti da Delia Baselli, ricordò poche masserizie caricate su un camion targato Trieste e la casa lasciata a Parenzo.",
+        "refs": [
+          "ricerca-e2d896969b3c13"
+        ]
+      },
+      {
+        "title": "Lavoro dopo la partenza",
+        "text": "Per guadagnare, Venier trasportò anche le bare dei defunti dalle case al cimitero per 500 lire. Nei Cantieri Scuola, dopo due ore di cammino con il piccone in spalla, raggiungeva Col Manzon per scavare e piantare abeti. Baselli racconta questi lavori come parte della vita quotidiana di un esule che cercava di mantenere la famiglia.",
+        "refs": [
+          "ricerca-e2d896969b3c13"
+        ]
+      },
+      {
+        "title": "La prima squadra",
+        "text": "Il 29 agosto 1953, durante una riunione di quindici giovani, Venier fu eletto capitano e nacque l’Associazione Sportiva Calcistica Travesio. La foto di squadra pubblicata con l’articolo lo nomina capitano nella didascalia, a p. 28 a stampa (PDF p. 30).",
+        "refs": [
+          "ricerca-e2d896969b3c13"
+        ]
+      },
+      {
+        "title": "Scrittura e memoria",
+        "text": "Nel 2022 firmò per Il Barbacian «I coscritti del 1932 di Travesio», ricordo in prima persona della visita di leva del 1952. Il suo libro «Istria, 1932–1947. Testimonianze di un esule» ricevette una menzione d’onore speciale nella sezione testimonianze del Premio Tanzella 2024. Una notizia ANVGD del 2026 annuncia un’intervista a Venier nel documentario di Alessandro Porro. Abbiamo consultato la notizia e non visto il film.",
+        "refs": [
+          "ricerca-1d9c11b062675c",
+          "ricerca-2d265dcf6055da",
+          "ricerca-1f906d303ef352"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "Che cosa documenta il racconto",
+      "body": "L’articolo di Delia Baselli dichiara che il racconto nasce dai dialoghi con Venier e documenta la partenza da Parenzo e l’arrivo a Travesio. Le fonti consultate non precisano il luogo di nascita. Per accertare un’eventuale pratica individuale di opzione occorrerebbe la relativa domanda. Il testo firmato da Venier nel 2022 riguarda la leva del 1952. L’annuncio ANVGD del 2026 riferisce che il documentario di Alessandro Porro include un’intervista a Venier. Il film non è stato consultato.",
+      "refs": [
+        "ricerca-e2d896969b3c13"
+      ]
+    }
   }
 };
   const illustrations = {
@@ -12390,6 +12694,22 @@ const researchDocuments = [
     "license": {
       "label": "Public Domain · FSA/OWI",
       "url": "https://www.loc.gov/rr/print/res/071_fsab.html"
+    }
+  },
+  "studio-una-piazza-due-stati-primorski-list-appello-1906": {
+    "src": "assets/primorski-list-1906-07-12-appello.webp",
+    "width": 840,
+    "height": 1385,
+    "url": "https://www.europeana.eu/item/2020128/URN_NBN_SI_doc_LVZIPKN9",
+    "title": "L’appello del Primorski list",
+    "alt": "Ritaglio della prima colonna del Primorski list. In sloveno si legge la richiesta sul nome della stazione e sul saluto agli ospiti.",
+    "caption": "Primorski list, n. 28, 12 luglio 1906, p. 1. L’appello ai lettori occupa la colonna di sinistra. Digitalizzazione della Biblioteca nazionale e universitaria della Slovenia, dLib.si.",
+    "credit": "Narodna in univerzitetna knjižnica · dLib.si",
+    "sourceId": "ricerca-9c072ce12a3d67",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public Domain Mark 1.0",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
     }
   },
   "studio-una-piazza-due-stati-grazer-1906-prima-pagina": {

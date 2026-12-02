@@ -71,6 +71,7 @@ const VIDEO_ID = 'hWRjMVX1Mo0';
 const FRANJA_VIDEO_ID = '4pWkjHoOLRw';
 const STUB_HTML = '<!doctype html><html lang="en"><meta charset="utf-8"><title>Local player stub</title><body>Remote player request intercepted by the local QA check.</body></html>';
 const results = [];
+const checkedLocalPDFs = new Set();
 const diagnostics = { pageErrors: [], localFailures: [], badLocalResponses: [] };
 let server;
 let baseURL = '';
@@ -127,7 +128,7 @@ async function startServer() {
 
 function makeNetworkPolicy(context) {
   const origin = new URL(baseURL).origin;
-  const state = { allowPlayer: false, external: [], stubbedPlayers: [] };
+  const state = { allowPlayer: false, allowedPlayerURLs: new Set(), external: [], stubbedPlayers: [] };
   context.route('**/*', async route => {
     const requestURL = route.request().url();
     let url;
@@ -138,7 +139,7 @@ function makeNetworkPolicy(context) {
       && url.pathname === `/embed/${VIDEO_ID}`
       && url.searchParams.get('start') === '463'
       && url.searchParams.get('end') === '489';
-    if (state.allowPlayer && isExpectedPlayer) {
+    if ((state.allowPlayer && isExpectedPlayer) || state.allowedPlayerURLs.has(url.href)) {
       state.stubbedPlayers.push(url.href);
       return route.fulfill({ status: 200, contentType: 'text/html; charset=utf-8', body: STUB_HTML });
     }
@@ -427,7 +428,8 @@ async function checkNewspapersChapter(browser, lang) {
   const chapterId = 'due-giornali-1906';
   const route = FOCUSED_ROUTES[lang].newspapers;
   try {
-    for (const width of FOCUSED_WIDTHS) {
+    for (const [widthIndex, width] of FOCUSED_WIDTHS.entries()) {
+      if (widthIndex > 0) await page.reload({ waitUntil: 'domcontentloaded' });
       await page.setViewportSize({ width, height: 900 });
       await open(page, width === FOCUSED_WIDTHS[0] ? route : `${route}#${chapterId}`);
       await mainReady(page);
@@ -479,6 +481,34 @@ async function checkNewspapersChapter(browser, lang) {
       await readableImage.evaluate(image => image.decode());
       assert.ok(await readableImage.evaluate(image => image.naturalWidth > 0), `${lang} readable newspaper detail image did not load from the local site`);
 
+      const primorskiDocument = chapter.locator('#documento-primorski-list-appello-1906');
+      assert.equal(await primorskiDocument.count(), 1, `${lang} chapter must include the Primorski list appeal scan`);
+      const primorskiState = await primorskiDocument.evaluate(element => ({
+        open: element.matches('details') ? element.open : element.closest('details')?.open === true,
+        hasImage: Boolean(element.querySelector('img'))
+      }));
+      assert.ok(primorskiState.open, `${lang} Primorski list scan must be open in the reading view`);
+      assert.ok(primorskiState.hasImage, `${lang} Primorski list scan must contain its image`);
+      const primorskiImage = primorskiDocument.locator('img').first();
+      await primorskiImage.scrollIntoViewIfNeeded();
+      await primorskiImage.evaluate(image => image.decode());
+      const primorskiImageURL = new URL(await primorskiImage.evaluate(image => image.src));
+      assert.equal(primorskiImageURL.origin, new URL(baseURL).origin, `${lang} Primorski list image is not served locally`);
+      assert.ok(await primorskiImage.evaluate(image => image.naturalWidth > 0), `${lang} Primorski list scan image did not decode`);
+
+      const primorskiDownloads = primorskiDocument.locator('a[download]');
+      assert.equal(await primorskiDownloads.count(), 1, `${lang} Primorski list scan must have exactly one download link`);
+      const primorskiPDF = new URL(await primorskiDownloads.evaluate(anchor => anchor.href));
+      assert.equal(primorskiPDF.origin, new URL(baseURL).origin, `${lang} Primorski list PDF is not served locally`);
+      assert.equal(primorskiPDF.pathname, '/assets/primorski-list-1906-07-12.pdf', `${lang} Primorski list download does not use the shared scan PDF`);
+      if (!checkedLocalPDFs.has(primorskiPDF.href)) {
+        const pdfResponse = await page.request.get(primorskiPDF.href, { timeout: 10000 });
+        assert.equal(pdfResponse.status(), 200, `${lang} Primorski list PDF returned HTTP ${pdfResponse.status()}`);
+        const pdfHeader = (await pdfResponse.body()).subarray(0, 5).toString('ascii');
+        assert.equal(pdfHeader, '%PDF-', `${lang} Primorski list download does not have a PDF signature`);
+        checkedLocalPDFs.add(primorskiPDF.href);
+      }
+
       const grazerDocument = chapter.locator('#documento-grazer-1906-prima-pagina');
       assert.equal(await grazerDocument.count(), 1, `${lang} chapter must include the Grazer Tagblatt front page`);
       const grazerDetails = grazerDocument.locator('xpath=ancestor::details[1]');
@@ -496,12 +526,45 @@ async function checkNewspapersChapter(browser, lang) {
       assert.ok(imageLoaded, `${lang} Grazer Tagblatt front-page image did not load from the local site`);
       const zoom = grazerDocument.locator('button.facsimile-zoom');
       await zoom.waitFor({ state: 'visible', timeout: 10000 });
+      const sheet = grazerDocument.locator('.facsimile-sheet');
+      assert.equal(await zoom.getAttribute('aria-pressed'), 'false', `${lang} Grazer Tagblatt zoom must start off at ${width}px`);
+      assert.equal(await sheet.evaluate(element => element.classList.contains('zoomed')), false, `${lang} Grazer Tagblatt sheet must start unzoomed at ${width}px`);
+      const initialImageWidth = await grazerImage.evaluate(image => image.getBoundingClientRect().width);
       await zoom.click();
       assert.equal(await zoom.getAttribute('aria-pressed'), 'true', `${lang} Grazer Tagblatt zoom button did not activate`);
-      assert.ok(await grazerDocument.locator('.facsimile-sheet.zoomed').count(), `${lang} Grazer Tagblatt image did not enter zoom mode`);
+      assert.equal(await sheet.evaluate(element => element.classList.contains('zoomed')), true, `${lang} Grazer Tagblatt sheet did not enter zoom mode`);
+      const zoomedGeometry = await sheet.evaluate(element => {
+        const image = element.querySelector('img');
+        return {
+          clientWidth: element.clientWidth,
+          scrollWidth: element.scrollWidth,
+          imageWidth: image.getBoundingClientRect().width,
+          naturalWidth: image.naturalWidth,
+          tabIndex: element.getAttribute('tabindex')
+        };
+      });
+      assert.ok(zoomedGeometry.imageWidth > initialImageWidth + 1, `${lang} Grazer Tagblatt image did not grow in zoom mode at ${width}px`);
+      assert.ok(zoomedGeometry.imageWidth >= zoomedGeometry.naturalWidth - 1, `${lang} Grazer Tagblatt zoom does not expose the image's full ${zoomedGeometry.naturalWidth}px resolution`);
+      assert.ok(zoomedGeometry.scrollWidth > zoomedGeometry.clientWidth, `${lang} Grazer Tagblatt zoom did not provide a pannable image area`);
+      assert.equal(zoomedGeometry.tabIndex, '0', `${lang} Grazer Tagblatt zoom area is not keyboard focusable`);
+      await sheet.evaluate(element => { element.scrollLeft = element.scrollWidth; });
+      assert.ok(await sheet.evaluate(element => element.scrollLeft > 0), `${lang} Grazer Tagblatt zoom area cannot pan horizontally`);
       await assertNoHorizontalOverflow(page, `${lang} newspaper chapter`, width);
+      await zoom.click();
+      assert.equal(await zoom.getAttribute('aria-pressed'), 'false', `${lang} Grazer Tagblatt zoom button did not turn off at ${width}px`);
+      assert.equal(await sheet.evaluate(element => element.classList.contains('zoomed')), false, `${lang} Grazer Tagblatt sheet retained its zoom class at ${width}px`);
+      const collapsedGeometry = await sheet.evaluate(element => ({
+        clientWidth: element.clientWidth,
+        scrollWidth: element.scrollWidth,
+        imageWidth: element.querySelector('img').getBoundingClientRect().width,
+        tabIndex: element.getAttribute('tabindex')
+      }));
+      assert.ok(collapsedGeometry.imageWidth < zoomedGeometry.imageWidth - 1, `${lang} Grazer Tagblatt image did not shrink after zoom at ${width}px`);
+      assert.ok(collapsedGeometry.scrollWidth <= collapsedGeometry.clientWidth + 1, `${lang} collapsed Grazer Tagblatt image still overflows its pan area`);
+      assert.equal(collapsedGeometry.tabIndex, null, `${lang} collapsed Grazer Tagblatt pan area remained keyboard-focusable`);
+      await assertNoHorizontalOverflow(page, `${lang} newspaper chapter after zoom`, width);
     }
-    return `index jump; two Slovene originals; quote readings visible in IT/EN and hidden in SL; readable document open; Grazer Tagblatt zoom; ${FOCUSED_WIDTHS.join('/')}px without overflow`;
+    return `index jump; two Slovene originals; quote readings visible in IT/EN and hidden in SL; readable document open; Grazer Tagblatt full-resolution zoom and pan on/off; ${FOCUSED_WIDTHS.join('/')}px without overflow`;
   } finally {
     await page.close();
     await context.close();
@@ -509,14 +572,123 @@ async function checkNewspapersChapter(browser, lang) {
 }
 
 async function checkFranjaPlayer(page, network, lang) {
-  const hasPlayer = await page.locator('body').evaluate((body, videoId) => {
-    const candidates = body.querySelectorAll('[data-youtube-player], [data-video-id], [data-remote-reader="film"], iframe, video, a[href*="youtube"], a[href*="youtu.be"]');
-    return Array.from(candidates).some(element => Array.from(element.attributes).some(attribute => attribute.value.includes(videoId)));
-  }, FRANJA_VIDEO_ID);
+  const button = page.locator(`[data-remote-reader="film"][data-url*="${FRANJA_VIDEO_ID}"]`);
+  assert.equal(await button.count(), 1, `${lang} hospital dossier must declare one Franja player`);
+  await button.waitFor({ state: 'visible', timeout: 10000 });
+  const hasPlayer = await button.evaluate((element, videoId) => Array.from(element.attributes).some(attribute => attribute.value.includes(videoId)), FRANJA_VIDEO_ID);
   assert.ok(hasPlayer, `${lang} hospital dossier does not declare YouTube player ${FRANJA_VIDEO_ID}`);
-  const videoRequests = network.external.filter(url => url.includes(FRANJA_VIDEO_ID));
-  assert.deepEqual(videoRequests, [], `${lang} inspected the video through a remote request: ${videoRequests.join(', ')}`);
-  return `player ${FRANJA_VIDEO_ID} is present in local markup; no request for its media was made`;
+
+  const panelId = await button.getAttribute('aria-controls');
+  assert.ok(panelId, `${lang} Franja player does not identify its controlled panel`);
+  const panel = page.locator(`#${panelId}`);
+  const moments = page.locator('.chapter-interview a[data-film-moment]');
+  const firstMoment = page.locator('.chapter-interview a[data-film-moment="170"]');
+  const secondMoment = page.locator('.chapter-interview a[data-film-moment="220"]');
+  assert.equal(await moments.count(), 3, `${lang} Franja film should expose all three moment links`);
+  assert.match(await firstMoment.innerText(), /2:50/, `${lang} 170-second segment is not labelled 2:50`);
+  assert.match(await secondMoment.innerText(), /3:40/, `${lang} 220-second segment is not labelled 3:40`);
+
+  const initialStubCount = network.stubbedPlayers.length;
+  const initialVideoRequestCount = network.external.filter(url => url.includes(FRANJA_VIDEO_ID)).length;
+  assert.equal(initialVideoRequestCount, initialStubCount, `${lang} dossier attempted a Franja video request outside the local stub`);
+  assert.equal(await page.locator('iframe').count(), 0, `${lang} Franja iframe exists before user input`);
+  assert.equal(await panel.isVisible(), false, `${lang} Franja player panel is visible before user input`);
+  assert.equal(await button.getAttribute('aria-expanded'), 'false', `${lang} Franja player must start collapsed`);
+  assert.equal(await button.evaluate(element => element.tabIndex), 0, `${lang} Franja player button is not keyboard focusable`);
+  assert.equal(await page.locator('.chapter-interview a[data-film-moment][aria-current]').count(), 0, `${lang} a film moment is marked current before playback`);
+
+  const baseURL = new URL(await button.getAttribute('data-url'));
+  assert.equal(baseURL.hostname, 'www.youtube-nocookie.com', `${lang} Franja player does not use the privacy-enhanced embed`);
+  assert.equal(baseURL.pathname, `/embed/${FRANJA_VIDEO_ID}`, `${lang} Franja player has the wrong video ID`);
+  const expectedURLs = [];
+
+  const openWithLocalStub = async (expectedURL, activate, label) => {
+    const stubCount = network.stubbedPlayers.length;
+    const requestCount = network.external.filter(url => url.includes(FRANJA_VIDEO_ID)).length;
+    const responsePromise = page.waitForResponse(response => response.url() === expectedURL, { timeout: 10000 })
+      .then(response => ({ response }), error => ({ error }));
+    network.allowedPlayerURLs.add(expectedURL);
+    try {
+      await activate();
+      const result = await responsePromise;
+      if (result.error) throw result.error;
+      assert.equal(result.response.status(), 200, `${lang} ${label} did not receive the local player stub`);
+      assert.equal(network.stubbedPlayers.length, stubCount + 1, `${lang} ${label} created an unexpected number of local player requests`);
+      assert.equal(network.stubbedPlayers[stubCount], expectedURL, `${lang} ${label} used an unexpected stub URL`);
+      assert.equal(network.external.filter(url => url.includes(FRANJA_VIDEO_ID)).length, requestCount + 1, `${lang} ${label} triggered an unexpected media request`);
+      expectedURLs.push(expectedURL);
+    } finally {
+      network.allowedPlayerURLs.delete(expectedURL);
+    }
+  };
+
+  const assertCurrentMoment = async start => {
+    const active = page.locator('.chapter-interview a[data-film-moment][aria-current="true"]');
+    assert.equal(await active.count(), 1, `${lang} must mark only one film moment current`);
+    assert.equal(await active.getAttribute('data-film-moment'), start, `${lang} the wrong Franja film moment is current`);
+  };
+
+  const assertClosed = async label => {
+    await panel.waitFor({ state: 'hidden', timeout: 10000 });
+    await panel.locator('iframe').waitFor({ state: 'detached', timeout: 10000 });
+    assert.equal(await button.getAttribute('aria-expanded'), 'false', `${lang} ${label} did not close the player`);
+    assert.equal(await page.locator('iframe').count(), 0, `${lang} ${label} left an iframe attached`);
+    assert.equal(await page.locator('.chapter-interview a[data-film-moment][aria-current]').count(), 0, `${lang} ${label} left a film moment current`);
+  };
+
+  for (const [start, label, link] of [['170', '2:50', firstMoment], ['220', '3:40', secondMoment]]) {
+    const segmentURL = new URL(baseURL);
+    segmentURL.searchParams.set('start', start);
+    segmentURL.searchParams.set('autoplay', '1');
+    const expectedURL = segmentURL.href;
+    assert.equal(await link.evaluate(element => element.tabIndex), 0, `${lang} ${label} segment is not keyboard focusable`);
+    await link.focus();
+    assert.equal(await link.evaluate(element => document.activeElement === element), true, `${lang} ${label} segment did not receive keyboard focus`);
+    await openWithLocalStub(expectedURL, async () => {
+      await page.keyboard.press('Enter');
+      await panel.waitFor({ state: 'visible', timeout: 10000 });
+      const frame = panel.locator('iframe');
+      await frame.waitFor({ state: 'attached', timeout: 10000 });
+      assert.equal(await frame.count(), 1, `${lang} ${label} panel must contain exactly one iframe`);
+      assert.equal(await page.locator('iframe').count(), 1, `${lang} ${label} playback must create only one iframe`);
+      assert.equal(await button.getAttribute('aria-expanded'), 'true', `${lang} ${label} button did not report the open state`);
+      const source = new URL(await frame.getAttribute('src'));
+      assert.equal(source.href, expectedURL, `${lang} ${label} iframe URL is not the selected segment`);
+      assert.equal(source.searchParams.get('start'), start, `${lang} ${label} iframe starts at the wrong time`);
+      assert.equal(source.searchParams.get('autoplay'), '1', `${lang} ${label} iframe does not autoplay the selected segment`);
+      await assertCurrentMoment(start);
+    }, `${label} segment`);
+    await button.focus();
+    await page.keyboard.press('Enter');
+    await assertClosed(`${label} close`);
+    assert.equal(network.external.filter(url => url.includes(FRANJA_VIDEO_ID)).length, initialVideoRequestCount + expectedURLs.length, `${lang} ${label} close caused an extra media request`);
+  }
+
+  const startURL = baseURL.href;
+  await button.focus();
+  await openWithLocalStub(startURL, async () => {
+    await page.keyboard.press('Enter');
+    await panel.waitFor({ state: 'visible', timeout: 10000 });
+    const frame = panel.locator('iframe');
+    await frame.waitFor({ state: 'attached', timeout: 10000 });
+    assert.equal(await frame.count(), 1, `${lang} start playback must contain exactly one iframe`);
+    assert.equal(await page.locator('iframe').count(), 1, `${lang} start playback must create only one iframe`);
+    assert.equal(await button.getAttribute('aria-expanded'), 'true', `${lang} start button did not report the open state`);
+    const source = new URL(await frame.getAttribute('src'));
+    assert.equal(source.href, startURL, `${lang} reopening the film must start from the beginning`);
+    assert.equal(source.searchParams.has('start'), false, `${lang} reopening the film unexpectedly kept a segment start time`);
+    assert.equal(source.searchParams.has('autoplay'), false, `${lang} reopening the film unexpectedly kept segment autoplay`);
+    assert.equal(await page.locator('.chapter-interview a[data-film-moment][aria-current]').count(), 0, `${lang} reopening the film must clear the current moment`);
+  }, 'start playback');
+  await button.focus();
+  await page.keyboard.press('Enter');
+  await assertClosed('start playback close');
+
+  const expectedVideoRequests = network.external.filter(url => url.includes(FRANJA_VIDEO_ID)).slice(initialVideoRequestCount);
+  assert.deepEqual(network.stubbedPlayers.slice(initialStubCount), expectedURLs, `${lang} Franja player requests did not all use the approved local stubs`);
+  assert.deepEqual(expectedVideoRequests, expectedURLs, `${lang} Franja player attempted an unapproved remote media request`);
+  assert.equal(network.allowedPlayerURLs.size, 0, `${lang} Franja player left a remote URL temporarily allowed`);
+  return `keyboard 2:50 and 3:40 segment playback, one iframe, matching aria-current, close/reopen from start; all media fulfilled locally`;
 }
 
 async function checkFranjaJourney(browser, lang) {
@@ -548,7 +720,14 @@ async function checkFranjaJourney(browser, lang) {
 
       const canonicalLink = page.locator('a[data-citation-permalink]').first();
       const canonical = new URL(await canonicalLink.evaluate(anchor => anchor.href));
-      assert.equal(routeKey(canonical.pathname), routeKey(target.franjaPerson), `${lang} Franja profile has an unexpected canonical page ${canonical.href}`);
+      const homeHref = new URL(await page.locator('link[rel="home"]').getAttribute('href'));
+      const canonicalRelativePath = target.franjaPerson
+        .replace(/^\/(?:en|sl)\//, '')
+        .replace(/^\/+/, '')
+        .replace(/index\.html$/, '');
+      const expectedCanonical = new URL(canonicalRelativePath, homeHref);
+      assert.equal(canonical.origin, new URL(PUBLISHED_BASE).origin, `${lang} Franja profile has unexpected canonical origin ${canonical.origin}`);
+      assert.equal(canonical.href, expectedCanonical.href, `${lang} Franja profile has unexpected canonical URL ${canonical.href}`);
       await open(page, target.franjaPerson);
       assert.match(await mainReady(page), /Franja|Bojc/i, `${lang} standalone person page does not identify Franja Bojc Bidovec`);
       await assertNoHorizontalOverflow(page, `${lang} standalone Franja person`, width);

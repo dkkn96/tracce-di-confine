@@ -331,6 +331,11 @@
           "it": "L’opzione dell’articolo 19 del trattato di pace del 1947 era invece una procedura precisa: in determinate condizioni, persone domiciliate nei territori ceduti e di lingua usuale italiana potevano optare per conservare la cittadinanza italiana. Il Territorio Libero di Trieste era escluso dalla nozione di territorio ceduto ai fini di quell’articolo (art. 21, par. 4). Una fotografia documenta la partenza di Silvio Zulle da Pola nel febbraio 1947, mesi prima dell’entrata in vigore del trattato: prova un viaggio, non quale pratica amministrativa seguì la famiglia.",
           "en": "The option under Article 19 of the 1947 peace treaty was a specific procedure: under stated conditions, people domiciled in the ceded territories whose customary language was Italian could opt to retain Italian citizenship. The Free Territory of Trieste was excluded from the meaning of “ceded territory” for this article (Article 21, paragraph 4). A photograph records Silvio Zulle’s departure from Pula in February 1947, months before the treaty entered into force. It proves a journey, not which administrative procedure his family followed.",
           "sl": "Opcija po 19. členu mirovne pogodbe iz leta 1947 je bila natančno določen postopek: osebe s stalnim prebivališčem na odstopljenem ozemlju, katerih običajni jezik je bila italijanščina, so lahko pod določenimi pogoji izbrale ohranitev italijanskega državljanstva. Svobodno tržaško ozemlje za namene tega člena ni veljalo za odstopljeno ozemlje (21. člen, 4. odstavek). Fotografija dokumentira odhod Silvia Zulleja iz Pulja februarja 1947, več mesecev pred začetkom veljavnosti pogodbe. Dokazuje potovanje, ne pa tega, kateri upravni postopek je uporabila njegova družina."
+        },
+        {
+          "it": "Il racconto di Delia Baselli documenta il viaggio di Veniero Venier da Parenzo a Travesio con la famiglia, a fine giugno 1947, prima dell’entrata in vigore del trattato il 15 settembre. Per accertare un’eventuale pratica individuale di opzione occorrerebbe la relativa domanda. Nei suoi ricordi Venier racconta anche i lavori svolti e l’elezione a capitano della prima società calcistica di Travesio nel 1953.",
+          "en": "Delia Baselli’s account documents Veniero Venier’s journey with his family from Poreč / Parenzo to Travesio in late June 1947, before the treaty entered into force on 15 September. Establishing an individual option procedure would require the corresponding application. Venier’s memories also record his work and his election as captain of Travesio’s first football club in 1953.",
+          "sl": "Zapis Delie Baselli dokumentira pot Veniera Venierja z družino iz Poreča v Travesio konec junija 1947, še pred začetkom veljavnosti pogodbe 15. septembra. Za potrditev posameznega postopka opcije bi bilo treba pregledati ustrezno vlogo. Venierjevi spomini opisujejo tudi njegovo delo in izvolitev za kapetana prvega nogometnega društva v Travesiu leta 1953."
         }
       ],
       "sources": [
@@ -366,10 +371,22 @@
             "en": "Period 1945–1956, §§ 6–8: departures from Istrian territories now under Slovene and Croatian sovereignty, their varied causes and estimates of their scale.",
             "sl": "Obdobje 1945–1956, 6.–8. odstavek: odhodi z istrskih ozemelj pod današnjo slovensko in hrvaško suverenostjo, različni razlogi in ocene obsega."
           }
+        },
+        {
+          "title": "E fu esodo! E fu Friuli! Storie di libertà e di calcio",
+          "url": "https://www.extramuros.it/barbacian/2021%202%20L.pdf#page=30",
+          "by": "Delia Baselli",
+          "date": "2021, n. 2",
+          "detail": {
+            "it": "L’articolo dichiara che il racconto deriva dai dialoghi di Baselli con Venier. Alle pp. 28–30 a stampa (PDF pp. 30–32) tratta l’arrivo a Travesio, il lavoro e l’elezione a capitano il 29 agosto 1953. La foto della squadra è a p. 28 a stampa (PDF p. 30). Non è riprodotta perché il fascicolo non indica una licenza di riuso.",
+            "en": "The article says its account grew out of Baselli’s conversations with Venier. Print pp. 28–30 (PDF pp. 30–32) cover his arrival in Travesio, work and election as captain on 29 August 1953. The team photograph is on print p. 28 (PDF p. 30). It is not reproduced because the issue gives no reuse licence.",
+            "sl": "Članek pove, da pripoved temelji na pogovorih Baselli z Venierjem. Tiskane str. 28–30 (PDF str. 30–32) obravnavajo prihod v Travesio, delo in izvolitev za kapetana 29. avgusta 1953. Fotografija ekipe je na tiskani str. 28 (PDF str. 30). Ne objavljamo je, ker številka ne navaja licence za ponovno uporabo."
+          }
         }
       ],
       "people": [
-        "silvio-zulle"
+        "silvio-zulle",
+        "veniero-venier"
       ],
       "extraRoutes": [
         {
@@ -379,9 +396,155 @@
             "en": "Article 19 in the official issue",
             "sl": "19. člen v uradnem listu"
           }
+        },
+        {
+          "href": "persone/francesco-tromba/index.html",
+          "title": {
+            "it": "Francesco Tromba, un’altra voce del film di Alessandro Porro",
+            "en": "Francesco Tromba, another voice in Alessandro Porro’s film",
+            "sl": "Francesco Tromba, še en glas v filmu Alessandra Porra"
+          }
         }
       ]
     }
   ],
-  "people": []
+  "people": [
+    {
+      "id": "veniero-venier",
+      "name": "Veniero Venier",
+      "placeId": "parenzo",
+      "otherPlaceIds": [],
+      "era": "esodo",
+      "when": "Classe 1932 · Parenzo–Travesio, 1947–1953",
+      "title": {
+        "it": "Da Parenzo a Travesio",
+        "en": "From Poreč / Parenzo to Travesio",
+        "sl": "Iz Poreča v Travesio"
+      },
+      "intro": {
+        "it": "Il racconto raccolto da Delia Baselli segue Veniero Venier dalla partenza da Parenzo e dall’arrivo a Travesio nel 1947 fino al lavoro e al calcio del paese.",
+        "en": "Delia Baselli’s account traces Veniero Venier from his departure from Poreč / Parenzo and arrival in Travesio in 1947 to work and football in the village.",
+        "sl": "V pripovedi Delie Baselli spremljamo Veniera Venierja od odhoda iz Poreča in prihoda v Travesio leta 1947 do dela in nogometa v kraju."
+      },
+      "headings": [
+        {
+          "it": "L’arrivo a Travesio",
+          "en": "Arrival in Travesio",
+          "sl": "Prihod v Travesio"
+        },
+        {
+          "it": "Lavoro dopo la partenza",
+          "en": "Work after leaving home",
+          "sl": "Delo po odhodu"
+        },
+        {
+          "it": "La prima squadra",
+          "en": "The first football club",
+          "sl": "Prvo nogometno društvo"
+        },
+        {
+          "it": "Scrittura e memoria",
+          "en": "Writing and memory",
+          "sl": "Pisanje in spomin"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Classe 1932, Veniero Venier lasciò Parenzo con la famiglia e arrivò a Travesio a fine giugno 1947. Nei dialoghi raccolti da Delia Baselli, ricordò poche masserizie caricate su un camion targato Trieste e la casa lasciata a Parenzo.",
+          "en": "Veniero Venier, of the 1932 cohort, left Poreč / Parenzo with his family and arrived in Travesio in late June 1947. In conversations collected by Delia Baselli, he recalled a few belongings loaded onto a Trieste-registered lorry and the home his family left in Parenzo.",
+          "sl": "Veniero Venier, letnik 1932, je z družino zapustil Poreč in konec junija 1947 prispel v Travesio. V pogovorih, ki jih je zbrala Delia Baselli, se je spominjal nekaj kosov premoženja na tovornjaku s tržaško registracijo in doma, ki ga je družina pustila v Poreču."
+        },
+        {
+          "it": "Per guadagnare, Venier trasportò anche le bare dei defunti dalle case al cimitero per 500 lire. Nei Cantieri Scuola, dopo due ore di cammino con il piccone in spalla, raggiungeva Col Manzon per scavare e piantare abeti. Baselli racconta questi lavori come parte della vita quotidiana di un esule che cercava di mantenere la famiglia.",
+          "en": "To earn money, Venier also carried coffins from people’s homes to the cemetery for 500 lire. With the Cantieri Scuola work crews, he walked two hours carrying a pickaxe to Col Manzon to dig and plant fir trees. Baselli recounts these jobs as part of an exile’s daily effort to support a family.",
+          "sl": "Za zaslužek je Venier prenašal krste pokojnikov od doma do pokopališča za 500 lir. V okviru delovnega programa Cantieri Scuola je s krampom na rami dve uri hodil do Col Manzona, kjer je kopal in sadil jelke. Baselli ta dela predstavlja kot del vsakdanjega boja družine za preživetje v izgnanstvu."
+        },
+        {
+          "it": "Il 29 agosto 1953, durante una riunione di quindici giovani, Venier fu eletto capitano e nacque l’Associazione Sportiva Calcistica Travesio. La foto di squadra pubblicata con l’articolo lo nomina capitano nella didascalia, a p. 28 a stampa (PDF p. 30).",
+          "en": "At a meeting of fifteen young men on 29 August 1953, Venier was elected captain and the Associazione Sportiva Calcistica Travesio was founded. The article’s team photo identifies him as captain in its caption on print p. 28 (PDF p. 30).",
+          "sl": "Na srečanju petnajstih mladeničev 29. avgusta 1953 je bil Venier izvoljen za kapetana. Takrat je nastalo društvo Associazione Sportiva Calcistica Travesio. Podpis pod fotografijo ekipe ga označuje kot kapetana na tiskani str. 28 (PDF str. 30)."
+        },
+        {
+          "it": "Nel 2022 firmò per Il Barbacian «I coscritti del 1932 di Travesio», ricordo in prima persona della visita di leva del 1952. Il suo libro «Istria, 1932–1947. Testimonianze di un esule» ricevette una menzione d’onore speciale nella sezione testimonianze del Premio Tanzella 2024. Una notizia ANVGD del 2026 annuncia un’intervista a Venier nel documentario di Alessandro Porro. Abbiamo consultato la notizia e non visto il film.",
+          "en": "In 2022 Venier signed “I coscritti del 1932 di Travesio” for Il Barbacian, a first-person recollection of the 1952 military-service medical examination. His book “Istria, 1932–1947. Testimonianze di un esule” received a special honourable mention in the testimony section of the 2024 Tanzella Prize. A 2026 ANVGD notice says Alessandro Porro’s documentary includes an interview with Venier. We consulted the notice and did not view the film.",
+          "sl": "Leta 2022 je za Il Barbacian podpisal »I coscritti del 1932 di Travesio«, prvoosebni spomin na naborniški zdravniški pregled leta 1952. Njegova knjiga »Istria, 1932–1947. Testimonianze di un esule« je leta 2024 prejela posebno častno omembo v sekciji pričevanj na natečaju Tanzella. Obvestilo ANVGD iz leta 2026 napoveduje intervju z Venierjem v dokumentarnem filmu Alessandra Porra. Pregledali smo obvestilo, filma pa nismo gledali."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Che cosa documenta il racconto",
+          "en": "What the account documents",
+          "sl": "Kaj pričevanje dokumentira"
+        },
+        "body": {
+          "it": "L’articolo di Delia Baselli dichiara che il racconto nasce dai dialoghi con Venier e documenta la partenza da Parenzo e l’arrivo a Travesio. Le fonti consultate non precisano il luogo di nascita. Per accertare un’eventuale pratica individuale di opzione occorrerebbe la relativa domanda. Il testo firmato da Venier nel 2022 riguarda la leva del 1952. L’annuncio ANVGD del 2026 riferisce che il documentario di Alessandro Porro include un’intervista a Venier. Il film non è stato consultato.",
+          "en": "Delia Baselli’s article says the account grew out of her conversations with Venier and documents his departure from Parenzo and arrival in Travesio. The sources consulted do not specify his birthplace. Establishing an individual option procedure would require the relevant application. Venier’s signed 2022 article concerns the 1952 draft examination. The 2026 ANVGD notice says Alessandro Porro’s documentary includes an interview with Venier. The film was not consulted.",
+          "sl": "Članek Delie Baselli pove, da pripoved temelji na pogovorih z Venierjem, in dokumentira njegov odhod iz Poreča ter prihod v Travesio. Pregledani viri ne navajajo kraja njegovega rojstva. Za potrditev posameznega postopka opcije bi bilo treba pregledati ustrezno vlogo. Venierjev podpisani članek iz leta 2022 govori o naborniškem pregledu leta 1952. Obvestilo ANVGD iz leta 2026 navaja, da dokumentarni film Alessandra Porra vključuje intervju z Venierjem. Filma nismo pregledali."
+        },
+        "sourceUrl": "https://www.extramuros.it/barbacian/2021%202%20L.pdf#page=30"
+      },
+      "sources": [
+        {
+          "title": "E fu esodo! E fu Friuli! Storie di libertà e di calcio",
+          "url": "https://www.extramuros.it/barbacian/2021%202%20L.pdf#page=30",
+          "by": "Delia Baselli",
+          "date": "2021, n. 2 · stampa pp. 28–30; PDF pp. 30–32",
+          "detail": {
+            "it": "Racconto basato sui dialoghi tra Baselli e Venier. Alle pp. 28–30 a stampa (PDF pp. 30–32) tratta partenza da Parenzo, arrivo a Travesio, lavoro e squadra. La foto della squadra è a p. 28 a stampa (PDF p. 30). Il fascicolo non indica una licenza di riuso e la foto non viene riprodotta.",
+            "en": "Account based on conversations between Baselli and Venier. Print pp. 28–30 (PDF pp. 30–32) cover departure from Parenzo, arrival in Travesio, work and football. The team photo is on print p. 28 (PDF p. 30). The issue gives no reuse licence, so the photo is not reproduced.",
+            "sl": "Pripoved temelji na pogovorih med Baselli in Venierjem. Tiskane str. 28–30 (PDF str. 30–32) obravnavajo odhod iz Poreča, prihod v Travesio, delo in nogomet. Fotografija ekipe je na tiskani str. 28 (PDF str. 30). Številka ne navaja licence za ponovno uporabo, zato fotografije ne objavljamo."
+          }
+        },
+        {
+          "title": "I coscritti del 1932 di Travesio",
+          "url": "https://www.extramuros.it/barbacian/2022%202%20L.pdf#page=99",
+          "by": "Veniero Venier",
+          "date": "2022, n. 2",
+          "detail": {
+            "it": "Articolo firmato da Venier in prima persona sulla visita di leva della classe 1932 a Spilimbergo il 30 gennaio 1952.",
+            "en": "First-person article signed by Venier about the 1932 cohort’s military-service examination in Spilimbergo on 30 January 1952.",
+            "sl": "Prvoosebni članek z Venierjevim podpisom o naborniškem pregledu letnika 1932 v Spilimbergu 30. januarja 1952."
+          }
+        },
+        {
+          "title": "Il premio assoluto “Tanzella” 2024 alla biografia di Ottavio Missoni",
+          "url": "https://www.anvgd.it/il-premio-assoluto-tanzella-2024-alla-biografia-di-ottavio-missoni/",
+          "by": "ANVGD",
+          "date": "2024",
+          "detail": {
+            "it": "L’elenco dei premiati assegna a Veniero Venier la menzione d’onore speciale per «Istria, 1932–1947. Testimonianze di un esule».",
+            "en": "The prize list gives Veniero Venier a special honourable mention for “Istria, 1932–1947. Testimonianze di un esule”.",
+            "sl": "Seznam nagrajencev Venierju podeli posebno častno omembo za »Istria, 1932–1947. Testimonianze di un esule«. "
+          }
+        },
+        {
+          "title": "L’ANVGD Gorizia presenta “Dove si stava bene. Ricordi di esuli istriani”",
+          "url": "https://www.anvgd.it/lanvgd-gorizia-presenta-dove-si-stava-bene-ricordi-di-esuli-istriani/",
+          "by": "ANVGD",
+          "date": "11 April 2026",
+          "detail": {
+            "it": "L’annuncio dell’11 aprile 2026 indica che il film di Alessandro Porro contiene un’intervista a Veniero Venier e annunciava la proiezione del 13 aprile. È stata consultata la notizia, non il film.",
+            "en": "The 11 April 2026 notice says Alessandro Porro’s film includes an interview with Veniero Venier and announces a screening on 13 April. The notice, not the film, was consulted.",
+            "sl": "Obvestilo z dne 11. aprila 2026 pravi, da film Alessandra Porra vključuje intervju z Venierjem, in napoveduje projekcijo 13. aprila. Pregledali smo obvestilo, ne filma."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.extramuros.it/barbacian/2021%202%20L.pdf#page=30"
+        ],
+        [
+          "https://www.extramuros.it/barbacian/2021%202%20L.pdf#page=30"
+        ],
+        [
+          "https://www.extramuros.it/barbacian/2021%202%20L.pdf#page=30"
+        ],
+        [
+          "https://www.extramuros.it/barbacian/2022%202%20L.pdf#page=99",
+          "https://www.anvgd.it/il-premio-assoluto-tanzella-2024-alla-biografia-di-ottavio-missoni/",
+          "https://www.anvgd.it/lanvgd-gorizia-presenta-dove-si-stava-bene-ricordi-di-esuli-istriani/"
+        ]
+      ]
+    }
+  ]
 }

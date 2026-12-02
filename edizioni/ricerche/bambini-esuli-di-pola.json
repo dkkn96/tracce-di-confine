@@ -399,7 +399,16 @@
           }
         }
       ],
-      "extraRoutes": [],
+      "extraRoutes": [
+        {
+          "href": "studi/bambini-esuli-di-pola/index.html#gorizia-2023",
+          "title": {
+            "it": "Egea Haffner a èStoria nel 2023",
+            "en": "Egea Haffner at èStoria in 2023",
+            "sl": "Egea Haffner na festivalu èStoria leta 2023"
+          }
+        }
+      ],
       "film": {
         "youtubeId": "6soSRkYTvik",
         "title": {
@@ -620,7 +629,16 @@
           }
         }
       ],
-      "extraRoutes": [],
+      "extraRoutes": [
+        {
+          "href": "studi/bambini-esuli-di-pola/index.html#gorizia-2023",
+          "title": {
+            "it": "Come gli studenti di Gorizia intervistarono Lidia",
+            "en": "How pupils in Gorizia / Gorica interviewed Lidia",
+            "sl": "Kako so goriški učenci intervjuvali Lidio"
+          }
+        }
+      ],
       "wburAudio": {
         "url": "https://www.wbur.org/onpoint/2023/12/22/italian-home-cooking-lidia-bastianich",
         "title": {
@@ -635,6 +653,89 @@
         },
         "durationSeconds": 2836
       }
+    },
+    {
+      "id": "gorizia-2023",
+      "years": "2021–2023",
+      "placeId": "gorizia",
+      "people": [
+        "lidia-bastianich",
+        "egea-haffner"
+      ],
+      "title": {
+        "it": "Da un ricettario a un incontro a Gorizia",
+        "en": "From a recipe book to a gathering in Gorizia / Gorica",
+        "sl": "Od zbirke receptov do srečanja v Gorici"
+      },
+      "paragraphs": [
+        {
+          "it": "Nel 2021 una classe della scuola Ascoli di Gorizia vinse il primo premio per le scuole secondarie di primo grado al concorso nazionale «10 febbraio». Per raccontare la vita di Lidia Bastianich aveva messo insieme un diario e un ricettario. Il progetto si intitolava «Ricette di vita». La giuria attribuì agli allievi la scelta di raccontare la storia come un diario. Chi ne cita una pagina in prima persona sta quindi citando il lavoro della classe.",
+          "en": "In 2021 a class at the Ascoli school in Gorizia / Gorica won first prize in the lower secondary category of Italy’s national 10 February competition. The pupils told Lidia Bastianich’s story through a diary and a recipe book. They called the project Ricette di vita, or Recipes for Life. The judges credited the pupils with choosing to write in diary form. A first-person passage from that diary is therefore a source written by the class.",
+          "sl": "Leta 2021 je razred goriške šole Ascoli na italijanskem državnem natečaju »10 febbraio« prejel prvo nagrado v kategoriji nižjih srednjih šol. Učenci so življenje Lidie Bastianich predstavili z dnevnikom in zbirko receptov. Delo so poimenovali Ricette di vita (Recepti za življenje). Žirija je v obrazložitvi poudarila, da so si dnevniško obliko izbrali učenci. Ko citiramo prvoosebni odlomek iz dnevnika, tako navajamo delo razreda."
+        },
+        {
+          "it": "Il 28 maggio 2023, nell’aula magna del polo universitario Santa Chiara a Gorizia, due di quegli studenti raccontarono come avevano intervistato Lidia in videoconferenza. A èStoria presero la parola anche la loro insegnante Barbara Sturmar, la sarta Erminia Dionis Bernobi ed Egea Haffner, la bambina ritratta a Pola con la valigia. Maria Grazia Ziberna coordinò l’incontro. Il programma conserva i nomi delle relatrici. Il resoconto di Lorenzo Salimbeni permette di riconoscere anche la voce dei due studenti.",
+          "en": "On 28 May 2023 two of those pupils spoke in the main hall of the Santa Chiara university centre in Gorizia / Gorica. They described interviewing Lidia by video call. Their teacher Barbara Sturmar, the seamstress Erminia Dionis Bernobi and Egea Haffner, photographed as a child with a suitcase in Pula / Pola, also spoke at the èStoria festival. Maria Grazia Ziberna chaired the session. The programme lists the women who were due to speak. Lorenzo Salimbeni’s report also records the pupils’ contribution.",
+          "sl": "28. maja 2023 sta v avli univerzitetnega središča Santa Chiara v Gorici dva učenca iz tega razreda pripovedovala, kako sta se z Lidio pogovarjala po videopovezavi. Na festivalu èStoria so govorile tudi njuna učiteljica Barbara Sturmar, šivilja Erminia Dionis Bernobi in Egea Haffner, ki so jo kot deklico s kovčkom fotografirali v Pulju. Pogovor je vodila Maria Grazia Ziberna. V programu so navedena imena govork, v poročilu Lorenza Salimbenija pa je zapisan tudi prispevek obeh učencev."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://scuolaeconfineorientale.it/2021/premiati2021.php"
+        ],
+        [
+          "https://www.storiairreer.it/sites/default/files/convegni/2023%2005%2022%20eStoria-donne-2023.pdf#page=39",
+          "https://www.anvgd.it/donne-dellesodo-istriano-lidia-erminia-ed-egea/"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "ascoli-premio-2021",
+          "title": "Concorso nazionale «10 febbraio» 2020–2021. Elenco scuole vincitrici",
+          "url": "https://scuolaeconfineorientale.it/2021/premiati2021.php",
+          "by": "Scuola e confine orientale · Ministero dell’Istruzione",
+          "date": "2021",
+          "detail": {
+            "it": "La motivazione della giuria per la scuola Ascoli identifica il diario e il ricettario realizzati dalla classe.",
+            "en": "The judges’ citation for the Ascoli school identifies the diary and the recipe book made by the pupils.",
+            "sl": "Žirija v obrazložitvi nagrade za šolo Ascoli omenja dnevnik in zbirko receptov, ki so ju pripravili učenci."
+          }
+        },
+        {
+          "id": "estoria-donne-2023-programma",
+          "title": "èStoria 2023. Donne dell’esodo istriano",
+          "url": "https://www.storiairreer.it/sites/default/files/convegni/2023%2005%2022%20eStoria-donne-2023.pdf#page=39",
+          "by": "èStoria · XIX Festival internazionale della Storia",
+          "date": "2023",
+          "detail": {
+            "it": "Programma della domenica pomeriggio. A pagina 39 del PDF si trovano l’aula, l’orario, le tre relatrici e la coordinatrice.",
+            "en": "Sunday afternoon programme. Page 39 of the PDF gives the room, time, three speakers and chair.",
+            "sl": "Nedeljski popoldanski program. Na 39. strani datoteke PDF so navedeni dvorana, ura, tri govorke in voditeljica pogovora."
+          }
+        },
+        {
+          "id": "salimbeni-donne-2023",
+          "title": "Donne dell’esodo istriano: Lidia, Erminia ed Egea",
+          "url": "https://www.anvgd.it/donne-dellesodo-istriano-lidia-erminia-ed-egea/",
+          "by": "Lorenzo Salimbeni · ANVGD",
+          "date": "2023",
+          "detail": {
+            "it": "Il resoconto dell’associazione che organizzò l’incontro riferisce l’intervento dei due studenti e le testimonianze di Erminia Dionis Bernobi ed Egea Haffner. La didascalia identifica le quattro donne nella fotografia di gruppo.",
+            "en": "The organising association’s report describes the pupils’ contribution and the testimonies of Erminia Dionis Bernobi and Egea Haffner. Its caption identifies the four women in the group photograph.",
+            "sl": "Poročilo združenja, ki je pripravilo srečanje, opisuje nastop obeh učencev ter pričevanji Erminie Dionis Bernobi in Egee Haffner. Podpis pod skupinsko fotografijo navede vse štiri ženske po imenu."
+          }
+        }
+      ],
+      "extraRoutes": [
+        {
+          "href": "persone/erminia-dionis/index.html",
+          "title": {
+            "it": "La storia di Erminia Dionis Bernobi",
+            "en": "Erminia Dionis Bernobi’s story",
+            "sl": "Zgodba Erminie Dionis Bernobi"
+          }
+        }
+      ]
     }
   ],
   "people": [

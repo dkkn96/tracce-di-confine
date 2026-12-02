@@ -29,7 +29,9 @@ COPY = [
  ('Fascicolo originale','Original issue','Izvirna številka'),('Confronta con il testo italiano','Compare with the Italian text','Primerjajte z italijanskim besedilom'),('Ingrandisci il documento','Magnify the document','Povečajte dokument'),('Storia del lavoro','Labour history','Zgodovina dela'),('Parole e documenti','Words and documents','Besede in dokumenti'),('Gazzetta Ufficiale · condizioni di riproduzione','Gazzetta Ufficiale · reproduction terms','Gazzetta Ufficiale · pogoji uporabe'),('Traduzione italiana','Italian translation','Italijanski prevod'),
  ('Percorsi di ricerca','Research guides','Raziskovalne poti'),('I confini nelle fonti','Borders in the sources','Meje v virih'),('Documenti e studi','Documents and scholarship','Dokumenti in študije'),('Luoghi e persone','Places and people','Kraji in ljudje'),('Altri percorsi di ricerca','More research guides','Druge raziskovalne poti'),('In questo percorso','In this guide','V tem vodniku'),('Indice del percorso','Guide contents','Kazalo vodnika'),('Cerca un nome in qualsiasi lingua','Find a place name in any language','Poiščite krajevno ime v katerem koli jeziku'),('Esplora il luogo','Explore this place','Raziščite kraj'),('Storia del luogo','History of this place','Zgodovina kraja'),('Storie sulla carta','Stories on the map','Zgodbe na zemljevidu'),('Toponomastica','Place names','Krajevna imena'),('Vai al contenuto','Skip to content','Preskoči na vsebino'),('Tracce di confine','Tracce di confine','Tracce di confine'),('Storie dal','Stories from the','Zgodbe z'),('confine orientale','eastern borderlands','vzhodne meje'),('Approfondisci negli studi','Explore the research guides','Več v raziskovalnih vodnikih'),('Atlante storico','Historical atlas','Zgodovinski atlas'),('dell’Adriatico orientale','of the eastern Adriatic','vzhodnega Jadrana'),('Leggere la fonte','Reading the source','Branje vira'),('Fonti e bibliografia dell’atlante','Atlas sources and bibliography','Viri in literatura atlasa'),('Apri la fonte','Open the source','Odprite vir'),('Atlante storico e documentario','Historical and documentary atlas','Zgodovinski in dokumentarni atlas')]
 ATTRS = ('alt','aria-label','aria-description','title','placeholder','data-title','data-credit','data-source-date')
-BLOCK = re.compile(r'(?:^[ \t]*)?<!-- lang:(head|switch|notice) -->.*?<!-- /lang:\1 -->\n?', re.S | re.M)
+SOURCE_VALUES = 'data-edition-source-values'
+SOURCE_VALUE_FIELDS = set(ATTRS) | {'content', 'text', 'tail'}
+BLOCK = re.compile(r'<!-- lang:(head|switch|notice) -->.*?<!-- /lang:\1 -->\n?', re.S)
 SCRIPT_LINK = re.compile(r'(<script\b[^>]*?src="|<link\b[^>]*?href=")([^"?#]+\.(?:css|js))(?:\?[^"#]*)?(?=")', re.I)
 CODE_FRAGMENT = re.compile(r'''^\s*(?:["']?\s*(?:aria-[\w-]+|data-[\w-]+|alt|class|style|href|src|srcset|width|height|loading|role)\s*=|[.#][\w-]+(?:\s+[.#\w-]+|[:{>\[])|[);+]+\s*(?::|currentRoute)|(?:if\s*\(|(?:window|document|location)\.)|use strict$)''', re.I)
 
@@ -381,17 +383,63 @@ def describe_social_image(doc):
         field.set("content", value)
 
 
+def field_value(node, field):
+    if field == 'text': return node.text
+    if field == 'tail': return node.tail
+    return node.get(field)
+
+
+def set_field_value(node, field, value):
+    if field == 'text': node.text = value
+    elif field == 'tail': node.tail = value
+    else: node.set(field, value)
+
+
+def restore_editorial_values(doc):
+    """Restore authored values carried through the previous Italian output."""
+    for node in doc.iter():
+        if not isinstance(node.tag, str):
+            continue
+        raw = node.attrib.pop(SOURCE_VALUES, None)
+        if raw is None:
+            continue
+        saved = json.loads(raw)
+        if not isinstance(saved, dict):
+            raise ValueError(f'Invalid {SOURCE_VALUES} object')
+        for field, record in saved.items():
+            if (field not in SOURCE_VALUE_FIELDS
+                    or not isinstance(record, list) or len(record) != 2
+                    or not all(isinstance(value, str) for value in record)):
+                raise ValueError(f'Invalid {SOURCE_VALUES} record for {field!r}')
+            source, rendered_hash = record
+            current = field_value(node, field)
+            if current is not None and hashlib.sha256(current.encode('utf-8')).hexdigest() == rendered_hash:
+                set_field_value(node, field, source)
+
+
+def remember_editorial_value(node, field, source, rendered):
+    if source == rendered:
+        return
+    raw = node.get(SOURCE_VALUES)
+    saved = json.loads(raw) if raw else {}
+    saved[field] = [source, hashlib.sha256(rendered.encode('utf-8')).hexdigest()]
+    node.set(SOURCE_VALUES, json.dumps(saved, ensure_ascii=False, separators=(',', ':')))
+
+
 def localized(source,lang,page,base,table):
     doc=html.fromstring(source,parser=html.HTMLParser(encoding='utf-8'))
+    restore_editorial_values(doc)
     doc.set('lang',lang)
     locbase=posixpath.join('' if lang=='it' else lang,base)
     posters=localized_posters(lang)
     if doc.find('head/base') is not None:
         for skip in doc.xpath('//a[contains(concat(" ", normalize-space(@class), " "), " skip ")][starts-with(@href, "#")]'):
             skip.set('href', relative(page, base) + skip.get('href'))
-    def render(value, preserve_names=False):
+    def render(node, field, value, preserve_names=False):
         edited = translated(value,table) if lang!='it' else value
-        return edited if preserve_names else NAMES.apply(edited,lang)
+        rendered = edited if preserve_names else NAMES.apply(edited,lang)
+        if lang == 'it': remember_editorial_value(node,field,value,rendered)
+        return rendered
     def visit(node,parent_protected=False,preserve_names=False):
         if not isinstance(node.tag,str): return
         tag=node.tag
@@ -401,12 +449,12 @@ def localized(source,lang,page,base,table):
             if name_key := node.get('data-place-key'):
                 node.text = NAMES.by_italian[name_key][lang]
             elif node.text:
-                node.text = render(node.text,preserve_names)
+                node.text = render(node,'text',node.text,preserve_names)
             for attr in ATTRS:
-                if attr in node.attrib: node.set(attr,render(node.get(attr),preserve_names))
+                if attr in node.attrib: node.set(attr,render(node,attr,node.get(attr),preserve_names))
         for child in node:
             visit(child,protected,preserve_names)
-            if not protected and child.tail: child.tail=render(child.tail,preserve_names)
+            if not protected and child.tail: child.tail=render(child,'tail',child.tail,preserve_names)
         if source_lang := node.get('data-quote-reading'):
             if source_lang == lang: node.set('hidden','')
             else: node.attrib.pop('hidden',None)
@@ -427,7 +475,8 @@ def localized(source,lang,page,base,table):
             elif field in {'og:image','twitter:image'} and node.get('content','').startswith(PUBLIC):
                 source_image=node.get('content')[len(PUBLIC):]
                 if source_image in posters: node.set('content',PUBLIC+posters[source_image])
-            elif field in {'description','og:description','og:title','og:image:alt','twitter:title','twitter:description','twitter:image:alt'}: node.set('content',render(node.get('content','')))
+            elif field in {'description','og:description','og:title','og:image:alt','twitter:title','twitter:description','twitter:image:alt'}:
+                node.set('content',render(node,'content',node.get('content','')))
         if tag=='a' and (target:=franja_link_targets(lang).get(node.get('href'))): node.set('href',target)
         if lang=='it' or 'data-editions' in node.attrib or 'data-edition-file' in node.attrib or 'data-page' in node.attrib or tag=='base': return
         def asset(url):

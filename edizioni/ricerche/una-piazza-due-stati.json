@@ -299,10 +299,12 @@
       ],
       "paragraphSources": [
         [
-          "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-LVZIPKN9/de61f598-53d0-46be-b59a-0688e42dae29/PDF#page=1"
+          "https://web.archive.org/web/20230712112121id_/http://www.dlib.si/stream/URN:NBN:SI:DOC-LVZIPKN9/de61f598-53d0-46be-b59a-0688e42dae29/PDF#page=1",
+          "https://www.europeana.eu/item/2020128/URN_NBN_SI_doc_LVZIPKN9"
         ],
         [
-          "https://www.dlib.si/stream/URN%3ANBN%3ASI%3Adoc-J9E1Q6CM/771d013a-39b5-4be5-8222-f288d150a07b/PDF#page=1"
+          "https://www.dlib.si/stream/URN%3ANBN%3ASI%3Adoc-J9E1Q6CM/771d013a-39b5-4be5-8222-f288d150a07b/PDF#page=1",
+          "https://www.europeana.eu/item/15/URN_NBN_SI_doc_J9E1Q6CM"
         ],
         [
           "https://data.onb.ac.at/ANNO/gtb19060719?seite=1",
@@ -312,13 +314,28 @@
       "sources": [
         {
           "title": "Slovenci, pozor!",
-          "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-LVZIPKN9/de61f598-53d0-46be-b59a-0688e42dae29/PDF#page=1",
+          "url": "https://web.archive.org/web/20230712112121id_/http://www.dlib.si/stream/URN:NBN:SI:DOC-LVZIPKN9/de61f598-53d0-46be-b59a-0688e42dae29/PDF#page=1",
           "by": "Primorski list · Digitalna knjižnica Slovenije",
           "date": "1906-07-12",
           "detail": {
             "it": "Il numero 28 apre con la protesta per il nome della stazione e la proposta di astenersi dal ricevimento.",
             "en": "Issue 28 opens with a protest about the station name and a proposal to stay away from the reception.",
             "sl": "Na prvi strani 28. številke sta protest proti napisu na postaji in predlog, naj se predstavniki ne udeležijo sprejema."
+          }
+        },
+        {
+          "title": "Primorski list, št. 28",
+          "url": "https://www.europeana.eu/item/2020128/URN_NBN_SI_doc_LVZIPKN9",
+          "by": "Narodna in univerzitetna knjižnica · Europeana",
+          "date": {
+            "it": "12 luglio 1906",
+            "en": "12 July 1906",
+            "sl": "12. julij 1906"
+          },
+          "detail": {
+            "it": "Europeana registra la digitalizzazione dLib.si con il marchio di pubblico dominio. Qui si riproducono un dettaglio e il PDF originale di quattro pagine.",
+            "en": "Europeana marks the dLib.si digitisation as public domain. The atlas reproduces a detail and the original four-page PDF.",
+            "sl": "Europeana navaja oznako javne domene za digitalizirano gradivo dLib.si. Atlas objavlja izrez in izvirno številko v datoteki PDF na štirih straneh."
           }
         },
         {
@@ -330,6 +347,21 @@
             "it": "L’editoriale della vigilia invita a partecipare alla cerimonia e spiega quale messaggio gli abitanti dovrebbero dare agli ospiti.",
             "en": "The editorial on the eve of the opening calls for attendance and explains what residents could show the visitors by coming.",
             "sl": "Uvodnik na predvečer odprtja poziva k udeležbi in pojasnjuje, kaj naj navzočnost domačinov sporoči gostom."
+          }
+        },
+        {
+          "title": "Soča",
+          "url": "https://www.europeana.eu/item/15/URN_NBN_SI_doc_J9E1Q6CM",
+          "by": "Goriška knjižnica Franceta Bevka · Europeana",
+          "date": {
+            "it": "18 luglio 1906",
+            "en": "18 July 1906",
+            "sl": "18. julij 1906"
+          },
+          "detail": {
+            "it": "La scheda del fascicolo identifica la Biblioteca France Bevk di Nova Gorica come ente che ha fornito la digitalizzazione e mostra una miniatura della prima pagina.",
+            "en": "The issue record credits the France Bevk Public Library in Nova Gorica as the provider and shows a thumbnail of the front page.",
+            "sl": "Zapis o številki navaja Goriško knjižnico Franceta Bevka kot ustanovo, ki je prispevala gradivo, in prikazuje sličico prve strani."
           }
         },
         {
@@ -387,7 +419,7 @@
       ],
       "originals": [
         {
-          "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-LVZIPKN9/de61f598-53d0-46be-b59a-0688e42dae29/PDF#page=1",
+          "url": "https://web.archive.org/web/20230712112121id_/http://www.dlib.si/stream/URN:NBN:SI:DOC-LVZIPKN9/de61f598-53d0-46be-b59a-0688e42dae29/PDF#page=1",
           "label": {
             "it": "Primorski list · prima pagina del 12 luglio",
             "en": "Primorski list · front page, 12 July",
@@ -422,9 +454,9 @@
         "Franz Ferdinand"
       ],
       "evidenceNote": {
-        "it": "I due estratti sono trascritti dal testo sloveno ricercabile nella Biblioteca digitale della Slovenia (dLib.si). Le traduzioni italiane sono della redazione.",
-        "en": "The two excerpts follow the searchable Slovene text in the Digital Library of Slovenia (dLib.si). The English translations are by the atlas editors.",
-        "sl": "Odlomka sta prepisana po iskalnem besedilu obeh časnikov v Digitalni knjižnici Slovenije (dLib.si)."
+        "it": "Per il Primorski list la trascrizione è stata controllata sulla prima pagina a stampa, riprodotta qui sotto. Il passo di «Soča» segue il testo sloveno ricercabile di dLib.si. Le traduzioni italiane sono della redazione.",
+        "en": "The Primorski list excerpt was checked against the printed front page reproduced below. The passage from Soča follows the searchable Slovene text in dLib.si. The English translations are by the atlas editors.",
+        "sl": "Prepis iz Primorskega lista smo preverili po natisnjeni prvi strani, ki je prikazana spodaj. Odlomek iz časnika Soča sledi besedilu v Digitalni knjižnici Slovenije (dLib.si)."
       },
       "facsimile": {
         "sourceLabel": {
@@ -440,9 +472,9 @@
         "height": 483,
         "showInline": true,
         "pageLabel": {
-          "it": "Il primo paragrafo",
-          "en": "Opening paragraph",
-          "sl": "Prvi odstavek"
+          "it": "Grazer Tagblatt, primo paragrafo",
+          "en": "Grazer Tagblatt, opening paragraph",
+          "sl": "Grazer Tagblatt, prvi odstavek"
         },
         "title": {
           "it": "L’annuncio nell’edizione del mattino",
@@ -462,6 +494,73 @@
       },
       "additionalFacsimiles": [
         {
+          "id": "primorski-list-appello-1906",
+          "src": "assets/primorski-list-1906-07-12-appello.webp",
+          "width": 840,
+          "height": 1385,
+          "showInline": true,
+          "pageLabel": {
+            "it": "L’appello del Primorski list",
+            "en": "The appeal in Primorski list",
+            "sl": "Poziv v Primorskem listu"
+          },
+          "title": {
+            "it": "L’appello del Primorski list",
+            "en": "The appeal in Primorski list",
+            "sl": "Poziv v Primorskem listu"
+          },
+          "alt": {
+            "it": "Ritaglio della prima colonna del Primorski list. In sloveno si legge la richiesta sul nome della stazione e sul saluto agli ospiti.",
+            "en": "Detail of the first column of Primorski list. In Slovene, the appeal addresses the station name and the welcome for the guests.",
+            "sl": "Izrez iz prvega stolpca Primorskega lista. Poziv v slovenščini govori o imenu postaje in pozdravu gostom."
+          },
+          "caption": {
+            "it": "Primorski list, n. 28, 12 luglio 1906, p. 1. L’appello ai lettori occupa la colonna di sinistra. Digitalizzazione della Biblioteca nazionale e universitaria della Slovenia, dLib.si.",
+            "en": "Primorski list, no. 28, 12 July 1906, p. 1. The appeal to readers appears in the left-hand column. Digitised by the National and University Library of Slovenia, dLib.si.",
+            "sl": "Primorski list, št. 28, 12. julij 1906, str. 1. Poziv bralcem je v levem stolpcu. Digitalizacija: Narodna in univerzitetna knjižnica, dLib.si."
+          },
+          "url": "https://www.europeana.eu/item/2020128/URN_NBN_SI_doc_LVZIPKN9",
+          "sourceLabel": {
+            "it": "Scheda di Europeana",
+            "en": "Europeana record",
+            "sl": "Zapis v Europeani"
+          },
+          "license": "Public Domain Mark 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "localPdf": {
+            "src": "assets/primorski-list-1906-07-12.pdf",
+            "label": {
+              "it": "Scarica il fascicolo originale (PDF, 4 pagine)",
+              "en": "Download the original issue (4-page PDF)",
+              "sl": "Prenesi izvirno številko (PDF, 4 strani)"
+            }
+          },
+          "catalogue": {
+            "id": "primorski-list-gorica-1906",
+            "title": {
+              "it": "L’appello del Primorski list",
+              "en": "The appeal in Primorski list",
+              "sl": "Poziv v Primorskem listu"
+            },
+            "originalTitle": "Slovenci, pozor!",
+            "by": "Narodna in univerzitetna knjižnica · dLib.si",
+            "date": "1906-07-12",
+            "topic": "Giornali e libri",
+            "license": "Public Domain Mark 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rights": {
+              "it": "Europeana registra la digitalizzazione dLib.si con il marchio di pubblico dominio. Qui si riproducono un dettaglio e il PDF originale di quattro pagine.",
+              "en": "Europeana marks the dLib.si digitisation as public domain. The atlas reproduces a detail and the original four-page PDF.",
+              "sl": "Europeana navaja oznako javne domene za digitalizirano gradivo dLib.si. Atlas objavlja izrez in izvirno številko v datoteki PDF na štirih straneh."
+            },
+            "note": {
+              "it": "L’appello uscì una settimana prima del viaggio inaugurale. Il lettore può confrontare la frase citata con il testo che la precede nella colonna.",
+              "en": "The appeal appeared a week before the inaugural journey. Readers can compare the excerpt with the lines that precede it in the column.",
+              "sl": "Poziv je izšel teden dni pred otvoritveno vožnjo. Navedeni stavek lahko primerjamo s predhodnimi vrsticami v stolpcu."
+            }
+          }
+        },
+        {
           "sourceLabel": {
             "it": "Pagina nel lettore ANNO",
             "en": "Page in the ANNO viewer",
@@ -475,9 +574,9 @@
           "width": 1860,
           "height": 2857,
           "pageLabel": {
-            "it": "La pagina intera",
-            "en": "Full page",
-            "sl": "Celotna stran"
+            "it": "Grazer Tagblatt, pagina intera",
+            "en": "Grazer Tagblatt, full page",
+            "sl": "Grazer Tagblatt, celotna stran"
           },
           "title": {
             "it": "La prima pagina del Grazer Tagblatt",

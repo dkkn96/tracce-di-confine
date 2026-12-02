@@ -681,6 +681,7 @@ def render_handout(
     intro_markup = f'<p class="intro">{html.escape(intro)}</p>' if intro else ""
     toc_markup = "" if student_sheet else f'<nav class="toc"><details open><summary>{labels["contents"]}</summary><ol>{"".join(contents)}</ol></details></nav>'
     credits_markup = "" if student_sheet else f'<section class="credits" id="fonti-e-crediti"><h2>{labels["credits"]}</h2><p>{labels["rights"]}</p>{online}</section>'
+    print_rights = "" if student_sheet else f'<p class="print-rights">{labels["rights"]}</p>'
     footer_markup = "" if student_sheet else f'<footer class="footer"><span>{labels["footer"]} · {html.escape(locale_name)}</span><a href="{html.escape(canonical, quote=True)}">{html.escape(canonical)}</a></footer>'
     html_doc = f'''<!doctype html>
 <html lang="{locale}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -690,6 +691,7 @@ def render_handout(
 .lesson-work h3,.lesson-work summary{{font-family:Georgia,serif;font-weight:650}}.lesson-work details{{margin-block:1rem}}
 .comparison dd.translation{{margin-top:.45em;padding-left:.6em;border-left:2px solid #bdc3bd;font:inherit}}
 @media print{{.chapter>.eyebrow{{break-after:avoid;page-break-after:avoid;margin-bottom:0}}.chapter>h2{{break-before:avoid;break-after:avoid;page-break-before:avoid;page-break-after:avoid}}.chapter>h2+p{{break-before:avoid;page-break-before:avoid}}.film-note{{font-size:8pt}}.reading{{break-inside:auto}}.reading li,.lesson-work li{{break-inside:avoid}}.worksheet-fields li{{min-height:14mm;border-bottom:1px solid #bbb}}.lesson-work h3,.lesson-work summary{{break-after:avoid}}}}
+.print-rights{{display:none}}
 @media print{{h1,h2,h3,h4,summary{{break-inside:avoid;page-break-inside:avoid;break-after:avoid;page-break-after:avoid}}}}
 @media print{{
   .comparison-pair{{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -697,15 +699,14 @@ def render_handout(
   .chapter .licensed-image img{{width:auto;max-width:100%;max-height:86mm;margin:0 auto}}
   .chapter .licensed-image figcaption{{font-size:8pt;line-height:1.35}}
   .chapter .text-excerpt{{display:block}} .chapter .text-excerpt img{{width:100%;max-height:none}}
-  .full-pack .chapter{{margin-block:5mm}}
-  .credits{{margin:2mm 0 0;padding:0;font:8.5pt/1.35 Arial,sans-serif;break-inside:avoid}}
-  .credits h2,.credits p{{display:inline;margin:0;font:inherit}} .credits h2{{font-weight:700;margin-right:.45em}}
-  .credits .online,.footer{{display:none}}
+  .full-pack .chapter{{margin:4mm 0}}
+  .print-rights{{display:block;margin:1mm 0 0;font:8pt/1.35 Arial,sans-serif}}
+  .credits,.footer{{display:none}}
   .masthead .online:after{{content:" · " attr(href);font:7.5pt Arial,sans-serif;overflow-wrap:anywhere}}
   .student-sheet .worksheet-fields li{{min-height:17mm}} .student-sheet .worksheet-fields+ol{{break-before:page}}
 }}
 </style></head><body class="{'student-sheet' if student_sheet else 'full-pack'}"><div class="page">
-<header class="masthead"><div><p class="brand">Tracce di confine · {html.escape(locale_name)}</p><p class="edition">{html.escape(period or labels["study"])}</p><h1>{html.escape(title)}</h1>{intro_markup}{online}</div>{cover}</header>
+<header class="masthead"><div><p class="brand">Tracce di confine · {html.escape(locale_name)}</p><p class="edition">{html.escape(period or labels["study"])}</p><h1>{html.escape(title)}</h1>{intro_markup}{online}{print_rights}</div>{cover}</header>
 {toc_markup}
 <main>{stops_html}{"".join(chapters_html)}{media_html}{credits_markup}</main>
 {footer_markup}

@@ -393,6 +393,367 @@
           }
         }
       ]
+    },
+    {
+      "id": "tromba-ricordo-e-tracce",
+      "years": "1943 · 1947 · 2003–2007 · 2018",
+      "placeId": "rovigno",
+      "people": [
+        "francesco-tromba"
+      ],
+      "title": {
+        "it": "Quando Francesco seppe di Vines",
+        "en": "When Francesco heard about Vinež / Vines",
+        "sl": "Kdaj je Francesco izvedel za Vinež"
+      },
+      "evidence": [
+        {
+          "label": {
+            "it": "Il prelievo del padre, nel racconto personale",
+            "en": "His father being taken away, in the personal account",
+            "sl": "Očetovo odpeljanje v osebni pripovedi"
+          },
+          "value": {
+            "it": "16 settembre 1943",
+            "en": "16 September 1943",
+            "sl": "16. september 1943"
+          }
+        },
+        {
+          "label": {
+            "it": "La visita, nel resoconto del 2015",
+            "en": "The visit, in the 2015 account",
+            "sl": "Obisk v poročilu iz leta 2015"
+          },
+          "value": "2003",
+          "originalLang": "it"
+        },
+        {
+          "label": {
+            "it": "La notizia, nel racconto autobiografico",
+            "en": "The news, in the autobiographical account",
+            "sl": "Novica v avtobiografski pripovedi"
+          },
+          "value": {
+            "it": "marzo 2007",
+            "en": "March 2007",
+            "sl": "marec 2007"
+          }
+        },
+        {
+          "label": {
+            "it": "La notizia, nell’articolo ANVGD Udine",
+            "en": "The news, in the ANVGD Udine article",
+            "sl": "Novica v članku ANVGD Udine"
+          },
+          "value": "2006",
+          "originalLang": "it"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Nel testo in prima persona, Francesco Tromba ricorda che il padre fu prelevato dalla casa di famiglia a Rovigno nella notte del 16 settembre 1943. L’articolo dell’ANVGD di Udine identifica il padre come Giuseppe e riporta la stessa data. La storia municipale dice che il governo italiano terminò con la capitolazione del settembre 1943 e che Rovigno rimase sotto occupazione tedesca fino alla fine della guerra.",
+          "en": "In his first-person account, Francesco Tromba recalls that his father was taken from the family home in Rovinj / Rovigno on the night of 16 September 1943. An ANVGD Udine article identifies his father as Giuseppe and gives the same date. The city’s history says Italian rule ended with the September 1943 capitulation and that Rovinj remained under German occupation until the war’s end.",
+          "sl": "Francesco Tromba se v prvoosebni pripovedi spominja, da so mu očeta v noči na 16. september 1943 odpeljali iz družinskega doma v Rovinju. Članek ANVGD Udine očeta imenuje Giuseppe in navaja isti datum. Mestna zgodovina navaja, da se je italijanska oblast končala s kapitulacijo septembra 1943 in da je bil Rovinj pod nemško okupacijo do konca vojne."
+        },
+        {
+          "it": "Tromba colloca al marzo 2007 la notizia che il padre fosse stato gettato nella foiba di Vines, presso Albona. L’articolo dell’ANVGD di Udine data al 2006 la notizia ricevuta da una donna di Rovigno. Un resoconto del 2015 riferisce una visita a Vines nel 2003, con alcuni amici, per lasciare una croce e un tricolore. Il 2003 è la data attribuita alla visita, mentre 2006 e 2007 sono le date attribuite alla notizia nei due resoconti. Le fonti non spiegano lo scarto.",
+          "en": "Tromba’s account dates to March 2007 the news that his father had been thrown into the foiba di Vines near Labin / Albona. The ANVGD Udine article dates to 2006 the news he received from a woman in Rovinj / Rovigno. A 2015 report describes a visit to Vines in 2003 with friends to leave a cross and the Italian flag. The 2003 date refers to the visit, while the two sources date the news to 2006 and 2007. They do not explain the difference.",
+          "sl": "Tromba v prvoosebni pripovedi navaja, da je marca 2007 izvedel, da so očeta vrgli v fojbo pri Vinežu blizu Labina. Članek ANVGD Udine pravi, da je novico od ženske iz Rovinja izvedel leta 2006. Poročilo iz leta 2015 navaja obisk pri Vinesu leta 2003, ko je s prijatelji pustil križ in italijansko zastavo. Leto 2003 se nanaša na obisk, vira pa novico datirata v leto 2006 oziroma marec 2007. Razlike ne pojasnita."
+        },
+        {
+          "it": "Nel numero di giugno 2018 del giornalino del Collegio Marconi, gli alunni raccontano di aver incontrato Tromba il 17 marzo, dopo aver letto in classe un brano del suo libro. Il loro resoconto documenta l’incontro, la lettura del brano e la testimonianza che ascoltarono sul padre e sull’esodo con la madre e le sorelle.",
+          "en": "In the June 2018 issue of Collegio Marconi’s school magazine, students say they met Tromba on 17 March after reading an excerpt from his book in class. Their account records the meeting, the passage they read and the testimony they heard about his father and the family’s exile with his mother and sisters.",
+          "sl": "V junijski številki šolskega časopisa Collegio Marconi iz leta 2018 učenci pišejo, da so se s Trombo srečali 17. marca, potem ko so pri pouku prebrali odlomek iz njegove knjige. Njihov zapis dokumentira srečanje, prebrani odlomek in pričevanje, ki so ga slišali o očetu ter izgnanstvu z materjo in sestrama."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Dalla sponda dell’Istria alla sponda d’Italia, p. 7",
+          "url": "https://web.archive.org/web/20250319132046id_/http://propordenone.org/wp-content/uploads/2020/10/23-4.pdf#page=7",
+          "by": "Francesco Tromba · testimonianza autobiografica",
+          "detail": {
+            "it": "La pagina 7 contiene il racconto in prima persona sul prelievo del padre il 16 settembre 1943, la notizia su Vines appresa nel marzo 2007 e l’esodo da Pola del 12 febbraio 1947. Il link conduce a una copia archiviata del PDF.",
+            "en": "Page 7 contains Tromba’s first-person account of his father being taken away on 16 September 1943, the news about Vines received in March 2007 and his departure from Pola on 12 February 1947. The link opens an archived copy of the PDF.",
+            "sl": "Na strani 7 je Trombova prvoosebna pripoved o očetovem odpeljanju 16. septembra 1943, novici o Vinesu, ki jo je izvedel marca 2007, in odhodu iz Pule 12. februarja 1947. Povezava vodi do arhivirane kopije PDF-ja."
+          }
+        },
+        {
+          "title": "Presentato a Udine il libro di Francesco Tromba, esule da Rovigno, con l’ANVGD",
+          "url": "https://anvgdud.it/presentato-a-udine-il-libro-di-francesco-tromba-esule-da-rovigno-con-lanvgd/",
+          "by": "Elio Varutti · Comitato ANVGD di Udine",
+          "date": "4 gennaio 2021",
+          "detail": {
+            "it": "Resoconto dell’incontro di Udine che riporta la nascita di Tromba nel 1934 e il prelievo del padre Giuseppe il 16 settembre 1943. Data al 2006 la notizia ricevuta da una donna di Rovigno.",
+            "en": "Report on the meeting in Udine. It gives Tromba’s birth year as 1934, names his father Giuseppe and dates his removal to 16 September 1943. It dates the news from a woman in Rovinj / Rovigno to 2006.",
+            "sl": "Poročilo o srečanju v Vidmu navaja, da se je Tromba rodil leta 1934, očeta imenuje Giuseppe in njegov odhod datira na 16. september 1943. Novico od ženske iz Rovinja umešča v leto 2006."
+          }
+        },
+        {
+          "title": "History · City of Rovinj-Rovigno",
+          "url": "https://en.rovinj-rovigno.hr/about-rovinj/history/",
+          "by": "City of Rovinj-Rovigno",
+          "detail": {
+            "it": "La storia istituzionale della città colloca la fine del governo italiano alla capitolazione del settembre 1943 e l’occupazione tedesca fino alla fine della guerra. Dopo il trattato di pace del 1947 Rovigno fu unita a Croazia e Jugoslavia.",
+            "en": "The city’s history says Italian rule ended with the capitulation in September 1943 and that Rovinj remained under German occupation until the end of the war. After the 1947 peace treaty it joined Croatia and Yugoslavia.",
+            "sl": "Mestna zgodovina navaja konec italijanske oblasti ob kapitulaciji septembra 1943 in nemško okupacijo do konca vojne. Po mirovni pogodbi iz leta 1947 je bil Rovinj priključen Hrvaški in Jugoslaviji."
+          }
+        },
+        {
+          "title": "Resoconto del Giorno del Ricordo a Bibione · QZ, marzo 2015, p. 19",
+          "url": "https://www.alpinivenezia.it/sezione/Pubblicazioni/qz2015_1.pdf#page=19",
+          "by": "QZ · marzo 2015",
+          "date": "Marzo 2015",
+          "detail": {
+            "it": "Il resoconto riferisce che Tromba visitò Vines nel 2003 con alcuni amici per deporre una croce e un tricolore. Riassume inoltre la sua vita negli orfanotrofi di Pola e Venezia e colloca nel 1953 il ricongiungimento della famiglia. Riporta una testimonianza pubblica.",
+            "en": "The report says Tromba visited Vines in 2003 with friends to leave a cross and the Italian flag. It also summarizes his life in orphanages in Pola and Venice and dates the family’s reunion to 1953. It reports a public testimony.",
+            "sl": "Poročilo navaja, da je Tromba leta 2003 s prijatelji obiskal Vines ter pustil križ in italijansko zastavo. Povzema tudi njegovo življenje v sirotišnicah v Pulju in Benetkah ter družinsko snidenje umešča v leto 1953. Gre za poročilo o javnem pričevanju."
+          }
+        },
+        {
+          "title": "Industrializacija in prostor, p. 104",
+          "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-G7WMVQKF/71a8a99d-48b4-426c-b0a7-e41f7efcfacf/PDF#page=104",
+          "by": "Hrvoje Ratkajec · Založba Univerze na Primorskem",
+          "date": "2015",
+          "detail": {
+            "it": "La fonte slovena usa Vinež come toponimo dell’abitato vicino a Labin.",
+            "en": "This Slovenian-language source uses Vinež as the name of the settlement near Labin.",
+            "sl": "Slovenski vir navaja Vinež kot ime naselja blizu Labina."
+          }
+        },
+        {
+          "title": "Vinež · Istrapedia",
+          "url": "https://www.istrapedia.hr/hr/natuknice/1339/vinez",
+          "by": "Istrapedia · enciklopedija Istre",
+          "detail": {
+            "it": "Identifica Vinež (Vines in italiano) come toponimo locale.",
+            "en": "Identifies Vinež (Vines in Italian) as the local place name.",
+            "sl": "Vinež (italijansko Vines) navaja kot krajevno ime."
+          }
+        },
+        {
+          "title": "Giorno del Ricordo · Marconi iunior, n. 67",
+          "url": "https://www.istitutomarconi.it/wp-content/uploads/2022/05/Giorn67agg8-6-2018c.pdf#page=5",
+          "by": "Alunni di classe terza · Scuola Media Collegio Marconi",
+          "date": "Giugno 2018 · PDF, p. 5",
+          "detail": {
+            "it": "Gli alunni riferiscono dell’incontro del 17 marzo, del brano letto in classe e della testimonianza di Tromba su suo padre e sull’esodo della famiglia.",
+            "en": "Students report the 17 March meeting, the passage they read in class and Tromba’s testimony about his father and the family’s exile.",
+            "sl": "Učenci poročajo o srečanju 17. marca, odlomku, ki so ga prebrali pri pouku, in Trombovem pričevanju o očetu ter izgnanstvu družine."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://web.archive.org/web/20250319132046id_/http://propordenone.org/wp-content/uploads/2020/10/23-4.pdf#page=7",
+          "https://anvgdud.it/presentato-a-udine-il-libro-di-francesco-tromba-esule-da-rovigno-con-lanvgd/",
+          "https://en.rovinj-rovigno.hr/about-rovinj/history/"
+        ],
+        [
+          "https://web.archive.org/web/20250319132046id_/http://propordenone.org/wp-content/uploads/2020/10/23-4.pdf#page=7",
+          "https://anvgdud.it/presentato-a-udine-il-libro-di-francesco-tromba-esule-da-rovigno-con-lanvgd/",
+          "https://www.alpinivenezia.it/sezione/Pubblicazioni/qz2015_1.pdf#page=19",
+          "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-G7WMVQKF/71a8a99d-48b4-426c-b0a7-e41f7efcfacf/PDF#page=104",
+          "https://www.istrapedia.hr/hr/natuknice/1339/vinez"
+        ],
+        [
+          "https://www.istitutomarconi.it/wp-content/uploads/2022/05/Giorn67agg8-6-2018c.pdf#page=5"
+        ]
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "francesco-tromba",
+      "name": "Francesco Tromba",
+      "placeId": "rovigno",
+      "otherPlaceIds": [
+        "pola"
+      ],
+      "era": "esodo",
+      "when": {
+        "it": "Rovigno, 23 agosto 1934",
+        "en": "Rovinj / Rovigno, 23 August 1934",
+        "sl": "Rovinj, 23. avgust 1934"
+      },
+      "publishedOn": "2026-12-02",
+      "place": {
+        "it": "Rovigno",
+        "en": "Rovinj / Rovigno",
+        "sl": "Rovinj"
+      },
+      "title": {
+        "it": "Francesco Tromba, da Rovigno all’esilio",
+        "en": "Francesco Tromba, from Rovinj / Rovigno into exile",
+        "sl": "Francesco Tromba, od Rovinja do izgnanstva"
+      },
+      "intro": {
+        "it": "Nato a Rovigno nel 1934, Francesco Tromba ricordò il prelievo del padre il 16 settembre 1943 e l’esodo da Pola il 12 febbraio 1947. Il suo racconto segue gli spostamenti di una famiglia divisa e una memoria poi condivisa con gli studenti. Le fonti pubblicate non concordano sulla data in cui apprese la notizia su Vines.",
+        "en": "Born in Rovinj / Rovigno in 1934, Francesco Tromba recalled his father being taken away on 16 September 1943 and his departure from Pola / Pula on 12 February 1947. His account traces a family’s separate journeys and a memory later shared with students. Published sources differ on when he learned about Vines.",
+        "sl": "Francesco Tromba se je rodil v Rovinju leta 1934. Spominjal se je, da so mu 16. septembra 1943 odpeljali očeta, in odhoda iz Pule 12. februarja 1947. Njegova pripoved spremlja ločene poti družine in poznejše pričevanje učencem. Objavljeni viri se razhajajo glede tega, kdaj je izvedel za Vines."
+      },
+      "headings": [
+        {
+          "it": "Infanzia a Rovigno e scomparsa del padre",
+          "en": "Childhood in Rovinj / Rovigno and his father’s disappearance",
+          "sl": "Otroštvo v Rovinju in očetovo izginotje"
+        },
+        {
+          "it": "Pola, l’esodo e i percorsi della famiglia",
+          "en": "Pola, exile and the family’s separate journeys",
+          "sl": "Pulj, izgnanstvo in ločene poti družine"
+        },
+        {
+          "it": "Collegi e ricongiungimento",
+          "en": "Boarding schools and reunion",
+          "sl": "Vzgojni zavodi in ponovno snidenje"
+        },
+        {
+          "it": "Una testimonianza ascoltata a scuola",
+          "en": "A testimony heard at school",
+          "sl": "Pričevanje, ki so ga slišali učenci"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Francesco Tromba nacque a Rovigno il 23 agosto 1934. Nel suo testo in prima persona racconta che aveva nove anni quando, nella notte del 16 settembre 1943, il padre fu prelevato dalla casa di famiglia. Ricorda la madre Maria e le sorelle Luciana, di quattordici anni, ed Eleonora, di cinque. L’articolo dell’ANVGD di Udine identifica il padre come Giuseppe. Il suo racconto distingue ciò che vide da ciò che apprese in seguito.",
+          "en": "Francesco Tromba was born in Rovinj / Rovigno on 23 August 1934. In his first-person account he says he was nine when his father was taken from the family home on the night of 16 September 1943. He names his mother, Maria, and his sisters Luciana, fourteen, and Eleonora, five. An ANVGD Udine article identifies his father as Giuseppe. His account separates what he witnessed from what he learned later.",
+          "sl": "Francesco Tromba se je rodil v Rovinju 23. avgusta 1934. V prvoosebni pripovedi pravi, da je bil star devet let, ko so mu v noči na 16. september 1943 odpeljali očeta iz družinskega doma. Spominja se matere Marie in sester Luciane, stare štirinajst let, ter Eleonore, stare pet let. Članek ANVGD Udine očeta imenuje Giuseppe. V pripovedi loči med tem, kar je videl, in tem, kar je izvedel pozneje."
+        },
+        {
+          "it": "Tromba scrive che la madre fu liberata dopo tredici mesi di prigionia. Il 12 febbraio 1947 lasciò Pola con l’esodo e raggiunse Trieste. Arrivò a Cittadella il 13 febbraio e il giorno successivo al Lido di Venezia. Passò poi da Marghera e si stabilì a San Michele al Tagliamento. Nel suo racconto la madre e le due sorelle si ritrovarono a Bari verso la fine del 1947. La partenza del 12 febbraio avvenne due giorni dopo la firma del trattato di pace a Parigi. Il trattato entrò in vigore il 15 settembre.",
+          "en": "Tromba writes that his mother was released after thirteen months in prison. He left Pola / Pula with the exodus on 12 February 1947 and reached Trieste. He arrived in Cittadella on 13 February and at the Lido in Venice the next day. He later stayed in Marghera and settled in San Michele al Tagliamento. In his account, his mother and sisters were together in Bari by late 1947. His departure on 12 February came two days after the peace treaty was signed in Paris. The treaty entered into force on 15 September.",
+          "sl": "Tromba piše, da so mater izpustili po trinajstih mesecih zapora. Pulo je v okviru eksodusa zapustil 12. februarja 1947 in prispel v Trst. V Cittadello je prišel 13. februarja, naslednji dan pa na Lido v Benetkah. Pozneje je živel v Margheri in se ustalil v San Michele al Tagliamento. Po njegovi pripovedi sta mati in sestri proti koncu leta 1947 prišli skupaj v Bari. Odšel je dva dni po podpisu mirovne pogodbe v Parizu. Pogodba je začela veljati 15. septembra."
+        },
+        {
+          "it": "Un resoconto del 2015 di una sua testimonianza pubblica riferisce che Tromba visse negli orfanotrofi di Pola e Venezia e colloca nel 1953 il ricongiungimento della famiglia. Anche l’ANVGD di Gorizia ricorda che passò per diversi collegi. Il suo testo in prima persona colloca la madre e le sorelle insieme a Bari nel 1947. I due resoconti possono riferirsi a fasi diverse. Il primo riguarda la madre e le sorelle a Bari, il secondo potrebbe riferirsi al successivo ricongiungimento con Francesco. Il resoconto del 2015 non precisa dove né come avvenne quest’ultimo.",
+          "en": "A 2015 report on one of Tromba’s public testimonies says he lived in orphanages in Pola and Venice and dates the family’s reunion to 1953. An ANVGD Gorizia article also says he spent time in several boarding schools. His first-person account places his mother and sisters together in Bari in 1947. The reports may describe different stages. One refers to his mother and sisters in Bari, and the other may refer to a later reunion with Francesco. The 2015 report does not say where or how that later reunion took place.",
+          "sl": "Poročilo iz leta 2015 o enem od Trombovih javnih pričevanj navaja, da je živel v sirotišnicah v Pulju in Benetkah ter da se je družina ponovno snidela leta 1953. Tudi ANVGD Gorizia omenja, da je živel v več vzgojnih zavodih. V prvoosebni pripovedi piše, da sta mati in sestri leta 1947 prišle skupaj v Bari. Poročili se lahko nanašata na različni stopnji. Prvo govori o materi in sestrah v Bariju, drugo pa se lahko nanaša na poznejše snidenje s Francescom. Poročilo iz leta 2015 ne pove, kje ali kako je prišlo do poznejšega snidenja."
+        },
+        {
+          "it": "Nel giugno 2018 gli alunni della classe terza del Collegio Marconi scrissero di aver incontrato Tromba il 17 marzo, dopo aver letto un brano del suo libro. Il loro resoconto descrive l’incontro, la lettura in classe e la testimonianza che ascoltarono sul padre e sull’esodo con la madre e le sorelle.",
+          "en": "In June 2018, third-year students at Collegio Marconi wrote that they had met Tromba on 17 March after reading an excerpt from his book. Their account records the meeting, the class reading and the testimony they heard about his father and the family’s exile with his mother and sisters.",
+          "sl": "Učenci tretjega razreda Collegio Marconi so junija 2018 zapisali, da so se s Trombo srečali 17. marca, potem ko so prebrali odlomek iz njegove knjige. Njihovo poročilo opisuje srečanje, branje pri pouku in pričevanje, ki so ga slišali o očetu ter izgnanstvu z materjo in sestrama."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://presidenza.governo.it/onorificenze_araldica/onorificenze/documenti/anno_2012.pdf#page=30",
+          "https://web.archive.org/web/20250319132046id_/http://propordenone.org/wp-content/uploads/2020/10/23-4.pdf#page=7",
+          "https://anvgdud.it/presentato-a-udine-il-libro-di-francesco-tromba-esule-da-rovigno-con-lanvgd/"
+        ],
+        [
+          "https://web.archive.org/web/20250319132046id_/http://propordenone.org/wp-content/uploads/2020/10/23-4.pdf#page=7",
+          "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028028c6f9",
+          "https://en.rovinj-rovigno.hr/about-rovinj/history/"
+        ],
+        [
+          "https://www.alpinivenezia.it/sezione/Pubblicazioni/qz2015_1.pdf#page=19",
+          "https://www.anvgd.it/inaugurata-piazzetta-don-edoardo-gasperini/",
+          "https://web.archive.org/web/20250319132046id_/http://propordenone.org/wp-content/uploads/2020/10/23-4.pdf#page=7"
+        ],
+        [
+          "https://www.istitutomarconi.it/wp-content/uploads/2022/05/Giorn67agg8-6-2018c.pdf#page=5"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "Il racconto autobiografico di Francesco Tromba",
+          "en": "Francesco Tromba’s autobiographical account",
+          "sl": "Avtobiografska pripoved Francesca Trombe"
+        },
+        "body": {
+          "it": "A pagina 7 Tromba ricorda il prelievo del padre a Rovigno il 16 settembre 1943, la notizia appresa su Vines nel marzo 2007 e la partenza da Pola il 12 febbraio 1947. Il testo distingue il ricordo diretto dagli eventi appresi in seguito.",
+          "en": "On page 7, Tromba recalls his father being taken from Rovigno on 16 September 1943, the news he received about Vines in March 2007 and his departure from Pola on 12 February 1947. The account distinguishes direct memory from events learned about later.",
+          "sl": "Na strani 7 se Tromba spominja, da so mu očeta v Rovinju odpeljali 16. septembra 1943, da je za Vines izvedel marca 2007 ter da je iz Pule odšel 12. februarja 1947. V pripovedi loči neposredni spomin od pozneje pridobljenih informacij."
+        },
+        "sourceUrl": "https://web.archive.org/web/20250319132046id_/http://propordenone.org/wp-content/uploads/2020/10/23-4.pdf#page=7"
+      },
+      "sources": [
+        {
+          "title": "Elenco delle onorificenze conferite nell’anno 2012, p. 30",
+          "url": "https://presidenza.governo.it/onorificenze_araldica/onorificenze/documenti/anno_2012.pdf#page=30",
+          "by": "Presidenza del Consiglio dei Ministri · Ufficio Onorificenze e Araldica",
+          "date": "2012",
+          "detail": {
+            "it": "La riga relativa a Francesco Tromba riporta Rovigno d’Istria e la data di nascita 23 agosto 1934.",
+            "en": "The entry for Francesco Tromba gives Rovigno d’Istria as his birthplace and 23 August 1934 as his date of birth.",
+            "sl": "Vnos za Francesca Trombo navaja rojstni kraj Rovigno d’Istria in datum rojstva 23. avgust 1934."
+          }
+        },
+        {
+          "title": "Dalla sponda dell’Istria alla sponda d’Italia, p. 7",
+          "url": "https://web.archive.org/web/20250319132046id_/http://propordenone.org/wp-content/uploads/2020/10/23-4.pdf#page=7",
+          "by": "Francesco Tromba · testimonianza autobiografica",
+          "detail": {
+            "it": "Racconto in prima persona di eventi familiari a Rovigno, del prelievo del padre, dell’esodo da Pola e dei successivi spostamenti. La pagina riporta anche il marzo 2007 come data in cui Tromba apprese la notizia relativa a Vines.",
+            "en": "First-person account of family events in Rovigno, his father being taken away, the departure from Pola and later journeys. The page also gives March 2007 as when Tromba learned the news about Vines.",
+            "sl": "Prvoosebna pripoved o družinskih dogodkih v Rovinju, očetovem odpeljanju, odhodu iz Pule in poznejših poteh. Na strani je tudi marec 2007 naveden kot čas, ko je Tromba izvedel novico o Vinesu."
+          }
+        },
+        {
+          "title": "Presentato a Udine il libro di Francesco Tromba, esule da Rovigno, con l’ANVGD",
+          "url": "https://anvgdud.it/presentato-a-udine-il-libro-di-francesco-tromba-esule-da-rovigno-con-lanvgd/",
+          "by": "Elio Varutti · Comitato ANVGD di Udine",
+          "date": "4 gennaio 2021",
+          "detail": {
+            "it": "Resoconto dell’incontro di Udine con Tromba che conferma la nascita a Rovigno nel 1934 e il prelievo del padre Giuseppe il 16 settembre 1943. Colloca al 2006 la notizia sulla foiba di Vines.",
+            "en": "Report on the meeting with Tromba in Udine. It confirms his birth in Rovigno in 1934 and his father Giuseppe being taken away on 16 September 1943. It dates the news about the Vines foiba to 2006.",
+            "sl": "Poročilo o srečanju s Trombo v Vidmu potrjuje rojstvo v Rovinju leta 1934 in očetovo odpeljanje 16. septembra 1943. Novico o fojbi pri Vinesu umešča v leto 2006."
+          }
+        },
+        {
+          "title": "History · City of Rovinj-Rovigno",
+          "url": "https://en.rovinj-rovigno.hr/about-rovinj/history/",
+          "by": "City of Rovinj-Rovigno",
+          "detail": {
+            "it": "La storia istituzionale della città registra la fine del governo italiano nel settembre 1943, la successiva occupazione tedesca e l’inclusione di Rovigno in Croazia e Jugoslavia dopo il trattato di pace del 1947.",
+            "en": "The city’s institutional history records the end of Italian rule in September 1943, the subsequent German occupation and Rovinj’s inclusion in Croatia and Yugoslavia after the 1947 peace treaty.",
+            "sl": "Mestna zgodovina navaja konec italijanske oblasti septembra 1943, poznejšo nemško okupacijo ter priključitev Rovinja Hrvaški in Jugoslaviji po mirovni pogodbi iz leta 1947."
+          }
+        },
+        {
+          "title": "Treaty of Peace with Italy · United Nations Treaty Collection",
+          "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028028c6f9",
+          "by": "United Nations",
+          "detail": {
+            "it": "La scheda ufficiale registra la firma a Parigi il 10 febbraio 1947 e l’entrata in vigore il 15 settembre 1947.",
+            "en": "The official record gives 10 February 1947 as the date signed in Paris and 15 September 1947 as the date it entered into force.",
+            "sl": "Uradni zapis navaja podpis v Parizu 10. februarja 1947 in začetek veljavnosti 15. septembra 1947."
+          }
+        },
+        {
+          "title": "Resoconto del Giorno del Ricordo a Bibione · QZ, marzo 2015, p. 19",
+          "url": "https://www.alpinivenezia.it/sezione/Pubblicazioni/qz2015_1.pdf#page=19",
+          "by": "QZ · marzo 2015",
+          "detail": {
+            "it": "Sintesi di una testimonianza pubblica di Tromba che riferisce gli orfanotrofi di Pola e Venezia, il ricongiungimento familiare nel 1953 e una visita a Vines nel 2003 con croce e tricolore.",
+            "en": "Summary of a public testimony by Tromba mentioning orphanages in Pola and Venice, a family reunion in 1953 and a 2003 visit to Vines with a cross and the Italian flag.",
+            "sl": "Povzetek Trombovega javnega pričevanja omenja sirotišnici v Pulju in Benetkah, družinsko snidenje leta 1953 in obisk Vinesa leta 2003 s križem ter italijansko zastavo."
+          }
+        },
+        {
+          "title": "Inaugurata Piazzetta Don Edoardo Gasperini",
+          "url": "https://www.anvgd.it/inaugurata-piazzetta-don-edoardo-gasperini/",
+          "by": "ANVGD · resoconto del Comitato di Gorizia",
+          "detail": {
+            "it": "Il resoconto ricorda che Tromba visse l’esperienza di diversi collegi senza specificarne i nomi, le date o la durata.",
+            "en": "The report says Tromba spent time in several boarding schools but gives no names, dates or duration.",
+            "sl": "Poročilo navaja, da je Tromba živel v več vzgojnih zavodih, ne določa pa njihovih imen, datumov ali trajanja."
+          }
+        },
+        {
+          "title": "Giorno del Ricordo · Marconi iunior, n. 67",
+          "url": "https://www.istitutomarconi.it/wp-content/uploads/2022/05/Giorn67agg8-6-2018c.pdf#page=5",
+          "by": "Alunni di classe terza · Scuola Media Collegio Marconi",
+          "date": "Giugno 2018 · PDF, p. 5",
+          "detail": {
+            "it": "Ricordo scritto dagli alunni dell’incontro del 17 marzo e della testimonianza di Tromba dopo la lettura in classe di un brano del suo libro.",
+            "en": "Students’ account of the 17 March meeting and Tromba’s testimony after they read an excerpt from his book in class.",
+            "sl": "Zapis učencev o srečanju 17. marca in Trombovem pričevanju po branju odlomka iz njegove knjige pri pouku."
+          }
+        }
+      ]
     }
   ]
 }

@@ -439,6 +439,11 @@ def chapters_page(data, names):
             source = a(image["url"], line(image.get("sourceLabel")) or "Fascicolo originale", " data-original-source")
             if image.get("licenseUrl"):
                 source += " · " + a(image["licenseUrl"], image["license"], ' translate="no"')
+            if download := image.get("localPdf"):
+                pdf = Path(download["src"])
+                if pdf.is_absolute() or ".." in pdf.parts or pdf.suffix != ".pdf" or not (SITE / pdf).is_file():
+                    raise ValueError(f'Invalid local PDF for {doc_slug}: {pdf}')
+                source += " · " + a("../../" + pdf.as_posix(), line(download["label"]), " download")
             frame = " compact-facsimile" if image.get("compact") else ""
             if image.get("diagram"):
                 frame += " diagram-facsimile"
