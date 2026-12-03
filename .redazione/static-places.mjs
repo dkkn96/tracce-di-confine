@@ -138,9 +138,9 @@ function mapContext(record, context, escapeHtml) {
     return `<p><a class="text-action" href="${escapeHtml(point)}">Apri il punto esatto sulla carta</a></p>`;
   }
   if (record.mapHref) {
-    return `<p><a class="text-action" href="${escapeHtml(record.mapHref)}">Trova il luogo sulla carta dell’itinerario</a></p>`;
+    return `<p><a class="text-action" href="${escapeHtml(record.mapHref)}">Trova il luogo sulla carta</a></p>`;
   }
-  if (id === "vienna" || record.outsideRegionalMap) {
+  if (id === "vienna") {
     return `<p>Questo luogo è fuori dalle tre viste cartografiche dell’atlante.</p>
       <p><a class="text-action" href="index.html#carta">Apri le carte dell’Adriatico orientale</a></p>`;
   }
@@ -290,7 +290,7 @@ export async function staticPlacePages({template,rootAddress,site,places,people,
     let refs = [];
     if (place) {
       record = {id,name:place.name,region:place.region,years:place.years,description:place.intro || "",text:place.text || "",links:place.links || [],
-        mapHref:place.mapHref,outsideRegionalMap:place.outsideRegionalMap,sections:[{title:place.years,text:place.text || ""}]};
+        mapHref:place.mapHref,sections:[{title:place.years,text:place.text || ""}]};
       refs = (place.refs || []).map(ref => {
         const source = sources[ref];
         if (!source) throw new Error(`Missing place reference ${ref} (${id})`);

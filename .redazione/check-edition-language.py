@@ -713,6 +713,15 @@ def comparison_blocks(root: Element) -> dict[tuple[str, ...], list[str]]:
     return result
 
 
+def untranslated_fragment(value: str, table: dict[str, str]) -> str | None:
+    """Credit lines often join translated labels and links with punctuation."""
+    for part in re.split(r"[·•|]", value):
+        key = norm(part.strip(" –—"))
+        if key in table and table[key] != key and len(words(key)) >= 3:
+            return key
+    return None
+
+
 def static_findings(root: Path, tables: dict[str, dict[str, str]], protected: set[str]) -> tuple[list[Finding], dict[str, int]]:
     findings: list[Finding] = []
     counts: dict[str, int] = {}
@@ -759,6 +768,11 @@ def static_findings(root: Path, tables: dict[str, dict[str, str]], protected: se
             for candidate in html_candidates(tree):
                 if protected_context(candidate.element, lang, protected, source_protected, candidate.value):
                     continue
+                if candidate.kind == "text":
+                    fragment = untranslated_fragment(candidate.value, tables[lang])
+                    if fragment and not protected_context(candidate.element, lang, protected, source_protected, fragment):
+                        findings.append(Finding("static-untranslated-fragment", lang, f"{lang}/{route}:{candidate.path}", "visible text contains an untranslated dictionary entry", fragment[:200]))
+                        continue
                 is_ui = candidate.interactive or (candidate.element.tag == "a" and any(a.tag == "nav" for a in candidate.element.ancestors()))
                 if lang == "sl" and slovene_city_alias_leak(candidate, route, protected, city_titles):
                     findings.append(Finding("static-slovene-place-alias", lang, f"{lang}/{route}:{candidate.path}", "Pula/Pola appears outside an explicitly protected original name or citation", candidate.value[:200]))
@@ -808,6 +822,10 @@ def static_findings(root: Path, tables: dict[str, dict[str, str]], protected: se
 def run_self_test() -> int:
     from tempfile import TemporaryDirectory
 
+    credit = "Proiezione di Mercatore (EPSG:3857), nord in alto."
+    table = {credit: "Web Mercator (EPSG:3857), north up."}
+    assert untranslated_fragment(" · " + credit, table) == credit
+    assert untranslated_fragment(" · " + table[credit], table) is None
     wrong = "Zgodbe iz Pulja"
     assert foreign_language(wrong, "en") is not None, "Slovene phrase in English must be detected"
     assert foreign_language("Viri za to zgodbo", "en") is not None, "A foreign bibliography heading must be detected"

@@ -459,18 +459,6 @@
       "height": 904,
       "src": "../../assets/rotte-adriatico-fisica-750.webp",
       "srcset": "../../assets/rotte-adriatico-fisica-750.webp 750w, ../../assets/rotte-adriatico-fisica-1500.webp 1500w",
-      "naturalEarthUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/",
-      "naturalEarthLabel": {
-        "it": "Natural Earth 1:10m",
-        "en": "Natural Earth 1:10m",
-        "sl": "Natural Earth 1:10m"
-      },
-      "geonamesUrl": "https://www.geonames.org/about.html",
-      "geonamesLabel": {
-        "it": "GeoNames",
-        "en": "GeoNames",
-        "sl": "GeoNames"
-      },
       "creditPrefix": {
         "it": "Base fisica:",
         "en": "Physical base:",
@@ -490,7 +478,17 @@
         "it": "Coordinate del centro · GeoNames",
         "en": "City-centre coordinates · GeoNames",
         "sl": "Koordinate središča · GeoNames"
-      }
+      },
+      "credits": [
+        {
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/",
+          "label": "Natural Earth 1:10m"
+        },
+        {
+          "url": "https://www.geonames.org/about.html",
+          "label": "GeoNames"
+        }
+      ]
     },
     "stops": [
       {

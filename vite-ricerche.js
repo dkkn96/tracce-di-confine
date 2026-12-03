@@ -1961,6 +1961,10 @@ const researchConnections = {
     {
       "href": "studi/el-shatt/index.html#vita-quotidiana",
       "title": "Tende, scuola, lavoro e musica"
+    },
+    {
+      "href": "studi/el-shatt/index.html#abbecedario-el-shatt",
+      "title": "La Š di šator. Un abbecedario fra le tende"
     }
   ],
   "vite/kuzma-vitaljic": [
@@ -1971,12 +1975,20 @@ const researchConnections = {
     {
       "href": "studi/el-shatt/index.html#vita-quotidiana",
       "title": "Tende, scuola, lavoro e musica"
+    },
+    {
+      "href": "studi/el-shatt/index.html#abbecedario-el-shatt",
+      "title": "La Š di šator. Un abbecedario fra le tende"
     }
   ],
   "luoghi/el-shatt": [
     {
       "href": "studi/el-shatt/index.html#vita-quotidiana",
       "title": "Tende, scuola, lavoro e musica"
+    },
+    {
+      "href": "studi/el-shatt/index.html#abbecedario-el-shatt",
+      "title": "La Š di šator. Un abbecedario fra le tende"
     },
     {
       "href": "studi/el-shatt/index.html#ritorno-1945-46",
@@ -3855,6 +3867,24 @@ const researchDocuments = [
       }
     ],
     "rightsNote": "La Library of Congress indica nessuna restrizione nota e dichiara che i negativi FSA/OWI sono nel pubblico dominio e liberi da usare e riutilizzare. Credito: Library of Congress, Prints and Photographs Division, FSA/OWI. File scaricato senza modifiche."
+  },
+  {
+    "id": "prvic-sepurine-2021",
+    "title": "Il paese di Šimica sul mare, nel 2021",
+    "date": "25 giugno 2021",
+    "plates": [
+      "studio-el-shatt-lettera-simica-vlahov"
+    ],
+    "sourceId": "ricerca-47303f5bb93fe2",
+    "topic": "Vita quotidiana",
+    "note": "Provicchio Sepurine visto dal mare il 25 giugno 2021. Nel repertorio dalmata del 1900 il borgo compare anche col nome croato Prvić Šepurine. Fotografia di Argo Navis, Wikimedia Commons. Versione ridimensionata in formato WebP.",
+    "related": [
+      {
+        "href": "studi/el-shatt/index.html#lettera-simica-vlahov",
+        "label": "La lettera di Šimica Vlahov da El Khatatba"
+      }
+    ],
+    "rightsNote": "Argo Navis, Wikimedia Commons, CC BY-SA 4.0. La versione ridimensionata in WebP è distribuita con la stessa licenza."
   },
   {
     "id": "primorski-list-gorica-1906",
@@ -11307,6 +11337,24 @@ const researchDocuments = [
     "link": "Apri la fonte",
     "localizedBy": true
   },
+  "ricerca-249f89a590c1da": {
+    "title": "Moji dopisi i pjesme, Nola Ante iz Podgore, El Shatt, II. a Srednje narodne škole",
+    "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=25",
+    "by": "Ante Nola · voce dell’inventario del fondo HR-DAST-23",
+    "date": "Data non indicata nell’inventario",
+    "origin": "L’item 105 descrive un quaderno dell’alunno Ante Nola di Podgora, classe II.a a El Shatt, con componimenti e poesie. È stata consultata la descrizione archivistica; la scheda non offre la scansione dell’originale né una data biografica.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-e245594842fb42": {
+    "title": "Sumarni inventar: Jugoslavenski zbjeg u Egiptu, 1944.–1946.",
+    "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=105",
+    "by": "Državni arhiv u Splitu · Maja Kovačević Kuzmanić",
+    "date": "2021; serie sul rimpatrio 1945–1946",
+    "origin": "Descrive la commissione, i trasporti I–XIX, i rapporti, i rientri fuori dai convogli e l’indice di oltre 29.000 persone. La data del fondo, la serie archivistica e le date individuali sono elementi distinti.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
   "ricerca-14062193264acf": {
     "title": "U Slobodnoj Dalmaciji objavljen opsežan prikaz knjige ‘El Shatt – Dalmatinci u pustinji’",
     "url": "https://vrgorskestarine.hr/2024/03/26/u-slobodnoj-dalmaciji-objavljen-opsezan-prikaz-knjige-el-shatt-dalmatinci-u-pustinji/",
@@ -11379,14 +11427,53 @@ const researchDocuments = [
     "origin": "La pagina italiana della comunità turistica della contea chiama l’isola «Prvić (Provicchio)» e nomina Šepurine.",
     "link": "Apri la fonte"
   },
-  "ricerca-e245594842fb42": {
-    "title": "Sumarni inventar: Jugoslavenski zbjeg u Egiptu, 1944.–1946.",
-    "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=105",
-    "by": "Državni arhiv u Splitu · Maja Kovačević Kuzmanić",
-    "date": "2021; serie sul rimpatrio 1945–1946",
-    "origin": "Descrive la commissione, i trasporti I–XIX, i rapporti, i rientri fuori dai convogli e l’indice di oltre 29.000 persone. La data del fondo, la serie archivistica e le date individuali sono elementi distinti.",
-    "link": "Apri la fonte",
-    "localizedBy": true
+  "ricerca-8508446c0e3f34": {
+    "title": "Seznam krajevnih imen (občine in kraji) v Dalmaciji 1900",
+    "url": "https://www.sistory.si/cdn/publikacije/36001-37000/36060/Dalmacija-1900.html",
+    "by": "SIstory · Inštitut za novejšo zgodovino",
+    "date": "Repertorio relativo al 1900",
+    "origin": "La voce «Provicchio Sepurine, Prvić Šepurine» registra le due forme del nome per lo stesso abitato, allora nel comune di Zlarino, distretto di Sebenico.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-47303f5bb93fe2": {
+    "title": "Prvić Šepurine, Croatia 20210625 08.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Prvi%C4%87_%C5%A0epurine,_Croatia_20210625_08.jpg",
+    "by": "Argo Navis",
+    "date": "25 giugno 2021",
+    "origin": "Argo Navis, Wikimedia Commons, CC BY-SA 4.0. La versione ridimensionata in WebP è distribuita con la stessa licenza.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a3a04b0e017c8c": {
+    "title": "Početnica iz El Shatta iz 1945.",
+    "url": "https://www.nmz.hr/hr/dogadanja/po%C4%8Detnica-iz-el-shatta-iz-1945%2C2858.html",
+    "by": "Ivana Dražić · Narodni muzej Zadar",
+    "date": "14 maggio 2024",
+    "origin": "La curatrice descrive lo stato della copia MGZ SP-1905 e le prove di scrittura di una mano sconosciuta. La scheda riproduce la copertina e la pagina 18.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e1fa931dee8968": {
+    "title": "Gibli, gibli, drugovi, viču djeca. Gdje je naš rajon G? Abeceda Početnice iz El Shatta",
+    "url": "https://zmajevedecjeigre.org.rs/wp-content/uploads/2020/02/Detinjstvo-1-2019.pdf#page=17",
+    "by": "Marijana A. Hameršak · Detinjstvo",
+    "date": "2019 · 1 · 14–26",
+    "origin": "Le pp. 17–18 ricostruiscono la stampa al Cairo, le stime della tiratura e il lavoro dei due illustratori. A p. 20 Hameršak legge le forme delle lettere negli oggetti disegnati.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2950b8d99a1d54": {
+    "title": "Početnica · MGZ SP-1905 · 18",
+    "url": "https://www.nmz.hr/files/images/razno/MDM2024/MGZ-SP-1905.B..jpg",
+    "by": "Narodni muzej Zadar",
+    "date": "1945",
+    "origin": "Fotografia della pagina dedicata alla Š. La barra nell’estratto indica il cambio di riga. Traduzione della redazione.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-311ad8ae36bc4e": {
+    "title": "Početnica · MGZ SP-1905",
+    "url": "https://www.nmz.hr/files/images/razno/MDM2024/MGZ-SP-1905.a.jpg",
+    "by": "Narodni muzej Zadar",
+    "date": "1945",
+    "origin": "Fotografia della copertina dell’esemplare conservato a Zara.",
+    "link": "Apri la fonte"
   },
   "ricerca-65f2e84b4d8883": {
     "title": "Migracije u Italiju, El Shatt, Izrael",
@@ -11421,15 +11508,6 @@ const researchDocuments = [
     "by": "Muzej revolucije naroda Hrvatske · catalogo della mostra",
     "date": "1978",
     "origin": "Il catalogo descrive gli studi di Vitaljić, l’invio in Egitto per preparare le lezioni e i dipinti «Šatori» e «Kantina». Il PDF è consultato per il testo e i dati d’inventario; le opere non sono riprodotte.",
-    "link": "Apri la fonte",
-    "localizedBy": true
-  },
-  "ricerca-249f89a590c1da": {
-    "title": "Moji dopisi i pjesme, Nola Ante iz Podgore, El Shatt, II. a Srednje narodne škole",
-    "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=25",
-    "by": "Ante Nola · voce dell’inventario del fondo HR-DAST-23",
-    "date": "Data non indicata nell’inventario",
-    "origin": "L’item 105 descrive un quaderno dell’alunno Ante Nola di Podgora, classe II.a a El Shatt, con componimenti e poesie. È stata consultata la descrizione archivistica; la scheda non offre la scansione dell’originale né una data biografica.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
@@ -17650,9 +17728,10 @@ const researchDocuments = [
       },
       {
         "title": "Disegni e scuola nel campo",
-        "text": "A El Shatt lavorò nell’ufficio tecnico del Comitato centrale e illustrò con Kuzma Vitaljić la «Početnica», un testo per la scuola, e alcuni periodici del campo. Il catalogo registra anche il disegno «Djevojčice (El Shatt, 1944)»: inchiostro, penna e matita, 228 × 214 mm, firmato «Ružić Vojka». È il titolo originale dell’opera, non il nome di un luogo diverso da El Shatt.",
+        "text": "Nell’ufficio tecnico del Comitato centrale a El Shatt, Ružić lavorò anche per i periodici del campo. Il catalogo registra un suo disegno del 1944, Djevojčice (Bambine), a inchiostro, penna e matita, firmato «Ružić Vojka». Con Kuzma Vitaljić illustrò la Početnica, l’abbecedario stampato al Cairo nel 1945.",
         "refs": [
-          "ricerca-792cf39685bb16"
+          "ricerca-792cf39685bb16",
+          "ricerca-e1fa931dee8968"
         ]
       }
     ],
@@ -17691,10 +17770,12 @@ const researchDocuments = [
         ]
       },
       {
-        "title": "La tenda e la cantina",
-        "text": "A El Shatt Vitaljić lavorò alle «Pionirske početnice» e contribuì a organizzare mostre al Cairo e ad Alessandria. Il catalogo registra due suoi dipinti del 1944, «Šatori» e «Kantina», entrambi a olio su tela. I titoli originali nominano oggetti del campo: tende e spaccio; non sono nomi di località lungo la rotta.",
+        "title": "Le tende sulla tela e nell’abbecedario",
+        "text": "Vitaljić contribuì a organizzare mostre al Cairo e ad Alessandria. Fra i suoi oli su tela del 1944 il catalogo registra Šatori (Tende) e Kantina (Spaccio). Le tende ricompaiono sulla pagina della lettera Š nella Početnica, l’abbecedario che illustrò insieme a Vojka Ružić.",
         "refs": [
-          "ricerca-c3400d0608595a"
+          "ricerca-c3400d0608595a",
+          "ricerca-e1fa931dee8968",
+          "ricerca-2950b8d99a1d54"
         ]
       }
     ],
@@ -17755,17 +17836,18 @@ const researchDocuments = [
     "otherPlaceIds": [],
     "eraId": "esodo",
     "years": "1944",
-    "place": "Šepurine, sull’isola di Provicchio, ed El Khatatba in Egitto",
+    "place": "Provicchio Sepurine, in Dalmazia, ed El Khatatba, in Egitto",
     "headline": "Una lettera scritta di suo pugno",
     "teaser": "«Sono felice di poterti scrivere di mio pugno». Dal campo di El Khatatba, in Egitto, Šimica Vlahov scrisse al figlio Roko. Gli chiedeva come stesse e sperava di rivederlo presto.",
     "sections": [
       {
         "title": "Un’isola davanti a Sebenico",
-        "text": "Šimica veniva da Šepurine, sull’isola di Provicchio, davanti a Sebenico. Durante la guerra si trovò fra i profughi dalmati accolti in Egitto. Nel raccontare la sua storia, il giornalista croato Vinko Vuković riporta una frase in cui è lei stessa a dare il nome del campo. Lo scrive «Katatba».",
+        "text": "Šimica veniva da Provicchio Sepurine, un borgo dell’isola di Provicchio di fronte a Sebenico. Durante la guerra si trovò fra i profughi dalmati accolti in Egitto. Nel raccontare la sua storia, il giornalista croato Vinko Vuković riporta una frase in cui è lei stessa a dare il nome del campo. Lo scrive «Katatba».",
         "refs": [
           "ricerca-14062193264acf",
           "ricerca-d4279c67d0891c",
-          "ricerca-51c2aabc2a5668"
+          "ricerca-51c2aabc2a5668",
+          "ricerca-8508446c0e3f34"
         ]
       },
       {
@@ -17792,6 +17874,11 @@ const researchDocuments = [
       "refs": [
         "ricerca-220c27db04a724"
       ]
+    },
+    "plateId": "studio-el-shatt-lettera-simica-vlahov",
+    "shareImage": {
+      "src": "assets/prvic-sepurine-800.webp",
+      "alt": "Le case del lungomare e il campanile di Provicchio Sepurine, con le colline dell’isola alle spalle."
     }
   },
   "mate-bastian": {
@@ -19046,6 +19133,22 @@ const researchDocuments = [
       "url": "https://www.loc.gov/rr/print/res/071_fsab.html"
     }
   },
+  "studio-el-shatt-lettera-simica-vlahov": {
+    "src": "assets/prvic-sepurine-1600.webp",
+    "width": 1600,
+    "height": 1200,
+    "url": "https://commons.wikimedia.org/wiki/File:Prvi%C4%87_%C5%A0epurine,_Croatia_20210625_08.jpg",
+    "title": "Il paese di Šimica sul mare, nel 2021",
+    "alt": "Le case del lungomare e il campanile di Provicchio Sepurine, con le colline dell’isola alle spalle.",
+    "caption": "Provicchio Sepurine visto dal mare il 25 giugno 2021. Nel repertorio dalmata del 1900 il borgo compare anche col nome croato Prvić Šepurine. Fotografia di Argo Navis, Wikimedia Commons. Versione ridimensionata in formato WebP.",
+    "credit": "Argo Navis",
+    "sourceId": "ricerca-47303f5bb93fe2",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
   "studio-una-piazza-due-stati-primorski-list-appello-1906": {
     "src": "assets/primorski-list-1906-07-12-appello.webp",
     "width": 840,
@@ -19868,7 +19971,7 @@ const researchDocuments = [
         "Šimica Vlahov"
       ]
     ],
-    "outsideRegionalMap": true
+    "mapHref": "studi/el-shatt/index.html#campi-egitto"
   }
 })) {
     place.refs = place.refs.map(ref=>aliases.get(ref) || ref);

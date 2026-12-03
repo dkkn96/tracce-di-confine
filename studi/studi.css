@@ -233,6 +233,59 @@
 .journey-scale{position:absolute;left:5%;bottom:8%;width:11.25%;height:.3rem;border:1px solid #435f60;border-top:0}
 .journey-scale span{position:absolute;top:.35rem;left:0;white-space:nowrap;font:.66rem/1.1 var(--sans,Arial,sans-serif);color:#354b50}
 .journey-map--regional>img{aspect-ratio:var(--journey-map-ratio)}
+.study-chapters .reference-map { margin: 2rem 0; padding: 0; border: 0; }
+.reference-map h3 { margin: 0; font-size: 1.4rem; }
+.reference-map .journey-map > img { aspect-ratio: auto; }
+.map-detail-link { display: flex; align-items: center; min-height: 44px; font-size: 1rem; color: var(--green); }
+.journey-map .map-region {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  color: #193537;
+  text-shadow: 0 0 3px #fff, 0 0 7px #fff;
+  font: italic clamp(.8rem, 1.3vw, 1.03rem) Georgia, serif;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.reference-point {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  min-width: 44px;
+  min-height: 44px;
+  display: grid;
+  place-items: center;
+  color: #193537;
+  z-index: 1;
+}
+.reference-point::before {
+  content: "";
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  background: #215958;
+  box-shadow: 0 0 0 1px #123e40;
+}
+.reference-point:first-of-type::before { border-radius: 0; transform: rotate(45deg); background: #9a401a; }
+.reference-point b {
+  position: absolute;
+  top: calc(50% + 13px);
+  white-space: nowrap;
+  background: #fffdf3;
+  padding: .15rem .35rem;
+  border-radius: .12rem;
+  font-size: clamp(.78rem, 1.4vw, .95rem);
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
+.reference-map .journey-scale { border-color: #203c3b; }
+.reference-map .journey-scale span { color: #153432; font-size: .76rem; }
+.reference-notes { margin: 0; list-style: none; padding: 0; }
+.reference-notes li { padding: 0 0 1rem; scroll-margin-top: 5rem; }
+.reference-notes li:target { outline: 2px solid var(--green); outline-offset: 4px; }
+.reference-notes h4 { margin: 0; font-size: 1.1rem; }
+.reference-notes a { color: var(--green); }
+.reference-notes li > a { font-size: .92rem; }
+.study-chapters .reference-notes p:not(.micro) { font-size: 1rem; line-height: 1.5; margin: .35rem 0; }
 .journey-map--regional .journey-marker{z-index:2}
 .journey-context-marker{position:absolute;display:flex;flex-direction:column;align-items:center;gap:.12rem;transform:translate(-50%,-108%);z-index:1;pointer-events:none;color:#162e2c}
 .journey-context-marker b{background:#fffcf2;padding:.12rem .28rem;border-radius:.15rem;line-height:1.15;font-size:clamp(.65rem,1.55vw,.83rem);font-weight:600;white-space:nowrap}

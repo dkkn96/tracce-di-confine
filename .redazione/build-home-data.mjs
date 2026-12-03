@@ -58,7 +58,7 @@ for (const mapName of ["satelliteMap", "storyGulfMap", "storyRegionalMap"]) {
 const gazetteer = JSON.parse(await readFile(path.join(site,"edizioni/ricerche/nomi.json"),"utf8"));
 const satellitePlaces = new Set(vm.runInContext("satelliteMap.spots.map(spot => spot.id)",context));
 for (const place of gazetteer.places) {
-  if (!place.mapEntry?.mapHref && !place.mapEntry?.outsideRegionalMap && !satellitePlaces.has(place.id)) {
+  if (!place.mapEntry?.mapHref && !satellitePlaces.has(place.id)) {
     throw new Error("Missing satellite position or itinerary for " + place.id);
   }
 }

@@ -340,7 +340,7 @@ function eraPage(id) {
 }
 function placePage(id) {
   const place = places[id];
-  const mapLink = place.mapHref ? `<a class="text-action" href="${escapeText(place.mapHref)}">${icon("location")}Trova il luogo sulla carta dell’itinerario</a>` :
+  const mapLink = place.mapHref ? `<a class="text-action" href="${escapeText(place.mapHref)}">${icon("location")}Trova il luogo sulla carta</a>` :
     `<a class="text-action" href="#carta/luoghi/${id}">${icon("location")}Trova il luogo sulla veduta satellitare</a>`;
   main.innerHTML = `<div class="wrap inner-page">${readerCrumbs("luoghi","Luoghi",place.region)}
     <div class="atlas-reader"><article><header class="essay-head"><p class="micro overline">${place.region}</p><h1 tabindex="-1">${place.name}</h1><p class="lead">${place.intro}</p></header>

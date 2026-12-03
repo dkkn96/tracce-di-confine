@@ -1646,6 +1646,20 @@ async function checkSchoolNamesAndMaps(browser, lang) {
     assert.equal(await page.locator('.journey-marker').count(), 3);
     assert.equal(await page.locator('.study-comparison tbody th a').count(), 2);
     await assertNoHorizontalOverflow(page, 'Turin itinerary', 375);
+    await open(page, root + 'luoghi/el-khatatba/index.html');
+    await page.locator('a[href$="studi/el-shatt/index.html#campi-egitto"]').first().click();
+    await assertFragmentRoute(page, root + 'studi/el-shatt/index.html', '#campi-egitto', 'Nile Delta map');
+    assert.equal(await page.locator('.journey-marker').count(), 3);
+    const sites = page.locator('#campi-egitto .reference-point');
+    assert.equal(await sites.count(), 2);
+    for (const image of await page.locator('.journey-map > img').all()) {
+      await image.scrollIntoViewIfNeeded();
+      await image.evaluate(el => el.decode());
+    }
+    await sites.first().click();
+    await assertFragmentRoute(page, root + 'studi/el-shatt/index.html', '#riferimento-el-khatatba', 'Camp IV location note');
+    assert.match(await page.locator('#abbecedario-el-shatt dd[lang="hr"]').innerText(), /ŠATORIMA/);
+    await assertNoHorizontalOverflow(page, 'Egypt maps', 375);
     await open(page, root + 'studi/trattati/index.html#carta-1d-1946');
     assert.equal(await page.locator('#carta-1d-1946 .study-comparison tbody th a').count(), 3);
     assert.ok(await page.locator('#carta-1d-1946 .comparison-label').first().isVisible());

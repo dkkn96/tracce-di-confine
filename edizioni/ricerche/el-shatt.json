@@ -17,9 +17,9 @@
       "sl": "Iz Dalmacije na Sinaj"
     },
     "note": {
-      "it": "L’inventario dell’Archivio di Stato di Spalato documenta i trasferimenti collettivi dalla Dalmazia all’Italia e poi in Egitto. I punti seguono l’ordine delle tappe. Per ricostruire il viaggio di una singola persona occorre confrontarli con una lista d’imbarco o di rimpatrio.",
-      "en": "The State Archives in Split document collective transfers from Dalmatia to Italy and then to Egypt. The points follow the order of the stops. An embarkation or repatriation list is needed to reconstruct an individual journey.",
-      "sl": "Inventar Državnega arhiva v Splitu dokumentira skupinske prevoze iz Dalmacije v Italijo in nato v Egipt. Točke si sledijo po vrstnem redu postaj. Za rekonstrukcijo poti posameznika potrebujemo tudi seznam vkrcanih oseb ali povratnikov."
+      "it": "Dalle isole dalmate molti profughi passarono per l’Italia meridionale prima di raggiungere l’Egitto. La carta segue tre luoghi di questi trasferimenti collettivi. Per seguire una famiglia sulla via del ritorno, a Spalato si conservano gli elenchi dei rimpatriati.",
+      "en": "Many refugees from the Dalmatian islands travelled through southern Italy on their way to Egypt. The map marks three places involved in these group transfers. Repatriation lists held in Split / Spalato help trace individual families on the way home.",
+      "sl": "Številni begunci z dalmatinskih otokov so na poti v Egipt potovali skozi južno Italijo. Zemljevid prikazuje tri kraje na tej skupinski poti. Pot posamezne družine domov lahko raziskujemo s pomočjo seznamov povratnikov, ki jih hranijo v Splitu."
     },
     "stops": [
       {
@@ -40,7 +40,8 @@
           "it": "Lissa",
           "en": "Vis / Lissa",
           "sl": "Vis"
-        }
+        },
+        "side": "right"
       },
       {
         "name": {
@@ -60,7 +61,8 @@
           "it": "Bari",
           "en": "Bari",
           "sl": "Bari"
-        }
+        },
+        "side": "left"
       },
       {
         "name": {
@@ -80,9 +82,107 @@
           "it": "El Shatt",
           "en": "El Shatt",
           "sl": "El Shatt"
-        }
+        },
+        "side": "left"
       }
-    ]
+    ],
+    "map": {
+      "projection": "EPSG:3857",
+      "bounds": {
+        "west": 10,
+        "south": 28,
+        "east": 35,
+        "north": 46
+      },
+      "width": 750,
+      "height": 682,
+      "src": "../../assets/rotta-dalmazia-egitto-750.webp",
+      "srcset": "../../assets/rotta-dalmazia-egitto-750.webp 750w, ../../assets/rotta-dalmazia-egitto-1500.webp 1500w",
+      "credits": [
+        {
+          "url": "https://doi.org/10.25921/fd45-gt74",
+          "label": "NOAA NCEI · ETOPO 2022"
+        },
+        {
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/",
+          "label": "Natural Earth"
+        }
+      ],
+      "creditPrefix": {
+        "it": "Rilievo e coste",
+        "en": "Relief and coastlines",
+        "sl": "Relief in obale"
+      },
+      "projectionLabel": {
+        "it": "Proiezione di Mercatore (EPSG:3857), nord in alto.",
+        "en": "Web Mercator (EPSG:3857), north up.",
+        "sl": "Mercatorjeva projekcija (EPSG:3857), sever je zgoraj."
+      },
+      "storyLinkLabel": {
+        "it": "Fonte per la posizione",
+        "en": "Location source",
+        "sl": "Vir za lego kraja"
+      },
+      "coordinateLinkLabel": {
+        "it": "Fonte delle coordinate",
+        "en": "Coordinate source",
+        "sl": "Vir koordinat"
+      },
+      "relatedMap": {
+        "href": "#campi-egitto",
+        "label": {
+          "it": "El Khatatba ed El Shatt sulla carta dell’Egitto",
+          "en": "Locate El Khatatba and El Shatt on the map of Egypt",
+          "sl": "El Khatatba in El Shatt na zemljevidu Egipta"
+        }
+      },
+      "labels": [
+        {
+          "position": [
+            14,
+            21
+          ],
+          "name": {
+            "it": "Italia",
+            "en": "Italy",
+            "sl": "Italija"
+          }
+        },
+        {
+          "position": [
+            54,
+            41
+          ],
+          "name": {
+            "it": "Grecia",
+            "en": "Greece",
+            "sl": "Grčija"
+          }
+        },
+        {
+          "position": [
+            41,
+            66
+          ],
+          "name": {
+            "it": "Mar Mediterraneo",
+            "en": "Mediterranean Sea",
+            "sl": "Sredozemsko morje"
+          }
+        },
+        {
+          "position": [
+            62,
+            93
+          ],
+          "name": {
+            "it": "Egitto",
+            "en": "Egypt",
+            "sl": "Egipt"
+          }
+        }
+      ]
+    }
   },
   "chapters": [
     {
@@ -208,14 +308,14 @@
       },
       "paragraphs": [
         {
-          "it": "L’inventario di Spalato descrive sette campi nel complesso, suddivisi in distretti: ciascun distretto comprendeva 50–70 tende e una tenda ospitava in genere 10–20 persone. I nomi registrati includono El Shatt, Khatatba e Tolumbat. Sono misure amministrative di un’organizzazione collettiva, non un’indicazione che tutte le tende avessero la stessa capienza o le stesse condizioni.",
-          "sl": "Popis iz Splita opisuje sedem taborišč v kompleksu, razdeljenih na okraje: vsak okraj je obsegal 50–70 šotorov, v posameznem šotoru pa je običajno živelo 10–20 ljudi. Zapisana imena vključujejo El Shatt, Khatatbo in Tolumbat. To so upravni podatki o skupni organizaciji, ne dokaz, da so bili vsi šotori enako veliki ali v enakih razmerah.",
-          "en": "The Split inventory describes seven camps in the complex, divided into districts: each district had 50–70 tents, and a tent usually housed 10–20 people. Recorded camp names include El Shatt, Khatatba and Tolumbat. These are administrative figures for a collective system, not proof that every tent had the same capacity or conditions."
+          "it": "Una tenda ospitava in genere da dieci a venti persone. Da cinquanta a settanta tende formavano un distretto. È così che l’inventario dell’Archivio di Stato di Spalato descrive l’organizzazione di sette campi, distribuiti fra località che comprendevano El Shatt, Khatatba e Tolumbat.",
+          "en": "A tent usually housed ten to twenty people. Fifty to seventy tents made up a district. This is how the State Archives in Split / Spalato describe the organisation of seven camps at locations including El Shatt, Khatatba and Tolumbat.",
+          "sl": "V šotoru je navadno živelo od deset do dvajset ljudi. Od petdeset do sedemdeset šotorov je sestavljalo okraj. Tako inventar Državnega arhiva v Splitu opisuje ureditev sedmih taborišč v krajih, med katerimi so bili El Shatt, Khatatba in Tolumbat."
         },
         {
-          "it": "I comitati del rifugio gestivano i campi e i distretti attraverso uffici amministrativi, economici, scolastici, culturali, sanitari e tecnici. Le carte elencano ambulatori, personale ospedaliero, distribuzione di vestiti e calzature, scuola e attività culturali. Lo studio di Kornelija Ajlec ricostruisce anche la politica del governo egiziano: l’accoglienza era condizionata da garanzie di rimpatrio, dalla scelta dei luoghi e da limiti alla pubblicità locale. È una ricostruzione storica della politica, non una voce egiziana in prima persona.",
-          "sl": "Odbori zbega so upravljali taborišča in okraje prek upravnih, gospodarskih, šolskih, kulturnih, zdravstvenih in tehničnih služb. Arhivski opis navaja ambulante, bolnišnično osebje, razdeljevanje oblačil in obutve, šolo ter kulturne dejavnosti. Raziskava Kornelije Ajlec obravnava tudi politiko egiptovske vlade: sprejem je bil pogojen z zagotovilom o repatriaciji, izbiro lokacij in omejitvami poročanja v lokalnih medijih. Gre za zgodovinsko rekonstrukcijo politike, ne za egiptovski osebni glas.",
-          "en": "Refugee committees managed camps and districts through administrative, economic, education, cultural, health and technical departments. The archive describes clinics, hospital staff, distribution of clothes and shoes, schools and cultural activities. Kornelija Ajlec’s study also reconstructs Egyptian government policy: admission involved conditions on repatriation guarantees, camp locations and local media coverage. This is a historical account of policy, not an Egyptian first-person voice."
+          "it": "I comitati dei profughi organizzavano la distribuzione di abiti e scarpe, il lavoro degli ambulatori, le scuole e le attività culturali. Fuori dai campi, il governo egiziano negoziava le condizioni dell’accoglienza. La storica Kornelija Ajlec ricostruisce le trattative sulla scelta dei luoghi, sulle garanzie di rimpatrio e su quanto si potesse riferire alla stampa locale.",
+          "en": "Refugee committees distributed clothing and shoes and organised clinics, schools and cultural activities. Outside the camps, the Egyptian government negotiated the conditions for receiving refugees. Historian Kornelija Ajlec traces the discussions about sites, guarantees of repatriation and limits on local publicity.",
+          "sl": "Begunski odbori so delili obleko in obutev ter skrbeli za ambulante, šole in kulturne dejavnosti. Egiptovska vlada se je pogajala o pogojih sprejema beguncev. Zgodovinarka Kornelija Ajlec je raziskala pogovore o izbiri krajev, zagotovilih o vrnitvi domov in omejitvah obveščanja krajevne javnosti."
         },
         {
           "it": "Un quaderno di scuola e una fotografia danno due scale diverse della vita quotidiana. L’inventario registra il quaderno di Ante Nola, alunno della classe II.a, con componimenti e poesie; non specifica la sua data di evacuazione o di ritorno. Una foto di Otto Gilmore, del settembre 1944, mostra un gruppo che il catalogo della Library of Congress descrive come giovani rifugiati in una banda itinerante con fisarmonica. La didascalia non dà i nomi delle persone ritratte.",
@@ -318,6 +418,44 @@
             "sl": "Bibliografski zapis v katalogu knjižnice Etnografskega muzeja v Splitu: opisuje razstavo in 110-stransko publikacijo o makarski obali in zbegu. Knjižnični zapis potrjuje obstoj kataloga, ne pa vsebine strani, ki niso bile pregledane.",
             "en": "A bibliographic record consulted in the Ethnographic Museum Split library catalogue identifies a 110-page exhibition volume about the Makarska littoral and the refugee exodus. The library record confirms the catalogue’s existence, not the contents of pages not consulted."
           }
+        },
+        {
+          "title": "Moji dopisi i pjesme, Nola Ante iz Podgore, El Shatt, II. a Srednje narodne škole",
+          "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=25",
+          "by": {
+            "it": "Ante Nola · voce dell’inventario del fondo HR-DAST-23",
+            "sl": "Ante Nola · zapis v popisu fonda HR-DAST-23",
+            "en": "Ante Nola · entry in the HR-DAST-23 inventory"
+          },
+          "date": {
+            "it": "Data non indicata nell’inventario",
+            "sl": "Datum v popisu ni naveden",
+            "en": "Date not given in the inventory"
+          },
+          "detail": {
+            "it": "L’item 105 descrive un quaderno dell’alunno Ante Nola di Podgora, classe II.a a El Shatt, con componimenti e poesie. È stata consultata la descrizione archivistica; la scheda non offre la scansione dell’originale né una data biografica.",
+            "sl": "Zapis 105 opisuje zvezek učenca Anta Nole iz Podgore, razred II.a v El Shattu, s spisi in pesmimi. Pregledan je bil arhivski opis; zapis ne ponuja skena izvirnika ali biografskega datuma.",
+            "en": "Item 105 describes a notebook by pupil Ante Nola of Podgora, class II.a at El Shatt, with compositions and poems. The archival description was consulted; the entry offers neither a scan of the original nor a biographical date."
+          }
+        },
+        {
+          "title": "Sumarni inventar: Jugoslavenski zbjeg u Egiptu, 1944.–1946.",
+          "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=105",
+          "by": {
+            "it": "Državni arhiv u Splitu · Maja Kovačević Kuzmanić",
+            "sl": "Državni arhiv v Splitu · Maja Kovačević Kuzmanić",
+            "en": "State Archives in Split · Maja Kovačević Kuzmanić"
+          },
+          "date": {
+            "it": "2021; serie sul rimpatrio 1945–1946",
+            "sl": "2021; serije o repatriaciji 1945–1946",
+            "en": "2021; repatriation series 1945–1946"
+          },
+          "detail": {
+            "it": "Descrive la commissione, i trasporti I–XIX, i rapporti, i rientri fuori dai convogli e l’indice di oltre 29.000 persone. La data del fondo, la serie archivistica e le date individuali sono elementi distinti.",
+            "sl": "Opisuje komisijo, prevoze I–XIX, poročila, vrnitve zunaj rednih prevozov in indeks z več kot 29.000 osebami. Datumi fonda, arhivske serije in posameznikov so različni podatki.",
+            "en": "Describes the commission, transports I–XIX, reports, returns outside regular convoys and an index of more than 29,000 people. Fonds dates, archival series dates and individual dates are separate facts."
+          }
         }
       ],
       "people": [
@@ -346,7 +484,21 @@
           "sl": "Inventar gradiva dalmatinskih beguncev navaja zapisnike konference v taborišču IV v kraju Khatatba v Egiptu. Signatura omogoča iskanje zapisnikov in razločevanje tega taborišča od El Shatta."
         },
         "beforeWhen": "Maggio–giugno 1945"
-      }
+      },
+      "paragraphSources": [
+        [
+          "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=4"
+        ],
+        [
+          "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=4",
+          "https://hrcak.srce.hr/129065"
+        ],
+        [
+          "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=25",
+          "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=105",
+          "https://www.loc.gov/item/2017870127/"
+        ]
+      ]
     },
     {
       "id": "lettera-simica-vlahov",
@@ -359,9 +511,9 @@
       },
       "paragraphs": [
         {
-          "it": "Šimica Vlahov, profuga dell’isola di Provicchio, nella lettera al figlio scrive «Katatba». Il rapporto del 1944 sui soccorsi internazionali usa Khataba per il campo nell’Egitto settentrionale ed elenca separatamente El Shatt, presso Suez. L’inventario dell’Archivio di Stato di Spalato distingue anche le edizioni del giornale dei profughi uscite a El Khatatba, a El Shatt e a Tolumbat.",
-          "en": "In a letter to her son, Šimica Vlahov, a refugee from the island of Prvić / Provicchio, spelled the name of her camp “Katatba”. A 1944 report on international relief calls the camp in northern Egypt Khataba and lists El Shatt, near Suez, separately. The State Archives in Split / Spalato also distinguish the editions of the refugees’ newspaper published in El Khatatba, El Shatt and Tolumbat.",
-          "sl": "Šimica Vlahov, begunka z otoka Prvić, je v pismu sinu ime taborišča zapisala kot »Katatba«. Poročilo o mednarodni pomoči iz leta 1944 navaja taborišče v severnem Egiptu pod imenom Khataba, El Shatt pri Suezu pa posebej. Popis Državnega arhiva v Splitu loči tudi izdaje begunskega časopisa iz taborišč El Khatatba, El Shatt in Tolumbat."
+          "it": "Nella lettera al figlio, Šimica Vlahov scrive «Katatba». Veniva da Provicchio Sepurine, in Dalmazia. Il rapporto del 1944 sui soccorsi internazionali usa Khataba per il campo nell’Egitto settentrionale ed elenca separatamente El Shatt, presso Suez. L’inventario dell’Archivio di Stato di Spalato distingue anche le edizioni del giornale dei profughi uscite a El Khatatba, a El Shatt e a Tolumbat.",
+          "en": "In a letter to her son, Šimica Vlahov, a refugee from Prvić Šepurine / Provicchio Sepurine in Dalmatia, spelled the name of her camp “Katatba”. A 1944 report on international relief calls the camp in northern Egypt Khataba and lists El Shatt, near Suez, separately. The State Archives in Split / Spalato also distinguish the editions of the refugees’ newspaper published in El Khatatba, El Shatt and Tolumbat.",
+          "sl": "Šimica Vlahov, begunka iz Šepurin na otoku Prvić, je v pismu sinu ime taborišča zapisala kot »Katatba«. Poročilo o mednarodni pomoči iz leta 1944 navaja taborišče v severnem Egiptu pod imenom Khataba, El Shatt pri Suezu pa posebej. Popis Državnega arhiva v Splitu loči tudi izdaje begunskega časopisa iz taborišč El Khatatba, El Shatt in Tolumbat."
         },
         {
           "it": "Vuković riferisce che il Prosvjetni odjel del Comitato centrale dei profughi pubblicò la lettera nelle «Vijesti» di El Khatatba il 27 agosto 1944. Il breve frammento ripreso nell’articolo conserva l’espressione croata «svojom rukom» («di mio pugno»). La data è quella di pubblicazione nel giornale, non quella in cui la lettera fu scritta.",
@@ -519,6 +671,36 @@
             "sl": "Stran županijske turistične skupnosti otok poimenuje »Prvić (Provicchio)« in omenja naselje Šepurine. Gre za sodoben toponomastični vir, ne za biografski dokaz o Vlahov.",
             "en": "The county tourist board gives the island name as “Prvić (Provicchio)” in Italian and mentions the village of Šepurine. This is a modern place-name source, not biographical evidence about Vlahov."
           }
+        },
+        {
+          "title": "Seznam krajevnih imen (občine in kraji) v Dalmaciji 1900",
+          "url": "https://www.sistory.si/cdn/publikacije/36001-37000/36060/Dalmacija-1900.html",
+          "by": "SIstory · Inštitut za novejšo zgodovino",
+          "date": {
+            "it": "Repertorio relativo al 1900",
+            "en": "Directory for 1900",
+            "sl": "Imenik za leto 1900"
+          },
+          "detail": {
+            "it": "La voce «Provicchio Sepurine, Prvić Šepurine» registra le due forme del nome per lo stesso abitato, allora nel comune di Zlarino, distretto di Sebenico.",
+            "en": "The entry “Provicchio Sepurine, Prvić Šepurine” records both names for the same village, then in the municipality of Zlarin / Zlarino, district of Šibenik / Sebenico.",
+            "sl": "Geslo »Provicchio Sepurine, Prvić Šepurine« navaja obe imeni za isti kraj v tedanji občini Zlarin v šibeniškem okraju."
+          }
+        },
+        {
+          "title": "Prvić Šepurine, Croatia 20210625 08.jpg",
+          "url": "https://commons.wikimedia.org/wiki/File:Prvi%C4%87_%C5%A0epurine,_Croatia_20210625_08.jpg",
+          "by": "Argo Navis",
+          "date": {
+            "it": "25 giugno 2021",
+            "en": "25 June 2021",
+            "sl": "25. junij 2021"
+          },
+          "detail": {
+            "it": "Argo Navis, Wikimedia Commons, CC BY-SA 4.0. La versione ridimensionata in WebP è distribuita con la stessa licenza.",
+            "en": "Argo Navis, Wikimedia Commons, CC BY-SA 4.0. The resized WebP version is available under the same licence.",
+            "sl": "Argo Navis, Wikimedia Commons, CC BY-SA 4.0. Za pomanjšano različico v formatu WebP velja ista licenca."
+          }
         }
       ],
       "people": [
@@ -552,7 +734,8 @@
           "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_5800-2288d32740ecb3f38df168dab7a2d3b3/pdf/GOVPUB-PR32_5800-2288d32740ecb3f38df168dab7a2d3b3.pdf#page=23",
           "https://eta.gov.eg/ar/node/998",
           "https://openadmindata.org/eg/shiyakhas/-eg171102/",
-          "https://dalmatiasibenik.hr/it/esplora/isole/prvic/"
+          "https://dalmatiasibenik.hr/it/esplora/isole/prvic/",
+          "https://www.sistory.si/cdn/publikacije/36001-37000/36060/Dalmacija-1900.html"
         ],
         [
           "https://vrgorskestarine.hr/2024/03/26/u-slobodnoj-dalmaciji-objavljen-opsezan-prikaz-knjige-el-shatt-dalmatinci-u-pustinji/"
@@ -563,6 +746,322 @@
           "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=112",
           "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=54"
         ]
+      ],
+      "facsimile": {
+        "src": "assets/prvic-sepurine-1600.webp",
+        "thumb": "assets/prvic-sepurine-800.webp",
+        "thumbWidth": 800,
+        "width": 1600,
+        "height": 1200,
+        "showInline": true,
+        "title": {
+          "it": "Il paese di Šimica sul mare, nel 2021",
+          "en": "Šimica’s village on the coast in 2021",
+          "sl": "Šimičina domača vas ob morju leta 2021"
+        },
+        "alt": {
+          "it": "Le case del lungomare e il campanile di Provicchio Sepurine, con le colline dell’isola alle spalle.",
+          "en": "Waterfront houses and the bell tower at Prvić Šepurine / Provicchio Sepurine, with the island’s hills behind them.",
+          "sl": "Hiše ob obali in zvonik v Šepurinah. Za njimi se dvigajo otoški griči."
+        },
+        "caption": {
+          "it": "Provicchio Sepurine visto dal mare il 25 giugno 2021. Nel repertorio dalmata del 1900 il borgo compare anche col nome croato Prvić Šepurine. Fotografia di Argo Navis, Wikimedia Commons. Versione ridimensionata in formato WebP.",
+          "en": "Prvić Šepurine / Provicchio Sepurine seen from the sea on 25 June 2021. The Dalmatian gazetteer for 1900 lists both forms of the village name. Photograph by Argo Navis, Wikimedia Commons. Resized and converted to WebP.",
+          "sl": "Pogled z morja na Šepurine na otoku Prvić, 25. junija 2021. Imenik dalmatinskih krajev za leto 1900 ob hrvaškem imenu Prvić Šepurine navaja tudi italijansko obliko Provicchio Sepurine. Fotografija Argo Navis, Wikimedia Commons. Pomanjšana različica v formatu WebP."
+        },
+        "url": "https://commons.wikimedia.org/wiki/File:Prvi%C4%87_%C5%A0epurine,_Croatia_20210625_08.jpg",
+        "sourceLabel": {
+          "it": "Fotografia su Wikimedia Commons",
+          "en": "Photograph on Wikimedia Commons",
+          "sl": "Fotografija na Wikimedijini zbirki"
+        },
+        "forPeople": [
+          "simica-vlahov"
+        ],
+        "shareSrc": "assets/prvic-sepurine-800.webp",
+        "shareAlt": {
+          "it": "Le case del lungomare e il campanile di Provicchio Sepurine, con le colline dell’isola alle spalle.",
+          "en": "Waterfront houses and the bell tower at Prvić Šepurine / Provicchio Sepurine, with the island’s hills behind them.",
+          "sl": "Hiše ob obali in zvonik v Šepurinah. Za njimi se dvigajo otoški griči."
+        },
+        "catalogue": {
+          "id": "prvic-sepurine-2021",
+          "title": {
+            "it": "Il paese di Šimica sul mare, nel 2021",
+            "en": "Šimica’s village on the coast in 2021",
+            "sl": "Šimičina domača vas ob morju leta 2021"
+          },
+          "originalTitle": "Prvić Šepurine, Croatia 20210625 08.jpg",
+          "by": "Argo Navis",
+          "date": {
+            "it": "25 giugno 2021",
+            "en": "25 June 2021",
+            "sl": "25. junij 2021"
+          },
+          "topic": "Vita quotidiana",
+          "rights": {
+            "it": "Argo Navis, Wikimedia Commons, CC BY-SA 4.0. La versione ridimensionata in WebP è distribuita con la stessa licenza.",
+            "en": "Argo Navis, Wikimedia Commons, CC BY-SA 4.0. The resized WebP version is available under the same licence.",
+            "sl": "Argo Navis, Wikimedia Commons, CC BY-SA 4.0. Za pomanjšano različico v formatu WebP velja ista licenca."
+          },
+          "note": {
+            "it": "Provicchio Sepurine visto dal mare il 25 giugno 2021. Nel repertorio dalmata del 1900 il borgo compare anche col nome croato Prvić Šepurine. Fotografia di Argo Navis, Wikimedia Commons. Versione ridimensionata in formato WebP.",
+            "en": "Prvić Šepurine / Provicchio Sepurine seen from the sea on 25 June 2021. The Dalmatian gazetteer for 1900 lists both forms of the village name. Photograph by Argo Navis, Wikimedia Commons. Resized and converted to WebP.",
+            "sl": "Pogled z morja na Šepurine na otoku Prvić, 25. junija 2021. Imenik dalmatinskih krajev za leto 1900 ob hrvaškem imenu Prvić Šepurine navaja tudi italijansko obliko Provicchio Sepurine. Fotografija Argo Navis, Wikimedia Commons. Pomanjšana različica v formatu WebP."
+          },
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "referenceMap": {
+        "id": "campi-egitto",
+        "title": {
+          "it": "Due luoghi distinti in Egitto",
+          "en": "Two separate sites in Egypt",
+          "sl": "Dva različna kraja v Egiptu"
+        },
+        "src": "assets/delta-suez-1600.webp",
+        "small": "assets/delta-suez-800.webp",
+        "scale": "100 km",
+        "scalePercent": 20.01,
+        "alt": {
+          "it": "El Khatatba è sul lato occidentale del delta del Nilo. El Shatt si trova più a est, oltre il canale di Suez.",
+          "en": "El Khatatba lies on the western side of the Nile Delta. El Shatt is farther east, across the Suez Canal.",
+          "sl": "El Khatatba leži na zahodni strani Nilove delte. El Shatt je vzhodneje, onstran Sueškega prekopa."
+        },
+        "points": [
+          {
+            "place": "el-khatatba",
+            "name": "El Khatatba",
+            "position": [
+              42.7915,
+              42.5918
+            ],
+            "url": "https://openadmindata.org/eg/shiyakhas/-eg171102/",
+            "credit": "Open Admin Data · OCHA COD-AB / HDX",
+            "note": {
+              "it": "Il rombo indica la località odierna di Al-Khatatba (الخطاطبة). Gli archivi di Spalato vi documentano il campo IV. La posizione esatta delle tende resta incerta.",
+              "en": "The diamond marks the present-day locality of Al-Khatatba (الخطاطبة). The archives in Split / Spalato document Camp IV here. The exact position of the tents remains uncertain.",
+              "sl": "Romb označuje današnji kraj Al-Khatatba (الخطاطبة). Arhiv v Splitu tu dokumentira taborišče IV. Natančna lega šotorov ostaja neznana."
+            }
+          },
+          {
+            "place": "el-shatt",
+            "name": "El Shatt",
+            "position": [
+              76.8609,
+              52.8755
+            ],
+            "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4088E6E6287587AC3477CB624B0E5DB2/S0037677920000856a.pdf/building_yugoslavia_in_the_sand_dalmatian_refugees_in_egypt_19441946.pdf#page=1",
+            "credit": "Florian Bieber · Slavic Review",
+            "note": {
+              "it": "Il cerchio indica il cimitero a forma di stella descritto da Florian Bieber. È un punto riconoscibile nell’area dei campi a est del canale di Suez.",
+              "en": "The circle marks the star-shaped cemetery described by Florian Bieber. It is a surviving landmark in the area of the camps east of the Suez Canal.",
+              "sl": "Krog označuje zvezdasto pokopališče, ki ga opisuje Florian Bieber. Po njem lahko prepoznamo območje taborišč vzhodno od Sueškega prekopa."
+            }
+          }
+        ],
+        "labels": [
+          {
+            "position": [
+              46,
+              9
+            ],
+            "name": {
+              "it": "Mar Mediterraneo",
+              "en": "Mediterranean Sea",
+              "sl": "Sredozemsko morje"
+            }
+          },
+          {
+            "position": [
+              50,
+              30
+            ],
+            "name": {
+              "it": "Delta del Nilo",
+              "en": "Nile Delta",
+              "sl": "Nilova delta"
+            }
+          },
+          {
+            "position": [
+              88,
+              42
+            ],
+            "name": {
+              "it": "Sinai",
+              "en": "Sinai",
+              "sl": "Sinaj"
+            }
+          }
+        ],
+        "caption": {
+          "it": "Carta di orientamento degli autori su base geografica attuale. Nord in alto, proiezione UTM 36N. Il punto di Al-Khatatba è ripreso da Open Admin Data.",
+          "en": "The editors’ map uses present-day geography. North is up, UTM zone 36N. The Al-Khatatba point comes from Open Admin Data.",
+          "sl": "Uredniški zemljevid prikazuje današnjo geografijo. Sever je zgoraj, projekcija UTM 36N. Točka za Al-Khatatbo je iz zbirke Open Admin Data."
+        },
+        "credits": [
+          {
+            "url": "https://creativecommons.org/licenses/by/4.0/",
+            "label": "Open Admin Data · CC BY 4.0"
+          },
+          {
+            "url": "https://doi.org/10.25921/fd45-gt74",
+            "label": "NOAA NCEI · ETOPO 2022"
+          },
+          {
+            "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/",
+            "label": "Natural Earth"
+          }
+        ]
+      }
+    },
+    {
+      "id": "abbecedario-el-shatt",
+      "placeId": "el-shatt",
+      "years": "1945",
+      "people": [
+        "vojka-ruzic",
+        "kuzma-vitaljic"
+      ],
+      "title": {
+        "it": "La Š di šator. Un abbecedario fra le tende",
+        "en": "Š for šator. A primer among the tents",
+        "sl": "Š kot šotor. Začetnica med šotori"
+      },
+      "evidence": [
+        {
+          "originalLang": "hr",
+          "label": {
+            "it": "Pagina 18, le prime due righe sotto la parola ŠATOR",
+            "en": "Page 18, the first two lines below the word ŠATOR",
+            "sl": "Stran 18, prvi dve vrstici pod besedo ŠATOR"
+          },
+          "value": "MI SMO U EL-ŠATU / U ŠATORIMA",
+          "translation": {
+            "it": "Siamo a El Shatt / nelle tende.",
+            "en": "We are in El Shatt / in tents.",
+            "sl": "Smo v El Shattu / v šotorih."
+          }
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Sulla pagina 18 una grande Š rossa affianca due tende gialle. Un bambino che imparava a leggere poteva riconoscere subito la parola croata šator, tenda. Nel verso successivo ritrovava la stessa lettera nel nome del posto in cui viveva, scritto El-Šat.",
+          "en": "On page 18 a large red Š stands beside two yellow tents. A child learning to read could recognise the Croatian word šator, a tent. The next line brought the letter back in the name of the place where the child lived, spelt El-Šat.",
+          "sl": "Na strani 18 ob dveh rumenih šotorih stoji velika rdeča črka Š. Otrok, ki se je učil brati, je zlahka prepoznal hrvaško besedo šator, šotor. V naslednji vrstici je isto črko srečal v imenu kraja, kjer je živel, zapisanem kot El-Šat."
+        },
+        {
+          "it": "Vojka Ružić e Kuzma Vitaljić illustrarono insieme il libro. Marijana Hameršak ha osservato come in altre pagine perfino la sagoma delle cose aiutasse a riconoscere una lettera. Un metro pieghevole di legno, per esempio, prende la forma della M.",
+          "en": "Vojka Ružić and Kuzma Vitaljić illustrated the book together. As Marijana Hameršak observes, elsewhere in the book the shapes of familiar objects helped readers recognise letters. A wooden folding ruler, for instance, bends into an M.",
+          "sl": "Knjigo sta skupaj ilustrirala Vojka Ružić in Kuzma Vitaljić. Marijana Hameršak opozarja, da so otroci drugod v knjigi črke prepoznavali tudi v obrisih znanih predmetov. Lesen zložljivi meter je denimo sestavljen v črko M."
+        },
+        {
+          "it": "Il comitato dei profughi decise di preparare l’abbecedario nel 1944. La Početnica uscì al Cairo nel 1945, quando erano già cominciati i rimpatri. Le stime raccolte da Hameršak oscillano fra 2.000 e 2.400 copie. Quante arrivarono sui banchi? La curatrice Ivana Dražić ritiene che il tempo per usarle a scuola fosse ormai breve.",
+          "en": "The refugees’ committee decided to prepare a primer in 1944. The Početnica appeared in Cairo in 1945, when repatriation was already under way. Hameršak found estimates of 2,000 to 2,400 copies. How many reached the classroom? Curator Ivana Dražić suggests that little time remained to use the book in school.",
+          "sl": "Odbor beguncev je leta 1944 sklenil pripraviti začetnico. Početnica je izšla v Kairu leta 1945, ko se je vračanje domov že začelo. Ocene naklade, ki jih navaja Hameršak, se gibljejo med 2.000 in 2.400 izvodi. Koliko jih je prišlo v učilnice? Kustosinja Ivana Dražić meni, da je bilo za uporabo knjige v šoli le še malo časa."
+        },
+        {
+          "it": "A Zara si conserva un esemplare con alcune pagine mancanti. Qualcuno vi ha esercitato la mano tracciando lettere e parole. Dražić ha descritto quelle prove di scrittura. Restano ignoti il nome di chi scriveva, il luogo e la data.",
+          "en": "The copy in Zadar / Zara has lost several pages. Someone practised writing letters and words in it. Dražić describes these marks, but who wrote them, where and when remains unknown.",
+          "sl": "V izvodu, ki ga hranijo v Zadru, manjka nekaj strani. Nekdo je v njem vadil pisanje črk in besed. Dražić je te vaje opisala. Kdo je pisal, kje in kdaj, ostaja neznano."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Početnica iz El Shatta iz 1945.",
+          "url": "https://www.nmz.hr/hr/dogadanja/po%C4%8Detnica-iz-el-shatta-iz-1945%2C2858.html",
+          "by": "Ivana Dražić · Narodni muzej Zadar",
+          "date": {
+            "it": "14 maggio 2024",
+            "en": "14 May 2024",
+            "sl": "14. maj 2024"
+          },
+          "detail": {
+            "it": "La curatrice descrive lo stato della copia MGZ SP-1905 e le prove di scrittura di una mano sconosciuta. La scheda riproduce la copertina e la pagina 18.",
+            "en": "The curator describes the condition of copy MGZ SP-1905 and the handwriting practice of an unknown reader. The record reproduces the cover and page 18.",
+            "sl": "Kustosinja opiše stanje izvoda MGZ SP-1905 in vaje v pisanju neznane roke. Ob opisu sta objavljeni naslovnica in stran 18."
+          }
+        },
+        {
+          "title": "Gibli, gibli, drugovi, viču djeca. Gdje je naš rajon G? Abeceda Početnice iz El Shatta",
+          "url": "https://zmajevedecjeigre.org.rs/wp-content/uploads/2020/02/Detinjstvo-1-2019.pdf#page=17",
+          "by": "Marijana A. Hameršak · Detinjstvo",
+          "date": "2019 · 1 · 14–26",
+          "detail": {
+            "it": "Le pp. 17–18 ricostruiscono la stampa al Cairo, le stime della tiratura e il lavoro dei due illustratori. A p. 20 Hameršak legge le forme delle lettere negli oggetti disegnati.",
+            "en": "Pages 17–18 trace the Cairo printing, estimates of the print run and the work of the two illustrators. On p. 20 Hameršak shows how letters take shape in the objects drawn.",
+            "sl": "Na str. 17–18 avtorica obravnava tisk v Kairu, ocene naklade in delo obeh ilustratorjev. Na str. 20 pokaže, kako se v narisanih predmetih izrisujejo črke."
+          }
+        },
+        {
+          "title": "Početnica · MGZ SP-1905 · 18",
+          "url": "https://www.nmz.hr/files/images/razno/MDM2024/MGZ-SP-1905.B..jpg",
+          "by": "Narodni muzej Zadar",
+          "date": "1945",
+          "detail": {
+            "it": "Fotografia della pagina dedicata alla Š. La barra nell’estratto indica il cambio di riga. Traduzione della redazione.",
+            "en": "Photograph of the page for the letter Š. The slash in the excerpt marks a line break. Translation by the editors.",
+            "sl": "Fotografija strani za črko Š. Poševnica v odlomku označuje prehod v novo vrstico. Prevod uredništva."
+          }
+        },
+        {
+          "title": "Početnica · MGZ SP-1905",
+          "url": "https://www.nmz.hr/files/images/razno/MDM2024/MGZ-SP-1905.a.jpg",
+          "by": "Narodni muzej Zadar",
+          "date": "1945",
+          "detail": {
+            "it": "Fotografia della copertina dell’esemplare conservato a Zara.",
+            "en": "Cover of the copy held in Zadar / Zara.",
+            "sl": "Fotografija naslovnice izvoda, ki ga hranijo v Zadru."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.nmz.hr/files/images/razno/MDM2024/MGZ-SP-1905.B..jpg"
+        ],
+        [
+          "https://zmajevedecjeigre.org.rs/wp-content/uploads/2020/02/Detinjstvo-1-2019.pdf#page=17"
+        ],
+        [
+          "https://zmajevedecjeigre.org.rs/wp-content/uploads/2020/02/Detinjstvo-1-2019.pdf#page=17",
+          "https://www.nmz.hr/hr/dogadanja/po%C4%8Detnica-iz-el-shatta-iz-1945%2C2858.html"
+        ],
+        [
+          "https://www.nmz.hr/hr/dogadanja/po%C4%8Detnica-iz-el-shatta-iz-1945%2C2858.html"
+        ]
+      ],
+      "originals": [
+        {
+          "url": "https://www.nmz.hr/files/images/razno/MDM2024/MGZ-SP-1905.B..jpg",
+          "label": {
+            "it": "Pagina 18 · La lettera Š",
+            "en": "Page 18 · The letter Š",
+            "sl": "Stran 18 · Črka Š"
+          },
+          "note": {
+            "it": "Fotografia della pagina conservata al Museo nazionale di Zara.",
+            "en": "Photograph of the page held by the National Museum in Zadar / Zara.",
+            "sl": "Fotografija strani iz izvoda v Narodnem muzeju v Zadru."
+          }
+        },
+        {
+          "url": "https://www.nmz.hr/files/images/razno/MDM2024/MGZ-SP-1905.a.jpg",
+          "label": {
+            "it": "La copertina del 1945",
+            "en": "The 1945 cover",
+            "sl": "Naslovnica iz leta 1945"
+          },
+          "note": {
+            "it": "Sopra il titolo a lettere colorate compaiono le tende e una bandiera.",
+            "en": "Tents and a flag appear above the multicoloured title.",
+            "sl": "Nad naslovom iz raznobarvnih črk so šotori in zastava."
+          }
+        }
       ]
     },
     {
@@ -707,9 +1206,9 @@
           "en": "In 1943 Ružić first worked in the technical office of the Makarska committee and then on Hvar in the youth organization for Dalmatia. The catalogue places her on Vis and Hvar before her arrival in Italy in January 1944, where she helped receive and organize refugees. In February she went to Egypt with the first group to receive Dalmatian refugees."
         },
         {
-          "it": "A El Shatt lavorò nell’ufficio tecnico del Comitato centrale e illustrò con Kuzma Vitaljić la «Početnica», un testo per la scuola, e alcuni periodici del campo. Il catalogo registra anche il disegno «Djevojčice (El Shatt, 1944)»: inchiostro, penna e matita, 228 × 214 mm, firmato «Ružić Vojka». È il titolo originale dell’opera, non il nome di un luogo diverso da El Shatt.",
-          "sl": "V El Shattu je delala v tehničnem oddelku Centralnega odbora in s Kuzmo Vitaljićem ilustrirala »Početnico«, šolsko čitanko, ter več taboriščnih časopisov. Katalog navaja tudi risbo »Djevojčice (El Shatt, 1944)«: tuš, pero in svinčnik, 228 × 214 mm, podpisano »Ružić Vojka«. To je izvirni naslov dela, ne ime drugega kraja.",
-          "en": "At El Shatt she worked in the Central Committee’s technical office and illustrated the school primer “Početnica” with Kuzma Vitaljić, along with several camp periodicals. The catalogue also lists the drawing “Djevojčice (El Shatt, 1944)”: ink, pen and pencil, 228 × 214 mm, signed “Ružić Vojka.” That is the work’s original title, not a separate place name."
+          "it": "Nell’ufficio tecnico del Comitato centrale a El Shatt, Ružić lavorò anche per i periodici del campo. Il catalogo registra un suo disegno del 1944, Djevojčice (Bambine), a inchiostro, penna e matita, firmato «Ružić Vojka». Con Kuzma Vitaljić illustrò la Početnica, l’abbecedario stampato al Cairo nel 1945.",
+          "en": "At the Central Committee’s technical office in El Shatt, Ružić also worked on camp periodicals. The catalogue records a 1944 drawing, Djevojčice (Girls), in ink, pen and pencil, signed “Ružić Vojka”. With Kuzma Vitaljić she illustrated the Početnica, a primer printed in Cairo in 1945.",
+          "sl": "V tehničnem uradu osrednjega odbora v El Shattu je Ružić sodelovala tudi pri taboriškem časopisju. Katalog navaja njeno risbo iz leta 1944 Djevojčice (Deklice), izdelano s tušem, peresom in svinčnikom ter podpisano »Ružić Vojka«. S Kuzmo Vitaljićem je ilustrirala začetnico Početnica, ki so jo leta 1945 natisnili v Kairu."
         }
       ],
       "record": {
@@ -763,6 +1262,28 @@
             "sl": "Članek temelji na raziskavi Ivana Ramljaka in gradivu Muzeja mesta Splita ter Kongresne knjižnice. Potrjuje letnici življenja Ružić 1919–1992 in njeno grafično delo s Kuzmo Vitaljićem. Slike iz članka v tej kartici niso reproducirane.",
             "en": "An article based on Ivan Ramljak’s research and materials from the Split City Museum and Library of Congress. It confirms Ružić’s dates of life, 1919–1992, and her graphic work with Kuzma Vitaljić. Images from the article are not reproduced here."
           }
+        },
+        {
+          "title": "Gibli, gibli, drugovi, viču djeca. Gdje je naš rajon G? Abeceda Početnice iz El Shatta",
+          "url": "https://zmajevedecjeigre.org.rs/wp-content/uploads/2020/02/Detinjstvo-1-2019.pdf#page=17",
+          "by": "Marijana A. Hameršak · Detinjstvo",
+          "date": "2019 · 1 · 14–26",
+          "detail": {
+            "it": "Le pp. 17–18 ricostruiscono la stampa al Cairo, le stime della tiratura e il lavoro dei due illustratori. A p. 20 Hameršak legge le forme delle lettere negli oggetti disegnati.",
+            "en": "Pages 17–18 trace the Cairo printing, estimates of the print run and the work of the two illustrators. On p. 20 Hameršak shows how letters take shape in the objects drawn.",
+            "sl": "Na str. 17–18 avtorica obravnava tisk v Kairu, ocene naklade in delo obeh ilustratorjev. Na str. 20 pokaže, kako se v narisanih predmetih izrisujejo črke."
+          }
+        },
+        {
+          "title": "Početnica · MGZ SP-1905 · 18",
+          "url": "https://www.nmz.hr/files/images/razno/MDM2024/MGZ-SP-1905.B..jpg",
+          "by": "Narodni muzej Zadar",
+          "date": "1945",
+          "detail": {
+            "it": "Fotografia della pagina dedicata alla Š. La barra nell’estratto indica il cambio di riga. Traduzione della redazione.",
+            "en": "Photograph of the page for the letter Š. The slash in the excerpt marks a line break. Translation by the editors.",
+            "sl": "Fotografija strani za črko Š. Poševnica v odlomku označuje prehod v novo vrstico. Prevod uredništva."
+          }
         }
       ],
       "useStudyImage": false,
@@ -776,7 +1297,8 @@
           "https://dizajn.hr/blog/dizajn-u-ekstremnim-uvjetima-o-grafickom-oblikovanju-u-zbjegu-el-shatt/"
         ],
         [
-          "https://www.hismus.hr/media/documents/izdavastvo/ID-5-1978_%C5%BDena_u_likovnoj_umjetnosti_narodne_revolucij.pdf#page=26"
+          "https://www.hismus.hr/media/documents/izdavastvo/ID-5-1978_%C5%BDena_u_likovnoj_umjetnosti_narodne_revolucij.pdf#page=26",
+          "https://zmajevedecjeigre.org.rs/wp-content/uploads/2020/02/Detinjstvo-1-2019.pdf#page=17"
         ]
       ]
     },
@@ -814,7 +1336,7 @@
           "en": "Preparing lessons in camp"
         },
         {
-          "it": "La tenda e la cantina",
+          "it": "Le tende sulla tela e nell’abbecedario",
           "sl": "Šotori in kantina",
           "en": "Tents and a canteen"
         }
@@ -831,9 +1353,9 @@
           "en": "The catalogue says he was sent to Egypt through Italy late in 1943 to prepare schooling for the children of the Dalmatian refugee group. This personal record helps explain the fonds’ school series: class and teacher records document how lessons were organized, not the departure of every family."
         },
         {
-          "it": "A El Shatt Vitaljić lavorò alle «Pionirske početnice» e contribuì a organizzare mostre al Cairo e ad Alessandria. Il catalogo registra due suoi dipinti del 1944, «Šatori» e «Kantina», entrambi a olio su tela. I titoli originali nominano oggetti del campo: tende e spaccio; non sono nomi di località lungo la rotta.",
-          "sl": "V El Shattu je Vitaljić sodeloval pri »Pionirske početnice« ter pri organizaciji razstav v Kairu in Aleksandriji. Katalog navaja njegovi oljni sliki na platnu iz leta 1944, »Šatori« in »Kantina«. Izvirna naslova poimenujeta predmeta iz taborišča: šotore in kantino; ne gre za kraje na poti.",
-          "en": "At El Shatt, Vitaljić worked on “Pionirske početnice” and helped organize exhibitions in Cairo and Alexandria. The catalogue lists two of his 1944 oil paintings on canvas, “Šatori” and “Kantina.” Their original titles name camp objects—tents and a canteen—not places along the route."
+          "it": "Vitaljić contribuì a organizzare mostre al Cairo e ad Alessandria. Fra i suoi oli su tela del 1944 il catalogo registra Šatori (Tende) e Kantina (Spaccio). Le tende ricompaiono sulla pagina della lettera Š nella Početnica, l’abbecedario che illustrò insieme a Vojka Ružić.",
+          "en": "Vitaljić helped organise exhibitions in Cairo and Alexandria. The catalogue lists two of his 1944 oils on canvas, Šatori (Tents) and Kantina (Canteen). Tents appear again on the page for the letter Š in the Početnica, the primer he illustrated with Vojka Ružić.",
+          "sl": "Vitaljić je pomagal organizirati razstave v Kairu in Aleksandriji. Katalog med njegovimi olji na platnu iz leta 1944 navaja Šatori (Šotori) in Kantina. Šotori se znova pojavijo na strani za črko Š v začetnici Početnica, ki jo je ilustriral skupaj z Vojko Ružić."
         }
       ],
       "record": {
@@ -887,6 +1409,28 @@
             "sl": "Opisuje sedem taborišč, okraje, šotore, odbore in službe. Za izvirne dokumente veljajo arhivski pogoji dostopa in reprodukcije; tukaj je inventar uporabljen kot vodnik po gradivu.",
             "en": "Describes the seven camps, districts, tents, committees and departments. Original records remain subject to the archive’s access and reproduction rules; the inventory is used here as a guide to the fonds."
           }
+        },
+        {
+          "title": "Gibli, gibli, drugovi, viču djeca. Gdje je naš rajon G? Abeceda Početnice iz El Shatta",
+          "url": "https://zmajevedecjeigre.org.rs/wp-content/uploads/2020/02/Detinjstvo-1-2019.pdf#page=17",
+          "by": "Marijana A. Hameršak · Detinjstvo",
+          "date": "2019 · 1 · 14–26",
+          "detail": {
+            "it": "Le pp. 17–18 ricostruiscono la stampa al Cairo, le stime della tiratura e il lavoro dei due illustratori. A p. 20 Hameršak legge le forme delle lettere negli oggetti disegnati.",
+            "en": "Pages 17–18 trace the Cairo printing, estimates of the print run and the work of the two illustrators. On p. 20 Hameršak shows how letters take shape in the objects drawn.",
+            "sl": "Na str. 17–18 avtorica obravnava tisk v Kairu, ocene naklade in delo obeh ilustratorjev. Na str. 20 pokaže, kako se v narisanih predmetih izrisujejo črke."
+          }
+        },
+        {
+          "title": "Početnica · MGZ SP-1905 · 18",
+          "url": "https://www.nmz.hr/files/images/razno/MDM2024/MGZ-SP-1905.B..jpg",
+          "by": "Narodni muzej Zadar",
+          "date": "1945",
+          "detail": {
+            "it": "Fotografia della pagina dedicata alla Š. La barra nell’estratto indica il cambio di riga. Traduzione della redazione.",
+            "en": "Photograph of the page for the letter Š. The slash in the excerpt marks a line break. Translation by the editors.",
+            "sl": "Fotografija strani za črko Š. Poševnica v odlomku označuje prehod v novo vrstico. Prevod uredništva."
+          }
         }
       ],
       "useStudyImage": false,
@@ -899,7 +1443,9 @@
           "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=4"
         ],
         [
-          "https://www.hismus.hr/media/documents/izdavastvo/ID-5-1978_%C5%BDena_u_likovnoj_umjetnosti_narodne_revolucij.pdf#page=32"
+          "https://www.hismus.hr/media/documents/izdavastvo/ID-5-1978_%C5%BDena_u_likovnoj_umjetnosti_narodne_revolucij.pdf#page=32",
+          "https://zmajevedecjeigre.org.rs/wp-content/uploads/2020/02/Detinjstvo-1-2019.pdf#page=17",
+          "https://www.nmz.hr/files/images/razno/MDM2024/MGZ-SP-1905.B..jpg"
         ]
       ]
     },
@@ -1034,8 +1580,8 @@
       "era": "esodo",
       "when": "1944",
       "place": {
-        "it": "Šepurine, sull’isola di Provicchio, ed El Khatatba in Egitto",
-        "en": "Šepurine on Prvić / Provicchio and El Khatatba in Egypt",
+        "it": "Provicchio Sepurine, in Dalmazia, ed El Khatatba, in Egitto",
+        "en": "Prvić Šepurine / Provicchio Sepurine in Dalmatia and El Khatatba in Egypt",
         "sl": "Šepurine na otoku Prvić in El Khatatba v Egiptu"
       },
       "title": {
@@ -1067,8 +1613,8 @@
       ],
       "paragraphs": [
         {
-          "it": "Šimica veniva da Šepurine, sull’isola di Provicchio, davanti a Sebenico. Durante la guerra si trovò fra i profughi dalmati accolti in Egitto. Nel raccontare la sua storia, il giornalista croato Vinko Vuković riporta una frase in cui è lei stessa a dare il nome del campo. Lo scrive «Katatba».",
-          "en": "Šimica came from Šepurine on the island of Prvić / Provicchio, off Šibenik / Sebenico. During the war she was among the Dalmatian refugees who found shelter in Egypt. In his account Croatian journalist Vinko Vuković quotes a line in which she names the camp herself. She spells it “Katatba”.",
+          "it": "Šimica veniva da Provicchio Sepurine, un borgo dell’isola di Provicchio di fronte a Sebenico. Durante la guerra si trovò fra i profughi dalmati accolti in Egitto. Nel raccontare la sua storia, il giornalista croato Vinko Vuković riporta una frase in cui è lei stessa a dare il nome del campo. Lo scrive «Katatba».",
+          "en": "Šimica came from Prvić Šepurine / Provicchio Sepurine on the island of Prvić / Provicchio, off Šibenik / Sebenico. During the war she was among the Dalmatian refugees who found shelter in Egypt. In his account Croatian journalist Vinko Vuković quotes a line in which she names the camp herself. She spells it “Katatba”.",
           "sl": "Šimica je bila doma v Šepurinah na otoku Prvić pred Šibenikom. Med vojno je bila med dalmatinskimi begunci, ki so našli zatočišče v Egiptu. Hrvaški novinar Vinko Vuković navaja stavek, v katerem je taborišče poimenovala sama. Zapisala je »Katatba«."
         },
         {
@@ -1169,13 +1715,29 @@
             "sl": "Stran županijske turistične skupnosti potrjuje italijansko ime »Provicchio« za otok Prvić in Šepurine omenja kot eno od otoških naselij. Gre za toponomastični vir, ne za biografsko pričevanje o Vlahov.",
             "en": "The county tourist board confirms the Italian name “Provicchio” for the island of Prvić and mentions Šepurine as one of its villages. This is place-name evidence, not biographical evidence about Vlahov."
           }
+        },
+        {
+          "title": "Seznam krajevnih imen (občine in kraji) v Dalmaciji 1900",
+          "url": "https://www.sistory.si/cdn/publikacije/36001-37000/36060/Dalmacija-1900.html",
+          "by": "SIstory · Inštitut za novejšo zgodovino",
+          "date": {
+            "it": "Repertorio relativo al 1900",
+            "en": "Directory for 1900",
+            "sl": "Imenik za leto 1900"
+          },
+          "detail": {
+            "it": "La voce «Provicchio Sepurine, Prvić Šepurine» registra le due forme del nome per lo stesso abitato, allora nel comune di Zlarino, distretto di Sebenico.",
+            "en": "The entry “Provicchio Sepurine, Prvić Šepurine” records both names for the same village, then in the municipality of Zlarin / Zlarino, district of Šibenik / Sebenico.",
+            "sl": "Geslo »Provicchio Sepurine, Prvić Šepurine« navaja obe imeni za isti kraj v tedanji občini Zlarin v šibeniškem okraju."
+          }
         }
       ],
       "paragraphSources": [
         [
           "https://vrgorskestarine.hr/2024/03/26/u-slobodnoj-dalmaciji-objavljen-opsezan-prikaz-knjige-el-shatt-dalmatinci-u-pustinji/",
           "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=112",
-          "https://dalmatiasibenik.hr/it/esplora/isole/prvic/"
+          "https://dalmatiasibenik.hr/it/esplora/isole/prvic/",
+          "https://www.sistory.si/cdn/publikacije/36001-37000/36060/Dalmacija-1900.html"
         ],
         [
           "https://vrgorskestarine.hr/2024/03/26/u-slobodnoj-dalmaciji-objavljen-opsezan-prikaz-knjige-el-shatt-dalmatinci-u-pustinji/"

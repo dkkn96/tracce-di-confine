@@ -319,7 +319,7 @@ def journey_map(journey):
             f'{"".join(marks)}<span class="journey-scale"><span>250 km · 37° N</span></span></div><figcaption><span>Base cartografica</span> · {credit}</figcaption></figure><ol class="journey-stops">{"".join(rows)}</ol></div></section>')
 
 def regional_journey_map(journey):
-    """Render city-centre points over a locally registered EPSG:3857 physical map."""
+    """Place the documented stops on a registered EPSG:3857 map."""
     from math import log, pi, radians, tan
 
     spec = journey["map"]
@@ -372,8 +372,11 @@ def regional_journey_map(journey):
             f'<b>{escape(line(point["name"]))}</b><i></i></span>'
         )
 
-    natural_earth = a(spec["naturalEarthUrl"], line(spec["naturalEarthLabel"]), ' translate="no"')
-    geonames = a(spec["geonamesUrl"], line(spec["geonamesLabel"]), ' translate="no"')
+    references.append(map_labels(spec))
+    credits = map_credits(spec)
+    related = ""
+    if detail := spec.get("relatedMap"):
+        related = a(detail["href"], line(detail["label"]), ' class="map-detail-link"')
     projection = escape(line(spec["projectionLabel"]))
     src = escape(spec["src"], quote=True)
     srcset = escape(spec["srcset"], quote=True)
@@ -385,9 +388,44 @@ def regional_journey_map(journey):
         f'<section id="itinerario"><h2>{escape(line(journey["title"]))}</h2><p>{escape(line(journey["note"]))}</p>'
         f'<div class="journey-layout"><figure><div class="journey-map journey-map--regional" '
         f'style="--journey-map-ratio:{width}/{height}">{map_image}{"".join(references)}{"".join(marks)}</div>'
-        f'<figcaption>{escape(line(spec["creditPrefix"]))} {natural_earth} · {geonames} · {projection}</figcaption>'
+        f'<figcaption>{escape(line(spec["creditPrefix"]))} {credits} · <span>{projection}</span>{related}</figcaption>'
         f'</figure><ol class="journey-stops">{"".join(rows)}</ol></div></section>'
     )
+
+def map_credits(spec):
+    return " · ".join(a(item["url"], item["label"], ' translate="no"') for item in spec["credits"])
+
+
+def map_labels(spec):
+    labels = []
+    for label in spec.get("labels", []):
+        x, y = label["position"]
+        labels.append(f'<span class="map-region" style="left:{x}%;top:{y}%">{escape(line(label["name"]))}</span>')
+    return "".join(labels)
+
+
+def reference_map(spec):
+    marks, notes = [], []
+    for point in spec["points"]:
+        x, y = point["position"]
+        if not (0 <= x <= 100 and 0 <= y <= 100):
+            raise ValueError(f"Point outside map: {point['place']}")
+        label = escape(line(point["name"]))
+        target = "riferimento-" + point["place"]
+        marks.append(f'<a class="reference-point" href="#{target}" style="left:{x}%;top:{y}%"><b>{label}</b></a>')
+        source = a(point["url"], line(point["credit"]))
+        notes.append(f'<li id="{target}" tabindex="-1"><h4>{a("../../luoghi/" + point["place"] + "/index.html", line(point["name"]))}</h4>'
+                     f'<p>{escape(line(point["note"]))}</p>{source}</li>')
+    marks.append(map_labels(spec))
+    credits = map_credits(spec)
+    return (f'<section class="reference-map" id="{spec["id"]}"><h3>{escape(line(spec["title"]))}</h3>'
+            f'<div class="journey-layout"><figure><div class="journey-map">'
+            f'<img src="../../{spec["small"]}" srcset="../../{spec["small"]} 800w, ../../{spec["src"]} 1600w" '
+            f'sizes="(max-width: 850px) 95vw, 45vw" width="1600" height="1232" alt="{escape(line(spec["alt"]), quote=True)}" loading="lazy">'
+            f'{"".join(marks)}<span class="journey-scale" style="width:{spec["scalePercent"]}%"><span>{escape(spec["scale"])}</span></span>'
+            f'</div><figcaption>{escape(line(spec["caption"]))} {credits}</figcaption></figure>'
+            f'<ul class="reference-notes">{"".join(notes)}</ul></div></section>')
+
 
 def document_pages(chapter):
     if "facsimile" not in chapter:
@@ -639,6 +677,8 @@ def chapters_page(data, names):
                 pairs.append(f'<div><dt>{escape(line(entry["label"]))}</dt><dd{attrs}>{escape(line(entry["value"]))}</dd>{reading}</div>')
             note = f'<p class="comparison-note">{escape(line(c["evidenceNote"]))}</p>' if c.get("evidenceNote") else ""
             paragraphs = note + '<dl class="source-comparison">' + "".join(pairs) + '</dl>' + paragraphs
+        if c.get("referenceMap"):
+            paragraphs += reference_map(c["referenceMap"])
         pages = document_pages(c)
         if c.get("captionIndex"):
             paragraphs += caption_index(c, pages)
@@ -751,9 +791,7 @@ def gazetteer(data, people, chapter_titles):
         label = "Arbe e Campora" if place == "arbe" else PLACE_LABELS.get(place, forms[0]["name"])
         itinerary = p.get("mapEntry",{}).get("mapHref")
         if itinerary:
-            map_action = a("../../"+itinerary, "Trova il luogo sulla carta dell’itinerario")
-        elif p.get("mapEntry",{}).get("outsideRegionalMap"):
-            map_action = ""
+            map_action = a("../../"+itinerary, "Trova il luogo sulla carta")
         else:
             map_action = a("../../index.html#carta/luoghi/"+place, "Trova il luogo sulla veduta satellitare")
         cards.append(f'<article class="name-entry" id="{place}" data-name-entry data-search="{escape(display,quote=True)}"><h2>{escape(label)}</h2>{"".join(tables)}<p data-original-names>{escape(line(p["note"]))}</p><div data-original-names>{refs(p["sources"])}</div><nav class="study-people" aria-label="Esplora il luogo">{map_action}{a("../../luoghi/"+place+"/index.html","Storia del luogo")}</nav></article>')
@@ -931,8 +969,6 @@ def build():
                     links=[["vite/"+person,names[person]] for person in card["people"]])
                 if "mapHref" in card:
                     new_places[place["id"]]["mapHref"] = card["mapHref"]
-                if card.get("outsideRegionalMap"):
-                    new_places[place["id"]]["outsideRegionalMap"] = True
         images = [(d.get("image") or {}, "", d["title"], "")]
         for chapter in d.get("chapters", []):
             for doc_id, plate in document_pages(chapter):

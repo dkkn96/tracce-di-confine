@@ -390,7 +390,7 @@ function satelliteReader(focus) {
     '" alt="' + satelliteMap.alt + '"><div class="satellite-labels">' + satelliteLabels(focus) +
     '</div></div><figcaption class="satellite-credit">' + satelliteCredit() +
     '</figcaption></figure><aside class="satellite-index">' +
-    (place ? '<p class="map-byline">Luogo selezionato</p><h3>' + escapeText(place.name) +
+    (place ? '<p class="map-byline">' + escapeText(t("Luogo selezionato")) + '</p><h3>' + escapeText(place.name) +
     '</h3><p>' + escapeText(place.intro) + '</p><a class="text-action" href="#luoghi/' + focus + '">Leggi la scheda ' + icon("right") + '</a>' : '') +
     '<h3><label for="satellite-place-find">' + escapeText(t("Cerca un luogo sulla carta")) + '</label></h3>' +
     '<div class="satellite-place-search"><input id="satellite-place-find" type="search" enterkeyhint="search" autocomplete="off" placeholder="' +
