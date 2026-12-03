@@ -26,7 +26,7 @@
     const alternatives = Object.keys(data.rules).sort((a,b)=>b.length-a.length)
       .map(word=>word.split(" / ").map(literal).join("\\s*/\\s*")).join("|");
     const namePattern = alternatives && new RegExp(
-      "«[^«»\\n]*»|“[^“”\\n]*”|(?<![\\p{L}\\p{N}_])(?:" + alternatives + ")(?![\\p{L}\\p{N}_])", "gu");
+      "»[^«»\\n]*«|«[^«»\\n]*»|“[^“”\\n]*”|(?<![\\p{L}\\p{N}_])(?:" + alternatives + ")(?![\\p{L}\\p{N}_])", "gu");
     return function format(value) {
       if (!namePattern || typeof value !== "string") return value;
       const label = value.trim();

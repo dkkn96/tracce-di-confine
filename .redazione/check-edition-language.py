@@ -102,7 +102,7 @@ def evidence(value: str) -> dict[str, int]:
 
 
 def without_quoted_spans(value: str) -> str:
-    for pattern in (r"«[^»\n]*»", r"“[^”\n]*”", r"„[^“\n]*“", r"‘[^’\n]*’", r'"[^"\n]*"', r"'[^'\n]*'"):
+    for pattern in (r"»[^«»\n]*«", r"«[^«»\n]*»", r"“[^”\n]*”", r"„[^“\n]*“", r"‘[^’\n]*’", r'"[^"\n]*"', r"'[^'\n]*'"):
         value = re.sub(pattern, " ", value)
     return norm(value)
 
@@ -695,7 +695,9 @@ def slovene_city_alias_leak(candidate: Candidate, route: str, protected: set[str
         city_titles = tuple(item for item in protected if len(words(item)) >= 2 and SLOVENE_PLACE_LEAK.search(item))
     for item in city_titles:
         remainder = re.sub(re.escape(item), " ", remainder)
-    return bool(SLOVENE_PLACE_LEAK.search(remainder))
+    # A historical inscription may retain the name Pola in its original words.
+    outside_quotes = without_quoted_spans(remainder)
+    return bool(SLOVENE_PLACE_LEAK.search(outside_quotes or remainder))
 
 
 def comparison_blocks(root: Element) -> dict[tuple[str, ...], list[str]]:
@@ -818,6 +820,7 @@ def run_self_test() -> int:
     assert looks_like_italian_sentence("Nel 1991, la Slovenia e la Croazia proclamarono l’indipendenza e il territorio della Venezia Giulia si trovava nei tre Stati.")
     assert foreign_ui_language("Cerca un nome in qualsiasi lingua", "en")[0] == "it"
     assert foreign_ui_language("«Cerca un nome in qualsiasi lingua»", "en")[0] == "it", "quoted Italian UI copy must still be checked"
+    assert without_quoted_spans("Napis »Pola addio!« na zidu v Pola") == "Napis na zidu v Pola"
     organization = "Istituto regionale per la storia della Resistenza e dell’età contemporanea nel Friuli Venezia Giulia"
     english_with_original_title = organization + ". The record distinguishes places, waves and reasons for departure."
     italian_with_original_title = organization + ". La scheda del catalogo distingue i luoghi, le ondate e le ragioni delle partenze."

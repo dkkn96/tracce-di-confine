@@ -8,6 +8,19 @@
   openLinkedDetails();
   window.addEventListener("hashchange",openLinkedDetails);
 
+  const transitionStyle = document.querySelector("[data-film-transitions]");
+  if (transitionStyle) {
+    const videoDirectory = "/video/";
+    const basePath = location.pathname.slice(0, location.pathname.lastIndexOf(videoDirectory) + videoDirectory.length);
+    document.addEventListener("click", event => {
+      const link = event.target.closest("a[href]");
+      if (!link || link.target === "_blank" || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const target = new URL(link.href, location.href);
+      transitionStyle.disabled = !(target.origin === location.origin && target.pathname.startsWith(basePath));
+    });
+    window.addEventListener("pageshow", () => { transitionStyle.disabled = false; });
+  }
+
   const catalog = document.querySelector(".video-hero");
   if (catalog) {
     // The feature and its catalogue card can show the same film on one page.

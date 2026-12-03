@@ -175,7 +175,7 @@ for (const page of readingPages) {
 console.log("Prepared " + Object.keys(parallelReadings).length + " parallel readings and their index.");
 
 const placePages = await staticPlacePages({
-  template:html, rootAddress, site, output, places, people, sources, satelliteMap,
+  template:html, rootAddress, site, output, places, people, sources, plates, satelliteMap,
   storyGulfMap, storyRegionalMap, placeStudyGuides, researchPlaceNames, escapeHtml,
 });
 for (const page of placePages) {

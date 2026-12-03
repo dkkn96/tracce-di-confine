@@ -11451,7 +11451,7 @@ const researchDocuments = [
     "url": "https://www.sistory.si/media/legacy/publikacije/36001-37000/36057/Goriska-1910.html",
     "by": "Goriška statistika · Sistory",
     "date": "Repertorio storico, 1910",
-    "origin": "L’elenco storico registra il toponimo Breginj e la forma italiana Bergogna.",
+    "origin": "L’elenco storico registra le forme «Breginj» e «Bergogna».",
     "link": "Apri la fonte"
   },
   "ricerca-7ecd9bd25cd91f": {
@@ -11849,7 +11849,7 @@ const researchDocuments = [
     "otherPlaceIds": [],
     "eraId": "frontiera",
     "years": "1976",
-    "place": "Bergogna",
+    "place": "Bergogna, Slovenia",
     "headline": "Valentin Zdravko Mazora, la ricostruzione e la casa nuova",
     "teaser": "Nel 1976 aveva trentasei anni e presiedeva la comunità locale. Quarant’anni dopo raccontò la scelta urgente di spostarsi nella nuova casa e ricordò i mesi in cui Bergogna fu ricostruita.",
     "sections": [
@@ -11894,7 +11894,7 @@ const researchDocuments = [
     "otherPlaceIds": [],
     "eraId": "frontiera",
     "years": "1976",
-    "place": "Bergogna",
+    "place": "Bergogna, Slovenia",
     "headline": "Zdravko Mazora, un bambino e una raccolta di famiglia",
     "teaser": "Nel 1976 era un bambino di dieci anni. Da adulto contribuì alla raccolta di oggetti delle vecchie case di Bergogna e divenne curatore della collezione locale.",
     "sections": [
@@ -17130,7 +17130,7 @@ const researchDocuments = [
     "region": "Valle dell’Isonzo",
     "years": "1976–1977 · Terremoto e ricostruzione",
     "intro": "Zdravko Mazora aveva dieci anni durante il terremoto. Suo padre Valentin ricordò la fretta di lasciare la casa danneggiata e la vita nella nuova abitazione.",
-    "text": "Bergogna, in Slovenia, è chiamata Breginj nelle fonti slovene. Il punto è presso il margine nord della carta e indica la località, non una casa precisa o il centro storico precedente al terremoto. Le fonti distinguono la ricognizione dei danni, gli atti della ricostruzione e i ricordi dei residenti.",
+    "text": "Nelle fonti slovene il paese di Bergogna compare come «Breginj». Il punto è presso il margine nord della carta e indica la località, non una casa precisa o il centro storico precedente al terremoto. Le fonti distinguono la ricognizione dei danni, gli atti della ricostruzione e i ricordi dei residenti.",
     "name": "Bergogna",
     "refs": [
       "ricerca-e53b4496037bbc",

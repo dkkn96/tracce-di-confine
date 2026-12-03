@@ -2493,9 +2493,9 @@
         }
       ],
       "note": {
-        "it": "Bergogna è il nome italiano del paese sloveno di Breginj. Il punto indica la località, non una casa precisa né il centro storico precedente al terremoto del 1976.",
-        "en": "Breginj is the Slovene name of the village, called Bergogna in historical Italian sources. The marker identifies the settlement, not a particular house or the historic centre before the 1976 earthquake.",
-        "sl": "Breginj je slovensko ime naselja; v starejših italijanskih virih se imenuje Bergogna. Točka označuje naselje, ne določene hiše ali zgodovinskega vaškega jedra pred potresom leta 1976."
+        "it": "Il paese compare come «Bergogna» nelle fonti italiane e «Breginj» in quelle slovene. Il punto indica la località, non una casa precisa né il centro storico precedente al terremoto del 1976.",
+        "en": "The village is recorded as “Breginj” in Slovene and “Bergogna” in historical Italian sources. The marker identifies the settlement, not a particular house or the historic centre before the 1976 earthquake.",
+        "sl": "Slovenski viri naselje navajajo kot »Breginj«, starejši italijanski pa kot »Bergogna«. Točka označuje naselje, ne določene hiše ali zgodovinskega vaškega jedra pred potresom leta 1976."
       },
       "sources": [
         {
@@ -2518,9 +2518,9 @@
             "sl": "Zgodovinski imenik, 1910"
           },
           "detail": {
-            "it": "L’elenco storico registra il toponimo Breginj e la forma italiana Bergogna.",
+            "it": "L’elenco storico registra le forme «Breginj» e «Bergogna».",
             "en": "The historical list records Breginj and its Italian form, Bergogna.",
-            "sl": "Zgodovinski seznam navaja Breginj in italijansko obliko Bergogna."
+            "sl": "Zgodovinski seznam navaja obliki »Breginj« in »Bergogna«."
           }
         }
       ],
@@ -2541,9 +2541,9 @@
           "sl": "Zdravko Mazora je bil ob potresu star deset let. Njegov oče Valentin se je pozneje spominjal nujne selitve iz poškodovanega doma v novo hišo."
         },
         "text": {
-          "it": "Bergogna, in Slovenia, è chiamata Breginj nelle fonti slovene. Il punto è presso il margine nord della carta e indica la località, non una casa precisa o il centro storico precedente al terremoto. Le fonti distinguono la ricognizione dei danni, gli atti della ricostruzione e i ricordi dei residenti.",
-          "en": "Breginj, in Slovenia, appears as Bergogna in historical Italian sources. The marker lies near the northern edge of the map and identifies the settlement, not a particular house or the historic centre before the earthquake. The sources distinguish the damage survey, rebuilding records and residents’ memories.",
-          "sl": "Breginj v Sloveniji je v starejših italijanskih virih imenovan Bergogna. Točka je ob severnem robu zemljevida in označuje naselje, ne določene hiše ali zgodovinskega vaškega jedra pred potresom. Viri ločujejo popis škode, dokumente o obnovi in spomine prebivalcev."
+          "it": "Nelle fonti slovene il paese di Bergogna compare come «Breginj». Il punto è presso il margine nord della carta e indica la località, non una casa precisa o il centro storico precedente al terremoto. Le fonti distinguono la ricognizione dei danni, gli atti della ricostruzione e i ricordi dei residenti.",
+          "en": "Historical Italian sources call the Slovenian village of Breginj “Bergogna”. The marker lies near the northern edge of the map and identifies the settlement, not a particular house or the historic centre before the earthquake. The sources distinguish the damage survey, rebuilding records and residents’ memories.",
+          "sl": "V starejših italijanskih virih je Breginj zapisan kot »Bergogna«. Točka je ob severnem robu zemljevida in označuje naselje, ne določene hiše ali zgodovinskega vaškega jedra pred potresom. Viri ločujejo popis škode, dokumente o obnovi in spomine prebivalcev."
         },
         "people": [
           "valentin-zdravko-mazora",
@@ -3041,9 +3041,9 @@
       "id": "breginj",
       "place": "Bergogna",
       "note": {
-        "it": "Bergogna è il nome italiano del paese sloveno di Breginj. Il punto indica la località, non una casa precisa né il centro storico precedente al terremoto del 1976.",
-        "en": "Breginj is the Slovene name of the village, called Bergogna in historical Italian sources. The marker identifies the settlement, not a particular house or the historic centre before the 1976 earthquake.",
-        "sl": "Breginj je slovensko ime naselja; v starejših italijanskih virih se imenuje Bergogna. Točka označuje naselje, ne določene hiše ali zgodovinskega vaškega jedra pred potresom leta 1976."
+        "it": "Il paese compare come «Bergogna» nelle fonti italiane e «Breginj» in quelle slovene. Il punto indica la località, non una casa precisa né il centro storico precedente al terremoto del 1976.",
+        "en": "The village is recorded as “Breginj” in Slovene and “Bergogna” in historical Italian sources. The marker identifies the settlement, not a particular house or the historic centre before the 1976 earthquake.",
+        "sl": "Slovenski viri naselje navajajo kot »Breginj«, starejši italijanski pa kot »Bergogna«. Točka označuje naselje, ne določene hiše ali zgodovinskega vaškega jedra pred potresom leta 1976."
       },
       "people": [
         "valentin-zdravko-mazora",

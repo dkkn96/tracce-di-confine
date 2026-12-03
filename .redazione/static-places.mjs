@@ -10,6 +10,80 @@ function unique(items) {
   return [...new Set(items || [])];
 }
 
+// Reuse existing, rights-documented catalogue images. Each mapping points to
+// the guide record that already carries its source, licence and renditions.
+const ARCHIVAL_PLACE_IMAGES = Object.freeze({
+  breginj: {guide:"terremoto-breginj.json"},
+  isola: {guide:"isola-marija-stibilj.json"},
+  pola: {guide:"bambini-esuli-di-pola.json"},
+  grado: {guide:"grado-profughi.json"},
+  gorizia: {guide:"abitare.json", width:1250, height:938},
+  zara: {plate:"zaraTerraferma", source:"zara-porta-terraferma"},
+});
+
+function archivalImageFor(id, guideImages, plates, sources, interfaceTranslations) {
+  const definition = ARCHIVAL_PLACE_IMAGES[id];
+  if (!definition) return null;
+  let image;
+  if (definition.guide) image = guideImages[definition.guide];
+  else if (definition.plate) {
+    const plate = plates[definition.plate];
+    const source = sources[definition.source];
+    if (!plate || !source) throw new Error(`Missing archival plate or source for ${id}`);
+    image = {
+      src:plate.src, previewSrc:plate.previewSrc, width:plate.width, height:plate.height,
+      alt:plate.alt, title:plate.title, caption:plate.caption, credit:source.by,
+      url:source.url, license:plate.license?.label, licenseUrl:plate.license?.url,
+    };
+  }
+  if (definition.width && definition.height) image = {...image,width:image?.width || definition.width,height:image?.height || definition.height};
+  if (!image?.src?.startsWith("assets/") || !image.url || !image.licenseUrl) {
+    throw new Error(`Incomplete rights or local image for ${id}`);
+  }
+  for (const field of ["alt","credit","title","caption"]) {
+    if (!image[field]) continue;
+    const value = image[field];
+    const translated = typeof value === "object"
+      ? Boolean(value.it && value.en && value.sl)
+      : Boolean(interfaceTranslations.get(value)?.en && interfaceTranslations.get(value)?.sl);
+    if (!translated) {
+      throw new Error(`Missing ${field} translations for place image ${id}`);
+    }
+  }
+  const smallSrc = image.thumb || image.preview?.src || image.previewSrc || image.src;
+  if (!smallSrc.startsWith("assets/")) throw new Error(`Non-local image rendition for ${id}`);
+  const guessedWidth = Number(/-(\d+)(?:\.[^.]+)?$/.exec(smallSrc)?.[1] || 0);
+  const smallWidth = Number(image.preview?.width || image.previewWidth || guessedWidth || image.width || 0);
+  const originalWidth = Number(image.width || smallWidth || 0);
+  const originalHeight = Number(image.height || 0);
+  if (!originalWidth || !originalHeight) throw new Error(`Missing image dimensions for ${id}`);
+  return {
+    ...image,
+    smallSrc,
+    smallWidth,
+    originalWidth,
+    originalHeight,
+    shareSrc:image.shareSrc || image.src,
+    shareAlt:image.shareAlt || image.alt,
+  };
+}
+
+function archiveImageMarkup(image, escapeHtml) {
+  if (!image) return "";
+  const widths = image.smallSrc !== image.src && image.smallWidth < image.originalWidth
+    ? ` srcset="${escapeHtml(image.smallSrc)} ${image.smallWidth}w, ${escapeHtml(image.src)} ${image.originalWidth}w" sizes="(max-width: 720px) calc(100vw - 2rem), 48rem"`
+    : "";
+  const title = typeof image.title === "object" ? image.title.it : image.title;
+  const caption = typeof image.caption === "object" ? image.caption.it : image.caption;
+  const alt = typeof image.alt === "object" ? image.alt.it : image.alt;
+  const credit = typeof image.credit === "object" ? image.credit.it : image.credit;
+  const rights = typeof image.license === "object" ? image.license.it : image.license;
+  const license = rights === "Public Domain" ? "Pubblico dominio" : rights || "Diritti dichiarati nella scheda";
+  const titleMarkup = title ? `<strong>${escapeHtml(title)}</strong> · ` : "";
+  const captionMarkup = caption ? `<span>${escapeHtml(caption)}</span> ` : "";
+  return `<figure class="document-plate place-archive-image"><a class="plate-image" href="${escapeHtml(image.src)}"><img src="${escapeHtml(image.smallSrc)}"${widths} width="${image.originalWidth}" height="${image.originalHeight}" loading="lazy" decoding="async" alt="${escapeHtml(alt)}"></a><figcaption>${titleMarkup}${captionMarkup}<span>${escapeHtml(credit)}</span><small> · <a href="${escapeHtml(image.url)}">Scheda d’archivio e diritti</a> · <a href="${escapeHtml(image.licenseUrl)}">${escapeHtml(license)}</a></small></figcaption></figure>`;
+}
+
 function sourceMarkup(records, escapeHtml) {
   const distinct = new Map(records.map(source => [JSON.stringify([source.url, source.title]), source]));
   const rows = [...distinct.values()].map(source => {
@@ -83,7 +157,16 @@ function mapContext(record, context, escapeHtml) {
       <p><a class="text-action" href="index.html#carta">Apri le carte dell’Adriatico orientale come contesto</a></p>`;
 }
 
-function socialShell(template, {baseHref, canonical, title, description, main, escapeHtml, type = "article"}) {
+function socialShell(template, {baseHref, canonical, title, description, main, escapeHtml, type = "article", image}) {
+  const imageMetadata = image ? [
+    `<meta property="og:image" content="${escapeHtml(image.url)}">`,
+    `<meta property="og:image:alt" content="${escapeHtml(image.alt)}">`,
+    `<meta name="twitter:title" content="${escapeHtml(title)}">`,
+    `<meta name="twitter:description" content="${escapeHtml(description)}">`,
+    `<meta name="twitter:card" content="summary_large_image">`,
+    `<meta name="twitter:image" content="${escapeHtml(image.url)}">`,
+    `<meta name="twitter:image:alt" content="${escapeHtml(image.alt)}">`,
+  ] : [];
   const metadata = [
     `<meta property="og:type" content="${escapeHtml(type)}">`,
     `<meta property="og:site_name" content="Tracce di confine">`,
@@ -91,6 +174,7 @@ function socialShell(template, {baseHref, canonical, title, description, main, e
     `<meta property="og:url" content="${escapeHtml(canonical)}">`,
     `<meta property="og:title" content="${escapeHtml(title)}">`,
     `<meta property="og:description" content="${escapeHtml(description)}">`,
+    ...imageMetadata,
     `<meta name="description" content="${escapeHtml(description)}">`,
   ].join("\n  ");
   return template
@@ -135,13 +219,19 @@ function pageFor(template, rootAddress, record, context, escapeHtml) {
     <p><a class="text-action" href="luoghi/index.html">Torna all’indice dei luoghi</a></p>
   </aside>`;
   const references = sourceMarkup(context.sources,escapeHtml);
+  const archivalImage = archiveImageMarkup(context.image,escapeHtml);
   const article = `<article class="wrap inner-page static-place-page" data-place-id="${escapeHtml(id)}">
     <nav class="crumbs" aria-label="Posizione"><a href="index.html">Atlante</a><span aria-hidden="true">/</span><a href="luoghi/index.html">Luoghi</a><span aria-hidden="true">/</span><span aria-current="page">${escapeHtml(record.name)}</span></nav>
     <div class="atlas-reader"><div><header class="essay-head"><p class="micro overline">${escapeHtml(record.region || record.contextLabel || "Luogo citato nell’atlante")}</p><h1 tabindex="-1">${escapeHtml(record.name)}</h1>${record.description ? `<p class="lead">${escapeHtml(record.description)}</p>` : ""}</header>
+      ${archivalImage}
       ${record.sections.map(section => `<section class="essay-section">${section.title ? `<h2>${escapeHtml(section.title)}</h2>` : ""}${(section.paragraphs || [section.text]).filter(Boolean).map(text => `<p>${escapeHtml(text)}</p>`).join("\n")}</section>`).join("\n")}
       ${references}</div>${related}</div>
   </article>`;
-  return {path:`luoghi/${id}/index.html`, html:socialShell(template,{baseHref:"../../index.html",canonical,title,description,main:`<main id="contenuto" tabindex="-1">${article}</main>`,escapeHtml})};
+  const socialImage = context.image ? {
+    url:new URL(context.image.shareSrc,rootAddress).href,
+    alt:(typeof context.image.shareAlt === "object" ? context.image.shareAlt.it : context.image.shareAlt) || (typeof context.image.alt === "object" ? context.image.alt.it : context.image.alt),
+  } : null;
+  return {path:`luoghi/${id}/index.html`, html:socialShell(template,{baseHref:"../../index.html",canonical,title,description,main:`<main id="contenuto" tabindex="-1">${article}</main>`,escapeHtml,image:socialImage})};
 }
 
 function indexFor(template, rootAddress, records, escapeHtml) {
@@ -161,7 +251,7 @@ function indexFor(template, rootAddress, records, escapeHtml) {
   return {path:"luoghi/index.html",html:socialShell(template,{baseHref:"../index.html",canonical,title,description,main,escapeHtml,type:"website"})};
 }
 
-export async function staticPlacePages({template,rootAddress,site,places,people,sources,satelliteMap,storyGulfMap,storyRegionalMap,placeStudyGuides,researchPlaceNames,escapeHtml}) {
+export async function staticPlacePages({template,rootAddress,site,places,people,sources,plates,satelliteMap,storyGulfMap,storyRegionalMap,placeStudyGuides,researchPlaceNames,escapeHtml}) {
   const ids = new Set(Object.keys(places));
   for (const person of Object.values(people)) {
     if (person.placeId) ids.add(person.placeId);
@@ -172,6 +262,14 @@ export async function staticPlacePages({template,rootAddress,site,places,people,
   if (!uniqueIds.length) throw new Error("No places available to publish");
 
   const research = JSON.parse(await readFile(path.join(site,"edizioni/ricerche/servola.json"),"utf8"));
+  const interfaceTranslations = new Map(JSON.parse(await readFile(path.join(site,"edizioni/interfaccia.json"),"utf8")).map(item => [item.it,item]));
+  const guideImages = {};
+  for (const definition of Object.values(ARCHIVAL_PLACE_IMAGES)) {
+    if (!definition.guide || guideImages[definition.guide]) continue;
+    const document = JSON.parse(await readFile(path.join(site,"edizioni/ricerche",definition.guide),"utf8"));
+    if (!document.image) throw new Error(`Missing archival image in ${definition.guide}`);
+    guideImages[definition.guide] = document.image;
+  }
   const peopleByPlace = new Map(uniqueIds.map(id => [id,{primary:[],secondary:[]} ]));
   for (const [personId,person] of Object.entries(people)) {
     if (peopleByPlace.has(person.placeId)) peopleByPlace.get(person.placeId).primary.push(personId);
@@ -240,6 +338,7 @@ export async function staticPlacePages({template,rootAddress,site,places,people,
       secondaryPeople:unique(relation.secondary).filter(personId=>!relation.primary.includes(personId)).sort((a,b)=>people[a].name.localeCompare(people[b].name,"it")),
       studies:guides[id] || [],
       sources:refs,
+      image:archivalImageFor(id,guideImages,plates,sources,interfaceTranslations),
       placeIds:knownIds,
       pointLinks,
       interactive:Boolean(place),

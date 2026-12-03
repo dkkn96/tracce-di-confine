@@ -262,6 +262,9 @@ def build_table(lang, incoming):
     for collection in ('strumenti', 'rimandi', 'interfaccia', 'citazioni'):
         source=SITE/'edizioni'/(collection+'.json')
         if source.is_file(): walk_strings(read_json(source),table,lang)
+    # A standalone place label uses the gazetteer even if a film or biography
+    # also uses the same Italian string to describe its venue.
+    table.update({italian: place[lang] for italian, place in NAMES.by_italian.items()})
     # Page titles are composed from the localized heading and the atlas brand.
     for key in list(table):
         if key.endswith(' · Tracce di confine'):

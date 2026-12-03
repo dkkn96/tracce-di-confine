@@ -502,7 +502,7 @@ function catalogDocument() {
 <html lang="it">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f6f3eb">
-  <style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
+  <style media="(scripting: enabled) and (prefers-reduced-motion: no-preference)" data-film-transitions>@view-transition{navigation:auto}</style>
   <link rel="home" href="${escapeHtml(siteUrl.href)}"><link rel="canonical" href="${escapeHtml(new URL("video/", siteUrl).href)}">
   <meta name="description" content="Filmati, testimonianze e documenti audiovisivi dell’Adriatico orientale, raccolti nell’atlante Tracce di confine.">
   <meta property="og:type" content="website"><meta property="og:site_name" content="Tracce di confine"><meta property="og:locale" content="it_IT"><meta property="og:title" content="Videoteca del confine orientale · Tracce di confine"><meta property="og:description" content="Filmati, testimonianze e documenti audiovisivi dell’Adriatico orientale.">
@@ -541,7 +541,7 @@ function articleDocument(film) {
 <html lang="it">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f6f3eb">
-  <style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
+  <style media="(scripting: enabled) and (prefers-reduced-motion: no-preference)" data-film-transitions>@view-transition{navigation:auto}</style>
   <link rel="home" href="${escapeHtml(siteUrl.href)}"><link rel="canonical" href="${escapeHtml(canonical)}">
   <meta name="description" content="${escapeHtml(film.summary)}">
   <meta property="og:type" content="video.other"><meta property="og:site_name" content="Tracce di confine"><meta property="og:locale" content="it_IT"><meta property="og:url" content="${escapeHtml(canonical)}"><meta property="og:title" content="${escapeHtml(film.title)} · Tracce di confine"><meta property="og:description" content="${escapeHtml(film.summary)}"><meta property="og:image" content="${escapeHtml(socialImage)}">

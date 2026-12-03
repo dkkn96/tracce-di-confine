@@ -42,7 +42,7 @@ class PlaceNames:
             ordered = sorted(words, key=len, reverse=True)
             expression = '|'.join(re.escape(key).replace(r'\ /\ ', r'\s*/\s*') for key in ordered)
             # Quoted words may identify a newspaper, district, archival inscription or speech.
-            self.matches[lang] = re.compile(r'«[^«»\n]*»|“[^“”\n]*”|(?<!\w)(?:' + expression + r')(?!\w)')
+            self.matches[lang] = re.compile(r'»[^«»\n]*«|«[^«»\n]*»|“[^“”\n]*”|(?<!\w)(?:' + expression + r')(?!\w)')
             self.rules[lang], self.labels[lang] = words, labels
 
     def apply(self, value, lang):
