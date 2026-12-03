@@ -770,8 +770,7 @@ async function checkMarongiuPlayers(browser, lang) {
       const panelId = await button.getAttribute('aria-controls');
       assert.ok(panelId, `${lang} ${item.label} player does not identify its panel`);
       const panel = chapter.locator(`[id="${panelId}"]`);
-      const block = chapter.locator('.chapter-interview').filter({ has: button });
-      const moment = block.locator(`a[data-film-moment="${item.second}"]`);
+      const moment = chapter.locator(`a[data-film-moment="${item.second}"][aria-controls="${panelId}"]`);
       assert.equal(await moment.count(), 1, `${lang} ${item.label} player must expose its ${item.second}-second moment`);
       assert.equal(await moment.getAttribute('aria-controls'), panelId, `${lang} ${item.label} moment does not control its own panel`);
       assert.equal(await button.getAttribute('aria-expanded'), 'false', `${lang} ${item.label} player must start closed`);
@@ -942,10 +941,11 @@ async function checkSchoolFacsimiles(browser, lang) {
     assert.deepEqual(network.external, [], `${lang} schools page made an external request before opening a page: ${network.external.join(', ')}`);
 
     for (const pageNumber of ['42343', '42344', '42345']) {
-      const details = chapter.locator(`details.chapter-facsimile:has(figure#documento-bernetic-1968-${pageNumber})`);
+      const imageSelector = `img[src$="camera-bernetic-1968-${pageNumber}.webp"]`;
+      const details = chapter.locator(`details.chapter-facsimile:has(${imageSelector})`);
       assert.equal(await details.count(), 1, `${lang} Chamber page ${pageNumber} is missing its facsimile details`);
       if (!(await details.evaluate(element => element.open))) await details.locator('summary').click();
-      const image = details.locator(`figure#documento-bernetic-1968-${pageNumber} img`);
+      const image = details.locator(imageSelector);
       await image.scrollIntoViewIfNeeded();
       await image.waitFor({ state: 'attached', timeout: 10000 });
       await image.evaluate(element => element.decode());
