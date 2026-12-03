@@ -492,9 +492,9 @@ def caption_index(chapter, pages):
         if not image.get("captionRows"):
             continue
         rows = []
-        for row in image["captionRows"]:
+        for number, row in enumerate(image["captionRows"], 1):
             names = ", ".join(f'<span data-caption-name translate="no">{escape(name)}</span>' for name in row["names"])
-            rows.append(f'<div data-caption-row><dt>{escape(line(row["label"]))}</dt><dd>{names}</dd></div>')
+            rows.append(f'<div data-caption-row id="fila-{doc_id}-{number}"><dt>{escape(line(row["label"]))}</dt><dd>{names}</dd></div>')
         original = a("#documento-" + doc_id, line(image["pageLabel"]))
         groups.append(f'<div data-caption-group><h4>{original}</h4><dl>{"".join(rows)}</dl></div>')
     if not groups:

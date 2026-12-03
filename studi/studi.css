@@ -49,6 +49,8 @@
 .caption-index h4 { margin: 1.4rem 0 .6rem; }
 .caption-index h4 a { color: var(--green); text-underline-offset: .2em; }
 .caption-index dl { margin: 0; }
+.caption-index [data-caption-row] { scroll-margin-top: 7rem; }
+.caption-index [data-caption-row]:target { background: #f8edce; outline: .3rem solid #f8edce; }
 .caption-index dd { margin: .1rem 0 .85rem; line-height: 1.65; }
 .caption-index .caption-match { background: #ffebaa; color: #24251c; font-weight: 700; text-decoration: underline; }
 .facsimile-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1rem; margin-block-start: .35rem; }

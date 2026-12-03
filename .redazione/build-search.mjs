@@ -514,15 +514,22 @@ async function main() {
       }
       addHit(indexes, "study", titles, details, href, terms, chapter.searchTerms || []);
       if (chapter.captionIndex) {
-        const captions = [chapter.facsimile, ...(chapter.additionalFacsimiles || [])];
-        const names = captions.flatMap(image => (image.captionRows || []).flatMap(row => row.names)).filter(name => name !== "?");
         const indexTitles = Object.fromEntries(LANGS.map(lang => [lang, localize(chapter.captionIndex.title, lang, dictionaries)]));
         const indexDetails = Object.fromEntries(LANGS.map(lang => [lang, localize(chapter.captionIndex.note, lang, dictionaries)]));
-        addHit(indexes, "study", indexTitles, indexDetails, `${page}#nomi-${chapter.id}`, [...names, ...Object.values(titles)]);
+        addHit(indexes, "study", indexTitles, indexDetails, `${page}#nomi-${chapter.id}`, Object.values(titles));
       }
       if (chapter.facsimile) {
         for (const image of [chapter.facsimile, ...(chapter.additionalFacsimiles || [])]) {
           const anchor = image === chapter.facsimile ? chapter.id : image.id;
+          // Keep each printed row searchable, including names beyond the alias limit.
+          for (const [i, row] of (image.captionRows || []).entries()) {
+            const rowTitles = Object.fromEntries(LANGS.map(lang => [lang,
+              [image.pageLabel, row.label].map(label => localize(label, lang, dictionaries)).join(" · ")
+            ]));
+            const names = Object.fromEntries(LANGS.map(lang => [lang, row.names.join(", ")]));
+            addHit(indexes, "document", rowTitles, names, page + "#fila-" + anchor + "-" + (i + 1),
+              [...Object.values(titles), chapter.placeId, ...row.names]);
+          }
           const views = detailLinks.filter(link => link.endsWith(`#documento-${anchor}`));
           if (views.length !== (image.details || []).length) throw new Error(`Stale document details in ${page}#${anchor}`);
           for (const [i, view] of views.entries()) {

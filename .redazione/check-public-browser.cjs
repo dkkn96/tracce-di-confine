@@ -2101,6 +2101,11 @@ async function checkSourceSearch(browser, lang) {
       assert.match(await page.locator('p:target').innerText(), /Garbina/);
       await page.goBack();
     }
+    await open(page, route + '?q=Zoppolato&type=document');
+    await page.locator('#search-results a[href$="#fila-pola-classe-quinta-6"]').click();
+    const row = page.locator('[data-caption-row]:target');
+    await row.waitFor({state:'visible'});
+    assert.match(await row.innerText(), /Ersilia Zoppolato/);
     assert.deepEqual(network.external, []);
     return 'Grouped citations, scanned pages and direct links to matching passages in biographies and studies';
   } finally {
