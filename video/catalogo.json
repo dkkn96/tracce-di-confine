@@ -963,6 +963,198 @@
         "name": "CDM Arcipelago Adriatico",
         "url": "https://www.youtube.com/@cdm-arcipelago-adriatico"
       }
+    },
+    {
+      "slug": "esodo-giuliano-dalmata-unuci",
+      "id": "0oMxRsN16N0",
+      "title": "L’esodo giuliano-dalmata nell’Italia del 1946–48",
+      "date": "2021-07-04",
+      "seconds": 3828,
+      "category": "Lezioni e incontri",
+      "place": "Videoconferenza del ciclo milanese UNUCI",
+      "credit": "UNUCI di Milano. Introduce Paolo Montali. Intervengono Tito Lucilio Sidari, Rossana Mondoni e Maria Grazia Ziberna.",
+      "summary": "Tito Lucilio Sidari ricostruisce Vergarolla e le partenze. Rossana Mondoni segue i lavoratori di Monfalcone che si trasferirono in Jugoslavia e la sorte dei dissidenti politici. Maria Grazia Ziberna racconta come Gorizia accolse famiglie istriane, fiumane e dalmate nel villaggio dell’esule.",
+      "context": "Negli stessi anni le persone attraversarono il confine in entrambe le direzioni. Per seguire una di queste scelte da vicino, la storia di Valerio Beltrame conserva il diploma che ricevette nel 1947 per il lavoro sulla ferrovia Šamac–Sarajevo. La scheda ANVGD della conferenza indica Goli Otok e Sveti Grgur tra i luoghi di detenzione discussi da Mondoni.",
+      "related": [
+        {
+          "label": "Valerio Beltrame e il diploma ferroviario del 1947",
+          "labels": {
+            "it": "Valerio Beltrame e il diploma ferroviario del 1947",
+            "en": "Valerio Beltrame and the 1947 railway certificate",
+            "sl": "Valerio Beltrame in železniško priznanje iz leta 1947"
+          },
+          "href": "studi/operai-in-jugoslavia/index.html"
+        },
+        {
+          "label": "Riccardo Bellobarbich · la sua storia",
+          "labels": {
+            "it": "Riccardo Bellobarbich · la sua storia",
+            "en": "Riccardo Bellobarbich · his story",
+            "sl": "Riccardo Bellobarbich · njegova zgodba"
+          },
+          "href": "persone/riccardo-bellobarbich/index.html"
+        },
+        {
+          "label": "Monfalcone sulla carta dell’atlante",
+          "labels": {
+            "it": "Monfalcone sulla carta dell’atlante",
+            "en": "Monfalcone on the atlas map",
+            "sl": "Monfalcone na zemljevidu atlasa"
+          },
+          "href": "index.html#luoghi/monfalcone"
+        },
+        {
+          "label": "La frattura del Cominform",
+          "labels": {
+            "it": "La frattura del Cominform",
+            "en": "The Cominform split",
+            "sl": "Razkol v Kominformu"
+          },
+          "href": "index.html#cronologia/controesodo-cominform"
+        }
+      ],
+      "references": [
+        {
+          "label": "ANVGD · Conferenza nel ciclo UNUCI «Il confine orientale italiano»",
+          "labels": {
+            "it": "ANVGD · Conferenza nel ciclo UNUCI «Il confine orientale italiano»",
+            "en": "ANVGD · Conference in UNUCI’s “Italy’s eastern border” series",
+            "sl": "ANVGD · Konferenca v ciklu UNUCI »Italijanska vzhodna meja«"
+          },
+          "url": "https://www.anvgd.it/lesodo-nellitalia-del-1946-48/"
+        },
+        {
+          "label": "ANVGD Gorizia · video originale «L'esodo giuliano dalmata a cura dell'UNUCI, relatori Tito Sidari, Rossana Mondoni e M.Grazia Ziberna»",
+          "labels": {
+            "it": "ANVGD Gorizia · video originale «L'esodo giuliano dalmata a cura dell'UNUCI, relatori Tito Sidari, Rossana Mondoni e M.Grazia Ziberna»",
+            "en": "ANVGD Gorizia · original video, “L'esodo giuliano dalmata a cura dell'UNUCI, relatori Tito Sidari, Rossana Mondoni e M.Grazia Ziberna”",
+            "sl": "ANVGD Gorica · izvirni video »L'esodo giuliano dalmata a cura dell'UNUCI, relatori Tito Sidari, Rossana Mondoni e M.Grazia Ziberna«"
+          },
+          "url": "https://www.youtube.com/watch?v=0oMxRsN16N0"
+        },
+        {
+          "label": "Licenza della fotografia di Andrea Benedetti, CC BY 4.0",
+          "labels": {
+            "it": "Licenza della fotografia di Andrea Benedetti, CC BY 4.0",
+            "en": "Licence for the photograph by Andrea Benedetti, CC BY 4.0",
+            "sl": "Licenca za fotografijo Andree Benedettija, CC BY 4.0"
+          },
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "cover": true,
+      "editions": {
+        "en": {
+          "title": "The Julian–Dalmatian exodus in Italy, 1946–48",
+          "credit": "Milan section of the National Union of Italian Reserve Officers (UNUCI). Introduced by Paolo Montali, with Tito Lucilio Sidari, Rossana Mondoni and Maria Grazia Ziberna.",
+          "summary": "Tito Lucilio Sidari discusses Vergarolla and the exodus. Rossana Mondoni follows workers who moved from Monfalcone to Yugoslavia and the fate of political dissidents. Maria Grazia Ziberna describes how Gorizia received families from Istria, Rijeka and Dalmatia in a settlement built for exiles.",
+          "context": "In the same years people crossed the border in both directions. Valerio Beltrame’s story gives one such journey a name. His 1947 certificate records his work on the Šamac–Sarajevo railway. ANVGD’s account of the conference lists Goli Otok and Sveti Grgur among the places of detention discussed by Mondoni.",
+          "place": "Online conference in the Milan UNUCI series",
+          "category": "Lectures and meetings"
+        },
+        "sl": {
+          "title": "Julijsko-dalmatinski eksodus v Italiji v letih 1946–48",
+          "credit": "Milanska sekcija italijanskega združenja rezervnih častnikov UNUCI. Uvod Paolo Montali. Sodelujejo Tito Lucilio Sidari, Rossana Mondoni in Maria Grazia Ziberna.",
+          "summary": "Tito Lucilio Sidari obravnava Vergarolo in izseljevanje. Rossana Mondoni govori o delavcih, ki so se iz Tržiča preselili v Jugoslavijo, in o usodi političnih oporečnikov. Maria Grazia Ziberna pripoveduje, kako so v Gorici v naselju za begunce sprejemali družine iz Istre, z Reke in iz Dalmacije.",
+          "context": "V istih letih so ljudje prečkali mejo v obe smeri. Eno od teh poti osvetljuje zgodba Valeria Beltrameja. Priznanje iz leta 1947 priča o njegovem delu na progi Šamac–Sarajevo. V zapisu združenja ANVGD o konferenci sta med kraji, o katerih je govorila Mondoni, navedena zapora na Golem otoku in Svetem Grgurju.",
+          "place": "Spletna konferenca v ciklu milanske organizacije UNUCI",
+          "category": "Predavanja in srečanja"
+        }
+      },
+      "coverAttribution": {
+        "caption": {
+          "it": "Andrea Benedetti, porto di Pola, 2 febbraio 1947, secondo la didascalia de L’Arena di Pola del 10 giugno 1995, p. 1. Particolare della pagina a stampa, CC BY 4.0.",
+          "en": "Andrea Benedetti, harbour in Pula (Pola), 2 February 1947, as dated in L’Arena di Pola, 10 June 1995, p. 1. Detail of the printed page, CC BY 4.0.",
+          "sl": "Andrea Benedetti, pristanišče v Pulju, 2. februarja 1947 po podpisu v časopisu L’Arena di Pola, 10. junij 1995, str. 1. Izrez tiskane strani, CC BY 4.0."
+        },
+        "sourceUrl": "https://arenadipola.com/articoli/23988",
+        "sourceLabel": {
+          "it": "Fotografia e didascalia",
+          "en": "Photograph and caption",
+          "sl": "Fotografija s podpisom"
+        },
+        "alt": {
+          "it": "Masserizie sulla banchina innevata di Pola, navi all’ormeggio.",
+          "en": "Household goods on the snow-covered quay in Pula, with ships at anchor.",
+          "sl": "Imetje na zasneženem pomolu v Pulju in privezane ladje."
+        }
+      }
+    },
+    {
+      "slug": "i-mamuli-del-23",
+      "id": "IuVzWE2FspY",
+      "title": "I mamuli del ’23 · Storia di una generazione travagliata",
+      "date": "2021-07-23",
+      "seconds": 4130,
+      "category": "Teatro e poesia",
+      "place": "Grado",
+      "credit": "Associazione Grado Teatro. Testo di Giovanni Marchesan Stiata; interpreti Giorgio Amodeo, Fulvio Clemente, Ornella Dovier, Stefano Gaddi, Lucia Macor e Tullio Svettini; regia di Giorgio Amodeo e Tullio Svettini. Prolusione di Sonia Zuberti; assistente Nausicaa Dell’Ara.",
+      "summary": "Grado, 1951. Un uomo entra in un’osteria, ritrova il suo vecchio maestro e gli chiede dei ragazzi con cui è cresciuto. Grado Teatro ricostruisce le loro vite attraverso dialoghi e poesie di Giovanni Marchesan Stiata in dialetto gradese.",
+      "context": "Il titolo chiama «mamuli» i ragazzi nati nel 1923. Lo spettatore apprende della loro morte in guerra attraverso chi è rimasto al paese. La musica riunisce il pianoforte di Marta Chiusso e il clarinetto di Luciano Cicogna. Il programma dell’associazione riporta anche i crediti per scene e costumi.",
+      "related": [
+        {
+          "label": "Grado Teatro · Le tabacchine",
+          "labels": {
+            "it": "Grado Teatro · Le tabacchine",
+            "en": "Grado Teatro · The women of the tobacco factory",
+            "sl": "Grado Teatro · Delavke tobačne tovarne"
+          },
+          "href": "video/le-tabacchine/index.html"
+        },
+        {
+          "label": "Tullio Svettini",
+          "labels": {
+            "it": "Tullio Svettini",
+            "en": "Tullio Svettini",
+            "sl": "Tullio Svettini"
+          },
+          "href": "persone/tullio-svettini/index.html"
+        }
+      ],
+      "references": [
+        {
+          "label": "ANVGD · I mamuli del ’23 – Storia di una generazione travagliata",
+          "labels": {
+            "it": "ANVGD · I mamuli del ’23 – Storia di una generazione travagliata",
+            "en": "ANVGD · I mamuli del ’23 – The story of a generation in turmoil",
+            "sl": "ANVGD · I mamuli del ’23 – Zgodba preizkušane generacije"
+          },
+          "url": "https://www.anvgd.it/i-mamuli-del-23-storia-di-una-generazione-travagliata/"
+        },
+        {
+          "label": "ANVGD Gorizia · video originale «Associazione Grado Teatro presenta \"I MAMULI DEL '23\" (I ragazzi nati nel '23)»",
+          "labels": {
+            "it": "ANVGD Gorizia · video originale «Associazione Grado Teatro presenta \"I MAMULI DEL '23\" (I ragazzi nati nel '23)»",
+            "en": "ANVGD Gorizia · original video, “Associazione Grado Teatro presenta \"I MAMULI DEL '23\" (I ragazzi nati nel '23)”",
+            "sl": "ANVGD Gorica · izvirni video »Associazione Grado Teatro presenta \"I MAMULI DEL '23\" (I ragazzi nati nel '23)«"
+          },
+          "url": "https://www.youtube.com/watch?v=IuVzWE2FspY"
+        }
+      ],
+      "cover": true,
+      "editions": {
+        "en": {
+          "title": "I mamuli del ’23 · A generation in turmoil",
+          "credit": "Grado Teatro Association. Written by Giovanni Marchesan Stiata; performed by Giorgio Amodeo, Fulvio Clemente, Ornella Dovier, Stefano Gaddi, Lucia Macor and Tullio Svettini; directed by Giorgio Amodeo and Tullio Svettini. Introductory remarks by Sonia Zuberti; assistant Nausicaa Dell’Ara.",
+          "summary": "Grado, 1951. A man walks into a tavern, meets his former teacher and asks about the boys he grew up with. Grado Teatro evokes their lives through conversations and through poems by Giovanni Marchesan Stiata in the dialect of Grado.",
+          "context": "The title calls the boys born in 1923 “mamuli”. The audience hears of their deaths in wartime through the people still living in the town. The music pairs Marta Chiusso on piano with Luciano Cicogna on clarinet. The association’s programme also credits the set and costume designers.",
+          "place": "Grado",
+          "category": "Theatre and poetry"
+        },
+        "sl": {
+          "title": "I mamuli del ’23 · Zgodba preizkušane generacije",
+          "credit": "Društvo Grado Teatro. Besedilo je napisal Giovanni Marchesan Stiata; nastopajo Giorgio Amodeo, Fulvio Clemente, Ornella Dovier, Stefano Gaddi, Lucia Macor in Tullio Svettini; režija: Giorgio Amodeo in Tullio Svettini. Uvodna beseda: Sonia Zuberti; asistentka: Nausicaa Dell’Ara.",
+          "summary": "Gradež, 1951. Moški stopi v gostilno, sreča svojega nekdanjega učitelja in ga povpraša po fantih, s katerimi je odraščal. Skupina Grado Teatro njihove zgodbe obudi v pogovorih in s pesmimi Giovannija Marchesana Stiate v gradeškem narečju.",
+          "context": "Beseda »mamuli« v naslovu označuje fante, rojene leta 1923. O njihovi smrti v vojni gledalci izvedo od ljudi, ki so ostali v kraju. Pri glasbeni izvedbi sodelujeta pianistka Marta Chiusso in klarinetist Luciano Cicogna. V programu združenja so navedeni tudi sodelavci pri scenografiji in kostumih.",
+          "place": "Gradež",
+          "category": "Gledališče in poezija"
+        }
+      },
+      "coverAlt": {
+        "it": "Illustrazione della scena in osteria. Due uomini parlano al tavolo vicino a due sedie vuote, con la laguna oltre la finestra.",
+        "en": "Illustration of the tavern scene. Two men talk at a table beside two empty chairs, with the lagoon visible through a window.",
+        "sl": "Ilustracija prizora v gostilni. Moška se pogovarjata pri mizi ob dveh praznih stolih. Skozi okno se vidi laguna."
+      }
     }
   ]
 }

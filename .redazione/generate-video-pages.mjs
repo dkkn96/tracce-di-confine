@@ -139,6 +139,7 @@ function normalizedFilms(data) {
       context: requiredText(raw?.context, `${label}.context`),
       cover: raw?.cover ?? false,
       coverLanguages: raw?.coverLanguages ?? [],
+      coverAlt: raw?.coverAlt ? localizedText(raw.coverAlt, label + ".coverAlt") : null,
       coverAttribution: raw?.coverAttribution ? {
         caption: localizedText(raw.coverAttribution.caption, `${label}.coverAttribution.caption`),
         sourceUrl: webUrl(raw.coverAttribution.sourceUrl, `${label}.coverAttribution.sourceUrl`),
@@ -416,13 +417,13 @@ function posterDuration(film) {
 function coverImage(film, { relativeRoot, loading = "lazy", sizes, viewName } = {}) {
   if (!film.cover) return "";
   const stem = `${relativeRoot}assets/locandine/${film.slug}`;
-  return `<img class="film-cover" src="${stem}-896.webp" srcset="${stem}-480.webp 480w, ${stem}-896.webp 896w, ${stem}-1280.webp 1280w" sizes="${sizes}" width="1280" height="720" alt="${escapeHtml(film.coverAttribution?.alt.it || "")}" loading="${loading}" decoding="async"${loading === "eager" ? " fetchpriority=\"high\"" : ""}${viewName ? ` style="--cover-transition:${viewName}"` : ""}>`;
+  return `<img class="film-cover" src="${stem}-896.webp" srcset="${stem}-480.webp 480w, ${stem}-896.webp 896w, ${stem}-1280.webp 1280w" sizes="${sizes}" width="1280" height="720" alt="${escapeHtml(film.coverAttribution?.alt.it || film.coverAlt?.it || "")}" loading="${loading}" decoding="async"${loading === "eager" ? " fetchpriority=\"high\"" : ""}${viewName ? ` style="--cover-transition:${viewName}"` : ""}>`;
 }
 
 function posterAttribution(film, className = "poster-credit") {
   if (!film.coverAttribution) return "";
   const { caption, sourceLabel, sourceUrl } = film.coverAttribution;
-  return `<p class="${className}">${escapeHtml(caption.it)} · <a href="${escapeHtml(sourceUrl)}">${escapeHtml(sourceLabel.it)}<span aria-hidden="true"> ↗</span></a></p>`;
+  return `<p class="${className}"><span>${escapeHtml(caption.it)}</span> · <a href="${escapeHtml(sourceUrl)}">${escapeHtml(sourceLabel.it)}<span aria-hidden="true"> ↗</span></a></p>`;
 }
 
 function coverCredit(film, className = "poster-credit") {
@@ -532,6 +533,7 @@ function articleDocument(film) {
   const canonical = new URL(`video/${film.slug}/`, siteUrl).href;
   const watchUrl = `https://www.youtube.com/watch?v=${film.id}`;
   const playerTitle = `${film.title} · ${film.credit}`;
+  const socialAlt = film.coverAttribution?.alt.it || film.coverAlt?.it;
   const socialImage = film.cover ? new URL(`assets/locandine/${film.slug}-social.jpg`, siteUrl).href : `https://i.ytimg.com/vi/${film.id}/hqdefault.jpg`;
   const related = film.related.length ? `<section class="film-related" aria-labelledby="related-heading"><h2 id="related-heading">Rileggi le storie collegate</h2><ul>${film.related.map(item => `<li><a href="${escapeHtml(routeFromRoot(`video/${film.slug}`, item.href))}">${escapeHtml(item.label)}</a></li>`).join("\n")}</ul></section>` : "";
   const references = film.references.length ? `<section class="film-references" aria-labelledby="references-heading"><h2 id="references-heading">Riferimenti</h2><ul>${film.references.map(item => `<li><a href="${escapeHtml(item.url)}">${escapeHtml(item.label)}</a></li>`).join("\n")}</ul></section>` : "";
@@ -543,6 +545,7 @@ function articleDocument(film) {
   <link rel="home" href="${escapeHtml(siteUrl.href)}"><link rel="canonical" href="${escapeHtml(canonical)}">
   <meta name="description" content="${escapeHtml(film.summary)}">
   <meta property="og:type" content="video.other"><meta property="og:site_name" content="Tracce di confine"><meta property="og:locale" content="it_IT"><meta property="og:url" content="${escapeHtml(canonical)}"><meta property="og:title" content="${escapeHtml(film.title)} · Tracce di confine"><meta property="og:description" content="${escapeHtml(film.summary)}"><meta property="og:image" content="${escapeHtml(socialImage)}">
+  ${socialAlt ? `<meta property="og:image:alt" content="${escapeHtml(socialAlt)}">` : ""}
   <link rel="expect" href="#film-viewing-heading" blocking="render">
   <title>${escapeHtml(film.title)} · Videoteca · Tracce di confine</title><link rel="icon" href="../../assets/segno.svg" type="image/svg+xml"><link rel="stylesheet" href="../../stile.css?v=18"><link rel="stylesheet" href="../videoteca.css?v=2"><script data-tools defer src="../../strumenti-lettura.js"></script><script defer src="../lettore.js?v=2"></script>
 </head>

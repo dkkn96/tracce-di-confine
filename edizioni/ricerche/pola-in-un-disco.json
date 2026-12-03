@@ -780,9 +780,9 @@
         }
       ],
       "facsimile": {
-        "src": "assets/pola-porto-benedetti.jpg",
-        "width": 642,
-        "height": 463,
+        "src": "assets/pola-porto-benedetti-stampa-1995.webp",
+        "width": 1165,
+        "height": 828,
         "title": {
           "it": "Il porto di Pola sotto la neve",
           "en": "Snow on the quay in Pula (Pola)",
@@ -806,7 +806,8 @@
           "it": "La didascalia di L’Arena di Pola",
           "en": "The caption in L’Arena di Pola",
           "sl": "Podpis pod sliko v časniku L’Arena di Pola"
-        }
+        },
+        "thumb": "assets/pola-porto-benedetti.jpg"
       }
     },
     {

@@ -1215,6 +1215,10 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
 #search-results li p{font-size:.93rem;color:var(--mute);line-height:1.45}
 #search-results summary,.atlas-recent summary,.photo-recognition summary{cursor:pointer;color:var(--green);font-weight:650}
 #search-results summary{min-height:44px;padding:.65rem 0}
+#search-results .search-citations{margin-block:.15rem .3rem;font-size:.92rem}
+#search-results .search-citations ul{margin:.05rem 0 .45rem;padding-inline-start:1rem;border-inline-start:2px solid var(--line)}
+#search-results .search-citations li{padding:0}
+#search-results .search-citations a{padding:.55rem .1rem;font-weight:500;overflow-wrap:anywhere}
 .finder-browse{margin-top:2rem;border-top:1px solid var(--line)}
 .atlas-recent{margin-top:.65rem;border-top:1px solid var(--line)}
 .starting-stories{margin-top:1.1rem}

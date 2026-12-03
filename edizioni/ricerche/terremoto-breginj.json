@@ -1,0 +1,766 @@
+{
+  "id": "terremoto-breginj",
+  "publishedOn": "2026-12-03",
+  "title": {
+    "it": "La casa lasciata e gli oggetti raccolti a Bergogna",
+    "en": "The home left behind and the objects collected in Breginj",
+    "sl": "Zapuščeni dom in zbrani predmeti v Breginju"
+  },
+  "intro": {
+    "it": "Zdravko Mazora aveva dieci anni quando il terremoto del 1976 lo spinse a uscire di casa a piedi nudi. Suo padre Valentin ricordò perché la famiglia si trasferì e quando la nuova abitazione fu pronta. Gli atti sulla ricostruzione e i racconti pubblicati quarant’anni dopo seguono cronologie diverse. Fonti successive documentano il lavoro di raccolta della famiglia.",
+    "en": "Zdravko Mazora was ten when the 1976 earthquake sent him running outdoors barefoot. His father Valentin later recalled why the family moved and when their new house was ready. Reconstruction records and memories published forty years later tell different parts of the story. Later sources document the family’s collecting work.",
+    "sl": "Zdravko Mazora je imel deset let, ko ga je potres leta 1976 bosonogega pognal iz hiše. Njegov oče Valentin se je pozneje spominjal, zakaj se je družina preselila in kdaj je bila nova hiša pripravljena. Dokumenti o obnovi in spomini, objavljeni štirideset let pozneje, pričajo o različnih delih zgodbe. Poznejši viri dokumentirajo družinsko zbirateljsko delo."
+  },
+  "image": {
+    "src": "assets/breginj-centro-2026.webp",
+    "thumb": "assets/breginj-centro-2026-600.webp",
+    "preview": {
+      "src": "assets/breginj-centro-2026-600.webp",
+      "width": 600,
+      "height": 399
+    },
+    "width": 1600,
+    "height": 1065,
+    "url": "https://commons.wikimedia.org/wiki/File:Stari_del_Breginja.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "creator": "Lan G. · Wikimedia Commons",
+    "title": {
+      "it": "Il centro storico di Bergogna nel 2026",
+      "en": "The old centre of Breginj in 2026",
+      "sl": "Stari del Breginja leta 2026"
+    },
+    "alt": {
+      "it": "Case del nucleo storico di Bergogna, il campanile e i versanti boscosi sullo sfondo, luglio 2026.",
+      "en": "Houses in the old centre of Breginj (Bergogna), with the church tower and wooded slopes behind, July 2026.",
+      "sl": "Hiše v starem delu Breginja z zvonikom in gozdnatimi pobočji v ozadju, julij 2026."
+    },
+    "credit": {
+      "it": "Il centro storico di Bergogna fotografato il 21 luglio 2026, cinquant’anni dopo il terremoto. Lan G., Stari del Breginja.",
+      "en": "The old centre of Breginj photographed on 21 July 2026, fifty years after the earthquake. Lan G., Stari del Breginja.",
+      "sl": "Stari del Breginja na fotografiji, posneti 21. julija 2026, petdeset let po potresu. Lan G., Stari del Breginja."
+    },
+    "shareSrc": "assets/breginj-centro-2026.webp",
+    "shareAlt": {
+      "it": "Case del nucleo storico di Bergogna, il campanile e i versanti boscosi sullo sfondo, luglio 2026.",
+      "en": "Houses in the old centre of Breginj (Bergogna), with the church tower and wooded slopes behind, July 2026.",
+      "sl": "Hiše v starem delu Breginja z zvonikom in gozdnatimi pobočji v ozadju, julij 2026."
+    }
+  },
+  "chapters": [
+    {
+      "id": "breginj-reconstruction-records",
+      "placeId": "breginj",
+      "years": "1976–1977",
+      "people": [
+        "valentin-zdravko-mazora",
+        "zdravko-mazora"
+      ],
+      "title": {
+        "it": "Ricostruire Bergogna, ricordare una casa",
+        "en": "Rebuilding Breginj, remembering a home",
+        "sl": "Obnova Breginja in spomin na dom"
+      },
+      "paragraphs": [
+        {
+          "it": "Il 21 maggio 1976 una scheda di rilevamento dei danni descriveva una casa di Bergogna. Lo studio di Tanja Martelanc ne riproduce l’immagine e la didascalia la collega all’Archivio regionale di Nova Gorica, fondo SI_PANG/0445, busta 22. È una traccia concreta della ricognizione, ma non identifica l’abitazione dei Mazora. Il fascicolo originale non è stato consultato direttamente.",
+          "en": "On 21 May 1976, a damage survey described a house in Breginj. Tanja Martelanc’s study reproduces the form and its caption links it to the Regional Archives in Nova Gorica, collection SI_PANG/0445, file 22. It is a concrete trace of the survey, but it does not identify the Mazora home. The original file has not been consulted directly.",
+          "sl": "Obrazec za popis škode z dne 21. maja 1976 opisuje hišo v Breginju. Tanja Martelanc v svoji študiji objavlja njegovo reprodukcijo; napis ga povezuje z Enoto Zgodovinskega arhiva Ljubljana v Novi Gorici, fond SI_PANG/0445, fascikel 22. Obrazec je konkreten dokaz popisa, ne določa pa doma družine Mazora. Izvirnega fascikla nismo neposredno pregledali."
+        },
+        {
+          "it": "Il 12 giugno l’assemblea comunale di Tolmino istituì un comitato per accertare e affrontare le conseguenze del terremoto. Il 7 luglio il Primorski dnevnik titolò «Namesto starega bodo zgradili nov Breginj» («Al posto del vecchio, costruiranno una nuova Bergogna»): la studiosa Vesna Mia Ipavec cita il titolo a p. 23. Il catalogo di dLib conferma data e pagina, ma il testo integrale dell’articolo non è stato letto. Il titolo non basta a fissare la data di un ordine di demolizione.",
+          "en": "On 12 June the Tolmin municipal assembly established a committee to assess and address the earthquake’s consequences. On 7 July, Primorski dnevnik ran the headline “Instead of the old one, they will build a new Breginj”; scholar Vesna Mia Ipavec cites it on p. 23. The dLib catalogue confirms the date and page, but the full article has not been read. The headline alone cannot date a demolition order.",
+          "sl": "Občinska skupščina v Tolminu je 12. junija ustanovila odbor za ugotavljanje in odpravo posledic potresa. Primorski dnevnik je 7. julija objavil naslov »Namesto starega bodo zgradili nov Breginj«, ki ga raziskovalka Vesna Mia Ipavec navaja na str. 23. Katalog dLib potrjuje datum in stran, celotnega članka pa nismo prebrali. Sam naslov ne določa datuma odredbe o rušenju."
+        },
+        {
+          "it": "Le carte d’archivio citate nello studio di Martelanc distinguono altre tappe: una revisione degli edifici da demolire il 9 agosto, una riunione del 23 agosto seguita da una lettera del 25, poi una pratica sulle zone protette datata 21 settembre. I riferimenti rimandano a segnature diverse del fondo comunale; non sono un unico atto. Gli originali non sono stati consultati, quindi non usiamo questi rinvii per risolvere la divergenza fra i ricordi sulla decisione di demolire.",
+          "en": "The archival records cited in Martelanc’s study distinguish further steps: a review of buildings for demolition on 9 August, a meeting on 23 August followed by a letter on the 25th, and a file on protected zones dated 21 September. The references point to different records in the municipal collection; they are not one single act. Since the originals have not been consulted, these references cannot resolve the conflict between later memories about when demolition was decided.",
+          "sl": "Arhivski dokumenti, ki jih navaja Martelanc, kažejo več ločenih korakov: pregled stavb za rušenje 9. avgusta, sestanek 23. avgusta in dopis z dne 25. avgusta ter dokument o zavarovanih območjih z dne 21. septembra. Sklici vodijo do različnih enot v občinskem fondu; ne gre za en sam akt. Ker izvirnikov nismo pregledali, z njimi ne razrešujemo razhajanja v poznejših spominih o odločitvi za rušenje."
+        },
+        {
+          "it": "Il servizio del telegiornale sloveno del 13 maggio 1977 mostra la ricostruzione in corso e raccoglie la voce di un residente che non viene nominato. Uno studio sull’archivio televisivo identifica il filmato come SI_RTV_KFD 3057/I/6. Non c’è base per identificare l’intervistato con un membro della famiglia Mazora. Il catalogo EUscreen segnala che il filmato è ancora protetto da copyright: qui lo rimandiamo, senza riprodurlo.",
+          "en": "A Slovene television news report broadcast on 13 May 1977 shows rebuilding under way and includes an unnamed resident’s voice. A study of the television archive identifies the footage as SI_RTV_KFD 3057/I/6. There is no basis for identifying the interviewee as a member of the Mazora family. EUscreen marks the footage as in copyright, so this page links to it without reproducing it.",
+          "sl": "Prispevek slovenske televizijske oddaje TV Dnevnik, predvajan 13. maja 1977, prikazuje obnovo in glas neimenovanega prebivalca. Študija o televizijskem arhivu posnetek označuje z oznako SI_RTV_KFD 3057/I/6. Ni podlage, da bi intervjuvanca prepoznali kot člana družine Mazora. EUscreen navaja, da je posnetek še avtorsko zaščiten, zato ga povezujemo, ne pa objavljamo."
+        },
+        {
+          "it": "L’ARSO data le due scosse principali al 6 maggio e al 15 settembre. Nel 2016 Valentin Mazora ricordò che la famiglia era entrata nella nuova casa il 6 dicembre, senza ancora avere l’acqua. Spiegò la fretta con le piogge, il freddo, le case danneggiate e l’inverno in arrivo. La sua memoria colloca al 21 settembre la decisione di demolire e al giorno dopo l’arrivo delle macchine; l’architetto Peter Fister ricordò invece che la decisione era stata presa a maggio. Sono ricordi distinti, pubblicati quarant’anni dopo, non verbali dell’assemblea.",
+          "en": "ARSO dates the two main earthquakes to 6 May and 15 September. In 2016 Valentin Mazora recalled that his family entered their new house on 6 December, before it had running water. He explained the urgency by the rain, cold, damaged homes and approaching winter. His memory places the demolition decision on 21 September and the arrival of machinery the next day; architect Peter Fister instead remembered the decision as having been made in May. These are distinct memories published forty years later, not minutes of a meeting.",
+          "sl": "ARSO glavna potresa datira na 6. maj in 15. september. Valentin Mazora se je leta 2016 spominjal, da se je družina 6. decembra preselila v novo hišo, v kateri še ni bilo vode. Nujnost je pojasnil z dežjem, mrazom, poškodovanimi hišami in bližajočo se zimo. V njegovem spominu je bila odločitev o rušenju sprejeta 21. septembra, stroji pa so prišli naslednji dan; arhitekt Peter Fister se je spominjal, da so odločitev sprejeli že maja. To sta različna spomina, objavljena štirideset let pozneje, ne zapisnika seje."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.sistory.si/cdn/publikacije/51001-52000/51521/Arhivi_2022-1_Internet.pdf#page=105"
+        ],
+        [
+          "https://www.sistory.si/cdn/publikacije/51001-52000/51521/Arhivi_2022-1_Internet.pdf#page=106",
+          "https://ojs.zrc-sazu.si/izvestje/article/download/8623/8674/26222",
+          "https://www.dlib.si/details/URN%3ANBN%3ASI%3Adoc-BFGO945E"
+        ],
+        [
+          "https://www.sistory.si/cdn/publikacije/51001-52000/51521/Arhivi_2022-1_Internet.pdf#page=112"
+        ],
+        [
+          "https://euscreen.eu/euscreen-collections/item.html?id=EUS_4C706550AB574E02BDF5606132DCC4FC",
+          "https://www.dlib.si/stream/URN%3ANBN%3ASI%3ADOC-DG2P1HG6/b6318278-94e4-41c2-a277-a2dbbbbf9b09/PDF#page=83"
+        ],
+        [
+          "https://potresi.arso.gov.si/doc/dokumenti/mocni_potresi/Mocni_potresi_1976_Furlanija.pdf#page=1",
+          "https://www.dnevnik.si/novice/lokalno/40-let-po-potresu-v-breginjskem-kotu-skozi-kamniti-zid-sem-videla-luno-2355907/"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "martelanc-arhivi-2022",
+          "title": "Občinski odbor za ugotavljanje in odpravo posledic potresa na Tolminskem. Arhivski dokumenti o obnovi Posočja po katastrofalnem potresu v letu 1976",
+          "url": "https://www.sistory.si/cdn/publikacije/51001-52000/51521/Arhivi_2022-1_Internet.pdf#page=105",
+          "by": {
+            "it": "Tanja Martelanc",
+            "en": "Tanja Martelanc",
+            "sl": "Tanja Martelanc"
+          },
+          "date": {
+            "it": "Arhivi, 45/1, 2022, p. 105",
+            "en": "Arhivi, 45/1, 2022, p. 105",
+            "sl": "Arhivi, 45/1, 2022, str. 105"
+          },
+          "detail": {
+            "it": "Riproduce una scheda di rilevamento dei danni datata 21 maggio 1976 per una casa di Bergogna. La didascalia la collega al fondo SI_PANG/0445, t. e. 22. L’originale non è stato consultato.",
+            "en": "Reproduces a damage survey dated 21 May 1976 for a house in Breginj. The caption links it to collection SI_PANG/0445, file 22. The original has not been consulted.",
+            "sl": "Objavlja obrazec za popis škode z dne 21. maja 1976 za hišo v Breginju. Napis ga povezuje s fondom SI_PANG/0445, fasc. 22. Izvirnika nismo pregledali."
+          }
+        },
+        {
+          "id": "ipavec-izvestje-2009",
+          "title": "O marginalizaciji stroke v družbi na primeru potresnega dogajanja v Breginju",
+          "url": "https://ojs.zrc-sazu.si/izvestje/article/download/8623/8674/26222",
+          "by": {
+            "it": "Vesna Mia Ipavec",
+            "en": "Vesna Mia Ipavec",
+            "sl": "Vesna Mia Ipavec"
+          },
+          "date": {
+            "it": "Izvestje, 6, 2009, pp. 19–26",
+            "en": "Izvestje, 6, 2009, pp. 19–26",
+            "sl": "Izvestje, 6, 2009, str. 19–26"
+          },
+          "detail": {
+            "it": "Alle pp. 22–23 tratta il conflitto tra tutela e ricostruzione e cita il titolo del Primorski dnevnik del 7 luglio 1976 a p. 23. A p. 26, la bibliografia elenca anche articoli del 5 e 17 giugno; qui non li usiamo come resoconti diretti di una decisione.",
+            "en": "On pp. 22–23 the article discusses the conflict between conservation and rebuilding and cites the 7 July 1976 Primorski dnevnik headline on p. 23. Its p. 26 bibliography also lists articles dated 5 and 17 June; this page does not treat them as direct reports of a decision.",
+            "sl": "Na str. 22–23 obravnava nasprotje med varstvom in obnovo ter na str. 23 navaja naslov Primorskega dnevnika z dne 7. julija 1976. Bibliografija na str. 26 navaja tudi članka z dne 5. in 17. junija; v tej raziskavi ju ne uporabljamo kot neposredni poročili o odločitvi."
+          }
+        },
+        {
+          "id": "dlib-primorski-dnevnik-1976",
+          "title": "Primorski dnevnik, 7 luglio 1976, p. 3: «Namesto starega bodo zgradili nov Breginj»",
+          "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3Adoc-BFGO945E",
+          "by": {
+            "it": "Primorski dnevnik · dLib.si",
+            "en": "Primorski dnevnik · dLib.si",
+            "sl": "Primorski dnevnik · dLib.si"
+          },
+          "date": {
+            "it": "Numero del 7 luglio 1976, p. 3",
+            "en": "Issue of 7 July 1976, p. 3",
+            "sl": "Številka z dne 7. julija 1976, str. 3"
+          },
+          "detail": {
+            "it": "Il catalogo identifica il numero e la pagina. La notizia integrale non è stata consultata; la citazione del titolo proviene anche da Ipavec, p. 23.",
+            "en": "The catalogue identifies the issue and page. The full report has not been consulted; the headline is also cited by Ipavec, p. 23.",
+            "sl": "Katalog navaja številko in stran. Celotnega članka nismo pregledali; naslov navaja tudi Ipavec, str. 23."
+          }
+        },
+        {
+          "id": "arso-1976-earthquakes",
+          "title": "Potres v Furlaniji 1976 · Močni potresi v Sloveniji",
+          "url": "https://potresi.arso.gov.si/doc/dokumenti/mocni_potresi/Mocni_potresi_1976_Furlanija.pdf#page=1",
+          "by": {
+            "it": "Agencija Republike Slovenije za okolje (ARSO)",
+            "en": "Slovenian Environment Agency (ARSO)",
+            "sl": "Agencija Republike Slovenije za okolje (ARSO)"
+          },
+          "date": {
+            "it": "Dossier online sui terremoti del 1976, p. 1",
+            "en": "Online report on the 1976 earthquakes, p. 1",
+            "sl": "Spletno poročilo o potresih leta 1976, str. 1"
+          },
+          "detail": {
+            "it": "Data le due scosse principali del 6 maggio e del 15 settembre 1976.",
+            "en": "Dates the two main earthquakes to 6 May and 15 September 1976.",
+            "sl": "Glavna potresa datira na 6. maj in 15. september 1976."
+          }
+        },
+        {
+          "id": "euscreen-tv-journal-1977",
+          "title": "TV JOURNAL 1 · TV DNEVNIK 1, 13 maggio 1977",
+          "url": "https://euscreen.eu/euscreen-collections/item.html?id=EUS_4C706550AB574E02BDF5606132DCC4FC",
+          "by": {
+            "it": "RTV Slovenija · EUscreen",
+            "en": "RTV Slovenija · EUscreen",
+            "sl": "RTV Slovenija · EUscreen"
+          },
+          "date": {
+            "it": "Servizio del 13 maggio 1977, durata 2:39",
+            "en": "Report broadcast 13 May 1977, duration 2:39",
+            "sl": "Prispevek, predvajan 13. maja 1977, trajanje 2:39"
+          },
+          "detail": {
+            "it": "La scheda descrive la ricostruzione, le case prefabbricate e le dichiarazioni dei residenti. Il filmato è in sloveno e risulta In Copyright; diritti indicati a RTV Slovenija e ai collaboratori.",
+            "en": "The record describes rebuilding, prefabricated houses and residents’ statements. The footage is in Slovene and marked In Copyright; rights are attributed to RTV Slovenija and contributors.",
+            "sl": "Zapis opisuje obnovo, montažne hiše in izjave prebivalcev. Posnetek je v slovenščini in označen z In Copyright; pravice so navedene pri RTV Slovenija in sodelavcih."
+          }
+        },
+        {
+          "id": "lavrencic-arhivi-2024",
+          "title": "Arhiv Televizije Slovenije in arhivsko gradivo o poročanju Radiotelevizije Ljubljana o potresih leta 1976",
+          "url": "https://www.dlib.si/stream/URN%3ANBN%3ASI%3ADOC-DG2P1HG6/b6318278-94e4-41c2-a277-a2dbbbbf9b09/PDF#page=83",
+          "by": {
+            "it": "Aleksander Lavrenčič",
+            "en": "Aleksander Lavrenčič",
+            "sl": "Aleksander Lavrenčič"
+          },
+          "date": {
+            "it": "Arhivi, 47/2, 2024, pp. 318–319 (PDF pp. 83–84)",
+            "en": "Arhivi, 47/2, 2024, pp. 318–319 (PDF pp. 83–84)",
+            "sl": "Arhivi, 47/2, 2024, str. 318–319 (PDF str. 83–84)"
+          },
+          "detail": {
+            "it": "Identifica il filmato d’archivio SI_RTV_KFD 3057/I/6, il servizio del 13 maggio 1977 e la voce di un residente non nominato.",
+            "en": "Identifies archive footage SI_RTV_KFD 3057/I/6, the 13 May 1977 report and an unnamed resident’s voice.",
+            "sl": "Navaja arhivski posnetek SI_RTV_KFD 3057/I/6, prispevek z dne 13. maja 1977 in glas neimenovanega prebivalca."
+          }
+        },
+        {
+          "id": "dnevnik-breginj-2016",
+          "title": "40 let po potresu v Breginjskem kotu: Skozi kamniti zid sem videla luno",
+          "url": "https://www.dnevnik.si/novice/lokalno/40-let-po-potresu-v-breginjskem-kotu-skozi-kamniti-zid-sem-videla-luno-2355907/",
+          "by": {
+            "it": "Nataša Bucik Ozebek · Dnevnik",
+            "en": "Nataša Bucik Ozebek · Dnevnik",
+            "sl": "Nataša Bucik Ozebek · Dnevnik"
+          },
+          "date": {
+            "it": "5 maggio 2016",
+            "en": "5 May 2016",
+            "sl": "5. maj 2016"
+          },
+          "detail": {
+            "it": "Raccoglie i ricordi di Valentin Zdravko Mazora e dell’architetto Peter Fister. I passaggi qui citati sono nei parr. 14–15, 23–25 e 31–32 del testo online; la testimonianza è retrospettiva, non un verbale del 1976.",
+            "en": "Collects memories from Valentin Zdravko Mazora and architect Peter Fister. The passages cited here are in paras. 14–15, 23–25 and 31–32 of the online text; these are retrospective accounts, not 1976 minutes.",
+            "sl": "Objavlja spomine Valentina Zdravka Mazore in arhitekta Petra Fistra. Navedeni odlomki so v odst. 14–15, 23–25 in 31–32 spletnega besedila; gre za poznejša spomina, ne za zapisnik iz leta 1976."
+          }
+        },
+        {
+          "id": "ivancic-gz-kobarid-2018",
+          "title": "Srečanje gasilskih veteranov bivše GZ Gornje Posočje v Breginju",
+          "url": "https://www.arhiv.gasilci-kobarid.si/index.php/component/content/article/1-zadnje-novice/847-sreanje-gasilskih-veteranov-bive-gz-gornje-posoje-v-breginju",
+          "by": {
+            "it": "Mitja Ivančič · Gasilska zveza Kobarid",
+            "en": "Mitja Ivančič · Kobarid Firefighting Association",
+            "sl": "Mitja Ivančič · Gasilska zveza Kobarid"
+          },
+          "date": {
+            "it": "Resoconto online, 2018",
+            "en": "Online report, 2018",
+            "sl": "Spletno poročilo, 2018"
+          },
+          "detail": {
+            "it": "Ricorda che Valentin e Marta Mazora iniziarono a raccogliere oggetti negli anni Ottanta e che il figlio Zdravko si unì negli anni Novanta.",
+            "en": "Reports that Valentin and Marta Mazora began collecting objects in the 1980s and that their son Zdravko joined them in the 1990s.",
+            "sl": "Navaja, da sta Valentin in Marta Mazora začela zbirati predmete v osemdesetih letih in da se jima je sin Zdravko pridružil v devetdesetih."
+          }
+        },
+        {
+          "id": "zborzbirk-guide-2015",
+          "title": "Vodnik po zbirkah Kulturna dediščina med Alpami in Krasom",
+          "url": "https://zborzbirk.zrc-sazu.si/Portals/18/publikacije/Vodnik_po_zbirkah_Kulturna_dediscina_med_Alpami_in_Krasom.pdf",
+          "by": {
+            "it": "Zborzbirk · ZRC SAZU",
+            "en": "Zborzbirk · ZRC SAZU",
+            "sl": "Zborzbirk · ZRC SAZU"
+          },
+          "date": {
+            "it": "Guida delle raccolte, 2015, p. 80",
+            "en": "Collection guide, 2015, p. 80",
+            "sl": "Vodnik po zbirkah, 2015, str. 80"
+          },
+          "detail": {
+            "it": "Descrive la raccolta di Breginj come conservazione di arredi delle case, utensili, abiti, libri e tradizioni orali; indica Zdravko Mazora come curatore.",
+            "en": "Describes the Breginj collection as preserving furniture from homes, tools, clothing, books and oral traditions; identifies Zdravko Mazora as curator.",
+            "sl": "Zbirko v Breginju opisuje kot zbirko pohištva iz nekdanjih domov, orodja, oblačil, knjig in ustnega izročila; kot kustosa navaja Zdravka Mazoro."
+          }
+        },
+        {
+          "id": "zborzbirk-kospe-2013",
+          "title": "Košpe",
+          "url": "https://zborzbirk.zrc-sazu.si/sl-si/zgodbeinpodobe/zgodbe",
+          "by": {
+            "it": "Zborzbirk · ZRC SAZU",
+            "en": "Zborzbirk · ZRC SAZU",
+            "sl": "Zborzbirk · ZRC SAZU"
+          },
+          "date": {
+            "it": "Storia documentata a Breginj il 28 febbraio 2013",
+            "en": "Story documented in Breginj on 28 February 2013",
+            "sl": "Zgodba, dokumentirana v Breginju 28. februarja 2013"
+          },
+          "detail": {
+            "it": "Il titolo reca «Valentin Mazora pripoveduje», ma il campo dei metadati «Pripoveduje/poje/govori» indica Zdravko Mazora. La storia descrive un paio di košpe per un bambino pastore di nove anni, troppo strette ma conservate in una vetrina. La voce non viene attribuita a una sola persona.",
+            "en": "The heading reads “Valentin Mazora pripoveduje”, but the “Pripoveduje/poje/govori” metadata field names Zdravko Mazora. The story describes košpe for a nine-year-old shepherd, too tight but kept in a display case. The voice is not assigned to one person.",
+            "sl": "V naslovu piše »Valentin Mazora pripoveduje«, v metapodatkovnem polju »Pripoveduje/poje/govori« pa je naveden Zdravko Mazora. Zgodba opisuje košpe za devetletnega pastirja: bili so pretesni, a so jih ohranili v vitrini. Pripovedi ne pripisujemo samo eni osebi."
+          }
+        },
+        {
+          "id": "martelanc-arhivi-2022-p106",
+          "title": "Občinski odbor za ugotavljanje in odpravo posledic potresa na Tolminskem. Arhivski dokumenti o obnovi Posočja po katastrofalnem potresu v letu 1976",
+          "url": "https://www.sistory.si/cdn/publikacije/51001-52000/51521/Arhivi_2022-1_Internet.pdf#page=106",
+          "by": {
+            "it": "Tanja Martelanc",
+            "en": "Tanja Martelanc",
+            "sl": "Tanja Martelanc"
+          },
+          "date": {
+            "it": "Arhivi, 45/1, 2022, p. 106",
+            "en": "Arhivi, 45/1, 2022, p. 106",
+            "sl": "Arhivi, 45/1, 2022, str. 106"
+          },
+          "detail": {
+            "it": "Data al 12 giugno 1976 l’istituzione del comitato comunale per accertare e affrontare le conseguenze del terremoto.",
+            "en": "Dates the establishment of the municipal committee to assess and address the earthquake’s consequences to 12 June 1976.",
+            "sl": "Navaja, da je bil občinski odbor za ugotavljanje in odpravo posledic potresa ustanovljen 12. junija 1976."
+          }
+        },
+        {
+          "id": "martelanc-arhivi-2022-p111-112",
+          "title": "Občinski odbor za ugotavljanje in odpravo posledic potresa na Tolminskem. Arhivski dokumenti o obnovi Posočja po katastrofalnem potresu v letu 1976",
+          "url": "https://www.sistory.si/cdn/publikacije/51001-52000/51521/Arhivi_2022-1_Internet.pdf#page=112",
+          "by": {
+            "it": "Tanja Martelanc",
+            "en": "Tanja Martelanc",
+            "sl": "Tanja Martelanc"
+          },
+          "date": {
+            "it": "Arhivi, 45/1, 2022, pp. 111–112, nota 24",
+            "en": "Arhivi, 45/1, 2022, pp. 111–112, note 24",
+            "sl": "Arhivi, 45/1, 2022, str. 111–112, op. 24"
+          },
+          "detail": {
+            "it": "Riferisce le segnature SI_PANG/0445, t. e. 207, n. 481/76 (9 agosto), e t. e. 208, nn. 605/76 (riunione il 23 e lettera il 25 agosto) e 719/76 (21 settembre). Gli originali non sono stati consultati.",
+            "en": "Cites archival references SI_PANG/0445, file 207, no. 481/76 (9 August), and file 208, nos. 605/76 (meeting on 23 and letter on 25 August) and 719/76 (21 September). The originals have not been consulted.",
+            "sl": "Navaja arhivske signature SI_PANG/0445, fasc. 207, št. 481/76 (9. avgust) ter fasc. 208, št. 605/76 (sestanek 23. in dopis 25. avgusta) in 719/76 (21. september). Izvirnikov nismo pregledali."
+          }
+        },
+        {
+          "title": "Stari del Breginja",
+          "by": "Lan G. · Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Stari_del_Breginja.jpg",
+          "date": {
+            "it": "21 luglio 2026",
+            "en": "21 July 2026",
+            "sl": "21. julij 2026"
+          },
+          "detail": {
+            "it": "La scheda dell’autore identifica il nucleo storico e data il paesaggio cinquant’anni dopo i terremoti del 1976.",
+            "en": "The photographer identifies the old part of the village. The photograph dates from fifty years after the 1976 earthquakes.",
+            "sl": "Avtor fotografije opredeli stari del vasi. Posnetek je nastal petdeset let po potresih leta 1976."
+          }
+        }
+      ],
+      "originals": [
+        {
+          "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3Adoc-BFGO945E",
+          "label": {
+            "it": "Apri la scheda del numero del Primorski dnevnik",
+            "en": "Open the Primorski dnevnik issue record",
+            "sl": "Odprite zapis številke Primorskega dnevnika"
+          },
+          "note": {
+            "it": "Il catalogo identifica il numero del 7 luglio 1976 e la p. 3. Il testo dell’articolo non è qui riprodotto.",
+            "en": "The catalogue identifies the 7 July 1976 issue and p. 3. The article text is not reproduced here.",
+            "sl": "Katalog navaja številko z dne 7. julija 1976 in str. 3. Besedila članka tukaj ne objavljamo."
+          }
+        },
+        {
+          "url": "https://euscreen.eu/euscreen-collections/item.html?id=EUS_4C706550AB574E02BDF5606132DCC4FC",
+          "label": {
+            "it": "Guarda il servizio TV del 13 maggio 1977 su EUscreen",
+            "en": "View the 13 May 1977 TV report on EUscreen",
+            "sl": "Oglejte si televizijski prispevek z dne 13. maja 1977 na EUscreenu"
+          },
+          "note": {
+            "it": "Il catalogo segnala copyright in corso; il video non è incorporato in questa pagina.",
+            "en": "The catalogue marks the footage as in copyright; the video is not embedded here.",
+            "sl": "Katalog navaja, da je posnetek avtorsko zaščiten; video ni vdelan na tej strani."
+          }
+        }
+      ],
+      "timeline": {
+        "sortDate": "1976-06-12",
+        "era": "frontiera",
+        "sourceUrl": "https://www.sistory.si/cdn/publikacije/51001-52000/51521/Arhivi_2022-1_Internet.pdf#page=106",
+        "when": {
+          "it": "12 giugno 1976",
+          "en": "12 June 1976",
+          "sl": "12. junij 1976"
+        },
+        "title": {
+          "it": "Tolmino istituisce il comitato per la ricostruzione",
+          "en": "Tolmin establishes an earthquake recovery committee",
+          "sl": "Tolmin ustanovi odbor za obnovo po potresu"
+        },
+        "description": {
+          "it": "Dopo la scossa principale del 6 maggio, l’assemblea comunale di Tolmino istituì un comitato per accertare e affrontare le conseguenze del terremoto. La data documenta l’avvio dell’organizzazione amministrativa; non fissa una decisione di demolire Bergogna.",
+          "en": "After the main shock on 6 May, the Tolmin municipal assembly established a committee to assess and address the earthquake’s consequences. The date records the start of the administrative response; it does not date a decision to demolish Breginj.",
+          "sl": "Po glavnem potresu 6. maja je občinska skupščina v Tolminu ustanovila odbor za ugotavljanje in odpravo posledic potresa. Datum potrjuje začetek upravnega ukrepanja, ne pa odločitve o rušenju Breginja."
+        },
+        "before": "slovenia"
+      }
+    },
+    {
+      "id": "breginj-kospe",
+      "placeId": "breginj",
+      "years": "2013",
+      "people": [],
+      "title": {
+        "it": "Le košpe del nonno",
+        "en": "A grandfather’s košpe",
+        "sl": "Dedove košpe"
+      },
+      "paragraphs": [
+        {
+          "it": "Una storia documentata a Bergogna il 28 febbraio 2013 segue un paio di košpe, scarpe da pastore con suola di legno e borchie, fatte dal nonno per un bambino di nove anni. Il racconto dice che erano troppo strette, ma furono conservate e messe in una vetrina. Il titolo attribuisce la voce a «Valentin Mazora pripoveduje»; i metadati indicano invece «Zdravko Mazora». Poiché i due campi divergono, il racconto dell’oggetto resta legato alla famiglia Mazora senza scegliere chi parlò.",
+          "en": "A story documented in Breginj on 28 February 2013 follows a pair of košpe, shepherd’s shoes with wooden soles and hobnails, made by a grandfather for a nine-year-old boy. The story says they were too tight but were kept in a display case. Its heading credits “Valentin Mazora pripoveduje”; the metadata instead names “Zdravko Mazora”. Since the two fields differ, the account of the object remains connected to the Mazora family without choosing who spoke.",
+          "sl": "Zgodba, dokumentirana v Breginju 28. februarja 2013, pripoveduje o paru košp, pastirskih čevljev z lesenim podplatom in žebljički, ki jih je ded izdelal za devetletnega dečka. Bili so pretesni, a so jih ohranili in postavili v vitrino. V naslovu piše »Valentin Mazora pripoveduje«, v metapodatkih pa je naveden »Zdravko Mazora«. Ker se podatka razlikujeta, zgodbo o predmetu povezujemo z družino Mazora, ne da bi izbrali govorca."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://zborzbirk.zrc-sazu.si/sl-si/zgodbeinpodobe/zgodbe"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "zborzbirk-kospe-2013",
+          "title": "Košpe",
+          "url": "https://zborzbirk.zrc-sazu.si/sl-si/zgodbeinpodobe/zgodbe",
+          "by": {
+            "it": "Zborzbirk · ZRC SAZU",
+            "en": "Zborzbirk · ZRC SAZU",
+            "sl": "Zborzbirk · ZRC SAZU"
+          },
+          "date": {
+            "it": "Storia documentata a Breginj il 28 febbraio 2013",
+            "en": "Story documented in Breginj on 28 February 2013",
+            "sl": "Zgodba, dokumentirana v Breginju 28. februarja 2013"
+          },
+          "detail": {
+            "it": "Il titolo reca «Valentin Mazora pripoveduje», ma il campo «Pripoveduje/poje/govori» indica Zdravko Mazora. La scheda non permette di risolvere la doppia attribuzione.",
+            "en": "The heading reads “Valentin Mazora pripoveduje”, but the “Pripoveduje/poje/govori” field names Zdravko Mazora. The record does not resolve the conflicting attribution.",
+            "sl": "V naslovu piše »Valentin Mazora pripoveduje«, v polju »Pripoveduje/poje/govori« pa je naveden Zdravko Mazora. Zapis ne razreši nasprotujočih si navedb."
+          }
+        }
+      ],
+      "originals": [
+        {
+          "url": "https://zborzbirk.zrc-sazu.si/sl-si/zgodbeinpodobe/zgodbe",
+          "label": {
+            "it": "Apri la storia delle košpe",
+            "en": "Open the košpe story",
+            "sl": "Odprite zgodbo o košpah"
+          },
+          "note": {
+            "it": "La pagina pubblica descrive l’oggetto ma non dichiara una licenza di riuso delle immagini; qui non viene riprodotta alcuna fotografia.",
+            "en": "The public page describes the object but gives no image reuse licence; no photograph is reproduced here.",
+            "sl": "Javna stran opisuje predmet, vendar ne navaja licence za ponovno uporabo fotografij; tukaj ne objavljamo nobene fotografije."
+          }
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "valentin-zdravko-mazora",
+      "name": "Valentin Zdravko Mazora",
+      "placeId": "breginj",
+      "otherPlaceIds": [],
+      "era": "frontiera",
+      "when": "1976",
+      "publishedOn": "2026-12-03",
+      "place": {
+        "it": "Bergogna",
+        "en": "Breginj, Slovenia",
+        "sl": "Breginj, Slovenija"
+      },
+      "title": {
+        "it": "Valentin Zdravko Mazora, la ricostruzione e la casa nuova",
+        "en": "Valentin Zdravko Mazora, rebuilding and a new home",
+        "sl": "Valentin Zdravko Mazora, obnova in novi dom"
+      },
+      "intro": {
+        "it": "Nel 1976 aveva trentasei anni e presiedeva la comunità locale. Quarant’anni dopo raccontò la scelta urgente di spostarsi nella nuova casa e ricordò i mesi in cui Bergogna fu ricostruita.",
+        "en": "He was thirty-six and chaired the local community in 1976. Forty years later, he described the urgent move into a new house and recalled the months when Breginj was rebuilt.",
+        "sl": "Leta 1976 je bil star šestintrideset let in je vodil krajevno skupnost. Štirideset let pozneje je pripovedoval o nujni selitvi v novo hišo in se spominjal obnove Breginja."
+      },
+      "headings": [
+        {
+          "it": "Un ricordo da presidente locale",
+          "en": "A local chair’s recollection",
+          "sl": "Spomin predsednika krajevne skupnosti"
+        },
+        {
+          "it": "La casa senza acqua",
+          "en": "The house without water",
+          "sl": "Hiša brez vode"
+        },
+        {
+          "it": "Raccogliere gli oggetti delle case",
+          "en": "Collecting objects from homes",
+          "sl": "Zbiranje predmetov iz hiš"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Nel 1976 Valentin Zdravko Mazora aveva trentasei anni ed era presidente della comunità locale di Bergogna. In un’intervista del 2016 ricordò la propria cronologia della ricostruzione: disse che la decisione di demolire era stata presa il 21 settembre e che le macchine erano arrivate il giorno seguente. È una memoria personale, pubblicata quarant’anni dopo gli eventi.",
+          "en": "In 1976 Valentin Zdravko Mazora was thirty-six and chaired Breginj’s local community. In a 2016 interview he gave his own chronology of rebuilding: he said demolition had been decided on 21 September and machinery arrived the next day. This is a personal memory published forty years after the events.",
+          "sl": "Valentin Zdravko Mazora je bil leta 1976 star šestintrideset let in predsednik krajevne skupnosti v Breginju. V intervjuju leta 2016 je predstavil svoj spomin na obnovo: odločitev o rušenju naj bi sprejeli 21. septembra, stroji pa naj bi prišli naslednji dan. Gre za osebni spomin, objavljen štirideset let po dogodkih."
+        },
+        {
+          "it": "Mazora raccontò che la sua famiglia era entrata nella nuova casa il 6 dicembre, quando l’acqua non era ancora arrivata. Giustificava la fretta con le piogge e il freddo, le case danneggiate e l’inverno alle porte. Questo passaggio spiega la scelta della famiglia di andare nella nuova abitazione; non è una motivazione ricavata dagli atti comunali.",
+          "en": "Mazora recalled that his family moved into the new house on 6 December, before the water supply was connected. He explained the urgency by the rain and cold, damaged homes and winter approaching. This is the family’s stated reason for moving into the new home, not a motive taken from municipal records.",
+          "sl": "Mazora se je spominjal, da se je njegova družina 6. decembra preselila v novo hišo, še preden je bila priključena voda. Nujnost je pojasnil z dežjem in mrazom, poškodovanimi hišami ter bližajočo se zimo. To je razlog, ki ga je družina navedla za selitev v novi dom, ne pa podatek iz občinskih dokumentov."
+        },
+        {
+          "it": "Negli anni Ottanta Valentin e sua moglie Marta iniziarono a raccogliere oggetti delle case di Bergogna. Lo ricorda un resoconto dell’associazione dei vigili del fuoco di Caporetto, scritto molti anni dopo. La raccolta familiare è dunque una storia distinta dal trasferimento del 1976: la prima riguarda la conservazione di oggetti, il secondo l’uscita da una casa danneggiata.",
+          "en": "In the 1980s Valentin and his wife Marta began collecting objects from Breginj’s homes. A report by the Kobarid Firefighting Association, written years later, records this work. The family collection is a separate story from the 1976 move: one concerns preserving objects, the other leaving a damaged home.",
+          "sl": "Valentin in njegova žena Marta sta v osemdesetih letih začela zbirati predmete iz breginjskih hiš. O tem poroča poznejši zapis Gasilske zveze Kobarid. Družinska zbirka je ločena zgodba od selitve leta 1976: zbiranje je pomenilo ohranjanje predmetov, selitev pa odhod iz poškodovanega doma."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.dnevnik.si/novice/lokalno/40-let-po-potresu-v-breginjskem-kotu-skozi-kamniti-zid-sem-videla-luno-2355907/"
+        ],
+        [
+          "https://www.dnevnik.si/novice/lokalno/40-let-po-potresu-v-breginjskem-kotu-skozi-kamniti-zid-sem-videla-luno-2355907/"
+        ],
+        [
+          "https://www.arhiv.gasilci-kobarid.si/index.php/component/content/article/1-zadnje-novice/847-sreanje-gasilskih-veteranov-bive-gz-gornje-posoje-v-breginju"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "Il ricordo di Valentin",
+          "en": "Valentin’s recollection",
+          "sl": "Valentinov spomin"
+        },
+        "body": {
+          "it": "L’articolo del 2016 raccoglie la memoria di Valentin Zdravko Mazora sulla decisione di demolire, la ricostruzione e il trasferimento della famiglia nella nuova casa. Le sue date sono attribuite a lui e restano distinte dai riferimenti archivistici.",
+          "en": "The 2016 article records Valentin Zdravko Mazora’s memory of the demolition decision, rebuilding and his family’s move into a new house. The dates are attributed to him and remain distinct from the archival references.",
+          "sl": "Članek iz leta 2016 objavlja spomin Valentina Zdravka Mazore na odločitev o rušenju, obnovo in selitev družine v novo hišo. Datumi so pripisani njemu in ostajajo ločeni od arhivskih navedb."
+        },
+        "sourceUrl": "https://www.dnevnik.si/novice/lokalno/40-let-po-potresu-v-breginjskem-kotu-skozi-kamniti-zid-sem-videla-luno-2355907/"
+      },
+      "sources": [
+        {
+          "id": "dnevnik-breginj-2016",
+          "title": "40 let po potresu v Breginjskem kotu: Skozi kamniti zid sem videla luno",
+          "url": "https://www.dnevnik.si/novice/lokalno/40-let-po-potresu-v-breginjskem-kotu-skozi-kamniti-zid-sem-videla-luno-2355907/",
+          "by": "Nataša Bucik Ozebek · Dnevnik",
+          "date": {
+            "it": "5 maggio 2016",
+            "en": "5 May 2016",
+            "sl": "5. maj 2016"
+          },
+          "detail": {
+            "it": "Parr. 14–15 e 23–25 del testo online: ruolo di Mazora, ricordo del trasferimento il 6 dicembre e motivazione legata alla stagione fredda e alle case danneggiate. La testimonianza è retrospettiva.",
+            "en": "Paras. 14–15 and 23–25 of the online text: Mazora’s role, his memory of moving on 6 December and his reasons concerning winter and damaged homes. This is a retrospective account.",
+            "sl": "Odst. 14–15 in 23–25 spletnega besedila: Mazorina vloga, spomin na selitev 6. decembra in razlogi, povezani z zimo ter poškodovanimi hišami. Gre za poznejše pričevanje."
+          }
+        },
+        {
+          "id": "ivancic-gz-kobarid-2018",
+          "title": "Srečanje gasilskih veteranov bivše GZ Gornje Posočje v Breginju",
+          "url": "https://www.arhiv.gasilci-kobarid.si/index.php/component/content/article/1-zadnje-novice/847-sreanje-gasilskih-veteranov-bive-gz-gornje-posoje-v-breginju",
+          "by": "Mitja Ivančič · Gasilska zveza Kobarid",
+          "date": {
+            "it": "Resoconto online, 2018",
+            "en": "Online report, 2018",
+            "sl": "Spletno poročilo, 2018"
+          },
+          "detail": {
+            "it": "Attribuisce a Valentin e Marta l’avvio della raccolta negli anni Ottanta.",
+            "en": "Credits Valentin and Marta with starting the collection in the 1980s.",
+            "sl": "Valentinu in Marti pripisuje začetek zbiranja v osemdesetih letih."
+          }
+        }
+      ],
+      "shareStudyImage": true
+    },
+    {
+      "id": "zdravko-mazora",
+      "name": "Zdravko Mazora",
+      "placeId": "breginj",
+      "otherPlaceIds": [],
+      "era": "frontiera",
+      "when": "1976",
+      "publishedOn": "2026-12-03",
+      "place": {
+        "it": "Bergogna",
+        "en": "Breginj, Slovenia",
+        "sl": "Breginj, Slovenija"
+      },
+      "title": {
+        "it": "Zdravko Mazora, un bambino e una raccolta di famiglia",
+        "en": "Zdravko Mazora, a child and a family collection",
+        "sl": "Zdravko Mazora, deček in družinska zbirka"
+      },
+      "intro": {
+        "it": "Nel 1976 era un bambino di dieci anni. Da adulto contribuì alla raccolta di oggetti delle vecchie case di Bergogna e divenne curatore della collezione locale.",
+        "en": "He was a ten-year-old child in 1976. As an adult, he joined the collection of objects from Breginj’s old homes and became curator of the local collection.",
+        "sl": "Leta 1976 je bil desetletni deček. Kot odrasel se je pridružil zbiranju predmetov iz starih breginjskih hiš in postal kustos krajevne zbirke."
+      },
+      "headings": [
+        {
+          "it": "Il denaro per la visita",
+          "en": "Money for a medical visit",
+          "sl": "Denar za zdravniški pregled"
+        },
+        {
+          "it": "Un lavoro di raccolta condiviso",
+          "en": "A shared collecting effort",
+          "sl": "Skupno zbirateljsko delo"
+        },
+        {
+          "it": "Custodire le case di Bergogna",
+          "en": "Preserving Breginj’s homes",
+          "sl": "Ohranjanje breginjskih domov"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Zdravko Mazora aveva dieci anni alla prima grande scossa del 6 maggio 1976. In un’intervista pubblicata quarant’anni dopo ricordò di essere corso fuori in pigiama e a piedi nudi, stringendo i soldi per una visita medica fissata al giorno seguente. Il racconto conserva un dettaglio infantile, non una registrazione contemporanea alla scossa.",
+          "en": "Zdravko Mazora was ten at the first major earthquake on 6 May 1976. In an interview published forty years later, he remembered running outside in his pyjamas and barefoot, clutching money for a medical visit scheduled for the next day. The account preserves a child’s detail, not a record made at the time of the quake.",
+          "sl": "Zdravko Mazora je bil ob prvem močnem potresu 6. maja 1976 star deset let. V intervjuju, objavljenem štirideset let pozneje, se je spominjal, da je v pižami in bos stekel iz hiše ter stiskal denar za zdravniški pregled, dogovorjen za naslednji dan. To je otroški spomin, ne zapis, nastal ob potresu."
+        },
+        {
+          "it": "Secondo il resoconto dei vigili del fuoco di Caporetto, Zdravko si unì negli anni Novanta al lavoro di raccolta avviato dai genitori. La fonte documenta la sua partecipazione, ma non assegna a lui la testimonianza sulle košpe: la pagina del progetto che racconta quelle scarpe attribuisce la voce in due modi diversi.",
+          "en": "According to the Kobarid Firefighting Association’s report, Zdravko joined the collecting work started by his parents in the 1990s. The source documents his participation, but it does not make him the speaker in the košpe story: that project page gives two different attributions.",
+          "sl": "Po poročilu Gasilske zveze Kobarid se je Zdravko v devetdesetih letih pridružil zbiranju, ki sta ga začela starša. Vir potrjuje njegovo sodelovanje, ne pripisuje pa mu pripovedi o košpah: stran projekta to zgodbo pripisuje dvema različnima osebama."
+        },
+        {
+          "it": "La guida Zborzbirk del 2015 lo indica come curatore della raccolta di Bergogna. Descrive mobili provenienti dalle vecchie case, utensili, abiti, libri e tradizioni orali. È una scheda della raccolta, non un inventario completo: permette di capire che la memoria del terremoto passa anche da oggetti conservati e racconti, senza ricondurli tutti a una singola famiglia.",
+          "en": "The 2015 Zborzbirk guide names him as curator of the Breginj collection. It describes furniture from old homes, tools, clothing, books and oral traditions. This is a collection profile, not a full inventory: it shows how earthquake memory also lives in preserved objects and stories, without attributing them all to one family.",
+          "sl": "Vodnik Zborzbirk iz leta 2015 ga navaja kot kustosa zbirke v Breginju. Opisuje pohištvo iz starih hiš, orodje, oblačila, knjige in ustno izročilo. To je opis zbirke, ne popoln inventar; pokaže, da se spomin na potres ohranja tudi v predmetih in pripovedih, ne da bi vse pripisali eni sami družini."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.dnevnik.si/novice/lokalno/40-let-po-potresu-v-breginjskem-kotu-skozi-kamniti-zid-sem-videla-luno-2355907/",
+          "https://potresi.arso.gov.si/doc/dokumenti/mocni_potresi/Mocni_potresi_1976_Furlanija.pdf#page=1"
+        ],
+        [
+          "https://www.arhiv.gasilci-kobarid.si/index.php/component/content/article/1-zadnje-novice/847-sreanje-gasilskih-veteranov-bive-gz-gornje-posoje-v-breginju",
+          "https://zborzbirk.zrc-sazu.si/sl-si/zgodbeinpodobe/zgodbe"
+        ],
+        [
+          "https://zborzbirk.zrc-sazu.si/Portals/18/publikacije/Vodnik_po_zbirkah_Kulturna_dediscina_med_Alpami_in_Krasom.pdf"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "Il ricordo di Zdravko bambino",
+          "en": "Zdravko’s childhood memory",
+          "sl": "Zdravkov spomin iz otroštva"
+        },
+        "body": {
+          "it": "Nel racconto pubblicato da Dnevnik nel 2016, Zdravko Mazora descrive l’uscita di casa durante la prima scossa del maggio 1976. La sua voce è distinta da quella del padre Valentin, riportata nello stesso articolo.",
+          "en": "In an account published by Dnevnik in 2016, Zdravko Mazora describes running outside during the first earthquake in May 1976. His account is distinct from his father Valentin’s, reported in the same article.",
+          "sl": "V pripovedi, ki jo je Dnevnik objavil leta 2016, Zdravko Mazora opisuje, kako je med prvim potresom maja 1976 stekel iz hiše. Njegova pripoved se razlikuje od očetove, ki jo objavlja isti članek."
+        },
+        "sourceUrl": "https://www.dnevnik.si/novice/lokalno/40-let-po-potresu-v-breginjskem-kotu-skozi-kamniti-zid-sem-videla-luno-2355907/"
+      },
+      "sources": [
+        {
+          "id": "dnevnik-breginj-2016",
+          "title": "40 let po potresu v Breginjskem kotu: Skozi kamniti zid sem videla luno",
+          "url": "https://www.dnevnik.si/novice/lokalno/40-let-po-potresu-v-breginjskem-kotu-skozi-kamniti-zid-sem-videla-luno-2355907/",
+          "by": "Nataša Bucik Ozebek · Dnevnik",
+          "date": {
+            "it": "5 maggio 2016",
+            "en": "5 May 2016",
+            "sl": "5. maj 2016"
+          },
+          "detail": {
+            "it": "Parr. 14–15 del testo online: l’età di Zdravko, l’uscita in pigiama e a piedi nudi e il denaro destinato alla visita medica.",
+            "en": "Paras. 14–15 of the online text: Zdravko’s age, running outside in pyjamas and barefoot, and the money intended for a medical visit.",
+            "sl": "Odst. 14–15 spletnega besedila: Zdravkova starost, tek iz hiše v pižami in bos ter denar za zdravniški pregled."
+          }
+        },
+        {
+          "id": "arso-1976-earthquakes",
+          "title": "Potres v Furlaniji 1976 · Močni potresi v Sloveniji",
+          "url": "https://potresi.arso.gov.si/doc/dokumenti/mocni_potresi/Mocni_potresi_1976_Furlanija.pdf#page=1",
+          "by": "Agencija Republike Slovenije za okolje (ARSO)",
+          "date": {
+            "it": "Dossier online sui terremoti del 1976, p. 1",
+            "en": "Online report on the 1976 earthquakes, p. 1",
+            "sl": "Spletno poročilo o potresih leta 1976, str. 1"
+          },
+          "detail": {
+            "it": "Data al 6 maggio la prima scossa principale del 1976.",
+            "en": "Dates the first main earthquake of 1976 to 6 May.",
+            "sl": "Prvi glavni potres leta 1976 datira na 6. maj."
+          }
+        },
+        {
+          "id": "ivancic-gz-kobarid-2018",
+          "title": "Srečanje gasilskih veteranov bivše GZ Gornje Posočje v Breginju",
+          "url": "https://www.arhiv.gasilci-kobarid.si/index.php/component/content/article/1-zadnje-novice/847-sreanje-gasilskih-veteranov-bive-gz-gornje-posoje-v-breginju",
+          "by": "Mitja Ivančič · Gasilska zveza Kobarid",
+          "date": {
+            "it": "Resoconto online, 2018",
+            "en": "Online report, 2018",
+            "sl": "Spletno poročilo, 2018"
+          },
+          "detail": {
+            "it": "Ricorda l’ingresso di Zdravko nella raccolta familiare negli anni Novanta.",
+            "en": "Records Zdravko joining the family collection in the 1990s.",
+            "sl": "Navaja, da se je Zdravko družinski zbirki pridružil v devetdesetih letih."
+          }
+        },
+        {
+          "id": "zborzbirk-guide-2015",
+          "title": "Vodnik po zbirkah Kulturna dediščina med Alpami in Krasom",
+          "url": "https://zborzbirk.zrc-sazu.si/Portals/18/publikacije/Vodnik_po_zbirkah_Kulturna_dediscina_med_Alpami_in_Krasom.pdf",
+          "by": "Zborzbirk · ZRC SAZU",
+          "date": {
+            "it": "Guida delle raccolte, 2015, p. 80",
+            "en": "Collection guide, 2015, p. 80",
+            "sl": "Vodnik po zbirkah, 2015, str. 80"
+          },
+          "detail": {
+            "it": "Indica Zdravko Mazora come curatore e descrive le categorie della raccolta.",
+            "en": "Names Zdravko Mazora as curator and describes the collection’s contents.",
+            "sl": "Zdravka Mazoro navaja kot kustosa in opisuje vsebino zbirke."
+          }
+        },
+        {
+          "id": "zborzbirk-kospe-2013",
+          "title": "Košpe",
+          "url": "https://zborzbirk.zrc-sazu.si/sl-si/zgodbeinpodobe/zgodbe",
+          "by": "Zborzbirk · ZRC SAZU",
+          "date": {
+            "it": "Storia documentata a Bergogna il 28 febbraio 2013",
+            "en": "Story documented in Breginj on 28 February 2013",
+            "sl": "Zgodba, dokumentirana v Breginju 28. februarja 2013"
+          },
+          "detail": {
+            "it": "La pagina attribuisce il racconto a «Valentin Mazora pripoveduje» nel titolo e a «Zdravko Mazora» nei metadati. Per questo la voce non è assegnata a una sola persona.",
+            "en": "The page credits “Valentin Mazora pripoveduje” in its heading and “Zdravko Mazora” in its metadata. The account is therefore not assigned to one person.",
+            "sl": "Stran v naslovu navaja »Valentin Mazora pripoveduje«, v metapodatkih pa »Zdravko Mazora«. Zato pripovedi ne pripisujemo samo eni osebi."
+          }
+        }
+      ],
+      "shareStudyImage": true
+    }
+  ]
+}

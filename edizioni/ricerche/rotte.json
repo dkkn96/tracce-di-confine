@@ -1232,7 +1232,28 @@
           "en": "L’Arena di Pola reports that certificates for a hundred hectares at Lazzaretto are handed out. Some of the families expected to benefit have yet to reach Sardinia.",
           "sl": "Po poročanju časopisa L’Arena di Pola so razdelili potrdila za sto hektarjev v kraju Lazzaretto. Nekatere od predvidenih družin na Sardinijo še niso prispele."
         }
-      }
+      },
+      "evidenceNote": {
+        "it": "Sulla pagina 2194 le cifre della relazione sono espresse in milioni di lire. La riga sugli alloggi porta 45 nella colonna di destra. Il totale di 437,6 in fondo somma anche stanziamenti per altre voci.",
+        "en": "On page 2194 the report gives amounts in millions of lire. The housing entry has 45 in the right-hand column. The total of 437.6 below includes allocations for other purposes.",
+        "sl": "Na strani 2194 so zneski v poročilu navedeni v milijonih lir. V desnem stolpcu vrstice za stanovanja je številka 45. Spodnji seštevek 437,6 vključuje tudi sredstva za druge namene."
+      },
+      "evidence": [
+        {
+          "label": {
+            "it": "La destinazione della spesa nelle parole del Ministero",
+            "en": "The ministry’s wording for the housing expenditure",
+            "sl": "Besedilo ministrstva o namenu sredstev za stanovanja"
+          },
+          "originalLang": "it",
+          "value": "Assegnazione per lavori di carattere urgente intesi alla riparazione di fabbricati in Fertilia (Alghero) destinati ad alloggi dei profughi giuliani",
+          "translation": {
+            "it": "Stanziamento per riparare con urgenza gli edifici di Fertilia destinati a ospitare i profughi giuliani.",
+            "en": "Allocation for urgent repairs to buildings in Fertilia (Alghero) intended to house refugees from the Julian March.",
+            "sl": "Sredstva za nujna popravila stavb v Fertilii (Alghero), namenjenih nastanitvi beguncev iz Julijske krajine."
+          }
+        }
+      ]
     }
   ],
   "people": [

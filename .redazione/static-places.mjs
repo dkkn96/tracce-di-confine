@@ -1,0 +1,250 @@
+import {readFile} from "node:fs/promises";
+import path from "node:path";
+
+function safeId(id) {
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id)) throw new Error("Unexpected place route " + id);
+  return id;
+}
+
+function unique(items) {
+  return [...new Set(items || [])];
+}
+
+function sourceMarkup(records, escapeHtml) {
+  const distinct = new Map(records.map(source => [JSON.stringify([source.url, source.title]), source]));
+  const rows = [...distinct.values()].map(source => {
+    if (!source?.url || !source?.title) throw new Error("A place bibliography entry needs a title and direct URL");
+    const title = `<a${source.localizedTitle ? "" : ' translate="no"'} href="${escapeHtml(source.url)}">${escapeHtml(source.title)}</a>`;
+    const author = source.by?.it || source.by;
+    const by = author ? ` · <span ${source.localizedBy || source.by?.it ? "data-original-names" : 'translate="no"'}>${escapeHtml(author)}</span>` : "";
+    const date = source.date ? ` · <span>${escapeHtml(source.date.it || source.date)}</span>` : "";
+    const note = typeof source.detail === "object" ? source.detail?.it : "";
+    return `<li>${title}${by}${date}${note ? `<p class="reference-origin">${escapeHtml(note)}</p>` : ""}</li>`;
+  }).join("\n");
+  return rows ? `<section class="place-bibliography"><h2>Fonti e bibliografia</h2><ul class="static-references">${rows}</ul></section>` : "";
+}
+
+function personList(ids, people, escapeHtml) {
+  return ids.map(id => {
+    const person = people[id];
+    if (!person) throw new Error("Missing place story " + id);
+    return `<li><a href="persone/${escapeHtml(id)}/index.html"><span translate="no">${escapeHtml(person.name)}</span><span>${escapeHtml(person.headline)}</span></a></li>`;
+  }).join("\n");
+}
+
+function studyList(items, escapeHtml) {
+  return (items || []).map(item => {
+    if (!item?.href || !item?.title) throw new Error("A place study link needs a title and URL");
+    return `<li><a href="${escapeHtml(item.href)}">${escapeHtml(item.title)}</a></li>`;
+  }).join("\n");
+}
+
+function linkedEntry([route, label], people, placeIds, escapeHtml) {
+  let href;
+  if (route.startsWith("persone/")) {
+    const id = route.slice("persone/".length);
+    href = people[id] ? `persone/${id}/index.html` : `index.html#${route}`;
+  } else if (route.startsWith("vite/")) {
+    const id = route.slice("vite/".length);
+    href = people[id] ? `persone/${id}/index.html` : `index.html#${route}`;
+  } else if (route.startsWith("luoghi/")) {
+    const id = route.slice("luoghi/".length);
+    href = placeIds.has(id) ? `luoghi/${id}/index.html` : `index.html#${route}`;
+  } else if (route.includes(".html")) {
+    href = route;
+  } else {
+    href = `index.html#${route}`;
+  }
+  return `<li><a href="${escapeHtml(href)}">${escapeHtml(label)}</a></li>`;
+}
+
+function mapContext(record, context, escapeHtml) {
+  const id = record.id;
+  const point = context.pointLinks.get(id);
+  if (point) {
+    return `<p><a class="text-action" href="${escapeHtml(point)}">Apri il punto esatto sulla carta</a></p>`;
+  }
+  if (record.mapHref) {
+    return `<p><a class="text-action" href="${escapeHtml(record.mapHref)}">Trova il luogo sulla carta dell’itinerario</a></p>`;
+  }
+  if (id === "servola") {
+    return `<p>Il punto di Trieste indica la città, non localizza il rione di Servola né il fondo Ograda.</p>
+      <p><a class="text-action" href="index.html#carta/luoghi/trieste">Trieste sulla carta, come contesto urbano</a></p>`;
+  }
+  if (id === "gracischie" || id === "pinguente") {
+    return `<p>Le carte dell’atlante non hanno un segnaposto dedicato per questa località.</p>
+      <p><a class="text-action" href="index.html#vite/istria-quarnaro">Vista d’Istria e Quarnaro per il contesto regionale</a></p>`;
+  }
+  if (id === "vienna" || id === "el-shatt") {
+    return `<p>Questo luogo è fuori dalle tre viste cartografiche dell’atlante.</p>
+      <p><a class="text-action" href="index.html#carta">Apri le carte dell’Adriatico orientale</a></p>`;
+  }
+  return `<p>Le carte dell’atlante non hanno un segnaposto dedicato per questa località.</p>
+      <p><a class="text-action" href="index.html#carta">Apri le carte dell’Adriatico orientale come contesto</a></p>`;
+}
+
+function socialShell(template, {baseHref, canonical, title, description, main, escapeHtml, type = "article"}) {
+  const metadata = [
+    `<meta property="og:type" content="${escapeHtml(type)}">`,
+    `<meta property="og:site_name" content="Tracce di confine">`,
+    `<meta property="og:locale" content="it_IT">`,
+    `<meta property="og:url" content="${escapeHtml(canonical)}">`,
+    `<meta property="og:title" content="${escapeHtml(title)}">`,
+    `<meta property="og:description" content="${escapeHtml(description)}">`,
+    `<meta name="description" content="${escapeHtml(description)}">`,
+  ].join("\n  ");
+  return template
+    .replace(/<link rel="canonical" href="[^"]*">/g, "")
+    .replace(/<base href="[^"]*">/g, "")
+    .replace(/<meta (?:property="og:[^"]+"|name="twitter:[^"]+")[^>]*>\s*/g, "")
+    .replace(/<meta name="description" content="[^"]*">/g, "")
+    .replace('<meta charset="utf-8">', `<meta charset="utf-8">\n  <base href="${escapeHtml(baseHref)}">\n  <link rel="canonical" href="${escapeHtml(canonical)}">`)
+    .replace('  <meta name="viewport"', `  ${metadata}\n  <meta name="viewport"`)
+    .replace(/<title>[^<]*<\/title>/, `<title>${escapeHtml(title)}</title>`)
+    .replace('<a class="brand" href="#inizio"', '<a class="brand" href="index.html"')
+    .replace('<a href="#inizio" class="foot-brand"', '<a href="index.html" class="foot-brand"')
+    .replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, "")
+    .replace(/<dialog\b[\s\S]*?<\/dialog>/g, "")
+    .replace(/<template id="home-template">[\s\S]*?<\/template>/g, "")
+    .replace(/\s*<noscript>[\s\S]*?<\/noscript>/g, "")
+    .replace('<main id="contenuto" tabindex="-1"></main>', main)
+    .replace(/[ \t]+$/gm, "");
+}
+
+function pageFor(template, rootAddress, record, context, escapeHtml) {
+  const id = safeId(record.id);
+  const canonical = new URL(`luoghi/${id}/`, rootAddress).href;
+  const title = `${record.name} · Tracce di confine`;
+  const description = String(record.description || record.intro || record.text || record.sections[0]?.paragraphs?.[0] || record.name).replace(/\s+/g," ").trim();
+  const primary = context.primaryPeople;
+  const secondary = context.secondaryPeople;
+  const stories = [
+    primary.length ? `<details class="place-related-stories"><summary>Biografie collegate <span>(${primary.length})</span></summary><ul class="entry-links">${personList(primary,context.people,escapeHtml)}</ul></details>` : "",
+    secondary.length ? `<details class="place-mentioned-stories"><summary>Luogo citato in altre biografie <span>(${secondary.length})</span></summary><ul class="entry-links">${personList(secondary,context.people,escapeHtml)}</ul></details>` : "",
+  ].filter(Boolean).join("\n");
+  const relatedLinks = (record.links || []).map(link => linkedEntry(link,context.people,context.placeIds,escapeHtml));
+  const entries = relatedLinks.length ? `<section class="place-related-links"><h2>Nella storia del luogo</h2><ul class="entry-links">${relatedLinks.join("\n")}</ul></section>` : "";
+  const studies = studyList(context.studies,escapeHtml);
+  const guideSection = studies ? `<section class="place-related-links"><h2>Studi e fonti sul luogo</h2><ul class="entry-links">${studies}</ul></section>` : "";
+  const map = mapContext(record,context,escapeHtml);
+  const dynamic = context.interactive ? `<section class="place-related-links"><h2>Nell’atlante interattivo</h2><p><a href="index.html#luoghi/${escapeHtml(id)}">Apri la scheda interattiva</a></p></section>` : "";
+  const related = `<aside class="article-related">
+    ${stories ? `<section class="place-related-links"><h2>Storie collegate</h2>${stories}</section>` : ""}
+    ${guideSection}${entries}
+    <section class="place-map-context"><h2>Il luogo sulla carta</h2>${map}</section>${dynamic}
+    <p><a class="text-action" href="luoghi/index.html">Torna all’indice dei luoghi</a></p>
+  </aside>`;
+  const references = sourceMarkup(context.sources,escapeHtml);
+  const article = `<article class="wrap inner-page static-place-page" data-place-id="${escapeHtml(id)}">
+    <nav class="crumbs" aria-label="Posizione"><a href="index.html">Atlante</a><span aria-hidden="true">/</span><a href="luoghi/index.html">Luoghi</a><span aria-hidden="true">/</span><span aria-current="page">${escapeHtml(record.name)}</span></nav>
+    <div class="atlas-reader"><div><header class="essay-head"><p class="micro overline">${escapeHtml(record.region || record.contextLabel || "Luogo citato nell’atlante")}</p><h1 tabindex="-1">${escapeHtml(record.name)}</h1>${record.description ? `<p class="lead">${escapeHtml(record.description)}</p>` : ""}</header>
+      ${record.sections.map(section => `<section class="essay-section">${section.title ? `<h2>${escapeHtml(section.title)}</h2>` : ""}${(section.paragraphs || [section.text]).filter(Boolean).map(text => `<p>${escapeHtml(text)}</p>`).join("\n")}</section>`).join("\n")}
+      ${references}</div>${related}</div>
+  </article>`;
+  return {path:`luoghi/${id}/index.html`, html:socialShell(template,{baseHref:"../../index.html",canonical,title,description,main:`<main id="contenuto" tabindex="-1">${article}</main>`,escapeHtml})};
+}
+
+function indexFor(template, rootAddress, records, escapeHtml) {
+  const canonical = new URL("luoghi/",rootAddress).href;
+  const title = "Luoghi da esplorare · Tracce di confine";
+  const description = "Questa guida raccoglie i luoghi che compaiono nelle storie, nei documenti e nei percorsi di ricerca dell’atlante.";
+  const cards = records.slice().sort((a,b) => a.name.localeCompare(b.name,"it")).map(record => {
+    const context = record.region || record.contextLabel || "Luogo citato nell’atlante";
+    return `<a href="luoghi/${escapeHtml(record.id)}/index.html"><strong>${escapeHtml(record.name)}</strong><span>${escapeHtml(context)}</span></a>`;
+  }).join("\n");
+  const main = `<main id="contenuto" class="wrap inner-page" tabindex="-1"><article class="static-place-index">
+    <nav class="crumbs" aria-label="Posizione"><a href="index.html">Atlante</a><span aria-hidden="true">/</span><span aria-current="page">Luoghi</span></nav>
+    <header class="essay-head"><p class="micro overline">Dal 1800 a oggi</p><h1 tabindex="-1">Luoghi da esplorare</h1><p class="lead">${escapeHtml(description)}</p></header>
+    <div class="place-list">${cards}</div>
+    <p class="place-map-context"><a class="text-action" href="index.html#carta">Apri le carte dell’Adriatico orientale</a></p>
+  </article></main>`;
+  return {path:"luoghi/index.html",html:socialShell(template,{baseHref:"../index.html",canonical,title,description,main,escapeHtml,type:"website"})};
+}
+
+export async function staticPlacePages({template,rootAddress,site,places,people,sources,satelliteMap,storyGulfMap,storyRegionalMap,placeStudyGuides,researchPlaceNames,escapeHtml}) {
+  const ids = new Set(Object.keys(places));
+  for (const person of Object.values(people)) {
+    if (person.placeId) ids.add(person.placeId);
+    for (const id of person.otherPlaceIds || []) ids.add(id);
+  }
+  for (const id of Object.keys(placeStudyGuides || {})) ids.add(id);
+  const uniqueIds = [...ids].sort();
+  if (!uniqueIds.length) throw new Error("No places available to publish");
+
+  const research = JSON.parse(await readFile(path.join(site,"edizioni/ricerche/servola.json"),"utf8"));
+  const peopleByPlace = new Map(uniqueIds.map(id => [id,{primary:[],secondary:[]} ]));
+  for (const [personId,person] of Object.entries(people)) {
+    if (peopleByPlace.has(person.placeId)) peopleByPlace.get(person.placeId).primary.push(personId);
+    for (const id of person.otherPlaceIds || []) if (peopleByPlace.has(id)) peopleByPlace.get(id).secondary.push(personId);
+  }
+  const pointLinks = new Map();
+  for (const [map, route] of [[storyRegionalMap,"#vite/istria-quarnaro/"],[storyGulfMap,"#vite/golfo/"],[satelliteMap,"#carta/luoghi/"]]) {
+    for (const spot of map.spots) pointLinks.set(spot.id, "index.html" + route + spot.id);
+  }
+  const knownIds = new Set(uniqueIds);
+  const guides = placeStudyGuides || {};
+  const records = [];
+  const pages = [];
+
+  for (const id of uniqueIds) {
+    const place = places[id];
+    let record;
+    let refs = [];
+    if (place) {
+      record = {id,name:place.name,region:place.region,years:place.years,description:place.intro || "",text:place.text || "",links:place.links || [],mapHref:place.mapHref,sections:[{title:place.years,text:place.text || ""}]};
+      refs = (place.refs || []).map(ref => {
+        const source = sources[ref];
+        if (!source) throw new Error(`Missing place reference ${ref} (${id})`);
+        return source;
+      });
+    } else if (id === "servola") {
+      const chapters = new Map((research.chapters || []).map(chapter => [chapter.id,chapter]));
+      const mapChapter = chapters.get("ograda-na-karti");
+      const propertyChapter = chapters.get("ograda-muro");
+      if (!mapChapter || !propertyChapter) throw new Error("The Servola guide no longer has the Ograda chapters");
+      record = {
+        id,name:"Servola",contextLabel:"Luogo descritto in uno studio d’archivio",description:research.intro.it,
+        sections:[mapChapter,propertyChapter].map(chapter => ({title:chapter.title.it,paragraphs:[...(chapter.paragraphs || []).slice(0,2).map(paragraph => paragraph.it)]})),
+      };
+      refs = [mapChapter.sources,propertyChapter.sources].flat().filter(Boolean);
+    } else {
+      const details = {
+        gracischie:{person:"marija-franca",section:0,name:"Gracischie"},
+        pinguente:{person:"marija-franca",section:1,name:"Pinguente"},
+        vienna:{person:"max-fabiani",section:0,name:"Vienna"},
+      }[id];
+      if (details) {
+        const person = people[details.person];
+        const section = person?.sections?.[details.section];
+        if (!person || !section || !(person.otherPlaceIds || []).includes(id)) throw new Error(`The biographical reference for ${id} changed`);
+        record = {id,name:details.name,contextLabel:"Luogo citato in una biografia",description:"",sections:[{title:section.title,paragraphs:[section.text]}]};
+        refs = (section.refs || []).map(ref => {
+          const source = sources[ref];
+          if (!source) throw new Error(`Missing place reference ${ref} (${id})`);
+          return source;
+        });
+      } else {
+        const linkedPeople = Object.values(people).filter(person => person.placeId === id || (person.otherPlaceIds || []).includes(id));
+        if (!linkedPeople.length && !(guides[id] || []).length) throw new Error("No verified source record or linked story for place " + id);
+        const aliases = researchPlaceNames?.[id];
+        const name = Array.isArray(aliases) ? aliases[0] : typeof aliases === "string" ? aliases : id.split("-").map(part => part.charAt(0).toUpperCase() + part.slice(1)).join(" ");
+        record = {id,name,contextLabel:"Luogo citato nell’atlante",description:"",sections:[]};
+      }
+    }
+    const relation = peopleByPlace.get(id);
+    record.links ||= [];
+    records.push(record);
+    const context = {
+      people,
+      primaryPeople:unique(relation.primary).sort((a,b)=>people[a].name.localeCompare(people[b].name,"it")),
+      secondaryPeople:unique(relation.secondary).filter(personId=>!relation.primary.includes(personId)).sort((a,b)=>people[a].name.localeCompare(people[b].name,"it")),
+      studies:guides[id] || [],
+      sources:refs,
+      placeIds:knownIds,
+      pointLinks,
+      interactive:Boolean(place),
+    };
+    pages.push(pageFor(template,rootAddress,record,context,escapeHtml));
+  }
+  return [indexFor(template,rootAddress,records,escapeHtml), ...pages];
+}

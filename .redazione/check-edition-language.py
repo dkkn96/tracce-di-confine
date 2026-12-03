@@ -24,6 +24,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 from typing import Iterable
 
+from site_paths import edition_pages
+
 
 SITE = Path(__file__).resolve().parents[1]
 LANGS = ("en", "sl")
@@ -582,7 +584,7 @@ def runtime_control_findings(root: Path) -> list[Finding]:
 def collect_ui_source_keys(root: Path) -> set[str]:
     """Read UI labels from Italian source pages so short dictionary mistakes count."""
     keys: set[str] = set()
-    for path in sorted(p for p in root.rglob("index.html") if p.relative_to(root).parts[0] not in {"en", "sl", ".git"}):
+    for path in edition_pages(root):
         try:
             tree = parse_html(path)
         except (OSError, UnicodeError):
@@ -714,12 +716,12 @@ def static_findings(root: Path, tables: dict[str, dict[str, str]], protected: se
     counts: dict[str, int] = {}
     source_root = root
     city_titles = tuple(item for item in protected if len(words(item)) >= 2 and SLOVENE_PLACE_LEAK.search(item))
-    source_paths = sorted(p for p in source_root.rglob("index.html") if p.relative_to(source_root).parts[0] not in {"en", "sl", ".git"})
+    source_paths = edition_pages(source_root)
     source_routes = {p.relative_to(source_root).as_posix() for p in source_paths}
     edition_routes: dict[str, set[str]] = {}
     for lang in LANGS:
         base = root / lang
-        edition_paths = sorted(base.rglob("index.html")) if base.is_dir() else []
+        edition_paths = edition_pages(base)
         edition_routes[lang] = {p.relative_to(base).as_posix() for p in edition_paths}
         counts[lang] = len(edition_paths)
         missing = sorted(source_routes - edition_routes[lang])
@@ -905,7 +907,7 @@ def main(argv: list[str] | None = None) -> int:
         tables = {lang: translation_table(root / "edizioni" / f"testi-{lang}.js") for lang in LANGS}
         protected = catalog_protected_values(root)
         protected.update(collect_source_quote_values(root))
-        source_paths = sorted(p for p in root.rglob("index.html") if p.relative_to(root).parts[0] not in {"en", "sl", ".git"})
+        source_paths = edition_pages(root)
         for path in source_paths:
             try:
                 protected.update(collect_protected_page_text(parse_html(path)))
@@ -926,7 +928,7 @@ def main(argv: list[str] | None = None) -> int:
 
     unique = {finding.key(): finding for finding in findings}
     findings = sorted(unique.values(), key=lambda item: (item.language, item.category, item.location, item.message))
-    route_counts = {"source": len([p for p in root.rglob("index.html") if p.relative_to(root).parts[0] not in {"en", "sl", ".git"}]), **counts}
+    route_counts = {"source": len(edition_pages(root)), **counts}
     summary = {
         "root": str(root),
         "routes": route_counts,

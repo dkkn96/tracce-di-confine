@@ -463,6 +463,7 @@ async function waitForStoryPlaceIndex(page, lang, scale) {
   const creditsLabel = { it:'Fonti della carta', en:'Map sources', sl:'Viri zemljevida' }[lang];
   assert.equal((await credits.locator('summary').textContent()).trim(), creditsLabel);
   assert.equal(await credits.locator('a[href="https://doi.org/10.12770/36821cff-56db-4e96-8426-ddfe68240c4b"]').count(), 1);
+  assert.equal(await credits.locator('a[href="https://doi.org/10.5281/zenodo.7254221"]').count(), 1);
   const alt = await page.locator('#story-map img').getAttribute('alt');
   const altPrefix = captionPrefix;
   assert.ok(alt.startsWith(altPrefix), lang + ' ' + scale + ' map image description uses the wrong language: ' + alt);
@@ -1524,6 +1525,70 @@ async function checkFranjaJourney(browser, lang) {
   }
 }
 
+async function checkStaticPlaceJourney(browser, lang) {
+  const root = ROUTES[lang].home.replace('index.html', '');
+  const names = {it:'Bergogna',en:'Breginj / Bergogna',sl:'Breginj'};
+  const context = await browser.newContext({javaScriptEnabled:false, viewport:{width:375,height:812}, locale:lang});
+  const network = makeNetworkPolicy(context);
+  const page = await context.newPage();
+  instrument(page);
+  try {
+    await open(page, root + 'video/i-mamuli-del-23/index.html');
+    await page.locator('.masthead nav a[href$="luoghi/index.html"]').click();
+    await assertRoute(page, root + 'luoghi/index.html', 'Place directory without JavaScript');
+    const places = page.locator('.static-place-index .place-list > a');
+    assert.ok(await places.count() >= 45);
+    await places.filter({has:page.locator('strong', {hasText:names[lang]})}).click();
+    await assertRoute(page, root + 'luoghi/breginj/index.html', 'Place detail without JavaScript');
+    assert.equal((await page.locator('main h1').innerText()).trim(), names[lang]);
+    assert.equal(await page.title(), names[lang] + ' · Tracce di confine');
+    assert.equal(await page.locator('meta[property="og:title"]').getAttribute('content'), await page.title());
+    await assertNoHorizontalOverflow(page, 'Place page', 375);
+    await page.locator('.place-related-stories summary').click();
+    const father = page.locator('a[href="persone/valentin-zdravko-mazora/index.html"]').first();
+    const son = page.locator('a[href="persone/zdravko-mazora/index.html"]').first();
+    assert.ok(await father.isVisible() && await son.isVisible());
+    await son.click();
+    await assertRoute(page, root + 'persone/zdravko-mazora/index.html', 'Distinct second generation');
+    assert.deepEqual(network.external, []);
+    return 'Film → place directory → Breginj → biography, without JavaScript';
+  } finally {
+    await context.close();
+  }
+}
+
+async function checkSourceSearch(browser, lang) {
+  const route = ROUTES[lang].home.replace('index.html', 'ricerca/index.html');
+  const labels = { it:'Dove compare questa fonte', en:'Where this source appears', sl:'Kje je naveden ta vir' };
+  const context = await browser.newContext({ viewport:{ width:375, height:812 }, locale:lang, serviceWorkers:'block' });
+  const network = makeNetworkPolicy(context);
+  const page = await context.newPage();
+  instrument(page);
+  try {
+    await open(page, route + '?q=Gospodarstvo&type=source');
+    const titles = page.getByRole('link', {name:'Gospodarstvo', exact:true});
+    await titles.first().waitFor();
+    assert.equal(await titles.count(), 4, 'The issue and three distinct page links remain individually searchable');
+    const list = page.locator('#search-results .search-citations').first();
+    const summary = list.locator('summary');
+    assert.equal(await summary.innerText(), labels[lang] + ' (2)');
+    await summary.click();
+    const person = list.getByRole('link', {name:'Rudolf Leban',exact:true});
+    const chapter = list.locator('a[href*="#fonte-gorizia-buenos-aires-"]');
+    assert.equal(await person.count(), 1);
+    assert.equal(await chapter.count(), 1);
+    await assertNoHorizontalOverflow(page, 'Citations in search', 375);
+    const expected = new URL(await chapter.getAttribute('href'), page.url());
+    await chapter.click();
+    await assertFragmentRoute(page, expected.pathname, expected.hash, 'Cited chapter');
+    assert.equal(await page.locator(expected.hash).count(), 1);
+    assert.deepEqual(network.external, []);
+    return 'Source occurrences grouped, distinct scanned pages retained, chapter anchor reached';
+  } finally {
+    await context.close();
+  }
+}
+
 async function checkTimelineSearch(browser, lang) {
   const route = ROUTES[lang].home.replace('index.html','cronologia/index.html');
   const label = {it:'Trova un evento',en:'Find an event',sl:'Poiščite dogodek'}[lang];
@@ -1607,6 +1672,8 @@ async function main() {
       await check(`Responsive routes ${lang.toUpperCase()}`, () => checkResponsive(browser, lang));
       await check(`Story map name search ${lang.toUpperCase()} · responsive, aliases, clear and Franja`, () => checkStoryPlaceSearch(browser, lang));
       await check(`Timeline search ${lang.toUpperCase()} · dates, place aliases, sharing and print`, () => checkTimelineSearch(browser, lang));
+      await check(`Source search ${lang.toUpperCase()} · grouped citations and distinct scans`, () => checkSourceSearch(browser, lang));
+      await check(`Static places ${lang.toUpperCase()} · phone, localized header and two biographies`, () => checkStaticPlaceJourney(browser, lang));
       await check(`Newspaper chapter ${lang.toUpperCase()} · index, language and responsive layout`, () => checkNewspapersChapter(browser, lang));
       await check(`Cerkno → Franja → hospital ${lang.toUpperCase()} · player and responsive layout`, () => checkFranjaJourney(browser, lang));
       await check(`Claudio Bronzin ${lang.toUpperCase()} · 14:21 player, archive PDF and stale links`, () => checkBronzinMedia(browser, lang));

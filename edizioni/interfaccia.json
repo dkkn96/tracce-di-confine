@@ -1125,9 +1125,14 @@
     "sl": "Podatki o reliefu in morskem dnu so iz zbirke"
   },
   {
-    "it": "Le terre emerse sono disegnate su dati",
-    "en": "Land areas use data from",
-    "sl": "Kopenske površine so prikazane po podatkih zbirke"
+    "it": "La distinzione tra terra e acqua segue",
+    "en": "Land and water are distinguished using",
+    "sl": "Kopno in vodne površine so razločene po podatkih zbirke"
+  },
+  {
+    "it": "Dove manca la copertura satellitare si usano i dati di",
+    "en": "Areas outside the satellite coverage use data from",
+    "sl": "Na območjih brez satelitskih podatkov so uporabljeni podatki zbirke"
   },
   {
     "it": "La linea di costa al livello medio del mare proviene da",
@@ -1138,5 +1143,140 @@
     "it": "La carta è destinata all’orientamento storico. Non usarla per la navigazione.",
     "en": "This map is for historical reference. Do not use it for navigation.",
     "sl": "Zemljevid je namenjen zgodovinskemu pregledu. Ne uporabljajte ga za navigacijo."
+  },
+  {
+    "it": "Questa guida raccoglie i luoghi che compaiono nelle storie, nei documenti e nei percorsi di ricerca dell’atlante.",
+    "en": "This guide brings together places found in the atlas’s biographies, documents and research guides.",
+    "sl": "Ta vodnik združuje kraje, ki nastopajo v biografijah, dokumentih in raziskovalnih vodnikih atlasa."
+  },
+  {
+    "it": "Luogo citato in una biografia",
+    "en": "Place mentioned in a biography",
+    "sl": "Kraj, omenjen v biografiji"
+  },
+  {
+    "it": "Luogo descritto in uno studio d’archivio",
+    "en": "Place described in an archival study",
+    "sl": "Kraj, opisan v arhivski študiji"
+  },
+  {
+    "it": "Luogo citato nell’atlante",
+    "en": "Place mentioned in the atlas",
+    "sl": "Kraj, omenjen v atlasu"
+  },
+  {
+    "it": "Storie collegate",
+    "en": "Related biographies",
+    "sl": "Povezane biografije"
+  },
+  {
+    "it": "Biografie collegate",
+    "en": "Related biographies",
+    "sl": "Povezane biografije"
+  },
+  {
+    "it": "Luogo citato in altre biografie",
+    "en": "Place mentioned in other biographies",
+    "sl": "Kraj, omenjen v drugih biografijah"
+  },
+  {
+    "it": "Studi e fonti sul luogo",
+    "en": "Research and sources on this place",
+    "sl": "Študije in viri o kraju"
+  },
+  {
+    "it": "Nella storia del luogo",
+    "en": "In the history of this place",
+    "sl": "V zgodovini kraja"
+  },
+  {
+    "it": "Il luogo sulla carta",
+    "en": "The place on the map",
+    "sl": "Kraj na zemljevidu"
+  },
+  {
+    "it": "Apri il punto esatto sulla carta",
+    "en": "Open this exact point on the map",
+    "sl": "Odprite točno točko na zemljevidu"
+  },
+  {
+    "it": "Le carte dell’atlante non hanno un segnaposto dedicato per questa località.",
+    "en": "The atlas maps have no dedicated marker for this place.",
+    "sl": "Zemljevidi atlasa za ta kraj nimajo posebne oznake."
+  },
+  {
+    "it": "Vista d’Istria e Quarnaro per il contesto regionale",
+    "en": "Istria and Kvarner view for regional context",
+    "sl": "Pogled na Istro in Kvarner za regionalni okvir"
+  },
+  {
+    "it": "Il punto di Trieste indica la città, non localizza il rione di Servola né il fondo Ograda.",
+    "en": "The Trieste point marks the city; it does not locate the Servola neighbourhood or the Ograda property.",
+    "sl": "Točka za Trst označuje mesto; ne umešča četrti Škedenj ali posesti Ograda."
+  },
+  {
+    "it": "Trieste sulla carta, come contesto urbano",
+    "en": "Trieste on the map as urban context",
+    "sl": "Trst na zemljevidu kot mestni okvir"
+  },
+  {
+    "it": "Questo luogo è fuori dalle tre viste cartografiche dell’atlante.",
+    "en": "This place falls outside the atlas’s three map views.",
+    "sl": "Ta kraj je zunaj treh kartografskih prikazov atlasa."
+  },
+  {
+    "it": "Apri le carte dell’Adriatico orientale",
+    "en": "Open the eastern Adriatic maps",
+    "sl": "Odprite zemljevide vzhodnega Jadrana"
+  },
+  {
+    "it": "Apri le carte dell’Adriatico orientale come contesto",
+    "en": "Open the eastern Adriatic maps for context",
+    "sl": "Odprite zemljevide vzhodnega Jadrana za širši okvir"
+  },
+  {
+    "it": "Apri la scheda interattiva",
+    "en": "Open the interactive atlas entry",
+    "sl": "Odprite interaktivni zapis v atlasu"
+  },
+  {
+    "it": "Apri la scheda del luogo",
+    "en": "Open the place page",
+    "sl": "Odprite stran kraja"
+  },
+  {
+    "it": "Torna all’indice dei luoghi",
+    "en": "Back to the places index",
+    "sl": "Nazaj na seznam krajev"
+  },
+  {
+    "it": "1935 · Nascita di Fulvio Tomizza",
+    "en": "1935 · Fulvio Tomizza’s birthplace",
+    "sl": "1935 · Rojstni kraj Fulvia Tomizze"
+  },
+  {
+    "it": "1960 · Il titolo del primo romanzo",
+    "en": "1960 · The title of the first novel",
+    "sl": "1960 · Naslov prvega romana"
+  },
+  {
+    "it": "1882–1891 · scuola nautica; stazione meteorologica dal 1887",
+    "en": "1882–1891 · nautical school; meteorological station from 1887",
+    "sl": "1882–1891 · pomorska šola; meteorološka postaja od leta 1887"
+  },
+  {
+    "it": "1901–1910 · Osservatorio meteorologico sul Grič 3",
+    "en": "1901–1910 · meteorological observatory at Grič 3",
+    "sl": "1901–1910 · meteorološki observatorij na Griču 3"
+  },
+  {
+    "it": "1857 · luogo di nascita",
+    "en": "1857 · place of birth",
+    "sl": "1857 · rojstni kraj"
+  },
+  {
+    "it": "Nell’atlante interattivo",
+    "en": "In the interactive atlas",
+    "sl": "V interaktivnem atlasu"
   }
 ]

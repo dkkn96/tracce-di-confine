@@ -43,6 +43,7 @@ const satelliteMap = {
     {id:"bukovica",label:"Boccavizza",mapLabels:{it:"Boccavizza",sl:"Bukovica",en:"Bukovica / Boccavizza"},mapLabelLines:{en:["Bukovica /","Boccavizza"]},lon:13.66935,lat:45.90043,lx:22,ly:16,align:"end",mobile:{lx:50,ly:22,align:"center"}},
     {id:"borovnica",label:"Borovnica",lon:14.36444,lat:45.91752,lx:48,ly:8,align:"start",mobile:{lx:98.5,ly:4,align:"end"}},
     {id:"cerkno",label:"Circhina",mapLabels:{it:"Circhina",sl:"Cerkno",en:"Cerkno / Circhina"},lon:13.9833333,lat:46.1166667,lx:36,ly:10,align:"start",mobile:{lx:50,ly:14.2,align:"center"}},
+    {id:"breginj",label:"Bergogna",mapLabels:{it:"Bergogna",sl:"Breginj",en:"Breginj / Bergogna"},mapLabelLines:{en:["Breginj /","Bergogna"]},lon:13.42778,lat:46.26472,lx:24,ly:2,align:"center",mobile:{lx:50,ly:3,align:"center"},mapEdge:{it:"presso il margine nord della carta",en:"near the northern edge of the map",sl:"ob severnem robu zemljevida"}},
     {id:"trieste",label:"Trieste",lon:13.7685138889,lat:45.6493166667,lx:34,ly:17,align:"start",mobile:{lx:1.5,ly:34.6,align:"start"}},
     {id:"padriciano",label:"Padriciano / Padriče",mapLabels:{it:"Padriciano",sl:"Padriče",en:"Padriciano / Padriče"},mapLabelLines:{en:["Padriciano /","Padriče"]},lon:13.8433522,lat:45.6556425,lx:31,ly:12,align:"center",mobile:{lx:49,ly:35,align:"center"}},
     {id:"basovizza",label:"Basovizza / Bazovica",mapLabels:{it:"Basovizza",sl:"Bazovica",en:"Basovizza"},lon:13.8639,lat:45.6439,lx:52,ly:19,align:"start",mobile:{lx:98.5,ly:28,align:"end"}},
@@ -152,11 +153,13 @@ function mapMarkerControls(spots,{positionFor,hrefFor} = {}) {
   const controls=[];
   for (const spot of spots) {
     const position=positionFor ? positionFor(spot) : storyPosition(spot,satelliteMap.bounds);
-    const name=places[spot.id]?.name||spot.label;
+    const name=places[spot.id]?.name||spot.mapLabels?.[document.documentElement.lang]||spot.label;
     const translatedName=t(name);
+    const edgeNote=spot.mapEdge?.[document.documentElement.lang];
+    const accessibleName=edgeNote ? translatedName+'. '+edgeNote : translatedName;
     controls.push('<a class="map-point-hit" data-map-place-id="'+escapeText(spot.id)+'" href="'+
       escapeText(hrefFor(spot))+'" style="left:'+position.x+'%;top:'+position.y+'%" aria-label="'+
-      escapeText(t("Scheda del luogo"))+': '+escapeText(translatedName)+'"></a>');
+      escapeText(t("Scheda del luogo"))+': '+escapeText(accessibleName)+'"></a>');
   }
   return controls.join("");
 }

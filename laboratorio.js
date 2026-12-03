@@ -311,7 +311,7 @@ function eraRows() {
   return Object.entries(eras).map(([id,era]) => `<a class="era-row" href="#atlante/${id}"><span class="era-date">${era.dates}</span><strong>${era.title}</strong></a>`).join("");
 }
 function placeRows() {
-  return Object.entries(places).map(([id,place]) => `<a href="#luoghi/${id}"><strong>${place.name}</strong><span>${place.region}</span></a>`).join("");
+  return Object.entries(places).map(([id,place]) => `<a href="luoghi/${id}/index.html"><strong>${place.name}</strong><span>${place.region}</span></a>`).join("");
 }
 function entryLinks(links) {
   return `<ul class="entry-links">${links.map(([route,label])=>`<li><a href="${route.includes(".html") ? route : "#"+route}">${label}</a></li>`).join("")}</ul>`;
@@ -346,7 +346,7 @@ function placePage(id) {
   main.innerHTML = `<div class="wrap inner-page">${readerCrumbs("luoghi","Luoghi",place.region)}
     <div class="atlas-reader"><article><header class="essay-head"><p class="micro overline">${place.region}</p><h1 tabindex="-1">${place.name}</h1><p class="lead">${place.intro}</p></header>
     <section class="essay-section"><h2>${place.years}</h2><p>${place.text}</p>${sourceLinks(place.refs)}</section></article>
-    <aside class="article-related">${storiesAlong("placeId",id)}${researchLinksFor("luoghi/"+id)}${linkedFilms("index.html#luoghi/"+id)}<h2>Nella storia del luogo</h2>${entryLinks(place.links)}${mapLink}<a class="text-action map-to-history" href="#carta/1945">I confini nel 1945, 1947 e 1954</a></aside></div>
+    <aside class="article-related"><p><a class="text-action" href="luoghi/${id}/index.html">Apri la scheda del luogo</a></p>${storiesAlong("placeId",id)}${researchLinksFor("luoghi/"+id)}${linkedFilms("index.html#luoghi/"+id)}<h2>Nella storia del luogo</h2>${entryLinks(place.links)}${mapLink}<a class="text-action map-to-history" href="#carta/1945">I confini nel 1945, 1947 e 1954</a></aside></div>
     <section class="other-places"><h2>Altri luoghi</h2><div class="place-list">${placeRows()}</div></section></div>`;
 }
 function chronologyPage(selected) {

@@ -11,9 +11,9 @@
     "sl": "Štirje spomini otrok, ki so med letoma 1946 in 1956 zapustili Pulj: knjige za prvi razred Silvia Zulleja, album Claudia Bronzina, kovček na fotografiji Egee Haffner in okno begunskega taborišča v San Sabbi, ki se ga spominja Lidia Bastianich. Njihove poti so vodile v Cagliari in Bolzano, Firence, Trst in Združene države."
   },
   "image": {
-    "src": "assets/pola-porto-benedetti.jpg",
-    "width": 642,
-    "height": 463,
+    "src": "assets/pola-porto-benedetti-stampa-1995.webp",
+    "width": 1165,
+    "height": 828,
     "url": "https://arenadipola.com/articoli/23988",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -32,13 +32,19 @@
       "en": "Andrea Benedetti, harbour in Pula (Pola). L’Arena di Pola dates the photograph to 2 February 1947 and identifies the ship Toscana in the background. Published on 10 June 1995, p. 1.",
       "sl": "Andrea Benedetti, pristanišče v Pulju. Podpis v časopisu L’Arena di Pola posnetek datira na 2. februar 1947 in ladjo v ozadju imenuje Toscana. Objavljeno 10. junija 1995 na 1. strani."
     },
-    "shareSrc": "assets/pola-porto-benedetti.jpg",
+    "shareSrc": "assets/pola-porto-benedetti-stampa-1995.webp",
     "shareAlt": {
       "it": "Il porto militare innevato di Pola, con masserizie sulla banchina e navi all’ormeggio; sullo sfondo la Toscana.",
       "en": "Pula’s snow-covered military harbour, with household goods on the quay and ships at anchor; the Toscana is in the background.",
       "sl": "Zasneženo vojaško pristanišče v Pulju, z imetjem na pomolu in privezanimi ladjami; v ozadju je Toscana."
     },
-    "creator": "Andrea Benedetti · L’Arena di Pola"
+    "creator": "Andrea Benedetti · L’Arena di Pola",
+    "thumb": "assets/pola-porto-benedetti.jpg",
+    "preview": {
+      "src": "assets/pola-porto-benedetti.jpg",
+      "width": 642,
+      "height": 463
+    }
   },
   "chapters": [
     {

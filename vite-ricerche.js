@@ -137,6 +137,14 @@ const researchConnections = {
       "title": "Da un ricettario a un incontro a Gorizia"
     },
     {
+      "href": "studi/gorizia-buenos-aires/index.html#leban-registro-e-giornale",
+      "title": "Chi scrisse la parola «commerciante»?"
+    },
+    {
+      "href": "studi/gorizia-buenos-aires/index.html#silvio-paulin-due-partenze",
+      "title": "Come si ricostruiscono sei anni di separazione?"
+    },
+    {
       "href": "studi/grado-profughi/index.html#cercare-una-famiglia",
       "title": "Cercare le tracce di una famiglia"
     },
@@ -253,6 +261,10 @@ const researchConnections = {
       "title": "Il giornale e le assemblee nei reparti di Gorizia"
     },
     {
+      "href": "studi/cecilia-seghizzi/index.html#cecilia-loqua-wagna-1923",
+      "title": "Dall’infanzia a Wagna alla gita a Loqua"
+    },
+    {
       "href": "studi/carolina-luzzatto-stampa/index.html#una-pagina-due-citta",
       "title": "Una pagina, due città immaginate"
     },
@@ -307,6 +319,44 @@ const researchConnections = {
     {
       "href": "studi/nomi/index.html#gorizia",
       "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/rudolf-leban": [
+    {
+      "href": "studi/gorizia-buenos-aires/index.html#leban-registro-e-giornale",
+      "title": "Chi scrisse la parola «commerciante»?"
+    }
+  ],
+  "vite/silvio-paulin": [
+    {
+      "href": "studi/gorizia-buenos-aires/index.html#silvio-paulin-due-partenze",
+      "title": "Come si ricostruiscono sei anni di separazione?"
+    }
+  ],
+  "luoghi/breginj": [
+    {
+      "href": "studi/terremoto-breginj/index.html#breginj-reconstruction-records",
+      "title": "Ricostruire Bergogna, ricordare una casa"
+    },
+    {
+      "href": "studi/terremoto-breginj/index.html#breginj-kospe",
+      "title": "Le košpe del nonno"
+    },
+    {
+      "href": "studi/nomi/index.html#breginj",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/valentin-zdravko-mazora": [
+    {
+      "href": "studi/terremoto-breginj/index.html#breginj-reconstruction-records",
+      "title": "Ricostruire Bergogna, ricordare una casa"
+    }
+  ],
+  "vite/zdravko-mazora": [
+    {
+      "href": "studi/terremoto-breginj/index.html#breginj-reconstruction-records",
+      "title": "Ricostruire Bergogna, ricordare una casa"
     }
   ],
   "luoghi/grado": [
@@ -801,6 +851,22 @@ const researchConnections = {
     {
       "href": "studi/rotte/index.html#fertilia-case-officine-e-terra",
       "title": "Case, officine e campi a Fertilia"
+    }
+  ],
+  "luoghi/isola": [
+    {
+      "href": "studi/isola-marija-stibilj/index.html#la-za-cimbia-il-turno",
+      "title": "Il reparto, i carichi, i turni"
+    },
+    {
+      "href": "studi/nomi/index.html#isola",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/marija-stibilj": [
+    {
+      "href": "studi/isola-marija-stibilj/index.html#la-za-cimbia-il-turno",
+      "title": "Il reparto, i carichi, i turni"
     }
   ],
   "vite/max-fabiani": [
@@ -1301,6 +1367,12 @@ const researchConnections = {
       "title": "Repertorio dei nomi dei luoghi"
     }
   ],
+  "vite/cecilia-seghizzi": [
+    {
+      "href": "studi/cecilia-seghizzi/index.html#cecilia-loqua-wagna-1923",
+      "title": "Dall’infanzia a Wagna alla gita a Loqua"
+    }
+  ],
   "vite/ana-vidovic": [
     {
       "href": "studi/ana-vidovic-anka-i-stanko/index.html#anka-stanko-due-lingue",
@@ -1799,12 +1871,6 @@ const researchConnections = {
       "title": "Repertorio dei nomi dei luoghi"
     }
   ],
-  "luoghi/isola": [
-    {
-      "href": "studi/nomi/index.html#isola",
-      "title": "Repertorio dei nomi dei luoghi"
-    }
-  ],
   "luoghi/lipa": [
     {
       "href": "studi/nomi/index.html#lipa",
@@ -1891,6 +1957,10 @@ const placeStudyGuides = {
       "href": "studi/bambini-esuli-di-pola/index.html#gorizia-2023"
     },
     {
+      "title": "Da Gorizia a Buenos Aires",
+      "href": "studi/gorizia-buenos-aires/index.html#leban-registro-e-giornale"
+    },
+    {
       "title": "Grado, le stanze dei profughi",
       "href": "studi/grado-profughi/index.html#cercare-una-famiglia"
     },
@@ -1923,6 +1993,10 @@ const placeStudyGuides = {
       "href": "studi/san-giovanni/index.html#giornale-e-assemblee-gorizia"
     },
     {
+      "title": "Cecilia Seghizzi tra Wagna e Loqua",
+      "href": "studi/cecilia-seghizzi/index.html#cecilia-loqua-wagna-1923"
+    },
+    {
       "title": "Carolina Luzzatto e i giornali di Gorizia",
       "href": "studi/carolina-luzzatto-stampa/index.html#una-pagina-due-citta"
     },
@@ -1937,6 +2011,12 @@ const placeStudyGuides = {
     {
       "title": "Archivi in più lingue",
       "href": "studi/archivi/index.html#tre-voci-nel-film-di-porro"
+    }
+  ],
+  "breginj": [
+    {
+      "title": "La casa lasciata e gli oggetti raccolti a Bergogna",
+      "href": "studi/terremoto-breginj/index.html#breginj-reconstruction-records"
     }
   ],
   "grado": [
@@ -2095,6 +2175,12 @@ const placeStudyGuides = {
     {
       "title": "Archivi in più lingue",
       "href": "studi/archivi/index.html#fiume-registri-giornali"
+    }
+  ],
+  "isola": [
+    {
+      "title": "Il lavoro della Začimba, i turni di casa",
+      "href": "studi/isola-marija-stibilj/index.html#la-za-cimbia-il-turno"
     }
   ],
   "monfalcone": [
@@ -2456,6 +2542,11 @@ const researchPlaceNames = {
   "sebenico": [
     "Sebenico",
     "Šibenik"
+  ],
+  "breginj": [
+    "Bergogna",
+    "Breginj",
+    "Breginj / Bergogna"
   ]
 };
 const researchStoryPlaceNames = {
@@ -2486,7 +2577,8 @@ const researchStoryPlaceNames = {
   "zagabria": "Zagabria",
   "bukovica": "Boccavizza",
   "padriciano": "Padriciano",
-  "sebenico": "Sebenico"
+  "sebenico": "Sebenico",
+  "breginj": "Bergogna"
 };
 const researchDocuments = [
   {
@@ -2578,6 +2670,24 @@ const researchDocuments = [
       }
     ],
     "rightsNote": "Gazzetta Ufficiale della Repubblica Italiana, n. 172 del 29 luglio 1950, p. 2194. Riproduzione digitale gratuita e non autentica."
+  },
+  {
+    "id": "isola-arrigoni-postcard-1927",
+    "title": "Cartolina della fabbrica Arrigoni a Isola",
+    "date": "1927. Timbro postale del 13 agosto [19]27. Data dello scatto sconosciuta.",
+    "plates": [
+      "studio-isola-marija-stibilj-la-za-cimbia-il-turno"
+    ],
+    "sourceId": "ricerca-65f40e38e8ea8d",
+    "topic": "Veduta industriale e portuale di Isola, fabbrica Arrigoni",
+    "note": "La scheda della biblioteca descrive l’oggetto come cartolina in bianco e nero di 9 × 14 cm, pubblicata a Trieste da Ines Stein Cadel nel 1927. L’immagine digitale fornita da Kamra è 800 × 514 pixel; l’asset locale conserva l’intero fronte, compresi margini, didascalia e filigrana. La cartolina non documenta il reparto Začimba né Stibilj.",
+    "related": [
+      {
+        "href": "studi/isola-marija-stibilj/index.html#la-za-cimbia-il-turno",
+        "label": "Il reparto, i carichi, i turni"
+      }
+    ],
+    "rightsNote": "La scheda Kamra indica dominio pubblico e diritti d’autore scaduti. Non è indicato un fotografo né un titolare distinto dei diritti; la biblioteca è la fonte e la custode della collezione digitalizzata."
   },
   {
     "id": "kamra-narodni-dom-trst",
@@ -3681,6 +3791,225 @@ const researchDocuments = [
     "by": "Eliana Mogorovich · Il Goriziano",
     "date": "28 maggio 2023",
     "origin": "La cronaca pubblicata il giorno dell’incontro riporta la riflessione conclusiva di Haffner e descrive l’apertura di Ziberna.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a4f7e0ec3a8e46": {
+    "title": "Consulta de antecedentes migratorios · Rudolf Leban",
+    "url": "https://www.argentina.gob.ar/interior/archivo-general-de-la-nacion/consulta-de-antecedentes-migratorios",
+    "by": "Archivo General de la Nación Argentina · Dirección Nacional de Migraciones",
+    "date": "24 marzo 1924",
+    "origin": "Cercare Leban nel campo «Apellido del pasajero» e Rudolf nel campo «Nombre del pasajero». Aprire «Ver detalle». La scheda è una trascrizione dei libri d’ingresso. Il 16 settembre 2021 è la data di importazione informatica.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-fc4bc7e1c6e888": {
+    "title": "Gospodarstvo",
+    "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3ADOC-GQFIKQCA",
+    "by": "Narodna in univerzitetna knjižnica · dLib.si",
+    "date": "1927",
+    "origin": "Anno II, n. 23. La scheda della biblioteca dà accesso al fascicolo e al testo ricavato dalla scansione.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-d2fb827b0b9055": {
+    "title": "Gospodarstvo",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-GQFIKQCA/9e31dfea-7c3d-4dd7-9e3c-87f126ad7637/PDF#page=5",
+    "by": "Narodna in univerzitetna knjižnica · dLib.si",
+    "date": "1927",
+    "origin": "P. 3 a stampa, p. 5 del PDF. Nell’annuncio Cosulich Line compaiono la lingua in cui scrivere e il recapito della Slovenska pisarna.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f62e2c6483cabd": {
+    "title": "Gospodarstvo",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-GQFIKQCA/9e31dfea-7c3d-4dd7-9e3c-87f126ad7637/PDF#page=8",
+    "by": "Narodna in univerzitetna knjižnica · dLib.si",
+    "date": "1927",
+    "origin": "P. 5 a stampa, p. 8 del PDF. Il resoconto sulla scuola termina con la data di luglio 1927, la firma di Leban e l’indicazione del suo precedente incarico.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4970b9f053cec2": {
+    "title": "Gospodarstvo",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-GQFIKQCA/9e31dfea-7c3d-4dd7-9e3c-87f126ad7637/PDF#page=9",
+    "by": "Narodna in univerzitetna knjižnica · dLib.si",
+    "date": "1927",
+    "origin": "P. 6 a stampa, p. 9 del PDF. L’avviso rimanda all’ufficio per informazioni e per un opuscolo sulla terra in Argentina.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6d0d8d16eca710": {
+    "title": "Izseljevanje primorskih Slovencev po I. svetovni vojni",
+    "url": "https://www.sistory.si/cdn/publikacije/35001-36000/35192/ZgodovinaVSoli_1-2.pdf#page=89",
+    "by": "Dragan Potočnik · Zgodovina v šoli",
+    "date": "2013",
+    "origin": "P. 87 a stampa, p. 89 del PDF. Potočnik cita il lavoro di Leban in Cile, il periodico Primorje pubblicato a Buenos Aires già nel 1924 e la sua attività di interprete alla Slovenska pisarna.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a6fb5affc86ca1": {
+    "title": "Slovene Immigration to Argentina in the Inter-war Period",
+    "url": "https://www.sistory.si/media/legacy/publikacije/15001-16000/15061/Dve_domovini_18.pdf#page=158",
+    "by": "Catalina Banko e Pablo Mouzakis · Dve domovini",
+    "date": "2003",
+    "origin": "P. 156 a stampa. Nel 1927 Leban e Rajko Rajer, entrambi insegnanti goriziani, organizzarono il coro Primorje. Lo scioglimento viene datato all’anno successivo.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-964dda2c950fa0": {
+    "title": "Slovene Immigration to Argentina in the Inter-war Period",
+    "url": "https://www.sistory.si/media/legacy/publikacije/15001-16000/15061/Dve_domovini_18.pdf#page=152",
+    "by": "Catalina Banko e Pablo Mouzakis · Dve domovini",
+    "date": "2003",
+    "origin": "P. 150 a stampa. Gli autori raccontano il progetto iniziale dei genitori e i loro lavori a Buenos Aires. La nota 14 identifica l’intervista a Paulin del 3 settembre 1999.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-790c1803b25d02": {
+    "title": "Slovene Immigration to Argentina in the Inter-war Period",
+    "url": "https://www.sistory.si/media/legacy/publikacije/15001-16000/15061/Dve_domovini_18.pdf#page=155",
+    "by": "Catalina Banko e Pablo Mouzakis · Dve domovini",
+    "date": "2003",
+    "origin": "P. 153 a stampa. Paulin aveva sette anni alla partenza. Il resoconto cita la zia, i vicini di casa e la notte a Trieste in attesa dell’imbarco.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-b68ab3b81020cd": {
+    "title": "Slovene Immigration to Argentina in the Inter-war Period",
+    "url": "https://www.sistory.si/media/legacy/publikacije/15001-16000/15061/Dve_domovini_18.pdf#page=156",
+    "by": "Catalina Banko e Pablo Mouzakis · Dve domovini",
+    "date": "2003",
+    "origin": "P. 154 a stampa. Il racconto prosegue con il padre al porto, le impressioni della città, le lingue e l’apprendistato da tornitore.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-1b3395185cdef8": {
+    "title": "Hotel de Inmigrantes, 1912",
+    "url": "https://www.youtube.com/watch?v=x2F_ZihQ13E",
+    "by": "Archivo General de la Nación Argentina · Colección Max Glucksmann",
+    "date": "1912",
+    "origin": "Visita del presidente Roque Sáenz Peña. Estratto di 1 min 45 s, segnatura Tambor 296.C16.1A. L’archivio argentino lo ha pubblicato il 25 ottobre 2013.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2c2bf4ee4656d8": {
+    "title": "Apostadero Naval Buenos Aires",
+    "url": "https://www.argentina.gob.ar/capital-humano/cultura/monumentos/apostadero-naval-buenos-aires",
+    "by": "Comisión Nacional de Monumentos, de Lugares y de Bienes Históricos · Argentina",
+    "date": "",
+    "origin": "La scheda del monumento descrive il rapporto fra il punto di sbarco e l’Hotel de Inmigrantes nella Dársena Norte.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-3ecb20b97a18ce": {
+    "title": "Docks and grain elevators, Buenos Aires, Argentina, South America",
+    "url": "https://www.loc.gov/pictures/item/2019630117/",
+    "by": "Keystone View Company · Library of Congress",
+    "date": "1913",
+    "origin": "Carta stereoscopica n. 20809. L’editore ha stampato sul supporto due riprese dello stesso porto. Il catalogo data la pubblicazione al 1913.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-690dd1f18685b3": {
+    "title": "Občinski odbor za ugotavljanje in odpravo posledic potresa na Tolminskem. Arhivski dokumenti o obnovi Posočja po katastrofalnem potresu v letu 1976",
+    "url": "https://www.sistory.si/cdn/publikacije/51001-52000/51521/Arhivi_2022-1_Internet.pdf#page=105",
+    "by": "Tanja Martelanc",
+    "date": "Arhivi, 45/1, 2022, p. 105",
+    "origin": "Riproduce una scheda di rilevamento dei danni datata 21 maggio 1976 per una casa di Bergogna. La didascalia la collega al fondo SI_PANG/0445, t. e. 22. L’originale non è stato consultato.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-7477faa1c95262": {
+    "title": "O marginalizaciji stroke v družbi na primeru potresnega dogajanja v Breginju",
+    "url": "https://ojs.zrc-sazu.si/izvestje/article/download/8623/8674/26222",
+    "by": "Vesna Mia Ipavec",
+    "date": "Izvestje, 6, 2009, pp. 19–26",
+    "origin": "Alle pp. 22–23 tratta il conflitto tra tutela e ricostruzione e cita il titolo del Primorski dnevnik del 7 luglio 1976 a p. 23. A p. 26, la bibliografia elenca anche articoli del 5 e 17 giugno; qui non li usiamo come resoconti diretti di una decisione.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-a2df5145e8f1b9": {
+    "title": "Primorski dnevnik, 7 luglio 1976, p. 3: «Namesto starega bodo zgradili nov Breginj»",
+    "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3Adoc-BFGO945E",
+    "by": "Primorski dnevnik · dLib.si",
+    "date": "Numero del 7 luglio 1976, p. 3",
+    "origin": "Il catalogo identifica il numero e la pagina. La notizia integrale non è stata consultata; la citazione del titolo proviene anche da Ipavec, p. 23.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-27a980330ec2b9": {
+    "title": "Potres v Furlaniji 1976 · Močni potresi v Sloveniji",
+    "url": "https://potresi.arso.gov.si/doc/dokumenti/mocni_potresi/Mocni_potresi_1976_Furlanija.pdf#page=1",
+    "by": "Agencija Republike Slovenije za okolje (ARSO)",
+    "date": "Dossier online sui terremoti del 1976, p. 1",
+    "origin": "Data al 6 maggio la prima scossa principale del 1976.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4d8d03ee1fbc52": {
+    "title": "TV JOURNAL 1 · TV DNEVNIK 1, 13 maggio 1977",
+    "url": "https://euscreen.eu/euscreen-collections/item.html?id=EUS_4C706550AB574E02BDF5606132DCC4FC",
+    "by": "RTV Slovenija · EUscreen",
+    "date": "Servizio del 13 maggio 1977, durata 2:39",
+    "origin": "La scheda descrive la ricostruzione, le case prefabbricate e le dichiarazioni dei residenti. Il filmato è in sloveno e risulta In Copyright; diritti indicati a RTV Slovenija e ai collaboratori.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-ecb19f47645c51": {
+    "title": "Arhiv Televizije Slovenije in arhivsko gradivo o poročanju Radiotelevizije Ljubljana o potresih leta 1976",
+    "url": "https://www.dlib.si/stream/URN%3ANBN%3ASI%3ADOC-DG2P1HG6/b6318278-94e4-41c2-a277-a2dbbbbf9b09/PDF#page=83",
+    "by": "Aleksander Lavrenčič",
+    "date": "Arhivi, 47/2, 2024, pp. 318–319 (PDF pp. 83–84)",
+    "origin": "Identifica il filmato d’archivio SI_RTV_KFD 3057/I/6, il servizio del 13 maggio 1977 e la voce di un residente non nominato.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-76cfac48d7083b": {
+    "title": "40 let po potresu v Breginjskem kotu: Skozi kamniti zid sem videla luno",
+    "url": "https://www.dnevnik.si/novice/lokalno/40-let-po-potresu-v-breginjskem-kotu-skozi-kamniti-zid-sem-videla-luno-2355907/",
+    "by": "Nataša Bucik Ozebek · Dnevnik",
+    "date": "5 maggio 2016",
+    "origin": "Parr. 14–15 del testo online: l’età di Zdravko, l’uscita in pigiama e a piedi nudi e il denaro destinato alla visita medica.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7452216e231fb5": {
+    "title": "Srečanje gasilskih veteranov bivše GZ Gornje Posočje v Breginju",
+    "url": "https://www.arhiv.gasilci-kobarid.si/index.php/component/content/article/1-zadnje-novice/847-sreanje-gasilskih-veteranov-bive-gz-gornje-posoje-v-breginju",
+    "by": "Mitja Ivančič · Gasilska zveza Kobarid",
+    "date": "Resoconto online, 2018",
+    "origin": "Ricorda l’ingresso di Zdravko nella raccolta familiare negli anni Novanta.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e0a1d778787aa9": {
+    "title": "Vodnik po zbirkah Kulturna dediščina med Alpami in Krasom",
+    "url": "https://zborzbirk.zrc-sazu.si/Portals/18/publikacije/Vodnik_po_zbirkah_Kulturna_dediscina_med_Alpami_in_Krasom.pdf",
+    "by": "Zborzbirk · ZRC SAZU",
+    "date": "Guida delle raccolte, 2015, p. 80",
+    "origin": "Indica Zdravko Mazora come curatore e descrive le categorie della raccolta.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-65da78dcf76702": {
+    "title": "Košpe",
+    "url": "https://zborzbirk.zrc-sazu.si/sl-si/zgodbeinpodobe/zgodbe",
+    "by": "Zborzbirk · ZRC SAZU",
+    "date": "Storia documentata a Bergogna il 28 febbraio 2013",
+    "origin": "La pagina attribuisce il racconto a «Valentin Mazora pripoveduje» nel titolo e a «Zdravko Mazora» nei metadati. Per questo la voce non è assegnata a una sola persona.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-99d3043223bd6a": {
+    "title": "Občinski odbor za ugotavljanje in odpravo posledic potresa na Tolminskem. Arhivski dokumenti o obnovi Posočja po katastrofalnem potresu v letu 1976",
+    "url": "https://www.sistory.si/cdn/publikacije/51001-52000/51521/Arhivi_2022-1_Internet.pdf#page=106",
+    "by": "Tanja Martelanc",
+    "date": "Arhivi, 45/1, 2022, p. 106",
+    "origin": "Data al 12 giugno 1976 l’istituzione del comitato comunale per accertare e affrontare le conseguenze del terremoto.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-b85411a83241a6": {
+    "title": "Občinski odbor za ugotavljanje in odpravo posledic potresa na Tolminskem. Arhivski dokumenti o obnovi Posočja po katastrofalnem potresu v letu 1976",
+    "url": "https://www.sistory.si/cdn/publikacije/51001-52000/51521/Arhivi_2022-1_Internet.pdf#page=112",
+    "by": "Tanja Martelanc",
+    "date": "Arhivi, 45/1, 2022, pp. 111–112, nota 24",
+    "origin": "Riferisce le segnature SI_PANG/0445, t. e. 207, n. 481/76 (9 agosto), e t. e. 208, nn. 605/76 (riunione il 23 e lettera il 25 agosto) e 719/76 (21 settembre). Gli originali non sono stati consultati.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-a148e866c2b8ad": {
+    "title": "Stari del Breginja",
+    "url": "https://commons.wikimedia.org/wiki/File:Stari_del_Breginja.jpg",
+    "by": "Lan G. · Wikimedia Commons",
+    "date": "21 luglio 2026",
+    "origin": "La scheda dell’autore identifica il nucleo storico e data il paesaggio cinquant’anni dopo i terremoti del 1976.",
     "link": "Apri la fonte"
   },
   "ricerca-ed92b386838d9a": {
@@ -5141,6 +5470,87 @@ const researchDocuments = [
     "by": "IstriaNet · Institut Adriatique de Sušak",
     "date": "Censimento del 1945, volume del 1946, tabella online del 2010 aggiornata nel 2024",
     "origin": "Tavola pubblicata da IstriaNet sulla base del Cadastre national de l’Istrie del 1946, pp. 208–209 secondo la scheda. Sotto Jesenovik la tabella elenca a Paroni due famiglie Soldatić, con le varianti Soldati e Soldatich. I soli cognomi non identificano la famiglia di Gina.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-2677910ec9a5fa": {
+    "title": "Dolga doba – hitro mine",
+    "url": "https://www.dlib.si/stream/URN%3ANBN%3ASI%3ADOC-I2K1PGWC/44b4e574-7158-4519-9438-caf0c40ff787/PDF#page=7",
+    "by": "Naš glas; bibliografia di Oskar Opassi: Dragica Đapa",
+    "date": "settembre 1989",
+    "origin": "Pagina stampata 7, XXXI anno, n. 3. L’intervista riporta i ruoli, i turni e il ricordo dei sacchi da 70 kg. Non indica nascita, mese d’assunzione o nomi dei familiari; il suo record non specifica diritti di riuso.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-99011028e5490d": {
+    "title": "Spolne vloge v samoupravnem delavskem tisku: primer glasila kolektiva Delamaris 1974–1990",
+    "url": "https://doi.org/10.56420/Zgodovinskicasopis.2022.3-4.08",
+    "by": "Oskar Opassi · Zgodovinski časopis, 76, št. 3–4",
+    "date": "2022",
+    "origin": "Studio peer-reviewed che cita l’intervista originale. Le pp. 498–499 contestualizzano il lavoro fisico, le pp. 502–503 il conflitto fra turni di fabbrica e cura dei figli. PDF: https://ojs.inz.si/index.php/zc/en/article/download/4120/4614/10781#page=12 e https://ojs.inz.si/index.php/zc/en/article/download/4120/4614/10781#page=16.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2868668cca6fce": {
+    "title": "Spolne vloge v samoupravnem delavskem tisku: p. 498",
+    "url": "https://ojs.inz.si/index.php/zc/en/article/download/4120/4614/10781#page=12",
+    "by": "Oskar Opassi · Zgodovinski časopis, 76, št. 3–4",
+    "date": "2022",
+    "origin": "PDF p. 12, pagina a stampa 498; il passaggio sui sacchi e il carico manuale rinvia alla testimonianza originale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7b086df363ca49": {
+    "title": "Spolne vloge v samoupravnem delavskem tisku: p. 502",
+    "url": "https://ojs.inz.si/index.php/zc/en/article/download/4120/4614/10781#page=16",
+    "by": "Oskar Opassi · Zgodovinski časopis, 76, št. 3–4",
+    "date": "2022",
+    "origin": "PDF p. 16, pagina a stampa 502; analizza la memoria dei turni diversi per accudire i figli.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-234dee7826ff20": {
+    "title": "Kratka zgodovina ribje predelovalne industrije v Izoli od njenih začetkov do razpada Jugoslavije",
+    "url": "https://retrospektive-journal.org/wp-content/uploads/2021/08/Retrospektive-IVx1-03_Egic_RibjaIndustrijaIzola.pdf#page=19",
+    "by": "Gaša Egić · Retrospektive, 4/1",
+    "date": "2021",
+    "origin": "Pagine 71–73 stampate. Egić usa documenti del fondo SI PAK 180/Delamaris dell’Archivio regionale di Capodistria e distingue il coordinamento del 1953 dalla successiva integrazione industriale del 1959–60. Sistory indica CC BY-NC-SA 4.0 per il testo dell’articolo: https://www.sistory.si/publication/60243; le fotografie hanno condizioni proprie.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e400e9bf0c5003": {
+    "title": "Tradicija",
+    "url": "https://www.delamaris.hr/tradicija/",
+    "by": "Delamaris · storia aziendale",
+    "date": "",
+    "origin": "Cronologia aziendale autopresentata: indica al 1952 la fondazione della società d’import-export a Isola, colloca nel 1956 i nomi Iris/Arrigoni/Argo e nel 1959 la fusione. Va letta come fonte aziendale e confrontata con Egić, che distingue l’ufficio di coordinamento del 1953 e la successiva riorganizzazione del 1959–60.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-48c05791ed5b40": {
+    "title": "Memorandum of Understanding regarding the Free Territory of Trieste",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20235/v235.pdf#page=110",
+    "by": "United Nations Treaty Series, vol. 235, no. 3297",
+    "date": "5 ottobre 1954",
+    "origin": "Testo ufficiale del Memorandum di Londra, firmato il 5 ottobre 1954. Le disposizioni terminano l’amministrazione militare delle Zone A e B e avviano le amministrazioni civili italiana e jugoslava nei rispettivi territori. È usato solo per precisare che il mese dell’assunzione di Stibilj non è noto.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-67a66d93b3f13e": {
+    "title": "Po ribiških poteh: gradivo za turistične vodnike",
+    "url": "https://www.slovenia.info/uploads/TTA%202023/julij%202023/PRIRO%C4%8CNIK_Po_ribi%C5%A1kih_poteh.pdf#page=19",
+    "by": "Urška Bratož, ed. · Znanstveno-raziskovalno središče Koper, Annales ZRS",
+    "date": "2023",
+    "origin": "P. 19 stampata: tappa dell’ex Ampelea–Delamaris in Tovarniška ulica. La p. 21 indica separatamente l’ex Arrigoni–Argo in Dantejeva ulica. La guida non localizza il reparto Začimba all’interno del primo complesso.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-dab07dc5a4bb14": {
+    "title": "ISOLA d’Istria [Slikovno gradivo] : Fabbrica Arrigoni : Sanguinetti : Arrigoni",
+    "url": "https://www.kamra.si/en/multimedia/isola-distria-fabbrica-arrigoni-sanguinetti-arrigoni/",
+    "by": "Mestna knjižnica Izola · digitalna zbirka",
+    "date": "1927",
+    "origin": "Catalogo dell’oggetto: cartolina in bianco e nero, 9 × 14 cm, pubblicata a Trieste da Ines Stein Cadel; il timbro postale reca 13 agosto [19]27 e la scheda descrive la fabbrica Arrigoni con una barca a vela. La scheda dichiara public domain e diritti d’autore scaduti. L’oggetto appartiene alla collezione digitalizzata della Biblioteca civica di Isola. Fotografo e data di scatto non indicati.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-65f40e38e8ea8d": {
+    "title": "ISOLA d’Istria [Slikovno gradivo] : Fabbrica Arrigoni : Sanguinetti : Arrigoni",
+    "url": "https://www.kamra.si/wp-content/uploads/2021/01/8029_0084988.jpg",
+    "by": "Ines Stein Cadel, editrice a Trieste. Fotografo sconosciuto. Collezione digitalizzata della Biblioteca civica di Isola.",
+    "date": "1927. Timbro postale del 13 agosto [19]27. Data dello scatto sconosciuta.",
+    "origin": "ISOLA d’Istria [Slikovno gradivo] : Fabbrica Arrigoni : Sanguinetti : Arrigoni. Cartolina pubblicata a Trieste da Ines Stein Cadel nel 1927, spedita con timbro del 13 agosto [19]27. Fotografo non indicato; la data di scatto non è nota. La Biblioteca civica di Isola dichiara dominio pubblico e diritti d’autore scaduti. Veduta della distinta fabbrica Arrigoni, non del reparto Začimba o del lavoro di Stibilj.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
@@ -7616,6 +8026,96 @@ const researchDocuments = [
     "by": "Roberto Faben · La Verità",
     "date": "11 marzo 2023",
     "origin": "Intervista alla figlia Claudia Endrigo. La data è quella di pubblicazione riportata nell’articolo, non quella di eventuale inoltro del ritaglio. Claudia ricorda cucina, pesca, barzellette, le estati insieme e il carattere affettuoso del padre.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-133a8a8d1bc60d": {
+    "title": "Le montagne nei miei ricordi",
+    "url": "https://www.caigorizia.it/wp-content/uploads/2010/09/2008_3.pdf#page=6",
+    "by": "Sergio Tavano · intervista a Cecilia Seghizzi Campolieti",
+    "date": "Alpinismo goriziano, 3/2008, p. 6 e seguenti",
+    "origin": "Intervista in prima persona: Cecilia ricorda la gita del 19 agosto 1923, l’attesa a Loqua e la notizia ricevuta a casa. La testimonianza è mediata dall’intervista e non fu registrata nel 1923.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-9e516d9f9f3a1d": {
+    "title": "I drammi della montagna. Precipitato in un burrone",
+    "url": "https://manoscrittisbhu.comune.udine.it/uploads/PERIODICI/friuli_opf/1923/friuli_opf_19230822.pdf#page=3",
+    "by": "Il Friuli · cronaca di Gorizia",
+    "date": "22 agosto 1923, p. 3",
+    "origin": "La cronaca riferisce la caduta mortale di Nino Paternolli e riporta il racconto di Ervino Pocar sul percorso verso Loqua.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-f52bd803036696": {
+    "title": "Centenario della morte di Nino Paternolli",
+    "url": "https://www.caigorizia.it/centenario-della-morte-di-nino-paternolli",
+    "by": "Club Alpino Italiano, sezione di Gorizia",
+    "date": "Scheda commemorativa, 2023",
+    "origin": "Colloca la morte di Paternolli il 19 agosto 1923 in Val Tribussa, mentre cercava di raggiungere la festa del CAI a Loqua.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-0e637fd4df39be": {
+    "title": "Catasto Giuseppino: schede toponomastiche, Loqua",
+    "url": "https://archiviodistatogorizia.cultura.gov.it/wp-content/uploads/2021/03/Catasto-Giuseppino-Schede-toponomastiche.pdf#page=61",
+    "by": "Archivio di Stato di Gorizia",
+    "date": "Repertorio toponomastico, riferimenti 1818–1950",
+    "origin": "Le schede 122 e 124 registrano Loqua e la collegano a Lokve; fra i riferimenti cartografici citano Lokve sulla carta del 1917.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-6e49285e652365": {
+    "title": "Občine in naselja Upravne enote Nova Gorica",
+    "url": "https://www.gov.si/drzavni-organi/upravne-enote/nova-gorica/o-upravni-enoti-nova-gorica/obcine-in-naselja-upravne-enote-nova-gorica/",
+    "by": "Governo della Repubblica di Slovenia · Unità amministrativa di Nova Gorica",
+    "date": "Elenco amministrativo online",
+    "origin": "Elenca Lokve fra gli insediamenti del comune di Nova Gorica e Lokvica fra quelli del comune di Miren-Kostanjevica, distinguendo i due toponimi.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-de7eafc190a1f3": {
+    "title": "Abitato di Lokvica",
+    "url": "https://www.ccm.it/it/r16681?sNodeFragFilter=17134",
+    "by": "Consorzio Culturale del Monfalconese · portale CCM",
+    "date": "Scheda locale online",
+    "origin": "Identifica Lokvica come Loquizza, nome italiano di un insediamento distinto da Lokve.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-d3f725ce4a49e2": {
+    "title": "Künstlerin des Monats Juni 2023: Cecilia Seghizzi (1908–2019)",
+    "url": "https://genderforschung.kug.ac.at/studium-und-lehre/kuenstlerinnen-des-monats/kuenstlerinnen-des-monats/archiv-kuenstlerinnen/juni-2023-cecilia-seghizzi",
+    "by": "Universität für Musik und darstellende Kunst Graz · testo e traduzione di Clara Sersale",
+    "date": "Giugno 2023",
+    "origin": "Biografia istituzionale per date di nascita, itinerario familiare del 1915, studi musicali e attività pittorica.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-82f72a72be25ae": {
+    "title": "I giorni a Wagna nella cronaca del Lagerzeitung (1915–1918)",
+    "url": "https://crsrv.org/PDF/Collana-degli-Atti/Josip-Vretenar-David-Orlovic-I-giorni-a-Wagna-1915-1918-Dani-u-Wagni.pdf#page=230",
+    "by": "Josip Vretenar e David Orlović · Centro di ricerche storiche di Rovigno",
+    "date": "2016, Collana degli Atti 42, p. 231–232; Gazzetta n. 297, 8 ottobre 1916",
+    "origin": "Trascrizione e commento della cronaca del campo: descrive un coro infantile diretto da Augusto Cesare Seghizzi, senza nominare i bambini che cantavano.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-0633dce3713ead": {
+    "title": "Cecilia Seghizzi nei suoi incantesimi",
+    "url": "https://www.caigorizia.it/wp-content/uploads/2020/03/Alp.-Gor.-n%C2%B0-1-2020.pdf#page=6",
+    "by": "Sergio Tavano · Alpinismo goriziano",
+    "date": "1/2020, p. 6",
+    "origin": "Identifica Schizzo n. 1 come ricordo scritto da Cecilia, attribuisce al fratello Natale il quadro a olio del Mangart e riproduce il suo acquerello Il Pelmo visto da Zoldo, 1978. Il testo originale del 1991 non è stato consultato.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-de48c4add390a1": {
+    "title": "Catalogo della biblioteca musicale: Gabbiani",
+    "url": "https://conservatoriocomo.it/biblioteca/risultati-musica/?m_autore=&m_casa_ed=&m_collocazione=&m_organico=&m_ovunque=&m_titolo=&offset=12375",
+    "by": "Conservatorio di Musica di Como",
+    "date": "Scheda catalografica, edizione circa 1990",
+    "origin": "Registra Gabbiani per canto e chitarra, su poesia di Vincenzo Cardarelli, a nome di Cecilia Seghizzi Campolieti; edizione Pizzicato, 7 pagine. Il dato circa 1990 riguarda l’edizione, non la composizione.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
@@ -10938,6 +11438,22 @@ const researchDocuments = [
     "origin": "Coordinate del centro abitato e forme del nome nelle diverse lingue.",
     "link": "Apri la fonte"
   },
+  "ricerca-e53b4496037bbc": {
+    "title": "Breginj · GeoNames 3203471",
+    "url": "https://www.geonames.org/3203471/breginj.html",
+    "by": "GeoNames",
+    "date": "",
+    "origin": "Identifica la località, le coordinate e la forma italiana Bergogna. Le coordinate indicano il punto geografico dell’abitato, non una casa o l’ingresso di un museo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-91f6711da1090a": {
+    "title": "Goriska (1910) · Breginj / Bergogna",
+    "url": "https://www.sistory.si/media/legacy/publikacije/36001-37000/36057/Goriska-1910.html",
+    "by": "Goriška statistika · Sistory",
+    "date": "Repertorio storico, 1910",
+    "origin": "L’elenco storico registra il toponimo Breginj e la forma italiana Bergogna.",
+    "link": "Apri la fonte"
+  },
   "ricerca-7ecd9bd25cd91f": {
     "title": "Emigrazione italiana verso l’Austria (1870–1914): Trieste come luogo di destinazione e di accoglienza",
     "url": "https://sa-fvg.cultura.gov.it/fileadmin/materiali/DORSI_Pierpaolo__Emigrazione_italiana_verso_l_Austria_1870-1914.pdf#page=8",
@@ -11154,7 +11670,7 @@ const researchDocuments = [
       ]
     },
     "shareImage": {
-      "src": "assets/pola-porto-benedetti.jpg",
+      "src": "assets/pola-porto-benedetti-stampa-1995.webp",
       "alt": "Il porto militare innevato di Pola, con masserizie sulla banchina e navi all’ormeggio; sullo sfondo la Toscana."
     },
     "plateId": "studio-bambini-esuli-di-pola"
@@ -11220,10 +11736,204 @@ const researchDocuments = [
       ]
     },
     "shareImage": {
-      "src": "assets/pola-porto-benedetti.jpg",
+      "src": "assets/pola-porto-benedetti-stampa-1995.webp",
       "alt": "Il porto militare innevato di Pola, con masserizie sulla banchina e navi all’ormeggio; sullo sfondo la Toscana."
     },
     "plateId": "studio-bambini-esuli-di-pola"
+  },
+  "rudolf-leban": {
+    "name": "Rudolf Leban",
+    "placeId": "gorizia",
+    "otherPlaceIds": [],
+    "eraId": "fascismo",
+    "years": "1924–1927",
+    "place": "Gorizia, Antofagasta e Buenos Aires",
+    "headline": "Rudolf Leban, da un registro di sbarco a una redazione",
+    "teaser": "Il porto di Buenos Aires lo registrò come commerciante. Nei giornali degli emigrati il suo nome sta sotto un articolo sulla scuola e accanto all’indirizzo di un ufficio che rispondeva in più lingue.",
+    "sections": [
+      {
+        "title": "Ventotto anni allo sbarco",
+        "text": "Il 24 marzo 1924 il Duca di Aosta, proveniente da Genova, arrivò a Buenos Aires con un passeggero di nome Rudolf Leban. La trascrizione argentina indica Gorizia come luogo di nascita. Gli attribuisce 28 anni, nazionalità italiana e professione di commerciante.",
+        "refs": [
+          "ricerca-a4f7e0ec3a8e46"
+        ]
+      },
+      {
+        "title": "Dalla scuola al giornale",
+        "text": "A Buenos Aires Leban pubblicava già nel 1924 il periodico sloveno Primorje. Aprì anche un ufficio, la Slovenska pisarna, dove aiutava chi aveva bisogno di un interprete. Un altro giornale, Gospodarstvo, conserva una sua firma del luglio 1927. In calce al resoconto sulla scuola jugoslava di Antofagasta, in Cile, Leban si presentò come il suo ex direttore.",
+        "refs": [
+          "ricerca-6d0d8d16eca710",
+          "ricerca-f62e2c6483cabd"
+        ]
+      },
+      {
+        "title": "Un indirizzo e un coro",
+        "text": "Chi cercava informazioni su un viaggio poteva scrivere all’ufficio di calle Donato Álvarez 2518. L’annuncio della Cosulich Line specificava che si poteva scrivere in croato. Un’altra pagina invitava a chiedere un opuscolo sui terreni argentini. Nello stesso 1927 Leban e un altro insegnante goriziano, Rajko Rajer, organizzarono il coro Primorje.",
+        "refs": [
+          "ricerca-d2fb827b0b9055",
+          "ricerca-4970b9f053cec2",
+          "ricerca-a6fb5affc86ca1"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Ritrovare la voce nel registro",
+      "body": "Cercare Leban nel campo «Apellido del pasajero» e Rudolf nel campo «Nombre del pasajero». Aprire «Ver detalle». La scheda è una trascrizione dei libri d’ingresso. Il 16 settembre 2021 è la data di importazione informatica.",
+      "refs": [
+        "ricerca-a4f7e0ec3a8e46"
+      ]
+    },
+    "shareImage": {
+      "src": "assets/buenos-aires-moli-1913.webp",
+      "alt": "Due vedute affiancate delle navi, delle banchine e dei silos per il grano di Buenos Aires."
+    }
+  },
+  "silvio-paulin": {
+    "name": "Silvio Paulin",
+    "placeId": "gorizia",
+    "otherPlaceIds": [
+      "trieste"
+    ],
+    "eraId": "fascismo",
+    "years": "1929–1935 · 1999",
+    "place": "Gorizia, Trieste e Buenos Aires",
+    "headline": "Silvio Paulin, sei anni tra due partenze",
+    "teaser": "Restò nel Goriziano quando i suoi genitori attraversarono l’Atlantico. Sei anni dopo li raggiunse. Il viaggio che ricordò nel 1999 cominciava con una mano stretta sulla via della stazione.",
+    "sections": [
+      {
+        "title": "Il progetto dei genitori",
+        "text": "Quando i genitori lasciarono Gorizia nel 1929, Silvio aveva undici mesi. Contavano di risparmiare in Argentina e rientrare. Il padre lavorò in una fabbrica di bibite gassate, la madre a servizio in una casa. Entrambi trovarono poi lavoro come portinai. Nel 1935, ormai stabiliti nel quartiere della Paternal a Buenos Aires, fecero venire il figlio.",
+        "refs": [
+          "ricerca-964dda2c950fa0"
+        ]
+      },
+      {
+        "title": "Da Trieste con i vicini",
+        "text": "Al momento di partire Silvio aveva sette anni. Alla stazione la zia lo affidò ad alcuni vicini che lo avrebbero accompagnato in viaggio. Ricordava la notte insonne in un albergo di Trieste e il momento dello sbarco a Buenos Aires, quando faticò a riconoscere suo padre.",
+        "refs": [
+          "ricerca-790c1803b25d02",
+          "ricerca-b68ab3b81020cd"
+        ]
+      },
+      {
+        "title": "Imparare una lingua e un mestiere",
+        "text": "Conosceva l’italiano, che gli fu d’aiuto per imparare lo spagnolo. Da adolescente trovò lavoro in una fabbrica metalmeccanica e in seguito imparò a usare il tornio. Raccontò la sua storia a Buenos Aires il 3 settembre 1999. Catalina Banko e Pablo Mouzakis ne pubblicarono un resoconto nel 2003.",
+        "refs": [
+          "ricerca-b68ab3b81020cd",
+          "ricerca-964dda2c950fa0"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "L’intervista di Buenos Aires",
+      "body": "A pagina 150, la nota 14 dà luogo e data del colloquio. Le pagine 153–154 narrano il viaggio in terza persona. Il testo pubblicato è il resoconto degli studiosi.",
+      "refs": [
+        "ricerca-964dda2c950fa0"
+      ]
+    },
+    "storyPeriod": {
+      "startYear": 1929,
+      "endYear": 1935
+    },
+    "shareImage": {
+      "src": "assets/buenos-aires-moli-1913.webp",
+      "alt": "Due vedute affiancate delle navi, delle banchine e dei silos per il grano di Buenos Aires."
+    },
+    "plateId": "studio-gorizia-buenos-aires"
+  },
+  "valentin-zdravko-mazora": {
+    "name": "Valentin Zdravko Mazora",
+    "placeId": "breginj",
+    "otherPlaceIds": [],
+    "eraId": "frontiera",
+    "years": "1976",
+    "place": "Bergogna",
+    "headline": "Valentin Zdravko Mazora, la ricostruzione e la casa nuova",
+    "teaser": "Nel 1976 aveva trentasei anni e presiedeva la comunità locale. Quarant’anni dopo raccontò la scelta urgente di spostarsi nella nuova casa e ricordò i mesi in cui Bergogna fu ricostruita.",
+    "sections": [
+      {
+        "title": "Un ricordo da presidente locale",
+        "text": "Nel 1976 Valentin Zdravko Mazora aveva trentasei anni ed era presidente della comunità locale di Bergogna. In un’intervista del 2016 ricordò la propria cronologia della ricostruzione: disse che la decisione di demolire era stata presa il 21 settembre e che le macchine erano arrivate il giorno seguente. È una memoria personale, pubblicata quarant’anni dopo gli eventi.",
+        "refs": [
+          "ricerca-76cfac48d7083b"
+        ]
+      },
+      {
+        "title": "La casa senza acqua",
+        "text": "Mazora raccontò che la sua famiglia era entrata nella nuova casa il 6 dicembre, quando l’acqua non era ancora arrivata. Giustificava la fretta con le piogge e il freddo, le case danneggiate e l’inverno alle porte. Questo passaggio spiega la scelta della famiglia di andare nella nuova abitazione; non è una motivazione ricavata dagli atti comunali.",
+        "refs": [
+          "ricerca-76cfac48d7083b"
+        ]
+      },
+      {
+        "title": "Raccogliere gli oggetti delle case",
+        "text": "Negli anni Ottanta Valentin e sua moglie Marta iniziarono a raccogliere oggetti delle case di Bergogna. Lo ricorda un resoconto dell’associazione dei vigili del fuoco di Caporetto, scritto molti anni dopo. La raccolta familiare è dunque una storia distinta dal trasferimento del 1976: la prima riguarda la conservazione di oggetti, il secondo l’uscita da una casa danneggiata.",
+        "refs": [
+          "ricerca-7452216e231fb5"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Il ricordo di Valentin",
+      "body": "L’articolo del 2016 raccoglie la memoria di Valentin Zdravko Mazora sulla decisione di demolire, la ricostruzione e il trasferimento della famiglia nella nuova casa. Le sue date sono attribuite a lui e restano distinte dai riferimenti archivistici.",
+      "refs": [
+        "ricerca-76cfac48d7083b"
+      ]
+    },
+    "shareImage": {
+      "src": "assets/breginj-centro-2026.webp",
+      "alt": "Case del nucleo storico di Bergogna, il campanile e i versanti boscosi sullo sfondo, luglio 2026."
+    }
+  },
+  "zdravko-mazora": {
+    "name": "Zdravko Mazora",
+    "placeId": "breginj",
+    "otherPlaceIds": [],
+    "eraId": "frontiera",
+    "years": "1976",
+    "place": "Bergogna",
+    "headline": "Zdravko Mazora, un bambino e una raccolta di famiglia",
+    "teaser": "Nel 1976 era un bambino di dieci anni. Da adulto contribuì alla raccolta di oggetti delle vecchie case di Bergogna e divenne curatore della collezione locale.",
+    "sections": [
+      {
+        "title": "Il denaro per la visita",
+        "text": "Zdravko Mazora aveva dieci anni alla prima grande scossa del 6 maggio 1976. In un’intervista pubblicata quarant’anni dopo ricordò di essere corso fuori in pigiama e a piedi nudi, stringendo i soldi per una visita medica fissata al giorno seguente. Il racconto conserva un dettaglio infantile, non una registrazione contemporanea alla scossa.",
+        "refs": [
+          "ricerca-76cfac48d7083b",
+          "ricerca-27a980330ec2b9"
+        ]
+      },
+      {
+        "title": "Un lavoro di raccolta condiviso",
+        "text": "Secondo il resoconto dei vigili del fuoco di Caporetto, Zdravko si unì negli anni Novanta al lavoro di raccolta avviato dai genitori. La fonte documenta la sua partecipazione, ma non assegna a lui la testimonianza sulle košpe: la pagina del progetto che racconta quelle scarpe attribuisce la voce in due modi diversi.",
+        "refs": [
+          "ricerca-7452216e231fb5",
+          "ricerca-65da78dcf76702"
+        ]
+      },
+      {
+        "title": "Custodire le case di Bergogna",
+        "text": "La guida Zborzbirk del 2015 lo indica come curatore della raccolta di Bergogna. Descrive mobili provenienti dalle vecchie case, utensili, abiti, libri e tradizioni orali. È una scheda della raccolta, non un inventario completo: permette di capire che la memoria del terremoto passa anche da oggetti conservati e racconti, senza ricondurli tutti a una singola famiglia.",
+        "refs": [
+          "ricerca-e0a1d778787aa9"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Il ricordo di Zdravko bambino",
+      "body": "Nel racconto pubblicato da Dnevnik nel 2016, Zdravko Mazora descrive l’uscita di casa durante la prima scossa del maggio 1976. La sua voce è distinta da quella del padre Valentin, riportata nello stesso articolo.",
+      "refs": [
+        "ricerca-76cfac48d7083b"
+      ]
+    },
+    "shareImage": {
+      "src": "assets/breginj-centro-2026.webp",
+      "alt": "Case del nucleo storico di Bergogna, il campanile e i versanti boscosi sullo sfondo, luglio 2026."
+    }
   },
   "tullio-svettini": {
     "name": "Tullio Svettini",
@@ -12124,6 +12834,49 @@ const researchDocuments = [
     },
     "plateId": "harbor",
     "playerSource": "ricerca-9b74cad4882f8b"
+  },
+  "marija-stibilj": {
+    "name": "Marija Stibilj",
+    "placeId": "isola",
+    "otherPlaceIds": [],
+    "eraId": "frontiera",
+    "years": "1954–1989",
+    "place": "Isola",
+    "headline": "Marija Stibilj, operaia della Začimba",
+    "teaser": "La sua vicenda emerge da una pagina del giornale aziendale alla vigilia del pensionamento. Stibilj raccontò un percorso iniziato quando non aveva ancora quindici anni: confezionamento, paghe, turni e responsabilità di gruppo nella stessa unità di Isola.",
+    "sections": [
+      {
+        "title": "Un ingresso nel 1954",
+        "text": "Il giornale la presenta come una lavoratrice con trentacinque anni nella Začimba e riferisce che lasciò il posto il 15 settembre 1989. Il 1954 compare nella domanda dell’intervistatrice, che parla del suo arrivo in quell’anno; Stibilj non indica il giorno o il mese. Non abbiamo una data di nascita né un fascicolo d’assunzione da cui completare la cronologia.",
+        "refs": [
+          "ricerca-2677910ec9a5fa"
+        ]
+      },
+      {
+        "title": "Dalla pakirnica alla guida del gruppo",
+        "text": "La sua descrizione distingue tre passaggi: operaia alla pakirnica; addetta agli osebni dohodki, cioè alle registrazioni delle retribuzioni; preddelavka nei turni insieme a Rezka. Nell’ultimo decennio fu pomoćnica vodje delovne grupe, assistente della responsabile del gruppo di lavoro. Sono i termini e i ruoli riportati nel colloquio, non una ricostruzione da un organigramma aziendale.",
+        "refs": [
+          "ricerca-2677910ec9a5fa"
+        ]
+      },
+      {
+        "title": "Una lavoratrice che parla di casa e fabbrica",
+        "text": "Stibilj ricordò i sacchi da settanta chili portati sulle spalle a sedici anni e le donne che caricavano camion a mano, senza aspettare che gli uomini fossero presenti. Parlò anche degli undici anni in cui lei e il marito lavorarono su turni diversi per i figli. Non diede i nomi dei familiari: il valore della pagina è la sua voce sul costo fisico e domestico del lavoro, non una biografia completa.",
+        "refs": [
+          "ricerca-2677910ec9a5fa",
+          "ricerca-2868668cca6fce",
+          "ricerca-7b086df363ca49"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Una testimonianza aziendale",
+      "body": "La data del 1954 è contenuta nella domanda dell’intervistatrice, non in un atto d’assunzione; le mansioni sono nominate nella pagina stessa. La testimonianza usa Začimba per il reparto. Le cronologie aziendali variano fra 1952 e 1953 per la società di coordinamento e distinguono la successiva integrazione delle fabbriche.",
+      "refs": [
+        "ricerca-2677910ec9a5fa"
+      ]
+    }
   },
   "max-fabiani": {
     "name": "Max Fabiani",
@@ -13435,6 +14188,40 @@ const researchDocuments = [
       "alt": "Tre musicisti posano insieme a Recanati, prima di una serata dedicata a Giacomo Leopardi."
     },
     "plateId": "studio-pola-in-un-disco"
+  },
+  "cecilia-seghizzi": {
+    "name": "Cecilia Seghizzi",
+    "placeId": "gorizia",
+    "otherPlaceIds": [],
+    "eraId": "grandeGuerra",
+    "years": "1908–2019",
+    "place": "Gorizia, Pirano e Wagna",
+    "headline": "Cecilia Seghizzi, musica e pittura",
+    "teaser": "Nata a Gorizia nel 1908, visse da bambina lo spostamento della famiglia durante la guerra. Diventò violinista, compositrice e acquerellista; la sua lunga attività è documentata da una biografia istituzionale e da cataloghi musicali.",
+    "sections": [
+      {
+        "title": "Formazione dopo la guerra",
+        "text": "Cecilia nacque a Gorizia il 5 settembre 1908. La biografia della KUG riferisce che nel 1915 la famiglia si spostò prima a Pirano e poi a Wagna; dopo la guerra, Cecilia proseguì gli studi di violino a Gorizia e a Milano. Questa ricostruzione deriva da una sintesi biografica pubblicata nel 2023, non da un diario infantile.",
+        "refs": [
+          "ricerca-d3f725ce4a49e2"
+        ]
+      },
+      {
+        "title": "Una carriera tra musica e pittura",
+        "text": "Conseguì il diploma di violino nel 1929 e studiò composizione con Vito Levi fino al 1946, secondo la stessa biografia. Accanto alla musica dipinse soprattutto acquerelli tra il 1975 e il 2017. La voce biografica del sito distingue questa traiettoria dagli episodi circoscritti che documentano il suo ricordo personale e le singole opere.",
+        "refs": [
+          "ricerca-d3f725ce4a49e2"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Leggere la fonte",
+      "body": "Biografia istituzionale per date di nascita, itinerario familiare del 1915, studi musicali e attività pittorica.",
+      "refs": [
+        "ricerca-d3f725ce4a49e2"
+      ]
+    }
   },
   "ana-vidovic": {
     "name": "Ana Vidović",
@@ -14923,9 +15710,9 @@ const researchDocuments = [
 };
   const illustrations = {
   "studio-bambini-esuli-di-pola": {
-    "src": "assets/pola-porto-benedetti.jpg",
-    "width": 642,
-    "height": 463,
+    "src": "assets/pola-porto-benedetti-stampa-1995.webp",
+    "width": 1165,
+    "height": 828,
     "url": "https://arenadipola.com/articoli/23988",
     "title": "Il porto di Pola sotto la neve",
     "alt": "Veduta dall’alto del porto militare di Pola. Le masserizie occupano la banchina innevata, le navi sono all’ormeggio.",
@@ -14937,6 +15724,18 @@ const researchDocuments = [
       "label": "CC BY 4.0",
       "url": "https://creativecommons.org/licenses/by/4.0/"
     }
+  },
+  "studio-gorizia-buenos-aires": {
+    "src": "assets/buenos-aires-moli-1913.webp",
+    "width": 2000,
+    "height": 1042,
+    "url": "https://www.loc.gov/pictures/item/2019630117/",
+    "title": "Le banchine di Buenos Aires nel 1913",
+    "alt": "Due vedute affiancate delle navi, delle banchine e dei silos per il grano di Buenos Aires.",
+    "caption": "Keystone View Company, banchine e silos a Buenos Aires, 1913 circa. La veduta precede l’arrivo di entrambe le persone raccontate qui. Library of Congress, LC-DIG-stereo-1s16935.",
+    "credit": "Keystone View Company · Library of Congress",
+    "sourceId": "ricerca-3ecb20b97a18ce",
+    "nativeZoom": true
   },
   "studio-grado-profughi": {
     "src": "assets/grado-porto-cartolina.webp",
@@ -15016,6 +15815,22 @@ const researchDocuments = [
     "license": {
       "label": "Gazzetta Ufficiale",
       "url": "https://www.gazzettaufficiale.it/"
+    }
+  },
+  "studio-isola-marija-stibilj-la-za-cimbia-il-turno": {
+    "src": "assets/isola-arrigoni-1927.webp",
+    "width": 800,
+    "height": 514,
+    "url": "https://www.kamra.si/wp-content/uploads/2021/01/8029_0084988.jpg",
+    "title": "Cartolina della fabbrica Arrigoni a Isola",
+    "alt": "Fabbrica Arrigoni sul mare e una barca a vela; la cartolina del 1927 non raffigura Začimba né Marija Stibilj.",
+    "caption": "ISOLA d’Istria [Slikovno gradivo] : Fabbrica Arrigoni : Sanguinetti : Arrigoni. Cartolina pubblicata a Trieste da Ines Stein Cadel nel 1927, spedita con timbro del 13 agosto [19]27. Fotografo non indicato; la data di scatto non è nota. La Biblioteca civica di Isola dichiara dominio pubblico e diritti d’autore scaduti. Veduta della distinta fabbrica Arrigoni, non del reparto Začimba o del lavoro di Stibilj.",
+    "credit": "Ines Stein Cadel, editrice a Trieste. Fotografo sconosciuto. Collezione digitalizzata della Biblioteca civica di Isola.",
+    "sourceId": "ricerca-65f40e38e8ea8d",
+    "nativeZoom": true,
+    "license": {
+      "label": "Dominio pubblico secondo il catalogo Kamra",
+      "url": "https://www.kamra.si/en/multimedia/isola-distria-fabbrica-arrigoni-sanguinetti-arrigoni/"
     }
   },
   "studio-narodni-dom": {
@@ -16310,6 +17125,27 @@ const researchDocuments = [
         "Ana Vidović"
       ]
     ]
+  },
+  "breginj": {
+    "region": "Valle dell’Isonzo",
+    "years": "1976–1977 · Terremoto e ricostruzione",
+    "intro": "Zdravko Mazora aveva dieci anni durante il terremoto. Suo padre Valentin ricordò la fretta di lasciare la casa danneggiata e la vita nella nuova abitazione.",
+    "text": "Bergogna, in Slovenia, è chiamata Breginj nelle fonti slovene. Il punto è presso il margine nord della carta e indica la località, non una casa precisa o il centro storico precedente al terremoto. Le fonti distinguono la ricognizione dei danni, gli atti della ricostruzione e i ricordi dei residenti.",
+    "name": "Bergogna",
+    "refs": [
+      "ricerca-e53b4496037bbc",
+      "ricerca-91f6711da1090a"
+    ],
+    "links": [
+      [
+        "vite/valentin-zdravko-mazora",
+        "Valentin Zdravko Mazora"
+      ],
+      [
+        "vite/zdravko-mazora",
+        "Zdravko Mazora"
+      ]
+    ]
   }
 })) {
     place.refs = place.refs.map(ref=>aliases.get(ref) || ref);
@@ -16664,6 +17500,23 @@ const researchDocuments = [
   {
     "before": "frontierTrial",
     "beforeWhen": null,
+    "sortDate": "1923-08-19",
+    "row": [
+      "19 agosto 1923",
+      "Cecilia Seghizzi sale a Loqua per la festa del CAI",
+      "La musicista goriziana ricordò nel 2008 la partenza di notte per la sua prima gita in montagna. Il giornale del 22 agosto documenta la morte dell’alpinista Nino Paternolli, di cui quella sera ricevette notizia.",
+      "fascismo",
+      "ricerca-133a8a8d1bc60d",
+      {
+        "href": "studi/cecilia-seghizzi/index.html#cecilia-loqua-wagna-1923",
+        "title": "Dall’infanzia a Wagna alla gita a Loqua"
+      },
+      "cecilia-seghizzi-cecilia-loqua-wagna-1923"
+    ]
+  },
+  {
+    "before": "frontierTrial",
+    "beforeWhen": null,
     "sortDate": "1923-09-18",
     "row": [
       "18 settembre 1923",
@@ -16676,6 +17529,40 @@ const researchDocuments = [
         "title": "Una lettera tra Alessandria e Bilje"
       },
       "alessandria-lettere-tra-alessandria-e-bilje"
+    ]
+  },
+  {
+    "before": "frontierTrial",
+    "beforeWhen": null,
+    "sortDate": "1924-03-24",
+    "row": [
+      "24 marzo 1924",
+      "Rudolf Leban sbarca a Buenos Aires",
+      "Il registro argentino del Duca di Aosta annota l’arrivo da Genova del ventottenne goriziano. A Buenos Aires Leban pubblicherà giornali e farà da interprete agli emigrati.",
+      "fascismo",
+      "ricerca-a4f7e0ec3a8e46",
+      {
+        "href": "studi/gorizia-buenos-aires/index.html#leban-registro-e-giornale",
+        "title": "Chi scrisse la parola «commerciante»?"
+      },
+      "gorizia-buenos-aires-leban-registro-e-giornale"
+    ]
+  },
+  {
+    "before": "sorli-ufficio",
+    "beforeWhen": null,
+    "sortDate": "1935",
+    "row": [
+      "1935",
+      "Silvio Paulin raggiunge i genitori in Argentina",
+      "A sette anni Paulin lascia il Goriziano con dei vicini. I genitori si erano trasferiti a Buenos Aires nel 1929.",
+      "fascismo",
+      "ricerca-964dda2c950fa0",
+      {
+        "href": "studi/gorizia-buenos-aires/index.html#silvio-paulin-due-partenze",
+        "title": "Come si ricostruiscono sei anni di separazione?"
+      },
+      "gorizia-buenos-aires-silvio-paulin-due-partenze"
     ]
   },
   {
@@ -17021,6 +17908,23 @@ const researchDocuments = [
   {
     "before": "slovenia",
     "beforeWhen": null,
+    "sortDate": "1976-06-12",
+    "row": [
+      "12 giugno 1976",
+      "Tolmino istituisce il comitato per la ricostruzione",
+      "Dopo la scossa principale del 6 maggio, l’assemblea comunale di Tolmino istituì un comitato per accertare e affrontare le conseguenze del terremoto. La data documenta l’avvio dell’organizzazione amministrativa; non fissa una decisione di demolire Bergogna.",
+      "frontiera",
+      "ricerca-99d3043223bd6a",
+      {
+        "href": "studi/terremoto-breginj/index.html#breginj-reconstruction-records",
+        "title": "Ricostruire Bergogna, ricordare una casa"
+      },
+      "terremoto-breginj-breginj-reconstruction-records"
+    ]
+  },
+  {
+    "before": "slovenia",
+    "beforeWhen": null,
     "sortDate": "1978-05-13",
     "row": [
       "13 maggio 1978",
@@ -17033,6 +17937,23 @@ const researchDocuments = [
         "title": "Diritti scritti e trasformazioni incompiute"
       },
       "san-giovanni-diritti-e-leggi"
+    ]
+  },
+  {
+    "before": "slovenia",
+    "beforeWhen": null,
+    "sortDate": "1989-09-15",
+    "row": [
+      "15 settembre 1989",
+      "Marija Stibilj lascia la Začimba dopo 35 anni",
+      "Il giornale Naš glas segnala il suo pensionamento e raccoglie il ricordo di una vita di lavoro fra confezionamento, retribuzioni, turni e produzione di caffè.",
+      "frontiera",
+      "ricerca-2677910ec9a5fa",
+      {
+        "href": "studi/isola-marija-stibilj/index.html#la-za-cimbia-il-turno",
+        "title": "Il reparto, i carichi, i turni"
+      },
+      "isola-marija-stibilj-la-za-cimbia-il-turno"
     ]
   },
   {

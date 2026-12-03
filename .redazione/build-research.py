@@ -13,15 +13,19 @@ SITE = Path(__file__).resolve().parents[1]
 DATA = SITE / "edizioni/ricerche"
 BASE = "https://dkkn96.github.io/tracce-di-confine/"
 GROUPS = {
-    "Famiglie e spostamenti": ("bambini-esuli-di-pola", "grado-profughi", "padriciano", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
-    "Lavoro e città": ("narodni-dom", "pola-tempio-augusto-dopoguerra", "zara-in-fotografia", "operai-in-jugoslavia", "buccari-nuvole-e-terremoti", "scienza-sul-confine", "atelier-wulz", "trieste-e-le-maree", "gorizia-in-volo", "pescatori-del-carso", "tabacco-adriatico", "saline-di-pirano", "corso-9", "savrinke", "servola", "ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
-    "Scuola e lingue": ("pola-in-un-disco", "ana-vidovic-anka-i-stanko", "rovigno-canti-1877", "tomizza-e-materada", "carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
+    "Famiglie e spostamenti": ("bambini-esuli-di-pola", "gorizia-buenos-aires", "terremoto-breginj", "grado-profughi", "padriciano", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
+    "Lavoro e città": ("isola-marija-stibilj", "narodni-dom", "pola-tempio-augusto-dopoguerra", "zara-in-fotografia", "operai-in-jugoslavia", "buccari-nuvole-e-terremoti", "scienza-sul-confine", "atelier-wulz", "trieste-e-le-maree", "gorizia-in-volo", "pescatori-del-carso", "tabacco-adriatico", "saline-di-pirano", "corso-9", "savrinke", "servola", "ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
+    "Scuola e lingue": ("pola-in-un-disco", "cecilia-seghizzi", "ana-vidovic-anka-i-stanko", "rovigno-canti-1877", "tomizza-e-materada", "carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
     "Guerra e persecuzioni": ("ospedale-franja", "rom-sinti-confine", "fiume-1813", "persecuzioni", "el-shatt"),
     "Leggere le fonti": ("una-piazza-due-stati", "versi-memorie-disegni", "censimento-1910", "confronti", "trattati", "archivi", "nomi", "lessico"),
 }
 ORDER = [slug for group in GROUPS.values() for slug in group]
 FEATURED = ("tabacco-adriatico", "saline-di-pirano", "censimento-1910", "grado-profughi")
 HOME = {
+    "terremoto-breginj": ("1976–2016", "Bergogna", "assets/breginj-centro-2026-600.webp"),
+    "cecilia-seghizzi": ("1915–2008", "Gorizia", "assets/wagna-ingresso-1915.webp"),
+    "isola-marija-stibilj": ("1954–1989", "Isola", "assets/isola-arrigoni-1927-480.webp"),
+    "gorizia-buenos-aires": ("1924–1935", "Gorizia e Buenos Aires", "assets/buenos-aires-moli-1913-640.webp"),
     "narodni-dom": ("1901–2022", "Trieste", "assets/trieste-piazza.webp"),
     "padriciano": ("1954–1972", "Padriciano", "assets/trieste-1959-golfo-768.webp"),
     "zara-in-fotografia": ("1945–1955", "Zara", "assets/zara-porta-terraferma-750.webp"),
@@ -88,7 +92,8 @@ PLACE_LABELS["cerkno"] = "Circhina / Cerkno"
 PLACE_LABELS["bukovica"] = "Boccavizza"
 PLACE_LABELS["padriciano"] = "Padriciano / Padriče"
 PLACE_LABELS["sebenico"] = "Sebenico / Šibenik"
-LANGS = {"it":"Italiano","sl":"Slovenščina","hr":"Hrvatski","de":"Deutsch","en":"English","la":"Latina","fur":"Furlan","vec":"Vèneto","hu":"Magyar","ruo":"Vlaški / Žejanski","ar":"العربية"}
+PLACE_LABELS["breginj"] = "Bergogna"
+LANGS = {"it":"Italiano","sl":"Slovenščina","hr":"Hrvatski","de":"Deutsch","en":"English","es":"Español","la":"Latina","fur":"Furlan","vec":"Vèneto","hu":"Magyar","ruo":"Vlaški / Žejanski","ar":"العربية"}
 PUBLISHERS = {"gazzettaufficiale.it":"Gazzetta Ufficiale", "treaties.un.org":"United Nations Treaty Collection", "digitallibrary.un.org":"United Nations Digital Library", "doi.org":"Benedetto Zaccaria · Cold War History"}
 DATES = {"gazzettaufficiale.it/eli/gu/1920":"1920", "gazzettaufficiale.it/eli/gu/1947":"1947", "080000028028c6f9":"1947", "080000028014704f":"1954", "record/593473":"1954", "08000002800cda20":"1975–1977", "10.1080/14682745":"2019–2020"}
 
@@ -175,7 +180,7 @@ def shell(data, content):
     if image and (SITE / image["src"]).is_file():
         src, credit = escape(image["src"]), escape(line(image["credit"]))
         if image.get("url"): credit = a(image["url"],line(image["credit"]))
-        if image.get("licenseUrl"): credit += " · " + a(image["licenseUrl"],image.get("license","Licenza"))
+        if image.get("licenseUrl"): credit += " · " + a(image["licenseUrl"],line(image.get("license")) or "Licenza")
         frame = ""
         if image.get("portrait"):
             width = int(image["width"])
@@ -455,7 +460,7 @@ def chapters_page(data, names):
             src = "../../" + image["src"]
             source = a(image["url"], line(image.get("sourceLabel")) or "Fascicolo originale", " data-original-source")
             if image.get("licenseUrl"):
-                source += " · " + a(image["licenseUrl"], image["license"], ' translate="no"')
+                source += " · " + a(image["licenseUrl"], line(image["license"]), "" if isinstance(image["license"], dict) else ' translate="no"')
             if download := image.get("localPdf"):
                 pdf = Path(download["src"])
                 if pdf.is_absolute() or ".." in pdf.parts or pdf.suffix != ".pdf" or not (SITE / pdf).is_file():
@@ -689,7 +694,7 @@ def build():
             if p.get("useStudyImage"):
                 key = "studio-"+slug
                 illustration = {**{field:photo[field] for field in ("src","width","height","url")}, "title":line(photo["title"]), "alt":line(photo["alt"]), "caption":line(photo["credit"]), "credit":line(photo["creator"]), "sourceId":src_id(photo["url"]), "nativeZoom":True}
-                if photo.get("licenseUrl"): illustration["license"]={"label":photo["license"],"url":photo["licenseUrl"]}
+                if photo.get("licenseUrl"): illustration["license"]={"label":line(photo["license"]),"url":photo["licenseUrl"]}
                 illustrations[key] = illustration
                 people[p["id"]]["plateId"] = key
         for c in d.get("chapters",[]):
@@ -730,7 +735,7 @@ def build():
             if isinstance(record["by"], dict) and sources[source]["by"] == credit:
                 sources[source]["localizedBy"] = True
             plate={**{field:photo[field] for field in ("src","width","height","url")},"title":title,"alt":line(photo["alt"]),"caption":caption,"credit":credit,"sourceId":source,"nativeZoom":True}
-            if record.get("licenseUrl"): plate["license"]={"label":record["license"],"url":record["licenseUrl"]}
+            if record.get("licenseUrl"): plate["license"]={"label":line(record["license"]),"url":record["licenseUrl"]}
             illustrations[key]=plate
             for person_id in photo.get("forPeople", []):
                 if person_id not in {p["id"] for p in d.get("people", [])}:

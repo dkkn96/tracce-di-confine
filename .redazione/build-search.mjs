@@ -140,8 +140,9 @@ function collectStrings(value, output = []) {
   return output;
 }
 
-function addHit(indexes, kind, titles, details, href, terms = [], aliases = [], sourceKey = "") {
+function addHit(indexes, kind, titles, details, href, terms = [], aliases = [], source = null) {
   if (!KINDS.has(kind)) throw new Error(`Unknown result kind: ${kind}`);
+  if (!source && !indexes.pageTitles.has(href)) indexes.pageTitles.set(href, titles);
   for (const lang of LANGS) {
     const title = norm(titles[lang]);
     const detail = excerpt(details[lang] || title);
@@ -150,8 +151,10 @@ function addHit(indexes, kind, titles, details, href, terms = [], aliases = [], 
       .slice(0, 40);
     if (!title || !detail) continue;
     const hit = { kind, title, detail, href, terms: vocabulary };
-    if (sourceKey) {
-      const citation = JSON.stringify([lang, sourceKey, href, title]);
+    if (source) {
+      hit.ref = source.ref;
+      hit.context = source.context[lang];
+      const citation = JSON.stringify([lang, source.ref, href]);
       const prior = indexes.sourceHits.get(citation);
       if (prior) {
         prior.terms = unique([...prior.terms, ...vocabulary]).slice(0, 40);
@@ -266,12 +269,11 @@ async function parallelReadingRecords(scripts) {
   return readings;
 }
 
-function addSourceUsage(usages, id, href, context, priority = 10) {
+function addSourceUsage(usages, id, href, context) {
   if (!id || !href) return;
-  const current = usages.get(id) || { href, priority, contexts: [] };
-  if (priority < current.priority) { current.href = href; current.priority = priority; }
-  current.contexts.push(context);
-  usages.set(id, current);
+  if (!usages.has(id)) usages.set(id, new Map());
+  const pages = usages.get(id);
+  pages.set(href, unique([pages.get(href) || [], context]));
 }
 
 function sourceRefs(value, callback) {
@@ -288,28 +290,37 @@ function sourceRefs(value, callback) {
   }
 }
 
-function sourceDetail(item, lang, dictionaries, context) {
+function sourceDetail(item, lang, dictionaries, contextTitle) {
   const supplied = localize(item.detail, lang, dictionaries) || localize(item.origin, lang, dictionaries);
   if (supplied) return supplied;
   const by = localize(item.by, lang, dictionaries);
   const date = localize(item.date, lang, dictionaries);
-  const fallback = context.map(c => localize(c, lang, dictionaries)).filter(Boolean).slice(0, 2).join(" · ");
-  return [by, date, fallback].filter(Boolean).join(" · ") || "";
+  return [by, date, contextTitle].filter(Boolean).join(" · ");
 }
 
-function addSourceHit(indexes, item, href, contexts, dictionaries, key) {
+function addSourceHit(indexes, item, href, contexts, dictionaries, key, contextTitles) {
   const titleValue = item.label || item.title || item.name || key;
   const titles = Object.fromEntries(LANGS.map(lang => [lang, localize(titleValue, lang, dictionaries)]));
-  const details = Object.fromEntries(LANGS.map(lang => [lang, sourceDetail(item, lang, dictionaries, contexts)]));
+  const context = contextTitles || indexes.pageTitles.get(href) || indexes.pageTitles.get(href.split("#")[0]);
+  if (!context || LANGS.some(lang => !context[lang])) throw new Error(`Missing citation context for ${href}`);
+  // Distinct works may share an archive landing page. Page fragments identify individual scans.
+  const workKey = JSON.stringify([key, norm(titles.it).normalize("NFC").toLowerCase()]);
+  if (!indexes.references.has(workKey)) indexes.references.set(workKey, indexes.references.size);
+  const details = Object.fromEntries(LANGS.map(lang => [lang, sourceDetail(item, lang, dictionaries, context[lang])]));
   const keyTerm = String(key).includes("://") ? "" : key;
   const terms = [keyTerm, item.title, item.label, item.by, item.date, ...contexts, ...collectStrings(item.detail)];
-  addHit(indexes, "source", titles, details, href, terms, [], key);
+  addHit(indexes, "source", titles, details, href, terms, [], { ref: indexes.references.get(workKey), context });
 }
 
 async function main() {
-  const indexes = { it: [], en: [], sl: [], dictionaries: await readEditionDictionaries(), sourceHits: new Map() };
+  const indexes = { it: [], en: [], sl: [], dictionaries: await readEditionDictionaries(),
+    sourceHits: new Map(), references: new Map(), pageTitles: new Map() };
   const dictionaries = indexes.dictionaries;
   const names = await readJSON(path.join(SITE, "edizioni", "toponimi.json"));
+  const staticPlaceSlugs = new Set(await pagesBySlug("luoghi"));
+  const aliasesByStaticPlace = new Map([...staticPlaceSlugs].map(slug => [slug, []]));
+  const atlasPlaces = evaluateLiteral(await variableFrom(path.join(SITE, "atlante.js"), "places"));
+  const researchPlaceNames = evaluateLiteral(await variableFrom(path.join(SITE, "vite-ricerche.js"), "researchPlaceNames"));
   const studies = await Promise.all((await readdir(path.join(SITE, "edizioni", "ricerche")))
     .filter(name => name.endsWith(".json"))
     .sort()
@@ -321,7 +332,6 @@ async function main() {
     sourceCatalog(scripts), peopleRecords(scripts), parallelReadingRecords(scripts),
   ]);
   const sourceUsages = new Map();
-  const sourceObjects = new Map();
   const eventIds = new Set();
   function addEvent(id, date, title, description, terms) {
     if (!/^[a-z0-9-]+$/u.test(id || "") || eventIds.has(id)) throw new Error(`Invalid or duplicated chronology event: ${id}`);
@@ -363,7 +373,7 @@ async function main() {
     ];
     addHit(indexes, "person", titles, details, `persone/${slug}/index.html`, aliases);
     const data = personData.get(slug);
-    if (data) sourceRefs(data, id => addSourceUsage(sourceUsages, id, `persone/${slug}/index.html`, [titles.it, titles.en, titles.sl], 4));
+    if (data) sourceRefs(data, id => addSourceUsage(sourceUsages, id, `persone/${slug}/index.html`, Object.values(titles)));
   }
 
   // Thematic dossiers have their own result group instead of being mislabeled as studies or sources.
@@ -437,11 +447,30 @@ async function main() {
         details[lang] = detail;
       }
       const aliases = [groupNames, matchingGazetteer?.forms || [], matchingGazetteer?.it, matchingGazetteer?.en, matchingGazetteer?.sl, groupedId, place.id];
-      addHit(indexes, "place", titleByLang, details, `studi/nomi/index.html#${place.id}`, aliases);
+      if (staticPlaceSlugs.has(groupedId)) {
+        aliasesByStaticPlace.get(groupedId).push(...aliases.flat(Infinity));
+      } else {
+        addHit(indexes, "place", titleByLang, details, `studi/nomi/index.html#${place.id}`, aliases);
+      }
       for (const source of place.sources || []) {
-        addSourceHit(indexes, source, `studi/nomi/index.html#${place.id}`, [titleByLang.it, titleByLang.en, titleByLang.sl], dictionaries, source.url);
+        addSourceHit(indexes, source, `studi/nomi/index.html#${place.id}`, Object.values(titleByLang), dictionaries, source.url, titleByLang);
       }
     }
+  }
+
+  // Give every stable place page its own result while preserving names from the historical gazetteer.
+  for (const slug of [...staticPlaceSlugs].sort()) {
+    const editions = {};
+    for (const lang of LANGS) {
+      const file = path.join(SITE, lang === "it" ? "" : lang, "luoghi", slug, "index.html");
+      editions[lang] = await pageInfo(file);
+    }
+    const titles = Object.fromEntries(LANGS.map(lang => [lang, editions[lang].title]));
+    const details = Object.fromEntries(LANGS.map(lang => [lang, editions[lang].detail]));
+    const place = atlasPlaces[slug] || {};
+    const aliases = [slug, place.name, place.region, place.years, researchPlaceNames[slug] || [],
+      ...Object.values(editions).flatMap(page => [page.title, page.detail]), aliasesByStaticPlace.get(slug) || []];
+    addHit(indexes, "place", titles, details, `luoghi/${slug}/index.html`, aliases);
   }
 
   const facsimiles = new Map();
@@ -484,9 +513,9 @@ async function main() {
       }
       for (const [i, source] of (chapter.sources || []).entries()) {
         const destination = chapter.paragraphSources ? `${page}#fonte-${slug}-${chapter.id}-${i + 1}` : href;
-        addSourceHit(indexes, source, destination, [titleByLang.it, titles.it, titleByLang.en, titles.en, titleByLang.sl, titles.sl], dictionaries, source.url);
+        addSourceHit(indexes, source, destination, [...Object.values(titleByLang), ...Object.values(titles)], dictionaries, source.url, titles);
       }
-      sourceRefs(chapter, id => addSourceUsage(sourceUsages, id, href, [...collectStrings(titles), ...collectStrings(titleByLang)], 2));
+      sourceRefs(chapter, id => addSourceUsage(sourceUsages, id, href, [...Object.values(titles), ...Object.values(titleByLang)]));
     }
     for (const person of data.people || []) {
       const href = `persone/${person.id}/index.html`;
@@ -529,7 +558,7 @@ async function main() {
     const terms = [item.id, item.date, ...(facsimile?.terms || []), item.topic, item.sourceId, ...collectStrings(item.title), ...(item.related || []).map(x => x.label)];
     addHit(indexes, "document", titleByLang, details, href, terms);
     if (item.sourceId) {
-      addSourceUsage(sourceUsages, item.sourceId, href, [titleByLang.it, titleByLang.en, titleByLang.sl], 1);
+      addSourceUsage(sourceUsages, item.sourceId, href, Object.values(titleByLang));
     }
   }
 
@@ -540,7 +569,7 @@ async function main() {
     const detailByLang = Object.fromEntries(LANGS.map(lang => [lang, [localize(era.dates, lang, dictionaries), localize(era.dek, lang, dictionaries)].filter(Boolean).join(" · ")]));
     const href = `index.html#atlante/${id}`;
     addHit(indexes, "period", titleByLang, detailByLang, href, [id, era.dates, ...collectStrings(era.title), ...collectStrings(era.sections || []).map(section => section.title)]);
-    sourceRefs(era, sourceId => addSourceUsage(sourceUsages, sourceId, href, [...collectStrings(titleByLang), era.dates], 5));
+    sourceRefs(era, sourceId => addSourceUsage(sourceUsages, sourceId, href, [...Object.values(titleByLang), era.dates]));
   }
 
   // Film pages and excerpt segments share the localized headings generated for the editions.
@@ -558,7 +587,7 @@ async function main() {
     addHit(indexes, "video", titles, details, `video/${film.slug}/index.html`, [film.slug, film.id, film.date, film.place, film.category, film.credit, ...collectStrings(titles)]);
     for (const source of film.references || []) {
       const detail = { title: source.label, url: source.url, by: film.credit, date: film.date, detail: source.label };
-      addSourceHit(indexes, detail, `video/${film.slug}/index.html#references-heading`, [titles.it, titles.en, titles.sl], dictionaries, source.url);
+      addSourceHit(indexes, detail, `video/${film.slug}/index.html#references-heading`, Object.values(titles), dictionaries, source.url, titles);
     }
   }
   const excerpts = await readJSON(path.join(SITE, "video", "passaggi.json"));
@@ -589,7 +618,7 @@ async function main() {
       const stopTitles = Object.fromEntries(LANGS.map(lang => [lang, localize(stop.title, lang, dictionaries)]));
       const stopDetails = Object.fromEntries(LANGS.map(lang => [lang, [localize(stop.date, lang, dictionaries), localize(stop.place, lang, dictionaries), localize(stop.text, lang, dictionaries)].filter(Boolean).join(" · ")]));
       addHit(indexes, "route", stopTitles, stopDetails, stopHref, [id, story.title, story.years, ...Object.values(personNames), stop.id, stop.place, stop.date]);
-      for (const ref of stop.refs || []) addSourceUsage(sourceUsages, ref, href, [story.title, stop.title, stop.place], 3);
+      for (const ref of stop.refs || []) addSourceUsage(sourceUsages, ref, stopHref, [story.title, stop.title, stop.place]);
     }
   }
   for (const [id, reading] of readings) {
@@ -599,40 +628,31 @@ async function main() {
     const peopleNames = [...reading.people, ...(reading.further?.people || [])].map(personId => peopleBySlug.get(personId)?.it?.title || personId);
     const documentTitles = (reading.documents || []).map(document => document.title);
     addHit(indexes, "route", titleByLang, detailByLang, href, [id, reading.period, reading.places, peopleNames, documentTitles, ...collectStrings(reading.title)]);
-    sourceRefs(reading, sourceId => addSourceUsage(sourceUsages, sourceId, href, [...collectStrings(titleByLang), ...collectStrings(reading.places)], 3));
+    sourceRefs(reading, sourceId => addSourceUsage(sourceUsages, sourceId, href, [...Object.values(titleByLang), ...collectStrings(reading.places)]));
   }
 
-  // Attach localized source records to the strongest internal page that cites them.
-  for (const [id, usage] of sourceUsages) {
-    const source = globalSources[id];
-    if (!source) continue;
-    const key = source.url || id;
-    sourceObjects.set(id, { source, usage, key });
-  }
-  const sourceRows = new Map();
-  for (const [id, row] of sourceObjects) {
-    const { source, usage, key } = row;
-    const current = sourceRows.get(key);
-    if (!current || usage.priority < current.usage.priority) sourceRows.set(key, { ...row, ids: [id] });
-    else current.ids.push(id);
-  }
-  for (const row of sourceRows.values()) {
-    const contexts = unique([...row.usage.contexts, ...row.ids]);
-    const source = row.ids.includes("campagnuzza-atto") ? {
-      ...row.source,
+  for (const [id, pages] of sourceUsages) {
+    const record = globalSources[id];
+    if (!record) continue;
+    const source = id === "campagnuzza-atto" ? {
+      ...record,
       title: {
         it: "Campagnuzza: decreto della parrocchia nella Gazzetta Ufficiale (1956)",
         en: "Campagnuzza parish decree in the Official Gazette (1956)",
         sl: "Odlok o župniji Campagnuzza v uradnem listu (1956)",
       },
-    } : row.source;
-    addSourceHit(indexes, source, row.usage.href, contexts, dictionaries, row.key);
+    } : record;
+    for (const [href, contexts] of pages) {
+      addSourceHit(indexes, source, href, [id, ...contexts], dictionaries, source.url || id);
+    }
   }
 
   // Validate the contract and every generated destination before writing any index.
   for (const lang of LANGS) {
     for (const hit of indexes[lang]) {
-      if (Object.keys(hit).sort().join(",") !== "detail,href,kind,terms,title") throw new Error(`Invalid hit keys in ${lang}: ${hit.title}`);
+      if (hit.kind === "source" && (!Number.isInteger(hit.ref) || !hit.context)) throw new Error(`Missing reference in ${lang}: ${hit.title}`);
+      const expected = hit.kind === "source" ? "context,detail,href,kind,ref,terms,title" : "detail,href,kind,terms,title";
+      if (Object.keys(hit).sort().join(",") !== expected) throw new Error(`Invalid hit keys in ${lang}: ${hit.title}`);
       if (typeof hit.title !== "string" || typeof hit.detail !== "string" || !Array.isArray(hit.terms) || hit.terms.some(term => typeof term !== "string")) throw new Error(`Invalid hit values in ${lang}: ${hit.title}`);
       if (hit.detail.length > 220 || hit.terms.length > 40 || hit.terms.some(term => term.length > 160)) throw new Error(`Oversized search result text in ${lang}: ${hit.title}`);
       await assertTarget(hit.href, lang);

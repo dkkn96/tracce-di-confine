@@ -319,6 +319,12 @@ const atlasVideosByRoute = {
           "sl": "Barvna razglednica gradoškega pristanišča: potniški parnik z zastavami v kanalu in ljudje na pomolu."
         }
       }
+    },
+    {
+      "slug": "i-mamuli-del-23",
+      "title": "I mamuli del ’23 · Storia di una generazione travagliata",
+      "cover": true,
+      "coverAttribution": null
     }
   ],
   "studi/grado-profughi/index.html#villa-teresa": [
@@ -482,6 +488,114 @@ const atlasVideosByRoute = {
           "sl": "Postaja Nova Gorica, fotografirana s Trga Transalpina; čez fotografijo so naslov Identiteta onkraj meja ter prevoda v italijanščino in angleščino."
         }
       }
+    }
+  ],
+  "studi/operai-in-jugoslavia/index.html": [
+    {
+      "slug": "esodo-giuliano-dalmata-unuci",
+      "title": "L’esodo giuliano-dalmata nell’Italia del 1946–48",
+      "cover": true,
+      "coverAttribution": {
+        "caption": {
+          "it": "Andrea Benedetti, porto di Pola, 2 febbraio 1947, secondo la didascalia de L’Arena di Pola del 10 giugno 1995, p. 1. Particolare della pagina a stampa, CC BY 4.0.",
+          "en": "Andrea Benedetti, harbour in Pula (Pola), 2 February 1947, as dated in L’Arena di Pola, 10 June 1995, p. 1. Detail of the printed page, CC BY 4.0.",
+          "sl": "Andrea Benedetti, pristanišče v Pulju, 2. februarja 1947 po podpisu v časopisu L’Arena di Pola, 10. junij 1995, str. 1. Izrez tiskane strani, CC BY 4.0."
+        },
+        "sourceUrl": "https://arenadipola.com/articoli/23988",
+        "sourceLabel": {
+          "it": "Fotografia e didascalia",
+          "en": "Photograph and caption",
+          "sl": "Fotografija s podpisom"
+        },
+        "alt": {
+          "it": "Masserizie sulla banchina innevata di Pola, navi all’ormeggio.",
+          "en": "Household goods on the snow-covered quay in Pula, with ships at anchor.",
+          "sl": "Imetje na zasneženem pomolu v Pulju in privezane ladje."
+        }
+      }
+    }
+  ],
+  "persone/riccardo-bellobarbich/index.html": [
+    {
+      "slug": "esodo-giuliano-dalmata-unuci",
+      "title": "L’esodo giuliano-dalmata nell’Italia del 1946–48",
+      "cover": true,
+      "coverAttribution": {
+        "caption": {
+          "it": "Andrea Benedetti, porto di Pola, 2 febbraio 1947, secondo la didascalia de L’Arena di Pola del 10 giugno 1995, p. 1. Particolare della pagina a stampa, CC BY 4.0.",
+          "en": "Andrea Benedetti, harbour in Pula (Pola), 2 February 1947, as dated in L’Arena di Pola, 10 June 1995, p. 1. Detail of the printed page, CC BY 4.0.",
+          "sl": "Andrea Benedetti, pristanišče v Pulju, 2. februarja 1947 po podpisu v časopisu L’Arena di Pola, 10. junij 1995, str. 1. Izrez tiskane strani, CC BY 4.0."
+        },
+        "sourceUrl": "https://arenadipola.com/articoli/23988",
+        "sourceLabel": {
+          "it": "Fotografia e didascalia",
+          "en": "Photograph and caption",
+          "sl": "Fotografija s podpisom"
+        },
+        "alt": {
+          "it": "Masserizie sulla banchina innevata di Pola, navi all’ormeggio.",
+          "en": "Household goods on the snow-covered quay in Pula, with ships at anchor.",
+          "sl": "Imetje na zasneženem pomolu v Pulju in privezane ladje."
+        }
+      }
+    }
+  ],
+  "index.html#luoghi/monfalcone": [
+    {
+      "slug": "esodo-giuliano-dalmata-unuci",
+      "title": "L’esodo giuliano-dalmata nell’Italia del 1946–48",
+      "cover": true,
+      "coverAttribution": {
+        "caption": {
+          "it": "Andrea Benedetti, porto di Pola, 2 febbraio 1947, secondo la didascalia de L’Arena di Pola del 10 giugno 1995, p. 1. Particolare della pagina a stampa, CC BY 4.0.",
+          "en": "Andrea Benedetti, harbour in Pula (Pola), 2 February 1947, as dated in L’Arena di Pola, 10 June 1995, p. 1. Detail of the printed page, CC BY 4.0.",
+          "sl": "Andrea Benedetti, pristanišče v Pulju, 2. februarja 1947 po podpisu v časopisu L’Arena di Pola, 10. junij 1995, str. 1. Izrez tiskane strani, CC BY 4.0."
+        },
+        "sourceUrl": "https://arenadipola.com/articoli/23988",
+        "sourceLabel": {
+          "it": "Fotografia e didascalia",
+          "en": "Photograph and caption",
+          "sl": "Fotografija s podpisom"
+        },
+        "alt": {
+          "it": "Masserizie sulla banchina innevata di Pola, navi all’ormeggio.",
+          "en": "Household goods on the snow-covered quay in Pula, with ships at anchor.",
+          "sl": "Imetje na zasneženem pomolu v Pulju in privezane ladje."
+        }
+      }
+    }
+  ],
+  "index.html#cronologia/controesodo-cominform": [
+    {
+      "slug": "esodo-giuliano-dalmata-unuci",
+      "title": "L’esodo giuliano-dalmata nell’Italia del 1946–48",
+      "cover": true,
+      "coverAttribution": {
+        "caption": {
+          "it": "Andrea Benedetti, porto di Pola, 2 febbraio 1947, secondo la didascalia de L’Arena di Pola del 10 giugno 1995, p. 1. Particolare della pagina a stampa, CC BY 4.0.",
+          "en": "Andrea Benedetti, harbour in Pula (Pola), 2 February 1947, as dated in L’Arena di Pola, 10 June 1995, p. 1. Detail of the printed page, CC BY 4.0.",
+          "sl": "Andrea Benedetti, pristanišče v Pulju, 2. februarja 1947 po podpisu v časopisu L’Arena di Pola, 10. junij 1995, str. 1. Izrez tiskane strani, CC BY 4.0."
+        },
+        "sourceUrl": "https://arenadipola.com/articoli/23988",
+        "sourceLabel": {
+          "it": "Fotografia e didascalia",
+          "en": "Photograph and caption",
+          "sl": "Fotografija s podpisom"
+        },
+        "alt": {
+          "it": "Masserizie sulla banchina innevata di Pola, navi all’ormeggio.",
+          "en": "Household goods on the snow-covered quay in Pula, with ships at anchor.",
+          "sl": "Imetje na zasneženem pomolu v Pulju in privezane ladje."
+        }
+      }
+    }
+  ],
+  "video/le-tabacchine/index.html": [
+    {
+      "slug": "i-mamuli-del-23",
+      "title": "I mamuli del ’23 · Storia di una generazione travagliata",
+      "cover": true,
+      "coverAttribution": null
     }
   ]
 };

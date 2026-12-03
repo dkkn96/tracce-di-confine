@@ -842,6 +842,25 @@
         "Padriče",
         "Padriciano / Padriče"
       ]
+    },
+    {
+      "it": "Servola",
+      "sl": "Škedenj",
+      "en": "Servola / Škedenj",
+      "forms": [
+        "Servola",
+        "Škedenj"
+      ]
+    },
+    {
+      "it": "Bergogna",
+      "en": "Breginj / Bergogna",
+      "sl": "Breginj",
+      "forms": [
+        "Bergogna",
+        "Breginj",
+        "Breginj / Bergogna"
+      ]
     }
   ],
   "protected": [

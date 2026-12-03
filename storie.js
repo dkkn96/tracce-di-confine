@@ -313,9 +313,11 @@ function paintStoryPlace(id, scale = "adriatico") {
   mapCaption.innerHTML = `<span>${escapeText(t(caption))}</span> · <a href="${satelliteRoute}">${escapeText(t("Veduta satellitare del 2025"))}</a>
     <details class="relief-sources"${creditsOpen ? " open" : ""}><summary>${escapeText(t("Fonti della carta"))}</summary>
     <p>${escapeText(t("Il rilievo e i fondali provengono da"))} <a href="https://doi.org/10.25921/fd45-gt74" translate="no">NOAA NCEI, ETOPO 2022</a>.
-    ${escapeText(t("Le terre emerse sono disegnate su dati"))} <a href="https://www.naturalearthdata.com/downloads/10m-physical-vectors/" translate="no">Natural Earth</a>.
+    ${escapeText(t("La distinzione tra terra e acqua segue"))} <a href="https://doi.org/10.5281/zenodo.7254221" translate="no">ESA WorldCover 2021 v200</a>.
+    ${escapeText(t("Dove manca la copertura satellitare si usano i dati di"))} <a href="https://www.naturalearthdata.com/downloads/10m-physical-vectors/" translate="no">Natural Earth</a>.
     ${escapeText(t("La linea di costa al livello medio del mare proviene da"))} <a href="https://doi.org/10.12770/36821cff-56db-4e96-8426-ddfe68240c4b" translate="no">Deltares, EMODnet Bathymetry Consortium, World Coastline 2022</a>
-    (© EU, <a href="https://creativecommons.org/licenses/by/4.0/" translate="no">CC BY 4.0</a>). ${escapeText(t("La carta è destinata all’orientamento storico. Non usarla per la navigazione."))}</p></details>`;
+    (© EU, <a href="https://creativecommons.org/licenses/by/4.0/" translate="no">CC BY 4.0</a>). ${escapeText(t("La carta è destinata all’orientamento storico. Non usarla per la navigazione."))}</p>
+    <p lang="en" translate="no">© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p></details>`;
   if (!id) {
     const title = scale === "golfo" ? "Golfo di Trieste" : scale === "istria-quarnaro" ? "Istria e Quarnaro" : "Adriatico orientale";
     const description = scale === "golfo" ? "Questa inquadratura ingrandisce Gorizia, Monfalcone, Trieste, Capodistria e Isola. Scegli un nome nell’elenco per leggere le storie documentate in ciascun luogo." :
@@ -349,7 +351,7 @@ function paintStoryPlace(id, scale = "adriatico") {
     ${isPola ? '<a class="text-action" href="studi/bambini-esuli-di-pola/index.html">Lasciare Pola da bambini ' + icon("right") + '</a>' : ""}
     ${isPola ? '<a class="text-action" href="dossier/vergarolla/index.html">Il dossier su Vergarolla ' + icon("right") + '</a>' : ""}
     ${visible ? '<ul class="selected-stories">' + visible + '</ul>' : ""}${additional}${guideLinks}
-    <a class="text-action" href="#luoghi/${id}">Scheda del luogo ${icon("right")}</a>
+    <a class="text-action" href="luoghi/${encodeURIComponent(id)}/index.html">Scheda del luogo ${icon("right")}</a>
     <button type="button" class="back-to-mark" data-story-point="${id}">${icon("location")} Scegli un altro luogo</button>
     ${scale === "golfo" ? '<a class="text-action selection-gulf-link" href="#vite/golfo">Tutti i luoghi del golfo ' + icon("right") + '</a>' : scale === "istria-quarnaro" ? '<a class="text-action selection-regional-link" href="#vite/istria-quarnaro">Tutti i luoghi dell’Istria e del Quarnaro ' + icon("right") + '</a>' : ""}`;
 }
@@ -533,7 +535,7 @@ function relatedFilmList(films, escape, asset = value => value, lang = "it") {
     const editionUrl = creditUrl?.endsWith("/locandine/"+film.slug+"-1280.webp")
       ? creditUrl.replace(film.slug+"-1280.webp",coverStem+"-1280.webp") : creditUrl;
     const attribution = film.coverAttribution
-      ? `<p class="poster-credit">${escape(film.coverAttribution.caption.it)} · <a href="${escape(editionUrl)}">${escape(film.coverAttribution.sourceLabel.it)}</a></p>`
+      ? `<p class="poster-credit"><span>${escape(film.coverAttribution.caption.it)}</span> · <a href="${escape(editionUrl)}">${escape(film.coverAttribution.sourceLabel.it)}</a></p>`
       : film.cover ? '<p class="poster-credit">Illustrazione editoriale generata con IA</p>' : "";
     return `<li><a href="video/${escape(film.slug)}/index.html">${cover}<span>${escape(film.title)}</span></a>${attribution}</li>`;
   });

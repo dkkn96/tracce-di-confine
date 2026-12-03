@@ -13,6 +13,7 @@ from urllib.parse import urlsplit, urlunsplit
 from lxml import etree, html
 from PIL import Image
 from place_names import PlaceNames
+from site_paths import edition_pages
 
 SITE = Path(__file__).resolve().parents[1]
 NAMES = PlaceNames(SITE)
@@ -187,10 +188,12 @@ def video_labels(lang):
             f'{title} · Tracce di confine': f'{localized_title} · Tracce di confine',
             f'{title} · Videoteca · Tracce di confine': f'{localized_title} · {library} · Tracce di confine',
         })
-        for field in ('summary', 'context'):
+        for field in ('summary', 'context', 'place', 'category'):
             source, localized = film.get(field), edition.get(field)
             if isinstance(source, str) and isinstance(localized, str):
                 labels[source] = localized
+        if cover_alt := film.get('coverAlt'):
+            labels[cover_alt['it']] = cover_alt[lang]
         for item in [*film.get('related', []), *film.get('references', [])]:
             translations = item.get('labels')
             if translations is None:
@@ -218,7 +221,7 @@ def date_labels():
     expression = re.compile(r'(?<!\d)([1-9]|[12]\d|3[01])(?:[–-]([1-9]|[12]\d|3[01]))? ('+
                             '|'.join(months['it'])+r') ((?:18|19|20)\d{2})(?!\d)', re.I)
     paths = [*SITE.glob('*.js'), *(SITE/'edizioni/ricerche').glob('*.json'),
-             *(p for p in SITE.rglob('index.html') if p.relative_to(SITE).parts[0] not in {'sl','en','.git'})]
+             *edition_pages(SITE)]
     labels = {'en': {}, 'sl': {}}
     for path in paths:
         for date in expression.finditer(path.read_text(encoding='utf-8')):
@@ -434,6 +437,9 @@ def localized(source,lang,page,base,table):
     doc.set('lang',lang)
     locbase=posixpath.join('' if lang=='it' else lang,base)
     posters=localized_posters(lang)
+    for link in doc.xpath('//header//nav[@aria-label="Navigazione principale"]/a[@href]'):
+        if urlsplit(link.get('href')).fragment == 'luoghi':
+            link.set('href', relative('luoghi/index.html', base))
     if doc.find('head/base') is not None:
         for skip in doc.xpath('//a[contains(concat(" ", normalize-space(@class), " "), " skip ")][starts-with(@href, "#")]'):
             skip.set('href', relative(page, base) + skip.get('href'))
@@ -500,6 +506,12 @@ def localized(source,lang,page,base,table):
         if 'style' in node.attrib:
             node.set('style',re.sub(r'''url\((['"]?)([^)'"]+)\1\)''',lambda m:"url('"+asset(m[2])+"')",node.get('style')))
     visit(doc)
+    if page.startswith('luoghi/'):
+        heading = doc.xpath('//main//h1')[0]
+        title = ' '.join(''.join(heading.itertext()).split()) + ' · Tracce di confine'
+        doc.find('head/title').text = title
+        for node in doc.xpath('//meta[@property="og:title" or @name="twitter:title"]'):
+            node.set('content', title)
     describe_social_image(doc)
     for nav in doc.xpath('//header[contains(concat(" ",normalize-space(@class)," ")," masthead " )]//nav'):
         for anchor in nav.xpath('./a[contains(@href,"video/index.html")]'):
@@ -555,7 +567,7 @@ def build(incoming):
     write_lexicons(tables,home_data)
     root=expand_app_scripts((SITE/'index.html').read_text(encoding='utf-8'))
     known_app_paths=app_paths(root,'.')
-    pages=sorted(p for p in SITE.rglob('index.html') if p.relative_to(SITE).parts[0] not in {'sl','en','.git','.redazione'})
+    pages=edition_pages(SITE)
     for file in pages:
         page=file.relative_to(SITE).as_posix()
         original=expand_app_scripts(BLOCK.sub('',file.read_text(encoding='utf-8')))

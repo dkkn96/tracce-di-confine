@@ -14,9 +14,9 @@
     event: { it:"Date in cronologia", en:"Timeline events", sl:"Dogodki v kronologiji" }
   };
   const filterCopy = {
-    it: { label:"Tipo di risultato", all:"Tutti i risultati", empty:"Nessun risultato di questo tipo. Puoi scegliere un altro tipo." },
-    en: { label:"Result type", all:"All results", empty:"No matches of this type. You can choose another type." },
-    sl: { label:"Vrsta zadetka", all:"Vsi zadetki", empty:"Med zadetki ni izbrane vrste. Izberete lahko drugo vrsto." }
+    it: { label:"Tipo di risultato", all:"Tutti i risultati", empty:"Nessun risultato di questo tipo. Puoi scegliere un altro tipo.", citations:"Dove compare questa fonte" },
+    en: { label:"Result type", all:"All results", empty:"No matches of this type. You can choose another type.", citations:"Where this source appears" },
+    sl: { label:"Vrsta zadetka", all:"Vsi zadetki", empty:"Med zadetki ni izbrane vrste. Izberete lahko drugo vrsto.", citations:"Kje je naveden ta vir" }
   }[lang];
   const kinds = ["person","place","study","dossier","document","video","event","period","route","source"];
   const filterBox = document.createElement("div");
@@ -75,12 +75,20 @@
           reject(new Error("Search index unavailable"));
         };
         document.head.append(script);
-      }).then(hits => hits.map(hit => {
+      }).then(hits => {
+        const citations = new Map();
+        const entries = hits.map(hit => {
           const name = fold(hit.title);
           const aliases = hit.terms.map(fold);
           const vocabulary = aliases.join(" ");
-          return {hit, name, aliases, vocabulary, full: [name,vocabulary,fold(hit.detail)].join(" ")};
-        })).catch(error => { index = undefined; throw error; });
+          if (hit.kind === "source" && Number.isInteger(hit.ref)) {
+            if (!citations.has(hit.ref)) citations.set(hit.ref, new Map());
+            citations.get(hit.ref).set(hit.href, hit.context);
+          }
+          return {hit, name, aliases, vocabulary, full: [name,vocabulary,fold(hit.detail),fold(hit.context || "")].join(" ")};
+        });
+        return {entries, citations};
+      }).catch(error => { index = undefined; throw error; });
     }
     return index;
   }
@@ -90,6 +98,22 @@
     const link = element("a", hit.title);
     link.href = new URL(hit.href, edition);
     row.append(link, element("p", hit.detail));
+    if (hit.citations?.size > 1) {
+      const details = document.createElement("details");
+      details.className = "search-citations";
+      const summary = element("summary", filterCopy.citations + " (" + hit.citations.size + ")");
+      const list = document.createElement("ul");
+      const locations = [...hit.citations].sort((a,b) => a[1].localeCompare(b[1], lang));
+      for (const [href, title] of locations) {
+        const locationLink = element("a", title);
+        locationLink.href = new URL(href, edition);
+        const item = document.createElement("li");
+        item.append(locationLink);
+        list.append(item);
+      }
+      details.append(summary, list);
+      row.append(details);
+    }
     return row;
   }
 
@@ -147,16 +171,22 @@
     if (!words.length) words = [phrase];
     status.textContent = labels.loading;
     try {
-      const entries = await getIndex();
+      const {entries, citations} = await getIndex();
       if (id !== revision) return;
       const matches = entries.map(entry => ({hit:entry.hit, score:score(entry, phrase, words)}))
         .filter(match => match.score).sort((a,b) => b.score-a.score || a.hit.title.localeCompare(b.hit.title, lang));
       const groups = new Map();
+      const seenSources = new Set();
+      let total = 0;
       for (const {hit} of matches) {
+        const locations = hit.kind === "source" && citations.get(hit.ref);
+        if (locations && seenSources.has(hit.ref)) continue;
+        if (locations) seenSources.add(hit.ref);
         if (!groups.has(hit.kind)) groups.set(hit.kind, []);
-        groups.get(hit.kind).push(hit);
+        groups.get(hit.kind).push(locations?.size > 1 ? {...hit, citations:locations} : hit);
+        total++;
       }
-      showResults(groups, matches.length, kind);
+      showResults(groups, total, kind);
     } catch {
       if (id !== revision) return;
       filterBox.hidden = true;
