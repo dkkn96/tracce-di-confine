@@ -956,8 +956,8 @@ async function checkCitablePassages(browser, lang) {
     sl: /^Predvajaj od\s+/
   };
   const passages = [
-    { label: 'Endrigo newsreel', page: '/studi/pola-in-un-disco/index.html', panel: 'film-ascoltare-1947', seconds: 465, displayTime: '7:45', videoId: VIDEO_ID },
-    { label: 'Giulio Marongiu testimony', page: '/persone/giulio-marongiu/index.html', panel: 'person-recording', seconds: 259, displayTime: '4:19', videoId: 'RfL90KxNNPw' }
+    { label: 'Endrigo newsreel', page: '/studi/pola-in-un-disco/index.html', appShell: false, panel: 'film-ascoltare-1947', seconds: 465, displayTime: '7:45', videoId: VIDEO_ID },
+    { label: 'Giulio Marongiu testimony', page: '/persone/giulio-marongiu/index.html', appShell: true, panel: 'person-recording', seconds: 259, displayTime: '4:19', videoId: 'RfL90KxNNPw' }
   ];
   const nextLanguage = { it: 'en', en: 'sl', sl: 'it' }[lang];
 
@@ -1032,11 +1032,15 @@ async function checkCitablePassages(browser, lang) {
       const target = page.locator('#' + targetId);
       assert.equal(await target.evaluate(node => node.matches(':target')), true, lang + ' ' + item.label + ' direct shared URL did not land on the passage');
       const appLoader = page.locator('script[src*="avvio-app.js"][data-app-mode="page"]');
-      assert.equal(await appLoader.count(), 1, lang + ' ' + item.label + ' page-mode avvio-app loader is missing');
-      const appSources = await appLoader.evaluate(node => JSON.parse(node.dataset.appSrcs || '[]').map(source => new URL(source, document.baseURI).href));
-      assert.ok(appSources.length > 0, lang + ' ' + item.label + ' page-mode loader exposes no app sources');
+      assert.equal(await appLoader.count(), Number(item.appShell), lang + ' ' + item.label + ' page has the wrong app loader');
+      const appSources = await appLoader.evaluateAll(nodes => nodes.flatMap(node =>
+        JSON.parse(node.dataset.appSrcs || '[]').map(source => new URL(source, document.baseURI).href)));
+      assert.equal(appSources.length > 0, item.appShell, lang + ' ' + item.label + ' unexpected app source list');
       const loadedResources = await page.evaluate(() => performance.getEntriesByType('resource').map(entry => entry.name));
       const scriptPreloads = await page.locator('link[rel="preload"][as="script"]').evaluateAll(links => links.map(link => link.href));
+      const loadedAtlasRuntime = [...loadedResources, ...scriptPreloads].some(url =>
+        /\/(?:atlante|storie|vite-ricerche|interfaccia)\.js$/.test(new URL(url).pathname));
+      assert.equal(loadedAtlasRuntime, false, lang + ' ' + item.label + ' loaded the atlas on a direct passage link');
       for (const source of appSources) {
         assert.equal(loadedResources.includes(source), false, lang + ' ' + item.label + ' shared passage startup loaded an app module: ' + source);
         assert.equal(scriptPreloads.includes(source), false, lang + ' ' + item.label + ' shared passage startup preloaded an app module: ' + source);
