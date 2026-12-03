@@ -13,7 +13,7 @@ SITE = Path(__file__).resolve().parents[1]
 DATA = SITE / "edizioni/ricerche"
 BASE = "https://dkkn96.github.io/tracce-di-confine/"
 GROUPS = {
-    "Famiglie e spostamenti": ("merna-cimitero", "torino-famiglie", "pola-buenos-aires", "bambini-esuli-di-pola", "gorizia-buenos-aires", "terremoto-breginj", "grado-profughi", "padriciano", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
+    "Famiglie e spostamenti": ("wagna", "merna-cimitero", "torino-famiglie", "pola-buenos-aires", "bambini-esuli-di-pola", "gorizia-buenos-aires", "terremoto-breginj", "grado-profughi", "padriciano", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
     "Lavoro e città": ("ana-slavec", "servola-donne-del-pane", "anita-pittoni", "magajna-sciopero-primorski", "giro-pieris-1946", "isola-marija-stibilj", "narodni-dom", "pola-tempio-augusto-dopoguerra", "zara-in-fotografia", "operai-in-jugoslavia", "buccari-nuvole-e-terremoti", "scienza-sul-confine", "atelier-wulz", "trieste-e-le-maree", "gorizia-in-volo", "pescatori-del-carso", "tabacco-adriatico", "ferrovia", "saline-di-pirano", "corso-9", "savrinke", "servola", "san-giovanni", "miniere", "porti", "budapest"),
     "Scuola e lingue": ("il-nome-di-san-pietro", "scuola-bilingue-di-speter", "pola-fotografie-di-scuola", "ita-rina", "pola-in-un-disco", "cecilia-seghizzi", "ana-vidovic-anka-i-stanko", "rovigno-canti-1877", "tomizza-e-materada", "carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
     "Guerra e persecuzioni": ("borovnica", "ospedale-franja", "rom-sinti-confine", "fiume-1813", "persecuzioni", "el-shatt"),
@@ -22,6 +22,7 @@ GROUPS = {
 ORDER = [slug for group in GROUPS.values() for slug in group]
 FEATURED = ("giro-pieris-1946", "gorizia-buenos-aires", "censimento-1910", "bambini-esuli-di-pola")
 HOME = {
+    "wagna": ("1915–1918", "Wagna", "assets/wagna-sala-1915.webp"),
     "il-nome-di-san-pietro": ("1867–1899", "San Pietro al Natisone", "assets/speter-pf-122-740.webp"),
     "scuola-bilingue-di-speter": ("1977–2002", "San Pietro al Natisone", "assets/gruden-375-740.webp"),
     "merna-cimitero": ("1947–2025", "Merna", "assets/merna-2015-480.webp"),
@@ -103,6 +104,9 @@ PLACE_LABELS.update({"tomaj":"Tomadio / Tomaj", "grado":"Grado / Gradež",
 PLACE_LABELS.update({"buccari":"Buccari / Bakar", "volosca":"Volosca / Volosko", "zagabria":"Zagabria / Zagreb"})
 PLACE_LABELS["merna"] = "Merna"
 PLACE_LABELS["speter"] = "San Pietro al Natisone"
+PLACE_LABELS["wagna"] = "Wagna"
+PLACE_LABELS["darda"] = "Darda"
+PLACE_LABELS["vienna"] = "Vienna"
 PLACE_LABELS["cerkno"] = "Circhina / Cerkno"
 PLACE_LABELS["bukovica"] = "Boccavizza"
 PLACE_LABELS["padriciano"] = "Padriciano / Padriče"
@@ -417,7 +421,10 @@ def reference_map(spec):
             raise ValueError(f"Point outside map: {point['place']}")
         label = escape(line(point["name"]))
         target = "riferimento-" + point["place"]
-        marks.append(f'<a class="reference-point" href="#{target}" style="left:{x}%;top:{y}%"><b>{label}</b></a>')
+        side = point.get("labelSide", "below")
+        if side not in {"below", "above", "right", "upper-right", "lower-right"}:
+            raise ValueError(f"Unknown map label position: {side}")
+        marks.append(f'<a class="reference-point" data-side="{side}" href="#{target}" style="left:{x}%;top:{y}%"><b>{label}</b></a>')
         source = a(point["url"], line(point["credit"]))
         notes.append(f'<li id="{target}" tabindex="-1"><h4>{a("../../luoghi/" + point["place"] + "/index.html", line(point["name"]))}</h4>'
                      f'<p>{escape(line(point["note"]))}</p>{source}</li>')
@@ -848,7 +855,7 @@ def shelf(data, prefix, person_names):
         terms = [*book["title"].values(), *(person["name"] for person in people)]
         terms.extend(person_names[pid] for chapter in chapters for pid in chapter.get("people", []) if pid in person_names)
         places = [entry["placeId"] for entry in [*chapters, *people]]
-        places.extend(place for person in people for place in person.get("otherPlaceIds", []))
+        places.extend(place for entry in [*chapters, *people] for place in entry.get("otherPlaceIds", []))
         places.extend(entry["id"] for entry in book.get("places", []))
         for place in dict.fromkeys(places):
             terms.extend(place_forms.get(place, [PLACE_LABELS.get(place, place)]))
@@ -1006,12 +1013,18 @@ def build():
                 if photo.get("licenseUrl"): illustration["license"]={"label":line(photo["license"]),"url":photo["licenseUrl"]}
                 illustrations[key] = illustration
                 people[p["id"]]["plateId"] = key
+        # Prefer a chapter centred on the place when several chapters mention it.
+        primary_places = {c["placeId"] for c in d.get("chapters", [])}
         for c in d.get("chapters",[]):
             link = {"href":f'studi/{slug}/index.html#{c["id"]}',"title":line(c["title"])}
-            place_guides.setdefault(c["placeId"], {}).setdefault(slug, {
-                "title": line(d["title"]), "href": link["href"]
-            })
-            for key in ["luoghi/"+c["placeId"],*["vite/"+p for p in c.get("people",[])]]: connections.setdefault(key,[]).append(link)
+            for place in dict.fromkeys([c["placeId"], *c.get("otherPlaceIds", [])]):
+                connections.setdefault("luoghi/" + place, []).append(link)
+                if place == c["placeId"] or place not in primary_places:
+                    place_guides.setdefault(place, {}).setdefault(slug, {
+                        "title": line(d["title"]), "href": link["href"]
+                    })
+            for person in c.get("people", []):
+                connections.setdefault("vite/" + person, []).append(link)
             if event := c.get("timeline"):
                 references = [source["url"] for source in c["sources"]]
                 event_source = event.get("sourceUrl", references[0])

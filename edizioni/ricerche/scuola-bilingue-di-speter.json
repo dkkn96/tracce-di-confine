@@ -141,6 +141,16 @@
             "sl": "Katoliški glas, 6. oktobra, str. 4."
           }
         }
+      ],
+      "extraRoutes": [
+        {
+          "href": "studi/il-nome-di-san-pietro/index.html#il-consiglio",
+          "title": {
+            "it": "Il nome del paese nel verbale del 1867",
+            "en": "The village name in the 1867 minutes",
+            "sl": "Ime kraja v zapisniku iz leta 1867"
+          }
+        }
       ]
     },
     {

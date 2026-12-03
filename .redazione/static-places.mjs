@@ -140,10 +140,6 @@ function mapContext(record, context, escapeHtml) {
   if (record.mapHref) {
     return `<p><a class="text-action" href="${escapeHtml(record.mapHref)}">Trova il luogo sulla carta</a></p>`;
   }
-  if (id === "vienna") {
-    return `<p>Questo luogo è fuori dalle tre viste cartografiche dell’atlante.</p>
-      <p><a class="text-action" href="index.html#carta">Apri le carte dell’Adriatico orientale</a></p>`;
-  }
   return `<p>Le carte dell’atlante non hanno un segnaposto dedicato per questa località.</p>
       <p><a class="text-action" href="index.html#carta">Apri le carte dell’Adriatico orientale come contesto</a></p>`;
 }
@@ -305,26 +301,11 @@ export async function staticPlacePages({template,rootAddress,site,places,people,
         }
       }
     } else {
-      const details = {
-        vienna:{person:"max-fabiani",section:0,name:"Vienna"},
-      }[id];
-      if (details) {
-        const person = people[details.person];
-        const section = person?.sections?.[details.section];
-        if (!person || !section || !(person.otherPlaceIds || []).includes(id)) throw new Error(`The biographical reference for ${id} changed`);
-        record = {id,name:details.name,contextLabel:"Luogo citato in una biografia",description:"",sections:[{title:section.title,paragraphs:[section.text]}]};
-        refs = (section.refs || []).map(ref => {
-          const source = sources[ref];
-          if (!source) throw new Error(`Missing place reference ${ref} (${id})`);
-          return source;
-        });
-      } else {
-        const linkedPeople = Object.values(people).filter(person => person.placeId === id || (person.otherPlaceIds || []).includes(id));
-        if (!linkedPeople.length && !(guides[id] || []).length) throw new Error("No verified source record or linked story for place " + id);
-        const aliases = researchPlaceNames?.[id];
-        const name = Array.isArray(aliases) ? aliases[0] : typeof aliases === "string" ? aliases : id.split("-").map(part => part.charAt(0).toUpperCase() + part.slice(1)).join(" ");
-        record = {id,name,contextLabel:"Luogo citato nell’atlante",description:"",sections:[]};
-      }
+      const linkedPeople = Object.values(people).filter(person => person.placeId === id || (person.otherPlaceIds || []).includes(id));
+      if (!linkedPeople.length && !(guides[id] || []).length) throw new Error("No verified source record or linked story for place " + id);
+      const aliases = researchPlaceNames?.[id];
+      const name = Array.isArray(aliases) ? aliases[0] : typeof aliases === "string" ? aliases : id.split("-").map(part => part.charAt(0).toUpperCase() + part.slice(1)).join(" ");
+      record = {id,name,contextLabel:"Luogo citato nell’atlante",description:"",sections:[]};
     }
     const relation = peopleByPlace.get(id);
     record.links ||= [];

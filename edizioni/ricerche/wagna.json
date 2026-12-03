@@ -1,0 +1,1663 @@
+{
+  "id": "wagna",
+  "publishedOn": "2026-12-03",
+  "title": {
+    "it": "Chi poteva lasciare Wagna?",
+    "en": "Who could leave Wagna?",
+    "sl": "Kdo je lahko zapustil Wagno?"
+  },
+  "intro": {
+    "it": "Per le sorelle Dalino fu decisivo un posto di lavoro. Per le donne della famiglia Furlani servì il permesso di pagarsi una stanza altrove. La cugina di Maria Cherin, invece, avrebbe avuto bisogno di un permesso persino per fermarsi una notte. Tre racconti di profughi della Grande Guerra, accanto alle fotografie del campo e a un manifesto del 1916.",
+    "en": "A job made the difference for the Dalino sisters. The women in the Furlani family needed permission to rent rooms elsewhere at their own expense. Maria Cherin’s cousin needed a permit even to stay one night. Three refugee accounts from the First World War accompany photographs of the camp and a poster from 1916.",
+    "sl": "Za sestri Dalino je bila odločilna zaposlitev. Ženski iz družine Furlani sta potrebovali dovoljenje, da sta si na lastne stroške poiskali sobo drugje. Sestrična Marie Cherin bi potrebovala dovoljenje že za eno noč. Tri begunske pripovedi iz prve svetovne vojne spremljajo fotografije taborišča in plakat iz leta 1916."
+  },
+  "image": {
+    "src": "assets/wagna-sala-1915.webp",
+    "width": 1288,
+    "height": 930,
+    "alt": {
+      "it": "Le macchine da cucire sono disposte lungo i tavoli accanto alle finestre. In primo piano una stoffa chiara scende verso il pavimento.",
+      "en": "Sewing machines line the tables beside the windows. In the foreground light fabric hangs towards the floor.",
+      "sl": "Šivalni stroji stojijo na mizah ob oknih. V ospredju svetlo blago sega proti tlom."
+    },
+    "url": "https://digital.wienbibliothek.at/wbrobv/content/pageview/443633",
+    "license": "Public Domain Mark 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "shareSrc": "assets/wagna-sala-1915.webp",
+    "shareAlt": {
+      "it": "Le macchine da cucire sono disposte lungo i tavoli accanto alle finestre. In primo piano una stoffa chiara scende verso il pavimento.",
+      "en": "Sewing machines line the tables beside the windows. In the foreground light fabric hangs towards the floor.",
+      "sl": "Šivalni stroji stojijo na mizah ob oknih. V ospredju svetlo blago sega proti tlom."
+    },
+    "credit": {
+      "it": "La sala del cucito, particolare della tavola 16. Le lavoratrici fotografate restano senza nome. Flüchtlingslager Wagna bei Leibnitz, 1915. Wienbibliothek im Rathaus, B-61803.",
+      "en": "The sewing room, detail of plate 16. The women in the photograph are unnamed. Flüchtlingslager Wagna bei Leibnitz, 1915. Wienbibliothek im Rathaus, B-61803.",
+      "sl": "Šivalnica, izrez s slike 16. Imena fotografiranih delavk niso navedena. Flüchtlingslager Wagna bei Leibnitz, 1915. Wienbibliothek im Rathaus, B-61803."
+    }
+  },
+  "chapters": [
+    {
+      "id": "due-partenze",
+      "placeId": "wagna",
+      "otherPlaceIds": [
+        "gorizia",
+        "darda"
+      ],
+      "years": "1915",
+      "people": [
+        "antonia-e-maria-dalino",
+        "clemente-furlani"
+      ],
+      "title": {
+        "it": "Due partenze, un campo in Stiria",
+        "en": "Two departures, one camp in Styria",
+        "sl": "Dva odhoda, eno taborišče na Štajerskem"
+      },
+      "paragraphs": [
+        {
+          "it": "A giugno la famiglia Dalino lascia Rovigno con un treno di sessanta vagoni. Prima di arrivare in Stiria passa per Darda e per una casa di contadini. A novembre i familiari di Clemente Furlani partono da Gorizia. Contano di fermarsi a Trieste, dove però viene loro impedito di scendere. Le due storie arrivano a Wagna da direzioni diverse. Nessuna delle testimonianze racconta un incontro fra le famiglie.",
+          "en": "In June the Dalino family leaves Rovinj on a train of sixty wagons. Before reaching Styria they pass through Darda and stay in a farmhouse. In November Clemente Furlani’s relatives leave Gorizia. They intend to stop in Trieste, but are prevented from getting off. The two accounts reach Wagna from different directions. Neither describes a meeting between the families.",
+          "sl": "Junija družina Dalino zapusti Rovinj z vlakom, ki ima šestdeset vagonov. Pred prihodom na Štajersko se ustavi v Dardi in prebiva pri kmečki družini. Novembra sorodniki Clementeja Furlanija zapustijo Gorico. Nameravajo ostati v Trstu, a jim tam preprečijo izstop. Pripovedi vodita v Wagno iz različnih smeri. O srečanju družin ne govori nobena."
+        },
+        {
+          "it": "Wagna era un campo per profughi vicino a Leibnitz. Le fotografie pubblicate nel 1915 mostrano spazi che avevano una funzione precisa, come il laboratorio di cucito. I racconti raccolti molti anni dopo seguono invece decisioni che una fotografia difficilmente registra. Chi poteva pagare un alloggio fuori dal campo? Chi aveva un mestiere che permetteva di partire?",
+          "en": "Wagna was a refugee camp near Leibnitz. Photographs published in 1915 show rooms set aside for particular tasks, such as sewing. Accounts recorded many years later follow decisions a camera could scarcely capture. Who could pay for lodgings outside the camp? Whose trade made it possible to leave?",
+          "sl": "Wagna je bila begunsko taborišče blizu Lipnice. Fotografije iz leta 1915 prikazujejo namenske prostore, denimo šivalnico. Veliko pozneje zapisana pričevanja govorijo o odločitvah, ki jih je težko ujeti na fotografiji. Kdo si je lahko plačal stanovanje zunaj taborišča? Komu je poklic omogočil odhod?"
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=2",
+          "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=5",
+          "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=9",
+          "https://goriziagrandeguerra.cultura.gov.it/il-diario-di-clemente-furlani-la-famiglia-furlani-abbandona-gorizia/"
+        ],
+        [
+          "https://digital.wienbibliothek.at/wbrobv/content/titleinfo/443539",
+          "https://digital.wienbibliothek.at/wbrobv/content/pageview/443633",
+          "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=9",
+          "https://goriziagrandeguerra.cultura.gov.it/il-diario-di-clemente-furlani-la-famiglia-furlani-abbandona-gorizia/"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 349",
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=2",
+          "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+          "date": "1971",
+          "detail": {
+            "it": "Pagine 349–350. Cherin presenta le sorelle, ne indica le date di nascita nella nota 2 e descrive la partenza della famiglia.",
+            "en": "Pages 349–350. Cherin introduces the sisters, gives their dates of birth in note 2 and describes the family’s departure.",
+            "sl": "Strani 349–350. Cherin predstavi sestri, v opombi 2 navede datuma rojstva in opiše odhod družine."
+          }
+        },
+        {
+          "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 352",
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=5",
+          "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+          "date": "1971",
+          "detail": {
+            "it": "Pagine 352–353. La durata del viaggio viene dalla voce di Antonia. A raccontare il gesto di Antonia Godena è Maria. In calce si leggono le versioni italiane dei passi in rovignese.",
+            "en": "Pages 352–353. Antonia gives the length of the journey. Maria tells the story of Antonia Godena’s intervention. Italian renderings of the passages in the local dialect appear in the footnotes.",
+            "sl": "Strani 352–353. O trajanju poti govori Antonia, o nastopu Antonie Godena pa Maria. V opombah so italijanski prevodi odlomkov v rovinjskem narečju."
+          }
+        },
+        {
+          "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 356",
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=9",
+          "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+          "date": "1971",
+          "detail": {
+            "it": "Pagina 356 e nota 17. Durata del soggiorno, impiego di Antonia e intervento di Regio Grioni per le operaie del tabacco.",
+            "en": "Page 356 and note 17 give the length of stay, Antonia’s job and Regio Grioni’s work on behalf of the tobacco workers.",
+            "sl": "Stran 356 in opomba 17 navajata trajanje bivanja, Antoniino zaposlitev in pomoč, ki jo je delavkam tobačne tovarne nudil Regio Grioni."
+          }
+        },
+        {
+          "title": "Nonno Clemente racconta… · Cronache goriziane 1914–1918, pp. 317–318",
+          "url": "https://goriziagrandeguerra.cultura.gov.it/il-diario-di-clemente-furlani-la-famiglia-furlani-abbandona-gorizia/",
+          "by": "Clemente Furlani · Camillo Medeot (ed.)",
+          "date": "1976",
+          "detail": {
+            "it": "Gorizia, Arti Grafiche Campestrini. Il portale Gorizia e la Grande Guerra riproduce il passo sulla partenza. L’anno 1915 compare tra parentesi quadre. Il racconto passa dalla prima persona al plurale quando descrive chi viaggiò.",
+            "en": "Gorizia, Arti Grafiche Campestrini. The Gorizia e la Grande Guerra portal reproduces the passage about the departure. It supplies 1915 in square brackets. Furlani moves from “I” to “they” when describing the travellers.",
+            "sl": "Gorizia, Arti Grafiche Campestrini. Portal Gorizia e la Grande Guerra objavlja odlomek o odhodu. Letnica 1915 je v oglatih oklepajih. Ko Furlani opiše potnike, preide iz prve v tretjo osebo."
+          }
+        },
+        {
+          "title": "Flüchtlingslager Wagna bei Leibnitz: mit einer Abhandlung über die Alt-Römerstadt Flavia Solva",
+          "url": "https://digital.wienbibliothek.at/wbrobv/content/titleinfo/443539",
+          "by": "Franz Haimel",
+          "date": "1915, Graz",
+          "detail": {
+            "it": "Pubblicazione illustrata contemporanea sul campo; il catalogo della Wienbibliothek im Rathaus riporta l’edizione di Graz del 1915 e la licenza Public Domain Mark 1.0.",
+            "en": "A contemporary illustrated account of the camp; the Wienbibliothek im Rathaus catalogue records the 1915 Graz edition and its Public Domain Mark 1.0 status.",
+            "sl": "Sodobna ilustrirana publikacija o taborišču; katalog Wienbibliothek im Rathaus navaja graško izdajo iz leta 1915 in oznako Public Domain Mark 1.0."
+          }
+        },
+        {
+          "title": "Flüchtlingslager Wagna bei Leibnitz · 16. Nähstube",
+          "url": "https://digital.wienbibliothek.at/wbrobv/content/pageview/443633",
+          "by": "Wienbibliothek im Rathaus · B-61803",
+          "date": "1915",
+          "detail": {
+            "it": "Tavola 16. Il titolo tedesco identifica il locale di cucito. Nella fotografia si distinguono le macchine, i tessuti e le finestre lungo un lato della sala.",
+            "en": "Plate 16. The German title identifies the sewing room. Machines, lengths of cloth and a row of windows along one wall are visible.",
+            "sl": "Slika 16. Nemški naslov označuje šivalnico. Vidimo stroje, blago in vrsto oken ob eni steni."
+          }
+        }
+      ],
+      "referenceMap": {
+        "id": "luoghi-di-wagna",
+        "title": {
+          "it": "Dove si fermarono le famiglie",
+          "en": "Where the families stopped",
+          "sl": "Kje so se družine ustavile"
+        },
+        "src": "assets/wagna-rilievo-1600.webp",
+        "small": "assets/wagna-rilievo-800.webp",
+        "scale": "100 km",
+        "scalePercent": 14.473,
+        "points": [
+          {
+            "place": "wagna",
+            "name": "Wagna",
+            "position": [
+              43.2578,
+              47.9498
+            ],
+            "labelSide": "right",
+            "url": "#una-notte-senza-permesso",
+            "credit": {
+              "it": "Una notte nella baracca",
+              "en": "A night in the barracks",
+              "sl": "Noč v baraki"
+            },
+            "note": {
+              "it": "Il rombo indica il centro di Wagna, vicino a Leibnitz in Stiria. Il campo ospitò per periodi diversi le due famiglie e Maria Cherin.",
+              "en": "The diamond marks the centre of Wagna, near Leibnitz in Styria. The two families and Maria Cherin spent varying lengths of time in the camp.",
+              "sl": "Romb označuje središče Wagne pri Lipnici na Štajerskem. Družini in Maria Cherin so v taborišču prebivale različno dolgo."
+            }
+          },
+          {
+            "place": "rovigno",
+            "name": {
+              "it": "Rovigno",
+              "en": "Rovinj / Rovigno",
+              "sl": "Rovinj"
+            },
+            "position": [
+              22.0,
+              82.7014
+            ],
+            "labelSide": "lower-right",
+            "url": "#la-fermata-di-darda",
+            "credit": {
+              "it": "Il viaggio delle sorelle Dalino",
+              "en": "The Dalino sisters’ journey",
+              "sl": "Pot sester Dalino"
+            },
+            "note": {
+              "it": "Le sorelle Dalino partono in treno con i genitori e un fratello la sera del 2 giugno 1915.",
+              "en": "The Dalino sisters leave by train with their parents and a brother on the evening of 2 June 1915.",
+              "sl": "Sestri Dalino 2. junija 1915 zvečer s starši in bratom odpotujeta z vlakom."
+            }
+          },
+          {
+            "place": "darda",
+            "name": "Darda",
+            "position": [
+              78.0,
+              71.5575
+            ],
+            "labelSide": "below",
+            "url": "#la-fermata-di-darda",
+            "credit": {
+              "it": "Il viaggio delle sorelle Dalino",
+              "en": "The Dalino sisters’ journey",
+              "sl": "Pot sester Dalino"
+            },
+            "note": {
+              "it": "Dopo la sosta qui, la famiglia vive per alcuni mesi presso contadini, prima del trasferimento a Wagna.",
+              "en": "After the stop here, the family spends several months with farmers before moving to Wagna.",
+              "sl": "Po postanku tukaj družina nekaj mesecev živi pri kmetih, nato jo preselijo v Wagno."
+            }
+          },
+          {
+            "place": "gorizia",
+            "name": {
+              "it": "Gorizia",
+              "en": "Gorizia / Gorica",
+              "sl": "Gorica"
+            },
+            "position": [
+              21.8574,
+              65.1166
+            ],
+            "labelSide": "above",
+            "url": "#il-treno-dei-furlani",
+            "credit": {
+              "it": "Il racconto di Clemente Furlani",
+              "en": "Clemente Furlani’s account",
+              "sl": "Pripoved Clementeja Furlanija"
+            },
+            "note": {
+              "it": "I familiari di Clemente si mettono in cammino la sera del 22 novembre 1915.",
+              "en": "Clemente’s relatives set out on foot on the evening of 22 November 1915.",
+              "sl": "Clementejevi sorodniki se odpravijo peš 22. novembra 1915 zvečer."
+            }
+          },
+          {
+            "place": "trieste",
+            "name": {
+              "it": "Trieste",
+              "en": "Trieste / Trst",
+              "sl": "Trst"
+            },
+            "position": [
+              23.5723,
+              71.1166
+            ],
+            "labelSide": "upper-right",
+            "url": "#il-treno-dei-furlani",
+            "credit": {
+              "it": "Il racconto di Clemente Furlani",
+              "en": "Clemente Furlani’s account",
+              "sl": "Pripoved Clementeja Furlanija"
+            },
+            "note": {
+              "it": "Qui i Furlani vorrebbero fermarsi. Il treno li porta fino a Leibnitz e da lì raggiungono il campo.",
+              "en": "The Furlani family hopes to stay here. The train takes them on to Leibnitz, from where they reach the camp.",
+              "sl": "Tu bi Furlanijevi radi ostali. Vlak jih odpelje naprej do Lipnice, od koder pridejo v taborišče."
+            }
+          },
+          {
+            "place": "vienna",
+            "name": {
+              "it": "Vienna",
+              "en": "Vienna",
+              "sl": "Dunaj"
+            },
+            "position": [
+              52.2657,
+              17.2986
+            ],
+            "labelSide": "right",
+            "url": "#la-vendita-di-vienna",
+            "credit": {
+              "it": "Il manifesto di Vienna",
+              "en": "The Vienna poster",
+              "sl": "Dunajski plakat"
+            },
+            "note": {
+              "it": "Le sorelle Dalino si trasferiscono qui dopo il soggiorno a Wagna. Nel 1916 un manifesto invita i viennesi a una vendita di Natale.",
+              "en": "The Dalino sisters settle here after leaving Wagna. In 1916 a poster invites Viennese residents to a Christmas sale.",
+              "sl": "Sestri Dalino se po bivanju v Wagni preselita sem. Leta 1916 plakat vabi Dunajčane na božično prodajo."
+            }
+          }
+        ],
+        "alt": {
+          "it": "Wagna è a nord-est di Gorizia, Trieste e Rovigno. Darda si trova molto più a est, Vienna a nord del campo.",
+          "en": "Wagna lies northeast of Gorizia, Trieste and Rovinj. Darda lies much farther east and Vienna is north of the camp.",
+          "sl": "Wagna leži severovzhodno od Gorice, Trsta in Rovinja. Darda je precej bolj vzhodno, Dunaj pa severno od taborišča."
+        },
+        "caption": {
+          "it": "I punti indicano i centri abitati di oggi. Seleziona un nome per leggere chi vi passò. Le testimonianze lasciano aperto il percorso esatto dei treni. Nord in alto. Scala approssimativa al centro della carta.",
+          "en": "The points mark present-day settlements. Select a name to read who passed through. The testimonies leave the exact rail routes open. North is up. Scale approximate at the map centre.",
+          "sl": "Točke označujejo današnja naselja. Izberite ime in preberite, kdo je potoval skozi kraj. Pričevanja puščajo natančne poti vlakov odprte. Sever je zgoraj. Merilo je približno in velja za sredino zemljevida."
+        },
+        "credits": [
+          {
+            "label": "NOAA NCEI · ETOPO 2022",
+            "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+          },
+          {
+            "label": "Natural Earth",
+            "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+          },
+          {
+            "label": "GeoNames · CC BY",
+            "url": "https://www.geonames.org/export/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-fermata-di-darda",
+      "placeId": "darda",
+      "otherPlaceIds": [
+        "rovigno",
+        "wagna",
+        "vienna"
+      ],
+      "years": "1915",
+      "people": [
+        "antonia-e-maria-dalino"
+      ],
+      "title": {
+        "it": "A Darda un cappello passa di mano",
+        "en": "A hat changes hands at Darda",
+        "sl": "Klobuk na postaji v Dardi"
+      },
+      "paragraphs": [
+        {
+          "it": "Sette notti e otto giorni in treno. È così che Antonia Dalino misura il viaggio iniziato a Rovigno la sera del 2 giugno. Con lei partono la sorella Maria, i genitori e il fratello Cristoforo. Un altro fratello è già sul fronte russo. Nella memoria di Antonia torna la voce della madre che si chiede dove mai li stiano portando.",
+          "en": "Seven nights and eight days on the train. That is how Antonia Dalino measures the journey that began in Rovinj on the evening of 2 June. With her are her sister Maria, their parents and their brother Cristoforo. Another brother is already on the Russian front. Antonia remembers their mother wondering where on earth they are being taken.",
+          "sl": "Sedem noči in osem dni na vlaku. Tako Antonia Dalino meri pot, ki se je začela 2. junija zvečer v Rovinju. Z njo so sestra Maria, starši in brat Cristoforo. Drugi brat je že na ruski fronti. Antonia se spominja materinega glasu, ko se je ta spraševala, kam neki jih peljejo."
+        },
+        {
+          "it": "A Darda la gente sente parlare italiano e, secondo la ricostruzione di Ita Cherin, scambia i passeggeri per deportati. Volano minacce. Qui il racconto passa a Maria. Una compagna di viaggio, Antonia Godena detta la Garbina, si cala sugli occhi il cappello del fratello di Maria e alza il bavero della giacca. Dalla porta del vagone grida che sono italiani d’Austria, di Rovigno vicino a Pola. Invita a guardare le medaglie di Francesco Giuseppe e le corone che hanno con sé. Maria la aiuta con le poche parole di tedesco che conosce.",
+          "en": "At Darda people hear Italian and, in Ita Cherin’s account, mistake the passengers for deportees. Threats follow. Maria takes up the story here. A fellow passenger, Antonia Godena, known as Garbina, pulls Maria’s brother’s hat down over her eyes and turns up her collar. From the wagon door she shouts that they are Austrian Italians from Rovinj near Pula. She points to medals of Franz Joseph and to Austrian coins. Maria helps with the few words of German she knows.",
+          "sl": "V Dardi ljudje zaslišijo italijanščino in po pripovedi Ite Cherin potnike zamenjajo za deportirance. Sledijo grožnje. Tu besedo prevzame Maria. Sopotnica Antonia Godena z vzdevkom Garbina si čez oči potegne klobuk Mariinega brata in zaviha ovratnik. Med vrati vagona zavpije, da so avstrijski Italijani iz Rovinja blizu Pulja. Opozori na medalje Franca Jožefa in avstrijske krone. Maria ji pomaga s tistimi nekaj nemškimi besedami, ki jih zna."
+        },
+        {
+          "it": "Due soldati ungheresi che erano stati di stanza a Rovigno riconoscono le sorelle. Dopo le loro spiegazioni arrivano offerte di cibo e bevande. È il ricordo pubblicato da Cherin nel 1971. Nella stessa pagina si possono leggere il rovignese della testimone e la resa italiana in nota. La scena mostra quante informazioni servissero per farsi riconoscere come sudditi dello stesso impero.",
+          "en": "Two Hungarian soldiers once stationed in Rovinj recognise the sisters. After they explain, people offer food and drink. Cherin published this recollection in 1971, printing the witness’s local dialect and an Italian rendering on the same page. The episode shows how much explaining it could take to be recognised as subjects of the same empire.",
+          "sl": "Madžarska vojaka, ki sta nekoč služila v Rovinju, prepoznata sestri. Po njunem pojasnilu ljudje ponudijo hrano in pijačo. Cherin je spomin objavila leta 1971. Na isti strani sta rovinjsko narečje pričevalke in italijanski prevod v opombi. Prizor pokaže, koliko pojasnil je bilo včasih potrebnih, da so ljudje v drugih prepoznali podanike istega cesarstva."
+        },
+        {
+          "it": "Dopo alcuni mesi presso una famiglia contadina le sorelle arrivano a Wagna. Vi restano 54 giorni, fino a metà dicembre. La via d’uscita viene dal lavoro di Antonia alla Manifattura tabacchi di Rovigno. Regio Grioni, un responsabile della fabbrica, cerca le operaie disperse nei campi. Antonia trova un impiego a Vienna e le sorelle si stabiliscono in città.",
+          "en": "After several months with a farming family the sisters reach Wagna. They stay for 54 days, until mid-December. Antonia’s work at the Rovinj tobacco factory opens a way out. Regio Grioni, a supervisor, looks for workers scattered among the camps. Antonia finds employment in Vienna and the sisters settle there.",
+          "sl": "Po nekaj mesecih pri kmečki družini sestri prispeta v Wagno. Tam ostaneta 54 dni, do sredine decembra. Odhod omogoči Antoniino delo v rovinjski tobačni tovarni. Regio Grioni, eden od vodij v tovarni, išče delavke, razkropljene po taboriščih. Antonia dobi zaposlitev na Dunaju in sestri se tam naselita."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=2",
+          "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=5",
+          "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=3"
+        ],
+        [
+          "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=5"
+        ],
+        [
+          "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=5"
+        ],
+        [
+          "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=9"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 349",
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=2",
+          "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+          "date": "1971",
+          "detail": {
+            "it": "Pagine 349–350. Cherin presenta le sorelle, ne indica le date di nascita nella nota 2 e descrive la partenza della famiglia.",
+            "en": "Pages 349–350. Cherin introduces the sisters, gives their dates of birth in note 2 and describes the family’s departure.",
+            "sl": "Strani 349–350. Cherin predstavi sestri, v opombi 2 navede datuma rojstva in opiše odhod družine."
+          }
+        },
+        {
+          "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 352",
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=5",
+          "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+          "date": "1971",
+          "detail": {
+            "it": "Pagine 352–353. La durata del viaggio viene dalla voce di Antonia. A raccontare il gesto di Antonia Godena è Maria. In calce si leggono le versioni italiane dei passi in rovignese.",
+            "en": "Pages 352–353. Antonia gives the length of the journey. Maria tells the story of Antonia Godena’s intervention. Italian renderings of the passages in the local dialect appear in the footnotes.",
+            "sl": "Strani 352–353. O trajanju poti govori Antonia, o nastopu Antonie Godena pa Maria. V opombah so italijanski prevodi odlomkov v rovinjskem narečju."
+          }
+        },
+        {
+          "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 356",
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=9",
+          "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+          "date": "1971",
+          "detail": {
+            "it": "Pagina 356 e nota 17. Durata del soggiorno, impiego di Antonia e intervento di Regio Grioni per le operaie del tabacco.",
+            "en": "Page 356 and note 17 give the length of stay, Antonia’s job and Regio Grioni’s work on behalf of the tobacco workers.",
+            "sl": "Stran 356 in opomba 17 navajata trajanje bivanja, Antoniino zaposlitev in pomoč, ki jo je delavkam tobačne tovarne nudil Regio Grioni."
+          }
+        },
+        {
+          "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 350",
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=3",
+          "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+          "date": "1971",
+          "detail": {
+            "it": "Pagina 350. Cherin nomina i componenti della famiglia e colloca la partenza la sera del 2 giugno, su un convoglio di sessanta vagoni.",
+            "en": "Page 350. Cherin names the travellers and dates the departure on a sixty-wagon train to the evening of 2 June.",
+            "sl": "Stran 350. Cherin navede potnike in odhod vlaka s šestdesetimi vagoni postavi na večer 2. junija."
+          }
+        }
+      ],
+      "originals": [
+        {
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=5",
+          "label": {
+            "it": "Le due voci a pagina 352",
+            "en": "Both voices on page 352",
+            "sl": "Oba glasova na strani 352"
+          },
+          "note": {
+            "it": "Le note 8 e 9 permettono di seguire il passaggio da Antonia a Maria. Il racconto continua a pagina 353.",
+            "en": "Notes 8 and 9 mark the change of speaker from Antonia to Maria. The story continues on page 353.",
+            "sl": "Opombi 8 in 9 pomagata slediti prehodu od Antonie k Marii. Pripoved se nadaljuje na strani 353."
+          }
+        }
+      ],
+      "timeline": {
+        "before": "fiumeArchive",
+        "sortDate": "1915-06-02",
+        "era": "grandeGuerra",
+        "when": {
+          "it": "2 giugno 1915",
+          "en": "2 June 1915",
+          "sl": "2. junij 1915"
+        },
+        "sourceUrl": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=3",
+        "title": {
+          "it": "Le sorelle Dalino lasciano Rovigno",
+          "en": "The Dalino sisters leave Rovinj / Rovigno",
+          "sl": "Sestri Dalino zapustita Rovinj"
+        },
+        "description": {
+          "it": "Antonia e Maria partono con i genitori e il fratello Cristoforo. Il viaggio le porta a Darda, poi a Wagna e infine a Vienna.",
+          "en": "Antonia and Maria leave with their parents and their brother Cristoforo. Their journey takes them to Darda, then Wagna and eventually Vienna.",
+          "sl": "Antonia in Maria odideta s starši in bratom Cristoforom. Pot ju vodi v Dardo, nato v Wagno in nazadnje na Dunaj."
+        }
+      }
+    },
+    {
+      "id": "il-treno-dei-furlani",
+      "placeId": "gorizia",
+      "otherPlaceIds": [
+        "trieste",
+        "wagna"
+      ],
+      "years": "1915",
+      "people": [
+        "clemente-furlani"
+      ],
+      "title": {
+        "it": "A Trieste è vietato scendere",
+        "en": "Passengers must stay on the train in Trieste",
+        "sl": "V Trstu ne smejo izstopiti"
+      },
+      "paragraphs": [
+        {
+          "it": "Per Clemente Furlani la decisione di lasciare Gorizia ha un giorno preciso. Il 22 novembre muore suo cognato, colpito da una scheggia. Furlani decide di mettere al sicuro sia la propria famiglia sia quella del fratello. Nel ricordo pubblicato nel 1976 il nome di Trieste compare prima di quello di Wagna. Trieste è la meta scelta dalla famiglia.",
+          "en": "Clemente Furlani dates the decision to leave Gorizia to a particular day. On 22 November his brother-in-law dies of a shrapnel wound. Furlani decides to move his own family and his brother’s to safety. In the account published in 1976, Trieste comes before Wagna. Trieste is the destination the family chose.",
+          "sl": "Clemente Furlani odločitev za odhod iz Gorice poveže z določenim dnem. Dvaindvajsetega novembra njegov svak umre zaradi rane, ki jo je povzročil drobec granate. Furlani se odloči spraviti na varno svojo in bratovo družino. V spominu, objavljenem leta 1976, se Trst pojavi pred Wagno. Družina je za cilj izbrala Trst."
+        },
+        {
+          "it": "La sera stessa il gruppo raggiunge a piedi Valvolciana e sale sul treno insieme ad altri goriziani. A Trieste viene impedito loro di scendere. Il viaggio prosegue fino a Leibnitz. Da lì i profughi vengono mandati nelle baracche di Wagna. Furlani, che prima parlava in prima persona, racconta questi spostamenti in terza persona. Il passo lascia aperto chi abbia accompagnato i familiari sul treno.",
+          "en": "That evening the group walks to Volčja Draga and boards a train with others from Gorizia. At Trieste they are prevented from getting off. The journey continues to Leibnitz. From there they are sent to the barracks at Wagna. Furlani switches from the first to the third person to describe these movements. The passage leaves open who accompanied the families on the train.",
+          "sl": "Še isti večer skupina peš pride v Volčjo Drago in z drugimi Goričani sede na vlak. V Trstu jim preprečijo izstop. Pot se nadaljuje do Lipnice. Od tam jih pošljejo v barake v Wagni. Furlani pri opisu teh premikov iz prve osebe preide v tretjo. Iz odlomka ostaja odprto, kdo je družini spremljal na vlaku."
+        },
+        {
+          "it": "La moglie di Clemente e la cognata Augusta chiedono di trasferirsi a proprie spese nella vicina Strass. Furlani lega la loro decisione alle morti di bambini che le due donne attribuivano al cibo scarso e scadente. Ottenuto il permesso, trovano alloggio in case private. Nel racconto, la disponibilità a pagare e il consenso delle autorità contano entrambi.",
+          "en": "Clemente’s wife and his sister-in-law Augusta ask to move at their own expense to nearby Strass. Furlani links their decision to the deaths of children which the women attributed to poor and insufficient food. Once permission is granted, they find private lodgings. In this account both the ability to pay and official consent matter.",
+          "sl": "Clementejeva žena in svakinja Augusta prosita, da bi se na lastne stroške preselili v bližnji Strass. Furlani njuno odločitev povezuje s smrtmi otrok, ki sta jih ženski pripisovali slabi in nezadostni prehrani. Ko dobita dovoljenje, najdeta nastanitev v zasebnih hišah. V pripovedi sta pomembna tako možnost plačila kot soglasje oblasti."
+        },
+        {
+          "it": "Rimane un problema di identificazione. Nel ricordo il cognato si chiama Eugenio Butti. Fra i morti civili dello stesso giorno la cronologia goriziana elenca Eugenio Butcovig. La coincidenza di data e nome di battesimo suggerisce una verifica sui registri di morte e di famiglia. Qui le due grafie restano attribuite alle rispettive fonti.",
+          "en": "One identification remains open. Furlani calls his brother-in-law Eugenio Butti. The Gorizia chronology lists Eugenio Butcovig among the civilian dead that day. The shared date and first name give a starting point for checking death and family registers. Each spelling here follows its own source.",
+          "sl": "Eno vprašanje o identiteti ostaja odprto. Furlani svaka imenuje Eugenio Butti. Goriška kronologija med civilnimi žrtvami istega dne navaja Eugenia Butcoviga. Ujemanje datuma in osebnega imena je izhodišče za preverjanje v mrliških in družinskih knjigah. Vsak zapis priimka tu navajamo po svojem viru."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://goriziagrandeguerra.cultura.gov.it/il-diario-di-clemente-furlani-la-famiglia-furlani-abbandona-gorizia/",
+          "https://goriziagrandeguerra.cultura.gov.it/gorizia-giorno-per-giorno-22-novembre-1915/"
+        ],
+        [
+          "https://goriziagrandeguerra.cultura.gov.it/il-diario-di-clemente-furlani-la-famiglia-furlani-abbandona-gorizia/"
+        ],
+        [
+          "https://goriziagrandeguerra.cultura.gov.it/il-diario-di-clemente-furlani-la-famiglia-furlani-abbandona-gorizia/"
+        ],
+        [
+          "https://goriziagrandeguerra.cultura.gov.it/il-diario-di-clemente-furlani-la-famiglia-furlani-abbandona-gorizia/",
+          "https://goriziagrandeguerra.cultura.gov.it/gorizia-giorno-per-giorno-22-novembre-1915/"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Nonno Clemente racconta… · Cronache goriziane 1914–1918, pp. 317–318",
+          "url": "https://goriziagrandeguerra.cultura.gov.it/il-diario-di-clemente-furlani-la-famiglia-furlani-abbandona-gorizia/",
+          "by": "Clemente Furlani · Camillo Medeot (ed.)",
+          "date": "1976",
+          "detail": {
+            "it": "Gorizia, Arti Grafiche Campestrini. Il portale Gorizia e la Grande Guerra riproduce il passo sulla partenza. L’anno 1915 compare tra parentesi quadre. Il racconto passa dalla prima persona al plurale quando descrive chi viaggiò.",
+            "en": "Gorizia, Arti Grafiche Campestrini. The Gorizia e la Grande Guerra portal reproduces the passage about the departure. It supplies 1915 in square brackets. Furlani moves from “I” to “they” when describing the travellers.",
+            "sl": "Gorizia, Arti Grafiche Campestrini. Portal Gorizia e la Grande Guerra objavlja odlomek o odhodu. Letnica 1915 je v oglatih oklepajih. Ko Furlani opiše potnike, preide iz prve v tretjo osebo."
+          }
+        },
+        {
+          "title": "Gorizia giorno per giorno · 22 novembre 1915",
+          "url": "https://goriziagrandeguerra.cultura.gov.it/gorizia-giorno-per-giorno-22-novembre-1915/",
+          "by": "Gorizia e la Grande Guerra",
+          "date": {
+            "it": "22 novembre 1915, giorno descritto",
+            "en": "22 November 1915, date covered",
+            "sl": "22. november 1915, opisani dan"
+          },
+          "detail": {
+            "it": "La cronologia elenca i civili morti quel giorno. Fra i nomi si legge Eugenio Butcovig. Per collegarlo al cognato ricordato da Furlani occorrerebbe un altro riscontro anagrafico.",
+            "en": "The chronology lists civilian deaths that day, including Eugenio Butcovig. A further personal record would be needed to link him to the brother-in-law in Furlani’s account.",
+            "sl": "Kronologija med civilnimi žrtvami tega dne našteva Eugenia Butcoviga. Za povezavo s svakom iz Furlanijeve pripovedi bi potrebovali še en matični vir."
+          }
+        }
+      ],
+      "originals": [
+        {
+          "url": "https://goriziagrandeguerra.cultura.gov.it/il-diario-di-clemente-furlani-la-famiglia-furlani-abbandona-gorizia/",
+          "label": {
+            "it": "Leggi il ricordo di Clemente",
+            "en": "Read Clemente’s recollection",
+            "sl": "Preberi Clementejev spomin"
+          },
+          "note": {
+            "it": "Gorizia, Arti Grafiche Campestrini. Il portale Gorizia e la Grande Guerra riproduce il passo sulla partenza. L’anno 1915 compare tra parentesi quadre. Il racconto passa dalla prima persona al plurale quando descrive chi viaggiò.",
+            "en": "Gorizia, Arti Grafiche Campestrini. The Gorizia e la Grande Guerra portal reproduces the passage about the departure. It supplies 1915 in square brackets. Furlani moves from “I” to “they” when describing the travellers.",
+            "sl": "Gorizia, Arti Grafiche Campestrini. Portal Gorizia e la Grande Guerra objavlja odlomek o odhodu. Letnica 1915 je v oglatih oklepajih. Ko Furlani opiše potnike, preide iz prve v tretjo osebo."
+          }
+        },
+        {
+          "url": "https://goriziagrandeguerra.cultura.gov.it/gorizia-giorno-per-giorno-22-novembre-1915/",
+          "label": {
+            "it": "Confronta la cronologia del 22 novembre",
+            "en": "Compare the entry for 22 November",
+            "sl": "Primerjaj zapis za 22. november"
+          },
+          "note": {
+            "it": "La cronologia elenca i civili morti quel giorno. Fra i nomi si legge Eugenio Butcovig. Per collegarlo al cognato ricordato da Furlani occorrerebbe un altro riscontro anagrafico.",
+            "en": "The chronology lists civilian deaths that day, including Eugenio Butcovig. A further personal record would be needed to link him to the brother-in-law in Furlani’s account.",
+            "sl": "Kronologija med civilnimi žrtvami tega dne našteva Eugenia Butcoviga. Za povezavo s svakom iz Furlanijeve pripovedi bi potrebovali še en matični vir."
+          }
+        }
+      ],
+      "timeline": {
+        "before": "fiumeArchive",
+        "sortDate": "1915-11-22",
+        "era": "grandeGuerra",
+        "when": {
+          "it": "22 novembre 1915",
+          "en": "22 November 1915",
+          "sl": "22. november 1915"
+        },
+        "sourceUrl": "https://goriziagrandeguerra.cultura.gov.it/il-diario-di-clemente-furlani-la-famiglia-furlani-abbandona-gorizia/",
+        "title": {
+          "it": "La famiglia Furlani parte da Gorizia",
+          "en": "The Furlani family leaves Gorizia / Gorica",
+          "sl": "Družina Furlani odide iz Gorice"
+        },
+        "description": {
+          "it": "Dopo la morte del cognato, Clemente decide di trasferire i familiari a Trieste. Il treno li porta oltre, fino a Leibnitz in Stiria.",
+          "en": "After his brother-in-law dies, Clemente decides to move the families to Trieste. Their train takes them further, to Leibnitz in Styria.",
+          "sl": "Po svakovi smrti se Clemente odloči preseliti svojce v Trst. Vlak jih odpelje naprej do Lipnice na Štajerskem."
+        }
+      },
+      "evidence": [
+        {
+          "label": {
+            "it": "Clemente Furlani, ricordo pubblicato nel 1976, pp. 317–318",
+            "en": "Clemente Furlani, recollection published in 1976, pp. 317–318",
+            "sl": "Clemente Furlani, spomin objavljen leta 1976, str. 317–318"
+          },
+          "originalLang": "it",
+          "value": "non fu loro permesso di scendere dal treno",
+          "translation": {
+            "it": "non fu loro permesso di scendere dal treno",
+            "en": "they were not allowed to get off the train",
+            "sl": "niso jim dovolili izstopiti z vlaka"
+          }
+        }
+      ]
+    },
+    {
+      "id": "una-notte-senza-permesso",
+      "placeId": "wagna",
+      "otherPlaceIds": [
+        "rovigno"
+      ],
+      "years": "1915–1918",
+      "people": [
+        "maria-cherin"
+      ],
+      "title": {
+        "it": "Una notte senza permesso",
+        "en": "A visit that lasts the night",
+        "sl": "Obisk, ki traja vso noč"
+      },
+      "paragraphs": [
+        {
+          "it": "Una cugina arriva a Wagna da Pottendorf per visitare Maria Cherin e i suoi. Perde il treno. La famiglia può farle posto per la notte, ma la donna è priva del permesso necessario. La nascondono fino alla fine dell’ispezione. Il racconto pubblicato da Ita Cherin conserva questo piccolo problema di orario e lascia senza data la notte in cui avvenne.",
+          "en": "A cousin comes from Pottendorf to visit Maria Cherin and her family in Wagna. She misses her train. There is room for her to sleep, but she lacks the required permit. The family hides her until the inspection is over. The account published by Ita Cherin preserves the missed connection and leaves the night itself undated.",
+          "sl": "Sestrična pride iz Pottendorfa v Wagno na obisk k Marii Cherin in njenim domačim. Zamudi vlak. Pri sorodnikih lahko prespi, a za to nima dovoljenja. Skrijejo jo do konca pregleda. Ita Cherin v objavljenem pričevanju ohrani podatek o zamujenem vlaku, datum obiska pa ostane neznan."
+        },
+        {
+          "it": "Durante la notte un ratto cade dal soffitto sulla testa dell’ospite. Alle sue grida le altre cercano di rassicurarla. Nella voce di Maria l’abitudine a dormire con i ratti convive con la paura di una denuncia se arriva il capobaracca. All’alba la cugina torna al campo di Pottendorf-Landegg. A raccontare il sollievo del ritorno è il testo di Ita, che ha raccolto la voce di Maria.",
+          "en": "During the night a rat falls from the ceiling onto the visitor’s head. The others try to quiet her cries. In Maria’s telling, being used to sleeping among rats goes together with the fear of being reported if the barrack supervisor comes. At dawn her cousin returns to the Pottendorf-Landegg camp. Ita, who recorded Maria’s account, narrates the visitor’s relief on returning.",
+          "sl": "Ponoči gostji s stropa na glavo pade podgana. Ko zakriči, jo druge mirijo. Maria pripoveduje, da so bile podgan med spanjem že vajene. Bojijo pa se prijave, če pride vodja barake. Ob zori se sestrična vrne v taborišče Pottendorf-Landegg. O njenem olajšanju ob vrnitvi pripoveduje Ita, ki je zapisala Mariino pričevanje."
+        },
+        {
+          "it": "La tavola 12 del volume del 1915 mostra una disinfezione. Fra le pareti divisorie si distinguono secchi e persone al lavoro. La fotografia attesta una pratica di igiene. La testimonianza registra che cosa accadeva a chi dormiva nelle baracche. Manca un elemento che permetta di situare quella notte proprio nel locale fotografato.",
+          "en": "Plate 12 in the 1915 volume shows disinfection in progress. Between the partitions we can see buckets and people at work. The photograph records a sanitary measure. The testimony describes sleeping conditions. There is no evidence to locate that particular night in the room shown.",
+          "sl": "Slika 12 v knjigi iz leta 1915 prikazuje razkuževanje. Med pregradami se vidijo vedra in ljudje pri delu. Fotografija dokumentira higienski ukrep, pričevanje pa razmere med spanjem. Podatka, ki bi obisk umestil prav v ta prostor, nimamo."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=17"
+        ],
+        [
+          "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=17"
+        ],
+        [
+          "https://digital.wienbibliothek.at/wbrobv/content/pageview/443625",
+          "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=17"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 364",
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=17",
+          "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+          "date": "1971",
+          "detail": {
+            "it": "Pagine 364–365. La nota 24 identifica Maria Cherin. Il racconto della visita passa dalla sua voce in dialetto alla narrazione di Ita Cherin.",
+            "en": "Pages 364–365. Note 24 identifies Maria Cherin. The account of the visit moves between her voice in dialect and Ita Cherin’s narration.",
+            "sl": "Strani 364–365. Opomba 24 navede Mario Cherin. Pri opisu obiska se prepletata njeno narečno pričevanje in pripoved Ite Cherin."
+          }
+        },
+        {
+          "title": "Flüchtlingslager Wagna bei Leibnitz · 12. Desinfektion des Erdgeschosses einer Wohnbaracke",
+          "url": "https://digital.wienbibliothek.at/wbrobv/content/pageview/443625",
+          "by": "Wienbibliothek im Rathaus · B-61803",
+          "date": "1915",
+          "detail": {
+            "it": "Tavola 12. La didascalia descrive la disinfezione del piano terra di una baracca di abitazione.",
+            "en": "Plate 12. The caption describes the disinfection of the ground floor of a residential barrack.",
+            "sl": "Slika 12. Napis opisuje razkuževanje pritličja stanovanjske barake."
+          }
+        }
+      ],
+      "facsimile": {
+        "id": "wagna-baracca",
+        "src": "assets/wagna-baracca.webp",
+        "thumb": "assets/wagna-baracca-740.webp",
+        "thumbWidth": 740,
+        "width": 2400,
+        "height": 1567,
+        "showInline": true,
+        "title": {
+          "it": "Dentro una baracca",
+          "en": "Inside a barrack",
+          "sl": "V baraki"
+        },
+        "pageLabel": "12",
+        "alt": {
+          "it": "Lungo il corridoio fra i divisori di legno si vedono recipienti e persone al lavoro. La didascalia identifica l’operazione di disinfezione.",
+          "en": "Containers and people at work are visible along a passage between wooden partitions. The caption identifies the task as disinfection.",
+          "sl": "Na hodniku med lesenimi pregradami vidimo posode in ljudi pri delu. Napis pojasnjuje, da gre za razkuževanje."
+        },
+        "caption": {
+          "it": "Lungo il corridoio fra i divisori di legno si vedono recipienti e persone al lavoro. La didascalia identifica l’operazione di disinfezione. Flüchtlingslager Wagna bei Leibnitz, Graz, 1915, 12. Wienbibliothek im Rathaus, B-61803, urn:nbn:at:AT-WBR-9839.",
+          "en": "Containers and people at work are visible along a passage between wooden partitions. The caption identifies the task as disinfection. Flüchtlingslager Wagna bei Leibnitz, Graz, 1915, 12. Wienbibliothek im Rathaus, B-61803, urn:nbn:at:AT-WBR-9839.",
+          "sl": "Na hodniku med lesenimi pregradami vidimo posode in ljudi pri delu. Napis pojasnjuje, da gre za razkuževanje. Flüchtlingslager Wagna bei Leibnitz, Graz, 1915, 12. Wienbibliothek im Rathaus, B-61803, urn:nbn:at:AT-WBR-9839."
+        },
+        "url": "https://digital.wienbibliothek.at/wbrobv/content/pageview/443625",
+        "sourceLabel": {
+          "it": "Scheda della biblioteca",
+          "en": "Library record",
+          "sl": "Knjižnični zapis"
+        },
+        "details": [
+          {
+            "label": {
+              "it": "Il corridoio",
+              "en": "The passage",
+              "sl": "Hodnik"
+            },
+            "rect": [
+              748,
+              460,
+              664,
+              748
+            ]
+          }
+        ],
+        "license": "Public Domain Mark 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "catalogue": {
+          "id": "wagna-baracca",
+          "title": {
+            "it": "Dentro una baracca",
+            "en": "Inside a barrack",
+            "sl": "V baraki"
+          },
+          "originalTitle": "Flüchtlingslager Wagna bei Leibnitz · 12. Desinfektion des Erdgeschosses einer Wohnbaracke",
+          "by": "Wienbibliothek im Rathaus · B-61803",
+          "date": "1915",
+          "topic": "Famiglie e spostamenti",
+          "note": {
+            "it": "Tavola 12. La didascalia descrive la disinfezione del piano terra di una baracca di abitazione.",
+            "en": "Plate 12. The caption describes the disinfection of the ground floor of a residential barrack.",
+            "sl": "Slika 12. Napis opisuje razkuževanje pritličja stanovanjske barake."
+          },
+          "rights": {
+            "it": "Pagina del volume ruotata per la lettura. Fotografo non indicato sulla tavola. Flüchtlingslager Wagna bei Leibnitz, Graz, 1915, 12. Wienbibliothek im Rathaus, B-61803, urn:nbn:at:AT-WBR-9839. Public Domain Mark 1.0.",
+            "en": "Page rotated for reading. The plate gives no photographer’s name. Flüchtlingslager Wagna bei Leibnitz, Graz, 1915, 12. Wienbibliothek im Rathaus, B-61803, urn:nbn:at:AT-WBR-9839. Public Domain Mark 1.0.",
+            "sl": "Stran je zaradi branja zasukana. Na sliki ni imena fotografa. Flüchtlingslager Wagna bei Leibnitz, Graz, 1915, 12. Wienbibliothek im Rathaus, B-61803, urn:nbn:at:AT-WBR-9839. Public Domain Mark 1.0."
+          },
+          "license": "Public Domain Mark 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+        }
+      },
+      "originals": [
+        {
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=17",
+          "label": {
+            "it": "Leggi il racconto alle pagine 364–365",
+            "en": "Read the account on pages 364–365",
+            "sl": "Preberi pripoved na straneh 364–365"
+          },
+          "note": {
+            "it": "Pagine 364–365. La nota 24 identifica Maria Cherin. Il racconto della visita passa dalla sua voce in dialetto alla narrazione di Ita Cherin.",
+            "en": "Pages 364–365. Note 24 identifies Maria Cherin. The account of the visit moves between her voice in dialect and Ita Cherin’s narration.",
+            "sl": "Strani 364–365. Opomba 24 navede Mario Cherin. Pri opisu obiska se prepletata njeno narečno pričevanje in pripoved Ite Cherin."
+          }
+        }
+      ]
+    },
+    {
+      "id": "chi-compare-nelle-foto",
+      "placeId": "wagna",
+      "otherPlaceIds": [],
+      "years": "1915",
+      "people": [
+        "antonia-e-maria-dalino",
+        "maria-cherin"
+      ],
+      "title": {
+        "it": "Chi compare nelle fotografie",
+        "en": "Who appears in the photographs",
+        "sl": "Kdo je na fotografijah"
+      },
+      "paragraphs": [
+        {
+          "it": "La copertina del volume conservato a Vienna porta il nome del campo. Al suo interno la sequenza delle tavole dà un ordine ai luoghi e alle persone. La numero 16 prende il titolo da un locale, la sala del cucito. La numero 33 raccoglie donne e uomini sotto un’indicazione di provenienza, «profughi polacchi». Il libro permette così di vedere anche chi rimane ai margini dei ricordi raccolti a Rovigno.",
+          "en": "The volume preserved in Vienna bears the camp name on its cover. Inside, the sequence of plates organises places and people. Plate 16 is named after a room, the sewing workshop. Plate 33 groups women and men by origin as “Polish refugees”. The volume brings into view people who barely feature in the accounts gathered in Rovinj.",
+          "sl": "Na naslovnici knjige, ki jo hrani dunajska knjižnica, je ime taborišča. Zaporedje slik razvršča prostore in ljudi. Slika 16 nosi ime prostora, šivalnice. Slika 33 združuje ženske in moške po izvoru kot »poljske begunce«. V knjigi tako vidimo tudi ljudi, ki v rovinjskih pričevanjih ostajajo ob strani."
+        },
+        {
+          "it": "Per riconoscere qualcuno in una foto servirebbe un collegamento fra un volto e un nome. L’elenco di Ita Cherin consente un altro tipo di riconoscimento. Alla voce 6 si legge il cognome da sposata di Antonia, Buratto. La nota 2 e l’elenco riportano la stessa data di nascita. Si può quindi seguire la testimone attraverso due cognomi. Il lavoro che il testo le attribuisce è nella manifattura dei tabacchi.",
+          "en": "Identifying anyone in a photograph would require a link between a face and a name. Ita Cherin’s list permits a different identification. Entry 6 gives Antonia’s married surname, Buratto. Note 2 and the list agree on her birth date, so we can follow one witness under two surnames. The occupation the text records for her is tobacco work.",
+          "sl": "Za prepoznavo osebe na fotografiji bi morali obraz povezati z imenom. Seznam Ite Cherin omogoča drugačno prepoznavo. Pod številko 6 najdemo Antoniin poročeni priimek Buratto. V opombi 2 in seznamu se ujema datum rojstva. Tako lahko pričevalki sledimo pod dvema priimkoma. Besedilo jo povezuje z delom v tobačni tovarni."
+        },
+        {
+          "it": "Fra i testimoni compare anche Francesco Cherin, nato nel 1906. Quando gli chiedono che cosa ricordi soprattutto di quel tempo, risponde con due parole, fame e freddo. Le fotografie degli ambienti di lavoro e la risposta di chi allora era bambino descrivono aspetti diversi della vita in uno stesso campo.",
+          "en": "The witnesses include Francesco Cherin, born in 1906. Asked what he remembers most, he replies in two words, hunger and cold. The photographs of workplaces and the answer of someone who was then a child describe different aspects of life in the same camp.",
+          "sl": "Med pričevalci je tudi Francesco Cherin, rojen leta 1906. Na vprašanje, česa se najbolj spominja, odgovori z dvema besedama, lakote in mraza. Fotografije delovnih prostorov in odgovor nekdanjega otroka opisujejo različne plati življenja v istem taborišču."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://digital.wienbibliothek.at/wbrobv/content/titleinfo/443539",
+          "https://digital.wienbibliothek.at/wbrobv/content/pageview/443633",
+          "https://digital.wienbibliothek.at/wbrobv/content/pageview/443667"
+        ],
+        [
+          "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=30",
+          "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=2",
+          "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=9"
+        ],
+        [
+          "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=30",
+          "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=23",
+          "https://digital.wienbibliothek.at/wbrobv/content/pageview/443633"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Flüchtlingslager Wagna bei Leibnitz: mit einer Abhandlung über die Alt-Römerstadt Flavia Solva",
+          "url": "https://digital.wienbibliothek.at/wbrobv/content/titleinfo/443539",
+          "by": "Franz Haimel",
+          "date": "1915, Graz",
+          "detail": {
+            "it": "Pubblicazione illustrata contemporanea sul campo; il catalogo della Wienbibliothek im Rathaus riporta l’edizione di Graz del 1915 e la licenza Public Domain Mark 1.0.",
+            "en": "A contemporary illustrated account of the camp; the Wienbibliothek im Rathaus catalogue records the 1915 Graz edition and its Public Domain Mark 1.0 status.",
+            "sl": "Sodobna ilustrirana publikacija o taborišču; katalog Wienbibliothek im Rathaus navaja graško izdajo iz leta 1915 in oznako Public Domain Mark 1.0."
+          }
+        },
+        {
+          "title": "Flüchtlingslager Wagna bei Leibnitz · 16. Nähstube",
+          "url": "https://digital.wienbibliothek.at/wbrobv/content/pageview/443633",
+          "by": "Wienbibliothek im Rathaus · B-61803",
+          "date": "1915",
+          "detail": {
+            "it": "Tavola 16. Il titolo tedesco identifica il locale di cucito. Nella fotografia si distinguono le macchine, i tessuti e le finestre lungo un lato della sala.",
+            "en": "Plate 16. The German title identifies the sewing room. Machines, lengths of cloth and a row of windows along one wall are visible.",
+            "sl": "Slika 16. Nemški naslov označuje šivalnico. Vidimo stroje, blago in vrsto oken ob eni steni."
+          }
+        },
+        {
+          "title": "Flüchtlingslager Wagna bei Leibnitz · 33. Polnische Flüchtlinge",
+          "url": "https://digital.wienbibliothek.at/wbrobv/content/pageview/443667",
+          "by": "Wienbibliothek im Rathaus · B-61803",
+          "date": "1915",
+          "detail": {
+            "it": "Tavola 33. La dicitura «Profughi polacchi» identifica il gruppo secondo la classificazione del volume. I singoli nomi mancano.",
+            "en": "Plate 33. The caption “Polish refugees” identifies the group as classified in the volume. Individual names are absent.",
+            "sl": "Slika 33. Napis »Poljski begunci« označuje skupino po razvrstitvi v knjigi. Posamezna imena manjkajo."
+          }
+        },
+        {
+          "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 377",
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=30",
+          "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+          "date": "1971",
+          "detail": {
+            "it": "Pagina 377, elenco finale dei testimoni. Ai numeri 5 e 6 compaiono Maria Dalino e Antonia Buratto nata Dalino. Al numero 8 figura Maria Cherin.",
+            "en": "Page 377, final list of witnesses. Entries 5 and 6 name Maria Dalino and Antonia Buratto née Dalino. Maria Cherin is entry 8.",
+            "sl": "Stran 377, končni seznam pričevalcev. Pod številkama 5 in 6 sta Maria Dalino in Antonia Buratto, rojena Dalino. Pod številko 8 je Maria Cherin."
+          }
+        },
+        {
+          "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 349",
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=2",
+          "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+          "date": "1971",
+          "detail": {
+            "it": "Pagine 349–350. Cherin presenta le sorelle, ne indica le date di nascita nella nota 2 e descrive la partenza della famiglia.",
+            "en": "Pages 349–350. Cherin introduces the sisters, gives their dates of birth in note 2 and describes the family’s departure.",
+            "sl": "Strani 349–350. Cherin predstavi sestri, v opombi 2 navede datuma rojstva in opiše odhod družine."
+          }
+        },
+        {
+          "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 356",
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=9",
+          "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+          "date": "1971",
+          "detail": {
+            "it": "Pagina 356 e nota 17. Durata del soggiorno, impiego di Antonia e intervento di Regio Grioni per le operaie del tabacco.",
+            "en": "Page 356 and note 17 give the length of stay, Antonia’s job and Regio Grioni’s work on behalf of the tobacco workers.",
+            "sl": "Stran 356 in opomba 17 navajata trajanje bivanja, Antoniino zaposlitev in pomoč, ki jo je delavkam tobačne tovarne nudil Regio Grioni."
+          }
+        },
+        {
+          "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 370",
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=23",
+          "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+          "date": "1971",
+          "detail": {
+            "it": "Pagina 370. Alla domanda su ciò che ricorda di più, Francesco Cherin risponde «fame e freddo». La nota 41 sulle quantità di cibo rimanda a un altro autore.",
+            "en": "Page 370. Asked what he remembers most, Francesco Cherin answers “hunger and cold”. Note 41 on food quantities cites a different author.",
+            "sl": "Stran 370. Na vprašanje, česa se najbolj spominja, Francesco Cherin odgovori »lakote in mraza«. Opomba 41 o količinah hrane se sklicuje na drugega avtorja."
+          }
+        },
+        {
+          "title": "I giorni a Wagna nella cronaca del Lagerzeitung (1915–1918): Piani e strutture dell’accampamento = Dani u Wagni prema pisanju lista Lagerzeitung (1915.–1918.): Planovi i struktura logora",
+          "url": "https://crsrv.org/PDF/Collana-degli-Atti/Josip-Vretenar-David-Orlovic-I-giorni-a-Wagna-1915-1918-Dani-u-Wagni.pdf",
+          "by": "Josip Vretenar and David Orlović",
+          "date": "2016, Collana degli Atti 42, 722 pp.",
+          "detail": {
+            "it": "Studio e raccolta di fonti sul campo di Wagna, con una selezione della gazzetta bilingue, elenchi dei profughi e piani. Il periodico era pubblicato dalla direzione del campo.",
+            "en": "A study and source collection on Wagna, including selections from its bilingual newspaper, refugee lists and plans. The newspaper was published by the camp administration.",
+            "sl": "Raziskava in zbirka virov o Wagnu, z izborom dvojezičnega časopisa, seznami beguncev in načrti. Glasilo je izdajala taboriščna uprava."
+          }
+        }
+      ],
+      "facsimile": {
+        "id": "wagna-sartoria",
+        "src": "assets/wagna-sartoria.webp",
+        "thumb": "assets/wagna-sartoria-740.webp",
+        "thumbWidth": 740,
+        "width": 2400,
+        "height": 1567,
+        "showInline": true,
+        "title": {
+          "it": "La sala del cucito",
+          "en": "The sewing room",
+          "sl": "Šivalnica"
+        },
+        "pageLabel": "16",
+        "alt": {
+          "it": "Le macchine da cucire sono disposte lungo i tavoli accanto alle finestre. In primo piano una stoffa chiara scende verso il pavimento.",
+          "en": "Sewing machines line the tables beside the windows. In the foreground light fabric hangs towards the floor.",
+          "sl": "Šivalni stroji stojijo na mizah ob oknih. V ospredju svetlo blago sega proti tlom."
+        },
+        "caption": {
+          "it": "Le macchine da cucire sono disposte lungo i tavoli accanto alle finestre. In primo piano una stoffa chiara scende verso il pavimento. Flüchtlingslager Wagna bei Leibnitz, Graz, 1915, 16. Wienbibliothek im Rathaus, B-61803, urn:nbn:at:AT-WBR-9839.",
+          "en": "Sewing machines line the tables beside the windows. In the foreground light fabric hangs towards the floor. Flüchtlingslager Wagna bei Leibnitz, Graz, 1915, 16. Wienbibliothek im Rathaus, B-61803, urn:nbn:at:AT-WBR-9839.",
+          "sl": "Šivalni stroji stojijo na mizah ob oknih. V ospredju svetlo blago sega proti tlom. Flüchtlingslager Wagna bei Leibnitz, Graz, 1915, 16. Wienbibliothek im Rathaus, B-61803, urn:nbn:at:AT-WBR-9839."
+        },
+        "url": "https://digital.wienbibliothek.at/wbrobv/content/pageview/443633",
+        "sourceLabel": {
+          "it": "Scheda della biblioteca",
+          "en": "Library record",
+          "sl": "Knjižnični zapis"
+        },
+        "details": [
+          {
+            "label": {
+              "it": "I tavoli da lavoro",
+              "en": "Work tables",
+              "sl": "Delovne mize"
+            },
+            "rect": [
+              964,
+              680,
+              876,
+              580
+            ]
+          }
+        ],
+        "license": "Public Domain Mark 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "catalogue": {
+          "id": "wagna-sartoria",
+          "title": {
+            "it": "La sala del cucito",
+            "en": "The sewing room",
+            "sl": "Šivalnica"
+          },
+          "originalTitle": "Flüchtlingslager Wagna bei Leibnitz · 16. Nähstube",
+          "by": "Wienbibliothek im Rathaus · B-61803",
+          "date": "1915",
+          "topic": "Famiglie e spostamenti",
+          "note": {
+            "it": "Tavola 16. Il titolo tedesco identifica il locale di cucito. Nella fotografia si distinguono le macchine, i tessuti e le finestre lungo un lato della sala.",
+            "en": "Plate 16. The German title identifies the sewing room. Machines, lengths of cloth and a row of windows along one wall are visible.",
+            "sl": "Slika 16. Nemški naslov označuje šivalnico. Vidimo stroje, blago in vrsto oken ob eni steni."
+          },
+          "rights": {
+            "it": "Pagina del volume ruotata per la lettura. Fotografo non indicato sulla tavola. Flüchtlingslager Wagna bei Leibnitz, Graz, 1915, 16. Wienbibliothek im Rathaus, B-61803, urn:nbn:at:AT-WBR-9839. Public Domain Mark 1.0.",
+            "en": "Page rotated for reading. The plate gives no photographer’s name. Flüchtlingslager Wagna bei Leibnitz, Graz, 1915, 16. Wienbibliothek im Rathaus, B-61803, urn:nbn:at:AT-WBR-9839. Public Domain Mark 1.0.",
+            "sl": "Stran je zaradi branja zasukana. Na sliki ni imena fotografa. Flüchtlingslager Wagna bei Leibnitz, Graz, 1915, 16. Wienbibliothek im Rathaus, B-61803, urn:nbn:at:AT-WBR-9839. Public Domain Mark 1.0."
+          },
+          "license": "Public Domain Mark 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+        }
+      },
+      "additionalFacsimiles": [
+        {
+          "id": "wagna-profughi-polacchi",
+          "src": "assets/wagna-profughi-polacchi.webp",
+          "thumb": "assets/wagna-profughi-polacchi-740.webp",
+          "thumbWidth": 740,
+          "width": 2400,
+          "height": 1567,
+          "showInline": true,
+          "title": {
+            "it": "Le persone davanti alle baracche",
+            "en": "People outside the barracks",
+            "sl": "Ljudje pred barakami"
+          },
+          "pageLabel": "33",
+          "alt": {
+            "it": "Due ali di persone lasciano libero il centro della strada. Sotto la foto si legge «Polnische Flüchtlinge», profughi polacchi.",
+            "en": "Two groups leave the centre of the road clear. Below the photograph the caption reads “Polnische Flüchtlinge”, Polish refugees.",
+            "sl": "Dve skupini ljudi puščata sredino ceste prosto. Pod fotografijo piše »Polnische Flüchtlinge«, poljski begunci."
+          },
+          "caption": {
+            "it": "Due ali di persone lasciano libero il centro della strada. Sotto la foto si legge «Polnische Flüchtlinge», profughi polacchi. Flüchtlingslager Wagna bei Leibnitz, Graz, 1915, 33. Wienbibliothek im Rathaus, B-61803, urn:nbn:at:AT-WBR-9839.",
+            "en": "Two groups leave the centre of the road clear. Below the photograph the caption reads “Polnische Flüchtlinge”, Polish refugees. Flüchtlingslager Wagna bei Leibnitz, Graz, 1915, 33. Wienbibliothek im Rathaus, B-61803, urn:nbn:at:AT-WBR-9839.",
+            "sl": "Dve skupini ljudi puščata sredino ceste prosto. Pod fotografijo piše »Polnische Flüchtlinge«, poljski begunci. Flüchtlingslager Wagna bei Leibnitz, Graz, 1915, 33. Wienbibliothek im Rathaus, B-61803, urn:nbn:at:AT-WBR-9839."
+          },
+          "url": "https://digital.wienbibliothek.at/wbrobv/content/pageview/443667",
+          "sourceLabel": {
+            "it": "Scheda della biblioteca",
+            "en": "Library record",
+            "sl": "Knjižnični zapis"
+          },
+          "details": [
+            {
+              "label": {
+                "it": "Il gruppo e la didascalia",
+                "en": "Group and caption",
+                "sl": "Skupina in napis"
+              },
+              "rect": [
+                556,
+                276,
+                1324,
+                1096
+              ]
+            }
+          ],
+          "license": "Public Domain Mark 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "catalogue": {
+            "id": "wagna-profughi-polacchi",
+            "title": {
+              "it": "Le persone davanti alle baracche",
+              "en": "People outside the barracks",
+              "sl": "Ljudje pred barakami"
+            },
+            "originalTitle": "Flüchtlingslager Wagna bei Leibnitz · 33. Polnische Flüchtlinge",
+            "by": "Wienbibliothek im Rathaus · B-61803",
+            "date": "1915",
+            "topic": "Famiglie e spostamenti",
+            "note": {
+              "it": "Tavola 33. La dicitura «Profughi polacchi» identifica il gruppo secondo la classificazione del volume. I singoli nomi mancano.",
+              "en": "Plate 33. The caption “Polish refugees” identifies the group as classified in the volume. Individual names are absent.",
+              "sl": "Slika 33. Napis »Poljski begunci« označuje skupino po razvrstitvi v knjigi. Posamezna imena manjkajo."
+            },
+            "rights": {
+              "it": "Pagina del volume ruotata per la lettura. Fotografo non indicato sulla tavola. Flüchtlingslager Wagna bei Leibnitz, Graz, 1915, 33. Wienbibliothek im Rathaus, B-61803, urn:nbn:at:AT-WBR-9839. Public Domain Mark 1.0.",
+              "en": "Page rotated for reading. The plate gives no photographer’s name. Flüchtlingslager Wagna bei Leibnitz, Graz, 1915, 33. Wienbibliothek im Rathaus, B-61803, urn:nbn:at:AT-WBR-9839. Public Domain Mark 1.0.",
+              "sl": "Stran je zaradi branja zasukana. Na sliki ni imena fotografa. Flüchtlingslager Wagna bei Leibnitz, Graz, 1915, 33. Wienbibliothek im Rathaus, B-61803, urn:nbn:at:AT-WBR-9839. Public Domain Mark 1.0."
+            },
+            "license": "Public Domain Mark 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+          }
+        }
+      ],
+      "originals": [
+        {
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=30",
+          "label": {
+            "it": "I nove testimoni elencati a pagina 377",
+            "en": "The nine witnesses listed on page 377",
+            "sl": "Devet pričevalcev na strani 377"
+          },
+          "note": {
+            "it": "Pagina 377, elenco finale dei testimoni. Ai numeri 5 e 6 compaiono Maria Dalino e Antonia Buratto nata Dalino. Al numero 8 figura Maria Cherin.",
+            "en": "Page 377, final list of witnesses. Entries 5 and 6 name Maria Dalino and Antonia Buratto née Dalino. Maria Cherin is entry 8.",
+            "sl": "Stran 377, končni seznam pričevalcev. Pod številkama 5 in 6 sta Maria Dalino in Antonia Buratto, rojena Dalino. Pod številko 8 je Maria Cherin."
+          }
+        },
+        {
+          "url": "https://crsrv.org/PDF/Collana-degli-Atti/Josip-Vretenar-David-Orlovic-I-giorni-a-Wagna-1915-1918-Dani-u-Wagni.pdf",
+          "label": {
+            "it": "Uno studio italiano e croato sulla gazzetta del campo",
+            "en": "A study of the camp newspaper in Italian and Croatian",
+            "sl": "Italijansko-hrvaška študija o taboriščnem časopisu"
+          },
+          "note": {
+            "it": "Josip Vretenar e David Orlović hanno raccolto e commentato numeri del giornale pubblicato dalla direzione del campo in tedesco e italiano. Il volume comprende anche piante ed elenchi.",
+            "en": "Josip Vretenar and David Orlović present issues of the German and Italian newspaper published by the camp administration. Their volume also includes plans and lists.",
+            "sl": "Josip Vretenar in David Orlović predstavljata številke nemško-italijanskega časopisa, ki ga je izdajala uprava taborišča. Knjiga vsebuje tudi načrte in sezname."
+          }
+        }
+      ],
+      "extraRoutes": [
+        {
+          "href": "studi/profughi/index.html#zaledje-asburgico",
+          "title": {
+            "it": "Rosalia Devetak e la scuola durante lo sfollamento",
+            "en": "Rosalia Devetak and schooling during displacement",
+            "sl": "Rosalia Devetak in šolanje v begunstvu"
+          }
+        }
+      ]
+    },
+    {
+      "id": "la-vendita-di-vienna",
+      "placeId": "vienna",
+      "otherPlaceIds": [
+        "wagna"
+      ],
+      "years": "1916",
+      "people": [
+        "antonia-e-maria-dalino"
+      ],
+      "title": {
+        "it": "Una vendita di Natale a Vienna",
+        "en": "From Wagna to a sale in Vienna",
+        "sl": "Iz Wagne na prodajo na Dunaju"
+      },
+      "paragraphs": [
+        {
+          "it": "In alto il disegnatore mette un portale fra due edifici. In basso, in due ovali, mostra tessuti e oggetti intrecciati. Fra le immagini si legge l’indirizzo di Vienna, Plankengasse 4, vicino al Neuer Markt. Il manifesto annuncia per il 22 novembre 1916 l’apertura di una mostra con vendita natalizia legata al campo di Wagna.",
+          "en": "The artist places a gateway between two buildings at the top. Two ovals at the foot show textiles and woven goods. Between the images is a Vienna address, Plankengasse 4, near the Neuer Markt. The poster announces that a Christmas exhibition and sale connected with Wagna will open there on 22 November 1916.",
+          "sl": "Risba na vrhu prikazuje vhod med stavbama. V dveh ovalih spodaj vidimo tekstil in pletene izdelke. Med podobami je dunajski naslov Plankengasse 4 blizu trga Neuer Markt. Plakat za 22. november 1916 napoveduje odprtje božične razstave s prodajo, povezane s taboriščem Wagna."
+        },
+        {
+          "it": "Chi vede il nome del campo potrebbe pensare che l’incasso fosse destinato ai profughi. La scritta rossa in fondo precisa che il ricavato netto era previsto per i figli dei riservisti viennesi. Il verbo da tenere a mente è «annunciare». Per sapere quanto denaro fu effettivamente distribuito occorrerebbe un rendiconto.",
+          "en": "The camp name might lead a reader to expect the proceeds to go to refugees. The red lettering at the foot earmarks the net proceeds for the children of Viennese reservists. The poster records an intention. Accounts would be needed to establish how much money was actually distributed.",
+          "sl": "Zaradi imena taborišča bi bralec lahko pričakoval, da je izkupiček namenjen beguncem. Rdeči napis spodaj določa, da je čisti izkupiček namenjen otrokom dunajskih rezervistov. Plakat beleži namero. Koliko denarja so dejansko razdelili, bi lahko pokazal obračun."
+        },
+        {
+          "it": "Vienna compare così due volte. Per le sorelle Dalino è la città in cui l’impiego di Antonia permette di trasferirsi nel 1915. L’anno seguente è il pubblico a cui si rivolge il manifesto. Mancano sia un elenco degli espositori sia nomi che colleghino le sorelle agli oggetti messi in vendita.",
+          "en": "Vienna enters the story twice. For the Dalino sisters it is the city they can move to in 1915 thanks to Antonia’s job. A year later its residents are the audience for the poster. The notice lists no exhibitors and supplies no names linking the sisters to the goods on sale.",
+          "sl": "Dunaj se tako pojavi dvakrat. Za sestri Dalino je leta 1915 mesto, kamor se lahko preselita zaradi Antoniine zaposlitve. Čez leto dni plakat nagovarja Dunajčane. Na njem ni seznama razstavljavcev ali imen, ki bi sestri povezovala z izdelki na prodaj."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://digital.wienbibliothek.at/wbrobv/content/titleinfo/486620"
+        ],
+        [
+          "https://digital.wienbibliothek.at/wbrobv/content/titleinfo/486620"
+        ],
+        [
+          "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=9",
+          "https://digital.wienbibliothek.at/wbrobv/content/titleinfo/486620"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "K.k. Flüchtlingslager Wagna · Weihnachts Ausstellung und Verkauf",
+          "url": "https://digital.wienbibliothek.at/wbrobv/content/titleinfo/486620",
+          "by": "MM · August Matthey · Wienbibliothek im Rathaus, P-35376, PS-A0-0009",
+          "date": "1916",
+          "detail": {
+            "it": "Manifesto a colori, 100 × 70 cm. Il catalogo registra il monogramma MM, Budapest e Graz, e la segnatura P-35376. L’avviso dà la data di apertura e la destinazione prevista del ricavato netto.",
+            "en": "Colour poster, 100 × 70 cm. The catalogue records the monogram MM, Budapest and Graz, and shelf mark P-35376. The notice gives the opening date and intended recipients of the net proceeds.",
+            "sl": "Barvni plakat, 100 × 70 cm. Katalog navaja monogram MM, Budimpešto in Gradec ter signaturo P-35376. Najava določa datum odprtja in predvidene prejemnike čistega izkupička."
+          }
+        },
+        {
+          "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 356",
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=9",
+          "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+          "date": "1971",
+          "detail": {
+            "it": "Pagina 356 e nota 17. Durata del soggiorno, impiego di Antonia e intervento di Regio Grioni per le operaie del tabacco.",
+            "en": "Page 356 and note 17 give the length of stay, Antonia’s job and Regio Grioni’s work on behalf of the tobacco workers.",
+            "sl": "Stran 356 in opomba 17 navajata trajanje bivanja, Antoniino zaposlitev in pomoč, ki jo je delavkam tobačne tovarne nudil Regio Grioni."
+          }
+        }
+      ],
+      "facsimile": {
+        "id": "wagna-manifesto",
+        "src": "assets/wagna-manifesto.webp",
+        "thumb": "assets/wagna-manifesto-740.webp",
+        "thumbWidth": 740,
+        "width": 1055,
+        "height": 1500,
+        "showInline": true,
+        "title": {
+          "it": "Il manifesto del 1916",
+          "en": "The 1916 poster",
+          "sl": "Plakat iz leta 1916"
+        },
+        "pageLabel": "1916",
+        "alt": {
+          "it": "Un portale fra due edifici inquadra il nome del campo. Sotto il grande titolo rosso si leggono l’indirizzo della vendita e, in basso, i destinatari del ricavato.",
+          "en": "A gateway between two buildings frames the camp name. Below the large red title are the sale address and, at the foot, the intended beneficiaries.",
+          "sl": "Vhod med stavbama uokvirja ime taborišča. Pod velikim rdečim naslovom sta naslov prodaje in čisto spodaj navedba prejemnikov izkupička."
+        },
+        "caption": {
+          "it": "Un portale fra due edifici inquadra il nome del campo. Sotto il grande titolo rosso si leggono l’indirizzo della vendita e, in basso, i destinatari del ricavato. MM, August Matthey, Budapest / Graz, 1916. Wienbibliothek im Rathaus, P-35376, PS-A0-0009, urn:nbn:at:AT-WBR-25800.",
+          "en": "A gateway between two buildings frames the camp name. Below the large red title are the sale address and, at the foot, the intended beneficiaries. MM, August Matthey, Budapest / Graz, 1916. Wienbibliothek im Rathaus, P-35376, PS-A0-0009, urn:nbn:at:AT-WBR-25800.",
+          "sl": "Vhod med stavbama uokvirja ime taborišča. Pod velikim rdečim naslovom sta naslov prodaje in čisto spodaj navedba prejemnikov izkupička. MM, August Matthey, Budapest / Graz, 1916. Wienbibliothek im Rathaus, P-35376, PS-A0-0009, urn:nbn:at:AT-WBR-25800."
+        },
+        "url": "https://digital.wienbibliothek.at/wbrobv/content/titleinfo/486620",
+        "sourceLabel": {
+          "it": "Scheda della biblioteca",
+          "en": "Library record",
+          "sl": "Knjižnični zapis"
+        },
+        "details": [
+          {
+            "label": {
+              "it": "La merce e la data",
+              "en": "Goods and date",
+              "sl": "Izdelki in datum"
+            },
+            "rect": [
+              94,
+              985,
+              858,
+              277
+            ]
+          },
+          {
+            "label": {
+              "it": "A chi va il ricavato",
+              "en": "Who benefits",
+              "sl": "Komu pripada izkupiček"
+            },
+            "rect": [
+              331,
+              1243,
+              391,
+              172
+            ]
+          }
+        ],
+        "license": "Public Domain Mark 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "catalogue": {
+          "id": "wagna-manifesto",
+          "title": {
+            "it": "Il manifesto del 1916",
+            "en": "The 1916 poster",
+            "sl": "Plakat iz leta 1916"
+          },
+          "originalTitle": "K.k. Flüchtlingslager Wagna · Weihnachts Ausstellung und Verkauf",
+          "by": "MM · August Matthey · Wienbibliothek im Rathaus, P-35376, PS-A0-0009",
+          "date": "1916",
+          "topic": "Famiglie e spostamenti",
+          "note": {
+            "it": "Manifesto a colori, 100 × 70 cm. Il catalogo registra il monogramma MM, Budapest e Graz, e la segnatura P-35376. L’avviso dà la data di apertura e la destinazione prevista del ricavato netto.",
+            "en": "Colour poster, 100 × 70 cm. The catalogue records the monogram MM, Budapest and Graz, and shelf mark P-35376. The notice gives the opening date and intended recipients of the net proceeds.",
+            "sl": "Barvni plakat, 100 × 70 cm. Katalog navaja monogram MM, Budimpešto in Gradec ter signaturo P-35376. Najava določa datum odprtja in predvidene prejemnike čistega izkupička."
+          },
+          "rights": {
+            "it": "Manifesto integrale. MM, August Matthey, Budapest / Graz, 1916. Wienbibliothek im Rathaus, P-35376, PS-A0-0009, urn:nbn:at:AT-WBR-25800. Public Domain Mark 1.0.",
+            "en": "Complete poster. MM, August Matthey, Budapest / Graz, 1916. Wienbibliothek im Rathaus, P-35376, PS-A0-0009, urn:nbn:at:AT-WBR-25800. Public Domain Mark 1.0.",
+            "sl": "Celoten plakat. MM, August Matthey, Budapest / Graz, 1916. Wienbibliothek im Rathaus, P-35376, PS-A0-0009, urn:nbn:at:AT-WBR-25800. Public Domain Mark 1.0."
+          },
+          "license": "Public Domain Mark 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+        }
+      },
+      "timeline": {
+        "before": "fiumeArchive",
+        "sortDate": "1916-11-22",
+        "era": "grandeGuerra",
+        "when": {
+          "it": "22 novembre 1916",
+          "en": "22 November 1916",
+          "sl": "22. november 1916"
+        },
+        "sourceUrl": "https://digital.wienbibliothek.at/wbrobv/content/titleinfo/486620",
+        "title": {
+          "it": "Una vendita natalizia per le famiglie dei riservisti",
+          "en": "A Christmas sale for reservists’ families",
+          "sl": "Božična prodaja za družine rezervistov"
+        },
+        "description": {
+          "it": "Il manifesto di Wagna annuncia per questa data una mostra con vendita a Vienna. Il ricavato netto è destinato ai figli dei riservisti viennesi.",
+          "en": "A Wagna poster advertises the opening of an exhibition and sale in Vienna on this date. Net proceeds are earmarked for the children of Viennese reservists.",
+          "sl": "Plakat taborišča Wagna za ta dan napoveduje odprtje razstave s prodajo na Dunaju. Čisti izkupiček je namenjen otrokom dunajskih rezervistov."
+        }
+      },
+      "evidence": [
+        {
+          "label": {
+            "it": "Le ultime tre righe del manifesto",
+            "en": "The last three lines of the poster",
+            "sl": "Zadnje tri vrstice plakata"
+          },
+          "originalLang": "de",
+          "value": "Reingewinn zu Gunsten der Kinder von Wiener Reservisten",
+          "translation": {
+            "it": "Ricavato netto a favore dei figli dei riservisti viennesi",
+            "en": "Net proceeds for the benefit of the children of Viennese reservists",
+            "sl": "Čisti izkupiček v korist otrok dunajskih rezervistov"
+          }
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "antonia-e-maria-dalino",
+      "name": "Antonia Dalino · Maria Dalino",
+      "placeId": "rovigno",
+      "place": {
+        "it": "Rovigno",
+        "en": "Rovinj / Rovigno",
+        "sl": "Rovinj"
+      },
+      "otherPlaceIds": [
+        "darda",
+        "wagna",
+        "vienna"
+      ],
+      "era": "grandeGuerra",
+      "when": "1915",
+      "storyPeriod": {
+        "startYear": 1915,
+        "endYear": 1915
+      },
+      "publishedOn": "2026-12-03",
+      "title": {
+        "it": "Sette notti in treno, cinquantaquattro giorni a Wagna",
+        "en": "Seven nights on a train, fifty-four days in Wagna",
+        "sl": "Sedem noči na vlaku, štiriinpetdeset dni v Wagni"
+      },
+      "intro": {
+        "it": "Antonia ricorda quanto durò il viaggio. Maria ricorda le parole gridate dalla porta di un vagone. Quando Ita Cherin raccoglie le loro voci, le due sorelle possono ancora raccontare la stessa partenza da punti diversi.",
+        "en": "Antonia remembers how long the journey took. Maria remembers the words shouted from a wagon door. When Ita Cherin records their accounts, the sisters can still tell the story of the same departure from different angles.",
+        "sl": "Antonia se spominja, kako dolgo je trajala pot. Maria pomni besede, ki so odmevale med vrati vagona. Ko Ita Cherin zapiše njuni pričevanji, sestri isti odhod opišeta vsaka s svojega zornega kota."
+      },
+      "headings": [
+        {
+          "it": "Una famiglia divisa alla partenza",
+          "en": "A family already divided",
+          "sl": "Družina je ob odhodu že ločena"
+        },
+        {
+          "it": "Due donne di nome Antonia",
+          "en": "Two women called Antonia",
+          "sl": "Dve ženski z imenom Antonia"
+        },
+        {
+          "it": "Il mestiere che permette di ripartire",
+          "en": "A trade that makes another move possible",
+          "sl": "Poklic, ki omogoči nov odhod"
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Antonia Buratto è la stessa testimone",
+          "en": "Antonia Buratto is the same witness",
+          "sl": "Antonia Buratto je ista pričevalka"
+        },
+        "body": {
+          "it": "A pagina 377 Ita Cherin registra Antonia Buratto nata Dalino. La data del 7 maggio 1891 coincide con quella della nota 2 a pagina 349. Le due sorelle aprono il racconto e ricompaiono ai numeri 5 e 6 dell’elenco.",
+          "en": "On page 377 Ita Cherin lists Antonia Buratto née Dalino. The birth date of 7 May 1891 agrees with note 2 on page 349. The sisters who open the account reappear as entries 5 and 6.",
+          "sl": "Na strani 377 Ita Cherin navaja Antonio Buratto, rojeno Dalino. Datum rojstva 7. maj 1891 se ujema z opombo 2 na strani 349. Sestri, ki nastopita na začetku pripovedi, najdemo pod številkama 5 in 6."
+        },
+        "sourceUrl": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=30"
+      },
+      "paragraphs": [
+        {
+          "it": "Antonia è nata a Rovigno il 7 maggio 1891, Maria il 29 dicembre 1893. Quando partono, la sera del 2 giugno 1915, hanno ventiquattro e ventun anni. Con loro salgono sul treno il padre Giovanni, la madre Francesca e il fratello Cristoforo. Un altro figlio è lontano, sul fronte russo.",
+          "en": "Antonia was born in Rovinj on 7 May 1891 and Maria on 29 December 1893. They are twenty-four and twenty-one when they leave on the evening of 2 June 1915. Their father Giovanni, mother Francesca and brother Cristoforo board the train with them. Another son is away on the Russian front.",
+          "sl": "Antonia se je rodila v Rovinju 7. maja 1891, Maria pa 29. decembra 1893. Ko 2. junija 1915 zvečer odideta, sta stari štiriindvajset in enaindvajset let. Z njima sedejo na vlak oče Giovanni, mati Francesca in brat Cristoforo. Drugi sin je daleč, na ruski fronti."
+        },
+        {
+          "it": "A Darda, dove il convoglio incontra ostilità, è un’altra Antonia a farsi avanti. Si chiama Godena, la chiamano Garbina. Maria Dalino la vede col cappello del proprio fratello e la sente gridare da dove vengono. Maria stessa interviene in tedesco. Due soldati ungheresi riconoscono le sorelle perché sono stati a Rovigno. Alle minacce seguono offerte di cibo.",
+          "en": "At Darda the train meets a hostile reception. Another Antonia speaks up. Her surname is Godena and her nickname Garbina. Maria Dalino remembers seeing her in Maria’s brother’s hat and hearing her shout where they come from. Maria joins in, speaking German. Two Hungarian soldiers recognise the sisters from their time in Rovinj. Offers of food follow the threats.",
+          "sl": "V Dardi vlak pričaka sovražna množica. Oglasi se druga Antonia, s priimkom Godena in vzdevkom Garbina. Maria Dalino se spominja, kako si je Garbina nadela klobuk Mariinega brata in zavpila, od kod prihajajo. Maria ji priskoči na pomoč v nemščini. Madžarska vojaka prepoznata sestri iz časa službovanja v Rovinju. Grožnjam sledijo ponudbe hrane."
+        },
+        {
+          "it": "Le sorelle ricordano un secondo riconoscimento. Due donne che avevano venduto biancheria a Rovigno le ritrovano presso la famiglia che le ospita e parlano in ungherese a loro favore. Poi viene Wagna. A consentire la partenza per Vienna dopo 54 giorni è un legame di fabbrica. Regio Grioni si occupa di ritrovare le operaie della Manifattura tabacchi. Antonia ottiene un lavoro.",
+          "en": "There is a second encounter. Two women who had sold linen in Rovinj find the family where they are staying and speak up for them in Hungarian. Wagna comes next. After 54 days a factory connection enables the move to Vienna. Regio Grioni tracks down workers from the tobacco factory. Antonia finds a job.",
+          "sl": "Sledi še eno srečanje. Ženski, ki sta v Rovinju prodajali perilo, najdeta družino pri gostiteljih in se zanjo zavzameta v madžarščini. Nato pride na vrsto Wagna. Po 54 dneh jima povezava s tovarno omogoči odhod na Dunaj. Regio Grioni poišče delavke tobačne tovarne. Antonia dobi službo."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=2",
+          "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=3"
+        ],
+        [
+          "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=5"
+        ],
+        [
+          "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=9"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 349",
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=2",
+          "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+          "date": "1971",
+          "detail": {
+            "it": "Pagine 349–350. Cherin presenta le sorelle, ne indica le date di nascita nella nota 2 e descrive la partenza della famiglia.",
+            "en": "Pages 349–350. Cherin introduces the sisters, gives their dates of birth in note 2 and describes the family’s departure.",
+            "sl": "Strani 349–350. Cherin predstavi sestri, v opombi 2 navede datuma rojstva in opiše odhod družine."
+          }
+        },
+        {
+          "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 352",
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=5",
+          "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+          "date": "1971",
+          "detail": {
+            "it": "Pagine 352–353. La durata del viaggio viene dalla voce di Antonia. A raccontare il gesto di Antonia Godena è Maria. In calce si leggono le versioni italiane dei passi in rovignese.",
+            "en": "Pages 352–353. Antonia gives the length of the journey. Maria tells the story of Antonia Godena’s intervention. Italian renderings of the passages in the local dialect appear in the footnotes.",
+            "sl": "Strani 352–353. O trajanju poti govori Antonia, o nastopu Antonie Godena pa Maria. V opombah so italijanski prevodi odlomkov v rovinjskem narečju."
+          }
+        },
+        {
+          "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 356",
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=9",
+          "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+          "date": "1971",
+          "detail": {
+            "it": "Pagina 356 e nota 17. Durata del soggiorno, impiego di Antonia e intervento di Regio Grioni per le operaie del tabacco.",
+            "en": "Page 356 and note 17 give the length of stay, Antonia’s job and Regio Grioni’s work on behalf of the tobacco workers.",
+            "sl": "Stran 356 in opomba 17 navajata trajanje bivanja, Antoniino zaposlitev in pomoč, ki jo je delavkam tobačne tovarne nudil Regio Grioni."
+          }
+        },
+        {
+          "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 377",
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=30",
+          "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+          "date": "1971",
+          "detail": {
+            "it": "Pagina 377, elenco finale dei testimoni. Ai numeri 5 e 6 compaiono Maria Dalino e Antonia Buratto nata Dalino. Al numero 8 figura Maria Cherin.",
+            "en": "Page 377, final list of witnesses. Entries 5 and 6 name Maria Dalino and Antonia Buratto née Dalino. Maria Cherin is entry 8.",
+            "sl": "Stran 377, končni seznam pričevalcev. Pod številkama 5 in 6 sta Maria Dalino in Antonia Buratto, rojena Dalino. Pod številko 8 je Maria Cherin."
+          }
+        },
+        {
+          "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 350",
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=3",
+          "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+          "date": "1971",
+          "detail": {
+            "it": "Pagina 350. Cherin nomina i componenti della famiglia e colloca la partenza la sera del 2 giugno, su un convoglio di sessanta vagoni.",
+            "en": "Page 350. Cherin names the travellers and dates the departure on a sixty-wagon train to the evening of 2 June.",
+            "sl": "Stran 350. Cherin navede potnike in odhod vlaka s šestdesetimi vagoni postavi na večer 2. junija."
+          }
+        }
+      ]
+    },
+    {
+      "id": "clemente-furlani",
+      "name": "Clemente Furlani",
+      "placeId": "gorizia",
+      "place": {
+        "it": "Gorizia",
+        "en": "Gorizia / Gorica",
+        "sl": "Gorica"
+      },
+      "otherPlaceIds": [
+        "trieste",
+        "wagna"
+      ],
+      "era": "grandeGuerra",
+      "when": "1915",
+      "storyPeriod": {
+        "startYear": 1915,
+        "endYear": 1915
+      },
+      "publishedOn": "2026-12-03",
+      "title": {
+        "it": "La città in cui la famiglia avrebbe voluto fermarsi",
+        "en": "The city where the family meant to stay",
+        "sl": "Mesto, v katerem je družina želela ostati"
+      },
+      "intro": {
+        "it": "Nel ricordo di Clemente Furlani ci sono due decisioni familiari. Lui sceglie Trieste dopo un lutto. Più avanti sono sua moglie e la cognata Augusta a trovare il modo di uscire dal campo di Wagna.",
+        "en": "Clemente Furlani remembers two family decisions. After a death he chooses Trieste. Later his wife and his sister-in-law Augusta find a way out of the camp at Wagna.",
+        "sl": "Clemente Furlani se spominja dveh družinskih odločitev. Po smrti svaka izbere Trst. Pozneje njegova žena in svakinja Augusta najdeta pot iz taborišča v Wagni."
+      },
+      "headings": [
+        {
+          "it": "Il 22 novembre",
+          "en": "22 November",
+          "sl": "22. november"
+        },
+        {
+          "it": "Dalla strada alla ferrovia",
+          "en": "From road to railway",
+          "sl": "S ceste na železnico"
+        },
+        {
+          "it": "Il nome di Augusta",
+          "en": "Augusta’s name",
+          "sl": "Avgustino ime"
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Un cognome da verificare",
+          "en": "A surname still to check",
+          "sl": "Priimek, ki zahteva preverjanje"
+        },
+        "body": {
+          "it": "Eugenio Butti è il nome che si legge nel ricordo. La cronologia del 22 novembre elenca un Eugenio Butcovig. Per stabilire se si tratti della stessa persona occorre documentare il legame di parentela.",
+          "en": "The memoir names Eugenio Butti. The chronology for 22 November lists an Eugenio Butcovig. Establishing whether they are the same person would require evidence of the family relationship.",
+          "sl": "V spominu beremo ime Eugenio Butti. Kronologija za 22. november navaja Eugenia Butcoviga. Za ugotovitev, ali gre za isto osebo, bi bilo treba dokumentirati sorodstveno vez."
+        },
+        "sourceUrl": "https://goriziagrandeguerra.cultura.gov.it/gorizia-giorno-per-giorno-22-novembre-1915/"
+      },
+      "paragraphs": [
+        {
+          "it": "La morte del fratello di sua moglie convince Clemente che occorre partire da Gorizia. Pensa a due nuclei familiari, il proprio e quello di suo fratello. La cronologia della città colloca la partenza il 22 novembre 1915. Nel passo delle memorie l’anno compare fra parentesi quadre.",
+          "en": "The death of his wife’s brother convinces Clemente that it is time to leave Gorizia. He has two households in mind, his own and his brother’s. The city chronology dates the departure to 22 November 1915. In the published extract the year appears in square brackets.",
+          "sl": "Smrt ženinega brata prepriča Clementeja, da je čas za odhod iz Gorice. V mislih ima dve družini, svojo in bratovo. Mestna kronologija postavlja odhod na 22. november 1915. V objavljenem odlomku spominov je leto v oglatih oklepajih."
+        },
+        {
+          "it": "Clemente passa dal racconto della propria decisione a quello delle persone che la sera si incamminano verso Valvolciana. Il treno le porta a Trieste. Quando viene impedito loro di scendere, la destinazione che avevano scelto diventa una tappa. Dopo Leibnitz arriva il trasferimento a Wagna.",
+          "en": "Clemente turns from his own decision to the people setting out that evening on foot for Volčja Draga. The train takes them to Trieste. When they are prevented from getting off, their chosen destination becomes a stop along the way. From Leibnitz they are sent to Wagna.",
+          "sl": "Clemente od lastne odločitve preide k ljudem, ki se zvečer peš odpravijo proti Volčji Dragi. Vlak jih pripelje v Trst. Ko jim preprečijo izstop, izbrani cilj postane le postaja na poti. Iz Lipnice jih pošljejo v Wagno."
+        },
+        {
+          "it": "Delle due donne che chiedono il permesso di trasferirsi a Strass il passo nomina soltanto Augusta. L’altra è indicata come moglie del narratore. Entrambe, preoccupate per ciò che vedono accadere ai bambini nelle baracche, propongono di pagarsi l’alloggio. Ottenuto il permesso, si sistemano in case private.",
+          "en": "Of the two women seeking permission to move to Strass, only Augusta is named in the passage. The other is identified as the narrator’s wife. Concerned about what they see happening to children in the barracks, they offer to pay for their own accommodation. Once authorised, they find rooms in private homes.",
+          "sl": "Od žensk, ki prosita za dovoljenje za selitev v Strass, je v odlomku po imenu navedena samo Augusta. Drugo pripovedovalec imenuje svojo ženo. Obe skrbi, kaj se v barakah dogaja otrokom. Pripravljeni sta sami plačati bivanje. Ko dobita dovoljenje, se nastanita v zasebnih hišah."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://goriziagrandeguerra.cultura.gov.it/il-diario-di-clemente-furlani-la-famiglia-furlani-abbandona-gorizia/",
+          "https://goriziagrandeguerra.cultura.gov.it/gorizia-giorno-per-giorno-22-novembre-1915/"
+        ],
+        [
+          "https://goriziagrandeguerra.cultura.gov.it/il-diario-di-clemente-furlani-la-famiglia-furlani-abbandona-gorizia/"
+        ],
+        [
+          "https://goriziagrandeguerra.cultura.gov.it/il-diario-di-clemente-furlani-la-famiglia-furlani-abbandona-gorizia/"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Nonno Clemente racconta… · Cronache goriziane 1914–1918, pp. 317–318",
+          "url": "https://goriziagrandeguerra.cultura.gov.it/il-diario-di-clemente-furlani-la-famiglia-furlani-abbandona-gorizia/",
+          "by": "Clemente Furlani · Camillo Medeot (ed.)",
+          "date": "1976",
+          "detail": {
+            "it": "Gorizia, Arti Grafiche Campestrini. Il portale Gorizia e la Grande Guerra riproduce il passo sulla partenza. L’anno 1915 compare tra parentesi quadre. Il racconto passa dalla prima persona al plurale quando descrive chi viaggiò.",
+            "en": "Gorizia, Arti Grafiche Campestrini. The Gorizia e la Grande Guerra portal reproduces the passage about the departure. It supplies 1915 in square brackets. Furlani moves from “I” to “they” when describing the travellers.",
+            "sl": "Gorizia, Arti Grafiche Campestrini. Portal Gorizia e la Grande Guerra objavlja odlomek o odhodu. Letnica 1915 je v oglatih oklepajih. Ko Furlani opiše potnike, preide iz prve v tretjo osebo."
+          }
+        },
+        {
+          "title": "Gorizia giorno per giorno · 22 novembre 1915",
+          "url": "https://goriziagrandeguerra.cultura.gov.it/gorizia-giorno-per-giorno-22-novembre-1915/",
+          "by": "Gorizia e la Grande Guerra",
+          "date": {
+            "it": "22 novembre 1915, giorno descritto",
+            "en": "22 November 1915, date covered",
+            "sl": "22. november 1915, opisani dan"
+          },
+          "detail": {
+            "it": "La cronologia elenca i civili morti quel giorno. Fra i nomi si legge Eugenio Butcovig. Per collegarlo al cognato ricordato da Furlani occorrerebbe un altro riscontro anagrafico.",
+            "en": "The chronology lists civilian deaths that day, including Eugenio Butcovig. A further personal record would be needed to link him to the brother-in-law in Furlani’s account.",
+            "sl": "Kronologija med civilnimi žrtvami tega dne našteva Eugenia Butcoviga. Za povezavo s svakom iz Furlanijeve pripovedi bi potrebovali še en matični vir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "maria-cherin",
+      "name": "Maria Cherin",
+      "placeId": "rovigno",
+      "place": {
+        "it": "Rovigno",
+        "en": "Rovinj / Rovigno",
+        "sl": "Rovinj"
+      },
+      "otherPlaceIds": [
+        "wagna"
+      ],
+      "era": "grandeGuerra",
+      "when": "1915–1918",
+      "storyPeriod": {
+        "startYear": 1915,
+        "endYear": 1918
+      },
+      "publishedOn": "2026-12-03",
+      "title": {
+        "it": "La cugina che perse il treno",
+        "en": "The cousin who missed her train",
+        "sl": "Sestrična, ki je zamudila vlak"
+      },
+      "intro": {
+        "it": "Per Maria Cherin ospitare una parente per una notte significava rispondere anche al capobaracca. Il suo ricordo segue la visita dal treno perso fino alla partenza all’alba.",
+        "en": "For Maria Cherin, putting up a relative for one night also meant answering to the barrack supervisor. Her account follows the visit from a missed train to a departure at dawn.",
+        "sl": "Ko je Maria Cherin za eno noč sprejela sorodnico, je morala misliti tudi na vodjo barake. Njen spomin sledi obisku od zamujenega vlaka do odhoda ob zori."
+      },
+      "headings": [
+        {
+          "it": "Due campi collegati da una visita",
+          "en": "A visit connects two camps",
+          "sl": "Obisk poveže dve taborišči"
+        },
+        {
+          "it": "Dopo l’ispezione",
+          "en": "After the inspection",
+          "sl": "Po pregledu"
+        },
+        {
+          "it": "Il mattino dopo",
+          "en": "The following morning",
+          "sl": "Naslednje jutro"
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Maria racconta, Ita scrive",
+          "en": "Maria speaks, Ita writes",
+          "sl": "Maria pripoveduje, Ita piše"
+        },
+        "body": {
+          "it": "A pagina 364 la nota 24 identifica Maria. Nelle note successive Ita traduce in italiano le sue parole. La condivisione del cognome lascia aperta la questione di un’eventuale parentela.",
+          "en": "Note 24 on page 364 identifies Maria. In the notes that follow Ita translates her words into Italian. Whether the two women who share a surname were related remains open.",
+          "sl": "Opomba 24 na strani 364 navede Mario. V naslednjih opombah Ita njene besede prevede v italijanščino. Ali sta bili ženski z istim priimkom sorodnici, ostaja odprto."
+        },
+        "sourceUrl": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=17"
+      },
+      "paragraphs": [
+        {
+          "it": "Maria, nata a Rovigno il 28 marzo 1890, è fra i nove testimoni elencati da Ita Cherin nel 1971. Durante lo sfollamento si trova a Wagna. Una cugina alloggiata nel campo di Pottendorf-Landegg viene a trovarla. Nella storia di queste due donne la ferrovia serve anche a mantenere i legami di famiglia.",
+          "en": "Born in Rovinj on 28 March 1890, Maria is one of nine witnesses listed by Ita Cherin in 1971. Displacement takes her to Wagna. A cousin staying at the Pottendorf-Landegg camp comes to visit. In their story the railway helps keep relatives in touch.",
+          "sl": "Maria se je rodila v Rovinju 28. marca 1890. Je ena od devetih prič, ki jih leta 1971 našteje Ita Cherin. Kot begunka živi v Wagni. Na obisk pride sestrična iz taborišča Pottendorf-Landegg. V njuni zgodbi železnica pomaga vzdrževati družinske vezi."
+        },
+        {
+          "it": "La cugina perde il treno e deve restare. Per passare la notte nella baracca servirebbe un permesso. Maria racconta come la nascondono e poi vanno a dormire. Le sveglia un grido. Un ratto è caduto sulla testa dell’ospite. Le altre cercano di calmarla scherzando sulla familiarità con quegli animali. Temono che qualcuno venga a controllare.",
+          "en": "The cousin misses her train and has to stay. An overnight guest needs a permit. Maria describes hiding her until the inspection is over and then going to sleep. A cry wakes them. A rat has fallen onto the visitor’s head. The others try to quiet her by making light of how familiar the animals are. They fear another check.",
+          "sl": "Sestrična zamudi vlak in mora ostati. Za prenočitev v baraki bi potrebovala dovoljenje. Maria pripoveduje, kako jo skrijejo in nato ležejo. Zbudi jih krik. Gostji je na glavo padla podgana. Druge jo mirijo s šalo, da so živali že čisto domače. Bojijo se, da bi jih kdo prišel preverit."
+        },
+        {
+          "it": "All’alba la cugina riparte. Nel testo di Ita, al discorso di Maria in rovignese segue un confronto fra i due campi attribuito alla visitatrice. Tornando a Pottendorf, la donna apprezza soprattutto la libertà che vi trova. Il suo nome e il giorno della visita restano fuori dal racconto. Gli anni indicano il periodo dello sfollamento.",
+          "en": "The cousin leaves at dawn. In Ita’s text, Maria’s words in the local dialect give way to a comparison of the two camps attributed to the visitor. Back in Pottendorf she values the freedom there above all. The account leaves her unnamed and the visit undated. The years mark the period of displacement.",
+          "sl": "Ob zori sestrična odide. V Itinem besedilu Mariinim besedam v rovinjskem narečju sledi primerjava taborišč, ki jo avtorica pripiše obiskovalki. Po vrnitvi v Pottendorf ženska ceni predvsem tamkajšnjo svobodo. Njeno ime in dan obiska ostajata neznana. Letnici označujeta čas begunstva."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=17",
+          "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=30"
+        ],
+        [
+          "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=17"
+        ],
+        [
+          "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=17"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 364",
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=17",
+          "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+          "date": "1971",
+          "detail": {
+            "it": "Pagine 364–365. La nota 24 identifica Maria Cherin. Il racconto della visita passa dalla sua voce in dialetto alla narrazione di Ita Cherin.",
+            "en": "Pages 364–365. Note 24 identifies Maria Cherin. The account of the visit moves between her voice in dialect and Ita Cherin’s narration.",
+            "sl": "Strani 364–365. Opomba 24 navede Mario Cherin. Pri opisu obiska se prepletata njeno narečno pričevanje in pripoved Ite Cherin."
+          }
+        },
+        {
+          "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 377",
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=30",
+          "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+          "date": "1971",
+          "detail": {
+            "it": "Pagina 377, elenco finale dei testimoni. Ai numeri 5 e 6 compaiono Maria Dalino e Antonia Buratto nata Dalino. Al numero 8 figura Maria Cherin.",
+            "en": "Page 377, final list of witnesses. Entries 5 and 6 name Maria Dalino and Antonia Buratto née Dalino. Maria Cherin is entry 8.",
+            "sl": "Stran 377, končni seznam pričevalcev. Pod številkama 5 in 6 sta Maria Dalino in Antonia Buratto, rojena Dalino. Pod številko 8 je Maria Cherin."
+          }
+        }
+      ]
+    }
+  ]
+}

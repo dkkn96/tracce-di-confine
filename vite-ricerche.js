@@ -1,207 +1,45 @@
 "use strict";
 // Generated from edizioni/ricerche by .redazione/build-research.py.
 const researchConnections = {
-  "luoghi/merna": [
+  "luoghi/wagna": [
     {
-      "href": "studi/merna-cimitero/index.html#merna-la-linea-e-la-tomba",
-      "title": "La donna venuta da Milano"
+      "href": "studi/wagna/index.html#due-partenze",
+      "title": "Due partenze, un campo in Stiria"
     },
     {
-      "href": "studi/merna-cimitero/index.html#merna-ricordo-di-famiglia-e-confine",
-      "title": "Una breccia nel muro"
+      "href": "studi/wagna/index.html#la-fermata-di-darda",
+      "title": "A Darda un cappello passa di mano"
     },
     {
-      "href": "studi/merna-cimitero/index.html#spostamento-del-confine",
-      "title": "Quando tornò intero il cimitero?"
+      "href": "studi/wagna/index.html#il-treno-dei-furlani",
+      "title": "A Trieste è vietato scendere"
     },
     {
-      "href": "studi/nomi/index.html#merna",
+      "href": "studi/wagna/index.html#una-notte-senza-permesso",
+      "title": "Una notte senza permesso"
+    },
+    {
+      "href": "studi/wagna/index.html#chi-compare-nelle-foto",
+      "title": "Chi compare nelle fotografie"
+    },
+    {
+      "href": "studi/wagna/index.html#la-vendita-di-vienna",
+      "title": "Una vendita di Natale a Vienna"
+    },
+    {
+      "href": "studi/nomi/index.html#wagna",
       "title": "Repertorio dei nomi dei luoghi"
-    }
-  ],
-  "vite/bernard-spacapan": [
-    {
-      "href": "studi/merna-cimitero/index.html#merna-ricordo-di-famiglia-e-confine",
-      "title": "Una breccia nel muro"
-    }
-  ],
-  "luoghi/torino": [
-    {
-      "href": "studi/torino-famiglie/index.html#casermette-e-lucento",
-      "title": "Due luoghi, un trasferimento"
-    },
-    {
-      "href": "studi/nomi/index.html#torino",
-      "title": "Repertorio dei nomi dei luoghi"
-    }
-  ],
-  "vite/antonio-vatta": [
-    {
-      "href": "studi/torino-famiglie/index.html#casermette-e-lucento",
-      "title": "Due luoghi, un trasferimento"
-    }
-  ],
-  "luoghi/pola": [
-    {
-      "href": "studi/pola-buenos-aires/index.html#la-lettrice",
-      "title": "Una lettrice scrive al giornale"
-    },
-    {
-      "href": "studi/pola-buenos-aires/index.html#incontro-a-buenos-aires",
-      "title": "Due case in via Orseolo"
-    },
-    {
-      "href": "studi/bambini-esuli-di-pola/index.html#silvio-zulle",
-      "title": "Silvio Zulle, i libri di prima elementare"
-    },
-    {
-      "href": "studi/bambini-esuli-di-pola/index.html#claudio-bronzin",
-      "title": "Claudio Bronzin, dal pontile al banco di Firenze"
-    },
-    {
-      "href": "studi/bambini-esuli-di-pola/index.html#egea-haffner",
-      "title": "Egea Haffner, la bambina con la valigia"
-    },
-    {
-      "href": "studi/bambini-esuli-di-pola/index.html#lidia-bastianich",
-      "title": "La finestra del campo profughi"
-    },
-    {
-      "href": "studi/rotte/index.html#giulio-marongiu-pola-fertilia",
-      "title": "Da Pola a Fertilia, il ritorno sul Klizia"
-    },
-    {
-      "href": "studi/rotte/index.html#fertilia-case-officine-e-terra",
-      "title": "Case, officine e campi a Fertilia"
-    },
-    {
-      "href": "studi/pola-tempio-augusto-dopoguerra/index.html#pola-tempio-augusto-dopoguerra",
-      "title": "Uno scalpellino, un rilevatore e i disegni di una porta"
-    },
-    {
-      "href": "studi/tabacco-adriatico/index.html#pola-1920",
-      "title": "Pola: una fabbrica statale e la chiusura del 1947"
-    },
-    {
-      "href": "studi/tabacco-adriatico/index.html#trasferimenti-italia",
-      "title": "Dalle manifatture istriane alle fabbriche italiane"
-    },
-    {
-      "href": "studi/pola-fotografie-di-scuola/index.html#due-classi",
-      "title": "Due classi alla scuola Giusti"
-    },
-    {
-      "href": "studi/pola-fotografie-di-scuola/index.html#pra-pissacia",
-      "title": "Prà Pissacia e la macina"
-    },
-    {
-      "href": "studi/pola-fotografie-di-scuola/index.html#orsera-esodo",
-      "title": "Orsera, l’imbarco e la Sardegna"
-    },
-    {
-      "href": "studi/pola-in-un-disco/index.html#pola-infanzia",
-      "title": "Nato a Pola, ricordato da un compagno"
-    },
-    {
-      "href": "studi/pola-in-un-disco/index.html#anno-che-diventa-titolo",
-      "title": "La partenza da Pola nel febbraio 1947"
-    },
-    {
-      "href": "studi/pola-in-un-disco/index.html#disco-e-memoria-pubblica",
-      "title": "Il ritorno, il 45 giri e la memoria pubblica di Pola"
-    },
-    {
-      "href": "studi/pola-in-un-disco/index.html#ascoltare-1947",
-      "title": "Ascoltare «1947» dalla banchina di Pola"
-    },
-    {
-      "href": "studi/rom-sinti-confine/index.html#circolari-e-confino-1937-1938",
-      "title": "Le circolari e il confino"
-    },
-    {
-      "href": "studi/versi-memorie-disegni/index.html#pola-citta-porto",
-      "title": "Una città d’infanzia, un porto ricordato"
-    },
-    {
-      "href": "studi/confronti/index.html#bronzin",
-      "title": "Quando partì la famiglia Bronzin?"
-    },
-    {
-      "href": "studi/confronti/index.html#micheletti",
-      "title": "Tre date per una medaglia"
-    },
-    {
-      "href": "studi/trattati/index.html#parigi",
-      "title": "L’opzione dentro una famiglia"
-    },
-    {
-      "href": "studi/nomi/index.html#pola",
-      "title": "Repertorio dei nomi dei luoghi"
-    },
-    {
-      "href": "studi/lessico/index.html#esodo-opzione",
-      "title": "Esodo e opzione: un processo e una procedura"
-    }
-  ],
-  "vite/anita-franceschini-grossi": [
-    {
-      "href": "studi/pola-buenos-aires/index.html#la-lettrice",
-      "title": "Una lettrice scrive al giornale"
-    },
-    {
-      "href": "studi/pola-buenos-aires/index.html#incontro-a-buenos-aires",
-      "title": "Due case in via Orseolo"
-    }
-  ],
-  "vite/silvio-zulle": [
-    {
-      "href": "studi/bambini-esuli-di-pola/index.html#silvio-zulle",
-      "title": "Silvio Zulle, i libri di prima elementare"
-    },
-    {
-      "href": "studi/trattati/index.html#parigi",
-      "title": "L’opzione dentro una famiglia"
-    },
-    {
-      "href": "studi/lessico/index.html#esodo-opzione",
-      "title": "Esodo e opzione: un processo e una procedura"
-    }
-  ],
-  "vite/claudio-bronzin": [
-    {
-      "href": "studi/bambini-esuli-di-pola/index.html#claudio-bronzin",
-      "title": "Claudio Bronzin, dal pontile al banco di Firenze"
-    },
-    {
-      "href": "studi/pola-in-un-disco/index.html#pola-infanzia",
-      "title": "Nato a Pola, ricordato da un compagno"
-    },
-    {
-      "href": "studi/confronti/index.html#bronzin",
-      "title": "Quando partì la famiglia Bronzin?"
-    }
-  ],
-  "vite/egea-haffner": [
-    {
-      "href": "studi/bambini-esuli-di-pola/index.html#egea-haffner",
-      "title": "Egea Haffner, la bambina con la valigia"
-    },
-    {
-      "href": "studi/bambini-esuli-di-pola/index.html#gorizia-2023",
-      "title": "Da un ricettario a un incontro a Gorizia"
-    }
-  ],
-  "vite/lidia-bastianich": [
-    {
-      "href": "studi/bambini-esuli-di-pola/index.html#lidia-bastianich",
-      "title": "La finestra del campo profughi"
-    },
-    {
-      "href": "studi/bambini-esuli-di-pola/index.html#gorizia-2023",
-      "title": "Da un ricettario a un incontro a Gorizia"
     }
   ],
   "luoghi/gorizia": [
+    {
+      "href": "studi/wagna/index.html#due-partenze",
+      "title": "Due partenze, un campo in Stiria"
+    },
+    {
+      "href": "studi/wagna/index.html#il-treno-dei-furlani",
+      "title": "A Trieste è vietato scendere"
+    },
     {
       "href": "studi/bambini-esuli-di-pola/index.html#gorizia-2023",
       "title": "Da un ricettario a un incontro a Gorizia"
@@ -395,137 +233,97 @@ const researchConnections = {
       "title": "Repertorio dei nomi dei luoghi"
     }
   ],
-  "vite/rudolf-leban": [
+  "luoghi/darda": [
     {
-      "href": "studi/gorizia-buenos-aires/index.html#leban-registro-e-giornale",
-      "title": "Chi scrisse la parola «commerciante»?"
-    }
-  ],
-  "vite/silvio-paulin": [
-    {
-      "href": "studi/gorizia-buenos-aires/index.html#silvio-paulin-due-partenze",
-      "title": "Come si ricostruiscono sei anni di separazione?"
-    }
-  ],
-  "luoghi/breginj": [
-    {
-      "href": "studi/terremoto-breginj/index.html#breginj-reconstruction-records",
-      "title": "Ricostruire Bergogna, ricordare una casa"
+      "href": "studi/wagna/index.html#due-partenze",
+      "title": "Due partenze, un campo in Stiria"
     },
     {
-      "href": "studi/terremoto-breginj/index.html#breginj-kospe",
-      "title": "Le košpe del nonno"
+      "href": "studi/wagna/index.html#la-fermata-di-darda",
+      "title": "A Darda un cappello passa di mano"
     },
     {
-      "href": "studi/nomi/index.html#breginj",
+      "href": "studi/nomi/index.html#darda",
       "title": "Repertorio dei nomi dei luoghi"
     }
   ],
-  "vite/valentin-zdravko-mazora": [
+  "vite/antonia-e-maria-dalino": [
     {
-      "href": "studi/terremoto-breginj/index.html#breginj-reconstruction-records",
-      "title": "Ricostruire Bergogna, ricordare una casa"
+      "href": "studi/wagna/index.html#due-partenze",
+      "title": "Due partenze, un campo in Stiria"
+    },
+    {
+      "href": "studi/wagna/index.html#la-fermata-di-darda",
+      "title": "A Darda un cappello passa di mano"
+    },
+    {
+      "href": "studi/wagna/index.html#chi-compare-nelle-foto",
+      "title": "Chi compare nelle fotografie"
+    },
+    {
+      "href": "studi/wagna/index.html#la-vendita-di-vienna",
+      "title": "Una vendita di Natale a Vienna"
     }
   ],
-  "vite/zdravko-mazora": [
+  "vite/clemente-furlani": [
     {
-      "href": "studi/terremoto-breginj/index.html#breginj-reconstruction-records",
-      "title": "Ricostruire Bergogna, ricordare una casa"
+      "href": "studi/wagna/index.html#due-partenze",
+      "title": "Due partenze, un campo in Stiria"
+    },
+    {
+      "href": "studi/wagna/index.html#il-treno-dei-furlani",
+      "title": "A Trieste è vietato scendere"
     }
   ],
-  "luoghi/grado": [
+  "luoghi/rovigno": [
     {
-      "href": "studi/grado-profughi/index.html#villa-teresa",
-      "title": "Gli aquiloni dietro Villa Teresa"
+      "href": "studi/wagna/index.html#la-fermata-di-darda",
+      "title": "A Darda un cappello passa di mano"
     },
     {
-      "href": "studi/grado-profughi/index.html#villa-minerva",
-      "title": "Due sedie a Villa Minerva"
+      "href": "studi/wagna/index.html#una-notte-senza-permesso",
+      "title": "Una notte senza permesso"
     },
     {
-      "href": "studi/grado-profughi/index.html#il-limite-di-144",
-      "title": "Che cosa misurava il numero 144"
+      "href": "studi/tabacco-adriatico/index.html#rovigno-1872",
+      "title": "La manifattura e le sue operaie"
     },
     {
-      "href": "studi/grado-profughi/index.html#le-carte-del-comune",
-      "title": "Affitti e poderi nelle carte del Comune"
+      "href": "studi/tabacco-adriatico/index.html#renata-budicin",
+      "title": "Le scarpe di Libera nel conto dell’assistenza"
     },
     {
-      "href": "studi/grado-profughi/index.html#voci-in-scena",
-      "title": "La voce di Tullio, vent’anni di distanza"
+      "href": "studi/rovigno-canti-1877/index.html#augurio-e-serenata",
+      "title": "Improvvisare un augurio, cantare dal porto"
     },
     {
-      "href": "studi/pola-in-un-disco/index.html#venezia-grado-brindisi",
-      "title": "Francobolli, una chitarra e il collegio"
+      "href": "studi/confronti/index.html#tromba-ricordo-e-tracce",
+      "title": "Quando Francesco seppe di Vines"
     },
     {
-      "href": "studi/nomi/index.html#grado",
+      "href": "studi/nomi/index.html#rovigno",
       "title": "Repertorio dei nomi dei luoghi"
     }
   ],
-  "vite/tullio-svettini": [
+  "luoghi/vienna": [
     {
-      "href": "studi/grado-profughi/index.html#villa-teresa",
-      "title": "Gli aquiloni dietro Villa Teresa"
+      "href": "studi/wagna/index.html#la-fermata-di-darda",
+      "title": "A Darda un cappello passa di mano"
     },
     {
-      "href": "studi/grado-profughi/index.html#voci-in-scena",
-      "title": "La voce di Tullio, vent’anni di distanza"
-    }
-  ],
-  "vite/claudio-giraldi": [
-    {
-      "href": "studi/grado-profughi/index.html#villa-minerva",
-      "title": "Due sedie a Villa Minerva"
-    }
-  ],
-  "luoghi/padriciano": [
-    {
-      "href": "studi/padriciano/index.html#oliva-morgan-la-maestra",
-      "title": "Oliva chiede il nome della maestra"
+      "href": "studi/wagna/index.html#la-vendita-di-vienna",
+      "title": "Una vendita di Natale a Vienna"
     },
     {
-      "href": "studi/padriciano/index.html#luciana-melon-la-foto-e-la-mappa",
-      "title": "La didascalia colloca Luciana a Padriciano"
-    },
-    {
-      "href": "studi/padriciano/index.html#zvonimir-radolovic-il-passaggio",
-      "title": "Zvonimir arriva a Padriciano"
-    },
-    {
-      "href": "studi/padriciano/index.html#piante-schede-oggetti",
-      "title": "Pianta e scheda aprono piste diverse"
-    },
-    {
-      "href": "studi/nomi/index.html#padriciano",
+      "href": "studi/nomi/index.html#vienna",
       "title": "Repertorio dei nomi dei luoghi"
-    }
-  ],
-  "vite/oliva-maria-morgan": [
-    {
-      "href": "studi/padriciano/index.html#oliva-morgan-la-maestra",
-      "title": "Oliva chiede il nome della maestra"
-    }
-  ],
-  "vite/luciana-melon": [
-    {
-      "href": "studi/padriciano/index.html#luciana-melon-la-foto-e-la-mappa",
-      "title": "La didascalia colloca Luciana a Padriciano"
-    }
-  ],
-  "vite/zvonimir-radolovic": [
-    {
-      "href": "studi/padriciano/index.html#zvonimir-radolovic-il-passaggio",
-      "title": "Zvonimir arriva a Padriciano"
-    }
-  ],
-  "vite/alojzija-cebron": [
-    {
-      "href": "studi/alessandria/index.html#lavoro-di-cura",
-      "title": "Una balia lontana da casa"
     }
   ],
   "luoghi/trieste": [
+    {
+      "href": "studi/wagna/index.html#il-treno-dei-furlani",
+      "title": "A Trieste è vietato scendere"
+    },
     {
       "href": "studi/alessandria/index.html#lavoro-tra-trieste-e-alessandria-1897",
       "title": "Quanto valeva un mese di lavoro ad Alessandria?"
@@ -729,6 +527,346 @@ const researchConnections = {
     {
       "href": "studi/lessico/index.html#zone-a-b-1945-1947",
       "title": "Zone A e B: stessa lettera, diverso ordinamento"
+    }
+  ],
+  "vite/maria-cherin": [
+    {
+      "href": "studi/wagna/index.html#una-notte-senza-permesso",
+      "title": "Una notte senza permesso"
+    },
+    {
+      "href": "studi/wagna/index.html#chi-compare-nelle-foto",
+      "title": "Chi compare nelle fotografie"
+    }
+  ],
+  "luoghi/merna": [
+    {
+      "href": "studi/merna-cimitero/index.html#merna-la-linea-e-la-tomba",
+      "title": "La donna venuta da Milano"
+    },
+    {
+      "href": "studi/merna-cimitero/index.html#merna-ricordo-di-famiglia-e-confine",
+      "title": "Una breccia nel muro"
+    },
+    {
+      "href": "studi/merna-cimitero/index.html#spostamento-del-confine",
+      "title": "Quando tornò intero il cimitero?"
+    },
+    {
+      "href": "studi/nomi/index.html#merna",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/bernard-spacapan": [
+    {
+      "href": "studi/merna-cimitero/index.html#merna-ricordo-di-famiglia-e-confine",
+      "title": "Una breccia nel muro"
+    }
+  ],
+  "luoghi/torino": [
+    {
+      "href": "studi/torino-famiglie/index.html#casermette-e-lucento",
+      "title": "Due luoghi, un trasferimento"
+    },
+    {
+      "href": "studi/nomi/index.html#torino",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/antonio-vatta": [
+    {
+      "href": "studi/torino-famiglie/index.html#casermette-e-lucento",
+      "title": "Due luoghi, un trasferimento"
+    }
+  ],
+  "luoghi/pola": [
+    {
+      "href": "studi/pola-buenos-aires/index.html#la-lettrice",
+      "title": "Una lettrice scrive al giornale"
+    },
+    {
+      "href": "studi/pola-buenos-aires/index.html#incontro-a-buenos-aires",
+      "title": "Due case in via Orseolo"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#silvio-zulle",
+      "title": "Silvio Zulle, i libri di prima elementare"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#claudio-bronzin",
+      "title": "Claudio Bronzin, dal pontile al banco di Firenze"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#egea-haffner",
+      "title": "Egea Haffner, la bambina con la valigia"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#lidia-bastianich",
+      "title": "La finestra del campo profughi"
+    },
+    {
+      "href": "studi/rotte/index.html#giulio-marongiu-pola-fertilia",
+      "title": "Da Pola a Fertilia, il ritorno sul Klizia"
+    },
+    {
+      "href": "studi/rotte/index.html#fertilia-case-officine-e-terra",
+      "title": "Case, officine e campi a Fertilia"
+    },
+    {
+      "href": "studi/pola-tempio-augusto-dopoguerra/index.html#pola-tempio-augusto-dopoguerra",
+      "title": "Uno scalpellino, un rilevatore e i disegni di una porta"
+    },
+    {
+      "href": "studi/tabacco-adriatico/index.html#pola-1920",
+      "title": "Pola: una fabbrica statale e la chiusura del 1947"
+    },
+    {
+      "href": "studi/tabacco-adriatico/index.html#trasferimenti-italia",
+      "title": "Dalle manifatture istriane alle fabbriche italiane"
+    },
+    {
+      "href": "studi/pola-fotografie-di-scuola/index.html#due-classi",
+      "title": "Due classi alla scuola Giusti"
+    },
+    {
+      "href": "studi/pola-fotografie-di-scuola/index.html#pra-pissacia",
+      "title": "Prà Pissacia e la macina"
+    },
+    {
+      "href": "studi/pola-fotografie-di-scuola/index.html#orsera-esodo",
+      "title": "Orsera, l’imbarco e la Sardegna"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#pola-infanzia",
+      "title": "Nato a Pola, ricordato da un compagno"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#anno-che-diventa-titolo",
+      "title": "La partenza da Pola nel febbraio 1947"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#disco-e-memoria-pubblica",
+      "title": "Il ritorno, il 45 giri e la memoria pubblica di Pola"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#ascoltare-1947",
+      "title": "Ascoltare «1947» dalla banchina di Pola"
+    },
+    {
+      "href": "studi/rom-sinti-confine/index.html#circolari-e-confino-1937-1938",
+      "title": "Le circolari e il confino"
+    },
+    {
+      "href": "studi/versi-memorie-disegni/index.html#pola-citta-porto",
+      "title": "Una città d’infanzia, un porto ricordato"
+    },
+    {
+      "href": "studi/confronti/index.html#bronzin",
+      "title": "Quando partì la famiglia Bronzin?"
+    },
+    {
+      "href": "studi/confronti/index.html#micheletti",
+      "title": "Tre date per una medaglia"
+    },
+    {
+      "href": "studi/trattati/index.html#parigi",
+      "title": "L’opzione dentro una famiglia"
+    },
+    {
+      "href": "studi/nomi/index.html#pola",
+      "title": "Repertorio dei nomi dei luoghi"
+    },
+    {
+      "href": "studi/lessico/index.html#esodo-opzione",
+      "title": "Esodo e opzione: un processo e una procedura"
+    }
+  ],
+  "vite/anita-franceschini-grossi": [
+    {
+      "href": "studi/pola-buenos-aires/index.html#la-lettrice",
+      "title": "Una lettrice scrive al giornale"
+    },
+    {
+      "href": "studi/pola-buenos-aires/index.html#incontro-a-buenos-aires",
+      "title": "Due case in via Orseolo"
+    }
+  ],
+  "vite/silvio-zulle": [
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#silvio-zulle",
+      "title": "Silvio Zulle, i libri di prima elementare"
+    },
+    {
+      "href": "studi/trattati/index.html#parigi",
+      "title": "L’opzione dentro una famiglia"
+    },
+    {
+      "href": "studi/lessico/index.html#esodo-opzione",
+      "title": "Esodo e opzione: un processo e una procedura"
+    }
+  ],
+  "vite/claudio-bronzin": [
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#claudio-bronzin",
+      "title": "Claudio Bronzin, dal pontile al banco di Firenze"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#pola-infanzia",
+      "title": "Nato a Pola, ricordato da un compagno"
+    },
+    {
+      "href": "studi/confronti/index.html#bronzin",
+      "title": "Quando partì la famiglia Bronzin?"
+    }
+  ],
+  "vite/egea-haffner": [
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#egea-haffner",
+      "title": "Egea Haffner, la bambina con la valigia"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#gorizia-2023",
+      "title": "Da un ricettario a un incontro a Gorizia"
+    }
+  ],
+  "vite/lidia-bastianich": [
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#lidia-bastianich",
+      "title": "La finestra del campo profughi"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#gorizia-2023",
+      "title": "Da un ricettario a un incontro a Gorizia"
+    }
+  ],
+  "vite/rudolf-leban": [
+    {
+      "href": "studi/gorizia-buenos-aires/index.html#leban-registro-e-giornale",
+      "title": "Chi scrisse la parola «commerciante»?"
+    }
+  ],
+  "vite/silvio-paulin": [
+    {
+      "href": "studi/gorizia-buenos-aires/index.html#silvio-paulin-due-partenze",
+      "title": "Come si ricostruiscono sei anni di separazione?"
+    }
+  ],
+  "luoghi/breginj": [
+    {
+      "href": "studi/terremoto-breginj/index.html#breginj-reconstruction-records",
+      "title": "Ricostruire Bergogna, ricordare una casa"
+    },
+    {
+      "href": "studi/terremoto-breginj/index.html#breginj-kospe",
+      "title": "Le košpe del nonno"
+    },
+    {
+      "href": "studi/nomi/index.html#breginj",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/valentin-zdravko-mazora": [
+    {
+      "href": "studi/terremoto-breginj/index.html#breginj-reconstruction-records",
+      "title": "Ricostruire Bergogna, ricordare una casa"
+    }
+  ],
+  "vite/zdravko-mazora": [
+    {
+      "href": "studi/terremoto-breginj/index.html#breginj-reconstruction-records",
+      "title": "Ricostruire Bergogna, ricordare una casa"
+    }
+  ],
+  "luoghi/grado": [
+    {
+      "href": "studi/grado-profughi/index.html#villa-teresa",
+      "title": "Gli aquiloni dietro Villa Teresa"
+    },
+    {
+      "href": "studi/grado-profughi/index.html#villa-minerva",
+      "title": "Due sedie a Villa Minerva"
+    },
+    {
+      "href": "studi/grado-profughi/index.html#il-limite-di-144",
+      "title": "Che cosa misurava il numero 144"
+    },
+    {
+      "href": "studi/grado-profughi/index.html#le-carte-del-comune",
+      "title": "Affitti e poderi nelle carte del Comune"
+    },
+    {
+      "href": "studi/grado-profughi/index.html#voci-in-scena",
+      "title": "La voce di Tullio, vent’anni di distanza"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#venezia-grado-brindisi",
+      "title": "Francobolli, una chitarra e il collegio"
+    },
+    {
+      "href": "studi/nomi/index.html#grado",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/tullio-svettini": [
+    {
+      "href": "studi/grado-profughi/index.html#villa-teresa",
+      "title": "Gli aquiloni dietro Villa Teresa"
+    },
+    {
+      "href": "studi/grado-profughi/index.html#voci-in-scena",
+      "title": "La voce di Tullio, vent’anni di distanza"
+    }
+  ],
+  "vite/claudio-giraldi": [
+    {
+      "href": "studi/grado-profughi/index.html#villa-minerva",
+      "title": "Due sedie a Villa Minerva"
+    }
+  ],
+  "luoghi/padriciano": [
+    {
+      "href": "studi/padriciano/index.html#oliva-morgan-la-maestra",
+      "title": "Oliva chiede il nome della maestra"
+    },
+    {
+      "href": "studi/padriciano/index.html#luciana-melon-la-foto-e-la-mappa",
+      "title": "La didascalia colloca Luciana a Padriciano"
+    },
+    {
+      "href": "studi/padriciano/index.html#zvonimir-radolovic-il-passaggio",
+      "title": "Zvonimir arriva a Padriciano"
+    },
+    {
+      "href": "studi/padriciano/index.html#piante-schede-oggetti",
+      "title": "Pianta e scheda aprono piste diverse"
+    },
+    {
+      "href": "studi/nomi/index.html#padriciano",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/oliva-maria-morgan": [
+    {
+      "href": "studi/padriciano/index.html#oliva-morgan-la-maestra",
+      "title": "Oliva chiede il nome della maestra"
+    }
+  ],
+  "vite/luciana-melon": [
+    {
+      "href": "studi/padriciano/index.html#luciana-melon-la-foto-e-la-mappa",
+      "title": "La didascalia colloca Luciana a Padriciano"
+    }
+  ],
+  "vite/zvonimir-radolovic": [
+    {
+      "href": "studi/padriciano/index.html#zvonimir-radolovic-il-passaggio",
+      "title": "Zvonimir arriva a Padriciano"
+    }
+  ],
+  "vite/alojzija-cebron": [
+    {
+      "href": "studi/alessandria/index.html#lavoro-di-cura",
+      "title": "Una balia lontana da casa"
     }
   ],
   "vite/marija-koron": [
@@ -1331,28 +1469,6 @@ const researchConnections = {
       "title": "Repertorio dei nomi dei luoghi"
     }
   ],
-  "luoghi/rovigno": [
-    {
-      "href": "studi/tabacco-adriatico/index.html#rovigno-1872",
-      "title": "La manifattura e le sue operaie"
-    },
-    {
-      "href": "studi/tabacco-adriatico/index.html#renata-budicin",
-      "title": "Le scarpe di Libera nel conto dell’assistenza"
-    },
-    {
-      "href": "studi/rovigno-canti-1877/index.html#augurio-e-serenata",
-      "title": "Improvvisare un augurio, cantare dal porto"
-    },
-    {
-      "href": "studi/confronti/index.html#tromba-ricordo-e-tracce",
-      "title": "Quando Francesco seppe di Vines"
-    },
-    {
-      "href": "studi/nomi/index.html#rovigno",
-      "title": "Repertorio dei nomi dei luoghi"
-    }
-  ],
   "vite/antonia-juricich-boni": [
     {
       "href": "studi/tabacco-adriatico/index.html#trasferimenti-italia",
@@ -1689,6 +1805,10 @@ const researchConnections = {
     {
       "href": "studi/pola-in-un-disco/index.html#due-voci-a-spalato",
       "title": "Due voci per una canzone a Spalato"
+    },
+    {
+      "href": "studi/ana-vidovic-anka-i-stanko/index.html#anka-stanko-due-lingue",
+      "title": "Due lettori davanti allo stesso libro"
     },
     {
       "href": "studi/el-shatt/index.html#isole-italia-egitto",
@@ -2291,69 +2411,41 @@ const researchConnections = {
   ]
 };
 const placeStudyGuides = {
-  "merna": [
+  "wagna": [
     {
-      "title": "Il confine fra le tombe di Merna",
-      "href": "studi/merna-cimitero/index.html#merna-la-linea-e-la-tomba"
+      "title": "Chi poteva lasciare Wagna?",
+      "href": "studi/wagna/index.html#due-partenze"
     }
   ],
-  "torino": [
+  "darda": [
     {
-      "title": "Da Zara a Torino con Antonio Vatta",
-      "href": "studi/torino-famiglie/index.html#casermette-e-lucento"
+      "title": "Chi poteva lasciare Wagna?",
+      "href": "studi/wagna/index.html#la-fermata-di-darda"
     }
   ],
-  "pola": [
+  "rovigno": [
     {
-      "title": "Due vicini di Pola a Buenos Aires",
-      "href": "studi/pola-buenos-aires/index.html#la-lettrice"
-    },
-    {
-      "title": "Lasciare Pola da bambini",
-      "href": "studi/bambini-esuli-di-pola/index.html#silvio-zulle"
-    },
-    {
-      "title": "Dall’Adriatico al Canada, all’Australia e in Sardegna",
-      "href": "studi/rotte/index.html#giulio-marongiu-pola-fertilia"
-    },
-    {
-      "title": "Chi ricostruì il Tempio d’Augusto a Pola",
-      "href": "studi/pola-tempio-augusto-dopoguerra/index.html#pola-tempio-augusto-dopoguerra"
+      "title": "Chi poteva lasciare Wagna?",
+      "href": "studi/wagna/index.html#la-fermata-di-darda"
     },
     {
       "title": "Le tabacchine fra Rovigno, Pola e l’Italia",
-      "href": "studi/tabacco-adriatico/index.html#pola-1920"
+      "href": "studi/tabacco-adriatico/index.html#rovigno-1872"
     },
     {
-      "title": "Le fotografie di scuola e i ricordi di Nerina Milia",
-      "href": "studi/pola-fotografie-di-scuola/index.html#due-classi"
-    },
-    {
-      "title": "Sergio Endrigo, Pola in un disco",
-      "href": "studi/pola-in-un-disco/index.html#pola-infanzia"
-    },
-    {
-      "title": "Rom e Sinti sul confine orientale: confino, internamento e deportazione",
-      "href": "studi/rom-sinti-confine/index.html#circolari-e-confino-1937-1938"
-    },
-    {
-      "title": "Una pagina di giornale, due lettere, un disegno",
-      "href": "studi/versi-memorie-disegni/index.html#pola-citta-porto"
+      "title": "Rovigno in due canti del 1877",
+      "href": "studi/rovigno-canti-1877/index.html#augurio-e-serenata"
     },
     {
       "title": "Quando le fonti danno date diverse",
-      "href": "studi/confronti/index.html#bronzin"
-    },
-    {
-      "title": "Il confine nei trattati",
-      "href": "studi/trattati/index.html#parigi"
-    },
-    {
-      "title": "Lessico del confine",
-      "href": "studi/lessico/index.html#esodo-opzione"
+      "href": "studi/confronti/index.html#tromba-ricordo-e-tracce"
     }
   ],
   "gorizia": [
+    {
+      "title": "Chi poteva lasciare Wagna?",
+      "href": "studi/wagna/index.html#il-treno-dei-furlani"
+    },
     {
       "title": "Lasciare Pola da bambini",
       "href": "studi/bambini-esuli-di-pola/index.html#gorizia-2023"
@@ -2415,29 +2507,11 @@ const placeStudyGuides = {
       "href": "studi/archivi/index.html#tre-voci-nel-film-di-porro"
     }
   ],
-  "breginj": [
-    {
-      "title": "La casa lasciata e gli oggetti raccolti a Bergogna",
-      "href": "studi/terremoto-breginj/index.html#breginj-reconstruction-records"
-    }
-  ],
-  "grado": [
-    {
-      "title": "Grado, le stanze dei profughi",
-      "href": "studi/grado-profughi/index.html#villa-teresa"
-    },
-    {
-      "title": "Sergio Endrigo, Pola in un disco",
-      "href": "studi/pola-in-un-disco/index.html#venezia-grado-brindisi"
-    }
-  ],
-  "padriciano": [
-    {
-      "title": "Oliva, Luciana e Zvonimir raccontano Padriciano",
-      "href": "studi/padriciano/index.html#oliva-morgan-la-maestra"
-    }
-  ],
   "trieste": [
+    {
+      "title": "Chi poteva lasciare Wagna?",
+      "href": "studi/wagna/index.html#il-treno-dei-furlani"
+    },
     {
       "title": "Le aleksandrinke. Lavorare, curare, tornare",
       "href": "studi/alessandria/index.html#lavoro-tra-trieste-e-alessandria-1897"
@@ -2533,6 +2607,96 @@ const placeStudyGuides = {
     {
       "title": "Lessico del confine",
       "href": "studi/lessico/index.html#regnicoli-pertinenza"
+    }
+  ],
+  "vienna": [
+    {
+      "title": "Chi poteva lasciare Wagna?",
+      "href": "studi/wagna/index.html#la-vendita-di-vienna"
+    }
+  ],
+  "merna": [
+    {
+      "title": "Il confine fra le tombe di Merna",
+      "href": "studi/merna-cimitero/index.html#merna-la-linea-e-la-tomba"
+    }
+  ],
+  "torino": [
+    {
+      "title": "Da Zara a Torino con Antonio Vatta",
+      "href": "studi/torino-famiglie/index.html#casermette-e-lucento"
+    }
+  ],
+  "pola": [
+    {
+      "title": "Due vicini di Pola a Buenos Aires",
+      "href": "studi/pola-buenos-aires/index.html#la-lettrice"
+    },
+    {
+      "title": "Lasciare Pola da bambini",
+      "href": "studi/bambini-esuli-di-pola/index.html#silvio-zulle"
+    },
+    {
+      "title": "Dall’Adriatico al Canada, all’Australia e in Sardegna",
+      "href": "studi/rotte/index.html#giulio-marongiu-pola-fertilia"
+    },
+    {
+      "title": "Chi ricostruì il Tempio d’Augusto a Pola",
+      "href": "studi/pola-tempio-augusto-dopoguerra/index.html#pola-tempio-augusto-dopoguerra"
+    },
+    {
+      "title": "Le tabacchine fra Rovigno, Pola e l’Italia",
+      "href": "studi/tabacco-adriatico/index.html#pola-1920"
+    },
+    {
+      "title": "Le fotografie di scuola e i ricordi di Nerina Milia",
+      "href": "studi/pola-fotografie-di-scuola/index.html#due-classi"
+    },
+    {
+      "title": "Sergio Endrigo, Pola in un disco",
+      "href": "studi/pola-in-un-disco/index.html#pola-infanzia"
+    },
+    {
+      "title": "Rom e Sinti sul confine orientale: confino, internamento e deportazione",
+      "href": "studi/rom-sinti-confine/index.html#circolari-e-confino-1937-1938"
+    },
+    {
+      "title": "Una pagina di giornale, due lettere, un disegno",
+      "href": "studi/versi-memorie-disegni/index.html#pola-citta-porto"
+    },
+    {
+      "title": "Quando le fonti danno date diverse",
+      "href": "studi/confronti/index.html#bronzin"
+    },
+    {
+      "title": "Il confine nei trattati",
+      "href": "studi/trattati/index.html#parigi"
+    },
+    {
+      "title": "Lessico del confine",
+      "href": "studi/lessico/index.html#esodo-opzione"
+    }
+  ],
+  "breginj": [
+    {
+      "title": "La casa lasciata e gli oggetti raccolti a Bergogna",
+      "href": "studi/terremoto-breginj/index.html#breginj-reconstruction-records"
+    }
+  ],
+  "grado": [
+    {
+      "title": "Grado, le stanze dei profughi",
+      "href": "studi/grado-profughi/index.html#villa-teresa"
+    },
+    {
+      "title": "Sergio Endrigo, Pola in un disco",
+      "href": "studi/pola-in-un-disco/index.html#venezia-grado-brindisi"
+    }
+  ],
+  "padriciano": [
+    {
+      "title": "Oliva, Luciana e Zvonimir raccontano Padriciano",
+      "href": "studi/padriciano/index.html#oliva-morgan-la-maestra"
     }
   ],
   "zara": [
@@ -2663,20 +2827,6 @@ const placeStudyGuides = {
       "href": "studi/pescatori-del-carso/index.html#cupa-marija"
     }
   ],
-  "rovigno": [
-    {
-      "title": "Le tabacchine fra Rovigno, Pola e l’Italia",
-      "href": "studi/tabacco-adriatico/index.html#rovigno-1872"
-    },
-    {
-      "title": "Rovigno in due canti del 1877",
-      "href": "studi/rovigno-canti-1877/index.html#augurio-e-serenata"
-    },
-    {
-      "title": "Quando le fonti danno date diverse",
-      "href": "studi/confronti/index.html#tromba-ricordo-e-tracce"
-    }
-  ],
   "pirano": [
     {
       "title": "Una stagione nelle saline di Pirano",
@@ -2731,6 +2881,10 @@ const placeStudyGuides = {
     {
       "title": "Sergio Endrigo, Pola in un disco",
       "href": "studi/pola-in-un-disco/index.html#due-voci-a-spalato"
+    },
+    {
+      "title": "Anka e Stanko, un libro in due lingue",
+      "href": "studi/ana-vidovic-anka-i-stanko/index.html#anka-stanko-due-lingue"
     },
     {
       "title": "Dalle isole dalmate a El Shatt: fuga, vita quotidiana e ritorno",
@@ -3059,6 +3213,17 @@ const researchPlaceNames = {
     "San Pietro degli Schiavi",
     "Šenpeter Slovenov",
     "Šempeter"
+  ],
+  "wagna": [
+    "Wagna"
+  ],
+  "darda": [
+    "Darda"
+  ],
+  "vienna": [
+    "Vienna",
+    "Dunaj",
+    "Wien"
   ]
 };
 const researchStoryPlaceNames = {
@@ -3095,6 +3260,78 @@ const researchStoryPlaceNames = {
   "pieris": "Pieris"
 };
 const researchDocuments = [
+  {
+    "id": "wagna-baracca",
+    "title": "Dentro una baracca",
+    "date": "1915",
+    "plates": [
+      "studio-wagna-una-notte-senza-permesso"
+    ],
+    "sourceId": "ricerca-9f140f9979c7e6",
+    "topic": "Famiglie e spostamenti",
+    "note": "Tavola 12. La didascalia descrive la disinfezione del piano terra di una baracca di abitazione.",
+    "related": [
+      {
+        "href": "studi/wagna/index.html#una-notte-senza-permesso",
+        "label": "Una notte senza permesso"
+      }
+    ],
+    "rightsNote": "Pagina del volume ruotata per la lettura. Fotografo non indicato sulla tavola. Flüchtlingslager Wagna bei Leibnitz, Graz, 1915, 12. Wienbibliothek im Rathaus, B-61803, urn:nbn:at:AT-WBR-9839. Public Domain Mark 1.0."
+  },
+  {
+    "id": "wagna-sartoria",
+    "title": "La sala del cucito",
+    "date": "1915",
+    "plates": [
+      "studio-wagna-chi-compare-nelle-foto"
+    ],
+    "sourceId": "ricerca-d9e4f6dd3d8454",
+    "topic": "Famiglie e spostamenti",
+    "note": "Tavola 16. Il titolo tedesco identifica il locale di cucito. Nella fotografia si distinguono le macchine, i tessuti e le finestre lungo un lato della sala.",
+    "related": [
+      {
+        "href": "studi/wagna/index.html#documento-chi-compare-nelle-foto",
+        "label": "Chi compare nelle fotografie"
+      }
+    ],
+    "rightsNote": "Pagina del volume ruotata per la lettura. Fotografo non indicato sulla tavola. Flüchtlingslager Wagna bei Leibnitz, Graz, 1915, 16. Wienbibliothek im Rathaus, B-61803, urn:nbn:at:AT-WBR-9839. Public Domain Mark 1.0."
+  },
+  {
+    "id": "wagna-profughi-polacchi",
+    "title": "Le persone davanti alle baracche",
+    "date": "1915",
+    "plates": [
+      "studio-wagna-wagna-profughi-polacchi"
+    ],
+    "sourceId": "ricerca-f623a1c822b12a",
+    "topic": "Famiglie e spostamenti",
+    "note": "Tavola 33. La dicitura «Profughi polacchi» identifica il gruppo secondo la classificazione del volume. I singoli nomi mancano.",
+    "related": [
+      {
+        "href": "studi/wagna/index.html#documento-wagna-profughi-polacchi",
+        "label": "Chi compare nelle fotografie"
+      }
+    ],
+    "rightsNote": "Pagina del volume ruotata per la lettura. Fotografo non indicato sulla tavola. Flüchtlingslager Wagna bei Leibnitz, Graz, 1915, 33. Wienbibliothek im Rathaus, B-61803, urn:nbn:at:AT-WBR-9839. Public Domain Mark 1.0."
+  },
+  {
+    "id": "wagna-manifesto",
+    "title": "Il manifesto del 1916",
+    "date": "1916",
+    "plates": [
+      "studio-wagna-la-vendita-di-vienna"
+    ],
+    "sourceId": "ricerca-364f5ee1f2db33",
+    "topic": "Famiglie e spostamenti",
+    "note": "Manifesto a colori, 100 × 70 cm. Il catalogo registra il monogramma MM, Budapest e Graz, e la segnatura P-35376. L’avviso dà la data di apertura e la destinazione prevista del ricavato netto.",
+    "related": [
+      {
+        "href": "studi/wagna/index.html#la-vendita-di-vienna",
+        "label": "Una vendita di Natale a Vienna"
+      }
+    ],
+    "rightsNote": "Manifesto integrale. MM, August Matthey, Budapest / Graz, 1916. Wienbibliothek im Rathaus, P-35376, PS-A0-0009, urn:nbn:at:AT-WBR-25800. Public Domain Mark 1.0."
+  },
   {
     "id": "merna-2015",
     "title": "Il cimitero di Merna nel 2015",
@@ -4430,6 +4667,126 @@ const researchDocuments = [
 ];
 (() => {
   const bibliography = {
+  "ricerca-aa465776e22749": {
+    "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 349",
+    "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=2",
+    "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+    "date": "1971",
+    "origin": "Pagine 349–350. Cherin presenta le sorelle, ne indica le date di nascita nella nota 2 e descrive la partenza della famiglia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4ceb541cd2670b": {
+    "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 352",
+    "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=5",
+    "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+    "date": "1971",
+    "origin": "Pagine 352–353. La durata del viaggio viene dalla voce di Antonia. A raccontare il gesto di Antonia Godena è Maria. In calce si leggono le versioni italiane dei passi in rovignese.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-87ad80627b7894": {
+    "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 356",
+    "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=9",
+    "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+    "date": "1971",
+    "origin": "Pagina 356 e nota 17. Durata del soggiorno, impiego di Antonia e intervento di Regio Grioni per le operaie del tabacco.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-566c35f9ef2083": {
+    "title": "Nonno Clemente racconta… · Cronache goriziane 1914–1918, pp. 317–318",
+    "url": "https://goriziagrandeguerra.cultura.gov.it/il-diario-di-clemente-furlani-la-famiglia-furlani-abbandona-gorizia/",
+    "by": "Clemente Furlani · Camillo Medeot (ed.)",
+    "date": "1976",
+    "origin": "Gorizia, Arti Grafiche Campestrini. Il portale Gorizia e la Grande Guerra riproduce il passo sulla partenza. L’anno 1915 compare tra parentesi quadre. Il racconto passa dalla prima persona al plurale quando descrive chi viaggiò.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c108ac92bf2500": {
+    "title": "Flüchtlingslager Wagna bei Leibnitz: mit einer Abhandlung über die Alt-Römerstadt Flavia Solva",
+    "url": "https://digital.wienbibliothek.at/wbrobv/content/titleinfo/443539",
+    "by": "Franz Haimel",
+    "date": "1915, Graz",
+    "origin": "Pubblicazione illustrata contemporanea sul campo; il catalogo della Wienbibliothek im Rathaus riporta l’edizione di Graz del 1915 e la licenza Public Domain Mark 1.0.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-d9e4f6dd3d8454": {
+    "title": "Flüchtlingslager Wagna bei Leibnitz · 16. Nähstube",
+    "url": "https://digital.wienbibliothek.at/wbrobv/content/pageview/443633",
+    "by": "Wienbibliothek im Rathaus · B-61803",
+    "date": "1915",
+    "origin": "Tavola 16. Il titolo tedesco identifica il locale di cucito. Nella fotografia si distinguono le macchine, i tessuti e le finestre lungo un lato della sala.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-04c01ed4d99b39": {
+    "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 350",
+    "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=3",
+    "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+    "date": "1971",
+    "origin": "Pagina 350. Cherin nomina i componenti della famiglia e colloca la partenza la sera del 2 giugno, su un convoglio di sessanta vagoni.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9e78c61c312704": {
+    "title": "Gorizia giorno per giorno · 22 novembre 1915",
+    "url": "https://goriziagrandeguerra.cultura.gov.it/gorizia-giorno-per-giorno-22-novembre-1915/",
+    "by": "Gorizia e la Grande Guerra",
+    "date": "22 novembre 1915, giorno descritto",
+    "origin": "La cronologia elenca i civili morti quel giorno. Fra i nomi si legge Eugenio Butcovig. Per collegarlo al cognato ricordato da Furlani occorrerebbe un altro riscontro anagrafico.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-0b4f3543d263ca": {
+    "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 364",
+    "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=17",
+    "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+    "date": "1971",
+    "origin": "Pagine 364–365. La nota 24 identifica Maria Cherin. Il racconto della visita passa dalla sua voce in dialetto alla narrazione di Ita Cherin.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9f140f9979c7e6": {
+    "title": "Flüchtlingslager Wagna bei Leibnitz · 12. Desinfektion des Erdgeschosses einer Wohnbaracke",
+    "url": "https://digital.wienbibliothek.at/wbrobv/content/pageview/443625",
+    "by": "Wienbibliothek im Rathaus · B-61803",
+    "date": "1915",
+    "origin": "Tavola 12. La didascalia descrive la disinfezione del piano terra di una baracca di abitazione.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f623a1c822b12a": {
+    "title": "Flüchtlingslager Wagna bei Leibnitz · 33. Polnische Flüchtlinge",
+    "url": "https://digital.wienbibliothek.at/wbrobv/content/pageview/443667",
+    "by": "Wienbibliothek im Rathaus · B-61803",
+    "date": "1915",
+    "origin": "Tavola 33. La dicitura «Profughi polacchi» identifica il gruppo secondo la classificazione del volume. I singoli nomi mancano.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-132aad741517bc": {
+    "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 377",
+    "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=30",
+    "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+    "date": "1971",
+    "origin": "Pagina 377, elenco finale dei testimoni. Ai numeri 5 e 6 compaiono Maria Dalino e Antonia Buratto nata Dalino. Al numero 8 figura Maria Cherin.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-bac3621e5f820e": {
+    "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 370",
+    "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=23",
+    "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+    "date": "1971",
+    "origin": "Pagina 370. Alla domanda su ciò che ricorda di più, Francesco Cherin risponde «fame e freddo». La nota 41 sulle quantità di cibo rimanda a un altro autore.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-8609745be0ba9b": {
+    "title": "I giorni a Wagna nella cronaca del Lagerzeitung (1915–1918): Piani e strutture dell’accampamento = Dani u Wagni prema pisanju lista Lagerzeitung (1915.–1918.): Planovi i struktura logora",
+    "url": "https://crsrv.org/PDF/Collana-degli-Atti/Josip-Vretenar-David-Orlovic-I-giorni-a-Wagna-1915-1918-Dani-u-Wagni.pdf",
+    "by": "Josip Vretenar and David Orlović",
+    "date": "2016, Collana degli Atti 42, 722 pp.",
+    "origin": "Studio e raccolta di fonti sul campo di Wagna, con una selezione della gazzetta bilingue, elenchi dei profughi e piani. Il periodico era pubblicato dalla direzione del campo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-364f5ee1f2db33": {
+    "title": "K.k. Flüchtlingslager Wagna · Weihnachts Ausstellung und Verkauf",
+    "url": "https://digital.wienbibliothek.at/wbrobv/content/titleinfo/486620",
+    "by": "MM · August Matthey · Wienbibliothek im Rathaus, P-35376, PS-A0-0009",
+    "date": "1916",
+    "origin": "Manifesto a colori, 100 × 70 cm. Il catalogo registra il monogramma MM, Budapest e Graz, e la segnatura P-35376. L’avviso dà la data di apertura e la destinazione prevista del ricavato netto.",
+    "link": "Apri la fonte"
+  },
   "ricerca-b81f48cd00f7fc": {
     "title": "Letter from Trieste",
     "url": "https://www.newyorker.com/magazine/1950/10/21/letter-from-trieste-2",
@@ -5817,22 +6174,6 @@ const researchDocuments = [
     "by": "Gorizia e la Grande Guerra",
     "date": "23–24 maggio 1915 (testimonianze)",
     "origin": "Pagina istituzionale che raccoglie testimonianze sulla dichiarazione di guerra, l’arrivo dei primi profughi e le partenze da Gorizia.",
-    "link": "Apri la fonte"
-  },
-  "ricerca-8609745be0ba9b": {
-    "title": "I giorni a Wagna nella cronaca del Lagerzeitung (1915–1918): Piani e strutture dell’accampamento = Dani u Wagni prema pisanju lista Lagerzeitung (1915.–1918.): Planovi i struktura logora",
-    "url": "https://crsrv.org/PDF/Collana-degli-Atti/Josip-Vretenar-David-Orlovic-I-giorni-a-Wagna-1915-1918-Dani-u-Wagni.pdf",
-    "by": "Josip Vretenar and David Orlović",
-    "date": "2016, Collana degli Atti 42, 722 pp.",
-    "origin": "Studio e raccolta di fonti sul campo di Wagna, con una selezione della gazzetta bilingue, elenchi dei profughi e piani. Il periodico era pubblicato dalla direzione del campo.",
-    "link": "Apri la fonte"
-  },
-  "ricerca-c108ac92bf2500": {
-    "title": "Flüchtlingslager Wagna bei Leibnitz: mit einer Abhandlung über die Alt-Römerstadt Flavia Solva",
-    "url": "https://digital.wienbibliothek.at/wbrobv/content/titleinfo/443539",
-    "by": "Franz Haimel",
-    "date": "1915, Graz",
-    "origin": "Pubblicazione illustrata contemporanea sul campo; il catalogo della Wienbibliothek im Rathaus riporta l’edizione di Graz del 1915 e la licenza Public Domain Mark 1.0.",
     "link": "Apri la fonte"
   },
   "ricerca-0786f586bc7aa2": {
@@ -14141,6 +14482,153 @@ const researchDocuments = [
   }
 };
   const additions = {
+  "antonia-e-maria-dalino": {
+    "name": "Antonia Dalino · Maria Dalino",
+    "placeId": "rovigno",
+    "otherPlaceIds": [
+      "darda",
+      "wagna",
+      "vienna"
+    ],
+    "eraId": "grandeGuerra",
+    "years": "1915",
+    "place": "Rovigno",
+    "headline": "Sette notti in treno, cinquantaquattro giorni a Wagna",
+    "teaser": "Antonia ricorda quanto durò il viaggio. Maria ricorda le parole gridate dalla porta di un vagone. Quando Ita Cherin raccoglie le loro voci, le due sorelle possono ancora raccontare la stessa partenza da punti diversi.",
+    "sections": [
+      {
+        "title": "Una famiglia divisa alla partenza",
+        "text": "Antonia è nata a Rovigno il 7 maggio 1891, Maria il 29 dicembre 1893. Quando partono, la sera del 2 giugno 1915, hanno ventiquattro e ventun anni. Con loro salgono sul treno il padre Giovanni, la madre Francesca e il fratello Cristoforo. Un altro figlio è lontano, sul fronte russo.",
+        "refs": [
+          "ricerca-aa465776e22749",
+          "ricerca-04c01ed4d99b39"
+        ]
+      },
+      {
+        "title": "Due donne di nome Antonia",
+        "text": "A Darda, dove il convoglio incontra ostilità, è un’altra Antonia a farsi avanti. Si chiama Godena, la chiamano Garbina. Maria Dalino la vede col cappello del proprio fratello e la sente gridare da dove vengono. Maria stessa interviene in tedesco. Due soldati ungheresi riconoscono le sorelle perché sono stati a Rovigno. Alle minacce seguono offerte di cibo.",
+        "refs": [
+          "ricerca-4ceb541cd2670b"
+        ]
+      },
+      {
+        "title": "Il mestiere che permette di ripartire",
+        "text": "Le sorelle ricordano un secondo riconoscimento. Due donne che avevano venduto biancheria a Rovigno le ritrovano presso la famiglia che le ospita e parlano in ungherese a loro favore. Poi viene Wagna. A consentire la partenza per Vienna dopo 54 giorni è un legame di fabbrica. Regio Grioni si occupa di ritrovare le operaie della Manifattura tabacchi. Antonia ottiene un lavoro.",
+        "refs": [
+          "ricerca-87ad80627b7894"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Antonia Buratto è la stessa testimone",
+      "body": "A pagina 377 Ita Cherin registra Antonia Buratto nata Dalino. La data del 7 maggio 1891 coincide con quella della nota 2 a pagina 349. Le due sorelle aprono il racconto e ricompaiono ai numeri 5 e 6 dell’elenco.",
+      "refs": [
+        "ricerca-132aad741517bc"
+      ]
+    },
+    "storyPeriod": {
+      "startYear": 1915,
+      "endYear": 1915
+    }
+  },
+  "clemente-furlani": {
+    "name": "Clemente Furlani",
+    "placeId": "gorizia",
+    "otherPlaceIds": [
+      "trieste",
+      "wagna"
+    ],
+    "eraId": "grandeGuerra",
+    "years": "1915",
+    "place": "Gorizia",
+    "headline": "La città in cui la famiglia avrebbe voluto fermarsi",
+    "teaser": "Nel ricordo di Clemente Furlani ci sono due decisioni familiari. Lui sceglie Trieste dopo un lutto. Più avanti sono sua moglie e la cognata Augusta a trovare il modo di uscire dal campo di Wagna.",
+    "sections": [
+      {
+        "title": "Il 22 novembre",
+        "text": "La morte del fratello di sua moglie convince Clemente che occorre partire da Gorizia. Pensa a due nuclei familiari, il proprio e quello di suo fratello. La cronologia della città colloca la partenza il 22 novembre 1915. Nel passo delle memorie l’anno compare fra parentesi quadre.",
+        "refs": [
+          "ricerca-566c35f9ef2083",
+          "ricerca-9e78c61c312704"
+        ]
+      },
+      {
+        "title": "Dalla strada alla ferrovia",
+        "text": "Clemente passa dal racconto della propria decisione a quello delle persone che la sera si incamminano verso Valvolciana. Il treno le porta a Trieste. Quando viene impedito loro di scendere, la destinazione che avevano scelto diventa una tappa. Dopo Leibnitz arriva il trasferimento a Wagna.",
+        "refs": [
+          "ricerca-566c35f9ef2083"
+        ]
+      },
+      {
+        "title": "Il nome di Augusta",
+        "text": "Delle due donne che chiedono il permesso di trasferirsi a Strass il passo nomina soltanto Augusta. L’altra è indicata come moglie del narratore. Entrambe, preoccupate per ciò che vedono accadere ai bambini nelle baracche, propongono di pagarsi l’alloggio. Ottenuto il permesso, si sistemano in case private.",
+        "refs": [
+          "ricerca-566c35f9ef2083"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Un cognome da verificare",
+      "body": "Eugenio Butti è il nome che si legge nel ricordo. La cronologia del 22 novembre elenca un Eugenio Butcovig. Per stabilire se si tratti della stessa persona occorre documentare il legame di parentela.",
+      "refs": [
+        "ricerca-9e78c61c312704"
+      ]
+    },
+    "storyPeriod": {
+      "startYear": 1915,
+      "endYear": 1915
+    }
+  },
+  "maria-cherin": {
+    "name": "Maria Cherin",
+    "placeId": "rovigno",
+    "otherPlaceIds": [
+      "wagna"
+    ],
+    "eraId": "grandeGuerra",
+    "years": "1915–1918",
+    "place": "Rovigno",
+    "headline": "La cugina che perse il treno",
+    "teaser": "Per Maria Cherin ospitare una parente per una notte significava rispondere anche al capobaracca. Il suo ricordo segue la visita dal treno perso fino alla partenza all’alba.",
+    "sections": [
+      {
+        "title": "Due campi collegati da una visita",
+        "text": "Maria, nata a Rovigno il 28 marzo 1890, è fra i nove testimoni elencati da Ita Cherin nel 1971. Durante lo sfollamento si trova a Wagna. Una cugina alloggiata nel campo di Pottendorf-Landegg viene a trovarla. Nella storia di queste due donne la ferrovia serve anche a mantenere i legami di famiglia.",
+        "refs": [
+          "ricerca-0b4f3543d263ca",
+          "ricerca-132aad741517bc"
+        ]
+      },
+      {
+        "title": "Dopo l’ispezione",
+        "text": "La cugina perde il treno e deve restare. Per passare la notte nella baracca servirebbe un permesso. Maria racconta come la nascondono e poi vanno a dormire. Le sveglia un grido. Un ratto è caduto sulla testa dell’ospite. Le altre cercano di calmarla scherzando sulla familiarità con quegli animali. Temono che qualcuno venga a controllare.",
+        "refs": [
+          "ricerca-0b4f3543d263ca"
+        ]
+      },
+      {
+        "title": "Il mattino dopo",
+        "text": "All’alba la cugina riparte. Nel testo di Ita, al discorso di Maria in rovignese segue un confronto fra i due campi attribuito alla visitatrice. Tornando a Pottendorf, la donna apprezza soprattutto la libertà che vi trova. Il suo nome e il giorno della visita restano fuori dal racconto. Gli anni indicano il periodo dello sfollamento.",
+        "refs": [
+          "ricerca-0b4f3543d263ca"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Maria racconta, Ita scrive",
+      "body": "A pagina 364 la nota 24 identifica Maria. Nelle note successive Ita traduce in italiano le sue parole. La condivisione del cognome lascia aperta la questione di un’eventuale parentela.",
+      "refs": [
+        "ricerca-0b4f3543d263ca"
+      ]
+    },
+    "storyPeriod": {
+      "startYear": 1915,
+      "endYear": 1918
+    }
+  },
   "bernard-spacapan": {
     "name": "Bernard Špacapan",
     "placeId": "merna",
@@ -19118,6 +19606,70 @@ const researchDocuments = [
   }
 };
   const illustrations = {
+  "studio-wagna-una-notte-senza-permesso": {
+    "src": "assets/wagna-baracca.webp",
+    "width": 2400,
+    "height": 1567,
+    "url": "https://digital.wienbibliothek.at/wbrobv/content/pageview/443625",
+    "title": "Dentro una baracca",
+    "alt": "Lungo il corridoio fra i divisori di legno si vedono recipienti e persone al lavoro. La didascalia identifica l’operazione di disinfezione.",
+    "caption": "Lungo il corridoio fra i divisori di legno si vedono recipienti e persone al lavoro. La didascalia identifica l’operazione di disinfezione. Flüchtlingslager Wagna bei Leibnitz, Graz, 1915, 12. Wienbibliothek im Rathaus, B-61803, urn:nbn:at:AT-WBR-9839.",
+    "credit": "Wienbibliothek im Rathaus · B-61803",
+    "sourceId": "ricerca-9f140f9979c7e6",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public Domain Mark 1.0",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "studio-wagna-chi-compare-nelle-foto": {
+    "src": "assets/wagna-sartoria.webp",
+    "width": 2400,
+    "height": 1567,
+    "url": "https://digital.wienbibliothek.at/wbrobv/content/pageview/443633",
+    "title": "La sala del cucito",
+    "alt": "Le macchine da cucire sono disposte lungo i tavoli accanto alle finestre. In primo piano una stoffa chiara scende verso il pavimento.",
+    "caption": "Le macchine da cucire sono disposte lungo i tavoli accanto alle finestre. In primo piano una stoffa chiara scende verso il pavimento. Flüchtlingslager Wagna bei Leibnitz, Graz, 1915, 16. Wienbibliothek im Rathaus, B-61803, urn:nbn:at:AT-WBR-9839.",
+    "credit": "Wienbibliothek im Rathaus · B-61803",
+    "sourceId": "ricerca-d9e4f6dd3d8454",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public Domain Mark 1.0",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "studio-wagna-wagna-profughi-polacchi": {
+    "src": "assets/wagna-profughi-polacchi.webp",
+    "width": 2400,
+    "height": 1567,
+    "url": "https://digital.wienbibliothek.at/wbrobv/content/pageview/443667",
+    "title": "Le persone davanti alle baracche",
+    "alt": "Due ali di persone lasciano libero il centro della strada. Sotto la foto si legge «Polnische Flüchtlinge», profughi polacchi.",
+    "caption": "Due ali di persone lasciano libero il centro della strada. Sotto la foto si legge «Polnische Flüchtlinge», profughi polacchi. Flüchtlingslager Wagna bei Leibnitz, Graz, 1915, 33. Wienbibliothek im Rathaus, B-61803, urn:nbn:at:AT-WBR-9839.",
+    "credit": "Wienbibliothek im Rathaus · B-61803",
+    "sourceId": "ricerca-f623a1c822b12a",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public Domain Mark 1.0",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "studio-wagna-la-vendita-di-vienna": {
+    "src": "assets/wagna-manifesto.webp",
+    "width": 1055,
+    "height": 1500,
+    "url": "https://digital.wienbibliothek.at/wbrobv/content/titleinfo/486620",
+    "title": "Il manifesto del 1916",
+    "alt": "Un portale fra due edifici inquadra il nome del campo. Sotto il grande titolo rosso si leggono l’indirizzo della vendita e, in basso, i destinatari del ricavato.",
+    "caption": "Un portale fra due edifici inquadra il nome del campo. Sotto il grande titolo rosso si leggono l’indirizzo della vendita e, in basso, i destinatari del ricavato. MM, August Matthey, Budapest / Graz, 1916. Wienbibliothek im Rathaus, P-35376, PS-A0-0009, urn:nbn:at:AT-WBR-25800.",
+    "credit": "MM · August Matthey · Wienbibliothek im Rathaus, P-35376, PS-A0-0009",
+    "sourceId": "ricerca-364f5ee1f2db33",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public Domain Mark 1.0",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
   "studio-merna-cimitero-merna-ricordo-di-famiglia-e-confine": {
     "src": "assets/merna-2015-960.webp",
     "width": 960,
@@ -20697,6 +21249,14 @@ const researchDocuments = [
       [
         "vite/renata-budicin",
         "Renata Budicin"
+      ],
+      [
+        "vite/antonia-e-maria-dalino",
+        "Antonia Dalino · Maria Dalino"
+      ],
+      [
+        "vite/maria-cherin",
+        "Maria Cherin"
       ]
     ]
   },
@@ -21170,6 +21730,76 @@ const researchDocuments = [
         "Živa Gruden"
       ]
     ]
+  },
+  "wagna": {
+    "region": "Stiria",
+    "years": "1915–1918",
+    "intro": "Nel campo presso Leibnitz passarono profughi di Rovigno e di Gorizia. Le sorelle Dalino vi rimasero 54 giorni. Maria Cherin ricorda una notte trascorsa a nascondere un’ospite senza permesso.",
+    "text": "Un volume del 1915 mostra la sala del cucito e la disinfezione di una baracca. Una delle tavole ritrae un gruppo che la didascalia identifica come profughi polacchi.",
+    "name": "Wagna",
+    "refs": [
+      "ricerca-c108ac92bf2500",
+      "ricerca-87ad80627b7894",
+      "ricerca-0b4f3543d263ca",
+      "ricerca-566c35f9ef2083",
+      "ricerca-f623a1c822b12a"
+    ],
+    "links": [
+      [
+        "vite/antonia-e-maria-dalino",
+        "Antonia Dalino · Maria Dalino"
+      ],
+      [
+        "vite/clemente-furlani",
+        "Clemente Furlani"
+      ],
+      [
+        "vite/maria-cherin",
+        "Maria Cherin"
+      ]
+    ],
+    "mapHref": "studi/wagna/index.html#luoghi-di-wagna"
+  },
+  "darda": {
+    "region": "Barania",
+    "years": "1915",
+    "intro": "A Darda il treno che trasporta le sorelle Dalino si ferma dopo otto giorni di viaggio. Due soldati che hanno prestato servizio a Rovigno le riconoscono.",
+    "text": "Maria racconta la scena a Ita Cherin. Antonia Godena, detta la Garbina, parla dalla porta del vagone. Maria interviene con le poche parole di tedesco che conosce.",
+    "name": "Darda",
+    "refs": [
+      "ricerca-4ceb541cd2670b",
+      "ricerca-aa465776e22749"
+    ],
+    "links": [
+      [
+        "vite/antonia-e-maria-dalino",
+        "Antonia Dalino · Maria Dalino"
+      ]
+    ],
+    "mapHref": "studi/wagna/index.html#luoghi-di-wagna"
+  },
+  "vienna": {
+    "region": "Austria",
+    "years": "1882–1917",
+    "intro": "Vienna fu la città degli studi di Max Fabiani e, durante la Grande Guerra, una destinazione per le sorelle Dalino. Nel 1916 vi fu annunciata una vendita natalizia legata al campo di Wagna.",
+    "text": "Maks Fabiani nacque a Kobdilj il 29 aprile 1865 e morì a Gorizia il 12 agosto 1962. La biografia slovena registra la sua formazione alla Technische Hochschule di Vienna dal 1882 al 1887, il lavoro nello studio di Otto Wagner dal 1894 al 1896 e il dottorato in scienze tecniche del 1902. Nel 1917 fu chiamato a dirigere l’ufficio per la ricostruzione di Gorizia: il suo mestiere di architetto si svolse fra progettazione, insegnamento e pianificazione urbana.",
+    "name": "Vienna",
+    "refs": [
+      "ricerca-7700d0ab64b852",
+      "ricerca-87ad80627b7894",
+      "ricerca-364f5ee1f2db33"
+    ],
+    "links": [
+      [
+        "vite/max-fabiani",
+        "Max Fabiani"
+      ],
+      [
+        "vite/antonia-e-maria-dalino",
+        "Antonia Dalino · Maria Dalino"
+      ]
+    ],
+    "mapHref": "studi/wagna/index.html#luoghi-di-wagna"
   }
 })) {
     place.refs = place.refs.map(ref=>aliases.get(ref) || ref);
@@ -21502,6 +22132,57 @@ const researchDocuments = [
         "title": "Trieste e i due denominatori"
       },
       "censimento-1910-trieste"
+    ]
+  },
+  {
+    "before": "fiumeArchive",
+    "beforeWhen": null,
+    "sortDate": "1915-06-02",
+    "row": [
+      "2 giugno 1915",
+      "Le sorelle Dalino lasciano Rovigno",
+      "Antonia e Maria partono con i genitori e il fratello Cristoforo. Il viaggio le porta a Darda, poi a Wagna e infine a Vienna.",
+      "grandeGuerra",
+      "ricerca-04c01ed4d99b39",
+      {
+        "href": "studi/wagna/index.html#la-fermata-di-darda",
+        "title": "A Darda un cappello passa di mano"
+      },
+      "wagna-la-fermata-di-darda"
+    ]
+  },
+  {
+    "before": "fiumeArchive",
+    "beforeWhen": null,
+    "sortDate": "1915-11-22",
+    "row": [
+      "22 novembre 1915",
+      "La famiglia Furlani parte da Gorizia",
+      "Dopo la morte del cognato, Clemente decide di trasferire i familiari a Trieste. Il treno li porta oltre, fino a Leibnitz in Stiria.",
+      "grandeGuerra",
+      "ricerca-566c35f9ef2083",
+      {
+        "href": "studi/wagna/index.html#il-treno-dei-furlani",
+        "title": "A Trieste è vietato scendere"
+      },
+      "wagna-il-treno-dei-furlani"
+    ]
+  },
+  {
+    "before": "fiumeArchive",
+    "beforeWhen": null,
+    "sortDate": "1916-11-22",
+    "row": [
+      "22 novembre 1916",
+      "Una vendita natalizia per le famiglie dei riservisti",
+      "Il manifesto di Wagna annuncia per questa data una mostra con vendita a Vienna. Il ricavato netto è destinato ai figli dei riservisti viennesi.",
+      "grandeGuerra",
+      "ricerca-364f5ee1f2db33",
+      {
+        "href": "studi/wagna/index.html#la-vendita-di-vienna",
+        "title": "Una vendita di Natale a Vienna"
+      },
+      "wagna-la-vendita-di-vienna"
     ]
   },
   {

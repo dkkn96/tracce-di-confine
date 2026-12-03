@@ -22,9 +22,9 @@
     "sl": "Daleč od fronte: beg in vrnitve civilistov ob Soči"
   },
   "intro": {
-    "it": "Fra il 1915 e il dopoguerra, l’area dell’Isonzo / Soča conobbe evacuazioni su entrambe le sponde, spostamenti verso l’interno dell’Impero austro-ungarico e del Regno d’Italia, internamenti e rientri a tappe. Le fonti distinguono queste esperienze: una partenza ordinata dai militari non coincide con una fuga autonoma, e il ritorno poteva essere ritardato da permessi, case distrutte e campi minati. Quattro capitoli seguono le diverse direzioni; due testimonianze nuove mostrano percorsi individuali senza ridurli a un’unica storia.",
-    "en": "From 1915 into the post-war years, the Isonzo / Soča region saw evacuations on both sides of the front, movement into the interiors of Austria-Hungary and Italy, internment, and returns in stages. The sources distinguish these experiences: a military evacuation was not the same as a self-directed flight, and people could not return until permits were issued and damaged homes and mined fields made it possible. Four chapters follow these routes; two new testimonies show individual paths without treating them as one story.",
-    "sl": "Od leta 1915 do povojnih let so ob Soči / Isonzu potekale evakuacije na obeh straneh fronte, umiki v notranjost Avstro-Ogrske in Kraljevine Italije, internacije ter postopne vrnitve. Viri te izkušnje razlikujejo: vojaško odrejena evakuacija ni bila enaka samostojnemu begu, vrnitev pa so lahko odložili dovoljenja, porušeni domovi in zaminjena polja. Štiri poglavja sledijo različnim potem, dve novi pričevanji pa prikažeta posamezni usodi, ne da bi ju združili v eno samo zgodbo."
+    "it": "Quando nel 1915 il fronte raggiunse l’Isonzo, la direzione dello sfollamento dipese anche da quale esercito controllava il paese. Le storie di Rosalia Devetak Juren e Clelia Resen Cassanego seguono due percorsi. Anche per tornare serviva spesso un’autorizzazione. Nel 1918 le autorità divisero i comuni in tre gruppi secondo le condizioni poste al rientro.",
+    "en": "When the front reached the Soča / Isonzo in 1915, the direction of displacement depended in part on which army controlled a village. The stories of Rosalia Devetak Juren and Clelia Resen Cassanego trace two paths. Returning often required permission too. In 1918 the authorities divided municipalities into three groups according to the conditions for return.",
+    "sl": "Ko je fronta leta 1915 dosegla Sočo, je bila smer umika odvisna tudi od tega, katera vojska je nadzorovala vas. Zgodbi Rosalie Devetak Juren in Clelie Resen Cassanego sledita dvema potema. Tudi za vrnitev je bilo pogosto potrebno dovoljenje. Leta 1918 so oblasti občine glede na pogoje za vrnitev razdelile v tri skupine."
   },
   "chapters": [
     {
@@ -186,6 +186,16 @@
       ],
       "people": [
         "rosalia-devetak-juren"
+      ],
+      "extraRoutes": [
+        {
+          "href": "studi/wagna/index.html#due-partenze",
+          "title": {
+            "it": "Due famiglie a Wagna, con carta e fotografie",
+            "en": "Two families in Wagna, with map and photographs",
+            "sl": "Dve družini v Wagni, z zemljevidom in fotografijami"
+          }
+        }
       ]
     },
     {

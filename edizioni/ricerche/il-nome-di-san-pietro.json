@@ -993,6 +993,16 @@
             "licenseUrl": "https://commons.wikimedia.org/wiki/File:Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf"
           }
         }
+      ],
+      "extraRoutes": [
+        {
+          "href": "studi/scuola-bilingue-di-speter/index.html#agenda-di-petricig",
+          "title": {
+            "it": "Un secolo dopo, una scuola in due lingue",
+            "en": "A bilingual school a century later",
+            "sl": "Stoletje pozneje dvojezična šola"
+          }
+        }
       ]
     }
   ],

@@ -1779,6 +1779,26 @@ async function checkSchoolNamesAndMaps(browser, lang) {
     assert.equal(await page.locator('.journey-marker').count(), 3);
     assert.equal(await page.locator('.study-comparison tbody th a').count(), 2);
     await assertNoHorizontalOverflow(page, 'Turin itinerary', 375);
+    await page.setViewportSize({width:320, height:740});
+    await open(page, root + 'luoghi/vienna/index.html');
+    await page.locator('a[href$="wagna/index.html#luoghi-di-wagna"]').first().click();
+    const camp = root + 'studi/wagna/index.html';
+    await assertFragmentRoute(page, camp, '#luoghi-di-wagna', 'Map from Vienna');
+    const mapLabels = page.locator('#luoghi-di-wagna .reference-point b');
+    assert.equal(await mapLabels.count(), 6);
+    await page.evaluate(() => document.fonts.ready);
+    const clearLabels = await mapLabels.evaluateAll(labels => {
+      const boxes = labels.map(label => label.getBoundingClientRect());
+      return boxes.every((box, i) => boxes.slice(i + 1).every(other =>
+        box.right <= other.left || other.right <= box.left ||
+        box.bottom <= other.top || other.bottom <= box.top));
+    });
+    assert.ok(clearLabels, 'Place labels must stay separate on the Wagna map');
+    await assertNoHorizontalOverflow(page, 'Wagna map', 320);
+    await page.locator('#luoghi-di-wagna a[href="#riferimento-trieste"] b').click();
+    await page.locator('#riferimento-trieste a[href="#il-treno-dei-furlani"]').click();
+    await assertFragmentRoute(page, camp, '#il-treno-dei-furlani', 'From the map to the Furlani account');
+    await page.setViewportSize({width:375, height:812});
     await open(page, root + 'luoghi/el-khatatba/index.html');
     await page.locator('a[href$="studi/el-shatt/index.html#campi-egitto"]').first().click();
     await assertFragmentRoute(page, root + 'studi/el-shatt/index.html', '#campi-egitto', 'Nile Delta map');

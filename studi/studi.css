@@ -321,6 +321,28 @@
   text-underline-offset: .16em;
 }
 .reference-map .journey-scale { border-color: #203c3b; }
+.reference-point[data-side="above"] b { top: auto; bottom: calc(50% + 12px); }
+.reference-point:is([data-side="above"], [data-side$="right"]) {
+  min-width: 12px;
+  min-height: 12px;
+}
+.reference-point[data-side$="right"] b {
+  left: calc(50% + 12px);
+  top: 50%;
+  transform: translateY(-50%);
+}
+.reference-point[data-side="upper-right"] b { transform: translateY(-80%); }
+.reference-point[data-side="lower-right"] b { transform: translateY(-15%); }
+.reference-point b::after {
+  content: "";
+  position: absolute;
+  inset: -.36rem 0;
+}
+.reference-point:is(:focus-visible, :hover) b { outline: 2px solid currentColor; }
+#luoghi-di-wagna .journey-scale {
+  top: 8%;
+  bottom: auto;
+}
 .reference-map .journey-scale span { color: #153432; font-size: .76rem; }
 .reference-notes { margin: 0; list-style: none; padding: 0; }
 .reference-notes li { padding: 0 0 1rem; scroll-margin-top: 5rem; }

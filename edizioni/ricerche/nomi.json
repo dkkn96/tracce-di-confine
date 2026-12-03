@@ -1500,7 +1500,9 @@
           "sl": "V pripovedi Renate Budicin izvemo za njeno mater Giovanno Sestan, delavko v tobačni tovarni. Po odhodu januarja 1949 se zgodba nadaljuje v Toskani. Datume lahko spremljamo v družinskih dokumentih in na občinskem seznamu v Laterini. O življenju v barakah pripoveduje Renata sama."
         },
         "people": [
-          "renata-budicin"
+          "renata-budicin",
+          "antonia-e-maria-dalino",
+          "maria-cherin"
         ]
       }
     },
@@ -3650,6 +3652,266 @@
           "en": "The marker locates the village. Council minutes and school records tell two episodes in the history of languages in the valleys.",
           "sl": "Točka označuje naselje. Občinski zapisnik in šolsko gradivo osvetljujeta dve obdobji jezikovne zgodovine dolin."
         }
+      }
+    },
+    {
+      "id": "wagna",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Wagna"
+        },
+        {
+          "lang": "en",
+          "name": "Wagna"
+        },
+        {
+          "lang": "sl",
+          "name": "Wagna"
+        }
+      ],
+      "note": {
+        "it": "Il volume del 1915 localizza il campo con la formula tedesca «Wagna bei Leibnitz», Wagna presso Leibnitz. Le memorie possono citare entrambe le località nello stesso viaggio.",
+        "en": "The 1915 volume locates the camp as “Wagna bei Leibnitz”, Wagna near Leibnitz. Memoirs may name both places on the same journey.",
+        "sl": "Knjiga iz leta 1915 umešča taborišče z nemško oznako »Wagna bei Leibnitz«, Wagna pri Lipnici. V spominih se lahko na isti poti pojavita oba kraja."
+      },
+      "sources": [
+        {
+          "title": "Flüchtlingslager Wagna bei Leibnitz: mit einer Abhandlung über die Alt-Römerstadt Flavia Solva",
+          "url": "https://digital.wienbibliothek.at/wbrobv/content/titleinfo/443539",
+          "by": "Franz Haimel",
+          "date": "1915, Graz",
+          "detail": {
+            "it": "Pubblicazione illustrata contemporanea sul campo; il catalogo della Wienbibliothek im Rathaus riporta l’edizione di Graz del 1915 e la licenza Public Domain Mark 1.0.",
+            "en": "A contemporary illustrated account of the camp; the Wienbibliothek im Rathaus catalogue records the 1915 Graz edition and its Public Domain Mark 1.0 status.",
+            "sl": "Sodobna ilustrirana publikacija o taborišču; katalog Wienbibliothek im Rathaus navaja graško izdajo iz leta 1915 in oznako Public Domain Mark 1.0."
+          }
+        },
+        {
+          "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 356",
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=9",
+          "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+          "date": "1971",
+          "detail": {
+            "it": "Pagina 356 e nota 17. Durata del soggiorno, impiego di Antonia e intervento di Regio Grioni per le operaie del tabacco.",
+            "en": "Page 356 and note 17 give the length of stay, Antonia’s job and Regio Grioni’s work on behalf of the tobacco workers.",
+            "sl": "Stran 356 in opomba 17 navajata trajanje bivanja, Antoniino zaposlitev in pomoč, ki jo je delavkam tobačne tovarne nudil Regio Grioni."
+          }
+        },
+        {
+          "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 364",
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=17",
+          "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+          "date": "1971",
+          "detail": {
+            "it": "Pagine 364–365. La nota 24 identifica Maria Cherin. Il racconto della visita passa dalla sua voce in dialetto alla narrazione di Ita Cherin.",
+            "en": "Pages 364–365. Note 24 identifies Maria Cherin. The account of the visit moves between her voice in dialect and Ita Cherin’s narration.",
+            "sl": "Strani 364–365. Opomba 24 navede Mario Cherin. Pri opisu obiska se prepletata njeno narečno pričevanje in pripoved Ite Cherin."
+          }
+        },
+        {
+          "title": "Nonno Clemente racconta… · Cronache goriziane 1914–1918, pp. 317–318",
+          "url": "https://goriziagrandeguerra.cultura.gov.it/il-diario-di-clemente-furlani-la-famiglia-furlani-abbandona-gorizia/",
+          "by": "Clemente Furlani · Camillo Medeot (ed.)",
+          "date": "1976",
+          "detail": {
+            "it": "Gorizia, Arti Grafiche Campestrini. Il portale Gorizia e la Grande Guerra riproduce il passo sulla partenza. L’anno 1915 compare tra parentesi quadre. Il racconto passa dalla prima persona al plurale quando descrive chi viaggiò.",
+            "en": "Gorizia, Arti Grafiche Campestrini. The Gorizia e la Grande Guerra portal reproduces the passage about the departure. It supplies 1915 in square brackets. Furlani moves from “I” to “they” when describing the travellers.",
+            "sl": "Gorizia, Arti Grafiche Campestrini. Portal Gorizia e la Grande Guerra objavlja odlomek o odhodu. Letnica 1915 je v oglatih oklepajih. Ko Furlani opiše potnike, preide iz prve v tretjo osebo."
+          }
+        },
+        {
+          "title": "Flüchtlingslager Wagna bei Leibnitz · 33. Polnische Flüchtlinge",
+          "url": "https://digital.wienbibliothek.at/wbrobv/content/pageview/443667",
+          "by": "Wienbibliothek im Rathaus · B-61803",
+          "date": "1915",
+          "detail": {
+            "it": "Tavola 33. La dicitura «Profughi polacchi» identifica il gruppo secondo la classificazione del volume. I singoli nomi mancano.",
+            "en": "Plate 33. The caption “Polish refugees” identifies the group as classified in the volume. Individual names are absent.",
+            "sl": "Slika 33. Napis »Poljski begunci« označuje skupino po razvrstitvi v knjigi. Posamezna imena manjkajo."
+          }
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Stiria",
+          "en": "Styria",
+          "sl": "Štajerska"
+        },
+        "years": "1915–1918",
+        "people": [
+          "antonia-e-maria-dalino",
+          "clemente-furlani",
+          "maria-cherin"
+        ],
+        "intro": {
+          "it": "Nel campo presso Leibnitz passarono profughi di Rovigno e di Gorizia. Le sorelle Dalino vi rimasero 54 giorni. Maria Cherin ricorda una notte trascorsa a nascondere un’ospite senza permesso.",
+          "en": "Refugees from Rovinj and Gorizia passed through the camp near Leibnitz. The Dalino sisters stayed for 54 days. Maria Cherin remembers sheltering a visitor without a permit overnight.",
+          "sl": "Skozi taborišče blizu Lipnice so šli begunci iz Rovinja in Gorice. Sestri Dalino sta ostali 54 dni. Maria Cherin se spominja noči, ko so skrivali gostjo brez dovoljenja."
+        },
+        "text": {
+          "it": "Un volume del 1915 mostra la sala del cucito e la disinfezione di una baracca. Una delle tavole ritrae un gruppo che la didascalia identifica come profughi polacchi.",
+          "en": "A 1915 volume shows a sewing room and a barrack being disinfected. One plate portrays a group identified by the caption as Polish refugees.",
+          "sl": "Knjiga iz leta 1915 prikazuje šivalnico in razkuževanje barake. Na eni od slik je skupina, ki jo napis označuje za poljske begunce."
+        },
+        "mapHref": "studi/wagna/index.html#luoghi-di-wagna"
+      }
+    },
+    {
+      "id": "darda",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Darda"
+        },
+        {
+          "lang": "en",
+          "name": "Darda"
+        },
+        {
+          "lang": "sl",
+          "name": "Darda"
+        }
+      ],
+      "note": {
+        "it": "Ita Cherin usa il nome Darda per la stazione dove si fermò il convoglio proveniente da Rovigno. La carta indica il centro abitato odierno in Croazia.",
+        "en": "Ita Cherin uses Darda for the station where the train from Rovinj stopped. The map marks the present-day settlement in Croatia.",
+        "sl": "Ita Cherin z imenom Darda označuje postajo, kjer se je ustavil vlak iz Rovinja. Zemljevid označuje današnje naselje na Hrvaškem."
+      },
+      "sources": [
+        {
+          "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 352",
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=5",
+          "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+          "date": "1971",
+          "detail": {
+            "it": "Pagine 352–353. La durata del viaggio viene dalla voce di Antonia. A raccontare il gesto di Antonia Godena è Maria. In calce si leggono le versioni italiane dei passi in rovignese.",
+            "en": "Pages 352–353. Antonia gives the length of the journey. Maria tells the story of Antonia Godena’s intervention. Italian renderings of the passages in the local dialect appear in the footnotes.",
+            "sl": "Strani 352–353. O trajanju poti govori Antonia, o nastopu Antonie Godena pa Maria. V opombah so italijanski prevodi odlomkov v rovinjskem narečju."
+          }
+        },
+        {
+          "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 349",
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=2",
+          "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+          "date": "1971",
+          "detail": {
+            "it": "Pagine 349–350. Cherin presenta le sorelle, ne indica le date di nascita nella nota 2 e descrive la partenza della famiglia.",
+            "en": "Pages 349–350. Cherin introduces the sisters, gives their dates of birth in note 2 and describes the family’s departure.",
+            "sl": "Strani 349–350. Cherin predstavi sestri, v opombi 2 navede datuma rojstva in opiše odhod družine."
+          }
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Barania",
+          "en": "Baranja",
+          "sl": "Baranja"
+        },
+        "years": "1915",
+        "people": [
+          "antonia-e-maria-dalino"
+        ],
+        "intro": {
+          "it": "A Darda il treno che trasporta le sorelle Dalino si ferma dopo otto giorni di viaggio. Due soldati che hanno prestato servizio a Rovigno le riconoscono.",
+          "en": "At Darda the train carrying the Dalino sisters stops after eight days of travel. Two soldiers who served in Rovinj recognise them.",
+          "sl": "V Dardi se po osmih dneh vožnje ustavi vlak s sestrama Dalino. Prepoznata ju vojaka, ki sta služila v Rovinju."
+        },
+        "text": {
+          "it": "Maria racconta la scena a Ita Cherin. Antonia Godena, detta la Garbina, parla dalla porta del vagone. Maria interviene con le poche parole di tedesco che conosce.",
+          "en": "Maria describes the scene to Ita Cherin. Antonia Godena, nicknamed Garbina, speaks from the wagon door. Maria joins in with the few German words she knows.",
+          "sl": "Maria dogodek opiše Iti Cherin. Antonia Godena z vzdevkom Garbina govori med vrati vagona. Maria ji pomaga z nekaj nemškimi besedami, ki jih pozna."
+        },
+        "mapHref": "studi/wagna/index.html#luoghi-di-wagna"
+      }
+    },
+    {
+      "id": "vienna",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Vienna"
+        },
+        {
+          "lang": "sl",
+          "name": "Dunaj"
+        },
+        {
+          "lang": "de",
+          "name": "Wien"
+        },
+        {
+          "lang": "en",
+          "name": "Vienna"
+        }
+      ],
+      "note": {
+        "it": "Sul manifesto del 1916 l’indirizzo comincia con «Wien I.», il primo distretto di Vienna. Nella biografia slovena di Fabiani la città si chiama Dunaj.",
+        "en": "The 1916 poster gives the address as “Wien I.”, Vienna’s first district. The Slovene biography of Fabiani calls the city Dunaj.",
+        "sl": "Na plakatu iz leta 1916 se naslov začne z »Wien I.«, prvim dunajskim okrožjem. Slovenski življenjepis Fabianija uporablja ime Dunaj."
+      },
+      "sources": [
+        {
+          "id": "fabiani-slovenska-biografija",
+          "title": "Fabiani, Maks (1865–1962)",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi1008460/",
+          "by": "Verena Koršič · Slovenska biografija · Primorski slovenski biografski leksikon",
+          "date": {
+            "it": "Voce originaria del 1977; edizione digitale 2013, consultata il 3 dicembre 2026",
+            "en": "Original entry from 1977; digital edition 2013, consulted 3 December 2026",
+            "sl": "Izvirno geslo iz leta 1977; digitalna izdaja 2013, pregledana 3. decembra 2026"
+          },
+          "detail": {
+            "it": "Fonte per nascita e morte, studi a Vienna, collaborazione con Otto Wagner, dottorato e incarico nell’ufficio di ricostruzione di Gorizia.",
+            "en": "Source for birth and death, studies in Vienna, work with Otto Wagner, doctorate and Gorizia reconstruction post.",
+            "sl": "Vir za rojstvo in smrt, študij na Dunaju, delo pri Ottu Wagnerju, doktorat in službo v goriškem obnovitvenem uradu."
+          }
+        },
+        {
+          "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 356",
+          "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=9",
+          "by": "Ita Cherin · Centro di ricerche storiche di Rovigno",
+          "date": "1971",
+          "detail": {
+            "it": "Pagina 356 e nota 17. Durata del soggiorno, impiego di Antonia e intervento di Regio Grioni per le operaie del tabacco.",
+            "en": "Page 356 and note 17 give the length of stay, Antonia’s job and Regio Grioni’s work on behalf of the tobacco workers.",
+            "sl": "Stran 356 in opomba 17 navajata trajanje bivanja, Antoniino zaposlitev in pomoč, ki jo je delavkam tobačne tovarne nudil Regio Grioni."
+          }
+        },
+        {
+          "title": "K.k. Flüchtlingslager Wagna · Weihnachts Ausstellung und Verkauf",
+          "url": "https://digital.wienbibliothek.at/wbrobv/content/titleinfo/486620",
+          "by": "MM · August Matthey · Wienbibliothek im Rathaus, P-35376, PS-A0-0009",
+          "date": "1916",
+          "detail": {
+            "it": "Manifesto a colori, 100 × 70 cm. Il catalogo registra il monogramma MM, Budapest e Graz, e la segnatura P-35376. L’avviso dà la data di apertura e la destinazione prevista del ricavato netto.",
+            "en": "Colour poster, 100 × 70 cm. The catalogue records the monogram MM, Budapest and Graz, and shelf mark P-35376. The notice gives the opening date and intended recipients of the net proceeds.",
+            "sl": "Barvni plakat, 100 × 70 cm. Katalog navaja monogram MM, Budimpešto in Gradec ter signaturo P-35376. Najava določa datum odprtja in predvidene prejemnike čistega izkupička."
+          }
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Austria",
+          "en": "Austria",
+          "sl": "Avstrija"
+        },
+        "years": "1882–1917",
+        "people": [
+          "max-fabiani",
+          "antonia-e-maria-dalino"
+        ],
+        "intro": {
+          "it": "Vienna fu la città degli studi di Max Fabiani e, durante la Grande Guerra, una destinazione per le sorelle Dalino. Nel 1916 vi fu annunciata una vendita natalizia legata al campo di Wagna.",
+          "en": "Vienna was where Max Fabiani studied and where the Dalino sisters settled during the First World War. A Christmas sale connected with the Wagna camp was advertised here in 1916.",
+          "sl": "Na Dunaju je študiral Maks Fabiani. Med prvo svetovno vojno sta se v mesto preselili sestri Dalino. Leta 1916 so tu napovedali božično prodajo, povezano s taboriščem Wagna."
+        },
+        "text": {
+          "it": "Maks Fabiani nacque a Kobdilj il 29 aprile 1865 e morì a Gorizia il 12 agosto 1962. La biografia slovena registra la sua formazione alla Technische Hochschule di Vienna dal 1882 al 1887, il lavoro nello studio di Otto Wagner dal 1894 al 1896 e il dottorato in scienze tecniche del 1902. Nel 1917 fu chiamato a dirigere l’ufficio per la ricostruzione di Gorizia: il suo mestiere di architetto si svolse fra progettazione, insegnamento e pianificazione urbana.",
+          "en": "Maks Fabiani was born in Kobdilj on 29 April 1865 and died in Gorizia on 12 August 1962. The Slovene biography records his study at Vienna’s Technische Hochschule from 1882 to 1887, work in Otto Wagner’s office from 1894 to 1896, and a doctorate in technical sciences in 1902. In 1917 he was appointed to lead Gorizia’s reconstruction office: his career joined building design, teaching and urban planning.",
+          "sl": "Maks Fabiani se je rodil 29. aprila 1865 v Kobdilju in umrl 12. avgusta 1962 v Gorici. Slovenski biografski zapis navaja študij na dunajski Technische Hochschule med letoma 1882 in 1887, delo v pisarni Otta Wagnerja med letoma 1894 in 1896 ter doktorat iz tehničnih ved leta 1902. Leta 1917 je prevzel vodstvo urada za obnovo Gorice: njegovo delo je povezovalo načrtovanje stavb, poučevanje in urbanizem."
+        },
+        "mapHref": "studi/wagna/index.html#luoghi-di-wagna"
       }
     }
   ],
