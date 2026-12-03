@@ -1330,6 +1330,36 @@
     "sl": "Primerjajte zemljevide iz let 1946, 1953 in 1954"
   },
   {
+    "it": "Particolari del documento",
+    "en": "Document details",
+    "sl": "Podrobnosti dokumenta"
+  },
+  {
+    "it": "Documento intero",
+    "en": "Show full document",
+    "sl": "Celoten dokument"
+  },
+  {
+    "it": "Puoi anche scegliere un punto sull’immagine.",
+    "en": "You can also select a spot on the image.",
+    "sl": "Na sliki lahko izberete tudi točko za povečavo."
+  },
+  {
+    "it": "Riduci ingrandimento",
+    "en": "Zoom out",
+    "sl": "Pomanjšaj"
+  },
+  {
+    "it": "Aumenta ingrandimento",
+    "en": "Zoom in",
+    "sl": "Povečaj"
+  },
+  {
+    "it": "Copia link al dettaglio",
+    "en": "Copy link to this detail",
+    "sl": "Kopiraj povezavo do izreza"
+  },
+  {
     "it": "Copia archiviata del fascicolo n. 416 (PDF, p. 7)",
     "en": "Archived copy of issue 416 (PDF, p. 7)",
     "sl": "Arhivski izvod št. 416 (PDF, str. 7)"

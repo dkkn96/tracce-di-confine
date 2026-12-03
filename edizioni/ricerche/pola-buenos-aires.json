@@ -152,7 +152,35 @@
           "license": "CC BY 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
         },
-        "id": "anita-poesie-1985"
+        "id": "anita-poesie-1985",
+        "details": [
+          {
+            "rect": [
+              9,
+              738,
+              379,
+              450
+            ],
+            "label": {
+              "it": "La proposta di raccogliere le poesie",
+              "en": "The proposal to collect the poems",
+              "sl": "Predlog za zbirko pesmi"
+            }
+          },
+          {
+            "rect": [
+              6,
+              1179,
+              385,
+              245
+            ],
+            "label": {
+              "it": "I due titoli proposti e la firma",
+              "en": "The two suggested titles and the signature",
+              "sl": "Predlagana naslova in podpis"
+            }
+          }
+        ]
       }
     },
     {
@@ -303,6 +331,21 @@
         },
         "forPeople": [
           "anita-franceschini-grossi"
+        ],
+        "details": [
+          {
+            "rect": [
+              7,
+              640,
+              399,
+              443
+            ],
+            "label": {
+              "it": "I due vicini di via Orseolo nella didascalia",
+              "en": "The two neighbours from Via Orseolo in the caption",
+              "sl": "Soseda iz ulice Orseolo v podpisu pod fotografijo"
+            }
+          }
         ]
       },
       "additionalFacsimiles": [
@@ -371,7 +414,35 @@
             "license": "CC BY 4.0",
             "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
           },
-          "id": "in-ricordo-di-nereo"
+          "id": "in-ricordo-di-nereo",
+          "details": [
+            {
+              "rect": [
+                9,
+                77,
+                327,
+                215
+              ],
+              "label": {
+                "it": "Novembre 1994 a Buenos Aires",
+                "en": "November 1994 in Buenos Aires",
+                "sl": "November 1994 v Buenos Airesu"
+              }
+            },
+            {
+              "rect": [
+                5,
+                780,
+                333,
+                222
+              ],
+              "label": {
+                "it": "Perché Nereo voleva ricordare Pola com’era",
+                "en": "Why Nereo wanted to remember Pula / Pola as it was",
+                "sl": "Zakaj se je Nereo želel spominjati Pulja, kakršen je bil nekoč"
+              }
+            }
+          ]
         }
       ],
       "extraRoutes": [

@@ -137,7 +137,22 @@
           },
           "license": "Public Domain Mark 1.0",
           "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
-        }
+        },
+        "details": [
+          {
+            "rect": [
+              15,
+              1578,
+              1512,
+              279
+            ],
+            "label": {
+              "it": "Le istruzioni sulla lingua d’uso",
+              "en": "Instructions on the language of everyday use",
+              "sl": "Navodila o občevalnem jeziku"
+            }
+          }
+        ]
       }
     },
     {
@@ -296,7 +311,35 @@
           },
           "license": "Public Domain Mark 1.0",
           "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
-        }
+        },
+        "details": [
+          {
+            "rect": [
+              972,
+              449,
+              713,
+              385
+            ],
+            "label": {
+              "it": "Lingue e cittadinanza nelle intestazioni",
+              "en": "Language and citizenship in the column headings",
+              "sl": "Jezik in državljanstvo v naslovih stolpcev"
+            }
+          },
+          {
+            "rect": [
+              144,
+              1432,
+              1061,
+              94
+            ],
+            "label": {
+              "it": "La nota sulle persone a bordo delle navi",
+              "en": "The note on people aboard ships",
+              "sl": "Opomba o ljudeh na ladjah"
+            }
+          }
+        ]
       },
       "timeline": {
         "before": "isonzoFront",
@@ -502,7 +545,35 @@
           },
           "license": "Public Domain Mark 1.0",
           "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
-        }
+        },
+        "details": [
+          {
+            "rect": [
+              54,
+              390,
+              809,
+              352
+            ],
+            "label": {
+              "it": "Il totale della città statutaria",
+              "en": "The total for the statutory city",
+              "sl": "Skupno število za statutarno mesto"
+            }
+          },
+          {
+            "rect": [
+              58,
+              1878,
+              1665,
+              190
+            ],
+            "label": {
+              "it": "Le località elencate sotto la tabella",
+              "en": "Localities listed below the table",
+              "sl": "Kraji, navedeni pod preglednico"
+            }
+          }
+        ]
       }
     },
     {
@@ -577,7 +648,35 @@
           },
           "license": "Public Domain Mark 1.0",
           "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
-        }
+        },
+        "details": [
+          {
+            "rect": [
+              66,
+              982,
+              845,
+              113
+            ],
+            "label": {
+              "it": "La riga 24 della tabella",
+              "en": "Row 24 of the table",
+              "sl": "Vrstica 24 v preglednici"
+            }
+          },
+          {
+            "rect": [
+              61,
+              1414,
+              825,
+              118
+            ],
+            "label": {
+              "it": "Le singole località alla voce 24",
+              "en": "Individual settlements under entry 24",
+              "sl": "Posamezni kraji pod številko 24"
+            }
+          }
+        ]
       },
       "sources": [
         {

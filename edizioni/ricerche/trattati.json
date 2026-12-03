@@ -105,7 +105,48 @@
           },
           "license": "Gazzetta Ufficiale · condizioni di riproduzione",
           "licenseUrl": "https://www.gazzettaufficiale.it/"
-        }
+        },
+        "details": [
+          {
+            "rect": [
+              133,
+              839,
+              675,
+              615
+            ],
+            "label": {
+              "it": "Articolo 1 · Dove passa la frontiera",
+              "en": "Article 1 · The course of the border",
+              "sl": "1. člen · Potek meje"
+            }
+          },
+          {
+            "rect": [
+              798,
+              986,
+              696,
+              461
+            ],
+            "label": {
+              "it": "Articolo 2 · Zara",
+              "en": "Article 2 · Zadar / Zara",
+              "sl": "2. člen · Zadar"
+            }
+          },
+          {
+            "rect": [
+              801,
+              1445,
+              700,
+              480
+            ],
+            "label": {
+              "it": "Le isole e lo Stato di Fiume negli articoli 3 e 4",
+              "en": "The islands and the State of Fiume in Articles 3 and 4",
+              "sl": "Otoki in Reka v 3. in 4. členu"
+            }
+          }
+        ]
       }
     },
     {
@@ -403,7 +444,61 @@
           },
           "licenseUrl": "https://gallica.bnf.fr/accueil/fr/html/conditions-dutilisation-de-gallica"
         },
-        "thumbWidth": 800
+        "thumbWidth": 800,
+        "details": [
+          {
+            "rect": [
+              295,
+              960,
+              570,
+              540
+            ],
+            "label": {
+              "it": "Il titolo in quattro lingue e la scala",
+              "en": "The title in four languages and the scale",
+              "sl": "Naslov v štirih jezikih in merilo"
+            }
+          },
+          {
+            "rect": [
+              440,
+              370,
+              430,
+              330
+            ],
+            "label": {
+              "it": "La foce del Timavo e Duino",
+              "en": "The mouth of the Timavo / Timava and Duino / Devin",
+              "sl": "Izliv Timave in Devin"
+            }
+          },
+          {
+            "rect": [
+              910,
+              915,
+              620,
+              390
+            ],
+            "label": {
+              "it": "Da Trieste a Basovizza",
+              "en": "From Trieste / Trst to Basovizza / Bazovica",
+              "sl": "Od Trsta do Bazovice"
+            }
+          },
+          {
+            "rect": [
+              405,
+              2210,
+              395,
+              360
+            ],
+            "label": {
+              "it": "Cittanova e il porto del Quieto",
+              "en": "Novigrad / Cittanova and the harbour at the mouth of the Mirna / Quieto",
+              "sl": "Novigrad in pristanišče ob izlivu Mirne"
+            }
+          }
+        ]
       }
     },
     {
@@ -494,7 +589,48 @@
           },
           "license": "Gazzetta Ufficiale · condizioni di riproduzione",
           "licenseUrl": "https://www.gazzettaufficiale.it/"
-        }
+        },
+        "details": [
+          {
+            "rect": [
+              35,
+              1170,
+              567,
+              423
+            ],
+            "label": {
+              "it": "Articolo 19 · Domicilio e cittadinanza",
+              "en": "Article 19 · Domicile and citizenship",
+              "sl": "19. člen · Stalno prebivališče in državljanstvo"
+            }
+          },
+          {
+            "rect": [
+              590,
+              100,
+              560,
+              410
+            ],
+            "label": {
+              "it": "Il seguito dell’articolo 19 · Opzione e trasferimento",
+              "en": "Article 19 continued · Option and transfer of residence",
+              "sl": "Nadaljevanje 19. člena · Opcija in preselitev"
+            }
+          },
+          {
+            "rect": [
+              593,
+              1321,
+              563,
+              263
+            ],
+            "label": {
+              "it": "Articolo 21 · Il Territorio Libero di Trieste",
+              "en": "Article 21 · The Free Territory of Trieste",
+              "sl": "21. člen · Svobodno tržaško ozemlje"
+            }
+          }
+        ]
       }
     },
     {

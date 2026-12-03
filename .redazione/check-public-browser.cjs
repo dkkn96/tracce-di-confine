@@ -1301,11 +1301,11 @@ async function checkNewspapersChapter(browser, lang) {
       const zoom = grazerDocument.locator('button.facsimile-zoom');
       await zoom.waitFor({ state: 'visible', timeout: 10000 });
       const sheet = grazerDocument.locator('.facsimile-sheet');
-      assert.equal(await zoom.getAttribute('aria-pressed'), 'false', `${lang} Grazer Tagblatt zoom must start off at ${width}px`);
+      assert.equal(await zoom.getAttribute('aria-expanded'), 'false', `${lang} Grazer Tagblatt zoom must start off at ${width}px`);
       assert.equal(await sheet.evaluate(element => element.classList.contains('zoomed')), false, `${lang} Grazer Tagblatt sheet must start unzoomed at ${width}px`);
       const initialImageWidth = await grazerImage.evaluate(image => image.getBoundingClientRect().width);
       await zoom.click();
-      assert.equal(await zoom.getAttribute('aria-pressed'), 'true', `${lang} Grazer Tagblatt zoom button did not activate`);
+      assert.equal(await zoom.getAttribute('aria-expanded'), 'true', `${lang} Grazer Tagblatt zoom button did not activate`);
       assert.equal(await sheet.evaluate(element => element.classList.contains('zoomed')), true, `${lang} Grazer Tagblatt sheet did not enter zoom mode`);
       const zoomedGeometry = await sheet.evaluate(element => {
         const image = element.querySelector('img');
@@ -1325,7 +1325,7 @@ async function checkNewspapersChapter(browser, lang) {
       assert.ok(await sheet.evaluate(element => element.scrollLeft > 0), `${lang} Grazer Tagblatt zoom area cannot pan horizontally`);
       await assertNoHorizontalOverflow(page, `${lang} newspaper chapter`, width);
       await zoom.click();
-      assert.equal(await zoom.getAttribute('aria-pressed'), 'false', `${lang} Grazer Tagblatt zoom button did not turn off at ${width}px`);
+      assert.equal(await zoom.getAttribute('aria-expanded'), 'false', `${lang} Grazer Tagblatt zoom button did not turn off at ${width}px`);
       assert.equal(await sheet.evaluate(element => element.classList.contains('zoomed')), false, `${lang} Grazer Tagblatt sheet retained its zoom class at ${width}px`);
       const collapsedGeometry = await sheet.evaluate(element => ({
         clientWidth: element.clientWidth,
@@ -1664,6 +1664,66 @@ async function checkSchoolNamesAndMaps(browser, lang) {
   }
 }
 
+async function checkSharedDetail(browser, lang) {
+  const route = ROUTES[lang].home.replace('index.html', 'studi/trattati/index.html');
+  const context = await browser.newContext({viewport:{width:375,height:812}, locale:lang});
+  const network = makeNetworkPolicy(context);
+  const page = await context.newPage();
+  instrument(page);
+  await page.addInitScript(() => Object.defineProperty(navigator, 'clipboard', {value:undefined}));
+  const figure = page.locator('#documento-carta-1d-1946');
+  const sheet = figure.locator('.facsimile-sheet');
+  const rectangle = () => sheet.evaluate(panel => {
+    const image = panel.querySelector('img');
+    return {
+      x:(panel.scrollLeft + panel.clientWidth / 2) / image.offsetWidth,
+      y:(panel.scrollTop + panel.clientHeight / 2) / image.offsetHeight,
+      width:panel.clientWidth / image.offsetWidth
+    };
+  });
+  try {
+    await open(page, route + '#carta-1d-1946');
+    const views = page.locator('#carta-1d-1946 .sheet-details a');
+    assert.equal(await views.count(), 4);
+    await views.last().click();
+    await figure.locator('[data-larger]').waitFor({state:'visible'});
+    const harbour = await rectangle();
+    assert.ok(Math.abs(harbour.x - .335) < .015 && Math.abs(harbour.y - .789) < .015);
+    await figure.locator('[data-larger]').click();
+    const enlarged = await rectangle();
+    assert.ok(enlarged.width < harbour.width && Math.abs(enlarged.x - harbour.x) < .01);
+    await sheet.focus();
+    await page.keyboard.press('Escape');
+    assert.ok(await figure.locator('.facsimile-zoom').evaluate(button => button === document.activeElement));
+    assert.equal(new URL(page.url()).searchParams.has('area-carta-1d-1946'), false);
+    const image = sheet.locator('img');
+    const point = await image.evaluate(node => ({x:node.clientWidth * .55, y:node.clientHeight * .46}));
+    await image.click({position:point});
+    const tapped = await rectangle();
+    assert.ok(Math.abs(tapped.x - .55) < .015 && Math.abs(tapped.y - .46) < .015);
+    await figure.locator('[data-share-area]').click();
+    const address = new URL(await figure.locator('.citation-feedback textarea').inputValue());
+    assert.equal(address.href.split('?')[0], new URL(route.slice(1).replace(/index\.html$/, ''), PUBLISHED_BASE).href);
+    assert.equal(address.hash, '#documento-carta-1d-1946');
+    assert.match(address.searchParams.get('area-carta-1d-1946'), /^\d+,\d+,\d+,\d+$/);
+    await page.setViewportSize({width:320,height:640});
+    await open(page, route + address.search + address.hash);
+    const next = {it:'en',en:'sl',sl:'it'}[lang];
+    await page.locator(`.edition-switch a[hreflang="${next}"]`).click();
+    await figure.locator('[data-share-area]').waitFor({state:'visible'});
+    const reopened = await rectangle();
+    assert.ok(Math.abs(reopened.x - tapped.x) < .015 && Math.abs(reopened.y - tapped.y) < .015);
+    assert.ok(reopened.width >= tapped.width - .01);
+    await assertNoHorizontalOverflow(page, 'Shared detail', 320);
+    await open(page, route + '?area-carta-1d-1946=99999,0,0,0' + address.hash);
+    assert.equal(await figure.locator('.facsimile-zoom').getAttribute('aria-expanded'), 'false');
+    assert.deepEqual(network.external, []);
+    return 'Map detail, tap, zoom, Escape, clipboard fallback, shared crop across languages and invalid URL';
+  } finally {
+    await context.close();
+  }
+}
+
 async function checkStaticPlaceJourney(browser, lang) {
   const root = ROUTES[lang].home.replace('index.html', '');
   const names = {it:'Bergogna',en:'Breginj / Bergogna',sl:'Breginj'};
@@ -1936,6 +1996,7 @@ async function main() {
       await check(`Source search ${lang.toUpperCase()} · grouped citations and distinct scans`, () => checkSourceSearch(browser, lang));
       await check(`Static places and RIS export ${lang.toUpperCase()} · mobile without JavaScript`, () => checkStaticPlaceJourney(browser, lang));
       await check(`School photograph index and linked maps ${lang.toUpperCase()}`, () => checkSchoolNamesAndMaps(browser, lang));
+      await check(`Share a document detail ${lang.toUpperCase()}`, () => checkSharedDetail(browser, lang));
       await check(`Static place photo viewer ${lang.toUpperCase()} · 375px keyboard, natural size and no-JavaScript link`, () => checkLocalPlacePhotoViewer(browser, lang));
       await check(`Newspaper chapter ${lang.toUpperCase()} · index, language and responsive layout`, () => checkNewspapersChapter(browser, lang));
       await check(`Cerkno → Franja → hospital ${lang.toUpperCase()} · player and responsive layout`, () => checkFranjaJourney(browser, lang));

@@ -56,8 +56,7 @@
     const segment = row.querySelector("[data-play-from] span:not(.sr-only)")?.textContent;
     return [title,button.dataset.credit,segment,labels.copiedTime + " " + row.querySelector("time").textContent,"Tracce di confine",url.href].filter(Boolean).join(" · ");
   }
-  async function copyCitation(button) {
-    const cite = citeText(button);
+  async function copyText(button, text, copied, manual) {
     let status = button.nextElementSibling;
     if (!status || !status.matches(".citation-feedback")) {
       status = document.createElement("span");
@@ -66,19 +65,147 @@
       button.after(status);
     }
     try {
-      await navigator.clipboard.writeText(cite);
-      status.textContent = labels.copied;
+      await navigator.clipboard.writeText(text);
+      status.textContent = copied;
     } catch {
       const field = document.createElement("textarea");
       field.readOnly = true;
       field.rows = 3;
-      field.setAttribute("aria-label", labels.manual);
-      field.value = cite;
-      status.replaceChildren(document.createTextNode(labels.manual),field);
+      field.setAttribute("aria-label", manual);
+      field.value = text;
+      status.replaceChildren(document.createTextNode(manual),field);
       field.focus();
       field.select();
     }
   }
+
+  const linkLabels = {
+    it: ["Link al dettaglio copiato.", "Seleziona e copia il link al dettaglio"],
+    en: ["Link to this detail copied.", "Select and copy the link to this detail"],
+    sl: ["Povezava do izreza je kopirana.", "Označite in kopirajte povezavo do izreza"]
+  }[language];
+
+  // Save the visible rectangle in fractions of the original sheet, independent
+  // of screen size. The document-specific key keeps other anchors on the page usable.
+  function readArea(value) {
+    if (!value || !/^\d{1,5}(,\d{1,5}){3}$/.test(value)) return null;
+    const [left, top, width, height] = value.split(",").map(n => Number(n) / 10000);
+    if (!width || !height || left + width > 1.0001 || top + height > 1.0001) return null;
+    return {x:left + width / 2, y:top + height / 2, width, height};
+  }
+
+  function enableSheet(controls) {
+    const figure = controls.closest("figure");
+    const sheet = figure.querySelector(".facsimile-sheet");
+    const image = sheet.querySelector("img");
+    const toggle = controls.querySelector(".facsimile-zoom");
+    const tools = controls.querySelector(".sheet-tools");
+    const smaller = tools.querySelector("[data-smaller]");
+    const larger = tools.querySelector("[data-larger]");
+    const share = tools.querySelector("[data-share-area]");
+    const feedback = tools.querySelector(".citation-feedback");
+    const key = "area-" + figure.id.replace(/^documento-/, "");
+    const width = Number(image.getAttribute("width"));
+    const height = Number(image.getAttribute("height"));
+    const fullWidth = Math.max(width, 1250);
+    controls.hidden = false;
+
+    function setExpanded(expanded) {
+      toggle.setAttribute("aria-expanded", String(expanded));
+      toggle.firstElementChild.hidden = expanded;
+      toggle.lastElementChild.hidden = !expanded;
+      controls.querySelector("small").hidden = expanded;
+      tools.hidden = !expanded;
+      sheet.classList.toggle("zoomed", expanded);
+      feedback.textContent = "";
+    }
+
+    function showWidth(requested, x, y) {
+      const minimum = sheet.clientWidth;
+      const maximum = Math.max(minimum, fullWidth * 2);
+      const size = Math.max(minimum, Math.min(maximum, Math.round(requested)));
+      sheet.style.setProperty("--sheet-width", size + "px");
+      smaller.disabled = size <= minimum;
+      larger.disabled = size >= maximum;
+      sheet.scrollLeft = x * image.offsetWidth - sheet.clientWidth / 2;
+      sheet.scrollTop = y * image.offsetHeight - sheet.clientHeight / 2;
+      feedback.textContent = "";
+    }
+
+    function enlarge(x, y, area) {
+      setExpanded(true);
+      sheet.tabIndex = 0;
+      image.removeAttribute("srcset");
+      sheet.style.setProperty("--sheet-width", fullWidth + "px");
+      const size = area ? Math.min(sheet.clientWidth / area.width,
+        sheet.clientHeight * width / (height * area.height)) : fullWidth;
+      showWidth(size, x, y);
+    }
+
+    function collapse() {
+      setExpanded(false);
+      sheet.removeAttribute("tabindex");
+      sheet.style.removeProperty("--sheet-width");
+      sheet.scrollTo(0, 0);
+      const url = new URL(location.href);
+      if (url.searchParams.has(key) && url.protocol !== "file:") {
+        url.searchParams.delete(key);
+        history.replaceState(history.state, "", url);
+        window.atlasEdition?.updateSwitch();
+      }
+      toggle.focus({preventScroll:true});
+      controls.scrollIntoView({block:"nearest"});
+    }
+
+    toggle.addEventListener("click", () => {
+      if (!tools.hidden) return collapse();
+      const firstDetail = figure.closest("details").querySelector(".sheet-details a");
+      const area = firstDetail && readArea(new URL(firstDetail.href).searchParams.get(key));
+      if (area) enlarge(area.x, area.y);
+      else enlarge(0, 0);
+    });
+    image.addEventListener("click", event => {
+      if (!tools.hidden) return;
+      const bounds = image.getBoundingClientRect();
+      enlarge((event.clientX - bounds.left) / bounds.width, (event.clientY - bounds.top) / bounds.height);
+      controls.scrollIntoView({block:"start"});
+      sheet.focus({preventScroll:true});
+    });
+    figure.addEventListener("keydown", event => {
+      if (event.key === "Escape" && !tools.hidden) collapse();
+    });
+    function scale(factor) {
+      showWidth(image.offsetWidth * factor,
+        (sheet.scrollLeft + sheet.clientWidth / 2) / image.offsetWidth,
+        (sheet.scrollTop + sheet.clientHeight / 2) / image.offsetHeight);
+    }
+    smaller.addEventListener("click", () => scale(1 / 1.5));
+    larger.addEventListener("click", () => scale(1.5));
+    share.addEventListener("click", () => {
+      const area = [sheet.scrollLeft / image.offsetWidth, sheet.scrollTop / image.offsetHeight,
+        Math.min(1, sheet.clientWidth / image.offsetWidth), Math.min(1, sheet.clientHeight / image.offsetHeight)];
+      const url = new URL(document.querySelector('link[rel="canonical"]').href);
+      const coordinates = area.map(n => Math.round(n * 10000)).join(",");
+      url.searchParams.set(key, coordinates);
+      url.hash = figure.id;
+      if (location.protocol !== "file:") {
+        const current = new URL(location.href);
+        current.searchParams.set(key, coordinates);
+        current.hash = figure.id;
+        history.replaceState(history.state, "", current);
+        window.atlasEdition?.updateSwitch();
+      }
+      copyText(share, url.href, ...linkLabels);
+    });
+    if (location.hash !== "#" + figure.id) return;
+    const area = readArea(new URLSearchParams(location.search).get(key));
+    if (area) {
+      figure.closest("details").open = true;
+      enlarge(area.x, area.y, area);
+      figure.scrollIntoView({block:"start"});
+    }
+  }
+  document.querySelectorAll(".sheet-controls").forEach(enableSheet);
 
   function mark(form, x, y) {
     const marker = form.querySelector(".photo-point i");
@@ -93,7 +220,7 @@
   for (const button of document.querySelectorAll("[data-study-cite],[data-reading-cite],[data-cite-seconds][hidden]")) button.hidden = false;
   document.addEventListener("click", event => {
     const cite = event.target.closest("[data-document-cite],[data-cite-seconds],[data-study-cite],[data-reading-cite]");
-    if (cite) { copyCitation(cite); return; }
+    if (cite) { copyText(cite, citeText(cite), labels.copied, labels.manual); return; }
     const button = event.target.closest("[data-pick-point]");
     if (!button) return;
     const bounds = button.getBoundingClientRect();

@@ -199,21 +199,6 @@
     });
     filter();
   }
-  for (const button of document.querySelectorAll(".facsimile-zoom")) {
-    const sheet = button.nextElementSibling;
-    sheet.removeAttribute("tabindex");
-    button.hidden = false;
-    button.addEventListener("click",() => {
-      const zoomed = button.getAttribute("aria-pressed") !== "true";
-      button.setAttribute("aria-pressed",String(zoomed));
-      sheet.classList.toggle("zoomed",zoomed);
-      if (zoomed) {
-        sheet.tabIndex = 0;
-        sheet.querySelector("img[srcset]")?.removeAttribute("srcset");
-      }
-      else { sheet.removeAttribute("tabindex"); sheet.scrollTo(0,0); }
-    });
-  }
   const printPack = document.querySelector("[data-print-pack]");
   if (printPack) {
     let folded = [];

@@ -398,6 +398,22 @@ def document_pages(chapter):
             *((entry["id"], entry) for entry in chapter.get("additionalFacsimiles", []))]
 
 
+def sheet_details(image, doc_slug):
+    links = []
+    width, height = image["width"], image["height"]
+    for detail in image.get("details", []):
+        x, y, w, h = detail["rect"]
+        if min(x, y) < 0 or min(w, h) <= 0 or x + w > width or y + h > height:
+            raise ValueError(f"Detail outside document {doc_slug}: {detail['rect']}")
+        fractions = (x / width, y / height, w / width, h / height)
+        area = ",".join(str(round(value * 10000)) for value in fractions)
+        href = f"?area-{doc_slug}={area}#documento-{doc_slug}"
+        links.append(a(href, line(detail["label"])))
+    if not links:
+        return ""
+    return '<nav class="sheet-details" aria-label="Particolari del documento">' + "".join(links) + '</nav>'
+
+
 def caption_index(chapter, pages):
     index = chapter["captionIndex"]
     identifier = "nomi-" + chapter["id"]
@@ -666,8 +682,16 @@ def chapters_page(data, names):
             if reproduction and reproduction not in {"atlas-original", "official-text"}:
                 raise ValueError(f'Unknown reproduction terms for {doc_slug}')
             terms = f' data-study-reproduction="{reproduction}"' if reproduction else ""
+            controls = (f'<div class="sheet-controls" hidden><button type="button" class="facsimile-zoom" aria-expanded="false" aria-controls="{doc_id}-tools {doc_id}-sheet">'
+                        '<span>Ingrandisci il documento</span><span hidden>Documento intero</span></button>'
+                        '<small>Puoi anche scegliere un punto sull’immagine.</small>'
+                        f'<div id="{doc_id}-tools" class="sheet-tools" hidden>'
+                        '<button type="button" data-smaller aria-label="Riduci ingrandimento">−</button>'
+                        '<button type="button" data-larger aria-label="Aumenta ingrandimento">+</button>'
+                        '<button type="button" data-share-area>Copia link al dettaglio</button>'
+                        '<span class="citation-feedback" role="status"></span></div></div>')
             paragraphs += (f'<details class="chapter-facsimile{frame}"{expanded}><summary>{escape(line(image["title"]))}</summary>'
-                           f'<figure id="{doc_id}" tabindex="-1"{terms}><button type="button" class="facsimile-zoom" aria-pressed="false" hidden>Ingrandisci il documento</button><div class="facsimile-sheet" tabindex="0"><img loading="lazy" src="{escape(src,quote=True)}"{variants} width="{image["width"]}" height="{image["height"]}" alt="{escape(line(image["alt"]),quote=True)}"></div>'
+                           f'{sheet_details(image, doc_slug)}<figure id="{doc_id}" tabindex="-1"{terms}>{controls}<div class="facsimile-sheet" id="{doc_id}-sheet"><img loading="lazy" src="{escape(src,quote=True)}"{variants} width="{image["width"]}" height="{image["height"]}" alt="{escape(line(image["alt"]),quote=True)}"></div>'
                            f'<figcaption>{escape(line(image["caption"]))} {source}{actions}</figcaption></figure></details>')
         people = [a("../../persone/"+slug+"/index.html",names[slug]) for slug in c.get("people",[]) if slug in names]
         place = c["placeId"]
@@ -765,6 +789,8 @@ def shelf(data, prefix, person_names):
             terms.extend(chapter["title"].values())
             terms.extend(source["title"] for source in chapter["sources"])
             for _, image in document_pages(chapter):
+                for detail in image.get("details", []):
+                    terms.extend(detail["label"].values())
                 for row in image.get("captionRows", []):
                     terms.extend(name for name in row["names"] if name != "?")
         return " ".join(dict.fromkeys(terms))

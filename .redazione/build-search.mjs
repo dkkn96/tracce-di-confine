@@ -480,6 +480,8 @@ async function main() {
     const page = `studi/${slug}/index.html`;
     const pageExists = await Promise.all(LANGS.map(lang => access(path.join(SITE, lang === "it" ? "" : lang, page)).then(() => true, () => false)));
     if (!pageExists.every(Boolean)) continue;
+    const html = await readText(path.join(SITE, page));
+    const detailLinks = [...html.matchAll(/href="(\?area-[^"]+)"/gu)].map(match => htmlDecode(match[1]));
     const titleByLang = Object.fromEntries(LANGS.map(lang => [lang, localize(data.title, lang, dictionaries)]));
     const detailByLang = Object.fromEntries(LANGS.map(lang => [lang, localize(data.intro, lang, dictionaries)]));
     addHit(indexes, "study", titleByLang, detailByLang, page, [slug, ...collectStrings(data.title)]);
@@ -508,9 +510,18 @@ async function main() {
       }
       if (chapter.facsimile) {
         for (const image of [chapter.facsimile, ...(chapter.additionalFacsimiles || [])]) {
+          const anchor = image === chapter.facsimile ? chapter.id : image.id;
+          const views = detailLinks.filter(link => link.endsWith(`#documento-${anchor}`));
+          if (views.length !== (image.details || []).length) throw new Error(`Stale document details in ${page}#${anchor}`);
+          for (const [i, view] of views.entries()) {
+            const label = image.details[i].label;
+            const context = Object.fromEntries(LANGS.map(lang => [lang,
+              [titles[lang], localize(image.caption, lang, dictionaries)].join(" · ")
+            ]));
+            addHit(indexes, "document", label, context, page + view, [...collectStrings(label), ...Object.values(titles), chapter.years]);
+          }
           const catalogue = image.catalogue;
           if (!catalogue?.id) continue;
-          const anchor = image === chapter.facsimile ? chapter.id : image.id;
           facsimiles.set(catalogue.id, {
             href: `${page}#documento-${anchor}`,
             terms: [catalogue.originalTitle, catalogue.by, catalogue.date, image.creator, image.pageLabel,
