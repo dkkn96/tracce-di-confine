@@ -1611,6 +1611,59 @@ async function checkRISDownloadsWithoutJavaScript(page, lang) {
   return '375×812, JavaScript disabled: 4 localized downloads, exact page fragments, one shared-source destination and diacritics';
 }
 
+async function checkSchoolNamesAndMaps(browser, lang) {
+  const root = ROUTES[lang].home.replace('index.html', '');
+  const study = 'studi/pola-fotografie-di-scuola/index.html';
+  const context = await browser.newContext({viewport:{width:375,height:812}, locale:lang});
+  const network = makeNetworkPolicy(context);
+  const page = await context.newPage();
+  instrument(page);
+  try {
+    await open(page, root + study + '#nomi-due-classi');
+    const names = page.locator('[data-caption-index]');
+    const input = names.locator('input');
+    await input.fill('Gherini');
+    assert.deepEqual(await names.locator('.caption-match').allTextContents(), ['Silva Gherini','Silvia Gherini']);
+    assert.equal(await names.locator('[data-caption-row]:visible').count(), 2);
+    assert.equal(await names.locator('output').textContent(), '2');
+    await assertNoHorizontalOverflow(page, 'School photograph names', 375);
+    const next = {it:'en',en:'sl',sl:'it'}[lang];
+    await page.locator(`.edition-switch a[hreflang="${next}"]`).click();
+    await input.waitFor({state:'visible'});
+    assert.equal(await input.inputValue(), 'Gherini');
+    await input.fill('Nerina Milia');
+    assert.deepEqual(await names.locator('.caption-match').allTextContents(), ['[Nerina Milia]','Nerina Milia']);
+    await input.fill('zzzzzz');
+    assert.ok(await names.locator('[data-empty]').isVisible());
+    await names.locator('button').click();
+    assert.ok(await input.evaluate(el => document.activeElement === el));
+    assert.equal(await names.locator('[data-caption-row]:visible').count(), 9);
+    await names.locator('a[href="#documento-pola-classe-quinta"]').click();
+    assert.ok(await page.locator('#documento-pola-classe-quinta img').isVisible());
+    await open(page, root + 'luoghi/torino/index.html');
+    await page.locator('a[href$="torino-famiglie/index.html#scalo-3"]').first().click();
+    await assertFragmentRoute(page, root + 'studi/torino-famiglie/index.html', '#scalo-3', 'Turin itinerary');
+    assert.equal(await page.locator('.journey-marker').count(), 3);
+    assert.equal(await page.locator('.study-comparison tbody th a').count(), 2);
+    await assertNoHorizontalOverflow(page, 'Turin itinerary', 375);
+    await open(page, root + 'studi/trattati/index.html#carta-1d-1946');
+    assert.equal(await page.locator('#carta-1d-1946 .study-comparison tbody th a').count(), 3);
+    assert.ok(await page.locator('#carta-1d-1946 .comparison-label').first().isVisible());
+    const mapSheet = page.locator('#carta-1d-1946 .facsimile-sheet img');
+    await mapSheet.scrollIntoViewIfNeeded();
+    await mapSheet.evaluate(image => image.decode());
+    assert.match(await mapSheet.evaluate(image => image.currentSrc), /bnf-mobile-preview\.jpg$/);
+    await page.locator('#carta-1d-1946 .facsimile-zoom').click();
+    await mapSheet.evaluate(image => image.decode());
+    assert.match(await mapSheet.evaluate(image => image.currentSrc), /bnf-reading\.jpg$/);
+    await assertNoHorizontalOverflow(page, 'Diplomatic maps', 375);
+    assert.deepEqual(network.external, []);
+    return 'Two caption spellings and row context survive language change. Turin and treaty documents open on mobile.';
+  } finally {
+    await context.close();
+  }
+}
+
 async function checkStaticPlaceJourney(browser, lang) {
   const root = ROUTES[lang].home.replace('index.html', '');
   const names = {it:'Bergogna',en:'Breginj / Bergogna',sl:'Breginj'};
@@ -1882,6 +1935,7 @@ async function main() {
       await check(`Timeline search ${lang.toUpperCase()} · dates, place aliases, sharing and print`, () => checkTimelineSearch(browser, lang));
       await check(`Source search ${lang.toUpperCase()} · grouped citations and distinct scans`, () => checkSourceSearch(browser, lang));
       await check(`Static places and RIS export ${lang.toUpperCase()} · mobile without JavaScript`, () => checkStaticPlaceJourney(browser, lang));
+      await check(`School photograph index and linked maps ${lang.toUpperCase()}`, () => checkSchoolNamesAndMaps(browser, lang));
       await check(`Static place photo viewer ${lang.toUpperCase()} · 375px keyboard, natural size and no-JavaScript link`, () => checkLocalPlacePhotoViewer(browser, lang));
       await check(`Newspaper chapter ${lang.toUpperCase()} · index, language and responsive layout`, () => checkNewspapersChapter(browser, lang));
       await check(`Cerkno → Franja → hospital ${lang.toUpperCase()} · player and responsive layout`, () => checkFranjaJourney(browser, lang));

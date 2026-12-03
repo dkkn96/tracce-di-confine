@@ -6,9 +6,9 @@
     "en": "From the Dalmatian islands to El Shatt: flight, daily life and return"
   },
   "intro": {
-    "it": "Alla fine del 1943 migliaia di civili dalmati cercarono scampo all’avanzata tedesca. Dalle isole raggiunsero l’Italia e molti proseguirono verso i campi di El Shatt, nel Sinai. Un quaderno di scuola, le illustrazioni di due artisti e le liste dei rimpatri raccontano come si visse in Egitto nell’attesa del ritorno.",
-    "en": "At the end of 1943 thousands of Dalmatian civilians fled the German advance. From the islands they reached Italy, and many went on to the camps of El Shatt in Sinai. A school notebook, the work of two illustrators and repatriation lists tell us how they lived in Egypt while waiting to return.",
-    "sl": "Konec leta 1943 so tisoči dalmatinskih civilistov bežali pred nemškim napredovanjem. Z otokov so prišli v Italijo, mnogi pa so odšli naprej v taborišča El Shatt na Sinaju. Šolski zvezek, delo dveh ilustratorjev in seznami povratnikov pričajo o njihovem življenju v Egiptu med čakanjem na vrnitev."
+    "it": "Alla fine del 1943 migliaia di civili dalmati cercarono scampo all’avanzata tedesca. Dalle isole raggiunsero l’Italia e molti proseguirono verso i campi di El Shatt, nel Sinai. Un quaderno di scuola, le illustrazioni di due artisti e le liste dei rimpatri raccontano come si visse in Egitto nell’attesa del ritorno. In un altro campo, a El Khatatba, Šimica Vlahov imparò a scrivere e indirizzò una lettera al figlio Roko.",
+    "en": "At the end of 1943 thousands of Dalmatian civilians fled the German advance. From the islands they reached Italy, and many went on to the camps of El Shatt in Sinai. A school notebook, the work of two illustrators and repatriation lists tell us how they lived in Egypt while waiting to return. In a separate camp at El Khatatba, Šimica Vlahov learnt to write and addressed a letter to her son Roko.",
+    "sl": "Konec leta 1943 so tisoči dalmatinskih civilistov bežali pred nemškim napredovanjem. Z otokov so prišli v Italijo, mnogi pa so odšli naprej v taborišča El Shatt na Sinaju. Šolski zvezek, delo dveh ilustratorjev in seznami povratnikov pričajo o njihovem življenju v Egiptu med čakanjem na vrnitev. V drugem taborišču, El Khatatba, se je Šimica Vlahov naučila pisati in napisala pismo sinu Roku."
   },
   "journey": {
     "title": {
@@ -347,6 +347,223 @@
         },
         "beforeWhen": "Maggio–giugno 1945"
       }
+    },
+    {
+      "id": "lettera-simica-vlahov",
+      "placeId": "el-khatatba",
+      "years": "1944",
+      "title": {
+        "it": "La lettera di Šimica Vlahov da El Khatatba",
+        "sl": "Pismo Šimice Vlahov iz El Khatatbe",
+        "en": "Šimica Vlahov’s letter from El Khatatba"
+      },
+      "paragraphs": [
+        {
+          "it": "Šimica Vlahov, profuga dell’isola di Provicchio, nella lettera al figlio scrive «Katatba». Il rapporto del 1944 sui soccorsi internazionali usa Khataba per il campo nell’Egitto settentrionale ed elenca separatamente El Shatt, presso Suez. L’inventario dell’Archivio di Stato di Spalato distingue anche le edizioni del giornale dei profughi uscite a El Khatatba, a El Shatt e a Tolumbat.",
+          "en": "In a letter to her son, Šimica Vlahov, a refugee from the island of Prvić / Provicchio, spelled the name of her camp “Katatba”. A 1944 report on international relief calls the camp in northern Egypt Khataba and lists El Shatt, near Suez, separately. The State Archives in Split / Spalato also distinguish the editions of the refugees’ newspaper published in El Khatatba, El Shatt and Tolumbat.",
+          "sl": "Šimica Vlahov, begunka z otoka Prvić, je v pismu sinu ime taborišča zapisala kot »Katatba«. Poročilo o mednarodni pomoči iz leta 1944 navaja taborišče v severnem Egiptu pod imenom Khataba, El Shatt pri Suezu pa posebej. Popis Državnega arhiva v Splitu loči tudi izdaje begunskega časopisa iz taborišč El Khatatba, El Shatt in Tolumbat."
+        },
+        {
+          "it": "Vuković riferisce che il Prosvjetni odjel del Comitato centrale dei profughi pubblicò la lettera nelle «Vijesti» di El Khatatba il 27 agosto 1944. Il breve frammento ripreso nell’articolo conserva l’espressione croata «svojom rukom» («di mio pugno»). La data è quella di pubblicazione nel giornale, non quella in cui la lettera fu scritta.",
+          "sl": "Vuković poroča, da je Prosvjetni odjel Centralnega odbora beguncev 27. avgusta 1944 objavil pismo v »Vijestih« iz El Khatatbe. Kratek odlomek v članku ohranja hrvaški izraz »svojom rukom« (»lastnoročno«). Datum označuje objavo v časopisu, ne nastanka pisma.",
+          "en": "Vuković reports that the Central Refugee Committee’s education department published the letter in El Khatatba’s Vijesti on 27 August 1944. The brief excerpt quoted in the article preserves the Croatian phrase “svojom rukom” (“in my own hand”). This is the newspaper’s publication date, not the date when she wrote the letter."
+        },
+        {
+          "it": "Nella recensione del libro di Branko Radonić, Vuković racconta che Šimica imparò a scrivere in Egitto per rivolgersi al figlio Roko. Roko era morto nel 1943. La recensione lascia aperta la data in cui la madre scrisse e ciò che allora sapeva. Per cercare la copia a stampa, l’inventario di Spalato indica la serie del giornale a pagina 109. Gli indici e i registri del campo IV sono descritti a parte, alle pagine 54 e 112.",
+          "en": "Reviewing Branko Radonić’s book, Vuković writes that Šimica learned to write in Egypt to reach her son Roko. Roko had died in 1943. The date of writing and what his mother knew at that point remain uncertain. To trace the printed text, the Split / Spalato inventory identifies the newspaper series on page 109. It describes the indexes and registers of Camp IV separately on pages 54 and 112.",
+          "sl": "V oceni knjige Branka Radonića Vuković pripoveduje, da se je Šimica v Egiptu naučila pisati, da bi lahko pisala sinu Roku. Ta je umrl leta 1943. Kdaj je mati napisala pismo in kaj je tedaj vedela, ostaja odprto. Pri iskanju natisnjenega besedila pomaga popis splitskega arhiva, ki na strani 109 navaja serijo časopisa. Kazala in registre taborišča IV opisuje posebej na straneh 54 in 112."
+        }
+      ],
+      "sources": [
+        {
+          "title": "U Slobodnoj Dalmaciji objavljen opsežan prikaz knjige ‘El Shatt – Dalmatinci u pustinji’",
+          "url": "https://vrgorskestarine.hr/2024/03/26/u-slobodnoj-dalmaciji-objavljen-opsezan-prikaz-knjige-el-shatt-dalmatinci-u-pustinji/",
+          "by": "Vinko Vuković; republished by Društvo prijatelja vrgorske starine",
+          "date": {
+            "it": "24 marzo 2024 (Slobodna Dalmacija, pp. 16–19); ripubblicato il 26 marzo",
+            "sl": "24. marec 2024 (Slobodna Dalmacija, str. 16–19); ponatis 26. marca",
+            "en": "24 March 2024 (Slobodna Dalmacija, pp. 16–19); republished on 26 March"
+          },
+          "detail": {
+            "it": "Il sito dichiara di riprodurre per intero l’articolo di Vinko Vuković uscito su Slobodna Dalmacija il 24 marzo, pp. 16–19. Il testo nomina Šimica, il figlio Roko, il campo di El Khatatba e la pubblicazione della lettera il 27 agosto 1944; ne trascrive un breve passo. È una fonte giornalistica posteriore che riporta il libro di Branko Radonić, non la scansione della lettera né una trascrizione diplomatica.",
+            "sl": "Spletna stran navaja, da v celoti ponatisuje članek Vinka Vukovića iz časopisa Slobodna Dalmacija z dne 24. marca, str. 16–19. Članek imenuje Šimico, sina Roka in taborišče El Khatatba, pismo pa datira v 27. avgust 1944; navaja tudi kratek odlomek. Gre za poznejši novinarski prispevek, ki povzema knjigo Branka Radonića, ne za sken pisma ali diplomatski prepis.",
+            "en": "The site says it republishes Vinko Vuković’s full article from Slobodna Dalmacija, 24 March, pp. 16–19. It names Šimica and her son Roko, places the letter at El Khatatba, dates its publication to 27 August 1944, and transcribes a short passage. This is a later newspaper account of Branko Radonić’s book, not a scan of the letter or a diplomatic transcription."
+          }
+        },
+        {
+          "title": "HR DAST – 23 Jugoslavenski zbjeg u Egiptu",
+          "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=109",
+          "by": "Državni arhiv u Splitu · Maja Kovačević Kuzmanić",
+          "date": {
+            "it": "Inventario, 2021; fondo 1944–1946",
+            "sl": "Popis, 2021; fond 1944–1946",
+            "en": "Inventory, 2021; fonds 1944–1946"
+          },
+          "detail": {
+            "it": "La p. 109 del sommario inventario descrive «Vijesti» di El Khatatba, dal n. 1 del 3 maggio 1944 al n. 145 del 5 novembre 1944, e indica alcuni numeri mancanti. L’inventario non associa la data del 27 agosto a un numero o a una pagina: non dimostra che proprio quel fascicolo sia conservato.",
+            "sl": "Stran 109 sumarnega inventarnega popisa opisuje »Vijesti« iz El Khatatbe, od št. 1 z dne 3. maja 1944 do št. 145 z dne 5. novembra 1944, ter navede manjkajoče številke. Popis datuma 27. avgusta ne poveže s številko ali stranjo, zato ne dokazuje, da je prav ta izvod ohranjen.",
+            "en": "Page 109 of the summary inventory describes the El Khatatba Vijesti run, from no. 1 on 3 May 1944 to no. 145 on 5 November 1944, and lists missing issues. It does not link 27 August to an issue number or page, so it does not establish that this particular issue survives."
+          }
+        },
+        {
+          "title": "HR DAST – 23 Jugoslavenski zbjeg u Egiptu",
+          "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=112",
+          "by": "Državni arhiv u Splitu · Maja Kovačević Kuzmanić",
+          "date": {
+            "it": "Inventario, 2021; registri del campo IV, 1944–1945",
+            "sl": "Popis, 2021; registri taborišča IV, 1944–1945",
+            "en": "Inventory, 2021; Camp IV registers, 1944–1945"
+          },
+          "detail": {
+            "it": "La p. 112 elenca il registro della popolazione del campo IV di El Khatatba. Il sommario inventario spiega che i registri contengono date d’arrivo, famiglia, nascita e professione; non pubblica qui i nomi del registro né la scheda di Šimica Vlahov. È una pista verificabile in archivio, non una conferma già consultata.",
+            "sl": "Stran 112 navaja knjigo prebivalstva taborišča IV v El Khatatbi. Povzetek inventarja pojasni, da registri vsebujejo datume prihoda, družinske podatke, rojstvo in poklic; imen iz registra ali zapisa o Šimici Vlahov tukaj ne objavlja. To je arhivska sled za preverjanje, ne že pregledana potrditev.",
+            "en": "Page 112 lists the population register for Camp IV at El Khatatba. The summary inventory says these registers contain arrival dates, family details, birth data and occupations; it does not publish the names in this register or an entry for Šimica Vlahov. This is a verifiable archival lead, not a confirmation already checked."
+          }
+        },
+        {
+          "title": "HR DAST – 23 Jugoslavenski zbjeg u Egiptu",
+          "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=54",
+          "by": "Državni arhiv u Splitu · Maja Kovačević Kuzmanić",
+          "date": {
+            "it": "Inventario, 2021; indici del campo IV",
+            "sl": "Popis, 2021; indeksi taborišča IV",
+            "en": "Inventory, 2021; Camp IV indexes"
+          },
+          "detail": {
+            "it": "La p. 54 elenca gli indici alfabetici del campo IV di Khatatba (unità tecniche 346–348). Sono strumenti di ricerca nominativa, ma la scheda non riporta le persone indicizzate né conferma il nome di Vlahov.",
+            "sl": "Stran 54 navaja abecedne indekse taborišča IV v Khatatbi (tehnične enote 346–348). Omogočajo poimensko iskanje, vendar zapis ne navaja indeksiranih oseb in ne potrjuje Vlahovinega imena.",
+            "en": "Page 54 lists the alphabetical indexes for Camp IV at Khatatba (technical units 346–348). They offer a route for name searches, but the finding aid lists no indexed names and does not confirm Vlahov’s."
+          }
+        },
+        {
+          "title": "First report to Congress on United States participation in operations of UNRRA under the Act of March 28, 1944, as of September 30, 1944",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_5800-2288d32740ecb3f38df168dab7a2d3b3/pdf/GOVPUB-PR32_5800-2288d32740ecb3f38df168dab7a2d3b3.pdf#page=23",
+          "by": {
+            "it": "United Nations Relief and Rehabilitation Administration · U.S. Government Printing Office",
+            "sl": "United Nations Relief and Rehabilitation Administration · U.S. Government Printing Office",
+            "en": "United Nations Relief and Rehabilitation Administration · U.S. Government Printing Office"
+          },
+          "date": {
+            "it": "1945; dati dei campi aggiornati al maggio e stimati per settembre 1944",
+            "sl": "1945; podatki o taboriščih za maj in ocene za september 1944",
+            "en": "1945; camp figures for May and estimates for September 1944"
+          },
+          "detail": {
+            "it": "La tabella IV, p. 21 a stampa (p. 23 del PDF), elenca Khataba nell’Egitto settentrionale e El Shatt come campi separati: 5.371 residenti a Khataba nel maggio 1944, 9.500 stimati per settembre; a El Shatt 18.314 e 25.000. È un rapporto contemporaneo, non una planimetria del campo.",
+            "sl": "Tabela IV, natisnjena str. 21 (str. 23 v PDF), ločeno navaja Khatabo v severnem Egiptu in El Shatt: v Khatabi je bilo maja 1944 5.371 prebivalcev, za september pa jih je bilo ocenjeno 9.500; v El Shattu 18.314 oziroma 25.000. Gre za sočasno poročilo, ne za načrt taborišča.",
+            "en": "Table IV, printed p. 21 (PDF p. 23), lists Khataba in northern Egypt separately from El Shatt: 5,371 residents at Khataba in May 1944 and an estimated 9,500 in September; El Shatt had 18,314 and 25,000. This is a contemporary report, not a camp plan."
+          }
+        },
+        {
+          "title": "السادات | مصلحة الضرائب المصرية",
+          "url": "https://eta.gov.eg/ar/node/998",
+          "by": {
+            "it": "مصلحة الضرائب المصرية · Autorità fiscale egiziana",
+            "sl": "مصلحة الضرائب المصرية · Egiptovska davčna uprava",
+            "en": "مصلحة الضرائب المصرية · Egyptian Tax Authority"
+          },
+          "date": {
+            "it": "Scheda istituzionale consultata il 3 dicembre 2026",
+            "sl": "Institucionalni zapis, pregledan 3. decembra 2026",
+            "en": "Institutional entry consulted 3 December 2026"
+          },
+          "detail": {
+            "it": "La pagina ufficiale dell’ufficio di Sadat, nel governatorato di Menoufia, include الخطاطبة fra le località coperte dal servizio. Conferma l’uso amministrativo attuale del toponimo, non la posizione del campo del 1944.",
+            "sl": "Uradna stran urada v Sadatu v governoratu Menufija med območja pristojnosti vključuje الخطاطبة. Potrjuje današnjo upravno rabo imena, ne pa lege taborišča iz leta 1944.",
+            "en": "The official Sadat office page, in Menoufia Governorate, includes الخطاطبة among the localities it serves. It confirms current administrative use of the name, not the position of the 1944 camp."
+          }
+        },
+        {
+          "title": "Al-Khatatba, Sadat City — Shiyakha in Egypt",
+          "url": "https://openadmindata.org/eg/shiyakhas/-eg171102/",
+          "by": {
+            "it": "Open Admin Data",
+            "sl": "Open Admin Data",
+            "en": "Open Admin Data"
+          },
+          "date": {
+            "it": "Dataset consultato il 3 dicembre 2026",
+            "sl": "Nabor podatkov, pregledan 3. decembra 2026",
+            "en": "Dataset consulted 3 December 2026"
+          },
+          "detail": {
+            "it": "Il record identifica Al-Khatatba (الخطاطبة) come shiyakha della città di Sadat, nel governatorato di Menoufia, e fornisce 30.376° N, 30.840° E (WGS84). Il punto è un riferimento per l’unità/località moderna e non la coordinata verificata del campo IV. Il portale dichiara licenza CC BY 4.0 per i dati e indica OCHA COD-AB/HDX come fonte principale per l’Egitto.",
+            "sl": "Zapis Al-Khatatbo (الخطاطبة) opredeli kot šiaho mesta Sadat v governoratu Menufija ter navaja koordinate 30,376° N, 30,840° E (WGS84). Točka je referenca za današnjo upravno enoto/kraj, ne preverjena koordinata taborišča IV. Portal za podatke navaja licenco CC BY 4.0, za Egipt pa kot glavni vir OCHA COD-AB/HDX.",
+            "en": "The record identifies Al-Khatatba (الخطاطبة) as a shiyakha of Sadat City in Menoufia Governorate and gives 30.376° N, 30.840° E (WGS84). This point references the present-day administrative locality; it is not a verified coordinate for Camp IV. The portal states that its data are CC BY 4.0 and lists OCHA COD-AB/HDX as its primary Egypt source."
+          }
+        },
+        {
+          "title": "About Open Admin Data",
+          "url": "https://openadmindata.org/about/",
+          "by": {
+            "it": "Open Admin Data",
+            "sl": "Open Admin Data",
+            "en": "Open Admin Data"
+          },
+          "detail": {
+            "it": "La pagina descrive il dataset, ne dichiara la licenza CC BY 4.0 e indica OCHA COD-AB tramite HDX come fonte primaria per l’Egitto. Credito per la coordinata: Open Admin Data, basato su OCHA COD-AB/HDX.",
+            "sl": "Stran opisuje nabor podatkov, navaja licenco CC BY 4.0 in kot glavni vir za Egipt navaja OCHA COD-AB prek HDX. Navedba koordinat: Open Admin Data na podlagi OCHA COD-AB/HDX.",
+            "en": "The page describes the dataset, states the CC BY 4.0 licence, and lists OCHA COD-AB via HDX as the primary source for Egypt. Coordinate credit: Open Admin Data, based on OCHA COD-AB/HDX."
+          }
+        },
+        {
+          "title": "Prvić",
+          "url": "https://dalmatiasibenik.hr/it/esplora/isole/prvic/",
+          "by": {
+            "it": "Turistička zajednica Šibensko-kninske županije · Šibenik-Knin County Tourist Board",
+            "sl": "Turistička zajednica Šibensko-kninske županije · Turistična skupnost Šibeniško-kninske županije",
+            "en": "Šibenik-Knin County Tourist Board"
+          },
+          "detail": {
+            "it": "La pagina della comunità turistica della contea denomina l’isola «Prvić (Provicchio)» e menziona il villaggio di Šepurine. È una fonte toponomastica contemporanea, non una prova biografica su Vlahov.",
+            "sl": "Stran županijske turistične skupnosti otok poimenuje »Prvić (Provicchio)« in omenja naselje Šepurine. Gre za sodoben toponomastični vir, ne za biografski dokaz o Vlahov.",
+            "en": "The county tourist board gives the island name as “Prvić (Provicchio)” in Italian and mentions the village of Šepurine. This is a modern place-name source, not biographical evidence about Vlahov."
+          }
+        }
+      ],
+      "people": [
+        "simica-vlahov"
+      ],
+      "timeline": {
+        "before": "pupoviolence",
+        "sourceUrl": "https://vrgorskestarine.hr/2024/03/26/u-slobodnoj-dalmaciji-objavljen-opsezan-prikaz-knjige-el-shatt-dalmatinci-u-pustinji/",
+        "sortDate": "1944-08-27",
+        "when": {
+          "it": "27 agosto 1944",
+          "sl": "27. avgust 1944",
+          "en": "27 August 1944"
+        },
+        "title": {
+          "it": "La lettera di Šimica Vlahov esce nelle «Vijesti» di El Khatatba",
+          "sl": "Pismo Šimice Vlahov izide v »Vijestih« v El Khatatbi",
+          "en": "Šimica Vlahov’s letter appears in El Khatatba’s Vijesti"
+        },
+        "era": "occupazioni",
+        "description": {
+          "it": "Una recensione del libro di Branko Radonić riferisce che una lettera della profuga Šimica Vlahov fu pubblicata nelle «Vijesti» di El Khatatba in questa data. È la data del giornale, non della scrittura; la fonte non indica numero o pagina.",
+          "sl": "Recenzija knjige Branka Radonića poroča, da je bilo pismo begunke Šimice Vlahov tega dne objavljeno v »Vijestih« iz El Khatatbe. Gre za datum časopisa, ne pisanja; vir ne navaja številke ali strani.",
+          "en": "A review of Branko Radonić’s book reports that a letter by refugee Šimica Vlahov appeared in the El Khatatba paper Vijesti on this date. It dates the newspaper, not the writing; the source gives no issue number or page."
+        }
+      },
+      "paragraphSources": [
+        [
+          "https://vrgorskestarine.hr/2024/03/26/u-slobodnoj-dalmaciji-objavljen-opsezan-prikaz-knjige-el-shatt-dalmatinci-u-pustinji/",
+          "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=109",
+          "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_5800-2288d32740ecb3f38df168dab7a2d3b3/pdf/GOVPUB-PR32_5800-2288d32740ecb3f38df168dab7a2d3b3.pdf#page=23",
+          "https://eta.gov.eg/ar/node/998",
+          "https://openadmindata.org/eg/shiyakhas/-eg171102/",
+          "https://dalmatiasibenik.hr/it/esplora/isole/prvic/"
+        ],
+        [
+          "https://vrgorskestarine.hr/2024/03/26/u-slobodnoj-dalmaciji-objavljen-opsezan-prikaz-knjige-el-shatt-dalmatinci-u-pustinji/"
+        ],
+        [
+          "https://vrgorskestarine.hr/2024/03/26/u-slobodnoj-dalmaciji-objavljen-opsezan-prikaz-knjige-el-shatt-dalmatinci-u-pustinji/",
+          "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=109",
+          "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=112",
+          "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=54"
+        ]
+      ]
     },
     {
       "id": "ritorno-1945-46",
@@ -806,6 +1023,167 @@
         [
           "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=25",
           "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=105"
+        ]
+      ]
+    },
+    {
+      "id": "simica-vlahov",
+      "name": "Šimica Vlahov",
+      "placeId": "el-khatatba",
+      "otherPlaceIds": [],
+      "era": "esodo",
+      "when": "1944",
+      "place": {
+        "it": "Šepurine, sull’isola di Provicchio, ed El Khatatba in Egitto",
+        "en": "Šepurine on Prvić / Provicchio and El Khatatba in Egypt",
+        "sl": "Šepurine na otoku Prvić in El Khatatba v Egiptu"
+      },
+      "title": {
+        "it": "Una lettera scritta di suo pugno",
+        "en": "A letter in her own hand",
+        "sl": "Pismo, napisano z lastno roko"
+      },
+      "intro": {
+        "it": "«Sono felice di poterti scrivere di mio pugno». Dal campo di El Khatatba, in Egitto, Šimica Vlahov scrisse al figlio Roko. Gli chiedeva come stesse e sperava di rivederlo presto.",
+        "en": "“I am happy I can write to you in my own hand.” From the camp at El Khatatba in Egypt, Šimica Vlahov wrote to her son Roko. She asked how he was and hoped they would see each other soon.",
+        "sl": "»Vesela sem, da ti lahko pišem z lastno roko.« Šimica Vlahov je iz taborišča El Khatatba v Egiptu pisala sinu Roku. Spraševala ga je, kako je, in upala, da se bosta kmalu videla."
+      },
+      "headings": [
+        {
+          "it": "Un’isola davanti a Sebenico",
+          "en": "An island off Šibenik / Sebenico",
+          "sl": "Otok pred Šibenikom"
+        },
+        {
+          "it": "Le parole per Roko",
+          "en": "Words for Roko",
+          "sl": "Besede za Roka"
+        },
+        {
+          "it": "Il giornale del campo",
+          "en": "The camp newspaper",
+          "sl": "Taboriščni časopis"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Šimica veniva da Šepurine, sull’isola di Provicchio, davanti a Sebenico. Durante la guerra si trovò fra i profughi dalmati accolti in Egitto. Nel raccontare la sua storia, il giornalista croato Vinko Vuković riporta una frase in cui è lei stessa a dare il nome del campo. Lo scrive «Katatba».",
+          "en": "Šimica came from Šepurine on the island of Prvić / Provicchio, off Šibenik / Sebenico. During the war she was among the Dalmatian refugees who found shelter in Egypt. In his account Croatian journalist Vinko Vuković quotes a line in which she names the camp herself. She spells it “Katatba”.",
+          "sl": "Šimica je bila doma v Šepurinah na otoku Prvić pred Šibenikom. Med vojno je bila med dalmatinskimi begunci, ki so našli zatočišče v Egiptu. Hrvaški novinar Vinko Vuković navaja stavek, v katerem je taborišče poimenovala sama. Zapisala je »Katatba«."
+        },
+        {
+          "it": "Secondo Vuković, Šimica aveva superato i sessant’anni quando, in Egitto, imparò a scrivere per poter mandare una lettera al figlio. Roko era partigiano. La madre gli diceva di essere fiera di lui e lo rassicurava sulla propria sorte. Nella frase tradotta in apertura, le ultime due parole in croato sono «svojom rukom».",
+          "en": "According to Vuković, Šimica was in her sixties when she learned to write in Egypt so that she could send a letter to her son. Roko was a Partisan. She told him she was proud of him and that she was well. The last two words of the sentence translated above are “svojom rukom”.",
+          "sl": "Po Vukovićevem pripovedovanju se je Šimica v Egiptu pri več kot šestdesetih letih naučila pisati, da bi lahko poslala pismo sinu. Roko je bil partizan. Mati mu je povedala, da je ponosna nanj in da ji gre dobro. Zadnji besedi zgoraj prevedenega stavka sta v hrvaščini »svojom rukom«."
+        },
+        {
+          "it": "Roko era già caduto nel 1943 quando il giornale del campo pubblicò la lettera il 27 agosto 1944. Rimane aperto quando Šimica scrisse quelle righe e se avesse saputo della morte del figlio. Leggiamo le sue parole nella trascrizione citata da Vuković nel 2024, in una recensione del volume di Branko Radonić sui profughi dalmati.",
+          "en": "Roko had been killed in 1943 by the time the camp paper printed the letter on 27 August 1944. When Šimica wrote these lines and whether news of her son’s death had reached her remain open questions. Her words are known here through the transcription quoted by Vuković in a 2024 review of Branko Radonić’s book on the Dalmatian refugees.",
+          "sl": "Ko je taboriščni časopis 27. avgusta 1944 objavil pismo, je bil Roko že mrtev. Padel je leta 1943. Kdaj je Šimica napisala te vrstice in ali je do nje že prišla novica o sinovi smrti, ostaja odprto. Njene besede poznamo iz prepisa, ki ga je Vuković leta 2024 navedel v oceni knjige Branka Radonića o dalmatinskih beguncih."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "La serie «Vijesti» di El Khatatba · riferimento archivistico",
+          "sl": "Serija »Vijesti« iz El Khatatbe · arhivski zapis",
+          "en": "The El Khatatba Vijesti series · archival reference"
+        },
+        "body": {
+          "it": "L’inventario HR-DAST-23 descrive la serie «Vijesti» di El Khatatba, ma non identifica il numero o la pagina della lettera del 27 agosto 1944. Questo collegamento porta all’inventario, non a una scansione del giornale o della lettera.",
+          "sl": "Inventar HR-DAST-23 opisuje serijo »Vijesti« iz El Khatatbe, ne navede pa številke ali strani pisma z dne 27. avgusta 1944. Povezava vodi do inventarja, ne do skena časopisa ali pisma.",
+          "en": "The HR-DAST-23 inventory describes the El Khatatba Vijesti run but does not identify the issue or page containing the letter of 27 August 1944. This link leads to the inventory, not to a scan of the paper or letter."
+        },
+        "sourceUrl": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=109"
+      },
+      "sources": [
+        {
+          "title": "U Slobodnoj Dalmaciji objavljen opsežan prikaz knjige ‘El Shatt – Dalmatinci u pustinji’",
+          "url": "https://vrgorskestarine.hr/2024/03/26/u-slobodnoj-dalmaciji-objavljen-opsezan-prikaz-knjige-el-shatt-dalmatinci-u-pustinji/",
+          "by": "Vinko Vuković; republished by Društvo prijatelja vrgorske starine",
+          "date": {
+            "it": "24 marzo 2024 (Slobodna Dalmacija, pp. 16–19); ripubblicato il 26 marzo",
+            "sl": "24. marec 2024 (Slobodna Dalmacija, str. 16–19); ponatis 26. marca",
+            "en": "24 March 2024 (Slobodna Dalmacija, pp. 16–19); republished on 26 March"
+          },
+          "detail": {
+            "it": "Il testo nomina la profuga, il figlio Roko e la pubblicazione della lettera il 27 agosto 1944; riporta una trascrizione parziale. È una fonte posteriore che riprende il libro di Branko Radonić, non il documento originale.",
+            "sl": "Besedilo imenuje begunko in sina Roka ter navaja objavo pisma 27. avgusta 1944; vsebuje delni prepis. Gre za poznejši vir, ki povzema knjigo Branka Radonića, ne za izvirno listino.",
+            "en": "The text names the refugee and her son Roko, gives the publication date as 27 August 1944, and reproduces part of the letter. It is a later account drawing on Branko Radonić’s book, not the original document."
+          }
+        },
+        {
+          "title": "HR DAST – 23 Jugoslavenski zbjeg u Egiptu",
+          "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=109",
+          "by": "Državni arhiv u Splitu · Maja Kovačević Kuzmanić",
+          "date": {
+            "it": "Inventario, 2021; fondo 1944–1946",
+            "sl": "Popis, 2021; fond 1944–1946",
+            "en": "Inventory, 2021; fonds 1944–1946"
+          },
+          "detail": {
+            "it": "La p. 109 descrive il periodo conservato delle «Vijesti» di El Khatatba e i numeri mancanti. Non indica il numero, la pagina o il testo della lettera di Šimica.",
+            "sl": "Stran 109 opisuje ohranjeno obdobje »Vijesti« iz El Khatatbe in manjkajoče številke. Ne navaja številke, strani ali besedila Šimičinega pisma.",
+            "en": "Page 109 describes the surviving date range of the El Khatatba Vijesti run and its missing issues. It does not identify the issue, page or text of Šimica’s letter."
+          }
+        },
+        {
+          "title": "HR DAST – 23 Jugoslavenski zbjeg u Egiptu",
+          "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=112",
+          "by": "Državni arhiv u Splitu · Maja Kovačević Kuzmanić",
+          "date": {
+            "it": "Inventario, 2021; registri del campo IV, 1944–1945",
+            "sl": "Popis, 2021; registri taborišča IV, 1944–1945",
+            "en": "Inventory, 2021; Camp IV registers, 1944–1945"
+          },
+          "detail": {
+            "it": "La p. 112 descrive i registri del campo IV, con dati individuali come arrivo, famiglia e luogo e data di nascita. Il sommario inventario non mostra la voce di Šimica Vlahov.",
+            "sl": "Stran 112 opisuje registre taborišča IV z individualnimi podatki, kot so prihod, družina ter kraj in datum rojstva. Povzetek inventarja ne prikazuje zapisa o Šimici Vlahov.",
+            "en": "Page 112 describes the Camp IV registers, including individual arrival, family, birth-place and birth-date data. The summary inventory does not show Šimica Vlahov’s entry."
+          }
+        },
+        {
+          "title": "HR DAST – 23 Jugoslavenski zbjeg u Egiptu",
+          "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=54",
+          "by": "Državni arhiv u Splitu · Maja Kovačević Kuzmanić",
+          "date": {
+            "it": "Inventario, 2021; indici del campo IV",
+            "sl": "Popis, 2021; indeksi taborišča IV",
+            "en": "Inventory, 2021; Camp IV indexes"
+          },
+          "detail": {
+            "it": "La p. 54 elenca gli indici alfabetici del campo IV di Khatatba (unità tecniche 346–348), senza pubblicarne i nomi.",
+            "sl": "Stran 54 navaja abecedne indekse taborišča IV v Khatatbi (tehnične enote 346–348), imen pa ne objavlja.",
+            "en": "Page 54 lists alphabetical indexes for Camp IV at Khatatba (technical units 346–348) but does not publish their names."
+          }
+        },
+        {
+          "title": "Prvić",
+          "url": "https://dalmatiasibenik.hr/it/esplora/isole/prvic/",
+          "by": {
+            "it": "Turistička zajednica Šibensko-kninske županije · Šibenik-Knin County Tourist Board",
+            "sl": "Turistička zajednica Šibensko-kninske županije · Turistična skupnost Šibeniško-kninske županije",
+            "en": "Šibenik-Knin County Tourist Board"
+          },
+          "detail": {
+            "it": "La pagina della comunità turistica della contea attesta l’esonimo italiano «Provicchio» per l’isola di Prvić e menziona Šepurine come uno dei suoi villaggi. È un riscontro toponomastico, non una fonte biografica su Vlahov.",
+            "sl": "Stran županijske turistične skupnosti potrjuje italijansko ime »Provicchio« za otok Prvić in Šepurine omenja kot eno od otoških naselij. Gre za toponomastični vir, ne za biografsko pričevanje o Vlahov.",
+            "en": "The county tourist board confirms the Italian name “Provicchio” for the island of Prvić and mentions Šepurine as one of its villages. This is place-name evidence, not biographical evidence about Vlahov."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://vrgorskestarine.hr/2024/03/26/u-slobodnoj-dalmaciji-objavljen-opsezan-prikaz-knjige-el-shatt-dalmatinci-u-pustinji/",
+          "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=112",
+          "https://dalmatiasibenik.hr/it/esplora/isole/prvic/"
+        ],
+        [
+          "https://vrgorskestarine.hr/2024/03/26/u-slobodnoj-dalmaciji-objavljen-opsezan-prikaz-knjige-el-shatt-dalmatinci-u-pustinji/"
+        ],
+        [
+          "https://vrgorskestarine.hr/2024/03/26/u-slobodnoj-dalmaciji-objavljen-opsezan-prikaz-knjige-el-shatt-dalmatinci-u-pustinji/",
+          "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=109",
+          "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=112"
         ]
       ]
     }

@@ -876,7 +876,72 @@
       "it": "Pieris",
       "sl": "Pieris",
       "en": "Pieris",
-      "forms": ["Pieris"]
+      "forms": [
+        "Pieris"
+      ]
+    },
+    {
+      "it": "Banne",
+      "sl": "Bani",
+      "en": "Banne / Bani",
+      "forms": [
+        "Banne",
+        "Bani"
+      ]
+    },
+    {
+      "it": "Godignano",
+      "sl": "Godnje",
+      "en": "Godnje / Godignano",
+      "forms": [
+        "Godignano",
+        "Godnje"
+      ]
+    },
+    {
+      "it": "Duttogliano",
+      "sl": "Dutovlje",
+      "en": "Dutovlje / Duttogliano",
+      "forms": [
+        "Duttogliano",
+        "Dutovlje"
+      ]
+    },
+    {
+      "it": "Trebiciano",
+      "sl": "Trebče",
+      "en": "Trebče / Trebiciano",
+      "forms": [
+        "Trebiciano",
+        "Trebče"
+      ]
+    },
+    {
+      "it": "Fernetti",
+      "sl": "Fernetiči",
+      "en": "Fernetti / Fernetiči",
+      "forms": [
+        "Fernetti",
+        "Fernetiči"
+      ]
+    },
+    {
+      "it": "Conconello",
+      "sl": "Ferlugi",
+      "en": "Conconello / Ferlugi",
+      "forms": [
+        "Conconello",
+        "Ferlugi"
+      ]
+    },
+    {
+      "it": "Torino",
+      "sl": "Torino",
+      "en": "Turin / Torino",
+      "forms": [
+        "Torino",
+        "Turin"
+      ]
     }
   ],
   "protected": [

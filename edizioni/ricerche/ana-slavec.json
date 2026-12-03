@@ -1,0 +1,564 @@
+{
+  "id": "ana-slavec",
+  "publishedOn": "2026-12-03",
+  "title": {
+    "it": "Ana Slavec, la levatrice di Banne",
+    "en": "Ana Slavec, the midwife of Banne",
+    "sl": "Ana Slavec, babica iz Banov"
+  },
+  "intro": {
+    "it": "Se il lavoro la tratteneva a Fernetti fino a tarda notte, Ana Slavec dormiva in paese. Una fotografia di corso, un registro e i racconti raccolti da Kristina Kovačič permettono di seguire questa levatrice da una scuola di Trieste alle case del Carso.",
+    "en": "When work kept her in Fernetti / Fernetiči until late, Ana Slavec slept in the village. A class photograph, a register and accounts collected by Kristina Kovačič trace this midwife from a school in Trieste / Trst to homes across the Karst.",
+    "sl": "Kadar je Ana Slavec zaradi dela ostala v Fernetičih pozno v noč, je tam prespala. Fotografija tečajnic, register in pripovedi, ki jih je zbrala Kristina Kovačič, spremljajo njeno pot iz tržaške babiške šole na domove kraških družin."
+  },
+  "chapters": [
+    {
+      "id": "ana-slavec-scuola-trieste",
+      "placeId": "trieste",
+      "otherPlaceIds": [],
+      "years": "1815–1924",
+      "people": [
+        "ana-slavec"
+      ],
+      "title": {
+        "it": "La scuola di Trieste e il lavoro nei villaggi",
+        "en": "The Trieste school and work in the villages",
+        "sl": "Tržaška šola in delo po vaseh"
+      },
+      "paragraphs": [
+        {
+          "it": "Nel quadro storico del suo saggio, Kovačič scrive che la scuola per levatrici di Trieste fu istituita nel 1815 e che i corsi si tenevano in italiano e in sloveno. Aggiunge, con cautela, che l’insegnamento in sloveno probabilmente continuò fino al 1924, quando le autorità fasciste abolirono le scuole slovene nella Primorska. È il contesto della formazione di Ana; la fonte non dice quale lingua fosse usata nelle sue lezioni personali.",
+          "en": "In the historical outline of her article, Kovačič writes that Trieste’s midwifery school was established in 1815 and that courses were taught in Italian and Slovene. She adds cautiously that Slovene instruction probably continued until 1924, when Fascist authorities abolished Slovene schools in the Primorska region. This is the setting for Ana’s education; the source does not identify the language used in her own classes.",
+          "sl": "V zgodovinskem orisu Kovačič piše, da so babiško šolo v Trstu ustanovili leta 1815 in da je pouk potekal v italijanščini in slovenščini. Previdno dodaja, da se je pouk v slovenščini verjetno ohranil do leta 1924, ko so fašistične oblasti ukinile slovenske šole na Primorskem. To je okvir Aninega šolanja; vir ne pove, v katerem jeziku je sama poslušala predavanja."
+        },
+        {
+          "it": "Secondo il saggio, da ragazza Ana frequentò l’Istituto imperiale-regio di ostetricia a Trieste verso la fine dell’Ottocento e ottenne il diploma dopo un esame davanti alla commissione. La didascalia di una fotografia di corso, a p. 72, la identifica nella seconda fila, sesta da sinistra. La stessa didascalia data la foto solo in modo approssimativo e dice che fu probabilmente scattata dopo il conseguimento dei diplomi.",
+          "en": "According to the article, Ana attended Trieste’s Imperial-Royal Midwifery Institute as a young woman, towards the end of the nineteenth century, and received a diploma after an examination before the committee. The caption to a course photograph on p. 72 identifies her in the second row, sixth from the left. The caption dates the photograph only approximately and says it was probably taken after the diplomas had been awarded.",
+          "sl": "Po članku je Ana kot dekle konec 19. stoletja obiskovala Cesarsko-kraljevo babiško učilišče v Trstu in po izpitu pred komisijo dobila diplomo. Napis pod fotografijo tečaja na str. 72 jo prepoznava v drugi vrsti, šesto z leve. Čas nastanka fotografije je določen le približno; po napisu je bila verjetno posneta po podelitvi diplom."
+        },
+        {
+          "it": "Ana nacque il 10 febbraio 1882 a Godignano, vicino a Duttogliano. Dopo il matrimonio con Ivan Milkovič visse a Banne. Lavorò per più di quarant’anni anche a Conconello e a Fernetti. Se un parto a Fernetti la tratteneva fino a tarda notte, si fermava a dormire in paese.",
+          "en": "Ana was born on 10 February 1882 in Godnje / Godignano, near Dutovlje / Duttogliano. After marrying Ivan Milkovič she lived in Banne / Bani. For over forty years she also worked in Conconello / Ferlugi and Fernetti / Fernetiči. If her work at a birth in Fernetti kept her there late at night, she slept in the village.",
+          "sl": "Ana se je rodila 10. februarja 1882 v Godnjah pri Dutovljah. Po poroki z Ivanom Milkovičem je živela na Banih. Več kot štirideset let je pomagala družinam tudi v Ferlugih in Fernetičih. Kadar je v Fernetičih ob porodu ostala pozno v noč, je tam prespala."
+        },
+        {
+          "it": "Nel dialetto locale era chiamata šantla, un nome che l’autrice collega al rapporto di fiducia e di vicinanza tra la levatrice, le madri e i bambini. I racconti la ricordano anche come Ančka. La parola descrive una relazione sociale attestata dalle memorie raccolte; non è un titolo professionale riportato su un diploma.",
+          "en": "In local speech she was called šantla, a name the author connects with the trust and closeness between the midwife, mothers and children. The recollections also call her Ančka. The term describes a social relationship recorded in memories; it is not a professional title shown on a diploma.",
+          "sl": "V krajevnem govoru so jo imenovali šantla, kar avtorica povezuje z zaupanjem in bližino med babico, materami in otroki. V spominih se pojavlja tudi kot Ančka. Izraz označuje družbeni odnos, o katerem pričajo spomini; ne gre za strokovni naziv na diplomi."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=3"
+        ],
+        [
+          "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=2",
+          "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=4"
+        ],
+        [
+          "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=4",
+          "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=13",
+          "https://www.parlamento.it/service/PDF/PDFServer/DF/323591.pdf#page=21"
+        ],
+        [
+          "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=1"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "kovacic-1997-p71",
+          "title": "Porodna babica šantla Ana iz okolice Trsta in njena zapuščina",
+          "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=1",
+          "by": {
+            "it": "Kristina Kovačič · Slovenski etnografski muzej",
+            "en": "Kristina Kovačič · Slovene Ethnographic Museum",
+            "sl": "Kristina Kovačič · Slovenski etnografski muzej"
+          },
+          "date": {
+            "it": "Etnolog 7 (1997), p. 71",
+            "en": "Etnolog 7 (1997), p. 71",
+            "sl": "Etnolog 7 (1997), str. 71"
+          },
+          "detail": {
+            "it": "Spiega il termine locale šantla e il suo legame con la relazione tra levatrice, madre e neonato.",
+            "en": "Explains the local term šantla and its connection with the relationship between midwife, mother and child.",
+            "sl": "Pojasnjuje krajevni izraz šantla in njegovo povezavo z odnosom med babico, materjo in otrokom."
+          }
+        },
+        {
+          "id": "kovacic-1997-p71-73",
+          "title": "Porodna babica šantla Ana iz okolice Trsta in njena zapuščina",
+          "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=3",
+          "by": {
+            "it": "Kristina Kovačič · Slovenski etnografski muzej",
+            "en": "Kristina Kovačič · Slovene Ethnographic Museum",
+            "sl": "Kristina Kovačič · Slovenski etnografski muzej"
+          },
+          "date": {
+            "it": "Etnolog 7 (1997), pp. 71–73",
+            "en": "Etnolog 7 (1997), pp. 71–73",
+            "sl": "Etnolog 7 (1997), str. 71–73"
+          },
+          "detail": {
+            "it": "Quadro storico della scuola per levatrici di Trieste, dei corsi in italiano e sloveno e del significato locale di šantla. L’articolo presenta l’uso dello sloveno fino al 1924 come probabile.",
+            "en": "Historical outline of Trieste’s midwifery school, its Italian- and Slovene-language courses, and the local meaning of šantla. The article presents Slovene instruction through 1924 as probable.",
+            "sl": "Zgodovinski oris tržaške babiške šole, pouka v italijanščini in slovenščini ter krajevnega pomena izraza šantla. Članek pouk v slovenščini do leta 1924 navaja kot verjeten."
+          }
+        },
+        {
+          "id": "kovacic-1997-p72",
+          "title": "Porodna babica šantla Ana iz okolice Trsta in njena zapuščina",
+          "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=2",
+          "by": {
+            "it": "Kristina Kovačič · Slovenski etnografski muzej",
+            "en": "Kristina Kovačič · Slovene Ethnographic Museum",
+            "sl": "Kristina Kovačič · Slovenski etnografski muzej"
+          },
+          "date": {
+            "it": "Etnolog 7 (1997), p. 72",
+            "en": "Etnolog 7 (1997), p. 72",
+            "sl": "Etnolog 7 (1997), str. 72"
+          },
+          "detail": {
+            "it": "Didascalia della fotografia delle allieve e dell’insegnante del corso di ostetricia a Trieste; identifica Ana Slavec e qualifica come probabile la datazione successiva al diploma.",
+            "en": "Caption to a photograph of midwifery students and their teacher in Trieste; it identifies Ana Slavec and describes the post-diploma dating as probable.",
+            "sl": "Napis k fotografiji tečajnic in predavateljice babiškega tečaja v Trstu; Ano Slavec prepoznava in čas po diplomi označuje kot verjeten."
+          }
+        },
+        {
+          "id": "kovacic-1997-p74",
+          "title": "Porodna babica šantla Ana iz okolice Trsta in njena zapuščina",
+          "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=4",
+          "by": {
+            "it": "Kristina Kovačič · Slovenski etnografski muzej",
+            "en": "Kristina Kovačič · Slovene Ethnographic Museum",
+            "sl": "Kristina Kovačič · Slovenski etnografski muzej"
+          },
+          "date": {
+            "it": "Etnolog 7 (1997), p. 74",
+            "en": "Etnolog 7 (1997), p. 74",
+            "sl": "Etnolog 7 (1997), str. 74"
+          },
+          "detail": {
+            "it": "Pagina 74. L’autrice ricostruisce il lavoro di Ana e riporta ricordi delle visite dopo la nascita.",
+            "en": "Page 74. The author reconstructs Ana’s work and records villagers’ recollections of her visits after a birth.",
+            "sl": "Stran 74. Avtorica opisuje Anino delo ter navaja spomine domačinov na njene obiske po porodu."
+          }
+        },
+        {
+          "id": "kovacic-1997-p83",
+          "title": "Porodna babica šantla Ana iz okolice Trsta in njena zapuščina",
+          "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=13",
+          "by": {
+            "it": "Kristina Kovačič · Slovenski etnografski muzej",
+            "en": "Kristina Kovačič · Slovene Ethnographic Museum",
+            "sl": "Kristina Kovačič · Slovenski etnografski muzej"
+          },
+          "date": {
+            "it": "Etnolog 7 (1997), p. 83, sintesi in inglese",
+            "en": "Etnolog 7 (1997), p. 83, English summary",
+            "sl": "Etnolog 7 (1997), str. 83, angleški povzetek"
+          },
+          "detail": {
+            "it": "L’abstract conferma i tre villaggi Bani, Ferlugi e Fernetiči e descrive l’attività di Ana Slavec fino a metà Novecento.",
+            "en": "The abstract names the three villages Bani, Ferlugi and Fernetiči and describes Ana Slavec’s work as continuing until the mid-twentieth century.",
+            "sl": "Povzetek navaja vasi Bani, Ferlugi in Fernetiči ter Anino delo umešča do sredine 20. stoletja."
+          }
+        },
+        {
+          "title": "Comune di Sesana / Opština Sežana",
+          "url": "https://www.parlamento.it/service/PDF/PDFServer/DF/323591.pdf#page=21",
+          "by": "Senato della Repubblica",
+          "detail": {
+            "it": "L’elenco dei toponimi affianca Godignano a Godnje e Duttogliano a Dutovlje.",
+            "en": "The place-name list pairs Godignano with Godnje and Duttogliano with Dutovlje.",
+            "sl": "V seznamu krajevnih imen sta navedena para Godnje in Godignano ter Dutovlje in Duttogliano."
+          }
+        }
+      ],
+      "yearsLabel": {
+        "it": "La scuola dal 1815. Ana alla fine dell’Ottocento",
+        "en": "The school from 1815. Ana in the late nineteenth century",
+        "sl": "Šola od leta 1815. Ana ob koncu 19. stoletja"
+      }
+    },
+    {
+      "id": "ana-slavec-carte-e-memoria",
+      "placeId": "banne",
+      "otherPlaceIds": [],
+      "years": "1880–1997",
+      "people": [
+        "ana-slavec"
+      ],
+      "title": {
+        "it": "Carte di lavoro, memorie e una fotografia di diploma",
+        "en": "Work papers, recollections and a diploma photograph",
+        "sl": "Delovni zapiski, spomini in fotografija diplome"
+      },
+      "paragraphs": [
+        {
+          "it": "Nella vecchia casa di Ana si erano conservati un registro delle nascite, quaderni di scuola e fotografie. Kovačič li esaminò per il suo articolo del 1997. Il registro serviva a ricostruire il lavoro quotidiano. Nei quaderni si riconoscevano gli esercizi e gli appunti con cui Ana aveva imparato il mestiere.",
+          "en": "A birth register, school notebooks and photographs had survived in Ana’s old house. Kovačič examined them for her 1997 article. The register recorded her working life. The notebooks preserved the exercises and notes through which she had learned her trade.",
+          "sl": "V Anini nekdanji hiši so se ohranili porodni zapisnik, šolski zvezki in fotografije. Kovačič jih je pregledala za članek, ki je izšel leta 1997. Zapisnik priča o Aninem vsakdanjem delu, zvezki pa so ohranili vaje in zapiske iz časa njenega šolanja."
+        },
+        {
+          "it": "In una fotografia del settembre 1939 Ana è a un battesimo a Banne. La didascalia dà due indicazioni distinte: il nome della madrina e quello della levatrice, «šantla Ančka». Un’immagine diversa, riprodotta a pagina 75, mostra un diploma del 1909. Il nome scritto nella didascalia è quello di Antonija Čuk di Trebiciano, un’altra levatrice del Carso.",
+          "en": "Ana appears in a photograph taken at a baptism in Banne / Bani in September 1939. The caption identifies the godmother and the midwife separately, calling Ana “šantla Ančka”. A different illustration, on page 75, shows a diploma dated 1909. Its caption names Antonija Čuk from Trebče / Trebiciano, another Karst midwife.",
+          "sl": "Na fotografiji s krsta na Banih septembra 1939 je tudi Ana. Podpis pod fotografijo posebej poimenuje botro in babico, »šantlo Ančko«. Na strani 75 je objavljena druga podoba, diploma iz leta 1909. Podpis jo pripisuje Antoniji Čuk iz Trebč, drugi kraški babici."
+        },
+        {
+          "it": "Gli appunti rimandavano per numero di pagina a un manuale che nel 1997 era ormai introvabile. Kovačič indicò due libri possibili. Benvenuto Banelli aveva pubblicato a Trieste nel 1880 un breve manuale in sloveno. Nel 1886 a Lubiana era uscita l’opera illustrata di Alojz Valenta. Si possono confrontare i due titoli nei cataloghi di Gorizia e di Lubiana. Per stabilire quale avesse usato Ana servirebbe un altro riscontro.",
+          "en": "The notebooks gave page references to a manual that could no longer be traced in 1997. Kovačič suggested two possibilities. Benvenuto Banelli had published a short Slovene manual in Trieste / Trst in 1880. Alojz Valenta’s illustrated book appeared in Ljubljana / Lubiana in 1886. The catalogues in Gorizia / Gorica and Ljubljana / Lubiana describe both titles. Identifying the one Ana used would require further evidence.",
+          "sl": "V zapiskih so bile navedene strani priročnika, ki mu leta 1997 niso več prišli na sled. Kovačič je predlagala dve možnosti. Benvenuto Banelli je leta 1880 v Trstu izdal kratek priročnik v slovenščini. Leta 1886 je v Ljubljani izšla ilustrirana knjiga Alojza Valente. Oba naslova je mogoče primerjati v goriškem in ljubljanskem katalogu. Za zanesljivo ugotovitev, katerega je uporabljala Ana, bi potrebovali še dodaten vir."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=5",
+          "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=12"
+        ],
+        [
+          "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=11",
+          "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=5"
+        ],
+        [
+          "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=5",
+          "https://www.isontina.beniculturali.it/getFile.php?id=3574#page=92",
+          "https://www.dlib.si/details/URN%3ANBN%3ASI%3ADOC-1KHPILLE"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "kovacic-1997-p75",
+          "title": "Porodna babica šantla Ana iz okolice Trsta in njena zapuščina",
+          "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=5",
+          "by": {
+            "it": "Kristina Kovačič · Slovenski etnografski muzej",
+            "en": "Kristina Kovačič · Slovene Ethnographic Museum",
+            "sl": "Kristina Kovačič · Slovenski etnografski muzej"
+          },
+          "date": {
+            "it": "Etnolog 7 (1997), p. 75",
+            "en": "Etnolog 7 (1997), p. 75",
+            "sl": "Etnolog 7 (1997), str. 75"
+          },
+          "detail": {
+            "it": "Pagina 75. In alto compare il diploma di Antonija Čuk. Sotto, Kovačič descrive i quaderni e il registro conservati nella vecchia casa di Ana.",
+            "en": "Page 75. Antonija Čuk’s diploma appears at the top. Below it Kovačič describes the notebooks and register kept in Ana’s old house.",
+            "sl": "Stran 75. Zgoraj je diploma Antonije Čuk. Pod njo Kovačič opisuje zvezke in zapisnik iz Anine nekdanje hiše."
+          }
+        },
+        {
+          "id": "kovacic-1997-p82",
+          "title": "Porodna babica šantla Ana iz okolice Trsta in njena zapuščina",
+          "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=12",
+          "by": {
+            "it": "Kristina Kovačič · Slovenski etnografski muzej",
+            "en": "Kristina Kovačič · Slovene Ethnographic Museum",
+            "sl": "Kristina Kovačič · Slovenski etnografski muzej"
+          },
+          "date": {
+            "it": "Etnolog 7 (1997), p. 82",
+            "en": "Etnolog 7 (1997), p. 82",
+            "sl": "Etnolog 7 (1997), str. 82"
+          },
+          "detail": {
+            "it": "La bibliografia dell’articolo identifica l’archivio familiare di Ana Slavec Milkovič e ne indica il custode, Giorgio Bommarco; questo riferimento non prova che ogni oggetto descritto a p. 75 fosse nella stessa custodia.",
+            "en": "The article bibliography identifies Ana Slavec Milkovič’s family archive and names its custodian, Giorgio Bommarco; this does not prove that every item described on p. 75 was held by the same person.",
+            "sl": "Bibliografija članka navede družinski arhiv Ane Slavec Milkovič in njegovega hranitelja Giorgia Bommarca; to ne dokazuje, da je bila pri isti osebi tudi vsaka listina, opisana na str. 75."
+          }
+        },
+        {
+          "id": "kovacic-1997-p81",
+          "title": "Porodna babica šantla Ana iz okolice Trsta in njena zapuščina",
+          "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=11",
+          "by": {
+            "it": "Kristina Kovačič · Slovenski etnografski muzej",
+            "en": "Kristina Kovačič · Slovene Ethnographic Museum",
+            "sl": "Kristina Kovačič · Slovenski etnografski muzej"
+          },
+          "date": {
+            "it": "Etnolog 7 (1997), p. 81",
+            "en": "Etnolog 7 (1997), p. 81",
+            "sl": "Etnolog 7 (1997), str. 81"
+          },
+          "detail": {
+            "it": "Pagina 81. La didascalia della fotografia di un battesimo del settembre 1939 identifica la levatrice e la madrina.",
+            "en": "Page 81. The caption to a photograph of a baptism in September 1939 identifies the midwife and the godmother.",
+            "sl": "Stran 81. Podpis pod fotografijo krsta septembra 1939 imenuje babico in botro."
+          }
+        },
+        {
+          "id": "isontina-banelli-1880",
+          "title": "Registro topografico analitico",
+          "url": "https://www.isontina.beniculturali.it/getFile.php?id=3574#page=92",
+          "by": {
+            "it": "Biblioteca statale Isontina, Gorizia · catalogo SebinaOpenLibrary",
+            "en": "Isontina State Library, Gorizia · SebinaOpenLibrary catalogue",
+            "sl": "Državna knjižnica Isontina v Gorici · katalog SebinaOpenLibrary"
+          },
+          "date": {
+            "it": "Estratto del catalogo generato il 4 aprile 2017, p. 92",
+            "en": "Catalogue extract generated on 4 April 2017, p. 92",
+            "sl": "Izpis iz kataloga z dne 4. aprila 2017, str. 92"
+          },
+          "detail": {
+            "it": "La scheda bibliografica registra Benvenuto Banelli, Kratek poduk o pravem babičevanju, Trieste: Amati, 1880, 103 pp., illustrato; inventario 19842, collocazione Slavica I.00 01061. È un record di catalogo, non una scansione né una licenza di riuso.",
+            "en": "The catalogue record lists Benvenuto Banelli, Kratek poduk o pravem babičevanju, Trieste: Amati, 1880, 103 pages, illustrated; inventory 19842, shelf mark Slavica I.00 01061. This is a catalogue record, not a scan or a reuse licence.",
+            "sl": "Kataložni zapis navaja Benvenuta Banellija, *Kratek poduk o pravem babičevanju*, Trst: Amati, 1880, 103 strani, ilustrirano; inventarna številka 19842, signatura Slavica I.00 01061. Gre za katalogni zapis, ne za digitalni faksimile ali dovoljenje za ponovno uporabo."
+          }
+        },
+        {
+          "id": "dlib-valenta-1886-record",
+          "title": "Učna knjiga za babice o porodoslovji : s 34 podobami",
+          "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3ADOC-1KHPILLE",
+          "by": {
+            "it": "Alojz Valenta · Narodna in univerzitetna knjižnica, dLib.si",
+            "en": "Alojz Valenta · National and University Library of Slovenia, dLib.si",
+            "sl": "Alojz Valenta · Narodna in univerzitetna knjižnica, dLib.si"
+          },
+          "date": {
+            "it": "Ljubljana, 1886; record digitale pubblicato il 19 luglio 2023",
+            "en": "Ljubljana, 1886; digital record published 19 July 2023",
+            "sl": "Ljubljana, 1886; digitalni zapis objavljen 19. julija 2023"
+          },
+          "detail": {
+            "it": "Edizione del 1886, con 34 illustrazioni. La Biblioteca nazionale e universitaria slovena conserva la copia digitalizzata e la identifica con il Public Domain Mark.",
+            "en": "The 1886 edition has 34 illustrations. The National and University Library of Slovenia holds the digitised copy and labels it with the Public Domain Mark.",
+            "sl": "Izdaja iz leta 1886 s 34 ilustracijami. Narodna in univerzitetna knjižnica hrani digitaliziran izvod in ga označuje kot javno domeno."
+          },
+          "license": "Public Domain Mark 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "ana-slavec",
+      "name": "Ana Slavec Milkovič",
+      "placeId": "banne",
+      "era": "impero",
+      "when": "1882–1939",
+      "publishedOn": "2026-12-03",
+      "place": {
+        "it": "Banne e Trieste",
+        "en": "Banne / Bani and Trieste / Trst",
+        "sl": "Bani in Trst"
+      },
+      "title": {
+        "it": "Ana Slavec Milkovič, levatrice sul Carso triestino",
+        "en": "Ana Slavec Milkovič, a midwife in the Trieste Karst",
+        "sl": "Ana Slavec Milkovič, babica na Tržaškem Krasu"
+      },
+      "intro": {
+        "it": "Se il lavoro la tratteneva a Fernetti fino a tarda notte, Ana Slavec dormiva in paese. Una fotografia di corso, un registro e i racconti raccolti da Kristina Kovačič permettono di seguire questa levatrice da una scuola di Trieste alle case del Carso.",
+        "en": "When work kept her in Fernetti / Fernetiči until late, Ana Slavec slept in the village. A class photograph, a register and accounts collected by Kristina Kovačič trace this midwife from a school in Trieste / Trst to homes across the Karst.",
+        "sl": "Kadar je Ana Slavec zaradi dela ostala v Fernetičih pozno v noč, je tam prespala. Fotografija tečajnic, register in pripovedi, ki jih je zbrala Kristina Kovačič, spremljajo njeno pot iz tržaške babiške šole na domove kraških družin."
+      },
+      "headings": [
+        {
+          "it": "Il fazzoletto nella fotografia di corso",
+          "en": "The scarf in the class photograph",
+          "sl": "Ruta na fotografiji tečajnic"
+        },
+        {
+          "it": "Dalla casa al battesimo",
+          "en": "From the family home to the baptism",
+          "sl": "Od doma do krsta"
+        },
+        {
+          "it": "Un registro e un quaderno",
+          "en": "A register and an exercise book",
+          "sl": "Register in zvezek"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Alla scuola per levatrici di Trieste le lezioni si tenevano in italiano e in sloveno. Ana, nata a Godignano nel 1882, vi studiò verso la fine del secolo e superò l’esame. In una fotografia pubblicata dall’etnografa Kristina Kovačič, è la sesta da sinistra nella seconda fila. Porta un fazzoletto di seta sulle spalle. La didascalia suggerisce che le corsiste abbiano posato dopo il diploma.",
+          "en": "The midwifery school in Trieste / Trst offered classes in Italian and Slovene. Born in Godnje / Godignano in 1882, Ana studied there towards the end of the century and passed her examination. In a photograph published by ethnographer Kristina Kovačič she stands sixth from the left in the second row, wearing a silk scarf over her shoulders. The caption suggests the women posed after qualifying.",
+          "sl": "V tržaški babiški šoli so poučevali v italijanščini in slovenščini. Ana, rojena leta 1882 v Godnjah, je ob koncu stoletja tam opravila šolanje in izpit. Na fotografiji, ki jo je objavila Kristina Kovačič, je šesta z leve v drugi vrsti. Čez ramena ima svileno ruto. Po navedbi v podnapisu je fotografija verjetno nastala po podelitvi diplom."
+        },
+        {
+          "it": "Dopo il matrimonio con Ivan Milkovič abitò a Banne. Per più di quarant’anni raggiunse anche le famiglie di Conconello e Fernetti. Secondo i ricordi raccolti in paese, nei giorni successivi a una nascita tornava a trovare la madre. Chi non poteva pagarla in denaro le offriva un cesto di prodotti della casa. Una fotografia del settembre 1939 la mostra a un battesimo a Banne. La didascalia indica separatamente la madrina e Ana, chiamata «šantla Ančka».",
+          "en": "After marrying Ivan Milkovič, she lived in Banne / Bani. For over forty years she also attended families in Conconello / Ferlugi and Fernetti / Fernetiči. In villagers’ recollections she returned to visit the mother in the days following a birth. Families who could not pay in cash offered a basket of produce. A photograph taken at a baptism in Banne in September 1939 names the godmother and the midwife separately in its caption. Ana appears there as “šantla Ančka”.",
+          "sl": "Po poroki z Ivanom Milkovičem je živela na Banih. Več kot štiri desetletja je obiskovala tudi družine v Ferlugih in Fernetičih. Domačini so se spominjali, da je po rojstvu še prihajala k materi. Kdor ni mogel plačati v denarju, ji je dal pleten koš domačih dobrot. Na fotografiji s krsta na Banih septembra 1939 sta v podnapisu posebej navedeni krstna botra in babica, ki jo zapis imenuje »šantla Ančka«."
+        },
+        {
+          "it": "Nel 1997 Kovačič descrisse le carte ritrovate nella vecchia casa di Ana. Il registro serviva a tenere memoria delle nascite seguite. Un quaderno conteneva appunti di scuola. Alcuni numeri di pagina rimandavano a un manuale che l’autrice non riuscì più a rintracciare. Poté proporre due titoli possibili, pubblicati nel 1880 e nel 1886. Quei numeri, da soli, lasciano aperta la scelta.",
+          "en": "In 1997 Kovačič described papers found in Ana’s former home. A register recorded births she had attended. An exercise book contained notes from her studies, including page numbers referring to a manual that Kovačič could no longer locate. She suggested two possible books, published in 1880 and 1886. The references alone do not tell us which Ana used.",
+          "sl": "Leta 1997 je Kovačič opisala zapuščino iz Anine nekdanje hiše. V register je babica vpisovala porode, pri katerih je pomagala. V šolskem zvezku so tudi številke strani iz učbenika, ki ga avtorica raziskave ni več izsledila. Omenila je dva mogoča priročnika, izdana leta 1880 in 1886. Iz zapisanih številk ni mogoče razbrati, kateri je bil Anin."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=2",
+          "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=3",
+          "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=4",
+          "https://www.parlamento.it/service/PDF/PDFServer/DF/323591.pdf#page=21"
+        ],
+        [
+          "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=4",
+          "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=11"
+        ],
+        [
+          "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=5",
+          "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=12"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "kovacic-1997-p72",
+          "title": "Porodna babica šantla Ana iz okolice Trsta in njena zapuščina",
+          "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=2",
+          "by": {
+            "it": "Kristina Kovačič · Slovenski etnografski muzej",
+            "en": "Kristina Kovačič · Slovene Ethnographic Museum",
+            "sl": "Kristina Kovačič · Slovenski etnografski muzej"
+          },
+          "date": {
+            "it": "Etnolog 7 (1997), p. 72",
+            "en": "Etnolog 7 (1997), p. 72",
+            "sl": "Etnolog 7 (1997), str. 72"
+          },
+          "detail": {
+            "it": "La didascalia identifica Ana Slavec nella fotografia del corso; la riproduzione non ha una licenza di riuso individuata.",
+            "en": "The caption identifies Ana Slavec in the course photograph; no reuse licence for the reproduction was identified.",
+            "sl": "Napis Ano Slavec prepoznava na fotografiji tečaja; licenca za ponovno uporabo fotografije ni bila ugotovljena."
+          }
+        },
+        {
+          "id": "kovacic-1997-p73",
+          "title": "Porodna babica šantla Ana iz okolice Trsta in njena zapuščina",
+          "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=3",
+          "by": {
+            "it": "Kristina Kovačič · Slovenski etnografski muzej",
+            "en": "Kristina Kovačič · Slovene Ethnographic Museum",
+            "sl": "Kristina Kovačič · Slovenski etnografski muzej"
+          },
+          "date": {
+            "it": "Etnolog 7 (1997), p. 73",
+            "en": "Etnolog 7 (1997), p. 73",
+            "sl": "Etnolog 7 (1997), str. 73"
+          },
+          "detail": {
+            "it": "Riferimento alla fondazione della scuola di Trieste e ai corsi in italiano e sloveno.",
+            "en": "Passage on the founding of the Trieste school and its Italian- and Slovene-language courses.",
+            "sl": "Odlomek o ustanovitvi tržaške šole in pouku v italijanščini in slovenščini."
+          }
+        },
+        {
+          "id": "kovacic-1997-p74",
+          "title": "Porodna babica šantla Ana iz okolice Trsta in njena zapuščina",
+          "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=4",
+          "by": {
+            "it": "Kristina Kovačič · Slovenski etnografski muzej",
+            "en": "Kristina Kovačič · Slovene Ethnographic Museum",
+            "sl": "Kristina Kovačič · Slovenski etnografski muzej"
+          },
+          "date": {
+            "it": "Etnolog 7 (1997), p. 74",
+            "en": "Etnolog 7 (1997), p. 74",
+            "sl": "Etnolog 7 (1997), str. 74"
+          },
+          "detail": {
+            "it": "Pagina 74. L’autrice ricostruisce il lavoro di Ana e riporta ricordi delle visite dopo la nascita.",
+            "en": "Page 74. The author reconstructs Ana’s work and records villagers’ recollections of her visits after a birth.",
+            "sl": "Stran 74. Avtorica opisuje Anino delo ter navaja spomine domačinov na njene obiske po porodu."
+          }
+        },
+        {
+          "title": "Comune di Sesana / Opština Sežana",
+          "url": "https://www.parlamento.it/service/PDF/PDFServer/DF/323591.pdf#page=21",
+          "by": "Senato della Repubblica",
+          "detail": {
+            "it": "L’elenco dei toponimi affianca Godignano a Godnje e Duttogliano a Dutovlje.",
+            "en": "The place-name list pairs Godignano with Godnje and Duttogliano with Dutovlje.",
+            "sl": "V seznamu krajevnih imen sta navedena para Godnje in Godignano ter Dutovlje in Duttogliano."
+          }
+        },
+        {
+          "id": "kovacic-1997-p81",
+          "title": "Porodna babica šantla Ana iz okolice Trsta in njena zapuščina",
+          "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=11",
+          "by": {
+            "it": "Kristina Kovačič · Slovenski etnografski muzej",
+            "en": "Kristina Kovačič · Slovene Ethnographic Museum",
+            "sl": "Kristina Kovačič · Slovenski etnografski muzej"
+          },
+          "date": {
+            "it": "Etnolog 7 (1997), p. 81",
+            "en": "Etnolog 7 (1997), p. 81",
+            "sl": "Etnolog 7 (1997), str. 81"
+          },
+          "detail": {
+            "it": "Pagina 81. La didascalia della fotografia di un battesimo del settembre 1939 identifica la levatrice e la madrina.",
+            "en": "Page 81. The caption to a photograph of a baptism in September 1939 identifies the midwife and the godmother.",
+            "sl": "Stran 81. Podpis pod fotografijo krsta septembra 1939 imenuje babico in botro."
+          }
+        },
+        {
+          "id": "kovacic-1997-p75-81",
+          "title": "Porodna babica šantla Ana iz okolice Trsta in njena zapuščina",
+          "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=5",
+          "by": {
+            "it": "Kristina Kovačič · Slovenski etnografski muzej",
+            "en": "Kristina Kovačič · Slovene Ethnographic Museum",
+            "sl": "Kristina Kovačič · Slovenski etnografski muzej"
+          },
+          "date": {
+            "it": "Etnolog 7 (1997), pp. 75–81",
+            "en": "Etnolog 7 (1997), pp. 75–81",
+            "sl": "Etnolog 7 (1997), str. 75–81"
+          },
+          "detail": {
+            "it": "Pagina 75. In alto compare il diploma di Antonija Čuk. Sotto, Kovačič descrive i quaderni e il registro conservati nella vecchia casa di Ana.",
+            "en": "Page 75. Antonija Čuk’s diploma appears at the top. Below it Kovačič describes the notebooks and register kept in Ana’s old house.",
+            "sl": "Stran 75. Zgoraj je diploma Antonije Čuk. Pod njo Kovačič opisuje zvezke in zapisnik iz Anine nekdanje hiše."
+          }
+        },
+        {
+          "id": "kovacic-1997-p82",
+          "title": "Porodna babica šantla Ana iz okolice Trsta in njena zapuščina",
+          "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=12",
+          "by": {
+            "it": "Kristina Kovačič · Slovenski etnografski muzej",
+            "en": "Kristina Kovačič · Slovene Ethnographic Museum",
+            "sl": "Kristina Kovačič · Slovenski etnografski muzej"
+          },
+          "date": {
+            "it": "Etnolog 7 (1997), p. 82",
+            "en": "Etnolog 7 (1997), p. 82",
+            "sl": "Etnolog 7 (1997), str. 82"
+          },
+          "detail": {
+            "it": "La bibliografia dell’articolo identifica l’archivio familiare di Ana Slavec Milkovič e ne indica il custode, Giorgio Bommarco; questo riferimento non prova che ogni oggetto descritto a p. 75 fosse nella stessa custodia.",
+            "en": "The article bibliography identifies Ana Slavec Milkovič’s family archive and names its custodian, Giorgio Bommarco; this does not prove that every item described on p. 75 was held by the same person.",
+            "sl": "Bibliografija članka navede družinski arhiv Ane Slavec Milkovič in njegovega hranitelja Giorgia Bommarca; to ne dokazuje, da je bila pri isti osebi tudi vsaka listina, opisana na str. 75."
+          }
+        }
+      ],
+      "otherPlaceIds": [
+        "trieste"
+      ],
+      "whenLabel": {
+        "it": "Nata nel 1882 · documentata ancora nel 1939",
+        "en": "Born 1882 · documented in 1939",
+        "sl": "Rojena leta 1882 · izpričana tudi leta 1939"
+      },
+      "record": {
+        "title": {
+          "it": "La fotografia del corso",
+          "en": "The class photograph",
+          "sl": "Fotografija tečajnic"
+        },
+        "body": {
+          "it": "A pagina 72 del saggio la didascalia identifica Ana, la posizione nella fila e il fazzoletto di seta. A pagina 75 il diploma del 1909 porta il nome di un’altra levatrice di Trebiciano, Antonija Čuk.",
+          "en": "The caption on page 72 identifies Ana, her position in the row and her silk scarf. On page 75 the 1909 diploma belongs to another midwife from Trebiciano / Trebče, Antonija Čuk.",
+          "sl": "Podnapis na strani 72 navaja Anino ime, mesto v vrsti in svileno ruto. Diploma iz leta 1909 na strani 75 pripada drugi babici, Antoniji Čuk iz Trebč."
+        },
+        "sourceUrl": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=2"
+      }
+    }
+  ]
+}

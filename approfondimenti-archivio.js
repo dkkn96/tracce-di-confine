@@ -32,7 +32,7 @@
       by: "La nuova Voce Giuliana, n. 339, p. 3",
       date: "16 febbraio 2016",
       origin: "Il programma annuncia la mostra “Geppino Micheletti. L’eroe della tragedia di Vergarolla” dall’11 al 29 febbraio 2016 al Civico Museo della Civiltà Istriana, Fiumana e Dalmata, via Torino 8, Trieste.",
-      url: "https://www.associazionedellecomunitaistriane.it/vocegiuliana/archivio2016/339.pdf#page=3",
+      url: "https://obhettototnegscvxczg.supabase.volcanostudio.it/storage/v1/object/public/images/items/42918932-6f65-4e58-8cc8-2115a453d161/003-16-febbraio-2016.pdf#page=3",
       link: "Apri il programma del 2016, p. 3"
     },
     "micheletti_irci_delbello_2016": {
@@ -48,7 +48,7 @@
       by: "La nuova Voce Giuliana, n. 349, p. 5",
       date: "16 luglio 2016",
       origin: "La cronaca ricorda che la mostra si tenne nel febbraio 2016, identifica Piero Delbello come ideatore e curatore e riferisce che Sergio Sergas recuperò i materiali della famiglia Micheletti usati per l’allestimento.",
-      url: "https://www.associazionedellecomunitaistriane.it/vocegiuliana/archivio2016/349.pdf#page=5",
+      url: "https://obhettototnegscvxczg.supabase.volcanostudio.it/storage/v1/object/public/images/items/42918932-6f65-4e58-8cc8-2115a453d161/013-16-luglio-2016.pdf#page=5",
       link: "Leggi la cronaca del 2016, p. 5"
     },
     "micheletti_ambasciata_zagabria_2026": {

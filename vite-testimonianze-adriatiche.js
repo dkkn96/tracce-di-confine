@@ -59,7 +59,7 @@ Object.assign(sources, {
     by:"Erminia Dionis Bernobi · La nuova Voce Giuliana, n. 373",
     date:"16 maggio 2018, pp. 1–2 · biografia in prima persona a p. 1",
     origin:"Il testo autobiografico fu pubblicato in occasione della consegna della Medaglia bronzea della Città di Trieste. La pagina precisa che la biografia, scritta di suo pugno, venne letta integralmente dal sindaco. Erminia indica Santa Domenica di Visinada, la data di nascita del 15 aprile 1931 e la notte del 24 agosto 1946 come data della partenza. La data è quella riferita dalla testimone.",
-    url:"https://www.associazionedellecomunitaistriane.it/wp-content/uploads/2018/09/Voce-Giuliana-373-maggio-bassa.pdf#page=1",link:"Leggi la biografia firmata da Erminia (PDF, pp. 1–2)"
+    url:"https://obhettototnegscvxczg.supabase.volcanostudio.it/storage/v1/object/public/images/items/42918932-6f65-4e58-8cc8-2115a453d161/005-16-maggio-2018.pdf#page=1",link:"Leggi la biografia firmata da Erminia (PDF, pp. 1–2)"
   },
   "dionis-consiglio-regionale": {
     title:"Giorno del Ricordo. La testimonianza di Erminia Dionis Bernobi in Consiglio regionale",
@@ -87,7 +87,7 @@ Object.assign(sources, {
     by:"La nuova Voce Giuliana, n. 416",
     date:"16 gennaio 2021, p. 7",
     origin:"La pagina della rivista dell’Associazione delle Comunità Istriane data le nozze a Trieste e ricorda che entrambi erano nati a Santa Domenica di Visinada. Indica che la famiglia visse a Roiano, dove Erminia gestiva il proprio atelier.",
-    url:"https://www.associazionedellecomunitaistriane.it/wp-content/uploads/2021/12/La-nuova-Voce-Giuliana-n.-416-16-gennaio-2021.pdf#page=7",link:"Leggi la pagina sulle nozze e l’atelier (PDF, p. 7)"
+    url:"https://web.archive.org/web/20231025101523id_/https://www.associazionedellecomunitaistriane.it/wp-content/uploads/2021/12/La-nuova-Voce-Giuliana-n.-416-16-gennaio-2021.pdf#page=7",link:"Copia archiviata del fascicolo n. 416 (PDF, p. 7)"
   },
   "baracetti-foibe": {
     title:"Foibe: Nationalism, Revenge and Ideology in Venezia Giulia and Istria, 1943–5",

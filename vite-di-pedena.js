@@ -22,7 +22,7 @@ Object.assign(sources, {
     by:"Guido Rumici · La nuova Voce Giuliana, n. 392",
     date:"16 novembre 2019, pp. 2 e 5 · PDF pp. 1 e 4",
     origin:"Nel resoconto della ricerca Rumici dice di aver ricevuto il manoscritto da Tullio Rensi, nipote del sacerdote, e di averlo trovato scritto a posteriori, alla fine degli anni Cinquanta. La nota editoriale descrive il testo sul 1943–1948 e le modifiche della trascrizione: punteggiatura resa più chiara e correzioni di date o nomi spostate nelle note. Il contributo avverte anche che il libro non ricostruisce da solo l’intera storia di Pedena e segnala la scarsità di archivi consultabili.",
-    url:"https://www.associazionedellecomunitaistriane.it/wp-content/uploads/2021/12/La-nuova-Voce-Giuliana-n.-392-16-novembre-2019.pdf#page=4",
+    url:"https://obhettototnegscvxczg.supabase.volcanostudio.it/storage/v1/object/public/images/items/42918932-6f65-4e58-8cc8-2115a453d161/010-16-novembre-2019.pdf#page=4",
     link:"Leggi la nota editoriale e il resoconto di Rumici"
   },
   "rensi-rumici-2005": {

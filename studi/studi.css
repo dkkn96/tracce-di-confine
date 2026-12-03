@@ -27,6 +27,30 @@
 }
 .paired-editions a span { display: block; padding-block: .55rem .15rem; }
 .chapter-facsimile figure[id] { scroll-margin-block-start: 5rem; }
+.caption-index {
+  margin-block: 1.5rem;
+  padding-block: .9rem;
+  border-block: 1px solid var(--line);
+  scroll-margin-block-start: 5rem;
+}
+.caption-index summary { cursor: pointer; color: var(--green); font-weight: 650; padding-block: .45rem; }
+.caption-index label, .caption-index dt { font-weight: 650; }
+.caption-query { display: flex; flex-wrap: wrap; gap: .5rem; margin-block: .45rem; }
+.caption-query input, .caption-query button {
+  background: transparent;
+  color: inherit;
+  border: 1px solid currentColor;
+  min-height: 44px;
+  padding: .55rem .75rem;
+  font: inherit;
+}
+.caption-query input { flex: 1 1 14rem; min-width: 0; }
+.caption-query button { cursor: pointer; color: var(--green); }
+.caption-index h4 { margin: 1.4rem 0 .6rem; }
+.caption-index h4 a { color: var(--green); text-underline-offset: .2em; }
+.caption-index dl { margin: 0; }
+.caption-index dd { margin: .1rem 0 .85rem; line-height: 1.65; }
+.caption-index .caption-match { background: #ffebaa; color: #24251c; font-weight: 700; text-decoration: underline; }
 .facsimile-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1rem; margin-block-start: .35rem; }
 .facsimile-actions > a { display: inline-flex; min-height: 44px; align-items: center; font-weight: 650; }
 .facsimile-actions > .citation-feedback:not(:empty) { flex-basis: 100%; }
@@ -87,6 +111,17 @@
 .study-source-table thead th{color:var(--green);border-top:2px solid currentColor}
 .study-source-table tbody th{font-weight:500}
 .study-source-table figcaption{color:var(--mute);font-size:.92em;line-height:1.5;margin-top:.7rem}
+.study-comparison{container-type:inline-size}
+.comparison-label{display:none}
+.study-comparison th a{color:var(--green);text-underline-offset:.16em}
+@container (max-width:38rem){
+  .study-comparison :is(table,caption,tbody,tr,th,td){display:block}
+  .study-comparison thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .study-comparison tbody tr{border-top:1px solid var(--green);padding-block:.4rem .9rem}
+  .study-comparison tbody :is(th,td){padding:.3rem 0;border:0}
+  .study-comparison tbody th a{display:inline-block;padding:.55rem 0;font-size:1.08rem;font-weight:650}
+  .comparison-label{display:block;color:var(--mute);font-size:.85rem;font-weight:600}
+}
 @media (max-width:450px){.study-source-table table{font-size:.9rem}.study-source-table th,.study-source-table td{padding:.55rem .23rem}}
 .census-table{border:0;padding:0;min-width:0;margin:1.75rem 0}
 .census-table legend{font:500 1.4rem/1.2 var(--serif);margin-bottom:.65rem}
@@ -163,6 +198,11 @@
 .journey-map .sea-name.adriatic{left:36%;top:24%;transform:translate(-50%,-50%) rotate(31deg)}
 .journey-scale{position:absolute;left:5%;bottom:8%;width:11.25%;height:.3rem;border:1px solid #435f60;border-top:0}
 .journey-scale span{position:absolute;top:.35rem;left:0;white-space:nowrap;font:.66rem/1.1 var(--sans,Arial,sans-serif);color:#354b50}
+.journey-map--regional>img{aspect-ratio:var(--journey-map-ratio)}
+.journey-map--regional .journey-marker{z-index:2}
+.journey-context-marker{position:absolute;display:flex;flex-direction:column;align-items:center;gap:.12rem;transform:translate(-50%,-108%);z-index:1;pointer-events:none;color:#162e2c}
+.journey-context-marker b{background:#fffcf2;padding:.12rem .28rem;border-radius:.15rem;line-height:1.15;font-size:clamp(.65rem,1.55vw,.83rem);font-weight:600;white-space:nowrap}
+.journey-context-marker i{display:block;width:7px;height:7px;border:1.5px solid #fff9e9;border-radius:50%;background:#607a78;box-shadow:0 0 0 1px #345554}
 .name-story-index{border-block:1px solid var(--line);margin:1rem 0 1.5rem}
 .name-story-index>summary{cursor:pointer;padding:.85rem 0;font:500 clamp(1.25rem,2.4vw,1.7rem)/1.25 var(--serif)}
 .name-story-list{list-style:none;padding:.25rem 0 1rem;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1.15rem 2rem}

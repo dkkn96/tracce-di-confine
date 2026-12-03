@@ -1,0 +1,543 @@
+{
+  "id": "pola-buenos-aires",
+  "publishedOn": "2026-12-03",
+  "title": {
+    "it": "Due vicini di Pola a Buenos Aires",
+    "en": "Two neighbours from Pula / Pola meet in Buenos Aires",
+    "sl": "Puljska soseda v Buenos Airesu"
+  },
+  "intro": {
+    "it": "Dopo cinquantadue anni due vicini di via Orseolo si ritrovano a Buenos Aires. Una fotografia conserva i loro volti. Le lettere di Anita raccontano che cosa si dissero.",
+    "en": "Two neighbours from Via Orseolo meet again in Buenos Aires after fifty-two years. A photograph preserves their faces. Anita’s letters recall what they talked about.",
+    "sl": "Po dvainpetdesetih letih se nekdanja soseda iz ulice Via Orseolo srečata v Buenos Airesu. Fotografija je ohranila njuna obraza. Anitina pisma pripovedujejo, o čem sta se pogovarjala."
+  },
+  "image": {
+    "src": "assets/pola-anita-nereo.webp",
+    "width": 360,
+    "height": 536,
+    "preview": {
+      "src": "assets/pola-anita-nereo.webp",
+      "width": 360
+    },
+    "title": {
+      "it": "Anita e Nereo a Buenos Aires",
+      "en": "Anita and Nereo in Buenos Aires",
+      "sl": "Anita in Nereo v Buenos Airesu"
+    },
+    "alt": {
+      "it": "Anita Franceschini Grossi e Nereo Perusco accanto a una scala esterna a Buenos Aires.",
+      "en": "Anita Franceschini Grossi and Nereo Perusco beside an outdoor staircase in Buenos Aires.",
+      "sl": "Anita Franceschini Grossi in Nereo Perusco ob zunanjem stopnišču v Buenos Airesu."
+    },
+    "credit": {
+      "it": "Foto pubblicata con la lettera di Anita Franceschini Grossi · Arena di Pola, n. 2887, p. 2.",
+      "en": "Photograph published with Anita Franceschini Grossi’s letter · Arena di Pola, no. 2887, p. 2.",
+      "sl": "Fotografija, objavljena ob pismu Anite Franceschini Grossi · Arena di Pola, št. 2887, str. 2."
+    },
+    "creator": "Arena di Pola",
+    "url": "https://arenadipola.com/articoli/23995",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "shareSrc": "assets/pola-anita-nereo-social.jpg",
+    "shareAlt": {
+      "it": "Anita Franceschini Grossi e Nereo Perusco accanto a una scala esterna a Buenos Aires.",
+      "en": "Anita Franceschini Grossi and Nereo Perusco beside an outdoor staircase in Buenos Aires.",
+      "sl": "Anita Franceschini Grossi in Nereo Perusco ob zunanjem stopnišču v Buenos Airesu."
+    }
+  },
+  "chapters": [
+    {
+      "id": "la-lettrice",
+      "placeId": "pola",
+      "years": "1985",
+      "people": [
+        "anita-franceschini-grossi"
+      ],
+      "title": {
+        "it": "Una lettrice scrive al giornale",
+        "en": "A reader writes to the editor",
+        "sl": "Bralka piše uredniku"
+      },
+      "paragraphs": [
+        {
+          "it": "Nel 1985 Anita Franceschini Grossi scrisse al direttore dell’Arena di Pola. Sul giornale leggeva notizie, poesie e nomi di persone conosciute. Per il quarantesimo anniversario propose di riunire i versi apparsi sulle sue pagine in un libro da lasciare a chi sarebbe venuto dopo. Fece anche il nome di un poeta che ricordava, Lucio Vicario. La sua lettera si legge nella rubrica «Scrittoio».",
+          "en": "In 1985 Anita Franceschini Grossi wrote to the editor of L’Arena di Pola. Through the paper she kept up with news, read poems and found the names of people she knew. For the fortieth anniversary she proposed collecting the poems in a book for future readers. She singled out one poet she remembered, Lucio Vicario. Her letter appeared in the “Scrittoio” column.",
+          "sl": "Leta 1985 je Anita Franceschini Grossi pisala uredniku časopisa L’Arena di Pola. V njem je brala novice in pesmi ter zasledila imena ljudi, ki jih je poznala. Ob štiridesetletnici je predlagala, da bi v časopisu objavljene pesmi zbrali v knjigi za prihodnje rodove. Posebej se je spomnila pesnika Lucia Vicaria. Njeno pismo je izšlo v rubriki »Scrittoio«."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://arenadipola.com/articoli/44568"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Sempre vicini",
+          "url": "https://arenadipola.com/articoli/44568",
+          "by": "Anita Franceschini Grossi · L’Arena di Pola",
+          "date": {
+            "it": "7 settembre 1985, n. 2404, p. 7",
+            "en": "7 September 1985, no. 2404, p. 7",
+            "sl": "7. september 1985, št. 2404, str. 7"
+          },
+          "detail": {
+            "it": "Lettera firmata, nella prima colonna sotto «Scrittoio». Anita propone due titoli per un’antologia di versi degli esuli.",
+            "en": "Signed letter in the first column under “Scrittoio”. Anita suggests two possible titles for an anthology of verse by exiles.",
+            "sl": "Podpisano pismo v prvem stolpcu pod naslovom »Scrittoio«. Anita predlaga dva možna naslova za zbirko pesmi izseljencev."
+          }
+        }
+      ],
+      "facsimile": {
+        "src": "assets/pola-anita-poesie-1985.webp",
+        "width": 396,
+        "height": 1424,
+        "url": "https://arenadipola.com/articoli/44568",
+        "title": {
+          "it": "La proposta di Anita al direttore",
+          "en": "Anita’s proposal to the editor",
+          "sl": "Anitin predlog uredniku"
+        },
+        "pageLabel": {
+          "it": "La proposta di Anita al direttore",
+          "en": "Anita’s proposal to the editor",
+          "sl": "Anitin predlog uredniku"
+        },
+        "alt": {
+          "it": "La lettera «Sempre vicini» occupa una colonna e porta in fondo la firma di Anita Franceschini Grossi.",
+          "en": "The letter “Sempre vicini” fills one column and bears Anita Franceschini Grossi’s signature at the foot.",
+          "sl": "Pismo »Sempre vicini« je natisnjeno v enem stolpcu, na dnu je podpis Anite Franceschini Grossi."
+        },
+        "caption": {
+          "it": "L’Arena di Pola · 7 settembre 1985, n. 2404, p. 7. La lettera «Sempre vicini» occupa una colonna e porta in fondo la firma di Anita Franceschini Grossi.",
+          "en": "L’Arena di Pola · 7 September 1985, no. 2404, p. 7. The letter “Sempre vicini” fills one column and bears Anita Franceschini Grossi’s signature at the foot.",
+          "sl": "L’Arena di Pola · 7. september 1985, št. 2404, str. 7. Pismo »Sempre vicini« je natisnjeno v enem stolpcu, na dnu je podpis Anite Franceschini Grossi."
+        },
+        "sourceLabel": {
+          "it": "Scheda e pagina intera nel giornale",
+          "en": "Newspaper record and full page",
+          "sl": "Zapis in celotna časopisna stran"
+        },
+        "showInline": true,
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "catalogue": {
+          "id": "pola-anita-poesie-1985",
+          "originalTitle": "Sempre vicini",
+          "title": {
+            "it": "La proposta di Anita al direttore",
+            "en": "Anita’s proposal to the editor",
+            "sl": "Anitin predlog uredniku"
+          },
+          "by": "L’Arena di Pola",
+          "date": {
+            "it": "7 settembre 1985, n. 2404, p. 7",
+            "en": "7 September 1985, no. 2404, p. 7",
+            "sl": "7. september 1985, št. 2404, str. 7"
+          },
+          "topic": {
+            "it": "Infanzia e memoria a Pola",
+            "en": "Childhood and memory in Pula / Pola",
+            "sl": "Otroštvo in spomin v Pulju"
+          },
+          "note": {
+            "it": "La lettera «Sempre vicini» occupa una colonna e porta in fondo la firma di Anita Franceschini Grossi.",
+            "en": "The letter “Sempre vicini” fills one column and bears Anita Franceschini Grossi’s signature at the foot.",
+            "sl": "Pismo »Sempre vicini« je natisnjeno v enem stolpcu, na dnu je podpis Anite Franceschini Grossi."
+          },
+          "rights": {
+            "it": "Arena di Pola, archivio digitale, CC BY 4.0. Ritaglio della pagina a stampa.",
+            "en": "Arena di Pola digital archive, CC BY 4.0. Cropped from the printed page.",
+            "sl": "Digitalni arhiv Arena di Pola, CC BY 4.0. Izrez tiskane strani."
+          },
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "id": "anita-poesie-1985"
+      }
+    },
+    {
+      "id": "incontro-a-buenos-aires",
+      "placeId": "pola",
+      "years": "1994–1995",
+      "people": [
+        "anita-franceschini-grossi"
+      ],
+      "title": {
+        "it": "Due case in via Orseolo",
+        "en": "Two houses on Via Orseolo",
+        "sl": "Dve hiši v ulici Via Orseolo"
+      },
+      "paragraphs": [
+        {
+          "it": "Anita e Nereo Perusco erano stati vicini di casa in via Orseolo a Pola. Quando si ritrovarono a Buenos Aires nel novembre 1994, erano passati cinquantadue anni dall’ultima volta che si erano visti. I parenti di Anita li sentirono ripetere i nomi dei vecchi vicini e si meravigliarono di quanti ne ricordassero. La fotografia dei due ai piedi di una scala uscì il 10 giugno 1995.",
+          "en": "Anita and Nereo Perusco had lived next door to each other on Via Orseolo in Pula / Pola. When they met again in Buenos Aires in November 1994, fifty-two years had passed since they had last seen each other. Anita’s relatives listened as they went over neighbours’ names and marvelled at how many they remembered. The photograph of the two friends at the foot of a staircase appeared on 10 June 1995.",
+          "sl": "Anita in Nereo Perusco sta kot otroka živela v sosednjih hišah v puljski ulici Via Orseolo. Ko sta se novembra 1994 znova srečala v Buenos Airesu, se nista videla že dvainpetdeset let. Anitini sorodniki so poslušali imena nekdanjih sosedov in se čudili, koliko sta si jih zapomnila. Fotografija prijateljev ob vznožju stopnišča je izšla 10. junija 1995."
+        },
+        {
+          "it": "Dopo quel viaggio Anita scrisse a Nereo una lunga lettera, tornando sui giochi d’infanzia e sull’amicizia con suo fratello Pino. Nereo le aveva promesso una visita in Svizzera. Pochi mesi dopo l’incontro morì. Nel ricordo pubblicato il 9 settembre Anita riferì anche perché l’amico aveva scelto di non rivedere Pola: voleva conservarne l’immagine che portava con sé. Nella stessa pagina una breve nota registra le 20.000 lire da lei offerte al giornale in sua memoria.",
+          "en": "After her visit, Anita wrote Nereo a long letter about their childhood games and his friendship with her brother Pino. Nereo had promised to visit her in Switzerland. He died a few months after their reunion. In her remembrance published on 9 September Anita also recalled why he had chosen never to revisit Pula / Pola. He wanted to keep the town as he remembered it. On the same page a short notice records her gift of 20,000 lire to the paper in his memory.",
+          "sl": "Po vrnitvi je Anita Nereu napisala dolgo pismo o otroških igrah in njegovem prijateljstvu z njenim bratom Pinom. Nereo ji je obljubil obisk v Švici. Nekaj mesecev po srečanju je umrl. V spominskem zapisu 9. septembra je Anita povedala tudi, zakaj se ni želel vrniti v Pulj: mesto je hotel ohraniti táko, kot ga je nosil v spominu. Na isti strani je kratka vest, da je Anita v njegov spomin časopisu podarila 20.000 lir."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://arenadipola.com/articoli/23995",
+          "https://arenadipola.com/articoli/22852"
+        ],
+        [
+          "https://arenadipola.com/articoli/22852",
+          "https://arenadipola.com/articoli/22853"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Ritrovarsi dopo 52 anni",
+          "url": "https://arenadipola.com/articoli/23995",
+          "by": "Anita Franceschini Grossi · L’Arena di Pola",
+          "date": {
+            "it": "10 giugno 1995, n. 2887, p. 2",
+            "en": "10 June 1995, no. 2887, p. 2",
+            "sl": "10. junij 1995, št. 2887, str. 2"
+          },
+          "detail": {
+            "it": "Foto e didascalia firmata. Anita indica via Orseolo a Pola e racconta che i parenti ascoltarono i due amici ricordare i nomi dei vicini.",
+            "en": "Photograph with a signed caption. Anita names Via Orseolo in Pula / Pola and describes her relatives listening as the two friends recalled their neighbours.",
+            "sl": "Fotografija s podpisanim besedilom. Anita navede ulico Via Orseolo v Pulju in opiše, kako so svojci poslušali prijatelja, ko sta se spominjala sosedov."
+          }
+        },
+        {
+          "title": "In ricordo di Nereo",
+          "url": "https://arenadipola.com/articoli/22852",
+          "by": "Anita Franceschini Grossi · L’Arena di Pola",
+          "date": {
+            "it": "9 settembre 1995, n. 2899, p. 8",
+            "en": "9 September 1995, no. 2899, p. 8",
+            "sl": "9. september 1995, št. 2899, str. 8"
+          },
+          "detail": {
+            "it": "Ricordo firmato nella rubrica «Lacrime d’esilio». L’autrice data esplicitamente l’incontro a novembre 1994 e ricorda la lettera scritta al ritorno.",
+            "en": "Signed remembrance in the “Lacrime d’esilio” column. The author dates their meeting to November 1994 and recalls the letter she wrote on her return.",
+            "sl": "Podpisan spominski zapis v rubriki »Lacrime d’esilio«. Avtorica srečanje izrecno datira v november 1994 in omeni pismo, ki ga je napisala po vrnitvi."
+          }
+        },
+        {
+          "title": "Elargizioni",
+          "url": "https://arenadipola.com/articoli/22853",
+          "by": "L’Arena di Pola",
+          "date": {
+            "it": "9 settembre 1995, n. 2899, p. 8",
+            "en": "9 September 1995, no. 2899, p. 8",
+            "sl": "9. september 1995, št. 2899, str. 8"
+          },
+          "detail": {
+            "it": "Sulla stessa pagina la rubrica registra 20.000 lire offerte da Anita al giornale in memoria di Nereo.",
+            "en": "On the same page the donations column records Anita’s gift of 20,000 lire to the newspaper in Nereo’s memory.",
+            "sl": "Na isti strani je v rubriki prispevkov zabeleženo, da je Anita v Nereov spomin časopisu namenila 20.000 lir."
+          }
+        }
+      ],
+      "facsimile": {
+        "src": "assets/pola-incontro-perusco.webp",
+        "width": 413,
+        "height": 1087,
+        "url": "https://arenadipola.com/articoli/23995",
+        "title": {
+          "it": "Anita e Nereo a Buenos Aires",
+          "en": "Anita and Nereo in Buenos Aires",
+          "sl": "Anita in Nereo v Buenos Airesu"
+        },
+        "pageLabel": {
+          "it": "Anita e Nereo a Buenos Aires",
+          "en": "Anita and Nereo in Buenos Aires",
+          "sl": "Anita in Nereo v Buenos Airesu"
+        },
+        "alt": {
+          "it": "Alla base di una scala esterna posano due persone. Sotto la foto, Anita Franceschini Grossi racconta di avere ritrovato a Buenos Aires il vicino di casa della sua infanzia a Pola.",
+          "en": "Two people pose at the foot of an outdoor staircase. Below them, Anita Franceschini Grossi writes about meeting her childhood neighbour from Pula / Pola again in Buenos Aires.",
+          "sl": "Ob vznožju zunanjega stopnišča stojita dve osebi. Pod sliko Anita Franceschini Grossi piše o ponovnem srečanju s sosedom iz puljskega otroštva v Buenos Airesu."
+        },
+        "caption": {
+          "it": "L’Arena di Pola · 10 giugno 1995, n. 2887, p. 2. Alla base di una scala esterna posano due persone. Sotto la foto, Anita Franceschini Grossi racconta di avere ritrovato a Buenos Aires il vicino di casa della sua infanzia a Pola.",
+          "en": "L’Arena di Pola · 10 June 1995, no. 2887, p. 2. Two people pose at the foot of an outdoor staircase. Below them, Anita Franceschini Grossi writes about meeting her childhood neighbour from Pula / Pola again in Buenos Aires.",
+          "sl": "L’Arena di Pola · 10. junij 1995, št. 2887, str. 2. Ob vznožju zunanjega stopnišča stojita dve osebi. Pod sliko Anita Franceschini Grossi piše o ponovnem srečanju s sosedom iz puljskega otroštva v Buenos Airesu."
+        },
+        "sourceLabel": {
+          "it": "Scheda e pagina intera nel giornale",
+          "en": "Newspaper record and full page",
+          "sl": "Zapis in celotna časopisna stran"
+        },
+        "showInline": true,
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "catalogue": {
+          "id": "pola-incontro-perusco",
+          "originalTitle": "Ritrovarsi dopo 52 anni",
+          "title": {
+            "it": "Anita e Nereo a Buenos Aires",
+            "en": "Anita and Nereo in Buenos Aires",
+            "sl": "Anita in Nereo v Buenos Airesu"
+          },
+          "by": "L’Arena di Pola",
+          "date": {
+            "it": "10 giugno 1995, n. 2887, p. 2",
+            "en": "10 June 1995, no. 2887, p. 2",
+            "sl": "10. junij 1995, št. 2887, str. 2"
+          },
+          "topic": {
+            "it": "Infanzia e memoria a Pola",
+            "en": "Childhood and memory in Pula / Pola",
+            "sl": "Otroštvo in spomin v Pulju"
+          },
+          "note": {
+            "it": "Alla base di una scala esterna posano due persone. Sotto la foto, Anita Franceschini Grossi racconta di avere ritrovato a Buenos Aires il vicino di casa della sua infanzia a Pola.",
+            "en": "Two people pose at the foot of an outdoor staircase. Below them, Anita Franceschini Grossi writes about meeting her childhood neighbour from Pula / Pola again in Buenos Aires.",
+            "sl": "Ob vznožju zunanjega stopnišča stojita dve osebi. Pod sliko Anita Franceschini Grossi piše o ponovnem srečanju s sosedom iz puljskega otroštva v Buenos Airesu."
+          },
+          "rights": {
+            "it": "Arena di Pola, archivio digitale, CC BY 4.0. Ritaglio della pagina a stampa che conserva fotografia e didascalia.",
+            "en": "Arena di Pola digital archive, CC BY 4.0. Cropped from the printed page with photograph and caption together.",
+            "sl": "Digitalni arhiv Arena di Pola, CC BY 4.0. Izrez časopisne strani s fotografijo in pripadajočim besedilom."
+          },
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "forPeople": [
+          "anita-franceschini-grossi"
+        ]
+      },
+      "additionalFacsimiles": [
+        {
+          "src": "assets/pola-in-ricordo-di-nereo.webp",
+          "width": 342,
+          "height": 1002,
+          "url": "https://arenadipola.com/articoli/22852",
+          "title": {
+            "it": "Il ricordo di Nereo",
+            "en": "Remembering Nereo",
+            "sl": "Spomin na Nerea"
+          },
+          "pageLabel": {
+            "it": "Il ricordo di Nereo",
+            "en": "Remembering Nereo",
+            "sl": "Spomin na Nerea"
+          },
+          "alt": {
+            "it": "Sotto la testata «Lacrime d’esilio», la firma in fondo alla colonna attribuisce il ricordo ad Anita.",
+            "en": "Under the heading “Lacrime d’esilio”, the signature at the foot of the column identifies Anita as the author.",
+            "sl": "Pod naslovom rubrike »Lacrime d’esilio« je na dnu stolpca Anitin podpis."
+          },
+          "caption": {
+            "it": "L’Arena di Pola · 9 settembre 1995, n. 2899, p. 8. Sotto la testata «Lacrime d’esilio», la firma in fondo alla colonna attribuisce il ricordo ad Anita.",
+            "en": "L’Arena di Pola · 9 September 1995, no. 2899, p. 8. Under the heading “Lacrime d’esilio”, the signature at the foot of the column identifies Anita as the author.",
+            "sl": "L’Arena di Pola · 9. september 1995, št. 2899, str. 8. Pod naslovom rubrike »Lacrime d’esilio« je na dnu stolpca Anitin podpis."
+          },
+          "sourceLabel": {
+            "it": "Scheda e pagina intera nel giornale",
+            "en": "Newspaper record and full page",
+            "sl": "Zapis in celotna časopisna stran"
+          },
+          "showInline": true,
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "catalogue": {
+            "id": "pola-in-ricordo-di-nereo",
+            "originalTitle": "In ricordo di Nereo",
+            "title": {
+              "it": "Il ricordo di Nereo",
+              "en": "Remembering Nereo",
+              "sl": "Spomin na Nerea"
+            },
+            "by": "L’Arena di Pola",
+            "date": {
+              "it": "9 settembre 1995, n. 2899, p. 8",
+              "en": "9 September 1995, no. 2899, p. 8",
+              "sl": "9. september 1995, št. 2899, str. 8"
+            },
+            "topic": {
+              "it": "Infanzia e memoria a Pola",
+              "en": "Childhood and memory in Pula / Pola",
+              "sl": "Otroštvo in spomin v Pulju"
+            },
+            "note": {
+              "it": "Sotto la testata «Lacrime d’esilio», la firma in fondo alla colonna attribuisce il ricordo ad Anita.",
+              "en": "Under the heading “Lacrime d’esilio”, the signature at the foot of the column identifies Anita as the author.",
+              "sl": "Pod naslovom rubrike »Lacrime d’esilio« je na dnu stolpca Anitin podpis."
+            },
+            "rights": {
+              "it": "Arena di Pola, archivio digitale, CC BY 4.0. Ritaglio della pagina a stampa.",
+              "en": "Arena di Pola digital archive, CC BY 4.0. Cropped from the printed page.",
+              "sl": "Digitalni arhiv Arena di Pola, CC BY 4.0. Izrez tiskane strani."
+            },
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+          },
+          "id": "in-ricordo-di-nereo"
+        }
+      ],
+      "extraRoutes": [
+        {
+          "href": "studi/gorizia-buenos-aires/index.html",
+          "title": {
+            "it": "Altri arrivi in Argentina. Rudolf Leban e Silvio Paulin",
+            "en": "Other arrivals in Argentina. Rudolf Leban and Silvio Paulin",
+            "sl": "Drugi prihodi v Argentino. Rudolf Leban in Silvio Paulin"
+          }
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "anita-franceschini-grossi",
+      "name": "Anita Franceschini Grossi",
+      "placeId": "pola",
+      "era": "frontiera",
+      "publishedOn": "2026-12-03",
+      "when": "1985–1995",
+      "whenLabel": {
+        "it": "Scritti del 1985 e del 1995",
+        "en": "Writings from 1985 and 1995",
+        "sl": "Zapisi iz let 1985 in 1995"
+      },
+      "place": {
+        "it": "Pola e Buenos Aires",
+        "en": "Pula / Pola and Buenos Aires",
+        "sl": "Pulj in Buenos Aires"
+      },
+      "title": {
+        "it": "La vicina di via Orseolo",
+        "en": "The neighbour from Via Orseolo",
+        "sl": "Soseda iz ulice Via Orseolo"
+      },
+      "intro": {
+        "it": "Dopo cinquantadue anni due vicini di via Orseolo si ritrovano a Buenos Aires. Una fotografia conserva i loro volti. Le lettere di Anita raccontano che cosa si dissero.",
+        "en": "Two neighbours from Via Orseolo meet again in Buenos Aires after fifty-two years. A photograph preserves their faces. Anita’s letters recall what they talked about.",
+        "sl": "Po dvainpetdesetih letih se nekdanja soseda iz ulice Via Orseolo srečata v Buenos Airesu. Fotografija je ohranila njuna obraza. Anitina pisma pripovedujejo, o čem sta se pogovarjala."
+      },
+      "headings": [
+        {
+          "it": "Due case in via Orseolo",
+          "en": "Two houses on Via Orseolo",
+          "sl": "Dve hiši v ulici Via Orseolo"
+        },
+        {
+          "it": "Una lettrice scrive al giornale",
+          "en": "A reader writes to the editor",
+          "sl": "Bralka piše uredniku"
+        },
+        {
+          "it": "La lettera dopo il viaggio",
+          "en": "The letter after the visit",
+          "sl": "Pismo po vrnitvi"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Anita e Nereo Perusco erano stati vicini di casa in via Orseolo a Pola. Quando si ritrovarono a Buenos Aires nel novembre 1994, erano passati cinquantadue anni dall’ultima volta che si erano visti. I parenti di Anita li sentirono ripetere i nomi dei vecchi vicini e si meravigliarono di quanti ne ricordassero. La fotografia dei due ai piedi di una scala uscì il 10 giugno 1995.",
+          "en": "Anita and Nereo Perusco had lived next door to each other on Via Orseolo in Pula / Pola. When they met again in Buenos Aires in November 1994, fifty-two years had passed since they had last seen each other. Anita’s relatives listened as they went over neighbours’ names and marvelled at how many they remembered. The photograph of the two friends at the foot of a staircase appeared on 10 June 1995.",
+          "sl": "Anita in Nereo Perusco sta kot otroka živela v sosednjih hišah v puljski ulici Via Orseolo. Ko sta se novembra 1994 znova srečala v Buenos Airesu, se nista videla že dvainpetdeset let. Anitini sorodniki so poslušali imena nekdanjih sosedov in se čudili, koliko sta si jih zapomnila. Fotografija prijateljev ob vznožju stopnišča je izšla 10. junija 1995."
+        },
+        {
+          "it": "Nel 1985 Anita Franceschini Grossi scrisse al direttore dell’Arena di Pola. Sul giornale leggeva notizie, poesie e nomi di persone conosciute. Per il quarantesimo anniversario propose di riunire i versi apparsi sulle sue pagine in un libro da lasciare a chi sarebbe venuto dopo. Fece anche il nome di un poeta che ricordava, Lucio Vicario. La sua lettera si legge nella rubrica «Scrittoio».",
+          "en": "In 1985 Anita Franceschini Grossi wrote to the editor of L’Arena di Pola. Through the paper she kept up with news, read poems and found the names of people she knew. For the fortieth anniversary she proposed collecting the poems in a book for future readers. She singled out one poet she remembered, Lucio Vicario. Her letter appeared in the “Scrittoio” column.",
+          "sl": "Leta 1985 je Anita Franceschini Grossi pisala uredniku časopisa L’Arena di Pola. V njem je brala novice in pesmi ter zasledila imena ljudi, ki jih je poznala. Ob štiridesetletnici je predlagala, da bi v časopisu objavljene pesmi zbrali v knjigi za prihodnje rodove. Posebej se je spomnila pesnika Lucia Vicaria. Njeno pismo je izšlo v rubriki »Scrittoio«."
+        },
+        {
+          "it": "Dopo quel viaggio Anita scrisse a Nereo una lunga lettera, tornando sui giochi d’infanzia e sull’amicizia con suo fratello Pino. Nereo le aveva promesso una visita in Svizzera. Pochi mesi dopo l’incontro morì. Nel ricordo pubblicato il 9 settembre Anita riferì anche perché l’amico aveva scelto di non rivedere Pola: voleva conservarne l’immagine che portava con sé. Nella stessa pagina una breve nota registra le 20.000 lire da lei offerte al giornale in sua memoria.",
+          "en": "After her visit, Anita wrote Nereo a long letter about their childhood games and his friendship with her brother Pino. Nereo had promised to visit her in Switzerland. He died a few months after their reunion. In her remembrance published on 9 September Anita also recalled why he had chosen never to revisit Pula / Pola. He wanted to keep the town as he remembered it. On the same page a short notice records her gift of 20,000 lire to the paper in his memory.",
+          "sl": "Po vrnitvi je Anita Nereu napisala dolgo pismo o otroških igrah in njegovem prijateljstvu z njenim bratom Pinom. Nereo ji je obljubil obisk v Švici. Nekaj mesecev po srečanju je umrl. V spominskem zapisu 9. septembra je Anita povedala tudi, zakaj se ni želel vrniti v Pulj: mesto je hotel ohraniti táko, kot ga je nosil v spominu. Na isti strani je kratka vest, da je Anita v njegov spomin časopisu podarila 20.000 lir."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://arenadipola.com/articoli/23995",
+          "https://arenadipola.com/articoli/22852"
+        ],
+        [
+          "https://arenadipola.com/articoli/44568"
+        ],
+        [
+          "https://arenadipola.com/articoli/22852",
+          "https://arenadipola.com/articoli/22853"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Sempre vicini",
+          "url": "https://arenadipola.com/articoli/44568",
+          "by": "Anita Franceschini Grossi · L’Arena di Pola",
+          "date": {
+            "it": "7 settembre 1985, n. 2404, p. 7",
+            "en": "7 September 1985, no. 2404, p. 7",
+            "sl": "7. september 1985, št. 2404, str. 7"
+          },
+          "detail": {
+            "it": "Lettera firmata, nella prima colonna sotto «Scrittoio». Anita propone due titoli per un’antologia di versi degli esuli.",
+            "en": "Signed letter in the first column under “Scrittoio”. Anita suggests two possible titles for an anthology of verse by exiles.",
+            "sl": "Podpisano pismo v prvem stolpcu pod naslovom »Scrittoio«. Anita predlaga dva možna naslova za zbirko pesmi izseljencev."
+          }
+        },
+        {
+          "title": "Ritrovarsi dopo 52 anni",
+          "url": "https://arenadipola.com/articoli/23995",
+          "by": "Anita Franceschini Grossi · L’Arena di Pola",
+          "date": {
+            "it": "10 giugno 1995, n. 2887, p. 2",
+            "en": "10 June 1995, no. 2887, p. 2",
+            "sl": "10. junij 1995, št. 2887, str. 2"
+          },
+          "detail": {
+            "it": "Foto e didascalia firmata. Anita indica via Orseolo a Pola e racconta che i parenti ascoltarono i due amici ricordare i nomi dei vicini.",
+            "en": "Photograph with a signed caption. Anita names Via Orseolo in Pula / Pola and describes her relatives listening as the two friends recalled their neighbours.",
+            "sl": "Fotografija s podpisanim besedilom. Anita navede ulico Via Orseolo v Pulju in opiše, kako so svojci poslušali prijatelja, ko sta se spominjala sosedov."
+          }
+        },
+        {
+          "title": "In ricordo di Nereo",
+          "url": "https://arenadipola.com/articoli/22852",
+          "by": "Anita Franceschini Grossi · L’Arena di Pola",
+          "date": {
+            "it": "9 settembre 1995, n. 2899, p. 8",
+            "en": "9 September 1995, no. 2899, p. 8",
+            "sl": "9. september 1995, št. 2899, str. 8"
+          },
+          "detail": {
+            "it": "Ricordo firmato nella rubrica «Lacrime d’esilio». L’autrice data esplicitamente l’incontro a novembre 1994 e ricorda la lettera scritta al ritorno.",
+            "en": "Signed remembrance in the “Lacrime d’esilio” column. The author dates their meeting to November 1994 and recalls the letter she wrote on her return.",
+            "sl": "Podpisan spominski zapis v rubriki »Lacrime d’esilio«. Avtorica srečanje izrecno datira v november 1994 in omeni pismo, ki ga je napisala po vrnitvi."
+          }
+        },
+        {
+          "title": "Elargizioni",
+          "url": "https://arenadipola.com/articoli/22853",
+          "by": "L’Arena di Pola",
+          "date": {
+            "it": "9 settembre 1995, n. 2899, p. 8",
+            "en": "9 September 1995, no. 2899, p. 8",
+            "sl": "9. september 1995, št. 2899, str. 8"
+          },
+          "detail": {
+            "it": "Sulla stessa pagina la rubrica registra 20.000 lire offerte da Anita al giornale in memoria di Nereo.",
+            "en": "On the same page the donations column records Anita’s gift of 20,000 lire to the newspaper in Nereo’s memory.",
+            "sl": "Na isti strani je v rubriki prispevkov zabeleženo, da je Anita v Nereov spomin časopisu namenila 20.000 lir."
+          }
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "La data nelle due lettere",
+          "en": "The date in the two letters",
+          "sl": "Datum v obeh pismih"
+        },
+        "body": {
+          "it": "In giugno Anita parla del novembre precedente. Nel ricordo di settembre scrive esplicitamente novembre 1994. Le due pagine insieme danno una data all’incontro fotografato.",
+          "en": "In June Anita referred to the previous November. In September she explicitly wrote November 1994. Together the two pages date the reunion shown in the photograph.",
+          "sl": "Junija je Anita omenila prejšnji november. Septembra je izrecno zapisala november 1994. Iz obeh objav je tako mogoče datirati srečanje na fotografiji."
+        },
+        "sourceUrl": "https://arenadipola.com/articoli/22852"
+      },
+      "useStudyImage": true,
+      "shareStudyImage": true
+    }
+  ]
+}

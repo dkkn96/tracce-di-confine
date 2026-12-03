@@ -1,0 +1,140 @@
+{
+  "id": "borovnica",
+  "shareSrc": "assets/locandine/nino-ceccarelli-borovnica-social.jpg",
+  "title": {
+    "it": "Nino Ceccarelli a Borovnica",
+    "en": "Nino Ceccarelli at Borovnica",
+    "sl": "Nino Ceccarelli v Borovnici"
+  },
+  "intro": {
+    "it": "A diciannove anni Nino Ceccarelli entrò nelle guardie di frontiera. Dalla Romagna il servizio lo portò a Vipacco. Come finì prigioniero a Borovnica? Il racconto registrato da Alberto Urizio permette di seguire la sua vicenda e di confrontarla con ciò che gli storici hanno ricostruito sul campo nel 1945 e nel 1946.",
+    "en": "At nineteen, Nino Ceccarelli joined the border guards. His service took him from Romagna to Vipava (Vipacco). How did he become a prisoner at Borovnica? Alberto Urizio recorded Ceccarelli’s account. We can follow his story alongside historians’ findings about the camp in 1945 and 1946.",
+    "sl": "Nino Ceccarelli je pri devetnajstih letih vstopil v mejno stražo. Služba ga je iz Romanje pripeljala v Vipavo. Kako se je znašel med ujetniki v Borovnici? Njegovo pripoved je posnel Alberto Urizio. Ob njej lahko spremljamo, kaj so zgodovinarji ugotovili o taborišču v letih 1945 in 1946."
+  },
+  "chapters": [
+    {
+      "id": "nino-ceccarelli-a-borovnica",
+      "placeId": "borovnica",
+      "years": "1945",
+      "people": [
+        "nino-ceccarelli"
+      ],
+      "title": {
+        "it": "La prigionia di Nino Ceccarelli a Borovnica",
+        "en": "Nino Ceccarelli’s imprisonment at Borovnica",
+        "sl": "Ujetništvo Nina Ceccarellija v Borovnici"
+      },
+      "paragraphs": [
+        {
+          "it": "Nella registrazione si può ascoltare Ceccarelli in prima persona. Il comitato di Gorizia dell’ANVGD ha presentato la testimonianza il 18 maggio 2026, con un’introduzione di Maria Grazia Ziberna, e l’ha pubblicata due giorni dopo. Il resoconto dell’incontro identifica Alberto Urizio come la persona che ha raccolto la testimonianza.",
+          "en": "In the recording, Ceccarelli tells his own story. The Gorizia branch of the ANVGD screened his testimony on 18 May 2026, with an introduction by Maria Grazia Ziberna, and published it two days later. Its report on the event credits Alberto Urizio with recording the testimony.",
+          "sl": "Na posnetku o svoji izkušnji pripoveduje Ceccarelli sam. Goriški odbor ANVGD je pričevanje predstavil 18. maja 2026 in ga dva dni zatem objavil. Uvodno besedo je imela Maria Grazia Ziberna. Po navedbah odbora je pričevanje zbral Alberto Urizio."
+        },
+        {
+          "it": "La cronaca di Gilberto Mosconi del 17 maggio 2025 riferisce che Ceccarelli, nato a San Piero in Bagno nel 1924, era entrato a diciannove anni nel 23° settore delle guardie di frontiera. Dopo l’8 settembre 1943 fu assegnato alla frontiera a Vipacco nelle forze della Repubblica sociale italiana. Il giornale attribuisce poi la cattura a forze di Tito e riferisce la deportazione a Borovnica e la liberazione da parte di una delegazione della Croce Rossa. Non indica i giorni della cattura o del rilascio.",
+          "en": "In his report of 17 May 2025, Gilberto Mosconi writes that Ceccarelli, born in San Piero in Bagno in 1924, joined the 23rd Border Guard sector at nineteen. After 8 September 1943 he was assigned to the frontier at Vipava (Vipacco) in the armed forces of the Italian Social Republic. The newspaper attributes his capture to Tito’s forces and reports his deportation to Borovnica and release by a Red Cross delegation. It gives no dates for his capture or release.",
+          "sl": "Gilberto Mosconi v članku z dne 17. maja 2025 piše, da se je Ceccarelli, rojen leta 1924 v kraju San Piero in Bagno, pri devetnajstih pridružil 23. sektorju mejne straže. Po 8. septembru 1943 je bil razporejen na mejo pri Vipavi v oboroženih silah Italijanske socialne republike. Časopis pripisuje njegovo zajetje Titovim silam ter poroča o deportaciji v Borovnico in izpustitvi s strani delegacije Rdečega križa. Datumov zajetja in izpustitve ne navaja."
+        },
+        {
+          "it": "La storica Urška Lampe situa il campo nella zona dell’odierna Dol pri Borovnici. Fu attivo nel 1945 e nel 1946. Vi passarono soprattutto prigionieri italiani arrestati dopo il cambio di potere a Trieste e nella Venezia Giulia nel maggio 1945. Ricostruire chi vi fosse rinchiuso è difficile. Come spiega Lampe, negli elenchi dei dispersi compaiono anche persone delle quali si ignora la destinazione. Per ricostruire il percorso di Ceccarelli occorre tornare al suo racconto.",
+          "en": "Historian Urška Lampe locates the camp near present-day Dol pri Borovnici. It operated in 1945 and 1946. Most of its prisoners were Italians arrested after power changed hands in Trieste and the Julian March in May 1945. Establishing who was held there is difficult. As Lampe explains, the lists of missing people include individuals whose destination is unknown. For Ceccarelli’s own route we turn to his testimony.",
+          "sl": "Zgodovinarka Urška Lampe umešča taborišče na območje današnjega Dola pri Borovnici. Delovalo je v letih 1945 in 1946. V njem so bili večinoma italijanski ujetniki, ki so jih aretirali po menjavi oblasti v Trstu in Julijski krajini maja 1945. Težko je ugotoviti, kdo vse je bil v taborišču. Kot pojasnjuje Lampe, so na seznamih pogrešanih tudi ljudje, za katere ne vemo, kam so jih odpeljali. Ceccarellijevi poti lahko sledimo po njegovem pričevanju."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.youtube.com/watch?v=ISIc8aql60w",
+          "https://www.anvgd.it/le-ricerche-di-franco-gobbato-e-la-testimonianza-di-nino-ceccarelli-presentate-dallanvgd-gorizia/"
+        ],
+        [
+          "https://www.ilrestodelcarlino.it/cesena/cronaca/a-101-anni-nino-ceccarelli-0d20c2ff"
+        ],
+        [
+          "https://dlib.si/details/URN:NBN:SI:DOC-64FANEGX"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Borovnica. La testimonianza di Nino Ceccarelli, sopravvissuto al campo di concentramento di Tito",
+          "url": "https://www.youtube.com/watch?v=ISIc8aql60w",
+          "by": "ANVGD Comitato provinciale di Gorizia",
+          "date": {
+            "it": "20 maggio 2026",
+            "en": "20 May 2026",
+            "sl": "20. maj 2026"
+          },
+          "detail": {
+            "it": "Testimonianza orale, 10 min 21 s. Il comitato di Gorizia attribuisce la raccolta della testimonianza ad Alberto Urizio.",
+            "en": "Oral testimony, 10 min 21 s. The Gorizia committee credits Alberto Urizio with recording the account.",
+            "sl": "Ustno pričevanje, 10 min 21 s. Po navedbah goriškega odbora je pričevanje zbral Alberto Urizio."
+          }
+        },
+        {
+          "title": "Le ricerche di Franco Gobbato e la testimonianza di Nino Ceccarelli presentate dall’ANVGD Gorizia",
+          "url": "https://www.anvgd.it/le-ricerche-di-franco-gobbato-e-la-testimonianza-di-nino-ceccarelli-presentate-dallanvgd-gorizia/",
+          "by": "ANVGD Comitato provinciale di Gorizia",
+          "date": {
+            "it": "22 maggio 2026",
+            "en": "22 May 2026",
+            "sl": "22. maj 2026"
+          },
+          "detail": {
+            "it": "Il resoconto della proiezione del 18 maggio 2026 identifica chi ha presentato il filmato e chi ha raccolto la testimonianza.",
+            "en": "The report on the screening of 18 May 2026 identifies the presenter and the person who recorded the testimony.",
+            "sl": "Poročilo o projekciji 18. maja 2026 navaja, kdo je posnetek predstavil in kdo je zbral pričevanje."
+          }
+        },
+        {
+          "title": "A 101 anni Nino Ceccarelli racconta la sua prigionia in guerra",
+          "url": "https://www.ilrestodelcarlino.it/cesena/cronaca/a-101-anni-nino-ceccarelli-0d20c2ff",
+          "by": "Gilberto Mosconi · Il Resto del Carlino",
+          "date": {
+            "it": "17 maggio 2025",
+            "en": "17 May 2025",
+            "sl": "17. maj 2025"
+          },
+          "detail": {
+            "it": "Cronaca di un incontro a San Piero in Bagno. Mosconi riferisce le circostanze della cattura e della liberazione senza precisarne le date.",
+            "en": "Report on a meeting in San Piero in Bagno. Mosconi describes the circumstances of Ceccarelli’s capture and release without giving exact dates.",
+            "sl": "Poročilo o srečanju v kraju San Piero in Bagno. Mosconi opisuje okoliščine zajetja in izpustitve brez natančnih datumov."
+          }
+        },
+        {
+          "title": "Spomin in pozaba v Jugoslaviji po drugi svetovni vojni: primer taborišča Borovnica v Sloveniji",
+          "url": "https://dlib.si/details/URN:NBN:SI:DOC-64FANEGX",
+          "by": "Urška Lampe",
+          "date": "2021 · Acta Histriae 29 (1), 135–158 · DOI 10.19233/AH.2021.7",
+          "detail": {
+            "it": "A p. 136 Lampe ricostruisce la storia del campo. A p. 137 discute i limiti degli elenchi di dispersi. Lo studio non menziona Ceccarelli.",
+            "en": "Lampe traces the history of the camp on p. 136 and discusses the limitations of lists of missing people on p. 137. The article does not name Ceccarelli.",
+            "sl": "Na str. 136 avtorica opiše zgodovino taborišča, na str. 137 pa omejitve seznamov pogrešanih. Ceccarellija v članku ne omenja."
+          }
+        }
+      ],
+      "interview": {
+        "youtubeId": "ISIc8aql60w",
+        "title": {
+          "it": "La voce di Nino Ceccarelli",
+          "en": "Nino Ceccarelli’s testimony",
+          "sl": "Pričevanje Nina Ceccarellija"
+        },
+        "credit": {
+          "it": "Testimonianza raccolta da Alberto Urizio e pubblicata da ANVGD Gorizia nel maggio 2026.",
+          "en": "Testimony recorded by Alberto Urizio and published by ANVGD Gorizia in May 2026.",
+          "sl": "Pričevanje je posnel Alberto Urizio. Maja 2026 ga je objavil goriški odbor ANVGD."
+        }
+      },
+      "extraRoutes": [
+        {
+          "href": "video/nino-ceccarelli-borovnica/index.html",
+          "title": {
+            "it": "Scheda della registrazione e indicazioni per la visione",
+            "en": "Recording details and viewing guide",
+            "sl": "Podatki o posnetku in vodnik za ogled"
+          }
+        }
+      ]
+    }
+  ],
+  "people": []
+}

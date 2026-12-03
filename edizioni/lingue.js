@@ -147,9 +147,9 @@
   function syncLocation() {
     updateSwitch();
     const target = document.getElementById(location.hash.slice(1));
-    const facsimile = target?.closest("details.chapter-facsimile");
-    if (facsimile && !facsimile.open) {
-      facsimile.open = true;
+    const disclosure = target?.closest("details.chapter-facsimile,details[data-caption-index]");
+    if (disclosure && !disclosure.open) {
+      disclosure.open = true;
       target.scrollIntoView({block:"start"});
     }
   }
@@ -207,7 +207,10 @@
       const zoomed = button.getAttribute("aria-pressed") !== "true";
       button.setAttribute("aria-pressed",String(zoomed));
       sheet.classList.toggle("zoomed",zoomed);
-      if (zoomed) sheet.tabIndex = 0;
+      if (zoomed) {
+        sheet.tabIndex = 0;
+        sheet.querySelector("img[srcset]")?.removeAttribute("srcset");
+      }
       else { sheet.removeAttribute("tabindex"); sheet.scrollTo(0,0); }
     });
   }
@@ -240,6 +243,59 @@
     groups.forEach(walk);
   }
   const searchKey = value => String(value).normalize("NFD").replace(/\p{M}/gu,"").trim().toLowerCase();
+  function enableCaptionIndex(index) {
+    const controls = index.querySelector('[role="search"]');
+    const input = controls.querySelector("input");
+    const clear = controls.querySelector("button");
+    const count = controls.querySelector("[data-count]");
+    const empty = controls.querySelector("[data-empty]");
+    const groups = index.querySelectorAll("[data-caption-group]");
+    const parameter = index.id;
+
+    function filter() {
+      const terms = searchKey(input.value).split(/\s+/u).filter(Boolean);
+      let matches = 0;
+      for (const group of groups) {
+        const previous = matches;
+        for (const row of group.querySelectorAll("[data-caption-row]")) {
+          let found = false;
+          for (const item of row.querySelectorAll("[data-caption-name]")) {
+            const name = searchKey(item.textContent);
+            const match = terms.length > 0 && terms.every(term => name.includes(term));
+            item.classList.toggle("caption-match", match);
+            if (match) {
+              matches++;
+              found = true;
+            }
+          }
+          // Keep the whole row visible so that the position in the caption is preserved.
+          row.hidden = terms.length > 0 && !found;
+        }
+        group.hidden = terms.length > 0 && matches === previous;
+      }
+      count.querySelector("output").textContent = String(matches);
+      count.hidden = matches === 0;
+      empty.hidden = terms.length === 0 || matches > 0;
+      clear.hidden = !input.value;
+    }
+
+    function change() {
+      filter();
+      if (location.protocol === "file:") return;
+      const url = new URL(location.href);
+      if (input.value.trim()) url.searchParams.set(parameter, input.value.trim());
+      else url.searchParams.delete(parameter);
+      url.hash = index.id;
+      history.replaceState(history.state, "", url);
+      updateSwitch();
+    }
+    input.value = new URLSearchParams(location.search).get(parameter) || "";
+    if (input.value) index.open = true;
+    input.addEventListener("input", change);
+    clear.addEventListener("click", () => { input.value = ""; change(); input.focus(); });
+    filter();
+    controls.hidden = false;
+  }
   function enableGuideSearch() {
     const form = document.querySelector("[data-guide-filter]");
     if (!form) return;
@@ -349,6 +405,7 @@
   window.atlasEdition = {lang,t,apply,asset,prepareMedia,updateSwitch,searchForms,originalItalian,setTranslations,enableChronologySearch};
   syncLocation();
   enableNameSearch();
+  document.querySelectorAll("[data-caption-index]").forEach(enableCaptionIndex);
   enableGuideSearch();
   enableChronologySearch();
   window.addEventListener("hashchange",syncLocation);

@@ -499,6 +499,13 @@ async function main() {
         addEvent(slug + "-" + chapter.id, event.when, event.title, event.description, [event.sortDate, chapter.people, chapter.placeId]);
       }
       addHit(indexes, "study", titles, details, href, terms, chapter.searchTerms || []);
+      if (chapter.captionIndex) {
+        const captions = [chapter.facsimile, ...(chapter.additionalFacsimiles || [])];
+        const names = captions.flatMap(image => (image.captionRows || []).flatMap(row => row.names)).filter(name => name !== "?");
+        const indexTitles = Object.fromEntries(LANGS.map(lang => [lang, localize(chapter.captionIndex.title, lang, dictionaries)]));
+        const indexDetails = Object.fromEntries(LANGS.map(lang => [lang, localize(chapter.captionIndex.note, lang, dictionaries)]));
+        addHit(indexes, "study", indexTitles, indexDetails, `${page}#nomi-${chapter.id}`, [...names, ...Object.values(titles)]);
+      }
       if (chapter.facsimile) {
         for (const image of [chapter.facsimile, ...(chapter.additionalFacsimiles || [])]) {
           const catalogue = image.catalogue;

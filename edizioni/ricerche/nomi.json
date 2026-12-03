@@ -285,7 +285,7 @@
         },
         {
           "title": "Il diario di monsignor Pietro Rensi e la sua edizione",
-          "url": "https://www.associazionedellecomunitaistriane.it/wp-content/uploads/2021/12/La-nuova-Voce-Giuliana-n.-392-16-novembre-2019.pdf#page=4"
+          "url": "https://obhettototnegscvxczg.supabase.volcanostudio.it/storage/v1/object/public/images/items/42918932-6f65-4e58-8cc8-2115a453d161/010-16-novembre-2019.pdf#page=4"
         }
       ]
     },
@@ -3024,6 +3024,347 @@
           "giovanna-godina",
           "mario-magajna"
         ]
+      }
+    },
+    {
+      "id": "torino",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Torino"
+        },
+        {
+          "lang": "en",
+          "name": "Turin"
+        },
+        {
+          "lang": "sl",
+          "name": "Torino"
+        }
+      ],
+      "note": {
+        "it": "Questo studio distingue due luoghi torinesi legati all’accoglienza degli esuli: le Casermette di via Veglia, già centro di raccolta, e il successivo Villaggio di Santa Caterina a Lucento. La scheda MuseoTorino pubblica coordinate solo per Santa Caterina; non trasferire al singolo edificio le coordinate cittadine di GeoNames.",
+        "en": "This study distinguishes two Turin sites connected with exile and reception: the Via Veglia Casermette, formerly a refugee centre, and the later Villaggio di Santa Caterina in Lucento. MuseoTorino publishes coordinates for Santa Caterina only; do not apply GeoNames’ city coordinates to either individual site.",
+        "sl": "Študija razlikuje med dvema torinskima krajema, povezanima s sprejemom beguncev: nekdanjim zbirnim centrom Casermette v ulici Via Veglia in poznejšim naseljem Villaggio di Santa Caterina v Lucentu. MuseoTorino objavlja koordinate samo za Santa Caterino; mestnih koordinat GeoNames ne pripisuj posameznim stavbam."
+      },
+      "sources": [
+        {
+          "title": "Turin",
+          "url": "https://www.geonames.org/3165524/turin.html",
+          "by": "GeoNames",
+          "detail": {
+            "it": "Identifica Torino come città. Il punto GeoNames è riferito alla città nel suo insieme, non alle Casermette né a Santa Caterina; non è usato come coordinata dei siti.",
+            "en": "Identifies Turin as a city. The GeoNames point refers to the city as a whole, not to the Casermette or Santa Caterina; it is not used as a site coordinate.",
+            "sl": "Torino opredeljuje kot mesto. Točka GeoNames se nanaša na mesto kot celoto, ne na Casermette ali Santa Caterino; ne uporablja se kot koordinata posameznega kraja."
+          }
+        },
+        {
+          "title": "Casermette di Borgo San Paolo, ex Centro Raccolta Profughi",
+          "url": "https://museotorino.it/view/s/6b0557e14cae4593ab116ce42fe5a2fb",
+          "by": "MuseoTorino",
+          "detail": {
+            "it": "La scheda indica via Veglia 44, l’uso del complesso per accogliere profughi giuliano-dalmati e l’attività del centro tra 1944 e 1966. Non pubblica coordinate numeriche per il sito.",
+            "en": "The record gives the address Via Veglia 44, the complex’s use for Giuliano-Dalmatian refugees, and the centre’s activity from 1944 to 1966. It does not publish numerical coordinates for the site.",
+            "sl": "Zapis navaja naslov Via Veglia 44, uporabo kompleksa za sprejem beguncev iz Julijske krajine in Dalmacije ter delovanje centra med letoma 1944 in 1966. Za lokacijo ne objavlja številčnih koordinat."
+          }
+        },
+        {
+          "title": "Villaggio di Santa Caterina",
+          "url": "https://www.museotorino.it/view/s/9e2b67ead76a45e7b2c6315e6658b714",
+          "by": "MuseoTorino",
+          "detail": {
+            "it": "Il villaggio sorge a Lucento tra via Pirano e via Parenzo; la scheda pubblica Lat. 45.101839, Long. 7.644103. I lavori iniziarono nel 1954 e terminarono nel 1955; 253 nuclei familiari si trasferirono tra agosto e novembre 1955 e altri 100 nel 1956.",
+            "en": "The village stands in Lucento between Via Pirano and Via Parenzo; the record publishes latitude 45.101839 and longitude 7.644103. Construction began in 1954 and ended in 1955; 253 family groups moved there between August and November 1955, followed by another 100 in 1956.",
+            "sl": "Naselje stoji v Lucentu med ulicama Via Pirano in Via Parenzo; zapis objavlja koordinati 45.101839° severno in 7.644103° vzhodno. Gradnja se je začela leta 1954 in končala leta 1955; med avgustom in novembrom 1955 se je preselilo 253 družin, leta 1956 pa še 100."
+          }
+        },
+        {
+          "title": "Gli Istriani a Torino. Percorsi tra le memorie e la storia. Per la costruzione di una cittadinanza europea.",
+          "url": "https://www.istoreto.it/materiali/Giorno%20del%20Ricordo/doc/467_1002_istrianitorino_04-05.pdf#page=28",
+          "by": "Istoreto · a cura di Riccardo Marchis; relazione di Enrico Miletto",
+          "detail": {
+            "it": "La relazione di Miletto, pp. 23–29 della stampa, descrive le Casermette di Borgo San Paolo e le sistemazioni in camerate; precisa che nel 1955 cessò l’attività del padiglione Nord, non dell’intero centro. Le interviste mantengono le iniziali delle persone e non vanno attribuite ad Antonio Vatta.",
+            "en": "Miletto’s report, printed pages 23–29, describes the Borgo San Paolo Casermette and dormitory accommodation; it specifies that the north pavilion stopped operating in 1955, not the entire centre. Interviewees retain their initials and must not be attributed to Antonio Vatta.",
+            "sl": "Milettovo poročilo na natisnjenih straneh 23–29 opisuje Casermette v četrti Borgo San Paolo in skupne spalnice; izrecno navaja, da je leta 1955 prenehal delovati severni paviljon, ne pa celotno središče. Intervjuvanci so navedeni z začetnicami; njihovih besed ne pripisuj Antoniu Vatti."
+          }
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Piemonte",
+          "en": "Piedmont",
+          "sl": "Piemont"
+        },
+        "years": "1951–1956",
+        "intro": {
+          "it": "A Torino Antonio Vatta visse alle Casermette di via Veglia e poi in un appartamento delle Case Rosse di Lucento.",
+          "en": "In Turin Antonio Vatta lived first at the Via Veglia Casermette and later in a flat at the Case Rosse in Lucento.",
+          "sl": "V Torinu je Antonio Vatta sprva živel v sprejemnem centru Casermette v ulici Via Veglia, pozneje pa v stanovanju v naselju Case Rosse v Lucentu."
+        },
+        "text": {
+          "it": "Borgo San Paolo ospitava il centro di raccolta in via Veglia 44. A Lucento, tra via Pirano e via Parenzo, sorsero le case popolari di Santa Caterina. MuseoTorino registra 253 nuclei familiari trasferiti nel 1955 e altri 100 nel 1956.",
+          "en": "The reception centre stood at Via Veglia 44 in Borgo San Paolo. The Santa Caterina housing estate was built in Lucento, between Via Pirano and Via Parenzo. MuseoTorino records 253 households moving there in 1955 and another 100 in 1956.",
+          "sl": "Sprejemni center je stal na naslovu Via Veglia 44 v četrti Borgo San Paolo. Stanovanjsko naselje Santa Caterina so zgradili v Lucentu med ulicama Via Pirano in Via Parenzo. Po podatkih muzeja MuseoTorino se je tja leta 1955 preselilo 253 gospodinjstev, leta 1956 pa še 100."
+        },
+        "people": [
+          "antonio-vatta"
+        ],
+        "mapHref": "studi/torino-famiglie/index.html#scalo-3"
+      }
+    },
+    {
+      "id": "banne",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Banne"
+        },
+        {
+          "lang": "sl",
+          "name": "Bani"
+        }
+      ],
+      "note": {
+        "it": "Il punto indica il paese. Un itinerario del Museo Civico di Storia Naturale di Trieste passa per il vecchio stagno, Stari Kal, insieme all’associazione culturale slovena Grad.",
+        "en": "The marker identifies the village. An itinerary published by the Trieste Civic Museum of Natural History with the Slovene cultural association Grad takes visitors past the old pond, Stari Kal.",
+        "sl": "Točka označuje vas. Tržaški Prirodoslovni muzej je s Slovenskim kulturnim društvom Grad predstavil pot mimo Starega kala."
+      },
+      "sources": [
+        {
+          "id": "kovacic-1997-p74",
+          "title": "Porodna babica šantla Ana iz okolice Trsta in njena zapuščina",
+          "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=4",
+          "by": {
+            "it": "Kristina Kovačič · Slovenski etnografski muzej",
+            "en": "Kristina Kovačič · Slovene Ethnographic Museum",
+            "sl": "Kristina Kovačič · Slovenski etnografski muzej"
+          },
+          "date": {
+            "it": "Etnolog 7 (1997), p. 74",
+            "en": "Etnolog 7 (1997), p. 74",
+            "sl": "Etnolog 7 (1997), str. 74"
+          },
+          "detail": {
+            "it": "Riferisce nascita, formazione e matrimonio di Ana Slavec; la didascalia attribuisce il diploma riprodotto ad Antonija Čuk di Trebče.",
+            "en": "Reports Ana Slavec’s birth, training and marriage; the caption attributes the reproduced diploma to Antonija Čuk of Trebče.",
+            "sl": "Navaja Anino rojstvo, šolanje in poroko; napis fotografirano diplomo pripisuje Antoniji Čuk iz Trebč."
+          }
+        },
+        {
+          "id": "osm-banne-bani-village",
+          "title": "OpenStreetMap node 515024239: Banne / Bani",
+          "url": "https://www.openstreetmap.org/node/515024239",
+          "by": {
+            "it": "OpenStreetMap contributors",
+            "en": "OpenStreetMap contributors",
+            "sl": "sodelavci OpenStreetMap"
+          },
+          "date": {
+            "it": "Dato cartografico consultato il 3 dicembre 2026",
+            "en": "Map data consulted 3 December 2026",
+            "sl": "Kartografski podatek, pregledan 3. decembra 2026"
+          },
+          "detail": {
+            "it": "Il nodo identifica Banne / Bani come villaggio (`place=village`) e registra le coordinate 45.6777857, 13.8023740. Licenza dati: ODbL 1.0; attribuzione OpenStreetMap.",
+            "en": "The node identifies Banne / Bani as a village (`place=village`) and records coordinates 45.6777857, 13.8023740. Data licence: ODbL 1.0; attribution to OpenStreetMap.",
+            "sl": "Vozlišče Banne / Bani označuje kot vas (`place=village`) in navaja koordinate 45.6777857, 13.8023740. Licenca podatkov: ODbL 1.0; navedba OpenStreetMap."
+          }
+        },
+        {
+          "id": "skd-grad-banne-history",
+          "title": "Bani: zgodovina kraškega naselja skozi stare katastrske mape, listine in pričevanja",
+          "url": "https://www.trst.it/bani/ondile_Dir/ondile_Page1.htm",
+          "by": {
+            "it": "Slovensko Kulturno Društvo GRAD · Associazione Culturale Slovena GRAD",
+            "en": "Slovensko Kulturno Društvo GRAD · GRAD Slovene Cultural Association",
+            "sl": "Slovensko kulturno društvo GRAD"
+          },
+          "date": {
+            "it": "Edizione del 1993, dati catalografici riportati nel colophon online",
+            "en": "1993 edition, bibliographic information in the online colophon",
+            "sl": "Izdaja iz leta 1993; bibliografski podatki v spletnem kolofonu"
+          },
+          "detail": {
+            "it": "Il colophon online indica Kristina Kovačič come curatrice e SKD GRAD – Bani come editore; il titolo presenta una storia del villaggio tratta da mappe catastali, documenti e testimonianze.",
+            "en": "The online colophon names Kristina Kovačič as editor and SKD GRAD – Bani as publisher; the title presents a village history based on cadastral maps, documents and testimony.",
+            "sl": "Spletni kolofon navaja Kristino Kovačič kot urednico in SKD GRAD – Bani kot izdajatelja; naslov zbornika napoveduje zgodovino vasi na podlagi katastrskih zemljevidov, dokumentov in pričevanj."
+          }
+        },
+        {
+          "id": "museum-banne-visit-2018",
+          "title": "Visitando Banne/Bani, paese sull’altipiano carsico, da Stari Kal a Badalučka",
+          "url": "https://museostorianaturaletrieste.it/visitando-bannebani-paese-sullaltipiano-carsico-da-stari-kal-a-badalucka/",
+          "by": {
+            "it": "Museo Civico di Storia Naturale di Trieste",
+            "en": "Civic Museum of Natural History of Trieste",
+            "sl": "Mestni naravoslovni muzej v Trstu"
+          },
+          "date": {
+            "it": "Avviso del 26 aprile 2018; visita annunciata per il 29 aprile",
+            "en": "Notice dated 26 April 2018; visit announced for 29 April",
+            "sl": "Napoved z dne 26. aprila 2018; obisk napovedan za 29. april"
+          },
+          "detail": {
+            "it": "La scheda annuncia una visita a Banne/Bani accompagnata da Pavel Vidau e Neva Hussu, in collaborazione con l’associazione SKD-ACS GRAD.",
+            "en": "The notice announces a visit to Banne/Bani with Pavel Vidau and Neva Hussu, in collaboration with SKD-ACS GRAD.",
+            "sl": "Napoved objavi obisk Bani/Banne s Pavlom Vidaujem in Nevo Hussu v sodelovanju z društvom SKD-ACS GRAD."
+          }
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Carso triestino",
+          "en": "Trieste Karst",
+          "sl": "Tržaški Kras"
+        },
+        "years": {
+          "it": "Fine Ottocento–1997",
+          "en": "Late 19th century–1997",
+          "sl": "Konec 19. stoletja–1997"
+        },
+        "intro": {
+          "it": "Banne è un paese del Carso triestino. Da qui Ana Slavec Milkovič raggiungeva le famiglie che la chiamavano a Conconello e Fernetti.",
+          "en": "Banne / Bani is a village in the Trieste Karst. From here the midwife Ana Slavec Milkovič visited families who called for her in Conconello / Ferlugi and Fernetti / Fernetiči.",
+          "sl": "Bani so vas na Tržaškem Krasu. Od tod je babica Ana Slavec Milkovič odhajala tudi k družinam, ki so jo poklicale v Ferlugih in Fernetičih."
+        },
+        "text": {
+          "it": "Il punto indica il paese. Un itinerario del Museo Civico di Storia Naturale di Trieste passa per il vecchio stagno, Stari Kal, insieme all’associazione culturale slovena Grad.",
+          "en": "The marker identifies the village. An itinerary published by the Trieste Civic Museum of Natural History with the Slovene cultural association Grad takes visitors past the old pond, Stari Kal.",
+          "sl": "Točka označuje vas. Tržaški Prirodoslovni muzej je s Slovenskim kulturnim društvom Grad predstavil pot mimo Starega kala."
+        },
+        "people": [
+          "ana-slavec"
+        ]
+      }
+    },
+    {
+      "id": "el-khatatba",
+      "forms": [
+        {
+          "lang": "ar",
+          "name": "الخطاطبة"
+        },
+        {
+          "lang": "en",
+          "name": "Al-Khatatba"
+        },
+        {
+          "lang": "en",
+          "name": "Khataba"
+        },
+        {
+          "lang": "it",
+          "name": "El Khatatba"
+        },
+        {
+          "lang": "sl",
+          "name": "El Khatatba"
+        }
+      ],
+      "note": {
+        "it": "El Khatatba è il toponimo del campo di profughi che il rapporto UNRRA del 1944 chiama Khataba; le fonti lo distinguono da El Shatt, presso Suez. Oggi Al-Khatatba è registrata come shiyakha di Sadat City, Menoufia. Il punto di riferimento moderno (30.376° N, 30.840° E, WGS84) localizza l’unità amministrativa, non il sito preciso del campo IV: l’inventario HR-DAST-23 ne descrive registri ma non una planimetria georeferenziata.",
+        "sl": "El Khatatba je ime begunskega taborišča, ki ga poročilo UNRRA iz leta 1944 zapisuje kot Khataba; viri ga ločujejo od El Shatta pri Sueškem prekopu. Današnji Al-Khatatba je evidentiran kot šiaha mesta Sadat v governoratu Menufija. Sodobna referenčna točka (30,376° N, 30,840° E, WGS84) označuje upravno enoto, ne natančne lege taborišča IV: inventar HR-DAST-23 opisuje registre, ne pa georeferenciranega načrta.",
+        "en": "El Khatatba is the name of the refugee camp that UNRRA’s 1944 report spells Khataba; the sources distinguish it from El Shatt near Suez. Today, Al-Khatatba is listed as a shiyakha of Sadat City in Menoufia Governorate. The modern reference point (30.376° N, 30.840° E, WGS84) locates the administrative locality, not the precise site of Camp IV: the HR-DAST-23 inventory describes registers but gives no georeferenced plan."
+      },
+      "sources": [
+        {
+          "title": "السادات | مصلحة الضرائب المصرية",
+          "url": "https://eta.gov.eg/ar/node/998",
+          "by": "مصلحة الضرائب المصرية · Egyptian Tax Authority",
+          "detail": {
+            "it": "La pagina ufficiale dell’ufficio di Sadat, nel governatorato di Menoufia, include الخطاطبة fra le località coperte. Conferma la collocazione amministrativa attuale, non il sito storico del campo.",
+            "sl": "Uradna stran urada v Sadatu v governoratu Menufija med območja pristojnosti vključuje الخطاطبة. Potrjuje današnjo upravno uvrstitev, ne zgodovinske lokacije taborišča.",
+            "en": "The official Sadat office page, in Menoufia Governorate, includes الخطاطبة among the localities it serves. It confirms current administrative placement, not the historical camp site."
+          }
+        },
+        {
+          "title": "Al-Khatatba, Sadat City — Shiyakha in Egypt",
+          "url": "https://openadmindata.org/eg/shiyakhas/-eg171102/",
+          "by": "Open Admin Data",
+          "detail": {
+            "it": "Il record fornisce coordinate 30.376, 30.840 WGS84 per l’unità moderna. Open Admin Data dichiara licenza CC BY 4.0 e indica OCHA COD-AB/HDX come fonte principale per l’Egitto. Il punto non è la coordinata accertata del campo IV.",
+            "sl": "Zapis za današnjo upravno enoto navaja koordinate 30,376, 30,840 WGS84. Open Admin Data navaja licenco CC BY 4.0 in kot glavni vir za Egipt OCHA COD-AB/HDX. Točka ni potrjena koordinata taborišča IV.",
+            "en": "The record gives 30.376, 30.840 WGS84 for the present-day administrative unit. Open Admin Data states a CC BY 4.0 licence and lists OCHA COD-AB/HDX as its primary Egypt source. This is not a verified Camp IV coordinate."
+          }
+        },
+        {
+          "title": "About Open Admin Data",
+          "url": "https://openadmindata.org/about/",
+          "by": "Open Admin Data",
+          "detail": {
+            "it": "Dichiara la licenza CC BY 4.0 del dataset e indica OCHA COD-AB tramite HDX come fonte primaria per l’Egitto.",
+            "sl": "Navaja licenco CC BY 4.0 za nabor podatkov in OCHA COD-AB prek HDX kot glavni vir za Egipt.",
+            "en": "States the dataset’s CC BY 4.0 licence and lists OCHA COD-AB via HDX as the primary source for Egypt."
+          }
+        },
+        {
+          "title": "HR DAST – 23 Jugoslavenski zbjeg u Egiptu",
+          "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=109",
+          "by": "Državni arhiv u Splitu · Maja Kovačević Kuzmanić",
+          "date": "2021 · inventario sommario",
+          "detail": {
+            "it": "p. 109: descrive la serie «Vijesti» di El Khatatba; pp. 54 e 112: elenca indici e registri nominativi del campo IV. L’inventario non dà coordinate né un perimetro del campo.",
+            "sl": "str. 109: opis serije »Vijesti« iz El Khatatbe; str. 54 in 112: kazalo in poimenski registri taborišča IV. Inventar ne navaja koordinat ali oboda taborišča.",
+            "en": "p. 109: describes the El Khatatba Vijesti run; pp. 54 and 112: lists indexes and named registers for Camp IV. The inventory gives no coordinates or camp perimeter."
+          }
+        },
+        {
+          "title": "First report to Congress on United States participation in operations of UNRRA under the Act of March 28, 1944, as of September 30, 1944",
+          "url": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_5800-2288d32740ecb3f38df168dab7a2d3b3/pdf/GOVPUB-PR32_5800-2288d32740ecb3f38df168dab7a2d3b3.pdf#page=23",
+          "by": "United Nations Relief and Rehabilitation Administration · U.S. Government Printing Office",
+          "date": "1945 · printed p. 21 (PDF p. 23)",
+          "detail": {
+            "it": "Tabella IV: Khataba, «Northern Egypt», è elencata separatamente da El Shatt, presso Suez; 5.371 persone a maggio 1944 e 9.500 stimate a settembre.",
+            "sl": "Tabela IV: Khataba v »Northern Egypt« je navedena ločeno od El Shatta pri Sueškem prekopu; maja 1944 je bilo tam 5.371 ljudi, septembra jih je bilo ocenjeno 9.500.",
+            "en": "Table IV lists Khataba in “Northern Egypt” separately from El Shatt near Suez; it records 5,371 people in May 1944 and estimates 9,500 for September."
+          }
+        },
+        {
+          "title": "Prvić",
+          "url": "https://dalmatiasibenik.hr/it/esplora/isole/prvic/",
+          "by": "Šibenik-Knin County Tourist Board",
+          "detail": {
+            "it": "La pagina italiana della comunità turistica della contea chiama l’isola «Prvić (Provicchio)» e nomina Šepurine.",
+            "sl": "Italijanska stran županijske turistične skupnosti za otok navaja obliki »Prvić (Provicchio)« in omenja Šepurine.",
+            "en": "The county tourist board’s Italian page gives the island name as “Prvić (Provicchio)” and mentions Šepurine."
+          }
+        },
+        {
+          "title": "Prvić Šepurine",
+          "url": "https://www.enciklopedija.hr/clanak/prvic-sepurine",
+          "by": "Hrvatska enciklopedija · Leksikografski zavod Miroslav Krleža",
+          "detail": {
+            "it": "Voce geografica croata: descrive Šepurine come abitato e porticciolo sulla costa nord-occidentale dell’isola di Prvić e registra le varianti storiche Sipurine e Šepurine.",
+            "sl": "Hrvaško geografsko geslo opisuje Šepurine kot naselje in pristanišče na severozahodni obali otoka Prvić ter navaja starejši obliki Sipurine in Šepurine.",
+            "en": "The Croatian geographical entry describes Šepurine as a settlement and harbour on the northwest coast of Prvić and records the earlier forms Sipurine and Šepurine."
+          }
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Delta del Nilo, governatorato di Menoufia, Egitto",
+          "sl": "Delta Nila, governorat Menufija, Egipt",
+          "en": "Nile Delta, Menoufia Governorate, Egypt"
+        },
+        "years": {
+          "it": "1944–1945",
+          "sl": "1944–1945",
+          "en": "1944–1945"
+        },
+        "intro": {
+          "it": "Nel 1944 le fonti registrano un campo di profughi jugoslavi a Khatatba, distinto da El Shatt sul Sinai.",
+          "sl": "Viri leta 1944 beležijo taborišče jugoslovanskih beguncev v Khatatbi, ločeno od El Shatta na Sinaju.",
+          "en": "In 1944, sources record a camp for Yugoslav refugees at Khatatba, separate from El Shatt in Sinai."
+        },
+        "text": {
+          "it": "Nel 1944 l’UNRRA elencava separatamente Khataba ed El Shatt. A Spalato si conservano i registri del campo IV e una serie del giornale Vijesti. Le coordinate riportate nell’indice dei nomi si riferiscono alla località odierna. La posizione esatta del campo resta da stabilire.",
+          "en": "In 1944 UNRRA listed Khataba and El Shatt separately. The archives in Split / Spalato hold Camp IV registers and a series of the newspaper Vijesti. The coordinates in the place-name index refer to the modern locality. The exact site of the camp remains uncertain.",
+          "sl": "Leta 1944 je UNRRA ločeno navedla taborišči Khataba in El Shatt. V Splitu hranijo registre taborišča IV in serijo časopisa Vijesti. Koordinate v kazalu krajevnih imen se nanašajo na današnji kraj. Natančna lega taborišča ostaja odprta."
+        },
+        "people": [
+          "simica-vlahov"
+        ],
+        "outsideRegionalMap": true
       }
     }
   ],

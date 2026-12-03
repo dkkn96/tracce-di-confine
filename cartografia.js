@@ -47,6 +47,7 @@ const satelliteMap = {
     {id:"divaca",label:"Divaccia",mapLabels:{it:"Divaccia",sl:"Divača",en:"Divača / Divaccia"},mapLabelLines:{en:["Divača /","Divaccia"]},lon:13.97093,lat:45.68422,lx:60,ly:16,align:"start",mobile:{lx:98.5,ly:38,align:"end"}},
     {id:"pieris",label:"Pieris",lon:13.4478,lat:45.8089,lx:12,ly:21,align:"start",mobile:{lx:1.5,ly:34,align:"start"}},
     {id:"servola",label:"Servola",mapLabels:{it:"Servola",sl:"Škedenj",en:"Servola / Škedenj"},lon:13.785618,lat:45.625569,lx:32,ly:23,align:"start",mobile:{lx:48,ly:37,align:"center"}},
+    {id:"banne",label:"Banne",mapLabels:{it:"Banne",sl:"Bani",en:"Banne / Bani"},lon:13.8023740,lat:45.6777857,lx:42,ly:14,align:"start",mobile:{lx:46,ly:26,align:"center"}},
     {id:"gracischie",label:"Gracischie",mapLabels:{it:"Gracischie",sl:"Gračišče",en:"Gračišče / Gracischie"},lon:13.876944,lat:45.505,lx:43,ly:27,align:"start",mobile:{lx:48,ly:43,align:"center"}},
     {id:"pinguente",label:"Pinguente",mapLabels:{it:"Pinguente",sl:"Buzet",en:"Buzet / Pinguente"},lon:13.966667,lat:45.409444,lx:47,ly:34,align:"start",mobile:{lx:47,ly:47,align:"center"}},
     {id:"trieste",label:"Trieste",lon:13.7685138889,lat:45.6493166667,lx:34,ly:17,align:"start",mobile:{lx:1.5,ly:34.6,align:"start"}},
@@ -108,6 +109,7 @@ const storyGulfMap = {
     {...satelliteMap.spots.find(spot=>spot.id==="tomaj"),lx:95,ly:27,align:"end",mobile:{lx:97,ly:26,align:"end"}},
     {...satelliteMap.spots.find(spot=>spot.id==="divaca"),lx:97,ly:39,align:"end",mobile:{lx:98,ly:37,align:"end"}},
     {...satelliteMap.spots.find(spot=>spot.id==="pieris"),lx:15,ly:36,align:"end",mobile:{lx:4,ly:35,align:"start"}},
+    {...satelliteMap.spots.find(spot=>spot.id==="banne"),lx:70,ly:49,align:"end",mobile:{lx:63,ly:45,align:"end"}},
     {...satelliteMap.spots.find(spot=>spot.id==="servola"),lx:72,ly:63,align:"start",mobile:{lx:55,ly:63,align:"start"}},
     {...satelliteMap.spots.find(spot=>spot.id==="gracischie"),lx:73,ly:88,align:"start",mobile:{lx:73,ly:85,align:"start"}}
   ]
@@ -263,7 +265,8 @@ function historicalReader() {
     '<button type="button" class="text-action" data-open-plate="historicSheet" aria-haspopup="dialog">' +
     icon("focus") + 'Tavola completa</button>' + externalLink(historicalMap.original,"Scansione originale (20 MB)") + '</div>' +
     '<aside class="map-context"><h3>Il documento del 1954</h3><p>Il dettaglio di Trieste e Muggia si può confrontare con la carta in scala 1:25.000 siglata a Londra cinque anni prima. Il paragrafo 3 del Memorandum affidava a una commissione il compito di precisare la linea fra le due amministrazioni.</p>' +
-    externalLink(sources.londonMap.url,sources.londonMap.link) + '</aside></section>';
+    externalLink(sources.londonMap.url,sources.londonMap.link) +
+    '<p><a class="text-action" href="studi/trattati/index.html#carta-1d-1946">Confronta le carte del 1946, 1953 e 1954</a></p></aside></section>';
 }
 
 function showMapDetail(id) {

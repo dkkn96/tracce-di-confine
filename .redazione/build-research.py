@@ -13,18 +13,23 @@ SITE = Path(__file__).resolve().parents[1]
 DATA = SITE / "edizioni/ricerche"
 BASE = "https://dkkn96.github.io/tracce-di-confine/"
 GROUPS = {
-    "Famiglie e spostamenti": ("bambini-esuli-di-pola", "gorizia-buenos-aires", "terremoto-breginj", "grado-profughi", "padriciano", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
-    "Lavoro e città": ("servola-donne-del-pane", "anita-pittoni", "magajna-sciopero-primorski", "giro-pieris-1946", "isola-marija-stibilj", "narodni-dom", "pola-tempio-augusto-dopoguerra", "zara-in-fotografia", "operai-in-jugoslavia", "buccari-nuvole-e-terremoti", "scienza-sul-confine", "atelier-wulz", "trieste-e-le-maree", "gorizia-in-volo", "pescatori-del-carso", "tabacco-adriatico", "ferrovia", "saline-di-pirano", "corso-9", "savrinke", "servola", "san-giovanni", "miniere", "porti", "budapest"),
-    "Scuola e lingue": ("ita-rina", "pola-in-un-disco", "cecilia-seghizzi", "ana-vidovic-anka-i-stanko", "rovigno-canti-1877", "tomizza-e-materada", "carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
-    "Guerra e persecuzioni": ("ospedale-franja", "rom-sinti-confine", "fiume-1813", "persecuzioni", "el-shatt"),
+    "Famiglie e spostamenti": ("torino-famiglie", "pola-buenos-aires", "bambini-esuli-di-pola", "gorizia-buenos-aires", "terremoto-breginj", "grado-profughi", "padriciano", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
+    "Lavoro e città": ("ana-slavec", "servola-donne-del-pane", "anita-pittoni", "magajna-sciopero-primorski", "giro-pieris-1946", "isola-marija-stibilj", "narodni-dom", "pola-tempio-augusto-dopoguerra", "zara-in-fotografia", "operai-in-jugoslavia", "buccari-nuvole-e-terremoti", "scienza-sul-confine", "atelier-wulz", "trieste-e-le-maree", "gorizia-in-volo", "pescatori-del-carso", "tabacco-adriatico", "ferrovia", "saline-di-pirano", "corso-9", "savrinke", "servola", "san-giovanni", "miniere", "porti", "budapest"),
+    "Scuola e lingue": ("pola-fotografie-di-scuola", "ita-rina", "pola-in-un-disco", "cecilia-seghizzi", "ana-vidovic-anka-i-stanko", "rovigno-canti-1877", "tomizza-e-materada", "carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
+    "Guerra e persecuzioni": ("borovnica", "ospedale-franja", "rom-sinti-confine", "fiume-1813", "persecuzioni", "el-shatt"),
     "Leggere le fonti": ("una-piazza-due-stati", "versi-memorie-disegni", "censimento-1910", "confronti", "trattati", "archivi", "nomi", "lessico"),
 }
 ORDER = [slug for group in GROUPS.values() for slug in group]
 FEATURED = ("giro-pieris-1946", "gorizia-buenos-aires", "censimento-1910", "bambini-esuli-di-pola")
 HOME = {
+    "borovnica": ("1945–1946", "Borovnica", "assets/locandine/nino-ceccarelli-borovnica-480.webp"),
+    "torino-famiglie": ("1944–1956", "Zara e Torino", "assets/rotte-adriatico-fisica-750.webp"),
+    "pola-fotografie-di-scuola": ("1936–2013", "Pola", "assets/pola-scuola-giusti-480.webp"),
+    "pola-buenos-aires": ("1985–1995", "Pola e Buenos Aires", "assets/pola-anita-nereo.webp"),
+    "ana-slavec": ("1882–1939", "Banne", "assets/carta-rilievo-golfo-600.webp"),
     "servola-donne-del-pane": ("1860–1997", "Servola", "assets/servola-wulz-recto-480.webp"),
     "anita-pittoni": ("1928–1954", "Trieste", "assets/illustrazioni/anita-pittoni-480.webp"),
-    "ita-rina": ("1926–1929", "Divaccia", "assets/divaccia-museo-2013-600.webp"),
+    "ita-rina": ("1926–1930", "Divaccia", "assets/divaccia-museo-2013-600.webp"),
     "magajna-sciopero-primorski": ("1950–1977", "Trieste", "assets/teatro-sloveno-legge-1976-620.webp"),
     "giro-pieris-1946": ("1946", "Pieris e Trieste", "assets/montebello-2007-620.webp"),
     "terremoto-breginj": ("1976–2016", "Bergogna", "assets/breginj-centro-2026-600.webp"),
@@ -100,6 +105,7 @@ PLACE_LABELS["sebenico"] = "Sebenico / Šibenik"
 PLACE_LABELS["breginj"] = "Bergogna"
 PLACE_LABELS["divaca"] = "Divaccia"
 PLACE_LABELS.update({"pieris": "Pieris", "servola": "Servola", "gracischie": "Gracischie", "pinguente": "Pinguente"})
+PLACE_LABELS.update({"banne": "Banne", "torino": "Torino", "el-khatatba": "El Khatatba"})
 LANGS = {"it":"Italiano","sl":"Slovenščina","hr":"Hrvatski","de":"Deutsch","en":"English","es":"Español","la":"Latina","fur":"Furlan","vec":"Vèneto","hu":"Magyar","ruo":"Vlaški / Žejanski","ar":"العربية"}
 PUBLISHERS = {"gazzettaufficiale.it":"Gazzetta Ufficiale", "treaties.un.org":"United Nations Treaty Collection", "digitallibrary.un.org":"United Nations Digital Library", "doi.org":"Benedetto Zaccaria · Cold War History"}
 DATES = {"gazzettaufficiale.it/eli/gu/1920":"1920", "gazzettaufficiale.it/eli/gu/1947":"1947", "080000028028c6f9":"1947", "080000028014704f":"1954", "record/593473":"1954", "08000002800cda20":"1975–1977", "10.1080/14682745":"2019–2020"}
@@ -254,7 +260,7 @@ def shell(data, content):
             label = escape(line(item["label"]))
             pages.append(f'<a href="#documento-{chapter["id"]}"><img width="{plate["width"]}" height="{plate["height"]}" src="../../{thumb}" alt=""><span>{label}</span></a>')
         figure = f'<figure class="paired-editions"><div>{"".join(pages)}</div><figcaption>{escape(line(pair["caption"]))}</figcaption></figure>'
-    photo = (image.get("shareSrc") or image["src"]) if image else HOME[slug][2]
+    photo = (image.get("shareSrc") or image["src"]) if image else data.get("shareSrc") or HOME[slug][2]
     if data.get("openingPages"):
         image = data["openingPages"]
         photo = image["shareSrc"]
@@ -294,6 +300,8 @@ def shell(data, content):
 
 def journey_map(journey):
     """Place source links on the corresponding points of the Natural Earth Mediterranean sheet."""
+    if journey.get("map", {}).get("projection") == "EPSG:3857":
+        return regional_journey_map(journey)
     marks, rows = [], []
     for number, stop in enumerate(journey["stops"], 1):
         x, y = (stop["lon"] - 10) / 25 * 100, (46 - stop["lat"]) / 19 * 100
@@ -310,6 +318,77 @@ def journey_map(journey):
             '<span class="sea-name adriatic">Mare Adriatico</span><span class="sea-name ionian">Mar Ionio</span><span class="sea-name mediterranean">Mar Mediterraneo</span>'
             f'{"".join(marks)}<span class="journey-scale"><span>250 km · 37° N</span></span></div><figcaption><span>Base cartografica</span> · {credit}</figcaption></figure><ol class="journey-stops">{"".join(rows)}</ol></div></section>')
 
+def regional_journey_map(journey):
+    """Render city-centre points over a locally registered EPSG:3857 physical map."""
+    from math import log, pi, radians, tan
+
+    spec = journey["map"]
+    bounds = spec["bounds"]
+    width, height = int(spec["width"]), int(spec["height"])
+    radius = 6378137.0
+
+    def project(lon, lat):
+        lat = max(-85.05112878, min(85.05112878, float(lat)))
+        return radius * radians(float(lon)), radius * log(tan(pi / 4 + radians(lat) / 2))
+
+    west, south = project(bounds["west"], bounds["south"])
+    east, north = project(bounds["east"], bounds["north"])
+
+    def position(lon, lat):
+        x, y = project(lon, lat)
+        px = (x - west) / (east - west) * 100
+        py = (north - y) / (north - south) * 100
+        if not (0 <= px <= 100 and 0 <= py <= 100):
+            raise ValueError(f'Itinerary point falls outside its regional map: {lon}, {lat}')
+        return px, py
+
+    marks, rows, references = [], [], []
+    story_label = line(spec["storyLinkLabel"])
+    coordinate_label = line(spec["coordinateLinkLabel"])
+    for number, stop in enumerate(journey["stops"], 1):
+        x, y = position(stop["lon"], stop["lat"])
+        label = escape(line(stop["short"]))
+        side = stop.get("side", "right")
+        if side not in {"left", "right"}:
+            raise ValueError(f'Invalid regional map label side for {stop["name"]}')
+        marks.append(
+            f'<a href="#scalo-{number}" class="journey-marker {side}" style="left:{x:.4f}%;top:{y:.4f}%">'
+            f'<span class="stop-symbol">{number}</span><b>{label}</b></a>'
+        )
+        source_links = [a(source["url"], line(source["label"])) for source in stop.get("sources", [])]
+        if not source_links and stop.get("sourceUrl"):
+            source_links.append(a(stop["sourceUrl"], story_label))
+        if stop.get("coordinateUrl"):
+            source_links.append(a(stop["coordinateUrl"], coordinate_label))
+        rows.append(
+            f'<li id="scalo-{number}" tabindex="-1"><h3>{escape(line(stop["name"]))}</h3>'
+            f'<p>{escape(line(stop["detail"]))}</p>{" · ".join(source_links)}</li>'
+        )
+
+    for point in spec.get("contextPoints", []):
+        x, y = position(point["lon"], point["lat"])
+        references.append(
+            f'<span class="journey-context-marker" style="left:{x:.4f}%;top:{y:.4f}%" aria-hidden="true">'
+            f'<b>{escape(line(point["name"]))}</b><i></i></span>'
+        )
+
+    natural_earth = a(spec["naturalEarthUrl"], line(spec["naturalEarthLabel"]), ' translate="no"')
+    geonames = a(spec["geonamesUrl"], line(spec["geonamesLabel"]), ' translate="no"')
+    projection = escape(line(spec["projectionLabel"]))
+    src = escape(spec["src"], quote=True)
+    srcset = escape(spec["srcset"], quote=True)
+    map_image = (
+        f'<img src="{src}" srcset="{srcset}" sizes="(max-width: 850px) 100vw, 58vw" '
+        f'width="{width}" height="{height}" alt="" decoding="async" loading="lazy">'
+    )
+    return (
+        f'<section id="itinerario"><h2>{escape(line(journey["title"]))}</h2><p>{escape(line(journey["note"]))}</p>'
+        f'<div class="journey-layout"><figure><div class="journey-map journey-map--regional" '
+        f'style="--journey-map-ratio:{width}/{height}">{map_image}{"".join(references)}{"".join(marks)}</div>'
+        f'<figcaption>{escape(line(spec["creditPrefix"]))} {natural_earth} · {geonames} · {projection}</figcaption>'
+        f'</figure><ol class="journey-stops">{"".join(rows)}</ol></div></section>'
+    )
+
 def document_pages(chapter):
     if "facsimile" not in chapter:
         if chapter.get("additionalFacsimiles"):
@@ -317,6 +396,61 @@ def document_pages(chapter):
         return []
     return [(chapter["id"], chapter["facsimile"]),
             *((entry["id"], entry) for entry in chapter.get("additionalFacsimiles", []))]
+
+
+def caption_index(chapter, pages):
+    index = chapter["captionIndex"]
+    identifier = "nomi-" + chapter["id"]
+    groups = []
+    for doc_id, image in pages:
+        if not image.get("captionRows"):
+            continue
+        rows = []
+        for row in image["captionRows"]:
+            names = ", ".join(f'<span data-caption-name translate="no">{escape(name)}</span>' for name in row["names"])
+            rows.append(f'<div data-caption-row><dt>{escape(line(row["label"]))}</dt><dd>{names}</dd></div>')
+        original = a("#documento-" + doc_id, line(image["pageLabel"]))
+        groups.append(f'<div data-caption-group><h4>{original}</h4><dl>{"".join(rows)}</dl></div>')
+    if not groups:
+        raise ValueError(f'No named rows for {identifier}')
+    return (f'<details class="caption-index" id="{identifier}" data-caption-index>'
+            f'<summary>{escape(line(index["title"]))}</summary><p>{escape(line(index["note"]))}</p>'
+            f'<div role="search" hidden><label for="{identifier}-query">Cerca tra i nomi delle didascalie</label>'
+            f'<div class="caption-query"><input id="{identifier}-query" type="search" aria-controls="{identifier}-results">'
+            '<button type="button" hidden>Azzera la ricerca</button></div>'
+            '<p role="status" aria-atomic="true"><span data-count hidden><span>Corrispondenze nelle didascalie</span> · <output></output></span>'
+            '<span data-empty hidden>Nessuna corrispondenza. Prova con una parte del cognome.</span></p></div>'
+            f'<div id="{identifier}-results">{"".join(groups)}</div></details>')
+
+
+def source_comparison(table, chapter):
+    columns = table["headers"]
+    rows = table["rows"]
+    if not columns or not rows or any(len(row) != len(columns) for row in rows):
+        raise ValueError(f'Invalid comparison dimensions in {chapter["id"]}')
+    row_urls = table.get("rowSourceUrls")
+    single_url = table.get("sourceUrl")
+    if bool(single_url) == bool(row_urls) or (row_urls and len(row_urls) != len(rows)):
+        raise ValueError(f'Expected one source for the table or one per row in {chapter["id"]}')
+    references = {source["url"] for source in chapter["sources"]}
+    if not set(row_urls or [single_url]).issubset(references):
+        raise ValueError(f'Unlisted table source in {chapter["id"]}')
+
+    headings = "".join(f'<th role="columnheader" scope="col">{escape(line(col))}</th>' for col in columns)
+    body = []
+    for index, (label, *values) in enumerate(rows):
+        row_title = a(row_urls[index], line(label)) if row_urls else escape(line(label))
+        cells = []
+        for header, value in zip(columns[1:], values):
+            mobile_label = f'<span class="comparison-label" aria-hidden="true">{escape(line(header))}</span>' if row_urls else ""
+            cells.append(f'<td role="cell">{mobile_label}{escape(line(value))}</td>')
+        body.append(f'<tr role="row"><th role="rowheader" scope="row">{row_title}</th>{"".join(cells)}</tr>')
+    action = " " + a(single_url, "Apri la fonte") if single_url else ""
+    style = " study-comparison" if row_urls else ""
+    return (f'<figure class="study-source-table{style}"><table role="table"><caption>{escape(line(table["caption"]))}</caption>'
+            f'<thead role="rowgroup"><tr role="row">{headings}</tr></thead>'
+            f'<tbody role="rowgroup">{"".join(body)}</tbody></table>'
+            f'<figcaption>{escape(line(table["note"]))}{action}</figcaption></figure>')
 
 
 def chapters_page(data, names):
@@ -384,20 +518,7 @@ def chapters_page(data, names):
         if "censusTable" in c:
             paragraphs += census_table.render(c["censusTable"], c["id"])
         if table := c.get("sourceTable"):
-            columns = table["headers"]
-            rows = table["rows"]
-            if not columns or not rows or any(len(row) != len(columns) for row in rows):
-                raise ValueError(f'Invalid columns or rows for {data["id"]}/{c["id"]}')
-            if table["sourceUrl"] not in [s["url"] for s in c["sources"]]:
-                raise ValueError(f'Unlisted table source for {data["id"]}/{c["id"]}')
-            headings = "".join(f'<th scope="col">{escape(line(col))}</th>' for col in columns)
-            body = []
-            for label, *values in rows:
-                cells = "".join(f'<td>{escape(line(value))}</td>' for value in values)
-                body.append(f'<tr><th scope="row">{escape(line(label))}</th>{cells}</tr>')
-            paragraphs += (f'<figure class="study-source-table"><table><caption>{escape(line(table["caption"]))}</caption>'
-                           f'<thead><tr>{headings}</tr></thead><tbody>{"".join(body)}</tbody></table>'
-                           f'<figcaption>{escape(line(table["note"]))} {a(table["sourceUrl"],"Apri la fonte")}</figcaption></figure>')
+            paragraphs += source_comparison(table, c)
         media_readers = (
             ("interview", "intervista-", "Guarda l’intervista qui", "Apri l’intervista su YouTube"),
             ("recording", "registrazione-", "Ascolta la registrazione", "Apri la registrazione su YouTube"),
@@ -503,6 +624,8 @@ def chapters_page(data, names):
             note = f'<p class="comparison-note">{escape(line(c["evidenceNote"]))}</p>' if c.get("evidenceNote") else ""
             paragraphs = note + '<dl class="source-comparison">' + "".join(pairs) + '</dl>' + paragraphs
         pages = document_pages(c)
+        if c.get("captionIndex"):
+            paragraphs += caption_index(c, pages)
         if len(pages) > 1:
             page_links = "".join(a("#documento-"+doc_id, line(plate["pageLabel"])) for doc_id, plate in pages)
             paragraphs += ('<nav class="document-pages" aria-label="Pagine del documento">'
@@ -521,6 +644,10 @@ def chapters_page(data, names):
             if image.get("diagram"):
                 frame += " diagram-facsimile"
             variants = ""
+            if image.get("thumbWidth"):
+                thumb = escape(image["thumb"], quote=True)
+                variants = (f' srcset="../../{thumb} {image["thumbWidth"]}w, {escape(src,quote=True)} {image["width"]}w"'
+                            ' sizes="auto, (max-width: 760px) 92vw, 800px"')
             for language, path in image.get("srcLanguages", {}).items():
                 if language not in {"en", "sl"} or not (SITE / path).is_file():
                     raise ValueError(f'Invalid localized image for {doc_slug}: {language} {path}')
@@ -599,9 +726,13 @@ def gazetteer(data, people, chapter_titles):
         place = escape(p["id"],quote=True)
         label = "Arbe e Campora" if place == "arbe" else PLACE_LABELS.get(place, forms[0]["name"])
         itinerary = p.get("mapEntry",{}).get("mapHref")
-        map_link = itinerary or ("index.html#carta/luoghi/"+place)
-        map_label = "Trova il luogo sulla carta dell’itinerario" if itinerary else "Trova il luogo sulla veduta satellitare"
-        cards.append(f'<article class="name-entry" id="{place}" data-name-entry data-search="{escape(display,quote=True)}"><h2>{escape(label)}</h2>{"".join(tables)}<p data-original-names>{escape(line(p["note"]))}</p><div data-original-names>{refs(p["sources"])}</div><nav class="study-people" aria-label="Esplora il luogo">{a("../../"+map_link,map_label)}{a("../../index.html#luoghi/"+place,"Storia del luogo")}</nav></article>')
+        if itinerary:
+            map_action = a("../../"+itinerary, "Trova il luogo sulla carta dell’itinerario")
+        elif p.get("mapEntry",{}).get("outsideRegionalMap"):
+            map_action = ""
+        else:
+            map_action = a("../../index.html#carta/luoghi/"+place, "Trova il luogo sulla veduta satellitare")
+        cards.append(f'<article class="name-entry" id="{place}" data-name-entry data-search="{escape(display,quote=True)}"><h2>{escape(label)}</h2>{"".join(tables)}<p data-original-names>{escape(line(p["note"]))}</p><div data-original-names>{refs(p["sources"])}</div><nav class="study-people" aria-label="Esplora il luogo">{map_action}{a("../../luoghi/"+place+"/index.html","Storia del luogo")}</nav></article>')
     related = name_story_index(data.get("storyPlaces", []), people, chapter_titles)
     return shell(data,'<div class="name-filter" hidden data-name-filter><label for="name-query">Cerca un nome in qualsiasi lingua</label><input id="name-query" type="search" autocomplete="off"><p role="status" aria-live="polite"></p></div>'+related+'<div class="name-grid">'+''.join(cards)+'</div>')
 
@@ -633,6 +764,9 @@ def shelf(data, prefix, person_names):
         for chapter in chapters:
             terms.extend(chapter["title"].values())
             terms.extend(source["title"] for source in chapter["sources"])
+            for _, image in document_pages(chapter):
+                for row in image.get("captionRows", []):
+                    terms.extend(name for name in row["names"] if name != "?")
         return " ".join(dict.fromkeys(terms))
 
     def card(book):
@@ -771,6 +905,8 @@ def build():
                     links=[["vite/"+person,names[person]] for person in card["people"]])
                 if "mapHref" in card:
                     new_places[place["id"]]["mapHref"] = card["mapHref"]
+                if card.get("outsideRegionalMap"):
+                    new_places[place["id"]]["outsideRegionalMap"] = True
         images = [(d.get("image") or {}, "", d["title"], "")]
         for chapter in d.get("chapters", []):
             for doc_id, plate in document_pages(chapter):

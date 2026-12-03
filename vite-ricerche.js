@@ -1,7 +1,31 @@
 "use strict";
 // Generated from edizioni/ricerche by .redazione/build-research.py.
 const researchConnections = {
+  "luoghi/torino": [
+    {
+      "href": "studi/torino-famiglie/index.html#casermette-e-lucento",
+      "title": "Due luoghi, un trasferimento"
+    },
+    {
+      "href": "studi/nomi/index.html#torino",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/antonio-vatta": [
+    {
+      "href": "studi/torino-famiglie/index.html#casermette-e-lucento",
+      "title": "Due luoghi, un trasferimento"
+    }
+  ],
   "luoghi/pola": [
+    {
+      "href": "studi/pola-buenos-aires/index.html#la-lettrice",
+      "title": "Una lettrice scrive al giornale"
+    },
+    {
+      "href": "studi/pola-buenos-aires/index.html#incontro-a-buenos-aires",
+      "title": "Due case in via Orseolo"
+    },
     {
       "href": "studi/bambini-esuli-di-pola/index.html#silvio-zulle",
       "title": "Silvio Zulle, i libri di prima elementare"
@@ -37,6 +61,18 @@ const researchConnections = {
     {
       "href": "studi/tabacco-adriatico/index.html#trasferimenti-italia",
       "title": "Dalle manifatture istriane alle fabbriche italiane"
+    },
+    {
+      "href": "studi/pola-fotografie-di-scuola/index.html#due-classi",
+      "title": "Due classi alla scuola Giusti"
+    },
+    {
+      "href": "studi/pola-fotografie-di-scuola/index.html#pra-pissacia",
+      "title": "Prà Pissacia e la macina"
+    },
+    {
+      "href": "studi/pola-fotografie-di-scuola/index.html#orsera-esodo",
+      "title": "Orsera, l’imbarco e la Sardegna"
     },
     {
       "href": "studi/pola-in-un-disco/index.html#pola-infanzia",
@@ -81,6 +117,16 @@ const researchConnections = {
     {
       "href": "studi/lessico/index.html#esodo-opzione",
       "title": "Esodo e opzione: un processo e una procedura"
+    }
+  ],
+  "vite/anita-franceschini-grossi": [
+    {
+      "href": "studi/pola-buenos-aires/index.html#la-lettrice",
+      "title": "Una lettrice scrive al giornale"
+    },
+    {
+      "href": "studi/pola-buenos-aires/index.html#incontro-a-buenos-aires",
+      "title": "Due case in via Orseolo"
     }
   ],
   "vite/silvio-zulle": [
@@ -469,6 +515,10 @@ const researchConnections = {
       "title": "Una lettera per via aerea, una bobina per mare"
     },
     {
+      "href": "studi/ana-slavec/index.html#ana-slavec-scuola-trieste",
+      "title": "La scuola di Trieste e il lavoro nei villaggi"
+    },
+    {
       "href": "studi/anita-pittoni/index.html#anita-pittoni-dal-filo-ai-libri",
       "title": "Un campione di canapa sulla carta"
     },
@@ -623,6 +673,10 @@ const researchConnections = {
     {
       "href": "studi/censimento-1910/index.html#la-revisione",
       "title": "Prima che i numeri andassero in stampa"
+    },
+    {
+      "href": "studi/trattati/index.html#carta-1d-1946",
+      "title": "La carta 1D e le frontiere esterne del TLT"
     },
     {
       "href": "studi/trattati/index.html#osimo",
@@ -875,6 +929,26 @@ const researchConnections = {
     {
       "href": "studi/rotte/index.html#fertilia-case-officine-e-terra",
       "title": "Case, officine e campi a Fertilia"
+    }
+  ],
+  "vite/ana-slavec": [
+    {
+      "href": "studi/ana-slavec/index.html#ana-slavec-scuola-trieste",
+      "title": "La scuola di Trieste e il lavoro nei villaggi"
+    },
+    {
+      "href": "studi/ana-slavec/index.html#ana-slavec-carte-e-memoria",
+      "title": "Carte di lavoro, memorie e una fotografia di diploma"
+    }
+  ],
+  "luoghi/banne": [
+    {
+      "href": "studi/ana-slavec/index.html#ana-slavec-carte-e-memoria",
+      "title": "Carte di lavoro, memorie e una fotografia di diploma"
+    },
+    {
+      "href": "studi/nomi/index.html#banne",
+      "title": "Repertorio dei nomi dei luoghi"
     }
   ],
   "luoghi/servola": [
@@ -1439,6 +1513,20 @@ const researchConnections = {
       "title": "Due sposi in via St. Andrea"
     }
   ],
+  "vite/nerina-milia": [
+    {
+      "href": "studi/pola-fotografie-di-scuola/index.html#due-classi",
+      "title": "Due classi alla scuola Giusti"
+    },
+    {
+      "href": "studi/pola-fotografie-di-scuola/index.html#pra-pissacia",
+      "title": "Prà Pissacia e la macina"
+    },
+    {
+      "href": "studi/pola-fotografie-di-scuola/index.html#orsera-esodo",
+      "title": "Orsera, l’imbarco e la Sardegna"
+    }
+  ],
   "luoghi/divaca": [
     {
       "href": "studi/ita-rina/index.html#ita-rina-provino-berlino",
@@ -1717,6 +1805,22 @@ const researchConnections = {
       "title": "Una capra scomparsa e una cornamusa"
     }
   ],
+  "luoghi/borovnica": [
+    {
+      "href": "studi/borovnica/index.html#nino-ceccarelli-a-borovnica",
+      "title": "La prigionia di Nino Ceccarelli a Borovnica"
+    },
+    {
+      "href": "studi/nomi/index.html#borovnica",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/nino-ceccarelli": [
+    {
+      "href": "studi/borovnica/index.html#nino-ceccarelli-a-borovnica",
+      "title": "La prigionia di Nino Ceccarelli a Borovnica"
+    }
+  ],
   "luoghi/cerkno": [
     {
       "href": "studi/ospedale-franja/index.html#i-primi-ricoveri",
@@ -1889,6 +1993,22 @@ const researchConnections = {
       "title": "Tende, scuola, lavoro e musica"
     }
   ],
+  "luoghi/el-khatatba": [
+    {
+      "href": "studi/el-shatt/index.html#lettera-simica-vlahov",
+      "title": "La lettera di Šimica Vlahov da El Khatatba"
+    },
+    {
+      "href": "studi/nomi/index.html#el-khatatba",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/simica-vlahov": [
+    {
+      "href": "studi/el-shatt/index.html#lettera-simica-vlahov",
+      "title": "La lettera di Šimica Vlahov da El Khatatba"
+    }
+  ],
   "vite/mate-bastian": [
     {
       "href": "studi/versi-memorie-disegni/index.html#mate-bastian-nebesa",
@@ -1971,12 +2091,6 @@ const researchConnections = {
       "title": "Esodo e opzione: un processo e una procedura"
     }
   ],
-  "luoghi/borovnica": [
-    {
-      "href": "studi/nomi/index.html#borovnica",
-      "title": "Repertorio dei nomi dei luoghi"
-    }
-  ],
   "luoghi/istria": [
     {
       "href": "studi/nomi/index.html#istria",
@@ -2049,7 +2163,17 @@ const researchConnections = {
   ]
 };
 const placeStudyGuides = {
+  "torino": [
+    {
+      "title": "Da Zara a Torino con Antonio Vatta",
+      "href": "studi/torino-famiglie/index.html#casermette-e-lucento"
+    }
+  ],
   "pola": [
+    {
+      "title": "Due vicini di Pola a Buenos Aires",
+      "href": "studi/pola-buenos-aires/index.html#la-lettrice"
+    },
     {
       "title": "Lasciare Pola da bambini",
       "href": "studi/bambini-esuli-di-pola/index.html#silvio-zulle"
@@ -2065,6 +2189,10 @@ const placeStudyGuides = {
     {
       "title": "Le tabacchine fra Rovigno, Pola e l’Italia",
       "href": "studi/tabacco-adriatico/index.html#pola-1920"
+    },
+    {
+      "title": "Le fotografie di scuola e i ricordi di Nerina Milia",
+      "href": "studi/pola-fotografie-di-scuola/index.html#due-classi"
     },
     {
       "title": "Sergio Endrigo, Pola in un disco",
@@ -2185,6 +2313,10 @@ const placeStudyGuides = {
       "href": "studi/rotte/index.html#quattro-posti-sul-saturnia"
     },
     {
+      "title": "Ana Slavec, la levatrice di Banne",
+      "href": "studi/ana-slavec/index.html#ana-slavec-scuola-trieste"
+    },
+    {
       "title": "Anita Pittoni: il filo e i libri",
       "href": "studi/anita-pittoni/index.html#anita-pittoni-dal-filo-ai-libri"
     },
@@ -2258,7 +2390,7 @@ const placeStudyGuides = {
     },
     {
       "title": "Il confine nei trattati",
-      "href": "studi/trattati/index.html#osimo"
+      "href": "studi/trattati/index.html#carta-1d-1946"
     },
     {
       "title": "Archivi in più lingue",
@@ -2327,6 +2459,12 @@ const placeStudyGuides = {
     {
       "title": "Archivi in più lingue",
       "href": "studi/archivi/index.html#fiume-registri-giornali"
+    }
+  ],
+  "banne": [
+    {
+      "title": "Ana Slavec, la levatrice di Banne",
+      "href": "studi/ana-slavec/index.html#ana-slavec-carte-e-memoria"
     }
   ],
   "servola": [
@@ -2491,6 +2629,12 @@ const placeStudyGuides = {
       "href": "studi/voci-istriane/index.html#due-voci-per-un-racconto"
     }
   ],
+  "borovnica": [
+    {
+      "title": "Nino Ceccarelli a Borovnica",
+      "href": "studi/borovnica/index.html#nino-ceccarelli-a-borovnica"
+    }
+  ],
   "cerkno": [
     {
       "title": "L’ospedale partigiano Franja",
@@ -2515,6 +2659,12 @@ const placeStudyGuides = {
     {
       "title": "Dalle isole dalmate a El Shatt: fuga, vita quotidiana e ritorno",
       "href": "studi/el-shatt/index.html#vita-quotidiana"
+    }
+  ],
+  "el-khatatba": [
+    {
+      "title": "Dalle isole dalmate a El Shatt: fuga, vita quotidiana e ritorno",
+      "href": "studi/el-shatt/index.html#lettera-simica-vlahov"
     }
   ],
   "bukovica": [
@@ -2738,6 +2888,20 @@ const researchPlaceNames = {
     "Servola",
     "Škedenj",
     "Servola / Škedenj"
+  ],
+  "torino": [
+    "Torino",
+    "Turin"
+  ],
+  "banne": [
+    "Banne",
+    "Bani"
+  ],
+  "el-khatatba": [
+    "الخطاطبة",
+    "Al-Khatatba",
+    "Khataba",
+    "El Khatatba"
   ]
 };
 const researchStoryPlaceNames = {
@@ -2774,6 +2938,60 @@ const researchStoryPlaceNames = {
   "pieris": "Pieris"
 };
 const researchDocuments = [
+  {
+    "id": "pola-anita-poesie-1985",
+    "title": "La proposta di Anita al direttore",
+    "date": "7 settembre 1985, n. 2404, p. 7",
+    "plates": [
+      "studio-pola-buenos-aires-la-lettrice"
+    ],
+    "sourceId": "ricerca-36fa91da2b1286",
+    "topic": "Infanzia e memoria a Pola",
+    "note": "La lettera «Sempre vicini» occupa una colonna e porta in fondo la firma di Anita Franceschini Grossi.",
+    "related": [
+      {
+        "href": "studi/pola-buenos-aires/index.html#la-lettrice",
+        "label": "Una lettrice scrive al giornale"
+      }
+    ],
+    "rightsNote": "Arena di Pola, archivio digitale, CC BY 4.0. Ritaglio della pagina a stampa."
+  },
+  {
+    "id": "pola-incontro-perusco",
+    "title": "Anita e Nereo a Buenos Aires",
+    "date": "10 giugno 1995, n. 2887, p. 2",
+    "plates": [
+      "studio-pola-buenos-aires-incontro-a-buenos-aires"
+    ],
+    "sourceId": "ricerca-21d1e771e19c19",
+    "topic": "Infanzia e memoria a Pola",
+    "note": "Alla base di una scala esterna posano due persone. Sotto la foto, Anita Franceschini Grossi racconta di avere ritrovato a Buenos Aires il vicino di casa della sua infanzia a Pola.",
+    "related": [
+      {
+        "href": "studi/pola-buenos-aires/index.html#documento-incontro-a-buenos-aires",
+        "label": "Due case in via Orseolo"
+      }
+    ],
+    "rightsNote": "Arena di Pola, archivio digitale, CC BY 4.0. Ritaglio della pagina a stampa che conserva fotografia e didascalia."
+  },
+  {
+    "id": "pola-in-ricordo-di-nereo",
+    "title": "Il ricordo di Nereo",
+    "date": "9 settembre 1995, n. 2899, p. 8",
+    "plates": [
+      "studio-pola-buenos-aires-in-ricordo-di-nereo"
+    ],
+    "sourceId": "ricerca-4b8a866ec5700c",
+    "topic": "Infanzia e memoria a Pola",
+    "note": "Sotto la testata «Lacrime d’esilio», la firma in fondo alla colonna attribuisce il ricordo ad Anita.",
+    "related": [
+      {
+        "href": "studi/pola-buenos-aires/index.html#documento-in-ricordo-di-nereo",
+        "label": "Due case in via Orseolo"
+      }
+    ],
+    "rightsNote": "Arena di Pola, archivio digitale, CC BY 4.0. Ritaglio della pagina a stampa."
+  },
   {
     "id": "grado-porto-hafen",
     "title": "Una cartolina del porto di Grado",
@@ -3297,6 +3515,60 @@ const researchDocuments = [
     "rightsNote": "Library of Congress, LC-DIG-ppmsc-09355. La scheda indica che non sono note restrizioni alla pubblicazione."
   },
   {
+    "id": "pola-classe-prima",
+    "title": "La prima classe nel 1936–37",
+    "date": "10 giugno 1995, n. 2887, p. 4",
+    "plates": [
+      "studio-pola-fotografie-di-scuola-due-classi"
+    ],
+    "sourceId": "ricerca-75fa60a55c97e9",
+    "topic": "Infanzia e memoria a Pola",
+    "note": "Le bambine con i grembiuli chiari posano in tre file. Nella didascalia firmata da Nerina Milia i punti interrogativi interrompono l’elenco dei nomi.",
+    "related": [
+      {
+        "href": "studi/pola-fotografie-di-scuola/index.html#documento-due-classi",
+        "label": "Due classi alla scuola Giusti"
+      }
+    ],
+    "rightsNote": "Arena di Pola, archivio digitale, CC BY 4.0. Ritaglio della pagina a stampa che conserva fotografia e didascalia."
+  },
+  {
+    "id": "pola-classe-quinta",
+    "title": "La quinta classe nel 1940–41",
+    "date": "16 marzo 1996, n. 2926, p. 7",
+    "plates": [
+      "studio-pola-fotografie-di-scuola-pola-classe-quinta"
+    ],
+    "sourceId": "ricerca-f415bb0ffa5f68",
+    "topic": "Infanzia e memoria a Pola",
+    "note": "Le alunne posano sedute e in piedi, a più altezze. La didascalia elenca le file e nomina anche la maestra Maria Uberti.",
+    "related": [
+      {
+        "href": "studi/pola-fotografie-di-scuola/index.html#documento-pola-classe-quinta",
+        "label": "Due classi alla scuola Giusti"
+      }
+    ],
+    "rightsNote": "Arena di Pola, archivio digitale, CC BY 4.0. Ritaglio della pagina a stampa che conserva fotografia e didascalia."
+  },
+  {
+    "id": "pola-tre-fotografie-del-prato",
+    "title": "Il prato, le case e la macina",
+    "date": "12 ottobre 1985, n. 2409, p. 5",
+    "plates": [
+      "studio-pola-fotografie-di-scuola-pra-pissacia"
+    ],
+    "sourceId": "ricerca-b149672b7d2227",
+    "topic": "Infanzia e memoria a Pola",
+    "note": "Un articolo con tre fotografie del quartiere. In basso a destra, una ragazza siede sulla macina. Nel testo firmato accanto, Nerina Milia si riconosce a dodici anni.",
+    "related": [
+      {
+        "href": "studi/pola-fotografie-di-scuola/index.html#pra-pissacia",
+        "label": "Prà Pissacia e la macina"
+      }
+    ],
+    "rightsNote": "Arena di Pola, archivio digitale, CC BY 4.0. Ritaglio con le tre immagini e l’articolo firmato da Nerina Milia."
+  },
+  {
     "id": "endrigo-parco-pola-2008",
     "title": "La delibera che dà il nome al parco di Pola",
     "date": "2008-10-29",
@@ -3729,6 +4001,24 @@ const researchDocuments = [
     "rightsNote": "Gazzetta Ufficiale del Regno d’Italia, 1920. Riproduzione gratuita e non autentica dal fascicolo ufficiale."
   },
   {
+    "id": "bnf-ge-c-17152",
+    "title": "The frontiers of the Free Territory of Trieste · Annex No. 1D",
+    "date": "dicembre 1946",
+    "plates": [
+      "studio-trattati-carta-1d-1946"
+    ],
+    "sourceId": "ricerca-8fbb687b0aca5e",
+    "topic": "Mappe e confini",
+    "note": "La tavola porta data e segnatura nel cartiglio e indica scala 1:100.000. È consultabile nel record Gallica collegato.",
+    "related": [
+      {
+        "href": "studi/trattati/index.html#carta-1d-1946",
+        "label": "La carta 1D e le frontiere esterne del TLT"
+      }
+    ],
+    "rightsNote": "Riproduzione Gallica riutilizzabile gratuitamente per usi non commerciali alle condizioni BnF, con attribuzione esatta; per l’uso commerciale occorre una licenza. La scansione conserva i margini e il cartiglio."
+  },
+  {
     "id": "parigi-articolo-19-inglese",
     "title": "La cittadinanza nei territori ceduti. Testo inglese",
     "date": "1947",
@@ -3767,6 +4057,111 @@ const researchDocuments = [
 ];
 (() => {
   const bibliography = {
+  "ricerca-0513ca19d32173": {
+    "title": "Gli Istriani a Torino. Percorsi tra le memorie e la storia. Per la costruzione di una cittadinanza europea.",
+    "url": "https://www.istoreto.it/materiali/Giorno%20del%20Ricordo/doc/467_1002_istrianitorino_04-05.pdf",
+    "by": "Riccardo Marchis (a cura di) · Istoreto e Provincia di Torino",
+    "date": "Febbraio 2005",
+    "origin": "Relazione di Enrico Miletto, stampa pp. 23–29, in particolare pp. 25–27 per le Casermette, il trasferimento e il lavoro; le testimonianze alle pp. 40 e seguenti sono raccolte da Miletto nel 2005 e pubblicate con nomi abbreviati.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-e67b6c0a1c5aaa": {
+    "title": "Villaggio di Santa Caterina",
+    "url": "https://www.museotorino.it/view/s/9e2b67ead76a45e7b2c6315e6658b714",
+    "by": "MuseoTorino",
+    "date": "",
+    "origin": "Il villaggio sorge a Lucento tra via Pirano e via Parenzo; la scheda pubblica Lat. 45.101839, Long. 7.644103. I lavori iniziarono nel 1954 e terminarono nel 1955; 253 nuclei familiari si trasferirono tra agosto e novembre 1955 e altri 100 nel 1956.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-aeda68c4b22030": {
+    "title": "Torino e gli Esuli delle ”Casermette”",
+    "url": "https://www.anvgd.it/torino-e-gli-esuli-delle-casermette/",
+    "by": "Roberto Travan",
+    "date": "La Stampa, 11 febbraio 2012; ripubblicato da ANVGD",
+    "origin": "L’articolo specifica che la sede delle Casermette era via Veglia, in Borgo San Paolo; riporta l’arrivo a Torino di Vatta nel 1951, il gioco nella squadra Fiumana, il trasferimento alle Case Rosse nel 1956 e i suoi ricordi sugli alloggi e le camerate.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-49a9471cf6a3a4": {
+    "title": "A Zadar exile in Italy: “Hate the war but not those, who suffer under it!”",
+    "url": "https://www.memoryofnations.eu/it/vatta-antonio-20210718-0",
+    "by": "Jan Blažek · Witness story in project Inconvenient Mobility",
+    "date": "Intervista registrata il 18 luglio 2021 · data della storia non indicata",
+    "origin": "La pagina dichiara che è un racconto di vita redatto da collaboratori esterni sulla base dei ricordi registrati, non uno studio storico. Nei paragrafi “Exodus” e “Turin” colloca l’uscita da Zara al 30 ottobre, sette mesi a Fiume, l’arrivo a Torino il 1° luglio 1951 e il lavoro di Vatta alla fonderia FIAT e poi alla Michelin.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-3b5f239330e6b0": {
+    "title": "Giorno del Ricordo, la memoria delle foibe e dell’esodo giuliano-dalmata",
+    "url": "https://www.cittametropolitana.torino.it/ufstampa/cronache/2022/dwd/num04.pdf#page=5",
+    "by": "Antonio Vatta · memoria autobiografica riproposta dalla Città metropolitana di Torino",
+    "date": "4 febbraio 2022 · stampa pp. 4–5",
+    "origin": "Il testo è presentato come “memoria autobiografica” di Vatta. Alle pp. 4–5 tratta della vita degli esuli e dei trasferimenti alle Casermette, a Lingotto, Falchera e Lucento nel 1955/56. È fonte per il suo punto di vista e la memoria dei luoghi; le sue interpretazioni generali non sono usate come controllo storiografico.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-d213ff0fe521bb": {
+    "title": "Casermette di Borgo San Paolo, ex Centro Raccolta Profughi",
+    "url": "https://museotorino.it/view/s/6b0557e14cae4593ab116ce42fe5a2fb",
+    "by": "MuseoTorino",
+    "date": "",
+    "origin": "La scheda indica via Veglia 44, l’uso del complesso per accogliere profughi giuliano-dalmati e l’attività del centro tra 1944 e 1966. Non pubblica coordinate numeriche per il sito.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6b1972e6d80271": {
+    "title": "Andare via",
+    "url": "https://www.memoryofnations.eu/it/vatta-antonio-1935?clipId=210971",
+    "by": "Antonio Vatta · testimonianza video, progetto Inconvenient Mobility",
+    "date": "Torino, 18 luglio 2021 · clip 3, 02:37",
+    "origin": "Fonte orale primaria pubblica. Il transcript del clip riporta la frase «il 30 ottobre del 44» e descrive la partenza per mare, il fuoco presso Pag e l’arrivo a Fiume. Riferimento diretto al clipId 210971; durata del clip 02:37. Non si usa l’audio integrale, riservato agli utenti registrati.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-8ba368a322ce0d": {
+    "title": "Antonio Vatta (1935)",
+    "url": "https://www.memoryofnations.eu/it/vatta-antonio-1935",
+    "by": "Memory of Nations · progetto Inconvenient Mobility",
+    "date": "Registrazione del 18 luglio 2021 · pagina consultata il 3 dicembre 2026",
+    "origin": "Profil biografico e scheda del clip. Il sommario in inglese stampa «30th November 1944», in contrasto con il 30 ottobre pronunciato nella testimonianza e con il racconto esteso dello stesso portale; la discrepanza va conservata.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b0a909437f7393": {
+    "title": "EU Italian. Tra passato e futuro, l’abbraccio di due mondi",
+    "url": "https://lavoce.hr/attualita/eu-italian-tra-passato-e-futuro-labbraccio-di-due-mondi",
+    "by": "La Voce del popolo",
+    "date": "2025 · giorno di pubblicazione non accertato",
+    "origin": "Resoconto di un incontro a Torino con studenti del progetto EU Italian; riporta che Vatta partì da Zara nell’ottobre 1944 su un cacciatorpediniere tedesco, passò davanti a Pago e rimase a Fiume sette mesi. Conferma indipendentemente il mese, non il giorno preciso.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-36fa91da2b1286": {
+    "title": "Sempre vicini",
+    "url": "https://arenadipola.com/articoli/44568",
+    "by": "Anita Franceschini Grossi · L’Arena di Pola",
+    "date": "7 settembre 1985, n. 2404, p. 7",
+    "origin": "Lettera firmata, nella prima colonna sotto «Scrittoio». Anita propone due titoli per un’antologia di versi degli esuli.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-21d1e771e19c19": {
+    "title": "Ritrovarsi dopo 52 anni",
+    "url": "https://arenadipola.com/articoli/23995",
+    "by": "Anita Franceschini Grossi · L’Arena di Pola",
+    "date": "10 giugno 1995, n. 2887, p. 2",
+    "origin": "Foto e didascalia firmata. Anita indica via Orseolo a Pola e racconta che i parenti ascoltarono i due amici ricordare i nomi dei vicini.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4b8a866ec5700c": {
+    "title": "In ricordo di Nereo",
+    "url": "https://arenadipola.com/articoli/22852",
+    "by": "Anita Franceschini Grossi · L’Arena di Pola",
+    "date": "9 settembre 1995, n. 2899, p. 8",
+    "origin": "Ricordo firmato nella rubrica «Lacrime d’esilio». L’autrice data esplicitamente l’incontro a novembre 1994 e ricorda la lettera scritta al ritorno.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-70f2c8d33fc099": {
+    "title": "Elargizioni",
+    "url": "https://arenadipola.com/articoli/22853",
+    "by": "L’Arena di Pola",
+    "date": "9 settembre 1995, n. 2899, p. 8",
+    "origin": "Sulla stessa pagina la rubrica registra 20.000 lire offerte da Anita al giornale in memoria di Nereo.",
+    "link": "Apri la fonte"
+  },
   "ricerca-7ff629f0f200fe": {
     "title": "Foibe, storia di Silvio: dall’esodo alla vita da profugo",
     "url": "https://www.avvenire.it/agora/cultura/foibe-storia-di-silvio-dallesodo-alla-vita-da-profugo_42926",
@@ -4405,9 +4800,9 @@ const researchDocuments = [
     "origin": "Descrive sedi e tipologie dei fondi utili per verificare residenze nei campi. Non attesta la famiglia di Melon.",
     "link": "Apri la fonte"
   },
-  "ricerca-3c0df7c8099757": {
+  "ricerca-eb52df40a12c03": {
     "title": "Presentato in sede il libro di Luciana Melon · Il berrettino rosso",
-    "url": "https://www.associazionedellecomunitaistriane.it/vocegiuliana/archivio2017/368.pdf#page=6",
+    "url": "https://obhettototnegscvxczg.supabase.volcanostudio.it/storage/v1/object/public/images/items/42918932-6f65-4e58-8cc8-2115a453d161/013-16-dicembre-2017.pdf#page=6",
     "by": "Alessandra Norbedo · La nuova Voce Giuliana",
     "date": "16 dicembre 2017 · pp. 6–7",
     "origin": "Fonte biografica e bibliografica. Riferisce il soggiorno di Melon e descrive la mappa inclusa nel suo volume.",
@@ -4421,9 +4816,9 @@ const researchDocuments = [
     "origin": "Profilo biografico di una collaboratrice. Fonte secondaria rispetto alla fotografia e al libro dell’autrice.",
     "link": "Apri la fonte"
   },
-  "ricerca-38da7e62e10210": {
+  "ricerca-4b7213c3f842f1": {
     "title": "La fotografia di Luciana Melon · Voce Giuliana, p. 7",
-    "url": "https://www.associazionedellecomunitaistriane.it/vocegiuliana/archivio2017/368.pdf#page=7",
+    "url": "https://obhettototnegscvxczg.supabase.volcanostudio.it/storage/v1/object/public/images/items/42918932-6f65-4e58-8cc8-2115a453d161/013-16-dicembre-2017.pdf#page=7",
     "by": "Alessandra Norbedo · La nuova Voce Giuliana, Associazione delle Comunità Istriane",
     "date": "16 dicembre 2017 · pp. 6–7",
     "origin": "Didascalia della fotografia a p. 7 dell’edizione 368 (2017). Identifica Melon a Padriciano nel marzo 1956, a un anno e mezzo. Fotografo e provenienza non dichiarati.",
@@ -5789,6 +6184,104 @@ const researchDocuments = [
     "by": "IstriaNet · Institut Adriatique de Sušak",
     "date": "Censimento del 1945, volume del 1946, tabella online del 2010 aggiornata nel 2024",
     "origin": "Tavola pubblicata da IstriaNet sulla base del Cadastre national de l’Istrie del 1946, pp. 208–209 secondo la scheda. Sotto Jesenovik la tabella elenca a Paroni due famiglie Soldatić, con le varianti Soldati e Soldatich. I soli cognomi non identificano la famiglia di Gina.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-e6857bbf5c81a5": {
+    "title": "Porodna babica šantla Ana iz okolice Trsta in njena zapuščina",
+    "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=1",
+    "by": "Kristina Kovačič · Slovenski etnografski muzej",
+    "date": "Etnolog 7 (1997), p. 71",
+    "origin": "Spiega il termine locale šantla e il suo legame con la relazione tra levatrice, madre e neonato.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-792deeedb2fdbb": {
+    "title": "Porodna babica šantla Ana iz okolice Trsta in njena zapuščina",
+    "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=3",
+    "by": "Kristina Kovačič · Slovenski etnografski muzej",
+    "date": "Etnolog 7 (1997), p. 73",
+    "origin": "Riferimento alla fondazione della scuola di Trieste e ai corsi in italiano e sloveno.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-0d803e1360a303": {
+    "title": "Porodna babica šantla Ana iz okolice Trsta in njena zapuščina",
+    "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=2",
+    "by": "Kristina Kovačič · Slovenski etnografski muzej",
+    "date": "Etnolog 7 (1997), p. 72",
+    "origin": "La didascalia identifica Ana Slavec nella fotografia del corso; la riproduzione non ha una licenza di riuso individuata.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-e6a36134e08499": {
+    "title": "Porodna babica šantla Ana iz okolice Trsta in njena zapuščina",
+    "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=4",
+    "by": "Kristina Kovačič · Slovenski etnografski muzej",
+    "date": "Etnolog 7 (1997), p. 74",
+    "origin": "Riferisce nascita, formazione e matrimonio di Ana Slavec; la didascalia attribuisce il diploma riprodotto ad Antonija Čuk di Trebče.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-f5397e470c3ca0": {
+    "title": "Porodna babica šantla Ana iz okolice Trsta in njena zapuščina",
+    "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=13",
+    "by": "Kristina Kovačič · Slovenski etnografski muzej",
+    "date": "Etnolog 7 (1997), p. 83, sintesi in inglese",
+    "origin": "L’abstract conferma i tre villaggi Bani, Ferlugi e Fernetiči e descrive l’attività di Ana Slavec fino a metà Novecento.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-693c2acdd6b2f0": {
+    "title": "Comune di Sesana / Opština Sežana",
+    "url": "https://www.parlamento.it/service/PDF/PDFServer/DF/323591.pdf#page=21",
+    "by": "Senato della Repubblica",
+    "date": "",
+    "origin": "L’elenco dei toponimi affianca Godignano a Godnje e Duttogliano a Dutovlje.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a671144df50539": {
+    "title": "Porodna babica šantla Ana iz okolice Trsta in njena zapuščina",
+    "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=5",
+    "by": "Kristina Kovačič · Slovenski etnografski muzej",
+    "date": "Etnolog 7 (1997), pp. 75–81",
+    "origin": "Pagina 75. In alto compare il diploma di Antonija Čuk. Sotto, Kovačič descrive i quaderni e il registro conservati nella vecchia casa di Ana.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-edf31bbab792fa": {
+    "title": "Porodna babica šantla Ana iz okolice Trsta in njena zapuščina",
+    "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=12",
+    "by": "Kristina Kovačič · Slovenski etnografski muzej",
+    "date": "Etnolog 7 (1997), p. 82",
+    "origin": "La bibliografia dell’articolo identifica l’archivio familiare di Ana Slavec Milkovič e ne indica il custode, Giorgio Bommarco; questo riferimento non prova che ogni oggetto descritto a p. 75 fosse nella stessa custodia.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-19974112fec3d5": {
+    "title": "Porodna babica šantla Ana iz okolice Trsta in njena zapuščina",
+    "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_kovacic_porodna.pdf#page=11",
+    "by": "Kristina Kovačič · Slovenski etnografski muzej",
+    "date": "Etnolog 7 (1997), p. 81",
+    "origin": "Pagina 81. La didascalia della fotografia di un battesimo del settembre 1939 identifica la levatrice e la madrina.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-9b9768979e2319": {
+    "title": "Registro topografico analitico",
+    "url": "https://www.isontina.beniculturali.it/getFile.php?id=3574#page=92",
+    "by": "Biblioteca statale Isontina, Gorizia · catalogo SebinaOpenLibrary",
+    "date": "Estratto del catalogo generato il 4 aprile 2017, p. 92",
+    "origin": "La scheda bibliografica registra Benvenuto Banelli, Kratek poduk o pravem babičevanju, Trieste: Amati, 1880, 103 pp., illustrato; inventario 19842, collocazione Slavica I.00 01061. È un record di catalogo, non una scansione né una licenza di riuso.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-039c0ed06ad68b": {
+    "title": "Učna knjiga za babice o porodoslovji : s 34 podobami",
+    "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3ADOC-1KHPILLE",
+    "by": "Alojz Valenta · Narodna in univerzitetna knjižnica, dLib.si",
+    "date": "Ljubljana, 1886; record digitale pubblicato il 19 luglio 2023",
+    "origin": "Edizione del 1886, con 34 illustrazioni. La Biblioteca nazionale e universitaria slovena conserva la copia digitalizzata e la identifica con il Public Domain Mark.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
@@ -8627,6 +9120,94 @@ const researchDocuments = [
     "origin": "Fiume, il molo, circa 1890–1900. Library of Congress, Prints and Photographs Division, Photochrom Prints, LC-DIG-ppmsc-09355. La biblioteca dichiara che non le sono note restrizioni alla pubblicazione.",
     "link": "Apri la fonte"
   },
+  "ricerca-75fa60a55c97e9": {
+    "title": "Una classe alle Giusti con vuoti da colmare - Nerina Milia - foto",
+    "url": "https://arenadipola.com/articoli/24011",
+    "by": "Nerina Milia",
+    "date": "",
+    "origin": "L’Arena di Pola, n. 2887, 10 giugno 1995, p. 4. Ricordo firmato della prima classe e del quartiere; alcuni nomi restano aperti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a006397e3e8d7b": {
+    "title": "L’Arena di Pola, 10 giugno 1995, p. 4",
+    "url": "https://arenadipola.com/immagini/pagine/1995/95-0610p004.jpg",
+    "by": "L’Arena di Pola",
+    "date": "",
+    "origin": "Scansione della pagina intera 4 del n. 2887. Permette di leggere il testo stampato e confrontarlo con la trascrizione automatica dell’articolo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f415bb0ffa5f68": {
+    "title": "Volti e memorie del tempo scolastico a Pola - foto",
+    "url": "https://arenadipola.com/articoli/24383",
+    "by": "arenadipola.com",
+    "date": "",
+    "origin": "L’Arena di Pola, n. 2926, 16 marzo 1996, p. 7. Didascalia scolastica non firmata.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e5bf67a03c411b": {
+    "title": "L’Arena di Pola, 16 marzo 1996, p. 7",
+    "url": "https://arenadipola.com/immagini/pagine/1996/96-0316p007.jpg",
+    "by": "L’Arena di Pola",
+    "date": "",
+    "origin": "Scansione della pagina intera 7 del n. 2926, con la fotografia della quinta classe e la didascalia stampata.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b149672b7d2227": {
+    "title": "Intorno a Prà Pissacia - Nerina Milia - foto",
+    "url": "https://arenadipola.com/articoli/44778",
+    "by": "Nerina Milia",
+    "date": "",
+    "origin": "L’Arena di Pola, n. 2409, 12 ottobre 1985, p. 5. Ricordo firmato di via Badoglio, Prà Pissacia e della ragazza sulla macina, identificata dall’autrice come sé stessa a dodici anni; nessuna data della foto è indicata.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9561a040aec523": {
+    "title": "L’Arena di Pola, 12 ottobre 1985, p. 5",
+    "url": "https://arenadipola.com/immagini/pagine/1985/85-1012p005.jpg",
+    "by": "L’Arena di Pola",
+    "date": "",
+    "origin": "Scansione della pagina intera 5 del n. 2409. Nel testo sono descritte tre immagini; quella della macina è la terza, in basso a destra, non la foto d’anteprima del record.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7675f6570ff244": {
+    "title": "LA COSCIENZA DI APPARTENERE A UN POPOLO CI HA SALVATO DAL TERRORE E DALLA GUERRA. LA TESTIMONIANZA DI NERINA MILIA, ESULE SCAMPATA AI MASSACRI DELLE FOIBE",
+    "url": "https://www.tottusinpari.it/2010/07/09/la-coscienza-di-appartenere-a-un-popolo-ci-ha-salvato-dal-terrore-e-dalla-guerra-la-testimonianza-di-nerina-milia-esule-scampata-ai-massacri-delle-foibe/",
+    "by": "Francesco Furcas · Il Portico di Cagliari; ripubblicato da Tottus in Pari",
+    "date": "",
+    "origin": "Intervista del 9 luglio 2010. La pagina contiene una discrepanza fra il 1946 menzionato in una frase e i dettagli della partenza nel febbraio 1947; la premessa colloca erroneamente Pola in Dalmazia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9916c30ca91b6f": {
+    "title": "15 febbraio 1947: Esodo!",
+    "url": "https://www.associazionedellecomunitaistriane.it/archivio/016-16-settembre-2011",
+    "by": "Nerina Milia",
+    "date": "",
+    "origin": "La nuova Voce Giuliana, n. 246, 16 settembre 2011, p. 4. Testimonianza in prima persona e firmata; distingue l’imbarco del 15 febbraio dalla partenza domenicale della Toscana.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-65add24022ea03": {
+    "title": "La nuova Voce Giuliana, n. 246, 16 settembre 2011, p. 4",
+    "url": "https://obhettototnegscvxczg.supabase.volcanostudio.it/storage/v1/object/public/images/items/42918932-6f65-4e58-8cc8-2115a453d161/016-16-settembre-2011.pdf#page=4",
+    "by": "Associazione delle Comunità Istriane",
+    "date": "",
+    "origin": "Scansione della pagina 4 con il testo firmato di Nerina.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2c5612c7d81787": {
+    "title": "La bella famiglia dei Masseni (Bibi) di Orsera",
+    "url": "https://www.associazionedellecomunitaistriane.it/archivio/021-16-dicembre-2013",
+    "by": "Nerina Milia · La nuova Voce Giuliana",
+    "date": "",
+    "origin": "La nuova Voce Giuliana, n. 294, 16 dicembre 2013, p. 2. La lettera di Nerina da Cagliari accompagna una fotografia di famiglia datata aprile 1928, prima della sua nascita.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1808bd3d24b035": {
+    "title": "La nuova Voce Giuliana, n. 294, 16 dicembre 2013, p. 2",
+    "url": "https://obhettototnegscvxczg.supabase.volcanostudio.it/storage/v1/object/public/images/items/42918932-6f65-4e58-8cc8-2115a453d161/021-16-dicembre-2013.pdf#page=2",
+    "by": "Associazione delle Comunità Istriane",
+    "date": "",
+    "origin": "Scansione della pagina 2 con la lettera di Nerina e la didascalia della fotografia Masseni.",
+    "link": "Apri la fonte"
+  },
   "ricerca-a8e794ba7c158e": {
     "title": "Tri ‘najlepše’ Jugoslovenke · Slovenski narod",
     "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-UNT4MOZ9/72e1690a-8860-457e-a3c8-9dd70e329b9a/PDF#page=2",
@@ -8637,11 +9218,11 @@ const researchDocuments = [
     "localizedBy": true
   },
   "ricerca-927e9aaee3b268": {
-    "title": "Iz umetniškega življenja v Berlinu",
+    "title": "Slovenec, 29. september 1928, letnik 56, št. 223",
     "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3Adoc-XKV73YYI/3a39db34-6346-4cdb-9fef-cbec4d72edd5/PDF#page=7",
-    "by": "Ferdo Delak · Slovenec",
+    "by": "Slovenec",
     "date": "29 settembre 1928",
-    "origin": "A pagina 7 di Slovenec del 29 settembre 1928 Ferdo Delak riferisce in prima persona le parole di Ida sul provino e sulla durata dell’ingaggio. La Biblioteca nazionale e universitaria slovena conserva il fascicolo con la segnatura P III 28988, MF (Komplet).",
+    "origin": "A pagina 7 di Slovenec del 29 settembre 1928 Ida racconta il provino e precisa la durata dell’ingaggio. La Biblioteca nazionale e universitaria slovena conserva il fascicolo con la segnatura P III 28988, MF (Komplet).",
     "link": "Apri la fonte"
   },
   "ricerca-c165dc59b9cfed": {
@@ -8674,6 +9255,15 @@ const researchDocuments = [
     "date": "18 ottobre 2013",
     "origin": "Ric18Ek, 18 ottobre 2013. La casa Škratelj a Divaccia ospita la mostra su Ita Rina. Fotografia ridimensionata per l’atlante.",
     "link": "Apri la fonte"
+  },
+  "ricerca-675b0462ab1a36": {
+    "title": "Jutro, 16. februar 1930",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-3CXK7DBT/1fb64b93-475c-4894-b62f-84cd1fc95177/PDF#page=12",
+    "by": "Firma Rade Pregarc nell’OCR; associazione del blocco non verificata sull’immagine",
+    "date": "16 febbraio 1930",
+    "origin": "La corrispondenza sul cinema a Berlino è nella pagina 12 del PDF. Il cronista riferisce le parole di una rivista cinematografica e aggiunge il proprio commento sulla provenienza dell’attrice.",
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-570d0000866d9b": {
     "title": "Stalna razstava Ita Rina · Muzej slovenskih filmskih igralcev",
@@ -8760,9 +9350,9 @@ const researchDocuments = [
     "origin": "Ripubblica il racconto autobiografico su giovinezza, francobolli, Grado e Brindisi; non è una testimonianza indipendente.",
     "link": "Apri la fonte"
   },
-  "ricerca-19ae35336f1cc7": {
+  "ricerca-a06611a5a7d743": {
     "title": "Ricordo di Sergio Endrigo in occasione del suo compleanno, 15 giugno 1933",
-    "url": "https://www.associazionedellecomunitaistriane.it/wp-content/uploads/2021/12/La-nuova-Voce-Giulianan-n.-404-1%C2%B0-giugno-2020.pdf#page=5",
+    "url": "https://obhettototnegscvxczg.supabase.volcanostudio.it/storage/v1/object/public/project-images/items/0.9266945285037566.pdf#page=5",
     "by": "Licio Felici · La nuova Voce Giuliana",
     "date": "1 giugno 2020 · n. 404, p. 5",
     "origin": "Nel ricordo del collegio, Felici colloca l’arrivo di Sergio a Brindisi nell’autunno 1947 e lo dice quattordicenne. La stessa pagina nomina il Collegio Nicolò Tommaseo e descrive la sua funzione per i ragazzi profughi.",
@@ -9766,11 +10356,11 @@ const researchDocuments = [
     "link": "Apri la fonte"
   },
   "ricerca-b98aebff99847f": {
-    "title": "Memorandum of Understanding regarding the Free Territory of Trieste",
+    "title": "Memorandum of Understanding regarding the Free Territory of Trieste · S/3301",
     "url": "https://digitallibrary.un.org/record/593466/files/S_3301-EN.pdf#page=2",
-    "by": "Italy, United Kingdom, United States and Yugoslavia · United Nations Security Council document S/3301",
-    "date": "5 ottobre 1954",
-    "origin": "Fonte primaria ONU: p. 2 descrive l’amministrazione militare provvisoria delle Zone A e B; l’allegato II, art. 4(c), pp. 3–4 dell’allegato, prevede scuole nella lingua materna e parità anche nel riconoscimento dei diplomi.",
+    "by": "United Nations Security Council",
+    "date": "05.10.1954",
+    "origin": "Il punto 1 dice che l’occupazione e il governo militari nelle Zone A e B erano mantenuti dalla fine della guerra; il punto 3 rinvia alla carta dell’Allegato I.",
     "link": "Apri la fonte"
   },
   "ricerca-3a1200e63179a5": {
@@ -9935,6 +10525,38 @@ const researchDocuments = [
     "by": "Gradska knjižnica i čitaonica Pula",
     "date": "2011",
     "origin": "Il calendario della biblioteca registra la nascita a Susgnevizza e la morte a Pola.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-40121b3970af57": {
+    "title": "Borovnica. La testimonianza di Nino Ceccarelli, sopravvissuto al campo di concentramento di Tito",
+    "url": "https://www.youtube.com/watch?v=ISIc8aql60w",
+    "by": "ANVGD Comitato provinciale di Gorizia",
+    "date": "20 maggio 2026",
+    "origin": "Testimonianza orale, 10 min 21 s. Il comitato di Gorizia attribuisce la raccolta della testimonianza ad Alberto Urizio.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ea6d45f99f9a7a": {
+    "title": "Le ricerche di Franco Gobbato e la testimonianza di Nino Ceccarelli presentate dall’ANVGD Gorizia",
+    "url": "https://www.anvgd.it/le-ricerche-di-franco-gobbato-e-la-testimonianza-di-nino-ceccarelli-presentate-dallanvgd-gorizia/",
+    "by": "ANVGD Comitato provinciale di Gorizia",
+    "date": "22 maggio 2026",
+    "origin": "Il resoconto della proiezione del 18 maggio 2026 identifica chi ha presentato il filmato e chi ha raccolto la testimonianza.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c465d00a6ac6bb": {
+    "title": "A 101 anni Nino Ceccarelli racconta la sua prigionia in guerra",
+    "url": "https://www.ilrestodelcarlino.it/cesena/cronaca/a-101-anni-nino-ceccarelli-0d20c2ff",
+    "by": "Gilberto Mosconi · Il Resto del Carlino",
+    "date": "17 maggio 2025",
+    "origin": "Cronaca di un incontro a San Piero in Bagno. Mosconi riferisce le circostanze della cattura e della liberazione senza precisarne le date.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6efdad79d58a0c": {
+    "title": "Spomin in pozaba v Jugoslaviji po drugi svetovni vojni: primer taborišča Borovnica v Sloveniji",
+    "url": "https://dlib.si/details/URN:NBN:SI:DOC-64FANEGX",
+    "by": "Urška Lampe",
+    "date": "2021 · Acta Histriae 29 (1), 135–158 · DOI 10.19233/AH.2021.7",
+    "origin": "A p. 136 Lampe ricostruisce la storia del campo. A p. 137 discute i limiti degli elenchi di dispersi. Lo studio non menziona Ceccarelli.",
     "link": "Apri la fonte"
   },
   "ricerca-1ee622376381e1": {
@@ -10685,6 +11307,78 @@ const researchDocuments = [
     "link": "Apri la fonte",
     "localizedBy": true
   },
+  "ricerca-14062193264acf": {
+    "title": "U Slobodnoj Dalmaciji objavljen opsežan prikaz knjige ‘El Shatt – Dalmatinci u pustinji’",
+    "url": "https://vrgorskestarine.hr/2024/03/26/u-slobodnoj-dalmaciji-objavljen-opsezan-prikaz-knjige-el-shatt-dalmatinci-u-pustinji/",
+    "by": "Vinko Vuković; republished by Društvo prijatelja vrgorske starine",
+    "date": "24 marzo 2024 (Slobodna Dalmacija, pp. 16–19); ripubblicato il 26 marzo",
+    "origin": "Il testo nomina la profuga, il figlio Roko e la pubblicazione della lettera il 27 agosto 1944; riporta una trascrizione parziale. È una fonte posteriore che riprende il libro di Branko Radonić, non il documento originale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-220c27db04a724": {
+    "title": "HR DAST – 23 Jugoslavenski zbjeg u Egiptu",
+    "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=109",
+    "by": "Državni arhiv u Splitu · Maja Kovačević Kuzmanić",
+    "date": "2021 · inventario sommario",
+    "origin": "p. 109: descrive la serie «Vijesti» di El Khatatba; pp. 54 e 112: elenca indici e registri nominativi del campo IV. L’inventario non dà coordinate né un perimetro del campo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-d4279c67d0891c": {
+    "title": "HR DAST – 23 Jugoslavenski zbjeg u Egiptu",
+    "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=112",
+    "by": "Državni arhiv u Splitu · Maja Kovačević Kuzmanić",
+    "date": "Inventario, 2021; registri del campo IV, 1944–1945",
+    "origin": "La p. 112 descrive i registri del campo IV, con dati individuali come arrivo, famiglia e luogo e data di nascita. Il sommario inventario non mostra la voce di Šimica Vlahov.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9dff227be14ab4": {
+    "title": "HR DAST – 23 Jugoslavenski zbjeg u Egiptu",
+    "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=54",
+    "by": "Državni arhiv u Splitu · Maja Kovačević Kuzmanić",
+    "date": "Inventario, 2021; indici del campo IV",
+    "origin": "La p. 54 elenca gli indici alfabetici del campo IV di Khatatba (unità tecniche 346–348), senza pubblicarne i nomi.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-80b6a3d94db6fb": {
+    "title": "First report to Congress on United States participation in operations of UNRRA under the Act of March 28, 1944, as of September 30, 1944",
+    "url": "https://www.govinfo.gov/content/pkg/GOVPUB-PR32_5800-2288d32740ecb3f38df168dab7a2d3b3/pdf/GOVPUB-PR32_5800-2288d32740ecb3f38df168dab7a2d3b3.pdf#page=23",
+    "by": "United Nations Relief and Rehabilitation Administration · U.S. Government Printing Office",
+    "date": "1945 · printed p. 21 (PDF p. 23)",
+    "origin": "Tabella IV: Khataba, «Northern Egypt», è elencata separatamente da El Shatt, presso Suez; 5.371 persone a maggio 1944 e 9.500 stimate a settembre.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6c329e4c883b23": {
+    "title": "السادات | مصلحة الضرائب المصرية",
+    "url": "https://eta.gov.eg/ar/node/998",
+    "by": "مصلحة الضرائب المصرية · Egyptian Tax Authority",
+    "date": "",
+    "origin": "La pagina ufficiale dell’ufficio di Sadat, nel governatorato di Menoufia, include الخطاطبة fra le località coperte. Conferma la collocazione amministrativa attuale, non il sito storico del campo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-dbaa069d7957e8": {
+    "title": "Al-Khatatba, Sadat City — Shiyakha in Egypt",
+    "url": "https://openadmindata.org/eg/shiyakhas/-eg171102/",
+    "by": "Open Admin Data",
+    "date": "",
+    "origin": "Il record fornisce coordinate 30.376, 30.840 WGS84 per l’unità moderna. Open Admin Data dichiara licenza CC BY 4.0 e indica OCHA COD-AB/HDX come fonte principale per l’Egitto. Il punto non è la coordinata accertata del campo IV.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ddd28eccdff845": {
+    "title": "About Open Admin Data",
+    "url": "https://openadmindata.org/about/",
+    "by": "Open Admin Data",
+    "date": "",
+    "origin": "Dichiara la licenza CC BY 4.0 del dataset e indica OCHA COD-AB tramite HDX come fonte primaria per l’Egitto.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-51c2aabc2a5668": {
+    "title": "Prvić",
+    "url": "https://dalmatiasibenik.hr/it/esplora/isole/prvic/",
+    "by": "Šibenik-Knin County Tourist Board",
+    "date": "",
+    "origin": "La pagina italiana della comunità turistica della contea chiama l’isola «Prvić (Provicchio)» e nomina Šepurine.",
+    "link": "Apri la fonte"
+  },
   "ricerca-e245594842fb42": {
     "title": "Sumarni inventar: Jugoslavenski zbjeg u Egiptu, 1944.–1946.",
     "url": "https://www.das.hr/wp-content/uploads/2021/12/HR-DAST-23-Zbjeg-u-Egiptu.pdf#page=105",
@@ -11395,6 +12089,78 @@ const researchDocuments = [
     "origin": "Il resoconto ricorda che Tromba visse l’esperienza di diversi collegi senza specificarne i nomi, le date o la durata.",
     "link": "Apri la fonte"
   },
+  "ricerca-8fbb687b0aca5e": {
+    "title": "The frontiers of the Free Territory of Trieste · Annex No. 1D",
+    "url": "https://gallica.bnf.fr/ark:/12148/btv1b531969196/",
+    "by": "United States Department of State, Map Division · Army Map Service",
+    "date": "dicembre 1946",
+    "origin": "Facsimile Gallica, BnF, département Cartes et plans, GE C-17152. Il foglio reca «ANNEX NO. 1D», «December 1946» e scala 1:100.000.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7735972bba60a4": {
+    "title": "Treaty of Peace with Italy · articles 1, 4 and 5",
+    "url": "https://www.gazzettaufficiale.it/eli/gu/1947/12/24/295/so/000/sg/pdf#page=44",
+    "by": "Gazzetta Ufficiale della Repubblica Italiana, no. 295, ordinary supplement",
+    "date": "24.12.1947",
+    "origin": "P. 43 per l’art. 1 e p. 44 per gli artt. 4–5. L’art. 1 dà priorità alla descrizione testuale se diverge dalla carta; l’art. 5 affida alle commissioni la demarcazione sul terreno.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6a9a7ab183135c": {
+    "title": "Treaty of Peace with Italy · articles 21 and 22",
+    "url": "https://www.gazzettaufficiale.it/eli/gu/1947/12/24/295/so/000/sg/pdf#page=47",
+    "by": "Gazzetta Ufficiale della Repubblica Italiana, no. 295, ordinary supplement",
+    "date": "24.12.1947",
+    "origin": "P. 47: l’art. 21 istituisce il Territorio Libero fra l’Adriatico e i confini descritti negli artt. 4 e 22; l’art. 22 descrive il confine con la Jugoslavia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1a44b442d542ea": {
+    "title": "Annex I (maps) to Treaty of Peace with Italy · Map D",
+    "url": "https://treaties.un.org/doc/publication/UNTS/Volume%2050/v50.pdf#page=53",
+    "by": "United Nations Treaty Series, vol. 50, no. 747",
+    "date": "1950",
+    "origin": "Il sommario identifica la carta D come «Frontiers of the Free Territory of Trieste (articles 4 and 22)». La tavola consultata è a p. 53 del PDF.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-26aa372a13e082": {
+    "title": "Agreement between the Supreme Allied Commander Mediterranean Theater of Operations and the Supreme Commander of the Yugoslav Army · text reproduced in FRUS 1945, vol. IV, document 1107",
+    "url": "https://history.state.gov/historicaldocuments/frus1945v04/d1107",
+    "by": "U.S. Department of State, Office of the Historian",
+    "date": "20.06.1945",
+    "origin": "Il testo riprodotto dice che le aree sotto il comando alleato e jugoslavo seguivano i confini segnati nelle mappe A e B degli allegati. Una nota editoriale precisa che l’accordo attuativo fu firmato a Duino il 20 giugno 1945.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-007febf6a8ac66": {
+    "title": "Trattato di Parigi (1947) · Fig. 1: carta dell’Istituto Geografico Visceglia (1953)",
+    "url": "https://www.regionestoriafvg.eu/tematiche/tema/252/Trattato-di-Parigi",
+    "by": "Istituto regionale per la storia della Resistenza e dell’Età contemporanea nel Friuli Venezia Giulia",
+    "date": "1953",
+    "origin": "La didascalia identifica la carta come pubblicata dall’Istituto Geografico Visceglia di Roma nel 1953. La pagina dichiara tutti i diritti riservati: qui si fornisce il solo collegamento.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-312439bf9c8d01": {
+    "title": "Letter dated 5 October 1954 from the Observer of Italy to the United Nations and representatives of the United Kingdom, the United States and Yugoslavia · S/3301/Add.1",
+    "url": "https://digitallibrary.un.org/record/593473?ln=en",
+    "by": "United Nations Security Council",
+    "date": "05.10.1954",
+    "origin": "Il record ufficiale identifica le parti, la data e il documento come un allegato del Memorandum con una carta.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-09a67cd4d73c96": {
+    "title": "Map showing the boundary between the areas to come under the civil administration of Italy and Yugoslavia in accordance with the Memorandum of Understanding, and the boundary between Yugoslavia and the Free Territory of Trieste · Annex I",
+    "url": "https://digitallibrary.un.org/record/605329/files/S_SUPP_1954_4--%5EOR_SC_1954_4%5E-EN.pdf?version=1#page=54",
+    "by": "United Nations Security Council, Official Records, 1954, Supplement No. 4",
+    "date": "1954",
+    "origin": "Link diretto alla tavola a p. 54 del PDF; la legenda e la nota sul confine jugoslavo-TLT sono leggibili nel foglio.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2c9954e01a334c": {
+    "title": "Conditions of use of Gallica",
+    "url": "https://gallica.bnf.fr/accueil/fr/html/conditions-dutilisation-de-gallica",
+    "by": "Bibliothèque nationale de France",
+    "date": "",
+    "origin": "Il riuso non commerciale dei contenuti BnF è gratuito alle condizioni indicate, con attribuzione «Source gallica.bnf.fr / Bibliothèque nationale de France»; il riuso commerciale richiede una licenza.",
+    "link": "Apri la fonte"
+  },
   "ricerca-707a6159e3bf1f": {
     "title": "Treaty of Peace with Italy, art. 19",
     "url": "https://www.gazzettaufficiale.it/eli/gu/1947/12/24/295/so/000/sg/pdf#page=6",
@@ -11740,10 +12506,10 @@ const researchDocuments = [
     "origin": "Le forme Pićan e Pedena sono affiancate dalla mappa regionale. Il portale turistico croato colloca qui una sede vescovile che, secondo la scheda, durò dalla tarda antichità fino alla fine del XVIII secolo. Il nome identifica il borgo sulla collina, non tutta l’Istria centrale percorsa dalle memorie del parroco Pietro Rensi.",
     "link": "Apri la fonte"
   },
-  "ricerca-28dfd8d2994717": {
+  "ricerca-4396d323d415e8": {
     "title": "Il diario di monsignor Pietro Rensi e la sua edizione",
-    "url": "https://www.associazionedellecomunitaistriane.it/wp-content/uploads/2021/12/La-nuova-Voce-Giuliana-n.-392-16-novembre-2019.pdf#page=4",
-    "by": "associazionedellecomunitaistriane.it",
+    "url": "https://obhettototnegscvxczg.supabase.volcanostudio.it/storage/v1/object/public/images/items/42918932-6f65-4e58-8cc8-2115a453d161/010-16-novembre-2019.pdf#page=4",
+    "by": "obhettototnegscvxczg.supabase.volcanostudio.it",
     "date": "",
     "origin": "Le forme Pićan e Pedena sono affiancate dalla mappa regionale. Il portale turistico croato colloca qui una sede vescovile che, secondo la scheda, durò dalla tarda antichità fino alla fine del XVIII secolo. Il nome identifica il borgo sulla collina, non tutta l’Istria centrale percorsa dalle memorie del parroco Pietro Rensi.",
     "link": "Apri la fonte"
@@ -12420,6 +13186,57 @@ const researchDocuments = [
     "origin": "Nella carta del patrimonio culturale, la scheda 440580 colloca il museo in via del Pane Bianco a 45,625569° N e 13,785618° E.",
     "link": "Apri la fonte"
   },
+  "ricerca-c110b712b8d37f": {
+    "title": "Turin",
+    "url": "https://www.geonames.org/3165524/turin.html",
+    "by": "GeoNames",
+    "date": "",
+    "origin": "Identifica Torino come città. Il punto GeoNames è riferito alla città nel suo insieme, non alle Casermette né a Santa Caterina; non è usato come coordinata dei siti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-87803775572547": {
+    "title": "Gli Istriani a Torino. Percorsi tra le memorie e la storia. Per la costruzione di una cittadinanza europea.",
+    "url": "https://www.istoreto.it/materiali/Giorno%20del%20Ricordo/doc/467_1002_istrianitorino_04-05.pdf#page=28",
+    "by": "Istoreto · a cura di Riccardo Marchis; relazione di Enrico Miletto",
+    "date": "",
+    "origin": "La relazione di Miletto, pp. 23–29 della stampa, descrive le Casermette di Borgo San Paolo e le sistemazioni in camerate; precisa che nel 1955 cessò l’attività del padiglione Nord, non dell’intero centro. Le interviste mantengono le iniziali delle persone e non vanno attribuite ad Antonio Vatta.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-43da0fa3ee372e": {
+    "title": "OpenStreetMap node 515024239: Banne / Bani",
+    "url": "https://www.openstreetmap.org/node/515024239",
+    "by": "OpenStreetMap contributors",
+    "date": "Dato cartografico consultato il 3 dicembre 2026",
+    "origin": "Il nodo identifica Banne / Bani come villaggio (`place=village`) e registra le coordinate 45.6777857, 13.8023740. Licenza dati: ODbL 1.0; attribuzione OpenStreetMap.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-69a03fd9f26b48": {
+    "title": "Bani: zgodovina kraškega naselja skozi stare katastrske mape, listine in pričevanja",
+    "url": "https://www.trst.it/bani/ondile_Dir/ondile_Page1.htm",
+    "by": "Slovensko Kulturno Društvo GRAD · Associazione Culturale Slovena GRAD",
+    "date": "Edizione del 1993, dati catalografici riportati nel colophon online",
+    "origin": "Il colophon online indica Kristina Kovačič come curatrice e SKD GRAD – Bani come editore; il titolo presenta una storia del villaggio tratta da mappe catastali, documenti e testimonianze.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-28246c213ebfa6": {
+    "title": "Visitando Banne/Bani, paese sull’altipiano carsico, da Stari Kal a Badalučka",
+    "url": "https://museostorianaturaletrieste.it/visitando-bannebani-paese-sullaltipiano-carsico-da-stari-kal-a-badalucka/",
+    "by": "Museo Civico di Storia Naturale di Trieste",
+    "date": "Avviso del 26 aprile 2018; visita annunciata per il 29 aprile",
+    "origin": "La scheda annuncia una visita a Banne/Bani accompagnata da Pavel Vidau e Neva Hussu, in collaborazione con l’associazione SKD-ACS GRAD.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-cbe779b75c78fc": {
+    "title": "Prvić Šepurine",
+    "url": "https://www.enciklopedija.hr/clanak/prvic-sepurine",
+    "by": "Hrvatska enciklopedija · Leksikografski zavod Miroslav Krleža",
+    "date": "",
+    "origin": "Voce geografica croata: descrive Šepurine come abitato e porticciolo sulla costa nord-occidentale dell’isola di Prvić e registra le varianti storiche Sipurine e Šepurine.",
+    "link": "Apri la fonte"
+  },
   "ricerca-7ecd9bd25cd91f": {
     "title": "Emigrazione italiana verso l’Austria (1870–1914): Trieste come luogo di destinazione e di accoglienza",
     "url": "https://sa-fvg.cultura.gov.it/fileadmin/materiali/DORSI_Pierpaolo__Emigrazione_italiana_verso_l_Austria_1870-1914.pdf#page=8",
@@ -12582,6 +13399,104 @@ const researchDocuments = [
   }
 };
   const additions = {
+  "antonio-vatta": {
+    "name": "Antonio Vatta",
+    "placeId": "zara",
+    "otherPlaceIds": [
+      "fiume",
+      "torino"
+    ],
+    "eraId": "esodo",
+    "years": "n. 1935",
+    "place": "Zara, Fiume e Torino",
+    "headline": "Antonio Vatta: la partenza, il lavoro e le case a Torino",
+    "teaser": "Quando giocava nella Fiumana, Antonio Vatta viveva con i suoi nelle camerate di via Veglia a Torino. Era arrivato da Zara passando per Fiume. Ricordava bene cosa cambiò per la famiglia quando, nel 1956, si trasferì in un appartamento a Lucento.",
+    "sections": [
+      {
+        "title": "Da Zara a Fiume",
+        "text": "Antonio Vatta nacque a Zara nel 1935. Nell’ottobre 1944 lasciò la città con il padre su un cacciatorpediniere tedesco. Nel 2025 raccontò al quotidiano La Voce del popolo il passaggio davanti all’isola di Pago e la sosta a Fiume, durata sette mesi. Di quel viaggio aveva già parlato davanti a una telecamera a Torino nel 2021.",
+        "refs": [
+          "ricerca-b0a909437f7393",
+          "ricerca-6b1972e6d80271",
+          "ricerca-8ba368a322ce0d"
+        ]
+      },
+      {
+        "title": "Giocare per la Fiumana",
+        "text": "Nel 1951 la famiglia viveva alle Casermette di via Veglia, a Torino. Antonio e il fratello giocavano nella Fiumana, la squadra ricordata nel servizio di Roberto Travan per La Stampa. Poco prima dei diciott’anni Antonio entrò alla fonderia della FIAT Mirafiori. Nel racconto raccolto da Memory of Nations, a quel primo impiego seguono venticinque anni di lavoro alla Michelin.",
+        "refs": [
+          "ricerca-aeda68c4b22030",
+          "ricerca-49a9471cf6a3a4",
+          "ricerca-3b5f239330e6b0"
+        ]
+      },
+      {
+        "title": "Quaranta metri quadrati a Lucento",
+        "text": "Nel 1956 i Vatta si trasferirono alle Case Rosse di Lucento. Antonio ricordava un alloggio di circa quaranta metri quadrati, senza termosifoni. Dopo gli anni passati in camerata, con i servizi in comune, quello spazio riservato alla famiglia gli parve un miglioramento. In una memoria autobiografica ripubblicata nel 2022 tornò sull’esperienza collettiva di chi dalle Casermette era arrivato a Lucento.",
+        "refs": [
+          "ricerca-aeda68c4b22030",
+          "ricerca-e67b6c0a1c5aaa",
+          "ricerca-3b5f239330e6b0"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "La partenza raccontata da Antonio Vatta",
+      "body": "«Andare via» dura 2 minuti e 37 secondi. Il progetto Memory of Nations attribuisce questo estratto all’intervista registrata a Torino il 18 luglio 2021. Nel parlato si sente il 30 ottobre 1944. Il sommario inglese del portale riporta il 30 novembre. Nell’intervista a La Voce del popolo Vatta indica ottobre, senza precisare il giorno.",
+      "refs": [
+        "ricerca-6b1972e6d80271"
+      ]
+    }
+  },
+  "anita-franceschini-grossi": {
+    "name": "Anita Franceschini Grossi",
+    "placeId": "pola",
+    "otherPlaceIds": [],
+    "eraId": "frontiera",
+    "years": "Scritti del 1985 e del 1995",
+    "place": "Pola e Buenos Aires",
+    "headline": "La vicina di via Orseolo",
+    "teaser": "Dopo cinquantadue anni due vicini di via Orseolo si ritrovano a Buenos Aires. Una fotografia conserva i loro volti. Le lettere di Anita raccontano che cosa si dissero.",
+    "sections": [
+      {
+        "title": "Due case in via Orseolo",
+        "text": "Anita e Nereo Perusco erano stati vicini di casa in via Orseolo a Pola. Quando si ritrovarono a Buenos Aires nel novembre 1994, erano passati cinquantadue anni dall’ultima volta che si erano visti. I parenti di Anita li sentirono ripetere i nomi dei vecchi vicini e si meravigliarono di quanti ne ricordassero. La fotografia dei due ai piedi di una scala uscì il 10 giugno 1995.",
+        "refs": [
+          "ricerca-21d1e771e19c19",
+          "ricerca-4b8a866ec5700c"
+        ]
+      },
+      {
+        "title": "Una lettrice scrive al giornale",
+        "text": "Nel 1985 Anita Franceschini Grossi scrisse al direttore dell’Arena di Pola. Sul giornale leggeva notizie, poesie e nomi di persone conosciute. Per il quarantesimo anniversario propose di riunire i versi apparsi sulle sue pagine in un libro da lasciare a chi sarebbe venuto dopo. Fece anche il nome di un poeta che ricordava, Lucio Vicario. La sua lettera si legge nella rubrica «Scrittoio».",
+        "refs": [
+          "ricerca-36fa91da2b1286"
+        ]
+      },
+      {
+        "title": "La lettera dopo il viaggio",
+        "text": "Dopo quel viaggio Anita scrisse a Nereo una lunga lettera, tornando sui giochi d’infanzia e sull’amicizia con suo fratello Pino. Nereo le aveva promesso una visita in Svizzera. Pochi mesi dopo l’incontro morì. Nel ricordo pubblicato il 9 settembre Anita riferì anche perché l’amico aveva scelto di non rivedere Pola: voleva conservarne l’immagine che portava con sé. Nella stessa pagina una breve nota registra le 20.000 lire da lei offerte al giornale in sua memoria.",
+        "refs": [
+          "ricerca-4b8a866ec5700c",
+          "ricerca-70f2c8d33fc099"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "La data nelle due lettere",
+      "body": "In giugno Anita parla del novembre precedente. Nel ricordo di settembre scrive esplicitamente novembre 1994. Le due pagine insieme danno una data all’incontro fotografato.",
+      "refs": [
+        "ricerca-4b8a866ec5700c"
+      ]
+    },
+    "shareImage": {
+      "src": "assets/pola-anita-nereo-social.jpg",
+      "alt": "Anita Franceschini Grossi e Nereo Perusco accanto a una scala esterna a Buenos Aires."
+    },
+    "plateId": "studio-pola-buenos-aires-incontro-a-buenos-aires"
+  },
   "egea-haffner": {
     "name": "Egea Haffner",
     "placeId": "pola",
@@ -13071,7 +13986,7 @@ const researchDocuments = [
         "title": "Da Buie a Padriciano",
         "text": "Il profilo pubblicato nel 2017 dice che Melon nacque a Buie, visse un anno a Umago con la famiglia e poi alcuni anni nel Centro Raccolta Profughi di Padriciano, dopo che i suoi familiari optarono per l’Italia. La fonte è una presentazione del suo libro, non un fascicolo di residenza. Gli anni esatti del soggiorno non sono specificati.",
         "refs": [
-          "ricerca-3c0df7c8099757",
+          "ricerca-eb52df40a12c03",
           "ricerca-67b2e754022c9d"
         ]
       },
@@ -13079,14 +13994,14 @@ const researchDocuments = [
         "title": "La didascalia del 1956",
         "text": "La didascalia di una fotografia la identifica a Padriciano nel marzo 1956, a un anno e mezzo. L’immagine permette di vedere una bambina e il contesto che il periodico le attribuisce. Non ci dice come la famiglia fosse stata registrata, né chi scattò la foto. Non abbiamo trovato un file originale separato o una dichiarazione sui diritti: il riferimento resta solo testuale.",
         "refs": [
-          "ricerca-38da7e62e10210"
+          "ricerca-4b7213c3f842f1"
         ]
       },
       {
         "title": "Una mappa per la vita comune",
         "text": "Nel volume Il berrettino rosso, Melon raccolse diciotto testimonianze di persone vissute nel campo e inserì anche un capitolo intitolato “Luciana”. La recensione del 2017 dice che la seconda parte del libro contiene una mappa dei luoghi della vita quotidiana. Il libro rende visibili voci che un registro non conserva. La mappa orienta nello spazio, ma nessuno dei due elementi va trasformato in una prova amministrativa dei singoli trasferimenti.",
         "refs": [
-          "ricerca-3c0df7c8099757"
+          "ricerca-eb52df40a12c03"
         ]
       }
     ],
@@ -13095,7 +14010,7 @@ const researchDocuments = [
       "title": "Una bambina a Padriciano, marzo 1956",
       "body": "La didascalia identifica Luciana Melon nel campo a un anno e mezzo. Il profilo del libro colloca la famiglia a Padriciano per alcuni anni, ma non fornisce date precise o una segnatura amministrativa.",
       "refs": [
-        "ricerca-38da7e62e10210"
+        "ricerca-4b7213c3f842f1"
       ]
     }
   },
@@ -13800,6 +14715,54 @@ const researchDocuments = [
     },
     "plateId": "harbor",
     "playerSource": "ricerca-9b74cad4882f8b"
+  },
+  "ana-slavec": {
+    "name": "Ana Slavec Milkovič",
+    "placeId": "banne",
+    "otherPlaceIds": [
+      "trieste"
+    ],
+    "eraId": "impero",
+    "years": "Nata nel 1882 · documentata ancora nel 1939",
+    "place": "Banne e Trieste",
+    "headline": "Ana Slavec Milkovič, levatrice sul Carso triestino",
+    "teaser": "Se il lavoro la tratteneva a Fernetti fino a tarda notte, Ana Slavec dormiva in paese. Una fotografia di corso, un registro e i racconti raccolti da Kristina Kovačič permettono di seguire questa levatrice da una scuola di Trieste alle case del Carso.",
+    "sections": [
+      {
+        "title": "Il fazzoletto nella fotografia di corso",
+        "text": "Alla scuola per levatrici di Trieste le lezioni si tenevano in italiano e in sloveno. Ana, nata a Godignano nel 1882, vi studiò verso la fine del secolo e superò l’esame. In una fotografia pubblicata dall’etnografa Kristina Kovačič, è la sesta da sinistra nella seconda fila. Porta un fazzoletto di seta sulle spalle. La didascalia suggerisce che le corsiste abbiano posato dopo il diploma.",
+        "refs": [
+          "ricerca-0d803e1360a303",
+          "ricerca-792deeedb2fdbb",
+          "ricerca-e6a36134e08499",
+          "ricerca-693c2acdd6b2f0"
+        ]
+      },
+      {
+        "title": "Dalla casa al battesimo",
+        "text": "Dopo il matrimonio con Ivan Milkovič abitò a Banne. Per più di quarant’anni raggiunse anche le famiglie di Conconello e Fernetti. Secondo i ricordi raccolti in paese, nei giorni successivi a una nascita tornava a trovare la madre. Chi non poteva pagarla in denaro le offriva un cesto di prodotti della casa. Una fotografia del settembre 1939 la mostra a un battesimo a Banne. La didascalia indica separatamente la madrina e Ana, chiamata «šantla Ančka».",
+        "refs": [
+          "ricerca-e6a36134e08499",
+          "ricerca-19974112fec3d5"
+        ]
+      },
+      {
+        "title": "Un registro e un quaderno",
+        "text": "Nel 1997 Kovačič descrisse le carte ritrovate nella vecchia casa di Ana. Il registro serviva a tenere memoria delle nascite seguite. Un quaderno conteneva appunti di scuola. Alcuni numeri di pagina rimandavano a un manuale che l’autrice non riuscì più a rintracciare. Poté proporre due titoli possibili, pubblicati nel 1880 e nel 1886. Quei numeri, da soli, lasciano aperta la scelta.",
+        "refs": [
+          "ricerca-a671144df50539",
+          "ricerca-edf31bbab792fa"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "La fotografia del corso",
+      "body": "A pagina 72 del saggio la didascalia identifica Ana, la posizione nella fila e il fazzoletto di seta. A pagina 75 il diploma del 1909 porta il nome di un’altra levatrice di Trebiciano, Antonija Čuk.",
+      "refs": [
+        "ricerca-0d803e1360a303"
+      ]
+    }
   },
   "giovanna-godina": {
     "name": "Giovanna Godina",
@@ -15356,6 +16319,59 @@ const researchDocuments = [
       ]
     }
   },
+  "nerina-milia": {
+    "name": "Nerina Milia",
+    "placeId": "pola",
+    "otherPlaceIds": [],
+    "eraId": "esodo",
+    "years": "Pola, 1930; ricordi pubblicati fino al 2013",
+    "place": "Pola, Orsera, Ancona e Cagliari",
+    "headline": "Nerina Milia, dalla scuola di Pola alla Sardegna",
+    "teaser": "Nata a Pola nel 1930, Nerina Milia lasciò in prima persona ricordi della scuola, del quartiere di Prà Pissacia e del viaggio che portò la sua famiglia in Sardegna. Fotografie e articoli conservano parti diverse della sua vita; le didascalie non firmate restano attribuite al giornale.",
+    "sections": [
+      {
+        "title": "La scuola e il quartiere",
+        "text": "Nerina nacque a Pola nel 1930. Le didascalie di due classi della scuola Giusti la collocano tra le bambine della prima elementare nel 1936–37 e della quinta nel 1940–41. Nel ricordo firmato del 1995 si indicò come «la sottoscritta» e lasciò aperti alcuni nomi; la pagina del 1996 è invece senza firma. Amedea Monti ricorre in entrambe le classi e, nel racconto di Nerina, era una compagna di giochi al Prà Pissacia.",
+        "refs": [
+          "ricerca-75fa60a55c97e9",
+          "ricerca-f415bb0ffa5f68"
+        ]
+      },
+      {
+        "title": "Lo sfollamento e la partenza",
+        "text": "Nerina raccontò che per quasi quattordici anni aveva abitato in via Pietro Badoglio, dopo aver trascorso i primi anni nella casa Ziz. La sua descrizione del Prà Pissacia conserva dettagli di percorsi, abitazioni e vicinato che una fotografia da sola non spiega. La ragazza sulla macina è identificata da lei stessa nel 1985 come sé a dodici anni; la foto non ha una data indipendente.",
+        "refs": [
+          "ricerca-b149672b7d2227",
+          "ricerca-9561a040aec523"
+        ]
+      },
+      {
+        "title": "Le memorie da Cagliari",
+        "text": "Nel colloquio pubblicato nel 2010 Nerina ricordò lo sfollamento a Orsera nel 1944–45 e il ritorno a Pola. Lo stesso testo contiene formulazioni non concordanti sul momento della partenza: una frase parla del 1946, mentre il racconto dettagliato e la testimonianza firmata del 2011 indicano l’imbarco del 15 febbraio 1947. La seconda distingue il sabato dell’imbarco dalla partenza domenicale della Toscana. La differenza resta visibile, senza trasformare una memoria in un registro di bordo.",
+        "refs": [
+          "ricerca-7675f6570ff244",
+          "ricerca-9916c30ca91b6f"
+        ]
+      },
+      {
+        "title": "Nerina Milia, dalla scuola di Pola alla Sardegna",
+        "text": "Nelle testimonianze il viaggio continua verso Ancona e la Sardegna; la successiva vita di Nerina è legata a Cagliari, dove disse di aver lavorato all’Enpas. Nel 2013 scrisse ancora da quella città e inviò una fotografia dei Masseni di Orsera dell’aprile 1928. Nerina nacque due anni dopo: la fotografia documenta la famiglia che ricordava, non la sua presenza nell’immagine.",
+        "refs": [
+          "ricerca-9916c30ca91b6f",
+          "ricerca-2c5612c7d81787"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "15 febbraio 1947: Esodo!",
+      "body": "Nel ricordo firmato da Nerina, imbarco e partenza non coincidono: l’imbarco avviene sabato 15 febbraio, mentre la Toscana salpa domenica. È una memoria pubblicata nel 2011, non un documento coevo del viaggio.",
+      "refs": [
+        "ricerca-9916c30ca91b6f"
+      ]
+    },
+    "plateId": "studio-pola-fotografie-di-scuola-pra-pissacia"
+  },
   "ida-kravanja-ita-rina": {
     "name": "Ida Kravanja (Ita Rina)",
     "placeId": "divaca",
@@ -15399,7 +16415,7 @@ const researchDocuments = [
     "publishedOn": "2026-12-03",
     "record": {
       "title": "Il colloquio berlinese del 1928",
-      "body": "A pagina 7 di Slovenec del 29 settembre 1928 Ferdo Delak riferisce in prima persona le parole di Ida sul provino e sulla durata dell’ingaggio. La Biblioteca nazionale e universitaria slovena conserva il fascicolo con la segnatura P III 28988, MF (Komplet).",
+      "body": "A pagina 7 di Slovenec del 29 settembre 1928 Ida racconta il provino e precisa la durata dell’ingaggio. La Biblioteca nazionale e universitaria slovena conserva il fascicolo con la segnatura P III 28988, MF (Komplet).",
       "refs": [
         "ricerca-927e9aaee3b268"
       ]
@@ -16733,6 +17749,51 @@ const researchDocuments = [
       ]
     }
   },
+  "simica-vlahov": {
+    "name": "Šimica Vlahov",
+    "placeId": "el-khatatba",
+    "otherPlaceIds": [],
+    "eraId": "esodo",
+    "years": "1944",
+    "place": "Šepurine, sull’isola di Provicchio, ed El Khatatba in Egitto",
+    "headline": "Una lettera scritta di suo pugno",
+    "teaser": "«Sono felice di poterti scrivere di mio pugno». Dal campo di El Khatatba, in Egitto, Šimica Vlahov scrisse al figlio Roko. Gli chiedeva come stesse e sperava di rivederlo presto.",
+    "sections": [
+      {
+        "title": "Un’isola davanti a Sebenico",
+        "text": "Šimica veniva da Šepurine, sull’isola di Provicchio, davanti a Sebenico. Durante la guerra si trovò fra i profughi dalmati accolti in Egitto. Nel raccontare la sua storia, il giornalista croato Vinko Vuković riporta una frase in cui è lei stessa a dare il nome del campo. Lo scrive «Katatba».",
+        "refs": [
+          "ricerca-14062193264acf",
+          "ricerca-d4279c67d0891c",
+          "ricerca-51c2aabc2a5668"
+        ]
+      },
+      {
+        "title": "Le parole per Roko",
+        "text": "Secondo Vuković, Šimica aveva superato i sessant’anni quando, in Egitto, imparò a scrivere per poter mandare una lettera al figlio. Roko era partigiano. La madre gli diceva di essere fiera di lui e lo rassicurava sulla propria sorte. Nella frase tradotta in apertura, le ultime due parole in croato sono «svojom rukom».",
+        "refs": [
+          "ricerca-14062193264acf"
+        ]
+      },
+      {
+        "title": "Il giornale del campo",
+        "text": "Roko era già caduto nel 1943 quando il giornale del campo pubblicò la lettera il 27 agosto 1944. Rimane aperto quando Šimica scrisse quelle righe e se avesse saputo della morte del figlio. Leggiamo le sue parole nella trascrizione citata da Vuković nel 2024, in una recensione del volume di Branko Radonić sui profughi dalmati.",
+        "refs": [
+          "ricerca-14062193264acf",
+          "ricerca-220c27db04a724",
+          "ricerca-d4279c67d0891c"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "La serie «Vijesti» di El Khatatba · riferimento archivistico",
+      "body": "L’inventario HR-DAST-23 descrive la serie «Vijesti» di El Khatatba, ma non identifica il numero o la pagina della lettera del 27 agosto 1944. Questo collegamento porta all’inventario, non a una scansione del giornale o della lettera.",
+      "refs": [
+        "ricerca-220c27db04a724"
+      ]
+    }
+  },
   "mate-bastian": {
     "name": "Mate Bastian",
     "placeId": "trieste",
@@ -17001,6 +18062,70 @@ const researchDocuments = [
   }
 };
   const illustrations = {
+  "studio-pola-buenos-aires": {
+    "src": "assets/pola-anita-nereo.webp",
+    "width": 360,
+    "height": 536,
+    "url": "https://arenadipola.com/articoli/23995",
+    "title": "Anita e Nereo a Buenos Aires",
+    "alt": "Anita Franceschini Grossi e Nereo Perusco accanto a una scala esterna a Buenos Aires.",
+    "caption": "Foto pubblicata con la lettera di Anita Franceschini Grossi · Arena di Pola, n. 2887, p. 2.",
+    "credit": "Arena di Pola",
+    "sourceId": "ricerca-21d1e771e19c19",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "studio-pola-buenos-aires-la-lettrice": {
+    "src": "assets/pola-anita-poesie-1985.webp",
+    "width": 396,
+    "height": 1424,
+    "url": "https://arenadipola.com/articoli/44568",
+    "title": "La proposta di Anita al direttore",
+    "alt": "La lettera «Sempre vicini» occupa una colonna e porta in fondo la firma di Anita Franceschini Grossi.",
+    "caption": "L’Arena di Pola · 7 settembre 1985, n. 2404, p. 7. La lettera «Sempre vicini» occupa una colonna e porta in fondo la firma di Anita Franceschini Grossi.",
+    "credit": "L’Arena di Pola",
+    "sourceId": "ricerca-36fa91da2b1286",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "studio-pola-buenos-aires-incontro-a-buenos-aires": {
+    "src": "assets/pola-incontro-perusco.webp",
+    "width": 413,
+    "height": 1087,
+    "url": "https://arenadipola.com/articoli/23995",
+    "title": "Anita e Nereo a Buenos Aires",
+    "alt": "Alla base di una scala esterna posano due persone. Sotto la foto, Anita Franceschini Grossi racconta di avere ritrovato a Buenos Aires il vicino di casa della sua infanzia a Pola.",
+    "caption": "L’Arena di Pola · 10 giugno 1995, n. 2887, p. 2. Alla base di una scala esterna posano due persone. Sotto la foto, Anita Franceschini Grossi racconta di avere ritrovato a Buenos Aires il vicino di casa della sua infanzia a Pola.",
+    "credit": "L’Arena di Pola",
+    "sourceId": "ricerca-21d1e771e19c19",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "studio-pola-buenos-aires-in-ricordo-di-nereo": {
+    "src": "assets/pola-in-ricordo-di-nereo.webp",
+    "width": 342,
+    "height": 1002,
+    "url": "https://arenadipola.com/articoli/22852",
+    "title": "Il ricordo di Nereo",
+    "alt": "Sotto la testata «Lacrime d’esilio», la firma in fondo alla colonna attribuisce il ricordo ad Anita.",
+    "caption": "L’Arena di Pola · 9 settembre 1995, n. 2899, p. 8. Sotto la testata «Lacrime d’esilio», la firma in fondo alla colonna attribuisce il ricordo ad Anita.",
+    "credit": "L’Arena di Pola",
+    "sourceId": "ricerca-4b8a866ec5700c",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
   "studio-bambini-esuli-di-pola": {
     "src": "assets/pola-porto-benedetti-stampa-1995.webp",
     "width": 1165,
@@ -17569,6 +18694,54 @@ const researchDocuments = [
     "sourceId": "ricerca-911de17ddc3edd",
     "nativeZoom": true
   },
+  "studio-pola-fotografie-di-scuola-due-classi": {
+    "src": "assets/pola-classe-prima.webp",
+    "width": 798,
+    "height": 960,
+    "url": "https://arenadipola.com/articoli/24011",
+    "title": "La prima classe nel 1936–37",
+    "alt": "Le bambine con i grembiuli chiari posano in tre file. Nella didascalia firmata da Nerina Milia i punti interrogativi interrompono l’elenco dei nomi.",
+    "caption": "L’Arena di Pola · 10 giugno 1995, n. 2887, p. 4. Le bambine con i grembiuli chiari posano in tre file. Nella didascalia firmata da Nerina Milia i punti interrogativi interrompono l’elenco dei nomi.",
+    "credit": "L’Arena di Pola",
+    "sourceId": "ricerca-75fa60a55c97e9",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "studio-pola-fotografie-di-scuola-pola-classe-quinta": {
+    "src": "assets/pola-classe-quinta.webp",
+    "width": 1206,
+    "height": 1065,
+    "url": "https://arenadipola.com/articoli/24383",
+    "title": "La quinta classe nel 1940–41",
+    "alt": "Le alunne posano sedute e in piedi, a più altezze. La didascalia elenca le file e nomina anche la maestra Maria Uberti.",
+    "caption": "L’Arena di Pola · 16 marzo 1996, n. 2926, p. 7. Le alunne posano sedute e in piedi, a più altezze. La didascalia elenca le file e nomina anche la maestra Maria Uberti.",
+    "credit": "L’Arena di Pola",
+    "sourceId": "ricerca-f415bb0ffa5f68",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "studio-pola-fotografie-di-scuola-pra-pissacia": {
+    "src": "assets/pola-tre-fotografie-del-prato.webp",
+    "width": 1183,
+    "height": 1087,
+    "url": "https://arenadipola.com/articoli/44778",
+    "title": "Il prato, le case e la macina",
+    "alt": "Un articolo con tre fotografie del quartiere. In basso a destra, una ragazza siede sulla macina. Nel testo firmato accanto, Nerina Milia si riconosce a dodici anni.",
+    "caption": "L’Arena di Pola · 12 ottobre 1985, n. 2409, p. 5. Un articolo con tre fotografie del quartiere. In basso a destra, una ragazza siede sulla macina. Nel testo firmato accanto, Nerina Milia si riconosce a dodici anni.",
+    "credit": "L’Arena di Pola",
+    "sourceId": "ricerca-b149672b7d2227",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
   "studio-ita-rina": {
     "src": "assets/divaccia-museo-2013.webp",
     "width": 1502,
@@ -17995,6 +19168,22 @@ const researchDocuments = [
     "license": {
       "label": "Gazzetta Ufficiale · condizioni di riproduzione",
       "url": "https://www.gazzettaufficiale.it/"
+    }
+  },
+  "studio-trattati-carta-1d-1946": {
+    "src": "assets/tlt-frontiers-annex-1d-1946-bnf-reading.jpg",
+    "width": 1800,
+    "height": 3031,
+    "url": "https://gallica.bnf.fr/ark:/12148/btv1b531969196/",
+    "title": "The frontiers of the Free Territory of Trieste · Annex No. 1D",
+    "alt": "Carta topografica del Territorio Libero di Trieste con le frontiere esterne in rosso, una griglia di coordinate e il cartiglio ANNEX NO. 1D.",
+    "caption": "Tavola «ANNEX NO. 1D», datata «December 1946», scala 1:100.000. Riproduzione digitale consultata su Gallica, BnF, département Cartes et plans, GE C-17152. Credito: Source gallica.bnf.fr / Bibliothèque nationale de France. Riuso non commerciale gratuito secondo le condizioni di Gallica; l’uso commerciale richiede una licenza.",
+    "credit": "United States Department of State, Map Division · Army Map Service",
+    "sourceId": "ricerca-8fbb687b0aca5e",
+    "nativeZoom": true,
+    "license": {
+      "label": "Condizioni di riuso di Gallica",
+      "url": "https://gallica.bnf.fr/accueil/fr/html/conditions-dutilisation-de-gallica"
     }
   },
   "studio-trattati-parigi": {
@@ -18618,6 +19807,68 @@ const researchDocuments = [
         "Mario Magajna / Mario Maganja"
       ]
     ]
+  },
+  "torino": {
+    "region": "Piemonte",
+    "years": "1951–1956",
+    "intro": "A Torino Antonio Vatta visse alle Casermette di via Veglia e poi in un appartamento delle Case Rosse di Lucento.",
+    "text": "Borgo San Paolo ospitava il centro di raccolta in via Veglia 44. A Lucento, tra via Pirano e via Parenzo, sorsero le case popolari di Santa Caterina. MuseoTorino registra 253 nuclei familiari trasferiti nel 1955 e altri 100 nel 1956.",
+    "name": "Torino",
+    "refs": [
+      "ricerca-c110b712b8d37f",
+      "ricerca-d213ff0fe521bb",
+      "ricerca-e67b6c0a1c5aaa",
+      "ricerca-87803775572547"
+    ],
+    "links": [
+      [
+        "vite/antonio-vatta",
+        "Antonio Vatta"
+      ]
+    ],
+    "mapHref": "studi/torino-famiglie/index.html#scalo-3"
+  },
+  "banne": {
+    "region": "Carso triestino",
+    "years": "Fine Ottocento–1997",
+    "intro": "Banne è un paese del Carso triestino. Da qui Ana Slavec Milkovič raggiungeva le famiglie che la chiamavano a Conconello e Fernetti.",
+    "text": "Il punto indica il paese. Un itinerario del Museo Civico di Storia Naturale di Trieste passa per il vecchio stagno, Stari Kal, insieme all’associazione culturale slovena Grad.",
+    "name": "Banne",
+    "refs": [
+      "ricerca-e6a36134e08499",
+      "ricerca-43da0fa3ee372e",
+      "ricerca-69a03fd9f26b48",
+      "ricerca-28246c213ebfa6"
+    ],
+    "links": [
+      [
+        "vite/ana-slavec",
+        "Ana Slavec Milkovič"
+      ]
+    ]
+  },
+  "el-khatatba": {
+    "region": "Delta del Nilo, governatorato di Menoufia, Egitto",
+    "years": "1944–1945",
+    "intro": "Nel 1944 le fonti registrano un campo di profughi jugoslavi a Khatatba, distinto da El Shatt sul Sinai.",
+    "text": "Nel 1944 l’UNRRA elencava separatamente Khataba ed El Shatt. A Spalato si conservano i registri del campo IV e una serie del giornale Vijesti. Le coordinate riportate nell’indice dei nomi si riferiscono alla località odierna. La posizione esatta del campo resta da stabilire.",
+    "name": "El Khatatba",
+    "refs": [
+      "ricerca-6c329e4c883b23",
+      "ricerca-dbaa069d7957e8",
+      "ricerca-ddd28eccdff845",
+      "ricerca-220c27db04a724",
+      "ricerca-80b6a3d94db6fb",
+      "ricerca-51c2aabc2a5668",
+      "ricerca-cbe779b75c78fc"
+    ],
+    "links": [
+      [
+        "vite/simica-vlahov",
+        "Šimica Vlahov"
+      ]
+    ],
+    "outsideRegionalMap": true
   }
 })) {
     place.refs = place.refs.map(ref=>aliases.get(ref) || ref);
@@ -19106,6 +20357,23 @@ const researchDocuments = [
     ]
   },
   {
+    "before": "pupoviolence",
+    "beforeWhen": null,
+    "sortDate": "1944-08-27",
+    "row": [
+      "27 agosto 1944",
+      "La lettera di Šimica Vlahov esce nelle «Vijesti» di El Khatatba",
+      "Una recensione del libro di Branko Radonić riferisce che una lettera della profuga Šimica Vlahov fu pubblicata nelle «Vijesti» di El Khatatba in questa data. È la data del giornale, non della scrittura; la fonte non indica numero o pagina.",
+      "occupazioni",
+      "ricerca-14062193264acf",
+      {
+        "href": "studi/el-shatt/index.html#lettera-simica-vlahov",
+        "title": "La lettera di Šimica Vlahov da El Khatatba"
+      },
+      "el-shatt-lettera-simica-vlahov"
+    ]
+  },
+  {
     "before": "vergarolla-dukovski",
     "beforeWhen": null,
     "sortDate": "1945",
@@ -19284,7 +20552,7 @@ const researchDocuments = [
       "La didascalia colloca Luciana a Padriciano",
       "La didascalia del periodico la identifica nel campo a un anno e mezzo.",
       "esodo",
-      "ricerca-38da7e62e10210",
+      "ricerca-4b7213c3f842f1",
       {
         "href": "studi/padriciano/index.html#luciana-melon-la-foto-e-la-mappa",
         "title": "La didascalia colloca Luciana a Padriciano"

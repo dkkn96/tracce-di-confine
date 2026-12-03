@@ -1,0 +1,624 @@
+{
+  "id": "torino-famiglie",
+  "title": {
+    "it": "Da Zara a Torino con Antonio Vatta",
+    "en": "From Zadar / Zara to Turin with Antonio Vatta",
+    "sl": "Z Antoniom Vatto iz Zadra v Torino"
+  },
+  "intro": {
+    "it": "Alle Casermette di Torino una coperta appesa fra le brande dava a una famiglia un po’ di intimità. Nel 1956 i Vatta entrarono in un appartamento di circa quaranta metri quadrati alle Case Rosse. Antonio, che aveva lasciato Zara a nove anni, ricordava che nella casa nuova mancavano i termosifoni.",
+    "en": "In the Casermette in Turin, a blanket hung between beds gave a family some privacy. In 1956 the Vatta family moved to a flat of about forty square metres at the Case Rosse. Antonio, who had left Zadar / Zara at nine, remembered that their new home had no radiators.",
+    "sl": "V torinskem sprejemnem centru Casermette je družinam nekaj zasebnosti omogočala odeja, obešena med postelje. Leta 1956 se je družina Vatta preselila v približno štirideset kvadratnih metrov veliko stanovanje v naselju Case Rosse. Antonio, ki je pri devetih letih zapustil Zadar, se spominja, da v novem stanovanju ni bilo radiatorjev."
+  },
+  "chapters": [
+    {
+      "id": "casermette-e-lucento",
+      "years": "1947–1956",
+      "yearsLabel": {
+        "it": "1947–1956",
+        "en": "1947–1956",
+        "sl": "1947–1956"
+      },
+      "placeId": "torino",
+      "people": [
+        "antonio-vatta"
+      ],
+      "title": {
+        "it": "Due luoghi, un trasferimento",
+        "en": "Two places, a move",
+        "sl": "Dva kraja, ena preselitev"
+      },
+      "paragraphs": [
+        {
+          "it": "Le Casermette di via Veglia, a Borgo San Paolo, erano il centro di raccolta profughi: Istoreto descrive le camerate, le brande e le coperte usate come separatori. Il Villaggio di Santa Caterina, detto anche Case Rosse, era invece un complesso distinto di edilizia popolare sorto a Lucento, tra via Pirano e via Parenzo. I lavori iniziarono nel 1954 e terminarono nel 1955; MuseoTorino registra 253 nuclei trasferiti tra agosto e novembre 1955 e altri 100 nel 1956.",
+          "en": "The Via Veglia Casermette in Borgo San Paolo was a refugee reception centre: Istoreto describes dormitories, camp beds and blankets used as partitions. The Villaggio di Santa Caterina, also called Case Rosse, was a separate public-housing complex built in Lucento, between Via Pirano and Via Parenzo. Construction began in 1954 and ended in 1955; MuseoTorino records 253 family groups moving between August and November 1955, followed by another 100 in 1956.",
+          "sl": "Casermette v ulici Via Veglia v četrti Borgo San Paolo so bile begunsko sprejemno središče: Istoreto opisuje skupne spalnice, postelje in odeje, uporabljene kot pregrade. Villaggio di Santa Caterina oziroma Case Rosse je bilo ločeno naselje javnih stanovanj v Lucentu, med ulicama Via Pirano in Via Parenzo. Gradnja se je začela leta 1954 in končala leta 1955; MuseoTorino beleži preselitev 253 družin med avgustom in novembrom 1955 ter dodatnih 100 leta 1956."
+        },
+        {
+          "it": "La relazione di Enrico Miletto pubblicata da Istoreto precisa che nel 1955 cessò l’attività del padiglione Nord delle Casermette; non afferma che l’intero centro chiuse allora. Le testimonianze raccolte nella stessa pubblicazione restano attribuite con le sole iniziali: Giovanna B. e Maria S. ricordano letti separati da coperte, mentre Mario S. colloca nel 1956 il trasferimento della propria famiglia, una fra quelle arrivate più tardi. Questi ricordi descrivono il contesto, ma non vanno attribuiti ad Antonio Vatta.",
+          "en": "Enrico Miletto’s report published by Istoreto specifies that the north pavilion of the Casermette stopped operating in 1955; it does not say that the entire centre closed then. Interviews in the same publication retain witnesses’ initials: Giovanna B. and Maria S. remember beds divided by blankets, while Mario S. dates his own family’s move to 1956, among the later arrivals. These accounts describe the setting and should not be attributed to Antonio Vatta.",
+          "sl": "Poročilo Enrica Miletta, ki ga je objavil Istoreto, navaja, da je severni paviljon Casermette prenehal delovati leta 1955; ne trdi pa, da se je takrat zaprlo celotno središče. Pričevanja v isti publikaciji ohranjajo začetnice prič: Giovanna B. in Maria S. se spominjata postelj, ločenih z odejami, Mario S. pa postavi preselitev svoje družine v leto 1956, med poznejše prihode. Ti spomini opisujejo okolje in jih ne smemo pripisati Antoniu Vatti."
+        },
+        {
+          "it": "Per la famiglia di Antonio Vatta il passaggio alle Case Rosse avvenne nel 1956, secondo l’articolo di Roberto Travan. Nei suoi ricordi Vatta parla anche dei vicini che fecero la stessa esperienza fra il 1955 e il 1956. L’archivio della città permette di collocare questi traslochi nel tempo, mentre è la sua voce a descrivere che cosa significasse ritrovare uno spazio familiare.",
+          "en": "Roberto Travan’s report dates the Vatta family’s move to the Case Rosse to 1956. In his memoir Antonio also recalled neighbours making the move in 1955–56. The city’s records establish when households moved. Vatta’s account describes what it meant to have space for a family again.",
+          "sl": "Po poročilu Roberta Travana se je družina Vatta v naselje Case Rosse preselila leta 1956. Antonio se je v spominih dotaknil tudi sosedov, ki so se selili v letih 1955 in 1956. Mestni podatki omogočajo časovno umestitev selitev, njegovo pričevanje pa pokaže, kaj je družini pomenil lasten prostor."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.istoreto.it/materiali/Giorno%20del%20Ricordo/doc/467_1002_istrianitorino_04-05.pdf",
+          "https://www.museotorino.it/view/s/9e2b67ead76a45e7b2c6315e6658b714"
+        ],
+        [
+          "https://www.istoreto.it/materiali/Giorno%20del%20Ricordo/doc/467_1002_istrianitorino_04-05.pdf"
+        ],
+        [
+          "https://www.istoreto.it/materiali/Giorno%20del%20Ricordo/doc/467_1002_istrianitorino_04-05.pdf",
+          "https://www.anvgd.it/torino-e-gli-esuli-delle-casermette/",
+          "https://www.museotorino.it/view/s/9e2b67ead76a45e7b2c6315e6658b714",
+          "https://www.memoryofnations.eu/it/vatta-antonio-20210718-0",
+          "https://www.cittametropolitana.torino.it/ufstampa/cronache/2022/dwd/num04.pdf#page=5"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "istoreto-istriani-torino",
+          "title": "Gli Istriani a Torino. Percorsi tra le memorie e la storia. Per la costruzione di una cittadinanza europea.",
+          "url": "https://www.istoreto.it/materiali/Giorno%20del%20Ricordo/doc/467_1002_istrianitorino_04-05.pdf",
+          "by": {
+            "it": "Riccardo Marchis (a cura di) · Istoreto e Provincia di Torino",
+            "en": "Edited by Riccardo Marchis · Istoreto and the Province of Turin",
+            "sl": "Uredil Riccardo Marchis · Istoreto in Pokrajina Torino"
+          },
+          "date": {
+            "it": "Febbraio 2005",
+            "en": "February 2005",
+            "sl": "Februar 2005"
+          },
+          "detail": {
+            "it": "Relazione di Enrico Miletto, stampa pp. 23–29, in particolare pp. 25–27 per le Casermette, il trasferimento e il lavoro; le testimonianze alle pp. 40 e seguenti sono raccolte da Miletto nel 2005 e pubblicate con nomi abbreviati.",
+            "en": "Enrico Miletto’s report, printed pp. 23–29, especially pp. 25–27 on the Casermette, transfer and work; testimonies from p. 40 onward were collected by Miletto in 2005 and published under abbreviated names.",
+            "sl": "Poročilo Enrica Miletta, tiskane str. 23–29, zlasti str. 25–27 o Casermette, preselitvi in delu; pričevanja od str. 40 dalje je Miletto zbral leta 2005 in objavil z okrajšanimi imeni."
+          }
+        },
+        {
+          "id": "museotorino-santa-caterina",
+          "title": "Villaggio di Santa Caterina",
+          "url": "https://www.museotorino.it/view/s/9e2b67ead76a45e7b2c6315e6658b714",
+          "by": "MuseoTorino · ente responsabile ISMEL",
+          "date": {
+            "it": "Scheda istituzionale senza data",
+            "en": "Undated institutional entry",
+            "sl": "Institucionalni zapis brez datuma"
+          },
+          "detail": {
+            "it": "Scheda del luogo a Lucento: costruzione 1954–1955, 253 nuclei trasferiti nell’autunno 1955 e altri 100 nel 1956. Cita atti del Comune, archivi comunali e scolastici.",
+            "en": "Entry for the Lucento site: built in 1954–1955, with 253 family groups transferred in autumn 1955 and another 100 in 1956. It cites municipal, city and school archive records.",
+            "sl": "Zapis o naselju v Lucentu: gradnja 1954–1955, 253 preseljenih družin jeseni 1955 in dodatnih 100 leta 1956. Navaja občinske ter mestne in šolske arhivske vire."
+          }
+        },
+        {
+          "id": "anvgd-stampa-casermette",
+          "title": "Torino e gli Esuli delle ”Casermette”",
+          "url": "https://www.anvgd.it/torino-e-gli-esuli-delle-casermette/",
+          "by": "Roberto Travan",
+          "date": {
+            "it": "La Stampa, 11 febbraio 2012; ripubblicato da ANVGD",
+            "en": "La Stampa, 11 February 2012; republished by ANVGD",
+            "sl": "La Stampa, 11. februar 2012; ponovna objava ANVGD"
+          },
+          "detail": {
+            "it": "Resoconto giornalistico che cita direttamente Vatta per l’arrivo a Torino nel 1951, la squadra Fiumana alle Casermette, le case di circa 40 m² e il trasferimento familiare alle Case Rosse nel 1956.",
+            "en": "Journalistic account quoting Vatta on arriving in Turin in 1951, the Fiumana team at the Casermette, roughly 40-square-metre flats and his family’s move to the Case Rosse in 1956.",
+            "sl": "Novinarski zapis, ki Vatto neposredno citira o prihodu v Torino leta 1951, ekipi Fiumana v Casermette, stanovanjih velikosti približno 40 m² in družinski preselitvi v Case Rosse leta 1956."
+          }
+        },
+        {
+          "id": "mon-vatta-story",
+          "title": "A Zadar exile in Italy: “Hate the war but not those, who suffer under it!”",
+          "url": "https://www.memoryofnations.eu/it/vatta-antonio-20210718-0",
+          "by": "Jan Blažek · Witness story in project Inconvenient Mobility",
+          "date": {
+            "it": "Intervista registrata il 18 luglio 2021 · data della storia non indicata",
+            "en": "Interview recorded 18 July 2021 · story publication date not stated",
+            "sl": "Intervju posnet 18. julija 2021 · datum objave zgodbe ni naveden"
+          },
+          "detail": {
+            "it": "La pagina dichiara che è un racconto di vita redatto da collaboratori esterni sulla base dei ricordi registrati, non uno studio storico. Nei paragrafi “Exodus” e “Turin” colloca l’uscita da Zara al 30 ottobre, sette mesi a Fiume, l’arrivo a Torino il 1° luglio 1951 e il lavoro di Vatta alla fonderia FIAT e poi alla Michelin.",
+            "en": "The page states this is a life story prepared by external collaborators from recorded memories, not a historical study. Its “Exodus” and “Turin” sections place departure from Zadar on 30 October, seven months in Rijeka, arrival in Turin on 1 July 1951, and Vatta’s work at the FIAT foundry and later Michelin.",
+            "sl": "Stran pojasnjuje, da gre za življenjsko zgodbo zunanjih sodelavcev, pripravljeno na podlagi posnetih spominov, ne za zgodovinsko študijo. Razdelka »Exodus« in »Turin« postavljata odhod iz Zadra na 30. oktober, sedem mesecev na Reki, prihod v Torino 1. julija 1951 ter Vattovo delo v livarni FIAT in pozneje pri Michelinu."
+          }
+        },
+        {
+          "id": "cittametro-vatta-memoria-2022",
+          "title": "Giorno del Ricordo, la memoria delle foibe e dell’esodo giuliano-dalmata",
+          "url": "https://www.cittametropolitana.torino.it/ufstampa/cronache/2022/dwd/num04.pdf#page=5",
+          "by": "Antonio Vatta · memoria autobiografica riproposta dalla Città metropolitana di Torino",
+          "date": {
+            "it": "4 febbraio 2022 · stampa pp. 4–5",
+            "en": "4 February 2022 · print pp. 4–5",
+            "sl": "4. februar 2022 · tiskani str. 4–5"
+          },
+          "detail": {
+            "it": "Il testo è presentato come “memoria autobiografica” di Vatta. Alle pp. 4–5 tratta della vita degli esuli e dei trasferimenti alle Casermette, a Lingotto, Falchera e Lucento nel 1955/56. È fonte per il suo punto di vista e la memoria dei luoghi; le sue interpretazioni generali non sono usate come controllo storiografico.",
+            "en": "The text is presented as Vatta’s “autobiographical memory”. On pp. 4–5 it discusses refugee life and moves from the Casermette to Lingotto, Falchera and Lucento in 1955/56. It is a source for his perspective and remembered places; its broad interpretations are not used as historiographical verification.",
+            "sl": "Besedilo je predstavljeno kot Vattov »avtobiografski spomin«. Na str. 4–5 obravnava življenje izgnancev in preselitve iz Casermette v Lingotto, Falchero in Lucento v letih 1955/56. Vir je za njegovo perspektivo in spomin na kraje; njegovih splošnih razlag ne uporabljamo kot zgodovinopisno preverjanje."
+          }
+        },
+        {
+          "title": "Casermette di Borgo San Paolo, ex Centro Raccolta Profughi",
+          "url": "https://museotorino.it/view/s/6b0557e14cae4593ab116ce42fe5a2fb",
+          "by": "MuseoTorino",
+          "detail": {
+            "it": "La scheda indica via Veglia 44, l’uso del complesso per accogliere profughi giuliano-dalmati e l’attività del centro tra 1944 e 1966. Non pubblica coordinate numeriche per il sito.",
+            "en": "The record gives the address Via Veglia 44, the complex’s use for Giuliano-Dalmatian refugees, and the centre’s activity from 1944 to 1966. It does not publish numerical coordinates for the site.",
+            "sl": "Zapis navaja naslov Via Veglia 44, uporabo kompleksa za sprejem beguncev iz Julijske krajine in Dalmacije ter delovanje centra med letoma 1944 in 1966. Za lokacijo ne objavlja številčnih koordinat."
+          }
+        }
+      ],
+      "sourceTable": {
+        "caption": {
+          "it": "I due luoghi negli archivi della città",
+          "en": "The two sites in the city’s records",
+          "sl": "Kraja v mestnih arhivih"
+        },
+        "headers": [
+          {
+            "it": "Quartiere",
+            "en": "District",
+            "sl": "Četrt"
+          },
+          {
+            "it": "Luogo e funzione",
+            "en": "Site and purpose",
+            "sl": "Kraj in njegova vloga"
+          }
+        ],
+        "rows": [
+          [
+            "Borgo San Paolo",
+            {
+              "it": "Via Veglia 44. Centro di raccolta con camerate e servizi comuni.",
+              "en": "Via Veglia 44. Reception centre with shared dormitories and facilities.",
+              "sl": "Via Veglia 44. Sprejemni center s skupnimi spalnicami in sanitarijami."
+            }
+          ],
+          [
+            "Lucento",
+            {
+              "it": "Tra via Pirano e via Parenzo. Appartamenti delle case popolari di Santa Caterina.",
+              "en": "Between Via Pirano and Via Parenzo. Flats on the Santa Caterina public housing estate.",
+              "sl": "Med ulicama Via Pirano in Via Parenzo. Javna stanovanja v naselju Santa Caterina."
+            }
+          ]
+        ],
+        "note": {
+          "it": "MuseoTorino conserva due schede distinte. I dati dei trasferimenti riguardano nuclei familiari.",
+          "en": "MuseoTorino keeps a separate record for each site. The figures for the moves count households.",
+          "sl": "MuseoTorino hrani za vsak kraj ločen zapis. Podatki o selitvah štejejo gospodinjstva."
+        },
+        "rowSourceUrls": [
+          "https://museotorino.it/view/s/6b0557e14cae4593ab116ce42fe5a2fb",
+          "https://www.museotorino.it/view/s/9e2b67ead76a45e7b2c6315e6658b714"
+        ]
+      }
+    }
+  ],
+  "people": [
+    {
+      "id": "antonio-vatta",
+      "name": "Antonio Vatta",
+      "placeId": "zara",
+      "otherPlaceIds": [
+        "fiume",
+        "torino"
+      ],
+      "era": "esodo",
+      "when": {
+        "it": "n. 1935",
+        "en": "b. 1935",
+        "sl": "r. 1935"
+      },
+      "place": {
+        "it": "Zara, Fiume e Torino",
+        "en": "Zadar, Rijeka and Turin",
+        "sl": "Zadar, Reka in Torino"
+      },
+      "title": {
+        "it": "Antonio Vatta: la partenza, il lavoro e le case a Torino",
+        "en": "Antonio Vatta: departure, work and housing in Turin",
+        "sl": "Antonio Vatta: odhod, delo in stanovanja v Torinu"
+      },
+      "intro": {
+        "it": "Quando giocava nella Fiumana, Antonio Vatta viveva con i suoi nelle camerate di via Veglia a Torino. Era arrivato da Zara passando per Fiume. Ricordava bene cosa cambiò per la famiglia quando, nel 1956, si trasferì in un appartamento a Lucento.",
+        "en": "When Antonio Vatta played for Fiumana, his family lived in shared dormitories on Via Veglia in Turin. He had left Zadar / Zara by way of Rijeka / Fiume. He remembered what it meant for the family to move into a flat in Lucento in 1956.",
+        "sl": "Ko je Antonio Vatta igral za Fiumano, je z družino živel v skupnih spalnicah v ulici Via Veglia v Torinu. Iz Zadra je odšel prek Reke. Dobro se je spominjal, kaj je za družino pomenila preselitev v stanovanje v Lucentu leta 1956."
+      },
+      "headings": [
+        {
+          "it": "Da Zara a Fiume",
+          "en": "From Zadar / Zara to Rijeka / Fiume",
+          "sl": "Iz Zadra na Reko"
+        },
+        {
+          "it": "Giocare per la Fiumana",
+          "en": "Playing for Fiumana",
+          "sl": "Nogomet za Fiumano"
+        },
+        {
+          "it": "Quaranta metri quadrati a Lucento",
+          "en": "Forty square metres in Lucento",
+          "sl": "Štirideset kvadratnih metrov v Lucentu"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Antonio Vatta nacque a Zara nel 1935. Nell’ottobre 1944 lasciò la città con il padre su un cacciatorpediniere tedesco. Nel 2025 raccontò al quotidiano La Voce del popolo il passaggio davanti all’isola di Pago e la sosta a Fiume, durata sette mesi. Di quel viaggio aveva già parlato davanti a una telecamera a Torino nel 2021.",
+          "en": "Antonio Vatta was born in Zadar / Zara in 1935. In October 1944 he left the city with his father aboard a German destroyer. In 2025 he told the newspaper La Voce del popolo about passing the island of Pag / Pago and staying in Rijeka / Fiume for seven months. He had spoken about the voyage on camera in Turin in 2021.",
+          "sl": "Antonio Vatta se je rodil v Zadru leta 1935. Oktobra 1944 je z očetom zapustil mesto na nemškem rušilcu. Leta 2025 je za časnik La Voce del popolo pripovedoval o plovbi mimo Paga in o sedmih mesecih na Reki. O isti poti je leta 2021 govoril tudi pred kamero v Torinu."
+        },
+        {
+          "it": "Nel 1951 la famiglia viveva alle Casermette di via Veglia, a Torino. Antonio e il fratello giocavano nella Fiumana, la squadra ricordata nel servizio di Roberto Travan per La Stampa. Poco prima dei diciott’anni Antonio entrò alla fonderia della FIAT Mirafiori. Nel racconto raccolto da Memory of Nations, a quel primo impiego seguono venticinque anni di lavoro alla Michelin.",
+          "en": "In 1951 the family lived at the Via Veglia Casermette in Turin. Antonio and his brother played for Fiumana, the team mentioned by Roberto Travan in La Stampa. Shortly before his eighteenth birthday Antonio began work at the FIAT Mirafiori foundry. The account published by Memory of Nations records a further twenty-five years working for Michelin.",
+          "sl": "Leta 1951 je družina živela v sprejemnem centru Casermette v ulici Via Veglia v Torinu. Antonio in brat sta igrala za Fiumano, nogometno moštvo, o katerem je v časniku La Stampa pisal Roberto Travan. Malo pred osemnajstim rojstnim dnem se je Antonio zaposlil v livarni FIAT Mirafiori. Po zapisu projekta Memory of Nations je nato petindvajset let delal pri Michelinu."
+        },
+        {
+          "it": "Nel 1956 i Vatta si trasferirono alle Case Rosse di Lucento. Antonio ricordava un alloggio di circa quaranta metri quadrati, senza termosifoni. Dopo gli anni passati in camerata, con i servizi in comune, quello spazio riservato alla famiglia gli parve un miglioramento. In una memoria autobiografica ripubblicata nel 2022 tornò sull’esperienza collettiva di chi dalle Casermette era arrivato a Lucento.",
+          "en": "In 1956 the Vattas moved to the Case Rosse in Lucento. Antonio remembered a flat of about forty square metres with no radiators. After years of dormitories and communal facilities, the family valued having rooms of its own. In a memoir republished in 2022 he wrote about the wider group that had moved from the Casermette to Lucento.",
+          "sl": "Leta 1956 se je družina Vatta preselila v naselje Case Rosse v Lucentu. Antonio se je spominjal stanovanja s približno štiridesetimi kvadratnimi metri in brez radiatorjev. Po letih v skupni spalnici s skupnimi sanitarijami je družini lasten prostor veliko pomenil. V spominih, znova objavljenih leta 2022, je pisal tudi o drugih družinah, ki so se iz centra Casermette preselile v Lucento."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://lavoce.hr/attualita/eu-italian-tra-passato-e-futuro-labbraccio-di-due-mondi",
+          "https://www.memoryofnations.eu/it/vatta-antonio-1935?clipId=210971",
+          "https://www.memoryofnations.eu/it/vatta-antonio-1935"
+        ],
+        [
+          "https://www.anvgd.it/torino-e-gli-esuli-delle-casermette/",
+          "https://www.memoryofnations.eu/it/vatta-antonio-20210718-0",
+          "https://www.cittametropolitana.torino.it/ufstampa/cronache/2022/dwd/num04.pdf#page=5"
+        ],
+        [
+          "https://www.anvgd.it/torino-e-gli-esuli-delle-casermette/",
+          "https://www.museotorino.it/view/s/9e2b67ead76a45e7b2c6315e6658b714",
+          "https://www.cittametropolitana.torino.it/ufstampa/cronache/2022/dwd/num04.pdf#page=5"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "La partenza raccontata da Antonio Vatta",
+          "en": "Antonio Vatta recounts the departure",
+          "sl": "Antonio Vatta pripoveduje o odhodu"
+        },
+        "body": {
+          "it": "«Andare via» dura 2 minuti e 37 secondi. Il progetto Memory of Nations attribuisce questo estratto all’intervista registrata a Torino il 18 luglio 2021. Nel parlato si sente il 30 ottobre 1944. Il sommario inglese del portale riporta il 30 novembre. Nell’intervista a La Voce del popolo Vatta indica ottobre, senza precisare il giorno.",
+          "en": "“Andare via” runs for 2 minutes 37 seconds. Memory of Nations identifies it as an excerpt from the interview recorded in Turin on 18 July 2021. The speaker says 30 October 1944. The portal’s English summary gives 30 November. In La Voce del popolo Vatta gave the month as October without specifying a day.",
+          "sl": "Posnetek »Andare via« traja 2 minuti in 37 sekund. Memory of Nations ga označuje kot odlomek intervjuja, posnetega v Torinu 18. julija 2021. Na posnetku je slišati datum 30. oktober 1944. Angleški povzetek na portalu navaja 30. november. Vatta je za La Voce del popolo navedel oktober, dneva pa ni omenil."
+        },
+        "sourceUrl": "https://www.memoryofnations.eu/it/vatta-antonio-1935?clipId=210971"
+      },
+      "sources": [
+        {
+          "id": "mon-vatta-andare-via",
+          "title": "Andare via",
+          "url": "https://www.memoryofnations.eu/it/vatta-antonio-1935?clipId=210971",
+          "by": "Antonio Vatta · testimonianza video, progetto Inconvenient Mobility",
+          "date": {
+            "it": "Torino, 18 luglio 2021 · clip 3, 02:37",
+            "en": "Turin, 18 July 2021 · clip 3, 02:37",
+            "sl": "Torino, 18. julij 2021 · posnetek 3, 02:37"
+          },
+          "detail": {
+            "it": "Fonte orale primaria pubblica. Il transcript del clip riporta la frase «il 30 ottobre del 44» e descrive la partenza per mare, il fuoco presso Pag e l’arrivo a Fiume. Riferimento diretto al clipId 210971; durata del clip 02:37. Non si usa l’audio integrale, riservato agli utenti registrati.",
+            "en": "Public primary oral source. The clip transcript gives the phrase “30 October 1944” and describes departure by sea, fire near Pag and arrival in Rijeka. Direct reference to clipId 210971; clip duration 02:37. The full audio, reserved for logged-in users, is not used.",
+            "sl": "Javni primarni ustni vir. Prepis posnetka navaja »30 ottobre del 44« ter opisuje odhod po morju, streljanje pri Pagu in prihod na Reko. Neposredna povezava do clipId 210971; posnetek traja 02:37. Celotnega zvoka, ki je dostopen samo prijavljenim uporabnikom, ne uporabljamo."
+          }
+        },
+        {
+          "id": "mon-vatta-profile",
+          "title": "Antonio Vatta (1935)",
+          "url": "https://www.memoryofnations.eu/it/vatta-antonio-1935",
+          "by": "Memory of Nations · progetto Inconvenient Mobility",
+          "date": {
+            "it": "Registrazione del 18 luglio 2021 · pagina consultata il 3 dicembre 2026",
+            "en": "Recording dated 18 July 2021 · page consulted 3 December 2026",
+            "sl": "Posnetek z dne 18. julija 2021 · stran pregledana 3. decembra 2026"
+          },
+          "detail": {
+            "it": "Profil biografico e scheda del clip. Il sommario in inglese stampa «30th November 1944», in contrasto con il 30 ottobre pronunciato nella testimonianza e con il racconto esteso dello stesso portale; la discrepanza va conservata.",
+            "en": "Biography and clip page. The English summary prints “30th November 1944”, in conflict with the testimony’s 30 October and the same portal’s expanded story; retain the discrepancy.",
+            "sl": "Biografija in stran s posnetkom. Angleški povzetek navaja »30th November 1944«, kar ni skladno s pričevanjem o 30. oktobru in razširjeno zgodbo istega portala; neskladje je treba ohraniti."
+          }
+        },
+        {
+          "id": "lavoce-vatta-2025",
+          "title": "EU Italian. Tra passato e futuro, l’abbraccio di due mondi",
+          "url": "https://lavoce.hr/attualita/eu-italian-tra-passato-e-futuro-labbraccio-di-due-mondi",
+          "by": "La Voce del popolo",
+          "date": {
+            "it": "2025 · giorno di pubblicazione non accertato",
+            "en": "2025 · exact publication date not established",
+            "sl": "2025 · točen datum objave ni ugotovljen"
+          },
+          "detail": {
+            "it": "Resoconto di un incontro a Torino con studenti del progetto EU Italian; riporta che Vatta partì da Zara nell’ottobre 1944 su un cacciatorpediniere tedesco, passò davanti a Pago e rimase a Fiume sette mesi. Conferma indipendentemente il mese, non il giorno preciso.",
+            "en": "Report on a Turin meeting with students in the EU Italian project; it says Vatta left Zadar in October 1944 on a German destroyer, passed Pag and stayed in Rijeka for seven months. It independently supports the month, not the exact day.",
+            "sl": "Poročilo o srečanju v Torinu s študenti projekta EU Italian; navaja, da je Vatta oktobra 1944 zapustil Zadar na nemškem rušilcu, plul mimo Paga in v Reki ostal sedem mesecev. Neodvisno potrjuje mesec, ne pa točnega dne."
+          }
+        },
+        {
+          "id": "anvgd-stampa-casermette",
+          "title": "Torino e gli Esuli delle ”Casermette”",
+          "url": "https://www.anvgd.it/torino-e-gli-esuli-delle-casermette/",
+          "by": "Roberto Travan",
+          "date": {
+            "it": "La Stampa, 11 febbraio 2012; ripubblicato da ANVGD",
+            "en": "La Stampa, 11 February 2012; republished by ANVGD",
+            "sl": "La Stampa, 11. februar 2012; ponovna objava ANVGD"
+          },
+          "detail": {
+            "it": "L’articolo specifica che la sede delle Casermette era via Veglia, in Borgo San Paolo; riporta l’arrivo a Torino di Vatta nel 1951, il gioco nella squadra Fiumana, il trasferimento alle Case Rosse nel 1956 e i suoi ricordi sugli alloggi e le camerate.",
+            "en": "The article locates the Casermette at Via Veglia in Borgo San Paolo; it reports Vatta’s arrival in Turin in 1951, his play with the Fiumana team, the move to Case Rosse in 1956 and his memories of the flats and dormitories.",
+            "sl": "Članek postavi Casermette v ulico Via Veglia v četrti Borgo San Paolo; poroča o Vattovem prihodu v Torino leta 1951, igranju za ekipo Fiumana, preselitvi v Case Rosse leta 1956 ter njegovih spominih na stanovanja in skupne spalnice."
+          }
+        },
+        {
+          "id": "museotorino-santa-caterina",
+          "title": "Villaggio di Santa Caterina",
+          "url": "https://www.museotorino.it/view/s/9e2b67ead76a45e7b2c6315e6658b714",
+          "by": "MuseoTorino · ente responsabile ISMEL",
+          "date": {
+            "it": "Scheda istituzionale senza data",
+            "en": "Undated institutional entry",
+            "sl": "Institucionalni zapis brez datuma"
+          },
+          "detail": {
+            "it": "Localizza il Villaggio di Santa Caterina tra via Pirano e via Parenzo, a Lucento, e documenta la successione dei trasferimenti e l’ampliamento del 1959.",
+            "en": "Locates the Villaggio di Santa Caterina between Via Pirano and Via Parenzo in Lucento, and documents the transfer sequence and 1959 expansion.",
+            "sl": "Naselje Villaggio di Santa Caterina postavi med ulici Via Pirano in Via Parenzo v Lucentu ter dokumentira zaporedje preselitev in širitev leta 1959."
+          }
+        },
+        {
+          "id": "mon-vatta-story",
+          "title": "A Zadar exile in Italy: “Hate the war but not those, who suffer under it!”",
+          "url": "https://www.memoryofnations.eu/it/vatta-antonio-20210718-0",
+          "by": "Jan Blažek · Witness story in project Inconvenient Mobility",
+          "date": {
+            "it": "Intervista registrata il 18 luglio 2021 · data della storia non indicata",
+            "en": "Interview recorded 18 July 2021 · story publication date not stated",
+            "sl": "Intervju posnet 18. julija 2021 · datum objave zgodbe ni naveden"
+          },
+          "detail": {
+            "it": "La pagina dichiara che è un racconto di vita redatto da collaboratori esterni sulla base dei ricordi registrati, non uno studio storico. Nei paragrafi “Exodus” e “Turin” colloca l’uscita da Zara al 30 ottobre, sette mesi a Fiume, l’arrivo a Torino il 1° luglio 1951 e il lavoro di Vatta alla fonderia FIAT e poi alla Michelin.",
+            "en": "The page states this is a life story prepared by external collaborators from recorded memories, not a historical study. Its “Exodus” and “Turin” sections place departure from Zadar on 30 October, seven months in Rijeka, arrival in Turin on 1 July 1951, and Vatta’s work at the FIAT foundry and later Michelin.",
+            "sl": "Stran pojasnjuje, da gre za življenjsko zgodbo zunanjih sodelavcev, pripravljeno na podlagi posnetih spominov, ne za zgodovinsko študijo. Razdelka »Exodus« in »Turin« postavljata odhod iz Zadra na 30. oktober, sedem mesecev na Reki, prihod v Torino 1. julija 1951 ter Vattovo delo v livarni FIAT in pozneje pri Michelinu."
+          }
+        },
+        {
+          "id": "cittametro-vatta-memoria-2022",
+          "title": "Giorno del Ricordo, la memoria delle foibe e dell’esodo giuliano-dalmata",
+          "url": "https://www.cittametropolitana.torino.it/ufstampa/cronache/2022/dwd/num04.pdf#page=5",
+          "by": "Antonio Vatta · memoria autobiografica riproposta dalla Città metropolitana di Torino",
+          "date": {
+            "it": "4 febbraio 2022 · stampa pp. 4–5",
+            "en": "4 February 2022 · print pp. 4–5",
+            "sl": "4. februar 2022 · tiskani str. 4–5"
+          },
+          "detail": {
+            "it": "Il testo è presentato come “memoria autobiografica” di Vatta. Alle pp. 4–5 tratta della vita degli esuli e dei trasferimenti alle Casermette, a Lingotto, Falchera e Lucento nel 1955/56. È fonte per il suo punto di vista e la memoria dei luoghi; le sue interpretazioni generali non sono usate come controllo storiografico.",
+            "en": "The text is presented as Vatta’s “autobiographical memory”. On pp. 4–5 it discusses refugee life and moves from the Casermette to Lingotto, Falchera and Lucento in 1955/56. It is a source for his perspective and remembered places; its broad interpretations are not used as historiographical verification.",
+            "sl": "Besedilo je predstavljeno kot Vattov »avtobiografski spomin«. Na str. 4–5 obravnava življenje izgnancev in preselitve iz Casermette v Lingotto, Falchero in Lucento v letih 1955/56. Vir je za njegovo perspektivo in spomin na kraje; njegovih splošnih razlag ne uporabljamo kot zgodovinopisno preverjanje."
+          }
+        },
+        {
+          "id": "istoreto-istriani-torino",
+          "title": "Gli Istriani a Torino. Percorsi tra le memorie e la storia. Per la costruzione di una cittadinanza europea.",
+          "url": "https://www.istoreto.it/materiali/Giorno%20del%20Ricordo/doc/467_1002_istrianitorino_04-05.pdf",
+          "by": {
+            "it": "Riccardo Marchis (a cura di) · Istoreto e Provincia di Torino",
+            "en": "Edited by Riccardo Marchis · Istoreto and the Province of Turin",
+            "sl": "Uredil Riccardo Marchis · Istoreto in Pokrajina Torino"
+          },
+          "date": {
+            "it": "Febbraio 2005",
+            "en": "February 2005",
+            "sl": "Februar 2005"
+          },
+          "detail": {
+            "it": "Relazione di Enrico Miletto, stampa pp. 23–29, in particolare pp. 25–27 per le Casermette, il trasferimento e il lavoro; le testimonianze alle pp. 40 e seguenti sono raccolte da Miletto nel 2005 e pubblicate con nomi abbreviati.",
+            "en": "Enrico Miletto’s report, printed pp. 23–29, especially pp. 25–27 on the Casermette, transfer and work; testimonies from p. 40 onward were collected by Miletto in 2005 and published under abbreviated names.",
+            "sl": "Poročilo Enrica Miletta, tiskane str. 23–29, zlasti str. 25–27 o Casermette, preselitvi in delu; pričevanja od str. 40 dalje je Miletto zbral leta 2005 in objavil z okrajšanimi imeni."
+          }
+        }
+      ],
+      "publishedOn": "2026-12-03"
+    }
+  ],
+  "journey": {
+    "title": {
+      "it": "Zara, Fiume e Torino nei ricordi di Antonio Vatta",
+      "en": "Zadar, Rijeka and Turin in Antonio Vatta’s account",
+      "sl": "Zadar, Reka in Torino v spominih Antonia Vatte"
+    },
+    "note": {
+      "it": "I numeri indicano tre città nominate nel racconto, nell’ordine narrativo; non ricostruiscono una rotta né misurano il viaggio. I punti segnano i centri urbani, non le abitazioni di Vatta.",
+      "en": "The numbered points mark three cities named in the account, in narrative order; they do not reconstruct a route or measure the journey. Each point marks a city centre, not one of Vatta’s homes.",
+      "sl": "Oštevilčene točke označujejo tri mesta, omenjena v pripovedi, po pripovednem zaporedju; ne prikazujejo ali merijo poti. Vsaka točka označuje središče mesta, ne Vattovega doma."
+    },
+    "map": {
+      "projection": "EPSG:3857",
+      "bounds": {
+        "west": 5.5,
+        "south": 37.3,
+        "east": 17.8,
+        "north": 48.2
+      },
+      "width": 750,
+      "height": 904,
+      "src": "../../assets/rotte-adriatico-fisica-750.webp",
+      "srcset": "../../assets/rotte-adriatico-fisica-750.webp 750w, ../../assets/rotte-adriatico-fisica-1500.webp 1500w",
+      "naturalEarthUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/",
+      "naturalEarthLabel": {
+        "it": "Natural Earth 1:10m",
+        "en": "Natural Earth 1:10m",
+        "sl": "Natural Earth 1:10m"
+      },
+      "geonamesUrl": "https://www.geonames.org/about.html",
+      "geonamesLabel": {
+        "it": "GeoNames",
+        "en": "GeoNames",
+        "sl": "GeoNames"
+      },
+      "creditPrefix": {
+        "it": "Base fisica:",
+        "en": "Physical base:",
+        "sl": "Fizična podlaga:"
+      },
+      "projectionLabel": {
+        "it": "EPSG:3857 (Web Mercator); la scala varia con la latitudine.",
+        "en": "EPSG:3857 (Web Mercator); scale varies with latitude.",
+        "sl": "EPSG:3857 (Web Mercator); merilo se spreminja z zemljepisno širino."
+      },
+      "storyLinkLabel": {
+        "it": "Fonte del racconto",
+        "en": "Account source",
+        "sl": "Vir pripovedi"
+      },
+      "coordinateLinkLabel": {
+        "it": "Coordinate del centro · GeoNames",
+        "en": "City-centre coordinates · GeoNames",
+        "sl": "Koordinate središča · GeoNames"
+      }
+    },
+    "stops": [
+      {
+        "name": {
+          "it": "Zara",
+          "en": "Zadar / Zara",
+          "sl": "Zadar"
+        },
+        "short": {
+          "it": "Zara",
+          "en": "Zadar / Zara",
+          "sl": "Zadar"
+        },
+        "lat": 44.11578,
+        "lon": 15.22514,
+        "side": "left",
+        "detail": {
+          "it": "Nel clip «Andare via», registrato nel 2021, Vatta ricorda di aver lasciato Zara con il padre il 30 ottobre 1944. La Voce del popolo conferma il mese, senza indicare il giorno; il punto segna il centro cittadino.",
+          "en": "In the clip “Andare via”, recorded in 2021, Vatta recalls leaving Zadar with his father on 30 October 1944. La Voce del popolo confirms the month but gives no day; the marker shows the city centre.",
+          "sl": "V posnetku »Andare via«, posnetem leta 2021, se Vatta spominja, da je z očetom zapustil Zadar 30. oktobra 1944. La Voce del popolo potrjuje mesec, ne pa dneva; točka označuje središče mesta."
+        },
+        "sources": [
+          {
+            "url": "https://www.memoryofnations.eu/it/vatta-antonio-1935?clipId=210971",
+            "label": {
+              "it": "Antonio Vatta · clip «Andare via»",
+              "en": "Antonio Vatta · “Andare via” clip",
+              "sl": "Antonio Vatta · posnetek »Andare via«"
+            }
+          },
+          {
+            "url": "https://lavoce.hr/attualita/eu-italian-tra-passato-e-futuro-labbraccio-di-due-mondi",
+            "label": {
+              "it": "La Voce del popolo · incontro a Torino",
+              "en": "La Voce del popolo · Turin meeting",
+              "sl": "La Voce del popolo · srečanje v Torinu"
+            }
+          }
+        ],
+        "coordinateUrl": "https://www.geonames.org/3186952/zadar.html"
+      },
+      {
+        "name": {
+          "it": "Fiume",
+          "en": "Rijeka / Fiume",
+          "sl": "Reka"
+        },
+        "short": {
+          "it": "Fiume",
+          "en": "Rijeka / Fiume",
+          "sl": "Reka"
+        },
+        "lat": 45.32673,
+        "lon": 14.44241,
+        "side": "right",
+        "detail": {
+          "it": "Il resoconto di La Voce del popolo riferisce che Vatta e suo padre rimasero sette mesi a Fiume. La sua testimonianza collega questa sosta alla partenza da Zara; il punto usa le coordinate del centro urbano.",
+          "en": "La Voce del popolo reports that Vatta and his father stayed in Rijeka for seven months. His recorded account connects this stop with their departure from Zadar; the marker uses the city-centre coordinates.",
+          "sl": "La Voce del popolo poroča, da sta Vatta in njegov oče na Reki ostala sedem mesecev. Njegovo posneto pričevanje ta postanek povezuje z odhodom iz Zadra; točka uporablja koordinate mestnega središča."
+        },
+        "sources": [
+          {
+            "url": "https://lavoce.hr/attualita/eu-italian-tra-passato-e-futuro-labbraccio-di-due-mondi",
+            "label": {
+              "it": "La Voce del popolo · incontro a Torino",
+              "en": "La Voce del popolo · Turin meeting",
+              "sl": "La Voce del popolo · srečanje v Torinu"
+            }
+          },
+          {
+            "url": "https://www.memoryofnations.eu/it/vatta-antonio-1935?clipId=210971",
+            "label": {
+              "it": "Antonio Vatta · clip «Andare via»",
+              "en": "Antonio Vatta · “Andare via” clip",
+              "sl": "Antonio Vatta · posnetek »Andare via«"
+            }
+          }
+        ],
+        "coordinateUrl": "https://www.geonames.org/3191648/rijeka.html"
+      },
+      {
+        "name": {
+          "it": "Torino",
+          "en": "Turin / Torino",
+          "sl": "Torino"
+        },
+        "short": {
+          "it": "Torino",
+          "en": "Turin / Torino",
+          "sl": "Torino"
+        },
+        "lat": 45.07049,
+        "lon": 7.68682,
+        "side": "right",
+        "detail": {
+          "it": "Vatta arrivò a Torino nel 1951. La sua famiglia visse prima alle Casermette di via Veglia, poi in un appartamento a Lucento; MuseoTorino distingue i due complessi, mentre il punto segna il centro cittadino.",
+          "en": "Vatta arrived in Turin in 1951. His family first lived at the Via Veglia Casermette and later in a flat in Lucento; MuseoTorino distinguishes the two sites, while the marker shows the city centre.",
+          "sl": "Vatta je leta 1951 prišel v Torino. Družina je najprej živela v Casermette v ulici Via Veglia, nato pa v stanovanju v Lucentu; MuseoTorino ločuje oba kompleksa, točka pa označuje središče mesta."
+        },
+        "sources": [
+          {
+            "url": "https://www.memoryofnations.eu/it/vatta-antonio-20210718-0",
+            "label": {
+              "it": "Memory of Nations · racconto biografico",
+              "en": "Memory of Nations · biographical account",
+              "sl": "Memory of Nations · biografska pripoved"
+            }
+          },
+          {
+            "url": "https://museotorino.it/view/s/6b0557e14cae4593ab116ce42fe5a2fb",
+            "label": {
+              "it": "MuseoTorino · Casermette di via Veglia",
+              "en": "MuseoTorino · Via Veglia Casermette",
+              "sl": "MuseoTorino · Casermette v ulici Via Veglia"
+            }
+          },
+          {
+            "url": "https://www.museotorino.it/view/s/9e2b67ead76a45e7b2c6315e6658b714",
+            "label": {
+              "it": "MuseoTorino · Villaggio di Santa Caterina",
+              "en": "MuseoTorino · Santa Caterina estate",
+              "sl": "MuseoTorino · naselje Santa Caterina"
+            }
+          }
+        ],
+        "coordinateUrl": "https://www.geonames.org/3165524/torino.html"
+      }
+    ]
+  },
+  "publishedOn": "2026-12-03"
+}
