@@ -753,7 +753,35 @@
           "it": "Originale della Camera dei deputati",
           "en": "Original from the Italian Chamber of Deputies",
           "sl": "Izvirnik italijanske poslanske zbornice"
-        }
+        },
+        "details": [
+          {
+            "rect": [
+              850,
+              780,
+              630,
+              930
+            ],
+            "label": {
+              "it": "L’interrogazione sulle maestre escluse",
+              "en": "The parliamentary question about the teachers’ exclusion",
+              "sl": "Poslansko vprašanje o izključitvi učiteljic"
+            }
+          },
+          {
+            "rect": [
+              850,
+              1750,
+              630,
+              430
+            ],
+            "label": {
+              "it": "I cinque nomi nella risposta di Maria Badaloni",
+              "en": "The five names in Maria Badaloni’s reply",
+              "sl": "Pet imen v odgovoru Marie Badaloni"
+            }
+          }
+        ]
       },
       "additionalFacsimiles": [
         {
@@ -789,7 +817,22 @@
             "it": "Originale della Camera dei deputati",
             "en": "Original from the Italian Chamber of Deputies",
             "sl": "Izvirnik italijanske poslanske zbornice"
-          }
+          },
+          "details": [
+            {
+              "rect": [
+                845,
+                1325,
+                630,
+                430
+              ],
+              "label": {
+                "it": "I diplomi di Pahor e Malalan a Portorose",
+                "en": "Pahor and Malalan’s diplomas in Portorož / Portorose",
+                "sl": "Diplomi Pahorjeve in Malalanove v Portorožu"
+              }
+            }
+          ]
         },
         {
           "id": "bernetic-1968-42345",
@@ -863,7 +906,35 @@
             },
             "license": "CC BY-NC-ND 4.0",
             "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
-          }
+          },
+          "details": [
+            {
+              "rect": [
+                185,
+                580,
+                640,
+                600
+              ],
+              "label": {
+                "it": "La graduatoria e i due ricorsi accolti",
+                "en": "The appointments list and the two successful appeals",
+                "sl": "Prednostni seznam in dve uspešni pritožbi"
+              }
+            },
+            {
+              "rect": [
+                185,
+                1500,
+                640,
+                550
+              ],
+              "label": {
+                "it": "La proposta di Bernetic sul riconoscimento dei titoli",
+                "en": "Bernetic’s proposal on recognising qualifications",
+                "sl": "Predlog poslanke Bernetic o priznavanju spričeval"
+              }
+            }
+          ]
         }
       ]
     }

@@ -440,6 +440,26 @@ def document_pages(chapter):
             *((entry["id"], entry) for entry in chapter.get("additionalFacsimiles", []))]
 
 
+def citation_documents(chapter):
+    """Match a citation to a local page, including different pages of the same publication."""
+    pages = dict(document_pages(chapter))
+    targets = {}
+    for source in chapter["sources"]:
+        url = source["url"]
+        addresses = {url, source.get("pdfUrl")}
+        matches = [slug for slug, page in pages.items()
+                   if page["url"] in addresses or page["url"].split("#")[0] in addresses]
+        if matches:
+            targets[url] = matches[0]
+        for number, slug in source.get("pageByParagraph", {}).items():
+            index = int(number)
+            if (slug not in pages or not 1 <= index <= len(chapter["paragraphSources"])
+                    or url not in chapter["paragraphSources"][index - 1]):
+                raise ValueError(f'Invalid local citation in {chapter["id"]}, paragraph {number}')
+            targets[url, index] = slug
+    return targets
+
+
 def sheet_details(image, doc_slug):
     links = []
     width, height = image["width"], image["height"]
@@ -538,6 +558,7 @@ def chapters_page(data, names):
                     or len(set(source_urls)) != len(source_urls)):
                 raise ValueError(f'Invalid paragraph references in {data["id"]}/{c["id"]}')
             source_numbers = {url: number for number, url in enumerate(source_urls, 1)}
+            documents = citation_documents(c)
             rendered_paragraphs = []
             for index, (paragraph, urls) in enumerate(zip(c["paragraphs"], paragraph_sources), 1):
                 if (not isinstance(urls, list) or not urls
@@ -547,10 +568,12 @@ def chapters_page(data, names):
                 for url in dict.fromkeys(urls):
                     number = source_numbers[url]
                     target = f'{source_anchor_prefix}{number}'
+                    page = documents.get((url, index), documents.get(url))
+                    local = f' data-local-document="documento-{escape(page, quote=True)}"' if page else ""
                     citations.append(
-                        f'<a class="paragraph-citation" href="#{escape(target,quote=True)}" '
-                        f'aria-label="Rimando alla fonte" aria-describedby="{escape(target + "-titolo",quote=True)}">'
-                        f'<span aria-hidden="true">[{number}]</span></a>'
+                        f'<a class="paragraph-citation" href="#{escape(target,quote=True)}"{local} '
+                        f'aria-describedby="{escape(target + "-titolo",quote=True)}">'
+                        f'<span class="sr-only">Rimando alla fonte</span> <span>[{number}]</span></a>'
                     )
                 rendered_paragraphs.append(
                     f'<p>{escape(line(paragraph))}<span class="paragraph-citations">{" ".join(citations)}</span></p>'

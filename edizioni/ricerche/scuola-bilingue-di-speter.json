@@ -470,7 +470,13 @@
             "sl": "Avtorica opisuje delo vzgojiteljic na str. 375, jezikovne razmere na str. 376, snemanje starih staršev na str. 377 in album na str. 378. Revija navaja licenco CC BY-NC-ND 4.0."
           },
           "recordUrl": "https://www.dlib.si/details/URN%3ANBN%3ASI%3Adoc-TRCBHUDV",
-          "license": "CC BY-NC-ND 4.0"
+          "license": "CC BY-NC-ND 4.0",
+          "pageByParagraph": {
+            "1": "gruden-377",
+            "2": "gruden-376",
+            "3": "gruden-378",
+            "4": "le-voci-dei-nonni"
+          }
         }
       ],
       "facsimile": {

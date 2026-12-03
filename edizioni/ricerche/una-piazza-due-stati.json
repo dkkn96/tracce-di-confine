@@ -490,7 +490,35 @@
           "it": "Dettaglio della prima colonna del Grazer Tagblatt del 19 luglio 1906. Nell’attacco dell’articolo la parola tedesca «heute» significa «oggi». Digitalizzazione ANNO, Biblioteca Nazionale Austriaca.",
           "en": "Detail from the first column of Grazer Tagblatt, 19 July 1906. In the first sentence the German word “heute” means “today”. Digitised by ANNO, Austrian National Library.",
           "sl": "Izrez iz prvega stolpca časnika Grazer Tagblatt, 19. julij 1906. Nemška beseda »heute« v prvem stavku pomeni »danes«. Digitalizacija ANNO, Avstrijska narodna knjižnica."
-        }
+        },
+        "details": [
+          {
+            "rect": [
+              480,
+              222,
+              280,
+              80
+            ],
+            "label": {
+              "it": "La parola tedesca «heute», oggi",
+              "en": "The German word “heute”, today",
+              "sl": "Nemška beseda »heute«, danes"
+            }
+          },
+          {
+            "rect": [
+              15,
+              398,
+              265,
+              85
+            ],
+            "label": {
+              "it": "La tratta «Görz-Triest» nel giornale",
+              "en": "The “Görz-Triest” route in the newspaper",
+              "sl": "Proga »Görz-Triest« v časopisu"
+            }
+          }
+        ]
       },
       "additionalFacsimiles": [
         {

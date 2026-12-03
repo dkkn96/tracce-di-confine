@@ -7,6 +7,93 @@
     en:{copied:"Citation copied.",manual:"Select and copy the citation",subject:"Information about a photograph",point:"Point on the photograph (from the left, from the top)",selection:"Area",message:"Information",copiedTime:"Time",accessed:"accessed"},
     sl:{copied:"Navedba je kopirana.",manual:"Označite in kopirajte navedbo",subject:"Podatek o fotografiji",point:"Točka na fotografiji (z leve, od zgoraj)",selection:"Območje",message:"Sporočilo",copiedTime:"Čas",accessed:"dostopano"}
   }[language] || {};
+  const noteLabels = {
+    it: { source: "Fonte", close: "Chiudi", entry: "Fonti del capitolo", document: "Leggi il documento qui" },
+    en: { source: "Source", close: "Close", entry: "Chapter sources", document: "Read the document here" },
+    sl: { source: "Vir", close: "Zapri", entry: "Viri poglavja", document: "Preberite dokument na tej strani" }
+  }[language] || {};
+
+  function enableNotes(group, index) {
+    const paragraph = group.closest("p");
+    const panel = document.createElement("aside");
+    panel.className = "source-preview";
+    panel.id = "source-preview-" + index;
+    panel.tabIndex = -1;
+    panel.hidden = true;
+    panel.setAttribute("translate", "no");
+    paragraph.after(panel);
+    let current;
+    let readingPosition;
+
+    function close() {
+      panel.hidden = true;
+      panel.replaceChildren();
+      current.setAttribute("aria-expanded", "false");
+      current.focus({ preventScroll: true });
+      window.scrollBy({ top: current.getBoundingClientRect().top - readingPosition, behavior: "instant" });
+      current = null;
+    }
+
+    panel.addEventListener("keydown", event => {
+      if (event.key === "Escape") {
+        event.preventDefault();
+        close();
+      }
+    });
+
+    for (const link of group.querySelectorAll("a.paragraph-citation")) {
+      const entry = document.getElementById(link.hash.slice(1));
+      const source = entry?.querySelector("a[href]");
+      if (!source) continue;
+      link.setAttribute("aria-expanded", "false");
+      link.setAttribute("aria-controls", panel.id);
+      link.addEventListener("click", event => {
+        if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        if (current === link) {
+          close();
+          return;
+        }
+        current?.setAttribute("aria-expanded", "false");
+        if (!current) readingPosition = link.getBoundingClientRect().top;
+        current = link;
+        current.setAttribute("aria-expanded", "true");
+        const bar = document.createElement("div");
+        bar.className = "source-preview-bar";
+        const label = noteLabels.source + " " + link.lastElementChild.textContent;
+        panel.setAttribute("aria-label", label);
+        const dismiss = document.createElement("button");
+        dismiss.type = "button";
+        dismiss.textContent = noteLabels.close;
+        dismiss.addEventListener("click", close);
+        bar.append(label, dismiss);
+
+        // The bibliography is already localised. Keep its original titles, dates and links.
+        const copy = entry.cloneNode(true);
+        for (const element of copy.querySelectorAll("[id]")) element.removeAttribute("id");
+        const actions = document.createElement("div");
+        actions.className = "source-preview-links";
+        const documentId = link.dataset.localDocument;
+        if (documentId && document.getElementById(documentId)) {
+          const read = document.createElement("a");
+          read.href = "#" + documentId;
+          read.textContent = noteLabels.document;
+          actions.append(read);
+        }
+        const reference = document.createElement("a");
+        reference.href = link.hash;
+        reference.textContent = noteLabels.entry;
+        actions.append(reference);
+        panel.replaceChildren(bar, ...copy.childNodes, actions);
+        panel.hidden = false;
+        panel.focus({ preventScroll: true });
+        panel.scrollIntoView({ block: "nearest" });
+      });
+    }
+  }
+
+  document.querySelectorAll(".paragraph-citations").forEach(enableNotes);
+
   function citeText(button) {
     if (button.hasAttribute("data-reading-cite")) {
       const reading = button.closest("[data-reading-citation]");

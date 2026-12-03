@@ -581,7 +581,35 @@
           "it": "Il modello di lasciapassare ordinario",
           "en": "The ordinary border-pass form",
           "sl": "Obrazec za navadno prepustnico"
-        }
+        },
+        "details": [
+          {
+            "rect": [
+              340,
+              375,
+              270,
+              100
+            ],
+            "label": {
+              "it": "Il lasciapassare in tre lingue",
+              "en": "The pass in three languages",
+              "sl": "Prepustnica v treh jezikih"
+            }
+          },
+          {
+            "rect": [
+              855,
+              605,
+              695,
+              110
+            ],
+            "label": {
+              "it": "Un anno di validità, quattro viaggi al mese",
+              "en": "Valid for one year, four journeys a month",
+              "sl": "Eno leto veljavnosti, štiri potovanja na mesec"
+            }
+          }
+        ]
       },
       "additionalFacsimiles": [
         {

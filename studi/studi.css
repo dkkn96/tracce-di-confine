@@ -330,3 +330,40 @@
 .paragraph-citations{display:inline-flex;gap:.12em;margin-inline-start:.3em;white-space:nowrap;vertical-align:baseline;font-size:.82em}
 .paragraph-citation{display:inline-flex;align-items:center;justify-content:center;min-width:1.55em;min-height:1.55em;color:var(--green);font-weight:650;text-underline-offset:.14em}
 .paragraph-citation:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.paragraph-citations { flex-wrap: wrap; max-width: 100%; }
+.paragraph-citation { min-width: 1.9rem; min-height: 1.9rem; }
+.paragraph-citation[aria-expanded="true"] { color: white; background: var(--green); text-decoration: none; }
+.source-preview {
+  max-width: 69ch;
+  margin: .5rem 0 1.3rem;
+  padding: 0 1rem .5rem;
+  border-inline-start: 3px solid var(--green);
+  background: #e9eee8;
+  overflow-wrap: anywhere;
+  scroll-margin-block: 1rem;
+}
+.source-preview:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+.source-preview-bar, .source-preview-links { display: flex; align-items: center; gap: .25rem 1.25rem; }
+.source-preview-bar { justify-content: space-between; font-size: .88rem; font-weight: 650; }
+.source-preview a, .source-preview button { color: var(--green); text-underline-offset: .18em; }
+.source-preview button {
+  min-height: 44px;
+  border: none;
+  background: transparent;
+  padding: 0 .15rem;
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.source-preview > a { font: 500 1.4rem/1.2 var(--serif, Georgia, serif); }
+.study-chapters .source-preview p:not(.micro,.study-people) { font-size: 1rem; line-height: 1.55; margin: .6rem 0 .2rem; }
+.source-preview-links { flex-wrap: wrap; }
+.source-preview-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: .92rem; }
+@media (pointer: coarse) {
+  .paragraph-citation { min-width: 2.5rem; min-height: 2.5rem; }
+}
+@media print {
+  .source-preview { display: none; }
+  .paragraph-citation[aria-expanded="true"] { background: transparent; color: inherit; }
+  .paragraph-citation { min-height: 0; min-width: 0; }
+}

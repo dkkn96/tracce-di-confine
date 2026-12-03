@@ -1611,6 +1611,69 @@ async function checkRISDownloadsWithoutJavaScript(page, lang) {
   return '375×812, JavaScript disabled: 4 localized downloads, exact page fragments, one shared-source destination and diacritics';
 }
 
+async function checkSourceNotes(browser, lang) {
+  const root = ROUTES[lang].home.replace('index.html', '');
+  const school = root + 'studi/scuola-bilingue-di-speter/index.html';
+  const merna = root + 'studi/merna-cimitero/index.html';
+  const viewport = {width:320, height:740};
+  const context = await browser.newContext({viewport, locale:lang});
+  const network = makeNetworkPolicy(context);
+  const page = await context.newPage();
+  instrument(page);
+  try {
+    await open(page, school + '#le-voci-dei-nonni');
+    const link = page.locator('#le-voci-dei-nonni .paragraph-citation').first();
+    const note = page.locator('.source-preview:visible');
+    const initial = page.url();
+    await link.focus();
+    const top = await link.evaluate(el => el.getBoundingClientRect().top);
+    await link.press('Enter');
+    assert.equal(page.url(), initial);
+    assert.equal(await link.getAttribute('aria-expanded'), 'true');
+    assert.ok(await note.evaluate(el => el === document.activeElement));
+    assert.equal(await note.locator('button').innerText(), {it:'Chiudi',en:'Close',sl:'Zapri'}[lang]);
+    assert.equal(await note.locator('[id]').count(), 0);
+    assert.match(await note.innerText(), /Živa Gruden/);
+    await assertNoHorizontalOverflow(page, 'Inline source note', 320);
+    await page.keyboard.press('Escape');
+    assert.ok(await link.evaluate(el => el === document.activeElement));
+    assert.equal(await note.count(), 0);
+    assert.ok(Math.abs(await link.evaluate(el => el.getBoundingClientRect().top) - top) < 3);
+    await link.click();
+    await note.locator('a[href="#documento-gruden-377"]').click();
+    await assertFragmentRoute(page, school, '#documento-gruden-377', 'Note to exact page');
+    assert.ok(await page.locator('#documento-gruden-377 img').isVisible());
+
+    await open(page, merna + '#spostamento-del-confine');
+    const citations = page.locator('#spostamento-del-confine .paragraph-citations').first().locator('a');
+    await citations.first().click();
+    await citations.nth(1).click();
+    assert.equal(await citations.first().getAttribute('aria-expanded'), 'false');
+    const hash = await citations.nth(1).getAttribute('href');
+    await note.locator('button').click();
+    assert.ok(await citations.nth(1).evaluate(el => el === document.activeElement));
+    await citations.nth(1).click();
+    await note.locator('.source-preview-links a').last().click();
+    await assertFragmentRoute(page, merna, hash, 'Note to bibliography');
+    assert.deepEqual(network.external, []);
+  } finally {
+    await context.close();
+  }
+
+  const plain = await browser.newContext({viewport, javaScriptEnabled:false});
+  try {
+    const fallback = await plain.newPage();
+    await open(fallback, merna);
+    const citation = fallback.locator('.paragraph-citation').first();
+    const hash = await citation.getAttribute('href');
+    await citation.click();
+    await assertFragmentRoute(fallback, merna, hash, 'Native citation without JavaScript');
+  } finally {
+    await plain.close();
+  }
+  return 'Localised notes, reading position, exact page and native bibliography links at 320px';
+}
+
 async function checkSchoolNamesAndMaps(browser, lang) {
   const root = ROUTES[lang].home.replace('index.html', '');
   const study = 'studi/pola-fotografie-di-scuola/index.html';
@@ -1666,7 +1729,7 @@ async function checkSchoolNamesAndMaps(browser, lang) {
     assert.equal(await page.locator('a[download][href$="/gruden-traditiones-1997.pdf"]').count(), 1);
     await pages.nth(2).click();
     const recording = page.locator('#documento-gruden-377');
-    await recording.locator('.sheet-details a').click();
+    await page.locator('details:has(#documento-gruden-377) .sheet-details a').click();
     const scan = recording.locator('.facsimile-sheet img');
     await scan.evaluate(element => element.decode());
     assert.ok(await scan.evaluate(element => element.clientWidth > 2 * element.parentElement.clientWidth),
@@ -2026,6 +2089,7 @@ async function main() {
       await check(`Timeline search ${lang.toUpperCase()} · dates, place aliases, sharing and print`, () => checkTimelineSearch(browser, lang));
       await check(`Source search ${lang.toUpperCase()} · grouped citations and distinct scans`, () => checkSourceSearch(browser, lang));
       await check(`Static places and RIS export ${lang.toUpperCase()} · mobile without JavaScript`, () => checkStaticPlaceJourney(browser, lang));
+      await check(`Paragraph notes ${lang.toUpperCase()}`, () => checkSourceNotes(browser, lang));
       await check(`School photograph index and linked maps ${lang.toUpperCase()}`, () => checkSchoolNamesAndMaps(browser, lang));
       await check(`Share a document detail ${lang.toUpperCase()}`, () => checkSharedDetail(browser, lang));
       await check(`Static place photo viewer ${lang.toUpperCase()} · 375px keyboard, natural size and no-JavaScript link`, () => checkLocalPlacePhotoViewer(browser, lang));
