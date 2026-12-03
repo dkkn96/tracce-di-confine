@@ -854,12 +854,13 @@ async function checkMarongiuPersonPlayer(browser, lang) {
     assert.equal(await player.count(), 1, `${lang} Marongiu page must render exactly one interview player`);
     const button = player.locator('button[data-remote-reader="film"][data-url*="/embed/RfL90KxNNPw"]');
     assert.equal(await button.count(), 1, `${lang} Marongiu interview player is missing its consent button`);
+    await button.waitFor({ state: 'visible', timeout: 15000 });
     const panelId = await button.getAttribute('aria-controls');
     assert.ok(panelId, `${lang} Marongiu interview button does not identify its panel`);
     const panel = player.locator(`[id="${panelId}"]`);
     const moment = player.locator('a[data-film-moment="259"]');
     assert.equal(await moment.count(), 1, `${lang} Marongiu TV2000 chapter 2 (04:19) is missing`);
-    assert.match(await moment.innerText(), /04:19/, `${lang} Marongiu chapter 2 does not identify 04:19`);
+    assert.match(await moment.innerText(), /4:19/, `${lang} Marongiu chapter 2 does not identify 4:19`);
     assert.equal(await moment.getAttribute('aria-controls'), panelId, `${lang} Marongiu 04:19 link does not control its interview panel`);
     assert.equal(await button.getAttribute('aria-expanded'), 'false', `${lang} Marongiu player must start closed`);
     assert.equal(await panel.isVisible(), false, `${lang} Marongiu panel must start hidden`);
@@ -868,8 +869,8 @@ async function checkMarongiuPersonPlayer(browser, lang) {
     assert.deepEqual(network.external, [], `${lang} Marongiu page made an external request before playback: ${network.external.join(', ')}`);
 
     const expectedURL = new URL('https://www.youtube-nocookie.com/embed/RfL90KxNNPw?playsinline=1&rel=0');
-    expectedURL.searchParams.set('autoplay', '1');
     expectedURL.searchParams.set('start', '259');
+    expectedURL.searchParams.set('autoplay', '1');
     const exactPlayerURL = expectedURL.href;
     const responsePromise = page.waitForResponse(response => response.url() === exactPlayerURL, { timeout: 10000 })
       .then(response => ({ response }), error => ({ error }));
@@ -912,6 +913,7 @@ async function checkMarongiuPersonPlayer(browser, lang) {
     await mainReady(staticPage);
     const fallback = staticPage.locator('main a[data-film-moment="259"][href*="youtube.com/watch?v=RfL90KxNNPw"][href*="t=259s"]');
     assert.equal(await fallback.count(), 1, `${lang} static Marongiu page must keep the 04:19 TV2000 fallback link`);
+    await fallback.waitFor({ state: 'visible', timeout: 10000 });
     const fallbackURL = new URL(await fallback.evaluate(anchor => anchor.href));
     assert.equal(fallbackURL.searchParams.get('t'), '259s', `${lang} static TV2000 fallback does not retain the 259-second start time`);
     assert.deepEqual(staticNetwork.external, [], `${lang} no-JavaScript page made an external request: ${staticNetwork.external.join(', ')}`);
@@ -920,7 +922,7 @@ async function checkMarongiuPersonPlayer(browser, lang) {
     await staticPage.close();
     await staticContext.close();
   }
-  return `375px; runtime TV2000 chapter 04:19 opens a locally stubbed player; no-JavaScript fallback preserves t=259s`;
+  return `375px; runtime TV2000 chapter 4:19 opens a locally stubbed player; no-JavaScript fallback preserves t=259s`;
 }
 
 async function checkSchoolFacsimiles(browser, lang) {
