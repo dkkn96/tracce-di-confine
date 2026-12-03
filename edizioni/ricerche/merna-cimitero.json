@@ -1,0 +1,841 @@
+{
+  "id": "merna-cimitero",
+  "title": {
+    "it": "Il confine fra le tombe di Merna",
+    "en": "A border through the graves of Miren / Merna",
+    "sl": "Meja med grobovi v Mirnu"
+  },
+  "intro": {
+    "it": "La tomba era un metro oltre il confine. Per la donna arrivata da Milano quella distanza era invalicabile. Joseph Wechsberg la incontrò a Merna e ne scrisse nel 1950. Settantacinque anni dopo, nello stesso cimitero, Bernard Špacapan ha raccontato da quale varco entrava la sua famiglia.",
+    "en": "The grave lay about a yard beyond the border. The woman who had come from Milan could see it and could go no further. Joseph Wechsberg wrote about meeting her in Miren / Merna in 1950. Seventy-five years later, at the same cemetery, Bernard Špacapan described the way his family used to get in.",
+    "sl": "Grob je bil kak meter onkraj meje. Ženska, ki je prišla iz Milana, ga je videla, a do njega ni mogla. Joseph Wechsberg je leta 1950 pisal o srečanju z njo v Mirnu. Petinsedemdeset let pozneje je Bernard Špacapan na istem pokopališču povedal, kod je prihajala njegova družina."
+  },
+  "chapters": [
+    {
+      "id": "merna-la-linea-e-la-tomba",
+      "placeId": "merna",
+      "years": "1947–1950",
+      "title": {
+        "it": "La donna venuta da Milano",
+        "en": "The visitor from Milan",
+        "sl": "Obiskovalka iz Milana"
+      },
+      "paragraphs": [
+        {
+          "it": "La donna condusse Joseph Wechsberg verso il cimitero dietro la chiesa. Si fermarono a distanza. Tra le lapidi e le croci di ferro, una vecchia corda da bucato segnava il confine. Lei indicò la tomba di sua madre, circa un metro più in là. Avrebbe voluto pregare sulla sepoltura. Le avevano negato il passaggio.",
+          "en": "The woman led Joseph Wechsberg towards the cemetery behind the church. They stopped some way back. An old clothesline ran between headstones and iron crosses, marking the border. She pointed to her mother’s grave about a yard beyond it. She wanted to pray at the grave. She had been refused permission to cross.",
+          "sl": "Ženska je Josepha Wechsberga peljala proti pokopališču za cerkvijo. Ustavila sta se že precej pred mejo. Med nagrobniki in železnimi križi jo je označevala stara vrv za perilo. Ženska je pokazala na materin grob kak meter onkraj vrvi. Rada bi molila ob njem, a ji prehoda niso dovolili."
+        },
+        {
+          "it": "Era nata a Merna. Suo fratello faceva ancora il contadino in paese. L’anno prima, disse, il confine attraversava la tomba e le era di conforto pensare che almeno il capo della madre riposasse in Italia. Secondo lei era bastato un piccolo spostamento perché la sepoltura si trovasse tutta in Jugoslavia. Wechsberg, che lascia la donna senza nome, vide la corda in occasione del loro incontro. La posizione precedente si conosce dal racconto di lei.",
+          "en": "She had been born in the village, where her brother still farmed. On her visit the year before, she said, the border had run across the grave. It had comforted her to think that at least her mother’s head lay in Italy. A slight shift, she explained, had put the whole grave in Yugoslavia. Wechsberg gives no name for the woman. He saw the clothesline on the day they met. Its earlier position is known from her account.",
+          "sl": "Rodila se je v Mirnu, kjer je njen brat še vedno kmetoval. Ko je leto prej prišla na obisk, je po njenih besedah meja tekla čez grob. V tolažbo ji je bilo, da vsaj materina glava počiva v Italiji. Že majhen premik meje je po njeni pripovedi zadoščal, da je bil zdaj ves grob v Jugoslaviji. Wechsberg ženske ne imenuje. Sam je videl vrv na dan srečanja, o njenem prejšnjem poteku pa je izvedel od sogovornice."
+        },
+        {
+          "it": "Per capire come la linea fosse arrivata fin lì, si può seguire l’articolo 3 del trattato di pace del 1947. A un certo punto si incontra un cimitero, quello di Gorizia, che resta all’Italia. Più avanti si legge che Merna passa alla Jugoslavia. Per scendere alla scala delle singole tombe occorre affiancare al trattato e alle sue carte le testimonianze raccolte sul posto dal museo goriziano.",
+          "en": "Article 3 of the 1947 peace treaty traces the line around Gorizia / Gorica. It names a cemetery there, assigning it to Italy. Further on, it places the village of Miren, spelled Merna in the treaty, in Yugoslavia. The local museum’s accounts take the reader from the scale of the treaty maps down to the individual graves in the village.",
+          "sl": "V 3. členu mirovne pogodbe iz leta 1947 lahko sledimo meji okoli Gorice. Člen omenja goriško pokopališče, ki je ostalo v Italiji. Nekaj vrstic niže določa, da Miren, v pogodbi zapisan kot Merna, pripade Jugoslaviji. Kako je meja na pogodbenih zemljevidih posegla v posamezne grobove v Mirnu, pripoveduje krajevna zbirka Goriškega muzeja."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Letter from Trieste",
+          "url": "https://www.newyorker.com/magazine/1950/10/21/letter-from-trieste-2",
+          "by": {
+            "it": "Joseph Wechsberg",
+            "en": "Joseph Wechsberg",
+            "sl": "Joseph Wechsberg"
+          },
+          "date": {
+            "it": "Numero a stampa del 21 ottobre 1950; pagina digitale datata 14 ottobre",
+            "en": "Print issue of 21 October 1950; online page dated 14 October",
+            "sl": "Tiskana številka z dne 21. oktobra 1950; spletna stran datirana 14. oktobra"
+          },
+          "detail": {
+            "it": "Nel numero del 21 ottobre 1950 del New Yorker, verso la fine della corrispondenza da Trieste. Cercare «Miren». Wechsberg descrive la corda che vede e riporta il racconto della donna sulla visita precedente.",
+            "en": "Near the end of the dispatch in the 21 October 1950 issue of The New Yorker. Search for “Miren”. Wechsberg saw the line himself. The account of the previous visit came from the woman.",
+            "sl": "Proti koncu dopisa iz Trsta v reviji The New Yorker z dne 21. oktobra 1950. Poiščite besedo »Miren«. Vrv je Wechsberg videl sam. O prejšnjem obisku mu je povedala sogovornica."
+          }
+        },
+        {
+          "title": "Treaty of Peace with Italy · Article 3",
+          "url": "https://treaties.un.org/doc/publication/unts/volume%2049/v49.pdf#page=134",
+          "by": {
+            "it": "Nazioni Unite, Treaty Series",
+            "en": "United Nations, Treaty Series",
+            "sl": "Združeni narodi, Treaty Series"
+          },
+          "date": {
+            "it": "Firmato a Parigi il 10 febbraio 1947; in vigore dal 15 settembre 1947",
+            "en": "Signed in Paris on 10 February 1947; in force from 15 September 1947",
+            "sl": "Podpisana v Parizu 10. februarja 1947; velja od 15. septembra 1947"
+          },
+          "detail": {
+            "it": "Vol. 49, trattato n. 747, articolo 3, p. 130. Seguendo la linea da nord a sud si incontrano prima il cimitero di Gorizia e poi l’abitato di Merna.",
+            "en": "Vol. 49, treaty no. 747, Article 3, p. 130. From north to south, the description passes the cemetery of Gorizia / Gorica before reaching the village of Miren / Merna.",
+            "sl": "Zv. 49, pogodba št. 747, 3. člen, str. 130. Opis meje od severa proti jugu najprej omenja goriško pokopališče in nato naselje Miren."
+          }
+        },
+        {
+          "title": "Annex I maps to the Treaty of Peace with Italy",
+          "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%2050/v50.pdf",
+          "by": {
+            "it": "Nazioni Unite, Treaty Series",
+            "en": "United Nations, Treaty Series",
+            "sl": "Združeni narodi, Treaty Series"
+          },
+          "date": {
+            "it": "Allegato al trattato firmato il 10 febbraio 1947",
+            "en": "Annex to the treaty signed on 10 February 1947",
+            "sl": "Priloga k pogodbi, podpisani 10. februarja 1947"
+          },
+          "detail": {
+            "it": "Raccolta dei trattati delle Nazioni Unite, vol. 50, allegato I. La sezione C riguarda la frontiera fra Italia e Jugoslavia descritta nell’articolo 3.",
+            "en": "United Nations Treaty Series, vol. 50, Annex I. Section C covers the Italian–Yugoslav frontier described in Article 3.",
+            "sl": "Zbirka pogodb Združenih narodov, zv. 50, priloga I. Razdelek C prikazuje italijansko-jugoslovansko mejo, opisano v 3. členu."
+          }
+        },
+        {
+          "title": "Muzejska zbirka Miren",
+          "url": "https://www.goriskimuzej.si/stalne-zbirke/muzej-na-meji/muzejska-zbirka-miren",
+          "by": {
+            "it": "Goriški muzej",
+            "en": "Goriški muzej",
+            "sl": "Goriški muzej"
+          },
+          "date": {
+            "it": "Pagina museale non datata; consultata il 3 dicembre 2026",
+            "en": "Undated museum page; accessed 3 December 2026",
+            "sl": "Nedatirana muzejska stran; pregledana 3. decembra 2026"
+          },
+          "detail": {
+            "it": "La raccolta di Merna del Goriški muzej descrive gli incontri del 1º novembre, i lasciapassare del 1955 e la riunificazione del cimitero un anno prima della firma degli accordi di Osimo.",
+            "en": "The Goriški muzej collection describes meetings on 1 November, the introduction of passes in 1955 and the reunification of the cemetery a year before the Osimo agreements were signed.",
+            "sl": "Goriški muzej v predstavitvi mirenske zbirke opisuje srečanja 1. novembra, prepustnice iz leta 1955 in združitev pokopališča leto pred podpisom osimskih sporazumov."
+          }
+        }
+      ],
+      "people": [],
+      "paragraphSources": [
+        [
+          "https://www.newyorker.com/magazine/1950/10/21/letter-from-trieste-2"
+        ],
+        [
+          "https://www.newyorker.com/magazine/1950/10/21/letter-from-trieste-2"
+        ],
+        [
+          "https://treaties.un.org/doc/publication/unts/volume%2049/v49.pdf#page=134",
+          "https://treaties.un.org/doc/Publication/UNTS/Volume%2050/v50.pdf",
+          "https://www.goriskimuzej.si/stalne-zbirke/muzej-na-meji/muzejska-zbirka-miren"
+        ]
+      ],
+      "originals": [
+        {
+          "url": "https://www.newyorker.com/magazine/1950/10/21/letter-from-trieste-2",
+          "label": {
+            "it": "Leggi la corrispondenza dal confine",
+            "en": "Read the dispatch from the border",
+            "sl": "Preberite poročilo z meje"
+          },
+          "note": {
+            "it": "The New Yorker, 21 ottobre 1950. L’incontro è nelle ultime pagine. Nel testo inglese il paese si chiama Miren.",
+            "en": "The New Yorker, 21 October 1950. Search near the end for the village name, Miren.",
+            "sl": "The New Yorker, 21. oktobra 1950. Srečanje je opisano proti koncu angleškega besedila pri omembi Mirna."
+          }
+        }
+      ],
+      "timeline": {
+        "before": "london",
+        "sortDate": "1950-10-21",
+        "era": "frontiera",
+        "when": {
+          "it": "21 ottobre 1950",
+          "en": "21 October 1950",
+          "sl": "21. oktober 1950"
+        },
+        "title": {
+          "it": "Una visita al cimitero di Merna sulle pagine del New Yorker",
+          "en": "A visit to the cemetery in Miren / Merna in The New Yorker",
+          "sl": "Obisk mirenskega pokopališča v reviji The New Yorker"
+        },
+        "description": {
+          "it": "Esce il reportage in cui Joseph Wechsberg descrive il confine segnato da una corda tra le tombe. Una donna arrivata da Milano gli indica, oltre la corda, la sepoltura della madre.",
+          "en": "Joseph Wechsberg’s report appears in print. A clothesline marks the border between the graves. A visitor from Milan points out her mother’s grave on the far side.",
+          "sl": "V tisku izide reportaža Josepha Wechsberga o meji, ki jo med grobovi označuje vrv. Obiskovalka iz Milana mu na drugi strani pokaže materin grob."
+        },
+        "sourceUrl": "https://www.newyorker.com/magazine/1950/10/21/letter-from-trieste-2"
+      }
+    },
+    {
+      "id": "merna-ricordo-di-famiglia-e-confine",
+      "placeId": "merna",
+      "years": "1947–2025",
+      "title": {
+        "it": "Una breccia nel muro",
+        "en": "A gap in the wall",
+        "sl": "Odprtina v zidu"
+      },
+      "paragraphs": [
+        {
+          "it": "La tomba della famiglia di Bernard Špacapan era rimasta sul lato italiano. Per raggiungerla si passava da un’apertura nel muro. Nel febbraio 2025 Špacapan, figlio di un uomo di Merna, raccontò alla Rai che sua zia gli aveva fatto osservare il confine in un punto preciso. Lì giaceva una persona con le gambe in Italia e il resto del corpo in Slovenia. A distanza di decenni lo colpiva ancora che una divisione simile potesse continuare dopo la morte.",
+          "en": "Bernard Špacapan’s family grave lay on the Italian side. The way in was through a gap in the wall. In February 2025 Špacapan, whose father came from the village, told Rai how his aunt had drawn his attention to one particular burial. The person’s legs lay in Italy, she said, and the rest of the body in Slovenia. Decades later, the thought that division could extend beyond death still troubled him.",
+          "sl": "Družinski grob Bernarda Špacapana je ostal na italijanski strani. Do njega so prihajali skozi odprtino v zidu. Špacapan, čigar oče je bil iz Mirna, je februarja 2025 za Rai povedal, kako ga je teta opozorila na enega od grobov. Pokojnik je imel po njenih besedah noge v Italiji in preostali del telesa v Sloveniji. Še desetletja pozneje ga je pretresalo, da je meja lahko delila ljudi tudi po smrti."
+        },
+        {
+          "it": "Nella testimonianza si intrecciano due voci. Špacapan ricorda il passaggio nel muro e riporta le parole della zia. Restano ignoti la data della scena e il nome del defunto. Nel racconto raccolto da Wechsberg torna lo stesso gesto di indicare una tomba divisa. La donna arrivata da Milano, però, parlava di sua madre.",
+          "en": "Two voices come through in the interview. Špacapan recalls how the family entered the cemetery and passes on what his aunt told him. The date and the identity of the person buried there remain unknown. What links this story to the earlier newspaper account is a gesture. In each case a woman points out a burial divided by the border. The visitor from Milan was speaking of her own mother.",
+          "sl": "V pričevanju se prepletata dva glasova. Špacapan se spominja dostopa do pokopališča in pripoveduje, kaj mu je povedala teta. Čas dogodka in ime pokojnika ostajata neznana. S prejšnjo časopisno pripovedjo ju povezuje drobna gesta. V obeh primerih ženska opozori na grob, ki ga je presekala meja. Obiskovalka iz Milana je govorila o svoji materi."
+        },
+        {
+          "it": "Il 1º novembre il cimitero era uno dei pochi posti dove parenti divisi dalla frontiera potevano rivedersi. Nella ricostruzione del Goriški muzej si intravedono i gesti di quegli incontri sotto sorveglianza. Qualcuno riusciva a scambiare poche parole in segreto, altri si lanciavano un oggetto da una parte all’altra. Dal 1955 i lasciapassare resero possibili più attraversamenti al mese.",
+          "en": "On 1 November the cemetery was one of the few places where relatives separated by the frontier could see each other. The museum describes small gestures at these closely watched gatherings. Some managed to pass a message in secret. Others tossed an object across the line. From 1955, local passes allowed several crossings a month.",
+          "sl": "Prvega novembra je bilo pokopališče eden redkih krajev, kjer so se svojci z obeh strani meje lahko videli. Goriški muzej opisuje drobne geste ob teh srečanjih pod strogim nadzorom. Nekateri so si na skrivaj kaj sporočili, drugi so si čez mejo vrgli kak predmet. Od leta 1955 so lahko s prepustnicami mejo prečkali večkrat na mesec."
+        },
+        {
+          "it": "Anche un funerale si poteva seguire dal lato opposto. L’archeologa Anna McWilliams ha raccolto da tre interlocutori nel 2008 la storia di una figlia che viveva in Jugoslavia. Quando morì il padre, che abitava in Italia, le permisero di assistere alla sepoltura a condizione che restasse dalla parte jugoslava. Nella tesi il racconto si legge accanto a una fotografia della posa del confine fra le tombe.",
+          "en": "A funeral could also be attended from across the line. In 2008 three people told archaeologist Anna McWilliams about a daughter living in Yugoslavia. When her father, who lived in Italy, died, she was allowed to attend his burial on condition that she stay on the Yugoslav side. In the thesis the story appears beside a photograph of the border being marked out among the graves.",
+          "sl": "Tudi pogreba se je bilo mogoče udeležiti z druge strani meje. Arheologinja Anna McWilliams je leta 2008 od treh sogovornikov izvedela za hčer, ki je živela v Jugoslaviji. Ko je umrl njen oče, ki je živel v Italiji, so ji dovolili spremljati pokop pod pogojem, da ostane na jugoslovanski strani. V disertaciji je ob pripovedi fotografija označevanja meje med grobovi."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Merna, una mostra sul cimitero diviso",
+          "url": "https://www.rainews.it/tgr/fvg/video/2025/02/gorizia-merna-cimitero-diviso-confine-nova-gorica-mostra-2ff84bd8-04fd-496a-bb54-2b8634fcd14f.html",
+          "by": {
+            "it": "Maurizio Mervar · TGR Friuli Venezia Giulia",
+            "en": "Maurizio Mervar · TGR Friuli Venezia Giulia",
+            "sl": "Maurizio Mervar · TGR Furlanija - Julijska krajina"
+          },
+          "date": {
+            "it": "5 febbraio 2025",
+            "en": "5 February 2025",
+            "sl": "5. februar 2025"
+          },
+          "detail": {
+            "it": "Il testo italiano trascrive le parole di Bernard Spacapan sulla tomba di famiglia e sul ricordo della zia. Il servizio presenta anche la mostra del museo.",
+            "en": "The Italian text transcribes Bernard Spacapan’s words about the family grave and his aunt’s recollection. The report also introduces the museum exhibition.",
+            "sl": "Italijansko besedilo navaja besede Bernarda Špacapana o družinskem grobu in tetinem spominu ter predstavlja muzejsko razstavo."
+          }
+        },
+        {
+          "title": "Meja, ki je presekala celo pokopališče",
+          "url": "https://www.rainews.it/tgr/fjk/video/2025/02/meja-pokopalisce-miren-slovesnost-bernard-spadapan-vincenc-bratkovic-rok-bavcar-8518c9e4-4812-4a1c-bb86-21febcf0b125.html",
+          "by": {
+            "it": "Valentina Oblak · TGR Friuli Venezia Giulia",
+            "en": "Valentina Oblak · TGR Friuli Venezia Giulia",
+            "sl": "Valentina Oblak · TGR Furlanija - Julijska krajina"
+          },
+          "date": {
+            "it": "5 febbraio 2025",
+            "en": "5 February 2025",
+            "sl": "5. februar 2025"
+          },
+          "detail": {
+            "it": "Nell’elenco degli intervistati per l’edizione slovena della Rai il testimone compare come Bernard Špacapan.",
+            "en": "The Slovene edition of the Rai report lists the witness as Bernard Špacapan.",
+            "sl": "Slovensko uredništvo Rai med sogovorniki navaja Bernarda Špacapana."
+          }
+        },
+        {
+          "title": "Letter from Trieste",
+          "url": "https://www.newyorker.com/magazine/1950/10/21/letter-from-trieste-2",
+          "by": {
+            "it": "Joseph Wechsberg",
+            "en": "Joseph Wechsberg",
+            "sl": "Joseph Wechsberg"
+          },
+          "date": {
+            "it": "Numero a stampa del 21 ottobre 1950; pagina digitale datata 14 ottobre",
+            "en": "Print issue of 21 October 1950; online page dated 14 October",
+            "sl": "Tiskana številka z dne 21. oktobra 1950; spletna stran datirana 14. oktobra"
+          },
+          "detail": {
+            "it": "Nel numero del 21 ottobre 1950 del New Yorker, verso la fine della corrispondenza da Trieste. Cercare «Miren». Wechsberg descrive la corda che vede e riporta il racconto della donna sulla visita precedente.",
+            "en": "Near the end of the dispatch in the 21 October 1950 issue of The New Yorker. Search for “Miren”. Wechsberg saw the line himself. The account of the previous visit came from the woman.",
+            "sl": "Proti koncu dopisa iz Trsta v reviji The New Yorker z dne 21. oktobra 1950. Poiščite besedo »Miren«. Vrv je Wechsberg videl sam. O prejšnjem obisku mu je povedala sogovornica."
+          }
+        },
+        {
+          "title": "Muzejska zbirka Miren",
+          "url": "https://www.goriskimuzej.si/stalne-zbirke/muzej-na-meji/muzejska-zbirka-miren",
+          "by": {
+            "it": "Goriški muzej",
+            "en": "Goriški muzej",
+            "sl": "Goriški muzej"
+          },
+          "date": {
+            "it": "Pagina museale non datata; consultata il 3 dicembre 2026",
+            "en": "Undated museum page; accessed 3 December 2026",
+            "sl": "Nedatirana muzejska stran; pregledana 3. decembra 2026"
+          },
+          "detail": {
+            "it": "La raccolta di Merna del Goriški muzej descrive gli incontri del 1º novembre, i lasciapassare del 1955 e la riunificazione del cimitero un anno prima della firma degli accordi di Osimo.",
+            "en": "The Goriški muzej collection describes meetings on 1 November, the introduction of passes in 1955 and the reunification of the cemetery a year before the Osimo agreements were signed.",
+            "sl": "Goriški muzej v predstavitvi mirenske zbirke opisuje srečanja 1. novembra, prepustnice iz leta 1955 in združitev pokopališča leto pred podpisom osimskih sporazumov."
+          }
+        },
+        {
+          "title": "An Archaeology of the Iron Curtain. Material and Metaphor",
+          "url": "https://www.diva-portal.org/smash/get/diva2%3A680598/FULLTEXT01.pdf#page=110",
+          "by": "Anna McWilliams",
+          "date": "Södertörn Doctoral Dissertations 86, 2013",
+          "detail": {
+            "it": "Figura 52 e p. 110 a stampa, pagine 110–111 del PDF. La fotografia proviene dal Goriški muzej. Per il funerale l’autrice cita comunicazioni personali del 2008 di Andrej Malnič, Ingela Brezigar e Jacob Marušič.",
+            "en": "Figure 52 and printed page 110, PDF pages 110–111. The photograph comes from Goriški muzej. For the funeral the author cites personal communications in 2008 from Andrej Malnič, Ingela Brezigar and Jacob Marušič.",
+            "sl": "Slika 52 in tiskana stran 110, v datoteki PDF strani 110–111. Fotografija je iz Goriškega muzeja. Pri pripovedi o pogrebu se avtorica sklicuje na osebna sporočila Andreja Malniča, Ingele Brezigar in Jacoba Marušiča iz leta 2008."
+          }
+        }
+      ],
+      "people": [
+        "bernard-spacapan"
+      ],
+      "paragraphSources": [
+        [
+          "https://www.rainews.it/tgr/fvg/video/2025/02/gorizia-merna-cimitero-diviso-confine-nova-gorica-mostra-2ff84bd8-04fd-496a-bb54-2b8634fcd14f.html",
+          "https://www.rainews.it/tgr/fjk/video/2025/02/meja-pokopalisce-miren-slovesnost-bernard-spadapan-vincenc-bratkovic-rok-bavcar-8518c9e4-4812-4a1c-bb86-21febcf0b125.html"
+        ],
+        [
+          "https://www.rainews.it/tgr/fvg/video/2025/02/gorizia-merna-cimitero-diviso-confine-nova-gorica-mostra-2ff84bd8-04fd-496a-bb54-2b8634fcd14f.html",
+          "https://www.newyorker.com/magazine/1950/10/21/letter-from-trieste-2"
+        ],
+        [
+          "https://www.goriskimuzej.si/stalne-zbirke/muzej-na-meji/muzejska-zbirka-miren"
+        ],
+        [
+          "https://www.diva-portal.org/smash/get/diva2%3A680598/FULLTEXT01.pdf#page=110"
+        ]
+      ],
+      "originals": [
+        {
+          "url": "https://www.rainews.it/tgr/fvg/video/2025/02/gorizia-merna-cimitero-diviso-confine-nova-gorica-mostra-2ff84bd8-04fd-496a-bb54-2b8634fcd14f.html",
+          "label": {
+            "it": "Guarda il servizio in italiano",
+            "en": "Watch the report in Italian",
+            "sl": "Oglejte si prispevek v italijanščini"
+          },
+          "note": {
+            "it": "Rai, Maurizio Mervar. Sotto il video si legge la testimonianza.",
+            "en": "Rai, Maurizio Mervar. The text below the video includes the testimony.",
+            "sl": "Rai, Maurizio Mervar. Pod posnetkom je tudi zapis pričevanja."
+          }
+        },
+        {
+          "url": "https://www.rainews.it/tgr/fjk/video/2025/02/meja-pokopalisce-miren-slovesnost-bernard-spadapan-vincenc-bratkovic-rok-bavcar-8518c9e4-4812-4a1c-bb86-21febcf0b125.html",
+          "label": {
+            "it": "Guarda il servizio in sloveno",
+            "en": "Watch the report in Slovene",
+            "sl": "Oglejte si prispevek v slovenščini"
+          },
+          "note": {
+            "it": "Rai, Valentina Oblak. Tra gli intervistati compare lo stesso testimone.",
+            "en": "Rai, Valentina Oblak. The report features the same witness.",
+            "sl": "Rai, Valentina Oblak. Med sogovorniki je isti pričevalec."
+          }
+        },
+        {
+          "url": "https://www.diva-portal.org/smash/get/diva2%3A680598/FULLTEXT01.pdf#page=110",
+          "label": {
+            "it": "La fotografia del tracciamento e la storia del funerale",
+            "en": "The photograph of the boundary marking and the funeral account",
+            "sl": "Fotografija označevanja meje in pripoved o pogrebu"
+          },
+          "note": {
+            "it": "Nella tesi di Anna McWilliams guarda la seconda fotografia, figura 52 del Goriški muzej. Il racconto è nella pagina successiva.",
+            "en": "In Anna McWilliams’s thesis, look at the lower photograph, figure 52 from Goriški muzej. The account follows on the next page.",
+            "sl": "V disertaciji Anne McWilliams si oglejte spodnjo fotografijo, sliko 52 iz Goriškega muzeja. Pripoved je na naslednji strani."
+          }
+        }
+      ],
+      "facsimile": {
+        "src": "assets/merna-2015-960.webp",
+        "thumb": "assets/merna-2015-480.webp",
+        "thumbWidth": 480,
+        "width": 960,
+        "height": 720,
+        "showInline": true,
+        "title": {
+          "it": "Il cimitero di Merna nel 2015",
+          "en": "Miren / Merna cemetery in 2015",
+          "sl": "Mirensko pokopališče leta 2015"
+        },
+        "alt": {
+          "it": "Cancello aperto sotto un arco. A destra dell’ingresso si legge la scritta Muzej.",
+          "en": "An open iron gate beneath an arch. A sign to the right reads Muzej.",
+          "sl": "Odprta železna vrata pod obokom. Na desni je napis Muzej."
+        },
+        "caption": {
+          "it": "Il cartello accanto al cancello indica il museo. La fotografia mostra l’ingresso nel 2015, decenni dopo lo spostamento della frontiera. Andre86, Wikimedia Commons, pubblico dominio.",
+          "en": "The sign beside the gate points visitors to the museum. The photograph shows the entrance in 2015, decades after the border moved. Andre86, Wikimedia Commons, public domain.",
+          "sl": "Napis ob vratih obiskovalce usmerja v muzej. Fotografija prikazuje vhod leta 2015, več desetletij po premiku meje. Andre86, Wikimedijina zbirka, javna domena."
+        },
+        "url": "https://commons.wikimedia.org/wiki/File:Miren_Cemetery.jpg",
+        "sourceLabel": {
+          "it": "Fotografia su Wikimedia Commons",
+          "en": "Photograph on Wikimedia Commons",
+          "sl": "Fotografija na Wikimedijini zbirki"
+        },
+        "forPeople": [
+          "bernard-spacapan"
+        ],
+        "shareSrc": "assets/merna-2015-960.webp",
+        "shareAlt": {
+          "it": "Cancello aperto sotto un arco. A destra dell’ingresso si legge la scritta Muzej.",
+          "en": "An open iron gate beneath an arch. A sign to the right reads Muzej.",
+          "sl": "Odprta železna vrata pod obokom. Na desni je napis Muzej."
+        },
+        "catalogue": {
+          "id": "merna-2015",
+          "title": {
+            "it": "Il cimitero di Merna nel 2015",
+            "en": "Miren / Merna cemetery in 2015",
+            "sl": "Mirensko pokopališče leta 2015"
+          },
+          "originalTitle": "Miren Cemetery.jpg",
+          "by": "Andre86",
+          "date": {
+            "it": "1º ottobre 2015",
+            "en": "1 October 2015",
+            "sl": "1. oktober 2015"
+          },
+          "topic": {
+            "it": "Confini",
+            "en": "Borders",
+            "sl": "Meje"
+          },
+          "rights": {
+            "it": "Andre86 ha rilasciato la fotografia nel pubblico dominio. Copia in formato WebP.",
+            "en": "Andre86 released the photograph into the public domain. WebP copy.",
+            "sl": "Avtor Andre86 je fotografijo dal v javno domeno. Kopija v formatu WebP."
+          },
+          "note": {
+            "it": "Il cartello accanto al cancello indica il museo. La fotografia mostra l’ingresso nel 2015, decenni dopo lo spostamento della frontiera. Andre86, Wikimedia Commons, pubblico dominio.",
+            "en": "The sign beside the gate points visitors to the museum. The photograph shows the entrance in 2015, decades after the border moved. Andre86, Wikimedia Commons, public domain.",
+            "sl": "Napis ob vratih obiskovalce usmerja v muzej. Fotografija prikazuje vhod leta 2015, več desetletij po premiku meje. Andre86, Wikimedijina zbirka, javna domena."
+          }
+        }
+      }
+    },
+    {
+      "id": "spostamento-del-confine",
+      "placeId": "merna",
+      "years": "1973–1977",
+      "people": [],
+      "title": {
+        "it": "Quando tornò intero il cimitero?",
+        "en": "When was the cemetery reunited?",
+        "sl": "Kdaj je bilo pokopališče spet v enem kosu?"
+      },
+      "paragraphs": [
+        {
+          "it": "Oggi i cippi bianchi si cercano lungo il muro esterno. Per capire quando il cimitero si trovò per intero in Jugoslavia conviene partire da una carta diplomatica italiana del 23 marzo 1973. A pagina 108 i funzionari trattano il caso di Merna fra le questioni locali del confine goriziano. Il governo italiano è disposto ad accettare una soluzione favorevole alla Jugoslavia. Per datare lo spostamento sul terreno ci si deve rivolgere ad altre fonti.",
+          "en": "Today the white boundary stones stand along the outer wall. One clue to the date when the whole cemetery came to lie in Yugoslavia is an Italian diplomatic memorandum of 23 March 1973. On page 108 officials discuss the cemetery among local issues along the Gorizia / Gorica border. Italy was willing to accept a settlement in Yugoslavia’s favour. The date of the actual move has to be sought elsewhere.",
+          "sl": "Danes najdemo bele mejnike ob zunanjem zidu. Kdaj je celotno pokopališče pripadlo Jugoslaviji? Prvo sled ponuja italijanski diplomatski zaznamek z dne 23. marca 1973. Na strani 108 uradniki obravnavajo Miren med krajevnimi vprašanji goriške meje. Italija je bila pripravljena sprejeti rešitev v korist Jugoslavije. O času premika meje na terenu govorijo drugi viri."
+        },
+        {
+          "it": "Il museo locale colloca lo spostamento nel 1974. Anche la Rai indica quell’anno. La scheda di GO! 2025 lo associa invece al 1975, anno della firma a Osimo. Per stabilire il giorno servirebbe un verbale dei lavori sul posto. Le date della firma e dell’entrata in vigore del trattato si leggono con precisione nel registro delle Nazioni Unite.",
+          "en": "The local museum dates the move to 1974, as does Rai. The GO! 2025 guide gives 1975, the year of the signing at Osimo. A dated record of work on the ground would help settle the question. The United Nations register gives exact dates for the signing of the treaty and its entry into force.",
+          "sl": "Krajevna muzejska zbirka postavlja premik v leto 1974. Isto leto navaja Rai. Vodnik GO! 2025 ga povezuje z letom 1975, ko so podpisali sporazume v Osimu. Za določitev dneva bi potrebovali zapisnik o delu na terenu. Datum podpisa pogodbe in začetek njene veljavnosti sta natančno navedena v registru Združenih narodov."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://letsgo.gorizia.it/punto-di-interesse/cimitero-di-merna/",
+          "https://www.farnesina.ipzs.it/series/FUORI%20COLLANA/volumi/Documenti%20sulla%20pace%20adriatica%24dot%24%20Il%20negoziato%20per%20gli%20Accordi%20di%20Osimo%20nelle%20carte%20della%20diplomazia%20italiana/full?tParam=tematico"
+        ],
+        [
+          "https://www.goriskimuzej.si/stalne-zbirke/muzej-na-meji/muzejska-zbirka-miren",
+          "https://www.rainews.it/tgr/fvg/video/2025/02/gorizia-merna-cimitero-diviso-confine-nova-gorica-mostra-2ff84bd8-04fd-496a-bb54-2b8634fcd14f.html",
+          "https://www.go2025.eu/sl/imports/poi/visit-kras/muzej-spomni-se-name",
+          "https://treaties.un.org/doc/Publication/UNTS/Volume%201466/v1466.pdf#page=85",
+          "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=08000002800cda20"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Cimitero di Merna",
+          "url": "https://letsgo.gorizia.it/punto-di-interesse/cimitero-di-merna/",
+          "by": {
+            "it": "Comune di Gorizia",
+            "en": "Municipality of Gorizia",
+            "sl": "Občina Gorica"
+          },
+          "date": {
+            "it": "Pagina turistica comunale non datata; consultata il 3 dicembre 2026",
+            "en": "Undated municipal tourism page; accessed 3 December 2026",
+            "sl": "Nedatirana občinska turistična stran; pregledana 3. decembra 2026"
+          },
+          "detail": {
+            "it": "La pagina descrive il reticolato che divideva il cimitero e afferma che oggi il confine corre a ridosso del muro perimetrale; segnala i cippi bianchi ancora visibili. Non data il cambiamento e non offre una planimetria storica.",
+            "en": "The page describes the wire fence that divided the cemetery and says the present border runs beside its perimeter wall; it notes that white boundary stones remain visible. It does not date the change or provide a historical plan.",
+            "sl": "Stran opisuje žično ograjo, ki je delila pokopališče, in navaja, da današnja meja poteka ob zunanjem zidu; vidni so še beli mejniki. Spremembe ne datira in ne ponuja zgodovinskega načrta."
+          }
+        },
+        {
+          "title": "Documenti sulla pace adriatica · Il negoziato per gli Accordi di Osimo nelle carte della diplomazia italiana",
+          "url": "https://www.farnesina.ipzs.it/series/FUORI%20COLLANA/volumi/Documenti%20sulla%20pace%20adriatica%24dot%24%20Il%20negoziato%20per%20gli%20Accordi%20di%20Osimo%20nelle%20carte%20della%20diplomazia%20italiana/full?tParam=tematico",
+          "by": {
+            "it": "Direzione Generale degli Affari Politici, Ministero degli Affari Esteri",
+            "en": "Directorate General for Political Affairs, Ministry of Foreign Affairs",
+            "sl": "Generalni direktorat za politične zadeve, Ministrstvo za zunanje zadeve"
+          },
+          "date": {
+            "it": "Doc. 26, Roma, 23 marzo 1973",
+            "en": "Document 26, Rome, 23 March 1973",
+            "sl": "Dokument 26, Rim, 23. marec 1973"
+          },
+          "detail": {
+            "it": "Appunto segretissimo, «Progetto di soluzione globale», doc. 26, pp. 107–108; il passaggio sul cimitero è a p. 108. Nel settore di Gorizia la parte italiana accetta per Merna il mantenimento dello status quo a favore jugoslavo. È una proposta negoziale, non il trattato firmato né un verbale d’esecuzione dello spostamento.",
+            "en": "Top-secret memorandum, “Progetto di soluzione globale”, doc. 26, pp. 107–108; the passage on the cemetery is on p. 108. In the Gorizia sector, the Italian side accepts maintaining the status quo at Merna in Yugoslavia’s favour. This is a negotiating proposal, not the signed treaty or a record of the physical relocation.",
+            "sl": "Strogo zaupni zaznamek »Progetto di soluzione globale«, dok. 26, str. 107–108; odlomek o pokopališču je na str. 108. Na goriškem odseku italijanska stran sprejme ohranitev statusa quo pri Mirnu v korist Jugoslavije. Gre za pogajalski predlog, ne za podpisano pogodbo ali zapisnik o izvedenem premiku."
+          }
+        },
+        {
+          "title": "Muzejska zbirka Miren",
+          "url": "https://www.goriskimuzej.si/stalne-zbirke/muzej-na-meji/muzejska-zbirka-miren",
+          "by": {
+            "it": "Goriški muzej",
+            "en": "Goriški muzej",
+            "sl": "Goriški muzej"
+          },
+          "date": {
+            "it": "Pagina museale non datata; consultata il 3 dicembre 2026",
+            "en": "Undated museum page; accessed 3 December 2026",
+            "sl": "Nedatirana muzejska stran; pregledana 3. decembra 2026"
+          },
+          "detail": {
+            "it": "La raccolta di Merna del Goriški muzej descrive gli incontri del 1º novembre, i lasciapassare del 1955 e la riunificazione del cimitero un anno prima della firma degli accordi di Osimo.",
+            "en": "The Goriški muzej collection describes meetings on 1 November, the introduction of passes in 1955 and the reunification of the cemetery a year before the Osimo agreements were signed.",
+            "sl": "Goriški muzej v predstavitvi mirenske zbirke opisuje srečanja 1. novembra, prepustnice iz leta 1955 in združitev pokopališča leto pred podpisom osimskih sporazumov."
+          }
+        },
+        {
+          "title": "Merna, una mostra sul cimitero diviso",
+          "url": "https://www.rainews.it/tgr/fvg/video/2025/02/gorizia-merna-cimitero-diviso-confine-nova-gorica-mostra-2ff84bd8-04fd-496a-bb54-2b8634fcd14f.html",
+          "by": {
+            "it": "Maurizio Mervar · TGR Friuli Venezia Giulia",
+            "en": "Maurizio Mervar · TGR Friuli Venezia Giulia",
+            "sl": "Maurizio Mervar · TGR Furlanija - Julijska krajina"
+          },
+          "date": {
+            "it": "5 febbraio 2025",
+            "en": "5 February 2025",
+            "sl": "5. februar 2025"
+          },
+          "detail": {
+            "it": "Il testo italiano trascrive le parole di Bernard Spacapan sulla tomba di famiglia e sul ricordo della zia. Il servizio presenta anche la mostra del museo.",
+            "en": "The Italian text transcribes Bernard Spacapan’s words about the family grave and his aunt’s recollection. The report also introduces the museum exhibition.",
+            "sl": "Italijansko besedilo navaja besede Bernarda Špacapana o družinskem grobu in tetinem spominu ter predstavlja muzejsko razstavo."
+          }
+        },
+        {
+          "title": "Muzej Spomni se name",
+          "url": "https://www.go2025.eu/sl/imports/poi/visit-kras/muzej-spomni-se-name",
+          "by": {
+            "it": "GO! 2025",
+            "en": "GO! 2025",
+            "sl": "GO! 2025"
+          },
+          "date": {
+            "it": "Pagina turistica non datata; consultata il 3 dicembre 2026",
+            "en": "Undated tourism page; accessed 3 December 2026",
+            "sl": "Nedatirana turistična stran; pregledana 3. decembra 2026"
+          },
+          "detail": {
+            "it": "La pagina afferma che la linea fu spostata al bordo del cimitero nel 1975 nell’ambito dell’accordo di Osimo. La data non coincide con quella del Goriški muzej e della Rai, che indicano il trasferimento fisico nel 1974; la pagina turistica non distingue questo spostamento dall’anno del trattato.",
+            "en": "The page says the line was moved to the cemetery’s edge in 1975 under the Osimo agreement. This differs from the Goriški muzej and Rai accounts, which date the physical move to 1974; the tourism page does not distinguish that move from the treaty year.",
+            "sl": "Stran navaja, da je bila meja leta 1975 v okviru Osimskega sporazuma premaknjena na rob pokopališča. To se razlikuje od navedb Goriškega muzeja in Rai, ki fizični premik datirata v leto 1974; turistična stran ne loči premika od leta podpisa pogodbe."
+          }
+        },
+        {
+          "title": "Treaty between Italy and Yugoslavia · United Nations Treaty Series",
+          "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201466/v1466.pdf#page=85",
+          "by": {
+            "it": "Nazioni Unite, Treaty Series",
+            "en": "United Nations, Treaty Series",
+            "sl": "Združeni narodi, Treaty Series"
+          },
+          "date": {
+            "it": "Firmato a Osimo il 10 novembre 1975; in vigore dal 3 aprile 1977",
+            "en": "Signed at Osimo on 10 November 1975; in force from 3 April 1977",
+            "sl": "Podpisana v Osimu 10. novembra 1975; velja od 3. aprila 1977"
+          },
+          "detail": {
+            "it": "United Nations Treaty Series, vol. 1466, n. 24848, art. 1, p. 74. L’articolo affida agli allegati I e II la descrizione e la carta della parte di frontiera non indicata come tale nel trattato del 1947; non nomina il cimitero. L’allegato II elenca la carta IGM 1:50.000, foglio 088 Gorizia, edizione 1967. Il volume riporta l’entrata in vigore il 3 aprile 1977.",
+            "en": "United Nations Treaty Series, vol. 1466, no. 24848, art. 1, p. 74. The article assigns the description and map of the frontier section not indicated as such in the 1947 treaty to Annexes I and II; it does not name the cemetery. Annex II lists IGM 1:50,000 map sheet 088 Gorizia, 1967 edition. The volume records entry into force on 3 April 1977.",
+            "sl": "United Nations Treaty Series, zv. 1466, št. 24848, člen 1, str. 74. Člen opis in karto dela meje, ki v pogodbi iz leta 1947 ni bil označen kot tak, določa v prilogah I in II; pokopališča ne omenja. Priloga II navaja karto IGM v merilu 1 : 50.000, list 088 Gorizia, izdaja iz leta 1967. Zvezek potrjuje začetek veljavnosti 3. aprila 1977."
+          }
+        },
+        {
+          "title": "Treaty on the delimitation of the boundary line · UN Treaty Collection record",
+          "url": "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=08000002800cda20",
+          "by": {
+            "it": "United Nations Treaty Collection",
+            "en": "United Nations Treaty Collection",
+            "sl": "United Nations Treaty Collection"
+          },
+          "date": {
+            "it": "Firma: 10 novembre 1975; entrata in vigore: 3 aprile 1977",
+            "en": "Signed: 10 November 1975; entered into force: 3 April 1977",
+            "sl": "Podpis: 10. november 1975; začetek veljavnosti: 3. april 1977"
+          },
+          "detail": {
+            "it": "La scheda del depositario conferma la data di firma a Osimo e l’entrata in vigore.",
+            "en": "The depositary’s record confirms signature at Osimo and the entry-into-force date.",
+            "sl": "Zapis depozitarja potrjuje podpis v Osimu in datum začetka veljavnosti."
+          }
+        }
+      ],
+      "sourceTable": {
+        "caption": {
+          "it": "Quattro date per la stessa frontiera",
+          "en": "Four dates for one border",
+          "sl": "Štirje datumi za isto mejo"
+        },
+        "headers": [
+          {
+            "it": "Fonte e data",
+            "en": "Source and date",
+            "sl": "Vir in datum"
+          },
+          {
+            "it": "Che cosa avvenne",
+            "en": "What happened",
+            "sl": "Dogodek"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "it": "23 marzo 1973 · Farnesina",
+              "en": "23 March 1973 · Italian Foreign Ministry",
+              "sl": "23. marec 1973 · Italijansko zunanje ministrstvo"
+            },
+            {
+              "it": "Un appunto interno espone la posizione negoziale italiana.",
+              "en": "An internal memorandum sets out Italy’s negotiating position.",
+              "sl": "Interni zaznamek povzema italijansko pogajalsko stališče."
+            }
+          ],
+          [
+            {
+              "it": "1974 · Goriški muzej",
+              "en": "1974 · Goriški muzej",
+              "sl": "1974 · Goriški muzej"
+            },
+            {
+              "it": "Secondo il museo la linea raggiunge il perimetro del cimitero.",
+              "en": "The museum dates the move to the perimeter to this year.",
+              "sl": "Po podatkih muzeja mejo premaknejo na rob pokopališča."
+            }
+          ],
+          [
+            {
+              "it": "10 novembre 1975 · Osimo",
+              "en": "10 November 1975 · Osimo",
+              "sl": "10. november 1975 · Osimo"
+            },
+            {
+              "it": "Italia e Jugoslavia firmano il trattato.",
+              "en": "Italy and Yugoslavia sign the treaty.",
+              "sl": "Italija in Jugoslavija podpišeta pogodbo."
+            }
+          ],
+          [
+            {
+              "it": "3 aprile 1977 · Nazioni Unite",
+              "en": "3 April 1977 · United Nations",
+              "sl": "3. april 1977 · Združeni narodi"
+            },
+            {
+              "it": "Il trattato entra in vigore.",
+              "en": "The treaty enters into force.",
+              "sl": "Pogodba začne veljati."
+            }
+          ]
+        ],
+        "rowSourceUrls": [
+          "https://www.farnesina.ipzs.it/series/FUORI%20COLLANA/volumi/Documenti%20sulla%20pace%20adriatica%24dot%24%20Il%20negoziato%20per%20gli%20Accordi%20di%20Osimo%20nelle%20carte%20della%20diplomazia%20italiana/full?tParam=tematico",
+          "https://www.goriskimuzej.si/stalne-zbirke/muzej-na-meji/muzejska-zbirka-miren",
+          "https://treaties.un.org/doc/Publication/UNTS/Volume%201466/v1466.pdf#page=85",
+          "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=08000002800cda20"
+        ],
+        "note": {
+          "it": "Nella prima colonna ogni data apre il documento o la scheda da cui è tratta.",
+          "en": "Each date opens its source.",
+          "sl": "Vsak datum vodi do ustreznega vira."
+        }
+      }
+    }
+  ],
+  "people": [
+    {
+      "id": "bernard-spacapan",
+      "name": "Bernard Špacapan",
+      "placeId": "merna",
+      "otherPlaceIds": [],
+      "era": "frontiera",
+      "when": "2025",
+      "place": {
+        "it": "Merna",
+        "en": "Miren / Merna",
+        "sl": "Miren"
+      },
+      "title": {
+        "it": "La via per la tomba di famiglia",
+        "en": "The way to the family grave",
+        "sl": "Pot do družinskega groba"
+      },
+      "intro": {
+        "it": "Per descrivere il confine che aveva attraversato il paese di suo padre, Bernard Špacapan ricorda un passaggio nel muro del cimitero e una frase della zia.",
+        "en": "To describe the border through his father’s village, Bernard Špacapan recalls a gap in the cemetery wall and something his aunt once said.",
+        "sl": "Ko Bernard Špacapan pripoveduje o meji v očetovem kraju, se spomni odprtine v pokopališkem zidu in besed svoje tete."
+      },
+      "headings": [
+        {
+          "it": "Da quale parte si entrava",
+          "en": "Which way in?",
+          "sl": "Kod so vstopali"
+        },
+        {
+          "it": "Le parole della zia",
+          "en": "His aunt’s words",
+          "sl": "Tetine besede"
+        },
+        {
+          "it": "Il muro oggi",
+          "en": "The wall today",
+          "sl": "Zid danes"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Il padre di Bernard era di Merna. Dal 1947 il paese si trovò in Jugoslavia e una parte del suo camposanto in Italia. Proprio su quel lato rimase la tomba degli Špacapan. Nel servizio trasmesso dalla Rai il 5 febbraio 2025 Bernard spiega come la si raggiungeva. Nel muro c’era una breccia e si entrava di lì.",
+          "en": "Bernard’s father came from Miren / Merna. In 1947 the village became part of Yugoslavia, while a section of its cemetery lay in Italy. The Špacapan family grave was in that section. In a Rai report broadcast on 5 February 2025 Bernard explains how people reached it. There was a gap in the wall and they went in that way.",
+          "sl": "Bernardov oče je bil iz Mirna. Leta 1947 je vas pripadla Jugoslaviji, del pokopališča pa Italiji. Prav na tej strani je ostal grob Špacapanovih. Bernard v prispevku, ki ga je Rai objavila 5. februarja 2025, pojasni, kako so prihajali do njega. V zidu je bila odprtina, skozi katero so vstopali."
+        },
+        {
+          "it": "Per spiegargli dove passava il confine, la zia prese come misura il corpo di una persona sepolta lì. Gli fece osservare che le gambe di un defunto si trovavano in Italia e il resto in Slovenia. Bernard ricorda la propria impressione di fronte all’idea che due Stati potessero dividersi una persona anche dopo la morte.",
+          "en": "His aunt brought the scale of the division down to the length of a human body. She pointed out that one person lay with their legs in Italy and the rest of their body in Slovenia. Bernard remembers how deeply it struck him that two states could divide a person even after death.",
+          "sl": "Teta mu je razdelitev pokopališča ponazorila z dolžino človeškega telesa. Opozorila ga je, da so noge nekega pokojnika v Italiji, preostali del telesa pa v Sloveniji. Bernard se spominja, kako ga je pretreslo, da si lahko državi človeka razdelita celo po smrti."
+        },
+        {
+          "it": "Chi entra oggi trova l’intero cimitero in Slovenia. I cippi corrono all’esterno. Nella raccolta del Goriški muzej si può ricostruire anche la storia di chi aspettava il 1º novembre per rivedere, da una parte all’altra delle tombe, parenti che abitavano a pochi passi.",
+          "en": "Today the entire cemetery is in Slovenia. Boundary stones stand outside the wall. The Goriški muzej collection also tells the stories of people who waited until 1 November for a glimpse across the graves of relatives living only a short distance away.",
+          "sl": "Danes je vse pokopališče v Sloveniji. Mejniki stojijo zunaj ob zidu. Zbirka Goriškega muzeja pripoveduje tudi o ljudeh, ki so čakali na prvi november, da bi med grobovi na drugi strani meje spet zagledali svojce, čeprav so ti živeli le streljaj stran."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Due grafie dello stesso cognome",
+          "en": "Two spellings of the same surname",
+          "sl": "Dva zapisa istega priimka"
+        },
+        "body": {
+          "it": "La Rai lo presenta come Bernard Spacapan nel testo italiano e Bernard Špacapan nell’elenco sloveno degli intervistati. I due servizi sono usciti lo stesso giorno.",
+          "en": "Rai gives the name as Bernard Spacapan in the Italian text and Bernard Špacapan in the Slovene list of interviewees. Both reports appeared on the same day.",
+          "sl": "V italijanskem besedilu Rai je zapisan kot Bernard Spacapan, na slovenskem seznamu sogovornikov pa kot Bernard Špacapan. Oba prispevka sta izšla istega dne."
+        },
+        "sourceUrl": "https://www.rainews.it/tgr/fjk/video/2025/02/meja-pokopalisce-miren-slovesnost-bernard-spadapan-vincenc-bratkovic-rok-bavcar-8518c9e4-4812-4a1c-bb86-21febcf0b125.html"
+      },
+      "sources": [
+        {
+          "title": "Merna, una mostra sul cimitero diviso",
+          "url": "https://www.rainews.it/tgr/fvg/video/2025/02/gorizia-merna-cimitero-diviso-confine-nova-gorica-mostra-2ff84bd8-04fd-496a-bb54-2b8634fcd14f.html",
+          "by": {
+            "it": "Maurizio Mervar · TGR Friuli Venezia Giulia",
+            "en": "Maurizio Mervar · TGR Friuli Venezia Giulia",
+            "sl": "Maurizio Mervar · TGR Furlanija - Julijska krajina"
+          },
+          "date": {
+            "it": "5 febbraio 2025",
+            "en": "5 February 2025",
+            "sl": "5. februar 2025"
+          },
+          "detail": {
+            "it": "Il testo italiano trascrive le parole di Bernard Spacapan sulla tomba di famiglia e sul ricordo della zia. Il servizio presenta anche la mostra del museo.",
+            "en": "The Italian text transcribes Bernard Spacapan’s words about the family grave and his aunt’s recollection. The report also introduces the museum exhibition.",
+            "sl": "Italijansko besedilo navaja besede Bernarda Špacapana o družinskem grobu in tetinem spominu ter predstavlja muzejsko razstavo."
+          }
+        },
+        {
+          "title": "Muzejska zbirka Miren",
+          "url": "https://www.goriskimuzej.si/stalne-zbirke/muzej-na-meji/muzejska-zbirka-miren",
+          "by": {
+            "it": "Goriški muzej",
+            "en": "Goriški muzej",
+            "sl": "Goriški muzej"
+          },
+          "date": {
+            "it": "Pagina museale non datata; consultata il 3 dicembre 2026",
+            "en": "Undated museum page; accessed 3 December 2026",
+            "sl": "Nedatirana muzejska stran; pregledana 3. decembra 2026"
+          },
+          "detail": {
+            "it": "La raccolta di Merna del Goriški muzej descrive gli incontri del 1º novembre, i lasciapassare del 1955 e la riunificazione del cimitero un anno prima della firma degli accordi di Osimo.",
+            "en": "The Goriški muzej collection describes meetings on 1 November, the introduction of passes in 1955 and the reunification of the cemetery a year before the Osimo agreements were signed.",
+            "sl": "Goriški muzej v predstavitvi mirenske zbirke opisuje srečanja 1. novembra, prepustnice iz leta 1955 in združitev pokopališča leto pred podpisom osimskih sporazumov."
+          }
+        },
+        {
+          "title": "Meja, ki je presekala celo pokopališče",
+          "url": "https://www.rainews.it/tgr/fjk/video/2025/02/meja-pokopalisce-miren-slovesnost-bernard-spadapan-vincenc-bratkovic-rok-bavcar-8518c9e4-4812-4a1c-bb86-21febcf0b125.html",
+          "by": {
+            "it": "Valentina Oblak · TGR Friuli Venezia Giulia",
+            "en": "Valentina Oblak · TGR Friuli Venezia Giulia",
+            "sl": "Valentina Oblak · TGR Furlanija - Julijska krajina"
+          },
+          "date": {
+            "it": "5 febbraio 2025",
+            "en": "5 February 2025",
+            "sl": "5. februar 2025"
+          },
+          "detail": {
+            "it": "Nell’elenco degli intervistati per l’edizione slovena della Rai il testimone compare come Bernard Špacapan.",
+            "en": "The Slovene edition of the Rai report lists the witness as Bernard Špacapan.",
+            "sl": "Slovensko uredništvo Rai med sogovorniki navaja Bernarda Špacapana."
+          }
+        },
+        {
+          "title": "Cimitero di Merna",
+          "url": "https://letsgo.gorizia.it/punto-di-interesse/cimitero-di-merna/",
+          "by": {
+            "it": "Comune di Gorizia",
+            "en": "Municipality of Gorizia",
+            "sl": "Občina Gorica"
+          },
+          "date": {
+            "it": "Pagina turistica comunale non datata; consultata il 3 dicembre 2026",
+            "en": "Undated municipal tourism page; accessed 3 December 2026",
+            "sl": "Nedatirana občinska turistična stran; pregledana 3. decembra 2026"
+          },
+          "detail": {
+            "it": "La pagina descrive il reticolato che divideva il cimitero e afferma che oggi il confine corre a ridosso del muro perimetrale; segnala i cippi bianchi ancora visibili. Non data il cambiamento e non offre una planimetria storica.",
+            "en": "The page describes the wire fence that divided the cemetery and says the present border runs beside its perimeter wall; it notes that white boundary stones remain visible. It does not date the change or provide a historical plan.",
+            "sl": "Stran opisuje žično ograjo, ki je delila pokopališče, in navaja, da današnja meja poteka ob zunanjem zidu; vidni so še beli mejniki. Spremembe ne datira in ne ponuja zgodovinskega načrta."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.rainews.it/tgr/fvg/video/2025/02/gorizia-merna-cimitero-diviso-confine-nova-gorica-mostra-2ff84bd8-04fd-496a-bb54-2b8634fcd14f.html",
+          "https://www.goriskimuzej.si/stalne-zbirke/muzej-na-meji/muzejska-zbirka-miren"
+        ],
+        [
+          "https://www.rainews.it/tgr/fvg/video/2025/02/gorizia-merna-cimitero-diviso-confine-nova-gorica-mostra-2ff84bd8-04fd-496a-bb54-2b8634fcd14f.html",
+          "https://www.rainews.it/tgr/fjk/video/2025/02/meja-pokopalisce-miren-slovesnost-bernard-spadapan-vincenc-bratkovic-rok-bavcar-8518c9e4-4812-4a1c-bb86-21febcf0b125.html"
+        ],
+        [
+          "https://letsgo.gorizia.it/punto-di-interesse/cimitero-di-merna/",
+          "https://www.goriskimuzej.si/stalne-zbirke/muzej-na-meji/muzejska-zbirka-miren"
+        ]
+      ],
+      "publishedOn": "2026-12-03",
+      "whenLabel": {
+        "it": "Testimonianza del 2025",
+        "en": "Interview, 2025",
+        "sl": "Pričevanje iz leta 2025"
+      }
+    }
+  ],
+  "publishedOn": "2026-12-03"
+}

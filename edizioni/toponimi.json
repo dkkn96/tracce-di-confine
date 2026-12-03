@@ -942,6 +942,24 @@
         "Torino",
         "Turin"
       ]
+    },
+    {
+      "it": "Merna",
+      "en": "Miren / Merna",
+      "sl": "Miren",
+      "forms": [
+        "Merna",
+        "Miren"
+      ]
+    },
+    {
+      "it": "San Pietro al Natisone",
+      "sl": "Špeter",
+      "en": "San Pietro al Natisone / Špeter",
+      "forms": [
+        "San Pietro al Natisone",
+        "Špeter"
+      ]
     }
   ],
   "protected": [

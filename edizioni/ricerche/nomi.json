@@ -3366,6 +3366,250 @@
         ],
         "mapHref": "studi/el-shatt/index.html#campi-egitto"
       }
+    },
+    {
+      "id": "merna",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Merna"
+        },
+        {
+          "lang": "sl",
+          "name": "Miren"
+        },
+        {
+          "lang": "en",
+          "name": "Miren / Merna"
+        }
+      ],
+      "note": {
+        "it": "Nel trattato di pace del 1947 si legge Merna. Il museo usa il nome sloveno Miren. Il cimitero del paese è accanto al confine italiano, a sud di Gorizia.",
+        "en": "The 1947 peace treaty uses Merna. The museum uses the Slovene name Miren. The village cemetery stands beside the Italian border, south of Gorizia / Gorica.",
+        "sl": "V mirovni pogodbi iz leta 1947 je kraj zapisan kot Merna. Muzej uporablja slovensko ime Miren. Vaško pokopališče leži ob italijanski meji južno od Gorice."
+      },
+      "sources": [
+        {
+          "title": "Treaty of Peace with Italy · Article 3",
+          "url": "https://treaties.un.org/doc/publication/unts/volume%2049/v49.pdf#page=134",
+          "by": {
+            "it": "Nazioni Unite, Treaty Series",
+            "en": "United Nations, Treaty Series",
+            "sl": "Združeni narodi, Treaty Series"
+          },
+          "date": {
+            "it": "Firmato a Parigi il 10 febbraio 1947; in vigore dal 15 settembre 1947",
+            "en": "Signed in Paris on 10 February 1947; in force from 15 September 1947",
+            "sl": "Podpisana v Parizu 10. februarja 1947; velja od 15. septembra 1947"
+          },
+          "detail": {
+            "it": "Vol. 49, trattato n. 747, articolo 3, p. 130. Seguendo la linea da nord a sud si incontrano prima il cimitero di Gorizia e poi l’abitato di Merna.",
+            "en": "Vol. 49, treaty no. 747, Article 3, p. 130. From north to south, the description passes the cemetery of Gorizia / Gorica before reaching the village of Miren / Merna.",
+            "sl": "Zv. 49, pogodba št. 747, 3. člen, str. 130. Opis meje od severa proti jugu najprej omenja goriško pokopališče in nato naselje Miren."
+          }
+        },
+        {
+          "title": "Muzejska zbirka Miren",
+          "url": "https://www.goriskimuzej.si/stalne-zbirke/muzej-na-meji/muzejska-zbirka-miren",
+          "by": {
+            "it": "Goriški muzej",
+            "en": "Goriški muzej",
+            "sl": "Goriški muzej"
+          },
+          "date": {
+            "it": "Pagina museale non datata; consultata il 3 dicembre 2026",
+            "en": "Undated museum page; accessed 3 December 2026",
+            "sl": "Nedatirana muzejska stran; pregledana 3. decembra 2026"
+          },
+          "detail": {
+            "it": "La raccolta di Merna del Goriški muzej descrive gli incontri del 1º novembre, i lasciapassare del 1955 e la riunificazione del cimitero un anno prima della firma degli accordi di Osimo.",
+            "en": "The Goriški muzej collection describes meetings on 1 November, the introduction of passes in 1955 and the reunification of the cemetery a year before the Osimo agreements were signed.",
+            "sl": "Goriški muzej v predstavitvi mirenske zbirke opisuje srečanja 1. novembra, prepustnice iz leta 1955 in združitev pokopališča leto pred podpisom osimskih sporazumov."
+          }
+        },
+        {
+          "title": "Cimitero di Merna",
+          "url": "https://letsgo.gorizia.it/punto-di-interesse/cimitero-di-merna/",
+          "by": {
+            "it": "Comune di Gorizia",
+            "en": "Municipality of Gorizia",
+            "sl": "Občina Gorica"
+          },
+          "date": {
+            "it": "Pagina turistica comunale non datata; consultata il 3 dicembre 2026",
+            "en": "Undated municipal tourism page; accessed 3 December 2026",
+            "sl": "Nedatirana občinska turistična stran; pregledana 3. decembra 2026"
+          },
+          "detail": {
+            "it": "La pagina descrive il reticolato che divideva il cimitero e afferma che oggi il confine corre a ridosso del muro perimetrale; segnala i cippi bianchi ancora visibili. Non data il cambiamento e non offre una planimetria storica.",
+            "en": "The page describes the wire fence that divided the cemetery and says the present border runs beside its perimeter wall; it notes that white boundary stones remain visible. It does not date the change or provide a historical plan.",
+            "sl": "Stran opisuje žično ograjo, ki je delila pokopališče, in navaja, da današnja meja poteka ob zunanjem zidu; vidni so še beli mejniki. Spremembe ne datira in ne ponuja zgodovinskega načrta."
+          }
+        },
+        {
+          "title": "Merna, una mostra sul cimitero diviso",
+          "url": "https://www.rainews.it/tgr/fvg/video/2025/02/gorizia-merna-cimitero-diviso-confine-nova-gorica-mostra-2ff84bd8-04fd-496a-bb54-2b8634fcd14f.html",
+          "by": {
+            "it": "Maurizio Mervar · TGR Friuli Venezia Giulia",
+            "en": "Maurizio Mervar · TGR Friuli Venezia Giulia",
+            "sl": "Maurizio Mervar · TGR Furlanija - Julijska krajina"
+          },
+          "date": {
+            "it": "5 febbraio 2025",
+            "en": "5 February 2025",
+            "sl": "5. februar 2025"
+          },
+          "detail": {
+            "it": "Il testo italiano trascrive le parole di Bernard Spacapan sulla tomba di famiglia e sul ricordo della zia. Il servizio presenta anche la mostra del museo.",
+            "en": "The Italian text transcribes Bernard Spacapan’s words about the family grave and his aunt’s recollection. The report also introduces the museum exhibition.",
+            "sl": "Italijansko besedilo navaja besede Bernarda Špacapana o družinskem grobu in tetinem spominu ter predstavlja muzejsko razstavo."
+          }
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Goriziano",
+          "en": "Gorizia / Gorica area",
+          "sl": "Goriška"
+        },
+        "years": "1947–2025",
+        "people": [
+          "bernard-spacapan"
+        ],
+        "intro": {
+          "it": "A Merna il confine del 1947 passò fra le tombe. Per alcune famiglie la strada per il cimitero finiva davanti a una corda tesa fra le lapidi.",
+          "en": "In 1947 the border cut through the village cemetery. For some families the way to a grave ended at a line strung between the headstones.",
+          "sl": "Leta 1947 je meja presekala mirensko pokopališče. Za nekatere družine se je pot do groba končala pri vrvi, napeti med nagrobniki."
+        },
+        "text": {
+          "it": "Il punto indica il cimitero, dove oggi si visita una raccolta del Goriški muzej. Bernard Špacapan ricorda il passaggio nel muro da cui la famiglia raggiungeva il settore rimasto in Italia.",
+          "en": "The marker locates the cemetery, now home to a Goriški muzej exhibition. Bernard Špacapan remembers the gap in the wall his family used to reach the section that remained in Italy.",
+          "sl": "Točka označuje pokopališče, kjer je danes na ogled zbirka Goriškega muzeja. Bernard Špacapan se spominja odprtine v zidu, skozi katero je družina prihajala do dela, ki je ostal v Italiji."
+        }
+      }
+    },
+    {
+      "id": "speter",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "San Pietro al Natisone"
+        },
+        {
+          "lang": "sl",
+          "name": "Špeter"
+        },
+        {
+          "lang": "en",
+          "name": "San Pietro al Natisone / Špeter"
+        }
+      ],
+      "note": {
+        "it": "La scuola si presenta in italiano come istituto di San Pietro al Natisone e in sloveno come scuola di Špeter. Entrambe le forme permettono di ritrovare i materiali della stessa istituzione.",
+        "en": "The school gives its location as San Pietro al Natisone in Italian and Špeter in Slovene. Both names lead to material from the same institution.",
+        "sl": "Šola v slovenskem imenu uporablja Špeter, v italijanskem pa San Pietro al Natisone. Obe imeni vodita do gradiva iste ustanove."
+      },
+      "sources": [
+        {
+          "title": "San Pietro al Natisone · GeoNames 3167837",
+          "url": "https://www.geonames.org/3167837/san-pietro-al-natisone.html",
+          "detail": {
+            "it": "La scheda classifica il paese come sede comunale di terzo livello e riporta le coordinate 46.11444, 13.48296.",
+            "en": "The record classifies the town as a third-order administrative seat and gives coordinates 46.11444, 13.48296.",
+            "sl": "Zapis kraj označuje kot sedež upravne enote tretje ravni ter navaja koordinati 46.11444, 13.48296."
+          }
+        },
+        {
+          "title": "Istituto Comprensivo Paolo Petricig / Večstopenjska šola Pavel Petričič",
+          "url": "https://www.icpetricig.edu.it/",
+          "detail": {
+            "it": "Il sito ufficiale accosta San Pietro al Natisone e Špeter e pubblica l’indirizzo bilingue della scuola.",
+            "en": "The official school site pairs San Pietro al Natisone with Špeter and publishes the school’s bilingual address.",
+            "sl": "Uradna šolska stran povezuje imeni San Pietro al Natisone in Špeter ter objavlja dvojezični naslov šole."
+          }
+        },
+        {
+          "id": "school-history",
+          "title": "Istituto Comprensivo “Paolo Petricig”",
+          "url": "https://www.icpetricig.edu.it/struttura/istituto-comprensivo-2/",
+          "by": {
+            "it": "Istituto Comprensivo Paolo Petricig",
+            "en": "Paolo Petricig Comprehensive School",
+            "sl": "Večstopenjska šola Pavel Petričič"
+          },
+          "date": {
+            "it": "Pagina pubblicata l’11 agosto 2023, revisionata il 9 novembre 2023",
+            "en": "Page published 11 August 2023, revised 9 November 2023",
+            "sl": "Stran objavljena 11. avgusta 2023, pregledana 9. novembra 2023"
+          },
+          "detail": {
+            "it": "Fonte istituzionale per il 1984, la crescita da cinque a undici bambini, i riconoscimenti progressivi, il passaggio al sistema statale e il ruolo di fondatore attribuito a Paolo Petricig.",
+            "en": "Institutional source for the 1984 start, growth from five to eleven children, successive recognition, state-system inclusion and the school’s identification of Paolo Petricig as founder.",
+            "sl": "Institucionalni vir za začetek leta 1984, rast s petih na enajst otrok, postopna priznanja, vključitev v državni sistem in navedbo Pavla Petričiča kot ustanovitelja."
+          },
+          "license": "CC BY 3.0 Italia salvo diversa specifica"
+        },
+        {
+          "id": "article-1997",
+          "title": "Narečje in ljudsko izročilo kot sredstvo oblikovanja otrokove zaznave lastnega okolja v vrtcu",
+          "url": "https://ojs.zrc-sazu.si/traditiones/article/view/11230",
+          "pdfUrl": "https://ojs.zrc-sazu.si/traditiones/article/download/11230/10417",
+          "by": {
+            "it": "Živa Gruden",
+            "en": "Živa Gruden",
+            "sl": "Živa Gruden"
+          },
+          "date": {
+            "it": "Traditiones 26, 1997, pp. 375–378",
+            "en": "Traditiones 26 (1997), pp. 375–378",
+            "sl": "Traditiones 26, 1997, str. 375–378"
+          },
+          "detail": {
+            "it": "L’autrice descrive il lavoro delle educatrici a p. 375, la situazione linguistica a p. 376, le registrazioni dei nonni a p. 377 e l’album a p. 378. La rivista indica la licenza CC BY-NC-ND 4.0.",
+            "en": "The author describes the teachers’ work on p. 375, local language use on p. 376, the recordings of grandparents on p. 377 and the album on p. 378. The journal specifies CC BY-NC-ND 4.0.",
+            "sl": "Avtorica opisuje delo vzgojiteljic na str. 375, jezikovne razmere na str. 376, snemanje starih staršev na str. 377 in album na str. 378. Revija navaja licenco CC BY-NC-ND 4.0."
+          },
+          "recordUrl": "https://www.dlib.si/details/URN%3ANBN%3ASI%3Adoc-TRCBHUDV",
+          "license": "CC BY-NC-ND 4.0"
+        },
+        {
+          "title": "Legge 23 febbraio 2001, n. 38 · Art. 12, comma 5",
+          "url": "https://www.parlamento.it/parlam/leggi/01038l.htm",
+          "by": {
+            "it": "Parlamento italiano",
+            "en": "Italian Parliament",
+            "sl": "Italijanski parlament"
+          },
+          "date": "2001",
+          "detail": {
+            "it": "Nel testo della legge di tutela della minoranza linguistica slovena, cercare il comma 5 dell’articolo 12. Vi si legge quali scuole ottengono il riconoscimento statale e chi le gestiva.",
+            "en": "Article 12(5) of the law protecting the Slovene linguistic minority identifies the schools granted state status and their previous managing body.",
+            "sl": "Peti odstavek 12. člena zaščitnega zakona za slovensko jezikovno manjšino navaja šoli, ki sta postali državni, in ustanovo, ki ju je prej upravljala."
+          }
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Valli del Natisone",
+          "en": "Natisone / Nadiža valleys",
+          "sl": "Nadiške doline"
+        },
+        "years": "1978–2014",
+        "people": [
+          "paolo-petricig",
+          "ziva-gruden"
+        ],
+        "intro": {
+          "it": "Nel 1984 qui aprì una scuola dell’infanzia in italiano e sloveno. I bambini vi portavano le voci dei nonni registrate a casa nei paesi delle valli.",
+          "en": "A preschool teaching in Italian and Slovene opened here in 1984. Children brought in recordings of their grandparents made at home in the villages of the valleys.",
+          "sl": "Leta 1984 so tu odprli slovensko-italijanski vrtec. Otroci so vanj prinašali posnetke starih staršev, ki so jih naredili doma v vaseh Nadiških dolin."
+        },
+        "text": {
+          "it": "Il punto indica il centro abitato. Dall’agenda di Paolo Petricig al saggio di Živa Gruden si possono seguire la nascita della scuola e il lavoro quotidiano delle educatrici.",
+          "en": "The marker locates the village. Paolo Petricig’s diary and Živa Gruden’s article trace the school’s beginnings and the teachers’ daily work.",
+          "sl": "Točka označuje naselje. Rokovnik Pavla Petričiča in članek Žive Gruden pripovedujeta o nastanku šole in vsakdanjem delu vzgojiteljic."
+        }
+      }
     }
   ],
   "storyPlaces": [

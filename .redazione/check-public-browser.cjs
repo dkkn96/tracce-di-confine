@@ -1660,6 +1660,23 @@ async function checkSchoolNamesAndMaps(browser, lang) {
     await assertFragmentRoute(page, root + 'studi/el-shatt/index.html', '#riferimento-el-khatatba', 'Camp IV location note');
     assert.match(await page.locator('#abbecedario-el-shatt dd[lang="hr"]').innerText(), /ŠATORIMA/);
     await assertNoHorizontalOverflow(page, 'Egypt maps', 375);
+    await open(page, root + 'studi/scuola-bilingue-di-speter/index.html#le-voci-dei-nonni');
+    const pages = page.locator('#le-voci-dei-nonni .document-pages a');
+    assert.deepEqual(await pages.allTextContents(), ['375', '376', '377', '378']);
+    assert.equal(await page.locator('a[download][href$="/gruden-traditiones-1997.pdf"]').count(), 1);
+    await pages.nth(2).click();
+    const recording = page.locator('#documento-gruden-377');
+    await recording.locator('.sheet-details a').click();
+    const scan = recording.locator('.facsimile-sheet img');
+    await scan.evaluate(element => element.decode());
+    assert.ok(await scan.evaluate(element => element.clientWidth > 2 * element.parentElement.clientWidth),
+      'The recording passage must be legible on a phone');
+    await assertNoHorizontalOverflow(page, 'Gruden article', 375);
+    await open(page, root + 'luoghi/merna/index.html');
+    assert.equal((await page.locator('h1').innerText()).trim(), {it:'Merna', en:'Miren / Merna', sl:'Miren'}[lang]);
+    await open(page, root + 'studi/merna-cimitero/index.html#spostamento-del-confine');
+    assert.equal(await page.locator('#spostamento-del-confine .study-comparison tbody th a').count(), 4);
+    await assertNoHorizontalOverflow(page, 'Cemetery boundary chronology', 375);
     await open(page, root + 'studi/trattati/index.html#carta-1d-1946');
     assert.equal(await page.locator('#carta-1d-1946 .study-comparison tbody th a').count(), 3);
     assert.ok(await page.locator('#carta-1d-1946 .comparison-label').first().isVisible());
@@ -1672,7 +1689,7 @@ async function checkSchoolNamesAndMaps(browser, lang) {
     assert.match(await mapSheet.evaluate(image => image.currentSrc), /bnf-reading\.jpg$/);
     await assertNoHorizontalOverflow(page, 'Diplomatic maps', 375);
     assert.deepEqual(network.external, []);
-    return 'Two caption spellings and row context survive language change. Turin and treaty documents open on mobile.';
+    return 'Two caption spellings and row context survive language change. Linked maps, the cemetery chronology, the Gruden article and treaty documents open on mobile.';
   } finally {
     await context.close();
   }

@@ -13,15 +13,17 @@ SITE = Path(__file__).resolve().parents[1]
 DATA = SITE / "edizioni/ricerche"
 BASE = "https://dkkn96.github.io/tracce-di-confine/"
 GROUPS = {
-    "Famiglie e spostamenti": ("torino-famiglie", "pola-buenos-aires", "bambini-esuli-di-pola", "gorizia-buenos-aires", "terremoto-breginj", "grado-profughi", "padriciano", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
+    "Famiglie e spostamenti": ("merna-cimitero", "torino-famiglie", "pola-buenos-aires", "bambini-esuli-di-pola", "gorizia-buenos-aires", "terremoto-breginj", "grado-profughi", "padriciano", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
     "Lavoro e città": ("ana-slavec", "servola-donne-del-pane", "anita-pittoni", "magajna-sciopero-primorski", "giro-pieris-1946", "isola-marija-stibilj", "narodni-dom", "pola-tempio-augusto-dopoguerra", "zara-in-fotografia", "operai-in-jugoslavia", "buccari-nuvole-e-terremoti", "scienza-sul-confine", "atelier-wulz", "trieste-e-le-maree", "gorizia-in-volo", "pescatori-del-carso", "tabacco-adriatico", "ferrovia", "saline-di-pirano", "corso-9", "savrinke", "servola", "san-giovanni", "miniere", "porti", "budapest"),
-    "Scuola e lingue": ("pola-fotografie-di-scuola", "ita-rina", "pola-in-un-disco", "cecilia-seghizzi", "ana-vidovic-anka-i-stanko", "rovigno-canti-1877", "tomizza-e-materada", "carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
+    "Scuola e lingue": ("scuola-bilingue-di-speter", "pola-fotografie-di-scuola", "ita-rina", "pola-in-un-disco", "cecilia-seghizzi", "ana-vidovic-anka-i-stanko", "rovigno-canti-1877", "tomizza-e-materada", "carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
     "Guerra e persecuzioni": ("borovnica", "ospedale-franja", "rom-sinti-confine", "fiume-1813", "persecuzioni", "el-shatt"),
     "Leggere le fonti": ("una-piazza-due-stati", "versi-memorie-disegni", "censimento-1910", "confronti", "trattati", "archivi", "nomi", "lessico"),
 }
 ORDER = [slug for group in GROUPS.values() for slug in group]
 FEATURED = ("giro-pieris-1946", "gorizia-buenos-aires", "censimento-1910", "bambini-esuli-di-pola")
 HOME = {
+    "scuola-bilingue-di-speter": ("1977–2002", "San Pietro al Natisone", "assets/gruden-375-740.webp"),
+    "merna-cimitero": ("1947–2025", "Merna", "assets/merna-2015-480.webp"),
     "borovnica": ("1945–1946", "Borovnica", "assets/locandine/nino-ceccarelli-borovnica-480.webp"),
     "torino-famiglie": ("1944–1956", "Zara e Torino", "assets/rotte-adriatico-fisica-750.webp"),
     "pola-fotografie-di-scuola": ("1936–2013", "Pola", "assets/pola-scuola-giusti-480.webp"),
@@ -98,6 +100,8 @@ PLACE_LABELS.update({"tomaj":"Tomadio / Tomaj", "grado":"Grado / Gradež",
                      "giurizzani":"Giurizzani / Juricani",
                      "materada":"Matterada / Materada"})
 PLACE_LABELS.update({"buccari":"Buccari / Bakar", "volosca":"Volosca / Volosko", "zagabria":"Zagabria / Zagreb"})
+PLACE_LABELS["merna"] = "Merna"
+PLACE_LABELS["speter"] = "San Pietro al Natisone"
 PLACE_LABELS["cerkno"] = "Circhina / Cerkno"
 PLACE_LABELS["bukovica"] = "Boccavizza"
 PLACE_LABELS["padriciano"] = "Padriciano / Padriče"

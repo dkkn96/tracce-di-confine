@@ -2,7 +2,7 @@
 
 // The home map and atlas use the same centers and EPSG:3857 projection.
 const storyPlaceScales = {
-  monfalcone:"golfo", capodistria:"golfo", isola:"golfo", gonars:"golfo", grado:"golfo", tomaj:"golfo", pirano:"golfo", bukovica:"golfo",
+  monfalcone:"golfo", capodistria:"golfo", isola:"golfo", gonars:"golfo", grado:"golfo", tomaj:"golfo", pirano:"golfo", bukovica:"golfo", merna:"golfo",
   "santa-croce-trieste":"golfo", "aurisina-nabrezina":"golfo", basovizza:"golfo", padriciano:"golfo",
   istria:"istria-quarnaro", pedena:"istria-quarnaro", lipa:"istria-quarnaro",
   parenzo:"istria-quarnaro", beram:"istria-quarnaro", rovigno:"istria-quarnaro",

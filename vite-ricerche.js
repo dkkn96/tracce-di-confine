@@ -1,6 +1,30 @@
 "use strict";
 // Generated from edizioni/ricerche by .redazione/build-research.py.
 const researchConnections = {
+  "luoghi/merna": [
+    {
+      "href": "studi/merna-cimitero/index.html#merna-la-linea-e-la-tomba",
+      "title": "La donna venuta da Milano"
+    },
+    {
+      "href": "studi/merna-cimitero/index.html#merna-ricordo-di-famiglia-e-confine",
+      "title": "Una breccia nel muro"
+    },
+    {
+      "href": "studi/merna-cimitero/index.html#spostamento-del-confine",
+      "title": "Quando tornò intero il cimitero?"
+    },
+    {
+      "href": "studi/nomi/index.html#merna",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/bernard-spacapan": [
+    {
+      "href": "studi/merna-cimitero/index.html#merna-ricordo-di-famiglia-e-confine",
+      "title": "Una breccia nel muro"
+    }
+  ],
   "luoghi/torino": [
     {
       "href": "studi/torino-famiglie/index.html#casermette-e-lucento",
@@ -1513,6 +1537,60 @@ const researchConnections = {
       "title": "Due sposi in via St. Andrea"
     }
   ],
+  "luoghi/speter": [
+    {
+      "href": "studi/scuola-bilingue-di-speter/index.html#agenda-di-petricig",
+      "title": "Il centro scolastico nell’agenda di un maestro"
+    },
+    {
+      "href": "studi/scuola-bilingue-di-speter/index.html#dalle-attivita-alla-scuola",
+      "title": "La prima sezione e la prima elementare"
+    },
+    {
+      "href": "studi/scuola-bilingue-di-speter/index.html#le-voci-dei-nonni",
+      "title": "Il registratore tra casa e asilo"
+    },
+    {
+      "href": "studi/scuola-bilingue-di-speter/index.html#scuola-statale",
+      "title": "Come la scuola diventò statale"
+    },
+    {
+      "href": "studi/nomi/index.html#speter",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/paolo-petricig": [
+    {
+      "href": "studi/scuola-bilingue-di-speter/index.html#agenda-di-petricig",
+      "title": "Il centro scolastico nell’agenda di un maestro"
+    },
+    {
+      "href": "studi/scuola-bilingue-di-speter/index.html#dalle-attivita-alla-scuola",
+      "title": "La prima sezione e la prima elementare"
+    },
+    {
+      "href": "studi/scuola-bilingue-di-speter/index.html#scuola-statale",
+      "title": "Come la scuola diventò statale"
+    }
+  ],
+  "vite/ziva-gruden": [
+    {
+      "href": "studi/scuola-bilingue-di-speter/index.html#agenda-di-petricig",
+      "title": "Il centro scolastico nell’agenda di un maestro"
+    },
+    {
+      "href": "studi/scuola-bilingue-di-speter/index.html#dalle-attivita-alla-scuola",
+      "title": "La prima sezione e la prima elementare"
+    },
+    {
+      "href": "studi/scuola-bilingue-di-speter/index.html#le-voci-dei-nonni",
+      "title": "Il registratore tra casa e asilo"
+    },
+    {
+      "href": "studi/scuola-bilingue-di-speter/index.html#scuola-statale",
+      "title": "Come la scuola diventò statale"
+    }
+  ],
   "vite/nerina-milia": [
     {
       "href": "studi/pola-fotografie-di-scuola/index.html#due-classi",
@@ -2175,6 +2253,12 @@ const researchConnections = {
   ]
 };
 const placeStudyGuides = {
+  "merna": [
+    {
+      "title": "Il confine fra le tombe di Merna",
+      "href": "studi/merna-cimitero/index.html#merna-la-linea-e-la-tomba"
+    }
+  ],
   "torino": [
     {
       "title": "Da Zara a Torino con Antonio Vatta",
@@ -2589,6 +2673,12 @@ const placeStudyGuides = {
       "href": "studi/porti/index.html#lettere-in-lazzaretto"
     }
   ],
+  "speter": [
+    {
+      "title": "Una scuola in due lingue nelle Valli del Natisone",
+      "href": "studi/scuola-bilingue-di-speter/index.html#agenda-di-petricig"
+    }
+  ],
   "divaca": [
     {
       "title": "Ida Kravanja racconta il provino di Berlino",
@@ -2914,6 +3004,16 @@ const researchPlaceNames = {
     "Al-Khatatba",
     "Khataba",
     "El Khatatba"
+  ],
+  "merna": [
+    "Merna",
+    "Miren",
+    "Miren / Merna"
+  ],
+  "speter": [
+    "San Pietro al Natisone",
+    "Špeter",
+    "San Pietro al Natisone / Špeter"
   ]
 };
 const researchStoryPlaceNames = {
@@ -2950,6 +3050,24 @@ const researchStoryPlaceNames = {
   "pieris": "Pieris"
 };
 const researchDocuments = [
+  {
+    "id": "merna-2015",
+    "title": "Il cimitero di Merna nel 2015",
+    "date": "1º ottobre 2015",
+    "plates": [
+      "studio-merna-cimitero-merna-ricordo-di-famiglia-e-confine"
+    ],
+    "sourceId": "ricerca-0dfdf88013b655",
+    "topic": "Confini",
+    "note": "Il cartello accanto al cancello indica il museo. La fotografia mostra l’ingresso nel 2015, decenni dopo lo spostamento della frontiera. Andre86, Wikimedia Commons, pubblico dominio.",
+    "related": [
+      {
+        "href": "studi/merna-cimitero/index.html#merna-ricordo-di-famiglia-e-confine",
+        "label": "Una breccia nel muro"
+      }
+    ],
+    "rightsNote": "Andre86 ha rilasciato la fotografia nel pubblico dominio. Copia in formato WebP."
+  },
   {
     "id": "pola-anita-poesie-1985",
     "title": "La proposta di Anita al direttore",
@@ -3527,6 +3645,78 @@ const researchDocuments = [
     "rightsNote": "Library of Congress, LC-DIG-ppmsc-09355. La scheda indica che non sono note restrizioni alla pubblicazione."
   },
   {
+    "id": "gruden-375",
+    "title": "Živa Gruden · 375 · Una persona, una lingua",
+    "date": "1997",
+    "plates": [
+      "studio-scuola-bilingue-di-speter-le-voci-dei-nonni"
+    ],
+    "sourceId": "ricerca-484552cd9e1a13",
+    "topic": "Scuola e lingue",
+    "note": "Nell’ultimo paragrafo Gruden descrive le due educatrici che lavorano con lo stesso gruppo.",
+    "related": [
+      {
+        "href": "studi/scuola-bilingue-di-speter/index.html#documento-le-voci-dei-nonni",
+        "label": "Il registratore tra casa e asilo"
+      }
+    ],
+    "rightsNote": "Živa Gruden, Traditiones 26 (1997), pp. 375–378, ZRC SAZU. CC BY-NC-ND 4.0. Riproduzione integrale delle pagine in formato WebP. Il PDF è quello dell’editore."
+  },
+  {
+    "id": "gruden-376",
+    "title": "Živa Gruden · 376 · Il dialetto e la lingua della scuola",
+    "date": "1997",
+    "plates": [
+      "studio-scuola-bilingue-di-speter-gruden-376"
+    ],
+    "sourceId": "ricerca-64b5ac5b046ba3",
+    "topic": "Scuola e lingue",
+    "note": "A metà pagina l’autrice distingue gli ambiti d’uso della parlata slovena locale, dello sloveno standard e dell’italiano.",
+    "related": [
+      {
+        "href": "studi/scuola-bilingue-di-speter/index.html#documento-gruden-376",
+        "label": "Il registratore tra casa e asilo"
+      }
+    ],
+    "rightsNote": "Živa Gruden, Traditiones 26 (1997), pp. 375–378, ZRC SAZU. CC BY-NC-ND 4.0. Riproduzione integrale delle pagine in formato WebP. Il PDF è quello dell’editore."
+  },
+  {
+    "id": "gruden-377",
+    "title": "Živa Gruden · 377 · Le registrazioni fatte in casa",
+    "date": "1997",
+    "plates": [
+      "studio-scuola-bilingue-di-speter-gruden-377"
+    ],
+    "sourceId": "ricerca-0ff0240d64490f",
+    "topic": "Scuola e lingue",
+    "note": "Nella parte alta della pagina compare il piccolo registratore che permette ai bambini di raccogliere le voci in casa.",
+    "related": [
+      {
+        "href": "studi/scuola-bilingue-di-speter/index.html#documento-gruden-377",
+        "label": "Il registratore tra casa e asilo"
+      }
+    ],
+    "rightsNote": "Živa Gruden, Traditiones 26 (1997), pp. 375–378, ZRC SAZU. CC BY-NC-ND 4.0. Riproduzione integrale delle pagine in formato WebP. Il PDF è quello dell’editore."
+  },
+  {
+    "id": "gruden-378",
+    "title": "Živa Gruden · 378 · Un album per ogni famiglia",
+    "date": "1997",
+    "plates": [
+      "studio-scuola-bilingue-di-speter-gruden-378"
+    ],
+    "sourceId": "ricerca-dc356a0244d508",
+    "topic": "Scuola e lingue",
+    "note": "Nel primo paragrafo si legge come veniva preparato l’album da portare a casa.",
+    "related": [
+      {
+        "href": "studi/scuola-bilingue-di-speter/index.html#documento-gruden-378",
+        "label": "Il registratore tra casa e asilo"
+      }
+    ],
+    "rightsNote": "Živa Gruden, Traditiones 26 (1997), pp. 375–378, ZRC SAZU. CC BY-NC-ND 4.0. Riproduzione integrale delle pagine in formato WebP. Il PDF è quello dell’editore."
+  },
+  {
     "id": "pola-classe-prima",
     "title": "La prima classe nel 1936–37",
     "date": "10 giugno 1995, n. 2887, p. 4",
@@ -4087,6 +4277,120 @@ const researchDocuments = [
 ];
 (() => {
   const bibliography = {
+  "ricerca-b81f48cd00f7fc": {
+    "title": "Letter from Trieste",
+    "url": "https://www.newyorker.com/magazine/1950/10/21/letter-from-trieste-2",
+    "by": "Joseph Wechsberg",
+    "date": "Numero a stampa del 21 ottobre 1950; pagina digitale datata 14 ottobre",
+    "origin": "Nel numero del 21 ottobre 1950 del New Yorker, verso la fine della corrispondenza da Trieste. Cercare «Miren». Wechsberg descrive la corda che vede e riporta il racconto della donna sulla visita precedente.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-c4b076abc83692": {
+    "title": "Treaty of Peace with Italy · Article 3",
+    "url": "https://treaties.un.org/doc/publication/unts/volume%2049/v49.pdf#page=134",
+    "by": "Nazioni Unite, Treaty Series",
+    "date": "Firmato a Parigi il 10 febbraio 1947; in vigore dal 15 settembre 1947",
+    "origin": "Vol. 49, trattato n. 747, articolo 3, p. 130. Seguendo la linea da nord a sud si incontrano prima il cimitero di Gorizia e poi l’abitato di Merna.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-f4b2442f12b46c": {
+    "title": "Annex I maps to the Treaty of Peace with Italy",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%2050/v50.pdf",
+    "by": "Nazioni Unite, Treaty Series",
+    "date": "Allegato al trattato firmato il 10 febbraio 1947",
+    "origin": "Raccolta dei trattati delle Nazioni Unite, vol. 50, allegato I. La sezione C riguarda la frontiera fra Italia e Jugoslavia descritta nell’articolo 3.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-cd1450f4c5447a": {
+    "title": "Muzejska zbirka Miren",
+    "url": "https://www.goriskimuzej.si/stalne-zbirke/muzej-na-meji/muzejska-zbirka-miren",
+    "by": "Goriški muzej",
+    "date": "Pagina museale non datata; consultata il 3 dicembre 2026",
+    "origin": "La raccolta di Merna del Goriški muzej descrive gli incontri del 1º novembre, i lasciapassare del 1955 e la riunificazione del cimitero un anno prima della firma degli accordi di Osimo.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-86d94f6a731bff": {
+    "title": "Merna, una mostra sul cimitero diviso",
+    "url": "https://www.rainews.it/tgr/fvg/video/2025/02/gorizia-merna-cimitero-diviso-confine-nova-gorica-mostra-2ff84bd8-04fd-496a-bb54-2b8634fcd14f.html",
+    "by": "Maurizio Mervar · TGR Friuli Venezia Giulia",
+    "date": "5 febbraio 2025",
+    "origin": "Il testo italiano trascrive le parole di Bernard Spacapan sulla tomba di famiglia e sul ricordo della zia. Il servizio presenta anche la mostra del museo.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-abaf2b974923f8": {
+    "title": "Meja, ki je presekala celo pokopališče",
+    "url": "https://www.rainews.it/tgr/fjk/video/2025/02/meja-pokopalisce-miren-slovesnost-bernard-spadapan-vincenc-bratkovic-rok-bavcar-8518c9e4-4812-4a1c-bb86-21febcf0b125.html",
+    "by": "Valentina Oblak · TGR Friuli Venezia Giulia",
+    "date": "5 febbraio 2025",
+    "origin": "Nell’elenco degli intervistati per l’edizione slovena della Rai il testimone compare come Bernard Špacapan.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-4c9aeb736e70ea": {
+    "title": "An Archaeology of the Iron Curtain. Material and Metaphor",
+    "url": "https://www.diva-portal.org/smash/get/diva2%3A680598/FULLTEXT01.pdf#page=110",
+    "by": "Anna McWilliams",
+    "date": "Södertörn Doctoral Dissertations 86, 2013",
+    "origin": "Figura 52 e p. 110 a stampa, pagine 110–111 del PDF. La fotografia proviene dal Goriški muzej. Per il funerale l’autrice cita comunicazioni personali del 2008 di Andrej Malnič, Ingela Brezigar e Jacob Marušič.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-bdf99db660de71": {
+    "title": "Cimitero di Merna",
+    "url": "https://letsgo.gorizia.it/punto-di-interesse/cimitero-di-merna/",
+    "by": "Comune di Gorizia",
+    "date": "Pagina turistica comunale non datata; consultata il 3 dicembre 2026",
+    "origin": "La pagina descrive il reticolato che divideva il cimitero e afferma che oggi il confine corre a ridosso del muro perimetrale; segnala i cippi bianchi ancora visibili. Non data il cambiamento e non offre una planimetria storica.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-b0f97844906c2f": {
+    "title": "Documenti sulla pace adriatica · Il negoziato per gli Accordi di Osimo nelle carte della diplomazia italiana",
+    "url": "https://www.farnesina.ipzs.it/series/FUORI%20COLLANA/volumi/Documenti%20sulla%20pace%20adriatica%24dot%24%20Il%20negoziato%20per%20gli%20Accordi%20di%20Osimo%20nelle%20carte%20della%20diplomazia%20italiana/full?tParam=tematico",
+    "by": "Direzione Generale degli Affari Politici, Ministero degli Affari Esteri",
+    "date": "Doc. 26, Roma, 23 marzo 1973",
+    "origin": "Appunto segretissimo, «Progetto di soluzione globale», doc. 26, pp. 107–108; il passaggio sul cimitero è a p. 108. Nel settore di Gorizia la parte italiana accetta per Merna il mantenimento dello status quo a favore jugoslavo. È una proposta negoziale, non il trattato firmato né un verbale d’esecuzione dello spostamento.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-bd31c8f6849f21": {
+    "title": "Muzej Spomni se name",
+    "url": "https://www.go2025.eu/sl/imports/poi/visit-kras/muzej-spomni-se-name",
+    "by": "GO! 2025",
+    "date": "Pagina turistica non datata; consultata il 3 dicembre 2026",
+    "origin": "La pagina afferma che la linea fu spostata al bordo del cimitero nel 1975 nell’ambito dell’accordo di Osimo. La data non coincide con quella del Goriški muzej e della Rai, che indicano il trasferimento fisico nel 1974; la pagina turistica non distingue questo spostamento dall’anno del trattato.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-fc862a0743044f": {
+    "title": "Treaty between Italy and Yugoslavia · United Nations Treaty Series",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201466/v1466.pdf#page=85",
+    "by": "Nazioni Unite, Treaty Series",
+    "date": "Firmato a Osimo il 10 novembre 1975; in vigore dal 3 aprile 1977",
+    "origin": "United Nations Treaty Series, vol. 1466, n. 24848, art. 1, p. 74. L’articolo affida agli allegati I e II la descrizione e la carta della parte di frontiera non indicata come tale nel trattato del 1947; non nomina il cimitero. L’allegato II elenca la carta IGM 1:50.000, foglio 088 Gorizia, edizione 1967. Il volume riporta l’entrata in vigore il 3 aprile 1977.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-ece6fc51a72137": {
+    "title": "United Nations Treaty Collection · I-24848",
+    "url": "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=08000002800cda20",
+    "by": "United Nations Treaty Collection",
+    "date": "1975–1977",
+    "origin": "Trattato di Osimo, artt. 1, 7 e 8, allegati e data di entrata in vigore.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-0dfdf88013b655": {
+    "title": "Miren Cemetery.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Miren_Cemetery.jpg",
+    "by": "Andre86",
+    "date": "1º ottobre 2015",
+    "origin": "Il cartello accanto al cancello indica il museo. La fotografia mostra l’ingresso nel 2015, decenni dopo lo spostamento della frontiera. Andre86, Wikimedia Commons, pubblico dominio.",
+    "link": "Apri la fonte"
+  },
   "ricerca-0513ca19d32173": {
     "title": "Gli Istriani a Torino. Percorsi tra le memorie e la storia. Per la costruzione di una cittadinanza europea.",
     "url": "https://www.istoreto.it/materiali/Giorno%20del%20Ricordo/doc/467_1002_istrianitorino_04-05.pdf",
@@ -4120,9 +4424,9 @@ const researchDocuments = [
     "origin": "La pagina dichiara che è un racconto di vita redatto da collaboratori esterni sulla base dei ricordi registrati, non uno studio storico. Nei paragrafi “Exodus” e “Turin” colloca l’uscita da Zara al 30 ottobre, sette mesi a Fiume, l’arrivo a Torino il 1° luglio 1951 e il lavoro di Vatta alla fonderia FIAT e poi alla Michelin.",
     "link": "Apri la fonte"
   },
-  "ricerca-3b5f239330e6b0": {
+  "ricerca-e440075ad8e6c4": {
     "title": "Giorno del Ricordo, la memoria delle foibe e dell’esodo giuliano-dalmata",
-    "url": "https://www.cittametropolitana.torino.it/ufstampa/cronache/2022/dwd/num04.pdf#page=5",
+    "url": "https://www.cittametropolitana.torino.it/sites/default/files/comunicazione/Cronache/2022/dwd/num04.pdf#page=5",
     "by": "Antonio Vatta · memoria autobiografica riproposta dalla Città metropolitana di Torino",
     "date": "4 febbraio 2022 · stampa pp. 4–5",
     "origin": "Il testo è presentato come “memoria autobiografica” di Vatta. Alle pp. 4–5 tratta della vita degli esuli e dei trasferimenti alle Casermette, a Lingotto, Falchera e Lucento nel 1955/56. È fonte per il suo punto di vista e la memoria dei luoghi; le sue interpretazioni generali non sono usate come controllo storiografico.",
@@ -9150,6 +9454,133 @@ const researchDocuments = [
     "origin": "Fiume, il molo, circa 1890–1900. Library of Congress, Prints and Photographs Division, Photochrom Prints, LC-DIG-ppmsc-09355. La biblioteca dichiara che non le sono note restrizioni alla pubblicazione.",
     "link": "Apri la fonte"
   },
+  "ricerca-ccceef6f48c006": {
+    "title": "Rojstvo šole / Nascita di una scuola",
+    "url": "https://www.icpetricig.edu.it/wp-content/uploads/2024/09/knjizica_40_obletnica.pdf#page=21",
+    "by": "Istituto Comprensivo Paolo Petricig",
+    "date": "Quarantesimo anniversario, 2024, pp. 19–21",
+    "origin": "La ricostruzione bilingue data la proposta al 2 giugno 1978. A p. 20 si vedono la copertina del libretto per la primaria e un estratto della relazione del 1983. A p. 21 è riprodotto un foglio dell’agenda di Petricig.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-b3e55bc17eabcd": {
+    "title": "Šolski center je postal normalna alternativa italijanskim šolam",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-QHHJPTAT/31582ba7-3a1a-4211-89af-4095ae503f10/PDF#page=4",
+    "by": "Katoliški glas",
+    "date": "6 ottobre 1994, p. 4",
+    "origin": "Nell’intervista del decennale Živa Gruden ripercorre i soggiorni estivi, il lavoro dei circoli e l’avvio della primaria. Pagina 4 del giornale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c18798f9b38e00": {
+    "title": "Istituto Comprensivo “Paolo Petricig”",
+    "url": "https://www.icpetricig.edu.it/struttura/istituto-comprensivo-2/",
+    "by": "Istituto Comprensivo Paolo Petricig",
+    "date": "Pagina pubblicata l’11 agosto 2023, revisionata il 9 novembre 2023",
+    "origin": "Fonte istituzionale per il 1984, la crescita da cinque a undici bambini, i riconoscimenti progressivi, il passaggio al sistema statale e il ruolo di fondatore attribuito a Paolo Petricig.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-4da124887169a7": {
+    "title": "Odprta pot slovenskemu izobraževanju v Benečiji",
+    "url": "https://www.prc.si/upload/publikacije/epicenter-1-2005.pdf#page=30",
+    "by": "Živa Gruden",
+    "date": "EPIcenter, VI, n. 1, gennaio 2005, p. 26",
+    "origin": "In fondo a pagina 26, nella rubrica Utrinki, Gruden ricorda l’apertura del 13 settembre 1984. È la pagina 30 del PDF.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-9c1d6e251fd04b": {
+    "title": "Utemeljitve priznanj: Živa Gruden",
+    "url": "https://zdsds.si/staro/g_site/kongres18/priznanja.html",
+    "by": "Slavistično društvo Slovenije",
+    "date": "Motivazione del riconoscimento, 2018",
+    "origin": "La motivazione del riconoscimento ripercorre il lavoro di Gruden nella scuola dal 1984 al pensionamento del 2014.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-9d948e3cf81898": {
+    "title": "Narečje in ljudsko izročilo kot sredstvo oblikovanja otrokove zaznave lastnega okolja v vrtcu",
+    "url": "https://ojs.zrc-sazu.si/traditiones/article/view/11230",
+    "by": "Živa Gruden",
+    "date": "Traditiones 26, 1997, pp. 375–378",
+    "origin": "L’autrice descrive il lavoro delle educatrici a p. 375, la situazione linguistica a p. 376, le registrazioni dei nonni a p. 377 e l’album a p. 378. La rivista indica la licenza CC BY-NC-ND 4.0.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-ba80ad29283aeb": {
+    "title": "Legge 23 febbraio 2001, n. 38 · Art. 12, comma 5",
+    "url": "https://www.parlamento.it/parlam/leggi/01038l.htm",
+    "by": "Parlamento italiano",
+    "date": "2001",
+    "origin": "Nel testo della legge di tutela della minoranza linguistica slovena, cercare il comma 5 dell’articolo 12. Vi si legge quali scuole ottengono il riconoscimento statale e chi le gestiva.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-902ab57f74a0ae": {
+    "title": "Gruden, Živa (1948–)",
+    "url": "https://www.slovenska-biografija.si/oseba/sbi1010780/",
+    "by": "Martin Jevnikar · Primorski slovenski biografski leksikon",
+    "date": "Voce originaria del 1979, aggiornata nel 2013",
+    "origin": "Voce biografica per nascita, studi in slavistica ed etnografia, attività presso SLORI dal 1978 e interessi di ricerca.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-9cb8b46d72cda6": {
+    "title": "Petricig, Paolo (1929–2005)",
+    "url": "https://www.slovenska-biografija.si/oseba/sbi941560/",
+    "by": "Primorski slovenski biografski leksikon · Slovenska biografija",
+    "date": "Voce biografica",
+    "origin": "La voce segue gli studi, le supplenze e il corso serale di disegno per artigiani del 1950–51.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ff4cfa78319d4c": {
+    "title": "Paolo Petricig",
+    "url": "https://www.icpetricig.edu.it/paolo-petricig/",
+    "by": "Istituto comprensivo Paolo Petricig",
+    "date": "Profilo del fondatore",
+    "origin": "La scuola ricostruisce l’attività del maestro a Cepletischis e a Ipplis, la corrispondenza fra classi e il lavoro con le famiglie.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-84b58d6b56a5f6": {
+    "title": "Pavel Petričič",
+    "url": "https://www.icpetricig.edu.it/slo/pavel-petricic/",
+    "by": "Večstopenjska šola Pavel Petričič",
+    "date": "Profilo in sloveno",
+    "origin": "La versione slovena del profilo usa la forma Pavel Petričič, presente anche nel nome dell’istituto.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-484552cd9e1a13": {
+    "title": "Narečje in ljudsko izročilo kot sredstvo oblikovanja otrokove zaznave lastnega okolja v vrtcu, 375",
+    "url": "https://ojs.zrc-sazu.si/traditiones/article/download/11230/10417#page=1",
+    "by": "Živa Gruden · Traditiones, ZRC SAZU",
+    "date": "1997",
+    "origin": "Nell’ultimo paragrafo Gruden descrive le due educatrici che lavorano con lo stesso gruppo. Živa Gruden, Traditiones 26 (1997), 375, ZRC SAZU.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-64b5ac5b046ba3": {
+    "title": "Narečje in ljudsko izročilo kot sredstvo oblikovanja otrokove zaznave lastnega okolja v vrtcu, 376",
+    "url": "https://ojs.zrc-sazu.si/traditiones/article/download/11230/10417#page=2",
+    "by": "Živa Gruden · Traditiones, ZRC SAZU",
+    "date": "1997",
+    "origin": "A metà pagina l’autrice distingue gli ambiti d’uso della parlata slovena locale, dello sloveno standard e dell’italiano. Živa Gruden, Traditiones 26 (1997), 376, ZRC SAZU.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-0ff0240d64490f": {
+    "title": "Narečje in ljudsko izročilo kot sredstvo oblikovanja otrokove zaznave lastnega okolja v vrtcu, 377",
+    "url": "https://ojs.zrc-sazu.si/traditiones/article/download/11230/10417#page=3",
+    "by": "Živa Gruden · Traditiones, ZRC SAZU",
+    "date": "1997",
+    "origin": "Nella parte alta della pagina compare il piccolo registratore che permette ai bambini di raccogliere le voci in casa. Živa Gruden, Traditiones 26 (1997), 377, ZRC SAZU.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-dc356a0244d508": {
+    "title": "Narečje in ljudsko izročilo kot sredstvo oblikovanja otrokove zaznave lastnega okolja v vrtcu, 378",
+    "url": "https://ojs.zrc-sazu.si/traditiones/article/download/11230/10417#page=4",
+    "by": "Živa Gruden · Traditiones, ZRC SAZU",
+    "date": "1997",
+    "origin": "Nel primo paragrafo si legge come veniva preparato l’album da portare a casa. Živa Gruden, Traditiones 26 (1997), 378, ZRC SAZU.",
+    "link": "Apri la fonte"
+  },
   "ricerca-75fa60a55c97e9": {
     "title": "Una classe alle Giusti con vuoti da colmare - Nerina Milia - foto",
     "url": "https://arenadipola.com/articoli/24011",
@@ -12271,14 +12702,6 @@ const researchDocuments = [
     "origin": "Tavola originale a colori. La legenda distingue la linea fra le due amministrazioni civili dal confine fra la Jugoslavia e il Territorio Libero di Trieste.",
     "link": "Apri la fonte"
   },
-  "ricerca-ece6fc51a72137": {
-    "title": "United Nations Treaty Collection · I-24848",
-    "url": "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=08000002800cda20",
-    "by": "United Nations Treaty Collection",
-    "date": "1975–1977",
-    "origin": "Trattato di Osimo, artt. 1, 7 e 8, allegati e data di entrata in vigore.",
-    "link": "Apri la fonte"
-  },
   "ricerca-59d7084e60038a": {
     "title": "Benedetto Zaccaria, Yugoslavia, Italy, and European integration: was Osimo 1975 a Pyrrhic victory?",
     "url": "https://research.unipd.it/handle/11577/3440944",
@@ -13315,6 +13738,22 @@ const researchDocuments = [
     "origin": "Voce geografica croata: descrive Šepurine come abitato e porticciolo sulla costa nord-occidentale dell’isola di Prvić e registra le varianti storiche Sipurine e Šepurine.",
     "link": "Apri la fonte"
   },
+  "ricerca-7402c59bc8e42e": {
+    "title": "San Pietro al Natisone · GeoNames 3167837",
+    "url": "https://www.geonames.org/3167837/san-pietro-al-natisone.html",
+    "by": "geonames.org",
+    "date": "",
+    "origin": "La scheda classifica il paese come sede comunale di terzo livello e riporta le coordinate 46.11444, 13.48296.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-05c32984e22447": {
+    "title": "Istituto Comprensivo Paolo Petricig / Večstopenjska šola Pavel Petričič",
+    "url": "https://www.icpetricig.edu.it/",
+    "by": "icpetricig.edu.it",
+    "date": "",
+    "origin": "Il sito ufficiale accosta San Pietro al Natisone e Špeter e pubblica l’indirizzo bilingue della scuola.",
+    "link": "Apri la fonte"
+  },
   "ricerca-7ecd9bd25cd91f": {
     "title": "Emigrazione italiana verso l’Austria (1870–1914): Trieste come luogo di destinazione e di accoglienza",
     "url": "https://sa-fvg.cultura.gov.it/fileadmin/materiali/DORSI_Pierpaolo__Emigrazione_italiana_verso_l_Austria_1870-1914.pdf#page=8",
@@ -13477,6 +13916,55 @@ const researchDocuments = [
   }
 };
   const additions = {
+  "bernard-spacapan": {
+    "name": "Bernard Špacapan",
+    "placeId": "merna",
+    "otherPlaceIds": [],
+    "eraId": "frontiera",
+    "years": "Testimonianza del 2025",
+    "place": "Merna",
+    "headline": "La via per la tomba di famiglia",
+    "teaser": "Per descrivere il confine che aveva attraversato il paese di suo padre, Bernard Špacapan ricorda un passaggio nel muro del cimitero e una frase della zia.",
+    "sections": [
+      {
+        "title": "Da quale parte si entrava",
+        "text": "Il padre di Bernard era di Merna. Dal 1947 il paese si trovò in Jugoslavia e una parte del suo camposanto in Italia. Proprio su quel lato rimase la tomba degli Špacapan. Nel servizio trasmesso dalla Rai il 5 febbraio 2025 Bernard spiega come la si raggiungeva. Nel muro c’era una breccia e si entrava di lì.",
+        "refs": [
+          "ricerca-86d94f6a731bff",
+          "ricerca-cd1450f4c5447a"
+        ]
+      },
+      {
+        "title": "Le parole della zia",
+        "text": "Per spiegargli dove passava il confine, la zia prese come misura il corpo di una persona sepolta lì. Gli fece osservare che le gambe di un defunto si trovavano in Italia e il resto in Slovenia. Bernard ricorda la propria impressione di fronte all’idea che due Stati potessero dividersi una persona anche dopo la morte.",
+        "refs": [
+          "ricerca-86d94f6a731bff",
+          "ricerca-abaf2b974923f8"
+        ]
+      },
+      {
+        "title": "Il muro oggi",
+        "text": "Chi entra oggi trova l’intero cimitero in Slovenia. I cippi corrono all’esterno. Nella raccolta del Goriški muzej si può ricostruire anche la storia di chi aspettava il 1º novembre per rivedere, da una parte all’altra delle tombe, parenti che abitavano a pochi passi.",
+        "refs": [
+          "ricerca-bdf99db660de71",
+          "ricerca-cd1450f4c5447a"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Due grafie dello stesso cognome",
+      "body": "La Rai lo presenta come Bernard Spacapan nel testo italiano e Bernard Špacapan nell’elenco sloveno degli intervistati. I due servizi sono usciti lo stesso giorno.",
+      "refs": [
+        "ricerca-abaf2b974923f8"
+      ]
+    },
+    "plateId": "studio-merna-cimitero-merna-ricordo-di-famiglia-e-confine",
+    "shareImage": {
+      "src": "assets/merna-2015-960.webp",
+      "alt": "Cancello aperto sotto un arco. A destra dell’ingresso si legge la scritta Muzej."
+    }
+  },
   "antonio-vatta": {
     "name": "Antonio Vatta",
     "placeId": "zara",
@@ -13505,7 +13993,7 @@ const researchDocuments = [
         "refs": [
           "ricerca-aeda68c4b22030",
           "ricerca-49a9471cf6a3a4",
-          "ricerca-3b5f239330e6b0"
+          "ricerca-e440075ad8e6c4"
         ]
       },
       {
@@ -13514,7 +14002,7 @@ const researchDocuments = [
         "refs": [
           "ricerca-aeda68c4b22030",
           "ricerca-e67b6c0a1c5aaa",
-          "ricerca-3b5f239330e6b0"
+          "ricerca-e440075ad8e6c4"
         ]
       }
     ],
@@ -16397,6 +16885,105 @@ const researchDocuments = [
       ]
     }
   },
+  "ziva-gruden": {
+    "name": "Živa Gruden",
+    "placeId": "speter",
+    "otherPlaceIds": [
+      "trieste"
+    ],
+    "eraId": "frontiera",
+    "years": "1948–",
+    "place": "San Pietro al Natisone",
+    "headline": "Le voci dei nonni entrano all’asilo",
+    "teaser": "Živa Gruden studiava le lingue parlate a Trieste. Quando divenne direttrice della scuola bilingue nelle Valli del Natisone, anche i bambini cominciarono a raccogliere le parole degli adulti. Lo facevano con un piccolo registratore.",
+    "sections": [
+      {
+        "title": "Dalla radio alle valli",
+        "text": "Nata a Opicina il 7 settembre 1948, Gruden studiò lingua e letteratura slovena ed etnografia a Lubiana. Si laureò nel 1977 e l’anno seguente lavorava già all’Istituto sloveno di ricerca di Trieste. Una voce biografica pubblicata nel 1979 la descrive mentre scrive sulle valli e prepara programmi radiofonici per la Rai di Trieste. La scuola che avrebbe diretto doveva ancora aprire.",
+        "refs": [
+          "ricerca-902ab57f74a0ae"
+        ]
+      },
+      {
+        "title": "Una scuola da dirigere",
+        "text": "Il progetto di Paolo Petricig prese forma nel 1984 con una sezione di scuola dell’infanzia. Gruden fu la prima direttrice. Negli anni del suo incarico aprirono le elementari e il centro entrò nel sistema statale. Quando andò in pensione, nel 2014, erano passati trent’anni dal primo giorno di asilo.",
+        "refs": [
+          "ricerca-9c1d6e251fd04b",
+          "ricerca-c18798f9b38e00",
+          "ricerca-4da124887169a7"
+        ]
+      },
+      {
+        "title": "Che cosa poteva fare un bambino con un nastro",
+        "text": "A pagina 377 di un suo articolo si vede fin dove arrivava il lavoro dell’asilo. Un nonno poteva sentirsi in imbarazzo a parlare davanti a un’intera sezione. Allora il nipote lo registrava in casa. La voce arrivava in classe e alla fine dell’anno il racconto tornava in famiglia, trascritto in un album illustrato dai bambini.",
+        "refs": [
+          "ricerca-9d948e3cf81898"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Le due educatrici",
+      "body": "Nell’ultimo capoverso della prima pagina Gruden spiega la scelta di affidare il gruppo a due persone. Ciascuna usava una lingua con continuità. La scelta della lingua in cui rispondere spettava ai bambini.",
+      "refs": [
+        "ricerca-9d948e3cf81898"
+      ]
+    },
+    "storyPeriod": {
+      "startYear": 1977,
+      "endYear": 2014
+    },
+    "plateId": "studio-scuola-bilingue-di-speter-le-voci-dei-nonni",
+    "shareImage": {
+      "src": "assets/gruden-375-740.webp",
+      "alt": "Traditiones 26 (1997), 375. Nell’ultimo paragrafo Gruden descrive le due educatrici che lavorano con lo stesso gruppo."
+    }
+  },
+  "paolo-petricig": {
+    "name": "Paolo Petricig",
+    "placeId": "speter",
+    "otherPlaceIds": [],
+    "eraId": "frontiera",
+    "years": "1929–2005",
+    "place": "San Pietro al Natisone",
+    "headline": "Il maestro che progettò una scuola bilingue",
+    "teaser": "Nelle sue prime classi Paolo Petricig faceva scrivere lettere agli alunni di altre scuole. Nel 1978 propose alle associazioni slovene di aprire una scuola propria. Per la prima sezione ci vollero sei anni.",
+    "sections": [
+      {
+        "title": "Disegno, lettere e famiglie",
+        "text": "Nato a Udine nel 1929, Petricig studiò alle magistrali di San Pietro al Natisone. Fra i suoi primi allievi ci furono anche adulti. Nel 1950–51 tenne un corso serale di disegno per muratori, falegnami e carradori. Alle elementari coinvolgeva le famiglie nello studio del paese e metteva in corrispondenza i bambini con altre classi italiane.",
+        "refs": [
+          "ricerca-9cb8b46d72cda6",
+          "ricerca-ff4cfa78319d4c"
+        ]
+      },
+      {
+        "title": "Una proposta che divide",
+        "text": "Il 2 giugno 1978, durante una riunione del comitato scuola dell’Unione culturale ed economica slovena, Petricig propose di aprire una scuola che la comunità potesse gestire direttamente. Per anni si era chiesto allo Stato di garantire l’istruzione in sloveno. L’idea di assumersi in proprio il costo, i locali e la scelta del metodo divise i presenti.",
+        "refs": [
+          "ricerca-ccceef6f48c006"
+        ]
+      },
+      {
+        "title": "Trenta cartelle",
+        "text": "Nel 1984 aprì l’asilo diretto da Živa Gruden. Due anni dopo, per la prima elementare, la scuola preparò trenta cartelle con una storia di Miroslav Košuta e le illustrazioni di Alessio Petricig. Paolo vide anche il riconoscimento statale del 2001. Morì a Cividale del Friuli nel 2005. Oggi la scuola porta il suo nome, scritto in sloveno Pavel Petričič.",
+        "refs": [
+          "ricerca-ccceef6f48c006",
+          "ricerca-84b58d6b56a5f6",
+          "ricerca-ba80ad29283aeb",
+          "ricerca-9c1d6e251fd04b"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "La pagina del 27 ottobre",
+      "body": "Il volume per i quarant’anni della scuola accosta due oggetti. A pagina 20 c’è la copertina del libretto per i bambini. A pagina 21 si vede il foglio su cui il maestro elencò le attività del centro.",
+      "refs": [
+        "ricerca-ccceef6f48c006"
+      ]
+    }
+  },
   "nerina-milia": {
     "name": "Nerina Milia",
     "placeId": "pola",
@@ -18149,6 +18736,18 @@ const researchDocuments = [
   }
 };
   const illustrations = {
+  "studio-merna-cimitero-merna-ricordo-di-famiglia-e-confine": {
+    "src": "assets/merna-2015-960.webp",
+    "width": 960,
+    "height": 720,
+    "url": "https://commons.wikimedia.org/wiki/File:Miren_Cemetery.jpg",
+    "title": "Il cimitero di Merna nel 2015",
+    "alt": "Cancello aperto sotto un arco. A destra dell’ingresso si legge la scritta Muzej.",
+    "caption": "Il cartello accanto al cancello indica il museo. La fotografia mostra l’ingresso nel 2015, decenni dopo lo spostamento della frontiera. Andre86, Wikimedia Commons, pubblico dominio.",
+    "credit": "Andre86",
+    "sourceId": "ricerca-0dfdf88013b655",
+    "nativeZoom": true
+  },
   "studio-pola-buenos-aires": {
     "src": "assets/pola-anita-nereo.webp",
     "width": 360,
@@ -18780,6 +19379,70 @@ const researchDocuments = [
     "credit": "Library of Congress · Prints and Photographs Division",
     "sourceId": "ricerca-911de17ddc3edd",
     "nativeZoom": true
+  },
+  "studio-scuola-bilingue-di-speter-le-voci-dei-nonni": {
+    "src": "assets/gruden-375.webp",
+    "width": 1554,
+    "height": 2294,
+    "url": "https://ojs.zrc-sazu.si/traditiones/article/download/11230/10417#page=1",
+    "title": "Živa Gruden · 375 · Una persona, una lingua",
+    "alt": "Traditiones 26 (1997), 375. Nell’ultimo paragrafo Gruden descrive le due educatrici che lavorano con lo stesso gruppo.",
+    "caption": "Nell’ultimo paragrafo Gruden descrive le due educatrici che lavorano con lo stesso gruppo. Živa Gruden, Traditiones 26 (1997), 375, ZRC SAZU.",
+    "credit": "Živa Gruden · Traditiones, ZRC SAZU",
+    "sourceId": "ricerca-484552cd9e1a13",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY-NC-ND 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+    }
+  },
+  "studio-scuola-bilingue-di-speter-gruden-376": {
+    "src": "assets/gruden-376.webp",
+    "width": 1554,
+    "height": 2294,
+    "url": "https://ojs.zrc-sazu.si/traditiones/article/download/11230/10417#page=2",
+    "title": "Živa Gruden · 376 · Il dialetto e la lingua della scuola",
+    "alt": "Traditiones 26 (1997), 376. A metà pagina l’autrice distingue gli ambiti d’uso della parlata slovena locale, dello sloveno standard e dell’italiano.",
+    "caption": "A metà pagina l’autrice distingue gli ambiti d’uso della parlata slovena locale, dello sloveno standard e dell’italiano. Živa Gruden, Traditiones 26 (1997), 376, ZRC SAZU.",
+    "credit": "Živa Gruden · Traditiones, ZRC SAZU",
+    "sourceId": "ricerca-64b5ac5b046ba3",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY-NC-ND 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+    }
+  },
+  "studio-scuola-bilingue-di-speter-gruden-377": {
+    "src": "assets/gruden-377.webp",
+    "width": 1554,
+    "height": 2294,
+    "url": "https://ojs.zrc-sazu.si/traditiones/article/download/11230/10417#page=3",
+    "title": "Živa Gruden · 377 · Le registrazioni fatte in casa",
+    "alt": "Traditiones 26 (1997), 377. Nella parte alta della pagina compare il piccolo registratore che permette ai bambini di raccogliere le voci in casa.",
+    "caption": "Nella parte alta della pagina compare il piccolo registratore che permette ai bambini di raccogliere le voci in casa. Živa Gruden, Traditiones 26 (1997), 377, ZRC SAZU.",
+    "credit": "Živa Gruden · Traditiones, ZRC SAZU",
+    "sourceId": "ricerca-0ff0240d64490f",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY-NC-ND 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+    }
+  },
+  "studio-scuola-bilingue-di-speter-gruden-378": {
+    "src": "assets/gruden-378.webp",
+    "width": 1554,
+    "height": 2294,
+    "url": "https://ojs.zrc-sazu.si/traditiones/article/download/11230/10417#page=4",
+    "title": "Živa Gruden · 378 · Un album per ogni famiglia",
+    "alt": "Traditiones 26 (1997), 378. Nel primo paragrafo si legge come veniva preparato l’album da portare a casa.",
+    "caption": "Nel primo paragrafo si legge come veniva preparato l’album da portare a casa. Živa Gruden, Traditiones 26 (1997), 378, ZRC SAZU.",
+    "credit": "Živa Gruden · Traditiones, ZRC SAZU",
+    "sourceId": "ricerca-dc356a0244d508",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY-NC-ND 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+    }
   },
   "studio-pola-fotografie-di-scuola-due-classi": {
     "src": "assets/pola-classe-prima.webp",
@@ -19972,6 +20635,49 @@ const researchDocuments = [
       ]
     ],
     "mapHref": "studi/el-shatt/index.html#campi-egitto"
+  },
+  "merna": {
+    "region": "Goriziano",
+    "years": "1947–2025",
+    "intro": "A Merna il confine del 1947 passò fra le tombe. Per alcune famiglie la strada per il cimitero finiva davanti a una corda tesa fra le lapidi.",
+    "text": "Il punto indica il cimitero, dove oggi si visita una raccolta del Goriški muzej. Bernard Špacapan ricorda il passaggio nel muro da cui la famiglia raggiungeva il settore rimasto in Italia.",
+    "name": "Merna",
+    "refs": [
+      "ricerca-c4b076abc83692",
+      "ricerca-cd1450f4c5447a",
+      "ricerca-bdf99db660de71",
+      "ricerca-86d94f6a731bff"
+    ],
+    "links": [
+      [
+        "vite/bernard-spacapan",
+        "Bernard Špacapan"
+      ]
+    ]
+  },
+  "speter": {
+    "region": "Valli del Natisone",
+    "years": "1978–2014",
+    "intro": "Nel 1984 qui aprì una scuola dell’infanzia in italiano e sloveno. I bambini vi portavano le voci dei nonni registrate a casa nei paesi delle valli.",
+    "text": "Il punto indica il centro abitato. Dall’agenda di Paolo Petricig al saggio di Živa Gruden si possono seguire la nascita della scuola e il lavoro quotidiano delle educatrici.",
+    "name": "San Pietro al Natisone",
+    "refs": [
+      "ricerca-7402c59bc8e42e",
+      "ricerca-05c32984e22447",
+      "ricerca-c18798f9b38e00",
+      "ricerca-9d948e3cf81898",
+      "ricerca-ba80ad29283aeb"
+    ],
+    "links": [
+      [
+        "vite/paolo-petricig",
+        "Paolo Petricig"
+      ],
+      [
+        "vite/ziva-gruden",
+        "Živa Gruden"
+      ]
+    ]
   }
 })) {
     place.refs = place.refs.map(ref=>aliases.get(ref) || ref);
@@ -20615,6 +21321,23 @@ const researchDocuments = [
   {
     "before": "london",
     "beforeWhen": null,
+    "sortDate": "1950-10-21",
+    "row": [
+      "21 ottobre 1950",
+      "Una visita al cimitero di Merna sulle pagine del New Yorker",
+      "Esce il reportage in cui Joseph Wechsberg descrive il confine segnato da una corda tra le tombe. Una donna arrivata da Milano gli indica, oltre la corda, la sepoltura della madre.",
+      "frontiera",
+      "ricerca-b81f48cd00f7fc",
+      {
+        "href": "studi/merna-cimitero/index.html#merna-la-linea-e-la-tomba",
+        "title": "La donna venuta da Milano"
+      },
+      "merna-cimitero-merna-la-linea-e-la-tomba"
+    ]
+  },
+  {
+    "before": "london",
+    "beforeWhen": null,
     "sortDate": "1952-05-12",
     "row": [
       "12 maggio 1952",
@@ -20819,6 +21542,23 @@ const researchDocuments = [
   {
     "before": "slovenia",
     "beforeWhen": null,
+    "sortDate": "1984-09-13",
+    "row": [
+      "13 settembre 1984",
+      "Apre l’asilo bilingue di San Pietro al Natisone",
+      "La direttrice Živa Gruden ricorda questo giorno come il primo del nuovo asilo italiano e sloveno. Due anni dopo arriva la prima elementare.",
+      "frontiera",
+      "ricerca-4da124887169a7",
+      {
+        "href": "studi/scuola-bilingue-di-speter/index.html#dalle-attivita-alla-scuola",
+        "title": "La prima sezione e la prima elementare"
+      },
+      "scuola-bilingue-di-speter-dalle-attivita-alla-scuola"
+    ]
+  },
+  {
+    "before": "slovenia",
+    "beforeWhen": null,
     "sortDate": "1989-09-15",
     "row": [
       "15 settembre 1989",
@@ -20831,6 +21571,23 @@ const researchDocuments = [
         "title": "Il reparto, i carichi, i turni"
       },
       "isola-marija-stibilj-la-za-cimbia-il-turno"
+    ]
+  },
+  {
+    "before": "remembrance",
+    "beforeWhen": null,
+    "sortDate": "2001-02-23",
+    "row": [
+      "23 febbraio 2001",
+      "La scuola bilingue entra nella legge di tutela",
+      "L’articolo 12 della legge 38 riconosce come statali l’asilo e la primaria bilingue di San Pietro al Natisone.",
+      "frontiera",
+      "ricerca-ba80ad29283aeb",
+      {
+        "href": "studi/scuola-bilingue-di-speter/index.html#scuola-statale",
+        "title": "Come la scuola diventò statale"
+      },
+      "scuola-bilingue-di-speter-scuola-statale"
     ]
   },
   {
