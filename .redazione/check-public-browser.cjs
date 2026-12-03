@@ -1611,6 +1611,63 @@ async function checkRISDownloadsWithoutJavaScript(page, lang) {
   return '375×812, JavaScript disabled: 4 localized downloads, exact page fragments, one shared-source destination and diacritics';
 }
 
+async function checkGuideNavigation(browser, lang) {
+  const root = ROUTES[lang].home.replace('index.html', '');
+  const context = await browser.newContext({viewport:{width:320,height:740}, locale:lang});
+  const network = makeNetworkPolicy(context);
+  const page = await context.newPage();
+  instrument(page);
+  try {
+    await open(page, root + 'studi/index.html#ricerche');
+    const input = page.locator('#guide-query');
+    const topic = page.locator('select[name="tema"]');
+    const material = page.locator('select[name="materiale"]');
+    const results = page.locator('[data-guide-keywords]:visible');
+    const count = await results.count();
+    assert.ok(count >= 66);
+    await input.fill('Gruden');
+    await topic.selectOption('scuola');
+    await material.selectOption('documenti');
+    assert.equal(await results.count(), 1);
+    assert.match(await results.getAttribute('href'), /scuola-bilingue-di-speter/);
+    await assertNoHorizontalOverflow(page, 'Filtered study index', 320);
+    const next = lang === 'sl' ? 'en' : 'sl';
+    await page.locator('.edition-switch a[hreflang="' + next + '"]').click();
+    await input.waitFor({state:'visible'});
+    assert.equal(await input.inputValue(), 'Gruden');
+    assert.equal(await topic.inputValue(), 'scuola');
+    assert.equal(await material.inputValue(), 'documenti');
+    assert.equal(await results.count(), 1);
+    await topic.selectOption('guerra');
+    assert.ok(await page.locator('[data-guide-empty]').isVisible());
+    await page.locator('[data-guide-clear]').click();
+    assert.equal(await results.count(), count);
+    assert.equal(new URL(page.url()).search, '');
+
+    const study = root + 'studi/merna-cimitero/index.html';
+    await open(page, study + '#merna-ricordo-di-famiglia-e-confine');
+    const menu = page.locator('.chapter-jump details');
+    const toggle = menu.locator('summary');
+    await toggle.click();
+    assert.equal(await menu.locator('[aria-current]').getAttribute('href'), '#merna-ricordo-di-famiglia-e-confine');
+    await toggle.press('Escape');
+    assert.equal(await menu.evaluate(el => el.open), false);
+    await toggle.click();
+    await menu.locator('a[href="#spostamento-del-confine"]').click();
+    await assertFragmentRoute(page, study, '#spostamento-del-confine', 'Mobile chapter index');
+    await menu.locator('a[aria-current][href="#spostamento-del-confine"]').waitFor({state:'attached'});
+    assert.equal(await menu.evaluate(el => el.open), false);
+    assert.ok(await page.locator('#spostamento-del-confine h2').evaluate(el => el.getBoundingClientRect().top >= 48));
+    await page.setViewportSize({width:1100,height:800});
+    assert.equal(await toggle.isVisible(), false);
+    assert.ok(await page.locator('nav.study-index').isVisible());
+    assert.deepEqual(network.external, []);
+  } finally {
+    await context.close();
+  }
+  return 'Combined study filters survive language changes. Mobile chapter navigation preserves visible headings.';
+}
+
 async function checkSourceNotes(browser, lang) {
   const root = ROUTES[lang].home.replace('index.html', '');
   const school = root + 'studi/scuola-bilingue-di-speter/index.html';
@@ -2089,6 +2146,7 @@ async function main() {
       await check(`Timeline search ${lang.toUpperCase()} · dates, place aliases, sharing and print`, () => checkTimelineSearch(browser, lang));
       await check(`Source search ${lang.toUpperCase()} · grouped citations and distinct scans`, () => checkSourceSearch(browser, lang));
       await check(`Static places and RIS export ${lang.toUpperCase()} · mobile without JavaScript`, () => checkStaticPlaceJourney(browser, lang));
+      await check(`Guide navigation ${lang.toUpperCase()}`, () => checkGuideNavigation(browser, lang));
       await check(`Paragraph notes ${lang.toUpperCase()}`, () => checkSourceNotes(browser, lang));
       await check(`School photograph index and linked maps ${lang.toUpperCase()}`, () => checkSchoolNamesAndMaps(browser, lang));
       await check(`Share a document detail ${lang.toUpperCase()}`, () => checkSharedDetail(browser, lang));

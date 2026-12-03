@@ -392,7 +392,10 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
 .guide-filter label{display:block;font-weight:650;margin-bottom:.4rem}
 .guide-query{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem}
 .guide-query input{flex:1 1 16rem;min-width:0;min-height:44px;border:1px solid var(--mute);background:var(--sheet);color:var(--ink);font:inherit;padding:.6rem .8rem}
-.guide-query button{min-height:44px;background:transparent;color:var(--green);font:inherit;border:0;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+.guide-selects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.5rem 1rem;margin-top:.85rem}
+.guide-selects select{display:block;width:100%;margin-top:.35rem;min-height:44px;padding:.5rem;border:1px solid var(--mute);background:var(--sheet);color:var(--ink);font:inherit;font-weight:400}
+.guide-outcome{display:flex;align-items:center;justify-content:space-between;gap:.2rem 1rem;flex-wrap:wrap}
+.guide-outcome button{min-height:44px;background:transparent;color:var(--green);font:inherit;border:0;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
 .guide-filter [role=status]{min-height:1.5rem;margin:.5rem 0;color:var(--mute);font-size:.9rem}
 .chronology-filter{margin:1.4rem 0 .25rem}
 .chronology-filter+.chronicle-jumps{margin-top:.25rem}

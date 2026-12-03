@@ -94,6 +94,76 @@
 
   document.querySelectorAll(".paragraph-citations").forEach(enableNotes);
 
+  function enableChapterIndex() {
+    const index = document.querySelector(".study-layout > .study-index");
+    const chapters = document.querySelector(".study-layout > .study-chapters");
+    if (!index || !chapters) return;
+    const list = index.querySelector("ol");
+    if (!list) return;
+    const links = [...list.querySelectorAll('a[href^="#"]')];
+    const sections = links.map(link => document.getElementById(link.hash.slice(1)));
+    if (links.length < 2 || sections.some(section => !section)) return;
+
+    const bar = document.createElement("div");
+    bar.className = "chapter-jump";
+    const menu = document.createElement("details");
+    const summary = document.createElement("summary");
+    const number = document.createElement("span");
+    const title = document.createElement("span");
+    const choices = list.cloneNode(true);
+    const items = choices.querySelectorAll("a");
+    const label = index.getAttribute("aria-label") || index.querySelector("h2").textContent;
+    summary.append(number, title);
+    menu.append(summary, choices);
+    bar.append(menu);
+    chapters.prepend(bar);
+
+    let active = -1;
+    let scheduled = false;
+    function update() {
+      scheduled = false;
+      const bounds = chapters.getBoundingClientRect();
+      bar.hidden = bounds.top > 76 || bounds.bottom < 52;
+      if (bar.hidden) menu.open = false;
+      let next = 0;
+      for (let i = 1; i < sections.length; i++) {
+        if (sections[i].getBoundingClientRect().top <= 76) next = i;
+      }
+      if (next === active) return;
+      if (active >= 0) {
+        links[active].removeAttribute("aria-current");
+        items[active].removeAttribute("aria-current");
+      }
+      active = next;
+      links[active].setAttribute("aria-current", "location");
+      items[active].setAttribute("aria-current", "location");
+      number.textContent = (active + 1) + " / " + links.length;
+      title.textContent = links[active].textContent;
+      summary.setAttribute("aria-label", [label, number.textContent, title.textContent].join(". "));
+    }
+    function schedule() {
+      if (!scheduled) requestAnimationFrame(update);
+      scheduled = true;
+    }
+    menu.addEventListener("keydown", event => {
+      if (event.key === "Escape" && menu.open) {
+        menu.open = false;
+        summary.focus();
+      }
+    });
+    document.addEventListener("click", event => {
+      if (menu.open && !summary.contains(event.target)) menu.open = false;
+    });
+    document.addEventListener("focusin", event => {
+      if (!menu.contains(event.target)) menu.open = false;
+    });
+    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", schedule);
+    window.addEventListener("pageshow", schedule);
+    update();
+  }
+  enableChapterIndex();
+
   function citeText(button) {
     if (button.hasAttribute("data-reading-cite")) {
       const reading = button.closest("[data-reading-citation]");

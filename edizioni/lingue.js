@@ -285,6 +285,9 @@
     const form = document.querySelector("[data-guide-filter]");
     if (!form) return;
     const input = form.elements.studio;
+    const topic = form.elements.tema;
+    const material = form.elements.materiale;
+    const filters = [input, topic, material];
     const clear = form.querySelector("[data-guide-clear]");
     const groups = [...document.querySelectorAll("[data-guide-group]")].map(group => ({
       group,
@@ -296,14 +299,16 @@
       let total = 0;
       for (const {group,cards} of groups) {
         let visible = 0;
+        const matchesTopic = !topic.value || group.dataset.guideGroup === topic.value;
         for (const [card, keywords] of cards) {
-          card.hidden = !words.every(word => keywords.includes(word));
+          const matchesMaterial = !material.value || card.dataset.materials.split(" ").includes(material.value);
+          card.hidden = !matchesTopic || !matchesMaterial || !words.every(word => keywords.includes(word));
           if (!card.hidden) visible++;
         }
         group.hidden = visible === 0;
         total += visible;
       }
-      clear.hidden = !input.value;
+      clear.hidden = !filters.some(filter => filter.value);
       form.querySelector("[data-guide-total]").textContent = String(total);
       form.querySelector("[data-guide-count]").hidden = total === 0;
       form.querySelector("[data-guide-empty]").hidden = total !== 0;
@@ -312,17 +317,34 @@
       update();
       if (location.protocol === "file:") return;
       const url = new URL(location.href);
-      if (input.value.trim()) url.searchParams.set("studio",input.value.trim());
-      else url.searchParams.delete("studio");
+      for (const filter of filters) {
+        const value = filter.value.trim();
+        if (value) url.searchParams.set(filter.name, value);
+        else url.searchParams.delete(filter.name);
+      }
       url.hash = "ricerche";
       history.replaceState(null,"",url);
       updateSwitch();
     }
-    input.value = new URLSearchParams(location.search).get("studio") || "";
+    function restore() {
+      const params = new URLSearchParams(location.search);
+      for (const filter of filters) {
+        filter.value = params.get(filter.name) || "";
+        if (filter.tagName === "SELECT" && filter.selectedIndex < 0) filter.selectedIndex = 0;
+      }
+      update();
+    }
     input.addEventListener("input",change);
-    clear.addEventListener("click",() => {input.value = ""; change(); input.focus();});
+    topic.addEventListener("change", change);
+    material.addEventListener("change", change);
+    clear.addEventListener("click", () => {
+      form.reset();
+      change();
+      input.focus();
+    });
     form.addEventListener("submit",event => {event.preventDefault(); change();});
-    update();
+    restore();
+    if (location.protocol !== "file:") window.addEventListener("popstate", restore);
     form.hidden = false;
   }
   const placeAliases = new Map((nameData.search || []).flatMap(forms=>forms.map(form=>[searchKey(form),forms])));

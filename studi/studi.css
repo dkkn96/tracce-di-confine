@@ -62,6 +62,49 @@
 .study-index ol{padding:0 0 0 1.4rem;margin:0}
 .study-index li{padding:.32rem .15rem;color:var(--mute)}
 .study-index a,.study-back{color:var(--green);text-underline-offset:.18em}
+.guide-jumps { display: flex; flex-wrap: wrap; gap: .2rem 1.3rem; }
+.guide-jumps a { display: inline-flex; min-height: 44px; align-items: center; font-weight: 650; color: var(--green); text-underline-offset: .2em; }
+.study-index a[aria-current], .chapter-jump a[aria-current] { font-weight: 700; text-decoration-thickness: 2px; }
+.chapter-jump { display: none; }
+@media screen and (min-width: 761px) {
+  .study-index { max-height: calc(100vh - 6rem); overflow: auto; }
+}
+@media screen and (max-width: 760px) {
+  .chapter-jump:not([hidden]) {
+    display: block;
+    position: sticky;
+    top: 0;
+    z-index: 4;
+    height: 0;
+  }
+  .chapter-jump details { background: var(--sheet); border-bottom: 1px solid var(--green); }
+  .chapter-jump summary {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    min-height: 48px;
+    color: var(--green);
+    cursor: pointer;
+    list-style: none;
+  }
+  .chapter-jump summary::-webkit-details-marker { display: none; }
+  .chapter-jump summary span:first-child { font-variant-numeric: tabular-nums; white-space: nowrap; font-size: .83rem; }
+  .chapter-jump summary span + span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 650; }
+  .chapter-jump summary::after {
+    content: "";
+    flex: none;
+    width: .5rem;
+    height: .5rem;
+    border: solid currentColor;
+    border-width: 0 2px 2px 0;
+    margin: 0 .55rem .3rem auto;
+    transform: rotate(45deg);
+  }
+  .chapter-jump details[open] summary::after { transform: rotate(225deg); margin-bottom: -.25rem; }
+  .chapter-jump ol { margin: 0; padding: .35rem .5rem .5rem 1.8rem; max-height: 60vh; overflow: auto; overscroll-behavior: contain; }
+  .chapter-jump a { display: flex; align-items: center; min-height: 44px; color: var(--green); text-underline-offset: .15em; }
+  .study-page .study-chapters :is(section[id], li[id], .source-preview, a:focus, button:focus, summary:focus) { scroll-margin-top: 4.4rem; }
+}
 .chapter-originals{margin:1.35rem 0;padding:.1rem 0 .1rem 1rem;border-left:3px solid var(--green)}
 .chapter-originals h3{margin:0 0 .45rem;font:600 1rem/1.35 var(--sans)}
 .chapter-originals ul{list-style:none;padding:0;margin:0}

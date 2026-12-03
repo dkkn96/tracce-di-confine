@@ -852,13 +852,30 @@ def shelf(data, prefix, person_names):
             terms.extend(place_forms.get(place, [PLACE_LABELS.get(place, place)]))
         for chapter in chapters:
             terms.extend(chapter["title"].values())
-            terms.extend(source["title"] for source in chapter["sources"])
+            for source in chapter["sources"]:
+                terms.append(source["title"])
+                author = source.get("by")
+                if author:
+                    terms.extend(author.values() if isinstance(author, dict) else [author])
             for _, image in document_pages(chapter):
                 for detail in image.get("details", []):
                     terms.extend(detail["label"].values())
                 for row in image.get("captionRows", []):
                     terms.extend(name for name in row["names"] if name != "?")
         return " ".join(dict.fromkeys(terms))
+
+    def materials(book):
+        chapters = book.get("chapters", [])
+        types = []
+        if any("facsimile" in c for c in chapters):
+            types.append("documenti")
+        if any({"interview", "recording", "film", "archiveAudio", "wburAudio"} & c.keys() for c in chapters):
+            types.append("media")
+        if book.get("journey"):
+            types.append("itinerari")
+        if any("sourceTable" in c or "censusTable" in c for c in chapters):
+            types.append("tabelle")
+        return " ".join(types)
 
     def card(book):
         slug = book["id"]
@@ -873,21 +890,35 @@ def shelf(data, prefix, person_names):
         picture = f'<img loading="lazy" src="{prefix}{escape(img,quote=True)}" alt="" width="320" height="180">' if img else ""
         names = " · ".join(p["name"] for p in book.get("people",[])[:3])
         people = f'<span class="shelf-names" translate="no">{escape(names)}</span>' if names and not picture else ""
-        search = f' data-guide-keywords="{escape(search_terms(book),quote=True)}"' if prefix else ""
+        search = (f' data-guide-keywords="{escape(search_terms(book),quote=True)}"'
+                  f' data-materials="{materials(book)}"') if prefix else ""
         return f'<a href="{prefix}studi/{slug}/index.html"{search}>{picture}<span><small>{escape(when)}</small><strong>{escape(line(book["title"]))}</strong>{people}</span></a>'
     def row(slugs):
         return '<div class="research-cards">'+''.join(card(books[slug]) for slug in slugs if slug in books)+'</div>'
     heading = '<h2 id="research-title">Percorsi di ricerca</h2>'
     if prefix:
+        topics = {"Famiglie e spostamenti": "famiglie", "Lavoro e città": "lavoro",
+                  "Scuola e lingue": "scuola", "Guerra e persecuzioni": "guerra", "Leggere le fonti": "fonti"}
+        options = "".join(f'<option value="{topics[label]}">{escape(label)}</option>' for label in GROUPS)
         controls = ('<form class="guide-filter" role="search" aria-label="Cerca negli studi" data-guide-filter hidden>'
                     '<label for="guide-query">Trova uno studio</label><div class="guide-query">'
                     '<input id="guide-query" name="studio" type="search" autocomplete="off"'
                     ' aria-controls="guide-results" placeholder="Titolo, luogo, persona o fonte">'
-                    '<button type="button" data-guide-clear hidden>Azzera la ricerca</button></div>'
+                    '</div><div class="guide-selects">'
+                    '<label><span>Argomento</span><select name="tema" aria-controls="guide-results">'
+                    f'<option value="">Tutti gli argomenti</option>{options}</select></label>'
+                    '<label><span>Materiali nello studio</span><select name="materiale" aria-controls="guide-results">'
+                    '<option value="">Tutti i materiali</option>'
+                    '<option value="documenti">Documenti ingrandibili</option>'
+                    '<option value="media">Audio e video</option>'
+                    '<option value="itinerari">Itinerari su carta</option>'
+                    '<option value="tabelle">Tabelle di confronto</option></select></label></div>'
+                    '<div class="guide-outcome">'
                     '<p role="status" aria-live="polite" aria-atomic="true">'
                     '<span data-guide-count><span>Studi trovati</span> · <span data-guide-total></span></span>'
-                    '<span data-guide-empty hidden>Nessuno studio corrisponde alla ricerca.</span></p></form>')
-        groups = ''.join('<section data-guide-group><h3>'+escape(label)+'</h3>'+row(slugs)+'</section>'
+                    '<span data-guide-empty hidden>Nessuno studio corrisponde alla ricerca.</span></p>'
+                    '<button type="button" data-guide-clear hidden>Azzera la ricerca</button></div></form>')
+        groups = ''.join(f'<section data-guide-group="{topics[label]}"><h3>'+escape(label)+'</h3>'+row(slugs)+'</section>'
                          for label,slugs in GROUPS.items() if any(s in books for s in slugs))
         content = heading+controls+'<div id="guide-results">'+groups+'</div>'
     else:

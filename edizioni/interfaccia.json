@@ -1383,5 +1383,50 @@
     "it": "Nessuna corrispondenza. Prova con una parte del cognome.",
     "en": "No matches. Try part of a surname.",
     "sl": "Ni zadetkov. Vpišite del priimka."
+  },
+  {
+    "it": "Argomento",
+    "en": "Topic",
+    "sl": "Tema"
+  },
+  {
+    "it": "Tutti gli argomenti",
+    "en": "All topics",
+    "sl": "Vse teme"
+  },
+  {
+    "it": "Materiali nello studio",
+    "en": "Materials in the guide",
+    "sl": "Gradivo v študiji"
+  },
+  {
+    "it": "Tutti i materiali",
+    "en": "All materials",
+    "sl": "Vse gradivo"
+  },
+  {
+    "it": "Documenti ingrandibili",
+    "en": "Zoomable documents",
+    "sl": "Dokumenti s povečavo"
+  },
+  {
+    "it": "Audio e video",
+    "en": "Audio and video",
+    "sl": "Zvočni in video posnetki"
+  },
+  {
+    "it": "Itinerari su carta",
+    "en": "Mapped journeys",
+    "sl": "Poti na zemljevidu"
+  },
+  {
+    "it": "Tabelle di confronto",
+    "en": "Comparison tables",
+    "sl": "Primerjalne preglednice"
+  },
+  {
+    "it": "Sei letture tematiche",
+    "en": "Six thematic readings",
+    "sl": "Šest tematskih branj"
   }
 ]
