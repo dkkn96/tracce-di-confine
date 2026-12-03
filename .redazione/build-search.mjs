@@ -52,6 +52,18 @@ function attrs(tag) {
   return found;
 }
 
+// Read the published wording, including the place names chosen for this edition.
+function readingPassages(html) {
+  const passages = [];
+  for (const match of html.matchAll(/<p\b([^>]*)>([\s\S]*?)<\/p>/giu)) {
+    const id = attrs(match[1]).id;
+    if (!id?.startsWith("passo-")) continue;
+    const text = htmlText(match[2].split('<span class="paragraph-citations">', 1)[0]);
+    if (text) passages.push({id, text});
+  }
+  return passages;
+}
+
 async function pageInfo(file) {
   const html = await readText(file);
   const meta = {};
@@ -183,7 +195,7 @@ async function assertTarget(href, lang) {
   const hashAt = href.indexOf("#");
   if (hashAt < 0) return;
   const hash = decodeURIComponent(href.slice(hashAt + 1));
-  if (filePart.startsWith("studi/") || filePart.startsWith("video/")) {
+  if (filePart.startsWith("studi/") || filePart.startsWith("video/") || filePart.startsWith("persone/")) {
     if (!anchorPages.has(file)) anchorPages.set(file, (await pageInfo(file)).ids);
     if (!anchorPages.get(file).has(hash)) throw new Error(`Missing page anchor ${href} (${lang})`);
   }
@@ -666,7 +678,24 @@ async function main() {
   }
 
   // Validate the contract and every generated destination before writing any index.
+  const passages = {};
   for (const lang of LANGS) {
+    const editionRoot = lang === "it" ? SITE : path.join(SITE, lang);
+    const destinations = new Set(indexes[lang].map(hit => hit.href));
+    const pages = new Set(indexes[lang].filter(hit => hit.kind === "person" || hit.kind === "study")
+      .map(hit => hit.href.split("#")[0]));
+    passages[lang] = {};
+    for (const page of pages) {
+      const rows = readingPassages(await readText(path.join(editionRoot, page)));
+      if (page.startsWith("persone/") && !rows.length) throw new Error(`Missing biography text: ${lang}/${page}`);
+      for (const row of rows) {
+        const chapter = row.id.slice("passo-".length).replace(/-\d+$/u, "");
+        const href = page.startsWith("persone/") ? page : page + "#" + chapter;
+        if (!destinations.has(href)) throw new Error(`Missing passage parent: ${lang}/${href}`);
+        await assertTarget(page + "#" + row.id, lang);
+        (passages[lang][href] ??= []).push(row);
+      }
+    }
     for (const hit of indexes[lang]) {
       if (hit.kind === "source" && (!Number.isInteger(hit.ref) || !hit.context)) throw new Error(`Missing reference in ${lang}: ${hit.title}`);
       const expected = hit.kind === "source" ? "context,detail,href,kind,ref,terms,title" : "detail,href,kind,terms,title";
@@ -679,7 +708,7 @@ async function main() {
   await mkdir(OUT, { recursive: true });
   for (const lang of LANGS) {
     const target = path.join(OUT, `indice-${lang}.js`);
-    const payload = JSON.stringify({ lang, hits: indexes[lang] });
+    const payload = JSON.stringify({ lang, hits: indexes[lang], passages: passages[lang] });
     await writeFile(target, `window.TRACCE_SEARCH_INDEX = ${payload};\n`, "utf8");
     await rm(path.join(OUT, `indice-${lang}.json`), { force: true });
     const byKind = Object.fromEntries([...KINDS].map(kind => [kind, indexes[lang].filter(hit => hit.kind === kind).length]));

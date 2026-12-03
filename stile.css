@@ -1227,6 +1227,14 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
 #search-results li{padding:.52rem 0}
 #search-results li a{display:inline-block;font-weight:650;text-decoration-thickness:1px;padding-block:.12rem}
 #search-results li p{font-size:.93rem;color:var(--mute);line-height:1.45}
+#search-results mark { background: #f5df9f; color: #182f2d; }
+p[id^="passo-"] { scroll-margin-top: 6rem; }
+p[id^="passo-"]:target {
+  box-shadow: -.4rem 0 0 -.15rem var(--green);
+  background: #f8edce;
+  color: #182f2d;
+  outline: .18rem solid #f8edce;
+}
 #search-results summary,.atlas-recent summary,.photo-recognition summary{cursor:pointer;color:var(--green);font-weight:650}
 #search-results summary{min-height:44px;padding:.65rem 0}
 #search-results .search-citations{margin-block:.15rem .3rem;font-size:.92rem}

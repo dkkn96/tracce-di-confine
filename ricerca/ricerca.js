@@ -53,11 +53,56 @@
     return points;
   }
 
+  // Keep short names and years distinct while allowing longer word stems.
+  function containsWord(paddedText, word) {
+    return paddedText.includes(" " + word + (word.length < 4 ? " " : ""));
+  }
+
+  function matchEntry(entry, phrase, words) {
+    const points = score(entry, phrase, words);
+    if (points) return {hit:entry.hit, score:points};
+    if (!entry.passages.length) return null;
+    const missing = words.filter(word => !entry.full.includes(word));
+    let best;
+    let relevance = 0;
+    for (const passage of entry.passages) {
+      if (!missing.every(word => containsWord(passage.folded, word))) continue;
+      const count = words.filter(word => containsWord(passage.folded, word)).length;
+      const weight = count + (passage.folded.includes(" " + phrase + " ") ? words.length : 0);
+      if (weight > relevance) {
+        best = passage;
+        relevance = weight;
+      }
+    }
+    if (!best) return null;
+    const href = entry.hit.href.split("#")[0] + "#" + best.id;
+    const hit = {...entry.hit, href, detail:best.text, words, focusWord:missing[0]};
+    return {hit, score:relevance / (2 * words.length + 1)};
+  }
+
+  function excerpt(hit) {
+    if (!hit.words) return element("p", hit.detail);
+    // Keep original spellings, punctuation and accents in the quotation.
+    const parts = hit.detail.split(/([\p{L}\p{M}\p{N}]+)/u);
+    const matches = (part, word) => containsWord(" " + fold(part) + " ", word);
+    const focus = parts.findIndex(part => matches(part, hit.focusWord));
+    const start = Math.max(0, focus - 26);
+    const end = start + 74;
+    const paragraph = element("p", start ? "… " : "");
+    for (const part of parts.slice(start, end)) {
+      paragraph.append(hit.words.some(word => matches(part, word)) ? element("mark", part) : part);
+    }
+    if (end < parts.length) paragraph.append("…");
+    return paragraph;
+  }
+
   async function getIndex() {
     if (!index) {
       index = new Promise((resolve, reject) => {
         const script = document.createElement("script");
-        script.src = new URL("indice-" + lang + ".js", scriptURL).href;
+        const indexURL = new URL("indice-" + lang + ".js", scriptURL);
+        indexURL.search = new URL(scriptURL).search;
+        script.src = indexURL.href;
         script.async = true;
         script.onload = () => {
           const data = window.TRACCE_SEARCH_INDEX;
@@ -67,7 +112,7 @@
             reject(new Error("Invalid search index"));
             return;
           }
-          resolve(data.hits);
+          resolve(data);
         };
         script.onerror = () => {
           script.remove();
@@ -75,7 +120,7 @@
           reject(new Error("Search index unavailable"));
         };
         document.head.append(script);
-      }).then(hits => {
+      }).then(({hits, passages = {}}) => {
         const citations = new Map();
         const entries = hits.map(hit => {
           const name = fold(hit.title);
@@ -85,7 +130,12 @@
             if (!citations.has(hit.ref)) citations.set(hit.ref, new Map());
             citations.get(hit.ref).set(hit.href, hit.context);
           }
-          return {hit, name, aliases, vocabulary, full: [name,vocabulary,fold(hit.detail),fold(hit.context || "")].join(" ")};
+          const rows = hit.kind === "person" || hit.kind === "study" ? passages[hit.href] || [] : [];
+          return {
+            hit, name, aliases, vocabulary,
+            full: [name,vocabulary,fold(hit.detail),fold(hit.context || "")].join(" "),
+            passages: rows.map(row => ({...row, folded:" " + fold(row.text) + " "}))
+          };
         });
         return {entries, citations};
       }).catch(error => { index = undefined; throw error; });
@@ -97,7 +147,7 @@
     const row = document.createElement("li");
     const link = element("a", hit.title);
     link.href = new URL(hit.href, edition);
-    row.append(link, element("p", hit.detail));
+    row.append(link, excerpt(hit));
     if (hit.citations?.size > 1) {
       const details = document.createElement("details");
       details.className = "search-citations";
@@ -173,8 +223,8 @@
     try {
       const {entries, citations} = await getIndex();
       if (id !== revision) return;
-      const matches = entries.map(entry => ({hit:entry.hit, score:score(entry, phrase, words)}))
-        .filter(match => match.score).sort((a,b) => b.score-a.score || a.hit.title.localeCompare(b.hit.title, lang));
+      const matches = entries.map(entry => matchEntry(entry, phrase, words))
+        .filter(Boolean).sort((a,b) => b.score-a.score || a.hit.title.localeCompare(b.hit.title, lang));
       const groups = new Map();
       const seenSources = new Set();
       let total = 0;

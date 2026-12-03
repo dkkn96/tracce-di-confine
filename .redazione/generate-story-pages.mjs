@@ -110,7 +110,7 @@ function staticArticle(id, person, canonical) {
   }
   const folio = (person.folio?.pages || []).map(stillImage).join("");
   const player = staticPlayer(sources[person.playerSource]);
-  const sections = person.sections.map((section,i) => `<section class="person-section"><h2>${escapeHtml(section.title)}</h2><p>${escapeHtml(section.text)}</p>${person.editorialImage?.section === i ? storyIllustration(person.editorialImage,escapeHtml) : ""}${paragraphReferences(section.refs)}</section>${i === 0 ? player : ""}`).join("\n");
+  const sections = person.sections.map((section,i) => `<section class="person-section"><h2>${escapeHtml(section.title)}</h2><p id="passo-${i+1}">${escapeHtml(section.text)}</p>${person.editorialImage?.section === i ? storyIllustration(person.editorialImage,escapeHtml) : ""}${paragraphReferences(section.refs)}</section>${i === 0 ? player : ""}`).join("\n");
   const record = person.record;
   const films = atlasVideosByRoute[`persone/${id}/index.html`] || [];
   const videoLinks = relatedFilmList(films,escapeHtml);

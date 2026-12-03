@@ -2087,8 +2087,22 @@ async function checkSourceSearch(browser, lang) {
     await chapter.click();
     await assertFragmentRoute(page, expected.pathname, expected.hash, 'Cited chapter');
     assert.equal(await page.locator(expected.hash).count(), 1);
+    await open(page, route + '?q=garb%C3%ADna');
+    const biography = page.locator('#search-results a[href*="antonia-e-maria-dalino/index.html#passo-2"]');
+    const study = page.locator('#search-results a[href*="wagna/index.html#passo-la-fermata-di-darda-2"]');
+    await biography.waitFor();
+    await study.waitFor();
+    assert.equal(await page.locator('#search-results mark').first().innerText(), 'Garbina');
+    await assertNoHorizontalOverflow(page, 'Paragraph matches', 375);
+    for (const link of [biography, study]) {
+      const passage = new URL(await link.getAttribute('href'), page.url());
+      await link.click();
+      await assertFragmentRoute(page, passage.pathname, passage.hash, 'Matching paragraph');
+      assert.match(await page.locator('p:target').innerText(), /Garbina/);
+      await page.goBack();
+    }
     assert.deepEqual(network.external, []);
-    return 'Source occurrences grouped, distinct scanned pages retained, chapter anchor reached';
+    return 'Grouped citations, scanned pages and direct links to matching passages in biographies and studies';
   } finally {
     await context.close();
   }

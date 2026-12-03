@@ -553,7 +553,10 @@ def chapters_page(data, names):
         paragraph_sources = c.get("paragraphSources")
         source_anchor_prefix = f'fonte-{data["id"]}-{c["id"]}-'
         if paragraph_sources is None:
-            paragraphs = "".join("<p>"+escape(line(p))+"</p>" for p in c["paragraphs"])
+            paragraphs = "".join(
+                f'<p id="passo-{c["id"]}-{index}">{escape(line(paragraph))}</p>'
+                for index, paragraph in enumerate(c["paragraphs"], 1)
+            )
         else:
             source_urls = [source["url"] for source in c["sources"]]
             valid_source_urls = all(
@@ -584,7 +587,8 @@ def chapters_page(data, names):
                         f'<span class="sr-only">Rimando alla fonte</span> <span>[{number}]</span></a>'
                     )
                 rendered_paragraphs.append(
-                    f'<p>{escape(line(paragraph))}<span class="paragraph-citations">{" ".join(citations)}</span></p>'
+                    f'<p id="passo-{c["id"]}-{index}">{escape(line(paragraph))}'
+                    f'<span class="paragraph-citations">{" ".join(citations)}</span></p>'
                 )
             paragraphs = "".join(rendered_paragraphs)
         if originals := c.get("originals"):
