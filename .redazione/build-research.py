@@ -15,13 +15,14 @@ BASE = "https://dkkn96.github.io/tracce-di-confine/"
 GROUPS = {
     "Famiglie e spostamenti": ("merna-cimitero", "torino-famiglie", "pola-buenos-aires", "bambini-esuli-di-pola", "gorizia-buenos-aires", "terremoto-breginj", "grado-profughi", "padriciano", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
     "Lavoro e città": ("ana-slavec", "servola-donne-del-pane", "anita-pittoni", "magajna-sciopero-primorski", "giro-pieris-1946", "isola-marija-stibilj", "narodni-dom", "pola-tempio-augusto-dopoguerra", "zara-in-fotografia", "operai-in-jugoslavia", "buccari-nuvole-e-terremoti", "scienza-sul-confine", "atelier-wulz", "trieste-e-le-maree", "gorizia-in-volo", "pescatori-del-carso", "tabacco-adriatico", "ferrovia", "saline-di-pirano", "corso-9", "savrinke", "servola", "san-giovanni", "miniere", "porti", "budapest"),
-    "Scuola e lingue": ("scuola-bilingue-di-speter", "pola-fotografie-di-scuola", "ita-rina", "pola-in-un-disco", "cecilia-seghizzi", "ana-vidovic-anka-i-stanko", "rovigno-canti-1877", "tomizza-e-materada", "carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
+    "Scuola e lingue": ("il-nome-di-san-pietro", "scuola-bilingue-di-speter", "pola-fotografie-di-scuola", "ita-rina", "pola-in-un-disco", "cecilia-seghizzi", "ana-vidovic-anka-i-stanko", "rovigno-canti-1877", "tomizza-e-materada", "carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
     "Guerra e persecuzioni": ("borovnica", "ospedale-franja", "rom-sinti-confine", "fiume-1813", "persecuzioni", "el-shatt"),
     "Leggere le fonti": ("una-piazza-due-stati", "versi-memorie-disegni", "censimento-1910", "confronti", "trattati", "archivi", "nomi", "lessico"),
 }
 ORDER = [slug for group in GROUPS.values() for slug in group]
 FEATURED = ("giro-pieris-1946", "gorizia-buenos-aires", "censimento-1910", "bambini-esuli-di-pola")
 HOME = {
+    "il-nome-di-san-pietro": ("1867–1899", "San Pietro al Natisone", "assets/speter-pf-122-740.webp"),
     "scuola-bilingue-di-speter": ("1977–2002", "San Pietro al Natisone", "assets/gruden-375-740.webp"),
     "merna-cimitero": ("1947–2025", "Merna", "assets/merna-2015-480.webp"),
     "borovnica": ("1945–1946", "Borovnica", "assets/locandine/nino-ceccarelli-borovnica-480.webp"),
@@ -699,7 +700,8 @@ def chapters_page(data, names):
                 if translation := entry.get("translation"):
                     if not original_lang:
                         raise ValueError(f'Translated excerpt needs a source language in {data["id"]}/{c["id"]}')
-                    reading = (f'<dd class="excerpt-translation" data-quote-reading="{original_lang}">'
+                    # A translated document can name an official historical spelling verbatim.
+                    reading = (f'<dd class="excerpt-translation" data-quote-reading="{original_lang}" data-original-names>'
                                f'{escape(line(translation))}</dd>')
                 pairs.append(f'<div><dt>{escape(line(entry["label"]))}</dt><dd{attrs}>{escape(line(entry["value"]))}</dd>{reading}</div>')
             note = f'<p class="comparison-note">{escape(line(c["evidenceNote"]))}</p>' if c.get("evidenceNote") else ""

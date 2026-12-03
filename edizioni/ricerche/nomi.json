@@ -3502,12 +3502,24 @@
         {
           "lang": "en",
           "name": "San Pietro al Natisone / Špeter"
+        },
+        {
+          "lang": "it",
+          "name": "San Pietro degli Schiavi"
+        },
+        {
+          "lang": "sl",
+          "name": "Šenpeter Slovenov"
+        },
+        {
+          "lang": "sl",
+          "name": "Šempeter"
         }
       ],
       "note": {
-        "it": "La scuola si presenta in italiano come istituto di San Pietro al Natisone e in sloveno come scuola di Špeter. Entrambe le forme permettono di ritrovare i materiali della stessa istituzione.",
-        "en": "The school gives its location as San Pietro al Natisone in Italian and Špeter in Slovene. Both names lead to material from the same institution.",
-        "sl": "Šola v slovenskem imenu uporablja Špeter, v italijanskem pa San Pietro al Natisone. Obe imeni vodita do gradiva iste ustanove."
+        "it": "Il decreto del 1869 collega San Pietro degli Schiavi a San Pietro al Natisone. Nell’indice del 1899 Simon Rutar affianca «Šempeter» e «Šenpeter Slovenov». Oggi la scuola bilingue usa San Pietro al Natisone e Špeter.",
+        "en": "The decree of 1869 links San Pietro degli Schiavi to San Pietro al Natisone. In his 1899 index Simon Rutar pairs “Šempeter” with “Šenpeter Slovenov”. Today the bilingual school uses San Pietro al Natisone and Špeter.",
+        "sl": "Odlok iz leta 1869 povezuje imeni San Pietro degli Schiavi in San Pietro al Natisone. Leta 1899 Simon Rutar v imeniku navaja obliki »Šempeter« in »Šenpeter Slovenov«. Danes dvojezična šola uporablja imeni Špeter in San Pietro al Natisone."
       },
       "sources": [
         {
@@ -3586,6 +3598,32 @@
             "en": "Article 12(5) of the law protecting the Slovene linguistic minority identifies the schools granted state status and their previous managing body.",
             "sl": "Peti odstavek 12. člena zaščitnega zakona za slovensko jezikovno manjšino navaja šoli, ki sta postali državni, in ustanovo, ki ju je prej upravljala."
           }
+        },
+        {
+          "title": "Regio decreto 7 gennaio 1869, n. 4820 · Gazzetta Ufficiale del Regno d’Italia, n. 44",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/1869/02/13/44/sg/pdf#page=1",
+          "by": "Gazzetta Ufficiale del Regno d’Italia",
+          "date": {
+            "it": "13 febbraio 1869",
+            "en": "13 February 1869",
+            "sl": "13. februar 1869"
+          },
+          "detail": {
+            "it": "Prima pagina, prima colonna, secondo decreto. Il preambolo cita il voto comunale. L’articolo unico autorizza il nome e la formula finale data il decreto a Firenze.",
+            "en": "Front page, first column, second decree. The preamble cites the council vote. The single article authorises the name. The closing formula gives the date and place of issue, Florence.",
+            "sl": "Prva stran, prvi stolpec, drugi odlok. Uvod navaja občinski sklep. Edini člen dovoljuje novo ime. Na koncu sta zapisana datum in kraj izdaje, Firence."
+          }
+        },
+        {
+          "title": "Beneška Slovenija · Krajevni imenik, str. 187",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf#page=201",
+          "by": "Simon Rutar",
+          "date": "1899",
+          "detail": {
+            "it": "Seconda colonna, in alto. Due forme slovene condividono una serie di rimandi, fra i quali la pagina 171.",
+            "en": "Top of the second column. Two Slovene forms share a set of references, including page 171.",
+            "sl": "Na vrhu drugega stolpca imata slovenski obliki skupne napotitve, med njimi stran 171."
+          }
         }
       ],
       "mapEntry": {
@@ -3594,20 +3632,23 @@
           "en": "Natisone / Nadiža valleys",
           "sl": "Nadiške doline"
         },
-        "years": "1978–2014",
+        "years": "1867–2014",
         "people": [
+          "luigi-secli",
+          "caterina-pigorini-beri",
+          "simon-rutar",
           "paolo-petricig",
           "ziva-gruden"
         ],
         "intro": {
-          "it": "Nel 1984 qui aprì una scuola dell’infanzia in italiano e sloveno. I bambini vi portavano le voci dei nonni registrate a casa nei paesi delle valli.",
-          "en": "A preschool teaching in Italian and Slovene opened here in 1984. Children brought in recordings of their grandparents made at home in the villages of the valleys.",
-          "sl": "Leta 1984 so tu odprli slovensko-italijanski vrtec. Otroci so vanj prinašali posnetke starih staršev, ki so jih naredili doma v vaseh Nadiških dolin."
+          "it": "Nel 1867 il consiglio chiede di dare al comune il nome del fiume. Più di un secolo dopo, in una scuola del paese, i bambini portano in classe registrazioni dei nonni e imparano in italiano e sloveno.",
+          "en": "In 1867 the council asks to name the municipality after its river. More than a century later, children at a local school bring in recordings of their grandparents and learn in Italian and Slovene.",
+          "sl": "Leta 1867 svet zaprosi za poimenovanje občine po reki. Več kot stoletje pozneje otroci v krajevni šoli prinašajo k pouku posnetke starih staršev in se učijo v slovenščini in italijanščini."
         },
         "text": {
-          "it": "Il punto indica il centro abitato. Dall’agenda di Paolo Petricig al saggio di Živa Gruden si possono seguire la nascita della scuola e il lavoro quotidiano delle educatrici.",
-          "en": "The marker locates the village. Paolo Petricig’s diary and Živa Gruden’s article trace the school’s beginnings and the teachers’ daily work.",
-          "sl": "Točka označuje naselje. Rokovnik Pavla Petričiča in članek Žive Gruden pripovedujeta o nastanku šole in vsakdanjem delu vzgojiteljic."
+          "it": "Il punto indica il centro abitato. Il verbale del consiglio e i materiali della scuola raccontano due momenti della storia delle lingue nelle valli.",
+          "en": "The marker locates the village. Council minutes and school records tell two episodes in the history of languages in the valleys.",
+          "sl": "Točka označuje naselje. Občinski zapisnik in šolsko gradivo osvetljujeta dve obdobji jezikovne zgodovine dolin."
         }
       }
     }

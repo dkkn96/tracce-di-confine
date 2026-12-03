@@ -1644,6 +1644,19 @@ async function checkGuideNavigation(browser, lang) {
     assert.equal(await results.count(), count);
     assert.equal(new URL(page.url()).search, '');
 
+    await input.fill('Senpeter Slovenov');
+    const history = page.locator('[data-guide-keywords][href*="il-nome-di-san-pietro"]:visible');
+    await history.click();
+    const decree = page.locator('#il-decreto [data-quote-reading]').last();
+    assert.match(await decree.textContent(), /San Pietro degli Schiavi.*San Pietro al Natisone/);
+    const sheet = page.locator('#documento-il-consiglio');
+    await page.locator('#il-consiglio .sheet-details a').first().click();
+    await sheet.locator('.facsimile-sheet.zoomed').waitFor();
+    const controls = sheet.locator('.sheet-controls');
+    const bottom = await page.locator('.chapter-jump summary').evaluate(el => el.getBoundingClientRect().bottom);
+    assert.ok(await controls.evaluate((el, edge) => el.getBoundingClientRect().top >= edge - 1, bottom));
+    await assertNoHorizontalOverflow(page, 'Council minutes', 320);
+
     const study = root + 'studi/merna-cimitero/index.html';
     await open(page, study + '#merna-ricordo-di-famiglia-e-confine');
     const menu = page.locator('.chapter-jump details');

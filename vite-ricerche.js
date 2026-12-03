@@ -1539,6 +1539,22 @@ const researchConnections = {
   ],
   "luoghi/speter": [
     {
+      "href": "studi/il-nome-di-san-pietro/index.html#il-consiglio",
+      "title": "Tredici nomi in testa al verbale"
+    },
+    {
+      "href": "studi/il-nome-di-san-pietro/index.html#il-decreto",
+      "title": "Quando cambia il nome ufficiale"
+    },
+    {
+      "href": "studi/il-nome-di-san-pietro/index.html#la-lettrice-italiana",
+      "title": "Dove finisce la citazione di Caterina Pigorini Beri"
+    },
+    {
+      "href": "studi/il-nome-di-san-pietro/index.html#il-lettore-sloveno",
+      "title": "Il verbo scelto da Simon Rutar"
+    },
+    {
       "href": "studi/scuola-bilingue-di-speter/index.html#agenda-di-petricig",
       "title": "Il centro scolastico nell’agenda di un maestro"
     },
@@ -1557,6 +1573,28 @@ const researchConnections = {
     {
       "href": "studi/nomi/index.html#speter",
       "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/luigi-secli": [
+    {
+      "href": "studi/il-nome-di-san-pietro/index.html#il-consiglio",
+      "title": "Tredici nomi in testa al verbale"
+    },
+    {
+      "href": "studi/il-nome-di-san-pietro/index.html#il-decreto",
+      "title": "Quando cambia il nome ufficiale"
+    }
+  ],
+  "vite/caterina-pigorini-beri": [
+    {
+      "href": "studi/il-nome-di-san-pietro/index.html#la-lettrice-italiana",
+      "title": "Dove finisce la citazione di Caterina Pigorini Beri"
+    }
+  ],
+  "vite/simon-rutar": [
+    {
+      "href": "studi/il-nome-di-san-pietro/index.html#il-lettore-sloveno",
+      "title": "Il verbo scelto da Simon Rutar"
     }
   ],
   "vite/paolo-petricig": [
@@ -2675,6 +2713,10 @@ const placeStudyGuides = {
   ],
   "speter": [
     {
+      "title": "Come San Pietro prese il nome del Natisone",
+      "href": "studi/il-nome-di-san-pietro/index.html#il-consiglio"
+    },
+    {
       "title": "Una scuola in due lingue nelle Valli del Natisone",
       "href": "studi/scuola-bilingue-di-speter/index.html#agenda-di-petricig"
     }
@@ -3013,7 +3055,10 @@ const researchPlaceNames = {
   "speter": [
     "San Pietro al Natisone",
     "Špeter",
-    "San Pietro al Natisone / Špeter"
+    "San Pietro al Natisone / Špeter",
+    "San Pietro degli Schiavi",
+    "Šenpeter Slovenov",
+    "Šempeter"
   ]
 };
 const researchStoryPlaceNames = {
@@ -3643,6 +3688,114 @@ const researchDocuments = [
       }
     ],
     "rightsNote": "Library of Congress, LC-DIG-ppmsc-09355. La scheda indica che non sono note restrizioni alla pubblicazione."
+  },
+  {
+    "id": "speter-pf-122",
+    "title": "Il verbale nella ristampa del 1892",
+    "date": "1892",
+    "plates": [
+      "studio-il-nome-di-san-pietro-il-consiglio"
+    ],
+    "sourceId": "ricerca-75895f86ad8a1f",
+    "topic": "Scuola e lingue",
+    "note": "Nella colonna di destra si leggono la data in lettere, i nomi dei consiglieri, la motivazione e il voto.",
+    "related": [
+      {
+        "href": "studi/il-nome-di-san-pietro/index.html#il-consiglio",
+        "label": "Tredici nomi in testa al verbale"
+      }
+    ],
+    "rightsNote": "Pubblico dominio. Pagina integrale dalla scansione su Wikimedia Commons, convertita in WebP."
+  },
+  {
+    "id": "speter-na-46",
+    "title": "Il taglio nell’elenco dei presenti",
+    "date": "1894",
+    "plates": [
+      "studio-il-nome-di-san-pietro-la-lettrice-italiana"
+    ],
+    "sourceId": "ricerca-99f6c2e9b5ec21",
+    "topic": "Scuola e lingue",
+    "note": "A metà pagina la data della seduta è seguita da un’abbreviazione. Nel capoverso successivo prende la parola il sindaco.",
+    "related": [
+      {
+        "href": "studi/il-nome-di-san-pietro/index.html#documento-la-lettrice-italiana",
+        "label": "Dove finisce la citazione di Caterina Pigorini Beri"
+      }
+    ],
+    "rightsNote": "Pubblico dominio. Pagina integrale dalla scansione su Wikimedia Commons, convertita in WebP."
+  },
+  {
+    "id": "speter-na-47",
+    "title": "La fine delle virgolette",
+    "date": "1894",
+    "plates": [
+      "studio-il-nome-di-san-pietro-speter-na-47"
+    ],
+    "sourceId": "ricerca-9ddb3b88aa9ea7",
+    "topic": "Scuola e lingue",
+    "note": "Alla frase sul voto unanime segue il commento della scrittrice sul confine orientale.",
+    "related": [
+      {
+        "href": "studi/il-nome-di-san-pietro/index.html#documento-speter-na-47",
+        "label": "Dove finisce la citazione di Caterina Pigorini Beri"
+      }
+    ],
+    "rightsNote": "Pubblico dominio. Pagina integrale dalla scansione su Wikimedia Commons, convertita in WebP."
+  },
+  {
+    "id": "speter-rut-171",
+    "title": "Il nome come sacrificio",
+    "date": "1899",
+    "plates": [
+      "studio-il-nome-di-san-pietro-il-lettore-sloveno"
+    ],
+    "sourceId": "ricerca-d8e8ce03fbf3d7",
+    "topic": "Scuola e lingue",
+    "note": "Nelle ultime tre righe del testo Rutar accosta la sua interpretazione alla decisione del consiglio.",
+    "related": [
+      {
+        "href": "studi/il-nome-di-san-pietro/index.html#documento-il-lettore-sloveno",
+        "label": "Il verbo scelto da Simon Rutar"
+      }
+    ],
+    "rightsNote": "Pubblico dominio. Pagina integrale dalla scansione su Wikimedia Commons, convertita in WebP."
+  },
+  {
+    "id": "speter-rut-172",
+    "title": "La seconda metà del nome",
+    "date": "1899",
+    "plates": [
+      "studio-il-nome-di-san-pietro-speter-rut-172"
+    ],
+    "sourceId": "ricerca-e2766df17fb680",
+    "topic": "Scuola e lingue",
+    "note": "La pagina comincia con la fine della parola Natisone. Subito dopo Rutar passa al sindaco del suo tempo.",
+    "related": [
+      {
+        "href": "studi/il-nome-di-san-pietro/index.html#documento-speter-rut-172",
+        "label": "Il verbo scelto da Simon Rutar"
+      }
+    ],
+    "rightsNote": "Pubblico dominio. Pagina integrale dalla scansione su Wikimedia Commons, convertita in WebP."
+  },
+  {
+    "id": "speter-rut-187",
+    "title": "Due nomi nell’indice dei luoghi",
+    "date": "1899",
+    "plates": [
+      "studio-il-nome-di-san-pietro-speter-rut-187"
+    ],
+    "sourceId": "ricerca-50c3ab0a5935bb",
+    "topic": "Scuola e lingue",
+    "note": "In alto a destra due varianti rimandano alle stesse pagine. L’ultimo numero è 171.",
+    "related": [
+      {
+        "href": "studi/il-nome-di-san-pietro/index.html#documento-speter-rut-187",
+        "label": "Il verbo scelto da Simon Rutar"
+      }
+    ],
+    "rightsNote": "Pubblico dominio. Pagina integrale dalla scansione su Wikimedia Commons, convertita in WebP."
   },
   {
     "id": "gruden-375",
@@ -5269,9 +5422,9 @@ const researchDocuments = [
     "link": "Apri la fonte",
     "localizedBy": true
   },
-  "ricerca-d30fd78d69341b": {
+  "ricerca-8fbfae016b3cb9": {
     "title": "Christian Massaro, “1947–1969: don Luciano Manzin racconta il Villaggio dell’Esule”",
-    "url": "https://www.cataledit.it/pbfl/borcsanroc.it/editoria/articoli/20210930_213510_id_52.pdf#page=3",
+    "url": "https://cataledit.borcsanroc.it/pbfl/editoria/articoli/20210930_213510_id_52.pdf#page=3",
     "by": "Christian Massaro, BorcSanRoc",
     "date": "2017",
     "origin": "BorcSanRoc 29 (2017), p. 3 del PDF: l’autore cita le cronache parrocchiali e data al 19 febbraio 1950 la consegna ufficiale delle chiavi delle prime case.",
@@ -5326,9 +5479,9 @@ const researchDocuments = [
     "origin": "La notizia ANVGD colloca l’incontro scolastico alla chiesa e all’oratorio di Campagnuzza, via Pola 20.",
     "link": "Apri la fonte"
   },
-  "ricerca-0fb601f5b00575": {
+  "ricerca-1e9741d525f632": {
     "title": "1947–1969: don Luciano Manzin racconta il Villaggio dell’Esule",
-    "url": "https://www.cataledit.it/pbfl/borcsanroc.it/editoria/articoli/20210930_213510_id_52.pdf",
+    "url": "https://cataledit.borcsanroc.it/pbfl/editoria/articoli/20210930_213510_id_52.pdf",
     "by": "Christian Massaro, Borc San Roc",
     "date": "2017, n. 29, pp. 20–25",
     "origin": "Christian Massaro, Borc San Roc, n. 29, 2017, pp. 20–25. Le cronache parrocchiali documentano una cappella provvisoria e riti anteriori alla chiesa attuale.",
@@ -9454,6 +9607,78 @@ const researchDocuments = [
     "origin": "Fiume, il molo, circa 1890–1900. Library of Congress, Prints and Photographs Division, Photochrom Prints, LC-DIG-ppmsc-09355. La biblioteca dichiara che non le sono note restrizioni alla pubblicazione.",
     "link": "Apri la fonte"
   },
+  "ricerca-75895f86ad8a1f": {
+    "title": "Perché si dice San Pietro al Natisone · Pagine friulane, V, 8, p. 122",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pagine_friulane_n._8_%281892%29_%28IA_Paginefriulanen.81892%29.pdf#page=10",
+    "by": "Pagine friulane",
+    "date": "30 ottobre 1892",
+    "origin": "Colonna destra. Il periodico trascrive il verbale del 28 maggio 1867, con i nomi dei presenti e le sottoscrizioni in caratteri di stampa. La data è scritta in lettere.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-5603050b2c87ab": {
+    "title": "Regio decreto 7 gennaio 1869, n. 4820 · Gazzetta Ufficiale del Regno d’Italia, n. 44",
+    "url": "https://www.gazzettaufficiale.it/eli/gu/1869/02/13/44/sg/pdf#page=1",
+    "by": "Gazzetta Ufficiale del Regno d’Italia",
+    "date": "13 febbraio 1869",
+    "origin": "Prima pagina, prima colonna, secondo decreto. Il preambolo cita il voto comunale. L’articolo unico autorizza il nome e la formula finale data il decreto a Firenze.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-99f6c2e9b5ec21": {
+    "title": "I nostri confini. Dagli Slavi ai Valdesi · Nuova Antologia, CXXXVIII, pp. 44–80",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Nuova_antologia_di_scienze%2C_lettere_ed_arti_%28IA_nuovaantologiadi138unse%29.pdf#page=50",
+    "by": "Caterina Pigorini Beri",
+    "date": "1894",
+    "origin": "Alle pp. 46–47 la scrittrice abbrevia il verbale e aggiunge un commento. A p. 44 cita Pagine friulane tra le letture. La firma si trova a p. 80.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-d8e8ce03fbf3d7": {
+    "title": "Beneška Slovenija · Slovenska zemlja III, Ljubljana, Matica Slovenska, str. 171–172",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf#page=185",
+    "by": "Simon Rutar",
+    "date": "1899",
+    "origin": "Alla fine di p. 171 Rutar scrive il vecchio nome in sloveno. Quello nuovo in italiano si legge a cavallo delle due pagine. La formula sul sacrificio è dell’autore.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f875a5f6ce3af8": {
+    "title": "Rutar, Simon (1851–1903) · Slovenska biografija",
+    "url": "https://www.slovenska-biografija.si/oseba/sbi529137/",
+    "by": "ZRC SAZU",
+    "date": "",
+    "origin": "Le voci biografiche ricostruiscono gli studi, l’insegnamento e il lavoro sulle regioni del Goriziano, di Trieste e dell’Istria.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-50c3ab0a5935bb": {
+    "title": "Beneška Slovenija · Krajevni imenik, str. 187",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf#page=201",
+    "by": "Simon Rutar",
+    "date": "1899",
+    "origin": "Seconda colonna, in alto. Due forme slovene condividono una serie di rimandi, fra i quali la pagina 171.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-fc8e316ecbb7b3": {
+    "title": "Pigorini Caterina · Dizionario biografico dei parmigiani",
+    "url": "https://www.parmaelasuastoria.it/it-IT/Dizionario-biografico--Piacentini-Pizzoni.aspx#:~:text=PIGORINI%20CATERINA",
+    "by": "Parma e la sua storia",
+    "date": "",
+    "origin": "Voce Pigorini Caterina. Formazione, insegnamento a Camerino, raccolte di tradizioni popolari e pubblicazioni.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9ddb3b88aa9ea7": {
+    "title": "I nostri confini. Dagli Slavi ai Valdesi · Nuova Antologia, CXXXVIII, pp. 44–80 · 47",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Nuova_antologia_di_scienze%2C_lettere_ed_arti_%28IA_nuovaantologiadi138unse%29.pdf#page=51",
+    "by": "Caterina Pigorini Beri",
+    "date": "1894",
+    "origin": "Alla frase sul voto unanime segue il commento della scrittrice sul confine orientale. Caterina Pigorini Beri, 1894, 47. Wikimedia Commons.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e2766df17fb680": {
+    "title": "Beneška Slovenija · Slovenska zemlja III, Ljubljana, Matica Slovenska, str. 171–172 · 172",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf#page=186",
+    "by": "Simon Rutar",
+    "date": "1899",
+    "origin": "La pagina comincia con la fine della parola Natisone. Subito dopo Rutar passa al sindaco del suo tempo. Simon Rutar, 1899, 172. Wikimedia Commons.",
+    "link": "Apri la fonte"
+  },
   "ricerca-ccceef6f48c006": {
     "title": "Rojstvo šole / Nascita di una scuola",
     "url": "https://www.icpetricig.edu.it/wp-content/uploads/2024/09/knjizica_40_obletnica.pdf#page=21",
@@ -11570,12 +11795,12 @@ const researchDocuments = [
     "link": "Apri la fonte",
     "localizedBy": true
   },
-  "ricerca-fec7cd5df1ca3f": {
+  "ricerca-3af53b5b5abd16": {
     "title": "„Ich war immer ein sehr wildes Kind.“ · Interview Ingeborg Hungerleider · Buddhismus in Österreich 01–03/2022",
-    "url": "https://buddhismus-austria.at/assets/OeBR-Magazine/oebr-zs-1-2022-tv.pdf#page=10",
+    "url": "https://web.archive.org/web/20260323051323id_/https://www.buddhismus-austria.at/assets/OeBR-Magazine/oebr-zs-1-2022-tv.pdf#page=10",
     "by": "Österreichische Buddhistische Religionsgesellschaft, intervista a Ingeborg Hungerleider",
-    "date": "Numero 01–03/2022 · intervista alle pp. 10–11",
-    "origin": "Q&A in tedesco, pp. 10–11 del PDF originale. Ingeborg dice: “Ich lernte ihn mit 12 Jahren kennen, wir wohnten im selben Haus” (“Lo conobbi a dodici anni; abitavamo nello stesso edificio”). È una testimonianza diretta di Ingeborg sul loro incontro e sulla casa condivisa a Shanghai, non sul porto d’imbarco né sul grammofono. La pagina citata non nomina l’intervistatore.",
+    "date": "Gennaio–marzo 2022, pp. 8–15, qui pp. 10–11",
+    "origin": "Ingeborg ricorda di avere conosciuto Fritz a dodici anni. In fondo a p. 10 comincia a descrivere come le due famiglie si dividevano i piani della casa a Shanghai. La risposta prosegue a p. 11. Intervista in tedesco, copia del fascicolo conservata da Internet Archive.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
@@ -11606,12 +11831,12 @@ const researchDocuments = [
     "link": "Apri la fonte",
     "localizedBy": true
   },
-  "ricerca-343780170c9519": {
+  "ricerca-2c4100ade93c95": {
     "title": "Porträt: Fritz Hungerleider · Buddhismus in Österreich 01–03/2022",
-    "url": "https://buddhismus-austria.at/assets/OeBR-Magazine/oebr-zs-1-2022-tv.pdf#page=15",
+    "url": "https://web.archive.org/web/20260323051323id_/https://www.buddhismus-austria.at/assets/OeBR-Magazine/oebr-zs-1-2022-tv.pdf#page=15",
     "by": "Österreichische Buddhistische Religionsgesellschaft",
-    "date": "Numero 01–03/2022 · p. 15",
-    "origin": "Il ritratto a p. 15 nomina per esteso “Fritz Hungerleider (1920–1998)” e riferisce che i genitori lo mandarono a Shanghai poco dopo l’Anschluss; inizialmente viaggiò solo e la famiglia arrivò dopo. È una ricostruzione biografica redazionale, in contrasto con la frase di von Lingen secondo cui fuggì insieme ai genitori. La pagina non identifica nave o porto d’imbarco.",
+    "date": "Gennaio–marzo 2022, pp. 15–16",
+    "origin": "Il ritratto a p. 15 nomina per esteso “Fritz Hungerleider (1920–1998)” e riferisce che i genitori lo mandarono a Shanghai poco dopo l’Anschluss; inizialmente viaggiò solo e la famiglia arrivò dopo. È una ricostruzione biografica redazionale, in contrasto con la frase di von Lingen secondo cui fuggì insieme ai genitori. La pagina non identifica nave o porto d’imbarco. Copia conservata da Internet Archive.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
@@ -16885,6 +17110,163 @@ const researchDocuments = [
       ]
     }
   },
+  "luigi-secli": {
+    "name": "Luigi Secli",
+    "placeId": "speter",
+    "otherPlaceIds": [],
+    "eraId": "impero",
+    "years": "1867–1869",
+    "place": "San Pietro al Natisone",
+    "headline": "Il sindaco che propose il nome del fiume",
+    "teaser": "Il nome di Luigi Secli compare due volte nella stessa colonna. In alto presiede la seduta. In basso sottoscrive la richiesta che cambierà il nome del suo comune.",
+    "sections": [
+      {
+        "title": "La seduta di primavera",
+        "text": "Il 28 maggio 1867 Secli siede con gli altri consiglieri nel consueto luogo delle adunanze. L’avviso di convocazione è stato scritto. Le sollecitazioni che dice di avere ricevuto dagli abitanti sono invece arrivate a voce. Nel verbale possiamo leggere come il sindaco le presenta ai colleghi.",
+        "refs": [
+          "ricerca-75895f86ad8a1f"
+        ]
+      },
+      {
+        "title": "La scelta del Natisone",
+        "text": "Secli vuole togliere dalla denominazione italiana il riferimento agli Schiavi. Nel suo ragionamento una comunità da poco entrata nel Regno d’Italia deve riconoscersi anche nelle parole usate dagli uffici. Il maggiore corso d’acqua del distretto gli offre un’alternativa. I presenti approvano la richiesta all’unanimità.",
+        "refs": [
+          "ricerca-75895f86ad8a1f"
+        ]
+      },
+      {
+        "title": "La risposta da Firenze",
+        "text": "Nel decreto del 7 gennaio 1869 il nome del sindaco scompare. A identificare la richiesta bastano il comune, la provincia e il giorno della seduta. Nel 1892 la pubblicazione del verbale restituisce i nomi di chi era nella sala. Rimangono anonimi gli abitanti di cui Secli si fece portavoce.",
+        "refs": [
+          "ricerca-5603050b2c87ab",
+          "ricerca-75895f86ad8a1f"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "La data in lettere",
+      "body": "Sotto l’intestazione si legge «sessantasette». Il decreto riporta la stessa data in cifre. Gli anni della scheda delimitano la vicenda documentata del sindaco.",
+      "refs": [
+        "ricerca-75895f86ad8a1f"
+      ]
+    },
+    "storyPeriod": {
+      "startYear": 1867,
+      "endYear": 1869
+    },
+    "plateId": "studio-il-nome-di-san-pietro-il-consiglio",
+    "shareImage": {
+      "src": "assets/speter-pf-122-740.webp",
+      "alt": "Nella colonna di destra si leggono la data in lettere, i nomi dei consiglieri, la motivazione e il voto."
+    }
+  },
+  "caterina-pigorini-beri": {
+    "name": "Caterina Pigorini Beri",
+    "placeId": "speter",
+    "otherPlaceIds": [],
+    "eraId": "impero",
+    "years": "1845–1924",
+    "place": "San Pietro al Natisone",
+    "headline": "Le virgolette di una viaggiatrice",
+    "teaser": "Per raccontare le frontiere italiane, Caterina Pigorini Beri porta i lettori della Nuova Antologia dentro una seduta comunale avvenuta ventisette anni prima. Sulla pagina si può seguire il suo lavoro di selezione.",
+    "sections": [
+      {
+        "title": "Dalle Marche alle Alpi",
+        "text": "Nata a Fontanellato, Pigorini lavorò nella formazione delle maestre a Camerino. Nelle Marche raccolse usanze e credenze popolari. Nel 1894 aprì il suo scritto sulle Alpi con una domanda politica su chi custodisse i confini dell’Italia. Fra le letture indicate in nota compare il periodico Pagine friulane.",
+        "refs": [
+          "ricerca-fc8e316ecbb7b3",
+          "ricerca-99f6c2e9b5ec21"
+        ]
+      },
+      {
+        "title": "Un elenco scompare",
+        "text": "Nel 1892 la rivista friulana aveva pubblicato il verbale con i nomi dei tredici presenti. Nella versione di Pigorini Beri quei nomi scompaiono. Rimane il discorso che giustifica l’italianità del distretto e rimane il voto unanime. Il lettore sente la voce del presidente senza incontrare il suo nome.",
+        "refs": [
+          "ricerca-75895f86ad8a1f",
+          "ricerca-99f6c2e9b5ec21"
+        ]
+      },
+      {
+        "title": "Due estremi delle Alpi",
+        "text": "Dopo il passo sul Natisone l’autrice passa ai valdesi e alle scuole del Piemonte. Accosta comunità di lingua e storia diverse per discutere la loro appartenenza allo Stato. Cinque anni più tardi Simon Rutar userà proprio il cambio di nome per misurare quanto era costata l’unificazione vista dalle valli slovene.",
+        "refs": [
+          "ricerca-99f6c2e9b5ec21",
+          "ricerca-d8e8ce03fbf3d7"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Una firma a pagina 80",
+      "body": "La scrittrice firma alla fine della puntata. Per riconoscere dove riprende la parola dopo il verbale basta tornare a p. 47 e cercare la chiusura delle virgolette.",
+      "refs": [
+        "ricerca-99f6c2e9b5ec21"
+      ]
+    },
+    "storyPeriod": {
+      "startYear": 1894,
+      "endYear": 1894
+    },
+    "plateId": "studio-il-nome-di-san-pietro-speter-na-47",
+    "shareImage": {
+      "src": "assets/speter-na-47-740.webp",
+      "alt": "Alla frase sul voto unanime segue il commento della scrittrice sul confine orientale."
+    }
+  },
+  "simon-rutar": {
+    "name": "Simon Rutar",
+    "placeId": "speter",
+    "otherPlaceIds": [],
+    "eraId": "impero",
+    "years": "1851–1903",
+    "place": "San Pietro al Natisone",
+    "headline": "Il paese che si ritrova nell’indice",
+    "teaser": "Nel 1899 Simon Rutar racconta la perdita di un nome. Sedici pagine dopo, nell’indice del suo libro, usa proprio quel nome per guidare il lettore.",
+    "sections": [
+      {
+        "title": "Un geografo scrive la storia delle valli",
+        "text": "Simon Rutar insegnò e scrisse di storia, geografia e archeologia. Ai lavori sul Goriziano, su Trieste e sull’Istria fece seguire nel 1899 un volume sulla Slavia veneta. A Lubiana la Matica Slovenska lo pubblicò come terza parte della collana Slovenska zemlja.",
+        "refs": [
+          "ricerca-f875a5f6ce3af8",
+          "ricerca-d8e8ce03fbf3d7"
+        ]
+      },
+      {
+        "title": "Il paese diventa il protagonista",
+        "text": "Nel capitolo sulla storia recente Rutar segue il tracciato del confine e si sofferma sugli archivi dispersi. Poi racconta che nel 1867 il paese sacrificò all’Italia persino il nome. Il soggetto della frase riunisce in una sola voce persone diverse. Nel verbale, invece, si distinguono il sindaco che parla e i consiglieri che votano.",
+        "refs": [
+          "ricerca-d8e8ce03fbf3d7",
+          "ricerca-75895f86ad8a1f"
+        ]
+      },
+      {
+        "title": "Come cercare lo stesso luogo",
+        "text": "Nell’indice Rutar affianca «Šempeter» e «Šenpeter Slovenov». Per cercare gli atti italiani servono anche San Pietro degli Schiavi e San Pietro al Natisone. Il decreto del 1869 li contiene entrambi nella stessa frase. Passare dall’indice al decreto permette di seguire lo stesso comune attraverso archivi in lingue diverse.",
+        "refs": [
+          "ricerca-50c3ab0a5935bb",
+          "ricerca-5603050b2c87ab"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Il rinvio a pagina 171",
+      "body": "Nella seconda colonna dell’indice, dopo le due forme slovene, l’ultimo numero rimanda al racconto del voto. La frase che riporta il nome italiano continua sulla pagina seguente.",
+      "refs": [
+        "ricerca-50c3ab0a5935bb"
+      ]
+    },
+    "storyPeriod": {
+      "startYear": 1899,
+      "endYear": 1899
+    },
+    "plateId": "studio-il-nome-di-san-pietro-il-lettore-sloveno",
+    "shareImage": {
+      "src": "assets/speter-rut-171-740.webp",
+      "alt": "Nelle ultime tre righe del testo Rutar accosta la sua interpretazione alla decisione del consiglio."
+    }
+  },
   "ziva-gruden": {
     "name": "Živa Gruden",
     "placeId": "speter",
@@ -18245,7 +18627,7 @@ const researchDocuments = [
         "title": "Un nome nei registri dei rifugiati",
         "text": "Il ritratto dell’ÖBR del 2022 identifica per esteso Fritz Hungerleider (1920–1998) e riferisce che, poco dopo l’Anschluss, i genitori lo mandarono a Shanghai prima da solo, raggiungendolo in seguito. Von Lingen scrive invece che Fritz fuggì con i genitori. Un registro alfabetico di rifugiati compilato a Shanghai nel 1944–1945 lo elenca come nato a Vienna nel 1920, ma non dà la data d’arrivo né il porto di partenza. Non è stato individuato un manifesto passeggeri o un biglietto individuale della partenza; manteniamo entrambe le versioni sulla sequenza familiare.",
         "refs": [
-          "ricerca-343780170c9519",
+          "ricerca-2c4100ade93c95",
           "ricerca-a41d48aa192e28",
           "ricerca-1ca9e66eac150b"
         ]
@@ -18263,7 +18645,7 @@ const researchDocuments = [
         "title": "Ingeborg, Shanghai e il ritorno",
         "text": "La testimonianza di Ingeborg pubblicata dall’ÖBR nel 2022 dice che conobbe Fritz a Shanghai a dodici anni e che abitavano nello stesso edificio; non parla del suo viaggio. Sul ritorno, l’indice NLI DAL-121 riporta Shanghai–Vienna e il Jewish Museum Vienna indica il 1947. La lista JDC n. 1319693, catalogata nel 1947, contiene una scansione di una pagina intestata “Shanghaiheimkehrer \"Marine Falcon\"” (“rimpatriati da Shanghai, Marine Falcon”): la riga “Hungerleider | Fritz | 5.1.1920 | O.B.” è seguita dalle righe di Ingeborg (16.12.1926) e Karoline Hungerleider (8.10.1888). La scheda JDC specifica origine Shanghai, destinazione Vienna e nave Marine Falcon; non dà giorno o mese del viaggio, e la destinazione Vienna non prova il porto di sbarco. Il codice “O.B.” non è interpretato qui. La nave corrisponde a von Lingen, p. 534, che colloca il viaggio nel gennaio 1947, ma lo stesso saggio a p. 533 colloca l’arrivo a Vienna nel novembre 1947 dopo un itinerario Shanghai–Genova e treno da Napoli; Pokorny indica il 1946. Il documento JDC conferma l’iscrizione di Fritz sulla Marine Falcon e il catalogo 1947, ma non risolve il mese; l’esatta cronologia resta aperta.",
         "refs": [
-          "ricerca-fec7cd5df1ca3f",
+          "ricerca-3af53b5b5abd16",
           "ricerca-730d391ee260c1",
           "ricerca-86383006776a8d",
           "ricerca-b4502bb1a88b02",
@@ -19379,6 +19761,102 @@ const researchDocuments = [
     "credit": "Library of Congress · Prints and Photographs Division",
     "sourceId": "ricerca-911de17ddc3edd",
     "nativeZoom": true
+  },
+  "studio-il-nome-di-san-pietro-il-consiglio": {
+    "src": "assets/speter-pf-122.webp",
+    "width": 2040,
+    "height": 3084,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pagine_friulane_n._8_%281892%29_%28IA_Paginefriulanen.81892%29.pdf#page=10",
+    "title": "Il verbale nella ristampa del 1892",
+    "alt": "Nella colonna di destra si leggono la data in lettere, i nomi dei consiglieri, la motivazione e il voto.",
+    "caption": "Nella colonna di destra si leggono la data in lettere, i nomi dei consiglieri, la motivazione e il voto. Pagine friulane, 1892, 122. Wikimedia Commons.",
+    "credit": "Pagine friulane",
+    "sourceId": "ricerca-75895f86ad8a1f",
+    "nativeZoom": true,
+    "license": {
+      "label": "Pubblico dominio e provenienza",
+      "url": "https://commons.wikimedia.org/wiki/File:Pagine_friulane_n._8_(1892)_(IA_Paginefriulanen.81892).pdf"
+    }
+  },
+  "studio-il-nome-di-san-pietro-la-lettrice-italiana": {
+    "src": "assets/speter-na-46.webp",
+    "width": 2040,
+    "height": 3330,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Nuova_antologia_di_scienze%2C_lettere_ed_arti_%28IA_nuovaantologiadi138unse%29.pdf#page=50",
+    "title": "Il taglio nell’elenco dei presenti",
+    "alt": "A metà pagina la data della seduta è seguita da un’abbreviazione. Nel capoverso successivo prende la parola il sindaco.",
+    "caption": "A metà pagina la data della seduta è seguita da un’abbreviazione. Nel capoverso successivo prende la parola il sindaco. Caterina Pigorini Beri, 1894, 46. Wikimedia Commons.",
+    "credit": "Caterina Pigorini Beri",
+    "sourceId": "ricerca-99f6c2e9b5ec21",
+    "nativeZoom": true,
+    "license": {
+      "label": "Pubblico dominio e provenienza",
+      "url": "https://commons.wikimedia.org/wiki/File:Nuova_antologia_di_scienze,_lettere_ed_arti_(IA_nuovaantologiadi138unse).pdf"
+    }
+  },
+  "studio-il-nome-di-san-pietro-speter-na-47": {
+    "src": "assets/speter-na-47.webp",
+    "width": 2040,
+    "height": 3330,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Nuova_antologia_di_scienze%2C_lettere_ed_arti_%28IA_nuovaantologiadi138unse%29.pdf#page=51",
+    "title": "La fine delle virgolette",
+    "alt": "Alla frase sul voto unanime segue il commento della scrittrice sul confine orientale.",
+    "caption": "Alla frase sul voto unanime segue il commento della scrittrice sul confine orientale. Caterina Pigorini Beri, 1894, 47. Wikimedia Commons.",
+    "credit": "Caterina Pigorini Beri",
+    "sourceId": "ricerca-9ddb3b88aa9ea7",
+    "nativeZoom": true,
+    "license": {
+      "label": "Pubblico dominio e provenienza",
+      "url": "https://commons.wikimedia.org/wiki/File:Nuova_antologia_di_scienze,_lettere_ed_arti_(IA_nuovaantologiadi138unse).pdf"
+    }
+  },
+  "studio-il-nome-di-san-pietro-il-lettore-sloveno": {
+    "src": "assets/speter-rut-171.webp",
+    "width": 2040,
+    "height": 3042,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf#page=185",
+    "title": "Il nome come sacrificio",
+    "alt": "Nelle ultime tre righe del testo Rutar accosta la sua interpretazione alla decisione del consiglio.",
+    "caption": "Nelle ultime tre righe del testo Rutar accosta la sua interpretazione alla decisione del consiglio. Simon Rutar, 1899, 171. Wikimedia Commons.",
+    "credit": "Simon Rutar",
+    "sourceId": "ricerca-d8e8ce03fbf3d7",
+    "nativeZoom": true,
+    "license": {
+      "label": "Pubblico dominio e provenienza",
+      "url": "https://commons.wikimedia.org/wiki/File:Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf"
+    }
+  },
+  "studio-il-nome-di-san-pietro-speter-rut-172": {
+    "src": "assets/speter-rut-172.webp",
+    "width": 2040,
+    "height": 3044,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf#page=186",
+    "title": "La seconda metà del nome",
+    "alt": "La pagina comincia con la fine della parola Natisone. Subito dopo Rutar passa al sindaco del suo tempo.",
+    "caption": "La pagina comincia con la fine della parola Natisone. Subito dopo Rutar passa al sindaco del suo tempo. Simon Rutar, 1899, 172. Wikimedia Commons.",
+    "credit": "Simon Rutar",
+    "sourceId": "ricerca-e2766df17fb680",
+    "nativeZoom": true,
+    "license": {
+      "label": "Pubblico dominio e provenienza",
+      "url": "https://commons.wikimedia.org/wiki/File:Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf"
+    }
+  },
+  "studio-il-nome-di-san-pietro-speter-rut-187": {
+    "src": "assets/speter-rut-187.webp",
+    "width": 2040,
+    "height": 3035,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf#page=201",
+    "title": "Due nomi nell’indice dei luoghi",
+    "alt": "In alto a destra due varianti rimandano alle stesse pagine. L’ultimo numero è 171.",
+    "caption": "In alto a destra due varianti rimandano alle stesse pagine. L’ultimo numero è 171. Simon Rutar, 1899, 187. Wikimedia Commons.",
+    "credit": "Simon Rutar",
+    "sourceId": "ricerca-50c3ab0a5935bb",
+    "nativeZoom": true,
+    "license": {
+      "label": "Pubblico dominio e provenienza",
+      "url": "https://commons.wikimedia.org/wiki/File:Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf"
+    }
   },
   "studio-scuola-bilingue-di-speter-le-voci-dei-nonni": {
     "src": "assets/gruden-375.webp",
@@ -20657,18 +21135,32 @@ const researchDocuments = [
   },
   "speter": {
     "region": "Valli del Natisone",
-    "years": "1978–2014",
-    "intro": "Nel 1984 qui aprì una scuola dell’infanzia in italiano e sloveno. I bambini vi portavano le voci dei nonni registrate a casa nei paesi delle valli.",
-    "text": "Il punto indica il centro abitato. Dall’agenda di Paolo Petricig al saggio di Živa Gruden si possono seguire la nascita della scuola e il lavoro quotidiano delle educatrici.",
+    "years": "1867–2014",
+    "intro": "Nel 1867 il consiglio chiede di dare al comune il nome del fiume. Più di un secolo dopo, in una scuola del paese, i bambini portano in classe registrazioni dei nonni e imparano in italiano e sloveno.",
+    "text": "Il punto indica il centro abitato. Il verbale del consiglio e i materiali della scuola raccontano due momenti della storia delle lingue nelle valli.",
     "name": "San Pietro al Natisone",
     "refs": [
       "ricerca-7402c59bc8e42e",
       "ricerca-05c32984e22447",
       "ricerca-c18798f9b38e00",
       "ricerca-9d948e3cf81898",
-      "ricerca-ba80ad29283aeb"
+      "ricerca-ba80ad29283aeb",
+      "ricerca-5603050b2c87ab",
+      "ricerca-50c3ab0a5935bb"
     ],
     "links": [
+      [
+        "vite/luigi-secli",
+        "Luigi Secli"
+      ],
+      [
+        "vite/caterina-pigorini-beri",
+        "Caterina Pigorini Beri"
+      ],
+      [
+        "vite/simon-rutar",
+        "Simon Rutar"
+      ],
       [
         "vite/paolo-petricig",
         "Paolo Petricig"
@@ -20789,6 +21281,40 @@ const researchDocuments = [
         "title": "Il Molo Sartorio e due date"
       },
       "trieste-e-le-maree-mareografo-1859"
+    ]
+  },
+  {
+    "before": "mandic-giornale",
+    "beforeWhen": null,
+    "sortDate": "1867-05-28",
+    "row": [
+      "28 maggio 1867",
+      "Un nome preso dal Natisone",
+      "Il consiglio presieduto da Luigi Secli vota la richiesta di cambiare il nome del comune in San Pietro al Natisone. Il decreto di autorizzazione arriverà nel 1869.",
+      "impero",
+      "ricerca-75895f86ad8a1f",
+      {
+        "href": "studi/il-nome-di-san-pietro/index.html#il-consiglio",
+        "title": "Tredici nomi in testa al verbale"
+      },
+      "il-nome-di-san-pietro-il-consiglio"
+    ]
+  },
+  {
+    "before": "mandic-giornale",
+    "beforeWhen": null,
+    "sortDate": "1869-01-07",
+    "row": [
+      "7 gennaio 1869",
+      "Il decreto per San Pietro al Natisone",
+      "Vittorio Emanuele II autorizza il comune di San Pietro degli Schiavi ad assumere il nome chiesto dal consiglio nel 1867. La Gazzetta pubblica il decreto il 13 febbraio.",
+      "impero",
+      "ricerca-5603050b2c87ab",
+      {
+        "href": "studi/il-nome-di-san-pietro/index.html#il-decreto",
+        "title": "Quando cambia il nome ufficiale"
+      },
+      "il-nome-di-san-pietro-il-decreto"
     ]
   },
   {

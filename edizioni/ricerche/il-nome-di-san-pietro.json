@@ -1,0 +1,1410 @@
+{
+  "id": "il-nome-di-san-pietro",
+  "publishedOn": "2026-12-03",
+  "title": {
+    "it": "Come San Pietro prese il nome del Natisone",
+    "en": "How San Pietro / Špeter took the river’s name",
+    "sl": "Kako je Špeter dobil ime po Nadiži"
+  },
+  "intro": {
+    "it": "Un sindaco propone di dare al comune il nome del fiume. Il re lo autorizza. A fine Ottocento Caterina Pigorini Beri e Simon Rutar rileggono quel voto da due parti diverse del confine. Nelle pagine che ci hanno lasciato si vede dove finisce il verbale e dove comincia il giudizio di chi scrive.",
+    "en": "A mayor proposes naming the municipality after its river. The king agrees. At the end of the nineteenth century Caterina Pigorini Beri and Simon Rutar look back at the vote from opposite sides of the border. Their pages show where the council record ends and interpretation begins.",
+    "sl": "Župan predlaga, naj občina dobi ime po reki. Kralj prošnjo odobri. Ob koncu devetnajstega stoletja se Caterina Pigorini Beri in Simon Rutar z različnih strani meje ozreta na glasovanje. Na njunih straneh lahko sledimo meji med zapisnikom in avtorsko razlago."
+  },
+  "chapters": [
+    {
+      "id": "il-consiglio",
+      "placeId": "speter",
+      "years": "1867",
+      "people": [
+        "luigi-secli"
+      ],
+      "title": {
+        "it": "Tredici nomi in testa al verbale",
+        "en": "Thirteen names at the head of the minutes",
+        "sl": "Trinajst imen na začetku zapisnika"
+      },
+      "paragraphs": [
+        {
+          "it": "Il 28 maggio 1867 Luigi Secli apre la seduta del consiglio di San Pietro degli Schiavi. È il primo dei tredici nomi nell’elenco dei presenti. Il comune è passato da pochi mesi al Regno d’Italia e il sindaco propone di prendere il nome dal fiume che attraversa le valli. Per farlo il consiglio deve chiedere un’autorizzazione.",
+          "en": "On 28 May 1867 Luigi Secli opens a meeting of the council of San Pietro degli Schiavi. His name heads the list of thirteen present. The municipality has been part of the Kingdom of Italy for a few months. The mayor proposes naming it after the river that runs through the valleys. The council must seek permission.",
+          "sl": "Luigi Secli 28. maja 1867 odpre sejo špetrskega občinskega sveta. Njegovo ime je prvo med trinajstimi navzočimi. Občina, uradno San Pietro degli Schiavi, že nekaj mesecev pripada Kraljevini Italiji. Župan predlaga, da bi jo poimenovali po reki, ki teče skozi doline. Svet mora za to zaprositi za dovoljenje."
+        },
+        {
+          "it": "Secli riferisce di avere ricevuto richieste a voce. Nel suo discorso il vecchio nome lascia nel linguaggio amministrativo una traccia che egli considera straniera. A sostegno del cambiamento attribuisce agli abitanti un’identità italiana e richiama la storia del distretto. È un argomento politico espresso a nome della popolazione. Delle singole richieste il testo tace persino i nomi.",
+          "en": "Secli reports receiving oral requests. In his account the old name leaves what he considers a foreign trace in official language. He invokes district history and describes the inhabitants as Italian. This is a political argument made on their behalf. The text gives no names for those who spoke to him.",
+          "sl": "Secli pove, da so se nanj ustno obrnili občani. V starem imenu vidi sled tujega izvora v uradnem jeziku. Sklicuje se na zgodovino okraja in prebivalcem pripisuje italijansko identiteto. Tako v njihovem imenu utemeljuje politično odločitev. Zapisnik ne navaja imen občanov, ki so se obrnili nanj."
+        },
+        {
+          "it": "Il voto è unanime fra i presenti. Venticinque anni dopo, Pagine friulane stampa il verbale. In fondo alla colonna compaiono le sottoscrizioni del sindaco, del consigliere anziano e di chi svolgeva le funzioni di segretario. Le vediamo nella composizione del tipografo.",
+          "en": "Those present vote unanimously. Twenty-five years later Pagine friulane prints the minutes. The names of the mayor, the senior councillor and the acting secretary appear at the foot of the column, set in type by the printer.",
+          "sl": "Navzoči glasujejo soglasno. Čez petindvajset let revija Pagine friulane objavi zapisnik. Na dnu stolpca so v tiskarskih črkah imena župana, starejšega svetnika in vršilca dolžnosti tajnika."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pagine_friulane_n._8_%281892%29_%28IA_Paginefriulanen.81892%29.pdf#page=10"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pagine_friulane_n._8_%281892%29_%28IA_Paginefriulanen.81892%29.pdf#page=10"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pagine_friulane_n._8_%281892%29_%28IA_Paginefriulanen.81892%29.pdf#page=10"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Perché si dice San Pietro al Natisone · Pagine friulane, V, 8, p. 122",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pagine_friulane_n._8_%281892%29_%28IA_Paginefriulanen.81892%29.pdf#page=10",
+          "by": "Pagine friulane",
+          "date": {
+            "it": "30 ottobre 1892",
+            "en": "30 October 1892",
+            "sl": "30. oktober 1892"
+          },
+          "detail": {
+            "it": "Colonna destra. Il periodico trascrive il verbale del 28 maggio 1867, con i nomi dei presenti e le sottoscrizioni in caratteri di stampa. La data è scritta in lettere.",
+            "en": "Right column. The journal prints the minutes of 28 May 1867, with the names of those present and the signatories in type. The year is spelt out.",
+            "sl": "Desni stolpec. Revija objavlja prepis zapisnika z dne 28. maja 1867. Imena navzočih in podpisnikov so natisnjena. Letnica je izpisana z besedo."
+          }
+        }
+      ],
+      "facsimile": {
+        "id": "speter-pf-122",
+        "src": "assets/speter-pf-122.webp",
+        "thumb": "assets/speter-pf-122-740.webp",
+        "thumbWidth": 740,
+        "width": 2040,
+        "height": 3084,
+        "showInline": true,
+        "title": {
+          "it": "Il verbale nella ristampa del 1892",
+          "en": "The minutes in print in 1892",
+          "sl": "Zapisnik v objavi iz leta 1892"
+        },
+        "pageLabel": "122",
+        "alt": {
+          "it": "Nella colonna di destra si leggono la data in lettere, i nomi dei consiglieri, la motivazione e il voto.",
+          "en": "The right column gives the date in words, the councillors’ names, the argument and the vote.",
+          "sl": "V desnem stolpcu so z besedo izpisana letnica, imena svetnikov, obrazložitev in izid glasovanja."
+        },
+        "caption": {
+          "it": "Nella colonna di destra si leggono la data in lettere, i nomi dei consiglieri, la motivazione e il voto. Pagine friulane, 1892, 122. Wikimedia Commons.",
+          "en": "The right column gives the date in words, the councillors’ names, the argument and the vote. Pagine friulane, 1892, 122. Wikimedia Commons.",
+          "sl": "V desnem stolpcu so z besedo izpisana letnica, imena svetnikov, obrazložitev in izid glasovanja. Pagine friulane, 1892, 122. Wikimedia Commons."
+        },
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pagine_friulane_n._8_%281892%29_%28IA_Paginefriulanen.81892%29.pdf#page=10",
+        "sourceLabel": {
+          "it": "Pagina nel volume digitalizzato",
+          "en": "Page in the digitised volume",
+          "sl": "Stran v digitaliziranem zvezku"
+        },
+        "details": [
+          {
+            "label": {
+              "it": "La data e i presenti",
+              "en": "Date and attendance",
+              "sl": "Datum in navzoči"
+            },
+            "rect": [
+              1110,
+              425,
+              876,
+              544
+            ]
+          },
+          {
+            "label": {
+              "it": "Le richieste a voce",
+              "en": "Oral requests",
+              "sl": "Ustne prošnje"
+            },
+            "rect": [
+              1110,
+              1194,
+              876,
+              328
+            ]
+          },
+          {
+            "label": {
+              "it": "Il voto e le firme a stampa",
+              "en": "Vote and printed names",
+              "sl": "Glasovanje in natisnjeni podpisi"
+            },
+            "rect": [
+              1104,
+              2334,
+              888,
+              518
+            ]
+          }
+        ],
+        "license": {
+          "it": "Pubblico dominio e provenienza",
+          "en": "Public domain and provenance",
+          "sl": "Javna domena in izvor"
+        },
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Pagine_friulane_n._8_(1892)_(IA_Paginefriulanen.81892).pdf",
+        "catalogue": {
+          "id": "speter-pf-122",
+          "title": {
+            "it": "Il verbale nella ristampa del 1892",
+            "en": "The minutes in print in 1892",
+            "sl": "Zapisnik v objavi iz leta 1892"
+          },
+          "originalTitle": "Perché si dice San Pietro al Natisone · Pagine friulane, V, 8, p. 122 · 122",
+          "by": "Pagine friulane",
+          "date": "1892",
+          "topic": "Scuola e lingue",
+          "note": {
+            "it": "Nella colonna di destra si leggono la data in lettere, i nomi dei consiglieri, la motivazione e il voto.",
+            "en": "The right column gives the date in words, the councillors’ names, the argument and the vote.",
+            "sl": "V desnem stolpcu so z besedo izpisana letnica, imena svetnikov, obrazložitev in izid glasovanja."
+          },
+          "rights": {
+            "it": "Pubblico dominio. Pagina integrale dalla scansione su Wikimedia Commons, convertita in WebP.",
+            "en": "Public domain. Full page from the scan on Wikimedia Commons, converted to WebP.",
+            "sl": "Javna domena. Cela stran iz digitalne kopije na Wikimedijini zbirki, pretvorjena v WebP."
+          },
+          "license": {
+            "it": "Pubblico dominio e provenienza",
+            "en": "Public domain and provenance",
+            "sl": "Javna domena in izvor"
+          },
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Pagine_friulane_n._8_(1892)_(IA_Paginefriulanen.81892).pdf"
+        },
+        "forPeople": [
+          "luigi-secli"
+        ],
+        "shareSrc": "assets/speter-pf-122-740.webp",
+        "shareAlt": {
+          "it": "Nella colonna di destra si leggono la data in lettere, i nomi dei consiglieri, la motivazione e il voto.",
+          "en": "The right column gives the date in words, the councillors’ names, the argument and the vote.",
+          "sl": "V desnem stolpcu so z besedo izpisana letnica, imena svetnikov, obrazložitev in izid glasovanja."
+        }
+      },
+      "timeline": {
+        "before": "mandic-giornale",
+        "sortDate": "1867-05-28",
+        "era": "impero",
+        "when": {
+          "it": "28 maggio 1867",
+          "en": "28 May 1867",
+          "sl": "28. maj 1867"
+        },
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pagine_friulane_n._8_%281892%29_%28IA_Paginefriulanen.81892%29.pdf#page=10",
+        "title": {
+          "it": "Un nome preso dal Natisone",
+          "en": "A name taken from the Natisone / Nadiža",
+          "sl": "Novo ime po Nadiži"
+        },
+        "description": {
+          "it": "Il consiglio presieduto da Luigi Secli vota la richiesta di cambiare il nome del comune in San Pietro al Natisone. Il decreto di autorizzazione arriverà nel 1869.",
+          "en": "Chaired by Luigi Secli, the council votes to request the name San Pietro al Natisone for the municipality now also known as Špeter. Royal approval follows in 1869.",
+          "sl": "Špetrski občinski svet pod predsedstvom Luigija Seclija izglasuje prošnjo za novo uradno ime »San Pietro al Natisone«. Kraljevi odlok ga dovoli leta 1869."
+        }
+      }
+    },
+    {
+      "id": "il-decreto",
+      "placeId": "speter",
+      "years": "1869",
+      "people": [
+        "luigi-secli"
+      ],
+      "title": {
+        "it": "Quando cambia il nome ufficiale",
+        "en": "When the official name changes",
+        "sl": "Kdaj se spremeni uradno ime"
+      },
+      "evidence": [
+        {
+          "label": {
+            "it": "La richiesta nel verbale del 1867",
+            "en": "Request recorded in the 1867 minutes",
+            "sl": "Prošnja v zapisniku iz leta 1867"
+          },
+          "originalLang": "it",
+          "value": "chiedere l’autorizzazione pel cangiamento di nome del Comune",
+          "translation": {
+            "it": "chiedere l’autorizzazione pel cangiamento di nome del Comune",
+            "en": "to seek permission to change the name of the municipality",
+            "sl": "zaprositi za dovoljenje za spremembo imena občine"
+          }
+        },
+        {
+          "label": {
+            "it": "Il decreto del 1869, articolo unico",
+            "en": "The single article of the 1869 decree",
+            "sl": "Edini člen odloka iz leta 1869"
+          },
+          "originalLang": "it",
+          "value": "È autorizzato il comune di San Pietro degli Schiavi ad assumere la denominazione di San Pietro al Natisone, giusta la deliberazione sovracitata.",
+          "translation": {
+            "it": "È autorizzato il comune di San Pietro degli Schiavi ad assumere la denominazione di San Pietro al Natisone, giusta la deliberazione sovracitata.",
+            "en": "The municipality of San Pietro degli Schiavi is authorised to take the name San Pietro al Natisone in accordance with the resolution cited above.",
+            "sl": "Občini San Pietro degli Schiavi se v skladu z zgoraj navedenim sklepom dovoli prevzeti ime San Pietro al Natisone."
+          }
+        }
+      ],
+      "evidenceNote": {
+        "it": "Nel passaggio dal comune al re cambia il verbo. I due estratti conservano i nomi italiani che figurano negli atti.",
+        "en": "The verb changes as the request passes from the council to the king. The extracts retain the Italian names used in the documents.",
+        "sl": "Ko prošnja pride od občine do kralja, se spremeni glagol. Odlomka ohranjata italijanski imeni iz listin."
+      },
+      "paragraphs": [
+        {
+          "it": "A Firenze, il 7 gennaio 1869, Vittorio Emanuele II autorizza il cambiamento. La Gazzetta pubblica il decreto n. 4820 il 13 febbraio. Nel preambolo compare per esteso la data del voto comunale. Chi legge soltanto l’anno 1867 in una storia locale può così risalire ai due passaggi della decisione.",
+          "en": "In Florence on 7 January 1869 Victor Emmanuel II authorises the change. The official gazette publishes decree 4820 on 13 February. Its preamble gives the full date of the council vote. This explains why a local history may date the same change to 1867.",
+          "sl": "V Firencah 7. januarja 1869 Viktor Emanuel II. dovoli spremembo. Uradni list 13. februarja objavi odlok št. 4820. V uvodu je zapisan natančen datum občinskega glasovanja. Tako lahko razumemo, zakaj krajevna zgodovina isto spremembo postavlja v leto 1867."
+        },
+        {
+          "it": "Il decreto indica come chiamare il comune negli atti italiani. Per sapere quali nomi continuavano a circolare occorre aprire anche i libri. A fine secolo una scrittrice italiana e uno storico sloveno tornano sullo stesso voto e scelgono parole molto diverse.",
+          "en": "The decree specifies how the municipality is to appear in Italian official records. Books show which other names stayed in circulation. At the end of the century an Italian writer and a Slovene historian return to the same vote in strikingly different terms.",
+          "sl": "Odlok določa ime občine v italijanskih uradnih listinah. Katere druge oblike so še krožile, pokažejo tudi knjige. Ob koncu stoletja se italijanska pisateljica in slovenski zgodovinar vsak s svojimi besedami vrneta k istemu glasovanju."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.gazzettaufficiale.it/eli/gu/1869/02/13/44/sg/pdf#page=1",
+          "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pagine_friulane_n._8_%281892%29_%28IA_Paginefriulanen.81892%29.pdf#page=10"
+        ],
+        [
+          "https://www.gazzettaufficiale.it/eli/gu/1869/02/13/44/sg/pdf#page=1",
+          "https://upload.wikimedia.org/wikipedia/commons/9/97/Nuova_antologia_di_scienze%2C_lettere_ed_arti_%28IA_nuovaantologiadi138unse%29.pdf#page=50",
+          "https://upload.wikimedia.org/wikipedia/commons/f/fb/Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf#page=185"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Regio decreto 7 gennaio 1869, n. 4820 · Gazzetta Ufficiale del Regno d’Italia, n. 44",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/1869/02/13/44/sg/pdf#page=1",
+          "by": "Gazzetta Ufficiale del Regno d’Italia",
+          "date": {
+            "it": "13 febbraio 1869",
+            "en": "13 February 1869",
+            "sl": "13. februar 1869"
+          },
+          "detail": {
+            "it": "Prima pagina, prima colonna, secondo decreto. Il preambolo cita il voto comunale. L’articolo unico autorizza il nome e la formula finale data il decreto a Firenze.",
+            "en": "Front page, first column, second decree. The preamble cites the council vote. The single article authorises the name. The closing formula gives the date and place of issue, Florence.",
+            "sl": "Prva stran, prvi stolpec, drugi odlok. Uvod navaja občinski sklep. Edini člen dovoljuje novo ime. Na koncu sta zapisana datum in kraj izdaje, Firence."
+          }
+        },
+        {
+          "title": "Perché si dice San Pietro al Natisone · Pagine friulane, V, 8, p. 122",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pagine_friulane_n._8_%281892%29_%28IA_Paginefriulanen.81892%29.pdf#page=10",
+          "by": "Pagine friulane",
+          "date": {
+            "it": "30 ottobre 1892",
+            "en": "30 October 1892",
+            "sl": "30. oktober 1892"
+          },
+          "detail": {
+            "it": "Colonna destra. Il periodico trascrive il verbale del 28 maggio 1867, con i nomi dei presenti e le sottoscrizioni in caratteri di stampa. La data è scritta in lettere.",
+            "en": "Right column. The journal prints the minutes of 28 May 1867, with the names of those present and the signatories in type. The year is spelt out.",
+            "sl": "Desni stolpec. Revija objavlja prepis zapisnika z dne 28. maja 1867. Imena navzočih in podpisnikov so natisnjena. Letnica je izpisana z besedo."
+          }
+        },
+        {
+          "title": "I nostri confini. Dagli Slavi ai Valdesi · Nuova Antologia, CXXXVIII, pp. 44–80",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Nuova_antologia_di_scienze%2C_lettere_ed_arti_%28IA_nuovaantologiadi138unse%29.pdf#page=50",
+          "by": "Caterina Pigorini Beri",
+          "date": "1894",
+          "detail": {
+            "it": "Alle pp. 46–47 la scrittrice abbrevia il verbale e aggiunge un commento. A p. 44 cita Pagine friulane tra le letture. La firma si trova a p. 80.",
+            "en": "On pp. 46–47 the writer abridges the minutes and adds a comment. She lists Pagine friulane among her readings on p. 44 and signs on p. 80.",
+            "sl": "Na str. 46–47 pisateljica skrajša zapisnik in ga komentira. Na str. 44 med branjem navaja revijo Pagine friulane. Podpis je na str. 80."
+          }
+        },
+        {
+          "title": "Beneška Slovenija · Slovenska zemlja III, Ljubljana, Matica Slovenska, str. 171–172",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf#page=185",
+          "by": "Simon Rutar",
+          "date": "1899",
+          "detail": {
+            "it": "Alla fine di p. 171 Rutar scrive il vecchio nome in sloveno. Quello nuovo in italiano si legge a cavallo delle due pagine. La formula sul sacrificio è dell’autore.",
+            "en": "At the foot of p. 171 Rutar gives the earlier name in Slovene. The new Italian name runs across the page break. The image of sacrifice is his own.",
+            "sl": "Na dnu str. 171 Rutar navede staro slovensko ime. Novo italijansko ime se nadaljuje na naslednji strani. O žrtvi govori avtor sam."
+          }
+        }
+      ],
+      "originals": [
+        {
+          "url": "https://www.gazzettaufficiale.it/eli/gu/1869/02/13/44/sg/pdf#page=1",
+          "label": {
+            "it": "Apri la prima pagina della Gazzetta",
+            "en": "Open the front page of the gazette",
+            "sl": "Odpri prvo stran uradnega lista"
+          },
+          "note": {
+            "it": "Prima colonna, sotto il numero 4820. Il decreto è lungo una ventina di righe.",
+            "en": "Look under number 4820 in the first column. The decree takes up about twenty lines.",
+            "sl": "V prvem stolpcu poiščite številko 4820. Odlok obsega približno dvajset vrstic."
+          }
+        }
+      ],
+      "timeline": {
+        "before": "mandic-giornale",
+        "sortDate": "1869-01-07",
+        "era": "impero",
+        "when": {
+          "it": "7 gennaio 1869",
+          "en": "7 January 1869",
+          "sl": "7. januar 1869"
+        },
+        "sourceUrl": "https://www.gazzettaufficiale.it/eli/gu/1869/02/13/44/sg/pdf#page=1",
+        "title": {
+          "it": "Il decreto per San Pietro al Natisone",
+          "en": "Royal approval for the new name of San Pietro / Špeter",
+          "sl": "Kraljevi odlok o imenu Špetra"
+        },
+        "description": {
+          "it": "Vittorio Emanuele II autorizza il comune di San Pietro degli Schiavi ad assumere il nome chiesto dal consiglio nel 1867. La Gazzetta pubblica il decreto il 13 febbraio.",
+          "en": "Victor Emmanuel II authorises the municipality to take the name San Pietro al Natisone, requested by the council in 1867. The decree appears in the gazette on 13 February.",
+          "sl": "Viktor Emanuel II. dovoli občini prevzeti ime »San Pietro al Natisone«, za katero je svet zaprosil leta 1867. Uradni list objavi odlok 13. februarja."
+        }
+      }
+    },
+    {
+      "id": "la-lettrice-italiana",
+      "placeId": "speter",
+      "years": "1894",
+      "people": [
+        "caterina-pigorini-beri"
+      ],
+      "title": {
+        "it": "Dove finisce la citazione di Caterina Pigorini Beri",
+        "en": "Where Caterina Pigorini Beri closes the quotation",
+        "sl": "Kje Caterina Pigorini Beri konča navedek"
+      },
+      "paragraphs": [
+        {
+          "it": "Nel 1894 Caterina Pigorini Beri mette il verbale all’inizio di un viaggio fra due estremità delle Alpi. Sulla Nuova Antologia passa dalle valli slovene del Friuli alle comunità valdesi del Piemonte. Le interessa come lingue e appartenenze diverse possano convivere entro i confini italiani.",
+          "en": "In 1894 Caterina Pigorini Beri places the minutes near the start of a journey between opposite ends of the Alps. Writing in Nuova Antologia, she moves from the Slovene valleys of Friuli to the Waldensian communities of Piedmont. She asks how different languages and allegiances can coexist within Italy.",
+          "sl": "Leta 1894 Caterina Pigorini Beri zapisnik uvrsti na začetek pripovedi o poti med dvema koncema Alp. V reviji Nuova Antologia preide od slovenskih dolin v Furlaniji do valdežanskih skupnosti v Piemontu. Zanima jo, kako lahko različni jeziki in pripadnosti sobivajo znotraj italijanskih meja."
+        },
+        {
+          "it": "Nell’edizione friulana del 1892 la lista dei consiglieri occupa diverse righe. A pagina 46 la scrittrice la salta con un «ecc.». Conserva invece per esteso la parte in cui il sindaco racconta il passato del distretto. Anche l’intestazione cambia. Nel 1892 porta già il nome nuovo, qui si legge quello vecchio.",
+          "en": "The 1892 printing devotes several lines to the councillors. On page 46 the writer passes over their names with an “etc.” but keeps the mayor’s account of the district’s past. Even the heading differs. The 1892 text already gives the new name, while hers uses the old one.",
+          "sl": "Objava iz leta 1892 nameni več vrstic svetnikom. Pisateljica na strani 46 njihova imena preskoči z okrajšavo »itd.«, ohrani pa županov prikaz preteklosti okraja. Razlikuje se tudi glava dokumenta. Leta 1892 je v njej že novo ime, v njenem zapisu pa staro."
+        },
+        {
+          "it": "A pagina 47 le virgolette si chiudono dopo l’unanimità del voto. Subito sotto, Pigorini Beri chiama queste terre «nostro baluardo orientale» e accusa alcuni sacerdoti oltreconfine di diffondere idee panslaviste. È il suo giudizio del 1894. Attribuirlo a Secli anticiperebbe di ventisette anni la voce della scrittrice.",
+          "en": "On page 47 the quotation ends after the unanimous vote. Immediately below, Pigorini Beri calls the area “our eastern bulwark” and accuses some priests across the border of spreading Pan-Slav ideas. These are her words in 1894. Attributing them to Secli would move her intervention back twenty-seven years.",
+          "sl": "Na strani 47 se navedek konča po soglasnem glasovanju. Takoj zatem Pigorini Beri te kraje imenuje »naš vzhodni branik« in nekaterim duhovnikom onkraj meje očita širjenje panslovanskih idej. To je njena sodba iz leta 1894. Če bi jo pripisali Secliju, bi pisateljičine besede prestavili za sedemindvajset let v preteklost."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/9/97/Nuova_antologia_di_scienze%2C_lettere_ed_arti_%28IA_nuovaantologiadi138unse%29.pdf#page=50"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/9/97/Nuova_antologia_di_scienze%2C_lettere_ed_arti_%28IA_nuovaantologiadi138unse%29.pdf#page=50",
+          "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pagine_friulane_n._8_%281892%29_%28IA_Paginefriulanen.81892%29.pdf#page=10"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/9/97/Nuova_antologia_di_scienze%2C_lettere_ed_arti_%28IA_nuovaantologiadi138unse%29.pdf#page=50",
+          "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pagine_friulane_n._8_%281892%29_%28IA_Paginefriulanen.81892%29.pdf#page=10"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "I nostri confini. Dagli Slavi ai Valdesi · Nuova Antologia, CXXXVIII, pp. 44–80",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Nuova_antologia_di_scienze%2C_lettere_ed_arti_%28IA_nuovaantologiadi138unse%29.pdf#page=50",
+          "by": "Caterina Pigorini Beri",
+          "date": "1894",
+          "detail": {
+            "it": "Alle pp. 46–47 la scrittrice abbrevia il verbale e aggiunge un commento. A p. 44 cita Pagine friulane tra le letture. La firma si trova a p. 80.",
+            "en": "On pp. 46–47 the writer abridges the minutes and adds a comment. She lists Pagine friulane among her readings on p. 44 and signs on p. 80.",
+            "sl": "Na str. 46–47 pisateljica skrajša zapisnik in ga komentira. Na str. 44 med branjem navaja revijo Pagine friulane. Podpis je na str. 80."
+          }
+        },
+        {
+          "title": "Perché si dice San Pietro al Natisone · Pagine friulane, V, 8, p. 122",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pagine_friulane_n._8_%281892%29_%28IA_Paginefriulanen.81892%29.pdf#page=10",
+          "by": "Pagine friulane",
+          "date": {
+            "it": "30 ottobre 1892",
+            "en": "30 October 1892",
+            "sl": "30. oktober 1892"
+          },
+          "detail": {
+            "it": "Colonna destra. Il periodico trascrive il verbale del 28 maggio 1867, con i nomi dei presenti e le sottoscrizioni in caratteri di stampa. La data è scritta in lettere.",
+            "en": "Right column. The journal prints the minutes of 28 May 1867, with the names of those present and the signatories in type. The year is spelt out.",
+            "sl": "Desni stolpec. Revija objavlja prepis zapisnika z dne 28. maja 1867. Imena navzočih in podpisnikov so natisnjena. Letnica je izpisana z besedo."
+          }
+        }
+      ],
+      "facsimile": {
+        "id": "speter-na-46",
+        "src": "assets/speter-na-46.webp",
+        "thumb": "assets/speter-na-46-740.webp",
+        "thumbWidth": 740,
+        "width": 2040,
+        "height": 3330,
+        "showInline": true,
+        "title": {
+          "it": "Il taglio nell’elenco dei presenti",
+          "en": "The omitted names",
+          "sl": "Izpuščena imena navzočih"
+        },
+        "pageLabel": "46",
+        "alt": {
+          "it": "A metà pagina la data della seduta è seguita da un’abbreviazione. Nel capoverso successivo prende la parola il sindaco.",
+          "en": "Halfway down the page an abbreviation follows the date and meeting place. The mayor speaks in the next paragraph.",
+          "sl": "Na sredini strani za datumom in krajem seje stoji okrajšava. V naslednjem odstavku spregovori župan."
+        },
+        "caption": {
+          "it": "A metà pagina la data della seduta è seguita da un’abbreviazione. Nel capoverso successivo prende la parola il sindaco. Caterina Pigorini Beri, 1894, 46. Wikimedia Commons.",
+          "en": "Halfway down the page an abbreviation follows the date and meeting place. The mayor speaks in the next paragraph. Caterina Pigorini Beri, 1894, 46. Wikimedia Commons.",
+          "sl": "Na sredini strani za datumom in krajem seje stoji okrajšava. V naslednjem odstavku spregovori župan. Caterina Pigorini Beri, 1894, 46. Wikimedia Commons."
+        },
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Nuova_antologia_di_scienze%2C_lettere_ed_arti_%28IA_nuovaantologiadi138unse%29.pdf#page=50",
+        "sourceLabel": {
+          "it": "Pagina nel volume digitalizzato",
+          "en": "Page in the digitised volume",
+          "sl": "Stran v digitaliziranem zvezku"
+        },
+        "details": [
+          {
+            "label": {
+              "it": "Intestazione e abbreviazione",
+              "en": "Heading and abbreviation",
+              "sl": "Glava in okrajšava"
+            },
+            "rect": [
+              252,
+              793,
+              1752,
+              472
+            ]
+          }
+        ],
+        "license": {
+          "it": "Pubblico dominio e provenienza",
+          "en": "Public domain and provenance",
+          "sl": "Javna domena in izvor"
+        },
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Nuova_antologia_di_scienze,_lettere_ed_arti_(IA_nuovaantologiadi138unse).pdf",
+        "catalogue": {
+          "id": "speter-na-46",
+          "title": {
+            "it": "Il taglio nell’elenco dei presenti",
+            "en": "The omitted names",
+            "sl": "Izpuščena imena navzočih"
+          },
+          "originalTitle": "I nostri confini. Dagli Slavi ai Valdesi · Nuova Antologia, CXXXVIII, pp. 44–80 · 46",
+          "by": "Caterina Pigorini Beri",
+          "date": "1894",
+          "topic": "Scuola e lingue",
+          "note": {
+            "it": "A metà pagina la data della seduta è seguita da un’abbreviazione. Nel capoverso successivo prende la parola il sindaco.",
+            "en": "Halfway down the page an abbreviation follows the date and meeting place. The mayor speaks in the next paragraph.",
+            "sl": "Na sredini strani za datumom in krajem seje stoji okrajšava. V naslednjem odstavku spregovori župan."
+          },
+          "rights": {
+            "it": "Pubblico dominio. Pagina integrale dalla scansione su Wikimedia Commons, convertita in WebP.",
+            "en": "Public domain. Full page from the scan on Wikimedia Commons, converted to WebP.",
+            "sl": "Javna domena. Cela stran iz digitalne kopije na Wikimedijini zbirki, pretvorjena v WebP."
+          },
+          "license": {
+            "it": "Pubblico dominio e provenienza",
+            "en": "Public domain and provenance",
+            "sl": "Javna domena in izvor"
+          },
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Nuova_antologia_di_scienze,_lettere_ed_arti_(IA_nuovaantologiadi138unse).pdf"
+        }
+      },
+      "additionalFacsimiles": [
+        {
+          "id": "speter-na-47",
+          "src": "assets/speter-na-47.webp",
+          "thumb": "assets/speter-na-47-740.webp",
+          "thumbWidth": 740,
+          "width": 2040,
+          "height": 3330,
+          "showInline": true,
+          "title": {
+            "it": "La fine delle virgolette",
+            "en": "The closing quotation mark",
+            "sl": "Konec navedka"
+          },
+          "pageLabel": "47",
+          "alt": {
+            "it": "Alla frase sul voto unanime segue il commento della scrittrice sul confine orientale.",
+            "en": "The sentence recording the unanimous vote is followed by the writer’s comment on the eastern border.",
+            "sl": "Stavku o soglasnem glasovanju sledi pisateljičin komentar o vzhodni meji."
+          },
+          "caption": {
+            "it": "Alla frase sul voto unanime segue il commento della scrittrice sul confine orientale. Caterina Pigorini Beri, 1894, 47. Wikimedia Commons.",
+            "en": "The sentence recording the unanimous vote is followed by the writer’s comment on the eastern border. Caterina Pigorini Beri, 1894, 47. Wikimedia Commons.",
+            "sl": "Stavku o soglasnem glasovanju sledi pisateljičin komentar o vzhodni meji. Caterina Pigorini Beri, 1894, 47. Wikimedia Commons."
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Nuova_antologia_di_scienze%2C_lettere_ed_arti_%28IA_nuovaantologiadi138unse%29.pdf#page=51",
+          "sourceLabel": {
+            "it": "Pagina nel volume digitalizzato",
+            "en": "Page in the digitised volume",
+            "sl": "Stran v digitaliziranem zvezku"
+          },
+          "details": [
+            {
+              "label": {
+                "it": "Dal voto al commento",
+                "en": "From vote to commentary",
+                "sl": "Od glasovanja do komentarja"
+              },
+              "rect": [
+                84,
+                631,
+                1724,
+                581
+              ]
+            }
+          ],
+          "license": {
+            "it": "Pubblico dominio e provenienza",
+            "en": "Public domain and provenance",
+            "sl": "Javna domena in izvor"
+          },
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Nuova_antologia_di_scienze,_lettere_ed_arti_(IA_nuovaantologiadi138unse).pdf",
+          "catalogue": {
+            "id": "speter-na-47",
+            "title": {
+              "it": "La fine delle virgolette",
+              "en": "The closing quotation mark",
+              "sl": "Konec navedka"
+            },
+            "originalTitle": "I nostri confini. Dagli Slavi ai Valdesi · Nuova Antologia, CXXXVIII, pp. 44–80 · 47",
+            "by": "Caterina Pigorini Beri",
+            "date": "1894",
+            "topic": "Scuola e lingue",
+            "note": {
+              "it": "Alla frase sul voto unanime segue il commento della scrittrice sul confine orientale.",
+              "en": "The sentence recording the unanimous vote is followed by the writer’s comment on the eastern border.",
+              "sl": "Stavku o soglasnem glasovanju sledi pisateljičin komentar o vzhodni meji."
+            },
+            "rights": {
+              "it": "Pubblico dominio. Pagina integrale dalla scansione su Wikimedia Commons, convertita in WebP.",
+              "en": "Public domain. Full page from the scan on Wikimedia Commons, converted to WebP.",
+              "sl": "Javna domena. Cela stran iz digitalne kopije na Wikimedijini zbirki, pretvorjena v WebP."
+            },
+            "license": {
+              "it": "Pubblico dominio e provenienza",
+              "en": "Public domain and provenance",
+              "sl": "Javna domena in izvor"
+            },
+            "licenseUrl": "https://commons.wikimedia.org/wiki/File:Nuova_antologia_di_scienze,_lettere_ed_arti_(IA_nuovaantologiadi138unse).pdf"
+          },
+          "forPeople": [
+            "caterina-pigorini-beri"
+          ],
+          "shareSrc": "assets/speter-na-47-740.webp",
+          "shareAlt": {
+            "it": "Alla frase sul voto unanime segue il commento della scrittrice sul confine orientale.",
+            "en": "The sentence recording the unanimous vote is followed by the writer’s comment on the eastern border.",
+            "sl": "Stavku o soglasnem glasovanju sledi pisateljičin komentar o vzhodni meji."
+          }
+        }
+      ]
+    },
+    {
+      "id": "il-lettore-sloveno",
+      "placeId": "speter",
+      "years": "1899",
+      "people": [
+        "simon-rutar"
+      ],
+      "title": {
+        "it": "Il verbo scelto da Simon Rutar",
+        "en": "Simon Rutar’s choice of verb",
+        "sl": "Glagol, ki ga izbere Simon Rutar"
+      },
+      "evidence": [
+        {
+          "label": {
+            "it": "Simon Rutar, 1899, p. 171",
+            "en": "Simon Rutar, 1899, p. 171",
+            "sl": "Simon Rutar, 1899, str. 171"
+          },
+          "originalLang": "sl",
+          "value": "Leta 1867 je žrtvoval glavni kraj Beneške Slovenije celo svoje ime zjedinjeni Italiji.",
+          "translation": {
+            "it": "Nel 1867 il centro principale della Slavia veneta sacrificò all’Italia unita persino il proprio nome.",
+            "en": "In 1867 the main town of Venetian Slovenia sacrificed even its name to united Italy.",
+            "sl": "Leta 1867 je žrtvoval glavni kraj Beneške Slovenije celo svoje ime zjedinjeni Italiji."
+          }
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Cinque anni dopo Pigorini Beri, lo storico e geografo Simon Rutar pubblica a Lubiana un volume sulla Slavia veneta. Nelle ultime righe di pagina 171 interpreta il cambiamento come un sacrificio. Fa del paese stesso il soggetto della frase. Solo nella riga successiva entra in scena il consiglio comunale.",
+          "en": "Five years after Pigorini Beri, historian and geographer Simon Rutar publishes a volume on Venetian Slovenia in Ljubljana. In the last lines of page 171 he describes the change as a sacrifice. The town itself is the subject of his sentence. The council enters only in the next line.",
+          "sl": "Pet let po objavi Pigorini Beri zgodovinar in geograf Simon Rutar v Ljubljani izda knjigo o Beneški Sloveniji. V zadnjih vrsticah strani 171 opiše preimenovanje kot žrtev. Osebek v njegovem stavku je sam kraj. Občinski svet nastopi šele v naslednji vrstici."
+        },
+        {
+          "it": "Per il nome precedente Rutar usa la forma slovena «Šenpeter Slovenov». Per quello nuovo passa all’italiano. La parola Natisone si spezza fra le pagine 171 e 172. Chi cerca il comune negli archivi italiani troverà nel decreto la coppia di nomi amministrativi, entrambi in italiano.",
+          "en": "Rutar uses the Slovene form “Šenpeter Slovenov” for the earlier name and switches to Italian for the new one. The word Natisone breaks across pages 171 and 172. For research in Italian archives, the decree supplies both official names in Italian.",
+          "sl": "Za staro ime Rutar uporabi slovensko obliko »Šenpeter Slovenov«, pri novem pa preide v italijanščino. Beseda Natisone se prelomi med stranema 171 in 172. Kdor išče občino v italijanskih arhivih, najde v odloku obe uradni italijanski imeni."
+        },
+        {
+          "it": "Nell’indice dei luoghi, a pagina 187, la ricerca si può fare a ritroso. Le forme «Šempeter» e «Šenpeter Slovenov» portano allo stesso elenco di pagine. Una è proprio la 171. Anche dopo la decisione amministrativa, nel libro sloveno si entra ancora dal nome precedente.",
+          "en": "The place index on page 187 offers a way back. The forms “Šempeter” and “Šenpeter Slovenov” point to the same list of pages. One is page 171. Long after the official change, the older name still guides readers through the Slovene book.",
+          "sl": "V krajevnem imeniku na strani 187 lahko pot prehodimo v nasprotni smeri. Obliki »Šempeter« in »Šenpeter Slovenov« vodita do istih strani. Med njimi je stran 171. Še dolgo po uradni spremembi starejše ime usmerja bralca po slovenski knjigi."
+        },
+        {
+          "it": "La data di Rutar coincide con il voto. Il decreto consente di precisare il passaggio successivo. Resta una domanda alla quale questi testi danno solo risposte indirette. Come chiamavano il paese le diverse famiglie, a casa, al mercato o davanti a un impiegato? Per ciascuna di quelle situazioni servirebbero altre voci.",
+          "en": "Rutar dates the change to the vote. The decree dates the next step. One question survives both accounts. What did different families call the place at home, at market or when speaking to a clerk? Each setting would require testimony of its own.",
+          "sl": "Rutarjeva letnica se ujema z glasovanjem. Odlok omogoča datiranje naslednjega koraka. Odprto ostaja vprašanje, kako so različne družine imenovale kraj doma, na tržnici ali pred uradnikom. Za vsako od teh okoliščin bi potrebovali še druga pričevanja."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/f/fb/Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf#page=185",
+          "https://www.slovenska-biografija.si/oseba/sbi529137/"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/f/fb/Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf#page=185",
+          "https://www.gazzettaufficiale.it/eli/gu/1869/02/13/44/sg/pdf#page=1"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/f/fb/Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf#page=201",
+          "https://upload.wikimedia.org/wikipedia/commons/f/fb/Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf#page=185"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/f/fb/Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf#page=185",
+          "https://www.gazzettaufficiale.it/eli/gu/1869/02/13/44/sg/pdf#page=1",
+          "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pagine_friulane_n._8_%281892%29_%28IA_Paginefriulanen.81892%29.pdf#page=10"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Beneška Slovenija · Slovenska zemlja III, Ljubljana, Matica Slovenska, str. 171–172",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf#page=185",
+          "by": "Simon Rutar",
+          "date": "1899",
+          "detail": {
+            "it": "Alla fine di p. 171 Rutar scrive il vecchio nome in sloveno. Quello nuovo in italiano si legge a cavallo delle due pagine. La formula sul sacrificio è dell’autore.",
+            "en": "At the foot of p. 171 Rutar gives the earlier name in Slovene. The new Italian name runs across the page break. The image of sacrifice is his own.",
+            "sl": "Na dnu str. 171 Rutar navede staro slovensko ime. Novo italijansko ime se nadaljuje na naslednji strani. O žrtvi govori avtor sam."
+          }
+        },
+        {
+          "title": "Rutar, Simon (1851–1903) · Slovenska biografija",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi529137/",
+          "by": "ZRC SAZU",
+          "date": "",
+          "detail": {
+            "it": "Le voci biografiche ricostruiscono gli studi, l’insegnamento e il lavoro sulle regioni del Goriziano, di Trieste e dell’Istria.",
+            "en": "The biographical entries trace his education, teaching and regional studies of the Gorizia area, Trieste and Istria.",
+            "sl": "Biografski gesli opisujeta šolanje, poučevanje ter raziskave Goriške, Trsta in Istre."
+          }
+        },
+        {
+          "title": "Regio decreto 7 gennaio 1869, n. 4820 · Gazzetta Ufficiale del Regno d’Italia, n. 44",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/1869/02/13/44/sg/pdf#page=1",
+          "by": "Gazzetta Ufficiale del Regno d’Italia",
+          "date": {
+            "it": "13 febbraio 1869",
+            "en": "13 February 1869",
+            "sl": "13. februar 1869"
+          },
+          "detail": {
+            "it": "Prima pagina, prima colonna, secondo decreto. Il preambolo cita il voto comunale. L’articolo unico autorizza il nome e la formula finale data il decreto a Firenze.",
+            "en": "Front page, first column, second decree. The preamble cites the council vote. The single article authorises the name. The closing formula gives the date and place of issue, Florence.",
+            "sl": "Prva stran, prvi stolpec, drugi odlok. Uvod navaja občinski sklep. Edini člen dovoljuje novo ime. Na koncu sta zapisana datum in kraj izdaje, Firence."
+          }
+        },
+        {
+          "title": "Perché si dice San Pietro al Natisone · Pagine friulane, V, 8, p. 122",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pagine_friulane_n._8_%281892%29_%28IA_Paginefriulanen.81892%29.pdf#page=10",
+          "by": "Pagine friulane",
+          "date": {
+            "it": "30 ottobre 1892",
+            "en": "30 October 1892",
+            "sl": "30. oktober 1892"
+          },
+          "detail": {
+            "it": "Colonna destra. Il periodico trascrive il verbale del 28 maggio 1867, con i nomi dei presenti e le sottoscrizioni in caratteri di stampa. La data è scritta in lettere.",
+            "en": "Right column. The journal prints the minutes of 28 May 1867, with the names of those present and the signatories in type. The year is spelt out.",
+            "sl": "Desni stolpec. Revija objavlja prepis zapisnika z dne 28. maja 1867. Imena navzočih in podpisnikov so natisnjena. Letnica je izpisana z besedo."
+          }
+        },
+        {
+          "title": "Beneška Slovenija · Krajevni imenik, str. 187",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf#page=201",
+          "by": "Simon Rutar",
+          "date": "1899",
+          "detail": {
+            "it": "Seconda colonna, in alto. Due forme slovene condividono una serie di rimandi, fra i quali la pagina 171.",
+            "en": "Top of the second column. Two Slovene forms share a set of references, including page 171.",
+            "sl": "Na vrhu drugega stolpca imata slovenski obliki skupne napotitve, med njimi stran 171."
+          }
+        }
+      ],
+      "facsimile": {
+        "id": "speter-rut-171",
+        "src": "assets/speter-rut-171.webp",
+        "thumb": "assets/speter-rut-171-740.webp",
+        "thumbWidth": 740,
+        "width": 2040,
+        "height": 3042,
+        "showInline": true,
+        "title": {
+          "it": "Il nome come sacrificio",
+          "en": "The name as a sacrifice",
+          "sl": "Ime kot žrtev"
+        },
+        "pageLabel": "171",
+        "alt": {
+          "it": "Nelle ultime tre righe del testo Rutar accosta la sua interpretazione alla decisione del consiglio.",
+          "en": "In the last three lines of the main text Rutar sets his interpretation beside the council decision.",
+          "sl": "V zadnjih treh vrsticah glavnega besedila Rutar ob svojo razlago postavi sklep sveta."
+        },
+        "caption": {
+          "it": "Nelle ultime tre righe del testo Rutar accosta la sua interpretazione alla decisione del consiglio. Simon Rutar, 1899, 171. Wikimedia Commons.",
+          "en": "In the last three lines of the main text Rutar sets his interpretation beside the council decision. Simon Rutar, 1899, 171. Wikimedia Commons.",
+          "sl": "V zadnjih treh vrsticah glavnega besedila Rutar ob svojo razlago postavi sklep sveta. Simon Rutar, 1899, 171. Wikimedia Commons."
+        },
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf#page=185",
+        "sourceLabel": {
+          "it": "Pagina nel volume digitalizzato",
+          "en": "Page in the digitised volume",
+          "sl": "Stran v digitaliziranem zvezku"
+        },
+        "details": [
+          {
+            "label": {
+              "it": "La frase sul sacrificio",
+              "en": "The sentence about sacrifice",
+              "sl": "Stavek o žrtvi"
+            },
+            "rect": [
+              150,
+              2532,
+              1618,
+              244
+            ]
+          }
+        ],
+        "license": {
+          "it": "Pubblico dominio e provenienza",
+          "en": "Public domain and provenance",
+          "sl": "Javna domena in izvor"
+        },
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf",
+        "catalogue": {
+          "id": "speter-rut-171",
+          "title": {
+            "it": "Il nome come sacrificio",
+            "en": "The name as a sacrifice",
+            "sl": "Ime kot žrtev"
+          },
+          "originalTitle": "Beneška Slovenija · Slovenska zemlja III, Ljubljana, Matica Slovenska, str. 171–172 · 171",
+          "by": "Simon Rutar",
+          "date": "1899",
+          "topic": "Scuola e lingue",
+          "note": {
+            "it": "Nelle ultime tre righe del testo Rutar accosta la sua interpretazione alla decisione del consiglio.",
+            "en": "In the last three lines of the main text Rutar sets his interpretation beside the council decision.",
+            "sl": "V zadnjih treh vrsticah glavnega besedila Rutar ob svojo razlago postavi sklep sveta."
+          },
+          "rights": {
+            "it": "Pubblico dominio. Pagina integrale dalla scansione su Wikimedia Commons, convertita in WebP.",
+            "en": "Public domain. Full page from the scan on Wikimedia Commons, converted to WebP.",
+            "sl": "Javna domena. Cela stran iz digitalne kopije na Wikimedijini zbirki, pretvorjena v WebP."
+          },
+          "license": {
+            "it": "Pubblico dominio e provenienza",
+            "en": "Public domain and provenance",
+            "sl": "Javna domena in izvor"
+          },
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf"
+        },
+        "forPeople": [
+          "simon-rutar"
+        ],
+        "shareSrc": "assets/speter-rut-171-740.webp",
+        "shareAlt": {
+          "it": "Nelle ultime tre righe del testo Rutar accosta la sua interpretazione alla decisione del consiglio.",
+          "en": "In the last three lines of the main text Rutar sets his interpretation beside the council decision.",
+          "sl": "V zadnjih treh vrsticah glavnega besedila Rutar ob svojo razlago postavi sklep sveta."
+        }
+      },
+      "additionalFacsimiles": [
+        {
+          "id": "speter-rut-172",
+          "src": "assets/speter-rut-172.webp",
+          "thumb": "assets/speter-rut-172-740.webp",
+          "thumbWidth": 740,
+          "width": 2040,
+          "height": 3044,
+          "showInline": true,
+          "title": {
+            "it": "La seconda metà del nome",
+            "en": "The rest of the name",
+            "sl": "Drugi del imena"
+          },
+          "pageLabel": "172",
+          "alt": {
+            "it": "La pagina comincia con la fine della parola Natisone. Subito dopo Rutar passa al sindaco del suo tempo.",
+            "en": "The page opens with the end of the word Natisone. Rutar then turns to the mayor of his own day.",
+            "sl": "Na začetku strani se konča beseda Natisone. Rutar se nato posveti županu svojega časa."
+          },
+          "caption": {
+            "it": "La pagina comincia con la fine della parola Natisone. Subito dopo Rutar passa al sindaco del suo tempo. Simon Rutar, 1899, 172. Wikimedia Commons.",
+            "en": "The page opens with the end of the word Natisone. Rutar then turns to the mayor of his own day. Simon Rutar, 1899, 172. Wikimedia Commons.",
+            "sl": "Na začetku strani se konča beseda Natisone. Rutar se nato posveti županu svojega časa. Simon Rutar, 1899, 172. Wikimedia Commons."
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf#page=186",
+          "sourceLabel": {
+            "it": "Pagina nel volume digitalizzato",
+            "en": "Page in the digitised volume",
+            "sl": "Stran v digitaliziranem zvezku"
+          },
+          "details": [
+            {
+              "label": {
+                "it": "La prima riga",
+                "en": "First line",
+                "sl": "Prva vrstica"
+              },
+              "rect": [
+                286,
+                324,
+                1601,
+                275
+              ]
+            }
+          ],
+          "license": {
+            "it": "Pubblico dominio e provenienza",
+            "en": "Public domain and provenance",
+            "sl": "Javna domena in izvor"
+          },
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf",
+          "catalogue": {
+            "id": "speter-rut-172",
+            "title": {
+              "it": "La seconda metà del nome",
+              "en": "The rest of the name",
+              "sl": "Drugi del imena"
+            },
+            "originalTitle": "Beneška Slovenija · Slovenska zemlja III, Ljubljana, Matica Slovenska, str. 171–172 · 172",
+            "by": "Simon Rutar",
+            "date": "1899",
+            "topic": "Scuola e lingue",
+            "note": {
+              "it": "La pagina comincia con la fine della parola Natisone. Subito dopo Rutar passa al sindaco del suo tempo.",
+              "en": "The page opens with the end of the word Natisone. Rutar then turns to the mayor of his own day.",
+              "sl": "Na začetku strani se konča beseda Natisone. Rutar se nato posveti županu svojega časa."
+            },
+            "rights": {
+              "it": "Pubblico dominio. Pagina integrale dalla scansione su Wikimedia Commons, convertita in WebP.",
+              "en": "Public domain. Full page from the scan on Wikimedia Commons, converted to WebP.",
+              "sl": "Javna domena. Cela stran iz digitalne kopije na Wikimedijini zbirki, pretvorjena v WebP."
+            },
+            "license": {
+              "it": "Pubblico dominio e provenienza",
+              "en": "Public domain and provenance",
+              "sl": "Javna domena in izvor"
+            },
+            "licenseUrl": "https://commons.wikimedia.org/wiki/File:Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf"
+          }
+        },
+        {
+          "id": "speter-rut-187",
+          "src": "assets/speter-rut-187.webp",
+          "thumb": "assets/speter-rut-187-740.webp",
+          "thumbWidth": 740,
+          "width": 2040,
+          "height": 3035,
+          "showInline": true,
+          "title": {
+            "it": "Due nomi nell’indice dei luoghi",
+            "en": "Two names in the place index",
+            "sl": "Dve imeni v krajevnem imeniku"
+          },
+          "pageLabel": "187",
+          "alt": {
+            "it": "In alto a destra due varianti rimandano alle stesse pagine. L’ultimo numero è 171.",
+            "en": "At the top right two spellings point to the same pages. The last number is 171.",
+            "sl": "Zgoraj desno dve različici napotujeta na iste strani. Zadnja številka je 171."
+          },
+          "caption": {
+            "it": "In alto a destra due varianti rimandano alle stesse pagine. L’ultimo numero è 171. Simon Rutar, 1899, 187. Wikimedia Commons.",
+            "en": "At the top right two spellings point to the same pages. The last number is 171. Simon Rutar, 1899, 187. Wikimedia Commons.",
+            "sl": "Zgoraj desno dve različici napotujeta na iste strani. Zadnja številka je 171. Simon Rutar, 1899, 187. Wikimedia Commons."
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf#page=201",
+          "sourceLabel": {
+            "it": "Pagina nel volume digitalizzato",
+            "en": "Page in the digitised volume",
+            "sl": "Stran v digitaliziranem zvezku"
+          },
+          "details": [
+            {
+              "label": {
+                "it": "La voce dell’indice",
+                "en": "The index entry",
+                "sl": "Geslo v imeniku"
+              },
+              "rect": [
+                1014,
+                396,
+                846,
+                228
+              ]
+            }
+          ],
+          "license": {
+            "it": "Pubblico dominio e provenienza",
+            "en": "Public domain and provenance",
+            "sl": "Javna domena in izvor"
+          },
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf",
+          "catalogue": {
+            "id": "speter-rut-187",
+            "title": {
+              "it": "Due nomi nell’indice dei luoghi",
+              "en": "Two names in the place index",
+              "sl": "Dve imeni v krajevnem imeniku"
+            },
+            "originalTitle": "Beneška Slovenija · Krajevni imenik, str. 187 · 187",
+            "by": "Simon Rutar",
+            "date": "1899",
+            "topic": "Scuola e lingue",
+            "note": {
+              "it": "In alto a destra due varianti rimandano alle stesse pagine. L’ultimo numero è 171.",
+              "en": "At the top right two spellings point to the same pages. The last number is 171.",
+              "sl": "Zgoraj desno dve različici napotujeta na iste strani. Zadnja številka je 171."
+            },
+            "rights": {
+              "it": "Pubblico dominio. Pagina integrale dalla scansione su Wikimedia Commons, convertita in WebP.",
+              "en": "Public domain. Full page from the scan on Wikimedia Commons, converted to WebP.",
+              "sl": "Javna domena. Cela stran iz digitalne kopije na Wikimedijini zbirki, pretvorjena v WebP."
+            },
+            "license": {
+              "it": "Pubblico dominio e provenienza",
+              "en": "Public domain and provenance",
+              "sl": "Javna domena in izvor"
+            },
+            "licenseUrl": "https://commons.wikimedia.org/wiki/File:Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf"
+          }
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "luigi-secli",
+      "name": "Luigi Secli",
+      "placeId": "speter",
+      "place": {
+        "it": "San Pietro al Natisone",
+        "en": "San Pietro al Natisone / Špeter",
+        "sl": "Špeter"
+      },
+      "era": "impero",
+      "when": "1867–1869",
+      "storyPeriod": {
+        "startYear": 1867,
+        "endYear": 1869
+      },
+      "publishedOn": "2026-12-03",
+      "title": {
+        "it": "Il sindaco che propose il nome del fiume",
+        "en": "The mayor who proposed the river’s name",
+        "sl": "Župan, ki je predlagal ime po reki"
+      },
+      "intro": {
+        "it": "Il nome di Luigi Secli compare due volte nella stessa colonna. In alto presiede la seduta. In basso sottoscrive la richiesta che cambierà il nome del suo comune.",
+        "en": "Luigi Secli’s name appears twice in one column. At the top he chairs a meeting. At the bottom he signs the request that will change the name of his municipality.",
+        "sl": "Ime Luigija Seclija se v istem stolpcu pojavi dvakrat. Na vrhu predseduje seji. Na dnu podpiše prošnjo, ki bo spremenila ime njegove občine."
+      },
+      "headings": [
+        {
+          "it": "La seduta di primavera",
+          "en": "The spring meeting",
+          "sl": "Spomladanska seja"
+        },
+        {
+          "it": "La scelta del Natisone",
+          "en": "Choosing the river",
+          "sl": "Izbira Nadiže"
+        },
+        {
+          "it": "La risposta da Firenze",
+          "en": "The answer from Florence",
+          "sl": "Odgovor iz Firenc"
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "La data in lettere",
+          "en": "The year in words",
+          "sl": "Letnica z besedo"
+        },
+        "body": {
+          "it": "Sotto l’intestazione si legge «sessantasette». Il decreto riporta la stessa data in cifre. Gli anni della scheda delimitano la vicenda documentata del sindaco.",
+          "en": "The heading is followed by the year in words, ending in “sixty-seven”. The decree gives the same date in figures. The years on this page cover the mayor’s documented role in the change.",
+          "sl": "Pod naslovom je letnica izpisana z besedo in se konča s »sedeminšestdeset«. Odlok navaja isti datum s številkami. Letnici v tej zgodbi označujeta dokumentirano obdobje županove vloge pri preimenovanju."
+        },
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pagine_friulane_n._8_%281892%29_%28IA_Paginefriulanen.81892%29.pdf#page=10"
+      },
+      "paragraphs": [
+        {
+          "it": "Il 28 maggio 1867 Secli siede con gli altri consiglieri nel consueto luogo delle adunanze. L’avviso di convocazione è stato scritto. Le sollecitazioni che dice di avere ricevuto dagli abitanti sono invece arrivate a voce. Nel verbale possiamo leggere come il sindaco le presenta ai colleghi.",
+          "en": "On 28 May 1867 Secli joins the other councillors at their usual meeting place. They have been summoned in writing. The requests he reports from residents reached him by word of mouth. The minutes preserve the way he presents them to his colleagues.",
+          "sl": "Secli se 28. maja 1867 z drugimi svetniki zbere na običajnem kraju sej. Sklic je bil pisen. Pobude občanov pa je župan po svojih besedah prejel ustno. Zapisnik ohranja način, kako jih je predstavil svetnikom."
+        },
+        {
+          "it": "Secli vuole togliere dalla denominazione italiana il riferimento agli Schiavi. Nel suo ragionamento una comunità da poco entrata nel Regno d’Italia deve riconoscersi anche nelle parole usate dagli uffici. Il maggiore corso d’acqua del distretto gli offre un’alternativa. I presenti approvano la richiesta all’unanimità.",
+          "en": "Secli wants to remove the reference to the Slavs in the official Italian name, San Pietro degli Schiavi. He argues that a community newly incorporated into Italy should see its allegiance reflected in the language of public offices. The district’s main river supplies an alternative. Those present agree unanimously to apply.",
+          "sl": "Secli želi iz uradnega italijanskega imena San Pietro degli Schiavi odstraniti omembo Slovanov. Meni, da mora biti pripadnost občine, ki je nedavno postala del Italije, vidna tudi v jeziku uradov. Drugo možnost mu ponudi največja reka v okraju. Navzoči prošnjo soglasno podprejo."
+        },
+        {
+          "it": "Nel decreto del 7 gennaio 1869 il nome del sindaco scompare. A identificare la richiesta bastano il comune, la provincia e il giorno della seduta. Nel 1892 la pubblicazione del verbale restituisce i nomi di chi era nella sala. Rimangono anonimi gli abitanti di cui Secli si fece portavoce.",
+          "en": "The mayor’s name disappears from the decree of 7 January 1869. The municipality, province and meeting date identify the request. Publication of the minutes in 1892 restores the names of those in the room. The residents for whom Secli spoke remain anonymous.",
+          "sl": "V odloku z dne 7. januarja 1869 županovo ime izgine. Za opredelitev prošnje zadoščajo občina, pokrajina in datum seje. Objava zapisnika leta 1892 razkrije imena navzočih v dvorani. Občani, v imenu katerih je govoril Secli, ostanejo anonimni."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pagine_friulane_n._8_%281892%29_%28IA_Paginefriulanen.81892%29.pdf#page=10"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pagine_friulane_n._8_%281892%29_%28IA_Paginefriulanen.81892%29.pdf#page=10"
+        ],
+        [
+          "https://www.gazzettaufficiale.it/eli/gu/1869/02/13/44/sg/pdf#page=1",
+          "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pagine_friulane_n._8_%281892%29_%28IA_Paginefriulanen.81892%29.pdf#page=10"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Perché si dice San Pietro al Natisone · Pagine friulane, V, 8, p. 122",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pagine_friulane_n._8_%281892%29_%28IA_Paginefriulanen.81892%29.pdf#page=10",
+          "by": "Pagine friulane",
+          "date": {
+            "it": "30 ottobre 1892",
+            "en": "30 October 1892",
+            "sl": "30. oktober 1892"
+          },
+          "detail": {
+            "it": "Colonna destra. Il periodico trascrive il verbale del 28 maggio 1867, con i nomi dei presenti e le sottoscrizioni in caratteri di stampa. La data è scritta in lettere.",
+            "en": "Right column. The journal prints the minutes of 28 May 1867, with the names of those present and the signatories in type. The year is spelt out.",
+            "sl": "Desni stolpec. Revija objavlja prepis zapisnika z dne 28. maja 1867. Imena navzočih in podpisnikov so natisnjena. Letnica je izpisana z besedo."
+          }
+        },
+        {
+          "title": "Regio decreto 7 gennaio 1869, n. 4820 · Gazzetta Ufficiale del Regno d’Italia, n. 44",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/1869/02/13/44/sg/pdf#page=1",
+          "by": "Gazzetta Ufficiale del Regno d’Italia",
+          "date": {
+            "it": "13 febbraio 1869",
+            "en": "13 February 1869",
+            "sl": "13. februar 1869"
+          },
+          "detail": {
+            "it": "Prima pagina, prima colonna, secondo decreto. Il preambolo cita il voto comunale. L’articolo unico autorizza il nome e la formula finale data il decreto a Firenze.",
+            "en": "Front page, first column, second decree. The preamble cites the council vote. The single article authorises the name. The closing formula gives the date and place of issue, Florence.",
+            "sl": "Prva stran, prvi stolpec, drugi odlok. Uvod navaja občinski sklep. Edini člen dovoljuje novo ime. Na koncu sta zapisana datum in kraj izdaje, Firence."
+          }
+        }
+      ]
+    },
+    {
+      "id": "caterina-pigorini-beri",
+      "name": "Caterina Pigorini Beri",
+      "placeId": "speter",
+      "place": {
+        "it": "San Pietro al Natisone",
+        "en": "San Pietro al Natisone / Špeter",
+        "sl": "Špeter"
+      },
+      "era": "impero",
+      "when": "1845–1924",
+      "storyPeriod": {
+        "startYear": 1894,
+        "endYear": 1894
+      },
+      "publishedOn": "2026-12-03",
+      "title": {
+        "it": "Le virgolette di una viaggiatrice",
+        "en": "A traveller’s quotation marks",
+        "sl": "Narekovaji popotnice"
+      },
+      "intro": {
+        "it": "Per raccontare le frontiere italiane, Caterina Pigorini Beri porta i lettori della Nuova Antologia dentro una seduta comunale avvenuta ventisette anni prima. Sulla pagina si può seguire il suo lavoro di selezione.",
+        "en": "Writing about Italy’s borders, Caterina Pigorini Beri takes readers of Nuova Antologia into a council meeting held twenty-seven years earlier. The printed page shows what she chose to keep.",
+        "sl": "Caterina Pigorini Beri v pripovedi o italijanskih mejah bralce revije Nuova Antologia popelje na občinsko sejo izpred sedemindvajsetih let. Na natisnjeni strani lahko sledimo njenemu izboru."
+      },
+      "headings": [
+        {
+          "it": "Dalle Marche alle Alpi",
+          "en": "From the Marche to the Alps",
+          "sl": "Od Mark do Alp"
+        },
+        {
+          "it": "Un elenco scompare",
+          "en": "A list disappears",
+          "sl": "Seznam izgine"
+        },
+        {
+          "it": "Due estremi delle Alpi",
+          "en": "Two ends of the Alps",
+          "sl": "Dva konca Alp"
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Una firma a pagina 80",
+          "en": "A signature on page 80",
+          "sl": "Podpis na strani 80"
+        },
+        "body": {
+          "it": "La scrittrice firma alla fine della puntata. Per riconoscere dove riprende la parola dopo il verbale basta tornare a p. 47 e cercare la chiusura delle virgolette.",
+          "en": "The writer signs at the end of the instalment. To see where her own voice resumes after the minutes, turn back to the closing quotation mark on p. 47.",
+          "sl": "Pisateljica se podpiše na koncu nadaljevanja. Na strani 47 zaključni narekovaj označuje mesto, kjer po zapisniku spet spregovori sama."
+        },
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Nuova_antologia_di_scienze%2C_lettere_ed_arti_%28IA_nuovaantologiadi138unse%29.pdf#page=50"
+      },
+      "paragraphs": [
+        {
+          "it": "Nata a Fontanellato, Pigorini lavorò nella formazione delle maestre a Camerino. Nelle Marche raccolse usanze e credenze popolari. Nel 1894 aprì il suo scritto sulle Alpi con una domanda politica su chi custodisse i confini dell’Italia. Fra le letture indicate in nota compare il periodico Pagine friulane.",
+          "en": "Born in Fontanellato, Pigorini worked in teacher training in Camerino and collected popular customs and beliefs in the Marche. In 1894 she opened her Alpine essay by asking who held the keys to Italy’s borders. Her first footnote includes the journal Pagine friulane.",
+          "sl": "Pigorini se je rodila v Fontanellatu. V Camerinu je sodelovala pri izobraževanju učiteljic, v Markah pa je zbirala ljudske običaje in verovanja. Leta 1894 je razpravo o Alpah začela z vprašanjem, kdo ima ključe italijanskih meja. V prvi opombi omenja revijo Pagine friulane."
+        },
+        {
+          "it": "Nel 1892 la rivista friulana aveva pubblicato il verbale con i nomi dei tredici presenti. Nella versione di Pigorini Beri quei nomi scompaiono. Rimane il discorso che giustifica l’italianità del distretto e rimane il voto unanime. Il lettore sente la voce del presidente senza incontrare il suo nome.",
+          "en": "In 1892 the Friulian journal printed the minutes with all thirteen names. Pigorini Beri omits them. She retains the case for the district’s Italian identity and the unanimous vote. Her readers hear the chair’s voice without learning his name.",
+          "sl": "Furlanska revija je leta 1892 objavila zapisnik z imeni trinajstih navzočih. Pigorini Beri jih izpusti. Ohrani utemeljitev italijanske pripadnosti okraja in soglasni sklep. Bralec sliši glas predsedujočega, njegovega imena pa ne izve."
+        },
+        {
+          "it": "Dopo il passo sul Natisone l’autrice passa ai valdesi e alle scuole del Piemonte. Accosta comunità di lingua e storia diverse per discutere la loro appartenenza allo Stato. Cinque anni più tardi Simon Rutar userà proprio il cambio di nome per misurare quanto era costata l’unificazione vista dalle valli slovene.",
+          "en": "After the passage on the Natisone, she turns to the Waldensians and schools in Piedmont. She sets communities with different languages and histories side by side to discuss their place in the state. Five years later Simon Rutar would use the very same change of name to gauge the cost of unification from the Slovene valleys.",
+          "sl": "Po odlomku o Nadiži se avtorica obrne k valdežanom in šolam v Piemontu. Skupnosti z različnimi jeziki in zgodovino postavi drugo ob drugo ter razpravlja o njihovi pripadnosti državi. Pet let pozneje bo Simon Rutar z istim preimenovanjem ponazoril ceno združitve iz zornega kota slovenskih dolin."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.parmaelasuastoria.it/it-IT/Dizionario-biografico--Piacentini-Pizzoni.aspx#:~:text=PIGORINI%20CATERINA",
+          "https://upload.wikimedia.org/wikipedia/commons/9/97/Nuova_antologia_di_scienze%2C_lettere_ed_arti_%28IA_nuovaantologiadi138unse%29.pdf#page=50"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pagine_friulane_n._8_%281892%29_%28IA_Paginefriulanen.81892%29.pdf#page=10",
+          "https://upload.wikimedia.org/wikipedia/commons/9/97/Nuova_antologia_di_scienze%2C_lettere_ed_arti_%28IA_nuovaantologiadi138unse%29.pdf#page=50"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/9/97/Nuova_antologia_di_scienze%2C_lettere_ed_arti_%28IA_nuovaantologiadi138unse%29.pdf#page=50",
+          "https://upload.wikimedia.org/wikipedia/commons/f/fb/Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf#page=185"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Pigorini Caterina · Dizionario biografico dei parmigiani",
+          "url": "https://www.parmaelasuastoria.it/it-IT/Dizionario-biografico--Piacentini-Pizzoni.aspx#:~:text=PIGORINI%20CATERINA",
+          "by": "Parma e la sua storia",
+          "date": "",
+          "detail": {
+            "it": "Voce Pigorini Caterina. Formazione, insegnamento a Camerino, raccolte di tradizioni popolari e pubblicazioni.",
+            "en": "Entry for Pigorini Caterina. Education, teaching in Camerino, collections of folk traditions and publications.",
+            "sl": "Geslo Pigorini Caterina opisuje izobraževanje, poučevanje v Camerinu, zbiranje ljudskega izročila in objave."
+          }
+        },
+        {
+          "title": "I nostri confini. Dagli Slavi ai Valdesi · Nuova Antologia, CXXXVIII, pp. 44–80",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Nuova_antologia_di_scienze%2C_lettere_ed_arti_%28IA_nuovaantologiadi138unse%29.pdf#page=50",
+          "by": "Caterina Pigorini Beri",
+          "date": "1894",
+          "detail": {
+            "it": "Alle pp. 46–47 la scrittrice abbrevia il verbale e aggiunge un commento. A p. 44 cita Pagine friulane tra le letture. La firma si trova a p. 80.",
+            "en": "On pp. 46–47 the writer abridges the minutes and adds a comment. She lists Pagine friulane among her readings on p. 44 and signs on p. 80.",
+            "sl": "Na str. 46–47 pisateljica skrajša zapisnik in ga komentira. Na str. 44 med branjem navaja revijo Pagine friulane. Podpis je na str. 80."
+          }
+        },
+        {
+          "title": "Perché si dice San Pietro al Natisone · Pagine friulane, V, 8, p. 122",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pagine_friulane_n._8_%281892%29_%28IA_Paginefriulanen.81892%29.pdf#page=10",
+          "by": "Pagine friulane",
+          "date": {
+            "it": "30 ottobre 1892",
+            "en": "30 October 1892",
+            "sl": "30. oktober 1892"
+          },
+          "detail": {
+            "it": "Colonna destra. Il periodico trascrive il verbale del 28 maggio 1867, con i nomi dei presenti e le sottoscrizioni in caratteri di stampa. La data è scritta in lettere.",
+            "en": "Right column. The journal prints the minutes of 28 May 1867, with the names of those present and the signatories in type. The year is spelt out.",
+            "sl": "Desni stolpec. Revija objavlja prepis zapisnika z dne 28. maja 1867. Imena navzočih in podpisnikov so natisnjena. Letnica je izpisana z besedo."
+          }
+        },
+        {
+          "title": "Beneška Slovenija · Slovenska zemlja III, Ljubljana, Matica Slovenska, str. 171–172",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf#page=185",
+          "by": "Simon Rutar",
+          "date": "1899",
+          "detail": {
+            "it": "Alla fine di p. 171 Rutar scrive il vecchio nome in sloveno. Quello nuovo in italiano si legge a cavallo delle due pagine. La formula sul sacrificio è dell’autore.",
+            "en": "At the foot of p. 171 Rutar gives the earlier name in Slovene. The new Italian name runs across the page break. The image of sacrifice is his own.",
+            "sl": "Na dnu str. 171 Rutar navede staro slovensko ime. Novo italijansko ime se nadaljuje na naslednji strani. O žrtvi govori avtor sam."
+          }
+        }
+      ]
+    },
+    {
+      "id": "simon-rutar",
+      "name": "Simon Rutar",
+      "placeId": "speter",
+      "place": {
+        "it": "San Pietro al Natisone",
+        "en": "San Pietro al Natisone / Špeter",
+        "sl": "Špeter"
+      },
+      "era": "impero",
+      "when": "1851–1903",
+      "storyPeriod": {
+        "startYear": 1899,
+        "endYear": 1899
+      },
+      "publishedOn": "2026-12-03",
+      "title": {
+        "it": "Il paese che si ritrova nell’indice",
+        "en": "The town in the index",
+        "sl": "Kraj v imeniku"
+      },
+      "intro": {
+        "it": "Nel 1899 Simon Rutar racconta la perdita di un nome. Sedici pagine dopo, nell’indice del suo libro, usa proprio quel nome per guidare il lettore.",
+        "en": "In 1899 Simon Rutar tells the story of a lost name. Sixteen pages later, in the index of his book, he uses that very name to guide the reader.",
+        "sl": "Leta 1899 Simon Rutar pripoveduje o izgubi imena. Šestnajst strani pozneje v imeniku svoje knjige prav s tem imenom usmerja bralca."
+      },
+      "headings": [
+        {
+          "it": "Un geografo scrive la storia delle valli",
+          "en": "A geographer writes the history of the valleys",
+          "sl": "Geograf piše zgodovino dolin"
+        },
+        {
+          "it": "Il paese diventa il protagonista",
+          "en": "The town takes centre stage",
+          "sl": "Kraj v glavni vlogi"
+        },
+        {
+          "it": "Come cercare lo stesso luogo",
+          "en": "Finding the same place",
+          "sl": "Kako najti isti kraj"
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Il rinvio a pagina 171",
+          "en": "The reference to page 171",
+          "sl": "Napotitev na stran 171"
+        },
+        "body": {
+          "it": "Nella seconda colonna dell’indice, dopo le due forme slovene, l’ultimo numero rimanda al racconto del voto. La frase che riporta il nome italiano continua sulla pagina seguente.",
+          "en": "In the second column, the last number beside the two Slovene forms points back to the vote. The sentence giving the Italian name continues over the page.",
+          "sl": "V drugem stolpcu zadnja številka ob obeh slovenskih oblikah napotuje na opis glasovanja. Stavek z italijanskim imenom se nadaljuje na naslednji strani."
+        },
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf#page=201"
+      },
+      "paragraphs": [
+        {
+          "it": "Simon Rutar insegnò e scrisse di storia, geografia e archeologia. Ai lavori sul Goriziano, su Trieste e sull’Istria fece seguire nel 1899 un volume sulla Slavia veneta. A Lubiana la Matica Slovenska lo pubblicò come terza parte della collana Slovenska zemlja.",
+          "en": "Simon Rutar taught and wrote about history, geography and archaeology. Studies of the Gorizia area, Trieste and Istria were followed in 1899 by a volume on Venetian Slovenia. Matica Slovenska published it in Ljubljana as the third part of Slovenska zemlja.",
+          "sl": "Simon Rutar je poučeval in pisal o zgodovini, geografiji in arheologiji. Delom o Goriški, Trstu in Istri je leta 1899 dodal knjigo o Beneški Sloveniji. V Ljubljani jo je izdala Matica Slovenska kot tretji del zbirke Slovenska zemlja."
+        },
+        {
+          "it": "Nel capitolo sulla storia recente Rutar segue il tracciato del confine e si sofferma sugli archivi dispersi. Poi racconta che nel 1867 il paese sacrificò all’Italia persino il nome. Il soggetto della frase riunisce in una sola voce persone diverse. Nel verbale, invece, si distinguono il sindaco che parla e i consiglieri che votano.",
+          "en": "In his chapter on recent history Rutar follows the drawing of the border and pauses over the dispersal of archives. He then writes that in 1867 the town sacrificed even its name to Italy. The subject of his sentence gathers different people into a single voice. In the minutes we can distinguish the mayor who speaks and the councillors who vote.",
+          "sl": "V poglavju o novejših dogodkih Rutar spremlja določanje meje in se ustavi pri usodi razpršenih arhivov. Nato zapiše, da je kraj leta 1867 Italiji žrtvoval celo svoje ime. Osebek v tem stavku združi različne ljudi v en glas. V zapisniku lahko razločimo župana, ki govori, in svetnike, ki glasujejo."
+        },
+        {
+          "it": "Nell’indice Rutar affianca «Šempeter» e «Šenpeter Slovenov». Per cercare gli atti italiani servono anche San Pietro degli Schiavi e San Pietro al Natisone. Il decreto del 1869 li contiene entrambi nella stessa frase. Passare dall’indice al decreto permette di seguire lo stesso comune attraverso archivi in lingue diverse.",
+          "en": "In his index Rutar pairs “Šempeter” with “Šenpeter Slovenov”. Italian records also call for San Pietro degli Schiavi and San Pietro al Natisone. The decree of 1869 contains both in one sentence. Moving between index and decree lets a reader follow the same municipality across languages and archives.",
+          "sl": "V imeniku Rutar postavi drugo ob drugo obliki »Šempeter« in »Šenpeter Slovenov«. Za iskanje po italijanskih listinah sta pomembni še imeni »San Pietro degli Schiavi« in »San Pietro al Natisone«. Odlok iz leta 1869 ju navaja v istem stavku. Tako lahko isti občini sledimo v arhivih v različnih jezikih."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi529137/",
+          "https://upload.wikimedia.org/wikipedia/commons/f/fb/Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf#page=185"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/f/fb/Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf#page=185",
+          "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pagine_friulane_n._8_%281892%29_%28IA_Paginefriulanen.81892%29.pdf#page=10"
+        ],
+        [
+          "https://upload.wikimedia.org/wikipedia/commons/f/fb/Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf#page=201",
+          "https://www.gazzettaufficiale.it/eli/gu/1869/02/13/44/sg/pdf#page=1"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Rutar, Simon (1851–1903) · Slovenska biografija",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi529137/",
+          "by": "ZRC SAZU",
+          "date": "",
+          "detail": {
+            "it": "Le voci biografiche ricostruiscono gli studi, l’insegnamento e il lavoro sulle regioni del Goriziano, di Trieste e dell’Istria.",
+            "en": "The biographical entries trace his education, teaching and regional studies of the Gorizia area, Trieste and Istria.",
+            "sl": "Biografski gesli opisujeta šolanje, poučevanje ter raziskave Goriške, Trsta in Istre."
+          }
+        },
+        {
+          "title": "Beneška Slovenija · Slovenska zemlja III, Ljubljana, Matica Slovenska, str. 171–172",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf#page=185",
+          "by": "Simon Rutar",
+          "date": "1899",
+          "detail": {
+            "it": "Alla fine di p. 171 Rutar scrive il vecchio nome in sloveno. Quello nuovo in italiano si legge a cavallo delle due pagine. La formula sul sacrificio è dell’autore.",
+            "en": "At the foot of p. 171 Rutar gives the earlier name in Slovene. The new Italian name runs across the page break. The image of sacrifice is his own.",
+            "sl": "Na dnu str. 171 Rutar navede staro slovensko ime. Novo italijansko ime se nadaljuje na naslednji strani. O žrtvi govori avtor sam."
+          }
+        },
+        {
+          "title": "Perché si dice San Pietro al Natisone · Pagine friulane, V, 8, p. 122",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pagine_friulane_n._8_%281892%29_%28IA_Paginefriulanen.81892%29.pdf#page=10",
+          "by": "Pagine friulane",
+          "date": {
+            "it": "30 ottobre 1892",
+            "en": "30 October 1892",
+            "sl": "30. oktober 1892"
+          },
+          "detail": {
+            "it": "Colonna destra. Il periodico trascrive il verbale del 28 maggio 1867, con i nomi dei presenti e le sottoscrizioni in caratteri di stampa. La data è scritta in lettere.",
+            "en": "Right column. The journal prints the minutes of 28 May 1867, with the names of those present and the signatories in type. The year is spelt out.",
+            "sl": "Desni stolpec. Revija objavlja prepis zapisnika z dne 28. maja 1867. Imena navzočih in podpisnikov so natisnjena. Letnica je izpisana z besedo."
+          }
+        },
+        {
+          "title": "Beneška Slovenija · Krajevni imenik, str. 187",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Simon_Rutar_-_Bene%C5%A1ka_Slovenija.pdf#page=201",
+          "by": "Simon Rutar",
+          "date": "1899",
+          "detail": {
+            "it": "Seconda colonna, in alto. Due forme slovene condividono una serie di rimandi, fra i quali la pagina 171.",
+            "en": "Top of the second column. Two Slovene forms share a set of references, including page 171.",
+            "sl": "Na vrhu drugega stolpca imata slovenski obliki skupne napotitve, med njimi stran 171."
+          }
+        },
+        {
+          "title": "Regio decreto 7 gennaio 1869, n. 4820 · Gazzetta Ufficiale del Regno d’Italia, n. 44",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/1869/02/13/44/sg/pdf#page=1",
+          "by": "Gazzetta Ufficiale del Regno d’Italia",
+          "date": {
+            "it": "13 febbraio 1869",
+            "en": "13 February 1869",
+            "sl": "13. februar 1869"
+          },
+          "detail": {
+            "it": "Prima pagina, prima colonna, secondo decreto. Il preambolo cita il voto comunale. L’articolo unico autorizza il nome e la formula finale data il decreto a Firenze.",
+            "en": "Front page, first column, second decree. The preamble cites the council vote. The single article authorises the name. The closing formula gives the date and place of issue, Florence.",
+            "sl": "Prva stran, prvi stolpec, drugi odlok. Uvod navaja občinski sklep. Edini člen dovoljuje novo ime. Na koncu sta zapisana datum in kraj izdaje, Firence."
+          }
+        }
+      ]
+    }
+  ]
+}
