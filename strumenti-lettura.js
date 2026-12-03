@@ -40,6 +40,16 @@
     const page = document.querySelector("link[rel=canonical]")?.href || document.querySelector('meta[property="og:url"]').content;
     const url = new URL(page);
     const seconds = Number(button.dataset.citeSeconds);
+    const inlineMoment = row.querySelector("a[data-film-moment]");
+    if (inlineMoment) {
+      url.hash = row.id;
+      const reader = row.closest(".chapter-interview, .film-player");
+      const title = reader.querySelector("figcaption strong, h3").textContent.trim();
+      const credit = reader.querySelector("figcaption span, p").textContent.trim();
+      const timestamp = row.querySelector("time").textContent;
+      return [title, credit, inlineMoment.querySelector("span").textContent,
+        labels.copiedTime + " " + timestamp, "Tracce di confine", url.href].join(" · ");
+    }
     url.searchParams.set("t", String(seconds));
     url.hash = "passaggio-" + seconds;
     const title = document.querySelector("main h1").textContent;
@@ -80,7 +90,7 @@
     form.dataset.position = x + "%, " + y + "%";
   }
 
-  for (const button of document.querySelectorAll("[data-study-cite],[data-reading-cite]")) button.hidden = false;
+  for (const button of document.querySelectorAll("[data-study-cite],[data-reading-cite],[data-cite-seconds][hidden]")) button.hidden = false;
   document.addEventListener("click", event => {
     const cite = event.target.closest("[data-document-cite],[data-cite-seconds],[data-study-cite],[data-reading-cite]");
     if (cite) { copyCitation(cite); return; }

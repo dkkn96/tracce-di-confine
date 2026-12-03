@@ -310,7 +310,11 @@
             "sl": "Arhivski kazalo navaja pričevanje Darka Bratine v št. 13 (pomlad 1994) pod naslovom »La domenica delle scope. Una testimonianza del candidato al Senato (Gorizia 13 agosto 1950) / Metle pometle mejo« ter novo ilustrirano dvojezično izdajo v št. 56 (februar–marec 2004). PDF je kazalo vsebine, ne celotno besedilo nobene od obeh številk. V celoti je med tukaj navedenimi viri dostopen sken časopisa Primorski dnevnik z dne 14. avgusta 2005, povezan posebej."
           },
           "by": "Isonzo–Soča",
-          "date": "nn. 13 (1994) e 56 (2004)"
+          "date": {
+            "it": "nn. 13 (1994) e 56 (2004)",
+            "en": "nos. 13 (1994) and 56 (2004)",
+            "sl": "št. 13 (1994) in 56 (2004)"
+          }
         }
       ],
       "people": [
@@ -1062,7 +1066,11 @@
             "sl": "Arhivski kazalo navaja pričevanje Darka Bratine v št. 13 (pomlad 1994) pod naslovom »La domenica delle scope. Una testimonianza del candidato al Senato (Gorizia 13 agosto 1950) / Metle pometle mejo« ter novo ilustrirano dvojezično izdajo v št. 56 (februar–marec 2004). PDF je kazalo vsebine, ne celotno besedilo nobene od obeh številk. V celoti je med tukaj navedenimi viri dostopen sken časopisa Primorski dnevnik z dne 14. avgusta 2005, povezan posebej."
           },
           "by": "Isonzo–Soča",
-          "date": "nn. 13 (1994) e 56 (2004)"
+          "date": {
+            "it": "nn. 13 (1994) e 56 (2004)",
+            "en": "nos. 13 (1994) and 56 (2004)",
+            "sl": "št. 13 (1994) in 56 (2004)"
+          }
         }
       ],
       "paragraphSources": [

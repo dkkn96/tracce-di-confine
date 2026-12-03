@@ -141,7 +141,11 @@
         {
           "title": "Calindaru lu rumeri din Istrie. Anu 1905",
           "url": "https://commons.wikimedia.org/wiki/File:Title_page_Calindaru_lu_rumeri_din_Istrie_1905.png",
-          "by": "Andrei Glavina e Constantin Diculescu · Gutenberg, Joseph Göbl",
+          "by": {
+            "it": "Andrei Glavina e Constantin Diculescu · Gutenberg, Joseph Göbl",
+            "en": "Andrei Glavina and Constantin Diculescu · Gutenberg, Joseph Göbl",
+            "sl": "Andrei Glavina in Constantin Diculescu · Gutenberg, Joseph Göbl"
+          },
           "date": "1905",
           "detail": {
             "it": "Il frontespizio conserva i nomi degli autori, la città di stampa e l’anno. La riproduzione digitale è contrassegnata come pubblico dominio.",
@@ -503,7 +507,11 @@
         {
           "title": "Calindaru lu rumeri din Istrie. Anu 1905",
           "url": "https://commons.wikimedia.org/wiki/File:Title_page_Calindaru_lu_rumeri_din_Istrie_1905.png",
-          "by": "Andrei Glavina e Constantin Diculescu · Gutenberg, Joseph Göbl",
+          "by": {
+            "it": "Andrei Glavina e Constantin Diculescu · Gutenberg, Joseph Göbl",
+            "en": "Andrei Glavina and Constantin Diculescu · Gutenberg, Joseph Göbl",
+            "sl": "Andrei Glavina in Constantin Diculescu · Gutenberg, Joseph Göbl"
+          },
           "date": "1905",
           "detail": {
             "it": "Il frontespizio conserva i nomi degli autori, la città di stampa e l’anno. La riproduzione digitale è contrassegnata come pubblico dominio.",

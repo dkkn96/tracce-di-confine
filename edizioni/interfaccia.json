@@ -185,24 +185,24 @@
     "sl": "Časopis L’Arena di Pola je 27. aprila 1955 objavil fotografijo Claudievega očeta Bruna. Podpis pod fotografijo ga predstavi kot begunca iz Pulja, ki stoji ob svoji delikatesni stojnici na osrednji tržnici v Firencah. Časopis poimensko omenja tudi dva puljska mesarja, ki sta delala na isti tržnici. Časopisna stran in Claudiev družinski album kažeta, kako so si trgovci iz Pulja v Firencah služili kruh."
   },
   {
-    "it":"Pagina 2, fotografia nella metà destra. La didascalia identifica Bruno Bronzin accanto al proprio chiosco al mercato centrale di Firenze.",
-    "en":"Page 2, photograph on the right. The caption names Bruno Bronzin beside his stall at the central market in Florence.",
-    "sl":"Fotografija na desni polovici druge strani. V podpisu je ob stojnici na osrednji tržnici v Firencah imenovan Bruno Bronzin."
+    "it": "Pagina 2, fotografia nella metà destra. La didascalia identifica Bruno Bronzin accanto al proprio chiosco al mercato centrale di Firenze.",
+    "en": "Page 2, photograph on the right. The caption names Bruno Bronzin beside his stall at the central market in Florence.",
+    "sl": "Fotografija na desni polovici druge strani. V podpisu je ob stojnici na osrednji tržnici v Firencah imenovan Bruno Bronzin."
   },
   {
-    "it":"Apri la fotografia a pagina 2",
-    "en":"View the photograph on page 2",
-    "sl":"Oglejte si fotografijo na drugi strani"
+    "it": "Apri la fotografia a pagina 2",
+    "en": "View the photograph on page 2",
+    "sl": "Oglejte si fotografijo na drugi strani"
   },
   {
-    "it":"L’Arena di Pola · archivio dell’Università di Pola",
-    "en":"L’Arena di Pola · University of Pula archive",
-    "sl":"L’Arena di Pola · arhiv Univerze v Pulju"
+    "it": "L’Arena di Pola · archivio dell’Università di Pola",
+    "en": "L’Arena di Pola · University of Pula archive",
+    "sl": "L’Arena di Pola · arhiv Univerze v Pulju"
   },
   {
-    "it":"27 aprile 1955",
-    "en":"27 April 1955",
-    "sl":"27. april 1955"
+    "it": "27 aprile 1955",
+    "en": "27 April 1955",
+    "sl": "27. april 1955"
   },
   {
     "it": "Scheda per gli studenti (PDF)",
@@ -1022,7 +1022,7 @@
   {
     "it": "Apri la cronologia completa",
     "en": "Open the full timeline",
-    "sl": "Odpri celotno časovnico"
+    "sl": "Odprite celotno časovnico"
   },
   {
     "it": "Apri la cronologia nell’atlante",
@@ -1072,6 +1072,71 @@
   {
     "it": "Il porto di Pola sotto la neve",
     "en": "Pula harbour in the snow",
-    "sl": "Pristanišče Pule pod snegom"
+    "sl": "Zasneženo pristanišče v Pulju"
+  },
+  {
+    "it": "Carta fisica dell’Adriatico orientale. L’Istria si protende tra il golfo di Trieste e il Quarnaro. Le isole dalmate seguono la costa verso Spalato.",
+    "en": "Relief map of the eastern Adriatic. Istria projects between the Gulf of Trieste and Kvarner. The Dalmatian islands follow the coast towards Split.",
+    "sl": "Fizični zemljevid vzhodnega Jadrana. Istra sega med Tržaški zaliv in Kvarner. Dalmatinski otoki se nizajo ob obali proti Splitu."
+  },
+  {
+    "it": "Carta fisica del golfo di Trieste. La pianura friulana si apre a ovest, il Carso segue la costa a est. Gorizia è a nord di Trieste.",
+    "en": "Relief map of the Gulf of Trieste. The Friulian plain opens to the west and the Karst follows the eastern shore. Gorizia lies north of Trieste.",
+    "sl": "Fizični zemljevid Tržaškega zaliva. Na zahodu se razprostira Furlanska nižina, na vzhodu se ob obali dviga Kras. Gorica leži severno od Trsta."
+  },
+  {
+    "it": "Carta fisica dell’Istria e del Quarnaro. Pola si trova nel sud della penisola. A est si distinguono Cherso, Veglia e Arbe.",
+    "en": "Relief map of Istria and Kvarner. Pula lies in the south of the peninsula. The islands of Cres, Krk and Rab lie to the east.",
+    "sl": "Fizični zemljevid Istre in Kvarnerja. Pulj leži na jugu polotoka. Na vzhodu so otoki Cres, Krk in Rab."
+  },
+  {
+    "it": "Carta fisica dell’Adriatico orientale",
+    "en": "Relief map of the eastern Adriatic",
+    "sl": "Fizični zemljevid vzhodnega Jadrana"
+  },
+  {
+    "it": "Carta fisica del golfo di Trieste",
+    "en": "Relief map of the Gulf of Trieste",
+    "sl": "Fizični zemljevid Tržaškega zaliva"
+  },
+  {
+    "it": "Carta fisica dell’Istria e del Quarnaro",
+    "en": "Relief map of Istria and Kvarner",
+    "sl": "Fizični zemljevid Istre in Kvarnerja"
+  },
+  {
+    "it": "Veduta satellitare del 2025",
+    "en": "Satellite view from 2025",
+    "sl": "Satelitski posnetek iz leta 2025"
+  },
+  {
+    "it": "Carta delle storie",
+    "en": "Map of the stories",
+    "sl": "Zemljevid zgodb"
+  },
+  {
+    "it": "Fonti della carta",
+    "en": "Map sources",
+    "sl": "Viri zemljevida"
+  },
+  {
+    "it": "Il rilievo e i fondali provengono da",
+    "en": "Terrain and seafloor relief come from",
+    "sl": "Podatki o reliefu in morskem dnu so iz zbirke"
+  },
+  {
+    "it": "Le terre emerse sono disegnate su dati",
+    "en": "Land areas use data from",
+    "sl": "Kopenske površine so prikazane po podatkih zbirke"
+  },
+  {
+    "it": "La linea di costa al livello medio del mare proviene da",
+    "en": "The coastline at mean sea level comes from",
+    "sl": "Obalna črta pri srednji morski gladini temelji na podatkih zbirke"
+  },
+  {
+    "it": "La carta è destinata all’orientamento storico. Non usarla per la navigazione.",
+    "en": "This map is for historical reference. Do not use it for navigation.",
+    "sl": "Zemljevid je namenjen zgodovinskemu pregledu. Ne uporabljajte ga za navigacijo."
   }
 ]

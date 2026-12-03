@@ -314,6 +314,8 @@ async function main() {
     .filter(name => name.endsWith(".json"))
     .sort()
     .map(async name => ({ data: await readJSON(path.join(SITE, "edizioni", "ricerche", name)), file: name })));
+  const researchPeople = new Map(studies.flatMap(({data}) =>
+    (data.people || []).map(person => [person.id, person])));
   const scripts = await appScripts();
   const [globalSources, personData, readings] = await Promise.all([
     sourceCatalog(scripts), peopleRecords(scripts), parallelReadingRecords(scripts),
@@ -351,10 +353,10 @@ async function main() {
     peopleBySlug.set(slug, editions);
     const titles = Object.fromEntries(LANGS.map(lang => [lang, editions[lang].title]));
     const details = Object.fromEntries(LANGS.map(lang => [lang, editions[lang].detail]));
-    const person = personData.get(slug) || {};
+    const person = personData.get(slug) || researchPeople.get(slug) || {};
     const aliases = [
       ...Object.values(editions).map(page => page.title), slug, person.name, person.place,
-      person.placeId, person.otherPlaceIds, person.years, person.when, person.eraId,
+      person.placeId, person.otherPlaceIds, person.years, person.whenLabel || person.when, person.eraId,
       person.headline, person.teaser, person.record?.title,
       ...(person.sections || []).map(section => section.title),
       ...(person.paragraphs || []).map(paragraph => paragraph.title),

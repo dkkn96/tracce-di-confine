@@ -457,11 +457,30 @@ async function waitForStoryPlaceIndex(page, lang, scale) {
       && list.querySelectorAll('a[id^="story-place-link-"]').length > 0;
   }, { expectedScale: scale, label: copy.label }, { timeout: 20000 });
   const caption = await page.locator('.people-map-figure figcaption > span').first().innerText();
-  const captionPrefix = { it: 'Veduta satellitare', en: 'Satellite view', sl: 'Satelitski posnetek' }[lang];
+  const captionPrefix = { it: 'Carta fisica', en: 'Relief map', sl: 'Fizični zemljevid' }[lang];
   assert.ok(caption.startsWith(captionPrefix), lang + ' ' + scale + ' map caption uses the wrong language: ' + caption);
+  const credits = page.locator('.people-map-figure figcaption .relief-sources');
+  const creditsLabel = { it:'Fonti della carta', en:'Map sources', sl:'Viri zemljevida' }[lang];
+  assert.equal((await credits.locator('summary').textContent()).trim(), creditsLabel);
+  assert.equal(await credits.locator('a[href="https://doi.org/10.12770/36821cff-56db-4e96-8426-ddfe68240c4b"]').count(), 1);
   const alt = await page.locator('#story-map img').getAttribute('alt');
-  const altPrefix = { it: 'Veduta satellitare', en: 'Satellite view', sl: 'Satelitski' }[lang];
+  const altPrefix = captionPrefix;
   assert.ok(alt.startsWith(altPrefix), lang + ' ' + scale + ' map image description uses the wrong language: ' + alt);
+  const expectedImage = 'carta-rilievo-' + (scale === 'golfo' ? 'golfo' : scale === 'istria-quarnaro' ? 'istria-quarnaro' : 'adriatico');
+  await page.waitForFunction(file => {
+    const image = document.querySelector('#story-map img');
+    return image?.complete && image.naturalWidth > 0 && image.currentSrc.includes('/assets/' + file);
+  }, expectedImage, {timeout:8000});
+  const mapShape = await page.locator('#story-map').evaluate(map => {
+    const photo = map.querySelector('img');
+    const labels = [...map.querySelectorAll('.map-label-copy')].map(label => label.getBoundingClientRect());
+    const overlaps = labels.some((a,i) => labels.slice(i+1).some(b =>
+      a.x < b.right && a.right > b.x && a.y < b.bottom && a.bottom > b.y));
+    return {overlaps, points:map.querySelectorAll('[data-map-place-id]').length,
+      crop:Math.abs(photo.clientHeight - photo.clientWidth * photo.naturalHeight / photo.naturalWidth)};
+  });
+  assert.equal(mapShape.overlaps, false, lang + ' ' + scale + ' place labels overlap');
+  assert.ok(mapShape.points >= 10 && mapShape.crop <= 2, lang + ' ' + scale + ' georeferenced map geometry');
 }
 
 async function checkStoryPlaceSearch(browser, lang) {
@@ -922,6 +941,202 @@ async function checkMarongiuPersonPlayer(browser, lang) {
     await staticContext.close();
   }
   return `375px; runtime TV2000 chapter 4:19 opens a locally stubbed player; no-JavaScript fallback preserves t=259s`;
+}
+
+
+async function checkCitablePassages(browser, lang) {
+  const copyLabels = {
+    it: { copied: 'Citazione copiata.', manual: 'Seleziona e copia la citazione' },
+    en: { copied: 'Citation copied.', manual: 'Select and copy the citation' },
+    sl: { copied: 'Navedba je kopirana.', manual: 'Označite in kopirajte navedbo' }
+  };
+  const playFromLabels = {
+    it: /^Riproduci da\s+/,
+    en: /^Play from\s+/,
+    sl: /^Predvajaj od\s+/
+  };
+  const passages = [
+    { label: 'Endrigo newsreel', page: '/studi/pola-in-un-disco/index.html', panel: 'film-ascoltare-1947', seconds: 465, displayTime: '7:45', videoId: VIDEO_ID },
+    { label: 'Giulio Marongiu testimony', page: '/persone/giulio-marongiu/index.html', panel: 'person-recording', seconds: 259, displayTime: '4:19', videoId: 'RfL90KxNNPw' }
+  ];
+  const nextLanguage = { it: 'en', en: 'sl', sl: 'it' }[lang];
+
+  for (const item of passages) {
+    const prefix = lang === 'it' ? '' : '/' + lang;
+    const route = prefix + item.page;
+    const targetId = 'passaggio-' + item.panel + '-' + item.seconds;
+    const hash = '#' + targetId;
+    const canonicalExpected = new URL(route.slice(1).replace(/index\.html$/, ''), PUBLISHED_BASE).href;
+    const context = await browser.newContext({ viewport: { width: 375, height: 900 }, locale: lang, serviceWorkers: 'block' });
+    const network = makeNetworkPolicy(context);
+    const page = await context.newPage();
+    instrument(page);
+    await page.addInitScript(() => {
+      window.__qaClipboardCalls = [];
+      window.__qaClipboardShouldReject = true;
+      Object.defineProperty(navigator, 'clipboard', {
+        configurable: true,
+        value: {
+          writeText: async value => {
+            window.__qaClipboardCalls.push(value);
+            if (window.__qaClipboardShouldReject) throw new Error('test-denied');
+          }
+        }
+      });
+    });
+
+    try {
+      await open(page, route);
+      await mainReady(page);
+      assert.match(await page.locator('html').getAttribute('lang'), new RegExp('^' + lang + '(?:-|$)'), lang + ' ' + item.label + ' page has the wrong language');
+      assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'), canonicalExpected, lang + ' ' + item.label + ' canonical edition URL is wrong');
+
+      const row = page.locator('#' + targetId);
+      await row.waitFor({ state: 'visible', timeout: 10000 });
+      assert.equal(await row.evaluate(node => node.matches('.film-moments li')), true, lang + ' ' + item.label + ' target is not a film-moment list item');
+      assert.equal(await row.locator('time').innerText(), item.displayTime, lang + ' ' + item.label + ' displayed time does not match the cited seconds');
+      const originalLink = row.locator('a[data-film-moment="' + item.seconds + '"]');
+      assert.equal(await originalLink.count(), 1, lang + ' ' + item.label + ' original timestamp link is missing');
+      const originalURL = new URL(await originalLink.evaluate(anchor => anchor.href));
+      assert.equal(originalURL.hostname, 'www.youtube.com', lang + ' ' + item.label + ' original link does not lead to YouTube');
+      assert.equal(originalURL.pathname, '/watch', lang + ' ' + item.label + ' original link is not a watch URL');
+      assert.equal(originalURL.searchParams.get('v'), item.videoId, lang + ' ' + item.label + ' original link has the wrong video ID');
+      assert.equal(originalURL.searchParams.get('t'), String(item.seconds) + 's', lang + ' ' + item.label + ' original link lost its timestamp');
+
+      const citationButton = row.locator('button[data-cite-seconds="' + item.seconds + '"]');
+      await citationButton.waitFor({ state: 'visible', timeout: 10000 });
+      await citationButton.click();
+      const fallback = row.locator('.citation-feedback textarea');
+      await fallback.waitFor({ state: 'visible', timeout: 10000 });
+      const citation = await fallback.inputValue();
+      assert.equal(await fallback.getAttribute('aria-label'), copyLabels[lang].manual, lang + ' ' + item.label + ' fallback label is not localized');
+      assert.equal(await fallback.evaluate(field => field.readOnly), true, lang + ' ' + item.label + ' fallback textarea must be read-only');
+      assert.ok(citation.includes(canonicalExpected + hash), lang + ' ' + item.label + ' citation must use the canonical edition URL and passage ID');
+      assert.equal(await fallback.evaluate(field => document.activeElement === field && field.selectionStart === 0 && field.selectionEnd === field.value.length), true,
+        lang + ' ' + item.label + ' fallback textarea is not focused with its text selected');
+      assert.deepEqual(await page.evaluate(() => window.__qaClipboardCalls), [citation], lang + ' ' + item.label + ' clipboard stub did not receive only the citation');
+      assert.deepEqual(network.external, [], lang + ' ' + item.label + ' page contacted an external service before playback: ' + network.external.join(', '));
+
+      await page.evaluate(() => { window.__qaClipboardShouldReject = false; });
+      await citationButton.click();
+      await page.waitForFunction(({ targetId, copied }) => {
+        const status = document.querySelector('#' + targetId + ' .citation-feedback');
+        return status?.textContent.trim() === copied && !status.querySelector('textarea');
+      }, { targetId, copied: copyLabels[lang].copied }, { timeout: 10000 });
+      assert.deepEqual(await page.evaluate(() => window.__qaClipboardCalls), [citation, citation], lang + ' ' + item.label + ' clipboard stub must record the same citation twice');
+      assert.deepEqual(network.external, [], lang + ' ' + item.label + ' citation actions made an external request');
+
+      await open(page, route + hash);
+      await assertFragmentRoute(page, route, hash, lang + ' ' + item.label + ' shared passage URL');
+      await mainReady(page);
+      const target = page.locator('#' + targetId);
+      assert.equal(await target.evaluate(node => node.matches(':target')), true, lang + ' ' + item.label + ' direct shared URL did not land on the passage');
+      const appLoader = page.locator('script[src*="avvio-app.js"][data-app-mode="page"]');
+      assert.equal(await appLoader.count(), 1, lang + ' ' + item.label + ' page-mode avvio-app loader is missing');
+      const appSources = await appLoader.evaluate(node => JSON.parse(node.dataset.appSrcs || '[]').map(source => new URL(source, document.baseURI).href));
+      assert.ok(appSources.length > 0, lang + ' ' + item.label + ' page-mode loader exposes no app sources');
+      const loadedResources = await page.evaluate(() => performance.getEntriesByType('resource').map(entry => entry.name));
+      const scriptPreloads = await page.locator('link[rel="preload"][as="script"]').evaluateAll(links => links.map(link => link.href));
+      for (const source of appSources) {
+        assert.equal(loadedResources.includes(source), false, lang + ' ' + item.label + ' shared passage startup loaded an app module: ' + source);
+        assert.equal(scriptPreloads.includes(source), false, lang + ' ' + item.label + ' shared passage startup preloaded an app module: ' + source);
+      }
+      assert.equal(await page.locator('main h1').isVisible(), true, lang + ' ' + item.label + ' static page heading disappeared on shared startup');
+      assert.equal(await page.locator('iframe').count(), 0, lang + ' ' + item.label + ' shared passage startup must not create a player iframe');
+      assert.deepEqual(network.external, [], lang + ' ' + item.label + ' shared passage startup made an external request');
+
+      const nextPrefix = nextLanguage === 'it' ? '' : '/' + nextLanguage;
+      const nextRoute = nextPrefix + item.page;
+      const languageLink = page.locator('.edition-switch a[hreflang="' + nextLanguage + '"]');
+      await page.waitForFunction(({ nextLanguage, targetId }) => {
+        const link = document.querySelector('.edition-switch a[hreflang="' + nextLanguage + '"]');
+        return link && new URL(link.href).hash === '#' + targetId;
+      }, { nextLanguage, targetId }, { timeout: 10000 });
+      await languageLink.click();
+      await assertFragmentRoute(page, nextRoute, hash, lang + ' → ' + nextLanguage + ' ' + item.label + ' language switch');
+      await mainReady(page);
+      assert.equal(await page.locator('#' + targetId).evaluate(node => node.matches(':target')), true,
+        nextLanguage + ' ' + item.label + ' language switch lost the target passage');
+      assert.equal(await page.locator('iframe').count(), 0, nextLanguage + ' ' + item.label + ' language switch created a player iframe');
+      assert.deepEqual(network.external, [], nextLanguage + ' ' + item.label + ' language switch made an external request');
+
+      const button = page.locator('button[data-remote-reader="film"][data-url*="/embed/' + item.videoId + '"]');
+      assert.equal(await button.count(), 1, nextLanguage + ' ' + item.label + ' playback button is missing');
+      await button.waitFor({ state: 'visible', timeout: 10000 });
+      const panelId = await button.getAttribute('aria-controls');
+      assert.equal(panelId, item.panel, nextLanguage + ' ' + item.label + ' playback button controls the wrong panel');
+      const panel = page.locator('#' + panelId);
+      assert.equal(await panel.isVisible(), false, nextLanguage + ' ' + item.label + ' player must start closed');
+      assert.match((await button.innerText()).replace(/\s+/g, ' '), playFromLabels[nextLanguage],
+        nextLanguage + ' ' + item.label + ' button must offer playback from the shared passage');
+      assert.equal(await page.locator('iframe').count(), 0, nextLanguage + ' ' + item.label + ' player iframe exists before activation');
+      assert.deepEqual(network.external, [], nextLanguage + ' ' + item.label + ' destination contacted YouTube before activation');
+
+      const expectedURL = new URL(await button.getAttribute('data-url'));
+      expectedURL.searchParams.set('start', String(item.seconds));
+      expectedURL.searchParams.set('autoplay', '1');
+      const playerURL = expectedURL.href;
+      const responsePromise = page.waitForResponse(response => response.url() === playerURL, { timeout: 10000 })
+        .then(response => ({ response }), error => ({ error }));
+      network.allowedPlayerURLs.add(playerURL);
+      try {
+        await button.click();
+        await panel.waitFor({ state: 'visible', timeout: 10000 });
+        const frame = panel.locator('iframe');
+        await frame.waitFor({ state: 'attached', timeout: 10000 });
+        assert.equal(await frame.getAttribute('src'), playerURL, nextLanguage + ' ' + item.label + ' playback did not start at the shared passage');
+        assert.equal(await button.getAttribute('aria-expanded'), 'true', nextLanguage + ' ' + item.label + ' player button did not report playback');
+        assert.equal(await page.locator('#' + targetId).evaluate(node => node.matches(':target')), true,
+          nextLanguage + ' ' + item.label + ' playback changed the passage fragment');
+        const result = await responsePromise;
+        if (result.error) throw result.error;
+        assert.equal(result.response.status(), 200, nextLanguage + ' ' + item.label + ' player did not receive the local stub');
+      } finally {
+        network.allowedPlayerURLs.delete(playerURL);
+      }
+      await button.click();
+      await panel.waitFor({ state: 'hidden', timeout: 10000 });
+      await panel.locator('iframe').waitFor({ state: 'detached', timeout: 10000 });
+      assert.equal(await page.locator('iframe').count(), 0, nextLanguage + ' ' + item.label + ' closing the player left an iframe attached');
+      assert.equal(new URL(page.url()).hash, hash, nextLanguage + ' ' + item.label + ' closing the player changed the passage fragment');
+      assert.deepEqual(network.stubbedPlayers, [playerURL], nextLanguage + ' ' + item.label + ' playback did not use only its exact local stub');
+      assert.deepEqual(network.external, [playerURL], nextLanguage + ' ' + item.label + ' made an unexpected external request');
+      assert.equal(network.allowedPlayerURLs.size, 0, nextLanguage + ' ' + item.label + ' left a player URL allowed');
+    } finally {
+      await page.close();
+      await context.close();
+    }
+
+    const staticContext = await browser.newContext({
+      viewport: { width: 375, height: 900 }, locale: lang, serviceWorkers: 'block', javaScriptEnabled: false
+    });
+    const staticNetwork = makeNetworkPolicy(staticContext);
+    const staticPage = await staticContext.newPage();
+    instrument(staticPage);
+    try {
+      await open(staticPage, route + hash);
+      await mainReady(staticPage);
+      await assertFragmentRoute(staticPage, route, hash, lang + ' ' + item.label + ' no-JavaScript URL');
+      const target = staticPage.locator('#' + targetId);
+      assert.equal(await target.evaluate(node => node.matches(':target')), true, lang + ' ' + item.label + ' no-JavaScript fragment is not native');
+      const bounds = await target.boundingBox();
+      assert.ok(bounds && bounds.y >= -2 && bounds.y < 900, lang + ' ' + item.label + ' no-JavaScript page did not scroll to the native anchor');
+      const fallbackLink = target.locator('a[data-film-moment="' + item.seconds + '"]');
+      assert.equal(await fallbackLink.count(), 1, lang + ' ' + item.label + ' no-JavaScript timestamp link is missing');
+      const fallbackURL = new URL(await fallbackLink.evaluate(anchor => anchor.href));
+      assert.equal(fallbackURL.searchParams.get('v'), item.videoId, lang + ' ' + item.label + ' no-JavaScript link has the wrong video ID');
+      assert.equal(fallbackURL.searchParams.get('t'), String(item.seconds) + 's', lang + ' ' + item.label + ' no-JavaScript link lost its timestamp');
+      const hiddenPlayer = staticPage.locator('button[data-remote-reader="film"][data-url*="/embed/' + item.videoId + '"]');
+      assert.equal(await hiddenPlayer.count(), 1, lang + ' ' + item.label + ' no-JavaScript static player control is missing');
+      assert.equal(await hiddenPlayer.isVisible(), false, lang + ' ' + item.label + ' no-JavaScript page must retain its static fallback presentation');
+      assert.equal(await staticPage.locator('iframe').count(), 0, lang + ' ' + item.label + ' no-JavaScript page must not create a player iframe');
+      assert.deepEqual(staticNetwork.external, [], lang + ' ' + item.label + ' no-JavaScript page made an external request');
+    } finally {
+      await staticPage.close();
+      await staticContext.close();
+    }
+  }
+  return 'All three editions: canonical passage citation, clipboard fallback, shared-anchor startup, opt-in player stub, close, language switch and native no-JavaScript timestamp link';
 }
 
 async function checkSchoolFacsimiles(browser, lang) {
@@ -1393,6 +1608,7 @@ async function main() {
       await check(`Claudio Bronzin ${lang.toUpperCase()} · 14:21 player, archive PDF and stale links`, () => checkBronzinMedia(browser, lang));
       await check(`Giulio Marongiu ${lang.toUpperCase()} · independent TV2000 and Quirinale players`, () => checkMarongiuPlayers(browser, lang));
       await check(`Giulio Marongiu person page ${lang.toUpperCase()} · TV2000 at 04:19 and no-JavaScript fallback`, () => checkMarongiuPersonPlayer(browser, lang));
+      await check(`Citable film passages ${lang.toUpperCase()} · canonical anchors, opt-in playback and no-JavaScript fallback`, () => checkCitablePassages(browser, lang));
       await check(`Teacher diplomas ${lang.toUpperCase()} · Chamber scans and local PDF`, () => checkSchoolFacsimiles(browser, lang));
 
       const context = await browser.newContext({ viewport: { width: 1024, height: 900 }, locale: lang, serviceWorkers: 'block' });

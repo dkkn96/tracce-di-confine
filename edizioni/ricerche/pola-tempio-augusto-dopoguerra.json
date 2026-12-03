@@ -1,0 +1,542 @@
+{
+  "id": "pola-tempio-augusto-dopoguerra",
+  "title": {
+    "it": "Chi ricostruì il Tempio d’Augusto a Pola",
+    "en": "Rebuilding the Temple of Augustus in Pula",
+    "sl": "Kdo je obnovil Avgustov tempelj v Pulju"
+  },
+  "intro": {
+    "it": "Sulla piazza del Foro gli scalpellini disponevano a terra i frammenti del tempio. Con quelli recuperati si rimontarono le colonne. Per un capitello andato perduto si dovette tornare in cava. Il cantiere rimase aperto mentre migliaia di persone lasciavano Pola.",
+    "en": "In the Forum, stonemasons laid pieces of the ruined temple out on the ground. They put the columns back together from surviving fragments. A missing capital meant going back to the quarry. The work continued as thousands of people left Pula.",
+    "sl": "Na Forumu so kamnoseki po tleh razpostavili dele porušenega templja. Iz ohranjenih kosov so spet sestavili stebre. Za izgubljeni kapitel je bilo treba po nov kamen v kamnolom. Delo je teklo tudi takrat, ko je iz Pulja odhajalo na tisoče ljudi."
+  },
+  "image": {
+    "src": "assets/pola-tempio-fotocromo.webp",
+    "thumb": "assets/pola-tempio-fotocromo-550.webp",
+    "preview": {
+      "src": "assets/pola-tempio-fotocromo-550.webp",
+      "width": 520,
+      "height": 700
+    },
+    "width": 1633,
+    "height": 2200,
+    "portrait": true,
+    "alt": {
+      "it": "Fotocromo del Foro di Pola con la facciata a colonne del Tempio d’Augusto, circa 1890–1906.",
+      "en": "Photochrom of the Forum in Pula, showing the columns of the Temple of Augustus, c. 1890–1906.",
+      "sl": "Fotokrom puljskega Foruma s stebri na pročelju Avgustovega templja, okoli 1890–1906."
+    },
+    "credit": {
+      "it": "Photoglob, Pola. Tempio d’Augusto, n. 9970 P.Z., circa 1890–1906. Library of Congress, Prints and Photographs Division, LC-DIG-ppmsca-52883.",
+      "en": "Photoglob, Pola. Tempio d’Augusto, no. 9970 P.Z., c. 1890–1906. Library of Congress, Prints and Photographs Division, LC-DIG-ppmsca-52883.",
+      "sl": "Photoglob, Pola. Tempio d’Augusto, št. 9970 P.Z., okoli 1890–1906. Kongresna knjižnica ZDA, oddelek za grafiko in fotografijo, LC-DIG-ppmsca-52883."
+    },
+    "url": "https://www.loc.gov/pictures/item/2017660944/",
+    "creator": {
+      "it": "Photoglob · Library of Congress, Prints and Photographs Division",
+      "en": "Photoglob · Library of Congress, Prints and Photographs Division",
+      "sl": "Photoglob · Kongresna knjižnica ZDA, oddelek za grafiko in fotografijo"
+    },
+    "title": {
+      "it": "Il Foro di Pola prima del bombardamento",
+      "en": "The Forum in Pula before the bombing",
+      "sl": "Puljski Forum pred bombardiranjem"
+    },
+    "license": "Library of Congress",
+    "licenseUrl": "https://www.loc.gov/collections/photochrom-prints/about-this-collection/rights-and-access/",
+    "shareSrc": "assets/pola-tempio-fotocromo.webp",
+    "shareAlt": {
+      "it": "Fotocromo del Foro di Pola con la facciata a colonne del Tempio d’Augusto, circa 1890–1906.",
+      "en": "Photochrom of the Forum in Pula, showing the columns of the Temple of Augustus, c. 1890–1906.",
+      "sl": "Fotokrom puljskega Foruma s stebri na pročelju Avgustovega templja, okoli 1890–1906."
+    }
+  },
+  "chapters": [
+    {
+      "id": "pola-tempio-augusto-dopoguerra",
+      "placeId": "pola",
+      "years": "1945–1947",
+      "people": [
+        "gino-pavan"
+      ],
+      "title": {
+        "it": "Uno scalpellino, un rilevatore e i disegni di una porta",
+        "en": "A stonemason, a surveyor and the drawings for a door",
+        "sl": "Kamnosek, risar in načrti za vrata"
+      },
+      "paragraphs": [
+        {
+          "it": "Il fotocromo conserva l’aspetto del Foro prima della guerra. La sera del 3 marzo 1945 una bomba alleata colpì il portico davanti al tempio. In una lettera alla Soprintendenza di Padova il prefetto Ludovico Artusi registrò l’ora, le 23.26, e descrisse quanto restava in piedi della facciata, parte di una sola colonna. Ines Vanjak e Marko Špikić riprendono la lettera pubblicata dallo storico Raul Marsetič.",
+          "en": "A photochrom records the Forum before the war. On 3 March 1945 an Allied bomb struck the temple’s entrance porch. Writing to the antiquities office in Padua, prefect Ludovico Artusi gave the time as 11.26 pm and described what still stood at the front, part of a single column. Ines Vanjak and Marko Špikić cite the letter as published by historian Raul Marsetič.",
+          "sl": "Fotokrom kaže Forum pred vojno. Zvečer 3. marca 1945 je zavezniška bomba zadela preddverje templja. V pismu spomeniškemu uradu v Padovi je prefekt Ludovico Artusi navedel uro, 23.26, in opisal, kaj je še stalo na pročelju. Ostal je del enega samega stebra. Ines Vanjak in Marko Špikić se sklicujeta na pismo, ki ga je objavil zgodovinar Raul Marsetič."
+        },
+        {
+          "it": "Il 3 giugno 1946 cominciarono i lavori. Luigi Peteani, ingegnere di Pola, esaminò le fondamenta. Antonio Mismasi, maestro scalpellino di Orsera, preparò un modello per il capitello e lo scolpì nella pietra della cava di Vincural. Occorrevano anche travi per i ponteggi. Arrivarono dall’Arsenale ai primi di luglio, dopo uno sciopero degli operai per le difficili condizioni di vita e di lavoro.",
+          "en": "Work began on 3 June 1946. Luigi Peteani, an engineer from Pula, inspected the foundations. Antonio Mismasi, a master stonemason from Vrsar, made a model of the lost capital and carved a replacement using stone from the quarry near Vinkuran. Timber for the scaffolding arrived from the naval arsenal in early July, after workers had gone on strike over their living and working conditions.",
+          "sl": "Dela so se začela 3. junija 1946. Puljski inženir Luigi Peteani je pregledal temelje. Antonio Mismasi, kamnoseški mojster iz Vrsarja, je izdelal model uničenega kapitela in novega izklesal iz kamna iz kamnoloma pri Vinkuranu. Les za odre je iz arzenala prispel v začetku julija, potem ko so delavci zaradi težkih življenjskih in delovnih razmer stavkali."
+        },
+        {
+          "it": "Nel febbraio 1947 gli scalpellini lavoravano al riparo dal freddo in una baracca sul Foro. Il 10 luglio finirono di coprire il portico. Ad agosto la squadra stava ancora ripulendo la piazza. Al momento di lasciare la città, Gino Pavan e Mario Mirabella Roberti consegnarono i disegni per le porte ai nuovi responsabili del Museo dell’Istria. Il progetto prevedeva il rovere. Le porte furono infine costruite in abete.",
+          "en": "In February 1947 the stonemasons took shelter from the cold in a hut on the Forum. The porch roof was complete by 10 July. In August the crew was still clearing the site. Before leaving the city, Gino Pavan and Mario Mirabella Roberti handed the door drawings to their successors at the Museum of Istria. The design called for oak. The finished doors were made of fir.",
+          "sl": "Februarja 1947 so kamnoseki zaradi mraza delali v baraki na Forumu. Streho preddverja so dokončali 10. julija. Avgusta so delavci še pospravljali gradbišče. Pred odhodom iz mesta sta Gino Pavan in Mario Mirabella Roberti načrte za vrata predala novim odgovornim v Istrskem muzeju. Naročili so hrastova vrata, izdelali pa so jih iz jelovine."
+        },
+        {
+          "it": "Pola era un’enclave sotto amministrazione militare anglo-americana. Il trattato di pace entrò in vigore il 15 settembre 1947 e la città passò alla Jugoslavia. Negli anni Cinquanta il Museo archeologico dell’Istria fece pavimentare lo spazio davanti al tempio. Nel 1959 il settimanale degli esuli L’Arena di Pola tornò sulla vicenda per rivendicare il lavoro svolto prima del passaggio. Per ricostruire chi fece cosa contano anche quei disegni consegnati e i lavori proseguiti dopo il 1947.",
+          "en": "Pula was an enclave under Anglo-American military administration. The peace treaty took effect on 15 September 1947 and the city passed to Yugoslavia. In the 1950s the Archaeological Museum of Istria paved the space in front of the temple. In 1959 the exiles’ weekly L’Arena di Pola asked who deserved credit, stressing the work completed before the handover. The drawings left at the museum and the later paving reveal how work continued across that political change.",
+          "sl": "Pulj je bil enklava pod anglo-ameriško vojaško upravo. Mirovna pogodba je začela veljati 15. septembra 1947 in mesto je pripadlo Jugoslaviji. Arheološki muzej Istre je v petdesetih letih dal tlakovati prostor pred templjem. Izseljenski tednik L’Arena di Pola je leta 1959 poudaril zasluge ljudi, ki so delali pred menjavo oblasti. Načrti, ki so ostali v muzeju, in poznejše tlakovanje pa pokažejo tudi nadaljevanje del po letu 1947."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.loc.gov/pictures/item/2017660944/",
+          "https://hrcak.srce.hr/file/219178#page=2"
+        ],
+        [
+          "https://hrcak.srce.hr/file/219178#page=3",
+          "https://hrcak.srce.hr/file/219178#page=4"
+        ],
+        [
+          "https://hrcak.srce.hr/file/219178#page=12"
+        ],
+        [
+          "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028028c6f9",
+          "https://hrcak.srce.hr/file/219178#page=12",
+          "https://ino.unipu.hr/data/arena/1959/1103.pdf#page=1",
+          "https://www.istra-istria.hr/en/region-of-istria/general-information/historic-review/historic-overview-more-details/?acc_text_size=2rem"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "hrcak-tempio-p8",
+          "title": "Principi restauriranja Augustova hrama u Puli 1946. i 1947. godine",
+          "url": "https://hrcak.srce.hr/file/219178#page=2",
+          "by": {
+            "it": "Ines Vanjak e Marko Špikić · Godišnjak zaštite spomenika kulture Hrvatske",
+            "en": "Ines Vanjak and Marko Špikić · Godišnjak zaštite spomenika kulture Hrvatske",
+            "sl": "Ines Vanjak in Marko Špikić · Godišnjak zaštite spomenika kulture Hrvatske"
+          },
+          "date": {
+            "it": "Fascicolo 37/38, p. 8 (PDF p. 2)",
+            "en": "Issue 37/38, p. 8 (PDF p. 2)",
+            "sl": "Številka 37/38, str. 8 (str. 2 v PDF)"
+          },
+          "detail": {
+            "it": "Studio in croato. Riporta la lettera del prefetto Ludovico Artusi: la bomba colpì il pronao alle 23:26 del 3 marzo 1945 e lasciò in piedi solo tre quarti di una colonna frontale; cita fotografie della Ward-Perkins Collection, British School at Rome, wpwar-05001 e wpwar-05011.",
+            "en": "Croatian-language study. It cites prefect Ludovico Artusi’s letter: the bomb struck the pronaos at 23:26 on 3 March 1945, leaving only three quarters of one front column standing; it identifies Ward-Perkins Collection photographs wpwar-05001 and wpwar-05011 at the British School at Rome.",
+            "sl": "Študija v hrvaščini. Navaja pismo prefekta Ludovica Artusija: bomba je 3. marca 1945 ob 23.26 zadela pronaos; ostale so le tri četrtine enega sprednjega stebra. Navaja tudi fotografiji zbirke Ward-Perkins, British School at Rome, wpwar-05001 in wpwar-05011."
+          }
+        },
+        {
+          "id": "hrcak-tempio-p9",
+          "title": "Principi restauriranja Augustova hrama u Puli 1946. i 1947. godine",
+          "url": "https://hrcak.srce.hr/file/219178#page=3",
+          "by": {
+            "it": "Ines Vanjak e Marko Špikić · Godišnjak zaštite spomenika kulture Hrvatske",
+            "en": "Ines Vanjak and Marko Špikić · Godišnjak zaštite spomenika kulture Hrvatske",
+            "sl": "Ines Vanjak in Marko Špikić · Godišnjak zaštite spomenika kulture Hrvatske"
+          },
+          "date": {
+            "it": "Fascicolo 37/38, p. 9 (PDF p. 3)",
+            "en": "Issue 37/38, p. 9 (PDF p. 3)",
+            "sl": "Številka 37/38, str. 9 (str. 3 v PDF)"
+          },
+          "detail": {
+            "it": "Dà l’inizio dei lavori al 3 giugno 1946, distingue il controllo da Trieste dalla direzione sul posto e descrive la scarsità dei materiali, lo sciopero di fine giugno e il ruolo di Antonio Mismasi.",
+            "en": "Dates the start of work to 3 June 1946, distinguishes oversight from Trieste from supervision on site, and describes material shortages, the late-June strike and Antonio Mismasi’s role.",
+            "sl": "Začetek del datira na 3. junij 1946, ločuje nadzor iz Trsta od vodenja na kraju samem ter opisuje pomanjkanje materiala, stavko konec junija in vlogo Antonia Mismasija."
+          }
+        },
+        {
+          "id": "hrcak-tempio-p10",
+          "title": "Principi restauriranja Augustova hrama u Puli 1946. i 1947. godine",
+          "url": "https://hrcak.srce.hr/file/219178#page=4",
+          "by": {
+            "it": "Ines Vanjak e Marko Špikić · Godišnjak zaštite spomenika kulture Hrvatske",
+            "en": "Ines Vanjak and Marko Špikić · Godišnjak zaštite spomenika kulture Hrvatske",
+            "sl": "Ines Vanjak in Marko Špikić · Godišnjak zaštite spomenika kulture Hrvatske"
+          },
+          "date": {
+            "it": "Fascicolo 37/38, p. 10 (PDF p. 4)",
+            "en": "Issue 37/38, p. 10 (PDF p. 4)",
+            "sl": "Številka 37/38, str. 10 (str. 4 v PDF)"
+          },
+          "detail": {
+            "it": "Identifica Antonio Mismasi come maestro scalpellino di Orsera/Vrsar, e documenta il modello in pietra, la cava Cavae Romanae presso Vinkuran e il capitello conservato al Museo archeologico dell’Istria, inv. fn. 521.",
+            "en": "Identifies Antonio Mismasi as a master stonemason from Vrsar/Orsera and documents his stone model, the Cavae Romanae quarry near Vinkuran and the capital held by the Archaeological Museum of Istria, inv. fn. 521.",
+            "sl": "Antonia Mismasija opredeli kot kamnoseškega mojstra iz Vrsarja/Orsere ter opiše kamniti model, kamnolom Cavae Romanae pri Vinkuranu in kapitel v Istrskem arheološkem muzeju, inv. št. fn. 521."
+          }
+        },
+        {
+          "id": "hrcak-tempio-p18",
+          "title": "Principi restauriranja Augustova hrama u Puli 1946. i 1947. godine",
+          "url": "https://hrcak.srce.hr/file/219178#page=12",
+          "by": {
+            "it": "Ines Vanjak e Marko Špikić · Godišnjak zaštite spomenika kulture Hrvatske",
+            "en": "Ines Vanjak and Marko Špikić · Godišnjak zaštite spomenika kulture Hrvatske",
+            "sl": "Ines Vanjak in Marko Špikić · Godišnjak zaštite spomenika kulture Hrvatske"
+          },
+          "date": {
+            "it": "Fascicolo 37/38, p. 18 (PDF p. 12)",
+            "en": "Issue 37/38, p. 18 (PDF p. 12)",
+            "sl": "Številka 37/38, str. 18 (str. 12 v PDF)"
+          },
+          "detail": {
+            "it": "Distingue il completamento della copertura del pronao il 10 luglio 1947, definito dagli autori la fine ufficiale dei lavori, dalle attività di pulizia e finitura di agosto e dalle opere rimaste incomplete. Dice che il Museo archeologico dell’Istria completò la pavimentazione esterna negli anni Cinquanta.",
+            "en": "Distinguishes completion of the pronaos roof on 10 July 1947, which the authors call the official end of the works, from August clean-up and finishing and the tasks left incomplete. It says the Archaeological Museum of Istria completed the exterior paving in the 1950s.",
+            "sl": "Ločuje dokončanje strehe pronaosa 10. julija 1947, ki ga avtorja označita za uradni konec del, od avgustovskega čiščenja in končnih opravil ter nedokončanih del. Navaja, da je Istrski arheološki muzej zunanje tlakovanje dokončal v petdesetih letih."
+          }
+        },
+        {
+          "id": "loc-photoglob-9970",
+          "title": "Pola. Tempio d’Augusto",
+          "url": "https://www.loc.gov/pictures/item/2017660944/",
+          "by": "Photoglob · Library of Congress, Prints and Photographs Division",
+          "date": {
+            "it": "Circa 1890–1906; catalogato in Detroit nel 1905 e acquistato nel 1906",
+            "en": "About 1890–1906; catalogued in Detroit in 1905 and acquired in 1906",
+            "sl": "Okoli 1890–1906; katalogizirano v Detroitu leta 1905, pridobljeno leta 1906"
+          },
+          "detail": {
+            "it": "La stampa numerata 9970 P.Z. documenta la facciata prima della guerra. La scheda assegna l’intervallo 1890–1906. Riproduzione LC-DIG-ppmsca-52883.",
+            "en": "Print 9970 P.Z. shows the façade before the war. The catalogue dates it to 1890–1906. Reproduction LC-DIG-ppmsca-52883.",
+            "sl": "Odtis 9970 P.Z. prikazuje pročelje pred vojno. Katalog ga datira v obdobje 1890–1906. Reprodukcija LC-DIG-ppmsca-52883."
+          }
+        },
+        {
+          "id": "loc-photoglob-rights",
+          "title": "Photochrom Prints · Rights and Access",
+          "url": "https://www.loc.gov/collections/photochrom-prints/about-this-collection/rights-and-access/",
+          "by": {
+            "it": "Library of Congress",
+            "en": "Library of Congress",
+            "sl": "Kongresna knjižnica ZDA"
+          },
+          "date": {
+            "it": "Pagina sui diritti della collezione, consultata il 3 dicembre 2026",
+            "en": "Collection rights page, consulted 3 December 2026",
+            "sl": "Stran o pravicah zbirke, pregledana 3. decembra 2026"
+          },
+          "detail": {
+            "it": "La Library of Congress dichiara che per gli oggetti della raccolta non risultano restrizioni note; verificare comunque la scheda specifica prima del riuso.",
+            "en": "The Library of Congress says it knows of no restrictions for items in this collection; the item record should still be checked before reuse.",
+            "sl": "Kongresna knjižnica navaja, da za predmete v zbirki niso znane omejitve; pred ponovno uporabo je treba preveriti še zapis posameznega predmeta."
+          }
+        },
+        {
+          "id": "treaty-peace-italy",
+          "title": "Treaty of Peace with Italy",
+          "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028028c6f9",
+          "by": {
+            "it": "United Nations Treaty Collection",
+            "en": "United Nations Treaty Collection",
+            "sl": "Zbirka pogodb Združenih narodov"
+          },
+          "date": {
+            "it": "Firmato a Parigi il 10 febbraio 1947; entrato in vigore il 15 settembre 1947",
+            "en": "Signed in Paris on 10 February 1947; entered into force on 15 September 1947",
+            "sl": "Podpisana v Parizu 10. februarja 1947; začela veljati 15. septembra 1947"
+          },
+          "detail": {
+            "it": "La scheda ufficiale del depositario riporta luogo e data di conclusione, entrata in vigore e testi autentici in italiano, inglese, francese e russo.",
+            "en": "The official depositary record gives the place and date of conclusion, entry into force and authentic texts in Italian, English, French and Russian.",
+            "sl": "Uradni zapis depozitarja navaja kraj in datum sklenitve, začetek veljavnosti ter verodostojna besedila v italijanščini, angleščini, francoščini in ruščini."
+          }
+        },
+        {
+          "id": "istria-postwar-zones",
+          "title": "Historic overview-more details",
+          "url": "https://www.istra-istria.hr/en/region-of-istria/general-information/historic-review/historic-overview-more-details/?acc_text_size=2rem",
+          "by": {
+            "it": "Regione Istriana",
+            "en": "Region of Istria",
+            "sl": "Istrska županija"
+          },
+          "date": {
+            "it": "Pagina istituzionale, consultata il 3 dicembre 2026",
+            "en": "Institutional history page, consulted 3 December 2026",
+            "sl": "Institucionalna zgodovinska stran, pregledana 3. decembra 2026"
+          },
+          "detail": {
+            "it": "Alle pp. digitali/righe 87–89 distingue Pola, enclave nella Zona A anglo-americana, dal Territorio Libero di Trieste e riferisce il passaggio alla Jugoslavia con l’entrata in vigore del Trattato di pace.",
+            "en": "Digital lines 87–89 distinguish Pula, an enclave in the Anglo-American Zone A, from the Free Territory of Trieste and state that it passed to Yugoslavia when the peace treaty took effect.",
+            "sl": "Digitalne vrstice 87–89 ločujejo Pulj, enklavo v anglo-ameriški coni A, od Svobodnega tržaškega ozemlja in navajajo, da je po začetku veljavnosti mirovne pogodbe pripadel Jugoslaviji."
+          }
+        },
+        {
+          "id": "arena-pola-1959",
+          "title": "Il Tempio d’Augusto ricostruito da Tito!",
+          "url": "https://ino.unipu.hr/data/arena/1959/1103.pdf#page=1",
+          "by": {
+            "it": "L’Arena di Pola, settimanale dell’esilio",
+            "en": "L’Arena di Pola, an exile weekly",
+            "sl": "L’Arena di Pola, tednik v izgnanstvu"
+          },
+          "date": {
+            "it": "3 novembre 1959, anno XV, n. 618 (nuova serie 1196), p. 1",
+            "en": "3 November 1959, year XV, no. 618 (new series 1196), p. 1",
+            "sl": "3. november 1959, letnik XV, št. 618 (nova serija 1196), str. 1"
+          },
+          "detail": {
+            "it": "La pagina titola «Il Tempio d’Augusto ricostruito da Tito!» e precisa nel sottotitolo che il prof. Mario Mirabella Roberti ne diresse la ricostruzione per volontà dell’Italia prima dell’occupazione jugoslava. Testimonia una lettura politica dell’opera nel 1959, non una fonte tecnica indipendente.",
+            "en": "The page’s headline is “Il Tempio d’Augusto ricostruito da Tito!”; its subtitle says professor Mario Mirabella Roberti directed reconstruction at Italy’s behest before the Yugoslav occupation. It documents a political reading of the work in 1959, not an independent technical source.",
+            "sl": "Naslov se glasi »Il Tempio d’Augusto ricostruito da Tito!«; podnaslov pravi, da je profesor Mario Mirabella Roberti obnovo vodil po volji Italije pred jugoslovansko okupacijo. Dokumentira politično razumevanje del leta 1959, ne neodvisnega tehničnega vira."
+          }
+        }
+      ],
+      "timeline": {
+        "before": "pupoviolence",
+        "sortDate": "1945-03-03",
+        "sourceUrl": "https://hrcak.srce.hr/file/219178#page=2",
+        "when": {
+          "it": "3 marzo 1945",
+          "en": "3 March 1945",
+          "sl": "3. marec 1945"
+        },
+        "title": {
+          "it": "Una bomba distrugge il pronao del Tempio d’Augusto",
+          "en": "A bomb destroys the Temple of Augustus pronaos",
+          "sl": "Bomba poruši pronaos Avgustovega templja"
+        },
+        "description": {
+          "it": "Il prefetto Ludovico Artusi riferì alla Soprintendenza che sul fronte del tempio restava in piedi parte di una sola colonna. La sua lettera è citata dagli storici del restauro.",
+          "en": "Prefect Ludovico Artusi reported to the antiquities office that only part of one column still stood at the front of the temple. Historians of the restoration cite his letter.",
+          "sl": "Prefekt Ludovico Artusi je spomeniškemu uradu sporočil, da je na pročelju templja ostal le del enega stebra. Njegovo pismo navajajo zgodovinarji obnove."
+        },
+        "era": "occupazioni"
+      },
+      "extraRoutes": [
+        {
+          "href": "studi/pola-in-un-disco/index.html#ascoltare-1947",
+          "title": {
+            "it": "Il porto di Pola nel febbraio del 1947",
+            "en": "The waterfront in Pula in February 1947",
+            "sl": "Puljsko pristanišče februarja 1947"
+          }
+        }
+      ],
+      "originals": [
+        {
+          "url": "https://ino.unipu.hr/data/arena/1959/1103.pdf#page=1",
+          "label": {
+            "it": "L’Arena di Pola del 3 novembre 1959",
+            "en": "L’Arena di Pola, 3 November 1959",
+            "sl": "L’Arena di Pola, 3. november 1959"
+          },
+          "note": {
+            "it": "La prima pagina polemizza su chi ricostruì il tempio. Il titolo documenta il dibattito dodici anni dopo il cantiere.",
+            "en": "The front page disputes who rebuilt the temple. Its headline records a debate twelve years after the work.",
+            "sl": "Prva stran odpira polemiko o tem, kdo je obnovil tempelj. Naslov priča o razpravi dvanajst let po obnovi."
+          }
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "gino-pavan",
+      "name": "Gino Pavan",
+      "placeId": "pola",
+      "otherPlaceIds": [
+        "trieste"
+      ],
+      "era": "esodo",
+      "when": "1921–2018",
+      "place": {
+        "it": "Pola e Trieste",
+        "en": "Pula / Pola and Trieste",
+        "sl": "Pulj in Trst"
+      },
+      "title": {
+        "it": "Gino Pavan e i disegni lasciati a Pola",
+        "en": "Gino Pavan and the drawings he left in Pula",
+        "sl": "Gino Pavan in načrti, ki jih je pustil v Pulju"
+      },
+      "intro": {
+        "it": "Il giovane disegnatore che partecipò alla ricostruzione del Tempio d’Augusto ne raccontò il cantiere mezzo secolo dopo. Una porta in legno rimasta da costruire unisce le due fasi del restauro.",
+        "en": "As a young man Pavan helped rebuild the Temple of Augustus. More than half a century later he published an account of the work. The drawings for an unfinished doorway link the two stages of the restoration.",
+        "sl": "Pavan je kot mlad risar sodeloval pri obnovi Avgustovega templja. Več kot pol stoletja pozneje je objavil poročilo o delu. Načrti za nedokončana vrata povezujejo dve obdobji obnove."
+      },
+      "headings": [
+        {
+          "it": "Da Venezia alla Soprintendenza di Trieste",
+          "en": "From art school to the Trieste antiquities office",
+          "sl": "Iz beneške umetniške šole v tržaški spomeniški urad"
+        },
+        {
+          "it": "Il lavoro sul Foro",
+          "en": "Working on the Forum",
+          "sl": "Na gradbišču na Forumu"
+        },
+        {
+          "it": "Che cosa rimase a Pola",
+          "en": "What stayed in Pula",
+          "sl": "Kaj je ostalo v Pulju"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Gino Pavan nacque a Trieste il 20 gennaio 1921. Diplomato al liceo artistico di Venezia nel 1944, entrò alla Soprintendenza di Trieste nel novembre 1945. Aveva venticinque anni quando si aprì il cantiere di Pola. Conseguì la laurea in architettura a Venezia nel 1959.",
+          "en": "Gino Pavan was born in Trieste on 20 January 1921. He completed art school in Venice in 1944 and joined the Trieste antiquities office in November 1945. He was twenty-five when rebuilding began in Pula. He received his architecture degree in Venice in 1959.",
+          "sl": "Gino Pavan se je rodil v Trstu 20. januarja 1921. Leta 1944 je končal umetniško šolo v Benetkah, novembra 1945 pa začel delati v tržaškem spomeniškem uradu. Ob začetku obnove v Pulju je bil star petindvajset let. V Benetkah je leta 1959 diplomiral iz arhitekture."
+        },
+        {
+          "it": "Fausto Franco seguiva i lavori da Trieste. Sul posto c’erano il direttore del museo Mario Mirabella Roberti, Renato Grimani, Pavan e l’ingegnere Luigi Peteani. Dopo l’intervento, Pavan eseguì il rilievo architettonico del tempio. Le misure e i disegni registravano la costruzione uscita dal cantiere.",
+          "en": "Fausto Franco oversaw the work from Trieste. Museum director Mario Mirabella Roberti, Renato Grimani, Pavan and engineer Luigi Peteani supervised it on site. After the work Pavan surveyed the temple. His measurements and drawings recorded the building as it then stood.",
+          "sl": "Fausto Franco je delo spremljal iz Trsta. Na gradbišču so ga nadzirali muzejski ravnatelj Mario Mirabella Roberti, Renato Grimani, Pavan in inženir Luigi Peteani. Po obnovi je Pavan izdelal arhitekturni posnetek templja. Z izmerami in risbami je zabeležil takratno podobo stavbe."
+        },
+        {
+          "it": "Quando Pavan e Mirabella Roberti lasciarono Pola, le porte progettate per il tempio erano ancora da montare. I loro disegni passarono ai nuovi responsabili del museo. Nel 2000 Pavan pubblicò il proprio resoconto della ricostruzione. Da quelle pagine sono partiti Ines Vanjak e Marko Špikić per seguire le decisioni prese sul Foro fra il 1946 e il 1947.",
+          "en": "When Pavan and Mirabella Roberti left Pula, the planned doors had yet to be installed. Their drawings passed to the museum’s new custodians. In 2000 Pavan published his account of the reconstruction. Ines Vanjak and Marko Špikić used it to trace decisions taken on the Forum in 1946 and 1947.",
+          "sl": "Ko sta Pavan in Mirabella Roberti zapustila Pulj, vrat za tempelj še niso vgradili. Načrte sta predala novim odgovornim v muzeju. Leta 2000 je Pavan objavil svoje poročilo o obnovi. Na njegovi podlagi sta Ines Vanjak in Marko Špikić raziskala odločitve, ki so jih sprejemali na Forumu v letih 1946 in 1947."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://sabapfvg.cultura.gov.it/wp-content/uploads/2022/11/biografia-Pavan-e-istituti-coinvolti.pdf#page=1"
+        ],
+        [
+          "https://hrcak.srce.hr/file/219178#page=3"
+        ],
+        [
+          "https://hrcak.srce.hr/file/219178#page=12",
+          "https://www.istitutogiuliano.it/pubblicazioni/Il_tempio_di_Augusto_di_Pola.htm",
+          "https://hrcak.srce.hr/file/219178#page=3"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "Il libro di un partecipante",
+          "en": "A participant’s book",
+          "sl": "Knjiga udeleženca obnove"
+        },
+        "body": {
+          "it": "Nel volume Il tempio d’Augusto di Pola Pavan dedica una relazione al restauro del dopoguerra. Lo studio di Vanjak e Špikić ne indica i passi usati per ricostruire l’ordine dei lavori.",
+          "en": "In Il tempio d’Augusto di Pola, Pavan gives his account of the postwar restoration. Vanjak and Špikić identify which pages they used to establish the sequence of work.",
+          "sl": "Pavan je v knjigi Il tempio d’Augusto di Pola opisal povojno obnovo. Vanjak in Špikić sta navedla strani, s pomočjo katerih sta ugotovila zaporedje del."
+        },
+        "sourceUrl": "https://www.istitutogiuliano.it/pubblicazioni/Il_tempio_di_Augusto_di_Pola.htm"
+      },
+      "sources": [
+        {
+          "id": "pavan-official-biography",
+          "title": "Breve biografia cronologica di Gino Pavan",
+          "url": "https://sabapfvg.cultura.gov.it/wp-content/uploads/2022/11/biografia-Pavan-e-istituti-coinvolti.pdf#page=1",
+          "by": {
+            "it": "Soprintendenza Archeologia, Belle Arti e Paesaggio del Friuli Venezia Giulia",
+            "en": "Soprintendenza Archeologia, Belle Arti e Paesaggio del Friuli Venezia Giulia",
+            "sl": "Soprintendenza Archeologia, Belle Arti e Paesaggio del Friuli Venezia Giulia"
+          },
+          "date": {
+            "it": "Scheda cronologica, consultata il 3 dicembre 2026, p. 1",
+            "en": "Chronology, consulted 3 December 2026, p. 1",
+            "sl": "Kronologija, pregledana 3. decembra 2026, str. 1"
+          },
+          "detail": {
+            "it": "Registra nascita, diploma, ingresso alla Soprintendenza nel novembre 1945 e laurea in Architettura nel 1959.",
+            "en": "Records birth, diploma, entry into the Soprintendenza in November 1945 and architecture degree in 1959.",
+            "sl": "Navaja rojstvo, diplomo, začetek dela pri Soprintendenzi novembra 1945 in diplomo iz arhitekture leta 1959."
+          }
+        },
+        {
+          "id": "pavan-book-publisher",
+          "title": "Il tempio d’Augusto di Pola",
+          "url": "https://www.istitutogiuliano.it/pubblicazioni/Il_tempio_di_Augusto_di_Pola.htm",
+          "by": {
+            "it": "Gino Pavan · scheda editoriale dell’Istituto Giuliano di storia, cultura e documentazione",
+            "en": "Gino Pavan · publisher’s page, Istituto Giuliano di storia, cultura e documentazione",
+            "sl": "Gino Pavan · založniški zapis Istituto Giuliano di storia, cultura e documentazione"
+          },
+          "date": {
+            "it": "Volume del 2000",
+            "en": "2000 volume",
+            "sl": "Knjiga iz leta 2000"
+          },
+          "detail": {
+            "it": "La pagina editoriale descrive una relazione sul restauro dopo il bombardamento del 1945 e appunti separati sui lavori del 1919–23; non fornisce il testo integrale del capitolo.",
+            "en": "The publisher describes a report on restoration after the 1945 bombing and separate notes on the 1919–23 work; the chapter’s full text is not provided.",
+            "sl": "Založniški zapis opisuje poročilo o obnovi po bombardiranju leta 1945 in ločene zapiske o delih iz let 1919–23; celotnega besedila poglavja ne ponuja."
+          }
+        },
+        {
+          "id": "pavan-profile-roles-p9",
+          "title": "Principi restauriranja Augustova hrama u Puli 1946. i 1947. godine",
+          "url": "https://hrcak.srce.hr/file/219178#page=3",
+          "by": {
+            "it": "Ines Vanjak e Marko Špikić · Godišnjak zaštite spomenika kulture Hrvatske",
+            "en": "Ines Vanjak and Marko Špikić · Godišnjak zaštite spomenika kulture Hrvatske",
+            "sl": "Ines Vanjak in Marko Špikić · Godišnjak zaštite spomenika kulture Hrvatske"
+          },
+          "date": {
+            "it": "Fascicolo 37/38, p. 9 (PDF p. 3)",
+            "en": "Issue 37/38, p. 9 (PDF p. 3)",
+            "sl": "Številka 37/38, str. 9 (str. 3 v PDF)"
+          },
+          "detail": {
+            "it": "Distingue il coordinamento di Fausto Franco da Trieste dalla supervisione sul posto di Mario Mirabella Roberti, Renato Grimani, Gino Pavan e Luigi Peteani; identifica Pavan come partecipante ai lavori e autore di un rilievo successivo.",
+            "en": "Distinguishes Fausto Franco’s oversight from Trieste from site supervision by Mario Mirabella Roberti, Renato Grimani, Gino Pavan and Luigi Peteani; identifies Pavan as a participant who later made an architectural survey.",
+            "sl": "Ločuje nadzor Fausta Franca iz Trsta od nadzora na kraju samem, ki so ga izvajali Mario Mirabella Roberti, Renato Grimani, Gino Pavan in Luigi Peteani; Pavana opredeli kot udeleženca, ki je pozneje izdelal arhitekturni posnetek."
+          }
+        },
+        {
+          "id": "pavan-profile-work-p10",
+          "title": "Principi restauriranja Augustova hrama u Puli 1946. i 1947. godine",
+          "url": "https://hrcak.srce.hr/file/219178#page=4",
+          "by": {
+            "it": "Ines Vanjak e Marko Špikić · Godišnjak zaštite spomenika kulture Hrvatske",
+            "en": "Ines Vanjak and Marko Špikić · Godišnjak zaštite spomenika kulture Hrvatske",
+            "sl": "Ines Vanjak in Marko Špikić · Godišnjak zaštite spomenika kulture Hrvatske"
+          },
+          "date": {
+            "it": "Fascicolo 37/38, p. 10 (PDF p. 4)",
+            "en": "Issue 37/38, p. 10 (PDF p. 4)",
+            "sl": "Številka 37/38, str. 10 (str. 4 v PDF)"
+          },
+          "detail": {
+            "it": "Documenta le lavorazioni del maestro scalpellino Antonio Mismasi, di Vrsar/Orsera, e il capitello conservato al Museo archeologico dell’Istria, inv. fn. 521.",
+            "en": "Documents the work of master stonemason Antonio Mismasi, from Vrsar/Orsera, and the capital held by the Archaeological Museum of Istria, inv. fn. 521.",
+            "sl": "Dokumentira delo kamnoseškega mojstra Antonia Mismasija iz Vrsarja/Orsere in kapitel v Istrskem arheološkem muzeju, inv. št. fn. 521."
+          }
+        },
+        {
+          "id": "hrcak-tempio-p18",
+          "title": "Principi restauriranja Augustova hrama u Puli 1946. i 1947. godine",
+          "url": "https://hrcak.srce.hr/file/219178#page=12",
+          "by": {
+            "it": "Ines Vanjak e Marko Špikić · Godišnjak zaštite spomenika kulture Hrvatske",
+            "en": "Ines Vanjak and Marko Špikić · Godišnjak zaštite spomenika kulture Hrvatske",
+            "sl": "Ines Vanjak in Marko Špikić · Godišnjak zaštite spomenika kulture Hrvatske"
+          },
+          "date": {
+            "it": "Fascicolo 37/38, p. 18 (PDF p. 12)",
+            "en": "Issue 37/38, p. 18 (PDF p. 12)",
+            "sl": "Številka 37/38, str. 18 (str. 12 v PDF)"
+          },
+          "detail": {
+            "it": "Distingue il completamento della copertura del pronao il 10 luglio 1947, definito dagli autori la fine ufficiale dei lavori, dalle attività di pulizia e finitura di agosto e dalle opere rimaste incomplete. Dice che il Museo archeologico dell’Istria completò la pavimentazione esterna negli anni Cinquanta.",
+            "en": "Distinguishes completion of the pronaos roof on 10 July 1947, which the authors call the official end of the works, from August clean-up and finishing and the tasks left incomplete. It says the Archaeological Museum of Istria completed the exterior paving in the 1950s.",
+            "sl": "Ločuje dokončanje strehe pronaosa 10. julija 1947, ki ga avtorja označita za uradni konec del, od avgustovskega čiščenja in končnih opravil ter nedokončanih del. Navaja, da je Istrski arheološki muzej zunanje tlakovanje dokončal v petdesetih letih."
+          }
+        },
+        {
+          "id": "loc-photoglob-9970",
+          "title": "Pola. Tempio d’Augusto",
+          "url": "https://www.loc.gov/pictures/item/2017660944/",
+          "by": "Photoglob · Library of Congress, Prints and Photographs Division",
+          "date": {
+            "it": "Circa 1890–1906; catalogato in Detroit nel 1905 e acquistato nel 1906",
+            "en": "About 1890–1906; catalogued in Detroit in 1905 and acquired in 1906",
+            "sl": "Okoli 1890–1906; katalogizirano v Detroitu leta 1905, pridobljeno leta 1906"
+          },
+          "detail": {
+            "it": "La stampa numerata 9970 P.Z. documenta la facciata prima della guerra. La scheda assegna l’intervallo 1890–1906. Riproduzione LC-DIG-ppmsca-52883.",
+            "en": "Print 9970 P.Z. shows the façade before the war. The catalogue dates it to 1890–1906. Reproduction LC-DIG-ppmsca-52883.",
+            "sl": "Odtis 9970 P.Z. prikazuje pročelje pred vojno. Katalog ga datira v obdobje 1890–1906. Reprodukcija LC-DIG-ppmsca-52883."
+          }
+        }
+      ],
+      "publishedOn": "2026-12-03",
+      "useStudyImage": true
+    }
+  ],
+  "publishedOn": "2026-12-03"
+}

@@ -23,6 +23,14 @@ const researchConnections = {
       "title": "Da Pola a Fertilia, il ritorno sul Klizia"
     },
     {
+      "href": "studi/rotte/index.html#fertilia-case-officine-e-terra",
+      "title": "Case, officine e campi a Fertilia"
+    },
+    {
+      "href": "studi/pola-tempio-augusto-dopoguerra/index.html#pola-tempio-augusto-dopoguerra",
+      "title": "Uno scalpellino, un rilevatore e i disegni di una porta"
+    },
+    {
       "href": "studi/tabacco-adriatico/index.html#pola-1920",
       "title": "Pola: una fabbrica statale e la chiusura del 1947"
     },
@@ -41,6 +49,10 @@ const researchConnections = {
     {
       "href": "studi/pola-in-un-disco/index.html#disco-e-memoria-pubblica",
       "title": "Il ritorno, il 45 giri e la memoria pubblica di Pola"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#ascoltare-1947",
+      "title": "Ascoltare «1947» dalla banchina di Pola"
     },
     {
       "href": "studi/rom-sinti-confine/index.html#circolari-e-confino-1937-1938",
@@ -389,105 +401,11 @@ const researchConnections = {
       "title": "Una balia lontana da casa"
     }
   ],
-  "vite/marija-koron": [
-    {
-      "href": "studi/alessandria/index.html#marija-koron",
-      "title": "Marija Koron, la bambinaia dei Douek"
-    }
-  ],
-  "vite/felicita-koglot-peric": [
-    {
-      "href": "studi/alessandria/index.html#lettere-tra-alessandria-e-bilje",
-      "title": "Una lettera tra Alessandria e Bilje"
-    }
-  ],
-  "vite/rosalia-devetak-juren": [
-    {
-      "href": "studi/profughi/index.html#zaledje-asburgico",
-      "title": "Nell’interno asburgico: campi, scuole e famiglie"
-    }
-  ],
-  "vite/clelia-resen-cassanego": [
-    {
-      "href": "studi/profughi/index.html#rifugio-in-italia",
-      "title": "Verso l’Italia: una famiglia fra Lucca e Casale"
-    },
-    {
-      "href": "studi/profughi/index.html#ritorni-a-tappe",
-      "title": "Il ritorno fu un’altra tappa"
-    }
-  ],
-  "vite/edvard-ravnikar": [
-    {
-      "href": "studi/abitare/index.html#nuovo-centro",
-      "title": "Un centro nuovo per un retroterra diviso"
-    },
-    {
-      "href": "studi/abitare/index.html#disegno-cantiere",
-      "title": "Dal disegno al cantiere"
-    }
-  ],
-  "vite/darko-bratina": [
-    {
-      "href": "studi/abitare/index.html#prehodi-e-permessi",
-      "title": "Passare, incontrarsi, fare provvista"
-    }
-  ],
-  "vite/marija-mercina": [
-    {
-      "href": "studi/abitare/index.html#marija-mercina-scuola-e-confine",
-      "title": "Marija Mercina fra il ginnasio, i ciliegi e il confine"
-    },
-    {
-      "href": "studi/abitare/index.html#un-libro-per-sessantacinque-studenti",
-      "title": "Ljubka Šorli, un libro per sessantacinque studenti"
-    }
-  ],
-  "vite/anita-glavicich": [
-    {
-      "href": "studi/abitare/index.html#anita-glavicich",
-      "title": "Una casa a Campagnuzza, una famiglia a New York"
-    }
-  ],
-  "vite/brunetta-sirotti": [
-    {
-      "href": "studi/abitare/index.html#anita-glavicich",
-      "title": "Una casa a Campagnuzza, una famiglia a New York"
-    }
-  ],
-  "vite/luciano-manzin": [
-    {
-      "href": "studi/abitare/index.html#anita-glavicich",
-      "title": "Una casa a Campagnuzza, una famiglia a New York"
-    }
-  ],
-  "vite/ljubka-sorli": [
-    {
-      "href": "studi/abitare/index.html#un-libro-per-sessantacinque-studenti",
-      "title": "Ljubka Šorli, un libro per sessantacinque studenti"
-    }
-  ],
-  "luoghi/zara": [
-    {
-      "href": "studi/rotte/index.html#bagnoli-bremerhaven-halifax",
-      "title": "Da Zara a Halifax, una famiglia in due partenze"
-    },
-    {
-      "href": "studi/zara-in-fotografia/index.html#zara-macerie-mercato-brkan",
-      "title": "Macerie, case e mercato: Zara vista da Ante Brkan"
-    },
-    {
-      "href": "studi/nomi/index.html#zara",
-      "title": "Repertorio dei nomi dei luoghi"
-    }
-  ],
-  "vite/ave-maria-bavcevich-vodopia": [
-    {
-      "href": "studi/rotte/index.html#bagnoli-bremerhaven-halifax",
-      "title": "Da Zara a Halifax, una famiglia in due partenze"
-    }
-  ],
   "luoghi/trieste": [
+    {
+      "href": "studi/alessandria/index.html#lavoro-tra-trieste-e-alessandria-1897",
+      "title": "Quanto valeva un mese di lavoro ad Alessandria?"
+    },
     {
       "href": "studi/rotte/index.html#quattro-posti-sul-saturnia",
       "title": "Quattro passaggi da Trieste a Halifax"
@@ -661,6 +579,108 @@ const researchConnections = {
       "title": "Zone A e B: stessa lettera, diverso ordinamento"
     }
   ],
+  "vite/marija-koron": [
+    {
+      "href": "studi/alessandria/index.html#marija-koron",
+      "title": "Marija Koron, la bambinaia dei Douek"
+    }
+  ],
+  "vite/felicita-koglot-peric": [
+    {
+      "href": "studi/alessandria/index.html#lettere-tra-alessandria-e-bilje",
+      "title": "Una lettera tra Alessandria e Bilje"
+    }
+  ],
+  "vite/rosalia-devetak-juren": [
+    {
+      "href": "studi/profughi/index.html#zaledje-asburgico",
+      "title": "Nell’interno asburgico: campi, scuole e famiglie"
+    }
+  ],
+  "vite/clelia-resen-cassanego": [
+    {
+      "href": "studi/profughi/index.html#rifugio-in-italia",
+      "title": "Verso l’Italia: una famiglia fra Lucca e Casale"
+    },
+    {
+      "href": "studi/profughi/index.html#ritorni-a-tappe",
+      "title": "Il ritorno fu un’altra tappa"
+    }
+  ],
+  "vite/edvard-ravnikar": [
+    {
+      "href": "studi/abitare/index.html#nuovo-centro",
+      "title": "Un centro nuovo per un retroterra diviso"
+    },
+    {
+      "href": "studi/abitare/index.html#disegno-cantiere",
+      "title": "Dal disegno al cantiere"
+    }
+  ],
+  "vite/darko-bratina": [
+    {
+      "href": "studi/abitare/index.html#prehodi-e-permessi",
+      "title": "Passare, incontrarsi, fare provvista"
+    }
+  ],
+  "vite/marija-mercina": [
+    {
+      "href": "studi/abitare/index.html#marija-mercina-scuola-e-confine",
+      "title": "Marija Mercina fra il ginnasio, i ciliegi e il confine"
+    },
+    {
+      "href": "studi/abitare/index.html#un-libro-per-sessantacinque-studenti",
+      "title": "Ljubka Šorli, un libro per sessantacinque studenti"
+    }
+  ],
+  "vite/anita-glavicich": [
+    {
+      "href": "studi/abitare/index.html#anita-glavicich",
+      "title": "Una casa a Campagnuzza, una famiglia a New York"
+    }
+  ],
+  "vite/brunetta-sirotti": [
+    {
+      "href": "studi/abitare/index.html#anita-glavicich",
+      "title": "Una casa a Campagnuzza, una famiglia a New York"
+    }
+  ],
+  "vite/luciano-manzin": [
+    {
+      "href": "studi/abitare/index.html#anita-glavicich",
+      "title": "Una casa a Campagnuzza, una famiglia a New York"
+    }
+  ],
+  "vite/ljubka-sorli": [
+    {
+      "href": "studi/abitare/index.html#un-libro-per-sessantacinque-studenti",
+      "title": "Ljubka Šorli, un libro per sessantacinque studenti"
+    }
+  ],
+  "luoghi/zara": [
+    {
+      "href": "studi/rotte/index.html#bagnoli-bremerhaven-halifax",
+      "title": "Da Zara a Halifax, una famiglia in due partenze"
+    },
+    {
+      "href": "studi/zara-in-fotografia/index.html#zara-macerie-mercato-brkan",
+      "title": "Macerie, case e mercato: Zara vista da Ante Brkan"
+    },
+    {
+      "href": "studi/ana-vidovic-anka-i-stanko/index.html#anka-stanko-due-lingue",
+      "title": "Due lettori davanti allo stesso libro"
+    },
+    {
+      "href": "studi/nomi/index.html#zara",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/ave-maria-bavcevich-vodopia": [
+    {
+      "href": "studi/rotte/index.html#bagnoli-bremerhaven-halifax",
+      "title": "Da Zara a Halifax, una famiglia in due partenze"
+    }
+  ],
   "vite/aurelia-gorella-riosa": [
     {
       "href": "studi/rotte/index.html#quattro-posti-sul-saturnia",
@@ -777,6 +797,10 @@ const researchConnections = {
     {
       "href": "studi/rotte/index.html#giulio-marongiu-pola-fertilia",
       "title": "Da Pola a Fertilia, il ritorno sul Klizia"
+    },
+    {
+      "href": "studi/rotte/index.html#fertilia-case-officine-e-terra",
+      "title": "Case, officine e campi a Fertilia"
     }
   ],
   "vite/max-fabiani": [
@@ -789,6 +813,12 @@ const researchConnections = {
     {
       "href": "studi/narodni-dom/index.html#narodni-dom-memoria-atti-uso",
       "title": "Un bambino davanti al rogo; un palazzo restituito per tappe"
+    }
+  ],
+  "vite/gino-pavan": [
+    {
+      "href": "studi/pola-tempio-augusto-dopoguerra/index.html#pola-tempio-augusto-dopoguerra",
+      "title": "Uno scalpellino, un rilevatore e i disegni di una porta"
     }
   ],
   "vite/ante-brkan": [
@@ -1021,6 +1051,10 @@ const researchConnections = {
       "title": "Le scarpe di Libera nel conto dell’assistenza"
     },
     {
+      "href": "studi/rovigno-canti-1877/index.html#augurio-e-serenata",
+      "title": "Improvvisare un augurio, cantare dal porto"
+    },
+    {
       "href": "studi/confronti/index.html#tromba-ricordo-e-tracce",
       "title": "Quando Francesco seppe di Vines"
     },
@@ -1245,6 +1279,10 @@ const researchConnections = {
       "title": "Il ritorno, il 45 giri e la memoria pubblica di Pola"
     },
     {
+      "href": "studi/pola-in-un-disco/index.html#ascoltare-1947",
+      "title": "Ascoltare «1947» dalla banchina di Pola"
+    },
+    {
       "href": "studi/pola-in-un-disco/index.html#due-voci-a-spalato",
       "title": "Due voci per una canzone a Spalato"
     }
@@ -1261,6 +1299,18 @@ const researchConnections = {
     {
       "href": "studi/nomi/index.html#split",
       "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/ana-vidovic": [
+    {
+      "href": "studi/ana-vidovic-anka-i-stanko/index.html#anka-stanko-due-lingue",
+      "title": "Due lettori davanti allo stesso libro"
+    }
+  ],
+  "vite/antonio-ive": [
+    {
+      "href": "studi/rovigno-canti-1877/index.html#augurio-e-serenata",
+      "title": "Improvvisare un augurio, cantare dal porto"
     }
   ],
   "luoghi/materada": [
@@ -1784,6 +1834,12 @@ const researchConnections = {
       "href": "studi/nomi/index.html#volosca",
       "title": "Repertorio dei nomi dei luoghi"
     }
+  ],
+  "luoghi/sebenico": [
+    {
+      "href": "studi/nomi/index.html#sebenico",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
   ]
 };
 const placeStudyGuides = {
@@ -1795,6 +1851,10 @@ const placeStudyGuides = {
     {
       "title": "Dall’Adriatico al Canada, all’Australia e in Sardegna",
       "href": "studi/rotte/index.html#giulio-marongiu-pola-fertilia"
+    },
+    {
+      "title": "Chi ricostruì il Tempio d’Augusto a Pola",
+      "href": "studi/pola-tempio-augusto-dopoguerra/index.html#pola-tempio-augusto-dopoguerra"
     },
     {
       "title": "Le tabacchine fra Rovigno, Pola e l’Italia",
@@ -1895,17 +1955,11 @@ const placeStudyGuides = {
       "href": "studi/padriciano/index.html#oliva-morgan-la-maestra"
     }
   ],
-  "zara": [
-    {
-      "title": "Dall’Adriatico al Canada, all’Australia e in Sardegna",
-      "href": "studi/rotte/index.html#bagnoli-bremerhaven-halifax"
-    },
-    {
-      "title": "Dalle macerie alle case: Zara nelle fotografie di Ante Brkan",
-      "href": "studi/zara-in-fotografia/index.html#zara-macerie-mercato-brkan"
-    }
-  ],
   "trieste": [
+    {
+      "title": "Le aleksandrinke. Lavorare, curare, tornare",
+      "href": "studi/alessandria/index.html#lavoro-tra-trieste-e-alessandria-1897"
+    },
     {
       "title": "Dall’Adriatico al Canada, all’Australia e in Sardegna",
       "href": "studi/rotte/index.html#quattro-posti-sul-saturnia"
@@ -1981,6 +2035,20 @@ const placeStudyGuides = {
     {
       "title": "Lessico del confine",
       "href": "studi/lessico/index.html#regnicoli-pertinenza"
+    }
+  ],
+  "zara": [
+    {
+      "title": "Dall’Adriatico al Canada, all’Australia e in Sardegna",
+      "href": "studi/rotte/index.html#bagnoli-bremerhaven-halifax"
+    },
+    {
+      "title": "Dalle macerie alle case: Zara nelle fotografie di Ante Brkan",
+      "href": "studi/zara-in-fotografia/index.html#zara-macerie-mercato-brkan"
+    },
+    {
+      "title": "Anka e Stanko, un libro in due lingue",
+      "href": "studi/ana-vidovic-anka-i-stanko/index.html#anka-stanko-due-lingue"
     }
   ],
   "fiume": [
@@ -2073,6 +2141,10 @@ const placeStudyGuides = {
     {
       "title": "Le tabacchine fra Rovigno, Pola e l’Italia",
       "href": "studi/tabacco-adriatico/index.html#rovigno-1872"
+    },
+    {
+      "title": "Rovigno in due canti del 1877",
+      "href": "studi/rovigno-canti-1877/index.html#augurio-e-serenata"
     },
     {
       "title": "Quando le fonti danno date diverse",
@@ -2380,6 +2452,10 @@ const researchPlaceNames = {
     "Padriciano",
     "Padriče",
     "Padriciano / Padriče"
+  ],
+  "sebenico": [
+    "Sebenico",
+    "Šibenik"
   ]
 };
 const researchStoryPlaceNames = {
@@ -2409,7 +2485,8 @@ const researchStoryPlaceNames = {
   "volosca": "Volosca",
   "zagabria": "Zagabria",
   "bukovica": "Boccavizza",
-  "padriciano": "Padriciano"
+  "padriciano": "Padriciano",
+  "sebenico": "Sebenico"
 };
 const researchDocuments = [
   {
@@ -2483,6 +2560,24 @@ const researchDocuments = [
       }
     ],
     "rightsNote": "Wolfgang Fricke. CC BY 3.0. Fotografia ridimensionata e convertita in WebP."
+  },
+  {
+    "id": "fertilia-case-gazzetta-1950",
+    "title": "Gazzetta Ufficiale, pagina 2194",
+    "date": "29 luglio 1950",
+    "plates": [
+      "studio-rotte-fertilia-case-officine-e-terra"
+    ],
+    "sourceId": "ricerca-7af2cfd6dcff1c",
+    "topic": "Alloggi per gli esuli a Fertilia",
+    "note": "Nella colonna di destra, sotto «Ministero dell’interno», la terza voce assegna 45 milioni per le riparazioni a Fertilia. La relazione integrale comincia in basso a sinistra.",
+    "related": [
+      {
+        "href": "studi/rotte/index.html#fertilia-case-officine-e-terra",
+        "label": "Case, officine e campi a Fertilia"
+      }
+    ],
+    "rightsNote": "Gazzetta Ufficiale della Repubblica Italiana, n. 172 del 29 luglio 1950, p. 2194. Riproduzione digitale gratuita e non autentica."
   },
   {
     "id": "kamra-narodni-dom-trst",
@@ -2861,6 +2956,42 @@ const researchDocuments = [
       }
     ],
     "rightsNote": "Città di Pola, Službene novine 10/08, p. 460. Atto ufficiale pubblicato per informare la cittadinanza. Articolo 18, comma 3, della legge croata sul diritto d’autore. Pagina integrale in WebP."
+  },
+  {
+    "id": "rovigno-canto-19-1877",
+    "title": "Canto 19, pagina 14 dell’edizione del 1877",
+    "date": "1877",
+    "plates": [
+      "studio-rovigno-canti-1877-augurio-e-serenata"
+    ],
+    "sourceId": "ricerca-d30252b00e5626",
+    "topic": "Canti popolari di Rovigno",
+    "note": "Pagina 14. Tra due linee orizzontali si leggono il canto 19, le varianti e la nota di Ive sui nomi Fiamita e Pierito.",
+    "related": [
+      {
+        "href": "studi/rovigno-canti-1877/index.html#documento-augurio-e-serenata",
+        "label": "Improvvisare un augurio, cantare dal porto"
+      }
+    ],
+    "rightsNote": "Il libro di Antonio Ive uscì nel 1877. Wikimedia Commons contrassegna la scansione con il Public Domain Mark. L’avviso di Google Books chiede un uso non commerciale e la conservazione della filigrana, qui visibile sulla pagina intera."
+  },
+  {
+    "id": "rovigno-canto-27-1877",
+    "title": "Canto 27, pagina 19 dell’edizione del 1877",
+    "date": "1877",
+    "plates": [
+      "studio-rovigno-canti-1877-rovigno-canto-del-pescatore"
+    ],
+    "sourceId": "ricerca-e592bbd0bb2b62",
+    "topic": "Canti popolari di Rovigno",
+    "note": "Pagina 19. Il canto 27 occupa la metà superiore. Sotto i versi del pescatore si trova una breve spiegazione dialettale.",
+    "related": [
+      {
+        "href": "studi/rovigno-canti-1877/index.html#documento-rovigno-canto-del-pescatore",
+        "label": "Improvvisare un augurio, cantare dal porto"
+      }
+    ],
+    "rightsNote": "Il libro di Antonio Ive uscì nel 1877. Wikimedia Commons contrassegna la scansione con il Public Domain Mark. L’avviso di Google Books chiede un uso non commerciale e la conservazione della filigrana, qui visibile sulla pagina intera."
   },
   {
     "id": "fulvio-tomizza-epoca-1975-commons",
@@ -3312,11 +3443,11 @@ const researchDocuments = [
     "link": "Apri la fonte"
   },
   "ricerca-63e2e04f95f84f": {
-    "title": "Il porto di Pola sotto la neve",
+    "title": "I giorni dell’esodo a Pola: una popolazione in esilio",
     "url": "https://arenadipola.com/articoli/23988",
     "by": "Andrea Benedetti · L’Arena di Pola",
-    "date": "2 febbraio 1947 · pubblicata il 10 giugno 1995, p. 1",
-    "origin": "La fotografia di contesto di Andrea Benedetti mostra il porto di Pola sotto la neve. La didascalia pubblicata da L’Arena di Pola il 10 giugno 1995, p. 1, data lo scatto al 2 febbraio 1947 e identifica la nave Toscana sullo sfondo.",
+    "date": "2 febbraio 1947 · pubblicazione 10 giugno 1995",
+    "origin": "La didascalia dell’archivio nomina Andrea Benedetti, l’Alberghetto Moncenisio e la Toscana, e racconta come la fotografia giunse al giornale da New York. La scheda dichiara la licenza CC BY 4.0.",
     "link": "Apri la fonte"
   },
   "ricerca-46d53fea738c80": {
@@ -3365,7 +3496,8 @@ const researchDocuments = [
     "by": "Edizioni Piemme · scheda del libro e dell’autrice",
     "date": "Febbraio 2022",
     "origin": "La biografia indica la nascita a Pola il 3 ottobre 1941, la partenza con la madre per Cagliari nel luglio 1946 e l’affidamento nel 1947 alla nonna e agli zii paterni a Bolzano. Non dà il giorno della partenza.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-942d2cfa6e2d0c": {
     "title": "Egea Haffner, l’icona dell’esodo",
@@ -3824,7 +3956,7 @@ const researchDocuments = [
     "link": "Apri la fonte"
   },
   "ricerca-980b5baf67735a": {
-    "title": "Diego Kuzmin e Francesca Santoro, Il villaggio dell’esule. Storia della Campagnuzza e della sua chiesa",
+    "title": "Il villaggio dell’esule. Storia della Campagnuzza e della sua chiesa",
     "url": "https://www.anvgd.it/campagnuzza-da-villaggio-dellesule-a-borgo-di-gorizia/",
     "by": "Diego Kuzmin e Francesca Santoro",
     "date": "2007",
@@ -3878,7 +4010,8 @@ const researchDocuments = [
     "by": "Giovanni Ziberna e Valeria Baldan · ANVGD Gorizia e CDM",
     "date": "19 febbraio 2023",
     "origin": "Documentario di Giovanni Ziberna e Valeria Baldan, prodotto da ANVGD Gorizia con il Centro di Documentazione Multimediale, 2023, 23:48. I passaggi a 1:02, 6:43 e 19:31 sono indicati nella videoteca di Tracce di confine; i titoli sono redazionali.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-a4b42402cec085": {
     "title": "L’esodo attraverso gli occhi dei ragazzi di ieri e di oggi",
@@ -3950,7 +4083,8 @@ const researchDocuments = [
     "by": "Giovanni Ziberna e Valeria Baldan · ANVGD Gorizia e CDM",
     "date": "2023, 23:48",
     "origin": "L’estratto a 6:43 parla della vita familiare nei campi profughi; non è un passaggio specifico sul collegio Fabio Filzi.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-489a941878cb79": {
     "title": "Bilancio di previsione 2025",
@@ -3990,7 +4124,8 @@ const researchDocuments = [
     "by": "Giovanni Ziberna e Valeria Baldan · ANVGD Gorizia e CDM",
     "date": "2023, 23:48",
     "origin": "L’estratto dedicato alla chiesa inizia a 19:31 nella videoteca di Tracce di confine. Il minutaggio individua un passaggio, non attesta la durata del brano.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-23661aa773e1b6": {
     "title": "Aleksandrinke – življenje v Egiptu in doma",
@@ -4045,6 +4180,83 @@ const researchDocuments = [
     "origin": "L’archivio diocesano registra la parrocchia con il nome sloveno «Batuje» e dà «Battuglia» fra i nomi storici. La scheda aiuta a ritrovare nei cataloghi il paese delle famiglie Čebron e Koron.",
     "link": "Apri la fonte"
   },
+  "ricerca-4747fd1758e01d": {
+    "title": "Slovani v Egiptu · Soča",
+    "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3Adoc-VZIBXKZR",
+    "by": "Karol · Digital Library of Slovenia – dLib.si",
+    "date": "9 aprile 1897 · n. 15; Mlekuž colloca il brano sui salari a p. 2",
+    "origin": "Fonte primaria: il record dLib identifica il numero e la biblioteca di provenienza; Mlekuž dà al primo dispaccio il titolo «Slovani v Egiptu» e colloca a p. 2 il brano sui salari. Bratina cita a p. 1 un diverso passo del primo dispaccio. La pagina originale non è stata visualizzata. Diritti: Public Domain; per il riuso dLib richiede l’attribuzione a Digital Library of Slovenia – dLib.si.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9e35151e678b60": {
+    "title": "Egiptsko iverje · Soča",
+    "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3Adoc-IO3312UT",
+    "by": "Karol · Digital Library of Slovenia – dLib.si",
+    "date": "11 giugno 1897 · n. 24 · p. 2 secondo Mlekuž",
+    "origin": "Fonte primaria: seconda parte del carteggio da Alessandria, con titolo «Egiptsko iverje» secondo Mlekuž. Non consultata a vista in questa ricerca.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-bd0e11e4128e09": {
+    "title": "Egiptsko iverje · Soča",
+    "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3Adoc-D5BSODX3",
+    "by": "Karol · Digital Library of Slovenia – dLib.si",
+    "date": "25 giugno 1897 · n. 26 · pp. 1–2 secondo Mlekuž",
+    "origin": "Fonte primaria: terza parte del carteggio da Alessandria, con titolo «Egiptsko iverje» secondo Mlekuž. Non consultata a vista in questa ricerca.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-17e0f800032f49": {
+    "title": "Aleksandrinke kot nosilke časti narodne skupnosti v dopisu Karola Pečnika iz Egipta (1897)",
+    "url": "https://ojs.zrc-sazu.si/twohomelands/article/view/10763",
+    "by": "Jernej Mlekuž · Dve domovini / Two Homelands, ZRC SAZU",
+    "date": "2016 · n. 43 · pp. 143–155",
+    "origin": "Studio storico che attribuisce il carteggio a Karol/Karel Pečnik, elenca titoli, date e pagine dei tre numeri e analizza la tensione fra argomento sociale e appartenenza nazionale. I dati salariali sono riportati come affermazioni di Pečnik. Licenza della versione editoriale: CC BY-NC-ND 4.0; qui si usa solo come fonte citata, senza riprodurne o tradurne il testo.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-27a88fb94e72ec": {
+    "title": "Aleksandrinke kot nosilke časti narodne skupnosti v dopisu Karola Pečnika iz Egipta (1897)",
+    "url": "https://ojs.zrc-sazu.si/twohomelands/article/download/10763/9925/30606#page=5",
+    "by": "Jernej Mlekuž · Dve domovini / Two Homelands",
+    "date": "2016",
+    "origin": "Pagina 147 a stampa, quinta pagina del PDF. Qui Mlekuž trascrive in sloveno il passo di Pečnik sulla paga, il cibo e l’orario di lavoro.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-97d36590949137": {
+    "title": "Pozabljeni zdravnik: vloga dr. Karla Pečnika pri vprašanju slovenske gospodarske samostojnosti in vključevanja v mednarodno trgovino",
+    "url": "https://portal-os.si/wp-content/uploads/2019/01/Rok_Bratina.pdf#page=39",
+    "by": "Rok Bratina · tesi di laurea, Facoltà di Studi umanistici, Università di Nova Gorica",
+    "date": "2016 · PDF p. 39 (p. 26 nel testo)",
+    "origin": "Studio biografico ed economico sul medico e corrispondente. Riporta una stima attribuita a Pečnik sulla popolazione slovena in Egitto e rinvia al n. 15 della Soča, p. 1; non è una verifica visiva della pagina. Usato qui per conservare la differenza di pagina rispetto al brano sui salari che Mlekuž riferisce a p. 2.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-76d24a51d0df65": {
+    "title": "Žensko priseljevanje in zaposlovanje v Trstu na prelomu 19. in 20. stoletja",
+    "url": "https://ojs.zrc-sazu.si/twohomelands/article/view/10809",
+    "by": "Aleksej Kalc · Dve domovini / Two Homelands, ZRC SAZU",
+    "date": "2014 · n. 40 · pp. 11–22",
+    "origin": "Studio basato sui dati censuari sull’immigrazione e sul lavoro femminile a Trieste; segnala che il servizio domestico era in larga parte svolto da donne immigrate. Offre contesto statistico distinto dalle cifre di Pečnik e non le convalida. Licenza della versione editoriale: CC BY-NC-ND 4.0.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-d241bb53378b4b": {
+    "title": "Gender, Mobility and Cosmopolitanism in a Trans-Mediterranean Perspective: Female Migration from Trieste’s Littoral to Egypt, 1860–1960",
+    "url": "https://doi.org/10.1111/1468-0424.12458",
+    "by": "Francesca Biancani · Gender & History",
+    "date": "2019 · vol. 31, n. 3 · pp. 699–716",
+    "origin": "Studio su migrazione femminile dal Litorale triestino verso l’Egitto, ricostruita attraverso ricerche archivistiche, storia orale e fonti pubbliche e letterarie. Nel record accademico l’itinerario è indicato via Trieste; il riferimento fornisce contesto generale, non prova un viaggio individuale nel 1897.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-3c59b5e49b3528": {
+    "title": "Pismo 362 · Aleksandrija–Bilje",
+    "url": "https://pisma.org/pismo/362",
+    "by": "Felicita Koglot Peric · Archivio Neda Rusjan Bric",
+    "date": "18 settembre 1923",
+    "origin": "Lettera privata in sloveno, con originale trascritto e facsimile online. È una voce diretta di Felicita e non un quadro generale delle condizioni di lavoro. La raccolta indica licenza CC BY-NC-ND 4.0.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
   "ricerca-bfc2e7ec4424f8": {
     "title": "Egiptovski otroci in njihove varuške aleksandrinke",
     "url": "https://www.etno-muzej.si/files/article/2_aleksandrinke_in_njihovi_varovanci1.pdf#page=14",
@@ -4078,15 +4290,6 @@ const researchDocuments = [
     "by": "Neja Vodopivec · Elektronska zbirka Pisma",
     "date": "Consultata nel 2026",
     "origin": "Il profilo ricostruisce due partenze per l’Egitto, il lavoro come bambinaia, il matrimonio, la nascita della figlia e il rientro definitivo. Si fonda anche sulla corrispondenza conservata dalla famiglia.",
-    "link": "Apri la fonte",
-    "localizedBy": true
-  },
-  "ricerca-3c59b5e49b3528": {
-    "title": "Pismo 362 · Aleksandrija–Bilje",
-    "url": "https://pisma.org/pismo/362",
-    "by": "Felicita Koglot Peric · Archivio Neda Rusjan Bric",
-    "date": "18 settembre 1923",
-    "origin": "Lettera privata in sloveno, con originale trascritto e facsimile online. È una voce diretta di Felicita e non un quadro generale delle condizioni di lavoro. La raccolta indica licenza CC BY-NC-ND 4.0.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
@@ -4813,6 +5016,54 @@ const researchDocuments = [
     "link": "Apri la fonte",
     "localizedBy": true
   },
+  "ricerca-c244b5281ea8fb": {
+    "title": "Fertilia dei Giuliani",
+    "url": "https://patrimonio.archivioluce.com/luce-web/detail/IL3000089825/1/-926.html",
+    "by": "Enrico Moretti · Istituto Nazionale Luce",
+    "date": "1949",
+    "origin": "Film sonoro, 12 min 57 s. La scheda D041705 permette di vedere il film e leggere la successione delle scene, dallo sbarco alle officine e alle reti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9c67dc9780bf50": {
+    "title": "Giuliani in Sardegna",
+    "url": "https://asac.labiennale.org/attivita/cinema/2906",
+    "by": "La Biennale di Venezia · ASAC",
+    "date": "1950",
+    "origin": "Scheda dell’11ª Mostra internazionale d’arte cinematografica del 1950. Registra il secondo titolo nella sezione dedicata alla tecnica e al lavoro. La presentazione parla di sessanta cittadini di Pola.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-392e50f00c0340": {
+    "title": "The World Refugees Made",
+    "url": "https://www.uplopen.com/books/2428/files/9b5e8b98-6153-42ef-b44e-7d945ca7c146.pdf#page=213",
+    "by": "Pamela Ballinger · Cornell University Press",
+    "date": "2020",
+    "origin": "Pagine a stampa 187–189, pp. 213–215 del PDF. Ballinger analizza la costruzione del racconto di fondazione e il ruolo che il commento assegna al pescatore.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7af2cfd6dcff1c": {
+    "title": "Relazione e decreto del Presidente della Repubblica 9 maggio 1950, n. 526",
+    "url": "https://www.gazzettaufficiale.it/eli/gu/1950/07/29/172/sg/pdf#page=2",
+    "by": "Gazzetta Ufficiale della Repubblica Italiana",
+    "date": "29 luglio 1950",
+    "origin": "Nella colonna di destra, sotto «Ministero dell’interno», la terza voce assegna 45 milioni per le riparazioni a Fertilia. La relazione integrale comincia in basso a sinistra.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-14fec177815f27": {
+    "title": "Assegnata anche a Fertilia la terra ai contadini profughi",
+    "url": "https://ino.unipu.hr/data/arena/1952/0618.pdf#page=4",
+    "by": "L’Arena di Pola",
+    "date": "18 giugno 1952",
+    "origin": "Pagina 4, nella parte superiore. L’articolo distingue i certificati consegnati il 12 maggio dalle ottanta famiglie che avrebbero beneficiato della distribuzione.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-23e5b5a87f514b": {
+    "title": "Nei pressi di Alghero nasce un quartiere destinato ai profughi giuliani",
+    "url": "https://patrimonio.archivioluce.com/luce-web/detail/IL5000022776/2/nei-pressi-alghero-nasce-quartiere-destinato-ai-profughi-giuliani.html",
+    "by": "La Settimana Incom · Archivio Luce",
+    "date": "28 agosto 1952",
+    "origin": "Numero 00832, servizio di 1 min 03 s. Le sequenze elencano lo sbarco, la bandiera triestina benedetta e la corona gettata in mare.",
+    "link": "Apri la fonte"
+  },
   "ricerca-911c0cca683690": {
     "title": "Ricordiamoli · Ave Maria Vodopia",
     "url": "https://bpb-ca-c1.wpmucdn.com/sites.uoguelph.ca/dist/d/120/files/2020/10/Boletin-163-September-2015.pdf#page=14",
@@ -5046,6 +5297,95 @@ const researchDocuments = [
     "by": "Fotografo non indicato · Fondo OZE NŠK, Trieste",
     "date": "1904–1920 (as listed by Kamra)",
     "origin": "OZE NŠK, Trieste · Kamra, CC BY-NC",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-859fe55c6517aa": {
+    "title": "Principi restauriranja Augustova hrama u Puli 1946. i 1947. godine",
+    "url": "https://hrcak.srce.hr/file/219178#page=2",
+    "by": "Ines Vanjak e Marko Špikić · Godišnjak zaštite spomenika kulture Hrvatske",
+    "date": "Fascicolo 37/38, p. 8 (PDF p. 2)",
+    "origin": "Studio in croato. Riporta la lettera del prefetto Ludovico Artusi: la bomba colpì il pronao alle 23:26 del 3 marzo 1945 e lasciò in piedi solo tre quarti di una colonna frontale; cita fotografie della Ward-Perkins Collection, British School at Rome, wpwar-05001 e wpwar-05011.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-5d0e6a214d8103": {
+    "title": "Principi restauriranja Augustova hrama u Puli 1946. i 1947. godine",
+    "url": "https://hrcak.srce.hr/file/219178#page=3",
+    "by": "Ines Vanjak e Marko Špikić · Godišnjak zaštite spomenika kulture Hrvatske",
+    "date": "Fascicolo 37/38, p. 9 (PDF p. 3)",
+    "origin": "Distingue il coordinamento di Fausto Franco da Trieste dalla supervisione sul posto di Mario Mirabella Roberti, Renato Grimani, Gino Pavan e Luigi Peteani; identifica Pavan come partecipante ai lavori e autore di un rilievo successivo.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-70b6fa0c69e408": {
+    "title": "Principi restauriranja Augustova hrama u Puli 1946. i 1947. godine",
+    "url": "https://hrcak.srce.hr/file/219178#page=4",
+    "by": "Ines Vanjak e Marko Špikić · Godišnjak zaštite spomenika kulture Hrvatske",
+    "date": "Fascicolo 37/38, p. 10 (PDF p. 4)",
+    "origin": "Documenta le lavorazioni del maestro scalpellino Antonio Mismasi, di Vrsar/Orsera, e il capitello conservato al Museo archeologico dell’Istria, inv. fn. 521.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-8628fa0d082253": {
+    "title": "Principi restauriranja Augustova hrama u Puli 1946. i 1947. godine",
+    "url": "https://hrcak.srce.hr/file/219178#page=12",
+    "by": "Ines Vanjak e Marko Špikić · Godišnjak zaštite spomenika kulture Hrvatske",
+    "date": "Fascicolo 37/38, p. 18 (PDF p. 12)",
+    "origin": "Distingue il completamento della copertura del pronao il 10 luglio 1947, definito dagli autori la fine ufficiale dei lavori, dalle attività di pulizia e finitura di agosto e dalle opere rimaste incomplete. Dice che il Museo archeologico dell’Istria completò la pavimentazione esterna negli anni Cinquanta.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-0fdf1bc75106d0": {
+    "title": "Pola. Tempio d’Augusto",
+    "url": "https://www.loc.gov/pictures/item/2017660944/",
+    "by": "Photoglob · Library of Congress, Prints and Photographs Division",
+    "date": "Circa 1890–1906; catalogato in Detroit nel 1905 e acquistato nel 1906",
+    "origin": "La stampa numerata 9970 P.Z. documenta la facciata prima della guerra. La scheda assegna l’intervallo 1890–1906. Riproduzione LC-DIG-ppmsca-52883.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-32397929800db7": {
+    "title": "Photochrom Prints · Rights and Access",
+    "url": "https://www.loc.gov/collections/photochrom-prints/about-this-collection/rights-and-access/",
+    "by": "Library of Congress",
+    "date": "Pagina sui diritti della collezione, consultata il 3 dicembre 2026",
+    "origin": "La Library of Congress dichiara che per gli oggetti della raccolta non risultano restrizioni note; verificare comunque la scheda specifica prima del riuso.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-52d576310aa3ae": {
+    "title": "Historic overview-more details",
+    "url": "https://www.istra-istria.hr/en/region-of-istria/general-information/historic-review/historic-overview-more-details/?acc_text_size=2rem",
+    "by": "Regione Istriana",
+    "date": "Pagina istituzionale, consultata il 3 dicembre 2026",
+    "origin": "Alle pp. digitali/righe 87–89 distingue Pola, enclave nella Zona A anglo-americana, dal Territorio Libero di Trieste e riferisce il passaggio alla Jugoslavia con l’entrata in vigore del Trattato di pace.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-9565e39584a4ac": {
+    "title": "Il Tempio d’Augusto ricostruito da Tito!",
+    "url": "https://ino.unipu.hr/data/arena/1959/1103.pdf#page=1",
+    "by": "L’Arena di Pola, settimanale dell’esilio",
+    "date": "3 novembre 1959, anno XV, n. 618 (nuova serie 1196), p. 1",
+    "origin": "La pagina titola «Il Tempio d’Augusto ricostruito da Tito!» e precisa nel sottotitolo che il prof. Mario Mirabella Roberti ne diresse la ricostruzione per volontà dell’Italia prima dell’occupazione jugoslava. Testimonia una lettura politica dell’opera nel 1959, non una fonte tecnica indipendente.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-6f8df00a45b2e4": {
+    "title": "Breve biografia cronologica di Gino Pavan",
+    "url": "https://sabapfvg.cultura.gov.it/wp-content/uploads/2022/11/biografia-Pavan-e-istituti-coinvolti.pdf#page=1",
+    "by": "Soprintendenza Archeologia, Belle Arti e Paesaggio del Friuli Venezia Giulia",
+    "date": "Scheda cronologica, consultata il 3 dicembre 2026, p. 1",
+    "origin": "Registra nascita, diploma, ingresso alla Soprintendenza nel novembre 1945 e laurea in Architettura nel 1959.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-a2ba556f3a2762": {
+    "title": "Il tempio d’Augusto di Pola",
+    "url": "https://www.istitutogiuliano.it/pubblicazioni/Il_tempio_di_Augusto_di_Pola.htm",
+    "by": "Gino Pavan · scheda editoriale dell’Istituto Giuliano di storia, cultura e documentazione",
+    "date": "Volume del 2000",
+    "origin": "La pagina editoriale descrive una relazione sul restauro dopo il bombardamento del 1945 e appunti separati sui lavori del 1919–23; non fornisce il testo integrale del capitolo.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
@@ -6253,7 +6593,8 @@ const researchDocuments = [
     "by": "Špela Ledinek Lozej e Nataša Rogelja",
     "date": "2012 · Slavistična revija 60/3, pp. 537–560",
     "origin": "Špela Ledinek Lozej e Nataša Rogelja, Slavistična revija 60/3 (2012), pp. 537–560. Ricostruzione etnografica della biografia e della rotta, con interviste a Marija (1994–1996) citate nella nota 4; fonte principale per date, lavoro e famiglia.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-9969b9f91b4539": {
     "title": "Šavrinkas: Women work migrations in the first half of the 20th century in Istria and the popularization of Šavrinkas today",
@@ -6285,7 +6626,8 @@ const researchDocuments = [
     "by": "Nataša Rogelja e Špela Ledinek",
     "date": "1997 · Etnolog 7, pp. 131–145",
     "origin": "Nataša Rogelja e Špela Ledinek, Etnolog 7 (1997), pp. 131–145. Studio etnografico sulla tratta delle uova dall’ultimo scorcio del XIX secolo alla Seconda guerra mondiale e sulla trasformazione successiva della venditrice storica in simbolo.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-6e608f1661f685": {
     "title": "Šavrinske zgodbe",
@@ -7188,6 +7530,46 @@ const researchDocuments = [
     "origin": "Fonte culturale slovena sul progetto musicale dedicato a Endrigo.",
     "link": "Apri la fonte"
   },
+  "ricerca-c43b90df076b03": {
+    "title": "L’Arena di Pola · Pola è in lutto",
+    "url": "https://hrcak.srce.hr/file/122728#page=14",
+    "by": "L’Arena di Pola",
+    "date": "20 agosto 1946",
+    "origin": "Prima pagina riprodotta da Tea Čonč a p. 146 del suo articolo, pagina 14 del PDF. Sono visibili la testata, il titolo e il richiamo alle autorità.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-cb8389702c6934": {
+    "title": "Eksplozija na Vergaroli u Puli 18. kolovoza 1946. godine: pokušaj rekonstrukcije i izazovi tumačenja",
+    "url": "https://hrcak.srce.hr/82529",
+    "by": "Tea Čonč · Povijest u nastavi",
+    "date": "2009",
+    "origin": "Articolo di ricerca in croato, vol. VII, n. 14 (2), pp. 133–176. Čonč confronta la stampa coeva con altri documenti e ricostruzioni.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-93ee366484933c": {
+    "title": "L’esodo degli italiani da Pola",
+    "url": "https://www.youtube.com/watch?v=hWRjMVX1Mo0",
+    "by": "La Settimana Incom · Archivio Luce Cinecittà",
+    "date": "21 febbraio 1947",
+    "origin": "Numero 46. Copia pubblicata dal canale dell’archivio. Nella descrizione l’archivio elenca le sequenze di Venezia, Pola e dell’imbarco.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-07199e22a52da0": {
+    "title": "Pola, Goodbye (1947)",
+    "url": "https://pric.unive.it/projects/cbatrieste/digital-archive/pola-goodbye-1947",
+    "by": "CBA Trieste · Università Ca’ Foscari Venezia",
+    "date": "1947",
+    "origin": "Scheda filmografica con copia integrale e studio del commento sonoro. Attribuisce la regia a Enrico Moretti e la fotografia a Gianni Alberto Vitrotti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1fc88a2bb62fd0": {
+    "title": "L’Arena di Pola · 2887",
+    "url": "https://arenadipola.com/immagini/pagine/1995/95-0610p001.jpg",
+    "by": "L’Arena di Pola",
+    "date": "10 giugno 1995",
+    "origin": "Prima pagina integrale del numero in cui fu pubblicata la fotografia. La data della testata si riferisce alla pubblicazione, quella della didascalia allo scatto.",
+    "link": "Apri la fonte"
+  },
   "ricerca-87a361fb2d431b": {
     "title": "Mini-MIDEM Arranged For Split ’70",
     "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/70s/1970/Billboard%201970-07-04.pdf#page=68",
@@ -7236,6 +7618,137 @@ const researchDocuments = [
     "origin": "Intervista alla figlia Claudia Endrigo. La data è quella di pubblicazione riportata nell’articolo, non quella di eventuale inoltro del ritaglio. Claudia ricorda cucina, pesca, barzellette, le estati insieme e il carattere affettuoso del padre.",
     "link": "Apri la fonte",
     "localizedBy": true
+  },
+  "ricerca-d72036253e8dff": {
+    "title": "Anka i Stanko ili Dubrava Mojanka blizu Splita … (HRB01-01794)",
+    "url": "https://bibliografija.nsk.hr/hrb/HRB01/glavni_niz.html#HRB01-01794",
+    "by": "Hrvatska retrospektivna bibliografija · Nacionalna i sveučilišna knjižnica u Zagrebu",
+    "date": "Edizione del 1841",
+    "origin": "La scheda HRB01-01794 identifica la stamperia Demarchi di Zara, i due titoli, le trentadue pagine e la traduzione italiana a fronte.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-29b4a10397d4b0": {
+    "title": "Ana Vidović: književni profil",
+    "url": "https://casopis-croatica.hr/images/arhiv/NCroatica_53-2009.pdf#page=32",
+    "by": "Mirko Tomasović · Nova Croatica III/2009",
+    "date": "2009, pp. 1–31",
+    "origin": "Alle pp. 28–29 a stampa (PDF pp. 32–33) traduce e analizza la memoria autobiografica premessa all’edizione di Romolo del 1856. Vidović si presenta come figlia di Nikola Vusio, ricorda l’uso di italiano e croato in Dalmazia, il matrimonio, il soggiorno a Pago e l’origine di Anka i Stanko.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-24b4ce4ba1528c": {
+    "title": "Ana Vidović: književni profil",
+    "url": "https://casopis-croatica.hr/images/arhiv/NCroatica_53-2009.pdf#page=11",
+    "by": "Mirko Tomasović · Nova Croatica",
+    "date": "2009, pp. 1–31",
+    "origin": "Pagine 7–8 a stampa, PDF pp. 11–12: origine narrativa, luoghi della leggenda, struttura in due canti e decasillabi.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6340efdc0b14dd": {
+    "title": "Ana Vidović: književni profil",
+    "url": "https://casopis-croatica.hr/images/arhiv/NCroatica_53-2009.pdf#page=12",
+    "by": "Mirko Tomasović · Nova Croatica III/2009",
+    "date": "2009, pp. 1–31",
+    "origin": "Alle pp. 7–8 a stampa (PDF pp. 11–12), Tomasović tratta la ricezione del poemetto e attribuisce la recensione a Ivan Mažuranić.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-8d395fb4ade2f1": {
+    "title": "Danica ilirska, VII/25 (1841), p. 103 — «Literatura Ilirska»",
+    "url": "https://books.google.com/books?id=Uvs8AAAAIAAJ&pg=PA103",
+    "by": "Danica ilirska · Google Books viewer",
+    "date": "1841",
+    "origin": "Pagina 103 a stampa: qui inizia la recensione di Anka i Stanko sotto il titolo «Literatura Ilirska». Il lettore apre direttamente la pagina del volume digitalizzato.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ac488ddf4d1862": {
+    "title": "Danica ilirska, VII/25 (1841), p. 104 — continuazione e firma",
+    "url": "https://books.google.com/books?id=Uvs8AAAAIAAJ&pg=PA104",
+    "by": "Danica ilirska · Google Books viewer",
+    "date": "1841",
+    "origin": "Pagina 104 a stampa: continua la recensione e compare la sola firma «I. M.». L’attribuzione a Ivan Mažuranić è bibliografica, non una firma estesa nel periodico.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-8209b7e618d831": {
+    "title": "Danica ilirska, VII/25 (1841), masthead printed p. 97",
+    "url": "https://books.google.com/books?id=Uvs8AAAAIAAJ&pg=PA97",
+    "by": "Danica ilirska · Google Books viewer",
+    "date": "19 giugno 1841",
+    "origin": "Il frontespizio del fascicolo riporta tečaj VII, broj 25 e «U Subotu 19. Lipnja 1841.». Questa è la data del numero, non una data stampata accanto alla recensione.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-aea7718d0f244e": {
+    "title": "Hrvatske književnice 19. stoljeća i njihova recepcija u hrvatskoj književnoj historiografiji",
+    "url": "https://repozitorij.hrstud.unizg.hr/dissertations/hrstud%3A933/show-file/0#page=171",
+    "by": "Josipa Dragičević · Hrvatski studiji Sveučilišta u Zagrebu",
+    "date": "Tesi di dottorato, 2015",
+    "origin": "La nota bibliografica 256 identifica I. M. come Ivan Mažuranić e cita «Literatura ilirska», Danica ilirska, VII, n. 25, pp. 103–104, Zagabria, 19 giugno 1841.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6b77ff3911b577": {
+    "title": "Vidović, Ana",
+    "url": "https://www.enciklopedija.hr/clanak/vidovic-ana",
+    "by": "Leksikografski zavod Miroslav Krleža",
+    "date": "Voce online, consultata il 3 dicembre 2026",
+    "origin": "Riporta nascita a Sebenico il 7 settembre 1800 e morte a Zara il 12 settembre 1879.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-d30252b00e5626": {
+    "title": "Canti popolari istriani raccolti a Rovigno ed annotati",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Canti_popolari_istriani.pdf#page=51",
+    "by": "Antonio Ive · Ermanno Loescher",
+    "date": "1877",
+    "origin": "Pagina 51 del PDF di 423 pagine; corrisponde alla p. 14 stampata e contiene il canto n. 19 con la nota sui nomi variabili. La numerazione di stampa è visibile nel raster integrale conservato in tmp.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e592bbd0bb2b62": {
+    "title": "Canti popolari istriani raccolti a Rovigno ed annotati",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Canti_popolari_istriani.pdf#page=56",
+    "by": "Antonio Ive · Ermanno Loescher",
+    "date": "1877",
+    "origin": "Pagina 56 del PDF di 423 pagine; corrisponde alla p. 19 stampata e contiene il canto n. 27. La scansione completa conserva la numerazione originale e la filigrana Google visibile in basso a destra.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7ab34a3fb69041": {
+    "title": "File:Canti popolari istriani.pdf",
+    "url": "https://commons.wikimedia.org/wiki/File:Canti_popolari_istriani.pdf",
+    "by": "Wikimedia Commons · Google Books",
+    "date": "2021",
+    "origin": "La scheda identifica Antonio Ive come autore, il 1877 come data dell’opera e il PDF di 423 pagine come scansione derivata da Google Books via Internet Archive. La scheda indica il pubblico dominio e Public Domain Mark 1.0. Nel frontespizio digitale Google chiede di limitare l’uso al non commerciale e di mantenere la filigrana; il raster in tmp conserva la pagina intera e la filigrana presente.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ba2c7c6ec02417": {
+    "title": "Canti popolari istriani raccolti a Rovigno ed annotati",
+    "url": "https://archive.org/stream/cantipopolariis01ivegoog/cantipopolariis01ivegoog_djvu.txt",
+    "by": "Antonio Ive · Ermanno Loescher",
+    "date": "1877",
+    "origin": "Frontespizio e prefazione del volume; prefazione datata Rovigno, luglio 1877. Ive descrive raccolta, dettatura, trascrizione e collaborazione di Antonio Sponza.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-84b0d1d65849dc": {
+    "title": "IVE, Antonio · Hrvatski biografski leksikon",
+    "url": "https://hbl.lzmk.hr/clanak/ive-antonio",
+    "by": "Leksikografski zavod Miroslav Krleža",
+    "date": "",
+    "origin": "Voce biografica in croato per nascita, studi, carriera a Graz e bibliografia delle raccolte istriane.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6b2c87843f4174": {
+    "title": "IVE, Antonio · Dizionario Biografico degli Italiani, vol. 62",
+    "url": "https://www.treccani.it/enciclopedia/antonio-ive_(Dizionario-Biografico)/",
+    "by": "Domenico Proietti · Treccani",
+    "date": "2004",
+    "origin": "Profilo critico che ricostruisce formazione e carriera e valuta la raccolta rovignese, il confronto con altri repertori e la rarità della notazione musicale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f3ab4d34259411": {
+    "title": "La musicalissima Rovigno nei suoi generi di canto: sintesi storico-repertoriale e nuovi apporti",
+    "url": "https://hrcak.srce.hr/en/file/350919",
+    "by": "David Di Paoli Paulovich · Atti del Centro di Ricerche Storiche di Rovigno, vol. XLVII",
+    "date": "2017",
+    "origin": "Pp. 457–458: sintesi storico-musicale locale, con la raccolta di Ive e il limite delle sole tredici melodie annotate.",
+    "link": "Apri la fonte"
   },
   "ricerca-99ef62eb7a0a48": {
     "title": "Materada",
@@ -7307,7 +7820,8 @@ const researchDocuments = [
     "by": "Sanja Roić · in Confini, identità, appartenenze, a cura di Angela Fabris e Ilvano Caliaro",
     "date": "2020, pp. 85–94 · De Gruyter, open access",
     "origin": "Studio accademico: distingue l’intreccio di motivi autobiografici e finzionali. Alle pp. 87–88 descrive l’italiano neostandard del romanzo e la presenza di voci croate; conta oltre quaranta prestiti alloglotti complessivi e cita il saggio dell’autore Uno scrittore tra due dialetti di matrice linguistica diversa.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-a38a2789b0152b": {
     "title": "Materada oltre i confini linguistici",
@@ -7315,7 +7829,8 @@ const researchDocuments = [
     "by": "Sanja Roić e Ante Brala · Italica Belgradensia, 1",
     "date": "2013, pp. 70–82",
     "origin": "Scheda di contributo scientifico originale: studio sociolinguistico dei prestiti croati e della commutazione di codice nel romanzo. Il record non fornisce il testo integrale.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-9d24715a444f94": {
     "title": "Letterature e lingue sul confine orientale",
@@ -7953,7 +8468,8 @@ const researchDocuments = [
     "by": "Andrei Glavina e Constantin Diculescu · Gutenberg, Joseph Göbl",
     "date": "1905",
     "origin": "Il frontespizio conserva i nomi degli autori, la città di stampa e l’anno. La riproduzione digitale è contrassegnata come pubblico dominio.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-b0f8620b7aca1a": {
     "title": "Glavina, Andrej",
@@ -8995,7 +9511,8 @@ const researchDocuments = [
     "by": "Rudi Pavšič e Marzio Lamberti · GoriziaEuropa",
     "date": "Maggio 2024 · intervista retrospettiva su eventi del 2004",
     "origin": "GoriziaEuropa, anno 15, n. 3, maggio 2024, pp. stampate 19–20 / PDF pp. 19–20. La cronologia degli eventi del 2004 precede l’intervista retrospettiva a Vittorio Brancati e Mirko Brulc, curata da Rudi Pavšič e Marzio Lamberti; il colloquio prosegue a p. 20.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-e2bc258d1ea5f3": {
     "title": "Pinacoteca dei sindaci",
@@ -9549,12 +10066,13 @@ const researchDocuments = [
     "link": "Apri la fonte"
   },
   "ricerca-f221f7aeb31098": {
-    "title": "Nikola Crnković, Mirjam Hinić, Ines Krota e Ive Zurak, “Arhivski fondovi i zbirke u Historijskom arhivu Rijeka”, entry 1.2.2.7–8, pp. 151–152",
+    "title": "“Arhivski fondovi i zbirke u Historijskom arhivu Rijeka”",
     "url": "https://hrcak.srce.hr/en/file/187608#page=49",
     "by": "Nikola Crnković, Mirjam Hinić, Ines Krota e Ive Zurak",
     "date": "1980 · Vjesnik historijskih arhiva u Rijeci i Pazinu 23, pp. 103–196",
     "origin": "Interfaccia Hrčak in inglese tramite /en; inventario in croato. Voce 1.2.2.7, p. 151: Kotarski sud Rijeka, lingue documentarie italiano e croato; ufficio fondiario, 1842–1924, scatola 27. La voce 1.2.2.8, p. 152, descrive il tribunale di Sušak (1861–1945) con documenti in croato, tedesco e italiano e scritture latina e gotica. L’inventario usa anche antiche forme latine e italiane nei nomi degli uffici.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-5f08c80ae33dfe": {
     "title": "Fiumei Hírlap, II. évfolyam, 256. szám, “Unica volta”, p. 1",
@@ -10402,6 +10920,22 @@ const researchDocuments = [
     "by": "Pavle Merkù · Založba ZRC, ZRC SAZU",
     "date": "2006",
     "origin": "Il repertorio toponomastico sloveno registra la forma accentata della voce e le attestazioni del nome.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-5f21c3d463671f": {
+    "title": "Šibenik",
+    "url": "https://www.enciklopedija.hr/clanak/sibenik",
+    "by": "Leksikografski zavod Miroslav Krleža",
+    "date": "",
+    "origin": "Descrive la baia presso la foce della Cherca e la posizione fra Zara e Spalato.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-3b2592faf42a89": {
+    "title": "Šibenik · GeoNames 3190941",
+    "url": "https://www.geonames.org/3190941/sibenik.html",
+    "by": "GeoNames",
+    "date": "",
+    "origin": "Coordinate del centro abitato e forme del nome nelle diverse lingue.",
     "link": "Apri la fonte"
   },
   "ricerca-7ecd9bd25cd91f": {
@@ -11588,6 +12122,7 @@ const researchDocuments = [
         "ricerca-8e4bb51986ac70"
       ]
     },
+    "plateId": "harbor",
     "playerSource": "ricerca-9b74cad4882f8b"
   },
   "max-fabiani": {
@@ -11637,6 +12172,56 @@ const researchDocuments = [
         "ricerca-87426443830d4f"
       ]
     }
+  },
+  "gino-pavan": {
+    "name": "Gino Pavan",
+    "placeId": "pola",
+    "otherPlaceIds": [
+      "trieste"
+    ],
+    "eraId": "esodo",
+    "years": "1921–2018",
+    "place": "Pola e Trieste",
+    "headline": "Gino Pavan e i disegni lasciati a Pola",
+    "teaser": "Il giovane disegnatore che partecipò alla ricostruzione del Tempio d’Augusto ne raccontò il cantiere mezzo secolo dopo. Una porta in legno rimasta da costruire unisce le due fasi del restauro.",
+    "sections": [
+      {
+        "title": "Da Venezia alla Soprintendenza di Trieste",
+        "text": "Gino Pavan nacque a Trieste il 20 gennaio 1921. Diplomato al liceo artistico di Venezia nel 1944, entrò alla Soprintendenza di Trieste nel novembre 1945. Aveva venticinque anni quando si aprì il cantiere di Pola. Conseguì la laurea in architettura a Venezia nel 1959.",
+        "refs": [
+          "ricerca-6f8df00a45b2e4"
+        ]
+      },
+      {
+        "title": "Il lavoro sul Foro",
+        "text": "Fausto Franco seguiva i lavori da Trieste. Sul posto c’erano il direttore del museo Mario Mirabella Roberti, Renato Grimani, Pavan e l’ingegnere Luigi Peteani. Dopo l’intervento, Pavan eseguì il rilievo architettonico del tempio. Le misure e i disegni registravano la costruzione uscita dal cantiere.",
+        "refs": [
+          "ricerca-5d0e6a214d8103"
+        ]
+      },
+      {
+        "title": "Che cosa rimase a Pola",
+        "text": "Quando Pavan e Mirabella Roberti lasciarono Pola, le porte progettate per il tempio erano ancora da montare. I loro disegni passarono ai nuovi responsabili del museo. Nel 2000 Pavan pubblicò il proprio resoconto della ricostruzione. Da quelle pagine sono partiti Ines Vanjak e Marko Špikić per seguire le decisioni prese sul Foro fra il 1946 e il 1947.",
+        "refs": [
+          "ricerca-8628fa0d082253",
+          "ricerca-a2ba556f3a2762",
+          "ricerca-5d0e6a214d8103"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Il libro di un partecipante",
+      "body": "Nel volume Il tempio d’Augusto di Pola Pavan dedica una relazione al restauro del dopoguerra. Lo studio di Vanjak e Špikić ne indica i passi usati per ricostruire l’ordine dei lavori.",
+      "refs": [
+        "ricerca-a2ba556f3a2762"
+      ]
+    },
+    "shareImage": {
+      "src": "assets/pola-tempio-fotocromo.webp",
+      "alt": "Fotocromo del Foro di Pola con la facciata a colonne del Tempio d’Augusto, circa 1890–1906."
+    },
+    "plateId": "studio-pola-tempio-augusto-dopoguerra"
   },
   "ante-brkan": {
     "name": "Ante Brkan",
@@ -12850,6 +13435,110 @@ const researchDocuments = [
       "alt": "Tre musicisti posano insieme a Recanati, prima di una serata dedicata a Giacomo Leopardi."
     },
     "plateId": "studio-pola-in-un-disco"
+  },
+  "ana-vidovic": {
+    "name": "Ana Vidović",
+    "placeId": "sebenico",
+    "otherPlaceIds": [
+      "zara"
+    ],
+    "eraId": "impero",
+    "years": "1841–1856",
+    "place": "Sebenico, Pago e Zara",
+    "headline": "Ana Vidović, una poetessa tra Sebenico e Zara",
+    "teaser": "La prima storia che mise in libro aveva per protagonisti due amanti dalmati. I versi erano in croato. Quindici anni dopo, per raccontare la propria vita, Ana Vidović scelse l’italiano.",
+    "sections": [
+      {
+        "title": "Le lingue di casa",
+        "text": "Era nata a Sebenico. Nell’introduzione a Romolo si presenta con il cognome Vusio e ricorda di aver imparato l’italiano e il croato da bambina. Per spiegare quella familiarità con due lingue rimanda al luogo in cui era cresciuta, la Dalmazia.",
+        "refs": [
+          "ricerca-6b77ff3911b577",
+          "ricerca-29b4a10397d4b0"
+        ]
+      },
+      {
+        "title": "Scrivere a Pago, stampare a Zara",
+        "text": "Dopo il matrimonio con Marko Antun Vidović cambiò più volte città seguendo gli incarichi del marito. Ricordava di aver cominciato a scrivere versi a Pago. A Zara nel 1841 i suoi versi croati uscirono con una traduzione italiana in prosa a fronte. Il libro arrivò fino a Zagabria. Il 19 giugno chi lo recensì per Danica ilirska chiese all’autrice di adottare l’ortografia illirica comune. Si firmò «I. M.», iniziali che gli studiosi riconducono a Ivan Mažuranić.",
+        "refs": [
+          "ricerca-29b4a10397d4b0",
+          "ricerca-d72036253e8dff",
+          "ricerca-8d395fb4ade2f1",
+          "ricerca-ac488ddf4d1862",
+          "ricerca-8209b7e618d831",
+          "ricerca-6340efdc0b14dd",
+          "ricerca-aea7718d0f244e"
+        ]
+      },
+      {
+        "title": "Il racconto che mise davanti a un poema",
+        "text": "Nel 1856 affidò la propria storia al lettore di Romolo sotto il titolo Il mio piccolo rendiconto. In quelle pagine riconobbe un debito verso Stjepan Ivačić, che le aveva suggerito la vicenda dei due amanti. Questa voce d’autrice si può leggere oggi nella traduzione croata di Mirko Tomasović.",
+        "refs": [
+          "ricerca-29b4a10397d4b0"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Una poetessa si racconta",
+      "body": "Nel testo autobiografico che precede Romolo, Vidović ricorda di aver appreso italiano e croato durante l’infanzia, racconta di aver cominciato a comporre a Pago e attribuisce a Stjepan Ivačić lo spunto di Anka i Stanko.",
+      "refs": [
+        "ricerca-29b4a10397d4b0"
+      ]
+    },
+    "storyPeriod": {
+      "startYear": 1841,
+      "endYear": 1856
+    }
+  },
+  "antonio-ive": {
+    "name": "Antonio Ive",
+    "placeId": "rovigno",
+    "otherPlaceIds": [],
+    "eraId": "impero",
+    "years": "1851–1937",
+    "place": "Rovigno e Graz",
+    "headline": "Antonio Ive, raccoglitore e annotatore",
+    "teaser": "Filologo e folklorista nato a Rovigno, Ive raccolse parole, canti e racconti in più località istriane. Il volume del 1877 nacque dal lavoro svolto nella sua città natale e conserva insieme testi, varianti e note linguistiche.",
+    "sections": [
+      {
+        "title": "Dalla città natale all’università",
+        "text": "Antonio Ive nacque a Rovigno il 13 agosto 1851 e morì a Graz il 9 gennaio 1937. Studiò a Capodistria e Vienna, insegnò per un periodo a Capodistria e nel 1894 ottenne una cattedra di italianistica all’Università di Graz. Il suo percorso unì filologia, dialettologia e ricerca sulle tradizioni popolari.",
+        "refs": [
+          "ricerca-84b0d1d65849dc",
+          "ricerca-6b2c87843f4174"
+        ]
+      },
+      {
+        "title": "Una raccolta con collaboratori",
+        "text": "Nella prefazione del volume, datata Rovigno nel luglio 1877, Ive ricorda che Adolfo Mussafia lo aveva esortato circa quattro anni prima a raccogliere canti, proverbi e racconti del paese. Scrive di aver messo insieme circa seicento canti e altrettanti proverbi a Rovigno. Riconosce l’aiuto di più persone e nomina l’abate Antonio Sponza, che gli fornì una buona parte dei canti: non dà però i nomi dei cantori dei singoli testi.",
+        "refs": [
+          "ricerca-ba2c7c6ec02417",
+          "ricerca-6b2c87843f4174"
+        ]
+      },
+      {
+        "title": "Parole locali, testi in circolazione",
+        "text": "Ive scrive che i canti gli venivano dettati nella parlata locale e spiega le scelte grafiche con cui cercò di avvicinarsi alla pronuncia. Le note confrontano i testi con repertori di altre regioni. La voce biografica di Treccani precisa che i canti non erano esclusivi di Rovigno e che soltanto tredici dei circa seicento hanno una notazione melodica, spesso imprecisa: la raccolta è preziosa per la lingua e le varianti, ma non identifica automaticamente luogo, autore o interprete di ogni canto.",
+        "refs": [
+          "ricerca-ba2c7c6ec02417",
+          "ricerca-6b2c87843f4174",
+          "ricerca-f3ab4d34259411"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Da una voce alla pagina",
+      "body": "Antonio Ive raccolse e annotò i testi; l’abate Antonio Sponza fornì una parte dei canti. Il volume non attribuisce i singoli componimenti a informatori o cantori nominati.",
+      "refs": [
+        "ricerca-ba2c7c6ec02417"
+      ]
+    },
+    "shareImage": {
+      "src": "assets/rovigno-canti-1877-c19-p14.webp",
+      "alt": "Pagina 14. Tra due linee orizzontali si leggono il canto 19, le varianti e la nota di Ive sui nomi Fiamita e Pierito."
+    },
+    "plateId": "studio-rovigno-canti-1877-augurio-e-serenata"
   },
   "fulvio-tomizza": {
     "name": "Fulvio Tomizza",
@@ -14313,6 +15002,22 @@ const researchDocuments = [
       "url": "https://creativecommons.org/licenses/by/3.0/"
     }
   },
+  "studio-rotte-fertilia-case-officine-e-terra": {
+    "src": "assets/fertilia-gu-1950-p2194.webp",
+    "width": 1488,
+    "height": 2105,
+    "url": "https://www.gazzettaufficiale.it/eli/gu/1950/07/29/172/sg/pdf#page=2",
+    "title": "Gazzetta Ufficiale, pagina 2194",
+    "alt": "Nella colonna di destra, sotto «Ministero dell’interno», la terza voce assegna 45 milioni per le riparazioni a Fertilia. La relazione integrale comincia in basso a sinistra.",
+    "caption": "Gazzetta Ufficiale della Repubblica Italiana, n. 172 del 29 luglio 1950, p. 2194. Riproduzione digitale gratuita e non autentica.",
+    "credit": "Gazzetta Ufficiale della Repubblica Italiana",
+    "sourceId": "ricerca-7af2cfd6dcff1c",
+    "nativeZoom": true,
+    "license": {
+      "label": "Gazzetta Ufficiale",
+      "url": "https://www.gazzettaufficiale.it/"
+    }
+  },
   "studio-narodni-dom": {
     "src": "assets/trieste-piazza.webp",
     "width": 1000,
@@ -14327,6 +15032,22 @@ const researchDocuments = [
     "license": {
       "label": "CC BY-NC",
       "url": "https://www.kamra.si/pogoji-uporabe/"
+    }
+  },
+  "studio-pola-tempio-augusto-dopoguerra": {
+    "src": "assets/pola-tempio-fotocromo.webp",
+    "width": 1633,
+    "height": 2200,
+    "url": "https://www.loc.gov/pictures/item/2017660944/",
+    "title": "Il Foro di Pola prima del bombardamento",
+    "alt": "Fotocromo del Foro di Pola con la facciata a colonne del Tempio d’Augusto, circa 1890–1906.",
+    "caption": "Photoglob, Pola. Tempio d’Augusto, n. 9970 P.Z., circa 1890–1906. Library of Congress, Prints and Photographs Division, LC-DIG-ppmsca-52883.",
+    "credit": "Photoglob · Library of Congress, Prints and Photographs Division",
+    "sourceId": "ricerca-0fdf1bc75106d0",
+    "nativeZoom": true,
+    "license": {
+      "label": "Library of Congress",
+      "url": "https://www.loc.gov/collections/photochrom-prints/about-this-collection/rights-and-access/"
     }
   },
   "studio-buccari-nuvole-e-terremoti": {
@@ -14707,6 +15428,38 @@ const researchDocuments = [
     "license": {
       "label": "NN 111/2021 · čl. 18(3)",
       "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2021_10_111_1941.html"
+    }
+  },
+  "studio-rovigno-canti-1877-augurio-e-serenata": {
+    "src": "assets/rovigno-canti-1877-c19-p14.webp",
+    "width": 1125,
+    "height": 1696,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Canti_popolari_istriani.pdf#page=51",
+    "title": "Canto 19, pagina 14 dell’edizione del 1877",
+    "alt": "Pagina 14. Tra due linee orizzontali si leggono il canto 19, le varianti e la nota di Ive sui nomi Fiamita e Pierito.",
+    "caption": "Antonio Ive, Rovigno, 1877. Pagina stampata 14, pagina 51 della scansione Google Books. Il volume è conservato anche su Wikimedia Commons.",
+    "credit": "Antonio Ive · Ermanno Loescher, 1877 · Google Books",
+    "sourceId": "ricerca-d30252b00e5626",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public Domain Mark 1.0",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "studio-rovigno-canti-1877-rovigno-canto-del-pescatore": {
+    "src": "assets/rovigno-canti-1877-c27-p19.webp",
+    "width": 1125,
+    "height": 1696,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Canti_popolari_istriani.pdf#page=56",
+    "title": "Canto 27, pagina 19 dell’edizione del 1877",
+    "alt": "Pagina 19. Il canto 27 occupa la metà superiore. Sotto i versi del pescatore si trova una breve spiegazione dialettale.",
+    "caption": "Antonio Ive, Rovigno, 1877. Pagina stampata 19, pagina 56 della scansione Google Books. Il volume è conservato anche su Wikimedia Commons.",
+    "credit": "Antonio Ive · Ermanno Loescher, 1877 · Google Books",
+    "sourceId": "ricerca-e592bbd0bb2b62",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public Domain Mark 1.0",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
     }
   },
   "studio-tomizza-e-materada": {
@@ -15539,6 +16292,24 @@ const researchDocuments = [
         "Zvonimir Radolović"
       ]
     ]
+  },
+  "sebenico": {
+    "region": "Dalmazia",
+    "years": "1841–1856",
+    "intro": "Ana Vidović nacque in questa città. Nei suoi libri passarono dall’una all’altra lingua sia una leggenda dalmata sia i ricordi della sua formazione.",
+    "text": "Sebenico è il nome italiano del porto dalmata situato tra Zara e Spalato, vicino alla foce del fiume Cherca. In croato e in sloveno il nome è Šibenik.",
+    "name": "Sebenico / Šibenik",
+    "refs": [
+      "ricerca-5f21c3d463671f",
+      "ricerca-3b2592faf42a89",
+      "ricerca-6b77ff3911b577"
+    ],
+    "links": [
+      [
+        "vite/ana-vidovic",
+        "Ana Vidović"
+      ]
+    ]
   }
 })) {
     place.refs = place.refs.map(ref=>aliases.get(ref) || ref);
@@ -15582,6 +16353,23 @@ const researchDocuments = [
         "title": "Il catasto conta gli impianti"
       },
       "saline-di-pirano-catasto-1816"
+    ]
+  },
+  {
+    "before": "stampa1848",
+    "beforeWhen": null,
+    "sortDate": "1841",
+    "row": [
+      "1841",
+      "A Zara esce Anka i Stanko di Ana Vidović",
+      "Demarchi stampa in un solo volume i versi croati e la traduzione italiana in prosa. A Zagabria il giornale Danica ilirska apre una discussione sulla lingua del poemetto.",
+      "impero",
+      "ricerca-d72036253e8dff",
+      {
+        "href": "studi/ana-vidovic-anka-i-stanko/index.html#anka-stanko-due-lingue",
+        "title": "Due lettori davanti allo stesso libro"
+      },
+      "ana-vidovic-anka-i-stanko-anka-stanko-due-lingue"
     ]
   },
   {
@@ -15667,6 +16455,23 @@ const researchDocuments = [
         "title": "Un solo anno diventa riferimento"
       },
       "trieste-e-le-maree-datum-1875"
+    ]
+  },
+  {
+    "before": "mandic-giornale",
+    "beforeWhen": null,
+    "sortDate": "1877",
+    "row": [
+      "1877",
+      "I canti di Rovigno vanno in stampa",
+      "Antonio Ive pubblica i testi raccolti a Rovigno. In una nota a un canto di capodanno spiega come adattare i nomi alle persone a cui si canta.",
+      "impero",
+      "ricerca-d30252b00e5626",
+      {
+        "href": "studi/rovigno-canti-1877/index.html#augurio-e-serenata",
+        "title": "Improvvisare un augurio, cantare dal porto"
+      },
+      "rovigno-canti-1877-augurio-e-serenata"
     ]
   },
   {
@@ -15976,6 +16781,23 @@ const researchDocuments = [
     ]
   },
   {
+    "before": "pupoviolence",
+    "beforeWhen": null,
+    "sortDate": "1945-03-03",
+    "row": [
+      "3 marzo 1945",
+      "Una bomba distrugge il pronao del Tempio d’Augusto",
+      "Il prefetto Ludovico Artusi riferì alla Soprintendenza che sul fronte del tempio restava in piedi parte di una sola colonna. La sua lettera è citata dagli storici del restauro.",
+      "occupazioni",
+      "ricerca-859fe55c6517aa",
+      {
+        "href": "studi/pola-tempio-augusto-dopoguerra/index.html#pola-tempio-augusto-dopoguerra",
+        "title": "Uno scalpellino, un rilevatore e i disegni di una porta"
+      },
+      "pola-tempio-augusto-dopoguerra-pola-tempio-augusto-dopoguerra"
+    ]
+  },
+  {
     "before": "ftt",
     "beforeWhen": "10 febbraio / 15 settembre 1947",
     "sortDate": "1947-02-07",
@@ -16024,6 +16846,23 @@ const researchDocuments = [
         "title": "Le prime case e le tombe in città"
       },
       "abitare-stanovanja-in-groblja"
+    ]
+  },
+  {
+    "before": "london",
+    "beforeWhen": null,
+    "sortDate": "1952-05-12",
+    "row": [
+      "12 maggio 1952",
+      "I primi terreni agricoli a Fertilia",
+      "Secondo L’Arena di Pola vengono consegnati i certificati per cento ettari in località Lazzaretto. Fra le famiglie previste alcune devono ancora arrivare in Sardegna.",
+      "esodo",
+      "ricerca-14fec177815f27",
+      {
+        "href": "studi/rotte/index.html#fertilia-case-officine-e-terra",
+        "title": "Case, officine e campi a Fertilia"
+      },
+      "rotte-fertilia-case-officine-e-terra"
     ]
   },
   {

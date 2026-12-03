@@ -26,7 +26,7 @@ export function chronologyDocument({events, periods, yearKey, filter, sources, m
 <html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${title} · Tracce di confine</title><link rel="home" href="${siteUrl}"><link rel="canonical" href="${canonical}">
 <meta property="og:image" content="${new URL("assets/atlante-1800.jpg",siteUrl).href}"><meta property="og:image:alt" content="La Riva di Spalato in un fotocromo di fine Ottocento. Photoglob Zürich, Library of Congress.">
-<meta name="description" content="${introduction}"><meta property="og:type" content="article"><meta property="og:title" content="${title}"><meta property="og:description" content="${introduction}"><meta property="og:url" content="${canonical}">
+<meta name="description" content="${introduction}"><meta property="og:type" content="article"><meta property="og:site_name" content="Tracce di confine"><meta property="og:locale" content="it_IT"><meta property="og:title" content="${title}"><meta property="og:description" content="${introduction}"><meta property="og:url" content="${canonical}">
 <link rel="icon" href="../assets/segno.svg" type="image/svg+xml"><link rel="stylesheet" href="../stile.css">
 </head><body><a class="skip" href="#contenuto">Salta al contenuto</a>${header}
 <main id="contenuto" class="wrap inner-page" tabindex="-1"><article class="chronicle printable-timeline">

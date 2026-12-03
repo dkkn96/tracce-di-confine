@@ -1147,6 +1147,11 @@
       "otherPlaceIds": [],
       "era": "occupazioni",
       "when": "Brgudac, dicembre 1943",
+      "whenLabel": {
+        "it": "Brgudac, dicembre 1943",
+        "en": "Brgudac, December 1943",
+        "sl": "Brgudac, december 1943"
+      },
       "place": {
         "it": "Brgudac, nell’Istria nord-orientale",
         "sl": "Brgudac v severovzhodni Istri",

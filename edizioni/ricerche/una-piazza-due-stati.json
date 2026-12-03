@@ -822,7 +822,11 @@
         {
           "title": "Transalpina, 20 anni fa cadeva l’ultimo muro · A colloquio con i sindaci Vittorio Brancati e Mirko Brulc",
           "url": "https://www.goriziaeuropa.it/wp-content/uploads/2024/05/goriziaeuropa_2024-3.pdf#page=19",
-          "by": "Rudi Pavšič e Marzio Lamberti · GoriziaEuropa",
+          "by": {
+            "it": "Rudi Pavšič e Marzio Lamberti · GoriziaEuropa",
+            "en": "Rudi Pavšič and Marzio Lamberti · GoriziaEuropa",
+            "sl": "Rudi Pavšič in Marzio Lamberti · GoriziaEuropa"
+          },
           "date": "maggio 2024 · pp. 19–20",
           "detail": {
             "it": "La cronologia a p. 19 riporta il 12 febbraio 2004, le 10.36, l’apertura della piazza del 30 aprile e il 20 dicembre 2007. A pp. 19–20 segue il testo delle interviste curate da Rudi Pavšič e Marzio Lamberti a Vittorio Brancati e Mirko Brulc. È un resoconto retrospettivo, non una registrazione o un verbale contemporaneo.",
@@ -1381,7 +1385,11 @@
             "en": "GoriziaEuropa, year 15, no. 3, May 2024, printed pp. 19–20 / PDF pp. 19–20. The chronology of 2004 events precedes the retrospective interview with Vittorio Brancati and Mirko Brulc, conducted by Rudi Pavšič and Marzio Lamberti; the interview continues on p. 20.",
             "sl": "GoriziaEuropa, 15. letnik, št. 3, maj 2024, tiskani str. 19–20 / str. 19–20 v PDF-ju. Kronologiji dogodkov iz leta 2004 sledi retrospektivni intervju z Vittoriom Brancatijem in Mirkom Brulcem, ki sta ga pripravila Rudi Pavšič in Marzio Lamberti; pogovor se nadaljuje na str. 20."
           },
-          "by": "Rudi Pavšič e Marzio Lamberti · GoriziaEuropa",
+          "by": {
+            "it": "Rudi Pavšič e Marzio Lamberti · GoriziaEuropa",
+            "en": "Rudi Pavšič and Marzio Lamberti · GoriziaEuropa",
+            "sl": "Rudi Pavšič in Marzio Lamberti · GoriziaEuropa"
+          },
           "date": "Maggio 2024 · intervista retrospettiva su eventi del 2004"
         }
       ],

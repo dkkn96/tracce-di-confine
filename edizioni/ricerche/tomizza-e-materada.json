@@ -309,7 +309,11 @@
         {
           "title": "Personaggi e destino di frontiera in Fulvio Tomizza",
           "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110640069-006/pdf#page=3",
-          "by": "Sanja Roić · in Confini, identità, appartenenze, a cura di Angela Fabris e Ilvano Caliaro",
+          "by": {
+            "it": "Sanja Roić · in Confini, identità, appartenenze, a cura di Angela Fabris e Ilvano Caliaro",
+            "en": "Sanja Roić · in Confini, identità, appartenenze, edited by Angela Fabris and Ilvano Caliaro",
+            "sl": "Sanja Roić · v Confini, identità, appartenenze, uredili Angela Fabris in Ilvano Caliaro"
+          },
           "date": "2020, pp. 85–94 · De Gruyter, open access",
           "detail": {
             "it": "Studio accademico: distingue l’intreccio di motivi autobiografici e finzionali. Alle pp. 87–88 descrive l’italiano neostandard del romanzo e la presenza di voci croate; conta oltre quaranta prestiti alloglotti complessivi e cita il saggio dell’autore Uno scrittore tra due dialetti di matrice linguistica diversa.",
@@ -320,7 +324,11 @@
         {
           "title": "Materada oltre i confini linguistici",
           "url": "https://www.croris.hr/crosbi/publikacija/prilog-casopis/193708",
-          "by": "Sanja Roić e Ante Brala · Italica Belgradensia, 1",
+          "by": {
+            "it": "Sanja Roić e Ante Brala · Italica Belgradensia, 1",
+            "en": "Sanja Roić and Ante Brala · Italica Belgradensia, 1",
+            "sl": "Sanja Roić in Ante Brala · Italica Belgradensia, 1"
+          },
           "date": "2013, pp. 70–82",
           "detail": {
             "it": "Scheda di contributo scientifico originale: studio sociolinguistico dei prestiti croati e della commutazione di codice nel romanzo. Il record non fornisce il testo integrale.",

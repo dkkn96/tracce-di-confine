@@ -14,8 +14,8 @@ DATA = SITE / "edizioni/ricerche"
 BASE = "https://dkkn96.github.io/tracce-di-confine/"
 GROUPS = {
     "Famiglie e spostamenti": ("bambini-esuli-di-pola", "grado-profughi", "padriciano", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
-    "Lavoro e città": ("narodni-dom", "zara-in-fotografia", "operai-in-jugoslavia", "buccari-nuvole-e-terremoti", "scienza-sul-confine", "atelier-wulz", "trieste-e-le-maree", "gorizia-in-volo", "pescatori-del-carso", "tabacco-adriatico", "saline-di-pirano", "corso-9", "savrinke", "servola", "ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
-    "Scuola e lingue": ("pola-in-un-disco", "tomizza-e-materada", "carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
+    "Lavoro e città": ("narodni-dom", "pola-tempio-augusto-dopoguerra", "zara-in-fotografia", "operai-in-jugoslavia", "buccari-nuvole-e-terremoti", "scienza-sul-confine", "atelier-wulz", "trieste-e-le-maree", "gorizia-in-volo", "pescatori-del-carso", "tabacco-adriatico", "saline-di-pirano", "corso-9", "savrinke", "servola", "ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
+    "Scuola e lingue": ("pola-in-un-disco", "ana-vidovic-anka-i-stanko", "rovigno-canti-1877", "tomizza-e-materada", "carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
     "Guerra e persecuzioni": ("ospedale-franja", "rom-sinti-confine", "fiume-1813", "persecuzioni", "el-shatt"),
     "Leggere le fonti": ("una-piazza-due-stati", "versi-memorie-disegni", "censimento-1910", "confronti", "trattati", "archivi", "nomi", "lessico"),
 }
@@ -32,6 +32,9 @@ HOME = {
     "ospedale-franja": ("1918–1969", "Circhina", "assets/franja-pasice-2007-480.webp"),
     "buccari-nuvole-e-terremoti": ("1857–1992", "Buccari", "assets/buccari-nuvole-preview.webp"),
     "pola-in-un-disco": ("1933–2012", "Pola", "assets/endrigo-recanati-1999-preview.webp"),
+    "rovigno-canti-1877": ("1877", "Rovigno", "assets/rovigno-canti-1877-anteprima.webp"),
+    "pola-tempio-augusto-dopoguerra": ("1945–1959", "Pola", "assets/pola-tempio-fotocromo-550.webp"),
+    "ana-vidovic-anka-i-stanko": ("1841–1856", "Sebenico e Zara", "assets/zara-porta-terraferma-750.webp"),
     "tomizza-e-materada": ("1935–1999", "Giurizzani", "assets/tomizza-portrait-1975.jpg"),
     "scienza-sul-confine": ("1916–2006", "Trieste", "assets/hack-zanotti-2006-480.webp"),
     "atelier-wulz": ("1866–1981", "Trieste", "assets/wulz-trieste-preview.jpg"),
@@ -84,6 +87,7 @@ PLACE_LABELS.update({"buccari":"Buccari / Bakar", "volosca":"Volosca / Volosko",
 PLACE_LABELS["cerkno"] = "Circhina / Cerkno"
 PLACE_LABELS["bukovica"] = "Boccavizza"
 PLACE_LABELS["padriciano"] = "Padriciano / Padriče"
+PLACE_LABELS["sebenico"] = "Sebenico / Šibenik"
 LANGS = {"it":"Italiano","sl":"Slovenščina","hr":"Hrvatski","de":"Deutsch","en":"English","la":"Latina","fur":"Furlan","vec":"Vèneto","hu":"Magyar","ruo":"Vlaški / Žejanski","ar":"العربية"}
 PUBLISHERS = {"gazzettaufficiale.it":"Gazzetta Ufficiale", "treaties.un.org":"United Nations Treaty Collection", "digitallibrary.un.org":"United Nations Digital Library", "doi.org":"Benedetto Zaccaria · Cold War History"}
 DATES = {"gazzettaufficiale.it/eli/gu/1920":"1920", "gazzettaufficiale.it/eli/gu/1947":"1947", "080000028028c6f9":"1947", "080000028014704f":"1954", "record/593473":"1954", "08000002800cda20":"1975–1977", "10.1080/14682745":"2019–2020"}
@@ -369,9 +373,10 @@ def chapters_page(data, names):
                 last_second = second
                 stamp = f'{second//60}:{second%60:02}'
                 moments.append(
-                    f'<li><a href="{escape(watch_url, quote=True)}&amp;t={second}s" data-film-moment="{second}"'
+                    f'<li id="passaggio-{panel}-{second}"><a href="{escape(watch_url, quote=True)}&amp;t={second}s" data-film-moment="{second}"'
                     f' aria-controls="{panel}"><time datetime="PT{second}S">{stamp}</time>'
-                    f'<span>{escape(line(moment["label"]))}</span></a></li>'
+                    f'<span>{escape(line(moment["label"]))}</span></a>'
+                    f'<button type="button" class="cite-action" hidden data-cite-seconds="{second}">Cita il passaggio</button></li>'
                 )
             timeline = '<ol class="film-moments">' + "".join(moments) + '</ol>' if moments else ""
             paragraphs += (f'<div class="verg-external chapter-interview"><h3>{title}</h3>'
@@ -582,7 +587,7 @@ def shelf(data, prefix, person_names):
         img = cover.get("thumb") or cover.get("src") or (opening[0]["preview"] if opening else None)
         if not img:
             img = next((c["facsimile"].get("thumb") or c["facsimile"]["src"] for c in book.get("chapters",[]) if "facsimile" in c), None)
-        if not img and slug not in {"savrinke","radio-capodistria","persecuzioni","alessandria","scuole","san-giovanni","ferrovia","padriciano","zara-in-fotografia","operai-in-jugoslavia"}:
+        if not img and slug not in {"savrinke","radio-capodistria","persecuzioni","alessandria","scuole","san-giovanni","ferrovia","padriciano","zara-in-fotografia","operai-in-jugoslavia","ana-vidovic-anka-i-stanko"}:
             img = fallback
         picture = f'<img loading="lazy" src="{prefix}{escape(img,quote=True)}" alt="" width="320" height="180">' if img else ""
         names = " · ".join(p["name"] for p in book.get("people",[])[:3])
@@ -651,6 +656,8 @@ def build():
             people[p["id"]] = dict(name=p["name"],placeId=p["placeId"],otherPlaceIds=p.get("otherPlaceIds",[]),eraId=p["era"],years=line(p.get("whenLabel") or p["when"]),place=line(p.get("place")) or PLACE_LABELS.get(p["placeId"],p["placeId"]),headline=line(p["title"]),teaser=line(p["intro"]),sections=sections,publishedOn=p.get("publishedOn", "2026-12-01"),record={"title":line(rec.get("title")) or "Leggere la fonte","body":line(rec.get("body")) or line(p["sources"][0]["detail"]),"refs":[src_id(rec["sourceUrl"])] if rec.get("sourceUrl") and src_id(rec["sourceUrl"]) in sources else ids[:1]})
             if story_period is not None:
                 people[p["id"]]["storyPeriod"] = story_period
+            if p.get("plateId"):
+                people[p["id"]]["plateId"] = p["plateId"]
             if selection := p.get("chapterPlayer"):
                 chapter_id, kind = selection["chapter"], selection["media"]
                 if kind not in {"interview", "film", "recording"}:

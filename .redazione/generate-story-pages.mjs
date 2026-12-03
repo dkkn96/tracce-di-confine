@@ -14,7 +14,7 @@ const rootAddress = new URL(html.match(/<link rel="home" href="([^"]+)">/)[1]);
 // The data modules also register a few browser event handlers when loaded.
 const inertMediaQuery = {matches:false, addEventListener() {}};
 const dataContext = vm.createContext({
-  URL, document:{addEventListener() {}}, window:{matchMedia() {return inertMediaQuery;}}
+  URL, document:{addEventListener() {}}, window:{addEventListener() {}, matchMedia() {return inertMediaQuery;}}
 });
 
 for (const match of html.matchAll(/<script defer src="([^"?]+)(?:\?[^"]*)?"><\/script>/g)) {
@@ -88,7 +88,7 @@ function staticPlayer(source) {
     const watch = new URL(source.url);
     watch.searchParams.set("t", String(seconds) + "s");
     const stamp = Math.floor(seconds/60) + ":" + String(seconds%60).padStart(2,"0");
-    return `<li><a href="${escapeHtml(watch.href)}" data-film-moment="${seconds}" aria-controls="${panel}"><time datetime="PT${seconds}S">${stamp}</time><span>${escapeHtml(label)}</span></a></li>`;
+    return `<li id="passaggio-${panel}-${seconds}"><a href="${escapeHtml(watch.href)}" data-film-moment="${seconds}" aria-controls="${panel}"><time datetime="PT${seconds}S">${stamp}</time><span>${escapeHtml(label)}</span></a><button type="button" class="cite-action" hidden data-cite-seconds="${seconds}">Cita il passaggio</button></li>`;
   }).join("");
   return `<figure class="film-player verg-external"><figcaption><strong>${escapeHtml(player.title)}</strong><span>${escapeHtml(player.credit)}</span></figcaption>
     ${moments ? `<h3>Passaggi da ascoltare</h3><ol class="film-moments">${moments}</ol>` : ""}
@@ -125,10 +125,13 @@ function documentFor(id, person) {
   const canonical = new URL("persone/"+id+"/",rootAddress).href;
   const title = person.name + " · Tracce di confine";
   const isBronzin = id === "claudio-bronzin";
-  const defaultImage = isBronzin ? "assets/claudio-bronzin-condivisione.jpg" : "assets/atlante-1800.jpg";
-  const defaultAlt = isBronzin ? "Claudio Bronzin, da Pola a Firenze. Fotografia del cippo di Vergarolla a Pola nel 2016." : "La Riva di Spalato in un fotocromo di fine Ottocento. Photoglob Zürich, Library of Congress.";
-  const image = new URL(person.shareImage?.src || defaultImage, rootAddress).href;
-  const imageAlt = person.shareImage?.alt || defaultAlt;
+  const plate = person.plateId && plates[person.plateId];
+  if (person.plateId && !plate) throw new Error("Missing document for " + id + ": " + person.plateId);
+  const genericCover = {src:"assets/atlante-1800.jpg", alt:"La Riva di Spalato in un fotocromo di fine Ottocento. Photoglob Zürich, Library of Congress."};
+  const bronzinCover = {src:"assets/claudio-bronzin-condivisione.jpg", alt:"Claudio Bronzin, da Pola a Firenze. Fotografia del cippo di Vergarolla a Pola nel 2016."};
+  const share = person.shareImage || (isBronzin && bronzinCover) || (plate?.src?.startsWith("assets/") && plate.alt && plate) || genericCover;
+  const image = new URL(share.src, rootAddress).href;
+  const imageAlt = share.alt;
   const metadata = [
     meta("og:type","article"), meta("og:site_name","Tracce di confine"), meta("og:locale","it_IT"), meta("og:url",canonical),
     meta("og:title",title), meta("og:description",person.teaser), meta("og:image",image),

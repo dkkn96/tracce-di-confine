@@ -80,9 +80,13 @@
       ],
       "sources": [
         {
-          "title": "Nikola Crnković, Mirjam Hinić, Ines Krota e Ive Zurak, “Arhivski fondovi i zbirke u Historijskom arhivu Rijeka”, entry 1.2.2.7–8, pp. 151–152",
+          "title": "“Arhivski fondovi i zbirke u Historijskom arhivu Rijeka”",
           "url": "https://hrcak.srce.hr/en/file/187608#page=49",
-          "by": "Nikola Crnković, Mirjam Hinić, Ines Krota e Ive Zurak",
+          "by": {
+            "it": "Nikola Crnković, Mirjam Hinić, Ines Krota e Ive Zurak",
+            "en": "Nikola Crnković, Mirjam Hinić, Ines Krota and Ive Zurak",
+            "sl": "Nikola Crnković, Mirjam Hinić, Ines Krota in Ive Zurak"
+          },
           "date": "1980 · Vjesnik historijskih arhiva u Rijeci i Pazinu 23, pp. 103–196",
           "detail": {
             "it": "Interfaccia Hrčak in inglese tramite /en; inventario in croato. Voce 1.2.2.7, p. 151: Kotarski sud Rijeka, lingue documentarie italiano e croato; ufficio fondiario, 1842–1924, scatola 27. La voce 1.2.2.8, p. 152, descrive il tribunale di Sušak (1861–1945) con documenti in croato, tedesco e italiano e scritture latina e gotica. L’inventario usa anche antiche forme latine e italiane nei nomi degli uffici.",

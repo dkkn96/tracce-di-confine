@@ -16,8 +16,18 @@ const storyPlaces = Object.fromEntries(satelliteMap.spots.map(spot => [spot.id, 
   ...(storyPlaceScales[spot.id] ? {scale:storyPlaceScales[spot.id]} : {}),
   ...(spot.manifestId ? {manifestId:spot.manifestId} : {})
 }]));
-const storyOverviewLabels = new Set(["gorizia","gonars","trieste","parenzo","pola","fiume","arbe","zara","split"]);
-let showAllStoryMapLabels = false;
+const storyOverviewLabels = {
+  "adriatico":new Set(["trieste","pola","fiume","split"]),
+  "golfo":new Set(["gorizia","monfalcone","trieste","capodistria","grado","pirano"]),
+  "istria-quarnaro":new Set(["parenzo","fiume","pola","arbe"])
+};
+const storyRegionalLabelPositions = {
+  parenzo:{lx:6,ly:39,align:"start"},
+  fiume:{lx:72,ly:27.5,align:"start"},
+  pola:{lx:23,ly:87,align:"start"},
+  arbe:{lx:96,ly:80,align:"end"}
+};
+let storyMarkerConfig = null;
 
 const storyPairings = {
   "giuseppina-martinuzzi":"nelida-milani",
@@ -42,59 +52,95 @@ function peopleWith(field, value) {
 function storyMapLinks(selected, scale) {
   const lines = [];
   const points = [];
+  const labels = [];
   const regional = scale === "istria-quarnaro";
   const global = scale === "adriatico";
   const narrow = window.matchMedia("(max-width:850px)").matches;
-  const spots = scale === "golfo" ? storyGulfMap.spots.map(spot => ({...spot,...storyGulfPosition(spot)})) :
-    regional ? storyRegionalMap.spots.map(spot => ({...spot,...storyPosition(spot,storyRegionalMap.bounds)})) :
-    Object.entries(storyPlaces).map(([id,place])=>{
+  let spots;
+  let bounds;
+  if (scale === "golfo") {
+    spots=storyGulfMap.spots.map(spot=>({...spot,...storyGulfPosition(spot)}));
+    bounds=storyGulfMap.bounds;
+  } else if (regional) {
+    spots=storyRegionalMap.spots.map(spot=>({...spot,...storyPosition(spot,storyRegionalMap.bounds)}));
+    bounds=storyRegionalMap.bounds;
+  } else {
+    spots=Object.entries(storyPlaces).map(([id,place])=>{
       const mapSpot = satelliteMap.spots.find(spot=>spot.id===id);
       return {...place,...mapSpot,id,...storyPosition(place,satelliteMap.bounds)};
     });
+    bounds=satelliteMap.bounds;
+  }
   for (const spot of spots) {
     const id = spot.id;
     const active = selected === id;
-    const labelPosition = narrow || global ? (spot.mobile || spot) : spot;
-    const labelHeight = narrow ? 24 : global ? 38 : null;
-    const pointY = narrow && regional ? 14.84375 + spot.y*.703125 : spot.y;
-    const href = scale === "golfo" ? `#vite/golfo/${id}` : regional ? `#vite/istria-quarnaro/${id}` : `#vite/luogo/${id}`;
-    const showLabel = !global || showAllStoryMapLabels || storyOverviewLabels.has(id) || active;
+    let labelPosition=spot;
+    if (global) labelPosition=satelliteOverviewLabelPositions[id]||spot;
+    else if (regional) labelPosition=storyRegionalLabelPositions[id]||spot;
+    else if (narrow) labelPosition=spot.mobile||spot;
+    const href = storyPlaceHref(scale,id);
+    const showLabel = storyOverviewLabels[scale]?.has(id) || false;
     if (showLabel) {
-      lines.push(`<line data-story-leader="${id}" x1="${spot.x*10}" y1="${pointY*10}" x2="${labelPosition.lx*10}" y2="${labelPosition.ly*10}" vector-effect="non-scaling-stroke"/>`);
+      lines.push(`<line data-story-leader="${id}" x1="${spot.x*10}" y1="${spot.y*10}" x2="${labelPosition.lx*10}" y2="${labelPosition.ly*10}" vector-effect="non-scaling-stroke"/>`);
     }
-    points.push(`<span aria-hidden="true" data-story-dot="${id}" class="map-dot${active ? " active-dot" : ""}" style="left:${spot.x}%;top:${pointY}%"></span>${showLabel ? `
-      <a id="story-point-${id}" class="map-place-name align-${labelPosition.align}${active ? " is-selected" : ""}" href="${href}"
-      style="left:${labelPosition.lx}%;top:${labelPosition.ly}%;${labelHeight ? `min-height:${labelHeight}px` : ""}" ${active ? 'aria-current="location"' : ""} aria-label="${escapeText(spot.label)}, esplora le storie">${mapSpotLabel(spot)}</a>` : ""}`);
+    points.push(`<span aria-hidden="true" data-story-dot="${id}" class="map-dot${active?" active-dot":""}" style="left:${spot.x}%;top:${spot.y}%"></span>`);
+    if (showLabel) {
+      labels.push(`<a id="story-point-${id}" class="map-place-name align-${labelPosition.align}${active?" is-selected":""}" href="${href}" style="left:${labelPosition.lx}%;top:${labelPosition.ly}%" ${active?'aria-current="location" ':""}aria-label="${escapeText(spot.label)}, esplora le storie">${mapSpotLabel(spot)}</a>`);
+    }
   }
-  return `<svg class="map-leaders" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">${lines.join("")}</svg>${points.join("")}`;
+  storyMarkerConfig={spots,bounds,scale};
+  const activeSpot=spots.find(spot=>spot.id===selected);
+  const selectedPoint=activeSpot?'<span class="map-selected-point" aria-hidden="true" style="left:'+activeSpot.x+'%;top:'+activeSpot.y+'%"></span>':'';
+  return '<svg class="map-leaders" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">'+lines.join("")+
+    '</svg>'+points.join("")+'<div class="map-point-targets" data-story-marker-layer></div>'+selectedPoint+labels.join("");
 }
 
-function storyLabelsToggle() {
+function storyPlaceHref(scale,id) {
+  if (scale==="golfo") return "#vite/golfo/"+id;
+  if (scale==="istria-quarnaro") return "#vite/istria-quarnaro/"+id;
+  return "#vite/luogo/"+id;
+}
+
+function refreshStoryMapTargets() {
+  const map=main.querySelector("#story-map");
+  const layer=map?.querySelector("[data-story-marker-layer]");
+  if (!map||!layer||!storyMarkerConfig) return;
+  const scale=storyMarkerConfig.scale;
+  if (layer.dataset.ready==="true") return;
+  layer.innerHTML=mapMarkerControls(storyMarkerConfig.spots,{
+    positionFor:spot=>({x:spot.x,y:spot.y}),
+    hrefFor:spot=>storyPlaceHref(scale,spot.id)
+  });
+  layer.dataset.ready="true";
+}
+
+function storySearchButton() {
   const nav = main.querySelector("#story-scale-control");
   if (!nav) return null;
-  let button = nav.querySelector("#story-labels-toggle");
+  let button = nav.querySelector("#story-place-search-open");
   if (button) return button;
   button = document.createElement("button");
-  button.id = "story-labels-toggle";
+  button.id = "story-place-search-open";
   button.type = "button";
-  button.className = "text-action";
-  button.setAttribute("aria-controls","story-map");
-  button.setAttribute("aria-pressed","false");
-  button.textContent = "Mostra tutti i nomi";
-  button.style.background = "transparent";
-  button.style.border = "0";
-  button.style.padding = "0";
-  button.style.cursor = "pointer";
-  button.addEventListener("click",() => {
-    showAllStoryMapLabels = !showAllStoryMapLabels;
-    button.setAttribute("aria-pressed",String(showAllStoryMapLabels));
-    const scale = main.querySelector("[data-story-scale][aria-current='page']")?.dataset.storyScale || "adriatico";
-    const selected = main.querySelector(".map-place-name.is-selected[id^='story-point-']")?.id.slice("story-point-".length) || null;
-    paintStoryPlace(selected,scale);
-  });
+  button.className = "story-map-search";
+  button.setAttribute("aria-controls","story-place-find");
+  button.textContent = window.atlasEdition?.t("Cerca un luogo sulla carta")||"Cerca un luogo sulla carta";
+  button.addEventListener("click",() => main.querySelector(".story-place-index")?.openPlaceSearch?.());
   nav.append(button);
   return button;
 }
+
+document.addEventListener("click",event=>{
+  const marker=event.target.closest("[data-map-place-id]");
+  const layer=marker?.closest("[data-story-marker-layer]");
+  if (!layer) return;
+  const choices=mapMarkerCandidates(layer,event);
+  if (choices.length<2) return;
+  event.preventDefault();
+  event.stopPropagation();
+  const ids=choices.map(link=>link.dataset.mapPlaceId);
+  main.querySelector(".story-place-index")?.showPlaceGroup?.(ids);
+},true);
 
 function settleStoryMapLeaders() {
   const map=main.querySelector("#story-map");
@@ -135,7 +181,7 @@ function paintStoryPlaceIndex(scale) {
       (placeStudyGuides[id]?.length ? "Percorsi e fonti" : "Scheda del luogo");
     const names = [label,places[id]?.name,...Object.values(place.mapLabels || {}),...(researchPlaceNames[id] || []),...(personPlaceSearchAliases[id] || [])].filter(Boolean);
     const aliases = names.flatMap(name => name.split(/\s*\/\s*/u)).flatMap(name => window.atlasEdition?.searchForms(name) || [name]);
-    return {id, words:placeSearchWords(aliases.join(" ")), html:`<li><a id="story-place-link-${id}" href="${route}${id}">
+    return {id, words:placeSearchWords(aliases.join(" ")), html:`<li data-place-id="${id}"><a id="story-place-link-${id}" href="${route}${id}">
       <span><span>${escapeText(label)}</span>${hint}</span><small>${content}</small></a></li>`};
   });
   const title = scale === "golfo" ? "Luoghi del golfo" : scale === "istria-quarnaro" ? "Luoghi dell’Istria e del Quarnaro" : "Tutti i luoghi con storie";
@@ -150,22 +196,25 @@ function paintStoryPlaceIndex(scale) {
   const toggle = nav.querySelector("#story-place-toggle");
   const status = nav.querySelector("[role=status]");
   const list = nav.querySelector("ul");
+  let groupIds = null;
   function filter() {
     const active = Boolean(input.value.trim());
     const words = placeSearchWords(input.value);
     let matches = 0;
     rows.forEach((row,i) => {
-      const visible = active ? words.length > 0 && words.every(word => row.words.some(name => name.startsWith(word))) : localIds.has(row.id);
+      const visible = groupIds ? groupIds.has(row.id) :
+        active ? words.length > 0 && words.every(word => row.words.some(name => name.startsWith(word))) : localIds.has(row.id);
       list.children[i].hidden = !visible;
       if (visible) matches++;
     });
     clear.hidden = !input.value;
-    toggle.hidden = active;
+    toggle.hidden = active && !groupIds;
     list.hidden = !matches;
-    status.textContent = !active ? "" : matches ? `Luoghi trovati · ${matches}` : "Nessun luogo trovato. Prova un altro nome.";
+    status.textContent = groupIds && !active ? (window.atlasEdition?.t("Luoghi da esplorare")||"Luoghi da esplorare")+" · "+matches :
+      !active ? "" : matches ? `Luoghi trovati · ${matches}` : (window.atlasEdition?.t("Nessun luogo trovato. Prova un altro nome.")||"Nessun luogo trovato. Prova un altro nome.");
   }
   input.value = previousQuery;
-  input.addEventListener("input",filter);
+  input.addEventListener("input",()=>{groupIds=null;filter();});
   input.addEventListener("keydown",event => {
     if (event.key !== "Enter" || event.isComposing || !input.value.trim()) return;
     const hits = list.querySelectorAll("li:not([hidden]) a");
@@ -174,8 +223,24 @@ function paintStoryPlaceIndex(scale) {
     if (hits.length === 1) hits[0].click();
     else hits[0].focus();
   });
-  clear.addEventListener("click",() => {input.value = ""; filter(); input.focus();});
+  clear.addEventListener("click",() => {groupIds=null;input.value = "";filter();input.focus();});
   toggle.addEventListener("click",() => toggle.setAttribute("aria-expanded",String(toggle.getAttribute("aria-expanded") !== "true")));
+  nav.openPlaceSearch=()=>{
+    groupIds=null;
+    input.value="";
+    filter();
+    toggle.setAttribute("aria-expanded","true");
+    input.focus({preventScroll:true});
+    input.scrollIntoView({block:"center"});
+  };
+  nav.showPlaceGroup=ids=>{
+    groupIds=new Set(ids);
+    input.value="";
+    toggle.setAttribute("aria-expanded","true");
+    filter();
+    input.focus({preventScroll:true});
+    input.scrollIntoView({block:"center"});
+  };
   filter();
 }
 
@@ -183,20 +248,45 @@ function placeSearchWords(value) {
   return foldStoryText(value).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
 }
 
+const storyRelief = {
+  adriatico: {
+    frame:satelliteMap, file:"adriatico", scaleKm:50,
+    alt:"Carta fisica dell’Adriatico orientale. L’Istria si protende tra il golfo di Trieste e il Quarnaro. Le isole dalmate seguono la costa verso Spalato.",
+    caption:"Carta fisica dell’Adriatico orientale"
+  },
+  golfo: {
+    frame:storyGulfMap, file:"golfo", scaleKm:10,
+    alt:"Carta fisica del golfo di Trieste. La pianura friulana si apre a ovest, il Carso segue la costa a est. Gorizia è a nord di Trieste.",
+    caption:"Carta fisica del golfo di Trieste"
+  },
+  "istria-quarnaro": {
+    frame:storyRegionalMap, file:"istria-quarnaro", scaleKm:20,
+    alt:"Carta fisica dell’Istria e del Quarnaro. Pola si trova nel sud della penisola. A est si distinguono Cherso, Veglia e Arbe.",
+    caption:"Carta fisica dell’Istria e del Quarnaro"
+  }
+};
+
 function setStoryScale(scale) {
-  const gulf = scale === "golfo";
-  const regional = scale === "istria-quarnaro";
   const map = main.querySelector("#story-map");
   const image = map.querySelector("img");
-  map.classList.toggle("map-gulf",gulf);
-  map.classList.toggle("map-regional",regional);
-  image.src = gulf ? storyGulfMap.src : regional ? storyRegionalMap.src : satelliteMap.src;
-  image.srcset = gulf ? `${storyGulfMap.small} 780w, ${storyGulfMap.src} ${storyGulfMap.width}w` :
-    regional ? `${storyRegionalMap.small} 750w, ${storyRegionalMap.src} ${storyRegionalMap.width}w` :
-    `${satelliteMap.small} 800w, ${satelliteMap.src} ${satelliteMap.width}w`;
-  image.width = gulf ? storyGulfMap.width : regional ? storyRegionalMap.width : satelliteMap.width;
-  image.height = gulf ? storyGulfMap.height : regional ? storyRegionalMap.height : satelliteMap.height;
-  image.alt = gulf ? storyGulfMap.alt : regional ? storyRegionalMap.alt : satelliteMap.alt;
+  const {frame,file,alt,scaleKm} = storyRelief[scale] || storyRelief.adriatico;
+  const assetPath = "assets/carta-rilievo-" + file;
+  const base = window.atlasEdition?.asset(assetPath) || assetPath;
+  map.classList.toggle("map-gulf",scale === "golfo");
+  map.classList.toggle("map-regional",scale === "istria-quarnaro");
+  image.srcset = `${base}-600.webp 600w, ${base}.webp ${frame.width}w`;
+  image.src = base + ".webp";
+  image.width = frame.width;
+  image.height = frame.height;
+  image.alt = window.atlasEdition?.t(alt) || alt;
+  // Calibrate the bar at the middle parallel of this Web Mercator frame.
+  const {west,east,south,north} = frame.bounds;
+  const mercatorY = latitude => Math.asinh(Math.tan(latitude * Math.PI / 180));
+  const middleY = (mercatorY(south) + mercatorY(north)) / 2;
+  const widthKm = 6378.137 * (east-west) * Math.PI / 180 / Math.cosh(middleY);
+  const bar = map.querySelector(".map-distance");
+  bar.style.width = (100 * scaleKm / widthKm) + "%";
+  bar.firstElementChild.textContent = scaleKm + " km";
   main.querySelectorAll("[data-story-scale]").forEach(link=>{
     if (link.dataset.storyScale === scale) link.setAttribute("aria-current","page");
     else link.removeAttribute("aria-current");
@@ -211,23 +301,27 @@ function paintStoryPlace(id, scale = "adriatico") {
   selection.toggleAttribute("data-place-changed", selection.hasAttribute("data-place") && selection.dataset.place !== placeKey);
   selection.dataset.place = placeKey;
   main.querySelector(".people-points").innerHTML = storyMapLinks(id,scale);
-  const labelToggle = storyLabelsToggle();
-  if (labelToggle) {
-    labelToggle.hidden = scale !== "adriatico";
-    labelToggle.setAttribute("aria-pressed",String(showAllStoryMapLabels));
-  }
+  refreshStoryMapTargets();
   settleStoryMapLeaders();
   paintStoryPlaceIndex(scale);
-  const credit = scale === "golfo" ? "Veduta satellitare del Golfo di Trieste · Sentinel-2 2025 · nord in alto." :
-    scale === "istria-quarnaro" ? "Veduta satellitare dell’Istria e del Quarnaro · Sentinel-2 2025 · nord in alto." :
-    "Veduta satellitare dalla pianura friulana a Spalato · Sentinel-2 2025 · nord in alto.";
-  main.querySelector(".people-map-figure figcaption").innerHTML = `<span>${credit}</span> ${satelliteCredit()}`;
+  storySearchButton();
+  const t = value => window.atlasEdition?.t(value) || value;
+  const {caption} = storyRelief[scale] || storyRelief.adriatico;
+  const satelliteRoute = id && satelliteMap.spots.some(spot=>spot.id===id) ? "#carta/luoghi/"+id : "#carta/luoghi";
+  const mapCaption = main.querySelector(".people-map-figure figcaption");
+  const creditsOpen = mapCaption.querySelector("details")?.open;
+  mapCaption.innerHTML = `<span>${escapeText(t(caption))}</span> · <a href="${satelliteRoute}">${escapeText(t("Veduta satellitare del 2025"))}</a>
+    <details class="relief-sources"${creditsOpen ? " open" : ""}><summary>${escapeText(t("Fonti della carta"))}</summary>
+    <p>${escapeText(t("Il rilievo e i fondali provengono da"))} <a href="https://doi.org/10.25921/fd45-gt74" translate="no">NOAA NCEI, ETOPO 2022</a>.
+    ${escapeText(t("Le terre emerse sono disegnate su dati"))} <a href="https://www.naturalearthdata.com/downloads/10m-physical-vectors/" translate="no">Natural Earth</a>.
+    ${escapeText(t("La linea di costa al livello medio del mare proviene da"))} <a href="https://doi.org/10.12770/36821cff-56db-4e96-8426-ddfe68240c4b" translate="no">Deltares, EMODnet Bathymetry Consortium, World Coastline 2022</a>
+    (© EU, <a href="https://creativecommons.org/licenses/by/4.0/" translate="no">CC BY 4.0</a>). ${escapeText(t("La carta è destinata all’orientamento storico. Non usarla per la navigazione."))}</p></details>`;
   if (!id) {
     const title = scale === "golfo" ? "Golfo di Trieste" : scale === "istria-quarnaro" ? "Istria e Quarnaro" : "Adriatico orientale";
     const description = scale === "golfo" ? "Questa inquadratura ingrandisce Gorizia, Monfalcone, Trieste, Capodistria e Isola. Scegli un nome nell’elenco per leggere le storie documentate in ciascun luogo." :
       scale === "istria-quarnaro" ? "Dalle parrocchie di Labinci e Pedena alle isole di Arbe e Veglia. Scegli un nome sulla carta o nell’elenco per leggere le storie del luogo." :
       "Dalla pianura friulana a Spalato, scegli un luogo sulla carta o nell’elenco per aprire le storie documentate.";
-    selection.innerHTML = `<p class="micro overline">Carta delle storie · Sentinel-2 2025 · nord in alto</p>
+    selection.innerHTML = `<p class="micro overline">Carta delle storie</p>
       <h2 tabindex="-1" id="selection-title">${title}</h2>
       <p class="selection-intro">${description}</p>
       <a class="text-action" href="#inizio">${icon("left")} Torna alla veduta dell’Adriatico</a>`;
@@ -245,9 +339,9 @@ function paintStoryPlace(id, scale = "adriatico") {
   const guideLinks = guides.length ? `<details class="map-place-guides"${entries.length ? "" : " open"}>
     <summary>Percorsi e fonti</summary><ul>${guides.map(item => `<li><a href="${escapeText(item.href)}">${escapeText(item.title)}</a></li>`).join("")}</ul></details>` : "";
   const previewSize = isPola ? 4 : 3;
-  const visible = entries.slice(0,previewSize).map(([key,p]) => `<li><a href="#vite/${key}"><span class="story-card-label">${escapeText(p.years)}</span>
+  const visible = entries.slice(0,previewSize).map(([key,p]) => `<li><a href="#vite/${key}"><span class="story-card-label">${escapeText(window.atlasEdition?.t?.(p.years) || p.years)}</span>
     <strong>${escapeText(p.name)}</strong><span>${escapeText(p.headline)}</span>${icon("right")}</a></li>`).join("");
-  const additional = entries.length > previewSize ? `<details class="more-place-stories"><summary>Altre storie (${entries.length-previewSize})</summary><ul class="selected-stories">${entries.slice(previewSize).map(([key,p])=>`<li><a href="#vite/${key}"><span class="story-card-label">${escapeText(p.years)}</span>
+  const additional = entries.length > previewSize ? `<details class="more-place-stories"><summary>Altre storie (${entries.length-previewSize})</summary><ul class="selected-stories">${entries.slice(previewSize).map(([key,p])=>`<li><a href="#vite/${key}"><span class="story-card-label">${escapeText(window.atlasEdition?.t?.(p.years) || p.years)}</span>
     <strong>${escapeText(p.name)}</strong><span>${escapeText(p.headline)}</span>${icon("right")}</a></li>`).join("")}</ul></details>` : "";
   selection.innerHTML = `<p class="micro overline">${escapeText(place.region)}</p>
     <h2 tabindex="-1" id="selection-title">${isPola ? "Le storie di Pola" : escapeText(storyPlaces[id].label)}</h2>
@@ -259,6 +353,8 @@ function paintStoryPlace(id, scale = "adriatico") {
     <button type="button" class="back-to-mark" data-story-point="${id}">${icon("location")} Scegli un altro luogo</button>
     ${scale === "golfo" ? '<a class="text-action selection-gulf-link" href="#vite/golfo">Tutti i luoghi del golfo ' + icon("right") + '</a>' : scale === "istria-quarnaro" ? '<a class="text-action selection-regional-link" href="#vite/istria-quarnaro">Tutti i luoghi dell’Istria e del Quarnaro ' + icon("right") + '</a>' : ""}`;
 }
+
+window.addEventListener("resize",()=>requestAnimationFrame(refreshStoryMapTargets));
 
 function foldStoryText(value) {
   return String(value ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("it").replace(/[’‘]/g,"'");
@@ -323,7 +419,7 @@ function fillPeopleHome(selected = "pola", scale = "adriatico", showAll = false)
     expand.hidden = showAllStories || activeFilters || matches.length <= 6;
     reset.hidden = !activeFilters;
     expand.textContent = `Mostra tutte le ${entries.length} storie`;
-    list.innerHTML = visible.map(([key,p]) => `<li><a href="#vite/${key}"><span class="directory-date">${escapeText(p.years)}</span><span class="directory-body">
+    list.innerHTML = visible.map(([key,p]) => `<li><a href="#vite/${key}"><span class="directory-date">${escapeText(window.atlasEdition?.t?.(p.years) || p.years)}</span><span class="directory-body">
       <strong>${escapeText(p.name)}</strong><span>${escapeText(p.headline)}</span><small>${escapeText(p.place)}</small></span>${icon("right")}</a></li>`).join("");
   }
   expand.addEventListener("click",()=>{
@@ -496,7 +592,7 @@ function personPage(id) {
   const citation = readingCitationMarkup("story",p.name + " · " + p.headline,
     new URL("persone/" + id + "/",publicSite()).href,escapeText,document.documentElement.lang);
   main.innerHTML = `<div class="wrap inner-page person-reader">${readerCrumbs("vite","Storie",escapeText(p.name))}
-    <article><header class="person-head"><p class="micro overline"><span>${escapeText(p.years)}</span> · <span>${escapeText(p.place)}</span></p>
+    <article><header class="person-head"><p class="micro overline"><span>${escapeText(window.atlasEdition?.t?.(p.years) || p.years)}</span> · <span>${escapeText(p.place)}</span></p>
     <h1 tabindex="-1">${escapeText(p.name)}</h1><p class="person-headline">${escapeText(p.headline)}</p><p class="lead">${escapeText(p.teaser)}</p>
     <div class="story-sharing"><button class="button outline" type="button" data-share-story="${id}">${icon("share")} Condividi la storia</button>
     <span role="status" aria-live="polite"></span><label hidden>Link da copiare <input type="url" readonly></label>${compare}</div></header>

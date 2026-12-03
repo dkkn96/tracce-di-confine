@@ -5,17 +5,34 @@ const readerCloseLabel = {
   en: "Close player",
   sl: "Zapri predvajalnik"
 }[document.documentElement.lang] || "Chiudi il lettore";
+const readerStartLabel = {
+  it: "Riproduci da",
+  en: "Play from",
+  sl: "Predvajaj od"
+}[document.documentElement.lang] || "Riproduci da";
 
 function prepareRemoteReaders(root) {
   if (location.protocol === "file:") return;
   for (const button of root.querySelectorAll("[data-remote-reader][hidden]")) {
     const panel = document.getElementById(button.getAttribute("aria-controls"));
     if (!panel) continue;
-    let initialLabel = button.textContent;
+    const initialLabel = button.textContent;
     const moments = Array.from(button.parentElement.querySelectorAll("a[data-film-moment]"));
+    let linkedMoment = null;
+    function readLinkedMoment() {
+      linkedMoment = moments.find(link => link.parentElement.id === location.hash.slice(1)) || null;
+      if (panel.hidden) {
+        button.textContent = linkedMoment
+          ? readerStartLabel + " " + linkedMoment.querySelector("time").textContent
+          : initialLabel;
+      }
+    }
+    if (moments.length) {
+      readLinkedMoment();
+      window.addEventListener("hashchange", readLinkedMoment);
+    }
     button.hidden = false;
     function show(open, moment) {
-      if (open && panel.hidden) initialLabel = button.textContent;
       panel.replaceChildren();
       if (open) {
         const frame = document.createElement("iframe");
@@ -41,7 +58,11 @@ function prepareRemoteReaders(root) {
         else link.removeAttribute("aria-current");
       }
     }
-    button.addEventListener("click", () => show(panel.hidden));
+    button.addEventListener("click", () => {
+      const open = panel.hidden;
+      show(open, open ? linkedMoment : null);
+      if (!open) linkedMoment = null;
+    });
     for (const link of moments) {
       link.addEventListener("click", event => {
         if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;

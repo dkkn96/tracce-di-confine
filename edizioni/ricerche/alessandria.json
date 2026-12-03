@@ -149,6 +149,222 @@
       ]
     },
     {
+      "id": "lavoro-tra-trieste-e-alessandria-1897",
+      "placeId": "trieste",
+      "years": "1897",
+      "title": {
+        "it": "Quanto valeva un mese di lavoro ad Alessandria?",
+        "en": "What was a month’s work worth in Alexandria?",
+        "sl": "Koliko je bilo vredno mesečno delo v Aleksandriji?"
+      },
+      "paragraphs": [
+        {
+          "it": "Da Alessandria d’Egitto un medico sloveno scrisse ai lettori di Gorizia. Si firmava «Karol». Era Karol Pečnik, corrispondente del settimanale Soča. I suoi dispacci uscirono il 9 aprile e poi l’11 e il 25 giugno 1897. Il giornale gli aveva chiesto notizie sulla vita degli slavi in Egitto. Pečnik scelse di discutere anche le ragioni per cui tante donne del Litorale partivano per lavorare nelle case altrui.",
+          "en": "A Slovenian doctor wrote from Alexandria in Egypt to readers in Gorizia / Gorica, signing himself ‘Karol’. He was Karol Pečnik, a correspondent for the weekly Soča. His dispatches appeared on 9 April and on 11 and 25 June 1897. The editors had asked for news of Slavic communities in Egypt. Pečnik also wrote about why so many women from the Littoral left home to work in other people’s households.",
+          "sl": "Iz Aleksandrije v Egiptu je bralcem v Gorici pisal slovenski zdravnik. Podpisoval se je kot »Karol«. To je bil Karol Pečnik, dopisnik tednika Soča. Njegovi dopisi so izšli 9. aprila ter 11. in 25. junija 1897. Uredništvo ga je prosilo za novice o življenju Slovanov v Egiptu. Pečnik se je posvetil tudi razlogom, zaradi katerih je toliko žensk s Primorskega odhajalo služit v tuja gospodinjstva."
+        },
+        {
+          "it": "Nel passo riprodotto da Jernej Mlekuž il medico indica da 20 a 35 fiorini al mese per una domestica in Egitto. Aggiunge al conto il vitto, la fatica e il tempo libero. È l’insieme delle condizioni di lavoro a Trieste e a Gorizia che giudica quattro o cinque volte peggiore. I numeri ci dicono quanto Pečnik riteneva convincente l’argomento economico per i suoi lettori. Per sapere quanto ricevette una singola lavoratrice servirebbero un contratto, un conto domestico o le sue lettere.",
+          "en": "In the passage reproduced by Jernej Mlekuž, the doctor puts a domestic servant’s monthly earnings in Egypt at 20 to 35 florins. He also considers meals, the effort the work required and time off. It is the overall conditions in Trieste / Trst and Gorizia / Gorica that he describes as four or five times worse. The figures show the weight Pečnik gave the economic argument when addressing his readers. Establishing one worker’s actual pay would require a contract, household accounts or her letters.",
+          "sl": "V odlomku, ki ga navaja Jernej Mlekuž, zdravnik ocenjuje mesečni zaslužek služkinje v Egiptu na 20 do 35 goldinarjev. Upošteva tudi prehrano, napornost dela in prosti čas. Razmere v Trstu in Gorici v celoti ocenjuje kot štiri- do petkrat slabše. Številke kažejo, kako pomemben se mu je zdel gospodarski razlog za odhod. Za ugotavljanje dejanske plače posamezne delavke bi potrebovali pogodbo, gospodinjske račune ali njena pisma."
+        },
+        {
+          "it": "La ricerca di Aleksej Kalc sui censimenti di Trieste mostra quanto il servizio domestico dipendesse dall’immigrazione femminile. Francesca Biancani segue la rotta di quelle lavoratrici dal Litorale all’Egitto attraverso il porto di Trieste. Accanto allo sguardo pubblico del medico si può ora leggere, nello stesso percorso, una corrispondenza familiare. Nelle lettere tra Felicita Koglot Peric e il marito Franc il lavoro lontano entra nella vita concreta di una famiglia di Biglia.",
+          "en": "Aleksej Kalc’s study of the Trieste / Trst censuses shows how heavily domestic service relied on women migrants. Francesca Biancani follows their route from the Littoral to Egypt through the port of Trieste / Trst. Alongside the doctor’s public account, this dossier also presents a private correspondence. The letters between Felicita Koglot Peric and her husband Franc show what working far from home meant to one family in Bilje / Biglia.",
+          "sl": "Raziskava tržaških popisov prebivalstva Alekseja Kalca pokaže, koliko je bilo gospodinjsko delo v Trstu odvisno od priseljavanja žensk. Francesca Biancani sledi njihovi poti s Primorskega prek tržaškega pristanišča v Egipt. Ob zdravnikovem javnem opisu lahko v tem sklopu preberemo tudi družinsko dopisovanje. Pisma med Felicito Koglot Peric in njenim možem Francem kažejo, kako je delo daleč od doma zaznamovalo življenje družine iz Bilj."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.dlib.si/details/URN%3ANBN%3ASI%3Adoc-VZIBXKZR",
+          "https://www.dlib.si/details/URN%3ANBN%3ASI%3Adoc-IO3312UT",
+          "https://www.dlib.si/details/URN%3ANBN%3ASI%3Adoc-D5BSODX3",
+          "https://ojs.zrc-sazu.si/twohomelands/article/view/10763",
+          "https://portal-os.si/wp-content/uploads/2019/01/Rok_Bratina.pdf#page=39"
+        ],
+        [
+          "https://ojs.zrc-sazu.si/twohomelands/article/download/10763/9925/30606#page=5",
+          "https://www.dlib.si/details/URN%3ANBN%3ASI%3Adoc-VZIBXKZR"
+        ],
+        [
+          "https://ojs.zrc-sazu.si/twohomelands/article/view/10809",
+          "https://doi.org/10.1111/1468-0424.12458",
+          "https://pisma.org/pismo/362"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "soca-1897-15",
+          "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3Adoc-VZIBXKZR",
+          "title": "Slovani v Egiptu · Soča",
+          "by": "Karol · Digital Library of Slovenia – dLib.si",
+          "date": {
+            "it": "9 aprile 1897 · n. 15; Mlekuž colloca il brano sui salari a p. 2",
+            "sl": "9. april 1897 · št. 15; Mlekuž odstavek o plačah umešča na str. 2",
+            "en": "9 April 1897 · no. 15; Mlekuž locates the wage passage on p. 2"
+          },
+          "detail": {
+            "it": "Fonte primaria: il record dLib identifica il numero e la biblioteca di provenienza; Mlekuž dà al primo dispaccio il titolo «Slovani v Egiptu» e colloca a p. 2 il brano sui salari. Bratina cita a p. 1 un diverso passo del primo dispaccio. La pagina originale non è stata visualizzata. Diritti: Public Domain; per il riuso dLib richiede l’attribuzione a Digital Library of Slovenia – dLib.si.",
+            "sl": "Primarni vir: zapis dLib določa številko in izvorno knjižnico; Mlekuž prvi dopis naslovi «Slovani v Egiptu» in odstavek o plačah umešča na str. 2. Bratina na str. 1 citira drug odlomek prvega dopisa. Izvirna stran ni bila vizualno pregledana. Pravice: javna domena; dLib za ponovno uporabo zahteva navedbo Digital Library of Slovenia – dLib.si.",
+            "en": "Primary source: the dLib record identifies the issue and holding library; Mlekuž gives the first dispatch the title “Slovani v Egiptu” and locates the wage passage on p. 2. Bratina cites a different passage from the first dispatch on p. 1. The original page was not visually inspected. Rights: Public Domain; dLib requires credit to Digital Library of Slovenia – dLib.si for reuse."
+          }
+        },
+        {
+          "id": "soca-1897-24",
+          "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3Adoc-IO3312UT",
+          "title": "Egiptsko iverje · Soča",
+          "by": "Karol · Digital Library of Slovenia – dLib.si",
+          "date": {
+            "it": "11 giugno 1897 · n. 24 · p. 2 secondo Mlekuž",
+            "sl": "11. junij 1897 · št. 24 · str. 2 po Mlekužu",
+            "en": "11 June 1897 · no. 24 · p. 2 according to Mlekuž"
+          },
+          "detail": {
+            "it": "Fonte primaria: seconda parte del carteggio da Alessandria, con titolo «Egiptsko iverje» secondo Mlekuž. Non consultata a vista in questa ricerca.",
+            "sl": "Primarni vir: drugi del dopisov iz Aleksandrije z naslovom «Egiptsko iverje» po Mlekužu. V tej raziskavi ni bil vizualno pregledan.",
+            "en": "Primary source: the second part of the Alexandria correspondence, titled “Egiptsko iverje” according to Mlekuž. Not visually inspected in this research."
+          }
+        },
+        {
+          "id": "soca-1897-26",
+          "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3Adoc-D5BSODX3",
+          "title": "Egiptsko iverje · Soča",
+          "by": "Karol · Digital Library of Slovenia – dLib.si",
+          "date": {
+            "it": "25 giugno 1897 · n. 26 · pp. 1–2 secondo Mlekuž",
+            "sl": "25. junij 1897 · št. 26 · str. 1–2 po Mlekužu",
+            "en": "25 June 1897 · no. 26 · pp. 1–2 according to Mlekuž"
+          },
+          "detail": {
+            "it": "Fonte primaria: terza parte del carteggio da Alessandria, con titolo «Egiptsko iverje» secondo Mlekuž. Non consultata a vista in questa ricerca.",
+            "sl": "Primarni vir: tretji del dopisov iz Aleksandrije z naslovom «Egiptsko iverje» po Mlekužu. V tej raziskavi ni bil vizualno pregledan.",
+            "en": "Primary source: the third part of the Alexandria correspondence, titled “Egiptsko iverje” according to Mlekuž. Not visually inspected in this research."
+          }
+        },
+        {
+          "id": "mlekuz-pecnik-1897",
+          "url": "https://ojs.zrc-sazu.si/twohomelands/article/view/10763",
+          "title": "Aleksandrinke kot nosilke časti narodne skupnosti v dopisu Karola Pečnika iz Egipta (1897)",
+          "by": {
+            "it": "Jernej Mlekuž · Dve domovini / Two Homelands, ZRC SAZU",
+            "sl": "Jernej Mlekuž · Dve domovini, ZRC SAZU",
+            "en": "Jernej Mlekuž · Dve domovini / Two Homelands, ZRC SAZU"
+          },
+          "date": {
+            "it": "2016 · n. 43 · pp. 143–155",
+            "sl": "2016 · št. 43 · str. 143–155",
+            "en": "2016 · no. 43 · pp. 143–155"
+          },
+          "detail": {
+            "it": "Studio storico che attribuisce il carteggio a Karol/Karel Pečnik, elenca titoli, date e pagine dei tre numeri e analizza la tensione fra argomento sociale e appartenenza nazionale. I dati salariali sono riportati come affermazioni di Pečnik. Licenza della versione editoriale: CC BY-NC-ND 4.0; qui si usa solo come fonte citata, senza riprodurne o tradurne il testo.",
+            "sl": "Zgodovinska študija, ki dopise pripiše Karolu/Karlu Pečniku, navede naslove, datume in strani treh številk ter analizira napetost med socialnim argumentom in narodno pripadnostjo. Podatki o plačah so navedeni kot Pečnikove trditve. Izdana različica ima licenco CC BY-NC-ND 4.0; tukaj je uporabljena le kot citirani vir, brez reproduciranja ali prevajanja besedila.",
+            "en": "Historical study that attributes the correspondence to Karol/Karel Pečnik, lists the titles, dates and pages of the three issues, and analyses the tension between the social argument and national belonging. Wage amounts are presented as Pečnik’s claims. The published version carries a CC BY-NC-ND 4.0 licence; it is cited here without reproducing or translating its text."
+          }
+        },
+        {
+          "title": "Aleksandrinke kot nosilke časti narodne skupnosti v dopisu Karola Pečnika iz Egipta (1897)",
+          "url": "https://ojs.zrc-sazu.si/twohomelands/article/download/10763/9925/30606#page=5",
+          "by": "Jernej Mlekuž · Dve domovini / Two Homelands",
+          "date": "2016",
+          "detail": {
+            "it": "Pagina 147 a stampa, quinta pagina del PDF. Qui Mlekuž trascrive in sloveno il passo di Pečnik sulla paga, il cibo e l’orario di lavoro.",
+            "en": "Printed page 147, the fifth page of the PDF. Mlekuž reproduces Pečnik’s Slovenian passage about wages, food and working hours.",
+            "sl": "Tiskana stran 147 oziroma peta stran datoteke PDF. Mlekuž tu navaja Pečnikov zapis v slovenščini o zaslužku, hrani in delovnem času."
+          }
+        },
+        {
+          "id": "bratina-pecnik-thesis-2016",
+          "url": "https://portal-os.si/wp-content/uploads/2019/01/Rok_Bratina.pdf#page=39",
+          "title": "Pozabljeni zdravnik: vloga dr. Karla Pečnika pri vprašanju slovenske gospodarske samostojnosti in vključevanja v mednarodno trgovino",
+          "by": {
+            "it": "Rok Bratina · tesi di laurea, Facoltà di Studi umanistici, Università di Nova Gorica",
+            "sl": "Rok Bratina · diplomsko delo, Fakulteta za humanistiko, Univerza v Novi Gorici",
+            "en": "Rok Bratina · BA thesis, School of Humanities, University of Nova Gorica"
+          },
+          "date": {
+            "it": "2016 · PDF p. 39 (p. 26 nel testo)",
+            "sl": "2016 · PDF str. 39 (tiskana str. 26)",
+            "en": "2016 · PDF p. 39 (printed p. 26)"
+          },
+          "detail": {
+            "it": "Studio biografico ed economico sul medico e corrispondente. Riporta una stima attribuita a Pečnik sulla popolazione slovena in Egitto e rinvia al n. 15 della Soča, p. 1; non è una verifica visiva della pagina. Usato qui per conservare la differenza di pagina rispetto al brano sui salari che Mlekuž riferisce a p. 2.",
+            "sl": "Biografska in gospodarska študija o zdravniku in dopisniku. Navaja Pečnikovo oceno slovenskega prebivalstva v Egiptu in se sklicuje na Sočo št. 15, str. 1; ne gre za vizualni pregled časopisne strani. Vir ohranja razliko v paginaciji glede na odstavek o plačah, ki ga Mlekuž navaja na str. 2.",
+            "en": "Biographical and economic study of the physician and correspondent. It reports a Slovene-population estimate attributed to Pečnik and cites Soča no. 15, p. 1; it is not a visual check of the newspaper page. Included to preserve the pagination difference from the wage passage Mlekuž places on p. 2."
+          }
+        },
+        {
+          "id": "kalc-trieste-women-2014",
+          "url": "https://ojs.zrc-sazu.si/twohomelands/article/view/10809",
+          "title": "Žensko priseljevanje in zaposlovanje v Trstu na prelomu 19. in 20. stoletja",
+          "by": {
+            "it": "Aleksej Kalc · Dve domovini / Two Homelands, ZRC SAZU",
+            "sl": "Aleksej Kalc · Dve domovini, ZRC SAZU",
+            "en": "Aleksej Kalc · Dve domovini / Two Homelands, ZRC SAZU"
+          },
+          "date": {
+            "it": "2014 · n. 40 · pp. 11–22",
+            "sl": "2014 · št. 40 · str. 11–22",
+            "en": "2014 · no. 40 · pp. 11–22"
+          },
+          "detail": {
+            "it": "Studio basato sui dati censuari sull’immigrazione e sul lavoro femminile a Trieste; segnala che il servizio domestico era in larga parte svolto da donne immigrate. Offre contesto statistico distinto dalle cifre di Pečnik e non le convalida. Licenza della versione editoriale: CC BY-NC-ND 4.0.",
+            "sl": "Študija na podlagi popisnih podatkov o priseljevanju in zaposlovanju žensk v Trstu; ugotavlja, da so gospodinjsko delo večinoma opravljale priseljenke. Ponuja ločen statistični kontekst in ne potrjuje Pečnikovih številk. Izdana različica ima licenco CC BY-NC-ND 4.0.",
+            "en": "Census-based study of women’s immigration and employment in Trieste; it reports that domestic service was largely performed by immigrant women. It provides separate statistical context and does not validate Pečnik’s figures. The published version carries a CC BY-NC-ND 4.0 licence."
+          }
+        },
+        {
+          "id": "biancani-trieste-egypt-2019",
+          "url": "https://doi.org/10.1111/1468-0424.12458",
+          "title": "Gender, Mobility and Cosmopolitanism in a Trans-Mediterranean Perspective: Female Migration from Trieste’s Littoral to Egypt, 1860–1960",
+          "by": {
+            "it": "Francesca Biancani · Gender & History",
+            "sl": "Francesca Biancani · Gender & History",
+            "en": "Francesca Biancani · Gender & History"
+          },
+          "date": {
+            "it": "2019 · vol. 31, n. 3 · pp. 699–716",
+            "sl": "2019 · let. 31, št. 3 · str. 699–716",
+            "en": "2019 · vol. 31, no. 3 · pp. 699–716"
+          },
+          "detail": {
+            "it": "Studio su migrazione femminile dal Litorale triestino verso l’Egitto, ricostruita attraverso ricerche archivistiche, storia orale e fonti pubbliche e letterarie. Nel record accademico l’itinerario è indicato via Trieste; il riferimento fornisce contesto generale, non prova un viaggio individuale nel 1897.",
+            "sl": "Študija o ženskem izseljevanju s Tržaškega primorja v Egipt, ki temelji na arhivskem raziskovanju, ustni zgodovini ter javnih in literarnih virih. Akademski zapis navaja pot prek Trsta; vir ponuja splošni kontekst, ne dokaza o posameznem potovanju leta 1897.",
+            "en": "Study of women’s migration from the Trieste Littoral to Egypt, drawing on archival research, oral history, public discourse and literary sources. The academic record identifies a route via Trieste; it provides general context, not evidence for an individual journey in 1897."
+          }
+        },
+        {
+          "title": "Pismo 362 · Aleksandrija–Bilje",
+          "url": "https://pisma.org/pismo/362",
+          "by": {
+            "it": "Felicita Koglot Peric · Archivio Neda Rusjan Bric",
+            "sl": "Felicita Koglot Peric · Arhiv Nede Rusjan Bric",
+            "en": "Felicita Koglot Peric · Neda Rusjan Bric archive"
+          },
+          "date": {
+            "it": "18 settembre 1923",
+            "sl": "18. september 1923",
+            "en": "18 September 1923"
+          },
+          "detail": {
+            "it": "Lettera privata con mittente, destinatario, luogo di partenza e arrivo, data e trascrizione. Felicita commenta la precarietà delle giovani arrivate da poco. La scheda è collegata ma il testo non è riprodotto qui.",
+            "sl": "Zasebno pismo z navedenimi pošiljateljico, naslovnikom, krajem pošiljanja in prejemanja, datumom ter prepisom. Felicita piše o negotovih razmerah mladih deklet, ki so pravkar prišla. Zapis je povezan, besedila pa tukaj ne objavljamo.",
+            "en": "Private letter record with sender, recipient, origin, destination, date and transcription. Felicita comments on the insecure conditions of young women who had recently arrived. The record is linked but the text is not reproduced here."
+          }
+        }
+      ],
+      "people": [],
+      "extraRoutes": [
+        {
+          "href": "studi/alessandria/index.html#lettere-tra-alessandria-e-bilje",
+          "title": {
+            "it": "Felicita e Franc nelle lettere da Alessandria",
+            "en": "Felicita and Franc in letters from Alexandria",
+            "sl": "Felicita in Franc v pismih iz Aleksandrije"
+          }
+        }
+      ]
+    },
+    {
       "id": "marija-koron",
       "placeId": "gorizia",
       "years": "1932/1934–1956",

@@ -51,13 +51,14 @@ const satelliteMap = {
     {id:"pisino",label:"Pisino",lon:13.93945,lat:45.23917,lx:31,ly:43,align:"end",mobile:{lx:98.5,ly:44.8,align:"end"}},
     {id:"pedena",label:"Pedena / Pićan",lon:14.05,lat:45.2,lx:44,ly:46,align:"start",mobile:{lx:98.5,ly:55,align:"end"}},
     {id:"albona",label:"Albona",lon:14.11972,lat:45.095,lx:49,ly:54,align:"start",mobile:{lx:1.5,ly:85.6,align:"start"}},
-    {id:"pola",label:"Pola",lon:13.84806,lat:44.86833,lx:27,ly:57,align:"end",mobile:{lx:1.5,ly:96,align:"start"}},
+    {id:"pola",label:"Pola",lon:13.84806,lat:44.86833,lx:27,ly:57,align:"end",mobile:{lx:1.5,ly:90,align:"start"}},
     {id:"fiume",label:"Fiume",lon:14.44241,lat:45.32673,lx:55,ly:31,align:"start",mobile:{lx:98.5,ly:34.6,align:"end"}},
     {id:"volosca",label:"Volosca / Volosko",mapLabels:{it:"Volosca",sl:"Volosko",en:"Volosko"},lon:14.31645,lat:45.35013,lx:40,ly:29,align:"center",mobile:{lx:50,ly:29,align:"center"}},
     {id:"buccari",label:"Buccari / Bakar",mapLabels:{it:"Buccari",sl:"Bakar",en:"Bakar"},lon:14.53028,lat:45.30861,lx:48,ly:33,align:"center",mobile:{lx:98.5,ly:17,align:"end"}},
     {id:"zagabria",label:"Zagabria / Zagreb",mapLabels:{it:"Zagabria",sl:"Zagreb",en:"Zagreb"},lon:15.9817349,lat:45.8131708,lx:77,ly:14,align:"center",mobile:{lx:75,ly:10,align:"center"}},
-    {id:"arbe",label:"Kampor",lon:14.71028,lat:44.79222,lx:54,ly:56,align:"start",mobile:{lx:98.5,ly:75.4,align:"end"}},
+    {id:"arbe",label:"Kampor",lon:14.71028,lat:44.79222,lx:54,ly:56,align:"start",mobile:{lx:98.5,ly:70,align:"end"}},
     {id:"zara",label:"Zara",lon:15.22514,lat:44.11578,lx:63,ly:73,align:"start",mobile:{lx:98.5,ly:85.6,align:"end"}},
+    {id:"sebenico",label:"Sebenico",mapLabels:{it:"Sebenico",sl:"Šibenik",en:"Šibenik / Sebenico"},lon:15.89420,lat:43.73429,lx:72,ly:80,align:"start",mobile:{lx:97,ly:77,align:"end"}},
     {id:"monfalcone",label:"Monfalcone",lon:13.53292,lat:45.80463,lx:17,ly:21,align:"end",mobile:{lx:1.5,ly:24.4,align:"start"}},
     {id:"grado",label:"Grado",mapLabels:{it:"Grado",sl:"Gradež",en:"Grado / Gradež"},lon:13.40323,lat:45.67774,lx:22,ly:31,align:"center",mobile:{lx:47,ly:19,align:"center"}},
     {id:"tomaj",label:"Tomadio",mapLabels:{it:"Tomadio",sl:"Tomaj",en:"Tomadio / Tomaj"},lon:13.85306,lat:45.75583,lx:20,ly:14,align:"start",mobile:{lx:52,ly:8,align:"center"}},
@@ -69,10 +70,10 @@ const satelliteMap = {
     {id:"rovigno",label:"Rovigno",mapLabels:{it:"Rovigno",sl:"Rovinj",en:"Rovinj / Rovigno"},lon:13.63457,lat:45.08268,lx:12,ly:52,align:"start",mobile:{lx:49,ly:72,align:"center"}},
     {id:"isola",label:"Isola / Izola",lon:13.66014628,lat:45.53661379,lx:41,ly:26,align:"start",mobile:{lx:1.5,ly:55,align:"start"}},
     {id:"lipa",label:"Lipa · museo",mapLabels:{it:"Lippa",sl:"Lipa",en:"Lipa"},lon:14.30432,lat:45.46647,lx:48,ly:24,align:"start",manifestId:"lipa-memorial",mobile:{lx:98.5,ly:14.2,align:"end"}},
-    {id:"parenzo",label:"Parenzo / Poreč",lon:13.59511,lat:45.225674,lx:18,ly:31,align:"end",mobile:{lx:1.5,ly:75.4,align:"start"}},
+    {id:"parenzo",label:"Parenzo / Poreč",lon:13.59511,lat:45.225674,lx:18,ly:31,align:"end",mobile:{lx:1.5,ly:70,align:"start"}},
     {id:"beram",label:"Beram / Vermo",lon:13.89972,lat:45.25167,lx:39,ly:37,align:"start",mobile:{lx:98.5,ly:24.4,align:"end"}},
     {id:"gonars",label:"Gonars",lon:13.23713,lat:45.89592,lx:15,ly:8,align:"end",mobile:{lx:1.5,ly:4,align:"start"}},
-    {id:"split",label:"Spalato / Split",lon:16.43915,lat:43.50891,lx:86,ly:89,align:"start",mobile:{lx:98.5,ly:96,align:"end"}},
+    {id:"split",label:"Spalato / Split",lon:16.43915,lat:43.50891,lx:86,ly:89,align:"start",mobile:{lx:98.5,ly:90,align:"end"}},
     {id:"seiane",label:"Seiane / Žejane",mapLabels:{it:"Seiane",sl:"Žejane",en:"Žejane"},lon:14.19528,lat:45.43944,lx:49,ly:14,align:"center",mobile:{lx:50,ly:84,align:"center"}},
     {id:"susgnevizza",label:"Susgnevizza / Šušnjevica",mapLabels:{it:"Susgnevizza",sl:"Šušnjevica",en:"Šušnjevica"},lon:14.146111,lat:45.248056,lx:70,ly:37,align:"start",mobile:{lx:98.5,ly:65,align:"end"}},
     {id:"gimino",label:"Gimino / Žminj",mapLabels:{it:"Gimino",sl:"Žminj",en:"Žminj"},lon:13.90868,lat:45.14391,lx:35,ly:50,align:"center",mobile:{lx:50,ly:50,align:"center"}},
@@ -91,7 +92,7 @@ const storyGulfMap = {
     {id:"trieste",label:"Trieste",lon:13.7685138889,lat:45.6493166667,lx:74,ly:56,align:"start",mobile:{lx:74,ly:54,align:"start"}},
     {...satelliteMap.spots.find(spot=>spot.id==="padriciano"),lx:97,ly:48,align:"end",mobile:{lx:99,ly:48,align:"end"}},
     {...satelliteMap.spots.find(spot=>spot.id==="basovizza"),lx:90,ly:68,align:"end",mobile:{lx:91,ly:64,align:"end"}},
-    {id:"capodistria",label:"Capodistria",lon:13.7296,lat:45.54694,lx:68,ly:75,align:"start",mobile:{lx:68,ly:72,align:"start"}},
+    {id:"capodistria",label:"Capodistria",lon:13.7296,lat:45.54694,lx:68,ly:75,align:"start",mobile:{lx:64,ly:72,align:"start"}},
     {id:"isola",label:"Isola / Izola",lon:13.66014628,lat:45.53661379,lx:51,ly:88,align:"end",mobile:{lx:51,ly:91,align:"end"}},
     {id:"gonars",label:"Gonars",lon:13.23713,lat:45.89592,lx:8,ly:23,align:"start",mobile:{lx:8,ly:23,align:"start"}},
     {...satelliteMap.spots.find(spot=>spot.id==="grado"),lx:9,ly:61,align:"start",mobile:{lx:5,ly:63,align:"start"}},
@@ -144,6 +145,32 @@ function storyPosition(spot,bounds) {
   const [east,north] = project(bounds.east,bounds.north);
   const [x,y] = project(spot.lon,spot.lat);
   return {x:(x-west)/(east-west)*100,y:(north-y)/(north-south)*100};
+}
+
+function mapMarkerControls(spots,{positionFor,hrefFor} = {}) {
+  const t=value=>window.atlasEdition?.t(value)||value;
+  const controls=[];
+  for (const spot of spots) {
+    const position=positionFor ? positionFor(spot) : storyPosition(spot,satelliteMap.bounds);
+    const name=places[spot.id]?.name||spot.label;
+    const translatedName=t(name);
+    controls.push('<a class="map-point-hit" data-map-place-id="'+escapeText(spot.id)+'" href="'+
+      escapeText(hrefFor(spot))+'" style="left:'+position.x+'%;top:'+position.y+'%" aria-label="'+
+      escapeText(t("Scheda del luogo"))+': '+escapeText(translatedName)+'"></a>');
+  }
+  return controls.join("");
+}
+
+function mapMarkerCandidates(layer,event) {
+  if (event.detail===0 || !Number.isFinite(event.clientX) || !Number.isFinite(event.clientY)) return [];
+  const matches=[];
+  for (const link of layer.querySelectorAll("a[data-map-place-id]")) {
+    const bounds=link.getBoundingClientRect();
+    const containsX=event.clientX>=bounds.left && event.clientX<=bounds.right;
+    const containsY=event.clientY>=bounds.top && event.clientY<=bounds.bottom;
+    if (containsX && containsY) matches.push(link);
+  }
+  return matches;
 }
 
 function satelliteCredit() {
@@ -255,40 +282,89 @@ function mapSpotLabel(spot) {
   return '<span translate="no" class="map-label-copy">' + lines.map(escapeText).join("<br>") + '</span>';
 }
 
-const satelliteOverview = new Set(["gorizia","trieste","pola","fiume","zara","split","zagabria"]);
+const satelliteOverview = new Set(["trieste","pola","fiume","split"]);
+const satelliteOverviewLabelPositions = {
+  trieste:{lx:31,ly:17,align:"start"},
+  fiume:{lx:50,ly:27,align:"start"},
+  pola:{lx:33,ly:51,align:"center"},
+  split:{lx:98,ly:83,align:"end"}
+};
 function satelliteLabels(focus) {
-  function emphasis(spot) {
-    if (spot.id === focus) return "satellite-current";
-    return satelliteOverview.has(spot.id) ? "satellite-major" : "satellite-extra";
-  }
-  const lines = satelliteMap.spots.map(spot => {
+  const labeled = satelliteMap.spots.filter(spot=>satelliteOverview.has(spot.id));
+  const lines = labeled.map(spot => {
     const point = storyPosition(spot,satelliteMap.bounds);
-    const label = spot.mobile || spot;
-    return `<line class="${emphasis(spot)}" x1="${point.x*10}" y1="${point.y*10}" x2="${label.lx*10}" y2="${label.ly*10}" vector-effect="non-scaling-stroke"/>`;
+    const label = satelliteOverviewLabelPositions[spot.id];
+    return `<line data-satellite-leader="${spot.id}" class="${spot.id===focus?"satellite-current":"satellite-major"}" x1="${point.x*10}" y1="${point.y*10}" x2="${label.lx*10}" y2="${label.ly*10}" vector-effect="non-scaling-stroke"/>`;
   }).join("");
-  const names = satelliteMap.spots.map(spot => {
+  const dots = satelliteMap.spots.map(spot => {
     const point = storyPosition(spot,satelliteMap.bounds);
-    const label = spot.mobile || spot;
     const active = focus === spot.id;
-    return `<span class="map-dot${active ? " satellite-current-dot" : ""}" aria-hidden="true" style="left:${point.x}%;top:${point.y}%"></span>
-      <a class="map-place-name align-${label.align} ${emphasis(spot)}${active ? " is-selected" : ""}" style="left:${label.lx}%;top:${label.ly}%" href="#luoghi/${spot.id}" aria-label="${escapeText(spot.ariaLabel || places[spot.id]?.name || storyPlaces[spot.id]?.label || spot.label)}">${mapSpotLabel(spot)}</a>`;
+    return `<span data-satellite-dot="${spot.id}" class="map-dot${active ? " satellite-current-dot" : ""}" aria-hidden="true" style="left:${point.x}%;top:${point.y}%"></span>`;
   }).join("");
+  const names = labeled.map(spot=>{
+    const label=satelliteOverviewLabelPositions[spot.id];
+    const active=focus===spot.id;
+    return `<a data-satellite-label="${spot.id}" class="map-place-name align-${label.align} satellite-major${active?" is-selected":""}" style="left:${label.lx}%;top:${label.ly}%" href="#luoghi/${spot.id}" aria-label="${escapeText(spot.ariaLabel || places[spot.id]?.name || storyPlaces[spot.id]?.label || spot.label)}">${mapSpotLabel(spot)}</a>`;
+  }).join("");
+  const selectedSpot=satelliteMap.spots.find(spot=>spot.id===focus);
+  const selectedPosition=selectedSpot?storyPosition(selectedSpot,satelliteMap.bounds):null;
+  const selectedPoint=selectedPosition?'<span class="map-selected-point" aria-hidden="true" style="left:'+selectedPosition.x+'%;top:'+selectedPosition.y+'%"></span>':'';
   return '<svg class="map-leaders" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">' +
-    lines + '</svg>' + names;
+    lines + '</svg>' + dots + '<div class="map-point-targets" data-satellite-marker-layer></div>' + selectedPoint + names;
+}
+
+function settleSatelliteMapLeaders(root=document) {
+  for (const line of root.querySelectorAll("[data-satellite-leader]")) {
+    const labels=line.closest(".satellite-labels");
+    const id=line.dataset.satelliteLeader;
+    const dot=labels?.querySelector('[data-satellite-dot="'+id+'"]');
+    const link=labels?.querySelector('[data-satellite-label="'+id+'"]');
+    if (!labels||!dot||!link) continue;
+    const bounds=labels.getBoundingClientRect();
+    if (!bounds.width||!bounds.height) continue;
+    const dotBounds=dot.getBoundingClientRect();
+    const labelBounds=link.getBoundingClientRect();
+    const x=Math.min(Math.max(dotBounds.left+dotBounds.width/2,labelBounds.left+3),labelBounds.right-3);
+    const y=Math.min(Math.max(dotBounds.top+dotBounds.height/2,labelBounds.top+3),labelBounds.bottom-3);
+    line.setAttribute("x1",String((dotBounds.left+dotBounds.width/2-bounds.left)/bounds.width*1000));
+    line.setAttribute("y1",String((dotBounds.top+dotBounds.height/2-bounds.top)/bounds.height*1000));
+    line.setAttribute("x2",String((x-bounds.left)/bounds.width*1000));
+    line.setAttribute("y2",String((y-bounds.top)/bounds.height*1000));
+  }
+}
+
+function refreshSatelliteMarkerTargets(root=document) {
+  for (const layer of root.querySelectorAll("[data-satellite-marker-layer]")) {
+    if (layer.dataset.ready==="true") continue;
+    layer.innerHTML=mapMarkerControls(satelliteMap.spots,{
+      hrefFor:spot=>"#luoghi/"+spot.id
+    });
+    layer.dataset.ready="true";
+  }
+  settleSatelliteMapLeaders(root);
 }
 
 function satelliteReader(focus) {
   const place = satelliteMap.spots.some(spot => spot.id === focus) ? places[focus] : null;
+  const t=value=>window.atlasEdition?.t(value)||value;
+  const placeIndexOpen=Boolean(place)||!window.matchMedia("(max-width:760px)").matches;
   const options = satelliteMap.spots.map(spot => {
     const name = places[spot.id]?.name || storyPlaces[spot.id]?.label || spot.label;
     return {id:spot.id,name:window.atlasEdition?.t(name) || name};
   }).sort((a,b) => a.name.localeCompare(b.name,document.documentElement.lang));
-  const controls = `<div class="satellite-controls"><label for="satellite-place">Luogo sulla veduta satellitare</label>
-    <select id="satellite-place"><option value="">Veduta generale</option>${options.map(({id,name}) =>
-      `<option value="${id}"${focus === id ? " selected" : ""}>${escapeText(name)}</option>`).join("")}</select>
-    <label class="satellite-all"><input type="checkbox" data-satellite-names> <span>Mostra tutti i nomi sulla carta</span></label></div>`;
-  const list = satelliteMap.spots.map(spot => '<li><a href="#luoghi/' + spot.id + '">' +
-    escapeText(places[spot.id]?.name || storyPlaces[spot.id]?.label || spot.label) + icon("right") + '</a></li>').join("");
+  const controls = '<div class="satellite-controls"><label for="satellite-place">Luogo sulla veduta satellitare</label>' +
+    '<select id="satellite-place"><option value="">Veduta generale</option>' +
+    options.map(({id,name})=>'<option value="'+id+'"'+(focus===id?' selected':'')+'>'+escapeText(name)+'</option>').join("")+
+    '</select><button type="button" class="satellite-find-place" data-open-satellite-index aria-controls="satellite-place-list-details">' +
+    escapeText(t("Cerca un luogo sulla carta"))+'</button></div>';
+  const list = satelliteMap.spots.map(spot=>{
+    const name=places[spot.id]?.name||storyPlaces[spot.id]?.label||spot.label;
+    const searchNames=[name,spot.label,...Object.values(spot.mapLabels||{})].filter(Boolean)
+      .flatMap(value=>value.split(/\s*\/\s*/u))
+      .flatMap(value=>window.atlasEdition?.searchForms(value)||[value]);
+    return '<li data-place-id="'+spot.id+'" data-search="'+escapeText(searchNames.join(" | "))+'"><a href="#luoghi/'+spot.id+'">'+
+      escapeText(name)+icon("right")+'</a></li>';
+  }).join("");
   return '<section class="satellite-section" aria-labelledby="satellite-title"><header class="map-intro"><div><p class="map-byline">Sentinel-2 · Adriatico orientale</p>' +
     '<h2 id="satellite-title">Dalla pianura friulana a Spalato</h2></div><p>' + satelliteMap.caption +
     '</p></header>' + controls + '<div class="satellite-reader"><figure><div class="satellite-image"><img src="' + satelliteMap.src +
@@ -299,9 +375,93 @@ function satelliteReader(focus) {
     '</figcaption></figure><aside class="satellite-index">' +
     (place ? '<p class="map-byline">Luogo selezionato</p><h3>' + escapeText(place.name) +
     '</h3><p>' + escapeText(place.intro) + '</p><a class="text-action" href="#luoghi/' + focus + '">Leggi la scheda ' + icon("right") + '</a>' : '') +
-    '<h3>Luoghi da esplorare</h3><ul>' + list + '</ul><button type="button" class="text-action" data-open-plate="atlas" aria-haspopup="dialog">' +
+    '<h3><label for="satellite-place-find">' + escapeText(t("Cerca un luogo sulla carta")) + '</label></h3>' +
+    '<div class="satellite-place-search"><input id="satellite-place-find" type="search" enterkeyhint="search" autocomplete="off" placeholder="' +
+    escapeText(t("Nome storico o in un’altra lingua")) + '" aria-controls="satellite-place-list"><button type="button" data-clear-satellite-search hidden>' +
+    escapeText(t("Azzera la ricerca")) + '</button></div><p id="satellite-place-status" role="status" aria-live="polite" aria-atomic="true"></p>' +
+    '<details id="satellite-place-list-details"' + (placeIndexOpen ? ' open' : '') + '><summary>' + escapeText(t("Luoghi da esplorare")) +
+    ' (' + satelliteMap.spots.length + ')</summary><ul id="satellite-place-list">' + list + '</ul></details><button type="button" class="text-action" data-open-plate="atlas" aria-haspopup="dialog">' +
     icon("focus") + 'Ingrandisci la veduta</button></aside></div></section>';
 }
+
+function filterSatellitePlaces(input) {
+  const index=input.closest(".satellite-index");
+  const details=index?.querySelector("#satellite-place-list-details");
+  const list=index?.querySelector("#satellite-place-list");
+  const status=index?.querySelector("#satellite-place-status");
+  const clear=index?.querySelector("[data-clear-satellite-search]");
+  if (!details||!list) return;
+  const query=input.value.trim();
+  const grouped=new Set((input.dataset.placeGroup||"").split(",").filter(Boolean));
+  const fold=value=>value.normalize("NFD").replace(/\p{Diacritic}/gu,"").toLocaleLowerCase();
+  const forms=query ? [query,...(window.atlasEdition?.searchForms(query)||[])] : [];
+  const queries=forms.map(value=>fold(value).split(/[^\p{L}\p{N}]+/u).filter(Boolean)).filter(words=>words.length);
+  let matches=0;
+  for (const row of list.children) {
+    const names=(row.dataset.search||"").split("|").map(fold);
+    const words=queries.length ? names.some(name=>queries.some(form=>
+      form.every(queryWord=>name.split(/[^\p{L}\p{N}]+/u).some(word=>word.startsWith(queryWord))))) : true;
+    const visible=query ? words : grouped.size ? grouped.has(row.dataset.placeId) : true;
+    row.hidden=!visible;
+    if (visible) matches++;
+  }
+  if (query) details.open=true;
+  if (status) status.textContent=query&&matches===0?(window.atlasEdition?.t("Nessun luogo trovato. Prova un altro nome.")||"Nessun luogo trovato. Prova un altro nome."):
+    !query&&grouped.size?(window.atlasEdition?.t("Luoghi da esplorare")||"Luoghi da esplorare")+" · "+matches:"";
+  if (clear) clear.hidden=!query;
+}
+
+document.addEventListener("input",event=>{
+  if (event.target.id!=="satellite-place-find") return;
+  event.target.dataset.placeGroup="";
+  filterSatellitePlaces(event.target);
+});
+
+document.addEventListener("click",event=>{
+  if (event.target.closest('[data-open-plate="atlas"]')) {
+    requestAnimationFrame(()=>refreshSatelliteMarkerTargets(document));
+  }
+  const marker=event.target.closest("[data-map-place-id]");
+  const markerLayer=marker?.closest("[data-satellite-marker-layer]");
+  const choices=markerLayer ? mapMarkerCandidates(markerLayer,event) : [];
+  const openButton=event.target.closest("[data-open-satellite-index]");
+  const clear=event.target.closest("[data-clear-satellite-search]");
+  if (choices.length>1 || openButton) {
+    if (choices.length>1) {
+      event.preventDefault();
+      event.stopPropagation();
+    }
+    const ids=choices.map(link=>link.dataset.mapPlaceId);
+    const revealIndex=()=>{
+      const index=document.querySelector(".satellite-index");
+      const details=index?.querySelector("#satellite-place-list-details");
+      const input=index?.querySelector("#satellite-place-find");
+      if (!details||!input) {
+        if (ids.length) location.hash="#carta/luoghi";
+        return;
+      }
+      input.dataset.placeGroup=ids.join(",");
+      input.value="";
+      filterSatellitePlaces(input);
+      details.open=true;
+      input.focus({preventScroll:true});
+      input.scrollIntoView({block:"center"});
+    };
+    const viewer=document.querySelector("#plate-viewer");
+    if (markerLayer?.closest(".map-hotspots")&&viewer?.open) {
+      viewer.close();
+      requestAnimationFrame(revealIndex);
+    } else revealIndex();
+  } else if (clear) {
+    const index=clear.closest(".satellite-index");
+    const input=index?.querySelector("#satellite-place-find");
+    if (!input) return;
+    input.dataset.placeGroup="";
+    input.value="";
+    filterSatellitePlaces(input);
+    input.focus();
+  }
+},true);
 
 function readYear(index, updateAddress) {
   const snap = borderSnapshots[index];
@@ -338,6 +498,7 @@ function mapPage(section, focus) {
     '<span aria-hidden="true">/</span><span aria-current="page">Cartografia</span></nav>' +
     '<header class="map-heading"><h1 tabindex="-1">Il confine sulla carta</h1></header>' +
     mapNavigation(view) + content + '</div>';
+  if (view === "places") requestAnimationFrame(()=>refreshSatelliteMarkerTargets(main));
   if (view === "sheet") {
     showMapDetail(historicalMap.views[0].id);
     main.querySelectorAll("[data-map-detail]").forEach(button => {
@@ -350,3 +511,5 @@ function mapPage(section, focus) {
     });
   }
 }
+
+window.addEventListener("resize",()=>requestAnimationFrame(()=>refreshSatelliteMarkerTargets(document)));

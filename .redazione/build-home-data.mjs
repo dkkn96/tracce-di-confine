@@ -28,7 +28,8 @@ if (!files.includes("vite.js") || !files.includes("vite-ricerche.js")) {
 }
 
 const context = {console, URL, URLSearchParams, Intl, Object, Map, Set, String, Number,
-  Math, Date, RegExp, Array, JSON, window: {}, globalThis: null};
+  Math, Date, RegExp, Array, JSON, document: {addEventListener() {}}, addEventListener() {},
+  window: {}, globalThis: null};
 context.globalThis = context;
 context.window = context;
 vm.createContext(context);

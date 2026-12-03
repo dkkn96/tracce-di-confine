@@ -402,7 +402,11 @@
           "id": "piemme-haffner",
           "title": "La bambina con la valigia",
           "url": "https://www.edizpiemme.it/libri/la-bambina-con-la-valigia/",
-          "by": "Edizioni Piemme · scheda del libro e dell’autrice",
+          "by": {
+            "it": "Edizioni Piemme · scheda del libro e dell’autrice",
+            "en": "Edizioni Piemme · book and author page",
+            "sl": "Edizioni Piemme · predstavitev knjige in avtorice"
+          },
           "date": "Febbraio 2022",
           "detail": {
             "it": "La biografia indica la nascita a Pola il 3 ottobre 1941, la partenza con la madre per Cagliari nel luglio 1946 e l’affidamento nel 1947 alla nonna e agli zii paterni a Bolzano. Non dà il giorno della partenza.",
@@ -978,7 +982,11 @@
           "id": "piemme-haffner",
           "title": "La bambina con la valigia",
           "url": "https://www.edizpiemme.it/libri/la-bambina-con-la-valigia/",
-          "by": "Edizioni Piemme · scheda del libro e dell’autrice",
+          "by": {
+            "it": "Edizioni Piemme · scheda del libro e dell’autrice",
+            "en": "Edizioni Piemme · book and author page",
+            "sl": "Edizioni Piemme · predstavitev knjige in avtorice"
+          },
           "date": "Febbraio 2022",
           "detail": {
             "it": "La biografia indica la nascita a Pola il 3 ottobre 1941, la partenza con la madre per Cagliari nel luglio 1946 e l’affidamento nel 1947 alla nonna e agli zii paterni a Bolzano. Non dà il giorno della partenza.",

@@ -111,7 +111,7 @@
       ],
       "sources": [
         {
-          "title": "Diego Kuzmin e Francesca Santoro, Il villaggio dell’esule. Storia della Campagnuzza e della sua chiesa",
+          "title": "Il villaggio dell’esule. Storia della Campagnuzza e della sua chiesa",
           "url": "https://www.anvgd.it/campagnuzza-da-villaggio-dellesule-a-borgo-di-gorizia/",
           "detail": {
             "it": "Edizioni ANVGD, Gorizia, 2007, pp. 16–18: il volume trascrive la delibera municipale n. 480-49 del 21 aprile 1949. La pagina ANVGD del volume del 2021 presenta la successiva ricostruzione e i suoi autori; non ospita il PDF del libro del 2007.",
@@ -512,7 +512,11 @@
             "en": "Documentary directed by Giovanni Ziberna and Valeria Baldan, produced by ANVGD Gorizia with the Centro di Documentazione Multimediale, 2023, 23:48. Tracce di confine marks sections at 1:02, 6:43 and 19:31; their headings are editorial.",
             "sl": "Dokumentarni film v režiji Giovannija Ziberne in Valerije Baldan, produkcija ANVGD Gorizia in Centro di Documentazione Multimediale, 2023, 23:48. Videoteka Tracce di confine označuje odlomke pri 1:02, 6:43 in 19:31; naslovi so uredniški."
           },
-          "by": "Giovanni Ziberna e Valeria Baldan · ANVGD Gorizia e CDM",
+          "by": {
+            "it": "Giovanni Ziberna e Valeria Baldan · ANVGD Gorizia e CDM",
+            "en": "Giovanni Ziberna and Valeria Baldan · ANVGD Gorizia and CDM",
+            "sl": "Giovanni Ziberna in Valeria Baldan · ANVGD Gorizia in CDM"
+          },
           "date": "19 febbraio 2023"
         },
         {
@@ -777,7 +781,11 @@
             "en": "The Tracce di confine film catalogue labels the section beginning at 6:43 “Family life in refugee camps”. The heading marks its start and does not claim that the sequence concerns Piazza Fiume.",
             "sl": "Videoteka Tracce di confine odlomek, ki se začne pri 6:43, označuje z naslovom »Družinsko življenje v begunskih taboriščih«. Naslov označuje začetek odlomka in ne trdi, da prizor prikazuje trg Piazza Fiume."
           },
-          "by": "Giovanni Ziberna e Valeria Baldan · ANVGD Gorizia e CDM",
+          "by": {
+            "it": "Giovanni Ziberna e Valeria Baldan · ANVGD Gorizia e CDM",
+            "en": "Giovanni Ziberna and Valeria Baldan · ANVGD Gorizia and CDM",
+            "sl": "Giovanni Ziberna in Valeria Baldan · ANVGD Gorizia in CDM"
+          },
           "date": "2023, 23:48"
         },
         {
@@ -871,7 +879,11 @@
             "en": "The section at 6:43 concerns family life in refugee camps; it is not a section specifically about the Fabio Filzi boarding school.",
             "sl": "Odlomek pri 6:43 govori o družinskem življenju v begunskih taboriščih; ne obravnava posebej dijaškega doma Fabio Filzi."
           },
-          "by": "Giovanni Ziberna e Valeria Baldan · ANVGD Gorizia e CDM",
+          "by": {
+            "it": "Giovanni Ziberna e Valeria Baldan · ANVGD Gorizia e CDM",
+            "en": "Giovanni Ziberna and Valeria Baldan · ANVGD Gorizia and CDM",
+            "sl": "Giovanni Ziberna in Valeria Baldan · ANVGD Gorizia in CDM"
+          },
           "date": "2023, 23:48"
         }
       ]
@@ -986,7 +998,11 @@
             "en": "The Tracce di confine film catalogue marks the section on the church at 19:31. The timecode identifies its start, not the section’s duration.",
             "sl": "Videoteka Tracce di confine označuje začetek odlomka o cerkvi pri 19:31. Časovna koda označuje začetek, ne trajanja odlomka."
           },
-          "by": "Giovanni Ziberna e Valeria Baldan · ANVGD Gorizia e CDM",
+          "by": {
+            "it": "Giovanni Ziberna e Valeria Baldan · ANVGD Gorizia e CDM",
+            "en": "Giovanni Ziberna and Valeria Baldan · ANVGD Gorizia and CDM",
+            "sl": "Giovanni Ziberna in Valeria Baldan · ANVGD Gorizia in CDM"
+          },
           "date": "2023, 23:48"
         }
       ]

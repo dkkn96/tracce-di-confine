@@ -152,7 +152,17 @@
           "sl": "Med prvimi delavkami, ki jih raziskovalci omenjajo na podlagi knjig zaposlenih, sta Maria Longo in Maria Devescovi. Plačano delo v tovarni je vplivalo na življenje celotnih družin."
         },
         "sourceUrl": "https://www.istrapedia.hr/en/natuknice/1732/rovinjske-tabacchine"
-      }
+      },
+      "extraRoutes": [
+        {
+          "href": "studi/rovigno-canti-1877/index.html",
+          "title": {
+            "it": "Rovigno in due canti del 1877",
+            "en": "Rovinj / Rovigno in two songs published in 1877",
+            "sl": "Rovinj v dveh pesmih iz zbirke iz leta 1877"
+          }
+        }
+      ]
     },
     {
       "id": "pola-1920",

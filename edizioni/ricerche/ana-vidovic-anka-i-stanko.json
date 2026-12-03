@@ -1,0 +1,514 @@
+{
+  "id": "ana-vidovic-anka-i-stanko",
+  "publishedOn": "2026-12-03",
+  "title": {
+    "it": "Anka e Stanko, un libro in due lingue",
+    "en": "Anka and Stanko, a book in two languages",
+    "sl": "Anka in Stanko, knjiga v dveh jezikih"
+  },
+  "intro": {
+    "it": "A Zara nel 1841 si poteva leggere la stessa storia in due modi. Bastava passare dai versi croati di Ana Vidović alla prosa italiana stampata a fronte. Un lettore di Zagabria ammirò il poemetto e volle discutere persino il modo in cui l’autrice scriveva le parole.",
+    "en": "In Zadar in 1841 you could read the same story in two ways. Ana Vidović’s Croatian verse faced an Italian version in prose. A reader in Zagreb admired the poem and had something to say about the spelling she used.",
+    "sl": "Leta 1841 je bilo v Zadru isto zgodbo mogoče brati na dva načina. Ob hrvaških verzih Ane Vidović je bil natisnjen italijanski prozni prevod. Bralec v Zagrebu je pesnitev pohvalil in se obenem oglasil glede avtoričinega pravopisa."
+  },
+  "chapters": [
+    {
+      "id": "anka-stanko-due-lingue",
+      "placeId": "zara",
+      "otherPlaceIds": [
+        "split"
+      ],
+      "years": "1841–1856",
+      "people": [
+        "ana-vidovic"
+      ],
+      "title": {
+        "it": "Due lettori davanti allo stesso libro",
+        "en": "Two readers opening the same book",
+        "sl": "Dva bralca pred isto knjigo"
+      },
+      "paragraphs": [
+        {
+          "it": "Il tipografo Demarchi di Zara stampò trentadue pagine. Sul frontespizio descritto dalla Biblioteca nazionale e universitaria di Zagabria i personaggi sono Anka e Stanko nel titolo croato, Annetta e Stanislao in quello italiano. Sotto il secondo titolo compaiono le iniziali «N. N.» per la traduzione. Il nome del traduttore rimane sconosciuto.",
+          "en": "Demarchi’s press in Zadar printed thirty-two pages. In the title recorded by the National and University Library in Zagreb, the characters are Anka and Stanko in Croatian, Annetta and Stanislao in Italian. The Italian credit names the translator as ‘N. N.’. Their identity remains unknown.",
+          "sl": "Zadrski tiskar Demarchi je natisnil dvaintrideset strani. V naslovu, ki ga je popisala Narodna in univerzitetna knjižnica v Zagrebu, sta v hrvaščini nastopala Anka in Stanko, v italijanščini pa Annetta in Stanislao. Prevajalec je naveden z začetnicama »N. N.«. Njegovo ime ostaja neznano."
+        },
+        {
+          "it": "Anka viene da Šurjak, Stanko da Dicmo. La loro storia di amanti sventurati si svolge nel bosco di Mojanka, nell’entroterra di Spalato. Vidović la raccontò in due canti, in versi di dieci sillabe. Chi leggeva la prosa italiana a fronte poteva seguire la vicenda anche senza conoscere il metro e le parole dell’altra lingua.",
+          "en": "Anka comes from Šurjak and Stanko from Dicmo. The tale of the ill-fated lovers is set in the Mojanka wood inland from Split. Vidović told it in two cantos of ten-syllable verse. On the facing page an Italian reader could follow the story in prose without knowing its Croatian words or metre.",
+          "sl": "Anka je doma iz Šurjaka, Stanko iz Dicma. Zgodba o nesrečnih zaljubljencih se odvija v gozdu Mojanka v zaledju Splita. Vidović jo je povedala v dveh spevih, napisanih v desetercih. Na nasprotni strani je italijanski bralec lahko sledil zgodbi v prozi tudi brez poznavanja hrvaških besed in metruma."
+        },
+        {
+          "it": "Nel 1856 Vidović tornò sulla nascita del libro. Scrisse in italiano una breve autobiografia come introduzione al poema Romolo. Ricordava che da bambina aveva imparato sia l’italiano sia il croato e che il professore Stjepan Ivačić le aveva suggerito la storia. Lo studioso Mirko Tomasović ha tradotto e pubblicato questa testimonianza in croato.",
+          "en": "In 1856 Vidović looked back on how the book began. She wrote a short autobiography in Italian to introduce her poem Romolo. She recalled growing up with both Italian and Croatian and credited her teacher Stjepan Ivačić with suggesting the story. Scholar Mirko Tomasović later translated and published her account in Croatian.",
+          "sl": "Leta 1856 je Vidović opisala, kako je knjiga nastala. Za uvod v pesnitev Romolo je v italijanščini napisala kratko avtobiografijo. Spominjala se je, da se je že v otroštvu naučila tako italijansko kot hrvaško. Zamisel za zgodbo ji je dal profesor Stjepan Ivačić. Literarni zgodovinar Mirko Tomasović je njen zapis prevedel v hrvaščino in ga objavil."
+        },
+        {
+          "it": "Il 19 giugno 1841 Danica ilirska pubblicò a Zagabria una recensione del poemetto. Il critico accostò i versi a Omero, a Ossian e ai canti popolari. Di Anka ammirava tanto la tenerezza in amore quanto l’audacia in battaglia. In chiusura invitava Vidović a usare l’ortografia comune del movimento illirico. A pagina 104 si leggono le iniziali «I. M.». Mirko Tomasović e Josipa Dragičević identificano il recensore con Ivan Mažuranić.",
+          "en": "On 19 June 1841 Danica ilirska published a review of the poem in Zagreb. The critic compared its verse with Homer, Ossian and folk songs. He admired Anka both for her tenderness in love and her courage in battle. He ended by urging Vidović to adopt the common spelling of the Illyrian movement. The initials “I. M.” appear on page 104. Mirko Tomasović and Josipa Dragičević identify the reviewer as Ivan Mažuranić.",
+          "sl": "Zagrebška Danica ilirska je 19. junija 1841 objavila oceno pesnitve. Kritik je verze primerjal s Homerjem, Ossianom in ljudskimi pesmimi. Pri Anki je občudoval tako nežnost v ljubezni kot pogum v boju. Ob koncu je avtorico pozval, naj sprejme skupni pravopis ilirskega gibanja. Na strani 104 sta natisnjeni začetnici »I. M.«. Mirko Tomasović in Josipa Dragičević oceno pripisujeta Ivanu Mažuraniću."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://bibliografija.nsk.hr/hrb/HRB01/glavni_niz.html#HRB01-01794"
+        ],
+        [
+          "https://casopis-croatica.hr/images/arhiv/NCroatica_53-2009.pdf#page=11",
+          "https://bibliografija.nsk.hr/hrb/HRB01/glavni_niz.html#HRB01-01794"
+        ],
+        [
+          "https://casopis-croatica.hr/images/arhiv/NCroatica_53-2009.pdf#page=32"
+        ],
+        [
+          "https://books.google.com/books?id=Uvs8AAAAIAAJ&pg=PA103",
+          "https://books.google.com/books?id=Uvs8AAAAIAAJ&pg=PA104",
+          "https://books.google.com/books?id=Uvs8AAAAIAAJ&pg=PA97",
+          "https://casopis-croatica.hr/images/arhiv/NCroatica_53-2009.pdf#page=12",
+          "https://repozitorij.hrstud.unizg.hr/dissertations/hrstud%3A933/show-file/0#page=171"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "hrb-01794",
+          "title": "Anka i Stanko ili Dubrava Mojanka blizu Splita … (HRB01-01794)",
+          "url": "https://bibliografija.nsk.hr/hrb/HRB01/glavni_niz.html#HRB01-01794",
+          "by": "Hrvatska retrospektivna bibliografija · Nacionalna i sveučilišna knjižnica u Zagrebu",
+          "date": {
+            "it": "Edizione del 1841",
+            "en": "1841 edition",
+            "sl": "Izdaja iz leta 1841"
+          },
+          "detail": {
+            "it": "La scheda HRB01-01794 identifica la stamperia Demarchi di Zara, i due titoli, le trentadue pagine e la traduzione italiana a fronte.",
+            "en": "Record HRB01-01794 identifies Demarchi’s Zadar press, the two titles, thirty-two pages and the facing Italian translation.",
+            "sl": "Zapis HRB01-01794 navaja zadrsko tiskarno Demarchi, oba naslova, dvaintrideset strani in vzporedni italijanski prevod."
+          }
+        },
+        {
+          "id": "tomasovic-memoir",
+          "title": "Ana Vidović: književni profil",
+          "url": "https://casopis-croatica.hr/images/arhiv/NCroatica_53-2009.pdf#page=32",
+          "by": "Mirko Tomasović · Nova Croatica",
+          "date": {
+            "it": "2009, pp. 1–31",
+            "en": "2009, pp. 1–31",
+            "sl": "2009, str. 1–31"
+          },
+          "detail": {
+            "it": "Pagine 28–29 a stampa, pp. 32–33 del PDF. Tomasović traduce in croato il testo autobiografico in italiano anteposto a Romolo (Zara, 1856, pp. I–IV). Vi compaiono il racconto dell’autrice sulla propria formazione linguistica, il soggiorno a Pago, il ruolo di Ivačić e la stampa del poemetto.",
+            "en": "Printed pages 28–29, PDF pages 32–33. Tomasović translates into Croatian the autobiographical text in Italian prefaced to Romolo (Zadar, 1856, pp. I–IV). It recounts the author’s language background, her stay in Pag, Ivačić’s role and the poem’s publication.",
+            "sl": "Tiskani strani 28–29, strani 32–33 v PDF. Tomasović je v hrvaščino prevedel italijanski avtobiografski zapis, ki je uvajal Romola (Zadar, 1856, str. I–IV). Opisuje avtoričino jezikovno okolje, bivanje na Pagu, Ivačićevo vlogo in izdajo pesnitve."
+          }
+        },
+        {
+          "id": "tomasovic-legend",
+          "title": "Ana Vidović: književni profil",
+          "url": "https://casopis-croatica.hr/images/arhiv/NCroatica_53-2009.pdf#page=11",
+          "by": "Mirko Tomasović · Nova Croatica",
+          "date": {
+            "it": "2009, pp. 1–31",
+            "en": "2009, pp. 1–31",
+            "sl": "2009, str. 1–31"
+          },
+          "detail": {
+            "it": "Pagine 7–8 a stampa, PDF pp. 11–12: origine narrativa, luoghi della leggenda, struttura in due canti e decasillabi.",
+            "en": "Printed pages 7–8, PDF pages 11–12: narrative origin, places in the legend, two-canto structure and decasyllabic metre.",
+            "sl": "Tiskani strani 7–8, strani 11–12 v PDF: pripovedno izhodišče, kraji legende, zgradba v dveh spevih in deseterci."
+          }
+        },
+        {
+          "id": "tomasovic-reception",
+          "title": "Ana Vidović: književni profil",
+          "url": "https://casopis-croatica.hr/images/arhiv/NCroatica_53-2009.pdf#page=12",
+          "by": "Mirko Tomasović · Nova Croatica",
+          "date": {
+            "it": "2009, pp. 1–31",
+            "en": "2009, pp. 1–31",
+            "sl": "2009, str. 1–31"
+          },
+          "detail": {
+            "it": "Pagine 7–8 a stampa, PDF pp. 11–12: analisi del racconto e riferimento alla recensione di Danica ilirska, VII/25 (1841), pp. 103–104; l’autore è identificato come Ivan Mažuranić.",
+            "en": "Printed pages 7–8, PDF pages 11–12: discussion of the story and reference to the review in Danica ilirska, vol. VII, no. 25 (1841), pp. 103–104; the reviewer is identified as Ivan Mažuranić.",
+            "sl": "Tiskani strani 7–8, PDF str. 11–12: razprava o zgodbi in navedba ocene v Danici ilirski, VII/25 (1841), str. 103–104; ocenjevalec je prepoznan kot Ivan Mažuranić."
+          }
+        },
+        {
+          "id": "danica-vii-25-p103",
+          "title": "Danica ilirska, VII/25 (1841), p. 103 — «Literatura Ilirska»",
+          "url": "https://books.google.com/books?id=Uvs8AAAAIAAJ&pg=PA103",
+          "by": "Danica ilirska · Google Books viewer",
+          "date": {
+            "it": "1841",
+            "en": "1841",
+            "sl": "1841"
+          },
+          "detail": {
+            "it": "Pagina 103 a stampa: qui inizia la recensione di Anka i Stanko sotto il titolo «Literatura Ilirska». Il lettore apre direttamente la pagina del volume digitalizzato.",
+            "en": "Printed page 103: the review of Anka i Stanko begins here under the heading “Literatura Ilirska”. The link opens this page in the digitized volume.",
+            "sl": "Tiskana stran 103: tu se začne ocena pesnitve Anka i Stanko pod naslovom »Literatura Ilirska«. Povezava odpre to stran v digitaliziranem zvezku."
+          }
+        },
+        {
+          "id": "danica-vii-25-p104",
+          "title": "Danica ilirska, VII/25 (1841), p. 104 — continuazione e firma",
+          "url": "https://books.google.com/books?id=Uvs8AAAAIAAJ&pg=PA104",
+          "by": "Danica ilirska · Google Books viewer",
+          "date": {
+            "it": "1841",
+            "en": "1841",
+            "sl": "1841"
+          },
+          "detail": {
+            "it": "Pagina 104 a stampa: continua la recensione e compare la sola firma «I. M.». L’attribuzione a Ivan Mažuranić è bibliografica, non una firma estesa nel periodico.",
+            "en": "Printed page 104: the review continues and ends with the initials “I. M.” only. The identification as Ivan Mažuranić comes from bibliographic scholarship, not a full printed signature.",
+            "sl": "Tiskana stran 104: ocena se nadaljuje in konča le s podpisom »I. M.«. Ime Ivan Mažuranić izhaja iz bibliografskih raziskav, ne iz polnega podpisa v časopisu."
+          }
+        },
+        {
+          "id": "danica-vii-25-masthead",
+          "title": "Danica ilirska, VII/25 (1841), masthead printed p. 97",
+          "url": "https://books.google.com/books?id=Uvs8AAAAIAAJ&pg=PA97",
+          "by": "Danica ilirska · Google Books viewer",
+          "date": {
+            "it": "19 giugno 1841",
+            "en": "19 June 1841",
+            "sl": "19. junij 1841"
+          },
+          "detail": {
+            "it": "Il frontespizio del fascicolo riporta tečaj VII, broj 25 e «U Subotu 19. Lipnja 1841.». Questa è la data del numero, non una data stampata accanto alla recensione.",
+            "en": "The issue masthead gives tečaj VII, broj 25 and “U Subotu 19. Lipnja 1841.” This dates the issue, not a separate date printed beside the review.",
+            "sl": "Glava številke navaja tečaj VII, broj 25 in »U Subotu 19. Lipnja 1841.«. To je datum številke, ne datum, posebej natisnjen ob oceni."
+          }
+        },
+        {
+          "id": "dragi-vidovic-reception",
+          "title": "Hrvatske književnice 19. stoljeća i njihova recepcija u hrvatskoj književnoj historiografiji",
+          "url": "https://repozitorij.hrstud.unizg.hr/dissertations/hrstud%3A933/show-file/0#page=171",
+          "by": "Josipa Dragičević · Hrvatski studiji Sveučilišta u Zagrebu",
+          "date": {
+            "it": "Tesi di dottorato, 2015",
+            "en": "Doctoral thesis, 2015",
+            "sl": "Doktorska disertacija, 2015"
+          },
+          "detail": {
+            "it": "La nota bibliografica 256 identifica I. M. come Ivan Mažuranić e cita «Literatura ilirska», Danica ilirska, VII, n. 25, pp. 103–104, Zagabria, 19 giugno 1841.",
+            "en": "Bibliographic note 256 identifies I. M. as Ivan Mažuranić and cites “Literatura ilirska”, Danica ilirska, vol. VII, no. 25, pp. 103–104, Zagreb, 19 June 1841.",
+            "sl": "Bibliografska opomba 256 prepozna I. M. kot Ivana Mažuranića in navaja »Literatura ilirska«, Danica ilirska, VII. letnik, št. 25, str. 103–104, Zagreb, 19. junij 1841."
+          }
+        }
+      ],
+      "originals": [
+        {
+          "url": "https://casopis-croatica.hr/images/arhiv/NCroatica_53-2009.pdf#page=32",
+          "label": {
+            "it": "La voce di Ana Vidović nella traduzione di Tomasović",
+            "en": "Ana Vidović’s account in Tomasović’s translation",
+            "sl": "Zapis Ane Vidović v prevodu Mirka Tomasovića"
+          },
+          "note": {
+            "it": "L’autobiografia inizia a p. 28 a stampa, p. 32 del PDF. Vidović vi racconta in prima persona dove imparò le lingue in cui scriveva.",
+            "en": "The autobiography begins on printed p. 28, PDF p. 32. Vidović herself explains where she learned the languages in which she wrote.",
+            "sl": "Avtobiografija se začne na tiskani strani 28 oziroma na strani 32 PDF. Vidović v prvi osebi opiše, kje se je naučila jezikov, v katerih je pisala."
+          }
+        },
+        {
+          "url": "https://books.google.com/books?id=Uvs8AAAAIAAJ&pg=PA103",
+          "label": {
+            "it": "Danica ilirska VII/25, p. 103 — inizio della recensione",
+            "en": "Danica ilirska VII/25, p. 103 — opening of the review",
+            "sl": "Danica ilirska VII/25, str. 103 — začetek ocene"
+          },
+          "note": {
+            "it": "La pagina stampata apre la recensione sotto il titolo «Literatura Ilirska».",
+            "en": "The printed page opens the review under the heading “Literatura Ilirska”.",
+            "sl": "Tiskana stran začenja oceno pod naslovom »Literatura Ilirska«."
+          }
+        },
+        {
+          "url": "https://books.google.com/books?id=Uvs8AAAAIAAJ&pg=PA104",
+          "label": {
+            "it": "Danica ilirska VII/25, p. 104 — conclusione e firma",
+            "en": "Danica ilirska VII/25, p. 104 — closing and signature",
+            "sl": "Danica ilirska VII/25, str. 104 — zaključek in podpis"
+          },
+          "note": {
+            "it": "La pagina continua la recensione e ne mostra la firma stampata «I. M.»; l’identificazione con Mažuranić è secondaria.",
+            "en": "The page continues the review and shows its printed signature, “I. M.”; the identification as Mažuranić is secondary.",
+            "sl": "Stran nadaljuje oceno in kaže natisnjeni podpis »I. M.«; prepoznava Mažuranića temelji na sekundarni literaturi."
+          }
+        }
+      ],
+      "timeline": {
+        "before": "stampa1848",
+        "sortDate": "1841",
+        "when": {
+          "it": "1841",
+          "en": "1841",
+          "sl": "1841"
+        },
+        "era": "impero",
+        "title": {
+          "it": "A Zara esce Anka i Stanko di Ana Vidović",
+          "en": "Ana Vidović’s Anka i Stanko appears in Zadar",
+          "sl": "V Zadru izide Anka i Stanko Ane Vidović"
+        },
+        "description": {
+          "it": "Demarchi stampa in un solo volume i versi croati e la traduzione italiana in prosa. A Zagabria il giornale Danica ilirska apre una discussione sulla lingua del poemetto.",
+          "en": "Demarchi prints the Croatian verse and its Italian prose translation in a single volume. In Zagreb, Danica ilirska opens a debate about the poem’s language.",
+          "sl": "Demarchi v eni knjigi natisne hrvaške verze in italijanski prozni prevod. Zagrebška Danica ilirska odpre razpravo o jeziku pesnitve."
+        },
+        "sourceUrl": "https://bibliografija.nsk.hr/hrb/HRB01/glavni_niz.html#HRB01-01794"
+      },
+      "extraRoutes": [
+        {
+          "href": "studi/rovigno-canti-1877/index.html#augurio-e-serenata",
+          "title": {
+            "it": "Un’altra pagina adriatica in versi, Rovigno 1877",
+            "en": "Another Adriatic page in verse, Rovinj / Rovigno in 1877",
+            "sl": "Še ena jadranska stran v verzih, Rovinj leta 1877"
+          }
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "ana-vidovic",
+      "name": "Ana Vidović",
+      "placeId": "sebenico",
+      "otherPlaceIds": [
+        "zara"
+      ],
+      "era": "impero",
+      "when": "1841–1856",
+      "publishedOn": "2026-12-03",
+      "place": {
+        "it": "Sebenico, Pago e Zara",
+        "en": "Šibenik / Sebenico, Pag and Zadar / Zara",
+        "sl": "Šibenik, Pag in Zadar"
+      },
+      "title": {
+        "it": "Ana Vidović, una poetessa tra Sebenico e Zara",
+        "en": "Ana Vidović, a poet from Šibenik to Zadar",
+        "sl": "Ana Vidović, pesnica med Šibenikom in Zadrom"
+      },
+      "intro": {
+        "it": "La prima storia che mise in libro aveva per protagonisti due amanti dalmati. I versi erano in croato. Quindici anni dopo, per raccontare la propria vita, Ana Vidović scelse l’italiano.",
+        "en": "Her first book told of two Dalmatian lovers, in Croatian verse. Fifteen years later Ana Vidović chose Italian to tell the story of her own life.",
+        "sl": "Njena prva knjiga je pripovedovala o dveh dalmatinskih zaljubljencih, v hrvaških verzih. Petnajst let pozneje je Ana Vidović o svojem življenju pisala v italijanščini."
+      },
+      "headings": [
+        {
+          "it": "Le lingue di casa",
+          "en": "Languages at home",
+          "sl": "Jezika njenega otroštva"
+        },
+        {
+          "it": "Scrivere a Pago, stampare a Zara",
+          "en": "Writing in Pag, printing in Zadar",
+          "sl": "Pisanje na Pagu, tisk v Zadru"
+        },
+        {
+          "it": "Il racconto che mise davanti a un poema",
+          "en": "The account she placed before a poem",
+          "sl": "Pripoved na začetku pesnitve"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Era nata a Sebenico. Nell’introduzione a Romolo si presenta con il cognome Vusio e ricorda di aver imparato l’italiano e il croato da bambina. Per spiegare quella familiarità con due lingue rimanda al luogo in cui era cresciuta, la Dalmazia.",
+          "en": "She was born in Šibenik. In the introduction to Romolo she gives her family name as Vusio and recalls learning Italian and Croatian as a child. She explains this familiarity with both languages by pointing to the place where she grew up, Dalmatia.",
+          "sl": "Rodila se je v Šibeniku. V uvodu k pesnitvi Romolo navede svoj dekliški priimek Vusio in se spominja, da se je italijanščine in hrvaščine naučila že kot otrok. Oba jezika sta ji bila domača, ker je odraščala v Dalmaciji."
+        },
+        {
+          "it": "Dopo il matrimonio con Marko Antun Vidović cambiò più volte città seguendo gli incarichi del marito. Ricordava di aver cominciato a scrivere versi a Pago. A Zara nel 1841 i suoi versi croati uscirono con una traduzione italiana in prosa a fronte. Il libro arrivò fino a Zagabria. Il 19 giugno chi lo recensì per Danica ilirska chiese all’autrice di adottare l’ortografia illirica comune. Si firmò «I. M.», iniziali che gli studiosi riconducono a Ivan Mažuranić.",
+          "en": "After marrying Marko Antun Vidović, Ana moved several times as her husband changed posts. She recalled first writing verse on the island of Pag. In Zadar in 1841 her Croatian verse appeared alongside an Italian prose translation. The book reached Zagreb. On 19 June a reviewer for Danica ilirska urged her to adopt the common Illyrian spelling and signed the article “I. M.”. Scholars identify him as Ivan Mažuranić.",
+          "sl": "Po poroki z Markom Antunom Vidovićem se je Ana zaradi moževe službe večkrat selila. Spominjala se je, da je prve verze napisala na Pagu. Leta 1841 so v Zadru ob njenih hrvaških verzih natisnili še italijanski prevod v prozi. Knjiga je dosegla Zagreb. Kritik je v Danici ilirski 19. junija avtorico pozval, naj sprejme skupni ilirski pravopis. Podpisal se je z začetnicama »I. M.«, ki ju literarni zgodovinarji povezujejo z Ivanom Mažuranićem."
+        },
+        {
+          "it": "Nel 1856 affidò la propria storia al lettore di Romolo sotto il titolo Il mio piccolo rendiconto. In quelle pagine riconobbe un debito verso Stjepan Ivačić, che le aveva suggerito la vicenda dei due amanti. Questa voce d’autrice si può leggere oggi nella traduzione croata di Mirko Tomasović.",
+          "en": "In 1856 she introduced Romolo with her own story, Il mio piccolo rendiconto. There she acknowledged Stjepan Ivačić, who had suggested the story of the two lovers. Her account can now be read in Mirko Tomasović’s Croatian translation.",
+          "sl": "Leta 1856 je pesnitev Romolo uvedla z lastno zgodbo pod naslovom Il mio piccolo rendiconto. V njej se je zahvalila Stjepanu Ivačiću za zamisel o zgodbi dveh zaljubljencev. Zapis je danes dostopen v hrvaškem prevodu Mirka Tomasovića."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.enciklopedija.hr/clanak/vidovic-ana",
+          "https://casopis-croatica.hr/images/arhiv/NCroatica_53-2009.pdf#page=32"
+        ],
+        [
+          "https://casopis-croatica.hr/images/arhiv/NCroatica_53-2009.pdf#page=32",
+          "https://bibliografija.nsk.hr/hrb/HRB01/glavni_niz.html#HRB01-01794",
+          "https://books.google.com/books?id=Uvs8AAAAIAAJ&pg=PA103",
+          "https://books.google.com/books?id=Uvs8AAAAIAAJ&pg=PA104",
+          "https://books.google.com/books?id=Uvs8AAAAIAAJ&pg=PA97",
+          "https://casopis-croatica.hr/images/arhiv/NCroatica_53-2009.pdf#page=12",
+          "https://repozitorij.hrstud.unizg.hr/dissertations/hrstud%3A933/show-file/0#page=171"
+        ],
+        [
+          "https://casopis-croatica.hr/images/arhiv/NCroatica_53-2009.pdf#page=32"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "Una poetessa si racconta",
+          "en": "A poet tells her own story",
+          "sl": "Pesnica o svojem življenju"
+        },
+        "body": {
+          "it": "Nel testo autobiografico che precede Romolo, Vidović ricorda di aver appreso italiano e croato durante l’infanzia, racconta di aver cominciato a comporre a Pago e attribuisce a Stjepan Ivačić lo spunto di Anka i Stanko.",
+          "en": "In the autobiographical text prefaced to Romolo, Vidović recalls learning Italian and Croatian in childhood, beginning to compose in Pag and receiving the starting point for Anka i Stanko from Stjepan Ivačić.",
+          "sl": "V avtobiografskem besedilu pred Romolom se Vidovićeva spominja, da se je v otroštvu naučila italijansko in hrvaško, da je začela pisati na Pagu in da ji je Stjepan Ivačić dal izhodišče za Anka i Stanko."
+        },
+        "sourceUrl": "https://casopis-croatica.hr/images/arhiv/NCroatica_53-2009.pdf#page=32"
+      },
+      "sources": [
+        {
+          "id": "hr-enciklopedija-vidovic",
+          "title": "Vidović, Ana",
+          "url": "https://www.enciklopedija.hr/clanak/vidovic-ana",
+          "by": {
+            "it": "Leksikografski zavod Miroslav Krleža",
+            "en": "Miroslav Krleža Institute of Lexicography",
+            "sl": "Leksikografski zavod Miroslav Krleža"
+          },
+          "date": {
+            "it": "Voce online, consultata il 3 dicembre 2026",
+            "en": "Online entry, consulted 3 December 2026",
+            "sl": "Spletno geslo, pregledano 3. decembra 2026"
+          },
+          "detail": {
+            "it": "Riporta nascita a Sebenico il 7 settembre 1800 e morte a Zara il 12 settembre 1879.",
+            "en": "Gives her birth in Šibenik on 7 September 1800 and death in Zadar on 12 September 1879.",
+            "sl": "Navaja rojstvo v Šibeniku 7. septembra 1800 in smrt v Zadru 12. septembra 1879."
+          }
+        },
+        {
+          "id": "tomasovic-vidovic",
+          "title": "Ana Vidović: književni profil",
+          "url": "https://casopis-croatica.hr/images/arhiv/NCroatica_53-2009.pdf#page=32",
+          "by": {
+            "it": "Mirko Tomasović · Nova Croatica III/2009",
+            "en": "Mirko Tomasović · Nova Croatica III/2009",
+            "sl": "Mirko Tomasović · Nova Croatica III/2009"
+          },
+          "date": {
+            "it": "2009, pp. 1–31",
+            "en": "2009, pp. 1–31",
+            "sl": "2009, str. 1–31"
+          },
+          "detail": {
+            "it": "Alle pp. 28–29 a stampa (PDF pp. 32–33) traduce e analizza la memoria autobiografica premessa all’edizione di Romolo del 1856. Vidović si presenta come figlia di Nikola Vusio, ricorda l’uso di italiano e croato in Dalmazia, il matrimonio, il soggiorno a Pago e l’origine di Anka i Stanko.",
+            "en": "On printed pp. 28–29 (PDF pp. 32–33), Tomasović translates and discusses the autobiographical account prefaced to the 1856 Romolo. Vidović identifies herself as Nikola Vusio’s daughter and recalls Italian and Croatian in Dalmatia, her marriage, her stay in Pag and the origin of Anka i Stanko.",
+            "sl": "Na tiskanih str. 28–29 (PDF str. 32–33) Tomasović prevaja in obravnava avtobiografski zapis pred izdajo Romola iz leta 1856. Vidovićeva se predstavi kot hči Nikole Vusia ter se spominja italijanščine in hrvaščine v Dalmaciji, poroke, bivanja na Pagu in nastanka pesnitve Anka i Stanko."
+          }
+        },
+        {
+          "id": "hrb-01794",
+          "title": "Anka i Stanko ili Dubrava Mojanka blizu Splita … (HRB01-01794)",
+          "url": "https://bibliografija.nsk.hr/hrb/HRB01/glavni_niz.html#HRB01-01794",
+          "by": "Hrvatska retrospektivna bibliografija · Nacionalna i sveučilišna knjižnica u Zagrebu",
+          "date": {
+            "it": "Edizione del 1841",
+            "en": "1841 edition",
+            "sl": "Izdaja iz leta 1841"
+          },
+          "detail": {
+            "it": "La scheda HRB01-01794 identifica la stamperia Demarchi di Zara, i due titoli, le trentadue pagine e la traduzione italiana a fronte.",
+            "en": "Record HRB01-01794 identifies Demarchi’s Zadar press, the two titles, thirty-two pages and the facing Italian translation.",
+            "sl": "Zapis HRB01-01794 navaja zadrsko tiskarno Demarchi, oba naslova, dvaintrideset strani in vzporedni italijanski prevod."
+          }
+        },
+        {
+          "id": "danica-vii-25-p103",
+          "title": "Danica ilirska, VII/25 (1841), p. 103 — «Literatura Ilirska»",
+          "url": "https://books.google.com/books?id=Uvs8AAAAIAAJ&pg=PA103",
+          "by": "Danica ilirska · Google Books viewer",
+          "date": {
+            "it": "1841",
+            "en": "1841",
+            "sl": "1841"
+          },
+          "detail": {
+            "it": "Pagina 103 a stampa: qui inizia la recensione di Anka i Stanko sotto il titolo «Literatura Ilirska». Il lettore apre direttamente la pagina del volume digitalizzato.",
+            "en": "Printed page 103: the review of Anka i Stanko begins here under the heading “Literatura Ilirska”. The link opens this page in the digitized volume.",
+            "sl": "Tiskana stran 103: tu se začne ocena pesnitve Anka i Stanko pod naslovom »Literatura Ilirska«. Povezava odpre to stran v digitaliziranem zvezku."
+          }
+        },
+        {
+          "id": "danica-vii-25-p104",
+          "title": "Danica ilirska, VII/25 (1841), p. 104 — continuazione e firma",
+          "url": "https://books.google.com/books?id=Uvs8AAAAIAAJ&pg=PA104",
+          "by": "Danica ilirska · Google Books viewer",
+          "date": {
+            "it": "1841",
+            "en": "1841",
+            "sl": "1841"
+          },
+          "detail": {
+            "it": "Pagina 104 a stampa: continua la recensione e compare la sola firma «I. M.». L’attribuzione a Ivan Mažuranić è bibliografica, non una firma estesa nel periodico.",
+            "en": "Printed page 104: the review continues and ends with the initials “I. M.” only. The identification as Ivan Mažuranić comes from bibliographic scholarship, not a full printed signature.",
+            "sl": "Tiskana stran 104: ocena se nadaljuje in konča le s podpisom »I. M.«. Ime Ivan Mažuranić izhaja iz bibliografskih raziskav, ne iz polnega podpisa v časopisu."
+          }
+        },
+        {
+          "id": "danica-vii-25-masthead",
+          "title": "Danica ilirska, VII/25 (1841), masthead printed p. 97",
+          "url": "https://books.google.com/books?id=Uvs8AAAAIAAJ&pg=PA97",
+          "by": "Danica ilirska · Google Books viewer",
+          "date": {
+            "it": "19 giugno 1841",
+            "en": "19 June 1841",
+            "sl": "19. junij 1841"
+          },
+          "detail": {
+            "it": "Il frontespizio del fascicolo riporta tečaj VII, broj 25 e «U Subotu 19. Lipnja 1841.». Questa è la data del numero, non una data stampata accanto alla recensione.",
+            "en": "The issue masthead gives tečaj VII, broj 25 and “U Subotu 19. Lipnja 1841.” This dates the issue, not a separate date printed beside the review.",
+            "sl": "Glava številke navaja tečaj VII, broj 25 in »U Subotu 19. Lipnja 1841.«. To je datum številke, ne datum, posebej natisnjen ob oceni."
+          }
+        },
+        {
+          "id": "dragi-vidovic-reception",
+          "title": "Hrvatske književnice 19. stoljeća i njihova recepcija u hrvatskoj književnoj historiografiji",
+          "url": "https://repozitorij.hrstud.unizg.hr/dissertations/hrstud%3A933/show-file/0#page=171",
+          "by": "Josipa Dragičević · Hrvatski studiji Sveučilišta u Zagrebu",
+          "date": {
+            "it": "Tesi di dottorato, 2015",
+            "en": "Doctoral thesis, 2015",
+            "sl": "Doktorska disertacija, 2015"
+          },
+          "detail": {
+            "it": "La nota bibliografica 256 identifica I. M. come Ivan Mažuranić e cita «Literatura ilirska», Danica ilirska, VII, n. 25, pp. 103–104, Zagabria, 19 giugno 1841.",
+            "en": "Bibliographic note 256 identifies I. M. as Ivan Mažuranić and cites “Literatura ilirska”, Danica ilirska, vol. VII, no. 25, pp. 103–104, Zagreb, 19 June 1841.",
+            "sl": "Bibliografska opomba 256 prepozna I. M. kot Ivana Mažuranića in navaja »Literatura ilirska«, Danica ilirska, VII. letnik, št. 25, str. 103–104, Zagreb, 19. junij 1841."
+          }
+        },
+        {
+          "id": "tomasovic-reception",
+          "title": "Ana Vidović: književni profil",
+          "url": "https://casopis-croatica.hr/images/arhiv/NCroatica_53-2009.pdf#page=12",
+          "by": {
+            "it": "Mirko Tomasović · Nova Croatica III/2009",
+            "en": "Mirko Tomasović · Nova Croatica III/2009",
+            "sl": "Mirko Tomasović · Nova Croatica III/2009"
+          },
+          "date": {
+            "it": "2009, pp. 1–31",
+            "en": "2009, pp. 1–31",
+            "sl": "2009, str. 1–31"
+          },
+          "detail": {
+            "it": "Alle pp. 7–8 a stampa (PDF pp. 11–12), Tomasović tratta la ricezione del poemetto e attribuisce la recensione a Ivan Mažuranić.",
+            "en": "On printed pp. 7–8 (PDF pp. 11–12), Tomasović discusses the poem’s reception and attributes the review to Ivan Mažuranić.",
+            "sl": "Na tiskanih str. 7–8 (PDF str. 11–12) Tomasović obravnava odziv na pesnitev in oceno pripisuje Ivanu Mažuraniću."
+          }
+        }
+      ],
+      "storyPeriod": {
+        "startYear": 1841,
+        "endYear": 1856
+      }
+    }
+  ]
+}

@@ -2390,6 +2390,91 @@
           }
         }
       ]
+    },
+    {
+      "id": "sebenico",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Sebenico"
+        },
+        {
+          "lang": "hr",
+          "name": "Šibenik"
+        },
+        {
+          "lang": "sl",
+          "name": "Šibenik"
+        }
+      ],
+      "note": {
+        "it": "Sebenico è il nome italiano del porto dalmata situato tra Zara e Spalato, vicino alla foce del fiume Cherca. In croato e in sloveno il nome è Šibenik.",
+        "en": "Šibenik, also known in Italian as Sebenico, is the Dalmatian port between Zadar and Split, near the mouth of the Krka. Croatian and Slovene use the form Šibenik.",
+        "sl": "Šibenik leži med Zadrom in Splitom, blizu izliva reke Krke. V hrvaščini in slovenščini se ime piše Šibenik, v italijanščini pa Sebenico."
+      },
+      "sources": [
+        {
+          "title": "Šibenik",
+          "url": "https://www.enciklopedija.hr/clanak/sibenik",
+          "by": "Leksikografski zavod Miroslav Krleža",
+          "detail": {
+            "it": "Descrive la baia presso la foce della Cherca e la posizione fra Zara e Spalato.",
+            "en": "Describes the bay near the mouth of the Krka and the port’s position between Zadar and Split.",
+            "sl": "Opisuje zaliv blizu izliva Krke in lego pristanišča med Zadrom in Splitom."
+          }
+        },
+        {
+          "title": "Šibenik · GeoNames 3190941",
+          "url": "https://www.geonames.org/3190941/sibenik.html",
+          "by": "GeoNames",
+          "detail": {
+            "it": "Coordinate del centro abitato e forme del nome nelle diverse lingue.",
+            "en": "Coordinates for the town and names in different languages.",
+            "sl": "Koordinate mesta in oblike imena v različnih jezikih."
+          }
+        },
+        {
+          "id": "hr-enciklopedija-vidovic",
+          "title": "Vidović, Ana",
+          "url": "https://www.enciklopedija.hr/clanak/vidovic-ana",
+          "by": {
+            "it": "Leksikografski zavod Miroslav Krleža",
+            "en": "Miroslav Krleža Institute of Lexicography",
+            "sl": "Leksikografski zavod Miroslav Krleža"
+          },
+          "date": {
+            "it": "Voce online, consultata il 3 dicembre 2026",
+            "en": "Online entry, consulted 3 December 2026",
+            "sl": "Spletno geslo, pregledano 3. decembra 2026"
+          },
+          "detail": {
+            "it": "Riporta nascita a Sebenico il 7 settembre 1800 e morte a Zara il 12 settembre 1879.",
+            "en": "Gives her birth in Šibenik on 7 September 1800 and death in Zadar on 12 September 1879.",
+            "sl": "Navaja rojstvo v Šibeniku 7. septembra 1800 in smrt v Zadru 12. septembra 1879."
+          }
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Dalmazia",
+          "en": "Dalmatia",
+          "sl": "Dalmacija"
+        },
+        "years": "1841–1856",
+        "intro": {
+          "it": "Ana Vidović nacque in questa città. Nei suoi libri passarono dall’una all’altra lingua sia una leggenda dalmata sia i ricordi della sua formazione.",
+          "en": "Ana Vidović was born here. Her books carried a Dalmatian legend and the memories of her upbringing between Croatian and Italian.",
+          "sl": "Tu se je rodila Ana Vidović. V njenih knjigah sta se med hrvaščino in italijanščino prepletali dalmatinska legenda in zgodba o njenem odraščanju."
+        },
+        "text": {
+          "it": "Sebenico è il nome italiano del porto dalmata situato tra Zara e Spalato, vicino alla foce del fiume Cherca. In croato e in sloveno il nome è Šibenik.",
+          "en": "Šibenik, also known in Italian as Sebenico, is the Dalmatian port between Zadar and Split, near the mouth of the Krka. Croatian and Slovene use the form Šibenik.",
+          "sl": "Šibenik leži med Zadrom in Splitom, blizu izliva reke Krke. V hrvaščini in slovenščini se ime piše Šibenik, v italijanščini pa Sebenico."
+        },
+        "people": [
+          "ana-vidovic"
+        ]
+      }
     }
   ],
   "storyPlaces": [
@@ -2855,6 +2940,26 @@
       "nameSource": {
         "title": "Padriče · ZRC SAZU",
         "url": "https://omp.zrc-sazu.si/zalozba/catalog/download/760/3206/2894?inline=1#page=151"
+      }
+    },
+    {
+      "id": "sebenico",
+      "place": "Sebenico",
+      "note": {
+        "it": "Sebenico è il nome italiano del porto dalmata situato tra Zara e Spalato, vicino alla foce del fiume Cherca. In croato e in sloveno il nome è Šibenik.",
+        "en": "Šibenik, also known in Italian as Sebenico, is the Dalmatian port between Zadar and Split, near the mouth of the Krka. Croatian and Slovene use the form Šibenik.",
+        "sl": "Šibenik leži med Zadrom in Splitom, blizu izliva reke Krke. V hrvaščini in slovenščini se ime piše Šibenik, v italijanščini pa Sebenico."
+      },
+      "people": [
+        "ana-vidovic"
+      ],
+      "study": [
+        "ana-vidovic-anka-i-stanko",
+        "anka-stanko-due-lingue"
+      ],
+      "nameSource": {
+        "title": "Šibenik · GeoNames",
+        "url": "https://www.geonames.org/3190941/sibenik.html"
       }
     }
   ]
