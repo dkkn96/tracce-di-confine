@@ -46,6 +46,9 @@ const satelliteMap = {
     {id:"breginj",label:"Bergogna",mapLabels:{it:"Bergogna",sl:"Breginj",en:"Breginj / Bergogna"},mapLabelLines:{en:["Breginj /","Bergogna"]},lon:13.42778,lat:46.26472,lx:24,ly:2,align:"center",mobile:{lx:50,ly:3,align:"center"},mapEdge:{it:"presso il margine nord della carta",en:"near the northern edge of the map",sl:"ob severnem robu zemljevida"}},
     {id:"divaca",label:"Divaccia",mapLabels:{it:"Divaccia",sl:"Divača",en:"Divača / Divaccia"},mapLabelLines:{en:["Divača /","Divaccia"]},lon:13.97093,lat:45.68422,lx:60,ly:16,align:"start",mobile:{lx:98.5,ly:38,align:"end"}},
     {id:"pieris",label:"Pieris",lon:13.4478,lat:45.8089,lx:12,ly:21,align:"start",mobile:{lx:1.5,ly:34,align:"start"}},
+    {id:"servola",label:"Servola",mapLabels:{it:"Servola",sl:"Škedenj",en:"Servola / Škedenj"},lon:13.785618,lat:45.625569,lx:32,ly:23,align:"start",mobile:{lx:48,ly:37,align:"center"}},
+    {id:"gracischie",label:"Gracischie",mapLabels:{it:"Gracischie",sl:"Gračišče",en:"Gračišče / Gracischie"},lon:13.876944,lat:45.505,lx:43,ly:27,align:"start",mobile:{lx:48,ly:43,align:"center"}},
+    {id:"pinguente",label:"Pinguente",mapLabels:{it:"Pinguente",sl:"Buzet",en:"Buzet / Pinguente"},lon:13.966667,lat:45.409444,lx:47,ly:34,align:"start",mobile:{lx:47,ly:47,align:"center"}},
     {id:"trieste",label:"Trieste",lon:13.7685138889,lat:45.6493166667,lx:34,ly:17,align:"start",mobile:{lx:1.5,ly:34.6,align:"start"}},
     {id:"padriciano",label:"Padriciano / Padriče",mapLabels:{it:"Padriciano",sl:"Padriče",en:"Padriciano / Padriče"},mapLabelLines:{en:["Padriciano /","Padriče"]},lon:13.8433522,lat:45.6556425,lx:31,ly:12,align:"center",mobile:{lx:49,ly:35,align:"center"}},
     {id:"basovizza",label:"Basovizza / Bazovica",mapLabels:{it:"Basovizza",sl:"Bazovica",en:"Basovizza"},lon:13.8639,lat:45.6439,lx:52,ly:19,align:"start",mobile:{lx:98.5,ly:28,align:"end"}},
@@ -104,7 +107,9 @@ const storyGulfMap = {
     {...satelliteMap.spots.find(spot=>spot.id==="aurisina-nabrezina"),lx:63,ly:40,align:"start",mobile:{lx:98.5,ly:40,align:"end"}},
     {...satelliteMap.spots.find(spot=>spot.id==="tomaj"),lx:95,ly:27,align:"end",mobile:{lx:97,ly:26,align:"end"}},
     {...satelliteMap.spots.find(spot=>spot.id==="divaca"),lx:97,ly:39,align:"end",mobile:{lx:98,ly:37,align:"end"}},
-    {...satelliteMap.spots.find(spot=>spot.id==="pieris"),lx:15,ly:36,align:"end",mobile:{lx:4,ly:35,align:"start"}}
+    {...satelliteMap.spots.find(spot=>spot.id==="pieris"),lx:15,ly:36,align:"end",mobile:{lx:4,ly:35,align:"start"}},
+    {...satelliteMap.spots.find(spot=>spot.id==="servola"),lx:72,ly:63,align:"start",mobile:{lx:55,ly:63,align:"start"}},
+    {...satelliteMap.spots.find(spot=>spot.id==="gracischie"),lx:73,ly:88,align:"start",mobile:{lx:73,ly:85,align:"start"}}
   ]
 };
 
@@ -138,7 +143,9 @@ const storyRegionalMap = {
     {id:"seiane",label:"Seiane / Žejane",mapLabels:{it:"Seiane",sl:"Žejane",en:"Žejane"},lon:14.19528,lat:45.43944,lx:49,ly:14,align:"center",mobile:{lx:96,ly:7,align:"end"}},
     {id:"susgnevizza",label:"Susgnevizza / Šušnjevica",mapLabels:{it:"Susgnevizza",sl:"Šušnjevica",en:"Šušnjevica"},lon:14.146111,lat:45.248056,lx:51,ly:46,align:"center",mobile:{lx:4,ly:67,align:"start"}},
     {id:"gimino",label:"Gimino / Žminj",mapLabels:{it:"Gimino",sl:"Žminj",en:"Žminj"},lon:13.90868,lat:45.14391,lx:29,ly:54,align:"center",mobile:{lx:50,ly:49,align:"center"}},
-    {id:"bergodaz",label:"Bergodaz / Brgudac",mapLabels:{it:"Bergodaz",sl:"Brgudac",en:"Brgudac"},lon:14.14258,lat:45.38086,lx:64,ly:21,align:"center",mobile:{lx:70,ly:31,align:"center"}}
+    {id:"bergodaz",label:"Bergodaz / Brgudac",mapLabels:{it:"Bergodaz",sl:"Brgudac",en:"Brgudac"},lon:14.14258,lat:45.38086,lx:64,ly:21,align:"center",mobile:{lx:70,ly:31,align:"center"}},
+    {...satelliteMap.spots.find(spot=>spot.id==="gracischie"),lx:25,ly:8,align:"center",mobile:{lx:28,ly:11,align:"center"}},
+    {...satelliteMap.spots.find(spot=>spot.id==="pinguente"),lx:35,ly:18,align:"center",mobile:{lx:42,ly:20,align:"center"}}
   ]
 };
 

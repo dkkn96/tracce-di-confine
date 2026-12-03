@@ -25,7 +25,7 @@
 
   <title>Gorizia e Nova Gorica · Tracce di confine</title>
   <link rel="icon" href="assets/segno.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="stile.css?v=7962dcdc4fa2">
+  <link rel="stylesheet" href="stile.css?v=c75cf7077c33">
 
 
 
@@ -86,7 +86,7 @@
   <main id="contenuto" tabindex="-1"><article class="wrap inner-page static-place-page" data-place-id="gorizia">
     <nav class="crumbs" aria-label="Posizione"><a href="index.html">Atlante</a><span aria-hidden="true">/</span><a href="luoghi/index.html">Luoghi</a><span aria-hidden="true">/</span><span aria-current="page">Gorizia e Nova Gorica</span></nav>
     <div class="atlas-reader"><div><header class="essay-head"><p class="micro overline">Valle dell’Isonzo</p><h1 tabindex="-1">Gorizia e Nova Gorica</h1><p class="lead">La linea del 1947 lasciò il centro storico in Italia e la stazione della Transalpina in Jugoslavia. Sul lato jugoslavo fu costruita una città nuova. La posa della prima pietra di Nova Gorica risale al giugno 1948.</p></header>
-      <figure class="document-plate place-archive-image"><a class="plate-image" href="assets/gorizia-piazzale-2010.webp"><img src="assets/gorizia-piazzale-2010.webp" width="1250" height="938" loading="lazy" decoding="async" alt="La stazione di Nova Gorica affacciata sul piazzale della Transalpina nell’ottobre 2010."></a><figcaption><span>Ajznponar, 16 ottobre 2010. La stazione di Nova Gorica vista dal piazzale della Transalpina / Trg Evrope. Wikimedia Commons, riduzione WebP.</span><small> · <a href="https://commons.wikimedia.org/wiki/File:Nova_Gorica-train_station-from_NW_corner_of_Piazza_Transalpina.jpg">Scheda d’archivio e diritti</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption></figure>
+      <figure class="document-plate place-archive-image"><a class="plate-image" href="assets/gorizia-piazzale-2010.webp" data-local-photo data-title="La stazione di Nova Gorica affacciata sul piazzale della Transalpina nell’ottobre 2010." aria-label="Apri immagine a dimensione naturale"><img src="assets/gorizia-piazzale-2010.webp" width="1250" height="938" loading="lazy" decoding="async" alt="La stazione di Nova Gorica affacciata sul piazzale della Transalpina nell’ottobre 2010."><span class="plate-action">Apri immagine a dimensione naturale</span></a><figcaption><span>Ajznponar, 16 ottobre 2010. La stazione di Nova Gorica vista dal piazzale della Transalpina / Trg Evrope. Wikimedia Commons, riduzione WebP.</span><small> · <a href="https://commons.wikimedia.org/wiki/File:Nova_Gorica-train_station-from_NW_corner_of_Piazza_Transalpina.jpg">Scheda d’archivio e diritti</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption></figure>
       <section class="essay-section"><h2>Grande guerra · Frontiera del 1947 · Cooperazione europea</h2><p>Le due denominazioni della piazza davanti alla stazione, piazzale della Transalpina e Trg Evrope, convivono. La rimozione della vecchia recinzione nel 2004 si comprende alla luce dei permessi di passaggio che per decenni avevano regolato la vita di residenti, lavoratori e commercianti. Un’intervista ai due sindaci in carica nel 2004 documenta anche opinioni diverse sul destino della rete.</p></section>
       <section class="place-bibliography"><h2>Fonti e bibliografia</h2><ul class="static-references"><li><a href="https://euro-go.eu/documents/3051/10002.GECTGO.FTE.GEN.RR.01.pdf#page=8">La piazza divisa, fotografie e relazione storica</a> · <span translate="no">Progetto di riqualificazione della Transalpina per il GECT GO</span> · <span>Progetto per la Capitale europea della cultura 2025, pp. 6–7</span></li>
 <li><a translate="no" href="https://www.arhiv-novagorica.si/it/capitoli/eventi/accordi-di-udine-introduzione-dei-lasciapassare/">Accordi di Udine, introduzione dei lasciapassare</a> · <span translate="no">Ab initio, archivio digitale di Nova Gorica</span> · <span>Accordi del 20 agosto 1955</span></li>
@@ -148,11 +148,24 @@
     <div class="wrap foot-inner">
       <a href="index.html" class="foot-brand"><img src="assets/segno.svg" alt="" width="25" height="25">Tracce di confine</a>
       <span>Atlante storico e documentario</span>
-      <button type="button" data-reference="credits">Crediti e riproduzioni</button>
+      <a class="foot-credits-link" href="crediti-riproduzioni/index.html" data-credit-link="yes">Crediti e riproduzioni</a>
     </div>
   </footer>
 
 
 
+<dialog id="plate-viewer" aria-labelledby="plate-title">
+    <div class="viewer-bar"><h2 id="plate-title"></h2>
+      <button type="button" class="viewer-close">Chiudi<span class="sr-only"> e torna alla lettura</span></button>
+    </div>
+    <div class="viewer-interior">
+      <div class="viewer-tools"><p class="viewer-help" hidden>Scorri l’immagine per esplorarla.</p><button type="button" class="viewer-zoom" aria-pressed="false" aria-controls="plate-stage">Dettaglio 2×</button></div>
+      <div class="viewer-stage" id="plate-stage" tabindex="0" role="region" aria-label="Immagine ingrandita. Con il dettaglio attivo puoi scorrere in tutte le direzioni."><img alt=""><div class="map-hotspots" hidden></div></div>
+      <p class="viewer-status" role="status" hidden></p>
+      <p class="viewer-caption"></p>
+      <nav class="viewer-places" aria-label="Luoghi della carta" hidden></nav>
+    </div>
+  </dialog>
+<script defer src="local-photo-viewer.js?v=91db6a9cc51f"></script>
 </body>
 </html>

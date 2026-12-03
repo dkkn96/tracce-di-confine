@@ -1637,11 +1637,132 @@ async function checkStaticPlaceJourney(browser, lang) {
     await son.click();
     await assertRoute(page, root + 'persone/zdravko-mazora/index.html', 'Distinct second generation');
     await checkRISDownloadsWithoutJavaScript(page, lang);
+    await open(page, root + 'video/i-mamuli-del-23/index.html');
+    await page.locator('footer a[data-credit-link]').click();
+    await assertRoute(page, root + 'crediti-riproduzioni/index.html', 'Edition-specific credits without JavaScript');
+    const creditsHeading = {it:'Crediti e riproduzioni',en:'Credits and reproductions',sl:'Zahvale in reprodukcije'};
+    assert.deepEqual(await page.locator('main h1').allTextContents(), [creditsHeading[lang]]);
+    assert.equal(await page.locator('main h2').count(), 4);
+    await assertNoHorizontalOverflow(page, 'Image credits', 375);
+    const nextLanguage = {it:'sl',sl:'en',en:'it'}[lang];
+    await page.locator(`.edition-switch a[hreflang="${nextLanguage}"]`).click();
+    assert.deepEqual(await page.locator('main h1').allTextContents(), [creditsHeading[nextLanguage]]);
+    await page.locator(`.edition-switch a[hreflang="${lang}"]`).click();
+    await page.locator('main a[href*="servola-donne-del-pane"]').click();
+    await assertFragmentRoute(page, root + 'studi/servola-donne-del-pane/index.html', '#documento-la-scritta-sul-retro', 'Credits → Wulz print');
+    const recto = page.locator('#documento-la-scritta-sul-retro img');
+    const verso = page.locator('#documento-servola-wulz-verso img');
+    assert.match(await recto.getAttribute('src'), /servola-wulz-recto\.webp$/);
+    assert.match(await verso.getAttribute('src'), /servola-wulz-verso\.webp$/);
+    assert.ok((await verso.getAttribute('alt')).length > 30);
     assert.deepEqual(network.external, []);
-    return 'Film → place directory → Breginj → biography; 4 mobile RIS downloads without JavaScript';
+    return 'Film → place directory → Breginj → biography; four RIS downloads; credits → language switch → both sides of the Wulz print, without JavaScript';
   } finally {
     await context.close();
   }
+}
+
+async function checkLocalPlacePhotoViewer(browser, lang) {
+  const root = ROUTES[lang].home.replace('index.html', '');
+  const route = root + 'luoghi/isola/index.html';
+  const labels = {
+    it: { trigger: 'Apri immagine a dimensione naturale', close: 'Chiudi e torna alla lettura' },
+    en: { trigger: 'Open image at its original size', close: 'Close and return to reading' },
+    sl: { trigger: 'Odpri sliko v izvirni velikosti', close: 'Zapri in se vrni k branju' }
+  }[lang];
+  const context = await browser.newContext({ viewport:{width:375,height:812}, locale:lang, serviceWorkers:'block' });
+  const network = makeNetworkPolicy(context);
+  const page = await context.newPage();
+  instrument(page);
+  try {
+    const fullAssetRequests = [];
+    page.on('request', request => {
+      if (request.url().endsWith('/assets/isola-arrigoni-1927.webp')) fullAssetRequests.push(request.url());
+    });
+    await open(page, route);
+    await mainReady(page);
+    assert.equal(await page.locator('html').getAttribute('lang'), lang, `${lang} place page has the wrong language`);
+    await assertNoHorizontalOverflow(page, 'Isola place page', 375);
+    const photoTriggers = page.locator('main a[data-local-photo]');
+    assert.equal(await photoTriggers.count(), 1, `${lang} Isola must have one archival photo trigger`);
+    const photo = photoTriggers.first();
+    assert.equal(await photo.getAttribute('aria-label'), labels.trigger, `${lang} photo trigger is not localized`);
+    const directURL = new URL(await photo.evaluate(link => link.href));
+    assert.equal(directURL.origin, new URL(baseURL).origin, `${lang} full photograph link is not local`);
+    assert.equal(directURL.pathname, '/assets/isola-arrigoni-1927.webp', `${lang} full photograph link points to the wrong file`);
+    assert.equal(fullAssetRequests.length, 0, `${lang} original photo loaded before activation`);
+
+    await page.emulateMedia({reducedMotion:'reduce'});
+    await photo.focus();
+    const readingY = await page.evaluate(() => window.scrollY);
+    await page.keyboard.press('Enter');
+    const dialog = page.locator('#plate-viewer');
+    await dialog.waitFor({state:'visible'});
+    await page.waitForFunction(() => {
+      const image = document.querySelector('#plate-stage img');
+      return image?.complete && image.naturalWidth > 0;
+    });
+    assert.equal(await dialog.getAttribute('open'), '');
+    assert.equal(await dialog.locator('.viewer-close').getAttribute('aria-label'), labels.close, `${lang} photo dialog close label is not localized`);
+    assert.equal(await dialog.locator('.viewer-interior').evaluate(element => getComputedStyle(element).animationName), 'none', `${lang} viewer animates with reduced motion enabled`);
+    assert.equal(await dialog.locator('.viewer-close').evaluate(button => button === document.activeElement), true, `${lang} photo dialog did not focus its close control`);
+    assert.equal(fullAssetRequests.length, 1, `${lang} original photo was not loaded exactly on activation`);
+    const dimensions = await dialog.locator('#plate-stage').evaluate(stage => {
+      const image = stage.querySelector('img');
+      return {
+        naturalWidth: image.naturalWidth,
+        renderedWidth: image.getBoundingClientRect().width,
+        detailWidth: stage.style.getPropertyValue('--detail-width'),
+        clientWidth: stage.clientWidth,
+        scrollWidth: stage.scrollWidth
+      };
+    });
+    assert.equal(dimensions.detailWidth, `${dimensions.naturalWidth}px`, `${lang} viewer does not use natural image width`);
+    assert.ok(Math.abs(dimensions.renderedWidth - dimensions.naturalWidth) < 1, `${lang} viewer interpolates the original image width`);
+    assert.ok(dimensions.scrollWidth > dimensions.clientWidth, `${lang} phone viewer cannot pan across the full-width image`);
+
+    await page.keyboard.press('Tab');
+    assert.equal(await dialog.locator('#plate-stage').evaluate(stage => stage === document.activeElement), true, `${lang} Tab did not reach the pannable image region`);
+    const viewerCaption = dialog.locator('.viewer-caption');
+    assert.ok(await viewerCaption.isVisible(), `${lang} photo dialog hides its caption and credit`);
+    assert.ok((await viewerCaption.innerText()).trim().length > 40, `${lang} photo dialog caption or credit is missing`);
+    const lastCaptionLink = viewerCaption.locator('a').last();
+    assert.ok(await lastCaptionLink.count(), `${lang} photo dialog has no readable source or rights link`);
+    await lastCaptionLink.focus();
+    await page.keyboard.press('Tab');
+    assert.equal(await dialog.locator('.viewer-close').evaluate(button => button === document.activeElement), true, `${lang} Tab escaped the modal instead of cycling to close`);
+    await page.keyboard.press('Escape');
+    await page.waitForFunction(() => {
+      const dialog = document.querySelector('#plate-viewer');
+      const photo = document.querySelector('main a[data-local-photo]');
+      return !dialog.open && document.activeElement === photo;
+    });
+    assert.ok(Math.abs((await page.evaluate(() => window.scrollY)) - readingY) <= 1, `${lang} Escape did not restore the reading position`);
+    assert.deepEqual(network.external, [], `${lang} photo viewer made a third-party request`);
+  } finally {
+    await context.close();
+  }
+
+  const plainContext = await browser.newContext({ javaScriptEnabled:false, viewport:{width:375,height:812}, locale:lang, serviceWorkers:'block' });
+  const plainNetwork = makeNetworkPolicy(plainContext);
+  try {
+    const plain = await plainContext.newPage();
+    instrument(plain);
+    await open(plain, route);
+    await mainReady(plain);
+    const direct = plain.locator('main a[data-local-photo]').first();
+    const target = new URL(await direct.evaluate(link => link.href));
+    const responsePromise = plain.waitForResponse(response => response.url() === target.href, {timeout:10000});
+    await direct.click();
+    const response = await responsePromise;
+    assert.equal(response.status(), 200, `${lang} direct image link failed without JavaScript`);
+    assert.match(response.headers()['content-type'] || '', /^image\//, `${lang} direct link did not open the image file`);
+    assert.equal(new URL(plain.url()).pathname, target.pathname, `${lang} no-JavaScript click did not navigate to the image file`);
+    assert.deepEqual(plainNetwork.external, [], `${lang} no-JavaScript image link made a third-party request`);
+  } finally {
+    await plainContext.close();
+  }
+  return '375px keyboard activation, native-size panning, Tab trap, Escape focus return, lazy original load and no-JavaScript file link';
 }
 
 async function checkSourceSearch(browser, lang) {
@@ -1761,6 +1882,7 @@ async function main() {
       await check(`Timeline search ${lang.toUpperCase()} · dates, place aliases, sharing and print`, () => checkTimelineSearch(browser, lang));
       await check(`Source search ${lang.toUpperCase()} · grouped citations and distinct scans`, () => checkSourceSearch(browser, lang));
       await check(`Static places and RIS export ${lang.toUpperCase()} · mobile without JavaScript`, () => checkStaticPlaceJourney(browser, lang));
+      await check(`Static place photo viewer ${lang.toUpperCase()} · 375px keyboard, natural size and no-JavaScript link`, () => checkLocalPlacePhotoViewer(browser, lang));
       await check(`Newspaper chapter ${lang.toUpperCase()} · index, language and responsive layout`, () => checkNewspapersChapter(browser, lang));
       await check(`Cerkno → Franja → hospital ${lang.toUpperCase()} · player and responsive layout`, () => checkFranjaJourney(browser, lang));
       await check(`Claudio Bronzin ${lang.toUpperCase()} · 14:21 player, archive PDF and stale links`, () => checkBronzinMedia(browser, lang));

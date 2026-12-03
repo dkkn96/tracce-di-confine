@@ -469,6 +469,14 @@ const researchConnections = {
       "title": "Una lettera per via aerea, una bobina per mare"
     },
     {
+      "href": "studi/anita-pittoni/index.html#anita-pittoni-dal-filo-ai-libri",
+      "title": "Un campione di canapa sulla carta"
+    },
+    {
+      "href": "studi/anita-pittoni/index.html#un-libro-per-alfonso-gatto",
+      "title": "Un libro e quattro bollettini per Alfonso Gatto"
+    },
+    {
       "href": "studi/magajna-sciopero-primorski/index.html#trieste-sciopero-generale-1950-magajna",
       "title": "Trieste, una vertenza da 48 lire al giorno"
     },
@@ -541,10 +549,6 @@ const researchConnections = {
       "title": "Dalla costa al mercato: il lavoro delle donne"
     },
     {
-      "href": "studi/savrinke/index.html#dopo-la-guerra",
-      "title": "Dopo la guerra, cambiano i confini e le merci"
-    },
-    {
       "href": "studi/ferrovia/index.html#traccia-e-cantieri",
       "title": "Una linea, molti cantieri"
     },
@@ -555,6 +559,10 @@ const researchConnections = {
     {
       "href": "studi/ferrovia/index.html#mobilitazione-e-sciopero",
       "title": "Una mobilitazione, poi lo sciopero generale"
+    },
+    {
+      "href": "studi/savrinke/index.html#dopo-la-guerra",
+      "title": "Dopo la guerra, cambiano i confini e le merci"
     },
     {
       "href": "studi/san-giovanni/index.html#lavoro-e-cooperativa-trieste",
@@ -869,7 +877,61 @@ const researchConnections = {
       "title": "Case, officine e campi a Fertilia"
     }
   ],
+  "luoghi/servola": [
+    {
+      "href": "studi/servola-donne-del-pane/index.html#tessera-98-giovanna-godina",
+      "title": "Giovanna Godina, tessera numero 98"
+    },
+    {
+      "href": "studi/servola-donne-del-pane/index.html#la-scritta-sul-retro",
+      "title": "La donna di Servola nello studio di Wulz"
+    },
+    {
+      "href": "studi/servola-donne-del-pane/index.html#il-forno-davanti-all-obiettivo",
+      "title": "Il fotografo tornò all’ora della cottura"
+    },
+    {
+      "href": "studi/servola/index.html#ograda-na-karti",
+      "title": "Ograda sulla carta"
+    },
+    {
+      "href": "studi/servola/index.html#ograda-muro",
+      "title": "Il fondo e il muro progettato"
+    },
+    {
+      "href": "studi/servola/index.html#servola-citta-pianificata",
+      "title": "Dal foglio catastale al rione pianificato"
+    },
+    {
+      "href": "studi/nomi/index.html#servola",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/giovanna-godina": [
+    {
+      "href": "studi/servola-donne-del-pane/index.html#tessera-98-giovanna-godina",
+      "title": "Giovanna Godina, tessera numero 98"
+    }
+  ],
+  "vite/giuseppe-wulz": [
+    {
+      "href": "studi/servola-donne-del-pane/index.html#la-scritta-sul-retro",
+      "title": "La donna di Servola nello studio di Wulz"
+    },
+    {
+      "href": "studi/atelier-wulz/index.html#trieste-prima-del-1891",
+      "title": "Una veduta, non un ritratto"
+    },
+    {
+      "href": "studi/atelier-wulz/index.html#una-bottega-tre-generazioni",
+      "title": "Una bottega, più fotografi"
+    }
+  ],
   "vite/mario-magajna": [
+    {
+      "href": "studi/servola-donne-del-pane/index.html#il-forno-davanti-all-obiettivo",
+      "title": "Il fotografo tornò all’ora della cottura"
+    },
     {
       "href": "studi/magajna-sciopero-primorski/index.html#trieste-sciopero-generale-1950-magajna",
       "title": "Trieste, una vertenza da 48 lire al giorno"
@@ -877,6 +939,52 @@ const researchConnections = {
     {
       "href": "studi/magajna-sciopero-primorski/index.html#quando-gli-attori-occuparono-il-teatro",
       "title": "Quando attori e tecnici occuparono il teatro"
+    }
+  ],
+  "vite/anita-pittoni": [
+    {
+      "href": "studi/anita-pittoni/index.html#anita-pittoni-dal-filo-ai-libri",
+      "title": "Un campione di canapa sulla carta"
+    },
+    {
+      "href": "studi/anita-pittoni/index.html#un-libro-per-alfonso-gatto",
+      "title": "Un libro e quattro bollettini per Alfonso Gatto"
+    }
+  ],
+  "vite/marion-wulz": [
+    {
+      "href": "studi/anita-pittoni/index.html#anita-pittoni-dal-filo-ai-libri",
+      "title": "Un campione di canapa sulla carta"
+    },
+    {
+      "href": "studi/atelier-wulz/index.html#una-bottega-tre-generazioni",
+      "title": "Una bottega, più fotografi"
+    },
+    {
+      "href": "studi/atelier-wulz/index.html#wanda-due-negativi",
+      "title": "Wanda: due negativi e un volto"
+    },
+    {
+      "href": "studi/atelier-wulz/index.html#marion-ritratti-e-cronaca",
+      "title": "Marion: la sorella, la città, Irene Camber"
+    }
+  ],
+  "vite/wanda-wulz": [
+    {
+      "href": "studi/anita-pittoni/index.html#anita-pittoni-dal-filo-ai-libri",
+      "title": "Un campione di canapa sulla carta"
+    },
+    {
+      "href": "studi/atelier-wulz/index.html#una-bottega-tre-generazioni",
+      "title": "Una bottega, più fotografi"
+    },
+    {
+      "href": "studi/atelier-wulz/index.html#wanda-due-negativi",
+      "title": "Wanda: due negativi e un volto"
+    },
+    {
+      "href": "studi/atelier-wulz/index.html#marion-ritratti-e-cronaca",
+      "title": "Marion: la sorella, la città, Irene Camber"
     }
   ],
   "vite/stane-staresinic": [
@@ -1055,44 +1163,6 @@ const researchConnections = {
       "title": "Una scatola da restituire ad Asiago"
     }
   ],
-  "vite/giuseppe-wulz": [
-    {
-      "href": "studi/atelier-wulz/index.html#trieste-prima-del-1891",
-      "title": "Una veduta, non un ritratto"
-    },
-    {
-      "href": "studi/atelier-wulz/index.html#una-bottega-tre-generazioni",
-      "title": "Una bottega, più fotografi"
-    }
-  ],
-  "vite/wanda-wulz": [
-    {
-      "href": "studi/atelier-wulz/index.html#una-bottega-tre-generazioni",
-      "title": "Una bottega, più fotografi"
-    },
-    {
-      "href": "studi/atelier-wulz/index.html#wanda-due-negativi",
-      "title": "Wanda: due negativi e un volto"
-    },
-    {
-      "href": "studi/atelier-wulz/index.html#marion-ritratti-e-cronaca",
-      "title": "Marion: la sorella, la città, Irene Camber"
-    }
-  ],
-  "vite/marion-wulz": [
-    {
-      "href": "studi/atelier-wulz/index.html#una-bottega-tre-generazioni",
-      "title": "Una bottega, più fotografi"
-    },
-    {
-      "href": "studi/atelier-wulz/index.html#wanda-due-negativi",
-      "title": "Wanda: due negativi e un volto"
-    },
-    {
-      "href": "studi/atelier-wulz/index.html#marion-ritratti-e-cronaca",
-      "title": "Marion: la sorella, la città, Irene Camber"
-    }
-  ],
   "vite/vincenzo-gallo": [
     {
       "href": "studi/trieste-e-le-maree/index.html#osservazioni-1841",
@@ -1197,6 +1267,28 @@ const researchConnections = {
       "title": "Le scarpe di Libera nel conto dell’assistenza"
     }
   ],
+  "vite/carl-von-ghega": [
+    {
+      "href": "studi/ferrovia/index.html#traccia-e-cantieri",
+      "title": "Una linea, molti cantieri"
+    }
+  ],
+  "vite/josip-kopac": [
+    {
+      "href": "studi/ferrovia/index.html#alloggi-paga-orario",
+      "title": "Case, paghe e indennità per il Carso"
+    },
+    {
+      "href": "studi/ferrovia/index.html#mobilitazione-e-sciopero",
+      "title": "Una mobilitazione, poi lo sciopero generale"
+    }
+  ],
+  "vite/andrej-bahun": [
+    {
+      "href": "studi/ferrovia/index.html#mobilitazione-e-sciopero",
+      "title": "Una mobilitazione, poi lo sciopero generale"
+    }
+  ],
   "luoghi/pirano": [
     {
       "href": "studi/saline-di-pirano/index.html#catasto-1816",
@@ -1275,42 +1367,6 @@ const researchConnections = {
     {
       "href": "studi/savrinke/index.html#memoria-e-letteratura",
       "title": "Una vita raccontata, una figura diventata simbolo"
-    }
-  ],
-  "luoghi/servola": [
-    {
-      "href": "studi/servola/index.html#ograda-na-karti",
-      "title": "Ograda sulla carta"
-    },
-    {
-      "href": "studi/servola/index.html#ograda-muro",
-      "title": "Il fondo e il muro progettato"
-    },
-    {
-      "href": "studi/servola/index.html#servola-citta-pianificata",
-      "title": "Dal foglio catastale al rione pianificato"
-    }
-  ],
-  "vite/carl-von-ghega": [
-    {
-      "href": "studi/ferrovia/index.html#traccia-e-cantieri",
-      "title": "Una linea, molti cantieri"
-    }
-  ],
-  "vite/josip-kopac": [
-    {
-      "href": "studi/ferrovia/index.html#alloggi-paga-orario",
-      "title": "Case, paghe e indennità per il Carso"
-    },
-    {
-      "href": "studi/ferrovia/index.html#mobilitazione-e-sciopero",
-      "title": "Una mobilitazione, poi lo sciopero generale"
-    }
-  ],
-  "vite/andrej-bahun": [
-    {
-      "href": "studi/ferrovia/index.html#mobilitazione-e-sciopero",
-      "title": "Una mobilitazione, poi lo sciopero generale"
     }
   ],
   "vite/danilo-sedmak": [
@@ -1978,6 +2034,18 @@ const researchConnections = {
       "href": "studi/nomi/index.html#sebenico",
       "title": "Repertorio dei nomi dei luoghi"
     }
+  ],
+  "luoghi/gracischie": [
+    {
+      "href": "studi/nomi/index.html#gracischie",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "luoghi/pinguente": [
+    {
+      "href": "studi/nomi/index.html#pinguente",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
   ]
 };
 const placeStudyGuides = {
@@ -2117,6 +2185,10 @@ const placeStudyGuides = {
       "href": "studi/rotte/index.html#quattro-posti-sul-saturnia"
     },
     {
+      "title": "Anita Pittoni: il filo e i libri",
+      "href": "studi/anita-pittoni/index.html#anita-pittoni-dal-filo-ai-libri"
+    },
+    {
       "title": "Il fotografo, lo sciopero e il teatro sloveno di Trieste",
       "href": "studi/magajna-sciopero-primorski/index.html#trieste-sciopero-generale-1950-magajna"
     },
@@ -2145,12 +2217,12 @@ const placeStudyGuides = {
       "href": "studi/pescatori-del-carso/index.html#dalla-costa-al-mercato"
     },
     {
-      "title": "Marija Franca, lungo la via delle uova",
-      "href": "studi/savrinke/index.html#dopo-la-guerra"
-    },
-    {
       "title": "La ferrovia verso Trieste. Cantieri, orari e lavoro sulla Meridionale",
       "href": "studi/ferrovia/index.html#traccia-e-cantieri"
+    },
+    {
+      "title": "Marija Franca, lungo la via delle uova",
+      "href": "studi/savrinke/index.html#dopo-la-guerra"
     },
     {
       "title": "Vita, lavoro e parola nelle strutture psichiatriche di frontiera",
@@ -2257,6 +2329,16 @@ const placeStudyGuides = {
       "href": "studi/archivi/index.html#fiume-registri-giornali"
     }
   ],
+  "servola": [
+    {
+      "title": "Il pane di Servola, dal forno alla città",
+      "href": "studi/servola-donne-del-pane/index.html#tessera-98-giovanna-godina"
+    },
+    {
+      "title": "Ograda: un nome sulla mappa di Servola",
+      "href": "studi/servola/index.html#ograda-na-karti"
+    }
+  ],
   "pieris": [
     {
       "title": "Giordano Cottur e la tappa fermata a Pieris",
@@ -2345,12 +2427,6 @@ const placeStudyGuides = {
     {
       "title": "Archivi in più lingue",
       "href": "studi/archivi/index.html#una-pratica-di-opzione"
-    }
-  ],
-  "servola": [
-    {
-      "title": "Ograda: un nome sulla mappa di Servola",
-      "href": "studi/servola/index.html#ograda-na-karti"
     }
   ],
   "albona": [
@@ -2647,6 +2723,21 @@ const researchPlaceNames = {
   ],
   "pieris": [
     "Pieris"
+  ],
+  "gracischie": [
+    "Gracischie",
+    "Gračišče",
+    "Gračišče / Gracischie"
+  ],
+  "pinguente": [
+    "Pinguente",
+    "Buzet",
+    "Buzet / Pinguente"
+  ],
+  "servola": [
+    "Servola",
+    "Škedenj",
+    "Servola / Škedenj"
   ]
 };
 const researchStoryPlaceNames = {
@@ -2772,6 +2863,42 @@ const researchDocuments = [
       }
     ],
     "rightsNote": "Gazzetta Ufficiale della Repubblica Italiana, n. 172 del 29 luglio 1950, p. 2194. Riproduzione digitale gratuita e non autentica."
+  },
+  {
+    "id": "servola-wulz-recto",
+    "title": "La donna di Servola nello studio di Wulz",
+    "date": "prima del 1896",
+    "plates": [
+      "studio-servola-donne-del-pane-la-scritta-sul-retro"
+    ],
+    "sourceId": "ricerca-32814f0a75a138",
+    "topic": "Fotografia e lavoro",
+    "note": "Recto, pos/437. La posa in studio, la sacca e i segni tracciati sulla stampa appartengono alla fotografia anteriore al 1896. Il museo non identifica la donna per nome.",
+    "related": [
+      {
+        "href": "studi/servola-donne-del-pane/index.html#documento-la-scritta-sul-retro",
+        "label": "La donna di Servola nello studio di Wulz"
+      }
+    ],
+    "rightsNote": "Il Volkskundemuseum Wien contrassegna separatamente fronte e retro della stampa pos/437 con il Public Domain Mark. Le riproduzioni conservano i bordi e le annotazioni del cartoncino."
+  },
+  {
+    "id": "servola-wulz-verso",
+    "title": "Sul retro della fotografia",
+    "date": "prima del 1896",
+    "plates": [
+      "studio-servola-donne-del-pane-servola-wulz-verso"
+    ],
+    "sourceId": "ricerca-b93d11b2d3548f",
+    "topic": "Fotografia e lavoro",
+    "note": "Verso dello stesso cartoncino. In alto, sotto «Servolana», leggiamo «venditrice di pane». È una lettura redazionale della riproduzione integrale. La scheda del museo trascrive la seconda parte con i puntini di omissione.",
+    "related": [
+      {
+        "href": "studi/servola-donne-del-pane/index.html#documento-servola-wulz-verso",
+        "label": "La donna di Servola nello studio di Wulz"
+      }
+    ],
+    "rightsNote": "Il Volkskundemuseum Wien contrassegna separatamente fronte e retro della stampa pos/437 con il Public Domain Mark. Le riproduzioni conservano i bordi e le annotazioni del cartoncino."
   },
   {
     "id": "teatro-sloveno-trieste-legge-1976",
@@ -5665,6 +5792,200 @@ const researchDocuments = [
     "link": "Apri la fonte",
     "localizedBy": true
   },
+  "ricerca-a7e0e242340fb7": {
+    "title": "La tradizione del pane a Trieste e l’antico mestiere delle pancogole",
+    "url": "https://www.orioles.it/materiali/fuoco_lento.pdf#page=66",
+    "by": "Mara Rondi · fuocolento",
+    "date": "maggio 2011 · documento del 1921",
+    "origin": "Pagina 66 del PDF. Sotto il testo compare il recto della tessera municipale n. 98 intestata a Giovanna Godina. La didascalia della rivista è esterna al modulo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ba647f0f44e2d2": {
+    "title": "Il pane",
+    "url": "https://www.skedenj.net/il-pane/",
+    "by": "Museo etnografico di Servola / Škedenjski etnografski muzej",
+    "date": "",
+    "origin": "La storia del museo descrive le bighe, i recipienti per il trasporto e i luoghi di vendita nella città vecchia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4334f18975d09a": {
+    "title": "Pancogole. Scheda OA, documentazione fotografica Co020",
+    "url": "https://catalogazione-patrimonioculturale.regione.fvg.it/samira/api/print/card/496163?customLogo=logo-smats.png&profile=STAMPA_PDF_PORTALE",
+    "by": "ERPAC · Università degli Studi di Trieste",
+    "date": "",
+    "origin": "La tela di G. Celesnig è firmata e datata 1860. La scheda registra il lascito Fonda Savio del 1992 e distingue la fotografia di catalogo, eseguita da Vanja Macovaz nel 2011.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c9afd3fdd0740c": {
+    "title": "Frau aus Servola, Italien. Servolanerin, Istrien",
+    "url": "https://sammlung.volkskundemuseum.at/sammlungen/content/titleinfo/216028",
+    "by": "Volkskundemuseum Wien · pos/437",
+    "date": "prima del 1896",
+    "origin": "Inv. pos/437, stampa positiva su cartoncino. Il museo descrive due lati, il titolo originale e indicazioni di ritocco.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-02f07244b3f424": {
+    "title": "“Garanti d’après nature”. Izumetničenost in resnica v fotografijah noš Giuseppeja Wulza",
+    "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_sgubin_garanti.pdf#page=5",
+    "by": "Raffaella Sgubin · Etnolog",
+    "date": "1997",
+    "origin": "Il saggio pubblica a pagina 23 una fotografia conservata a Trieste, C.M.S.A. 8/10874, datata circa 1880. La segnatura e la data riguardano quella stampa. Per l’esemplare di Vienna si segue il catalogo pos/437.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-32814f0a75a138": {
+    "title": "Pos/437 (recto)",
+    "url": "https://sammlung.volkskundemuseum.at/sammlungen/content/zoom/218863",
+    "by": "Volkskundemuseum Wien · pos/437",
+    "date": "prima del 1896",
+    "origin": "Recto, pos/437. La posa in studio, la sacca e i segni tracciati sulla stampa appartengono alla fotografia anteriore al 1896. Il museo non identifica la donna per nome.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b93d11b2d3548f": {
+    "title": "Pos/437 (verso)",
+    "url": "https://sammlung.volkskundemuseum.at/sammlungen/content/zoom/218864",
+    "by": "Volkskundemuseum Wien · pos/437",
+    "date": "prima del 1896",
+    "origin": "Verso dello stesso cartoncino. In alto, sotto «Servolana», leggiamo «venditrice di pane». È una lettura redazionale della riproduzione integrale. La scheda del museo trascrive la seconda parte con i puntini di omissione.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-0ef8e219bc7c8c": {
+    "title": "Tržaški fotograf Mario Magajna",
+    "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_pahor_trzaski.pdf#page=9",
+    "by": "Živa Pahor · Mario Magajna · Etnolog",
+    "date": "1997",
+    "origin": "Pagina a stampa 39, PDF 9. Nella parte in forma di intervista Magajna racconta perché tornò a Servola e propone un intervallo di anni a memoria.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1d21d43a1751a7": {
+    "title": "La cucina",
+    "url": "https://www.skedenj.net/la-cucina/",
+    "by": "Museo etnografico di Servola / Škedenjski etnografski muzej",
+    "date": "",
+    "origin": "Il museo descrive la collaborazione delle panificatrici ancora viventi nella ricostruzione e il lavoro di Mario Sancin.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1b02a848e11361": {
+    "title": "Museo etnografico di Servola",
+    "url": "https://patrimonioculturale.regione.fvg.it/museo/?s_id=440580",
+    "by": "ERPAC · Regione autonoma Friuli Venezia Giulia",
+    "date": "",
+    "origin": "La scheda regionale data l’apertura del museo al 22 giugno 1975.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-aecc364f56bf1e": {
+    "title": "Museo Etnografico di Servola",
+    "url": "https://www.discover-trieste.it/vivi/arte-e-cultura/musei/museo-etnografico-servola",
+    "by": "Discover Trieste · Comune di Trieste",
+    "date": "",
+    "origin": "Il Comune collega l’apertura a don Dušan Jakomin e alla partecipazione degli abitanti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b406d57c079df8": {
+    "title": "Museo etnografico di Servola",
+    "url": "https://cultura.gov.it/luogo/museo-etnografico-di-servola",
+    "by": "Ministero della cultura",
+    "date": "",
+    "origin": "L’inventario della cucina ricostruita comprende la madia, la gramola, la bilancia e le ceste in vimini.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1e481a0ba8c942": {
+    "title": "Tržaški fotograf Mario Magajna · intervju",
+    "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_pahor_trzaski.pdf#page=4",
+    "by": "Živa Pahor · Mario Magajna · Etnolog",
+    "date": "1997",
+    "origin": "A pagina 34 della rivista, Živa Pahor spiega di avere incontrato Magajna a casa sua nel 1997. Con il consenso del fotografo abbreviò e rielaborò il colloquio per la pubblicazione.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-aeea9ff944978d": {
+    "title": "Fondo “Anita Pittoni”. Inventario",
+    "url": "https://catalogomusei.comune.trieste.it/samira/resource/file/Archivi/Inventario_AnitaPittoni.pdf#page=20",
+    "by": "Gabriella Norio · Comune di Trieste, Biblioteca Civica Attilio Hortis, Archivio Diplomatico",
+    "date": "Inventario senza data editoriale; consultato il 3 dicembre 2026",
+    "origin": "PDF, pp. 4, 8 e 20: l’unità 212/7/12/1 è datata 1938 e descritta come “Blusetta a colori bruni, aghi n. 2,5. Schema esecutivo”, in canapa e punto riso, un foglio di 208 × 336 mm con campione di filato; “Giuseppina Zoli” compare nel campo Nominativo. Il fondo è conservato dall’Archivio Diplomatico del Comune e l’intestazione del PDF lo colloca presso la Biblioteca Civica Attilio Hortis. La storia archivistica descrive acquisizioni tramite donazioni e acquisti, ma non attribuisce una provenienza individuale a questa scheda. Nessuna licenza aperta per la riproduzione è stata verificata: rimando al PDF, senza facsimile.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-3f6e36af851e19": {
+    "title": "Fondo “Anita Pittoni”. Inventario",
+    "url": "https://catalogomusei.comune.trieste.it/samira/resource/file/Archivi/Inventario_AnitaPittoni.pdf#page=8",
+    "by": "Gabriella Norio · Comune di Trieste, Biblioteca Civica Attilio Hortis, Archivio Diplomatico",
+    "date": "Inventario senza data editoriale; consultato il 3 dicembre 2026",
+    "origin": "Il PDF, p. 8, descrive gli schemi autografi, i campioni e le istruzioni per il lavoro manuale delle lavoranti.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-15154e5e51a638": {
+    "title": "Pittoni, Anita (1954 dicembre 18 - 1963 dicembre 13)",
+    "url": "https://lombardiarchivi.servizirl.it/groups/UniPV_CentroMano-/fonds/47235/units/633842",
+    "by": "ArchiVista · Centro per gli studi sulla tradizione manoscritta di autori moderni e contemporanei, Università di Pavia",
+    "date": "Unità archivistica datata 18 dicembre 1954 – 13 dicembre 1963; consultata il 3 dicembre 2026",
+    "origin": "Segnatura GAT-01-0415. Sei documenti, compresa la lettera del 18 dicembre 1954 a Gatto su carta intestata dello Zibaldone.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-04da438899b591": {
+    "title": "Bollettino del primo quadrimestre 2002 · Fondo bibliografico di Leone Piccioni",
+    "url": "https://acs.cultura.gov.it/wp-content/uploads/2022/05/Bollettino-I-quadrimestre-2002-1.pdf#page=178",
+    "by": "Archivio Centrale dello Stato, Ministero della Cultura",
+    "date": "Catalogo del 2002; digitalizzazione consultata il 3 dicembre 2026",
+    "origin": "PDF, p. 178: Giotti, Virgilio, Versi: 1948-1951, Trieste, Edizioni dello Zibaldone, 1953, 77 p., collana Lo Zibaldone, 12. Copia n. 60, con il nome di Leone Piccioni scritto a mano, collocazione F.PIC GIOTTI 1, inventario 505256. È un esemplare diverso da quello nominato nella lettera a Gatto. Il PDF è un catalogo, non una riproduzione del volume.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-5de456afa7a6ef": {
+    "title": "Fondo bibliografico di Leone Piccioni",
+    "url": "https://acs.cultura.gov.it/fondo-bibliografico-di-leone-piccioni/",
+    "by": "Archivio Centrale dello Stato, Ministero della Cultura",
+    "date": "17 ottobre 2022; consultato il 3 dicembre 2026",
+    "origin": "L’Archivio Centrale dello Stato dichiara di conservare il fondo librario di Leone Piccioni, composto da 4.184 volumi, e di aver catalogato i singoli esemplari. La segnatura F.PIC identifica dunque una copia di quel fondo, non quella citata nel carteggio Gatto-Pittoni.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-2b35ebd960dce5": {
+    "title": "Imprese editoriali",
+    "url": "https://lets.trieste.it/la-libreria-degli-scrittori/imprese-editoriali/",
+    "by": "Museo LETS – Letteratura Trieste, Comune di Trieste",
+    "date": "Pagina consultata il 3 dicembre 2026",
+    "origin": "La scheda del museo documenta la fondazione dello Zibaldone e cita pubblicazioni di Saba, Giotti e autori locali.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-4574e0b93167bf": {
+    "title": "Publishing enterprises",
+    "url": "https://lets.trieste.it/the-writers-bookshop/publishing-enterprises/",
+    "by": "Museo LETS – Letteratura Trieste, Comune di Trieste",
+    "date": "Pagina consultata il 3 dicembre 2026",
+    "origin": "Versione inglese della pagina del Museo LETS sulla fondazione e l’attività dello Zibaldone.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-c8d72426609151": {
+    "title": "Založništvo",
+    "url": "https://lets.trieste.it/knjiznica-pisateljev/zaloznistvo/",
+    "by": "Museo LETS – Letteratura Trieste, Comune di Trieste",
+    "date": "Pagina consultata il 3 dicembre 2026",
+    "origin": "Versione slovena della pagina del Museo LETS sulla fondazione e l’attività dello Zibaldone.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-cf7d1a9857dabc": {
+    "title": "Fondo “Anita Pittoni”. Inventario",
+    "url": "https://catalogomusei.comune.trieste.it/samira/resource/file/Archivi/Inventario_AnitaPittoni.pdf#page=3",
+    "by": "Gabriella Norio · Comune di Trieste, Biblioteca Civica Attilio Hortis, Archivio Diplomatico",
+    "date": "Inventario senza data editoriale; consultato il 3 dicembre 2026",
+    "origin": "Nota biografica del Fondo Anita Pittoni, pp. 2–3: nascita a Trieste il 6 maggio 1901, studi, avvio dell’attività tessile nel 1928, difficoltà di approvvigionamento durante la guerra, avvio dello Zibaldone nel 1949 e morte l’11 maggio 1982.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-fd031d605b63a7": {
+    "title": "Pittoni, Anita",
+    "url": "https://beniculturali.comune.trieste.it/autore/?s_id=45134",
+    "by": "Catalogo dei beni culturali dei Musei Civici del Comune di Trieste",
+    "date": "Pagina consultata il 3 dicembre 2026",
+    "origin": "Scheda biografica e artistica, sezioni “Nascita”, “Morte” e “Biografia”.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
   "ricerca-73e834a0243932": {
     "title": "1142 – Splošna stavka",
     "url": "https://www.fototeka.it/dettaglioCartella?cartella=1008",
@@ -7243,6 +7564,159 @@ const researchDocuments = [
     "link": "Apri la fonte",
     "localizedBy": true
   },
+  "ricerca-91bc0a5106a2e6": {
+    "title": "Zur Erinnerung an die Eröffnung der Staats-Eisenbahn von Laibach bis Triest",
+    "url": "https://www.vborovnici.si/arhiv/arhiv/1857/1857_Zur_Erinnerung_an_die_eroffnung_der_staats_eisenbahn_von_laibach_bis_triest.htm",
+    "by": "Archiv občine Borovnica, trascrizione di un opuscolo contemporaneo",
+    "date": "1857",
+    "origin": "Il memoriale descrive il tracciato Lubiana–Trieste, attribuisce la direzione immediata della tracciatura a Carl Ghega e ripartisce gli appalti del sottofondo fra diverse imprese. La pagina è una trascrizione, non un facsimile completo.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-365158b474cfc4": {
+    "title": "Trieste, il suo porto e la ferrovia meridionale: 160 anni (1857–2017)",
+    "url": "https://triestecultura.it/evento/trieste-il-suo-porto-e-la-ferrovia-meridionale-160-anni-1857-2017/",
+    "by": "Comune di Trieste; FERSTORIA e Archivio di Stato di Trieste",
+    "date": "Scheda della mostra del 2017",
+    "origin": "La scheda comunale data al 27 luglio 1857 l’inaugurazione solenne della ferrovia Vienna–Trieste e segnala documenti esposti provenienti dall’Archivio di Stato.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-431f062ff1fe12": {
+    "title": "Am Tage der Eröffnung der Eisenbahn von Wien nach Triest",
+    "url": "https://onb.digital/result/10D32880",
+    "by": "Österreichischer Lloyd",
+    "date": "1857",
+    "origin": "Catalogo ÖNB di un album pubblicato a Trieste nel 1857. Il titolo documenta la giornata d’inaugurazione; la scheda indica ÖNB come titolare dei diritti, ma non specifica una licenza di riuso.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-c888f3f9b98bee": {
+    "title": "Eröffnung der Eisenbahn Wien–Triest",
+    "url": "https://forschung.tmw.at/archive/decolonial/content/titleinfo/75928",
+    "by": "Österreichischer Lloyd; Ferdinand Laufberger",
+    "date": "1857",
+    "origin": "Il Technisches Museum Wien cataloga il frontespizio dell’album Viribus unitis: un viaggio da Vienna via Semmering a Trieste e i collegamenti marittimi del Lloyd. Il catalogo descrive l’oggetto, non concede diritti di riuso.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-99a906b4304fbd": {
+    "title": "Bau der Semmeringbahn",
+    "url": "https://www.technischesmuseum.at/jart/prj3/tmw/main.jart?content-id=&getObjectDetailPdf=yes&id=111010240&rel=de&reserve-mode=active#page=1",
+    "by": "Ferdinand Tallachini; litografie di Imre Benkert",
+    "date": "1854",
+    "origin": "Il Technisches Museum Wien descrive quattordici vedute del cantiere del Semmering, comprese operaie e operai senza nome presso viadotti e cave. È una prova visiva del lavoro sul Semmering, non del cantiere carsico della tratta per Trieste.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-f5d0ea9d825711": {
+    "title": "Compagnie ferroviarie austriache, 1865–1918",
+    "url": "https://archiviodistatotrieste.it/wp-content/uploads/patrimonio/guida-aggiornata-31-dicembre-2022.pdf#page=47",
+    "by": "Archivio di Stato di Trieste",
+    "date": "Guida aggiornata al 31 dicembre 2022",
+    "origin": "La guida descrive il fondo delle compagnie ferroviarie austriache e gli atti delle direzioni triestine della Ferrovia Meridionale e della Ferrovia statale austriaca. La consistenza descritta è 54 buste; la guida non è un ruolo del personale.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-72695746d6cb0c": {
+    "title": "Compagnie ferroviarie austriache · serie progetti",
+    "url": "https://archiviodistatotrieste.it/patrimonio/inventari-on-line/",
+    "by": "Archivio di Stato di Trieste",
+    "date": "Inventario online, serie schedata nel 2020",
+    "origin": "L’Archivio dichiara che la serie dei progetti è consultabile solo dopo un contatto telefonico preliminare. La segnalo come pista archivistica: non ho consultato i disegni né individuato qui fascicoli nominativi.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-87cb23aa80f941": {
+    "title": "Železničar, letnik I, št. 2",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-23KWZVBA/77d1451a-b5b3-47ab-8e09-38ee5649ba74/PDF#page=2",
+    "by": "Glasilo slovenskih železniških nastavljencev",
+    "date": "15 marzo 1908; assemblea del 7 marzo",
+    "origin": "La risoluzione degli impiegati delle ferrovie statali a Trieste chiede alloggi, un supplemento del 10% per le linee verso Podbrdo e Parenzo e quote di affitto differenziate. Il giornale riferisce anche l’intervento di Kopač e il termine del 1 aprile fissato al ministero.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-2ebc2d0f4e75b6": {
+    "title": "Edinost, št. 134, stran VIII",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-722M18Y5/1ba7253b-8353-4c07-83ff-5685a12dc306/PDF#page=8",
+    "by": "Edinost, glasilo slovenskega političnega društva tržaške okolice",
+    "date": "15 maggio 1910",
+    "origin": "La pagina VIII stampa separatamente gli orari della ferrovia statale e della Južna železnica. Per quest’ultima elenca alle 7.55 un espresso da Trieste verso Lubiana, Vienna, Fiume, Zagabria e Budapest.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-2b8540308b2ad3": {
+    "title": "Vozni red, veljaven od 1. maja 1914",
+    "url": "https://www.kamra.si/de/multimediaelemente/vozni-red-veljaven-od-1-maja-1914/",
+    "by": "Mestna knjižnica Ljubljana; Železniški muzej Slovenskih železnic",
+    "date": "1 maggio 1914–1 maggio 1915",
+    "origin": "La scheda del portale Kamra indica un orario della Ferrovia Meridionale valido dal 1 maggio 1914 al 1 maggio 1915 e lo collega al Museo ferroviario sloveno. Per l’orario trascritto qui uso invece il numero di Edinost del 1910, consultato pagina per pagina.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-1c997918dedfed": {
+    "title": "Železničar, letnik VI, št. 20",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-3UYB8ETK/4461f8d4-8c35-4a97-83e5-6c8f01cc5167/PDF#page=8",
+    "by": "Glasilo slovenskih železniških nastavljencev",
+    "date": "15 ottobre 1913; riunione del 10 ottobre",
+    "origin": "L’articolo Impozantna manifestacija tržaških železničarjev riferisce della riunione dei lavoratori della Ferrovia Meridionale, identifica il presidente della sezione solo come Bahun e dice che quasi tutte le richieste furono accolte. Il nome proprio non compare.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-9403fa05f0471a": {
+    "title": "Železničar, letnik VI, št. 20 · naslovnica",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-3UYB8ETK/4461f8d4-8c35-4a97-83e5-6c8f01cc5167/PDF#page=1",
+    "by": "Glasilo slovenskih železniških nastavljencev",
+    "date": "15 ottobre 1913",
+    "origin": "La gerenza del numero nomina Josip Kopač come editore e redattore responsabile.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-104dbfa423821b": {
+    "title": "Bahun, Andrej (1874–1957)",
+    "url": "https://www.slovenska-biografija.si/oseba/sbi1001400/",
+    "by": "Bernard Špacapan · Slovenska biografija · SAZU / ZRC",
+    "date": "2013, voce dal Primorski slovenski biografski leksikon",
+    "origin": "Il profilo documenta nascita, lavori giovanili, occupazione ferroviaria a Maribor e Trieste, attività sindacale e ricordi autobiografici di Bahun. Registra il lavoro a Trieste dal 1901 al gennaio 1919.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-ea41967ca91265": {
+    "title": "Naprej, št. 113",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-EPGCCH6D/b9218fd3-af7d-4e8f-adcb-cf8fb3c915ac/PDF#page=3",
+    "by": "Naprej, glasilo JSDS",
+    "date": "19 luglio 1919; notizia da Trieste del 18 luglio",
+    "origin": "Il giornale riferisce che i ferrovieri italiani avrebbero aderito allo sciopero generale proclamato per il 20–21 luglio e prevede che a Trieste lo sciopero sarebbe stato generale. È una notizia sull’adesione annunciata, non un registro dell’effettivo servizio interrotto.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-95bd672f8a611c": {
+    "title": "Carl Ritter von Ghega",
+    "url": "https://konzern.oebb.at/de/ueber-den-konzern/geschichte/pioniere/ghega",
+    "by": "ÖBB-Konzern",
+    "date": "Scheda biografica istituzionale, senza data",
+    "origin": "La biografia dell’impresa ferroviaria data la vita di Ghega al 1802–1860, ricorda gli studi a Padova e la nomina del 1842 alla pianificazione complessiva della ferrovia statale meridionale; colloca nel 1855–1857 il completamento della tratta Lubiana–Trieste.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-fc5da4c256ab56": {
+    "title": "Dolenjski list, št. 18–19 (1551–1552)",
+    "url": "https://dolenjskilist.svet24.si/media/arhiv-pdf/dl/1979/DL_1979_05_10_18-19_1551-1552.pdf#page=4",
+    "by": "Dolenjski list",
+    "date": "10 maggio 1979",
+    "origin": "La pagina PDF 4 ricorda Josip Kopač: nascita nel 1863 a Kandija, formazione scolastica, impiego ferroviario, licenziamento per l’attività operaia, lavoro per il sindacato ferroviario e 58 comizi nel periodo elettorale descritto.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-094a3b984c7965": {
+    "title": "Ustanovitev socialdemokratskega tajništva leta 1905 v Trstu",
+    "url": "https://zdjp.si/wp-content/uploads/1994/07/ANNALES5-94PDF-A.compressed.pdf#page=237",
+    "by": "Miroslav Stiplovšek · Annales 5",
+    "date": "1994, pp. 227–240",
+    "origin": "Lo studio ricostruisce la formazione del segretariato sindacale a Trieste nel 1905 e riferisce che le organizzazioni ferroviarie proposero Josip Kopač alla guida.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
   "ricerca-4696644281fceb": {
     "title": "Vzpostavitev katastra lastnikov piranskih solin leta 1816",
     "url": "https://dlib.si/details/URN:NBN:SI:DOC-N26D61ZL",
@@ -7574,159 +8048,6 @@ const researchDocuments = [
     "date": "2 luglio 2025",
     "origin": "L’avviso annuncia un percorso per definire gli indirizzi del Masterplan di Valmaura-Giarizzole e invita residenti di Valmaura, Giarizzole, Poggi Sant’Anna e Servola a partecipare. Documenta l’iniziativa annunciata, non la sua conclusione o la continuità di un fondo storico.",
     "link": "Apri la fonte"
-  },
-  "ricerca-91bc0a5106a2e6": {
-    "title": "Zur Erinnerung an die Eröffnung der Staats-Eisenbahn von Laibach bis Triest",
-    "url": "https://www.vborovnici.si/arhiv/arhiv/1857/1857_Zur_Erinnerung_an_die_eroffnung_der_staats_eisenbahn_von_laibach_bis_triest.htm",
-    "by": "Archiv občine Borovnica, trascrizione di un opuscolo contemporaneo",
-    "date": "1857",
-    "origin": "Il memoriale descrive il tracciato Lubiana–Trieste, attribuisce la direzione immediata della tracciatura a Carl Ghega e ripartisce gli appalti del sottofondo fra diverse imprese. La pagina è una trascrizione, non un facsimile completo.",
-    "link": "Apri la fonte",
-    "localizedBy": true
-  },
-  "ricerca-365158b474cfc4": {
-    "title": "Trieste, il suo porto e la ferrovia meridionale: 160 anni (1857–2017)",
-    "url": "https://triestecultura.it/evento/trieste-il-suo-porto-e-la-ferrovia-meridionale-160-anni-1857-2017/",
-    "by": "Comune di Trieste; FERSTORIA e Archivio di Stato di Trieste",
-    "date": "Scheda della mostra del 2017",
-    "origin": "La scheda comunale data al 27 luglio 1857 l’inaugurazione solenne della ferrovia Vienna–Trieste e segnala documenti esposti provenienti dall’Archivio di Stato.",
-    "link": "Apri la fonte",
-    "localizedBy": true
-  },
-  "ricerca-431f062ff1fe12": {
-    "title": "Am Tage der Eröffnung der Eisenbahn von Wien nach Triest",
-    "url": "https://onb.digital/result/10D32880",
-    "by": "Österreichischer Lloyd",
-    "date": "1857",
-    "origin": "Catalogo ÖNB di un album pubblicato a Trieste nel 1857. Il titolo documenta la giornata d’inaugurazione; la scheda indica ÖNB come titolare dei diritti, ma non specifica una licenza di riuso.",
-    "link": "Apri la fonte",
-    "localizedBy": true
-  },
-  "ricerca-c888f3f9b98bee": {
-    "title": "Eröffnung der Eisenbahn Wien–Triest",
-    "url": "https://forschung.tmw.at/archive/decolonial/content/titleinfo/75928",
-    "by": "Österreichischer Lloyd; Ferdinand Laufberger",
-    "date": "1857",
-    "origin": "Il Technisches Museum Wien cataloga il frontespizio dell’album Viribus unitis: un viaggio da Vienna via Semmering a Trieste e i collegamenti marittimi del Lloyd. Il catalogo descrive l’oggetto, non concede diritti di riuso.",
-    "link": "Apri la fonte",
-    "localizedBy": true
-  },
-  "ricerca-99a906b4304fbd": {
-    "title": "Bau der Semmeringbahn",
-    "url": "https://www.technischesmuseum.at/jart/prj3/tmw/main.jart?content-id=&getObjectDetailPdf=yes&id=111010240&rel=de&reserve-mode=active#page=1",
-    "by": "Ferdinand Tallachini; litografie di Imre Benkert",
-    "date": "1854",
-    "origin": "Il Technisches Museum Wien descrive quattordici vedute del cantiere del Semmering, comprese operaie e operai senza nome presso viadotti e cave. È una prova visiva del lavoro sul Semmering, non del cantiere carsico della tratta per Trieste.",
-    "link": "Apri la fonte",
-    "localizedBy": true
-  },
-  "ricerca-f5d0ea9d825711": {
-    "title": "Compagnie ferroviarie austriache, 1865–1918",
-    "url": "https://archiviodistatotrieste.it/wp-content/uploads/patrimonio/guida-aggiornata-31-dicembre-2022.pdf#page=47",
-    "by": "Archivio di Stato di Trieste",
-    "date": "Guida aggiornata al 31 dicembre 2022",
-    "origin": "La guida descrive il fondo delle compagnie ferroviarie austriache e gli atti delle direzioni triestine della Ferrovia Meridionale e della Ferrovia statale austriaca. La consistenza descritta è 54 buste; la guida non è un ruolo del personale.",
-    "link": "Apri la fonte",
-    "localizedBy": true
-  },
-  "ricerca-72695746d6cb0c": {
-    "title": "Compagnie ferroviarie austriache · serie progetti",
-    "url": "https://archiviodistatotrieste.it/patrimonio/inventari-on-line/",
-    "by": "Archivio di Stato di Trieste",
-    "date": "Inventario online, serie schedata nel 2020",
-    "origin": "L’Archivio dichiara che la serie dei progetti è consultabile solo dopo un contatto telefonico preliminare. La segnalo come pista archivistica: non ho consultato i disegni né individuato qui fascicoli nominativi.",
-    "link": "Apri la fonte",
-    "localizedBy": true
-  },
-  "ricerca-87cb23aa80f941": {
-    "title": "Železničar, letnik I, št. 2",
-    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-23KWZVBA/77d1451a-b5b3-47ab-8e09-38ee5649ba74/PDF#page=2",
-    "by": "Glasilo slovenskih železniških nastavljencev",
-    "date": "15 marzo 1908; assemblea del 7 marzo",
-    "origin": "La risoluzione degli impiegati delle ferrovie statali a Trieste chiede alloggi, un supplemento del 10% per le linee verso Podbrdo e Parenzo e quote di affitto differenziate. Il giornale riferisce anche l’intervento di Kopač e il termine del 1 aprile fissato al ministero.",
-    "link": "Apri la fonte",
-    "localizedBy": true
-  },
-  "ricerca-2ebc2d0f4e75b6": {
-    "title": "Edinost, št. 134, stran VIII",
-    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-722M18Y5/1ba7253b-8353-4c07-83ff-5685a12dc306/PDF#page=8",
-    "by": "Edinost, glasilo slovenskega političnega društva tržaške okolice",
-    "date": "15 maggio 1910",
-    "origin": "La pagina VIII stampa separatamente gli orari della ferrovia statale e della Južna železnica. Per quest’ultima elenca alle 7.55 un espresso da Trieste verso Lubiana, Vienna, Fiume, Zagabria e Budapest.",
-    "link": "Apri la fonte",
-    "localizedBy": true
-  },
-  "ricerca-2b8540308b2ad3": {
-    "title": "Vozni red, veljaven od 1. maja 1914",
-    "url": "https://www.kamra.si/de/multimediaelemente/vozni-red-veljaven-od-1-maja-1914/",
-    "by": "Mestna knjižnica Ljubljana; Železniški muzej Slovenskih železnic",
-    "date": "1 maggio 1914–1 maggio 1915",
-    "origin": "La scheda del portale Kamra indica un orario della Ferrovia Meridionale valido dal 1 maggio 1914 al 1 maggio 1915 e lo collega al Museo ferroviario sloveno. Per l’orario trascritto qui uso invece il numero di Edinost del 1910, consultato pagina per pagina.",
-    "link": "Apri la fonte",
-    "localizedBy": true
-  },
-  "ricerca-1c997918dedfed": {
-    "title": "Železničar, letnik VI, št. 20",
-    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-3UYB8ETK/4461f8d4-8c35-4a97-83e5-6c8f01cc5167/PDF#page=8",
-    "by": "Glasilo slovenskih železniških nastavljencev",
-    "date": "15 ottobre 1913; riunione del 10 ottobre",
-    "origin": "L’articolo Impozantna manifestacija tržaških železničarjev riferisce della riunione dei lavoratori della Ferrovia Meridionale, identifica il presidente della sezione solo come Bahun e dice che quasi tutte le richieste furono accolte. Il nome proprio non compare.",
-    "link": "Apri la fonte",
-    "localizedBy": true
-  },
-  "ricerca-9403fa05f0471a": {
-    "title": "Železničar, letnik VI, št. 20 · naslovnica",
-    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-3UYB8ETK/4461f8d4-8c35-4a97-83e5-6c8f01cc5167/PDF#page=1",
-    "by": "Glasilo slovenskih železniških nastavljencev",
-    "date": "15 ottobre 1913",
-    "origin": "La gerenza del numero nomina Josip Kopač come editore e redattore responsabile.",
-    "link": "Apri la fonte",
-    "localizedBy": true
-  },
-  "ricerca-104dbfa423821b": {
-    "title": "Bahun, Andrej (1874–1957)",
-    "url": "https://www.slovenska-biografija.si/oseba/sbi1001400/",
-    "by": "Bernard Špacapan · Slovenska biografija · SAZU / ZRC",
-    "date": "2013, voce dal Primorski slovenski biografski leksikon",
-    "origin": "Il profilo documenta nascita, lavori giovanili, occupazione ferroviaria a Maribor e Trieste, attività sindacale e ricordi autobiografici di Bahun. Registra il lavoro a Trieste dal 1901 al gennaio 1919.",
-    "link": "Apri la fonte",
-    "localizedBy": true
-  },
-  "ricerca-ea41967ca91265": {
-    "title": "Naprej, št. 113",
-    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-EPGCCH6D/b9218fd3-af7d-4e8f-adcb-cf8fb3c915ac/PDF#page=3",
-    "by": "Naprej, glasilo JSDS",
-    "date": "19 luglio 1919; notizia da Trieste del 18 luglio",
-    "origin": "Il giornale riferisce che i ferrovieri italiani avrebbero aderito allo sciopero generale proclamato per il 20–21 luglio e prevede che a Trieste lo sciopero sarebbe stato generale. È una notizia sull’adesione annunciata, non un registro dell’effettivo servizio interrotto.",
-    "link": "Apri la fonte",
-    "localizedBy": true
-  },
-  "ricerca-95bd672f8a611c": {
-    "title": "Carl Ritter von Ghega",
-    "url": "https://konzern.oebb.at/de/ueber-den-konzern/geschichte/pioniere/ghega",
-    "by": "ÖBB-Konzern",
-    "date": "Scheda biografica istituzionale, senza data",
-    "origin": "La biografia dell’impresa ferroviaria data la vita di Ghega al 1802–1860, ricorda gli studi a Padova e la nomina del 1842 alla pianificazione complessiva della ferrovia statale meridionale; colloca nel 1855–1857 il completamento della tratta Lubiana–Trieste.",
-    "link": "Apri la fonte",
-    "localizedBy": true
-  },
-  "ricerca-fc5da4c256ab56": {
-    "title": "Dolenjski list, št. 18–19 (1551–1552)",
-    "url": "https://dolenjskilist.svet24.si/media/arhiv-pdf/dl/1979/DL_1979_05_10_18-19_1551-1552.pdf#page=4",
-    "by": "Dolenjski list",
-    "date": "10 maggio 1979",
-    "origin": "La pagina PDF 4 ricorda Josip Kopač: nascita nel 1863 a Kandija, formazione scolastica, impiego ferroviario, licenziamento per l’attività operaia, lavoro per il sindacato ferroviario e 58 comizi nel periodo elettorale descritto.",
-    "link": "Apri la fonte",
-    "localizedBy": true
-  },
-  "ricerca-094a3b984c7965": {
-    "title": "Ustanovitev socialdemokratskega tajništva leta 1905 v Trstu",
-    "url": "https://zdjp.si/wp-content/uploads/1994/07/ANNALES5-94PDF-A.compressed.pdf#page=237",
-    "by": "Miroslav Stiplovšek · Annales 5",
-    "date": "1994, pp. 227–240",
-    "origin": "Lo studio ricostruisce la formazione del segretariato sindacale a Trieste nel 1905 e riferisce che le organizzazioni ferroviarie proposero Josip Kopač alla guida.",
-    "link": "Apri la fonte",
-    "localizedBy": true
   },
   "ricerca-99279029f8cdd8": {
     "title": "Ospedale psichiatrico di Gorizia",
@@ -12059,6 +12380,46 @@ const researchDocuments = [
     "origin": "Il repertorio situa l’abitato a 45,8089° N e 13,4478° E.",
     "link": "Apri la fonte"
   },
+  "ricerca-a049538c0cc784": {
+    "title": "Gračišče, GeoNames 3343505",
+    "url": "https://www.geonames.org/3343505/gracisce.html",
+    "by": "GeoNames",
+    "date": "",
+    "origin": "Coordinate dell’abitato di Gracischie nel comune di Capodistria: 45,505° N e 13,876944° E.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a0752019454d11": {
+    "title": "Guida per l’entroterra del Comune Città di Capodistria",
+    "url": "https://www.koper.si/wp-content/uploads/2019/02/Guida-per-l-entroterra-del-Comune-citta-di-Capodistria.pdf#page=15",
+    "by": "Mestna občina Koper / Comune città di Capodistria",
+    "date": "",
+    "origin": "La carta di Gračišče e Kubed, pagina 15 del PDF, permette di riconoscere il paese nell’entroterra di Capodistria.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-d9e3b491e215b3": {
+    "title": "Buzet, GeoNames 3202942",
+    "url": "https://www.geonames.org/3202942/buzet.html",
+    "by": "GeoNames",
+    "date": "",
+    "origin": "La scheda riguarda l’abitato di Pinguente, a 45,409444° N e 13,966667° E. Il comprensorio comunale ha un record distinto.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-651eeb557ffcd2": {
+    "title": "Buzet",
+    "url": "https://www.istrapedia.hr/hr/natuknice/471/buzet",
+    "by": "Đuro Fabjanović · Nataša Nefat · Istrapedia",
+    "date": "",
+    "origin": "La voce distingue il centro storico sulla collina, il mercato ai suoi piedi e il più ampio territorio della città.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-83fa5c59d3d1eb": {
+    "title": "Cerca nella mappa. Museo etnografico di Servola",
+    "url": "https://patrimonioculturale.regione.fvg.it/cerca-nella-mappa/",
+    "by": "ERPAC · Regione autonoma Friuli Venezia Giulia",
+    "date": "",
+    "origin": "Nella carta del patrimonio culturale, la scheda 440580 colloca il museo in via del Pane Bianco a 45,625569° N e 13,785618° E.",
+    "link": "Apri la fonte"
+  },
   "ricerca-7ecd9bd25cd91f": {
     "title": "Emigrazione italiana verso l’Austria (1870–1914): Trieste come luogo di destinazione e di accoglienza",
     "url": "https://sa-fvg.cultura.gov.it/fileadmin/materiali/DORSI_Pierpaolo__Emigrazione_italiana_verso_l_Austria_1870-1914.pdf#page=8",
@@ -13440,11 +13801,110 @@ const researchDocuments = [
     "plateId": "harbor",
     "playerSource": "ricerca-9b74cad4882f8b"
   },
+  "giovanna-godina": {
+    "name": "Giovanna Godina",
+    "placeId": "servola",
+    "otherPlaceIds": [
+      "trieste"
+    ],
+    "eraId": "fascismo",
+    "years": "1921",
+    "place": "Servola",
+    "headline": "Il mestiere scritto sulla tessera",
+    "teaser": "Il Municipio di Trieste la registrò come «pancogola». Una tessera personale riporta chi poteva vendere il pane di Servola nella città vecchia.",
+    "sections": [
+      {
+        "title": "Un mestiere e un numero",
+        "text": "Sulla tessera n. 98, accanto alla parola «professione», un impiegato scrisse «pancogola». Era il maggio 1921. Il Municipio di Trieste autorizzava Giovanna Godina, residente a Servola, a vendere il pane «uso Servola». La riproduzione pubblicata nel 2011 conserva la scrittura a mano, il numero e il timbro municipale.",
+        "refs": [
+          "ricerca-a7e0e242340fb7"
+        ]
+      },
+      {
+        "title": "Dalla casa al mercato",
+        "text": "Le donne impastavano e cuocevano in casa. Di primo mattino portavano le bighe in città in ceste, anche a dorso d’asino, e le vendevano in spazi assegnati. Il museo ricorda uno di questi luoghi in via del Pane, nella città vecchia. La tessera dice chi aveva il permesso di esercitare quel commercio. Su quanto vendeva Giovanna in una giornata e a quale prezzo la fonte tace.",
+        "refs": [
+          "ricerca-ba647f0f44e2d2",
+          "ricerca-a7e0e242340fb7"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Che cosa certifica il Municipio",
+      "body": "La parola manoscritta «pancogola» identifica la professione della titolare. La dicitura stampata delimita il permesso alla vendita del pane «uso Servola».",
+      "refs": [
+        "ricerca-a7e0e242340fb7"
+      ]
+    }
+  },
+  "anita-pittoni": {
+    "name": "Anita Pittoni",
+    "placeId": "trieste",
+    "otherPlaceIds": [],
+    "eraId": "fascismo",
+    "years": "1901–1982",
+    "place": "Trieste",
+    "headline": "Anita Pittoni, designer tessile ed editrice a Trieste",
+    "teaser": "Pittoni progettò capi da lavorare a maglia e fondò una casa editrice. Le sue carte conservano tanto le misure e i filati dei modelli quanto i passaggi con cui i libri venivano presentati e spediti.",
+    "sections": [
+      {
+        "title": "Imparare il lavoro",
+        "text": "Anita Pittoni nacque a Trieste il 6 maggio 1901. Frequentò il liceo femminile comunale, ma le difficoltà economiche della famiglia le impedirono di proseguire gli studi; aiutava la madre nei lavori di sartoria. Le fonti biografiche la descrivono mentre impara a tessere e a lavorare a maglia: attività domestiche che divennero il suo mestiere e il punto di partenza di un’impresa artigiana.",
+        "refs": [
+          "ricerca-fd031d605b63a7",
+          "ricerca-cf7d1a9857dabc"
+        ]
+      },
+      {
+        "title": "Dallo schema al laboratorio",
+        "text": "Nel 1928, con l’ospitalità delle sorelle Marion e Wanda Wulz, Pittoni avviò ufficialmente la propria attività tessile e in seguito aprì lo Studio d’Arte Decorativa. Una scheda di maglia come quella del 1938 mostra il lavoro minuto richiesto dal mestiere: annotare filato, punto e ferri, fissare un campione e lasciare indicazioni comprensibili a chi avrebbe lavorato il capo a mano. L’inventario Hortis presenta questa documentazione come un insieme di strumenti pratici per il laboratorio.",
+        "refs": [
+          "ricerca-fd031d605b63a7",
+          "ricerca-3f6e36af851e19",
+          "ricerca-aeea9ff944978d"
+        ]
+      },
+      {
+        "title": "Dai tessuti ai libri",
+        "text": "La guerra e la penuria di materie prime interruppero la produzione tessile. Nel 1949 Pittoni fondò Lo Zibaldone con Giani Stuparich e Luciano Budigna. Nel dicembre 1954 preparò una spedizione per il poeta Alfonso Gatto. Al libro di un altro poeta triestino, Virgilio Giotti, unì quattro bollettini che presentavano le pubblicazioni della casa. Pittoni morì a Trieste l’11 maggio 1982.",
+        "refs": [
+          "ricerca-fd031d605b63a7",
+          "ricerca-15154e5e51a638",
+          "ricerca-2b35ebd960dce5",
+          "ricerca-4574e0b93167bf",
+          "ricerca-c8d72426609151"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Una scheda di maglia del 1938",
+      "body": "La scheda 212/7/12/1, “Blusetta a colori bruni, aghi n. 2,5. Schema esecutivo”, è una carta di lavoro con un campione di canapa. L’inventario la colloca nel Fondo Anita Pittoni presso la Biblioteca Civica Attilio Hortis; non indica una storia di acquisizione specifica per questa singola unità. La descrizione non prova che il capo sia stato realizzato.",
+      "refs": [
+        "ricerca-aeea9ff944978d"
+      ]
+    },
+    "editorialImage": {
+      "section": 1,
+      "src": "assets/illustrazioni/anita-pittoni-1024.webp",
+      "small": "assets/illustrazioni/anita-pittoni-480.webp",
+      "alt": "Un gomitolo bruno, un piccolo lavoro a maglia su due ferri e fascicoli di carta ripiegata.",
+      "caption": "Illustrazione redazionale realizzata con IA nel 2026. La canapa e i ferri richiamano i materiali elencati nell’inventario Hortis.",
+      "sourceLabel": "Leggi la scheda 212/7/12/1 nell’inventario",
+      "sourceUrl": "https://catalogomusei.comune.trieste.it/samira/resource/file/Archivi/Inventario_AnitaPittoni.pdf#page=20"
+    },
+    "shareImage": {
+      "src": "assets/illustrazioni/anita-pittoni-social.jpg",
+      "alt": "Un gomitolo bruno, un piccolo lavoro a maglia su due ferri e fascicoli di carta ripiegata."
+    }
+  },
   "mario-magajna": {
     "name": "Mario Magajna / Mario Maganja",
     "placeId": "trieste",
     "otherPlaceIds": [
-      "santa-croce-trieste"
+      "santa-croce-trieste",
+      "servola"
     ],
     "eraId": "frontiera",
     "years": "1916–2007",
@@ -13479,12 +13939,19 @@ const researchDocuments = [
         ]
       },
       {
-        "title": "Mario Magajna, fotoreporter del Primorski dnevnik",
+        "title": "Il fotografo tornò all’ora della cottura",
         "text": "I curatori della Galleria Jakopič ricordano che le fotografie di Magajna erano un commento visivo per le necessità quotidiane del Primorski dnevnik. Gli attribuiscono la frase: «Bil sem navaden reporter in kot Slovenec sem za naše ljudi napravil, kar sem mogel» («Ero un reporter qualunque e, da sloveno, ho fatto per la nostra gente quello che potevo»). La cartella sullo sciopero e il record del ritratto di Starešinič rendono concreto questo lavoro: organizzare eventi pubblici in immagini per il giornale e conservarli con data, luogo e autore. La composizione dei singoli negativi resta da verificare in archivio.",
         "refs": [
           "ricerca-d4eeec8d2ce28f",
           "ricerca-73e834a0243932",
           "ricerca-27c517caa2a327"
+        ]
+      },
+      {
+        "title": "Mario Magajna, fotoreporter del Primorski dnevnik",
+        "text": "Mario Magajna era arrivato a Servola per il quotidiano sloveno di Trieste. Prima di ripartire chiese a che ora si infornava. Tornò di proposito per seguire le donne al lavoro, poi fotografò anche la vendita del pane in città. Lo raccontò a Živa Pahor in un’intervista pubblicata nel 1997. Ricordava di aver fotografato tra il 1952 e il 1956 quella che riteneva l’ultima panificatrice. Nell’intervista la donna resta senza nome.",
+        "refs": [
+          "ricerca-0ef8e219bc7c8c"
         ]
       }
     ],
@@ -14362,118 +14829,6 @@ const researchDocuments = [
       ]
     }
   },
-  "franco-papetti": {
-    "name": "Franco Papetti",
-    "placeId": "fiume",
-    "otherPlaceIds": [],
-    "eraId": "esodo",
-    "years": "2021 · 2026",
-    "place": "Fiume e l’Umbria",
-    "headline": "Franco Papetti e l’insegna dei tappeti",
-    "teaser": "Da bambino tornava a Fiume per ritrovare i cugini. Due testimonianze pubbliche permettono di seguire il suo legame con la città e con il negozio di famiglia.",
-    "sections": [
-      {
-        "title": "Lasciare Fiume a due anni",
-        "text": "Franco Papetti era nato a Fiume. Quando i suoi genitori si trasferirono in Umbria aveva due anni. In un’intervista del 2026 ha ricordato perché scelsero quella regione: il padre conosceva Angelo Moratti, che aveva lavorato nella zona mineraria del Trasimeno. Il nonno prese invece la strada di Sanremo.",
-        "refs": [
-          "ricerca-c45683131af714"
-        ]
-      },
-      {
-        "title": "Le visite ai cugini",
-        "text": "A Fiume c’erano ancora i cugini. Franco li raggiungeva dapprima con i genitori, poi da solo. Durante i raduni di famiglia sentiva gli adulti parlare il dialetto della città. Nei bambini riconosceva gli accenti dei luoghi d’Italia in cui erano cresciuti.",
-        "refs": [
-          "ricerca-c45683131af714"
-        ]
-      },
-      {
-        "title": "Un nome cercato sulla carta",
-        "text": "Nella testimonianza resa in Liguria nel 2021 Franco legò la partenza della famiglia alla nazionalizzazione dell’impresa. La guida commerciale stampata prima della guerra permette di ritrovare due indirizzi del cognome Papetti tra i mercanti di seta. Una delle voci porta al numero 9 del Corso, dove Franco riconosceva ancora la scritta «Tappeti».",
-        "refs": [
-          "ricerca-0ff461831dd0ff",
-          "ricerca-abc99162cbcda5",
-          "ricerca-c45683131af714",
-          "ricerca-27c854f8a1103f"
-        ]
-      },
-      {
-        "title": "Una risposta in classe",
-        "text": "Franco ricordava anche una parola che gli usciva spontanea a scuola in Italia. Quando il maestro lo chiamava, rispondeva «comandi», come si usava a Fiume. In famiglia gli raccomandavano di usare l’italiano comune per farsi capire. Intanto i suoi genitori aspettavano tutto l’anno il momento di tornare in città e sentir parlare fiumano.",
-        "refs": [
-          "ricerca-c45683131af714"
-        ]
-      }
-    ],
-    "publishedOn": "2026-12-01",
-    "record": {
-      "title": "Il nome della ditta sotto «Tappeti»",
-      "body": "A pagina 151, nella colonna di destra, Umberto e Demetrio figurano fra i venditori di tappeti comuni. La parola che Franco riconosceva sul palazzo è la stessa che il compilatore usava per indicare la merce nel 1937.",
-      "refs": [
-        "ricerca-27c854f8a1103f"
-      ]
-    },
-    "shareImage": {
-      "src": "assets/fiume-corso-9-condivisione.jpg",
-      "alt": "Le vetrine di casa Rauschel sul Corso a Fiume, fotografate nel 2008."
-    },
-    "plateId": "studio-corso-9"
-  },
-  "marija-franca": {
-    "name": "Marija Franca",
-    "placeId": "capodistria",
-    "otherPlaceIds": [
-      "gracischie",
-      "pinguente",
-      "trieste"
-    ],
-    "eraId": "fascismo",
-    "years": "1907–1996 · Gračišče, 1921–1987",
-    "place": "Gračišče, Istria nord-orientale; Istria centrale e Trieste",
-    "headline": "Una vita di lavoro fra l’Istria e Trieste",
-    "teaser": "Nata nel 1907 a Gračišče, Marija Franca iniziò da adolescente il commercio fra i villaggi dell’Istria centrale e Trieste. Le interviste e i suoi libri documentano una donna che adattò la propria attività a guerre, frontiere e necessità familiari; la sua storia è specifica, non una biografia collettiva di tutte le Šavrinke.",
-    "sections": [
-      {
-        "title": "Una casa numerosa",
-        "text": "Marija nacque il 5 febbraio 1907 a Gračišče e crebbe con otto fratelli e sorelle in una famiglia allargata. Frequentò la scuola elementare in parte in sloveno e in parte in italiano. Durante l’autunno raccoglieva castagne lungo il tragitto per la scuola; la vendita aiutava i genitori a comprare vestiti e scarpe invernali per i figli.",
-        "refs": [
-          "ricerca-752fdd7fe5e107",
-          "ricerca-37e9dac48c3b46"
-        ]
-      },
-      {
-        "title": "A quattordici anni, sulla strada",
-        "text": "Dopo la Prima guerra mondiale iniziò a guadagnarsi da vivere con i viaggi commerciali. A quattordici anni il padre accompagnò lei e la sorella maggiore verso le fattorie sopra Buzet; in seguito Marija e la sorella Ana alternarono le uscite e si aiutarono con la cura dei figli. Le loro merci comprendevano uova, pollame, carne conservata e grappa, vendute o scambiate a Trieste.",
-        "refs": [
-          "ricerca-752fdd7fe5e107",
-          "ricerca-37e9dac48c3b46"
-        ]
-      },
-      {
-        "title": "Quattro figli e un commercio che cambia",
-        "text": "Nel 1927 sposò Jožef Franca e la coppia ebbe quattro figli. Rimasta vedova durante la Seconda guerra mondiale, Marija continuò a lavorare per la famiglia; gli studi etnografici riferiscono che affrontò nuove regole di confine e che fu incarcerata a Pola nel 1947 dopo un’accusa legata al passaggio di persone oltreconfine. Non è stato individuato un fascicolo giudiziario online che permetta di verificare autonomamente quel caso.",
-        "refs": [
-          "ricerca-752fdd7fe5e107"
-        ]
-      },
-      {
-        "title": "Le sue storie e il romanzo di Tomšič",
-        "text": "Con il tempo cambiò anche la merce: dopo la guerra portò da Trieste vestiti, stoffe e articoli per la casa da vendere nelle campagne istriane. Continuò a commerciare fino a circa ottant’anni. Incoraggiata da Marjan Tomšič, pubblicò tre raccolte di ricordi nel 1990, 1992 e 1995; morì nel 1996. Tomšič trasse dalle sue storie e da quelle di altre donne il materiale per il romanzo Šavrinke, che va letto come letteratura, non come resoconto letterale della vita di Marija.",
-        "refs": [
-          "ricerca-752fdd7fe5e107",
-          "ricerca-6e608f1661f685",
-          "ricerca-1acba61c641ab9"
-        ]
-      }
-    ],
-    "publishedOn": "2026-12-01",
-    "record": {
-      "title": "Fonti di una storia individuale",
-      "body": "La biografia confronta le tre raccolte di ricordi firmate da Marija con interviste di campo del 1994–1996 e la ricostruzione della rotta svolta da Ledinek Lozej e Rogelja. Il loro studio documenta il percorso di una donna, non un modello identico per tutte le venditrici. Il romanzo di Tomšič è trattato separatamente come letteratura; per il caso del carcere del 1947 la ricerca riferisce un’accusa e sette mesi di detenzione, ma non pubblica il fascicolo giudiziario.",
-      "refs": [
-        "ricerca-752fdd7fe5e107"
-      ]
-    }
-  },
   "carl-von-ghega": {
     "name": "Carl Ritter von Ghega",
     "placeId": "trieste",
@@ -14601,6 +14956,118 @@ const researchDocuments = [
       "body": "Nel resoconto della riunione del 10 ottobre 1913 il presidente della sezione della Meridionale è chiamato solo «Bahun». La biografia di Andrej lo colloca fra i ferrovieri di Trieste in quegli anni. L’incrocio è plausibile ma non conclusivo, perché il giornale non riporta il nome proprio.",
       "refs": [
         "ricerca-1c997918dedfed"
+      ]
+    }
+  },
+  "franco-papetti": {
+    "name": "Franco Papetti",
+    "placeId": "fiume",
+    "otherPlaceIds": [],
+    "eraId": "esodo",
+    "years": "2021 · 2026",
+    "place": "Fiume e l’Umbria",
+    "headline": "Franco Papetti e l’insegna dei tappeti",
+    "teaser": "Da bambino tornava a Fiume per ritrovare i cugini. Due testimonianze pubbliche permettono di seguire il suo legame con la città e con il negozio di famiglia.",
+    "sections": [
+      {
+        "title": "Lasciare Fiume a due anni",
+        "text": "Franco Papetti era nato a Fiume. Quando i suoi genitori si trasferirono in Umbria aveva due anni. In un’intervista del 2026 ha ricordato perché scelsero quella regione: il padre conosceva Angelo Moratti, che aveva lavorato nella zona mineraria del Trasimeno. Il nonno prese invece la strada di Sanremo.",
+        "refs": [
+          "ricerca-c45683131af714"
+        ]
+      },
+      {
+        "title": "Le visite ai cugini",
+        "text": "A Fiume c’erano ancora i cugini. Franco li raggiungeva dapprima con i genitori, poi da solo. Durante i raduni di famiglia sentiva gli adulti parlare il dialetto della città. Nei bambini riconosceva gli accenti dei luoghi d’Italia in cui erano cresciuti.",
+        "refs": [
+          "ricerca-c45683131af714"
+        ]
+      },
+      {
+        "title": "Un nome cercato sulla carta",
+        "text": "Nella testimonianza resa in Liguria nel 2021 Franco legò la partenza della famiglia alla nazionalizzazione dell’impresa. La guida commerciale stampata prima della guerra permette di ritrovare due indirizzi del cognome Papetti tra i mercanti di seta. Una delle voci porta al numero 9 del Corso, dove Franco riconosceva ancora la scritta «Tappeti».",
+        "refs": [
+          "ricerca-0ff461831dd0ff",
+          "ricerca-abc99162cbcda5",
+          "ricerca-c45683131af714",
+          "ricerca-27c854f8a1103f"
+        ]
+      },
+      {
+        "title": "Una risposta in classe",
+        "text": "Franco ricordava anche una parola che gli usciva spontanea a scuola in Italia. Quando il maestro lo chiamava, rispondeva «comandi», come si usava a Fiume. In famiglia gli raccomandavano di usare l’italiano comune per farsi capire. Intanto i suoi genitori aspettavano tutto l’anno il momento di tornare in città e sentir parlare fiumano.",
+        "refs": [
+          "ricerca-c45683131af714"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "Il nome della ditta sotto «Tappeti»",
+      "body": "A pagina 151, nella colonna di destra, Umberto e Demetrio figurano fra i venditori di tappeti comuni. La parola che Franco riconosceva sul palazzo è la stessa che il compilatore usava per indicare la merce nel 1937.",
+      "refs": [
+        "ricerca-27c854f8a1103f"
+      ]
+    },
+    "shareImage": {
+      "src": "assets/fiume-corso-9-condivisione.jpg",
+      "alt": "Le vetrine di casa Rauschel sul Corso a Fiume, fotografate nel 2008."
+    },
+    "plateId": "studio-corso-9"
+  },
+  "marija-franca": {
+    "name": "Marija Franca",
+    "placeId": "capodistria",
+    "otherPlaceIds": [
+      "gracischie",
+      "pinguente",
+      "trieste"
+    ],
+    "eraId": "fascismo",
+    "years": "1907–1996 · Gračišče, 1921–1987",
+    "place": "Gračišče, Istria nord-orientale; Istria centrale e Trieste",
+    "headline": "Una vita di lavoro fra l’Istria e Trieste",
+    "teaser": "Nata nel 1907 a Gračišče, Marija Franca iniziò da adolescente il commercio fra i villaggi dell’Istria centrale e Trieste. Le interviste e i suoi libri documentano una donna che adattò la propria attività a guerre, frontiere e necessità familiari; la sua storia è specifica, non una biografia collettiva di tutte le Šavrinke.",
+    "sections": [
+      {
+        "title": "Una casa numerosa",
+        "text": "Marija nacque il 5 febbraio 1907 a Gračišče e crebbe con otto fratelli e sorelle in una famiglia allargata. Frequentò la scuola elementare in parte in sloveno e in parte in italiano. Durante l’autunno raccoglieva castagne lungo il tragitto per la scuola; la vendita aiutava i genitori a comprare vestiti e scarpe invernali per i figli.",
+        "refs": [
+          "ricerca-752fdd7fe5e107",
+          "ricerca-37e9dac48c3b46"
+        ]
+      },
+      {
+        "title": "A quattordici anni, sulla strada",
+        "text": "Dopo la Prima guerra mondiale iniziò a guadagnarsi da vivere con i viaggi commerciali. A quattordici anni il padre accompagnò lei e la sorella maggiore verso le fattorie sopra Buzet; in seguito Marija e la sorella Ana alternarono le uscite e si aiutarono con la cura dei figli. Le loro merci comprendevano uova, pollame, carne conservata e grappa, vendute o scambiate a Trieste.",
+        "refs": [
+          "ricerca-752fdd7fe5e107",
+          "ricerca-37e9dac48c3b46"
+        ]
+      },
+      {
+        "title": "Quattro figli e un commercio che cambia",
+        "text": "Nel 1927 sposò Jožef Franca e la coppia ebbe quattro figli. Rimasta vedova durante la Seconda guerra mondiale, Marija continuò a lavorare per la famiglia; gli studi etnografici riferiscono che affrontò nuove regole di confine e che fu incarcerata a Pola nel 1947 dopo un’accusa legata al passaggio di persone oltreconfine. Non è stato individuato un fascicolo giudiziario online che permetta di verificare autonomamente quel caso.",
+        "refs": [
+          "ricerca-752fdd7fe5e107"
+        ]
+      },
+      {
+        "title": "Le sue storie e il romanzo di Tomšič",
+        "text": "Con il tempo cambiò anche la merce: dopo la guerra portò da Trieste vestiti, stoffe e articoli per la casa da vendere nelle campagne istriane. Continuò a commerciare fino a circa ottant’anni. Incoraggiata da Marjan Tomšič, pubblicò tre raccolte di ricordi nel 1990, 1992 e 1995; morì nel 1996. Tomšič trasse dalle sue storie e da quelle di altre donne il materiale per il romanzo Šavrinke, che va letto come letteratura, non come resoconto letterale della vita di Marija.",
+        "refs": [
+          "ricerca-752fdd7fe5e107",
+          "ricerca-6e608f1661f685",
+          "ricerca-1acba61c641ab9"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "Fonti di una storia individuale",
+      "body": "La biografia confronta le tre raccolte di ricordi firmate da Marija con interviste di campo del 1994–1996 e la ricostruzione della rotta svolta da Ledinek Lozej e Rogelja. Il loro studio documenta il percorso di una donna, non un modello identico per tutte le venditrici. Il romanzo di Tomšič è trattato separatamente come letteratura; per il caso del carcere del 1947 la ricerca riferisce un’accusa e sette mesi di detenzione, ma non pubblica il fascicolo giudiziario.",
+      "refs": [
+        "ricerca-752fdd7fe5e107"
       ]
     }
   },
@@ -16642,6 +17109,38 @@ const researchDocuments = [
       "url": "https://www.gazzettaufficiale.it/"
     }
   },
+  "studio-servola-donne-del-pane-la-scritta-sul-retro": {
+    "src": "assets/servola-wulz-recto.webp",
+    "width": 1730,
+    "height": 2440,
+    "url": "https://sammlung.volkskundemuseum.at/sammlungen/content/zoom/218863",
+    "title": "La donna di Servola nello studio di Wulz",
+    "alt": "Donna in piedi con fazzoletto chiaro e sacca a righe accanto a una staccionata. Sul cartoncino si vedono linee di ritocco e una scritta in tedesco.",
+    "caption": "Recto, pos/437. La posa in studio, la sacca e i segni tracciati sulla stampa appartengono alla fotografia anteriore al 1896. Il museo non identifica la donna per nome.",
+    "credit": "Giuseppe Wulz · Volkskundemuseum Wien · pos/437",
+    "sourceId": "ricerca-32814f0a75a138",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public Domain Mark 1.0",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "studio-servola-donne-del-pane-servola-wulz-verso": {
+    "src": "assets/servola-wulz-verso.webp",
+    "width": 1439,
+    "height": 2031,
+    "url": "https://sammlung.volkskundemuseum.at/sammlungen/content/zoom/218864",
+    "title": "Sul retro della fotografia",
+    "alt": "Cartoncino con la scritta a mano «Servolana venditrice di pane», il nome di Giuseppe Wulz stampato di traverso e timbri di raccolta in tedesco.",
+    "caption": "Verso dello stesso cartoncino. In alto, sotto «Servolana», leggiamo «venditrice di pane». È una lettura redazionale della riproduzione integrale. La scheda del museo trascrive la seconda parte con i puntini di omissione.",
+    "credit": "Giuseppe Wulz · Volkskundemuseum Wien · pos/437",
+    "sourceId": "ricerca-b93d11b2d3548f",
+    "nativeZoom": true,
+    "license": {
+      "label": "Public Domain Mark 1.0",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
   "studio-magajna-sciopero-primorski-quando-gli-attori-occuparono-il-teatro": {
     "src": "assets/teatro-sloveno-legge-1976.webp",
     "width": 1600,
@@ -18055,6 +18554,68 @@ const researchDocuments = [
       [
         "vite/giordano-cottur",
         "Giordano Cottur"
+      ]
+    ]
+  },
+  "gracischie": {
+    "region": "Entroterra di Capodistria",
+    "years": "1907–1996",
+    "intro": "Marija Franca nacque a Gracischie nel 1907. Nei suoi racconti il paese è uno dei punti di partenza del commercio con Trieste.",
+    "text": "Marija nacque il 5 febbraio 1907 a Gračišče e crebbe con otto fratelli e sorelle in una famiglia allargata. Frequentò la scuola elementare in parte in sloveno e in parte in italiano. Durante l’autunno raccoglieva castagne lungo il tragitto per la scuola; la vendita aiutava i genitori a comprare vestiti e scarpe invernali per i figli.",
+    "name": "Gracischie",
+    "refs": [
+      "ricerca-a049538c0cc784",
+      "ricerca-a0752019454d11",
+      "ricerca-37e9dac48c3b46",
+      "ricerca-752fdd7fe5e107"
+    ],
+    "links": [
+      [
+        "vite/marija-franca",
+        "Marija Franca"
+      ]
+    ]
+  },
+  "pinguente": {
+    "region": "Istria settentrionale",
+    "years": "1921",
+    "intro": "Da adolescente Marija Franca andava con la sorella nei villaggi sopra Pinguente a raccogliere uova per il mercato di Trieste.",
+    "text": "Il punto indica la città sulla collina. Nelle interviste di Marija la zona di raccolta si estendeva ai villaggi intorno e sopra l’abitato. Le località delle singole fattorie restano da identificare.",
+    "name": "Pinguente",
+    "refs": [
+      "ricerca-d9e3b491e215b3",
+      "ricerca-651eeb557ffcd2",
+      "ricerca-752fdd7fe5e107",
+      "ricerca-37e9dac48c3b46"
+    ],
+    "links": [
+      [
+        "vite/marija-franca",
+        "Marija Franca"
+      ]
+    ]
+  },
+  "servola": {
+    "region": "Trieste, rione di Servola",
+    "years": "1822–1997",
+    "intro": "Nello stesso rione una mappa catastale conserva il nome Ograda, una tessera documenta il lavoro di una panificatrice e un museo raccoglie gli attrezzi del mestiere.",
+    "text": "Il punto indica il Museo etnografico in via del Pane Bianco. È un riferimento per raggiungere il rione. L’ubicazione della casa di Giovanna Godina e i confini della particella Ograda richiedono altre fonti.",
+    "name": "Servola",
+    "refs": [
+      "ricerca-83fa5c59d3d1eb",
+      "ricerca-1b02a848e11361",
+      "ricerca-a7e0e242340fb7",
+      "ricerca-0ef8e219bc7c8c",
+      "ricerca-c8090d68775d9e"
+    ],
+    "links": [
+      [
+        "vite/giovanna-godina",
+        "Giovanna Godina"
+      ],
+      [
+        "vite/mario-magajna",
+        "Mario Magajna / Mario Maganja"
       ]
     ]
   }

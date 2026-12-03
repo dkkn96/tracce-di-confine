@@ -2740,6 +2740,291 @@
           "giordano-cottur"
         ]
       }
+    },
+    {
+      "id": "gracischie",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Gracischie"
+        },
+        {
+          "lang": "sl",
+          "name": "Gračišče"
+        },
+        {
+          "lang": "en",
+          "name": "Gračišče / Gracischie"
+        }
+      ],
+      "note": {
+        "it": "Marija Franca nacque a Gracischie nel 1907. Nei suoi racconti il paese è uno dei punti di partenza del commercio con Trieste.",
+        "en": "Marija Franca was born in Gračišče in 1907. In her accounts the village was one of the starting points for trade with Trieste.",
+        "sl": "Marija Franca se je rodila leta 1907 v Gračišču. V svojih pripovedih vas omenja kot eno od izhodišč za trgovanje s Trstom."
+      },
+      "sources": [
+        {
+          "title": "Gračišče, GeoNames 3343505",
+          "url": "https://www.geonames.org/3343505/gracisce.html",
+          "by": "GeoNames",
+          "detail": {
+            "it": "Coordinate dell’abitato di Gracischie nel comune di Capodistria: 45,505° N e 13,876944° E.",
+            "en": "Settlement coordinates for Gračišče in the municipality of Koper / Capodistria, 45.505° N, 13.876944° E.",
+            "sl": "Koordinate naselja Gračišče v mestni občini Koper: 45,505° s. š., 13,876944° v. d."
+          }
+        },
+        {
+          "title": "Guida per l’entroterra del Comune Città di Capodistria",
+          "url": "https://www.koper.si/wp-content/uploads/2019/02/Guida-per-l-entroterra-del-Comune-citta-di-Capodistria.pdf#page=15",
+          "by": "Mestna občina Koper / Comune città di Capodistria",
+          "detail": {
+            "it": "La carta di Gračišče e Kubed, pagina 15 del PDF, permette di riconoscere il paese nell’entroterra di Capodistria.",
+            "en": "The map of Gračišče and Kubed on PDF page 15 locates the village inland from Koper / Capodistria.",
+            "sl": "Zemljevid Gračišča in Kubeda na 15. strani datoteke PDF umešča vas v koprsko zaledje."
+          }
+        },
+        {
+          "title": "Marija Franca in njene Šavrinske zgodbe",
+          "url": "https://arts.units.it/retrieve/e2913fdc-fb4c-f688-e053-3705fe0a67e0/zbornik_18%20%281%29.pdf#page=173",
+          "detail": {
+            "it": "Karin Radovič, saggio interpretativo del 2018 di una parente di Franca; controlla la data di nascita, il primo viaggio, il matrimonio, i quattro figli e le tre raccolte. Non sostituisce un registro civile o il testo integrale dei libri.",
+            "en": "Karin Radovič’s 2018 interpretive essay by a relative of Franca; cross-checks her birth date, first journey, marriage, four children and three collections. It is not a civil registry record or the full text of the books.",
+            "sl": "Interpretativni prispevek Marijine sorodnice Karin Radovič iz leta 2018 preverja datum rojstva, prvo pot, poroko, štiri otroke in tri zbirke. Ne gre za matični zapis ali celotno besedilo knjig."
+          },
+          "by": "Karin Radovič, Università degli Studi di Udine",
+          "date": "2018 · Slovenistika in slavistika v zamejstvu"
+        },
+        {
+          "title": "Šavrinka, Šavrini in Šavrinija v etnografiji in literaturi",
+          "url": "https://srl.si/sql_pdf/SRL_2012_3_21.pdf",
+          "detail": {
+            "it": "Špela Ledinek Lozej e Nataša Rogelja, Slavistična revija 60/3 (2012), pp. 537–560. Ricostruzione etnografica della biografia e della rotta, con interviste a Marija (1994–1996) citate nella nota 4; fonte principale per date, lavoro e famiglia.",
+            "en": "Špela Ledinek Lozej and Nataša Rogelja, Slavistična revija 60/3 (2012), pp. 537–560. Ethnographic reconstruction of Marija’s life and route, with interviews from 1994–1996 identified in footnote 4; the main source for dates, work and family.",
+            "sl": "Špela Ledinek Lozej in Nataša Rogelja, Slavistična revija 60/3 (2012), str. 537–560. Etnografska rekonstrukcija Marijinega življenja in poti; opomba 4 navaja intervjuje iz let 1994–1996. Glavni vir za datume, delo in družino."
+          },
+          "by": {
+            "it": "Špela Ledinek Lozej e Nataša Rogelja",
+            "en": "Špela Ledinek Lozej and Nataša Rogelja",
+            "sl": "Špela Ledinek Lozej in Nataša Rogelja"
+          },
+          "date": "2012 · Slavistična revija 60/3, pp. 537–560"
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Entroterra di Capodistria",
+          "en": "Koper / Capodistria hinterland",
+          "sl": "Koprsko zaledje"
+        },
+        "years": "1907–1996",
+        "intro": {
+          "it": "Marija Franca nacque a Gracischie nel 1907. Nei suoi racconti il paese è uno dei punti di partenza del commercio con Trieste.",
+          "en": "Marija Franca was born in Gračišče in 1907. In her accounts the village was one of the starting points for trade with Trieste.",
+          "sl": "Marija Franca se je rodila leta 1907 v Gračišču. V svojih pripovedih vas omenja kot eno od izhodišč za trgovanje s Trstom."
+        },
+        "text": {
+          "it": "Marija nacque il 5 febbraio 1907 a Gračišče e crebbe con otto fratelli e sorelle in una famiglia allargata. Frequentò la scuola elementare in parte in sloveno e in parte in italiano. Durante l’autunno raccoglieva castagne lungo il tragitto per la scuola; la vendita aiutava i genitori a comprare vestiti e scarpe invernali per i figli.",
+          "en": "Marija was born in Gračišče on 5 February 1907 and grew up with eight siblings in an extended household. She attended elementary school partly in Slovene and partly in Italian. In autumn she gathered chestnuts on her way to school; selling them helped her parents buy winter clothes and shoes for the children.",
+          "sl": "Marija se je rodila 5. februarja 1907 v Gračišču in odraščala z osmimi brati in sestrami v razširjeni družini. Osnovno šolo je obiskovala deloma v slovenščini in deloma v italijanščini. Jeseni je ob poti v šolo nabirala kostanj; z izkupičkom so starši otrokom kupili zimska oblačila in obutev."
+        },
+        "people": [
+          "marija-franca"
+        ]
+      }
+    },
+    {
+      "id": "pinguente",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Pinguente"
+        },
+        {
+          "lang": "sl",
+          "name": "Buzet"
+        },
+        {
+          "lang": "en",
+          "name": "Buzet / Pinguente"
+        }
+      ],
+      "note": {
+        "it": "Da adolescente Marija Franca andava con la sorella nei villaggi sopra Pinguente a raccogliere uova per il mercato di Trieste.",
+        "en": "As a teenager, Marija Franca went with her sister to villages above Buzet to collect eggs for the market in Trieste.",
+        "sl": "Kot najstnica je Marija Franca s sestro hodila po vaseh nad Buzetom in zbirala jajca za tržaško tržnico."
+      },
+      "sources": [
+        {
+          "title": "Buzet, GeoNames 3202942",
+          "url": "https://www.geonames.org/3202942/buzet.html",
+          "by": "GeoNames",
+          "detail": {
+            "it": "La scheda riguarda l’abitato di Pinguente, a 45,409444° N e 13,966667° E. Il comprensorio comunale ha un record distinto.",
+            "en": "This is the settlement of Buzet / Pinguente, 45.409444° N, 13.966667° E. A separate record describes the municipal territory.",
+            "sl": "Zapis se nanaša na naselje Buzet na 45,409444° s. š. in 13,966667° v. d. Območje mestne občine ima ločen zapis."
+          }
+        },
+        {
+          "title": "Buzet",
+          "url": "https://www.istrapedia.hr/hr/natuknice/471/buzet",
+          "by": "Đuro Fabjanović · Nataša Nefat · Istrapedia",
+          "detail": {
+            "it": "La voce distingue il centro storico sulla collina, il mercato ai suoi piedi e il più ampio territorio della città.",
+            "en": "The entry distinguishes the hilltop old town, the market at its foot and the wider municipal area.",
+            "sl": "Geslo razlikuje staro mesto na vzpetini, tržnico ob njegovem vznožju in širše območje mestne občine."
+          }
+        },
+        {
+          "title": "Šavrinka, Šavrini in Šavrinija v etnografiji in literaturi",
+          "url": "https://srl.si/sql_pdf/SRL_2012_3_21.pdf",
+          "detail": {
+            "it": "Špela Ledinek Lozej e Nataša Rogelja, Slavistična revija 60/3 (2012), pp. 537–560. Ricostruzione etnografica della biografia e della rotta, con interviste a Marija (1994–1996) citate nella nota 4; fonte principale per date, lavoro e famiglia.",
+            "en": "Špela Ledinek Lozej and Nataša Rogelja, Slavistična revija 60/3 (2012), pp. 537–560. Ethnographic reconstruction of Marija’s life and route, with interviews from 1994–1996 identified in footnote 4; the main source for dates, work and family.",
+            "sl": "Špela Ledinek Lozej in Nataša Rogelja, Slavistična revija 60/3 (2012), str. 537–560. Etnografska rekonstrukcija Marijinega življenja in poti; opomba 4 navaja intervjuje iz let 1994–1996. Glavni vir za datume, delo in družino."
+          },
+          "by": {
+            "it": "Špela Ledinek Lozej e Nataša Rogelja",
+            "en": "Špela Ledinek Lozej and Nataša Rogelja",
+            "sl": "Špela Ledinek Lozej in Nataša Rogelja"
+          },
+          "date": "2012 · Slavistična revija 60/3, pp. 537–560"
+        },
+        {
+          "title": "Marija Franca in njene Šavrinske zgodbe",
+          "url": "https://arts.units.it/retrieve/e2913fdc-fb4c-f688-e053-3705fe0a67e0/zbornik_18%20%281%29.pdf#page=173",
+          "detail": {
+            "it": "Karin Radovič, saggio interpretativo del 2018 di una parente di Franca; controlla la data di nascita, il primo viaggio, il matrimonio, i quattro figli e le tre raccolte. Non sostituisce un registro civile o il testo integrale dei libri.",
+            "en": "Karin Radovič’s 2018 interpretive essay by a relative of Franca; cross-checks her birth date, first journey, marriage, four children and three collections. It is not a civil registry record or the full text of the books.",
+            "sl": "Interpretativni prispevek Marijine sorodnice Karin Radovič iz leta 2018 preverja datum rojstva, prvo pot, poroko, štiri otroke in tri zbirke. Ne gre za matični zapis ali celotno besedilo knjig."
+          },
+          "by": "Karin Radovič, Università degli Studi di Udine",
+          "date": "2018 · Slovenistika in slavistika v zamejstvu"
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Istria settentrionale",
+          "en": "Northern Istria",
+          "sl": "Severna Istra"
+        },
+        "years": "1921",
+        "intro": {
+          "it": "Da adolescente Marija Franca andava con la sorella nei villaggi sopra Pinguente a raccogliere uova per il mercato di Trieste.",
+          "en": "As a teenager, Marija Franca went with her sister to villages above Buzet to collect eggs for the market in Trieste.",
+          "sl": "Kot najstnica je Marija Franca s sestro hodila po vaseh nad Buzetom in zbirala jajca za tržaško tržnico."
+        },
+        "text": {
+          "it": "Il punto indica la città sulla collina. Nelle interviste di Marija la zona di raccolta si estendeva ai villaggi intorno e sopra l’abitato. Le località delle singole fattorie restano da identificare.",
+          "en": "The marker identifies the hilltop town. In Marija’s interviews the collecting area extended into villages in the hills around it. The individual farms remain unidentified.",
+          "sl": "Točka označuje mesto na vzpetini. Marija je v pogovorih opisala vasi v hribih nad Buzetom, kjer je nabirala blago. Posamezne kmetije niso določene."
+        },
+        "people": [
+          "marija-franca"
+        ]
+      }
+    },
+    {
+      "id": "servola",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Servola"
+        },
+        {
+          "lang": "sl",
+          "name": "Škedenj"
+        },
+        {
+          "lang": "en",
+          "name": "Servola / Škedenj"
+        }
+      ],
+      "note": {
+        "it": "Il punto indica il Museo etnografico in via del Pane Bianco. È un riferimento per raggiungere il rione. L’ubicazione della casa di Giovanna Godina e i confini della particella Ograda richiedono altre fonti.",
+        "en": "The marker identifies the ethnographic museum on Via del Pane Bianco, a landmark for the neighbourhood. Locating Giovanna Godina’s house or the boundaries of the Ograda parcel requires further evidence.",
+        "sl": "Točka označuje etnografski muzej v ulici Via del Pane Bianco, ki obiskovalcu pomaga najti Škedenj. Za lego hiše Giovanne Godina in meje parcele Ograda bi potrebovali druge vire."
+      },
+      "sources": [
+        {
+          "title": "Cerca nella mappa. Museo etnografico di Servola",
+          "url": "https://patrimonioculturale.regione.fvg.it/cerca-nella-mappa/",
+          "by": "ERPAC · Regione autonoma Friuli Venezia Giulia",
+          "detail": {
+            "it": "Nella carta del patrimonio culturale, la scheda 440580 colloca il museo in via del Pane Bianco a 45,625569° N e 13,785618° E.",
+            "en": "Cultural heritage map record 440580 locates the museum in Via del Pane Bianco at 45.625569° N, 13.785618° E.",
+            "sl": "V zemljevidu kulturne dediščine zapis 440580 umešča muzej v ulico Via del Pane Bianco na 45,625569° s. š. in 13,785618° v. d."
+          }
+        },
+        {
+          "title": "Museo etnografico di Servola",
+          "url": "https://patrimonioculturale.regione.fvg.it/museo/?s_id=440580",
+          "by": "ERPAC · Regione autonoma Friuli Venezia Giulia",
+          "detail": {
+            "it": "La scheda regionale data l’apertura del museo al 22 giugno 1975.",
+            "en": "The regional record dates the opening of the museum to 22 June 1975.",
+            "sl": "Po podatkih deželnega kataloga so muzej odprli 22. junija 1975."
+          }
+        },
+        {
+          "title": "La tradizione del pane a Trieste e l’antico mestiere delle pancogole",
+          "url": "https://www.orioles.it/materiali/fuoco_lento.pdf#page=66",
+          "by": "Mara Rondi · fuocolento",
+          "detail": {
+            "it": "Pagina 66 del PDF. Sotto il testo compare il recto della tessera municipale n. 98 intestata a Giovanna Godina. La didascalia della rivista è esterna al modulo.",
+            "en": "PDF page 66. Below the article is the front of municipal card no. 98 issued to Giovanna Godina. The magazine caption is printed outside the form.",
+            "sl": "Na 66. strani datoteke PDF je pod člankom sprednja stran občinske izkaznice št. 98, izdane Giovanni Godina. Uredniški opis stoji zunaj obrazca."
+          },
+          "date": {
+            "it": "maggio 2011 · documento del 1921",
+            "en": "May 2011 · document from 1921",
+            "sl": "maj 2011 · dokument iz leta 1921"
+          }
+        },
+        {
+          "title": "Tržaški fotograf Mario Magajna",
+          "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_pahor_trzaski.pdf#page=9",
+          "by": "Živa Pahor · Mario Magajna · Etnolog",
+          "detail": {
+            "it": "Pagina a stampa 39, PDF 9. Nella parte in forma di intervista Magajna racconta perché tornò a Servola e propone un intervallo di anni a memoria.",
+            "en": "Printed page 39, PDF page 9. In the interview Magajna explains why he returned to the neighbourhood and gives an approximate date from memory.",
+            "sl": "Tiskana stran 39, v datoteki PDF stran 9. Magajna v pogovoru pove, zakaj se je vrnil v Škedenj, in po spominu oceni čas fotografiranja."
+          },
+          "date": "1997"
+        },
+        {
+          "title": "Archivio di Stato di Trieste, Catasto franceschino, 689 a 01: Mappa catastale del Comune di Servola, foglio I",
+          "url": "https://a4view.archiviodistatotrieste.it/patrimonio/7ba4a599-30c9-411a-92f0-c36670e001ff/689-a-01-mappa-catastale-del-comune-di-servola-foglio-i-1822-sec-xix-seconda-meta",
+          "by": "Archivio di Stato di Trieste",
+          "date": "Estremo remoto 1822; il catalogo estende la datazione alla seconda metà del XIX secolo",
+          "detail": {
+            "it": "Scheda e visualizzatore ufficiali. Un foglio, mappa censuaria originale, lingua italiana, scala 1:1440, con legenda. Il catalogo non indica un autore individuale. La riproduzione è consultabile sul sito dell’archivio; non viene incorporata perché la pagina dichiara protette le riproduzioni dei documenti.",
+            "en": "Official record and viewer. One sheet, original cadastral map, Italian, scale 1:1,440, with legend. The catalogue names no individual author. The scan can be consulted on the archive site; it is not embedded here because the site states that reproductions of archival documents are protected.",
+            "sl": "Uradni zapis in pregledovalnik. En list, izvirni katastrski zemljevid v italijanščini, merilo 1 : 1440, z legendo. Katalog ne navaja posameznega avtorja. Sken je dostopen na arhivskem spletišču; tukaj ni vdelan, ker spletišče navaja, da so reprodukcije arhivskega gradiva zaščitene."
+          }
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Trieste, rione di Servola",
+          "en": "Trieste / Trst, Servola / Škedenj district",
+          "sl": "Trst, Škedenj"
+        },
+        "years": "1822–1997",
+        "intro": {
+          "it": "Nello stesso rione una mappa catastale conserva il nome Ograda, una tessera documenta il lavoro di una panificatrice e un museo raccoglie gli attrezzi del mestiere.",
+          "en": "In the same neighbourhood a cadastral map preserves the name Ograda, a permit records a woman’s work as a baker and a museum keeps the tools of the trade.",
+          "sl": "V isti mestni četrti katastrska karta ohranja ime Ograda, občinska izkaznica priča o delu krušarice, v muzeju pa hranijo orodje za peko."
+        },
+        "text": {
+          "it": "Il punto indica il Museo etnografico in via del Pane Bianco. È un riferimento per raggiungere il rione. L’ubicazione della casa di Giovanna Godina e i confini della particella Ograda richiedono altre fonti.",
+          "en": "The marker identifies the ethnographic museum on Via del Pane Bianco, a landmark for the neighbourhood. Locating Giovanna Godina’s house or the boundaries of the Ograda parcel requires further evidence.",
+          "sl": "Točka označuje etnografski muzej v ulici Via del Pane Bianco, ki obiskovalcu pomaga najti Škedenj. Za lego hiše Giovanne Godina in meje parcele Ograda bi potrebovali druge vire."
+        },
+        "people": [
+          "giovanna-godina",
+          "mario-magajna"
+        ]
+      }
     }
   ],
   "storyPlaces": [

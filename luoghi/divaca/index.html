@@ -25,7 +25,7 @@
 
   <title>Divaccia · Tracce di confine</title>
   <link rel="icon" href="assets/segno.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="stile.css?v=7962dcdc4fa2">
+  <link rel="stylesheet" href="stile.css?v=c75cf7077c33">
 
 
 
@@ -86,7 +86,7 @@
   <main id="contenuto" tabindex="-1"><article class="wrap inner-page static-place-page" data-place-id="divaca">
     <nav class="crumbs" aria-label="Posizione"><a href="index.html">Atlante</a><span aria-hidden="true">/</span><a href="luoghi/index.html">Luoghi</a><span aria-hidden="true">/</span><span aria-current="page">Divaccia</span></nav>
     <div class="atlas-reader"><div><header class="essay-head"><p class="micro overline">Carso sloveno</p><h1 tabindex="-1">Divaccia</h1><p class="lead">Ida Kravanja nacque a Divaccia nel 1907. In paese la mostra a lei dedicata segue la carriera internazionale dell’attrice che il pubblico conobbe come Ita Rina.</p></header>
-      <figure class="document-plate place-archive-image"><a class="plate-image" href="assets/divaccia-museo-2013.webp"><img src="assets/divaccia-museo-2013-600.webp" srcset="assets/divaccia-museo-2013-600.webp 600w, assets/divaccia-museo-2013.webp 1502w" sizes="(max-width: 720px) calc(100vw - 2rem), 48rem" width="1502" height="1127" loading="lazy" decoding="async" alt="La facciata in pietra della casa Škratelj a Divaccia, con due alti comignoli e il balcone in legno scuro."></a><figcaption><strong>La casa Škratelj a Divaccia</strong> · <span>Ric18Ek, 18 ottobre 2013. La casa Škratelj a Divaccia ospita la mostra su Ita Rina. Fotografia ridimensionata per l’atlante.</span><small> · <a href="https://commons.wikimedia.org/wiki/File:Traditional_countryside_house,_Diva%C4%8Da.jpg">Scheda d’archivio e diritti</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption></figure>
+      <figure class="document-plate place-archive-image"><a class="plate-image" href="assets/divaccia-museo-2013.webp" data-local-photo data-title="La facciata in pietra della casa Škratelj a Divaccia, con due alti comignoli e il balcone in legno scuro." aria-label="Apri immagine a dimensione naturale"><img src="assets/divaccia-museo-2013-600.webp" width="1502" height="1127" loading="lazy" decoding="async" alt="La facciata in pietra della casa Škratelj a Divaccia, con due alti comignoli e il balcone in legno scuro."><span class="plate-action">Apri immagine a dimensione naturale</span></a><figcaption><strong>La casa Škratelj a Divaccia</strong> · <span>Ric18Ek, 18 ottobre 2013. La casa Škratelj a Divaccia ospita la mostra su Ita Rina. Fotografia ridimensionata per l’atlante.</span><small> · <a href="https://commons.wikimedia.org/wiki/File:Traditional_countryside_house,_Diva%C4%8Da.jpg">Scheda d’archivio e diritti</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption></figure>
       <section class="essay-section"><h2>1907–2013 · Cinema e memoria</h2><p>Per trovare il museo si cerca la casa Škratelj, in Kraška cesta 26. La mostra su Ita Rina aprì nel 1998. Il museo nella sua forma attuale fu inaugurato nel 2011, dopo il restauro del complesso. La pubblicazione dell’istituto di tutela dà un altro riferimento per la nascita di Ida, l’indirizzo storico «Divača 9».</p></section>
       <section class="place-bibliography"><h2>Fonti e bibliografia</h2><ul class="static-references"><li><a translate="no" href="https://www.muzejdivaca.si/o_muzeju/zgodovina/">Zgodovina · Muzej slovenskih filmskih igralcev</a> · <span translate="no">Slovenska kinoteka</span></li>
 <li><a translate="no" href="https://ojs.zrc-sazu.si/sms/article/download/1656/1401/4356#page=10">Triglavca, kraj češčenja plodnosti. Poizkus etimologije Divače</a> · <span translate="no">Ladislav Placer · Studia mythologica Slavica</span> · <span>2010</span></li>
@@ -102,11 +102,24 @@
     <div class="wrap foot-inner">
       <a href="index.html" class="foot-brand"><img src="assets/segno.svg" alt="" width="25" height="25">Tracce di confine</a>
       <span>Atlante storico e documentario</span>
-      <button type="button" data-reference="credits">Crediti e riproduzioni</button>
+      <a class="foot-credits-link" href="crediti-riproduzioni/index.html" data-credit-link="yes">Crediti e riproduzioni</a>
     </div>
   </footer>
 
 
 
+<dialog id="plate-viewer" aria-labelledby="plate-title">
+    <div class="viewer-bar"><h2 id="plate-title"></h2>
+      <button type="button" class="viewer-close">Chiudi<span class="sr-only"> e torna alla lettura</span></button>
+    </div>
+    <div class="viewer-interior">
+      <div class="viewer-tools"><p class="viewer-help" hidden>Scorri l’immagine per esplorarla.</p><button type="button" class="viewer-zoom" aria-pressed="false" aria-controls="plate-stage">Dettaglio 2×</button></div>
+      <div class="viewer-stage" id="plate-stage" tabindex="0" role="region" aria-label="Immagine ingrandita. Con il dettaglio attivo puoi scorrere in tutte le direzioni."><img alt=""><div class="map-hotspots" hidden></div></div>
+      <p class="viewer-status" role="status" hidden></p>
+      <p class="viewer-caption"></p>
+      <nav class="viewer-places" aria-label="Luoghi della carta" hidden></nav>
+    </div>
+  </dialog>
+<script defer src="local-photo-viewer.js?v=91db6a9cc51f"></script>
 </body>
 </html>

@@ -440,6 +440,9 @@ def localized(source,lang,page,base,table):
     doc=html.fromstring(source,parser=html.HTMLParser(encoding='utf-8'))
     restore_editorial_values(doc)
     doc.set('lang',lang)
+    if page == 'crediti-riproduzioni/index.html':
+        rows = read_json(SITE / 'edizioni/crediti-riproduzioni.json')
+        table = {**table, **{norm(row['it']): row[lang] for row in rows}}
     locbase=posixpath.join('' if lang=='it' else lang,base)
     posters=localized_posters(lang)
     for link in doc.xpath('//header//nav[@aria-label="Navigazione principale"]/a[@href]'):
@@ -471,6 +474,9 @@ def localized(source,lang,page,base,table):
         if source_lang := node.get('data-quote-reading'):
             if source_lang == lang: node.set('hidden','')
             else: node.attrib.pop('hidden',None)
+        if tag == 'a' and node.get('data-credit-link') == 'yes':
+            target = posixpath.join('' if lang == 'it' else lang, 'crediti-riproduzioni/index.html')
+            node.set('href', relative(target, locbase or '.'))
         if percent := node.get('data-table-percent'):
             node.text = (percent if lang == 'en' else percent.replace('.', ',')) + '%'
         if tag == 'img' and (edition_image := node.get('data-edition-src-' + lang)):

@@ -16,6 +16,7 @@ const ARCHIVAL_PLACE_IMAGES = Object.freeze({
   breginj: {guide:"terremoto-breginj.json"},
   divaca: {guide:"ita-rina.json"},
   isola: {guide:"isola-marija-stibilj.json"},
+  servola: {guide:"servola-donne-del-pane.json"},
   pola: {guide:"bambini-esuli-di-pola.json"},
   grado: {guide:"grado-profughi.json"},
   gorizia: {guide:"abitare.json", width:1250, height:938},
@@ -71,9 +72,6 @@ function archivalImageFor(id, guideImages, plates, sources, interfaceTranslation
 
 function archiveImageMarkup(image, escapeHtml) {
   if (!image) return "";
-  const widths = image.smallSrc !== image.src && image.smallWidth < image.originalWidth
-    ? ` srcset="${escapeHtml(image.smallSrc)} ${image.smallWidth}w, ${escapeHtml(image.src)} ${image.originalWidth}w" sizes="(max-width: 720px) calc(100vw - 2rem), 48rem"`
-    : "";
   const title = typeof image.title === "object" ? image.title.it : image.title;
   const caption = typeof image.caption === "object" ? image.caption.it : image.caption;
   const alt = typeof image.alt === "object" ? image.alt.it : image.alt;
@@ -82,7 +80,7 @@ function archiveImageMarkup(image, escapeHtml) {
   const license = rights === "Public Domain" ? "Pubblico dominio" : rights || "Diritti dichiarati nella scheda";
   const titleMarkup = title ? `<strong>${escapeHtml(title)}</strong> · ` : "";
   const captionMarkup = caption ? `<span>${escapeHtml(caption)}</span> ` : "";
-  return `<figure class="document-plate place-archive-image"><a class="plate-image" href="${escapeHtml(image.src)}"><img src="${escapeHtml(image.smallSrc)}"${widths} width="${image.originalWidth}" height="${image.originalHeight}" loading="lazy" decoding="async" alt="${escapeHtml(alt)}"></a><figcaption>${titleMarkup}${captionMarkup}<span>${escapeHtml(credit)}</span><small> · <a href="${escapeHtml(image.url)}">Scheda d’archivio e diritti</a> · <a href="${escapeHtml(image.licenseUrl)}">${escapeHtml(license)}</a></small></figcaption></figure>`;
+  return `<figure class="document-plate place-archive-image"><a class="plate-image" href="${escapeHtml(image.src)}" data-local-photo data-title="${escapeHtml(alt)}" aria-label="Apri immagine a dimensione naturale"><img src="${escapeHtml(image.smallSrc)}" width="${image.originalWidth}" height="${image.originalHeight}" loading="lazy" decoding="async" alt="${escapeHtml(alt)}"><span class="plate-action">Apri immagine a dimensione naturale</span></a><figcaption>${titleMarkup}${captionMarkup}<span>${escapeHtml(credit)}</span><small> · <a href="${escapeHtml(image.url)}">Scheda d’archivio e diritti</a> · <a href="${escapeHtml(image.licenseUrl)}">${escapeHtml(license)}</a></small></figcaption></figure>`;
 }
 
 function sourceMarkup(records, escapeHtml) {
@@ -142,14 +140,6 @@ function mapContext(record, context, escapeHtml) {
   if (record.mapHref) {
     return `<p><a class="text-action" href="${escapeHtml(record.mapHref)}">Trova il luogo sulla carta dell’itinerario</a></p>`;
   }
-  if (id === "servola") {
-    return `<p>Il punto di Trieste indica la città, non localizza il rione di Servola né il fondo Ograda.</p>
-      <p><a class="text-action" href="index.html#carta/luoghi/trieste">Trieste sulla carta, come contesto urbano</a></p>`;
-  }
-  if (id === "gracischie" || id === "pinguente") {
-    return `<p>Le carte dell’atlante non hanno un segnaposto dedicato per questa località.</p>
-      <p><a class="text-action" href="index.html#vite/istria-quarnaro">Vista d’Istria e Quarnaro per il contesto regionale</a></p>`;
-  }
   if (id === "vienna" || id === "el-shatt") {
     return `<p>Questo luogo è fuori dalle tre viste cartografiche dell’atlante.</p>
       <p><a class="text-action" href="index.html#carta">Apri le carte dell’Adriatico orientale</a></p>`;
@@ -178,7 +168,7 @@ function socialShell(template, {baseHref, canonical, title, description, main, e
     ...imageMetadata,
     `<meta name="description" content="${escapeHtml(description)}">`,
   ].join("\n  ");
-  return template
+  let page = template
     .replace(/<link rel="canonical" href="[^"]*">/g, "")
     .replace(/<base href="[^"]*">/g, "")
     .replace(/<meta (?:property="og:[^"]+"|name="twitter:[^"]+")[^>]*>\s*/g, "")
@@ -194,6 +184,11 @@ function socialShell(template, {baseHref, canonical, title, description, main, e
     .replace(/\s*<noscript>[\s\S]*?<\/noscript>/g, "")
     .replace('<main id="contenuto" tabindex="-1"></main>', main)
     .replace(/[ \t]+$/gm, "");
+  if (!main.includes('data-local-photo')) return page;
+  const dialog = template.match(/<dialog id="plate-viewer"[\s\S]*?<\/dialog>/)?.[0];
+  if (!dialog) throw new Error("The place image viewer needs the shared plate dialog");
+  const viewer = dialog.replace('<span data-icon="close"></span>', "") + '\n<script defer src="local-photo-viewer.js"></script>';
+  return page.replace('</body>', `${viewer}\n</body>`);
 }
 
 function pageFor(template, rootAddress, record, context, escapeHtml) {
@@ -300,20 +295,16 @@ export async function staticPlacePages({template,rootAddress,site,places,people,
         if (!source) throw new Error(`Missing place reference ${ref} (${id})`);
         return source;
       });
-    } else if (id === "servola") {
-      const chapters = new Map((research.chapters || []).map(chapter => [chapter.id,chapter]));
-      const mapChapter = chapters.get("ograda-na-karti");
-      const propertyChapter = chapters.get("ograda-muro");
-      if (!mapChapter || !propertyChapter) throw new Error("The Servola guide no longer has the Ograda chapters");
-      record = {
-        id,name:"Servola",contextLabel:"Luogo descritto in uno studio d’archivio",description:research.intro.it,
-        sections:[mapChapter,propertyChapter].map(chapter => ({title:chapter.title.it,paragraphs:[...(chapter.paragraphs || []).slice(0,2).map(paragraph => paragraph.it)]})),
-      };
-      refs = [mapChapter.sources,propertyChapter.sources].flat().filter(Boolean);
+      if (id === "servola") {
+        const cadastral = research.chapters.filter(chapter => ["ograda-na-karti","ograda-muro"].includes(chapter.id));
+        if (cadastral.length !== 2) throw new Error("Missing cadastral sources for Servola");
+        for (const chapter of cadastral) {
+          record.sections.push({title:chapter.title.it,paragraphs:chapter.paragraphs.slice(0,2).map(paragraph => paragraph.it)});
+          refs.push(...chapter.sources);
+        }
+      }
     } else {
       const details = {
-        gracischie:{person:"marija-franca",section:0,name:"Gracischie"},
-        pinguente:{person:"marija-franca",section:1,name:"Pinguente"},
         vienna:{person:"max-fabiani",section:0,name:"Vienna"},
       }[id];
       if (details) {

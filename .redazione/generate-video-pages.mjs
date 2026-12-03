@@ -400,7 +400,7 @@ function pageFooter({ article }) {
   const catalogHref = article ? "../index.html" : "index.html";
   return `<footer class="page-foot"><div class="wrap foot-inner">
     <a href="${root}#inizio" class="foot-brand"><img src="${article ? "../../assets/segno.svg" : "../assets/segno.svg"}" alt="" width="25" height="25">Tracce di confine</a>
-    <span>Atlante storico e documentario</span><a class="foot-return" href="${catalogHref}">${article ? "Tutti i film" : "Apri la videoteca"}</a>
+    <span>Atlante storico e documentario</span><a class="foot-return" href="${catalogHref}">${article ? "Tutti i film" : "Apri la videoteca"}</a><a class="foot-credits-link" href="${article ? "../../crediti-riproduzioni/index.html" : "../crediti-riproduzioni/index.html"}" data-credit-link="yes">Crediti e riproduzioni</a>
   </div></footer>`;
 }
 

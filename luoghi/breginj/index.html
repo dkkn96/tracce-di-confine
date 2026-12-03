@@ -25,7 +25,7 @@
 
   <title>Bergogna · Tracce di confine</title>
   <link rel="icon" href="assets/segno.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="stile.css?v=7962dcdc4fa2">
+  <link rel="stylesheet" href="stile.css?v=c75cf7077c33">
 
 
 
@@ -86,7 +86,7 @@
   <main id="contenuto" tabindex="-1"><article class="wrap inner-page static-place-page" data-place-id="breginj">
     <nav class="crumbs" aria-label="Posizione"><a href="index.html">Atlante</a><span aria-hidden="true">/</span><a href="luoghi/index.html">Luoghi</a><span aria-hidden="true">/</span><span aria-current="page">Bergogna</span></nav>
     <div class="atlas-reader"><div><header class="essay-head"><p class="micro overline">Valle dell’Isonzo</p><h1 tabindex="-1">Bergogna</h1><p class="lead">Zdravko Mazora aveva dieci anni durante il terremoto. Suo padre Valentin ricordò la fretta di lasciare la casa danneggiata e la vita nella nuova abitazione.</p></header>
-      <figure class="document-plate place-archive-image"><a class="plate-image" href="assets/breginj-centro-2026.webp"><img src="assets/breginj-centro-2026-600.webp" srcset="assets/breginj-centro-2026-600.webp 600w, assets/breginj-centro-2026.webp 1600w" sizes="(max-width: 720px) calc(100vw - 2rem), 48rem" width="1600" height="1065" loading="lazy" decoding="async" alt="Case del nucleo storico di Bergogna, il campanile e i versanti boscosi sullo sfondo, luglio 2026."></a><figcaption><strong>Il centro storico di Bergogna nel 2026</strong> · <span>Il centro storico di Bergogna fotografato il 21 luglio 2026, cinquant’anni dopo il terremoto. Lan G., Stari del Breginja.</span><small> · <a href="https://commons.wikimedia.org/wiki/File:Stari_del_Breginja.jpg">Scheda d’archivio e diritti</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption></figure>
+      <figure class="document-plate place-archive-image"><a class="plate-image" href="assets/breginj-centro-2026.webp" data-local-photo data-title="Case del nucleo storico di Bergogna, il campanile e i versanti boscosi sullo sfondo, luglio 2026." aria-label="Apri immagine a dimensione naturale"><img src="assets/breginj-centro-2026-600.webp" width="1600" height="1065" loading="lazy" decoding="async" alt="Case del nucleo storico di Bergogna, il campanile e i versanti boscosi sullo sfondo, luglio 2026."><span class="plate-action">Apri immagine a dimensione naturale</span></a><figcaption><strong>Il centro storico di Bergogna nel 2026</strong> · <span>Il centro storico di Bergogna fotografato il 21 luglio 2026, cinquant’anni dopo il terremoto. Lan G., Stari del Breginja.</span><small> · <a href="https://commons.wikimedia.org/wiki/File:Stari_del_Breginja.jpg">Scheda d’archivio e diritti</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption></figure>
       <section class="essay-section"><h2>1976–1977 · Terremoto e ricostruzione</h2><p>Nelle fonti slovene il paese di Bergogna compare come «Breginj». Il punto è presso il margine nord della carta e indica la località, non una casa precisa o il centro storico precedente al terremoto. Le fonti distinguono la ricognizione dei danni, gli atti della ricostruzione e i ricordi dei residenti.</p></section>
       <section class="place-bibliography"><h2>Fonti e bibliografia</h2><ul class="static-references"><li><a translate="no" href="https://www.geonames.org/3203471/breginj.html">Breginj · GeoNames 3203471</a> · <span translate="no">GeoNames</span></li>
 <li><a translate="no" href="https://www.sistory.si/media/legacy/publikacije/36001-37000/36057/Goriska-1910.html">Goriska (1910) · Breginj / Bergogna</a> · <span translate="no">Goriška statistika · Sistory</span> · <span>Repertorio storico, 1910</span></li></ul></section></div><aside class="article-related">
@@ -101,11 +101,24 @@
     <div class="wrap foot-inner">
       <a href="index.html" class="foot-brand"><img src="assets/segno.svg" alt="" width="25" height="25">Tracce di confine</a>
       <span>Atlante storico e documentario</span>
-      <button type="button" data-reference="credits">Crediti e riproduzioni</button>
+      <a class="foot-credits-link" href="crediti-riproduzioni/index.html" data-credit-link="yes">Crediti e riproduzioni</a>
     </div>
   </footer>
 
 
 
+<dialog id="plate-viewer" aria-labelledby="plate-title">
+    <div class="viewer-bar"><h2 id="plate-title"></h2>
+      <button type="button" class="viewer-close">Chiudi<span class="sr-only"> e torna alla lettura</span></button>
+    </div>
+    <div class="viewer-interior">
+      <div class="viewer-tools"><p class="viewer-help" hidden>Scorri l’immagine per esplorarla.</p><button type="button" class="viewer-zoom" aria-pressed="false" aria-controls="plate-stage">Dettaglio 2×</button></div>
+      <div class="viewer-stage" id="plate-stage" tabindex="0" role="region" aria-label="Immagine ingrandita. Con il dettaglio attivo puoi scorrere in tutte le direzioni."><img alt=""><div class="map-hotspots" hidden></div></div>
+      <p class="viewer-status" role="status" hidden></p>
+      <p class="viewer-caption"></p>
+      <nav class="viewer-places" aria-label="Luoghi della carta" hidden></nav>
+    </div>
+  </dialog>
+<script defer src="local-photo-viewer.js?v=91db6a9cc51f"></script>
 </body>
 </html>

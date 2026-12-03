@@ -175,8 +175,7 @@ function plateFigure(id) {
   const item = plates[id];
   const credit = `<span>${escapeText(item.caption)}</span><small>${plateCredit(item)}</small>`;
   const imageSrc = item.previewSrc || item.src;
-  const imageSet = item.previewSrc ? ` srcset="${escapeText(item.previewSrc)} ${item.previewWidth || Math.min(item.width,750)}w, ${escapeText(item.src)} ${item.width}w" sizes="(max-width:760px) 100vw, 58vw"` : "";
-  const image = `<img src="${imageSrc}"${imageSet} width="${item.width}" height="${item.height}" alt="${escapeText(item.alt)}" decoding="async">`;
+  const image = `<img src="${imageSrc}" width="${item.width}" height="${item.height}" alt="${escapeText(item.alt)}" loading="lazy" decoding="async">`;
   return `<figure class="document-plate">
     <div class="plate-image">
       ${image}
@@ -479,6 +478,13 @@ const stage = viewer.querySelector(".viewer-stage");
 const viewerImage = stage.querySelector("img");
 const viewerZoom = viewer.querySelector(".viewer-zoom");
 const viewerClose = viewer.querySelector(".viewer-close");
+const viewerPhotoMessages = {
+  it:{full:"Leggi a piena risoluzione",fit:"Adatta allo schermo",help:"L’immagine è mostrata alle dimensioni originali. Scorri in orizzontale o in verticale per esplorarla.",stage:"Immagine alle dimensioni originali. Scorri in orizzontale o in verticale per esplorarla."},
+  en:{full:"View at full resolution",fit:"Fit to screen",help:"The image is shown at its original dimensions. Scroll horizontally or vertically to explore it.",stage:"Image at its original dimensions. Scroll horizontally or vertically to explore it."},
+  sl:{full:"Prikaži v polni ločljivosti",fit:"Prilagodi zaslonu",help:"Slika je prikazana v izvirnih merah. Za ogled se pomikajte vodoravno ali navpično.",stage:"Slika v izvirnih merah. Za ogled se pomikajte vodoravno ali navpično."}
+};
+const viewerPhotoText = viewerPhotoMessages[document.documentElement.lang] || viewerPhotoMessages.it;
+const initialViewerStageLabel = stage.getAttribute("aria-label") || viewerPhotoText.stage;
 let plateTrigger;
 const mapHotspots = stage.querySelector(".map-hotspots");
 function positionMapLinks() {
@@ -499,20 +505,25 @@ function satellitePlaceInRoute() {
   return route === "luoghi" ? section : place;
 }
 function setPlateZoom(enlarged) {
+  const displayed = plateTrigger && plates[plateTrigger.dataset.openPlate];
+  const showingMap = displayed === plates.atlas;
   if (enlarged) {
     const item = plates[plateTrigger.dataset.openPlate];
-    const fittedWidth = Math.min(stage.clientWidth,stage.clientHeight * item.width / item.height);
-    const detailWidth = item.nativeZoom ? Math.max(fittedWidth * 1.5, item.width) : fittedWidth * 2;
-    stage.style.setProperty("--detail-width",Math.round(detailWidth) + "px");
-    stage.style.setProperty("--detail-height",stage.clientHeight + "px");
+    const naturalWidth = viewerImage.naturalWidth || item.width;
+    const naturalHeight = viewerImage.naturalHeight || item.height;
+    stage.style.setProperty("--detail-width",naturalWidth + "px");
+    stage.style.setProperty("--detail-height",Math.min(naturalHeight,Math.round(window.innerHeight * .58)) + "px");
+    if (!showingMap) stage.setAttribute("aria-label",`${viewerPhotoText.stage} ${naturalWidth} × ${naturalHeight} px.`);
+  } else if (!showingMap) {
+    stage.setAttribute("aria-label",initialViewerStageLabel);
   }
-  viewer.querySelector(".viewer-help").hidden = !enlarged;
+  const help = viewer.querySelector(".viewer-help");
+  help.hidden = !enlarged;
+  if (!showingMap) help.textContent = viewerPhotoText.help;
   viewerZoom.setAttribute("aria-pressed",String(enlarged));
   stage.classList.toggle("is-detail",enlarged);
   positionMapLinks();
-  const showingMap = plateTrigger && plates[plateTrigger.dataset.openPlate] === plates.atlas;
-  const displayed = plateTrigger && plates[plateTrigger.dataset.openPlate];
-  if (displayed?.nativeZoom) viewerZoom.textContent = enlarged ? "Adatta allo schermo" : "Leggi a piena risoluzione";
+  if (!showingMap) viewerZoom.textContent = enlarged ? viewerPhotoText.fit : viewerPhotoText.full;
   if (enlarged && showingMap) {
     const place = satellitePlaceInRoute();
     const spot = satelliteMap.spots.find(spot => spot.id === place) || satelliteMap.spots.find(spot => spot.id === "trieste");
@@ -532,8 +543,8 @@ function openPlate(button) {
   plateTrigger = button;
   const isMap = item === plates.atlas;
   viewer.classList.toggle("map-viewer",isMap);
-  viewer.querySelector(".viewer-help").textContent = isMap ? "Scorri la veduta. I nomi aprono le schede dei luoghi." : "Scorri l’immagine per esplorarla.";
-  viewerZoom.textContent = isMap ? "Leggi i toponimi" : "Dettaglio 2×";
+  viewer.querySelector(".viewer-help").textContent = isMap ? "Scorri la veduta. I nomi aprono le schede dei luoghi." : viewerPhotoText.help;
+  viewerZoom.textContent = isMap ? "Leggi i toponimi" : viewerPhotoText.full;
   const placesNav = viewer.querySelector(".viewer-places");
   placesNav.hidden = !isMap;
   mapHotspots.innerHTML = isMap ? satelliteLabels(satellitePlaceInRoute()) : "";
@@ -568,7 +579,9 @@ function openPlate(button) {
   document.documentElement.classList.add("dialog-open");
   viewerClose.focus({preventScroll:true});
 }
-viewerZoom.addEventListener("click",() => setPlateZoom(viewerZoom.getAttribute("aria-pressed") !== "true"));
+viewerZoom.addEventListener("click",() => {
+  if (plateTrigger) setPlateZoom(viewerZoom.getAttribute("aria-pressed") !== "true");
+});
 viewerClose.addEventListener("click",() => viewer.close());
 viewer.addEventListener("close",() => {
   document.documentElement.classList.toggle("dialog-open",reference.open);

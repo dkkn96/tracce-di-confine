@@ -14,7 +14,7 @@ DATA = SITE / "edizioni/ricerche"
 BASE = "https://dkkn96.github.io/tracce-di-confine/"
 GROUPS = {
     "Famiglie e spostamenti": ("bambini-esuli-di-pola", "gorizia-buenos-aires", "terremoto-breginj", "grado-profughi", "padriciano", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
-    "Lavoro e città": ("magajna-sciopero-primorski", "giro-pieris-1946", "isola-marija-stibilj", "narodni-dom", "pola-tempio-augusto-dopoguerra", "zara-in-fotografia", "operai-in-jugoslavia", "buccari-nuvole-e-terremoti", "scienza-sul-confine", "atelier-wulz", "trieste-e-le-maree", "gorizia-in-volo", "pescatori-del-carso", "tabacco-adriatico", "saline-di-pirano", "corso-9", "savrinke", "servola", "ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
+    "Lavoro e città": ("servola-donne-del-pane", "anita-pittoni", "magajna-sciopero-primorski", "giro-pieris-1946", "isola-marija-stibilj", "narodni-dom", "pola-tempio-augusto-dopoguerra", "zara-in-fotografia", "operai-in-jugoslavia", "buccari-nuvole-e-terremoti", "scienza-sul-confine", "atelier-wulz", "trieste-e-le-maree", "gorizia-in-volo", "pescatori-del-carso", "tabacco-adriatico", "ferrovia", "saline-di-pirano", "corso-9", "savrinke", "servola", "san-giovanni", "miniere", "porti", "budapest"),
     "Scuola e lingue": ("ita-rina", "pola-in-un-disco", "cecilia-seghizzi", "ana-vidovic-anka-i-stanko", "rovigno-canti-1877", "tomizza-e-materada", "carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
     "Guerra e persecuzioni": ("ospedale-franja", "rom-sinti-confine", "fiume-1813", "persecuzioni", "el-shatt"),
     "Leggere le fonti": ("una-piazza-due-stati", "versi-memorie-disegni", "censimento-1910", "confronti", "trattati", "archivi", "nomi", "lessico"),
@@ -22,6 +22,8 @@ GROUPS = {
 ORDER = [slug for group in GROUPS.values() for slug in group]
 FEATURED = ("giro-pieris-1946", "gorizia-buenos-aires", "censimento-1910", "bambini-esuli-di-pola")
 HOME = {
+    "servola-donne-del-pane": ("1860–1997", "Servola", "assets/servola-wulz-recto-480.webp"),
+    "anita-pittoni": ("1928–1954", "Trieste", "assets/illustrazioni/anita-pittoni-480.webp"),
     "ita-rina": ("1926–1929", "Divaccia", "assets/divaccia-museo-2013-600.webp"),
     "magajna-sciopero-primorski": ("1950–1977", "Trieste", "assets/teatro-sloveno-legge-1976-620.webp"),
     "giro-pieris-1946": ("1946", "Pieris e Trieste", "assets/montebello-2007-620.webp"),
@@ -97,7 +99,7 @@ PLACE_LABELS["padriciano"] = "Padriciano / Padriče"
 PLACE_LABELS["sebenico"] = "Sebenico / Šibenik"
 PLACE_LABELS["breginj"] = "Bergogna"
 PLACE_LABELS["divaca"] = "Divaccia"
-PLACE_LABELS["pieris"] = "Pieris"
+PLACE_LABELS.update({"pieris": "Pieris", "servola": "Servola", "gracischie": "Gracischie", "pinguente": "Pinguente"})
 LANGS = {"it":"Italiano","sl":"Slovenščina","hr":"Hrvatski","de":"Deutsch","en":"English","es":"Español","la":"Latina","fur":"Furlan","vec":"Vèneto","hu":"Magyar","ruo":"Vlaški / Žejanski","ar":"العربية"}
 PUBLISHERS = {"gazzettaufficiale.it":"Gazzetta Ufficiale", "treaties.un.org":"United Nations Treaty Collection", "digitallibrary.un.org":"United Nations Digital Library", "doi.org":"Benedetto Zaccaria · Cold War History"}
 DATES = {"gazzettaufficiale.it/eli/gu/1920":"1920", "gazzettaufficiale.it/eli/gu/1947":"1947", "080000028028c6f9":"1947", "080000028014704f":"1954", "record/593473":"1954", "08000002800cda20":"1975–1977", "10.1080/14682745":"2019–2020"}
@@ -287,7 +289,7 @@ def shell(data, content):
 {content}
 {citation}
 <footer class="study-footer">{a("../index.html#ricerche","Altri percorsi di ricerca")}{a("../../index.html#fonti","Fonti e bibliografia dell’atlante")}</footer></main>
-<footer class="page-foot"><div class="wrap foot-inner"><a class="foot-brand" href="../../index.html">Tracce di confine</a><span>Atlante storico e documentario</span></div></footer></body></html>
+<footer class="page-foot"><div class="wrap foot-inner"><a class="foot-brand" href="../../index.html">Tracce di confine</a><span>Atlante storico e documentario</span><a class="foot-credits-link" href="../../crediti-riproduzioni/index.html" data-credit-link="yes">Crediti e riproduzioni</a></div></footer></body></html>
 '''
 
 def journey_map(journey):

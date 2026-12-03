@@ -78,7 +78,9 @@ function stillImage(id) {
   const object = plates[id];
   if (!object?.src?.startsWith("assets/")) return "";
   const license = object.license ? ` · <a href="${escapeHtml(object.license.url)}">${escapeHtml(object.license.label)}</a>` : "";
-  return `<figure class="document-plate"><a href="${escapeHtml(object.src)}"><img src="${escapeHtml(object.src)}" width="${Number(object.width)}" height="${Number(object.height)}" alt="${escapeHtml(object.alt)}"></a><figcaption>${escapeHtml(object.caption)} <a href="${escapeHtml(object.url)}">${escapeHtml(object.credit)}</a>${license}</figcaption></figure>`;
+  const imageSrc = [object.previewSrc, object.preview?.src, object.thumb].find(src => src?.startsWith("assets/")) || object.src;
+  const alt = object.alt || object.title || "Fotografia d’archivio";
+  return `<figure class="document-plate"><a class="plate-image" href="${escapeHtml(object.src)}" data-local-photo data-title="${escapeHtml(alt)}" aria-label="Apri immagine a dimensione naturale"><img src="${escapeHtml(imageSrc)}" width="${Number(object.width)}" height="${Number(object.height)}" loading="lazy" decoding="async" alt="${escapeHtml(alt)}"><span class="plate-action">Apri immagine a dimensione naturale</span></a><figcaption>${escapeHtml(object.caption)} <a href="${escapeHtml(object.url)}">${escapeHtml(object.credit)}</a>${license}</figcaption></figure>`;
 }
 
 function staticPlayer(source) {
@@ -138,7 +140,7 @@ function documentFor(id, person) {
     meta("og:title",title), meta("og:description",person.teaser), meta("og:image",image),
      meta("og:image:alt",imageAlt)
   ].map(item=>"  "+item).join("\n");
-  return html.replace('<html lang="it">','<html lang="it" data-story="'+escapeHtml(id)+'">')
+  let page = html.replace('<html lang="it">','<html lang="it" data-story="'+escapeHtml(id)+'">')
     .replace('<meta charset="utf-8">','<meta charset="utf-8">\n  <base href="../../index.html">\n  <link rel="canonical" href="'+canonical+'">')
     .replace(/^\s*<meta property="og:[^\n]*\n?/gm,"")
     .replace('  <meta name="viewport"',metadata+'\n  <meta name="viewport"')
@@ -146,6 +148,8 @@ function documentFor(id, person) {
     .replace(/<title>[^<]*<\/title>/, '<title>'+escapeHtml(title)+'</title>')
     .replace('<main id="contenuto" tabindex="-1"></main>', '<main id="contenuto" tabindex="-1">'+staticArticle(id,person,canonical)+'</main>')
     .replace(/  <noscript>[\s\S]*?<\/noscript>/, "");
+  if (page.includes("data-local-photo")) page = page.replace("</body>", '<script defer src="local-photo-viewer.js"></script>\n</body>');
+  return page;
 }
 
 const chronologyFolder = path.join(output,"cronologia");

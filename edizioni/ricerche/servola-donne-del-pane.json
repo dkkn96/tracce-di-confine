@@ -1,0 +1,623 @@
+{
+  "id": "servola-donne-del-pane",
+  "publishedOn": "2026-12-03",
+  "title": {
+    "it": "Il pane di Servola, dal forno alla città",
+    "en": "Bread from Servola / Škedenj, from oven to city",
+    "sl": "Škedenjski kruh na poti od peči do mesta"
+  },
+  "intro": {
+    "it": "Su una tessera comunale del 1921 è rimasto il nome di una delle donne che vendevano il pane di Servola a Trieste. Un fotografo tornato a osservare la cottura e una cucina ricostruita insieme alle panificatrici permettono di seguire il lavoro che quel permesso riassumeva in una parola.",
+    "en": "A municipal permit from 1921 names one of the women who sold bread from Servola / Škedenj in Trieste / Trst. A photographer’s return visit at baking time and a museum kitchen built with the bakers’ help let us follow the work behind the single word on the card.",
+    "sl": "Na občinski izkaznici iz leta 1921 je ohranjeno ime ene od žensk, ki so v Trstu prodajale škedenjski kruh. Fotograf se je pozneje vrnil ob uri peke, v muzeju pa so s pomočjo krušaric postavili kuhinjo. Tako je mogoče slediti delu, ki je na izkaznici zajeto v eni besedi."
+  },
+  "chapters": [
+    {
+      "id": "tessera-98-giovanna-godina",
+      "placeId": "servola",
+      "years": "1860–1921",
+      "people": [
+        "giovanna-godina"
+      ],
+      "title": {
+        "it": "Giovanna Godina, tessera numero 98",
+        "en": "Giovanna Godina, card number 98",
+        "sl": "Giovanna Godina in izkaznica št. 98"
+      },
+      "paragraphs": [
+        {
+          "it": "Sulla tessera n. 98, accanto alla parola «professione», un impiegato scrisse «pancogola». Era il maggio 1921. Il Municipio di Trieste autorizzava Giovanna Godina, residente a Servola, a vendere il pane «uso Servola». La riproduzione pubblicata nel 2011 conserva la scrittura a mano, il numero e il timbro municipale.",
+          "en": "In May 1921 a clerk filled in the occupation on card no. 98 with the word pancogola. The municipality of Trieste / Trst was authorising Giovanna Godina, a resident of Servola / Škedenj, to sell bread made in the local style. The copy published in 2011 preserves the handwriting, the number and the municipal stamp.",
+          "sl": "Maja 1921 je uradnik na izkaznico št. 98 v rubriko za poklic vpisal »pancogola«. Tržaška občina je z njo Giovanni Godina, prebivalki Škednja, dovolila prodajo škedenjskega kruha. Na reprodukciji iz leta 2011 so vidni rokopis, številka in občinski žig."
+        },
+        {
+          "it": "Le donne impastavano e cuocevano in casa. Di primo mattino portavano le bighe in città in ceste, anche a dorso d’asino, e le vendevano in spazi assegnati. Il museo ricorda uno di questi luoghi in via del Pane, nella città vecchia. La tessera dice chi aveva il permesso di esercitare quel commercio. Su quanto vendeva Giovanna in una giornata e a quale prezzo la fonte tace.",
+          "en": "The women mixed and baked the dough at home. Early in the morning they took the rolls called bighe into town in baskets, sometimes on donkeys, and sold them in designated spaces. The museum identifies one selling place in Via del Pane in the old city. The card tells us who had permission to trade. It gives no daily sales figures or prices for Giovanna’s business.",
+          "sl": "Ženske so testo zamesile in kruh spekle doma. Zgodaj zjutraj so bige v košarah, včasih na oslih, odnesle v mesto in jih prodajale na določenih mestih. Muzej navaja ulico Via del Pane v starem mestnem jedru. Iz izkaznice izvemo, kdo je imel dovoljenje za prodajo. Koliko kruha je Giovanna prodala v enem dnevu in po kakšni ceni, iz nje ni mogoče razbrati."
+        },
+        {
+          "it": "Škedenjske krušarice è il nome sloveno che il museo usa per queste lavoratrici. In un dipinto firmato da G. Celesnig nel 1860, due donne contano monete accanto ai cesti vuoti. Nel catalogo universitario si possono confrontare il dipinto e la sua fotografia del 2011 con la tessera del 1921. Delle donne dipinte conosciamo il mestiere, mentre il documento municipale ci permette di chiamare per nome una donna che lo esercitava.",
+          "en": "The museum uses the Slovene term škedenjske krušarice for these women. In a painting signed by G. Celesnig in 1860, two women count coins beside empty baskets. Its collection record distinguishes the painting from the photograph taken in 2011. The figures in the painting are identified by their trade. The municipal card gives the name of a woman who practised it.",
+          "sl": "Muzej te delavke imenuje škedenjske krušarice. Na sliki, ki jo je G. Celesnig podpisal leta 1860, dve ženski ob praznih košarah štejeta kovance. V katalogu je mogoče ločiti samo platno od fotografije, posnete leta 2011. Pri naslikanih ženskah prepoznamo poklic, na občinski izkaznici pa lahko preberemo ime ene od žensk, ki so ga opravljale."
+        }
+      ],
+      "sources": [
+        {
+          "title": "La tradizione del pane a Trieste e l’antico mestiere delle pancogole",
+          "url": "https://www.orioles.it/materiali/fuoco_lento.pdf#page=66",
+          "by": "Mara Rondi · fuocolento",
+          "detail": {
+            "it": "Pagina 66 del PDF. Sotto il testo compare il recto della tessera municipale n. 98 intestata a Giovanna Godina. La didascalia della rivista è esterna al modulo.",
+            "en": "PDF page 66. Below the article is the front of municipal card no. 98 issued to Giovanna Godina. The magazine caption is printed outside the form.",
+            "sl": "Na 66. strani datoteke PDF je pod člankom sprednja stran občinske izkaznice št. 98, izdane Giovanni Godina. Uredniški opis stoji zunaj obrazca."
+          },
+          "date": {
+            "it": "maggio 2011 · documento del 1921",
+            "en": "May 2011 · document from 1921",
+            "sl": "maj 2011 · dokument iz leta 1921"
+          }
+        },
+        {
+          "title": "Il pane",
+          "url": "https://www.skedenj.net/il-pane/",
+          "by": "Museo etnografico di Servola / Škedenjski etnografski muzej",
+          "detail": {
+            "it": "La storia del museo descrive le bighe, i recipienti per il trasporto e i luoghi di vendita nella città vecchia.",
+            "en": "The museum describes the rolls called bighe, the baskets used to carry them and the selling places in the old city.",
+            "sl": "Muzej opisuje bige, košare, s katerimi so jih prenašale krušarice, in prodajna mesta v starem delu mesta."
+          }
+        },
+        {
+          "title": "Pancogole. Scheda OA, documentazione fotografica Co020",
+          "url": "https://catalogazione-patrimonioculturale.regione.fvg.it/samira/api/print/card/496163?customLogo=logo-smats.png&profile=STAMPA_PDF_PORTALE",
+          "by": "ERPAC · Università degli Studi di Trieste",
+          "detail": {
+            "it": "La tela di G. Celesnig è firmata e datata 1860. La scheda registra il lascito Fonda Savio del 1992 e distingue la fotografia di catalogo, eseguita da Vanja Macovaz nel 2011.",
+            "en": "The painting by G. Celesnig is signed and dated 1860. The entry records the 1992 Fonda Savio bequest and credits the separate 2011 catalogue photograph to Vanja Macovaz.",
+            "sl": "Platno G. Celesniga nosi podpis in letnico 1860. V zapisu sta navedena zapuščina Fonda Savio iz leta 1992 in fotografija slike, ki jo je leta 2011 posnela Vanja Macovaz."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.orioles.it/materiali/fuoco_lento.pdf#page=66"
+        ],
+        [
+          "https://www.skedenj.net/il-pane/",
+          "https://www.orioles.it/materiali/fuoco_lento.pdf#page=66"
+        ],
+        [
+          "https://www.skedenj.net/il-pane/",
+          "https://catalogazione-patrimonioculturale.regione.fvg.it/samira/api/print/card/496163?customLogo=logo-smats.png&profile=STAMPA_PDF_PORTALE",
+          "https://www.orioles.it/materiali/fuoco_lento.pdf#page=66"
+        ]
+      ],
+      "sourceTable": {
+        "caption": {
+          "it": "Quattro campi della tessera, letti sul documento",
+          "en": "Four fields transcribed from the card",
+          "sl": "Prepis štirih rubrik z izkaznice"
+        },
+        "headers": [
+          {
+            "it": "Campo",
+            "en": "Field",
+            "sl": "Rubrika"
+          },
+          {
+            "it": "Lettura del testo italiano",
+            "en": "Reading of the Italian original",
+            "sl": "Besedilo italijanskega izvirnika"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "it": "Numero",
+              "en": "Number",
+              "sl": "Številka"
+            },
+            "98"
+          ],
+          [
+            {
+              "it": "Intestataria",
+              "en": "Holder",
+              "sl": "Imetnica"
+            },
+            "Godina Giovanna"
+          ],
+          [
+            {
+              "it": "Professione",
+              "en": "Occupation",
+              "sl": "Poklic"
+            },
+            "pancogola"
+          ],
+          [
+            {
+              "it": "Oggetto del permesso",
+              "en": "Purpose of the permit",
+              "sl": "Namen dovoljenja"
+            },
+            "PER LA VENDITA DEL PANE USO SERVOLA"
+          ]
+        ],
+        "note": {
+          "it": "Il cognome precede il nome nell’originale. La trascrizione riprende il recto pubblicato da Mara Rondi.",
+          "en": "The original gives the surname first. The transcription follows the front reproduced by Mara Rondi.",
+          "sl": "Na izkaznici je najprej zapisan priimek. Prepis sledi sprednji strani, kot jo je objavila Mara Rondi."
+        },
+        "sourceUrl": "https://www.orioles.it/materiali/fuoco_lento.pdf#page=66"
+      }
+    },
+    {
+      "id": "la-scritta-sul-retro",
+      "placeId": "servola",
+      "yearsLabel": {
+        "it": "prima del 1896",
+        "en": "before 1896",
+        "sl": "pred letom 1896"
+      },
+      "years": "prima del 1896",
+      "people": [
+        "giuseppe-wulz"
+      ],
+      "title": {
+        "it": "La donna di Servola nello studio di Wulz",
+        "en": "A woman from Servola / Škedenj in Wulz’s studio",
+        "sl": "Škedenjka v Wulzovem ateljeju"
+      },
+      "paragraphs": [
+        {
+          "it": "Sul fronte del cartoncino viennese si vede una donna in piedi. Ha una mano su una sacca a righe, accanto a una staccionata. Dietro di lei c’è una scena dipinta. Giuseppe Wulz allestì la fotografia in studio, a Trieste. Un’iscrizione tedesca chiama la donna «Servolanerin». La scheda data lo scatto a prima del 1896.",
+          "en": "On the front of the Vienna mount a woman stands beside a fence, with one hand resting on a striped bag. Behind her is a painted scene. Giuseppe Wulz set up the photograph in his Trieste / Trst studio. A German inscription calls the woman “Servolanerin”. The museum dates the exposure to before 1896.",
+          "sl": "Na sprednji strani dunajskega kartona stoji ženska ob ograji, z roko na črtasti bisagi. Za njo je naslikano ozadje. Giuseppe Wulz je posnetek pripravil v tržaškem ateljeju. Nemški napis jo označuje za »Servolanerin«, Škedenjko. Muzej posnetek datira v čas pred letom 1896."
+        },
+        {
+          "it": "Voltando il cartoncino si incontra un secondo modo di presentarla. In italiano si legge «Servolana venditrice di pane». Più sotto ci sono il marchio dello studio e un timbro della rivista austriaca di etnografia. Si può così seguire la circolazione di una stampa fra lingue e istituzioni. L’abito e la sacca erano parte della messa in scena. Né le scritte né la fotografia danno il nome della donna.",
+          "en": "The back presents her in a different way. The Italian handwriting reads “Servolana venditrice di pane”, a bread seller from Servola / Škedenj. Lower down are the studio imprint and a stamp from an Austrian ethnographic journal. The two sides show how a print circulated between languages and institutions. Her clothes and bag belonged to the studio setting. The photograph and its inscriptions leave her unnamed.",
+          "sl": "Na hrbtni strani je ženska predstavljena drugače. Italijanski rokopis »Servolana venditrice di pane« jo opiše kot škedenjsko prodajalko kruha. Nižje sta znak ateljeja in žig uredništva avstrijske etnografske revije. Strani pokažeta pot fotografije med jeziki in ustanovami. Obleka in bisaga sta del ateljejske postavitve. Ne na fotografiji ne v napisih ni njenega osebnega imena."
+        },
+        {
+          "it": "Raffaella Sgubin ha confrontato più fotografie di Wulz per capire come costruiva le immagini dei mestieri. Nel suo saggio si può vedere un’altra stampa di una servolana con la sacca, conservata a Trieste. La datazione «circa 1880» accompagna quell’esemplare.",
+          "en": "Raffaella Sgubin compared several of Wulz’s photographs to see how he staged occupational scenes. Her article reproduces another print of a woman from Servola / Škedenj with a bag, held in Trieste / Trst. It is that print which carries the date “about 1880”.",
+          "sl": "Raffaella Sgubin je primerjala več Wulzovih fotografij in preučila, kako je uprizarjal prizore poklicnega dela. V njenem članku je še en odtis s Škedenjko z bisago, ki ga hranijo v Trstu. Oznaka »okoli leta 1880« se nanaša na ta tržaški izvod."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://sammlung.volkskundemuseum.at/sammlungen/content/titleinfo/216028",
+          "https://sammlung.volkskundemuseum.at/sammlungen/content/zoom/218863"
+        ],
+        [
+          "https://sammlung.volkskundemuseum.at/sammlungen/content/titleinfo/216028",
+          "https://sammlung.volkskundemuseum.at/sammlungen/content/zoom/218864"
+        ],
+        [
+          "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_sgubin_garanti.pdf#page=5"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Frau aus Servola, Italien. Servolanerin, Istrien",
+          "url": "https://sammlung.volkskundemuseum.at/sammlungen/content/titleinfo/216028",
+          "by": "Volkskundemuseum Wien · pos/437",
+          "date": {
+            "it": "prima del 1896",
+            "en": "before 1896",
+            "sl": "pred letom 1896"
+          },
+          "detail": {
+            "it": "Inv. pos/437, stampa positiva su cartoncino. Il museo descrive due lati, il titolo originale e indicazioni di ritocco.",
+            "en": "Inv. pos/437, positive print on a card mount. The museum describes both sides, the original title and retouching instructions.",
+            "sl": "Inv. pos/437, pozitiv na kartonu. Muzej opisuje obe strani, izvirni naslov in navodila za retušo."
+          }
+        },
+        {
+          "title": "“Garanti d’après nature”. Izumetničenost in resnica v fotografijah noš Giuseppeja Wulza",
+          "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_sgubin_garanti.pdf#page=5",
+          "by": "Raffaella Sgubin · Etnolog",
+          "date": "1997",
+          "detail": {
+            "it": "Il saggio pubblica a pagina 23 una fotografia conservata a Trieste, C.M.S.A. 8/10874, datata circa 1880. La segnatura e la data riguardano quella stampa. Per l’esemplare di Vienna si segue il catalogo pos/437.",
+            "en": "On printed page 23 Sgubin reproduces a print held in Trieste / Trst, C.M.S.A. 8/10874, dated about 1880. That shelfmark and date belong to the Trieste print. The dating for the Vienna print follows record pos/437.",
+            "sl": "Na tiskani strani 23 je fotografija iz tržaške zbirke C.M.S.A. 8/10874, datirana okoli leta 1880. Signatura in letnica veljata za tržaški izvod. Datacijo dunajskega izvoda povzemamo po zapisu pos/437."
+          }
+        },
+        {
+          "title": "Pos/437 (recto)",
+          "url": "https://sammlung.volkskundemuseum.at/sammlungen/content/zoom/218863",
+          "by": "Volkskundemuseum Wien · pos/437",
+          "date": {
+            "it": "prima del 1896",
+            "en": "before 1896",
+            "sl": "pred letom 1896"
+          },
+          "detail": {
+            "it": "Recto, pos/437. La posa in studio, la sacca e i segni tracciati sulla stampa appartengono alla fotografia anteriore al 1896. Il museo non identifica la donna per nome.",
+            "en": "Front, pos/437. The studio pose, bag and marks on the print belong to the photograph made before 1896. The museum gives no personal name for the sitter.",
+            "sl": "Sprednja stran, pos/437. Na fotografiji, ki je nastala pred letom 1896, so vidni ateljejska postavitev, bisaga in pripisi na odtisu. Muzej ženske ne imenuje po imenu."
+          }
+        },
+        {
+          "title": "Pos/437 (verso)",
+          "url": "https://sammlung.volkskundemuseum.at/sammlungen/content/zoom/218864",
+          "by": "Volkskundemuseum Wien · pos/437",
+          "date": {
+            "it": "prima del 1896",
+            "en": "before 1896",
+            "sl": "pred letom 1896"
+          },
+          "detail": {
+            "it": "Verso dello stesso cartoncino. In alto, sotto «Servolana», leggiamo «venditrice di pane». È una lettura redazionale della riproduzione integrale. La scheda del museo trascrive la seconda parte con i puntini di omissione.",
+            "en": "Back of the same mount. Under “Servolana” we read “venditrice di pane” (bread seller). This is our reading of the full scan. The museum catalogue leaves that part of the inscription untranscribed.",
+            "sl": "Hrbtna stran istega kartona. Pod besedo »Servolana« v našem prepisu sledi »venditrice di pane« (prodajalka kruha). Muzejski katalog tega dela napisa ne prepiše v celoti."
+          }
+        }
+      ],
+      "facsimile": {
+        "src": "assets/servola-wulz-recto.webp",
+        "width": 1730,
+        "height": 2440,
+        "url": "https://sammlung.volkskundemuseum.at/sammlungen/content/zoom/218863",
+        "title": {
+          "it": "La donna di Servola nello studio di Wulz",
+          "en": "A woman from Servola / Škedenj in Wulz’s studio",
+          "sl": "Škedenjka v Wulzovem ateljeju"
+        },
+        "pageLabel": {
+          "it": "Fronte",
+          "en": "Front",
+          "sl": "Sprednja stran"
+        },
+        "alt": {
+          "it": "Donna in piedi con fazzoletto chiaro e sacca a righe accanto a una staccionata. Sul cartoncino si vedono linee di ritocco e una scritta in tedesco.",
+          "en": "A standing woman with a light headscarf and a striped bag beside a fence. Retouching marks and a German inscription are visible on the mount.",
+          "sl": "Stoječa ženska s svetlo ruto in črtasto bisago ob ograji. Na kartonu so vidne oznake za retušo in nemški pripis."
+        },
+        "caption": {
+          "it": "Recto, pos/437. La posa in studio, la sacca e i segni tracciati sulla stampa appartengono alla fotografia anteriore al 1896. Il museo non identifica la donna per nome.",
+          "en": "Front, pos/437. The studio pose, bag and marks on the print belong to the photograph made before 1896. The museum gives no personal name for the sitter.",
+          "sl": "Sprednja stran, pos/437. Na fotografiji, ki je nastala pred letom 1896, so vidni ateljejska postavitev, bisaga in pripisi na odtisu. Muzej ženske ne imenuje po imenu."
+        },
+        "sourceLabel": "Volkskundemuseum Wien · pos/437",
+        "showInline": true,
+        "license": "Public Domain Mark 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "catalogue": {
+          "id": "servola-wulz-recto",
+          "originalTitle": "Servolanerin, Istrien · recto",
+          "title": {
+            "it": "La donna di Servola nello studio di Wulz",
+            "en": "A woman from Servola / Škedenj in Wulz’s studio",
+            "sl": "Škedenjka v Wulzovem ateljeju"
+          },
+          "by": "Giuseppe Wulz · Volkskundemuseum Wien · pos/437",
+          "date": {
+            "it": "prima del 1896",
+            "en": "before 1896",
+            "sl": "pred letom 1896"
+          },
+          "topic": {
+            "it": "Fotografia e lavoro",
+            "en": "Photography and work",
+            "sl": "Fotografija in delo"
+          },
+          "note": {
+            "it": "Recto, pos/437. La posa in studio, la sacca e i segni tracciati sulla stampa appartengono alla fotografia anteriore al 1896. Il museo non identifica la donna per nome.",
+            "en": "Front, pos/437. The studio pose, bag and marks on the print belong to the photograph made before 1896. The museum gives no personal name for the sitter.",
+            "sl": "Sprednja stran, pos/437. Na fotografiji, ki je nastala pred letom 1896, so vidni ateljejska postavitev, bisaga in pripisi na odtisu. Muzej ženske ne imenuje po imenu."
+          },
+          "rights": {
+            "it": "Il Volkskundemuseum Wien contrassegna separatamente fronte e retro della stampa pos/437 con il Public Domain Mark. Le riproduzioni conservano i bordi e le annotazioni del cartoncino.",
+            "en": "The Volkskundemuseum Wien marks both sides of print pos/437 individually with the Public Domain Mark. Both reproductions retain the mount edges and annotations.",
+            "sl": "Volkskundemuseum Wien je sprednjo in hrbtno stran fotografije pos/437 vsako posebej označil kot javno domeno. Na reprodukcijah so vidni robovi kartona in pripisi."
+          },
+          "license": "Public Domain Mark 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+        }
+      },
+      "additionalFacsimiles": [
+        {
+          "src": "assets/servola-wulz-verso.webp",
+          "width": 1439,
+          "height": 2031,
+          "url": "https://sammlung.volkskundemuseum.at/sammlungen/content/zoom/218864",
+          "title": {
+            "it": "Sul retro della fotografia",
+            "en": "On the back of the print",
+            "sl": "Na hrbtni strani fotografije"
+          },
+          "pageLabel": {
+            "it": "Retro",
+            "en": "Back",
+            "sl": "Hrbtna stran"
+          },
+          "alt": {
+            "it": "Cartoncino con la scritta a mano «Servolana venditrice di pane», il nome di Giuseppe Wulz stampato di traverso e timbri di raccolta in tedesco.",
+            "en": "Mount with the handwritten inscription “Servolana venditrice di pane”, Giuseppe Wulz’s name printed sideways and German collection stamps.",
+            "sl": "Karton z rokopisom »Servolana venditrice di pane«, prečno natisnjenim imenom Giuseppeja Wulza in nemškimi žigi zbirke."
+          },
+          "caption": {
+            "it": "Verso dello stesso cartoncino. In alto, sotto «Servolana», leggiamo «venditrice di pane». È una lettura redazionale della riproduzione integrale. La scheda del museo trascrive la seconda parte con i puntini di omissione.",
+            "en": "Back of the same mount. Under “Servolana” we read “venditrice di pane” (bread seller). This is our reading of the full scan. The museum catalogue leaves that part of the inscription untranscribed.",
+            "sl": "Hrbtna stran istega kartona. Pod besedo »Servolana« v našem prepisu sledi »venditrice di pane« (prodajalka kruha). Muzejski katalog tega dela napisa ne prepiše v celoti."
+          },
+          "sourceLabel": "Volkskundemuseum Wien · pos/437",
+          "showInline": true,
+          "license": "Public Domain Mark 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "catalogue": {
+            "id": "servola-wulz-verso",
+            "originalTitle": "Servolanerin, Istrien · verso",
+            "title": {
+              "it": "Sul retro della fotografia",
+              "en": "On the back of the print",
+              "sl": "Na hrbtni strani fotografije"
+            },
+            "by": "Giuseppe Wulz · Volkskundemuseum Wien · pos/437",
+            "date": {
+              "it": "prima del 1896",
+              "en": "before 1896",
+              "sl": "pred letom 1896"
+            },
+            "topic": {
+              "it": "Fotografia e lavoro",
+              "en": "Photography and work",
+              "sl": "Fotografija in delo"
+            },
+            "note": {
+              "it": "Verso dello stesso cartoncino. In alto, sotto «Servolana», leggiamo «venditrice di pane». È una lettura redazionale della riproduzione integrale. La scheda del museo trascrive la seconda parte con i puntini di omissione.",
+              "en": "Back of the same mount. Under “Servolana” we read “venditrice di pane” (bread seller). This is our reading of the full scan. The museum catalogue leaves that part of the inscription untranscribed.",
+              "sl": "Hrbtna stran istega kartona. Pod besedo »Servolana« v našem prepisu sledi »venditrice di pane« (prodajalka kruha). Muzejski katalog tega dela napisa ne prepiše v celoti."
+            },
+            "rights": {
+              "it": "Il Volkskundemuseum Wien contrassegna separatamente fronte e retro della stampa pos/437 con il Public Domain Mark. Le riproduzioni conservano i bordi e le annotazioni del cartoncino.",
+              "en": "The Volkskundemuseum Wien marks both sides of print pos/437 individually with the Public Domain Mark. Both reproductions retain the mount edges and annotations.",
+              "sl": "Volkskundemuseum Wien je sprednjo in hrbtno stran fotografije pos/437 vsako posebej označil kot javno domeno. Na reprodukcijah so vidni robovi kartona in pripisi."
+            },
+            "license": "Public Domain Mark 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+          },
+          "id": "servola-wulz-verso"
+        }
+      ]
+    },
+    {
+      "id": "il-forno-davanti-all-obiettivo",
+      "placeId": "servola",
+      "years": "1952–1997",
+      "people": [
+        "mario-magajna"
+      ],
+      "title": {
+        "it": "Il fotografo tornò all’ora della cottura",
+        "en": "The photographer returned at baking time",
+        "sl": "Fotograf se je vrnil ob peki"
+      },
+      "paragraphs": [
+        {
+          "it": "Mario Magajna era arrivato a Servola per il quotidiano sloveno di Trieste. Prima di ripartire chiese a che ora si infornava. Tornò di proposito per seguire le donne al lavoro, poi fotografò anche la vendita del pane in città. Lo raccontò a Živa Pahor in un’intervista pubblicata nel 1997. Ricordava di aver fotografato tra il 1952 e il 1956 quella che riteneva l’ultima panificatrice. Nell’intervista la donna resta senza nome. Pahor lo intervistò a casa sua e abbreviò il colloquio con il suo consenso.",
+          "en": "Mario Magajna first came to Servola / Škedenj on an assignment for the Slovene daily in Trieste / Trst. He asked when the women baked and went back expressly to photograph the work. He followed it into town to photograph a bread sale. In an interview published by Živa Pahor in 1997 he tentatively dated his photographs of the woman he thought was the last baker to 1952–1956. He did not give her name. Pahor interviewed him at home and published an abridged account with his permission.",
+          "sl": "Mario Magajna je prvič prišel v Škedenj zaradi dela za tržaški slovenski dnevnik. Vprašal je, kdaj pečejo kruh, in se načrtno vrnil, da bi krušarice fotografiral pri delu. V Trstu je fotografiral tudi prodajo. V pogovoru, ki ga je Živa Pahor objavila leta 1997, je po spominu ocenil, da je po njegovem zadnjo krušarico fotografiral med letoma 1952 in 1956. Njenega imena ni navedel. Pahor se je s fotografom pogovarjala na njegovem domu in pogovor z njegovim dovoljenjem skrajšala."
+        },
+        {
+          "it": "Il 22 giugno 1975 a Servola aprì un museo etnografico. Don Dušan Jakomin raccolse gli oggetti con gli abitanti. Alcune delle donne che avevano cotto il pane consigliarono come disporre la cucina, e l’artigiano Mario Sancin contribuì a ricostruirla. La madia, la gramola per lavorare l’impasto, la bilancia e le ceste mostrano quante operazioni precedevano la vendita. La cucina che oggi si visita è un allestimento costruito con quei saperi.",
+          "en": "An ethnographic museum opened in Servola / Škedenj on 22 June 1975. Dušan Jakomin collected objects with local residents. Women who had baked the bread advised on the kitchen display, which local craftsman Mario Sancin helped build. The kneading trough and lever, scales and wicker baskets show how many operations came before a sale. The kitchen visitors see today is a reconstruction made with the bakers’ knowledge.",
+          "sl": "V Škednju so 22. junija 1975 odprli etnografski muzej. Dušan Jakomin je predmete zbral skupaj z domačini. Ženske, ki so nekoč pekle kruh, so svetovale pri postavitvi kuhinje, pri izvedbi pa je sodeloval domači obrtnik Mario Sancin. Nečke, naprava za gnetenje, tehtnica in košare pokažejo, koliko dela je bilo potrebnega pred prodajo. Današnja muzejska kuhinja je nastala s pomočjo znanja krušaric."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Tržaški fotograf Mario Magajna",
+          "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_pahor_trzaski.pdf#page=9",
+          "by": "Živa Pahor · Mario Magajna · Etnolog",
+          "detail": {
+            "it": "Pagina a stampa 39, PDF 9. Nella parte in forma di intervista Magajna racconta perché tornò a Servola e propone un intervallo di anni a memoria.",
+            "en": "Printed page 39, PDF page 9. In the interview Magajna explains why he returned to the neighbourhood and gives an approximate date from memory.",
+            "sl": "Tiskana stran 39, v datoteki PDF stran 9. Magajna v pogovoru pove, zakaj se je vrnil v Škedenj, in po spominu oceni čas fotografiranja."
+          },
+          "date": "1997"
+        },
+        {
+          "title": "La cucina",
+          "url": "https://www.skedenj.net/la-cucina/",
+          "by": "Museo etnografico di Servola / Škedenjski etnografski muzej",
+          "detail": {
+            "it": "Il museo descrive la collaborazione delle panificatrici ancora viventi nella ricostruzione e il lavoro di Mario Sancin.",
+            "en": "The museum describes the advice of surviving bakers and Mario Sancin’s work on its reconstructed kitchen.",
+            "sl": "Muzej opisuje nasvete še živečih krušaric in delo Maria Sancina pri postavitvi muzejske kuhinje."
+          }
+        },
+        {
+          "title": "Museo etnografico di Servola",
+          "url": "https://patrimonioculturale.regione.fvg.it/museo/?s_id=440580",
+          "by": "ERPAC · Regione autonoma Friuli Venezia Giulia",
+          "detail": {
+            "it": "La scheda regionale data l’apertura del museo al 22 giugno 1975.",
+            "en": "The regional record dates the opening of the museum to 22 June 1975.",
+            "sl": "Po podatkih deželnega kataloga so muzej odprli 22. junija 1975."
+          }
+        },
+        {
+          "title": "Museo Etnografico di Servola",
+          "url": "https://www.discover-trieste.it/vivi/arte-e-cultura/musei/museo-etnografico-servola",
+          "by": "Discover Trieste · Comune di Trieste",
+          "detail": {
+            "it": "Il Comune collega l’apertura a don Dušan Jakomin e alla partecipazione degli abitanti.",
+            "en": "The city credits Dušan Jakomin and the people of the neighbourhood with founding the museum.",
+            "sl": "Mesto za nastanek muzeja navaja pobudo Dušana Jakomina in sodelovanje domačinov."
+          }
+        },
+        {
+          "title": "Museo etnografico di Servola",
+          "url": "https://cultura.gov.it/luogo/museo-etnografico-di-servola",
+          "by": "Ministero della cultura",
+          "detail": {
+            "it": "L’inventario della cucina ricostruita comprende la madia, la gramola, la bilancia e le ceste in vimini.",
+            "en": "The account of the reconstructed kitchen lists the kneading trough, the kneading lever, the scales and the wicker baskets.",
+            "sl": "Opis rekonstruirane kuhinje našteva nečke, napravo za gnetenje testa, tehtnico in pletene košare."
+          }
+        },
+        {
+          "title": "Tržaški fotograf Mario Magajna · intervju",
+          "url": "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_pahor_trzaski.pdf#page=4",
+          "by": "Živa Pahor · Mario Magajna · Etnolog",
+          "detail": {
+            "it": "A pagina 34 della rivista, Živa Pahor spiega di avere incontrato Magajna a casa sua nel 1997. Con il consenso del fotografo abbreviò e rielaborò il colloquio per la pubblicazione.",
+            "en": "On journal page 34, Živa Pahor explains that she met Magajna at his home in 1997. With his permission she shortened and edited their conversation for publication.",
+            "sl": "Na strani 34 revije Živa Pahor pojasni, da se je leta 1997 z Magajno pogovarjala na njegovem domu. Z njegovim dovoljenjem je pogovor za objavo skrajšala in uredila."
+          },
+          "date": "1997"
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_pahor_trzaski.pdf#page=9",
+          "https://www.etno-muzej.si/files/etnolog/pdf/0354-0316_7_pahor_trzaski.pdf#page=4"
+        ],
+        [
+          "https://www.skedenj.net/la-cucina/",
+          "https://patrimonioculturale.regione.fvg.it/museo/?s_id=440580",
+          "https://www.discover-trieste.it/vivi/arte-e-cultura/musei/museo-etnografico-servola",
+          "https://cultura.gov.it/luogo/museo-etnografico-di-servola"
+        ]
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "giovanna-godina",
+      "name": "Giovanna Godina",
+      "placeId": "servola",
+      "otherPlaceIds": [
+        "trieste"
+      ],
+      "era": "fascismo",
+      "when": "1921",
+      "title": {
+        "it": "Il mestiere scritto sulla tessera",
+        "en": "An occupation written on a permit",
+        "sl": "Poklic, vpisan v izkaznico"
+      },
+      "intro": {
+        "it": "Il Municipio di Trieste la registrò come «pancogola». Una tessera personale riporta chi poteva vendere il pane di Servola nella città vecchia.",
+        "en": "The municipality of Trieste / Trst registered her occupation as pancogola. A personal permit shows who could sell bread from Servola / Škedenj in the old city.",
+        "sl": "Tržaška občina je njen poklic zapisala kot »pancogola«. Osebna izkaznica razkriva, kdo je smel prodajati škedenjski kruh v starem delu mesta."
+      },
+      "headings": [
+        {
+          "it": "Un mestiere e un numero",
+          "en": "A trade and a number",
+          "sl": "Poklic in številka"
+        },
+        {
+          "it": "Dalla casa al mercato",
+          "en": "From home to market",
+          "sl": "Od doma do tržnice"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Sulla tessera n. 98, accanto alla parola «professione», un impiegato scrisse «pancogola». Era il maggio 1921. Il Municipio di Trieste autorizzava Giovanna Godina, residente a Servola, a vendere il pane «uso Servola». La riproduzione pubblicata nel 2011 conserva la scrittura a mano, il numero e il timbro municipale.",
+          "en": "In May 1921 a clerk filled in the occupation on card no. 98 with the word pancogola. The municipality of Trieste / Trst was authorising Giovanna Godina, a resident of Servola / Škedenj, to sell bread made in the local style. The copy published in 2011 preserves the handwriting, the number and the municipal stamp.",
+          "sl": "Maja 1921 je uradnik na izkaznico št. 98 v rubriko za poklic vpisal »pancogola«. Tržaška občina je z njo Giovanni Godina, prebivalki Škednja, dovolila prodajo škedenjskega kruha. Na reprodukciji iz leta 2011 so vidni rokopis, številka in občinski žig."
+        },
+        {
+          "it": "Le donne impastavano e cuocevano in casa. Di primo mattino portavano le bighe in città in ceste, anche a dorso d’asino, e le vendevano in spazi assegnati. Il museo ricorda uno di questi luoghi in via del Pane, nella città vecchia. La tessera dice chi aveva il permesso di esercitare quel commercio. Su quanto vendeva Giovanna in una giornata e a quale prezzo la fonte tace.",
+          "en": "The women mixed and baked the dough at home. Early in the morning they took the rolls called bighe into town in baskets, sometimes on donkeys, and sold them in designated spaces. The museum identifies one selling place in Via del Pane in the old city. The card tells us who had permission to trade. It gives no daily sales figures or prices for Giovanna’s business.",
+          "sl": "Ženske so testo zamesile in kruh spekle doma. Zgodaj zjutraj so bige v košarah, včasih na oslih, odnesle v mesto in jih prodajale na določenih mestih. Muzej navaja ulico Via del Pane v starem mestnem jedru. Iz izkaznice izvemo, kdo je imel dovoljenje za prodajo. Koliko kruha je Giovanna prodala v enem dnevu in po kakšni ceni, iz nje ni mogoče razbrati."
+        }
+      ],
+      "sources": [
+        {
+          "title": "La tradizione del pane a Trieste e l’antico mestiere delle pancogole",
+          "url": "https://www.orioles.it/materiali/fuoco_lento.pdf#page=66",
+          "by": "Mara Rondi · fuocolento",
+          "detail": {
+            "it": "Pagina 66 del PDF. Sotto il testo compare il recto della tessera municipale n. 98 intestata a Giovanna Godina. La didascalia della rivista è esterna al modulo.",
+            "en": "PDF page 66. Below the article is the front of municipal card no. 98 issued to Giovanna Godina. The magazine caption is printed outside the form.",
+            "sl": "Na 66. strani datoteke PDF je pod člankom sprednja stran občinske izkaznice št. 98, izdane Giovanni Godina. Uredniški opis stoji zunaj obrazca."
+          },
+          "date": {
+            "it": "maggio 2011 · documento del 1921",
+            "en": "May 2011 · document from 1921",
+            "sl": "maj 2011 · dokument iz leta 1921"
+          }
+        },
+        {
+          "title": "Il pane",
+          "url": "https://www.skedenj.net/il-pane/",
+          "by": "Museo etnografico di Servola / Škedenjski etnografski muzej",
+          "detail": {
+            "it": "La storia del museo descrive le bighe, i recipienti per il trasporto e i luoghi di vendita nella città vecchia.",
+            "en": "The museum describes the rolls called bighe, the baskets used to carry them and the selling places in the old city.",
+            "sl": "Muzej opisuje bige, košare, s katerimi so jih prenašale krušarice, in prodajna mesta v starem delu mesta."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.orioles.it/materiali/fuoco_lento.pdf#page=66"
+        ],
+        [
+          "https://www.skedenj.net/il-pane/",
+          "https://www.orioles.it/materiali/fuoco_lento.pdf#page=66"
+        ]
+      ],
+      "publishedOn": "2026-12-03",
+      "record": {
+        "title": {
+          "it": "Che cosa certifica il Municipio",
+          "en": "What the municipality certified",
+          "sl": "Kaj je potrdila občina"
+        },
+        "body": {
+          "it": "La parola manoscritta «pancogola» identifica la professione della titolare. La dicitura stampata delimita il permesso alla vendita del pane «uso Servola».",
+          "en": "The handwritten word pancogola identifies the holder’s occupation. The printed wording limits the permit to the sale of bread made in the Servola style.",
+          "sl": "Ročno vpisana beseda »pancogola« označuje poklic imetnice. Natisnjeno besedilo omejuje dovoljenje na prodajo škedenjskega kruha."
+        },
+        "sourceUrl": "https://www.orioles.it/materiali/fuoco_lento.pdf#page=66"
+      }
+    }
+  ],
+  "image": {
+    "src": "assets/servola-wulz-recto.webp",
+    "width": 1730,
+    "height": 2440,
+    "alt": {
+      "it": "Donna in piedi con fazzoletto chiaro e sacca a righe accanto a una staccionata. Sul cartoncino si vedono linee di ritocco e una scritta in tedesco.",
+      "en": "A standing woman with a light headscarf and a striped bag beside a fence. Retouching marks and a German inscription are visible on the mount.",
+      "sl": "Stoječa ženska s svetlo ruto in črtasto bisago ob ograji. Na kartonu so vidne oznake za retušo in nemški pripis."
+    },
+    "title": {
+      "it": "La donna di Servola nello studio di Wulz",
+      "en": "A woman from Servola / Škedenj in Wulz’s studio",
+      "sl": "Škedenjka v Wulzovem ateljeju"
+    },
+    "license": "Public Domain Mark 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://sammlung.volkskundemuseum.at/sammlungen/content/titleinfo/216028",
+    "portrait": true,
+    "creator": "Giuseppe Wulz · Volkskundemuseum Wien · pos/437",
+    "credit": {
+      "it": "Giuseppe Wulz, prima del 1896. Ritratto di studio di una donna di Servola, pos/437, Volkskundemuseum Wien.",
+      "en": "Giuseppe Wulz, before 1896. Studio portrait of a woman from Servola / Škedenj, pos/437, Volkskundemuseum Wien.",
+      "sl": "Giuseppe Wulz, pred letom 1896. Ateljejski portret Škedenjke, pos/437, Volkskundemuseum Wien."
+    },
+    "readInChapter": "la-scritta-sul-retro",
+    "preview": {
+      "src": "assets/servola-wulz-recto-480.webp",
+      "width": 480,
+      "height": 677
+    },
+    "shareSrc": "assets/servola-wulz-social.jpg",
+    "shareAlt": {
+      "it": "Fronte e retro della fotografia su cartoncino, Vienna, pos/437.",
+      "en": "Front and back of the print on its mount, Vienna, pos/437.",
+      "sl": "Sprednja in hrbtna stran fotografije na kartonu, Dunaj, pos/437."
+    }
+  }
+}

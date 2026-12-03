@@ -34,6 +34,6 @@ export function chronologyDocument({events, periods, yearKey, filter, sources, m
 <div class="chronology-tools"><button type="button" class="button outline" data-print-pack hidden>Stampa la cronologia</button>
 <a class="text-action" data-chronology-view href="../index.html#cronologia">Apri la cronologia nell’atlante</a></div>
 ${filter}<nav class="chronicle-jumps" aria-label="Vai a un intervallo di anni">${jumps}</nav><ol class="timeline" id="timeline-events">${rows}</ol></article></main>
-<footer class="page-foot"><div class="wrap foot-inner"><a class="foot-brand" href="../index.html">Tracce di confine</a><span>Atlante storico e documentario</span></div></footer>
+<footer class="page-foot"><div class="wrap foot-inner"><a class="foot-brand" href="../index.html">Tracce di confine</a><span>Atlante storico e documentario</span><a class="foot-credits-link" href="../crediti-riproduzioni/index.html" data-credit-link="yes">Crediti e riproduzioni</a></div></footer>
 </body></html>\n`;
 }
