@@ -2550,6 +2550,196 @@
           "zdravko-mazora"
         ]
       }
+    },
+    {
+      "id": "divaca",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Divaccia"
+        },
+        {
+          "lang": "sl",
+          "name": "Divača"
+        },
+        {
+          "lang": "en",
+          "name": "Divača / Divaccia"
+        }
+      ],
+      "note": {
+        "it": "La forma italiana Divaccia è attestata nell’Ottocento. Il punto sulla carta individua la casa Škratelj, sede del Museo degli attori cinematografici sloveni, in Kraška cesta 26.",
+        "en": "The Italian name Divaccia is documented in the nineteenth century. The marker identifies the Škratelj homestead, now the Museum of Slovenian Film Actors at Kraška cesta 26.",
+        "sl": "Italijansko poimenovanje Divaccia je izpričano v 19. stoletju. Točka označuje Škrateljnovo domačijo, kjer danes na Kraški cesti 26 domuje Muzej slovenskih filmskih igralcev."
+      },
+      "sources": [
+        {
+          "url": "https://www.muzejdivaca.si/o_muzeju/zgodovina/",
+          "title": "Zgodovina · Muzej slovenskih filmskih igralcev",
+          "by": "Slovenska kinoteka",
+          "detail": {
+            "it": "La storia del museo descrive il restauro del complesso e l’apertura nel 2011.",
+            "en": "The museum’s history describes restoration of the homestead and its opening in 2011.",
+            "sl": "Zgodovina muzeja opisuje obnovo domačije in odprtje muzeja leta 2011."
+          }
+        },
+        {
+          "url": "https://ojs.zrc-sazu.si/sms/article/download/1656/1401/4356#page=10",
+          "title": "Triglavca, kraj češčenja plodnosti. Poizkus etimologije Divače",
+          "by": "Ladislav Placer · Studia mythologica Slavica",
+          "date": "2010",
+          "detail": {
+            "it": "A p. 322 Placer segue le grafie e data a dopo il 1848 l’affermazione della forma italiana Divaccia.",
+            "en": "On p. 322 Placer traces the spellings and dates the widespread use of the Italian form Divaccia to after 1848.",
+            "sl": "Na str. 322 Placer sledi zapisom imena in poenotenje italijanske oblike Divaccia umešča v čas po letu 1848."
+          }
+        },
+        {
+          "url": "https://javnipodatki.si/kulturna-dediscina/enota/divaca-skrateljnova-domacija",
+          "title": "Divača – Škrateljnova domačija, EŠD 94",
+          "by": "Javni podatki · Register kulturne dediščine",
+          "detail": {
+            "it": "La trascrizione del registro del patrimonio riporta le coordinate rappresentative del complesso museale.",
+            "en": "The public transcription of the heritage register gives a representative point for the museum homestead.",
+            "sl": "Javni prepis registra kulturne dediščine navaja reprezentativno točko muzejske domačije."
+          }
+        },
+        {
+          "title": "Divača: Škrateljnova hiša · Sto let v dobro dediščine",
+          "url": "https://www.zvkds.si/wp-content/uploads/2024/04/sto_let_net.pdf#page=84",
+          "by": {
+            "it": "Eda Belingar, Zavod za varstvo kulturne dediščine Slovenije",
+            "sl": "Eda Belingar, Zavod za varstvo kulturne dediščine Slovenije",
+            "en": "Eda Belingar, Institute for the Protection of Cultural Heritage of Slovenia"
+          },
+          "date": {
+            "it": "2014",
+            "sl": "2014",
+            "en": "2014"
+          },
+          "detail": {
+            "it": "Capitolo alle pp. 166–167 (PDF p. 84). La nota 3 a p. 167 identifica Ida Kravanja e colloca la nascita del 1907 all’indirizzo storico Divača 9; il testo data al 1998 la sistemazione della mostra commemorativa nella Škrateljnova hiša restaurata. Il capitolo include fotografie creditate all’archivio ZVKDS, ma non indica una licenza aperta: non riprodurle senza permesso.",
+            "sl": "Poglavje na str. 166–167 (PDF str. 84). Opomba 3 na str. 167 navede Ido Kravanjo in rojstni naslov Divača 9 iz leta 1907; besedilo postavitev spominske razstave v obnovljeni Škrateljnovi hiši datira v leto 1998. Poglavje vsebuje fotografije iz arhiva ZVKDS, vendar ne navaja odprte licence: brez dovoljenja jih ne reproduciramo.",
+            "en": "Chapter on pp. 166–167 (PDF p. 84). Footnote 3 on p. 167 identifies Ida Kravanja and gives the historical address Divača 9 for her 1907 birth; the text dates the memorial exhibition in the restored Škrateljnova House to 1998. The chapter includes photographs credited to the ZVKDS archive but gives no open licence; do not reproduce them without permission."
+          }
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Carso sloveno",
+          "en": "Slovenian Karst",
+          "sl": "Kras"
+        },
+        "years": {
+          "it": "1907–2013 · Cinema e memoria",
+          "en": "1907–2013 · Film and memory",
+          "sl": "1907–2013 · Film in spomin"
+        },
+        "intro": {
+          "it": "Ida Kravanja nacque a Divaccia nel 1907. In paese la mostra a lei dedicata segue la carriera internazionale dell’attrice che il pubblico conobbe come Ita Rina.",
+          "en": "Ida Kravanja was born in Divača in 1907. The exhibition in the village follows the international career of the actress audiences knew as Ita Rina.",
+          "sl": "Ida Kravanja se je leta 1907 rodila v Divači. Razstava v domačem kraju sledi mednarodni karieri igralke, ki jo je občinstvo poznalo kot Ito Rino."
+        },
+        "text": {
+          "it": "Per trovare il museo si cerca la casa Škratelj, in Kraška cesta 26. La mostra su Ita Rina aprì nel 1998. Il museo nella sua forma attuale fu inaugurato nel 2011, dopo il restauro del complesso. La pubblicazione dell’istituto di tutela dà un altro riferimento per la nascita di Ida, l’indirizzo storico «Divača 9».",
+          "en": "To find the museum, look for the Škratelj homestead at Kraška cesta 26. The Ita Rina exhibition opened in 1998. The museum in its present form opened in 2011 after the restoration. The heritage institute gives a separate historical address, “Divača 9”, for Ida’s birth.",
+          "sl": "Muzej domuje na Škrateljnovi domačiji na Kraški cesti 26. Razstavo o Iti Rini so odprli leta 1998, muzej v današnji obliki po obnovi leta 2011. Zavod za varstvo kulturne dediščine za Idino rojstvo navaja drug podatek, tedanji naslov »Divača 9«."
+        },
+        "people": [
+          "ida-kravanja-ita-rina"
+        ]
+      }
+    },
+    {
+      "id": "pieris",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Pieris"
+        },
+        {
+          "lang": "sl",
+          "name": "Pieris"
+        },
+        {
+          "lang": "en",
+          "name": "Pieris"
+        }
+      ],
+      "note": {
+        "it": "Il punto indica il centro abitato di Pieris sul basso Isonzo. La tappa fu fermata nei dintorni del paese. La posizione precisa dello sbarramento resta distinta da quella del paese sulla carta.",
+        "en": "The marker identifies the settlement of Pieris on the lower Isonzo. The stage was halted in the vicinity. The marker gives the position of the village, while accounts locate the roadblock outside it.",
+        "sl": "Točka označuje naselje Pieris ob spodnji Soči. Etapo so ustavili v bližini vasi. Lega naselja na zemljevidu se razlikuje od mesta, kjer je zapora ustavila karavano."
+      },
+      "sources": [
+        {
+          "title": "Pieris (inhabited place), Getty Thesaurus of Geographic Names 7050592",
+          "by": "Getty Research Institute",
+          "url": "https://vocab.getty.edu/page/tgn/7050592",
+          "detail": {
+            "it": "Il repertorio situa l’abitato a 45,8089° N e 13,4478° E.",
+            "en": "The gazetteer places the settlement at 45.8089° N and 13.4478° E.",
+            "sl": "Imenik za naselje navaja 45,8089° severne širine in 13,4478° vzhodne dolžine."
+          }
+        },
+        {
+          "title": "Rimasta immutata la classifica generale per l’interruzione a Pieris della 14ª tappa",
+          "url": "https://manoscrittisbhu.comune.udine.it/uploads/PERIODICI/liberta/1946/liberta_19460702_seconda_edizione.pdf#page=1",
+          "by": "Libertà · Biblioteca civica Vincenzo Joppi",
+          "date": "2 luglio 1946",
+          "detail": {
+            "it": "Prima pagina della seconda edizione, in scansione della Biblioteca civica di Udine. La cronaca riferisce la conclusione ufficiale a Pieris ai fini della classifica generale e i tempi pari; la pagina usa la propria numerazione, 14ª tappa. Le attribuzioni politiche dell’articolo sono quelle del quotidiano.",
+            "en": "Front page of the second edition, scanned by Udine’s civic library. The report says the stage officially ended at Pieris for the general classification and all riders received equal times; it uses its own numbering, 14th stage. The political attributions belong to the newspaper.",
+            "sl": "Prva stran druge izdaje, digitalizirana v Mestni knjižnici Videm. Poročilo navaja uradni konec etape v Pierisu za skupno razvrstitev in enake čase; uporablja lastno številčenje, 14. etapa. Politične obtožbe so stališče časnika."
+          }
+        },
+        {
+          "title": "Giro d’Italia 1946",
+          "url": "https://archivio.giroditalia.it/it/edizioni-speciali/1946/index.html",
+          "by": "Giro d’Italia",
+          "detail": {
+            "it": "La narrazione online assegna a Cottur un arrivo simbolico all’Ippodromo Montebello; la tabella delle statistiche registra Rovigo–Pieris senza vincitore. La stessa pagina chiama la frazione 12ª nel testo e 14ª nella tabella: nel capitolo si usa la data, non il numero di tappa.",
+            "en": "The online account gives Cottur a symbolic finish at Montebello racecourse; its statistics table lists Rovigo–Pieris without a winner. The same page calls the stage the 12th in its narrative and the 14th in its table, so the chapter uses the date rather than a stage number.",
+            "sl": "Spletni zapis Cotturju pripisuje simbolični cilj na hipodromu Montebello; v statistični preglednici je etapa Rovigo–Pieris brez zmagovalca. Ista stran v besedilu navaja 12. etapo, v preglednici pa 14., zato poglavje uporablja datum namesto številke etape."
+          }
+        },
+        {
+          "title": "Zlo(raba) dirke po Italiji v politične namene? Primer Pieris 1946",
+          "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-7NDZIATH/558b1b44-3642-4ed7-837b-1a08db2565b8/PDF#page=114",
+          "by": "Rok Bratina · Andrej Raspor · Dileme, 9, no. 2, pp. 97–124",
+          "date": "2025",
+          "detail": {
+            "it": "Rok Bratina e Andrej Raspor confrontano nelle pagine 114–117 le interpretazioni dell’interruzione e la stampa delle due lingue. Nelle pagine 101–102 ricostruiscono la sorte dei corridori.",
+            "en": "On pp. 114–117 Rok Bratina and Andrej Raspor compare explanations of the interruption across the Italian- and Slovene-language press. They reconstruct what happened to the riders on pp. 101–102.",
+            "sl": "Rok Bratina in Andrej Raspor na str. 114–117 primerjata razlage prekinitve v italijanskem in slovenskem tisku. Na str. 101–102 rekonstruirata dogajanje med kolesarji."
+          }
+        }
+      ],
+      "mapEntry": {
+        "region": {
+          "it": "Basso Isonzo",
+          "en": "Lower Isonzo / Soča",
+          "sl": "Spodnje Posočje"
+        },
+        "years": {
+          "it": "30 giugno 1946",
+          "en": "30 June 1946",
+          "sl": "30. junij 1946"
+        },
+        "intro": {
+          "it": "Qui finì, ai fini della classifica, la tappa del Giro d’Italia fra Rovigo e Trieste. Tutti i corridori ricevettero lo stesso tempo.",
+          "en": "The Giro d’Italia stage from Rovigo to Trieste ended here for the purposes of the standings. All riders were given the same time.",
+          "sl": "Tu se je za uradni vrstni red končala etapa Gira od Roviga do Trsta. Vsem kolesarjem so pripisali isti čas."
+        },
+        "text": {
+          "it": "La strada fu sbarrata nei pressi di Pieris. Diciassette corridori, guidati da Giordano Cottur, decisero di arrivare comunque all’ippodromo di Montebello a Trieste. Per leggere le cronache occorre tenere presenti entrambi i luoghi. A Pieris si chiuse il conteggio dei tempi, a Montebello il pubblico vide i corridori. La carta segnala il paese.",
+          "en": "The road was blocked near Pieris. Seventeen riders led by Giordano Cottur decided to carry on to the Montebello racecourse in Trieste. Both places matter when reading the reports. Timekeeping ended at Pieris. Montebello was where the spectators saw the riders arrive. The marker identifies the village.",
+          "sl": "V bližini Pierisa je zapora ustavila dirko. Sedemnajst kolesarjev z Giordanom Cotturjem na čelu je nato sklenilo nadaljevati do hipodroma Montebello v Trstu. Za razumevanje časopisnih poročil sta pomembna oba kraja. Pri Pierisu so nehali meriti čas, v Montebellu je gledalce dočakal del karavane. Na zemljevidu je označena vas."
+        },
+        "people": [
+          "giordano-cottur"
+        ]
+      }
     }
   ],
   "storyPlaces": [
@@ -3056,6 +3246,46 @@
       "nameSource": {
         "title": "Breginj · GeoNames 3203471",
         "url": "https://www.geonames.org/3203471/breginj.html"
+      }
+    },
+    {
+      "id": "divaca",
+      "place": "Divaccia",
+      "note": {
+        "it": "La forma italiana Divaccia è attestata nell’Ottocento. Il punto sulla carta individua la casa Škratelj, sede del Museo degli attori cinematografici sloveni, in Kraška cesta 26.",
+        "en": "The Italian name Divaccia is documented in the nineteenth century. The marker identifies the Škratelj homestead, now the Museum of Slovenian Film Actors at Kraška cesta 26.",
+        "sl": "Italijansko poimenovanje Divaccia je izpričano v 19. stoletju. Točka označuje Škrateljnovo domačijo, kjer danes na Kraški cesti 26 domuje Muzej slovenskih filmskih igralcev."
+      },
+      "people": [
+        "ida-kravanja-ita-rina"
+      ],
+      "study": [
+        "ita-rina",
+        "ita-rina-provino-berlino"
+      ],
+      "nameSource": {
+        "title": "Triglavca, kraj češčenja plodnosti. Poizkus etimologije Divače",
+        "url": "https://ojs.zrc-sazu.si/sms/article/download/1656/1401/4356#page=10"
+      }
+    },
+    {
+      "id": "pieris",
+      "place": "Pieris",
+      "note": {
+        "it": "Il punto indica il centro abitato di Pieris sul basso Isonzo. La tappa fu fermata nei dintorni del paese. La posizione precisa dello sbarramento resta distinta da quella del paese sulla carta.",
+        "en": "The marker identifies the settlement of Pieris on the lower Isonzo. The stage was halted in the vicinity. The marker gives the position of the village, while accounts locate the roadblock outside it.",
+        "sl": "Točka označuje naselje Pieris ob spodnji Soči. Etapo so ustavili v bližini vasi. Lega naselja na zemljevidu se razlikuje od mesta, kjer je zapora ustavila karavano."
+      },
+      "people": [
+        "giordano-cottur"
+      ],
+      "study": [
+        "giro-pieris-1946",
+        "pieris-e-il-traguardo-di-montebello"
+      ],
+      "nameSource": {
+        "title": "Pieris (inhabited place), Getty Thesaurus of Geographic Names 7050592",
+        "url": "https://vocab.getty.edu/page/tgn/7050592"
       }
     }
   ]

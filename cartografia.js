@@ -44,6 +44,8 @@ const satelliteMap = {
     {id:"borovnica",label:"Borovnica",lon:14.36444,lat:45.91752,lx:48,ly:8,align:"start",mobile:{lx:98.5,ly:4,align:"end"}},
     {id:"cerkno",label:"Circhina",mapLabels:{it:"Circhina",sl:"Cerkno",en:"Cerkno / Circhina"},lon:13.9833333,lat:46.1166667,lx:36,ly:10,align:"start",mobile:{lx:50,ly:14.2,align:"center"}},
     {id:"breginj",label:"Bergogna",mapLabels:{it:"Bergogna",sl:"Breginj",en:"Breginj / Bergogna"},mapLabelLines:{en:["Breginj /","Bergogna"]},lon:13.42778,lat:46.26472,lx:24,ly:2,align:"center",mobile:{lx:50,ly:3,align:"center"},mapEdge:{it:"presso il margine nord della carta",en:"near the northern edge of the map",sl:"ob severnem robu zemljevida"}},
+    {id:"divaca",label:"Divaccia",mapLabels:{it:"Divaccia",sl:"Divača",en:"Divača / Divaccia"},mapLabelLines:{en:["Divača /","Divaccia"]},lon:13.97093,lat:45.68422,lx:60,ly:16,align:"start",mobile:{lx:98.5,ly:38,align:"end"}},
+    {id:"pieris",label:"Pieris",lon:13.4478,lat:45.8089,lx:12,ly:21,align:"start",mobile:{lx:1.5,ly:34,align:"start"}},
     {id:"trieste",label:"Trieste",lon:13.7685138889,lat:45.6493166667,lx:34,ly:17,align:"start",mobile:{lx:1.5,ly:34.6,align:"start"}},
     {id:"padriciano",label:"Padriciano / Padriče",mapLabels:{it:"Padriciano",sl:"Padriče",en:"Padriciano / Padriče"},mapLabelLines:{en:["Padriciano /","Padriče"]},lon:13.8433522,lat:45.6556425,lx:31,ly:12,align:"center",mobile:{lx:49,ly:35,align:"center"}},
     {id:"basovizza",label:"Basovizza / Bazovica",mapLabels:{it:"Basovizza",sl:"Bazovica",en:"Basovizza"},lon:13.8639,lat:45.6439,lx:52,ly:19,align:"start",mobile:{lx:98.5,ly:28,align:"end"}},
@@ -100,7 +102,9 @@ const storyGulfMap = {
     {...satelliteMap.spots.find(spot=>spot.id==="pirano"),lx:13,ly:80,align:"start",mobile:{lx:5,ly:81,align:"start"}},
     {...satelliteMap.spots.find(spot=>spot.id==="santa-croce-trieste"),lx:53,ly:48,align:"center",mobile:{lx:45,ly:48,align:"center"}},
     {...satelliteMap.spots.find(spot=>spot.id==="aurisina-nabrezina"),lx:63,ly:40,align:"start",mobile:{lx:98.5,ly:40,align:"end"}},
-    {...satelliteMap.spots.find(spot=>spot.id==="tomaj"),lx:95,ly:27,align:"end",mobile:{lx:97,ly:26,align:"end"}}
+    {...satelliteMap.spots.find(spot=>spot.id==="tomaj"),lx:95,ly:27,align:"end",mobile:{lx:97,ly:26,align:"end"}},
+    {...satelliteMap.spots.find(spot=>spot.id==="divaca"),lx:97,ly:39,align:"end",mobile:{lx:98,ly:37,align:"end"}},
+    {...satelliteMap.spots.find(spot=>spot.id==="pieris"),lx:15,ly:36,align:"end",mobile:{lx:4,ly:35,align:"start"}}
   ]
 };
 

@@ -597,5 +597,63 @@ const atlasVideosByRoute = {
       "cover": true,
       "coverAttribution": null
     }
+  ],
+  "studi/una-piazza-due-stati/index.html#piazzale-1947": [
+    {
+      "slug": "storia-confine-orientale-scuola-ascoli",
+      "title": "Storia del confine orientale · Scuola Media Ascoli",
+      "cover": true,
+      "coverAttribution": {
+        "caption": {
+          "it": "Piazzale della Transalpina e stazione di Nova Gorica, 16 ottobre 2010. Fotografia di Ajznponar, ritaglio orizzontale, CC BY-SA 3.0.",
+          "en": "Piazza della Transalpina / Trg Evrope and Nova Gorica station, 16 October 2010. Photograph by Ajznponar, cropped to landscape format, CC BY-SA 3.0.",
+          "sl": "Trg Evrope in železniška postaja v Novi Gorici, 16. oktobra 2010. Fotografija uporabnika Ajznponar, vodoravni izrez, CC BY-SA 3.0."
+        },
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nova_Gorica-train_station-from_NW_corner_of_Piazza_Transalpina.jpg",
+        "sourceLabel": {
+          "it": "Fotografia originale",
+          "en": "Original photograph",
+          "sl": "Izvirna fotografija"
+        },
+        "alt": {
+          "it": "La facciata della stazione e, in primo piano, il cartello «piazzale della Transalpina».",
+          "en": "The station façade, with the Italian street sign “piazzale della Transalpina” in the foreground.",
+          "sl": "Pročelje železniške postaje, v ospredju tabla z napisom »piazzale della Transalpina«."
+        }
+      }
+    }
+  ],
+  "luoghi/gorizia/index.html": [
+    {
+      "slug": "storia-confine-orientale-scuola-ascoli",
+      "title": "Storia del confine orientale · Scuola Media Ascoli",
+      "cover": true,
+      "coverAttribution": {
+        "caption": {
+          "it": "Piazzale della Transalpina e stazione di Nova Gorica, 16 ottobre 2010. Fotografia di Ajznponar, ritaglio orizzontale, CC BY-SA 3.0.",
+          "en": "Piazza della Transalpina / Trg Evrope and Nova Gorica station, 16 October 2010. Photograph by Ajznponar, cropped to landscape format, CC BY-SA 3.0.",
+          "sl": "Trg Evrope in železniška postaja v Novi Gorici, 16. oktobra 2010. Fotografija uporabnika Ajznponar, vodoravni izrez, CC BY-SA 3.0."
+        },
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nova_Gorica-train_station-from_NW_corner_of_Piazza_Transalpina.jpg",
+        "sourceLabel": {
+          "it": "Fotografia originale",
+          "en": "Original photograph",
+          "sl": "Izvirna fotografija"
+        },
+        "alt": {
+          "it": "La facciata della stazione e, in primo piano, il cartello «piazzale della Transalpina».",
+          "en": "The station façade, with the Italian street sign “piazzale della Transalpina” in the foreground.",
+          "sl": "Pročelje železniške postaje, v ospredju tabla z napisom »piazzale della Transalpina«."
+        }
+      }
+    }
+  ],
+  "studi/lessico/index.html#foiba-foibe": [
+    {
+      "slug": "foiba-marco-martinolli",
+      "title": "Foiba · poesia di Marco Martinolli",
+      "cover": true,
+      "coverAttribution": null
+    }
   ]
 };

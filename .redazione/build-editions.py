@@ -24,6 +24,8 @@ FOOTER = {
     'en':'This edition was translated from Italian with machine assistance. Quotations, original documents and recordings retain the language of the source.'}
 LABELS = {'it':'Lingua dell’edizione', 'sl':'Jezik izdaje', 'en':'Edition language'}
 COPY = [
+ ('Scarica la bibliografia in formato RIS','Download the RIS bibliography','Prenesite bibliografijo RIS'),
+ ('Zotero importa le voci come risorse web; titolo e collegamento restano quelli della fonte citata.','Zotero imports the entries as web resources; each keeps the cited source’s title and link.','Zotero zapise uvozi kot spletne vire; vsak ohrani naslov in povezavo citiranega vira.'),
  ('Pagine del documento','Document pages','Strani dokumenta'),
  ('L’estratto in italiano','English translation','Slovenski prevod'),
  ('Famiglie e spostamenti','Families and migration','Družine in selitve'),('Lavoro e città','Work and cities','Delo in mesta'),('Leggere le fonti','Reading the sources','Branje virov'),('Tutti i percorsi di ricerca','All research guides','Vsi raziskovalni vodniki'),('Archivi e lingue','Archives and languages','Arhivi in jeziki'),('Migrazioni','Migration','Selitve'),('Navigazione e sanità','Shipping and public health','Plovba in javno zdravje'),('Il porto ungherese','The Hungarian port','Ogrsko pristanišče'),

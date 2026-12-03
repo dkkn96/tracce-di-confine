@@ -861,6 +861,22 @@
         "Breginj",
         "Breginj / Bergogna"
       ]
+    },
+    {
+      "it": "Divaccia",
+      "sl": "Divača",
+      "en": "Divača / Divaccia",
+      "forms": [
+        "Divaccia",
+        "Divača",
+        "Divača / Divaccia"
+      ]
+    },
+    {
+      "it": "Pieris",
+      "sl": "Pieris",
+      "en": "Pieris",
+      "forms": ["Pieris"]
     }
   ],
   "protected": [

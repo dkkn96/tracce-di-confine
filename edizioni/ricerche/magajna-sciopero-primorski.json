@@ -1,0 +1,938 @@
+{
+  "id": "magajna-sciopero-primorski",
+  "title": {
+    "it": "Il fotografo, lo sciopero e il teatro sloveno di Trieste",
+    "en": "A press photographer, a strike and the Slovene theatre in Trieste",
+    "sl": "Fotoreporter, stavka in slovensko gledališče v Trstu"
+  },
+  "intro": {
+    "it": "Il 14 febbraio 1950 Mario Magajna lavorava per il quotidiano sloveno di Trieste. Nell’archivio è rimasta una cartella con la data e due parole, «Splošna stavka». Per capire perché quel giorno tanti operai fossero in sciopero, bisogna affiancare alla scheda del fotografo il giornale, le carte del sindacato e il rapporto del governo alleato.",
+    "en": "On 14 February 1950 Mario Magajna was working for Trieste’s Slovene daily newspaper. A folder in its archive bears the date and two words, “Splošna stavka” (general strike). Reading the photographer’s record alongside a newspaper report, union papers and the Allied administration’s account brings the workers’ demands into view.",
+    "sl": "Mario Magajna je 14. februarja 1950 delal za tržaški slovenski dnevnik. V njegovem arhivu je ohranjena mapa z datumom in kratkim naslovom »Splošna stavka«. Zakaj so tistega dne stavkali delavci v tržaški industriji, lahko razumemo, če ob fotografskem popisu preberemo še časopis, sindikalne dokumente in poročilo zavezniške uprave."
+  },
+  "chapters": [
+    {
+      "id": "trieste-sciopero-generale-1950-magajna",
+      "placeId": "trieste",
+      "years": "1950",
+      "people": [
+        "mario-magajna",
+        "stane-staresinic"
+      ],
+      "title": {
+        "it": "Trieste, una vertenza da 48 lire al giorno",
+        "en": "Trieste, a dispute over 48 lire a day",
+        "sl": "Trst, spor zaradi 48 lir na dan"
+      },
+      "paragraphs": [
+        {
+          "it": "La cartella 1142 del fondo del Primorski dnevnik porta la data del 14 febbraio 1950. La fototeca della Biblioteca nazionale slovena e degli studi di Trieste la registra in italiano come «Sciopero generale» e in sloveno come «Splošna stavka». Alla voce autore si legge Mario Maganja. Nel catalogo online si può consultare la scheda della cartella. Per esaminare le singole fotografie occorre rivolgersi alla fototeca.",
+          "en": "Folder 1142 in the Primorski dnevnik collection is dated 14 February 1950. The photo archive of the Slovene National and Study Library in Trieste catalogues it as “Splošna stavka” in Slovene and “Sciopero generale” in Italian. The photographer is listed as Mario Maganja. The folder record is available online. The individual photographs can be requested from the archive.",
+          "sl": "Mapa 1142 v fondu Primorskega dnevnika nosi datum 14. februar 1950. Fototeka Narodne in študijske knjižnice v Trstu jo navaja pod naslovoma »Splošna stavka« in »Sciopero generale«. Kot avtor je zapisan Mario Maganja. Na spletu je dostopen popis mape, posamezne fotografije pa je mogoče naročiti v fototeki."
+        },
+        {
+          "it": "L’inventario della CGIL colloca fra il 1° e il 20 febbraio una relazione sindacale sullo sciopero e cita una bozza d’accordo con gli industriali. Il corrispondente de l’Unità scrisse da Trieste il 20 febbraio. Secondo il suo resoconto, quasi ventiquattr’ore di trattative terminarono alle 9.30 di quella mattina. I lavoratori avevano chiesto un aumento del supplemento dell’indennità di contingenza. Il giornale riferì che avevano ottenuto un assegno fisso di 48 lire al giorno.",
+          "en": "The CGIL union inventory lists a report on the strike of 1–20 February and a draft agreement with industrial employers. On 20 February the correspondent for l’Unità reported from Trieste that nearly twenty-four hours of talks had ended at 9.30 that morning. The workers wanted an increase in their cost-of-living supplement. According to the paper they secured a fixed allowance of 48 lire a day.",
+          "sl": "V popisu arhiva sindikata CGIL sta navedena poročilo o stavki od 1. do 20. februarja in osnutek sporazuma z industrialci. Dopisnik časopisa l’Unità je 20. februarja iz Trsta poročal, da se je skoraj štiriindvajset ur pogajanj končalo ob pol desetih zjutraj. Delavci so zahtevali zvišanje dodatka za življenjske stroške. Po časopisnem poročilu so dosegli stalni dodatek v višini 48 lir na dan."
+        },
+        {
+          "it": "Per la stessa vertenza il comandante T. S. Airey scelse un’altra unità di misura. Nel rapporto annuale sulla zona angloamericana del Territorio Libero di Trieste dedicò allo sciopero una frase nel capitolo sull’industria. Durò tre settimane, scrisse, e rallentò seriamente la produzione. Il 29 marzo 1951 Regno Unito e Stati Uniti inviarono quel rapporto al Consiglio di sicurezza delle Nazioni Unite.",
+          "en": "The zone commander, T. S. Airey, measured the same dispute differently. In his annual report on the British–US Zone of the Free Territory of Trieste, he gave the strike a sentence in the section on industry. It lasted three weeks, he wrote, and seriously disrupted production. Britain and the United States sent his report to the United Nations Security Council on 29 March 1951.",
+          "sl": "Poveljnik cone T. S. Airey je isti spor presojal z drugega vidika. V letnem poročilu o britansko-ameriški coni Svobodnega tržaškega ozemlja je stavki namenil stavek v poglavju o industriji. Trajala je tri tedne, je zapisal, in resno ovirala proizvodnjo. Združeno kraljestvo in Združene države so njegovo poročilo 29. marca 1951 posredovale Varnostnemu svetu OZN."
+        },
+        {
+          "it": "Il numero d’inventario 1142 rinvia al lavoro fotografico. Il Primorski dnevnik uscito quel giorno si cerca invece per data nel catalogo della Biblioteca digitale slovena. Il confronto lascia aperta una domanda concreta per chi consulta i negativi e il giornale insieme. Quali immagini scelse la redazione per i lettori?",
+          "en": "Inventory number 1142 identifies the photographic assignment. The issue of Primorski dnevnik from that day can be found by date in the Digital Library of Slovenia. Reading the paper alongside the archive raises a question for anyone examining the negatives. Which photographs did the editors choose for their readers?",
+          "sl": "Inventarna številka 1142 označuje fotografsko gradivo. Številko Primorskega dnevnika, ki je izšla tistega dne, lahko po datumu poiščemo v Digitalni knjižnici Slovenije. Ob časopisu in negativih se odpira konkretno vprašanje. Katere fotografije je uredništvo izbralo za bralce?"
+        },
+        {
+          "it": "Undici anni dopo, Magajna fotografò Stane Starešinič nella parte di Amleto. Qui l’identificazione si può controllare. La scheda del ritratto dà il nome dell’attore, mentre il repertorio teatrale permette di risalire al regista, al cast e alla prima del 14 ottobre 1961. Due archivi conservano così tracce diverse dello stesso lavoro sul palcoscenico.",
+          "en": "Eleven years later Magajna photographed Stane Starešinič as Hamlet. The sitter can be identified from two records. The photograph names the actor, while the theatre repertoire records the director, the cast and the first performance on 14 October 1961. Together they document how the production reached the stage.",
+          "sl": "Enajst let pozneje je Magajna fotografiral Staneta Starešiniča v vlogi Hamleta. Igralčevo ime je navedeno ob portretu, gledališki repertoar pa razkriva zasedbo, režiserja in datum premiere, 14. oktober 1961. Dva vira tako osvetljujeta isto uprizoritev."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.fototeka.it/dettaglioCartella?cartella=1008",
+          "https://www.fototeka.it/"
+        ],
+        [
+          "https://dgagaeta.cultura.gov.it/public/uploads/documents/Strumenti/Strumenti_CLII_A.pdf#page=192",
+          "https://archivio.unita.news/assets/main/1950/02/21/page_004.pdf#page=1"
+        ],
+        [
+          "https://digitallibrary.un.org/record/480562/files/S_2062-EN.pdf#page=14",
+          "https://digitallibrary.un.org/record/480562/files/S_2062-EN.pdf#page=1"
+        ],
+        [
+          "https://www.fototeka.it/",
+          "https://knjiznica.it/it/informazioni-generali/",
+          "https://www.dlib.si/details/URN:NBN:SI:DOC-ZUQKYB7R"
+        ],
+        [
+          "https://repertoar.sigledal.org/predstava/4831/pdf#page=1",
+          "https://commons.wikimedia.org/wiki/File:Stane_Stare%C5%A1ini%C4%8D_kot_Hamlet_1961.jpg"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "1142 – Splošna stavka",
+          "url": "https://www.fototeka.it/dettaglioCartella?cartella=1008",
+          "by": {
+            "it": "Narodna in študijska knjižnica / Biblioteca Nazionale Slovena e degli Studi, Sezione di Storia ed Etnografia",
+            "en": "Narodna in študijska knjižnica / National and Study Library, History and Ethnography Section",
+            "sl": "Narodna in študijska knjižnica, Odsek za zgodovino in etnografijo"
+          },
+          "date": {
+            "it": "14 febbraio 1950 (data della cartella)",
+            "en": "14 February 1950 (folder date)",
+            "sl": "14. februar 1950 (datum mape)"
+          },
+          "detail": {
+            "it": "Scheda di cartella dell’inventario fotografico: titolo originale sloveno Splošna stavka, traduzione italiana Sciopero generale; luogo Trieste; autore Mario Maganja; fondo Primorski dnevnik. Non mostra né descrive i singoli fotogrammi e non riporta una licenza di riuso.",
+            "en": "Folder record in the photo inventory: original Slovene title Splošna stavka, Italian translation Sciopero generale; place Trieste; photographer Mario Maganja; Primorski dnevnik collection. It does not show or describe individual frames and states no reuse licence.",
+            "sl": "Zapis mape v fotografskem inventarju: izvirni slovenski naslov Splošna stavka, italijanski prevod Sciopero generale; kraj Trst; fotograf Mario Maganja; fond Primorski dnevnik. Ne prikazuje ali opisuje posameznih posnetkov in ne navaja licence za ponovno uporabo."
+          }
+        },
+        {
+          "title": "Fototeka.it – Passaggi per l’accesso al materiale",
+          "url": "https://www.fototeka.it/",
+          "by": {
+            "it": "Narodna in študijska knjižnica / Biblioteca Nazionale Slovena e degli Studi",
+            "en": "Narodna in študijska knjižnica / National and Study Library",
+            "sl": "Narodna in študijska knjižnica"
+          },
+          "date": {
+            "it": "Istruzioni online consultate il 3 dicembre 2026",
+            "en": "Online instructions consulted 3 December 2026",
+            "sl": "Spletna navodila, pregledana 3. decembra 2026"
+          },
+          "detail": {
+            "it": "Le cartelle sono descritte per contenuto, luogo, data e autore; per vedere le immagini si richiede accesso alle scansioni a bassa risoluzione, mentre ogni scansione ad alta risoluzione costa 10 euro. La pagina descrive l’accesso, non concede diritti di riuso.",
+            "en": "Folders are described by contents, place, date, and photographer; viewing requires a request for low-resolution scans, while each high-resolution scan costs €10. The page explains access, not reuse rights.",
+            "sl": "Mape so opisane z vsebino, krajem, datumom in fotografom; za ogled je treba zaprositi za nizkoločljivostne skene, vsak visokoločljivostni sken pa stane 10 evrov. Stran opisuje dostop, ne dovoljenja za ponovno uporabo."
+          }
+        },
+        {
+          "title": "Cgil. Inventario dell’Archivio storico (1944–1957). Tomo I",
+          "url": "https://dgagaeta.cultura.gov.it/public/uploads/documents/Strumenti/Strumenti_CLII_A.pdf#page=192",
+          "by": {
+            "it": "Archivio storico della Confederazione Generale Italiana del Lavoro; Direzione Generale Archivi",
+            "en": "Historical archive of the Italian General Confederation of Labour; Directorate-General for Archives",
+            "sl": "Zgodovinski arhiv Italijanske splošne konfederacije dela; Generalni direktorat za arhive"
+          },
+          "date": {
+            "it": "Inventario online, senza data editoriale verificata",
+            "en": "Online inventory; publication date not verified",
+            "sl": "Spletni inventar; datum izdaje ni preverjen"
+          },
+          "detail": {
+            "it": "Alle pp. 320–321 a stampa (pagina PDF 192), fascicolo 131, “Lotte sindacali in genere”, l’inventario segnala una relazione della Confederazione dei sindacati unici del Territorio libero di Trieste sullo sciopero, 1–20 febbraio 1950, e una bozza d’accordo con gli industriali.",
+            "en": "On printed pp. 320–321 (PDF page 192), file 131, “Lotte sindacali in genere”, the inventory notes a report by the United Trade Unions of the Free Territory of Trieste on the strike, 1–20 February 1950, and a draft agreement with industrialists.",
+            "sl": "Na tiskani str. 320–321 (stran PDF 192), fascikel 131, »Lotte sindacali in genere«, inventar navaja poročilo Konfederacije enotnih sindikatov Svobodnega tržaškega ozemlja o stavki od 1. do 20. februarja 1950 in osnutek sporazuma z industrijalci."
+          }
+        },
+        {
+          "title": "Report of the Administration of the British/United States Zone of the Free Territory of Trieste, 1 January to 31 December 1950",
+          "url": "https://digitallibrary.un.org/record/480562/files/S_2062-EN.pdf#page=14",
+          "by": {
+            "it": "T. S. Airey, comandante della zona britannico-statunitense; trasmesso dai rappresentanti di Regno Unito e Stati Uniti al Consiglio di sicurezza ONU",
+            "en": "T. S. Airey, Commander of the British/United States Zone; transmitted by the United Kingdom and United States representatives to the UN Security Council",
+            "sl": "T. S. Airey, poveljnik britansko-ameriške cone; predstavnika Združenega kraljestva in ZDA sta poročilo posredovala Varnostnemu svetu ZN"
+          },
+          "date": {
+            "it": "29 marzo 1951; relazione sull’anno 1950",
+            "en": "29 March 1951; report for 1950",
+            "sl": "29. marec 1951; poročilo za leto 1950"
+          },
+          "detail": {
+            "it": "Documento ONU S/2062, pagina stampata 14 e pagina PDF 14, sezione Industry: afferma che lo sciopero generale di febbraio durò tre settimane e interruppe seriamente la produzione. La lettera di trasmissione è a pagina PDF 1 e data il rapporto come prodotto dell’amministrazione della zona del Territorio libero di Trieste.",
+            "en": "UN document S/2062, printed page 14 and PDF page 14, Industry section: states that the February general strike lasted three weeks and seriously disrupted production. The transmittal letter is on PDF page 1 and identifies the report as an account by the administration of the Free Territory of Trieste zone.",
+            "sl": "Dokument ZN S/2062, tiskana stran 14 oziroma stran PDF 14, razdelek Industry: navaja, da je februarska splošna stavka trajala tri tedne in resno prekinila proizvodnjo. Spremno pismo je na strani PDF 1 in poročilo opredeli kot poročilo uprave cone Svobodnega tržaškega ozemlja."
+          }
+        },
+        {
+          "title": "Lo sciopero di Trieste si è concluso vittoriosamente",
+          "url": "https://archivio.unita.news/assets/main/1950/02/21/page_004.pdf#page=1",
+          "by": {
+            "it": "L’Unità, corrispondente da Trieste",
+            "en": "L’Unità, correspondent in Trieste",
+            "sl": "L’Unità, dopisnik iz Trsta"
+          },
+          "date": {
+            "it": "21 febbraio 1950, pagina stampata 4 (PDF pagina 1)",
+            "en": "21 February 1950, printed page 4 (PDF page 1)",
+            "sl": "21. februar 1950, tiskana stran 4 (stran PDF 1)"
+          },
+          "detail": {
+            "it": "Cronaca da Trieste del 20 febbraio, stampata il 21 a pagina 4. La colonna riferisce l’orario conclusivo, la durata delle trattative in ore e l’assegno giornaliero di 48 lire.",
+            "en": "A dispatch from Trieste dated 20 February, printed on page 4 on 21 February. It reports when talks ended, their length in hours and the daily allowance of 48 lire.",
+            "sl": "Dopis iz Trsta z dne 20. februarja, objavljen 21. februarja na strani 4. Navaja čas zaključka pogajanj, njihovo trajanje v urah in dnevni dodatek 48 lir."
+          }
+        },
+        {
+          "title": "Primorski dnevnik",
+          "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-ZUQKYB7R",
+          "by": {
+            "it": "Digitalna knjižnica Slovenije (dLib.si), record di Goriška knjižnica Franceta Bevka",
+            "en": "Digital Library of Slovenia (dLib.si), record supplied by Goriška knjižnica Franceta Bevka",
+            "sl": "Digitalna knjižnica Slovenije (dLib.si), zapis Goriške knjižnice Franceta Bevka"
+          },
+          "date": {
+            "it": "17 febbraio 1950, anno 6, numero 1419",
+            "en": "17 February 1950, volume 6, issue 1419",
+            "sl": "17. februar 1950, letnik 6, številka 1419"
+          },
+          "detail": {
+            "it": "Record bibliografico di un numero del quotidiano tre giorni dopo la data della cartella. I metadati confermano testata, data e numero; non confermano che la fotografia specifica sia stata pubblicata nell’edizione.",
+            "en": "Bibliographic record for an issue of the newspaper three days after the folder date. Its metadata confirm the title, date, and issue number; they do not confirm that this particular photograph appeared in the issue.",
+            "sl": "Bibliografski zapis številke časopisa, izdane tri dni po datumu mape. Metapodatki potrjujejo naslov, datum in številko, ne pa objave te konkretne fotografije v tej številki."
+          }
+        },
+        {
+          "title": "Informazioni generali",
+          "url": "https://knjiznica.it/it/informazioni-generali/",
+          "by": {
+            "it": "Narodna in študijska knjižnica / Biblioteca Nazionale Slovena e degli Studi",
+            "en": "Narodna in študijska knjižnica / National and Study Library",
+            "sl": "Narodna in študijska knjižnica"
+          },
+          "date": {
+            "it": "Pagina istituzionale consultata il 3 dicembre 2026",
+            "en": "Institutional page consulted 3 December 2026",
+            "sl": "Institucionalna stran, pregledana 3. decembra 2026"
+          },
+          "detail": {
+            "it": "La NŠK descrive l’archivio di Mario Magajna come oltre 8.000 buste e circa 300.000 negativi; dichiara digitalizzati i negativi del fondo Primorski dnevnik e consultabili in sede o tramite Fototeka.it.",
+            "en": "NŠK describes Mario Magajna’s archive as more than 8,000 envelopes and about 300,000 negatives; it says the negatives in the Primorski dnevnik collection are digitized and available for consultation at the library or through Fototeka.it.",
+            "sl": "NŠK opisuje arhiv Maria Magajne kot več kot 8.000 map in približno 300.000 negativov; navaja, da so negativi iz fonda Primorski dnevnik digitalizirani in dostopni za ogled v knjižnici ali prek Fototeka.it."
+          }
+        },
+        {
+          "title": "998 – Nagrajevanje kolesarjev",
+          "url": "https://www.fototeka.it/dettaglioCartella?cartella=878",
+          "by": {
+            "it": "Narodna in študijska knjižnica / Biblioteca Nazionale Slovena e degli Studi, Sezione di Storia ed Etnografia",
+            "en": "Narodna in študijska knjižnica / National and Study Library, History and Ethnography Section",
+            "sl": "Narodna in študijska knjižnica, Odsek za zgodovino in etnografijo"
+          },
+          "date": {
+            "it": "31 agosto 1949",
+            "en": "31 August 1949",
+            "sl": "31. avgust 1949"
+          },
+          "detail": {
+            "it": "Scheda di cartella del fondo Primorski dnevnik: titolo sloveno Nagrajevanje kolesarjev, luogo Portorož / Portorose, autore Mario Maganja. Non identifica i ciclisti e non mostra il negativo.",
+            "en": "Folder record in the Primorski dnevnik collection: Slovene title Nagrajevanje kolesarjev, place Portorož, photographer Mario Maganja. It does not identify the cyclists or show the negative.",
+            "sl": "Zapis mape v fondu Primorski dnevnik: slovenski naslov Nagrajevanje kolesarjev, kraj Portorož, fotograf Mario Maganja. Kolesarjev ne imenuje in negativa ne prikazuje."
+          }
+        },
+        {
+          "title": "William Shakespeare: Hamlet, Slovensko stalno gledališče Trst",
+          "url": "https://repertoar.sigledal.org/predstava/4831/pdf#page=1",
+          "by": {
+            "it": "Sigledal, repertorio dei teatri sloveni",
+            "en": "Sigledal, Slovene theatre repertory",
+            "sl": "Sigledal, repertoar slovenskih gledališč"
+          },
+          "date": {
+            "it": "Prima: 14 ottobre 1961; stagione 1961–1962",
+            "en": "Premiere: 14 October 1961; 1961–1962 season",
+            "sl": "Premiera: 14. oktober 1961; sezona 1961–1962"
+          },
+          "detail": {
+            "it": "La scheda del repertorio, PDF p. 1, indica Jože Babič alla regia, Stane Starešinič nel ruolo di Amleto e 17 repliche nella stagione 1961–1962.",
+            "en": "The repertory record, PDF p. 1, lists Jože Babič as director, Stane Starešinič as Hamlet, and 17 performances in the 1961–1962 season.",
+            "sl": "Repertoarni zapis na str. 1 PDF navaja režiserja Jožeta Babiča, Staneja Starešiniča v vlogi Hamleta in 17 ponovitev v sezoni 1961–1962."
+          }
+        },
+        {
+          "title": "Stane Starešinič kot Hamlet 1961",
+          "url": "https://commons.wikimedia.org/wiki/File:Stane_Stare%C5%A1ini%C4%8D_kot_Hamlet_1961.jpg",
+          "by": {
+            "it": "Mario Magajna, secondo la scheda del file Wikimedia Commons",
+            "en": "Mario Magajna, according to the Wikimedia Commons file record",
+            "sl": "Mario Magajna po zapisu datoteke na Wikimedia Commons"
+          },
+          "date": {
+            "it": "1961 (la data precisa dello scatto non è indicata)",
+            "en": "1961 (the exact date of the photograph is not stated)",
+            "sl": "1961 (natančen datum fotografiranja ni naveden)"
+          },
+          "detail": {
+            "it": "La descrizione slovena identifica Stane Starešinič come Amleto, la regia di Jože Babič e la prima del 14 ottobre 1961; il campo Source rinvia al record fotografico Sigledal img:27. Commons appone l’etichetta PD-Slovenia, il cui razionale dipende dalla pubblicazione della fotografia prima del 1970; la scheda non documenta autonomamente tale prima pubblicazione. Nel dossier si collega il record senza riprodurre il file.",
+            "en": "The Slovene description identifies Stane Starešinič as Hamlet, names Jože Babič as director, and gives the premiere date as 14 October 1961; the Source field points to Sigledal photo record img:27. Commons applies the PD-Slovenia tag, whose rationale depends on the photograph having been published before 1970; the file page does not independently document that first publication. This dossier links to the record without reproducing the file.",
+            "sl": "Slovenski opis identificira Staneja Starešiniča kot Hamleta, navaja režiserja Jožeta Babiča in premiero 14. oktobra 1961; polje Source vodi do fotografskega zapisa Sigledal img:27. Commons uporablja oznako PD-Slovenia, katere utemeljitev je odvisna od tega, da je bila fotografija objavljena pred letom 1970; stran datoteke prve objave ne dokazuje samostojno. Dosje zapis poveže, datoteke pa ne reproducira."
+          }
+        },
+        {
+          "title": "Report of the Administration of the British/United States Zone of the Free Territory of Trieste, 1 January to 31 December 1950",
+          "url": "https://digitallibrary.un.org/record/480562/files/S_2062-EN.pdf#page=1",
+          "by": {
+            "it": "T. S. Airey, comandante della zona britannico-statunitense; trasmesso dai rappresentanti di Regno Unito e Stati Uniti al Consiglio di sicurezza ONU",
+            "en": "T. S. Airey, Commander of the British/United States Zone; transmitted by the United Kingdom and United States representatives to the UN Security Council",
+            "sl": "T. S. Airey, poveljnik britansko-ameriške cone; predstavnika Združenega kraljestva in ZDA sta poročilo posredovala Varnostnemu svetu ZN"
+          },
+          "date": {
+            "it": "29 marzo 1951; relazione sull’anno 1950",
+            "en": "29 March 1951; report for 1950",
+            "sl": "29. marec 1951; poročilo za leto 1950"
+          },
+          "detail": {
+            "it": "La lettera del 29 marzo 1951 accompagna il rapporto per l’anno 1950. I rappresentanti britannico e statunitense lo trasmisero al Consiglio di sicurezza. L’autore del rapporto era il comandante della zona T. S. Airey.",
+            "en": "The covering letter of 29 March 1951 transmitted the report for 1950 to the Security Council. The British and US representatives signed the letter. The author of the report was the zone commander, T. S. Airey.",
+            "sl": "Britanski in ameriški predstavnik sta s spremnim pismom z dne 29. marca 1951 Varnostnemu svetu poslala poročilo za leto 1950. Napisal ga je poveljnik cone T. S. Airey."
+          }
+        }
+      ],
+      "timeline": {
+        "era": "frontiera",
+        "sortDate": "1950-02-14",
+        "when": {
+          "it": "14 febbraio 1950",
+          "en": "14 February 1950",
+          "sl": "14. februar 1950"
+        },
+        "title": {
+          "it": "Magajna fotografa lo sciopero di Trieste",
+          "en": "Magajna records the Trieste industrial strike",
+          "sl": "Magajna beleži stavko v tržaški industriji"
+        },
+        "description": {
+          "it": "La cartella 1142 del fondo Primorski dnevnik è attribuita a Mario Maganja e registrata a Trieste con il titolo Splošna stavka.",
+          "en": "Folder 1142 in the Primorski dnevnik collection is credited to Mario Maganja and catalogued in Trieste under the title Splošna stavka.",
+          "sl": "Mapa 1142 v fondu Primorski dnevnik je pripisana Mariu Maganji in katalogizirana v Trstu z naslovom Splošna stavka."
+        },
+        "sourceUrl": "https://www.fototeka.it/dettaglioCartella?cartella=1008",
+        "before": "london"
+      },
+      "evidenceNote": {
+        "it": "Il giornale conta le lire, il governo militare misura le settimane di produzione. Sono due modi di descrivere la stessa vertenza.",
+        "en": "One report counts lire, the other counts weeks of industrial output. They describe the same dispute from different positions.",
+        "sl": "Časopisni dopisnik šteje lire, vojaška uprava meri tedne proizvodnje. Isti spor opisujeta z različnih vidikov."
+      },
+      "evidence": [
+        {
+          "label": {
+            "it": "l’Unità, 21 febbraio 1950, p. 4",
+            "en": "l’Unità, 21 February 1950, p. 4",
+            "sl": "l’Unità, 21. februarja 1950, str. 4"
+          },
+          "originalLang": "it",
+          "value": "48 lire giornaliere come assegno straordinario a carattere fisso e continuativo",
+          "translation": {
+            "it": "48 lire giornaliere come assegno straordinario a carattere fisso e continuativo",
+            "en": "48 lire a day as a fixed, continuing special allowance",
+            "sl": "48 lir na dan kot stalni posebni dodatek"
+          }
+        },
+        {
+          "label": {
+            "it": "Rapporto del governo militare, documento ONU S/2062, p. 14",
+            "en": "Military government report, UN document S/2062, p. 14",
+            "sl": "Poročilo vojaške uprave, dokument OZN S/2062, str. 14"
+          },
+          "originalLang": "en",
+          "value": "a general strike in February which lasted for three weeks and seriously disrupted production",
+          "translation": {
+            "it": "uno sciopero generale di febbraio che durò tre settimane e ostacolò gravemente la produzione",
+            "en": "a general strike in February which lasted for three weeks and seriously disrupted production",
+            "sl": "februarska splošna stavka, ki je trajala tri tedne in močno ovirala proizvodnjo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "quando-gli-attori-occuparono-il-teatro",
+      "placeId": "trieste",
+      "years": "1961–1977",
+      "people": [
+        "mario-magajna",
+        "stane-staresinic"
+      ],
+      "publishedOn": "2026-12-03",
+      "title": {
+        "it": "Quando attori e tecnici occuparono il teatro",
+        "en": "When actors and technicians occupied their theatre",
+        "sl": "Ko so igralci in tehniki zasedli gledališče"
+      },
+      "sources": [
+        {
+          "title": "Belokranjec na braniku slovenstva",
+          "by": "Andrej Bartelj · Dolenjski list",
+          "url": "https://www.dlib.si/details/URN:NBN:SI:doc-2OORGQBJ",
+          "date": {
+            "it": "8 luglio 1976",
+            "en": "8 July 1976",
+            "sl": "8. julij 1976"
+          },
+          "detail": {
+            "it": "Intervista a Stane Starešinič pubblicata nel settimanale di Novo Mesto, annata 27, numero 28. L’attore racconta l’occupazione del Kulturni dom e recita per il cronista il monologo di Amleto in due lingue. La copia catalogata a Novo Mesto porta la segnatura P IV 78897.",
+            "en": "Interview with Stane Starešinič in the Novo Mesto weekly, year 27, issue 28. The actor recalls the occupation of the Kulturni dom and recites Hamlet’s monologue for the reporter in two languages. The Novo Mesto copy is catalogued under shelfmark P IV 78897.",
+            "sl": "Pogovor s Stanetom Starešiničem je izšel v novomeškem tedniku, letnik 27, št. 28. Igralec se spominja zasedbe Kulturnega doma in novinarju odrecitira Hamletov monolog v dveh jezikih. Novomeški izvod ima signaturo P IV 78897."
+          }
+        },
+        {
+          "url": "https://www.slori.org/wp-content/uploads/2015/11/un_teatro_per_la_citta_def_splet.pdf#page=151",
+          "title": "Un teatro per la città. Breve storia del teatro sloveno di Trieste dal 1850 al 2000",
+          "by": "Bogomila Kravos · SLORI · SSG · SLOGI",
+          "date": "2015",
+          "detail": {
+            "it": "A pagina 151 Kravos ricostruisce la decisione di interrompere gli spettacoli, gli incontri con i sindacati, l’occupazione e il riconoscimento del 1977. Vi riproduce una fotografia dell’occupazione proveniente dalla NŠK.",
+            "en": "On p. 151 Kravos traces the suspension of performances, meetings with the unions, the occupation and the 1977 recognition. The page includes an NŠK photograph of the occupation.",
+            "sl": "Na str. 151 Kravos opisuje prekinitev predstav, sestanke s sindikati, zasedbo in priznanje leta 1977. Na isti strani je fotografija zasedbe iz NŠK."
+          }
+        },
+        {
+          "url": "https://lexview-int.regione.fvg.it/FontiNormative/xml/xmlLex.aspx?anno=1976&legge=37#art1",
+          "title": "Concessione di fidejussione regionale al Teatro Stabile Sloveno di Trieste",
+          "by": "Regione autonoma Friuli Venezia Giulia",
+          "date": {
+            "it": "5 agosto 1976",
+            "en": "5 August 1976",
+            "sl": "5. avgust 1976"
+          },
+          "detail": {
+            "it": "Legge regionale 5 agosto 1976, n. 37, prima pagina del PDF di consultazione Lexview. Il Bollettino ufficiale regionale pubblicò l’atto il 6 agosto, nel n. 62. Il testo entrò in vigore il 21 agosto.",
+            "en": "Regional Law no. 37 of 5 August 1976. This is the first page of the Lexview reading copy. The regional official bulletin published the act on 6 August in issue 62. It took effect on 21 August.",
+            "sl": "Deželni zakon št. 37 z dne 5. avgusta 1976. Prva stran prepisa v zbirki Lexview. Uradni deželni vestnik je zakon objavil 6. avgusta v 62. številki. Veljati je začel 21. avgusta."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.slori.org/wp-content/uploads/2015/11/un_teatro_per_la_citta_def_splet.pdf#page=151"
+        ],
+        [
+          "https://www.dlib.si/details/URN:NBN:SI:doc-2OORGQBJ",
+          "https://www.slori.org/wp-content/uploads/2015/11/un_teatro_per_la_citta_def_splet.pdf#page=151"
+        ],
+        [
+          "https://lexview-int.regione.fvg.it/FontiNormative/xml/xmlLex.aspx?anno=1976&legge=37#art1",
+          "https://www.slori.org/wp-content/uploads/2015/11/un_teatro_per_la_citta_def_splet.pdf#page=151"
+        ]
+      ],
+      "paragraphs": [
+        {
+          "it": "Nel 1961 Stane Starešinič poteva salire sul palco di Trieste e recitare Shakespeare in sloveno. Quindici anni dopo, a rischio era la possibilità stessa di mettere in scena uno spettacolo. Il 29 aprile 1976 la direzione comunicò alla compagnia di essere insolvente. Il 3 maggio attori e tecnici incontrarono CGIL, CISL e UIL. L’assemblea decise di occupare il teatro.",
+          "en": "In 1961 Stane Starešinič could take the stage in Trieste and perform Shakespeare in Slovene. Fifteen years later the company’s ability to stage any play was in doubt. On 29 April 1976 the board told the company it could no longer pay its debts. Actors and technicians met three Italian trade unions on 3 May. The assembly voted to occupy the theatre.",
+          "sl": "Leta 1961 je Stane Starešinič stopil na tržaški oder in igral Shakespeara v slovenščini. Petnajst let pozneje je bilo vprašanje, ali bodo sploh še lahko uprizarjali predstave. Uprava je 29. aprila 1976 ansamblu sporočila, da ne more več poravnavati dolgov. Tretjega maja so se igralci in tehniki sestali s sindikati CGIL, CISL in UIL. Skupščina je sklenila zasesti gledališče."
+        },
+        {
+          "it": "Nel luglio 1976 Starešinič spiegò ad Andrej Bartelj perché il personale avesse occupato il Kulturni dom. La direzione sosteneva le rivendicazioni dei dipendenti. Uno sciopero contro di lei avrebbe mancato l’interlocutore. Tenendo chiuso l’edificio e ricevendo giornalisti e delegazioni, la compagnia chiedeva alle autorità pubbliche di prendere posizione sul finanziamento del teatro.",
+          "en": "In July 1976 Starešinič explained to Andrej Bartelj why the staff had occupied the Kulturni dom. The board supported the employees’ demands. A strike against it would have addressed the wrong party. By keeping the building closed and receiving journalists and delegations, the company pressed the public authorities to act on theatre funding.",
+          "sl": "Julija 1976 je Starešinič Andreju Bartlju pojasnil, zakaj je kolektiv zasedel Kulturni dom. Uprava je podpirala zahteve zaposlenih. S stavko proti njej bi se obrnili na napačen naslov. Dom so držali zaprt, sprejemali novinarje in delegacije ter od javnih oblasti zahtevali, naj uredijo financiranje gledališča."
+        },
+        {
+          "it": "Il 5 agosto la Regione Friuli Venezia Giulia autorizzò una garanzia fino a 300 milioni di lire. Il meccanismo si legge nell’articolo 1. Il teatro poteva chiedere anticipazioni al proprio tesoriere per pagare il personale e le spese di funzionamento, con la Regione come garante. L’anno successivo il ministero riconobbe formalmente la compagnia come teatro stabile.",
+          "en": "On 5 August the Friuli Venezia Giulia region authorised a guarantee of up to 300 million lire. Article 1 explains how it worked. The theatre could obtain advances from its treasury provider to pay staff and running costs, with the region standing surety. The following year the ministry formally recognised the company as a permanent theatre.",
+          "sl": "Dežela Furlanija - Julijska krajina je 5. avgusta odobrila poroštvo do 300 milijonov lir. Mehanizem opisuje prvi člen zakona. Gledališče je lahko pri svojem zakladniku najelo predujme za plače in tekoče poslovanje, zanje pa je jamčila dežela. Naslednje leto je ministrstvo ustanovi uradno priznalo status stalnega gledališča."
+        }
+      ],
+      "facsimile": {
+        "src": "assets/teatro-sloveno-legge-1976.webp",
+        "thumb": "assets/teatro-sloveno-legge-1976-620.webp",
+        "preview": {
+          "src": "assets/teatro-sloveno-legge-1976-620.webp",
+          "width": 620
+        },
+        "width": 1600,
+        "height": 2264,
+        "url": "https://lexview-int.regione.fvg.it/FontiNormative/xml/xmlLex.aspx?anno=1976&legge=37#art1",
+        "licenseUrl": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633~art5",
+        "license": {
+          "it": "Atto ufficiale, art. 5 della legge 633/1941",
+          "en": "Official act, Article 5 of Italian Law 633/1941",
+          "sl": "Uradni akt, 5. člen italijanskega zakona 633/1941"
+        },
+        "sourceLabel": {
+          "it": "Consiglio regionale del Friuli Venezia Giulia, Lexview",
+          "en": "Regional Council of Friuli Venezia Giulia, Lexview",
+          "sl": "Deželni svet Furlanije - Julijske krajine, Lexview"
+        },
+        "title": {
+          "it": "La garanzia per il teatro, 5 agosto 1976",
+          "en": "The guarantee for the theatre, 5 August 1976",
+          "sl": "Poroštvo za gledališče, 5. avgust 1976"
+        },
+        "alt": {
+          "it": "Prima pagina del testo della legge. L’articolo 1 fissa a 300 milioni di lire il tetto delle anticipazioni garantite.",
+          "en": "First page of the law. Article 1 sets a ceiling of 300 million lire on the advances the region could guarantee.",
+          "sl": "Prva stran zakona. Prvi člen omejuje višino predujmov, za katere lahko jamči dežela, na 300 milijonov lir."
+        },
+        "caption": {
+          "it": "Legge regionale 5 agosto 1976, n. 37, prima pagina del PDF di consultazione Lexview. Il Bollettino ufficiale regionale pubblicò l’atto il 6 agosto, nel n. 62. Il testo entrò in vigore il 21 agosto.",
+          "en": "Regional Law no. 37 of 5 August 1976. This is the first page of the Lexview reading copy. The regional official bulletin published the act on 6 August in issue 62. It took effect on 21 August.",
+          "sl": "Deželni zakon št. 37 z dne 5. avgusta 1976. Prva stran prepisa v zbirki Lexview. Uradni deželni vestnik je zakon objavil 6. avgusta v 62. številki. Veljati je začel 21. avgusta."
+        },
+        "showInline": true,
+        "catalogue": {
+          "id": "teatro-sloveno-trieste-legge-1976",
+          "originalTitle": "Concessione di fidejussione regionale al Teatro Stabile Sloveno di Trieste",
+          "title": {
+            "it": "La garanzia per il teatro, 5 agosto 1976",
+            "en": "The guarantee for the theatre, 5 August 1976",
+            "sl": "Poroštvo za gledališče, 5. avgust 1976"
+          },
+          "by": {
+            "it": "Regione autonoma Friuli Venezia Giulia",
+            "en": "Autonomous Region of Friuli Venezia Giulia",
+            "sl": "Avtonomna dežela Furlanija - Julijska krajina"
+          },
+          "date": {
+            "it": "5 agosto 1976",
+            "en": "5 August 1976",
+            "sl": "5. avgust 1976"
+          },
+          "topic": {
+            "it": "Teatro sloveno a Trieste",
+            "en": "Slovene theatre in Trieste",
+            "sl": "Slovensko gledališče v Trstu"
+          },
+          "note": {
+            "it": "Legge regionale 5 agosto 1976, n. 37, prima pagina del PDF di consultazione Lexview. Il Bollettino ufficiale regionale pubblicò l’atto il 6 agosto, nel n. 62. Il testo entrò in vigore il 21 agosto.",
+            "en": "Regional Law no. 37 of 5 August 1976. This is the first page of the Lexview reading copy. The regional official bulletin published the act on 6 August in issue 62. It took effect on 21 August.",
+            "sl": "Deželni zakon št. 37 z dne 5. avgusta 1976. Prva stran prepisa v zbirki Lexview. Uradni deželni vestnik je zakon objavil 6. avgusta v 62. številki. Veljati je začel 21. avgusta."
+          },
+          "rights": {
+            "it": "Prima pagina del testo di consultazione della Regione, resa in WebP. Fonte Lexview, legge regionale 5 agosto 1976, n. 37. Articolo 5 della legge italiana sul diritto d’autore per i testi degli atti ufficiali.",
+            "en": "First page of the Regional Council’s reading copy, rendered as WebP. Source: Lexview, Regional Law no. 37 of 5 August 1976. Article 5 of Italian copyright law applies to official texts.",
+            "sl": "Prva stran deželnega prepisa za branje, pretvorjena v WebP. Vir je zbirka Lexview, deželni zakon št. 37 z dne 5. avgusta 1976. Za uradna besedila velja 5. člen italijanskega zakona o avtorski pravici."
+          },
+          "license": {
+            "it": "Atto ufficiale, art. 5 della legge 633/1941",
+            "en": "Official act, Article 5 of Italian Law 633/1941",
+            "sl": "Uradni akt, 5. člen italijanskega zakona 633/1941"
+          },
+          "licenseUrl": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633~art5"
+        }
+      }
+    }
+  ],
+  "people": [
+    {
+      "id": "mario-magajna",
+      "name": "Mario Magajna / Mario Maganja",
+      "placeId": "trieste",
+      "era": "frontiera",
+      "when": {
+        "it": "1916–2007",
+        "en": "1916–2007",
+        "sl": "1916–2007"
+      },
+      "place": {
+        "it": "Trieste e Santa Croce",
+        "en": "Trieste / Trst and Santa Croce / Križ",
+        "sl": "Trst in Križ"
+      },
+      "title": {
+        "it": "Mario Magajna, fotoreporter del Primorski dnevnik",
+        "en": "Mario Magajna, photojournalist for Primorski dnevnik",
+        "sl": "Mario Maganja, fotoreporter Primorskega dnevnika"
+      },
+      "intro": {
+        "it": "A dodici anni circa, poco dopo il trasferimento della famiglia da Santa Croce a Trieste, Mario ricevette la prima macchina fotografica. Imparò a sviluppare fotografie in un laboratorio, poi radiografie in ospedale. Al Primorski dnevnik il suo lavoro quotidiano diventò un archivio della vita slovena a Trieste.",
+        "en": "Mario received his first camera at about twelve, shortly after his family moved from Križ to Trieste. He learned to develop photographs in a laboratory, then X-rays in a hospital. His daily work for Primorski dnevnik grew into a photographic archive of Slovene life in Trieste.",
+        "sl": "Prvi fotoaparat je Mario dobil pri približno dvanajstih letih, kmalu po selitvi družine iz Križa v Trst. V fotolaboratoriju se je naučil razvijati fotografije, v bolnišnici pa rentgenske posnetke. Iz njegovega vsakodnevnega dela za Primorski dnevnik je nastal fotografski arhiv življenja tržaških Slovencev."
+      },
+      "headings": [
+        {
+          "it": "Due grafie, un archivio nominativo",
+          "en": "Two spellings, one named photographer",
+          "sl": "Dve pisavi, en imenovani fotograf"
+        },
+        {
+          "it": "Dal laboratorio al giornale",
+          "en": "From the photo lab to the newspaper",
+          "sl": "Iz laboratorija v časopis"
+        },
+        {
+          "it": "Il fotoreporter nel lavoro quotidiano",
+          "en": "The photojournalist’s daily work",
+          "sl": "Vsakdanje delo fotoreporterja"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Le fonti usano entrambe le forme del cognome. La voce della Slovenska biografija è intestata Maganja, Mario e precisa che il cognome viene scritto anche Magajna; la fototeca NŠK attribuisce le immagini a Mario Maganja, mentre il Museo etnografico sloveno e il repertorio di mostre usano Mario Magajna. Per rispettare le fonti, il profilo conserva entrambe le grafie e cita quella presente in ogni scheda.",
+          "en": "The sources use both surname forms. The Slovenska biografija entry is headed Maganja, Mario and notes that the surname is also written Magajna; NŠK’s photo catalogue credits Mario Maganja, while the Slovene Ethnographic Museum and exhibition repertory use Mario Magajna. The profile therefore keeps both spellings and quotes the form used by each record.",
+          "sl": "Viri uporabljajo obe obliki priimka. Geslo v Slovenski biografiji je naslovljeno Maganja, Mario in pojasnjuje, da se priimek piše tudi Magajna; katalog NŠK fotografije pripisuje Mariu Maganji, Slovenski etnografski muzej in razstavni repertoar pa uporabljata obliko Mario Magajna. Profil zato ohranja obe pisavi in pri vsakem zapisu navaja obliko, ki jo uporablja vir."
+        },
+        {
+          "it": "La biografia della SAZU ricorda che Magajna iniziò a fotografare da adolescente e imparò tecnica e stampa lavorando nel laboratorio Fotoradiottica a Trieste. In seguito lavorò all’ospedale cittadino, fotografando interventi e sviluppando radiografie; partecipò anche come fotografo alla cellula del Fronte di liberazione attiva nell’ospedale. Nel maggio 1945 fotografò l’arrivo dei partigiani jugoslavi a Trieste.",
+          "en": "The SAZU biography says Magajna began taking photographs as a teenager and learned photographic technique and printing while working at the Fotoradiottica laboratory in Trieste. He later worked at the city hospital, photographing operations and developing radiographs; he also took photographs for the Liberation Front cell active there. In May 1945 he photographed the arrival of Yugoslav partisans in Trieste.",
+          "sl": "Biografija SAZU navaja, da je Magajna začel fotografirati kot najstnik in se fotografskih spretnosti ter razvijanja naučil v tržaškem laboratoriju Fotoradiottica. Pozneje je delal v mestni bolnišnici, fotografiral operacije in razvijal rentgenske posnetke; kot fotograf je sodeloval tudi v bolnišnični celici Osvobodilne fronte. Maja 1945 je fotografiral prihod jugoslovanskih partizanov v Trst."
+        },
+        {
+          "it": "La cronologia professionale distingue due passaggi: la biografia SAZU dice che entrò al Primorski dnevnik nel novembre 1945, mentre il Museo etnografico sloveno indica il gennaio 1946 come inizio del lavoro a tempo pieno. Rimase fotoreporter del quotidiano fino al pensionamento del 1977 e collaboratore esterno fino al 1993. Il museo attribuisce alla sua carriera oltre 300.000 immagini, di cui circa 50.000 pubblicate; la NŠK conserva il fondo del quotidiano in più di 8.000 buste.",
+          "en": "The career chronology has two stages: the SAZU biography says he joined Primorski dnevnik in November 1945, while the Slovene Ethnographic Museum gives January 1946 as the start of full-time work. He remained the newspaper’s photojournalist until retiring in 1977 and continued as an external contributor until 1993. The museum attributes more than 300,000 images to his career, about 50,000 of them published; NŠK holds the newspaper collection in more than 8,000 envelopes.",
+          "sl": "Poklicna kronologija razlikuje dva mejnika: biografija SAZU navaja, da se je Primorskemu dnevniku pridružil novembra 1945, Slovenski etnografski muzej pa začetek rednega dela januarja 1946. Fotoreporter časopisa je bil do upokojitve leta 1977, nato pa je kot zunanji sodelavec delal do leta 1993. Muzej njegovi karieri pripisuje več kot 300.000 posnetkov, od katerih je bilo objavljenih približno 50.000; NŠK hrani časopisni fond v več kot 8.000 mapah."
+        },
+        {
+          "it": "I curatori della Galleria Jakopič ricordano che le fotografie di Magajna erano un commento visivo per le necessità quotidiane del Primorski dnevnik. Gli attribuiscono la frase: «Bil sem navaden reporter in kot Slovenec sem za naše ljudi napravil, kar sem mogel» («Ero un reporter qualunque e, da sloveno, ho fatto per la nostra gente quello che potevo»). La cartella sullo sciopero e il record del ritratto di Starešinič rendono concreto questo lavoro: organizzare eventi pubblici in immagini per il giornale e conservarli con data, luogo e autore. La composizione dei singoli negativi resta da verificare in archivio.",
+          "en": "Curators at the Jakopič Gallery describe Magajna’s photographs as visual commentary for the daily needs of Primorski dnevnik. They quote him: “Bil sem navaden reporter in kot Slovenec sem za naše ljudi napravil, kar sem mogel” (“I was an ordinary reporter and, as a Slovene, I did what I could for our people”). The strike folder and Starešinič portrait record make that work concrete: documenting public events for a newspaper and preserving them with dates, places, and authorship. The composition of the individual negatives still needs archival viewing.",
+          "sl": "Kustosa Galerije Jakopič opisujeta Magajnove fotografije kot slikovni komentar za vsakdanje potrebe Primorskega dnevnika. Navajata njegove besede: »Bil sem navaden reporter in kot Slovenec sem za naše ljudi napravil, kar sem mogel.« Mapa o stavki in zapis o portretu Starešiniča konkretizirata to delo: časopisno fotografiranje javnih dogodkov ter hramba z datumom, krajem in avtorjem. Kompozicijo posameznih negativov bi bilo treba preveriti v arhivu."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi922560/",
+          "https://www.fototeka.it/dettaglioCartella?cartella=1008",
+          "https://www.etno-muzej.si/sl/sporocila-za-javnost/obrazi-zivljenja-fotograf-mario-magajna-in-njegovi-ljudje"
+        ],
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi922560/",
+          "https://www.etno-muzej.si/files/obrazi_zivljenja.pdf#page=100"
+        ],
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi922560/",
+          "https://www.etno-muzej.si/files/obrazi_zivljenja.pdf#page=100",
+          "https://knjiznica.it/it/informazioni-generali/"
+        ],
+        [
+          "https://mgml.si/sl/galerija-jakopic/razstave/245/mario-magajna-fotograf/",
+          "https://www.fototeka.it/dettaglioCartella?cartella=1008",
+          "https://commons.wikimedia.org/wiki/File:Stane_Stare%C5%A1ini%C4%8D_kot_Hamlet_1961.jpg"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Maganja, Mario (1916–2007)",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi922560/",
+          "by": {
+            "it": "Zorko Harej, Slovenska biografija; Slovenska akademija znanosti in umetnosti / ZRC SAZU",
+            "en": "Zorko Harej, Slovenska biografija; Slovenian Academy of Sciences and Arts / ZRC SAZU",
+            "sl": "Zorko Harej, Slovenska biografija; Slovenska akademija znanosti in umetnosti / ZRC SAZU"
+          },
+          "date": {
+            "it": "Voce biografica pubblicata nel 1983; edizione digitale 2013",
+            "en": "Biographical entry first published in 1983; digital edition 2013",
+            "sl": "Biografsko geslo prvič objavljeno leta 1983; digitalna izdaja 2013"
+          },
+          "detail": {
+            "it": "Voce del Primorski slovenski biografski leksikon, con autorità SAZU/ZRC. Attesta l’uso anche della grafia Magajna, l’avvio del lavoro nel laboratorio Fotoradiottica, l’attività fotografica in ospedale, l’ingresso al Primorski dnevnik nel novembre 1945 e il laboratorio presso il giornale.",
+            "en": "Entry from the Primorski Slovene Biographical Lexicon, hosted by SAZU/ZRC. It notes the alternative spelling Magajna, his work at Fotoradiottica, hospital photography, joining Primorski dnevnik in November 1945, and a laboratory at the newspaper.",
+            "sl": "Geslo iz Primorskega slovenskega biografskega leksikona pri SAZU/ZRC. Navaja tudi zapis Magajna, delo v Fotoradiottici, fotografiranje v bolnišnici, zaposlitev pri Primorskem dnevniku novembra 1945 in laboratorij pri časopisu."
+          }
+        },
+        {
+          "title": "Obrazi življenja – Fotograf Mario Magajna in njegovi ljudje",
+          "url": "https://www.etno-muzej.si/sl/sporocila-za-javnost/obrazi-zivljenja-fotograf-mario-magajna-in-njegovi-ljudje",
+          "by": {
+            "it": "Slovenski etnografski muzej / Museo etnografico sloveno",
+            "en": "Slovenski etnografski muzej / Slovene Ethnographic Museum",
+            "sl": "Slovenski etnografski muzej"
+          },
+          "date": {
+            "it": "4 aprile 2005",
+            "en": "4 April 2005",
+            "sl": "4. april 2005"
+          },
+          "detail": {
+            "it": "Comunicato per la mostra: descrive fotografie del periodo 1945–1957, l’attività al Primorski dnevnik a tempo pieno dal 1946 e la collaborazione fino al 1993; stima oltre 300.000 fotografie, circa 50.000 pubblicate.",
+            "en": "Exhibition press release: describes photographs from 1945–1957, full-time work for Primorski dnevnik from 1946 and contributions through 1993; estimates over 300,000 photographs, about 50,000 published.",
+            "sl": "Sporočilo za razstavo: opisuje fotografije iz let 1945–1957, redno delo za Primorski dnevnik od leta 1946 in sodelovanje do leta 1993; ocenjuje več kot 300.000 fotografij, od katerih je bilo objavljenih približno 50.000."
+          }
+        },
+        {
+          "title": "Mario Magajna: Fotograf",
+          "url": "https://mgml.si/sl/galerija-jakopic/razstave/245/mario-magajna-fotograf/",
+          "by": {
+            "it": "Robi Jakomin e Andrej Furlan, Muzej in galerije mesta Ljubljane / MGML",
+            "en": "Robi Jakomin and Andrej Furlan, Museum and Galleries of Ljubljana / MGML",
+            "sl": "Robi Jakomin in Andrej Furlan, Muzej in galerije mesta Ljubljane / MGML"
+          },
+          "date": {
+            "it": "Testo curatoriale per la mostra del 2016, pubblicato online nel 2018",
+            "en": "Curatorial text for the 2016 exhibition, published online in 2018",
+            "sl": "Kustodično besedilo za razstavo leta 2016, objavljeno na spletu leta 2018"
+          },
+          "detail": {
+            "it": "Descrive gli scatti come commenti fotografici per le necessità quotidiane del Primorski dnevnik e riporta una frase di Magajna: “Bil sem navaden reporter in kot Slovenec sem za naše ljudi napravil, kar sem mogel”.",
+            "en": "Describes the photographs as daily visual commentary for Primorski dnevnik and reports Magajna’s words: “Bil sem navaden reporter in kot Slovenec sem za naše ljudi napravil, kar sem mogel”.",
+            "sl": "Fotografije opiše kot slikovni komentar za vsakdanje potrebe Primorskega dnevnika in navaja Magajnove besede: »Bil sem navaden reporter in kot Slovenec sem za naše ljudi napravil, kar sem mogel.«"
+          }
+        },
+        {
+          "title": "William Shakespeare: Hamlet, Slovensko stalno gledališče Trst",
+          "url": "https://repertoar.sigledal.org/predstava/4831/pdf#page=1",
+          "by": {
+            "it": "Sigledal, repertorio dei teatri sloveni",
+            "en": "Sigledal, Slovene theatre repertory",
+            "sl": "Sigledal, repertoar slovenskih gledališč"
+          },
+          "date": {
+            "it": "Prima: 14 ottobre 1961; stagione 1961–1962",
+            "en": "Premiere: 14 October 1961; 1961–1962 season",
+            "sl": "Premiera: 14. oktober 1961; sezona 1961–1962"
+          },
+          "detail": {
+            "it": "PDF p. 1: premiere del 14.10.1961 al teatro sloveno di Trieste, regia di Jože Babič, Stane Starešinič nel ruolo di Amleto, 17 repliche nella stagione 1961–1962.",
+            "en": "PDF p. 1: premiere on 14 October 1961 at the Slovene Theatre in Trieste, directed by Jože Babič, with Stane Starešinič as Hamlet; 17 performances in the 1961–1962 season.",
+            "sl": "Str. 1 PDF: premiera 14. 10. 1961 v Slovenskem gledališču v Trstu, režija Jožeta Babiča, Stane Starešinič kot Hamlet; 17 ponovitev v sezoni 1961–1962."
+          }
+        },
+        {
+          "title": "Stane Starešinič kot Hamlet 1961",
+          "url": "https://commons.wikimedia.org/wiki/File:Stane_Stare%C5%A1ini%C4%8D_kot_Hamlet_1961.jpg",
+          "by": {
+            "it": "Scheda Wikimedia Commons; immagine attribuita a Mario Magajna",
+            "en": "Wikimedia Commons file record; image attributed to Mario Magajna",
+            "sl": "Zapis datoteke Wikimedia Commons; fotografija pripisana Mariu Magajni"
+          },
+          "date": {
+            "it": "1961; la fonte della scheda è l’oggetto Sigledal img:27",
+            "en": "1961; the file page cites Sigledal object img:27 as its source",
+            "sl": "1961; stran datoteke kot vir navaja objekt Sigledal img:27"
+          },
+          "detail": {
+            "it": "Identifica l’attore come Hamlet e attribuisce la fotografia a Magajna. Commons marca il file PD-Slovenia secondo una regola di durata che richiede pubblicazione anteriore al 1970, ma la pagina non documenta autonomamente la prima pubblicazione. Qui il file è citato solo come collegamento e riscontro, non riprodotto.",
+            "en": "Identifies the actor as Hamlet and credits the photograph to Magajna. Commons marks the file PD-Slovenia under a term rule requiring publication before 1970, but the page does not independently establish the first publication. Here the file is cited only as a link and corroborating record, not reproduced.",
+            "sl": "Igralca identificira kot Hamleta, fotografijo pa pripiše Magajni. Commons datoteko označuje kot PD-Slovenia po pravilu, ki zahteva objavo pred letom 1970, vendar stran prve objave ne dokazuje samostojno. Datoteka je navedena le kot povezava in potrditev zapisa, ne reproducirana."
+          }
+        },
+        {
+          "title": "1142 – Splošna stavka",
+          "url": "https://www.fototeka.it/dettaglioCartella?cartella=1008",
+          "by": {
+            "it": "Narodna in študijska knjižnica / Biblioteca Nazionale Slovena e degli Studi, Sezione di Storia ed Etnografia",
+            "en": "Narodna in študijska knjižnica / National and Study Library, History and Ethnography Section",
+            "sl": "Narodna in študijska knjižnica, Odsek za zgodovino in etnografijo"
+          },
+          "date": {
+            "it": "14 febbraio 1950 (data della cartella)",
+            "en": "14 February 1950 (folder date)",
+            "sl": "14. februar 1950 (datum mape)"
+          },
+          "detail": {
+            "it": "Scheda di cartella dell’inventario fotografico: titolo originale sloveno Splošna stavka, traduzione italiana Sciopero generale; luogo Trieste; autore Mario Maganja; fondo Primorski dnevnik. Non mostra né descrive i singoli fotogrammi e non riporta una licenza di riuso.",
+            "en": "Folder record in the photo inventory: original Slovene title Splošna stavka, Italian translation Sciopero generale; place Trieste; photographer Mario Maganja; Primorski dnevnik collection. It does not show or describe individual frames and states no reuse licence.",
+            "sl": "Zapis mape v fotografskem inventarju: izvirni slovenski naslov Splošna stavka, italijanski prevod Sciopero generale; kraj Trst; fotograf Mario Maganja; fond Primorski dnevnik. Ne prikazuje ali opisuje posameznih posnetkov in ne navaja licence za ponovno uporabo."
+          }
+        },
+        {
+          "title": "Informazioni generali",
+          "url": "https://knjiznica.it/it/informazioni-generali/",
+          "by": {
+            "it": "Narodna in študijska knjižnica / Biblioteca Nazionale Slovena e degli Studi",
+            "en": "Narodna in študijska knjižnica / National and Study Library",
+            "sl": "Narodna in študijska knjižnica"
+          },
+          "date": {
+            "it": "Pagina istituzionale consultata il 3 dicembre 2026",
+            "en": "Institutional page consulted 3 December 2026",
+            "sl": "Institucionalna stran, pregledana 3. decembra 2026"
+          },
+          "detail": {
+            "it": "La NŠK descrive l’archivio di Mario Magajna come oltre 8.000 buste e circa 300.000 negativi; dichiara digitalizzati i negativi del fondo Primorski dnevnik e consultabili in sede o tramite Fototeka.it.",
+            "en": "NŠK describes Mario Magajna’s archive as more than 8,000 envelopes and about 300,000 negatives; it says the negatives in the Primorski dnevnik collection are digitized and available for consultation at the library or through Fototeka.it.",
+            "sl": "NŠK opisuje arhiv Maria Magajne kot več kot 8.000 map in približno 300.000 negativov; navaja, da so negativi iz fonda Primorski dnevnik digitalizirani in dostopni za ogled v knjižnici ali prek Fototeka.it."
+          }
+        },
+        {
+          "title": "Obrazi življenja · Faces of Life · I volti della vita",
+          "url": "https://www.etno-muzej.si/files/obrazi_zivljenja.pdf#page=100",
+          "by": "Daša Hribar, Martina Repinc · Slovenski etnografski muzej",
+          "date": "2000",
+          "detail": {
+            "it": "Biografia in inglese a p. 100 del PDF. La versione italiana è nella pagina successiva. Ricostruisce l’infanzia a Santa Croce, la formazione in laboratorio e il lavoro con il giornale.",
+            "en": "The English biography is on PDF page 100 and the Italian version on the following page. It traces his childhood in Križ, photographic training and newspaper work.",
+            "sl": "Angleški življenjepis je na 100. strani PDF, italijanski pa na naslednji. Opisuje otroštvo v Križu, učenje v fotolaboratoriju in delo za časopis."
+          }
+        }
+      ],
+      "publishedOn": "2026-12-03",
+      "otherPlaceIds": [
+        "santa-croce-trieste"
+      ]
+    },
+    {
+      "id": "stane-staresinic",
+      "name": "Stane Starešinič",
+      "placeId": "trieste",
+      "era": "frontiera",
+      "when": "1921–1994",
+      "place": {
+        "it": "Trieste e Capodistria",
+        "en": "Trieste / Trst and Koper / Capodistria",
+        "sl": "Trst in Koper"
+      },
+      "title": {
+        "it": "Dall’officina al teatro sloveno di Trieste",
+        "en": "From the workshop to the Slovene stage in Trieste",
+        "sl": "Iz delavnice na slovenski oder v Trstu"
+      },
+      "intro": {
+        "it": "Prima di diventare l’Amleto del teatro sloveno di Trieste, Stanislav, detto Stane, Starešinič imparò il mestiere di fabbro. Durante la guerra passò per Arbe, Fiume e Gonars. Dopo trentun anni con la compagnia di Trieste, contribuì a fondare un altro teatro a Capodistria.",
+        "en": "Before he played Hamlet on the Slovene stage in Trieste, Stanislav “Stane” Starešinič trained as a metalworker. Wartime internment took him through Rab, Rijeka and Gonars. After thirty-one years with the Trieste company, he helped establish another theatre in Koper.",
+        "sl": "Preden je Stanislav, imenovan Stane, Starešinič na tržaškem odru igral Hamleta, se je izučil za ključavničarja. Med vojno je bil interniran na Rabu, na Reki in v Gonarsu. Po enaintridesetih letih pri tržaškem gledališču je v Kopru soustanovil novo gledališče."
+      },
+      "headings": [
+        {
+          "it": "Le officine e gli anni di guerra",
+          "en": "Workshops and war",
+          "sl": "Delavnice in vojna leta"
+        },
+        {
+          "it": "Una compagnia, una lingua, un repertorio",
+          "en": "A company, a language and a repertoire",
+          "sl": "Gledališče, jezik in repertoar"
+        },
+        {
+          "it": "Due Amleti",
+          "en": "Two Hamlets",
+          "sl": "Dva Hamleta"
+        },
+        {
+          "it": "Dall’altra parte del confine",
+          "en": "Across the border",
+          "sl": "Na drugi strani meje"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Stane nacque a Preloka nel 1921. Dal 1939 lavorò come aiutante in officina e in fonderia. La sua biografia slovena colloca tra il 1942 e l’8 settembre 1943 tre luoghi di internamento, nell’ordine Arbe, una caserma di Fiume e Gonars. In seguito fu anche infermiere nelle formazioni partigiane. Nel dopoguerra arrivò al teatro di Lubiana come responsabile delle comparse e attore.",
+          "en": "Stane was born in Preloka in 1921. From 1939 he worked as a metalworker’s assistant and at an iron foundry. His Slovene biographical entry records three successive places of internment between 1942 and 8 September 1943, on Rab, at a barracks in Rijeka and at Gonars. He later served as a medic with the Partisans. After the war he joined the theatre in Ljubljana as an actor and supervisor of extras.",
+          "sl": "Stane se je rodil na Preloki leta 1921. Od leta 1939 je bil ključavničarski pomočnik in delal tudi v belokranjski železolivarni. Slovenska biografija za obdobje med letom 1942 in 8. septembrom 1943 navaja tri zaporedne kraje internacije, Rab, vojašnico na Reki in Gonars. Med partizani je delal tudi kot bolničar. Po vojni se je v ljubljanski Drami zaposlil kot vodja statistov in igralec."
+        },
+        {
+          "it": "Il 1° aprile 1951 entrò nella compagnia slovena di Trieste. Nel 1961 il regista Jože Babič gli affidò Amleto nella traduzione di Oton Župančič. Miranda Caharija interpretava Ofelia, Pavle Merku firmava le musiche. Il repertorio registra la prima il 14 ottobre nell’Auditorium e conta diciassette repliche nella stagione 1961–62.",
+          "en": "He joined the Slovene theatre company in Trieste on 1 April 1951. In 1961 Jože Babič directed him as Hamlet in Oton Župančič’s translation. Miranda Caharija played Ophelia and Pavle Merku supplied the music. The repertoire records an opening at the Auditorium on 14 October and seventeen repeat performances in the 1961–62 season.",
+          "sl": "Tržaškemu slovenskemu gledališču se je pridružil 1. aprila 1951. Leta 1961 je igral Hamleta v prevodu Otona Župančiča in režiji Jožeta Babiča. Ofelijo je igrala Miranda Caharija, glasbo je napisal Pavle Merku. Repertoar navaja premiero v Avditoriju 14. oktobra in sedemnajst ponovitev v sezoni 1961/62."
+        },
+        {
+          "it": "Mario Magajna lo ritrasse nei panni del principe. Nella scheda fotografica si legge il nome dell’attore e l’anno 1961. Due anni dopo Starešinič ottenne un premio dell’associazione croata degli artisti drammatici per la stessa parte, questa volta nella produzione del Teatro nazionale di Karlovac. Nel 1976 il giornalista Andrej Bartelj lo incontrò nel cortile del castello di Črnomelj. Per quell’unico spettatore Stane recitò il monologo di Amleto prima in una lingua e poi nell’altra, sloveno e croato.",
+          "en": "Mario Magajna photographed him as the prince. The photograph’s catalogue record gives the actor’s name and the year 1961. Two years later the Croatian association of dramatic artists honoured Starešinič for the same role in a different production, at the National Theatre in Karlovac. In 1976 journalist Andrej Bartelj met him in the courtyard of Črnomelj Castle. For that audience of one, Stane recited Hamlet’s monologue in both Slovene and Croatian.",
+          "sl": "Mario Magajna ga je fotografiral v vlogi danskega princa. Ob fotografiji sta zapisana igralčevo ime in letnica 1961. Dve leti pozneje mu je hrvaško združenje dramskih umetnikov za isto vlogo podelilo nagrado, tokrat za uprizoritev Narodnega gledališča v Karlovcu. Leta 1976 se je novinar Andrej Bartelj z njim srečal na dvorišču črnomaljskega gradu. Stane je svojemu edinemu poslušalcu odrecitiral Hamletov monolog v slovenščini in hrvaščini."
+        },
+        {
+          "it": "Nel giugno 1982 si ritirò dalla compagnia stabile di Trieste. A Capodistria fu tra i fondatori del teatro Loža – La Loggia e vi recitò dalla stagione 1983–84. Aveva portato sulla scena slovena anche Goldoni e De Filippo, e la sua voce era arrivata agli ascoltatori delle radio di Trieste, Capodistria e Lubiana. Morì a Isola nel 1994.",
+          "en": "He retired from the permanent Trieste company in June 1982. In Koper he helped found Loža – La Loggia and appeared there from the 1983–84 season. He also played Goldoni and De Filippo on the Slovene stage, and listeners heard his voice on the radio in Trieste, Koper and Ljubljana. He died in Izola in 1994.",
+          "sl": "Junija 1982 se je v tržaškem gledališču upokojil. V Kopru je bil med ustanovitelji gledališča Loža – La Loggia in je v njem nastopal od sezone 1983/84. Na slovenskem odru je igral tudi v delih Goldonija in De Filippa, njegov glas pa so poslušalci poznali z radia v Trstu, Kopru in Ljubljani. Umrl je leta 1994 v Izoli."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi946660/"
+        ],
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi946660/",
+          "https://repertoar.sigledal.org/predstava/4831/pdf#page=1",
+          "https://repertoar.sigledal.org/predstava/4831/pdf#page=2"
+        ],
+        [
+          "https://repertoar.sigledal.org/predmet/img:27",
+          "https://www.slovenska-biografija.si/oseba/sbi946660/",
+          "https://www.dlib.si/details/URN:NBN:SI:doc-2OORGQBJ"
+        ],
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi946660/"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "William Shakespeare: Hamlet, Slovensko stalno gledališče Trst",
+          "url": "https://repertoar.sigledal.org/predstava/4831/pdf#page=1",
+          "by": {
+            "it": "Sigledal, repertorio dei teatri sloveni",
+            "en": "Sigledal, Slovene theatre repertory",
+            "sl": "Sigledal, repertoar slovenskih gledališč"
+          },
+          "date": {
+            "it": "Prima: 14 ottobre 1961; stagione 1961–1962",
+            "en": "Premiere: 14 October 1961; 1961–1962 season",
+            "sl": "Premiera: 14. oktober 1961; sezona 1961–1962"
+          },
+          "detail": {
+            "it": "PDF p. 1: elenco del cast con Stane Starešinič nel ruolo di Amleto, regia di Jože Babič e 17 repliche nella stagione 1961–1962.",
+            "en": "PDF p. 1: cast list with Stane Starešinič as Hamlet, directed by Jože Babič, with 17 performances in the 1961–1962 season.",
+            "sl": "Str. 1 PDF: seznam zasedbe navaja Staneja Starešiniča kot Hamleta, režiserja Jožeta Babiča in 17 ponovitev v sezoni 1961–1962."
+          }
+        },
+        {
+          "title": "Stane Starešinič kot Hamlet 1961",
+          "url": "https://commons.wikimedia.org/wiki/File:Stane_Stare%C5%A1ini%C4%8D_kot_Hamlet_1961.jpg",
+          "by": {
+            "it": "Mario Magajna, attribuzione riportata da Wikimedia Commons",
+            "en": "Mario Magajna, as credited by Wikimedia Commons",
+            "sl": "Mario Magajna, kot ga navaja Wikimedia Commons"
+          },
+          "date": {
+            "it": "1961; link alla fonte fotografica Sigledal img:27",
+            "en": "1961; links to source photo record Sigledal img:27",
+            "sl": "1961; povezava na izvorni fotografski zapis Sigledal img:27"
+          },
+          "detail": {
+            "it": "La pagina Commons identifica Stane Starešinič come Amleto e indica come fonte il record Sigledal img:27 (https://repertoar.sigledal.org/predmet/img:27). La stessa pagina applica PD-Slovenia ma non documenta la prima pubblicazione della fotografia; nessuna riproduzione è inclusa.",
+            "en": "The Commons page identifies Stane Starešinič as Hamlet and gives Sigledal record img:27 as its source (https://repertoar.sigledal.org/predmet/img:27). It applies PD-Slovenia but does not document the photograph’s first publication; no reproduction is included.",
+            "sl": "Stran Commons identificira Staneja Starešiniča kot Hamleta in kot vir navaja zapis Sigledal img:27 (https://repertoar.sigledal.org/predmet/img:27). Uporablja oznako PD-Slovenia, vendar ne dokazuje prve objave fotografije; reprodukcija ni vključena."
+          }
+        },
+        {
+          "title": "Starešinič, Stanislav (1921–1994)",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi946660/",
+          "by": "Slovenska biografija · ZRC SAZU",
+          "date": "",
+          "detail": {
+            "it": "La voce ricostruisce il lavoro in officina, l’internamento, l’attività a Trieste e Capodistria e il premio del 1963 per l’Amleto di Karlovac.",
+            "en": "The entry documents his work as a metalworker, internment, stage career in Trieste and Koper, and the 1963 award for Hamlet in Karlovac.",
+            "sl": "Geslo opisuje njegovo ključavničarsko delo, internacijo, nastope v Trstu in Kopru ter nagrado za karlovškega Hamleta leta 1963."
+          }
+        },
+        {
+          "title": "Stane Starešinič kot Hamlet",
+          "url": "https://repertoar.sigledal.org/predmet/img:27",
+          "by": "SiGledal",
+          "date": "1961",
+          "detail": {
+            "it": "La scheda d’immagine identifica l’attore, la parte e il fotografo. Il repertorio della produzione documenta separatamente quando ebbe luogo la prima.",
+            "en": "The image record identifies the actor, role and photographer. The production record gives the date of the opening performance.",
+            "sl": "Predmetni zapis poimenuje igralca, vlogo in fotografa. Datum premiere je naveden v zapisu o predstavi."
+          }
+        },
+        {
+          "title": "William Shakespeare: Hamlet, Slovensko stalno gledališče Trst",
+          "url": "https://repertoar.sigledal.org/predstava/4831/pdf#page=2",
+          "by": {
+            "it": "Sigledal, repertorio dei teatri sloveni",
+            "en": "Sigledal, Slovene theatre repertory",
+            "sl": "Sigledal, repertoar slovenskih gledališč"
+          },
+          "date": {
+            "it": "Prima: 14 ottobre 1961; stagione 1961–1962",
+            "en": "Premiere: 14 October 1961; 1961–1962 season",
+            "sl": "Premiera: 14. oktober 1961; sezona 1961–1962"
+          },
+          "detail": {
+            "it": "Pagina 2 del repertorio. Registra le diciassette repliche nella stagione 1961–62 e indica l’Auditorium.",
+            "en": "Page 2 of the repertoire lists the seventeen repeat performances in 1961–62 and names the Auditorium.",
+            "sl": "Na 2. strani repertoarja sta navedena število ponovitev v sezoni 1961/62 in prizorišče, Avditorij."
+          }
+        },
+        {
+          "title": "Belokranjec na braniku slovenstva",
+          "by": "Andrej Bartelj · Dolenjski list",
+          "url": "https://www.dlib.si/details/URN:NBN:SI:doc-2OORGQBJ",
+          "date": {
+            "it": "8 luglio 1976",
+            "en": "8 July 1976",
+            "sl": "8. julij 1976"
+          },
+          "detail": {
+            "it": "Intervista a Stane Starešinič pubblicata nel settimanale di Novo Mesto, annata 27, numero 28. L’attore racconta l’occupazione del Kulturni dom e recita per il cronista il monologo di Amleto in due lingue. La copia catalogata a Novo Mesto porta la segnatura P IV 78897.",
+            "en": "Interview with Stane Starešinič in the Novo Mesto weekly, year 27, issue 28. The actor recalls the occupation of the Kulturni dom and recites Hamlet’s monologue for the reporter in two languages. The Novo Mesto copy is catalogued under shelfmark P IV 78897.",
+            "sl": "Pogovor s Stanetom Starešiničem je izšel v novomeškem tedniku, letnik 27, št. 28. Igralec se spominja zasedbe Kulturnega doma in novinarju odrecitira Hamletov monolog v dveh jezikih. Novomeški izvod ima signaturo P IV 78897."
+          }
+        }
+      ],
+      "publishedOn": "2026-12-03",
+      "otherPlaceIds": [
+        "arbe",
+        "fiume",
+        "gonars",
+        "capodistria"
+      ]
+    }
+  ],
+  "publishedOn": "2026-12-03"
+}

@@ -14,6 +14,7 @@ function unique(items) {
 // the guide record that already carries its source, licence and renditions.
 const ARCHIVAL_PLACE_IMAGES = Object.freeze({
   breginj: {guide:"terremoto-breginj.json"},
+  divaca: {guide:"ita-rina.json"},
   isola: {guide:"isola-marija-stibilj.json"},
   pola: {guide:"bambini-esuli-di-pola.json"},
   grado: {guide:"grado-profughi.json"},
@@ -102,7 +103,7 @@ function personList(ids, people, escapeHtml) {
   return ids.map(id => {
     const person = people[id];
     if (!person) throw new Error("Missing place story " + id);
-    return `<li><a href="persone/${escapeHtml(id)}/index.html"><span translate="no">${escapeHtml(person.name)}</span><span>${escapeHtml(person.headline)}</span></a></li>`;
+    return `<li><a href="persone/${escapeHtml(id)}/index.html"><span translate="no">${escapeHtml(person.name)}</span> <span>${escapeHtml(person.headline)}</span></a></li>`;
   }).join("\n");
 }
 
@@ -203,17 +204,21 @@ function pageFor(template, rootAddress, record, context, escapeHtml) {
   const primary = context.primaryPeople;
   const secondary = context.secondaryPeople;
   const stories = [
-    primary.length ? `<details class="place-related-stories"><summary>Biografie collegate <span>(${primary.length})</span></summary><ul class="entry-links">${personList(primary,context.people,escapeHtml)}</ul></details>` : "",
-    secondary.length ? `<details class="place-mentioned-stories"><summary>Luogo citato in altre biografie <span>(${secondary.length})</span></summary><ul class="entry-links">${personList(secondary,context.people,escapeHtml)}</ul></details>` : "",
+    primary.length ? `<details class="place-related-stories"><summary><h2><span>Biografie collegate</span> <small>(${primary.length})</small></h2></summary><ul class="entry-links">${personList(primary,context.people,escapeHtml)}</ul></details>` : "",
+    secondary.length ? `<details class="place-mentioned-stories"><summary><h2><span>Luogo citato in altre biografie</span> <small>(${secondary.length})</small></h2></summary><ul class="entry-links">${personList(secondary,context.people,escapeHtml)}</ul></details>` : "",
   ].filter(Boolean).join("\n");
-  const relatedLinks = (record.links || []).map(link => linkedEntry(link,context.people,context.placeIds,escapeHtml));
+  const listedPeople = new Set([...primary, ...secondary]);
+  const relatedLinks = (record.links || []).filter(([route]) => {
+    const biography = /^(?:vite|persone)\/([a-z0-9-]+)(?:\/index\.html|\/)?$/.exec(route);
+    return !biography || !listedPeople.has(biography[1]);
+  }).map(link => linkedEntry(link,context.people,context.placeIds,escapeHtml));
   const entries = relatedLinks.length ? `<section class="place-related-links"><h2>Nella storia del luogo</h2><ul class="entry-links">${relatedLinks.join("\n")}</ul></section>` : "";
   const studies = studyList(context.studies,escapeHtml);
   const guideSection = studies ? `<section class="place-related-links"><h2>Studi e fonti sul luogo</h2><ul class="entry-links">${studies}</ul></section>` : "";
   const map = mapContext(record,context,escapeHtml);
   const dynamic = context.interactive ? `<section class="place-related-links"><h2>Nell’atlante interattivo</h2><p><a href="index.html#luoghi/${escapeHtml(id)}">Apri la scheda interattiva</a></p></section>` : "";
   const related = `<aside class="article-related">
-    ${stories ? `<section class="place-related-links"><h2>Storie collegate</h2>${stories}</section>` : ""}
+    ${stories ? `<div class="place-related-links">${stories}</div>` : ""}
     ${guideSection}${entries}
     <section class="place-map-context"><h2>Il luogo sulla carta</h2>${map}</section>${dynamic}
     <p><a class="text-action" href="luoghi/index.html">Torna all’indice dei luoghi</a></p>

@@ -14,14 +14,17 @@ DATA = SITE / "edizioni/ricerche"
 BASE = "https://dkkn96.github.io/tracce-di-confine/"
 GROUPS = {
     "Famiglie e spostamenti": ("bambini-esuli-di-pola", "gorizia-buenos-aires", "terremoto-breginj", "grado-profughi", "padriciano", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
-    "Lavoro e città": ("isola-marija-stibilj", "narodni-dom", "pola-tempio-augusto-dopoguerra", "zara-in-fotografia", "operai-in-jugoslavia", "buccari-nuvole-e-terremoti", "scienza-sul-confine", "atelier-wulz", "trieste-e-le-maree", "gorizia-in-volo", "pescatori-del-carso", "tabacco-adriatico", "saline-di-pirano", "corso-9", "savrinke", "servola", "ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
-    "Scuola e lingue": ("pola-in-un-disco", "cecilia-seghizzi", "ana-vidovic-anka-i-stanko", "rovigno-canti-1877", "tomizza-e-materada", "carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
+    "Lavoro e città": ("magajna-sciopero-primorski", "giro-pieris-1946", "isola-marija-stibilj", "narodni-dom", "pola-tempio-augusto-dopoguerra", "zara-in-fotografia", "operai-in-jugoslavia", "buccari-nuvole-e-terremoti", "scienza-sul-confine", "atelier-wulz", "trieste-e-le-maree", "gorizia-in-volo", "pescatori-del-carso", "tabacco-adriatico", "saline-di-pirano", "corso-9", "savrinke", "servola", "ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
+    "Scuola e lingue": ("ita-rina", "pola-in-un-disco", "cecilia-seghizzi", "ana-vidovic-anka-i-stanko", "rovigno-canti-1877", "tomizza-e-materada", "carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
     "Guerra e persecuzioni": ("ospedale-franja", "rom-sinti-confine", "fiume-1813", "persecuzioni", "el-shatt"),
     "Leggere le fonti": ("una-piazza-due-stati", "versi-memorie-disegni", "censimento-1910", "confronti", "trattati", "archivi", "nomi", "lessico"),
 }
 ORDER = [slug for group in GROUPS.values() for slug in group]
-FEATURED = ("tabacco-adriatico", "saline-di-pirano", "censimento-1910", "grado-profughi")
+FEATURED = ("giro-pieris-1946", "gorizia-buenos-aires", "censimento-1910", "bambini-esuli-di-pola")
 HOME = {
+    "ita-rina": ("1926–1929", "Divaccia", "assets/divaccia-museo-2013-600.webp"),
+    "magajna-sciopero-primorski": ("1950–1977", "Trieste", "assets/teatro-sloveno-legge-1976-620.webp"),
+    "giro-pieris-1946": ("1946", "Pieris e Trieste", "assets/montebello-2007-620.webp"),
     "terremoto-breginj": ("1976–2016", "Bergogna", "assets/breginj-centro-2026-600.webp"),
     "cecilia-seghizzi": ("1915–2008", "Gorizia", "assets/wagna-ingresso-1915.webp"),
     "isola-marija-stibilj": ("1954–1989", "Isola", "assets/isola-arrigoni-1927-480.webp"),
@@ -93,6 +96,8 @@ PLACE_LABELS["bukovica"] = "Boccavizza"
 PLACE_LABELS["padriciano"] = "Padriciano / Padriče"
 PLACE_LABELS["sebenico"] = "Sebenico / Šibenik"
 PLACE_LABELS["breginj"] = "Bergogna"
+PLACE_LABELS["divaca"] = "Divaccia"
+PLACE_LABELS["pieris"] = "Pieris"
 LANGS = {"it":"Italiano","sl":"Slovenščina","hr":"Hrvatski","de":"Deutsch","en":"English","es":"Español","la":"Latina","fur":"Furlan","vec":"Vèneto","hu":"Magyar","ruo":"Vlaški / Žejanski","ar":"العربية"}
 PUBLISHERS = {"gazzettaufficiale.it":"Gazzetta Ufficiale", "treaties.un.org":"United Nations Treaty Collection", "digitallibrary.un.org":"United Nations Digital Library", "doi.org":"Benedetto Zaccaria · Cold War History"}
 DATES = {"gazzettaufficiale.it/eli/gu/1920":"1920", "gazzettaufficiale.it/eli/gu/1947":"1947", "080000028028c6f9":"1947", "080000028014704f":"1954", "record/593473":"1954", "08000002800cda20":"1975–1977", "10.1080/14682745":"2019–2020"}
@@ -152,6 +157,44 @@ def refs(items, anchor_prefix=None):
         out.append(f'<li{anchor}>{link}{author}{annotation}</li>')
     tag = "ol" if anchor_prefix else "ul"
     return f'<{tag} class="research-sources">' + "".join(out) + f"</{tag}>"
+
+def bibliography_sections(data):
+    return data["places"] if "places" in data else data.get("chapters", [])
+
+def ris_bibliography(chapters):
+    """Keep sources in reading order, retaining distinct pages of the same publication."""
+    records = []
+    seen_urls = set()
+    for chapter in chapters:
+        for source in chapter.get("sources", []):
+            title = source.get("title")
+            url = source.get("url")
+            parsed = urlparse(url) if isinstance(url, str) else None
+            if not isinstance(title, str) or not title.strip():
+                raise ValueError(f'RIS source has no original title in {chapter["id"]}')
+            if (parsed is None or parsed.scheme not in {"https", "http"} or not parsed.netloc
+                    or "\r" in url or "\n" in url):
+                raise ValueError(f'RIS source has an invalid URL in {chapter["id"]}: {url!r}')
+            if url in seen_urls:
+                continue
+            seen_urls.add(url)
+            safe_title = " ".join(title.split())
+            fields = ["TY  - ELEC", f"TI  - {safe_title}"]
+            source_date = source.get("date")
+            if isinstance(source_date, str) and re.fullmatch(r"\d{4}", source_date):
+                fields.append(f"PY  - {source_date}")
+            fields.extend((f"UR  - {url}", "ER  -", ""))
+            records.extend(fields)
+    return "\n".join(records)
+
+def write_ris_bibliography(data):
+    sections = bibliography_sections(data)
+    if not any(section.get("sources") for section in sections):
+        return
+    path = SITE / "studi" / data["id"] / "bibliography.ris"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", encoding="utf-8", newline="") as output:
+        output.write(ris_bibliography(sections))
 
 def shell(data, content):
     slug, title, intro = data["id"],line(data["title"]),line(data["intro"])
@@ -215,6 +258,11 @@ def shell(data, content):
         photo = image["shareSrc"]
     sharing = ""
     citation_tools = '<script data-tools defer src="../../strumenti-lettura.js"></script>'
+    bibliography_download = (
+        '<p><a class="cite-action" href="bibliography.ris" download>Scarica la bibliografia in formato RIS</a></p>'
+        '<p class="research-citation">Zotero importa le voci come risorse web; titolo e collegamento restano quelli della fonte citata.</p>'
+        if any(section.get("sources") for section in bibliography_sections(data)) else ""
+    )
     if any({"interview", "recording", "film", "archiveAudio", "wburAudio"} & c.keys() for c in data.get("chapters", [])):
         citation_tools += '<script data-tools defer src="../../lettori-dossier.js"></script>'
     if image and image.get("shareSrc"):
@@ -225,6 +273,7 @@ def shell(data, content):
                 f'<p><cite data-citation-title>{escape(title)}</cite>. Tracce di confine.</p>'
                 f'<p class="citation-permalink"><span>Collegamento permanente: </span>'
                 f'<a data-citation-permalink translate="no" href="{escape(url,quote=True)}">{escape(url)}</a></p>'
+                f'{bibliography_download}'
                 f'<button class="cite-action" type="button" data-reading-cite hidden>Copia la citazione</button>'
                 f'<span class="citation-feedback" role="status" aria-live="polite"></span></div></details>')
     return f'''<!doctype html>
@@ -749,6 +798,7 @@ def build():
         path = SITE/"studi"/slug/"index.html"
         path.parent.mkdir(parents=True,exist_ok=True)
         path.write_text(gazetteer(d,names,chapter_titles) if "places" in d else chapters_page(d,names))
+        write_ris_bibliography(d)
     for ref, player in person_players.items():
         sources[ref]["player"] = player
     payload = lambda d:json.dumps(d,ensure_ascii=False,indent=2)

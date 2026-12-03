@@ -225,6 +225,10 @@ const researchConnections = {
       "title": "Passare, incontrarsi, fare provvista"
     },
     {
+      "href": "studi/abitare/index.html#passaggi-quotidiani-lavoro-commercio",
+      "title": "Quante volte si poteva passare il confine?"
+    },
+    {
       "href": "studi/abitare/index.html#marija-mercina-scuola-e-confine",
       "title": "Marija Mercina fra il ginnasio, i ciliegi e il confine"
     },
@@ -463,6 +467,18 @@ const researchConnections = {
     {
       "href": "studi/rotte/index.html#nastri-tra-trieste-e-adelaide",
       "title": "Una lettera per via aerea, una bobina per mare"
+    },
+    {
+      "href": "studi/magajna-sciopero-primorski/index.html#trieste-sciopero-generale-1950-magajna",
+      "title": "Trieste, una vertenza da 48 lire al giorno"
+    },
+    {
+      "href": "studi/magajna-sciopero-primorski/index.html#quando-gli-attori-occuparono-il-teatro",
+      "title": "Quando attori e tecnici occuparono il teatro"
+    },
+    {
+      "href": "studi/giro-pieris-1946/index.html#giornali-del-2-luglio",
+      "title": "Tre giornali sul tavolo, 2 luglio 1946"
     },
     {
       "href": "studi/narodni-dom/index.html#narodni-dom-edificio-e-incendio",
@@ -851,6 +867,46 @@ const researchConnections = {
     {
       "href": "studi/rotte/index.html#fertilia-case-officine-e-terra",
       "title": "Case, officine e campi a Fertilia"
+    }
+  ],
+  "vite/mario-magajna": [
+    {
+      "href": "studi/magajna-sciopero-primorski/index.html#trieste-sciopero-generale-1950-magajna",
+      "title": "Trieste, una vertenza da 48 lire al giorno"
+    },
+    {
+      "href": "studi/magajna-sciopero-primorski/index.html#quando-gli-attori-occuparono-il-teatro",
+      "title": "Quando attori e tecnici occuparono il teatro"
+    }
+  ],
+  "vite/stane-staresinic": [
+    {
+      "href": "studi/magajna-sciopero-primorski/index.html#trieste-sciopero-generale-1950-magajna",
+      "title": "Trieste, una vertenza da 48 lire al giorno"
+    },
+    {
+      "href": "studi/magajna-sciopero-primorski/index.html#quando-gli-attori-occuparono-il-teatro",
+      "title": "Quando attori e tecnici occuparono il teatro"
+    }
+  ],
+  "luoghi/pieris": [
+    {
+      "href": "studi/giro-pieris-1946/index.html#pieris-e-il-traguardo-di-montebello",
+      "title": "Un tempo uguale per tutti, un arrivo a Montebello"
+    },
+    {
+      "href": "studi/nomi/index.html#pieris",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/giordano-cottur": [
+    {
+      "href": "studi/giro-pieris-1946/index.html#pieris-e-il-traguardo-di-montebello",
+      "title": "Un tempo uguale per tutti, un arrivo a Montebello"
+    },
+    {
+      "href": "studi/giro-pieris-1946/index.html#giornali-del-2-luglio",
+      "title": "Tre giornali sul tavolo, 2 luglio 1946"
     }
   ],
   "luoghi/isola": [
@@ -1325,6 +1381,22 @@ const researchConnections = {
     {
       "href": "studi/budapest/index.html#un-ritratto-in-via-sant-andrea",
       "title": "Due sposi in via St. Andrea"
+    }
+  ],
+  "luoghi/divaca": [
+    {
+      "href": "studi/ita-rina/index.html#ita-rina-provino-berlino",
+      "title": "Ida racconta il provino di Berlino"
+    },
+    {
+      "href": "studi/nomi/index.html#divaca",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/ida-kravanja-ita-rina": [
+    {
+      "href": "studi/ita-rina/index.html#ita-rina-provino-berlino",
+      "title": "Ida racconta il provino di Berlino"
     }
   ],
   "vite/sergio-endrigo": [
@@ -2045,6 +2117,14 @@ const placeStudyGuides = {
       "href": "studi/rotte/index.html#quattro-posti-sul-saturnia"
     },
     {
+      "title": "Il fotografo, lo sciopero e il teatro sloveno di Trieste",
+      "href": "studi/magajna-sciopero-primorski/index.html#trieste-sciopero-generale-1950-magajna"
+    },
+    {
+      "title": "Giordano Cottur e la tappa fermata a Pieris",
+      "href": "studi/giro-pieris-1946/index.html#giornali-del-2-luglio"
+    },
+    {
       "title": "Il Narodni dom di Trieste, dal teatro alla restituzione",
       "href": "studi/narodni-dom/index.html#narodni-dom-edificio-e-incendio"
     },
@@ -2177,6 +2257,12 @@ const placeStudyGuides = {
       "href": "studi/archivi/index.html#fiume-registri-giornali"
     }
   ],
+  "pieris": [
+    {
+      "title": "Giordano Cottur e la tappa fermata a Pieris",
+      "href": "studi/giro-pieris-1946/index.html#pieris-e-il-traguardo-di-montebello"
+    }
+  ],
   "isola": [
     {
       "title": "Il lavoro della Začimba, i turni di casa",
@@ -2275,6 +2361,12 @@ const placeStudyGuides = {
     {
       "title": "Capitani, merci e lettere nei porti dell’Adriatico",
       "href": "studi/porti/index.html#lettere-in-lazzaretto"
+    }
+  ],
+  "divaca": [
+    {
+      "title": "Ida Kravanja racconta il provino di Berlino",
+      "href": "studi/ita-rina/index.html#ita-rina-provino-berlino"
     }
   ],
   "split": [
@@ -2547,6 +2639,14 @@ const researchPlaceNames = {
     "Bergogna",
     "Breginj",
     "Breginj / Bergogna"
+  ],
+  "divaca": [
+    "Divaccia",
+    "Divača",
+    "Divača / Divaccia"
+  ],
+  "pieris": [
+    "Pieris"
   ]
 };
 const researchStoryPlaceNames = {
@@ -2578,7 +2678,9 @@ const researchStoryPlaceNames = {
   "bukovica": "Boccavizza",
   "padriciano": "Padriciano",
   "sebenico": "Sebenico",
-  "breginj": "Bergogna"
+  "breginj": "Bergogna",
+  "divaca": "Divaccia",
+  "pieris": "Pieris"
 };
 const researchDocuments = [
   {
@@ -2670,6 +2772,24 @@ const researchDocuments = [
       }
     ],
     "rightsNote": "Gazzetta Ufficiale della Repubblica Italiana, n. 172 del 29 luglio 1950, p. 2194. Riproduzione digitale gratuita e non autentica."
+  },
+  {
+    "id": "teatro-sloveno-trieste-legge-1976",
+    "title": "La garanzia per il teatro, 5 agosto 1976",
+    "date": "5 agosto 1976",
+    "plates": [
+      "studio-magajna-sciopero-primorski-quando-gli-attori-occuparono-il-teatro"
+    ],
+    "sourceId": "ricerca-108f2ce27255fc",
+    "topic": "Teatro sloveno a Trieste",
+    "note": "Legge regionale 5 agosto 1976, n. 37, prima pagina del PDF di consultazione Lexview. Il Bollettino ufficiale regionale pubblicò l’atto il 6 agosto, nel n. 62. Il testo entrò in vigore il 21 agosto.",
+    "related": [
+      {
+        "href": "studi/magajna-sciopero-primorski/index.html#quando-gli-attori-occuparono-il-teatro",
+        "label": "Quando attori e tecnici occuparono il teatro"
+      }
+    ],
+    "rightsNote": "Prima pagina del testo di consultazione della Regione, resa in WebP. Fonte Lexview, legge regionale 5 agosto 1976, n. 37. Articolo 5 della legge italiana sul diritto d’autore per i testi degli atti ufficiali."
   },
   {
     "id": "isola-arrigoni-postcard-1927",
@@ -4859,6 +4979,78 @@ const researchDocuments = [
     "origin": "L’indice d’archivio registra la testimonianza di Darko Bratina nel n. 13 (primavera 1994), con il titolo «La domenica delle scope. Una testimonianza del candidato al Senato (Gorizia 13 agosto 1950) / Metle pometle mejo», e una nuova edizione bilingue illustrata nel n. 56 (febbraio–marzo 2004). Il PDF è un indice dei contenuti, non il testo integrale dei due fascicoli. La versione integrale leggibile fra le fonti di questa scheda è la scansione del Primorski dnevnik del 14 agosto 2005, collegata separatamente.",
     "link": "Apri la fonte"
   },
+  "ricerca-66d2b655f40a64": {
+    "title": "Osebni promet v novembru",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-R6IACZH4/69f56214-5c23-43b7-ad09-5dfb036f38f6/PDF#page=4",
+    "by": "Primorski dnevnik",
+    "date": "6 dicembre 1961, p. 4",
+    "origin": "Pagina 4. Per il novembre 1961 il tratto goriziano registra 7.348 passaggi con passaporto, 8.734 con permessi per coltivatori proprietari di terreni sui due lati e 76.722 con lasciapassare locali, per 92.804 attraversamenti complessivi nei due sensi. Sono transiti, non persone uniche. La fonte è la notizia del quotidiano, non il registro originario della polizia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-68b58107437dcb": {
+    "title": "Accordo di Udine, articolo 4. Lasciapassare",
+    "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=065U0920&art.dataPubblicazioneGazzetta=1965-08-02&art.flagTipoArticolo=1&art.idArticolo=4&art.idGruppo=2&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
+    "by": "Gazzetta Ufficiale della Repubblica Italiana",
+    "date": "31 ottobre 1962 · pubblicato il 2 agosto 1965",
+    "origin": "Art. 4, punti 1–6: pass annuale ordinario per quattro viaggi al mese; maggior numero su motivi giustificati; pass annuale per viaggi illimitati alle categorie elencate che necessitano spostamenti frequenti; uso di qualsiasi valico nelle aree di applicazione; modelli agli Allegati 1 e 2.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-601d9e893ef8a5": {
+    "title": "Accordo di Udine, articolo 5. Soggiorno nelle aree adiacenti",
+    "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=065U0920&art.dataPubblicazioneGazzetta=1965-08-02&art.flagTipoArticolo=1&art.idArticolo=5&art.idGruppo=2&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
+    "by": "Gazzetta Ufficiale della Repubblica Italiana",
+    "date": "31 ottobre 1962 · pubblicato il 2 agosto 1965",
+    "origin": "Art. 5: rientro di regola entro 72 ore per il pass ordinario e 48 ore per quello illimitato; per motivi giustificati di lavoro, cura, famiglia o turismo si poteva chiedere un soggiorno fino a un mese.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-aa4686c92cd5fb": {
+    "title": "Accordo di Udine, articolo 45",
+    "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=065U0920&art.dataPubblicazioneGazzetta=1965-08-02&art.flagTipoArticolo=1&art.idArticolo=45&art.idGruppo=4&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
+    "by": "Gazzetta Ufficiale della Repubblica Italiana",
+    "date": "31 ottobre 1962 · pubblicato il 2 agosto 1965",
+    "origin": "Art. 45: per operai e impiegati con rapporto regolare di lavoro nell’altra area e per la durata del rapporto, trasferimento del salario secondo gli accordi vigenti e trasferimenti periodici di abiti e beni per uso proprio o domestico entro i limiti dell’Allegato 14; la stessa agevolazione poteva essere fruita ogni quindicina entro la metà del valore mensile.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-80657758e9b387": {
+    "title": "Trgovina na Goriškem ima veliko korist od odprte meje",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-8RZR78SI/651cb1b9-72c6-4233-a210-f9df8e1da761/PDF#page=5",
+    "by": "Primorski dnevnik",
+    "date": "18 gennaio 1968, p. 5",
+    "origin": "Pagina 5. Il giornale collega i lasciapassare alla ripresa del piccolo commercio e nomina abbigliamento, elettrodomestici e beni per la casa, macchine agricole, ricambi per auto e gioiellerie. L’espressione «confine aperto» è nel titolo: il corpo dell’articolo non è una misura statistica indipendente.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-84a2efd9c11e4c": {
+    "title": "Capire il confine",
+    "url": "https://www.bottegaerranteedizioni.it/wp-content/uploads/2024/03/CAPIRE-il-confine_estratto.pdf#page=5",
+    "by": "Giustina Selvelli",
+    "date": "2024",
+    "origin": "Estratto ufficiale dell’editore; la pagina stampata è la 9 (pagina PDF 5). Selvelli ricorda in prima persona gli attraversamenti del valico Casa Rossa/Rožna Dolina durante la sua infanzia, spesso nel fine settimana con la famiglia e usando una prepustnica. La rievocazione non assegna un anno ai singoli viaggi né ne specifica lo scopo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-54b4366487e836": {
+    "title": "(Nova) Gorica in hišno delo ob slovensko-italijanski meji",
+    "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3ADOC-4GIAQS54",
+    "by": "Petra Testen Koren · ZRC SAZU",
+    "date": "2016",
+    "origin": "Studio storico-sociale sul lavoro delle domestiche slovene presso famiglie italiane dopo la Seconda guerra mondiale. L’abstract descrive la maggior parte dei rapporti come non regolamentati e parte dell’economia sommersa; non è una testimonianza individuale. L’articolo completo è disponibile via dLib e nel PDF ospitato dal Comune di Nova Gorica.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e365f51a931f5f": {
+    "title": "Accordo di Udine, allegati. Gazzetta Ufficiale, supplemento ordinario, p. 24",
+    "url": "https://www.gazzettaufficiale.it/do/atto/serie_generale/caricaPdf?art.codiceRedazionale=065U0920&art.dataPubblicazioneGazzetta=1965-08-02&art.num=1&art.tiposerie=SG&cdimg=065U092000200010110001&dgu=1965-08-02#page=1",
+    "by": "Gazzetta Ufficiale della Repubblica Italiana",
+    "date": "2 agosto 1965",
+    "origin": "Allegato grafico al modello ordinario, art. 4, punto 1; p. 24 del Supplemento ordinario alla Gazzetta Ufficiale n. 192, 2 agosto 1965. Fonte: Gazzetta Ufficiale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f1b1b381dda254": {
+    "title": "Accordo di Udine, allegati. Gazzetta Ufficiale, supplemento ordinario, p. 25",
+    "url": "https://www.gazzettaufficiale.it/do/atto/serie_generale/caricaPdf?art.codiceRedazionale=065U0920&art.dataPubblicazioneGazzetta=1965-08-02&art.num=1&art.tiposerie=SG&cdimg=065U092000200010110001&dgu=1965-08-02#page=2",
+    "by": "Gazzetta Ufficiale della Repubblica Italiana",
+    "date": "2 agosto 1965",
+    "origin": "Continuazione dell’Allegato 1 e inizio visibile dell’Allegato 2; p. 25 del Supplemento ordinario alla Gazzetta Ufficiale n. 192, 2 agosto 1965. La scansione dell’Allegato 2 non è completa in questa riproduzione.",
+    "link": "Apri la fonte"
+  },
   "ricerca-7ffda907d22227": {
     "title": "Marija Mercina",
     "url": "https://www.kamra.si/de/digitalne-zbirke/marija-mercina/",
@@ -5472,6 +5664,294 @@ const researchDocuments = [
     "origin": "Tavola pubblicata da IstriaNet sulla base del Cadastre national de l’Istrie del 1946, pp. 208–209 secondo la scheda. Sotto Jesenovik la tabella elenca a Paroni due famiglie Soldatić, con le varianti Soldati e Soldatich. I soli cognomi non identificano la famiglia di Gina.",
     "link": "Apri la fonte",
     "localizedBy": true
+  },
+  "ricerca-73e834a0243932": {
+    "title": "1142 – Splošna stavka",
+    "url": "https://www.fototeka.it/dettaglioCartella?cartella=1008",
+    "by": "Narodna in študijska knjižnica / Biblioteca Nazionale Slovena e degli Studi, Sezione di Storia ed Etnografia",
+    "date": "14 febbraio 1950 (data della cartella)",
+    "origin": "Scheda di cartella dell’inventario fotografico: titolo originale sloveno Splošna stavka, traduzione italiana Sciopero generale; luogo Trieste; autore Mario Maganja; fondo Primorski dnevnik. Non mostra né descrive i singoli fotogrammi e non riporta una licenza di riuso.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-ab6169e3cdb07e": {
+    "title": "Fototeka.it – Passaggi per l’accesso al materiale",
+    "url": "https://www.fototeka.it/",
+    "by": "Narodna in študijska knjižnica / Biblioteca Nazionale Slovena e degli Studi",
+    "date": "Istruzioni online consultate il 3 dicembre 2026",
+    "origin": "Le cartelle sono descritte per contenuto, luogo, data e autore; per vedere le immagini si richiede accesso alle scansioni a bassa risoluzione, mentre ogni scansione ad alta risoluzione costa 10 euro. La pagina descrive l’accesso, non concede diritti di riuso.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-c250817d05e750": {
+    "title": "Cgil. Inventario dell’Archivio storico (1944–1957). Tomo I",
+    "url": "https://dgagaeta.cultura.gov.it/public/uploads/documents/Strumenti/Strumenti_CLII_A.pdf#page=192",
+    "by": "Archivio storico della Confederazione Generale Italiana del Lavoro; Direzione Generale Archivi",
+    "date": "Inventario online, senza data editoriale verificata",
+    "origin": "Alle pp. 320–321 a stampa (pagina PDF 192), fascicolo 131, “Lotte sindacali in genere”, l’inventario segnala una relazione della Confederazione dei sindacati unici del Territorio libero di Trieste sullo sciopero, 1–20 febbraio 1950, e una bozza d’accordo con gli industriali.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-06ed5a4f0c15fc": {
+    "title": "Report of the Administration of the British/United States Zone of the Free Territory of Trieste, 1 January to 31 December 1950",
+    "url": "https://digitallibrary.un.org/record/480562/files/S_2062-EN.pdf#page=14",
+    "by": "T. S. Airey, comandante della zona britannico-statunitense; trasmesso dai rappresentanti di Regno Unito e Stati Uniti al Consiglio di sicurezza ONU",
+    "date": "29 marzo 1951; relazione sull’anno 1950",
+    "origin": "Documento ONU S/2062, pagina stampata 14 e pagina PDF 14, sezione Industry: afferma che lo sciopero generale di febbraio durò tre settimane e interruppe seriamente la produzione. La lettera di trasmissione è a pagina PDF 1 e data il rapporto come prodotto dell’amministrazione della zona del Territorio libero di Trieste.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-3e015016825ec8": {
+    "title": "Lo sciopero di Trieste si è concluso vittoriosamente",
+    "url": "https://archivio.unita.news/assets/main/1950/02/21/page_004.pdf#page=1",
+    "by": "L’Unità, corrispondente da Trieste",
+    "date": "21 febbraio 1950, pagina stampata 4 (PDF pagina 1)",
+    "origin": "Cronaca da Trieste del 20 febbraio, stampata il 21 a pagina 4. La colonna riferisce l’orario conclusivo, la durata delle trattative in ore e l’assegno giornaliero di 48 lire.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-da71f522ae0c91": {
+    "title": "Primorski dnevnik",
+    "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-ZUQKYB7R",
+    "by": "Digitalna knjižnica Slovenije (dLib.si), record di Goriška knjižnica Franceta Bevka",
+    "date": "17 febbraio 1950, anno 6, numero 1419",
+    "origin": "Record bibliografico di un numero del quotidiano tre giorni dopo la data della cartella. I metadati confermano testata, data e numero; non confermano che la fotografia specifica sia stata pubblicata nell’edizione.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-93743ecd856e58": {
+    "title": "Informazioni generali",
+    "url": "https://knjiznica.it/it/informazioni-generali/",
+    "by": "Narodna in študijska knjižnica / Biblioteca Nazionale Slovena e degli Studi",
+    "date": "Pagina istituzionale consultata il 3 dicembre 2026",
+    "origin": "La NŠK descrive l’archivio di Mario Magajna come oltre 8.000 buste e circa 300.000 negativi; dichiara digitalizzati i negativi del fondo Primorski dnevnik e consultabili in sede o tramite Fototeka.it.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-34a868281769c6": {
+    "title": "998 – Nagrajevanje kolesarjev",
+    "url": "https://www.fototeka.it/dettaglioCartella?cartella=878",
+    "by": "Narodna in študijska knjižnica / Biblioteca Nazionale Slovena e degli Studi, Sezione di Storia ed Etnografia",
+    "date": "31 agosto 1949",
+    "origin": "Scheda di cartella del fondo Primorski dnevnik: titolo sloveno Nagrajevanje kolesarjev, luogo Portorož / Portorose, autore Mario Maganja. Non identifica i ciclisti e non mostra il negativo.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-7de0dd580f101f": {
+    "title": "William Shakespeare: Hamlet, Slovensko stalno gledališče Trst",
+    "url": "https://repertoar.sigledal.org/predstava/4831/pdf#page=1",
+    "by": "Sigledal, repertorio dei teatri sloveni",
+    "date": "Prima: 14 ottobre 1961; stagione 1961–1962",
+    "origin": "PDF p. 1: elenco del cast con Stane Starešinič nel ruolo di Amleto, regia di Jože Babič e 17 repliche nella stagione 1961–1962.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-27c517caa2a327": {
+    "title": "Stane Starešinič kot Hamlet 1961",
+    "url": "https://commons.wikimedia.org/wiki/File:Stane_Stare%C5%A1ini%C4%8D_kot_Hamlet_1961.jpg",
+    "by": "Mario Magajna, attribuzione riportata da Wikimedia Commons",
+    "date": "1961; link alla fonte fotografica Sigledal img:27",
+    "origin": "La pagina Commons identifica Stane Starešinič come Amleto e indica come fonte il record Sigledal img:27 (https://repertoar.sigledal.org/predmet/img:27). La stessa pagina applica PD-Slovenia ma non documenta la prima pubblicazione della fotografia; nessuna riproduzione è inclusa.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-48ec8f94a2ba07": {
+    "title": "Report of the Administration of the British/United States Zone of the Free Territory of Trieste, 1 January to 31 December 1950",
+    "url": "https://digitallibrary.un.org/record/480562/files/S_2062-EN.pdf#page=1",
+    "by": "T. S. Airey, comandante della zona britannico-statunitense; trasmesso dai rappresentanti di Regno Unito e Stati Uniti al Consiglio di sicurezza ONU",
+    "date": "29 marzo 1951; relazione sull’anno 1950",
+    "origin": "La lettera del 29 marzo 1951 accompagna il rapporto per l’anno 1950. I rappresentanti britannico e statunitense lo trasmisero al Consiglio di sicurezza. L’autore del rapporto era il comandante della zona T. S. Airey.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-4dabfada392134": {
+    "title": "Belokranjec na braniku slovenstva",
+    "url": "https://www.dlib.si/details/URN:NBN:SI:doc-2OORGQBJ",
+    "by": "Andrej Bartelj · Dolenjski list",
+    "date": "8 luglio 1976",
+    "origin": "Intervista a Stane Starešinič pubblicata nel settimanale di Novo Mesto, annata 27, numero 28. L’attore racconta l’occupazione del Kulturni dom e recita per il cronista il monologo di Amleto in due lingue. La copia catalogata a Novo Mesto porta la segnatura P IV 78897.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-96a89bb87b38fb": {
+    "title": "Un teatro per la città. Breve storia del teatro sloveno di Trieste dal 1850 al 2000",
+    "url": "https://www.slori.org/wp-content/uploads/2015/11/un_teatro_per_la_citta_def_splet.pdf#page=151",
+    "by": "Bogomila Kravos · SLORI · SSG · SLOGI",
+    "date": "2015",
+    "origin": "A pagina 151 Kravos ricostruisce la decisione di interrompere gli spettacoli, gli incontri con i sindacati, l’occupazione e il riconoscimento del 1977. Vi riproduce una fotografia dell’occupazione proveniente dalla NŠK.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-108f2ce27255fc": {
+    "title": "Concessione di fidejussione regionale al Teatro Stabile Sloveno di Trieste",
+    "url": "https://lexview-int.regione.fvg.it/FontiNormative/xml/xmlLex.aspx?anno=1976&legge=37#art1",
+    "by": "Regione autonoma Friuli Venezia Giulia",
+    "date": "5 agosto 1976",
+    "origin": "Legge regionale 5 agosto 1976, n. 37, prima pagina del PDF di consultazione Lexview. Il Bollettino ufficiale regionale pubblicò l’atto il 6 agosto, nel n. 62. Il testo entrò in vigore il 21 agosto.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-1b8847f0d5e3df": {
+    "title": "Maganja, Mario (1916–2007)",
+    "url": "https://www.slovenska-biografija.si/oseba/sbi922560/",
+    "by": "Zorko Harej, Slovenska biografija; Slovenska akademija znanosti in umetnosti / ZRC SAZU",
+    "date": "Voce biografica pubblicata nel 1983; edizione digitale 2013",
+    "origin": "Voce del Primorski slovenski biografski leksikon, con autorità SAZU/ZRC. Attesta l’uso anche della grafia Magajna, l’avvio del lavoro nel laboratorio Fotoradiottica, l’attività fotografica in ospedale, l’ingresso al Primorski dnevnik nel novembre 1945 e il laboratorio presso il giornale.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-7b8c0808de0257": {
+    "title": "Obrazi življenja – Fotograf Mario Magajna in njegovi ljudje",
+    "url": "https://www.etno-muzej.si/sl/sporocila-za-javnost/obrazi-zivljenja-fotograf-mario-magajna-in-njegovi-ljudje",
+    "by": "Slovenski etnografski muzej / Museo etnografico sloveno",
+    "date": "4 aprile 2005",
+    "origin": "Comunicato per la mostra: descrive fotografie del periodo 1945–1957, l’attività al Primorski dnevnik a tempo pieno dal 1946 e la collaborazione fino al 1993; stima oltre 300.000 fotografie, circa 50.000 pubblicate.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-d4eeec8d2ce28f": {
+    "title": "Mario Magajna: Fotograf",
+    "url": "https://mgml.si/sl/galerija-jakopic/razstave/245/mario-magajna-fotograf/",
+    "by": "Robi Jakomin e Andrej Furlan, Muzej in galerije mesta Ljubljane / MGML",
+    "date": "Testo curatoriale per la mostra del 2016, pubblicato online nel 2018",
+    "origin": "Descrive gli scatti come commenti fotografici per le necessità quotidiane del Primorski dnevnik e riporta una frase di Magajna: “Bil sem navaden reporter in kot Slovenec sem za naše ljudi napravil, kar sem mogel”.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-d9757b94bf53f8": {
+    "title": "Obrazi življenja · Faces of Life · I volti della vita",
+    "url": "https://www.etno-muzej.si/files/obrazi_zivljenja.pdf#page=100",
+    "by": "Daša Hribar, Martina Repinc · Slovenski etnografski muzej",
+    "date": "2000",
+    "origin": "Biografia in inglese a p. 100 del PDF. La versione italiana è nella pagina successiva. Ricostruisce l’infanzia a Santa Croce, la formazione in laboratorio e il lavoro con il giornale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-49e0905a25b79b": {
+    "title": "Starešinič, Stanislav (1921–1994)",
+    "url": "https://www.slovenska-biografija.si/oseba/sbi946660/",
+    "by": "Slovenska biografija · ZRC SAZU",
+    "date": "",
+    "origin": "La voce ricostruisce il lavoro in officina, l’internamento, l’attività a Trieste e Capodistria e il premio del 1963 per l’Amleto di Karlovac.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-24a7cf8d217fb6": {
+    "title": "Stane Starešinič kot Hamlet",
+    "url": "https://repertoar.sigledal.org/predmet/img:27",
+    "by": "SiGledal",
+    "date": "1961",
+    "origin": "La scheda d’immagine identifica l’attore, la parte e il fotografo. Il repertorio della produzione documenta separatamente quando ebbe luogo la prima.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-16e3ef76f9ee0b": {
+    "title": "William Shakespeare: Hamlet, Slovensko stalno gledališče Trst",
+    "url": "https://repertoar.sigledal.org/predstava/4831/pdf#page=2",
+    "by": "Sigledal, repertorio dei teatri sloveni",
+    "date": "Prima: 14 ottobre 1961; stagione 1961–1962",
+    "origin": "Pagina 2 del repertorio. Registra le diciassette repliche nella stagione 1961–62 e indica l’Auditorium.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-fa5c366e050b66": {
+    "title": "La partita dell’Italianità: Il ruolo del Coni e del governo nella lotta per l’egemonia dello sport triestino (1945–1954)",
+    "url": "https://www.openstarts.units.it/server/api/core/bitstreams/4fd4cea2-bd45-4ae7-9b16-b36168186bd9/content#page=13",
+    "by": "Matteo Monaco · Nicola Sbetti · Qualestoria, 47, no. 2",
+    "date": "2019",
+    "origin": "Studio storico che confronta la neutralizzazione della corsa, il traguardo simbolico e i racconti sportivi del Giro 1946. PDF della rivista, pagina digitale 13 per i passaggi citati.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b3237b829f2222": {
+    "title": "Giro d’Italia 1946",
+    "url": "https://archivio.giroditalia.it/it/edizioni-speciali/1946/index.html",
+    "by": "Giro d’Italia",
+    "date": "",
+    "origin": "La narrazione online assegna a Cottur un arrivo simbolico all’Ippodromo Montebello; la tabella delle statistiche registra Rovigo–Pieris senza vincitore. La stessa pagina chiama la frazione 12ª nel testo e 14ª nella tabella: nel capitolo si usa la data, non il numero di tappa.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-5722146de550bc": {
+    "title": "Rimasta immutata la classifica generale per l’interruzione a Pieris della 14ª tappa",
+    "url": "https://manoscrittisbhu.comune.udine.it/uploads/PERIODICI/liberta/1946/liberta_19460702_seconda_edizione.pdf#page=1",
+    "by": "Libertà · Biblioteca civica Vincenzo Joppi",
+    "date": "2 luglio 1946",
+    "origin": "Prima pagina della seconda edizione, in scansione della Biblioteca civica di Udine. La cronaca riferisce la conclusione ufficiale a Pieris ai fini della classifica generale e i tempi pari; la pagina usa la propria numerazione, 14ª tappa. Le attribuzioni politiche dell’articolo sono quelle del quotidiano.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6364fe13011c81": {
+    "title": "Zlo(raba) dirke po Italiji v politične namene? Primer Pieris 1946",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-7NDZIATH/558b1b44-3642-4ed7-837b-1a08db2565b8/PDF#page=114",
+    "by": "Rok Bratina · Andrej Raspor · Dileme, 9, no. 2, pp. 97–124",
+    "date": "2025",
+    "origin": "Rok Bratina e Andrej Raspor confrontano nelle pagine 114–117 le interpretazioni dell’interruzione e la stampa delle due lingue. Nelle pagine 101–102 ricostruiscono la sorte dei corridori.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-141312514e71fc": {
+    "title": "Trieste - Ippodromo Montebello",
+    "url": "https://commons.wikimedia.org/wiki/File:Trieste_-_Ippodromo_Montebello.jpg",
+    "by": "Tiesse · Wikimedia Commons",
+    "date": "28 giugno 2007",
+    "origin": "Tiesse fotografò l’ippodromo il 28 giugno 2007. La tribuna coperta sulla sinistra fu progettata da Romano Boico negli anni Cinquanta, dopo il Giro di Cottur.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-8607880e617601": {
+    "title": "Tribune dell’ippodromo di Montebello",
+    "url": "https://censimentoarchitetturecontemporanee.cultura.gov.it/scheda-opera?id=2131",
+    "by": "Ministero della Cultura · Censimento delle architetture italiane dal 1945 ad oggi",
+    "date": "1951–1958",
+    "origin": "Il censimento attribuisce le tribune a Romano Boico e colloca il progetto e l’opera fra il 1951 e il 1958. La scheda distingue così la costruzione visibile nella fotografia dal luogo di arrivo nel 1946.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b9e9244dc4ed6b": {
+    "title": "Gli incidenti di Pieris scatenano a Trieste una pericolosa ondata di squadrismo fascista",
+    "url": "https://archivio.unita.news/assets/main/1946/07/02/page_001.pdf#page=1",
+    "by": "l’Unità",
+    "date": "2 luglio 1946, p. 1",
+    "origin": "La corrispondenza da Trieste, datata 1° luglio, è in fondo alla prima pagina del numero 153. Il titolo mette in primo piano le aggressioni avvenute in città dopo la corsa.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a6cffeea1626cb": {
+    "title": "Primorski dnevnik, leto 2, številka 332",
+    "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3Adoc-PNGMJM04",
+    "by": "Digitalna knjižnica Slovenije · Narodna in univerzitetna knjižnica",
+    "date": "2 luglio 1946",
+    "origin": "La scheda dLib reca la data del 2 luglio 1946, anno II, n. 332. La copia proviene dalla Goriška knjižnica Franceta Bevka, segnatura P IV 73382. La scheda dà accesso alla scansione e al testo OCR.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e7312d46e1f2c1": {
+    "title": "Slovenska propaganda 1946–47",
+    "url": "https://www.sistory.si/cdn/publikacije/1-1000/166/ZGODOVINSKI_CASOPIS_LETO_1997_LETNIK_51_STEVILKA_4.pdf#page=121",
+    "by": "D. Nečak · Zgodovinski časopis, 51, no. 4 (109)",
+    "date": "1997",
+    "origin": "A p. 561, nota 21, lo storico riporta il titolo esteso del Primorski dnevnik del 2 luglio e descrive la sua posizione in prima pagina.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-a6a295bf05edd7": {
+    "title": "Slovenska bibliografija: članki in leposlovje v časopisju in zbornikih 1945–1950",
+    "url": "https://dirros.openscience.si/Dokument.php?id=52193&lang=slv#page=66",
+    "by": "Janez Logar · Štefka Bulovec · Ančka Posavec · Slovenska akademija znanosti in umetnosti",
+    "date": "1963",
+    "origin": "La voce a PDF p. 66 registra il titolo esteso «Naša rešitev je Jugoslavija. V času, ko odločajo o naši pripadnosti v Parizu» e lo attribuisce a PDk II/1946 (2. VII.) št. 331 [prav 332]; sotto annota «O vandalizmu italijanskih fašistov v Trstu». La formula tra parentesi corregge il numero bibliografico: non attesta il numero stampato sulla testata del fascicolo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b56c047d315556": {
+    "title": "Il “Giro” fermato a Pieris. Storia delle “sassate patriottiche” del 1946 attraverso la cronaca dei giornali dell’epoca",
+    "url": "https://www.ccm.it/ProxyVFS.axd/article%2C/r15596/1983_09_05_Il-Giro-fermato-a-Pieris-pdf?ext=.pdf&v=13114#page=6",
+    "by": "Mariolina Fasola · Doretta Pettinato · Il Territorio",
+    "date": "1983",
+    "origin": "A p. 40 le autrici riferiscono un ricordo attribuito a Cottur senza indicarne la data di raccolta. A p. 35 nominano invece un altro interlocutore, Giuseppe de Fabris di Ronchi.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-d8698dba394565": {
+    "title": "Storia di Giordano Cottur",
+    "url": "https://www.museociclismo.it/content/articoli/29-Storia%20di%20Giordano%20Cottur/index.html",
+    "by": "Museo del Ciclismo",
+    "date": "",
+    "origin": "Profilo biografico: nato a Trieste nel 1914; iniziò a correre nel 1930, passò professionista nel 1938, vinse la prima tappa del Giro 1946 e si classificò ottavo nella generale. Ricorda che fu il primo a giungere a Trieste nella giornata di Pieris.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9952ec11646336": {
+    "title": "Giordano COTTUR · Scheda ciclista",
+    "url": "https://museociclismo.it/content/ciclisti/ciclista/2761-Giordano-COTTUR/index.html",
+    "by": "Museo del Ciclismo",
+    "date": "",
+    "origin": "Scheda biografica con data e luogo di nascita (24 maggio 1914, Trieste) e morte (8 marzo 2006, Trieste).",
+    "link": "Apri la fonte"
   },
   "ricerca-2677910ec9a5fa": {
     "title": "Dolga doba – hitro mine",
@@ -7825,6 +8305,99 @@ const researchDocuments = [
     "date": "1890–1900",
     "origin": "Fiume, il molo, circa 1890–1900. Library of Congress, Prints and Photographs Division, Photochrom Prints, LC-DIG-ppmsc-09355. La biblioteca dichiara che non le sono note restrizioni alla pubblicazione.",
     "link": "Apri la fonte"
+  },
+  "ricerca-a8e794ba7c158e": {
+    "title": "Tri ‘najlepše’ Jugoslovenke · Slovenski narod",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-UNT4MOZ9/72e1690a-8860-457e-a3c8-9dd70e329b9a/PDF#page=2",
+    "by": "Redazione di Slovenski narod",
+    "date": "21 dicembre 1926",
+    "origin": "Slovenski narod, anno LIX, n. 288, p. 2. Il titolo domanda perché Ida Kravanja, concorrente di Lubiana, non sia arrivata alla selezione finale. La pagina documenta la copertura giornalistica, non costituisce un verbale ufficiale della gara e non la presenta come vincitrice. La scansione è consultabile su dLib; non è stata verificata una licenza aperta per riutilizzare la pagina, quindi si rimanda al link senza riprodurla.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-927e9aaee3b268": {
+    "title": "Iz umetniškega življenja v Berlinu",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3Adoc-XKV73YYI/3a39db34-6346-4cdb-9fef-cbec4d72edd5/PDF#page=7",
+    "by": "Ferdo Delak · Slovenec",
+    "date": "29 settembre 1928",
+    "origin": "A pagina 7 di Slovenec del 29 settembre 1928 Ferdo Delak riferisce in prima persona le parole di Ida sul provino e sulla durata dell’ingaggio. La Biblioteca nazionale e universitaria slovena conserva il fascicolo con la segnatura P III 28988, MF (Komplet).",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c165dc59b9cfed": {
+    "title": "Erotikon",
+    "url": "https://www.nfa.cz/en/25008-erotikon/o-filmu",
+    "by": "Národní filmový archiv",
+    "date": "1929",
+    "origin": "La scheda identifica Erotikon come film cecoslovacco del 1929 e Ita Rina nel cast principale. L’archivio dichiara che fotografie, manifesti e altri materiali del film sono protetti e non possono essere utilizzati senza autorizzazione. Si rimanda alla scheda senza copiare immagini o trailer.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-cdf1c6b57a4cad": {
+    "title": "EROTIKON (Gustav Machatý, 1929) trailer 2026 ENG",
+    "url": "https://www.youtube.com/watch?v=b7ZVOGCwcmM",
+    "by": "Národní filmový archiv",
+    "date": "2026",
+    "origin": "Národní filmový archiv, trailer del 2026 nella versione inglese. Regia del film del 1929 di Gustav Machatý.",
+    "link": "Apri la fonte",
+    "player": {
+      "title": "Erotikon, il trailer del restauro",
+      "credit": "Národní filmový archiv, trailer del 2026 nella versione inglese. Regia del film del 1929 di Gustav Machatý.",
+      "audioOnly": false,
+      "url": "https://www.youtube-nocookie.com/embed/b7ZVOGCwcmM?playsinline=1&rel=0",
+      "chapters": []
+    }
+  },
+  "ricerca-58af5d6ff2b442": {
+    "title": "Traditional countryside house, Divača.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Traditional_countryside_house,_Diva%C4%8Da.jpg",
+    "by": "Ric18Ek · Wikimedia Commons",
+    "date": "18 ottobre 2013",
+    "origin": "Ric18Ek, 18 ottobre 2013. La casa Škratelj a Divaccia ospita la mostra su Ita Rina. Fotografia ridimensionata per l’atlante.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-570d0000866d9b": {
+    "title": "Stalna razstava Ita Rina · Muzej slovenskih filmskih igralcev",
+    "url": "https://www.muzejdivaca.si/razstave/stalna_razstava_ita_rina/",
+    "by": "Muzej slovenskih filmskih igralcev, Divača",
+    "date": "Pagina consultata il 3 dicembre 2026",
+    "origin": "La scheda ufficiale identifica l’attrice come Ida Kravanja, nome d’arte Ita Rina, dà la nascita a Divača il 7 luglio 1907, colloca la mostra al piano superiore della Škrateljnova hiša e fornisce l’indirizzo attuale Kraška cesta 26. La fonte non dice che quell’edificio sia la casa natale.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-c6819ccc4d43f3": {
+    "title": "Divača: Škrateljnova hiša · Sto let v dobro dediščine",
+    "url": "https://www.zvkds.si/wp-content/uploads/2024/04/sto_let_net.pdf#page=84",
+    "by": "Eda Belingar, Zavod za varstvo kulturne dediščine Slovenije",
+    "date": "2014",
+    "origin": "Capitolo alle pp. 166–167 (PDF p. 84). La nota 3 a p. 167 identifica Ida Kravanja e colloca la nascita del 1907 all’indirizzo storico Divača 9; il testo data al 1998 la sistemazione della mostra commemorativa nella Škrateljnova hiša restaurata. Il capitolo include fotografie creditate all’archivio ZVKDS, ma non indica una licenza aperta: non riprodurle senza permesso.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-7e06aed9c7a3ea": {
+    "title": "Kravanja, Ida (1907–1979) · Primorski slovenski biografski leksikon",
+    "url": "https://www.sistory.si/media/legacy/publikacije/1-1000/264/Primorski_slovenski_biografski_leksikon_08.pdf#page=193",
+    "by": "Klara Gorjan, Primorski slovenski biografski leksikon",
+    "date": "1982; riproduzione digitale",
+    "origin": "8º fascicolo, 2ª parte, p. 191 a stampa (PDF p. 193). Riassume i primi anni a Trieste, il trasferimento familiare a Lubiana dopo la Prima guerra mondiale, la casa a Rožna dolina e la carriera. La voce reca un errore evidente sull’anno del concorso, che una pagina contemporanea del 1926 smentisce; qui si usa solo per la sequenza biografica familiare, senza adottare quel dato. Riporta anche una data di morte diversa da quella della scheda biografica SAZU; il dossier mantiene soltanto l’anno 1979.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-f660ba56cf7442": {
+    "title": "Ita Rina – Ida Kravanja · Slovenske ustvarjalke ter avtorska in sorodne pravice",
+    "url": "https://www.gov.si/assets/organi-v-sestavi/URSIL/Fotografije/Izpostavitve/Brosura-Slovenske-ustvarjalke.pdf#page=13",
+    "by": "Ufficio sloveno per la proprietà intellettuale, Ministero dell’economia",
+    "date": "2022",
+    "origin": "Scheda biografica a p. 11 dell’edizione a stampa (PDF p. 13). Riassume il trasferimento a Berlino nel 1927, Erotikon nel 1929 e il matrimonio con trasferimento a Belgrado nel 1931; usata come sintesi istituzionale successiva, non come prova primaria del viaggio.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-8568b3c88dfc44": {
+    "title": "Kravanja, Ida (1907–1979) · Slovenska biografija",
+    "url": "https://www.slovenska-biografija.si/oseba/sbi1016050/",
+    "by": "Slovenska akademija znanosti in umetnosti e Znanstvenoraziskovalni center SAZU",
+    "date": "Voce online consultata il 3 dicembre 2026",
+    "origin": "La scheda d’autorità registra nascita a Divača il 7 luglio 1907, morte a Budva il 10 maggio 1979 e nome dopo il matrimonio Tamara Đorđević. Riproduce inoltre la voce del Primorski slovenski biografski leksikon con una nota editoriale che corregge la data di morte a stampa (12 maggio) in 10 maggio 1979.",
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-2d492070b9d28f": {
     "title": "Biografia · Sergio Endrigo",
@@ -11454,6 +12027,38 @@ const researchDocuments = [
     "origin": "L’elenco storico registra le forme «Breginj» e «Bergogna».",
     "link": "Apri la fonte"
   },
+  "ricerca-f23e5290022f67": {
+    "title": "Zgodovina · Muzej slovenskih filmskih igralcev",
+    "url": "https://www.muzejdivaca.si/o_muzeju/zgodovina/",
+    "by": "Slovenska kinoteka",
+    "date": "",
+    "origin": "La storia del museo descrive il restauro del complesso e l’apertura nel 2011.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b4a3c62fbd7099": {
+    "title": "Triglavca, kraj češčenja plodnosti. Poizkus etimologije Divače",
+    "url": "https://ojs.zrc-sazu.si/sms/article/download/1656/1401/4356#page=10",
+    "by": "Ladislav Placer · Studia mythologica Slavica",
+    "date": "2010",
+    "origin": "A p. 322 Placer segue le grafie e data a dopo il 1848 l’affermazione della forma italiana Divaccia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1d1c4583c15c6c": {
+    "title": "Divača – Škrateljnova domačija, EŠD 94",
+    "url": "https://javnipodatki.si/kulturna-dediscina/enota/divaca-skrateljnova-domacija",
+    "by": "Javni podatki · Register kulturne dediščine",
+    "date": "",
+    "origin": "La trascrizione del registro del patrimonio riporta le coordinate rappresentative del complesso museale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-d48963cea05fd1": {
+    "title": "Pieris (inhabited place), Getty Thesaurus of Geographic Names 7050592",
+    "url": "https://vocab.getty.edu/page/tgn/7050592",
+    "by": "Getty Research Institute",
+    "date": "",
+    "origin": "Il repertorio situa l’abitato a 45,8089° N e 13,4478° E.",
+    "link": "Apri la fonte"
+  },
   "ricerca-7ecd9bd25cd91f": {
     "title": "Emigrazione italiana verso l’Austria (1870–1914): Trieste come luogo di destinazione e di accoglienza",
     "url": "https://sa-fvg.cultura.gov.it/fileadmin/materiali/DORSI_Pierpaolo__Emigrazione_italiana_verso_l_Austria_1870-1914.pdf#page=8",
@@ -12835,6 +13440,171 @@ const researchDocuments = [
     "plateId": "harbor",
     "playerSource": "ricerca-9b74cad4882f8b"
   },
+  "mario-magajna": {
+    "name": "Mario Magajna / Mario Maganja",
+    "placeId": "trieste",
+    "otherPlaceIds": [
+      "santa-croce-trieste"
+    ],
+    "eraId": "frontiera",
+    "years": "1916–2007",
+    "place": "Trieste e Santa Croce",
+    "headline": "Mario Magajna, fotoreporter del Primorski dnevnik",
+    "teaser": "A dodici anni circa, poco dopo il trasferimento della famiglia da Santa Croce a Trieste, Mario ricevette la prima macchina fotografica. Imparò a sviluppare fotografie in un laboratorio, poi radiografie in ospedale. Al Primorski dnevnik il suo lavoro quotidiano diventò un archivio della vita slovena a Trieste.",
+    "sections": [
+      {
+        "title": "Due grafie, un archivio nominativo",
+        "text": "Le fonti usano entrambe le forme del cognome. La voce della Slovenska biografija è intestata Maganja, Mario e precisa che il cognome viene scritto anche Magajna; la fototeca NŠK attribuisce le immagini a Mario Maganja, mentre il Museo etnografico sloveno e il repertorio di mostre usano Mario Magajna. Per rispettare le fonti, il profilo conserva entrambe le grafie e cita quella presente in ogni scheda.",
+        "refs": [
+          "ricerca-1b8847f0d5e3df",
+          "ricerca-73e834a0243932",
+          "ricerca-7b8c0808de0257"
+        ]
+      },
+      {
+        "title": "Dal laboratorio al giornale",
+        "text": "La biografia della SAZU ricorda che Magajna iniziò a fotografare da adolescente e imparò tecnica e stampa lavorando nel laboratorio Fotoradiottica a Trieste. In seguito lavorò all’ospedale cittadino, fotografando interventi e sviluppando radiografie; partecipò anche come fotografo alla cellula del Fronte di liberazione attiva nell’ospedale. Nel maggio 1945 fotografò l’arrivo dei partigiani jugoslavi a Trieste.",
+        "refs": [
+          "ricerca-1b8847f0d5e3df",
+          "ricerca-d9757b94bf53f8"
+        ]
+      },
+      {
+        "title": "Il fotoreporter nel lavoro quotidiano",
+        "text": "La cronologia professionale distingue due passaggi: la biografia SAZU dice che entrò al Primorski dnevnik nel novembre 1945, mentre il Museo etnografico sloveno indica il gennaio 1946 come inizio del lavoro a tempo pieno. Rimase fotoreporter del quotidiano fino al pensionamento del 1977 e collaboratore esterno fino al 1993. Il museo attribuisce alla sua carriera oltre 300.000 immagini, di cui circa 50.000 pubblicate; la NŠK conserva il fondo del quotidiano in più di 8.000 buste.",
+        "refs": [
+          "ricerca-1b8847f0d5e3df",
+          "ricerca-d9757b94bf53f8",
+          "ricerca-93743ecd856e58"
+        ]
+      },
+      {
+        "title": "Mario Magajna, fotoreporter del Primorski dnevnik",
+        "text": "I curatori della Galleria Jakopič ricordano che le fotografie di Magajna erano un commento visivo per le necessità quotidiane del Primorski dnevnik. Gli attribuiscono la frase: «Bil sem navaden reporter in kot Slovenec sem za naše ljudi napravil, kar sem mogel» («Ero un reporter qualunque e, da sloveno, ho fatto per la nostra gente quello che potevo»). La cartella sullo sciopero e il record del ritratto di Starešinič rendono concreto questo lavoro: organizzare eventi pubblici in immagini per il giornale e conservarli con data, luogo e autore. La composizione dei singoli negativi resta da verificare in archivio.",
+        "refs": [
+          "ricerca-d4eeec8d2ce28f",
+          "ricerca-73e834a0243932",
+          "ricerca-27c517caa2a327"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Leggere la fonte",
+      "body": "Voce del Primorski slovenski biografski leksikon, con autorità SAZU/ZRC. Attesta l’uso anche della grafia Magajna, l’avvio del lavoro nel laboratorio Fotoradiottica, l’attività fotografica in ospedale, l’ingresso al Primorski dnevnik nel novembre 1945 e il laboratorio presso il giornale.",
+      "refs": [
+        "ricerca-1b8847f0d5e3df"
+      ]
+    }
+  },
+  "stane-staresinic": {
+    "name": "Stane Starešinič",
+    "placeId": "trieste",
+    "otherPlaceIds": [
+      "arbe",
+      "fiume",
+      "gonars",
+      "capodistria"
+    ],
+    "eraId": "frontiera",
+    "years": "1921–1994",
+    "place": "Trieste e Capodistria",
+    "headline": "Dall’officina al teatro sloveno di Trieste",
+    "teaser": "Prima di diventare l’Amleto del teatro sloveno di Trieste, Stanislav, detto Stane, Starešinič imparò il mestiere di fabbro. Durante la guerra passò per Arbe, Fiume e Gonars. Dopo trentun anni con la compagnia di Trieste, contribuì a fondare un altro teatro a Capodistria.",
+    "sections": [
+      {
+        "title": "Le officine e gli anni di guerra",
+        "text": "Stane nacque a Preloka nel 1921. Dal 1939 lavorò come aiutante in officina e in fonderia. La sua biografia slovena colloca tra il 1942 e l’8 settembre 1943 tre luoghi di internamento, nell’ordine Arbe, una caserma di Fiume e Gonars. In seguito fu anche infermiere nelle formazioni partigiane. Nel dopoguerra arrivò al teatro di Lubiana come responsabile delle comparse e attore.",
+        "refs": [
+          "ricerca-49e0905a25b79b"
+        ]
+      },
+      {
+        "title": "Una compagnia, una lingua, un repertorio",
+        "text": "Il 1° aprile 1951 entrò nella compagnia slovena di Trieste. Nel 1961 il regista Jože Babič gli affidò Amleto nella traduzione di Oton Župančič. Miranda Caharija interpretava Ofelia, Pavle Merku firmava le musiche. Il repertorio registra la prima il 14 ottobre nell’Auditorium e conta diciassette repliche nella stagione 1961–62.",
+        "refs": [
+          "ricerca-49e0905a25b79b",
+          "ricerca-7de0dd580f101f",
+          "ricerca-16e3ef76f9ee0b"
+        ]
+      },
+      {
+        "title": "Due Amleti",
+        "text": "Mario Magajna lo ritrasse nei panni del principe. Nella scheda fotografica si legge il nome dell’attore e l’anno 1961. Due anni dopo Starešinič ottenne un premio dell’associazione croata degli artisti drammatici per la stessa parte, questa volta nella produzione del Teatro nazionale di Karlovac. Nel 1976 il giornalista Andrej Bartelj lo incontrò nel cortile del castello di Črnomelj. Per quell’unico spettatore Stane recitò il monologo di Amleto prima in una lingua e poi nell’altra, sloveno e croato.",
+        "refs": [
+          "ricerca-24a7cf8d217fb6",
+          "ricerca-49e0905a25b79b",
+          "ricerca-4dabfada392134"
+        ]
+      },
+      {
+        "title": "Dall’altra parte del confine",
+        "text": "Nel giugno 1982 si ritirò dalla compagnia stabile di Trieste. A Capodistria fu tra i fondatori del teatro Loža – La Loggia e vi recitò dalla stagione 1983–84. Aveva portato sulla scena slovena anche Goldoni e De Filippo, e la sua voce era arrivata agli ascoltatori delle radio di Trieste, Capodistria e Lubiana. Morì a Isola nel 1994.",
+        "refs": [
+          "ricerca-49e0905a25b79b"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Leggere la fonte",
+      "body": "PDF p. 1: elenco del cast con Stane Starešinič nel ruolo di Amleto, regia di Jože Babič e 17 repliche nella stagione 1961–1962.",
+      "refs": [
+        "ricerca-7de0dd580f101f"
+      ]
+    }
+  },
+  "giordano-cottur": {
+    "name": "Giordano Cottur",
+    "placeId": "trieste",
+    "otherPlaceIds": [
+      "pieris"
+    ],
+    "eraId": "frontiera",
+    "years": "1914–2006",
+    "place": "Trieste",
+    "headline": "Il corridore di Trieste al traguardo di casa",
+    "teaser": "Giordano Cottur vinse la prima tappa del Giro d’Italia del 1946. Il traguardo che gli spettatori di Trieste ricordarono fu un altro, quello di Montebello. Quel giorno, per arrivare davanti al pubblico di casa, dovette anche scendere di sella.",
+    "sections": [
+      {
+        "title": "Un ciclista triestino",
+        "text": "Giordano Cottur nacque a Trieste il 24 maggio 1914. Cominciò a correre nel 1930 e passò professionista nel 1938; il suo periodo agonistico attraversò gli anni della guerra, che interruppero le grandi corse internazionali.",
+        "refs": [
+          "ricerca-d8698dba394565",
+          "ricerca-9952ec11646336"
+        ]
+      },
+      {
+        "title": "La decisione del 30 giugno",
+        "text": "Nel primo Giro del dopoguerra, nel 1946, Cottur vinse la frazione inaugurale Milano–Torino. Il 30 giugno guidò poi il gruppo che proseguì da Pieris verso Trieste: la classifica generale era già stata neutralizzata, ma al traguardo simbolico di Montebello arrivò per primo. La stampa sportiva contemporanea e lo studio di Monaco e Sbetti separano questo arrivo dalla classifica ufficiale.",
+        "refs": [
+          "ricerca-b3237b829f2222",
+          "ricerca-fa5c366e050b66"
+        ]
+      },
+      {
+        "title": "La città dopo la corsa",
+        "text": "Dopo il ritiro nel 1949 Cottur gestì a Trieste un negozio di biciclette e ciclomotori. Morì nella città in cui era nato l’8 marzo 2006.",
+        "refs": [
+          "ricerca-d8698dba394565",
+          "ricerca-9952ec11646336"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Leggere la fonte",
+      "body": "Profilo biografico: nato a Trieste nel 1914; iniziò a correre nel 1930, passò professionista nel 1938, vinse la prima tappa del Giro 1946 e si classificò ottavo nella generale. Ricorda che fu il primo a giungere a Trieste nella giornata di Pieris.",
+      "refs": [
+        "ricerca-d8698dba394565"
+      ]
+    },
+    "shareImage": {
+      "src": "assets/montebello-2007-social.jpg",
+      "alt": "La pista ovale di Montebello vista dall’alto, fra le case di Trieste e il golfo."
+    },
+    "plateId": "studio-giro-pieris-1946"
+  },
   "marija-stibilj": {
     "name": "Marija Stibilj",
     "placeId": "isola",
@@ -14118,6 +14888,61 @@ const researchDocuments = [
         "ricerca-675afaa29bbda8"
       ]
     }
+  },
+  "ida-kravanja-ita-rina": {
+    "name": "Ida Kravanja (Ita Rina)",
+    "placeId": "divaca",
+    "otherPlaceIds": [
+      "trieste",
+      "zagabria"
+    ],
+    "eraId": "fascismo",
+    "years": "1907–1979",
+    "place": "Divaccia, Trieste, Lubiana, Berlino, Belgrado e Budua",
+    "headline": "Dal Carso agli studi di Berlino",
+    "teaser": "Ida Kravanja nacque a Divaccia e costruì la propria carriera passando per Lubiana e Berlino fino al cinema cecoslovacco. Le fonti locali conservano due tracce diverse: l’indirizzo storico della nascita e la casa restaurata che oggi ospita la mostra commemorativa.",
+    "sections": [
+      {
+        "title": "Nata a Divaccia",
+        "text": "Ida Kravanja nacque il 7 luglio 1907. Una pubblicazione dell’istituto sloveno per la tutela del patrimonio indica il suo indirizzo di nascita con la numerazione di allora, «Divača 9». Per visitare oggi la mostra a lei dedicata si va alla casa Škratelj, in Kraška cesta 26. La mostra risale al 1998.",
+        "refs": [
+          "ricerca-570d0000866d9b",
+          "ricerca-c6819ccc4d43f3"
+        ]
+      },
+      {
+        "title": "Dall’infanzia a Lubiana",
+        "text": "Il Primorski slovenski biografski leksikon colloca i primi anni di Ida a Trieste. Dopo la Prima guerra mondiale, la famiglia si trasferì a Lubiana e costruì una casa a Rožna dolina. Il padre, ferroviere, morì poco dopo; la madre affittò camere a studenti. Questa ricostruzione documenta gli spostamenti familiari, ma non ne indica una causa precisa.",
+        "refs": [
+          "ricerca-7e06aed9c7a3ea"
+        ]
+      },
+      {
+        "title": "Il provino e il cinema europeo",
+        "text": "Nel 1928, in un’intervista berlinese, Ida raccontò il provino e l’ingaggio annuale. L’archivio ceco la registra poi nel cast di Erotikon (1929). Una pubblicazione istituzionale colloca nel 1931 il matrimonio con Miodrag Đorđević e il trasferimento a Belgrado; la scheda biografica SAZU riporta il nome Tamara Đorđević. La voce del Primorski slovenski biografski leksikon registra la morte a Budua nel 1979: la versione digitale segnala la correzione editoriale del giorno dal 12 al 10 maggio.",
+        "refs": [
+          "ricerca-927e9aaee3b268",
+          "ricerca-c165dc59b9cfed",
+          "ricerca-f660ba56cf7442",
+          "ricerca-570d0000866d9b",
+          "ricerca-8568b3c88dfc44"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Il colloquio berlinese del 1928",
+      "body": "A pagina 7 di Slovenec del 29 settembre 1928 Ferdo Delak riferisce in prima persona le parole di Ida sul provino e sulla durata dell’ingaggio. La Biblioteca nazionale e universitaria slovena conserva il fascicolo con la segnatura P III 28988, MF (Komplet).",
+      "refs": [
+        "ricerca-927e9aaee3b268"
+      ]
+    },
+    "playerSource": "ricerca-cdf1c6b57a4cad",
+    "shareImage": {
+      "src": "assets/divaccia-museo-2013-social.jpg",
+      "alt": "La facciata in pietra della casa Škratelj a Divaccia, con due alti comignoli e il balcone in legno scuro."
+    },
+    "plateId": "studio-ita-rina"
   },
   "sergio-endrigo": {
     "name": "Sergio Endrigo",
@@ -15817,6 +16642,38 @@ const researchDocuments = [
       "url": "https://www.gazzettaufficiale.it/"
     }
   },
+  "studio-magajna-sciopero-primorski-quando-gli-attori-occuparono-il-teatro": {
+    "src": "assets/teatro-sloveno-legge-1976.webp",
+    "width": 1600,
+    "height": 2264,
+    "url": "https://lexview-int.regione.fvg.it/FontiNormative/xml/xmlLex.aspx?anno=1976&legge=37#art1",
+    "title": "La garanzia per il teatro, 5 agosto 1976",
+    "alt": "Prima pagina del testo della legge. L’articolo 1 fissa a 300 milioni di lire il tetto delle anticipazioni garantite.",
+    "caption": "Legge regionale 5 agosto 1976, n. 37, prima pagina del PDF di consultazione Lexview. Il Bollettino ufficiale regionale pubblicò l’atto il 6 agosto, nel n. 62. Il testo entrò in vigore il 21 agosto.",
+    "credit": "Regione autonoma Friuli Venezia Giulia",
+    "sourceId": "ricerca-108f2ce27255fc",
+    "nativeZoom": true,
+    "license": {
+      "label": "Atto ufficiale, art. 5 della legge 633/1941",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633~art5"
+    }
+  },
+  "studio-giro-pieris-1946": {
+    "src": "assets/montebello-2007.webp",
+    "width": 1600,
+    "height": 1199,
+    "url": "https://commons.wikimedia.org/wiki/File:Trieste_-_Ippodromo_Montebello.jpg",
+    "title": "L’ippodromo di Montebello nel 2007",
+    "alt": "La pista ovale di Montebello vista dall’alto, fra le case di Trieste e il golfo.",
+    "caption": "Tiesse fotografò l’ippodromo il 28 giugno 2007. La tribuna coperta sulla sinistra fu progettata da Romano Boico negli anni Cinquanta, dopo il Giro di Cottur.",
+    "credit": "Tiesse",
+    "sourceId": "ricerca-141312514e71fc",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC0 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
   "studio-isola-marija-stibilj-la-za-cimbia-il-turno": {
     "src": "assets/isola-arrigoni-1927.webp",
     "width": 800,
@@ -16212,6 +17069,22 @@ const researchDocuments = [
     "credit": "Library of Congress · Prints and Photographs Division",
     "sourceId": "ricerca-911de17ddc3edd",
     "nativeZoom": true
+  },
+  "studio-ita-rina": {
+    "src": "assets/divaccia-museo-2013.webp",
+    "width": 1502,
+    "height": 1127,
+    "url": "https://commons.wikimedia.org/wiki/File:Traditional_countryside_house,_Diva%C4%8Da.jpg",
+    "title": "La casa Škratelj a Divaccia",
+    "alt": "La facciata in pietra della casa Škratelj a Divaccia, con due alti comignoli e il balcone in legno scuro.",
+    "caption": "Ric18Ek, 18 ottobre 2013. La casa Škratelj a Divaccia ospita la mostra su Ita Rina. Fotografia ridimensionata per l’atlante.",
+    "credit": "Ric18Ek",
+    "sourceId": "ricerca-58af5d6ff2b442",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
   },
   "studio-pola-in-un-disco": {
     "src": "assets/endrigo-recanati-1999.jpg",
@@ -17146,6 +18019,44 @@ const researchDocuments = [
         "Zdravko Mazora"
       ]
     ]
+  },
+  "divaca": {
+    "region": "Carso sloveno",
+    "years": "1907–2013 · Cinema e memoria",
+    "intro": "Ida Kravanja nacque a Divaccia nel 1907. In paese la mostra a lei dedicata segue la carriera internazionale dell’attrice che il pubblico conobbe come Ita Rina.",
+    "text": "Per trovare il museo si cerca la casa Škratelj, in Kraška cesta 26. La mostra su Ita Rina aprì nel 1998. Il museo nella sua forma attuale fu inaugurato nel 2011, dopo il restauro del complesso. La pubblicazione dell’istituto di tutela dà un altro riferimento per la nascita di Ida, l’indirizzo storico «Divača 9».",
+    "name": "Divaccia",
+    "refs": [
+      "ricerca-f23e5290022f67",
+      "ricerca-b4a3c62fbd7099",
+      "ricerca-1d1c4583c15c6c",
+      "ricerca-c6819ccc4d43f3"
+    ],
+    "links": [
+      [
+        "vite/ida-kravanja-ita-rina",
+        "Ida Kravanja (Ita Rina)"
+      ]
+    ]
+  },
+  "pieris": {
+    "region": "Basso Isonzo",
+    "years": "30 giugno 1946",
+    "intro": "Qui finì, ai fini della classifica, la tappa del Giro d’Italia fra Rovigo e Trieste. Tutti i corridori ricevettero lo stesso tempo.",
+    "text": "La strada fu sbarrata nei pressi di Pieris. Diciassette corridori, guidati da Giordano Cottur, decisero di arrivare comunque all’ippodromo di Montebello a Trieste. Per leggere le cronache occorre tenere presenti entrambi i luoghi. A Pieris si chiuse il conteggio dei tempi, a Montebello il pubblico vide i corridori. La carta segnala il paese.",
+    "name": "Pieris",
+    "refs": [
+      "ricerca-d48963cea05fd1",
+      "ricerca-5722146de550bc",
+      "ricerca-b3237b829f2222",
+      "ricerca-6364fe13011c81"
+    ],
+    "links": [
+      [
+        "vite/giordano-cottur",
+        "Giordano Cottur"
+      ]
+    ]
   }
 })) {
     place.refs = place.refs.map(ref=>aliases.get(ref) || ref);
@@ -17685,6 +18596,23 @@ const researchDocuments = [
     ]
   },
   {
+    "before": "vergarolla-dukovski",
+    "beforeWhen": null,
+    "sortDate": "1946-06-30",
+    "row": [
+      "30 giugno 1946",
+      "Il Giro si ferma a Pieris",
+      "Tutti i corridori ricevono lo stesso tempo. Diciassette proseguono verso Trieste, dove Giordano Cottur arriva per primo a Montebello.",
+      "frontiera",
+      "ricerca-b3237b829f2222",
+      {
+        "href": "studi/giro-pieris-1946/index.html#pieris-e-il-traguardo-di-montebello",
+        "title": "Un tempo uguale per tutti, un arrivo a Montebello"
+      },
+      "giro-pieris-1946-pieris-e-il-traguardo-di-montebello"
+    ]
+  },
+  {
     "before": "ftt",
     "beforeWhen": "10 febbraio / 15 settembre 1947",
     "sortDate": "1947-02-07",
@@ -17733,6 +18661,23 @@ const researchDocuments = [
         "title": "Le prime case e le tombe in città"
       },
       "abitare-stanovanja-in-groblja"
+    ]
+  },
+  {
+    "before": "london",
+    "beforeWhen": null,
+    "sortDate": "1950-02-14",
+    "row": [
+      "14 febbraio 1950",
+      "Magajna fotografa lo sciopero di Trieste",
+      "La cartella 1142 del fondo Primorski dnevnik è attribuita a Mario Maganja e registrata a Trieste con il titolo Splošna stavka.",
+      "frontiera",
+      "ricerca-73e834a0243932",
+      {
+        "href": "studi/magajna-sciopero-primorski/index.html#trieste-sciopero-generale-1950-magajna",
+        "title": "Trieste, una vertenza da 48 lire al giorno"
+      },
+      "magajna-sciopero-primorski-trieste-sciopero-generale-1950-magajna"
     ]
   },
   {

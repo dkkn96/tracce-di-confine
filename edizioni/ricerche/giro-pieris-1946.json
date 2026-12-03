@@ -1,0 +1,438 @@
+{
+  "id": "giro-pieris-1946",
+  "title": {
+    "it": "Giordano Cottur e la tappa fermata a Pieris",
+    "en": "Giordano Cottur and the Giro stage halted at Pieris",
+    "sl": "Giordano Cottur in etapa Gira, ustavljena pri Pierisu"
+  },
+  "intro": {
+    "it": "Il 30 giugno 1946 la classifica del Giro si fermò a Pieris. Diciassette corridori decisero di raggiungere ugualmente Trieste. Fra loro c’era Giordano Cottur, che correva verso casa. Due giorni dopo, chi apriva un giornale a Udine o a Trieste trovava racconti molto diversi della stessa domenica.",
+    "en": "On 30 June 1946 the Giro stopped counting time at Pieris. Seventeen riders decided to carry on to Trieste, among them Giordano Cottur, who was riding home. Two days later, readers opening a newspaper in Udine or Trieste found strikingly different accounts of that Sunday.",
+    "sl": "30. junija 1946 se je merjenje časa na Giru končalo pri Pierisu. Sedemnajst kolesarjev je sklenilo, da bodo vseeno nadaljevali do Trsta. Med njimi je bil domačin Giordano Cottur. Dva dni pozneje so bralci v videmskih in tržaških časnikih o isti nedelji brali precej različne pripovedi."
+  },
+  "chapters": [
+    {
+      "id": "pieris-e-il-traguardo-di-montebello",
+      "years": "30 giugno 1946",
+      "placeId": "pieris",
+      "people": [
+        "giordano-cottur"
+      ],
+      "title": {
+        "it": "Un tempo uguale per tutti, un arrivo a Montebello",
+        "en": "The same time for everyone, a finish at Montebello",
+        "sl": "Za vse isti čas, v Montebellu še prihod v cilj"
+      },
+      "paragraphs": [
+        {
+          "it": "Il permesso scritto del Governo militare alleato per la tappa Rovigo–Trieste porta la data del 19 giugno. Trieste era amministrata dagli angloamericani. A Parigi i ministri degli Esteri delle potenze alleate discutevano ancora quale Stato avrebbe avuto la città. La domenica del Giro passavano meno di due settimane fra il permesso e il giorno della corsa.",
+          "en": "The Allied Military Government gave written approval for the Rovigo–Trieste stage on 19 June. British and American forces administered Trieste, while the Allied foreign ministers in Paris were still discussing which state would have the city. Less than a fortnight separated the permit and the Sunday of the race.",
+          "sl": "Zavezniška vojaška uprava je 19. junija pisno odobrila etapo od Roviga do Trsta. Mesto je bilo pod britansko-ameriško upravo, zunanji ministri zavezniških sil pa so se v Parizu še pogajali, kateri državi bo pripadlo. Od dovoljenja do nedelje, ko je bila na sporedu dirka, sta minila manj kot dva tedna."
+        },
+        {
+          "it": "Nei pressi di Pieris la strada fu sbarrata. Gli organizzatori chiusero la tappa a Pieris e attribuirono lo stesso tempo a tutti. Il quotidiano friulano Libertà registrò la conseguenza per gli appassionati che seguivano la corsa giorno per giorno. La classifica generale restava immutata.",
+          "en": "The road was blocked near Pieris. The organisers ended the stage there and gave every rider the same time. The Friulian daily Libertà set out what this meant for readers following the race from day to day. The overall standings stayed the same.",
+          "sl": "Pri Pierisu je zapora ustavila karavano. Prireditelji so tam končali etapo in vsem kolesarjem pripisali isti čas. Furlanski dnevnik Libertà je svojim bralcem pojasnil, kaj to pomeni za potek Gira. Skupni vrstni red je ostal nespremenjen."
+        },
+        {
+          "it": "Diciassette corridori, fra cui il triestino Giordano Cottur, vollero arrivare fino al pubblico che li aspettava a Montebello. Percorsero una parte del tragitto a bordo di automezzi e tornarono in sella per il finale. All’ippodromo entrò per primo Cottur. La cronaca sportiva ripresa da Matteo Monaco e Nicola Sbetti riferisce che i corridori si divisero il premio. Nell’albo del Giro, alla riga Rovigo–Pieris, la casella del vincitore è vuota.",
+          "en": "Seventeen riders, including Trieste-born Giordano Cottur, wanted to reach the spectators waiting at Montebello. They covered part of the distance in motor vehicles before getting back on their bicycles. Cottur reached the racecourse first. The contemporary sports coverage cited by Matteo Monaco and Nicola Sbetti says the riders shared the prize. In the Giro’s official results the winner’s box for Rovigo–Pieris is blank.",
+          "sl": "Sedemnajst kolesarjev, med njimi Tržačan Giordano Cottur, je hotelo priti do gledalcev, ki so jih čakali na hipodromu Montebello. Del poti so opravili z motornimi vozili, pred ciljem pa spet sedli na kolesa. Na hipodrom je prvi pripeljal Cottur. Športni poročevalci, ki jih navajata Matteo Monaco in Nicola Sbetti, so zapisali, da so si nagrado razdelili. V uradnih rezultatih Gira je polje za zmagovalca etape Rovigo–Pieris prazno."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.openstarts.units.it/server/api/core/bitstreams/4fd4cea2-bd45-4ae7-9b16-b36168186bd9/content#page=13",
+          "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-7NDZIATH/558b1b44-3642-4ed7-837b-1a08db2565b8/PDF#page=114"
+        ],
+        [
+          "https://archivio.giroditalia.it/it/edizioni-speciali/1946/index.html",
+          "https://manoscrittisbhu.comune.udine.it/uploads/PERIODICI/liberta/1946/liberta_19460702_seconda_edizione.pdf#page=1"
+        ],
+        [
+          "https://www.openstarts.units.it/server/api/core/bitstreams/4fd4cea2-bd45-4ae7-9b16-b36168186bd9/content#page=13",
+          "https://archivio.giroditalia.it/it/edizioni-speciali/1946/index.html"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "La partita dell’italianità. Il ruolo del CONI e del governo nella lotta per l’egemonia dello sport triestino (1945–1954)",
+          "url": "https://www.openstarts.units.it/server/api/core/bitstreams/4fd4cea2-bd45-4ae7-9b16-b36168186bd9/content#page=13",
+          "by": "Matteo Monaco · Nicola Sbetti · Qualestoria, 47, no. 2",
+          "date": "2019",
+          "detail": {
+            "it": "Studio storico, pp. 139–143. Ricostruisce l’autorizzazione del Governo Militare Alleato del 19 giugno, l’interruzione e la neutralizzazione a Pieris; cita la Gazzetta del 1 luglio per l’elenco dei diciassette arrivati, Cottur primo al traguardo e il premio diviso. Confronta le interpretazioni de Il Popolo e L’Unità. PDF della rivista, pagina digitale 13 per i passaggi citati.",
+            "en": "Historical study, pp. 139–143. It documents Allied Military Government approval on 19 June, the interruption and neutralisation at Pieris; it cites the 1 July Gazzetta for the list of seventeen arrivals, Cottur first across the line and the shared prize. It compares the accounts in Il Popolo and L’Unità. Journal PDF, digital page 13 for the cited passages.",
+            "sl": "Zgodovinska študija, str. 139–143. Opisuje odobritev Zavezniške vojaške uprave 19. junija, prekinitev in nevtralizacijo v Pierisu; navaja Gazzetto z dne 1. julija za seznam sedemnajstih kolesarjev, Cotturjevo prvo mesto pri cilju in delitev nagrade. Primerja tudi poročili časnikov Il Popolo in L’Unità. PDF revije, digitalna stran 13 za navedene odlomke."
+          }
+        },
+        {
+          "title": "Giro d’Italia 1946",
+          "url": "https://archivio.giroditalia.it/it/edizioni-speciali/1946/index.html",
+          "by": "Giro d’Italia",
+          "detail": {
+            "it": "La narrazione online assegna a Cottur un arrivo simbolico all’Ippodromo Montebello; la tabella delle statistiche registra Rovigo–Pieris senza vincitore. La stessa pagina chiama la frazione 12ª nel testo e 14ª nella tabella: nel capitolo si usa la data, non il numero di tappa.",
+            "en": "The online account gives Cottur a symbolic finish at Montebello racecourse; its statistics table lists Rovigo–Pieris without a winner. The same page calls the stage the 12th in its narrative and the 14th in its table, so the chapter uses the date rather than a stage number.",
+            "sl": "Spletni zapis Cotturju pripisuje simbolični cilj na hipodromu Montebello; v statistični preglednici je etapa Rovigo–Pieris brez zmagovalca. Ista stran v besedilu navaja 12. etapo, v preglednici pa 14., zato poglavje uporablja datum namesto številke etape."
+          }
+        },
+        {
+          "title": "Rimasta immutata la classifica generale per l’interruzione a Pieris della 14ª tappa",
+          "url": "https://manoscrittisbhu.comune.udine.it/uploads/PERIODICI/liberta/1946/liberta_19460702_seconda_edizione.pdf#page=1",
+          "by": "Libertà · Biblioteca civica Vincenzo Joppi",
+          "date": "2 luglio 1946",
+          "detail": {
+            "it": "Prima pagina della seconda edizione, in scansione della Biblioteca civica di Udine. La cronaca riferisce la conclusione ufficiale a Pieris ai fini della classifica generale e i tempi pari; la pagina usa la propria numerazione, 14ª tappa. Le attribuzioni politiche dell’articolo sono quelle del quotidiano.",
+            "en": "Front page of the second edition, scanned by Udine’s civic library. The report says the stage officially ended at Pieris for the general classification and all riders received equal times; it uses its own numbering, 14th stage. The political attributions belong to the newspaper.",
+            "sl": "Prva stran druge izdaje, digitalizirana v Mestni knjižnici Videm. Poročilo navaja uradni konec etape v Pierisu za skupno razvrstitev in enake čase; uporablja lastno številčenje, 14. etapa. Politične obtožbe so stališče časnika."
+          }
+        },
+        {
+          "title": "Zlo(raba) dirke po Italiji v politične namene? Primer Pieris 1946",
+          "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-7NDZIATH/558b1b44-3642-4ed7-837b-1a08db2565b8/PDF#page=114",
+          "by": "Rok Bratina · Andrej Raspor · Dileme, 9, no. 2, pp. 97–124",
+          "date": "2025",
+          "detail": {
+            "it": "Rok Bratina e Andrej Raspor confrontano nelle pagine 114–117 le interpretazioni dell’interruzione e la stampa delle due lingue. Nelle pagine 101–102 ricostruiscono la sorte dei corridori.",
+            "en": "On pp. 114–117 Rok Bratina and Andrej Raspor compare explanations of the interruption across the Italian- and Slovene-language press. They reconstruct what happened to the riders on pp. 101–102.",
+            "sl": "Rok Bratina in Andrej Raspor na str. 114–117 primerjata razlage prekinitve v italijanskem in slovenskem tisku. Na str. 101–102 rekonstruirata dogajanje med kolesarji."
+          }
+        },
+        {
+          "title": "Trieste - Ippodromo Montebello",
+          "url": "https://commons.wikimedia.org/wiki/File:Trieste_-_Ippodromo_Montebello.jpg",
+          "by": "Tiesse · Wikimedia Commons",
+          "date": {
+            "it": "28 giugno 2007",
+            "en": "28 June 2007",
+            "sl": "28. junij 2007"
+          },
+          "detail": {
+            "it": "Tiesse fotografò l’ippodromo il 28 giugno 2007. La tribuna coperta sulla sinistra fu progettata da Romano Boico negli anni Cinquanta, dopo il Giro di Cottur.",
+            "en": "Tiesse photographed the racecourse on 28 June 2007. Romano Boico designed the covered grandstand on the left in the 1950s, after Cottur’s Giro.",
+            "sl": "Tiesse je hipodrom fotografiral 28. junija 2007. Pokrito tribuno na levi je Romano Boico zasnoval v petdesetih letih, po Giru, na katerem je nastopil Cottur."
+          }
+        },
+        {
+          "title": "Tribune dell’ippodromo di Montebello",
+          "url": "https://censimentoarchitetturecontemporanee.cultura.gov.it/scheda-opera?id=2131",
+          "by": "Ministero della Cultura · Censimento delle architetture italiane dal 1945 ad oggi",
+          "date": "1951–1958",
+          "detail": {
+            "it": "Il censimento attribuisce le tribune a Romano Boico e colloca il progetto e l’opera fra il 1951 e il 1958. La scheda distingue così la costruzione visibile nella fotografia dal luogo di arrivo nel 1946.",
+            "en": "The architectural inventory credits the grandstand to Romano Boico and dates the work to 1951–1958. The stand in the photograph was built after the 1946 finish at this venue.",
+            "sl": "Popis arhitekture tribune pripisuje Romanu Boicu in jih datira v obdobje 1951–1958. Tribuna na fotografiji je bila zgrajena po prihodu kolesarjev na ta hipodrom leta 1946."
+          }
+        }
+      ],
+      "publishedOn": "2026-12-03",
+      "timeline": {
+        "era": "frontiera",
+        "when": {
+          "it": "30 giugno 1946",
+          "en": "30 June 1946",
+          "sl": "30. junij 1946"
+        },
+        "sortDate": "1946-06-30",
+        "title": {
+          "it": "Il Giro si ferma a Pieris",
+          "en": "The Giro stops at Pieris",
+          "sl": "Giro se ustavi pri Pierisu"
+        },
+        "description": {
+          "it": "Tutti i corridori ricevono lo stesso tempo. Diciassette proseguono verso Trieste, dove Giordano Cottur arriva per primo a Montebello.",
+          "en": "Every rider is given the same time. Seventeen continue to Trieste, where Giordano Cottur is the first to reach Montebello.",
+          "sl": "Vsem kolesarjem pripišejo isti čas. Sedemnajst jih nadaljuje proti Trstu, kjer v Montebello prvi prispe Giordano Cottur."
+        },
+        "sourceUrl": "https://archivio.giroditalia.it/it/edizioni-speciali/1946/index.html",
+        "before": "vergarolla-dukovski"
+      }
+    },
+    {
+      "id": "giornali-del-2-luglio",
+      "years": "1946",
+      "publishedOn": "2026-12-03",
+      "placeId": "trieste",
+      "people": [
+        "giordano-cottur"
+      ],
+      "title": {
+        "it": "Tre giornali sul tavolo, 2 luglio 1946",
+        "en": "Three newspapers on the table, 2 July 1946",
+        "sl": "Trije časniki na mizi, 2. julij 1946"
+      },
+      "paragraphs": [
+        {
+          "it": "A Udine Libertà era il quotidiano del Comitato di liberazione nazionale della provincia. Nella seconda edizione del 2 luglio spiegò la decisione sportiva e attribuì il blocco a emissari filojugoslavi. A Roma l’Unità, quotidiano del Partito comunista italiano, pubblicò lo stesso giorno una corrispondenza da Trieste. Il titolo richiamava le violenze squadriste subite in città da sloveni e croati dopo l’interruzione.",
+          "en": "In Udine, Libertà was the daily of the provincial National Liberation Committee. Its second edition on 2 July explained the race decision and blamed pro-Yugoslav agents for the obstruction. The Italian Communist Party daily l’Unità printed a dispatch from Trieste the same day. Its headline emphasised attacks by fascist squads on Slovenes and Croats in the city after the stage was halted.",
+          "sl": "V Vidmu je bil Libertà dnevnik pokrajinskega narodnoosvobodilnega odbora. V drugi izdaji 2. julija je pojasnil odločitev vodstva Gira in za zaporo okrivil projugoslovanske odposlance. Istega dne je italijanski komunistični dnevnik l’Unità objavil dopis iz Trsta. Naslov je v ospredje postavil fašistično nasilje nad Slovenci in Hrvati v mestu po prekinitvi."
+        },
+        {
+          "it": "Nel Primorski dnevnik del 2 luglio la prima pagina guardava a Parigi. Lo storico Dušan Nečak ne riporta il titolo e descrive quanto spazio occupava. Mentre si decideva l’appartenenza di Trieste, il giornale sloveno indicava nella Jugoslavia la soluzione. Quel titolo esprimeva una scelta politica sul futuro della città. Per ricostruire la dinamica dell’interruzione, le domande da rivolgere a queste pagine sono più circoscritte. Chi scriveva da Pieris? Chi raccontava le violenze successive a Trieste? Chi discuteva i negoziati di pace?",
+          "en": "The front page of Primorski dnevnik on 2 July looked to Paris. Historian Dušan Nečak reproduces the headline and describes how prominently it ran. With Trieste’s future under discussion, the Slovene newspaper presented Yugoslavia as the answer. That headline took a position on the city’s future. Reading these papers for the events around the race calls for more precise questions. Who reported from Pieris? Who described the subsequent attacks in Trieste? Who was writing about the peace negotiations?",
+          "sl": "Primorski dnevnik se je na prvi strani 2. julija obrnil k Parizu. Zgodovinar Dušan Nečak navaja naslov in opisuje, koliko prostora je zavzemal. Ko so se pogajali o pripadnosti Trsta, je slovenski dnevnik videl rešitev v Jugoslaviji. Naslov je izrazil politično stališče o prihodnosti mesta. Za zgodovino dirke je vredno zastaviti natančnejša vprašanja. Kdo je poročal iz Pierisa? Kdo je opisoval poznejše napade v Trstu? Kdo je pisal o mirovnih pogajanjih?"
+        },
+        {
+          "it": "Molti anni dopo, Mariolina Fasola e Doretta Pettinato tornarono su una paura che circolava a Montebello. In un articolo del 1983 riferirono, attribuendo il ricordo a Cottur, che alcuni spettatori, sentito delle sassate a Pieris, volevano rivalersi sugli sloveni di Trieste. Le autrici ne parlarono in forma indiretta e senza datare la testimonianza. Al lettore sono arrivati dunque sia le cronache del 1946 sia ciò che si continuava a raccontare della giornata a distanza di decenni.",
+          "en": "Years later, Mariolina Fasola and Doretta Pettinato returned to a fear that had circulated at Montebello. In a 1983 article, they attributed to Cottur the recollection that some spectators, hearing of the stone throwing at Pieris, wanted to retaliate against Slovenes in Trieste. They paraphrased the memory and gave no date for its collection. Readers can set the reporting of 1946 alongside what people were still saying about that Sunday decades later.",
+          "sl": "Mariolina Fasola in Doretta Pettinato sta se pozneje vrnili k strahu, ki se je širil na hipodromu Montebello. V članku iz leta 1983 sta Cotturju pripisali spomin, da so se nekateri gledalci po novici o kamenjanju pri Pierisu hoteli znesti nad tržaškimi Slovenci. Spomin sta povzeli s svojimi besedami in nista zapisali, kdaj je bil zbran. Bralec lahko tako ob poročilih iz leta 1946 bere tudi, kaj so si ljudje o tisti nedelji pripovedovali desetletja pozneje."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Rimasta immutata la classifica generale per l’interruzione a Pieris della 14ª tappa",
+          "url": "https://manoscrittisbhu.comune.udine.it/uploads/PERIODICI/liberta/1946/liberta_19460702_seconda_edizione.pdf#page=1",
+          "by": "Libertà · Biblioteca civica Vincenzo Joppi",
+          "date": "2 luglio 1946",
+          "detail": {
+            "it": "Prima pagina della seconda edizione, in scansione della Biblioteca civica di Udine. La cronaca riferisce la conclusione ufficiale a Pieris ai fini della classifica generale e i tempi pari; la pagina usa la propria numerazione, 14ª tappa. Le attribuzioni politiche dell’articolo sono quelle del quotidiano.",
+            "en": "Front page of the second edition, scanned by Udine’s civic library. The report says the stage officially ended at Pieris for the general classification and all riders received equal times; it uses its own numbering, 14th stage. The political attributions belong to the newspaper.",
+            "sl": "Prva stran druge izdaje, digitalizirana v Mestni knjižnici Videm. Poročilo navaja uradni konec etape v Pierisu za skupno razvrstitev in enake čase; uporablja lastno številčenje, 14. etapa. Politične obtožbe so stališče časnika."
+          }
+        },
+        {
+          "title": "Gli incidenti di Pieris scatenano a Trieste una pericolosa ondata di squadrismo fascista",
+          "url": "https://archivio.unita.news/assets/main/1946/07/02/page_001.pdf#page=1",
+          "by": "l’Unità",
+          "date": {
+            "it": "2 luglio 1946, p. 1",
+            "en": "2 July 1946, p. 1",
+            "sl": "2. julij 1946, str. 1"
+          },
+          "detail": {
+            "it": "La corrispondenza da Trieste, datata 1° luglio, è in fondo alla prima pagina del numero 153. Il titolo mette in primo piano le aggressioni avvenute in città dopo la corsa.",
+            "en": "The Trieste report dated 1 July is at the foot of the front page of issue 153. Its headline foregrounds the attacks in the city after the race.",
+            "sl": "Dopis iz Trsta z datumom 1. julij je na dnu prve strani 153. številke. Naslov v ospredje postavlja napade v mestu po dirki."
+          }
+        },
+        {
+          "title": "Primorski dnevnik, leto 2, številka 332",
+          "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3Adoc-PNGMJM04",
+          "by": "Digitalna knjižnica Slovenije · Narodna in univerzitetna knjižnica",
+          "date": "2 luglio 1946",
+          "detail": {
+            "it": "La scheda dLib reca la data del 2 luglio 1946, anno II, n. 332. La copia proviene dalla Goriška knjižnica Franceta Bevka, segnatura P IV 73382. La scheda dà accesso alla scansione e al testo OCR.",
+            "en": "The dLib record gives 2 July 1946, year II, no. 332. The holding library is Goriška knjižnica Franceta Bevka, shelfmark P IV 73382. The record links to the scan and OCR.",
+            "sl": "Zapis dLib navaja 2. julij 1946, letnik II, št. 332. Izvod hrani Goriška knjižnica Franceta Bevka pod signaturo P IV 73382. Iz zapisa sta dostopna posnetek in strojni prepis."
+          }
+        },
+        {
+          "title": "Zlo(raba) dirke po Italiji v politične namene? Primer Pieris 1946",
+          "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-7NDZIATH/558b1b44-3642-4ed7-837b-1a08db2565b8/PDF#page=114",
+          "by": "Rok Bratina · Andrej Raspor · Dileme, 9, no. 2, pp. 97–124",
+          "date": "2025",
+          "detail": {
+            "it": "Rok Bratina e Andrej Raspor confrontano nelle pagine 114–117 le interpretazioni dell’interruzione e la stampa delle due lingue. Nelle pagine 101–102 ricostruiscono la sorte dei corridori.",
+            "en": "On pp. 114–117 Rok Bratina and Andrej Raspor compare explanations of the interruption across the Italian- and Slovene-language press. They reconstruct what happened to the riders on pp. 101–102.",
+            "sl": "Rok Bratina in Andrej Raspor na str. 114–117 primerjata razlage prekinitve v italijanskem in slovenskem tisku. Na str. 101–102 rekonstruirata dogajanje med kolesarji."
+          }
+        },
+        {
+          "title": "Slovenska propaganda 1946–47",
+          "url": "https://www.sistory.si/cdn/publikacije/1-1000/166/ZGODOVINSKI_CASOPIS_LETO_1997_LETNIK_51_STEVILKA_4.pdf#page=121",
+          "by": "D. Nečak · Zgodovinski časopis, 51, no. 4 (109)",
+          "date": "1997",
+          "detail": {
+            "it": "A p. 561, nota 21, lo storico riporta il titolo esteso del Primorski dnevnik del 2 luglio e descrive la sua posizione in prima pagina.",
+            "en": "On p. 561, note 21, the historian gives the full headline in Primorski dnevnik on 2 July and describes its position on the front page.",
+            "sl": "Na str. 561, op. 21, zgodovinar navaja celotni naslov iz Primorskega dnevnika z dne 2. julija in opisuje njegovo mesto na prvi strani."
+          }
+        },
+        {
+          "title": "Slovenska bibliografija: članki in leposlovje v časopisju in zbornikih 1945–1950",
+          "url": "https://dirros.openscience.si/Dokument.php?id=52193&lang=slv#page=66",
+          "by": "Janez Logar · Štefka Bulovec · Ančka Posavec · Slovenska akademija znanosti in umetnosti",
+          "date": "1963",
+          "detail": {
+            "it": "La voce a PDF p. 66 registra il titolo esteso «Naša rešitev je Jugoslavija. V času, ko odločajo o naši pripadnosti v Parizu» e lo attribuisce a PDk II/1946 (2. VII.) št. 331 [prav 332]; sotto annota «O vandalizmu italijanskih fašistov v Trstu». La formula tra parentesi corregge il numero bibliografico: non attesta il numero stampato sulla testata del fascicolo.",
+            "en": "The entry on PDF p. 66 records the expanded headline “Naša rešitev je Jugoslavija. V času, ko odločajo o naši pripadnosti v Parizu” and cites it as PDk II/1946 (2 July), no. 331 [prav 332]; below it notes “O vandalizmu italijanskih fašistov v Trstu”. The bracketed wording corrects the bibliographical number; it does not attest to the number printed on the issue’s masthead.",
+            "sl": "Vnos na strani 66 PDF-ja navaja razširjeni naslov »Naša rešitev je Jugoslavija. V času, ko odločajo o naši pripadnosti v Parizu« in citira PDk II/1946 (2. VII.), št. 331 [prav 332]; pod njim je opomba »O vandalizmu italijanskih fašistov v Trstu«. Oklepaj popravlja bibliografsko številko, ne potrjuje pa številke, natisnjene v glavi izvoda."
+          }
+        },
+        {
+          "title": "Il “Giro” fermato a Pieris. Storia delle “sassate patriottiche” del 1946 attraverso la cronaca dei giornali dell’epoca",
+          "url": "https://www.ccm.it/ProxyVFS.axd/article%2C/r15596/1983_09_05_Il-Giro-fermato-a-Pieris-pdf?ext=.pdf&v=13114#page=6",
+          "by": "Mariolina Fasola · Doretta Pettinato · Il Territorio",
+          "date": "1983",
+          "detail": {
+            "it": "A p. 40 le autrici riferiscono un ricordo attribuito a Cottur senza indicarne la data di raccolta. A p. 35 nominano invece un altro interlocutore, Giuseppe de Fabris di Ronchi.",
+            "en": "On p. 40 the authors paraphrase a memory attributed to Cottur without giving a date of collection. On p. 35 they identify a different informant, Giuseppe de Fabris from Ronchi.",
+            "sl": "Na str. 40 avtorici posredno podajata spomin, pripisan Cotturju, brez datuma zapisa. Na str. 35 omenjata drugega sogovornika, Giuseppeja de Fabrisa iz Ronk."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://manoscrittisbhu.comune.udine.it/uploads/PERIODICI/liberta/1946/liberta_19460702_seconda_edizione.pdf#page=1",
+          "https://archivio.unita.news/assets/main/1946/07/02/page_001.pdf#page=1",
+          "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-7NDZIATH/558b1b44-3642-4ed7-837b-1a08db2565b8/PDF#page=114"
+        ],
+        [
+          "https://www.dlib.si/details/URN%3ANBN%3ASI%3Adoc-PNGMJM04",
+          "https://www.sistory.si/cdn/publikacije/1-1000/166/ZGODOVINSKI_CASOPIS_LETO_1997_LETNIK_51_STEVILKA_4.pdf#page=121",
+          "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-7NDZIATH/558b1b44-3642-4ed7-837b-1a08db2565b8/PDF#page=114",
+          "https://dirros.openscience.si/Dokument.php?id=52193&lang=slv#page=66"
+        ],
+        [
+          "https://www.ccm.it/ProxyVFS.axd/article%2C/r15596/1983_09_05_Il-Giro-fermato-a-Pieris-pdf?ext=.pdf&v=13114#page=6"
+        ]
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "giordano-cottur",
+      "name": "Giordano Cottur",
+      "placeId": "trieste",
+      "era": "frontiera",
+      "when": "1914–2006",
+      "place": {
+        "it": "Trieste",
+        "sl": "Trst",
+        "en": "Trieste / Trst"
+      },
+      "title": {
+        "it": "Il corridore di Trieste al traguardo di casa",
+        "en": "The Trieste rider who reached his home finish",
+        "sl": "Tržaški kolesar na domačem cilju"
+      },
+      "intro": {
+        "it": "Giordano Cottur vinse la prima tappa del Giro d’Italia del 1946. Il traguardo che gli spettatori di Trieste ricordarono fu un altro, quello di Montebello. Quel giorno, per arrivare davanti al pubblico di casa, dovette anche scendere di sella.",
+        "en": "Giordano Cottur won the opening stage of the 1946 Giro d’Italia. For spectators in Trieste another finish stayed in the memory, the one at Montebello. That day he had to get off his bicycle before he could ride in front of his home crowd.",
+        "sl": "Giordano Cottur je leta 1946 zmagal v uvodni etapi Gira. Tržaškim gledalcem je ostal v spominu še prihod na domači hipodrom Montebello. Da bi pripeljal pred domače občinstvo, je moral tistega dne vmes tudi s kolesa."
+      },
+      "headings": [
+        {
+          "it": "Un ciclista triestino",
+          "en": "A rider from Trieste",
+          "sl": "Tržaški kolesar"
+        },
+        {
+          "it": "La decisione del 30 giugno",
+          "en": "The choice on 30 June",
+          "sl": "Odločitev 30. junija"
+        },
+        {
+          "it": "La città dopo la corsa",
+          "en": "Life in the city after racing",
+          "sl": "Življenje v mestu po dirkanju"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Giordano Cottur nacque a Trieste il 24 maggio 1914. Cominciò a correre nel 1930 e passò professionista nel 1938; il suo periodo agonistico attraversò gli anni della guerra, che interruppero le grandi corse internazionali.",
+          "en": "Giordano Cottur was born in Trieste on 24 May 1914. He began racing in 1930 and turned professional in 1938; his competitive years crossed the period of war, which interrupted major international races.",
+          "sl": "Giordano Cottur se je rodil v Trstu 24. maja 1914. Dirke je začel leta 1930, poklicni kolesar pa je postal leta 1938; njegovo tekmovalno obdobje je seglo v vojna leta, ko so bile velike mednarodne dirke prekinjene."
+        },
+        {
+          "it": "Nel primo Giro del dopoguerra, nel 1946, Cottur vinse la frazione inaugurale Milano–Torino. Il 30 giugno guidò poi il gruppo che proseguì da Pieris verso Trieste: la classifica generale era già stata neutralizzata, ma al traguardo simbolico di Montebello arrivò per primo. La stampa sportiva contemporanea e lo studio di Monaco e Sbetti separano questo arrivo dalla classifica ufficiale.",
+          "en": "In the first post-war Giro, in 1946, Cottur won the opening Milan–Turin stage. On 30 June he then led the group that continued from Pieris toward Trieste: the general classification had already been neutralised, but he reached the symbolic finish at Montebello first. Contemporary sports coverage and Monaco and Sbetti’s study distinguish this arrival from the official standings.",
+          "sl": "Na prvem povojnem Giru leta 1946 je Cottur zmagal v uvodni etapi Milano–Torino. 30. junija je vodil skupino, ki je iz Pierisa nadaljevala proti Trstu: skupna razvrstitev je bila že nevtralizirana, na simbolični cilj v Montebellu pa je prišel prvi. Sodobno športno poročanje in študija Monaca ter Sbettija ta prihod ločujeta od uradne razvrstitve."
+        },
+        {
+          "it": "Dopo il ritiro nel 1949 Cottur gestì a Trieste un negozio di biciclette e ciclomotori. Morì nella città in cui era nato l’8 marzo 2006.",
+          "en": "After retiring in 1949 Cottur ran a bicycle and moped shop in Trieste. He died in his home city on 8 March 2006.",
+          "sl": "Po koncu tekmovalne kariere leta 1949 je Cottur v Trstu vodil trgovino s kolesi in mopedi. V domačem mestu je umrl 8. marca 2006."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.museociclismo.it/content/articoli/29-Storia%20di%20Giordano%20Cottur/index.html",
+          "https://museociclismo.it/content/ciclisti/ciclista/2761-Giordano-COTTUR/index.html"
+        ],
+        [
+          "https://archivio.giroditalia.it/it/edizioni-speciali/1946/index.html",
+          "https://www.openstarts.units.it/server/api/core/bitstreams/4fd4cea2-bd45-4ae7-9b16-b36168186bd9/content#page=13"
+        ],
+        [
+          "https://www.museociclismo.it/content/articoli/29-Storia%20di%20Giordano%20Cottur/index.html",
+          "https://museociclismo.it/content/ciclisti/ciclista/2761-Giordano-COTTUR/index.html"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Storia di Giordano Cottur",
+          "url": "https://www.museociclismo.it/content/articoli/29-Storia%20di%20Giordano%20Cottur/index.html",
+          "by": "Museo del Ciclismo",
+          "detail": {
+            "it": "Profilo biografico: nato a Trieste nel 1914; iniziò a correre nel 1930, passò professionista nel 1938, vinse la prima tappa del Giro 1946 e si classificò ottavo nella generale. Ricorda che fu il primo a giungere a Trieste nella giornata di Pieris.",
+            "en": "Biography: born in Trieste in 1914; began racing in 1930, turned professional in 1938, won the opening stage of the 1946 Giro and finished eighth overall. It recalls that he was first to reach Trieste on the day of Pieris.",
+            "sl": "Življenjepis: rojen v Trstu leta 1914; dirkati je začel leta 1930, poklicni kolesar je postal leta 1938, zmagal je v uvodni etapi Gira 1946 in bil osmi v skupni razvrstitvi. Zapis omenja, da je na dan dogodkov v Pierisu prvi dosegel Trst."
+          }
+        },
+        {
+          "title": "Giordano COTTUR · Scheda ciclista",
+          "url": "https://museociclismo.it/content/ciclisti/ciclista/2761-Giordano-COTTUR/index.html",
+          "by": "Museo del Ciclismo",
+          "detail": {
+            "it": "Scheda biografica con data e luogo di nascita (24 maggio 1914, Trieste) e morte (8 marzo 2006, Trieste).",
+            "en": "Biography record giving his birth (24 May 1914, Trieste) and death (8 March 2006, Trieste).",
+            "sl": "Biografski zapis z rojstnimi podatki (24. maj 1914, Trst) in datumom smrti (8. marec 2006, Trst)."
+          }
+        },
+        {
+          "title": "La partita dell’Italianità: Il ruolo del Coni e del governo nella lotta per l’egemonia dello sport triestino (1945–1954)",
+          "url": "https://www.openstarts.units.it/server/api/core/bitstreams/4fd4cea2-bd45-4ae7-9b16-b36168186bd9/content#page=13",
+          "by": "Matteo Monaco · Nicola Sbetti · Qualestoria, 47, no. 2",
+          "date": "2019",
+          "detail": {
+            "it": "Studio storico che confronta la neutralizzazione della corsa, il traguardo simbolico e i racconti sportivi del Giro 1946. PDF della rivista, pagina digitale 13 per i passaggi citati.",
+            "en": "Historical study comparing the race neutralisation, symbolic finish and sports reporting around the 1946 Giro. Journal PDF, digital page 13 for the cited passages.",
+            "sl": "Zgodovinska študija primerja nevtralizacijo dirke, simbolični cilj in športno poročanje o Giru 1946. PDF revije, digitalna stran 13 za navedene odlomke."
+          }
+        },
+        {
+          "title": "Edizioni speciali: Giro d’Italia 1946",
+          "url": "https://archivio.giroditalia.it/it/edizioni-speciali/1946/index.html",
+          "by": "Giro d’Italia · archivio ufficiale",
+          "detail": {
+            "it": "Cronologia online del Giro, con il resoconto del 30 giugno 1946 e l’arrivo simbolico attribuito a Cottur.",
+            "en": "Online Giro chronology, including the 30 June 1946 account and symbolic finish attributed to Cottur.",
+            "sl": "Spletna kronologija Gira z opisom dogodkov 30. junija 1946 in simboličnim ciljem, pripisanim Cotturju."
+          }
+        }
+      ],
+      "publishedOn": "2026-12-03",
+      "useStudyImage": true,
+      "otherPlaceIds": [
+        "pieris"
+      ]
+    }
+  ],
+  "publishedOn": "2026-12-03",
+  "image": {
+    "src": "assets/montebello-2007.webp",
+    "thumb": "assets/montebello-2007-620.webp",
+    "preview": {
+      "src": "assets/montebello-2007-620.webp",
+      "width": 620
+    },
+    "width": 1600,
+    "height": 1199,
+    "url": "https://commons.wikimedia.org/wiki/File:Trieste_-_Ippodromo_Montebello.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "creator": "Tiesse",
+    "alt": {
+      "it": "La pista ovale di Montebello vista dall’alto, fra le case di Trieste e il golfo.",
+      "en": "Montebello’s oval track seen from above, between the houses of Trieste and the gulf.",
+      "sl": "Ovalna steza na hipodromu Montebello, tržaške hiše in zaliv v ozadju."
+    },
+    "shareAlt": {
+      "it": "La pista ovale di Montebello vista dall’alto, fra le case di Trieste e il golfo.",
+      "en": "Montebello’s oval track seen from above, between the houses of Trieste and the gulf.",
+      "sl": "Ovalna steza na hipodromu Montebello, tržaške hiše in zaliv v ozadju."
+    },
+    "shareSrc": "assets/montebello-2007-social.jpg",
+    "title": {
+      "it": "L’ippodromo di Montebello nel 2007",
+      "en": "Montebello racecourse in 2007",
+      "sl": "Hipodrom Montebello leta 2007"
+    },
+    "credit": {
+      "it": "Tiesse fotografò l’ippodromo il 28 giugno 2007. La tribuna coperta sulla sinistra fu progettata da Romano Boico negli anni Cinquanta, dopo il Giro di Cottur.",
+      "en": "Tiesse photographed the racecourse on 28 June 2007. Romano Boico designed the covered grandstand on the left in the 1950s, after Cottur’s Giro.",
+      "sl": "Tiesse je hipodrom fotografiral 28. junija 2007. Pokrito tribuno na levi je Romano Boico zasnoval v petdesetih letih, po Giru, na katerem je nastopil Cottur."
+    }
+  }
+}

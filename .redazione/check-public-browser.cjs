@@ -1525,10 +1525,96 @@ async function checkFranjaJourney(browser, lang) {
   }
 }
 
+function parseRISRecords(content) {
+  const blocks = content.trim().split(/\r?\n\s*\r?\n/);
+  assert.ok(blocks.length > 0 && blocks[0], 'RIS download is empty');
+  return blocks.map((block, index) => {
+    const type = block.match(/^TY  - ([^\r\n]+)$/m);
+    const title = block.match(/^TI  - ([^\r\n]+)$/m);
+    const url = block.match(/^UR  - ([^\r\n]+)$/m);
+    assert.ok(type && title && url, `RIS record ${index + 1} is missing TY, TI or UR`);
+    assert.match(block, /^ER  -\s*$/m, `RIS record ${index + 1} is not terminated`);
+    return { type: type[1], title: title[1], url: url[1] };
+  });
+}
+
+async function checkRISDownloadsWithoutJavaScript(page, lang) {
+  const prefix = lang === 'it' ? '' : `/${lang}`;
+  const labels = {
+    it: 'Scarica la bibliografia in formato RIS',
+    en: 'Download the RIS bibliography',
+    sl: 'Prenesite bibliografijo RIS'
+  };
+  const studies = [
+    { slug: 'rotte' },
+    { slug: 'gorizia-buenos-aires' },
+    { slug: 'ana-vidovic-anka-i-stanko' },
+    { slug: 'nomi' }
+  ];
+  const recordsByStudy = new Map();
+
+  for (const study of studies) {
+    const route = `${prefix}/studi/${study.slug}/index.html`;
+    await open(page, route);
+    await mainReady(page);
+    assert.match(await page.locator('html').getAttribute('lang'), new RegExp(`^${lang}(?:-|$)`), `${lang} study has the wrong language`);
+
+    const citation = page.locator('details[data-reading-citation]');
+    assert.equal(await citation.count(), 1, `${lang} ${study.slug} citation section is missing or duplicated`);
+    if (!(await citation.evaluate(element => element.open))) await citation.locator('summary').click();
+    const link = citation.locator('a[download][href*="bibliography.ris"]');
+    assert.equal(await link.count(), 1, `${lang} ${study.slug} must have exactly one RIS link`);
+    assert.equal((await link.innerText()).trim(), labels[lang], `${lang} ${study.slug} RIS label is not localized`);
+
+    const target = new URL(await link.getAttribute('href'), page.url());
+    assert.equal(target.origin, new URL(baseURL).origin, `${lang} ${study.slug} RIS link is not local`);
+    assert.equal(target.pathname, `/studi/${study.slug}/bibliography.ris`, `${lang} ${study.slug} RIS link points to the wrong shared file`);
+    const bounds = await link.boundingBox();
+    assert.ok(bounds && bounds.height >= 44, `${lang} ${study.slug} RIS link is too small for touch`);
+    await assertNoHorizontalOverflow(page, `${lang} ${study.slug} RIS citation`, 375);
+
+    const downloadPromise = page.waitForEvent('download', { timeout: 10000 });
+    await link.click();
+    const download = await downloadPromise;
+    assert.equal(download.suggestedFilename(), 'bibliography.ris', `${lang} ${study.slug} download has the wrong filename`);
+    const downloadPath = await download.path();
+    assert.ok(downloadPath, `${lang} ${study.slug} download did not produce a readable file`);
+    const records = parseRISRecords(await fs.promises.readFile(downloadPath, 'utf8'));
+    assert.ok(records.length > 0, `${lang} ${study.slug} download has no records`);
+    assert.ok(records.every(record => record.type === 'ELEC'), `${lang} ${study.slug} has an unexpected RIS type`);
+    const urls = records.map(record => record.url);
+    assert.equal(new Set(urls).size, urls.length, `${lang} ${study.slug} export repeats an identical source URL`);
+    recordsByStudy.set(study.slug, records);
+  }
+
+  const rotte = recordsByStudy.get('rotte');
+  const decreeURL = 'https://www.gazzettaufficiale.it/do/gazzetta/downloadPdf?dataPubblicazioneGazzetta=20260402&edizione=0&estensione=pdf&home=true&numeroGazzetta=77&numeroSupplemento=12&progressivo=0&tipoSerie=SG&tipoSupplemento=SO#page=5';
+  assert.ok(rotte.some(record => record.url === decreeURL), `${lang} Rotte export lost the complete Gazzetta Ufficiale #page URL`);
+  const sharedQuirinaleURL = 'https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32';
+  assert.equal(rotte.filter(record => record.url === sharedQuirinaleURL).length, 1, `${lang} Rotte must export a shared Quirinale destination only once`);
+
+  const gorizia = recordsByStudy.get('gorizia-buenos-aires');
+  const gospodarstvoURLs = [
+    'https://www.dlib.si/details/URN%3ANBN%3ASI%3ADOC-GQFIKQCA',
+    'https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-GQFIKQCA/9e31dfea-7c3d-4dd7-9e3c-87f126ad7637/PDF#page=5',
+    'https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-GQFIKQCA/9e31dfea-7c3d-4dd7-9e3c-87f126ad7637/PDF#page=8',
+    'https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-GQFIKQCA/9e31dfea-7c3d-4dd7-9e3c-87f126ad7637/PDF#page=9'
+  ];
+  for (const url of gospodarstvoURLs) {
+    assert.ok(gorizia.some(record => record.title === 'Gospodarstvo' && record.url === url), `${lang} Gospodarstvo export lost ${url}`);
+  }
+
+  const ana = recordsByStudy.get('ana-vidovic-anka-i-stanko');
+  assert.ok(ana.some(record => record.title === 'Ana Vidović: književni profil'), `${lang} RIS download lost title diacritics`);
+  const placeNames = recordsByStudy.get('nomi');
+  assert.ok(placeNames.some(record => record.url === 'https://vocab.getty.edu/page/tgn/7050592'), `${lang} place-name directory lost the Pieris authority record`);
+  return '375×812, JavaScript disabled: 4 localized downloads, exact page fragments, one shared-source destination and diacritics';
+}
+
 async function checkStaticPlaceJourney(browser, lang) {
   const root = ROUTES[lang].home.replace('index.html', '');
   const names = {it:'Bergogna',en:'Breginj / Bergogna',sl:'Breginj'};
-  const context = await browser.newContext({javaScriptEnabled:false, viewport:{width:375,height:812}, locale:lang});
+  const context = await browser.newContext({javaScriptEnabled:false, viewport:{width:375,height:812}, locale:lang, acceptDownloads:true});
   const network = makeNetworkPolicy(context);
   const page = await context.newPage();
   instrument(page);
@@ -1550,8 +1636,9 @@ async function checkStaticPlaceJourney(browser, lang) {
     assert.ok(await father.isVisible() && await son.isVisible());
     await son.click();
     await assertRoute(page, root + 'persone/zdravko-mazora/index.html', 'Distinct second generation');
+    await checkRISDownloadsWithoutJavaScript(page, lang);
     assert.deepEqual(network.external, []);
-    return 'Film → place directory → Breginj → biography, without JavaScript';
+    return 'Film → place directory → Breginj → biography; 4 mobile RIS downloads without JavaScript';
   } finally {
     await context.close();
   }
@@ -1673,7 +1760,7 @@ async function main() {
       await check(`Story map name search ${lang.toUpperCase()} · responsive, aliases, clear and Franja`, () => checkStoryPlaceSearch(browser, lang));
       await check(`Timeline search ${lang.toUpperCase()} · dates, place aliases, sharing and print`, () => checkTimelineSearch(browser, lang));
       await check(`Source search ${lang.toUpperCase()} · grouped citations and distinct scans`, () => checkSourceSearch(browser, lang));
-      await check(`Static places ${lang.toUpperCase()} · phone, localized header and two biographies`, () => checkStaticPlaceJourney(browser, lang));
+      await check(`Static places and RIS export ${lang.toUpperCase()} · mobile without JavaScript`, () => checkStaticPlaceJourney(browser, lang));
       await check(`Newspaper chapter ${lang.toUpperCase()} · index, language and responsive layout`, () => checkNewspapersChapter(browser, lang));
       await check(`Cerkno → Franja → hospital ${lang.toUpperCase()} · player and responsive layout`, () => checkFranjaJourney(browser, lang));
       await check(`Claudio Bronzin ${lang.toUpperCase()} · 14:21 player, archive PDF and stale links`, () => checkBronzinMedia(browser, lang));
