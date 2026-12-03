@@ -131,6 +131,10 @@ function normalizedFilms(data) {
       category: requiredText(raw?.category, `${label}.category`),
       place: requiredText(raw?.place, `${label}.place`),
       credit: requiredText(raw?.credit, `${label}.credit`),
+      channel: raw?.channel ? {
+        name: requiredText(raw.channel.name, `${label}.channel.name`),
+        url: webUrl(raw.channel.url, `${label}.channel.url`)
+      } : channel,
       summary: requiredText(raw?.summary, `${label}.summary`),
       context: requiredText(raw?.context, `${label}.context`),
       cover: raw?.cover ?? false,
@@ -184,10 +188,10 @@ function normalizedFilms(data) {
     });
     return film;
   });
-  return { channel, films };
+  return films;
 }
 
-const { channel, films } = normalizedFilms(catalog);
+const films = normalizedFilms(catalog);
 const chapterPath = path.join(path.dirname(catalogPath), "passaggi.json");
 let chapterSource = {};
 try {
@@ -486,10 +490,13 @@ function catalogDocument() {
   const topicLinks = films.length > 8 && categories.length > 1 ? `<nav class="topic-index" aria-label="Indice dei tipi di filmato"><span class="topic-label">Tipo di filmato</span><ul>${categories.map(category => `<li><a href="#tema-${categoryIds.get(category)}">${escapeHtml(category)}</a></li>`).join("")}</ul></nav>` : "";
   const filter = films.length > 8 && categories.length > 1 ? `<div class="film-filter" data-category-filter hidden><label for="film-theme-select">Tipo di filmato</label><select id="film-theme-select"><option value="">Tutti i tipi</option>${categories.map(category => `<option value="${escapeHtml(category)}">${escapeHtml(category)}</option>`).join("")}</select><p class="filter-status" role="status" aria-live="polite"></p></div>` : "";
   const content = films.length ? `${topicLinks}${filter}<div class="film-catalog" id="catalogo">${groups}</div>` : `<p class="catalog-empty" id="catalogo">La videoteca è in preparazione.</p>`;
-  const intro = `Le voci di chi ha vissuto l’esodo e la prigionia, le letture di un diario istriano e i filmati sulla vita nei villaggi dei profughi. Una selezione dal <a href="${escapeHtml(channel.url)}">canale ${escapeHtml(channel.name)}</a>.`;
+  const publishers = new Map(films.map(film => [film.channel.url, film.channel.name]));
+  const publisherLinks = [...publishers].map(([url, name]) =>
+    `<a href="${escapeHtml(url)}" translate="no">${escapeHtml(name)}</a>`).join(" · ");
+  const intro = `Testimonianze dell’esodo e della prigionia, letture di diari e incontri fra generazioni.${publisherLinks ? ` <span class="video-publishers"><span>Canali delle registrazioni</span> · ${publisherLinks}</span>` : ""}`;
   const featured = films.find(film => film.slug === "erminia-dionis") || films[0] || null;
   const socialImage = featured?.cover ? new URL(`assets/locandine/${featured.slug}-social.jpg`, siteUrl).href : "";
-  const convegno = films.length ? `<section class="catalog-related-resource" aria-labelledby="convegno-heading"><p class="resource-origin">Un altro canale · CDM Arcipelago Adriatico</p><h2 id="convegno-heading">Il convegno su Vergarolla, in tre sessioni</h2><p>Il Centro di Documentazione Multimediale ha pubblicato le tre parti del convegno ANVGD sulla strage di Vergarolla. Il dossier raccoglie le registrazioni delle tre sessioni.</p><a href="../dossier/vergarolla/index.html#convegno-anvgd">Apri le tre sessioni del convegno nel dossier</a></section>` : "";
+  const convegno = films.length ? `<section class="catalog-related-resource" aria-labelledby="convegno-heading"><p class="resource-origin" translate="no">CDM Arcipelago Adriatico</p><h2 id="convegno-heading">Il convegno su Vergarolla, in tre sessioni</h2><p>Il Centro di Documentazione Multimediale ha pubblicato le tre parti del convegno ANVGD sulla strage di Vergarolla. Il dossier raccoglie le registrazioni delle tre sessioni.</p><a href="../dossier/vergarolla/index.html#convegno-anvgd">Apri le tre sessioni del convegno nel dossier</a></section>` : "";
   return `<!doctype html>
 <html lang="it">
 <head>
@@ -549,7 +556,7 @@ function articleDocument(film) {
         ${articleChapters(film)}
       </div>
       ${articlePathwayStops(film)}
-      <section class="film-context" aria-labelledby="film-context-heading"><h2 id="film-context-heading">Per leggere il filmato</h2><p>${escapeHtml(film.context)}</p><p class="channel-line">Pubblicato sul canale <a href="${escapeHtml(channel.url)}">${escapeHtml(channel.name)}</a>.</p></section>
+      <section class="film-context" aria-labelledby="film-context-heading"><h2 id="film-context-heading">Per leggere il filmato</h2><p>${escapeHtml(film.context)}</p><p class="channel-line">Pubblicato sul canale <a href="${escapeHtml(film.channel.url)}" translate="no">${escapeHtml(film.channel.name)}</a>.</p></section>
       ${officinaDocument(film)}${related}${references}
     </article>
     <nav class="film-return" aria-label="Altri percorsi"><a class="return-catalog" href="../index.html">← Tutti i film</a><a href="../../index.html#vite">Torna alle storie dell’atlante</a><a href="../../index.html#percorsi">Apri i dossier</a></nav>

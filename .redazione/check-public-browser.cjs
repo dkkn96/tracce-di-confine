@@ -48,18 +48,26 @@ const FOCUSED_ROUTES = {
   it: {
     newspapers: '/studi/una-piazza-due-stati/index.html',
     franjaPerson: '/persone/franja-bojc-bidovec/index.html',
+    marongiuPerson: '/persone/giulio-marongiu/index.html',
     franjaDossier: '/studi/ospedale-franja/index.html'
   },
   en: {
     newspapers: '/en/studi/una-piazza-due-stati/index.html',
     franjaPerson: '/en/persone/franja-bojc-bidovec/index.html',
+    marongiuPerson: '/en/persone/giulio-marongiu/index.html',
     franjaDossier: '/en/studi/ospedale-franja/index.html'
   },
   sl: {
     newspapers: '/sl/studi/una-piazza-due-stati/index.html',
     franjaPerson: '/sl/persone/franja-bojc-bidovec/index.html',
+    marongiuPerson: '/sl/persone/giulio-marongiu/index.html',
     franjaDossier: '/sl/studi/ospedale-franja/index.html'
   }
+};
+const FOCUSED_STUDY_ROUTES = {
+  it: { rotte: '/studi/rotte/index.html', schools: '/studi/scuole/index.html' },
+  en: { rotte: '/en/studi/rotte/index.html', schools: '/en/studi/scuole/index.html' },
+  sl: { rotte: '/sl/studi/rotte/index.html', schools: '/sl/studi/scuole/index.html' }
 };
 const FOCUSED_WIDTHS = [375, 1440];
 const POLA_MAP_COPY = {
@@ -104,6 +112,11 @@ const VENIER_METADATA = {
 };
 const VIDEO_ID = 'hWRjMVX1Mo0';
 const FRANJA_VIDEO_ID = '4pWkjHoOLRw';
+const BRONZIN_VIDEO_ID = '09Tkn_8kFAM';
+const MARONGIU_PLAYERS = [
+  { id: 'RfL90KxNNPw', second: '60', label: 'TV2000', activation: 'moment' },
+  { id: '3cNzK76uUGY', second: '2276', label: 'Quirinale', activation: 'button' }
+];
 const STUB_HTML = '<!doctype html><html lang="en"><meta charset="utf-8"><title>Local player stub</title><body>Remote player request intercepted by the local QA check.</body></html>';
 const results = [];
 const checkedLocalPDFs = new Set();
@@ -645,6 +658,320 @@ async function checkPlayer(browser, lang) {
   }
 }
 
+async function checkBronzinMedia(browser, lang) {
+  const context = await browser.newContext({ viewport: { width: 375, height: 900 }, locale: lang, serviceWorkers: 'block' });
+  const network = makeNetworkPolicy(context);
+  const page = await context.newPage();
+  instrument(page);
+  try {
+    const route = ROUTES[lang].study;
+    await open(page, `${route}#claudio-bronzin`);
+    await mainReady(page);
+    await assertFragmentRoute(page, route, '#claudio-bronzin', `${lang} Claudio Bronzin chapter`);
+    assert.match(await page.locator('html').getAttribute('lang'), new RegExp(`^${lang}(?:-|$)`), `${lang} Bronzin route has the wrong language`);
+
+    const chapter = page.locator('#claudio-bronzin');
+    await chapter.waitFor({ state: 'visible', timeout: 10000 });
+    const links = await chapter.locator('a').evaluateAll(anchors => anchors.map(anchor => ({
+      href: anchor.href,
+      text: anchor.innerText.trim()
+    })));
+    const oldGoogleGallery = links.filter(link => /(?:photos\.google\.[a-z.]+|photos\.app\.goo\.gl|goo\.gl\/photos|picasaweb)/i.test(link.href));
+    const oldLinoPage = links.filter(link => /lino/i.test(link.href) || /\blino\b/i.test(link.text));
+    assert.deepEqual(oldGoogleGallery, [], `${lang} Bronzin chapter still links to the old Google photo gallery`);
+    assert.deepEqual(oldLinoPage, [], `${lang} Bronzin chapter still links to Lino’s page`);
+
+    const archivePDF = chapter.locator('.chapter-originals a[href*="/data/arena/1955/0427.pdf"]');
+    assert.equal(await archivePDF.count(), 1, `${lang} Bronzin chapter must link to the 1955 newspaper page`);
+    const pdfURL = new URL(await archivePDF.evaluate(anchor => anchor.href));
+    assert.equal(pdfURL.hostname, 'ino.unipu.hr', `${lang} 1955 newspaper link points to ${pdfURL.hostname}`);
+    assert.equal(pdfURL.pathname, '/data/arena/1955/0427.pdf', `${lang} 1955 newspaper PDF path is incorrect`);
+    assert.equal(pdfURL.hash, '#page=2', `${lang} 1955 newspaper link does not open page 2`);
+
+    const button = chapter.locator(`button[data-remote-reader="film"][data-url*="${BRONZIN_VIDEO_ID}"]`);
+    assert.equal(await button.count(), 1, `${lang} Bronzin chapter must declare FlorenceTV interview ${BRONZIN_VIDEO_ID}`);
+    const panelId = await button.getAttribute('aria-controls');
+    assert.ok(panelId, `${lang} FlorenceTV button does not identify its panel`);
+    const panel = chapter.locator(`[id="${panelId}"]`);
+    const moment = chapter.locator('.chapter-interview a[data-film-moment="861"]');
+    assert.equal(await moment.count(), 1, `${lang} FlorenceTV interview must expose the 14:21 moment`);
+    assert.match(await moment.innerText(), /14:21/, `${lang} 861-second moment has the wrong clock label`);
+    assert.equal(await moment.getAttribute('aria-controls'), panelId, `${lang} 14:21 moment does not control its interview panel`);
+    assert.equal(await button.getAttribute('aria-expanded'), 'false', `${lang} FlorenceTV player must start closed`);
+    assert.equal(await panel.isVisible(), false, `${lang} FlorenceTV panel must start hidden`);
+    assert.equal(await page.locator('iframe').count(), 0, `${lang} interview iframe exists before consent`);
+    await assertNoHorizontalOverflow(page, `${lang} Bronzin chapter`, 375);
+    assert.deepEqual(network.external, [], `${lang} Bronzin page made an external request before playback: ${network.external.join(', ')}`);
+
+    const videoURL = new URL(await button.getAttribute('data-url'));
+    assert.equal(videoURL.hostname, 'www.youtube-nocookie.com', `${lang} FlorenceTV player does not use the privacy-enhanced embed`);
+    assert.equal(videoURL.pathname, `/embed/${BRONZIN_VIDEO_ID}`, `${lang} FlorenceTV player has the wrong video ID`);
+    videoURL.searchParams.set('start', '861');
+    videoURL.searchParams.set('autoplay', '1');
+    const expectedURL = videoURL.href;
+    const initialStubCount = network.stubbedPlayers.length;
+    const responsePromise = page.waitForResponse(response => response.url() === expectedURL, { timeout: 10000 })
+      .then(response => ({ response }), error => ({ error }));
+    network.allowedPlayerURLs.add(expectedURL);
+    try {
+      await moment.click();
+      await panel.waitFor({ state: 'visible', timeout: 10000 });
+      const frame = panel.locator('iframe');
+      await frame.waitFor({ state: 'attached', timeout: 10000 });
+      assert.equal(await frame.count(), 1, `${lang} 14:21 panel must contain one iframe`);
+      assert.equal(await frame.getAttribute('src'), expectedURL, `${lang} FlorenceTV iframe does not start at 861 seconds`);
+      assert.equal(await button.getAttribute('aria-expanded'), 'true', `${lang} FlorenceTV button does not report playback`);
+      assert.equal(await moment.getAttribute('aria-current'), 'true', `${lang} 14:21 moment is not marked current`);
+      await assertNoHorizontalOverflow(page, `${lang} Bronzin player open`, 375);
+      const result = await responsePromise;
+      if (result.error) throw result.error;
+      assert.equal(result.response.status(), 200, `${lang} FlorenceTV player did not receive the local stub`);
+      assert.equal(network.stubbedPlayers[initialStubCount], expectedURL, `${lang} FlorenceTV URL was not locally stubbed`);
+    } finally {
+      network.allowedPlayerURLs.delete(expectedURL);
+    }
+    await button.click();
+    await panel.waitFor({ state: 'hidden', timeout: 10000 });
+    assert.equal(await panel.locator('iframe').count(), 0, `${lang} closing the FlorenceTV reader left an iframe attached`);
+    assert.deepEqual(network.external, [expectedURL], `${lang} Bronzin page made an unexpected external request: ${network.external.join(', ')}`);
+    assert.deepEqual(network.stubbedPlayers, [expectedURL], `${lang} FlorenceTV media request did not use only its local stub`);
+    return `375px; no Google gallery or Lino link; FlorenceTV 14:21 locally stubbed; 1955 PDF link targets page 2`;
+  } finally {
+    await page.close();
+    await context.close();
+  }
+}
+
+async function checkMarongiuPlayers(browser, lang) {
+  const context = await browser.newContext({ viewport: { width: 375, height: 900 }, locale: lang, serviceWorkers: 'block' });
+  const network = makeNetworkPolicy(context);
+  const page = await context.newPage();
+  instrument(page);
+  try {
+    const route = FOCUSED_STUDY_ROUTES[lang].rotte;
+    await open(page, `${route}#giulio-marongiu-pola-fertilia`);
+    await mainReady(page);
+    await assertFragmentRoute(page, route, '#giulio-marongiu-pola-fertilia', `${lang} Giulio Marongiu chapter`);
+    assert.match(await page.locator('html').getAttribute('lang'), new RegExp(`^${lang}(?:-|$)`), `${lang} Marongiu route has the wrong language`);
+
+    const chapter = page.locator('#giulio-marongiu-pola-fertilia');
+    await chapter.waitFor({ state: 'visible', timeout: 10000 });
+    const buttons = chapter.locator('button[data-remote-reader="film"]');
+    assert.equal(await buttons.count(), 2, `${lang} Marongiu chapter must expose exactly two independent film players`);
+    await assertNoHorizontalOverflow(page, `${lang} Marongiu chapter`, 375);
+    assert.equal(await page.locator('iframe').count(), 0, `${lang} Marongiu chapter has an iframe before consent`);
+    assert.deepEqual(network.external, [], `${lang} Marongiu chapter made an external request before playback: ${network.external.join(', ')}`);
+
+    const players = [];
+    for (const item of MARONGIU_PLAYERS) {
+      const button = chapter.locator(`button[data-remote-reader="film"][data-url*="/embed/${item.id}"]`);
+      assert.equal(await button.count(), 1, `${lang} Marongiu chapter is missing the ${item.label} player ${item.id}`);
+      await button.waitFor({ state: 'visible', timeout: 10000 });
+      const panelId = await button.getAttribute('aria-controls');
+      assert.ok(panelId, `${lang} ${item.label} player does not identify its panel`);
+      const panel = chapter.locator(`[id="${panelId}"]`);
+      const block = chapter.locator('.chapter-interview').filter({ has: button });
+      const moment = block.locator(`a[data-film-moment="${item.second}"]`);
+      assert.equal(await moment.count(), 1, `${lang} ${item.label} player must expose its ${item.second}-second moment`);
+      assert.equal(await moment.getAttribute('aria-controls'), panelId, `${lang} ${item.label} moment does not control its own panel`);
+      assert.equal(await button.getAttribute('aria-expanded'), 'false', `${lang} ${item.label} player must start closed`);
+      assert.equal(await panel.isVisible(), false, `${lang} ${item.label} panel must start hidden`);
+      players.push({ ...item, button, panel, panelId, moment });
+    }
+    assert.notEqual(players[0].panelId, players[1].panelId, `${lang} TV2000 and Quirinale players share a panel`);
+
+    const expectedURLs = [];
+    for (const [index, player] of players.entries()) {
+      const other = players[1 - index];
+      const videoURL = new URL(await player.button.getAttribute('data-url'));
+      assert.equal(videoURL.hostname, 'www.youtube-nocookie.com', `${lang} ${player.label} does not use the privacy-enhanced embed`);
+      assert.equal(videoURL.pathname, `/embed/${player.id}`, `${lang} ${player.label} player has the wrong video ID`);
+      if (player.activation === 'moment') {
+        videoURL.searchParams.set('start', player.second);
+        videoURL.searchParams.set('autoplay', '1');
+      } else {
+        assert.equal(videoURL.searchParams.get('start'), player.second, `${lang} ${player.label} main button must start at ${player.second} seconds`);
+      }
+      const expectedURL = videoURL.href;
+      const stubCount = network.stubbedPlayers.length;
+      const responsePromise = page.waitForResponse(response => response.url() === expectedURL, { timeout: 10000 })
+        .then(response => ({ response }), error => ({ error }));
+      network.allowedPlayerURLs.add(expectedURL);
+      try {
+        await (player.activation === 'moment' ? player.moment : player.button).click();
+        await player.panel.waitFor({ state: 'visible', timeout: 10000 });
+        const frame = player.panel.locator('iframe');
+        await frame.waitFor({ state: 'attached', timeout: 10000 });
+        assert.equal(await frame.count(), 1, `${lang} ${player.label} panel must contain exactly one iframe`);
+        assert.equal(await frame.getAttribute('src'), expectedURL, `${lang} ${player.label} starts at the wrong time`);
+        assert.equal(await player.button.getAttribute('aria-expanded'), 'true', `${lang} ${player.label} button did not open its panel`);
+        assert.equal(await player.moment.getAttribute('aria-current'), player.activation === 'moment' ? 'true' : null,
+          `${lang} ${player.label} moment selection does not match the activated control`);
+        assert.equal(await other.button.getAttribute('aria-expanded'), 'false', `${lang} opening ${player.label} also changed the other player`);
+        assert.equal(await other.panel.isVisible(), false, `${lang} opening ${player.label} also opened the other panel`);
+        assert.equal(await other.panel.locator('iframe').count(), 0, `${lang} opening ${player.label} created an iframe in the other panel`);
+        assert.equal(await page.locator('iframe').count(), 1, `${lang} ${player.label} playback created more than one iframe`);
+        await assertNoHorizontalOverflow(page, `${lang} ${player.label} player open`, 375);
+        const result = await responsePromise;
+        if (result.error) throw result.error;
+        assert.equal(result.response.status(), 200, `${lang} ${player.label} player did not receive the local stub`);
+        assert.equal(network.stubbedPlayers[stubCount], expectedURL, `${lang} ${player.label} URL was not locally stubbed`);
+      } finally {
+        network.allowedPlayerURLs.delete(expectedURL);
+      }
+      expectedURLs.push(expectedURL);
+      await player.button.click();
+      await player.panel.waitFor({ state: 'hidden', timeout: 10000 });
+      await player.panel.locator('iframe').waitFor({ state: 'detached', timeout: 10000 });
+      assert.equal(await player.button.getAttribute('aria-expanded'), 'false', `${lang} ${player.label} did not close its own panel`);
+      assert.equal(await other.button.getAttribute('aria-expanded'), 'false', `${lang} closing ${player.label} changed the other player`);
+      assert.equal(await page.locator('iframe').count(), 0, `${lang} closing ${player.label} left an iframe attached`);
+    }
+    assert.deepEqual(network.stubbedPlayers, expectedURLs, `${lang} Marongiu players did not use only their exact local stubs`);
+    assert.deepEqual(network.external, expectedURLs, `${lang} Marongiu players made an unexpected external request`);
+    assert.equal(network.allowedPlayerURLs.size, 0, `${lang} Marongiu check left an external player URL allowed`);
+    return `375px; TV2000 moment at 60s and Quirinale main button at 2276s open and close independent, locally stubbed panels`;
+  } finally {
+    await page.close();
+    await context.close();
+  }
+}
+
+async function checkMarongiuPersonPlayer(browser, lang) {
+  const route = FOCUSED_ROUTES[lang].marongiuPerson;
+  const context = await browser.newContext({ viewport: { width: 375, height: 900 }, locale: lang, serviceWorkers: 'block' });
+  const network = makeNetworkPolicy(context);
+  const page = await context.newPage();
+  instrument(page);
+  try {
+    await open(page, route);
+    await mainReady(page);
+    await assertRoute(page, route, `${lang} Giulio Marongiu person page`);
+    assert.match(await page.locator('html').getAttribute('lang'), new RegExp(`^${lang}(?:-|$)`), `${lang} Marongiu person page has the wrong language`);
+
+    const player = page.locator('main figure.film-player');
+    await player.waitFor({ state: 'visible', timeout: 15000 });
+    assert.equal(await player.count(), 1, `${lang} Marongiu page must render exactly one interview player`);
+    const button = player.locator('button[data-remote-reader="film"][data-url*="/embed/RfL90KxNNPw"]');
+    assert.equal(await button.count(), 1, `${lang} Marongiu interview player is missing its consent button`);
+    const panelId = await button.getAttribute('aria-controls');
+    assert.ok(panelId, `${lang} Marongiu interview button does not identify its panel`);
+    const panel = player.locator(`[id="${panelId}"]`);
+    const moment = player.locator('a[data-film-moment="259"]');
+    assert.equal(await moment.count(), 1, `${lang} Marongiu TV2000 chapter 2 (04:19) is missing`);
+    assert.match(await moment.innerText(), /04:19/, `${lang} Marongiu chapter 2 does not identify 04:19`);
+    assert.equal(await moment.getAttribute('aria-controls'), panelId, `${lang} Marongiu 04:19 link does not control its interview panel`);
+    assert.equal(await button.getAttribute('aria-expanded'), 'false', `${lang} Marongiu player must start closed`);
+    assert.equal(await panel.isVisible(), false, `${lang} Marongiu panel must start hidden`);
+    assert.equal(await page.locator('iframe').count(), 0, `${lang} Marongiu page has an iframe before consent`);
+    await assertNoHorizontalOverflow(page, `${lang} Marongiu person page`, 375);
+    assert.deepEqual(network.external, [], `${lang} Marongiu page made an external request before playback: ${network.external.join(', ')}`);
+
+    const expectedURL = new URL('https://www.youtube-nocookie.com/embed/RfL90KxNNPw?playsinline=1&rel=0');
+    expectedURL.searchParams.set('autoplay', '1');
+    expectedURL.searchParams.set('start', '259');
+    const exactPlayerURL = expectedURL.href;
+    const responsePromise = page.waitForResponse(response => response.url() === exactPlayerURL, { timeout: 10000 })
+      .then(response => ({ response }), error => ({ error }));
+    network.allowedPlayerURLs.add(exactPlayerURL);
+    try {
+      await moment.click();
+      await panel.waitFor({ state: 'visible', timeout: 10000 });
+      const frame = panel.locator('iframe');
+      await frame.waitFor({ state: 'attached', timeout: 10000 });
+      assert.equal(await frame.count(), 1, `${lang} Marongiu interview panel must contain exactly one iframe`);
+      assert.equal(await frame.getAttribute('src'), exactPlayerURL, `${lang} Marongiu player does not start at 04:19`);
+      assert.equal(await button.getAttribute('aria-expanded'), 'true', `${lang} Marongiu player did not report playback`);
+      assert.equal(await moment.getAttribute('aria-current'), 'true', `${lang} Marongiu chapter 2 is not marked current`);
+      await assertNoHorizontalOverflow(page, `${lang} Marongiu person player open`, 375);
+      const result = await responsePromise;
+      if (result.error) throw result.error;
+      assert.equal(result.response.status(), 200, `${lang} Marongiu player did not receive the local stub`);
+      assert.equal(network.stubbedPlayers[0], exactPlayerURL, `${lang} Marongiu video was not locally stubbed`);
+    } finally {
+      network.allowedPlayerURLs.delete(exactPlayerURL);
+    }
+    await button.click();
+    await panel.waitFor({ state: 'hidden', timeout: 10000 });
+    assert.equal(await panel.locator('iframe').count(), 0, `${lang} closing the Marongiu player left an iframe attached`);
+    assert.deepEqual(network.external, [exactPlayerURL], `${lang} Marongiu player made an unexpected external request: ${network.external.join(', ')}`);
+    assert.deepEqual(network.stubbedPlayers, [exactPlayerURL], `${lang} Marongiu player did not use only its exact local stub`);
+  } finally {
+    await page.close();
+    await context.close();
+  }
+
+  const staticContext = await browser.newContext({
+    viewport: { width: 375, height: 900 }, locale: lang, serviceWorkers: 'block', javaScriptEnabled: false
+  });
+  const staticNetwork = makeNetworkPolicy(staticContext);
+  const staticPage = await staticContext.newPage();
+  instrument(staticPage);
+  try {
+    await open(staticPage, route);
+    await mainReady(staticPage);
+    const fallback = staticPage.locator('main a[data-film-moment="259"][href*="youtube.com/watch?v=RfL90KxNNPw"][href*="t=259s"]');
+    assert.equal(await fallback.count(), 1, `${lang} static Marongiu page must keep the 04:19 TV2000 fallback link`);
+    const fallbackURL = new URL(await fallback.evaluate(anchor => anchor.href));
+    assert.equal(fallbackURL.searchParams.get('t'), '259s', `${lang} static TV2000 fallback does not retain the 259-second start time`);
+    assert.deepEqual(staticNetwork.external, [], `${lang} no-JavaScript page made an external request: ${staticNetwork.external.join(', ')}`);
+    await assertNoHorizontalOverflow(staticPage, `${lang} static Marongiu page`, 375);
+  } finally {
+    await staticPage.close();
+    await staticContext.close();
+  }
+  return `375px; runtime TV2000 chapter 04:19 opens a locally stubbed player; no-JavaScript fallback preserves t=259s`;
+}
+
+async function checkSchoolFacsimiles(browser, lang) {
+  const context = await browser.newContext({ viewport: { width: 375, height: 900 }, locale: lang, serviceWorkers: 'block' });
+  const network = makeNetworkPolicy(context);
+  const page = await context.newPage();
+  instrument(page);
+  try {
+    const route = FOCUSED_STUDY_ROUTES[lang].schools;
+    await open(page, `${route}#diplomi-e-scuola-slovena`);
+    await mainReady(page);
+    await assertFragmentRoute(page, route, '#diplomi-e-scuola-slovena', `${lang} teacher diploma chapter`);
+    assert.match(await page.locator('html').getAttribute('lang'), new RegExp(`^${lang}(?:-|$)`), `${lang} schools route has the wrong language`);
+    const chapter = page.locator('#diplomi-e-scuola-slovena');
+    const facsimiles = chapter.locator('details.chapter-facsimile');
+    assert.equal(await facsimiles.count(), 3, `${lang} schools chapter must contain all three Chamber pages`);
+    assert.deepEqual(network.external, [], `${lang} schools page made an external request before opening a page: ${network.external.join(', ')}`);
+
+    for (const pageNumber of ['42343', '42344', '42345']) {
+      const details = chapter.locator(`details.chapter-facsimile:has(figure#documento-bernetic-1968-${pageNumber})`);
+      assert.equal(await details.count(), 1, `${lang} Chamber page ${pageNumber} is missing its facsimile details`);
+      if (!(await details.evaluate(element => element.open))) await details.locator('summary').click();
+      const image = details.locator(`figure#documento-bernetic-1968-${pageNumber} img`);
+      await image.scrollIntoViewIfNeeded();
+      await image.waitFor({ state: 'attached', timeout: 10000 });
+      await image.evaluate(element => element.decode());
+      const dimensions = await image.evaluate(element => ({ width: element.naturalWidth, height: element.naturalHeight, src: element.currentSrc }));
+      assert.ok(dimensions.width > 0 && dimensions.height > 0, `${lang} Chamber page ${pageNumber} facsimile did not load`);
+      assert.ok(dimensions.src.startsWith(baseURL + '/assets/'), `${lang} Chamber page ${pageNumber} is not served locally: ${dimensions.src}`);
+      await assertNoHorizontalOverflow(page, `${lang} Chamber page ${pageNumber}`, 375);
+    }
+
+    const download = chapter.locator('a[download][href*="camera-1968-01-16-bernetic.pdf"]');
+    assert.equal(await download.count(), 1, `${lang} schools chapter must link the complete local Chamber PDF`);
+    const pdfURL = new URL(await download.evaluate(anchor => anchor.href));
+    assert.equal(pdfURL.origin, new URL(baseURL).origin, `${lang} Chamber PDF is not local`);
+    assert.equal(pdfURL.pathname, '/assets/camera-1968-01-16-bernetic.pdf', `${lang} Chamber PDF path is incorrect`);
+    if (!checkedLocalPDFs.has(pdfURL.href)) {
+      const response = await page.request.get(pdfURL.href, { timeout: 10000 });
+      assert.equal(response.status(), 200, `${lang} local Chamber PDF returned HTTP ${response.status()}`);
+      assert.equal((await response.body()).subarray(0, 5).toString('ascii'), '%PDF-', `${lang} local Chamber download is not a PDF`);
+      checkedLocalPDFs.add(pdfURL.href);
+    }
+    assert.deepEqual(network.external, [], `${lang} facsimile check made an external request: ${network.external.join(', ')}`);
+    return `375px; all three full-page scans and local PDF opened without third-party requests or overflow`;
+  } finally {
+    await page.close();
+    await context.close();
+  }
+}
+
 async function checkNewspapersChapter(browser, lang) {
   const context = await browser.newContext({ viewport: { width: FOCUSED_WIDTHS[0], height: 900 }, locale: lang, serviceWorkers: 'block' });
   const network = makeNetworkPolicy(context);
@@ -1061,6 +1388,10 @@ async function main() {
       await check(`Timeline search ${lang.toUpperCase()} · dates, place aliases, sharing and print`, () => checkTimelineSearch(browser, lang));
       await check(`Newspaper chapter ${lang.toUpperCase()} · index, language and responsive layout`, () => checkNewspapersChapter(browser, lang));
       await check(`Cerkno → Franja → hospital ${lang.toUpperCase()} · player and responsive layout`, () => checkFranjaJourney(browser, lang));
+      await check(`Claudio Bronzin ${lang.toUpperCase()} · 14:21 player, archive PDF and stale links`, () => checkBronzinMedia(browser, lang));
+      await check(`Giulio Marongiu ${lang.toUpperCase()} · independent TV2000 and Quirinale players`, () => checkMarongiuPlayers(browser, lang));
+      await check(`Giulio Marongiu person page ${lang.toUpperCase()} · TV2000 at 04:19 and no-JavaScript fallback`, () => checkMarongiuPersonPlayer(browser, lang));
+      await check(`Teacher diplomas ${lang.toUpperCase()} · Chamber scans and local PDF`, () => checkSchoolFacsimiles(browser, lang));
 
       const context = await browser.newContext({ viewport: { width: 1024, height: 900 }, locale: lang, serviceWorkers: 'block' });
       const network = makeNetworkPolicy(context);

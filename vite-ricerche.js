@@ -19,6 +19,10 @@ const researchConnections = {
       "title": "La finestra del campo profughi"
     },
     {
+      "href": "studi/rotte/index.html#giulio-marongiu-pola-fertilia",
+      "title": "Da Pola a Fertilia, il ritorno sul Klizia"
+    },
+    {
       "href": "studi/tabacco-adriatico/index.html#pola-1920",
       "title": "Pola: una fabbrica statale e la chiusura del 1947"
     },
@@ -93,12 +97,6 @@ const researchConnections = {
     {
       "href": "studi/confronti/index.html#bronzin",
       "title": "Quando partì la famiglia Bronzin?"
-    }
-  ],
-  "vite/lino-sergio-vivoda": [
-    {
-      "href": "studi/bambini-esuli-di-pola/index.html#claudio-bronzin",
-      "title": "Claudio Bronzin, dal pontile al banco di Firenze"
     }
   ],
   "vite/egea-haffner": [
@@ -345,6 +343,46 @@ const researchConnections = {
       "title": "Due sedie a Villa Minerva"
     }
   ],
+  "luoghi/padriciano": [
+    {
+      "href": "studi/padriciano/index.html#oliva-morgan-la-maestra",
+      "title": "Oliva chiede il nome della maestra"
+    },
+    {
+      "href": "studi/padriciano/index.html#luciana-melon-la-foto-e-la-mappa",
+      "title": "La didascalia colloca Luciana a Padriciano"
+    },
+    {
+      "href": "studi/padriciano/index.html#zvonimir-radolovic-il-passaggio",
+      "title": "Zvonimir arriva a Padriciano"
+    },
+    {
+      "href": "studi/padriciano/index.html#piante-schede-oggetti",
+      "title": "Pianta e scheda aprono piste diverse"
+    },
+    {
+      "href": "studi/nomi/index.html#padriciano",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/oliva-maria-morgan": [
+    {
+      "href": "studi/padriciano/index.html#oliva-morgan-la-maestra",
+      "title": "Oliva chiede il nome della maestra"
+    }
+  ],
+  "vite/luciana-melon": [
+    {
+      "href": "studi/padriciano/index.html#luciana-melon-la-foto-e-la-mappa",
+      "title": "La didascalia colloca Luciana a Padriciano"
+    }
+  ],
+  "vite/zvonimir-radolovic": [
+    {
+      "href": "studi/padriciano/index.html#zvonimir-radolovic-il-passaggio",
+      "title": "Zvonimir arriva a Padriciano"
+    }
+  ],
   "vite/alojzija-cebron": [
     {
       "href": "studi/alessandria/index.html#lavoro-di-cura",
@@ -435,6 +473,10 @@ const researchConnections = {
       "title": "Da Zara a Halifax, una famiglia in due partenze"
     },
     {
+      "href": "studi/zara-in-fotografia/index.html#zara-macerie-mercato-brkan",
+      "title": "Macerie, case e mercato: Zara vista da Ante Brkan"
+    },
+    {
       "href": "studi/nomi/index.html#zara",
       "title": "Repertorio dei nomi dei luoghi"
     }
@@ -449,6 +491,18 @@ const researchConnections = {
     {
       "href": "studi/rotte/index.html#quattro-posti-sul-saturnia",
       "title": "Quattro passaggi da Trieste a Halifax"
+    },
+    {
+      "href": "studi/rotte/index.html#nastri-tra-trieste-e-adelaide",
+      "title": "Una lettera per via aerea, una bobina per mare"
+    },
+    {
+      "href": "studi/narodni-dom/index.html#narodni-dom-edificio-e-incendio",
+      "title": "Banca, teatro e associazioni sotto lo stesso tetto"
+    },
+    {
+      "href": "studi/narodni-dom/index.html#narodni-dom-memoria-atti-uso",
+      "title": "Un bambino davanti al rogo; un palazzo restituito per tappe"
     },
     {
       "href": "studi/scienza-sul-confine/index.html#da-lussingrande-a-miramare",
@@ -547,12 +601,20 @@ const researchConnections = {
       "title": "Una promessa di uguaglianza, scuole molto diverse"
     },
     {
+      "href": "studi/scuole/index.html#diplomi-e-scuola-slovena",
+      "title": "Cinque maestre, due diplomi riconosciuti"
+    },
+    {
       "href": "studi/persecuzioni/index.html#censimento-trieste",
       "title": "Trieste: il censimento come strumento amministrativo"
     },
     {
       "href": "studi/persecuzioni/index.html#trieste-voci-e-percorsi",
       "title": "Trieste: voci e percorsi nelle carte"
+    },
+    {
+      "href": "studi/persecuzioni/index.html#trieste-shanghai-grammofono-fritz",
+      "title": "Container a Trieste, grammofono a bordo: il porto d’imbarco verso Shanghai di Fritz non è documentato"
     },
     {
       "href": "studi/versi-memorie-disegni/index.html#mate-bastian-nebesa",
@@ -609,6 +671,10 @@ const researchConnections = {
     {
       "href": "studi/rotte/index.html#da-udine-a-bonegilla",
       "title": "La Neptunia da Genova a Melbourne"
+    },
+    {
+      "href": "studi/operai-in-jugoslavia/index.html#bellobarbich-percorso-distinto",
+      "title": "Bellobarbich: un altro stabilimento, un altro carcere"
     },
     {
       "href": "studi/corso-9/index.html#le-vetrine",
@@ -699,6 +765,52 @@ const researchConnections = {
     {
       "href": "studi/rotte/index.html#da-udine-a-bonegilla",
       "title": "La Neptunia da Genova a Melbourne"
+    }
+  ],
+  "vite/lina-sestan-covacio": [
+    {
+      "href": "studi/rotte/index.html#nastri-tra-trieste-e-adelaide",
+      "title": "Una lettera per via aerea, una bobina per mare"
+    }
+  ],
+  "vite/giulio-marongiu": [
+    {
+      "href": "studi/rotte/index.html#giulio-marongiu-pola-fertilia",
+      "title": "Da Pola a Fertilia, il ritorno sul Klizia"
+    }
+  ],
+  "vite/max-fabiani": [
+    {
+      "href": "studi/narodni-dom/index.html#narodni-dom-edificio-e-incendio",
+      "title": "Banca, teatro e associazioni sotto lo stesso tetto"
+    }
+  ],
+  "vite/boris-pahor": [
+    {
+      "href": "studi/narodni-dom/index.html#narodni-dom-memoria-atti-uso",
+      "title": "Un bambino davanti al rogo; un palazzo restituito per tappe"
+    }
+  ],
+  "vite/ante-brkan": [
+    {
+      "href": "studi/zara-in-fotografia/index.html#zara-macerie-mercato-brkan",
+      "title": "Macerie, case e mercato: Zara vista da Ante Brkan"
+    }
+  ],
+  "luoghi/monfalcone": [
+    {
+      "href": "studi/operai-in-jugoslavia/index.html#beltrame-ferrovia-e-rientro",
+      "title": "Dalla brigata alla ferrovia, poi il carcere"
+    },
+    {
+      "href": "studi/nomi/index.html#monfalcone",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/valerio-beltrame": [
+    {
+      "href": "studi/operai-in-jugoslavia/index.html#beltrame-ferrovia-e-rientro",
+      "title": "Dalla brigata alla ferrovia, poi il carcere"
     }
   ],
   "luoghi/buccari": [
@@ -1307,6 +1419,12 @@ const researchConnections = {
       "title": "Scuole di guerra e scuole di minoranza nel dopoguerra"
     }
   ],
+  "vite/maria-bernetic": [
+    {
+      "href": "studi/scuole/index.html#diplomi-e-scuola-slovena",
+      "title": "Cinque maestre, due diplomi riconosciuti"
+    }
+  ],
   "vite/alois-e-iosif-belulovici": [
     {
       "href": "studi/voci-istriane/index.html#fogli-di-famiglia",
@@ -1475,6 +1593,12 @@ const researchConnections = {
       "title": "18 o 20 marzo? La data dell’arresto degli Halpern"
     }
   ],
+  "vite/fritz-hungerleider": [
+    {
+      "href": "studi/persecuzioni/index.html#trieste-shanghai-grammofono-fritz",
+      "title": "Container a Trieste, grammofono a bordo: il porto d’imbarco verso Shanghai di Fritz non è documentato"
+    }
+  ],
   "vite/vojka-ruzic": [
     {
       "href": "studi/el-shatt/index.html#isole-italia-egitto",
@@ -1625,12 +1749,6 @@ const researchConnections = {
       "title": "Repertorio dei nomi dei luoghi"
     }
   ],
-  "luoghi/monfalcone": [
-    {
-      "href": "studi/nomi/index.html#monfalcone",
-      "title": "Repertorio dei nomi dei luoghi"
-    }
-  ],
   "luoghi/isola": [
     {
       "href": "studi/nomi/index.html#isola",
@@ -1673,6 +1791,10 @@ const placeStudyGuides = {
     {
       "title": "Lasciare Pola da bambini",
       "href": "studi/bambini-esuli-di-pola/index.html#silvio-zulle"
+    },
+    {
+      "title": "Dall’Adriatico al Canada, all’Australia e in Sardegna",
+      "href": "studi/rotte/index.html#giulio-marongiu-pola-fertilia"
     },
     {
       "title": "Le tabacchine fra Rovigno, Pola e l’Italia",
@@ -1767,16 +1889,30 @@ const placeStudyGuides = {
       "href": "studi/pola-in-un-disco/index.html#venezia-grado-brindisi"
     }
   ],
+  "padriciano": [
+    {
+      "title": "Oliva, Luciana e Zvonimir raccontano Padriciano",
+      "href": "studi/padriciano/index.html#oliva-morgan-la-maestra"
+    }
+  ],
   "zara": [
     {
-      "title": "Ripartire dall’Italia. Tre famiglie adriatiche verso Halifax e Melbourne",
+      "title": "Dall’Adriatico al Canada, all’Australia e in Sardegna",
       "href": "studi/rotte/index.html#bagnoli-bremerhaven-halifax"
+    },
+    {
+      "title": "Dalle macerie alle case: Zara nelle fotografie di Ante Brkan",
+      "href": "studi/zara-in-fotografia/index.html#zara-macerie-mercato-brkan"
     }
   ],
   "trieste": [
     {
-      "title": "Ripartire dall’Italia. Tre famiglie adriatiche verso Halifax e Melbourne",
+      "title": "Dall’Adriatico al Canada, all’Australia e in Sardegna",
       "href": "studi/rotte/index.html#quattro-posti-sul-saturnia"
+    },
+    {
+      "title": "Il Narodni dom di Trieste, dal teatro alla restituzione",
+      "href": "studi/narodni-dom/index.html#narodni-dom-edificio-e-incendio"
     },
     {
       "title": "Fare scienza sul confine",
@@ -1849,8 +1985,12 @@ const placeStudyGuides = {
   ],
   "fiume": [
     {
-      "title": "Ripartire dall’Italia. Tre famiglie adriatiche verso Halifax e Melbourne",
+      "title": "Dall’Adriatico al Canada, all’Australia e in Sardegna",
       "href": "studi/rotte/index.html#da-udine-a-bonegilla"
+    },
+    {
+      "title": "Valerio Beltrame: lavorare e partire per la Jugoslavia",
+      "href": "studi/operai-in-jugoslavia/index.html#bellobarbich-percorso-distinto"
     },
     {
       "title": "Fiume, Corso 9",
@@ -1887,6 +2027,12 @@ const placeStudyGuides = {
     {
       "title": "Archivi in più lingue",
       "href": "studi/archivi/index.html#fiume-registri-giornali"
+    }
+  ],
+  "monfalcone": [
+    {
+      "title": "Valerio Beltrame: lavorare e partire per la Jugoslavia",
+      "href": "studi/operai-in-jugoslavia/index.html#beltrame-ferrovia-e-rientro"
     }
   ],
   "buccari": [
@@ -2229,6 +2375,11 @@ const researchPlaceNames = {
     "Boccavizza",
     "Bukovica",
     "Bukovica / Boccavizza"
+  ],
+  "padriciano": [
+    "Padriciano",
+    "Padriče",
+    "Padriciano / Padriče"
   ]
 };
 const researchStoryPlaceNames = {
@@ -2257,7 +2408,8 @@ const researchStoryPlaceNames = {
   "buccari": "Buccari",
   "volosca": "Volosca",
   "zagabria": "Zagabria",
-  "bukovica": "Boccavizza"
+  "bukovica": "Boccavizza",
+  "padriciano": "Padriciano"
 };
 const researchDocuments = [
   {
@@ -2327,10 +2479,28 @@ const researchDocuments = [
     "related": [
       {
         "href": "studi/rotte/index.html",
-        "label": "Ripartire dall’Italia. Tre famiglie adriatiche verso Halifax e Melbourne"
+        "label": "Dall’Adriatico al Canada, all’Australia e in Sardegna"
       }
     ],
     "rightsNote": "Wolfgang Fricke. CC BY 3.0. Fotografia ridimensionata e convertita in WebP."
+  },
+  {
+    "id": "kamra-narodni-dom-trst",
+    "title": "Piazza della Caserma davanti al Narodni dom",
+    "date": "1904–1920 (as listed by Kamra)",
+    "plates": [
+      "studio-narodni-dom"
+    ],
+    "sourceId": "ricerca-4b29f25c2ddebf",
+    "topic": "Narodni dom before the 1920 fire",
+    "note": "Veduta anteriore a luglio 1920, già presente nel sito come assets/trieste-piazza.webp. Crediti e licenza sono quelli di Kamra; non sono trasferiti dalla diversa immagine del palazzo in fiamme.",
+    "related": [
+      {
+        "href": "studi/narodni-dom/index.html",
+        "label": "Il Narodni dom di Trieste, dal teatro alla restituzione"
+      }
+    ],
+    "rightsNote": "La scheda Kamra indica OZE NŠK Trst come fonte e titolare del copyright e dichiara «licenza CC BY-NC»; non indica il nome del fotografo né una versione della licenza. Il sito riusa il file locale già accreditato a questa scheda; non è la foto del rogo."
   },
   {
     "id": "buccari-nuvole-1889",
@@ -2801,6 +2971,24 @@ const researchDocuments = [
     "rightsNote": "La prima edizione e la sua riproduzione meccanica sono in pubblico dominio secondo la scheda del volume su Wikimedia Commons."
   },
   {
+    "id": "bernetic-camera-1968",
+    "title": "La replica di Maria Bernetic",
+    "date": "16 gennaio 1968 · p. 42345",
+    "plates": [
+      "studio-scuole-bernetic-1968-42345"
+    ],
+    "sourceId": "ricerca-80f3e4553cad8e",
+    "topic": "Atti e lettere",
+    "note": "In alto a sinistra si legge l’esito dei ricorsi di Evelina Pahor e Carolina Malalan. La replica di Maria Bernetic comincia in basso nella stessa colonna e prosegue in quella di destra.",
+    "related": [
+      {
+        "href": "studi/scuole/index.html#documento-bernetic-1968-42345",
+        "label": "Cinque maestre, due diplomi riconosciuti"
+      }
+    ],
+    "rightsNote": "La Camera consente la riproduzione integrale per finalità non commerciali con indicazione della fonte. La pagina è mostrata per intero."
+  },
+  {
     "id": "calindaru-1905",
     "title": "Il calendario di Susgnevizza, 1905",
     "date": "1905",
@@ -3131,12 +3319,20 @@ const researchDocuments = [
     "origin": "La fotografia di contesto di Andrea Benedetti mostra il porto di Pola sotto la neve. La didascalia pubblicata da L’Arena di Pola il 10 giugno 1995, p. 1, data lo scatto al 2 febbraio 1947 e identifica la nave Toscana sullo sfondo.",
     "link": "Apri la fonte"
   },
-  "ricerca-cce1892419e302": {
-    "title": "Claudio Bronzin · Io c’ero a Vergarolla",
-    "url": "https://www.anvgd.it/wp-content/uploads/2023/08/Claudio-Bronzin-IO-CERO-a-Vergarolla.pdf",
-    "by": "Claudio Bronzin · ANVGD",
-    "date": "2023",
-    "origin": "La testimonianza scritta ricostruisce la giornata con la cugina Marisa.",
+  "ricerca-46d53fea738c80": {
+    "title": "Io c’ero a Vergarolla",
+    "url": "https://www.arcipelagoadriatico.it/io-cero-a-vergarolla-la-testimonianza-di-claudio-bronzin/",
+    "by": "Claudio Bronzin · Arcipelago Adriatico",
+    "date": "Agosto 2025",
+    "origin": "Claudio indica Firenze e il mese di stesura in fondo alla sua testimonianza.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-af4e32766c5b15": {
+    "title": "Il 18 agosto ricordato da Claudio Bronzin",
+    "url": "https://www.avvenire.it/attualita/vergarolla-80-anni-dopo-nel-ricordo-di-un-bambino-giocavamo-sulle-bombe-prima-dellinferno_112047",
+    "by": "Claudio Bronzin intervistato da Lucia Bellaspiga per Avvenire",
+    "date": "18 agosto 2026",
+    "origin": "Intervista del 18 agosto 2026. Si cerchi il paragrafo sulla partenza dei treni con le masserizie.",
     "link": "Apri la fonte"
   },
   "ricerca-1d3059d68152f2": {
@@ -3155,12 +3351,12 @@ const researchDocuments = [
     "origin": "Bruno è identificato nella didascalia della fotografia a destra della pagina.",
     "link": "Apri la fonte"
   },
-  "ricerca-a93e9d010eb8cc": {
-    "title": "In tempo di pace · La testimonianza",
-    "url": "https://sites.google.com/view/in-tempo-di-pace/la-testimonianza",
-    "by": "Beatrice Raveggi · Daniela Velli",
-    "date": "2023",
-    "origin": "Il percorso delle autrici pubblica il racconto e le immagini dell’album con le didascalie di Claudio.",
+  "ricerca-562a88bb092e14": {
+    "title": "Coltivare la memoria. Intervista all’esule di Pola Claudio Bronzin",
+    "url": "https://www.youtube.com/watch?v=09Tkn_8kFAM",
+    "by": "Florence TV",
+    "date": "18 ottobre 2022",
+    "origin": "Intervista integrale a Claudio Bronzin. Al minuto 14:21 comincia il racconto del lavoro del padre a Firenze.",
     "link": "Apri la fonte"
   },
   "ricerca-a5c629d9d0d66c": {
@@ -3465,6 +3661,149 @@ const researchDocuments = [
     "by": "Autore ignoto · digitalizzazione del Muzeum Historyczne w Lubinie",
     "date": "1900–1914",
     "origin": "Il porto di Grado in una cartolina datata dal museo fra il 1900 e il 1914, alcuni decenni prima dell’arrivo delle famiglie Svettini e Giraldi. Collezione Andrzej Samek, Muzeum Historyczne w Lubinie. Autore ignoto.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-459b52c960cc28": {
+    "title": "Guestbook · Oliva Maria Morgan",
+    "url": "https://www.padriciano.org/guestbook/page/2/",
+    "by": "Oliva Maria Morgan",
+    "date": "24 giugno 2021",
+    "origin": "Messaggio in prima persona sul sito del Museo C.R.P. Cita la famiglia, la prima classe, la maestra e la statua della Vergine.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2350f92cf3933e": {
+    "title": "PADRIČE",
+    "url": "https://www.dlib.si/stream/URN%3ANBN%3ASI%3ADOC-AU5313QF/b082f6d4-7998-4786-9f89-ca8a130b5281/PDF#page=4",
+    "by": "Redazione non indicata · Novi list, riproduzione digitale dLib.si",
+    "date": "9 dicembre 1954 · pagina a stampa 4",
+    "origin": "Novi list, 9 dicembre 1954, p. 4 del PDF. Cronaca contemporanea in sloveno: riferisce la nomina di un’insegnante per i bambini profughi. Non dà il nome della maestra e non è un registro di classe.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-4e5d690188c24e": {
+    "title": "«Con le nostre misere, ma pur tanto gentili possibilità»",
+    "url": "https://archiviodistatotrieste.it/avvisi/giornata-del-ricordo-2023-con-le-nostre-misere-ma-pur-tanto-gentili-possibilita-mostra-fotografica-2/",
+    "by": "Archivio di Stato di Trieste",
+    "date": "2023",
+    "origin": "Mostra di tredici fotografie del Commissariato generale del governo per il territorio di Trieste, da Padriciano e Villa Carsia, 1962–1966.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-30e68efc975b37": {
+    "title": "Ricerche sui profughi dei territori italiani ceduti all’ex Jugoslavia",
+    "url": "https://archiviodistatotrieste.it/servizi/guida-alle-ricerche/ricerche-sui-profughi-dei-territori-italiani-ceduti-allex-jugoslavia/",
+    "by": "Archivio di Stato di Trieste",
+    "date": "Guida senza data, consultata il 3 dicembre 2026",
+    "origin": "Descrive sedi e tipologie dei fondi utili per verificare residenze nei campi. Non attesta la famiglia di Melon.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-3c0df7c8099757": {
+    "title": "Presentato in sede il libro di Luciana Melon · Il berrettino rosso",
+    "url": "https://www.associazionedellecomunitaistriane.it/vocegiuliana/archivio2017/368.pdf#page=6",
+    "by": "Alessandra Norbedo · La nuova Voce Giuliana",
+    "date": "16 dicembre 2017 · pp. 6–7",
+    "origin": "Fonte biografica e bibliografica. Riferisce il soggiorno di Melon e descrive la mappa inclusa nel suo volume.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-67b2e754022c9d": {
+    "title": "Luciana · Odòs",
+    "url": "https://www.odos.cloud/index.php/chi-siamo/344-luciana.html",
+    "by": "Odòs",
+    "date": "Pagina senza data, consultata il 3 dicembre 2026",
+    "origin": "Profilo biografico di una collaboratrice. Fonte secondaria rispetto alla fotografia e al libro dell’autrice.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-38da7e62e10210": {
+    "title": "La fotografia di Luciana Melon · Voce Giuliana, p. 7",
+    "url": "https://www.associazionedellecomunitaistriane.it/vocegiuliana/archivio2017/368.pdf#page=7",
+    "by": "Alessandra Norbedo · La nuova Voce Giuliana, Associazione delle Comunità Istriane",
+    "date": "16 dicembre 2017 · pp. 6–7",
+    "origin": "Didascalia della fotografia a p. 7 dell’edizione 368 (2017). Identifica Melon a Padriciano nel marzo 1956, a un anno e mezzo. Fotografo e provenienza non dichiarati.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-6ad40b04b941a1": {
+    "title": "Zvonimir Radolović · Vratili su me kući jer sam bio maloljetan",
+    "url": "https://www.memoryofnations.eu/hr/radolovic-zvonimir-1948?clipId=49820",
+    "by": "Zvonimir Radolović · Iron Curtain Stories, Post Bellum",
+    "date": "Intervista registrata a Marzana il 1° agosto 2013 · clip 49820",
+    "origin": "Trascrizione croata del clip di 3 min 13 s. L’intera intervista dura 46 min 51 s e richiede l’accesso registrato. È una testimonianza orale, non un documento amministrativo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-30859b54b6688f": {
+    "title": "Zvonimir Radolović · I was sent back home as I was underage",
+    "url": "https://www.memoryofnations.eu/en/radolovic-zvonimir-1948?clipId=49820",
+    "by": "Iron Curtain Stories · Post Bellum",
+    "date": "Traduzione inglese online, consultata il 3 dicembre 2026",
+    "origin": "Versione di lettura della testimonianza croata. Alcuni passaggi sono esitanti o trascritti come incerti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-76e2fd86cb74af": {
+    "title": "Legge 8 marzo 1975, n. 39",
+    "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=075U0039&atto.dataPubblicazioneGazzetta=1975-03-10&bloccoAggiornamentoBreadCrumb=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=vigente&title=lbl.dettaglioAtto",
+    "by": "Repubblica italiana · Normattiva",
+    "date": "Gazzetta Ufficiale n. 67, 10 marzo 1975",
+    "origin": "L’articolo 1 fissa a diciotto anni la maggiore età sostituendo l’articolo 2 del codice civile.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4339cc6afb96a5": {
+    "title": "Documentazione per l’Assemblea · maggiore età",
+    "url": "https://documenti.camera.it/leg15/dossier/testi/AC0234B.htm",
+    "by": "Camera dei deputati",
+    "date": "Dossier parlamentare",
+    "origin": "Dichiara che la maggiore età in Italia era fissata a ventun anni fino al 1975.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ab6c2b0666efe3": {
+    "title": "Relazione sull’attività dell’AAI · esercizio 1967, p. 13",
+    "url": "https://www.senato.it/service/PDF/PDFServer/DF/314303.pdf#page=12",
+    "by": "Amministrazione per le attività assistenziali italiane e internazionali · Senato della Repubblica",
+    "date": "Relazione sull’esercizio 1967, annessa allo stato di previsione del Ministero dell’interno per l’esercizio 1969",
+    "origin": "P. 13 (PDF p. 12), §§ 18–19: chiama Padriciano centro di «primo asilo» e smistamento per stranieri richiedenti asilo. Il rapporto descrive il funzionamento complessivo dei centri AAI e non documenta il caso di Radolović, arrivato l’anno prima.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-24ddc1c54b2769": {
+    "title": "Museo C.R.P. di Padriciano · Come raggiungerci",
+    "url": "https://www.padriciano.org/come-raggiungerci/",
+    "by": "Museo C.R.P. di Padriciano",
+    "date": "",
+    "origin": "Il museo indica l’indirizzo e la strada provinciale tra Opicina e Basovizza.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1b93e46d9e73a0": {
+    "title": "La Mostra · Museo C.R.P. di Padriciano",
+    "url": "https://www.padriciano.org/la-mostra/",
+    "by": "Museo C.R.P. di Padriciano · Unione degli Istriani",
+    "date": "Pagina senza data, consultata il 3 dicembre 2026",
+    "origin": "Descrive planimetrie d’archivio, progetti di baracche, masserizie e marche di proprietà. Non identifica online ogni singolo elaborato o mobile.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-d45c7a01e7e8a1": {
+    "title": "TESORI. Memorie ritrovate, memorie conservate",
+    "url": "https://www.irci.it/irci/index.php/it/notizie/194-tesori-memorie-ritrovate-memorie-conservate",
+    "by": "Istituto Regionale per la Cultura Istriano-fiumano-dalmata",
+    "date": "Mostra 5 agosto–30 ottobre 2022",
+    "origin": "Descrive le masserizie come oggetti domestici e di lavoro depositati nel Porto vecchio e conservati dall’IRCI. Non attribuisce a ogni oggetto un passaggio per Padriciano.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-7b2b8d7d992a92": {
+    "title": "Padriciano · Atlante dei centri di raccolta dei profughi istriani, giuliani, dalmati",
+    "url": "https://www.reteparri.it/esodiprofuganzeww2/singolo-campo/?ricerca=27",
+    "by": "Enrico Miletto · Istituto nazionale Ferruccio Parri",
+    "date": "Scheda online senza data, consultata il 3 dicembre 2026",
+    "origin": "Scheda di ricerca secondaria che riassume l’attività del centro fra il 1948 e il 1980 e cita fonti archivistiche e bibliografia. AST, Commissariato del Governo, Gabinetto, busta 7: nota del questore Carmelo Marzano al Commissario generale, 20 novembre 1954. La scheda non riproduce il documento originale.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-3c7d5260f51da7": {
+    "title": "Biblioteca · archivi documentali e fondi",
+    "url": "https://www.irci.it/irci/index.php/it/biblioteca",
+    "by": "Istituto Regionale per la Cultura Istriano-fiumano-dalmata",
+    "date": "Pagina senza data, consultata il 3 dicembre 2026",
+    "origin": "Descrive il fondo del Comitato di liberazione dell’Istria, con dichiarazioni giurate e schede nominative di esuli. L’accesso diretto avviene su appuntamento.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
@@ -4286,6 +4625,194 @@ const researchDocuments = [
     "link": "Apri la fonte",
     "localizedBy": true
   },
+  "ricerca-94afe58f1452a3": {
+    "title": "«Semo stadi sai contenti de sentir le vostre vosi». Emigrazione e comunicazione: il caso di una famiglia triestina emigrata in Australia",
+    "url": "https://www.openstarts.units.it/server/api/core/bitstreams/a659898e-78ef-4d8c-9425-07a52154f8b5/content#page=3",
+    "by": "Aleksej Kalc",
+    "date": "Qualestoria, 1, giugno 2007 · pp. 15–17",
+    "origin": "Percorso dei coniugi, nascita delle figlie e provenienza della corrispondenza conservata a Trieste. La nota 6 identifica l’archivio privato e ringrazia Kristina Kovačič per aver ordinato e messo a disposizione il materiale.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b09070142bd016": {
+    "title": "«Semo stadi sai contenti de sentir le vostre vosi». Emigrazione e comunicazione: il caso di una famiglia triestina emigrata in Australia",
+    "url": "https://www.openstarts.units.it/server/api/core/bitstreams/a659898e-78ef-4d8c-9425-07a52154f8b5/content#page=10",
+    "by": "Aleksej Kalc",
+    "date": "Qualestoria, 1, giugno 2007 · pp. 21–23, nota 13",
+    "origin": "La pagina 22 accosta la lettera del 28 marzo 1963 alla trascrizione del nastro 2 del 2 novembre 1962. La nota 10 a pagina 21 distingue la spedizione delle lettere da quella delle bobine.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-fac0b4bb44513a": {
+    "title": "«Semo stadi sai contenti de sentir le vostre vosi». Emigrazione e comunicazione: il caso di una famiglia triestina emigrata in Australia",
+    "url": "https://www.openstarts.units.it/server/api/core/bitstreams/a659898e-78ef-4d8c-9425-07a52154f8b5/content#page=12",
+    "by": "Aleksej Kalc",
+    "date": "Qualestoria, 1, giugno 2007 · pp. 23–24, nota 15",
+    "origin": "Kalc ricostruisce l’arrivo del magnetofono Geloso attraverso la lettera di Lina al suocero e al cognato. La pagina riporta anche il prezzo dell’apparecchio.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4aa3934546819f": {
+    "title": "«Semo stadi sai contenti de sentir le vostre vosi». Emigrazione e comunicazione: il caso di una famiglia triestina emigrata in Australia",
+    "url": "https://www.openstarts.units.it/server/api/core/bitstreams/a659898e-78ef-4d8c-9425-07a52154f8b5/content#page=18",
+    "by": "Aleksej Kalc",
+    "date": "Qualestoria, 1, giugno 2007 · p. 30",
+    "origin": "Le registrazioni permettono di seguire come Lina, Berto e le figlie si dividevano il lavoro in casa, anche durante i mesi di disoccupazione di Berto nel 1967.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-3dc1c19fa66038": {
+    "title": "Pisma in magnetofonski trakovi kot komunikacijska sredstva in viri za preučevanje izseljevanja. Primer tržaške družine v Avstraliji",
+    "url": "https://ojs.zrc-sazu.si/twohomelands/article/view/12228",
+    "by": "Aleksej Kalc",
+    "date": "Dve domovini / Two Homelands, 20 (2004)",
+    "origin": "Nello studio in sloveno Kalc descrive oltre cento lettere e circa trentacinque ore di registrazioni conservate a Trieste. Il conteggio riguarda i materiali arrivati dall’Australia e rimasti in quella casa.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-42c02902d3e386": {
+    "title": "“In This Way We Can Feel Closer”: Audio Letters between Australia and Trieste/Trst",
+    "url": "https://shs.zgodovinsko-drustvo-kovacic.si/sites/default/files/shs2015-1web_dlib.pdf#page=203",
+    "by": "Aleksej Kalc",
+    "date": "Studia Historica Slovenica, 15/1 (2015), pp. 201–220",
+    "origin": "Studio in inglese dello stesso autore sull’archivio familiare. La pagina 204 distingue le figlie partite dall’Italia dalla terza, nata ad Adelaide. Le pagine 217–218 discutono l’uso delle lingue.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f560756224e4e1": {
+    "title": "«Semo stadi sai contenti de sentir le vostre vosi». Emigrazione e comunicazione: il caso di una famiglia triestina emigrata in Australia",
+    "url": "https://www.openstarts.units.it/server/api/core/bitstreams/a659898e-78ef-4d8c-9425-07a52154f8b5/content#page=13",
+    "by": "Aleksej Kalc",
+    "date": "Qualestoria, 1, giugno 2007 · p. 25, nota 18",
+    "origin": "Kalc cita l’annuncio da Adelaide del 4 luglio 1963 e spiega che i ritardi postali potevano invertire l’ordine di arrivo delle registrazioni.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-8e4bb51986ac70": {
+    "title": "Interventi nel Giorno del Ricordo 2025",
+    "url": "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32",
+    "by": "Presidenza della Repubblica",
+    "date": "10 febbraio 2025",
+    "origin": "Testimonianza in prima persona di Giulio Marongiu, pp. 31–32 a stampa (PDF pp. 32–33). Racconta l’imbarco sulla Toscana, il passaggio a Venezia, la Sardegna, Alghero, Fertilia e il ritorno sul Klizia. La testimonianza non indica l’anno assoluto della partenza da Pola.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-06f9a831db344a": {
+    "title": "Celebrazione del “Giorno del Ricordo”",
+    "url": "https://www.quirinale.it/it/video/celebrazione-giorno-ricordo",
+    "by": "Presidenza della Repubblica",
+    "date": "10 febbraio 2025",
+    "origin": "Pagina ufficiale del Quirinale; collega alla registrazione integrale della cerimonia sul canale istituzionale YouTube.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-d154a7d0d32474": {
+    "title": "Celebrazione del “Giorno del Ricordo”",
+    "url": "https://www.youtube.com/watch?v=3cNzK76uUGY",
+    "by": "Canale YouTube della Presidenza della Repubblica",
+    "date": "10 febbraio 2025",
+    "origin": "Ripresa integrale della cerimonia, in italiano. Marongiu interviene dal minuto 37:56 al 40:33. Il testo a stampa è alle pagine 31–32 del volume del Quirinale.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-0e38a3843113df": {
+    "title": "La storia di Giulio Marongiu, esule d’Istria a 8 anni",
+    "url": "https://www.tv2000.it/dibuonmattino/video/la-storia-di-giulio-marongiu-esule-distria-a-8-anni/",
+    "by": "TV2000 · Di buon mattino",
+    "date": "27 novembre 2024",
+    "origin": "Intervista in italiano a Giulio Marongiu e al regista Igor Biddau. Marongiu racconta il viaggio da bambino, la sistemazione in Sardegna, il lavoro di gruista e il ritorno a Pola.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-9b74cad4882f8b": {
+    "title": "Intervista a Giulio Marongiu e Igor Biddau",
+    "url": "https://www.youtube.com/watch?v=RfL90KxNNPw",
+    "by": "Canale YouTube di TV2000",
+    "date": "27 novembre 2024",
+    "origin": "Registrazione dell’intervista Di Buon Mattino, durata indicata 17 min 44 s. I momenti selezionati riprendono il racconto di Marongiu, non le parole del regista.",
+    "link": "Apri la fonte",
+    "localizedBy": true,
+    "player": {
+      "title": "La storia di Giulio Marongiu tra Pola e Fertilia",
+      "credit": "TV2000, Di Buon Mattino · intervista in italiano a Giulio Marongiu e Igor Biddau · 27 novembre 2024 · 17 min 44 s.",
+      "audioOnly": false,
+      "url": "https://www.youtube-nocookie.com/embed/RfL90KxNNPw?playsinline=1&rel=0",
+      "chapters": [
+        {
+          "seconds": 60,
+          "label": "Da bambini non capivano la gravità della partenza"
+        },
+        {
+          "seconds": 122,
+          "label": "L’arrivo a Venezia e i letti nella caserma"
+        },
+        {
+          "seconds": 259,
+          "label": "Lingue e nuovi vicini a Fertilia"
+        },
+        {
+          "seconds": 767,
+          "label": "Riconosce la baia tornando a Pola"
+        }
+      ]
+    }
+  },
+  "ricerca-1b3a61185ce650": {
+    "title": "RITORNO ALLA TERRA DEI PADRI",
+    "url": "https://www.arcipelagoadriatico.it/wp-content/uploads/2023/07/IL-DALMATA-digitale-n.120b-giugno-2023.pdf#page=19",
+    "by": "Il Dalmata",
+    "date": "19 giugno 2023",
+    "origin": "A p. 19 il periodico annuncia la partenza del Klizia da Alghero il 30 luglio, riproduce una carta delle tappe e colloca nel 1946 la partenza di Marongiu da Pola. È una fonte associativa del 2023, non un documento contemporaneo alla partenza familiare.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-33cd4423b29fae": {
+    "title": "Klizia, l’imbarcazione del Ritorno alla Terra dei Padri, sta per arrivare in Istria",
+    "url": "https://www.anvgd.it/klizia-limbarcazione-del-ritorno-alla-terra-dei-padri-sta-per-arrivare-in-istria/",
+    "by": "ANVGD",
+    "date": "settembre 2023",
+    "origin": "Cronaca dell’itinerario in corso: il Klizia era partito da Alghero il 30 luglio; Giulio Marongiu ne era proprietario e comandante, con il figlio Federico nell’equipaggio. L’articolo descrive l’arrivo previsto in Istria e la successiva tappa a Pola.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-56e461391a9f83": {
+    "title": "“Rotta 230°. Ritorno alla Terra dei Padri”, sulle tracce dell'esodo giuliano dalmata",
+    "url": "https://www.raicultura.it/raicultura/articoli/2024/10/Rotta-230-Ritorno-alla-Terra-dei-Padri-sulle-tracce-dellesodo-giuliano-dalmata-5839773e-5a5e-4d56-8aca-8942973b7347.html",
+    "by": "Rai Cultura",
+    "date": "ottobre 2024",
+    "origin": "Scheda Rai del docufilm di Igor Biddau. Distingue la traversata del 1948, da Chioggia a Fertilia con 13 pescherecci e 53 famiglie, dal viaggio di ritorno del Klizia da Alghero a Pola.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-900e6ef98ca3f9": {
+    "title": "A Gorizia Capitale Europea della Cultura, generazioni a confronto per una nuova frontiera adriatica",
+    "url": "https://www.anvgd.it/a-gorizia-capitale-europea-della-cultura-generazioni-a-confronto-per-una-nuova-frontiera-adriatica/",
+    "by": "ANVGD",
+    "date": "8–10 maggio 2025",
+    "origin": "Programma della tre giorni: colloca la proiezione del documentario Rai al Kinemax la mattina successiva agli incontri dell’8 maggio, cioè venerdì 9 maggio; non indica l’ora effettiva di inizio.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-ae2866cbf2087f": {
+    "title": "Identità oltre i confini: generazioni a confronto per una nuova Frontiera Adriatica",
+    "url": "https://www.anvgd.it/identita-oltre-i-confini-generazioni-a-confronto-per-una-nuova-frontiera-adriatica/",
+    "by": "ANVGD",
+    "date": "12 maggio 2025",
+    "origin": "Resoconto ANVGD della tre giorni a Gorizia. Identifica la tavola rotonda conclusiva del 10 maggio con il titolo «Identità oltre i confini»; è distinta dalla proiezione al Kinemax del giorno precedente.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-9527cb5b163a31": {
+    "title": "Mattarella conferisce a Giulio Marongiu il titolo di Commendatore: un onore per tutta Fertilia",
+    "url": "https://fertilia.org/blog/2026/01/16/mattarella-conferisce-a-giulio-marongiu-il-titolo-di-commendatore-un-onore-per-tutta-fertilia/",
+    "by": "Rossana Kucich, Associazione Egea – Una Luce sulla Memoria",
+    "date": "16 gennaio 2026",
+    "origin": "Annuncio dell’associazione locale sull’onorificenza. La pagina colloca la partenza sulla Toscana nel febbraio 1947 e il ritorno dopo 77 anni; la trascrizione del Quirinale non dà il mese o l’anno assoluto.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-f2a0597839d6ec": {
+    "title": "Conferimento di onorificenze dell’Ordine «Al merito della Repubblica italiana»",
+    "url": "https://www.gazzettaufficiale.it/do/gazzetta/downloadPdf?dataPubblicazioneGazzetta=20260402&edizione=0&estensione=pdf&home=true&numeroGazzetta=77&numeroSupplemento=12&progressivo=0&tipoSerie=SG&tipoSupplemento=SO#page=5",
+    "by": "Segretariato Generale della Presidenza della Repubblica",
+    "date": "2 aprile 2026",
+    "origin": "Supplemento ordinario n. 12 alla Gazzetta Ufficiale, Serie generale n. 77, p. 1. Nella categoria «Commendatore» sono riportati Giulio Marongiu, Pola, 13 agosto 1938 e il decreto del 18 dicembre 2025.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
   "ricerca-911c0cca683690": {
     "title": "Ricordiamoli · Ave Maria Vodopia",
     "url": "https://bpb-ca-c1.wpmucdn.com/sites.uoguelph.ca/dist/d/120/files/2020/10/Boletin-163-September-2015.pdf#page=14",
@@ -4363,6 +4890,332 @@ const researchDocuments = [
     "by": "IstriaNet · Institut Adriatique de Sušak",
     "date": "Censimento del 1945, volume del 1946, tabella online del 2010 aggiornata nel 2024",
     "origin": "Tavola pubblicata da IstriaNet sulla base del Cadastre national de l’Istrie del 1946, pp. 208–209 secondo la scheda. Sotto Jesenovik la tabella elenca a Paroni due famiglie Soldatić, con le varianti Soldati e Soldatich. I soli cognomi non identificano la famiglia di Gina.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-87426443830d4f": {
+    "title": "Trieste, Narodni dom – Hotel Balkan, Max Fabiani, 1901–1904",
+    "url": "https://www.architetti.san.beniculturali.it/web/architetti/progetti/scheda-progetti?articleId=232906&groupId=10304&p_p_id=56_INSTANCE_hIz4&p_p_lifecycle=1&p_p_state=normal&viewMode=normal",
+    "by": "Ministero della Cultura · Portale Architetti",
+    "date": "Scheda di progetto consultata il 3 dicembre 2026",
+    "origin": "Registra l’autore, l’intervallo 1901–1904, il programma polifunzionale e gli oggetti digitali del progetto.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-30b50a6eca154d": {
+    "title": "Il Narodni dom di Trieste (1904–1920) · mostra ND110",
+    "url": "https://www.cizerouno.it/narodnidom/it/la-mostra/il-narodni-dom-di-trieste-1904-1920/",
+    "by": "Cizerouno · Slovenski klub · Biblioteca Nazionale Slovena e degli Studi",
+    "date": "Mostra digitale consultata il 3 dicembre 2026",
+    "origin": "Rimanda alle tavole dell’Archivio Tecnico Disegni del Comune di Trieste e documenta la scelta del lotto e il costo del terreno.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-d4fb75e7907f63": {
+    "title": "Un edificio all’avanguardia",
+    "url": "https://www.cizerouno.it/narodnidom/it/un-edificio-allavanguardia/",
+    "by": "Cizerouno · mostra ND110",
+    "date": "Mostra digitale consultata il 3 dicembre 2026",
+    "origin": "Descrive la doppia scala, la sala teatrale, il lucernario e la distribuzione di hotel e appartamenti sulla base dei disegni comunali.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-05ab8e521c4bd8": {
+    "title": "Narodni dom v Trstu 1920–2020 · skupna priloga",
+    "url": "https://www.primorski.eu/binrepository/priloga-nd-low_190898_20200714163340.pdf#page=6",
+    "by": "Primorski dnevnik e Primorske novice · contributi di Veronika Rupnik Ženko e Matejka Fajdiga",
+    "date": "11 luglio 2020 · p. 7 della numerazione stampata",
+    "origin": "Racconta la raccolta di inviti e manifesti della Tomajska knjižnica, oggi conservata alla Škofijska gimnazija Vipava; presenta attività, associazioni e feste ospitate nel palazzo.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-fd5745817d42aa": {
+    "title": "Pričevanje – Boris Pahor, 6-letni očividec, 106-letni pisatelj",
+    "url": "https://www.primorski.eu/binrepository/priloga-nd-low_190898_20200714163340.pdf#page=3",
+    "by": "Boris Pahor, intervistato da Poljanka Dolhar · Primorski dnevnik e Primorske novice",
+    "date": "11 luglio 2020 · supplemento del centenario, p. 5 stampata",
+    "origin": "Intervista in sloveno pubblicata alla vigilia del centenario: ricorda Škorklja, le scintille come lucciole, la sorella, il Caffè Fabris e le feste per bambini al Narodni dom.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-244e71fd9cd0e6": {
+    "title": "Narodni dom v Trstu · SLOGI;IK-0001236",
+    "url": "https://museums.si/sl-si/Domov/Zbirke/Predmet?id=485792",
+    "by": "Slovenski gledališki inštitut · Museums.SI",
+    "date": "Fotografia anteriore a luglio 1920; scheda consultata il 3 dicembre 2026",
+    "origin": "Il catalogo identifica il soggetto, la tecnica, la misura e l’ID SLOGI;IK-0001236. Non riporta una licenza di riuso: la fotografia resta collegata, non incorporata.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-660dc4db845556": {
+    "title": "Multicultural Cities of the Habsburg Empire, 1880–1914: Imagined Communities and Conflictual Encounters",
+    "url": "https://www.degruyterbrill.com/document/doi/10.1515/9789633862902-010/pdf?licenseType=open-access#page=49",
+    "by": "Catherine Horel · Central European University Press",
+    "date": "2023 · pp. 368–369",
+    "origin": "Studio in inglese che collega il progetto della banca slovena, la collaborazione Fabiani–Wagner, l’uso del palazzo e il conflitto nazionale a Trieste.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-8ef88406715a2d": {
+    "title": "100. obletnica požiga in slovesna vrnitev Narodnega doma v Trstu",
+    "url": "https://www.gov.si/novice/2020-07-13-100-obletnica-poziga-in-slovesna-vrnitev-narodnega-doma-v-trstu-slovenski-narodni-skupnosti-v-italiji/",
+    "by": "Protocollo della Repubblica di Slovenia · GOV.SI",
+    "date": "13 luglio 2020",
+    "origin": "Resoconto ufficiale dell’incontro Mattarella–Pahor, della firma in Prefettura, delle due onorificenze a Pahor e della visita alla mostra.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-fcc7d35eb6c019": {
+    "title": "Protocollo d’intesa sulla restituzione alla minoranza linguistica slovena dell’edificio di via Filzi 14",
+    "url": "https://www.interno.gov.it/sites/default/files/2020-07/protocollo_nd.pdf#page=1",
+    "by": "Ministero dell’Interno e sette altri firmatari istituzionali e associativi",
+    "date": "Firmato a Trieste il 13 luglio 2020 · p. 1",
+    "origin": "Il protocollo registra che l’edificio era di proprietà dell’Università dal 1981 e avvia l’iter per il trasferimento; non è l’atto che trasferisce il titolo.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-e671b8b2829540": {
+    "title": "Legge 3 dicembre 2021, n. 205 · articolo 8",
+    "url": "https://www.gazzettaufficiale.it/eli/gu/2021/12/07/291/sg/pdf#page=38",
+    "by": "Repubblica italiana · Gazzetta Ufficiale",
+    "date": "Promulgata il 3 dicembre 2021; Gazzetta Ufficiale n. 291 del 7 dicembre; in vigore dall’8 dicembre 2021 · p. 35 stampata",
+    "origin": "L’articolo 8 modifica l’articolo 19 della legge n. 38/2001: dispone il trasferimento gratuito della proprietà alla Fondazione e affida a un’intesa la gestione della transizione degli spazi.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-8e531cb3d833a7": {
+    "title": "Il Presidente della Repubblica Mattarella a Trieste per la firma del trasferimento del Narodni Dom",
+    "url": "https://www.interno.gov.it/it/notizie/presidente-repubblica-mattarella-trieste-firma-trasferimento-narodni-dom",
+    "by": "Ministero dell’Interno",
+    "date": "28 marzo 2022",
+    "origin": "Conferma la firma del contratto gratuito di trasferimento da parte del rettore Roberto Di Lenarda e del presidente della Fondazione Rado Race.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-d7454caad96b89": {
+    "title": "Bilancio di esercizio unico 2021 · atti sul Narodni dom",
+    "url": "https://www.units.it/ateneo/bilanci/bilancio_esercizio_unico_2021.pdf#page=7",
+    "by": "Università degli Studi di Trieste",
+    "date": "Relazione 2021, p. 7; pubblicata nel 2022",
+    "origin": "Riferisce che nel marzo 2022 furono firmati il trasferimento e un comodato gratuito decennale per l’uso universitario fino al completamento della sede di Gregoretti 2.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-693398b164d71d": {
+    "title": "Sede della SSLMIT · via Fabio Filzi 14",
+    "url": "https://iuslit.units.it/it/content/sede-della-sezione-studi-lingue-moderne-interpreti-e-traduttori-sslmit",
+    "by": "Università degli Studi di Trieste · Dipartimento IUSLIT",
+    "date": "Pagina istituzionale consultata il 3 dicembre 2026",
+    "origin": "La pagina attuale indica via Fabio Filzi 14 come sede della Scuola di Lingue Moderne per Interpreti e Traduttori.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-8891d555e28f92": {
+    "title": "Narodni dom Trst · spazi della Biblioteca Nazionale Slovena e degli Studi",
+    "url": "https://knjiznica.it/it/narodni-dom-trst/",
+    "by": "Biblioteca Nazionale Slovena e degli Studi (NŠK)",
+    "date": "Pagina istituzionale consultata il 3 dicembre 2026",
+    "origin": "La pagina ricorda l’apertura dell’infopoint nel 2004 e della sala conferenze nel 2006; documenta l’uso degli spazi della biblioteca nel palazzo.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-2175449f0ce406": {
+    "title": "Dossier n. 465 · articolo 8, tutela della minoranza linguistica slovena",
+    "url": "https://www.senato.it/service/PDF/PDFServer/BGT/01315077.pdf#page=39",
+    "by": "Senato della Repubblica · Ufficio dossier",
+    "date": "XVIII legislatura · 2021 · p. 39",
+    "origin": "Ricostruisce la cornice della legge n. 38/2001, riferisce che alcuni spazi al piano terra erano già a disposizione della Biblioteca Nazionale Slovena e riassume la transizione prevista dalla legge del 2021.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-7700d0ab64b852": {
+    "title": "Fabiani, Maks (1865–1962)",
+    "url": "https://www.slovenska-biografija.si/oseba/sbi1008460/",
+    "by": "Verena Koršič · Slovenska biografija · Primorski slovenski biografski leksikon",
+    "date": "Voce originaria del 1977; edizione digitale 2013, consultata il 3 dicembre 2026",
+    "origin": "Fonte per nascita e morte, studi a Vienna, collaborazione con Otto Wagner, dottorato e incarico nell’ufficio di ricostruzione di Gorizia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-bb4bb41ac7e8da": {
+    "title": "Fabbricato di Via Filzi 14, ex Hotel Balkan",
+    "url": "https://beniculturali.comune.trieste.it/architettura/?s_id=366227",
+    "by": "Comune di Trieste · Musei Civici",
+    "date": "Catalogo civico compilato nel 2005; consultato il 3 dicembre 2026",
+    "origin": "Scheda di edificio per le trasformazioni successive all’incendio, il restauro del 1927 e l’uso universitario; la data di proprietà universitaria qui riportata è in contrasto con gli atti del 1981 ed è pertanto esclusa dalla cronologia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4b29f25c2ddebf": {
+    "title": "Narodni dom Trst",
+    "url": "https://www.kamra.si/it/elemento-multimediale/narodni-dom-trst/",
+    "by": "Fotografo non indicato · Fondo OZE NŠK, Trieste",
+    "date": "1904–1920 (as listed by Kamra)",
+    "origin": "OZE NŠK, Trieste · Kamra, CC BY-NC",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-6c95cf44b650f5": {
+    "title": "Braća Brkan",
+    "url": "https://www.gkzd.hr/zadaretro/fotografija/bra%C4%87a-brkan",
+    "by": "Gradska knjižnica Zadar · Zadaretro",
+    "date": "Scheda online, consultata il 3 dicembre 2026",
+    "origin": "Fonte locale per il ritorno dei fratelli a Zara, il lavoro di Ante nell’amministrazione comunale e le fotografie di Varoš, compresa Kovačka ulica prima del 1950. La data di nascita riportata qui differisce da quella dell’HBL e di ULUPUH.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-f224eff0fcaf49": {
+    "title": "Povijest Tržnice",
+    "url": "https://www.trznicazadar.hr/hr/povijest",
+    "by": "Tržnica Zadar",
+    "date": "Pagina istituzionale online, consultata il 3 dicembre 2026",
+    "origin": "Descrive il trasferimento temporaneo del mercato a Pet bunara, la sistemazione dell’area attuale da parte di Josip Budak nel 1952 e le 46 fotografie di Brkan sul mercato, datate 1953–1981.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-68397c14f55f82": {
+    "title": "Zbirka negativa Ante Brkana",
+    "url": "https://nmz.hr/hr/zbirke/zbirka-negativa-ante-brkana,6.html",
+    "by": "Narodni muzej Zadar · Galerija umjetnina",
+    "date": "Catalogo online, consultato il 3 dicembre 2026",
+    "origin": "Descrive l’acquisizione nel 1995 di circa 30.000 negativi realizzati da Brkan durante il suo lavoro al Narodni list e indica il periodo 1958–1983.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-623967390f82c2": {
+    "title": "Brkan na tržnici",
+    "url": "https://zadarskilist.novilist.hr/novosti/brkan-na-trznici/",
+    "by": "Irena Jurjević · Zadarski list",
+    "date": "19 dicembre 2008",
+    "origin": "Resoconto coevo: 46 fotografie documentarie del 1953–1981 esposte alla Gradska loža fino al 15 gennaio 2009; l’articolo riferisce che la mostra era stata inaugurata il 19 dicembre 2008.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-592c7332c90538": {
+    "title": "Kultura stanovanja u Zadru 1950-ih godina u kontekstu afirmacije modernizma",
+    "url": "https://hrcak.srce.hr/file/282027",
+    "by": "Jasna Galjer e Anđela Galić · Ars Adriatica",
+    "date": "2017 · vol. 7, pp. 313–328",
+    "origin": "Le figure 10 (p. 322 a stampa; p. 9 del PDF) e 13 (p. 323; p. 10 del PDF) riproducono fotografie attribuite ad A. Brkan. La prima didascalia cita Mate Gubiša, Glas Zadra, 28 agosto 1954, p. 1; la seconda identifica un condominio per i lavoratori Bagat progettato da Igor Skopin e il testo lo data al 1953–1954. La figura 14, p. 324, mostra il grattacielo del 1962, distinto da quel condominio.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-2ec82cac3fa3c1": {
+    "title": "Zbirka fotografija, HR-DAZD-385, inventar 5.8.161",
+    "url": "https://www.dazd.hr/attachment/preview/5c657ccdc3bab/dazd-385-zbirka-fotografija.pdf#page=211",
+    "by": "Državni arhiv u Zadru",
+    "date": "Inventario online, PDF p. 211 (stampa p. 213), consultato il 3 dicembre 2026",
+    "origin": "Scheda 5.8.161: Ante Brkan, Devastirana i oštećena kuća Politeo; positivo in bianco e nero, 29,5 × 40 cm, datato 1952 e localizzato a Partizanski put. Trascrive sul verso il timbro dell’atelier di Brkan, Varoška 4. La data è quella attribuita in inventario; non è indicato il giorno dello scatto.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-f6bdd7791d47e5": {
+    "title": "Zbirka fotografija, HR-DAZD-385, inventari 5.8.163–164a",
+    "url": "https://www.dazd.hr/attachment/preview/5c657ccdc3bab/dazd-385-zbirka-fotografija.pdf#page=212",
+    "by": "Državni arhiv u Zadru",
+    "date": "Inventario online, PDF p. 212 (stampa p. 214), consultato il 3 dicembre 2026",
+    "origin": "Scheda 5.8.163: Ante Brkan, Obnovljena kuća Politeo, datata 1954. Le schede 5.8.164 e 5.8.164a, datate 1955, riguardano la costruzione dell’isolato residenziale in via XIX Divizije e due fasi dell’edificio n. 2. Le date e i titoli sono quelli trascritti nell’inventario.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-a0b2e2bddeda71": {
+    "title": "Kultura stanovanja u Zadru 1950-ih godina, fig. 10",
+    "url": "https://hrcak.srce.hr/file/282027#page=9",
+    "by": "Jasna Galjer e Anđela Galić · Ars Adriatica",
+    "date": "2017 · fig. 10, p. 322 a stampa / PDF p. 9",
+    "origin": "PDF p. 9; didascalia della figura 10 sul plastico della Branimirova obala. Cita Mate Gubiša, Glas Zadra, 28 agosto 1954, p. 1; il giorno dello scatto non è noto.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-8ee3499ab3ee80": {
+    "title": "Kultura stanovanja u Zadru 1950-ih godina, fig. 13",
+    "url": "https://hrcak.srce.hr/file/282027#page=10",
+    "by": "Jasna Galjer e Anđela Galić · Ars Adriatica",
+    "date": "2017 · fig. 13, p. 323 a stampa / PDF p. 10",
+    "origin": "PDF p. 10; didascalia identifica il condominio per i lavoratori Vlado Bagat, progettato da Igor Skopin, distinto dal grattacielo del 1962 della figura 14.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-8dbb936d3eb894": {
+    "title": "BRKAN, Ante",
+    "url": "https://hbl.lzmk.hr/clanak/brkan-ante",
+    "by": "Zdenko Šenoa · Hrvatski biografski leksikon, Leksikografski zavod Miroslav Krleža",
+    "date": "Voce biografica online, consultata il 3 dicembre 2026",
+    "origin": "Riporta la nascita a Veliki Jadrč il 9 settembre 1918, gli studi a Messina, le prime mostre dal 1935, il lavoro per il Narodni list dal 1958 al 1983 e la documentazione del dopoguerra a Zara.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-d17b3c21e23700": {
+    "title": "Brkan Ante",
+    "url": "https://ulupuh.hr/clanovi/brkan-ante/",
+    "by": "ULUPUH · Hrvatska udruga likovnih umjetnika primijenjenih umjetnosti",
+    "date": "Profilo online, consultato il 3 dicembre 2026",
+    "origin": "Conferma gli studi a Messina, l’atelier del 1951, il lavoro al Narodni list, il reportage sulle distruzioni e la ricostruzione e la data di morte del 2004.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-d62ee09db64f5d": {
+    "title": "Ante Brkan, umjetnički fotograf, Ekscelencija FIAP-a: Pripadam obitelji koja se nikada nije predavala",
+    "url": "https://ezadar.net.hr/ostalo/intervjui/995495/ante-brkan-umjetnicki-fotografo-ekscelencija-fiap-a-pripadam-obitelji-koja-se-nikada-nije-predavala/",
+    "by": "Tomislav Marijan Bilosnić · eZadar",
+    "date": "Intervista raccolta a fine ottobre 1999; ripubblicata il 13 settembre 2018",
+    "origin": "Intervista in prima persona. Brkan contrappone i doveri del fotoreporter al lavoro della fotografia creativa e definisce la propria posizione «due persone in una».",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-a73f6828339c9d": {
+    "title": "Una testimonianza sulla cattura di Natale Kolarič (maggio 1944) da un documento del 1975 dell’archivio di Marija Bernetič",
+    "url": "https://www.openstarts.units.it/handle/10077/32202",
+    "by": "Andrea Scartabellati · Qualestoria. Rivista di storia contemporanea",
+    "date": "n. 1 · giugno 2021 · pp. 299–309; Beltrame alle pp. 303–304 · DOI 10.13137/0393-6082/32202",
+    "origin": "Studio storico che ricostruisce la biografia di Beltrame facendo riferimento anche al fascicolo ANPI 137. Le pagine 303–304 documentano lavoro, migrazione, arresto, ritorno e raccolta di testimonianze.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-08d0c3c3cee8b6": {
+    "title": "Those Who Left and Those Who Arrived: Population Movements from and to Post-Second World War Rijeka",
+    "url": "https://hrcak.srce.hr/en/file/389019#page=17",
+    "by": "Francesca Rolandi · History in Flux",
+    "date": "2021 · n. 3 · pp. 107–129; riferimento ai monfalconesi alle pp. 121–122",
+    "origin": "Studio in inglese sulle mobilità del dopoguerra a Fiume. Inquadra i lavoratori del Cantiere di Monfalcone, arrivati soprattutto nel 1947, come una componente tra traiettorie migratorie diverse.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-b49ec03d038954": {
+    "title": "Elenco di consistenza del Fondo Bonelli · sezione A – Monfalconesi",
+    "url": "https://fondazionefeltrinelli.it/wp-content/uploads/2023/07/Bonelli.pdf#page=5",
+    "by": "Fondazione Giangiacomo Feltrinelli · inventario archivistico",
+    "date": "Inventario digitale · PDF p. 5 · consultato il 3 dicembre 2026",
+    "origin": "L’inventario elenca memorie 1977–1978 e due attestati di Beltrame riferiti alla ferrovia giovanile Šamac–Sarajevo (1947): una tessera di riconoscimento e un diploma al volontario. Non fornisce le scansioni.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-69af7f8189a25a": {
+    "title": "A.N.P.I. Comitato Provinciale di Gorizia · Serie Fascicoli personali · inventario",
+    "url": "https://sa-fvg.cultura.gov.it/fileadmin/inventari/archivi_privati/ANPI._Comitato_prov._di_Gorizia._Serie_Fascicoli_personali__Coop._archivisti_paleografi__2009_.pdf#page=49",
+    "by": "Soprintendenza archivistica del Friuli Venezia Giulia · Cooperativa archivisti paleografi",
+    "date": "Inventario redatto nel 2009 · PDF p. 49, pagina interna 41 · consultato il 3 dicembre 2026",
+    "origin": "La scheda del fascicolo 137 registra la nascita di Valerio Beltrame a Manzano il 29 giugno 1913 e segnala fotocopie di certificati di detenzione. È un inventario: i certificati non sono riprodotti nella scheda.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-136db2a370d1e3": {
+    "title": "Mladinska proga Šamac—Sarajevo dograjena",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-1EU2ZUSF/1391e812-e647-47c0-bfaf-6421b672dff2/PDF#page=1",
+    "by": "Stane Karnič · Ljudska pravica",
+    "date": "16 novembre 1947 · anno VIII, n. 269 · p. 1 · Lubiana",
+    "origin": "Numero digitalizzato del quotidiano sloveno, organo del Partito comunista di Slovenia. La prima pagina annuncia il completamento della ferrovia e l’arrivo del primo treno a Sarajevo; il numero comprende anche una fotografia con credito tipografico, ma il record non specifica una licenza di riuso.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-6c4d22fc3d279a": {
+    "title": "Fuga dall’utopia. La tragedia dei «monfalconesi». 1947–1949",
+    "url": "https://www.novecento.org/dossier/italia-didattica/fuga-dallutopia-la-tragedia-dei-monfalconesi-1947-1949/",
+    "by": "novecento.org",
+    "date": "",
+    "origin": "Tržič è l’esonimo sloveno registrato per Monfalcone nel repertorio geografico governativo. Nel saggio di Chiara Fragiacomo, “monfalconesi” designa soprattutto operai del cantiere navale e il loro controesodo verso la Jugoslavia; il termine è una categoria del racconto, non una prova che ogni lavoratore fosse nato in città.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-941753495bc69a": {
+    "title": "Resolution of the Information Bureau Concerning the Communist Party of Yugoslavia",
+    "url": "https://sourcebooks.web.fordham.edu/mod/1948cominform-yugo1.asp",
+    "by": "Information Bureau of the Communist and Workers’ Parties · riproduzione del Fordham Internet History Sourcebooks Project",
+    "date": "28 giugno 1948 · testo da The Soviet-Yugoslav Dispute (Royal Institute of International Affairs, 1948), pp. 61–70",
+    "origin": "Testo contemporaneo che fornisce la data della risoluzione, non un documento individuale sulla detenzione di Beltrame.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
@@ -6229,14 +7082,6 @@ const researchDocuments = [
     "origin": "Fonte personale su nascita, adolescenza, trasferimento, Grado e Brindisi; da leggere come ricordo autobiografico, non come registro contemporaneo.",
     "link": "Apri la fonte"
   },
-  "ricerca-af4e32766c5b15": {
-    "title": "Il 18 agosto ricordato da Claudio Bronzin",
-    "url": "https://www.avvenire.it/attualita/vergarolla-80-anni-dopo-nel-ricordo-di-un-bambino-giocavamo-sulle-bombe-prima-dellinferno_112047",
-    "by": "Claudio Bronzin intervistato da Lucia Bellaspiga per Avvenire",
-    "date": "18 agosto 2026",
-    "origin": "Intervista del 18 agosto 2026. Si cerchi il paragrafo sulla partenza dei treni con le masserizie.",
-    "link": "Apri la fonte"
-  },
   "ricerca-4324151705a206": {
     "title": "Io, testimone della Strage di Vergarolla · Istriani e Fiorentini",
     "url": "https://lafirenzechevorrei.it/wp-content/uploads/2026/03/LFCV_2026_Istriani_e_Fiorentini_BOOK.pdf#page=7",
@@ -6269,6 +7114,33 @@ const researchDocuments = [
     "origin": "Ripubblica il racconto autobiografico su giovinezza, francobolli, Grado e Brindisi; non è una testimonianza indipendente.",
     "link": "Apri la fonte"
   },
+  "ricerca-19ae35336f1cc7": {
+    "title": "Ricordo di Sergio Endrigo in occasione del suo compleanno, 15 giugno 1933",
+    "url": "https://www.associazionedellecomunitaistriane.it/wp-content/uploads/2021/12/La-nuova-Voce-Giulianan-n.-404-1%C2%B0-giugno-2020.pdf#page=5",
+    "by": "Licio Felici · La nuova Voce Giuliana",
+    "date": "1 giugno 2020 · n. 404, p. 5",
+    "origin": "Nel ricordo del collegio, Felici colloca l’arrivo di Sergio a Brindisi nell’autunno 1947 e lo dice quattordicenne. La stessa pagina nomina il Collegio Nicolò Tommaseo e descrive la sua funzione per i ragazzi profughi.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-e531bc10a672e1": {
+    "title": "Verso una nuova speranza. Giuliani, istriani e dalmati in Brindisi nel secondo dopoguerra",
+    "url": "https://www.brindisiweb.it/storia/doc/Carito01.pdf#page=49",
+    "by": "Giacomo Carito · Archivio Storico Pugliese",
+    "date": "2019 · vol. 72, PDF p. 49",
+    "origin": "A PDF p. 49 Carito riprende il racconto di Endrigo: a 14 anni, a Venezia, stava per partire per tre anni in un collegio per profughi giuliani e dalmati a Brindisi. Il passo documenta la testimonianza autobiografica, non è un secondo ricordo indipendente.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-7f535d7ac4582d": {
+    "title": "Risposte scritte ad interrogazioni: destinazione del Collegio navale di Brindisi",
+    "url": "https://documenti.camera.it/_dati/leg01/lavori/stenografici/sed0469/rsi0469.pdf#page=20",
+    "by": "Camera dei deputati · I Legislatura",
+    "date": "Seduta del 20 maggio 1950 · p. 18489 a stampa / PDF p. 20",
+    "origin": "La risposta scritta al deputato Guadalupi afferma che il Collegio Tommaseo era in funzione dal 1946 e ospitava allievi profughi giuliani. La fonte attesta il funzionamento e l’uso dell’istituto, non la presenza nominativa di Endrigo.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
   "ricerca-d77e2f79fa6766": {
     "title": "Discografia · Italia · Anni ’60",
     "url": "https://www.sergioendrigo.it/Discografia%20-%20Ita%20-%20Anni%2060.htm",
@@ -6283,7 +7155,14 @@ const researchDocuments = [
     "by": "WM Italy · Fonit Cetra Spa",
     "date": "℗ 1969 · pubblicato su YouTube nel 2017",
     "origin": "Scheda di distribuzione ufficiale: WM Italy indica il fonogramma Fonit Cetra Spa ℗ 1969. Il collegamento consente l’ascolto, non autorizza il riuso della registrazione.",
-    "link": "Apri la fonte"
+    "link": "Apri la fonte",
+    "player": {
+      "title": "1947 · Sergio Endrigo",
+      "credit": "WM Italy · Fonit Cetra Spa ℗ 1969",
+      "audioOnly": true,
+      "url": "https://www.youtube-nocookie.com/embed/6yC0HivmdMY?playsinline=1&rel=0",
+      "chapters": []
+    }
   },
   "ricerca-a06d2884a6a2aa": {
     "title": "Izmjena Odluke o određivanju imena ulica i trgova · Grad Pula",
@@ -6348,6 +7227,15 @@ const researchDocuments = [
     "date": "1999",
     "origin": "Sergio Endrigo, Francesco Di Giacomo e Vito Vita a Recanati, agosto 1999. Fotografia pubblicata da Bieco blu, che l’ha dedicata al pubblico dominio.",
     "link": "Apri la fonte"
+  },
+  "ricerca-1a6d45017c1eed": {
+    "title": "«A papà Sergio non piaceva la tv. E lei si è vendicata dimenticandolo»",
+    "url": "https://www.laverita.info/interviste-e-personaggi/sergioendrigo-non-piaceva-la-tv",
+    "by": "Roberto Faben · La Verità",
+    "date": "11 marzo 2023",
+    "origin": "Intervista alla figlia Claudia Endrigo. La data è quella di pubblicazione riportata nell’articolo, non quella di eventuale inoltro del ritaglio. Claudia ricorda cucina, pesca, barzellette, le estati insieme e il carattere affettuoso del padre.",
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-99ef62eb7a0a48": {
     "title": "Materada",
@@ -6935,6 +7823,65 @@ const researchDocuments = [
     "link": "Apri la fonte",
     "localizedBy": true
   },
+  "ricerca-55b4d1655d51c0": {
+    "title": "Atti parlamentari, IV legislatura, Discussioni, seduta del 16 gennaio 1968",
+    "url": "https://documenti.camera.it/_dati/leg04/lavori/stenografici/sed0794/sed0794.pdf#page=5",
+    "by": "Camera dei deputati, IV legislatura",
+    "date": "16 gennaio 1968 · pp. 42343–42345",
+    "origin": "Resoconto stenografico ufficiale dell’interrogazione n. 6258, della risposta ministeriale e dell’intervento di Bernetic; p. 42345 contiene la sua dichiarazione diretta.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9d51d9e1f3d39e": {
+    "title": "Seduta di martedì 16 gennaio 1968",
+    "url": "https://storia.camera.it/lavori/sedute/16-gennaio-1968-s04-8376",
+    "by": "Portale storico della Camera dei deputati",
+    "date": "16 gennaio 1968",
+    "origin": "L’indice della seduta permette di ritrovare gli interventi di Maria Badaloni e Maria Bernetic.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-ccb776085e15a1": {
+    "title": "Bernetič, Marija (1902–1993)",
+    "url": "https://www.slovenska-biografija.si/oseba/sbi1002120/",
+    "by": "Uredništvo, Primorski slovenski biografski leksikon",
+    "date": "1975 · digitalna izdaja SAZU/ZRC SAZU 2013",
+    "origin": "Voce biografica in sloveno, uscita nel 1975 e digitalizzata nel 2013. Documenta grafie, pseudonimi, attività antifascista, associazionismo femminile, congressi del 1946, 1948 e 1949 e tappe politiche del dopoguerra.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-99bda145c086c4": {
+    "title": "Records of Allied Operational and Occupation Headquarters, World War II",
+    "url": "https://www.archives.gov/research/guide-fed-records/groups/331.html",
+    "by": "U.S. National Archives and Records Administration",
+    "date": "Archival guide, undated",
+    "origin": "La guida ai fondi distingue il governo militare alleato in Venezia Giulia fino al 1947 dal TLT, istituito il 15 settembre 1947: Zona A sotto AMG anglo-statunitense e Zona B sotto organismi jugoslavi. Registra che l’amministrazione provvisoria proseguì fino al memorandum del 1954.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b98aebff99847f": {
+    "title": "Memorandum of Understanding regarding the Free Territory of Trieste",
+    "url": "https://digitallibrary.un.org/record/593466/files/S_3301-EN.pdf#page=2",
+    "by": "Italy, United Kingdom, United States and Yugoslavia · United Nations Security Council document S/3301",
+    "date": "5 ottobre 1954",
+    "origin": "Fonte primaria ONU: p. 2 descrive l’amministrazione militare provvisoria delle Zone A e B; l’allegato II, art. 4(c), pp. 3–4 dell’allegato, prevede scuole nella lingua materna e parità anche nel riconoscimento dei diplomi.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-3a1200e63179a5": {
+    "title": "Atti parlamentari, IV legislatura, Discussioni, seduta del 16 gennaio 1968, p. 42344",
+    "url": "https://documenti.camera.it/_dati/leg04/lavori/stenografici/sed0794/sed0794.pdf#page=6",
+    "by": "Camera dei deputati, IV legislatura",
+    "date": "16 gennaio 1968 · p. 42344",
+    "origin": "Pagina diretta della risposta ministeriale: chiarisce che tutte le maestre avevano studiato a Portorose, due nella sezione distaccata dell’istituto di Tolmino.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-80f3e4553cad8e": {
+    "title": "Atti parlamentari, IV legislatura, Discussioni, seduta del 16 gennaio 1968, p. 42345",
+    "url": "https://documenti.camera.it/_dati/leg04/lavori/stenografici/sed0794/sed0794.pdf#page=7",
+    "by": "Camera dei deputati, IV legislatura",
+    "date": "16 gennaio 1968 · p. 42345",
+    "origin": "Pagina diretta con l’esito differenziato dei ricorsi di Pahor e Malalan e l’intervento di Maria Bernetic.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
   "ricerca-459dc19576aed6": {
     "title": "Primorski slovenski biografski leksikon · 18. zvezek",
     "url": "https://www.sistory.si/cdn/publikacije/1-1000/274/Primorski_slovenski_biografski_leksikon_18.pdf#page=17",
@@ -6943,6 +7890,46 @@ const researchDocuments = [
     "origin": "Biografia indipendente che registra nascita a Ponikve, sette anni di scuola italiana ad Avber, studi a Gorizia e Capodistria e successiva attività scolastica partigiana.",
     "link": "Apri la fonte",
     "localizedBy": true
+  },
+  "ricerca-dfe2c6170724bf": {
+    "title": "Maria Bernetic, una comunista di frontiera",
+    "url": "https://iris.unito.it/retrieve/91b1ddcc-e239-4583-abbf-239994ff0d15/MILETTO-BERNETIC%20COMUNISTA%20DI%20FRONTIERA.pdf",
+    "by": "Enrico Miletto",
+    "date": "2024 · in Antifasciste e antifascisti, pp. 135–148",
+    "origin": "Studio storico basato su carte di polizia, carte private e testimonianze. Le pp. 136–148 ricostruiscono formazione, arresti, esilio, Resistenza, attività politica nel dopoguerra ed elezione. Le pagine 146–148 trattano partito, TLT e mandato alla Camera.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e22805c8d67103": {
+    "title": "Scheda bibliografica: Maria Bernetic, una comunista di frontiera",
+    "url": "https://iris.unito.it/handle/2318/1975611",
+    "by": "Università degli Studi di Torino, IRIS",
+    "date": "2024",
+    "origin": "Scheda editoriale: autore Enrico Miletto, capitolo in Antifasciste e antifascisti, Viella, volume 8 della Collana dell’Istituto Nazionale Ferruccio Parri, pp. 135–148.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-efd97e320e01ae": {
+    "title": "Maria Bernetic · Portale storico della Camera dei deputati",
+    "url": "https://storia.camera.it/deputato/maria-bernetic-19020314",
+    "by": "Camera dei deputati",
+    "date": "IV legislatura, 1963–1968",
+    "origin": "Profilo parlamentare ufficiale: nata a Trieste il 14 marzo 1902, morta il 1 marzo 1993; registra la IV legislatura, 26 proposte di legge e 18 interventi. È una scheda istituzionale, non una biografia politica completa.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-47dfbc08d4b52b": {
+    "title": "The Acting Secretary of State to the Ambassador in Yugoslavia, 26 May 1945",
+    "url": "https://history.state.gov/historicaldocuments/frus1945v04/d1097",
+    "by": "U.S. Department of State, Foreign Relations of the United States",
+    "date": "26 maggio 1945",
+    "origin": "Documento diplomatico: l’accordo militare allegato colloca Trieste a ovest della linea sotto il comando alleato e descrive l’amministrazione jugoslava a est. È utile per non retrodatare il Territorio Libero, ma riporta la posizione e gli accordi del 1945.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-5afc308c455026": {
+    "title": "Maria Bernetič, una comunista di frontiera, pp. 136–137",
+    "url": "https://iris.unito.it/retrieve/91b1ddcc-e239-4583-abbf-239994ff0d15/MILETTO-BERNETIC%20COMUNISTA%20DI%20FRONTIERA.pdf#page=6",
+    "by": "Enrico Miletto",
+    "date": "2024 · in Antifasciste e antifascisti, pp. 135–148",
+    "origin": "A p. 137 Miletto ricostruisce le proteste per la scarsità di alimenti e la sentenza del 30 luglio 1918 sulla base delle carte del Casellario politico centrale.",
+    "link": "Apri la fonte"
   },
   "ricerca-a1322cd4d1c847": {
     "title": "Studii istroromâne. I. Texte, prefață, pp. 118–119",
@@ -7551,6 +8538,168 @@ const researchDocuments = [
     "by": "Tullia Catalan, Annalisa Di Fant, Matteo Perissinotto (a cura di) · EUT",
     "date": "2019",
     "origin": "P. 166 del PDF, catalogo EUT pubblicato nel 2019: facsimile e didascalia di una lettera clandestina di Hering indirizzata a Gina Rigo.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-a41d48aa192e28": {
+    "title": "Citizenship, Expropriation, and Redress: ‘Migrating Objects’ and the Case of Holocaust Victims from Austria",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C3D35EDBF2C3489132C6653D1C07D177/S0018246X2400075Xa.pdf/citizenship_expropriation_and_redress_migrating_objects_and_the_case_of_holocaust_victims_from_austria.pdf#page=9",
+    "by": "Kerstin von Lingen, Institute for Contemporary History, Università di Vienna",
+    "date": "Pubblicato online il 15 aprile 2025; The Historical Journal, vol. 68, 2025, pp. 518–539",
+    "origin": "P. 526 (PDF p. 9): il saggio colloca Trieste tra le rotte di fuga verso Shanghai e descrive Fritz Hungerleider con il grammofono a bordo, ascoltato durante la traversata. La didascalia della Fig. 1 cita Die Wiener in China, p. 196. Il saggio non identifica il porto né la nave del viaggio di andata. La nota 38 rinvia al caso “Hungerleider” nel catalogo, p. 194, ma il volume non è stato consultato direttamente e non abbiamo verificato un’eventuale iniziale; l’articolo e le sue didascalie nominano Fritz per esteso.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-de93279124a6cd": {
+    "title": "Citizenship, Expropriation, and Redress: ‘Migrating Objects’ and the Case of Holocaust Victims from Austria",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C3D35EDBF2C3489132C6653D1C07D177/S0018246X2400075Xa.pdf/citizenship_expropriation_and_redress_migrating_objects_and_the_case_of_holocaust_victims_from_austria.pdf#page=12",
+    "by": "Kerstin von Lingen, Institute for Contemporary History, Università di Vienna",
+    "date": "Pubblicato online il 15 aprile 2025; The Historical Journal, vol. 68, 2025, pp. 518–539",
+    "origin": "P. 529 (PDF p. 12): il testo colloca nel porto franco di Trieste i container con mobili, abiti e beni domestici delle famiglie Adler e Hungerleider; dice che non furono ricongiunti ai proprietari. La nota 50 rinvia alla foto del bar mitzvah di Fritz nel catalogo, p. 195. La formulazione non colloca in quel container il grammofono descritto a bordo.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-a86bec445542b9": {
+    "title": "Citizenship, Expropriation, and Redress: ‘Migrating Objects’ and the Case of Holocaust Victims from Austria",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C3D35EDBF2C3489132C6653D1C07D177/S0018246X2400075Xa.pdf/citizenship_expropriation_and_redress_migrating_objects_and_the_case_of_holocaust_victims_from_austria.pdf#page=13",
+    "by": "Kerstin von Lingen, Institute for Contemporary History, Università di Vienna",
+    "date": "Pubblicato online il 15 aprile 2025; The Historical Journal, vol. 68, 2025, pp. 518–539",
+    "origin": "P. 530 (PDF p. 13), Fig. 3: la foto mostra Fritz al bar mitzvah del 1933 e il grammofono fra i doni; la didascalia rinvia però al catalogo, p. 196, mentre la nota 50 a p. 529 indica p. 195 per la foto. Il catalogo cartaceo non è stato consultato direttamente: la discrepanza fra i due rinvii resta aperta. Nessuna segnatura museale o licenza separata per la fotografia è indicata qui.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-5cc8ad205d5037": {
+    "title": "Il viaggio della salvezza degli ebrei viennesi attraverso l’Italia",
+    "url": "https://www.esteri.it/it/sala_stampa/archivionotizie/retediplomatica/2023/01/il-viaggio-della-salvezza-degli-ebrei-viennesi-attraverso-litalia/",
+    "by": "Ministero degli Affari Esteri e della Cooperazione Internazionale, Ambasciata d’Italia a Vienna",
+    "date": "Gennaio 2023",
+    "origin": "Resoconto istituzionale di un convegno: descrive in generale la rotta Vienna–Trieste–Shanghai e l’imbarco su navi del Lloyd Triestino. Non è un manifesto passeggeri e non dimostra che Fritz si imbarcò a Trieste; nomina la Victoria come nave nota sulla rotta senza attribuirla a lui.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-fec7cd5df1ca3f": {
+    "title": "„Ich war immer ein sehr wildes Kind.“ · Interview Ingeborg Hungerleider · Buddhismus in Österreich 01–03/2022",
+    "url": "https://buddhismus-austria.at/assets/OeBR-Magazine/oebr-zs-1-2022-tv.pdf#page=10",
+    "by": "Österreichische Buddhistische Religionsgesellschaft, intervista a Ingeborg Hungerleider",
+    "date": "Numero 01–03/2022 · intervista alle pp. 10–11",
+    "origin": "Q&A in tedesco, pp. 10–11 del PDF originale. Ingeborg dice: “Ich lernte ihn mit 12 Jahren kennen, wir wohnten im selben Haus” (“Lo conobbi a dodici anni; abitavamo nello stesso edificio”). È una testimonianza diretta di Ingeborg sul loro incontro e sulla casa condivisa a Shanghai, non sul porto d’imbarco né sul grammofono. La pagina citata non nomina l’intervistatore.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-7d6b0890294a9b": {
+    "title": "上海通志 · Shanghai Gazetteer, sezione sugli ebrei rifugiati",
+    "url": "https://www.shanghai.gov.cn/shanghai/newshanghai/%E4%B8%8A%E6%B5%B7%E9%80%9A%E5%BF%97.pdf#page=466",
+    "by": "Governo municipale di Shanghai",
+    "date": "Cronaca municipale retrospettiva; data editoriale non indicata nella pagina PDF consultata",
+    "origin": "PDF p. 466. Il testo cinese dice: «1938年…HICEM在上海设立办事处»; traduzione: «Nel 1938 HICEM aprì un ufficio a Shanghai». La pagina riferisce anche l’apertura dell’ufficio JDC e il mutamento del controllo giapponese dopo l’inizio della guerra del Pacifico. È una fonte municipale retrospettiva, utile per il contesto, non per la vicenda individuale di Fritz.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-7cbd452287bb16": {
+    "title": "Little Vienna in Shanghai",
+    "url": "https://jmw.at/en/exhibitions/2020/little-vienna-in-shanghai",
+    "by": "Jüdisches Museum Wien / Jewish Museum Vienna",
+    "date": "Mostra dal 21 ottobre 2020 al 27 giugno 2021; pagina istituzionale online",
+    "origin": "La pagina museale ricostruisce l’esilio viennese a Shanghai, la vita culturale della comunità e il peggioramento delle condizioni nel 1941. Non è una scheda di collezione del grammofono di Hungerleider.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-ae012dd18412aa": {
+    "title": "Repatriates from Shanghai to Vienna, 1947",
+    "url": "https://names.archives.jdc.org/#/document/list/1319693",
+    "by": "JDC Archives, American Jewish Joint Distribution Committee; fonte digitale ricevuta dagli Arolsen Archives",
+    "date": "Scheda 1319693 · intervallo catalogato: 1947",
+    "origin": "Scheda individuale JDC “Repatriates from Shanghai to Vienna, 1947”, documento 1319693. Il record identifica origine Shanghai, destinazione Vienna e nave Marine Falcon; il campo data copre il 1947, senza giorno o mese. Il collegamento “View Document” apre la scansione originale JDC di una pagina, file ShanghaiRepatriates_Vienna_10.pdf, con intestazione “Shanghaiheimkehrer \"Marine Falcon\"”. La riga visivamente verificata è “Hungerleider | Fritz | 5.1.1920 | O.B.”; nello stesso foglio seguono Ingeborg e Karoline Hungerleider. La scansione conferma l’iscrizione di Fritz su quella lista, ma non la data precisa della traversata o il porto di sbarco; “Vienna” è la destinazione catalogata, non prova del luogo in cui la nave attraccò. “O.B.” non è interpretato.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-343780170c9519": {
+    "title": "Porträt: Fritz Hungerleider · Buddhismus in Österreich 01–03/2022",
+    "url": "https://buddhismus-austria.at/assets/OeBR-Magazine/oebr-zs-1-2022-tv.pdf#page=15",
+    "by": "Österreichische Buddhistische Religionsgesellschaft",
+    "date": "Numero 01–03/2022 · p. 15",
+    "origin": "Il ritratto a p. 15 nomina per esteso “Fritz Hungerleider (1920–1998)” e riferisce che i genitori lo mandarono a Shanghai poco dopo l’Anschluss; inizialmente viaggiò solo e la famiglia arrivò dopo. È una ricostruzione biografica redazionale, in contrasto con la frase di von Lingen secondo cui fuggì insieme ai genitori. La pagina non identifica nave o porto d’imbarco.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-1ca9e66eac150b": {
+    "title": "List of Jewish refugees registered with HIAS, Shanghai, arranged alphabetically. Incl.: birthdates and places",
+    "url": "https://www.nli.org.il/he/archives/NNL_CAHJP990041814280205171/NLI",
+    "by": "National Library of Israel, Central Archives for the History of the Jewish People",
+    "date": "Circa luglio 1944–settembre 1945",
+    "origin": "Segnatura DAL-196, The Far Eastern Jewish Central Information Bureau (DALJEWCIB) – Administration files; fascicolo di 151 pagine, lingua inglese, ordinato alfabeticamente. La voce Hungerleider, Fritz lo indica nato a Vienna nel 1920. Copie: HMB/4080, ff. 58–211. L’indice certifica una registrazione nel repertorio di Shanghai, non l’itinerario d’arrivo.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-730d391ee260c1": {
+    "title": "Outgoing letters and cables",
+    "url": "https://www.nli.org.il/he/archives/NNL_CAHJP990041802040205171/NLI",
+    "by": "National Library of Israel, Central Archives for the History of the Jewish People",
+    "date": "Novembre–dicembre 1947",
+    "origin": "Segnatura DAL-121, archivio DALJEWCIB, fascicolo di 565 pagine in inglese, tedesco, russo e yiddish; copie HMB/4042, ff. 210–686. La voce d’indice per Fritz Hungerleider riporta la nascita il 5 gennaio 1920 a Vienna, un legame familiare con Inge Mannheimer e il percorso “emigrated from Shanghai to Vienna”. Il catalogo descrive il fascicolo come corrispondenza amministrativa e non espone online la lettera individuale.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-86383006776a8d": {
+    "title": "Ingeborg Hungerleider, Flucht nach Shanghai · Erlebte Geschichten",
+    "url": "https://www1.wdr.de/radio/wdr5/sendungen/erlebtegeschichten/ingeborghungerleider100.html",
+    "by": "WDR 5, intervista/testimonianza di Ingeborg Hungerleider, redazione di Ingo Zander",
+    "date": "Trasmissione del 1º gennaio 2015",
+    "origin": "Pagina della trasmissione WDR 5 “Erlebte Geschichten”, a firma di Ingo Zander, 1º gennaio 2015. Il riepilogo redazionale dice che la famiglia Mannheimer fuggì a Shanghai nel 1939, che Ingeborg incontrò Fritz e lo sposò a sedici anni, e che dopo la guerra la coppia andò a Vienna mentre i genitori e il fratello partirono per gli Stati Uniti. La pagina offre l’audio, ma non una trascrizione integrale; non prova il porto d’imbarco o il grammofono.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-b4502bb1a88b02": {
+    "title": "Japanese Buddhism in Austria",
+    "url": "https://rw-ktf.univie.ac.at/fileadmin/user_upload/i_religionswiss/Japanese_Buddhism_in_Austria__Lukas_Pokorny_2021_.pdf#page=2",
+    "by": "Lukas Pokorny, University of Vienna",
+    "date": "2021 · Journal of Religion in Japan, vol. 10, pp. 222–242",
+    "origin": "P. 223: riferisce che Hungerleider tornò in Austria nel 1946. La data contrasta con il fascicolo NLI del 1947 e con il Jewish Museum Vienna, che indicano il ritorno nel 1947. È una ricostruzione accademica posteriore, non un atto di viaggio.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-f36be500401de8": {
+    "title": "Blog Detail | Jewish Museum Vienna",
+    "url": "https://www.jmw.at/en/news/news_detail?j-cc-id=1615115450856&j-cc-name=hybrid-content&j-cc-node=news",
+    "by": "Jewish Museum Vienna",
+    "date": "Pagina web senza data visibile",
+    "origin": "La pagina del museo afferma che Ingeborg Mannheimer e Fritz si conobbero a Shanghai e tornarono a Vienna nel 1947. Non presenta un documento di viaggio, non nomina la nave e non documenta il porto di partenza individuale.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-b413d59e402bb2": {
+    "title": "Citizenship, Expropriation, and Redress: ‘Migrating Objects’ and the Case of Holocaust Victims from Austria",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C3D35EDBF2C3489132C6653D1C07D177/S0018246X2400075Xa.pdf/citizenship_expropriation_and_redress_migrating_objects_and_the_case_of_holocaust_victims_from_austria.pdf#page=16",
+    "by": "Kerstin von Lingen, Institute for Contemporary History, Università di Vienna",
+    "date": "Pubblicato online il 15 aprile 2025; The Historical Journal, vol. 68, 2025",
+    "origin": "P. 533 (PDF p. 16): il saggio colloca Fritz e Ferdinand Adler tra i reduci giunti a Vienna nel novembre 1947, dopo la traversata Shanghai–Genova e il trasferimento in treno da Napoli. La formulazione contrasta con p. 534 dello stesso articolo, che indica la Marine Falcon nel gennaio 1947. È una ricostruzione accademica, non il manifesto passeggeri individuale.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-967eba3c91a38a": {
+    "title": "Citizenship, Expropriation, and Redress: ‘Migrating Objects’ and the Case of Holocaust Victims from Austria",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C3D35EDBF2C3489132C6653D1C07D177/S0018246X2400075Xa.pdf/citizenship_expropriation_and_redress_migrating_objects_and_the_case_of_holocaust_victims_from_austria.pdf#page=17",
+    "by": "Kerstin von Lingen, Institute for Contemporary History, Università di Vienna",
+    "date": "Pubblicato online il 15 aprile 2025; The Historical Journal, vol. 68, 2025",
+    "origin": "P. 534 (PDF p. 17): von Lingen afferma che Fritz e Ingeborg erano sulla Marine Falcon, rientrata in Europa da Shanghai nel gennaio 1947. La pagina non riproduce né cita un manifesto nominativo; la data contrasta con il novembre 1947 indicato a p. 533 nello stesso articolo.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-b60d2d5c312354": {
+    "title": "Lists of Shanghai Repatriates to Austria and Germany Indexed",
+    "url": "https://archives.jdc.org/lists-of-shanghai-repatriates-to-austria-and-germany-indexed/",
+    "by": "JDC Archives, American Jewish Joint Distribution Committee",
+    "date": "Pagina web che descrive liste passeggeri del 1947",
+    "origin": "La pagina archivistica dice che la lista austriaca comprende tre elenchi di passeggeri diretti a Vienna sulle navi S.S. Marine Falcon, Marechal Joffre e Marine Lynx, e collega il PDF “Complete Shanghai Repatriates Vienna”. La ricerca JDC offre anche la scheda nominativa 1319693 con collegamento alla scansione individuale intitolata “Shanghaiheimkehrer \"Marine Falcon\"”; la guida generale da sola non prova l’inclusione di Fritz.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-aab54651ce4193": {
+    "title": "Complete Shanghai Repatriates Vienna",
+    "url": "https://search.archives.jdc.org/multimedia/Documents/Names%20Databank/Shanghai%20Repatriates/Vienna/Additional%20Links/Complete_ShanghaiRepatriates_Vienna.pdf",
+    "by": "JDC Archives, American Jewish Joint Distribution Committee",
+    "date": "1947 · PDF archivistico di 24 pagine",
+    "origin": "PDF aggregato di 24 pagine collegato dalla pagina ufficiale JDC. Questa verifica ha consultato la scheda nominativa JDC n. 1319693 e la sua scansione individuale di una pagina per la Marine Falcon; il PDF aggregato non è stato controllato riga per riga in questa revisione.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
@@ -8727,14 +9876,6 @@ const researchDocuments = [
     "origin": "Le fonti del Comune affiancano Rijeka e Fiume; Rika è attestato come forma locale riferita al centro storico. Nel 1948 Sušak fu unita alla città. La testimonianza di Emilio Cristian conserva un episodio di lavoro e arresto a Fiume nel dopoguerra.",
     "link": "Apri la fonte"
   },
-  "ricerca-6c4d22fc3d279a": {
-    "title": "Fuga dall’utopia. La tragedia dei «monfalconesi». 1947–1949",
-    "url": "https://www.novecento.org/dossier/italia-didattica/fuga-dallutopia-la-tragedia-dei-monfalconesi-1947-1949/",
-    "by": "novecento.org",
-    "date": "",
-    "origin": "Tržič è l’esonimo sloveno registrato per Monfalcone nel repertorio geografico governativo. Nel saggio di Chiara Fragiacomo, “monfalconesi” designa soprattutto operai del cantiere navale e il loro controesodo verso la Jugoslavia; il termine è una categoria del racconto, non una prova che ogni lavoratore fosse nato in città.",
-    "link": "Apri la fonte"
-  },
   "ricerca-3f39f6a82c79e4": {
     "title": "Arbe",
     "url": "https://www.treccani.it/enciclopedia/arbe/",
@@ -9247,6 +10388,22 @@ const researchDocuments = [
     "origin": "La scheda biografica della collezione indica Bukovica presso Gorizia come luogo di nascita di Mušič.",
     "link": "Apri la fonte"
   },
+  "ricerca-4d9f0b6f665144": {
+    "title": "Ex Campo profughi di Padriciano / Nekdanje begunsko taborišče pri Padričah",
+    "url": "https://www.openstreetmap.org/way/815894294",
+    "by": "OpenStreetMap contributors",
+    "date": "",
+    "origin": "Il perimetro del museo è registrato come area 815894294. Le coordinate del punto rappresentativo sono 45,65564° N, 13,84335° E.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-eecc195034d34f": {
+    "title": "Krajevno imenoslovje na slovenskem zahodu · Padríče",
+    "url": "https://omp.zrc-sazu.si/zalozba/catalog/download/760/3206/2894?inline=1#page=151",
+    "by": "Pavle Merkù · Založba ZRC, ZRC SAZU",
+    "date": "2006",
+    "origin": "Il repertorio toponomastico sloveno registra la forma accentata della voce e le attestazioni del nome.",
+    "link": "Apri la fonte"
+  },
   "ricerca-7ecd9bd25cd91f": {
     "title": "Emigrazione italiana verso l’Austria (1870–1914): Trieste come luogo di destinazione e di accoglienza",
     "url": "https://sa-fvg.cultura.gov.it/fileadmin/materiali/DORSI_Pierpaolo__Emigrazione_italiana_verso_l_Austria_1870-1914.pdf#page=8",
@@ -9644,6 +10801,139 @@ const researchDocuments = [
       "alt": "Una cartolina del porto di Grado"
     },
     "plateId": "studio-grado-profughi"
+  },
+  "oliva-maria-morgan": {
+    "name": "Oliva Maria Morgan",
+    "placeId": "padriciano",
+    "otherPlaceIds": [],
+    "eraId": "esodo",
+    "years": "1955–1957",
+    "place": "Padriciano, secondo il messaggio pubblicato",
+    "headline": "Oliva Maria Morgan e la scuola di Padriciano",
+    "teaser": "Nel libro degli ospiti del Museo C.R.P., Oliva Maria Morgan ricorda la prima classe a Padriciano e una maestra forse di nome Maria.",
+    "sections": [
+      {
+        "title": "Un intervallo ricordato",
+        "text": "Nel messaggio datato 24 giugno 2021, Morgan colloca la famiglia a Padriciano dall’ottobre 1955 al maggio 1957. Scrive che il campo fece parte della sua infanzia. Non dà una data di nascita né i nomi degli altri familiari.",
+        "refs": [
+          "ricerca-459b52c960cc28"
+        ]
+      },
+      {
+        "title": "La prima classe",
+        "text": "Della scuola ricorda la prima classe nel 1956 e una maestra che, forse, si chiamava Maria. Non conosciamo il cognome né abbiamo trovato una fonte che colleghi quel nome alla classe. La statuetta della Vergine ricevuta per la comunione è il dettaglio che tiene vivo il ricordo, non un oggetto che risulti oggi custodito dal museo.",
+        "refs": [
+          "ricerca-459b52c960cc28"
+        ]
+      },
+      {
+        "title": "Una maestra senza cognome",
+        "text": "Il messaggio è una testimonianza pubblica e nominativa, ma la collocazione familiare resta un’autodichiarazione. L’Archivio di Stato indica come piste per verificarla i certificati storici di residenza, i fascicoli conservati in Prefettura e le dichiarazioni giurate nell’archivio IRCI. Non abbiamo consultato un fascicolo personale e non trasformiamo il post in una prova amministrativa.",
+        "refs": [
+          "ricerca-459b52c960cc28",
+          "ricerca-30e68efc975b37",
+          "ricerca-3c7d5260f51da7"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Il messaggio del 24 giugno 2021",
+      "body": "Morgan attribuisce alla famiglia un soggiorno a Padriciano tra ottobre 1955 e maggio 1957. Chiede il nome della maestra della prima classe nel 1956 e ricorda la statua della Vergine ricevuta per la comunione. La maestra non è identificata.",
+      "refs": [
+        "ricerca-459b52c960cc28"
+      ]
+    }
+  },
+  "luciana-melon": {
+    "name": "Luciana Melon",
+    "placeId": "padriciano",
+    "otherPlaceIds": [
+      "trieste"
+    ],
+    "eraId": "esodo",
+    "years": "Marzo 1956",
+    "place": "Buie, Umago e Padriciano",
+    "headline": "Luciana Melon, autrice di testimonianze dal campo",
+    "teaser": "Luciana Melon racconta la propria infanzia a Padriciano e raccoglie nel suo libro le memorie di chi visse nel campo.",
+    "sections": [
+      {
+        "title": "Da Buie a Padriciano",
+        "text": "Il profilo pubblicato nel 2017 dice che Melon nacque a Buie, visse un anno a Umago con la famiglia e poi alcuni anni nel Centro Raccolta Profughi di Padriciano, dopo che i suoi familiari optarono per l’Italia. La fonte è una presentazione del suo libro, non un fascicolo di residenza. Gli anni esatti del soggiorno non sono specificati.",
+        "refs": [
+          "ricerca-3c0df7c8099757",
+          "ricerca-67b2e754022c9d"
+        ]
+      },
+      {
+        "title": "La didascalia del 1956",
+        "text": "La didascalia di una fotografia la identifica a Padriciano nel marzo 1956, a un anno e mezzo. L’immagine permette di vedere una bambina e il contesto che il periodico le attribuisce. Non ci dice come la famiglia fosse stata registrata, né chi scattò la foto. Non abbiamo trovato un file originale separato o una dichiarazione sui diritti: il riferimento resta solo testuale.",
+        "refs": [
+          "ricerca-38da7e62e10210"
+        ]
+      },
+      {
+        "title": "Una mappa per la vita comune",
+        "text": "Nel volume Il berrettino rosso, Melon raccolse diciotto testimonianze di persone vissute nel campo e inserì anche un capitolo intitolato “Luciana”. La recensione del 2017 dice che la seconda parte del libro contiene una mappa dei luoghi della vita quotidiana. Il libro rende visibili voci che un registro non conserva. La mappa orienta nello spazio, ma nessuno dei due elementi va trasformato in una prova amministrativa dei singoli trasferimenti.",
+        "refs": [
+          "ricerca-3c0df7c8099757"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Una bambina a Padriciano, marzo 1956",
+      "body": "La didascalia identifica Luciana Melon nel campo a un anno e mezzo. Il profilo del libro colloca la famiglia a Padriciano per alcuni anni, ma non fornisce date precise o una segnatura amministrativa.",
+      "refs": [
+        "ricerca-38da7e62e10210"
+      ]
+    }
+  },
+  "zvonimir-radolovic": {
+    "name": "Zvonimir Radolović",
+    "placeId": "padriciano",
+    "otherPlaceIds": [
+      "trieste"
+    ],
+    "eraId": "esodo",
+    "years": "1948 · 1966 · 2013",
+    "place": "Marzana, Capodistria, Trieste e Pola",
+    "headline": "Zvonimir Radolović, da Marzana a Padriciano",
+    "teaser": "In un’intervista in croato, Zvonimir Radolović ricorda il passaggio a Padriciano durante un tentativo di fuga e il rimpatrio perché minorenne secondo le autorità.",
+    "sections": [
+      {
+        "title": "La notte verso Trieste",
+        "text": "Radolović nacque a Marzana nel 1948. Nell’intervista registrata nel 2013 raccontò il tentativo del 1966 con due amici: passarono la frontiera di notte e, una volta arrivati a Trieste, si addormentarono in un cimitero. Dopo aver incontrato la polizia furono indirizzati a Padriciano. Il racconto conserva anche un’incertezza: non ricordava se li avessero portati al campo o indicato soltanto la strada.",
+        "refs": [
+          "ricerca-6ad40b04b941a1"
+        ]
+      },
+      {
+        "title": "Un centro di transito",
+        "text": "Al centro, secondo la sua voce, seguirono controlli medici e registrazione. Alcuni adulti venivano smistati più in fretta verso paesi come Svezia e Australia. A lui fu comunicato il rimpatrio perché minorenne. Radolović stima di essere rimasto a Padriciano circa un mese. Questa testimonianza mostra una funzione del campo diversa da quella raccontata dalle famiglie del dopoguerra, ma non descrive ogni procedura o ogni ospite. La relazione ufficiale dell’AAI sull’esercizio 1967 descrive Padriciano come centro di primo asilo e smistamento: è un riscontro istituzionale della funzione di transito, non un documento sul caso di Radolović, arrivato l’anno prima.",
+        "refs": [
+          "ricerca-6ad40b04b941a1",
+          "ricerca-ab6c2b0666efe3"
+        ]
+      },
+      {
+        "title": "Diciotto anni, ma ancora minorenne",
+        "text": "Nel clip dice di essere nato il 29 maggio e rimandato indietro il 6 giugno. Poiché il profilo lo data al 1948, aveva diciotto anni nel 1966. La legge italiana fissava però la maggiore età a ventun anni fino al 1975. Il ricordo di essere stato trattato da minorenne è quindi compatibile con le date che riferisce. La legge spiega il quadro giuridico, non sostituisce un fascicolo sul rimpatrio.",
+        "refs": [
+          "ricerca-6ad40b04b941a1",
+          "ricerca-76e2fd86cb74af",
+          "ricerca-4339cc6afb96a5"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Il clip croato del 2013",
+      "body": "Radolović ricorda controlli, registrazione, una permanenza di circa un mese a Padriciano e il rimpatrio dopo che le autorità lo considerarono minorenne. Il racconto contiene esitazioni e non è accompagnato qui da un fascicolo amministrativo.",
+      "refs": [
+        "ricerca-6ad40b04b941a1"
+      ]
+    }
   },
   "alojzija-cebron": {
     "name": "Alojzija Čebron",
@@ -10185,6 +11475,268 @@ const researchDocuments = [
       "body": "Gina conservò la sua carta di viaggio e nel 2003 ne dipinse persino le sbavature d’inchiostro, secondo il museo che ricevette l’opera. Il supporto catalogato è una tavola dipinta a olio. Ci permette di associare Giorgina a Gina e i nomi di viaggio dei figli a quelli usati in Australia. Per provare l’ammissione dei quattro servirebbe un elenco nominale o un atto d’ingresso a loro intestato.",
       "refs": [
         "ricerca-c920525c06e241"
+      ]
+    }
+  },
+  "lina-sestan-covacio": {
+    "name": "Lina Sestan Covacio",
+    "placeId": "trieste",
+    "otherPlaceIds": [],
+    "eraId": "esodo",
+    "years": "1955–1967",
+    "place": "Istria, Trieste e Adelaide",
+    "headline": "La voce di Lina da una cucina di Adelaide",
+    "teaser": "Il 2 novembre 1962 Lina ha il lavello pieno e un magnetofono in prestito. Da settimane aspetta di registrare un messaggio per i parenti di Trieste. Comincia con le figlie mentre aspettano che Berto rientri.",
+    "sections": [
+      {
+        "title": "Dall’Istria all’Australia",
+        "text": "Lina veniva dall’Istria. Si stabilì a Trieste alla fine della guerra. La madre raggiunse i parenti negli Stati Uniti, mentre la sorella e il fratello rimasero in Istria. Nel 1955 Lina partì per l’Australia con il marito Berto Covacio e le figlie Irene e Adriana. Silvia nacque ad Adelaide nel 1957. Quando in una registrazione salutò i parenti triestini, questi potevano finalmente sentire la voce di una bambina che conoscevano solo a distanza.",
+        "refs": [
+          "ricerca-94afe58f1452a3",
+          "ricerca-42c02902d3e386",
+          "ricerca-b09070142bd016"
+        ]
+      },
+      {
+        "title": "Un registratore attraversa il mare",
+        "text": "Per ascoltare una bobina arrivata da Trieste bisognava trovare un amico libero con un apparecchio. In una lettera del 28 marzo 1963 Lina raccontò un’attesa di quasi una settimana. I parenti acquistarono un Geloso da 38.000 lire e lo affidarono a una donna diretta in Australia dal figlio. Con il registratore in casa la famiglia poteva comporre un messaggio in più sere.",
+        "refs": [
+          "ricerca-b09070142bd016",
+          "ricerca-fac0b4bb44513a"
+        ]
+      },
+      {
+        "title": "Chi lavorava e chi sparecchiava",
+        "text": "Nel 1967 Berto perse il lavoro per alcuni mesi. Lina continuò ad andare al lavoro e lui si occupò della casa. Le voci delle figlie permettono allo storico Aleksej Kalc di seguire anche le occupazioni di un normale sabato. I nastri fanno sentire come i familiari si distribuivano il bucato, i piatti e la spesa in momenti diversi della loro vita ad Adelaide.",
+        "refs": [
+          "ricerca-4aa3934546819f"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Due nomi per ritrovare le carte",
+      "body": "Nel saggio italiano la famiglia compare come Covacio, in quello sloveno come Kovačič. La nota d’archivio di Kalc registra entrambe le forme. Silve, fratello di Berto, raccolse a Trieste ciò che arrivava dall’Australia. La nipote Kristina ordinò il materiale e lo mise a disposizione dello storico.",
+      "refs": [
+        "ricerca-94afe58f1452a3"
+      ]
+    }
+  },
+  "giulio-marongiu": {
+    "name": "Giulio Marongiu",
+    "placeId": "pola",
+    "otherPlaceIds": [],
+    "eraId": "esodo",
+    "years": "dopoguerra–2026",
+    "place": "Pola, Venezia, Alghero e Fertilia",
+    "headline": "Giulio Marongiu, da Pola a Fertilia",
+    "teaser": "A otto anni lasciò Pola sulla Toscana con la famiglia. Dopo un passaggio a Venezia attraversò la penisola verso la Sardegna: prima Alghero, poi le case di Fertilia. Nel 2023 tornò sul Klizia con il figlio Federico.",
+    "sections": [
+      {
+        "title": "Un ragazzo sul Toscana",
+        "text": "Il registro ufficiale delle onorificenze riporta Pola come luogo di nascita di Marongiu e il 13 agosto 1938 come data. Nel volume del Quirinale lui raccontò di essere partito a otto anni con la famiglia sulla nave Toscana, arrivando a Venezia. Suo padre, finanziere sardo, lavorava all’arsenale; sua madre era nata a Pisino.",
+        "refs": [
+          "ricerca-f2a0597839d6ec",
+          "ricerca-8e4bb51986ac70",
+          "ricerca-1b3a61185ce650"
+        ]
+      },
+      {
+        "title": "A Venezia, in attesa di una scelta",
+        "text": "Da bambino non comprese subito la gravità della partenza: il viaggio sembrava un gioco, finché la famiglia si trovò sulla Toscana. A Venezia i bambini dormirono nei letti a castello della caserma Nazario Sauro mentre i genitori cercavano una destinazione. Dopo poche settimane, il padre scelse la Sardegna e la famiglia raggiunse Alghero e poi Fertilia.",
+        "refs": [
+          "ricerca-0e38a3843113df",
+          "ricerca-9b74cad4882f8b",
+          "ricerca-8e4bb51986ac70"
+        ]
+      },
+      {
+        "title": "Il lavoro itinerante",
+        "text": "Fertilia divenne la sua casa, anche se il lavoro lo portò spesso in viaggio per l’Italia. Marongiu lavorò come gruista in diverse regioni. Quando andava a trovare altri istriani nel campo profughi di Bagnoli, un carabiniere al varco gli chiedeva un foglio firmato prima di lasciarlo entrare.",
+        "refs": [
+          "ricerca-0e38a3843113df",
+          "ricerca-9b74cad4882f8b"
+        ]
+      },
+      {
+        "title": "Riconoscere la baia",
+        "text": "Nel 2023 tornò a Pola con il figlio Federico a bordo della barca di legno Klizia. La rotta risalì dal Mediterraneo occidentale verso l’Istria. Avvicinandosi alla baia, riconobbe il porto che conosceva da bambino; nel suo racconto al Quirinale ricordò due mesi e mezzo di navigazione e 800 miglia.",
+        "refs": [
+          "ricerca-0e38a3843113df",
+          "ricerca-9b74cad4882f8b",
+          "ricerca-33cd4423b29fae",
+          "ricerca-8e4bb51986ac70"
+        ]
+      },
+      {
+        "title": "Una testimonianza pubblica",
+        "text": "Il 10 febbraio 2025 Marongiu intervenne al Quirinale come testimone della propria vicenda. La Gazzetta Ufficiale del 2 aprile 2026 registra per lui il grado di Commendatore dell’Ordine al merito della Repubblica, conferito con decreto del 18 dicembre 2025. L’Associazione Egea aveva annunciato la notizia il 16 gennaio 2026.",
+        "refs": [
+          "ricerca-8e4bb51986ac70",
+          "ricerca-06f9a831db344a",
+          "ricerca-d154a7d0d32474",
+          "ricerca-f2a0597839d6ec",
+          "ricerca-9527cb5b163a31"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Una testimonianza e un dato nel registro",
+      "body": "Le pp. 31–32 del volume ufficiale del Quirinale riportano il suo racconto in prima persona: a otto anni partì da Pola con la famiglia sulla Toscana e nel 2023 tornò da Alghero sul Klizia. Il registro delle onorificenze pubblicato nella Gazzetta del 2 aprile 2026 conferma luogo e data di nascita (Pola, 13 agosto 1938) e il decreto per il grado di Commendatore del 18 dicembre 2025. La testimonianza retrospettiva e l’elenco amministrativo documentano fatti diversi.",
+      "refs": [
+        "ricerca-8e4bb51986ac70"
+      ]
+    },
+    "playerSource": "ricerca-9b74cad4882f8b"
+  },
+  "max-fabiani": {
+    "name": "Max Fabiani",
+    "placeId": "trieste",
+    "otherPlaceIds": [
+      "gorizia",
+      "vienna"
+    ],
+    "eraId": "impero",
+    "years": "1865–1962",
+    "place": "Kobdilj, Vienna, Trieste e Gorizia",
+    "headline": "Max Fabiani: dai disegni di via Filzi a una nuova architettura urbana",
+    "teaser": "Architetto e urbanista nato a Kobdilj, Fabiani lavorò con Otto Wagner a Vienna prima di progettare il Narodni dom. Il portale del Ministero della Cultura conserva la scheda del progetto 1901–1904; le riproduzioni dell’Archivio Tecnico del Comune di Trieste permettono di leggere come banca, teatro, albergo e abitazioni furono disposti nello stesso palazzo.",
+    "sections": [
+      {
+        "title": "Da Kobdilj a Vienna",
+        "text": "Maks Fabiani nacque a Kobdilj il 29 aprile 1865 e morì a Gorizia il 12 agosto 1962. La biografia slovena registra la sua formazione alla Technische Hochschule di Vienna dal 1882 al 1887, il lavoro nello studio di Otto Wagner dal 1894 al 1896 e il dottorato in scienze tecniche del 1902. Nel 1917 fu chiamato a dirigere l’ufficio per la ricostruzione di Gorizia: il suo mestiere di architetto si svolse fra progettazione, insegnamento e pianificazione urbana.",
+        "refs": [
+          "ricerca-7700d0ab64b852"
+        ]
+      },
+      {
+        "title": "Il cantiere di via Filzi",
+        "text": "Il progetto triestino si colloca subito dopo quel percorso viennese. Il portale ministeriale lo data 1901–1904 e identifica Fabiani come autore; la mostra ND110 accredita le tavole all’Archivio Tecnico Disegni del Comune di Trieste. La banca slovena acquistò un lotto vicino alla stazione e al tram per Opicina, e i disegni mostrano il teatro e gli spazi economici e associativi inseriti in un unico edificio.",
+        "refs": [
+          "ricerca-87426443830d4f",
+          "ricerca-30b50a6eca154d",
+          "ricerca-660dc4db845556"
+        ]
+      },
+      {
+        "title": "Leggere la biografia attraverso i disegni",
+        "text": "Un particolare rende leggibile la scelta progettuale: dal vestibolo una doppia scala elicoidale in pietra conduceva alla sala di lettura e al teatro, con platea, galleria e lucernario apribile; ai piani superiori si trovavano l’albergo e gli appartamenti. Non è una biografia che spiega da sola l’edificio: il confronto fra la formazione di Fabiani, il progetto schedato dal Ministero e i disegni comunali mostra come un programma urbano moderno fu tradotto in percorsi e spazi concreti. La stessa palazzina, dopo l’incendio e il restauro del 1927, divenne Hotel Regina e in seguito sede universitaria.",
+        "refs": [
+          "ricerca-d4fb75e7907f63",
+          "ricerca-bb4bb41ac7e8da",
+          "ricerca-87426443830d4f"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Narodni dom – Hotel Balkan · progetto di Max Fabiani, 1901–1904",
+      "body": "Il portale del Ministero della Cultura identifica Max Fabiani e l’intervallo 1901–1904. La mostra ND110 accredita i disegni riprodotti all’Archivio Tecnico Disegni del Comune di Trieste. La scheda non fornisce un numero di inventario archivistico per le tavole: il riferimento usato qui è la scheda di progetto ministeriale, insieme alla didascalia della mostra.",
+      "refs": [
+        "ricerca-87426443830d4f"
+      ]
+    }
+  },
+  "ante-brkan": {
+    "name": "Ante Brkan",
+    "placeId": "zara",
+    "otherPlaceIds": [],
+    "eraId": "frontiera",
+    "years": "1918–2004",
+    "place": "Zara e Messina",
+    "headline": "Ante Brkan, fotografo tra atelier, giornale e città in ricostruzione",
+    "teaser": "Fotografo di formazione precoce, Brkan lavorò a Zara per istituzioni e giornale, senza separare il reportage dalla ricerca creativa. La sua biografia aiuta a leggere le fotografie come lavoro, scelta d’autore e memoria pubblica.",
+    "sections": [
+      {
+        "title": "Un anno e un luogo di nascita discussi",
+        "text": "Le fonti collocano la nascita di Ante nel 1918 presso Severin na Kupi, ma non concordano sul giorno né sul piccolo centro: l’Hrvatski biografski leksikon e ULUPUH indicano Veliki Jadrč e il 9 settembre; la Biblioteca civica di Zara riporta Jadro e il 9 novembre. Manteniamo l’anno e la zona comuni senza scegliere una data precisa. Studiò a Messina e terminò la scuola secondaria nel 1936; HBL e ULUPUH attestano che esponeva fotografie già dal 1935.",
+        "refs": [
+          "ricerca-8dbb936d3eb894",
+          "ricerca-d17b3c21e23700",
+          "ricerca-6c95cf44b650f5"
+        ]
+      },
+      {
+        "title": "Dall’amministrazione all’atelier",
+        "text": "I fratelli Brkan tornarono a Zara all’inizio della guerra. Dopo il conflitto Ante lavorò nell’amministrazione comunale e nel 1951 aprì un atelier in via Varoška. La biblioteca colloca prima del 1950 la sua fotografia di via Kovačka, nella serie dedicata a Varoš: lo studio e gli scatti del quartiere appartengono quindi a momenti diversi della ricostruzione.",
+        "refs": [
+          "ricerca-6c95cf44b650f5",
+          "ricerca-d17b3c21e23700",
+          "ricerca-2ec82cac3fa3c1"
+        ]
+      },
+      {
+        "title": "Il fotoreporter del Narodni list",
+        "text": "Dal 1958 al pensionamento nel 1983 Brkan lavorò come fotoreporter per il Narodni list. Il Museo nazionale di Zara conserva una raccolta di circa 30.000 negativi acquistata nel 1995 e descritta come documentazione della ricostruzione, degli eventi e della vita culturale della città. La datazione generale dichiarata dal museo e quella di alcuni singoli oggetti vanno lette separatamente.",
+        "refs": [
+          "ricerca-8dbb936d3eb894",
+          "ricerca-68397c14f55f82"
+        ]
+      },
+      {
+        "title": "«Due persone in una»",
+        "text": "In un’intervista raccolta alla fine di ottobre 1999, Brkan riassunse la differenza tra il lavoro del fotoreporter e quello del fotografo creativo con le parole «due persone in una». Al reportage chiedeva di mostrare una situazione con precisione e chiarezza; nella fotografia creativa cercava invece una visione. La risposta aiuta a leggere insieme le sue immagini documentarie e i suoi esperimenti formali.",
+        "refs": [
+          "ricerca-d62ee09db64f5d"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "«Due persone in una»: reportage e fotografia creativa",
+      "body": "L’intervista ripubblicata da eZadar fu raccolta a fine ottobre 1999. Brkan distingue il compito del fotoreporter, che deve mostrare una situazione con precisione, dalla ricerca della fotografia creativa.",
+      "refs": [
+        "ricerca-d62ee09db64f5d"
+      ]
+    }
+  },
+  "valerio-beltrame": {
+    "name": "Valerio Beltrame",
+    "placeId": "monfalcone",
+    "otherPlaceIds": [
+      "fiume",
+      "pola"
+    ],
+    "eraId": "frontiera",
+    "years": "1913–2010",
+    "place": "Manzano, Monfalcone, Fiume e Pola",
+    "headline": "Valerio Beltrame, dal Cantiere di Monfalcone alla Jugoslavia",
+    "teaser": "Nato a Manzano, Beltrame imparò il mestiere nel Cantiere di Monfalcone e lavorò poi nel porto. Le carte inventariate e le testimonianze pubblicate permettono di seguire il suo passaggio in Jugoslavia, il legame con la ferrovia Šamac–Sarajevo, la detenzione e il lavoro di raccolta della memoria al rientro.",
+    "sections": [
+      {
+        "title": "Un mestiere al Cantiere",
+        "text": "L’inventario ANPI registra la nascita di Beltrame a Manzano il 29 giugno 1913. Scartabellati ricostruisce che, dopo un periodo da bracciante, trovò lavoro nel Cantiere navale di Monfalcone nel 1930; una crisi economica lo lasciò senza quell’impiego nel 1932, e passò a fare lo scaricatore nel porto. La sua biografia mostra perché “monfalconese” possa indicare una comunità di lavoro costruita attorno al Cantiere, non un’origine anagrafica comune.",
+        "refs": [
+          "ricerca-69af7f8189a25a",
+          "ricerca-a73f6828339c9d"
+        ]
+      },
+      {
+        "title": "Lavoro volontario e trasferimento",
+        "text": "Nel dopoguerra partecipò alle brigate di lavoro a Doboj e, dopo un’esperienza che non lo convinse, decise nel luglio 1947 di trasferirsi in Jugoslavia con la famiglia. A Fiume e Pola trovò impieghi diversi. L’inventario del Fondo Bonelli conserva la descrizione di una tessera jugoslava e di un diploma che lo collegano ai volontari della ferrovia Šamac–Sarajevo; le carte non sono allegate in scansione, perciò non si può dedurne una mansione precisa sulla linea.",
+        "refs": [
+          "ricerca-a73f6828339c9d",
+          "ricerca-b49ec03d038954"
+        ]
+      },
+      {
+        "title": "Il ritorno e le testimonianze raccolte",
+        "text": "La rottura del giugno 1948 mutò il suo rapporto con la Jugoslavia. Dopo l’arresto e 280 giorni di detenzione, fu scarcerato per insufficienza di prove e rientrò in Italia. Tornò a lavorare nel porto e raccolse racconti degli emigrati; secondo Scartabellati, quel repertorio venne poi distrutto. Gli inventari ANPI e Feltrinelli mantengono oggi descrizioni di documenti diversi — certificati di detenzione, tessera e diploma ferroviari — senza sostituire le carte originali.",
+        "refs": [
+          "ricerca-941753495bc69a",
+          "ricerca-a73f6828339c9d",
+          "ricerca-69af7f8189a25a",
+          "ricerca-b49ec03d038954"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "Due inventari, documenti diversi",
+      "body": "L’inventario ANPI colloca i certificati di detenzione nel fascicolo personale 137 e fornisce i dati anagrafici. Il Fondo Bonelli elenca separatamente la tessera e il diploma per la ferrovia. I cataloghi sono consultabili online, ma non mostrano le copie descritte.",
+      "refs": [
+        "ricerca-69af7f8189a25a"
       ]
     }
   },
@@ -11275,6 +12827,13 @@ const researchDocuments = [
           "ricerca-4c70d05f5d5433",
           "ricerca-7e31063fde616e"
         ]
+      },
+      {
+        "title": "Sergio Endrigo, un cantautore tra Pola e l’Italia",
+        "text": "In un’intervista firmata da Roberto Faben e pubblicata l’11 marzo 2023, la figlia Claudia Endrigo ricorda il padre attraverso la vita di casa: gli piacevano la cucina, la pesca e raccontare barzellette; le estati trascorse insieme le sono rimaste nella memoria come felici. La sua testimonianza restituisce un uomo affettuoso e presente, diverso dall’immagine di malinconia associata alle canzoni, senza ridurre l’una all’altra.",
+        "refs": [
+          "ricerca-1a6d45017c1eed"
+        ]
       }
     ],
     "publishedOn": "2026-12-02",
@@ -11285,6 +12844,7 @@ const researchDocuments = [
         "ricerca-2d492070b9d28f"
       ]
     },
+    "playerSource": "ricerca-7df7860015e2fc",
     "shareImage": {
       "src": "assets/endrigo-recanati-1999.jpg",
       "alt": "Tre musicisti posano insieme a Recanati, prima di una serata dedicata a Giacomo Leopardi."
@@ -11672,6 +13232,68 @@ const researchDocuments = [
         "ricerca-c493cfe4729e47"
       ]
     }
+  },
+  "maria-bernetic": {
+    "name": "Marija Bernetič / Maria Bernetic",
+    "placeId": "trieste",
+    "otherPlaceIds": [],
+    "eraId": "frontiera",
+    "years": "14 marzo 1902 – 1 marzo 1993",
+    "place": "Trieste, rione San Giacomo; attività politica nella Venezia Giulia e in Slovenia",
+    "headline": "Maria Bernetic, antifascista e deputata per Trieste",
+    "teaser": "Sarta, militante antifascista e dirigente politica, Bernetic entrò alla Camera nel 1963. Nei suoi interventi portò questioni di lavoro e diritti della minoranza slovena, fra cui il riconoscimento dei diplomi per le scuole con lingua d’insegnamento slovena.",
+    "sections": [
+      {
+        "title": "Il nome e il rione operaio",
+        "text": "Marija Bernetič crebbe a San Giacomo, il rione operaio di Trieste. Da giovane lavorò come sarta. Durante la prima guerra mondiale la scarsità di cibo portò le donne del quartiere in piazza. Bernetič fu arrestata dopo una manifestazione. Il 30 luglio 1918 fu condannata a ventiquattro ore di reclusione e a dieci corone di multa. Negli atti del Parlamento italiano il suo nome compare nella forma Maria Bernetic.",
+        "refs": [
+          "ricerca-ccb776085e15a1",
+          "ricerca-5afc308c455026"
+        ]
+      },
+      {
+        "title": "Antifascismo, clandestinità e carcere",
+        "text": "Lavorò nei gruppi femminili e giovanili del Partito comunista, al quale aderì nel 1921. Dopo l’arresto del 1922 le furono inflitti due anni di carcere e due di sorveglianza speciale. Nel 1933 fuggì in Francia, dove organizzò le lavoratrici italiane emigrate. Tornò clandestinamente in Italia come corriere. Arrestata a Genova nell’aprile 1939, nel marzo successivo fu condannata a sedici anni dal Tribunale speciale fascista.",
+        "refs": [
+          "ricerca-ccb776085e15a1",
+          "ricerca-dfe2c6170724bf"
+        ]
+      },
+      {
+        "title": "Dalla Resistenza alla politica del dopoguerra",
+        "text": "Uscita dal carcere di Perugia nell’estate del 1943, tornò a Trieste. In novembre fu arrestata e torturata. I compagni riuscirono a liberarla. Con il nome di battaglia Marina militò nel battaglione Alma Vivoda e nella Brigata d’assalto Triestina. In Slovenia si occupò delle unità partigiane italiane e nel dicembre 1944 contribuì alla formazione della brigata Fratelli Fontanot. Il 1° maggio 1945 rientrò a Trieste.",
+        "refs": [
+          "ricerca-ccb776085e15a1",
+          "ricerca-dfe2c6170724bf"
+        ]
+      },
+      {
+        "title": "Organizzare le donne nel dopoguerra",
+        "text": "Dopo la guerra contribuì a fondare l’Unione delle donne antifasciste italiane e slave. Il lessico biografico sloveno la segue ai congressi internazionali delle donne a Praga nel 1946, a Budapest nel 1948 e a Mosca nel 1949. Vi portò l’esperienza delle donne italiane e slovene che vivevano a Trieste sotto amministrazione militare angloamericana.",
+        "refs": [
+          "ricerca-ccb776085e15a1"
+        ]
+      },
+      {
+        "title": "Una deputata slovena alla Camera",
+        "text": "Dal Consiglio comunale di Trieste, dove sedette dal 1955 al 1964, passò alla Camera, nella quale fu eletta nel 1963. Durante la legislatura portò in aula la situazione dei cantieri di Trieste e Muggia e delle scuole slovene. Nel gennaio 1968 il caso di cinque maestre le permise di chiedere al governo italiano di trattare con quello jugoslavo il riconoscimento dei diplomi conseguiti oltre confine.",
+        "refs": [
+          "ricerca-efd97e320e01ae",
+          "ricerca-e22805c8d67103",
+          "ricerca-dfe2c6170724bf",
+          "ricerca-55b4d1655d51c0"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "La replica di Maria Bernetic",
+      "body": "A pagina 42345 il nome dell’oratrice segna il passaggio dalla decisione del governo alla proposta della deputata. Maria Bernetic chiede il riconoscimento reciproco dei diplomi agli insegnanti che hanno studiato oltre confine.",
+      "refs": [
+        "ricerca-80f3e4553cad8e"
+      ]
+    },
+    "plateId": "studio-scuole-bernetic-1968-42345"
   },
   "alois-e-iosif-belulovici": {
     "name": "Alois e Iosif Belulovici",
@@ -12160,6 +13782,60 @@ const researchDocuments = [
       ]
     }
   },
+  "fritz-hungerleider": {
+    "name": "Fritz Hungerleider",
+    "placeId": "trieste",
+    "otherPlaceIds": [],
+    "eraId": "fascismo",
+    "years": "1920–1998",
+    "place": "Vienna, Trieste e Shanghai",
+    "headline": "Fritz Hungerleider: beni a Trieste, grammofono in viaggio, ritorno sulla Marine Falcon",
+    "teaser": "Per Fritz il legame documentato con Trieste riguarda i beni di famiglia rimasti in un container, non un porto d’imbarco individuale per Shanghai: le fonti consultate non lo identificano. Il grammofono Telraphon è descritto a bordo durante il viaggio verso Shanghai; una lista JDC del rimpatrio del 1947 lo registra poi sulla Marine Falcon al ritorno da Shanghai, senza indicare il giorno del viaggio.",
+    "sections": [
+      {
+        "title": "Un nome nei registri dei rifugiati",
+        "text": "Il ritratto dell’ÖBR del 2022 identifica per esteso Fritz Hungerleider (1920–1998) e riferisce che, poco dopo l’Anschluss, i genitori lo mandarono a Shanghai prima da solo, raggiungendolo in seguito. Von Lingen scrive invece che Fritz fuggì con i genitori. Un registro alfabetico di rifugiati compilato a Shanghai nel 1944–1945 lo elenca come nato a Vienna nel 1920, ma non dà la data d’arrivo né il porto di partenza. Non è stato individuato un manifesto passeggeri o un biglietto individuale della partenza; manteniamo entrambe le versioni sulla sequenza familiare.",
+        "refs": [
+          "ricerca-343780170c9519",
+          "ricerca-a41d48aa192e28",
+          "ricerca-1ca9e66eac150b"
+        ]
+      },
+      {
+        "title": "Il dono del 1933 sulla nave",
+        "text": "Il saggio di von Lingen attribuisce a Fritz il grammofono portatile Telraphon ricevuto per il bar mitzvah nel 1933 e riferisce che lo portò con sé nel 1938, ascoltandolo durante la traversata. L’articolo riproduce la fotografia del grammofono con didascalia “Gramophone of Fritz Hungerleider” e la foto della festa con il nome completo. Il rinvio alla foto familiare è discordante: la nota 50 indica p. 195 del catalogo, la didascalia della Fig. 3 p. 196. Senza il catalogo originale accessibile, non possiamo risolvere la pagina né indicare una segnatura o il luogo attuale dell’oggetto.",
+        "refs": [
+          "ricerca-a41d48aa192e28",
+          "ricerca-de93279124a6cd",
+          "ricerca-a86bec445542b9"
+        ]
+      },
+      {
+        "title": "Ingeborg, Shanghai e il ritorno",
+        "text": "La testimonianza di Ingeborg pubblicata dall’ÖBR nel 2022 dice che conobbe Fritz a Shanghai a dodici anni e che abitavano nello stesso edificio; non parla del suo viaggio. Sul ritorno, l’indice NLI DAL-121 riporta Shanghai–Vienna e il Jewish Museum Vienna indica il 1947. La lista JDC n. 1319693, catalogata nel 1947, contiene una scansione di una pagina intestata “Shanghaiheimkehrer \"Marine Falcon\"” (“rimpatriati da Shanghai, Marine Falcon”): la riga “Hungerleider | Fritz | 5.1.1920 | O.B.” è seguita dalle righe di Ingeborg (16.12.1926) e Karoline Hungerleider (8.10.1888). La scheda JDC specifica origine Shanghai, destinazione Vienna e nave Marine Falcon; non dà giorno o mese del viaggio, e la destinazione Vienna non prova il porto di sbarco. Il codice “O.B.” non è interpretato qui. La nave corrisponde a von Lingen, p. 534, che colloca il viaggio nel gennaio 1947, ma lo stesso saggio a p. 533 colloca l’arrivo a Vienna nel novembre 1947 dopo un itinerario Shanghai–Genova e treno da Napoli; Pokorny indica il 1946. Il documento JDC conferma l’iscrizione di Fritz sulla Marine Falcon e il catalogo 1947, ma non risolve il mese; l’esatta cronologia resta aperta.",
+        "refs": [
+          "ricerca-fec7cd5df1ca3f",
+          "ricerca-730d391ee260c1",
+          "ricerca-86383006776a8d",
+          "ricerca-b4502bb1a88b02",
+          "ricerca-f36be500401de8",
+          "ricerca-b413d59e402bb2",
+          "ricerca-967eba3c91a38a",
+          "ricerca-b60d2d5c312354",
+          "ricerca-aab54651ce4193",
+          "ricerca-ae012dd18412aa"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-03",
+    "record": {
+      "title": "I registri dei rifugiati e il ritorno da Shanghai",
+      "body": "La National Library of Israel descrive due fascicoli del Far Eastern Jewish Central Information Bureau (DALJEWCIB), conservati negli Archives of the Jewish People. DAL-196 è un registro alfabetico di rifugiati a Shanghai compilato circa tra luglio 1944 e settembre 1945, 151 pp.; la voce “Hungerleider, Fritz” lo indica come nato a Vienna nel 1920. DAL-121 è un fascicolo di corrispondenza in uscita del 1947, 565 pp., in inglese, tedesco, russo e yiddish; il suo indice riporta per Fritz il percorso Shanghai–Vienna e la nascita il 5 gennaio 1920. La distinta lista passeggeri JDC n. 1319693, catalogata nel 1947 e collegata alla scansione di una pagina per la Marine Falcon, riporta Fritz con la data di nascita 5.1.1920. La scansione non reca giorno o mese del viaggio; la destinazione Vienna nei metadati non identifica il porto di sbarco. Le pagine NLI sono descrizioni archivistiche e trascrizioni d’indice, non scansioni dei singoli documenti.",
+      "refs": [
+        "ricerca-1ca9e66eac150b"
+      ]
+    }
+  },
   "vojka-ruzic": {
     "name": "Vojka Ružić",
     "placeId": "split",
@@ -12635,6 +14311,22 @@ const researchDocuments = [
     "license": {
       "label": "CC BY 3.0",
       "url": "https://creativecommons.org/licenses/by/3.0/"
+    }
+  },
+  "studio-narodni-dom": {
+    "src": "assets/trieste-piazza.webp",
+    "width": 1000,
+    "height": 656,
+    "url": "https://www.kamra.si/it/elemento-multimediale/narodni-dom-trst/",
+    "title": "Piazza della Caserma davanti al Narodni dom",
+    "alt": "Una veduta a colori mostra il palazzo sulla piazza, alcuni passanti e un tram sulla destra.",
+    "caption": "OZE NŠK, Trieste · Kamra, CC BY-NC",
+    "credit": "Fotografo non indicato · Fondo OZE NŠK, Trieste",
+    "sourceId": "ricerca-4b29f25c2ddebf",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY-NC",
+      "url": "https://www.kamra.si/pogoji-uporabe/"
     }
   },
   "studio-buccari-nuvole-e-terremoti": {
@@ -13113,6 +14805,22 @@ const researchDocuments = [
       "url": "https://creativecommons.org/publicdomain/mark/1.0/"
     }
   },
+  "studio-scuole-bernetic-1968-42345": {
+    "src": "assets/camera-bernetic-1968-42345.webp",
+    "width": 1666,
+    "height": 2355,
+    "url": "https://documenti.camera.it/_dati/leg04/lavori/stenografici/sed0794/sed0794.pdf#page=7",
+    "title": "La replica di Maria Bernetic",
+    "alt": "Pagina 42345 del verbale della Camera. Il testo italiano è stampato su due colonne.",
+    "caption": "In alto a sinistra si legge l’esito dei ricorsi di Evelina Pahor e Carolina Malalan. La replica di Maria Bernetic comincia in basso nella stessa colonna e prosegue in quella di destra.",
+    "credit": "Camera dei deputati",
+    "sourceId": "ricerca-80f3e4553cad8e",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY-NC-ND 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+    }
+  },
   "studio-voci-istriane": {
     "src": "assets/istroromeno-calindaru-1905.webp",
     "width": 846,
@@ -13386,7 +15094,10 @@ const researchDocuments = [
   const aliases = new Map();
   for (const [id,item] of Object.entries(bibliography)) {
     const existing = byURL.get(item.url);
-    if (existing) aliases.set(id,existing);
+    if (existing) {
+      aliases.set(id,existing);
+      if (item.player && !sources[existing].player) sources[existing].player = item.player;
+    }
     else { sources[id] = item; byURL.set(item.url,id); }
   }
   const editorialLabels = new Set([
@@ -13419,13 +15130,18 @@ const researchDocuments = [
   "Österreichische Nationalbibliothek · profilo biografico di Leitgeb",
   "Muzeum Historyczne w Lubinie · cartolina del porto di Grado",
   "Il Centro di Documentazione Multimediale ha pubblicato le tre parti del convegno ANVGD sulla strage di Vergarolla. Il dossier raccoglie le registrazioni delle tre sessioni.",
-  "Leggi la scheda"
+  "Leggi la scheda",
+  "Beatrice Raveggi e Daniela Velli spiegano come l’incontro con Claudio nella scuola di Scandicci sia diventato un libro.",
+  "Nel 2022 Claudio raccontò la sua storia agli studenti della scuola Altiero Spinelli di Scandicci. Le insegnanti Beatrice Raveggi e Daniela Velli scelsero di narrare l’infanzia di un ragazzo che avevano conosciuto ormai anziano. Nel 2023 pubblicarono In tempo di pace. Per vedere come Claudio stesso descriveva le fotografie di famiglia si può tornare alla sua intervista con Elio Varutti. Lì la madre Anna e il padre Bruno sono riconoscibili dietro il banco di Firenze.",
+  "Testimonianze dell’esodo e della prigionia, letture di diari e incontri fra generazioni.",
+  "Canali delle registrazioni"
 ]);
   for (const item of Object.values(sources)) {
     if (editorialLabels.has(item.title)) item.localizedTitle = true;
   }
   for (const [id,p] of Object.entries(additions)) {
     for (const section of [...p.sections,p.record]) section.refs = [...new Set(section.refs.map(ref=>aliases.get(ref) || ref))];
+    if (p.playerSource) p.playerSource = aliases.get(p.playerSource) || p.playerSource;
     people[id] = p;
   }
   for (const [id,place] of Object.entries({
@@ -13794,6 +15510,33 @@ const researchDocuments = [
       [
         "vite/zoran-music",
         "Zoran Mušič"
+      ]
+    ]
+  },
+  "padriciano": {
+    "region": "Carso triestino",
+    "years": "1954–1966 · Bambini e ragazzi nel campo",
+    "intro": "Oliva Maria Morgan ricordava la maestra della prima classe. Di Luciana Melon si conserva una fotografia scattata qui nel marzo 1956. Zvonimir Radolović raccontò il proprio passaggio dal campo dieci anni dopo. L’ex centro oggi ospita un museo.",
+    "text": "Il punto indica l’area dell’ex campo registrata in OpenStreetMap. Per raggiungere il museo, l’indirizzo è Località Padriciano 60. Nell’Archivio di Stato di Trieste si conservano anche fotografie di due campi, Padriciano e Villa Carsia, scattate durante la distribuzione dei pacchi natalizi tra il 1962 e il 1966.",
+    "name": "Padriciano / Padriče",
+    "refs": [
+      "ricerca-24ddc1c54b2769",
+      "ricerca-4d9f0b6f665144",
+      "ricerca-eecc195034d34f",
+      "ricerca-4e5d690188c24e"
+    ],
+    "links": [
+      [
+        "vite/oliva-maria-morgan",
+        "Oliva Maria Morgan"
+      ],
+      [
+        "vite/luciana-melon",
+        "Luciana Melon"
+      ],
+      [
+        "vite/zvonimir-radolovic",
+        "Zvonimir Radolović"
       ]
     ]
   }
@@ -14199,6 +15942,23 @@ const researchDocuments = [
     ]
   },
   {
+    "before": "vergarolla-dukovski",
+    "beforeWhen": null,
+    "sortDate": "1945",
+    "row": [
+      "1945",
+      "Prozor boga Marsa, la fotografia delle macerie",
+      "La Biblioteca civica di Zara data la fotografia al 1945 e descrive il campanile di Sant’Anastasia illuminato sopra le macerie.",
+      "frontiera",
+      "ricerca-6c95cf44b650f5",
+      {
+        "href": "studi/zara-in-fotografia/index.html#zara-macerie-mercato-brkan",
+        "title": "Macerie, case e mercato: Zara vista da Ante Brkan"
+      },
+      "zara-in-fotografia-zara-macerie-mercato-brkan"
+    ]
+  },
+  {
     "before": "pupoviolence",
     "beforeWhen": "Maggio–giugno 1945",
     "sortDate": "1945-01-11",
@@ -14269,6 +16029,57 @@ const researchDocuments = [
   {
     "before": "osimo",
     "beforeWhen": null,
+    "sortDate": "1955-10",
+    "row": [
+      "Ottobre 1955 – maggio 1957",
+      "Oliva ricorda la scuola a Padriciano",
+      "Nel guestbook del museo, Morgan ricorda la scuola e la maestra della prima classe.",
+      "esodo",
+      "ricerca-459b52c960cc28",
+      {
+        "href": "studi/padriciano/index.html#oliva-morgan-la-maestra",
+        "title": "Oliva chiede il nome della maestra"
+      },
+      "padriciano-oliva-morgan-la-maestra"
+    ]
+  },
+  {
+    "before": "osimo",
+    "beforeWhen": null,
+    "sortDate": "1956-03",
+    "row": [
+      "Marzo 1956",
+      "La didascalia colloca Luciana a Padriciano",
+      "La didascalia del periodico la identifica nel campo a un anno e mezzo.",
+      "esodo",
+      "ricerca-38da7e62e10210",
+      {
+        "href": "studi/padriciano/index.html#luciana-melon-la-foto-e-la-mappa",
+        "title": "La didascalia colloca Luciana a Padriciano"
+      },
+      "padriciano-luciana-melon-la-foto-e-la-mappa"
+    ]
+  },
+  {
+    "before": "osimo",
+    "beforeWhen": null,
+    "sortDate": "1962-11-02",
+    "row": [
+      "2 novembre 1962",
+      "Una voce da Adelaide per Trieste",
+      "Con un magnetofono preso in prestito, Lina Sestan Covacio e le figlie cominciano il secondo nastro per i parenti a Trieste.",
+      "esodo",
+      "ricerca-b09070142bd016",
+      {
+        "href": "studi/rotte/index.html#nastri-tra-trieste-e-adelaide",
+        "title": "Una lettera per via aerea, una bobina per mare"
+      },
+      "rotte-nastri-tra-trieste-e-adelaide"
+    ]
+  },
+  {
+    "before": "osimo",
+    "beforeWhen": null,
     "sortDate": "1963-03",
     "row": [
       "Primavera 1963",
@@ -14298,6 +16109,40 @@ const researchDocuments = [
         "title": "Dall’inaugurazione al primo seminario"
       },
       "scienza-sul-confine-due-date-nel-1964"
+    ]
+  },
+  {
+    "before": "osimo",
+    "beforeWhen": null,
+    "sortDate": "1966",
+    "row": [
+      "1966",
+      "Zvonimir arriva a Padriciano",
+      "Il giovane croato ricorda la registrazione a Padriciano e il rimpatrio perché minorenne secondo le autorità.",
+      "esodo",
+      "ricerca-6ad40b04b941a1",
+      {
+        "href": "studi/padriciano/index.html#zvonimir-radolovic-il-passaggio",
+        "title": "Zvonimir arriva a Padriciano"
+      },
+      "padriciano-zvonimir-radolovic-il-passaggio"
+    ]
+  },
+  {
+    "before": "osimo",
+    "beforeWhen": null,
+    "sortDate": "1968-01-16",
+    "row": [
+      "16 gennaio 1968",
+      "Bernetic difende il riconoscimento dei titoli per le maestre delle scuole slovene",
+      "Nell’interrogazione n. 6258 e nella replica, Bernetic chiede una soluzione generale per i titoli delle insegnanti delle scuole slovene di Trieste.",
+      "frontiera",
+      "ricerca-55b4d1655d51c0",
+      {
+        "href": "studi/scuole/index.html#diplomi-e-scuola-slovena",
+        "title": "Cinque maestre, due diplomi riconosciuti"
+      },
+      "scuole-diplomi-e-scuola-slovena"
     ]
   },
   {
@@ -14366,6 +16211,23 @@ const researchDocuments = [
         "title": "Ljubka Šorli, un libro per sessantacinque studenti"
       },
       "abitare-un-libro-per-sessantacinque-studenti"
+    ]
+  },
+  {
+    "before": "go2025",
+    "beforeWhen": null,
+    "sortDate": "2023-07-30",
+    "row": [
+      "30 luglio 2023",
+      "Il Klizia salpa da Alghero",
+      "Giulio Marongiu parte da Alghero al comando del Klizia con il figlio Federico e altri membri dell’equipaggio, per il viaggio di ritorno verso l’Istria.",
+      "esodo",
+      "ricerca-33cd4423b29fae",
+      {
+        "href": "studi/rotte/index.html#giulio-marongiu-pola-fertilia",
+        "title": "Da Pola a Fertilia, il ritorno sul Klizia"
+      },
+      "rotte-giulio-marongiu-pola-fertilia"
     ]
   }
 ]) {

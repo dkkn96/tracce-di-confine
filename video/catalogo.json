@@ -878,6 +878,91 @@
         "en",
         "sl"
       ]
+    },
+    {
+      "slug": "identita-oltre-i-confini-2025",
+      "id": "lyMa4bvxxG8",
+      "title": "Identità oltre i confini - Gorizia, 8-9-10 maggio 2025",
+      "date": "2025-06-21",
+      "seconds": 445,
+      "category": "Lezioni e incontri",
+      "place": "Gorizia / Gorica",
+      "credit": "Video pubblicato dal CDM Arcipelago Adriatico (@cdm-arcipelago-adriatico). La descrizione indica FederEsuli come organizzatore, in collaborazione con ANVGD e CDM, con il patrocinio del Comune di Gorizia e il supporto dell’Unione Italiana; non specifica chi ha curato riprese e montaggio.",
+      "summary": "Resoconto in video della tre giorni “Identità oltre i confini”, svolta a Gorizia dall’8 al 10 maggio 2025: incontro fra giovani delle comunità di Italia, Slovenia e Croazia, presentazione di progetti multimediali e tavola rotonda.",
+      "context": "Il programma della tre giorni prevedeva una proiezione separata, il 9 maggio al Kinemax, del docufilm Rai «Rotta 230° – Ritorno alla Terra dei Padri», diretto da Igor Biddau e dedicato al ritorno di Giulio Marongiu da Fertilia a Pola. Il video qui catalogato è il resoconto della manifestazione, non il docufilm. Per la vicenda di Marongiu, esule da Pola a Fertilia e tornato in Istria da adulto, vedi la scheda biografica e il capitolo dello studio sulle rotte.",
+      "related": [
+        {
+          "label": "Giulio Marongiu, da Pola a Fertilia",
+          "href": "persone/giulio-marongiu/index.html"
+        },
+        {
+          "label": "Il ritorno di Giulio Marongiu a Pola",
+          "href": "studi/rotte/index.html#giulio-marongiu-pola-fertilia"
+        }
+      ],
+      "references": [
+        {
+          "label": "CDM Arcipelago Adriatico · video originale, descrizione e metadati",
+          "url": "https://www.youtube.com/watch?v=lyMa4bvxxG8"
+        },
+        {
+          "label": "Arcipelago Adriatico · video e resoconto della tre giorni",
+          "url": "https://www.arcipelagoadriatico.it/identita-oltre-i-confini-generazioni-a-confronto-per-una-nuova-frontiera-adriatica-videoclip/"
+        },
+        {
+          "label": "ANVGD · annuncio e programma della manifestazione",
+          "url": "https://www.anvgd.it/a-gorizia-capitale-europea-della-cultura-generazioni-a-confronto-per-una-nuova-frontiera-adriatica/"
+        },
+        {
+          "label": "ANVGD · resoconto della manifestazione",
+          "url": "https://www.anvgd.it/identita-oltre-i-confini-generazioni-a-confronto-per-una-nuova-frontiera-adriatica/"
+        },
+        {
+          "label": "Comune di Padova · scheda del docufilm Rotta 230°",
+          "url": "https://www.comune.padova.it/sites/default/files/2024-12/PRESENTAZIONE%20FILM%20ROTTA%20230.pdf#page=1"
+        },
+        {
+          "label": "ANVGD · Giulio Marongiu e il ritorno a Pola",
+          "url": "https://www.anvgd.it/lo-spirito-di-fertilia-unisce-esuli-giuliano-dalmati-e-italiani-delladriatico-orientale/"
+        }
+      ],
+      "cover": true,
+      "coverAttribution": {
+        "caption": {
+          "it": "Stazione di Nova Gorica dalla parte nord-occidentale di Piazza Transalpina, a Gorizia. Fotografia di Ajznponar, 16 ottobre 2010, CC BY-SA 3.0; ritaglio, trattamento cromatico e impaginazione della copertina: Tracce di confine.",
+          "en": "Nova Gorica railway station from the north-west corner of Piazza Transalpina in Gorizia. Photo by Ajznponar, 16 October 2010, CC BY-SA 3.0; crop, colour treatment and cover layout by Tracce di confine.",
+          "sl": "Železniška postaja v Novi Gorici s severozahodnega vogala Trga Transalpina v Gorici. Fotografija Ajznponar, 16. oktober 2010, CC BY-SA 3.0; izrez, barvna obdelava in oblikovanje naslovnice: Tracce di confine."
+        },
+        "sourceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceLabel": {
+          "it": "Licenza Creative Commons BY-SA 3.0",
+          "en": "Creative Commons BY-SA 3.0 licence",
+          "sl": "Licenca Creative Commons BY-SA 3.0"
+        },
+        "alt": {
+          "it": "Stazione di Nova Gorica in una fotografia dal piazzale della Transalpina; sulla foto sono sovrapposti il titolo Identità oltre i confini e le sue traduzioni inglese e slovena.",
+          "en": "Nova Gorica station photographed from Piazza Transalpina; the Italian title Identity Beyond Borders and its English and Slovenian translations appear over the image.",
+          "sl": "Postaja Nova Gorica, fotografirana s Trga Transalpina; čez fotografijo so naslov Identiteta onkraj meja ter prevoda v italijanščino in angleščino."
+        }
+      },
+      "editions": {
+        "en": {
+          "title": "Identity beyond borders - Gorizia, 8-9-10 May 2025",
+          "credit": "Video published by CDM Arcipelago Adriatico (@cdm-arcipelago-adriatico). The description identifies FederEsuli as organiser, working with ANVGD and CDM, under the patronage of the Municipality of Gorizia and with the support of the Italian Union; it does not name a camera or editing credit.",
+          "summary": "Video report on the three-day “Identity Beyond Borders” gathering in Gorizia, 8–10 May 2025: discussions among young people from Italy, Slovenia and Croatia, multimedia projects, and a round table.",
+          "context": "The three-day programme also included a separate screening at Kinemax on 9 May of the Rai docufilm “Rotta 230° – Ritorno alla Terra dei Padri”, directed by Igor Biddau and centred on Giulio Marongiu’s return from Fertilia to Pola. This catalogue entry is the event report, not the docufilm. Marongiu’s path from Pola to Fertilia and back to Istria is covered in the linked biography and route-study chapter."
+        },
+        "sl": {
+          "title": "Identiteta onkraj meja - Gorica, 8-9-10. maj 2025",
+          "credit": "Video je objavil CDM Arcipelago Adriatico (@cdm-arcipelago-adriatico). Opis navaja FederEsuli kot organizatorja v sodelovanju z ANVGD in CDM, pod pokroviteljstvom Občine Gorica in ob podpori Italijanske unije; snemanje in montaža nista navedena.",
+          "summary": "Video poročilo o tridnevnem srečanju »Identiteta onkraj meja« v Gorici od 8. do 10. maja 2025: pogovori mladih iz Italije, Slovenije in Hrvaške, multimedijski projekti in okrogla miza.",
+          "context": "Program treh dni je 9. maja v kinu Kinemax predvidel ločeno projekcijo dokumentarnega filma Rai »Rotta 230° – Ritorno alla Terra dei Padri«, ki ga je režiral Igor Biddau in govori o vrnitvi Giulia Marongiua iz Fertilie v Pulj. Tukaj katalogizirani video je poročilo o prireditvi, ne dokumentarni film. Marongiueva pot iz Pulja v Fertilio in poznejša vrnitev v Istro sta predstavljeni v povezani biografiji in poglavju študije o poteh."
+        }
+      },
+      "channel": {
+        "name": "CDM Arcipelago Adriatico",
+        "url": "https://www.youtube.com/@cdm-arcipelago-adriatico"
+      }
     }
   ]
 }

@@ -80,6 +80,22 @@ function stillImage(id) {
   return `<figure class="document-plate"><a href="${escapeHtml(object.src)}"><img src="${escapeHtml(object.src)}" width="${Number(object.width)}" height="${Number(object.height)}" alt="${escapeHtml(object.alt)}"></a><figcaption>${escapeHtml(object.caption)} <a href="${escapeHtml(object.url)}">${escapeHtml(object.credit)}</a>${license}</figcaption></figure>`;
 }
 
+function staticPlayer(source) {
+  if (!source?.player) return "";
+  const {player} = source;
+  const panel = "person-recording";
+  const moments = (player.chapters || []).map(({seconds,label}) => {
+    const watch = new URL(source.url);
+    watch.searchParams.set("t", String(seconds) + "s");
+    const stamp = Math.floor(seconds/60) + ":" + String(seconds%60).padStart(2,"0");
+    return `<li><a href="${escapeHtml(watch.href)}" data-film-moment="${seconds}" aria-controls="${panel}"><time datetime="PT${seconds}S">${stamp}</time><span>${escapeHtml(label)}</span></a></li>`;
+  }).join("");
+  return `<figure class="film-player verg-external"><figcaption><strong>${escapeHtml(player.title)}</strong><span>${escapeHtml(player.credit)}</span></figcaption>
+    ${moments ? `<h3>Passaggi da ascoltare</h3><ol class="film-moments">${moments}</ol>` : ""}
+    <button class="button outline player-toggle" type="button" hidden data-remote-reader="film" data-title="${escapeHtml(player.title)}" data-url="${escapeHtml(player.url)}" aria-expanded="false" aria-controls="${panel}">${player.audioOnly ? "Ascolta la registrazione" : "Carica il filmato qui"}</button>
+    <a class="text-action" href="${escapeHtml(source.url)}">${player.audioOnly ? "Apri la registrazione su YouTube" : "Apri il filmato su YouTube"}</a><div id="${panel}" hidden></div></figure>`;
+}
+
 function staticArticle(id, person, canonical) {
   const used = new Set(person.sections.flatMap(section => section.refs));
   for (const id of person.record.refs) used.add(id);
@@ -90,13 +106,8 @@ function staticArticle(id, person, canonical) {
     if (sources[sourceId]) used.add(sourceId);
   }
   const folio = (person.folio?.pages || []).map(stillImage).join("");
-  const recordPlayer = sources[person.playerSource];
-  const chapters = (recordPlayer?.player?.chapters || []).map(({seconds,label}) => {
-    const watch = new URL(recordPlayer.url);
-    watch.searchParams.set("t", String(seconds) + "s");
-    return `<li><a href="${escapeHtml(watch.href)}">${escapeHtml(label)}</a></li>`;
-  }).join("");
-  const sections = person.sections.map((section,i) => `<section class="person-section"><h2>${escapeHtml(section.title)}</h2><p>${escapeHtml(section.text)}</p>${person.editorialImage?.section === i ? storyIllustration(person.editorialImage,escapeHtml) : ""}${paragraphReferences(section.refs)}</section>`).join("\n");
+  const player = staticPlayer(sources[person.playerSource]);
+  const sections = person.sections.map((section,i) => `<section class="person-section"><h2>${escapeHtml(section.title)}</h2><p>${escapeHtml(section.text)}</p>${person.editorialImage?.section === i ? storyIllustration(person.editorialImage,escapeHtml) : ""}${paragraphReferences(section.refs)}</section>${i === 0 ? player : ""}`).join("\n");
   const record = person.record;
   const films = atlasVideosByRoute[`persone/${id}/index.html`] || [];
   const videoLinks = relatedFilmList(films,escapeHtml);
@@ -106,7 +117,6 @@ function staticArticle(id, person, canonical) {
   const citation = readingCitationMarkup("story",person.name + " · " + person.headline,canonical,escapeHtml,"it");
   return `<article class="wrap inner-page person-reader"><header class="person-head"><p class="micro overline"><span>${escapeHtml(person.years)}</span> · <span>${escapeHtml(person.place)}</span></p><h1>${escapeHtml(person.name)}</h1><p class="person-headline">${escapeHtml(person.headline)}</p><p class="lead">${escapeHtml(person.teaser)}</p></header>
   <div class="person-essay">${stillImage(person.plateId)}${sections}<section class="story-evidence"><h2>${escapeHtml(record.title)}</h2>${quote}<p>${escapeHtml(record.body)}</p>${paragraphReferences(record.refs)}</section>${stillImage(person.secondPlate)}${folio}
-  ${chapters ? `<section class="person-section"><h2>Passaggi da ascoltare</h2><ol>${chapters}</ol></section>` : ""}
   ${routeLink}${videoLinks}${studyLinkFor(id)}<section class="person-section"><h2>Fonti della storia</h2><ul class="static-references">${sourceList([...used])}</ul></section>${citation}</div></article>`;
 }
 

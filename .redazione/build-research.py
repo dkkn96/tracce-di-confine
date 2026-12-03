@@ -13,8 +13,8 @@ SITE = Path(__file__).resolve().parents[1]
 DATA = SITE / "edizioni/ricerche"
 BASE = "https://dkkn96.github.io/tracce-di-confine/"
 GROUPS = {
-    "Famiglie e spostamenti": ("bambini-esuli-di-pola", "grado-profughi", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
-    "Lavoro e città": ("buccari-nuvole-e-terremoti", "scienza-sul-confine", "atelier-wulz", "trieste-e-le-maree", "gorizia-in-volo", "pescatori-del-carso", "tabacco-adriatico", "saline-di-pirano", "corso-9", "savrinke", "servola", "ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
+    "Famiglie e spostamenti": ("bambini-esuli-di-pola", "grado-profughi", "padriciano", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
+    "Lavoro e città": ("narodni-dom", "zara-in-fotografia", "operai-in-jugoslavia", "buccari-nuvole-e-terremoti", "scienza-sul-confine", "atelier-wulz", "trieste-e-le-maree", "gorizia-in-volo", "pescatori-del-carso", "tabacco-adriatico", "saline-di-pirano", "corso-9", "savrinke", "servola", "ferrovia", "san-giovanni", "miniere", "porti", "budapest"),
     "Scuola e lingue": ("pola-in-un-disco", "tomizza-e-materada", "carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
     "Guerra e persecuzioni": ("ospedale-franja", "rom-sinti-confine", "fiume-1813", "persecuzioni", "el-shatt"),
     "Leggere le fonti": ("una-piazza-due-stati", "versi-memorie-disegni", "censimento-1910", "confronti", "trattati", "archivi", "nomi", "lessico"),
@@ -22,6 +22,10 @@ GROUPS = {
 ORDER = [slug for group in GROUPS.values() for slug in group]
 FEATURED = ("tabacco-adriatico", "saline-di-pirano", "censimento-1910", "grado-profughi")
 HOME = {
+    "narodni-dom": ("1901–2022", "Trieste", "assets/trieste-piazza.webp"),
+    "padriciano": ("1954–1972", "Padriciano", "assets/trieste-1959-golfo-768.webp"),
+    "zara-in-fotografia": ("1945–1955", "Zara", "assets/zara-porta-terraferma-750.webp"),
+    "operai-in-jugoslavia": ("1947–1952", "Monfalcone", "assets/adriatico-atlante-mobile.webp"),
     "versi-memorie-disegni": ("1884–1974", "Trieste, Pola e Boccavizza", "assets/pola-monumento-massimiliano-anteprima.webp"),
     "bambini-esuli-di-pola": ("1945–1958", "Lasciare Pola da bambini", "assets/pola-porto-benedetti.jpg"),
     "una-piazza-due-stati": ("1906–2026", "Gorizia e Nova Gorica", "assets/gorizia-stazione.jpg"),
@@ -79,6 +83,7 @@ PLACE_LABELS.update({"tomaj":"Tomadio / Tomaj", "grado":"Grado / Gradež",
 PLACE_LABELS.update({"buccari":"Buccari / Bakar", "volosca":"Volosca / Volosko", "zagabria":"Zagabria / Zagreb"})
 PLACE_LABELS["cerkno"] = "Circhina / Cerkno"
 PLACE_LABELS["bukovica"] = "Boccavizza"
+PLACE_LABELS["padriciano"] = "Padriciano / Padriče"
 LANGS = {"it":"Italiano","sl":"Slovenščina","hr":"Hrvatski","de":"Deutsch","en":"English","la":"Latina","fur":"Furlan","vec":"Vèneto","hu":"Magyar","ruo":"Vlaški / Žejanski","ar":"العربية"}
 PUBLISHERS = {"gazzettaufficiale.it":"Gazzetta Ufficiale", "treaties.un.org":"United Nations Treaty Collection", "digitallibrary.un.org":"United Nations Digital Library", "doi.org":"Benedetto Zaccaria · Cold War History"}
 DATES = {"gazzettaufficiale.it/eli/gu/1920":"1920", "gazzettaufficiale.it/eli/gu/1947":"1947", "080000028028c6f9":"1947", "080000028014704f":"1954", "record/593473":"1954", "08000002800cda20":"1975–1977", "10.1080/14682745":"2019–2020"}
@@ -348,6 +353,11 @@ def chapters_page(data, names):
             watch_url = "https://www.youtube.com/watch?v=" + video_id
             if watch_url not in {source["url"] for source in c["sources"]}:
                 raise ValueError(f'Recording missing from chapter sources: {watch_url}')
+            start = media.get("startSeconds", 0)
+            if type(start) is not int or start < 0 or start >= media.get("durationSeconds", 1):
+                raise ValueError(f'Invalid opening time in {data["id"]}/{c["id"]}: {start}')
+            embed_start = f"&amp;start={start}" if start else ""
+            watch_start = f"&t={start}s" if start else ""
             panel = prefix + escape(c["id"], quote=True)
             title = escape(line(media["title"]), quote=True)
             moments = []
@@ -367,9 +377,9 @@ def chapters_page(data, names):
             paragraphs += (f'<div class="verg-external chapter-interview"><h3>{title}</h3>'
                            f'<p>{escape(line(media["credit"]))}</p>{timeline}<button class="button outline" type="button"'
                            f' hidden data-remote-reader="film" data-title="{title}"'
-                           f' data-url="https://www.youtube-nocookie.com/embed/{video_id}?playsinline=1&amp;rel=0"'
+                           f' data-url="https://www.youtube-nocookie.com/embed/{video_id}?playsinline=1&amp;rel=0{embed_start}"'
                            f' aria-controls="{panel}" aria-expanded="false">{play_label}</button> '
-                           + a(watch_url, external_label)
+                           + a(watch_url + watch_start, external_label)
                            + f'<div id="{panel}" hidden></div></div>')
         if audio := c.get("archiveAudio"):
             record_url = audio["url"]
@@ -567,12 +577,12 @@ def shelf(data, prefix, person_names):
     def card(book):
         slug = book["id"]
         when,_,fallback = HOME[slug]
-        cover = book.get("image", {})
+        cover = book.get("image") or {}
         opening = book.get("openingPages", {}).get("pages", [])
         img = cover.get("thumb") or cover.get("src") or (opening[0]["preview"] if opening else None)
         if not img:
             img = next((c["facsimile"].get("thumb") or c["facsimile"]["src"] for c in book.get("chapters",[]) if "facsimile" in c), None)
-        if not img and slug not in {"savrinke","radio-capodistria","persecuzioni","alessandria","scuole","san-giovanni","ferrovia"}:
+        if not img and slug not in {"savrinke","radio-capodistria","persecuzioni","alessandria","scuole","san-giovanni","ferrovia","padriciano","zara-in-fotografia","operai-in-jugoslavia"}:
             img = fallback
         picture = f'<img loading="lazy" src="{prefix}{escape(img,quote=True)}" alt="" width="320" height="180">' if img else ""
         names = " · ".join(p["name"] for p in book.get("people",[])[:3])
@@ -608,6 +618,7 @@ def build():
         title = re.search(r'<title>(.*?) · Tracce di confine</title>',f.read_text(),re.S)
         if title: names[f.parent.name] = unescape(title[1])
     sources, people, connections, names_by_place, illustrations = {}, {}, {}, {}, {}
+    person_players = {}
     new_places = {}
     place_guides = {}
     events = []
@@ -640,13 +651,32 @@ def build():
             people[p["id"]] = dict(name=p["name"],placeId=p["placeId"],otherPlaceIds=p.get("otherPlaceIds",[]),eraId=p["era"],years=line(p.get("whenLabel") or p["when"]),place=line(p.get("place")) or PLACE_LABELS.get(p["placeId"],p["placeId"]),headline=line(p["title"]),teaser=line(p["intro"]),sections=sections,publishedOn=p.get("publishedOn", "2026-12-01"),record={"title":line(rec.get("title")) or "Leggere la fonte","body":line(rec.get("body")) or line(p["sources"][0]["detail"]),"refs":[src_id(rec["sourceUrl"])] if rec.get("sourceUrl") and src_id(rec["sourceUrl"]) in sources else ids[:1]})
             if story_period is not None:
                 people[p["id"]]["storyPeriod"] = story_period
+            if selection := p.get("chapterPlayer"):
+                chapter_id, kind = selection["chapter"], selection["media"]
+                if kind not in {"interview", "film", "recording"}:
+                    raise ValueError(f'Unsupported player in {p["id"]}: {kind}')
+                media = next((c.get(kind) for c in d["chapters"]
+                              if c["id"] == chapter_id and p["id"] in c.get("people", [])), None)
+                if not media:
+                    raise ValueError(f'Missing {kind} in {slug}/{chapter_id} for {p["id"]}')
+                video_id = media["youtubeId"]
+                ref = src_id("https://www.youtube.com/watch?v=" + video_id)
+                if ref not in ids:
+                    raise ValueError(f'Recording missing from the sources for {p["id"]}')
+                people[p["id"]]["playerSource"] = ref
+                person_players[ref] = {
+                    "title":line(media["title"]), "credit":line(media["credit"]),
+                    "audioOnly":kind == "recording",
+                    "url":f"https://www.youtube-nocookie.com/embed/{video_id}?playsinline=1&rel=0",
+                    "chapters":[{"seconds":m["seconds"], "label":line(m["label"])} for m in media.get("moments", [])]
+                }
             if art := p.get("editorialImage"):
                 if art["sourceUrl"] not in {s["url"] for s in p["sources"]} or not 0 <= art["section"] < len(sections):
                     raise ValueError(f'Unmatched illustration or source in {p["id"]}')
                 if not all((SITE / art[key]).is_file() for key in ("src", "small")):
                     raise ValueError(f'Missing illustration in {p["id"]}')
                 people[p["id"]]["editorialImage"] = {key:line(value) if isinstance(value,dict) else value for key,value in art.items()}
-            photo = d.get("image", {})
+            photo = d.get("image") or {}
             if (p.get("useStudyImage") or p.get("shareStudyImage")) and photo.get("shareSrc"):
                 people[p["id"]]["shareImage"] = {"src":photo["shareSrc"], "alt":line(photo["shareAlt"])}
             if p.get("useStudyImage"):
@@ -678,7 +708,7 @@ def build():
                     links=[["vite/"+person,names[person]] for person in card["people"]])
                 if "mapHref" in card:
                     new_places[place["id"]]["mapHref"] = card["mapHref"]
-        images = [(d.get("image",{}), "", d["title"], "")]
+        images = [(d.get("image") or {}, "", d["title"], "")]
         for chapter in d.get("chapters", []):
             for doc_id, plate in document_pages(chapter):
                 anchor = "documento-" + doc_id if chapter.get("additionalFacsimiles") else chapter["id"]
@@ -707,6 +737,8 @@ def build():
         path = SITE/"studi"/slug/"index.html"
         path.parent.mkdir(parents=True,exist_ok=True)
         path.write_text(gazetteer(d,names,chapter_titles) if "places" in d else chapters_page(d,names))
+    for ref, player in person_players.items():
+        sources[ref]["player"] = player
     payload = lambda d:json.dumps(d,ensure_ascii=False,indent=2)
     # Resolve duplicate URLs against the existing catalogue before creating new records.
     js = '''"use strict";
@@ -724,7 +756,10 @@ const researchDocuments = '''+payload(gallery)+''';
   const aliases = new Map();
   for (const [id,item] of Object.entries(bibliography)) {
     const existing = byURL.get(item.url);
-    if (existing) aliases.set(id,existing);
+    if (existing) {
+      aliases.set(id,existing);
+      if (item.player && !sources[existing].player) sources[existing].player = item.player;
+    }
     else { sources[id] = item; byURL.set(item.url,id); }
   }
   const editorialLabels = new Set('''+payload([row["it"] for row in json.loads((SITE/"edizioni/rimandi.json").read_text())])+''');
@@ -733,6 +768,7 @@ const researchDocuments = '''+payload(gallery)+''';
   }
   for (const [id,p] of Object.entries(additions)) {
     for (const section of [...p.sections,p.record]) section.refs = [...new Set(section.refs.map(ref=>aliases.get(ref) || ref))];
+    if (p.playerSource) p.playerSource = aliases.get(p.playerSource) || p.playerSource;
     people[id] = p;
   }
   for (const [id,place] of Object.entries('''+payload(new_places)+''')) {

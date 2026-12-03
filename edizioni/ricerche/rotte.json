@@ -1,14 +1,14 @@
 {
   "id": "rotte",
   "title": {
-    "it": "Ripartire dall’Italia. Tre famiglie adriatiche verso Halifax e Melbourne",
-    "sl": "Iz Italije na pot čez ocean. Tri jadranske družine na poti v Halifax in Melbourne",
-    "en": "Leaving Italy for Halifax and Melbourne. Three families from the eastern Adriatic"
+    "it": "Dall’Adriatico al Canada, all’Australia e in Sardegna",
+    "en": "From the Adriatic to Canada, Australia and Sardinia",
+    "sl": "Od Jadrana v Kanado, Avstralijo in na Sardinijo"
   },
   "intro": {
-    "it": "Per i Vodopia, i Riosa e i Sinozich, arrivare in Italia fu solo una tappa. Sul certificato rilasciato a Bagnoli compaiono i nomi di una madre e di suo figlio. A Trieste una compagnia calcolò il prezzo del viaggio per quattro persone. A Udine una famiglia aspettò di sapere in quale paese avrebbe potuto stabilirsi. Seguendo i loro nomi nei documenti e nelle testimonianze, si vede anche quando genitori e figli viaggiarono insieme e quando dovettero aspettarsi sulle due sponde dell’Atlantico.",
-    "sl": "Za družine Vodopia, Riosa in Sinozich je bil prihod v Italijo ena od postaj na poti. Na potrdilu, izdanem v Bagnoliju, sta vpisani imeni matere in sina. V Trstu je ladjar izračunal ceno prevoza za štiri osebe. V Vidmu je družina čakala, da izve, v kateri državi se bo lahko naselila. Če sledimo njihovim imenom v dokumentih in pripovedih, izvemo tudi, kdaj so starši in otroci potovali skupaj in kdaj so morali na snidenje čakati vsak na svoji strani Atlantika.",
-    "en": "For the Vodopia, Riosa and Sinozich families, reaching Italy was one stage of a longer journey. A certificate issued at Bagnoli bears the names of a mother and her son. In Trieste a shipping company priced a crossing for four. In Udine a family waited to learn where they might settle. Following their names through the paperwork and the accounts they later gave reveals when parents and children could travel together and when they had to wait for each other on opposite sides of the Atlantic."
+    "it": "Il certificato di una madre e di suo figlio a Bagnoli, il prezzo di quattro passaggi in nave a Trieste, l’attesa di una destinazione a Udine. Le carte delle famiglie Vodopia, Riosa e Sinozich raccontano come si arrivava a Halifax e a Melbourne. Dai Covacio, stabiliti ad Adelaide, restano a Trieste anche i nastri inviati dall’Australia. La rotta di Giulio Marongiu collega Pola ad Alghero e Fertilia, e nel 2023 torna verso l’Istria sul Klizia.",
+    "en": "A mother and child’s certificate in Bagnoli, the fare for four passages by ship in Trieste, a family in Udine waiting for its destination. Records of the Vodopia, Riosa and Sinozich families trace journeys to Halifax and Melbourne. For the Covacios, who settled in Adelaide, tapes sent from Australia survive in Trieste. Giulio Marongiu’s route links Pola with Alghero and Fertilia, then turns back towards Istria aboard the Klizia in 2023.",
+    "sl": "Potrdilo matere in sina v Bagnoliju, cena štirih ladijskih vozovnic v Trstu, družina v Vidmu, ki čaka na cilj poti. Dokumenti družin Vodopia, Riosa in Sinozich kažejo poti v Halifax in Melbourne. Od Kovačičevih (Covacio), ki so se ustalili v Adelaidi, so se v Trstu ohranili tudi zvočni trakovi, poslani iz Avstralije. Pot Giulija Marongiua povezuje Pulj (Pola) z Algherom in Fertilio, leta 2023 pa se je z ladjo Klizia vrnil v Istro."
   },
   "chapters": [
     {
@@ -353,6 +353,651 @@
       "people": [
         "gina-sinozich"
       ]
+    },
+    {
+      "id": "nastri-tra-trieste-e-adelaide",
+      "placeId": "trieste",
+      "years": "1955–1970",
+      "people": [
+        "lina-sestan-covacio"
+      ],
+      "title": {
+        "it": "Una lettera per via aerea, una bobina per mare",
+        "en": "A letter by air, a reel by sea",
+        "sl": "Pismo z letalom, kolut z ladjo"
+      },
+      "paragraphs": [
+        {
+          "it": "Fra Adelaide e Trieste i tempi di una conversazione dipendevano dall’oggetto imbucato. I Covacio affidavano le lettere alla posta aerea. Per contenere la spesa mandavano le bobine per nave. Quando più registrazioni erano in viaggio, dire la data ad alta voce aiutava chi riceveva a rimetterle in ordine.",
+          "en": "Between Adelaide and Trieste, how long a conversation took depended on what went into the post. The Covacios sent letters by air. Reels travelled by sea to keep costs down. When several recordings were in transit, saying the date aloud helped the listeners put them in order.",
+          "sl": "Čas pogovora med Adelaido in Trstom je bil odvisen od tega, kaj so oddali na pošto. Kovačičevi so pisma pošiljali z letalsko pošto. Da bi prihranili, so kolute pošiljali z ladjo. Če je bilo hkrati na poti več posnetkov, so izgovorjeni datumi prejemnikom pomagali ugotoviti njihov vrstni red."
+        },
+        {
+          "it": "Gli adulti cercavano di scrivere in italiano standard. Davanti al microfono Lina e Berto si rivolgevano ai parenti in dialetto triestino. Le bambine potevano rispondere, esibirsi alla fisarmonica o intervenire durante il pranzo. Kalc distingue il croato di origine di Lina, lo sloveno di Berto e l’inglese che le figlie usavano in Australia. La lingua di una lettera, presa da sola, direbbe poco su questa casa.",
+          "en": "The adults tried to write in standard Italian. At the microphone Lina and Berto addressed relatives in the Trieste dialect. The girls could answer, play the accordion or join in over lunch. Kalc distinguishes Lina’s first language, Croatian, from Berto’s Slovene and the English the daughters used in Australia. The language of a single letter, by itself, says little about this household.",
+          "sl": "Odrasli so se trudili pisati v knjižni italijanščini. Pred mikrofonom sta Lina in Berto sorodnike nagovarjala v tržaškem italijanskem narečju. Hčere so lahko odgovorile, zaigrale na harmoniko ali se v pogovor vključile pri kosilu. Kalc razlikuje med Linino materno hrvaščino, Bertovo slovenščino in angleščino, ki so jo hčere uporabljale v Avstraliji. Iz jezika enega pisma bi o jezikih te družine izvedeli le malo."
+        },
+        {
+          "it": "A Trieste si sono conservate più di cento lettere e una ventina di nastri arrivati dall’Australia, per circa trentacinque ore di registrazione. Alcune bobine furono riutilizzate, cancellando i messaggi precedenti. Kalc pubblica brevi trascrizioni e indica quali voci ascoltò. Il suo conteggio riguarda le spedizioni custodite da un ramo della famiglia.",
+          "en": "More than a hundred letters and about twenty tapes sent from Australia survived in Trieste, totalling roughly thirty-five hours of sound. Reusing some reels erased the earlier messages. Kalc publishes short transcriptions and identifies the voices he heard. His count covers the items preserved by one branch of the family.",
+          "sl": "V Trstu se je ohranilo več kot sto pisem in približno dvajset trakov iz Avstralije s približno petintridesetimi urami zvočnih posnetkov. Nekatere kolute so ponovno uporabili in pri tem izbrisali prejšnja sporočila. Kalc objavlja kratke prepise in pove, čigave glasove je slišal. Preštel je pošiljke, ki jih je ohranila ena veja družine."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.openstarts.units.it/server/api/core/bitstreams/a659898e-78ef-4d8c-9425-07a52154f8b5/content#page=3",
+          "title": "«Semo stadi sai contenti de sentir le vostre vosi». Emigrazione e comunicazione: il caso di una famiglia triestina emigrata in Australia",
+          "by": "Aleksej Kalc",
+          "date": {
+            "it": "Qualestoria, 1, giugno 2007 · pp. 15–17",
+            "en": "Qualestoria, no. 1, June 2007 · pp. 15–17",
+            "sl": "Qualestoria, št. 1, junij 2007 · str. 15–17"
+          },
+          "detail": {
+            "it": "Percorso dei coniugi, nascita delle figlie e provenienza della corrispondenza conservata a Trieste. La nota 6 identifica l’archivio privato e ringrazia Kristina Kovačič per aver ordinato e messo a disposizione il materiale.",
+            "en": "The couple’s route, their daughters’ births and the correspondence preserved in Trieste. Note 6 identifies the private archive and credits Kristina Kovačič with arranging it and making it available.",
+            "sl": "Pot zakoncev, rojstva njunih hčera in izvor dopisovanja, ohranjenega v Trstu. V opombi 6 avtor navede zasebni arhiv in se zahvali Kristini Kovačič, ki je gradivo uredila in mu ga dala na voljo."
+          }
+        },
+        {
+          "url": "https://www.openstarts.units.it/server/api/core/bitstreams/a659898e-78ef-4d8c-9425-07a52154f8b5/content#page=10",
+          "title": "«Semo stadi sai contenti de sentir le vostre vosi». Emigrazione e comunicazione: il caso di una famiglia triestina emigrata in Australia",
+          "by": "Aleksej Kalc",
+          "date": {
+            "it": "Qualestoria, 1, giugno 2007 · pp. 21–23, nota 13",
+            "en": "Qualestoria, no. 1, June 2007 · pp. 21–23, note 13",
+            "sl": "Qualestoria, št. 1, junij 2007 · str. 21–23, op. 13"
+          },
+          "detail": {
+            "it": "La pagina 22 accosta la lettera del 28 marzo 1963 alla trascrizione del nastro 2 del 2 novembre 1962. La nota 10 a pagina 21 distingue la spedizione delle lettere da quella delle bobine.",
+            "en": "Page 22 places the letter of 28 March 1963 alongside a transcription of tape 2, dated 2 November 1962. Note 10 on page 21 distinguishes the way letters and reels travelled.",
+            "sl": "Na strani 22 sta skupaj navedena pismo z dne 28. marca 1963 in prepis drugega traku z dne 2. novembra 1962. Opomba 10 na strani 21 pojasni različen način pošiljanja pisem in kolutov."
+          }
+        },
+        {
+          "url": "https://www.openstarts.units.it/server/api/core/bitstreams/a659898e-78ef-4d8c-9425-07a52154f8b5/content#page=12",
+          "title": "«Semo stadi sai contenti de sentir le vostre vosi». Emigrazione e comunicazione: il caso di una famiglia triestina emigrata in Australia",
+          "by": "Aleksej Kalc",
+          "date": {
+            "it": "Qualestoria, 1, giugno 2007 · pp. 23–24, nota 15",
+            "en": "Qualestoria, no. 1, June 2007 · pp. 23–24, note 15",
+            "sl": "Qualestoria, št. 1, junij 2007 · str. 23–24, op. 15"
+          },
+          "detail": {
+            "it": "Kalc ricostruisce l’arrivo del magnetofono Geloso attraverso la lettera di Lina al suocero e al cognato. La pagina riporta anche il prezzo dell’apparecchio.",
+            "en": "Kalc traces the arrival of the Geloso tape recorder through Lina’s letter to her father-in-law and brother-in-law. The page also gives the price of the machine.",
+            "sl": "Kalc na podlagi Lininega pisma tastu in svaku opiše prihod magnetofona Geloso. Na isti strani navede tudi ceno aparata."
+          }
+        },
+        {
+          "url": "https://www.openstarts.units.it/server/api/core/bitstreams/a659898e-78ef-4d8c-9425-07a52154f8b5/content#page=18",
+          "title": "«Semo stadi sai contenti de sentir le vostre vosi». Emigrazione e comunicazione: il caso di una famiglia triestina emigrata in Australia",
+          "by": "Aleksej Kalc",
+          "date": {
+            "it": "Qualestoria, 1, giugno 2007 · p. 30",
+            "en": "Qualestoria, no. 1, June 2007 · p. 30",
+            "sl": "Qualestoria, št. 1, junij 2007 · str. 30"
+          },
+          "detail": {
+            "it": "Le registrazioni permettono di seguire come Lina, Berto e le figlie si dividevano il lavoro in casa, anche durante i mesi di disoccupazione di Berto nel 1967.",
+            "en": "The recordings show how Lina, Berto and their daughters shared household work, including the months when Berto was out of work in 1967.",
+            "sl": "Iz posnetkov je mogoče razbrati, kako so si Lina, Berto in hčere delili delo doma, tudi v mesecih leta 1967, ko je bil Berto brezposeln."
+          }
+        },
+        {
+          "url": "https://ojs.zrc-sazu.si/twohomelands/article/view/12228",
+          "title": "Pisma in magnetofonski trakovi kot komunikacijska sredstva in viri za preučevanje izseljevanja. Primer tržaške družine v Avstraliji",
+          "by": "Aleksej Kalc",
+          "date": "Dve domovini / Two Homelands, 20 (2004)",
+          "detail": {
+            "it": "Nello studio in sloveno Kalc descrive oltre cento lettere e circa trentacinque ore di registrazioni conservate a Trieste. Il conteggio riguarda i materiali arrivati dall’Australia e rimasti in quella casa.",
+            "en": "Kalc’s Slovene study describes more than a hundred letters and about thirty-five hours of recordings preserved in Trieste. The count covers material sent from Australia which survived in that household.",
+            "sl": "Kalc v slovenskem članku opiše več kot sto pisem in približno petintrideset ur posnetkov v Trstu. Podatki zajemajo pošiljke iz Avstralije, ki so se ohranile v tej hiši."
+          }
+        },
+        {
+          "url": "https://shs.zgodovinsko-drustvo-kovacic.si/sites/default/files/shs2015-1web_dlib.pdf#page=203",
+          "title": "“In This Way We Can Feel Closer”: Audio Letters between Australia and Trieste/Trst",
+          "by": "Aleksej Kalc",
+          "date": {
+            "it": "Studia Historica Slovenica, 15/1 (2015), pp. 201–220",
+            "en": "Studia Historica Slovenica, 15/1 (2015), pp. 201–220",
+            "sl": "Studia Historica Slovenica, 15/1 (2015), str. 201–220"
+          },
+          "detail": {
+            "it": "Studio in inglese dello stesso autore sull’archivio familiare. La pagina 204 distingue le figlie partite dall’Italia dalla terza, nata ad Adelaide. Le pagine 217–218 discutono l’uso delle lingue.",
+            "en": "An English study of the same family archive by the same author. Page 204 distinguishes the daughters who left Italy from the third, born in Adelaide. Pages 217–218 discuss language use.",
+            "sl": "Študija istega avtorja o istem družinskem arhivu je napisana v angleščini. Na strani 204 razlikuje med hčerama, ki sta odšli iz Italije, in tretjo, rojeno v Adelaidi. Na straneh 217–218 obravnava rabo jezikov."
+          }
+        },
+        {
+          "url": "https://www.openstarts.units.it/server/api/core/bitstreams/a659898e-78ef-4d8c-9425-07a52154f8b5/content#page=13",
+          "title": "«Semo stadi sai contenti de sentir le vostre vosi». Emigrazione e comunicazione: il caso di una famiglia triestina emigrata in Australia",
+          "by": "Aleksej Kalc",
+          "date": {
+            "it": "Qualestoria, 1, giugno 2007 · p. 25, nota 18",
+            "en": "Qualestoria, no. 1, June 2007 · p. 25, note 18",
+            "sl": "Qualestoria, št. 1, junij 2007 · str. 25, op. 18"
+          },
+          "detail": {
+            "it": "Kalc cita l’annuncio da Adelaide del 4 luglio 1963 e spiega che i ritardi postali potevano invertire l’ordine di arrivo delle registrazioni.",
+            "en": "Kalc cites the spoken date from Adelaide, 4 July 1963, and explains how postal delays could reverse the order in which the recordings arrived.",
+            "sl": "Kalc navede izgovorjeni datum iz Adelaide, 4. julij 1963, in pojasni, kako so poštne zamude lahko spremenile vrstni red prispelih posnetkov."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.openstarts.units.it/server/api/core/bitstreams/a659898e-78ef-4d8c-9425-07a52154f8b5/content#page=10",
+          "https://www.openstarts.units.it/server/api/core/bitstreams/a659898e-78ef-4d8c-9425-07a52154f8b5/content#page=13"
+        ],
+        [
+          "https://ojs.zrc-sazu.si/twohomelands/article/view/12228",
+          "https://shs.zgodovinsko-drustvo-kovacic.si/sites/default/files/shs2015-1web_dlib.pdf#page=203"
+        ],
+        [
+          "https://www.openstarts.units.it/server/api/core/bitstreams/a659898e-78ef-4d8c-9425-07a52154f8b5/content#page=3",
+          "https://ojs.zrc-sazu.si/twohomelands/article/view/12228"
+        ]
+      ],
+      "evidence": [
+        {
+          "label": {
+            "it": "Lina in cucina, nastro 2 del 2 novembre 1962",
+            "en": "Lina in the kitchen, tape 2, 2 November 1962",
+            "sl": "Lina v kuhinji, drugi trak, 2. november 1962"
+          },
+          "originalLang": "vec",
+          "value": "Ma no fa niente, no laveremo i piati",
+          "translation": {
+            "it": "Ma non importa, non laveremo i piatti.",
+            "en": "Never mind, we’ll leave the dishes.",
+            "sl": "Pa nič zato, posode pač ne bomo pomili."
+          }
+        }
+      ],
+      "evidenceNote": {
+        "it": "Parole di Lina in dialetto triestino, nella trascrizione di Aleksej Kalc, pagina 22, nota 13.",
+        "en": "Lina’s words in the Trieste dialect, transcribed by Aleksej Kalc on page 22, note 13.",
+        "sl": "Linine besede v tržaškem italijanskem narečju po prepisu Alekseja Kalca na strani 22, opomba 13."
+      },
+      "timeline": {
+        "sortDate": "1962-11-02",
+        "era": "esodo",
+        "sourceUrl": "https://www.openstarts.units.it/server/api/core/bitstreams/a659898e-78ef-4d8c-9425-07a52154f8b5/content#page=10",
+        "when": {
+          "it": "2 novembre 1962",
+          "en": "2 November 1962",
+          "sl": "2. november 1962"
+        },
+        "title": {
+          "it": "Una voce da Adelaide per Trieste",
+          "en": "A voice from Adelaide for Trieste",
+          "sl": "Glas iz Adelaide za Trst"
+        },
+        "description": {
+          "it": "Con un magnetofono preso in prestito, Lina Sestan Covacio e le figlie cominciano il secondo nastro per i parenti a Trieste.",
+          "en": "With a borrowed recorder, Lina Sestan Covacio and her daughters begin their second tape for their relatives in Trieste.",
+          "sl": "Lina Sestan Covacio s hčerami na izposojenem magnetofonu začne snemati drugi trak za sorodnike v Trstu."
+        },
+        "before": "osimo"
+      }
+    },
+    {
+      "id": "giulio-marongiu-pola-fertilia",
+      "placeId": "pola",
+      "years": "dopoguerra–2026",
+      "people": [
+        "giulio-marongiu"
+      ],
+      "title": {
+        "it": "Da Pola a Fertilia, il ritorno sul Klizia",
+        "en": "From Pula (Pola) to Fertilia, then back aboard the Klizia",
+        "sl": "Iz Pulja v Fertilio in nazaj na ladji Klizia"
+      },
+      "paragraphs": [
+        {
+          "it": "Giulio Marongiu lasciò Pola quando aveva otto anni. Suo padre, finanziere sardo, lavorava all’arsenale; sua madre era nata a Pisino. La famiglia si imbarcò sulla nave Toscana, che la portò a Venezia. Qui dormì nella caserma Nazario Sauro.",
+          "en": "Giulio Marongiu left Pula (Pola) at the age of eight. His Sardinian father, a Guardia di Finanza officer, worked at the arsenal; his mother was born in Pazin (Pisino). The family sailed on the Toscana to Venice, where they slept in the Nazario Sauro barracks.",
+          "sl": "Giulio Marongiu je Pulj (Pola) zapustil pri osmih letih. Njegov oče, doma s Sardinije in uslužbenec italijanske Guardia di Finanza, je delal v puljskem arzenalu; mati se je rodila v Pazinu (Pisino). Družina se je vkrcala na ladjo Toscana, ki jo je odpeljala v Benetke; tam so prenočili v vojašnici Nazario Sauro."
+        },
+        {
+          "it": "Dopo poche settimane la famiglia partì per la Sardegna. A Fertilia, piccolo centro ancora incompiuto vicino ad Alghero, un giovane sacerdote cercava di costruire una «nuova Pola». Marongiu ricordò un periodo nel vecchio ospedale di Alghero e il trasferimento nelle prime case completate a Fertilia.",
+          "en": "A few weeks later the family left for Sardinia. Near Alghero, Fertilia was still an unfinished town; a young priest hoped to build a “new Pola” (a new Pula) there. Marongiu recalled living for a time in Alghero’s old hospital before the family moved into Fertilia’s first completed houses.",
+          "sl": "Nekaj tednov pozneje je družina odpotovala na Sardinijo. V bližini Alghera je bila Fertilia še nedokončano naselje; mladi duhovnik je tam želel zgraditi »novi Pulj«. Marongiu se je spominjal, da so nekaj časa živeli v stari algherski bolnišnici, nato pa se preselili v prve dokončane hiše v Fertilii."
+        },
+        {
+          "it": "Dopo una vita a Fertilia e viaggi di lavoro in Italia, Marongiu decise di tornare in Istria. Nel 2023 salpò da Alghero sul Klizia, la sua barca di legno, insieme al figlio Federico. Al Quirinale raccontò due mesi e mezzo di navigazione e 800 miglia di mare; all’arrivo riconobbe l’Arena e l’arsenale dove aveva lavorato il padre.",
+          "en": "After a life in Fertilia and work trips across Italy, Marongiu decided to return to Istria. In 2023 he sailed from Alghero aboard the Klizia, his wooden boat, with his son Federico. At the Quirinale he recalled two and a half months at sea and 800 miles travelled; on arrival he recognised the Arena and the arsenal where his father had worked.",
+          "sl": "Po življenju v Fertilii in službenih poteh po Italiji se je Marongiu odločil za vrnitev v Istro. Leta 2023 je z Alghera na krovu svoje lesene barke Klizia izplul s sinom Federicom. V Kvirinalu je povedal, da je plovba trajala dva meseca in pol ter da je preplul 800 milj; ob prihodu je prepoznal Areno in arzenal, kjer je delal njegov oče."
+        },
+        {
+          "it": "La rotta del Klizia richiamava un’altra traversata, senza coincidere con essa. Nella primavera 1948, 13 pescherecci portarono 53 famiglie da Chioggia a Fertilia dopo 20 giorni e 20 notti di navigazione; nel 2023 il Klizia partì da Alghero e proseguì fino a Pola. Marongiu fece il viaggio di ritorno, non la partenza dei pescatori.",
+          "en": "The Klizia’s route recalled another crossing but was not the same journey. In spring 1948, 13 fishing boats carried 53 families from Chioggia to Fertilia after 20 days and 20 nights at sea; in 2023 the Klizia left Alghero and continued to Pula. Marongiu was making a return voyage, not joining the fishermen’s departure.",
+          "sl": "Pot Klizie je spominjala na drugo plovbo, vendar ni bila ista. Spomladi 1948 je 13 ribiških ladij po 20 dneh in 20 nočeh plovbe pripeljalo 53 družin iz Chioggie v Fertilio; leta 2023 je Klizia izplula iz Alghera in nadaljevala do Pulja. Marongiu se je vračal, ni pa bil del odhoda ribičev."
+        },
+        {
+          "it": "Il docufilm di Igor Biddau, Rotta 230°. Ritorno alla Terra dei Padri, fu proiettato al Kinemax di Gorizia il 9 maggio 2025, durante le giornate organizzate da FederEsuli con ANVGD e CDM. La tavola rotonda conclusiva del 10 maggio alla Sala Dora Bassi portò il titolo «Identità oltre i confini». Pochi mesi prima, Marongiu aveva reso al Quirinale una testimonianza in prima persona.",
+          "en": "Igor Biddau’s documentary, Rotta 230°. Ritorno alla Terra dei Padri, was screened at the Kinemax in Gorizia on 9 May 2025, during the event organised by FederEsuli with ANVGD and CDM. The closing roundtable on 10 May at Sala Dora Bassi was titled “Identità oltre i confini” (“Identity beyond Borders”). A few months earlier, Marongiu had given his first-person testimony at the Quirinale.",
+          "sl": "Dokumentarni film Igorja Biddaua Rotta 230°. Ritorno alla Terra dei Padri je bil 9. maja 2025 predvajan v kinu Kinemax v Gorici, v okviru dogodkov, ki so jih pripravili FederEsuli, ANVGD in CDM. Zaključna okrogla miza 10. maja v dvorani Sala Dora Bassi je nosila naslov »Identità oltre i confini« (»Identiteta onkraj meja«). Nekaj mesecev prej je Marongiu na Kvirinalu podal pričevanje v prvi osebi."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32",
+          "https://www.arcipelagoadriatico.it/wp-content/uploads/2023/07/IL-DALMATA-digitale-n.120b-giugno-2023.pdf#page=19"
+        ],
+        [
+          "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32",
+          "https://www.tv2000.it/dibuonmattino/video/la-storia-di-giulio-marongiu-esule-distria-a-8-anni/",
+          "https://www.youtube.com/watch?v=RfL90KxNNPw"
+        ],
+        [
+          "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32",
+          "https://www.anvgd.it/klizia-limbarcazione-del-ritorno-alla-terra-dei-padri-sta-per-arrivare-in-istria/",
+          "https://www.youtube.com/watch?v=RfL90KxNNPw"
+        ],
+        [
+          "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32",
+          "https://www.raicultura.it/raicultura/articoli/2024/10/Rotta-230-Ritorno-alla-Terra-dei-Padri-sulle-tracce-dellesodo-giuliano-dalmata-5839773e-5a5e-4d56-8aca-8942973b7347.html"
+        ],
+        [
+          "https://www.anvgd.it/a-gorizia-capitale-europea-della-cultura-generazioni-a-confronto-per-una-nuova-frontiera-adriatica/",
+          "https://www.anvgd.it/identita-oltre-i-confini-generazioni-a-confronto-per-una-nuova-frontiera-adriatica/",
+          "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Interventi nel Giorno del Ricordo 2025",
+          "url": "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32",
+          "by": {
+            "it": "Presidenza della Repubblica",
+            "en": "Office of the President of the Republic",
+            "sl": "Urad predsednika Republike"
+          },
+          "detail": {
+            "it": "Testimonianza in prima persona di Giulio Marongiu, pp. 31–32 a stampa (PDF pp. 32–33). Racconta l’imbarco sulla Toscana, il passaggio a Venezia, la Sardegna, Alghero, Fertilia e il ritorno sul Klizia. La testimonianza non indica l’anno assoluto della partenza da Pola.",
+            "en": "Giulio Marongiu’s first-person testimony, printed pp. 31–32 (PDF pp. 32–33). It recounts boarding the Toscana, the stop in Venice, Sardinia, Alghero, Fertilia and the return aboard the Klizia. The testimony does not give the departure year from Pula (Pola).",
+            "sl": "Pričevanje Giulia Marongiua v prvi osebi, tiskani str. 31–32 (str. 32–33 v PDF-ju). Opisuje vkrcanje na ladjo Toscana, postanek v Benetkah, Sardinijo, Alghero, Fertilio in vrnitev z ladjo Klizia. Pričevanje ne navaja točnega leta odhoda iz Pulja."
+          },
+          "date": {
+            "it": "10 febbraio 2025",
+            "en": "10 February 2025",
+            "sl": "10. februar 2025"
+          }
+        },
+        {
+          "title": "Celebrazione del “Giorno del Ricordo”",
+          "url": "https://www.quirinale.it/it/video/celebrazione-giorno-ricordo",
+          "by": {
+            "it": "Presidenza della Repubblica",
+            "en": "Office of the President of the Republic",
+            "sl": "Urad predsednika Republike"
+          },
+          "detail": {
+            "it": "Pagina ufficiale del Quirinale; collega alla registrazione integrale della cerimonia sul canale istituzionale YouTube.",
+            "en": "Official Quirinale page; links to the full ceremony recording on the institutional YouTube channel.",
+            "sl": "Uradna stran Kvirinala; vsebuje povezavo do celotnega posnetka slovesnosti na uradnem kanalu YouTube."
+          },
+          "date": {
+            "it": "10 febbraio 2025",
+            "en": "10 February 2025",
+            "sl": "10. februar 2025"
+          }
+        },
+        {
+          "title": "Celebrazione del “Giorno del Ricordo”",
+          "url": "https://www.youtube.com/watch?v=3cNzK76uUGY",
+          "by": {
+            "it": "Canale YouTube della Presidenza della Repubblica",
+            "en": "YouTube channel of the Office of the President of the Republic",
+            "sl": "YouTube kanal urada predsednika Republike"
+          },
+          "detail": {
+            "it": "Ripresa integrale della cerimonia, in italiano. Marongiu interviene dal minuto 37:56 al 40:33. Il testo a stampa è alle pagine 31–32 del volume del Quirinale.",
+            "en": "Full recording of the ceremony in Italian. Marongiu speaks from 37:56 to 40:33. The printed testimony appears on pages 31–32 of the volume published by the Italian Presidency.",
+            "sl": "Celoten posnetek slovesnosti v italijanščini. Marongiu govori od 37:56 do 40:33. Besedilo pričevanja je na straneh 31–32 v zborniku urada italijanskega predsednika."
+          },
+          "date": {
+            "it": "10 febbraio 2025",
+            "en": "10 February 2025",
+            "sl": "10. februar 2025"
+          }
+        },
+        {
+          "title": "La storia di Giulio Marongiu, esule d’Istria a 8 anni",
+          "url": "https://www.tv2000.it/dibuonmattino/video/la-storia-di-giulio-marongiu-esule-distria-a-8-anni/",
+          "by": {
+            "it": "TV2000 · Di buon mattino",
+            "en": "TV2000 · Di buon mattino",
+            "sl": "TV2000 · Di buon mattino"
+          },
+          "detail": {
+            "it": "Intervista in italiano a Giulio Marongiu e al regista Igor Biddau. Marongiu racconta il viaggio da bambino, la sistemazione in Sardegna, il lavoro di gruista e il ritorno a Pola.",
+            "en": "Interview in Italian with Giulio Marongiu and director Igor Biddau. Marongiu recounts his childhood journey, settling in Sardinia, his work as a crane operator and his return to Pola.",
+            "sl": "Intervju v italijanščini z Giuliom Marongiuem in režiserjem Igorjem Biddauom. Marongiu pripoveduje o poti v otroštvu, naselitvi na Sardiniji, delu žerjavista in vrnitvi v Pulj."
+          },
+          "date": {
+            "it": "27 novembre 2024",
+            "en": "27 November 2024",
+            "sl": "27. november 2024"
+          }
+        },
+        {
+          "title": "Intervista a Giulio Marongiu e Igor Biddau",
+          "url": "https://www.youtube.com/watch?v=RfL90KxNNPw",
+          "by": {
+            "it": "Canale YouTube di TV2000",
+            "en": "TV2000 YouTube channel",
+            "sl": "YouTube kanal TV2000"
+          },
+          "detail": {
+            "it": "Registrazione dell’intervista Di Buon Mattino, durata indicata 17 min 44 s. I momenti selezionati riprendono il racconto di Marongiu, non le parole del regista.",
+            "en": "Recording of the Di Buon Mattino interview, listed duration 17 min 44 sec. The selected moments follow Marongiu’s account, not the director’s remarks.",
+            "sl": "Posnetek intervjuja Di Buon Mattino, navedeno trajanje 17 minut in 44 sekund. Izbrani odlomki sledijo Marongiuovi pripovedi, ne besedam režiserja."
+          },
+          "date": {
+            "it": "27 novembre 2024",
+            "en": "27 November 2024",
+            "sl": "27. november 2024"
+          }
+        },
+        {
+          "title": "RITORNO ALLA TERRA DEI PADRI",
+          "url": "https://www.arcipelagoadriatico.it/wp-content/uploads/2023/07/IL-DALMATA-digitale-n.120b-giugno-2023.pdf#page=19",
+          "by": {
+            "it": "Il Dalmata",
+            "en": "Il Dalmata",
+            "sl": "Il Dalmata"
+          },
+          "detail": {
+            "it": "A p. 19 il periodico annuncia la partenza del Klizia da Alghero il 30 luglio, riproduce una carta delle tappe e colloca nel 1946 la partenza di Marongiu da Pola. È una fonte associativa del 2023, non un documento contemporaneo alla partenza familiare.",
+            "en": "Page 19 announces the Klizia’s departure from Alghero on 30 July, includes a map of the planned route and dates Marongiu’s departure from Pola to 1946. This is a 2023 association publication, not a document from the family’s departure.",
+            "sl": "Na str. 19 glasilo napove odhod ladje Klizia iz Alghera 30. julija, objavi zemljevid načrtovane poti in Marongiuov odhod iz Pulja datira v leto 1946. Gre za društveno objavo iz leta 2023, ne za dokument iz časa odhoda družine."
+          },
+          "date": {
+            "it": "19 giugno 2023",
+            "en": "19 June 2023",
+            "sl": "19. junij 2023"
+          }
+        },
+        {
+          "title": "Klizia, l’imbarcazione del Ritorno alla Terra dei Padri, sta per arrivare in Istria",
+          "url": "https://www.anvgd.it/klizia-limbarcazione-del-ritorno-alla-terra-dei-padri-sta-per-arrivare-in-istria/",
+          "by": {
+            "it": "ANVGD",
+            "en": "ANVGD",
+            "sl": "ANVGD"
+          },
+          "detail": {
+            "it": "Cronaca dell’itinerario in corso: il Klizia era partito da Alghero il 30 luglio; Giulio Marongiu ne era proprietario e comandante, con il figlio Federico nell’equipaggio. L’articolo descrive l’arrivo previsto in Istria e la successiva tappa a Pola.",
+            "en": "A report on the voyage in progress: the Klizia left Alghero on 30 July; Giulio Marongiu owned and commanded it, with his son Federico among the crew. The article describes the planned arrival in Istria and the later stop at Pola.",
+            "sl": "Poročilo o potovanju: Klizia je 30. julija izplula iz Alghera; Giulio Marongiu je bil njen lastnik in poveljnik, med posadko je bil tudi njegov sin Federico. Članek napoveduje prihod v Istro in poznejši postanek v Pulju."
+          },
+          "date": {
+            "it": "settembre 2023",
+            "en": "September 2023",
+            "sl": "september 2023"
+          }
+        },
+        {
+          "title": "“Rotta 230°. Ritorno alla Terra dei Padri”, sulle tracce dell'esodo giuliano dalmata",
+          "url": "https://www.raicultura.it/raicultura/articoli/2024/10/Rotta-230-Ritorno-alla-Terra-dei-Padri-sulle-tracce-dellesodo-giuliano-dalmata-5839773e-5a5e-4d56-8aca-8942973b7347.html",
+          "by": {
+            "it": "Rai Cultura",
+            "en": "Rai Cultura",
+            "sl": "Rai Cultura"
+          },
+          "detail": {
+            "it": "Scheda Rai del docufilm di Igor Biddau. Distingue la traversata del 1948, da Chioggia a Fertilia con 13 pescherecci e 53 famiglie, dal viaggio di ritorno del Klizia da Alghero a Pola.",
+            "en": "Rai’s page for Igor Biddau’s documentary. It distinguishes the 1948 crossing from Chioggia to Fertilia by 13 fishing boats with 53 families from the Klizia’s return voyage from Alghero to Pola.",
+            "sl": "Stran Rai o dokumentarnem filmu Igorja Biddaua. Ločuje plovbo leta 1948 od Chioggie do Fertilie, na kateri je 13 ribiških ladij prevažalo 53 družin, od povratne plovbe Klizie iz Alghera v Pulj."
+          },
+          "date": {
+            "it": "ottobre 2024",
+            "en": "October 2024",
+            "sl": "oktober 2024"
+          }
+        },
+        {
+          "title": "A Gorizia Capitale Europea della Cultura, generazioni a confronto per una nuova frontiera adriatica",
+          "url": "https://www.anvgd.it/a-gorizia-capitale-europea-della-cultura-generazioni-a-confronto-per-una-nuova-frontiera-adriatica/",
+          "by": {
+            "it": "ANVGD",
+            "en": "ANVGD",
+            "sl": "ANVGD"
+          },
+          "detail": {
+            "it": "Programma della tre giorni: colloca la proiezione del documentario Rai al Kinemax la mattina successiva agli incontri dell’8 maggio, cioè venerdì 9 maggio; non indica l’ora effettiva di inizio.",
+            "en": "Programme for the three-day event: it places the Rai documentary screening at Kinemax on the morning after the 8 May meetings, Friday 9 May; it does not state the actual start time.",
+            "sl": "Program tridnevnega dogodka: projekcijo dokumentarnega filma Rai na Kinemaxu umešča v jutro po srečanju 8. maja, torej na petek, 9. maja; dejanskega začetka ne navaja."
+          },
+          "date": {
+            "it": "8–10 maggio 2025",
+            "en": "8–10 May 2025",
+            "sl": "8.–10. maj 2025"
+          }
+        },
+        {
+          "title": "Identità oltre i confini: generazioni a confronto per una nuova Frontiera Adriatica",
+          "url": "https://www.anvgd.it/identita-oltre-i-confini-generazioni-a-confronto-per-una-nuova-frontiera-adriatica/",
+          "by": {
+            "it": "ANVGD",
+            "en": "ANVGD",
+            "sl": "ANVGD"
+          },
+          "detail": {
+            "it": "Resoconto ANVGD della tre giorni a Gorizia. Identifica la tavola rotonda conclusiva del 10 maggio con il titolo «Identità oltre i confini»; è distinta dalla proiezione al Kinemax del giorno precedente.",
+            "en": "ANVGD’s report on the three-day event in Gorizia. It names the closing 10 May roundtable “Identità oltre i confini”; that meeting was separate from the Kinemax screening the day before.",
+            "sl": "Poročilo ANVGD o tridnevnem dogodku v Gorici. Zaključno okroglo mizo 10. maja navaja pod naslovom »Identità oltre i confini«; ločena je od projekcije na Kinemaxu prejšnji dan."
+          },
+          "date": {
+            "it": "12 maggio 2025",
+            "en": "12 May 2025",
+            "sl": "12. maj 2025"
+          }
+        },
+        {
+          "title": "Mattarella conferisce a Giulio Marongiu il titolo di Commendatore: un onore per tutta Fertilia",
+          "url": "https://fertilia.org/blog/2026/01/16/mattarella-conferisce-a-giulio-marongiu-il-titolo-di-commendatore-un-onore-per-tutta-fertilia/",
+          "by": {
+            "it": "Rossana Kucich, Associazione Egea – Una Luce sulla Memoria",
+            "en": "Rossana Kucich, Egea Association – A Light on Memory",
+            "sl": "Rossana Kucich, društvo Egea – Luč spomina"
+          },
+          "detail": {
+            "it": "Annuncio dell’associazione locale sull’onorificenza. La pagina colloca la partenza sulla Toscana nel febbraio 1947 e il ritorno dopo 77 anni; la trascrizione del Quirinale non dà il mese o l’anno assoluto.",
+            "en": "Announcement by the local association about the honour. The page places the Toscana departure in February 1947 and the return 77 years later; the Quirinale transcript gives no exact month or calendar year for the departure.",
+            "sl": "Obvestilo lokalnega društva o odlikovanju. Stran odhod z ladjo Toscana umešča v februar 1947 in vrnitev 77 let pozneje; prepis Kvirinala ne navaja točnega meseca ali koledarskega leta odhoda."
+          },
+          "date": {
+            "it": "16 gennaio 2026",
+            "en": "16 January 2026",
+            "sl": "16. januar 2026"
+          }
+        },
+        {
+          "title": "Conferimento di onorificenze dell’Ordine «Al merito della Repubblica italiana»",
+          "url": "https://www.gazzettaufficiale.it/do/gazzetta/downloadPdf?dataPubblicazioneGazzetta=20260402&edizione=0&estensione=pdf&home=true&numeroGazzetta=77&numeroSupplemento=12&progressivo=0&tipoSerie=SG&tipoSupplemento=SO#page=5",
+          "by": {
+            "it": "Segretariato Generale della Presidenza della Repubblica",
+            "en": "General Secretariat of the Office of the President of the Republic",
+            "sl": "Generalni sekretariat urada predsednika Republike"
+          },
+          "detail": {
+            "it": "Supplemento ordinario n. 12 alla Gazzetta Ufficiale, Serie generale n. 77, p. 1. Nella categoria «Commendatore» sono riportati Giulio Marongiu, Pola, 13 agosto 1938 e il decreto del 18 dicembre 2025.",
+            "en": "Ordinary Supplement no. 12 to Official Gazette, General Series no. 77, p. 1. Under “Commendatore” it lists Giulio Marongiu, Pola, 13 August 1938, and the decree dated 18 December 2025.",
+            "sl": "Izredna priloga št. 12 k Uradnemu listu, splošna serija št. 77, str. 1. V kategoriji »Commendatore« so navedeni Giulio Marongiu, Pulj, 13. avgust 1938 in odlok z dne 18. decembra 2025."
+          },
+          "date": {
+            "it": "2 aprile 2026",
+            "en": "2 April 2026",
+            "sl": "2. april 2026"
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "label": {
+            "it": "Giulio Marongiu, testimonianza al Quirinale, p. 31",
+            "en": "Giulio Marongiu, Quirinale testimony, p. 31",
+            "sl": "Giulio Marongiu, pričevanje na Kvirinalu, str. 31"
+          },
+          "originalLang": "it",
+          "value": "Sono partito che avevo 8 anni.",
+          "translation": {
+            "it": "Sono partito che avevo otto anni.",
+            "en": "I left when I was eight.",
+            "sl": "Odšel sem, ko sem bil star osem let."
+          }
+        },
+        {
+          "label": {
+            "it": "Giulio Marongiu, testimonianza al Quirinale, p. 32",
+            "en": "Giulio Marongiu, Quirinale testimony, p. 32",
+            "sl": "Giulio Marongiu, pričevanje na Kvirinalu, str. 32"
+          },
+          "originalLang": "it",
+          "value": "Siamo partiti da Alghero con la mia barca, KLIZIA.",
+          "translation": {
+            "it": "Siamo partiti da Alghero con la mia barca, KLIZIA.",
+            "en": "We left Alghero in my boat, Klizia.",
+            "sl": "Iz Alghera smo odpluli z mojo barko Klizia."
+          }
+        }
+      ],
+      "evidenceNote": {
+        "it": "Estratti dalla testimonianza orale trascritta nel volume della Presidenza della Repubblica, pp. 31–32 a stampa (PDF pp. 32–33). È una memoria retrospettiva; il testo non indica l’anno assoluto della partenza sulla Toscana.",
+        "en": "Excerpts from the oral testimony transcribed in the Office of the President of the Republic’s volume, printed pp. 31–32 (PDF pp. 32–33). This is a retrospective memory; the text does not state the calendar year of the Toscana departure.",
+        "sl": "Odlomka iz pričevanja, prepisanega v publikaciji urada predsednika Republike, tiskani str. 31–32 (str. 32–33 v PDF-ju). Gre za spominsko pričevanje; besedilo ne navaja koledarskega leta odhoda z ladjo Toscana."
+      },
+      "film": {
+        "youtubeId": "3cNzK76uUGY",
+        "startSeconds": 2276,
+        "durationSeconds": 4452,
+        "title": {
+          "it": "La cerimonia integrale del Giorno del Ricordo 2025",
+          "en": "The full 2025 Remembrance Day ceremony",
+          "sl": "Celotna slovesnost ob dnevu spomina 2025"
+        },
+        "credit": {
+          "it": "Presidenza della Repubblica · 10 febbraio 2025 · 74 min 12 s. Registrazione integrale della cerimonia al Quirinale, in italiano; pubblicata sul canale istituzionale della Presidenza.",
+          "en": "Office of the President of the Republic · 10 February 2025 · 74 min 12 sec. Full recording of the ceremony at the Quirinale, in Italian; published on the institution’s official channel.",
+          "sl": "Urad predsednika Republike · 10. februar 2025 · 74 minut in 12 sekund. Celoten posnetek slovesnosti v Kvirinalu v italijanščini; objavljen na uradnem kanalu ustanove."
+        },
+        "moments": [
+          {
+            "seconds": 2276,
+            "label": {
+              "it": "Marongiu prende la parola",
+              "en": "Marongiu begins his testimony",
+              "sl": "Marongiu začne pričevanje"
+            }
+          },
+          {
+            "seconds": 2279,
+            "label": {
+              "it": "Racconta l’età, i genitori e la partenza sulla Toscana",
+              "en": "He recalls his age, parents and departure on the Toscana",
+              "sl": "Spominja se starosti, staršev in odhoda na ladji Toscana"
+            }
+          },
+          {
+            "seconds": 2341,
+            "label": {
+              "it": "La partenza da Alghero sul Klizia",
+              "en": "Setting out from Alghero aboard the Klizia",
+              "sl": "Odhod iz Alghera z ladjo Klizia"
+            }
+          },
+          {
+            "seconds": 2381,
+            "label": {
+              "it": "L’arrivo a Pola e la banchina",
+              "en": "Arrival in Pula / Pola and the quay",
+              "sl": "Prihod v Pulj in na obalo"
+            }
+          },
+          {
+            "seconds": 2433,
+            "label": {
+              "it": "Termina la testimonianza",
+              "en": "The testimony ends",
+              "sl": "Pričevanje se konča"
+            }
+          }
+        ]
+      },
+      "interview": {
+        "youtubeId": "RfL90KxNNPw",
+        "durationSeconds": 1064,
+        "title": {
+          "it": "La storia di Giulio Marongiu tra Pola e Fertilia",
+          "en": "Giulio Marongiu’s story between Pola and Fertilia",
+          "sl": "Zgodba Giulia Marongiua med Puljem in Fertilio"
+        },
+        "credit": {
+          "it": "TV2000, Di Buon Mattino · intervista in italiano a Giulio Marongiu e Igor Biddau · 27 novembre 2024 · 17 min 44 s.",
+          "en": "TV2000, Di Buon Mattino · interview in Italian with Giulio Marongiu and Igor Biddau · 27 November 2024 · 17 min 44 sec.",
+          "sl": "TV2000, Di Buon Mattino · intervju v italijanščini z Giuliom Marongiuem in Igorjem Biddauom · 27. november 2024 · 17 min 44 s."
+        },
+        "moments": [
+          {
+            "seconds": 60,
+            "label": {
+              "it": "Da bambini non capivano la gravità della partenza",
+              "en": "As children, they did not grasp the gravity of leaving",
+              "sl": "Kot otroci niso razumeli resnosti odhoda"
+            }
+          },
+          {
+            "seconds": 122,
+            "label": {
+              "it": "L’arrivo a Venezia e i letti nella caserma",
+              "en": "Arrival in Venice and the beds in the barracks",
+              "sl": "Prihod v Benetke in postelje v vojašnici"
+            }
+          },
+          {
+            "seconds": 259,
+            "label": {
+              "it": "Lingue e nuovi vicini a Fertilia",
+              "en": "Languages and new neighbours in Fertilia",
+              "sl": "Jeziki in novi sosedje v Fertilii"
+            }
+          },
+          {
+            "seconds": 767,
+            "label": {
+              "it": "Riconosce la baia tornando a Pola",
+              "en": "Recognising the bay on his return to Pula / Pola",
+              "sl": "Ob vrnitvi v Pulj prepozna zaliv"
+            }
+          }
+        ]
+      },
+      "timeline": {
+        "sortDate": "2023-07-30",
+        "era": "esodo",
+        "sourceUrl": "https://www.anvgd.it/klizia-limbarcazione-del-ritorno-alla-terra-dei-padri-sta-per-arrivare-in-istria/",
+        "when": {
+          "it": "30 luglio 2023",
+          "en": "30 July 2023",
+          "sl": "30. julij 2023"
+        },
+        "title": {
+          "it": "Il Klizia salpa da Alghero",
+          "en": "The Klizia sails from Alghero",
+          "sl": "Klizia izpluje iz Alghera"
+        },
+        "description": {
+          "it": "Giulio Marongiu parte da Alghero al comando del Klizia con il figlio Federico e altri membri dell’equipaggio, per il viaggio di ritorno verso l’Istria.",
+          "en": "Giulio Marongiu leaves Alghero in command of the Klizia, with his son Federico and other crew members, on a return voyage towards Istria.",
+          "sl": "Giulio Marongiu izpluje iz Alghera kot poveljnik barke Klizia, skupaj s sinom Federicom in drugimi člani posadke, na povratno plovbo proti Istri."
+        },
+        "before": "go2025"
+      }
     }
   ],
   "people": [
@@ -925,6 +1570,546 @@
           "https://ppmhp.hr/donacija-gine-sinozich-muzeju/"
         ]
       ]
+    },
+    {
+      "id": "lina-sestan-covacio",
+      "name": "Lina Sestan Covacio",
+      "placeId": "trieste",
+      "era": "esodo",
+      "when": "1955–1967",
+      "publishedOn": "2026-12-03",
+      "place": {
+        "it": "Istria, Trieste e Adelaide",
+        "en": "Istria, Trieste (Trst) and Adelaide",
+        "sl": "Istra, Trst in Adelaida"
+      },
+      "title": {
+        "it": "La voce di Lina da una cucina di Adelaide",
+        "en": "Lina’s voice from a kitchen in Adelaide",
+        "sl": "Linin glas iz kuhinje v Adelaidi"
+      },
+      "intro": {
+        "it": "Il 2 novembre 1962 Lina ha il lavello pieno e un magnetofono in prestito. Da settimane aspetta di registrare un messaggio per i parenti di Trieste. Comincia con le figlie mentre aspettano che Berto rientri.",
+        "en": "On 2 November 1962 Lina has a sink full of dishes and a borrowed tape recorder. She has been waiting weeks to record a message for her relatives in Trieste. She and her daughters begin while they wait for Berto to come home.",
+        "sl": "Drugega novembra 1962 ima Lina polno korito posode in izposojen magnetofon. Že več tednov čaka na priložnost, da bi sorodnikom v Trstu posnela sporočilo. S hčerami začne, medtem ko čakajo, da se Berto vrne domov."
+      },
+      "headings": [
+        {
+          "it": "Dall’Istria all’Australia",
+          "en": "From Istria to Australia",
+          "sl": "Iz Istre v Avstralijo"
+        },
+        {
+          "it": "Un registratore attraversa il mare",
+          "en": "A tape recorder crosses the sea",
+          "sl": "Magnetofon prečka morje"
+        },
+        {
+          "it": "Chi lavorava e chi sparecchiava",
+          "en": "Who went to work and who cleared the table",
+          "sl": "Kdo je hodil v službo in kdo je pospravljal mizo"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Lina veniva dall’Istria. Si stabilì a Trieste alla fine della guerra. La madre raggiunse i parenti negli Stati Uniti, mentre la sorella e il fratello rimasero in Istria. Nel 1955 Lina partì per l’Australia con il marito Berto Covacio e le figlie Irene e Adriana. Silvia nacque ad Adelaide nel 1957. Quando in una registrazione salutò i parenti triestini, questi potevano finalmente sentire la voce di una bambina che conoscevano solo a distanza.",
+          "en": "Lina came from Istria and settled in Trieste at the end of the war. Her mother joined relatives in the United States, while her sister and brother stayed in Istria. In 1955 Lina left for Australia with her husband Berto Covacio and their daughters Irene and Adriana. Silvia was born in Adelaide in 1957. When she greeted the relatives in Trieste on tape, they could finally hear the voice of a child they had never met.",
+          "sl": "Lina je bila doma iz Istre. Ob koncu vojne se je naselila v Trstu. Njena mati je odšla k sorodnikom v ZDA, sestra in brat pa sta ostala v Istri. Leta 1955 je z možem Bertom Kovačičem ter hčerama Irene in Adriano odpotovala v Avstralijo. Silvia se je leta 1957 rodila v Adelaidi. Ko je na enem od posnetkov pozdravila tržaške sorodnike, so ti končno slišali glas deklice, ki je še nikoli niso srečali."
+        },
+        {
+          "it": "Per ascoltare una bobina arrivata da Trieste bisognava trovare un amico libero con un apparecchio. In una lettera del 28 marzo 1963 Lina raccontò un’attesa di quasi una settimana. I parenti acquistarono un Geloso da 38.000 lire e lo affidarono a una donna diretta in Australia dal figlio. Con il registratore in casa la famiglia poteva comporre un messaggio in più sere.",
+          "en": "To listen to a reel from Trieste, the family had to find a friend with a machine and time to spare. In a letter dated 28 March 1963 Lina recalled waiting almost a week. Relatives bought a Geloso recorder for 38,000 lire and entrusted it to a woman travelling to Australia to join her son. With a recorder at home, the family could put together a message over several evenings.",
+          "sl": "Da bi predvajali kolut iz Trsta, so morali najti prijatelja, ki je imel aparat in prost večer. Lina je v pismu 28. marca 1963 opisala skoraj tedensko čakanje. Sorodniki so za 38.000 lir kupili magnetofon Geloso in ga zaupali ženski, ki je odhajala k sinu v Avstralijo. Z aparatom doma je lahko družina sporočilo snemala več večerov."
+        },
+        {
+          "it": "Nel 1967 Berto perse il lavoro per alcuni mesi. Lina continuò ad andare al lavoro e lui si occupò della casa. Le voci delle figlie permettono allo storico Aleksej Kalc di seguire anche le occupazioni di un normale sabato. I nastri fanno sentire come i familiari si distribuivano il bucato, i piatti e la spesa in momenti diversi della loro vita ad Adelaide.",
+          "en": "In 1967 Berto was out of work for several months. Lina continued to go to work and he kept house. The daughters’ voices also let historian Aleksej Kalc follow the tasks of an ordinary Saturday. From the tapes he traced how the family shared the laundry, washing up and shopping at different times in their life in Adelaide.",
+          "sl": "Leta 1967 je bil Berto več mesecev brezposeln. Lina je še naprej hodila v službo, on pa je skrbel za gospodinjstvo. Zgodovinar Aleksej Kalc je lahko tudi po glasovih hčera sledil opravilom običajne sobote. Posnetki mu omogočajo, da razbere, kako so si v različnih obdobjih življenja v Adelaidi razdelili pranje perila, pomivanje in nakupe."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.openstarts.units.it/server/api/core/bitstreams/a659898e-78ef-4d8c-9425-07a52154f8b5/content#page=3",
+          "https://shs.zgodovinsko-drustvo-kovacic.si/sites/default/files/shs2015-1web_dlib.pdf#page=203",
+          "https://www.openstarts.units.it/server/api/core/bitstreams/a659898e-78ef-4d8c-9425-07a52154f8b5/content#page=10"
+        ],
+        [
+          "https://www.openstarts.units.it/server/api/core/bitstreams/a659898e-78ef-4d8c-9425-07a52154f8b5/content#page=10",
+          "https://www.openstarts.units.it/server/api/core/bitstreams/a659898e-78ef-4d8c-9425-07a52154f8b5/content#page=12"
+        ],
+        [
+          "https://www.openstarts.units.it/server/api/core/bitstreams/a659898e-78ef-4d8c-9425-07a52154f8b5/content#page=18"
+        ]
+      ],
+      "sources": [
+        {
+          "url": "https://www.openstarts.units.it/server/api/core/bitstreams/a659898e-78ef-4d8c-9425-07a52154f8b5/content#page=3",
+          "title": "«Semo stadi sai contenti de sentir le vostre vosi». Emigrazione e comunicazione: il caso di una famiglia triestina emigrata in Australia",
+          "by": "Aleksej Kalc",
+          "date": {
+            "it": "Qualestoria, 1, giugno 2007 · pp. 15–17",
+            "en": "Qualestoria, no. 1, June 2007 · pp. 15–17",
+            "sl": "Qualestoria, št. 1, junij 2007 · str. 15–17"
+          },
+          "detail": {
+            "it": "Percorso dei coniugi, nascita delle figlie e provenienza della corrispondenza conservata a Trieste. La nota 6 identifica l’archivio privato e ringrazia Kristina Kovačič per aver ordinato e messo a disposizione il materiale.",
+            "en": "The couple’s route, their daughters’ births and the correspondence preserved in Trieste. Note 6 identifies the private archive and credits Kristina Kovačič with arranging it and making it available.",
+            "sl": "Pot zakoncev, rojstva njunih hčera in izvor dopisovanja, ohranjenega v Trstu. V opombi 6 avtor navede zasebni arhiv in se zahvali Kristini Kovačič, ki je gradivo uredila in mu ga dala na voljo."
+          }
+        },
+        {
+          "url": "https://www.openstarts.units.it/server/api/core/bitstreams/a659898e-78ef-4d8c-9425-07a52154f8b5/content#page=10",
+          "title": "«Semo stadi sai contenti de sentir le vostre vosi». Emigrazione e comunicazione: il caso di una famiglia triestina emigrata in Australia",
+          "by": "Aleksej Kalc",
+          "date": {
+            "it": "Qualestoria, 1, giugno 2007 · pp. 21–23, nota 13",
+            "en": "Qualestoria, no. 1, June 2007 · pp. 21–23, note 13",
+            "sl": "Qualestoria, št. 1, junij 2007 · str. 21–23, op. 13"
+          },
+          "detail": {
+            "it": "La pagina 22 accosta la lettera del 28 marzo 1963 alla trascrizione del nastro 2 del 2 novembre 1962. La nota 10 a pagina 21 distingue la spedizione delle lettere da quella delle bobine.",
+            "en": "Page 22 places the letter of 28 March 1963 alongside a transcription of tape 2, dated 2 November 1962. Note 10 on page 21 distinguishes the way letters and reels travelled.",
+            "sl": "Na strani 22 sta skupaj navedena pismo z dne 28. marca 1963 in prepis drugega traku z dne 2. novembra 1962. Opomba 10 na strani 21 pojasni različen način pošiljanja pisem in kolutov."
+          }
+        },
+        {
+          "url": "https://www.openstarts.units.it/server/api/core/bitstreams/a659898e-78ef-4d8c-9425-07a52154f8b5/content#page=12",
+          "title": "«Semo stadi sai contenti de sentir le vostre vosi». Emigrazione e comunicazione: il caso di una famiglia triestina emigrata in Australia",
+          "by": "Aleksej Kalc",
+          "date": {
+            "it": "Qualestoria, 1, giugno 2007 · pp. 23–24, nota 15",
+            "en": "Qualestoria, no. 1, June 2007 · pp. 23–24, note 15",
+            "sl": "Qualestoria, št. 1, junij 2007 · str. 23–24, op. 15"
+          },
+          "detail": {
+            "it": "Kalc ricostruisce l’arrivo del magnetofono Geloso attraverso la lettera di Lina al suocero e al cognato. La pagina riporta anche il prezzo dell’apparecchio.",
+            "en": "Kalc traces the arrival of the Geloso tape recorder through Lina’s letter to her father-in-law and brother-in-law. The page also gives the price of the machine.",
+            "sl": "Kalc na podlagi Lininega pisma tastu in svaku opiše prihod magnetofona Geloso. Na isti strani navede tudi ceno aparata."
+          }
+        },
+        {
+          "url": "https://www.openstarts.units.it/server/api/core/bitstreams/a659898e-78ef-4d8c-9425-07a52154f8b5/content#page=18",
+          "title": "«Semo stadi sai contenti de sentir le vostre vosi». Emigrazione e comunicazione: il caso di una famiglia triestina emigrata in Australia",
+          "by": "Aleksej Kalc",
+          "date": {
+            "it": "Qualestoria, 1, giugno 2007 · p. 30",
+            "en": "Qualestoria, no. 1, June 2007 · p. 30",
+            "sl": "Qualestoria, št. 1, junij 2007 · str. 30"
+          },
+          "detail": {
+            "it": "Le registrazioni permettono di seguire come Lina, Berto e le figlie si dividevano il lavoro in casa, anche durante i mesi di disoccupazione di Berto nel 1967.",
+            "en": "The recordings show how Lina, Berto and their daughters shared household work, including the months when Berto was out of work in 1967.",
+            "sl": "Iz posnetkov je mogoče razbrati, kako so si Lina, Berto in hčere delili delo doma, tudi v mesecih leta 1967, ko je bil Berto brezposeln."
+          }
+        },
+        {
+          "url": "https://ojs.zrc-sazu.si/twohomelands/article/view/12228",
+          "title": "Pisma in magnetofonski trakovi kot komunikacijska sredstva in viri za preučevanje izseljevanja. Primer tržaške družine v Avstraliji",
+          "by": "Aleksej Kalc",
+          "date": "Dve domovini / Two Homelands, 20 (2004)",
+          "detail": {
+            "it": "Nello studio in sloveno Kalc descrive oltre cento lettere e circa trentacinque ore di registrazioni conservate a Trieste. Il conteggio riguarda i materiali arrivati dall’Australia e rimasti in quella casa.",
+            "en": "Kalc’s Slovene study describes more than a hundred letters and about thirty-five hours of recordings preserved in Trieste. The count covers material sent from Australia which survived in that household.",
+            "sl": "Kalc v slovenskem članku opiše več kot sto pisem in približno petintrideset ur posnetkov v Trstu. Podatki zajemajo pošiljke iz Avstralije, ki so se ohranile v tej hiši."
+          }
+        },
+        {
+          "url": "https://shs.zgodovinsko-drustvo-kovacic.si/sites/default/files/shs2015-1web_dlib.pdf#page=203",
+          "title": "“In This Way We Can Feel Closer”: Audio Letters between Australia and Trieste/Trst",
+          "by": "Aleksej Kalc",
+          "date": {
+            "it": "Studia Historica Slovenica, 15/1 (2015), pp. 201–220",
+            "en": "Studia Historica Slovenica, 15/1 (2015), pp. 201–220",
+            "sl": "Studia Historica Slovenica, 15/1 (2015), str. 201–220"
+          },
+          "detail": {
+            "it": "Studio in inglese dello stesso autore sull’archivio familiare. La pagina 204 distingue le figlie partite dall’Italia dalla terza, nata ad Adelaide. Le pagine 217–218 discutono l’uso delle lingue.",
+            "en": "An English study of the same family archive by the same author. Page 204 distinguishes the daughters who left Italy from the third, born in Adelaide. Pages 217–218 discuss language use.",
+            "sl": "Študija istega avtorja o istem družinskem arhivu je napisana v angleščini. Na strani 204 razlikuje med hčerama, ki sta odšli iz Italije, in tretjo, rojeno v Adelaidi. Na straneh 217–218 obravnava rabo jezikov."
+          }
+        },
+        {
+          "url": "https://www.openstarts.units.it/server/api/core/bitstreams/a659898e-78ef-4d8c-9425-07a52154f8b5/content#page=13",
+          "title": "«Semo stadi sai contenti de sentir le vostre vosi». Emigrazione e comunicazione: il caso di una famiglia triestina emigrata in Australia",
+          "by": "Aleksej Kalc",
+          "date": {
+            "it": "Qualestoria, 1, giugno 2007 · p. 25, nota 18",
+            "en": "Qualestoria, no. 1, June 2007 · p. 25, note 18",
+            "sl": "Qualestoria, št. 1, junij 2007 · str. 25, op. 18"
+          },
+          "detail": {
+            "it": "Kalc cita l’annuncio da Adelaide del 4 luglio 1963 e spiega che i ritardi postali potevano invertire l’ordine di arrivo delle registrazioni.",
+            "en": "Kalc cites the spoken date from Adelaide, 4 July 1963, and explains how postal delays could reverse the order in which the recordings arrived.",
+            "sl": "Kalc navede izgovorjeni datum iz Adelaide, 4. julij 1963, in pojasni, kako so poštne zamude lahko spremenile vrstni red prispelih posnetkov."
+          }
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Due nomi per ritrovare le carte",
+          "en": "Two names to find the records",
+          "sl": "Dve obliki priimka v arhivu"
+        },
+        "body": {
+          "it": "Nel saggio italiano la famiglia compare come Covacio, in quello sloveno come Kovačič. La nota d’archivio di Kalc registra entrambe le forme. Silve, fratello di Berto, raccolse a Trieste ciò che arrivava dall’Australia. La nipote Kristina ordinò il materiale e lo mise a disposizione dello storico.",
+          "en": "The family appears as Covacio in the Italian study and Kovačič in the Slovene study. Kalc records both forms in his archival note. Berto’s brother Silve kept the material sent from Australia to Trieste. Their niece Kristina arranged it and made it available to the historian.",
+          "sl": "V italijanski študiji nastopa družina pod priimkom Covacio, v slovenski kot Kovačič. Kalc v arhivski opombi navede obe obliki. Bertov brat Silve je v Trstu hranil pošiljke iz Avstralije. Njuna nečakinja Kristina je gradivo uredila in ga dala na voljo zgodovinarju."
+        },
+        "sourceUrl": "https://www.openstarts.units.it/server/api/core/bitstreams/a659898e-78ef-4d8c-9425-07a52154f8b5/content#page=3"
+      }
+    },
+    {
+      "id": "giulio-marongiu",
+      "name": "Giulio Marongiu",
+      "placeId": "pola",
+      "era": "esodo",
+      "when": "dopoguerra–2026",
+      "publishedOn": "2026-12-03",
+      "place": {
+        "it": "Pola, Venezia, Alghero e Fertilia",
+        "en": "Pula (Pola), Venice, Alghero and Fertilia",
+        "sl": "Pulj (Pola), Benetke, Alghero in Fertilia"
+      },
+      "title": {
+        "it": "Giulio Marongiu, da Pola a Fertilia",
+        "en": "Giulio Marongiu: from Pula (Pola) to Fertilia",
+        "sl": "Giulio Marongiu: iz Pulja v Fertilio"
+      },
+      "intro": {
+        "it": "A otto anni lasciò Pola sulla Toscana con la famiglia. Dopo un passaggio a Venezia attraversò la penisola verso la Sardegna: prima Alghero, poi le case di Fertilia. Nel 2023 tornò sul Klizia con il figlio Federico.",
+        "en": "He left Pula (Pola) aboard the Toscana with his family when he was eight. After a stop in Venice they travelled to Sardinia: first Alghero, then the houses of Fertilia. In 2023 he returned on the Klizia with his son Federico.",
+        "sl": "Pri osmih letih je z družino na ladji Toscana zapustil Pulj (Pola). Po postanku v Benetkah so odpotovali na Sardinijo: najprej v Alghero, nato v hiše v Fertilii. Leta 2023 se je s sinom Federicom na ladji Klizia vrnil v Pulj."
+      },
+      "headings": [
+        {
+          "it": "Un ragazzo sul Toscana",
+          "en": "A boy aboard the Toscana",
+          "sl": "Deček na ladji Toscana"
+        },
+        {
+          "it": "A Venezia, in attesa di una scelta",
+          "en": "In Venice, awaiting a decision",
+          "sl": "V Benetkah, med čakanjem na odločitev"
+        },
+        {
+          "it": "Il lavoro itinerante",
+          "en": "Work that took him across Italy",
+          "sl": "Delo, ki ga je vodilo po Italiji"
+        },
+        {
+          "it": "Riconoscere la baia",
+          "en": "Recognising the bay",
+          "sl": "Prepoznati zaliv"
+        },
+        {
+          "it": "Una testimonianza pubblica",
+          "en": "A public testimony",
+          "sl": "Javno pričevanje"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Il registro ufficiale delle onorificenze riporta Pola come luogo di nascita di Marongiu e il 13 agosto 1938 come data. Nel volume del Quirinale lui raccontò di essere partito a otto anni con la famiglia sulla nave Toscana, arrivando a Venezia. Suo padre, finanziere sardo, lavorava all’arsenale; sua madre era nata a Pisino.",
+          "en": "The official honours register gives Pula (Pola) as Marongiu’s birthplace and 13 August 1938 as his birth date. In the Quirinale volume he said he left at eight with his family aboard the Toscana, arriving in Venice. His Sardinian father, a Guardia di Finanza officer, worked at the arsenal; his mother was born in Pazin (Pisino).",
+          "sl": "Uradni seznam odlikovanj navaja Pulj (Pola) kot Marongiuov rojstni kraj in 13. avgust 1938 kot datum rojstva. V publikaciji Kvirinala je povedal, da je pri osmih letih z družino na ladji Toscana odplul v Benetke. Njegov oče s Sardinije je bil uslužbenec italijanske Guardia di Finanza in je delal v arzenalu; mati se je rodila v Pazinu (Pisino)."
+        },
+        {
+          "it": "Da bambino non comprese subito la gravità della partenza: il viaggio sembrava un gioco, finché la famiglia si trovò sulla Toscana. A Venezia i bambini dormirono nei letti a castello della caserma Nazario Sauro mentre i genitori cercavano una destinazione. Dopo poche settimane, il padre scelse la Sardegna e la famiglia raggiunse Alghero e poi Fertilia.",
+          "en": "As a child, he did not grasp the gravity of leaving at first: the departure seemed almost like a game, until he gradually understood its reality. In Venice the children slept in bunk beds at the Nazario Sauro barracks while their parents looked for a destination. A few weeks later his father chose Sardinia, and the family reached Alghero and then Fertilia.",
+          "sl": "Kot otrok sprva ni razumel resnosti odhoda: odhod se mu je sprva zdel skoraj kot igra, dokler ni postopoma doumel njegove resničnosti. V Benetkah so otroci spali na pogradih v vojašnici Nazario Sauro, starši pa so iskali cilj. Čez nekaj tednov je oče izbral Sardinijo, družina pa je odpotovala v Alghero in nato v Fertilio."
+        },
+        {
+          "it": "Fertilia divenne la sua casa, anche se il lavoro lo portò spesso in viaggio per l’Italia. Marongiu lavorò come gruista in diverse regioni. Quando andava a trovare altri istriani nel campo profughi di Bagnoli, un carabiniere al varco gli chiedeva un foglio firmato prima di lasciarlo entrare.",
+          "en": "Fertilia became his home, though work often took him around Italy. Marongiu worked as a crane operator in different regions. When he visited other Istrians at the Bagnoli refugee camp, a carabiniere at the entrance asked for a signed paper before letting him in.",
+          "sl": "Fertilia je postala njegov dom, čeprav ga je delo pogosto vodilo po Italiji. Marongiu je delal kot žerjavist v različnih pokrajinah. Ko je obiskal druge Istrane v begunskem taborišču v Bagnoliju, je karabinjer pri vhodu od njega zahteval podpisano dovoljenje."
+        },
+        {
+          "it": "Nel 2023 tornò a Pola con il figlio Federico a bordo della barca di legno Klizia. La rotta risalì dal Mediterraneo occidentale verso l’Istria. Avvicinandosi alla baia, riconobbe il porto che conosceva da bambino; nel suo racconto al Quirinale ricordò due mesi e mezzo di navigazione e 800 miglia.",
+          "en": "In 2023 he returned to Pula with his son Federico aboard the wooden boat Klizia. The route crossed back from the western Mediterranean towards Istria. As he approached the bay, he recognised the harbour he had known as a child; in his Quirinale testimony he recalled two and a half months at sea and 800 miles.",
+          "sl": "Leta 2023 se je s sinom Federicom na leseni barki Klizia vrnil v Pulj. Pot ga je iz zahodnega Sredozemlja vodila proti Istri. Ko se je približeval zalivu, je prepoznal pristanišče iz otroštva; v pričevanju na Kvirinalu se je spominjal dveh mesecev in pol plovbe ter 800 milj."
+        },
+        {
+          "it": "Il 10 febbraio 2025 Marongiu intervenne al Quirinale come testimone della propria vicenda. La Gazzetta Ufficiale del 2 aprile 2026 registra per lui il grado di Commendatore dell’Ordine al merito della Repubblica, conferito con decreto del 18 dicembre 2025. L’Associazione Egea aveva annunciato la notizia il 16 gennaio 2026.",
+          "en": "On 10 February 2025, Marongiu spoke at the Quirinale as a witness to his own story. The Official Gazette of 2 April 2026 records his appointment as Commendatore of the Order of Merit of the Republic by decree dated 18 December 2025. The Egea Association announced the news on 16 January 2026.",
+          "sl": "Marongiu je 10. februarja 2025 na Kvirinalu nastopil kot priča lastne zgodbe. Uradni list z dne 2. aprila 2026 beleži njegovo imenovanje za Commendatore reda za zasluge Italijanske republike z odlokom z dne 18. decembra 2025. Društvo Egea je novico objavilo 16. januarja 2026."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.gazzettaufficiale.it/do/gazzetta/downloadPdf?dataPubblicazioneGazzetta=20260402&edizione=0&estensione=pdf&home=true&numeroGazzetta=77&numeroSupplemento=12&progressivo=0&tipoSerie=SG&tipoSupplemento=SO#page=5",
+          "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32",
+          "https://www.arcipelagoadriatico.it/wp-content/uploads/2023/07/IL-DALMATA-digitale-n.120b-giugno-2023.pdf#page=19"
+        ],
+        [
+          "https://www.tv2000.it/dibuonmattino/video/la-storia-di-giulio-marongiu-esule-distria-a-8-anni/",
+          "https://www.youtube.com/watch?v=RfL90KxNNPw",
+          "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32"
+        ],
+        [
+          "https://www.tv2000.it/dibuonmattino/video/la-storia-di-giulio-marongiu-esule-distria-a-8-anni/",
+          "https://www.youtube.com/watch?v=RfL90KxNNPw"
+        ],
+        [
+          "https://www.tv2000.it/dibuonmattino/video/la-storia-di-giulio-marongiu-esule-distria-a-8-anni/",
+          "https://www.youtube.com/watch?v=RfL90KxNNPw",
+          "https://www.anvgd.it/klizia-limbarcazione-del-ritorno-alla-terra-dei-padri-sta-per-arrivare-in-istria/",
+          "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32"
+        ],
+        [
+          "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32",
+          "https://www.quirinale.it/it/video/celebrazione-giorno-ricordo",
+          "https://www.youtube.com/watch?v=3cNzK76uUGY",
+          "https://www.gazzettaufficiale.it/do/gazzetta/downloadPdf?dataPubblicazioneGazzetta=20260402&edizione=0&estensione=pdf&home=true&numeroGazzetta=77&numeroSupplemento=12&progressivo=0&tipoSerie=SG&tipoSupplemento=SO#page=5",
+          "https://fertilia.org/blog/2026/01/16/mattarella-conferisce-a-giulio-marongiu-il-titolo-di-commendatore-un-onore-per-tutta-fertilia/"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "Una testimonianza e un dato nel registro",
+          "en": "A testimony and an entry in the register",
+          "sl": "Pričevanje in podatek v uradnem seznamu"
+        },
+        "body": {
+          "it": "Le pp. 31–32 del volume ufficiale del Quirinale riportano il suo racconto in prima persona: a otto anni partì da Pola con la famiglia sulla Toscana e nel 2023 tornò da Alghero sul Klizia. Il registro delle onorificenze pubblicato nella Gazzetta del 2 aprile 2026 conferma luogo e data di nascita (Pola, 13 agosto 1938) e il decreto per il grado di Commendatore del 18 dicembre 2025. La testimonianza retrospettiva e l’elenco amministrativo documentano fatti diversi.",
+          "en": "Pages 31–32 of the official Quirinale volume print his first-person account: he left Pula (Pola) with his family aboard the Toscana at eight and returned from Alghero on the Klizia in 2023. The honours register published in the Official Gazette on 2 April 2026 confirms his birthplace and birth date (Pola, 13 August 1938) and the decree for the rank of Commendatore dated 18 December 2025. The retrospective testimony and the administrative list document different facts.",
+          "sl": "Na str. 31–32 uradne publikacije Kvirinala je natisnjeno njegovo pričevanje v prvi osebi: pri osmih letih je z družino odšel iz Pulja na ladji Toscana, leta 2023 pa se je z Alghera vrnil z ladjo Klizia. Seznam odlikovanj, objavljen 2. aprila 2026 v Uradnem listu, potrjuje njegov rojstni kraj in datum (Pulj, 13. avgust 1938) ter odlok o imenovanju za Commendatore z dne 18. decembra 2025. Spominsko pričevanje in upravni seznam dokumentirata različni dejstvi."
+        },
+        "sourceUrl": "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32"
+      },
+      "sources": [
+        {
+          "title": "Interventi nel Giorno del Ricordo 2025",
+          "url": "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32",
+          "by": {
+            "it": "Presidenza della Repubblica",
+            "en": "Office of the President of the Republic",
+            "sl": "Urad predsednika Republike"
+          },
+          "detail": {
+            "it": "Testimonianza in prima persona di Giulio Marongiu, pp. 31–32 a stampa (PDF pp. 32–33). Racconta l’imbarco sulla Toscana, il passaggio a Venezia, la Sardegna, Alghero, Fertilia e il ritorno sul Klizia. La testimonianza non indica l’anno assoluto della partenza da Pola.",
+            "en": "Giulio Marongiu’s first-person testimony, printed pp. 31–32 (PDF pp. 32–33). It recounts boarding the Toscana, the stop in Venice, Sardinia, Alghero, Fertilia and the return aboard the Klizia. The testimony does not give the departure year from Pula (Pola).",
+            "sl": "Pričevanje Giulia Marongiua v prvi osebi, tiskani str. 31–32 (str. 32–33 v PDF-ju). Opisuje vkrcanje na ladjo Toscana, postanek v Benetkah, Sardinijo, Alghero, Fertilio in vrnitev z ladjo Klizia. Pričevanje ne navaja točnega leta odhoda iz Pulja."
+          },
+          "date": {
+            "it": "10 febbraio 2025",
+            "en": "10 February 2025",
+            "sl": "10. februar 2025"
+          }
+        },
+        {
+          "title": "Celebrazione del “Giorno del Ricordo”",
+          "url": "https://www.quirinale.it/it/video/celebrazione-giorno-ricordo",
+          "by": {
+            "it": "Presidenza della Repubblica",
+            "en": "Office of the President of the Republic",
+            "sl": "Urad predsednika Republike"
+          },
+          "detail": {
+            "it": "Pagina ufficiale del Quirinale; collega alla registrazione integrale della cerimonia sul canale istituzionale YouTube.",
+            "en": "Official Quirinale page; links to the full ceremony recording on the institutional YouTube channel.",
+            "sl": "Uradna stran Kvirinala; vsebuje povezavo do celotnega posnetka slovesnosti na uradnem kanalu YouTube."
+          },
+          "date": {
+            "it": "10 febbraio 2025",
+            "en": "10 February 2025",
+            "sl": "10. februar 2025"
+          }
+        },
+        {
+          "title": "Celebrazione del “Giorno del Ricordo”",
+          "url": "https://www.youtube.com/watch?v=3cNzK76uUGY",
+          "by": {
+            "it": "Canale YouTube della Presidenza della Repubblica",
+            "en": "YouTube channel of the Office of the President of the Republic",
+            "sl": "YouTube kanal urada predsednika Republike"
+          },
+          "detail": {
+            "it": "Ripresa integrale della cerimonia, in italiano. Marongiu interviene dal minuto 37:56 al 40:33. Il testo a stampa è alle pagine 31–32 del volume del Quirinale.",
+            "en": "Full recording of the ceremony in Italian. Marongiu speaks from 37:56 to 40:33. The printed testimony appears on pages 31–32 of the volume published by the Italian Presidency.",
+            "sl": "Celoten posnetek slovesnosti v italijanščini. Marongiu govori od 37:56 do 40:33. Besedilo pričevanja je na straneh 31–32 v zborniku urada italijanskega predsednika."
+          },
+          "date": {
+            "it": "10 febbraio 2025",
+            "en": "10 February 2025",
+            "sl": "10. februar 2025"
+          }
+        },
+        {
+          "title": "La storia di Giulio Marongiu, esule d’Istria a 8 anni",
+          "url": "https://www.tv2000.it/dibuonmattino/video/la-storia-di-giulio-marongiu-esule-distria-a-8-anni/",
+          "by": {
+            "it": "TV2000 · Di buon mattino",
+            "en": "TV2000 · Di buon mattino",
+            "sl": "TV2000 · Di buon mattino"
+          },
+          "detail": {
+            "it": "Intervista in italiano a Giulio Marongiu e al regista Igor Biddau. Marongiu racconta il viaggio da bambino, la sistemazione in Sardegna, il lavoro di gruista e il ritorno a Pola.",
+            "en": "Interview in Italian with Giulio Marongiu and director Igor Biddau. Marongiu recounts his childhood journey, settling in Sardinia, his work as a crane operator and his return to Pola.",
+            "sl": "Intervju v italijanščini z Giuliom Marongiuem in režiserjem Igorjem Biddauom. Marongiu pripoveduje o poti v otroštvu, naselitvi na Sardiniji, delu žerjavista in vrnitvi v Pulj."
+          },
+          "date": {
+            "it": "27 novembre 2024",
+            "en": "27 November 2024",
+            "sl": "27. november 2024"
+          }
+        },
+        {
+          "title": "Intervista a Giulio Marongiu e Igor Biddau",
+          "url": "https://www.youtube.com/watch?v=RfL90KxNNPw",
+          "by": {
+            "it": "Canale YouTube di TV2000",
+            "en": "TV2000 YouTube channel",
+            "sl": "YouTube kanal TV2000"
+          },
+          "detail": {
+            "it": "Registrazione dell’intervista Di Buon Mattino, durata indicata 17 min 44 s. I momenti selezionati riprendono il racconto di Marongiu, non le parole del regista.",
+            "en": "Recording of the Di Buon Mattino interview, listed duration 17 min 44 sec. The selected moments follow Marongiu’s account, not the director’s remarks.",
+            "sl": "Posnetek intervjuja Di Buon Mattino, navedeno trajanje 17 minut in 44 sekund. Izbrani odlomki sledijo Marongiuovi pripovedi, ne besedam režiserja."
+          },
+          "date": {
+            "it": "27 novembre 2024",
+            "en": "27 November 2024",
+            "sl": "27. november 2024"
+          }
+        },
+        {
+          "title": "RITORNO ALLA TERRA DEI PADRI",
+          "url": "https://www.arcipelagoadriatico.it/wp-content/uploads/2023/07/IL-DALMATA-digitale-n.120b-giugno-2023.pdf#page=19",
+          "by": {
+            "it": "Il Dalmata",
+            "en": "Il Dalmata",
+            "sl": "Il Dalmata"
+          },
+          "detail": {
+            "it": "A p. 19 il periodico annuncia la partenza del Klizia da Alghero il 30 luglio, riproduce una carta delle tappe e colloca nel 1946 la partenza di Marongiu da Pola. È una fonte associativa del 2023, non un documento contemporaneo alla partenza familiare.",
+            "en": "Page 19 announces the Klizia’s departure from Alghero on 30 July, includes a map of the planned route and dates Marongiu’s departure from Pola to 1946. This is a 2023 association publication, not a document from the family’s departure.",
+            "sl": "Na str. 19 glasilo napove odhod ladje Klizia iz Alghera 30. julija, objavi zemljevid načrtovane poti in Marongiuov odhod iz Pulja datira v leto 1946. Gre za društveno objavo iz leta 2023, ne za dokument iz časa odhoda družine."
+          },
+          "date": {
+            "it": "19 giugno 2023",
+            "en": "19 June 2023",
+            "sl": "19. junij 2023"
+          }
+        },
+        {
+          "title": "Klizia, l’imbarcazione del Ritorno alla Terra dei Padri, sta per arrivare in Istria",
+          "url": "https://www.anvgd.it/klizia-limbarcazione-del-ritorno-alla-terra-dei-padri-sta-per-arrivare-in-istria/",
+          "by": {
+            "it": "ANVGD",
+            "en": "ANVGD",
+            "sl": "ANVGD"
+          },
+          "detail": {
+            "it": "Cronaca dell’itinerario in corso: il Klizia era partito da Alghero il 30 luglio; Giulio Marongiu ne era proprietario e comandante, con il figlio Federico nell’equipaggio. L’articolo descrive l’arrivo previsto in Istria e la successiva tappa a Pola.",
+            "en": "A report on the voyage in progress: the Klizia left Alghero on 30 July; Giulio Marongiu owned and commanded it, with his son Federico among the crew. The article describes the planned arrival in Istria and the later stop at Pola.",
+            "sl": "Poročilo o potovanju: Klizia je 30. julija izplula iz Alghera; Giulio Marongiu je bil njen lastnik in poveljnik, med posadko je bil tudi njegov sin Federico. Članek napoveduje prihod v Istro in poznejši postanek v Pulju."
+          },
+          "date": {
+            "it": "settembre 2023",
+            "en": "September 2023",
+            "sl": "september 2023"
+          }
+        },
+        {
+          "title": "“Rotta 230°. Ritorno alla Terra dei Padri”, sulle tracce dell'esodo giuliano dalmata",
+          "url": "https://www.raicultura.it/raicultura/articoli/2024/10/Rotta-230-Ritorno-alla-Terra-dei-Padri-sulle-tracce-dellesodo-giuliano-dalmata-5839773e-5a5e-4d56-8aca-8942973b7347.html",
+          "by": {
+            "it": "Rai Cultura",
+            "en": "Rai Cultura",
+            "sl": "Rai Cultura"
+          },
+          "detail": {
+            "it": "Scheda Rai del docufilm di Igor Biddau. Distingue la traversata del 1948, da Chioggia a Fertilia con 13 pescherecci e 53 famiglie, dal viaggio di ritorno del Klizia da Alghero a Pola.",
+            "en": "Rai’s page for Igor Biddau’s documentary. It distinguishes the 1948 crossing from Chioggia to Fertilia by 13 fishing boats with 53 families from the Klizia’s return voyage from Alghero to Pola.",
+            "sl": "Stran Rai o dokumentarnem filmu Igorja Biddaua. Ločuje plovbo leta 1948 od Chioggie do Fertilie, na kateri je 13 ribiških ladij prevažalo 53 družin, od povratne plovbe Klizie iz Alghera v Pulj."
+          },
+          "date": {
+            "it": "ottobre 2024",
+            "en": "October 2024",
+            "sl": "oktober 2024"
+          }
+        },
+        {
+          "title": "A Gorizia Capitale Europea della Cultura, generazioni a confronto per una nuova frontiera adriatica",
+          "url": "https://www.anvgd.it/a-gorizia-capitale-europea-della-cultura-generazioni-a-confronto-per-una-nuova-frontiera-adriatica/",
+          "by": {
+            "it": "ANVGD",
+            "en": "ANVGD",
+            "sl": "ANVGD"
+          },
+          "detail": {
+            "it": "Programma della tre giorni: colloca la proiezione del documentario Rai al Kinemax la mattina successiva agli incontri dell’8 maggio, cioè venerdì 9 maggio; non indica l’ora effettiva di inizio.",
+            "en": "Programme for the three-day event: it places the Rai documentary screening at Kinemax on the morning after the 8 May meetings, Friday 9 May; it does not state the actual start time.",
+            "sl": "Program tridnevnega dogodka: projekcijo dokumentarnega filma Rai na Kinemaxu umešča v jutro po srečanju 8. maja, torej na petek, 9. maja; dejanskega začetka ne navaja."
+          },
+          "date": {
+            "it": "8–10 maggio 2025",
+            "en": "8–10 May 2025",
+            "sl": "8.–10. maj 2025"
+          }
+        },
+        {
+          "title": "Identità oltre i confini: generazioni a confronto per una nuova Frontiera Adriatica",
+          "url": "https://www.anvgd.it/identita-oltre-i-confini-generazioni-a-confronto-per-una-nuova-frontiera-adriatica/",
+          "by": {
+            "it": "ANVGD",
+            "en": "ANVGD",
+            "sl": "ANVGD"
+          },
+          "detail": {
+            "it": "Resoconto ANVGD della tre giorni a Gorizia. Identifica la tavola rotonda conclusiva del 10 maggio con il titolo «Identità oltre i confini»; è distinta dalla proiezione al Kinemax del giorno precedente.",
+            "en": "ANVGD’s report on the three-day event in Gorizia. It names the closing 10 May roundtable “Identità oltre i confini”; that meeting was separate from the Kinemax screening the day before.",
+            "sl": "Poročilo ANVGD o tridnevnem dogodku v Gorici. Zaključno okroglo mizo 10. maja navaja pod naslovom »Identità oltre i confini«; ločena je od projekcije na Kinemaxu prejšnji dan."
+          },
+          "date": {
+            "it": "12 maggio 2025",
+            "en": "12 May 2025",
+            "sl": "12. maj 2025"
+          }
+        },
+        {
+          "title": "Mattarella conferisce a Giulio Marongiu il titolo di Commendatore: un onore per tutta Fertilia",
+          "url": "https://fertilia.org/blog/2026/01/16/mattarella-conferisce-a-giulio-marongiu-il-titolo-di-commendatore-un-onore-per-tutta-fertilia/",
+          "by": {
+            "it": "Rossana Kucich, Associazione Egea – Una Luce sulla Memoria",
+            "en": "Rossana Kucich, Egea Association – A Light on Memory",
+            "sl": "Rossana Kucich, društvo Egea – Luč spomina"
+          },
+          "detail": {
+            "it": "Annuncio dell’associazione locale sull’onorificenza. La pagina colloca la partenza sulla Toscana nel febbraio 1947 e il ritorno dopo 77 anni; la trascrizione del Quirinale non dà il mese o l’anno assoluto.",
+            "en": "Announcement by the local association about the honour. The page places the Toscana departure in February 1947 and the return 77 years later; the Quirinale transcript gives no exact month or calendar year for the departure.",
+            "sl": "Obvestilo lokalnega društva o odlikovanju. Stran odhod z ladjo Toscana umešča v februar 1947 in vrnitev 77 let pozneje; prepis Kvirinala ne navaja točnega meseca ali koledarskega leta odhoda."
+          },
+          "date": {
+            "it": "16 gennaio 2026",
+            "en": "16 January 2026",
+            "sl": "16. januar 2026"
+          }
+        },
+        {
+          "title": "Conferimento di onorificenze dell’Ordine «Al merito della Repubblica italiana»",
+          "url": "https://www.gazzettaufficiale.it/do/gazzetta/downloadPdf?dataPubblicazioneGazzetta=20260402&edizione=0&estensione=pdf&home=true&numeroGazzetta=77&numeroSupplemento=12&progressivo=0&tipoSerie=SG&tipoSupplemento=SO#page=5",
+          "by": {
+            "it": "Segretariato Generale della Presidenza della Repubblica",
+            "en": "General Secretariat of the Office of the President of the Republic",
+            "sl": "Generalni sekretariat urada predsednika Republike"
+          },
+          "detail": {
+            "it": "Supplemento ordinario n. 12 alla Gazzetta Ufficiale, Serie generale n. 77, p. 1. Nella categoria «Commendatore» sono riportati Giulio Marongiu, Pola, 13 agosto 1938 e il decreto del 18 dicembre 2025.",
+            "en": "Ordinary Supplement no. 12 to Official Gazette, General Series no. 77, p. 1. Under “Commendatore” it lists Giulio Marongiu, Pola, 13 August 1938, and the decree dated 18 December 2025.",
+            "sl": "Izredna priloga št. 12 k Uradnemu listu, splošna serija št. 77, str. 1. V kategoriji »Commendatore« so navedeni Giulio Marongiu, Pulj, 13. avgust 1938 in odlok z dne 18. decembra 2025."
+          },
+          "date": {
+            "it": "2 aprile 2026",
+            "en": "2 April 2026",
+            "sl": "2. april 2026"
+          }
+        }
+      ],
+      "chapterPlayer": {
+        "chapter": "giulio-marongiu-pola-fertilia",
+        "media": "interview"
+      }
     }
   ],
   "image": {

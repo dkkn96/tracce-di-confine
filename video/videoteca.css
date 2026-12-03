@@ -12,6 +12,7 @@
 .video-hero-copy{grid-row:2;padding:0 var(--hero-pad) var(--hero-pad)}
 .video-lead{max-width:60ch;color:#e8e4d8;font-size:clamp(.98rem,1.25vw,1.13rem);line-height:1.55}
 .video-lead a{color:#f3c79b;text-decoration-thickness:1px;text-underline-offset:.2em}
+.video-publishers{display:block;margin-top:.7rem;font-size:.88em;line-height:1.55}
 .video-shortcuts{display:flex;flex-wrap:wrap;gap:.25rem .55rem;margin-top:1.05rem}
 .video-shortcuts a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;padding:.4rem .45rem;color:var(--paper);font-size:.9rem;font-weight:600;line-height:1.25;text-decoration-color:#c69565;text-underline-offset:.24em;overflow-wrap:anywhere}
 .video-hero-art{grid-column:2;grid-row:1/3;display:flex;flex-direction:column;min-width:0}

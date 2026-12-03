@@ -433,5 +433,55 @@ const atlasVideosByRoute = {
         "sl"
       ]
     }
+  ],
+  "persone/giulio-marongiu/index.html": [
+    {
+      "slug": "identita-oltre-i-confini-2025",
+      "title": "Identità oltre i confini - Gorizia, 8-9-10 maggio 2025",
+      "cover": true,
+      "coverAttribution": {
+        "caption": {
+          "it": "Stazione di Nova Gorica dalla parte nord-occidentale di Piazza Transalpina, a Gorizia. Fotografia di Ajznponar, 16 ottobre 2010, CC BY-SA 3.0; ritaglio, trattamento cromatico e impaginazione della copertina: Tracce di confine.",
+          "en": "Nova Gorica railway station from the north-west corner of Piazza Transalpina in Gorizia. Photo by Ajznponar, 16 October 2010, CC BY-SA 3.0; crop, colour treatment and cover layout by Tracce di confine.",
+          "sl": "Železniška postaja v Novi Gorici s severozahodnega vogala Trga Transalpina v Gorici. Fotografija Ajznponar, 16. oktober 2010, CC BY-SA 3.0; izrez, barvna obdelava in oblikovanje naslovnice: Tracce di confine."
+        },
+        "sourceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceLabel": {
+          "it": "Licenza Creative Commons BY-SA 3.0",
+          "en": "Creative Commons BY-SA 3.0 licence",
+          "sl": "Licenca Creative Commons BY-SA 3.0"
+        },
+        "alt": {
+          "it": "Stazione di Nova Gorica in una fotografia dal piazzale della Transalpina; sulla foto sono sovrapposti il titolo Identità oltre i confini e le sue traduzioni inglese e slovena.",
+          "en": "Nova Gorica station photographed from Piazza Transalpina; the Italian title Identity Beyond Borders and its English and Slovenian translations appear over the image.",
+          "sl": "Postaja Nova Gorica, fotografirana s Trga Transalpina; čez fotografijo so naslov Identiteta onkraj meja ter prevoda v italijanščino in angleščino."
+        }
+      }
+    }
+  ],
+  "studi/rotte/index.html#giulio-marongiu-pola-fertilia": [
+    {
+      "slug": "identita-oltre-i-confini-2025",
+      "title": "Identità oltre i confini - Gorizia, 8-9-10 maggio 2025",
+      "cover": true,
+      "coverAttribution": {
+        "caption": {
+          "it": "Stazione di Nova Gorica dalla parte nord-occidentale di Piazza Transalpina, a Gorizia. Fotografia di Ajznponar, 16 ottobre 2010, CC BY-SA 3.0; ritaglio, trattamento cromatico e impaginazione della copertina: Tracce di confine.",
+          "en": "Nova Gorica railway station from the north-west corner of Piazza Transalpina in Gorizia. Photo by Ajznponar, 16 October 2010, CC BY-SA 3.0; crop, colour treatment and cover layout by Tracce di confine.",
+          "sl": "Železniška postaja v Novi Gorici s severozahodnega vogala Trga Transalpina v Gorici. Fotografija Ajznponar, 16. oktober 2010, CC BY-SA 3.0; izrez, barvna obdelava in oblikovanje naslovnice: Tracce di confine."
+        },
+        "sourceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceLabel": {
+          "it": "Licenza Creative Commons BY-SA 3.0",
+          "en": "Creative Commons BY-SA 3.0 licence",
+          "sl": "Licenca Creative Commons BY-SA 3.0"
+        },
+        "alt": {
+          "it": "Stazione di Nova Gorica in una fotografia dal piazzale della Transalpina; sulla foto sono sovrapposti il titolo Identità oltre i confini e le sue traduzioni inglese e slovena.",
+          "en": "Nova Gorica station photographed from Piazza Transalpina; the Italian title Identity Beyond Borders and its English and Slovenian translations appear over the image.",
+          "sl": "Postaja Nova Gorica, fotografirana s Trga Transalpina; čez fotografijo so naslov Identiteta onkraj meja ter prevoda v italijanščino in angleščino."
+        }
+      }
+    }
   ]
 };

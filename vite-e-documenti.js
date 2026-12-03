@@ -8,9 +8,8 @@ const furtherSources = {
   },
   "bronzin-libro-scuola": {
     title:"In tempo di pace. Il progetto nato a Scandicci",by:"Beatrice Raveggi e Daniela Velli",date:"La nave dei sogni, Treviso, 2023",
-    origin:"Le autrici raccontano come nacque il libro a partire dall’incontro scolastico del 2022. Nella sezione «La testimonianza» pubblicano il racconto di Claudio e le didascalie dell’album di famiglia.",
-    url:"https://sites.google.com/view/in-tempo-di-pace/la-testimonianza",link:"Sfoglia le fotografie sul sito delle autrici",
-    alternate:{url:"https://sites.google.com/view/in-tempo-di-pace/home-page",label:"Come è nato il libro"}
+    origin:"Beatrice Raveggi e Daniela Velli spiegano come l’incontro con Claudio nella scuola di Scandicci sia diventato un libro.",
+    url:"https://sites.google.com/view/in-tempo-di-pace/home-page",link:"Come è nato il libro"
   },
   "bronzin-presentazione": {
     title:"Vergarolla, la testimonianza di Claudio Bronzin diventa un libro",by:"Associazione Nazionale Venezia Giulia e Dalmazia",date:"1 dicembre 2023",
@@ -487,7 +486,7 @@ Object.assign(people, {
       },
       {
         "title":"Claudio nell’album e nel libro di Scandicci",
-        "text":"Nel 2022 la scuola Altiero Spinelli di Scandicci dedicò un progetto al Giorno del Ricordo. Da quell’esperienza Beatrice Raveggi e Daniela Velli ricavarono In tempo di pace, pubblicato nel 2023. Le autrici affidano la narrazione al Claudio ragazzo. Nell’album che accompagna il libro si può invece seguire la famiglia fotografia dopo fotografia, da Claudio con i genitori a Stoia nel 1942 al negozio di Firenze. Il racconto scritto dalle insegnanti e i nomi sotto le fotografie offrono due modi diversi di riconoscere le persone che Claudio ricordava.",
+        "text":"Nel 2022 Claudio raccontò la sua storia agli studenti della scuola Altiero Spinelli di Scandicci. Le insegnanti Beatrice Raveggi e Daniela Velli scelsero di narrare l’infanzia di un ragazzo che avevano conosciuto ormai anziano. Nel 2023 pubblicarono In tempo di pace. Per vedere come Claudio stesso descriveva le fotografie di famiglia si può tornare alla sua intervista con Elio Varutti. Lì la madre Anna e il padre Bruno sono riconoscibili dietro il banco di Firenze.",
         "refs":["bronzin-libro-scuola","bronzin-presentazione","bronzin-varutti"]
       }
     ],

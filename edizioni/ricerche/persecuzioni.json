@@ -6,9 +6,9 @@
     "en": "From census records to letters: Jewish persecution and resistance"
   },
   "intro": {
-    "it": "A Trieste e a Fiume i registri di censimento, le pratiche di cittadinanza e gli elenchi professionali resero visibili famiglie e mestieri agli uffici che applicarono l’esclusione antiebraica. Due percorsi personali conducono dalla scuola e dal lavoro operaio alle lettere clandestine, al carcere e alla lotta partigiana. Un censimento non è una lista di deportati: cifre, atti amministrativi, lettere e ricostruzioni restano fonti diverse.",
-    "sl": "V Trstu in na Reki so popisni registri, postopki glede državljanstva in seznami poklicev upravnim uradom, ki so izvajali protijudovsko izključevanje, razkrili družine in njihove dejavnosti. Dve osebni zgodbi nas vodita od šolanja in dela do skrivnih pisem, zapora in partizanskega boja. Popis ni seznam deportiranih: številke, uradne listine, pisma in poznejše rekonstrukcije so različne vrste virov.",
-    "en": "In Trieste/Trst and Fiume/Rijeka, census lists, citizenship files and occupational records made Jewish families and their trades legible to offices enforcing antisemitic exclusion. Two lives lead from schooling and work to clandestine letters, prison and partisan resistance. A census is not a deportation list: counts, administrative files, letters and later reconstructions are different kinds of evidence."
+    "it": "A Trieste e a Fiume i registri di censimento, le pratiche di cittadinanza e gli elenchi professionali resero visibili famiglie e mestieri agli uffici che applicarono l’esclusione antiebraica. Due percorsi conducono dalla scuola e dal lavoro operaio alle lettere clandestine, al carcere e alla lotta partigiana. Un terzo segue la fuga di Fritz Hungerleider verso Shanghai: a Trieste sono documentati i beni di famiglia nei container, ma non il suo porto d’imbarco individuale; il grammofono è attestato a bordo. Un censimento non è una lista di deportati: cifre, atti amministrativi, testimonianze e ricostruzioni restano fonti diverse.",
+    "sl": "V Trstu in na Reki so popisni registri, postopki glede državljanstva in seznami poklicev upravnim uradom, ki so izvajali protijudovsko izključevanje, razkrili družine in njihove dejavnosti. Dve zgodbi vodita od šolanja in dela do skrivnih pisem, zapora in partizanskega boja. Tretja spremlja beg Fritza Hungerleiderja v Šanghaj: v Trstu je dokumentirana družinska lastnina v zabojnikih, ne pa njegovo osebno pristanišče vkrcanja; gramofon je potrjeno potoval na ladji. Popis ni seznam deportiranih: številke, uradne listine, pričevanja in poznejše rekonstrukcije so različne vrste virov.",
+    "en": "In Trieste/Trst and Fiume/Rijeka, census lists, citizenship files and occupational records made Jewish families and their trades legible to offices enforcing antisemitic exclusion. Two paths lead from schooling and work to clandestine letters, prison and partisan resistance. A third follows Fritz Hungerleider’s flight to Shanghai: his family’s goods in Trieste containers are documented, but his personal port of embarkation is not; the gramophone is documented aboard ship. A census is not a deportation list: figures, administrative files, testimony and later reconstructions are different kinds of evidence."
   },
   "chapters": [
     {
@@ -872,6 +872,208 @@
         "vittorio-natale-hering",
         "rita-rosani"
       ]
+    },
+    {
+      "id": "trieste-shanghai-grammofono-fritz",
+      "placeId": "trieste",
+      "years": "1938–1941",
+      "people": [
+        "fritz-hungerleider"
+      ],
+      "title": {
+        "it": "Container a Trieste, grammofono a bordo: il porto d’imbarco verso Shanghai di Fritz non è documentato",
+        "sl": "Zabojniki v Trstu, gramofon na ladji: Fritzovo pristanišče vkrcanja za pot v Šanghaj ni dokumentirano",
+        "en": "Containers in Trieste, gramophone aboard: Fritz’s port of embarkation for Shanghai is undocumented"
+      },
+      "paragraphs": [
+        {
+          "it": "Il legame documentato con Trieste riguarda i beni della famiglia Hungerleider: von Lingen colloca mobili, abiti e altri oggetti domestici in un container nel porto franco, mai restituito ai proprietari. In un passaggio distinto lo stesso saggio dice che il grammofono Telraphon di Fritz fu portato sulla nave e ascoltato durante la traversata. Le fonti consultate non identificano Trieste come il suo porto d’imbarco personale. La rotta Vienna–Trieste–Shanghai descritta in generale dal saggio e dal MAECI non colma questa lacuna.",
+          "sl": "Dokumentirana povezava s Trstom zadeva lastnino družine Hungerleider: von Lingen umešča pohištvo, oblačila in druge gospodinjske predmete v zabojnik v prostocarinskem pristanišču; lastniki jih niso dobili nazaj. V ločenem odlomku ista študija navaja, da so Fritzov gramofon Telraphon vzeli na ladjo in ga poslušali med plovbo. Pregledani viri Trsta ne potrjujejo kot njegovega osebnega pristanišča vkrcanja. Splošna pot Dunaj–Trst–Šanghaj, ki jo opisujeta študija in italijansko zunanje ministrstvo, te vrzeli ne zapolni.",
+          "en": "The documented Trieste connection concerns the Hungerleider family’s belongings: von Lingen places furniture, clothing and other household items in a container at the free port, never returned to its owners. In a separate passage, the same study says Fritz’s Telraphon gramophone went aboard a ship and was played during the voyage. The sources consulted do not identify Trieste as his personal port of embarkation. The general Vienna–Trieste–Shanghai route described by the study and Italy’s foreign ministry does not fill that gap."
+        },
+        {
+          "it": "Il grammofono, quindi, viaggiò con Fritz; il container di Trieste riguarda gli altri beni della famiglia. Lo studio lo identifica come un regalo del bar mitzvah del 1933 e riproduce sia la foto dell’oggetto sia una fotografia familiare della cerimonia. Le didascalie nominano Fritz per esteso. Il catalogo Die Wiener in China citato dal saggio non è consultabile online nelle pagine indicate: la nota 50 rinvia a p. 195 per la foto familiare, mentre la didascalia della Fig. 3 rimanda a p. 196. Manteniamo aperta questa discrepanza editoriale e non attribuiamo il grammofono ai beni sequestrati nel porto.",
+          "sl": "Gramofon je torej potoval s Fritzom; tržaški zabojnik se nanaša na druge družinske predmete. Študija ga prepoznava kot darilo za bar micvo leta 1933 in objavlja fotografijo predmeta ter družinsko fotografijo slovesnosti. Napisi Fritza navajajo s polnim imenom. Kataloga Die Wiener in China, na katerega se študija sklicuje, na navedenih straneh ni mogoče pregledati na spletu: opomba 50 za družinsko fotografijo navaja str. 195, napis k sliki 3 pa str. 196. To uredniško neskladje ostaja odprto; gramofona ne pripisujemo zaseženim predmetom v pristanišču.",
+          "en": "The gramophone, then, travelled with Fritz; the Trieste container concerns the family’s other belongings. The study identifies it as a 1933 bar mitzvah gift and reproduces both a photograph of the object and a family photograph from the ceremony. The captions spell out Fritz’s name. The cited Die Wiener in China catalogue is not available online at the referenced pages: note 50 points to p. 195 for the family photograph, while the Fig. 3 caption points to p. 196. We leave this editorial discrepancy unresolved and do not assign the gramophone to the property seized at the port."
+        },
+        {
+          "it": "Una testimonianza in tedesco aggiunge un dettaglio di vita a Shanghai senza colmare la lacuna sul porto d’imbarco verso Shanghai. Nell’intervista a Ingeborg Hungerleider pubblicata dall’ÖBR nel 2022, lei dice: “Ich lernte ihn mit 12 Jahren kennen, wir wohnten im selben Haus” (“Lo conobbi a dodici anni; abitavamo nello stesso edificio”). La gazzetta municipale 上海通志 documenta nel contesto l’apertura di uffici HICEM e JDC a Shanghai nel 1938; il Jewish Museum Vienna descrive il peggioramento delle condizioni dopo l’occupazione giapponese del 1941. Una distinta lista di rimpatrio della JDC colloca Fritz sulla Marine Falcon nel viaggio di ritorno da Shanghai, catalogato nel 1947: prova il nome della nave al ritorno, non il porto del viaggio di andata né il giorno del rientro.",
+          "sl": "Nemško pričevanje dopolnjuje zgodbo o življenju v Šanghaju, ne pojasni pa pristanišča, iz katerega se je Fritz vkrcal na pot v Šanghaj. V intervjuju z Ingeborg Hungerleider, objavljenem pri ÖBR leta 2022, pove: »Ich lernte ihn mit 12 Jahren kennen, wir wohnten im selben Haus« (»Spoznala sem ga pri dvanajstih letih; živela sva v isti stavbi«). Mestna kronika 上海通志 v kontekstu dokumentira odprtje uradov HICEM in JDC v Šanghaju leta 1938; Judovski muzej na Dunaju opisuje poslabšanje razmer po japonski zasedbi leta 1941. Ločen seznam JDC za repatriacijo uvršča Fritza na ladjo Marine Falcon na poti iz Šanghaja, ki je v katalogu datirana z letom 1947: potrjuje ladjo pri vrnitvi, ne pa pristanišča na poti v Šanghaj ali dneva vrnitve.",
+          "en": "A German-language testimony adds a detail about life in Shanghai without resolving Fritz’s port of embarkation for the journey to Shanghai. In an interview with Ingeborg Hungerleider published by the ÖBR in 2022, she says: “Ich lernte ihn mit 12 Jahren kennen, wir wohnten im selben Haus” (“I met him aged twelve; we lived in the same building”). The municipal gazetteer 上海通志 gives context, recording HICEM and JDC offices in Shanghai in 1938; the Jewish Museum Vienna describes worsening conditions after the Japanese occupation in 1941. A separate JDC repatriation list places Fritz aboard the Marine Falcon on the return voyage from Shanghai, catalogued as 1947: it establishes the ship on his return, not his outward port or the date of return."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C3D35EDBF2C3489132C6653D1C07D177/S0018246X2400075Xa.pdf/citizenship_expropriation_and_redress_migrating_objects_and_the_case_of_holocaust_victims_from_austria.pdf#page=9",
+          "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C3D35EDBF2C3489132C6653D1C07D177/S0018246X2400075Xa.pdf/citizenship_expropriation_and_redress_migrating_objects_and_the_case_of_holocaust_victims_from_austria.pdf#page=12",
+          "https://www.esteri.it/it/sala_stampa/archivionotizie/retediplomatica/2023/01/il-viaggio-della-salvezza-degli-ebrei-viennesi-attraverso-litalia/"
+        ],
+        [
+          "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C3D35EDBF2C3489132C6653D1C07D177/S0018246X2400075Xa.pdf/citizenship_expropriation_and_redress_migrating_objects_and_the_case_of_holocaust_victims_from_austria.pdf#page=9",
+          "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C3D35EDBF2C3489132C6653D1C07D177/S0018246X2400075Xa.pdf/citizenship_expropriation_and_redress_migrating_objects_and_the_case_of_holocaust_victims_from_austria.pdf#page=12",
+          "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C3D35EDBF2C3489132C6653D1C07D177/S0018246X2400075Xa.pdf/citizenship_expropriation_and_redress_migrating_objects_and_the_case_of_holocaust_victims_from_austria.pdf#page=13"
+        ],
+        [
+          "https://buddhismus-austria.at/assets/OeBR-Magazine/oebr-zs-1-2022-tv.pdf#page=10",
+          "https://www.shanghai.gov.cn/shanghai/newshanghai/%E4%B8%8A%E6%B5%B7%E9%80%9A%E5%BF%97.pdf#page=466",
+          "https://jmw.at/en/exhibitions/2020/little-vienna-in-shanghai",
+          "https://names.archives.jdc.org/#/document/list/1319693"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Citizenship, Expropriation, and Redress: ‘Migrating Objects’ and the Case of Holocaust Victims from Austria",
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C3D35EDBF2C3489132C6653D1C07D177/S0018246X2400075Xa.pdf/citizenship_expropriation_and_redress_migrating_objects_and_the_case_of_holocaust_victims_from_austria.pdf#page=9",
+          "by": {
+            "it": "Kerstin von Lingen, Institute for Contemporary History, Università di Vienna",
+            "sl": "Kerstin von Lingen, Inštitut za sodobno zgodovino, Univerza na Dunaju",
+            "en": "Kerstin von Lingen, Institute for Contemporary History, University of Vienna"
+          },
+          "date": {
+            "it": "Pubblicato online il 15 aprile 2025; The Historical Journal, vol. 68, 2025, pp. 518–539",
+            "sl": "Objavljeno na spletu 15. aprila 2025; The Historical Journal, letn. 68, 2025, str. 518–539",
+            "en": "Published online 15 April 2025; The Historical Journal, vol. 68, 2025, pp. 518–539"
+          },
+          "detail": {
+            "it": "P. 526 (PDF p. 9): il saggio colloca Trieste tra le rotte di fuga verso Shanghai e descrive Fritz Hungerleider con il grammofono a bordo, ascoltato durante la traversata. La didascalia della Fig. 1 cita Die Wiener in China, p. 196. Il saggio non identifica il porto d’imbarco personale di Fritz né il nome della nave. La nota 38 rinvia al caso Hungerleider nel catalogo, p. 194; qui l’articolo e le sue didascalie usano il nome completo Fritz Hungerleider.",
+            "sl": "Str. 526 (PDF str. 9): članek uvršča Trst med begunske poti v Šanghaj ter opisuje Fritza Hungerleiderja z gramofonom na ladji, kjer so ga poslušali med plovbo. Napis k sliki 1 se sklicuje na Die Wiener in China, str. 196. Članek ne navaja Fritzovega osebnega pristanišča odhoda ali imena ladje. Opomba 38 napotuje na primer Hungerleider v katalogu, str. 194; članek in njegovi napisi tukaj uporabljajo polno ime Fritz Hungerleider.",
+            "en": "P. 526 (PDF p. 9): the article places Trieste among escape routes to Shanghai and describes Fritz Hungerleider with the gramophone aboard, played during the voyage. The Fig. 1 caption references Die Wiener in China, p. 196. The article does not identify Fritz’s personal port of embarkation or name the ship. Note 38 refers to the Hungerleider case study in the catalogue, p. 194; the article and its captions use the full name Fritz Hungerleider."
+          }
+        },
+        {
+          "title": "Citizenship, Expropriation, and Redress: ‘Migrating Objects’ and the Case of Holocaust Victims from Austria",
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C3D35EDBF2C3489132C6653D1C07D177/S0018246X2400075Xa.pdf/citizenship_expropriation_and_redress_migrating_objects_and_the_case_of_holocaust_victims_from_austria.pdf#page=12",
+          "by": {
+            "it": "Kerstin von Lingen, Institute for Contemporary History, Università di Vienna",
+            "sl": "Kerstin von Lingen, Inštitut za sodobno zgodovino, Univerza na Dunaju",
+            "en": "Kerstin von Lingen, Institute for Contemporary History, University of Vienna"
+          },
+          "date": {
+            "it": "Pubblicato online il 15 aprile 2025; The Historical Journal, vol. 68, 2025, pp. 518–539",
+            "sl": "Objavljeno na spletu 15. aprila 2025; The Historical Journal, letn. 68, 2025, str. 518–539",
+            "en": "Published online 15 April 2025; The Historical Journal, vol. 68, 2025, pp. 518–539"
+          },
+          "detail": {
+            "it": "P. 529 (PDF p. 12): il testo colloca nel porto franco di Trieste i container con mobili, abiti e beni domestici delle famiglie Adler e Hungerleider; dice che non furono ricongiunti ai proprietari. La nota 50 rinvia alla foto del bar mitzvah di Fritz nel catalogo, p. 195. La formulazione non colloca in quel container il grammofono descritto a bordo.",
+            "sl": "Str. 529 (PDF str. 12): besedilo umešča zabojnike s pohištvom, oblačili in gospodinjskimi predmeti družin Adler in Hungerleider v tržaško prostocarinsko pristanišče; navaja, da jih lastniki niso nikoli dobili nazaj. Opomba 50 se sklicuje na Fritzovo fotografijo z bar micve v katalogu, str. 195. Besedilo gramofona, opisanega na ladji, ne umešča v te zabojnike.",
+            "en": "P. 529 (PDF p. 12): the article places containers of furniture, clothing and household goods belonging to the Adler and Hungerleider families at Trieste’s free port and says they were never reunited with their owners. Note 50 references Fritz’s bar mitzvah photograph in the catalogue, p. 195. The text does not place the gramophone described aboard ship in those containers."
+          }
+        },
+        {
+          "title": "Citizenship, Expropriation, and Redress: ‘Migrating Objects’ and the Case of Holocaust Victims from Austria",
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C3D35EDBF2C3489132C6653D1C07D177/S0018246X2400075Xa.pdf/citizenship_expropriation_and_redress_migrating_objects_and_the_case_of_holocaust_victims_from_austria.pdf#page=13",
+          "by": {
+            "it": "Kerstin von Lingen, Institute for Contemporary History, Università di Vienna",
+            "sl": "Kerstin von Lingen, Inštitut za sodobno zgodovino, Univerza na Dunaju",
+            "en": "Kerstin von Lingen, Institute for Contemporary History, University of Vienna"
+          },
+          "date": {
+            "it": "Pubblicato online il 15 aprile 2025; The Historical Journal, vol. 68, 2025, pp. 518–539",
+            "sl": "Objavljeno na spletu 15. aprila 2025; The Historical Journal, letn. 68, 2025, str. 518–539",
+            "en": "Published online 15 April 2025; The Historical Journal, vol. 68, 2025, pp. 518–539"
+          },
+          "detail": {
+            "it": "P. 530 (PDF p. 13), Fig. 3: la foto mostra Fritz al bar mitzvah del 1933 e il grammofono fra i doni; la didascalia rinvia però al catalogo, p. 196, mentre la nota 50 a p. 529 indica p. 195 per la foto. Il catalogo cartaceo non è stato consultato direttamente: la discrepanza fra i due rinvii resta aperta. Nessuna segnatura museale o licenza separata per la fotografia è indicata qui.",
+            "sl": "Str. 530 (PDF str. 13), slika 3: fotografija prikazuje Fritza na bar micvi leta 1933 in gramofon med darili; napis se sklicuje na katalog, str. 196, opomba 50 na str. 529 pa za fotografijo navaja str. 195. Tiskanega kataloga nismo neposredno pregledali, zato razlika med navedbama ostaja nerešena. Tukaj nista navedeni muzejska signatura ali ločena licenca za fotografijo.",
+            "en": "P. 530 (PDF p. 13), Fig. 3: the photograph shows Fritz at his 1933 bar mitzvah with the gramophone among the gifts; its caption references catalogue p. 196, while note 50 on p. 529 gives p. 195 for the photograph. The print catalogue was not directly consulted, so this discrepancy remains unresolved. No museum accession number or separate photograph licence is given here."
+          }
+        },
+        {
+          "title": "Il viaggio della salvezza degli ebrei viennesi attraverso l’Italia",
+          "url": "https://www.esteri.it/it/sala_stampa/archivionotizie/retediplomatica/2023/01/il-viaggio-della-salvezza-degli-ebrei-viennesi-attraverso-litalia/",
+          "by": {
+            "it": "Ministero degli Affari Esteri e della Cooperazione Internazionale, Ambasciata d’Italia a Vienna",
+            "sl": "Italijansko ministrstvo za zunanje zadeve in mednarodno sodelovanje, Veleposlaništvo Italije na Dunaju",
+            "en": "Ministry of Foreign Affairs and International Cooperation of Italy, Embassy of Italy in Vienna"
+          },
+          "date": {
+            "it": "Gennaio 2023",
+            "sl": "Januar 2023",
+            "en": "January 2023"
+          },
+          "detail": {
+            "it": "Resoconto istituzionale di un convegno: descrive in generale la rotta Vienna–Trieste–Shanghai e l’imbarco su navi del Lloyd Triestino. Non è un manifesto passeggeri e non dimostra che Fritz si imbarcò a Trieste; nomina la Victoria come nave nota sulla rotta senza attribuirla a lui.",
+            "sl": "Institucionalno poročilo o konferenci: na splošno opisuje pot Dunaj–Trst–Šanghaj in vkrcanje na ladje družbe Lloyd Triestino. Ne gre za potniški seznam in ne dokazuje, da se je Fritz vkrcal v Trstu; ladjo Victoria omenja kot znano ladjo na poti, ne pa kot njegovo ladjo.",
+            "en": "An institutional account of a conference: it describes the general Vienna–Trieste–Shanghai route and boarding Lloyd Triestino ships. It is not a passenger manifest and does not prove that Fritz embarked at Trieste; it names the Victoria as a well-known ship on the route but does not attribute it to him."
+          }
+        },
+        {
+          "title": "„Ich war immer ein sehr wildes Kind.“ · Interview Ingeborg Hungerleider · Buddhismus in Österreich 01–03/2022",
+          "url": "https://buddhismus-austria.at/assets/OeBR-Magazine/oebr-zs-1-2022-tv.pdf#page=10",
+          "by": {
+            "it": "Österreichische Buddhistische Religionsgesellschaft, intervista a Ingeborg Hungerleider",
+            "sl": "Österreichische Buddhistische Religionsgesellschaft, intervju z Ingeborg Hungerleider",
+            "en": "Austrian Buddhist Religious Society, interview with Ingeborg Hungerleider"
+          },
+          "date": {
+            "it": "Numero 01–03/2022 · intervista alle pp. 10–11",
+            "sl": "Številka 01–03/2022 · intervju na str. 10–11",
+            "en": "Issue 01–03/2022 · interview on pp. 10–11"
+          },
+          "detail": {
+            "it": "Q&A in tedesco, pp. 10–11 del PDF originale. Ingeborg dice: “Ich lernte ihn mit 12 Jahren kennen, wir wohnten im selben Haus” (“Lo conobbi a dodici anni; abitavamo nello stesso edificio”). È una testimonianza diretta di Ingeborg sul loro incontro e sulla casa condivisa a Shanghai, non sul porto d’imbarco né sul grammofono. La pagina citata non nomina l’intervistatore.",
+            "sl": "Nemški pogovor v obliki vprašanj in odgovorov, str. 10–11 izvirnega PDF-ja. Ingeborg pove: »Ich lernte ihn mit 12 Jahren kennen, wir wohnten im selben Haus« (»Spoznala sem ga pri dvanajstih letih; živela sva v isti stavbi«). Gre za Ingeborgino neposredno pričevanje o srečanju in skupni hiši v Šanghaju, ne o pristanišču odhoda ali gramofonu. Navedena stran ne imenuje spraševalca.",
+            "en": "German Q&A on pp. 10–11 of the original PDF. Ingeborg says: “Ich lernte ihn mit 12 Jahren kennen, wir wohnten im selben Haus” (“I met him aged twelve; we lived in the same building”). This is Ingeborg’s firsthand testimony about their meeting and shared Shanghai building, not about the port of embarkation or the gramophone. The cited pages do not name the interviewer."
+          }
+        },
+        {
+          "title": "上海通志 · Shanghai Gazetteer, sezione sugli ebrei rifugiati",
+          "url": "https://www.shanghai.gov.cn/shanghai/newshanghai/%E4%B8%8A%E6%B5%B7%E9%80%9A%E5%BF%97.pdf#page=466",
+          "by": {
+            "it": "Governo municipale di Shanghai",
+            "sl": "Mestna uprava Šanghaja",
+            "en": "Shanghai Municipal Government"
+          },
+          "date": {
+            "it": "Cronaca municipale retrospettiva; data editoriale non indicata nella pagina PDF consultata",
+            "sl": "Poznejša mestna kronika; uredniški datum na pregledani strani PDF ni naveden",
+            "en": "Retrospective municipal gazetteer; no publication date is shown on the consulted PDF page"
+          },
+          "detail": {
+            "it": "PDF p. 466. Il testo cinese dice: «1938年…HICEM在上海设立办事处»; traduzione: «Nel 1938 HICEM aprì un ufficio a Shanghai». La pagina riferisce anche l’apertura dell’ufficio JDC e il mutamento del controllo giapponese dopo l’inizio della guerra del Pacifico. È una fonte municipale retrospettiva, utile per il contesto, non per la vicenda individuale di Fritz.",
+            "sl": "PDF str. 466. Kitajsko besedilo pravi: »1938年…HICEM在上海设立办事处«; prevod: »Leta 1938 je HICEM odprl urad v Šanghaju.« Stran poroča tudi o odprtju urada JDC in o spremembi japonskega nadzora po začetku pacifiške vojne. Gre za poznejšo mestno kroniko, uporabno za kontekst, ne za Fritzovo osebno zgodbo.",
+            "en": "PDF p. 466. The Chinese text says, “1938年…HICEM在上海设立办事处” (“In 1938 HICEM opened an office in Shanghai”). The page also reports the establishment of a JDC office and the change in Japanese control after the Pacific War began. This is a retrospective municipal gazetteer for context, not an individual record about Fritz."
+          }
+        },
+        {
+          "title": "Little Vienna in Shanghai",
+          "url": "https://jmw.at/en/exhibitions/2020/little-vienna-in-shanghai",
+          "by": {
+            "it": "Jüdisches Museum Wien / Jewish Museum Vienna",
+            "sl": "Judovski muzej na Dunaju",
+            "en": "Jewish Museum Vienna"
+          },
+          "date": {
+            "it": "Mostra dal 21 ottobre 2020 al 27 giugno 2021; pagina istituzionale online",
+            "sl": "Razstava od 21. oktobra 2020 do 27. junija 2021; spletna muzejska stran",
+            "en": "Exhibition 21 October 2020–27 June 2021; institutional online page"
+          },
+          "detail": {
+            "it": "La pagina museale ricostruisce l’esilio viennese a Shanghai, la vita culturale della comunità e il peggioramento delle condizioni nel 1941. Non è una scheda di collezione del grammofono di Hungerleider.",
+            "sl": "Muzejska stran opisuje dunajski izgnanski vsakdan v Šanghaju, kulturno življenje skupnosti in poslabšanje razmer leta 1941. Ne gre za inventarno kartico Hungerleiderjevega gramofona.",
+            "en": "The museum page outlines Viennese exile in Shanghai, the community’s cultural life and worsening conditions in 1941. It is not a collection record for Hungerleider’s gramophone."
+          }
+        },
+        {
+          "title": "Repatriates from Shanghai to Vienna, 1947",
+          "url": "https://names.archives.jdc.org/#/document/list/1319693",
+          "by": {
+            "it": "JDC Archives, American Jewish Joint Distribution Committee; fonte digitale ricevuta dagli Arolsen Archives",
+            "sl": "JDC Archives, American Jewish Joint Distribution Committee; digitalni vir, prejet od Arolsen Archives",
+            "en": "JDC Archives, American Jewish Joint Distribution Committee; digital source received from Arolsen Archives"
+          },
+          "date": {
+            "it": "Scheda 1319693 · intervallo catalogato: 1947",
+            "sl": "Zapis 1319693 · katalogizirano obdobje: 1947",
+            "en": "Record 1319693 · catalogued date range: 1947"
+          },
+          "detail": {
+            "it": "Scheda individuale JDC “Repatriates from Shanghai to Vienna, 1947”, documento 1319693. Il record identifica origine Shanghai, destinazione Vienna e nave Marine Falcon; il campo data copre il 1947, senza giorno o mese. Il collegamento “View Document” apre la scansione originale JDC di una pagina, file ShanghaiRepatriates_Vienna_10.pdf, con intestazione “Shanghaiheimkehrer \"Marine Falcon\"”. La riga visivamente verificata è “Hungerleider | Fritz | 5.1.1920 | O.B.”; nello stesso foglio seguono Ingeborg e Karoline Hungerleider. La scansione conferma l’iscrizione di Fritz su quella lista, ma non la data precisa della traversata o il porto di sbarco; “Vienna” è la destinazione catalogata, non prova del luogo in cui la nave attraccò. “O.B.” non è interpretato.",
+            "sl": "Osebni zapis JDC »Repatriates from Shanghai to Vienna, 1947«, dokument 1319693. Zapis določa izvor Šanghaj, cilj Dunaj in ladjo Marine Falcon; polje datuma zajema leto 1947, brez dneva ali meseca. Povezava »View Document« odpre izvirni enostranski sken JDC, datoteko ShanghaiRepatriates_Vienna_10.pdf, z naslovom »Shanghaiheimkehrer \"Marine Falcon\"«. Vizualno preverjena vrstica se glasi »Hungerleider | Fritz | 5.1.1920 | O.B.«; na istem listu sledita Ingeborg in Karoline Hungerleider. Sken potrjuje Fritzov vpis na ta seznam, ne pa natančnega datuma plovbe ali pristanišča izkrcanja; »Dunaj« je katalogizirani cilj, ne dokaz kraja pristanka ladje. Oznake »O.B.« ne razlagamo.",
+            "en": "JDC individual record “Repatriates from Shanghai to Vienna, 1947”, document 1319693. The record identifies Shanghai as origin, Vienna as destination and the Marine Falcon as ship; its date field covers 1947, with no day or month. The “View Document” link opens the original one-page JDC scan, file ShanghaiRepatriates_Vienna_10.pdf, headed “Shanghaiheimkehrer \"Marine Falcon\"”. The visually checked row reads “Hungerleider | Fritz | 5.1.1920 | O.B.”; Ingeborg and Karoline Hungerleider appear on the same sheet. The scan confirms Fritz’s listing on this passenger sheet, but not the exact voyage date or port of disembarkation; “Vienna” is the catalogued destination and does not prove where the ship docked. “O.B.” is not interpreted."
+          }
+        }
+      ]
     }
   ],
   "people": [
@@ -1540,6 +1742,387 @@
         "en": "Born in 1917 · deported in 1944",
         "sl": "Rojena leta 1917 · deportirana leta 1944"
       }
+    },
+    {
+      "id": "fritz-hungerleider",
+      "name": "Fritz Hungerleider",
+      "placeId": "trieste",
+      "era": "fascismo",
+      "when": "1920–1998",
+      "place": {
+        "it": "Vienna, Trieste e Shanghai",
+        "sl": "Dunaj, Trst in Šanghaj",
+        "en": "Vienna, Trieste and Shanghai"
+      },
+      "title": {
+        "it": "Fritz Hungerleider: beni a Trieste, grammofono in viaggio, ritorno sulla Marine Falcon",
+        "sl": "Fritz Hungerleider: lastnina v Trstu, gramofon na poti in vrnitev z ladjo Marine Falcon",
+        "en": "Fritz Hungerleider: belongings in Trieste, gramophone in transit, return aboard the Marine Falcon"
+      },
+      "intro": {
+        "it": "Per Fritz il legame documentato con Trieste riguarda i beni di famiglia rimasti in un container, non un porto d’imbarco individuale per Shanghai: le fonti consultate non lo identificano. Il grammofono Telraphon è descritto a bordo durante il viaggio verso Shanghai; una lista JDC del rimpatrio del 1947 lo registra poi sulla Marine Falcon al ritorno da Shanghai, senza indicare il giorno del viaggio.",
+        "sl": "Za Fritza dokumentirana povezava s Trstom zadeva družinsko lastnino, ki je ostala v zabojniku, ne pa njegovega osebnega pristanišča vkrcanja za Šanghaj: pregledani viri ga ne določajo. Gramofon Telraphon je opisan na ladji med potjo v Šanghaj; seznam JDC za repatriacijo iz leta 1947 ga nato navaja na ladji Marine Falcon pri vrnitvi iz Šanghaja, ne da bi navedel dan plovbe.",
+        "en": "Fritz’s documented connection to Trieste concerns family belongings left in a container, not an individual port of embarkation for Shanghai: the sources consulted do not identify one. The Telraphon gramophone is described aboard ship on the journey to Shanghai; a 1947 JDC repatriation list later records him on the Marine Falcon returning from Shanghai, without giving the voyage date."
+      },
+      "headings": [
+        {
+          "it": "Un nome nei registri dei rifugiati",
+          "sl": "Ime v begunskih registrih",
+          "en": "A name in the refugee registers"
+        },
+        {
+          "it": "Il dono del 1933 sulla nave",
+          "sl": "Darilo iz leta 1933 na ladji",
+          "en": "A 1933 gift aboard ship"
+        },
+        {
+          "it": "Ingeborg, Shanghai e il ritorno",
+          "sl": "Ingeborg, Šanghaj in vrnitev",
+          "en": "Ingeborg, Shanghai and the return"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Il ritratto dell’ÖBR del 2022 identifica per esteso Fritz Hungerleider (1920–1998) e riferisce che, poco dopo l’Anschluss, i genitori lo mandarono a Shanghai prima da solo, raggiungendolo in seguito. Von Lingen scrive invece che Fritz fuggì con i genitori. Un registro alfabetico di rifugiati compilato a Shanghai nel 1944–1945 lo elenca come nato a Vienna nel 1920, ma non dà la data d’arrivo né il porto di partenza. Non è stato individuato un manifesto passeggeri o un biglietto individuale della partenza; manteniamo entrambe le versioni sulla sequenza familiare.",
+          "sl": "Portret ÖBR iz leta 2022 polno navaja Fritza Hungerleiderja (1920–1998) in pravi, da so ga starši kmalu po Anschluss najprej samega poslali v Šanghaj, nato pa se mu pridružili. Von Lingen piše, da je Fritz pobegnil skupaj s starši. Abecedni register beguncev, sestavljen v Šanghaju v letih 1944–1945, ga navaja kot rojenega na Dunaju leta 1920, ne vsebuje pa datuma prihoda ali pristanišča odhoda. Osebnega potniškega manifesta ali vozovnice za odhod nismo našli; ohranjamo obe različici družinskega zaporedja.",
+          "en": "The 2022 ÖBR portrait names Fritz Hungerleider (1920–1998) in full and says his parents sent him to Shanghai soon after the Anschluss, first alone, with the family following later. Von Lingen instead writes that Fritz fled with his parents. An alphabetical refugee register compiled in Shanghai in 1944–1945 lists him as born in Vienna in 1920, but gives neither arrival date nor port of departure. No individual outbound passenger manifest or ticket was located; both accounts of the family’s sequence are retained."
+        },
+        {
+          "it": "Il saggio di von Lingen attribuisce a Fritz il grammofono portatile Telraphon ricevuto per il bar mitzvah nel 1933 e riferisce che lo portò con sé nel 1938, ascoltandolo durante la traversata. L’articolo riproduce la fotografia del grammofono con didascalia “Gramophone of Fritz Hungerleider” e la foto della festa con il nome completo. Il rinvio alla foto familiare è discordante: la nota 50 indica p. 195 del catalogo, la didascalia della Fig. 3 p. 196. Senza il catalogo originale accessibile, non possiamo risolvere la pagina né indicare una segnatura o il luogo attuale dell’oggetto.",
+          "sl": "Von Lingen Fritzov prenosni gramofon Telraphon prepoznava kot darilo za bar micvo leta 1933 in navaja, da ga je leta 1938 vzel s seboj ter poslušal med plovbo. Članek objavlja fotografijo gramofona z napisom »Gramophone of Fritz Hungerleider« in fotografijo praznovanja s polnim imenom. Sklic na družinsko fotografijo ni enoten: opomba 50 navaja str. 195 kataloga, napis k sliki 3 pa str. 196. Ker izvirni katalog ni dostopen, ne moremo razrešiti strani ali navesti signature oziroma sedanje lokacije predmeta.",
+          "en": "Von Lingen identifies Fritz’s portable Telraphon gramophone as a 1933 bar mitzvah gift and says he took it with him in 1938 and listened to it during the voyage. The article reproduces the gramophone photograph with the caption “Gramophone of Fritz Hungerleider” and a family photograph identified with his full name. The family-photo reference conflicts: note 50 gives catalogue p. 195, while the Fig. 3 caption gives p. 196. Without access to the original catalogue, we cannot resolve the page or supply an accession number or present location for the object."
+        },
+        {
+          "it": "La testimonianza di Ingeborg pubblicata dall’ÖBR nel 2022 dice che conobbe Fritz a Shanghai a dodici anni e che abitavano nello stesso edificio; non parla del suo viaggio. Sul ritorno, l’indice NLI DAL-121 riporta Shanghai–Vienna e il Jewish Museum Vienna indica il 1947. La lista JDC n. 1319693, catalogata nel 1947, contiene una scansione di una pagina intestata “Shanghaiheimkehrer \"Marine Falcon\"” (“rimpatriati da Shanghai, Marine Falcon”): la riga “Hungerleider | Fritz | 5.1.1920 | O.B.” è seguita dalle righe di Ingeborg (16.12.1926) e Karoline Hungerleider (8.10.1888). La scheda JDC specifica origine Shanghai, destinazione Vienna e nave Marine Falcon; non dà giorno o mese del viaggio, e la destinazione Vienna non prova il porto di sbarco. Il codice “O.B.” non è interpretato qui. La nave corrisponde a von Lingen, p. 534, che colloca il viaggio nel gennaio 1947, ma lo stesso saggio a p. 533 colloca l’arrivo a Vienna nel novembre 1947 dopo un itinerario Shanghai–Genova e treno da Napoli; Pokorny indica il 1946. Il documento JDC conferma l’iscrizione di Fritz sulla Marine Falcon e il catalogo 1947, ma non risolve il mese; l’esatta cronologia resta aperta.",
+          "sl": "Ingeborgino pričevanje, objavljeno pri ÖBR leta 2022, pravi, da je Fritza spoznala v Šanghaju pri dvanajstih letih in da sta živela v isti stavbi; o njegovem potovanju ne govori. Glede vrnitve indeks NLI DAL-121 navaja pot Šanghaj–Dunaj, Judovski muzej na Dunaju pa leto 1947. Seznam JDC št. 1319693, katalogiziran z letom 1947, vključuje enostranski sken z naslovom »Shanghaiheimkehrer \"Marine Falcon\"« (»povratniki iz Šanghaja, Marine Falcon«): vrstici »Hungerleider | Fritz | 5.1.1920 | O.B.« sledita vrstici Ingeborg (16.12.1926) in Karoline Hungerleider (8.10.1888). Zapis JDC določa izvor Šanghaj, cilj Dunaj in ladjo Marine Falcon; dneva ali meseca plovbe ne navaja, cilj Dunaj pa ne dokazuje pristanišča izkrcanja. Oznake »O.B.« tukaj ne razlagamo. Ladja se ujema z navedbo von Lingen na str. 534, da je plovba potekala januarja 1947, vendar ista študija na str. 533 prihod na Dunaj postavlja v november 1947, po poti Šanghaj–Genova in z vlakom iz Neaplja; Pokorny navaja leto 1946. Dokument JDC potrjuje Fritzov vpis na ladjo Marine Falcon in katalogizacijo leta 1947, vendar ne razrešuje meseca; natančna kronologija ostaja odprta.",
+          "en": "Ingeborg’s testimony published by the ÖBR in 2022 says she met Fritz in Shanghai when she was twelve and that they lived in the same building; it does not discuss his journey. For the return, NLI index DAL-121 gives Shanghai–Vienna and the Jewish Museum Vienna gives 1947. JDC list no. 1319693, catalogued in 1947, includes a one-page scan headed “Shanghaiheimkehrer \"Marine Falcon\"” (“returnees from Shanghai, Marine Falcon”): the row “Hungerleider | Fritz | 5.1.1920 | O.B.” is followed by rows for Ingeborg (16.12.1926) and Karoline Hungerleider (8.10.1888). JDC metadata gives Shanghai as origin, Vienna as destination, and Marine Falcon as ship; it gives no day or month, and Vienna as destination does not prove a port of disembarkation. The code “O.B.” is not interpreted here. The ship matches von Lingen, p. 534, which dates the voyage to January 1947, but the same article on p. 533 places the couple’s arrival in Vienna in November 1947 after a Shanghai–Genoa sea passage and a train from Naples; Pokorny gives 1946. The JDC document confirms Fritz’s listing aboard the Marine Falcon and the record’s 1947 catalog date, but does not resolve the month; the exact chronology remains open."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://buddhismus-austria.at/assets/OeBR-Magazine/oebr-zs-1-2022-tv.pdf#page=15",
+          "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C3D35EDBF2C3489132C6653D1C07D177/S0018246X2400075Xa.pdf/citizenship_expropriation_and_redress_migrating_objects_and_the_case_of_holocaust_victims_from_austria.pdf#page=9",
+          "https://www.nli.org.il/he/archives/NNL_CAHJP990041814280205171/NLI"
+        ],
+        [
+          "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C3D35EDBF2C3489132C6653D1C07D177/S0018246X2400075Xa.pdf/citizenship_expropriation_and_redress_migrating_objects_and_the_case_of_holocaust_victims_from_austria.pdf#page=9",
+          "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C3D35EDBF2C3489132C6653D1C07D177/S0018246X2400075Xa.pdf/citizenship_expropriation_and_redress_migrating_objects_and_the_case_of_holocaust_victims_from_austria.pdf#page=12",
+          "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C3D35EDBF2C3489132C6653D1C07D177/S0018246X2400075Xa.pdf/citizenship_expropriation_and_redress_migrating_objects_and_the_case_of_holocaust_victims_from_austria.pdf#page=13"
+        ],
+        [
+          "https://buddhismus-austria.at/assets/OeBR-Magazine/oebr-zs-1-2022-tv.pdf#page=10",
+          "https://www.nli.org.il/he/archives/NNL_CAHJP990041802040205171/NLI",
+          "https://www1.wdr.de/radio/wdr5/sendungen/erlebtegeschichten/ingeborghungerleider100.html",
+          "https://rw-ktf.univie.ac.at/fileadmin/user_upload/i_religionswiss/Japanese_Buddhism_in_Austria__Lukas_Pokorny_2021_.pdf#page=2",
+          "https://www.jmw.at/en/news/news_detail?j-cc-id=1615115450856&j-cc-name=hybrid-content&j-cc-node=news",
+          "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C3D35EDBF2C3489132C6653D1C07D177/S0018246X2400075Xa.pdf/citizenship_expropriation_and_redress_migrating_objects_and_the_case_of_holocaust_victims_from_austria.pdf#page=16",
+          "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C3D35EDBF2C3489132C6653D1C07D177/S0018246X2400075Xa.pdf/citizenship_expropriation_and_redress_migrating_objects_and_the_case_of_holocaust_victims_from_austria.pdf#page=17",
+          "https://archives.jdc.org/lists-of-shanghai-repatriates-to-austria-and-germany-indexed/",
+          "https://search.archives.jdc.org/multimedia/Documents/Names%20Databank/Shanghai%20Repatriates/Vienna/Additional%20Links/Complete_ShanghaiRepatriates_Vienna.pdf",
+          "https://names.archives.jdc.org/#/document/list/1319693"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "I registri dei rifugiati e il ritorno da Shanghai",
+          "sl": "Begunska registra in vrnitev iz Šanghaja",
+          "en": "Refugee registers and the return from Shanghai"
+        },
+        "body": {
+          "it": "La National Library of Israel descrive due fascicoli del Far Eastern Jewish Central Information Bureau (DALJEWCIB), conservati negli Archives of the Jewish People. DAL-196 è un registro alfabetico di rifugiati a Shanghai compilato circa tra luglio 1944 e settembre 1945, 151 pp.; la voce “Hungerleider, Fritz” lo indica come nato a Vienna nel 1920. DAL-121 è un fascicolo di corrispondenza in uscita del 1947, 565 pp., in inglese, tedesco, russo e yiddish; il suo indice riporta per Fritz il percorso Shanghai–Vienna e la nascita il 5 gennaio 1920. La distinta lista passeggeri JDC n. 1319693, catalogata nel 1947 e collegata alla scansione di una pagina per la Marine Falcon, riporta Fritz con la data di nascita 5.1.1920. La scansione non reca giorno o mese del viaggio; la destinazione Vienna nei metadati non identifica il porto di sbarco. Le pagine NLI sono descrizioni archivistiche e trascrizioni d’indice, non scansioni dei singoli documenti.",
+          "sl": "Narodna knjižnica Izraela opisuje dva spisa Daljnega vzhodnega judovskega informacijskega urada (DALJEWCIB), ki ju hranijo Archives of the Jewish People. DAL-196 je abecedni register beguncev v Šanghaju, sestavljen približno med julijem 1944 in septembrom 1945; obsega 151 strani, geslo »Hungerleider, Fritz« pa navaja rojstvo na Dunaju leta 1920. DAL-121 je zbirka odhodne korespondence iz leta 1947, obsega 565 strani in je v angleščini, nemščini, ruščini ter jidišu; njegov indeks za Fritza navaja pot Šanghaj–Dunaj in rojstvo 5. januarja 1920. Ločen potniški seznam JDC št. 1319693, katalogiziran z letom 1947 in povezan z enostranskim skenom za ladjo Marine Falcon, navaja Fritza z datumom rojstva 5. 1. 1920. Sken ne vsebuje dneva ali meseca plovbe; cilj Dunaj v metapodatkih ne določa pristanišča izkrcanja. Strani NLI sta arhivska opisa in prepisa indeksov, ne skena posameznih dokumentov.",
+          "en": "The National Library of Israel describes two files of the Far Eastern Jewish Central Information Bureau (DALJEWCIB), held by the Archives of the Jewish People. DAL-196 is an alphabetical register of refugees in Shanghai compiled around July 1944 to September 1945, 151 pages; the entry “Hungerleider, Fritz” gives Vienna as birthplace and 1920 as birth year. DAL-121 is a 1947 outgoing-correspondence file, 565 pages, in English, German, Russian and Yiddish; its index gives Fritz’s Shanghai–Vienna route and birth date as 5 January 1920. A separate JDC passenger list, no. 1319693, catalogued in 1947 and linked to a one-page Marine Falcon scan, lists Fritz with the date of birth 5 January 1920. The scan gives no day or month for the voyage; Vienna as the metadata destination does not identify a port of disembarkation. The NLI pages are archival descriptions and index transcriptions, not scans of the individual documents."
+        },
+        "sourceUrl": "https://www.nli.org.il/he/archives/NNL_CAHJP990041814280205171/NLI"
+      },
+      "sources": [
+        {
+          "title": "Porträt: Fritz Hungerleider · Buddhismus in Österreich 01–03/2022",
+          "url": "https://buddhismus-austria.at/assets/OeBR-Magazine/oebr-zs-1-2022-tv.pdf#page=15",
+          "by": {
+            "it": "Österreichische Buddhistische Religionsgesellschaft",
+            "sl": "Österreichische Buddhistische Religionsgesellschaft",
+            "en": "Austrian Buddhist Religious Society"
+          },
+          "date": {
+            "it": "Numero 01–03/2022 · p. 15",
+            "sl": "Številka 01–03/2022 · str. 15",
+            "en": "Issue 01–03/2022 · p. 15"
+          },
+          "detail": {
+            "it": "Il ritratto a p. 15 nomina per esteso “Fritz Hungerleider (1920–1998)” e riferisce che i genitori lo mandarono a Shanghai poco dopo l’Anschluss; inizialmente viaggiò solo e la famiglia arrivò dopo. È una ricostruzione biografica redazionale, in contrasto con la frase di von Lingen secondo cui fuggì insieme ai genitori. La pagina non identifica nave o porto d’imbarco.",
+            "sl": "Portret na str. 15 polno navaja »Fritz Hungerleider (1920–1998)« in pravi, da so ga starši kmalu po Anschluss poslali v Šanghaj; sprva je odpotoval sam, družina pa je prišla pozneje. Gre za uredniško biografsko rekonstrukcijo, ki se razlikuje od navedbe von Lingen, da je pobegnil skupaj s starši. Stran ne navaja ladje ali pristanišča vkrcanja.",
+            "en": "The p. 15 portrait names “Fritz Hungerleider (1920–1998)” in full and says his parents sent him to Shanghai soon after the Anschluss; he went first alone and the family followed later. This is an editorial biography that conflicts with von Lingen’s statement that he fled together with his parents. It does not identify a ship or port of embarkation."
+          }
+        },
+        {
+          "title": "Citizenship, Expropriation, and Redress: ‘Migrating Objects’ and the Case of Holocaust Victims from Austria",
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C3D35EDBF2C3489132C6653D1C07D177/S0018246X2400075Xa.pdf/citizenship_expropriation_and_redress_migrating_objects_and_the_case_of_holocaust_victims_from_austria.pdf#page=9",
+          "by": {
+            "it": "Kerstin von Lingen, Institute for Contemporary History, Università di Vienna",
+            "sl": "Kerstin von Lingen, Inštitut za sodobno zgodovino, Univerza na Dunaju",
+            "en": "Kerstin von Lingen, Institute for Contemporary History, University of Vienna"
+          },
+          "date": {
+            "it": "Pubblicato online il 15 aprile 2025; The Historical Journal, vol. 68, 2025, pp. 518–539",
+            "sl": "Objavljeno na spletu 15. aprila 2025; The Historical Journal, letn. 68, 2025, str. 518–539",
+            "en": "Published online 15 April 2025; The Historical Journal, vol. 68, 2025, pp. 518–539"
+          },
+          "detail": {
+            "it": "P. 526 (PDF p. 9): il saggio colloca Trieste tra le rotte di fuga verso Shanghai e descrive Fritz Hungerleider con il grammofono a bordo, ascoltato durante la traversata. La didascalia della Fig. 1 cita Die Wiener in China, p. 196. Il saggio non identifica il porto né la nave del viaggio di andata. La nota 38 rinvia al caso “Hungerleider” nel catalogo, p. 194, ma il volume non è stato consultato direttamente e non abbiamo verificato un’eventuale iniziale; l’articolo e le sue didascalie nominano Fritz per esteso.",
+            "sl": "Str. 526 (PDF str. 9): članek uvršča Trst med begunske poti v Šanghaj ter opisuje Fritza Hungerleiderja z gramofonom na ladji, kjer so ga poslušali med plovbo. Napis k sliki 1 se sklicuje na Die Wiener in China, str. 196. Članek ne navaja pristanišča ali ladje na poti v Šanghaj. Opomba 38 napotuje na primer »Hungerleider« v katalogu na str. 194; knjige nismo neposredno pregledali in morebitne začetnice nismo preverili. Članek in napisi Fritza navajajo s polnim imenom.",
+            "en": "P. 526 (PDF p. 9): the article places Trieste among escape routes to Shanghai and describes Fritz Hungerleider with the gramophone aboard, played during the voyage. The Fig. 1 caption references Die Wiener in China, p. 196. The article does not identify the port or vessel on his outward journey. Note 38 refers to the “Hungerleider” case study in the catalogue, p. 194, but the book was not directly consulted and any initial in that entry was not verified; the article and its captions spell out Fritz’s name."
+          }
+        },
+        {
+          "title": "Citizenship, Expropriation, and Redress: ‘Migrating Objects’ and the Case of Holocaust Victims from Austria",
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C3D35EDBF2C3489132C6653D1C07D177/S0018246X2400075Xa.pdf/citizenship_expropriation_and_redress_migrating_objects_and_the_case_of_holocaust_victims_from_austria.pdf#page=12",
+          "by": {
+            "it": "Kerstin von Lingen, Institute for Contemporary History, Università di Vienna",
+            "sl": "Kerstin von Lingen, Inštitut za sodobno zgodovino, Univerza na Dunaju",
+            "en": "Kerstin von Lingen, Institute for Contemporary History, University of Vienna"
+          },
+          "date": {
+            "it": "Pubblicato online il 15 aprile 2025; The Historical Journal, vol. 68, 2025, pp. 518–539",
+            "sl": "Objavljeno na spletu 15. aprila 2025; The Historical Journal, letn. 68, 2025, str. 518–539",
+            "en": "Published online 15 April 2025; The Historical Journal, vol. 68, 2025, pp. 518–539"
+          },
+          "detail": {
+            "it": "P. 529 (PDF p. 12): il testo colloca nel porto franco di Trieste i container con mobili, abiti e beni domestici delle famiglie Adler e Hungerleider; dice che non furono ricongiunti ai proprietari. La nota 50 rinvia alla foto del bar mitzvah di Fritz nel catalogo, p. 195. La formulazione non colloca in quel container il grammofono descritto a bordo.",
+            "sl": "Str. 529 (PDF str. 12): besedilo umešča zabojnike s pohištvom, oblačili in gospodinjskimi predmeti družin Adler in Hungerleider v tržaško prostocarinsko pristanišče; navaja, da jih lastniki niso nikoli dobili nazaj. Opomba 50 se sklicuje na Fritzovo fotografijo z bar micve v katalogu, str. 195. Besedilo gramofona, opisanega na ladji, ne umešča v te zabojnike.",
+            "en": "P. 529 (PDF p. 12): the article places containers of furniture, clothing and household goods belonging to the Adler and Hungerleider families at Trieste’s free port and says they were never reunited with their owners. Note 50 references Fritz’s bar mitzvah photograph in the catalogue, p. 195. The text does not place the gramophone described aboard ship in those containers."
+          }
+        },
+        {
+          "title": "Citizenship, Expropriation, and Redress: ‘Migrating Objects’ and the Case of Holocaust Victims from Austria",
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C3D35EDBF2C3489132C6653D1C07D177/S0018246X2400075Xa.pdf/citizenship_expropriation_and_redress_migrating_objects_and_the_case_of_holocaust_victims_from_austria.pdf#page=13",
+          "by": {
+            "it": "Kerstin von Lingen, Institute for Contemporary History, Università di Vienna",
+            "sl": "Kerstin von Lingen, Inštitut za sodobno zgodovino, Univerza na Dunaju",
+            "en": "Kerstin von Lingen, Institute for Contemporary History, University of Vienna"
+          },
+          "date": {
+            "it": "Pubblicato online il 15 aprile 2025; The Historical Journal, vol. 68, 2025, pp. 518–539",
+            "sl": "Objavljeno na spletu 15. aprila 2025; The Historical Journal, letn. 68, 2025, str. 518–539",
+            "en": "Published online 15 April 2025; The Historical Journal, vol. 68, 2025, pp. 518–539"
+          },
+          "detail": {
+            "it": "P. 530 (PDF p. 13), Fig. 3: la foto mostra Fritz al bar mitzvah del 1933 e il grammofono fra i doni; la didascalia rinvia però al catalogo, p. 196, mentre la nota 50 a p. 529 indica p. 195 per la foto. Il catalogo cartaceo non è stato consultato direttamente: la discrepanza fra i due rinvii resta aperta. Nessuna segnatura museale o licenza separata per la fotografia è indicata qui.",
+            "sl": "Str. 530 (PDF str. 13), slika 3: fotografija prikazuje Fritza na bar micvi leta 1933 in gramofon med darili; napis se sklicuje na katalog, str. 196, opomba 50 na str. 529 pa za fotografijo navaja str. 195. Tiskanega kataloga nismo neposredno pregledali, zato razlika med navedbama ostaja nerešena. Tukaj nista navedeni muzejska signatura ali ločena licenca za fotografijo.",
+            "en": "P. 530 (PDF p. 13), Fig. 3: the photograph shows Fritz at his 1933 bar mitzvah with the gramophone among the gifts; its caption references catalogue p. 196, while note 50 on p. 529 gives p. 195 for the photograph. The print catalogue was not directly consulted, so this discrepancy remains unresolved. No museum accession number or separate photograph licence is given here."
+          }
+        },
+        {
+          "title": "List of Jewish refugees registered with HIAS, Shanghai, arranged alphabetically. Incl.: birthdates and places",
+          "url": "https://www.nli.org.il/he/archives/NNL_CAHJP990041814280205171/NLI",
+          "by": {
+            "it": "National Library of Israel, Central Archives for the History of the Jewish People",
+            "sl": "Narodna knjižnica Izraela, Centralni arhiv za zgodovino judovskega ljudstva",
+            "en": "National Library of Israel, Central Archives for the History of the Jewish People"
+          },
+          "date": {
+            "it": "Circa luglio 1944–settembre 1945",
+            "sl": "Približno julij 1944–september 1945",
+            "en": "Around July 1944–September 1945"
+          },
+          "detail": {
+            "it": "Segnatura DAL-196, The Far Eastern Jewish Central Information Bureau (DALJEWCIB) – Administration files; fascicolo di 151 pagine, lingua inglese, ordinato alfabeticamente. La voce Hungerleider, Fritz lo indica nato a Vienna nel 1920. Copie: HMB/4080, ff. 58–211. L’indice certifica una registrazione nel repertorio di Shanghai, non l’itinerario d’arrivo.",
+            "sl": "Signatura DAL-196, The Far Eastern Jewish Central Information Bureau (DALJEWCIB) – Administration files; spis s 151 stranmi v angleščini, urejen po abecedi. Geslo Hungerleider, Fritz navaja rojstvo na Dunaju leta 1920. Kopije: HMB/4080, listi 58–211. Indeks potrjuje vpis v šanghajski register, ne poti prihoda.",
+            "en": "Shelfmark DAL-196, The Far Eastern Jewish Central Information Bureau (DALJEWCIB) – Administration files; 151-page English-language file arranged alphabetically. The entry Hungerleider, Fritz gives Vienna as birthplace and 1920 as birth year. Copies: HMB/4080, folios 58–211. The index confirms registration in Shanghai, not the route of arrival."
+          }
+        },
+        {
+          "title": "Outgoing letters and cables",
+          "url": "https://www.nli.org.il/he/archives/NNL_CAHJP990041802040205171/NLI",
+          "by": {
+            "it": "National Library of Israel, Central Archives for the History of the Jewish People",
+            "sl": "Narodna knjižnica Izraela, Centralni arhiv za zgodovino judovskega ljudstva",
+            "en": "National Library of Israel, Central Archives for the History of the Jewish People"
+          },
+          "date": {
+            "it": "Novembre–dicembre 1947",
+            "sl": "November–december 1947",
+            "en": "November–December 1947"
+          },
+          "detail": {
+            "it": "Segnatura DAL-121, archivio DALJEWCIB, fascicolo di 565 pagine in inglese, tedesco, russo e yiddish; copie HMB/4042, ff. 210–686. La voce d’indice per Fritz Hungerleider riporta la nascita il 5 gennaio 1920 a Vienna, un legame familiare con Inge Mannheimer e il percorso “emigrated from Shanghai to Vienna”. Il catalogo descrive il fascicolo come corrispondenza amministrativa e non espone online la lettera individuale.",
+            "sl": "Signatura DAL-121, arhiv DALJEWCIB, spis s 565 stranmi v angleščini, nemščini, ruščini in jidišu; kopije HMB/4042, listi 210–686. Indeksni zapis za Fritza Hungerleiderja navaja rojstvo 5. januarja 1920 na Dunaju, družinsko povezavo z Inge Mannheimer in pot »emigrated from Shanghai to Vienna«. Katalog opisuje upravno korespondenco; posamezno pismo ni objavljeno na spletu.",
+            "en": "Shelfmark DAL-121, DALJEWCIB archive, 565-page file in English, German, Russian and Yiddish; copies HMB/4042, folios 210–686. The index entry for Fritz Hungerleider gives his birth as 5 January 1920 in Vienna, lists Inge Mannheimer as a family member and records the route “emigrated from Shanghai to Vienna”. The catalogue describes administrative correspondence; the individual letter is not available online."
+          }
+        },
+        {
+          "title": "„Ich war immer ein sehr wildes Kind.“ · Interview Ingeborg Hungerleider · Buddhismus in Österreich 01–03/2022",
+          "url": "https://buddhismus-austria.at/assets/OeBR-Magazine/oebr-zs-1-2022-tv.pdf#page=10",
+          "by": {
+            "it": "Österreichische Buddhistische Religionsgesellschaft, intervista a Ingeborg Hungerleider",
+            "sl": "Österreichische Buddhistische Religionsgesellschaft, intervju z Ingeborg Hungerleider",
+            "en": "Austrian Buddhist Religious Society, interview with Ingeborg Hungerleider"
+          },
+          "date": {
+            "it": "Numero 01–03/2022 · intervista alle pp. 10–11",
+            "sl": "Številka 01–03/2022 · intervju na str. 10–11",
+            "en": "Issue 01–03/2022 · interview on pp. 10–11"
+          },
+          "detail": {
+            "it": "Q&A in tedesco, pp. 10–11 del PDF originale. Ingeborg dice: “Ich lernte ihn mit 12 Jahren kennen, wir wohnten im selben Haus” (“Lo conobbi a dodici anni; abitavamo nello stesso edificio”). È una testimonianza diretta di Ingeborg sul loro incontro e sulla casa condivisa a Shanghai, non sul porto d’imbarco né sul grammofono. La pagina citata non nomina l’intervistatore.",
+            "sl": "Nemški pogovor v obliki vprašanj in odgovorov, str. 10–11 izvirnega PDF-ja. Ingeborg pove: »Ich lernte ihn mit 12 Jahren kennen, wir wohnten im selben Haus« (»Spoznala sem ga pri dvanajstih letih; živela sva v isti stavbi«). Gre za Ingeborgino neposredno pričevanje o srečanju in skupni hiši v Šanghaju, ne o pristanišču odhoda ali gramofonu. Navedena stran ne imenuje spraševalca.",
+            "en": "German Q&A on pp. 10–11 of the original PDF. Ingeborg says: “Ich lernte ihn mit 12 Jahren kennen, wir wohnten im selben Haus” (“I met him aged twelve; we lived in the same building”). This is Ingeborg’s firsthand testimony about their meeting and shared Shanghai building, not about the port of embarkation or the gramophone. The cited pages do not name the interviewer."
+          }
+        },
+        {
+          "title": "Ingeborg Hungerleider, Flucht nach Shanghai · Erlebte Geschichten",
+          "url": "https://www1.wdr.de/radio/wdr5/sendungen/erlebtegeschichten/ingeborghungerleider100.html",
+          "by": {
+            "it": "WDR 5, intervista/testimonianza di Ingeborg Hungerleider, redazione di Ingo Zander",
+            "sl": "WDR 5, intervju/pričevanje Ingeborg Hungerleider, urednik Ingo Zander",
+            "en": "WDR 5, Ingeborg Hungerleider interview/testimony, edited by Ingo Zander"
+          },
+          "date": {
+            "it": "Trasmissione del 1º gennaio 2015",
+            "sl": "Oddaja 1. januarja 2015",
+            "en": "Broadcast 1 January 2015"
+          },
+          "detail": {
+            "it": "Pagina della trasmissione WDR 5 “Erlebte Geschichten”, a firma di Ingo Zander, 1º gennaio 2015. Il riepilogo redazionale dice che la famiglia Mannheimer fuggì a Shanghai nel 1939, che Ingeborg incontrò Fritz e lo sposò a sedici anni, e che dopo la guerra la coppia andò a Vienna mentre i genitori e il fratello partirono per gli Stati Uniti. La pagina offre l’audio, ma non una trascrizione integrale; non prova il porto d’imbarco o il grammofono.",
+            "sl": "Stran oddaje WDR 5 »Erlebte Geschichten«, avtor Ingo Zander, 1. januar 2015. Uredniški povzetek pravi, da je družina Mannheimer leta 1939 zbežala v Šanghaj, da je Ingeborg spoznala Fritza in se pri šestnajstih poročila z njim ter da sta po vojni odšla na Dunaj, medtem ko so njeni starši in brat odšli v ZDA. Stran ponuja zvočni posnetek, ne pa celotnega prepisa; ne dokazuje pristanišča vkrcanja ali gramofona.",
+            "en": "WDR 5 “Erlebte Geschichten” broadcast page, by Ingo Zander, 1 January 2015. The editorial summary says the Mannheimer family fled to Shanghai in 1939, Ingeborg met Fritz and married him at sixteen, and after the war the couple went to Vienna while her parents and brother went to the United States. The page offers audio but no full transcript; it does not prove a port of embarkation or the gramophone."
+          }
+        },
+        {
+          "title": "Japanese Buddhism in Austria",
+          "url": "https://rw-ktf.univie.ac.at/fileadmin/user_upload/i_religionswiss/Japanese_Buddhism_in_Austria__Lukas_Pokorny_2021_.pdf#page=2",
+          "by": {
+            "it": "Lukas Pokorny, University of Vienna",
+            "sl": "Lukas Pokorny, Univerza na Dunaju",
+            "en": "Lukas Pokorny, University of Vienna"
+          },
+          "date": {
+            "it": "2021 · Journal of Religion in Japan, vol. 10, pp. 222–242",
+            "sl": "2021 · Journal of Religion in Japan, letn. 10, str. 222–242",
+            "en": "2021 · Journal of Religion in Japan, vol. 10, pp. 222–242"
+          },
+          "detail": {
+            "it": "P. 223: riferisce che Hungerleider tornò in Austria nel 1946. La data contrasta con il fascicolo NLI del 1947 e con il Jewish Museum Vienna, che indicano il ritorno nel 1947. È una ricostruzione accademica posteriore, non un atto di viaggio.",
+            "sl": "Str. 223: navaja, da se je Hungerleider leta 1946 vrnil v Avstrijo. Datum se razlikuje od spisa NLI iz leta 1947 in navedbe Judovskega muzeja na Dunaju, ki omenjata vrnitev leta 1947. Gre za poznejšo akademsko rekonstrukcijo, ne za potovalni dokument.",
+            "en": "P. 223 says Hungerleider returned to Austria in 1946. This differs from the 1947 NLI file and the Jewish Museum Vienna account, which give 1947. It is a later scholarly reconstruction, not a travel document."
+          }
+        },
+        {
+          "title": "Blog Detail | Jewish Museum Vienna",
+          "url": "https://www.jmw.at/en/news/news_detail?j-cc-id=1615115450856&j-cc-name=hybrid-content&j-cc-node=news",
+          "by": {
+            "it": "Jewish Museum Vienna",
+            "sl": "Judovski muzej na Dunaju",
+            "en": "Jewish Museum Vienna"
+          },
+          "date": {
+            "it": "Pagina web senza data visibile",
+            "sl": "Spletna stran brez vidnega datuma",
+            "en": "Web page with no visible date"
+          },
+          "detail": {
+            "it": "La pagina del museo afferma che Ingeborg Mannheimer e Fritz si conobbero a Shanghai e tornarono a Vienna nel 1947. Non presenta un documento di viaggio, non nomina la nave e non documenta il porto di partenza individuale.",
+            "sl": "Muzejska stran navaja, da sta se Ingeborg Mannheimer in Fritz spoznala v Šanghaju in se leta 1947 vrnila na Dunaj. Ne predstavlja potovalnega dokumenta, ne navaja ladje in ne dokumentira Fritzovega osebnega odhodnega pristanišča.",
+            "en": "The museum page says Ingeborg Mannheimer and Fritz met in Shanghai and returned to Vienna in 1947. It is not a travel document, names no ship and does not establish Fritz’s individual port of departure."
+          }
+        },
+        {
+          "title": "Citizenship, Expropriation, and Redress: ‘Migrating Objects’ and the Case of Holocaust Victims from Austria",
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C3D35EDBF2C3489132C6653D1C07D177/S0018246X2400075Xa.pdf/citizenship_expropriation_and_redress_migrating_objects_and_the_case_of_holocaust_victims_from_austria.pdf#page=16",
+          "by": {
+            "it": "Kerstin von Lingen, Institute for Contemporary History, Università di Vienna",
+            "sl": "Kerstin von Lingen, Inštitut za sodobno zgodovino, Univerza na Dunaju",
+            "en": "Kerstin von Lingen, Institute for Contemporary History, University of Vienna"
+          },
+          "date": {
+            "it": "Pubblicato online il 15 aprile 2025; The Historical Journal, vol. 68, 2025",
+            "sl": "Objavljeno na spletu 15. aprila 2025; The Historical Journal, letn. 68, 2025",
+            "en": "Published online 15 April 2025; The Historical Journal, vol. 68, 2025"
+          },
+          "detail": {
+            "it": "P. 533 (PDF p. 16): il saggio colloca Fritz e Ferdinand Adler tra i reduci giunti a Vienna nel novembre 1947, dopo la traversata Shanghai–Genova e il trasferimento in treno da Napoli. La formulazione contrasta con p. 534 dello stesso articolo, che indica la Marine Falcon nel gennaio 1947. È una ricostruzione accademica, non il manifesto passeggeri individuale.",
+            "sl": "Str. 533 (PDF str. 16): članek Fritza in Ferdinanda Adlerja uvršča med povratnike, ki so na Dunaj prispeli novembra 1947 po plovbi Šanghaj–Genova in vožnji z vlakom iz Neaplja. Navedba je v nasprotju s str. 534 istega članka, ki navaja ladjo Marine Falcon januarja 1947. Gre za akademsko rekonstrukcijo, ne za osebni potniški seznam.",
+            "en": "P. 533 (PDF p. 16): the article places Fritz and Ferdinand Adler among returnees who reached Vienna in November 1947 after a Shanghai–Genoa sea passage and a train journey from Naples. This conflicts with p. 534 of the same article, which names the Marine Falcon in January 1947. This is a scholarly reconstruction, not an individual passenger manifest."
+          }
+        },
+        {
+          "title": "Citizenship, Expropriation, and Redress: ‘Migrating Objects’ and the Case of Holocaust Victims from Austria",
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C3D35EDBF2C3489132C6653D1C07D177/S0018246X2400075Xa.pdf/citizenship_expropriation_and_redress_migrating_objects_and_the_case_of_holocaust_victims_from_austria.pdf#page=17",
+          "by": {
+            "it": "Kerstin von Lingen, Institute for Contemporary History, Università di Vienna",
+            "sl": "Kerstin von Lingen, Inštitut za sodobno zgodovino, Univerza na Dunaju",
+            "en": "Kerstin von Lingen, Institute for Contemporary History, University of Vienna"
+          },
+          "date": {
+            "it": "Pubblicato online il 15 aprile 2025; The Historical Journal, vol. 68, 2025",
+            "sl": "Objavljeno na spletu 15. aprila 2025; The Historical Journal, letn. 68, 2025",
+            "en": "Published online 15 April 2025; The Historical Journal, vol. 68, 2025"
+          },
+          "detail": {
+            "it": "P. 534 (PDF p. 17): von Lingen afferma che Fritz e Ingeborg erano sulla Marine Falcon, rientrata in Europa da Shanghai nel gennaio 1947. La pagina non riproduce né cita un manifesto nominativo; la data contrasta con il novembre 1947 indicato a p. 533 nello stesso articolo.",
+            "sl": "Str. 534 (PDF str. 17): von Lingen navaja, da sta bila Fritz in Ingeborg na ladji Marine Falcon, ki se je januarja 1947 iz Šanghaja vrnila v Evropo. Stran ne objavlja ali citira seznama potnikov z imeni; datum je v nasprotju z novembrom 1947, navedenim na str. 533 istega članka.",
+            "en": "P. 534 (PDF p. 17): von Lingen says Fritz and Ingeborg were aboard the Marine Falcon, which returned to Europe from Shanghai in January 1947. The page does not reproduce or cite a named passenger manifest; the date conflicts with November 1947 on p. 533 of the same article."
+          }
+        },
+        {
+          "title": "Lists of Shanghai Repatriates to Austria and Germany Indexed",
+          "url": "https://archives.jdc.org/lists-of-shanghai-repatriates-to-austria-and-germany-indexed/",
+          "by": {
+            "it": "JDC Archives, American Jewish Joint Distribution Committee",
+            "sl": "JDC Archives, American Jewish Joint Distribution Committee",
+            "en": "JDC Archives, American Jewish Joint Distribution Committee"
+          },
+          "date": {
+            "it": "Pagina web che descrive liste passeggeri del 1947",
+            "sl": "Spletna stran opisuje potniške sezname iz leta 1947",
+            "en": "Web page describing passenger lists from 1947"
+          },
+          "detail": {
+            "it": "La pagina archivistica dice che la lista austriaca comprende tre elenchi di passeggeri diretti a Vienna sulle navi S.S. Marine Falcon, Marechal Joffre e Marine Lynx, e collega il PDF “Complete Shanghai Repatriates Vienna”. La ricerca JDC offre anche la scheda nominativa 1319693 con collegamento alla scansione individuale intitolata “Shanghaiheimkehrer \"Marine Falcon\"”; la guida generale da sola non prova l’inclusione di Fritz.",
+            "sl": "Arhivska stran pravi, da avstrijski seznam sestavljajo trije seznami potnikov za Dunaj na ladjah S.S. Marine Falcon, Marechal Joffre in Marine Lynx, ter povezuje PDF »Complete Shanghai Repatriates Vienna«. Iskanje JDC ponuja tudi osebni zapis št. 1319693 s povezavo do individualnega skena z naslovom »Shanghaiheimkehrer \"Marine Falcon\"«; splošni vodnik sam po sebi ne dokazuje Fritzovega vpisa.",
+            "en": "The archival page says the Austrian list consists of three passenger lists for returnees to Vienna aboard the S.S. Marine Falcon, Marechal Joffre and Marine Lynx, and links the “Complete Shanghai Repatriates Vienna” PDF. JDC search also provides individual record no. 1319693 with a link to the scan titled “Shanghaiheimkehrer \"Marine Falcon\"”; the general guide alone does not establish Fritz’s entry."
+          }
+        },
+        {
+          "title": "Complete Shanghai Repatriates Vienna",
+          "url": "https://search.archives.jdc.org/multimedia/Documents/Names%20Databank/Shanghai%20Repatriates/Vienna/Additional%20Links/Complete_ShanghaiRepatriates_Vienna.pdf",
+          "by": {
+            "it": "JDC Archives, American Jewish Joint Distribution Committee",
+            "sl": "JDC Archives, American Jewish Joint Distribution Committee",
+            "en": "JDC Archives, American Jewish Joint Distribution Committee"
+          },
+          "date": {
+            "it": "1947 · PDF archivistico di 24 pagine",
+            "sl": "1947 · 24-stranski arhivski PDF",
+            "en": "1947 · 24-page archival PDF"
+          },
+          "detail": {
+            "it": "PDF aggregato di 24 pagine collegato dalla pagina ufficiale JDC. Questa verifica ha consultato la scheda nominativa JDC n. 1319693 e la sua scansione individuale di una pagina per la Marine Falcon; il PDF aggregato non è stato controllato riga per riga in questa revisione.",
+            "sl": "Združeni 24-stranski PDF, povezan z uradne strani JDC. To preverjanje je pregledalo osebni zapis JDC št. 1319693 in njegov enostranski sken za ladjo Marine Falcon; združeni PDF v tej reviziji ni bil pregledan po posameznih vrsticah.",
+            "en": "The 24-page aggregate PDF linked from the official JDC page. This review checked JDC individual record no. 1319693 and its one-page scan for the Marine Falcon; the aggregate PDF was not checked line by line in this revision."
+          }
+        },
+        {
+          "title": "Repatriates from Shanghai to Vienna, 1947",
+          "url": "https://names.archives.jdc.org/#/document/list/1319693",
+          "by": {
+            "it": "JDC Archives, American Jewish Joint Distribution Committee; fonte digitale ricevuta dagli Arolsen Archives",
+            "sl": "JDC Archives, American Jewish Joint Distribution Committee; digitalni vir, prejet od Arolsen Archives",
+            "en": "JDC Archives, American Jewish Joint Distribution Committee; digital source received from Arolsen Archives"
+          },
+          "date": {
+            "it": "Scheda 1319693 · intervallo catalogato: 1947",
+            "sl": "Zapis 1319693 · katalogizirano obdobje: 1947",
+            "en": "Record 1319693 · catalogued date range: 1947"
+          },
+          "detail": {
+            "it": "Scheda individuale JDC “Repatriates from Shanghai to Vienna, 1947”, documento 1319693. Il record identifica origine Shanghai, destinazione Vienna e nave Marine Falcon; il campo data copre il 1947, senza giorno o mese. Il collegamento “View Document” apre la scansione originale JDC di una pagina, file ShanghaiRepatriates_Vienna_10.pdf, con intestazione “Shanghaiheimkehrer \"Marine Falcon\"”. La riga visivamente verificata è “Hungerleider | Fritz | 5.1.1920 | O.B.”; nello stesso foglio seguono Ingeborg e Karoline Hungerleider. La scansione conferma l’iscrizione di Fritz su quella lista, ma non la data precisa della traversata o il porto di sbarco; “Vienna” è la destinazione catalogata, non prova del luogo in cui la nave attraccò. “O.B.” non è interpretato.",
+            "sl": "Osebni zapis JDC »Repatriates from Shanghai to Vienna, 1947«, dokument 1319693. Zapis določa izvor Šanghaj, cilj Dunaj in ladjo Marine Falcon; polje datuma zajema leto 1947, brez dneva ali meseca. Povezava »View Document« odpre izvirni enostranski sken JDC, datoteko ShanghaiRepatriates_Vienna_10.pdf, z naslovom »Shanghaiheimkehrer \"Marine Falcon\"«. Vizualno preverjena vrstica se glasi »Hungerleider | Fritz | 5.1.1920 | O.B.«; na istem listu sledita Ingeborg in Karoline Hungerleider. Sken potrjuje Fritzov vpis na ta seznam, ne pa natančnega datuma plovbe ali pristanišča izkrcanja; »Dunaj« je katalogizirani cilj, ne dokaz kraja pristanka ladje. Oznake »O.B.« ne razlagamo.",
+            "en": "JDC individual record “Repatriates from Shanghai to Vienna, 1947”, document 1319693. The record identifies Shanghai as origin, Vienna as destination and the Marine Falcon as ship; its date field covers 1947, with no day or month. The “View Document” link opens the original one-page JDC scan, file ShanghaiRepatriates_Vienna_10.pdf, headed “Shanghaiheimkehrer \"Marine Falcon\"”. The visually checked row reads “Hungerleider | Fritz | 5.1.1920 | O.B.”; Ingeborg and Karoline Hungerleider appear on the same sheet. The scan confirms Fritz’s listing on this passenger sheet, but not the exact voyage date or port of disembarkation; “Vienna” is the catalogued destination and does not prove where the ship docked. “O.B.” is not interpreted."
+          }
+        }
+      ],
+      "publishedOn": "2026-12-03"
     }
   ]
 }

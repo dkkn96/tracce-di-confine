@@ -204,7 +204,7 @@ function filmPlayer(sourceId) {
   }).join("");
   return `<figure class="film-player">
     <figcaption><strong>${escapeText(player.title)}</strong><span>${escapeText(player.credit)}</span></figcaption>
-    <button class="button outline player-toggle" type="button" data-player="${sourceId}" aria-expanded="false" aria-controls="film-screen">${icon("film")}<span>Carica il filmato qui</span></button>
+    <button class="button outline player-toggle" type="button" data-player="${sourceId}" aria-expanded="false" aria-controls="film-screen">${icon("film")}<span>${player.audioOnly ? "Ascolta la registrazione" : "Carica il filmato qui"}</span></button>
     <p class="player-note">Il lettore di YouTube richiede una connessione a Internet.</p>
     ${chapters ? `<div class="film-chapters"><h3>Passaggi da ascoltare</h3><ol>${chapters}</ol></div>` : ""}
     <div id="film-screen" hidden></div></figure>`;
@@ -222,7 +222,7 @@ function togglePlayer(button, selectedChapter) {
   if (shouldClose) {
     screen.hidden = true;
     button.setAttribute("aria-expanded","false");
-    label.textContent = "Carica il filmato qui";
+    label.textContent = source.player.audioOnly ? "Ascolta la registrazione" : "Carica il filmato qui";
     return;
   }
   const player = source.player;

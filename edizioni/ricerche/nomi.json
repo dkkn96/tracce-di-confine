@@ -2297,6 +2297,99 @@
           }
         }
       ]
+    },
+    {
+      "id": "padriciano",
+      "forms": [
+        {
+          "lang": "it",
+          "name": "Padriciano"
+        },
+        {
+          "lang": "sl",
+          "name": "Padriče"
+        },
+        {
+          "lang": "en",
+          "name": "Padriciano / Padriče"
+        }
+      ],
+      "note": {
+        "it": "Padriciano è il nome italiano del paese sul Carso triestino. In sloveno si chiama Padriče. Il centro raccolta profughi occupava un’area a sud dell’abitato, lungo la strada per Basovizza.",
+        "en": "Padriciano is the Italian name of a village on the Karst above Trieste (Trst). Its Slovene name is Padriče. The refugee centre lay south of the village, on the road to Basovizza (Bazovica).",
+        "sl": "Padriče so vas na Tržaškem Krasu. Italijansko ime je Padriciano. Begunsko taborišče je bilo južno od vasi ob cesti proti Bazovici."
+      },
+      "mapEntry": {
+        "region": {
+          "it": "Carso triestino",
+          "en": "Karst above Trieste (Trst)",
+          "sl": "Tržaški Kras"
+        },
+        "years": {
+          "it": "1954–1966 · Bambini e ragazzi nel campo",
+          "en": "1954–1966 · Children and young people in the camp",
+          "sl": "1954–1966 · Otroci in mladostniki v taborišču"
+        },
+        "intro": {
+          "it": "Oliva Maria Morgan ricordava la maestra della prima classe. Di Luciana Melon si conserva una fotografia scattata qui nel marzo 1956. Zvonimir Radolović raccontò il proprio passaggio dal campo dieci anni dopo. L’ex centro oggi ospita un museo.",
+          "en": "Oliva Maria Morgan remembered her first-grade teacher. A photograph places Luciana Melon here in March 1956. Zvonimir Radolović recalled passing through the camp ten years later. The former centre now houses a museum.",
+          "sl": "Oliva Maria Morgan se je spominjala učiteljice prvega razreda. Fotografija iz marca 1956 prikazuje Luciano Melon v Padričah. Zvonimir Radolović je pripovedoval, kako je deset let pozneje prišel v taborišče. Danes je na tem območju muzej."
+        },
+        "text": {
+          "it": "Il punto indica l’area dell’ex campo registrata in OpenStreetMap. Per raggiungere il museo, l’indirizzo è Località Padriciano 60. Nell’Archivio di Stato di Trieste si conservano anche fotografie di due campi, Padriciano e Villa Carsia, scattate durante la distribuzione dei pacchi natalizi tra il 1962 e il 1966.",
+          "en": "The marker represents the area of the former camp as mapped by OpenStreetMap. The museum’s address is Località Padriciano 60. The State Archive in Trieste also holds photographs from two camps, Padriciano and Villa Carsia, taken at Christmas parcel distributions between 1962 and 1966.",
+          "sl": "Oznaka prikazuje območje nekdanjega taborišča, kot je vrisano na zemljevidu OpenStreetMap. Naslov muzeja je Località Padriciano 60. Tržaški državni arhiv hrani tudi fotografije razdeljevanja božičnih paketov, posnete med letoma 1962 in 1966 v dveh taboriščih, v Padričah in v naselju Villa Carsia pri Opčinah."
+        },
+        "people": [
+          "oliva-maria-morgan",
+          "luciana-melon",
+          "zvonimir-radolovic"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.padriciano.org/come-raggiungerci/",
+          "title": "Museo C.R.P. di Padriciano · Come raggiungerci",
+          "by": "Museo C.R.P. di Padriciano",
+          "detail": {
+            "it": "Il museo indica l’indirizzo e la strada provinciale tra Opicina e Basovizza.",
+            "en": "The museum gives its address on the road between Opicina (Opčine) and Basovizza (Bazovica).",
+            "sl": "Muzej navaja svoj naslov ob pokrajinski cesti med Opčinami in Bazovico."
+          }
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/815894294",
+          "title": "Ex Campo profughi di Padriciano / Nekdanje begunsko taborišče pri Padričah",
+          "by": "OpenStreetMap contributors",
+          "detail": {
+            "it": "Il perimetro del museo è registrato come area 815894294. Le coordinate del punto rappresentativo sono 45,65564° N, 13,84335° E.",
+            "en": "The outline of the museum grounds is recorded as way 815894294. Its representative point is at 45.65564° N, 13.84335° E.",
+            "sl": "Območje muzeja je vrisano kot poligon 815894294. Njegova reprezentativna točka je na 45,65564° severno in 13,84335° vzhodno."
+          }
+        },
+        {
+          "url": "https://omp.zrc-sazu.si/zalozba/catalog/download/760/3206/2894?inline=1#page=151",
+          "title": "Krajevno imenoslovje na slovenskem zahodu · Padríče",
+          "by": "Pavle Merkù · Založba ZRC, ZRC SAZU",
+          "date": "2006",
+          "detail": {
+            "it": "Il repertorio toponomastico sloveno registra la forma accentata della voce e le attestazioni del nome.",
+            "en": "The Slovene gazetteer gives the stressed headword and historical forms of the name.",
+            "sl": "Slovenski toponomastični slovar navaja naglašeno iztočnico in zgodovinske zapise imena."
+          }
+        },
+        {
+          "url": "https://archiviodistatotrieste.it/avvisi/giornata-del-ricordo-2023-con-le-nostre-misere-ma-pur-tanto-gentili-possibilita-mostra-fotografica-2/",
+          "title": "«Con le nostre misere, ma pur tanto gentili possibilità»",
+          "by": "Archivio di Stato di Trieste",
+          "date": "2023",
+          "detail": {
+            "it": "Mostra di tredici fotografie del Commissariato generale del governo per il territorio di Trieste, da Padriciano e Villa Carsia, 1962–1966.",
+            "en": "Exhibition of thirteen photographs from the government commission for the territory of Trieste, taken at Padriciano and Villa Carsia in 1962–1966.",
+            "sl": "Razstava trinajstih fotografij iz fonda vladnega komisariata za tržaško ozemlje, posnetih v Padričah in v naselju Villa Carsia v letih 1962–1966."
+          }
+        }
+      ]
     }
   ],
   "storyPlaces": [
@@ -2740,6 +2833,28 @@
       "nameSource": {
         "title": "Catasto Giuseppino · voce Boccavizza",
         "url": "https://archiviodistatogorizia.cultura.gov.it/wp-content/uploads/2021/03/Catasto-Giuseppino-Schede-toponomastiche.pdf#page=9"
+      }
+    },
+    {
+      "place": "Padriciano",
+      "id": "padriciano",
+      "note": {
+        "it": "Padriciano è il nome italiano del paese sul Carso triestino. In sloveno si chiama Padriče. Il centro raccolta profughi occupava un’area a sud dell’abitato, lungo la strada per Basovizza.",
+        "en": "Padriciano is the Italian name of a village on the Karst above Trieste (Trst). Its Slovene name is Padriče. The refugee centre lay south of the village, on the road to Basovizza (Bazovica).",
+        "sl": "Padriče so vas na Tržaškem Krasu. Italijansko ime je Padriciano. Begunsko taborišče je bilo južno od vasi ob cesti proti Bazovici."
+      },
+      "people": [
+        "oliva-maria-morgan",
+        "luciana-melon",
+        "zvonimir-radolovic"
+      ],
+      "study": [
+        "padriciano",
+        "oliva-morgan-la-maestra"
+      ],
+      "nameSource": {
+        "title": "Padriče · ZRC SAZU",
+        "url": "https://omp.zrc-sazu.si/zalozba/catalog/download/760/3206/2894?inline=1#page=151"
       }
     }
   ]

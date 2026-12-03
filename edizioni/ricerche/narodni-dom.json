@@ -1,0 +1,846 @@
+{
+  "id": "narodni-dom",
+  "publishedOn": "2026-12-03",
+  "title": {
+    "it": "Il Narodni dom di Trieste, dal teatro alla restituzione",
+    "en": "The Narodni dom in Trieste, from theatre to restitution",
+    "sl": "Tržaški Narodni dom od gledališča do vrnitve"
+  },
+  "intro": {
+    "it": "In piazza della Caserma si poteva assistere a uno spettacolo, depositare denaro o prendere una stanza d’albergo senza uscire dallo stesso edificio. Nel 1920 Boris Pahor vide quel palazzo bruciare. I disegni di Max Fabiani, il ricordo del bambino e il contratto firmato nel 2022 raccontano tre momenti della vita slovena a Trieste.",
+    "en": "On what was then Piazza della Caserma in Trieste (Trst), people could attend a performance, deposit money or rent a hotel room all under one roof. In 1920 Boris Pahor saw the building burn. Its architect Max Fabiani’s drawings, Pahor’s childhood memory and a contract signed in 2022 tell three chapters of Slovene life in the city.",
+    "sl": "Na nekdanjem Vojaškem trgu v Trstu si je bilo mogoče pod isto streho ogledati predstavo, položiti denar na banko ali najeti hotelsko sobo. Leta 1920 je Boris Pahor videl Narodni dom v plamenih. Načrti arhitekta Maksa Fabianija, Pahorjev spomin iz otroštva in pogodba iz leta 2022 pripovedujejo o treh obdobjih slovenske zgodovine v mestu."
+  },
+  "image": {
+    "src": "assets/trieste-piazza.webp",
+    "width": 1000,
+    "height": 656,
+    "title": {
+      "it": "Piazza della Caserma e Narodni dom prima dell’incendio",
+      "en": "Caserma Square and Narodni dom before the fire",
+      "sl": "Kasarniški trg in Narodni dom pred požigom"
+    },
+    "alt": {
+      "it": "Una veduta a colori mostra il palazzo sulla piazza, alcuni passanti e un tram sulla destra.",
+      "en": "A colour view shows the building on the square, several passers-by and a tram on the right.",
+      "sl": "Barvni pogled prikazuje palačo ob trgu, nekaj mimoidočih in tramvaj na desni."
+    },
+    "creator": {
+      "it": "Fotografo non indicato · fondo OZE NŠK, Trieste",
+      "en": "Photographer not identified · OZE NŠK collection, Trieste",
+      "sl": "Fotograf ni naveden · fond OZE NŠK, Trst"
+    },
+    "credit": {
+      "it": "OZE NŠK, Trieste · Kamra, CC BY-NC",
+      "en": "OZE NŠK, Trieste · Kamra, CC BY-NC",
+      "sl": "OZE NŠK, Trst · Kamra, CC BY-NC"
+    },
+    "url": "https://www.kamra.si/it/elemento-multimediale/narodni-dom-trst/",
+    "license": "CC BY-NC",
+    "licenseUrl": "https://www.kamra.si/pogoji-uporabe/",
+    "catalogue": {
+      "id": "kamra-narodni-dom-trst",
+      "title": {
+        "it": "Piazza della Caserma davanti al Narodni dom",
+        "en": "Caserma Square in front of Narodni dom",
+        "sl": "Vojaški trg pred Narodnim domom"
+      },
+      "originalTitle": "Narodni dom Trst",
+      "by": {
+        "it": "Fotografo non indicato · Fondo OZE NŠK, Trieste",
+        "en": "Photographer not identified · OZE NŠK collection, Trieste",
+        "sl": "Fotograf ni naveden · Fond OZE NŠK, Trst"
+      },
+      "date": "1904–1920 (as listed by Kamra)",
+      "topic": "Narodni dom before the 1920 fire",
+      "rights": {
+        "it": "La scheda Kamra indica OZE NŠK Trst come fonte e titolare del copyright e dichiara «licenza CC BY-NC»; non indica il nome del fotografo né una versione della licenza. Il sito riusa il file locale già accreditato a questa scheda; non è la foto del rogo.",
+        "en": "The Kamra record names OZE NŠK Trst as source and copyright holder and states “licence CC BY-NC”; it does not name a photographer or specify a licence version. The site reuses the local file already credited to this record; this is not the fire photograph.",
+        "sl": "Zapis Kamra navaja OZE NŠK Trst kot vir in imetnika avtorskih pravic ter zapisuje »licenca CC BY-NC«; fotografa in različice licence ne navaja. Spletna stran ponovno uporablja lokalno datoteko, že pripisano temu zapisu; to ni fotografija požara."
+      },
+      "note": {
+        "it": "Veduta anteriore a luglio 1920, già presente nel sito come assets/trieste-piazza.webp. Crediti e licenza sono quelli di Kamra; non sono trasferiti dalla diversa immagine del palazzo in fiamme.",
+        "en": "A view from before July 1920, already present on the site as assets/trieste-piazza.webp. Credit and licence follow Kamra and are not borrowed from the separate photograph of the burning building.",
+        "sl": "Pogled pred julijem 1920, ki je na strani že prisoten kot assets/trieste-piazza.webp. Navedba in licenca sledita zapisu Kamra in nista preneseni z druge fotografije goreče stavbe."
+      },
+      "license": "CC BY-NC",
+      "licenseUrl": "https://www.kamra.si/pogoji-uporabe/"
+    }
+  },
+  "chapters": [
+    {
+      "id": "narodni-dom-edificio-e-incendio",
+      "placeId": "trieste",
+      "years": "1901–1920",
+      "people": [
+        "max-fabiani"
+      ],
+      "title": {
+        "it": "Banca, teatro e associazioni sotto lo stesso tetto",
+        "en": "A bank, theatre and associations under one roof",
+        "sl": "Banka, gledališče in društva pod isto streho"
+      },
+      "paragraphs": [
+        {
+          "it": "Il portale del Ministero della Cultura cataloga il progetto come «Trieste, Narodni dom – Hotel Balkan», di Max Fabiani, 1901–1904. La banca slovena scelse un lotto ben visibile vicino a piazza della Caserma, alla stazione e al tram per Opicina; la mostra ND110 ricorda che pagò 341.000 corone per il terreno. Il palazzo doveva dare una sede stabile alla vita slovena della città, ma già il nome Hotel Balkan indica che il progetto teneva insieme funzioni diverse.",
+          "en": "The Italian Ministry of Culture’s architecture portal catalogues the project as “Trieste, Narodni dom – Hotel Balkan”, by Max Fabiani, 1901–1904. The Slovene savings bank chose a prominent site near Piazza Caserma, the station and the Opicina tram; the ND110 exhibition records the purchase price as 341,000 crowns. The building was meant to provide a lasting home for Slovene life in the city, while the name Hotel Balkan already points to its mixed functions.",
+          "sl": "Portal italijanskega ministrstva za kulturo vodi projekt kot »Trieste, Narodni dom – Hotel Balkan«, delo Maksa Fabianija iz let 1901–1904. Slovenska hranilnica je izbrala dobro vidno zemljišče blizu Kasarniškega trga, železniške postaje in tramvaja za Opčine; razstava ND110 navaja kupnino 341.000 kron. Stavba naj bi zagotovila stalno središče slovenskega življenja v mestu, ime Hotel Balkan pa že kaže, da je bil projekt večnamenski."
+        },
+        {
+          "it": "I disegni dell’Archivio Tecnico del Comune di Trieste mostrano un palazzo organizzato per attività che si sostenevano a vicenda. Nei piani inferiori si trovavano la Cassa Depositi e Prestiti slovena, una sala di lettura e un teatro con galleria; c’erano anche palestra, tipografia e redazione di Edinost, caffè, ristorante e albergo, oltre ad appartamenti. Inviti e manifesti conservati nella Tomajska knjižnica documentano spettacoli, concerti, balli, conferenze e feste per bambini: il palazzo era un luogo frequentato, non soltanto un simbolo architettonico.",
+          "en": "Drawings in the Trieste municipal technical archive show a building arranged for activities that supported one another. The lower floors held the Slovene savings bank, a reading room and a theatre with a gallery; there were also a gym, the Edinost printing works and newspaper office, cafés, a restaurant and hotel, as well as apartments. Invitations and posters preserved in the Tomaj Library document performances, concerts, dances, lectures and children’s celebrations: this was a lived-in place, not only an architectural emblem.",
+          "sl": "Načrti iz Tehničnega risarskega arhiva Občine Trst kažejo stavbo, v kateri so se dopolnjevale različne dejavnosti. V nižjih nadstropjih so bili slovenska hranilnica, čitalnica in gledališče z galerijo; v stavbi so bili tudi telovadnica, tiskarna in uredništvo Edinosti, kavarni, restavracija in hotel ter stanovanja. Vabila in plakati iz Tomajske knjižnice pričajo o predstavah, koncertih, plesih, predavanjih in otroških praznovanjih: v palači se je živelo, ni bila le arhitekturni simbol."
+        },
+        {
+          "it": "Il 13 luglio 1920, dopo un comizio in piazza, gruppi fascisti assalirono il Narodni dom e lo incendiarono. La ricostruzione pubblicata nel 2020 racconta che i soldati rivolsero le armi verso l’edificio e che gli assalitori vi entrarono e appiccarono il fuoco; il catalogo dell’Istituto Sloveno del Teatro riassume l’accaduto dicendo che ai pompieri non fu permesso di spegnere le fiamme. La data e il soggetto restano fissati anche nel titolo della scheda fotografica SLOGI;IK-0001236, che ritrae il palazzo prima del rogo.",
+          "en": "On 13 July 1920, after a rally in the square, Fascist groups attacked and set fire to Narodni dom. A 2020 reconstruction reports that soldiers turned their weapons towards the building and that attackers entered and started the fire; the Slovene Theatre Institute’s catalogue summarises the episode by saying firefighters were not allowed to put out the flames. The date and subject are also fixed in the SLOGI photograph record, ID SLOGI;IK-0001236, which shows the building before the fire.",
+          "sl": "13. julija 1920 so po zborovanju na trgu fašistične skupine napadle in zažgale Narodni dom. V rekonstrukciji, objavljeni leta 2020, piše, da so vojaki orožje obrnili proti stavbi, napadalci pa so vdrli in zanetili požar; katalog Slovenskega gledališkega inštituta dogodek povzema z navedbo, da gasilcem ni bilo dovoljeno gasiti. Datum in predmet sta zabeležena tudi v fotografskem zapisu SLOGI;IK-0001236, ki prikazuje stavbo pred požigom."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.architetti.san.beniculturali.it/web/architetti/progetti/scheda-progetti?articleId=232906&groupId=10304&p_p_id=56_INSTANCE_hIz4&p_p_lifecycle=1&p_p_state=normal&viewMode=normal",
+          "https://www.cizerouno.it/narodnidom/it/la-mostra/il-narodni-dom-di-trieste-1904-1920/",
+          "https://www.degruyterbrill.com/document/doi/10.1515/9789633862902-010/pdf?licenseType=open-access#page=49"
+        ],
+        [
+          "https://www.cizerouno.it/narodnidom/it/un-edificio-allavanguardia/",
+          "https://www.primorski.eu/binrepository/priloga-nd-low_190898_20200714163340.pdf#page=6"
+        ],
+        [
+          "https://www.primorski.eu/binrepository/priloga-nd-low_190898_20200714163340.pdf#page=3",
+          "https://museums.si/sl-si/Domov/Zbirke/Predmet?id=485792"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "mic-narodni-dom-project",
+          "url": "https://www.architetti.san.beniculturali.it/web/architetti/progetti/scheda-progetti?articleId=232906&groupId=10304&p_p_id=56_INSTANCE_hIz4&p_p_lifecycle=1&p_p_state=normal&viewMode=normal",
+          "title": "Trieste, Narodni dom – Hotel Balkan, Max Fabiani, 1901–1904",
+          "by": {
+            "it": "Ministero della Cultura · Portale Architetti",
+            "en": "Italian Ministry of Culture · Architects portal",
+            "sl": "Italijansko ministrstvo za kulturo · portal arhitektov"
+          },
+          "date": {
+            "it": "Scheda di progetto; intervallo indicato 1901–1904",
+            "en": "Project record; date range given as 1901–1904",
+            "sl": "Projektni zapis; navedeno obdobje 1901–1904"
+          },
+          "detail": {
+            "it": "Attribuisce il progetto a Max Fabiani, descrive il complesso polifunzionale e rimanda a fonti archivistiche e oggetti digitali.",
+            "en": "Attributes the project to Max Fabiani, describes its mixed-use programme and links to archival sources and digital objects.",
+            "sl": "Projekt pripisuje Maksu Fabianiju, opiše večnamensko zasnovo in poveže arhivske vire z digitalnimi predmeti."
+          }
+        },
+        {
+          "id": "cizerouno-nd110",
+          "url": "https://www.cizerouno.it/narodnidom/it/la-mostra/il-narodni-dom-di-trieste-1904-1920/",
+          "title": "Il Narodni dom di Trieste (1904–1920) · mostra ND110",
+          "by": {
+            "it": "Cizerouno · in collaborazione con Slovenski klub e Biblioteca Nazionale Slovena e degli Studi",
+            "en": "Cizerouno · with Slovenski klub and the National Slovene Study Library",
+            "sl": "Cizerouno · v sodelovanju s Slovenskim klubom in Narodno in študijsko knjižnico"
+          },
+          "date": {
+            "it": "Mostra digitale; consultata il 3 dicembre 2026",
+            "en": "Digital exhibition; consulted 3 December 2026",
+            "sl": "Digitalna razstava; pregledana 3. decembra 2026"
+          },
+          "detail": {
+            "it": "La didascalia attribuisce i disegni a Fabiani e li accredita all’Archivio Tecnico Disegni del Comune di Trieste; descrive lotto, prezzo, collocazione urbana e fonti iconografiche.",
+            "en": "The caption attributes the drawings to Fabiani and credits the Trieste municipal technical drawing archive; the exhibition gives the site, price, urban setting and image sources.",
+            "sl": "Napis načrte pripisuje Fabianiju in jih pripiše Tehničnemu risarskemu arhivu Občine Trst; razstava navaja zemljišče, ceno, mestno lego in slikovne vire."
+          }
+        },
+        {
+          "id": "cizerouno-building-plan",
+          "url": "https://www.cizerouno.it/narodnidom/it/un-edificio-allavanguardia/",
+          "title": "Un edificio all’avanguardia",
+          "by": {
+            "it": "Cizerouno · mostra ND110",
+            "en": "Cizerouno · ND110 exhibition",
+            "sl": "Cizerouno · razstava ND110"
+          },
+          "date": {
+            "it": "Mostra digitale; consultata il 3 dicembre 2026",
+            "en": "Digital exhibition; consulted 3 December 2026",
+            "sl": "Digitalna razstava; pregledana 3. decembra 2026"
+          },
+          "detail": {
+            "it": "Descrive gli spazi interni dai disegni del Comune e accredita le riproduzioni all’Archivio Tecnico Disegni.",
+            "en": "Describes the interior spaces from the municipal drawings and credits the reproductions to the technical drawing archive.",
+            "sl": "Po občinskih načrtih opisuje notranje prostore in reprodukcije pripiše Tehničnemu risarskemu arhivu."
+          }
+        },
+        {
+          "id": "primorski-nd-special-2020",
+          "url": "https://www.primorski.eu/binrepository/priloga-nd-low_190898_20200714163340.pdf#page=6",
+          "title": "Narodni dom v Trstu 1920–2020 · skupna priloga",
+          "by": {
+            "it": "Primorski dnevnik e Primorske novice · contributi di Veronika Rupnik Ženko e Matejka Fajdiga",
+            "en": "Primorski dnevnik and Primorske novice · reporting by Veronika Rupnik Ženko and Matejka Fajdiga",
+            "sl": "Primorski dnevnik in Primorske novice · prispevek Veronike Rupnik Ženko in Matejke Fajdiga"
+          },
+          "date": {
+            "it": "11 luglio 2020 · p. 7 della numerazione stampata",
+            "en": "11 July 2020 · printed p. 7",
+            "sl": "11. julij 2020 · tiskana str. 7"
+          },
+          "detail": {
+            "it": "Racconta la raccolta di inviti e manifesti della Tomajska knjižnica, oggi conservata alla Škofijska gimnazija Vipava; presenta attività, associazioni e feste ospitate nel palazzo.",
+            "en": "Describes invitations and posters in the Tomaj Library, now held by Škofijska gimnazija Vipava, and identifies performances, associations and celebrations hosted in the building.",
+            "sl": "Opisuje vabila in plakate iz Tomajske knjižnice, ki jih hrani Škofijska gimnazija Vipava, ter našteje prireditve, društva in praznovanja v stavbi."
+          }
+        },
+        {
+          "id": "primorski-nd-fire-2020",
+          "url": "https://www.primorski.eu/binrepository/priloga-nd-low_190898_20200714163340.pdf#page=3",
+          "title": "Zakaj je moral goreti Narodni dom · 13. julij 1920",
+          "by": {
+            "it": "Primorski dnevnik e Primorske novice · ricostruzione storica nel supplemento del centenario",
+            "en": "Primorski dnevnik and Primorske novice · historical reconstruction in the centenary supplement",
+            "sl": "Primorski dnevnik in Primorske novice · zgodovinska rekonstrukcija v jubilejni prilogi"
+          },
+          "date": {
+            "it": "11 luglio 2020 · pp. 4–5 della numerazione stampata",
+            "en": "11 July 2020 · printed pages 4–5",
+            "sl": "11. julij 2020 · tiskani strani 4–5"
+          },
+          "detail": {
+            "it": "La ricostruzione riferisce il comizio, l’avanzata verso il palazzo, gli spari e l’incendio; non è un rapporto contemporaneo del 1920.",
+            "en": "The reconstruction recounts the rally, the march towards the building, the shots and the fire; it is not a contemporary 1920 report.",
+            "sl": "Rekonstrukcija opisuje zborovanje, pohod proti stavbi, strele in požig; ne gre za sočasno poročilo iz leta 1920."
+          }
+        },
+        {
+          "id": "slogi-photo-record",
+          "url": "https://museums.si/sl-si/Domov/Zbirke/Predmet?id=485792",
+          "title": "Narodni dom v Trstu · SLOGI;IK-0001236",
+          "by": {
+            "it": "Slovenski gledališki inštitut · Museums.SI",
+            "en": "Slovene Theatre Institute · Museums.SI",
+            "sl": "Slovenski gledališki inštitut · Museums.SI"
+          },
+          "date": {
+            "it": "Fotografia anteriore a luglio 1920; scheda consultata il 3 dicembre 2026",
+            "en": "Photograph dated before July 1920; record consulted 3 December 2026",
+            "sl": "Fotografija je nastala pred julijem 1920; zapis pregledan 3. decembra 2026"
+          },
+          "detail": {
+            "it": "Il catalogo identifica il soggetto, la tecnica, la misura e l’ID SLOGI;IK-0001236. Non riporta una licenza di riuso: la fotografia resta collegata, non incorporata.",
+            "en": "The catalogue identifies the subject, medium, dimensions and ID SLOGI;IK-0001236. It gives no reuse licence, so the photograph is linked but not embedded.",
+            "sl": "Katalog navaja predmet, tehniko, mere in oznako SLOGI;IK-0001236. Licence za ponovno uporabo ne navaja, zato je fotografija le povezana, ne vključena."
+          }
+        },
+        {
+          "id": "horel-multicultural-cities",
+          "url": "https://www.degruyterbrill.com/document/doi/10.1515/9789633862902-010/pdf?licenseType=open-access#page=49",
+          "title": "Multicultural Cities of the Habsburg Empire, 1880–1914: Imagined Communities and Conflictual Encounters",
+          "by": {
+            "it": "Catherine Horel · Central European University Press",
+            "en": "Catherine Horel · Central European University Press",
+            "sl": "Catherine Horel · Central European University Press"
+          },
+          "date": {
+            "it": "2023 · pp. 368–369",
+            "en": "2023 · pp. 368–369",
+            "sl": "2023 · str. 368–369"
+          },
+          "detail": {
+            "it": "Studio storiografico in inglese sul Narodni dom come progetto di modernità, unità slovena e incontro conflittuale con il nazionalismo italiano.",
+            "en": "English-language historical study of Narodni dom as a project of modernity and Slovene unity, and as a site of conflict with Italian nationalism.",
+            "sl": "Angleška zgodovinska študija obravnava Narodni dom kot projekt modernosti in slovenske enotnosti ter kot prizorišče spora z italijanskim nacionalizmom."
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "originalLang": "sl",
+          "value": "gasilcem ni bilo dovoljeno gasiti",
+          "label": {
+            "it": "Cinque parole nella scheda della fotografia",
+            "en": "Five words in the photograph record",
+            "sl": "Pet besed v fotografskem zapisu"
+          },
+          "translation": {
+            "it": "ai pompieri non fu permesso di spegnere l’incendio",
+            "en": "firefighters were not allowed to put out the fire",
+            "sl": "gasilcem ni bilo dovoljeno gasiti požara"
+          }
+        }
+      ],
+      "evidenceNote": {
+        "it": "Dalla scheda SLOGI;IK-0001236, voce «Narodni dom v Trstu»; la scheda colloca il rogo il 13 luglio 1920.",
+        "en": "From record SLOGI;IK-0001236, “Narodni dom v Trstu”; the record dates the fire to 13 July 1920.",
+        "sl": "Iz zapisa SLOGI;IK-0001236, »Narodni dom v Trstu«; zapis požig datira na 13. julij 1920."
+      },
+      "originals": [
+        {
+          "url": "https://www.cizerouno.it/narodnidom/it/un-edificio-allavanguardia/",
+          "label": {
+            "it": "Esplora i disegni e gli spazi del palazzo",
+            "en": "Explore the plans and interior spaces",
+            "sl": "Oglejte si načrte in notranje prostore"
+          },
+          "note": {
+            "it": "La mostra attribuisce i disegni riprodotti all’Archivio Tecnico Disegni del Comune di Trieste.",
+            "en": "The exhibition credits the reproduced drawings to the Trieste municipal technical drawing archive.",
+            "sl": "Razstava reproducirane načrte pripiše Tehničnemu risarskemu arhivu Občine Trst."
+          }
+        },
+        {
+          "url": "https://museums.si/sl-si/Domov/Zbirke/Predmet?id=485792",
+          "label": {
+            "it": "Consulta la fotografia SLOGI;IK-0001236",
+            "en": "View photograph record SLOGI;IK-0001236",
+            "sl": "Oglejte si fotografski zapis SLOGI;IK-0001236"
+          },
+          "note": {
+            "it": "Fotografia della facciata anteriore al luglio 1920. Il catalogo non specifica diritti di riuso.",
+            "en": "Photograph of the façade before July 1920. The catalogue does not state reuse rights.",
+            "sl": "Fotografija pročelja pred julijem 1920. Katalog ne navaja pravic za ponovno uporabo."
+          }
+        },
+        {
+          "url": "https://www.primorski.eu/binrepository/priloga-nd-low_190898_20200714163340.pdf#page=6",
+          "label": {
+            "it": "Sfoglia il supplemento con manifesti e inviti",
+            "en": "Browse the supplement’s posters and invitations",
+            "sl": "Prelistajte prilogo s plakati in vabili"
+          },
+          "note": {
+            "it": "La scheda racconta il fondo della Tomajska knjižnica oggi conservato a Vipava.",
+            "en": "The article describes the Tomaj Library collection now held in Vipava.",
+            "sl": "Prispevek opisuje zbirko Tomajske knjižnice, ki jo danes hrani Vipava."
+          }
+        }
+      ]
+    },
+    {
+      "id": "narodni-dom-memoria-atti-uso",
+      "placeId": "trieste",
+      "years": "1920–2026",
+      "people": [
+        "boris-pahor"
+      ],
+      "title": {
+        "it": "Un bambino davanti al rogo; un palazzo restituito per tappe",
+        "en": "A child watches the fire; a building returns in stages",
+        "sl": "Otrok ob požaru; stavba se vrača po korakih"
+      },
+      "paragraphs": [
+        {
+          "it": "Nell’intervista in sloveno pubblicata alla vigilia del centenario, Boris Pahor ricorda il 13 luglio 1920 da bambino di sei anni. La sua famiglia abitava in un seminterrato sulla Škorklja; lui e la sorella videro il fumo e le scintille alzarsi dalla vicina caserma, corsero verso il Narodni dom e si fermarono davanti al Caffè Fabris. Pahor aveva già assistito lì alla festa di San Nicolò e a spettacoli per bambini: nel ricordo, il palazzo bruciava anche come luogo della sua infanzia.",
+          "en": "In a Slovene interview published on the eve of the centenary, Boris Pahor recalled 13 July 1920 as a six-year-old. His family lived in a basement on Škorklja; he and his sister saw smoke and sparks rise from the nearby barracks, ran towards Narodni dom and stopped outside Café Fabris. He had celebrated St Nicholas there and watched children’s performances: in his memory, the building burned as a place from his own childhood too.",
+          "sl": "V slovenskem intervjuju, objavljenem na predvečer stoletnice, se je Boris Pahor spominjal 13. julija 1920 kot šestletni deček. Družina je živela v kletnem stanovanju na Škorklji; s sestro je videl dim in iskre iz bližnje vojašnice, stekel proti Narodnemu domu in se ustavil pred kavarno Fabris. Tam je že praznoval Miklavža in gledal otroške predstave: v njegovem spominu je gorel tudi kraj otroštva."
+        },
+        {
+          "it": "La testimonianza uscì nel supplemento del Primorski dnevnik e delle Primorske novice del 11 luglio 2020, due giorni prima della cerimonia del centenario. Pahor descrisse l’incendio come qualcosa di simile alla «fine del mondo» e disse di volerlo raccontare ai giovani perché riconoscessero il fascismo. La ricostruzione giornalistica affiancava il colloquio alla novella Grmada v pristanu: memoria orale e rielaborazione letteraria restano due forme diverse del suo racconto.",
+          "en": "The testimony appeared in the joint Primorski dnevnik and Primorske novice supplement on 11 July 2020, two days before the centenary ceremony. Pahor described the fire as something like the “end of the world” and said he wanted young people to know the story so they could recognise Fascism. The article placed the interview alongside his novella Grmada v pristanu: oral memory and literary treatment remain two different forms of his account.",
+          "sl": "Pričevanje je izšlo v skupni prilogi časopisov Primorski dnevnik in Primorske novice 11. julija 2020, dva dni pred slovesnostjo ob stoletnici. Pahor je požig opisal kot nekaj podobnega »koncu sveta« in povedal, da želi, da mladi poznajo zgodbo ter prepoznajo fašizem. Članek je intervju postavil ob novelo Grmada v pristanu: ustni spomin in literarna obdelava sta dve različni obliki njegove pripovedi."
+        },
+        {
+          "it": "Il 13 luglio 2020 Sergio Mattarella e Borut Pahor parteciparono alla commemorazione e assistettero alla firma in Prefettura di un protocollo d’intesa. Quel documento avviò il percorso: impegnava il ministro dell’Interno a proporre una modifica legislativa, ma non trasferì quel giorno la proprietà. La legge n. 205, promulgata il 3 dicembre 2021 e pubblicata il 7 dicembre, modificò l’articolo 19 della legge n. 38 del 2001 e dispose il trasferimento gratuito del titolo alla Fondazione Narodni Dom. Il contratto fra Università di Trieste e Fondazione fu firmato il 28 marzo 2022.",
+          "en": "On 13 July 2020 Sergio Mattarella and Borut Pahor attended the commemoration and witnessed the signing of a memorandum at the Prefecture. That document began the process: it committed the interior minister to propose a change in the law, but it did not transfer ownership that day. Law no. 205, promulgated on 3 December 2021 and published on 7 December, amended article 19 of law no. 38 of 2001 and provided for free transfer of title to the Narodni Dom Foundation. The contract between the University of Trieste and the Foundation was signed on 28 March 2022.",
+          "sl": "13. julija 2020 sta se Sergio Mattarella in Borut Pahor udeležila slovesnosti in bila navzoča ob podpisu memoranduma na prefekturi. Dokument je začel postopek: notranji minister se je zavezal predlagati zakonsko spremembo, lastništva pa tistega dne ni prenesel. Zakon št. 205, razglašen 3. decembra 2021 in objavljen 7. decembra, je spremenil 19. člen zakona št. 38 iz leta 2001 in določil brezplačen prenos lastninske pravice na Fundacijo Narodni dom. Pogodbo med Tržaško univerzo in fundacijo so podpisali 28. marca 2022."
+        },
+        {
+          "it": "Proprietà e uso non coincisero. La legge del 2021 affidò a un’intesa successiva il trasferimento della Scuola interpreti e l’individuazione degli spazi gratuiti che l’Università avrebbe conservato nel frattempo e di quelli subito disponibili alla Fondazione. Il bilancio di UniTS riferisce che nel marzo 2022 fu firmato anche un comodato gratuito decennale per la Scuola di Lingue, fino alla conclusione della nuova sede di Gregoretti 2; la pagina attuale della Scuola elenca ancora via Fabio Filzi 14. La Biblioteca Nazionale Slovena e degli Studi aveva già avuto spazi al piano terra: la sua scheda ricorda l’apertura dell’infopoint nel 2004 e della sala conferenze nel 2006.",
+          "en": "Ownership and use did not change at the same time. The 2021 law left a later agreement to set the language school’s move and identify the free rooms the University could keep in the meantime and those immediately available to the Foundation. The University of Trieste’s accounts report that a free ten-year loan for the Language School was also signed in March 2022, pending completion of the new Gregoretti 2 site; the school’s current page still lists Via Fabio Filzi 14. The National Slovene Study Library had already been given ground-floor rooms: its own page dates the information point to 2004 and the conference room to 2006.",
+          "sl": "Lastništvo in uporaba se nista spremenila hkrati. Zakon iz leta 2021 je poznejšemu dogovoru prepustil selitev Šole za tolmače ter določitev prostorov, ki jih bo univerza do takrat brezplačno uporabljala, in prostorov, ki bodo takoj na voljo fundaciji. V poročilu Tržaške univerze piše, da je bil marca 2022 podpisan tudi desetletni brezplačni dogovor o uporabi za jezikovno šolo, dokler ne bo dokončana nova lokacija Gregoretti 2; sedanja spletna stran šole še vedno navaja Ulico Fabia Filzija 14. Narodna in študijska knjižnica je že prej dobila prostore v pritličju: na svoji strani navaja, da sta bila informacijska točka odprta leta 2004, konferenčna dvorana pa leta 2006."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.primorski.eu/binrepository/priloga-nd-low_190898_20200714163340.pdf#page=3"
+        ],
+        [
+          "https://www.primorski.eu/binrepository/priloga-nd-low_190898_20200714163340.pdf#page=3"
+        ],
+        [
+          "https://www.gov.si/novice/2020-07-13-100-obletnica-poziga-in-slovesna-vrnitev-narodnega-doma-v-trstu-slovenski-narodni-skupnosti-v-italiji/",
+          "https://www.interno.gov.it/sites/default/files/2020-07/protocollo_nd.pdf#page=1",
+          "https://www.gazzettaufficiale.it/eli/gu/2021/12/07/291/sg/pdf#page=38",
+          "https://www.interno.gov.it/it/notizie/presidente-repubblica-mattarella-trieste-firma-trasferimento-narodni-dom"
+        ],
+        [
+          "https://www.gazzettaufficiale.it/eli/gu/2021/12/07/291/sg/pdf#page=38",
+          "https://www.units.it/ateneo/bilanci/bilancio_esercizio_unico_2021.pdf#page=7",
+          "https://iuslit.units.it/it/content/sede-della-sezione-studi-lingue-moderne-interpreti-e-traduttori-sslmit",
+          "https://knjiznica.it/it/narodni-dom-trst/",
+          "https://www.senato.it/service/PDF/PDFServer/BGT/01315077.pdf#page=39"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "pahor-dolhar-interview",
+          "url": "https://www.primorski.eu/binrepository/priloga-nd-low_190898_20200714163340.pdf#page=3",
+          "title": "Pričevanje – Boris Pahor, 6-letni očividec, 106-letni pisatelj",
+          "by": {
+            "it": "Boris Pahor, intervistato da Poljanka Dolhar · Primorski dnevnik e Primorske novice",
+            "en": "Boris Pahor, interviewed by Poljanka Dolhar · Primorski dnevnik and Primorske novice",
+            "sl": "Boris Pahor, intervjuvala Poljanka Dolhar · Primorski dnevnik in Primorske novice"
+          },
+          "date": {
+            "it": "11 luglio 2020 · supplemento del centenario, p. 5 stampata",
+            "en": "11 July 2020 · centenary supplement, printed p. 5",
+            "sl": "11. julij 2020 · jubilejna priloga, tiskana str. 5"
+          },
+          "detail": {
+            "it": "Intervista in sloveno pubblicata alla vigilia del centenario: ricorda Škorklja, le scintille come lucciole, la sorella, il Caffè Fabris e le feste per bambini al Narodni dom.",
+            "en": "Slovene interview published on the eve of the centenary: it recalls Škorklja, sparks like fireflies, his sister, Café Fabris and children’s events at Narodni dom.",
+            "sl": "Slovenski intervju, objavljen na predvečer stoletnice, se spominja Škorklje, isker kot kresnic, sestre, kavarne Fabris in otroških prireditev v Narodnem domu."
+          }
+        },
+        {
+          "id": "govsi-centenary-2020",
+          "url": "https://www.gov.si/novice/2020-07-13-100-obletnica-poziga-in-slovesna-vrnitev-narodnega-doma-v-trstu-slovenski-narodni-skupnosti-v-italiji/",
+          "title": "100. obletnica požiga in slovesna vrnitev Narodnega doma v Trstu",
+          "by": {
+            "it": "Protocollo della Repubblica di Slovenia · GOV.SI",
+            "en": "Protocol of the Republic of Slovenia · GOV.SI",
+            "sl": "Protokol Republike Slovenije · GOV.SI"
+          },
+          "date": {
+            "it": "13 luglio 2020",
+            "en": "13 July 2020",
+            "sl": "13. julij 2020"
+          },
+          "detail": {
+            "it": "Resoconto ufficiale dell’incontro Mattarella–Pahor, della firma in Prefettura, delle due onorificenze a Pahor e della visita alla mostra.",
+            "en": "Official account of the Mattarella–Pahor meeting, signing at the Prefecture, two decorations for Pahor and the exhibition visit.",
+            "sl": "Uradno poročilo o srečanju Mattarelle in Pahorja, podpisu na prefekturi, dveh odlikovanjih za Pahorja in ogledu razstave."
+          }
+        },
+        {
+          "id": "protocollo-narodni-dom-2020",
+          "url": "https://www.interno.gov.it/sites/default/files/2020-07/protocollo_nd.pdf#page=1",
+          "title": "Protocollo d’intesa sulla restituzione alla minoranza linguistica slovena dell’edificio di via Filzi 14",
+          "by": {
+            "it": "Ministero dell’Interno e sette altri firmatari istituzionali e associativi",
+            "en": "Ministry of the Interior and seven other institutional and community signatories",
+            "sl": "Ministrstvo za notranje zadeve in sedem drugih institucionalnih ter skupnostnih podpisnikov"
+          },
+          "date": {
+            "it": "Firmato a Trieste il 13 luglio 2020 · p. 1",
+            "en": "Signed in Trieste on 13 July 2020 · p. 1",
+            "sl": "Podpisan v Trstu 13. julija 2020 · str. 1"
+          },
+          "detail": {
+            "it": "Il protocollo registra che l’edificio era di proprietà dell’Università dal 1981 e avvia l’iter per il trasferimento; non è l’atto che trasferisce il titolo.",
+            "en": "The protocol records that the University had owned the building since 1981 and begins the transfer process; it is not the title-transfer instrument.",
+            "sl": "Protokol navaja, da je bila univerza lastnica stavbe od leta 1981, in začne postopek prenosa; sam pa ni listina o prenosu lastništva."
+          }
+        },
+        {
+          "id": "gazzetta-law-205-2021",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2021/12/07/291/sg/pdf#page=38",
+          "title": "Legge 3 dicembre 2021, n. 205 · articolo 8",
+          "by": {
+            "it": "Repubblica italiana · Gazzetta Ufficiale",
+            "en": "Italian Republic · Official Gazette",
+            "sl": "Italijanska republika · Uradni list"
+          },
+          "date": {
+            "it": "Promulgata il 3 dicembre 2021; Gazzetta Ufficiale n. 291 del 7 dicembre; in vigore dall’8 dicembre 2021 · p. 35 stampata",
+            "en": "Promulgated 3 December 2021; Official Gazette no. 291 of 7 December; effective 8 December 2021 · printed p. 35",
+            "sl": "Razglašen 3. decembra 2021; Uradni list št. 291 z dne 7. decembra; velja od 8. decembra 2021 · tiskana str. 35"
+          },
+          "detail": {
+            "it": "L’articolo 8 modifica l’articolo 19 della legge n. 38/2001: dispone il trasferimento gratuito della proprietà alla Fondazione e affida a un’intesa la gestione della transizione degli spazi.",
+            "en": "Article 8 amends article 19 of law no. 38/2001: it provides for free transfer of title to the Foundation and leaves the transitional allocation of rooms to a later agreement.",
+            "sl": "8. člen spremeni 19. člen zakona št. 38/2001: določi brezplačen prenos lastništva na fundacijo in prehodno razporeditev prostorov prepusti poznejšemu dogovoru."
+          }
+        },
+        {
+          "id": "interior-title-transfer-2022",
+          "url": "https://www.interno.gov.it/it/notizie/presidente-repubblica-mattarella-trieste-firma-trasferimento-narodni-dom",
+          "title": "Il Presidente della Repubblica Mattarella a Trieste per la firma del trasferimento del Narodni Dom",
+          "by": {
+            "it": "Ministero dell’Interno",
+            "en": "Ministry of the Interior",
+            "sl": "Ministrstvo za notranje zadeve"
+          },
+          "date": {
+            "it": "28 marzo 2022",
+            "en": "28 March 2022",
+            "sl": "28. marec 2022"
+          },
+          "detail": {
+            "it": "Conferma la firma del contratto gratuito di trasferimento da parte del rettore Roberto Di Lenarda e del presidente della Fondazione Rado Race.",
+            "en": "Confirms the free transfer contract signed by rector Roberto Di Lenarda and Foundation president Rado Race.",
+            "sl": "Potrjuje, da sta pogodbo o brezplačnem prenosu podpisala rektor Roberto Di Lenarda in predsednik fundacije Rado Race."
+          }
+        },
+        {
+          "id": "units-bilancio-2021",
+          "url": "https://www.units.it/ateneo/bilanci/bilancio_esercizio_unico_2021.pdf#page=7",
+          "title": "Bilancio di esercizio unico 2021 · atti sul Narodni dom",
+          "by": {
+            "it": "Università degli Studi di Trieste",
+            "en": "University of Trieste",
+            "sl": "Univerza v Trstu"
+          },
+          "date": {
+            "it": "Relazione 2021, p. 7; pubblicata nel 2022",
+            "en": "2021 report, p. 7; published in 2022",
+            "sl": "Poročilo za leto 2021, str. 7; objavljeno leta 2022"
+          },
+          "detail": {
+            "it": "Riferisce che nel marzo 2022 furono firmati il trasferimento e un comodato gratuito decennale per l’uso universitario fino al completamento della sede di Gregoretti 2.",
+            "en": "Reports that the transfer and a free ten-year loan for University use were signed in March 2022 pending completion of the Gregoretti 2 site.",
+            "sl": "Navaja, da sta bila marca 2022 podpisana prenos in desetletni brezplačni dogovor o univerzitetni uporabi do dokončanja lokacije Gregoretti 2."
+          }
+        },
+        {
+          "id": "units-school-location",
+          "url": "https://iuslit.units.it/it/content/sede-della-sezione-studi-lingue-moderne-interpreti-e-traduttori-sslmit",
+          "title": "Sede della SSLMIT · via Fabio Filzi 14",
+          "by": {
+            "it": "Università degli Studi di Trieste · Dipartimento IUSLIT",
+            "en": "University of Trieste · IUSLIT Department",
+            "sl": "Univerza v Trstu · Oddelek IUSLIT"
+          },
+          "date": {
+            "it": "Pagina istituzionale consultata il 3 dicembre 2026",
+            "en": "University page consulted 3 December 2026",
+            "sl": "Univerzitetna stran pregledana 3. decembra 2026"
+          },
+          "detail": {
+            "it": "La pagina attuale indica via Fabio Filzi 14 come sede della Scuola di Lingue Moderne per Interpreti e Traduttori.",
+            "en": "The current page lists Via Fabio Filzi 14 as the site of the School for Interpreters and Translators.",
+            "sl": "Sedanja stran kot lokacijo Šole za moderne jezike in tolmače navaja Ulico Fabia Filzija 14."
+          }
+        },
+        {
+          "id": "nsk-narodni-dom-use",
+          "url": "https://knjiznica.it/it/narodni-dom-trst/",
+          "title": "Narodni dom Trst · spazi della Biblioteca Nazionale Slovena e degli Studi",
+          "by": {
+            "it": "Biblioteca Nazionale Slovena e degli Studi (NŠK)",
+            "en": "National Slovene Study Library (NŠK)",
+            "sl": "Narodna in študijska knjižnica (NŠK)"
+          },
+          "date": {
+            "it": "Pagina istituzionale consultata il 3 dicembre 2026",
+            "en": "Library page consulted 3 December 2026",
+            "sl": "Knjižnična stran pregledana 3. decembra 2026"
+          },
+          "detail": {
+            "it": "La pagina ricorda l’apertura dell’infopoint nel 2004 e della sala conferenze nel 2006; documenta l’uso degli spazi della biblioteca nel palazzo.",
+            "en": "The page dates the information point to 2004 and the conference room to 2006, documenting Library use of rooms in the building.",
+            "sl": "Stran navaja odprtje informacijske točke leta 2004 in konferenčne dvorane leta 2006 ter dokumentira knjižnično uporabo prostorov v palači."
+          }
+        },
+        {
+          "id": "senato-dossier-465",
+          "url": "https://www.senato.it/service/PDF/PDFServer/BGT/01315077.pdf#page=39",
+          "title": "Dossier n. 465 · articolo 8, tutela della minoranza linguistica slovena",
+          "by": {
+            "it": "Senato della Repubblica · Ufficio dossier",
+            "en": "Italian Senate · Dossier Office",
+            "sl": "Italijanski senat · Urad za dosjeje"
+          },
+          "date": {
+            "it": "XVIII legislatura · 2021 · p. 39",
+            "en": "18th legislature · 2021 · p. 39",
+            "sl": "18. zakonodajno obdobje · 2021 · str. 39"
+          },
+          "detail": {
+            "it": "Ricostruisce la cornice della legge n. 38/2001, riferisce che alcuni spazi al piano terra erano già a disposizione della Biblioteca Nazionale Slovena e riassume la transizione prevista dalla legge del 2021.",
+            "en": "Explains the framework of law no. 38/2001, reports that some ground-floor rooms were already available to the National Slovene Study Library and summarises the transition set out in the 2021 law.",
+            "sl": "Pojasni okvir zakona št. 38/2001, navaja, da so bili nekateri prostori v pritličju že na voljo Narodni in študijski knjižnici, ter povzame prehod, določen z zakonom iz leta 2021."
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "originalLang": "sl",
+          "value": "Zdelo se mi je, da se je okoli mene vse začelo podirati",
+          "label": {
+            "it": "Una frase del ricordo di Pahor",
+            "en": "A sentence from Pahor’s recollection",
+            "sl": "Stavek iz Pahorjevega spomina"
+          },
+          "translation": {
+            "it": "Mi sembrava che tutto intorno a me cominciasse a crollare",
+            "en": "It seemed to me that everything around me was beginning to collapse",
+            "sl": "Zdelo se mi je, da se je okoli mene vse začelo podirati"
+          }
+        },
+        {
+          "originalLang": "it",
+          "value": "è trasferito in proprietà, a titolo gratuito",
+          "label": {
+            "it": "La formula della legge",
+            "en": "The law’s wording",
+            "sl": "Besedilo zakona"
+          },
+          "translation": {
+            "it": "è trasferito in proprietà, a titolo gratuito",
+            "en": "is transferred in ownership, free of charge",
+            "sl": "se brezplačno prenese v last"
+          }
+        }
+      ],
+      "evidenceNote": {
+        "it": "La frase di Pahor è nell’intervista di Poljanka Dolhar, supplemento del 11 luglio 2020, p. 5 stampata. La formula giuridica è nell’art. 8, comma 1, lettera b, legge n. 205/2021, Gazzetta Ufficiale, p. 35 stampata.",
+        "en": "Pahor’s sentence is in Poljanka Dolhar’s interview, 11 July 2020 supplement, printed p. 5. The legal wording appears in article 8(1)(b) of law no. 205/2021, Official Gazette, printed p. 35.",
+        "sl": "Pahorjev stavek je v intervjuju Poljanke Dolhar v prilogi z dne 11. julija 2020, tiskana str. 5. Pravna določba je v členu 8(1)(b) zakona št. 205/2021, Uradni list, tiskana str. 35."
+      },
+      "originals": [
+        {
+          "url": "https://www.primorski.eu/binrepository/priloga-nd-low_190898_20200714163340.pdf#page=3",
+          "label": {
+            "it": "Leggi l’intervista a Pahor nel supplemento del centenario",
+            "en": "Read Pahor’s centenary interview",
+            "sl": "Preberite Pahorjev jubilejni intervju"
+          },
+          "note": {
+            "it": "Il numero è datato 11 luglio 2020; il racconto è pubblicato alla vigilia del centenario.",
+            "en": "The issue is dated 11 July 2020; the interview appeared on the eve of the centenary.",
+            "sl": "Številka je datirana 11. julija 2020; intervju je izšel na predvečer stoletnice."
+          }
+        },
+        {
+          "url": "https://www.interno.gov.it/sites/default/files/2020-07/protocollo_nd.pdf#page=1",
+          "label": {
+            "it": "Leggi il protocollo d’intesa del 13 luglio 2020",
+            "en": "Read the 13 July 2020 memorandum",
+            "sl": "Preberite memorandum z dne 13. julija 2020"
+          },
+          "note": {
+            "it": "Atto iniziale del percorso, distinto dal trasferimento contrattuale firmato nel 2022.",
+            "en": "The opening instrument in the process, separate from the transfer contract signed in 2022.",
+            "sl": "Začetni dokument postopka, ločen od pogodbe o prenosu, podpisane leta 2022."
+          }
+        },
+        {
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2021/12/07/291/sg/pdf#page=38",
+          "label": {
+            "it": "Consulta l’articolo 8 della legge n. 205/2021",
+            "en": "Read article 8 of law no. 205/2021",
+            "sl": "Preberite 8. člen zakona št. 205/2021"
+          },
+          "note": {
+            "it": "Il testo promulgato dispone il trasferimento gratuito della proprietà e disciplina la transizione degli spazi.",
+            "en": "The enacted text provides for free transfer of ownership and sets out the transition of room use.",
+            "sl": "Uveljavljeni zakon določa brezplačen prenos lastništva in prehodno ureditev uporabe prostorov."
+          }
+        },
+        {
+          "url": "https://www.interno.gov.it/it/notizie/presidente-repubblica-mattarella-trieste-firma-trasferimento-narodni-dom",
+          "label": {
+            "it": "Leggi il comunicato sulla firma del contratto",
+            "en": "Read the report on the transfer contract",
+            "sl": "Preberite poročilo o podpisu pogodbe o prenosu"
+          },
+          "note": {
+            "it": "Il Ministero colloca la firma del contratto di trasferimento il 28 marzo 2022.",
+            "en": "The Ministry dates the transfer contract to 28 March 2022.",
+            "sl": "Ministrstvo podpis pogodbe o prenosu datira na 28. marec 2022."
+          }
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "max-fabiani",
+      "name": "Max Fabiani",
+      "nameByLanguage": {
+        "it": "Max Fabiani",
+        "en": "Max Fabiani / Maks Fabiani",
+        "sl": "Maks Fabiani"
+      },
+      "placeId": "trieste",
+      "otherPlaceIds": [
+        "gorizia",
+        "vienna"
+      ],
+      "era": "impero",
+      "when": {
+        "it": "1865–1962",
+        "en": "1865–1962",
+        "sl": "1865–1962"
+      },
+      "place": {
+        "it": "Kobdilj, Vienna, Trieste e Gorizia",
+        "en": "Kobdilj, Vienna, Trieste (Trst) and Gorizia (Gorica)",
+        "sl": "Kobdilj, Dunaj, Trst in Gorica"
+      },
+      "title": {
+        "it": "Max Fabiani: dai disegni di via Filzi a una nuova architettura urbana",
+        "en": "Max Fabiani: from the Via Filzi drawings to a new urban architecture",
+        "sl": "Maks Fabiani: od načrtov za Filzijevo ulico do nove mestne arhitekture"
+      },
+      "intro": {
+        "it": "Architetto e urbanista nato a Kobdilj, Fabiani lavorò con Otto Wagner a Vienna prima di progettare il Narodni dom. Il portale del Ministero della Cultura conserva la scheda del progetto 1901–1904; le riproduzioni dell’Archivio Tecnico del Comune di Trieste permettono di leggere come banca, teatro, albergo e abitazioni furono disposti nello stesso palazzo.",
+        "en": "Born in Kobdilj, the architect and urban planner Fabiani worked with Otto Wagner in Vienna before designing Narodni dom. The Italian Ministry of Culture portal records the 1901–1904 project; reproductions from the Trieste municipal technical archive show how bank, theatre, hotel and apartments were arranged in one building.",
+        "sl": "Arhitekt in urbanist Fabiani se je rodil v Kobdilju in pred načrtovanjem Narodnega doma delal pri Ottu Wagnerju na Dunaju. Portal italijanskega ministrstva za kulturo vodi projekt iz let 1901–1904; reprodukcije iz Tehničnega risarskega arhiva Občine Trst kažejo razporeditev banke, gledališča, hotela in stanovanj v isti stavbi."
+      },
+      "headings": [
+        {
+          "it": "Da Kobdilj a Vienna",
+          "en": "From Kobdilj to Vienna",
+          "sl": "Od Kobdilja do Dunaja"
+        },
+        {
+          "it": "Il cantiere di via Filzi",
+          "en": "The Via Filzi project",
+          "sl": "Projekt v Filzijevi ulici"
+        },
+        {
+          "it": "Leggere la biografia attraverso i disegni",
+          "en": "Reading a life through the drawings",
+          "sl": "Življenjsko pot beremo skozi načrte"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Maks Fabiani nacque a Kobdilj il 29 aprile 1865 e morì a Gorizia il 12 agosto 1962. La biografia slovena registra la sua formazione alla Technische Hochschule di Vienna dal 1882 al 1887, il lavoro nello studio di Otto Wagner dal 1894 al 1896 e il dottorato in scienze tecniche del 1902. Nel 1917 fu chiamato a dirigere l’ufficio per la ricostruzione di Gorizia: il suo mestiere di architetto si svolse fra progettazione, insegnamento e pianificazione urbana.",
+          "en": "Maks Fabiani was born in Kobdilj on 29 April 1865 and died in Gorizia on 12 August 1962. The Slovene biography records his study at Vienna’s Technische Hochschule from 1882 to 1887, work in Otto Wagner’s office from 1894 to 1896, and a doctorate in technical sciences in 1902. In 1917 he was appointed to lead Gorizia’s reconstruction office: his career joined building design, teaching and urban planning.",
+          "sl": "Maks Fabiani se je rodil 29. aprila 1865 v Kobdilju in umrl 12. avgusta 1962 v Gorici. Slovenski biografski zapis navaja študij na dunajski Technische Hochschule med letoma 1882 in 1887, delo v pisarni Otta Wagnerja med letoma 1894 in 1896 ter doktorat iz tehničnih ved leta 1902. Leta 1917 je prevzel vodstvo urada za obnovo Gorice: njegovo delo je povezovalo načrtovanje stavb, poučevanje in urbanizem."
+        },
+        {
+          "it": "Il progetto triestino si colloca subito dopo quel percorso viennese. Il portale ministeriale lo data 1901–1904 e identifica Fabiani come autore; la mostra ND110 accredita le tavole all’Archivio Tecnico Disegni del Comune di Trieste. La banca slovena acquistò un lotto vicino alla stazione e al tram per Opicina, e i disegni mostrano il teatro e gli spazi economici e associativi inseriti in un unico edificio.",
+          "en": "The Trieste project followed soon after his years in Vienna. The Ministry portal dates it to 1901–1904 and names Fabiani as the author; the ND110 exhibition credits the drawings to the Trieste municipal technical drawing archive. The Slovene bank bought a site near the station and the Opicina tram, and the plans place the theatre alongside economic and community spaces in one building.",
+          "sl": "Tržaški projekt je nastal kmalu po njegovem dunajskem obdobju. Portal ministrstva ga datira v leta 1901–1904 in kot avtorja navaja Fabianija; razstava ND110 načrte pripiše Tehničnemu risarskemu arhivu Občine Trst. Slovenska banka je kupila zemljišče blizu postaje in tramvaja za Opčine, načrti pa kažejo gledališče skupaj z gospodarskimi in društvenimi prostori v eni stavbi."
+        },
+        {
+          "it": "Un particolare rende leggibile la scelta progettuale: dal vestibolo una doppia scala elicoidale in pietra conduceva alla sala di lettura e al teatro, con platea, galleria e lucernario apribile; ai piani superiori si trovavano l’albergo e gli appartamenti. Non è una biografia che spiega da sola l’edificio: il confronto fra la formazione di Fabiani, il progetto schedato dal Ministero e i disegni comunali mostra come un programma urbano moderno fu tradotto in percorsi e spazi concreti. La stessa palazzina, dopo l’incendio e il restauro del 1927, divenne Hotel Regina e in seguito sede universitaria.",
+          "en": "One design detail makes the plan legible: from the vestibule, a double helical stone stair led to the reading room and theatre, with stalls, gallery and an opening skylight; the hotel and apartments occupied the upper floors. Biography alone does not explain the building. Comparing Fabiani’s training with the Ministry’s project record and the municipal drawings shows how a modern urban programme became actual routes and rooms. After the fire and a 1927 restoration, the building became Hotel Regina and later a university site.",
+          "sl": "Ena podrobnost pomaga razumeti zasnovo: iz preddverja je dvojno spiralno kamnito stopnišče vodilo do čitalnice in gledališča s parterjem, galerijo in odpirajočim se svetlobnikom; v zgornjih nadstropjih sta bila hotel in stanovanja. Sama biografija stavbe ne pojasni. Primerjava Fabianijeve izobrazbe, projektnega zapisa ministrstva in občinskih načrtov pokaže, kako je bil sodoben mestni program preveden v konkretne poti in prostore. Po požaru in obnovi leta 1927 je stavba postala Hotel Regina, pozneje pa univerzitetni sedež."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi1008460/"
+        ],
+        [
+          "https://www.architetti.san.beniculturali.it/web/architetti/progetti/scheda-progetti?articleId=232906&groupId=10304&p_p_id=56_INSTANCE_hIz4&p_p_lifecycle=1&p_p_state=normal&viewMode=normal",
+          "https://www.cizerouno.it/narodnidom/it/la-mostra/il-narodni-dom-di-trieste-1904-1920/",
+          "https://www.degruyterbrill.com/document/doi/10.1515/9789633862902-010/pdf?licenseType=open-access#page=49"
+        ],
+        [
+          "https://www.cizerouno.it/narodnidom/it/un-edificio-allavanguardia/",
+          "https://beniculturali.comune.trieste.it/architettura/?s_id=366227",
+          "https://www.architetti.san.beniculturali.it/web/architetti/progetti/scheda-progetti?articleId=232906&groupId=10304&p_p_id=56_INSTANCE_hIz4&p_p_lifecycle=1&p_p_state=normal&viewMode=normal"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "Narodni dom – Hotel Balkan · progetto di Max Fabiani, 1901–1904",
+          "en": "Narodni dom – Hotel Balkan · Max Fabiani project, 1901–1904",
+          "sl": "Narodni dom – Hotel Balkan · projekt Maksa Fabianija, 1901–1904"
+        },
+        "body": {
+          "it": "Il portale del Ministero della Cultura identifica Max Fabiani e l’intervallo 1901–1904. La mostra ND110 accredita i disegni riprodotti all’Archivio Tecnico Disegni del Comune di Trieste. La scheda non fornisce un numero di inventario archivistico per le tavole: il riferimento usato qui è la scheda di progetto ministeriale, insieme alla didascalia della mostra.",
+          "en": "The Italian Ministry of Culture portal names Max Fabiani and gives the date range 1901–1904. The ND110 exhibition credits its reproduced drawings to the Trieste municipal technical drawing archive. The portal gives no archival inventory number for the sheets; this record therefore cites the Ministry project entry together with the exhibition caption.",
+          "sl": "Portal italijanskega ministrstva za kulturo navaja Maksa Fabianija in obdobje 1901–1904. Razstava ND110 reproducirane načrte pripiše Tehničnemu risarskemu arhivu Občine Trst. Portal za risbe ne navaja arhivske inventarne številke; ta zapis zato povezuje projektni vnos ministrstva z napisom na razstavi."
+        },
+        "sourceUrl": "https://www.architetti.san.beniculturali.it/web/architetti/progetti/scheda-progetti?articleId=232906&groupId=10304&p_p_id=56_INSTANCE_hIz4&p_p_lifecycle=1&p_p_state=normal&viewMode=normal"
+      },
+      "sources": [
+        {
+          "id": "fabiani-slovenska-biografija",
+          "title": "Fabiani, Maks (1865–1962)",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi1008460/",
+          "by": "Verena Koršič · Slovenska biografija · Primorski slovenski biografski leksikon",
+          "date": {
+            "it": "Voce originaria del 1977; edizione digitale 2013, consultata il 3 dicembre 2026",
+            "en": "Original entry from 1977; digital edition 2013, consulted 3 December 2026",
+            "sl": "Izvirno geslo iz leta 1977; digitalna izdaja 2013, pregledana 3. decembra 2026"
+          },
+          "detail": {
+            "it": "Fonte per nascita e morte, studi a Vienna, collaborazione con Otto Wagner, dottorato e incarico nell’ufficio di ricostruzione di Gorizia.",
+            "en": "Source for birth and death, studies in Vienna, work with Otto Wagner, doctorate and Gorizia reconstruction post.",
+            "sl": "Vir za rojstvo in smrt, študij na Dunaju, delo pri Ottu Wagnerju, doktorat in službo v goriškem obnovitvenem uradu."
+          }
+        },
+        {
+          "id": "mic-narodni-dom-project-person",
+          "title": "Trieste, Narodni dom – Hotel Balkan, Max Fabiani, 1901–1904",
+          "url": "https://www.architetti.san.beniculturali.it/web/architetti/progetti/scheda-progetti?articleId=232906&groupId=10304&p_p_id=56_INSTANCE_hIz4&p_p_lifecycle=1&p_p_state=normal&viewMode=normal",
+          "by": "Ministero della Cultura · Portale Architetti",
+          "date": {
+            "it": "Scheda di progetto consultata il 3 dicembre 2026",
+            "en": "Project record consulted 3 December 2026",
+            "sl": "Projektni zapis pregledan 3. decembra 2026"
+          },
+          "detail": {
+            "it": "Registra l’autore, l’intervallo 1901–1904, il programma polifunzionale e gli oggetti digitali del progetto.",
+            "en": "Records the author, 1901–1904 date range, mixed-use programme and digitised project objects.",
+            "sl": "Zapis navaja avtorja, obdobje 1901–1904, večnamenski program in digitalizirane projektne predmete."
+          }
+        },
+        {
+          "id": "cizerouno-nd110-person",
+          "title": "Il Narodni dom di Trieste (1904–1920) · mostra ND110",
+          "url": "https://www.cizerouno.it/narodnidom/it/la-mostra/il-narodni-dom-di-trieste-1904-1920/",
+          "by": "Cizerouno · Slovenski klub · Biblioteca Nazionale Slovena e degli Studi",
+          "date": {
+            "it": "Mostra digitale consultata il 3 dicembre 2026",
+            "en": "Digital exhibition consulted 3 December 2026",
+            "sl": "Digitalna razstava pregledana 3. decembra 2026"
+          },
+          "detail": {
+            "it": "Rimanda alle tavole dell’Archivio Tecnico Disegni del Comune di Trieste e documenta la scelta del lotto e il costo del terreno.",
+            "en": "Links to the Trieste municipal technical archive drawings and documents the site choice and land price.",
+            "sl": "Povezuje načrte Tehničnega risarskega arhiva Občine Trst ter dokumentira izbiro zemljišča in njegovo ceno."
+          }
+        },
+        {
+          "id": "cizerouno-building-plan-person",
+          "title": "Un edificio all’avanguardia",
+          "url": "https://www.cizerouno.it/narodnidom/it/un-edificio-allavanguardia/",
+          "by": "Cizerouno · mostra ND110",
+          "date": {
+            "it": "Mostra digitale consultata il 3 dicembre 2026",
+            "en": "Digital exhibition consulted 3 December 2026",
+            "sl": "Digitalna razstava pregledana 3. decembra 2026"
+          },
+          "detail": {
+            "it": "Descrive la doppia scala, la sala teatrale, il lucernario e la distribuzione di hotel e appartamenti sulla base dei disegni comunali.",
+            "en": "Describes the double stair, theatre, skylight and arrangement of hotel rooms and apartments from municipal drawings.",
+            "sl": "Po občinskih načrtih opisuje dvojno stopnišče, gledališče, svetlobnik ter razporeditev hotela in stanovanj."
+          }
+        },
+        {
+          "id": "horel-multicultural-cities-person",
+          "title": "Multicultural Cities of the Habsburg Empire, 1880–1914: Imagined Communities and Conflictual Encounters",
+          "url": "https://www.degruyterbrill.com/document/doi/10.1515/9789633862902-010/pdf?licenseType=open-access#page=49",
+          "by": "Catherine Horel · Central European University Press",
+          "date": {
+            "it": "2023 · pp. 368–369",
+            "en": "2023 · pp. 368–369",
+            "sl": "2023 · str. 368–369"
+          },
+          "detail": {
+            "it": "Studio in inglese che collega il progetto della banca slovena, la collaborazione Fabiani–Wagner, l’uso del palazzo e il conflitto nazionale a Trieste.",
+            "en": "English-language scholarship linking the Slovene bank’s project, Fabiani’s work with Wagner, the building’s uses and national conflict in Trieste.",
+            "sl": "Angleška študija poveže projekt slovenske banke, Fabianijevo delo pri Wagnerju, uporabo palače in nacionalni spor v Trstu."
+          }
+        },
+        {
+          "id": "comune-ex-hotel-balkan",
+          "title": "Fabbricato di Via Filzi 14, ex Hotel Balkan",
+          "url": "https://beniculturali.comune.trieste.it/architettura/?s_id=366227",
+          "by": "Comune di Trieste · Musei Civici",
+          "date": {
+            "it": "Catalogo civico compilato nel 2005; consultato il 3 dicembre 2026",
+            "en": "Municipal catalogue compiled in 2005; consulted 3 December 2026",
+            "sl": "Občinski katalog, sestavljen leta 2005; pregledan 3. decembra 2026"
+          },
+          "detail": {
+            "it": "Scheda di edificio per le trasformazioni successive all’incendio, il restauro del 1927 e l’uso universitario; la data di proprietà universitaria qui riportata è in contrasto con gli atti del 1981 ed è pertanto esclusa dalla cronologia.",
+            "en": "Building record for post-fire changes, the 1927 restoration and university use; its University ownership date conflicts with the 1981 date in official acts and is therefore excluded from the chronology.",
+            "sl": "Zapis o spremembah po požaru, obnovi leta 1927 in univerzitetni rabi; datum univerzitetnega lastništva se razlikuje od uradnih dokumentov za leto 1981, zato ni vključen v kronologijo."
+          }
+        }
+      ],
+      "publishedOn": "2026-12-03"
+    }
+  ]
+}

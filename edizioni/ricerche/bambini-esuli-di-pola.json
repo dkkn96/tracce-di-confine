@@ -159,8 +159,7 @@
       "years": "1946–1955",
       "placeId": "pola",
       "people": [
-        "claudio-bronzin",
-        "lino-sergio-vivoda"
+        "claudio-bronzin"
       ],
       "title": {
         "it": "Claudio Bronzin, dal pontile al banco di Firenze",
@@ -169,37 +168,62 @@
       },
       "paragraphs": [
         {
-          "it": "Il 18 agosto 1946 Claudio, undici anni, era sul pontile di Vergarolla con la cugina Marisa. Dopo l’esplosione cercarono Bruno e Anna, i genitori di Claudio. Quando Claudio lasciò Pola portò con sé anche i segni delle amicizie di scuola. Anni dopo mostrò un piccolo album con un disegno dell’Arena e un saluto per lui.",
-          "en": "On 18 August 1946 eleven-year-old Claudio was on the pier at Vergarolla with his cousin Marisa. After the explosion they looked for Claudio’s parents, Bruno and Anna. When he left Pula (Pola), Claudio also carried reminders of his school friends. Years later he showed a small album with a drawing of the Arena and a farewell message.",
-          "sl": "Enajstletni Claudio je bil 18. avgusta 1946 z bratranko Mariso na pomolu v Vergaroli. Po eksploziji sta iskala Claudieva starša Bruna in Anno. Ko je Claudio zapustil Pulj, je odnesel tudi spomine na šolske prijatelje. Čez leta je pokazal majhen album z risbo Arene in poslovilnim voščilom."
+          "it": "Il 18 agosto 1946 Claudio Bronzin, undici anni, pescava con la cugina Marisa sul pontile di Vergarolla. Dopo l’esplosione la prese per mano e raggiunse i genitori. Il padre Bruno affidò i bambini a uno zio e tornò verso la pineta a cercare le sorelle. Claudio ripercorse quei pochi minuti nel racconto che firmò a Firenze nell’agosto 2025.",
+          "en": "On 18 August 1946, eleven-year-old Claudio Bronzin was fishing with his cousin Marisa on the pier at Vergarolla. After the explosion he took her hand and they ran to their parents. Claudio’s father Bruno left the children with an uncle and went back towards the pine grove to look for his sisters. Claudio recalled those few minutes in an account he signed in Florence in August 2025.",
+          "sl": "Enajstletni Claudio Bronzin je 18. avgusta 1946 z bratranko Mariso lovil ribe na pomolu v Vergaroli. Po eksploziji jo je prijel za roko in skupaj sta stekla k staršem. Oče Bruno je otroka zaupal stricu in se vrnil proti borovemu gozdičku iskat svoje sestre. Claudio je o teh nekaj minutah pisal v pričevanju, ki ga je avgusta 2025 podpisal v Firencah."
         },
         {
-          "it": "A Firenze i genitori tornarono a vendere generi alimentari. La fotografia stampata su L’Arena di Pola il 27 aprile 1955 permette di ritrovare Bruno accanto al suo banco al mercato centrale. Accostata alle fotografie commentate dal figlio, quella pagina racconta come una famiglia polesana ricostruì il proprio mestiere in un’altra città.",
-          "en": "In Florence his parents went back to selling groceries. A photograph printed in L’Arena di Pola on 27 April 1955 shows Bruno beside his stall in the central market. Read alongside the family pictures described by his son, the newspaper page shows how a family from Pula rebuilt its livelihood in another city.",
-          "sl": "V Firencah sta starša znova prodajala živila. Na fotografiji, objavljeni v časopisu L’Arena di Pola 27. aprila 1955, stoji Bruno ob svoji stojnici na osrednji tržnici. Časopisna stran in družinske fotografije, ki jih je opisal njegov sin, kažejo, kako se je puljska družina v drugem mestu spet preživljala z istim poklicem."
+          "it": "Tra gli oggetti che partirono da Pola con Claudio c’era un album di scuola. A Firenze lo mostrò a Lucia Bellaspiga. Il suo compagno di banco Sergio Endrigo vi aveva disegnato la chiesa di Sant’Antonio, dietro l’Arena, e un arcobaleno che finisce in una colomba. Nella stessa intervista si può vedere il foglio con la dedica firmata e confrontarlo con la fotografia di classe del 1946.",
+          "en": "Claudio took a school album with him when he left Pula (Pola). Years later in Florence he showed it to Lucia Bellaspiga. His desk mate Sergio Endrigo had drawn the church of Sant’Antonio, behind the Roman arena, and a rainbow ending in a dove. Bellaspiga’s interview reproduces the page with Sergio’s signed farewell alongside a class photo from 1946.",
+          "sl": "Ko je Claudio zapustil Pulj, je s seboj vzel tudi šolski spominski album. Pozneje ga je v Firencah pokazal novinarki Lucii Bellaspiga. Sergio Endrigo, s katerim sta sedela v isti klopi, je vanj narisal cerkev sv. Antona za Areno in mavrico, ki se konča pri golobu. Ob intervjuju sta objavljena list s Sergiovim podpisanim posvetilom in razredna fotografija iz leta 1946."
+        },
+        {
+          "it": "A Pola Anna e Bruno, i genitori di Claudio, avevano un negozio di alimentari. Nel 1948 si fecero fotografare dietro il nuovo banco a Firenze. Claudio riconobbe nei tre clienti altri esuli di Pola. Sette anni dopo il settimanale L’Arena di Pola pubblicò un’altra fotografia del mercato. A metà della seconda pagina la didascalia nomina Bruno accanto al suo chiosco di pizzicheria. Il confronto permette di seguire il mestiere della famiglia attraverso due fotografie nate per lettori diversi.",
+          "en": "Claudio’s parents, Anna and Bruno, had run a grocery in Pula. In 1948 they were photographed behind their new counter in Florence. Claudio identified the three customers as fellow exiles from his home town. Seven years later the weekly L’Arena di Pola printed another photograph of the market. Halfway down page two the caption names Bruno beside his delicatessen stall. The two photographs, one kept by the family and one published for former residents of the city, show how the family took up its trade again.",
+          "sl": "Claudieva starša Anna in Bruno sta imela v Pulju trgovino z živili. Leta 1948 sta se v Firencah fotografirala za novim prodajnim pultom. Claudio je v treh kupcih prepoznal ljudi, ki so prav tako zapustili Pulj. Sedem let pozneje je tednik L’Arena di Pola objavil drugo fotografijo tržnice. Na sredini druge strani podpis pod sliko pove, da ob svoji stojnici z delikatesami stoji Bruno. Eno fotografijo je hranila družina, drugo so dobili v roke nekdanji prebivalci mesta. Obe pričata o tem, kako sta starša v novem kraju nadaljevala svoj poklic."
         }
       ],
       "paragraphSources": [
         [
-          "https://www.anvgd.it/wp-content/uploads/2023/08/Claudio-Bronzin-IO-CERO-a-Vergarolla.pdf",
-          "https://varutti.wordpress.com/2020/12/08/la-strage-di-vergarolla-raccontata-da-claudio-bronzin-esule-da-pola-a-firenze/",
-          "https://sites.google.com/view/in-tempo-di-pace/la-testimonianza"
+          "https://www.arcipelagoadriatico.it/io-cero-a-vergarolla-la-testimonianza-di-claudio-bronzin/"
         ],
         [
-          "https://ino.unipu.hr/data/arena/1955/0427.pdf#page=2",
-          "https://varutti.wordpress.com/2020/12/08/la-strage-di-vergarolla-raccontata-da-claudio-bronzin-esule-da-pola-a-firenze/"
+          "https://www.avvenire.it/attualita/vergarolla-80-anni-dopo-nel-ricordo-di-un-bambino-giocavamo-sulle-bombe-prima-dellinferno_112047"
+        ],
+        [
+          "https://varutti.wordpress.com/2020/12/08/la-strage-di-vergarolla-raccontata-da-claudio-bronzin-esule-da-pola-a-firenze/",
+          "https://ino.unipu.hr/data/arena/1955/0427.pdf#page=2"
         ]
       ],
       "sources": [
         {
-          "url": "https://www.anvgd.it/wp-content/uploads/2023/08/Claudio-Bronzin-IO-CERO-a-Vergarolla.pdf",
-          "title": "Claudio Bronzin · Io c’ero a Vergarolla",
-          "by": "Claudio Bronzin · ANVGD",
-          "date": "2023",
+          "url": "https://www.arcipelagoadriatico.it/io-cero-a-vergarolla-la-testimonianza-di-claudio-bronzin/",
+          "title": "Io c’ero a Vergarolla",
+          "by": "Claudio Bronzin · Arcipelago Adriatico",
+          "date": {
+            "it": "Agosto 2025",
+            "en": "August 2025",
+            "sl": "Avgust 2025"
+          },
           "detail": {
-            "it": "La testimonianza scritta ricostruisce la giornata con la cugina Marisa.",
-            "en": "Claudio’s written account recalls the day with his cousin Marisa.",
-            "sl": "Claudio v pisnem pričevanju opisuje dan z bratranko Mariso."
+            "it": "Claudio indica Firenze e il mese di stesura in fondo alla sua testimonianza.",
+            "en": "Claudio gives the place and month of writing at the end of his account.",
+            "sl": "Claudio je na koncu pričevanja zapisal kraj in mesec nastanka."
+          }
+        },
+        {
+          "url": "https://www.avvenire.it/attualita/vergarolla-80-anni-dopo-nel-ricordo-di-un-bambino-giocavamo-sulle-bombe-prima-dellinferno_112047",
+          "title": "Ottant’anni fa la strage di Vergarolla",
+          "by": "Lucia Bellaspiga · Avvenire",
+          "date": {
+            "it": "18 agosto 2026",
+            "en": "18 August 2026",
+            "sl": "18. avgust 2026"
+          },
+          "detail": {
+            "it": "L’intervista riproduce la fotografia di classe del 1946 e il disegno con la dedica di Sergio Endrigo a Claudio.",
+            "en": "The interview reproduces the 1946 class photograph and Sergio Endrigo’s drawing and dedication to Claudio.",
+            "sl": "Ob intervjuju sta objavljeni razredna fotografija iz leta 1946 in risba Sergia Endriga s posvetilom Claudiu."
           }
         },
         {
@@ -225,14 +249,18 @@
           }
         },
         {
-          "url": "https://sites.google.com/view/in-tempo-di-pace/la-testimonianza",
-          "title": "In tempo di pace · La testimonianza",
-          "by": "Beatrice Raveggi · Daniela Velli",
-          "date": "2023",
+          "url": "https://www.youtube.com/watch?v=09Tkn_8kFAM",
+          "by": "Florence TV",
+          "title": "Coltivare la memoria. Intervista all’esule di Pola Claudio Bronzin",
+          "date": {
+            "it": "18 ottobre 2022",
+            "en": "18 October 2022",
+            "sl": "18. oktober 2022"
+          },
           "detail": {
-            "it": "Il percorso delle autrici pubblica il racconto e le immagini dell’album con le didascalie di Claudio.",
-            "en": "The authors publish Claudio’s account and pictures from his album with his captions.",
-            "sl": "Avtorici objavljata Claudievo pripoved in slike iz albuma z njegovimi podpisi."
+            "it": "Intervista integrale a Claudio Bronzin. Al minuto 14:21 comincia il racconto del lavoro del padre a Firenze.",
+            "en": "Full interview with Claudio Bronzin. At 14:21 he begins to describe his father’s work in Florence.",
+            "sl": "Celoten pogovor s Claudiem Bronzinom. Pri 14:21 začne pripovedovati o očetovem delu v Firencah."
           }
         }
       ],
@@ -243,6 +271,74 @@
             "it": "Il dossier su Vergarolla",
             "en": "The Vergarolla dossier",
             "sl": "Dosje o Vergaroli"
+          }
+        }
+      ],
+      "interview": {
+        "youtubeId": "09Tkn_8kFAM",
+        "durationSeconds": 1518,
+        "title": {
+          "it": "Claudio racconta il viaggio e il banco del padre",
+          "en": "Claudio recalls the journey and his father’s stall",
+          "sl": "Claudio pripoveduje o poti in očetovi stojnici"
+        },
+        "credit": {
+          "it": "Florence TV · Intervista in italiano, 18 ottobre 2022 · 25 min",
+          "en": "Florence TV · Interview in Italian, 18 October 2022 · 25 min",
+          "sl": "Florence TV · Intervju v italijanščini, 18. oktober 2022 · 25 min"
+        },
+        "moments": [
+          {
+            "seconds": 463,
+            "label": {
+              "it": "La partenza sulla motonave Pola",
+              "en": "Leaving on the motor ship Pola",
+              "sl": "Odhod z motorno ladjo Pola"
+            }
+          },
+          {
+            "seconds": 621,
+            "label": {
+              "it": "Dove spedire i mobili di casa",
+              "en": "Where to send the family’s furniture",
+              "sl": "Kam poslati družinsko pohištvo"
+            }
+          },
+          {
+            "seconds": 861,
+            "label": {
+              "it": "Il banco del padre a Firenze",
+              "en": "His father’s market stall in Florence",
+              "sl": "Očetova tržna stojnica v Firencah"
+            }
+          }
+        ]
+      },
+      "originals": [
+        {
+          "url": "https://www.avvenire.it/attualita/vergarolla-80-anni-dopo-nel-ricordo-di-un-bambino-giocavamo-sulle-bombe-prima-dellinferno_112047",
+          "label": {
+            "it": "La pagina di Sergio nell’album di Claudio",
+            "en": "Sergio’s page in Claudio’s school album",
+            "sl": "Sergiov list iz Claudievega šolskega albuma"
+          },
+          "note": {
+            "it": "Il disegno e la dedica compaiono dopo la fotografia di classe, verso la fine dell’intervista.",
+            "en": "The drawing and dedication appear after the class photograph, towards the end of the interview.",
+            "sl": "Risba in posvetilo sta objavljena za razredno fotografijo proti koncu intervjuja."
+          }
+        },
+        {
+          "url": "https://ino.unipu.hr/data/arena/1955/0427.pdf#page=2",
+          "label": {
+            "it": "Bruno Bronzin nella fotografia del 1955",
+            "en": "Bruno Bronzin in the 1955 photograph",
+            "sl": "Bruno Bronzin na fotografiji iz leta 1955"
+          },
+          "note": {
+            "it": "Nella parte destra di pagina 2, subito sopra il titolo «Piccola cronaca da oltre confine», si vedono il chiosco e la sua didascalia.",
+            "en": "Look on the right of page 2, immediately above the heading “Piccola cronaca da oltre confine”, for the stall and its caption.",
+            "sl": "Na desni strani druge strani, tik nad naslovom »Piccola cronaca da oltre confine«, sta fotografija stojnice in podpis pod njo."
           }
         }
       ]

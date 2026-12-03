@@ -465,6 +465,407 @@
         "ivan-brajkovic",
         "ciril-zlobec"
       ]
+    },
+    {
+      "id": "diplomi-e-scuola-slovena",
+      "placeId": "trieste",
+      "years": "1967–1968",
+      "people": [
+        "maria-bernetic"
+      ],
+      "title": {
+        "it": "Cinque maestre, due diplomi riconosciuti",
+        "en": "Five Teachers and Two Recognized Diplomas",
+        "sl": "Pet učiteljic in dve priznani diplomi"
+      },
+      "paragraphs": [
+        {
+          "it": "Cinque maestre avevano già insegnato nelle elementari slovene di Trieste. Nell’estate del 1967, al momento di preparare le graduatorie per l’anno successivo, furono escluse. Tutte avevano studiato a Portorose. A fare la differenza, spiegò alla Camera la sottosegretaria Maria Badaloni il 16 gennaio 1968, erano la data e l’istituto che aveva rilasciato ciascun diploma.",
+          "en": "Five women had already taught in the Slovene-language primary schools of Trieste (Trst). In the summer of 1967 they were left off the lists for the coming school year. All five had trained in Portorož (Portorose). What mattered to the Italian education authorities, Undersecretary Maria Badaloni told the Chamber on 16 January 1968, was when they had qualified and which institution had awarded each diploma.",
+          "sl": "Pet učiteljic je že poučevalo na tržaških osnovnih šolah s slovenskim učnim jezikom. Poleti 1967 jih niso uvrstili na sezname za naslednje šolsko leto. Vse so se šolale v Portorožu. Državna podsekretarka Maria Badaloni je 16. januarja 1968 v poslanski zbornici pojasnila, zakaj sta bila za italijanske šolske oblasti odločilna datum diplome in zavod, ki jo je izdal."
+        },
+        {
+          "it": "Evelina Pahor e Carolina Malalan si erano diplomate l’8 febbraio 1947 nella sezione di Portorose dell’istituto magistrale di Tolmino. Quando le altre tre si diplomarono, nel 1950 e nel 1951, la scuola di Portorose era un istituto autonomo. Il ministero riconobbe i due diplomi del 1947, precedenti all’entrata in vigore del trattato di pace in settembre. Accolse così i ricorsi di Pahor e Malalan contro l’esclusione dal concorso magistrale. Per tutte e cinque restavano definitive le graduatorie degli incarichi e delle supplenze di quell’anno.",
+          "en": "Evelina Pahor and Carolina Malalan qualified on 8 February 1947 at the Portorož branch of the Tolmin (Tolmino) teacher-training college. By 1950 and 1951, when the other three qualified, the Portorož college was independent. The ministry recognised the first two diplomas, awarded before the peace treaty took effect in September 1947. It upheld Pahor’s and Malalan’s appeals against exclusion from the competitive teaching examination. For all five women, the separate lists for temporary posts and substitute teaching that year were already final.",
+          "sl": "Evelina Pahor in Carolina Malalan sta 8. februarja 1947 diplomirali na portoroški podružnici tolminskega učiteljišča. V letih 1950 in 1951, ko so diplomirale preostale tri, je bilo portoroško učiteljišče že samostojno. Ministrstvo je priznalo prvi dve diplomi, izdani pred uveljavitvijo mirovne pogodbe septembra 1947. Ugodilo je pritožbama Pahorjeve in Malalanove glede izključitve iz učiteljskega natečaja. Seznami za začasne zaposlitve in nadomeščanja v tistem šolskem letu pa so bili za vseh pet že dokončni."
+        },
+        {
+          "it": "La deputata triestina Maria Bernetic, che aveva presentato l’interrogazione con altri tre parlamentari, chiese che il governo riesaminasse anche la posizione delle altre tre maestre. Propose un accordo con la Jugoslavia sul riconoscimento reciproco dei titoli. Il problema riguardava anche tecnici e laureati costretti a ripetere una parte degli studi per poter lavorare oltre confine.",
+          "en": "Maria Bernetic, the deputy from Trieste who had submitted the question with three colleagues, asked the government to reconsider the other three teachers’ cases as well. She proposed an agreement with Yugoslavia for the two countries to recognise each other’s qualifications. Technicians and graduates could also find themselves having to repeat their studies before they could work across the border.",
+          "sl": "Tržaška poslanka Marija Bernetič, ki je vprašanje vložila s še tremi poslanci, je vlado prosila, naj ponovno preuči tudi primere preostalih treh učiteljic. Predlagala je sporazum z Jugoslavijo o vzajemnem priznavanju spričeval in diplom. Tudi tehniki in diplomanti so morali včasih ponoviti del študija, preden so se lahko zaposlili na drugi strani meje."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://documenti.camera.it/_dati/leg04/lavori/stenografici/sed0794/sed0794.pdf#page=5",
+          "https://documenti.camera.it/_dati/leg04/lavori/stenografici/sed0794/sed0794.pdf#page=6"
+        ],
+        [
+          "https://documenti.camera.it/_dati/leg04/lavori/stenografici/sed0794/sed0794.pdf#page=6",
+          "https://documenti.camera.it/_dati/leg04/lavori/stenografici/sed0794/sed0794.pdf#page=7"
+        ],
+        [
+          "https://documenti.camera.it/_dati/leg04/lavori/stenografici/sed0794/sed0794.pdf#page=7"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "bernetic-camera-transcript",
+          "url": "https://documenti.camera.it/_dati/leg04/lavori/stenografici/sed0794/sed0794.pdf#page=5",
+          "title": "Atti parlamentari, IV legislatura, Discussioni, seduta del 16 gennaio 1968",
+          "by": {
+            "it": "Camera dei deputati, IV legislatura",
+            "en": "Italian Chamber of Deputies, Fourth Legislature",
+            "sl": "Poslanska zbornica Italijanske republike, IV. zakonodajno obdobje"
+          },
+          "date": {
+            "it": "16 gennaio 1968 · pp. 42343–42345",
+            "en": "16 January 1968 · pp. 42343–42345",
+            "sl": "16. januar 1968 · str. 42343–42345"
+          },
+          "detail": {
+            "it": "Il presidente legge l’interrogazione n. 6258. La sottosegretaria Maria Badaloni apre la risposta indicando i nomi delle maestre.",
+            "en": "The Speaker reads question no. 6258. Undersecretary Maria Badaloni opens her reply by naming the teachers.",
+            "sl": "Predsednik prebere vprašanje št. 6258. Državna podsekretarka Maria Badaloni na začetku odgovora našteje imena učiteljic."
+          }
+        },
+        {
+          "id": "bernetic-camera-calendar",
+          "url": "https://storia.camera.it/lavori/sedute/16-gennaio-1968-s04-8376",
+          "title": "Seduta di martedì 16 gennaio 1968",
+          "by": {
+            "it": "Portale storico della Camera dei deputati",
+            "en": "Historical Portal of the Chamber of Deputies",
+            "sl": "Zgodovinski portal poslanske zbornice"
+          },
+          "date": {
+            "it": "16 gennaio 1968",
+            "en": "16 January 1968",
+            "sl": "16. januar 1968"
+          },
+          "detail": {
+            "it": "L’indice della seduta permette di ritrovare gli interventi di Maria Badaloni e Maria Bernetic.",
+            "en": "The index to the sitting lists the interventions by Maria Badaloni and Maria Bernetic.",
+            "sl": "V kazalu seje sta navedena nastopa Marie Badaloni in Marije Bernetič."
+          }
+        },
+        {
+          "id": "bernetic-slovenska-biografija",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi1002120/",
+          "title": "Bernetič, Marija (1902–1993)",
+          "by": {
+            "it": "Uredništvo · Primorski slovenski biografski leksikon · SAZU e ZRC SAZU",
+            "en": "Editorial Board · Primorski Slovenski Biografski Leksikon · Slovenian Academy of Sciences and Arts and ZRC SAZU",
+            "sl": "Uredništvo · Primorski slovenski biografski leksikon · SAZU in ZRC SAZU"
+          },
+          "date": {
+            "it": "Voce a stampa del 1975; versione digitale 2013",
+            "en": "Print entry from 1975; digital version 2013",
+            "sl": "Tiskano geslo iz leta 1975; digitalna različica 2013"
+          },
+          "detail": {
+            "it": "La voce registra le forme Bernetič e Bernetti, gli pseudonimi Marina, Tatjana e Anna Ferri, l’attività antifascista, la partecipazione ai congressi internazionali delle donne nel 1946, 1948 e 1949 e l’elezione alla Camera nel 1963.",
+            "en": "The entry records the forms Bernetič and Bernetti, the aliases Marina, Tatjana and Anna Ferri, her antifascist activity, attendance at international women’s congresses in 1946, 1948 and 1949, and her election to the Chamber in 1963.",
+            "sl": "Geslo navaja obliki Bernetič in Bernetti, imena Marina, Tatjana in Anna Ferri, protifašistično delovanje, udeležbo na mednarodnih kongresih žensk v letih 1946, 1948 in 1949 ter izvolitev v poslansko zbornico leta 1963."
+          }
+        },
+        {
+          "id": "bernetic-nara-occupation",
+          "url": "https://www.archives.gov/research/guide-fed-records/groups/331.html",
+          "title": "Records of Allied Operational and Occupation Headquarters, World War II",
+          "by": {
+            "it": "National Archives and Records Administration degli Stati Uniti",
+            "en": "U.S. National Archives and Records Administration",
+            "sl": "Državni arhiv ZDA"
+          },
+          "date": {
+            "it": "Guida ai fondi archivistici, s.d., consultata il 3 dicembre 2026",
+            "en": "Archival guide, undated, consulted 3 December 2026",
+            "sl": "Arhivski vodnik, brez datuma, pregledan 3. decembra 2026"
+          },
+          "detail": {
+            "it": "Le sezioni 331.31 e 331.33 distinguono il governo militare alleato in Venezia Giulia fino al 1947 dal TLT istituito il 15 settembre 1947: Zona A sotto il Governo militare anglo-statunitense e Zona B sotto organismi jugoslavi. Descrivono il regime come provvisorio fino al memorandum del 1954.",
+            "en": "Sections 331.31 and 331.33 distinguish Allied military government in Venezia Giulia through 1947 from the Free Territory established on 15 September 1947: Zone A under the British–U.S. military government and Zone B under Yugoslav organizations. They describe the regime as provisional until the 1954 memorandum.",
+            "sl": "Razdelka 331.31 in 331.33 ločujeta zavezniško vojaško upravo v Julijski krajini do leta 1947 od Svobodnega tržaškega ozemlja, ustanovljenega 15. septembra 1947: cono A pod britansko-ameriško vojaško upravo in cono B pod jugoslovanskimi organi. Režim je bil začasen do memoranduma iz leta 1954."
+          }
+        },
+        {
+          "id": "bernetic-un-memorandum",
+          "url": "https://digitallibrary.un.org/record/593466/files/S_3301-EN.pdf#page=2",
+          "title": "Memorandum of Understanding regarding the Free Territory of Trieste",
+          "by": {
+            "it": "Italia, Regno Unito, Stati Uniti e Jugoslavia · documento del Consiglio di sicurezza delle Nazioni Unite S/3301",
+            "en": "Italy, United Kingdom, United States and Yugoslavia · United Nations Security Council document S/3301",
+            "sl": "Italija, Združeno kraljestvo, Združene države in Jugoslavija · dokument Varnostnega sveta OZN S/3301"
+          },
+          "date": {
+            "it": "5 ottobre 1954 · Memorandum, allegato II, statuto speciale",
+            "en": "5 October 1954 · Memorandum and Annex II, Special Statute",
+            "sl": "5. oktober 1954 · memorandum in Priloga II, posebni statut"
+          },
+          "detail": {
+            "it": "Fonte primaria: p. 2 descrive l’amministrazione militare provvisoria delle Zone A e B; l’allegato II, art. 4(c), pp. 3–4 dell’allegato, prevede l’insegnamento nella lingua materna e l’equiparazione delle scuole anche per riconoscimento dei diplomi. Il testo ufficiale precisa che il memorandum fu firmato a Londra il 5 ottobre 1954.",
+            "en": "Primary source: page 2 describes the provisional military administrations of Zones A and B; Annex II, article 4(c), annex pages 3–4, provides for mother-tongue instruction and equal treatment of schools, including recognition of diplomas. The official text states that the memorandum was signed in London on 5 October 1954.",
+            "sl": "Primarni vir: stran 2 opisuje začasno vojaško upravo v conah A in B; Priloga II, člen 4(c), strani 3–4 priloge, določa pouk v maternem jeziku in enako obravnavo šol, tudi pri priznavanju diplom. Uradno besedilo navaja, da je bil memorandum podpisan v Londonu 5. oktobra 1954."
+          }
+        },
+        {
+          "id": "bernetic-camera-transcript-p6",
+          "url": "https://documenti.camera.it/_dati/leg04/lavori/stenografici/sed0794/sed0794.pdf#page=6",
+          "title": "Atti parlamentari, IV legislatura, Discussioni, seduta del 16 gennaio 1968, p. 42344",
+          "by": {
+            "it": "Camera dei deputati, IV legislatura",
+            "en": "Italian Chamber of Deputies, Fourth Legislature",
+            "sl": "Poslanska zbornica Italijanske republike, IV. zakonodajno obdobje"
+          },
+          "date": {
+            "it": "16 gennaio 1968 · p. 42344",
+            "en": "16 January 1968 · p. 42344",
+            "sl": "16. januar 1968 · str. 42344"
+          },
+          "detail": {
+            "it": "Pagina diretta della risposta ministeriale: chiarisce che tutte le maestre avevano studiato a Portorose, due nella sezione distaccata dell’istituto di Tolmino.",
+            "en": "Direct page for the ministerial reply: clarifies that all the teachers studied in Portorož, two at the detached branch of the Tolmin institute.",
+            "sl": "Neposredna stran odgovora ministrstva: pojasnjuje, da so se vse učiteljice šolale v Portorožu, dve na dislociranem oddelku tolminskega zavoda."
+          }
+        },
+        {
+          "id": "bernetic-camera-transcript-p7",
+          "url": "https://documenti.camera.it/_dati/leg04/lavori/stenografici/sed0794/sed0794.pdf#page=7",
+          "title": "Atti parlamentari, IV legislatura, Discussioni, seduta del 16 gennaio 1968, p. 42345",
+          "by": {
+            "it": "Camera dei deputati, IV legislatura",
+            "en": "Italian Chamber of Deputies, Fourth Legislature",
+            "sl": "Poslanska zbornica Italijanske republike, IV. zakonodajno obdobje"
+          },
+          "date": {
+            "it": "16 gennaio 1968 · p. 42345",
+            "en": "16 January 1968 · p. 42345",
+            "sl": "16. januar 1968 · str. 42345"
+          },
+          "detail": {
+            "it": "Pagina diretta con l’esito differenziato dei ricorsi di Pahor e Malalan e l’intervento di Maria Bernetic.",
+            "en": "Direct page for the different rulings on Pahor and Malalan’s appeals and Maria Bernetic’s intervention.",
+            "sl": "Neposredna stran z različnimi odločitvami o pritožbah Pahorjeve in Malalanove ter z nastopom Marie Bernetič."
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "originalLang": "it",
+          "value": "Il problema sollevato dall’interrogazione riveste grande importanza per la scuola con lingua di insegnamento slovena.",
+          "label": {
+            "it": "La dichiarazione di Maria Bernetic",
+            "en": "Maria Bernetic’s statement",
+            "sl": "Izjava Marije Bernetič"
+          },
+          "translation": {
+            "it": "Il problema sollevato dall’interrogazione riveste grande importanza per la scuola con lingua di insegnamento slovena.",
+            "en": "The issue raised by this question is of great importance to schools where the language of instruction is Slovene.",
+            "sl": "Problem, ki ga odpira to vprašanje, je zelo pomemben za šole s slovenskim učnim jezikom."
+          }
+        }
+      ],
+      "evidenceNote": {
+        "it": "Maria Bernetic, Camera dei deputati, 16 gennaio 1968, p. 42345.",
+        "en": "Maria Bernetic, Italian Chamber of Deputies, 16 January 1968, p. 42345. Translation by the editors.",
+        "sl": "Marija Bernetič, italijanska poslanska zbornica, 16. januar 1968, str. 42345. Prevod uredništva."
+      },
+      "originals": [
+        {
+          "url": "https://documenti.camera.it/_dati/leg04/lavori/stenografici/sed0794/sed0794.pdf#page=5",
+          "label": {
+            "it": "Leggi l’interrogazione n. 6258 nel resoconto originale",
+            "en": "Read question no. 6258 in the original record",
+            "sl": "Preberite vprašanje št. 6258 v izvirnem zapisniku"
+          },
+          "note": {
+            "it": "La lettura dell’interrogazione comincia nella colonna destra di pagina 42343.",
+            "en": "The Speaker begins reading the question in the right column of page 42343.",
+            "sl": "Predsednik začne brati poslansko vprašanje v desnem stolpcu na strani 42343."
+          }
+        },
+        {
+          "url": "https://documenti.camera.it/_dati/leg04/lavori/stenografici/sed0794/sed0794.pdf#page=7",
+          "label": {
+            "it": "Leggi la dichiarazione di Bernetic a p. 42345",
+            "en": "Read Bernetic’s statement on p. 42345",
+            "sl": "Preberite Bernetičino izjavo na str. 42345"
+          },
+          "note": {
+            "it": "Pagina diretta della replica e dell’esito dei ricorsi di Pahor e Malalan.",
+            "en": "Direct page for Bernetic’s reply and the ruling on Pahor and Malalan’s appeals.",
+            "sl": "Neposredna stran z Bernetičinim odgovorom in odločitvijo o pritožbah Pahorjeve in Malalanove."
+          }
+        }
+      ],
+      "timeline": {
+        "sortDate": "1968-01-16",
+        "era": "frontiera",
+        "sourceUrl": "https://documenti.camera.it/_dati/leg04/lavori/stenografici/sed0794/sed0794.pdf#page=5",
+        "when": {
+          "it": "16 gennaio 1968",
+          "en": "16 January 1968",
+          "sl": "16. januar 1968"
+        },
+        "title": {
+          "it": "Bernetic difende il riconoscimento dei titoli per le maestre delle scuole slovene",
+          "en": "Bernetic calls for qualifications to be recognized for Slovene-school teachers",
+          "sl": "Bernetič se zavzame za priznanje diplom učiteljic na slovenskih šolah"
+        },
+        "description": {
+          "it": "Nell’interrogazione n. 6258 e nella replica, Bernetic chiede una soluzione generale per i titoli delle insegnanti delle scuole slovene di Trieste.",
+          "en": "In question no. 6258 and her reply, Bernetic calls for a general solution for teachers’ qualifications in Trieste’s Slovene-language schools.",
+          "sl": "Bernetič v vprašanju št. 6258 in odgovoru pozove k splošni rešitvi za diplome učiteljic na tržaških šolah s slovenskim učnim jezikom."
+        },
+        "before": "osimo"
+      },
+      "facsimile": {
+        "id": "bernetic-1968-42343",
+        "src": "assets/camera-bernetic-1968-42343.webp",
+        "url": "https://documenti.camera.it/_dati/leg04/lavori/stenografici/sed0794/sed0794.pdf#page=5",
+        "width": 1666,
+        "height": 2355,
+        "showInline": false,
+        "title": {
+          "it": "L’interrogazione sulle cinque maestre",
+          "en": "The parliamentary question about five teachers",
+          "sl": "Poslansko vprašanje o petih učiteljicah"
+        },
+        "pageLabel": {
+          "it": "Pagina 42343",
+          "en": "Page 42343",
+          "sl": "Stran 42343"
+        },
+        "alt": {
+          "it": "Pagina 42343 del verbale della Camera. Il testo italiano è stampato su due colonne.",
+          "en": "Page 42343 of the Chamber proceedings. The Italian text is printed in two columns.",
+          "sl": "Stran 42343 zapisnika poslanske zbornice. Italijansko besedilo je natisnjeno v dveh stolpcih."
+        },
+        "caption": {
+          "it": "A metà della colonna destra il presidente legge l’interrogazione n. 6258. In fondo alla colonna Maria Badaloni, sottosegretaria alla Pubblica istruzione, nomina le cinque maestre.",
+          "en": "Halfway down the right column, the Speaker reads question no. 6258. At the foot of the column, Maria Badaloni, Undersecretary for Education, names the five teachers.",
+          "sl": "Na sredini desnega stolpca predsednik prebere poslansko vprašanje št. 6258. Na dnu stolpca državna podsekretarka za šolstvo Maria Badaloni poimensko našteje pet učiteljic."
+        },
+        "license": "CC BY-NC-ND 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "sourceLabel": {
+          "it": "Originale della Camera dei deputati",
+          "en": "Original from the Italian Chamber of Deputies",
+          "sl": "Izvirnik italijanske poslanske zbornice"
+        }
+      },
+      "additionalFacsimiles": [
+        {
+          "id": "bernetic-1968-42344",
+          "src": "assets/camera-bernetic-1968-42344.webp",
+          "url": "https://documenti.camera.it/_dati/leg04/lavori/stenografici/sed0794/sed0794.pdf#page=6",
+          "width": 1666,
+          "height": 2355,
+          "showInline": false,
+          "title": {
+            "it": "La risposta del governo sui diplomi",
+            "en": "The government’s answer on teaching qualifications",
+            "sl": "Vladni odgovor o učiteljskih diplomah"
+          },
+          "pageLabel": {
+            "it": "Pagina 42344",
+            "en": "Page 42344",
+            "sl": "Stran 42344"
+          },
+          "alt": {
+            "it": "Pagina 42344 del verbale della Camera. Il testo italiano è stampato su due colonne.",
+            "en": "Page 42344 of the Chamber proceedings. The Italian text is printed in two columns.",
+            "sl": "Stran 42344 zapisnika poslanske zbornice. Italijansko besedilo je natisnjeno v dveh stolpcih."
+          },
+          "caption": {
+            "it": "Nella colonna sinistra Badaloni spiega le proroghe successive al Memorandum del 1954. In quella destra indica dove e quando le cinque maestre avevano conseguito il diploma.",
+            "en": "In the left column Badaloni explains the extensions granted after the 1954 Memorandum. In the right column she sets out where and when each teacher qualified.",
+            "sl": "V levem stolpcu Badaloni pojasni podaljšanja roka po memorandumu iz leta 1954. V desnem navede, kje in kdaj so učiteljice pridobile diplome."
+          },
+          "license": "CC BY-NC-ND 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "sourceLabel": {
+            "it": "Originale della Camera dei deputati",
+            "en": "Original from the Italian Chamber of Deputies",
+            "sl": "Izvirnik italijanske poslanske zbornice"
+          }
+        },
+        {
+          "id": "bernetic-1968-42345",
+          "src": "assets/camera-bernetic-1968-42345.webp",
+          "url": "https://documenti.camera.it/_dati/leg04/lavori/stenografici/sed0794/sed0794.pdf#page=7",
+          "width": 1666,
+          "height": 2355,
+          "showInline": true,
+          "title": {
+            "it": "La replica di Maria Bernetic",
+            "en": "Maria Bernetic’s reply",
+            "sl": "Odgovor Marije Bernetič"
+          },
+          "pageLabel": {
+            "it": "Pagina 42345",
+            "en": "Page 42345",
+            "sl": "Stran 42345"
+          },
+          "alt": {
+            "it": "Pagina 42345 del verbale della Camera. Il testo italiano è stampato su due colonne.",
+            "en": "Page 42345 of the Chamber proceedings. The Italian text is printed in two columns.",
+            "sl": "Stran 42345 zapisnika poslanske zbornice. Italijansko besedilo je natisnjeno v dveh stolpcih."
+          },
+          "caption": {
+            "it": "In alto a sinistra si legge l’esito dei ricorsi di Evelina Pahor e Carolina Malalan. La replica di Maria Bernetic comincia in basso nella stessa colonna e prosegue in quella di destra.",
+            "en": "The outcome of Evelina Pahor’s and Carolina Malalan’s appeals appears at the top left. Maria Bernetic’s reply begins further down that column and continues in the right column.",
+            "sl": "Levo zgoraj je naveden izid pritožb Eveline Pahor in Caroline Malalan. Odgovor Marije Bernetič se začne spodaj v istem stolpcu in se nadaljuje v desnem."
+          },
+          "license": "CC BY-NC-ND 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "sourceLabel": {
+            "it": "Originale della Camera dei deputati",
+            "en": "Original from the Italian Chamber of Deputies",
+            "sl": "Izvirnik italijanske poslanske zbornice"
+          },
+          "forPeople": [
+            "maria-bernetic"
+          ],
+          "localPdf": {
+            "src": "assets/camera-1968-01-16-bernetic.pdf",
+            "label": {
+              "it": "Scarica il verbale integrale (PDF, 58 pagine, 1,4 MB)",
+              "en": "Download the full proceedings (PDF, 58 pages, 1.4 MB)",
+              "sl": "Prenesite celotni zapisnik (PDF, 58 strani, 1,4 MB)"
+            }
+          },
+          "catalogue": {
+            "id": "bernetic-camera-1968",
+            "originalTitle": "Atti parlamentari, IV legislatura, Discussioni, seduta del 16 gennaio 1968, p. 42345",
+            "title": {
+              "it": "La replica di Maria Bernetic",
+              "en": "Maria Bernetic’s reply",
+              "sl": "Odgovor Marije Bernetič"
+            },
+            "by": "Camera dei deputati",
+            "date": {
+              "it": "16 gennaio 1968 · p. 42345",
+              "en": "16 January 1968 · p. 42345",
+              "sl": "16. januar 1968 · str. 42345"
+            },
+            "topic": "Atti e lettere",
+            "note": {
+              "it": "In alto a sinistra si legge l’esito dei ricorsi di Evelina Pahor e Carolina Malalan. La replica di Maria Bernetic comincia in basso nella stessa colonna e prosegue in quella di destra.",
+              "en": "The outcome of Evelina Pahor’s and Carolina Malalan’s appeals appears at the top left. Maria Bernetic’s reply begins further down that column and continues in the right column.",
+              "sl": "Levo zgoraj je naveden izid pritožb Eveline Pahor in Caroline Malalan. Odgovor Marije Bernetič se začne spodaj v istem stolpcu in se nadaljuje v desnem."
+            },
+            "rights": {
+              "it": "La Camera consente la riproduzione integrale per finalità non commerciali con indicazione della fonte. La pagina è mostrata per intero.",
+              "en": "The Chamber permits unaltered reproduction for non-commercial purposes with attribution. The page is shown in full.",
+              "sl": "Poslanska zbornica dovoljuje nespremenjeno reprodukcijo za nekomercialne namene z navedbo vira. Stran je prikazana v celoti."
+            },
+            "license": "CC BY-NC-ND 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+          }
+        }
+      ]
     }
   ],
   "people": [
@@ -882,6 +1283,261 @@
           "https://www.istrapedia.hr/en/teme/61/nacionalno-skolstvo-u-istri/"
         ]
       ]
+    },
+    {
+      "id": "maria-bernetic",
+      "name": "Marija Bernetič / Maria Bernetic",
+      "placeId": "trieste",
+      "era": "frontiera",
+      "when": {
+        "it": "14 marzo 1902 – 1 marzo 1993",
+        "en": "14 March 1902 – 1 March 1993",
+        "sl": "14. marec 1902 – 1. marec 1993"
+      },
+      "place": {
+        "it": "Trieste, rione San Giacomo; attività politica nella Venezia Giulia e in Slovenia",
+        "en": "Trieste (Trst), San Giacomo; political activity in Venezia Giulia and Slovenia",
+        "sl": "Trst, četrt Sv. Jakoba; politično delovanje v Julijski krajini in Sloveniji"
+      },
+      "title": {
+        "it": "Maria Bernetic, antifascista e deputata per Trieste",
+        "en": "Maria Bernetic, antifascist and representative for Trieste",
+        "sl": "Marija Bernetič, protifašistka in poslanka iz Trsta"
+      },
+      "intro": {
+        "it": "Sarta, militante antifascista e dirigente politica, Bernetic entrò alla Camera nel 1963. Nei suoi interventi portò questioni di lavoro e diritti della minoranza slovena, fra cui il riconoscimento dei diplomi per le scuole con lingua d’insegnamento slovena.",
+        "en": "A seamstress, antifascist and political organizer, Bernetic entered the Chamber in 1963. Her parliamentary work addressed labour and the rights of the Slovene minority, including qualifications for schools where Slovene was the language of instruction.",
+        "sl": "Bernetič je bila šivilja, protifašistka in politična organizatorka; v poslansko zbornico je bila izvoljena leta 1963. V parlamentu je obravnavala delo in pravice slovenske manjšine, med drugim diplome učiteljic na šolah s slovenskim učnim jezikom."
+      },
+      "headings": [
+        {
+          "it": "Il nome e il rione operaio",
+          "en": "Her Name and Working-Class Neighbourhood",
+          "sl": "Ime in delavska četrt"
+        },
+        {
+          "it": "Antifascismo, clandestinità e carcere",
+          "en": "Antifascism, Underground Work and Prison",
+          "sl": "Protifašizem, ilegala in zapor"
+        },
+        {
+          "it": "Dalla Resistenza alla politica del dopoguerra",
+          "en": "From the Resistance to Postwar Politics",
+          "sl": "Od odpora do povojne politike"
+        },
+        {
+          "it": "Organizzare le donne nel dopoguerra",
+          "en": "Organizing Women after the War",
+          "sl": "Organiziranje žensk po vojni"
+        },
+        {
+          "it": "Una deputata slovena alla Camera",
+          "en": "A Slovene Representative in the Chamber",
+          "sl": "Slovenska poslanka v zbornici"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Marija Bernetič crebbe a San Giacomo, il rione operaio di Trieste. Da giovane lavorò come sarta. Durante la prima guerra mondiale la scarsità di cibo portò le donne del quartiere in piazza. Bernetič fu arrestata dopo una manifestazione. Il 30 luglio 1918 fu condannata a ventiquattro ore di reclusione e a dieci corone di multa. Negli atti del Parlamento italiano il suo nome compare nella forma Maria Bernetic.",
+          "en": "Marija Bernetič grew up in the working-class district of San Giacomo (Sveti Jakob) in Trieste (Trst) and worked as a seamstress. Food shortages brought women from the district onto the streets during the First World War. She was arrested after a demonstration. On 30 July 1918 she was sentenced to twenty-four hours in prison and fined ten crowns. In the records of the Italian Parliament her name appears as Maria Bernetic.",
+          "sl": "Marija Bernetič je odraščala v tržaški delavski četrti pri Svetem Jakobu in delala kot šivilja. Med prvo svetovno vojno je pomanjkanje hrane pognalo ženske v četrti na ulice. Po demonstracijah so jo aretirali. Dne 30. julija 1918 so jo obsodili na štiriindvajset ur zapora in deset kron denarne kazni. V zapisnikih italijanskega parlamenta je njeno ime zapisano kot Maria Bernetic."
+        },
+        {
+          "it": "Lavorò nei gruppi femminili e giovanili del Partito comunista, al quale aderì nel 1921. Dopo l’arresto del 1922 le furono inflitti due anni di carcere e due di sorveglianza speciale. Nel 1933 fuggì in Francia, dove organizzò le lavoratrici italiane emigrate. Tornò clandestinamente in Italia come corriere. Arrestata a Genova nell’aprile 1939, nel marzo successivo fu condannata a sedici anni dal Tribunale speciale fascista.",
+          "en": "She organised groups of women and young people in the Communist Party, which she joined in 1921. Following her arrest in 1922 she was sentenced to two years in prison and two under special supervision. In 1933 she fled to France, where she worked with Italian women who had emigrated. She returned to Italy secretly as a courier. Arrested in Genoa in April 1939, she was sentenced the following March to sixteen years by the Fascist Special Tribunal.",
+          "sl": "V komunistični stranki, ki se ji je pridružila leta 1921, je organizirala ženske in mladino. Po aretaciji leta 1922 so jo obsodili na dve leti zapora in dve leti posebnega nadzora. Leta 1933 je pobegnila v Francijo, kjer je delala z italijanskimi izseljenkami. Kot kurirka se je skrivaj vrnila v Italijo. Aprila 1939 so jo aretirali v Genovi, naslednjega marca pa jo je posebno fašistično sodišče obsodilo na šestnajst let zapora."
+        },
+        {
+          "it": "Uscita dal carcere di Perugia nell’estate del 1943, tornò a Trieste. In novembre fu arrestata e torturata. I compagni riuscirono a liberarla. Con il nome di battaglia Marina militò nel battaglione Alma Vivoda e nella Brigata d’assalto Triestina. In Slovenia si occupò delle unità partigiane italiane e nel dicembre 1944 contribuì alla formazione della brigata Fratelli Fontanot. Il 1° maggio 1945 rientrò a Trieste.",
+          "en": "Released from prison in Perugia in the summer of 1943, she returned to Trieste. In November she was arrested and tortured before her comrades managed to free her. Using the name Marina, she served in the Alma Vivoda battalion and the Trieste assault brigade. In Slovenia she worked with Italian partisan units and in December 1944 helped form the Fratelli Fontanot brigade. She returned to Trieste on 1 May 1945.",
+          "sl": "Po izpustitvi iz zapora v Perugii poleti 1943 se je vrnila v Trst. Novembra so jo znova aretirali in mučili, dokler je niso rešili sodelavci. S partizanskim imenom Marina je delovala v bataljonu Alma Vivoda in v tržaški udarni brigadi. V Sloveniji je sodelovala z italijanskimi partizanskimi enotami in decembra 1944 pomagala ustanoviti brigado bratov Fontanot. V Trst se je vrnila 1. maja 1945."
+        },
+        {
+          "it": "Dopo la guerra contribuì a fondare l’Unione delle donne antifasciste italiane e slave. Il lessico biografico sloveno la segue ai congressi internazionali delle donne a Praga nel 1946, a Budapest nel 1948 e a Mosca nel 1949. Vi portò l’esperienza delle donne italiane e slovene che vivevano a Trieste sotto amministrazione militare angloamericana.",
+          "en": "After the war she helped found the Union of Italian and Slav Antifascist Women. The Slovene biographical dictionary traces her attendance at international women’s congresses in Prague in 1946, Budapest in 1948 and Moscow in 1949. There she spoke about the circumstances of Italian and Slovene women living under British and American military administration in Trieste.",
+          "sl": "Po vojni je bila med ustanoviteljicami Zveze slovenskih in italijanskih protifašistk. Primorski slovenski biografski leksikon navaja njeno udeležbo na mednarodnih ženskih kongresih v Pragi leta 1946, v Budimpešti leta 1948 in v Moskvi leta 1949. Na njih je govorila o razmerah, v katerih so pod anglo-ameriško vojaško upravo v Trstu živele Slovenke in Italijanke."
+        },
+        {
+          "it": "Dal Consiglio comunale di Trieste, dove sedette dal 1955 al 1964, passò alla Camera, nella quale fu eletta nel 1963. Durante la legislatura portò in aula la situazione dei cantieri di Trieste e Muggia e delle scuole slovene. Nel gennaio 1968 il caso di cinque maestre le permise di chiedere al governo italiano di trattare con quello jugoslavo il riconoscimento dei diplomi conseguiti oltre confine.",
+          "en": "She served on Trieste city council from 1955 to 1964 and was elected to the Italian Chamber of Deputies in 1963. In Parliament she raised the working conditions at the Trieste and Muggia (Milje) shipyards and the needs of Slovene-language schools. In January 1968 she used the case of five teachers to ask the Italian government to negotiate mutual recognition of qualifications with Yugoslavia.",
+          "sl": "Med letoma 1955 in 1964 je bila članica tržaškega občinskega sveta, leta 1963 pa je bila izvoljena v italijansko poslansko zbornico. V njej je govorila o razmerah v tržaških in miljskih ladjedelnicah ter o potrebah slovenskih šol. Januarja 1968 je ob primeru petih učiteljic vlado pozvala, naj se z Jugoslavijo dogovori o vzajemnem priznavanju diplom."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi1002120/",
+          "https://iris.unito.it/retrieve/91b1ddcc-e239-4583-abbf-239994ff0d15/MILETTO-BERNETIC%20COMUNISTA%20DI%20FRONTIERA.pdf#page=6"
+        ],
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi1002120/",
+          "https://iris.unito.it/retrieve/91b1ddcc-e239-4583-abbf-239994ff0d15/MILETTO-BERNETIC%20COMUNISTA%20DI%20FRONTIERA.pdf"
+        ],
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi1002120/",
+          "https://iris.unito.it/retrieve/91b1ddcc-e239-4583-abbf-239994ff0d15/MILETTO-BERNETIC%20COMUNISTA%20DI%20FRONTIERA.pdf"
+        ],
+        [
+          "https://www.slovenska-biografija.si/oseba/sbi1002120/"
+        ],
+        [
+          "https://storia.camera.it/deputato/maria-bernetic-19020314",
+          "https://iris.unito.it/handle/2318/1975611",
+          "https://iris.unito.it/retrieve/91b1ddcc-e239-4583-abbf-239994ff0d15/MILETTO-BERNETIC%20COMUNISTA%20DI%20FRONTIERA.pdf",
+          "https://documenti.camera.it/_dati/leg04/lavori/stenografici/sed0794/sed0794.pdf#page=5"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "bernetic-slovenska-biografija",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi1002120/",
+          "title": "Bernetič, Marija (1902–1993)",
+          "by": "Uredništvo, Primorski slovenski biografski leksikon",
+          "date": "1975 · digitalna izdaja SAZU/ZRC SAZU 2013",
+          "detail": {
+            "it": "Voce biografica in sloveno, uscita nel 1975 e digitalizzata nel 2013. Documenta grafie, pseudonimi, attività antifascista, associazionismo femminile, congressi del 1946, 1948 e 1949 e tappe politiche del dopoguerra.",
+            "en": "Slovene-language biographical entry first published in 1975 and digitized in 2013. It documents name forms, aliases, antifascist activity, women’s organizing, the 1946, 1948 and 1949 congresses and postwar political milestones.",
+            "sl": "Slovensko biografsko geslo, prvič objavljeno leta 1975 in digitalizirano leta 2013. Dokumentira različice imena, ilegalna imena, protifašistično delovanje, organiziranje žensk, kongrese v letih 1946, 1948 in 1949 ter povojne politične mejnike."
+          }
+        },
+        {
+          "id": "bernetic-miletto",
+          "url": "https://iris.unito.it/retrieve/91b1ddcc-e239-4583-abbf-239994ff0d15/MILETTO-BERNETIC%20COMUNISTA%20DI%20FRONTIERA.pdf",
+          "title": "Maria Bernetic, una comunista di frontiera",
+          "by": "Enrico Miletto",
+          "date": "2024 · in Antifasciste e antifascisti, pp. 135–148",
+          "detail": {
+            "it": "Studio storico basato su carte di polizia, carte private e testimonianze. Le pp. 136–148 ricostruiscono formazione, arresti, esilio, Resistenza, attività politica nel dopoguerra ed elezione. Le pagine 146–148 trattano partito, TLT e mandato alla Camera.",
+            "en": "Historical study drawing on police files, private papers and testimony. Pages 136–148 reconstruct her political formation, arrests, exile, Resistance, postwar work and election; pages 146–148 discuss party activity, the Free Territory and her Chamber mandate.",
+            "sl": "Zgodovinska študija, ki temelji na policijskih in zasebnih dokumentih ter pričevanjih. Strani 136–148 obravnavajo politično oblikovanje, aretacije, izgnanstvo, odpor, povojno delovanje in izvolitev; strani 146–148 obravnavajo strankarsko dejavnost, STO in poslanski mandat."
+          }
+        },
+        {
+          "id": "bernetic-iris-record",
+          "url": "https://iris.unito.it/handle/2318/1975611",
+          "title": "Scheda bibliografica: Maria Bernetic, una comunista di frontiera",
+          "by": "Università degli Studi di Torino, IRIS",
+          "date": "2024",
+          "detail": {
+            "it": "Scheda editoriale: autore Enrico Miletto, capitolo in Antifasciste e antifascisti, Viella, volume 8 della Collana dell’Istituto Nazionale Ferruccio Parri, pp. 135–148.",
+            "en": "Publication record: author Enrico Miletto, chapter in Antifasciste e antifascisti, Viella, volume 8 of the Ferruccio Parri National Institute series, pp. 135–148.",
+            "sl": "Bibliografski zapis: avtor Enrico Miletto, poglavje v Antifasciste e antifascisti, Viella, 8. zvezek zbirke Istituto Nazionale Ferruccio Parri, str. 135–148."
+          }
+        },
+        {
+          "id": "bernetic-camera-profile",
+          "url": "https://storia.camera.it/deputato/maria-bernetic-19020314",
+          "title": "Maria Bernetic · Portale storico della Camera dei deputati",
+          "by": "Camera dei deputati",
+          "date": "IV legislatura, 1963–1968",
+          "detail": {
+            "it": "Profilo parlamentare ufficiale: nata a Trieste il 14 marzo 1902, morta il 1 marzo 1993; registra la IV legislatura, 26 proposte di legge e 18 interventi. È una scheda istituzionale, non una biografia politica completa.",
+            "en": "Official parliamentary profile: born in Trieste on 14 March 1902, died on 1 March 1993; records the Fourth Legislature, 26 bills and 18 interventions. It is an institutional record, not a full political biography.",
+            "sl": "Uradni parlamentarni profil: rojena v Trstu 14. marca 1902, umrla 1. marca 1993; navaja IV. zakonodajno obdobje, 26 predlogov zakonov in 18 nastopov. Gre za institucionalni zapis, ne za celotno politično biografijo."
+          }
+        },
+        {
+          "id": "bernetic-frus-1945",
+          "url": "https://history.state.gov/historicaldocuments/frus1945v04/d1097",
+          "title": "The Acting Secretary of State to the Ambassador in Yugoslavia, 26 May 1945",
+          "by": "U.S. Department of State, Foreign Relations of the United States",
+          "date": {
+            "it": "26 maggio 1945",
+            "en": "26 May 1945",
+            "sl": "26. maj 1945"
+          },
+          "detail": {
+            "it": "Documento diplomatico: l’accordo militare allegato colloca Trieste a ovest della linea sotto il comando alleato e descrive l’amministrazione jugoslava a est. È utile per non retrodatare il Territorio Libero, ma riporta la posizione e gli accordi del 1945.",
+            "en": "Diplomatic document: its attached military agreement places Trieste west of the line under Allied command and describes Yugoslav administration to the east. It helps avoid backdating the Free Territory, while recording the 1945 arrangement and its terms.",
+            "sl": "Diplomatski dokument: priloženi vojaški sporazum postavi Trst zahodno od črte pod zavezniško poveljstvo, območje vzhodno od nje pa pod jugoslovansko upravo. Pomaga preprečiti prezgodnje datiranje STO, vendar opisuje dogovor iz leta 1945."
+          }
+        },
+        {
+          "id": "bernetic-nara-occupation",
+          "url": "https://www.archives.gov/research/guide-fed-records/groups/331.html",
+          "title": "Records of Allied Operational and Occupation Headquarters, World War II",
+          "by": "U.S. National Archives and Records Administration",
+          "date": "Archival guide, undated",
+          "detail": {
+            "it": "La guida ai fondi distingue il governo militare alleato in Venezia Giulia fino al 1947 dal TLT, istituito il 15 settembre 1947: Zona A sotto AMG anglo-statunitense e Zona B sotto organismi jugoslavi. Registra che l’amministrazione provvisoria proseguì fino al memorandum del 1954.",
+            "en": "The archival guide distinguishes Allied military government in Venezia Giulia through 1947 from the Free Territory established on 15 September 1947: Zone A under the British–U.S. AMG and Zone B under Yugoslav organizations. It records that provisional administration continued until the 1954 memorandum.",
+            "sl": "Arhivski vodnik ločuje zavezniško vojaško upravo v Julijski krajini do leta 1947 od STO, ustanovljenega 15. septembra 1947: cono A pod britansko-ameriško upravo AMG in cono B pod jugoslovanskimi organi. Začasna uprava je trajala do memoranduma iz leta 1954."
+          }
+        },
+        {
+          "id": "bernetic-un-memorandum",
+          "url": "https://digitallibrary.un.org/record/593466/files/S_3301-EN.pdf#page=2",
+          "title": "Memorandum of Understanding regarding the Free Territory of Trieste",
+          "by": "Italy, United Kingdom, United States and Yugoslavia · United Nations Security Council document S/3301",
+          "date": {
+            "it": "5 ottobre 1954",
+            "en": "5 October 1954",
+            "sl": "5. oktober 1954"
+          },
+          "detail": {
+            "it": "Fonte primaria ONU: p. 2 descrive l’amministrazione militare provvisoria delle Zone A e B; l’allegato II, art. 4(c), pp. 3–4 dell’allegato, prevede scuole nella lingua materna e parità anche nel riconoscimento dei diplomi.",
+            "en": "Primary UN source: page 2 describes the provisional military administrations of Zones A and B; Annex II, article 4(c), annex pages 3–4, provides for mother-tongue schools and equal treatment in diploma recognition.",
+            "sl": "Primarni vir OZN: stran 2 opisuje začasno vojaško upravo con A in B; Priloga II, člen 4(c), strani 3–4 priloge, določa šole v maternem jeziku in enako obravnavo pri priznavanju diplom."
+          }
+        },
+        {
+          "id": "bernetic-camera-transcript",
+          "url": "https://documenti.camera.it/_dati/leg04/lavori/stenografici/sed0794/sed0794.pdf#page=5",
+          "title": "Atti parlamentari, IV legislatura, Discussioni, seduta del 16 gennaio 1968",
+          "by": "Camera dei deputati, IV legislatura",
+          "date": "16 gennaio 1968 · pp. 42343–42345",
+          "detail": {
+            "it": "Resoconto stenografico ufficiale dell’interrogazione n. 6258, della risposta ministeriale e dell’intervento di Bernetic; p. 42345 contiene la sua dichiarazione diretta.",
+            "en": "Official stenographic record of question no. 6258, the ministerial answer and Bernetic’s intervention; page 42345 contains her direct statement.",
+            "sl": "Uradni stenografski zapis vprašanja št. 6258, odgovora ministrstva in Bernetičinega nastopa; na strani 42345 je njena neposredna izjava."
+          }
+        },
+        {
+          "id": "bernetic-camera-transcript-p7",
+          "url": "https://documenti.camera.it/_dati/leg04/lavori/stenografici/sed0794/sed0794.pdf#page=7",
+          "title": "Atti parlamentari, IV legislatura, Discussioni, seduta del 16 gennaio 1968, p. 42345",
+          "by": {
+            "it": "Camera dei deputati, IV legislatura",
+            "en": "Italian Chamber of Deputies, Fourth Legislature",
+            "sl": "Poslanska zbornica Italijanske republike, IV. zakonodajno obdobje"
+          },
+          "date": {
+            "it": "16 gennaio 1968 · p. 42345",
+            "en": "16 January 1968 · p. 42345",
+            "sl": "16. januar 1968 · str. 42345"
+          },
+          "detail": {
+            "it": "Pagina diretta con l’esito differenziato dei ricorsi di Pahor e Malalan e l’intervento di Maria Bernetic.",
+            "en": "Direct page for the different rulings on Pahor and Malalan’s appeals and Maria Bernetic’s intervention.",
+            "sl": "Neposredna stran z različnimi odločitvami o pritožbah Pahorjeve in Malalanove ter z nastopom Marie Bernetič."
+          }
+        },
+        {
+          "id": "bernetic-miletto",
+          "url": "https://iris.unito.it/retrieve/91b1ddcc-e239-4583-abbf-239994ff0d15/MILETTO-BERNETIC%20COMUNISTA%20DI%20FRONTIERA.pdf#page=6",
+          "title": "Maria Bernetič, una comunista di frontiera, pp. 136–137",
+          "by": "Enrico Miletto",
+          "date": "2024 · in Antifasciste e antifascisti, pp. 135–148",
+          "detail": {
+            "it": "A p. 137 Miletto ricostruisce le proteste per la scarsità di alimenti e la sentenza del 30 luglio 1918 sulla base delle carte del Casellario politico centrale.",
+            "en": "In the opening pages Miletto uses Italian police records to reconstruct the food protests and the sentence of 30 July 1918.",
+            "sl": "Na začetnih straneh Miletto na podlagi policijskih spisov opisuje proteste zaradi pomanjkanja hrane in sodbo z dne 30. julija 1918."
+          }
+        }
+      ],
+      "publishedOn": "2026-12-03",
+      "record": {
+        "title": {
+          "it": "La replica di Maria Bernetic",
+          "en": "Maria Bernetic’s reply",
+          "sl": "Odgovor Marije Bernetič"
+        },
+        "sourceUrl": "https://documenti.camera.it/_dati/leg04/lavori/stenografici/sed0794/sed0794.pdf#page=7",
+        "body": {
+          "it": "A pagina 42345 il nome dell’oratrice segna il passaggio dalla decisione del governo alla proposta della deputata. Maria Bernetic chiede il riconoscimento reciproco dei diplomi agli insegnanti che hanno studiato oltre confine.",
+          "en": "On page 42345 the speaker’s name marks the change from the government’s decision to the deputy’s proposal. Maria Bernetic calls for mutual recognition of qualifications for teachers who studied across the border.",
+          "sl": "Na strani 42345 ime govornice označuje prehod od odločitve vlade k predlogu poslanke. Marija Bernetič se zavzema za vzajemno priznavanje diplom učiteljev, ki so se šolali čez mejo."
+        }
+      }
     }
   ]
 }
