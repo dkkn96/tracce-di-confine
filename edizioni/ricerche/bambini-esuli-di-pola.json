@@ -1,14 +1,14 @@
 {
   "id": "bambini-esuli-di-pola",
   "title": {
-    "it": "Lasciare Pola da bambini",
-    "en": "Leaving Pula (Pola) as children",
-    "sl": "Ko so kot otroci zapustili Pulj"
+    "it": "Bambini di Pola, figli dell’esodo",
+    "en": "Children of Pula (Pola), children of the exodus",
+    "sl": "Otroci iz Pulja, otroci eksodusa"
   },
   "intro": {
-    "it": "Quattro ricordi di bambini partiti da Pola tra il 1946 e il 1956: i libri di prima elementare di Silvio Zulle, l’album di Claudio Bronzin, la valigia della fotografia di Egea Haffner e la finestra del campo profughi di San Sabba ricordata da Lidia Bastianich. Le loro strade proseguirono verso Cagliari e Bolzano, Firenze, Trieste e gli Stati Uniti.",
-    "en": "Four memories of children who left Pola between 1946 and 1956: Silvio Zulle’s first-year schoolbooks, Claudio Bronzin’s album, the suitcase in Egea Haffner’s photograph and the San Sabba refugee-camp window remembered by Lidia Bastianich. Their routes continued to Cagliari and Bolzano, Florence, Trieste and the United States.",
-    "sl": "Štirje spomini otrok, ki so med letoma 1946 in 1956 zapustili Pulj: knjige za prvi razred Silvia Zulleja, album Claudia Bronzina, kovček na fotografiji Egee Haffner in okno begunskega taborišča v San Sabbi, ki se ga spominja Lidia Bastianich. Njihove poti so vodile v Cagliari in Bolzano, Firence, Trst in Združene države."
+    "it": "I ricordi dei bambini partiti da Pola affiorano in una cartella, in un album, in una fotografia. Giulio Marongiu rivede la città dal mare. Sergio Endrigo affida il ricordo a una canzone. Le loro testimonianze seguono le famiglie prima della partenza, nei primi alloggi e negli anni in cui ricominciarono altrove.",
+    "en": "The children who left Pula (Pola) remembered a schoolbag, an album and a photograph. Giulio Marongiu saw the city again from the sea. Sergio Endrigo put his memories into a song. Their accounts follow the families before they left, through their first temporary homes and into the years when they started over elsewhere.",
+    "sl": "Spomini otrok, ki so zapustili Pulj, se vračajo ob šolski torbi, albumu in fotografiji. Giulio Marongiu znova zagleda mesto z morja. Sergio Endrigo je spomin prelil v pesem. Njihova pričevanja spremljajo družine pred odhodom, v prvih začasnih bivališčih in v letih, ko so si drugje ustvarjale novo življenje."
   },
   "image": {
     "src": "assets/pola-porto-benedetti-stampa-1995.webp",
@@ -761,6 +761,163 @@
       }
     },
     {
+      "id": "giulio-marongiu",
+      "years": "1946–2025",
+      "placeId": "pola",
+      "people": [
+        "giulio-marongiu"
+      ],
+      "title": {
+        "it": "Giulio Marongiu, da Pola a Fertilia e ritorno",
+        "en": "Giulio Marongiu, from Pula (Pola) to Fertilia and back",
+        "sl": "Giulio Marongiu, iz Pulja v Fertilio in nazaj"
+      },
+      "paragraphs": [
+        {
+          "it": "Giulio Marongiu aveva otto anni quando lasciò Pola. Nella testimonianza resa al Quirinale nel 2025 ricordò la traversata sulla Toscana e la prima sistemazione a Venezia, nella caserma Nazario Sauro. La famiglia raggiunse poi la Sardegna. Prima di avere casa a Fertilia visse nel vecchio ospedale di Alghero.",
+          "en": "Giulio Marongiu was eight when he left Pula (Pola). At the Quirinale in 2025 he recalled sailing on the Toscana and the family’s first shelter in Venice, in the Nazario Sauro barracks. They then travelled to Sardinia and lived in Alghero’s old hospital before getting a home in Fertilia.",
+          "sl": "Giulio Marongiu je bil star osem let, ko je zapustil Pulj. V pričevanju v Kvirinalu leta 2025 se je spomnil plovbe na ladji Toscana in prvega zatočišča v Benetkah, v vojašnici Nazario Sauro. Družina je nato odšla na Sardinijo. Preden je dobila dom v Fertilii, je živela v stari bolnišnici v Algheru."
+        },
+        {
+          "it": "Nel 2023 Marongiu tornò a Pola con il figlio Federico sul Klizia. Dal mare riconobbe l’Arena e l’arsenale dove aveva lavorato il padre. Il documentario di Igor Biddau «Rotta 230°» segue il ritorno e lo accosta alla traversata dei pescherecci che nel 1948 portarono altre famiglie a Fertilia.",
+          "en": "In 2023 Marongiu returned to Pula (Pola) with his son Federico on the Klizia. From the sea he recognised the Arena and the arsenal where his father had worked. Igor Biddau’s documentary “Rotta 230°” follows the return voyage and sets it alongside the 1948 crossing in which fishing boats brought other families to Fertilia.",
+          "sl": "Leta 2023 se je Marongiu s sinom Federicom na ladji Klizia vrnil v Pulj. Z morja je prepoznal Areno in arzenal, kjer je delal njegov oče. Dokumentarni film Igorja Biddaua »Rotta 230°« spremlja vrnitev in jo postavi ob plovbo ribiških ladij, ki so leta 1948 v Fertilio prepeljale druge družine."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32"
+        ],
+        [
+          "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32",
+          "https://www.raiplay.it/programmi/rotta230ritornoallaterradeipadri"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Interventi nel Giorno del Ricordo 2025",
+          "url": "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32",
+          "by": {
+            "it": "Presidenza della Repubblica",
+            "en": "Office of the President of the Republic",
+            "sl": "Urad predsednika Republike"
+          },
+          "detail": {
+            "it": "Testimonianza in prima persona di Giulio Marongiu, pp. 31–32 a stampa (PDF pp. 32–33). Racconta l’imbarco sulla Toscana, il passaggio a Venezia, la Sardegna, Alghero, Fertilia e il ritorno sul Klizia. La testimonianza non indica l’anno assoluto della partenza da Pola.",
+            "en": "Giulio Marongiu’s first-person testimony, printed pp. 31–32 (PDF pp. 32–33). It recounts boarding the Toscana, the stop in Venice, Sardinia, Alghero, Fertilia and the return aboard the Klizia. The testimony does not give the departure year from Pula (Pola).",
+            "sl": "Pričevanje Giulia Marongiua v prvi osebi, tiskani str. 31–32 (str. 32–33 v PDF-ju). Opisuje vkrcanje na ladjo Toscana, postanek v Benetkah, Sardinijo, Alghero, Fertilio in vrnitev z ladjo Klizia. Pričevanje ne navaja točnega leta odhoda iz Pulja."
+          },
+          "date": {
+            "it": "10 febbraio 2025",
+            "en": "10 February 2025",
+            "sl": "10. februar 2025"
+          }
+        },
+        {
+          "title": "Rotta 230, ritorno alla terra dei padri",
+          "by": "RaiPlay · Igor Biddau",
+          "date": "2024",
+          "url": "https://www.raiplay.it/programmi/rotta230ritornoallaterradeipadri",
+          "detail": {
+            "it": "Scheda e visione del documentario sul viaggio del Klizia.",
+            "en": "Programme page and streaming for the documentary about the Klizia voyage.",
+            "sl": "Predstavitev in ogled dokumentarnega filma o plovbi Klizie."
+          }
+        }
+      ],
+      "extraRoutes": [
+        {
+          "href": "studi/rotte/index.html#giulio-marongiu-pola-fertilia",
+          "title": {
+            "it": "La rotta di Giulio e il ritorno sul Klizia",
+            "en": "Giulio’s route and the return aboard the Klizia",
+            "sl": "Giuliova pot in vrnitev na ladji Klizia"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sergio-endrigo",
+      "years": "1947–1969",
+      "placeId": "pola",
+      "people": [
+        "sergio-endrigo",
+        "claudio-bronzin"
+      ],
+      "title": {
+        "it": "Sergio Endrigo, i francobolli e la chitarra",
+        "en": "Sergio Endrigo, the stamps and the guitar",
+        "sl": "Sergio Endrigo, znamke in kitara"
+      },
+      "paragraphs": [
+        {
+          "it": "Sergio Endrigo aveva tredici anni quando partì da Pola con la madre nel febbraio 1947, secondo la biografia del Circolo Istria. Nel suo racconto autobiografico ricorda un’altra piccola partenza: prima di andare in collegio a Brindisi vendette i francobolli regalati da uno zio. Con il ricavato comprò una chitarra a Venezia.",
+          "en": "Sergio Endrigo was thirteen when he left Pula (Pola) with his mother in February 1947, according to the Circolo Istria biography. His own account recalls another departure. Before leaving for boarding school in Brindisi, he sold the stamps an uncle had given him and used the money to buy a guitar in Venice.",
+          "sl": "Po življenjepisu društva Circolo Istria je bil Sergio Endrigo star trinajst let, ko je februarja 1947 z materjo zapustil Pulj. V avtobiografskem zapisu se spominja še enega odhoda. Pred odhodom v internat v Brindisiju je prodal znamke, ki mu jih je podaril stric, in si z denarjem v Benetkah kupil kitaro."
+        },
+        {
+          "it": "L’anno della partenza divenne il titolo di una canzone. «1947» uscì nel 1969 sul lato B di «Sophia». Si può ascoltare la registrazione e tornare al ricordo autobiografico per seguire due momenti distinti: l’adolescenza dopo la partenza e il modo in cui Endrigo la rielaborò da adulto.",
+          "en": "The year of departure became the title of a song. “1947” came out in 1969 on the B-side of “Sophia”. The recording and the autobiographical account let us explore two moments: adolescence after leaving and the way Endrigo revisited those years as an adult.",
+          "sl": "Leto odhoda je postalo naslov pesmi. »1947« je leta 1969 izšla na drugi strani male plošče »Sophia«. Posnetek in avtobiografski zapis nam približata dve obdobji: mladost po odhodu in način, kako se je Endrigo k tistim letom vrnil kot odrasel."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.sergioendrigo.it/biografia.htm",
+          "https://storage.circoloistria.com/eccellency/sergio-endrigo/"
+        ],
+        [
+          "https://www.sergioendrigo.it/biografia.htm",
+          "https://www.youtube.com/watch?v=6yC0HivmdMY"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Biografia · Sergio Endrigo",
+          "url": "https://www.sergioendrigo.it/biografia.htm",
+          "by": "Sergio Endrigo · sito ufficiale",
+          "date": "Memoria autobiografica pubblicata online",
+          "detail": {
+            "it": "La pagina autobiografica indica nascita a Pola il 15 giugno 1933 e nomina Romeo e Claudia. Non è un certificato anagrafico.",
+            "en": "The autobiographical page gives 15 June 1933 as the birth date in Pula and names Romeo and Claudia. It is not a civil certificate.",
+            "sl": "Avtobiografska stran navaja rojstvo v Pulju 15. junija 1933 ter imeni Romea in Claudio. Ne gre za matično listino."
+          }
+        },
+        {
+          "title": "Sergio Endrigo · Circolo Istria",
+          "url": "https://storage.circoloistria.com/eccellency/sergio-endrigo/",
+          "by": "Circolo Istria",
+          "date": "Voce biografica online",
+          "detail": {
+            "it": "La biografia del Circolo Istria colloca nel febbraio 1947 la partenza di Endrigo da Pola con la madre e indica Brindisi e Venezia come successive tappe. Non specifica il giorno.",
+            "en": "Circolo Istria’s biography dates Endrigo’s departure from Pula with his mother to February 1947 and names Brindisi and Venice as subsequent destinations. It does not specify the day.",
+            "sl": "Biografija Circolo Istria postavlja Endrigov odhod iz Pulja z materjo v februar 1947 ter navaja Brindisi in Benetke kot naslednji postaji. Dneva ne določa."
+          }
+        },
+        {
+          "title": "1947 · Sergio Endrigo · WM Italy",
+          "url": "https://www.youtube.com/watch?v=6yC0HivmdMY",
+          "by": "WM Italy · Fonit Cetra Spa",
+          "date": "℗ 1969 · pubblicato su YouTube nel 2017",
+          "detail": {
+            "it": "Scheda di distribuzione ufficiale: WM Italy indica il fonogramma Fonit Cetra Spa ℗ 1969. Il collegamento consente l’ascolto, non autorizza il riuso della registrazione.",
+            "en": "Official distribution entry: WM Italy identifies the Fonit Cetra Spa ℗ 1969 recording. The link allows listening, not reuse of the recording.",
+            "sl": "Uradni distribucijski zapis: WM Italy navaja fonogram Fonit Cetra Spa ℗ 1969. Povezava omogoča poslušanje, ne pa ponovne uporabe posnetka."
+          }
+        }
+      ],
+      "extraRoutes": [
+        {
+          "href": "studi/pola-in-un-disco/index.html#disco-e-memoria-pubblica",
+          "title": {
+            "it": "Ascolta «1947» e leggi la storia del disco",
+            "en": "Listen to “1947” and read the story of the record",
+            "sl": "Poslušajte »1947« in preberite zgodbo plošče"
+          }
+        }
+      ]
+    },
+    {
       "id": "gorizia-2023",
       "years": "2021–2023",
       "placeId": "gorizia",
@@ -1361,5 +1518,10 @@
       "shareStudyImage": true
     }
   ],
-  "publishedOn": "2026-12-02"
+  "publishedOn": "2026-12-02",
+  "subtitle": {
+    "it": "Racconti d’infanzia, di partenze e di nuove vite",
+    "en": "Stories of childhood, departures and new lives",
+    "sl": "Pripovedi o otroštvu, odhodih in novih življenjih"
+  }
 }

@@ -35,8 +35,8 @@ img{display:block;max-width:100%}
 .brand,.foot-brand{display:inline-flex;align-items:center;gap:.75rem;color:var(--ink);text-decoration:none}
 .brand{min-height:44px;max-width:100%}
 .brand span{font-family:var(--serif);font-weight:600;letter-spacing:-.057em;font-size:clamp(1.55rem,2.1vw,2rem);line-height:1}
-.brand img{width:2.45rem;height:2.45rem}
-.brand-sub{padding-left:1.2rem;border-left:1px solid #c8c9b9;font-size:.74rem;line-height:1.18;color:var(--mute);letter-spacing:.015em}
+.brand img{width:2.45rem;height:2.45rem;flex:none}
+.brand-sub{max-width:11rem;padding-left:1.2rem;border-left:1px solid #c8c9b9;font-size:.74rem;line-height:1.18;color:var(--mute);letter-spacing:.015em}
 .header-inner nav{margin-left:auto;display:flex;align-items:stretch;flex-wrap:wrap;max-width:100%;gap:0 clamp(.5rem,2.4vw,2.5rem)}
 .header-inner nav a,.header-inner nav button{display:inline-flex;align-items:center;justify-content:center;gap:.48rem;min-height:44px;padding:.25rem .16rem;text-decoration:none;font-size:.95rem;font-weight:550;color:var(--ink);background:transparent}
 .header-inner nav .icon{color:#456257;width:1.08rem;height:1.08rem}
@@ -1192,6 +1192,10 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
 @media print{.edition-switch,.edition-note{display:none}}
 @media (max-width:560px){.header-inner nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 .25rem;padding:.1rem 0 .25rem}.header-inner nav a{justify-content:flex-start;min-width:0;min-height:42px;font-size:.88rem}}
 @media (max-width:354px){.header-inner nav a{font-size:.84rem}}
+@media (max-width:780px){
+  .header-inner .brand{max-width:calc(100% - 7rem);overflow-wrap:anywhere}
+  .header-inner .brand span{font-size:clamp(1.25rem,4vw,1.56rem);line-height:1.04}
+}
 @media (min-width:781px){.research-cards:has(>:nth-child(5)){grid-template-columns:repeat(3,minmax(0,1fr))}}
 .original-paragraph{border-inline-start:2px solid #aa8155;padding:.25rem 0 .25rem 1rem;margin:1.1rem 0;color:var(--ink)}.original-paragraph span{font-size:.76rem;letter-spacing:.045em;font-weight:650;color:var(--mute)}.original-paragraph p{margin:.4rem 0;line-height:1.6}.story-sharing [data-compare-italian][aria-pressed=true]{color:white;background:var(--forest)}
 

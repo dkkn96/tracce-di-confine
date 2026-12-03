@@ -142,7 +142,7 @@ function documentFor(id, person) {
   ].map(item=>"  "+item).join("\n");
   let page = html.replace('<html lang="it">','<html lang="it" data-story="'+escapeHtml(id)+'">')
     .replace('<meta charset="utf-8">','<meta charset="utf-8">\n  <base href="../../index.html">\n  <link rel="canonical" href="'+canonical+'">')
-    .replace(/^\s*<meta property="og:[^\n]*\n?/gm,"")
+    .replace(/^\s*<meta property="og:[^>]*>[ \t]*\n?/gm,"")
     .replace('  <meta name="viewport"',metadata+'\n  <meta name="viewport"')
     .replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="'+escapeHtml(person.teaser)+'">')
     .replace(/<title>[^<]*<\/title>/, '<title>'+escapeHtml(title)+'</title>')

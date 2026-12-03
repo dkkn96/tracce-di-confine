@@ -10,8 +10,8 @@
   const homeDataSource = loader.dataset.appHomeData || "";
   const refreshSource = loader.dataset.appRefresh || "";
   const fullLexicon = loader.dataset.appLexicon || "";
-  const sharedMoment = mode === "page" && document.getElementById(location.hash.slice(1))?.matches(".film-moments li");
-  const hasInitialRouteHash = Boolean(location.hash && location.hash !== "#contenuto" && !sharedMoment);
+  const isPageAnchor = mode === "page" && Boolean(document.getElementById(location.hash.slice(1)));
+  const hasInitialRouteHash = Boolean(location.hash && location.hash !== "#contenuto" && !isPageAnchor);
   const loaded = new Set();
   const pending = new Map();
   const preloaded = new Set();

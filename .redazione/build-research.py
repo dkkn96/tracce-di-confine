@@ -45,7 +45,7 @@ HOME = {
     "zara-in-fotografia": ("1945–1955", "Zara", "assets/zara-porta-terraferma-750.webp"),
     "operai-in-jugoslavia": ("1947–1952", "Monfalcone", "assets/adriatico-atlante-mobile.webp"),
     "versi-memorie-disegni": ("1884–1974", "Trieste, Pola e Boccavizza", "assets/pola-monumento-massimiliano-anteprima.webp"),
-    "bambini-esuli-di-pola": ("1945–1958", "Lasciare Pola da bambini", "assets/pola-porto-benedetti.jpg"),
+    "bambini-esuli-di-pola": ("1945–2025", "Bambini di Pola, figli dell’esodo", "assets/pola-porto-benedetti.jpg"),
     "una-piazza-due-stati": ("1906–2026", "Gorizia e Nova Gorica", "assets/gorizia-stazione.jpg"),
     "ospedale-franja": ("1918–1969", "Circhina", "assets/franja-pasice-2007-480.webp"),
     "buccari-nuvole-e-terremoti": ("1857–1992", "Buccari", "assets/buccari-nuvole-preview.webp"),
@@ -215,6 +215,7 @@ def write_ris_bibliography(data):
 
 def shell(data, content):
     slug, title, intro = data["id"],line(data["title"]),line(data["intro"])
+    subtitle = f'<p class="study-subtitle">{escape(line(data["subtitle"]))}</p>' if data.get("subtitle") else ""
     url = BASE+"studi/"+slug+"/"
     lesson_id = data.get("handoutChapter") or ("lezione" if data.get("lessonPack") else None)
     pack_class = " classroom-pack" if lesson_id else ""
@@ -300,7 +301,7 @@ def shell(data, content):
 <link rel="icon" href="../../assets/segno.svg" type="image/svg+xml"><link rel="stylesheet" href="../../stile.css"><link rel="stylesheet" href="../studi.css">{citation_tools}</head>
 <body><a class="skip" href="#contenuto">Vai al contenuto</a><header class="masthead"><div class="wrap header-inner"><a class="brand" href="../../index.html"><img src="../../assets/segno.svg" alt="" width="39" height="39"><span>Tracce di confine</span></a><span class="brand-sub">Atlante storico<br>dell’Adriatico orientale</span><nav aria-label="Navigazione principale">{links}</nav></div></header>
 <main class="wrap study-page{pack_class}" id="contenuto" tabindex="-1"><nav class="crumbs" aria-label="Posizione">{a("../index.html","Studi")}<span aria-hidden="true">/</span><span>{escape(title)}</span></nav>
-<header class="study-opening research-opening"><div><p class="micro overline">{escape(HOME[slug][0])}</p><h1>{escape(title)}</h1><p class="study-intro">{escape(intro)}</p>{print_button}</div>{figure}</header>
+<header class="study-opening research-opening"><div><p class="micro overline">{escape(HOME[slug][0])}</p><h1>{escape(title)}</h1>{subtitle}<p class="study-intro">{escape(intro)}</p>{print_button}</div>{figure}</header>
 {content}
 {citation}
 <footer class="study-footer">{a("../index.html#ricerche","Altri percorsi di ricerca")}{a("../../index.html#fonti","Fonti e bibliografia dell’atlante")}</footer></main>

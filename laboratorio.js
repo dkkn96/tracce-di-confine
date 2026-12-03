@@ -700,7 +700,8 @@ function route() {
       title = path.title;
     }
   }
-  document.title = (window.atlasEdition?.t(title) ?? title) + " · Tracce di confine";
+  const siteName = document.querySelector('meta[property="og:site_name"]').content;
+  document.title = target === "home-title" ? siteName : (window.atlasEdition?.t(title) ?? title) + " · " + siteName;
   window.atlasEdition?.apply(main);
   if (key === "cronologia") window.atlasEdition?.enableChronologySearch();
   else if (previous.split("/")[0] === "cronologia" && location.protocol !== "file:") {

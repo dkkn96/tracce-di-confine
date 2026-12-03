@@ -2,6 +2,7 @@
 
 (() => {
   const language = document.documentElement.lang;
+  const siteName = document.querySelector('meta[property="og:site_name"]')?.content || "Storie del confine orientale";
   const labels = {
     it:{copied:"Citazione copiata.",manual:"Seleziona e copia la citazione",subject:"Segnalazione su una fotografia",point:"Punto sulla fotografia (da sinistra, dall’alto)",selection:"Zona",message:"Segnalazione",copiedTime:"Minuto",accessed:"consultato il"},
     en:{copied:"Citation copied.",manual:"Select and copy the citation",subject:"Information about a photograph",point:"Point on the photograph (from the left, from the top)",selection:"Area",message:"Information",copiedTime:"Time",accessed:"accessed"},
@@ -172,7 +173,7 @@
       const now = new Date();
       const date = [now.getFullYear(),String(now.getMonth()+1).padStart(2,"0"),String(now.getDate()).padStart(2,"0")].join("-");
       const quoted = language === "sl" ? "»" + title + "«" : "“" + title + "”";
-      return [quoted, "Tracce di confine", labels.accessed + " " + date, address].join(", ");
+      return [quoted, siteName, labels.accessed + " " + date, address].join(", ");
     }
     if (button.hasAttribute("data-study-cite")) {
       const figure = button.closest("figure");
@@ -183,7 +184,7 @@
       const source = [title, button.dataset.sourceDate].filter(Boolean).join(" · ");
       const study = document.querySelector("main h1").textContent;
       return [source, figure.querySelector("[data-original-source]").href,
-        [study, chapter, "Tracce di confine"].join(" · "), address.href].join("\n");
+        [study, chapter, siteName].join(" · "), address.href].join("\n");
     }
     if (button.hasAttribute("data-document-cite")) {
       const detail = button.closest("article");
@@ -191,7 +192,7 @@
       const side = detail.querySelector(".document-page-switch [aria-current]")?.textContent;
       const passage = detail.querySelector(".source-lines blockquote")?.textContent;
       const reference = [...detail.querySelectorAll(".document-provenance dd")].slice(0,2).map(node=>node.textContent);
-      return [reference[0],heading,side,reference[1],passage && "«" + passage + "»","Tracce di confine",button.dataset.address].filter(Boolean).join(" · ");
+      return [reference[0],heading,side,reference[1],passage && "«" + passage + "»",siteName,button.dataset.address].filter(Boolean).join(" · ");
     }
     const row = button.closest("li");
     const page = document.querySelector("link[rel=canonical]")?.href || document.querySelector('meta[property="og:url"]').content;
@@ -205,13 +206,13 @@
       const credit = reader.querySelector("figcaption span, p").textContent.trim();
       const timestamp = row.querySelector("time").textContent;
       return [title, credit, inlineMoment.querySelector("span").textContent,
-        labels.copiedTime + " " + timestamp, "Tracce di confine", url.href].join(" · ");
+        labels.copiedTime + " " + timestamp, siteName, url.href].join(" · ");
     }
     url.searchParams.set("t", String(seconds));
     url.hash = "passaggio-" + seconds;
     const title = document.querySelector("main h1").textContent;
     const segment = row.querySelector("[data-play-from] span:not(.sr-only)")?.textContent;
-    return [title,button.dataset.credit,segment,labels.copiedTime + " " + row.querySelector("time").textContent,"Tracce di confine",url.href].filter(Boolean).join(" · ");
+    return [title,button.dataset.credit,segment,labels.copiedTime + " " + row.querySelector("time").textContent,siteName,url.href].filter(Boolean).join(" · ");
   }
   async function copyText(button, text, copied, manual) {
     let status = button.nextElementSibling;

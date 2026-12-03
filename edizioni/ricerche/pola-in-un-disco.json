@@ -1119,14 +1119,14 @@
           }
         },
         {
-          "title": "Francesco, Sergio & Vito",
-          "by": "Bieco blu · Wikimedia Commons",
-          "date": "1999",
-          "url": "https://commons.wikimedia.org/wiki/File:Francesco,_Sergio_%26_Vito.JPG",
+          "title": "Sergio Endrigo · Radiocorriere TV, n. 8",
+          "by": "Radiocorriere TV · Wikimedia Commons",
+          "date": "1970",
+          "url": "https://commons.wikimedia.org/wiki/File:Sergio_Endrigo_70.jpg",
           "detail": {
-            "it": "Sergio Endrigo, Francesco Di Giacomo e Vito Vita a Recanati, agosto 1999. Fotografia pubblicata da Bieco blu, che l’ha dedicata al pubblico dominio.",
-            "en": "Sergio Endrigo, Francesco Di Giacomo and Vito Vita in Recanati, August 1999. Bieco blu published the photograph and dedicated it to the public domain.",
-            "sl": "Sergio Endrigo, Francesco Di Giacomo in Vito Vita v Recanatiju avgusta 1999. Fotografijo je objavil uporabnik Bieco blu in jo predal v javno domeno."
+            "it": "Sergio Endrigo in una fotografia pubblicata dal Radiocorriere TV del 22 febbraio 1970, anno XLVII, n. 8. Autore non identificato.",
+            "en": "Sergio Endrigo in a photograph published in Radiocorriere TV on 22 February 1970, year XLVII, no. 8. Photographer unidentified.",
+            "sl": "Sergio Endrigo na fotografiji, objavljeni v reviji Radiocorriere TV 22. februarja 1970, letnik XLVII, št. 8. Fotograf ni identificiran."
           }
         },
         {
@@ -1169,39 +1169,39 @@
     }
   ],
   "image": {
-    "src": "assets/endrigo-recanati-1999.jpg",
-    "width": 646,
-    "height": 431,
+    "src": "assets/endrigo-radiocorriere-1970.jpg",
+    "width": 945,
+    "height": 653,
     "preview": {
-      "src": "assets/endrigo-recanati-1999-preview.webp",
-      "width": 420,
-      "height": 280
+      "src": "assets/endrigo-radiocorriere-1970-preview.webp",
+      "width": 520,
+      "height": 359
     },
-    "shareSrc": "assets/endrigo-recanati-1999.jpg",
+    "shareSrc": "assets/endrigo-radiocorriere-1970.jpg",
     "shareAlt": {
-      "it": "Tre musicisti posano insieme a Recanati, prima di una serata dedicata a Giacomo Leopardi.",
-      "en": "Three musicians pose together in Recanati before an evening performance dedicated to Giacomo Leopardi.",
-      "sl": "Trije glasbeniki v Recanatiju pred večerno prireditvijo, posvečeno Giacomu Leopardiju."
+      "it": "Ritratto in bianco e nero di Sergio Endrigo, seduto su una panchina.",
+      "en": "Black-and-white portrait of Sergio Endrigo sitting on a bench.",
+      "sl": "Črno-beli portret Sergia Endriga, ki sedi na klopi."
     },
     "alt": {
-      "it": "Tre musicisti posano insieme a Recanati, prima di una serata dedicata a Giacomo Leopardi.",
-      "en": "Three musicians pose together in Recanati before an evening performance dedicated to Giacomo Leopardi.",
-      "sl": "Trije glasbeniki v Recanatiju pred večerno prireditvijo, posvečeno Giacomu Leopardiju."
+      "it": "Ritratto in bianco e nero di Sergio Endrigo, seduto su una panchina.",
+      "en": "Black-and-white portrait of Sergio Endrigo sitting on a bench.",
+      "sl": "Črno-beli portret Sergia Endriga, ki sedi na klopi."
     },
     "title": {
-      "it": "Endrigo a Recanati, agosto 1999",
-      "en": "Endrigo in Recanati, August 1999",
-      "sl": "Endrigo v Recanatiju avgusta 1999"
+      "it": "Sergio Endrigo nel Radiocorriere TV",
+      "en": "Sergio Endrigo in Radiocorriere TV",
+      "sl": "Sergio Endrigo v reviji Radiocorriere TV"
     },
     "credit": {
-      "it": "Sergio Endrigo, Francesco Di Giacomo e Vito Vita a Recanati, agosto 1999. Fotografia pubblicata da Bieco blu, che l’ha dedicata al pubblico dominio.",
-      "en": "Sergio Endrigo, Francesco Di Giacomo and Vito Vita in Recanati, August 1999. Bieco blu published the photograph and dedicated it to the public domain.",
-      "sl": "Sergio Endrigo, Francesco Di Giacomo in Vito Vita v Recanatiju avgusta 1999. Fotografijo je objavil uporabnik Bieco blu in jo predal v javno domeno."
+      "it": "Sergio Endrigo in una fotografia pubblicata dal Radiocorriere TV del 22 febbraio 1970, anno XLVII, n. 8. Autore non identificato.",
+      "en": "Sergio Endrigo in a photograph published in Radiocorriere TV on 22 February 1970, year XLVII, no. 8. Photographer unidentified.",
+      "sl": "Sergio Endrigo na fotografiji, objavljeni v reviji Radiocorriere TV 22. februarja 1970, letnik XLVII, št. 8. Fotograf ni identificiran."
     },
-    "creator": "Bieco blu",
-    "url": "https://commons.wikimedia.org/wiki/File:Francesco,_Sergio_%26_Vito.JPG",
-    "license": "PD-author",
-    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Francesco,_Sergio_%26_Vito.JPG#Licensing"
+    "creator": "Radiocorriere TV · Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Sergio_Endrigo_70.jpg",
+    "license": "PD-Italy · PD-1996",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Sergio_Endrigo_70.jpg#Licensing"
   },
   "publishedOn": "2026-12-02"
 }

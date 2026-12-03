@@ -348,7 +348,7 @@ function paintStoryPlace(id, scale = "adriatico") {
   selection.innerHTML = `<p class="micro overline">${escapeText(place.region)}</p>
     <h2 tabindex="-1" id="selection-title">${isPola ? "Le storie di Pola" : escapeText(storyPlaces[id].label)}</h2>
     <p class="selection-intro">${isPola ? "Silvio Zulle portò con sé i libri di scuola. Claudio Bronzin conservò un album della città. Le loro storie aprono il percorso che segue anche Egea Haffner e Lidia Bastianich. Altre voci raccontano Vergarolla e la vita di chi rimase a Pola." : escapeText(place.intro || place.name + ". Scegli una storia per approfondire questo luogo.")}</p>
-    ${isPola ? '<a class="text-action" href="studi/bambini-esuli-di-pola/index.html">Lasciare Pola da bambini ' + icon("right") + '</a>' : ""}
+    ${isPola ? '<a class="text-action" href="studi/bambini-esuli-di-pola/index.html">Bambini di Pola, figli dell’esodo ' + icon("right") + '</a>' : ""}
     ${isPola ? '<a class="text-action" href="dossier/vergarolla/index.html">Il dossier su Vergarolla ' + icon("right") + '</a>' : ""}
     ${visible ? '<ul class="selected-stories">' + visible + '</ul>' : ""}${additional}${guideLinks}
     <a class="text-action" href="luoghi/${encodeURIComponent(id)}/index.html">Scheda del luogo ${icon("right")}</a>
@@ -494,7 +494,7 @@ function publicSite() {
 
 async function shareStory(button) {
   const personId = button.dataset.shareStory;
-  const title = people[personId].name + " · Tracce di confine";
+  const title = people[personId].name + " · " + document.querySelector('meta[property="og:site_name"]').content;
   const url = new URL("persone/" + personId + "/", publicSite()).href;
   const parent = button.closest(".story-sharing");
   const status = parent.querySelector("[role=status]");

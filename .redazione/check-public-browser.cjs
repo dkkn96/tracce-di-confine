@@ -22,6 +22,7 @@ const CHROME = process.env.CHROME_BIN || '/usr/bin/google-chrome';
 const EXPECTED_PLAYWRIGHT = '1.62.1';
 const WIDTHS = [320, 375, 768, 1024, 1440];
 const LANGS = ['it', 'en', 'sl'];
+const SITE_NAMES = {it:'Storie del confine orientale',en:'Stories from the Eastern Borderlands',sl:'Zgodbe z vzhodne meje'};
 const ROUTES = {
   it: {
     home: '/index.html',
@@ -301,6 +302,8 @@ async function checkJourney(browser, lang, javascriptEnabled) {
   instrument(page);
   try {
     await open(page, ROUTES[lang].home);
+    assert.equal(await page.locator('.brand span').innerText(), SITE_NAMES[lang]);
+    assert.equal(await page.locator('meta[property="og:site_name"]').getAttribute('content'), SITE_NAMES[lang]);
     let link;
     if (javascriptEnabled) {
       await mainReady(page, true);
@@ -313,6 +316,10 @@ async function checkJourney(browser, lang, javascriptEnabled) {
     assert.equal(routeKey(new URL(resolved).pathname), routeKey(ROUTES[lang].study), `${lang} home link points to ${resolved}`);
     await link.click();
     await assertRoute(page, ROUTES[lang].study, `${lang} home → studio (${javascriptEnabled ? 'JS' : 'no JS'})`);
+    for (const person of ['giulio-marongiu', 'sergio-endrigo']) {
+      const chapter = page.locator('#' + person);
+      assert.equal(await chapter.locator(`nav a[href*="persone/${person}/"]`).count(), 1);
+    }
     const readingURL = await checkNamesAndReadingLink(page, lang);
     assert.deepEqual(network.external, [], `${lang} journey made external requests: ${network.external.join(', ')}`);
     return `${ROUTES[lang].home} → ${ROUTES[lang].study} → ${readingURL}`;
@@ -1924,7 +1931,7 @@ async function checkStaticPlaceJourney(browser, lang) {
     await places.filter({has:page.locator('strong', {hasText:names[lang]})}).click();
     await assertRoute(page, root + 'luoghi/breginj/index.html', 'Place detail without JavaScript');
     assert.equal((await page.locator('main h1').innerText()).trim(), names[lang]);
-    assert.equal(await page.title(), names[lang] + ' · Tracce di confine');
+    assert.equal(await page.title(), names[lang] + ' · ' + SITE_NAMES[lang]);
     assert.equal(await page.locator('meta[property="og:title"]').getAttribute('content'), await page.title());
     await assertNoHorizontalOverflow(page, 'Place page', 375);
     await page.locator('.place-related-stories summary').click();

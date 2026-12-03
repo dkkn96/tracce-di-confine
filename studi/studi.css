@@ -434,3 +434,8 @@
   .paragraph-citation[aria-expanded="true"] { background: transparent; color: inherit; }
   .paragraph-citation { min-height: 0; min-width: 0; }
 }
+.study-subtitle {
+  color: var(--green);
+  font: italic 500 clamp(1.25rem, 2.8vw, 1.8rem)/1.25 var(--serif);
+  margin: .55rem 0 1.1rem;
+}

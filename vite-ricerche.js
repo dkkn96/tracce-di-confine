@@ -605,6 +605,14 @@ const researchConnections = {
       "title": "La finestra del campo profughi"
     },
     {
+      "href": "studi/bambini-esuli-di-pola/index.html#giulio-marongiu",
+      "title": "Giulio Marongiu, da Pola a Fertilia e ritorno"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#sergio-endrigo",
+      "title": "Sergio Endrigo, i francobolli e la chitarra"
+    },
+    {
       "href": "studi/rotte/index.html#giulio-marongiu-pola-fertilia",
       "title": "Da Pola a Fertilia, il ritorno sul Klizia"
     },
@@ -711,6 +719,10 @@ const researchConnections = {
       "title": "Claudio Bronzin, dal pontile al banco di Firenze"
     },
     {
+      "href": "studi/bambini-esuli-di-pola/index.html#sergio-endrigo",
+      "title": "Sergio Endrigo, i francobolli e la chitarra"
+    },
+    {
       "href": "studi/pola-in-un-disco/index.html#pola-infanzia",
       "title": "Nato a Pola, ricordato da un compagno"
     },
@@ -737,6 +749,50 @@ const researchConnections = {
     {
       "href": "studi/bambini-esuli-di-pola/index.html#gorizia-2023",
       "title": "Da un ricettario a un incontro a Gorizia"
+    }
+  ],
+  "vite/giulio-marongiu": [
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#giulio-marongiu",
+      "title": "Giulio Marongiu, da Pola a Fertilia e ritorno"
+    },
+    {
+      "href": "studi/rotte/index.html#giulio-marongiu-pola-fertilia",
+      "title": "Da Pola a Fertilia, il ritorno sul Klizia"
+    },
+    {
+      "href": "studi/rotte/index.html#fertilia-case-officine-e-terra",
+      "title": "Case, officine e campi a Fertilia"
+    }
+  ],
+  "vite/sergio-endrigo": [
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#sergio-endrigo",
+      "title": "Sergio Endrigo, i francobolli e la chitarra"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#pola-infanzia",
+      "title": "Nato a Pola, ricordato da un compagno"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#anno-che-diventa-titolo",
+      "title": "La partenza da Pola nel febbraio 1947"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#venezia-grado-brindisi",
+      "title": "Francobolli, una chitarra e il collegio"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#disco-e-memoria-pubblica",
+      "title": "Il ritorno, il 45 giri e la memoria pubblica di Pola"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#ascoltare-1947",
+      "title": "Ascoltare «1947» dalla banchina di Pola"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#due-voci-a-spalato",
+      "title": "Due voci per una canzone a Spalato"
     }
   ],
   "vite/rudolf-leban": [
@@ -1081,16 +1137,6 @@ const researchConnections = {
     {
       "href": "studi/rotte/index.html#nastri-tra-trieste-e-adelaide",
       "title": "Una lettera per via aerea, una bobina per mare"
-    }
-  ],
-  "vite/giulio-marongiu": [
-    {
-      "href": "studi/rotte/index.html#giulio-marongiu-pola-fertilia",
-      "title": "Da Pola a Fertilia, il ritorno sul Klizia"
-    },
-    {
-      "href": "studi/rotte/index.html#fertilia-case-officine-e-terra",
-      "title": "Case, officine e campi a Fertilia"
     }
   ],
   "vite/ana-slavec": [
@@ -1775,32 +1821,6 @@ const researchConnections = {
       "title": "Ida racconta il provino di Berlino"
     }
   ],
-  "vite/sergio-endrigo": [
-    {
-      "href": "studi/pola-in-un-disco/index.html#pola-infanzia",
-      "title": "Nato a Pola, ricordato da un compagno"
-    },
-    {
-      "href": "studi/pola-in-un-disco/index.html#anno-che-diventa-titolo",
-      "title": "La partenza da Pola nel febbraio 1947"
-    },
-    {
-      "href": "studi/pola-in-un-disco/index.html#venezia-grado-brindisi",
-      "title": "Francobolli, una chitarra e il collegio"
-    },
-    {
-      "href": "studi/pola-in-un-disco/index.html#disco-e-memoria-pubblica",
-      "title": "Il ritorno, il 45 giri e la memoria pubblica di Pola"
-    },
-    {
-      "href": "studi/pola-in-un-disco/index.html#ascoltare-1947",
-      "title": "Ascoltare «1947» dalla banchina di Pola"
-    },
-    {
-      "href": "studi/pola-in-un-disco/index.html#due-voci-a-spalato",
-      "title": "Due voci per una canzone a Spalato"
-    }
-  ],
   "luoghi/split": [
     {
       "href": "studi/pola-in-un-disco/index.html#due-voci-a-spalato",
@@ -2447,7 +2467,7 @@ const placeStudyGuides = {
       "href": "studi/wagna/index.html#il-treno-dei-furlani"
     },
     {
-      "title": "Lasciare Pola da bambini",
+      "title": "Bambini di Pola, figli dell’esodo",
       "href": "studi/bambini-esuli-di-pola/index.html#gorizia-2023"
     },
     {
@@ -2633,7 +2653,7 @@ const placeStudyGuides = {
       "href": "studi/pola-buenos-aires/index.html#la-lettrice"
     },
     {
-      "title": "Lasciare Pola da bambini",
+      "title": "Bambini di Pola, figli dell’esodo",
       "href": "studi/bambini-esuli-di-pola/index.html#silvio-zulle"
     },
     {
@@ -5239,6 +5259,54 @@ const researchDocuments = [
     "origin": "Il titolo attribuisce a Bastianich due anni in un campo profughi a Trieste; l’anteprima accessibile dice che era profuga in città a dieci anni. Il resto dell’articolo è riservato agli abbonati.",
     "link": "Apri la fonte"
   },
+  "ricerca-8e4bb51986ac70": {
+    "title": "Interventi nel Giorno del Ricordo 2025",
+    "url": "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32",
+    "by": "Presidenza della Repubblica",
+    "date": "10 febbraio 2025",
+    "origin": "Testimonianza in prima persona di Giulio Marongiu, pp. 31–32 a stampa (PDF pp. 32–33). Racconta l’imbarco sulla Toscana, il passaggio a Venezia, la Sardegna, Alghero, Fertilia e il ritorno sul Klizia. La testimonianza non indica l’anno assoluto della partenza da Pola.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-172d2e46cc2d46": {
+    "title": "Rotta 230, ritorno alla terra dei padri",
+    "url": "https://www.raiplay.it/programmi/rotta230ritornoallaterradeipadri",
+    "by": "RaiPlay · Igor Biddau",
+    "date": "2024",
+    "origin": "Scheda e visione del documentario sul viaggio del Klizia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2d492070b9d28f": {
+    "title": "Biografia · Sergio Endrigo",
+    "url": "https://www.sergioendrigo.it/biografia.htm",
+    "by": "Sergio Endrigo · sito ufficiale",
+    "date": "Memoria autobiografica pubblicata online",
+    "origin": "Fonte personale su nascita, adolescenza, trasferimento, Grado e Brindisi; da leggere come ricordo autobiografico, non come registro contemporaneo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-37a1dfdb3f46e5": {
+    "title": "Sergio Endrigo · Circolo Istria",
+    "url": "https://storage.circoloistria.com/eccellency/sergio-endrigo/",
+    "by": "Circolo Istria",
+    "date": "Voce biografica online",
+    "origin": "Fonte biografica istriana: indica la partenza da Pola con la madre nel febbraio 1947 e le tappe di Brindisi e Venezia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7df7860015e2fc": {
+    "title": "1947 · Sergio Endrigo · WM Italy",
+    "url": "https://www.youtube.com/watch?v=6yC0HivmdMY",
+    "by": "WM Italy · Fonit Cetra Spa",
+    "date": "℗ 1969 · pubblicato su YouTube nel 2017",
+    "origin": "Scheda di distribuzione ufficiale: WM Italy indica il fonogramma Fonit Cetra Spa ℗ 1969. Il collegamento consente l’ascolto, non autorizza il riuso della registrazione.",
+    "link": "Apri la fonte",
+    "player": {
+      "title": "1947 · Sergio Endrigo",
+      "credit": "WM Italy · Fonit Cetra Spa ℗ 1969",
+      "audioOnly": true,
+      "url": "https://www.youtube-nocookie.com/embed/6yC0HivmdMY?playsinline=1&rel=0",
+      "chapters": []
+    }
+  },
   "ricerca-ee8e976e835b25": {
     "title": "Concorso nazionale «10 febbraio» 2020–2021. Elenco scuole vincitrici",
     "url": "https://scuolaeconfineorientale.it/2021/premiati2021.php",
@@ -6754,15 +6822,6 @@ const researchDocuments = [
     "date": "Qualestoria, 1, giugno 2007 · p. 25, nota 18",
     "origin": "Kalc cita l’annuncio da Adelaide del 4 luglio 1963 e spiega che i ritardi postali potevano invertire l’ordine di arrivo delle registrazioni.",
     "link": "Apri la fonte"
-  },
-  "ricerca-8e4bb51986ac70": {
-    "title": "Interventi nel Giorno del Ricordo 2025",
-    "url": "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32",
-    "by": "Presidenza della Repubblica",
-    "date": "10 febbraio 2025",
-    "origin": "Testimonianza in prima persona di Giulio Marongiu, pp. 31–32 a stampa (PDF pp. 32–33). Racconta l’imbarco sulla Toscana, il passaggio a Venezia, la Sardegna, Alghero, Fertilia e il ritorno sul Klizia. La testimonianza non indica l’anno assoluto della partenza da Pola.",
-    "link": "Apri la fonte",
-    "localizedBy": true
   },
   "ricerca-06f9a831db344a": {
     "title": "Celebrazione del “Giorno del Ricordo”",
@@ -10337,14 +10396,6 @@ const researchDocuments = [
     "link": "Apri la fonte",
     "localizedBy": true
   },
-  "ricerca-2d492070b9d28f": {
-    "title": "Biografia · Sergio Endrigo",
-    "url": "https://www.sergioendrigo.it/biografia.htm",
-    "by": "Sergio Endrigo · sito ufficiale",
-    "date": "Memoria autobiografica pubblicata online",
-    "origin": "Fonte personale su nascita, adolescenza, trasferimento, Grado e Brindisi; da leggere come ricordo autobiografico, non come registro contemporaneo.",
-    "link": "Apri la fonte"
-  },
   "ricerca-4324151705a206": {
     "title": "Io, testimone della Strage di Vergarolla · Istriani e Fiorentini",
     "url": "https://lafirenzechevorrei.it/wp-content/uploads/2026/03/LFCV_2026_Istriani_e_Fiorentini_BOOK.pdf#page=7",
@@ -10359,14 +10410,6 @@ const researchDocuments = [
     "by": "Istrapedia · Istarska enciklopedija",
     "date": "Voce enciclopedica online",
     "origin": "Fonte regionale croata per la ricezione pubblica a Pola e il tributo del 2012.",
-    "link": "Apri la fonte"
-  },
-  "ricerca-37a1dfdb3f46e5": {
-    "title": "Sergio Endrigo · Circolo Istria",
-    "url": "https://storage.circoloistria.com/eccellency/sergio-endrigo/",
-    "by": "Circolo Istria",
-    "date": "Voce biografica online",
-    "origin": "Fonte biografica istriana: indica la partenza da Pola con la madre nel febbraio 1947 e le tappe di Brindisi e Venezia.",
     "link": "Apri la fonte"
   },
   "ricerca-536789135e8c4d": {
@@ -10411,21 +10454,6 @@ const researchDocuments = [
     "date": "1969",
     "origin": "Scheda il singolo Cetra SP 1403 con «Sophia» sul lato A e «1947» sul lato B.",
     "link": "Apri la fonte"
-  },
-  "ricerca-7df7860015e2fc": {
-    "title": "1947 · Sergio Endrigo · WM Italy",
-    "url": "https://www.youtube.com/watch?v=6yC0HivmdMY",
-    "by": "WM Italy · Fonit Cetra Spa",
-    "date": "℗ 1969 · pubblicato su YouTube nel 2017",
-    "origin": "Scheda di distribuzione ufficiale: WM Italy indica il fonogramma Fonit Cetra Spa ℗ 1969. Il collegamento consente l’ascolto, non autorizza il riuso della registrazione.",
-    "link": "Apri la fonte",
-    "player": {
-      "title": "1947 · Sergio Endrigo",
-      "credit": "WM Italy · Fonit Cetra Spa ℗ 1969",
-      "audioOnly": true,
-      "url": "https://www.youtube-nocookie.com/embed/6yC0HivmdMY?playsinline=1&rel=0",
-      "chapters": []
-    }
   },
   "ricerca-a06d2884a6a2aa": {
     "title": "Izmjena Odluke o određivanju imena ulica i trgova · Grad Pula",
@@ -10523,12 +10551,12 @@ const researchDocuments = [
     "origin": "Registrazione distribuita dal titolare per il catalogo dei festival spalatini.",
     "link": "Apri la fonte"
   },
-  "ricerca-048a1a2059c92e": {
-    "title": "Francesco, Sergio & Vito",
-    "url": "https://commons.wikimedia.org/wiki/File:Francesco,_Sergio_%26_Vito.JPG",
-    "by": "Bieco blu · Wikimedia Commons",
-    "date": "1999",
-    "origin": "Sergio Endrigo, Francesco Di Giacomo e Vito Vita a Recanati, agosto 1999. Fotografia pubblicata da Bieco blu, che l’ha dedicata al pubblico dominio.",
+  "ricerca-3e6a492fd89c81": {
+    "title": "Sergio Endrigo · Radiocorriere TV, n. 8",
+    "url": "https://commons.wikimedia.org/wiki/File:Sergio_Endrigo_70.jpg",
+    "by": "Radiocorriere TV · Wikimedia Commons",
+    "date": "1970",
+    "origin": "Sergio Endrigo in una fotografia pubblicata dal Radiocorriere TV del 22 febbraio 1970, anno XLVII, n. 8. Autore non identificato.",
     "link": "Apri la fonte"
   },
   "ricerca-1a6d45017c1eed": {
@@ -18027,8 +18055,8 @@ const researchDocuments = [
     },
     "playerSource": "ricerca-7df7860015e2fc",
     "shareImage": {
-      "src": "assets/endrigo-recanati-1999.jpg",
-      "alt": "Tre musicisti posano insieme a Recanati, prima di una serata dedicata a Giacomo Leopardi."
+      "src": "assets/endrigo-radiocorriere-1970.jpg",
+      "alt": "Ritratto in bianco e nero di Sergio Endrigo, seduto su una panchina."
     },
     "plateId": "studio-pola-in-un-disco"
   },
@@ -20539,19 +20567,19 @@ const researchDocuments = [
     }
   },
   "studio-pola-in-un-disco": {
-    "src": "assets/endrigo-recanati-1999.jpg",
-    "width": 646,
-    "height": 431,
-    "url": "https://commons.wikimedia.org/wiki/File:Francesco,_Sergio_%26_Vito.JPG",
-    "title": "Endrigo a Recanati, agosto 1999",
-    "alt": "Tre musicisti posano insieme a Recanati, prima di una serata dedicata a Giacomo Leopardi.",
-    "caption": "Sergio Endrigo, Francesco Di Giacomo e Vito Vita a Recanati, agosto 1999. Fotografia pubblicata da Bieco blu, che l’ha dedicata al pubblico dominio.",
-    "credit": "Bieco blu",
-    "sourceId": "ricerca-048a1a2059c92e",
+    "src": "assets/endrigo-radiocorriere-1970.jpg",
+    "width": 945,
+    "height": 653,
+    "url": "https://commons.wikimedia.org/wiki/File:Sergio_Endrigo_70.jpg",
+    "title": "Sergio Endrigo nel Radiocorriere TV",
+    "alt": "Ritratto in bianco e nero di Sergio Endrigo, seduto su una panchina.",
+    "caption": "Sergio Endrigo in una fotografia pubblicata dal Radiocorriere TV del 22 febbraio 1970, anno XLVII, n. 8. Autore non identificato.",
+    "credit": "Radiocorriere TV · Wikimedia Commons",
+    "sourceId": "ricerca-3e6a492fd89c81",
     "nativeZoom": true,
     "license": {
-      "label": "PD-author",
-      "url": "https://commons.wikimedia.org/wiki/File:Francesco,_Sergio_%26_Vito.JPG#Licensing"
+      "label": "PD-Italy · PD-1996",
+      "url": "https://commons.wikimedia.org/wiki/File:Sergio_Endrigo_70.jpg#Licensing"
     }
   },
   "studio-pola-in-un-disco-disco-e-memoria-pubblica": {

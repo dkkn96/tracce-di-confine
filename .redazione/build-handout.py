@@ -608,6 +608,10 @@ def render_handout(
     student_sheet: bool = False,
 ) -> tuple[str, str, str]:
     labels = COPY[locale]
+    site_name = next((node.attrs.get("content") for node in doc.find_all("meta")
+                      if node.attrs.get("property") == "og:site_name"), None)
+    if not site_name:
+        raise ValueError(f"No atlas name found in {page}")
     main = doc.first("main", "study-page")
     if not main:
         raise ValueError(f"No main.study-page found in {page}")
@@ -699,14 +703,17 @@ def render_handout(
   .chapter .licensed-image img{{width:auto;max-width:100%;max-height:86mm;margin:0 auto}}
   .chapter .licensed-image figcaption{{font-size:8pt;line-height:1.35}}
   .chapter .text-excerpt{{display:block}} .chapter .text-excerpt img{{width:100%;max-height:none}}
-  .full-pack .chapter{{margin:4mm 0}}
+  .full-pack main{{margin-top:3mm}}
+  .full-pack .chapter{{margin:3mm 0}}
+  .full-pack .chapter>p{{line-height:1.4}}
+  .full-pack .media{{margin:3mm 0 0;padding-bottom:0;border-bottom:0}}
   .print-rights{{display:block;margin:1mm 0 0;font:8pt/1.35 Arial,sans-serif}}
   .credits,.footer{{display:none}}
   .masthead .online:after{{content:" · " attr(href);font:7.5pt Arial,sans-serif;overflow-wrap:anywhere}}
   .student-sheet .worksheet-fields li{{min-height:17mm}} .student-sheet .worksheet-fields+ol{{break-before:page}}
 }}
 </style></head><body class="{'student-sheet' if student_sheet else 'full-pack'}"><div class="page">
-<header class="masthead"><div><p class="brand">Tracce di confine · {html.escape(locale_name)}</p><p class="edition">{html.escape(period or labels["study"])}</p><h1>{html.escape(title)}</h1>{intro_markup}{online}{print_rights}</div>{cover}</header>
+<header class="masthead"><div><p class="brand">{html.escape(site_name)} · {html.escape(locale_name)}</p><p class="edition">{html.escape(period or labels["study"])}</p><h1>{html.escape(title)}</h1>{intro_markup}{online}{print_rights}</div>{cover}</header>
 {toc_markup}
 <main>{stops_html}{"".join(chapters_html)}{media_html}{credits_markup}</main>
 {footer_markup}

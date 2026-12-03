@@ -19,11 +19,23 @@ SITE = Path(__file__).resolve().parents[1]
 NAMES = PlaceNames(SITE)
 PUBLIC = 'https://dkkn96.github.io/tracce-di-confine/'
 LANGS = {'it':'Italiano', 'sl':'Slovenščina', 'en':'English'}
+SITE_NAME = {
+    'it': 'Storie del confine orientale',
+    'en': 'Stories from the Eastern Borderlands',
+    'sl': 'Zgodbe z vzhodne meje',
+}
+SITE_SUBTITLE = {
+    'it': 'Luoghi, vicende e testimonianze',
+    'en': 'Places, events and testimonies',
+    'sl': 'Kraji, dogodki in pričevanja',
+}
 FOOTER = {
     'sl':'Slovenska izdaja je prevedena iz italijanščine s pomočjo strojnega prevajanja. Citati, izvirni dokumenti in posnetki so v jeziku vira.',
     'en':'This edition was translated from Italian with machine assistance. Quotations, original documents and recordings retain the language of the source.'}
 LABELS = {'it':'Lingua dell’edizione', 'sl':'Jezik izdaje', 'en':'Edition language'}
 COPY = [
+ ('Storie del','Stories from the','Zgodbe z'),
+ ('Luoghi, vicende e testimonianze dal 1800 a oggi.','Places, events and testimonies from 1800 to the present.','Kraji, dogodki in pričevanja od leta 1800 do danes.'),
  ('Scarica la bibliografia in formato RIS','Download the RIS bibliography','Prenesite bibliografijo RIS'),
  ('Zotero importa le voci come risorse web; titolo e collegamento restano quelli della fonte citata.','Zotero imports the entries as web resources; each keeps the cited source’s title and link.','Zotero zapise uvozi kot spletne vire; vsak ohrani naslov in povezavo citiranega vira.'),
  ('Pagine del documento','Document pages','Strani dokumenta'),
@@ -322,6 +334,7 @@ def prepare(source,lang,page,base):
     head += f'<link rel="alternate" hreflang="x-default" href="{canonical("it",page)}">\n'
     if 'rel="canonical"' not in source: head+=f'<link rel="canonical" href="{canonical("it",page)}">\n'
     if 'property="og:url"' not in source: head+=f'<meta property="og:url" content="{canonical("it",page)}">\n'
+    if 'property="og:site_name"' not in source: head+=f'<meta property="og:site_name" content="{SITE_NAME[lang]}">\n'
     name='edizioni/franja-link-languages.js'
     head+=f'<script data-editions defer src="{relative(name,locbase)}?v={version(name)}"></script>\n'
     if lang!='it':
@@ -453,6 +466,7 @@ def localized(source,lang,page,base,table):
             skip.set('href', relative(page, base) + skip.get('href'))
     def render(node, field, value, preserve_names=False):
         edited = translated(value,table) if lang!='it' else value
+        edited = edited.replace('Tracce di confine', SITE_NAME[lang])
         rendered = edited if preserve_names else NAMES.apply(edited,lang)
         if lang == 'it': remember_editorial_value(node,field,value,rendered)
         return rendered
@@ -517,9 +531,22 @@ def localized(source,lang,page,base,table):
         if 'style' in node.attrib:
             node.set('style',re.sub(r'''url\((['"]?)([^)'"]+)\1\)''',lambda m:"url('"+asset(m[2])+"')",node.get('style')))
     visit(doc)
+    head = doc.find('head')
+    site_name = head.find('meta[@property="og:site_name"]')
+    if site_name is None:
+        site_name = etree.SubElement(head, 'meta', property='og:site_name')
+        site_name.tail = '\n'
+    site_name.set('content', SITE_NAME[lang])
+    for label in doc.xpath('//header//span[contains(concat(" ", normalize-space(@class), " "), " brand-sub ")]'):
+        label.clear(keep_tail=True)
+        label.set('class', 'brand-sub')
+        label.text = SITE_SUBTITLE[lang]
+    if page == 'index.html':
+        head.find('title').text = SITE_NAME[lang]
+        head.find('meta[@property="og:title"]').set('content', SITE_NAME[lang])
     if page.startswith('luoghi/'):
         heading = doc.xpath('//main//h1')[0]
-        title = ' '.join(''.join(heading.itertext()).split()) + ' · Tracce di confine'
+        title = ' '.join(''.join(heading.itertext()).split()) + ' · ' + SITE_NAME[lang]
         doc.find('head/title').text = title
         for node in doc.xpath('//meta[@property="og:title" or @name="twitter:title"]'):
             node.set('content', title)

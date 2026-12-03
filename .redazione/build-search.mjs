@@ -75,8 +75,9 @@ async function pageInfo(file) {
   const headings = [...html.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/giu)].map(m => htmlText(m[1]));
   const ids = new Set([...html.matchAll(/\bid="([^"]+)"/giu)].map(m => htmlDecode(m[1])));
   const title = meta["og:title"] || headings.find(Boolean) || "";
+  const suffix = " · " + (meta["og:site_name"] || "Tracce di confine");
   return {
-    title: norm(title.replace(/\s+·\s+(?:Videoteca\s+·\s+)?Tracce di confine$/u, "")),
+    title: norm(title.endsWith(suffix) ? title.slice(0, -suffix.length).replace(/\s+·\s+Videoteca$/u, "") : title),
     detail: norm(meta.description || meta["og:description"] || ""),
     ids,
   };
