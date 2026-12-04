@@ -13,14 +13,14 @@ SITE = Path(__file__).resolve().parents[1]
 DATA = SITE / "edizioni/ricerche"
 BASE = "https://dkkn96.github.io/tracce-di-confine/"
 GROUPS = {
-    "Famiglie e spostamenti": ("wagna", "merna-cimitero", "torino-famiglie", "pola-buenos-aires", "bambini-esuli-di-pola", "gorizia-buenos-aires", "terremoto-breginj", "grado-profughi", "padriciano", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
+    "Famiglie e spostamenti": ("sport-esodo", "wagna", "merna-cimitero", "torino-famiglie", "pola-buenos-aires", "bambini-esuli-di-pola", "gorizia-buenos-aires", "terremoto-breginj", "grado-profughi", "padriciano", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
     "Lavoro e città": ("ana-slavec", "servola-donne-del-pane", "anita-pittoni", "magajna-sciopero-primorski", "giro-pieris-1946", "isola-marija-stibilj", "narodni-dom", "pola-tempio-augusto-dopoguerra", "zara-in-fotografia", "operai-in-jugoslavia", "buccari-nuvole-e-terremoti", "scienza-sul-confine", "atelier-wulz", "trieste-e-le-maree", "gorizia-in-volo", "pescatori-del-carso", "tabacco-adriatico", "ferrovia", "saline-di-pirano", "corso-9", "savrinke", "servola", "san-giovanni", "miniere", "porti", "budapest"),
     "Scuola e lingue": ("il-nome-di-san-pietro", "scuola-bilingue-di-speter", "pola-fotografie-di-scuola", "ita-rina", "pola-in-un-disco", "cecilia-seghizzi", "ana-vidovic-anka-i-stanko", "rovigno-canti-1877", "tomizza-e-materada", "carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
     "Guerra e persecuzioni": ("borovnica", "ospedale-franja", "rom-sinti-confine", "fiume-1813", "persecuzioni", "el-shatt"),
     "Leggere le fonti": ("una-piazza-due-stati", "versi-memorie-disegni", "censimento-1910", "confronti", "trattati", "archivi", "nomi", "lessico"),
 }
 ORDER = [slug for group in GROUPS.values() for slug in group]
-FEATURED = ("giro-pieris-1946", "gorizia-buenos-aires", "censimento-1910", "bambini-esuli-di-pola")
+FEATURED = ("sport-esodo", "gorizia-buenos-aires", "censimento-1910", "bambini-esuli-di-pola")
 HOME = {
     "wagna": ("1915–1918", "Wagna", "assets/wagna-sala-1915.webp"),
     "il-nome-di-san-pietro": ("1867–1899", "San Pietro al Natisone", "assets/speter-pf-122-740.webp"),
@@ -35,6 +35,7 @@ HOME = {
     "anita-pittoni": ("1928–1954", "Trieste", "assets/illustrazioni/anita-pittoni-480.webp"),
     "ita-rina": ("1926–1930", "Divaccia", "assets/divaccia-museo-2013-600.webp"),
     "magajna-sciopero-primorski": ("1950–1977", "Trieste", "assets/teatro-sloveno-legge-1976-620.webp"),
+    "sport-esodo": ("1928–2026", "Isola e Fiume", "assets/fiume-cartolina-1933-720.webp"),
     "giro-pieris-1946": ("1946", "Pieris e Trieste", "assets/montebello-2007-620.webp"),
     "terremoto-breginj": ("1976–2016", "Bergogna", "assets/breginj-centro-2026-600.webp"),
     "cecilia-seghizzi": ("1915–2008", "Gorizia", "assets/wagna-ingresso-1915.webp"),
@@ -44,7 +45,7 @@ HOME = {
     "padriciano": ("1954–1972", "Padriciano", "assets/trieste-1959-golfo-768.webp"),
     "zara-in-fotografia": ("1945–1955", "Zara", "assets/zara-porta-terraferma-750.webp"),
     "operai-in-jugoslavia": ("1947–1952", "Monfalcone", "assets/adriatico-atlante-mobile.webp"),
-    "versi-memorie-disegni": ("1884–1974", "Trieste, Pola e Boccavizza", "assets/pola-monumento-massimiliano-anteprima.webp"),
+    "versi-memorie-disegni": ("1884–2022", "Trieste, Pola, Boccavizza e Fiume", "assets/pola-monumento-massimiliano-anteprima.webp"),
     "bambini-esuli-di-pola": ("1945–2025", "Bambini di Pola, figli dell’esodo", "assets/pola-porto-benedetti.jpg"),
     "una-piazza-due-stati": ("1906–2026", "Gorizia e Nova Gorica", "assets/gorizia-stazione.jpg"),
     "ospedale-franja": ("1918–1969", "Circhina", "assets/franja-pasice-2007-480.webp"),

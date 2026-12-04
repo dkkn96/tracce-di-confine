@@ -1,0 +1,1169 @@
+{
+  "id": "sport-esodo",
+  "publishedOn": "2026-12-04",
+  "title": {
+    "it": "Lo sport dopo l’esodo da Isola e da Fiume",
+    "en": "Sport after the exodus from Izola and Rijeka",
+    "sl": "Šport po eksodusu iz Izole in z Reke"
+  },
+  "intro": {
+    "it": "Tre colonne in uno scantinato, un posto in barca accanto al fratello, due racchette fatte in casa. Prima dei titoli sportivi ci sono le famiglie. Seguire i loro spostamenti porta da Isola a Trieste e da Fiume ai campi profughi di Novara e Latina. Molti anni dopo, le città di partenza tornano nelle storie dei tre atleti.",
+    "en": "Three pillars in a cellar, a seat in a rowing boat beside a brother, two homemade rackets. Before the sporting titles came the families. Their journeys lead from Izola to Trieste and from Rijeka to the refugee camps of Novara and Latina. Decades later their home towns reappear in the three athletes’ stories.",
+    "sl": "Trije stebri v kleti, sedež v čolnu ob bratu, dva doma izdelana loparja. Pred športnimi naslovi so bile družine. Njihove poti vodijo iz Izole v Trst ter z Reke v begunski taborišči v Novari in Latini. Desetletja pozneje se v zgodbe treh športnikov znova vrneta rojstna kraja."
+  },
+  "people": [
+    {
+      "id": "nino-benvenuti",
+      "name": "Nino Benvenuti",
+      "placeId": "isola",
+      "otherPlaceIds": [
+        "trieste"
+      ],
+      "era": "esodo",
+      "when": "1938–2025",
+      "place": {
+        "it": "Isola d’Istria e Trieste",
+        "en": "Izola (Isola) and Trieste",
+        "sl": "Izola in Trst"
+      },
+      "title": {
+        "it": "Il ring a tre angoli di Isola",
+        "en": "The three-cornered ring in Izola",
+        "sl": "Trikotni ring v Izoli"
+      },
+      "intro": {
+        "it": "Nello scantinato di casa, a Isola d’Istria, Fernando Benvenuti aveva legato le corde a tre colonne. Il primo ring di suo figlio Nino aveva tre angoli. Nel 2022, a più di sessant’anni dall’oro olimpico, il pugile ne ricordava ancora la forma.",
+        "en": "In the cellar of the family home in Izola, Fernando Benvenuti tied ropes to three pillars. His son Nino’s first boxing ring had three corners. In 2022, more than sixty years after winning Olympic gold, the boxer still remembered its shape.",
+        "sl": "V kleti družinske hiše v Izoli je Fernando Benvenuti na tri stebre privezal vrvi. Prvi boksarski ring njegovega sina Nina je imel tri vogale. Leta 2022, več kot šestdeset let po osvojitvi olimpijskega zlata, se je boksar še vedno spominjal njegove oblike."
+      },
+      "headings": [
+        {
+          "it": "La casa sul mare e l’assenza di Eliano",
+          "en": "The house by the sea and Eliano’s absence",
+          "sl": "Hiša ob morju in Elianova odsotnost"
+        },
+        {
+          "it": "La pescheria dei nonni a Trieste",
+          "en": "His grandparents’ fish shop in Trieste",
+          "sl": "Ribarnica starih staršev v Trstu"
+        },
+        {
+          "it": "Da Roma alla radio di casa",
+          "en": "From Rome to the radio audience back home",
+          "sl": "Od Rima do radijskih poslušalcev doma"
+        },
+        {
+          "it": "Lo scoglio dove imparò a nuotare",
+          "en": "The rock where he learnt to swim",
+          "sl": "Skala, ob kateri se je naučil plavati"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Giovanni Benvenuti, per tutti Nino, nacque a Isola il 26 aprile 1938. Nell’intervista a Massimo Cutò descrive una casa affacciata sul mare, le barche, la vigna e tre generazioni della famiglia. Quando il giornalista gli chiede perché partirono, Nino comincia dal fratello Eliano. Racconta che la polizia jugoslava lo imprigionò e che, al ritorno dopo sette mesi, per giorni il fratello rimase in silenzio. È il ricordo di chi lo aspettava a casa.",
+          "en": "Giovanni Benvenuti, known as Nino, was born in Izola on 26 April 1938. Speaking to Massimo Cutò, he describes a house facing the sea, the boats, the vineyard and three generations of his family. Asked why they left, he begins with his brother Eliano. He recalls that the Yugoslav police imprisoned Eliano and that when his brother came home seven months later he barely spoke for days. Nino tells the story from the perspective of a child waiting at home.",
+          "sl": "Giovanni Benvenuti, ki so ga klicali Nino, se je rodil v Izoli 26. aprila 1938. V pogovoru z Massimom Cutòjem opisuje hišo ob morju, čolne, vinograd in tri rodove družine. Na vprašanje, zakaj so odšli, začne pripovedovati o bratu Elianu. Po njegovih besedah ga je jugoslovanska policija zaprla. Ko se je po sedmih mesecih vrnil, je več dni molčal. Nino pripoveduje kot otrok, ki je doma čakal na brata."
+        },
+        {
+          "it": "A Trieste i nonni avevano una pescheria. Fu lì che la famiglia trovò un punto di appoggio quando lasciò Isola. Per Nino la città era anche il luogo degli allenamenti. Ricordava la strada percorsa in bicicletta per raggiungere l’Accademia pugilistica triestina e le bende con cui si fasciava le mani prima di avere un paio di guantoni.",
+          "en": "His grandparents ran a fish shop in Trieste. It gave the family somewhere to turn when they left Izola. For Nino, Trieste was also where he trained. He remembered cycling to the city’s boxing academy and wrapping his hands in bandages before he owned a pair of gloves.",
+          "sl": "Stara starša sta imela v Trstu ribarnico. Ko je družina zapustila Izolo, se je lahko oprla nanju. Nino je v Trstu tudi treniral. Spominjal se je vožnje s kolesom do tržaške boksarske akademije in povojev, s katerimi si je ovijal roke, preden je dobil rokavice."
+        },
+        {
+          "it": "Alle Olimpiadi di Roma del 1960 Benvenuti vinse l’oro nei pesi welter. Il 17 aprile 1967 salì sul ring del Madison Square Garden di New York contro Emile Griffith. In Italia molti seguirono alla radio la voce di Paolo Valenti che raccontava la conquista del titolo mondiale dei pesi medi. Nel filmato della Rai del 2011 è Benvenuti stesso a ripercorrere quella serata.",
+          "en": "Benvenuti won welterweight gold at the 1960 Rome Olympics. Many Italians followed his next great victory through the voice of radio commentator Paolo Valenti. On 17 April 1967 at Madison Square Garden in New York, Benvenuti defeated Emile Griffith to win the world middleweight title. In a 2011 RAI film the boxer looks back on that evening himself.",
+          "sl": "Na olimpijskih igrah v Rimu leta 1960 je Benvenuti osvojil zlato v velterski kategoriji. Številni Italijani so njegovo naslednjo veliko zmago spremljali ob radijskem prenosu Paola Valentija. V newyorški dvorani Madison Square Garden je 17. aprila 1967 premagal Emila Griffitha in postal svetovni prvak v srednji kategoriji. V filmu RAI iz leta 2011 o tistem večeru pripoveduje sam."
+        },
+        {
+          "it": "Alla fine del colloquio con Cutò, Benvenuti indicò uno scoglio di Isola dove aveva imparato a nuotare. Desiderava che un giorno le sue ceneri fossero disperse lì. Morì a Roma il 20 maggio 2025. Nel maggio 2026 la stampa italiana e slovena riferì che le ceneri erano state affidate al mare davanti a Isola, durante una cerimonia privata.",
+          "en": "At the end of his conversation with Cutò, Benvenuti recalled a rock off Izola where he had learnt to swim. He wanted his ashes scattered there. He died in Rome on 20 May 2025. In May 2026 Italian and Slovene news reports described a private ceremony in which his ashes were scattered at sea off Izola.",
+          "sl": "Ob koncu pogovora s Cutòjem je Benvenuti omenil skalo pri Izoli, ob kateri se je naučil plavati. Želel je, da bi tam nekoč raztresli njegov pepel. Umrl je v Rimu 20. maja 2025. Maja 2026 so italijanski in slovenski mediji poročali, da so ob zasebnem slovesu v morju pred Izolo raztresli njegov pepel."
+        }
+      ],
+      "record": {
+        "title": {
+          "it": "Una voce, tre pubblicazioni",
+          "en": "One voice in three publications",
+          "sl": "En glas v treh objavah"
+        },
+        "body": {
+          "it": "Massimo Cutò raccolse l’intervista per La Voce di New York. La Voce del Popolo la riprese nell’agosto 2022 e l’ANVGD ne diffuse il testo. Le parole su Eliano risalgono in tutti e tre i casi alla stessa testimonianza di Nino.",
+          "en": "Massimo Cutò interviewed Benvenuti for La Voce di New York. La Voce del Popolo republished the interview in August 2022 and the ANVGD circulated it. All three accounts of Eliano go back to Nino’s testimony.",
+          "sl": "Massimo Cutò je intervju pripravil za La Voce di New York. Avgusta 2022 ga je ponatisnil časopis La Voce del Popolo, nato ga je objavilo še združenje ANVGD. Vse tri objave o Elianu izhajajo iz istega Ninovega pričevanja."
+        },
+        "sourceUrl": "https://lavocedinewyork.com/people/2022/07/23/nino-benvenuti-il-re-del-madison-square-garden-a-new-york-mi-amano-ancora/"
+      },
+      "publishedOn": "2026-12-04",
+      "paragraphSources": [
+        [
+          "https://lavocedinewyork.com/people/2022/07/23/nino-benvenuti-il-re-del-madison-square-garden-a-new-york-mi-amano-ancora/",
+          "https://www.coni.it/it/news/addio-a-nino-benvenuti%2C-campione-olimpico-e-mondiale-nel-pugilato-e-atleta-simbolo-che-ha-fatto-grande-l-italia.html"
+        ],
+        [
+          "https://lavocedinewyork.com/people/2022/07/23/nino-benvenuti-il-re-del-madison-square-garden-a-new-york-mi-amano-ancora/",
+          "https://www.raiplay.it/video/2025/05/NINO-BENVENUTI-DA-ISOLA-DISTRIA-AI-RING-DI-TUTTO-IL-MONDO-5be8ffa2-a6d8-4a55-9824-b120d49933b2.html"
+        ],
+        [
+          "https://www.coni.it/it/news/addio-a-nino-benvenuti%2C-campione-olimpico-e-mondiale-nel-pugilato-e-atleta-simbolo-che-ha-fatto-grande-l-italia.html",
+          "https://lavocedinewyork.com/people/2022/07/23/nino-benvenuti-il-re-del-madison-square-garden-a-new-york-mi-amano-ancora/",
+          "https://www.raiplay.it/video/2025/05/NINO-BENVENUTI-DA-ISOLA-DISTRIA-AI-RING-DI-TUTTO-IL-MONDO-5be8ffa2-a6d8-4a55-9824-b120d49933b2.html"
+        ],
+        [
+          "https://lavocedinewyork.com/people/2022/07/23/nino-benvenuti-il-re-del-madison-square-garden-a-new-york-mi-amano-ancora/",
+          "https://www.ansa.it/nuova_europa/it/notizie/rubriche/politica/2026/05/25/le-ceneri-di-nino-benvenuti-disperse-in-mare-a-isola-distria_808e51ee-ddb3-4d6f-b4c9-47ccbe229ec8.html",
+          "https://www.regionalgoriska.si/novica/vrnil-se-je-v-izolo-leto-dni-po-smrti-so-v-morje-raztresli-pepel-nina-benvenutija-"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Nino Benvenuti, il re del Madison Square Garden: “A New York mi amano ancora”",
+          "url": "https://lavocedinewyork.com/people/2022/07/23/nino-benvenuti-il-re-del-madison-square-garden-a-new-york-mi-amano-ancora/",
+          "by": "Massimo Cutò · La Voce di New York",
+          "date": "2022",
+          "detail": {
+            "it": "Le domande sulla casa di Isola, su Eliano e sulla partenza precedono il racconto della palestra. Nell’ultima risposta Benvenuti torna al mare della sua infanzia.",
+            "en": "The questions about the family home in Izola, Eliano and their departure precede the account of the basement gym. In his last answer Benvenuti returns to the sea of his childhood.",
+            "sl": "Vprašanjem o domu v Izoli, Elianu in odhodu sledi pripoved o telovadnici v kleti. V zadnjem odgovoru se Benvenuti vrne k morju svojega otroštva."
+          }
+        },
+        {
+          "title": "Nino Benvenuti: «Senza ricordi non c’è futuro»",
+          "url": "https://lavoce.hr/esuli-e-rimasti-la-voce-del-popolo/nino-benvenuti-senza-ricordi-non-ce-futuro",
+          "by": "Massimo Cutò · La Voce del Popolo",
+          "date": "2022",
+          "detail": {
+            "it": "Ripresa dell’intervista uscita a New York. Le due pubblicazioni riportano lo stesso colloquio.",
+            "en": "A republication of the New York interview. Both newspapers carry the same conversation.",
+            "sl": "Ponatis intervjuja iz New Yorka. Oba časopisa objavljata isti pogovor."
+          }
+        },
+        {
+          "title": "Nino Benvenuti: «Senza ricordi non c’è futuro»",
+          "url": "https://www.anvgd.it/nino-benvenuti-senza-ricordi-non-ce-futuro/",
+          "by": "ANVGD",
+          "date": "2022",
+          "detail": {
+            "it": "La copia dell’ANVGD indica La Voce del Popolo del 21 agosto 2022 e conserva il rimando all’intervista originale di Cutò.",
+            "en": "The ANVGD copy credits La Voce del Popolo of 21 August 2022 and identifies Cutò’s original interview.",
+            "sl": "Objava združenja ANVGD navaja časopis La Voce del Popolo z dne 21. avgusta 2022 in prvotni Cutòjev intervju."
+          }
+        },
+        {
+          "title": "Nino Benvenuti da Isola d’Istria ai ring di tutto il mondo",
+          "url": "https://www.raiplay.it/video/2025/05/NINO-BENVENUTI-DA-ISOLA-DISTRIA-AI-RING-DI-TUTTO-IL-MONDO-5be8ffa2-a6d8-4a55-9824-b120d49933b2.html",
+          "by": "Rai Friuli Venezia Giulia · RaiPlay",
+          "date": "2011",
+          "detail": {
+            "it": "La Rai data il filmato al 2011. Benvenuti ripercorre la partenza per Trieste, le Olimpiadi e il mondiale di New York.",
+            "en": "RAI dates the film to 2011. Benvenuti recalls leaving for Trieste, the Olympics and the world title in New York.",
+            "sl": "Po podatkih RAI je posnetek nastal leta 2011. Benvenuti se spominja odhoda v Trst, olimpijskih iger in svetovnega naslova v New Yorku."
+          }
+        },
+        {
+          "title": "Addio a Nino Benvenuti",
+          "url": "https://www.coni.it/it/news/addio-a-nino-benvenuti%2C-campione-olimpico-e-mondiale-nel-pugilato-e-atleta-simbolo-che-ha-fatto-grande-l-italia.html",
+          "by": "CONI",
+          "date": "2025",
+          "detail": {
+            "it": "Il ricordo del Comitato olimpico italiano del 20 maggio riporta la data di nascita, l’oro di Roma e i titoli mondiali.",
+            "en": "The Italian Olympic Committee’s tribute of 20 May gives his birth date, Rome gold medal and world titles.",
+            "sl": "Italijanski olimpijski komite v zapisu z dne 20. maja navaja datum rojstva, zlato v Rimu in naslove svetovnega prvaka."
+          }
+        },
+        {
+          "title": "Le ceneri di Nino Benvenuti disperse in mare a Isola d’Istria",
+          "url": "https://www.ansa.it/nuova_europa/it/notizie/rubriche/politica/2026/05/25/le-ceneri-di-nino-benvenuti-disperse-in-mare-a-isola-distria_808e51ee-ddb3-4d6f-b4c9-47ccbe229ec8.html",
+          "by": "ANSA · Nuova Europa",
+          "date": "2026",
+          "detail": {
+            "it": "Il dispaccio del 25 maggio, basato sulla stampa locale, riferisce di una cerimonia privata al largo di Isola.",
+            "en": "The report of 25 May draws on local newspapers to describe a private ceremony off Izola.",
+            "sl": "Vest z dne 25. maja na podlagi lokalnega tiska poroča o zasebnem slovesu pred Izolo."
+          }
+        },
+        {
+          "title": "Vrnil se je v Izolo. Leto dni po smrti so v morje raztresli pepel Nina Benvenutija",
+          "url": "https://www.regionalgoriska.si/novica/vrnil-se-je-v-izolo-leto-dni-po-smrti-so-v-morje-raztresli-pepel-nina-benvenutija-",
+          "by": "Regional · T. K.",
+          "date": "2026",
+          "detail": {
+            "it": "Cronaca in sloveno del 25 maggio. Riferisce della dispersione delle ceneri in mare davanti a Isola.",
+            "en": "Slovene report of 25 May on the scattering of the ashes at sea off Izola.",
+            "sl": "Poročilo z dne 25. maja o raztrosu pepela v morju pred Izolo."
+          }
+        },
+        {
+          "title": "Nino Benvenuti, 10 settembre 2010",
+          "url": "https://commons.wikimedia.org/wiki/File:Nino_Benvenuti.jpg",
+          "by": "Presidenza della Repubblica Italiana · Quirinale.it / Lucas",
+          "date": "2010",
+          "detail": {
+            "it": "Ritaglio di Lucas caricato il 14 settembre 2010. La scheda conserva l’autorizzazione al riuso con attribuzione, registrata da Wikimedia.",
+            "en": "Lucas uploaded this crop on 14 September 2010. The file record documents permission for reuse with attribution.",
+            "sl": "Lucas je izrez objavil 14. septembra 2010. Opis datoteke dokumentira dovoljenje za uporabo z navedbo vira."
+          }
+        }
+      ]
+    },
+    {
+      "id": "abdon-pamich",
+      "name": "Abdon Pamich",
+      "placeId": "fiume",
+      "otherPlaceIds": [
+        "trieste"
+      ],
+      "era": "esodo",
+      "when": {
+        "it": "Fiume, 3 ottobre 1933",
+        "en": "Rijeka (Fiume), 3 October 1933",
+        "sl": "Reka, 3. oktober 1933"
+      },
+      "place": {
+        "it": "Fiume, Trieste, Novara e Genova",
+        "en": "Rijeka, Trieste, Novara and Genoa",
+        "sl": "Reka, Trst, Novara in Genova"
+      },
+      "title": {
+        "it": "Due fratelli sulla strada di Trieste",
+        "en": "Two brothers on the way to Trieste",
+        "sl": "Brata na poti v Trst"
+      },
+      "intro": {
+        "it": "Nel settembre 1947 Abdon Pamich lasciò Fiume con il fratello Giovanni. La famiglia riuscì a riunirsi a Genova. Abdon, che sognava di andare per mare, provò il canottaggio insieme a Giovanni. La disciplina che lo portò alle Olimpiadi fu la marcia.",
+        "en": "In September 1947 Abdon Pamich left Rijeka with his brother Giovanni. The family eventually reunited in Genoa. Abdon dreamed of going to sea and tried rowing with Giovanni. It was race walking that took him to the Olympics.",
+        "sl": "Septembra 1947 je Abdon Pamich z bratom Giovannijem zapustil Reko. Družina se je znova zbrala v Genovi. Abdon je sanjal o morju in se z bratom preizkusil v veslanju. Na olimpijske igre ga je pripeljala hitra hoja."
+      },
+      "headings": [
+        {
+          "it": "Le due del mattino",
+          "en": "Two in the morning",
+          "sl": "Ob dveh zjutraj"
+        },
+        {
+          "it": "Una barca per due",
+          "en": "A boat for two",
+          "sl": "Čoln za dva"
+        },
+        {
+          "it": "Di nuovo nel municipio di Fiume",
+          "en": "At Rijeka’s city hall",
+          "sl": "V reški mestni hiši"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Nel colloquio con Flavio Vanetti, Pamich scandisce la partenza con due orari. Lui e Giovanni uscirono alle due di notte e arrivarono a Trieste alle dieci del mattino. Percorsero in treno una parte del tragitto e passarono il confine clandestinamente. Il padre era già a Milano. Dal centro di smistamento di Udine i fratelli furono mandati a Novara, dove Abdon ricorda un anno in una vecchia caserma. La madre li raggiunse quando il padre si stabilì a Genova.",
+          "en": "In his interview with Flavio Vanetti, Pamich recalls two times. He and Giovanni set out at two in the morning and reached Trieste at ten. They went part of the way by train and crossed the border in secret. Their father was already in Milan. From the reception centre in Udine the brothers were sent to Novara, where Abdon remembers spending a year in old barracks. Their mother joined them once their father settled in Genoa.",
+          "sl": "V pogovoru s Flaviem Vanettijem se Pamich spominja dveh ur. Z Giovannijem sta odšla ob dveh zjutraj in ob desetih dopoldne prispela v Trst. Del poti sta prevozila z vlakom, mejo pa sta prečkala na skrivaj. Oče je bil že v Milanu. Iz sprejemnega centra v Vidmu so brata poslali v Novaro, kjer sta po Abdonovih spominih leto dni živela v stari vojašnici. Mati se jim je pridružila, ko se je oče naselil v Genovi."
+        },
+        {
+          "it": "A Genova si presentò la possibilità di gareggiare insieme nel due senza, una barca da canottaggio senza timoniere. Giovanni studiava medicina e Abdon dubitava che il fratello potesse allenarsi con regolarità. Nell’intervista ricorda anche il progetto di diventare capitano. La scheda del CONI registra la strada che prese davvero. Nella marcia di 50 chilometri vinse il bronzo a Roma nel 1960 e l’oro a Tokyo nel 1964.",
+          "en": "In Genoa the brothers had a chance to race together in a coxless pair. Giovanni was studying medicine and Abdon doubted he could train regularly. In the interview he also recalls his ambition to captain a ship. The Italian Olympic Committee records the course he took. In the 50 km walk he won bronze in Rome in 1960 and gold in Tokyo in 1964.",
+          "sl": "V Genovi sta brata dobila priložnost, da bi tekmovala v dvojcu brez krmarja. Giovanni je študiral medicino in Abdon je dvomil, da bi brat lahko redno treniral. V intervjuju omenja tudi željo, da bi postal ladijski kapitan. Italijanski olimpijski komite beleži njegovo športno pot. V hoji na 50 kilometrov je leta 1960 v Rimu osvojil bron, leta 1964 v Tokiu pa zlato."
+        },
+        {
+          "it": "Il 4 marzo 2022 Pamich raccontò la propria vita a Fiume per l’Archivio della Memoria. Due anni dopo, nel municipio della città, entrò come socio onorario nel club degli olimpionici fiumani. Le fotografie pubblicate dal Comune mostrano la cerimonia. La targa d’oro con lo stemma cittadino appartiene a un’altra occasione. Il Consiglio comunale la deliberò il 21 maggio 2026.",
+          "en": "On 4 March 2022 Pamich recorded his life story in Rijeka for the local memory archive. Two years later he became an honorary member of the city’s Olympians’ club at a ceremony in the town hall. The municipality published photographs. The gold plaque bearing the city arms was a separate honour, awarded by a council decision on 21 May 2026.",
+          "sl": "Pamich je 4. marca 2022 na Reki za tamkajšnji spominski arhiv pripovedoval o svojem življenju. Dve leti pozneje so ga v mestni hiši sprejeli za častnega člana kluba reških olimpijcev. Mesto je objavilo fotografije slovesnosti. Zlata plaketa z mestnim grbom je drugo priznanje. Mestni svet mu jo je podelil s sklepom 21. maja 2026."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Abdon Pamich · Archivio della Memoria di Fiume",
+          "url": "https://www.youtube.com/watch?v=DB9_1-xN1Pc",
+          "by": "Gianfranco Miksa, Vanni D’Alessio, Francesco Squarcia · Comunità degli Italiani di Fiume",
+          "date": "2022–2023",
+          "detail": {
+            "it": "La scheda del video distingue il colloquio a Fiume del 4 marzo 2022 dalla pubblicazione del 4 ottobre 2023. La registrazione dura poco più di due ore.",
+            "en": "The video description dates the conversation in Rijeka to 4 March 2022. The recording runs just over two hours and was published on 4 October 2023.",
+            "sl": "Po opisu videa je pogovor na Reki potekal 4. marca 2022. Posnetek traja dobri dve uri in je bil objavljen 4. oktobra 2023."
+          }
+        },
+        {
+          "title": "Abdon Pamich, intervista del 29 marzo 2024",
+          "url": "https://www.corriere.it/cronache/24_marzo_29/abdon-pamich-intervista-ed4f63f0-ed4a-11ee-9b2a-e24dadf21a23.shtml",
+          "by": "Flavio Vanetti · Corriere della Sera",
+          "date": "2024",
+          "detail": {
+            "it": "Nelle prime risposte Pamich distingue il viaggio con Giovanni dagli spostamenti dei genitori. Più avanti ricorda il canottaggio e il desiderio di imbarcarsi.",
+            "en": "In his opening answers Pamich distinguishes his journey with Giovanni from his parents’ movements. Later he recalls rowing and his wish to go to sea.",
+            "sl": "Pamich v prvih odgovorih loči svojo pot z Giovannijem od poti staršev. Pozneje se spominja veslanja in želje, da bi postal pomorščak."
+          }
+        },
+        {
+          "title": "Abdon Pamich · Olympic medals",
+          "url": "https://tokyo2020.coni.it/en/previous-olympics-games/olympic-games/scheda_atleta/6-ABDON_PAMICH.html",
+          "by": "CONI",
+          "date": "1960–1964",
+          "detail": {
+            "it": "Scheda dei risultati. Nella marcia di 50 km figurano il bronzo a Roma e l’oro a Tokyo.",
+            "en": "The results list bronze in Rome and gold in Tokyo in the 50 km walk.",
+            "sl": "Pregled izidov navaja bron v Rimu in zlato v Tokiu v hoji na 50 km."
+          }
+        },
+        {
+          "title": "Abdon Pamich počasni član Kluba riječkih olimpijaca",
+          "url": "https://www.rijeka.hr/abdon-pamich-pocasni-clan-kluba-rijeckih-olimpijaca/",
+          "by": "Grad Rijeka",
+          "date": "2024",
+          "detail": {
+            "it": "Cronaca municipale dell’11 novembre con fotografie della cerimonia e gli interventi di chi accolse Pamich nel club.",
+            "en": "The municipal report of 11 November includes photographs of the ceremony and remarks welcoming Pamich to the club.",
+            "sl": "Mestno poročilo z dne 11. novembra prinaša fotografije slovesnosti in pozdravne nagovore ob sprejemu Pamicha v klub."
+          }
+        },
+        {
+          "title": "Odluka o dodjeli Zlatne plakete „Grb Grada Rijeke“",
+          "url": "https://sn.rijeka.hr/2026/05/odluka-o-dodjeli-zlatne-plakete-grb-grada-rijeke-71/",
+          "by": "Gradsko vijeće Grada Rijeke · Službene novine, 9/2026",
+          "date": "2026",
+          "detail": {
+            "it": "Delibera del 21 maggio, KLASA 024-01/26-01/40. Il destinatario compare subito sotto il titolo dell’atto.",
+            "en": "Decision of 21 May, KLASA 024-01/26-01/40. The recipient is named directly below the heading.",
+            "sl": "Sklep z dne 21. maja, KLASA 024-01/26-01/40. Ime prejemnika je navedeno pod naslovom sklepa."
+          }
+        },
+        {
+          "title": "Rijeka razglednica 1933",
+          "url": "https://commons.wikimedia.org/wiki/File:Rijeka_razglednica_1933.png",
+          "by": "Ed. Francesco Slocovich · RokTheCroat",
+          "date": "1933",
+          "detail": {
+            "it": "La scheda della scansione data la cartolina al 1933 e identifica la via e la Torre civica.",
+            "en": "The scan record dates the postcard to 1933 and identifies the street and the City Tower.",
+            "sl": "Kataložni zapis datira razglednico v leto 1933 ter določa ulico in mestni stolp."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.corriere.it/cronache/24_marzo_29/abdon-pamich-intervista-ed4f63f0-ed4a-11ee-9b2a-e24dadf21a23.shtml"
+        ],
+        [
+          "https://www.corriere.it/cronache/24_marzo_29/abdon-pamich-intervista-ed4f63f0-ed4a-11ee-9b2a-e24dadf21a23.shtml",
+          "https://tokyo2020.coni.it/en/previous-olympics-games/olympic-games/scheda_atleta/6-ABDON_PAMICH.html"
+        ],
+        [
+          "https://www.youtube.com/watch?v=DB9_1-xN1Pc",
+          "https://www.rijeka.hr/abdon-pamich-pocasni-clan-kluba-rijeckih-olimpijaca/",
+          "https://sn.rijeka.hr/2026/05/odluka-o-dodjeli-zlatne-plakete-grb-grada-rijeke-71/"
+        ]
+      ],
+      "useStudyImage": true,
+      "chapterPlayer": {
+        "chapter": "abdon-pamich",
+        "media": "interview"
+      },
+      "publishedOn": "2026-12-04",
+      "record": {
+        "title": {
+          "it": "La voce registrata a Fiume",
+          "en": "Recorded in Rijeka",
+          "sl": "Pogovor na Reki"
+        },
+        "body": {
+          "it": "La scheda del video distingue il colloquio a Fiume del 4 marzo 2022 dalla pubblicazione del 4 ottobre 2023. La registrazione dura poco più di due ore.",
+          "en": "The video description dates the conversation in Rijeka to 4 March 2022. The recording runs just over two hours and was published on 4 October 2023.",
+          "sl": "Po opisu videa je pogovor na Reki potekal 4. marca 2022. Posnetek traja dobri dve uri in je bil objavljen 4. oktobra 2023."
+        },
+        "sourceUrl": "https://www.youtube.com/watch?v=DB9_1-xN1Pc"
+      }
+    },
+    {
+      "id": "orlando-sirola",
+      "name": "Orlando Sirola",
+      "placeId": "fiume",
+      "era": "esodo",
+      "when": "1928–1995",
+      "place": {
+        "it": "Fiume, Latina, Milano e Bologna",
+        "en": "Rijeka, Latina, Milan and Bologna",
+        "sl": "Reka, Latina, Milano in Bologna"
+      },
+      "title": {
+        "it": "Le racchette dei fratelli Sirola",
+        "en": "The Sirola brothers’ rackets",
+        "sl": "Loparja bratov Sirola"
+      },
+      "intro": {
+        "it": "Da bambino Orlando Sirola seguiva le partite da fuori, attraverso la recinzione del circolo di Fiume. Il padre non poteva pagare la quota. Con il fratello Attilio trovò il modo di giocare in strada.",
+        "en": "As a boy Orlando Sirola watched matches through the fence of the tennis club in Rijeka. His father could not afford the fees. Orlando and his brother Attilio found a way to play in the street.",
+        "sl": "Orlando Sirola je kot otrok skozi ograjo reškega teniškega kluba opazoval dvoboje. Oče ni mogel plačati članarine. Orlando in njegov brat Attilio sta našla način, kako igrati na ulici."
+      },
+      "headings": [
+        {
+          "it": "Dalla strada al circolo",
+          "en": "From the street to the club",
+          "sl": "Z ulice v klub"
+        },
+        {
+          "it": "La tappa di Latina",
+          "en": "A stay in Latina",
+          "sl": "Postanek v Latini"
+        },
+        {
+          "it": "Due avversari, un torneo a Fiume",
+          "en": "Two opponents and a tournament in Rijeka",
+          "sl": "Tekmeca in turnir na Reki"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Orlando nacque a Fiume il 30 aprile 1928, ultimo di sei figli. Il padre Nicolò faceva il traduttore per la compagnia di navigazione Cunard. Umberto Tulli attribuisce ad Attilio la costruzione delle due racchette di fortuna dei fratelli. Fu un socio del circolo, l’ingegner Graf, a procurare a Orlando un posto da raccattapalle e a regalargli una racchetta.",
+          "en": "Orlando was born in Rijeka on 30 April 1928, the youngest of six children. His father Nicolò translated for the Cunard shipping line. Biographer Umberto Tulli credits Attilio with making the brothers’ two makeshift rackets. A club member, an engineer named Graf, found Orlando a place as a ball boy and gave him a racket.",
+          "sl": "Orlando se je rodil na Reki 30. aprila 1928 kot najmlajši od šestih otrok. Oče Nicolò je prevajal za ladjarsko družbo Cunard. Po navedbah biografa Umberta Tullija je zasilna loparja izdelal Attilio. Član kluba, inženir Graf, je Orlandu priskrbel delo pobiralca žogic in mu podaril lopar."
+        },
+        {
+          "it": "Dopo la guerra i Sirola lasciarono Fiume. Orlando passò per il campo profughi di Latina e nel 1951 si trasferì con il padre a Milano. Qui l’ex giocatore Federico Quario gli offrì un contratto per un anno. Poteva tornare a disputare tornei. La biografia della Federazione ricorda anche il lavoro con il maestro Valentino Taroni. Anni dopo Sirola tornò a Latina in veste di direttore del centro tecnico femminile della Federazione.",
+          "en": "After the war the Sirolas left Rijeka. Orlando spent time in the refugee camp at Latina and moved to Milan with his father in 1951. There the former player Federico Quario offered him a one-year contract that enabled him to enter tournaments again. The federation’s biography also recalls his work with coach Valentino Taroni. Years later Sirola returned to Latina to direct the federation’s national women’s training centre.",
+          "sl": "Po vojni je družina Sirola zapustila Reko. Orlando je nekaj časa živel v begunskem taborišču v Latini, leta 1951 pa se je z očetom preselil v Milano. Nekdanji igralec Federico Quario mu je ponudil enoletno pogodbo, ki mu je omogočila vrnitev na turnirje. Življenjepis teniške zveze omenja tudi trenerja Valentina Taronija. Čez leta se je Sirola vrnil v Latino kot vodja državnega vadbenega centra za teniške igralke."
+        },
+        {
+          "it": "A Venezia nel 1953 Sirola vinse le Targhe Volpi in coppia con Nicola Pietrangeli. Dall’altra parte della rete c’erano Jaroslav Drobný e un altro fiumano, Giovanni Cucelli. Nel 1959 Sirola e Pietrangeli vinsero il doppio al Roland Garros. Il 28 marzo 2026 la Comunità degli Italiani e il circolo di tennis di Fiume inaugurarono un torneo intitolato ai due avversari fiumani di quella finale veneziana, Cucelli e Sirola.",
+          "en": "In Venice in 1953 Sirola and Nicola Pietrangeli won the Targhe Volpi doubles title against Jaroslav Drobný and another player from Rijeka, Giovanni Cucelli. In 1959 Sirola and Pietrangeli won the doubles at Roland Garros. In 2026 the Italian community and the tennis club in Rijeka held a tournament named after the two men from the city who had faced each other in Venice, Cucelli and Sirola.",
+          "sl": "V Benetkah sta Sirola in Nicola Pietrangeli leta 1953 na turnirju Targhe Volpi v finalu dvojic premagala Jaroslava Drobnega in še enega Rečana, Giovannija Cucellija. Leta 1959 sta Sirola in Pietrangeli zmagala v dvojicah na odprtem prvenstvu Francije. Leta 2026 sta italijanska skupnost in reški teniški klub priredila turnir, poimenovan po Rečanih, ki sta si v Benetkah stala nasproti, Cucelliju in Siroli."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Sirola, Orlando",
+          "url": "https://www.treccani.it/enciclopedia/orlando-sirola_%28Dizionario-Biografico%29/",
+          "by": "Umberto Tulli · Dizionario Biografico degli Italiani, 92",
+          "date": "2018",
+          "detail": {
+            "it": "I primi paragrafi ricostruiscono la famiglia, il circolo di Fiume, la sosta a Latina e il trasferimento a Milano nel 1951. La bibliografia include i ricordi della moglie Corise e di chi lo conobbe.",
+            "en": "The opening paragraphs trace the family, the Rijeka club, the stay in Latina and the move to Milan in 1951. The bibliography includes recollections by his wife Corise and others who knew him.",
+            "sl": "Uvodni odstavki opisujejo družino, klub na Reki, bivanje v Latini in selitev v Milano leta 1951. Bibliografija vključuje spomine žene Corise in drugih, ki so ga poznali."
+          }
+        },
+        {
+          "title": "Orlando Sirola",
+          "url": "https://www.fitp.it/Federazione/Storia/Gli-azzurri/Orlando-Sirola",
+          "by": "Federazione Italiana Tennis e Padel",
+          "date": "",
+          "detail": {
+            "it": "La scheda federale ricorda le racchette dei fratelli, l’allenatore Valentino Taroni e la finale di doppio a Venezia nel 1953.",
+            "en": "The federation profile describes the brothers’ rackets, coach Valentino Taroni and the doubles final in Venice in 1953.",
+            "sl": "Zveza opisuje loparja obeh bratov, trenerja Valentina Taronija in finale dvojic v Benetkah leta 1953."
+          }
+        },
+        {
+          "title": "Otvoren prvi teniski turnir Memorial Cucelli–Sirola",
+          "url": "https://www.rijeka.hr/otvoren-prvi-teniski-turnir-memorial-cucelli-sirola/",
+          "by": "Grad Rijeka",
+          "date": "2026",
+          "detail": {
+            "it": "Cronaca del 28 marzo. Il Comune indica gli organizzatori e i familiari presenti e pubblica le fotografie della prima edizione.",
+            "en": "Municipal report of 28 March with the organisers, relatives in attendance and photographs of the first tournament.",
+            "sl": "Občinsko poročilo z dne 28. marca navaja organizatorje in navzoče svojce ter objavlja fotografije prvega turnirja."
+          }
+        },
+        {
+          "title": "Rijeka razglednica 1933",
+          "url": "https://commons.wikimedia.org/wiki/File:Rijeka_razglednica_1933.png",
+          "by": "Ed. Francesco Slocovich · RokTheCroat",
+          "date": "1933",
+          "detail": {
+            "it": "La scheda della scansione data la cartolina al 1933 e identifica la via e la Torre civica.",
+            "en": "The scan record dates the postcard to 1933 and identifies the street and the City Tower.",
+            "sl": "Kataložni zapis datira razglednico v leto 1933 ter določa ulico in mestni stolp."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.treccani.it/enciclopedia/orlando-sirola_%28Dizionario-Biografico%29/",
+          "https://www.fitp.it/Federazione/Storia/Gli-azzurri/Orlando-Sirola"
+        ],
+        [
+          "https://www.treccani.it/enciclopedia/orlando-sirola_%28Dizionario-Biografico%29/",
+          "https://www.fitp.it/Federazione/Storia/Gli-azzurri/Orlando-Sirola"
+        ],
+        [
+          "https://www.fitp.it/Federazione/Storia/Gli-azzurri/Orlando-Sirola",
+          "https://www.rijeka.hr/otvoren-prvi-teniski-turnir-memorial-cucelli-sirola/"
+        ]
+      ],
+      "useStudyImage": true,
+      "publishedOn": "2026-12-04",
+      "record": {
+        "title": {
+          "it": "Chi costruì le racchette?",
+          "en": "Who made the rackets?",
+          "sl": "Kdo je izdelal loparja?"
+        },
+        "body": {
+          "it": "Tulli indica Attilio. Nella scheda della Federazione i due fratelli le costruiscono insieme. Entrambi i testi raccontano come Orlando riuscì a entrare nel circolo.",
+          "en": "Tulli names Attilio. The federation credits both brothers. Both accounts describe how Orlando gained access to the club.",
+          "sl": "Tulli navaja Attilia, teniška zveza pa izdelavo pripisuje obema bratoma. Oba zapisa opisujeta, kako je Orlando dobil dostop do kluba."
+        },
+        "sourceUrl": "https://www.treccani.it/enciclopedia/orlando-sirola_%28Dizionario-Biografico%29/"
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "id": "nino-benvenuti",
+      "years": "1938–2026",
+      "placeId": "isola",
+      "otherPlaceIds": [
+        "trieste"
+      ],
+      "people": [
+        "nino-benvenuti"
+      ],
+      "title": {
+        "it": "Nino Benvenuti, le tre colonne e lo scoglio",
+        "en": "Nino Benvenuti, three pillars and a rock by the sea",
+        "sl": "Nino Benvenuti, trije stebri in skala ob morju"
+      },
+      "paragraphs": [
+        {
+          "it": "Nino Benvenuti chiamava «un quadrato triangolare» il ring che suo padre Fernando aveva ricavato in cantina a Isola d’Istria. C’erano tre colonne a cui legare le corde. Nel colloquio con Massimo Cutò del 2022 questo ricordo arriva subito dopo il racconto della partenza per Trieste, dove i nonni avevano una pescheria.",
+          "en": "Nino Benvenuti called the ring his father Fernando made in the cellar in Izola a “triangular square”. There were three pillars to tie the ropes to. In his 2022 conversation with Massimo Cutò he recalls it just after describing the family’s departure for Trieste, where his grandparents ran a fish shop.",
+          "sl": "Nino Benvenuti je ring, ki ga je oče Fernando uredil v izolski kleti, opisal kot »trikoten kvadrat«. Vrvi je lahko privezal na tri stebre. V pogovoru z Massimom Cutòjem leta 2022 ta spomin sledi pripovedi o odhodu v Trst, kjer sta imela stara starša ribarnico."
+        },
+        {
+          "it": "Alla domanda su che cosa avesse spinto la famiglia a partire, Nino raccontò la prigionia del fratello Eliano e il silenzio con cui era tornato a casa. Nel 2011 aveva già parlato alla Rai della sua infanzia e della strada che da Isola lo portò fino all’oro olimpico di Roma del 1960. Il filmato permette di ascoltare la sua voce undici anni prima del colloquio a stampa.",
+          "en": "Asked why the family left, Nino described the imprisonment of his brother Eliano and his silence on returning home. In 2011 he had already spoken to RAI about his childhood and the journey from Izola to Olympic gold in Rome in 1960. The film preserves his voice eleven years before the newspaper interview.",
+          "sl": "Na vprašanje, zakaj je družina odšla, je Nino pripovedoval o zaporu brata Eliana in njegovem molku ob vrnitvi domov. Že leta 2011 je za RAI govoril o otroštvu in poti iz Izole do olimpijskega zlata v Rimu leta 1960. Na posnetku slišimo njegov glas enajst let pred časopisnim intervjujem."
+        },
+        {
+          "it": "Ci sono due tempi anche nella storia dello scoglio dove Benvenuti aveva imparato a nuotare. Nel 2022 il pugile espresse il desiderio che le sue ceneri tornassero lì. Nel maggio 2026, un anno dopo la sua morte, le cronache italiane e slovene riferirono della dispersione delle ceneri in mare davanti a Isola. È la voce di Benvenuti a dare a quel tratto di costa il significato di un ritorno a casa.",
+          "en": "The rock where Benvenuti learnt to swim appears in two different kinds of account. In 2022 he said he wanted his ashes scattered there. In May 2026, a year after his death, Italian and Slovenian newspapers reported that his ashes had been scattered at sea off Izola. It is his own account that explains why this stretch of coast meant coming home.",
+          "sl": "O skali, ob kateri se je Benvenuti naučil plavati, pripovedujeta dve vrsti virov. Leta 2022 je boksar izrazil željo, da bi tam raztresli njegov pepel. Maja 2026, leto dni po njegovi smrti, so italijanski in slovenski mediji poročali o raztrosu pepela v morje pred Izolo. Iz njegovih besed razumemo, zakaj mu je prav ta del obale pomenil vrnitev domov."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://lavocedinewyork.com/people/2022/07/23/nino-benvenuti-il-re-del-madison-square-garden-a-new-york-mi-amano-ancora/",
+          "https://lavoce.hr/esuli-e-rimasti-la-voce-del-popolo/nino-benvenuti-senza-ricordi-non-ce-futuro",
+          "https://www.anvgd.it/nino-benvenuti-senza-ricordi-non-ce-futuro/"
+        ],
+        [
+          "https://lavocedinewyork.com/people/2022/07/23/nino-benvenuti-il-re-del-madison-square-garden-a-new-york-mi-amano-ancora/",
+          "https://www.raiplay.it/video/2025/05/NINO-BENVENUTI-DA-ISOLA-DISTRIA-AI-RING-DI-TUTTO-IL-MONDO-5be8ffa2-a6d8-4a55-9824-b120d49933b2.html",
+          "https://www.coni.it/it/news/addio-a-nino-benvenuti%2C-campione-olimpico-e-mondiale-nel-pugilato-e-atleta-simbolo-che-ha-fatto-grande-l-italia.html"
+        ],
+        [
+          "https://lavocedinewyork.com/people/2022/07/23/nino-benvenuti-il-re-del-madison-square-garden-a-new-york-mi-amano-ancora/",
+          "https://www.ansa.it/nuova_europa/it/notizie/rubriche/politica/2026/05/25/le-ceneri-di-nino-benvenuti-disperse-in-mare-a-isola-distria_808e51ee-ddb3-4d6f-b4c9-47ccbe229ec8.html",
+          "https://www.regionalgoriska.si/novica/vrnil-se-je-v-izolo-leto-dni-po-smrti-so-v-morje-raztresli-pepel-nina-benvenutija-"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Nino Benvenuti, il re del Madison Square Garden: “A New York mi amano ancora”",
+          "url": "https://lavocedinewyork.com/people/2022/07/23/nino-benvenuti-il-re-del-madison-square-garden-a-new-york-mi-amano-ancora/",
+          "by": "Massimo Cutò · La Voce di New York",
+          "date": "2022",
+          "detail": {
+            "it": "Le domande sulla casa di Isola, su Eliano e sulla partenza precedono il racconto della palestra. Nell’ultima risposta Benvenuti torna al mare della sua infanzia.",
+            "en": "The questions about the family home in Izola, Eliano and their departure precede the account of the basement gym. In his last answer Benvenuti returns to the sea of his childhood.",
+            "sl": "Vprašanjem o domu v Izoli, Elianu in odhodu sledi pripoved o telovadnici v kleti. V zadnjem odgovoru se Benvenuti vrne k morju svojega otroštva."
+          }
+        },
+        {
+          "title": "Nino Benvenuti: «Senza ricordi non c’è futuro»",
+          "url": "https://lavoce.hr/esuli-e-rimasti-la-voce-del-popolo/nino-benvenuti-senza-ricordi-non-ce-futuro",
+          "by": "Massimo Cutò · La Voce del Popolo",
+          "date": "2022",
+          "detail": {
+            "it": "Ripresa dell’intervista uscita a New York. Le due pubblicazioni riportano lo stesso colloquio.",
+            "en": "A republication of the New York interview. Both newspapers carry the same conversation.",
+            "sl": "Ponatis intervjuja iz New Yorka. Oba časopisa objavljata isti pogovor."
+          }
+        },
+        {
+          "title": "Nino Benvenuti: «Senza ricordi non c’è futuro»",
+          "url": "https://www.anvgd.it/nino-benvenuti-senza-ricordi-non-ce-futuro/",
+          "by": "ANVGD",
+          "date": "2022",
+          "detail": {
+            "it": "La copia dell’ANVGD indica La Voce del Popolo del 21 agosto 2022 e conserva il rimando all’intervista originale di Cutò.",
+            "en": "The ANVGD copy credits La Voce del Popolo of 21 August 2022 and identifies Cutò’s original interview.",
+            "sl": "Objava združenja ANVGD navaja časopis La Voce del Popolo z dne 21. avgusta 2022 in prvotni Cutòjev intervju."
+          }
+        },
+        {
+          "title": "Nino Benvenuti da Isola d’Istria ai ring di tutto il mondo",
+          "url": "https://www.raiplay.it/video/2025/05/NINO-BENVENUTI-DA-ISOLA-DISTRIA-AI-RING-DI-TUTTO-IL-MONDO-5be8ffa2-a6d8-4a55-9824-b120d49933b2.html",
+          "by": "Rai Friuli Venezia Giulia · RaiPlay",
+          "date": "2011",
+          "detail": {
+            "it": "La Rai data il filmato al 2011. Benvenuti ripercorre la partenza per Trieste, le Olimpiadi e il mondiale di New York.",
+            "en": "RAI dates the film to 2011. Benvenuti recalls leaving for Trieste, the Olympics and the world title in New York.",
+            "sl": "Po podatkih RAI je posnetek nastal leta 2011. Benvenuti se spominja odhoda v Trst, olimpijskih iger in svetovnega naslova v New Yorku."
+          }
+        },
+        {
+          "title": "Addio a Nino Benvenuti",
+          "url": "https://www.coni.it/it/news/addio-a-nino-benvenuti%2C-campione-olimpico-e-mondiale-nel-pugilato-e-atleta-simbolo-che-ha-fatto-grande-l-italia.html",
+          "by": "CONI",
+          "date": "2025",
+          "detail": {
+            "it": "Il ricordo del Comitato olimpico italiano del 20 maggio riporta la data di nascita, l’oro di Roma e i titoli mondiali.",
+            "en": "The Italian Olympic Committee’s tribute of 20 May gives his birth date, Rome gold medal and world titles.",
+            "sl": "Italijanski olimpijski komite v zapisu z dne 20. maja navaja datum rojstva, zlato v Rimu in naslove svetovnega prvaka."
+          }
+        },
+        {
+          "title": "Le ceneri di Nino Benvenuti disperse in mare a Isola d’Istria",
+          "url": "https://www.ansa.it/nuova_europa/it/notizie/rubriche/politica/2026/05/25/le-ceneri-di-nino-benvenuti-disperse-in-mare-a-isola-distria_808e51ee-ddb3-4d6f-b4c9-47ccbe229ec8.html",
+          "by": "ANSA · Nuova Europa",
+          "date": "2026",
+          "detail": {
+            "it": "Il dispaccio del 25 maggio, basato sulla stampa locale, riferisce di una cerimonia privata al largo di Isola.",
+            "en": "The report of 25 May draws on local newspapers to describe a private ceremony off Izola.",
+            "sl": "Vest z dne 25. maja na podlagi lokalnega tiska poroča o zasebnem slovesu pred Izolo."
+          }
+        },
+        {
+          "title": "Vrnil se je v Izolo. Leto dni po smrti so v morje raztresli pepel Nina Benvenutija",
+          "url": "https://www.regionalgoriska.si/novica/vrnil-se-je-v-izolo-leto-dni-po-smrti-so-v-morje-raztresli-pepel-nina-benvenutija-",
+          "by": "Regional · T. K.",
+          "date": "2026",
+          "detail": {
+            "it": "Cronaca in sloveno del 25 maggio. Riferisce della dispersione delle ceneri in mare davanti a Isola.",
+            "en": "Slovene report of 25 May on the scattering of the ashes at sea off Izola.",
+            "sl": "Poročilo z dne 25. maja o raztrosu pepela v morju pred Izolo."
+          }
+        },
+        {
+          "title": "Nino Benvenuti, 10 settembre 2010",
+          "url": "https://commons.wikimedia.org/wiki/File:Nino_Benvenuti.jpg",
+          "by": "Presidenza della Repubblica Italiana · Quirinale.it / Lucas",
+          "date": "2010",
+          "detail": {
+            "it": "Ritaglio di Lucas caricato il 14 settembre 2010. La scheda conserva l’autorizzazione al riuso con attribuzione, registrata da Wikimedia.",
+            "en": "Lucas uploaded this crop on 14 September 2010. The file record documents permission for reuse with attribution.",
+            "sl": "Lucas je izrez objavil 14. septembra 2010. Opis datoteke dokumentira dovoljenje za uporabo z navedbo vira."
+          }
+        }
+      ],
+      "extraRoutes": [
+        {
+          "href": "studi/isola-marija-stibilj/index.html",
+          "title": {
+            "it": "Un’altra vita a Isola, Marija Stibilj alla Začimba",
+            "en": "Another life in Izola, Marija Stibilj at Začimba",
+            "sl": "Še ena izolska zgodba, Marija Stibilj v Začimbi"
+          }
+        }
+      ],
+      "facsimile": {
+        "src": "assets/nino-benvenuti-quirinale-2010.jpg",
+        "width": 247,
+        "height": 300,
+        "url": "https://commons.wikimedia.org/wiki/File:Nino_Benvenuti.jpg",
+        "title": {
+          "it": "Il ritratto di Benvenuti del 2010",
+          "en": "Benvenuti’s portrait in 2010",
+          "sl": "Benvenutijev portret iz leta 2010"
+        },
+        "caption": {
+          "it": "Nino Benvenuti il 10 settembre 2010. Foto della Presidenza della Repubblica Italiana, Quirinale.it. Ritaglio e rielaborazione di Lucas, Wikimedia Commons.",
+          "en": "Nino Benvenuti on 10 September 2010. Photograph by the Presidency of the Italian Republic, Quirinale.it. Cropped and edited by Lucas, Wikimedia Commons.",
+          "sl": "Nino Benvenuti 10. septembra 2010. Fotografija predsedstva Italijanske republike, Quirinale.it. Izrez in obdelava Lucas, Wikimedia Commons."
+        },
+        "alt": {
+          "it": "Benvenuti in giacca e cravatta sorride fra altre persone.",
+          "en": "Benvenuti in a suit and tie, smiling in a crowd.",
+          "sl": "Benvenuti v suknjiču in s kravato se smehlja med ljudmi."
+        },
+        "compact": true,
+        "showInline": true,
+        "sourceLabel": {
+          "it": "Scheda della fotografia",
+          "en": "Photograph record",
+          "sl": "Opis fotografije"
+        },
+        "license": {
+          "it": "Riuso con attribuzione",
+          "en": "Reuse with attribution",
+          "sl": "Uporaba z navedbo vira"
+        },
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Nino_Benvenuti.jpg#Licensing",
+        "forPeople": [
+          "nino-benvenuti"
+        ],
+        "catalogue": {
+          "id": "ritratto-nino-benvenuti",
+          "title": {
+            "it": "Il ritratto di Benvenuti del 2010",
+            "en": "Benvenuti’s portrait in 2010",
+            "sl": "Benvenutijev portret iz leta 2010"
+          },
+          "originalTitle": "Nino Benvenuti, 10 settembre 2010",
+          "by": "Presidenza della Repubblica Italiana · Quirinale.it / Lucas",
+          "date": "2010",
+          "topic": {
+            "it": "Sport ed esodo",
+            "en": "Sport and the exodus",
+            "sl": "Šport in eksodus"
+          },
+          "rights": {
+            "it": "Ritaglio di Lucas caricato il 14 settembre 2010. La scheda conserva l’autorizzazione al riuso con attribuzione, registrata da Wikimedia.",
+            "en": "Lucas uploaded this crop on 14 September 2010. The file record documents permission for reuse with attribution.",
+            "sl": "Lucas je izrez objavil 14. septembra 2010. Opis datoteke dokumentira dovoljenje za uporabo z navedbo vira."
+          },
+          "note": {
+            "it": "Nino Benvenuti il 10 settembre 2010. Foto della Presidenza della Repubblica Italiana, Quirinale.it. Ritaglio e rielaborazione di Lucas, Wikimedia Commons.",
+            "en": "Nino Benvenuti on 10 September 2010. Photograph by the Presidency of the Italian Republic, Quirinale.it. Cropped and edited by Lucas, Wikimedia Commons.",
+            "sl": "Nino Benvenuti 10. septembra 2010. Fotografija predsedstva Italijanske republike, Quirinale.it. Izrez in obdelava Lucas, Wikimedia Commons."
+          },
+          "license": {
+            "it": "Riuso con attribuzione",
+            "en": "Reuse with attribution",
+            "sl": "Uporaba z navedbo vira"
+          },
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Nino_Benvenuti.jpg#Licensing"
+        }
+      },
+      "opening": {
+        "name": "Nino Benvenuti",
+        "text": {
+          "it": "imparò a boxare in uno scantinato di Isola d’Istria. A Trieste, dove la famiglia trovò appoggio nella pescheria dei nonni, poté allenarsi in palestra.",
+          "en": "learnt to box in a cellar in Izola. In Trieste, where his grandparents’ fish shop gave his family a foothold, he could train in a gym.",
+          "sl": "se je učil boksati v kleti v Izoli. V Trstu, kjer je družina našla oporo v ribarnici starih staršev, je lahko treniral v telovadnici."
+        }
+      }
+    },
+    {
+      "id": "abdon-pamich",
+      "years": "1947–2026",
+      "placeId": "fiume",
+      "otherPlaceIds": [
+        "trieste"
+      ],
+      "people": [
+        "abdon-pamich"
+      ],
+      "title": {
+        "it": "Abdon Pamich racconta la partenza al microfono di Fiume",
+        "en": "Abdon Pamich recalls leaving in an interview in Rijeka",
+        "sl": "Abdon Pamich na Reki pripoveduje o odhodu"
+      },
+      "paragraphs": [
+        {
+          "it": "Il 4 marzo 2022 Abdon Pamich si siede davanti alla telecamera nella città che aveva lasciato con il fratello Giovanni nel settembre 1947. La Comunità degli Italiani di Fiume pubblica il colloquio l’anno seguente. Chi ascolta incontra due città nella stessa voce. Una è la Fiume dell’infanzia, con la guerra e la separazione della famiglia. L’altra è la città in cui Pamich torna per raccontare quella storia in italiano.",
+          "en": "On 4 March 2022 Abdon Pamich sits before a camera in the city he left with his brother Giovanni in September 1947. The Italian community in Rijeka publishes the interview the following year. He recalls the city of his childhood, the war and the separation of his family. The recording itself documents his return to tell that story in Italian.",
+          "sl": "Abdon Pamich 4. marca 2022 sede pred kamero v mestu, ki ga je septembra 1947 zapustil z bratom Giovannijem. Italijanska skupnost na Reki pogovor objavi naslednje leto. Pamich se spominja mesta svojega otroštva, vojne in ločitve družine. Posnetek priča tudi o njegovi vrnitvi v mesto, kjer o vsem tem pripoveduje v italijanščini."
+        },
+        {
+          "it": "Il viaggio dei fratelli proseguì da Trieste a Udine, poi a Novara. A Genova la famiglia si riunì. Alle Olimpiadi di Roma del 1960, le stesse in cui Benvenuti vinse l’oro, Pamich arrivò terzo nella marcia di 50 chilometri. Quattro anni dopo a Tokyo vinse sulla stessa distanza.",
+          "en": "The brothers went from Trieste to Udine and then to Novara. The family reunited in Genoa. At the 1960 Rome Olympics, where Benvenuti won gold, Pamich came third in the 50 km walk. Four years later he won the same event in Tokyo.",
+          "sl": "Brata sta iz Trsta odšla v Videm in nato v Novaro. Družina se je znova zbrala v Genovi. Na olimpijskih igrah v Rimu leta 1960, ko je Benvenuti osvojil zlato, je bil Pamich tretji v hoji na 50 kilometrov. Štiri leta pozneje je v isti disciplini zmagal v Tokiu."
+        },
+        {
+          "it": "Nel 2024 Pamich tornò in municipio per entrare come socio onorario nel club degli olimpionici fiumani. Le fotografie di quella giornata sono nell’archivio del Comune. Per la targa d’oro occorre invece leggere la delibera del 2026. Nel motivare il riconoscimento bastano al Consiglio tre parole per rivendicare il legame fra l’atleta della nazionale italiana e la sua città natale.",
+          "en": "In 2024 Pamich went to the town hall to become an honorary member of the local Olympians’ club. The city published photographs of that occasion. The Golden Plaque appears in a separate council decision in 2026. The three Croatian words after his name claim this member of the Italian national team as one of Rijeka’s own.",
+          "sl": "Leta 2024 so Pamicha v mestni hiši sprejeli za častnega člana kluba reških olimpijcev. Mestna občina je objavila fotografije s sprejema. O zlati plaketi je mestni svet odločal leta 2026. S tremi besedami za njegovim imenom je italijanskega reprezentanta uvrstil med velikane reškega športa."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.youtube.com/watch?v=DB9_1-xN1Pc",
+          "https://www.corriere.it/cronache/24_marzo_29/abdon-pamich-intervista-ed4f63f0-ed4a-11ee-9b2a-e24dadf21a23.shtml"
+        ],
+        [
+          "https://www.corriere.it/cronache/24_marzo_29/abdon-pamich-intervista-ed4f63f0-ed4a-11ee-9b2a-e24dadf21a23.shtml",
+          "https://tokyo2020.coni.it/en/previous-olympics-games/olympic-games/scheda_atleta/6-ABDON_PAMICH.html",
+          "https://www.coni.it/it/news/addio-a-nino-benvenuti%2C-campione-olimpico-e-mondiale-nel-pugilato-e-atleta-simbolo-che-ha-fatto-grande-l-italia.html"
+        ],
+        [
+          "https://www.rijeka.hr/abdon-pamich-pocasni-clan-kluba-rijeckih-olimpijaca/",
+          "https://sn.rijeka.hr/2026/05/odluka-o-dodjeli-zlatne-plakete-grb-grada-rijeke-71/"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Abdon Pamich · Archivio della Memoria di Fiume",
+          "url": "https://www.youtube.com/watch?v=DB9_1-xN1Pc",
+          "by": "Gianfranco Miksa, Vanni D’Alessio, Francesco Squarcia · Comunità degli Italiani di Fiume",
+          "date": "2022–2023",
+          "detail": {
+            "it": "La scheda del video distingue il colloquio a Fiume del 4 marzo 2022 dalla pubblicazione del 4 ottobre 2023. La registrazione dura poco più di due ore.",
+            "en": "The video description dates the conversation in Rijeka to 4 March 2022. The recording runs just over two hours and was published on 4 October 2023.",
+            "sl": "Po opisu videa je pogovor na Reki potekal 4. marca 2022. Posnetek traja dobri dve uri in je bil objavljen 4. oktobra 2023."
+          }
+        },
+        {
+          "title": "Abdon Pamich, intervista del 29 marzo 2024",
+          "url": "https://www.corriere.it/cronache/24_marzo_29/abdon-pamich-intervista-ed4f63f0-ed4a-11ee-9b2a-e24dadf21a23.shtml",
+          "by": "Flavio Vanetti · Corriere della Sera",
+          "date": "2024",
+          "detail": {
+            "it": "Nelle prime risposte Pamich distingue il viaggio con Giovanni dagli spostamenti dei genitori. Più avanti ricorda il canottaggio e il desiderio di imbarcarsi.",
+            "en": "In his opening answers Pamich distinguishes his journey with Giovanni from his parents’ movements. Later he recalls rowing and his wish to go to sea.",
+            "sl": "Pamich v prvih odgovorih loči svojo pot z Giovannijem od poti staršev. Pozneje se spominja veslanja in želje, da bi postal pomorščak."
+          }
+        },
+        {
+          "title": "Abdon Pamich · Olympic medals",
+          "url": "https://tokyo2020.coni.it/en/previous-olympics-games/olympic-games/scheda_atleta/6-ABDON_PAMICH.html",
+          "by": "CONI",
+          "date": "1960–1964",
+          "detail": {
+            "it": "Scheda dei risultati. Nella marcia di 50 km figurano il bronzo a Roma e l’oro a Tokyo.",
+            "en": "The results list bronze in Rome and gold in Tokyo in the 50 km walk.",
+            "sl": "Pregled izidov navaja bron v Rimu in zlato v Tokiu v hoji na 50 km."
+          }
+        },
+        {
+          "title": "Abdon Pamich počasni član Kluba riječkih olimpijaca",
+          "url": "https://www.rijeka.hr/abdon-pamich-pocasni-clan-kluba-rijeckih-olimpijaca/",
+          "by": "Grad Rijeka",
+          "date": "2024",
+          "detail": {
+            "it": "Cronaca municipale dell’11 novembre con fotografie della cerimonia e gli interventi di chi accolse Pamich nel club.",
+            "en": "The municipal report of 11 November includes photographs of the ceremony and remarks welcoming Pamich to the club.",
+            "sl": "Mestno poročilo z dne 11. novembra prinaša fotografije slovesnosti in pozdravne nagovore ob sprejemu Pamicha v klub."
+          }
+        },
+        {
+          "title": "Odluka o dodjeli Zlatne plakete „Grb Grada Rijeke“",
+          "url": "https://sn.rijeka.hr/2026/05/odluka-o-dodjeli-zlatne-plakete-grb-grada-rijeke-71/",
+          "by": "Gradsko vijeće Grada Rijeke · Službene novine, 9/2026",
+          "date": "2026",
+          "detail": {
+            "it": "Delibera del 21 maggio, KLASA 024-01/26-01/40. Il destinatario compare subito sotto il titolo dell’atto.",
+            "en": "Decision of 21 May, KLASA 024-01/26-01/40. The recipient is named directly below the heading.",
+            "sl": "Sklep z dne 21. maja, KLASA 024-01/26-01/40. Ime prejemnika je navedeno pod naslovom sklepa."
+          }
+        },
+        {
+          "title": "Rijeka razglednica 1933",
+          "url": "https://commons.wikimedia.org/wiki/File:Rijeka_razglednica_1933.png",
+          "by": "Ed. Francesco Slocovich · RokTheCroat",
+          "date": "1933",
+          "detail": {
+            "it": "La scheda della scansione data la cartolina al 1933 e identifica la via e la Torre civica.",
+            "en": "The scan record dates the postcard to 1933 and identifies the street and the City Tower.",
+            "sl": "Kataložni zapis datira razglednico v leto 1933 ter določa ulico in mestni stolp."
+          }
+        },
+        {
+          "title": "Addio a Nino Benvenuti",
+          "url": "https://www.coni.it/it/news/addio-a-nino-benvenuti%2C-campione-olimpico-e-mondiale-nel-pugilato-e-atleta-simbolo-che-ha-fatto-grande-l-italia.html",
+          "by": "CONI",
+          "date": "2025",
+          "detail": {
+            "it": "Il ricordo del Comitato olimpico italiano del 20 maggio riporta la data di nascita, l’oro di Roma e i titoli mondiali.",
+            "en": "The Italian Olympic Committee’s tribute of 20 May gives his birth date, Rome gold medal and world titles.",
+            "sl": "Italijanski olimpijski komite v zapisu z dne 20. maja navaja datum rojstva, zlato v Rimu in naslove svetovnega prvaka."
+          }
+        }
+      ],
+      "interview": {
+        "youtubeId": "DB9_1-xN1Pc",
+        "durationSeconds": 7317,
+        "title": {
+          "it": "Ascolta Abdon Pamich a Fiume",
+          "en": "Listen to Abdon Pamich in Rijeka",
+          "sl": "Prisluhnite Abdonu Pamichu na Reki"
+        },
+        "credit": {
+          "it": "Archivio della Memoria di Fiume, Comunità degli Italiani. Intervista in italiano del 4 marzo 2022 a cura di Gianfranco Miksa, Vanni D’Alessio e Francesco Squarcia. Durata circa 2 ore e 2 minuti.",
+          "en": "Archivio della Memoria di Fiume, Comunità degli Italiani. Interview in Italian, 4 March 2022, by Gianfranco Miksa, Vanni D’Alessio and Francesco Squarcia. About 2 hours 2 minutes.",
+          "sl": "Archivio della Memoria di Fiume, Comunità degli Italiani. Pogovor v italijanščini so 4. marca 2022 pripravili Gianfranco Miksa, Vanni D’Alessio in Francesco Squarcia. Traja približno 2 uri in 2 minuti."
+        }
+      },
+      "evidence": [
+        {
+          "label": {
+            "it": "Consiglio comunale di Fiume, 21 maggio 2026 · nell’originale croato il nome occupa una riga a sé",
+            "en": "Rijeka City Council, 21 May 2026 · the name is on a separate line in the Croatian original",
+            "sl": "Mestni svet Reke, 21. maja 2026 · v hrvaškem izvirniku je ime v samostojni vrstici"
+          },
+          "value": "Dobitnik Zlatne plakete „Grb Grada Rijeke“ u 2026. godini je Abdon Pamich riječki sportski velikan.",
+          "originalLang": "hr",
+          "translation": {
+            "it": "La targa d’oro «Stemma della città di Fiume» per il 2026 è assegnata ad Abdon Pamich, grande figura dello sport fiumano.",
+            "en": "The 2026 Golden Plaque of the City of Rijeka, bearing its coat of arms, goes to Abdon Pamich, a leading figure in the city’s sporting history.",
+            "sl": "Zlato plaketo »Grb mesta Reka« za leto 2026 prejme Abdon Pamich, reški športni velikan."
+          }
+        }
+      ],
+      "extraRoutes": [
+        {
+          "href": "persone/ottavio-missoni/index.html",
+          "title": {
+            "it": "Un altro olimpionico dell’Adriatico, Ottavio Missoni",
+            "en": "Another Adriatic Olympian, Ottavio Missoni",
+            "sl": "Še en olimpijec z Jadrana, Ottavio Missoni"
+          }
+        }
+      ],
+      "opening": {
+        "name": "Abdon Pamich",
+        "text": {
+          "it": "lasciò Fiume con il fratello Giovanni nel settembre 1947. Settantacinque anni dopo, davanti a una telecamera nella sua città natale, raccontò quel viaggio.",
+          "en": "left Rijeka with his brother Giovanni in September 1947. Seventy-five years later he told the story of that journey on camera in his home town.",
+          "sl": "je septembra 1947 z bratom Giovannijem zapustil Reko. Petinsedemdeset let pozneje je v rojstnem mestu pred kamero pripovedoval o tej poti."
+        }
+      }
+    },
+    {
+      "id": "orlando-sirola",
+      "years": "1928–2026",
+      "placeId": "fiume",
+      "otherPlaceIds": [],
+      "people": [
+        "orlando-sirola"
+      ],
+      "title": {
+        "it": "Orlando Sirola e l’avversario della finale di Venezia",
+        "en": "Orlando Sirola and his opponent in the Venice final",
+        "sl": "Orlando Sirola in njegov tekmec v beneškem finalu"
+      },
+      "paragraphs": [
+        {
+          "it": "A Venezia, nel 1953, due tennisti nati a Fiume si trovarono ai lati opposti della rete nella finale di doppio delle Targhe Volpi. Giovanni Cucelli giocava con Jaroslav Drobný. Orlando Sirola vinse insieme a Nicola Pietrangeli, il compagno con cui sei anni dopo avrebbe vinto a Parigi il doppio del Roland Garros.",
+          "en": "In Venice in 1953 two players born in Rijeka faced each other in the Targhe Volpi doubles final. Giovanni Cucelli played alongside Jaroslav Drobný. Orlando Sirola won with Nicola Pietrangeli, his partner six years later when they took the French doubles title at Roland Garros.",
+          "sl": "V Benetkah sta se leta 1953 v finalu dvojic na turnirju Targhe Volpi pomerila teniška igralca, rojena na Reki. Giovanni Cucelli je igral z Jaroslavom Drobným. Zmagal je Orlando Sirola z Nicolo Pietrangelijem, s katerim je šest let pozneje v Parizu osvojil turnir dvojic v Roland Garrosu."
+        },
+        {
+          "it": "Per arrivare a quella finale Sirola aveva dovuto trovare due volte la strada per entrare in un circolo. Da ragazzo, a Fiume, ci riuscì facendo il raccattapalle. Dopo l’esodo e il passaggio per il campo profughi di Latina, un contratto di un anno a Milano gli permise di tornare ai tornei. Su un dettaglio dell’infanzia le due biografie divergono. Umberto Tulli attribuisce al fratello Attilio le prime racchette fatte in casa. Nella storia della Federazione i fratelli le costruiscono insieme.",
+          "en": "Sirola had to find his way into a tennis club twice. As a boy in Rijeka he got in as a ball boy. After leaving the city and spending time in the Latina refugee camp, a one-year contract in Milan brought him back to tournament play. Two biographies differ on a childhood detail. Umberto Tulli credits Orlando’s brother Attilio with making their first rackets. In the federation’s account the brothers made them together.",
+          "sl": "Sirola si je moral dvakrat utreti pot v teniški klub. Kot deček je na Reki pobiral žogice. Po odhodu iz mesta in bivanju v begunskem taborišču v Latini mu je enoletna pogodba v Milanu omogočila vrnitev na turnirje. Življenjepisa se razhajata v podrobnosti iz otroštva. Po Umbertu Tulliju je prva loparja izdelal Orlandov brat Attilio. Po zapisu teniške zveze sta ju izdelala skupaj."
+        },
+        {
+          "it": "Il 28 marzo 2026 il circolo di Fiume ha ospitato il primo Memorial Cucelli–Sirola. Per chi conosce il risultato di Venezia, il nome del torneo riserva una sorpresa. I due giocatori ricordati insieme dalla città erano gli avversari di quella finale.",
+          "en": "On 28 March 2026 the Rijeka tennis club hosted the first Cucelli–Sirola Memorial. Anyone looking up the Venice result will notice something unexpected about the tournament’s name. The two players honoured together by their home town were opponents in that final.",
+          "sl": "Reški teniški klub je 28. marca 2026 gostil prvi memorial Cucelli–Sirola. Kdor pogleda izid beneškega finala, bo v imenu turnirja opazil zanimivost. Igralca, ki se ju rojstno mesto spominja skupaj, sta bila v tistem finalu nasprotnika."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.fitp.it/Federazione/Storia/Gli-azzurri/Orlando-Sirola",
+          "https://www.treccani.it/enciclopedia/orlando-sirola_%28Dizionario-Biografico%29/"
+        ],
+        [
+          "https://www.treccani.it/enciclopedia/orlando-sirola_%28Dizionario-Biografico%29/",
+          "https://www.fitp.it/Federazione/Storia/Gli-azzurri/Orlando-Sirola"
+        ],
+        [
+          "https://www.rijeka.hr/otvoren-prvi-teniski-turnir-memorial-cucelli-sirola/",
+          "https://www.fitp.it/Federazione/Storia/Gli-azzurri/Orlando-Sirola"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Sirola, Orlando",
+          "url": "https://www.treccani.it/enciclopedia/orlando-sirola_%28Dizionario-Biografico%29/",
+          "by": "Umberto Tulli · Dizionario Biografico degli Italiani, 92",
+          "date": "2018",
+          "detail": {
+            "it": "I primi paragrafi ricostruiscono la famiglia, il circolo di Fiume, la sosta a Latina e il trasferimento a Milano nel 1951. La bibliografia include i ricordi della moglie Corise e di chi lo conobbe.",
+            "en": "The opening paragraphs trace the family, the Rijeka club, the stay in Latina and the move to Milan in 1951. The bibliography includes recollections by his wife Corise and others who knew him.",
+            "sl": "Uvodni odstavki opisujejo družino, klub na Reki, bivanje v Latini in selitev v Milano leta 1951. Bibliografija vključuje spomine žene Corise in drugih, ki so ga poznali."
+          }
+        },
+        {
+          "title": "Orlando Sirola",
+          "url": "https://www.fitp.it/Federazione/Storia/Gli-azzurri/Orlando-Sirola",
+          "by": "Federazione Italiana Tennis e Padel",
+          "date": "",
+          "detail": {
+            "it": "La scheda federale ricorda le racchette dei fratelli, l’allenatore Valentino Taroni e la finale di doppio a Venezia nel 1953.",
+            "en": "The federation profile describes the brothers’ rackets, coach Valentino Taroni and the doubles final in Venice in 1953.",
+            "sl": "Zveza opisuje loparja obeh bratov, trenerja Valentina Taronija in finale dvojic v Benetkah leta 1953."
+          }
+        },
+        {
+          "title": "Otvoren prvi teniski turnir Memorial Cucelli–Sirola",
+          "url": "https://www.rijeka.hr/otvoren-prvi-teniski-turnir-memorial-cucelli-sirola/",
+          "by": "Grad Rijeka",
+          "date": "2026",
+          "detail": {
+            "it": "Cronaca del 28 marzo. Il Comune indica gli organizzatori e i familiari presenti e pubblica le fotografie della prima edizione.",
+            "en": "Municipal report of 28 March with the organisers, relatives in attendance and photographs of the first tournament.",
+            "sl": "Občinsko poročilo z dne 28. marca navaja organizatorje in navzoče svojce ter objavlja fotografije prvega turnirja."
+          }
+        },
+        {
+          "title": "Rijeka razglednica 1933",
+          "url": "https://commons.wikimedia.org/wiki/File:Rijeka_razglednica_1933.png",
+          "by": "Ed. Francesco Slocovich · RokTheCroat",
+          "date": "1933",
+          "detail": {
+            "it": "La scheda della scansione data la cartolina al 1933 e identifica la via e la Torre civica.",
+            "en": "The scan record dates the postcard to 1933 and identifies the street and the City Tower.",
+            "sl": "Kataložni zapis datira razglednico v leto 1933 ter določa ulico in mestni stolp."
+          }
+        }
+      ],
+      "extraRoutes": [
+        {
+          "href": "studi/corso-9/index.html#sulle-carte",
+          "title": {
+            "it": "Ritrova la Torre civica della cartolina sulla pianta di Fiume",
+            "en": "Find the postcard’s City Tower on the map of Rijeka",
+            "sl": "Poiščite mestni stolp z razglednice na načrtu Reke"
+          }
+        },
+        {
+          "href": "studi/giro-pieris-1946/index.html",
+          "title": {
+            "it": "Il Giro d’Italia del 1946 fra Pieris e Trieste",
+            "en": "The 1946 Giro d’Italia between Pieris and Trieste",
+            "sl": "Dirka po Italiji leta 1946 med Pierisom in Trstom"
+          }
+        }
+      ],
+      "opening": {
+        "name": "Orlando Sirola",
+        "text": {
+          "it": "passò dal campo profughi di Latina prima di tornare ai tornei di tennis. A Venezia, nella finale che segnò l’inizio del doppio con Pietrangeli, ritrovò di là dalla rete un altro fiumano.",
+          "en": "spent time in the Latina refugee camp before returning to tournament tennis. In Venice, in the final that launched his partnership with Pietrangeli, he faced a fellow player from Rijeka.",
+          "sl": "je pred vrnitvijo na teniške turnirje živel v begunskem taborišču v Latini. V beneškem finalu, s katerim se je začelo njegovo sodelovanje s Pietrangelijem, je na drugi strani mreže stal še en Rečan."
+        }
+      }
+    },
+    {
+      "id": "due-citta",
+      "years": "1947–1977",
+      "placeId": "isola",
+      "otherPlaceIds": [
+        "fiume",
+        "trieste"
+      ],
+      "people": [
+        "nino-benvenuti",
+        "abdon-pamich",
+        "orlando-sirola"
+      ],
+      "title": {
+        "it": "Perché il 1947 ha un significato diverso a Isola e a Fiume",
+        "en": "Why 1947 meant different things in Izola and Rijeka",
+        "sl": "Zakaj je leto 1947 v Izoli pomenilo nekaj drugega kot na Reki"
+      },
+      "paragraphs": [
+        {
+          "it": "Quando Pamich racconta la fuga del settembre 1947, indica anche il mese in cui cambiò la sovranità su Fiume. Il 15 settembre entrò in vigore il trattato di pace di Parigi. L’Italia cedette alla Jugoslavia la città in cui erano nati lui e Sirola. Per Isola, dove era nato Benvenuti, lo stesso trattato prevedeva una sistemazione diversa.",
+          "en": "Pamich dates his escape to September 1947, the very month sovereignty over Rijeka changed. On 15 September the Paris peace treaty entered into force. Italy ceded the city where he and Sirola were born to Yugoslavia. The same treaty made a different provision for Izola, Benvenuti’s birthplace.",
+          "sl": "Pamich je pobegnil septembra 1947, prav v mesecu, ko se je spremenila državna pripadnost Reke. Pariška mirovna pogodba je začela veljati 15. septembra. Italija je mesto, kjer sta se rodila Pamich in Sirola, odstopila Jugoslaviji. Za Izolo, Benvenutijev rojstni kraj, je ista pogodba predvidela drugačno ureditev."
+        },
+        {
+          "it": "Sulla carta del 1953 si possono cercare Isola e Trieste dentro il Territorio Libero di Trieste. Isola era nella Zona B, sotto amministrazione militare jugoslava. Trieste era nella Zona A, sotto amministrazione militare angloamericana. Nel 1954, con il Memorandum di Londra, Isola passò all’amministrazione civile jugoslava e Trieste a quella italiana. Il trattato di Osimo, firmato nel 1975 ed entrato in vigore nel 1977, fissò il confine fra i due Stati in questo tratto.",
+          "en": "On the 1953 map both Izola and Trieste lie inside the Free Territory of Trieste. Izola was in Zone B under Yugoslav military administration. Trieste was in Zone A under British and American military administration. Under the 1954 London Memorandum, Yugoslavia took over civil administration in Izola and Italy in Trieste. The Treaty of Osimo, signed in 1975 and in force from 1977, settled this stretch of the state border.",
+          "sl": "Na zemljevidu iz leta 1953 ležita Izola in Trst na Svobodnem tržaškem ozemlju. Izola je bila v coni B pod jugoslovansko vojaško upravo, Trst pa v coni A pod britansko in ameriško vojaško upravo. Z Londonskim memorandumom leta 1954 je civilno upravo v Izoli prevzela Jugoslavija, v Trstu pa Italija. Osimska pogodba, podpisana leta 1975, je določila potek državne meje na tem odseku. Veljati je začela leta 1977."
+        }
+      ],
+      "sources": [
+        {
+          "title": "United Nations Treaty Collection · I-747",
+          "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028028c6f9",
+          "detail": {
+            "it": "Registrazione del trattato, testi autentici e data di entrata in vigore.",
+            "en": "Treaty record, authentic texts and entry into force.",
+            "sl": "Podatki o pogodbi, verodostojna besedila in začetek veljavnosti."
+          }
+        },
+        {
+          "title": "Trattato di Parigi (1947) · Fig. 1: carta dell’Istituto Geografico Visceglia (1953)",
+          "by": "Istituto regionale per la storia della Resistenza e dell’Età contemporanea nel Friuli Venezia Giulia",
+          "date": "1953",
+          "url": "https://www.regionestoriafvg.eu/tematiche/tema/252/Trattato-di-Parigi",
+          "detail": {
+            "it": "La didascalia identifica la carta come pubblicata dall’Istituto Geografico Visceglia di Roma nel 1953. La pagina dichiara tutti i diritti riservati: qui si fornisce il solo collegamento.",
+            "en": "The caption identifies the map as published by the Istituto Geografico Visceglia in Rome in 1953. The page reserves all rights; this dossier links to it without reproducing the image.",
+            "sl": "Napis pod sliko označi zemljevid kot izdajo Istituto Geografico Visceglia iz Rima iz leta 1953. Stran navaja pridržane vse pravice; v dosjeju je le povezava."
+          }
+        },
+        {
+          "title": "Memorandum of Understanding regarding the Free Territory of Trieste · UNTS 3297",
+          "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028014704f",
+          "detail": {
+            "it": "Testo e allegati del Memorandum fra Italia, Regno Unito, Stati Uniti e Jugoslavia.",
+            "en": "Text and annexes of the memorandum between Italy, the United Kingdom, the United States and Yugoslavia.",
+            "sl": "Besedilo in priloge memoranduma med Italijo, Združenim kraljestvom, ZDA in Jugoslavijo."
+          }
+        },
+        {
+          "title": "United Nations Treaty Collection · I-24848",
+          "url": "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=08000002800cda20",
+          "detail": {
+            "it": "Trattato di Osimo, artt. 1, 7 e 8, allegati e data di entrata in vigore.",
+            "en": "Treaty of Osimo, Articles 1, 7 and 8, annexes and entry into force.",
+            "sl": "Osimska pogodba, 1., 7. in 8. člen, priloge in začetek veljavnosti."
+          }
+        },
+        {
+          "title": "Abdon Pamich, intervista del 29 marzo 2024",
+          "url": "https://www.corriere.it/cronache/24_marzo_29/abdon-pamich-intervista-ed4f63f0-ed4a-11ee-9b2a-e24dadf21a23.shtml",
+          "by": "Flavio Vanetti · Corriere della Sera",
+          "date": "2024",
+          "detail": {
+            "it": "Nelle prime risposte Pamich distingue il viaggio con Giovanni dagli spostamenti dei genitori. Più avanti ricorda il canottaggio e il desiderio di imbarcarsi.",
+            "en": "In his opening answers Pamich distinguishes his journey with Giovanni from his parents’ movements. Later he recalls rowing and his wish to go to sea.",
+            "sl": "Pamich v prvih odgovorih loči svojo pot z Giovannijem od poti staršev. Pozneje se spominja veslanja in želje, da bi postal pomorščak."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028028c6f9",
+          "https://www.regionestoriafvg.eu/tematiche/tema/252/Trattato-di-Parigi",
+          "https://www.corriere.it/cronache/24_marzo_29/abdon-pamich-intervista-ed4f63f0-ed4a-11ee-9b2a-e24dadf21a23.shtml"
+        ],
+        [
+          "https://www.regionestoriafvg.eu/tematiche/tema/252/Trattato-di-Parigi",
+          "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028014704f",
+          "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=08000002800cda20"
+        ]
+      ],
+      "extraRoutes": [
+        {
+          "href": "studi/trattati/index.html#carta-1d-1946",
+          "title": {
+            "it": "Confronta le carte del 1946, 1953 e 1954",
+            "en": "Compare the maps of 1946, 1953 and 1954",
+            "sl": "Primerjajte zemljevide iz let 1946, 1953 in 1954"
+          }
+        }
+      ]
+    }
+  ],
+  "image": {
+    "src": "assets/fiume-cartolina-1933.webp",
+    "width": 1900,
+    "height": 1211,
+    "thumb": "assets/fiume-cartolina-1933-720.webp",
+    "preview": {
+      "src": "assets/fiume-cartolina-1933-720.webp",
+      "width": 720,
+      "height": 459
+    },
+    "shareSrc": "assets/fiume-cartolina-1933.webp",
+    "shareAlt": {
+      "it": "Passanti fra due file di edifici. In fondo alla strada si vede la torre con l’orologio.",
+      "en": "Pedestrians between two rows of buildings, with the clock tower at the end of the street.",
+      "sl": "Pešci med dvema vrstama stavb. Na koncu ulice stoji stolp z uro."
+    },
+    "alt": {
+      "it": "Passanti fra due file di edifici. In fondo alla strada si vede la torre con l’orologio.",
+      "en": "Pedestrians between two rows of buildings, with the clock tower at the end of the street.",
+      "sl": "Pešci med dvema vrstama stavb. Na koncu ulice stoji stolp z uro."
+    },
+    "url": "https://commons.wikimedia.org/wiki/File:Rijeka_razglednica_1933.png",
+    "title": {
+      "it": "Fiume in una cartolina del 1933",
+      "en": "Rijeka on a 1933 postcard",
+      "sl": "Reka na razglednici iz leta 1933"
+    },
+    "credit": {
+      "it": "Fiume, via Niccolò Machiavelli verso la Torre civica. La cartolina è datata al 1933, anno di nascita di Pamich. Sirola aveva cinque anni. Edizioni Francesco Slocovich, scansione di RokTheCroat su Wikimedia Commons.",
+      "en": "Rijeka, looking along Via Niccolò Machiavelli towards the City Tower. The postcard is dated to 1933, the year Pamich was born and Sirola turned five. Published by Francesco Slocovich. Scan by RokTheCroat on Wikimedia Commons.",
+      "sl": "Reka, pogled po ulici Via Niccolò Machiavelli proti mestnemu stolpu. Razglednica je datirana v leto 1933, ko se je rodil Pamich in je Sirola dopolnil pet let. Založnik Francesco Slocovich. Digitalizacija RokTheCroat, Wikimedia Commons."
+    },
+    "creator": "Ed. Francesco Slocovich · RokTheCroat",
+    "license": {
+      "it": "Pubblico dominio",
+      "en": "Public domain",
+      "sl": "Javna domena"
+    },
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Rijeka_razglednica_1933.png#Licensing"
+  }
+}

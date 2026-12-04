@@ -1,328 +1,44 @@
 "use strict";
 // Generated from edizioni/ricerche by .redazione/build-research.py.
 const researchConnections = {
-  "luoghi/wagna": [
+  "luoghi/isola": [
     {
-      "href": "studi/wagna/index.html#due-partenze",
-      "title": "Due partenze, un campo in Stiria"
+      "href": "studi/sport-esodo/index.html#nino-benvenuti",
+      "title": "Nino Benvenuti, le tre colonne e lo scoglio"
     },
     {
-      "href": "studi/wagna/index.html#la-fermata-di-darda",
-      "title": "A Darda un cappello passa di mano"
+      "href": "studi/sport-esodo/index.html#due-citta",
+      "title": "Perché il 1947 ha un significato diverso a Isola e a Fiume"
     },
     {
-      "href": "studi/wagna/index.html#il-treno-dei-furlani",
-      "title": "A Trieste è vietato scendere"
+      "href": "studi/isola-marija-stibilj/index.html#la-za-cimbia-il-turno",
+      "title": "Il reparto, i carichi, i turni"
     },
     {
-      "href": "studi/wagna/index.html#una-notte-senza-permesso",
-      "title": "Una notte senza permesso"
-    },
-    {
-      "href": "studi/wagna/index.html#chi-compare-nelle-foto",
-      "title": "Chi compare nelle fotografie"
-    },
-    {
-      "href": "studi/wagna/index.html#la-vendita-di-vienna",
-      "title": "Una vendita di Natale a Vienna"
-    },
-    {
-      "href": "studi/nomi/index.html#wagna",
-      "title": "Repertorio dei nomi dei luoghi"
-    }
-  ],
-  "luoghi/gorizia": [
-    {
-      "href": "studi/wagna/index.html#due-partenze",
-      "title": "Due partenze, un campo in Stiria"
-    },
-    {
-      "href": "studi/wagna/index.html#il-treno-dei-furlani",
-      "title": "A Trieste è vietato scendere"
-    },
-    {
-      "href": "studi/bambini-esuli-di-pola/index.html#gorizia-2023",
-      "title": "Da un ricettario a un incontro a Gorizia"
-    },
-    {
-      "href": "studi/gorizia-buenos-aires/index.html#leban-registro-e-giornale",
-      "title": "Chi scrisse la parola «commerciante»?"
-    },
-    {
-      "href": "studi/gorizia-buenos-aires/index.html#silvio-paulin-due-partenze",
-      "title": "Come si ricostruiscono sei anni di separazione?"
-    },
-    {
-      "href": "studi/grado-profughi/index.html#cercare-una-famiglia",
-      "title": "Cercare le tracce di una famiglia"
-    },
-    {
-      "href": "studi/campagnuzza/index.html#confine-e-casa",
-      "title": "Un nuovo confine e il bisogno di casa"
-    },
-    {
-      "href": "studi/campagnuzza/index.html#terreno-e-alloggi",
-      "title": "Una cessione di terreno, ventidue edifici, ottantotto alloggi"
-    },
-    {
-      "href": "studi/campagnuzza/index.html#parrocchia-e-memoria",
-      "title": "La parrocchia, il quartiere e le immagini"
-    },
-    {
-      "href": "studi/campagnuzza/index.html#lezione",
-      "title": "Leggere quattro fonti: decreto, immagini, testimonianza, film"
-    },
-    {
-      "href": "studi/campagnuzza/index.html#universita",
-      "title": "Date diverse, prove diverse: una nota per la traccia universitaria"
-    },
-    {
-      "href": "studi/campagnuzza/index.html#sosta-piazza-fiume",
-      "title": "Sosta 1 · Piazza Fiume / Reški trg"
-    },
-    {
-      "href": "studi/campagnuzza/index.html#sosta-collegio-filzi",
-      "title": "Sosta 2 · Il luogo dell’ex collegio Fabio Filzi"
-    },
-    {
-      "href": "studi/campagnuzza/index.html#sosta-chiesa",
-      "title": "Sosta 3 · Madonna della Misericordia"
-    },
-    {
-      "href": "studi/alessandria/index.html#lavoro-di-cura",
-      "title": "Una balia lontana da casa"
-    },
-    {
-      "href": "studi/alessandria/index.html#marija-koron",
-      "title": "Marija Koron, la bambinaia dei Douek"
-    },
-    {
-      "href": "studi/alessandria/index.html#lettere-tra-alessandria-e-bilje",
-      "title": "Una lettera tra Alessandria e Bilje"
-    },
-    {
-      "href": "studi/profughi/index.html#frontiera-in-movimento",
-      "title": "Quando il confine divenne fronte"
-    },
-    {
-      "href": "studi/profughi/index.html#zaledje-asburgico",
-      "title": "Nell’interno asburgico: campi, scuole e famiglie"
-    },
-    {
-      "href": "studi/profughi/index.html#rifugio-in-italia",
-      "title": "Verso l’Italia: una famiglia fra Lucca e Casale"
-    },
-    {
-      "href": "studi/profughi/index.html#ritorni-a-tappe",
-      "title": "Il ritorno fu un’altra tappa"
-    },
-    {
-      "href": "studi/abitare/index.html#nuovo-centro",
-      "title": "Un centro nuovo per un retroterra diviso"
-    },
-    {
-      "href": "studi/abitare/index.html#disegno-cantiere",
-      "title": "Dal disegno al cantiere"
-    },
-    {
-      "href": "studi/abitare/index.html#stanovanja-in-groblja",
-      "title": "Le prime case e le tombe in città"
-    },
-    {
-      "href": "studi/abitare/index.html#prehodi-e-permessi",
-      "title": "Passare, incontrarsi, fare provvista"
-    },
-    {
-      "href": "studi/abitare/index.html#passaggi-quotidiani-lavoro-commercio",
-      "title": "Quante volte si poteva passare il confine?"
-    },
-    {
-      "href": "studi/abitare/index.html#marija-mercina-scuola-e-confine",
-      "title": "Marija Mercina fra il ginnasio, i ciliegi e il confine"
-    },
-    {
-      "href": "studi/abitare/index.html#anita-glavicich",
-      "title": "Una casa a Campagnuzza, una famiglia a New York"
-    },
-    {
-      "href": "studi/abitare/index.html#un-libro-per-sessantacinque-studenti",
-      "title": "Ljubka Šorli, un libro per sessantacinque studenti"
-    },
-    {
-      "href": "studi/gorizia-in-volo/index.html#delavnica-via-cappella",
-      "title": "Una bottega, due fratelli"
-    },
-    {
-      "href": "studi/gorizia-in-volo/index.html#porocilo-septembra",
-      "title": "Un giornale prima dei voli"
-    },
-    {
-      "href": "studi/gorizia-in-volo/index.html#novemberski-poleti",
-      "title": "Il 25 novembre e il volo più lungo"
-    },
-    {
-      "href": "studi/gorizia-in-volo/index.html#poskus-in-spomin",
-      "title": "L’incidente, la memoria e i limiti del primato"
-    },
-    {
-      "href": "studi/tabacco-adriatico/index.html#gorizia-proposta-1947",
-      "title": "Una proposta per Gorizia, poi una fabbrica distinta"
-    },
-    {
-      "href": "studi/san-giovanni/index.html#giornale-e-assemblee-gorizia",
-      "title": "Il giornale e le assemblee nei reparti di Gorizia"
-    },
-    {
-      "href": "studi/cecilia-seghizzi/index.html#cecilia-loqua-wagna-1923",
-      "title": "Dall’infanzia a Wagna alla gita a Loqua"
-    },
-    {
-      "href": "studi/carolina-luzzatto-stampa/index.html#una-pagina-due-citta",
-      "title": "Una pagina, due città immaginate"
-    },
-    {
-      "href": "studi/carolina-luzzatto-stampa/index.html#firma-e-data",
-      "title": "Una firma che non è un nome"
-    },
-    {
-      "href": "studi/carolina-luzzatto-stampa/index.html#redattore-firma-responsabile",
-      "title": "Cronaca, firma e responsabilità"
-    },
-    {
-      "href": "studi/carolina-luzzatto-stampa/index.html#la-direttrice-e-la-prova",
-      "title": "La direttrice e la prova"
-    },
-    {
-      "href": "studi/una-piazza-due-stati/index.html#accesso-alla-stazione",
-      "title": "Una stazione aveva bisogno di una strada"
-    },
-    {
-      "href": "studi/una-piazza-due-stati/index.html#due-giornali-1906",
-      "title": "Due giornali sloveni davanti al nome della stazione"
-    },
-    {
-      "href": "studi/una-piazza-due-stati/index.html#piazzale-1947",
-      "title": "Il confine attraversa il piazzale"
-    },
-    {
-      "href": "studi/una-piazza-due-stati/index.html#la-prima-apertura",
-      "title": "Aprire un varco non basta"
-    },
-    {
-      "href": "studi/una-piazza-due-stati/index.html#due-sindaci",
-      "title": "Che cosa ricordavano i due sindaci"
-    },
-    {
-      "href": "studi/una-piazza-due-stati/index.html#aprire-la-rete",
-      "title": "Un piazzale entra in una rete di città"
-    },
-    {
-      "href": "studi/una-piazza-due-stati/index.html#per-la-classe",
-      "title": "Due ore in classe. Come cambiò l’accesso alla stazione?"
-    },
-    {
-      "href": "studi/censimento-1910/index.html#gorizia",
-      "title": "Trentuno case a Campagnuzza"
-    },
-    {
-      "href": "studi/archivi/index.html#tre-voci-nel-film-di-porro",
-      "title": "Livia Menis, Veniero Venier e Francesco Tromba nel film di Alessandro Porro"
-    },
-    {
-      "href": "studi/nomi/index.html#gorizia",
-      "title": "Repertorio dei nomi dei luoghi"
-    }
-  ],
-  "luoghi/darda": [
-    {
-      "href": "studi/wagna/index.html#due-partenze",
-      "title": "Due partenze, un campo in Stiria"
-    },
-    {
-      "href": "studi/wagna/index.html#la-fermata-di-darda",
-      "title": "A Darda un cappello passa di mano"
-    },
-    {
-      "href": "studi/nomi/index.html#darda",
-      "title": "Repertorio dei nomi dei luoghi"
-    }
-  ],
-  "vite/antonia-e-maria-dalino": [
-    {
-      "href": "studi/wagna/index.html#due-partenze",
-      "title": "Due partenze, un campo in Stiria"
-    },
-    {
-      "href": "studi/wagna/index.html#la-fermata-di-darda",
-      "title": "A Darda un cappello passa di mano"
-    },
-    {
-      "href": "studi/wagna/index.html#chi-compare-nelle-foto",
-      "title": "Chi compare nelle fotografie"
-    },
-    {
-      "href": "studi/wagna/index.html#la-vendita-di-vienna",
-      "title": "Una vendita di Natale a Vienna"
-    }
-  ],
-  "vite/clemente-furlani": [
-    {
-      "href": "studi/wagna/index.html#due-partenze",
-      "title": "Due partenze, un campo in Stiria"
-    },
-    {
-      "href": "studi/wagna/index.html#il-treno-dei-furlani",
-      "title": "A Trieste è vietato scendere"
-    }
-  ],
-  "luoghi/rovigno": [
-    {
-      "href": "studi/wagna/index.html#la-fermata-di-darda",
-      "title": "A Darda un cappello passa di mano"
-    },
-    {
-      "href": "studi/wagna/index.html#una-notte-senza-permesso",
-      "title": "Una notte senza permesso"
-    },
-    {
-      "href": "studi/tabacco-adriatico/index.html#rovigno-1872",
-      "title": "La manifattura e le sue operaie"
-    },
-    {
-      "href": "studi/tabacco-adriatico/index.html#renata-budicin",
-      "title": "Le scarpe di Libera nel conto dell’assistenza"
-    },
-    {
-      "href": "studi/rovigno-canti-1877/index.html#augurio-e-serenata",
-      "title": "Improvvisare un augurio, cantare dal porto"
-    },
-    {
-      "href": "studi/confronti/index.html#tromba-ricordo-e-tracce",
-      "title": "Quando Francesco seppe di Vines"
-    },
-    {
-      "href": "studi/nomi/index.html#rovigno",
-      "title": "Repertorio dei nomi dei luoghi"
-    }
-  ],
-  "luoghi/vienna": [
-    {
-      "href": "studi/wagna/index.html#la-fermata-di-darda",
-      "title": "A Darda un cappello passa di mano"
-    },
-    {
-      "href": "studi/wagna/index.html#la-vendita-di-vienna",
-      "title": "Una vendita di Natale a Vienna"
-    },
-    {
-      "href": "studi/nomi/index.html#vienna",
+      "href": "studi/nomi/index.html#isola",
       "title": "Repertorio dei nomi dei luoghi"
     }
   ],
   "luoghi/trieste": [
     {
+      "href": "studi/sport-esodo/index.html#nino-benvenuti",
+      "title": "Nino Benvenuti, le tre colonne e lo scoglio"
+    },
+    {
+      "href": "studi/sport-esodo/index.html#abdon-pamich",
+      "title": "Abdon Pamich racconta la partenza al microfono di Fiume"
+    },
+    {
+      "href": "studi/sport-esodo/index.html#due-citta",
+      "title": "Perché il 1947 ha un significato diverso a Isola e a Fiume"
+    },
+    {
       "href": "studi/wagna/index.html#il-treno-dei-furlani",
       "title": "A Trieste è vietato scendere"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#fulvia-mattioli",
+      "title": "Fulvia Mattioli e la paura di non rivedere Pola"
     },
     {
       "href": "studi/alessandria/index.html#lavoro-tra-trieste-e-alessandria-1897",
@@ -529,6 +245,472 @@ const researchConnections = {
       "title": "Zone A e B: stessa lettera, diverso ordinamento"
     }
   ],
+  "vite/nino-benvenuti": [
+    {
+      "href": "studi/sport-esodo/index.html#nino-benvenuti",
+      "title": "Nino Benvenuti, le tre colonne e lo scoglio"
+    },
+    {
+      "href": "studi/sport-esodo/index.html#due-citta",
+      "title": "Perché il 1947 ha un significato diverso a Isola e a Fiume"
+    }
+  ],
+  "luoghi/fiume": [
+    {
+      "href": "studi/sport-esodo/index.html#abdon-pamich",
+      "title": "Abdon Pamich racconta la partenza al microfono di Fiume"
+    },
+    {
+      "href": "studi/sport-esodo/index.html#orlando-sirola",
+      "title": "Orlando Sirola e l’avversario della finale di Venezia"
+    },
+    {
+      "href": "studi/sport-esodo/index.html#due-citta",
+      "title": "Perché il 1947 ha un significato diverso a Isola e a Fiume"
+    },
+    {
+      "href": "studi/rotte/index.html#da-udine-a-bonegilla",
+      "title": "La Neptunia da Genova a Melbourne"
+    },
+    {
+      "href": "studi/operai-in-jugoslavia/index.html#bellobarbich-percorso-distinto",
+      "title": "Bellobarbich: un altro stabilimento, un altro carcere"
+    },
+    {
+      "href": "studi/corso-9/index.html#le-vetrine",
+      "title": "Le vetrine sul Corso, l’albergo sul retro"
+    },
+    {
+      "href": "studi/corso-9/index.html#raccontare-esodo",
+      "title": "Il negozio dei Papetti e l’esodo da Fiume"
+    },
+    {
+      "href": "studi/corso-9/index.html#dietro-le-vetrine",
+      "title": "Dietro le vetrine, una pianta del 1928"
+    },
+    {
+      "href": "studi/corso-9/index.html#due-annuari",
+      "title": "Due registri per lo stesso civico"
+    },
+    {
+      "href": "studi/corso-9/index.html#la-famiglia",
+      "title": "La parola che Franco riconosceva"
+    },
+    {
+      "href": "studi/corso-9/index.html#la-libreria",
+      "title": "Una libraia apre le porte"
+    },
+    {
+      "href": "studi/corso-9/index.html#sulle-carte",
+      "title": "Ritrovare il Corso su due carte"
+    },
+    {
+      "href": "studi/porti/index.html#lo-splendido",
+      "title": "Lo Splendido, dal cantiere di Fiume al porto di Trieste"
+    },
+    {
+      "href": "studi/budapest/index.html#chi-governava-fiume",
+      "title": "Chi governava la città e il porto?"
+    },
+    {
+      "href": "studi/budapest/index.html#binari-merci-e-assemblee",
+      "title": "Dai vagoni ai moli, dai moli all’assemblea"
+    },
+    {
+      "href": "studi/budapest/index.html#un-ritratto-in-via-sant-andrea",
+      "title": "Due sposi in via St. Andrea"
+    },
+    {
+      "href": "studi/voci-istriane/index.html#fogli-di-famiglia",
+      "title": "Chi scrive quando la storia la racconta il padre?"
+    },
+    {
+      "href": "studi/fiume-1813/index.html#il-dispaccio",
+      "title": "Il nome che manca nel dispaccio"
+    },
+    {
+      "href": "studi/fiume-1813/index.html#richieste-e-riconoscimento",
+      "title": "Le richieste e il riconoscimento della città"
+    },
+    {
+      "href": "studi/fiume-1813/index.html#stampa-e-memoria",
+      "title": "Dalla prima cronaca alla leggenda del museo"
+    },
+    {
+      "href": "studi/persecuzioni/index.html#fiume-liste-lavoro",
+      "title": "Fiume: famiglie, mestieri e liste"
+    },
+    {
+      "href": "studi/persecuzioni/index.html#maurizio-e-armida-halpern",
+      "title": "Maurizio e Armida Halpern, una famiglia nelle carte di Fiume"
+    },
+    {
+      "href": "studi/versi-memorie-disegni/index.html#laura-marchig-ricettario-schmarrn",
+      "title": "I fogli di ricette di casa Marchig a Fiume"
+    },
+    {
+      "href": "studi/confronti/index.html#arresto-halpern",
+      "title": "18 o 20 marzo? La data dell’arresto degli Halpern"
+    },
+    {
+      "href": "studi/trattati/index.html#rapallo",
+      "title": "Fiume e Zara sotto lo stesso trattato"
+    },
+    {
+      "href": "studi/archivi/index.html#fiume-registri-giornali",
+      "title": "Fiume nei registri e nei giornali"
+    },
+    {
+      "href": "studi/nomi/index.html#fiume",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/abdon-pamich": [
+    {
+      "href": "studi/sport-esodo/index.html#abdon-pamich",
+      "title": "Abdon Pamich racconta la partenza al microfono di Fiume"
+    },
+    {
+      "href": "studi/sport-esodo/index.html#due-citta",
+      "title": "Perché il 1947 ha un significato diverso a Isola e a Fiume"
+    }
+  ],
+  "vite/orlando-sirola": [
+    {
+      "href": "studi/sport-esodo/index.html#orlando-sirola",
+      "title": "Orlando Sirola e l’avversario della finale di Venezia"
+    },
+    {
+      "href": "studi/sport-esodo/index.html#due-citta",
+      "title": "Perché il 1947 ha un significato diverso a Isola e a Fiume"
+    }
+  ],
+  "luoghi/wagna": [
+    {
+      "href": "studi/wagna/index.html#due-partenze",
+      "title": "Due partenze, un campo in Stiria"
+    },
+    {
+      "href": "studi/wagna/index.html#la-fermata-di-darda",
+      "title": "A Darda un cappello passa di mano"
+    },
+    {
+      "href": "studi/wagna/index.html#il-treno-dei-furlani",
+      "title": "A Trieste è vietato scendere"
+    },
+    {
+      "href": "studi/wagna/index.html#una-notte-senza-permesso",
+      "title": "Una notte senza permesso"
+    },
+    {
+      "href": "studi/wagna/index.html#chi-compare-nelle-foto",
+      "title": "Chi compare nelle fotografie"
+    },
+    {
+      "href": "studi/wagna/index.html#la-vendita-di-vienna",
+      "title": "Una vendita di Natale a Vienna"
+    },
+    {
+      "href": "studi/nomi/index.html#wagna",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "luoghi/gorizia": [
+    {
+      "href": "studi/wagna/index.html#due-partenze",
+      "title": "Due partenze, un campo in Stiria"
+    },
+    {
+      "href": "studi/wagna/index.html#il-treno-dei-furlani",
+      "title": "A Trieste è vietato scendere"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#fulvia-mattioli",
+      "title": "Fulvia Mattioli e la paura di non rivedere Pola"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#gorizia-2023",
+      "title": "Da un ricettario a un incontro a Gorizia"
+    },
+    {
+      "href": "studi/gorizia-buenos-aires/index.html#leban-registro-e-giornale",
+      "title": "Chi scrisse la parola «commerciante»?"
+    },
+    {
+      "href": "studi/gorizia-buenos-aires/index.html#silvio-paulin-due-partenze",
+      "title": "Come si ricostruiscono sei anni di separazione?"
+    },
+    {
+      "href": "studi/grado-profughi/index.html#cercare-una-famiglia",
+      "title": "Cercare le tracce di una famiglia"
+    },
+    {
+      "href": "studi/campagnuzza/index.html#confine-e-casa",
+      "title": "Un nuovo confine e il bisogno di casa"
+    },
+    {
+      "href": "studi/campagnuzza/index.html#terreno-e-alloggi",
+      "title": "Una cessione di terreno, ventidue edifici, ottantotto alloggi"
+    },
+    {
+      "href": "studi/campagnuzza/index.html#parrocchia-e-memoria",
+      "title": "La parrocchia, il quartiere e le immagini"
+    },
+    {
+      "href": "studi/campagnuzza/index.html#lezione",
+      "title": "Leggere quattro fonti: decreto, immagini, testimonianza, film"
+    },
+    {
+      "href": "studi/campagnuzza/index.html#universita",
+      "title": "Date diverse, prove diverse: una nota per la traccia universitaria"
+    },
+    {
+      "href": "studi/campagnuzza/index.html#sosta-piazza-fiume",
+      "title": "Sosta 1 · Piazza Fiume / Reški trg"
+    },
+    {
+      "href": "studi/campagnuzza/index.html#sosta-collegio-filzi",
+      "title": "Sosta 2 · Il luogo dell’ex collegio Fabio Filzi"
+    },
+    {
+      "href": "studi/campagnuzza/index.html#sosta-chiesa",
+      "title": "Sosta 3 · Madonna della Misericordia"
+    },
+    {
+      "href": "studi/alessandria/index.html#lavoro-di-cura",
+      "title": "Una balia lontana da casa"
+    },
+    {
+      "href": "studi/alessandria/index.html#marija-koron",
+      "title": "Marija Koron, la bambinaia dei Douek"
+    },
+    {
+      "href": "studi/alessandria/index.html#lettere-tra-alessandria-e-bilje",
+      "title": "Una lettera tra Alessandria e Bilje"
+    },
+    {
+      "href": "studi/profughi/index.html#frontiera-in-movimento",
+      "title": "Quando il confine divenne fronte"
+    },
+    {
+      "href": "studi/profughi/index.html#zaledje-asburgico",
+      "title": "Nell’interno asburgico: campi, scuole e famiglie"
+    },
+    {
+      "href": "studi/profughi/index.html#rifugio-in-italia",
+      "title": "Verso l’Italia: una famiglia fra Lucca e Casale"
+    },
+    {
+      "href": "studi/profughi/index.html#ritorni-a-tappe",
+      "title": "Il ritorno fu un’altra tappa"
+    },
+    {
+      "href": "studi/abitare/index.html#nuovo-centro",
+      "title": "Un centro nuovo per un retroterra diviso"
+    },
+    {
+      "href": "studi/abitare/index.html#disegno-cantiere",
+      "title": "Dal disegno al cantiere"
+    },
+    {
+      "href": "studi/abitare/index.html#stanovanja-in-groblja",
+      "title": "Le prime case e le tombe in città"
+    },
+    {
+      "href": "studi/abitare/index.html#prehodi-e-permessi",
+      "title": "Passare, incontrarsi, fare provvista"
+    },
+    {
+      "href": "studi/abitare/index.html#passaggi-quotidiani-lavoro-commercio",
+      "title": "Quante volte si poteva passare il confine?"
+    },
+    {
+      "href": "studi/abitare/index.html#marija-mercina-scuola-e-confine",
+      "title": "Marija Mercina fra il ginnasio, i ciliegi e il confine"
+    },
+    {
+      "href": "studi/abitare/index.html#anita-glavicich",
+      "title": "Una casa a Campagnuzza, una famiglia a New York"
+    },
+    {
+      "href": "studi/abitare/index.html#un-libro-per-sessantacinque-studenti",
+      "title": "Ljubka Šorli, un libro per sessantacinque studenti"
+    },
+    {
+      "href": "studi/gorizia-in-volo/index.html#delavnica-via-cappella",
+      "title": "Una bottega, due fratelli"
+    },
+    {
+      "href": "studi/gorizia-in-volo/index.html#porocilo-septembra",
+      "title": "Un giornale prima dei voli"
+    },
+    {
+      "href": "studi/gorizia-in-volo/index.html#novemberski-poleti",
+      "title": "Il 25 novembre e il volo più lungo"
+    },
+    {
+      "href": "studi/gorizia-in-volo/index.html#poskus-in-spomin",
+      "title": "L’incidente, la memoria e i limiti del primato"
+    },
+    {
+      "href": "studi/tabacco-adriatico/index.html#gorizia-proposta-1947",
+      "title": "Una proposta per Gorizia, poi una fabbrica distinta"
+    },
+    {
+      "href": "studi/san-giovanni/index.html#giornale-e-assemblee-gorizia",
+      "title": "Il giornale e le assemblee nei reparti di Gorizia"
+    },
+    {
+      "href": "studi/cecilia-seghizzi/index.html#cecilia-loqua-wagna-1923",
+      "title": "Dall’infanzia a Wagna alla gita a Loqua"
+    },
+    {
+      "href": "studi/carolina-luzzatto-stampa/index.html#una-pagina-due-citta",
+      "title": "Una pagina, due città immaginate"
+    },
+    {
+      "href": "studi/carolina-luzzatto-stampa/index.html#firma-e-data",
+      "title": "Una firma che non è un nome"
+    },
+    {
+      "href": "studi/carolina-luzzatto-stampa/index.html#redattore-firma-responsabile",
+      "title": "Cronaca, firma e responsabilità"
+    },
+    {
+      "href": "studi/carolina-luzzatto-stampa/index.html#la-direttrice-e-la-prova",
+      "title": "La direttrice e la prova"
+    },
+    {
+      "href": "studi/una-piazza-due-stati/index.html#accesso-alla-stazione",
+      "title": "Una stazione aveva bisogno di una strada"
+    },
+    {
+      "href": "studi/una-piazza-due-stati/index.html#due-giornali-1906",
+      "title": "Due giornali sloveni davanti al nome della stazione"
+    },
+    {
+      "href": "studi/una-piazza-due-stati/index.html#jerkic-cartoline-gregorcic",
+      "title": "Le duemila cartoline di Anton Jerkič"
+    },
+    {
+      "href": "studi/una-piazza-due-stati/index.html#piazzale-1947",
+      "title": "Il confine attraversa il piazzale"
+    },
+    {
+      "href": "studi/una-piazza-due-stati/index.html#la-prima-apertura",
+      "title": "Aprire un varco non basta"
+    },
+    {
+      "href": "studi/una-piazza-due-stati/index.html#due-sindaci",
+      "title": "Che cosa ricordavano i due sindaci"
+    },
+    {
+      "href": "studi/una-piazza-due-stati/index.html#aprire-la-rete",
+      "title": "Un piazzale entra in una rete di città"
+    },
+    {
+      "href": "studi/una-piazza-due-stati/index.html#per-la-classe",
+      "title": "Due ore in classe. Come cambiò l’accesso alla stazione?"
+    },
+    {
+      "href": "studi/censimento-1910/index.html#gorizia",
+      "title": "Trentuno case a Campagnuzza"
+    },
+    {
+      "href": "studi/archivi/index.html#tre-voci-nel-film-di-porro",
+      "title": "Livia Menis, Veniero Venier e Francesco Tromba nel film di Alessandro Porro"
+    },
+    {
+      "href": "studi/nomi/index.html#gorizia",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "luoghi/darda": [
+    {
+      "href": "studi/wagna/index.html#due-partenze",
+      "title": "Due partenze, un campo in Stiria"
+    },
+    {
+      "href": "studi/wagna/index.html#la-fermata-di-darda",
+      "title": "A Darda un cappello passa di mano"
+    },
+    {
+      "href": "studi/nomi/index.html#darda",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "vite/antonia-e-maria-dalino": [
+    {
+      "href": "studi/wagna/index.html#due-partenze",
+      "title": "Due partenze, un campo in Stiria"
+    },
+    {
+      "href": "studi/wagna/index.html#la-fermata-di-darda",
+      "title": "A Darda un cappello passa di mano"
+    },
+    {
+      "href": "studi/wagna/index.html#chi-compare-nelle-foto",
+      "title": "Chi compare nelle fotografie"
+    },
+    {
+      "href": "studi/wagna/index.html#la-vendita-di-vienna",
+      "title": "Una vendita di Natale a Vienna"
+    }
+  ],
+  "vite/clemente-furlani": [
+    {
+      "href": "studi/wagna/index.html#due-partenze",
+      "title": "Due partenze, un campo in Stiria"
+    },
+    {
+      "href": "studi/wagna/index.html#il-treno-dei-furlani",
+      "title": "A Trieste è vietato scendere"
+    }
+  ],
+  "luoghi/rovigno": [
+    {
+      "href": "studi/wagna/index.html#la-fermata-di-darda",
+      "title": "A Darda un cappello passa di mano"
+    },
+    {
+      "href": "studi/wagna/index.html#una-notte-senza-permesso",
+      "title": "Una notte senza permesso"
+    },
+    {
+      "href": "studi/tabacco-adriatico/index.html#rovigno-1872",
+      "title": "La manifattura e le sue operaie"
+    },
+    {
+      "href": "studi/tabacco-adriatico/index.html#renata-budicin",
+      "title": "Le scarpe di Libera nel conto dell’assistenza"
+    },
+    {
+      "href": "studi/rovigno-canti-1877/index.html#augurio-e-serenata",
+      "title": "Improvvisare un augurio, cantare dal porto"
+    },
+    {
+      "href": "studi/confronti/index.html#tromba-ricordo-e-tracce",
+      "title": "Quando Francesco seppe di Vines"
+    },
+    {
+      "href": "studi/nomi/index.html#rovigno",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
+  "luoghi/vienna": [
+    {
+      "href": "studi/wagna/index.html#la-fermata-di-darda",
+      "title": "A Darda un cappello passa di mano"
+    },
+    {
+      "href": "studi/wagna/index.html#la-vendita-di-vienna",
+      "title": "Una vendita di Natale a Vienna"
+    },
+    {
+      "href": "studi/nomi/index.html#vienna",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
   "vite/maria-cherin": [
     {
       "href": "studi/wagna/index.html#una-notte-senza-permesso",
@@ -611,6 +793,10 @@ const researchConnections = {
     {
       "href": "studi/bambini-esuli-di-pola/index.html#lidia-bastianich",
       "title": "Lidia Bastianich e la finestra del campo profughi"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#fulvia-mattioli",
+      "title": "Fulvia Mattioli e la paura di non rivedere Pola"
     },
     {
       "href": "studi/rotte/index.html#giulio-marongiu-pola-fertilia",
@@ -793,6 +979,12 @@ const researchConnections = {
     {
       "href": "studi/bambini-esuli-di-pola/index.html#gorizia-2023",
       "title": "Da un ricettario a un incontro a Gorizia"
+    }
+  ],
+  "vite/fulvia-mattioli": [
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#fulvia-mattioli",
+      "title": "Fulvia Mattioli e la paura di non rivedere Pola"
     }
   ],
   "vite/rudolf-leban": [
@@ -1033,100 +1225,6 @@ const researchConnections = {
       "title": "Quattro passaggi da Trieste a Halifax"
     }
   ],
-  "luoghi/fiume": [
-    {
-      "href": "studi/rotte/index.html#da-udine-a-bonegilla",
-      "title": "La Neptunia da Genova a Melbourne"
-    },
-    {
-      "href": "studi/operai-in-jugoslavia/index.html#bellobarbich-percorso-distinto",
-      "title": "Bellobarbich: un altro stabilimento, un altro carcere"
-    },
-    {
-      "href": "studi/corso-9/index.html#le-vetrine",
-      "title": "Le vetrine sul Corso, l’albergo sul retro"
-    },
-    {
-      "href": "studi/corso-9/index.html#raccontare-esodo",
-      "title": "Il negozio dei Papetti e l’esodo da Fiume"
-    },
-    {
-      "href": "studi/corso-9/index.html#dietro-le-vetrine",
-      "title": "Dietro le vetrine, una pianta del 1928"
-    },
-    {
-      "href": "studi/corso-9/index.html#due-annuari",
-      "title": "Due registri per lo stesso civico"
-    },
-    {
-      "href": "studi/corso-9/index.html#la-famiglia",
-      "title": "La parola che Franco riconosceva"
-    },
-    {
-      "href": "studi/corso-9/index.html#la-libreria",
-      "title": "Una libraia apre le porte"
-    },
-    {
-      "href": "studi/corso-9/index.html#sulle-carte",
-      "title": "Ritrovare il Corso su due carte"
-    },
-    {
-      "href": "studi/porti/index.html#lo-splendido",
-      "title": "Lo Splendido, dal cantiere di Fiume al porto di Trieste"
-    },
-    {
-      "href": "studi/budapest/index.html#chi-governava-fiume",
-      "title": "Chi governava la città e il porto?"
-    },
-    {
-      "href": "studi/budapest/index.html#binari-merci-e-assemblee",
-      "title": "Dai vagoni ai moli, dai moli all’assemblea"
-    },
-    {
-      "href": "studi/budapest/index.html#un-ritratto-in-via-sant-andrea",
-      "title": "Due sposi in via St. Andrea"
-    },
-    {
-      "href": "studi/voci-istriane/index.html#fogli-di-famiglia",
-      "title": "Chi scrive quando la storia la racconta il padre?"
-    },
-    {
-      "href": "studi/fiume-1813/index.html#il-dispaccio",
-      "title": "Il nome che manca nel dispaccio"
-    },
-    {
-      "href": "studi/fiume-1813/index.html#richieste-e-riconoscimento",
-      "title": "Le richieste e il riconoscimento della città"
-    },
-    {
-      "href": "studi/fiume-1813/index.html#stampa-e-memoria",
-      "title": "Dalla prima cronaca alla leggenda del museo"
-    },
-    {
-      "href": "studi/persecuzioni/index.html#fiume-liste-lavoro",
-      "title": "Fiume: famiglie, mestieri e liste"
-    },
-    {
-      "href": "studi/persecuzioni/index.html#maurizio-e-armida-halpern",
-      "title": "Maurizio e Armida Halpern, una famiglia nelle carte di Fiume"
-    },
-    {
-      "href": "studi/confronti/index.html#arresto-halpern",
-      "title": "18 o 20 marzo? La data dell’arresto degli Halpern"
-    },
-    {
-      "href": "studi/trattati/index.html#rapallo",
-      "title": "Fiume e Zara sotto lo stesso trattato"
-    },
-    {
-      "href": "studi/archivi/index.html#fiume-registri-giornali",
-      "title": "Fiume nei registri e nei giornali"
-    },
-    {
-      "href": "studi/nomi/index.html#fiume",
-      "title": "Repertorio dei nomi dei luoghi"
-    }
-  ],
   "vite/gina-sinozich": [
     {
       "href": "studi/rotte/index.html#da-udine-a-bonegilla",
@@ -1297,16 +1395,6 @@ const researchConnections = {
     {
       "href": "studi/giro-pieris-1946/index.html#giornali-del-2-luglio",
       "title": "Tre giornali sul tavolo, 2 luglio 1946"
-    }
-  ],
-  "luoghi/isola": [
-    {
-      "href": "studi/isola-marija-stibilj/index.html#la-za-cimbia-il-turno",
-      "title": "Il reparto, i carichi, i turni"
-    },
-    {
-      "href": "studi/nomi/index.html#isola",
-      "title": "Repertorio dei nomi dei luoghi"
     }
   ],
   "vite/marija-stibilj": [
@@ -2277,6 +2365,12 @@ const researchConnections = {
       "title": "La lettera di Šimica Vlahov da El Khatatba"
     }
   ],
+  "vite/anton-jerkic": [
+    {
+      "href": "studi/una-piazza-due-stati/index.html#jerkic-cartoline-gregorcic",
+      "title": "Le duemila cartoline di Anton Jerkič"
+    }
+  ],
   "vite/mate-bastian": [
     {
       "href": "studi/versi-memorie-disegni/index.html#mate-bastian-nebesa",
@@ -2303,6 +2397,12 @@ const researchConnections = {
     {
       "href": "studi/versi-memorie-disegni/index.html#zoran-music",
       "title": "Zoran Mušič, il foglio di Dachau e la tela del 1974"
+    }
+  ],
+  "vite/laura-marchig": [
+    {
+      "href": "studi/versi-memorie-disegni/index.html#laura-marchig-ricettario-schmarrn",
+      "title": "I fogli di ricette di casa Marchig a Fiume"
     }
   ],
   "vite/herman-janez": [
@@ -2431,6 +2531,180 @@ const researchConnections = {
   ]
 };
 const placeStudyGuides = {
+  "isola": [
+    {
+      "title": "Lo sport dopo l’esodo da Isola e da Fiume",
+      "href": "studi/sport-esodo/index.html#nino-benvenuti"
+    },
+    {
+      "title": "Il lavoro della Začimba, i turni di casa",
+      "href": "studi/isola-marija-stibilj/index.html#la-za-cimbia-il-turno"
+    }
+  ],
+  "trieste": [
+    {
+      "title": "Lo sport dopo l’esodo da Isola e da Fiume",
+      "href": "studi/sport-esodo/index.html#nino-benvenuti"
+    },
+    {
+      "title": "Chi poteva lasciare Wagna?",
+      "href": "studi/wagna/index.html#il-treno-dei-furlani"
+    },
+    {
+      "title": "Bambini di Pola, figli dell’esodo",
+      "href": "studi/bambini-esuli-di-pola/index.html#fulvia-mattioli"
+    },
+    {
+      "title": "Le aleksandrinke. Lavorare, curare, tornare",
+      "href": "studi/alessandria/index.html#lavoro-tra-trieste-e-alessandria-1897"
+    },
+    {
+      "title": "Dall’Adriatico al Canada, all’Australia e in Sardegna",
+      "href": "studi/rotte/index.html#quattro-posti-sul-saturnia"
+    },
+    {
+      "title": "Ana Slavec, la levatrice di Banne",
+      "href": "studi/ana-slavec/index.html#ana-slavec-scuola-trieste"
+    },
+    {
+      "title": "Anita Pittoni: il filo e i libri",
+      "href": "studi/anita-pittoni/index.html#anita-pittoni-dal-filo-ai-libri"
+    },
+    {
+      "title": "Il fotografo, lo sciopero e il teatro sloveno di Trieste",
+      "href": "studi/magajna-sciopero-primorski/index.html#trieste-sciopero-generale-1950-magajna"
+    },
+    {
+      "title": "Giordano Cottur e la tappa fermata a Pieris",
+      "href": "studi/giro-pieris-1946/index.html#giornali-del-2-luglio"
+    },
+    {
+      "title": "Il Narodni dom di Trieste, dal teatro alla restituzione",
+      "href": "studi/narodni-dom/index.html#narodni-dom-edificio-e-incendio"
+    },
+    {
+      "title": "Fare scienza sul confine",
+      "href": "studi/scienza-sul-confine/index.html#da-lussingrande-a-miramare"
+    },
+    {
+      "title": "L’atelier Wulz: Trieste in posa",
+      "href": "studi/atelier-wulz/index.html#trieste-prima-del-1891"
+    },
+    {
+      "title": "A che ora sale il mare a Trieste?",
+      "href": "studi/trieste-e-le-maree/index.html#osservazioni-1841"
+    },
+    {
+      "title": "Pescatori e famiglie del Carso triestino",
+      "href": "studi/pescatori-del-carso/index.html#dalla-costa-al-mercato"
+    },
+    {
+      "title": "La ferrovia verso Trieste. Cantieri, orari e lavoro sulla Meridionale",
+      "href": "studi/ferrovia/index.html#traccia-e-cantieri"
+    },
+    {
+      "title": "Marija Franca, lungo la via delle uova",
+      "href": "studi/savrinke/index.html#dopo-la-guerra"
+    },
+    {
+      "title": "Vita, lavoro e parola nelle strutture psichiatriche di frontiera",
+      "href": "studi/san-giovanni/index.html#lavoro-e-cooperativa-trieste"
+    },
+    {
+      "title": "Capitani, merci e lettere nei porti dell’Adriatico",
+      "href": "studi/porti/index.html#da-smirne-a-trieste"
+    },
+    {
+      "title": "Tomizza e Materada: vita e finzione al confine",
+      "href": "studi/tomizza-e-materada/index.html#partenze-e-voce-di-nerio"
+    },
+    {
+      "title": "Il Carso in due libri",
+      "href": "studi/carso-in-pagina/index.html#trieste"
+    },
+    {
+      "title": "In che lingua si imparava? Scuole e famiglie nell’Adriatico orientale",
+      "href": "studi/scuole/index.html#lingue-impero"
+    },
+    {
+      "title": "Dai censimenti alle lettere: persecuzione e resistenza ebraica",
+      "href": "studi/persecuzioni/index.html#censimento-trieste"
+    },
+    {
+      "title": "Una poesia, due lettere, un disegno e un ricettario",
+      "href": "studi/versi-memorie-disegni/index.html#mate-bastian-nebesa"
+    },
+    {
+      "title": "Contare le lingue nel 1910",
+      "href": "studi/censimento-1910/index.html#istruzioni"
+    },
+    {
+      "title": "Il confine nei trattati",
+      "href": "studi/trattati/index.html#carta-1d-1946"
+    },
+    {
+      "title": "Archivi in più lingue",
+      "href": "studi/archivi/index.html#trattato-e-confine-1947"
+    },
+    {
+      "title": "Lessico del confine",
+      "href": "studi/lessico/index.html#regnicoli-pertinenza"
+    }
+  ],
+  "fiume": [
+    {
+      "title": "Lo sport dopo l’esodo da Isola e da Fiume",
+      "href": "studi/sport-esodo/index.html#abdon-pamich"
+    },
+    {
+      "title": "Dall’Adriatico al Canada, all’Australia e in Sardegna",
+      "href": "studi/rotte/index.html#da-udine-a-bonegilla"
+    },
+    {
+      "title": "Valerio Beltrame: lavorare e partire per la Jugoslavia",
+      "href": "studi/operai-in-jugoslavia/index.html#bellobarbich-percorso-distinto"
+    },
+    {
+      "title": "Fiume, Corso 9",
+      "href": "studi/corso-9/index.html#le-vetrine"
+    },
+    {
+      "title": "Capitani, merci e lettere nei porti dell’Adriatico",
+      "href": "studi/porti/index.html#lo-splendido"
+    },
+    {
+      "title": "Vivere e lavorare a Fiume sotto la Corona ungherese",
+      "href": "studi/budapest/index.html#chi-governava-fiume"
+    },
+    {
+      "title": "Scrivere e ascoltare l’istroromeno",
+      "href": "studi/voci-istriane/index.html#fogli-di-famiglia"
+    },
+    {
+      "title": "Karolina e la presa di Fiume",
+      "href": "studi/fiume-1813/index.html#il-dispaccio"
+    },
+    {
+      "title": "Dai censimenti alle lettere: persecuzione e resistenza ebraica",
+      "href": "studi/persecuzioni/index.html#fiume-liste-lavoro"
+    },
+    {
+      "title": "Una poesia, due lettere, un disegno e un ricettario",
+      "href": "studi/versi-memorie-disegni/index.html#laura-marchig-ricettario-schmarrn"
+    },
+    {
+      "title": "Quando le fonti danno date diverse",
+      "href": "studi/confronti/index.html#arresto-halpern"
+    },
+    {
+      "title": "Il confine nei trattati",
+      "href": "studi/trattati/index.html#rapallo"
+    },
+    {
+      "title": "Archivi in più lingue",
+      "href": "studi/archivi/index.html#fiume-registri-giornali"
+    }
+  ],
   "wagna": [
     {
       "title": "Chi poteva lasciare Wagna?",
@@ -2527,108 +2801,6 @@ const placeStudyGuides = {
       "href": "studi/archivi/index.html#tre-voci-nel-film-di-porro"
     }
   ],
-  "trieste": [
-    {
-      "title": "Chi poteva lasciare Wagna?",
-      "href": "studi/wagna/index.html#il-treno-dei-furlani"
-    },
-    {
-      "title": "Le aleksandrinke. Lavorare, curare, tornare",
-      "href": "studi/alessandria/index.html#lavoro-tra-trieste-e-alessandria-1897"
-    },
-    {
-      "title": "Dall’Adriatico al Canada, all’Australia e in Sardegna",
-      "href": "studi/rotte/index.html#quattro-posti-sul-saturnia"
-    },
-    {
-      "title": "Ana Slavec, la levatrice di Banne",
-      "href": "studi/ana-slavec/index.html#ana-slavec-scuola-trieste"
-    },
-    {
-      "title": "Anita Pittoni: il filo e i libri",
-      "href": "studi/anita-pittoni/index.html#anita-pittoni-dal-filo-ai-libri"
-    },
-    {
-      "title": "Il fotografo, lo sciopero e il teatro sloveno di Trieste",
-      "href": "studi/magajna-sciopero-primorski/index.html#trieste-sciopero-generale-1950-magajna"
-    },
-    {
-      "title": "Giordano Cottur e la tappa fermata a Pieris",
-      "href": "studi/giro-pieris-1946/index.html#giornali-del-2-luglio"
-    },
-    {
-      "title": "Il Narodni dom di Trieste, dal teatro alla restituzione",
-      "href": "studi/narodni-dom/index.html#narodni-dom-edificio-e-incendio"
-    },
-    {
-      "title": "Fare scienza sul confine",
-      "href": "studi/scienza-sul-confine/index.html#da-lussingrande-a-miramare"
-    },
-    {
-      "title": "L’atelier Wulz: Trieste in posa",
-      "href": "studi/atelier-wulz/index.html#trieste-prima-del-1891"
-    },
-    {
-      "title": "A che ora sale il mare a Trieste?",
-      "href": "studi/trieste-e-le-maree/index.html#osservazioni-1841"
-    },
-    {
-      "title": "Pescatori e famiglie del Carso triestino",
-      "href": "studi/pescatori-del-carso/index.html#dalla-costa-al-mercato"
-    },
-    {
-      "title": "La ferrovia verso Trieste. Cantieri, orari e lavoro sulla Meridionale",
-      "href": "studi/ferrovia/index.html#traccia-e-cantieri"
-    },
-    {
-      "title": "Marija Franca, lungo la via delle uova",
-      "href": "studi/savrinke/index.html#dopo-la-guerra"
-    },
-    {
-      "title": "Vita, lavoro e parola nelle strutture psichiatriche di frontiera",
-      "href": "studi/san-giovanni/index.html#lavoro-e-cooperativa-trieste"
-    },
-    {
-      "title": "Capitani, merci e lettere nei porti dell’Adriatico",
-      "href": "studi/porti/index.html#da-smirne-a-trieste"
-    },
-    {
-      "title": "Tomizza e Materada: vita e finzione al confine",
-      "href": "studi/tomizza-e-materada/index.html#partenze-e-voce-di-nerio"
-    },
-    {
-      "title": "Il Carso in due libri",
-      "href": "studi/carso-in-pagina/index.html#trieste"
-    },
-    {
-      "title": "In che lingua si imparava? Scuole e famiglie nell’Adriatico orientale",
-      "href": "studi/scuole/index.html#lingue-impero"
-    },
-    {
-      "title": "Dai censimenti alle lettere: persecuzione e resistenza ebraica",
-      "href": "studi/persecuzioni/index.html#censimento-trieste"
-    },
-    {
-      "title": "Una pagina di giornale, due lettere, un disegno",
-      "href": "studi/versi-memorie-disegni/index.html#mate-bastian-nebesa"
-    },
-    {
-      "title": "Contare le lingue nel 1910",
-      "href": "studi/censimento-1910/index.html#istruzioni"
-    },
-    {
-      "title": "Il confine nei trattati",
-      "href": "studi/trattati/index.html#carta-1d-1946"
-    },
-    {
-      "title": "Archivi in più lingue",
-      "href": "studi/archivi/index.html#trattato-e-confine-1947"
-    },
-    {
-      "title": "Lessico del confine",
-      "href": "studi/lessico/index.html#regnicoli-pertinenza"
-    }
-  ],
   "vienna": [
     {
       "title": "Chi poteva lasciare Wagna?",
@@ -2681,7 +2853,7 @@ const placeStudyGuides = {
       "href": "studi/rom-sinti-confine/index.html#circolari-e-confino-1937-1938"
     },
     {
-      "title": "Una pagina di giornale, due lettere, un disegno",
+      "title": "Una poesia, due lettere, un disegno e un ricettario",
       "href": "studi/versi-memorie-disegni/index.html#pola-citta-porto"
     },
     {
@@ -2733,52 +2905,6 @@ const placeStudyGuides = {
       "href": "studi/ana-vidovic-anka-i-stanko/index.html#anka-stanko-due-lingue"
     }
   ],
-  "fiume": [
-    {
-      "title": "Dall’Adriatico al Canada, all’Australia e in Sardegna",
-      "href": "studi/rotte/index.html#da-udine-a-bonegilla"
-    },
-    {
-      "title": "Valerio Beltrame: lavorare e partire per la Jugoslavia",
-      "href": "studi/operai-in-jugoslavia/index.html#bellobarbich-percorso-distinto"
-    },
-    {
-      "title": "Fiume, Corso 9",
-      "href": "studi/corso-9/index.html#le-vetrine"
-    },
-    {
-      "title": "Capitani, merci e lettere nei porti dell’Adriatico",
-      "href": "studi/porti/index.html#lo-splendido"
-    },
-    {
-      "title": "Vivere e lavorare a Fiume sotto la Corona ungherese",
-      "href": "studi/budapest/index.html#chi-governava-fiume"
-    },
-    {
-      "title": "Scrivere e ascoltare l’istroromeno",
-      "href": "studi/voci-istriane/index.html#fogli-di-famiglia"
-    },
-    {
-      "title": "Karolina e la presa di Fiume",
-      "href": "studi/fiume-1813/index.html#il-dispaccio"
-    },
-    {
-      "title": "Dai censimenti alle lettere: persecuzione e resistenza ebraica",
-      "href": "studi/persecuzioni/index.html#fiume-liste-lavoro"
-    },
-    {
-      "title": "Quando le fonti danno date diverse",
-      "href": "studi/confronti/index.html#arresto-halpern"
-    },
-    {
-      "title": "Il confine nei trattati",
-      "href": "studi/trattati/index.html#rapallo"
-    },
-    {
-      "title": "Archivi in più lingue",
-      "href": "studi/archivi/index.html#fiume-registri-giornali"
-    }
-  ],
   "banne": [
     {
       "title": "Ana Slavec, la levatrice di Banne",
@@ -2799,12 +2925,6 @@ const placeStudyGuides = {
     {
       "title": "Giordano Cottur e la tappa fermata a Pieris",
       "href": "studi/giro-pieris-1946/index.html#pieris-e-il-traguardo-di-montebello"
-    }
-  ],
-  "isola": [
-    {
-      "title": "Il lavoro della Začimba, i turni di casa",
-      "href": "studi/isola-marija-stibilj/index.html#la-za-cimbia-il-turno"
     }
   ],
   "monfalcone": [
@@ -2987,7 +3107,7 @@ const placeStudyGuides = {
   ],
   "bukovica": [
     {
-      "title": "Una pagina di giornale, due lettere, un disegno",
+      "title": "Una poesia, due lettere, un disegno e un ricettario",
       "href": "studi/versi-memorie-disegni/index.html#zoran-music"
     }
   ],
@@ -3281,6 +3401,24 @@ const researchStoryPlaceNames = {
 };
 const researchDocuments = [
   {
+    "id": "ritratto-nino-benvenuti",
+    "title": "Il ritratto di Benvenuti del 2010",
+    "date": "2010",
+    "plates": [
+      "studio-sport-esodo-nino-benvenuti"
+    ],
+    "sourceId": "ricerca-554d92ce46a63a",
+    "topic": "Sport ed esodo",
+    "note": "Nino Benvenuti il 10 settembre 2010. Foto della Presidenza della Repubblica Italiana, Quirinale.it. Ritaglio e rielaborazione di Lucas, Wikimedia Commons.",
+    "related": [
+      {
+        "href": "studi/sport-esodo/index.html#nino-benvenuti",
+        "label": "Nino Benvenuti, le tre colonne e lo scoglio"
+      }
+    ],
+    "rightsNote": "Ritaglio di Lucas caricato il 14 settembre 2010. La scheda conserva l’autorizzazione al riuso con attribuzione, registrata da Wikimedia."
+  },
+  {
     "id": "wagna-baracca",
     "title": "Dentro una baracca",
     "date": "1915",
@@ -3423,6 +3561,42 @@ const researchDocuments = [
       }
     ],
     "rightsNote": "Arena di Pola, archivio digitale, CC BY 4.0. Ritaglio della pagina a stampa."
+  },
+  {
+    "id": "fulvia-mattioli-nozze",
+    "title": "Le nozze di Fulvia a Gorizia",
+    "date": "14.07.1964",
+    "plates": [
+      "studio-bambini-esuli-di-pola-fulvia-mattioli"
+    ],
+    "sourceId": "ricerca-b8fceb3afa25fd",
+    "topic": "Dopo l’esodo",
+    "note": "Fulvia Mattioli e Antonio Panizzut, Gorizia, 15 giugno 1964. Foto pubblicata il 14 luglio. Ritaglio dell’archivio Arena di Pola, riprodotto senza modifiche.",
+    "related": [
+      {
+        "href": "studi/bambini-esuli-di-pola/index.html#documento-fulvia-mattioli",
+        "label": "Fulvia Mattioli e la paura di non rivedere Pola"
+      }
+    ],
+    "rightsNote": "L’archivio autorizza il riuso con attribuzione ad Arena di Pola."
+  },
+  {
+    "id": "mattioli-arena-1964",
+    "title": "La pagina del 14 luglio 1964",
+    "date": "14.07.1964",
+    "plates": [
+      "studio-bambini-esuli-di-pola-mattioli-arena-1964"
+    ],
+    "sourceId": "ricerca-afe1695f227256",
+    "topic": "Dopo l’esodo",
+    "note": "Arena di Pola, pagina 2. La cronaca delle nozze occupa l’angolo superiore destro. Pagina intera convertita in WebP.",
+    "related": [
+      {
+        "href": "studi/bambini-esuli-di-pola/index.html#documento-mattioli-arena-1964",
+        "label": "Fulvia Mattioli e la paura di non rivedere Pola"
+      }
+    ],
+    "rightsNote": "L’archivio autorizza il riuso con attribuzione ad Arena di Pola."
   },
   {
     "id": "grado-porto-hafen",
@@ -4523,6 +4697,42 @@ const researchDocuments = [
     "rightsNote": "L’API della Biblioteca Nazionale Austriaca indica per le immagini digitali il riuso non commerciale. Il percorso mostra la pagina intera ridotta e un ritaglio del primo paragrafo."
   },
   {
+    "id": "jerkic-gregorcic",
+    "title": "Il funerale di Simon Gregorčič",
+    "date": "1906?",
+    "plates": [
+      "studio-una-piazza-due-stati-jerkic-cartoline-gregorcic"
+    ],
+    "sourceId": "ricerca-6b426a49ecfd1c",
+    "topic": "Fotografia e stampa a Gorizia",
+    "note": "Anton Jerkič, fotografo ed editore. La biblioteca data la stampa al 1906 con riserva. Sotto la scena si leggono il titolo e quattro versi.",
+    "related": [
+      {
+        "href": "studi/una-piazza-due-stati/index.html#documento-jerkic-cartoline-gregorcic",
+        "label": "Le duemila cartoline di Anton Jerkič"
+      }
+    ],
+    "rightsNote": "La Biblioteca digitale slovena indica il pubblico dominio."
+  },
+  {
+    "id": "gorica-darovi-1907",
+    "title": "Le offerte sul giornale del 15 gennaio 1907",
+    "date": "1907",
+    "plates": [
+      "studio-una-piazza-due-stati-gorica-darovi-1907"
+    ],
+    "sourceId": "ricerca-228b230a4e826e",
+    "topic": "Fotografia e stampa a Gorizia",
+    "note": "Gorica, n. 5, p. 2. La rubrica Darovi è in fondo alla seconda colonna. Biblioteca France Bevk di Nova Gorica, scansione dLib.si. Pagina convertita in WebP.",
+    "related": [
+      {
+        "href": "studi/una-piazza-due-stati/index.html#documento-gorica-darovi-1907",
+        "label": "Le duemila cartoline di Anton Jerkič"
+      }
+    ],
+    "rightsNote": "La Biblioteca digitale slovena indica il pubblico dominio."
+  },
+  {
     "id": "pola-massimiliano-9974",
     "title": "Il monumento a Massimiliano nella Pola di fine Ottocento",
     "date": "1890–1900",
@@ -4687,6 +4897,181 @@ const researchDocuments = [
 ];
 (() => {
   const bibliography = {
+  "ricerca-58decaf21660a2": {
+    "title": "Nino Benvenuti, il re del Madison Square Garden: “A New York mi amano ancora”",
+    "url": "https://lavocedinewyork.com/people/2022/07/23/nino-benvenuti-il-re-del-madison-square-garden-a-new-york-mi-amano-ancora/",
+    "by": "Massimo Cutò · La Voce di New York",
+    "date": "2022",
+    "origin": "Le domande sulla casa di Isola, su Eliano e sulla partenza precedono il racconto della palestra. Nell’ultima risposta Benvenuti torna al mare della sua infanzia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-3d28d0047f38eb": {
+    "title": "Nino Benvenuti: «Senza ricordi non c’è futuro»",
+    "url": "https://lavoce.hr/esuli-e-rimasti-la-voce-del-popolo/nino-benvenuti-senza-ricordi-non-ce-futuro",
+    "by": "Massimo Cutò · La Voce del Popolo",
+    "date": "2022",
+    "origin": "Ripresa dell’intervista uscita a New York. Le due pubblicazioni riportano lo stesso colloquio.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-551cee829e15a5": {
+    "title": "Nino Benvenuti: «Senza ricordi non c’è futuro»",
+    "url": "https://www.anvgd.it/nino-benvenuti-senza-ricordi-non-ce-futuro/",
+    "by": "ANVGD",
+    "date": "2022",
+    "origin": "La copia dell’ANVGD indica La Voce del Popolo del 21 agosto 2022 e conserva il rimando all’intervista originale di Cutò.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-9699ca1c8c20df": {
+    "title": "Nino Benvenuti da Isola d’Istria ai ring di tutto il mondo",
+    "url": "https://www.raiplay.it/video/2025/05/NINO-BENVENUTI-DA-ISOLA-DISTRIA-AI-RING-DI-TUTTO-IL-MONDO-5be8ffa2-a6d8-4a55-9824-b120d49933b2.html",
+    "by": "Rai Friuli Venezia Giulia · RaiPlay",
+    "date": "2011",
+    "origin": "La Rai data il filmato al 2011. Benvenuti ripercorre la partenza per Trieste, le Olimpiadi e il mondiale di New York.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1e708a7ea5abad": {
+    "title": "Addio a Nino Benvenuti",
+    "url": "https://www.coni.it/it/news/addio-a-nino-benvenuti%2C-campione-olimpico-e-mondiale-nel-pugilato-e-atleta-simbolo-che-ha-fatto-grande-l-italia.html",
+    "by": "CONI",
+    "date": "2025",
+    "origin": "Il ricordo del Comitato olimpico italiano del 20 maggio riporta la data di nascita, l’oro di Roma e i titoli mondiali.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-f4291f6f6f210c": {
+    "title": "Le ceneri di Nino Benvenuti disperse in mare a Isola d’Istria",
+    "url": "https://www.ansa.it/nuova_europa/it/notizie/rubriche/politica/2026/05/25/le-ceneri-di-nino-benvenuti-disperse-in-mare-a-isola-distria_808e51ee-ddb3-4d6f-b4c9-47ccbe229ec8.html",
+    "by": "ANSA · Nuova Europa",
+    "date": "2026",
+    "origin": "Il dispaccio del 25 maggio, basato sulla stampa locale, riferisce di una cerimonia privata al largo di Isola.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-79f7310641847b": {
+    "title": "Vrnil se je v Izolo. Leto dni po smrti so v morje raztresli pepel Nina Benvenutija",
+    "url": "https://www.regionalgoriska.si/novica/vrnil-se-je-v-izolo-leto-dni-po-smrti-so-v-morje-raztresli-pepel-nina-benvenutija-",
+    "by": "Regional · T. K.",
+    "date": "2026",
+    "origin": "Cronaca in sloveno del 25 maggio. Riferisce della dispersione delle ceneri in mare davanti a Isola.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-554d92ce46a63a": {
+    "title": "Nino Benvenuti, 10 settembre 2010",
+    "url": "https://commons.wikimedia.org/wiki/File:Nino_Benvenuti.jpg",
+    "by": "Presidenza della Repubblica Italiana · Quirinale.it / Lucas",
+    "date": "2010",
+    "origin": "Ritaglio di Lucas caricato il 14 settembre 2010. La scheda conserva l’autorizzazione al riuso con attribuzione, registrata da Wikimedia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-54817dc6f12e95": {
+    "title": "Abdon Pamich · Archivio della Memoria di Fiume",
+    "url": "https://www.youtube.com/watch?v=DB9_1-xN1Pc",
+    "by": "Gianfranco Miksa, Vanni D’Alessio, Francesco Squarcia · Comunità degli Italiani di Fiume",
+    "date": "2022–2023",
+    "origin": "La scheda del video distingue il colloquio a Fiume del 4 marzo 2022 dalla pubblicazione del 4 ottobre 2023. La registrazione dura poco più di due ore.",
+    "link": "Apri la fonte",
+    "player": {
+      "title": "Ascolta Abdon Pamich a Fiume",
+      "credit": "Archivio della Memoria di Fiume, Comunità degli Italiani. Intervista in italiano del 4 marzo 2022 a cura di Gianfranco Miksa, Vanni D’Alessio e Francesco Squarcia. Durata circa 2 ore e 2 minuti.",
+      "audioOnly": false,
+      "url": "https://www.youtube-nocookie.com/embed/DB9_1-xN1Pc?playsinline=1&rel=0",
+      "chapters": []
+    }
+  },
+  "ricerca-9266372d7fced5": {
+    "title": "Abdon Pamich, intervista del 29 marzo 2024",
+    "url": "https://www.corriere.it/cronache/24_marzo_29/abdon-pamich-intervista-ed4f63f0-ed4a-11ee-9b2a-e24dadf21a23.shtml",
+    "by": "Flavio Vanetti · Corriere della Sera",
+    "date": "2024",
+    "origin": "Nelle prime risposte Pamich distingue il viaggio con Giovanni dagli spostamenti dei genitori. Più avanti ricorda il canottaggio e il desiderio di imbarcarsi.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1f72362472a2df": {
+    "title": "Abdon Pamich · Olympic medals",
+    "url": "https://tokyo2020.coni.it/en/previous-olympics-games/olympic-games/scheda_atleta/6-ABDON_PAMICH.html",
+    "by": "CONI",
+    "date": "1960–1964",
+    "origin": "Scheda dei risultati. Nella marcia di 50 km figurano il bronzo a Roma e l’oro a Tokyo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ab76e0dd18da60": {
+    "title": "Abdon Pamich počasni član Kluba riječkih olimpijaca",
+    "url": "https://www.rijeka.hr/abdon-pamich-pocasni-clan-kluba-rijeckih-olimpijaca/",
+    "by": "Grad Rijeka",
+    "date": "2024",
+    "origin": "Cronaca municipale dell’11 novembre con fotografie della cerimonia e gli interventi di chi accolse Pamich nel club.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-c145665ac0bf08": {
+    "title": "Odluka o dodjeli Zlatne plakete „Grb Grada Rijeke“",
+    "url": "https://sn.rijeka.hr/2026/05/odluka-o-dodjeli-zlatne-plakete-grb-grada-rijeke-71/",
+    "by": "Gradsko vijeće Grada Rijeke · Službene novine, 9/2026",
+    "date": "2026",
+    "origin": "Delibera del 21 maggio, KLASA 024-01/26-01/40. Il destinatario compare subito sotto il titolo dell’atto.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4cede21d579ecc": {
+    "title": "Rijeka razglednica 1933",
+    "url": "https://commons.wikimedia.org/wiki/File:Rijeka_razglednica_1933.png",
+    "by": "Ed. Francesco Slocovich · RokTheCroat",
+    "date": "1933",
+    "origin": "La scheda della scansione data la cartolina al 1933 e identifica la via e la Torre civica.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-02e2f601810593": {
+    "title": "Sirola, Orlando",
+    "url": "https://www.treccani.it/enciclopedia/orlando-sirola_%28Dizionario-Biografico%29/",
+    "by": "Umberto Tulli · Dizionario Biografico degli Italiani, 92",
+    "date": "2018",
+    "origin": "I primi paragrafi ricostruiscono la famiglia, il circolo di Fiume, la sosta a Latina e il trasferimento a Milano nel 1951. La bibliografia include i ricordi della moglie Corise e di chi lo conobbe.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-fab080aaa02444": {
+    "title": "Orlando Sirola",
+    "url": "https://www.fitp.it/Federazione/Storia/Gli-azzurri/Orlando-Sirola",
+    "by": "Federazione Italiana Tennis e Padel",
+    "date": "",
+    "origin": "La scheda federale ricorda le racchette dei fratelli, l’allenatore Valentino Taroni e la finale di doppio a Venezia nel 1953.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-0006bcc5c68443": {
+    "title": "Otvoren prvi teniski turnir Memorial Cucelli–Sirola",
+    "url": "https://www.rijeka.hr/otvoren-prvi-teniski-turnir-memorial-cucelli-sirola/",
+    "by": "Grad Rijeka",
+    "date": "2026",
+    "origin": "Cronaca del 28 marzo. Il Comune indica gli organizzatori e i familiari presenti e pubblica le fotografie della prima edizione.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-bd3311020c0cf0": {
+    "title": "United Nations Treaty Collection · Treaty of Peace with Italy, registration no. 747",
+    "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028028c6f9",
+    "by": "United Nations Treaty Collection",
+    "date": "1947",
+    "origin": "Scheda ufficiale: trattato firmato il 10 febbraio 1947 ed entrato in vigore il 15 settembre 1947.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-007febf6a8ac66": {
+    "title": "Trattato di Parigi (1947) · Fig. 1: carta dell’Istituto Geografico Visceglia (1953)",
+    "url": "https://www.regionestoriafvg.eu/tematiche/tema/252/Trattato-di-Parigi",
+    "by": "Istituto regionale per la storia della Resistenza e dell’Età contemporanea nel Friuli Venezia Giulia",
+    "date": "1953",
+    "origin": "La didascalia identifica la carta come pubblicata dall’Istituto Geografico Visceglia di Roma nel 1953. La pagina dichiara tutti i diritti riservati: qui si fornisce il solo collegamento.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-43bbc7d3b98a24": {
+    "title": "Memorandum of Understanding regarding the Free Territory of Trieste · UNTS 3297",
+    "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028014704f",
+    "by": "United Nations Treaty Collection",
+    "date": "1954",
+    "origin": "Testo e allegati del Memorandum fra Italia, Regno Unito, Stati Uniti e Jugoslavia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ece6fc51a72137": {
+    "title": "United Nations Treaty Collection · I-24848",
+    "url": "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=08000002800cda20",
+    "by": "United Nations Treaty Collection",
+    "date": "1975–1977",
+    "origin": "Trattato di Osimo, artt. 1, 7 e 8, allegati e data di entrata in vigore.",
+    "link": "Apri la fonte"
+  },
   "ricerca-aa465776e22749": {
     "title": "Testimonianze di rovignesi sfollati a Wagna (1915–1918) · Atti, II, 1 · 349",
     "url": "https://crsrv.org/PDF/Atti/Atti-02/Ita-Cherin-Testimonianze-di-rovignesi-sfollati-a-Wagna-1915-1918.pdf#page=2",
@@ -4904,14 +5289,6 @@ const researchDocuments = [
     "origin": "United Nations Treaty Series, vol. 1466, n. 24848, art. 1, p. 74. L’articolo affida agli allegati I e II la descrizione e la carta della parte di frontiera non indicata come tale nel trattato del 1947; non nomina il cimitero. L’allegato II elenca la carta IGM 1:50.000, foglio 088 Gorizia, edizione 1967. Il volume riporta l’entrata in vigore il 3 aprile 1977.",
     "link": "Apri la fonte",
     "localizedBy": true
-  },
-  "ricerca-ece6fc51a72137": {
-    "title": "United Nations Treaty Collection · I-24848",
-    "url": "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=08000002800cda20",
-    "by": "United Nations Treaty Collection",
-    "date": "1975–1977",
-    "origin": "Trattato di Osimo, artt. 1, 7 e 8, allegati e data di entrata in vigore.",
-    "link": "Apri la fonte"
   },
   "ricerca-0dfdf88013b655": {
     "title": "Miren Cemetery.jpg",
@@ -5286,14 +5663,6 @@ const researchDocuments = [
     "origin": "La storia istituzionale distingue il Lager nazista in tempo di guerra dall’uso della Risiera dopo la Liberazione come campo di raccolta per profughi, fino ai primi anni Sessanta.",
     "link": "Apri la fonte"
   },
-  "ricerca-bd3311020c0cf0": {
-    "title": "United Nations Treaty Collection · Treaty of Peace with Italy, registration no. 747",
-    "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028028c6f9",
-    "by": "United Nations Treaty Collection",
-    "date": "1947",
-    "origin": "Scheda ufficiale: trattato firmato il 10 febbraio 1947 ed entrato in vigore il 15 settembre 1947.",
-    "link": "Apri la fonte"
-  },
   "ricerca-c94f6e5550c85f": {
     "title": "The Yugoslav Military Administration and the Economic Circumstances in the Croatian Part of Istria 1945–1947 · University of Zagreb Repository",
     "url": "https://repozitorij.ffzg.unizg.hr/dissertations/ffzg%3A7871/download?file_number=0#page=6",
@@ -5348,6 +5717,54 @@ const researchDocuments = [
     "by": "ANVGD",
     "date": "2021",
     "origin": "La cronaca della visita in municipio durante la Bancarella del 2021 indica il 1956 per il trasferimento a Trieste e attribuisce a Lidia nove anni.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-d49ac066908133": {
+    "title": "Il Piccolo · Da Pola",
+    "url": "https://archivio.ilpiccolo.it/",
+    "by": "Marco Bisiach",
+    "date": "11.02.2022",
+    "origin": "Ritaglio dell’intervista a Fulvia Mattioli, riconoscibile dalla firma e dall’indicazione «Da Pola». Il collegamento porta all’archivio del giornale. Il ritaglio racconta la notte degli interrogatori, la prigionia del padre e la traversata.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b8fceb3afa25fd": {
+    "title": "Vetrinetta nuziale. Panizzut-Mattioli a Gorizia",
+    "url": "https://arenadipola.com/articoli/83146",
+    "by": "L’Arena di Pola · 1431, p. 2",
+    "date": "14.07.1964",
+    "origin": "La cronaca delle nozze del 15 giugno indica i nomi dei genitori della sposa, la laurea in chimica e il lavoro all’ufficio ricerche della Total di Trieste.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-afe1695f227256": {
+    "title": "L’Arena di Pola · 1431, p. 2",
+    "url": "https://arenadipola.com/immagini/pagine/1964/64-0714p002.jpg",
+    "by": "Arena di Pola",
+    "date": "14.07.1964",
+    "origin": "Pagina intera. La notizia con la fotografia è in alto a destra.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-003fb0ebc4bda4": {
+    "title": "Giorno del ricordo. Parlano i testimoni",
+    "url": "https://www.repubblica.it/cultura/2023/02/09/news/foibe_giorno_ricordo_testimoni_meloni-387237843/",
+    "by": "Pierluigi Sabatti · la Repubblica",
+    "date": "09–10.02.2023",
+    "origin": "Il testo riprende le stesse parole sulla traversata e sui ritorni che compaiono nel ritaglio del 2022. La lettura integrale può richiedere un abbonamento.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-454e3285ed0af4": {
+    "title": "Giorno del Ricordo, parlano i testimoni",
+    "url": "https://www.cittanuove-corleone.net/2023/02/memoria-giorno-del-ricordo-parlano-i.html",
+    "by": "Città Nuove Corleone · Pierluigi Sabatti",
+    "date": "2023",
+    "origin": "Ripresa accessibile dell’articolo di Sabatti. Il passaggio su Fulvia precede la testimonianza della figlia di Giorgio Rossaro.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7aeb45bf949d36": {
+    "title": "I quadri del ricordo. Eredità umana degli esuli giuliani, fiumani e dalmati",
+    "url": "https://www.anvgd.it/i-quadri-del-ricordo-una-raccolta-di-testimonianze/",
+    "by": "Emanuele Bugli · Nicolò Nigri · Gianluca De Santi",
+    "date": "",
+    "origin": "Abbiamo consultato un estratto del racconto dedicato a Fulvia Mattioli. Da qui provengono la data della partenza, la destinazione, il nome del piroscafo e il ricordo di Vergarolla. Il collegamento porta alla presentazione del progetto dell’ANVGD.",
     "link": "Apri la fonte"
   },
   "ricerca-ee8e976e835b25": {
@@ -12588,9 +13005,10 @@ const researchDocuments = [
     "title": "Anton Jerkič – fotograf in založnik",
     "url": "https://www.kfd.si/wp-content/uploads/2022/02/25__80__K__Kristjan_Maver__Anton-Jerkic-fotograf-in-zaloznik.pdf#page=46",
     "by": "Kristjan Maver",
-    "date": "2022 · p. 46",
-    "origin": "A p. 46 lo studio riproduce il ricevimento ufficiale per l’inaugurazione della Transalpina il 19 luglio 1906, alla presenza di Francesco Ferdinando. La licenza della singola immagine non è indicata e la pagina non identifica con certezza il fotografo.",
-    "link": "Apri la fonte"
+    "date": "p. 46",
+    "origin": "Riproduce il ricevimento ufficiale per l’inaugurazione della Transalpina del 19 luglio 1906; non indica con certezza il fotografo della scena.",
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-459458e5721ab5": {
     "title": "Strategia di sviluppo urbano integrato sostenibile del Comune di Gorizia 2021–2027",
@@ -12670,6 +13088,40 @@ const researchDocuments = [
     "by": "Grazer Tagblatt · ANNO, Österreichische Nationalbibliothek",
     "date": "1906-07-19",
     "origin": "Il giornale di Graz annunciava il viaggio inaugurale nella sua edizione del mattino. La data di uscita e il tempo del verbo aiutano a situare la notizia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-228b230a4e826e": {
+    "title": "Gorica · Darovi. Za Gregorčičev spomenik",
+    "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-VBMWVZF3",
+    "by": "Gorica · IX, 5, p. 2",
+    "date": "15 gennaio 1907",
+    "origin": "La notizia sui contributi per il «živ spomenik» indica Jerkič come fotografo a Gorizia e menziona i primi 2.000 esemplari venduti e pagati delle cartoline.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-79000be4d50628": {
+    "title": "Nagrobni spomenik Simonu Gregorčiču",
+    "url": "https://www.sistory.si/cdn/publikacije/44001-45000/44627/kronika_2018-1-low.pdf",
+    "by": "Damir Globočnik · Kronika 66(1)",
+    "date": "2018, pp. 69–82",
+    "origin": "A p. 73 descrive le dieci cartoline e l’impegno di Jerkič a devolvere 10 corone al Dom Simona Gregorčiča per ogni mille copie vendute.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-2157e3ee7dad61": {
+    "title": "Saluto da Tivoli Restaurant 'Tivoli' presso Gorizia",
+    "url": "https://www.fondazionecarigo.it/it/21856/002140",
+    "by": "Fondazione Cassa di Risparmio di Gorizia · Collezione Mischou",
+    "date": "Cartolina viaggiata nel 1902",
+    "origin": "La scheda attribuisce la cartolina ad Anton Jerkič e trascrive il credito del suo atelier a Gorizia con il nome dell’editore Ferd. Baumgarten.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-6b426a49ecfd1c": {
+    "title": "Simon Gregorčičev pogreb",
+    "url": "https://www.dlib.si/details/URN:NBN:SI:img-JLB0LP8N",
+    "by": "Anton Jerkič · Narodna in univerzitetna knjižnica, Ljubljana",
+    "date": "1906?",
+    "origin": "La biblioteca attribuisce l’immagine a Jerkič e lascia un punto interrogativo accanto all’anno. In basso sono stampati il titolo e alcuni versi.",
     "link": "Apri la fonte"
   },
   "ricerca-1c41d2b96780b6": {
@@ -12824,6 +13276,24 @@ const researchDocuments = [
     "date": "Gorizia, 1947 · scheda F_151466",
     "origin": "Scheda catalografica integrale, PDF p. 2, campo «Soggetto/Identificazione»: persone classificate come «Finanzieri - Finanza». Il registro web conferma autore Gaetano Lazzaro, Gorizia, 1947, negativo, stazione e confine provvisorio Italia–Jugoslavia; la scheda non dà nomi individuali.",
     "link": "Apri la fonte"
+  },
+  "ricerca-a3fac0d8ea5bf9": {
+    "title": "Slovenski fotografi v Gorici pred 1. svetovno vojno",
+    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-JC1CU5NQ/3662ae8f-b0de-414f-9fe9-7e3952735915/PDF#page=13",
+    "by": "Marko Waltritsch · Nedelja",
+    "date": "16 gennaio 2000",
+    "origin": "A p. 13 data l’apertura dell’atelier di Jerkič in Ulica sv. Klare 5 al 5 gennaio 1891 e ne segue i successivi spostamenti a Gorizia.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-63b5c16c2818d4": {
+    "title": "Viaggio alle origini della fotografia isontina",
+    "url": "https://www.ccm.it/ProxyVFS.axd/article%2C/r16654/territorio_bollettino_it_834_pdf_-pdf?ext=.pdf&v=10236#page=10",
+    "by": "Giancarlo Brambilla · Gianfranco Tedeschi",
+    "date": "Il Territorio, pp. 106–117; data non indicata nel PDF consultato",
+    "origin": "La ricerca colloca Jerkič tra i fotografi sloveni attivi a Gorizia dal 1890 per circa trent’anni e riferisce che aprì uno studio anche a Trieste.",
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-65b6eca77099c9": {
     "title": "BASTIAN, Mate",
@@ -12981,6 +13451,51 @@ const researchDocuments = [
     "by": "Narodna galerija Slovenije · collezione permanente",
     "date": "Opera del 1974; scheda consultata il 2 dicembre 2026",
     "origin": "Catalogo ZD 2014172: acrilico su tela, 46 × 33 cm, firmato e datato sul fronte e sul retro, proveniente dalla collezione Ljuban, Milada e Vanda Mušič.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-ed435998023455": {
+    "title": "Il ricettario di casa Marchig",
+    "url": "https://www.ilponterosso.eu/wp-content/uploads/2023/03/PR-89.pdf",
+    "by": "Elis Deghenghi Olujić · Il Ponte rosso",
+    "date": "Febbraio 2023 · n. 89",
+    "origin": "pp. 12–15. Pp. 12–13 per il profilo professionale, il ritorno alla casa di famiglia a Cosala e i fogli di ricette ritrovati.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-b7b23d8e9f7bdf": {
+    "title": "Spisateljica Laura Marchig: Volim otkrivati krajeve svojih knjiga",
+    "url": "https://radio.hrt.hr/radio-rijeka/kultura/spisateljica-laura-marchig-volim-otkrivati-krajeve-svojih-knjiga-10569092",
+    "by": "Anja Matić · HRT Radio Rijeka",
+    "date": "22 gennaio 2023",
+    "origin": "Intervista e presentazione del libro: la pagina indica il giardino di Cosala come ambientazione e descrive l’edizione in italiano standard e dialetto fiumano, tradotta in croato.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-1951a99e65862a": {
+    "title": "Dani jedne riječke obitelji",
+    "url": "https://hrcak.srce.hr/file/469401#page=1",
+    "by": "Corinna Gerbaz Giuliano e Sanja Roić · Književna smotra",
+    "date": "2024 · vol. 56, n. 4 (214), pp. 195–199",
+    "origin": "p. 195: l’edizione bilingue, la dedica al figlio, il film e la sua prima proiezione all’Art-kino di Fiume il 4 luglio 2022.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-21f168bbf508da": {
+    "title": "Filmski katalog HAVC 2022: Glazba spaja / Moj svijet na tanjuru",
+    "url": "https://havc.hr/file/publication/file/havc-web-katalog-2.pdf#page=143",
+    "by": "Hrvatski audiovizualni centar · Centro audiovisivo croato (HAVC)",
+    "date": "2022 · p. 141 del catalogo",
+    "origin": "La scheda ufficiale del cortometraggio riporta regia e sceneggiatura di Laura Marchig, durata 32′28″ e sinossi sul ritorno alla casa ancestrale a Kozala. Il PDF mostra anche un fotogramma, senza indicarne una licenza di riuso.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-6917a52a12a380": {
+    "title": "Riječka književnost na talijanskom jeziku",
+    "url": "https://www.matica.hr/kolo/294/rijecka-knjizevnost-na-talijanskom-jeziku-20171/",
+    "by": "Elis Deghenghi Olujić · Kolo 4, Matica hrvatska",
+    "date": "2004",
+    "origin": "Il paragrafo su Laura Marchig la indica come nata nel 1962 e la colloca fra le nuove voci della poesia italiana di Fiume.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
@@ -13248,14 +13763,6 @@ const researchDocuments = [
     "origin": "Il testo riprodotto dice che le aree sotto il comando alleato e jugoslavo seguivano i confini segnati nelle mappe A e B degli allegati. Una nota editoriale precisa che l’accordo attuativo fu firmato a Duino il 20 giugno 1945.",
     "link": "Apri la fonte"
   },
-  "ricerca-007febf6a8ac66": {
-    "title": "Trattato di Parigi (1947) · Fig. 1: carta dell’Istituto Geografico Visceglia (1953)",
-    "url": "https://www.regionestoriafvg.eu/tematiche/tema/252/Trattato-di-Parigi",
-    "by": "Istituto regionale per la storia della Resistenza e dell’Età contemporanea nel Friuli Venezia Giulia",
-    "date": "1953",
-    "origin": "La didascalia identifica la carta come pubblicata dall’Istituto Geografico Visceglia di Roma nel 1953. La pagina dichiara tutti i diritti riservati: qui si fornisce il solo collegamento.",
-    "link": "Apri la fonte"
-  },
   "ricerca-312439bf9c8d01": {
     "title": "Letter dated 5 October 1954 from the Observer of Italy to the United Nations and representatives of the United Kingdom, the United States and Yugoslavia · S/3301/Add.1",
     "url": "https://digitallibrary.un.org/record/593473?ln=en",
@@ -13286,14 +13793,6 @@ const researchDocuments = [
     "by": "Gazzetta Ufficiale",
     "date": "1947",
     "origin": "Paragrafi 1–3 su domicilio, opzione e trasferimento della residenza. L’art. 21 tratta separatamente il Territorio Libero di Trieste.",
-    "link": "Apri la fonte"
-  },
-  "ricerca-43bbc7d3b98a24": {
-    "title": "Memorandum of Understanding regarding the Free Territory of Trieste · UNTS 3297",
-    "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028014704f",
-    "by": "United Nations Treaty Collection",
-    "date": "1954",
-    "origin": "Testo e allegati del Memorandum fra Italia, Regno Unito, Stati Uniti e Jugoslavia.",
     "link": "Apri la fonte"
   },
   "ricerca-180ebf7f08bf7f": {
@@ -14526,6 +15025,164 @@ const researchDocuments = [
   }
 };
   const additions = {
+  "nino-benvenuti": {
+    "name": "Nino Benvenuti",
+    "placeId": "isola",
+    "otherPlaceIds": [
+      "trieste"
+    ],
+    "eraId": "esodo",
+    "years": "1938–2025",
+    "place": "Isola d’Istria e Trieste",
+    "headline": "Il ring a tre angoli di Isola",
+    "teaser": "Nello scantinato di casa, a Isola d’Istria, Fernando Benvenuti aveva legato le corde a tre colonne. Il primo ring di suo figlio Nino aveva tre angoli. Nel 2022, a più di sessant’anni dall’oro olimpico, il pugile ne ricordava ancora la forma.",
+    "sections": [
+      {
+        "title": "La casa sul mare e l’assenza di Eliano",
+        "text": "Giovanni Benvenuti, per tutti Nino, nacque a Isola il 26 aprile 1938. Nell’intervista a Massimo Cutò descrive una casa affacciata sul mare, le barche, la vigna e tre generazioni della famiglia. Quando il giornalista gli chiede perché partirono, Nino comincia dal fratello Eliano. Racconta che la polizia jugoslava lo imprigionò e che, al ritorno dopo sette mesi, per giorni il fratello rimase in silenzio. È il ricordo di chi lo aspettava a casa.",
+        "refs": [
+          "ricerca-58decaf21660a2",
+          "ricerca-1e708a7ea5abad"
+        ]
+      },
+      {
+        "title": "La pescheria dei nonni a Trieste",
+        "text": "A Trieste i nonni avevano una pescheria. Fu lì che la famiglia trovò un punto di appoggio quando lasciò Isola. Per Nino la città era anche il luogo degli allenamenti. Ricordava la strada percorsa in bicicletta per raggiungere l’Accademia pugilistica triestina e le bende con cui si fasciava le mani prima di avere un paio di guantoni.",
+        "refs": [
+          "ricerca-58decaf21660a2",
+          "ricerca-9699ca1c8c20df"
+        ]
+      },
+      {
+        "title": "Da Roma alla radio di casa",
+        "text": "Alle Olimpiadi di Roma del 1960 Benvenuti vinse l’oro nei pesi welter. Il 17 aprile 1967 salì sul ring del Madison Square Garden di New York contro Emile Griffith. In Italia molti seguirono alla radio la voce di Paolo Valenti che raccontava la conquista del titolo mondiale dei pesi medi. Nel filmato della Rai del 2011 è Benvenuti stesso a ripercorrere quella serata.",
+        "refs": [
+          "ricerca-1e708a7ea5abad",
+          "ricerca-58decaf21660a2",
+          "ricerca-9699ca1c8c20df"
+        ]
+      },
+      {
+        "title": "Lo scoglio dove imparò a nuotare",
+        "text": "Alla fine del colloquio con Cutò, Benvenuti indicò uno scoglio di Isola dove aveva imparato a nuotare. Desiderava che un giorno le sue ceneri fossero disperse lì. Morì a Roma il 20 maggio 2025. Nel maggio 2026 la stampa italiana e slovena riferì che le ceneri erano state affidate al mare davanti a Isola, durante una cerimonia privata.",
+        "refs": [
+          "ricerca-58decaf21660a2",
+          "ricerca-f4291f6f6f210c",
+          "ricerca-79f7310641847b"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-04",
+    "record": {
+      "title": "Una voce, tre pubblicazioni",
+      "body": "Massimo Cutò raccolse l’intervista per La Voce di New York. La Voce del Popolo la riprese nell’agosto 2022 e l’ANVGD ne diffuse il testo. Le parole su Eliano risalgono in tutti e tre i casi alla stessa testimonianza di Nino.",
+      "refs": [
+        "ricerca-58decaf21660a2"
+      ]
+    },
+    "plateId": "studio-sport-esodo-nino-benvenuti"
+  },
+  "abdon-pamich": {
+    "name": "Abdon Pamich",
+    "placeId": "fiume",
+    "otherPlaceIds": [
+      "trieste"
+    ],
+    "eraId": "esodo",
+    "years": "Fiume, 3 ottobre 1933",
+    "place": "Fiume, Trieste, Novara e Genova",
+    "headline": "Due fratelli sulla strada di Trieste",
+    "teaser": "Nel settembre 1947 Abdon Pamich lasciò Fiume con il fratello Giovanni. La famiglia riuscì a riunirsi a Genova. Abdon, che sognava di andare per mare, provò il canottaggio insieme a Giovanni. La disciplina che lo portò alle Olimpiadi fu la marcia.",
+    "sections": [
+      {
+        "title": "Le due del mattino",
+        "text": "Nel colloquio con Flavio Vanetti, Pamich scandisce la partenza con due orari. Lui e Giovanni uscirono alle due di notte e arrivarono a Trieste alle dieci del mattino. Percorsero in treno una parte del tragitto e passarono il confine clandestinamente. Il padre era già a Milano. Dal centro di smistamento di Udine i fratelli furono mandati a Novara, dove Abdon ricorda un anno in una vecchia caserma. La madre li raggiunse quando il padre si stabilì a Genova.",
+        "refs": [
+          "ricerca-9266372d7fced5"
+        ]
+      },
+      {
+        "title": "Una barca per due",
+        "text": "A Genova si presentò la possibilità di gareggiare insieme nel due senza, una barca da canottaggio senza timoniere. Giovanni studiava medicina e Abdon dubitava che il fratello potesse allenarsi con regolarità. Nell’intervista ricorda anche il progetto di diventare capitano. La scheda del CONI registra la strada che prese davvero. Nella marcia di 50 chilometri vinse il bronzo a Roma nel 1960 e l’oro a Tokyo nel 1964.",
+        "refs": [
+          "ricerca-9266372d7fced5",
+          "ricerca-1f72362472a2df"
+        ]
+      },
+      {
+        "title": "Di nuovo nel municipio di Fiume",
+        "text": "Il 4 marzo 2022 Pamich raccontò la propria vita a Fiume per l’Archivio della Memoria. Due anni dopo, nel municipio della città, entrò come socio onorario nel club degli olimpionici fiumani. Le fotografie pubblicate dal Comune mostrano la cerimonia. La targa d’oro con lo stemma cittadino appartiene a un’altra occasione. Il Consiglio comunale la deliberò il 21 maggio 2026.",
+        "refs": [
+          "ricerca-54817dc6f12e95",
+          "ricerca-ab76e0dd18da60",
+          "ricerca-c145665ac0bf08"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-04",
+    "record": {
+      "title": "La voce registrata a Fiume",
+      "body": "La scheda del video distingue il colloquio a Fiume del 4 marzo 2022 dalla pubblicazione del 4 ottobre 2023. La registrazione dura poco più di due ore.",
+      "refs": [
+        "ricerca-54817dc6f12e95"
+      ]
+    },
+    "playerSource": "ricerca-54817dc6f12e95",
+    "shareImage": {
+      "src": "assets/fiume-cartolina-1933.webp",
+      "alt": "Passanti fra due file di edifici. In fondo alla strada si vede la torre con l’orologio."
+    },
+    "plateId": "studio-sport-esodo"
+  },
+  "orlando-sirola": {
+    "name": "Orlando Sirola",
+    "placeId": "fiume",
+    "otherPlaceIds": [],
+    "eraId": "esodo",
+    "years": "1928–1995",
+    "place": "Fiume, Latina, Milano e Bologna",
+    "headline": "Le racchette dei fratelli Sirola",
+    "teaser": "Da bambino Orlando Sirola seguiva le partite da fuori, attraverso la recinzione del circolo di Fiume. Il padre non poteva pagare la quota. Con il fratello Attilio trovò il modo di giocare in strada.",
+    "sections": [
+      {
+        "title": "Dalla strada al circolo",
+        "text": "Orlando nacque a Fiume il 30 aprile 1928, ultimo di sei figli. Il padre Nicolò faceva il traduttore per la compagnia di navigazione Cunard. Umberto Tulli attribuisce ad Attilio la costruzione delle due racchette di fortuna dei fratelli. Fu un socio del circolo, l’ingegner Graf, a procurare a Orlando un posto da raccattapalle e a regalargli una racchetta.",
+        "refs": [
+          "ricerca-02e2f601810593",
+          "ricerca-fab080aaa02444"
+        ]
+      },
+      {
+        "title": "La tappa di Latina",
+        "text": "Dopo la guerra i Sirola lasciarono Fiume. Orlando passò per il campo profughi di Latina e nel 1951 si trasferì con il padre a Milano. Qui l’ex giocatore Federico Quario gli offrì un contratto per un anno. Poteva tornare a disputare tornei. La biografia della Federazione ricorda anche il lavoro con il maestro Valentino Taroni. Anni dopo Sirola tornò a Latina in veste di direttore del centro tecnico femminile della Federazione.",
+        "refs": [
+          "ricerca-02e2f601810593",
+          "ricerca-fab080aaa02444"
+        ]
+      },
+      {
+        "title": "Due avversari, un torneo a Fiume",
+        "text": "A Venezia nel 1953 Sirola vinse le Targhe Volpi in coppia con Nicola Pietrangeli. Dall’altra parte della rete c’erano Jaroslav Drobný e un altro fiumano, Giovanni Cucelli. Nel 1959 Sirola e Pietrangeli vinsero il doppio al Roland Garros. Il 28 marzo 2026 la Comunità degli Italiani e il circolo di tennis di Fiume inaugurarono un torneo intitolato ai due avversari fiumani di quella finale veneziana, Cucelli e Sirola.",
+        "refs": [
+          "ricerca-fab080aaa02444",
+          "ricerca-0006bcc5c68443"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-04",
+    "record": {
+      "title": "Chi costruì le racchette?",
+      "body": "Tulli indica Attilio. Nella scheda della Federazione i due fratelli le costruiscono insieme. Entrambi i testi raccontano come Orlando riuscì a entrare nel circolo.",
+      "refs": [
+        "ricerca-02e2f601810593"
+      ]
+    },
+    "shareImage": {
+      "src": "assets/fiume-cartolina-1933.webp",
+      "alt": "Passanti fra due file di edifici. In fondo alla strada si vede la torre con l’orologio."
+    },
+    "plateId": "studio-sport-esodo"
+  },
   "antonia-e-maria-dalino": {
     "name": "Antonia Dalino · Maria Dalino",
     "placeId": "rovigno",
@@ -14953,6 +15610,59 @@ const researchDocuments = [
       "alt": "Il porto militare innevato di Pola, con masserizie sulla banchina e navi all’ormeggio; sullo sfondo la Toscana."
     },
     "plateId": "studio-bambini-esuli-di-pola"
+  },
+  "fulvia-mattioli": {
+    "name": "Fulvia Mattioli",
+    "placeId": "pola",
+    "otherPlaceIds": [
+      "gorizia",
+      "trieste"
+    ],
+    "eraId": "esodo",
+    "years": "Dall’interrogatorio del 1945 all’intervista del 2022",
+    "place": "Pola, Gorizia e Trieste",
+    "headline": "Il mare di Pola e una fotografia di nozze",
+    "teaser": "Fulvia Mattioli pianse per tutta la traversata. Mentre si allontanava da Pola era convinta che non l’avrebbe rivista. Molti anni dopo, da Gorizia, raccontò quante volte era riuscita a tornarci. Le mancavano soprattutto il mare e gli scogli.",
+    "sections": [
+      {
+        "title": "La notte degli interrogatori",
+        "text": "Ermanno e Antigone, i genitori di Fulvia, insegnavano alle elementari. A Pola, durante i bombardamenti, la famiglia trovò alloggio presso i frati di Sant’Antonio. Dal convento era più facile raggiungere i rifugi. Nel 1945 vi si nascose anche Ermanno, ricercato dai soldati jugoslavi. Fulvia raccontò a Marco Bisiach che una notte i soldati portarono in caserma anche lei e la madre. Le interrogarono separatamente. Solo da adulta, disse, riuscì a immaginare la paura di Antigone, che sapeva la figlia sola con i soldati.",
+        "refs": [
+          "ricerca-d49ac066908133"
+        ]
+      },
+      {
+        "title": "Quello che il padre raccontava ai figli",
+        "text": "Saputo dell’interrogatorio, Ermanno si consegnò. Nel ricordo di Fulvia, il padre passò per le carceri di Pola e di Dignano e trascorse un anno in prigionia. Sulla vita nei campi diceva poco ai figli. Nell’intervista Fulvia si domanda ancora che cosa il padre avesse voluto risparmiare loro tacendo.",
+        "refs": [
+          "ricerca-d49ac066908133"
+        ]
+      },
+      {
+        "title": "Vergarolla e la partenza sul «Pola»",
+        "text": "Tra l’interrogatorio e la partenza c’è un’estate che Fulvia ricordava attraverso un particolare del suo costume da bagno. Il 18 agosto 1946 assistette da lontano all’esplosione sulla spiaggia di Vergarolla. Anche a quella distanza, racconta, lo spostamento d’aria le strappò le spalline. Le cugine che avevano gareggiato al mattino si salvarono. Il 7 febbraio 1947 Fulvia lasciò la città con i genitori e i fratelli Antonio e Gianfranco. Per andare da Pola a Trieste salirono sul piroscafo «Pola».",
+        "refs": [
+          "ricerca-7aeb45bf949d36"
+        ]
+      },
+      {
+        "title": "Una chimica a Trieste",
+        "text": "Della vita di Fulvia dopo l’esodo resta una fotografia sulla seconda pagina dell’Arena di Pola del 14 luglio 1964. Il mese prima, nella chiesa di San Rocco a Gorizia, aveva sposato l’ingegnere Antonio Panizzut. Il giornale si congratula con Ermanno e Antigone e dedica poche righe al lavoro della figlia. Laureata in chimica, Fulvia lavorava all’ufficio ricerche dello stabilimento Total di Trieste. Anche Antonio lavorava per la stessa azienda.",
+        "refs": [
+          "ricerca-b8fceb3afa25fd",
+          "ricerca-afe1695f227256"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-04",
+    "record": {
+      "title": "Le stesse parole a un anno di distanza",
+      "body": "Le parole di Fulvia sulla traversata compaiono nel 2022 sul Piccolo e nel 2023 su Repubblica. La coincidenza del testo permette di seguire la circolazione del racconto. Contiamo il ricordo una volta sola.",
+      "refs": [
+        "ricerca-454e3285ed0af4"
+      ]
+    },
+    "plateId": "studio-bambini-esuli-di-pola-fulvia-mattioli"
   },
   "rudolf-leban": {
     "name": "Rudolf Leban",
@@ -19391,6 +20101,47 @@ const researchDocuments = [
       "alt": "Le case del lungomare e il campanile di Provicchio Sepurine, con le colline dell’isola alle spalle."
     }
   },
+  "anton-jerkic": {
+    "name": "Anton Jerkič",
+    "placeId": "gorizia",
+    "otherPlaceIds": [
+      "trieste"
+    ],
+    "eraId": "impero",
+    "years": "1866–1924",
+    "place": "Gorizia, Impero austro-ungarico (oggi Italia)",
+    "headline": "Anton Jerkič, fotografo ed editore di cartoline a Gorizia",
+    "teaser": "A Gorizia il fotografo sloveno Anton Jerkič lavorava anche come editore. Sotto una fotografia del funerale del poeta Simon Gregorčič fece stampare alcuni versi. Un giornale della città permette di seguire le vendite delle cartoline dedicate al poeta.",
+    "sections": [
+      {
+        "title": "Uno studio in città",
+        "text": "Marko Waltritsch data al 5 gennaio 1891 l’apertura del primo atelier di Jerkič a Gorizia. Uno studio italiano sulla fotografia goriziana lo descrive come fotografo sloveno attivo in città per circa trent’anni e ricorda un suo studio parallelo a Trieste. Una cartolina postale del 1902, conservata nella Collezione Mischou della Fondazione Carigo, reca il credito del suo atelier a Gorizia e il nome dell’editore Ferd. Baumgarten.",
+        "refs": [
+          "ricerca-a3fac0d8ea5bf9",
+          "ricerca-63b5c16c2818d4",
+          "ricerca-2157e3ee7dad61"
+        ]
+      },
+      {
+        "title": "Dieci cartoline per Gregorčič",
+        "text": "Nel dicembre 1906 Jerkič mise in vendita dieci cartoline con ritratti di Gregorčič, luoghi della sua vita e scene del funerale. Per ogni mille copie vendute promise dieci corone al Dom Simona Gregorčiča, l’iniziativa che il giornale di Gorizia chiamava «monumento vivente». Un mese dopo il giornale registrò le prime venti corone.",
+        "refs": [
+          "ricerca-79000be4d50628",
+          "ricerca-228b230a4e826e",
+          "ricerca-6b426a49ecfd1c"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-04",
+    "record": {
+      "title": "Dove trovare il nome di Jerkič",
+      "body": "A pagina 2 del giornale sloveno Gorica del 15 gennaio 1907, nella seconda colonna, la rubrica Darovi elenca le offerte. Fra gli studenti del ginnasio e un gruppo di cacciatori compare il fotografo con le sue prime 2.000 cartoline vendute e pagate.",
+      "refs": [
+        "ricerca-228b230a4e826e"
+      ]
+    },
+    "plateId": "studio-una-piazza-due-stati-jerkic-cartoline-gregorcic"
+  },
   "mate-bastian": {
     "name": "Mate Bastian",
     "placeId": "trieste",
@@ -19551,6 +20302,52 @@ const researchDocuments = [
       ]
     }
   },
+  "laura-marchig": {
+    "name": "Laura Marchig",
+    "placeId": "fiume",
+    "otherPlaceIds": [],
+    "eraId": "frontiera",
+    "years": "1962–",
+    "place": "Fiume",
+    "headline": "La memoria di Fiume tra ricette e teatro",
+    "teaser": "Nella dedica al figlio, Laura Marchig gli ricorda di versare lo sciroppo di lamponi sul dolce. È un’istruzione di cucina e anche il motivo per cui ha scritto un libro sulla sua famiglia a Fiume. Vuole che qualcuno possa rifare quel gesto.",
+    "sections": [
+      {
+        "title": "La giornalista e direttrice di teatro",
+        "text": "Laura Marchig è nata a Fiume nel 1962. Nella sua città ha scritto poesie in italiano e ha lavorato alle pagine culturali della Voce del Popolo. Dal 2003 al 2009 è stata caporedattrice della rivista La Battana e dal 2004 al 2014 ha diretto il Dramma Italiano.",
+        "refs": [
+          "ricerca-6917a52a12a380",
+          "ricerca-ed435998023455"
+        ]
+      },
+      {
+        "title": "Il ritorno nella casa di Cosala",
+        "text": "Rientrata dopo una lunga assenza nella casa dei genitori a Cosala, Marchig ritrovò nei cassetti e in buste di plastica dei fogli ingialliti. Contenevano ricette. A Radio Fiume ha indicato il giardino di quella casa come il luogo dove si svolge la storia. Per i singoli fogli restano aperte due domande. Chi li scrisse e quando?",
+        "refs": [
+          "ricerca-ed435998023455",
+          "ricerca-21f168bbf508da",
+          "ricerca-b7b23d8e9f7bdf"
+        ]
+      },
+      {
+        "title": "Dal ricettario al cortometraggio",
+        "text": "Nel 2022 è uscito Schmarrn. Ricettario di famiglia. Tra fotografie, versi e ricette si leggono l’italiano, il dialetto fiumano e la traduzione croata. Il titolo è il nome tedesco del dolce di uova, farina e latte da cuocere in padella. Dal manoscritto Marchig ha tratto anche un film, proiettato il 4 luglio dello stesso anno all’Art-kino di Fiume.",
+        "refs": [
+          "ricerca-b7b23d8e9f7bdf",
+          "ricerca-1951a99e65862a",
+          "ricerca-21f168bbf508da"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-04",
+    "record": {
+      "title": "Il film dal ricettario di famiglia",
+      "body": "La scheda del Centro audiovisivo croato identifica «La musica unisce / Il mio mondo in un piatto» come un cortometraggio di Laura Marchig del 2022, basato sul suo manoscritto e ambientato nella casa degli antenati a Cosala.",
+      "refs": [
+        "ricerca-21f168bbf508da"
+      ]
+    }
+  },
   "francesco-tromba": {
     "name": "Francesco Tromba",
     "placeId": "rovigno",
@@ -19659,6 +20456,38 @@ const researchDocuments = [
   }
 };
   const illustrations = {
+  "studio-sport-esodo": {
+    "src": "assets/fiume-cartolina-1933.webp",
+    "width": 1900,
+    "height": 1211,
+    "url": "https://commons.wikimedia.org/wiki/File:Rijeka_razglednica_1933.png",
+    "title": "Fiume in una cartolina del 1933",
+    "alt": "Passanti fra due file di edifici. In fondo alla strada si vede la torre con l’orologio.",
+    "caption": "Fiume, via Niccolò Machiavelli verso la Torre civica. La cartolina è datata al 1933, anno di nascita di Pamich. Sirola aveva cinque anni. Edizioni Francesco Slocovich, scansione di RokTheCroat su Wikimedia Commons.",
+    "credit": "Ed. Francesco Slocovich · RokTheCroat",
+    "sourceId": "ricerca-4cede21d579ecc",
+    "nativeZoom": true,
+    "license": {
+      "label": "Pubblico dominio",
+      "url": "https://commons.wikimedia.org/wiki/File:Rijeka_razglednica_1933.png#Licensing"
+    }
+  },
+  "studio-sport-esodo-nino-benvenuti": {
+    "src": "assets/nino-benvenuti-quirinale-2010.jpg",
+    "width": 247,
+    "height": 300,
+    "url": "https://commons.wikimedia.org/wiki/File:Nino_Benvenuti.jpg",
+    "title": "Il ritratto di Benvenuti del 2010",
+    "alt": "Benvenuti in giacca e cravatta sorride fra altre persone.",
+    "caption": "Nino Benvenuti il 10 settembre 2010. Foto della Presidenza della Repubblica Italiana, Quirinale.it. Ritaglio e rielaborazione di Lucas, Wikimedia Commons.",
+    "credit": "Presidenza della Repubblica Italiana · Quirinale.it / Lucas",
+    "sourceId": "ricerca-554d92ce46a63a",
+    "nativeZoom": true,
+    "license": {
+      "label": "Riuso con attribuzione",
+      "url": "https://commons.wikimedia.org/wiki/File:Nino_Benvenuti.jpg#Licensing"
+    }
+  },
   "studio-wagna-una-notte-senza-permesso": {
     "src": "assets/wagna-baracca.webp",
     "width": 2400,
@@ -19809,6 +20638,38 @@ const researchDocuments = [
     "caption": "Andrea Benedetti, porto di Pola. La didascalia de L’Arena di Pola data lo scatto al 2 febbraio 1947 e identifica la nave Toscana sullo sfondo. Pubblicato il 10 giugno 1995, p. 1.",
     "credit": "Andrea Benedetti · L’Arena di Pola",
     "sourceId": "ricerca-63e2e04f95f84f",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "studio-bambini-esuli-di-pola-fulvia-mattioli": {
+    "src": "assets/fulvia-mattioli-1964.jpg",
+    "width": 582,
+    "height": 603,
+    "url": "https://arenadipola.com/articoli/83146",
+    "title": "Le nozze di Fulvia a Gorizia",
+    "alt": "Gli sposi accanto al registro nella chiesa di San Rocco.",
+    "caption": "Fulvia Mattioli e Antonio Panizzut, Gorizia, 15 giugno 1964. Foto pubblicata il 14 luglio. Ritaglio dell’archivio Arena di Pola, riprodotto senza modifiche.",
+    "credit": "Arena di Pola · 1431, p. 2",
+    "sourceId": "ricerca-b8fceb3afa25fd",
+    "nativeZoom": true,
+    "license": {
+      "label": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "studio-bambini-esuli-di-pola-mattioli-arena-1964": {
+    "src": "assets/arena-pola-1964-07-14-p2.webp",
+    "width": 2848,
+    "height": 4288,
+    "url": "https://arenadipola.com/immagini/pagine/1964/64-0714p002.jpg",
+    "title": "La pagina del 14 luglio 1964",
+    "alt": "Pagina di giornale con la fotografia degli sposi sopra la cronaca.",
+    "caption": "Arena di Pola, pagina 2. La cronaca delle nozze occupa l’angolo superiore destro. Pagina intera convertita in WebP.",
+    "credit": "Arena di Pola · 1431, p. 2",
+    "sourceId": "ricerca-afe1695f227256",
     "nativeZoom": true,
     "license": {
       "label": "CC BY 4.0",
@@ -20925,6 +21786,38 @@ const researchDocuments = [
     "license": {
       "label": "No Copyright – Non-Commercial Use Only",
       "url": "https://rightsstatements.org/vocab/NoC-NC/1.0/"
+    }
+  },
+  "studio-una-piazza-due-stati-jerkic-cartoline-gregorcic": {
+    "src": "assets/jerkic-gregorcic.jpg",
+    "width": 319,
+    "height": 500,
+    "url": "https://www.dlib.si/details/URN:NBN:SI:img-JLB0LP8N",
+    "title": "Il funerale di Simon Gregorčič",
+    "alt": "Un gruppo raccolto intorno alla bara, con la montagna sullo sfondo.",
+    "caption": "Anton Jerkič, fotografo ed editore. La biblioteca data la stampa al 1906 con riserva. Sotto la scena si leggono il titolo e quattro versi.",
+    "credit": "Anton Jerkič · Narodna in univerzitetna knjižnica, Ljubljana",
+    "sourceId": "ricerca-6b426a49ecfd1c",
+    "nativeZoom": true,
+    "license": {
+      "label": "Pubblico dominio",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  },
+  "studio-una-piazza-due-stati-gorica-darovi-1907": {
+    "src": "assets/gorica-1907-01-15-p2.webp",
+    "width": 2836,
+    "height": 4350,
+    "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-VBMWVZF3",
+    "title": "Le offerte sul giornale del 15 gennaio 1907",
+    "alt": "Pagina a quattro colonne, con il titolo Darovi in grassetto.",
+    "caption": "Gorica, n. 5, p. 2. La rubrica Darovi è in fondo alla seconda colonna. Biblioteca France Bevk di Nova Gorica, scansione dLib.si. Pagina convertita in WebP.",
+    "credit": "Gorica · Goriška knjižnica Franceta Bevka Nova Gorica · dLib.si",
+    "sourceId": "ricerca-228b230a4e826e",
+    "nativeZoom": true,
+    "license": {
+      "label": "Pubblico dominio",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/"
     }
   },
   "studio-versi-memorie-disegni-pola-citta-porto": {

@@ -278,10 +278,10 @@ async function checkNamesAndReadingLink(page, lang) {
     assert.match(studyText, name, `${lang} study omits ${name}`);
   }
   const opening = page.locator('.study-opening .study-intro a');
-  const expected = ['silvio-zulle', 'egea-haffner', 'giulio-marongiu', 'sergio-endrigo', 'claudio-bronzin', 'lidia-bastianich'];
+  const expected = ['silvio-zulle', 'egea-haffner', 'giulio-marongiu', 'sergio-endrigo', 'claudio-bronzin', 'lidia-bastianich', 'fulvia-mattioli'];
   assert.deepEqual(await opening.evaluateAll(links => links.map(link => link.hash.slice(1))), expected);
   assert.deepEqual(await page.locator('.study-chapters > section').evaluateAll(
-    sections => sections.map(section => section.id).slice(0, 6)), expected);
+    sections => sections.map(section => section.id).slice(0, expected.length)), expected);
   for (const [index, id] of expected.entries()) {
     const entry = opening.nth(index);
     const name = (await entry.innerText()).trim();
@@ -428,6 +428,8 @@ async function checkResponsive(browser, lang) {
     const routes = [
       ['home', ROUTES[lang].home, true],
       ['study', ROUTES[lang].study, false],
+      ['sport', ROUTES[lang].study.replace('bambini-esuli-di-pola', 'sport-esodo'), false],
+      ['interview', ROUTES[lang].study.replace('studi/bambini-esuli-di-pola', 'persone/abdon-pamich'), false],
       ['reading', ROUTES[lang].reading, false]
     ];
     const measurements = [];
@@ -783,6 +785,51 @@ async function checkBronzinMedia(browser, lang) {
     return `375px; no Google gallery or Lino link; FlorenceTV 14:21 locally stubbed; 1955 PDF link targets page 2`;
   } finally {
     await page.close();
+    await context.close();
+  }
+}
+
+async function checkNewSources(browser, lang) {
+  const context = await browser.newContext({ viewport: { width: 375, height: 900 }, locale: lang, serviceWorkers: 'block' });
+  const network = makeNetworkPolicy(context);
+  const page = await context.newPage();
+  instrument(page);
+  const path = relative => ROUTES[lang].study.replace('studi/bambini-esuli-di-pola', relative);
+  try {
+    for (const [study, id] of [['una-piazza-due-stati', 'gorica-darovi-1907'], ['bambini-esuli-di-pola', 'mattioli-arena-1964']]) {
+      await open(page, path('studi/' + study));
+      await mainReady(page);
+      const detail = page.locator('a[href*="area-' + id + '="]');
+      await detail.click();
+      const figure = page.locator('#documento-' + id);
+      await figure.waitFor({ state: 'visible' });
+      await figure.locator('img').scrollIntoViewIfNeeded();
+      await figure.locator('img').evaluate(image => image.decode());
+      await page.waitForFunction(id => document.querySelector('#documento-' + id + ' .facsimile-zoom')?.getAttribute('aria-expanded') === 'true', id);
+      await assertNoHorizontalOverflow(page, lang + ' ' + id, 375);
+    }
+    assert.deepEqual(network.external, []);
+    const url = 'https://www.youtube-nocookie.com/embed/DB9_1-xN1Pc?playsinline=1&rel=0';
+    for (const route of ['studi/sport-esodo', 'persone/abdon-pamich']) {
+      await open(page, path(route));
+      await mainReady(page);
+      const button = page.locator('button[data-url*="/embed/DB9_1-xN1Pc"]');
+      assert.equal(await button.getAttribute('data-url'), url);
+      assert.equal(await page.locator('iframe').count(), 0);
+      assert.equal(await button.getAttribute('aria-expanded'), 'false');
+      network.allowedPlayerURLs.add(url);
+      const loaded = page.waitForResponse(response => response.url() === url, { timeout: 10000 });
+      await button.click();
+      assert.equal((await loaded).status(), 200);
+      assert.equal(await button.getAttribute('aria-expanded'), 'true');
+      await button.click();
+      assert.equal(await page.locator('iframe').count(), 0);
+      network.allowedPlayerURLs.delete(url);
+    }
+    assert.deepEqual(network.stubbedPlayers, [url, url]);
+    assert.deepEqual(network.external, [url, url]);
+    return '375px; both newspaper details open; both Pamich players open only on request and close (local stub)';
+  } finally {
     await context.close();
   }
 }
@@ -2219,6 +2266,7 @@ async function main() {
       await check(`Home → children study → Pola reading ${lang.toUpperCase()} with JavaScript`, () => checkJourney(browser, lang, true));
       await check(`Home → children study → Pola reading ${lang.toUpperCase()} without JavaScript`, () => checkJourney(browser, lang, false));
       await check(`Responsive routes ${lang.toUpperCase()}`, () => checkResponsive(browser, lang));
+      await check(`Newspaper details and Pamich interview ${lang.toUpperCase()}`, () => checkNewSources(browser, lang));
       await check(`Story map name search ${lang.toUpperCase()} · responsive, aliases, clear and Franja`, () => checkStoryPlaceSearch(browser, lang));
       await check(`Timeline search ${lang.toUpperCase()} · dates, place aliases, sharing and print`, () => checkTimelineSearch(browser, lang));
       await check(`Source search ${lang.toUpperCase()} · grouped citations and distinct scans`, () => checkSourceSearch(browser, lang));

@@ -6,9 +6,9 @@
     "sl": "Otroci iz Pulja, otroci eksodusa"
   },
   "intro": {
-    "it": "L’esodo da Pola nei racconti di Silvio Zulle, Egea Haffner, Giulio Marongiu, Sergio Endrigo, Claudio Bronzin e Lidia Bastianich.",
-    "en": "Leaving Pula (Pola) through the eyes of Silvio Zulle, Egea Haffner, Giulio Marongiu, Sergio Endrigo, Claudio Bronzin and Lidia Bastianich.",
-    "sl": "O odhodu iz Pulja pripovedujejo Silvio Zulle, Egea Haffner, Giulio Marongiu, Sergio Endrigo, Claudio Bronzin in Lidia Bastianich."
+    "it": "L’esodo da Pola nei racconti di Silvio Zulle, Egea Haffner, Giulio Marongiu, Sergio Endrigo, Claudio Bronzin, Lidia Bastianich e Fulvia Mattioli.",
+    "en": "Leaving Pula (Pola) through the eyes of Silvio Zulle, Egea Haffner, Giulio Marongiu, Sergio Endrigo, Claudio Bronzin, Lidia Bastianich and Fulvia Mattioli.",
+    "sl": "O odhodu iz Pulja pripovedujejo Silvio Zulle, Egea Haffner, Giulio Marongiu, Sergio Endrigo, Claudio Bronzin, Lidia Bastianich in Fulvia Mattioli."
   },
   "image": {
     "src": "assets/pola-porto-benedetti-stampa-1995.webp",
@@ -716,6 +716,14 @@
             "en": "The Vergarolla dossier",
             "sl": "Dosje o Vergaroli"
           }
+        },
+        {
+          "href": "studi/bambini-esuli-di-pola/index.html#fulvia-mattioli",
+          "title": {
+            "it": "Il ricordo di Fulvia Mattioli, che vide Vergarolla da lontano",
+            "en": "Fulvia Mattioli remembers Vergarolla from a distance",
+            "sl": "Spomin Fulvie Mattioli, ki je Vergarolo videla od daleč"
+          }
         }
       ],
       "interview": {
@@ -1066,6 +1074,297 @@
           "sl": "je stara devet let, ko leta 1956 z materjo Erminio in bratom Francom prispe v Trst. Da bi dobili vizum, so povedali, da gredo na obisk k prateti Nini. Ta jih sprejme v svoj dom. Čez nekaj tednov se jim pridruži še oče. Družina nato približno dve leti živi v begunskem taborišču v Rižarni pri Sveti Soboti."
         }
       }
+    },
+    {
+      "id": "fulvia-mattioli",
+      "placeId": "pola",
+      "otherPlaceIds": [
+        "gorizia",
+        "trieste"
+      ],
+      "sources": [
+        {
+          "url": "https://archivio.ilpiccolo.it/",
+          "title": "Il Piccolo · Da Pola",
+          "by": "Marco Bisiach",
+          "date": "11.02.2022",
+          "detail": {
+            "it": "Ritaglio dell’intervista a Fulvia Mattioli, riconoscibile dalla firma e dall’indicazione «Da Pola». Il collegamento porta all’archivio del giornale. Il ritaglio racconta la notte degli interrogatori, la prigionia del padre e la traversata.",
+            "en": "Newspaper clipping of the interview with Fulvia Mattioli, identified by the byline and the heading “Da Pola”. The link opens the newspaper archive. The clipping covers the night of questioning, her father’s imprisonment and the crossing.",
+            "sl": "Časopisni izrezek pogovora s Fulvio Mattioli prepoznamo po avtorjevem podpisu in oznaki »Da Pola«. Povezava vodi v časopisni arhiv. Izrezek govori o nočnem zaslišanju, očetovem zaporu in plovbi."
+          }
+        },
+        {
+          "url": "https://arenadipola.com/articoli/83146",
+          "title": "Vetrinetta nuziale. Panizzut-Mattioli a Gorizia",
+          "by": "L’Arena di Pola · 1431, p. 2",
+          "date": "14.07.1964",
+          "detail": {
+            "it": "La cronaca delle nozze del 15 giugno indica i nomi dei genitori della sposa, la laurea in chimica e il lavoro all’ufficio ricerche della Total di Trieste.",
+            "en": "The report on the wedding of 15 June names the bride’s parents, her chemistry degree and her job in the research department at Total in Trieste.",
+            "sl": "Poročilo o poroki 15. junija navaja imeni nevestinih staršev, njeno diplomo iz kemije in delo v raziskovalnem oddelku podjetja Total v Trstu."
+          }
+        },
+        {
+          "url": "https://arenadipola.com/immagini/pagine/1964/64-0714p002.jpg",
+          "title": "L’Arena di Pola · 1431, p. 2",
+          "by": "Arena di Pola",
+          "date": "14.07.1964",
+          "detail": {
+            "it": "Pagina intera. La notizia con la fotografia è in alto a destra.",
+            "en": "The full page. The wedding report and photograph are at the top right.",
+            "sl": "Celotna stran. Poročna novica s fotografijo je desno zgoraj."
+          }
+        },
+        {
+          "url": "https://www.repubblica.it/cultura/2023/02/09/news/foibe_giorno_ricordo_testimoni_meloni-387237843/",
+          "title": "Giorno del ricordo. Parlano i testimoni",
+          "by": "Pierluigi Sabatti · la Repubblica",
+          "date": "09–10.02.2023",
+          "detail": {
+            "it": "Il testo riprende le stesse parole sulla traversata e sui ritorni che compaiono nel ritaglio del 2022. La lettura integrale può richiedere un abbonamento.",
+            "en": "The piece repeats the words about the crossing and later visits found in the 2022 clipping. Full access may require a subscription.",
+            "sl": "Članek ponavlja besede o plovbi in poznejših obiskih iz izrezka leta 2022. Za branje celotnega besedila je morda potrebna naročnina."
+          }
+        },
+        {
+          "url": "https://www.cittanuove-corleone.net/2023/02/memoria-giorno-del-ricordo-parlano-i.html",
+          "title": "Giorno del Ricordo, parlano i testimoni",
+          "by": "Città Nuove Corleone · Pierluigi Sabatti",
+          "date": "2023",
+          "detail": {
+            "it": "Ripresa accessibile dell’articolo di Sabatti. Il passaggio su Fulvia precede la testimonianza della figlia di Giorgio Rossaro.",
+            "en": "Accessible republication of Sabatti’s article. Fulvia’s account comes just before that of Giorgio Rossaro’s daughter.",
+            "sl": "Dostopna ponovna objava Sabattijevega članka. Fulvijini pripovedi sledi pričevanje hčere Giorgia Rossara."
+          }
+        },
+        {
+          "url": "https://www.anvgd.it/i-quadri-del-ricordo-una-raccolta-di-testimonianze/",
+          "title": "I quadri del ricordo. Eredità umana degli esuli giuliani, fiumani e dalmati",
+          "by": "Emanuele Bugli · Nicolò Nigri · Gianluca De Santi",
+          "detail": {
+            "it": "Abbiamo consultato un estratto del racconto dedicato a Fulvia Mattioli. Da qui provengono la data della partenza, la destinazione, il nome del piroscafo e il ricordo di Vergarolla. Il collegamento porta alla presentazione del progetto dell’ANVGD.",
+            "en": "We consulted an excerpt from the account of Fulvia Mattioli. It gives the date of departure, destination and name of the steamer and describes what she remembered of Vergarolla. The link opens the ANVGD introduction to the project.",
+            "sl": "Pregledali smo odlomek pripovedi o Fulvii Mattioli. V njem so navedeni datum odhoda, cilj poti in ime parnika ter spomin na Vergarolo. Povezava vodi do predstavitve projekta pri združenju ANVGD."
+          }
+        }
+      ],
+      "people": [
+        "fulvia-mattioli"
+      ],
+      "years": "1945–2022",
+      "title": {
+        "it": "Fulvia Mattioli e la paura di non rivedere Pola",
+        "en": "Fulvia Mattioli and the fear of never seeing Pula again",
+        "sl": "Fulvia Mattioli in strah, da ne bo nikoli več videla Pulja"
+      },
+      "opening": {
+        "name": "Fulvia Mattioli",
+        "text": {
+          "it": "lasciò Pola il 7 febbraio 1947 sul piroscafo che portava il nome della città. Pianse fino a Trieste. Credeva che non avrebbe più rivisto gli scogli di casa.",
+          "en": "left Pula on 7 February 1947 on the steamer Pola, named after the city. She cried all the way to Trieste, convinced she would never see the rocks of her home shore again.",
+          "sl": "je 7. februarja 1947 zapustila Pulj na parniku Pola, ki je nosil italijansko ime mesta. Vse do Trsta je jokala. Mislila je, da ne bo nikoli več videla skal domače obale."
+        }
+      },
+      "paragraphs": [
+        {
+          "it": "«Solo a Pola sento di essere veramente a casa». Quando parlò con Marco Bisiach, Fulvia Mattioli abitava a Gorizia ed era già tornata molte volte nella città dove era cresciuta. Il giorno della partenza, invece, aveva creduto di vederla per l’ultima volta. È così che spiegava il pianto durato per l’intero viaggio in nave.",
+          "en": "“Only in Pula do I feel truly at home.” When Fulvia Mattioli spoke to Marco Bisiach, she lived in Gorizia and had been back many times to the city where she grew up. On the day she left she had thought she was seeing it for the last time. That was why, she explained, she had cried all the way across the water.",
+          "sl": "»Samo v Pulju se počutim zares doma.« Ko je Fulvia Mattioli govorila z Marcom Bisiachom, je živela v Gorici in se je v mesto svojega otroštva že večkrat vrnila. Na dan odhoda je mislila, da ga vidi zadnjič. Tako je pojasnila, zakaj je med plovbo ves čas jokala."
+        },
+        {
+          "it": "Nell’intervista affiora anche un ricordo del 1945. I soldati jugoslavi cercavano il padre Ermanno. Una notte Fulvia e la madre Antigone si trovarono in caserma, interrogate in stanze diverse. Ermanno decise di consegnarsi. Fulvia distingueva con cura la notte vissuta da lei dai mesi di prigionia del padre, sui quali in casa si diceva poco.",
+          "en": "In the interview she also recalls 1945. Yugoslav soldiers were looking for her father, Ermanno. One night Fulvia and her mother Antigone found themselves in barracks, questioned in separate rooms. Ermanno decided to turn himself in. Fulvia distinguished the night she experienced herself from the months her father spent in captivity, a subject rarely discussed at home.",
+          "sl": "V pogovoru se je spomnila tudi leta 1945. Jugoslovanski vojaki so iskali očeta Ermanna. Neke noči so v vojašnici v ločenih sobah zasliševali Fulvio in njeno mater Antigone. Ermanno se je odločil, da se preda. Fulvia je ločila noč, ki jo je sama doživela, od mesecev očetovega ujetništva, o katerih so doma malo govorili."
+        },
+        {
+          "it": "Diciassette anni dopo l’esodo del 1947, i nomi di tutti e tre ricompaiono insieme in una cronaca di nozze. In alto a destra, accanto alla fotografia, si scopre che cosa faceva ormai la ragazza partita da Pola. Era diventata chimica e lavorava a Trieste.",
+          "en": "Seventeen years after the exodus of 1947 all three names appear together in a wedding report. The text at the top right, next to the photograph, tells us what became of the girl who left Pula. She had become a chemist and was working in Trieste.",
+          "sl": "Sedemnajst let po eksodusu leta 1947 v poročilu o poroki spet zasledimo vsa tri imena. Ob fotografiji desno zgoraj izvemo, kaj je postalo dekle, ki je zapustilo Pulj. Bila je kemičarka in je delala v Trstu."
+        },
+        {
+          "it": "Il racconto raccolto in «I quadri del ricordo» colloca l’interrogatorio nel maggio 1945, quando Fulvia aveva tredici anni, e la partenza il 7 febbraio 1947, quasi due anni dopo. Nel ritaglio del Piccolo del 2022 il giornalista scrive «allora tredicenne» riferendosi alla traversata. Seguiamo la cronologia del volume e lasciamo aperta la questione dell’età esatta alla partenza.",
+          "en": "The account in “I quadri del ricordo” dates the questioning to May 1945, when Fulvia was thirteen, and her departure to 7 February 1947, nearly two years later. In the 2022 clipping from Il Piccolo, the journalist gives her age as thirteen at the crossing. We follow the book’s chronology and leave her exact age at departure open.",
+          "sl": "Pripoved v knjigi »I quadri del ricordo« postavlja zaslišanje v maj 1945, ko je bila Fulvia stara trinajst let, odhod pa na 7. februar 1947, skoraj dve leti pozneje. V izrezku iz časopisa Il Piccolo iz leta 2022 novinar navaja, da je bila ob plovbi stara trinajst let. Sledimo časovnemu zaporedju v knjigi, njena natančna starost ob odhodu pa ostaja odprta."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://archivio.ilpiccolo.it/",
+          "https://www.repubblica.it/cultura/2023/02/09/news/foibe_giorno_ricordo_testimoni_meloni-387237843/",
+          "https://www.cittanuove-corleone.net/2023/02/memoria-giorno-del-ricordo-parlano-i.html",
+          "https://www.anvgd.it/i-quadri-del-ricordo-una-raccolta-di-testimonianze/"
+        ],
+        [
+          "https://archivio.ilpiccolo.it/"
+        ],
+        [
+          "https://arenadipola.com/articoli/83146",
+          "https://arenadipola.com/immagini/pagine/1964/64-0714p002.jpg"
+        ],
+        [
+          "https://www.anvgd.it/i-quadri-del-ricordo-una-raccolta-di-testimonianze/",
+          "https://archivio.ilpiccolo.it/"
+        ]
+      ],
+      "facsimile": {
+        "src": "assets/fulvia-mattioli-1964.jpg",
+        "width": 582,
+        "height": 603,
+        "url": "https://arenadipola.com/articoli/83146",
+        "title": {
+          "it": "Le nozze di Fulvia a Gorizia",
+          "en": "Fulvia’s wedding in Gorizia",
+          "sl": "Fulvijina poroka v Gorici"
+        },
+        "caption": {
+          "it": "Fulvia Mattioli e Antonio Panizzut, Gorizia, 15 giugno 1964. Foto pubblicata il 14 luglio. Ritaglio dell’archivio Arena di Pola, riprodotto senza modifiche.",
+          "en": "Fulvia Mattioli and Antonio Panizzut, Gorizia, 15 June 1964. Published on 14 July. Clipping reproduced unchanged from the Arena di Pola archive.",
+          "sl": "Fulvia Mattioli in Antonio Panizzut, Gorica, 15. junija 1964. Objavljeno 14. julija. Nespremenjen izrezek iz arhiva Arena di Pola."
+        },
+        "alt": {
+          "it": "Gli sposi accanto al registro nella chiesa di San Rocco.",
+          "en": "The couple beside the register in the church of San Rocco.",
+          "sl": "Mladoporočenca ob poročni knjigi v cerkvi sv. Roka."
+        },
+        "by": "Arena di Pola · 1431, p. 2",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceLabel": {
+          "it": "Articolo e trascrizione",
+          "en": "Article and transcription",
+          "sl": "Članek in prepis"
+        },
+        "showInline": true,
+        "catalogue": {
+          "id": "fulvia-mattioli-nozze",
+          "title": {
+            "it": "Le nozze di Fulvia a Gorizia",
+            "en": "Fulvia’s wedding in Gorizia",
+            "sl": "Fulvijina poroka v Gorici"
+          },
+          "originalTitle": "Vetrinetta nuziale. Panizzut-Mattioli a Gorizia",
+          "by": "Arena di Pola · 1431, p. 2",
+          "date": "14.07.1964",
+          "topic": {
+            "it": "Dopo l’esodo",
+            "en": "After the exodus",
+            "sl": "Po eksodusu"
+          },
+          "rights": {
+            "it": "L’archivio autorizza il riuso con attribuzione ad Arena di Pola.",
+            "en": "The archive allows reuse with credit to Arena di Pola.",
+            "sl": "Arhiv dovoljuje uporabo z navedbo vira Arena di Pola."
+          },
+          "note": {
+            "it": "Fulvia Mattioli e Antonio Panizzut, Gorizia, 15 giugno 1964. Foto pubblicata il 14 luglio. Ritaglio dell’archivio Arena di Pola, riprodotto senza modifiche.",
+            "en": "Fulvia Mattioli and Antonio Panizzut, Gorizia, 15 June 1964. Published on 14 July. Clipping reproduced unchanged from the Arena di Pola archive.",
+            "sl": "Fulvia Mattioli in Antonio Panizzut, Gorica, 15. junija 1964. Objavljeno 14. julija. Nespremenjen izrezek iz arhiva Arena di Pola."
+          },
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "forPeople": [
+          "fulvia-mattioli"
+        ],
+        "compact": true,
+        "pageLabel": {
+          "it": "Le nozze di Fulvia a Gorizia",
+          "en": "Fulvia’s wedding in Gorizia",
+          "sl": "Fulvijina poroka v Gorici"
+        }
+      },
+      "additionalFacsimiles": [
+        {
+          "src": "assets/arena-pola-1964-07-14-p2.webp",
+          "width": 2848,
+          "height": 4288,
+          "url": "https://arenadipola.com/immagini/pagine/1964/64-0714p002.jpg",
+          "title": {
+            "it": "La pagina del 14 luglio 1964",
+            "en": "The page of 14 July 1964",
+            "sl": "Stran z dne 14. julija 1964"
+          },
+          "caption": {
+            "it": "Arena di Pola, pagina 2. La cronaca delle nozze occupa l’angolo superiore destro. Pagina intera convertita in WebP.",
+            "en": "Arena di Pola, page 2. The wedding report is in the top right corner. Full page converted to WebP.",
+            "sl": "Arena di Pola, stran 2. Poročna novica je desno zgoraj. Celotna stran je pretvorjena v format WebP."
+          },
+          "alt": {
+            "it": "Pagina di giornale con la fotografia degli sposi sopra la cronaca.",
+            "en": "Newspaper page with the wedding photograph above the report.",
+            "sl": "Časopisna stran s poročno fotografijo nad poročilom."
+          },
+          "by": "Arena di Pola · 1431, p. 2",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceLabel": {
+            "it": "Scansione originale",
+            "en": "Original scan",
+            "sl": "Izvirni posnetek"
+          },
+          "showInline": true,
+          "catalogue": {
+            "id": "mattioli-arena-1964",
+            "title": {
+              "it": "La pagina del 14 luglio 1964",
+              "en": "The page of 14 July 1964",
+              "sl": "Stran z dne 14. julija 1964"
+            },
+            "originalTitle": "L’Arena di Pola · 1431, p. 2",
+            "by": "Arena di Pola · 1431, p. 2",
+            "date": "14.07.1964",
+            "topic": {
+              "it": "Dopo l’esodo",
+              "en": "After the exodus",
+              "sl": "Po eksodusu"
+            },
+            "rights": {
+              "it": "L’archivio autorizza il riuso con attribuzione ad Arena di Pola.",
+              "en": "The archive allows reuse with credit to Arena di Pola.",
+              "sl": "Arhiv dovoljuje uporabo z navedbo vira Arena di Pola."
+            },
+            "note": {
+              "it": "Arena di Pola, pagina 2. La cronaca delle nozze occupa l’angolo superiore destro. Pagina intera convertita in WebP.",
+              "en": "Arena di Pola, page 2. The wedding report is in the top right corner. Full page converted to WebP.",
+              "sl": "Arena di Pola, stran 2. Poročna novica je desno zgoraj. Celotna stran je pretvorjena v format WebP."
+            },
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+          },
+          "details": [
+            {
+              "rect": [
+                2120,
+                185,
+                670,
+                1200
+              ],
+              "label": {
+                "it": "Ingrandisci la cronaca delle nozze",
+                "en": "Enlarge the wedding report",
+                "sl": "Povečaj poročno novico"
+              }
+            }
+          ],
+          "id": "mattioli-arena-1964",
+          "pageLabel": {
+            "it": "La pagina del 14 luglio 1964",
+            "en": "The page of 14 July 1964",
+            "sl": "Stran z dne 14. julija 1964"
+          }
+        }
+      ],
+      "extraRoutes": [
+        {
+          "href": "studi/bambini-esuli-di-pola/index.html#claudio-bronzin",
+          "title": {
+            "it": "Lo stesso 18 agosto visto da Claudio Bronzin sul pontile",
+            "en": "The same 18 August as seen by Claudio Bronzin on the pier",
+            "sl": "Isti 18. avgust skozi oči Claudia Bronzina na pomolu"
+          }
+        }
+      ]
     },
     {
       "id": "gorizia-2023",
@@ -1705,6 +2004,177 @@
       "useStudyImage": true,
       "era": "esodo",
       "shareStudyImage": true
+    },
+    {
+      "id": "fulvia-mattioli",
+      "placeId": "pola",
+      "otherPlaceIds": [
+        "gorizia",
+        "trieste"
+      ],
+      "sources": [
+        {
+          "url": "https://archivio.ilpiccolo.it/",
+          "title": "Il Piccolo · Da Pola",
+          "by": "Marco Bisiach",
+          "date": "11.02.2022",
+          "detail": {
+            "it": "Ritaglio dell’intervista a Fulvia Mattioli, riconoscibile dalla firma e dall’indicazione «Da Pola». Il collegamento porta all’archivio del giornale. Il ritaglio racconta la notte degli interrogatori, la prigionia del padre e la traversata.",
+            "en": "Newspaper clipping of the interview with Fulvia Mattioli, identified by the byline and the heading “Da Pola”. The link opens the newspaper archive. The clipping covers the night of questioning, her father’s imprisonment and the crossing.",
+            "sl": "Časopisni izrezek pogovora s Fulvio Mattioli prepoznamo po avtorjevem podpisu in oznaki »Da Pola«. Povezava vodi v časopisni arhiv. Izrezek govori o nočnem zaslišanju, očetovem zaporu in plovbi."
+          }
+        },
+        {
+          "url": "https://arenadipola.com/articoli/83146",
+          "title": "Vetrinetta nuziale. Panizzut-Mattioli a Gorizia",
+          "by": "L’Arena di Pola · 1431, p. 2",
+          "date": "14.07.1964",
+          "detail": {
+            "it": "La cronaca delle nozze del 15 giugno indica i nomi dei genitori della sposa, la laurea in chimica e il lavoro all’ufficio ricerche della Total di Trieste.",
+            "en": "The report on the wedding of 15 June names the bride’s parents, her chemistry degree and her job in the research department at Total in Trieste.",
+            "sl": "Poročilo o poroki 15. junija navaja imeni nevestinih staršev, njeno diplomo iz kemije in delo v raziskovalnem oddelku podjetja Total v Trstu."
+          }
+        },
+        {
+          "url": "https://arenadipola.com/immagini/pagine/1964/64-0714p002.jpg",
+          "title": "L’Arena di Pola · 1431, p. 2",
+          "by": "Arena di Pola",
+          "date": "14.07.1964",
+          "detail": {
+            "it": "Pagina intera. La notizia con la fotografia è in alto a destra.",
+            "en": "The full page. The wedding report and photograph are at the top right.",
+            "sl": "Celotna stran. Poročna novica s fotografijo je desno zgoraj."
+          }
+        },
+        {
+          "url": "https://www.repubblica.it/cultura/2023/02/09/news/foibe_giorno_ricordo_testimoni_meloni-387237843/",
+          "title": "Giorno del ricordo. Parlano i testimoni",
+          "by": "Pierluigi Sabatti · la Repubblica",
+          "date": "09–10.02.2023",
+          "detail": {
+            "it": "Il testo riprende le stesse parole sulla traversata e sui ritorni che compaiono nel ritaglio del 2022. La lettura integrale può richiedere un abbonamento.",
+            "en": "The piece repeats the words about the crossing and later visits found in the 2022 clipping. Full access may require a subscription.",
+            "sl": "Članek ponavlja besede o plovbi in poznejših obiskih iz izrezka leta 2022. Za branje celotnega besedila je morda potrebna naročnina."
+          }
+        },
+        {
+          "url": "https://www.cittanuove-corleone.net/2023/02/memoria-giorno-del-ricordo-parlano-i.html",
+          "title": "Giorno del Ricordo, parlano i testimoni",
+          "by": "Città Nuove Corleone · Pierluigi Sabatti",
+          "date": "2023",
+          "detail": {
+            "it": "Ripresa accessibile dell’articolo di Sabatti. Il passaggio su Fulvia precede la testimonianza della figlia di Giorgio Rossaro.",
+            "en": "Accessible republication of Sabatti’s article. Fulvia’s account comes just before that of Giorgio Rossaro’s daughter.",
+            "sl": "Dostopna ponovna objava Sabattijevega članka. Fulvijini pripovedi sledi pričevanje hčere Giorgia Rossara."
+          }
+        },
+        {
+          "url": "https://www.anvgd.it/i-quadri-del-ricordo-una-raccolta-di-testimonianze/",
+          "title": "I quadri del ricordo. Eredità umana degli esuli giuliani, fiumani e dalmati",
+          "by": "Emanuele Bugli · Nicolò Nigri · Gianluca De Santi",
+          "detail": {
+            "it": "Abbiamo consultato un estratto del racconto dedicato a Fulvia Mattioli. Da qui provengono la data della partenza, la destinazione, il nome del piroscafo e il ricordo di Vergarolla. Il collegamento porta alla presentazione del progetto dell’ANVGD.",
+            "en": "We consulted an excerpt from the account of Fulvia Mattioli. It gives the date of departure, destination and name of the steamer and describes what she remembered of Vergarolla. The link opens the ANVGD introduction to the project.",
+            "sl": "Pregledali smo odlomek pripovedi o Fulvii Mattioli. V njem so navedeni datum odhoda, cilj poti in ime parnika ter spomin na Vergarolo. Povezava vodi do predstavitve projekta pri združenju ANVGD."
+          }
+        }
+      ],
+      "name": "Fulvia Mattioli",
+      "when": "1945–2022",
+      "era": "esodo",
+      "publishedOn": "2026-12-04",
+      "place": {
+        "it": "Pola, Gorizia e Trieste",
+        "en": "Pula (Pola), Gorizia and Trieste",
+        "sl": "Pulj, Gorica in Trst"
+      },
+      "title": {
+        "it": "Il mare di Pola e una fotografia di nozze",
+        "en": "The sea at Pula and a wedding photograph",
+        "sl": "Puljsko morje in poročna fotografija"
+      },
+      "intro": {
+        "it": "Fulvia Mattioli pianse per tutta la traversata. Mentre si allontanava da Pola era convinta che non l’avrebbe rivista. Molti anni dopo, da Gorizia, raccontò quante volte era riuscita a tornarci. Le mancavano soprattutto il mare e gli scogli.",
+        "en": "Fulvia Mattioli cried throughout the crossing. As she sailed away from Pula she was sure she would never see it again. Many years later, speaking in Gorizia, she recalled how often she had managed to go back. What she missed most was the sea and the rocks.",
+        "sl": "Fulvia Mattioli je vso pot z ladjo jokala. Ko je zapuščala Pulj, je bila prepričana, da ga ne bo nikoli več videla. Mnogo let pozneje je v Gorici pripovedovala, kolikokrat se ji je uspelo vrniti. Najbolj je pogrešala morje in skale ob obali."
+      },
+      "headings": [
+        {
+          "it": "La notte degli interrogatori",
+          "en": "A night of questioning",
+          "sl": "Noč zasliševanj"
+        },
+        {
+          "it": "Quello che il padre raccontava ai figli",
+          "en": "What her father told his children",
+          "sl": "Kaj je oče povedal otrokom"
+        },
+        {
+          "it": "Vergarolla e la partenza sul «Pola»",
+          "en": "Vergarolla and the departure aboard the Pola",
+          "sl": "Vergarola in odhod s parnikom Pola"
+        },
+        {
+          "it": "Una chimica a Trieste",
+          "en": "A chemist in Trieste",
+          "sl": "Kemičarka v Trstu"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Ermanno e Antigone, i genitori di Fulvia, insegnavano alle elementari. A Pola, durante i bombardamenti, la famiglia trovò alloggio presso i frati di Sant’Antonio. Dal convento era più facile raggiungere i rifugi. Nel 1945 vi si nascose anche Ermanno, ricercato dai soldati jugoslavi. Fulvia raccontò a Marco Bisiach che una notte i soldati portarono in caserma anche lei e la madre. Le interrogarono separatamente. Solo da adulta, disse, riuscì a immaginare la paura di Antigone, che sapeva la figlia sola con i soldati.",
+          "en": "Fulvia’s parents, Ermanno and Antigone, were primary school teachers. During the bombing of Pula the family stayed with the friars at Sant’Antonio, closer to the air raid shelters. In 1945 Ermanno also hid there when Yugoslav soldiers were looking for him. Fulvia told Marco Bisiach that one night the soldiers took her and her mother to the barracks. They questioned them separately. Only as an adult, she said, could she imagine how frightened Antigone must have been, knowing her daughter was alone with the soldiers.",
+          "sl": "Fulvijina starša Ermanno in Antigone sta poučevala v osnovni šoli. Med bombardiranjem Pulja se je družina nastanila pri frančiškanih pri sv. Antonu, od koder je bilo bliže do zaklonišč. Leta 1945 se je tam skril tudi Ermanno, ki so ga iskali jugoslovanski vojaki. Fulvia je Marcu Bisiachu povedala, da so neke noči vojaki tudi njo in mater odpeljali v vojašnico. Zasliševali so ju ločeno. Šele kot odrasla je lahko razumela, kako je bilo strah mater, ki je vedela, da je hči sama z vojaki."
+        },
+        {
+          "it": "Saputo dell’interrogatorio, Ermanno si consegnò. Nel ricordo di Fulvia, il padre passò per le carceri di Pola e di Dignano e trascorse un anno in prigionia. Sulla vita nei campi diceva poco ai figli. Nell’intervista Fulvia si domanda ancora che cosa il padre avesse voluto risparmiare loro tacendo.",
+          "en": "On hearing of the questioning, Ermanno turned himself in. Fulvia remembered that he was held in Pula and Vodnjan and spent a year in captivity. He told his children little about life in the camps. In the interview Fulvia still wonders what he might have been trying to spare them by keeping silent.",
+          "sl": "Ko je Ermanno izvedel za zaslišanje, se je predal. Fulvia se spominja, da je bil zaprt v Pulju in Vodnjanu ter da je v ujetništvu preživel leto dni. O življenju v taboriščih je otrokom povedal le malo. Fulvia se je v pogovoru še vedno spraševala, kaj jim je oče z molkom skušal prihraniti."
+        },
+        {
+          "it": "Tra l’interrogatorio e la partenza c’è un’estate che Fulvia ricordava attraverso un particolare del suo costume da bagno. Il 18 agosto 1946 assistette da lontano all’esplosione sulla spiaggia di Vergarolla. Anche a quella distanza, racconta, lo spostamento d’aria le strappò le spalline. Le cugine che avevano gareggiato al mattino si salvarono. Il 7 febbraio 1947 Fulvia lasciò la città con i genitori e i fratelli Antonio e Gianfranco. Per andare da Pola a Trieste salirono sul piroscafo «Pola».",
+          "en": "Between the questioning and the departure lay a summer Fulvia remembered through a detail of her swimsuit. On 18 August 1946 she witnessed the disaster at Vergarolla beach from a distance. Even there, she recalled, the blast tore the straps of her swimsuit. Her cousins, who had competed that morning, survived. On 7 February 1947 Fulvia left the city with her parents and her brothers Antonio and Gianfranco. They boarded the steamer Pola for Trieste.",
+          "sl": "Med zaslišanjem in odhodom je bilo poletje, ki se ga je Fulvia spominjala po podrobnosti na svojih kopalkah. Tragedijo na plaži v Vergaroli je 18. avgusta 1946 spremljala od daleč. Spominjala se je, da ji je zračni sunek celo na tej razdalji strgal naramnice kopalk. Sestrične, ki so tisto dopoldne tekmovale, so preživele. Fulvia je 7. februarja 1947 s starši in bratoma Antoniom in Gianfrancom zapustila mesto. V Trst so odpluli s parnikom Pola."
+        },
+        {
+          "it": "Della vita di Fulvia dopo l’esodo resta una fotografia sulla seconda pagina dell’Arena di Pola del 14 luglio 1964. Il mese prima, nella chiesa di San Rocco a Gorizia, aveva sposato l’ingegnere Antonio Panizzut. Il giornale si congratula con Ermanno e Antigone e dedica poche righe al lavoro della figlia. Laureata in chimica, Fulvia lavorava all’ufficio ricerche dello stabilimento Total di Trieste. Anche Antonio lavorava per la stessa azienda.",
+          "en": "A photograph on page two of L’Arena di Pola on 14 July 1964 documents Fulvia’s life after the exodus. The previous month she had married the engineer Antonio Panizzut in the church of San Rocco in Gorizia. The paper congratulated Ermanno and Antigone and devoted a few lines to their daughter’s work. A chemistry graduate, Fulvia worked in the research department at the Total plant in Trieste. Antonio worked for the same company.",
+          "sl": "O Fulvijinem življenju po eksodusu priča fotografija na drugi strani časopisa L’Arena di Pola z dne 14. julija 1964. Mesec prej se je v cerkvi sv. Roka v Gorici poročila z inženirjem Antoniem Panizzutom. Časopis je čestital staršema in nekaj vrstic namenil delu njune hčere. Fulvia je diplomirala iz kemije in delala v raziskovalnem oddelku tržaškega obrata podjetja Total. Tudi Antonio je bil zaposlen v tem podjetju."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://archivio.ilpiccolo.it/"
+        ],
+        [
+          "https://archivio.ilpiccolo.it/"
+        ],
+        [
+          "https://www.anvgd.it/i-quadri-del-ricordo-una-raccolta-di-testimonianze/"
+        ],
+        [
+          "https://arenadipola.com/articoli/83146",
+          "https://arenadipola.com/immagini/pagine/1964/64-0714p002.jpg"
+        ]
+      ],
+      "record": {
+        "sourceUrl": "https://www.cittanuove-corleone.net/2023/02/memoria-giorno-del-ricordo-parlano-i.html",
+        "title": {
+          "it": "Le stesse parole a un anno di distanza",
+          "en": "The same words a year later",
+          "sl": "Iste besede leto pozneje"
+        },
+        "body": {
+          "it": "Le parole di Fulvia sulla traversata compaiono nel 2022 sul Piccolo e nel 2023 su Repubblica. La coincidenza del testo permette di seguire la circolazione del racconto. Contiamo il ricordo una volta sola.",
+          "en": "Fulvia’s words about the crossing appeared in Il Piccolo in 2022 and in la Repubblica in 2023. The matching wording shows how her account circulated. We count the recollection once.",
+          "sl": "Fulvijine besede o plovbi so leta 2022 izšle v časopisu Il Piccolo in leta 2023 v časopisu la Repubblica. Enako besedilo kaže, kako se je pripoved širila. Spomin štejemo kot eno pričevanje."
+        }
+      },
+      "whenLabel": {
+        "it": "Dall’interrogatorio del 1945 all’intervista del 2022",
+        "en": "From questioning in 1945 to the interview in 2022",
+        "sl": "Od zaslišanja leta 1945 do pogovora leta 2022"
+      }
     }
   ],
   "publishedOn": "2026-12-02",

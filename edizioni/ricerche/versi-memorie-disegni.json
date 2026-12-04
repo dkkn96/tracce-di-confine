@@ -2,14 +2,14 @@
   "id": "versi-memorie-disegni",
   "publishedOn": "2026-12-02",
   "title": {
-    "it": "Una pagina di giornale, due lettere, un disegno",
-    "en": "A newspaper page, two letters and a drawing",
-    "sl": "Časopisna stran, dve pismi in risba"
+    "it": "Una poesia, due lettere, un disegno e un ricettario",
+    "en": "A poem, two letters, a drawing and a recipe book",
+    "sl": "Pesem, dve pismi, risba in zbirka receptov"
   },
   "intro": {
-    "it": "A Trieste nel 1884 uscì una poesia senza il nome dell’autore. Da Pola nel 1910 Paula von Preradović scrisse due lettere in tedesco. Nel 1945 Zoran Mušič scrisse «Dachau» su un foglio dove aveva disegnato quattro corpi. Per seguire queste tre vite servono indizi diversi. Si può cominciare dalla nota di una redazione croata, dall’indirizzo di una corrispondente o da una firma in basso a sinistra.",
-    "en": "In 1884 a poem appeared in Trieste (Trst) without its author’s name. In 1910 Paula von Preradović wrote two letters in German from Pula (Pola). In 1945 Zoran Mušič inscribed the name of Dachau on a drawing. Each life leaves different clues. Start with a note from a Croatian newspaper’s editors, the name of a correspondent or a signature in the lower left corner of a sheet.",
-    "sl": "V Trstu je leta 1884 izšla pesem brez avtorjevega imena. Leta 1910 je Paula von Preradović iz Pulja napisala dve pismi v nemščini. Leta 1945 je Zoran Mušič na risbo zapisal ime taborišča Dachau. Za vsako od teh treh življenjskih zgodb so se ohranile drugačne sledi. Začnemo lahko s pripisom uredništva hrvaškega časopisa, z imenom naslovnice ali s podpisom v spodnjem levem kotu lista."
+    "it": "A Trieste nel 1884 uscì una poesia senza il nome dell’autore. Da Pola nel 1910 Paula von Preradović scrisse due lettere in tedesco. Nel 1945 Zoran Mušič annotò «Dachau» su un foglio dove aveva disegnato quattro corpi. A Fiume Laura Marchig ritrovò in casa le ricette di famiglia. Che cosa si riesce a ricostruire di una vita a partire da un foglio di carta?",
+    "en": "In Trieste in 1884 a poem appeared without its author’s name. In 1910 Paula von Preradović wrote two letters in German from Pula. In 1945 Zoran Mušič wrote “Dachau” on a sheet on which he had drawn four bodies. In Rijeka Laura Marchig found family recipes at home. How much of a life can we reconstruct from a sheet of paper?",
+    "sl": "Leta 1884 je v Trstu izšla pesem brez avtorjevega imena. Leta 1910 je Paula von Preradović iz Pulja napisala dve pismi v nemščini. Leta 1945 je Zoran Mušič na list, na katerem je narisal štiri trupla, zapisal »Dachau«. Na Reki je Laura Marchig doma našla družinske recepte. Koliko lahko iz enega lista papirja izvemo o življenju človeka?"
   },
   "image": {
     "src": "assets/pola-monumento-massimiliano.webp",
@@ -738,6 +738,148 @@
           "sl": "Devetindvajset let po risbah iz Dachaua umetnik podpiše in datira sliko, ki jo danes hrani Narodna galerija v Ljubljani."
         }
       }
+    },
+    {
+      "id": "laura-marchig-ricettario-schmarrn",
+      "placeId": "fiume",
+      "years": "2022",
+      "publishedOn": "2026-12-04",
+      "people": [
+        "laura-marchig"
+      ],
+      "title": {
+        "it": "I fogli di ricette di casa Marchig a Fiume",
+        "en": "The Marchig family’s recipe sheets in Rijeka",
+        "sl": "Listi z recepti družine Marchig na Reki"
+      },
+      "paragraphs": [
+        {
+          "it": "Di alcuni fogli sappiamo dove si trovavano anche quando ignoriamo chi li abbia scritti. Nella casa dei genitori di Laura Marchig, nel quartiere di Cosala, le ricette erano finite in cassetti e buste di plastica. Elis Deghenghi Olujić racconta come la scrittrice le ritrovò. La recensione lascia senza data le singole carte.",
+          "en": "Sometimes we know where a sheet was kept even when we cannot name its author. In Laura Marchig’s parents’ house in Kozala, recipes had ended up in drawers and plastic bags. Elis Deghenghi Olujić recounts how the writer rediscovered them. Her review gives no dates for the individual sheets.",
+          "sl": "Včasih vemo, kje so hranili list, čeprav ne poznamo pisca. V hiši staršev Laure Marchig na Kozali so recepti pristali v predalih in plastičnih vrečkah. Elis Deghenghi Olujić pripoveduje, kako jih je pisateljica spet našla. V recenziji ni datumov posameznih zapisov."
+        },
+        {
+          "it": "Per capire come si parlava in quella casa si può aprire il libro che Marchig ha costruito attorno alle ricette. In Schmarrn si passa dall’italiano al dialetto fiumano. Nello stesso volume Lorena Monica Kmet traduce in croato. Alla radio Marchig sceglie come centro del racconto il giardino della sua infanzia.",
+          "en": "For a sense of the languages of that household, turn to the book Marchig built around the recipes. In Schmarrn she moves between standard Italian and the local dialect. Lorena Monica Kmet’s Croatian translation appears in the same volume. Speaking on the radio, Marchig places her childhood garden at the centre of the story.",
+          "sl": "O jeziku domačega okolja veliko pove knjiga, ki jo je Marchig zasnovala ob receptih. V njej prehaja iz knjižne italijanščine v reško italijansko narečje. V isti knjigi je tudi hrvaški prevod Lorene Monice Kmet. V radijskem pogovoru je Marchig v središče zgodbe postavila vrt svojega otroštva."
+        },
+        {
+          "it": "C’è una terza versione della storia. Dal manoscritto dell’autrice è nato il cortometraggio «La musica unisce / Il mio mondo in un piatto». Per vedere come Marchig ha portato sullo schermo la casa, la cucina e la musica, il catalogo del Centro audiovisivo croato offre un fotogramma e la scheda del film. La prima si tenne all’Art-kino di Fiume il 4 luglio 2022.",
+          "en": "The story has a third form. Marchig adapted her manuscript into the short film “La musica unisce / Il mio mondo in un piatto”. The Croatian Audiovisual Centre catalogue includes a still and a synopsis of the film, which brings the house, cooking and music to the screen. It premiered at Art-kino in Rijeka on 4 July 2022.",
+          "sl": "Zgodba ima še tretjo obliko. Marchig je po rokopisu posnela kratki film »La musica unisce / Il mio mondo in un piatto«. Katalog Hrvaškega avdiovizualnega centra prinaša posnetek in opis filma, v katerem se prepletajo spomini na hišo, kuhanje in glasba. Premiera je bila 4. julija 2022 v reškem Art-kinu."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.ilponterosso.eu/wp-content/uploads/2023/03/PR-89.pdf",
+          "https://havc.hr/file/publication/file/havc-web-katalog-2.pdf#page=143"
+        ],
+        [
+          "https://radio.hrt.hr/radio-rijeka/kultura/spisateljica-laura-marchig-volim-otkrivati-krajeve-svojih-knjiga-10569092",
+          "https://hrcak.srce.hr/file/469401#page=1"
+        ],
+        [
+          "https://havc.hr/file/publication/file/havc-web-katalog-2.pdf#page=143",
+          "https://hrcak.srce.hr/file/469401#page=1"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Il ricettario di casa Marchig",
+          "url": "https://www.ilponterosso.eu/wp-content/uploads/2023/03/PR-89.pdf",
+          "by": {
+            "it": "Elis Deghenghi Olujić · Il Ponte rosso",
+            "en": "Elis Deghenghi Olujić · Il Ponte rosso",
+            "sl": "Elis Deghenghi Olujić · Il Ponte rosso"
+          },
+          "date": {
+            "it": "Febbraio 2023 · n. 89",
+            "en": "February 2023 · no. 89",
+            "sl": "Februar 2023 · št. 89"
+          },
+          "detail": {
+            "it": "pp. 12–15. P. 13 in particolare: il ritorno alla casa di famiglia a Cosala e il ritrovamento di vecchi fogli di ricette nei cassetti e in buste di plastica.",
+            "en": "Pages 12–15. Page 13 in particular describes the return to the family home in Kozala and the discovery of old recipe sheets in drawers and plastic bags.",
+            "sl": "Str. 12–15. Zlasti str. 13 opisuje vrnitev v družinsko hišo na Kozali in najdbo starih listkov z recepti v predalih in plastičnih vrečkah."
+          }
+        },
+        {
+          "title": "Spisateljica Laura Marchig: Volim otkrivati krajeve svojih knjiga",
+          "url": "https://radio.hrt.hr/radio-rijeka/kultura/spisateljica-laura-marchig-volim-otkrivati-krajeve-svojih-knjiga-10569092",
+          "by": {
+            "it": "Anja Matić · HRT Radio Rijeka",
+            "en": "Anja Matić · HRT Radio Rijeka",
+            "sl": "Anja Matić · HRT Radio Rijeka"
+          },
+          "date": {
+            "it": "22 gennaio 2023",
+            "en": "22 January 2023",
+            "sl": "22. januar 2023"
+          },
+          "detail": {
+            "it": "Intervista e presentazione del libro: la pagina indica il giardino di Cosala come ambientazione e descrive l’edizione in italiano standard e dialetto fiumano, tradotta in croato.",
+            "en": "Interview and book feature: the page identifies the garden in Kozala as the setting and describes the edition in standard Italian and Fiuman dialect, translated into Croatian.",
+            "sl": "Intervju in predstavitev knjige: stran navaja vrt na Kozali kot prizorišče ter opisuje izdajo v knjižni italijanščini in fijumanskem narečju s hrvaškim prevodom."
+          }
+        },
+        {
+          "title": "Dani jedne riječke obitelji",
+          "url": "https://hrcak.srce.hr/file/469401#page=1",
+          "by": {
+            "it": "Corinna Gerbaz Giuliano e Sanja Roić · Književna smotra",
+            "en": "Corinna Gerbaz Giuliano and Sanja Roić · Književna smotra",
+            "sl": "Corinna Gerbaz Giuliano in Sanja Roić · Književna smotra"
+          },
+          "date": {
+            "it": "2024 · vol. 56, n. 4 (214), pp. 195–199",
+            "en": "2024 · vol. 56, no. 4 (214), pp. 195–199",
+            "sl": "2024 · let. 56, št. 4 (214), str. 195–199"
+          },
+          "detail": {
+            "it": "p. 195: l’edizione bilingue, la dedica al figlio, il film e la sua prima proiezione all’Art-kino di Fiume il 4 luglio 2022.",
+            "en": "Page 195 covers the bilingual edition, its dedication to the author's son, the film and its premiere at Art-kino in Rijeka on 4 July 2022.",
+            "sl": "Str. 195 obravnava dvojezično izdajo, posvetilo avtoričinemu sinu, film in njegovo premiero v Art-kinu na Reki 4. Julija 2022."
+          }
+        },
+        {
+          "title": "Filmski katalog HAVC 2022: Glazba spaja / Moj svijet na tanjuru",
+          "url": "https://havc.hr/file/publication/file/havc-web-katalog-2.pdf#page=143",
+          "by": {
+            "it": "Hrvatski audiovizualni centar · Centro audiovisivo croato (HAVC)",
+            "en": "Hrvatski audiovizualni centar · Croatian Audiovisual Centre (HAVC)",
+            "sl": "Hrvatski audiovizualni centar · Hrvaški avdiovizualni center (HAVC)"
+          },
+          "date": {
+            "it": "2022 · p. 141 del catalogo",
+            "en": "2022 · catalogue p. 141",
+            "sl": "2022 · str. 141 kataloga"
+          },
+          "detail": {
+            "it": "La scheda ufficiale del cortometraggio riporta regia e sceneggiatura di Laura Marchig, durata 32′28″ e sinossi sul ritorno alla casa ancestrale a Kozala. Il PDF mostra anche un fotogramma, senza indicarne una licenza di riuso.",
+            "en": "The official short-film entry lists Laura Marchig as director and screenwriter, gives a 32′28″ running time and describes a return to the ancestral home in Kozala. The PDF also shows a film still but states no reuse licence.",
+            "sl": "Uradni zapis kratkega filma navaja Lauro Marchig kot režiserko in scenaristko, trajanje 32′28″ ter vrnitev v hišo prednikov na Kozali. PDF vsebuje tudi filmski kader, vendar ne navaja dovoljenja za ponovno uporabo."
+          }
+        },
+        {
+          "title": "Riječka književnost na talijanskom jeziku",
+          "url": "https://www.matica.hr/kolo/294/rijecka-knjizevnost-na-talijanskom-jeziku-20171/",
+          "by": {
+            "it": "Elis Deghenghi Olujić · Kolo 4, Matica hrvatska",
+            "en": "Elis Deghenghi Olujić · Kolo 4, Matica hrvatska",
+            "sl": "Elis Deghenghi Olujić · Kolo 4, Matica hrvatska"
+          },
+          "date": {
+            "it": "2004",
+            "en": "2004",
+            "sl": "2004"
+          },
+          "detail": {
+            "it": "Il paragrafo su Laura Marchig la indica come nata nel 1962 e la colloca fra le nuove voci della poesia italiana di Fiume.",
+            "en": "The paragraph on Laura Marchig gives her birth year as 1962 and places her among the new voices in Rijeka's Italian-language poetry.",
+            "sl": "Odstavek o Lauri Marchig navaja, da se je rodila leta 1962, in jo uvršča med nove glasove italijanske poezije na Reki."
+          }
+        }
+      ]
     }
   ],
   "people": [
@@ -1392,6 +1534,189 @@
         }
       ],
       "publishedOn": "2026-12-02"
+    },
+    {
+      "id": "laura-marchig",
+      "name": "Laura Marchig",
+      "placeId": "fiume",
+      "era": "frontiera",
+      "when": "1962–",
+      "publishedOn": "2026-12-04",
+      "place": {
+        "it": "Fiume",
+        "en": "Rijeka",
+        "sl": "Reka"
+      },
+      "title": {
+        "it": "La memoria di Fiume tra ricette e teatro",
+        "en": "Rijeka's memory through recipes and theatre",
+        "sl": "Reški spomin skozi recepte in gledališče"
+      },
+      "intro": {
+        "it": "Nella dedica al figlio, Laura Marchig gli ricorda di versare lo sciroppo di lamponi sul dolce. È un’istruzione di cucina e anche il motivo per cui ha scritto un libro sulla sua famiglia a Fiume. Vuole che qualcuno possa rifare quel gesto.",
+        "en": "In the dedication to her son, Laura Marchig reminds him to pour raspberry syrup over the dessert. That kitchen instruction suggests why she wrote a book about her family in Rijeka. She wants someone else to be able to repeat the gesture.",
+        "sl": "Laura Marchig v posvetilu sinu polaga na srce, naj sladico prelije z malinovim sirupom. V tem kuhinjskem napotku je mogoče razbrati, zakaj je napisala knjigo o svoji reški družini. Želi si, da bi to gesto lahko ponovil še kdo."
+      },
+      "headings": [
+        {
+          "it": "La giornalista e direttrice di teatro",
+          "en": "Journalist and theatre director",
+          "sl": "Novinarka in gledališka vodja"
+        },
+        {
+          "it": "Il ritorno nella casa di Cosala",
+          "en": "Returning to the house in Kozala",
+          "sl": "Vrnitev v hišo na Kozali"
+        },
+        {
+          "it": "Dal ricettario al cortometraggio",
+          "en": "From family cookbook to short film",
+          "sl": "Od družinske kuharice do kratkega filma"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Laura Marchig è nata a Fiume nel 1962. Nella sua città ha scritto poesie in italiano e ha lavorato alle pagine culturali della Voce del Popolo. Dal 2003 al 2009 è stata caporedattrice della rivista La Battana e dal 2004 al 2014 ha diretto il Dramma Italiano.",
+          "en": "A profile by Matica hrvatska gives 1962 as Marchig’s birth year and places her among new voices in Rijeka’s Italian-language poetry. She later worked for years on the cultural desk of the daily La Voce del Popolo, edited the journal La Battana from 2003 to 2009 and directed Dramma Italiano from 2004 to 2014.",
+          "sl": "Profil Matice hrvatske navaja, da se je Marchig rodila leta 1962, in jo uvršča med nove glasove italijanske poezije na Reki. Pozneje je več let delala v kulturni rubriki dnevnika La Voce del Popolo, med letoma 2003 in 2009 je bila urednica revije La Battana, med letoma 2004 in 2014 pa vodja gledališča Dramma Italiano."
+        },
+        {
+          "it": "Rientrata dopo una lunga assenza nella casa dei genitori a Cosala, Marchig ritrovò nei cassetti e in buste di plastica dei fogli ingialliti. Contenevano ricette. A Radio Fiume ha indicato il giardino di quella casa come il luogo dove si svolge la storia. Per i singoli fogli restano aperte due domande. Chi li scrisse e quando?",
+          "en": "Returning to her parents’ home in Kozala after a long absence, Marchig found yellowing sheets of paper in drawers and plastic bags. They contained recipes. In an interview with Radio Rijeka she located the story in the garden of that house. Two questions remain open for the individual sheets. Who wrote them, and when?",
+          "sl": "Ko se je po dolgi odsotnosti vrnila v hišo staršev na Kozali, je Marchig v predalih in plastičnih vrečkah našla porumenele liste z recepti. Za Radio Rijeka je povedala, da se zgodba dogaja na vrtu te hiše. Pri posameznih listih ostajata odprti dve vprašanji. Kdo jih je napisal in kdaj?"
+        },
+        {
+          "it": "Nel 2022 è uscito Schmarrn. Ricettario di famiglia. Tra fotografie, versi e ricette si leggono l’italiano, il dialetto fiumano e la traduzione croata. Il titolo è il nome tedesco del dolce di uova, farina e latte da cuocere in padella. Dal manoscritto Marchig ha tratto anche un film, proiettato il 4 luglio dello stesso anno all’Art-kino di Fiume.",
+          "en": "Schmarrn, her family cookbook, appeared in 2022. Among the photographs, poems and recipes are standard Italian, the local dialect and a Croatian translation. The German title names a pan-cooked dessert made with eggs, flour and milk. Marchig also turned the manuscript into a film, screened at Art-kino in Rijeka on 4 July that year.",
+          "sl": "Leta 2022 je izšla družinska kuharica Schmarrn. Med fotografijami, pesmimi in recepti se prepletajo knjižna italijanščina, reško italijansko narečje in hrvaški prevod. Nemški naslov označuje praženec, jed iz jajc, moke in mleka, pripravljeno v ponvi. Po rokopisu je Marchig posnela tudi film, ki so ga 4. julija tistega leta predvajali v reškem Art-kinu."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.matica.hr/kolo/294/rijecka-knjizevnost-na-talijanskom-jeziku-20171/",
+          "https://www.ilponterosso.eu/wp-content/uploads/2023/03/PR-89.pdf"
+        ],
+        [
+          "https://www.ilponterosso.eu/wp-content/uploads/2023/03/PR-89.pdf",
+          "https://havc.hr/file/publication/file/havc-web-katalog-2.pdf#page=143",
+          "https://radio.hrt.hr/radio-rijeka/kultura/spisateljica-laura-marchig-volim-otkrivati-krajeve-svojih-knjiga-10569092"
+        ],
+        [
+          "https://radio.hrt.hr/radio-rijeka/kultura/spisateljica-laura-marchig-volim-otkrivati-krajeve-svojih-knjiga-10569092",
+          "https://hrcak.srce.hr/file/469401#page=1",
+          "https://havc.hr/file/publication/file/havc-web-katalog-2.pdf#page=143"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "Il film dal ricettario di famiglia",
+          "en": "A short film from the family cookbook",
+          "sl": "Kratki film po družinski kuharici"
+        },
+        "body": {
+          "it": "La scheda del Centro audiovisivo croato identifica «La musica unisce / Il mio mondo in un piatto» come un cortometraggio di Laura Marchig del 2022, basato sul suo manoscritto e ambientato nella casa degli antenati a Cosala.",
+          "en": "The Croatian Audiovisual Centre catalogue identifies “La musica unisce / Il mio mondo in un piatto” as a 2022 short film by Laura Marchig, based on her manuscript and set in her ancestral home in Kozala.",
+          "sl": "Katalog Hrvaškega avdiovizualnega centra film »La musica unisce / Il mio mondo in un piatto« opisuje kot kratki film Laure Marchig iz leta 2022, ki temelji na njenem rokopisu in je postavljen v hišo prednikov na Kozali."
+        },
+        "sourceUrl": "https://havc.hr/file/publication/file/havc-web-katalog-2.pdf#page=143"
+      },
+      "sources": [
+        {
+          "title": "Il ricettario di casa Marchig",
+          "url": "https://www.ilponterosso.eu/wp-content/uploads/2023/03/PR-89.pdf",
+          "by": {
+            "it": "Elis Deghenghi Olujić · Il Ponte rosso",
+            "en": "Elis Deghenghi Olujić · Il Ponte rosso",
+            "sl": "Elis Deghenghi Olujić · Il Ponte rosso"
+          },
+          "date": {
+            "it": "Febbraio 2023 · n. 89",
+            "en": "February 2023 · no. 89",
+            "sl": "Februar 2023 · št. 89"
+          },
+          "detail": {
+            "it": "pp. 12–15. Pp. 12–13 per il profilo professionale, il ritorno alla casa di famiglia a Cosala e i fogli di ricette ritrovati.",
+            "en": "Pages 12–15. Pages 12–13 for her professional profile, return to the family home in Kozala and the recipe sheets she found.",
+            "sl": "Str. 12–15. Str. 12–13 za poklicni profil, vrnitev v družinsko hišo na Kozali in najdene listke z recepti."
+          }
+        },
+        {
+          "title": "Spisateljica Laura Marchig: Volim otkrivati krajeve svojih knjiga",
+          "url": "https://radio.hrt.hr/radio-rijeka/kultura/spisateljica-laura-marchig-volim-otkrivati-krajeve-svojih-knjiga-10569092",
+          "by": {
+            "it": "Anja Matić · HRT Radio Rijeka",
+            "en": "Anja Matić · HRT Radio Rijeka",
+            "sl": "Anja Matić · HRT Radio Rijeka"
+          },
+          "date": {
+            "it": "22 gennaio 2023",
+            "en": "22 January 2023",
+            "sl": "22. januar 2023"
+          },
+          "detail": {
+            "it": "Intervista e presentazione del libro: la pagina indica il giardino di Cosala come ambientazione e descrive l’edizione in italiano standard e dialetto fiumano, tradotta in croato.",
+            "en": "Interview and book feature: the page identifies the garden in Kozala as the setting and describes the edition in standard Italian and Fiuman dialect, translated into Croatian.",
+            "sl": "Intervju in predstavitev knjige: stran navaja vrt na Kozali kot prizorišče ter opisuje izdajo v knjižni italijanščini in fijumanskem narečju s hrvaškim prevodom."
+          }
+        },
+        {
+          "title": "Dani jedne riječke obitelji",
+          "url": "https://hrcak.srce.hr/file/469401#page=1",
+          "by": {
+            "it": "Corinna Gerbaz Giuliano e Sanja Roić · Književna smotra",
+            "en": "Corinna Gerbaz Giuliano and Sanja Roić · Književna smotra",
+            "sl": "Corinna Gerbaz Giuliano in Sanja Roić · Književna smotra"
+          },
+          "date": {
+            "it": "2024 · vol. 56, n. 4 (214), pp. 195–199",
+            "en": "2024 · vol. 56, no. 4 (214), pp. 195–199",
+            "sl": "2024 · let. 56, št. 4 (214), str. 195–199"
+          },
+          "detail": {
+            "it": "p. 195: l’edizione bilingue, la dedica al figlio, il film e la sua prima proiezione all’Art-kino di Fiume il 4 luglio 2022.",
+            "en": "Page 195 covers the bilingual edition, its dedication to the author's son, the film and its premiere at Art-kino in Rijeka on 4 July 2022.",
+            "sl": "Str. 195 obravnava dvojezično izdajo, posvetilo avtoričinemu sinu, film in njegovo premiero v Art-kinu na Reki 4. Julija 2022."
+          }
+        },
+        {
+          "title": "Filmski katalog HAVC 2022: Glazba spaja / Moj svijet na tanjuru",
+          "url": "https://havc.hr/file/publication/file/havc-web-katalog-2.pdf#page=143",
+          "by": {
+            "it": "Hrvatski audiovizualni centar · Centro audiovisivo croato (HAVC)",
+            "en": "Hrvatski audiovizualni centar · Croatian Audiovisual Centre (HAVC)",
+            "sl": "Hrvatski audiovizualni centar · Hrvaški avdiovizualni center (HAVC)"
+          },
+          "date": {
+            "it": "2022 · p. 141 del catalogo",
+            "en": "2022 · catalogue p. 141",
+            "sl": "2022 · str. 141 kataloga"
+          },
+          "detail": {
+            "it": "La scheda ufficiale del cortometraggio riporta regia e sceneggiatura di Laura Marchig, durata 32′28″ e sinossi sul ritorno alla casa ancestrale a Kozala. Il PDF mostra anche un fotogramma, senza indicarne una licenza di riuso.",
+            "en": "The official short-film entry lists Laura Marchig as director and screenwriter, gives a 32′28″ running time and describes a return to the ancestral home in Kozala. The PDF also shows a film still but states no reuse licence.",
+            "sl": "Uradni zapis kratkega filma navaja Lauro Marchig kot režiserko in scenaristko, trajanje 32′28″ ter vrnitev v hišo prednikov na Kozali. PDF vsebuje tudi filmski kader, vendar ne navaja dovoljenja za ponovno uporabo."
+          }
+        },
+        {
+          "title": "Riječka književnost na talijanskom jeziku",
+          "url": "https://www.matica.hr/kolo/294/rijecka-knjizevnost-na-talijanskom-jeziku-20171/",
+          "by": {
+            "it": "Elis Deghenghi Olujić · Kolo 4, Matica hrvatska",
+            "en": "Elis Deghenghi Olujić · Kolo 4, Matica hrvatska",
+            "sl": "Elis Deghenghi Olujić · Kolo 4, Matica hrvatska"
+          },
+          "date": {
+            "it": "2004",
+            "en": "2004",
+            "sl": "2004"
+          },
+          "detail": {
+            "it": "Il paragrafo su Laura Marchig la indica come nata nel 1962 e la colloca fra le nuove voci della poesia italiana di Fiume.",
+            "en": "The paragraph on Laura Marchig gives her birth year as 1962 and places her among the new voices in Rijeka's Italian-language poetry.",
+            "sl": "Odstavek o Lauri Marchig navaja, da se je rodila leta 1962, in jo uvršča med nove glasove italijanske poezije na Reki."
+          }
+        }
+      ]
     }
   ]
 }
