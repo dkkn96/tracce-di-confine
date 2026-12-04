@@ -15663,7 +15663,7 @@ const researchDocuments = [
     "publishedOn": "2026-12-04",
     "record": {
       "title": "L’età di Fulvia e le parole della traversata",
-      "body": "Il mese di nascita comunicato alla redazione, marzo 1932, permette di calcolare l’età alla partenza e di distinguere il viaggio del 1947 dall’interrogatorio del 1945. Le parole di Fulvia sulla traversata compaiono nel 2022 sul Piccolo e nel 2023 su Repubblica. La coincidenza del testo permette di seguire la circolazione del racconto. Contiamo il ricordo una volta sola.",
+      "body": "Maria Grazia Ziberna riferisce di aver avuto conferma della data di nascita direttamente da Fulvia Mattioli. Il mese e l’anno, marzo 1932, permettono di ricostruire l’età di Fulvia nei due episodi. Aveva tredici anni all’interrogatorio e quattordici alla partenza. Il Piccolo nel 2022 e la Repubblica nel 2023 riportano le stesse parole di Fulvia sulla traversata. Le due pubblicazioni documentano la circolazione di una sola testimonianza.",
       "refs": [
         "ricerca-454e3285ed0af4"
       ]
