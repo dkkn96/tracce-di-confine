@@ -4729,7 +4729,7 @@ const researchDocuments = [
     ],
     "sourceId": "ricerca-228b230a4e826e",
     "topic": "Fotografia e stampa a Gorizia",
-    "note": "Gorica, n. 5, p. 2. La rubrica Darovi è in fondo alla seconda colonna. Biblioteca France Bevk di Nova Gorica, scansione dLib.si. Pagina convertita in WebP.",
+    "note": "«Gorica», n. 5, p. 2. La rubrica Darovi è in fondo alla seconda colonna. Biblioteca France Bevk di Nova Gorica, scansione dLib.si. Pagina convertita in WebP.",
     "related": [
       {
         "href": "studi/una-piazza-due-stati/index.html#documento-gorica-darovi-1907",
@@ -20141,7 +20141,7 @@ const researchDocuments = [
     "publishedOn": "2026-12-04",
     "record": {
       "title": "Dove trovare il nome di Jerkič",
-      "body": "A pagina 2 del giornale sloveno Gorica del 15 gennaio 1907, nella seconda colonna, la rubrica Darovi elenca le offerte. Fra gli studenti del ginnasio e un gruppo di cacciatori compare il fotografo con le sue prime 2.000 cartoline vendute e pagate.",
+      "body": "A pagina 2 del giornale sloveno «Gorica» del 15 gennaio 1907, nella seconda colonna, la rubrica Darovi elenca le offerte. Fra gli studenti del ginnasio e un gruppo di cacciatori compare il fotografo con le sue prime 2.000 cartoline vendute e pagate.",
       "refs": [
         "ricerca-228b230a4e826e"
       ]
@@ -21817,7 +21817,7 @@ const researchDocuments = [
     "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-VBMWVZF3",
     "title": "Le offerte sul giornale del 15 gennaio 1907",
     "alt": "Pagina a quattro colonne, con il titolo Darovi in grassetto.",
-    "caption": "Gorica, n. 5, p. 2. La rubrica Darovi è in fondo alla seconda colonna. Biblioteca France Bevk di Nova Gorica, scansione dLib.si. Pagina convertita in WebP.",
+    "caption": "«Gorica», n. 5, p. 2. La rubrica Darovi è in fondo alla seconda colonna. Biblioteca France Bevk di Nova Gorica, scansione dLib.si. Pagina convertita in WebP.",
     "credit": "Gorica · Goriška knjižnica Franceta Bevka Nova Gorica · dLib.si",
     "sourceId": "ricerca-228b230a4e826e",
     "nativeZoom": true,

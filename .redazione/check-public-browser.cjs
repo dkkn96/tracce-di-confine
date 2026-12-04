@@ -800,6 +800,12 @@ async function checkNewSources(browser, lang) {
     for (const [study, id] of [['una-piazza-due-stati', 'gorica-darovi-1907'], ['bambini-esuli-di-pola', 'mattioli-arena-1964']]) {
       await open(page, path('studi/' + study));
       await mainReady(page);
+      if (lang === 'sl' && study === 'bambini-esuli-di-pola') {
+        assert.match(await page.locator('.study-opening').innerText(), /Pulj na parniku »Pola«/);
+      }
+      if (lang === 'it' && study === 'una-piazza-due-stati') {
+        assert.match(await page.locator('#jerkic-cartoline-gregorcic').innerText(), /giornale sloveno «Gorica»/);
+      }
       const detail = page.locator('a[href*="area-' + id + '="]');
       await detail.click();
       const figure = page.locator('#documento-' + id);
