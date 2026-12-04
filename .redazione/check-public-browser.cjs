@@ -309,6 +309,62 @@ async function checkNamesAndReadingLink(page, lang) {
   return resolved;
 }
 
+async function checkReview(browser) {
+  const context = await browser.newContext({viewport:{width:375,height:850},serviceWorkers:'block'});
+  const network = makeNetworkPolicy(context);
+  const page = await context.newPage();
+  instrument(page);
+  try {
+    await open(page,'/revisione.html');
+    await page.locator('#desk').waitFor();
+    assert.equal(await page.locator('#group option').count(),4);
+    assert.equal(await page.locator('#item').inputValue(),'bambini-apertura');
+    const original = await page.locator('#replacement').inputValue();
+    const marker = 'Una proposta di prova <em>solo testo</em>';
+    await page.locator('#rewrite summary').click();
+    await page.locator('#replacement').fill(original+' '+marker);
+    await page.locator('#note').fill('Controllare la didascalia');
+    assert.equal(await page.locator('#decision').inputValue(),'Propongo modifiche');
+    await page.locator('#next').click();
+    assert.equal(await page.locator('#note').inputValue(),'');
+    await page.locator('#decision').selectOption({label:'Prima lettura conclusa'});
+    await page.reload();
+    assert.equal(await page.locator('#item').inputValue(),'bambini-silvio-zulle');
+    await page.locator('#back').click();
+    assert.equal(await page.locator('#replacement').inputValue(),original+' '+marker);
+    assert.ok(!(await page.locator('#prose').innerText()).includes(marker));
+    await page.locator('#scope').selectOption('all');
+    await page.locator('#export [data-export]').click();
+    const text = await page.locator('#summary').inputValue();
+    for(const part of [marker,'Controllare la didascalia','Prima lettura conclusa'])assert.ok(text.includes(part));
+    const download=page.waitForEvent('download');
+    await page.locator('#download').click();
+    assert.equal(await fsp.readFile(await (await download).path(),'utf8'),text);
+    await page.locator('#scope').selectOption('one');
+    await page.locator('#export [data-export]').click();
+    assert.ok(!(await page.locator('#summary').inputValue()).includes('Prima lettura conclusa'));
+    await page.evaluate(()=>{
+      const key='storie.revisione.v1.bambini-apertura';
+      const draft=JSON.parse(localStorage.getItem(key));
+      localStorage.setItem(key,JSON.stringify({...draft,version:'older'}));
+    });
+    await page.reload();
+    await page.locator('#changed').waitFor();
+    assert.equal(await page.locator('#decision').inputValue(),'');
+    assert.equal(await page.locator('#replacement').inputValue(),original+' '+marker);
+    for(const group of ['bambini','vergarolla','norma','parigi']){
+      await page.locator('#group').selectOption(group);
+      await page.locator('#sources summary').click();
+      assert.ok(await page.locator('#sources a').count());
+      for(const width of WIDTHS){
+        await page.setViewportSize({width,height:850});
+        await assertNoHorizontalOverflow(page, 'Review '+group,width);
+      }
+    }
+    assert.deepEqual(network.external,[]);
+  } finally {await context.close();}
+}
+
 async function checkJourney(browser, lang, javascriptEnabled) {
   const context = await browser.newContext({
     viewport: { width: 375, height: 900 },
@@ -323,6 +379,12 @@ async function checkJourney(browser, lang, javascriptEnabled) {
     await open(page, ROUTES[lang].home);
     assert.equal(await page.locator('.brand span').innerText(), SITE_NAMES[lang]);
     assert.equal(await page.locator('meta[property="og:site_name"]').getAttribute('content'), SITE_NAMES[lang]);
+    assert.ok(await page.locator('.masthead .brand-sub').isVisible());
+    const opening = page.locator((javascriptEnabled?'main':'noscript')+' .opening-questions a');
+    await opening.first().waitFor();
+    const targets = await opening.evaluateAll(links=>links.map(a=>a.getAttribute('href')));
+    assert.deepEqual(targets,['studi/bambini-esuli-di-pola/index.html','dossier/vergarolla/index.html','persone/norma-cossetto/index.html','studi/trattati/index.html#parigi']);
+    assert.equal(await page.locator('meta[property="og:image"]').getAttribute('content'),PUBLISHED_BASE+'assets/edizione-'+lang+'.jpg');
     let link;
     if (javascriptEnabled) {
       await mainReady(page, true);
@@ -2269,6 +2331,7 @@ async function main() {
       headless: true,
       args: ['--no-sandbox', '--disable-dev-shm-usage', '--disable-background-networking', '--no-first-run']
     });
+    await check('Review on mobile, local drafts, changed originals and text export', () => checkReview(browser));
     for (const lang of LANGS) {
       await check(`Home → children study → Pola reading ${lang.toUpperCase()} with JavaScript`, () => checkJourney(browser, lang, true));
       await check(`Home → children study → Pola reading ${lang.toUpperCase()} without JavaScript`, () => checkJourney(browser, lang, false));

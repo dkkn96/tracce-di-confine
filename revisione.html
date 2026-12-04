@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Revisione dei quattro percorsi · Storie del confine orientale</title>
+<meta property="og:title" content="Revisione dei quattro percorsi">
+<meta property="og:description" content="Leggi una sezione per volta, riscrivi i passaggi e raccogli le correzioni da inviare.">
+<meta property="og:image" content="https://dkkn96.github.io/tracce-di-confine/assets/edizione-it.jpg">
+<meta property="og:site_name" content="Storie del confine orientale">
+<link rel="icon" href="assets/segno.svg"><link rel="stylesheet" href="revisione.css?v=b9e33ffbf461">
+<script defer src="revisione-materiali.js?v=50c855951df5"></script><script defer src="revisione.js?v=2dcac51adcc5"></script>
+</head>
+<body>
+<header><a href="index.html"><img src="assets/segno.svg" alt="" width="36" height="36">Storie del confine orientale</a><span>Luoghi, vicende e testimonianze</span></header>
+<main>
+<h1>Revisione dei quattro percorsi</h1>
+<p>Leggi una sezione alla volta. Puoi riscrivere il testo, segnalare una foto o proporre di rimandare una storia. Segna la prima lettura e torna quando vuoi per la seconda. Con «Raccogli le correzioni» scegli cosa inviare alla redazione.</p>
+<p class="hint">Qui trovi il percorso sui bambini di Pola, il dossier su Vergarolla, la scheda di Norma Cossetto e due sezioni sui confini e sul trattato di Parigi. I collegamenti permettono di controllare anche i materiali citati.</p>
+<p class="hint">Le bozze restano in questo browser e non cambiano il sito. Salva una copia prima di cambiare dispositivo o cancellare i dati di navigazione. Questa pagina è accessibile a chi ha il link e contiene solo materiali già pubblici.</p>
+<noscript>Per annotare i testi attiva JavaScript nel browser.</noscript>
+<p id="warning" role="alert" hidden></p>
+<div id="desk" hidden>
+<nav aria-label="Scegli che cosa rivedere">
+<label>Percorso<select id="group"></select></label>
+<label>Sezione<select id="item"></select></label>
+</nav>
+<div class="line"><span id="progress"></span><button data-export>Raccogli le correzioni</button></div>
+<article>
+<p id="counter" class="kicker"></p>
+<h2 id="heading" tabindex="-1"></h2>
+<a id="live" target="_blank" rel="noopener">Leggi nel sito ↗</a>
+<p id="changed" hidden>La pagina è cambiata dopo la tua ultima revisione. La tua proposta è conservata. Confrontala con il testo attuale e scegli di nuovo l’esito.</p>
+<details id="previous" hidden><summary>Testo su cui avevi lavorato</summary><p></p></details>
+<div id="prose"></div>
+<section id="photos"><h3>Immagini e didascalie</h3><div></div></section>
+<details id="sources"><summary></summary><ul></ul></details>
+<h3>La tua revisione</h3>
+<details id="rewrite"><summary>Riscrivi il testo</summary>
+<label for="replacement">Modifica direttamente le frasi qui sotto. Il testo pubblicato resta visibile sopra.</label>
+<textarea id="replacement" rows="14" spellcheck="true"></textarea></details>
+<label for="note">Note su persone, fonti, immagini o tagli</label>
+<textarea id="note" rows="4" placeholder="Puoi indicare anche cosa togliere, spostare o verificare."></textarea>
+<label for="decision">Come vuoi procedere con questa sezione?</label>
+<select id="decision"><option value="">Da rileggere</option><option>Prima lettura conclusa</option><option>Riletto, va bene così</option><option>Propongo modifiche</option><option>Da verificare</option><option>Rimandare</option><option>Escludere</option></select>
+<p id="saved" class="hint" role="status"></p>
+<div class="line"><button id="back">← Precedente</button><button class="primary" id="next">Successiva →</button></div>
+</article>
+<section id="export">
+<h2>Correzioni da inviare</h2>
+<p>Puoi inviare anche una sola sezione. Controlla il riepilogo, poi copialo in WhatsApp oppure salva il file e allegalo alla chat. La redazione riceve solo ciò che le mandi.</p>
+<label for="scope">Includi</label><select id="scope"><option value="one">Questa sezione</option><option value="group">Questo percorso</option><option value="all">Tutti e quattro i percorsi</option></select>
+<button data-export class="primary">Raccogli le correzioni</button>
+<div id="report" hidden>
+<label for="summary">Riepilogo</label><textarea id="summary" readonly rows="9"></textarea>
+<div class="actions"><button id="share" hidden>Condividi</button><button id="copy">Copia il testo</button><button id="download">Scarica il file di testo</button></div>
+<p role="status" id="feedback"></p>
+</div>
+</section>
+</div></main></body></html>

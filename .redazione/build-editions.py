@@ -15,6 +15,7 @@ from PIL import Image
 from place_names import PlaceNames
 from site_paths import edition_pages
 from story_cards import localize_story_card, render_card
+from review_material import write_material
 
 SITE = Path(__file__).resolve().parents[1]
 NAMES = PlaceNames(SITE)
@@ -663,6 +664,7 @@ def build(incoming):
             rendered=optimize_app_scripts(rendered,lang,page,base)
             dest.parent.mkdir(parents=True,exist_ok=True)
             dest.write_text(rendered,encoding='utf-8')
+    write_material(SITE)
     print(f'{len(pages)} pages per edition; '+', '.join(f'{l}: {len(t)} entries' for l,t in tables.items()))
 
 
