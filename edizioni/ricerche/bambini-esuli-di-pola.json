@@ -359,7 +359,7 @@
     },
     {
       "id": "giulio-marongiu",
-      "years": "1946–2025",
+      "years": "1946–1947 · 2023–2025",
       "placeId": "pola",
       "people": [
         "giulio-marongiu"
@@ -376,6 +376,11 @@
           "sl": "Giulio Marongiu je bil star osem let, ko je zapustil Pulj. V pričevanju v Kvirinalu leta 2025 se je spomnil plovbe na ladji Toscana in prvega zatočišča v Benetkah, v vojašnici Nazario Sauro. Družina je nato odšla na Sardinijo. Preden je dobila dom v Fertilii, je živela v stari bolnišnici v Algheru."
         },
         {
+          "it": "Quando si imbarcarono? L’Associazione Egea di Fertilia indica il febbraio 1947. Il Dalmata, presentando il viaggio di ritorno, aveva scritto 1946. Al Quirinale Marongiu ricorda la propria età e il nome della nave. Per stabilire il giorno dell’imbarco servirebbe un riscontro dell’epoca, per esempio un elenco dei passeggeri con il nome della famiglia.",
+          "en": "When did they board? The Egea Association in Fertilia gives February 1947. Announcing the return voyage, Il Dalmata had given the year as 1946. In his account at the Quirinale, Marongiu recalls his age and the name of the ship. A contemporary record, such as a passenger list naming the family, could establish the date.",
+          "sl": "Kdaj so se vkrcali? Društvo Egea iz Fertilie navaja februar 1947. Glasilo Il Dalmata je ob napovedi povratne plovbe navedlo leto 1946. Marongiu je v Kvirinalu povedal, koliko je bil star in kako se je imenovala ladja. Datum vkrcanja bi lahko potrdil dokument iz tistega časa, na primer seznam potnikov z imeni članov družine."
+        },
+        {
           "it": "Nel 2023 Marongiu tornò a Pola con il figlio Federico sul Klizia. Dal mare riconobbe l’Arena e l’arsenale dove aveva lavorato il padre. Il documentario di Igor Biddau «Rotta 230°» segue il ritorno e lo accosta alla traversata dei pescherecci che nel 1948 portarono altre famiglie a Fertilia.",
           "en": "In 2023 Marongiu returned to Pula (Pola) with his son Federico on the Klizia. From the sea he recognised the Arena and the arsenal where his father had worked. Igor Biddau’s documentary “Rotta 230°” follows the return voyage and sets it alongside the 1948 crossing in which fishing boats brought other families to Fertilia.",
           "sl": "Leta 2023 se je Marongiu s sinom Federicom na ladji Klizia vrnil v Pulj. Z morja je prepoznal Areno in arzenal, kjer je delal njegov oče. Dokumentarni film Igorja Biddaua »Rotta 230°« spremlja vrnitev in jo postavi ob plovbo ribiških ladij, ki so leta 1948 v Fertilio prepeljale druge družine."
@@ -386,8 +391,14 @@
           "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32"
         ],
         [
+          "https://fertilia.org/blog/2026/01/16/mattarella-conferisce-a-giulio-marongiu-il-titolo-di-commendatore-un-onore-per-tutta-fertilia/",
+          "https://www.arcipelagoadriatico.it/wp-content/uploads/2023/07/IL-DALMATA-digitale-n.120b-giugno-2023.pdf#page=19",
+          "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32"
+        ],
+        [
           "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32",
-          "https://www.raiplay.it/programmi/rotta230ritornoallaterradeipadri"
+          "https://www.raiplay.it/programmi/rotta230ritornoallaterradeipadri",
+          "https://www.anvgd.it/klizia-limbarcazione-del-ritorno-alla-terra-dei-padri-sta-per-arrivare-in-istria/"
         ]
       ],
       "sources": [
@@ -420,6 +431,63 @@
             "en": "Programme page and streaming for the documentary about the Klizia voyage.",
             "sl": "Predstavitev in ogled dokumentarnega filma o plovbi Klizie."
           }
+        },
+        {
+          "title": "Mattarella conferisce a Giulio Marongiu il titolo di Commendatore: un onore per tutta Fertilia",
+          "url": "https://fertilia.org/blog/2026/01/16/mattarella-conferisce-a-giulio-marongiu-il-titolo-di-commendatore-un-onore-per-tutta-fertilia/",
+          "by": {
+            "it": "Rossana Kucich, Associazione Egea – Una Luce sulla Memoria",
+            "en": "Rossana Kucich, Egea Association – A Light on Memory",
+            "sl": "Rossana Kucich, društvo Egea – Luč spomina"
+          },
+          "detail": {
+            "it": "Annuncio dell’associazione locale sull’onorificenza. La pagina colloca la partenza sulla Toscana nel febbraio 1947 e il ritorno dopo 77 anni; la trascrizione del Quirinale non dà il mese o l’anno assoluto.",
+            "en": "Announcement by the local association about the honour. The page places the Toscana departure in February 1947 and the return 77 years later; the Quirinale transcript gives no exact month or calendar year for the departure.",
+            "sl": "Obvestilo lokalnega društva o odlikovanju. Stran odhod z ladjo Toscana umešča v februar 1947 in vrnitev 77 let pozneje; prepis Kvirinala ne navaja točnega meseca ali koledarskega leta odhoda."
+          },
+          "date": {
+            "it": "16 gennaio 2026",
+            "en": "16 January 2026",
+            "sl": "16. januar 2026"
+          }
+        },
+        {
+          "title": "RITORNO ALLA TERRA DEI PADRI",
+          "url": "https://www.arcipelagoadriatico.it/wp-content/uploads/2023/07/IL-DALMATA-digitale-n.120b-giugno-2023.pdf#page=19",
+          "by": {
+            "it": "Il Dalmata",
+            "en": "Il Dalmata",
+            "sl": "Il Dalmata"
+          },
+          "detail": {
+            "it": "A p. 19 il periodico annuncia la partenza del Klizia da Alghero il 30 luglio, riproduce una carta delle tappe e colloca nel 1946 la partenza di Marongiu da Pola. È una fonte associativa del 2023, non un documento contemporaneo alla partenza familiare.",
+            "en": "Page 19 announces the Klizia’s departure from Alghero on 30 July, includes a map of the planned route and dates Marongiu’s departure from Pola to 1946. This is a 2023 association publication, not a document from the family’s departure.",
+            "sl": "Na str. 19 glasilo napove odhod ladje Klizia iz Alghera 30. julija, objavi zemljevid načrtovane poti in Marongiuov odhod iz Pulja datira v leto 1946. Gre za društveno objavo iz leta 2023, ne za dokument iz časa odhoda družine."
+          },
+          "date": {
+            "it": "19 giugno 2023",
+            "en": "19 June 2023",
+            "sl": "19. junij 2023"
+          }
+        },
+        {
+          "title": "Klizia, l’imbarcazione del Ritorno alla Terra dei Padri, sta per arrivare in Istria",
+          "url": "https://www.anvgd.it/klizia-limbarcazione-del-ritorno-alla-terra-dei-padri-sta-per-arrivare-in-istria/",
+          "by": {
+            "it": "ANVGD",
+            "en": "ANVGD",
+            "sl": "ANVGD"
+          },
+          "detail": {
+            "it": "Cronaca dell’itinerario in corso: il Klizia era partito da Alghero il 30 luglio; Giulio Marongiu ne era proprietario e comandante, con il figlio Federico nell’equipaggio. L’articolo descrive l’arrivo previsto in Istria e la successiva tappa a Pola.",
+            "en": "A report on the voyage in progress: the Klizia left Alghero on 30 July; Giulio Marongiu owned and commanded it, with his son Federico among the crew. The article describes the planned arrival in Istria and the later stop at Pola.",
+            "sl": "Poročilo o potovanju: Klizia je 30. julija izplula iz Alghera; Giulio Marongiu je bil njen lastnik in poveljnik, med posadko je bil tudi njegov sin Federico. Članek napoveduje prihod v Istro in poznejši postanek v Pulju."
+          },
+          "date": {
+            "it": "settembre 2023",
+            "en": "September 2023",
+            "sl": "september 2023"
+          }
         }
       ],
       "extraRoutes": [
@@ -435,9 +503,9 @@
       "opening": {
         "name": "Giulio Marongiu",
         "text": {
-          "it": "parte a otto anni sulla nave Toscana. Quando torna a Pola con il figlio, riconosce dal mare l’arsenale dove lavorava suo padre.",
-          "en": "is eight when he leaves aboard the Toscana. Years later, sailing back to Pula with his son, he recognises the naval arsenal where his father worked.",
-          "sl": "pri osmih letih odpluje z ladjo Toscana. Ko se čez leta s sinom vrne v Pulj, z morja prepozna arzenal, kjer je delal njegov oče."
+          "it": "lascia Pola a otto anni sulla nave Toscana. Nel 2023 torna a Pola con il figlio Federico a bordo del Klizia. Dal mare riconosce l’arsenale dove lavorava suo padre.",
+          "en": "is eight when he leaves Pula aboard the Toscana. In 2023 he sails back to the city with his son Federico on the Klizia. From the sea he recognises the naval arsenal where his father worked.",
+          "sl": "pri osmih letih odpluje iz Pulja z ladjo Toscana. Leta 2023 se s sinom Federicom na barki Klizia vrne v Pulj. Z morja prepozna arzenal, kjer je delal njegov oče."
         }
       }
     },

@@ -5148,6 +5148,33 @@ const researchDocuments = [
     "origin": "Scheda e visione del documentario sul viaggio del Klizia.",
     "link": "Apri la fonte"
   },
+  "ricerca-9527cb5b163a31": {
+    "title": "Mattarella conferisce a Giulio Marongiu il titolo di Commendatore: un onore per tutta Fertilia",
+    "url": "https://fertilia.org/blog/2026/01/16/mattarella-conferisce-a-giulio-marongiu-il-titolo-di-commendatore-un-onore-per-tutta-fertilia/",
+    "by": "Rossana Kucich, Associazione Egea – Una Luce sulla Memoria",
+    "date": "16 gennaio 2026",
+    "origin": "Annuncio dell’associazione locale sull’onorificenza. La pagina colloca la partenza sulla Toscana nel febbraio 1947 e il ritorno dopo 77 anni; la trascrizione del Quirinale non dà il mese o l’anno assoluto.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-1b3a61185ce650": {
+    "title": "RITORNO ALLA TERRA DEI PADRI",
+    "url": "https://www.arcipelagoadriatico.it/wp-content/uploads/2023/07/IL-DALMATA-digitale-n.120b-giugno-2023.pdf#page=19",
+    "by": "Il Dalmata",
+    "date": "19 giugno 2023",
+    "origin": "A p. 19 il periodico annuncia la partenza del Klizia da Alghero il 30 luglio, riproduce una carta delle tappe e colloca nel 1946 la partenza di Marongiu da Pola. È una fonte associativa del 2023, non un documento contemporaneo alla partenza familiare.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-33cd4423b29fae": {
+    "title": "Klizia, l’imbarcazione del Ritorno alla Terra dei Padri, sta per arrivare in Istria",
+    "url": "https://www.anvgd.it/klizia-limbarcazione-del-ritorno-alla-terra-dei-padri-sta-per-arrivare-in-istria/",
+    "by": "ANVGD",
+    "date": "settembre 2023",
+    "origin": "Cronaca dell’itinerario in corso: il Klizia era partito da Alghero il 30 luglio; Giulio Marongiu ne era proprietario e comandante, con il figlio Federico nell’equipaggio. L’articolo descrive l’arrivo previsto in Istria e la successiva tappa a Pola.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
   "ricerca-2d492070b9d28f": {
     "title": "Biografia · Sergio Endrigo",
     "url": "https://www.sergioendrigo.it/biografia.htm",
@@ -6899,24 +6926,6 @@ const researchDocuments = [
       ]
     }
   },
-  "ricerca-1b3a61185ce650": {
-    "title": "RITORNO ALLA TERRA DEI PADRI",
-    "url": "https://www.arcipelagoadriatico.it/wp-content/uploads/2023/07/IL-DALMATA-digitale-n.120b-giugno-2023.pdf#page=19",
-    "by": "Il Dalmata",
-    "date": "19 giugno 2023",
-    "origin": "A p. 19 il periodico annuncia la partenza del Klizia da Alghero il 30 luglio, riproduce una carta delle tappe e colloca nel 1946 la partenza di Marongiu da Pola. È una fonte associativa del 2023, non un documento contemporaneo alla partenza familiare.",
-    "link": "Apri la fonte",
-    "localizedBy": true
-  },
-  "ricerca-33cd4423b29fae": {
-    "title": "Klizia, l’imbarcazione del Ritorno alla Terra dei Padri, sta per arrivare in Istria",
-    "url": "https://www.anvgd.it/klizia-limbarcazione-del-ritorno-alla-terra-dei-padri-sta-per-arrivare-in-istria/",
-    "by": "ANVGD",
-    "date": "settembre 2023",
-    "origin": "Cronaca dell’itinerario in corso: il Klizia era partito da Alghero il 30 luglio; Giulio Marongiu ne era proprietario e comandante, con il figlio Federico nell’equipaggio. L’articolo descrive l’arrivo previsto in Istria e la successiva tappa a Pola.",
-    "link": "Apri la fonte",
-    "localizedBy": true
-  },
   "ricerca-56e461391a9f83": {
     "title": "“Rotta 230°. Ritorno alla Terra dei Padri”, sulle tracce dell'esodo giuliano dalmata",
     "url": "https://www.raicultura.it/raicultura/articoli/2024/10/Rotta-230-Ritorno-alla-Terra-dei-Padri-sulle-tracce-dellesodo-giuliano-dalmata-5839773e-5a5e-4d56-8aca-8942973b7347.html",
@@ -6941,15 +6950,6 @@ const researchDocuments = [
     "by": "ANVGD",
     "date": "12 maggio 2025",
     "origin": "Resoconto ANVGD della tre giorni a Gorizia. Identifica la tavola rotonda conclusiva del 10 maggio con il titolo «Identità oltre i confini»; è distinta dalla proiezione al Kinemax del giorno precedente.",
-    "link": "Apri la fonte",
-    "localizedBy": true
-  },
-  "ricerca-9527cb5b163a31": {
-    "title": "Mattarella conferisce a Giulio Marongiu il titolo di Commendatore: un onore per tutta Fertilia",
-    "url": "https://fertilia.org/blog/2026/01/16/mattarella-conferisce-a-giulio-marongiu-il-titolo-di-commendatore-un-onore-per-tutta-fertilia/",
-    "by": "Rossana Kucich, Associazione Egea – Una Luce sulla Memoria",
-    "date": "16 gennaio 2026",
-    "origin": "Annuncio dell’associazione locale sull’onorificenza. La pagina colloca la partenza sulla Toscana nel febbraio 1947 e il ritorno dopo 77 anni; la trascrizione del Quirinale non dà il mese o l’anno assoluto.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
