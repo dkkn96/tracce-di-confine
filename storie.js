@@ -331,7 +331,7 @@ function paintStoryPlace(id, scale = "adriatico") {
   }
   const entries = peopleWith("placeId",id);
   if (id === "pola") {
-    const featured = ["silvio-zulle","claudio-bronzin","egea-haffner","lidia-bastianich"];
+    const featured = ["silvio-zulle","egea-haffner","giulio-marongiu","sergio-endrigo","claudio-bronzin","lidia-bastianich"];
     const rank = new Map(featured.map((key, index) => [key, index]));
     entries.sort(([a],[b]) => (rank.get(a) ?? featured.length) - (rank.get(b) ?? featured.length));
   }
@@ -340,14 +340,14 @@ function paintStoryPlace(id, scale = "adriatico") {
   const guides = placeStudyGuides[id] || [];
   const guideLinks = guides.length ? `<details class="map-place-guides"${entries.length ? "" : " open"}>
     <summary>Percorsi e fonti</summary><ul>${guides.map(item => `<li><a href="${escapeText(item.href)}">${escapeText(item.title)}</a></li>`).join("")}</ul></details>` : "";
-  const previewSize = isPola ? 4 : 3;
+  const previewSize = isPola ? 6 : 3;
   const visible = entries.slice(0,previewSize).map(([key,p]) => `<li><a href="#vite/${key}"><span class="story-card-label">${escapeText(window.atlasEdition?.t?.(p.years) || p.years)}</span>
     <strong>${escapeText(p.name)}</strong><span>${escapeText(p.headline)}</span>${icon("right")}</a></li>`).join("");
   const additional = entries.length > previewSize ? `<details class="more-place-stories"><summary>Altre storie (${entries.length-previewSize})</summary><ul class="selected-stories">${entries.slice(previewSize).map(([key,p])=>`<li><a href="#vite/${key}"><span class="story-card-label">${escapeText(window.atlasEdition?.t?.(p.years) || p.years)}</span>
     <strong>${escapeText(p.name)}</strong><span>${escapeText(p.headline)}</span>${icon("right")}</a></li>`).join("")}</ul></details>` : "";
   selection.innerHTML = `<p class="micro overline">${escapeText(place.region)}</p>
     <h2 tabindex="-1" id="selection-title">${isPola ? "Le storie di Pola" : escapeText(storyPlaces[id].label)}</h2>
-    <p class="selection-intro">${isPola ? "Silvio Zulle portò con sé i libri di scuola. Claudio Bronzin conservò un album della città. Le loro storie aprono il percorso che segue anche Egea Haffner e Lidia Bastianich. Altre voci raccontano Vergarolla e la vita di chi rimase a Pola." : escapeText(place.intro || place.name + ". Scegli una storia per approfondire questo luogo.")}</p>
+    <p class="selection-intro">${isPola ? "Silvio Zulle portò con sé i libri di scuola. Egea Haffner ricorda la fotografia con la valigia e Giulio Marongiu il porto visto dal mare. Un disegno di Sergio Endrigo è rimasto nell’album del suo compagno di banco Claudio Bronzin. Lidia Bastianich racconta il viaggio a Trieste. Altre voci ricordano Vergarolla e la vita di chi rimase a Pola." : escapeText(place.intro || place.name + ". Scegli una storia per approfondire questo luogo.")}</p>
     ${isPola ? '<a class="text-action" href="studi/bambini-esuli-di-pola/index.html">Bambini di Pola, figli dell’esodo ' + icon("right") + '</a>' : ""}
     ${isPola ? '<a class="text-action" href="dossier/vergarolla/index.html">Il dossier su Vergarolla ' + icon("right") + '</a>' : ""}
     ${visible ? '<ul class="selected-stories">' + visible + '</ul>' : ""}${additional}${guideLinks}

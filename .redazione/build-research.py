@@ -213,6 +213,19 @@ def write_ris_bibliography(data):
     with path.open("w", encoding="utf-8", newline="") as output:
         output.write(ris_bibliography(sections))
 
+def study_opening(data):
+    # Keep the opening links in chapter order, including when an editor moves a story.
+    paragraphs = []
+    for chapter in data.get("chapters", []):
+        lead = chapter.get("opening")
+        if not lead:
+            continue
+        link = a("#" + chapter["id"], lead["name"], ' translate="no"')
+        text = line(lead["text"])
+        separator = "" if text.startswith(",") else " "
+        paragraphs.append(f'<p class="study-intro">{link}{separator}{escape(text)}</p>')
+    return "".join(paragraphs) or f'<p class="study-intro">{escape(line(data["intro"]))}</p>'
+
 def shell(data, content):
     slug, title, intro = data["id"],line(data["title"]),line(data["intro"])
     subtitle = f'<p class="study-subtitle">{escape(line(data["subtitle"]))}</p>' if data.get("subtitle") else ""
@@ -301,7 +314,7 @@ def shell(data, content):
 <link rel="icon" href="../../assets/segno.svg" type="image/svg+xml"><link rel="stylesheet" href="../../stile.css"><link rel="stylesheet" href="../studi.css">{citation_tools}</head>
 <body><a class="skip" href="#contenuto">Vai al contenuto</a><header class="masthead"><div class="wrap header-inner"><a class="brand" href="../../index.html"><img src="../../assets/segno.svg" alt="" width="39" height="39"><span>Tracce di confine</span></a><span class="brand-sub">Atlante storico<br>dell’Adriatico orientale</span><nav aria-label="Navigazione principale">{links}</nav></div></header>
 <main class="wrap study-page{pack_class}" id="contenuto" tabindex="-1"><nav class="crumbs" aria-label="Posizione">{a("../index.html","Studi")}<span aria-hidden="true">/</span><span>{escape(title)}</span></nav>
-<header class="study-opening research-opening"><div><p class="micro overline">{escape(HOME[slug][0])}</p><h1>{escape(title)}</h1>{subtitle}<p class="study-intro">{escape(intro)}</p>{print_button}</div>{figure}</header>
+<header class="study-opening research-opening"><div><p class="micro overline">{escape(HOME[slug][0])}</p><h1>{escape(title)}</h1>{subtitle}{study_opening(data)}{print_button}</div>{figure}</header>
 {content}
 {citation}
 <footer class="study-footer">{a("../index.html#ricerche","Altri percorsi di ricerca")}{a("../../index.html#fonti","Fonti e bibliografia dell’atlante")}</footer></main>

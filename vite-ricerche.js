@@ -593,16 +593,8 @@ const researchConnections = {
       "title": "Silvio Zulle, i libri di prima elementare"
     },
     {
-      "href": "studi/bambini-esuli-di-pola/index.html#claudio-bronzin",
-      "title": "Claudio Bronzin, dal pontile al banco di Firenze"
-    },
-    {
       "href": "studi/bambini-esuli-di-pola/index.html#egea-haffner",
       "title": "Egea Haffner, la bambina con la valigia"
-    },
-    {
-      "href": "studi/bambini-esuli-di-pola/index.html#lidia-bastianich",
-      "title": "La finestra del campo profughi"
     },
     {
       "href": "studi/bambini-esuli-di-pola/index.html#giulio-marongiu",
@@ -611,6 +603,14 @@ const researchConnections = {
     {
       "href": "studi/bambini-esuli-di-pola/index.html#sergio-endrigo",
       "title": "Sergio Endrigo, i francobolli e la chitarra"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#claudio-bronzin",
+      "title": "Claudio Bronzin, dal pontile al banco di Firenze"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#lidia-bastianich",
+      "title": "Lidia Bastianich e la finestra del campo profughi"
     },
     {
       "href": "studi/rotte/index.html#giulio-marongiu-pola-fertilia",
@@ -713,38 +713,10 @@ const researchConnections = {
       "title": "Esodo e opzione: un processo e una procedura"
     }
   ],
-  "vite/claudio-bronzin": [
-    {
-      "href": "studi/bambini-esuli-di-pola/index.html#claudio-bronzin",
-      "title": "Claudio Bronzin, dal pontile al banco di Firenze"
-    },
-    {
-      "href": "studi/bambini-esuli-di-pola/index.html#sergio-endrigo",
-      "title": "Sergio Endrigo, i francobolli e la chitarra"
-    },
-    {
-      "href": "studi/pola-in-un-disco/index.html#pola-infanzia",
-      "title": "Nato a Pola, ricordato da un compagno"
-    },
-    {
-      "href": "studi/confronti/index.html#bronzin",
-      "title": "Quando partì la famiglia Bronzin?"
-    }
-  ],
   "vite/egea-haffner": [
     {
       "href": "studi/bambini-esuli-di-pola/index.html#egea-haffner",
       "title": "Egea Haffner, la bambina con la valigia"
-    },
-    {
-      "href": "studi/bambini-esuli-di-pola/index.html#gorizia-2023",
-      "title": "Da un ricettario a un incontro a Gorizia"
-    }
-  ],
-  "vite/lidia-bastianich": [
-    {
-      "href": "studi/bambini-esuli-di-pola/index.html#lidia-bastianich",
-      "title": "La finestra del campo profughi"
     },
     {
       "href": "studi/bambini-esuli-di-pola/index.html#gorizia-2023",
@@ -793,6 +765,34 @@ const researchConnections = {
     {
       "href": "studi/pola-in-un-disco/index.html#due-voci-a-spalato",
       "title": "Due voci per una canzone a Spalato"
+    }
+  ],
+  "vite/claudio-bronzin": [
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#sergio-endrigo",
+      "title": "Sergio Endrigo, i francobolli e la chitarra"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#claudio-bronzin",
+      "title": "Claudio Bronzin, dal pontile al banco di Firenze"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#pola-infanzia",
+      "title": "Nato a Pola, ricordato da un compagno"
+    },
+    {
+      "href": "studi/confronti/index.html#bronzin",
+      "title": "Quando partì la famiglia Bronzin?"
+    }
+  ],
+  "vite/lidia-bastianich": [
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#lidia-bastianich",
+      "title": "Lidia Bastianich e la finestra del campo profughi"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#gorizia-2023",
+      "title": "Da un ricettario a un incontro a Gorizia"
     }
   ],
   "vite/rudolf-leban": [
@@ -5066,46 +5066,6 @@ const researchDocuments = [
     "origin": "La didascalia dell’archivio nomina Andrea Benedetti, l’Alberghetto Moncenisio e la Toscana, e racconta come la fotografia giunse al giornale da New York. La scheda dichiara la licenza CC BY 4.0.",
     "link": "Apri la fonte"
   },
-  "ricerca-46d53fea738c80": {
-    "title": "Io c’ero a Vergarolla",
-    "url": "https://www.arcipelagoadriatico.it/io-cero-a-vergarolla-la-testimonianza-di-claudio-bronzin/",
-    "by": "Claudio Bronzin · Arcipelago Adriatico",
-    "date": "Agosto 2025",
-    "origin": "Claudio indica Firenze e il mese di stesura in fondo alla sua testimonianza.",
-    "link": "Apri la fonte"
-  },
-  "ricerca-af4e32766c5b15": {
-    "title": "Il 18 agosto ricordato da Claudio Bronzin",
-    "url": "https://www.avvenire.it/attualita/vergarolla-80-anni-dopo-nel-ricordo-di-un-bambino-giocavamo-sulle-bombe-prima-dellinferno_112047",
-    "by": "Claudio Bronzin intervistato da Lucia Bellaspiga per Avvenire",
-    "date": "18 agosto 2026",
-    "origin": "Intervista del 18 agosto 2026. Si cerchi il paragrafo sulla partenza dei treni con le masserizie.",
-    "link": "Apri la fonte"
-  },
-  "ricerca-1d3059d68152f2": {
-    "title": "La strage di Vergarolla raccontata da Claudio Bronzin, esule da Pola a Firenze",
-    "url": "https://varutti.wordpress.com/2020/12/08/la-strage-di-vergarolla-raccontata-da-claudio-bronzin-esule-da-pola-a-firenze/",
-    "by": "Elio Varutti · Claudio Bronzin",
-    "date": "2020",
-    "origin": "La testimonianza e i materiali di famiglia permettono di seguire i genitori da Pola al mercato di Firenze.",
-    "link": "Apri la fonte"
-  },
-  "ricerca-0f53d21625e099": {
-    "title": "L’Arena di Pola · 27 aprile 1955, p. 2",
-    "url": "https://ino.unipu.hr/data/arena/1955/0427.pdf#page=2",
-    "by": "L’Arena di Pola",
-    "date": "1955",
-    "origin": "Bruno è identificato nella didascalia della fotografia a destra della pagina.",
-    "link": "Apri la fonte"
-  },
-  "ricerca-562a88bb092e14": {
-    "title": "Coltivare la memoria. Intervista all’esule di Pola Claudio Bronzin",
-    "url": "https://www.youtube.com/watch?v=09Tkn_8kFAM",
-    "by": "Florence TV",
-    "date": "18 ottobre 2022",
-    "origin": "Intervista integrale a Claudio Bronzin. Al minuto 14:21 comincia il racconto del lavoro del padre a Firenze.",
-    "link": "Apri la fonte"
-  },
   "ricerca-a5c629d9d0d66c": {
     "title": "La bambina con la valigia",
     "url": "https://www.edizpiemme.it/libri/la-bambina-con-la-valigia/",
@@ -5169,6 +5129,94 @@ const researchDocuments = [
     "by": "Fondazione Giorgio Perlasca · YouTube",
     "date": "Pubblicato il 13 febbraio 2025",
     "origin": "Estratto del discorso di Egea al Quirinale il 10 febbraio 2025, pubblicato sul canale della Fondazione Giorgio Perlasca il 13 febbraio 2025.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-8e4bb51986ac70": {
+    "title": "Interventi nel Giorno del Ricordo 2025",
+    "url": "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32",
+    "by": "Presidenza della Repubblica",
+    "date": "10 febbraio 2025",
+    "origin": "Testimonianza in prima persona di Giulio Marongiu, pp. 31–32 a stampa (PDF pp. 32–33). Racconta l’imbarco sulla Toscana, il passaggio a Venezia, la Sardegna, Alghero, Fertilia e il ritorno sul Klizia. La testimonianza non indica l’anno assoluto della partenza da Pola.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-172d2e46cc2d46": {
+    "title": "Rotta 230, ritorno alla terra dei padri",
+    "url": "https://www.raiplay.it/programmi/rotta230ritornoallaterradeipadri",
+    "by": "RaiPlay · Igor Biddau",
+    "date": "2024",
+    "origin": "Scheda e visione del documentario sul viaggio del Klizia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2d492070b9d28f": {
+    "title": "Biografia · Sergio Endrigo",
+    "url": "https://www.sergioendrigo.it/biografia.htm",
+    "by": "Sergio Endrigo · sito ufficiale",
+    "date": "Memoria autobiografica pubblicata online",
+    "origin": "Fonte personale su nascita, adolescenza, trasferimento, Grado e Brindisi; da leggere come ricordo autobiografico, non come registro contemporaneo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-37a1dfdb3f46e5": {
+    "title": "Sergio Endrigo · Circolo Istria",
+    "url": "https://storage.circoloistria.com/eccellency/sergio-endrigo/",
+    "by": "Circolo Istria",
+    "date": "Voce biografica online",
+    "origin": "Fonte biografica istriana: indica la partenza da Pola con la madre nel febbraio 1947 e le tappe di Brindisi e Venezia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7df7860015e2fc": {
+    "title": "1947 · Sergio Endrigo · WM Italy",
+    "url": "https://www.youtube.com/watch?v=6yC0HivmdMY",
+    "by": "WM Italy · Fonit Cetra Spa",
+    "date": "℗ 1969 · pubblicato su YouTube nel 2017",
+    "origin": "Scheda di distribuzione ufficiale: WM Italy indica il fonogramma Fonit Cetra Spa ℗ 1969. Il collegamento consente l’ascolto, non autorizza il riuso della registrazione.",
+    "link": "Apri la fonte",
+    "player": {
+      "title": "1947 · Sergio Endrigo",
+      "credit": "WM Italy · Fonit Cetra Spa ℗ 1969",
+      "audioOnly": true,
+      "url": "https://www.youtube-nocookie.com/embed/6yC0HivmdMY?playsinline=1&rel=0",
+      "chapters": []
+    }
+  },
+  "ricerca-46d53fea738c80": {
+    "title": "Io c’ero a Vergarolla",
+    "url": "https://www.arcipelagoadriatico.it/io-cero-a-vergarolla-la-testimonianza-di-claudio-bronzin/",
+    "by": "Claudio Bronzin · Arcipelago Adriatico",
+    "date": "Agosto 2025",
+    "origin": "Claudio indica Firenze e il mese di stesura in fondo alla sua testimonianza.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-af4e32766c5b15": {
+    "title": "Il 18 agosto ricordato da Claudio Bronzin",
+    "url": "https://www.avvenire.it/attualita/vergarolla-80-anni-dopo-nel-ricordo-di-un-bambino-giocavamo-sulle-bombe-prima-dellinferno_112047",
+    "by": "Claudio Bronzin intervistato da Lucia Bellaspiga per Avvenire",
+    "date": "18 agosto 2026",
+    "origin": "Intervista del 18 agosto 2026. Si cerchi il paragrafo sulla partenza dei treni con le masserizie.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1d3059d68152f2": {
+    "title": "La strage di Vergarolla raccontata da Claudio Bronzin, esule da Pola a Firenze",
+    "url": "https://varutti.wordpress.com/2020/12/08/la-strage-di-vergarolla-raccontata-da-claudio-bronzin-esule-da-pola-a-firenze/",
+    "by": "Elio Varutti · Claudio Bronzin",
+    "date": "2020",
+    "origin": "La testimonianza e i materiali di famiglia permettono di seguire i genitori da Pola al mercato di Firenze.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-0f53d21625e099": {
+    "title": "L’Arena di Pola · 27 aprile 1955, p. 2",
+    "url": "https://ino.unipu.hr/data/arena/1955/0427.pdf#page=2",
+    "by": "L’Arena di Pola",
+    "date": "1955",
+    "origin": "Bruno è identificato nella didascalia della fotografia a destra della pagina.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-562a88bb092e14": {
+    "title": "Coltivare la memoria. Intervista all’esule di Pola Claudio Bronzin",
+    "url": "https://www.youtube.com/watch?v=09Tkn_8kFAM",
+    "by": "Florence TV",
+    "date": "18 ottobre 2022",
+    "origin": "Intervista integrale a Claudio Bronzin. Al minuto 14:21 comincia il racconto del lavoro del padre a Firenze.",
     "link": "Apri la fonte"
   },
   "ricerca-2cfd3287a66510": {
@@ -5259,53 +5307,21 @@ const researchDocuments = [
     "origin": "Il titolo attribuisce a Bastianich due anni in un campo profughi a Trieste; l’anteprima accessibile dice che era profuga in città a dieci anni. Il resto dell’articolo è riservato agli abbonati.",
     "link": "Apri la fonte"
   },
-  "ricerca-8e4bb51986ac70": {
-    "title": "Interventi nel Giorno del Ricordo 2025",
-    "url": "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32",
-    "by": "Presidenza della Repubblica",
-    "date": "10 febbraio 2025",
-    "origin": "Testimonianza in prima persona di Giulio Marongiu, pp. 31–32 a stampa (PDF pp. 32–33). Racconta l’imbarco sulla Toscana, il passaggio a Venezia, la Sardegna, Alghero, Fertilia e il ritorno sul Klizia. La testimonianza non indica l’anno assoluto della partenza da Pola.",
-    "link": "Apri la fonte",
-    "localizedBy": true
-  },
-  "ricerca-172d2e46cc2d46": {
-    "title": "Rotta 230, ritorno alla terra dei padri",
-    "url": "https://www.raiplay.it/programmi/rotta230ritornoallaterradeipadri",
-    "by": "RaiPlay · Igor Biddau",
-    "date": "2024",
-    "origin": "Scheda e visione del documentario sul viaggio del Klizia.",
+  "ricerca-ef2770cc37baec": {
+    "title": "How ‘Peasant Food’ Helped Chef Lidia Bastianich Achieve Her ‘American Dream’",
+    "url": "https://freshairarchive.org/segments/how-peasant-food-helped-chef-lidia-bastianich-achieve-her-american-dream",
+    "by": "Terry Gross · Fresh Air, WHYY",
+    "date": "7 maggio 2018",
+    "origin": "Nella registrazione e nella trascrizione, cerca «great-aunt Nina». Bastianich racconta come ottennero il visto, chi li ospitò a Trieste e quanto tempo passò prima che il padre li raggiungesse. Colloca il ricongiungimento nel 1956.",
     "link": "Apri la fonte"
   },
-  "ricerca-2d492070b9d28f": {
-    "title": "Biografia · Sergio Endrigo",
-    "url": "https://www.sergioendrigo.it/biografia.htm",
-    "by": "Sergio Endrigo · sito ufficiale",
-    "date": "Memoria autobiografica pubblicata online",
-    "origin": "Fonte personale su nascita, adolescenza, trasferimento, Grado e Brindisi; da leggere come ricordo autobiografico, non come registro contemporaneo.",
+  "ricerca-4aa0a54cdbbf04": {
+    "title": "Lidia Bastianich ricevuta dal Sindaco di Trieste Dipiazza",
+    "url": "https://www.anvgd.it/lidia-bastianich-ricevuta-dal-sindaco-di-trieste-dipiazza/",
+    "by": "ANVGD",
+    "date": "2021",
+    "origin": "La cronaca della visita in municipio durante la Bancarella del 2021 indica il 1956 per il trasferimento a Trieste e attribuisce a Lidia nove anni.",
     "link": "Apri la fonte"
-  },
-  "ricerca-37a1dfdb3f46e5": {
-    "title": "Sergio Endrigo · Circolo Istria",
-    "url": "https://storage.circoloistria.com/eccellency/sergio-endrigo/",
-    "by": "Circolo Istria",
-    "date": "Voce biografica online",
-    "origin": "Fonte biografica istriana: indica la partenza da Pola con la madre nel febbraio 1947 e le tappe di Brindisi e Venezia.",
-    "link": "Apri la fonte"
-  },
-  "ricerca-7df7860015e2fc": {
-    "title": "1947 · Sergio Endrigo · WM Italy",
-    "url": "https://www.youtube.com/watch?v=6yC0HivmdMY",
-    "by": "WM Italy · Fonit Cetra Spa",
-    "date": "℗ 1969 · pubblicato su YouTube nel 2017",
-    "origin": "Scheda di distribuzione ufficiale: WM Italy indica il fonogramma Fonit Cetra Spa ℗ 1969. Il collegamento consente l’ascolto, non autorizza il riuso della registrazione.",
-    "link": "Apri la fonte",
-    "player": {
-      "title": "1947 · Sergio Endrigo",
-      "credit": "WM Italy · Fonit Cetra Spa ℗ 1969",
-      "audioOnly": true,
-      "url": "https://www.youtube-nocookie.com/embed/6yC0HivmdMY?playsinline=1&rel=0",
-      "chapters": []
-    }
   },
   "ricerca-ee8e976e835b25": {
     "title": "Concorso nazionale «10 febbraio» 2020–2021. Elenco scuole vincitrici",
@@ -14887,14 +14903,23 @@ const researchDocuments = [
       },
       {
         "title": "Il primo trasferimento, a Trieste",
-        "text": "Nelle interviste Lidia colloca nel 1956 il primo trasferimento: lei, la madre Erminia e il fratello Franco raggiunsero Trieste fingendosi turisti in visita a una zia. Nel 2014, al Piccolo, Lidia spiegò che la famiglia partì senza il padre perché, secondo il suo ricordo, le autorità jugoslave temevano che non tornasse nessuno; raccontò che lui fuggì di notte, entrò in Italia nei pressi di Muggia e si ricongiunse con loro. La famiglia chiese asilo e visse per oltre due anni nel campo profughi postbellico della Risiera di San Sabba. L’anteprima accessibile di un articolo del Piccolo del 2021 la descrive profuga a Trieste a dieci anni; il titolo parla di due anni in un campo profughi. Il testo è riservato agli abbonati, quindi non permette di verificare se si tratti della Risiera né di confrontare la durata con le fonti che parlano di oltre due anni. Un episodio di Finding Your Roots del 2020 trascrive invece da un documento del padre la data del 23 gennaio 1958 per l’arrivo dei figli a Trieste. La data contrasta con i ricordi di Lidia e con le interviste che collocano negli Stati Uniti il trasferimento del 1958.",
+        "text": "Per ottenere il visto, Erminia disse che una parente di Trieste stava male. Potevano partire lei e i figli Franco e Lidia. Il padre doveva restare a Pola. Nell’intervista a Terry Gross, Lidia ricorda che la prozia Nina, che li ospitò a Trieste, le parve in buona salute. Due o tre settimane dopo arrivò anche il padre. Al Piccolo Lidia raccontò che era fuggito di notte ed era entrato in Italia vicino a Muggia. La famiglia chiese asilo e visse nel campo profughi della Risiera di San Sabba. Nel documentario della PBS e nell’intervista a WBUR, Lidia ricorda di avervi trascorso due anni.",
         "refs": [
-          "ricerca-00deec9262e35c",
-          "ricerca-2cfd3287a66510",
-          "ricerca-351cc08649d753",
-          "ricerca-934a2cef48e001",
+          "ricerca-ef2770cc37baec",
           "ricerca-2c5771243fbea5",
-          "ricerca-9b590d107cb9ef"
+          "ricerca-2cfd3287a66510",
+          "ricerca-0f9adb72e3b8c5",
+          "ricerca-934a2cef48e001"
+        ]
+      },
+      {
+        "title": "Due date per l’arrivo a Trieste",
+        "text": "Quando arrivarono a Trieste? Lidia colloca il ricongiungimento nel 1956. Anche l’ANVGD indica quell’anno e precisa che Lidia aveva nove anni. Seguiamo qui questa ricostruzione. Nella puntata di Finding Your Roots del 2020, però, Lidia legge un documento del padre che data al 23 gennaio 1958 l’arrivo dei figli a Trieste. Il 1958 è anche l’anno in cui la famiglia si trasferì negli Stati Uniti. Le fonti disponibili non spiegano la differenza.",
+        "refs": [
+          "ricerca-ef2770cc37baec",
+          "ricerca-4aa0a54cdbbf04",
+          "ricerca-351cc08649d753",
+          "ricerca-00deec9262e35c"
         ]
       },
       {

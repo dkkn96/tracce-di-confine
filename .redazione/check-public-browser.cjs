@@ -277,6 +277,24 @@ async function checkNamesAndReadingLink(page, lang) {
   for (const name of [/Silvio Zulle/i, /Claudio/i, /Egea/i, /Lidia/i]) {
     assert.match(studyText, name, `${lang} study omits ${name}`);
   }
+  const opening = page.locator('.study-opening .study-intro a');
+  const expected = ['silvio-zulle', 'egea-haffner', 'giulio-marongiu', 'sergio-endrigo', 'claudio-bronzin', 'lidia-bastianich'];
+  assert.deepEqual(await opening.evaluateAll(links => links.map(link => link.hash.slice(1))), expected);
+  assert.deepEqual(await page.locator('.study-chapters > section').evaluateAll(
+    sections => sections.map(section => section.id).slice(0, 6)), expected);
+  for (const [index, id] of expected.entries()) {
+    const entry = opening.nth(index);
+    const name = (await entry.innerText()).trim();
+    const heading = page.locator('#' + id + ' > h2');
+    assert.ok((await heading.innerText()).includes(name), `${lang} opening name and chapter differ for ${id}`);
+    if (index === 0) {
+      await entry.focus();
+      await entry.press('Enter');
+    } else {
+      await entry.click();
+    }
+    await assertFragmentRoute(page, ROUTES[lang].study, '#' + id, lang + ' opening → ' + id);
+  }
   const link = page.locator('main a[href*="pola-due-infanzie"]').first();
   await link.waitFor({ state: 'visible', timeout: 10000 });
   const resolved = await link.evaluate(anchor => anchor.href);

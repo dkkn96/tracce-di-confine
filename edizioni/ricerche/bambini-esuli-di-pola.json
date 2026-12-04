@@ -6,9 +6,9 @@
     "sl": "Otroci iz Pulja, otroci eksodusa"
   },
   "intro": {
-    "it": "I ricordi dei bambini partiti da Pola affiorano in una cartella, in un album, in una fotografia. Giulio Marongiu rivede la città dal mare. Sergio Endrigo affida il ricordo a una canzone. Le loro testimonianze seguono le famiglie prima della partenza, nei primi alloggi e negli anni in cui ricominciarono altrove.",
-    "en": "The children who left Pula (Pola) remembered a schoolbag, an album and a photograph. Giulio Marongiu saw the city again from the sea. Sergio Endrigo put his memories into a song. Their accounts follow the families before they left, through their first temporary homes and into the years when they started over elsewhere.",
-    "sl": "Spomini otrok, ki so zapustili Pulj, se vračajo ob šolski torbi, albumu in fotografiji. Giulio Marongiu znova zagleda mesto z morja. Sergio Endrigo je spomin prelil v pesem. Njihova pričevanja spremljajo družine pred odhodom, v prvih začasnih bivališčih in v letih, ko so si drugje ustvarjale novo življenje."
+    "it": "L’esodo da Pola nei racconti di Silvio Zulle, Egea Haffner, Giulio Marongiu, Sergio Endrigo, Claudio Bronzin e Lidia Bastianich.",
+    "en": "Leaving Pula (Pola) through the eyes of Silvio Zulle, Egea Haffner, Giulio Marongiu, Sergio Endrigo, Claudio Bronzin and Lidia Bastianich.",
+    "sl": "O odhodu iz Pulja pripovedujejo Silvio Zulle, Egea Haffner, Giulio Marongiu, Sergio Endrigo, Claudio Bronzin in Lidia Bastianich."
   },
   "image": {
     "src": "assets/pola-porto-benedetti-stampa-1995.webp",
@@ -158,7 +158,377 @@
             "sl": "Silvio in Nelida Milani, odhod in življenje v mestu"
           }
         }
-      ]
+      ],
+      "opening": {
+        "name": "Silvio Zulle",
+        "text": {
+          "it": "lascia Pola con la cartella e i libri di prima elementare. I genitori portano il fratellino Giancarlo in una cesta, al riparo sotto le coperte.",
+          "en": "leaves Pula (Pola) with his schoolbag and his first-year schoolbooks. His parents carry his baby brother Giancarlo in a basket, tucked under blankets.",
+          "sl": "ob odhodu iz Pulja vzame s seboj šolsko torbo in knjige za prvi razred. Starša neseta njegovega bratca Giancarla v košari, zavitega v odeje."
+        }
+      }
+    },
+    {
+      "id": "egea-haffner",
+      "years": "1941–2025",
+      "placeId": "pola",
+      "people": [
+        "egea-haffner"
+      ],
+      "title": {
+        "it": "Egea Haffner, la bambina con la valigia",
+        "en": "Egea Haffner, the girl with the suitcase",
+        "sl": "Egea Haffner, deklica s kovčkom"
+      },
+      "paragraphs": [
+        {
+          "it": "Egea Haffner nacque a Pola il 3 ottobre 1941. Nella testimonianza al Quirinale del 10 febbraio 2025 raccontò che suo padre Kurt fu prelevato dall’OZNA la sera del 4 maggio 1945 e che la famiglia non seppe più nulla di lui. Disse che forse era finito nelle foibe.",
+          "en": "Egea Haffner was born in Pola on 3 October 1941. In her testimony at the Quirinale on 10 February 2025, she said that the OZNA took her father Kurt on the evening of 4 May 1945 and that her family never heard from him again. She said he may have ended up in the foibe.",
+          "sl": "Egea Haffner se je rodila v Pulju 3. oktobra 1941. V pričevanju na Kvirinalu 10. februarja 2025 je povedala, da je OZNA očeta Kurta odpeljala 4. maja 1945 zvečer in da družina o njem nikoli več ni ničesar izvedela. Rekla je, da je morda končal v fojbah."
+        },
+        {
+          "it": "Il Comune di Bolzano, citando Album Egea, colloca la posa davanti a Villa Rodinis, a Pola, il 6 luglio 1946. Nella foto Egea, quasi cinque anni, tiene un ombrellino e una valigetta con la scritta Esule Giuliana 30.001. Il timbro sul retro identifica il fotografo Giacomo Szentiványi. Nel 2025 Egea attribuì l’idea della valigia a uno zio: l’intervista al Corriere lo chiama Alfonso, la pagina dell’Ecomuseo Giovanni.",
+          "en": "Quoting Album Egea, the City of Bolzano dates the portrait in front of Villa Rodinis in Pola to 6 July 1946. In the photograph, nearly five-year-old Egea holds a parasol and a case marked Esule Giuliana 30.001. The stamp on the back identifies the photographer as Giacomo Szentiványi. In 2025 Egea attributed the suitcase idea to an uncle: the Corriere interview names him Alfonso, while the Ecomuseo page calls him Giovanni.",
+          "sl": "Mestna občina Bolzano po navedbi iz Album Egea pozirano fotografijo pred Vilo Rodinis v Pulju datira na 6. julij 1946. Na njej skoraj petletna Egea drži sončnik in kovček z napisom Esule Giuliana 30.001. Žig na hrbtni strani navaja fotografa Giacoma Szentiványija. Leta 2025 je Egea idejo za kovček pripisala stricu: intervju za Corriere ga imenuje Alfonso, stran Ekomuzeja pa Giovanni."
+        },
+        {
+          "it": "Le fonti collocano in modo diverso il giorno della partenza. Il Comune, citando Album Egea, dice che la foto fu scattata alcuni giorni prima; nell’intervista al Corriere Egea associa il 6 luglio al giorno in cui lasciò Pola, mentre Edizioni Piemme indica soltanto il mese di luglio. Nel 1947 fu affidata alla nonna e agli zii paterni, già stabiliti a Bolzano. Il 17 giugno 2022 donò la fotografia originale all’Ecomuseo Egea.",
+          "en": "Sources place the departure on different days. Quoting Album Egea, the City of Bolzano says the photograph was taken a few days earlier; in her Corriere interview, Egea associates 6 July with the day she left Pola, while Edizioni Piemme gives only the month of July. In 1947 she was entrusted to her paternal grandmother and uncles, who had settled in Bolzano. On 17 June 2022 she donated the original photograph to Ecomuseo Egea.",
+          "sl": "Viri različno umeščajo dan odhoda. Mestna občina Bolzano po navedbi iz Album Egea pravi, da je bila fotografija posneta nekaj dni prej; v intervjuju za Corriere Egea 6. julij poveže z dnevom odhoda iz Pulja, Edizioni Piemme pa navede le julij. Leta 1947 so jo zaupali očetovi materi in stricem, ki so že živeli v Bolzanu. Izvirno fotografijo je Ekomuzeju Egea podarila 17. junija 2022."
+        },
+        {
+          "it": "Nel Giorno del Ricordo 2023 Egea portò la sua testimonianza alla Protomoteca del Campidoglio, davanti a studenti e rappresentanti istituzionali. Il filmato pubblicato dalla Fondazione Giorgio Perlasca riprende invece il suo intervento al Quirinale del 10 febbraio 2025.",
+          "en": "On Remembrance Day 2023, Egea gave testimony at the Campidoglio’s Protomoteca before students and public officials. The video published by Fondazione Giorgio Perlasca records her address at the Quirinale on 10 February 2025.",
+          "sl": "Ob Dnevu spomina leta 2023 je Egea pričala v Protomoteki na Kapitolu pred dijaki in predstavniki ustanov. Posnetek, ki ga je objavila Fondazione Giorgio Perlasca, prikazuje njen govor na Kvirinalu 10. februarja 2025."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.edizpiemme.it/libri/la-bambina-con-la-valigia/",
+          "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=29"
+        ],
+        [
+          "https://www.comune.bolzano.bz.it/Vivere-il-Comune/Approfondimenti/Egea-Haffner-l-icona-dell-esodo",
+          "https://ecomuseoegea.org/museo/egea-haffner/",
+          "https://roma.corriere.it/notizie/politica/25_febbraio_10/egea-haffner-foto-bimba-con-la-valigia-23e17771-36d7-4c90-bad4-c7e9db051xlk.shtml"
+        ],
+        [
+          "https://www.edizpiemme.it/libri/la-bambina-con-la-valigia/",
+          "https://ecomuseoegea.org/2022/consegna-della-fotografia-la-bambina-con-la-valigia/"
+        ],
+        [
+          "https://www.anvgd.it/la-testimonianza-di-egea-haffner-alla-cerimonia-del-giorno-del-ricordo-dellanvgd-di-roma/",
+          "https://www.youtube.com/watch?v=6soSRkYTvik",
+          "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=29"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "piemme-haffner",
+          "title": "La bambina con la valigia",
+          "url": "https://www.edizpiemme.it/libri/la-bambina-con-la-valigia/",
+          "by": {
+            "it": "Edizioni Piemme · scheda del libro e dell’autrice",
+            "en": "Edizioni Piemme · book and author page",
+            "sl": "Edizioni Piemme · predstavitev knjige in avtorice"
+          },
+          "date": "Febbraio 2022",
+          "detail": {
+            "it": "La biografia indica la nascita a Pola il 3 ottobre 1941, la partenza con la madre per Cagliari nel luglio 1946 e l’affidamento nel 1947 alla nonna e agli zii paterni a Bolzano. Non dà il giorno della partenza.",
+            "en": "The biography gives her birth in Pola on 3 October 1941, her departure with her mother for Cagliari in July 1946, and her placement with her paternal grandmother and uncles in Bolzano in 1947. It gives no departure day.",
+            "sl": "Biografija navaja rojstvo v Pulju 3. oktobra 1941, odhod z materjo v Cagliari julija 1946 in zaupanje očetovi materi ter stricem v Bolzanu leta 1947. Dneva odhoda ne navaja."
+          }
+        },
+        {
+          "id": "comune-bolzano-haffner",
+          "title": "Egea Haffner, l’icona dell’esodo",
+          "url": "https://www.comune.bolzano.bz.it/Vivere-il-Comune/Approfondimenti/Egea-Haffner-l-icona-dell-esodo",
+          "by": "Comune di Bolzano · Servizio Archivio Storico",
+          "date": "22 dicembre 2021",
+          "detail": {
+            "it": "Citando Album Egea, il Comune data la foto di rito al 6 luglio 1946, davanti a Villa Rodinis, e descrive la posa con ombrellino e valigetta. Il timbro sul retro identifica Giacomo Szentiványi.",
+            "en": "Citing Album Egea, the City dates the posed photograph to 6 July 1946 in front of Villa Rodinis and describes Egea with a parasol and case. The stamp on the back identifies Giacomo Szentiványi.",
+            "sl": "Občina po navedbi iz Album Egea pozirano fotografijo datira na 6. julij 1946 pred Vilo Rodinis ter opiše Egeo s sončnikom in kovčkom. Žig na hrbtni strani navaja Giacoma Szentiványija."
+          }
+        },
+        {
+          "id": "ecomuseo-photo-haffner",
+          "title": "Consegna della fotografia “La bambina con la valigia”",
+          "url": "https://ecomuseoegea.org/2022/consegna-della-fotografia-la-bambina-con-la-valigia/",
+          "by": "Ecomuseo Egea",
+          "date": "20 giugno 2022",
+          "detail": {
+            "it": "Egea donò l’originale al museo il 17 giugno 2022. La pagina nomina lo zio Giovanni; l’intervista al Corriere lo chiama Alfonso. I due nomi restano attribuiti alle rispettive fonti.",
+            "en": "Egea donated the original to the museum on 17 June 2022. The page names uncle Giovanni; the Corriere interview calls him Alfonso. Each name remains attributed to its source.",
+            "sl": "Egea je izvirnik muzeju podarila 17. junija 2022. Stran navaja strica Giovannija, intervju za Corriere pa Alfonsa. Obe imeni ostajata pripisani svojima viroma."
+          }
+        },
+        {
+          "id": "ecomuseo-bio-haffner",
+          "title": "Egea Haffner",
+          "url": "https://ecomuseoegea.org/museo/egea-haffner/",
+          "by": "Ecomuseo Egea",
+          "date": "Pagina istituzionale online",
+          "detail": {
+            "it": "La pagina descrive l’ombrellino, la scritta Esule Giuliana 30.001, il fotografo Giacomo Szentiványi e la scelta dell’immagine per il manifesto della mostra del 1997.",
+            "en": "The page describes the parasol, the label Esule Giuliana 30.001, photographer Giacomo Szentiványi and the image’s selection for the 1997 exhibition poster.",
+            "sl": "Stran opisuje sončnik, napis Esule Giuliana 30.001, fotografa Giacoma Szentiványija in izbor fotografije za plakat razstave leta 1997."
+          }
+        },
+        {
+          "id": "corriere-haffner-interview",
+          "title": "Egea, la bimba con la valigia: «Lasciavo Pola quel giorno, mio zio volle la foto simbolo»",
+          "url": "https://roma.corriere.it/notizie/politica/25_febbraio_10/egea-haffner-foto-bimba-con-la-valigia-23e17771-36d7-4c90-bad4-c7e9db051xlk.shtml",
+          "by": "Fabrizio Caccia · Corriere della Sera, Roma",
+          "date": "10 febbraio 2025",
+          "detail": {
+            "it": "Intervista diretta del 10 febbraio 2025: Egea associa il 6 luglio al giorno in cui lasciò Pola e attribuisce l’idea della valigia allo zio Alfonso. La data contrasta con Album Egea, citato dal Comune, che colloca la foto alcuni giorni prima della partenza.",
+            "en": "Direct interview dated 10 February 2025: Egea associates 6 July with the day she left Pola and attributes the suitcase idea to uncle Alfonso. The date differs from Album Egea, cited by the City, which places the photograph a few days before departure.",
+            "sl": "Neposredni intervju z dne 10. februarja 2025: Egea 6. julij poveže z dnem odhoda iz Pulja in idejo za kovček pripiše stricu Alfonsu. Datum se razlikuje od navedbe iz Album Egea, ki jo povzema občina in fotografijo postavlja nekaj dni pred odhod."
+          }
+        },
+        {
+          "id": "quirinale-haffner-2025",
+          "title": "Interventi nel Giorno del Ricordo 2025",
+          "url": "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=29",
+          "by": "Presidenza della Repubblica",
+          "date": "10 febbraio 2025",
+          "detail": {
+            "it": "Trascrizione ufficiale dell’intervento di Egea al Quirinale il 10 febbraio 2025. Racconta il prelievo del padre Kurt il 4 maggio 1945 e dice che la famiglia non seppe più nulla; sulle foibe usa il “forse”.",
+            "en": "Official transcript of Egea’s address at the Quirinale on 10 February 2025. She recalls her father Kurt being taken on 4 May 1945 and says the family never heard from him again; she says “perhaps” about the foibe.",
+            "sl": "Uradni prepis Egeinega govora na Kvirinalu 10. februarja 2025. Spominja se, da so očeta Kurta odpeljali 4. maja 1945, in pove, da družina o njem ni več ničesar izvedela; o fojbah govori z »morda«."
+          }
+        },
+        {
+          "id": "anvgd-roma-haffner",
+          "title": "La testimonianza di Egea Haffner alla cerimonia del Giorno del Ricordo dell’Anvgd di Roma",
+          "url": "https://www.anvgd.it/la-testimonianza-di-egea-haffner-alla-cerimonia-del-giorno-del-ricordo-dellanvgd-di-roma/",
+          "by": "Lorenzo Salimbeni · ANVGD",
+          "date": "10 febbraio 2023",
+          "detail": {
+            "it": "La cronaca ANVGD riferisce la testimonianza di Egea alla Protomoteca del Campidoglio nel Giorno del Ricordo 2023 e colloca la fotografia nel giorno della partenza. La data della foto e quella del viaggio sono attribuite in modo diverso anche da altre fonti.",
+            "en": "The ANVGD report covers Egea’s testimony at the Campidoglio’s Protomoteca on Remembrance Day 2023 and places the photograph on her departure day. Other sources also give different accounts of the photograph and travel dates.",
+            "sl": "Kronika ANVGD poroča o Egeinem pričevanju v Protomoteki na Kapitolu ob Dnevu spomina leta 2023 in fotografijo postavi na dan odhoda. Tudi drugi viri različno navajajo datum fotografije in potovanja."
+          }
+        },
+        {
+          "id": "perlasca-youtube-haffner",
+          "title": "Le parole di Egea Haffner la bambina con valigia simbolo dell’esodo",
+          "url": "https://www.youtube.com/watch?v=6soSRkYTvik",
+          "by": "Fondazione Giorgio Perlasca · YouTube",
+          "date": "Pubblicato il 13 febbraio 2025",
+          "detail": {
+            "it": "Estratto del discorso di Egea al Quirinale il 10 febbraio 2025, pubblicato sul canale della Fondazione Giorgio Perlasca il 13 febbraio 2025.",
+            "en": "Excerpt from Egea’s address at the Quirinale on 10 February 2025, published on the Fondazione Giorgio Perlasca channel on 13 February 2025.",
+            "sl": "Odlomek Egeinega govora na Kvirinalu 10. februarja 2025, objavljen na kanalu Fondazione Giorgio Perlasca 13. februarja 2025."
+          }
+        }
+      ],
+      "extraRoutes": [
+        {
+          "href": "studi/bambini-esuli-di-pola/index.html#gorizia-2023",
+          "title": {
+            "it": "Egea Haffner a èStoria nel 2023",
+            "en": "Egea Haffner at èStoria in 2023",
+            "sl": "Egea Haffner na festivalu èStoria leta 2023"
+          }
+        }
+      ],
+      "film": {
+        "youtubeId": "6soSRkYTvik",
+        "title": {
+          "it": "Le parole di Egea Haffner la bambina con valigia simbolo dell’esodo",
+          "en": "Egea Haffner’s words, the girl with a suitcase who symbolises the exodus",
+          "sl": "Besede Egee Haffner, deklice s kovčkom, simbola eksodusa"
+        },
+        "credit": {
+          "it": "Estratto di una testimonianza resa al Quirinale il 10 febbraio 2025; pubblicato il 13 febbraio 2025 dal canale YouTube Fondazione Giorgio Perlasca.",
+          "en": "Excerpt from a testimony at the Quirinale on 10 February 2025; published on 13 February 2025 by the Fondazione Giorgio Perlasca YouTube channel.",
+          "sl": "Odlomek pričevanja na Kvirinalu 10. februarja 2025; objavljen 13. februarja 2025 na kanalu YouTube Fondazione Giorgio Perlasca."
+        },
+        "sourceUrl": "https://www.youtube.com/watch?v=6soSRkYTvik"
+      },
+      "opening": {
+        "name": "Egea Haffner",
+        "text": {
+          "it": "ha tre anni e mezzo la sera del 4 maggio 1945, quando gli uomini dell’OZNA prelevano suo padre Kurt. La famiglia non avrà più sue notizie. Nell’estate del 1946 Egea posa con la valigetta su cui si legge «Esule Giuliana 30.001».",
+          "en": "is three and a half on the evening of 4 May 1945, when agents of the Yugoslav security service OZNA take her father Kurt away. His family never hears from him again. In the summer of 1946 Egea poses for a photograph with a small suitcase marked “Esule Giuliana 30.001”.",
+          "sl": "je stara tri leta in pol, ko pripadniki Ozne zvečer 4. maja 1945 odpeljejo njenega očeta Kurta. Družina o njem nikoli več ničesar ne izve. Poleti 1946 Egea pozira fotografu s kovčkom z napisom »Esule Giuliana 30.001«."
+        }
+      }
+    },
+    {
+      "id": "giulio-marongiu",
+      "years": "1946–2025",
+      "placeId": "pola",
+      "people": [
+        "giulio-marongiu"
+      ],
+      "title": {
+        "it": "Giulio Marongiu, da Pola a Fertilia e ritorno",
+        "en": "Giulio Marongiu, from Pula (Pola) to Fertilia and back",
+        "sl": "Giulio Marongiu, iz Pulja v Fertilio in nazaj"
+      },
+      "paragraphs": [
+        {
+          "it": "Giulio Marongiu aveva otto anni quando lasciò Pola. Nella testimonianza resa al Quirinale nel 2025 ricordò la traversata sulla Toscana e la prima sistemazione a Venezia, nella caserma Nazario Sauro. La famiglia raggiunse poi la Sardegna. Prima di avere casa a Fertilia visse nel vecchio ospedale di Alghero.",
+          "en": "Giulio Marongiu was eight when he left Pula (Pola). At the Quirinale in 2025 he recalled sailing on the Toscana and the family’s first shelter in Venice, in the Nazario Sauro barracks. They then travelled to Sardinia and lived in Alghero’s old hospital before getting a home in Fertilia.",
+          "sl": "Giulio Marongiu je bil star osem let, ko je zapustil Pulj. V pričevanju v Kvirinalu leta 2025 se je spomnil plovbe na ladji Toscana in prvega zatočišča v Benetkah, v vojašnici Nazario Sauro. Družina je nato odšla na Sardinijo. Preden je dobila dom v Fertilii, je živela v stari bolnišnici v Algheru."
+        },
+        {
+          "it": "Nel 2023 Marongiu tornò a Pola con il figlio Federico sul Klizia. Dal mare riconobbe l’Arena e l’arsenale dove aveva lavorato il padre. Il documentario di Igor Biddau «Rotta 230°» segue il ritorno e lo accosta alla traversata dei pescherecci che nel 1948 portarono altre famiglie a Fertilia.",
+          "en": "In 2023 Marongiu returned to Pula (Pola) with his son Federico on the Klizia. From the sea he recognised the Arena and the arsenal where his father had worked. Igor Biddau’s documentary “Rotta 230°” follows the return voyage and sets it alongside the 1948 crossing in which fishing boats brought other families to Fertilia.",
+          "sl": "Leta 2023 se je Marongiu s sinom Federicom na ladji Klizia vrnil v Pulj. Z morja je prepoznal Areno in arzenal, kjer je delal njegov oče. Dokumentarni film Igorja Biddaua »Rotta 230°« spremlja vrnitev in jo postavi ob plovbo ribiških ladij, ki so leta 1948 v Fertilio prepeljale druge družine."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32"
+        ],
+        [
+          "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32",
+          "https://www.raiplay.it/programmi/rotta230ritornoallaterradeipadri"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Interventi nel Giorno del Ricordo 2025",
+          "url": "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32",
+          "by": {
+            "it": "Presidenza della Repubblica",
+            "en": "Office of the President of the Republic",
+            "sl": "Urad predsednika Republike"
+          },
+          "detail": {
+            "it": "Testimonianza in prima persona di Giulio Marongiu, pp. 31–32 a stampa (PDF pp. 32–33). Racconta l’imbarco sulla Toscana, il passaggio a Venezia, la Sardegna, Alghero, Fertilia e il ritorno sul Klizia. La testimonianza non indica l’anno assoluto della partenza da Pola.",
+            "en": "Giulio Marongiu’s first-person testimony, printed pp. 31–32 (PDF pp. 32–33). It recounts boarding the Toscana, the stop in Venice, Sardinia, Alghero, Fertilia and the return aboard the Klizia. The testimony does not give the departure year from Pula (Pola).",
+            "sl": "Pričevanje Giulia Marongiua v prvi osebi, tiskani str. 31–32 (str. 32–33 v PDF-ju). Opisuje vkrcanje na ladjo Toscana, postanek v Benetkah, Sardinijo, Alghero, Fertilio in vrnitev z ladjo Klizia. Pričevanje ne navaja točnega leta odhoda iz Pulja."
+          },
+          "date": {
+            "it": "10 febbraio 2025",
+            "en": "10 February 2025",
+            "sl": "10. februar 2025"
+          }
+        },
+        {
+          "title": "Rotta 230, ritorno alla terra dei padri",
+          "by": "RaiPlay · Igor Biddau",
+          "date": "2024",
+          "url": "https://www.raiplay.it/programmi/rotta230ritornoallaterradeipadri",
+          "detail": {
+            "it": "Scheda e visione del documentario sul viaggio del Klizia.",
+            "en": "Programme page and streaming for the documentary about the Klizia voyage.",
+            "sl": "Predstavitev in ogled dokumentarnega filma o plovbi Klizie."
+          }
+        }
+      ],
+      "extraRoutes": [
+        {
+          "href": "studi/rotte/index.html#giulio-marongiu-pola-fertilia",
+          "title": {
+            "it": "La rotta di Giulio e il ritorno sul Klizia",
+            "en": "Giulio’s route and the return aboard the Klizia",
+            "sl": "Giuliova pot in vrnitev na ladji Klizia"
+          }
+        }
+      ],
+      "opening": {
+        "name": "Giulio Marongiu",
+        "text": {
+          "it": "parte a otto anni sulla nave Toscana. Quando torna a Pola con il figlio, riconosce dal mare l’arsenale dove lavorava suo padre.",
+          "en": "is eight when he leaves aboard the Toscana. Years later, sailing back to Pula with his son, he recognises the naval arsenal where his father worked.",
+          "sl": "pri osmih letih odpluje z ladjo Toscana. Ko se čez leta s sinom vrne v Pulj, z morja prepozna arzenal, kjer je delal njegov oče."
+        }
+      }
+    },
+    {
+      "id": "sergio-endrigo",
+      "years": "1947–1969",
+      "placeId": "pola",
+      "people": [
+        "sergio-endrigo",
+        "claudio-bronzin"
+      ],
+      "title": {
+        "it": "Sergio Endrigo, i francobolli e la chitarra",
+        "en": "Sergio Endrigo, the stamps and the guitar",
+        "sl": "Sergio Endrigo, znamke in kitara"
+      },
+      "paragraphs": [
+        {
+          "it": "Sergio Endrigo aveva tredici anni quando partì da Pola con la madre nel febbraio 1947, secondo la biografia del Circolo Istria. Nel suo racconto autobiografico ricorda un’altra piccola partenza: prima di andare in collegio a Brindisi vendette i francobolli regalati da uno zio. Con il ricavato comprò una chitarra a Venezia.",
+          "en": "Sergio Endrigo was thirteen when he left Pula (Pola) with his mother in February 1947, according to the Circolo Istria biography. His own account recalls another departure. Before leaving for boarding school in Brindisi, he sold the stamps an uncle had given him and used the money to buy a guitar in Venice.",
+          "sl": "Po življenjepisu društva Circolo Istria je bil Sergio Endrigo star trinajst let, ko je februarja 1947 z materjo zapustil Pulj. V avtobiografskem zapisu se spominja še enega odhoda. Pred odhodom v internat v Brindisiju je prodal znamke, ki mu jih je podaril stric, in si z denarjem v Benetkah kupil kitaro."
+        },
+        {
+          "it": "L’anno della partenza divenne il titolo di una canzone. «1947» uscì nel 1969 sul lato B di «Sophia». Si può ascoltare la registrazione e tornare al ricordo autobiografico per seguire due momenti distinti: l’adolescenza dopo la partenza e il modo in cui Endrigo la rielaborò da adulto.",
+          "en": "The year of departure became the title of a song. “1947” came out in 1969 on the B-side of “Sophia”. The recording and the autobiographical account let us explore two moments: adolescence after leaving and the way Endrigo revisited those years as an adult.",
+          "sl": "Leto odhoda je postalo naslov pesmi. »1947« je leta 1969 izšla na drugi strani male plošče »Sophia«. Posnetek in avtobiografski zapis nam približata dve obdobji: mladost po odhodu in način, kako se je Endrigo k tistim letom vrnil kot odrasel."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.sergioendrigo.it/biografia.htm",
+          "https://storage.circoloistria.com/eccellency/sergio-endrigo/"
+        ],
+        [
+          "https://www.sergioendrigo.it/biografia.htm",
+          "https://www.youtube.com/watch?v=6yC0HivmdMY"
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Biografia · Sergio Endrigo",
+          "url": "https://www.sergioendrigo.it/biografia.htm",
+          "by": "Sergio Endrigo · sito ufficiale",
+          "date": "Memoria autobiografica pubblicata online",
+          "detail": {
+            "it": "La pagina autobiografica indica nascita a Pola il 15 giugno 1933 e nomina Romeo e Claudia. Non è un certificato anagrafico.",
+            "en": "The autobiographical page gives 15 June 1933 as the birth date in Pula and names Romeo and Claudia. It is not a civil certificate.",
+            "sl": "Avtobiografska stran navaja rojstvo v Pulju 15. junija 1933 ter imeni Romea in Claudio. Ne gre za matično listino."
+          }
+        },
+        {
+          "title": "Sergio Endrigo · Circolo Istria",
+          "url": "https://storage.circoloistria.com/eccellency/sergio-endrigo/",
+          "by": "Circolo Istria",
+          "date": "Voce biografica online",
+          "detail": {
+            "it": "La biografia del Circolo Istria colloca nel febbraio 1947 la partenza di Endrigo da Pola con la madre e indica Brindisi e Venezia come successive tappe. Non specifica il giorno.",
+            "en": "Circolo Istria’s biography dates Endrigo’s departure from Pula with his mother to February 1947 and names Brindisi and Venice as subsequent destinations. It does not specify the day.",
+            "sl": "Biografija Circolo Istria postavlja Endrigov odhod iz Pulja z materjo v februar 1947 ter navaja Brindisi in Benetke kot naslednji postaji. Dneva ne določa."
+          }
+        },
+        {
+          "title": "1947 · Sergio Endrigo · WM Italy",
+          "url": "https://www.youtube.com/watch?v=6yC0HivmdMY",
+          "by": "WM Italy · Fonit Cetra Spa",
+          "date": "℗ 1969 · pubblicato su YouTube nel 2017",
+          "detail": {
+            "it": "Scheda di distribuzione ufficiale: WM Italy indica il fonogramma Fonit Cetra Spa ℗ 1969. Il collegamento consente l’ascolto, non autorizza il riuso della registrazione.",
+            "en": "Official distribution entry: WM Italy identifies the Fonit Cetra Spa ℗ 1969 recording. The link allows listening, not reuse of the recording.",
+            "sl": "Uradni distribucijski zapis: WM Italy navaja fonogram Fonit Cetra Spa ℗ 1969. Povezava omogoča poslušanje, ne pa ponovne uporabe posnetka."
+          }
+        }
+      ],
+      "extraRoutes": [
+        {
+          "href": "studi/pola-in-un-disco/index.html#disco-e-memoria-pubblica",
+          "title": {
+            "it": "Ascolta «1947» e leggi la storia del disco",
+            "en": "Listen to “1947” and read the story of the record",
+            "sl": "Poslušajte »1947« in preberite zgodbo plošče"
+          }
+        }
+      ],
+      "opening": {
+        "name": "Sergio Endrigo",
+        "text": {
+          "it": "lascia la città a tredici anni con la madre. Molti anni dopo dà a una canzone il titolo «1947», l’anno della loro partenza.",
+          "en": "leaves the city with his mother at the age of thirteen. Years later he calls one of his songs “1947”, the year they left.",
+          "sl": "pri trinajstih letih z materjo zapusti mesto. Mnogo pozneje eno od svojih pesmi naslovi »1947« po letu, ko sta odšla."
+        }
+      }
     },
     {
       "id": "claudio-bronzin",
@@ -347,187 +717,14 @@
             "sl": "Na desni strani druge strani, tik nad naslovom »Piccola cronaca da oltre confine«, sta fotografija stojnice in podpis pod njo."
           }
         }
-      ]
-    },
-    {
-      "id": "egea-haffner",
-      "years": "1941–2025",
-      "placeId": "pola",
-      "people": [
-        "egea-haffner"
       ],
-      "title": {
-        "it": "Egea Haffner, la bambina con la valigia",
-        "en": "Egea Haffner, the girl with the suitcase",
-        "sl": "Egea Haffner, deklica s kovčkom"
-      },
-      "paragraphs": [
-        {
-          "it": "Egea Haffner nacque a Pola il 3 ottobre 1941. Nella testimonianza al Quirinale del 10 febbraio 2025 raccontò che suo padre Kurt fu prelevato dall’OZNA la sera del 4 maggio 1945 e che la famiglia non seppe più nulla di lui. Disse che forse era finito nelle foibe.",
-          "en": "Egea Haffner was born in Pola on 3 October 1941. In her testimony at the Quirinale on 10 February 2025, she said that the OZNA took her father Kurt on the evening of 4 May 1945 and that her family never heard from him again. She said he may have ended up in the foibe.",
-          "sl": "Egea Haffner se je rodila v Pulju 3. oktobra 1941. V pričevanju na Kvirinalu 10. februarja 2025 je povedala, da je OZNA očeta Kurta odpeljala 4. maja 1945 zvečer in da družina o njem nikoli več ni ničesar izvedela. Rekla je, da je morda končal v fojbah."
-        },
-        {
-          "it": "Il Comune di Bolzano, citando Album Egea, colloca la posa davanti a Villa Rodinis, a Pola, il 6 luglio 1946. Nella foto Egea, quasi cinque anni, tiene un ombrellino e una valigetta con la scritta Esule Giuliana 30.001. Il timbro sul retro identifica il fotografo Giacomo Szentiványi. Nel 2025 Egea attribuì l’idea della valigia a uno zio: l’intervista al Corriere lo chiama Alfonso, la pagina dell’Ecomuseo Giovanni.",
-          "en": "Quoting Album Egea, the City of Bolzano dates the portrait in front of Villa Rodinis in Pola to 6 July 1946. In the photograph, nearly five-year-old Egea holds a parasol and a case marked Esule Giuliana 30.001. The stamp on the back identifies the photographer as Giacomo Szentiványi. In 2025 Egea attributed the suitcase idea to an uncle: the Corriere interview names him Alfonso, while the Ecomuseo page calls him Giovanni.",
-          "sl": "Mestna občina Bolzano po navedbi iz Album Egea pozirano fotografijo pred Vilo Rodinis v Pulju datira na 6. julij 1946. Na njej skoraj petletna Egea drži sončnik in kovček z napisom Esule Giuliana 30.001. Žig na hrbtni strani navaja fotografa Giacoma Szentiványija. Leta 2025 je Egea idejo za kovček pripisala stricu: intervju za Corriere ga imenuje Alfonso, stran Ekomuzeja pa Giovanni."
-        },
-        {
-          "it": "Le fonti collocano in modo diverso il giorno della partenza. Il Comune, citando Album Egea, dice che la foto fu scattata alcuni giorni prima; nell’intervista al Corriere Egea associa il 6 luglio al giorno in cui lasciò Pola, mentre Edizioni Piemme indica soltanto il mese di luglio. Nel 1947 fu affidata alla nonna e agli zii paterni, già stabiliti a Bolzano. Il 17 giugno 2022 donò la fotografia originale all’Ecomuseo Egea.",
-          "en": "Sources place the departure on different days. Quoting Album Egea, the City of Bolzano says the photograph was taken a few days earlier; in her Corriere interview, Egea associates 6 July with the day she left Pola, while Edizioni Piemme gives only the month of July. In 1947 she was entrusted to her paternal grandmother and uncles, who had settled in Bolzano. On 17 June 2022 she donated the original photograph to Ecomuseo Egea.",
-          "sl": "Viri različno umeščajo dan odhoda. Mestna občina Bolzano po navedbi iz Album Egea pravi, da je bila fotografija posneta nekaj dni prej; v intervjuju za Corriere Egea 6. julij poveže z dnevom odhoda iz Pulja, Edizioni Piemme pa navede le julij. Leta 1947 so jo zaupali očetovi materi in stricem, ki so že živeli v Bolzanu. Izvirno fotografijo je Ekomuzeju Egea podarila 17. junija 2022."
-        },
-        {
-          "it": "Nel Giorno del Ricordo 2023 Egea portò la sua testimonianza alla Protomoteca del Campidoglio, davanti a studenti e rappresentanti istituzionali. Il filmato pubblicato dalla Fondazione Giorgio Perlasca riprende invece il suo intervento al Quirinale del 10 febbraio 2025.",
-          "en": "On Remembrance Day 2023, Egea gave testimony at the Campidoglio’s Protomoteca before students and public officials. The video published by Fondazione Giorgio Perlasca records her address at the Quirinale on 10 February 2025.",
-          "sl": "Ob Dnevu spomina leta 2023 je Egea pričala v Protomoteki na Kapitolu pred dijaki in predstavniki ustanov. Posnetek, ki ga je objavila Fondazione Giorgio Perlasca, prikazuje njen govor na Kvirinalu 10. februarja 2025."
+      "opening": {
+        "name": "Claudio Bronzin",
+        "text": {
+          "it": ", suo compagno di banco, conserva in un album un disegno di Sergio. Il 18 agosto 1946, a undici anni, sopravvive alla strage di Vergarolla mentre pesca dal pontile con la cugina Marisa.",
+          "en": ", who shared a school desk with Sergio, keeps a drawing by him in an album. On 18 August 1946, aged eleven, Claudio survives the Vergarolla massacre. He is fishing from the pier with his cousin Marisa when the explosion occurs.",
+          "sl": ", ki je s Sergiem Endrigom sedel v isti šolski klopi, v albumu hrani njegovo risbo. Pri enajstih letih preživi pokol na Vergaroli. Ob eksploziji 18. avgusta 1946 s sestrično Mariso lovita ribe s pomola."
         }
-      ],
-      "paragraphSources": [
-        [
-          "https://www.edizpiemme.it/libri/la-bambina-con-la-valigia/",
-          "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=29"
-        ],
-        [
-          "https://www.comune.bolzano.bz.it/Vivere-il-Comune/Approfondimenti/Egea-Haffner-l-icona-dell-esodo",
-          "https://ecomuseoegea.org/museo/egea-haffner/",
-          "https://roma.corriere.it/notizie/politica/25_febbraio_10/egea-haffner-foto-bimba-con-la-valigia-23e17771-36d7-4c90-bad4-c7e9db051xlk.shtml"
-        ],
-        [
-          "https://www.edizpiemme.it/libri/la-bambina-con-la-valigia/",
-          "https://ecomuseoegea.org/2022/consegna-della-fotografia-la-bambina-con-la-valigia/"
-        ],
-        [
-          "https://www.anvgd.it/la-testimonianza-di-egea-haffner-alla-cerimonia-del-giorno-del-ricordo-dellanvgd-di-roma/",
-          "https://www.youtube.com/watch?v=6soSRkYTvik",
-          "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=29"
-        ]
-      ],
-      "sources": [
-        {
-          "id": "piemme-haffner",
-          "title": "La bambina con la valigia",
-          "url": "https://www.edizpiemme.it/libri/la-bambina-con-la-valigia/",
-          "by": {
-            "it": "Edizioni Piemme · scheda del libro e dell’autrice",
-            "en": "Edizioni Piemme · book and author page",
-            "sl": "Edizioni Piemme · predstavitev knjige in avtorice"
-          },
-          "date": "Febbraio 2022",
-          "detail": {
-            "it": "La biografia indica la nascita a Pola il 3 ottobre 1941, la partenza con la madre per Cagliari nel luglio 1946 e l’affidamento nel 1947 alla nonna e agli zii paterni a Bolzano. Non dà il giorno della partenza.",
-            "en": "The biography gives her birth in Pola on 3 October 1941, her departure with her mother for Cagliari in July 1946, and her placement with her paternal grandmother and uncles in Bolzano in 1947. It gives no departure day.",
-            "sl": "Biografija navaja rojstvo v Pulju 3. oktobra 1941, odhod z materjo v Cagliari julija 1946 in zaupanje očetovi materi ter stricem v Bolzanu leta 1947. Dneva odhoda ne navaja."
-          }
-        },
-        {
-          "id": "comune-bolzano-haffner",
-          "title": "Egea Haffner, l’icona dell’esodo",
-          "url": "https://www.comune.bolzano.bz.it/Vivere-il-Comune/Approfondimenti/Egea-Haffner-l-icona-dell-esodo",
-          "by": "Comune di Bolzano · Servizio Archivio Storico",
-          "date": "22 dicembre 2021",
-          "detail": {
-            "it": "Citando Album Egea, il Comune data la foto di rito al 6 luglio 1946, davanti a Villa Rodinis, e descrive la posa con ombrellino e valigetta. Il timbro sul retro identifica Giacomo Szentiványi.",
-            "en": "Citing Album Egea, the City dates the posed photograph to 6 July 1946 in front of Villa Rodinis and describes Egea with a parasol and case. The stamp on the back identifies Giacomo Szentiványi.",
-            "sl": "Občina po navedbi iz Album Egea pozirano fotografijo datira na 6. julij 1946 pred Vilo Rodinis ter opiše Egeo s sončnikom in kovčkom. Žig na hrbtni strani navaja Giacoma Szentiványija."
-          }
-        },
-        {
-          "id": "ecomuseo-photo-haffner",
-          "title": "Consegna della fotografia “La bambina con la valigia”",
-          "url": "https://ecomuseoegea.org/2022/consegna-della-fotografia-la-bambina-con-la-valigia/",
-          "by": "Ecomuseo Egea",
-          "date": "20 giugno 2022",
-          "detail": {
-            "it": "Egea donò l’originale al museo il 17 giugno 2022. La pagina nomina lo zio Giovanni; l’intervista al Corriere lo chiama Alfonso. I due nomi restano attribuiti alle rispettive fonti.",
-            "en": "Egea donated the original to the museum on 17 June 2022. The page names uncle Giovanni; the Corriere interview calls him Alfonso. Each name remains attributed to its source.",
-            "sl": "Egea je izvirnik muzeju podarila 17. junija 2022. Stran navaja strica Giovannija, intervju za Corriere pa Alfonsa. Obe imeni ostajata pripisani svojima viroma."
-          }
-        },
-        {
-          "id": "ecomuseo-bio-haffner",
-          "title": "Egea Haffner",
-          "url": "https://ecomuseoegea.org/museo/egea-haffner/",
-          "by": "Ecomuseo Egea",
-          "date": "Pagina istituzionale online",
-          "detail": {
-            "it": "La pagina descrive l’ombrellino, la scritta Esule Giuliana 30.001, il fotografo Giacomo Szentiványi e la scelta dell’immagine per il manifesto della mostra del 1997.",
-            "en": "The page describes the parasol, the label Esule Giuliana 30.001, photographer Giacomo Szentiványi and the image’s selection for the 1997 exhibition poster.",
-            "sl": "Stran opisuje sončnik, napis Esule Giuliana 30.001, fotografa Giacoma Szentiványija in izbor fotografije za plakat razstave leta 1997."
-          }
-        },
-        {
-          "id": "corriere-haffner-interview",
-          "title": "Egea, la bimba con la valigia: «Lasciavo Pola quel giorno, mio zio volle la foto simbolo»",
-          "url": "https://roma.corriere.it/notizie/politica/25_febbraio_10/egea-haffner-foto-bimba-con-la-valigia-23e17771-36d7-4c90-bad4-c7e9db051xlk.shtml",
-          "by": "Fabrizio Caccia · Corriere della Sera, Roma",
-          "date": "10 febbraio 2025",
-          "detail": {
-            "it": "Intervista diretta del 10 febbraio 2025: Egea associa il 6 luglio al giorno in cui lasciò Pola e attribuisce l’idea della valigia allo zio Alfonso. La data contrasta con Album Egea, citato dal Comune, che colloca la foto alcuni giorni prima della partenza.",
-            "en": "Direct interview dated 10 February 2025: Egea associates 6 July with the day she left Pola and attributes the suitcase idea to uncle Alfonso. The date differs from Album Egea, cited by the City, which places the photograph a few days before departure.",
-            "sl": "Neposredni intervju z dne 10. februarja 2025: Egea 6. julij poveže z dnem odhoda iz Pulja in idejo za kovček pripiše stricu Alfonsu. Datum se razlikuje od navedbe iz Album Egea, ki jo povzema občina in fotografijo postavlja nekaj dni pred odhod."
-          }
-        },
-        {
-          "id": "quirinale-haffner-2025",
-          "title": "Interventi nel Giorno del Ricordo 2025",
-          "url": "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=29",
-          "by": "Presidenza della Repubblica",
-          "date": "10 febbraio 2025",
-          "detail": {
-            "it": "Trascrizione ufficiale dell’intervento di Egea al Quirinale il 10 febbraio 2025. Racconta il prelievo del padre Kurt il 4 maggio 1945 e dice che la famiglia non seppe più nulla; sulle foibe usa il “forse”.",
-            "en": "Official transcript of Egea’s address at the Quirinale on 10 February 2025. She recalls her father Kurt being taken on 4 May 1945 and says the family never heard from him again; she says “perhaps” about the foibe.",
-            "sl": "Uradni prepis Egeinega govora na Kvirinalu 10. februarja 2025. Spominja se, da so očeta Kurta odpeljali 4. maja 1945, in pove, da družina o njem ni več ničesar izvedela; o fojbah govori z »morda«."
-          }
-        },
-        {
-          "id": "anvgd-roma-haffner",
-          "title": "La testimonianza di Egea Haffner alla cerimonia del Giorno del Ricordo dell’Anvgd di Roma",
-          "url": "https://www.anvgd.it/la-testimonianza-di-egea-haffner-alla-cerimonia-del-giorno-del-ricordo-dellanvgd-di-roma/",
-          "by": "Lorenzo Salimbeni · ANVGD",
-          "date": "10 febbraio 2023",
-          "detail": {
-            "it": "La cronaca ANVGD riferisce la testimonianza di Egea alla Protomoteca del Campidoglio nel Giorno del Ricordo 2023 e colloca la fotografia nel giorno della partenza. La data della foto e quella del viaggio sono attribuite in modo diverso anche da altre fonti.",
-            "en": "The ANVGD report covers Egea’s testimony at the Campidoglio’s Protomoteca on Remembrance Day 2023 and places the photograph on her departure day. Other sources also give different accounts of the photograph and travel dates.",
-            "sl": "Kronika ANVGD poroča o Egeinem pričevanju v Protomoteki na Kapitolu ob Dnevu spomina leta 2023 in fotografijo postavi na dan odhoda. Tudi drugi viri različno navajajo datum fotografije in potovanja."
-          }
-        },
-        {
-          "id": "perlasca-youtube-haffner",
-          "title": "Le parole di Egea Haffner la bambina con valigia simbolo dell’esodo",
-          "url": "https://www.youtube.com/watch?v=6soSRkYTvik",
-          "by": "Fondazione Giorgio Perlasca · YouTube",
-          "date": "Pubblicato il 13 febbraio 2025",
-          "detail": {
-            "it": "Estratto del discorso di Egea al Quirinale il 10 febbraio 2025, pubblicato sul canale della Fondazione Giorgio Perlasca il 13 febbraio 2025.",
-            "en": "Excerpt from Egea’s address at the Quirinale on 10 February 2025, published on the Fondazione Giorgio Perlasca channel on 13 February 2025.",
-            "sl": "Odlomek Egeinega govora na Kvirinalu 10. februarja 2025, objavljen na kanalu Fondazione Giorgio Perlasca 13. februarja 2025."
-          }
-        }
-      ],
-      "extraRoutes": [
-        {
-          "href": "studi/bambini-esuli-di-pola/index.html#gorizia-2023",
-          "title": {
-            "it": "Egea Haffner a èStoria nel 2023",
-            "en": "Egea Haffner at èStoria in 2023",
-            "sl": "Egea Haffner na festivalu èStoria leta 2023"
-          }
-        }
-      ],
-      "film": {
-        "youtubeId": "6soSRkYTvik",
-        "title": {
-          "it": "Le parole di Egea Haffner la bambina con valigia simbolo dell’esodo",
-          "en": "Egea Haffner’s words, the girl with a suitcase who symbolises the exodus",
-          "sl": "Besede Egee Haffner, deklice s kovčkom, simbola eksodusa"
-        },
-        "credit": {
-          "it": "Estratto di una testimonianza resa al Quirinale il 10 febbraio 2025; pubblicato il 13 febbraio 2025 dal canale YouTube Fondazione Giorgio Perlasca.",
-          "en": "Excerpt from a testimony at the Quirinale on 10 February 2025; published on 13 February 2025 by the Fondazione Giorgio Perlasca YouTube channel.",
-          "sl": "Odlomek pričevanja na Kvirinalu 10. februarja 2025; objavljen 13. februarja 2025 na kanalu YouTube Fondazione Giorgio Perlasca."
-        },
-        "sourceUrl": "https://www.youtube.com/watch?v=6soSRkYTvik"
       }
     },
     {
@@ -538,9 +735,9 @@
         "lidia-bastianich"
       ],
       "title": {
-        "it": "La finestra del campo profughi",
-        "en": "The refugee camp window",
-        "sl": "Okno v begunskem taborišču"
+        "it": "Lidia Bastianich e la finestra del campo profughi",
+        "en": "Lidia Bastianich and the refugee camp window",
+        "sl": "Lidia Bastianich in okno v begunskem taborišču"
       },
       "paragraphs": [
         {
@@ -549,9 +746,14 @@
           "sl": "Lidia Bastianich pripoveduje, da se je leta 1947 rodila v Pulju. Tega leta je bilo mesto pod zavezniško vojaško upravo v coni A Julijske krajine: mirovna pogodba, podpisana 10. februarja, je začela veljati 15. septembra; takrat se je zavezniška uprava končala in Pulj je prešel pod jugoslovansko upravo. V Lidijinih spominih dom starih staršev v Busolerju zaznamujejo živali, vrt, kruh iz skupne peči in fige, nabrane z drevesa."
         },
         {
-          "it": "Nelle interviste Lidia colloca nel 1956 il primo trasferimento: lei, la madre Erminia e il fratello Franco raggiunsero Trieste fingendosi turisti in visita a una zia. Nel 2014, al Piccolo, Lidia spiegò che la famiglia partì senza il padre perché, secondo il suo ricordo, le autorità jugoslave temevano che non tornasse nessuno; raccontò che lui fuggì di notte, entrò in Italia nei pressi di Muggia e si ricongiunse con loro. La famiglia chiese asilo e visse per oltre due anni nel campo profughi postbellico della Risiera di San Sabba. L’anteprima accessibile di un articolo del Piccolo del 2021 la descrive profuga a Trieste a dieci anni; il titolo parla di due anni in un campo profughi. Il testo è riservato agli abbonati, quindi non permette di verificare se si tratti della Risiera né di confrontare la durata con le fonti che parlano di oltre due anni. Un episodio di Finding Your Roots del 2020 trascrive invece da un documento del padre la data del 23 gennaio 1958 per l’arrivo dei figli a Trieste. La data contrasta con i ricordi di Lidia e con le interviste che collocano negli Stati Uniti il trasferimento del 1958.",
-          "en": "In interviews, Lidia dates the first move to 1956: she, her mother Erminia and brother Franco reached Trieste posing as tourists visiting an aunt. In her 2014 interview with Il Piccolo, she said the family left without their father because, in her recollection, Yugoslav authorities feared that none of them would return; she recalled that he escaped at night, entered Italy near Muggia and rejoined them. The family sought asylum and spent more than two years in the postwar refugee camp at the Risiera di San Sabba. The accessible preview of a 2021 Il Piccolo article describes her as a refugee in Trieste at age ten; its headline says she spent two years in a refugee camp. The subscriber-only text does not show whether it means the Risiera or allow a comparison with sources that say more than two years. A 2020 episode of Finding Your Roots instead transcribes 23 January 1958 from a document by her father as the date the children reached Trieste. This date differs from Lidia’s recollections and from interviews that place the 1958 move in the United States.",
-          "sl": "Lidia v intervjujih prvi odhod umešča v leto 1956: ona, mati Erminia in brat Franco so prišli v Trst, pretvarjajoč se, da so turisti na obisku pri teti. V intervjuju za Il Piccolo iz leta 2014 je povedala, da je družina odšla brez očeta, ker so se po njenem spominu jugoslovanske oblasti bale, da se nihče od njih ne bo vrnil; spomnila se je, da je oče ponoči pobegnil, v Italijo prišel v okolici Milj in se nato znova združil z njimi. Družina je zaprosila za azil in več kot dve leti živela v povojnem begunskem taborišču v Rižarni pri Sveti Soboti. Dostopni predogled članka Il Piccolo iz leta 2021 opisuje Lidio kot begunko v Trstu pri desetih letih; naslov govori o dveh letih v begunskem taborišču. Besedilo je dostopno le naročnikom, zato ni mogoče preveriti, ali gre za Rižarno, niti trajanja zanesljivo primerjati z viri, ki navajajo več kot dve leti. V epizodi oddaje Finding Your Roots iz leta 2020 je iz očetovega dokumenta prepisan datum 23. januar 1958 kot dan prihoda otrok v Trst. Ta datum se razlikuje od Lidijinih spominov in intervjujev, ki selitev leta 1958 umeščajo v Združene države."
+          "it": "Per ottenere il visto, Erminia disse che una parente di Trieste stava male. Potevano partire lei e i figli Franco e Lidia. Il padre doveva restare a Pola. Nell’intervista a Terry Gross, Lidia ricorda che la prozia Nina, che li ospitò a Trieste, le parve in buona salute. Due o tre settimane dopo arrivò anche il padre. Al Piccolo Lidia raccontò che era fuggito di notte ed era entrato in Italia vicino a Muggia. La famiglia chiese asilo e visse nel campo profughi della Risiera di San Sabba. Nel documentario della PBS e nell’intervista a WBUR, Lidia ricorda di avervi trascorso due anni.",
+          "en": "To obtain a visa, Erminia said that a relative in Trieste was ill. She and her children Franco and Lidia could travel. Their father had to stay in Pula. Speaking to Terry Gross, Lidia recalled that Great-Aunt Nina, who took them in, seemed perfectly well. Two or three weeks later their father joined them. Lidia told Il Piccolo that he had fled at night and crossed into Italy near Muggia. The family sought asylum and lived in the refugee camp at the Risiera di San Sabba. In the PBS documentary and her WBUR interview, Lidia recalls spending two years there.",
+          "sl": "Da bi dobila vizum, je Erminia povedala, da je sorodnica v Trstu zbolela. Odpotovali so lahko le ona in otroka, Franco in Lidia. Oče je moral ostati v Pulju. Lidia je novinarki Terry Gross povedala, da se ji je prateta Nina, ki jih je sprejela v Trstu, zdela zdrava. Čez dva ali tri tedne je prišel še oče. Za časnik Il Piccolo je Lidia povedala, da je pobegnil ponoči in pri Miljah prestopil mejo z Italijo. Družina je zaprosila za azil in živela v begunskem taborišču v Rižarni pri Sveti Soboti. V dokumentarnem filmu televizije PBS in v intervjuju za radio WBUR se Lidia spominja, da je tam preživela dve leti."
+        },
+        {
+          "it": "Quando arrivarono a Trieste? Lidia colloca il ricongiungimento nel 1956. Anche l’ANVGD indica quell’anno e precisa che Lidia aveva nove anni. Seguiamo qui questa ricostruzione. Nella puntata di Finding Your Roots del 2020, però, Lidia legge un documento del padre che data al 23 gennaio 1958 l’arrivo dei figli a Trieste. Il 1958 è anche l’anno in cui la famiglia si trasferì negli Stati Uniti. Le fonti disponibili non spiegano la differenza.",
+          "en": "When did they reach Trieste? Lidia dates the family reunion to 1956. The ANVGD gives the same year and says Lidia was nine. We follow this account here. Yet in a 2020 episode of Finding Your Roots, Lidia reads a document by her father that dates the children’s arrival in Trieste to 23 January 1958. The family also moved to the United States in 1958. The available sources do not explain the discrepancy.",
+          "sl": "Kdaj so prispeli v Trst? Po Lidijinem spominu se je družina znova zbrala leta 1956. Tudi združenje ANVGD navaja to leto in dodaja, da je bila Lidia stara devet let. Tu sledimo tej različici. Toda v oddaji Finding Your Roots leta 2020 Lidia prebere očetov dokument, ki kot datum prihoda otrok v Trst navaja 23. januar 1958. Leta 1958 se je družina preselila tudi v Združene države. Razpoložljivi viri ne pojasnijo tega razhajanja."
         },
         {
           "it": "Nel 2021 una troupe di PBS accompagnò Lidia alla Risiera. Davanti a una piccola finestra riconobbe la stanza in cui viveva con i familiari. Ricordò anche la fila nella sala da pranzo comune. Il museo della Risiera documenta i due usi successivi dell’edificio. Dopo la Liberazione, negli spazi dell’ex Lager nazista fu allestito il campo profughi in cui visse la sua famiglia.",
@@ -572,12 +774,17 @@
           "https://www.istra-istria.hr/en/region-of-istria/general-information/historic-review/historic-overview-more-details/"
         ],
         [
-          "https://www.corriere.it/cook/news/21_marzo_19/lidia-bastianich-mia-mamma-julia-child-vi-racconto-segreti-mio-successo-392a5936-88a1-11eb-9214-48facb37773c.shtml",
-          "https://www.oggi.it/cucina/notizie/2014/06/03/lidia-bastianich-il-mio-ritorno-a-casa-in-friuli/",
-          "https://www.pbs.org/video/flight-nfqs6l/",
-          "https://www.wbur.org/onpoint/2023/12/22/italian-home-cooking-lidia-bastianich",
+          "https://freshairarchive.org/segments/how-peasant-food-helped-chef-lidia-bastianich-achieve-her-american-dream",
           "https://www.ilpiccolo.it/cronaca/lintervista-licona-newyorchese-della-cucina-italiana-non-insegna-in-patria-jiaqb2or",
-          "https://www.ilpiccolo.it/cultura-e-spettacoli/lidia-bastianich-a-trieste-ho-vissuto-per-due-anni-in-un-campo-profughi-w2elpupr"
+          "https://www.oggi.it/cucina/notizie/2014/06/03/lidia-bastianich-il-mio-ritorno-a-casa-in-friuli/",
+          "https://www.pbs.org/video/lidia-celebrates-america-overcoming-the-odds-axtsgu/",
+          "https://www.wbur.org/onpoint/2023/12/22/italian-home-cooking-lidia-bastianich"
+        ],
+        [
+          "https://freshairarchive.org/segments/how-peasant-food-helped-chef-lidia-bastianich-achieve-her-american-dream",
+          "https://www.anvgd.it/lidia-bastianich-ricevuta-dal-sindaco-di-trieste-dipiazza/",
+          "https://www.pbs.org/video/flight-nfqs6l/",
+          "https://www.corriere.it/cook/news/21_marzo_19/lidia-bastianich-mia-mamma-julia-child-vi-racconto-segreti-mio-successo-392a5936-88a1-11eb-9214-48facb37773c.shtml"
         ],
         [
           "https://www.pbs.org/video/lidia-celebrates-america-overcoming-the-odds-axtsgu/",
@@ -733,6 +940,30 @@
             "en": "The headline attributes two years in a Trieste refugee camp to Bastianich; the accessible preview says she was a refugee in the city at age ten. The rest of the article is subscriber-only.",
             "sl": "Naslov Bastianich pripisuje dve leti v begunskem taborišču v Trstu; dostopni predogled pravi, da je bila pri desetih letih begunka v mestu. Preostanek članka je dostopen le naročnikom."
           }
+        },
+        {
+          "id": "lidia-fresh-air-2018",
+          "title": "How ‘Peasant Food’ Helped Chef Lidia Bastianich Achieve Her ‘American Dream’",
+          "url": "https://freshairarchive.org/segments/how-peasant-food-helped-chef-lidia-bastianich-achieve-her-american-dream",
+          "by": "Terry Gross · Fresh Air, WHYY",
+          "date": "7 maggio 2018",
+          "detail": {
+            "it": "Nella registrazione e nella trascrizione, cerca «great-aunt Nina». Bastianich racconta come ottennero il visto, chi li ospitò a Trieste e quanto tempo passò prima che il padre li raggiungesse. Colloca il ricongiungimento nel 1956.",
+            "en": "Search the transcript for “great-aunt Nina”. In the recording Bastianich explains how they got a visa, who took them in at Trieste and how long it took her father to join them. She dates their reunion to 1956.",
+            "sl": "V prepisu poiščite besede »great-aunt Nina«. Bastianich v posnetku pove, kako so dobili vizum, kdo jih je sprejel v Trstu in koliko časa je minilo, preden se jim je pridružil oče. Pove, da je bila družina spet skupaj leta 1956."
+          }
+        },
+        {
+          "id": "lidia-anvgd-2021",
+          "title": "Lidia Bastianich ricevuta dal Sindaco di Trieste Dipiazza",
+          "url": "https://www.anvgd.it/lidia-bastianich-ricevuta-dal-sindaco-di-trieste-dipiazza/",
+          "by": "ANVGD",
+          "date": "2021",
+          "detail": {
+            "it": "La cronaca della visita in municipio durante la Bancarella del 2021 indica il 1956 per il trasferimento a Trieste e attribuisce a Lidia nove anni.",
+            "en": "The account of the town hall visit during the 2021 Bancarella dates the move to Trieste to 1956 and gives Lidia’s age as nine.",
+            "sl": "Poročilo o obisku mestne hiše ob prireditvi Bancarella leta 2021 navaja, da se je Lidia v Trst preselila leta 1956, ko je bila stara devet let."
+          }
         }
       ],
       "extraRoutes": [
@@ -758,164 +989,15 @@
           "sl": "Intervju Deborah Becker, WBUR On Point · 22. december 2023 · 47:16"
         },
         "durationSeconds": 2836
+      },
+      "opening": {
+        "name": "Lidia Bastianich",
+        "text": {
+          "it": "ha nove anni quando, nel 1956, raggiunge Trieste con la madre Erminia e il fratello Franco. Per ottenere il visto hanno detto di voler visitare la prozia Nina, che li accoglie in casa. Il padre li raggiunge qualche settimana dopo. La famiglia vive poi per circa due anni nel campo profughi della Risiera di San Sabba.",
+          "en": "is nine when she reaches Trieste in 1956 with her mother Erminia and her brother Franco. To obtain a visa they have said they are going to visit Great-Aunt Nina, who welcomes them into her home. Their father joins them a few weeks later. The family later spends about two years in the refugee camp at the Risiera di San Sabba.",
+          "sl": "je stara devet let, ko leta 1956 z materjo Erminio in bratom Francom prispe v Trst. Da bi dobili vizum, so povedali, da gredo na obisk k prateti Nini. Ta jih sprejme v svoj dom. Čez nekaj tednov se jim pridruži še oče. Družina nato približno dve leti živi v begunskem taborišču v Rižarni pri Sveti Soboti."
+        }
       }
-    },
-    {
-      "id": "giulio-marongiu",
-      "years": "1946–2025",
-      "placeId": "pola",
-      "people": [
-        "giulio-marongiu"
-      ],
-      "title": {
-        "it": "Giulio Marongiu, da Pola a Fertilia e ritorno",
-        "en": "Giulio Marongiu, from Pula (Pola) to Fertilia and back",
-        "sl": "Giulio Marongiu, iz Pulja v Fertilio in nazaj"
-      },
-      "paragraphs": [
-        {
-          "it": "Giulio Marongiu aveva otto anni quando lasciò Pola. Nella testimonianza resa al Quirinale nel 2025 ricordò la traversata sulla Toscana e la prima sistemazione a Venezia, nella caserma Nazario Sauro. La famiglia raggiunse poi la Sardegna. Prima di avere casa a Fertilia visse nel vecchio ospedale di Alghero.",
-          "en": "Giulio Marongiu was eight when he left Pula (Pola). At the Quirinale in 2025 he recalled sailing on the Toscana and the family’s first shelter in Venice, in the Nazario Sauro barracks. They then travelled to Sardinia and lived in Alghero’s old hospital before getting a home in Fertilia.",
-          "sl": "Giulio Marongiu je bil star osem let, ko je zapustil Pulj. V pričevanju v Kvirinalu leta 2025 se je spomnil plovbe na ladji Toscana in prvega zatočišča v Benetkah, v vojašnici Nazario Sauro. Družina je nato odšla na Sardinijo. Preden je dobila dom v Fertilii, je živela v stari bolnišnici v Algheru."
-        },
-        {
-          "it": "Nel 2023 Marongiu tornò a Pola con il figlio Federico sul Klizia. Dal mare riconobbe l’Arena e l’arsenale dove aveva lavorato il padre. Il documentario di Igor Biddau «Rotta 230°» segue il ritorno e lo accosta alla traversata dei pescherecci che nel 1948 portarono altre famiglie a Fertilia.",
-          "en": "In 2023 Marongiu returned to Pula (Pola) with his son Federico on the Klizia. From the sea he recognised the Arena and the arsenal where his father had worked. Igor Biddau’s documentary “Rotta 230°” follows the return voyage and sets it alongside the 1948 crossing in which fishing boats brought other families to Fertilia.",
-          "sl": "Leta 2023 se je Marongiu s sinom Federicom na ladji Klizia vrnil v Pulj. Z morja je prepoznal Areno in arzenal, kjer je delal njegov oče. Dokumentarni film Igorja Biddaua »Rotta 230°« spremlja vrnitev in jo postavi ob plovbo ribiških ladij, ki so leta 1948 v Fertilio prepeljale druge družine."
-        }
-      ],
-      "paragraphSources": [
-        [
-          "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32"
-        ],
-        [
-          "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32",
-          "https://www.raiplay.it/programmi/rotta230ritornoallaterradeipadri"
-        ]
-      ],
-      "sources": [
-        {
-          "title": "Interventi nel Giorno del Ricordo 2025",
-          "url": "https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32",
-          "by": {
-            "it": "Presidenza della Repubblica",
-            "en": "Office of the President of the Republic",
-            "sl": "Urad predsednika Republike"
-          },
-          "detail": {
-            "it": "Testimonianza in prima persona di Giulio Marongiu, pp. 31–32 a stampa (PDF pp. 32–33). Racconta l’imbarco sulla Toscana, il passaggio a Venezia, la Sardegna, Alghero, Fertilia e il ritorno sul Klizia. La testimonianza non indica l’anno assoluto della partenza da Pola.",
-            "en": "Giulio Marongiu’s first-person testimony, printed pp. 31–32 (PDF pp. 32–33). It recounts boarding the Toscana, the stop in Venice, Sardinia, Alghero, Fertilia and the return aboard the Klizia. The testimony does not give the departure year from Pula (Pola).",
-            "sl": "Pričevanje Giulia Marongiua v prvi osebi, tiskani str. 31–32 (str. 32–33 v PDF-ju). Opisuje vkrcanje na ladjo Toscana, postanek v Benetkah, Sardinijo, Alghero, Fertilio in vrnitev z ladjo Klizia. Pričevanje ne navaja točnega leta odhoda iz Pulja."
-          },
-          "date": {
-            "it": "10 febbraio 2025",
-            "en": "10 February 2025",
-            "sl": "10. februar 2025"
-          }
-        },
-        {
-          "title": "Rotta 230, ritorno alla terra dei padri",
-          "by": "RaiPlay · Igor Biddau",
-          "date": "2024",
-          "url": "https://www.raiplay.it/programmi/rotta230ritornoallaterradeipadri",
-          "detail": {
-            "it": "Scheda e visione del documentario sul viaggio del Klizia.",
-            "en": "Programme page and streaming for the documentary about the Klizia voyage.",
-            "sl": "Predstavitev in ogled dokumentarnega filma o plovbi Klizie."
-          }
-        }
-      ],
-      "extraRoutes": [
-        {
-          "href": "studi/rotte/index.html#giulio-marongiu-pola-fertilia",
-          "title": {
-            "it": "La rotta di Giulio e il ritorno sul Klizia",
-            "en": "Giulio’s route and the return aboard the Klizia",
-            "sl": "Giuliova pot in vrnitev na ladji Klizia"
-          }
-        }
-      ]
-    },
-    {
-      "id": "sergio-endrigo",
-      "years": "1947–1969",
-      "placeId": "pola",
-      "people": [
-        "sergio-endrigo",
-        "claudio-bronzin"
-      ],
-      "title": {
-        "it": "Sergio Endrigo, i francobolli e la chitarra",
-        "en": "Sergio Endrigo, the stamps and the guitar",
-        "sl": "Sergio Endrigo, znamke in kitara"
-      },
-      "paragraphs": [
-        {
-          "it": "Sergio Endrigo aveva tredici anni quando partì da Pola con la madre nel febbraio 1947, secondo la biografia del Circolo Istria. Nel suo racconto autobiografico ricorda un’altra piccola partenza: prima di andare in collegio a Brindisi vendette i francobolli regalati da uno zio. Con il ricavato comprò una chitarra a Venezia.",
-          "en": "Sergio Endrigo was thirteen when he left Pula (Pola) with his mother in February 1947, according to the Circolo Istria biography. His own account recalls another departure. Before leaving for boarding school in Brindisi, he sold the stamps an uncle had given him and used the money to buy a guitar in Venice.",
-          "sl": "Po življenjepisu društva Circolo Istria je bil Sergio Endrigo star trinajst let, ko je februarja 1947 z materjo zapustil Pulj. V avtobiografskem zapisu se spominja še enega odhoda. Pred odhodom v internat v Brindisiju je prodal znamke, ki mu jih je podaril stric, in si z denarjem v Benetkah kupil kitaro."
-        },
-        {
-          "it": "L’anno della partenza divenne il titolo di una canzone. «1947» uscì nel 1969 sul lato B di «Sophia». Si può ascoltare la registrazione e tornare al ricordo autobiografico per seguire due momenti distinti: l’adolescenza dopo la partenza e il modo in cui Endrigo la rielaborò da adulto.",
-          "en": "The year of departure became the title of a song. “1947” came out in 1969 on the B-side of “Sophia”. The recording and the autobiographical account let us explore two moments: adolescence after leaving and the way Endrigo revisited those years as an adult.",
-          "sl": "Leto odhoda je postalo naslov pesmi. »1947« je leta 1969 izšla na drugi strani male plošče »Sophia«. Posnetek in avtobiografski zapis nam približata dve obdobji: mladost po odhodu in način, kako se je Endrigo k tistim letom vrnil kot odrasel."
-        }
-      ],
-      "paragraphSources": [
-        [
-          "https://www.sergioendrigo.it/biografia.htm",
-          "https://storage.circoloistria.com/eccellency/sergio-endrigo/"
-        ],
-        [
-          "https://www.sergioendrigo.it/biografia.htm",
-          "https://www.youtube.com/watch?v=6yC0HivmdMY"
-        ]
-      ],
-      "sources": [
-        {
-          "title": "Biografia · Sergio Endrigo",
-          "url": "https://www.sergioendrigo.it/biografia.htm",
-          "by": "Sergio Endrigo · sito ufficiale",
-          "date": "Memoria autobiografica pubblicata online",
-          "detail": {
-            "it": "La pagina autobiografica indica nascita a Pola il 15 giugno 1933 e nomina Romeo e Claudia. Non è un certificato anagrafico.",
-            "en": "The autobiographical page gives 15 June 1933 as the birth date in Pula and names Romeo and Claudia. It is not a civil certificate.",
-            "sl": "Avtobiografska stran navaja rojstvo v Pulju 15. junija 1933 ter imeni Romea in Claudio. Ne gre za matično listino."
-          }
-        },
-        {
-          "title": "Sergio Endrigo · Circolo Istria",
-          "url": "https://storage.circoloistria.com/eccellency/sergio-endrigo/",
-          "by": "Circolo Istria",
-          "date": "Voce biografica online",
-          "detail": {
-            "it": "La biografia del Circolo Istria colloca nel febbraio 1947 la partenza di Endrigo da Pola con la madre e indica Brindisi e Venezia come successive tappe. Non specifica il giorno.",
-            "en": "Circolo Istria’s biography dates Endrigo’s departure from Pula with his mother to February 1947 and names Brindisi and Venice as subsequent destinations. It does not specify the day.",
-            "sl": "Biografija Circolo Istria postavlja Endrigov odhod iz Pulja z materjo v februar 1947 ter navaja Brindisi in Benetke kot naslednji postaji. Dneva ne določa."
-          }
-        },
-        {
-          "title": "1947 · Sergio Endrigo · WM Italy",
-          "url": "https://www.youtube.com/watch?v=6yC0HivmdMY",
-          "by": "WM Italy · Fonit Cetra Spa",
-          "date": "℗ 1969 · pubblicato su YouTube nel 2017",
-          "detail": {
-            "it": "Scheda di distribuzione ufficiale: WM Italy indica il fonogramma Fonit Cetra Spa ℗ 1969. Il collegamento consente l’ascolto, non autorizza il riuso della registrazione.",
-            "en": "Official distribution entry: WM Italy identifies the Fonit Cetra Spa ℗ 1969 recording. The link allows listening, not reuse of the recording.",
-            "sl": "Uradni distribucijski zapis: WM Italy navaja fonogram Fonit Cetra Spa ℗ 1969. Povezava omogoča poslušanje, ne pa ponovne uporabe posnetka."
-          }
-        }
-      ],
-      "extraRoutes": [
-        {
-          "href": "studi/pola-in-un-disco/index.html#disco-e-memoria-pubblica",
-          "title": {
-            "it": "Ascolta «1947» e leggi la storia del disco",
-            "en": "Listen to “1947” and read the story of the record",
-            "sl": "Poslušajte »1947« in preberite zgodbo plošče"
-          }
-        }
-      ]
     },
     {
       "id": "gorizia-2023",
@@ -1297,6 +1379,11 @@
           "sl": "Prva selitev v Trst"
         },
         {
+          "it": "Due date per l’arrivo a Trieste",
+          "en": "Two dates for the arrival in Trieste",
+          "sl": "Dva datuma prihoda v Trst"
+        },
+        {
           "it": "La finestra e la fila per il cibo",
           "en": "The window and the food line",
           "sl": "Okno in vrsta za hrano"
@@ -1314,9 +1401,14 @@
           "sl": "Lidia Bastianich pripoveduje, da se je leta 1947 rodila v Pulju. Tega leta je bilo mesto pod zavezniško vojaško upravo v coni A Julijske krajine: mirovna pogodba, podpisana 10. februarja, je začela veljati 15. septembra; takrat se je zavezniška uprava končala in Pulj je prešel pod jugoslovansko upravo. V Lidijinih spominih dom starih staršev v Busolerju zaznamujejo živali, vrt, kruh iz skupne peči in fige, nabrane z drevesa."
         },
         {
-          "it": "Nelle interviste Lidia colloca nel 1956 il primo trasferimento: lei, la madre Erminia e il fratello Franco raggiunsero Trieste fingendosi turisti in visita a una zia. Nel 2014, al Piccolo, Lidia spiegò che la famiglia partì senza il padre perché, secondo il suo ricordo, le autorità jugoslave temevano che non tornasse nessuno; raccontò che lui fuggì di notte, entrò in Italia nei pressi di Muggia e si ricongiunse con loro. La famiglia chiese asilo e visse per oltre due anni nel campo profughi postbellico della Risiera di San Sabba. L’anteprima accessibile di un articolo del Piccolo del 2021 la descrive profuga a Trieste a dieci anni; il titolo parla di due anni in un campo profughi. Il testo è riservato agli abbonati, quindi non permette di verificare se si tratti della Risiera né di confrontare la durata con le fonti che parlano di oltre due anni. Un episodio di Finding Your Roots del 2020 trascrive invece da un documento del padre la data del 23 gennaio 1958 per l’arrivo dei figli a Trieste. La data contrasta con i ricordi di Lidia e con le interviste che collocano negli Stati Uniti il trasferimento del 1958.",
-          "en": "In interviews, Lidia dates the first move to 1956: she, her mother Erminia and brother Franco reached Trieste posing as tourists visiting an aunt. In her 2014 interview with Il Piccolo, she said the family left without their father because, in her recollection, Yugoslav authorities feared that none of them would return; she recalled that he escaped at night, entered Italy near Muggia and rejoined them. The family sought asylum and spent more than two years in the postwar refugee camp at the Risiera di San Sabba. The accessible preview of a 2021 Il Piccolo article describes her as a refugee in Trieste at age ten; its headline says she spent two years in a refugee camp. The subscriber-only text does not show whether it means the Risiera or allow a comparison with sources that say more than two years. A 2020 episode of Finding Your Roots instead transcribes 23 January 1958 from a document by her father as the date the children reached Trieste. This date differs from Lidia’s recollections and from interviews that place the 1958 move in the United States.",
-          "sl": "Lidia v intervjujih prvi odhod umešča v leto 1956: ona, mati Erminia in brat Franco so prišli v Trst, pretvarjajoč se, da so turisti na obisku pri teti. V intervjuju za Il Piccolo iz leta 2014 je povedala, da je družina odšla brez očeta, ker so se po njenem spominu jugoslovanske oblasti bale, da se nihče od njih ne bo vrnil; spomnila se je, da je oče ponoči pobegnil, v Italijo prišel v okolici Milj in se nato znova združil z njimi. Družina je zaprosila za azil in več kot dve leti živela v povojnem begunskem taborišču v Rižarni pri Sveti Soboti. Dostopni predogled članka Il Piccolo iz leta 2021 opisuje Lidio kot begunko v Trstu pri desetih letih; naslov govori o dveh letih v begunskem taborišču. Besedilo je dostopno le naročnikom, zato ni mogoče preveriti, ali gre za Rižarno, niti trajanja zanesljivo primerjati z viri, ki navajajo več kot dve leti. V epizodi oddaje Finding Your Roots iz leta 2020 je iz očetovega dokumenta prepisan datum 23. januar 1958 kot dan prihoda otrok v Trst. Ta datum se razlikuje od Lidijinih spominov in intervjujev, ki selitev leta 1958 umeščajo v Združene države."
+          "it": "Per ottenere il visto, Erminia disse che una parente di Trieste stava male. Potevano partire lei e i figli Franco e Lidia. Il padre doveva restare a Pola. Nell’intervista a Terry Gross, Lidia ricorda che la prozia Nina, che li ospitò a Trieste, le parve in buona salute. Due o tre settimane dopo arrivò anche il padre. Al Piccolo Lidia raccontò che era fuggito di notte ed era entrato in Italia vicino a Muggia. La famiglia chiese asilo e visse nel campo profughi della Risiera di San Sabba. Nel documentario della PBS e nell’intervista a WBUR, Lidia ricorda di avervi trascorso due anni.",
+          "en": "To obtain a visa, Erminia said that a relative in Trieste was ill. She and her children Franco and Lidia could travel. Their father had to stay in Pula. Speaking to Terry Gross, Lidia recalled that Great-Aunt Nina, who took them in, seemed perfectly well. Two or three weeks later their father joined them. Lidia told Il Piccolo that he had fled at night and crossed into Italy near Muggia. The family sought asylum and lived in the refugee camp at the Risiera di San Sabba. In the PBS documentary and her WBUR interview, Lidia recalls spending two years there.",
+          "sl": "Da bi dobila vizum, je Erminia povedala, da je sorodnica v Trstu zbolela. Odpotovali so lahko le ona in otroka, Franco in Lidia. Oče je moral ostati v Pulju. Lidia je novinarki Terry Gross povedala, da se ji je prateta Nina, ki jih je sprejela v Trstu, zdela zdrava. Čez dva ali tri tedne je prišel še oče. Za časnik Il Piccolo je Lidia povedala, da je pobegnil ponoči in pri Miljah prestopil mejo z Italijo. Družina je zaprosila za azil in živela v begunskem taborišču v Rižarni pri Sveti Soboti. V dokumentarnem filmu televizije PBS in v intervjuju za radio WBUR se Lidia spominja, da je tam preživela dve leti."
+        },
+        {
+          "it": "Quando arrivarono a Trieste? Lidia colloca il ricongiungimento nel 1956. Anche l’ANVGD indica quell’anno e precisa che Lidia aveva nove anni. Seguiamo qui questa ricostruzione. Nella puntata di Finding Your Roots del 2020, però, Lidia legge un documento del padre che data al 23 gennaio 1958 l’arrivo dei figli a Trieste. Il 1958 è anche l’anno in cui la famiglia si trasferì negli Stati Uniti. Le fonti disponibili non spiegano la differenza.",
+          "en": "When did they reach Trieste? Lidia dates the family reunion to 1956. The ANVGD gives the same year and says Lidia was nine. We follow this account here. Yet in a 2020 episode of Finding Your Roots, Lidia reads a document by her father that dates the children’s arrival in Trieste to 23 January 1958. The family also moved to the United States in 1958. The available sources do not explain the discrepancy.",
+          "sl": "Kdaj so prispeli v Trst? Po Lidijinem spominu se je družina znova zbrala leta 1956. Tudi združenje ANVGD navaja to leto in dodaja, da je bila Lidia stara devet let. Tu sledimo tej različici. Toda v oddaji Finding Your Roots leta 2020 Lidia prebere očetov dokument, ki kot datum prihoda otrok v Trst navaja 23. januar 1958. Leta 1958 se je družina preselila tudi v Združene države. Razpoložljivi viri ne pojasnijo tega razhajanja."
         },
         {
           "it": "Nel documentario PBS del 2021, tornata alla Risiera, Lidia indica una piccola finestra: era quella della stanza condivisa dalla famiglia. Ricorda le famiglie separate e messe in quarantena, la sala comune e la fila per ricevere il cibo. La storia istituzionale della Risiera distingue il Lager nazista in tempo di guerra dal successivo campo di raccolta per profughi, attivo dopo la Liberazione fino ai primi anni Sessanta: la permanenza dei Bastianich appartiene a questo secondo periodo.",
@@ -1337,12 +1429,17 @@
           "https://www.istra-istria.hr/en/region-of-istria/general-information/historic-review/historic-overview-more-details/"
         ],
         [
-          "https://www.corriere.it/cook/news/21_marzo_19/lidia-bastianich-mia-mamma-julia-child-vi-racconto-segreti-mio-successo-392a5936-88a1-11eb-9214-48facb37773c.shtml",
-          "https://www.oggi.it/cucina/notizie/2014/06/03/lidia-bastianich-il-mio-ritorno-a-casa-in-friuli/",
-          "https://www.pbs.org/video/flight-nfqs6l/",
-          "https://www.wbur.org/onpoint/2023/12/22/italian-home-cooking-lidia-bastianich",
+          "https://freshairarchive.org/segments/how-peasant-food-helped-chef-lidia-bastianich-achieve-her-american-dream",
           "https://www.ilpiccolo.it/cronaca/lintervista-licona-newyorchese-della-cucina-italiana-non-insegna-in-patria-jiaqb2or",
-          "https://www.ilpiccolo.it/cultura-e-spettacoli/lidia-bastianich-a-trieste-ho-vissuto-per-due-anni-in-un-campo-profughi-w2elpupr"
+          "https://www.oggi.it/cucina/notizie/2014/06/03/lidia-bastianich-il-mio-ritorno-a-casa-in-friuli/",
+          "https://www.pbs.org/video/lidia-celebrates-america-overcoming-the-odds-axtsgu/",
+          "https://www.wbur.org/onpoint/2023/12/22/italian-home-cooking-lidia-bastianich"
+        ],
+        [
+          "https://freshairarchive.org/segments/how-peasant-food-helped-chef-lidia-bastianich-achieve-her-american-dream",
+          "https://www.anvgd.it/lidia-bastianich-ricevuta-dal-sindaco-di-trieste-dipiazza/",
+          "https://www.pbs.org/video/flight-nfqs6l/",
+          "https://www.corriere.it/cook/news/21_marzo_19/lidia-bastianich-mia-mamma-julia-child-vi-racconto-segreti-mio-successo-392a5936-88a1-11eb-9214-48facb37773c.shtml"
         ],
         [
           "https://www.pbs.org/video/lidia-celebrates-america-overcoming-the-odds-axtsgu/",
@@ -1510,6 +1607,30 @@
             "it": "Il titolo attribuisce a Bastianich due anni in un campo profughi a Trieste; l’anteprima accessibile dice che era profuga in città a dieci anni. Il resto dell’articolo è riservato agli abbonati.",
             "en": "The headline attributes two years in a Trieste refugee camp to Bastianich; the accessible preview says she was a refugee in the city at age ten. The rest of the article is subscriber-only.",
             "sl": "Naslov Bastianich pripisuje dve leti v begunskem taborišču v Trstu; dostopni predogled pravi, da je bila pri desetih letih begunka v mestu. Preostanek članka je dostopen le naročnikom."
+          }
+        },
+        {
+          "id": "lidia-fresh-air-2018",
+          "title": "How ‘Peasant Food’ Helped Chef Lidia Bastianich Achieve Her ‘American Dream’",
+          "url": "https://freshairarchive.org/segments/how-peasant-food-helped-chef-lidia-bastianich-achieve-her-american-dream",
+          "by": "Terry Gross · Fresh Air, WHYY",
+          "date": "7 maggio 2018",
+          "detail": {
+            "it": "Nella registrazione e nella trascrizione, cerca «great-aunt Nina». Bastianich racconta come ottennero il visto, chi li ospitò a Trieste e quanto tempo passò prima che il padre li raggiungesse. Colloca il ricongiungimento nel 1956.",
+            "en": "Search the transcript for “great-aunt Nina”. In the recording Bastianich explains how they got a visa, who took them in at Trieste and how long it took her father to join them. She dates their reunion to 1956.",
+            "sl": "V prepisu poiščite besede »great-aunt Nina«. Bastianich v posnetku pove, kako so dobili vizum, kdo jih je sprejel v Trstu in koliko časa je minilo, preden se jim je pridružil oče. Pove, da je bila družina spet skupaj leta 1956."
+          }
+        },
+        {
+          "id": "lidia-anvgd-2021",
+          "title": "Lidia Bastianich ricevuta dal Sindaco di Trieste Dipiazza",
+          "url": "https://www.anvgd.it/lidia-bastianich-ricevuta-dal-sindaco-di-trieste-dipiazza/",
+          "by": "ANVGD",
+          "date": "2021",
+          "detail": {
+            "it": "La cronaca della visita in municipio durante la Bancarella del 2021 indica il 1956 per il trasferimento a Trieste e attribuisce a Lidia nove anni.",
+            "en": "The account of the town hall visit during the 2021 Bancarella dates the move to Trieste to 1956 and gives Lidia’s age as nine.",
+            "sl": "Poročilo o obisku mestne hiše ob prireditvi Bancarella leta 2021 navaja, da se je Lidia v Trst preselila leta 1956, ko je bila stara devet let."
           }
         }
       ],
