@@ -37,7 +37,12 @@
   const placeNames = placeFormatter(nameData);
   const originalItalian = nameData.italian ? placeFormatter(nameData.italian) : placeNames;
 
+  const brand = document.querySelector('meta[property="og:site_name"]')?.content || "Storie del confine orientale";
   function t(value, preserveNames=false) {
+    const result = translateValue(value, preserveNames);
+    return typeof result === "string" ? result.replace(/Tracce di confine/gu, brand) : result;
+  }
+  function translateValue(value, preserveNames=false) {
     if (typeof value !== "string") return value;
     if (!localised) return preserveNames ? value : placeNames(value);
     const text = norm(value);

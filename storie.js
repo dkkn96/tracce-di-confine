@@ -557,10 +557,12 @@ function readingCitationMarkup(kind,title,permalink,escape=escapeText,lang="it")
   const translate = value => lang === "it" ? value : window.atlasEdition?.t(value) || value;
   const label = kind === "story" ? "Cita questa storia" : "Cita questo studio";
   const url = escape(permalink);
+  const brand = {it:"Storie del confine orientale",en:"Stories from the Eastern Borderlands",sl:"Zgodbe z vzhodne meje"}[lang];
+  const openLabel = {it:"Apri la pagina",en:"Open the page",sl:"Odpri stran"}[lang];
   return `<details class="reading-detail reading-citation" data-reading-citation data-citation-kind="${kind}">
     <summary><span>${escape(translate(label))}</span></summary>
-    <div><p><cite data-citation-title>${escape(title)}</cite>. Tracce di confine.</p>
-    <p class="citation-permalink"><span>${escape(translate("Collegamento permanente"))}: </span><a data-citation-permalink translate="no" href="${url}">${url}</a></p>
+    <div><p><cite data-citation-title>${escape(title)}</cite>. ${escape(brand)}.</p>
+    <p class="citation-permalink"><span>${escape(translate("Collegamento permanente"))}: </span><a data-citation-permalink translate="no" href="${url}">${escape(openLabel)}</a></p>
     <button class="cite-action" type="button" data-reading-cite hidden>${escape(translate("Copia la citazione"))}</button><span class="citation-feedback" role="status" aria-live="polite"></span></div>
   </details>`;
 }

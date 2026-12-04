@@ -15663,7 +15663,7 @@ const researchDocuments = [
     "publishedOn": "2026-12-04",
     "record": {
       "title": "L’età di Fulvia e le parole della traversata",
-      "body": "Maria Grazia Ziberna riferisce di aver avuto conferma della data di nascita direttamente da Fulvia Mattioli. Il mese e l’anno, marzo 1932, permettono di ricostruire l’età di Fulvia nei due episodi. Aveva tredici anni all’interrogatorio e quattordici alla partenza. Il Piccolo nel 2022 e la Repubblica nel 2023 riportano le stesse parole di Fulvia sulla traversata. Le due pubblicazioni documentano la circolazione di una sola testimonianza.",
+      "body": "Nata nel marzo 1932, Fulvia aveva tredici anni quando fu interrogata nel maggio 1945 e quattordici quando lasciò Pola il 7 febbraio 1947. Il Piccolo nel 2022 e la Repubblica nel 2023 riportano le stesse parole di Fulvia sulla traversata. Le due pubblicazioni documentano la circolazione di una sola testimonianza.",
       "refs": [
         "ricerca-454e3285ed0af4"
       ]
@@ -18979,7 +18979,7 @@ const researchDocuments = [
       ]
     },
     "shareImage": {
-      "src": "assets/tomizza-1975-social.jpg",
+      "src": "assets/tomizza-portrait-1975.jpg",
       "alt": "Ritratto fotografico di Fulvio Tomizza pubblicato sulla rivista Epoca nel 1975."
     },
     "plateId": "studio-tomizza-e-materada"

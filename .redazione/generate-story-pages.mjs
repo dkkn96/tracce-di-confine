@@ -132,7 +132,7 @@ function documentFor(id, person) {
   if (person.plateId && !plate) throw new Error("Missing document for " + id + ": " + person.plateId);
   // build-editions typesets this card after localizing the heading and places.
   const genericCover = {src:`assets/biografie/${id}-it.jpg`, alt:person.name};
-  const bronzinCover = {src:"assets/claudio-bronzin-condivisione.jpg", alt:"Claudio Bronzin, da Pola a Firenze. Fotografia del cippo di Vergarolla a Pola nel 2016."};
+  const bronzinCover = {src:"assets/vergarolla-condivisione.jpg", alt:"Claudio Bronzin, da Pola a Firenze. Fotografia del cippo di Vergarolla a Pola nel 2016."};
   const share = person.shareImage || (isBronzin && bronzinCover) || (plate?.src?.startsWith("assets/") && plate.alt && plate) || genericCover;
   const image = new URL(share.src, rootAddress).href;
   const imageAlt = share.alt;

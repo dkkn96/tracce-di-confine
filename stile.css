@@ -1275,3 +1275,27 @@ p[id^="passo-"]:target {
 @media print{.atlas-search-form,.photo-recognition,.source-actions,.cite-action,.citation-feedback,.study-tools,.atlas-recent{display:none!important}}
 .app-load-error{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;max-width:60rem;margin:1rem auto;padding:.8rem;border:1px solid var(--line);border-left:4px solid var(--copper);border-radius:var(--radius);background:var(--sheet);color:var(--ink)}.app-load-error p{margin:0;flex:1 1 16rem}
 .reading-citation{margin-block:1rem 1.5rem}.reading-citation .citation-permalink{overflow-wrap:anywhere;word-break:break-word}.reading-citation .citation-feedback:empty{display:none}
+
+/* Put the four editorial choices before the full catalogue. */
+.people-opening{align-items:center;padding-block:clamp(1.3rem,4vw,4rem)}
+.opening-questions{counter-reset:topic}
+.opening-questions h2{font:650 .88rem/1.4 var(--sans);margin-bottom:.7rem}
+.opening-questions a{counter-increment:topic;gap:.9rem;padding:.8rem 0;align-items:baseline}
+.opening-questions a::before{content:counter(topic,decimal-leading-zero);color:var(--copper);font:500 .85rem/1.4 var(--mono)}
+.opening-questions .topic-copy{flex:1;min-width:0}
+.topic-copy strong{display:block;font:500 clamp(1.35rem,2vw,1.8rem)/1.14 var(--serif);letter-spacing:-.025em}
+.topic-copy small{display:block;margin-top:.25rem;color:var(--mute);font:400 .94rem/1.4 var(--sans)}
+.opening-questions a:is(:hover,:focus-visible) .topic-copy{text-decoration:none}
+.opening-questions a:is(:hover,:focus-visible) strong{text-decoration:underline;text-underline-offset:.18em}
+.archive-heading{border-top:1px solid var(--line);padding-top:1.4rem;margin:0 0 1rem;font-size:clamp(1.8rem,3vw,2.7rem)}
+@media(max-width:1180px){
+  .header-inner .brand-sub{display:block;order:1;flex:1 0 100%;max-width:none;margin:0 0 .25rem;padding:0;border:0;font-size:.86rem}
+  .header-inner .edition-switch{order:0;margin-left:auto}
+  .header-inner nav{order:2}
+}
+@media(min-width:781px) and (max-width:1180px){.header-inner nav{margin-left:0}}
+@media(max-width:760px){
+  .people-opening{gap:1.4rem;padding-bottom:1.4rem}
+  .opening-questions a{gap:.6rem}
+  .archive-heading{border-top:0;padding-top:0}
+}

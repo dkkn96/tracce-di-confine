@@ -14,7 +14,7 @@ from lxml import etree, html
 from PIL import Image
 from place_names import PlaceNames
 from site_paths import edition_pages
-from story_cards import localize_story_card
+from story_cards import localize_story_card, render_card
 
 SITE = Path(__file__).resolve().parents[1]
 NAMES = PlaceNames(SITE)
@@ -35,6 +35,19 @@ FOOTER = {
     'en':'This edition was translated from Italian with machine assistance. Quotations, original documents and recordings retain the language of the source.'}
 LABELS = {'it':'Lingua dell’edizione', 'sl':'Jezik izdaje', 'en':'Edition language'}
 COPY = [
+ ('Collegamento permanente:', 'Permanent link:', 'Trajna povezava:'),
+ ('Quattro percorsi per iniziare', 'Four starting points', 'Štiri izhodišča'),
+ ('Esplora l’archivio', 'Explore the archive', 'Raziščite arhiv'),
+ ('Dai ricordi dei bambini di Pola alle scelte di cittadinanza del 1947. Quattro percorsi tra testimonianze, fotografie e documenti del confine orientale.', 'From childhood memories of Pula to decisions about citizenship in 1947. Four paths through the testimonies, photographs and documents of the eastern borderlands.', 'Od otroških spominov na Pulj do odločitev o državljanstvu leta 1947. Štiri poti skozi pričevanja, fotografije in dokumente o vzhodni meji.'),
+ ('I bambini dell’esodo', 'Children of the exodus', 'Otroci eksodusa'),
+ ('Sette voci raccontano che cosa significò lasciare Pola.', 'Seven people recall leaving Pula as children.', 'Sedem ljudi se spominja, kako so kot otroci zapustili Pulj.'),
+ ('La strage di Vergarolla', 'The Vergarolla massacre', 'Pokol v Vergaroli'),
+ ('Pola, 18 agosto 1946. Le famiglie, i testimoni e i nomi delle vittime.', 'Pula, 18 August 1946. Families, witnesses and the names of the victims.', 'Pulj, 18. avgusta 1946. Družine, priče in imena žrtev.'),
+ ('Norma Cossetto', 'Norma Cossetto', 'Norma Cossetto'),
+ ('Le carte di una studentessa uccisa in Istria e la lettera della sorella Licia.', 'The papers of a student killed in Istria and a letter from her sister Licia.', 'Dokumenti študentke, umorjene v Istri, in pismo njene sestre Licie.'),
+ ('Il trattato di Parigi del 1947', 'The 1947 Treaty of Paris', 'Pariška mirovna pogodba leta 1947'),
+ ('Come l’articolo 19 incise sulla cittadinanza nelle famiglie dei territori ceduti.', 'How Article 19 affected citizenship within families in the ceded territories.', 'Kako je 19. člen vplival na državljanstvo članov družin na odstopljenih ozemljih.'),
+
  ('Storie del','Stories from the','Zgodbe z'),
  ('Luoghi, vicende e testimonianze dal 1800 a oggi.','Places, events and testimonies from 1800 to the present.','Kraji, dogodki in pričevanja od leta 1800 do danes.'),
  ('Scarica la bibliografia in formato RIS','Download the RIS bibliography','Prenesite bibliografijo RIS'),
@@ -43,6 +56,7 @@ COPY = [
  ('L’estratto in italiano','English translation','Slovenski prevod'),
  ('Famiglie e spostamenti','Families and migration','Družine in selitve'),('Lavoro e città','Work and cities','Delo in mesta'),('Leggere le fonti','Reading the sources','Branje virov'),('Tutti i percorsi di ricerca','All research guides','Vsi raziskovalni vodniki'),('Archivi e lingue','Archives and languages','Arhivi in jeziki'),('Migrazioni','Migration','Selitve'),('Navigazione e sanità','Shipping and public health','Plovba in javno zdravje'),('Il porto ungherese','The Hungarian port','Ogrsko pristanišče'),
  ('Fascicolo originale','Original issue','Izvirna številka'),('Confronta con il testo italiano','Compare with the Italian text','Primerjajte z italijanskim besedilom'),('Ingrandisci il documento','Magnify the document','Povečajte dokument'),('Storia del lavoro','Labour history','Zgodovina dela'),('Parole e documenti','Words and documents','Besede in dokumenti'),('Gazzetta Ufficiale · condizioni di riproduzione','Gazzetta Ufficiale · reproduction terms','Gazzetta Ufficiale · pogoji uporabe'),('Traduzione italiana','Italian translation','Italijanski prevod'),
+ ('. Storie del confine orientale.','. Stories from the Eastern Borderlands.','. Zgodbe z vzhodne meje.'),
  ('Percorsi di ricerca','Research guides','Raziskovalne poti'),('I confini nelle fonti','Borders in the sources','Meje v virih'),('Documenti e studi','Documents and scholarship','Dokumenti in študije'),('Luoghi e persone','Places and people','Kraji in ljudje'),('Altri percorsi di ricerca','More research guides','Druge raziskovalne poti'),('In questo percorso','In this guide','V tem vodniku'),('Indice del percorso','Guide contents','Kazalo vodnika'),('Cerca un nome in qualsiasi lingua','Find a place name in any language','Poiščite krajevno ime v katerem koli jeziku'),('Esplora il luogo','Explore this place','Raziščite kraj'),('Storia del luogo','History of this place','Zgodovina kraja'),('Storie sulla carta','Stories on the map','Zgodbe na zemljevidu'),('Toponomastica','Place names','Krajevna imena'),('Vai al contenuto','Skip to content','Preskoči na vsebino'),('Tracce di confine','Tracce di confine','Tracce di confine'),('Storie dal','Stories from the','Zgodbe z'),('confine orientale','eastern borderlands','vzhodne meje'),('Approfondisci negli studi','Explore the research guides','Več v raziskovalnih vodnikih'),('Atlante storico','Historical atlas','Zgodovinski atlas'),('dell’Adriatico orientale','of the eastern Adriatic','vzhodnega Jadrana'),('Leggere la fonte','Reading the source','Branje vira'),('Fonti e bibliografia dell’atlante','Atlas sources and bibliography','Viri in literatura atlasa'),('Apri la fonte','Open the source','Odprite vir'),('Atlante storico e documentario','Historical and documentary atlas','Zgodovinski in dokumentarni atlas'),
   ('e','and','in'),('Scegli una storia:','Choose a story:','Izberite zgodbo:'),('. Consulta anche:','. Also see:','. Oglejte si še:'),
   ('il dossier su Vergarolla','the dossier on Vergarolla','dosje o Vergarolli'),('la videoteca','the video library','videoteko'),('la guida alle fonti','the guide to sources','vodnik po virih')]
@@ -393,6 +407,13 @@ def social_image_metadata(url):
         return {"type": Image.MIME[image.format], "width": str(width), "height": str(height)}
 
 
+@lru_cache(maxsize=None)
+def edition_card(lang):
+    period = {'it':'Dal 1800 a oggi','en':'From 1800 to the present','sl':'Od leta 1800 do danes'}
+    render_card(SITE/f'assets/edizione-{lang}.jpg', SITE/'assets/fonts',
+                SITE_NAME[lang], SITE_SUBTITLE[lang], period[lang])
+
+
 def describe_social_image(doc):
     head = doc.find("head")
     image = head.find('meta[@property="og:image"]')
@@ -502,7 +523,7 @@ def localized(source,lang,page,base,table):
         if tag=='a' and 'data-citation-permalink' in node.attrib:
             target=canonical(lang,page)
             node.set('href',target)
-            node.text=target
+            node.text={'it':'Apri la pagina','en':'Open the page','sl':'Odpri stran'}[lang]
         if tag=='meta':
             field=node.get('property') or node.get('name')
             if field=='og:locale': node.set('content',{'it':'it_IT','en':'en_GB','sl':'sl_SI'}[lang])
@@ -555,6 +576,20 @@ def localized(source,lang,page,base,table):
         for node in doc.xpath('//meta[@property="og:title" or @name="twitter:title"]'):
             node.set('content', title)
     localize_story_card(doc, SITE, PUBLIC, lang, SITE_NAME[lang])
+    # Old social artwork carried the former title inside the bitmap.
+    general = ('assets/atlante-1800.jpg', 'assets/edizione-')
+    for prefix, alt_key in (('og', 'property'), ('twitter', 'name')):
+        image = head.find(f'meta[@{alt_key}="{prefix}:image"]')
+        if image is None or not image.get('content','').startswith(tuple(PUBLIC+p for p in general)):
+            continue
+        filename = f'assets/edizione-{lang}.jpg'
+        edition_card(lang)
+        image.set('content', PUBLIC+filename)
+        alt = head.find(f'meta[@{alt_key}="{prefix}:image:alt"]')
+        if alt is None:
+            alt = etree.SubElement(head,'meta',**{alt_key:prefix+':image:alt'})
+        alt.attrib.pop(SOURCE_VALUES,None)
+        alt.set('content', SITE_NAME[lang]+' · '+SITE_SUBTITLE[lang])
     describe_social_image(doc)
     for nav in doc.xpath('//header[contains(concat(" ",normalize-space(@class)," ")," masthead " )]//nav'):
         for anchor in nav.xpath('./a[contains(@href,"video/index.html")]'):

@@ -716,7 +716,8 @@ async function main() {
   await mkdir(OUT, { recursive: true });
   for (const lang of LANGS) {
     const target = path.join(OUT, `indice-${lang}.js`);
-    const payload = JSON.stringify({ lang, hits: indexes[lang], passages: passages[lang] });
+    const brand = {it:"Storie del confine orientale",en:"Stories from the Eastern Borderlands",sl:"Zgodbe z vzhodne meje"}[lang];
+    const payload = JSON.stringify({ lang, hits: indexes[lang], passages: passages[lang] }).replaceAll("Tracce di confine",brand);
     await writeFile(target, `window.TRACCE_SEARCH_INDEX = ${payload};\n`, "utf8");
     await rm(path.join(OUT, `indice-${lang}.json`), { force: true });
     const byKind = Object.fromEntries([...KINDS].map(kind => [kind, indexes[lang].filter(hit => hit.kind === kind).length]));
