@@ -5,7 +5,7 @@ const storyPlaceScales = {
   monfalcone:"golfo", capodistria:"golfo", isola:"golfo", gonars:"golfo", grado:"golfo", tomaj:"golfo", pirano:"golfo", bukovica:"golfo", merna:"golfo",
   "santa-croce-trieste":"golfo", "aurisina-nabrezina":"golfo", basovizza:"golfo", padriciano:"golfo",
   istria:"istria-quarnaro", pedena:"istria-quarnaro", lipa:"istria-quarnaro",
-  parenzo:"istria-quarnaro", beram:"istria-quarnaro", rovigno:"istria-quarnaro",
+  orsera:"istria-quarnaro", parenzo:"istria-quarnaro", beram:"istria-quarnaro", rovigno:"istria-quarnaro",
   seiane:"istria-quarnaro", susgnevizza:"istria-quarnaro",
   gimino:"istria-quarnaro", bergodaz:"istria-quarnaro",
   giurizzani:"istria-quarnaro", materada:"istria-quarnaro",

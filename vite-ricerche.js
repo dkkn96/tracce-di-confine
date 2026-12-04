@@ -233,7 +233,7 @@ const researchConnections = {
       "title": "Repertorio dei nomi dei luoghi"
     }
   ],
-  "luoghi/istria": [
+  "luoghi/orsera": [
     {
       "href": "studi/feste-prima-e-dopo-esodo/index.html#san-nicolo",
       "title": "San Nicolò"
@@ -247,12 +247,8 @@ const researchConnections = {
       "title": "Pasqua"
     },
     {
-      "href": "studi/nomi/index.html#istria",
+      "href": "studi/nomi/index.html#orsera",
       "title": "Repertorio dei nomi dei luoghi"
-    },
-    {
-      "href": "studi/lessico/index.html#foiba-foibe",
-      "title": "Foiba, foibe, «infoibati»: luogo, violenza, memoria"
     }
   ],
   "luoghi/trieste": [
@@ -519,6 +515,16 @@ const researchConnections = {
     {
       "href": "studi/bambini-esuli-di-pola/index.html",
       "title": "Bambini di Pola, figli dell’esodo"
+    }
+  ],
+  "luoghi/parenzo": [
+    {
+      "href": "studi/feste-prima-e-dopo-esodo/index.html#natale",
+      "title": "Natale"
+    },
+    {
+      "href": "studi/nomi/index.html#parenzo",
+      "title": "Repertorio dei nomi dei luoghi"
     }
   ],
   "luoghi/isola": [
@@ -2525,6 +2531,16 @@ const researchConnections = {
       "title": "Esodo e opzione: un processo e una procedura"
     }
   ],
+  "luoghi/istria": [
+    {
+      "href": "studi/nomi/index.html#istria",
+      "title": "Repertorio dei nomi dei luoghi"
+    },
+    {
+      "href": "studi/lessico/index.html#foiba-foibe",
+      "title": "Foiba, foibe, «infoibati»: luogo, violenza, memoria"
+    }
+  ],
   "luoghi/pedena": [
     {
       "href": "studi/nomi/index.html#pedena",
@@ -2540,12 +2556,6 @@ const researchConnections = {
   "luoghi/lipa": [
     {
       "href": "studi/nomi/index.html#lipa",
-      "title": "Repertorio dei nomi dei luoghi"
-    }
-  ],
-  "luoghi/parenzo": [
-    {
-      "href": "studi/nomi/index.html#parenzo",
       "title": "Repertorio dei nomi dei luoghi"
     }
   ],
@@ -2813,14 +2823,16 @@ const placeStudyGuides = {
       "href": "studi/lessico/index.html#regnicoli-pertinenza"
     }
   ],
-  "istria": [
+  "orsera": [
     {
       "title": "Le feste prima e dopo l’esodo",
       "href": "studi/feste-prima-e-dopo-esodo/index.html#natale"
-    },
+    }
+  ],
+  "parenzo": [
     {
-      "title": "Lessico del confine",
-      "href": "studi/lessico/index.html#foiba-foibe"
+      "title": "Le feste prima e dopo l’esodo",
+      "href": "studi/feste-prima-e-dopo-esodo/index.html#natale"
     }
   ],
   "isola": [
@@ -3194,6 +3206,12 @@ const placeStudyGuides = {
       "title": "Archivi in più lingue",
       "href": "studi/archivi/index.html#catasti-pisino-rovigno"
     }
+  ],
+  "istria": [
+    {
+      "title": "Lessico del confine",
+      "href": "studi/lessico/index.html#foiba-foibe"
+    }
   ]
 };
 const researchPlaceNames = {
@@ -3261,6 +3279,10 @@ const researchPlaceNames = {
     "Lipa",
     "Lippa",
     "Lippa di Elsane"
+  ],
+  "orsera": [
+    "Orsera",
+    "Vrsar"
   ],
   "parenzo": [
     "Parenzo",
@@ -14380,6 +14402,14 @@ const researchDocuments = [
     "origin": "Lipa/Lippa è una località del Carso liburnico; il punto cartografico indica il centro memoriale, non l’intero paese. Il Comune di Matulji conta 269 vittime per il massacro del 30 aprile 1944, mentre l’Ufficio del Presidente croato nel 2024 ne riporta 280. La discrepanza resta visibile come differenza tra fonti e non viene risolta qui.",
     "link": "Apri la fonte"
   },
+  "ricerca-849247c0edbacf": {
+    "title": "Vrsar",
+    "url": "https://www.geonames.org/3187145/vrsar.html",
+    "by": "GeoNames · 3187145",
+    "date": "",
+    "origin": "Coordinate dell’abitato utilizzate per la carta.",
+    "link": "Apri la fonte"
+  },
   "ricerca-7e7ec744bb911f": {
     "title": "La Città di Parenzo",
     "url": "https://www.porec.hr/it-it/o-gradu",
@@ -15802,8 +15832,9 @@ const researchDocuments = [
   },
   "anna-maria-crasti": {
     "name": "Anna Maria Crasti",
-    "placeId": "istria",
+    "placeId": "orsera",
     "otherPlaceIds": [
+      "parenzo",
       "trieste"
     ],
     "eraId": "esodo",
@@ -22216,6 +22247,24 @@ const researchDocuments = [
     people[id] = p;
   }
   for (const [id,place] of Object.entries({
+  "orsera": {
+    "region": "Istria occidentale",
+    "years": "1945–1947",
+    "intro": "A Orsera, la vigilia di Natale del 1945, nonna Anna tiene fra le ginocchia una grande terrina a rose e lavora il baccalà con un cucchiaio di legno. Anna Maria Crasti, nata nel 1941, ricorderà quella festa come l’ultimo Natale trascorso con tutta la famiglia nella casa di Orsera. Un anno dopo, racconta, suo padre è detenuto a Parenzo, dove subisce torture.",
+    "text": "Nel 1947 Anna Maria lascia l’Istria e raggiunge Trieste. Quando i genitori la rimandano per qualche settimana a Orsera dalle due nonne, Anna e Checca, pensano di rivederla presto. Ma le autorità jugoslave le negano il permesso di tornare a Trieste. I genitori e le nonne ripetono la domanda. Passa circa un anno prima che la bambina possa riabbracciare il padre e la madre.",
+    "name": "Orsera",
+    "refs": [
+      "ricerca-849247c0edbacf",
+      "ricerca-5a048d45216310",
+      "ricerca-e8e4e539618785"
+    ],
+    "links": [
+      [
+        "vite/anna-maria-crasti",
+        "Anna Maria Crasti"
+      ]
+    ]
+  },
   "seiane": {
     "region": "Ciceria, a nord-ovest di Fiume",
     "years": "1927–1928 · Le voci dei narratori",

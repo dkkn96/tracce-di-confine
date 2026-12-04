@@ -2178,8 +2178,9 @@
     {
       "id": "anna-maria-crasti",
       "name": "Anna Maria Crasti",
-      "placeId": "istria",
+      "placeId": "orsera",
       "otherPlaceIds": [
+        "parenzo",
         "trieste"
       ],
       "era": "esodo",

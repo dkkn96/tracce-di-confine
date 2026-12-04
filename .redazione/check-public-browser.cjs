@@ -82,24 +82,26 @@ const STORY_PLACE_SEARCH_COPY = {
     clear: 'Cancella',
     found: 'Luoghi trovati',
     noResults: 'Nessun luogo trovato. Prova un altro nome.',
-    names: { gorizia: /Gorizia/i, parenzo: /Parenzo/i, cerkno: /Circhina/i }
+    names: { orsera: /Orsera/i, gorizia: /Gorizia/i, parenzo: /Parenzo/i, cerkno: /Circhina/i }
   },
   en: {
     label: 'Find a place on the map',
     clear: 'Clear',
     found: 'Places found',
     noResults: 'No places found. Try another name.',
-    names: { gorizia: /Gorizia|Gorica/i, parenzo: /Parenzo|Poreč/i, cerkno: /Circhina|Cerkno/i }
+    names: { orsera: /Vrsar \/ Orsera/i, gorizia: /Gorizia|Gorica/i, parenzo: /Parenzo|Poreč/i, cerkno: /Circhina|Cerkno/i }
   },
   sl: {
     label: 'Poiščite kraj na zemljevidu',
     clear: 'Počisti',
     found: 'Najdeni kraji',
     noResults: 'Ni zadetkov. Poskusite z drugim imenom.',
-    names: { gorizia: /Gorica|Gorizia/i, parenzo: /Poreč|Parenzo/i, cerkno: /Cerkno/i }
+    names: { orsera: /Vrsar/i, gorizia: /Gorica|Gorizia/i, parenzo: /Poreč|Parenzo/i, cerkno: /Cerkno/i }
   }
 };
 const STORY_PLACE_SEARCH_CASES = [
+  { scale: 'istria-quarnaro', query: 'Vrsar', place: 'orsera' },
+  { scale: 'adriatico', query: 'Orsera', place: 'orsera' },
   { scale: 'istria-quarnaro', query: 'Görz', place: 'gorizia' },
   { scale: 'golfo', query: 'Porec', place: 'parenzo' },
   { scale: 'adriatico', query: 'Circhina', place: 'cerkno' },
@@ -514,6 +516,12 @@ async function checkResponsive(browser, lang) {
             ['#san-nicolo', '#natale', '#pasqua']);
           assert.equal(await page.locator('#san-nicolo .study-reading cite').count(), 1);
           assert.equal(await page.locator('#pasqua a.paragraph-citation').count(), 2);
+          for (const chapter of ['natale','pasqua']) {
+            const place = page.locator('#' + chapter + ' .study-people a').first();
+            assert.match(await place.getAttribute('href'), /(?:#luoghi\/orsera|luoghi\/orsera\/index\.html)$/);
+            assert.equal((await place.innerText()).trim(), {it:'Orsera', en:'Vrsar / Orsera', sl:'Vrsar'}[lang]);
+          }
+          assert.match(await page.locator('#san-nicolo .study-reading').innerText(), /Fiume\. La città smarrita/);
           if (process.env.ATLAS_PREVIEW_DIR && [375, 1440].includes(width)) {
             await page.screenshot({path:path.join(process.env.ATLAS_PREVIEW_DIR, 'feste-'+lang+'-'+width+'.png'),fullPage:true});
           }

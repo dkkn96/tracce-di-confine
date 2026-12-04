@@ -61,7 +61,7 @@
       ],
       "otherPlaceIds": [
         "fiume",
-        "istria",
+        "orsera",
         "trieste"
       ],
       "paragraphs": [
@@ -146,12 +146,13 @@
         "sl": "Božič"
       },
       "years": "1945–1946",
-      "placeId": "istria",
+      "placeId": "orsera",
       "people": [
         "anna-maria-crasti"
       ],
       "otherPlaceIds": [
-        "trieste"
+        "trieste",
+        "parenzo"
       ],
       "paragraphs": [
         {
@@ -187,7 +188,7 @@
         "sl": "Velika noč"
       },
       "years": "Orsera",
-      "placeId": "istria",
+      "placeId": "orsera",
       "people": [
         "anna-maria-crasti"
       ],

@@ -104,6 +104,7 @@ PLACE_LABELS.update({"tomaj":"Tomadio / Tomaj", "grado":"Grado / Gradež",
                      "giurizzani":"Giurizzani / Juricani",
                      "materada":"Matterada / Materada"})
 PLACE_LABELS.update({"buccari":"Buccari / Bakar", "volosca":"Volosca / Volosko", "zagabria":"Zagabria / Zagreb"})
+PLACE_LABELS["orsera"] = "Orsera"
 PLACE_LABELS["merna"] = "Merna"
 PLACE_LABELS["speter"] = "San Pietro al Natisone"
 PLACE_LABELS["wagna"] = "Wagna"

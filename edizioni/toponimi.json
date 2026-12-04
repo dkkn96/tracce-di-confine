@@ -960,6 +960,15 @@
         "San Pietro al Natisone",
         "Špeter"
       ]
+    },
+    {
+      "it": "Orsera",
+      "sl": "Vrsar",
+      "en": "Vrsar / Orsera",
+      "forms": [
+        "Orsera",
+        "Vrsar"
+      ]
     }
   ],
   "protected": [
@@ -1029,7 +1038,9 @@
     "Comune di Grado",
     "Laguna di Grado",
     "Grado Lagoon",
-    "»Boccavizza«"
+    "»Boccavizza«",
+    "Fiume. La città smarrita",
+    "Il Natale del 1945 a Orsera d’Istria"
   ],
   "phrases": {
     "it": {
