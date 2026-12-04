@@ -14,6 +14,7 @@ from lxml import etree, html
 from PIL import Image
 from place_names import PlaceNames
 from site_paths import edition_pages
+from story_cards import localize_story_card
 
 SITE = Path(__file__).resolve().parents[1]
 NAMES = PlaceNames(SITE)
@@ -458,6 +459,7 @@ def localized(source,lang,page,base,table):
         table = {**table, **{norm(row['it']): row[lang] for row in rows}}
     locbase=posixpath.join('' if lang=='it' else lang,base)
     posters=localized_posters(lang)
+    card = doc.xpath('//meta[@property="og:image" and contains(@content,"/assets/biografie/")]')
     for link in doc.xpath('//header//nav[@aria-label="Navigazione principale"]/a[@href]'):
         if urlsplit(link.get('href')).fragment == 'luoghi':
             link.set('href', relative('luoghi/index.html', base))
@@ -508,6 +510,8 @@ def localized(source,lang,page,base,table):
             elif field in {'og:image','twitter:image'} and node.get('content','').startswith(PUBLIC):
                 source_image=node.get('content')[len(PUBLIC):]
                 if source_image in posters: node.set('content',PUBLIC+posters[source_image])
+            elif field == 'og:image:alt' and card:
+                pass  # Derived below from the localized heading, including personal names.
             elif field in {'description','og:description','og:title','og:image:alt','twitter:title','twitter:description','twitter:image:alt'}:
                 node.set('content',render(node,'content',node.get('content','')))
         if tag=='a' and (target:=franja_link_targets(lang).get(node.get('href'))): node.set('href',target)
@@ -550,6 +554,7 @@ def localized(source,lang,page,base,table):
         doc.find('head/title').text = title
         for node in doc.xpath('//meta[@property="og:title" or @name="twitter:title"]'):
             node.set('content', title)
+    localize_story_card(doc, SITE, PUBLIC, lang, SITE_NAME[lang])
     describe_social_image(doc)
     for nav in doc.xpath('//header[contains(concat(" ",normalize-space(@class)," ")," masthead " )]//nav'):
         for anchor in nav.xpath('./a[contains(@href,"video/index.html")]'):

@@ -130,7 +130,8 @@ function documentFor(id, person) {
   const isBronzin = id === "claudio-bronzin";
   const plate = person.plateId && plates[person.plateId];
   if (person.plateId && !plate) throw new Error("Missing document for " + id + ": " + person.plateId);
-  const genericCover = {src:"assets/atlante-1800.jpg", alt:"La Riva di Spalato in un fotocromo di fine Ottocento. Photoglob Zürich, Library of Congress."};
+  // build-editions typesets this card after localizing the heading and places.
+  const genericCover = {src:`assets/biografie/${id}-it.jpg`, alt:person.name};
   const bronzinCover = {src:"assets/claudio-bronzin-condivisione.jpg", alt:"Claudio Bronzin, da Pola a Firenze. Fotografia del cippo di Vergarolla a Pola nel 2016."};
   const share = person.shareImage || (isBronzin && bronzinCover) || (plate?.src?.startsWith("assets/") && plate.alt && plate) || genericCover;
   const image = new URL(share.src, rootAddress).href;

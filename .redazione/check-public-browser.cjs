@@ -2307,6 +2307,28 @@ async function main() {
             return checkMetadata(page, lang, route, `${label} ${lang}`);
           });
         }
+        await check(`Dionis and Mattioli sharing images ${lang.toUpperCase()}`, async () => {
+          const prefix = lang === 'it' ? '/' : '/' + lang + '/';
+          for (const slug of ['erminia-dionis', 'fulvia-mattioli']) {
+            await open(page, prefix + 'persone/' + slug + '/index.html');
+            const image = await page.locator('meta[property="og:image"]').getAttribute('content');
+            const alt = await page.locator('meta[property="og:image:alt"]').getAttribute('content');
+            assert.ok(alt && !/Spalato|Split\b/i.test(alt));
+            if (slug === 'fulvia-mattioli') {
+              assert.equal(image, PUBLISHED_BASE + 'assets/fulvia-mattioli-1964.jpg');
+              continue;
+            }
+            assert.equal(image, PUBLISHED_BASE + 'assets/biografie/erminia-dionis-' + lang + '.jpg');
+            assert.ok(alt.includes('Erminia Dionis Bernobi') && alt.includes(lang === 'sl' ? 'Labinci' : 'Santa Domenica di Visinada'));
+            const size = await page.evaluate(async url => {
+              const preview = new Image();
+              preview.src = url;
+              await preview.decode();
+              return [preview.naturalWidth, preview.naturalHeight];
+            }, baseURL + '/' + image.slice(PUBLISHED_BASE.length));
+            assert.deepEqual(size, [1200, 630]);
+          }
+        });
         await check(`Static source links and attribution ${lang.toUpperCase()}`, async () => {
           await open(page, ROUTES[lang].reading);
           return checkReadingSources(page, lang);
