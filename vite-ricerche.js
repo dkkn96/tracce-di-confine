@@ -987,6 +987,12 @@ const researchConnections = {
       "title": "Fulvia Mattioli e la paura di non rivedere Pola"
     }
   ],
+  "vite/erminia-dionis": [
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#gorizia-2023",
+      "title": "Da un ricettario a un incontro a Gorizia"
+    }
+  ],
   "vite/rudolf-leban": [
     {
       "href": "studi/gorizia-buenos-aires/index.html#leban-registro-e-giornale",
@@ -15619,7 +15625,7 @@ const researchDocuments = [
       "trieste"
     ],
     "eraId": "esodo",
-    "years": "Dall’interrogatorio del 1945 all’intervista del 2022",
+    "years": "Nata nel 1932 · partenza da Pola nel 1947",
     "place": "Pola, Gorizia e Trieste",
     "headline": "Il mare di Pola e una fotografia di nozze",
     "teaser": "Fulvia Mattioli pianse per tutta la traversata. Mentre si allontanava da Pola era convinta che non l’avrebbe rivista. Molti anni dopo, da Gorizia, raccontò quante volte era riuscita a tornarci. Le mancavano soprattutto il mare e gli scogli.",
@@ -15640,7 +15646,7 @@ const researchDocuments = [
       },
       {
         "title": "Vergarolla e la partenza sul «Pola»",
-        "text": "Tra l’interrogatorio e la partenza c’è un’estate che Fulvia ricordava attraverso un particolare del suo costume da bagno. Il 18 agosto 1946 assistette da lontano all’esplosione sulla spiaggia di Vergarolla. Anche a quella distanza, racconta, lo spostamento d’aria le strappò le spalline. Le cugine che avevano gareggiato al mattino si salvarono. Il 7 febbraio 1947 Fulvia lasciò la città con i genitori e i fratelli Antonio e Gianfranco. Per andare da Pola a Trieste salirono sul piroscafo «Pola».",
+        "text": "Tra l’interrogatorio e la partenza c’è un’estate che Fulvia ricordava attraverso un particolare del suo costume da bagno. Il 18 agosto 1946 assistette da lontano all’esplosione sulla spiaggia di Vergarolla. Anche a quella distanza, racconta, lo spostamento d’aria le strappò le spalline. Le cugine che avevano gareggiato al mattino si salvarono. Il 7 febbraio 1947 Fulvia lasciò la città con i genitori e i fratelli Antonio e Gianfranco. Per andare da Pola a Trieste salirono sul piroscafo «Pola». Le mancava poco più di un mese ai quindici anni.",
         "refs": [
           "ricerca-7aeb45bf949d36"
         ]
@@ -15656,8 +15662,8 @@ const researchDocuments = [
     ],
     "publishedOn": "2026-12-04",
     "record": {
-      "title": "Le stesse parole a un anno di distanza",
-      "body": "Le parole di Fulvia sulla traversata compaiono nel 2022 sul Piccolo e nel 2023 su Repubblica. La coincidenza del testo permette di seguire la circolazione del racconto. Contiamo il ricordo una volta sola.",
+      "title": "L’età di Fulvia e le parole della traversata",
+      "body": "Il mese di nascita comunicato alla redazione, marzo 1932, permette di calcolare l’età alla partenza e di distinguere il viaggio del 1947 dall’interrogatorio del 1945. Le parole di Fulvia sulla traversata compaiono nel 2022 sul Piccolo e nel 2023 su Repubblica. La coincidenza del testo permette di seguire la circolazione del racconto. Contiamo il ricordo una volta sola.",
       "refs": [
         "ricerca-454e3285ed0af4"
       ]

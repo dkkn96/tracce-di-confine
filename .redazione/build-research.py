@@ -960,8 +960,11 @@ def build():
     chapter_titles = {(d["id"],c["id"]):line(c["title"]) for d in data for c in d.get("chapters",[])}
     for f in (SITE/"persone").glob("*/index.html"):
         from html import unescape
-        title = re.search(r'<title>(.*?) · Tracce di confine</title>',f.read_text(),re.S)
-        if title: names[f.parent.name] = unescape(title[1])
+        # Profiles outside the research catalog supply their name in the first heading.
+        # The document title also contains the translated site name and edition metadata.
+        heading = re.search(r'<h1\b[^>]*>([^<]+)</h1>', f.read_text())
+        if heading:
+            names.setdefault(f.parent.name, unescape(heading[1]).strip())
     sources, people, connections, names_by_place, illustrations = {}, {}, {}, {}, {}
     person_players = {}
     new_places = {}
