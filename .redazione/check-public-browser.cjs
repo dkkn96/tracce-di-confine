@@ -496,6 +496,7 @@ async function checkResponsive(browser, lang) {
       ['home', ROUTES[lang].home, true],
       ['study', ROUTES[lang].study, false],
       ['sport', ROUTES[lang].study.replace('bambini-esuli-di-pola', 'sport-esodo'), false],
+      ['holidays', ROUTES[lang].study.replace('bambini-esuli-di-pola', 'feste-prima-e-dopo-esodo'), false],
       ['interview', ROUTES[lang].study.replace('studi/bambini-esuli-di-pola', 'persone/abdon-pamich'), false],
       ['reading', ROUTES[lang].reading, false]
     ];
@@ -505,6 +506,18 @@ async function checkResponsive(browser, lang) {
       for (const [label, route, isHome] of routes) {
         await open(page, route);
         await mainReady(page, isHome);
+        if (label === 'holidays') {
+          const cover = page.locator('main .study-opening img');
+          await cover.evaluate(img => img.decode());
+          assert.equal(await page.locator('main .study-intro').count(), 2);
+          assert.deepEqual(await page.locator('.study-index a').evaluateAll(links => links.map(a => a.hash)),
+            ['#san-nicolo', '#natale', '#pasqua']);
+          assert.equal(await page.locator('#san-nicolo .study-reading cite').count(), 1);
+          assert.equal(await page.locator('#pasqua a.paragraph-citation').count(), 2);
+          if (process.env.ATLAS_PREVIEW_DIR && [375, 1440].includes(width)) {
+            await page.screenshot({path:path.join(process.env.ATLAS_PREVIEW_DIR, 'feste-'+lang+'-'+width+'.png'),fullPage:true});
+          }
+        }
         const layout = await page.evaluate(() => ({
           client: document.documentElement.clientWidth,
           scroll: Math.max(document.documentElement.scrollWidth, document.body.scrollWidth)

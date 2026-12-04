@@ -1,25 +1,269 @@
 "use strict";
 // Generated from edizioni/ricerche by .redazione/build-research.py.
 const researchConnections = {
-  "luoghi/isola": [
+  "luoghi/pola": [
     {
-      "href": "studi/sport-esodo/index.html#nino-benvenuti",
-      "title": "Nino Benvenuti, le tre colonne e lo scoglio"
+      "href": "studi/feste-prima-e-dopo-esodo/index.html#san-nicolo",
+      "title": "San Nicolò"
+    },
+    {
+      "href": "studi/pola-buenos-aires/index.html#la-lettrice",
+      "title": "Una lettrice scrive al giornale"
+    },
+    {
+      "href": "studi/pola-buenos-aires/index.html#incontro-a-buenos-aires",
+      "title": "Due case in via Orseolo"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#silvio-zulle",
+      "title": "Silvio Zulle, i libri di prima elementare"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#egea-haffner",
+      "title": "Egea Haffner, la bambina con la valigia"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#giulio-marongiu",
+      "title": "Giulio Marongiu, da Pola a Fertilia e ritorno"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#sergio-endrigo",
+      "title": "Sergio Endrigo, i francobolli e la chitarra"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#claudio-bronzin",
+      "title": "Claudio Bronzin, dal pontile al banco di Firenze"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#lidia-bastianich",
+      "title": "Lidia Bastianich e la finestra del campo profughi"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#fulvia-mattioli",
+      "title": "Fulvia Mattioli e la paura di non rivedere Pola"
+    },
+    {
+      "href": "studi/rotte/index.html#giulio-marongiu-pola-fertilia",
+      "title": "Da Pola a Fertilia, il ritorno sul Klizia"
+    },
+    {
+      "href": "studi/rotte/index.html#fertilia-case-officine-e-terra",
+      "title": "Case, officine e campi a Fertilia"
+    },
+    {
+      "href": "studi/pola-tempio-augusto-dopoguerra/index.html#pola-tempio-augusto-dopoguerra",
+      "title": "Uno scalpellino, un rilevatore e i disegni di una porta"
+    },
+    {
+      "href": "studi/tabacco-adriatico/index.html#pola-1920",
+      "title": "Pola: una fabbrica statale e la chiusura del 1947"
+    },
+    {
+      "href": "studi/tabacco-adriatico/index.html#trasferimenti-italia",
+      "title": "Dalle manifatture istriane alle fabbriche italiane"
+    },
+    {
+      "href": "studi/pola-fotografie-di-scuola/index.html#due-classi",
+      "title": "Due classi alla scuola Giusti"
+    },
+    {
+      "href": "studi/pola-fotografie-di-scuola/index.html#pra-pissacia",
+      "title": "Prà Pissacia e la macina"
+    },
+    {
+      "href": "studi/pola-fotografie-di-scuola/index.html#orsera-esodo",
+      "title": "Orsera, l’imbarco e la Sardegna"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#pola-infanzia",
+      "title": "Nato a Pola, ricordato da un compagno"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#anno-che-diventa-titolo",
+      "title": "La partenza da Pola nel febbraio 1947"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#disco-e-memoria-pubblica",
+      "title": "Il ritorno, il 45 giri e la memoria pubblica di Pola"
+    },
+    {
+      "href": "studi/pola-in-un-disco/index.html#ascoltare-1947",
+      "title": "Ascoltare «1947» dalla banchina di Pola"
+    },
+    {
+      "href": "studi/rom-sinti-confine/index.html#circolari-e-confino-1937-1938",
+      "title": "Le circolari e il confino"
+    },
+    {
+      "href": "studi/versi-memorie-disegni/index.html#pola-citta-porto",
+      "title": "Una città d’infanzia, un porto ricordato"
+    },
+    {
+      "href": "studi/confronti/index.html#bronzin",
+      "title": "Quando partì la famiglia Bronzin?"
+    },
+    {
+      "href": "studi/confronti/index.html#micheletti",
+      "title": "Tre date per una medaglia"
+    },
+    {
+      "href": "studi/trattati/index.html#parigi",
+      "title": "L’opzione dentro una famiglia"
+    },
+    {
+      "href": "studi/nomi/index.html#pola",
+      "title": "Repertorio dei nomi dei luoghi"
+    },
+    {
+      "href": "studi/lessico/index.html#esodo-opzione",
+      "title": "Esodo e opzione: un processo e una procedura"
+    }
+  ],
+  "luoghi/fiume": [
+    {
+      "href": "studi/feste-prima-e-dopo-esodo/index.html#san-nicolo",
+      "title": "San Nicolò"
+    },
+    {
+      "href": "studi/sport-esodo/index.html#abdon-pamich",
+      "title": "Abdon Pamich racconta la partenza al microfono di Fiume"
+    },
+    {
+      "href": "studi/sport-esodo/index.html#orlando-sirola",
+      "title": "Orlando Sirola e l’avversario della finale di Venezia"
     },
     {
       "href": "studi/sport-esodo/index.html#due-citta",
       "title": "Perché il 1947 ha un significato diverso a Isola e a Fiume"
     },
     {
-      "href": "studi/isola-marija-stibilj/index.html#la-za-cimbia-il-turno",
-      "title": "Il reparto, i carichi, i turni"
+      "href": "studi/rotte/index.html#da-udine-a-bonegilla",
+      "title": "La Neptunia da Genova a Melbourne"
     },
     {
-      "href": "studi/nomi/index.html#isola",
+      "href": "studi/operai-in-jugoslavia/index.html#bellobarbich-percorso-distinto",
+      "title": "Bellobarbich: un altro stabilimento, un altro carcere"
+    },
+    {
+      "href": "studi/corso-9/index.html#le-vetrine",
+      "title": "Le vetrine sul Corso, l’albergo sul retro"
+    },
+    {
+      "href": "studi/corso-9/index.html#raccontare-esodo",
+      "title": "Il negozio dei Papetti e l’esodo da Fiume"
+    },
+    {
+      "href": "studi/corso-9/index.html#dietro-le-vetrine",
+      "title": "Dietro le vetrine, una pianta del 1928"
+    },
+    {
+      "href": "studi/corso-9/index.html#due-annuari",
+      "title": "Due registri per lo stesso civico"
+    },
+    {
+      "href": "studi/corso-9/index.html#la-famiglia",
+      "title": "La parola che Franco riconosceva"
+    },
+    {
+      "href": "studi/corso-9/index.html#la-libreria",
+      "title": "Una libraia apre le porte"
+    },
+    {
+      "href": "studi/corso-9/index.html#sulle-carte",
+      "title": "Ritrovare il Corso su due carte"
+    },
+    {
+      "href": "studi/porti/index.html#lo-splendido",
+      "title": "Lo Splendido, dal cantiere di Fiume al porto di Trieste"
+    },
+    {
+      "href": "studi/budapest/index.html#chi-governava-fiume",
+      "title": "Chi governava la città e il porto?"
+    },
+    {
+      "href": "studi/budapest/index.html#binari-merci-e-assemblee",
+      "title": "Dai vagoni ai moli, dai moli all’assemblea"
+    },
+    {
+      "href": "studi/budapest/index.html#un-ritratto-in-via-sant-andrea",
+      "title": "Due sposi in via St. Andrea"
+    },
+    {
+      "href": "studi/voci-istriane/index.html#fogli-di-famiglia",
+      "title": "Chi scrive quando la storia la racconta il padre?"
+    },
+    {
+      "href": "studi/fiume-1813/index.html#il-dispaccio",
+      "title": "Il nome che manca nel dispaccio"
+    },
+    {
+      "href": "studi/fiume-1813/index.html#richieste-e-riconoscimento",
+      "title": "Le richieste e il riconoscimento della città"
+    },
+    {
+      "href": "studi/fiume-1813/index.html#stampa-e-memoria",
+      "title": "Dalla prima cronaca alla leggenda del museo"
+    },
+    {
+      "href": "studi/persecuzioni/index.html#fiume-liste-lavoro",
+      "title": "Fiume: famiglie, mestieri e liste"
+    },
+    {
+      "href": "studi/persecuzioni/index.html#maurizio-e-armida-halpern",
+      "title": "Maurizio e Armida Halpern, una famiglia nelle carte di Fiume"
+    },
+    {
+      "href": "studi/versi-memorie-disegni/index.html#laura-marchig-ricettario-schmarrn",
+      "title": "I fogli di ricette di casa Marchig a Fiume"
+    },
+    {
+      "href": "studi/confronti/index.html#arresto-halpern",
+      "title": "18 o 20 marzo? La data dell’arresto degli Halpern"
+    },
+    {
+      "href": "studi/trattati/index.html#rapallo",
+      "title": "Fiume e Zara sotto lo stesso trattato"
+    },
+    {
+      "href": "studi/archivi/index.html#fiume-registri-giornali",
+      "title": "Fiume nei registri e nei giornali"
+    },
+    {
+      "href": "studi/nomi/index.html#fiume",
       "title": "Repertorio dei nomi dei luoghi"
     }
   ],
+  "luoghi/istria": [
+    {
+      "href": "studi/feste-prima-e-dopo-esodo/index.html#san-nicolo",
+      "title": "San Nicolò"
+    },
+    {
+      "href": "studi/feste-prima-e-dopo-esodo/index.html#natale",
+      "title": "Natale"
+    },
+    {
+      "href": "studi/feste-prima-e-dopo-esodo/index.html#pasqua",
+      "title": "Pasqua"
+    },
+    {
+      "href": "studi/nomi/index.html#istria",
+      "title": "Repertorio dei nomi dei luoghi"
+    },
+    {
+      "href": "studi/lessico/index.html#foiba-foibe",
+      "title": "Foiba, foibe, «infoibati»: luogo, violenza, memoria"
+    }
+  ],
   "luoghi/trieste": [
+    {
+      "href": "studi/feste-prima-e-dopo-esodo/index.html#san-nicolo",
+      "title": "San Nicolò"
+    },
+    {
+      "href": "studi/feste-prima-e-dopo-esodo/index.html#natale",
+      "title": "Natale"
+    },
     {
       "href": "studi/sport-esodo/index.html#nino-benvenuti",
       "title": "Nino Benvenuti, le tre colonne e lo scoglio"
@@ -245,6 +489,56 @@ const researchConnections = {
       "title": "Zone A e B: stessa lettera, diverso ordinamento"
     }
   ],
+  "vite/egea-haffner": [
+    {
+      "href": "studi/feste-prima-e-dopo-esodo/index.html#san-nicolo",
+      "title": "San Nicolò"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#egea-haffner",
+      "title": "Egea Haffner, la bambina con la valigia"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html#gorizia-2023",
+      "title": "Da un ricettario a un incontro a Gorizia"
+    }
+  ],
+  "vite/anna-maria-crasti": [
+    {
+      "href": "studi/feste-prima-e-dopo-esodo/index.html#san-nicolo",
+      "title": "San Nicolò"
+    },
+    {
+      "href": "studi/feste-prima-e-dopo-esodo/index.html#natale",
+      "title": "Natale"
+    },
+    {
+      "href": "studi/feste-prima-e-dopo-esodo/index.html#pasqua",
+      "title": "Pasqua"
+    },
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html",
+      "title": "Bambini di Pola, figli dell’esodo"
+    }
+  ],
+  "luoghi/isola": [
+    {
+      "href": "studi/sport-esodo/index.html#nino-benvenuti",
+      "title": "Nino Benvenuti, le tre colonne e lo scoglio"
+    },
+    {
+      "href": "studi/sport-esodo/index.html#due-citta",
+      "title": "Perché il 1947 ha un significato diverso a Isola e a Fiume"
+    },
+    {
+      "href": "studi/isola-marija-stibilj/index.html#la-za-cimbia-il-turno",
+      "title": "Il reparto, i carichi, i turni"
+    },
+    {
+      "href": "studi/nomi/index.html#isola",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
   "vite/nino-benvenuti": [
     {
       "href": "studi/sport-esodo/index.html#nino-benvenuti",
@@ -253,116 +547,6 @@ const researchConnections = {
     {
       "href": "studi/sport-esodo/index.html#due-citta",
       "title": "Perché il 1947 ha un significato diverso a Isola e a Fiume"
-    }
-  ],
-  "luoghi/fiume": [
-    {
-      "href": "studi/sport-esodo/index.html#abdon-pamich",
-      "title": "Abdon Pamich racconta la partenza al microfono di Fiume"
-    },
-    {
-      "href": "studi/sport-esodo/index.html#orlando-sirola",
-      "title": "Orlando Sirola e l’avversario della finale di Venezia"
-    },
-    {
-      "href": "studi/sport-esodo/index.html#due-citta",
-      "title": "Perché il 1947 ha un significato diverso a Isola e a Fiume"
-    },
-    {
-      "href": "studi/rotte/index.html#da-udine-a-bonegilla",
-      "title": "La Neptunia da Genova a Melbourne"
-    },
-    {
-      "href": "studi/operai-in-jugoslavia/index.html#bellobarbich-percorso-distinto",
-      "title": "Bellobarbich: un altro stabilimento, un altro carcere"
-    },
-    {
-      "href": "studi/corso-9/index.html#le-vetrine",
-      "title": "Le vetrine sul Corso, l’albergo sul retro"
-    },
-    {
-      "href": "studi/corso-9/index.html#raccontare-esodo",
-      "title": "Il negozio dei Papetti e l’esodo da Fiume"
-    },
-    {
-      "href": "studi/corso-9/index.html#dietro-le-vetrine",
-      "title": "Dietro le vetrine, una pianta del 1928"
-    },
-    {
-      "href": "studi/corso-9/index.html#due-annuari",
-      "title": "Due registri per lo stesso civico"
-    },
-    {
-      "href": "studi/corso-9/index.html#la-famiglia",
-      "title": "La parola che Franco riconosceva"
-    },
-    {
-      "href": "studi/corso-9/index.html#la-libreria",
-      "title": "Una libraia apre le porte"
-    },
-    {
-      "href": "studi/corso-9/index.html#sulle-carte",
-      "title": "Ritrovare il Corso su due carte"
-    },
-    {
-      "href": "studi/porti/index.html#lo-splendido",
-      "title": "Lo Splendido, dal cantiere di Fiume al porto di Trieste"
-    },
-    {
-      "href": "studi/budapest/index.html#chi-governava-fiume",
-      "title": "Chi governava la città e il porto?"
-    },
-    {
-      "href": "studi/budapest/index.html#binari-merci-e-assemblee",
-      "title": "Dai vagoni ai moli, dai moli all’assemblea"
-    },
-    {
-      "href": "studi/budapest/index.html#un-ritratto-in-via-sant-andrea",
-      "title": "Due sposi in via St. Andrea"
-    },
-    {
-      "href": "studi/voci-istriane/index.html#fogli-di-famiglia",
-      "title": "Chi scrive quando la storia la racconta il padre?"
-    },
-    {
-      "href": "studi/fiume-1813/index.html#il-dispaccio",
-      "title": "Il nome che manca nel dispaccio"
-    },
-    {
-      "href": "studi/fiume-1813/index.html#richieste-e-riconoscimento",
-      "title": "Le richieste e il riconoscimento della città"
-    },
-    {
-      "href": "studi/fiume-1813/index.html#stampa-e-memoria",
-      "title": "Dalla prima cronaca alla leggenda del museo"
-    },
-    {
-      "href": "studi/persecuzioni/index.html#fiume-liste-lavoro",
-      "title": "Fiume: famiglie, mestieri e liste"
-    },
-    {
-      "href": "studi/persecuzioni/index.html#maurizio-e-armida-halpern",
-      "title": "Maurizio e Armida Halpern, una famiglia nelle carte di Fiume"
-    },
-    {
-      "href": "studi/versi-memorie-disegni/index.html#laura-marchig-ricettario-schmarrn",
-      "title": "I fogli di ricette di casa Marchig a Fiume"
-    },
-    {
-      "href": "studi/confronti/index.html#arresto-halpern",
-      "title": "18 o 20 marzo? La data dell’arresto degli Halpern"
-    },
-    {
-      "href": "studi/trattati/index.html#rapallo",
-      "title": "Fiume e Zara sotto lo stesso trattato"
-    },
-    {
-      "href": "studi/archivi/index.html#fiume-registri-giornali",
-      "title": "Fiume nei registri e nei giornali"
-    },
-    {
-      "href": "studi/nomi/index.html#fiume",
-      "title": "Repertorio dei nomi dei luoghi"
     }
   ],
   "vite/abdon-pamich": [
@@ -761,120 +945,6 @@ const researchConnections = {
       "title": "Due luoghi, un trasferimento"
     }
   ],
-  "luoghi/pola": [
-    {
-      "href": "studi/pola-buenos-aires/index.html#la-lettrice",
-      "title": "Una lettrice scrive al giornale"
-    },
-    {
-      "href": "studi/pola-buenos-aires/index.html#incontro-a-buenos-aires",
-      "title": "Due case in via Orseolo"
-    },
-    {
-      "href": "studi/bambini-esuli-di-pola/index.html#silvio-zulle",
-      "title": "Silvio Zulle, i libri di prima elementare"
-    },
-    {
-      "href": "studi/bambini-esuli-di-pola/index.html#egea-haffner",
-      "title": "Egea Haffner, la bambina con la valigia"
-    },
-    {
-      "href": "studi/bambini-esuli-di-pola/index.html#giulio-marongiu",
-      "title": "Giulio Marongiu, da Pola a Fertilia e ritorno"
-    },
-    {
-      "href": "studi/bambini-esuli-di-pola/index.html#sergio-endrigo",
-      "title": "Sergio Endrigo, i francobolli e la chitarra"
-    },
-    {
-      "href": "studi/bambini-esuli-di-pola/index.html#claudio-bronzin",
-      "title": "Claudio Bronzin, dal pontile al banco di Firenze"
-    },
-    {
-      "href": "studi/bambini-esuli-di-pola/index.html#lidia-bastianich",
-      "title": "Lidia Bastianich e la finestra del campo profughi"
-    },
-    {
-      "href": "studi/bambini-esuli-di-pola/index.html#fulvia-mattioli",
-      "title": "Fulvia Mattioli e la paura di non rivedere Pola"
-    },
-    {
-      "href": "studi/rotte/index.html#giulio-marongiu-pola-fertilia",
-      "title": "Da Pola a Fertilia, il ritorno sul Klizia"
-    },
-    {
-      "href": "studi/rotte/index.html#fertilia-case-officine-e-terra",
-      "title": "Case, officine e campi a Fertilia"
-    },
-    {
-      "href": "studi/pola-tempio-augusto-dopoguerra/index.html#pola-tempio-augusto-dopoguerra",
-      "title": "Uno scalpellino, un rilevatore e i disegni di una porta"
-    },
-    {
-      "href": "studi/tabacco-adriatico/index.html#pola-1920",
-      "title": "Pola: una fabbrica statale e la chiusura del 1947"
-    },
-    {
-      "href": "studi/tabacco-adriatico/index.html#trasferimenti-italia",
-      "title": "Dalle manifatture istriane alle fabbriche italiane"
-    },
-    {
-      "href": "studi/pola-fotografie-di-scuola/index.html#due-classi",
-      "title": "Due classi alla scuola Giusti"
-    },
-    {
-      "href": "studi/pola-fotografie-di-scuola/index.html#pra-pissacia",
-      "title": "Prà Pissacia e la macina"
-    },
-    {
-      "href": "studi/pola-fotografie-di-scuola/index.html#orsera-esodo",
-      "title": "Orsera, l’imbarco e la Sardegna"
-    },
-    {
-      "href": "studi/pola-in-un-disco/index.html#pola-infanzia",
-      "title": "Nato a Pola, ricordato da un compagno"
-    },
-    {
-      "href": "studi/pola-in-un-disco/index.html#anno-che-diventa-titolo",
-      "title": "La partenza da Pola nel febbraio 1947"
-    },
-    {
-      "href": "studi/pola-in-un-disco/index.html#disco-e-memoria-pubblica",
-      "title": "Il ritorno, il 45 giri e la memoria pubblica di Pola"
-    },
-    {
-      "href": "studi/pola-in-un-disco/index.html#ascoltare-1947",
-      "title": "Ascoltare «1947» dalla banchina di Pola"
-    },
-    {
-      "href": "studi/rom-sinti-confine/index.html#circolari-e-confino-1937-1938",
-      "title": "Le circolari e il confino"
-    },
-    {
-      "href": "studi/versi-memorie-disegni/index.html#pola-citta-porto",
-      "title": "Una città d’infanzia, un porto ricordato"
-    },
-    {
-      "href": "studi/confronti/index.html#bronzin",
-      "title": "Quando partì la famiglia Bronzin?"
-    },
-    {
-      "href": "studi/confronti/index.html#micheletti",
-      "title": "Tre date per una medaglia"
-    },
-    {
-      "href": "studi/trattati/index.html#parigi",
-      "title": "L’opzione dentro una famiglia"
-    },
-    {
-      "href": "studi/nomi/index.html#pola",
-      "title": "Repertorio dei nomi dei luoghi"
-    },
-    {
-      "href": "studi/lessico/index.html#esodo-opzione",
-      "title": "Esodo e opzione: un processo e una procedura"
-    }
-  ],
   "vite/anita-franceschini-grossi": [
     {
       "href": "studi/pola-buenos-aires/index.html#la-lettrice",
@@ -883,12 +953,6 @@ const researchConnections = {
     {
       "href": "studi/pola-buenos-aires/index.html#incontro-a-buenos-aires",
       "title": "Due case in via Orseolo"
-    }
-  ],
-  "vite/anna-maria-crasti": [
-    {
-      "href": "studi/bambini-esuli-di-pola/index.html",
-      "title": "Bambini di Pola, figli dell’esodo"
     }
   ],
   "vite/silvio-zulle": [
@@ -903,16 +967,6 @@ const researchConnections = {
     {
       "href": "studi/lessico/index.html#esodo-opzione",
       "title": "Esodo e opzione: un processo e una procedura"
-    }
-  ],
-  "vite/egea-haffner": [
-    {
-      "href": "studi/bambini-esuli-di-pola/index.html#egea-haffner",
-      "title": "Egea Haffner, la bambina con la valigia"
-    },
-    {
-      "href": "studi/bambini-esuli-di-pola/index.html#gorizia-2023",
-      "title": "Da un ricettario a un incontro a Gorizia"
     }
   ],
   "vite/giulio-marongiu": [
@@ -2471,16 +2525,6 @@ const researchConnections = {
       "title": "Esodo e opzione: un processo e una procedura"
     }
   ],
-  "luoghi/istria": [
-    {
-      "href": "studi/nomi/index.html#istria",
-      "title": "Repertorio dei nomi dei luoghi"
-    },
-    {
-      "href": "studi/lessico/index.html#foiba-foibe",
-      "title": "Foiba, foibe, «infoibati»: luogo, violenza, memoria"
-    }
-  ],
   "luoghi/pedena": [
     {
       "href": "studi/nomi/index.html#pedena",
@@ -2543,17 +2587,123 @@ const researchConnections = {
   ]
 };
 const placeStudyGuides = {
-  "isola": [
+  "pola": [
     {
-      "title": "Lo sport dopo l’esodo da Isola e da Fiume",
-      "href": "studi/sport-esodo/index.html#nino-benvenuti"
+      "title": "Le feste prima e dopo l’esodo",
+      "href": "studi/feste-prima-e-dopo-esodo/index.html#san-nicolo"
     },
     {
-      "title": "Il lavoro della Začimba, i turni di casa",
-      "href": "studi/isola-marija-stibilj/index.html#la-za-cimbia-il-turno"
+      "title": "Due vicini di Pola a Buenos Aires",
+      "href": "studi/pola-buenos-aires/index.html#la-lettrice"
+    },
+    {
+      "title": "Bambini di Pola, figli dell’esodo",
+      "href": "studi/bambini-esuli-di-pola/index.html#silvio-zulle"
+    },
+    {
+      "title": "Dall’Adriatico al Canada, all’Australia e in Sardegna",
+      "href": "studi/rotte/index.html#giulio-marongiu-pola-fertilia"
+    },
+    {
+      "title": "Chi ricostruì il Tempio d’Augusto a Pola",
+      "href": "studi/pola-tempio-augusto-dopoguerra/index.html#pola-tempio-augusto-dopoguerra"
+    },
+    {
+      "title": "Le tabacchine fra Rovigno, Pola e l’Italia",
+      "href": "studi/tabacco-adriatico/index.html#pola-1920"
+    },
+    {
+      "title": "Le fotografie di scuola e i ricordi di Nerina Milia",
+      "href": "studi/pola-fotografie-di-scuola/index.html#due-classi"
+    },
+    {
+      "title": "Sergio Endrigo, Pola in un disco",
+      "href": "studi/pola-in-un-disco/index.html#pola-infanzia"
+    },
+    {
+      "title": "Rom e Sinti sul confine orientale: confino, internamento e deportazione",
+      "href": "studi/rom-sinti-confine/index.html#circolari-e-confino-1937-1938"
+    },
+    {
+      "title": "Una poesia, due lettere, un disegno e un ricettario",
+      "href": "studi/versi-memorie-disegni/index.html#pola-citta-porto"
+    },
+    {
+      "title": "Quando le fonti danno date diverse",
+      "href": "studi/confronti/index.html#bronzin"
+    },
+    {
+      "title": "Il confine nei trattati",
+      "href": "studi/trattati/index.html#parigi"
+    },
+    {
+      "title": "Lessico del confine",
+      "href": "studi/lessico/index.html#esodo-opzione"
+    }
+  ],
+  "fiume": [
+    {
+      "title": "Le feste prima e dopo l’esodo",
+      "href": "studi/feste-prima-e-dopo-esodo/index.html#san-nicolo"
+    },
+    {
+      "title": "Lo sport dopo l’esodo da Isola e da Fiume",
+      "href": "studi/sport-esodo/index.html#abdon-pamich"
+    },
+    {
+      "title": "Dall’Adriatico al Canada, all’Australia e in Sardegna",
+      "href": "studi/rotte/index.html#da-udine-a-bonegilla"
+    },
+    {
+      "title": "Valerio Beltrame: lavorare e partire per la Jugoslavia",
+      "href": "studi/operai-in-jugoslavia/index.html#bellobarbich-percorso-distinto"
+    },
+    {
+      "title": "Fiume, Corso 9",
+      "href": "studi/corso-9/index.html#le-vetrine"
+    },
+    {
+      "title": "Capitani, merci e lettere nei porti dell’Adriatico",
+      "href": "studi/porti/index.html#lo-splendido"
+    },
+    {
+      "title": "Vivere e lavorare a Fiume sotto la Corona ungherese",
+      "href": "studi/budapest/index.html#chi-governava-fiume"
+    },
+    {
+      "title": "Scrivere e ascoltare l’istroromeno",
+      "href": "studi/voci-istriane/index.html#fogli-di-famiglia"
+    },
+    {
+      "title": "Karolina e la presa di Fiume",
+      "href": "studi/fiume-1813/index.html#il-dispaccio"
+    },
+    {
+      "title": "Dai censimenti alle lettere: persecuzione e resistenza ebraica",
+      "href": "studi/persecuzioni/index.html#fiume-liste-lavoro"
+    },
+    {
+      "title": "Una poesia, due lettere, un disegno e un ricettario",
+      "href": "studi/versi-memorie-disegni/index.html#laura-marchig-ricettario-schmarrn"
+    },
+    {
+      "title": "Quando le fonti danno date diverse",
+      "href": "studi/confronti/index.html#arresto-halpern"
+    },
+    {
+      "title": "Il confine nei trattati",
+      "href": "studi/trattati/index.html#rapallo"
+    },
+    {
+      "title": "Archivi in più lingue",
+      "href": "studi/archivi/index.html#fiume-registri-giornali"
     }
   ],
   "trieste": [
+    {
+      "title": "Le feste prima e dopo l’esodo",
+      "href": "studi/feste-prima-e-dopo-esodo/index.html#san-nicolo"
+    },
     {
       "title": "Lo sport dopo l’esodo da Isola e da Fiume",
       "href": "studi/sport-esodo/index.html#nino-benvenuti"
@@ -2663,58 +2813,24 @@ const placeStudyGuides = {
       "href": "studi/lessico/index.html#regnicoli-pertinenza"
     }
   ],
-  "fiume": [
+  "istria": [
+    {
+      "title": "Le feste prima e dopo l’esodo",
+      "href": "studi/feste-prima-e-dopo-esodo/index.html#natale"
+    },
+    {
+      "title": "Lessico del confine",
+      "href": "studi/lessico/index.html#foiba-foibe"
+    }
+  ],
+  "isola": [
     {
       "title": "Lo sport dopo l’esodo da Isola e da Fiume",
-      "href": "studi/sport-esodo/index.html#abdon-pamich"
+      "href": "studi/sport-esodo/index.html#nino-benvenuti"
     },
     {
-      "title": "Dall’Adriatico al Canada, all’Australia e in Sardegna",
-      "href": "studi/rotte/index.html#da-udine-a-bonegilla"
-    },
-    {
-      "title": "Valerio Beltrame: lavorare e partire per la Jugoslavia",
-      "href": "studi/operai-in-jugoslavia/index.html#bellobarbich-percorso-distinto"
-    },
-    {
-      "title": "Fiume, Corso 9",
-      "href": "studi/corso-9/index.html#le-vetrine"
-    },
-    {
-      "title": "Capitani, merci e lettere nei porti dell’Adriatico",
-      "href": "studi/porti/index.html#lo-splendido"
-    },
-    {
-      "title": "Vivere e lavorare a Fiume sotto la Corona ungherese",
-      "href": "studi/budapest/index.html#chi-governava-fiume"
-    },
-    {
-      "title": "Scrivere e ascoltare l’istroromeno",
-      "href": "studi/voci-istriane/index.html#fogli-di-famiglia"
-    },
-    {
-      "title": "Karolina e la presa di Fiume",
-      "href": "studi/fiume-1813/index.html#il-dispaccio"
-    },
-    {
-      "title": "Dai censimenti alle lettere: persecuzione e resistenza ebraica",
-      "href": "studi/persecuzioni/index.html#fiume-liste-lavoro"
-    },
-    {
-      "title": "Una poesia, due lettere, un disegno e un ricettario",
-      "href": "studi/versi-memorie-disegni/index.html#laura-marchig-ricettario-schmarrn"
-    },
-    {
-      "title": "Quando le fonti danno date diverse",
-      "href": "studi/confronti/index.html#arresto-halpern"
-    },
-    {
-      "title": "Il confine nei trattati",
-      "href": "studi/trattati/index.html#rapallo"
-    },
-    {
-      "title": "Archivi in più lingue",
-      "href": "studi/archivi/index.html#fiume-registri-giornali"
+      "title": "Il lavoro della Začimba, i turni di casa",
+      "href": "studi/isola-marija-stibilj/index.html#la-za-cimbia-il-turno"
     }
   ],
   "wagna": [
@@ -2829,56 +2945,6 @@ const placeStudyGuides = {
     {
       "title": "Da Zara a Torino con Antonio Vatta",
       "href": "studi/torino-famiglie/index.html#casermette-e-lucento"
-    }
-  ],
-  "pola": [
-    {
-      "title": "Due vicini di Pola a Buenos Aires",
-      "href": "studi/pola-buenos-aires/index.html#la-lettrice"
-    },
-    {
-      "title": "Bambini di Pola, figli dell’esodo",
-      "href": "studi/bambini-esuli-di-pola/index.html#silvio-zulle"
-    },
-    {
-      "title": "Dall’Adriatico al Canada, all’Australia e in Sardegna",
-      "href": "studi/rotte/index.html#giulio-marongiu-pola-fertilia"
-    },
-    {
-      "title": "Chi ricostruì il Tempio d’Augusto a Pola",
-      "href": "studi/pola-tempio-augusto-dopoguerra/index.html#pola-tempio-augusto-dopoguerra"
-    },
-    {
-      "title": "Le tabacchine fra Rovigno, Pola e l’Italia",
-      "href": "studi/tabacco-adriatico/index.html#pola-1920"
-    },
-    {
-      "title": "Le fotografie di scuola e i ricordi di Nerina Milia",
-      "href": "studi/pola-fotografie-di-scuola/index.html#due-classi"
-    },
-    {
-      "title": "Sergio Endrigo, Pola in un disco",
-      "href": "studi/pola-in-un-disco/index.html#pola-infanzia"
-    },
-    {
-      "title": "Rom e Sinti sul confine orientale: confino, internamento e deportazione",
-      "href": "studi/rom-sinti-confine/index.html#circolari-e-confino-1937-1938"
-    },
-    {
-      "title": "Una poesia, due lettere, un disegno e un ricettario",
-      "href": "studi/versi-memorie-disegni/index.html#pola-citta-porto"
-    },
-    {
-      "title": "Quando le fonti danno date diverse",
-      "href": "studi/confronti/index.html#bronzin"
-    },
-    {
-      "title": "Il confine nei trattati",
-      "href": "studi/trattati/index.html#parigi"
-    },
-    {
-      "title": "Lessico del confine",
-      "href": "studi/lessico/index.html#esodo-opzione"
     }
   ],
   "breginj": [
@@ -3127,12 +3193,6 @@ const placeStudyGuides = {
     {
       "title": "Archivi in più lingue",
       "href": "studi/archivi/index.html#catasti-pisino-rovigno"
-    }
-  ],
-  "istria": [
-    {
-      "title": "Lessico del confine",
-      "href": "studi/lessico/index.html#foiba-foibe"
     }
   ]
 };
@@ -4909,6 +4969,38 @@ const researchDocuments = [
 ];
 (() => {
   const bibliography = {
+  "ricerca-567fa518158294": {
+    "title": "Quando veniva San Nicolò…",
+    "url": "https://www.vareseinluce.it/frammenti-di-storia/quando-veniva-san-nicolo/25259/",
+    "by": "Bruno Tardivelli · Varese in Luce",
+    "date": "2022",
+    "origin": "Brano dal libro «Fiume. La città smarrita».",
+    "link": "Apri la fonte"
+  },
+  "ricerca-5a048d45216310": {
+    "title": "Il Natale del 1945 a Orsera d’Istria",
+    "url": "https://www.anvgd.it/il-natale-del-1945-a-orsera-d-istria/",
+    "by": "Anna Maria Crasti · ANVGD",
+    "date": "24 dicembre 2022",
+    "origin": "Memoria autobiografica. Crasti descrive la cucina della nonna e riferisce la detenzione e le torture del padre a Parenzo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-cbc081f7ca5fd4": {
+    "title": "Ricordi di Pasqua in Istria prima dell’Esodo",
+    "url": "https://www.anvgd.it/ricordi-di-pasqua-in-istria-prima-dellesodo/",
+    "by": "Anna Maria Crasti · ANVGD",
+    "date": "",
+    "origin": "",
+    "link": "Apri la fonte"
+  },
+  "ricerca-d89bffd5128162": {
+    "title": "I ciliegi di questa Pasqua",
+    "url": "https://www.anvgd.it/i-ciliegi-di-questa-pasqua/",
+    "by": "Anna Maria Crasti · ANVGD",
+    "date": "",
+    "origin": "",
+    "link": "Apri la fonte"
+  },
   "ricerca-58decaf21660a2": {
     "title": "Nino Benvenuti, il re del Madison Square Garden: “A New York mi amano ancora”",
     "url": "https://lavocedinewyork.com/people/2022/07/23/nino-benvenuti-il-re-del-madison-square-garden-a-new-york-mi-amano-ancora/",
@@ -5817,14 +5909,6 @@ const researchDocuments = [
     "by": "Eliana Mogorovich · Il Goriziano",
     "date": "28 maggio 2023",
     "origin": "La cronaca pubblicata il giorno dell’incontro riporta la riflessione conclusiva di Haffner e descrive l’apertura di Ziberna.",
-    "link": "Apri la fonte"
-  },
-  "ricerca-5a048d45216310": {
-    "title": "Il Natale del 1945 a Orsera d’Istria",
-    "url": "https://www.anvgd.it/il-natale-del-1945-a-orsera-d-istria/",
-    "by": "Anna Maria Crasti · ANVGD",
-    "date": "24 dicembre 2022",
-    "origin": "Memoria autobiografica. Crasti descrive la cucina della nonna e riferisce la detenzione e le torture del padre a Parenzo.",
     "link": "Apri la fonte"
   },
   "ricerca-e8e4e539618785": {

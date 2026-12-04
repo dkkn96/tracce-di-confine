@@ -1,0 +1,247 @@
+{
+  "id": "feste-prima-e-dopo-esodo",
+  "title": {
+    "it": "Le feste prima e dopo l’esodo",
+    "en": "Family celebrations before and after the exodus",
+    "sl": "Prazniki pred eksodusom in po njem"
+  },
+  "intro": {
+    "it": "Il 6 dicembre 1944 Bruno Stupari ha quattro anni. La sua famiglia è sfollata da Lussinpiccolo a Lussingrande per i bombardamenti. A Villa Charitas, accanto al materasso steso sul pavimento, Bruno trova un mandarino e due o tre fichi secchi.",
+    "en": "On 6 December 1944 Bruno Stupari is four years old. Bombing has driven his family from Mali Lošinj / Lussinpiccolo to nearby Veli Lošinj / Lussingrande. At Villa Charitas, beside his mattress on the floor, Bruno finds a mandarin and two or three dried figs.",
+    "sl": "Šestega decembra 1944 je Bruno Stupari star štiri leta. Zaradi bombardiranja se je družina iz Malega Lošinja umaknila v Veli Lošinj. V vili Charitas Bruno ob vzmetnici, ki leži na tleh, najde mandarino in dve ali tri suhe fige."
+  },
+  "openingContinuation": [
+    {
+      "it": "Tre anni dopo, a Bolzano, Egea Haffner ritrova gli stessi frutti nella calza di lana della nonna. La calza è appesa al pomolo di una cassettiera dietro il suo letto di fortuna. Nei cassetti ci sono orologi da riparare.",
+      "en": "Three years later in Bolzano, Egea Haffner finds the same fruit in her grandmother’s woollen stocking. It hangs from a drawer knob behind her makeshift bed. Inside the drawers are watches waiting to be repaired.",
+      "sl": "Tri leta pozneje v Bolzanu Egea Haffner v babičini volneni nogavici najde prav takšne sadeže. Nogavica visi na ročaju predalnika za njeno zasilno posteljo. V predalih so ure, ki čakajo na popravilo."
+    }
+  ],
+  "people": [],
+  "image": {
+    "src": "assets/illustrazioni/san-nicolo.webp",
+    "width": 1536,
+    "height": 1024,
+    "thumb": "assets/illustrazioni/san-nicolo-720.webp",
+    "preview": {
+      "src": "assets/illustrazioni/san-nicolo-720.webp",
+      "width": 720,
+      "height": 480
+    },
+    "shareSrc": "assets/illustrazioni/san-nicolo-social.jpg",
+    "alt": {
+      "it": "Un mandarino e due fichi secchi su fondo verde e avorio. Illustrazione contemporanea.",
+      "en": "A mandarin and two dried figs against green and ivory. Contemporary illustration.",
+      "sl": "Mandarina in dve suhi figi na zeleni in slonokoščeni podlagi. Sodobna ilustracija."
+    },
+    "shareAlt": {
+      "it": "Un mandarino e due fichi secchi su fondo verde e avorio. Illustrazione contemporanea.",
+      "en": "A mandarin and two dried figs against green and ivory. Contemporary illustration.",
+      "sl": "Mandarina in dve suhi figi na zeleni in slonokoščeni podlagi. Sodobna ilustracija."
+    },
+    "credit": {
+      "it": "I doni di San Nicolò. Illustrazione realizzata con l’intelligenza artificiale a partire dal ricordo di Bruno Stupari.",
+      "en": "St Nicholas’s gifts. An illustration created with AI, inspired by Bruno Stupari’s account.",
+      "sl": "Miklavževa darila. Ilustracija je nastala z umetno inteligenco po pripovedi Bruna Stuparija."
+    }
+  },
+  "chapters": [
+    {
+      "id": "san-nicolo",
+      "title": {
+        "it": "San Nicolò",
+        "en": "St Nicholas Day",
+        "sl": "Miklavževo"
+      },
+      "years": "6 dicembre",
+      "placeId": "pola",
+      "people": [
+        "egea-haffner",
+        "anna-maria-crasti"
+      ],
+      "otherPlaceIds": [
+        "fiume",
+        "istria",
+        "trieste"
+      ],
+      "paragraphs": [
+        {
+          "it": "A Pola, nella poesia firmata Sergio Fantasma, un bambino vede i regali sul comò e sveglia i fratelli. Da grande si domanda se nella sua città ci sia ancora qualche bambino che aspetta il santo.",
+          "en": "In a poem signed Sergio Fantasma, a boy in Pula / Pola spots his presents on the chest of drawers and wakes his brothers. As a grown man, he wonders whether any children in his home town still wait for St Nicholas.",
+          "sl": "V pesmi, pod katero je podpisan Sergio Fantasma, deček v Pulju na predalniku zagleda darila in zbudi brate. Ko odraste, se sprašuje, ali v njegovem mestu še kak otrok pričakuje Miklavža."
+        },
+        {
+          "it": "A Fiume Bruno Tardivelli lo vede comparire dietro la vetrina del negozio Moskowitz. San Nicolò è vestito da vescovo. Ogni volta che solleva un giocattolo, i bambini fanno a gara per farsi vedere.",
+          "en": "In Rijeka / Fiume, Bruno Tardivelli sees the saint appear in the window of the Moskowitz shop. St Nicholas is dressed as a bishop. Each time he holds up a toy, the children jostle to catch his eye.",
+          "sl": "Na Reki ga Bruno Tardivelli zagleda v izložbi trgovine Moskowitz. Miklavž je oblečen v škofa. Vsakič, ko dvigne igračo, otroci tekmujejo, koga bo opazil."
+        },
+        {
+          "it": "Anna Maria Crasti ricorda una bambola di caucciù ricevuta a Orsera. A Trieste, alla fiera di viale XX Settembre, i genitori osservano i figli per indovinarne i desideri. Quando scopre chi prepara i regali, anche Anna Maria comincia a scrutare i visi dei fratellini, Franca e Pino.",
+          "en": "Anna Maria Crasti remembers a rubber doll she was given in Vrsar / Orsera. At the fair on Viale XX Settembre in Trieste / Trst, her parents watch their children for clues to what they want. Once Anna Maria discovers who gets the presents ready, she too begins to study the faces of her younger sister and brother, Franca and Pino.",
+          "sl": "Anna Maria Crasti se spominja gumijaste punčke, ki jo je dobila v Vrsarju. Na sejmu na Drevoredu 20. septembra v Trstu starša opazujeta otroke in skušata uganiti njihove želje. Ko Anna Maria odkrije, kdo pripravlja darila, začne tudi sama pozorno opazovati obraza mlajše sestre France in bratca Pina."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Quando veniva San Nicolò…",
+          "url": "https://www.vareseinluce.it/frammenti-di-storia/quando-veniva-san-nicolo/25259/",
+          "by": "Bruno Tardivelli · Varese in Luce",
+          "date": "2022",
+          "detail": {
+            "it": "Brano dal libro «Fiume. La città smarrita».",
+            "en": "An extract from the book Fiume. La città smarrita.",
+            "sl": "Odlomek iz knjige Fiume. La città smarrita."
+          }
+        }
+      ],
+      "yearsLabel": {
+        "it": "6 dicembre",
+        "en": "6 December",
+        "sl": "6. december"
+      },
+      "searchTerms": [
+        "Bruno Stupari",
+        "Sergio Fantasma",
+        "Bruno Tardivelli",
+        "Lussingrande",
+        "Veli Lošinj",
+        "Lussinpiccolo",
+        "Mali Lošinj",
+        "Bolzano",
+        "Miklavž",
+        "San Nicolò",
+        "Orsera",
+        "Vrsar"
+      ],
+      "printReferences": [
+        {
+          "title": "San Nicolò · ricordi e testimonianze",
+          "detail": {
+            "it": "Nel fascicolo di sette pagine, i due ricordi in apertura sono di Bruno Stupari (p. 7) ed Egea Haffner (p. 5). Seguono qui la poesia firmata Sergio Fantasma (p. 1) e i ricordi di Bruno Tardivelli (p. 6) e Anna Maria Crasti (pp. 2–4).",
+            "en": "The two opening accounts come from this seven-page collection. Bruno Stupari is on p. 7 and Egea Haffner on p. 5. The poem signed Sergio Fantasma is on p. 1, Bruno Tardivelli’s account on p. 6 and Anna Maria Crasti’s on pp. 2–4.",
+            "sl": "Uvodna spomina sta iz te zbirke na sedmih straneh. Bruno Stupari pripoveduje na str. 7, Egea Haffner na str. 5. Pesem s podpisom Sergio Fantasma je na str. 1, spomini Bruna Tardivellija na str. 6, spomini Anne Marie Crasti pa na str. 2–4."
+          }
+        }
+      ],
+      "guideKeywords": [
+        "Bruno Stupari",
+        "Sergio Fantasma",
+        "Bruno Tardivelli",
+        "Lussingrande",
+        "Veli Lošinj",
+        "Lussinpiccolo",
+        "Mali Lošinj",
+        "Bolzano",
+        "Miklavž",
+        "San Nicolò",
+        "Orsera",
+        "Vrsar"
+      ]
+    },
+    {
+      "id": "natale",
+      "title": {
+        "it": "Natale",
+        "en": "Christmas",
+        "sl": "Božič"
+      },
+      "years": "1945–1946",
+      "placeId": "istria",
+      "people": [
+        "anna-maria-crasti"
+      ],
+      "otherPlaceIds": [
+        "trieste"
+      ],
+      "paragraphs": [
+        {
+          "it": "La vigilia del 1945, a Orsera, nonna Anna lavora il baccalà in una terrina a rose. È l’ultimo Natale che Anna Maria ricorda con tutta la famiglia in quella casa. L’anno dopo il padre è detenuto a Parenzo. A Trieste, nel latte caldo con il cacao, al posto del pane si intinge il panettone. La terrina, scrive Anna Maria, è ancora in casa sua.",
+          "en": "On Christmas Eve 1945 in Vrsar / Orsera, Grandmother Anna beats salt cod in a bowl patterned with roses. It is the last Christmas Anna Maria remembers spending with the whole family in that house. The following year her father is in prison in Poreč / Parenzo. In Trieste the family dips panettone into hot milk and cocoa in place of bread. Anna Maria writes that she still has the bowl at home.",
+          "sl": "Na božični večer leta 1945 v Vrsarju babica Anna meša bakalar v skledi z vzorcem vrtnic. To je zadnji božič, ki se ga Anna Maria spominja z vso družino v tej hiši. Leto pozneje je oče zaprt v Poreču. V Trstu v vroč kakav namesto kruha pomakajo paneton. Anna Maria piše, da ima skledo še vedno doma."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Il Natale del 1945 a Orsera d’Istria",
+          "url": "https://www.anvgd.it/il-natale-del-1945-a-orsera-d-istria/",
+          "by": "Anna Maria Crasti · ANVGD"
+        }
+      ],
+      "yearsLabel": {
+        "it": "Da Orsera a Trieste",
+        "en": "From Vrsar to Trieste",
+        "sl": "Iz Vrsarja v Trst"
+      },
+      "searchTerms": [
+        "baccalà",
+        "terrina",
+        "Orsera",
+        "Vrsar"
+      ]
+    },
+    {
+      "id": "pasqua",
+      "title": {
+        "it": "Pasqua",
+        "en": "Easter",
+        "sl": "Velika noč"
+      },
+      "years": "Orsera",
+      "placeId": "istria",
+      "people": [
+        "anna-maria-crasti"
+      ],
+      "otherPlaceIds": [],
+      "paragraphs": [
+        {
+          "it": "A Orsera, per Pasqua, le donne confrontano le pinze e le titole. A chi sono venute più alte e più lucide? A Pasquetta si va in campagna, a Boveda. A distanza di quasi ottant’anni Anna Maria sente ancora il profumo delle violette che i bambini schiacciavano rotolando giù dalla collina.",
+          "en": "At Easter in Vrsar, the women compare their festive breads, pinze and titole. Whose have risen highest? Whose have the glossiest crust? On Easter Monday the family goes out to Boveda in the countryside. Nearly eighty years later, Anna Maria can still smell the violets the children crushed as they rolled down the hill.",
+          "sl": "Za veliko noč ženske v Vrsarju primerjajo pince in pletene titole. Kateri gospodinji so najlepše vzhajale in se najbolj svetijo? Na velikonočni ponedeljek gredo na deželo, v Bovedo. Skoraj osemdeset let pozneje Anna Maria še vedno čuti vonj vijolic, ki so jih otroci zmečkali, ko so se kotalili po pobočju."
+        },
+        {
+          "it": "In un altro racconto di Pasqua, a ricordarle Orsera è una tovaglia che sua madre aveva ricamato da ragazza.",
+          "en": "In another Easter memoir, it is a tablecloth her mother embroidered as a girl that brings Vrsar back to her.",
+          "sl": "V drugem velikonočnem zapisu jo na Vrsar spominja prt, ki ga je njena mama izvezla kot dekle."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ricordi di Pasqua in Istria prima dell’Esodo",
+          "url": "https://www.anvgd.it/ricordi-di-pasqua-in-istria-prima-dellesodo/",
+          "by": "Anna Maria Crasti · ANVGD"
+        },
+        {
+          "title": "I ciliegi di questa Pasqua",
+          "url": "https://www.anvgd.it/i-ciliegi-di-questa-pasqua/",
+          "by": "Anna Maria Crasti · ANVGD"
+        }
+      ],
+      "yearsLabel": {
+        "it": "Orsera",
+        "en": "Vrsar / Orsera",
+        "sl": "Vrsar"
+      },
+      "searchTerms": [
+        "pinze",
+        "titole",
+        "Boveda",
+        "Pasquetta",
+        "pince"
+      ],
+      "paragraphSources": [
+        [
+          "https://www.anvgd.it/ricordi-di-pasqua-in-istria-prima-dellesodo/"
+        ],
+        [
+          "https://www.anvgd.it/i-ciliegi-di-questa-pasqua/"
+        ]
+      ]
+    }
+  ],
+  "periodLabel": {
+    "it": "Ricordi del Novecento",
+    "en": "Twentieth-century memories",
+    "sl": "Spomini na 20. stoletje"
+  },
+  "publishedOn": "2026-12-04"
+}

@@ -13,14 +13,14 @@ SITE = Path(__file__).resolve().parents[1]
 DATA = SITE / "edizioni/ricerche"
 BASE = "https://dkkn96.github.io/tracce-di-confine/"
 GROUPS = {
-    "Famiglie e spostamenti": ("sport-esodo", "wagna", "merna-cimitero", "torino-famiglie", "pola-buenos-aires", "bambini-esuli-di-pola", "gorizia-buenos-aires", "terremoto-breginj", "grado-profughi", "padriciano", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
+    "Famiglie e spostamenti": ("feste-prima-e-dopo-esodo", "sport-esodo", "wagna", "merna-cimitero", "torino-famiglie", "pola-buenos-aires", "bambini-esuli-di-pola", "gorizia-buenos-aires", "terremoto-breginj", "grado-profughi", "padriciano", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
     "Lavoro e città": ("ana-slavec", "servola-donne-del-pane", "anita-pittoni", "magajna-sciopero-primorski", "giro-pieris-1946", "isola-marija-stibilj", "narodni-dom", "pola-tempio-augusto-dopoguerra", "zara-in-fotografia", "operai-in-jugoslavia", "buccari-nuvole-e-terremoti", "scienza-sul-confine", "atelier-wulz", "trieste-e-le-maree", "gorizia-in-volo", "pescatori-del-carso", "tabacco-adriatico", "ferrovia", "saline-di-pirano", "corso-9", "savrinke", "servola", "san-giovanni", "miniere", "porti", "budapest"),
     "Scuola e lingue": ("il-nome-di-san-pietro", "scuola-bilingue-di-speter", "pola-fotografie-di-scuola", "ita-rina", "pola-in-un-disco", "cecilia-seghizzi", "ana-vidovic-anka-i-stanko", "rovigno-canti-1877", "tomizza-e-materada", "carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
     "Guerra e persecuzioni": ("borovnica", "ospedale-franja", "rom-sinti-confine", "fiume-1813", "persecuzioni", "el-shatt"),
     "Leggere le fonti": ("una-piazza-due-stati", "versi-memorie-disegni", "censimento-1910", "confronti", "trattati", "archivi", "nomi", "lessico"),
 }
 ORDER = [slug for group in GROUPS.values() for slug in group]
-FEATURED = ("sport-esodo", "gorizia-buenos-aires", "censimento-1910", "bambini-esuli-di-pola")
+FEATURED = ("feste-prima-e-dopo-esodo", "sport-esodo", "censimento-1910", "bambini-esuli-di-pola")
 HOME = {
     "wagna": ("1915–1918", "Wagna", "assets/wagna-sala-1915.webp"),
     "il-nome-di-san-pietro": ("1867–1899", "San Pietro al Natisone", "assets/speter-pf-122-740.webp"),
@@ -35,6 +35,7 @@ HOME = {
     "anita-pittoni": ("1928–1954", "Trieste", "assets/illustrazioni/anita-pittoni-480.webp"),
     "ita-rina": ("1926–1930", "Divaccia", "assets/divaccia-museo-2013-600.webp"),
     "magajna-sciopero-primorski": ("1950–1977", "Trieste", "assets/teatro-sloveno-legge-1976-620.webp"),
+    "feste-prima-e-dopo-esodo": ("Novecento", "San Nicolò, Natale e Pasqua", "assets/illustrazioni/san-nicolo-720.webp"),
     "sport-esodo": ("1928–2026", "Isola e Fiume", "assets/fiume-cartolina-1933-720.webp"),
     "giro-pieris-1946": ("1946", "Pieris e Trieste", "assets/montebello-2007-620.webp"),
     "terremoto-breginj": ("1976–2016", "Bergogna", "assets/breginj-centro-2026-600.webp"),
@@ -184,6 +185,13 @@ def ris_bibliography(chapters):
     records = []
     seen_urls = set()
     for chapter in chapters:
+        for item in chapter.get("printReferences", []):
+            title = " ".join(item["title"].split())
+            note = " ".join(line(item.get("detail")).split())
+            records.extend(["TY  - GEN", f"TI  - {title}"])
+            if note:
+                records.append(f"N1  - {note}")
+            records.extend(["ER  -", ""])
         for source in chapter.get("sources", []):
             title = source.get("title")
             url = source.get("url")
@@ -207,7 +215,7 @@ def ris_bibliography(chapters):
 
 def write_ris_bibliography(data):
     sections = bibliography_sections(data)
-    if not any(section.get("sources") for section in sections):
+    if not any(section.get("sources") or section.get("printReferences") for section in sections):
         return
     path = SITE / "studi" / data["id"] / "bibliography.ris"
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -225,7 +233,10 @@ def study_opening(data):
         text = line(lead["text"])
         separator = "" if text.startswith(",") else " "
         paragraphs.append(f'<p class="study-intro">{link}{separator}{escape(text)}</p>')
-    return "".join(paragraphs) or f'<p class="study-intro">{escape(line(data["intro"]))}</p>'
+    if paragraphs:
+        return "".join(paragraphs)
+    return "".join(f'<p class="study-intro">{escape(line(part))}</p>'
+                   for part in [data["intro"], *data.get("openingContinuation", [])])
 
 def shell(data, content):
     slug, title, intro = data["id"],line(data["title"]),line(data["intro"])
@@ -290,11 +301,13 @@ def shell(data, content):
         photo = image["shareSrc"]
     sharing = ""
     citation_tools = '<script data-tools defer src="../../strumenti-lettura.js"></script>'
-    bibliography_download = (
-        '<p><a class="cite-action" href="bibliography.ris" download>Scarica la bibliografia in formato RIS</a></p>'
-        '<p class="research-citation">Zotero importa le voci come risorse web; titolo e collegamento restano quelli della fonte citata.</p>'
-        if any(section.get("sources") for section in bibliography_sections(data)) else ""
-    )
+    sections = bibliography_sections(data)
+    has_print = any(section.get("printReferences") for section in sections)
+    bibliography_download = ""
+    if has_print or any(section.get("sources") for section in sections):
+        bibliography_download = '<p><a class="cite-action" href="bibliography.ris" download>Scarica la bibliografia in formato RIS</a></p>'
+        if not has_print:
+            bibliography_download += '<p class="research-citation">Zotero importa le voci come risorse web; titolo e collegamento restano quelli della fonte citata.</p>'
     if any({"interview", "recording", "film", "archiveAudio", "wburAudio"} & c.keys() for c in data.get("chapters", [])):
         citation_tools += '<script data-tools defer src="../../lettori-dossier.js"></script>'
     if image and image.get("shareSrc"):
@@ -315,7 +328,7 @@ def shell(data, content):
 <link rel="icon" href="../../assets/segno.svg" type="image/svg+xml"><link rel="stylesheet" href="../../stile.css"><link rel="stylesheet" href="../studi.css">{citation_tools}</head>
 <body><a class="skip" href="#contenuto">Vai al contenuto</a><header class="masthead"><div class="wrap header-inner"><a class="brand" href="../../index.html"><img src="../../assets/segno.svg" alt="" width="39" height="39"><span>Tracce di confine</span></a><span class="brand-sub">Atlante storico<br>dell’Adriatico orientale</span><nav aria-label="Navigazione principale">{links}</nav></div></header>
 <main class="wrap study-page{pack_class}" id="contenuto" tabindex="-1"><nav class="crumbs" aria-label="Posizione">{a("../index.html","Studi")}<span aria-hidden="true">/</span><span>{escape(title)}</span></nav>
-<header class="study-opening research-opening"><div><p class="micro overline">{escape(HOME[slug][0])}</p><h1>{escape(title)}</h1>{subtitle}{study_opening(data)}{print_button}</div>{figure}</header>
+<header class="study-opening research-opening"><div><p class="micro overline">{escape(line(data.get("periodLabel") or HOME[slug][0]))}</p><h1>{escape(title)}</h1>{subtitle}{study_opening(data)}{print_button}</div>{figure}</header>
 {content}
 {citation}
 <footer class="study-footer">{a("../index.html#ricerche","Altri percorsi di ricerca")}{a("../../index.html#fonti","Fonti e bibliografia dell’atlante")}</footer></main>
@@ -792,8 +805,12 @@ def chapters_page(data, names):
         place = c["placeId"]
         links = [a("../../index.html#luoghi/"+place,PLACE_LABELS.get(place,place.capitalize())),*people]
         links.extend(a("../../"+item["href"],line(item["title"])) for item in c.get("extraRoutes",[]))
+        print_refs = "".join(
+            '<p><cite translate="no">' + escape(item["title"]) + '</cite></p><p>'
+            + escape(line(item["detail"])) + '</p>' for item in c.get("printReferences", [])
+        )
         years_label = line(c.get("yearsLabel") or c["years"])
-        sections.append(f'<section id="{escape(c["id"])}"><p class="micro overline">{escape(years_label)}</p><h2>{escape(line(c["title"]))}</h2>{paragraphs}<aside class="study-reading"><h3>Documenti e studi</h3>{refs(c["sources"], source_anchor_prefix if paragraph_sources is not None else None)}</aside><nav class="study-people" aria-label="Luoghi e persone">{"".join(links)}</nav></section>')
+        sections.append(f'<section id="{escape(c["id"])}"><p class="micro overline">{escape(years_label)}</p><h2>{escape(line(c["title"]))}</h2>{paragraphs}<aside class="study-reading"><h3>Documenti e studi</h3>{print_refs}{refs(c["sources"], source_anchor_prefix if paragraph_sources is not None else None)}</aside><nav class="study-people" aria-label="Luoghi e persone">{"".join(links)}</nav></section>')
     companions = [a("../../persone/"+p["id"]+"/index.html", line(p["companionLabel"]))
                   for p in data.get("people", []) if p.get("companionLabel")]
     companion_links = '<p class="study-people">' + "".join(companions) + '</p>' if companions else ""
@@ -883,6 +900,7 @@ def shelf(data, prefix, person_names):
             terms.extend(place_forms.get(place, [PLACE_LABELS.get(place, place)]))
         for chapter in chapters:
             terms.extend(chapter["title"].values())
+            terms.extend(chapter.get("guideKeywords", []))
             for source in chapter["sources"]:
                 terms.append(source["title"])
                 author = source.get("by")
@@ -911,6 +929,7 @@ def shelf(data, prefix, person_names):
     def card(book):
         slug = book["id"]
         when,_,fallback = HOME[slug]
+        when = line(book.get("periodLabel") or when)
         cover = book.get("image") or {}
         opening = book.get("openingPages", {}).get("pages", [])
         img = cover.get("thumb") or cover.get("src") or (opening[0]["preview"] if opening else None)
