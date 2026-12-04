@@ -1001,6 +1001,59 @@ async function checkMarongiuPlayers(browser, lang) {
   }
 }
 
+async function checkCrasti(browser, lang) {
+  const route = ROUTES[lang].study.replace('studi/bambini-esuli-di-pola', 'persone/anna-maria-crasti');
+  const embed = 'https://video.corriere.it/video-embed/35ae5d59-52bb-413f-a055-919d7c33bxlk';
+  const context = await browser.newContext({ locale: lang, reducedMotion: 'reduce', serviceWorkers: 'block' });
+  const network = makeNetworkPolicy(context);
+  const page = await context.newPage();
+  instrument(page);
+  try {
+    await open(page, ROUTES[lang].study);
+    await page.locator('main a[href*="persone/anna-maria-crasti/"]').first().click();
+    await assertRoute(page, route, 'Orsera companion story');
+    const media = page.locator('main .story-testimony');
+    const button = media.locator('button[data-remote-reader]');
+    await button.waitFor({state:'visible'});
+    assert.match(await media.locator('a[href*="raiplaysound.it/audio/"]').innerText(), /3 min/);
+    assert.equal(await media.locator('a[href*="video.corriere.it/sette/"]').count(), 1);
+    assert.equal(await media.locator('a[href*="il-natale-del-1945"]').count(), 1);
+    assert.equal(await page.locator('iframe').count(), 0);
+    for (const width of WIDTHS) {
+      await page.setViewportSize({width, height:900});
+      await page.evaluate(() => document.fonts.ready);
+      await assertNoHorizontalOverflow(page, 'Crasti ' + lang, width);
+      for (const box of await media.locator('button,a').evaluateAll(els=>els.map(el=>el.getBoundingClientRect().toJSON()))) {
+        assert.ok(box.height >= 44 && box.left >= 0 && box.right <= width+1, JSON.stringify(box));
+      }
+      if (process.env.ATLAS_PREVIEW_DIR && [375,1440].includes(width)) {
+        await page.screenshot({path:path.join(process.env.ATLAS_PREVIEW_DIR, 'crasti-'+lang+'-'+width+'.png'),fullPage:true});
+      }
+    }
+    assert.deepEqual(network.external, []);
+    network.allowedPlayerURLs.add(embed);
+    await button.focus();
+    await button.press('Enter');
+    await media.locator('iframe').waitFor({state:'attached'});
+    assert.equal(await media.locator('iframe').getAttribute('src'), embed);
+    assert.equal(await button.getAttribute('aria-expanded'),'true');
+    await button.press('Enter');
+    assert.equal(await media.locator('iframe').count(),0);
+    assert.equal(await button.getAttribute('aria-expanded'),'false');
+    await page.locator('main .atlas-films a[href*="bambini-esuli-di-pola"]').first().click();
+    await assertRoute(page, ROUTES[lang].study, 'Return to the children of Pola');
+  } finally { await context.close(); }
+  const plain = await browser.newContext({javaScriptEnabled:false,viewport:{width:320,height:820}});
+  try {
+    const page = await plain.newPage();
+    await open(page, route);
+    assert.equal(await page.locator('.story-testimony a:visible').count(),3);
+    assert.equal(await page.locator('.story-testimony button:visible').count(),0);
+    await assertNoHorizontalOverflow(page, 'Crasti without scripts',320);
+  } finally { await plain.close(); }
+  return 'Study, recording links, opt-in frame, keyboard, five widths and script-free reading';
+}
+
 async function checkMarongiuPersonPlayer(browser, lang) {
   const route = FOCUSED_ROUTES[lang].marongiuPerson;
   const context = await browser.newContext({ viewport: { width: 375, height: 900 }, locale: lang, serviceWorkers: 'block' });
@@ -2354,6 +2407,7 @@ async function main() {
       await check(`Cerkno → Franja → hospital ${lang.toUpperCase()} · player and responsive layout`, () => checkFranjaJourney(browser, lang));
       await check(`Claudio Bronzin ${lang.toUpperCase()} · 14:21 player, archive PDF and stale links`, () => checkBronzinMedia(browser, lang));
       await check(`Giulio Marongiu ${lang.toUpperCase()} · independent TV2000 and Quirinale players`, () => checkMarongiuPlayers(browser, lang));
+      await check(`Anna Maria Crasti ${lang.toUpperCase()}`, () => checkCrasti(browser, lang));
       await check(`Giulio Marongiu person page ${lang.toUpperCase()} · TV2000 at 04:19 and no-JavaScript fallback`, () => checkMarongiuPersonPlayer(browser, lang));
       await check(`Citable film passages ${lang.toUpperCase()} · canonical anchors, opt-in playback and no-JavaScript fallback`, () => checkCitablePassages(browser, lang));
       await check(`Teacher diplomas ${lang.toUpperCase()} · Chamber scans and local PDF`, () => checkSchoolFacsimiles(browser, lang));

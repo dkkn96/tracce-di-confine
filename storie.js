@@ -567,11 +567,20 @@ function readingCitationMarkup(kind,title,permalink,escape=escapeText,lang="it")
   </details>`;
 }
 
+// Both the permanent page and the atlas keep direct links available without playback.
+function testimonyPanel(media,escape) {
+  if (!media) return "";
+  const links = media.links.map(link => `<li><a href="${escape(link.url)}">${escape(link.label)}</a></li>`).join("");
+  return `<figure class="film-player story-testimony"><figcaption><strong>${escape(media.title)}</strong><span>${escape(media.credit)}</span></figcaption>
+    <button class="button outline player-toggle" type="button" hidden data-remote-reader="film" data-title="${escape(media.title)}" data-url="${escape(media.embed)}" aria-expanded="false" aria-controls="testimony-film">${escape(media.button)}</button>
+    <div id="testimony-film" hidden></div><ul class="entry-links">${links}</ul></figure>`;
+}
+
 function personPage(id) {
   const p = people[id];
   const record = p.record;
   const imageRefs = [p.plateId,p.secondPlate,...(p.folio?.pages || [])].filter(Boolean).map(key=>plates[key].sourceId || key).filter(key=>Object.hasOwn(sources,key));
-  const ids = [...new Set([...p.sections.flatMap(section=>section.refs),...record.refs,...imageRefs])];
+  const ids = [...new Set([...p.sections.flatMap(section=>section.refs),...record.refs,...(p.testimony?.refs || []),...imageRefs])];
   const related = p.pair || storyPairings[id];
   const itinerary = itineraryStories[id];
   const itineraryLink = itinerary ? `<h2>Un itinerario documentato</h2>${entryLinks([[`itinerari/${id}/${itinerary.stops[0].id}`,"Segui le tappe sulla carta · "+escapeText(itinerary.years)]])}` : "";
@@ -583,7 +592,7 @@ function personPage(id) {
   const bilingual = ["en","sl"].includes(document.documentElement.lang);
   const original = text => bilingual ? `<div class="original-paragraph" lang="it" translate="no" hidden><span>Italiano</span><p>${escapeText(window.atlasEdition?.originalItalian(text) || text)}</p></div>` : "";
   const compare = bilingual ? '<button class="button outline" type="button" aria-pressed="false" aria-controls="story-essay" data-compare-italian>Confronta con il testo italiano</button>' : "";
-  const essay = p.sections.map((s,i)=>`<section class="person-section"><h2>${escapeText(s.title)}</h2><p>${escapeText(s.text)}</p>${original(s.text)}${p.editorialImage?.section === i ? storyIllustration(p.editorialImage,escapeText) : ""}${storyReferences(s.refs,ids)}</section>${i===0 ? interview + evidence : ""}`).join("");
+  const essay = p.sections.map((s,i)=>`<section class="person-section"><h2>${escapeText(s.title)}</h2><p>${escapeText(s.text)}</p>${original(s.text)}${p.editorialImage?.section === i ? storyIllustration(p.editorialImage,escapeText) : ""}${storyReferences(s.refs,ids)}</section>${i===0 ? interview + (record.atEnd ? "" : evidence) : ""}`).join("") + (record.atEnd ? evidence : "");
   const folio = p.folio ? personFolio(id,p.folio) : "";
   const placeIds = [...new Set([p.placeId,...(p.otherPlaceIds || [])])];
   const placeLinks = placeIds.flatMap(placeId => [
@@ -597,7 +606,7 @@ function personPage(id) {
     new URL("persone/" + id + "/",publicSite()).href,escapeText,document.documentElement.lang);
   main.innerHTML = `<div class="wrap inner-page person-reader">${readerCrumbs("vite","Storie",escapeText(p.name))}
     <article><header class="person-head"><p class="micro overline"><span>${escapeText(window.atlasEdition?.t?.(p.years) || p.years)}</span> · <span>${escapeText(p.place)}</span></p>
-    <h1 tabindex="-1">${escapeText(p.name)}</h1><p class="person-headline">${escapeText(p.headline)}</p><p class="lead">${escapeText(p.teaser)}</p>
+    <h1 tabindex="-1">${escapeText(p.name)}</h1><p class="person-headline">${escapeText(p.headline)}</p><p class="lead">${escapeText(p.teaser)}</p>${testimonyPanel(p.testimony,escapeText)}
     <div class="story-sharing"><button class="button outline" type="button" data-share-story="${id}">${icon("share")} Condividi la storia</button>
     <span role="status" aria-live="polite"></span><label hidden>Link da copiare <input type="url" readonly></label>${compare}</div></header>
     <div class="person-layout">${p.plateId ? `<div class="person-media">${plateFigure(p.plateId)}</div>` : ""}<div class="person-essay" id="story-essay">${essay}${dossier}
@@ -607,6 +616,7 @@ function personPage(id) {
     ${["claudio-bronzin","giuseppe-berdini","geppino-micheletti","magda-rover","giovanni-marotti","lino-sergio-vivoda"].includes(id) ? '<h2>Dossier documentario</h2><a class="text-action" href="dossier/vergarolla/index.html">Vergarolla, 18 agosto 1946</a>' : ""}
     ${itineraryLink}${related ? `<h2>Un’altra storia</h2>${entryLinks([["vite/"+related,escapeText(people[related].name) + " · " + escapeText(people[related].headline)]])}` : ""}</aside></div>
     </article><a class="text-action" href="#vite">${icon("left")} Tutte le storie personali</a></div>`;
+  if (p.testimony) prepareRemoteReaders(main);
   main.querySelector("[data-compare-italian]")?.addEventListener("click",event=>{
     const button = event.currentTarget;
     const show = button.getAttribute("aria-pressed") !== "true";

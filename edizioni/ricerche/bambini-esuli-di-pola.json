@@ -2174,6 +2174,211 @@
         "en": "Born in 1932 · left Pula in 1947",
         "sl": "Rojena leta 1932 · odhod iz Pulja leta 1947"
       }
+    },
+    {
+      "id": "anna-maria-crasti",
+      "name": "Anna Maria Crasti",
+      "placeId": "istria",
+      "otherPlaceIds": [
+        "trieste"
+      ],
+      "era": "esodo",
+      "publishedOn": "2026-12-04",
+      "when": "1945–2026",
+      "place": {
+        "it": "Orsera, Parenzo e Trieste",
+        "en": "Vrsar / Orsera, Poreč / Parenzo and Trieste / Trst",
+        "sl": "Vrsar, Poreč in Trst"
+      },
+      "companionLabel": {
+        "it": "Da Orsera a Trieste · Anna Maria Crasti, un anno lontana dai genitori",
+        "en": "From Vrsar (Orsera) to Trieste (Trst) · Anna Maria Crasti, a year apart from her parents",
+        "sl": "Iz Vrsarja v Trst · Anna Maria Crasti, leto dni ločena od staršev"
+      },
+      "title": {
+        "it": "Un anno lontana dai genitori",
+        "en": "A year apart from her parents",
+        "sl": "Leto dni ločena od staršev"
+      },
+      "intro": {
+        "it": "A Orsera, la vigilia di Natale del 1945, nonna Anna tiene fra le ginocchia una grande terrina a rose e lavora il baccalà con un cucchiaio di legno. Anna Maria Crasti, nata nel 1941, ricorderà quella festa come l’ultimo Natale trascorso con tutta la famiglia nella casa di Orsera. Un anno dopo, racconta, suo padre è detenuto a Parenzo, dove subisce torture.",
+        "en": "On Christmas Eve 1945 in Vrsar (Orsera), Grandmother Anna holds a large rose-patterned bowl between her knees and beats salt cod with a wooden spoon. Anna Maria Crasti, born in 1941, would remember this as the last Christmas the whole family spent together in their home in Orsera. A year later, she recalls, her father was in prison in Poreč (Parenzo), where he was tortured.",
+        "sl": "Na predvečer božiča leta 1945 v Vrsarju babica Anna med koleni drži veliko skledo z vzorcem vrtnic in z leseno kuhalnico meša bakalar. Anna Maria Crasti, rojena leta 1941, se spominja, da je takrat vsa družina zadnjič skupaj praznovala božič v domači hiši v Vrsarju. Leto pozneje je bil njen oče po njenih besedah v zaporu v Poreču, kjer so ga mučili."
+      },
+      "headings": [
+        {
+          "it": "L’attesa con le due nonne",
+          "en": "Waiting with her grandmothers",
+          "sl": "Čakanje pri babicah"
+        },
+        {
+          "it": "Il ricordo di Orsera",
+          "en": "Remembering Orsera",
+          "sl": "Spomin na Vrsar"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Nel 1947 Anna Maria lascia l’Istria e raggiunge Trieste. Quando i genitori la rimandano per qualche settimana a Orsera dalle due nonne, Anna e Checca, pensano di rivederla presto. Ma le autorità jugoslave le negano il permesso di tornare a Trieste. I genitori e le nonne ripetono la domanda. Passa circa un anno prima che la bambina possa riabbracciare il padre e la madre.",
+          "en": "In 1947 Anna Maria left Istria for Trieste. When her parents sent her back to Orsera to spend a few weeks with her grandmothers, Anna and Checca, they expected to see her again soon. The Yugoslav authorities, however, refused her permission to return to Trieste. Her parents and grandmothers applied repeatedly. About a year passed before she could embrace her mother and father again.",
+          "sl": "Leta 1947 je Anna Maria zapustila Istro in prišla v Trst. Ko so jo starši za nekaj tednov poslali nazaj v Vrsar k babicama Anni in Checci, so pričakovali, da jo bodo kmalu spet videli. Toda jugoslovanske oblasti ji niso dovolile vrnitve v Trst. Starši in babici so večkrat vložili prošnjo. Minilo je približno leto dni, preden je deklica lahko znova objela očeta in mater."
+        },
+        {
+          "it": "Da adulta, Anna Maria porta nelle scuole la storia di quella separazione. In un ricordo pubblicato dall’ANVGD torna alla cucina di Orsera. Scrive che la terrina della nonna è ancora in casa sua, in vista.",
+          "en": "As an adult, Anna Maria has spoken to school students about that year of separation. In a memoir published by the ANVGD, she returns to the kitchen in Orsera. She writes that she still keeps her grandmother’s bowl on display at home.",
+          "sl": "Anna Maria je kot odrasla o ločitvi od staršev pripovedovala mladim po šolah. V spominskem zapisu, ki ga je objavilo združenje ANVGD, se vrača v domačo kuhinjo v Vrsarju. Piše, da ima doma na vidnem mestu še vedno babičino skledo."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://primamilanoovest.it/scuola/al-bernocchi-la-testimonianza-dellesule-istriana-anna-maria-crasti/",
+          "https://video.corriere.it/sette/anna-maria-crasti-papa-sull-orlo-della-foiba-io-prigioniera-in-jugoslavia-la-mia-vita-da-esule/35ae5d59-52bb-413f-a055-919d7c33bxlk"
+        ],
+        [
+          "https://www.anvgd.it/il-natale-del-1945-a-orsera-d-istria/",
+          "https://primamilanoovest.it/scuola/al-bernocchi-la-testimonianza-dellesule-istriana-anna-maria-crasti/"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "L’onorificenza",
+          "en": "The honour",
+          "sl": "Odlikovanje"
+        },
+        "body": {
+          "it": "Il 2 giugno 2026 Anna Maria Crasti ha ricevuto l’onorificenza di Cavaliere dell’Ordine al merito della Repubblica italiana.",
+          "en": "On 2 June 2026 Anna Maria Crasti received the honour of Knight of the Order of Merit of the Italian Republic.",
+          "sl": "Anna Maria Crasti je 2. junija 2026 prejela odlikovanje viteza reda za zasluge Italijanske republike."
+        },
+        "sourceUrl": "https://www.anvgd.it/gli-esuli-giuliano-dalmati-partecipi-delle-celebrazioni-del-2-giugno/",
+        "atEnd": true
+      },
+      "testimony": {
+        "title": {
+          "it": "La voce di Anna Maria Crasti",
+          "en": "Anna Maria Crasti in her own words",
+          "sl": "Pričevanje Anne Marie Crasti"
+        },
+        "links": [
+          {
+            "url": "https://www.raiplaysound.it/audio/2022/02/Giorno-del-ricordo-la-testimonianza-di-Anna-Maria-Crasti-esule-istriana-a-Radio1-In-vivavoce-8369140c-18a3-4176-8009-caf3d0dcc081.html",
+            "label": {
+              "it": "Ascolta su Rai Radio 1 · 3 minuti",
+              "en": "Listen on Rai Radio 1 · 3 minutes, in Italian",
+              "sl": "Poslušajte na Rai Radio 1 · 3 minute, v italijanščini"
+            }
+          },
+          {
+            "url": "https://video.corriere.it/sette/anna-maria-crasti-papa-sull-orlo-della-foiba-io-prigioniera-in-jugoslavia-la-mia-vita-da-esule/35ae5d59-52bb-413f-a055-919d7c33bxlk",
+            "label": {
+              "it": "Apri l’intervista sul Corriere della Sera",
+              "en": "Watch the interview on Corriere della Sera (in Italian)",
+              "sl": "Oglejte si pogovor na spletišču Corriere della Sera (v italijanščini)"
+            }
+          },
+          {
+            "url": "https://www.anvgd.it/il-natale-del-1945-a-orsera-d-istria/",
+            "label": {
+              "it": "Leggi il ricordo del Natale a Orsera",
+              "en": "Read her memories of Christmas in Orsera (in Italian)",
+              "sl": "Preberite njen spomin na božič v Vrsarju (v italijanščini)"
+            }
+          }
+        ],
+        "embed": "https://video.corriere.it/video-embed/35ae5d59-52bb-413f-a055-919d7c33bxlk",
+        "button": {
+          "it": "Guarda qui il video del Corriere",
+          "en": "Watch the Corriere interview here",
+          "sl": "Oglejte si videopogovor za Corriere"
+        },
+        "credit": {
+          "it": "Greta Sclaunich · Corriere della Sera · 5 febbraio 2025",
+          "en": "Greta Sclaunich · Corriere della Sera · 5 February 2025",
+          "sl": "Greta Sclaunich · Corriere della Sera · 5. februar 2025"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.anvgd.it/il-natale-del-1945-a-orsera-d-istria/",
+          "title": "Il Natale del 1945 a Orsera d’Istria",
+          "by": "Anna Maria Crasti · ANVGD",
+          "date": {
+            "it": "24 dicembre 2022",
+            "en": "24 December 2022",
+            "sl": "24. december 2022"
+          },
+          "detail": {
+            "it": "Memoria autobiografica. Crasti descrive la cucina della nonna e riferisce la detenzione e le torture del padre a Parenzo.",
+            "en": "In this memoir Crasti describes her grandmother’s kitchen and recounts her father’s imprisonment and torture in Parenzo.",
+            "sl": "Crasti v spominih opisuje babičino kuhinjo ter pripoveduje o očetovem priporu in mučenju v Poreču."
+          }
+        },
+        {
+          "url": "https://primamilanoovest.it/scuola/al-bernocchi-la-testimonianza-dellesule-istriana-anna-maria-crasti/",
+          "title": "Al Bernocchi la testimonianza dell’esule istriana Anna Maria Crasti",
+          "by": "Prima Milano Ovest",
+          "date": {
+            "it": "14 febbraio 2025",
+            "en": "14 February 2025",
+            "sl": "14. februar 2025"
+          },
+          "detail": {
+            "it": "Resoconto dell’incontro del 13 febbraio a Legnano. Riporta il racconto di Crasti sulle domande della famiglia e sulla durata della separazione.",
+            "en": "Report on the school meeting in Legnano on 13 February. It records Crasti’s account of her family’s applications and the length of their separation.",
+            "sl": "Poročilo s srečanja v šoli v Legnanu 13. februarja povzema pripoved Anne Marie Crasti o prošnjah družine in trajanju ločitve."
+          }
+        },
+        {
+          "url": "https://www.raiplaysound.it/audio/2022/02/Giorno-del-ricordo-la-testimonianza-di-Anna-Maria-Crasti-esule-istriana-a-Radio1-In-vivavoce-8369140c-18a3-4176-8009-caf3d0dcc081.html",
+          "title": "Giorno del ricordo, la testimonianza di Anna Maria Crasti, esule istriana, a Radio1 In vivavoce",
+          "by": "Rai Radio 1 · In vivavoce",
+          "date": {
+            "it": "10 febbraio 2022",
+            "en": "10 February 2022",
+            "sl": "10. februar 2022"
+          },
+          "detail": {
+            "it": "Testimonianza radiofonica di Anna Maria Crasti.",
+            "en": "Radio testimony by Anna Maria Crasti.",
+            "sl": "Radijsko pričevanje Anne Marie Crasti."
+          }
+        },
+        {
+          "url": "https://video.corriere.it/sette/anna-maria-crasti-papa-sull-orlo-della-foiba-io-prigioniera-in-jugoslavia-la-mia-vita-da-esule/35ae5d59-52bb-413f-a055-919d7c33bxlk",
+          "title": "Anna Maria Crasti: «Papà sull’orlo della foiba, io prigioniera in Jugoslavia: la mia vita da esule»",
+          "by": "Greta Sclaunich · Corriere TV",
+          "date": {
+            "it": "5 febbraio 2025",
+            "en": "5 February 2025",
+            "sl": "5. februar 2025"
+          },
+          "detail": {
+            "it": "Videointervista a cura di Greta Sclaunich.",
+            "en": "Video interview by Greta Sclaunich.",
+            "sl": "Videopogovor je pripravila Greta Sclaunich."
+          }
+        },
+        {
+          "url": "https://www.anvgd.it/gli-esuli-giuliano-dalmati-partecipi-delle-celebrazioni-del-2-giugno/",
+          "title": "Gli esuli giuliano-dalmati partecipi delle celebrazioni del 2 Giugno",
+          "by": "ANVGD",
+          "date": {
+            "it": "5 giugno 2026",
+            "en": "5 June 2026",
+            "sl": "5. junij 2026"
+          },
+          "detail": {
+            "it": "Il resoconto data la consegna dell’onorificenza al 2 giugno.",
+            "en": "The report dates the presentation of the honour to 2 June.",
+            "sl": "Poročilo navaja, da je bila podelitev odlikovanja 2. junija."
+          }
+        }
+      ],
+      "whenLabel": {
+        "it": "Nata nel 1941 · partenza nel 1947",
+        "en": "Born in 1941 · left Istria in 1947",
+        "sl": "Rojena leta 1941 · odhod iz Istre leta 1947"
+      }
     }
   ],
   "publishedOn": "2026-12-02",

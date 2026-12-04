@@ -794,7 +794,10 @@ def chapters_page(data, names):
         links.extend(a("../../"+item["href"],line(item["title"])) for item in c.get("extraRoutes",[]))
         years_label = line(c.get("yearsLabel") or c["years"])
         sections.append(f'<section id="{escape(c["id"])}"><p class="micro overline">{escape(years_label)}</p><h2>{escape(line(c["title"]))}</h2>{paragraphs}<aside class="study-reading"><h3>Documenti e studi</h3>{refs(c["sources"], source_anchor_prefix if paragraph_sources is not None else None)}</aside><nav class="study-people" aria-label="Luoghi e persone">{"".join(links)}</nav></section>')
-    return shell(data,f'<div class="study-layout"><nav class="study-index" aria-label="Indice del percorso"><h2>In questo percorso</h2><ol>{toc}</ol></nav><div class="study-chapters">{"".join(sections)}</div></div>')
+    companions = [a("../../persone/"+p["id"]+"/index.html", line(p["companionLabel"]))
+                  for p in data.get("people", []) if p.get("companionLabel")]
+    companion_links = '<p class="study-people">' + "".join(companions) + '</p>' if companions else ""
+    return shell(data,f'{companion_links}<div class="study-layout"><nav class="study-index" aria-label="Indice del percorso"><h2>In questo percorso</h2><ol>{toc}</ol></nav><div class="study-chapters">{"".join(sections)}</div></div>')
 
 def name_story_index(rows, people, chapter_titles):
     if not rows:
@@ -997,6 +1000,22 @@ def build():
                 raise ValueError(f'Unlisted document in {p["id"]}')
             sections = [{"title":line(headings[i]) if i < len(headings) else line(p["title"]), "text":line(q),"refs":section_refs[i]} for i,q in enumerate(p["paragraphs"])]
             people[p["id"]] = dict(name=p["name"],placeId=p["placeId"],otherPlaceIds=p.get("otherPlaceIds",[]),eraId=p["era"],years=line(p.get("whenLabel") or p["when"]),place=line(p.get("place")) or PLACE_LABELS.get(p["placeId"],p["placeId"]),headline=line(p["title"]),teaser=line(p["intro"]),sections=sections,publishedOn=p.get("publishedOn", "2026-12-01"),record={"title":line(rec.get("title")) or "Leggere la fonte","body":line(rec.get("body")) or line(p["sources"][0]["detail"]),"refs":[src_id(rec["sourceUrl"])] if rec.get("sourceUrl") and src_id(rec["sourceUrl"]) in sources else ids[:1]})
+            profile = people[p["id"]]
+            if p.get("companionLabel"):
+                connections.setdefault("vite/"+p["id"], []).append({
+                    "href": f"studi/{slug}/index.html", "title": line(d["title"])
+                })
+            if rec.get("atEnd"):
+                profile["record"]["atEnd"] = True
+            if media := p.get("testimony"):
+                if not re.fullmatch(r"https://video[.]corriere[.]it/video-embed/[a-zA-Z0-9-]+", media["embed"]):
+                    raise ValueError(f'Unsupported testimony player in {p["id"]}')
+                links = [{"url": item["url"], "label": line(item["label"])} for item in media["links"]]
+                media_refs = [src_id(item["url"]) for item in links]
+                if not set(media_refs).issubset(ids):
+                    raise ValueError(f'Unlisted testimony source in {p["id"]}')
+                profile["testimony"] = {key: line(media[key]) for key in ("title","credit","button","embed")}
+                profile["testimony"].update(links=links, refs=media_refs)
             if story_period is not None:
                 people[p["id"]]["storyPeriod"] = story_period
             if p.get("plateId"):
@@ -1124,7 +1143,7 @@ const researchDocuments = '''+payload(gallery)+''';
     if (editorialLabels.has(item.title)) item.localizedTitle = true;
   }
   for (const [id,p] of Object.entries(additions)) {
-    for (const section of [...p.sections,p.record]) section.refs = [...new Set(section.refs.map(ref=>aliases.get(ref) || ref))];
+    for (const section of [...p.sections,p.record,...(p.testimony ? [p.testimony] : [])]) section.refs = [...new Set(section.refs.map(ref=>aliases.get(ref) || ref))];
     if (p.playerSource) p.playerSource = aliases.get(p.playerSource) || p.playerSource;
     people[id] = p;
   }

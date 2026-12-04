@@ -885,6 +885,12 @@ const researchConnections = {
       "title": "Due case in via Orseolo"
     }
   ],
+  "vite/anna-maria-crasti": [
+    {
+      "href": "studi/bambini-esuli-di-pola/index.html",
+      "title": "Bambini di Pola, figli dell’esodo"
+    }
+  ],
   "vite/silvio-zulle": [
     {
       "href": "studi/bambini-esuli-di-pola/index.html#silvio-zulle",
@@ -5811,6 +5817,46 @@ const researchDocuments = [
     "by": "Eliana Mogorovich · Il Goriziano",
     "date": "28 maggio 2023",
     "origin": "La cronaca pubblicata il giorno dell’incontro riporta la riflessione conclusiva di Haffner e descrive l’apertura di Ziberna.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-5a048d45216310": {
+    "title": "Il Natale del 1945 a Orsera d’Istria",
+    "url": "https://www.anvgd.it/il-natale-del-1945-a-orsera-d-istria/",
+    "by": "Anna Maria Crasti · ANVGD",
+    "date": "24 dicembre 2022",
+    "origin": "Memoria autobiografica. Crasti descrive la cucina della nonna e riferisce la detenzione e le torture del padre a Parenzo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e8e4e539618785": {
+    "title": "Al Bernocchi la testimonianza dell’esule istriana Anna Maria Crasti",
+    "url": "https://primamilanoovest.it/scuola/al-bernocchi-la-testimonianza-dellesule-istriana-anna-maria-crasti/",
+    "by": "Prima Milano Ovest",
+    "date": "14 febbraio 2025",
+    "origin": "Resoconto dell’incontro del 13 febbraio a Legnano. Riporta il racconto di Crasti sulle domande della famiglia e sulla durata della separazione.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-7efdec6fe2a7a9": {
+    "title": "Giorno del ricordo, la testimonianza di Anna Maria Crasti, esule istriana, a Radio1 In vivavoce",
+    "url": "https://www.raiplaysound.it/audio/2022/02/Giorno-del-ricordo-la-testimonianza-di-Anna-Maria-Crasti-esule-istriana-a-Radio1-In-vivavoce-8369140c-18a3-4176-8009-caf3d0dcc081.html",
+    "by": "Rai Radio 1 · In vivavoce",
+    "date": "10 febbraio 2022",
+    "origin": "Testimonianza radiofonica di Anna Maria Crasti.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ffc5b71af25662": {
+    "title": "Anna Maria Crasti: «Papà sull’orlo della foiba, io prigioniera in Jugoslavia: la mia vita da esule»",
+    "url": "https://video.corriere.it/sette/anna-maria-crasti-papa-sull-orlo-della-foiba-io-prigioniera-in-jugoslavia-la-mia-vita-da-esule/35ae5d59-52bb-413f-a055-919d7c33bxlk",
+    "by": "Greta Sclaunich · Corriere TV",
+    "date": "5 febbraio 2025",
+    "origin": "Videointervista a cura di Greta Sclaunich.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-0a907d0812e31e": {
+    "title": "Gli esuli giuliano-dalmati partecipi delle celebrazioni del 2 Giugno",
+    "url": "https://www.anvgd.it/gli-esuli-giuliano-dalmati-partecipi-delle-celebrazioni-del-2-giugno/",
+    "by": "ANVGD",
+    "date": "5 giugno 2026",
+    "origin": "Il resoconto data la consegna dell’onorificenza al 2 giugno.",
     "link": "Apri la fonte"
   },
   "ricerca-a4f7e0ec3a8e46": {
@@ -15670,6 +15716,70 @@ const researchDocuments = [
     },
     "plateId": "studio-bambini-esuli-di-pola-fulvia-mattioli"
   },
+  "anna-maria-crasti": {
+    "name": "Anna Maria Crasti",
+    "placeId": "istria",
+    "otherPlaceIds": [
+      "trieste"
+    ],
+    "eraId": "esodo",
+    "years": "Nata nel 1941 · partenza nel 1947",
+    "place": "Orsera, Parenzo e Trieste",
+    "headline": "Un anno lontana dai genitori",
+    "teaser": "A Orsera, la vigilia di Natale del 1945, nonna Anna tiene fra le ginocchia una grande terrina a rose e lavora il baccalà con un cucchiaio di legno. Anna Maria Crasti, nata nel 1941, ricorderà quella festa come l’ultimo Natale trascorso con tutta la famiglia nella casa di Orsera. Un anno dopo, racconta, suo padre è detenuto a Parenzo, dove subisce torture.",
+    "sections": [
+      {
+        "title": "L’attesa con le due nonne",
+        "text": "Nel 1947 Anna Maria lascia l’Istria e raggiunge Trieste. Quando i genitori la rimandano per qualche settimana a Orsera dalle due nonne, Anna e Checca, pensano di rivederla presto. Ma le autorità jugoslave le negano il permesso di tornare a Trieste. I genitori e le nonne ripetono la domanda. Passa circa un anno prima che la bambina possa riabbracciare il padre e la madre.",
+        "refs": [
+          "ricerca-e8e4e539618785",
+          "ricerca-ffc5b71af25662"
+        ]
+      },
+      {
+        "title": "Il ricordo di Orsera",
+        "text": "Da adulta, Anna Maria porta nelle scuole la storia di quella separazione. In un ricordo pubblicato dall’ANVGD torna alla cucina di Orsera. Scrive che la terrina della nonna è ancora in casa sua, in vista.",
+        "refs": [
+          "ricerca-5a048d45216310",
+          "ricerca-e8e4e539618785"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-04",
+    "record": {
+      "title": "L’onorificenza",
+      "body": "Il 2 giugno 2026 Anna Maria Crasti ha ricevuto l’onorificenza di Cavaliere dell’Ordine al merito della Repubblica italiana.",
+      "refs": [
+        "ricerca-0a907d0812e31e"
+      ],
+      "atEnd": true
+    },
+    "testimony": {
+      "title": "La voce di Anna Maria Crasti",
+      "credit": "Greta Sclaunich · Corriere della Sera · 5 febbraio 2025",
+      "button": "Guarda qui il video del Corriere",
+      "embed": "https://video.corriere.it/video-embed/35ae5d59-52bb-413f-a055-919d7c33bxlk",
+      "links": [
+        {
+          "url": "https://www.raiplaysound.it/audio/2022/02/Giorno-del-ricordo-la-testimonianza-di-Anna-Maria-Crasti-esule-istriana-a-Radio1-In-vivavoce-8369140c-18a3-4176-8009-caf3d0dcc081.html",
+          "label": "Ascolta su Rai Radio 1 · 3 minuti"
+        },
+        {
+          "url": "https://video.corriere.it/sette/anna-maria-crasti-papa-sull-orlo-della-foiba-io-prigioniera-in-jugoslavia-la-mia-vita-da-esule/35ae5d59-52bb-413f-a055-919d7c33bxlk",
+          "label": "Apri l’intervista sul Corriere della Sera"
+        },
+        {
+          "url": "https://www.anvgd.it/il-natale-del-1945-a-orsera-d-istria/",
+          "label": "Leggi il ricordo del Natale a Orsera"
+        }
+      ],
+      "refs": [
+        "ricerca-7efdec6fe2a7a9",
+        "ricerca-ffc5b71af25662",
+        "ricerca-5a048d45216310"
+      ]
+    }
+  },
   "rudolf-leban": {
     "name": "Rudolf Leban",
     "placeId": "gorizia",
@@ -22017,7 +22127,7 @@ const researchDocuments = [
     if (editorialLabels.has(item.title)) item.localizedTitle = true;
   }
   for (const [id,p] of Object.entries(additions)) {
-    for (const section of [...p.sections,p.record]) section.refs = [...new Set(section.refs.map(ref=>aliases.get(ref) || ref))];
+    for (const section of [...p.sections,p.record,...(p.testimony ? [p.testimony] : [])]) section.refs = [...new Set(section.refs.map(ref=>aliases.get(ref) || ref))];
     if (p.playerSource) p.playerSource = aliases.get(p.playerSource) || p.playerSource;
     people[id] = p;
   }

@@ -25,6 +25,7 @@ for (const match of html.matchAll(/<script defer src="([^"?]+)(?:\?[^"]*)?"><\/s
   vm.runInContext(code, dataContext, {filename: name});
 }
 const {people, plates, sources, places, eras, chronology, itineraryStories, atlasVideosByRoute, parallelReadings, placeStudyGuides, researchPlaceNames, satelliteMap, storyGulfMap, storyRegionalMap, studyLinkFor, storyIllustration, relatedFilmList, evidenceQuotation, readingCitationMarkup, readingSourceShelf} = vm.runInContext("({people, plates, sources, places, eras, chronology, itineraryStories, atlasVideosByRoute, parallelReadings, placeStudyGuides, researchPlaceNames, satelliteMap, storyGulfMap, storyRegionalMap, studyLinkFor, storyIllustration, relatedFilmList, evidenceQuotation, readingCitationMarkup, readingSourceShelf: typeof readingSourceShelf === 'function' ? readingSourceShelf : null})", dataContext);
+const testimonyPanel = vm.runInContext("testimonyPanel", dataContext);
 const quoteEditions = JSON.parse(await readFile(path.join(site, "edizioni/citazioni.json"), "utf8"));
 const readingsByPerson = new Map(quoteEditions.map(entry => [entry.id, entry]));
 if (readingsByPerson.size !== quoteEditions.length) throw new Error("Duplicate quotation entry");
@@ -102,6 +103,7 @@ function staticPlayer(source) {
 function staticArticle(id, person, canonical) {
   const used = new Set(person.sections.flatMap(section => section.refs));
   for (const id of person.record.refs) used.add(id);
+  for (const ref of person.testimony?.refs || []) used.add(ref);
   if (person.playerSource) used.add(person.playerSource);
   const objectIds = [person.plateId,person.secondPlate,...(person.folio?.pages || [])].filter(Boolean);
   for (const id of objectIds) {
@@ -118,7 +120,7 @@ function staticArticle(id, person, canonical) {
   const routeLink = itinerary ? `<section class="person-section"><h2>Un itinerario documentato</h2><a href="index.html#itinerari/${id}/${escapeHtml(itinerary.stops[0].id)}">Segui le tappe sulla carta</a></section>` : "";
   const quote = evidenceQuotation(record,escapeHtml);
   const citation = readingCitationMarkup("story",person.name + " · " + person.headline,canonical,escapeHtml,"it");
-  return `<article class="wrap inner-page person-reader"><header class="person-head"><p class="micro overline"><span>${escapeHtml(person.years)}</span> · <span>${escapeHtml(person.place)}</span></p><h1>${escapeHtml(person.name)}</h1><p class="person-headline">${escapeHtml(person.headline)}</p><p class="lead">${escapeHtml(person.teaser)}</p></header>
+  return `<article class="wrap inner-page person-reader"><header class="person-head"><p class="micro overline"><span>${escapeHtml(person.years)}</span> · <span>${escapeHtml(person.place)}</span></p><h1>${escapeHtml(person.name)}</h1><p class="person-headline">${escapeHtml(person.headline)}</p><p class="lead">${escapeHtml(person.teaser)}</p>${testimonyPanel(person.testimony,escapeHtml)}</header>
   <div class="person-essay">${stillImage(person.plateId)}${sections}<section class="story-evidence"><h2>${escapeHtml(record.title)}</h2>${quote}<p>${escapeHtml(record.body)}</p>${paragraphReferences(record.refs)}</section>${stillImage(person.secondPlate)}${folio}
   ${routeLink}${videoLinks}${studyLinkFor(id)}<section class="person-section"><h2>Fonti della storia</h2><ul class="static-references">${sourceList([...used])}</ul></section>${citation}</div></article>`;
 }

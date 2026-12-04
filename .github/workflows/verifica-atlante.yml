@@ -33,4 +33,14 @@ jobs:
           echo "CHROME_BIN=$chrome_bin" >> "$GITHUB_ENV"
 
       - name: Check local public pages in Chrome
+        env:
+          ATLAS_PREVIEW_DIR: ${{ runner.temp }}/atlas-previews
         run: node .redazione/check-public-browser.cjs
+
+      - name: Save public reading previews
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: atlas-previews
+          path: ${{ runner.temp }}/atlas-previews/*.png
+          retention-days: 2
