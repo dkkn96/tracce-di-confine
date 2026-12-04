@@ -32,3 +32,6 @@ figure{margin:1rem 0}figure img{display:block;width:auto;height:auto;max-width:1
 #changed,#warning{padding:.8rem;background:#ffebcf;color:#683817}
 #export,#heading,#summary{scroll-margin-top:1rem}
 @media(max-width:620px){nav{grid-template-columns:minmax(0,1fr);gap:0}.line>button{flex:auto}#prose{font-size:1.15rem}}
+#sources label,#photos label{font-size:.91rem;color:#48594e;margin:.5rem 0 1.3rem}
+#sources select,#photos select{max-width:21rem;font-size:1rem}
+#sources li{padding-bottom:.5rem;border-bottom:1px solid #ccd2c9}

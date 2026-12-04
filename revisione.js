@@ -33,6 +33,17 @@
     el('item').replaceChildren(...list.map((r,i)=>new Option((i+1)+'. '+r.title+(status(r)?' · '+status(r):''),r.id)));
     el('item').value=row.id;
   }
+  function materialChoice(key,label){
+    const box=node('label','Scelta per questo materiale');
+    const select=document.createElement('select');
+    select.dataset.material=key;select.dataset.label=label;
+    for(const choice of ['','Tenere','Verificare','Rimandare','Togliere']){
+      select.add(new Option(choice||'Nessuna indicazione',choice));
+    }
+    select.value=drafts.get(row.id)?.materials?.[key]?.choice||'';
+    select.onchange=save;
+    box.append(select);return box;
+  }
   function invalidate(){el('report').hidden=true;el('feedback').textContent='';}
   function save(event){
     const old=drafts.get(row.id);
@@ -42,9 +53,16 @@
     if(event.target===el('replacement') && text!==row.text && (!el('decision').value||['Prima lettura conclusa','Riletto, va bene così'].includes(el('decision').value)) && !stale)
       el('decision').value='Propongo modifiche';
     if(event.target===el('note') && el('decision').value==='Riletto, va bene così') el('decision').value='Da verificare';
-    const d={version:reconciled?row.version:old.version, original:reconciled?row.text:old.original,
+    const materials={...old?.materials};
+    if(event.target.dataset.material){
+      const {material,label}=event.target.dataset;
+      if(event.target.value)materials[material]={label,choice:event.target.value};
+      else delete materials[material];
+      if(el('decision').value==='Riletto, va bene così')el('decision').value='Da verificare';
+    }
+    const d={materials,version:reconciled?row.version:old.version, original:reconciled?row.text:old.original,
       text,note:el('note').value,decision:el('decision').value};
-    const empty=d.original===text && !d.note && !d.decision && reconciled;
+    const empty=!Object.keys(materials).length && d.original===text && !d.note && !d.decision && reconciled;
     if(empty) drafts.delete(row.id);else drafts.set(row.id,d);
     try {
       if(empty) localStorage.removeItem(prefix+row.id);
@@ -70,11 +88,11 @@
     el('photos').querySelector('div').replaceChildren(...row.images.map(i=>{
       const f=node('figure',''),a=link(i.src,''),img=new Image();
       img.alt=i.alt;img.src=i.src;img.loading='lazy';a.append(img);
-      f.append(a,node('figcaption',i.caption),link(i.src,'Apri l’immagine intera ↗'));return f;
+      f.append(a,node('figcaption',i.caption),link(i.src,'Apri l’immagine intera ↗'),materialChoice(i.src,i.alt));return f;
     }));
     const sources=el('sources');sources.open=false;sources.hidden=!row.links.length;
     sources.querySelector('summary').textContent='Fonti e collegamenti ('+row.links.length+')';
-    sources.querySelector('ul').replaceChildren(...row.links.map(i=>{const li=node('li','');li.append(link(i.href,i.label));return li;}));
+    sources.querySelector('ul').replaceChildren(...row.links.map(i=>{const li=node('li','');li.append(link(i.href,i.label));if(!row.images.some(image=>image.src===i.href))li.append(materialChoice(i.href,i.label));return li;}));
     el('previous').hidden=el('changed').hidden=!stale;
     el('previous').open=false;el('previous').querySelector('p').textContent=stale?d.original:'';
     el('replacement').value=d?.text??row.text;
@@ -105,6 +123,9 @@
           if(paragraph!==before[i]) lines.push('Al posto di',before[i],'Propongo',paragraph||'[Eliminare il passaggio]');
         });
       } else lines.push('Testo proposto per la sezione',d.text||'[Proposta di eliminazione del testo]');
+    }
+    for(const [url,item] of Object.entries(d.materials||{})){
+      lines.push(item.choice+' — '+item.label+'\n'+new URL(url,'https://dkkn96.github.io/tracce-di-confine/').href);
     }
     if(d.note.trim())lines.push('Note',d.note.trim());
     lines.push('Riferimento '+r.id+' · '+d.version);

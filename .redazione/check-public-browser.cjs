@@ -324,6 +324,9 @@ async function checkReview(browser) {
     await page.locator('#rewrite summary').click();
     await page.locator('#replacement').fill(original+' '+marker);
     await page.locator('#note').fill('Controllare la didascalia');
+    await page.locator('#photos select').first().selectOption('Togliere');
+    await page.locator('#sources summary').click();
+    await page.locator('#sources select').first().selectOption('Verificare');
     assert.equal(await page.locator('#decision').inputValue(),'Propongo modifiche');
     await page.locator('#next').click();
     assert.equal(await page.locator('#note').inputValue(),'');
@@ -336,7 +339,8 @@ async function checkReview(browser) {
     await page.locator('#scope').selectOption('all');
     await page.locator('#export [data-export]').click();
     const text = await page.locator('#summary').inputValue();
-    for(const part of [marker,'Controllare la didascalia','Prima lettura conclusa'])assert.ok(text.includes(part));
+    assert.equal(await page.locator('#photos select').first().inputValue(),'Togliere');
+    for(const part of [marker,'Controllare la didascalia','Prima lettura conclusa','Togliere —','Verificare —'])assert.ok(text.includes(part));
     const download=page.waitForEvent('download');
     await page.locator('#download').click();
     assert.equal(await fsp.readFile(await (await download).path(),'utf8'),text);
