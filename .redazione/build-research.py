@@ -1103,6 +1103,16 @@ def build():
                     links=[["vite/"+person,names[person]] for person in card["people"]])
                 if "mapHref" in card:
                     new_places[place["id"]]["mapHref"] = card["mapHref"]
+                if photo := card.get("image"):
+                    key = "luogo-" + place["id"]
+                    new_places[place["id"]]["plateId"] = key
+                    illustrations[key] = {
+                        **{field: photo[field] for field in ("src", "previewSrc", "width", "height", "url")},
+                        **{field: line(photo[field]) for field in ("alt", "caption", "credit")},
+                        "title": PLACE_LABELS[place["id"]],
+                        "license": {"label": photo["license"], "url": photo["licenseUrl"]},
+                        "nativeZoom": True,
+                    }
         images = [(d.get("image") or {}, "", d["title"], "")]
         for chapter in d.get("chapters", []):
             for doc_id, plate in document_pages(chapter):

@@ -499,6 +499,8 @@ async function checkResponsive(browser, lang) {
       ['study', ROUTES[lang].study, false],
       ['sport', ROUTES[lang].study.replace('bambini-esuli-di-pola', 'sport-esodo'), false],
       ['holidays', ROUTES[lang].study.replace('bambini-esuli-di-pola', 'feste-prima-e-dopo-esodo'), false],
+      ['orsera', ROUTES[lang].study.replace('studi/bambini-esuli-di-pola', 'luoghi/orsera'), false],
+      ['orsera-map', ROUTES[lang].home + '#luoghi/orsera', false],
       ['interview', ROUTES[lang].study.replace('studi/bambini-esuli-di-pola', 'persone/abdon-pamich'), false],
       ['reading', ROUTES[lang].reading, false]
     ];
@@ -508,6 +510,31 @@ async function checkResponsive(browser, lang) {
       for (const [label, route, isHome] of routes) {
         await open(page, route);
         await mainReady(page, isHome);
+        if (label === 'orsera' || label === 'orsera-map') {
+          const photo = page.locator('main figure').filter({has:page.locator('img[src$="orsera-polischuk-2021-720.webp"]')});
+          await photo.waitFor({state:'visible',timeout:12000});
+          await photo.locator('img').evaluate(img => img.decode());
+          const caption = await photo.locator('figcaption').innerText();
+          assert.match(caption, {it:/Orsera, 28 agosto 2021/,en:/Vrsar \/ Orsera, 28 August 2021/,sl:/Vrsar, 28\. avgusta 2021/}[lang]);
+          assert.match(caption, /Ekaterina Polischuk/);
+          assert.equal(await photo.locator('a[href="https://commons.wikimedia.org/wiki/File:Aerial_view_to_Vrsar.jpg"]').count(), 1);
+          assert.equal(await photo.locator('a[href="https://creativecommons.org/licenses/by-sa/4.0/"]').count(), 1);
+          if (width === 375 || width === 1440) {
+            if (process.env.ATLAS_PREVIEW_DIR) {
+              await page.screenshot({path:path.join(process.env.ATLAS_PREVIEW_DIR, label+'-'+lang+'-'+width+'.png'),fullPage:true});
+            }
+            const trigger = photo.locator('[data-local-photo],[data-open-plate]');
+            await trigger.focus();
+            await trigger.press('Enter');
+            const viewer = page.locator('#plate-viewer[open]');
+            await viewer.waitFor({state:'visible',timeout:8000});
+            const full = viewer.locator('#plate-stage img[src$="orsera-polischuk-2021-1600.webp"]');
+            assert.equal(await full.evaluate(async img => { await img.decode(); return img.naturalWidth; }), 1600);
+            assert.match(await viewer.locator('.viewer-caption').innerText(), /Ekaterina Polischuk/);
+            await page.keyboard.press('Escape');
+            await viewer.waitFor({state:'hidden',timeout:8000});
+          }
+        }
         if (label === 'holidays') {
           const cover = page.locator('main .study-opening img');
           await cover.evaluate(img => img.decode());

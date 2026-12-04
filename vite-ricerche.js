@@ -22190,6 +22190,22 @@ const researchDocuments = [
       "label": "Gazzetta Ufficiale · condizioni di riproduzione",
       "url": "https://www.gazzettaufficiale.it/"
     }
+  },
+  "luogo-orsera": {
+    "src": "assets/orsera-polischuk-2021-1600.webp",
+    "previewSrc": "assets/orsera-polischuk-2021-720.webp",
+    "width": 1600,
+    "height": 1066,
+    "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_to_Vrsar.jpg",
+    "alt": "Orsera dall’alto. Il campanile emerge fra i tetti del centro storico. A sinistra si apre il porto, con le isole sullo sfondo.",
+    "caption": "Orsera, 28 agosto 2021. Il centro storico, il porto e le isole. Fotografia di Ekaterina Polischuk.",
+    "credit": "Wikimedia Commons · Immagine ridimensionata e convertita per il sito",
+    "title": "Orsera",
+    "license": {
+      "label": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "nativeZoom": true
   }
 };
   const byURL = new Map(Object.entries(sources).map(([id,item])=>[item.url,id]));
@@ -22263,7 +22279,8 @@ const researchDocuments = [
         "vite/anna-maria-crasti",
         "Anna Maria Crasti"
       ]
-    ]
+    ],
+    "plateId": "luogo-orsera"
   },
   "seiane": {
     "region": "Ciceria, a nord-ovest di Fiume",

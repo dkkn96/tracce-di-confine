@@ -23,10 +23,10 @@ const ARCHIVAL_PLACE_IMAGES = Object.freeze({
   zara: {plate:"zaraTerraferma", source:"zara-porta-terraferma"},
 });
 
-function archivalImageFor(id, guideImages, plates, sources, interfaceTranslations) {
-  const definition = ARCHIVAL_PLACE_IMAGES[id];
+function archivalImageFor(id, guideImages, plates, sources, interfaceTranslations, placeImage) {
+  const definition = placeImage ? {image:{...placeImage,linkCredit:true}} : ARCHIVAL_PLACE_IMAGES[id];
   if (!definition) return null;
-  let image;
+  let image = definition.image;
   if (definition.guide) image = guideImages[definition.guide];
   else if (definition.plate) {
     const plate = plates[definition.plate];
@@ -80,7 +80,10 @@ function archiveImageMarkup(image, escapeHtml) {
   const license = rights === "Public Domain" ? "Pubblico dominio" : rights || "Diritti dichiarati nella scheda";
   const titleMarkup = title ? `<strong>${escapeHtml(title)}</strong> · ` : "";
   const captionMarkup = caption ? `<span>${escapeHtml(caption)}</span> ` : "";
-  return `<figure class="document-plate place-archive-image"><a class="plate-image" href="${escapeHtml(image.src)}" data-local-photo data-title="${escapeHtml(alt)}" aria-label="Apri immagine a dimensione naturale"><img src="${escapeHtml(image.smallSrc)}" width="${image.originalWidth}" height="${image.originalHeight}" loading="lazy" decoding="async" alt="${escapeHtml(alt)}"><span class="plate-action">Apri immagine a dimensione naturale</span></a><figcaption>${titleMarkup}${captionMarkup}<span>${escapeHtml(credit)}</span><small> · <a href="${escapeHtml(image.url)}">Scheda d’archivio e diritti</a> · <a href="${escapeHtml(image.licenseUrl)}">${escapeHtml(license)}</a></small></figcaption></figure>`;
+  const attribution = image.linkCredit
+    ? `<small><a href="${escapeHtml(image.url)}">${escapeHtml(credit)}</a> · `
+    : `<span>${escapeHtml(credit)}</span><small> · <a href="${escapeHtml(image.url)}">Scheda d’archivio e diritti</a> · `;
+  return `<figure class="document-plate place-archive-image"><a class="plate-image" href="${escapeHtml(image.src)}" data-local-photo data-title="${escapeHtml(alt)}" aria-label="Apri immagine a dimensione naturale"><img src="${escapeHtml(image.smallSrc)}" width="${image.originalWidth}" height="${image.originalHeight}" loading="lazy" decoding="async" alt="${escapeHtml(alt)}"><span class="plate-action">Apri immagine a dimensione naturale</span></a><figcaption>${titleMarkup}${captionMarkup}${attribution}<a href="${escapeHtml(image.licenseUrl)}">${escapeHtml(license)}</a></small></figcaption></figure>`;
 }
 
 function sourceMarkup(records, escapeHtml) {
@@ -258,6 +261,8 @@ export async function staticPlacePages({template,rootAddress,site,places,people,
   if (!uniqueIds.length) throw new Error("No places available to publish");
 
   const research = JSON.parse(await readFile(path.join(site,"edizioni/ricerche/servola.json"),"utf8"));
+  const gazetteer = JSON.parse(await readFile(path.join(site,"edizioni/ricerche/nomi.json"),"utf8"));
+  const placeImages = new Map(gazetteer.places.map(place => [place.id,place.mapEntry?.image]));
   const interfaceTranslations = new Map(JSON.parse(await readFile(path.join(site,"edizioni/interfaccia.json"),"utf8")).map(item => [item.it,item]));
   const guideImages = {};
   for (const definition of Object.values(ARCHIVAL_PLACE_IMAGES)) {
@@ -316,7 +321,7 @@ export async function staticPlacePages({template,rootAddress,site,places,people,
       secondaryPeople:unique(relation.secondary).filter(personId=>!relation.primary.includes(personId)).sort((a,b)=>people[a].name.localeCompare(people[b].name,"it")),
       studies:guides[id] || [],
       sources:refs,
-      image:archivalImageFor(id,guideImages,plates,sources,interfaceTranslations),
+      image:archivalImageFor(id,guideImages,plates,sources,interfaceTranslations,placeImages.get(id)),
       placeIds:knownIds,
       pointLinks,
       interactive:Boolean(place),

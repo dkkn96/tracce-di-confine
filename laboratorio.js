@@ -344,6 +344,7 @@ function placePage(id) {
     `<a class="text-action" href="#carta/luoghi/${id}">${icon("location")}Trova il luogo sulla veduta satellitare</a>`;
   main.innerHTML = `<div class="wrap inner-page">${readerCrumbs("luoghi","Luoghi",place.region)}
     <div class="atlas-reader"><article><header class="essay-head"><p class="micro overline">${place.region}</p><h1 tabindex="-1">${place.name}</h1><p class="lead">${place.intro}</p></header>
+    ${place.plateId ? plateFigure(place.plateId) : ""}
     <section class="essay-section"><h2>${place.years}</h2><p>${place.text}</p>${sourceLinks(place.refs)}</section></article>
     <aside class="article-related"><p><a class="text-action" href="luoghi/${id}/index.html">Apri la scheda del luogo</a></p>${storiesAlong("placeId",id)}${researchLinksFor("luoghi/"+id)}${linkedFilms("index.html#luoghi/"+id)}<h2>Nella storia del luogo</h2>${entryLinks(place.links)}${mapLink}<a class="text-action map-to-history" href="#carta/1945">I confini nel 1945, 1947 e 1954</a></aside></div>
     <section class="other-places"><h2>Altri luoghi</h2><div class="place-list">${placeRows()}</div></section></div>`;

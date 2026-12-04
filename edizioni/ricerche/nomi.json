@@ -668,6 +668,31 @@
         "people": [
           "anna-maria-crasti"
         ],
+        "image": {
+          "src": "assets/orsera-polischuk-2021-1600.webp",
+          "previewSrc": "assets/orsera-polischuk-2021-720.webp",
+          "shareSrc": "assets/orsera-polischuk-2021-social.jpg",
+          "width": 1600,
+          "height": 1066,
+          "alt": {
+            "it": "Orsera dall’alto. Il campanile emerge fra i tetti del centro storico. A sinistra si apre il porto, con le isole sullo sfondo.",
+            "en": "Aerial view of Vrsar / Orsera. The bell tower rises above the old town. The harbour lies to the left, with the islands in the distance.",
+            "sl": "Vrsar iz zraka. Nad strehami starega mestnega jedra se dviga zvonik. Na levi je pristanišče, v ozadju pa otoki."
+          },
+          "caption": {
+            "it": "Orsera, 28 agosto 2021. Il centro storico, il porto e le isole. Fotografia di Ekaterina Polischuk.",
+            "en": "Vrsar / Orsera, 28 August 2021. The old town, the harbour and the islands. Photograph by Ekaterina Polischuk.",
+            "sl": "Vrsar, 28. avgusta 2021. Staro mestno jedro, pristanišče in otoki. Avtorica fotografije je Ekaterina Polischuk."
+          },
+          "credit": {
+            "it": "Wikimedia Commons · Immagine ridimensionata e convertita per il sito",
+            "en": "Wikimedia Commons · Image resized and converted for the website",
+            "sl": "Wikimedijina zbirka · Slika je pomanjšana in pretvorjena za splet"
+          },
+          "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_to_Vrsar.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
         "intro": {
           "it": "A Orsera, la vigilia di Natale del 1945, nonna Anna tiene fra le ginocchia una grande terrina a rose e lavora il baccalà con un cucchiaio di legno. Anna Maria Crasti, nata nel 1941, ricorderà quella festa come l’ultimo Natale trascorso con tutta la famiglia nella casa di Orsera. Un anno dopo, racconta, suo padre è detenuto a Parenzo, dove subisce torture.",
           "en": "On Christmas Eve 1945 in Vrsar (Orsera), Grandmother Anna holds a large rose-patterned bowl between her knees and beats salt cod with a wooden spoon. Anna Maria Crasti, born in 1941, would remember this as the last Christmas the whole family spent together in their home in Orsera. A year later, she recalls, her father was in prison in Poreč (Parenzo), where he was tortured.",
