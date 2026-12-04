@@ -5764,7 +5764,7 @@ const researchDocuments = [
     "url": "https://www.anvgd.it/i-quadri-del-ricordo-una-raccolta-di-testimonianze/",
     "by": "Emanuele Bugli · Nicolò Nigri · Gianluca De Santi",
     "date": "",
-    "origin": "Abbiamo consultato un estratto del racconto dedicato a Fulvia Mattioli. Da qui provengono la data della partenza, la destinazione, il nome del piroscafo e il ricordo di Vergarolla. Il collegamento porta alla presentazione del progetto dell’ANVGD.",
+    "origin": "Per queste due storie abbiamo letto gli estratti destinati al volume. Fulvia Mattioli ricorda la partenza da Pola e il nome della nave. Erminia Dionis Bernobi racconta la musica in paese, il viaggio verso Muggia e l’aiuto dei compaesani. Il collegamento apre la presentazione del progetto dell’ANVGD.",
     "link": "Apri la fonte"
   },
   "ricerca-ee8e976e835b25": {
@@ -13459,7 +13459,7 @@ const researchDocuments = [
     "url": "https://www.ilponterosso.eu/wp-content/uploads/2023/03/PR-89.pdf",
     "by": "Elis Deghenghi Olujić · Il Ponte rosso",
     "date": "Febbraio 2023 · n. 89",
-    "origin": "pp. 12–15. Pp. 12–13 per il profilo professionale, il ritorno alla casa di famiglia a Cosala e i fogli di ricette ritrovati.",
+    "origin": "Alle pagine 12 e 13 Elis Deghenghi Olujić ricostruisce il lavoro di Marchig e il ritrovamento dei fogli di ricette nella casa di Cosala.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
@@ -13486,7 +13486,7 @@ const researchDocuments = [
     "url": "https://havc.hr/file/publication/file/havc-web-katalog-2.pdf#page=143",
     "by": "Hrvatski audiovizualni centar · Centro audiovisivo croato (HAVC)",
     "date": "2022 · p. 141 del catalogo",
-    "origin": "La scheda ufficiale del cortometraggio riporta regia e sceneggiatura di Laura Marchig, durata 32′28″ e sinossi sul ritorno alla casa ancestrale a Kozala. Il PDF mostra anche un fotogramma, senza indicarne una licenza di riuso.",
+    "origin": "La scheda del Centro audiovisivo croato contiene un fotogramma, indica la durata del film (32 minuti e 28 secondi) e descrive il ritorno nella casa di famiglia a Cosala. Laura Marchig firma la sceneggiatura e la regia.",
     "link": "Apri la fonte",
     "localizedBy": true
   },

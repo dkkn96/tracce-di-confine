@@ -280,8 +280,9 @@ async function checkNamesAndReadingLink(page, lang) {
   const opening = page.locator('.study-opening .study-intro a');
   const expected = ['silvio-zulle', 'egea-haffner', 'giulio-marongiu', 'sergio-endrigo', 'claudio-bronzin', 'lidia-bastianich', 'fulvia-mattioli'];
   assert.deepEqual(await opening.evaluateAll(links => links.map(link => link.hash.slice(1))), expected);
-  assert.deepEqual(await page.locator('.study-chapters > section').evaluateAll(
-    sections => sections.map(section => section.id).slice(0, expected.length)), expected);
+  const chapterIds = await page.locator('.study-chapters > section').evaluateAll(
+    sections => sections.map(section => section.id));
+  assert.deepEqual(chapterIds.slice(0, expected.length), expected);
   for (const [index, id] of expected.entries()) {
     const entry = opening.nth(index);
     const name = (await entry.innerText()).trim();
