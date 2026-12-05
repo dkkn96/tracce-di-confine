@@ -224,7 +224,7 @@ function pageFor(template, rootAddress, record, context, escapeHtml) {
     <div class="atlas-reader"><div><header class="essay-head"><p class="micro overline">${escapeHtml(record.region || record.contextLabel || "Luogo citato nell’atlante")}</p><h1 tabindex="-1">${escapeHtml(record.name)}</h1>${record.description ? `<p class="lead">${escapeHtml(record.description)}</p>` : ""}</header>
       ${archivalImage}
       ${record.sections.map(section => `<section class="essay-section">${section.title ? `<h2>${escapeHtml(section.title)}</h2>` : ""}${(section.paragraphs || [section.text]).filter(Boolean).map(text => `<p>${escapeHtml(text)}</p>`).join("\n")}</section>`).join("\n")}
-      ${references}</div>${related}</div>
+      ${record.readingHtml || ""}${references}</div>${related}</div>
   </article>`;
   const socialImage = context.image ? {
     url:new URL(context.image.shareSrc,rootAddress).href,
@@ -291,7 +291,7 @@ export async function staticPlacePages({template,rootAddress,site,places,people,
     let refs = [];
     if (place) {
       record = {id,name:place.name,region:place.region,years:place.years,description:place.intro || "",text:place.text || "",links:place.links || [],
-        mapHref:place.mapHref,sections:[{title:place.years,text:place.text || ""}]};
+        mapHref:place.mapHref,readingHtml:place.readingHtml,sections:[{title:place.years,text:place.text || ""}]};
       refs = (place.refs || []).map(ref => {
         const source = sources[ref];
         if (!source) throw new Error(`Missing place reference ${ref} (${id})`);

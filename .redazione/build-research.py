@@ -162,6 +162,26 @@ def validate_story_period(item_id, display_period, explicit_period=None):
 def a(href, label, attrs=""):
     return f'<a href="{escape(href,quote=True)}"{attrs}>{escape(label)}</a>'
 
+def place_reading(reading):
+    """Share one escaped, translatable passage between the place page and map."""
+    article = reading["article"]
+    context = reading["context"]
+    for url in (article["url"], article["scan"], context["url"]):
+        if urlparse(url).scheme != "https" or not urlparse(url).netloc:
+            raise ValueError(f"Invalid place reading link: {url}")
+    if not re.fullmatch(r"[a-z0-9-]+", reading["id"]):
+        raise ValueError("Invalid place reading anchor")
+    text = "".join(f'<p>{escape(line(p))}</p>' for p in reading["paragraphs"])
+    title = a(article["url"], article["title"], ' lang="it" translate="no"')
+    page = a(article["scan"], line(article["page"]),
+             ' aria-label="' + escape(line(article["scanLabel"]), quote=True) + '"')
+    return (f'<section class="essay-section place-reading" id="{reading["id"]}">'
+            f'<h2>{escape(line(reading["title"]))}</h2>{text}'
+            f'<footer class="study-refs"><p>{escape(article["author"])}, «{title}», '
+            f'<cite translate="no">{escape(article["journal"])}</cite>, '
+            f'<span>{escape(line(article["issue"]))}</span>, {page}.</p>'
+            f'<p>{a(context["url"], line(context["label"]))}</p></footer></section>')
+
 def refs(items, anchor_prefix=None):
     out = []
     for number, source in enumerate(items, 1):
@@ -1103,6 +1123,8 @@ def build():
                     links=[["vite/"+person,names[person]] for person in card["people"]])
                 if "mapHref" in card:
                     new_places[place["id"]]["mapHref"] = card["mapHref"]
+                if reading := card.get("reading"):
+                    new_places[place["id"]]["readingHtml"] = place_reading(reading)
                 if photo := card.get("image"):
                     key = "luogo-" + place["id"]
                     new_places[place["id"]]["plateId"] = key

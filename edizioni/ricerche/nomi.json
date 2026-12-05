@@ -702,6 +702,61 @@
           "it": "Nel 1947 Anna Maria lascia l’Istria e raggiunge Trieste. Quando i genitori la rimandano per qualche settimana a Orsera dalle due nonne, Anna e Checca, pensano di rivederla presto. Ma le autorità jugoslave le negano il permesso di tornare a Trieste. I genitori e le nonne ripetono la domanda. Passa circa un anno prima che la bambina possa riabbracciare il padre e la madre.",
           "en": "In 1947 Anna Maria left Istria for Trieste. When her parents sent her back to Orsera to spend a few weeks with her grandmothers, Anna and Checca, they expected to see her again soon. The Yugoslav authorities, however, refused her permission to return to Trieste. Her parents and grandmothers applied repeatedly. About a year passed before she could embrace her mother and father again.",
           "sl": "Leta 1947 je Anna Maria zapustila Istro in prišla v Trst. Ko so jo starši za nekaj tednov poslali nazaj v Vrsar k babicama Anni in Checci, so pričakovali, da jo bodo kmalu spet videli. Toda jugoslovanske oblasti ji niso dovolile vrnitve v Trst. Starši in babici so večkrat vložili prošnjo. Minilo je približno leto dni, preden je deklica lahko znova objela očeta in mater."
+        },
+        "reading": {
+          "id": "campanile-e-cartolina",
+          "title": {
+            "it": "Il campanile e la cartolina",
+            "en": "The bell tower and the postcard",
+            "sl": "Zvonik in razglednica"
+          },
+          "paragraphs": [
+            {
+              "it": "Quando Anna Maria Crasti era bambina, la chiesa di San Martino dominava già il porto di Orsera dall’alto del colle. Il campanile che oggi le sorge accanto ancora non c’era. I lavori per costruirlo iniziarono nel 1989 e terminarono nel 1991.",
+              "en": "When Anna Maria Crasti was a child, the church of St Martin already overlooked the harbour of Vrsar / Orsera from the hilltop. The bell tower that stands beside it today had yet to be built. Work began in 1989 and finished in 1991.",
+              "sl": "Ko je bila Anna Maria Crasti še otrok, je cerkev sv. Martina že stala na vrhu hriba nad vrsarskim pristaniščem. Zvonika, ki se danes dviga ob njej, takrat še ni bilo. Graditi so ga začeli leta 1989 in ga dokončali leta 1991."
+            },
+            {
+              "it": "Nel 1994 Fausto D’Asta è sulla riva con la moglie. Guarda il paese e si accorge che qualcosa è cambiato. È lei a fargli notare il campanile. D’Asta si precipita a una rivendita di cartoline e ne trova una che mostra Orsera proprio dalla riva, come la ricorda lui, senza la torre.",
+              "en": "In 1994 Fausto D’Asta stands on the waterfront with his wife. As he looks up at the town, he notices that something has changed. His wife points out the bell tower. D’Asta hurries over to a postcard stall and finds a view of the town from the waterfront, just as he remembers it, without the tower.",
+              "sl": "Leta 1994 stoji Fausto D’Asta z ženo na obali. Ko se ozre proti mestu, opazi, da se je nekaj spremenilo. Žena ga opozori na zvonik. D’Asta pohiti do stojnice z razglednicami. Na eni od njih je pogled z obale na Vrsar, kakršnega se spominja, še brez zvonika."
+            },
+            {
+              "it": "Poco dopo, per cinque kune, sale fino alla cella campanaria. Dalla torre che mancava nella cartolina vede ora i tetti del paese, la baia e le isolette.",
+              "en": "A little later he pays five kuna to climb up to the bells. From the very tower missing from the postcard he can now see the rooftops, the bay and the small islands beyond.",
+              "sl": "Malo zatem plača pet kun in se povzpne do zvonov. Prav z zvonika, ki ga na razglednici ni, zdaj vidi mestne strehe, zaliv in otočke."
+            }
+          ],
+          "article": {
+            "author": "Fausto D’Asta",
+            "title": "Ritorno a Orsera. Il campanile nuovo",
+            "url": "https://arenadipola.com/articoli/24315",
+            "journal": "L’Arena di Pola",
+            "issue": {
+              "it": "9 marzo 1996, n. 2925",
+              "en": "9 March 1996, no. 2925",
+              "sl": "9. marca 1996, št. 2925"
+            },
+            "page": {
+              "it": "p. 1",
+              "en": "p. 1",
+              "sl": "str. 1"
+            },
+            "scan": "https://arenadipola.com/immagini/pagine/1996/96-0309p001.jpg",
+            "scanLabel": {
+              "it": "p. 1, scansione originale del 9 marzo 1996 (JPG)",
+              "en": "p. 1, scan of the original page from 9 March 1996 (JPG)",
+              "sl": "str. 1, posnetek izvirne strani z dne 9. marca 1996 (JPG)"
+            }
+          },
+          "context": {
+            "url": "https://www.zupavrsar.com/vrsarske-znamenitosti/vrsarski-zvonik",
+            "label": {
+              "it": "Parrocchia di Orsera · Le date di costruzione del campanile",
+              "en": "Parish of Vrsar / Orsera · Construction dates of the bell tower",
+              "sl": "Župnija Vrsar · Podatki o gradnji zvonika"
+            }
+          }
         }
       }
     },

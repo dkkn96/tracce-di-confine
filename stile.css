@@ -361,6 +361,10 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
 .essay-section{margin:2rem 0;max-width:76ch}
 .essay-section h2{font-size:clamp(1.65rem,2.65vw,2.4rem);margin-bottom:.55rem}
 .essay-section>p{font-size:clamp(1rem,1.2vw,1.14rem);line-height:1.69}
+.place-reading{scroll-margin-top:1.5rem}
+.place-reading>p+p{margin-top:.85em}
+.place-reading .study-refs{display:grid;gap:.45rem;margin-top:1.2rem;font-size:.96rem;line-height:1.65;max-width:66ch}
+.place-reading a[aria-label]{white-space:nowrap}
 .study-refs{display:flex;flex-wrap:wrap;align-items:baseline;gap:.1rem .85rem;margin-top:.7rem;border-left:2px solid #b9c3ad;padding-left:.78rem}
 .study-refs>span{font-size:.81rem;font-weight:650;color:var(--mute)}
 .study-refs .external,.time-links .external{font-size:.88rem;min-height:0;padding:.15rem 0;display:inline}

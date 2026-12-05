@@ -21,6 +21,8 @@ const PUBLISHED_BASE = 'https://dkkn96.github.io/tracce-di-confine/';
 const CHROME = process.env.CHROME_BIN || '/usr/bin/google-chrome';
 const EXPECTED_PLAYWRIGHT = '1.62.1';
 const WIDTHS = [320, 375, 768, 1024, 1440];
+const orseraReading = JSON.parse(fs.readFileSync(path.join(ROOT, 'edizioni/ricerche/nomi.json'), 'utf8'))
+  .places.find(place => place.id === 'orsera').mapEntry.reading;
 const LANGS = ['it', 'en', 'sl'];
 const SITE_NAMES = {it:'Storie del confine orientale',en:'Stories from the Eastern Borderlands',sl:'Zgodbe z vzhodne meje'};
 const ROUTES = {
@@ -511,6 +513,17 @@ async function checkResponsive(browser, lang) {
         await open(page, route);
         await mainReady(page, isHome);
         if (label === 'orsera' || label === 'orsera-map') {
+          const reading = page.locator('main section#' + orseraReading.id);
+          const {article, context: parish} = orseraReading;
+          await reading.getByRole('heading', {name:orseraReading.title[lang], exact:true}).waitFor({timeout:12000});
+          assert.deepEqual(await reading.locator(':scope > p').allTextContents(),
+            orseraReading.paragraphs.map(p => p[lang]));
+          const links = reading.locator('footer a');
+          assert.deepEqual(await links.evaluateAll(nodes => nodes.map(a => a.href)),
+            [article.url, article.scan, parish.url]);
+          assert.deepEqual(await links.allTextContents(), [article.title, article.page[lang], parish.label[lang]]);
+          assert.equal(await links.nth(1).getAttribute('aria-label'), article.scanLabel[lang]);
+          assert.ok((await reading.locator('footer').textContent()).includes(article.issue[lang]));
           const photo = page.locator('main figure').filter({has:page.locator('img[src$="orsera-polischuk-2021-720.webp"]')});
           await photo.waitFor({state:'visible',timeout:12000});
           await photo.locator('img').evaluate(img => img.decode());

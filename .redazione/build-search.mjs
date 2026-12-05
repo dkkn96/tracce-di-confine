@@ -462,6 +462,11 @@ async function main() {
       const aliases = [groupNames, matchingGazetteer?.forms || [], matchingGazetteer?.it, matchingGazetteer?.en, matchingGazetteer?.sl, groupedId, place.id];
       if (staticPlaceSlugs.has(groupedId)) {
         aliasesByStaticPlace.get(groupedId).push(...aliases.flat(Infinity));
+        const reading = place.mapEntry?.reading;
+        if (reading) {
+          aliasesByStaticPlace.get(groupedId).push(...collectStrings(reading.title),
+            reading.article.author, reading.article.title, reading.article.journal);
+        }
       } else {
         addHit(indexes, "place", titleByLang, details, `studi/nomi/index.html#${place.id}`, aliases);
       }

@@ -22280,6 +22280,7 @@ const researchDocuments = [
         "Anna Maria Crasti"
       ]
     ],
+    "readingHtml": "<section class=\"essay-section place-reading\" id=\"campanile-e-cartolina\"><h2>Il campanile e la cartolina</h2><p>Quando Anna Maria Crasti era bambina, la chiesa di San Martino dominava già il porto di Orsera dall’alto del colle. Il campanile che oggi le sorge accanto ancora non c’era. I lavori per costruirlo iniziarono nel 1989 e terminarono nel 1991.</p><p>Nel 1994 Fausto D’Asta è sulla riva con la moglie. Guarda il paese e si accorge che qualcosa è cambiato. È lei a fargli notare il campanile. D’Asta si precipita a una rivendita di cartoline e ne trova una che mostra Orsera proprio dalla riva, come la ricorda lui, senza la torre.</p><p>Poco dopo, per cinque kune, sale fino alla cella campanaria. Dalla torre che mancava nella cartolina vede ora i tetti del paese, la baia e le isolette.</p><footer class=\"study-refs\"><p>Fausto D’Asta, «<a href=\"https://arenadipola.com/articoli/24315\" lang=\"it\" translate=\"no\">Ritorno a Orsera. Il campanile nuovo</a>», <cite translate=\"no\">L’Arena di Pola</cite>, <span>9 marzo 1996, n. 2925</span>, <a href=\"https://arenadipola.com/immagini/pagine/1996/96-0309p001.jpg\" aria-label=\"p. 1, scansione originale del 9 marzo 1996 (JPG)\">p. 1</a>.</p><p><a href=\"https://www.zupavrsar.com/vrsarske-znamenitosti/vrsarski-zvonik\">Parrocchia di Orsera · Le date di costruzione del campanile</a></p></footer></section>",
     "plateId": "luogo-orsera"
   },
   "seiane": {
