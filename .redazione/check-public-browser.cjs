@@ -562,6 +562,8 @@ async function checkResponsive(browser, lang) {
           assert.equal(await entry.locator('a[href="https://www.anvgd.it/arriva-san-nicolo-i-ricordi-degli-esuli/"]').count(), 1);
           assert.deepEqual(await source.locator('a').evaluateAll(links => links.map(a => a.href)),
             [1, 2, 5, 6, 7].map(n => pdf + '#page=' + n));
+          assert.ok(await source.locator('a').evaluateAll(links => links.every(a => a.getClientRects().length === 1)),
+            `${lang} page references should stay on one line at ${width}px`);
           assert.equal(await page.locator('#pasqua a.paragraph-citation').count(), 2);
           for (const chapter of ['natale','pasqua']) {
             const place = page.locator('#' + chapter + ' .study-people a').first();
