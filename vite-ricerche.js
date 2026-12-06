@@ -4991,6 +4991,15 @@ const researchDocuments = [
 ];
 (() => {
   const bibliography = {
+  "ricerca-700bd52fecd8da": {
+    "title": "San Nicolò. I ricordi degli esuli",
+    "url": "https://www.anvgd.it/arriva-san-nicolo-i-ricordi-degli-esuli/",
+    "by": "Raccolta a cura di Maria Grazia Ziberna, Comitato ANVGD di Gorizia. Pubblicata sul sito nazionale dell’ANVGD il 6 dicembre 2026.",
+    "date": "",
+    "origin": "La poesia firmata Sergio Fantasma apre il fascicolo (p. 1). Seguono i ricordi di Anna Maria Crasti (pp. 2–4), Egea Haffner (p. 5), Bruno Tardivelli (p. 6) e Bruno Stupari (p. 7).",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
   "ricerca-567fa518158294": {
     "title": "Quando veniva San Nicolò…",
     "url": "https://www.vareseinluce.it/frammenti-di-storia/quando-veniva-san-nicolo/25259/",

@@ -186,7 +186,14 @@ def refs(items, anchor_prefix=None):
     out = []
     for number, source in enumerate(items, 1):
         detail = line(source.get("detail"))
-        annotation = f'<p>{escape(detail)}</p>' if detail else ""
+        page_pdf = source.get("pagePdf")
+        page_attr = ""
+        if page_pdf:
+            target = urlparse(page_pdf)
+            if target.scheme != "https" or not target.netloc or target.fragment:
+                raise ValueError(f"Invalid PDF for page references: {page_pdf}")
+            page_attr = f' data-page-pdf="{escape(page_pdf, quote=True)}"'
+        annotation = f'<p{page_attr}>{escape(detail)}</p>' if detail else ""
         title_anchor = f' id="{escape(anchor_prefix + str(number) + "-titolo",quote=True)}"' if anchor_prefix else ""
         link = a(source["url"],source["title"],title_anchor + ' translate="no"')
         attribution = [line(source.get(field)) for field in ("by","date")]
@@ -226,8 +233,19 @@ def ris_bibliography(chapters):
                 continue
             seen_urls.add(url)
             safe_title = " ".join(title.split())
-            fields = ["TY  - ELEC", f"TI  - {safe_title}"]
-            source_date = source.get("date")
+            record = source.get("ris", {})
+            kind = record.get("type", "ELEC")
+            fields = [f"TY  - {kind}", f"TI  - {safe_title}"]
+            if record:
+                for key, tag in (("editor", "A2"), ("publisher", "PB")):
+                    if value := record.get(key):
+                        fields.append(f"{tag}  - {value}")
+                note = " ".join((line(source.get("by")) + " " + line(source.get("detail"))).split())
+                if note:
+                    fields.append(f"N1  - {note}")
+            if pdf := source.get("pagePdf"):
+                fields.append(f"L1  - {pdf}")
+            source_date = record.get("year", source.get("date"))
             if isinstance(source_date, str) and re.fullmatch(r"\d{4}", source_date):
                 fields.append(f"PY  - {source_date}")
             fields.extend((f"UR  - {url}", "ER  -", ""))

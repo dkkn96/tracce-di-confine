@@ -472,8 +472,29 @@ def remember_editorial_value(node, field, source, rendered):
     node.set(SOURCE_VALUES, json.dumps(saved, ensure_ascii=False, separators=(',', ':')))
 
 
+def link_pdf_pages(paragraph):
+    """Link page numbers after translating the complete bibliographic note."""
+    text = paragraph.text or ''
+    matches = list(re.finditer(r'\(((?:pp?|str)\.\s*(\d+)(?:[–-]\d+)?)\)', text))
+    if not matches:
+        raise ValueError(f'Missing page references in {text!r}')
+    paragraph.text = text[:matches[0].start(1)]
+    for index, match in enumerate(matches):
+        url = paragraph.get('data-page-pdf') + '#page=' + match[2]
+        link = etree.SubElement(paragraph, 'a', href=url)
+        link.text = match[1]
+        link.set('aria-label', f'{match[1]} (PDF)')
+        end = matches[index + 1].start(1) if index + 1 < len(matches) else len(text)
+        link.tail = text[match.end(1):end]
+
+
 def localized(source,lang,page,base,table):
     doc=html.fromstring(source,parser=html.HTMLParser(encoding='utf-8'))
+    # A previous Italian build may already contain the generated page links.
+    page_notes = doc.xpath('//p[@data-page-pdf]')
+    for paragraph in page_notes:
+        for link in paragraph.findall('a'):
+            link.drop_tag()
     restore_editorial_values(doc)
     doc.set('lang',lang)
     if page == 'crediti-riproduzioni/index.html':
@@ -557,6 +578,8 @@ def localized(source,lang,page,base,table):
         if 'style' in node.attrib:
             node.set('style',re.sub(r'''url\((['"]?)([^)'"]+)\1\)''',lambda m:"url('"+asset(m[2])+"')",node.get('style')))
     visit(doc)
+    for paragraph in page_notes:
+        link_pdf_pages(paragraph)
     head = doc.find('head')
     site_name = head.find('meta[@property="og:site_name"]')
     if site_name is None:

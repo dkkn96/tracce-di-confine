@@ -554,7 +554,14 @@ async function checkResponsive(browser, lang) {
           assert.equal(await page.locator('main .study-intro').count(), 2);
           assert.deepEqual(await page.locator('.study-index a').evaluateAll(links => links.map(a => a.hash)),
             ['#san-nicolo', '#natale', '#pasqua']);
-          assert.equal(await page.locator('#san-nicolo .study-reading cite').count(), 1);
+          const source = page.locator('#san-nicolo .study-reading [data-page-pdf]');
+          const pdf = await source.getAttribute('data-page-pdf');
+          assert.match(pdf, /^https:\/\/www\.anvgd\.it\/wp-content\/uploads\/.+\.pdf$/);
+          const entry = source.locator('..');
+          assert.match(await entry.innerText(), /Maria Grazia Ziberna/);
+          assert.equal(await entry.locator('a[href="https://www.anvgd.it/arriva-san-nicolo-i-ricordi-degli-esuli/"]').count(), 1);
+          assert.deepEqual(await source.locator('a').evaluateAll(links => links.map(a => a.href)),
+            [1, 2, 5, 6, 7].map(n => pdf + '#page=' + n));
           assert.equal(await page.locator('#pasqua a.paragraph-citation').count(), 2);
           for (const chapter of ['natale','pasqua']) {
             const place = page.locator('#' + chapter + ' .study-people a').first();
@@ -564,6 +571,7 @@ async function checkResponsive(browser, lang) {
           assert.match(await page.locator('#san-nicolo .study-reading').innerText(), /Fiume\. La città smarrita/);
           if (process.env.ATLAS_PREVIEW_DIR && [375, 1440].includes(width)) {
             await page.screenshot({path:path.join(process.env.ATLAS_PREVIEW_DIR, 'feste-'+lang+'-'+width+'.png'),fullPage:true});
+            await entry.screenshot({path:path.join(process.env.ATLAS_PREVIEW_DIR, 'san-nicolo-'+lang+'-'+width+'.png')});
           }
         }
         const layout = await page.evaluate(() => ({
