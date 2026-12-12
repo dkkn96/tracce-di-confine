@@ -385,7 +385,7 @@ def shell(data, content):
     if has_print or any(section.get("sources") for section in sections):
         bibliography_download = '<p><a class="cite-action" href="bibliography.ris" download>Scarica la bibliografia in formato RIS</a></p>'
         if not has_print:
-            bibliography_download += '<p class="research-citation">Zotero importa le voci come risorse web; titolo e collegamento restano quelli della fonte citata.</p>'
+            bibliography_download += '<p class="research-citation">Apri il file RIS in Zotero. Le voci controllate sul frontespizio o in catalogo comprendono anche il tipo di pubblicazione e i dati bibliografici disponibili.</p>'
     if any({"interview", "recording", "film", "archiveAudio", "wburAudio"} & c.keys() for c in data.get("chapters", [])):
         citation_tools += '<script data-tools defer src="../../lettori-dossier.js"></script>'
     if image and image.get("shareSrc"):

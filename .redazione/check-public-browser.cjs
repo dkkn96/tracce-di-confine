@@ -1817,7 +1817,9 @@ function parseRISRecords(content) {
     const url = block.match(/^UR  - ([^\r\n]+)$/m);
     assert.ok(type && title && url, `RIS record ${index + 1} is missing TY, TI or UR`);
     assert.match(block, /^ER  -\s*$/m, `RIS record ${index + 1} is not terminated`);
-    return { type: type[1], title: title[1], url: url[1] };
+    return { type: type[1], title: title[1], url: url[1],
+      authors: Array.from(block.matchAll(/^AU  - ([^\r\n]+)$/gm), row => row[1]),
+      year: block.match(/^PY  - (\d{4})$/m)?.[1] };
   });
 }
 
@@ -1864,13 +1866,26 @@ async function checkRISDownloadsWithoutJavaScript(page, lang) {
     assert.ok(downloadPath, `${lang} ${study.slug} download did not produce a readable file`);
     const records = parseRISRecords(await fs.promises.readFile(downloadPath, 'utf8'));
     assert.ok(records.length > 0, `${lang} ${study.slug} download has no records`);
-    assert.ok(records.every(record => record.type === 'ELEC'), `${lang} ${study.slug} has an unexpected RIS type`);
+    const expectedTypes = {
+      rotte:{ELEC:33, JOUR:5},
+      'gorizia-buenos-aires':{ELEC:8, JOUR:4},
+      'ana-vidovic-anka-i-stanko':{ELEC:5, JOUR:3},
+      nomi:{ELEC:166, JOUR:8, BOOK:2, ENCYC:1, RPRT:1}
+    };
+    const types = {};
+    for (const record of records) {
+      types[record.type] = (types[record.type] || 0) + 1;
+      if (record.type === 'ELEC') continue;
+      assert.ok(record.authors.length && record.year, 'A reviewed publication lacks an author or year: '+record.title);
+    }
+    assert.deepEqual(types,expectedTypes[study.slug], `${lang} ${study.slug} has an unexpected RIS type`);
     const urls = records.map(record => record.url);
     assert.equal(new Set(urls).size, urls.length, `${lang} ${study.slug} export repeats an identical source URL`);
     recordsByStudy.set(study.slug, records);
   }
 
   const rotte = recordsByStudy.get('rotte');
+  assert.ok(rotte.some(r=>r.type==='JOUR' && r.year==='2007' && r.authors.includes('Kalc, Aleksej')));
   const decreeURL = 'https://www.gazzettaufficiale.it/do/gazzetta/downloadPdf?dataPubblicazioneGazzetta=20260402&edizione=0&estensione=pdf&home=true&numeroGazzetta=77&numeroSupplemento=12&progressivo=0&tipoSerie=SG&tipoSupplemento=SO#page=5';
   assert.ok(rotte.some(record => record.url === decreeURL), `${lang} Rotte export lost the complete Gazzetta Ufficiale #page URL`);
   const sharedQuirinaleURL = 'https://www.quirinale.it/allegati_statici/ebookapp/20250210_ricordo.pdf#page=32';
@@ -2510,10 +2525,11 @@ async function checkZlobec(browser, lang) {
     const result = await audio.evaluate(async a=>{
       const response = await fetch(a.currentSrc);
       const data = await response.arrayBuffer();
+      const size = data.byteLength; // decodeAudioData transfers and detaches the input buffer.
       const decoded = await new OfflineAudioContext(1,44100,44100).decodeAudioData(data);
       const samples = decoded.getChannelData(0);
       const rms = Math.sqrt(samples.reduce((n,x)=>n+x*x,0)/samples.length);
-      return {duration:a.duration, decoded:decoded.duration, size:data.byteLength, rms, type:response.headers.get('content-type')};
+      return {duration:a.duration, decoded:decoded.duration, size, rms, type:response.headers.get('content-type')};
     });
     assert.ok(Math.abs(result.duration-7.85)<0.12 && Math.abs(result.decoded-7.85)<0.12 && result.rms>0.005, JSON.stringify(result));
     assert.equal(result.size,95248);
