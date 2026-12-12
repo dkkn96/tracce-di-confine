@@ -2507,6 +2507,8 @@ async function checkZlobec(browser, lang) {
     const audio = page.locator('main [data-reviewed-excerpt="voice"] audio');
     await audio.waitFor();
     assert.equal(await audio.count(),1);
+    const durationLabel = {it:'Sloveno', en:'Slovenian', sl:'Slovenščina'}[lang];
+    assert.equal(await page.locator('[data-reviewed-excerpt="voice"] .micro').textContent(), 'Ciril Zlobec · '+durationLabel+' · 8 s');
     assert.ok((await audio.getAttribute('aria-label')).length>15);
     assert.equal(await audio.getAttribute('preload'), 'none');
     assert.equal(await audio.evaluate(a=>a.paused && a.controls && !a.autoplay), true);

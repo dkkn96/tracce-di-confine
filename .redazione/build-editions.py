@@ -550,8 +550,11 @@ def case_excerpt(story, lang):
                'Poslušaj odlomek v izvirnem posnetku', ''),
     }[lang]
     path = ('' if lang == 'it' else '../') + 'assets/ciril-zlobec-02.mp3'
+    etree.SubElement(fig, 'span', {'class':'micro'}).text = {
+        'it':'Ciril Zlobec · Sloveno · 8 s',
+        'en':'Ciril Zlobec · Slovenian · 8 s',
+        'sl':'Ciril Zlobec · Slovenščina · 8 s'}[lang]
     etree.SubElement(fig, 'audio', {'src':path, 'preload':'none', 'controls':'',
-                                   'style':'display:block;width:100%;max-width:32rem;min-width:0',
                                    'aria-label':label, 'aria-describedby':'zlobec-transcript'})
     caption = etree.SubElement(fig, 'figcaption', id='zlobec-transcript')
     caption.text = text

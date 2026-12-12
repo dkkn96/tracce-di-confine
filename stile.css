@@ -709,6 +709,16 @@ dialog::backdrop{background:rgba(12,28,22,.65)}
 .person-layout .document-plate{margin:0 0 1.2rem}
 .person-layout .document-plate .plate-image img{max-height:24rem;object-fit:contain}
 .person-layout .document-plate figcaption{font-size:.87rem}
+.person-layout [data-reviewed-excerpt="voice"]{max-width:36rem;margin-block:1.2rem;padding-block:1rem;border-block:1px solid var(--line)}
+[data-reviewed-excerpt="voice"]>.micro{display:block;color:var(--green);margin-bottom:.55rem;letter-spacing:.035em}
+[data-reviewed-excerpt="voice"] audio{display:block;width:100%;min-width:0}
+.person-layout [data-reviewed-excerpt="voice"] figcaption{font-size:1rem;line-height:1.52}
+[data-reviewed-excerpt="voice"] details{margin:.65rem 0}
+[data-reviewed-excerpt="voice"] summary{cursor:pointer;color:var(--green);padding:.6rem 0;min-height:44px}
+[data-reviewed-excerpt="voice"] details[open] summary{margin-bottom:.35rem}
+.person-layout [data-reviewed-excerpt="voice"] figcaption small,.person-layout figcaption [data-reviewed-excerpt="name"]{margin-top:.65rem;font-size:.88rem}
+[data-reviewed-excerpt="voice"] figcaption small:last-child a{display:inline-block;padding-block:.5rem;font-weight:600;line-height:1.55}
+@media print{[data-reviewed-excerpt="voice"] audio{display:none}}
 .person-layout .document-plate small .external{font-size:.77rem}
 .person-reader> .text-action{margin-top:1rem}
 @media(max-width:850px){
