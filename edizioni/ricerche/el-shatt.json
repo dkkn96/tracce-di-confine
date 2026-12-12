@@ -709,6 +709,7 @@
       "timeline": {
         "before": "pupoviolence",
         "sourceUrl": "https://vrgorskestarine.hr/2024/03/26/u-slobodnoj-dalmaciji-objavljen-opsezan-prikaz-knjige-el-shatt-dalmatinci-u-pustinji/",
+        "beforeWhen": "Maggio–giugno 1945",
         "sortDate": "1944-08-27",
         "when": {
           "it": "27 agosto 1944",
@@ -1774,7 +1775,8 @@
     "license": "Public Domain · FSA/OWI",
     "licenseUrl": "https://www.loc.gov/rr/print/res/071_fsab.html",
     "catalogue": {
-      "id": "LC-DIG-fsa-8d38046 · LCCN 2017870127",
+      "id": "el-shatt-banda-1944",
+      "identifier": "LC-DIG-fsa-8d38046 · LCCN 2017870127",
       "topic": "Vita quotidiana",
       "date": "09.1944",
       "originalTitle": "El Shatt, the United Nations Relief and Rehabilitation Administration's refugee camp for Yugoslavs",

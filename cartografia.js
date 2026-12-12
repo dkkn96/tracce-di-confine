@@ -216,7 +216,7 @@ sources.satelliteAdriatic = {
 sources.londonMap = {
   title: "Allegato I al Memorandum di Londra. Carta delle aree di amministrazione civile",
   by: "Siglata da Italia, Jugoslavia, Regno Unito e Stati Uniti. Base cartografica dell’U.S. Army Map Service.", date: "5 ottobre 1954",
-  origin: "Tavola di Londra in scala 1:25.000, pubblicata nella United Nations Treaty Series, vol. 235, fra le pagine 120 e 121. Una nota indica come preliminare il tracciato del confine esterno fra Jugoslavia e Territorio Libero.",
+  origin: "Tavola pubblicata nella United Nations Treaty Series, vol. 235, fra le pagine 120 e 121. La legenda distingue la linea fra le due amministrazioni civili dal confine fra Jugoslavia e Territorio Libero. Una nota indica come preliminare il tracciato di quest’ultimo.",
   url: "https://treaties.un.org/doc/Treaties/1956/04/19560425%2009-09%20AM/I-3297-vol-235-map-.color.pdf",
   link: "Carta dell’Allegato I (PDF)",
   alternate: {url:"https://tile.loc.gov/storage-services/service/ll/lltreaties/lltreaties-5-3/lltreaties-5-3.pdf#page=49",label:"Esemplare della Library of Congress (PDF, tavola a p. 49 del file)"}
@@ -269,7 +269,7 @@ function historicalReader() {
     '<div class="map-source-row"><p>' + historicalMap.sourceNote + ' ' + externalLink(historicalMap.catalog,"Scheda originale") + '</p>' +
     '<button type="button" class="text-action" data-open-plate="historicSheet" aria-haspopup="dialog">' +
     icon("focus") + 'Tavola completa</button>' + externalLink(historicalMap.original,"Scansione originale (20 MB)") + '</div>' +
-    '<aside class="map-context"><h3>Il documento del 1954</h3><p>Il dettaglio di Trieste e Muggia si può confrontare con la carta in scala 1:25.000 siglata a Londra cinque anni prima. Il paragrafo 3 del Memorandum affidava a una commissione il compito di precisare la linea fra le due amministrazioni.</p>' +
+    '<aside class="map-context"><h3>Il documento del 1954</h3><p>Confronta Trieste e Muggia con la carta allegata al Memorandum di Londra del 1954. La base cartografica era in scala 1:25.000. Per le distanze usa le scale grafiche sul foglio. Il paragrafo 3 prevedeva una prima demarcazione sul terreno e affidava a una commissione il compito di precisare la linea.</p>' +
     externalLink(sources.londonMap.url,sources.londonMap.link) +
     '<p><a class="text-action" href="studi/trattati/index.html#carta-1d-1946">Confronta le carte del 1946, 1953 e 1954</a></p></aside></section>';
 }

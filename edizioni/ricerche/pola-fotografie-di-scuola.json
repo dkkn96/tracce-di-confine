@@ -877,12 +877,12 @@
     "title": {
       "it": "Da Pola ad Ancona e Cagliari nel ricordo di Nerina Milia",
       "en": "Pula / Pola, Ancona and Cagliari in Nerina Milia’s account",
-      "sl": "Pulj, Ancona in Kaljari v spominih Nerine Milia"
+      "sl": "Pulj, Ancona in Cagliari v spominih Nerine Milia"
     },
     "note": {
-      "it": "La lettera di Nerina Milia, uscita su Arena di Pola il 21 giugno 1984 e ripubblicata nel 2011, racconta il viaggio da Pola ad Ancona e poi a Cagliari. I punti numerati sono centri urbani in ordine narrativo: non tracciano le tratte e non localizzano le sue abitazioni. Trieste è solo un riferimento geografico.",
-      "en": "Nerina Milia’s signed letter recounts travel from Pula / Pola to Ancona and later Cagliari. The numbered points mark city centres in narrative order; they do not draw the legs of a route or locate her homes. Trieste / Trst is a geographic reference only.",
-      "sl": "Podpisano pismo Nerine Milia pripoveduje o poti iz Pulja prek Ancone do Kaljarija. Oštevilčene točke označujejo mestna središča v pripovednem zaporedju; ne rišejo posameznih odsekov poti in ne označujejo njenih domov. Trst je zgolj geografska orientacija."
+      "it": "Nel ricordo pubblicato su Arena di Pola il 21 giugno 1984 e riproposto nel 2011, Nerina Milia racconta il viaggio da Pola ad Ancona e poi a Cagliari. I punti numerati indicano i centri delle città nell’ordine del racconto. Non ricostruiscono il tragitto né localizzano le case di Nerina. Trieste serve solo a orientarsi.",
+      "en": "In an account published in Arena di Pola on 21 June 1984 and reprinted in 2011, Nerina Milia recalls travelling from Pula / Pola to Ancona and then to Cagliari. The numbered points mark city centres in the order she mentions them. They do not trace her route or locate her homes. Trieste / Trst is shown for orientation only.",
+      "sl": "Nerina Milia se v zapisu, objavljenem 21. junija 1984 v časopisu Arena di Pola in ponatisnjenem leta 2011, spominja poti iz Pulja v Ancono in nato v Cagliari. Oštevilčene točke označujejo mestna središča v zaporedju, kot jih omenja v pripovedi. Ne prikazujejo poteka poti ali lokacij njenih domov. Trst je označen zgolj za orientacijo."
     },
     "map": {
       "projection": "EPSG:3857",
@@ -954,9 +954,9 @@
         "lon": 13.84806,
         "side": "right",
         "detail": {
-          "it": "Nel ricordo uscito su Arena di Pola il 21 giugno 1984 e ripubblicato nel 2011, Nerina dice che il terzo convoglio lasciò Pola il 10 febbraio 1947; aveva diciassette anni. Il punto indica il centro cittadino.",
-          "en": "In an account first published in Arena di Pola on 21 June 1984 and reprinted in 2011, Nerina says the third convoy left Pula / Pola on 10 February 1947; she was seventeen. The point marks the city centre.",
-          "sl": "V spominu, prvič objavljenem v Arena di Pola 21. junija 1984 in ponovno natisnjenem leta 2011, Nerina pravi, da je tretji konvoj zapustil Pulj 10. februarja 1947; stara je bila sedemnajst let. Točka označuje središče mesta."
+          "it": "Nerina Milia racconta che la famiglia avrebbe dovuto lasciare Pola con il terzo convoglio il 10 febbraio 1947. L’imbarco fu rinviato. Nerina, che aveva diciassette anni, salì a bordo della Toscana con il quarto convoglio sabato 15 febbraio. La nave salpò per Ancona la domenica mattina. Il punto indica il centro di Pola.",
+          "en": "Nerina Milia recalls that her family was due to leave Pula / Pola with the third convoy on 10 February 1947. Boarding was postponed. Seventeen-year-old Nerina boarded the Toscana with the fourth convoy on Saturday 15 February. The ship sailed for Ancona on Sunday morning. The marker shows the city centre.",
+          "sl": "Nerina Milia se spominja, da bi morala družina 10. februarja 1947 s tretjim konvojem zapustiti Pulj. Vkrcanje so preložili. Sedemnajstletna Nerina se je v soboto, 15. februarja, s četrtim konvojem vkrcala na ladjo Toscana. Ladja je v nedeljo zjutraj odplula proti Anconi. Točka označuje središče Pulja."
         },
         "sources": [
           {
@@ -1021,12 +1021,12 @@
         "name": {
           "it": "Cagliari",
           "en": "Cagliari",
-          "sl": "Kaljari"
+          "sl": "Cagliari"
         },
         "short": {
           "it": "Cagliari",
           "en": "Cagliari",
-          "sl": "Kaljari"
+          "sl": "Cagliari"
         },
         "lat": 39.23054,
         "lon": 9.11917,
@@ -1034,7 +1034,7 @@
         "detail": {
           "it": "La lettera racconta che la famiglia raggiunse Cagliari e indica il campo profughi di via Logudoro. La firma di Nerina compare a stampa p. 5; il punto usa il centro urbano GeoNames, non l’indirizzo del campo.",
           "en": "The letter says the family reached Cagliari and names the refugee camp on Via Logudoro. Nerina’s signature appears on printed p. 5; the marker uses the GeoNames city centre, not the camp address.",
-          "sl": "Pismo pripoveduje, da je družina prispela v mesto Kaljari in navaja begunsko taborišče v ulici Via Logudoro. Nerinin podpis je na tiskani str. 5; točka označuje središče mesta po GeoNames, ne naslova taborišča."
+          "sl": "Pismo pripoveduje, da je družina prispela v Cagliari in navaja begunsko taborišče v ulici Via Logudoro. Nerinin podpis je na tiskani str. 5; točka označuje središče mesta po GeoNames, ne naslova taborišča."
         },
         "sources": [
           {

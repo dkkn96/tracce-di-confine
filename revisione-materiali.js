@@ -48,6 +48,10 @@ window.REVIEW_MATERIAL = [
         "label": "Fulvia Mattioli"
       },
       {
+        "href": "assets/quattro-tempi-esodo.pdf",
+        "label": "Quattro tempi dell’esodo · PDF, 6 pagine"
+      },
+      {
         "href": "https://arenadipola.com/articoli/23988",
         "label": "Andrea Benedetti, porto di Pola. La didascalia de L’Arena di Pola data lo scatto al 2 febbraio 1947 e identifica la nave Toscana sullo sfondo. Pubblicato il 10 giugno 1995, p. 1."
       },
@@ -56,7 +60,7 @@ window.REVIEW_MATERIAL = [
         "label": "CC BY 4.0"
       }
     ],
-    "version": "415821b6d90d3567"
+    "version": "906aea91c8a87004"
   },
   {
     "id": "bambini-silvio-zulle",
@@ -1184,6 +1188,10 @@ window.REVIEW_MATERIAL = [
         "label": "United Nations Treaty Collection · I-747 Registrazione del trattato, testi autentici e data di entrata in vigore."
       },
       {
+        "href": "https://www.avvenire.it/agora/cultura/foibe-storia-di-silvio-dallesodo-alla-vita-da-profugo_42926",
+        "label": "Foibe, storia di Silvio: dall’esodo alla vita da profugo Lucia Bellaspiga · Avvenire · 2020 Silvio identifica i familiari nello scatto e data il proprio imbarco."
+      },
+      {
         "href": "index.html#luoghi/pola",
         "label": "Pola"
       },
@@ -1196,7 +1204,7 @@ window.REVIEW_MATERIAL = [
         "label": "Nelida Milani"
       }
     ],
-    "version": "2881859f4656ad1e"
+    "version": "42e7293aac1b2d79"
   },
   {
     "id": "parigi-carta-1d-1946",

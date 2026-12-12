@@ -34,6 +34,8 @@ EXPLICIT_LICENSE_TEXT = re.compile(
 COPY = {
     "it": {
         "pack": "Fascicolo",
+        "sheet": "Scheda studente",
+        "submission": "Scrivete la risposta finale su un foglio a parte o in un documento digitale.",
         "fallback": "Apri l’immagine o il facsimile originale (serve una connessione).",
         "refs": "Fonti",
         "stop": "Tappa",
@@ -50,6 +52,8 @@ COPY = {
     },
     "en": {
         "pack": "Classroom pack",
+        "sheet": "Student worksheet",
+        "submission": "Write your final answer on a separate sheet or in a digital document.",
         "fallback": "View the original image or facsimile online.",
         "refs": "Sources",
         "stop": "Stop",
@@ -66,6 +70,8 @@ COPY = {
     },
     "sl": {
         "pack": "Učno gradivo",
+        "sheet": "Delovni list",
+        "submission": "Končno besedilo napišite na poseben list ali v elektronski dokument.",
         "fallback": "Oglejte si izvirno sliko ali faksimile na spletu.",
         "refs": "Viri",
         "stop": "Postanek",
@@ -315,6 +321,13 @@ def image_figure(figure: Element, page: Path, site_root: Path, canonical: str, s
     if caption:
         caption.children = [child for child in caption.children if
                             not isinstance(child, Element) or not child.has_class("facsimile-actions")]
+    # Preserve both the catalogue and licence links without repeating the licence.
+    if caption:
+        links = caption.find_all("a")
+        if len(links) == 2 and links[1].text() == "CC BY-NC" and len(links[0].children) == 1:
+            label = links[0].children[0]
+            if isinstance(label, str):
+                links[0].children[0] = re.sub(r"; (?:licenza CC BY-NC|CC BY-NC licence|licenca CC BY-NC)\.$", ".", label)
     caption_markup = text_only_inline(caption, canonical, source_url) if caption else ""
     image = figure.first("img")
     if not image:
@@ -453,10 +466,16 @@ def restrict_to_student_chapter(doc: Element, chapter_id: str) -> None:
                 remove_details(child)
 
     remove_details(lesson)
+    # This worksheet introduces its question in a sibling of the lesson block.
+    question = None
+    if chapter_id == "per-la-classe":
+        question = next((p for p in direct_children(chapter, "p")
+                         if not p.has_class("overline") and not p.has_class("micro")), None)
     chapter.children = [
         child for child in chapter.children
         if isinstance(child, Element) and (
             child.tag == "h2"
+            or child is question
             or child.has_class("lesson-work")
             or (child.tag == "aside" and child.has_class("study-reading"))
         )
@@ -635,6 +654,21 @@ def render_handout(
     chapters = []
     if chapters_container:
         for section in direct_children(chapters_container, "section"):
+            if slug == "una-piazza-due-stati" and section.attrs.get("id") == "per-la-classe":
+                # Keep the worksheet in step with the three-source assignment.
+                fields = section.first("ol", "worksheet-fields")
+                if fields:
+                    items = list(direct_children(fields, "li"))
+                    if len(items) == 8 and " 2 · " in items[-2].text():
+                        third = Element("li")
+                        third.children = [items[-2].text().replace(" 2 · ", " 3 · ", 1)]
+                        fields.children.insert(fields.children.index(items[-1]), third)
+                if student_sheet:
+                    lesson = section.first("div", "lesson-work")
+                    if lesson:
+                        submission = Element("p", {"class": "submission"})
+                        submission.children = [labels["submission"]]
+                        lesson.children.append(submission)
             chapters.append(chapter_data(section, page, site_root, canonical, source_url, budget, temp_dir, labels))
     if not chapters:
         raise ValueError(f"No study chapters found in {page}")
@@ -685,17 +719,20 @@ def render_handout(
     intro_markup = f'<p class="intro">{html.escape(intro)}</p>' if intro else ""
     toc_markup = "" if student_sheet else f'<nav class="toc"><details open><summary>{labels["contents"]}</summary><ol>{"".join(contents)}</ol></details></nav>'
     credits_markup = "" if student_sheet else f'<section class="credits" id="fonti-e-crediti"><h2>{labels["credits"]}</h2><p>{labels["rights"]}</p>{online}</section>'
-    print_rights = "" if student_sheet else f'<p class="print-rights">{labels["rights"]}</p>'
+    edition_label = labels["sheet"] if student_sheet else labels["pack"]
     footer_markup = "" if student_sheet else f'<footer class="footer"><span>{labels["footer"]} · {html.escape(locale_name)}</span><a href="{html.escape(canonical, quote=True)}">{html.escape(canonical)}</a></footer>'
     html_doc = f'''<!doctype html>
 <html lang="{locale}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{html.escape(title)} · {labels["pack"]}</title><meta name="description" content="{html.escape(intro, quote=True)}">
+<title>{html.escape(title)} · {edition_label}</title><meta name="description" content="{html.escape(intro, quote=True)}">
 <style>
 *{{box-sizing:border-box}}html{{scroll-behavior:smooth}}body{{margin:0;background:#f7f5ef;color:#202725;font:17px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}}a{{color:#245c52;text-decoration-thickness:1px;text-underline-offset:.18em;overflow-wrap:anywhere}}a:focus-visible,summary:focus-visible{{outline:3px solid #bd7744;outline-offset:3px}}.page{{max-width:950px;margin:0 auto;padding:clamp(1rem,4vw,3rem)}}.masthead{{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(12rem,.7fr);align-items:end;gap:2rem;border-bottom:1px solid #9ea6a1;padding-bottom:1.5rem}}.brand,.eyebrow,.credit,.edition{{font-size:.83rem;letter-spacing:.06em;text-transform:uppercase;color:#52635e}}h1,h2,h3{{font-family:Georgia,"Times New Roman",serif;line-height:1.13}}h1{{font-size:clamp(2.4rem,7vw,4.7rem);margin:.35rem 0 1rem;max-width:19ch}}.intro{{font:1.28rem/1.42 Georgia,"Times New Roman",serif;max-width:60ch;margin:.5rem 0 1.4rem}}.licensed-image{{margin:0;max-width:38rem;justify-self:end}}.licensed-image img{{display:block;width:100%;height:auto;max-height:14cm;object-fit:contain;background:#fff}}figcaption{{font-size:.78rem;line-height:1.45;color:#455450;margin-top:.4rem}}.online{{display:inline-flex;min-height:44px;align-items:center;font-weight:650}}.toc{{margin:1.4rem 0;border-block:1px solid #9ea6a1;padding:.55rem 0}}.toc summary{{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}}.toc ol{{margin:.3rem 0 1rem;padding-left:1.5rem;columns:2;column-gap:2rem}}.toc li{{break-inside:avoid;padding:.15rem 0}}main{{margin-top:1.5rem}}.route,.chapter,.media,.credits{{margin:2.5rem 0;padding-bottom:1.5rem;border-bottom:1px solid #bdc3bd}}h2{{font-size:clamp(1.8rem,4vw,2.8rem);margin:.2rem 0 1rem}}h3{{font-size:1.35rem;margin:.2rem 0 .45rem}}.route-note{{max-width:68ch;color:#394844}}.route ol{{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem}}.route li{{border-top:2px solid #58746d;padding:.7rem .75rem 1rem;background:#efeee8;scroll-margin-top:1rem}}.route li:target{{outline:3px solid #bd7744}}.route li p{{margin:.35rem 0 .7rem}}.route .eyebrow{{margin:0;font-weight:700}}.chapter{{scroll-margin-top:1rem}}.chapter>p{{max-width:72ch;margin:.8rem 0}}.comparison{{display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:.7rem;margin:1.2rem 0}}.comparison>div{{border-top:2px solid #58746d;padding:.5rem 0}}.comparison dt{{font-size:.82rem;color:#52635e}}.comparison dd{{margin:.25rem 0;font:1.1rem Georgia,serif}}.reading{{margin:1.5rem 0;background:#ecebe5;padding:1rem 1.1rem;border-left:3px solid #a87b50}}.reading h3{{margin-top:0}}.reading ol{{padding-left:1.2rem;margin:.5rem 0}}.reading li{{margin:.8rem 0;overflow-wrap:anywhere}}.reading p{{font-size:.86rem;line-height:1.48;margin:.25rem 0}}.credit,.image-credit{{font-size:.82rem;color:#56645f;letter-spacing:0;text-transform:none}}.licensed-image{{margin:1.2rem auto}}.licensed-image figcaption a{{white-space:normal}}.image-source{{font-size:.95rem}}.image-credit{{font-size:.8rem}}.media ul{{padding-left:1.2rem}}.media li{{margin:.5rem 0}}.time{{display:inline-block;margin-right:.28em;font-variant-numeric:tabular-nums;font-weight:700}}.credits{{font-size:.9rem}}.footer{{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;color:#52635e;font-size:.85rem;padding:1rem 0}}@media(max-width:700px){{body{{font-size:16px}}.masthead{{grid-template-columns:1fr;gap:.6rem}}.licensed-image{{justify-self:start;max-width:none}}.toc ol{{columns:1}}.route ol{{grid-template-columns:1fr}}.route li{{min-height:7rem}}.footer{{align-items:flex-start}}}}@media print{{@page{{size:A4;margin:14mm 15mm 16mm}}html{{scroll-behavior:auto}}body{{background:#fff;font:9.5pt/1.43 Arial,Helvetica,sans-serif;color:#111}}.page{{max-width:none;padding:0}}.masthead{{grid-template-columns:1fr auto;gap:1rem;padding-bottom:4mm}}.brand,.eyebrow,.credit,.edition{{font-size:7.5pt}}h1{{font-size:25pt;margin:1mm 0 3mm}}.intro{{font-size:12pt;line-height:1.32;margin:2mm 0 4mm}}.licensed-image{{max-width:55mm;max-height:45mm}}.licensed-image img{{max-height:42mm}}.toc{{margin:4mm 0;padding:1mm 0}}.toc summary{{min-height:0}}.toc ol{{columns:2;margin:1mm 0 2mm;font-size:8.5pt}}.route,.chapter,.media,.credits{{margin:7mm 0;padding-bottom:3mm;break-inside:auto}}h2,h3{{break-after:avoid}}.route li{{background:#fff;padding:2mm 2mm 3mm;break-inside:avoid;font-size:8.7pt}}.route ol{{gap:2mm;grid-template-columns:repeat(2,minmax(0,1fr))}}.route-note,.chapter>p{{max-width:none}}.chapter>p{{margin:2mm 0;font-size:9.4pt;line-height:1.42;orphans:3;widows:3}}.reading{{padding:2mm 3mm;margin:3mm 0;background:#fff;break-inside:avoid}}.reading li{{margin:2mm 0}}.reading p{{font-size:7.5pt}}.comparison{{grid-template-columns:repeat(3,minmax(0,1fr));gap:2mm}}.licensed-image{{max-height:125mm;break-inside:avoid}}.licensed-image img{{max-height:120mm}}a{{color:#111;text-decoration:none}}.media a:after,.reading a:after,.image-source a:after{{content:""}}.footer{{border-top:1px solid #aaa;padding-top:2mm;font-size:7.5pt}}}}
+.paragraph-citations{{margin-left:.35em;font-size:.83em;color:#39594e}}
+.paragraph-citations a{{white-space:nowrap}}
+#lezione .lesson-work>ol:not([class]){{list-style:none;padding-inline-start:1.2em}}
 .lesson-work h3,.lesson-work summary{{font-family:Georgia,serif;font-weight:650}}.lesson-work details{{margin-block:1rem}}
 .comparison dd.translation{{margin-top:.45em;padding-left:.6em;border-left:2px solid #bdc3bd;font:inherit}}
 @media print{{.chapter>.eyebrow{{break-after:avoid;page-break-after:avoid;margin-bottom:0}}.chapter>h2{{break-before:avoid;break-after:avoid;page-break-before:avoid;page-break-after:avoid}}.chapter>h2+p{{break-before:avoid;page-break-before:avoid}}.film-note{{font-size:8pt}}.reading{{break-inside:auto}}.reading li,.lesson-work li{{break-inside:avoid}}.worksheet-fields li{{min-height:14mm;border-bottom:1px solid #bbb}}.lesson-work h3,.lesson-work summary{{break-after:avoid}}}}
-.print-rights{{display:none}}
+
 @media print{{h1,h2,h3,h4,summary{{break-inside:avoid;page-break-inside:avoid;break-after:avoid;page-break-after:avoid}}}}
 @media print{{
   .comparison-pair{{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -707,13 +744,44 @@ def render_handout(
   .full-pack .chapter{{margin:3mm 0}}
   .full-pack .chapter>p{{line-height:1.4}}
   .full-pack .media{{margin:3mm 0 0;padding-bottom:0;border-bottom:0}}
-  .print-rights{{display:block;margin:1mm 0 0;font:8pt/1.35 Arial,sans-serif}}
-  .credits,.footer{{display:none}}
+  @page{{
+    @bottom-left{{content:"{edition_label} · {locale.upper()}";font:8pt Arial,sans-serif;color:#455450}}
+    @bottom-right{{content:counter(page) " / " counter(pages);font:8pt Arial,sans-serif;color:#455450}}
+  }}
+  .footer{{display:none}}
+  .credits{{break-inside:avoid;margin:3mm 0 0;padding:2mm 0 0;border:0;border-top:1px solid #9ea6a1;font:9pt/1.4 Arial,sans-serif}}
+  .credits h2{{font-size:14pt;margin:0 0 2mm}}.credits p{{margin:1mm 0}}.credits .online{{display:none}}
+  .full-pack .chapter h2{{font-size:15pt;line-height:1.16;margin:1mm 0 2mm}}
+  .full-pack .chapter h3{{font-size:12pt;line-height:1.2}}
+  .reading h3+ol{{break-before:avoid}}
+  .reading p{{font-size:8pt;line-height:1.38}}
+  .lesson-work p{{orphans:3;widows:3}}
+  .chapter .licensed-image{{margin:4mm 0}}
+  .toc a::after{{content:leader(".") target-counter(attr(href),page)}}
+  .toc ol{{columns:1;list-style:none;padding-left:0}}
+  .toc li{{padding:.1mm 0}}
+  .lesson-source,.lesson-work details,.worksheet-fields,.media{{break-inside:avoid}}
+  .lesson-work h3+p,.lesson-work h3+ol,.lesson-work h3+ul{{break-before:avoid}}
+  .full-pack #lezione .lesson-work details+h3,.full-pack #lezione .worksheet-fields~details{{break-before:page}}
+  .full-pack #lezione .worksheet-fields li{{min-height:40mm}}
+  .full-pack #per-la-classe{{break-before:page}}
+  .student-sheet .masthead{{display:block;padding-bottom:2mm}}
+  .student-sheet .brand,.student-sheet .edition{{margin:0 0 1mm}}
+  .student-sheet h1{{font-size:22pt;margin-bottom:1mm}}
+  .student-sheet .online{{min-height:0}}
+  .student-sheet main,.student-sheet .chapter{{margin:3mm 0 0}}
+  .student-sheet .chapter h2{{font-size:17pt;margin:2mm 0}}
+  .student-sheet .lesson-work h3{{font-size:13pt;margin:2mm 0}}
+  .student-sheet .lesson-work p{{margin:2mm 0}}
+  .student-sheet .worksheet-fields{{margin:2mm 0 0}}
+  .student-sheet .worksheet-fields+ol li{{margin-bottom:1.4mm}}
+  .student-sheet .reading p{{font-size:8.5pt}}
+  .student-sheet .submission{{font-weight:bold}}
   .masthead .online:after{{content:" · " attr(href);font:7.5pt Arial,sans-serif;overflow-wrap:anywhere}}
-  .student-sheet .worksheet-fields li{{min-height:17mm}} .student-sheet .worksheet-fields+ol{{break-before:page}}
+  .student-sheet .worksheet-fields li{{min-height:19mm}} .student-sheet .worksheet-fields+ol{{break-before:page}}
 }}
 </style></head><body class="{'student-sheet' if student_sheet else 'full-pack'}"><div class="page">
-<header class="masthead"><div><p class="brand">{html.escape(site_name)} · {html.escape(locale_name)}</p><p class="edition">{html.escape(period or labels["study"])}</p><h1>{html.escape(title)}</h1>{intro_markup}{online}{print_rights}</div>{cover}</header>
+<header class="masthead"><div><p class="brand">{html.escape(site_name)} · {html.escape(locale_name)}</p><p class="edition">{html.escape(period or labels["study"])}</p><h1>{html.escape(title)}</h1>{intro_markup}{online}</div>{cover}</header>
 {toc_markup}
 <main>{stops_html}{"".join(chapters_html)}{media_html}{credits_markup}</main>
 {footer_markup}
@@ -816,7 +884,7 @@ def print_pdf_macos(html_path: Path, pdf_path: Path) -> tuple[bool, str]:
         candidate = Path(directory) / "document.pdf"
         try:
             result = subprocess.run(
-                [renderer, "--quiet", str(html_path.resolve()), str(candidate)],
+                [renderer, "--quiet", "--pdf-tags", str(html_path.resolve()), str(candidate)],
                 capture_output=True, text=True, timeout=120,
             )
         except (OSError, subprocess.TimeoutExpired) as error:

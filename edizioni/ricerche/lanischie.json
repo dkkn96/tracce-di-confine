@@ -1,0 +1,328 @@
+{
+  "id": "lanischie",
+  "title": {
+    "it": "Le sorelle di Lanischie",
+    "en": "The sisters of Lanišće",
+    "sl": "Sestri iz Lanišča"
+  },
+  "intro": {
+    "it": "La domenica delle cresime Ana è in mezzo alla chiesa. Marija ha lasciato dentro due delle sue figlie ed è andata a difendere l’ingresso. Quando la funzione finisce, le sorelle si ritrovano alla finestra della canonica.",
+    "en": "On the day of the confirmations, Ana is in the middle of the church. Marija has left two of her daughters inside and gone out to guard the entrance. After the service the sisters meet at a window of the rectory.",
+    "sl": "Na birmansko nedeljo je Ana sredi cerkve. Marija je dve hčerki pustila v cerkvi in šla ven branit vhod. Po obredu se sestri znajdeta ob oknu župnišča."
+  },
+  "chapters": [
+    {
+      "id": "ana-sverko",
+      "placeId": "lanischie",
+      "years": "1947–2000",
+      "guideKeywords": [
+        "Lanischie",
+        "Lanišće",
+        "Lanišče",
+        "Miroslav Bulešić",
+        "Jakob Ukmar",
+        "Ciceria",
+        "Ćićarija"
+      ],
+      "title": {
+        "it": "Ana Šverko, madrina a diciannove anni",
+        "en": "Ana Šverko, a godmother at nineteen",
+        "sl": "Ana Šverko, pri devetnajstih botra"
+      },
+      "paragraphs": [
+        {
+          "it": "Le deposizioni furono raccolte oltre mezzo secolo dopo i fatti per il processo di beatificazione di Miroslav Bulešić. Qui si legge l’edizione pubblicata da Fabijan Veraja. Le sintesi di Karavanić derivano dalle stesse testimonianze.",
+          "en": "The women gave evidence for Miroslav Bulešić’s beatification more than half a century later. We use Fabijan Veraja’s published edition. Karavanić’s summaries draw on the same testimonies.",
+          "sl": "Izpovedi so zbrali več kot pol stoletja po dogodkih v postopku za beatifikacijo Miroslava Bulešića. Tu uporabljamo izdajo Fabijana Veraje. Povzetki Magde Karavanić temeljijo na istih pričevanjih."
+        },
+        {
+          "it": "Ana Šverko è nata a Lanischie il 10 maggio 1928. Il 24 agosto 1947 fa da madrina a due ragazze. La messa è stata anticipata. In chiesa ci sono molti bambini. Da dove si trova, Ana dice di vedere bene il sacerdote croato Miroslav Bulešić e monsignor Jakob Ukmar.",
+          "en": "Ana Šverko was born in Lanišće / Lanischie on 10 May 1928. On 24 August 1947 she stands as godmother to two girls. Mass has been brought forward. The church is full of children. Ana says she has a clear view of the Croatian priest Miroslav Bulešić and Monsignor Jakob Ukmar.",
+          "sl": "Ana Šverko se je rodila 10. maja 1928 v Lanišču. Dne 24. avgusta 1947 je botra dvema birmankama. Mašo so prestavili na zgodnejšo uro. V cerkvi je veliko otrok. Ana pripoveduje, da je s svojega mesta dobro videla hrvaškega duhovnika Miroslava Bulešića in monsinjorja Jakoba Ukmarja."
+        },
+        {
+          "it": "Da fuori arrivano le grida di chi vuole impedire la cresima. Il rito si conclude. Ana segue i sacerdoti fino alla canonica e si aggrappa all’inferriata di una finestra. Ricorda un uomo a terra. In un primo momento, per il colore dei capelli, pensa che sia il parroco Stjepan Cek.",
+          "en": "Outside, people are shouting and trying to stop the confirmations. The ceremony ends. Ana follows the priests to the rectory and holds on to the bars of a window. She remembers a man lying on the floor. At first, the colour of his hair makes her think it is the parish priest, Stjepan Cek.",
+          "sl": "Od zunaj se sliši vpitje ljudi, ki hočejo preprečiti birmo. Obred se konča. Ana gre za duhovniki do župnišča in se oprime okenskih rešetk. Spominja se moškega na tleh. Zaradi barve las najprej pomisli, da je to župnik Stjepan Cek."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Fabijan Veraja · Miroslav Bulešić, svećenik i mučenik · 2013",
+          "url": "https://www.biskupija-porecko-pulska.hr/wp-content/uploads/2014/11/images_knjige_miroslav_bulesic_svecenik_i_mucenik_prijelom.pdf#page=74",
+          "by": "Fabijan Veraja",
+          "detail": {
+            "it": "Testimone 3, Ana Šverko, pp. 74–76. Si vedano in particolare le risposte 3, 4, 6 e 7. Edizione croata, diocesi di Parenzo e Pola. PDF completo, circa 22 MB.",
+            "en": "Witness 3, Ana Šverko, pp. 74–76. See answers 3, 4, 6 and 7. Croatian edition, Diocese of Poreč and Pula. Full PDF, about 22 MB.",
+            "sl": "Priča 3, Ana Šverko, str. 74–76, zlasti odgovori 3, 4, 6 in 7. Hrvaška izdaja Poreške in Puljske škofije. Celoten PDF, približno 22 MB."
+          },
+          "date": "2013"
+        },
+        {
+          "title": "Magda Karavanić · Rostra 9 · 2018",
+          "url": "https://hrcak.srce.hr/file/311199#page=4",
+          "by": "Magda Karavanić",
+          "detail": {
+            "it": "Pagina 152, nota 23. Due ricostruzioni divergono su chi aprì la porta. A pagina 156, la nota 44 conferma il legame fra le sorelle.",
+            "en": "Page 152, note 23. Two accounts differ over who opened the door. On page 156, note 44 confirms the women were sisters.",
+            "sl": "Na str. 152 v opombi 23 se razlagi razlikujeta glede tega, kdo je odprl vrata. Na str. 156 opomba 44 potrjuje, da sta bili priči sestri."
+          },
+          "date": "2018"
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.biskupija-porecko-pulska.hr/wp-content/uploads/2014/11/images_knjige_miroslav_bulesic_svecenik_i_mucenik_prijelom.pdf#page=74",
+          "https://hrcak.srce.hr/file/311199#page=4"
+        ],
+        [
+          "https://www.biskupija-porecko-pulska.hr/wp-content/uploads/2014/11/images_knjige_miroslav_bulesic_svecenik_i_mucenik_prijelom.pdf#page=74"
+        ],
+        [
+          "https://www.biskupija-porecko-pulska.hr/wp-content/uploads/2014/11/images_knjige_miroslav_bulesic_svecenik_i_mucenik_prijelom.pdf#page=74",
+          "https://hrcak.srce.hr/file/311199#page=4"
+        ]
+      ],
+      "extraRoutes": [
+        {
+          "href": "studi/lanischie/index.html#marija-sajina",
+          "title": "Marija Šajina"
+        }
+      ],
+      "evidence": [
+        {
+          "label": {
+            "it": "Ana Šverko · 10 giugno 2000, p. 75",
+            "en": "Ana Šverko · 10 June 2000, p. 75",
+            "sl": "Ana Šverko · 10. junij 2000, str. 75"
+          },
+          "value": "Ja sam bila na sredini crkve",
+          "originalLang": "hr",
+          "translation": {
+            "it": "Ero in mezzo alla chiesa.",
+            "en": "I was in the middle of the church.",
+            "sl": "Bila sem sredi cerkve."
+          }
+        }
+      ]
+    },
+    {
+      "id": "marija-sajina",
+      "placeId": "lanischie",
+      "years": "1947–2000",
+      "guideKeywords": [
+        "Lanischie",
+        "Lanišće",
+        "Lanišče",
+        "Miroslav Bulešić",
+        "Jakob Ukmar",
+        "Ciceria",
+        "Ćićarija"
+      ],
+      "title": {
+        "it": "Marija Šajina, dalla porta alla finestra",
+        "en": "Marija Šajina, from the door to the window",
+        "sl": "Marija Šajina, od vrat do okna"
+      },
+      "paragraphs": [
+        {
+          "it": "Marija Šajina, la sorella maggiore di Ana, è nata nel 1912. Ha tre figlie. Due si chiamano proprio come le sorelle, Marija e Ana. Quel giorno ricevono la cresima. La più piccola, Petra, ha quattro anni. Per ore la madre non sa dove siano le bambine.",
+          "en": "Marija Šajina, Ana’s older sister, was born in 1912. She has three daughters. Two of them share the sisters’ names, Marija and Ana. They are being confirmed that morning. The youngest, Petra, is four. For hours their mother has no news of the children.",
+          "sl": "Anina starejša sestra Marija Šajina se je rodila leta 1912. Ima tri hčerke. Dvema je ime tako kot sestrama, Marija in Ana. Tistega dne sta pri birmi. Najmlajša Petra je stara štiri leta. Mati več ur ne ve, kje so otroci."
+        },
+        {
+          "it": "Marija racconta di essere rimasta fuori durante la funzione. Dalla porta principale passa alla sacrestia, poi torna davanti all’ingresso. Dopo la messa segue i sacerdoti. Alla finestra della canonica si solleva sulle ginocchia per guardare dentro. Fra le tante persone lì fuori ricorda sua sorella Ana.",
+          "en": "Marija says she was outside throughout the service. She moved from the main door to the sacristy and back to the entrance. After Mass she followed the priests. At the rectory window she hoisted herself onto the sill on her knees to look inside. Among the crowd outside she remembers her sister Ana.",
+          "sl": "Marija pripoveduje, da je bila med obredom ves čas zunaj. Od glavnih vrat gre k zakristiji, nato se vrne k vhodu. Po maši sledi duhovnikom. S koleni se povzpne na polico župnijskega okna, da bi videla v notranjost. Med množico pred oknom se spominja svoje sestre Ane."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Fabijan Veraja · Miroslav Bulešić, svećenik i mučenik · 2013",
+          "url": "https://www.biskupija-porecko-pulska.hr/wp-content/uploads/2014/11/images_knjige_miroslav_bulesic_svecenik_i_mucenik_prijelom.pdf#page=88",
+          "by": "Fabijan Veraja",
+          "detail": {
+            "it": "Testimone 8, Marija Šajina, pp. 88–89. La risposta 3 elenca le figlie. Le risposte 5 e 6 ricostruiscono gli spostamenti della madre. Stesso volume.",
+            "en": "Witness 8, Marija Šajina, pp. 88–89. Answer 3 names her daughters. Answers 5 and 6 trace her movements. Same volume.",
+            "sl": "Priča 8, Marija Šajina, str. 88–89. V odgovoru 3 našteje hčerke, v odgovorih 5 in 6 opiše svojo pot. Ista knjiga."
+          },
+          "date": "2013"
+        },
+        {
+          "title": "Magda Karavanić · Rostra 9 · 2018",
+          "url": "https://hrcak.srce.hr/file/311199#page=4",
+          "by": "Magda Karavanić",
+          "detail": {
+            "it": "Pagina 152, nota 23. Due ricostruzioni divergono su chi aprì la porta. A pagina 156, la nota 44 conferma il legame fra le sorelle.",
+            "en": "Page 152, note 23. Two accounts differ over who opened the door. On page 156, note 44 confirms the women were sisters.",
+            "sl": "Na str. 152 v opombi 23 se razlagi razlikujeta glede tega, kdo je odprl vrata. Na str. 156 opomba 44 potrjuje, da sta bili priči sestri."
+          },
+          "date": "2018"
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.biskupija-porecko-pulska.hr/wp-content/uploads/2014/11/images_knjige_miroslav_bulesic_svecenik_i_mucenik_prijelom.pdf#page=88",
+          "https://hrcak.srce.hr/file/311199#page=4"
+        ],
+        [
+          "https://www.biskupija-porecko-pulska.hr/wp-content/uploads/2014/11/images_knjige_miroslav_bulesic_svecenik_i_mucenik_prijelom.pdf#page=88"
+        ]
+      ],
+      "extraRoutes": [
+        {
+          "href": "studi/lanischie/index.html#canonica",
+          "title": {
+            "it": "La porta della canonica",
+            "en": "The rectory door",
+            "sl": "Vrata župnišča"
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "label": {
+            "it": "Marija Šajina · 12 settembre 2000, p. 88",
+            "en": "Marija Šajina · 12 September 2000, p. 88",
+            "sl": "Marija Šajina · 12. september 2000, str. 88"
+          },
+          "value": "Za vrijeme cijele službe bila sam vani",
+          "originalLang": "hr",
+          "translation": {
+            "it": "Sono rimasta fuori per tutta la funzione.",
+            "en": "I was outside for the entire service.",
+            "sl": "Ves čas obreda sem bila zunaj."
+          }
+        }
+      ]
+    },
+    {
+      "id": "canonica",
+      "placeId": "lanischie",
+      "years": "1947",
+      "guideKeywords": [
+        "Lanischie",
+        "Lanišće",
+        "Lanišče",
+        "Miroslav Bulešić",
+        "Jakob Ukmar",
+        "Ciceria",
+        "Ćićarija"
+      ],
+      "title": {
+        "it": "Chi aprì la porta della canonica?",
+        "en": "Who opened the rectory door?",
+        "sl": "Kdo je odprl vrata župnišča?"
+      },
+      "paragraphs": [
+        {
+          "it": "Nell’assalto alla canonica Bulešić fu ucciso e Ukmar gravemente ferito. Il parroco Cek sopravvisse. Il processo di Pisino si svolse dal 29 settembre al 1º ottobre 1947. Fra gli imputati c’erano anche Cek e Ukmar. La biografia slovena di Ukmar permette di seguire il passaggio dall’ospedale di Fiume al carcere.",
+          "en": "Bulešić was killed and Ukmar seriously injured in the attack on the rectory. Cek survived. The trial in Pazin / Pisino ran from 29 September to 1 October 1947. Cek and Ukmar were among the defendants. Ukmar’s Slovene biography traces his path from hospital in Rijeka / Fiume to prison.",
+          "sl": "V napadu na župnišče so Bulešića ubili, Ukmarja pa hudo ranili. Župnik Cek je preživel. Sojenje v Pazinu je potekalo od 29. septembra do 1. oktobra 1947. Med obtoženci sta bila tudi Cek in Ukmar. Ukmarjev slovenski življenjepis opisuje njegovo pot iz reške bolnišnice v zapor."
+        },
+        {
+          "it": "Ana attribuisce l’apertura della porta agli uomini della milizia. Lo studio di Magda Karavanić riferisce anche una versione in cui apre il parroco e rinvia in nota a una ricostruzione differente. Dalla posizione di ciascun testimone, che cosa si poteva osservare della soglia?",
+          "en": "Ana says the militia opened the door. Magda Karavanić also reports a version in which the parish priest opened it and cites a different account in a footnote. What could each witness see of the doorway from where they stood?",
+          "sl": "Po Aninih besedah so vrata odprli miličniki. Magda Karavanić navaja tudi različico, po kateri je vrata odprl župnik, v opombi pa opozarja na drugačno razlago. Koliko je vsaka priča s svojega mesta lahko videla, kaj se je dogajalo pri vratih?"
+        },
+        {
+          "it": "Ana è madrina di due ragazze. Marija ha due figlie alla cresima. Le risposte citate non dicono se si tratti delle stesse ragazze. Per verificare questa parentela rituale cercheremmo il registro delle cresime della parrocchia, con i nomi delle madrine.",
+          "en": "Ana is godmother to two girls. Two of Marija’s daughters are being confirmed. The answers cited here do not tell us whether they were the same girls. To find out, we would look for the parish confirmation register and the sponsors’ names.",
+          "sl": "Ana je botra dvema dekletoma. Pri birmi sta dve Marijini hčerki. Iz navedenih odgovorov ne izvemo, ali gre za isti dekleti. To bi lahko preverili v župnijski birmanski knjigi, če so v njej navedena tudi imena botrov."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Fabijan Veraja · Miroslav Bulešić, svećenik i mučenik · 2013",
+          "url": "https://www.biskupija-porecko-pulska.hr/wp-content/uploads/2014/11/images_knjige_miroslav_bulesic_svecenik_i_mucenik_prijelom.pdf#page=74",
+          "by": "Fabijan Veraja",
+          "detail": {
+            "it": "Testimone 3, Ana Šverko, pp. 74–76. Si vedano in particolare le risposte 3, 4, 6 e 7. Edizione croata, diocesi di Parenzo e Pola. PDF completo, circa 22 MB.",
+            "en": "Witness 3, Ana Šverko, pp. 74–76. See answers 3, 4, 6 and 7. Croatian edition, Diocese of Poreč and Pula. Full PDF, about 22 MB.",
+            "sl": "Priča 3, Ana Šverko, str. 74–76, zlasti odgovori 3, 4, 6 in 7. Hrvaška izdaja Poreške in Puljske škofije. Celoten PDF, približno 22 MB."
+          },
+          "date": "2013"
+        },
+        {
+          "title": "Fabijan Veraja · Miroslav Bulešić, svećenik i mučenik · 2013",
+          "url": "https://www.biskupija-porecko-pulska.hr/wp-content/uploads/2014/11/images_knjige_miroslav_bulesic_svecenik_i_mucenik_prijelom.pdf#page=88",
+          "by": "Fabijan Veraja",
+          "detail": {
+            "it": "Testimone 8, Marija Šajina, pp. 88–89. La risposta 3 elenca le figlie. Le risposte 5 e 6 ricostruiscono gli spostamenti della madre. Stesso volume.",
+            "en": "Witness 8, Marija Šajina, pp. 88–89. Answer 3 names her daughters. Answers 5 and 6 trace her movements. Same volume.",
+            "sl": "Priča 8, Marija Šajina, str. 88–89. V odgovoru 3 našteje hčerke, v odgovorih 5 in 6 opiše svojo pot. Ista knjiga."
+          },
+          "date": "2013"
+        },
+        {
+          "title": "Magda Karavanić · Rostra 9 · 2018",
+          "url": "https://hrcak.srce.hr/file/311199#page=4",
+          "by": "Magda Karavanić",
+          "detail": {
+            "it": "Pagina 152, nota 23. Due ricostruzioni divergono su chi aprì la porta. A pagina 156, la nota 44 conferma il legame fra le sorelle.",
+            "en": "Page 152, note 23. Two accounts differ over who opened the door. On page 156, note 44 confirms the women were sisters.",
+            "sl": "Na str. 152 v opombi 23 se razlagi razlikujeta glede tega, kdo je odprl vrata. Na str. 156 opomba 44 potrjuje, da sta bili priči sestri."
+          },
+          "date": "2018"
+        },
+        {
+          "title": "Jakob Ukmar · Slovenska biografija",
+          "url": "https://www.slovenska-biografija.si/oseba/sbi742559/",
+          "by": "Slovenska biografija",
+          "detail": {
+            "it": "Leggere le voci su Ukmar, in particolare la ricostruzione delle cresime dell’agosto 1947 e del processo a Pisino.",
+            "en": "Read the entries on Ukmar, especially the account of the August 1947 confirmations and the trial in Pazin / Pisino.",
+            "sl": "Glej biografska gesla o Ukmarju, zlasti opis birmanja avgusta 1947 in sojenja v Pazinu."
+          }
+        },
+        {
+          "title": "Miroslav Bulešić · Istrapedia",
+          "url": "https://www.istrapedia.hr/hr/natuknice/417/bulesic-miroslav",
+          "by": "Istrapedia",
+          "detail": {
+            "it": "La biografia croata colloca l’uccisione nella casa parrocchiale, dopo il sacramento. Riferisce anche le successive traslazioni della salma.",
+            "en": "The Croatian biography places the killing in the rectory after the ceremony. It also traces the later transfers of his remains.",
+            "sl": "Hrvaško geslo umešča umor v župnišče po birmi. Navaja tudi poznejše prenose njegovih posmrtnih ostankov."
+          }
+        },
+        {
+          "title": "Magda Karavanić · Rostra 9 · 2018",
+          "url": "https://hrcak.srce.hr/file/311199#page=22",
+          "by": "Magda Karavanić",
+          "detail": {
+            "it": "Pagina 170. Ricostruzione del processo di Pisino. Per distinguere l’udienza iniziale dal periodo complessivo del giudizio.",
+            "en": "Page 170. An account of the trial in Pazin / Pisino. It distinguishes the opening hearing from the full span of the proceedings.",
+            "sl": "Str. 170. Prikaz sojenja v Pazinu, ki omogoča razlikovanje med prvim dnem obravnave in trajanjem postopka."
+          },
+          "date": "2018"
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://hrcak.srce.hr/file/311199#page=4",
+          "https://www.slovenska-biografija.si/oseba/sbi742559/",
+          "https://www.istrapedia.hr/hr/natuknice/417/bulesic-miroslav",
+          "https://hrcak.srce.hr/file/311199#page=22"
+        ],
+        [
+          "https://www.biskupija-porecko-pulska.hr/wp-content/uploads/2014/11/images_knjige_miroslav_bulesic_svecenik_i_mucenik_prijelom.pdf#page=74",
+          "https://hrcak.srce.hr/file/311199#page=4"
+        ],
+        [
+          "https://www.biskupija-porecko-pulska.hr/wp-content/uploads/2014/11/images_knjige_miroslav_bulesic_svecenik_i_mucenik_prijelom.pdf#page=74",
+          "https://www.biskupija-porecko-pulska.hr/wp-content/uploads/2014/11/images_knjige_miroslav_bulesic_svecenik_i_mucenik_prijelom.pdf#page=88"
+        ]
+      ],
+      "extraRoutes": [
+        {
+          "href": "studi/lanischie/index.html#ana-sverko",
+          "title": "Ana Šverko"
+        }
+      ],
+      "otherPlaceIds": [
+        "pisino"
+      ]
+    }
+  ],
+  "people": []
+}

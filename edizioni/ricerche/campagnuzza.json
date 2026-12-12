@@ -14,12 +14,12 @@
     "src": "assets/campagnuzza-piazza-fiume.webp",
     "alt": {
       "it": "Edifici residenziali attorno a Piazza Fiume, nel rione Campagnuzza di Gorizia.",
-      "sl": "Stanovanjske stavbe ob trgu Piazza Fiume v predelu Campagnuzza v Gorici.",
+      "sl": "Stanovanjske stavbe ob Reškem trgu na Rojcah v Gorici.",
       "en": "Residential buildings around Piazza Fiume in Campagnuzza, Gorizia (Gorica)."
     },
     "credit": {
       "it": "Erardo Galbi, Piazza Fiume, Campagnuzza, Gorizia, 26 dicembre 2024. Wikimedia Commons, immagine ridotta in WebP.",
-      "sl": "Erardo Galbi, trg Piazza Fiume, Campagnuzza, Gorica, 26. december 2024. Wikimedia Commons, pomanjšana slika WebP.",
+      "sl": "Erardo Galbi, Reški trg, Rojce, Gorica, 26. december 2024. Wikimedia Commons, pomanjšana slika WebP.",
       "en": "Erardo Galbi, Piazza Fiume, Campagnuzza, Gorizia (Gorica), 26 December 2024. Wikimedia Commons, resized WebP image."
     },
     "url": "https://commons.wikimedia.org/wiki/File:Re%C5%A1ki_trg_Piazza_Fiume_Reka_(Rojce_Campagnuzza_GO).jpg",
@@ -85,7 +85,28 @@
             "en": "The depositary record gives 15 September 1947 as the international entry-into-force date under Article 90.",
             "sl": "Evidenca depozitarja navaja 15. september 1947 kot datum začetka veljavnosti na mednarodni ravni po 90. členu."
           }
+        },
+        {
+          "title": "Giunta municipale di Gorizia, deliberazione n. 480-49 (21 aprile 1949), trascrizione in Il villaggio dell’esule",
+          "url": "https://www.academia.edu/36044255/Il_villaggio_dellesule_storia_della_Campagnuzza_e_della_sua_chiesa",
+          "detail": {
+            "it": "Diego Kuzmin e Francesca Santoro, Edizioni ANVGD Gorizia, 2007, pp. 16–18. Il volume trascrive la delibera: impegno a cedere gratuitamente terreno comunale all’UNRRA-Casas per 22 edifici con quattro alloggi ciascuno. È una trascrizione secondaria, non il verbale originale né l’atto catastale di trasferimento; il link non autorizza a riprodurre le pagine.",
+            "en": "Diego Kuzmin and Francesca Santoro, Edizioni ANVGD Gorizia, 2007, pp. 16–18. The book transcribes the decision: an undertaking to transfer municipal land to UNRRA-Casas free of charge for 22 buildings with four homes each. This is a secondary transcription, not the original minutes or cadastral transfer deed; the link does not grant permission to reproduce pages.",
+            "sl": "Diego Kuzmin in Francesca Santoro, Edizioni ANVGD Gorica, 2007, str. 16–18. Knjiga prepisuje sklep: zavezo, da občina brezplačno odstopi zemljišče združenju UNRRA-Casas za 22 stavb s po štirimi stanovanji. To je sekundarni prepis, ne izvirni zapisnik ali katastrska listina o prenosu; povezava ne dovoljuje razmnoževanja strani."
+          },
+          "by": "Diego Kuzmin, Francesca Santoro · Edizioni ANVGD Gorizia",
+          "date": "Delibera 21 aprile 1949; trascrizione 2007"
         }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.gazzettaufficiale.it/eli/gu/1947/12/24/295/so/000/sg/pdf#page=43",
+          "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028028c6f9",
+          "https://www.gazzettaufficiale.it/eli/gu/1947/12/24/295/so/000/sg/pdf#page=2"
+        ],
+        [
+          "https://www.academia.edu/36044255/Il_villaggio_dellesule_storia_della_Campagnuzza_e_della_sua_chiesa"
+        ]
       ]
     },
     {
@@ -112,7 +133,7 @@
       "sources": [
         {
           "title": "Il villaggio dell’esule. Storia della Campagnuzza e della sua chiesa",
-          "url": "https://www.anvgd.it/campagnuzza-da-villaggio-dellesule-a-borgo-di-gorizia/",
+          "url": "https://www.academia.edu/36044255/Il_villaggio_dellesule_storia_della_Campagnuzza_e_della_sua_chiesa",
           "detail": {
             "it": "Edizioni ANVGD, Gorizia, 2007, pp. 16–18: il volume trascrive la delibera municipale n. 480-49 del 21 aprile 1949. La pagina ANVGD del volume del 2021 presenta la successiva ricostruzione e i suoi autori; non ospita il PDF del libro del 2007.",
             "sl": "Edizioni ANVGD, Gorica, 2007, str. 16–18: knjiga objavlja prepis občinskega sklepa št. 480-49 z dne 21. aprila 1949. Stran ANVGD o knjigi iz leta 2021 predstavlja poznejšo raziskavo in njene avtorice; PDF knjige iz leta 2007 ni priložen.",
@@ -147,6 +168,14 @@
           "by": "ANVGD Gorizia; Centro di Documentazione Multimediale",
           "date": "5 ottobre 2021"
         }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.academia.edu/36044255/Il_villaggio_dellesule_storia_della_Campagnuzza_e_della_sua_chiesa"
+        ],
+        [
+          "https://cataledit.borcsanroc.it/pbfl/editoria/articoli/20210930_213510_id_52.pdf#page=3"
+        ]
       ]
     },
     {
@@ -217,6 +246,32 @@
           },
           "by": "ANVGD Gorizia; Centro di Documentazione Multimediale",
           "date": "19 febbraio 2023"
+        },
+        {
+          "title": "Piazza Fiume a Campagnuzza",
+          "url": "https://commons.wikimedia.org/wiki/File:Re%C5%A1ki_trg_Piazza_Fiume_Reka_(Rojce_Campagnuzza_GO).jpg",
+          "detail": {
+            "it": "Erardo Galbi, 26 dicembre 2024. La fotografia mostra la piazza contemporanea; Wikimedia Commons indica la licenza CC BY-SA 4.0.",
+            "en": "Erardo Galbi, 26 December 2024. The photograph shows the present-day square; Wikimedia Commons lists a CC BY-SA 4.0 licence.",
+            "sl": "Erardo Galbi, 26. december 2024. Fotografija prikazuje današnji trg; Wikimedia Commons navaja licenco CC BY-SA 4.0."
+          },
+          "by": "Erardo Galbi · Wikimedia Commons",
+          "date": "26 dicembre 2024"
+        },
+        {
+          "title": "Campagnuzza, storia del villaggio dell’esule di Gorizia",
+          "url": "https://www.youtube.com/watch?v=qqaFlbUe6Ag&t=1171s",
+          "detail": {
+            "it": "L’estratto dedicato alla chiesa inizia a 19:31 nella videoteca di Tracce di confine. Il minutaggio individua un passaggio, non attesta la durata del brano.",
+            "en": "The Tracce di confine film catalogue marks the section on the church at 19:31. The timecode identifies its start, not the section’s duration.",
+            "sl": "Videoteka Tracce di confine označuje začetek odlomka o cerkvi pri 19:31. Časovna koda označuje začetek, ne trajanja odlomka."
+          },
+          "by": {
+            "it": "Giovanni Ziberna e Valeria Baldan · ANVGD Gorizia e CDM",
+            "en": "Giovanni Ziberna and Valeria Baldan · ANVGD Gorizia and CDM",
+            "sl": "Giovanni Ziberna in Valeria Baldan · ANVGD Gorizia in CDM"
+          },
+          "date": "2023, 23:48"
         }
       ],
       "facsimile": {
@@ -239,7 +294,17 @@
         },
         "width": 1082,
         "height": 875
-      }
+      },
+      "paragraphSources": [
+        [
+          "https://www.gazzettaufficiale.it/eli/gu/1956/05/08/112/sg/pdf#page=4"
+        ],
+        [
+          "https://commons.wikimedia.org/wiki/File:Re%C5%A1ki_trg_Piazza_Fiume_Reka_(Rojce_Campagnuzza_GO).jpg",
+          "https://www.anvgd.it/campagnuzza-storia-del-villaggio-dellesule-di-gorizia/",
+          "https://www.youtube.com/watch?v=qqaFlbUe6Ag&t=1171s"
+        ]
+      ]
     },
     {
       "id": "lezione",
@@ -719,15 +784,15 @@
       "placeId": "gorizia",
       "years": "1950–2024",
       "title": {
-        "it": "Sosta 1 · Piazza Fiume / Reški trg",
+        "it": "Sosta 1 · Piazza Fiume",
         "en": "Stop 1 · Piazza Fiume / Reški trg",
-        "sl": "Postaja 1 · Reški trg / Piazza Fiume"
+        "sl": "Postaja 1 · Reški trg"
       },
       "paragraphs": [
         {
-          "it": "Riferimento per orientarsi: Piazza Fiume, nel quartiere Campagnuzza / Rojce. L’elenco comunale della zona 2 include sia piazza Fiume sia via Pola tra le strade della Campagnuzza; la scheda della fotografia in apertura usa i nomi Reški trg e Piazza Fiume. Non sono indicati un punto di partenza o un ordine di cammino.",
+          "it": "Riferimento per orientarsi: Piazza Fiume, nel quartiere Campagnuzza. L’elenco comunale della zona 2 include sia piazza Fiume sia via Pola tra le strade della Campagnuzza; la scheda della fotografia in apertura usa i nomi Reški trg e Piazza Fiume. Non sono indicati un punto di partenza o un ordine di cammino.",
           "en": "Orientation: Piazza Fiume, in the Campagnuzza / Rojce neighbourhood. The municipality’s list for Zone 2 includes both Piazza Fiume and Via Pola among Campagnuzza’s streets; the opening photograph’s catalogue uses the names Reški trg and Piazza Fiume. No starting point or walking order is specified.",
-          "sl": "Orientacija: Reški trg / Piazza Fiume v četrti Campagnuzza / Rojce. Občinski seznam za cono 2 med ulicami Campagnuzze navaja tako Piazza Fiume kot Via Pola; katalog uvodne fotografije uporablja imeni Reški trg in Piazza Fiume. Začetna točka in vrstni red hoje nista določena."
+          "sl": "Orientacija: Reški trg na Rojcah. Občinski seznam za cono 2 med ulicami Campagnuzze navaja tako Piazza Fiume kot Via Pola; katalog uvodne fotografije uporablja imeni Reški trg in Piazza Fiume. Začetna točka in vrstni red hoje nista določena."
         },
         {
           "it": "Confrontate il luogo con la fotografia di Erardo Galbi del dicembre 2024: prato, alberi, percorso e case sono indizi del presente. Non datate le case né attribuite loro una funzione storica senza una fonte. La cartolina Carigo, edita circa nel 1969, documenta un’altra veduta del villaggio; la scheda non fornisce il giorno dello scatto.",
@@ -798,7 +863,32 @@
           },
           "by": "Zveza slovenskih kulturnih društev",
           "date": "s.d."
+        },
+        {
+          "title": "Gorizia - S. Andrea",
+          "url": "https://www.fondazionecarigo.it/it/22453/002733",
+          "detail": {
+            "it": "Fondazione Carigo, collezione Mischou, inventario 02979: autore catalogato «Anonimo»; sul verso sono riportati «Vera fotografia Omniafoto Torino» e l’edizione Eugenio Mucic. L’edizione è circa 1969, non la data esatta dello scatto. La scheda indica la chiesa visibile come termine post quem e riporta 1959 come inizio e 1961 come consacrazione; non attribuisce la fotografia a un fotografo nominato.",
+            "en": "Fondazione Carigo, Mischou collection, inventory 02979: the catalogue lists the author as “Anonymous”; the reverse credits “Vera fotografia Omniafoto Torino” and the Eugenio Mucic edition. The issue dates from around 1969, not the exact day of the photograph. The record identifies the visible church as a terminus post quem and gives 1959 as its start and 1961 as its consecration; it does not name a photographer.",
+            "sl": "Fondazione Carigo, zbirka Mischou, inventarna št. 02979: katalog kot avtorja navaja »Anonimo«; na hrbtni strani sta navedena »Vera fotografia Omniafoto Torino« in izdaja Eugenia Mucica. Izdaja je datirana okoli leta 1969, ne pa natančen dan fotografiranja. Zapis vidno cerkev določa kot spodnjo časovno mejo ter navaja začetek gradnje leta 1959 in posvetitev leta 1961; fotografa po imenu ne navaja."
+          },
+          "by": "Fondazione Cassa di Risparmio di Gorizia, collezione Mischou",
+          "date": "Edizione circa 1969"
         }
+      ],
+      "paragraphSources": [
+        [
+          "https://comune.gorizia.it/media/files/031007/attachment/ici_acc_terr.pdf#page=11",
+          "https://commons.wikimedia.org/wiki/File:Re%C5%A1ki_trg_Piazza_Fiume_Reka_(Rojce_Campagnuzza_GO).jpg",
+          "https://www.zskd.eu/wp-content/uploads/2024/04/VodnikGO_IMP_ITA_compressed.pdf#page=30"
+        ],
+        [
+          "https://commons.wikimedia.org/wiki/File:Re%C5%A1ki_trg_Piazza_Fiume_Reka_(Rojce_Campagnuzza_GO).jpg",
+          "https://www.fondazionecarigo.it/it/22453/002733"
+        ],
+        [
+          "https://www.youtube.com/watch?v=qqaFlbUe6Ag&t=403s"
+        ]
       ]
     },
     {
@@ -1005,6 +1095,22 @@
           },
           "date": "2023, 23:48"
         }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.diocesigorizia.it/wd-annuario-enti/decanato-gorizia-713/madonna-della-misericordia-gorizia-235/",
+          "https://www.anvgd.it/lesodo-attraverso-gli-occhi-dei-ragazzi-di-ieri-e-di-oggi/"
+        ],
+        [
+          "https://www.gazzettaufficiale.it/eli/gu/1956/05/08/112/sg/pdf#page=4",
+          "https://cataledit.borcsanroc.it/pbfl/editoria/articoli/20210930_213510_id_52.pdf"
+        ],
+        [
+          "https://www.youtube.com/watch?v=qqaFlbUe6Ag&t=1171s",
+          "https://www.diocesigorizia.it/wd-annuario-enti/decanato-gorizia-713/madonna-della-misericordia-gorizia-235/",
+          "https://cataledit.borcsanroc.it/pbfl/editoria/articoli/20210930_213510_id_52.pdf",
+          "https://www.gazzettaufficiale.it/eli/gu/1956/05/08/112/sg/pdf#page=4"
+        ]
       ]
     }
   ],

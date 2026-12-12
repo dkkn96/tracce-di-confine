@@ -351,6 +351,8 @@ def prepare(source,lang,page,base):
     if 'rel="canonical"' not in source: head+=f'<link rel="canonical" href="{canonical("it",page)}">\n'
     if 'property="og:url"' not in source: head+=f'<meta property="og:url" content="{canonical("it",page)}">\n'
     if 'property="og:site_name"' not in source: head+=f'<meta property="og:site_name" content="{SITE_NAME[lang]}">\n'
+    if 'storie.js' in source:
+        head+=case_notes_script(lang)
     name='edizioni/franja-link-languages.js'
     head+=f'<script data-editions defer src="{relative(name,locbase)}?v={version(name)}"></script>\n'
     if lang!='it':
@@ -413,6 +415,34 @@ def edition_card(lang):
     period = {'it':'Dal 1800 a oggi','en':'From 1800 to the present','sl':'Od leta 1800 do danes'}
     render_card(SITE/f'assets/edizione-{lang}.jpg', SITE/'assets/fonts',
                 SITE_NAME[lang], SITE_SUBTITLE[lang], period[lang])
+
+
+
+def complete_place_sharing(doc, page, lang, name):
+    """Reuse the book cover typography for places lacking a historical photograph."""
+    head = doc.find("head")
+    image = head.find('meta[@property="og:image"]')
+    folder = 'assets/luoghi/'
+    if image is not None and not image.get("content", "").startswith(PUBLIC+folder):
+        return
+    slug = page.split('/')[1] if page != "luoghi/index.html" else "indice"
+    region = ' '.join(doc.xpath('//main//header/p[1]')[0].text_content().split())
+    if not name or not region or not re.fullmatch('[a-z0-9-]+', slug):
+        raise ValueError(f'Invalid place card: {page}')
+    # Prefer the language-specific heading and region to a static Italian caption.
+    filename = f'{folder}{slug}-{lang}.jpg'
+    render_card(SITE/filename, SITE/'assets/fonts', name, region, SITE_NAME[lang])
+    description = head.find('meta[@property="og:description"]').get('content')
+    title = head.find('meta[@property="og:title"]').get('content')
+    for key, text in [('og:image', PUBLIC+filename), ('og:image:alt', f'{name} · {region}'),
+                      ('twitter:card', 'summary_large_image'), ('twitter:image', PUBLIC+filename),
+                      ('twitter:image:alt', f'{name} · {region}'), ('twitter:description', description),
+                      ('twitter:title', title)]:
+        attr = "property" if key.startswith("og:") else "name"
+        node = head.find(f'meta[@{attr}="{key}"]')
+        if node is None:
+            node = etree.SubElement(head, 'meta', {attr:key})
+        node.set('content', text)
 
 
 def describe_social_image(doc):
@@ -488,8 +518,131 @@ def link_pdf_pages(paragraph):
         link.tail = text[match.end(1):end]
 
 
+
+def case_excerpt(story, lang):
+    """Build the same language-specific note for static and interactive readers."""
+    if story == 'anita-glavicich':
+        caption = etree.Element('small', {'data-reviewed-excerpt': 'name', 'translate':'no'})
+        caption.text = {
+            'it': 'Nella pagina stampata si legge «Insieme ad Amalia». La trascrizione digitale riporta «Amelia». Anche Anita, nel suo racconto, chiama la madre Amalia.',
+            'en': 'The printed page reads “Insieme ad Amalia”. The digital transcription gives “Amelia”. Anita herself calls her mother Amalia in her account.',
+            'sl': 'Na tiskani strani piše »Insieme ad Amalia«, v digitalnem prepisu pa »Amelia«. Tudi Anita v svoji pripovedi mater imenuje Amalia.',
+        }[lang]
+        caption.text += ' '
+        etree.SubElement(caption, 'a', href='letture/voce-e-giornale.html#giornale').text = {
+            'it':'Confronta le due grafie', 'en':'Compare the two spellings', 'sl':'Primerjaj oba zapisa'}[lang]
+        return caption
+    if story != 'ciril-zlobec':
+        raise ValueError(story)
+    fig = etree.Element('figure', {'class':'document-plate', 'data-reviewed-excerpt':'voice', 'translate':'no'})
+    label, text, credit, full, transcript = {
+        'it': ('Ciril Zlobec ricorda il primo giorno di scuola. Audio in sloveno, otto secondi.',
+               '«Alzai la mano e diedi un sonoro schiaffo al maestro che si chinava su di me.»',
+               '22 novembre 2006. Estratto dal secondo filmato, da 1:05,26 a 1:13,11. Conversione in MP3 mono. Traduzione della redazione.',
+               'Ascolta il racconto nel filmato', 'Trascrizione slovena normalizzata'),
+        'en': ('Ciril Zlobec recalls his first day at school. Eight seconds in Slovenian.',
+               '“I raised my hand and gave the teacher a good slap as he bent over me.”',
+               '22 November 2006. Extract from part two, 1:05.26 to 1:13.11. Converted to mono MP3. Translation by the editors.',
+               'Hear the passage in context', 'Normalised Slovenian transcript'),
+        'sl': ('Ciril Zlobec se spominja prvega šolskega dne. Osem sekund v slovenščini.',
+               '»… in sem dvignil roko tako, da sem učitelju, ki se je sklanjal nadme, primazal eno pošteno klofuto.«',
+               '22. novembra 2006. Odlomek iz drugega posnetka, od 1:05,26 do 1:13,11. Pretvorba v enokanalni zapis MP3. Prepis je jezikovno prilagojen.',
+               'Poslušaj odlomek v izvirnem posnetku', ''),
+    }[lang]
+    path = ('' if lang == 'it' else '../') + 'assets/ciril-zlobec-02.mp3'
+    etree.SubElement(fig, 'audio', {'src':path, 'preload':'none', 'controls':'',
+                                   'style':'display:block;width:100%;max-width:32rem;min-width:0',
+                                   'aria-label':label, 'aria-describedby':'zlobec-transcript'})
+    caption = etree.SubElement(fig, 'figcaption', id='zlobec-transcript')
+    caption.text = text
+    if transcript:
+        details = etree.SubElement(caption, 'details')
+        etree.SubElement(details, 'summary').text = transcript
+        etree.SubElement(details, 'span', lang='sl').text = (
+            '»… in sem dvignil roko tako, da sem učitelju, ki se je sklanjal nadme, primazal eno pošteno klofuto.«')
+    note = etree.SubElement(caption, 'small')
+    link = etree.SubElement(note, 'a', href='https://commons.wikimedia.org/wiki/File:02_First_contacts_with_fascism_(Ciril_Zlobec).webm')
+    link.text = 'European Resistance Archive · Ciril Zlobec'
+    link.tail = ' · ' + credit + ' '
+    license_link = etree.SubElement(note, 'a', href='https://creativecommons.org/licenses/by/3.0/')
+    license_link.text = 'CC BY 3.0'
+    license_link.tail = ' · '
+    etree.SubElement(note, 'a', href='https://www.youtube.com/watch?v=mwsxsCMCtT4&t=65s').text = full
+
+
+    context = etree.SubElement(caption, 'small')
+    etree.SubElement(context, 'a', href='letture/voce-e-giornale.html#voce').text = {
+        'it':'Ascolta i 40 secondi e confronta le trascrizioni',
+        'en':'Listen to the 40-second passage and compare the transcripts',
+        'sl':'Poslušaj 40-sekundni odlomek in primerjaj prepisa'}[lang]
+    return fig
+
+
+def linked_readings(lang):
+    items = [
+        ('letture/voce-e-giornale.html','Ciril Zlobec · Anita Glavicich',
+         {'it':('Voce e stampa','Una voce e una riga di giornale','Che cosa cambia fra la fonte e il suo testo digitale? Ascolta il racconto di Ciril e ingrandisci l’annuncio che riguarda la famiglia di Anita.'),
+          'en':('Voice and print','A voice and a line in a newspaper','How does a digital transcript differ from its source? Listen to Ciril’s story and enlarge the notice about Anita’s family.'),
+          'sl':('Glas in tisk','Glas in vrstica v časopisu','V čem se digitalni prepis razlikuje od vira? Poslušaj Cirilovo zgodbo in povečaj obvestilo o Anitini družini.')}),
+        ('studi/lanischie/index.html','Ana Šverko · Marija Šajina',
+         {'it':('Istria · 1947','Le sorelle di Lanischie','Una madre all’ingresso, una madrina in mezzo alla chiesa. Cosa poteva vedere ciascuna durante la cresima del 24 agosto?'),
+          'en':('Istria · 1947','The sisters of Lanišće','A mother at the entrance, a godmother in the middle of the church. What could each see during the confirmation on 24 August?'),
+          'sl':('Istra · 1947','Sestri iz Lanišča','Mati pri vhodu, botra sredi cerkve. Kaj je med birmo 24. avgusta lahko videla vsaka od njiju?')}),
+        ('studi/due-ritorni/index.html','Angelo Tomasello · Gino Gorlato',
+         {'it':('Pola e Gorizia · 1945–1949','Due ritorni, a Pola e alla Casa Rossa','Un nome resta negli elenchi dei dispersi. Un altro compare fra i rimpatriati sul giornale. Come si ricostruisce la data di un ritorno?'),
+          'en':('Pula and Gorizia · 1945–1949','Two returns, one to Pula and one through Casa Rossa','One name stays on lists of the missing. Another appears in a newspaper list of returnees. How can we establish the date of a return?'),
+          'sl':('Pulj in Gorica · 1945–1949','Dve vrnitvi, v Pulj in čez mejni prehod Rdeča hiša','Eno ime ostane na seznamih pogrešanih. Drugo se pojavi v časopisu med povratniki. Kako ugotovimo datum vrnitve?')}),
+    ]
+    for url, names, copy in items:
+        group, title, lead = copy[lang]
+        item = etree.Element('li', {'data-reviewed-excerpt':'reading', 'translate':'no'})
+        link = etree.SubElement(item, 'a', href=url)
+        for tag, text in [('small',group),('strong',title),('span',names),('p',lead)]:
+            etree.SubElement(link, tag).text = text
+        yield item
+
+
+@lru_cache(maxsize=3)
+def case_notes_script(lang):
+    def markup(element):
+        return etree.tostring(element, encoding='unicode', method='html')
+    entries = {key:markup(case_excerpt(key,lang)) for key in ('anita-glavicich','ciril-zlobec')}
+    entries['readings'] = ''.join(map(markup,linked_readings(lang)))
+    data = json.dumps(entries,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
+    return '<script id="source-excerpts" type="application/json" data-editions>'+data+'</script>\n'
+
+
+def add_case_evidence(doc, lang, page, base):
+    story = doc.get('data-story')
+    if story == 'anita-glavicich':
+        caption, = doc.xpath('//figure[@class="document-plate"]/figcaption')
+        caption.append(case_excerpt(story,lang))
+    elif story == 'ciril-zlobec':
+        paragraph, = doc.xpath('//p[@id="passo-2"]')
+        paragraph.addnext(case_excerpt(story,lang))
+    elif page == 'letture/index.html':
+        cards, = doc.xpath('//ul[@class="reading-cards"]')
+        cards.extend(linked_readings(lang))
+    elif page in ('studi/index.html','studi/rotte/index.html','studi/profughi/index.html','studi/bambini-esuli-di-pola/index.html'):
+        directory = posixpath.join('' if lang=='it' else lang,base)
+        intro = doc.xpath('//main/header/div/p[@class="study-intro"]')[-1]
+        links = etree.Element('div', {'class':'guide-jumps','data-reviewed-excerpt':'resources', 'translate':'no'})
+        intro.getparent().append(links)
+        etree.SubElement(links,'a',href=relative('assets/quattro-tempi-esodo.pdf',directory),hreflang='it').text = {
+            'it':'Quattro tempi dell’esodo · PDF, 6 pagine',
+            'en':'Four moments of the exodus · PDF in Italian, 6 pages',
+            'sl':'Štirje trenutki eksodusa · PDF v italijanščini, 6 strani'}[lang]
+        if page == 'studi/index.html':
+            etree.SubElement(links,'a',href=relative('assets/studi-sul-confine.ris',directory),download='studi-sul-confine.ris').text = {
+                'it':'Bibliografia scelta · 16 opere in RIS',
+                'en':'Selected bibliography · 16 works in RIS',
+                'sl':'Izbrana bibliografija · 16 del v zapisu RIS'}[lang]
+
+
 def localized(source,lang,page,base,table):
     doc=html.fromstring(source,parser=html.HTMLParser(encoding='utf-8'))
+    for previous in doc.xpath('//*[@data-reviewed-excerpt]'):
+        previous.getparent().remove(previous)
     # A previous Italian build may already contain the generated page links.
     page_notes = doc.xpath('//p[@data-page-pdf]')
     for paragraph in page_notes:
@@ -599,6 +752,7 @@ def localized(source,lang,page,base,table):
         doc.find('head/title').text = title
         for node in doc.xpath('//meta[@property="og:title" or @name="twitter:title"]'):
             node.set('content', title)
+        complete_place_sharing(doc, page, lang, ' '.join(heading.text_content().split()))
     localize_story_card(doc, SITE, PUBLIC, lang, SITE_NAME[lang])
     # Old social artwork carried the former title inside the bitmap.
     general = ('assets/atlante-1800.jpg', 'assets/edizione-')
@@ -615,6 +769,7 @@ def localized(source,lang,page,base,table):
         alt.attrib.pop(SOURCE_VALUES,None)
         alt.set('content', SITE_NAME[lang]+' · '+SITE_SUBTITLE[lang])
     describe_social_image(doc)
+    add_case_evidence(doc, lang, page, base)
     for nav in doc.xpath('//header[contains(concat(" ",normalize-space(@class)," ")," masthead " )]//nav'):
         for anchor in nav.xpath('./a[contains(@href,"video/index.html")]'):
             anchor.text={'it':'Video','sl':'Videoteka','en':'Videos'}[lang]

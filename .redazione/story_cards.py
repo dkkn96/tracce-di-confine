@@ -31,13 +31,18 @@ def stationery():
 
 @lru_cache(maxsize=160)
 def font(folder, face, size):
-    return ImageFont.truetype(str(folder / (face+'-normal.woff2')), size)
+    return ImageFont.truetype(str(folder / (face+'-normal.ttf')), size)
 
 
 def fit(text, folder, face, maximum, minimum, width):
     """Prefer one line at full size, otherwise balance two lines at word boundaries."""
     words = text.split()
     options = [(text,)] + [(' '.join(words[:i]),' '.join(words[i:])) for i in range(1,len(words))]
+    if face == 'baskervville' and text.count(' / ') == 1:
+        # Stack bilingual titles without leaving the separator on a line edge.
+        parts = tuple(text.split(' / '))
+        minimum = min(44, minimum)
+        options = [(text,), parts]
     for size in range(maximum, minimum-1, -2):
         f = font(folder, face, size)
         def score(lines):
@@ -58,13 +63,16 @@ def fit(text, folder, face, maximum, minimum, width):
 def render_card(path, fonts, name, places, brand):
     image = stationery().copy()
     draw = ImageDraw.Draw(image)
-    title, names = fit(name, fonts, 'baskervville', 102, 50, 596)
-    subtitle, locations = fit(places, fonts, 'dm-sans', 40, 22, 604)
-    lines = [(title,s,PAPER) for s in names]+[(subtitle,s,GOLD) for s in locations]
-    boxes = [draw.textbbox((0,0),s,font=f) for f,s,_ in lines]
-    gaps = [35 if i == len(names)-1 else 14 for i in range(len(lines)-1)] + [0]
-    height = sum(b-t for _,t,_,b in boxes)+sum(gaps)
-    if height > 365:
+    for max_title in range(102, 49, -2):
+        title, names = fit(name, fonts, 'baskervville', max_title, 50, 596)
+        subtitle, locations = fit(places, fonts, 'dm-sans', min(40, max_title//2), 22, 604)
+        lines = [(title,s,PAPER) for s in names]+[(subtitle,s,GOLD) for s in locations]
+        boxes = [draw.textbbox((0,0),s,font=f) for f,s,_ in lines]
+        gaps = [35 if i == len(names)-1 else 14 for i in range(len(lines)-1)] + [0]
+        height = sum(b-t for _,t,_,b in boxes)+sum(gaps)
+        if height <= 365:
+            break
+    else:
         raise ValueError(f'Sharing card too tall: {name}')
     y = 318-height//2
     for (f,s,color),(l,t,r,b),gap in zip(lines,boxes,gaps):

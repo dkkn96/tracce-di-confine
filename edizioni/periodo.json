@@ -1,13 +1,43 @@
 [
   {
+    "it": "A Londra i quattro governi concordano il passaggio all’amministrazione civile italiana e jugoslava nelle rispettive zone del Territorio Libero di Trieste, con rettifiche territoriali.",
+    "en": "In London the four governments agree to transfer the respective zones of the Free Territory of Trieste to Italian and Yugoslav civil administration, with adjustments to the boundary.",
+    "sl": "Štiri vlade se v Londonu dogovorijo, da bosta Italija in Jugoslavija po spremembah razmejitvene črte prevzeli civilno upravo vsaka v svoji coni Svobodnega tržaškega ozemlja."
+  },
+  {
+    "it": "Il passaggio di amministrazione a Trieste",
+    "en": "The transfer of administration in Trieste",
+    "sl": "Prenos uprave v Trstu"
+  },
+  {
+    "it": "A Trieste finisce il governo militare angloamericano. L’Italia assume l’amministrazione civile della città.",
+    "en": "The Anglo-American military government in Trieste ends. Italy takes over the civil administration of the city.",
+    "sl": "V Trstu se konča anglo-ameriška vojaška uprava. Italija prevzame civilno upravo mesta."
+  },
+  {
+    "it": "Il telegramma inviato da Trieste il 26 ottobre documenta la fine del governo militare angloamericano quella mattina.",
+    "en": "The telegram sent from Trieste on 26 October records the end of the Anglo-American military government that morning.",
+    "sl": "Telegram iz Trsta z dne 26. oktobra priča o tem, da se je tisto jutro končala anglo-ameriška vojaška uprava."
+  },
+  {
+    "it": "Leggi il telegramma di Sims",
+    "en": "Read the telegram from Sims",
+    "sl": "Preberite Simsov telegram"
+  },
+  {
     "it": "base cartografica dell’Army Map Service",
     "en": "base map by the Army Map Service",
     "sl": "kartografska podlaga službe Army Map Service"
   },
   {
-    "it": "Il dettaglio di Trieste e Muggia si può confrontare con la carta in scala 1:25.000 siglata a Londra cinque anni prima. Il paragrafo 3 del Memorandum affidava a una commissione il compito di precisare la linea fra le due amministrazioni.",
-    "en": "Compare Trieste and Muggia with the 1:25,000 map initialled in London five years earlier. Paragraph 3 of the Memorandum gave a commission the task of determining the precise boundary between the two administrations.",
-    "sl": "Trst in Milje lahko primerjate s prikazom na zemljevidu v merilu 1 : 25.000, ki so ga pet let prej parafirali v Londonu. Tretji odstavek memoranduma je komisiji naložil, naj natančneje določi mejo med obema upravnima območjema."
+    "it": "Confronta Trieste e Muggia con la carta allegata al Memorandum di Londra del 1954. La base cartografica era in scala 1:25.000. Per le distanze usa le scale grafiche sul foglio. Il paragrafo 3 prevedeva una prima demarcazione sul terreno e affidava a una commissione il compito di precisare la linea.",
+    "en": "Compare Trieste and Muggia with the map attached to the 1954 London Memorandum. The base map was at a scale of 1:25,000. Use the scale bars on the sheet to measure distances. Paragraph 3 provided for an initial demarcation on the ground and asked a commission to mark the line more precisely.",
+    "sl": "Primerjajte Trst in Milje s prikazom na zemljevidu, priloženem Londonskemu memorandumu iz leta 1954. Kartografska podlaga je bila v merilu 1 : 25.000. Za merjenje razdalj uporabite grafična merila na zemljevidu. Tretji odstavek je predvidel začetno razmejitev na terenu in komisiji naložil, naj natančneje določi potek črte."
+  },
+  {
+    "it": "Tavola pubblicata nella United Nations Treaty Series, vol. 235, fra le pagine 120 e 121. La legenda distingue la linea fra le due amministrazioni civili dal confine fra Jugoslavia e Territorio Libero. Una nota indica come preliminare il tracciato di quest’ultimo.",
+    "en": "Map published in the United Nations Treaty Series, vol. 235, between pages 120 and 121. The legend distinguishes the line between the two areas of civil administration from the border between Yugoslavia and the Free Territory. A note identifies the latter as provisional on this map.",
+    "sl": "Zemljevid je objavljen v zbirki United Nations Treaty Series, zv. 235, med stranema 120 in 121. Legenda ločuje črto med območjema civilne uprave od meje med Jugoslavijo in Svobodnim tržaškim ozemljem. Opomba pojasnjuje, da je potek te meje prikazan le okvirno."
   },
   {
     "it": "Ottavio Missoni al tavolo di lavoro",

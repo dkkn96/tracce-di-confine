@@ -367,7 +367,7 @@ function cataloguePage() {
   const groups = [
     ["Studi e sintesi storiche",["stampa1848","commission","bresciani","vademecum","exodusStudy","pupoviolence","basovizzaShaft","frontierTrial","remembrance","antisemitism","jewishTrieste","kampor","isonzoFront","isonzo","gonars","risiera","rijeka","slovenia"]],
     ["Carte e immagini del territorio",["coronelli1688","furlanetto1784","londonMap","sheetTrieste","satelliteAdriatic"]],
-    ["Trattati, amministrazioni e frontiere",["freePort","fiumeArchive","borderTreaty","treaty","ftt","london","localPass","osimo","independence","minority","schengen","go2025"]],
+    ["Trattati, amministrazioni e frontiere",["freePort","fiumeArchive","borderTreaty","treaty","ftt","london","sims1954","localPass","osimo","independence","minority","schengen","go2025"]],
     ["Pola e l’esodo",["photo","harbor","silvio","rai","film","objects","museumFilm","margotti","monfalcone","editPress"]],
     ["Norma Cossetto",["file","thesis","letter","senate","award","ceremony","recoveryStudy"]],
     ["Trieste e il Narodni dom",["triesteSquare","triesteLife","musicTeacher","triesteAttack","triesteFire","borisVoice","borisPortrait","protocol","transfer","basovizza"]],
@@ -592,6 +592,21 @@ viewer.addEventListener("close",() => {
 let currentRoute = "";
 let initialized = false;
 const sceneOrigins = {};
+// Decode one document key only, after splitting the path. Old links used a shelfmark.
+function resolveVisualDocumentId(segment) {
+  if (!segment) return null;
+  let id;
+  try { id = decodeURIComponent(segment); }
+  catch { return null; }
+  const oldId = "LC-DIG-fsa-8d38046 · LCCN 2017870127";
+  const currentId = "el-shatt-banda-1944";
+  if (id === oldId || id === currentId) {
+    // Either version of the catalogue may still be cached.
+    id = Object.hasOwn(visualDocumentsById,currentId) ? currentId : oldId;
+  }
+  return Object.hasOwn(visualDocumentsById,id) ? id : null;
+}
+
 function route() {
   const selectingSatellite = document.activeElement?.id === "satellite-place";
   const initialPerson = document.documentElement.dataset.story;
@@ -655,9 +670,10 @@ function route() {
       title = "Letture incrociate";
     }
   } else if (key === "documenti") {
-    if (section && Object.hasOwn(visualDocumentsById,section)) {
-      target = documentCollectionPage(section,subsection || 1,previous,subsubsection);
-      title = visualDocumentsById[section].title;
+    const documentId = resolveVisualDocumentId(section);
+    if (documentId) {
+      target = documentCollectionPage(documentId,subsection || 1,previous,subsubsection);
+      title = visualDocumentsById[documentId].title;
     } else {
       documentCollectionIndex();
       title = "Documenti da vedere";

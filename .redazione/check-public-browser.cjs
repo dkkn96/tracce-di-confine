@@ -135,7 +135,7 @@ function mime(file) {
     '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8',
     '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml',
     '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.avif': 'image/avif',
-    '.woff': 'font/woff', '.woff2': 'font/woff2', '.pdf': 'application/pdf'
+    '.mp3': 'audio/mpeg', '.woff': 'font/woff', '.woff2': 'font/woff2', '.pdf': 'application/pdf'
   })[ext] || 'application/octet-stream';
 }
 
@@ -158,6 +158,20 @@ async function startServer() {
       if (!stat?.isFile()) {
         res.writeHead(404, { 'Cache-Control': 'no-store' });
         res.end('Not found');
+        return;
+      }
+      const range = mime(target)==='audio/mpeg' && /^bytes=(\d+)-(\d*)$/.exec(req.headers.range || '');
+      if (range) {
+        const start = Number(range[1]);
+        const end = range[2] ? Math.min(stat.size-1,Number(range[2])) : stat.size-1;
+        if (start > end) {
+          res.writeHead(416, {'Content-Range':'bytes */'+stat.size});
+          res.end();
+          return;
+        }
+        res.writeHead(206, {'Content-Type':'audio/mpeg', 'Accept-Ranges':'bytes','Content-Length':end-start+1,
+          'Content-Range':'bytes '+start+'-'+end+'/'+stat.size,'Cache-Control':'no-store'});
+        fs.createReadStream(target,{start,end}).pipe(res);
         return;
       }
       res.writeHead(200, {
@@ -2445,6 +2459,114 @@ async function checkTimelineSearch(browser, lang) {
   } finally { await offline.close(); }
 }
 
+async function checkZlobec(browser, lang) {
+  const root = lang === 'it' ? '/' : '/' + lang + '/';
+  const context = await browser.newContext({
+    locale: lang, viewport: {width:375, height:844}, reducedMotion:'reduce', hasTouch:true, serviceWorkers:'block'
+  });
+  const network = makeNetworkPolicy(context);
+  const page = await context.newPage();
+  page.setDefaultTimeout(7500);
+  instrument(page);
+  const audioRequests = [];
+  page.on('request', req => { if (req.url().endsWith('.mp3')) audioRequests.push(req.url()); });
+  async function measure(label) {
+    for (const width of WIDTHS) {
+      await page.setViewportSize({width,height:844});
+      await page.evaluate(() => document.fonts.ready.then(() => true));
+      await assertNoHorizontalOverflow(page, lang + ' ' + label, width);
+      const failures = await page.locator('audio, [data-reviewed-excerpt] a, #gesture, #zoom, .langs a').evaluateAll(nodes => nodes.filter(el=>{
+        const r = el.getBoundingClientRect();
+        return r.width > 0 && (r.left < -1 || r.right > innerWidth+1 || (el.tagName==='AUDIO' && r.width<180));
+      }).map(el=>el.outerHTML.slice(0,100)));
+      assert.deepEqual(failures, [], label + ' has clipped controls at ' + width);
+      if (process.env.ATLAS_PREVIEW_DIR && [320,375,1440].includes(width) && ['voice','context','name'].includes(label)) {
+        const part = page.locator({voice:'[data-reviewed-excerpt="voice"]',context:'#voce .source',name:'[data-reviewed-excerpt="name"]'}[label]);
+        await part.first().screenshot({path:path.join(process.env.ATLAS_PREVIEW_DIR, label+'-'+lang+'-'+width+'.png')});
+      }
+    }
+    await page.setViewportSize({width:375, height:844});
+  }
+  try {
+    await open(page, root+'persone/ciril-zlobec/index.html');
+    const audio = page.locator('main [data-reviewed-excerpt="voice"] audio');
+    await audio.waitFor();
+    assert.equal(await audio.count(),1);
+    assert.ok((await audio.getAttribute('aria-label')).length>15);
+    assert.equal(await audio.getAttribute('preload'), 'none');
+    assert.equal(await audio.evaluate(a=>a.paused && a.controls && !a.autoplay), true);
+    assert.match(await page.locator('#zlobec-transcript').textContent(),/učitelju/);
+    if (lang!=='sl') {
+      const summary=page.locator('#zlobec-transcript summary');
+      await summary.focus();
+      await page.keyboard.press('Enter');
+      await page.locator('#zlobec-transcript details[open] [lang="sl"]').waitFor();
+    }
+    await measure('voice');
+    assert.deepEqual(audioRequests,[], 'Preloading the biography excerpt is not allowed');
+    await audio.focus();
+    await page.keyboard.press('Space');
+    await page.waitForFunction(()=>document.querySelector('main audio')?.currentTime>0.15, null, {timeout:5000});
+    const result = await audio.evaluate(async a=>{
+      const response = await fetch(a.currentSrc);
+      const data = await response.arrayBuffer();
+      const decoded = await new OfflineAudioContext(1,44100,44100).decodeAudioData(data);
+      const samples = decoded.getChannelData(0);
+      const rms = Math.sqrt(samples.reduce((n,x)=>n+x*x,0)/samples.length);
+      return {duration:a.duration, decoded:decoded.duration, size:data.byteLength, rms, type:response.headers.get('content-type')};
+    });
+    assert.ok(Math.abs(result.duration-7.85)<0.12 && Math.abs(result.decoded-7.85)<0.12 && result.rms>0.005, JSON.stringify(result));
+    assert.equal(result.size,95248);
+    assert.equal(result.type,'audio/mpeg');
+    await audio.evaluate(a=>{a.currentTime=7.51;});
+    await page.waitForFunction(()=>document.querySelector('main audio').ended);
+    await open(page,root+'index.html#vite/ciril-zlobec');
+    await audio.waitFor();
+    assert.equal(await audio.count(),1);
+    assert.equal(await audio.evaluate(a=>new URL(a.src).pathname),'/assets/ciril-zlobec-02.mp3');
+    await page.locator('[data-reviewed-excerpt="voice"] a[href$="#voce"]').tap();
+    await page.locator('#gesture').waitFor();
+    assert.equal(new URL(page.url()).pathname,root+'letture/voce-e-giornale.html');
+    assert.equal(await page.locator('html').getAttribute('lang'),lang);
+    await measure('context');
+    await page.locator('#gesture').tap();
+    await page.waitForFunction(()=>{const a=document.querySelector('#sound');return !a.paused && a.currentTime>24 && a.currentTime<28;});
+    await page.locator('#sound').evaluate(a=>{a.currentTime=32.8;});
+    await page.waitForFunction(()=>{const a=document.querySelector('#sound');return a.paused && a.currentTime>=33 && a.currentTime<34;});
+    await page.locator('#whole').tap();
+    await page.waitForFunction(()=>{const a=document.querySelector('#sound');return !a.paused && a.currentTime>0 && a.currentTime<3;});
+    await page.locator('#whole').tap();
+    assert.ok(await page.locator('#sound').evaluate(a=>a.paused && !a.error));
+    await page.locator('#zoom').tap();
+    await page.locator('#sheet.big').waitFor();
+    await page.waitForFunction(()=>document.querySelector('#birth').naturalWidth>0);
+    await page.locator('#zoom').tap();
+    await open(page,root+'index.html#vite/anita-glavicich');
+    const note = page.locator('main [data-reviewed-excerpt="name"]');
+    await note.waitFor();
+    const name=await note.textContent();
+    assert.ok(name.includes('Amalia') && name.includes('Amelia'));
+    await measure('name');
+    await note.locator('a').tap();
+    await page.locator('#giornale').waitFor();
+    await open(page,root+'letture/index.html');
+    await page.locator('.reading-cards [href*="studi/lanischie"]').waitFor();
+    await measure('readings');
+    await page.locator('.reading-cards [href*="studi/lanischie"]').tap();
+    await page.locator('main #ana-sverko').waitFor();
+    assert.equal(await page.locator('main dd[lang="hr"]').count(),2);
+    await measure('sisters');
+    await open(page,root+'studi/due-ritorni/index.html');
+    await page.locator('main #elenco-casa-rossa').waitFor();
+    await measure('returns');
+    await open(page,root+'studi/index.html');
+    await page.locator('main [href$="quattro-tempi-esodo.pdf"]').waitFor();
+    await measure('resources');
+    assert.deepEqual(network.external, []);
+    return 'native play, decode, seek and end, context playback, 7 views at 5 widths. '+JSON.stringify(result);
+  } finally { await context.close(); }
+}
+
 async function main() {
   assert.equal(process.platform, 'linux', 'The browser check is intentionally Linux-only.');
   const installedVersion = require('playwright/package.json').version;
@@ -2459,6 +2581,9 @@ async function main() {
       headless: true,
       args: ['--no-sandbox', '--disable-dev-shm-usage', '--disable-background-networking', '--no-first-run']
     });
+    for (const lang of LANGS) {
+      await check('Zlobec audio, source comparison and new studies '+lang.toUpperCase(),()=>checkZlobec(browser,lang));
+    }
     await check('Review on mobile, local drafts, changed originals and text export', () => checkReview(browser));
     for (const lang of LANGS) {
       await check(`Home → children study → Pola reading ${lang.toUpperCase()} with JavaScript`, () => checkJourney(browser, lang, true));

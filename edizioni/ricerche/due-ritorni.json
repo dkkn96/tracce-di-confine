@@ -1,0 +1,489 @@
+{
+  "id": "due-ritorni",
+  "title": {
+    "it": "Due ritorni, a Pola e alla Casa Rossa",
+    "en": "Two returns, one to Pula and one through Casa Rossa",
+    "sl": "Dve vrnitvi, v Pulj in čez mejni prehod Rdeča hiša"
+  },
+  "intro": {
+    "it": "Nel maggio 1945 le forze jugoslave catturarono in Istria due militari italiani in formazioni fedeli alla Repubblica sociale italiana. I due tornarono a quasi quattro anni di distanza l’uno dall’altro. Sulle pagine dell’Arena di Pola possiamo seguire Gino Gorlato dalla breve notizia del rimpatrio fino ai ricordi scritti di suo pugno. Per Angelo Tomasello le tracce seguono tutt’altra strada.",
+    "en": "In May 1945 Yugoslav forces captured two men in Istria who had served in units loyal to the Italian Social Republic. They returned almost four years apart. In the pages of L’Arena di Pola we can follow Gino Gorlato from a short notice of his return to the accounts he wrote himself. The trail for Angelo Tomasello runs through quite different sources.",
+    "sl": "Jugoslovanske sile so maja 1945 v Istri zajele dva vojaka, ki sta služila v enotah, zvestih Italijanski socialni republiki. Med njunima vrnitvama so minila skoraj štiri leta. V časopisu L’Arena di Pola lahko sledimo Ginu Gorlatu od kratke vesti o vrnitvi do njegovih lastnih zapisov. Pri Angelu Tomasellu nas sled vodi k drugačnim virom."
+  },
+  "chapters": [
+    {
+      "id": "elenco-casa-rossa",
+      "placeId": "gorizia",
+      "years": "1949",
+      "people": [
+        "angelo-tomasello",
+        "gino-gorlato"
+      ],
+      "title": {
+        "it": "Come si legge un elenco di rimpatriati",
+        "en": "Reading a list of returnees",
+        "sl": "Kako brati seznam povratnikov"
+      },
+      "paragraphs": [
+        {
+          "it": "In alto a destra sulla prima pagina dell’Arena di Pola del 15 giugno 1949 il titolo annuncia il rientro di 52 persone. Il passaggio alla Casa Rossa era avvenuto l’11 giugno. Il primo capoverso dà una data comune a tutti. Il secondo distingue chi era stato deportato nel maggio 1945.",
+          "en": "A headline at the top right of the front page of L’Arena di Pola on 15 June 1949 announced the return of 52 people. They had crossed at Casa Rossa on 11 June. The first paragraph gives the date all 52 crossed the border. The next singles out those deported in May 1945.",
+          "sl": "Naslov zgoraj desno na prvi strani časopisa L’Arena di Pola z dne 15. junija 1949 napoveduje vrnitev 52 ljudi. Mejo pri Rdeči hiši so prestopili 11. junija. Prvi odstavek navaja skupni datum vrnitve. Drugi posebej omenja tiste, ki so jih deportirali maja 1945."
+        },
+        {
+          "it": "È possibile ricostruire il percorso di uno di loro. Il nome di Gino Gorlato compare in cima alla colonna centrale. L’età corrisponde alla data di nascita riportata nella recensione di Angela Zucchi. Quella recensione fornisce anche la data del suo rientro e il nome del valico. Per gli altri 51 occorrerebbe ripetere il confronto, persona per persona.",
+          "en": "One journey can be reconstructed. Gino Gorlato’s name appears near the top of the middle column. His age matches the birth date given in Angela Zucchi’s review. The review also gives the date and place of his return. For the other 51, the comparison would have to be made one person at a time.",
+          "sl": "Pot enega izmed njih lahko rekonstruiramo. Ime Gina Gorlata je pri vrhu srednjega stolpca. Starost se ujema z datumom rojstva, ki ga navaja Angela Zucchi. V oceni sta tudi datum vrnitve in ime mejnega prehoda. Za preostalih 51 bi bilo treba podatke preveriti za vsakega posebej."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Altri 52 connazionali restituiti dalla Jugoslavia",
+          "url": "https://ino.unipu.hr/data/arena/1949/0615.pdf#page=1",
+          "by": "L’Arena di Pola · 88 (665)",
+          "date": {
+            "it": "15 giugno 1949, p. 1",
+            "en": "15 June 1949, p. 1",
+            "sl": "15. junij 1949, str. 1"
+          },
+          "detail": {
+            "it": "In alto a destra, il nome di Gorlato compare in cima alla colonna centrale dell’articolo. Il testo che precede la lista data il passaggio a Gorizia.",
+            "en": "Find the list at the top right of the front page. Gorlato appears at the top of the middle column of the article. The text before the names dates the crossing at Gorizia.",
+            "sl": "Seznam je zgoraj desno na naslovnici. Gorlato je naveden pri vrhu srednjega stolpca članka. Datum prehoda v Gorici je v besedilu pred seznamom."
+          }
+        },
+        {
+          "title": "Le nostre letture. Storie di deportazione: Pola e Dignano – maggio 1945",
+          "url": "https://guidorumici.weebly.com/uploads/8/0/8/8/80880984/pola_e_dignano.pdf#page=2",
+          "by": "Angela Zucchi · La Voce della Famia Ruvignìsa",
+          "date": {
+            "it": "n. 146, gennaio–febbraio 2008 · PDF 2–3",
+            "en": "no. 146, January–February 2008 · PDF 2–3",
+            "sl": "št. 146, januar–februar 2008 · PDF 2–3"
+          },
+          "detail": {
+            "it": "Zucchi recensisce il lavoro di Guido Rumici. Le vicende dei due militari iniziano nella seconda pagina del PDF e proseguono nella terza. Il fascicolo riunisce recensioni diverse.",
+            "en": "Zucchi reviews Guido Rumici’s book. The two accounts begin on PDF page 2 and continue on page 3. The file contains several reviews.",
+            "sl": "Zucchi ocenjuje knjigo Guida Rumicija. Pripovedi o vojakih se začneta na drugi in nadaljujeta na tretji strani datoteke PDF, ki združuje več ocen."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://ino.unipu.hr/data/arena/1949/0615.pdf#page=1"
+        ],
+        [
+          "https://ino.unipu.hr/data/arena/1949/0615.pdf#page=1",
+          "https://guidorumici.weebly.com/uploads/8/0/8/8/80880984/pola_e_dignano.pdf#page=2"
+        ]
+      ]
+    },
+    {
+      "id": "registrare-un-ritorno",
+      "placeId": "pola",
+      "years": "1945–2017",
+      "people": [
+        "angelo-tomasello",
+        "gino-gorlato"
+      ],
+      "title": {
+        "it": "Chi sapeva che Angelo era tornato?",
+        "en": "Who knew Angelo was back?",
+        "sl": "Kdo je vedel, da se je Angelo vrnil?"
+      },
+      "paragraphs": [
+        {
+          "it": "Nella stessa recensione Zucchi racconta di un altro prigioniero. Angelo Tomasello era tornato a Pola già il 24 luglio 1945. Le autorità militari angloamericane lo avevano interrogato. Quelle italiane, scrive Zucchi, non ricevettero da lui una comunicazione formale. Un ritorno noto in città poteva sfuggire a chi teneva una lista altrove.",
+          "en": "Zucchi’s review mentions another prisoner. Angelo Tomasello returned to Pula as early as 24 July 1945. British and American military authorities questioned him. He gave no formal notice to the Italian authorities, Zucchi writes. Word that someone was back in town might never reach the people keeping a list elsewhere.",
+          "sl": "Zucchi v isti oceni piše še o enem ujetniku. Angelo Tomasello se je v Pulj vrnil že 24. julija 1945. Zaslišale so ga britanske in ameriške vojaške oblasti. Po navedbah avtorice italijanskim oblastem vrnitve ni uradno sporočil. Novica, da se je nekdo vrnil v mesto, morda ni dosegla tistih, ki so drugje vodili seznam."
+        },
+        {
+          "it": "Un testo commemorativo del 2017 segue Angelo fino a Torino. Per Gino abbiamo invece due racconti in prima persona pubblicati negli anni Novanta. Per quali vie la notizia di un rientro poteva arrivare a chi teneva un elenco di dispersi? Per rispondere servirebbero le versioni datate delle liste e il carteggio degli uffici che le compilavano.",
+          "en": "A tribute published in 2017 follows Angelo to Turin. For Gino we have two first-person accounts published in the 1990s. How might news of a person’s return have reached those keeping a list of the missing? Answering that would require dated versions of the lists and correspondence from the offices that compiled them.",
+          "sl": "Spominski zapis iz leta 2017 spremlja Angela do Torina. Za Gina imamo dve prvoosebni pripovedi iz devetdesetih let. Po katerih poteh je novica o vrnitvi lahko prišla do tistih, ki so vodili seznam pogrešanih? Za odgovor bi potrebovali datirane različice seznamov in korespondenco uradov, ki so jih sestavljali."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Le nostre letture. Storie di deportazione: Pola e Dignano – maggio 1945",
+          "url": "https://guidorumici.weebly.com/uploads/8/0/8/8/80880984/pola_e_dignano.pdf#page=2",
+          "by": "Angela Zucchi · La Voce della Famia Ruvignìsa",
+          "date": {
+            "it": "n. 146, gennaio–febbraio 2008 · PDF 2–3",
+            "en": "no. 146, January–February 2008 · PDF 2–3",
+            "sl": "št. 146, januar–februar 2008 · PDF 2–3"
+          },
+          "detail": {
+            "it": "Zucchi recensisce il lavoro di Guido Rumici. Le vicende dei due militari iniziano nella seconda pagina del PDF e proseguono nella terza. Il fascicolo riunisce recensioni diverse.",
+            "en": "Zucchi reviews Guido Rumici’s book. The two accounts begin on PDF page 2 and continue on page 3. The file contains several reviews.",
+            "sl": "Zucchi ocenjuje knjigo Guida Rumicija. Pripovedi o vojakih se začneta na drugi in nadaljujeta na tretji strani datoteke PDF, ki združuje več ocen."
+          }
+        },
+        {
+          "title": "Ricordo di Angelo Tomasello, prigioniero a Mitrovica nel 1945 e esule istriano",
+          "url": "https://eliovarutti.blogspot.com/2017/11/ricordo-di-angelo-tomasello-prigioniero.html",
+          "by": "Laura Brussi · Elio Varutti",
+          "date": {
+            "it": "30 novembre 2017",
+            "en": "30 November 2017",
+            "sl": "30. november 2017"
+          },
+          "detail": {
+            "it": "Testo commemorativo firmato da Laura Brussi e ospitato da Elio Varutti. Si leggano i passi sui due ufficiali e sugli imballaggi a Pola.",
+            "en": "Laura Brussi’s tribute, published by Elio Varutti. See the accounts of the two officers and of packing belongings in Pula.",
+            "sl": "Spominski zapis Laure Brussi je objavil Elio Varutti. Pomembna sta odlomka o dveh častnikih in o pakiranju v Pulju."
+          }
+        },
+        {
+          "title": "Deportazione da Pola a Pozzo Littorio fra continue crudeltà",
+          "url": "https://arenadipola.com/articoli/16404",
+          "by": "Gino Gorlato · L’Arena di Pola, 2777",
+          "date": {
+            "it": "13 marzo 1993, p. 5",
+            "en": "13 March 1993, p. 5",
+            "sl": "13. marec 1993, str. 5"
+          },
+          "detail": {
+            "it": "Quarta puntata. Dalle richieste del padre al racconto della cella e dell’ordine di trasferimento. La trascrizione digitale presenta errori di lettura.",
+            "en": "Fourth instalment. Gorlato recalls his father’s inquiries, his cell and the order for transfer. The digital transcription contains reading errors.",
+            "sl": "Četrti del. Gorlato opisuje očetove poizvedbe, celico in ukaz za premestitev. V digitalnem prepisu so napake."
+          }
+        },
+        {
+          "title": "Silenzio dei rimasti sul passato. Raccontate ai nuovi la verità",
+          "url": "https://www.arenadipola.com/articoli/21496",
+          "by": "Gino Gorlato · L’Arena di Pola, 2861",
+          "date": {
+            "it": "3 dicembre 1994, p. 2",
+            "en": "3 December 1994, p. 2",
+            "sl": "3. december 1994, str. 2"
+          },
+          "detail": {
+            "it": "Nella parte finale l’autore ricorda le notti dopo il rientro. La formula con cui definisce la propria detenzione è sua.",
+            "en": "Near the end Gorlato recalls his nights after returning. The terms he uses to describe his imprisonment are his own.",
+            "sl": "Proti koncu Gorlato piše o nočeh po vrnitvi. Oznaka, ki jo uporabi za svoje jetništvo, je njegova."
+          }
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://guidorumici.weebly.com/uploads/8/0/8/8/80880984/pola_e_dignano.pdf#page=2"
+        ],
+        [
+          "https://eliovarutti.blogspot.com/2017/11/ricordo-di-angelo-tomasello-prigioniero.html",
+          "https://arenadipola.com/articoli/16404",
+          "https://www.arenadipola.com/articoli/21496",
+          "https://guidorumici.weebly.com/uploads/8/0/8/8/80880984/pola_e_dignano.pdf#page=2"
+        ]
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "angelo-tomasello",
+      "name": "Angelo Tomasello",
+      "placeId": "pola",
+      "otherPlaceIds": [],
+      "era": "violenze",
+      "when": "1945",
+      "place": {
+        "it": "Pola e Sremska Mitrovica",
+        "en": "Pula / Pola and Sremska Mitrovica",
+        "sl": "Pulj in Sremska Mitrovica"
+      },
+      "title": {
+        "it": "Il ragazzo che restò negli elenchi dei dispersi",
+        "en": "The boy still listed as missing",
+        "sl": "Fant, ki je ostal na seznamih pogrešanih"
+      },
+      "intro": {
+        "it": "Angelo aveva diciassette anni quando tornò a Pola. Chi avesse cercato il suo nome, anche molto tempo dopo, avrebbe potuto crederlo ancora disperso.",
+        "en": "Angelo was seventeen when he returned to Pula. Years later, someone looking him up could still have come away believing he was missing.",
+        "sl": "Ko se je Angelo vrnil v Pulj, je bil star sedemnajst let. Kdor bi njegovo ime poiskal čez mnogo let, bi še vedno lahko sklepal, da je pogrešan."
+      },
+      "headings": [
+        {
+          "it": "I sedici anni di Angelo",
+          "en": "A volunteer at sixteen",
+          "sl": "Prostovoljec pri šestnajstih"
+        },
+        {
+          "it": "Una conoscenza d’infanzia",
+          "en": "Someone from his childhood",
+          "sl": "Znanec iz otroštva"
+        },
+        {
+          "it": "Il 24 luglio a Pola",
+          "en": "Back in Pula on 24 July",
+          "sl": "24. julija spet v Pulju"
+        },
+        {
+          "it": "Le casse degli altri",
+          "en": "Packing for other families",
+          "sl": "Zaboji drugih družin"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Nato a Canfanaro il 21 giugno 1928, Angelo Tomasello si arruolò volontario a sedici anni nella compagnia «Nazario Sauro» della Xª MAS, a Pola. Agli inizi di maggio del 1945 le forze jugoslave lo fecero prigioniero in città. Compì diciassette anni in prigionia.",
+          "en": "Born in Kanfanar / Canfanaro on 21 June 1928, Angelo Tomasello was sixteen when he volunteered for the Nazario Sauro company of the Xª MAS in Pula. Yugoslav forces captured him there in early May 1945. He spent his seventeenth birthday in captivity.",
+          "sl": "Angelo Tomasello se je rodil 21. junija 1928 v Kanfanarju. Pri šestnajstih se je v Pulju kot prostovoljec pridružil četi Nazario Sauro enote Xª MAS. Jugoslovanske sile so ga v začetku maja 1945 v mestu zajele. Sedemnajsti rojstni dan je dočakal v ujetništvu."
+        },
+        {
+          "it": "Nel campo di Sremska Mitrovica arrivarono due uomini che cercavano prigionieri istriani. Angela Zucchi, recensendo il libro di Guido Rumici, colloca la visita al 12 luglio e identifica entrambi come partigiani italiani di Rovigno, amici d’infanzia di Angelo. Nel suo ricordo del 2017, Laura Brussi indica come amico d’infanzia uno solo dei due ufficiali. Entrambe le versioni legano a quell’incontro il ritorno di Angelo.",
+          "en": "Two men came to the camp at Sremska Mitrovica looking for Istrian prisoners. Reviewing Guido Rumici’s book, Angela Zucchi dates the visit to 12 July and identifies both men as Italian partisans from Rovinj / Rovigno and childhood friends of Angelo’s. In her 2017 tribute, Laura Brussi identifies only one of the two officers as a childhood friend. Both accounts trace Angelo’s return to this encounter.",
+          "sl": "V taborišče v Sremski Mitrovici sta prišla dva moška, ki sta iskala istrske ujetnike. Angela Zucchi v oceni knjige Guida Rumicija obisk postavlja na 12. julij. Oba opiše kot italijanska partizana iz Rovinja in Angelova prijatelja iz otroštva. Laura Brussi v spominskem zapisu iz leta 2017 kot prijatelja iz otroštva omenja enega od obeh častnikov. Obe pripovedi povezujeta Angelovo vrnitev s tem srečanjem."
+        },
+        {
+          "it": "Secondo Zucchi, il 24 luglio 1945 Tomasello rientrò a Pola. Le autorità militari angloamericane lo interrogarono. A quelle italiane, scrive Zucchi, non comunicò formalmente il ritorno. Il suo nome rimase per decenni in alcuni elenchi di deportati e dispersi.",
+          "en": "According to Zucchi, Tomasello arrived back in Pula on 24 July 1945. British and American military authorities questioned him. He never formally notified the Italian authorities of his return, she writes. His name remained on some lists of deportees and missing people for decades.",
+          "sl": "Po navedbah Angele Zucchi se je Tomasello 24. julija 1945 vrnil v Pulj. Zaslišale so ga britanske in ameriške vojaške oblasti. Italijanskim oblastem pa, kot piše Zucchi, vrnitve ni uradno sporočil. Njegovo ime je še desetletja ostalo na nekaterih seznamih deportiranih in pogrešanih."
+        },
+        {
+          "it": "Brussi lo ricorda al lavoro fra le masserizie delle famiglie che lasciavano Pola. Angelo imballava e trasportava i loro beni prima di partire a sua volta. Arrivò a Torino, dove trovò lavoro alla Fiat.",
+          "en": "Brussi remembers Tomasello packing and moving the belongings of families leaving Pula. Eventually he too left the city. In Turin he found work at Fiat.",
+          "sl": "Brussi piše, da je Tomasello pakiral in prevažal imetje družin, ki so odhajale iz Pulja. Pozneje je tudi sam odšel. V Torinu se je zaposlil pri Fiatu."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://guidorumici.weebly.com/uploads/8/0/8/8/80880984/pola_e_dignano.pdf#page=2"
+        ],
+        [
+          "https://guidorumici.weebly.com/uploads/8/0/8/8/80880984/pola_e_dignano.pdf#page=2",
+          "https://eliovarutti.blogspot.com/2017/11/ricordo-di-angelo-tomasello-prigioniero.html"
+        ],
+        [
+          "https://guidorumici.weebly.com/uploads/8/0/8/8/80880984/pola_e_dignano.pdf#page=2"
+        ],
+        [
+          "https://eliovarutti.blogspot.com/2017/11/ricordo-di-angelo-tomasello-prigioniero.html"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "A quale elenco appartiene quel nome?",
+          "en": "Which list was he on?",
+          "sl": "Na katerem seznamu je bil?"
+        },
+        "body": {
+          "it": "La recensione non riproduce le singole liste. Prima di rettificare un conteggio occorre trovare l’elenco, identificarne la versione e confrontare nome, data e luogo di nascita. Il solo racconto del rientro non consente di sottrarre una persona da una cifra complessiva.",
+          "en": "The review does not reproduce the lists. Revising a count would require finding the list, identifying the version and matching the name, date and place of birth. A report of his return alone cannot justify subtracting one from a total.",
+          "sl": "V oceni seznami niso objavljeni. Pred popravkom števila bi morali poiskati seznam, ugotoviti, za katero različico gre, ter primerjati ime, datum in kraj rojstva. Zgolj na podlagi pripovedi o vrnitvi od skupnega števila ne moremo odšteti ene osebe."
+        },
+        "sourceUrl": "https://guidorumici.weebly.com/uploads/8/0/8/8/80880984/pola_e_dignano.pdf#page=2"
+      },
+      "sources": [
+        {
+          "title": "Le nostre letture. Storie di deportazione: Pola e Dignano – maggio 1945",
+          "url": "https://guidorumici.weebly.com/uploads/8/0/8/8/80880984/pola_e_dignano.pdf#page=2",
+          "by": "Angela Zucchi · La Voce della Famia Ruvignìsa",
+          "date": {
+            "it": "n. 146, gennaio–febbraio 2008 · PDF 2–3",
+            "en": "no. 146, January–February 2008 · PDF 2–3",
+            "sl": "št. 146, januar–februar 2008 · PDF 2–3"
+          },
+          "detail": {
+            "it": "Zucchi recensisce il lavoro di Guido Rumici. Le vicende dei due militari iniziano nella seconda pagina del PDF e proseguono nella terza. Il fascicolo riunisce recensioni diverse.",
+            "en": "Zucchi reviews Guido Rumici’s book. The two accounts begin on PDF page 2 and continue on page 3. The file contains several reviews.",
+            "sl": "Zucchi ocenjuje knjigo Guida Rumicija. Pripovedi o vojakih se začneta na drugi in nadaljujeta na tretji strani datoteke PDF, ki združuje več ocen."
+          }
+        },
+        {
+          "title": "Ricordo di Angelo Tomasello, prigioniero a Mitrovica nel 1945 e esule istriano",
+          "url": "https://eliovarutti.blogspot.com/2017/11/ricordo-di-angelo-tomasello-prigioniero.html",
+          "by": "Laura Brussi · Elio Varutti",
+          "date": {
+            "it": "30 novembre 2017",
+            "en": "30 November 2017",
+            "sl": "30. november 2017"
+          },
+          "detail": {
+            "it": "Testo commemorativo firmato da Laura Brussi e ospitato da Elio Varutti. Si leggano i passi sui due ufficiali e sugli imballaggi a Pola.",
+            "en": "Laura Brussi’s tribute, published by Elio Varutti. See the accounts of the two officers and of packing belongings in Pula.",
+            "sl": "Spominski zapis Laure Brussi je objavil Elio Varutti. Pomembna sta odlomka o dveh častnikih in o pakiranju v Pulju."
+          }
+        }
+      ]
+    },
+    {
+      "id": "gino-gorlato",
+      "name": "Gino Gorlato",
+      "placeId": "gorizia",
+      "otherPlaceIds": [
+        "pola"
+      ],
+      "era": "violenze",
+      "when": "1945–1949",
+      "place": {
+        "it": "Dignano, Pola e Gorizia",
+        "en": "Vodnjan / Dignano, Pula / Pola and Gorizia",
+        "sl": "Vodnjan, Pulj in Gorica"
+      },
+      "title": {
+        "it": "Gino Gorlato e il ritorno alla Casa Rossa",
+        "en": "Gino Gorlato returns through the Casa Rossa crossing",
+        "sl": "Vrnitev Gina Gorlata čez mejni prehod Rdeča hiša"
+      },
+      "intro": {
+        "it": "Il 15 giugno 1949 un giornale pubblicò il suo nome, l’età e il luogo di provenienza. Più di quarant’anni dopo, sullo stesso giornale, Gino Gorlato raccontò che cosa gli tornava in mente di notte.",
+        "en": "On 15 June 1949 a newspaper printed his name, his age and where he came from. More than forty years later, in the same paper, Gino Gorlato wrote about the memories that kept waking him at night.",
+        "sl": "Časopis je 15. junija 1949 objavil njegovo ime, starost in kraj, od koder je prihajal. Več kot štirideset let pozneje je Gino Gorlato v istem časopisu pisal o spominih, ki so ga zbujali ponoči."
+      },
+      "headings": [
+        {
+          "it": "Il pavimento della cella",
+          "en": "The floor of the cell",
+          "sl": "Tla v celici"
+        },
+        {
+          "it": "Le domande del padre",
+          "en": "His father’s inquiries",
+          "sl": "Očetove poizvedbe"
+        },
+        {
+          "it": "Quattro giorni fra il passaggio e la notizia",
+          "en": "Four days between the crossing and the news",
+          "sl": "Štirje dnevi med prehodom in objavo novice"
+        },
+        {
+          "it": "Dallo stesso giornale, nel 1994",
+          "en": "In the same paper in 1994",
+          "sl": "V istem časopisu leta 1994"
+        }
+      ],
+      "paragraphs": [
+        {
+          "it": "Quando le forze jugoslave lo catturarono a Dignano, ai primi di maggio del 1945, Gino Gorlato aveva appena compiuto vent’anni. Aveva prestato servizio nel 2º reggimento «Istria» della Milizia Difesa Territoriale, formazione fedele alla Repubblica sociale italiana nel Litorale adriatico occupato dai tedeschi. Nel 1993 ricordò per nome alcuni compaesani ritrovati in carcere. Dormivano sul cemento, senza paglia né coperte.",
+          "en": "Gino Gorlato had just turned twenty when Yugoslav forces captured him in Vodnjan in early May 1945. He had served in the 2nd Istria Regiment of the Milizia Difesa Territoriale, a force loyal to the Italian Social Republic in the German-occupied Adriatic Littoral. In 1993 he named several men from his town whom he met again in prison. They slept on concrete without straw or blankets.",
+          "sl": "Gino Gorlato je komaj dopolnil dvajset let, ko so ga jugoslovanske sile v začetku maja 1945 zajele v Vodnjanu. Služil je v 2. polku Istria enote Milizia Difesa Territoriale, ki je na območju Jadranskega primorja pod nemško okupacijo ostala zvesta Italijanski socialni republiki. Leta 1993 je poimensko naštel več sokrajanov, ki jih je znova srečal v zaporu. Spali so na betonu, brez slame in odej."
+        },
+        {
+          "it": "Ai primi di giugno, scrive Gorlato, arrivò l’ordine di trasferirli nell’ex questura di Pola. Tra i successivi luoghi di detenzione ci fu il carcere di Stara Gradiška. Del padre, che si trovava in Italia, Gorlato ricorda le ripetute richieste al ministero degli Esteri e l’attesa di una risposta che, a suo dire, non arrivò.",
+          "en": "In early June, Gorlato writes, orders came to move the prisoners to the former police headquarters in Pula. He was later held at several sites, including Stara Gradiška prison. He remembered his father, then in Italy, making repeated inquiries to the Italian Foreign Ministry. As Gorlato recalled it, his father never received a reply.",
+          "sl": "Na začetku junija je po Gorlatovih besedah prišel ukaz o premestitvi zapornikov na nekdanji sedež policije v Pulju. Med poznejšimi kraji njegovega jetništva je bil zapor v Stari Gradiški. Oče je bil takrat v Italiji. Kot se je spominjal Gorlato, je večkrat pisal italijanskemu zunanjemu ministrstvu, a odgovora ni dočakal."
+        },
+        {
+          "it": "L’11 giugno 1949 Gorlato attraversò il valico della Casa Rossa a Gorizia. Il 15 giugno L’Arena di Pola pubblicò in prima pagina i nomi dei rimpatriati. Nella colonna centrale dell’articolo si legge «Gino Gorlato, anni 24, da Arsia». Il giornale riferisce che soltanto una dozzina circa delle 52 persone era stata deportata nel maggio 1945.",
+          "en": "Gorlato crossed at Casa Rossa in Gorizia on 11 June 1949. On 15 June L’Arena di Pola printed the names of the returnees on its front page. The middle column lists Gorlato, aged 24, from Raša / Arsia. According to the paper, only about a dozen of the 52 people had been deported in May 1945.",
+          "sl": "Gorlato je 11. junija 1949 prestopil mejo pri Rdeči hiši v Gorici. Časopis L’Arena di Pola je 15. junija na naslovnici objavil imena povratnikov. V srednjem stolpcu članka je naveden 24-letni Gino Gorlato iz Raše. Po navedbah časopisa so maja 1945 deportirali približno ducat od teh 52 ljudi."
+        },
+        {
+          "it": "Nel dicembre 1994 Gorlato tornò a scrivere della prigionia. Nel sonno riviveva ancora le notti di Stara Gradiška. La cronaca del 1949 ci dà la data del rientro. A dire quanto gli fosse rimasto di quegli anni è Gorlato stesso.",
+          "en": "In December 1994 Gorlato wrote again about his imprisonment. He still dreamed of his imprisonment at Stara Gradiška and often woke in distress. The 1949 report gives us a date for his return. What those years meant to him afterwards emerges in his own writing.",
+          "sl": "Decembra 1994 je Gorlato spet pisal o jetništvu. V sanjah se je še vedno vračal v Staro Gradiško. Iz časopisa iz leta 1949 lahko razberemo datum vrnitve. O tem, kako so ga ta leta spremljala tudi pozneje, govori njegov lastni zapis."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://guidorumici.weebly.com/uploads/8/0/8/8/80880984/pola_e_dignano.pdf#page=2",
+          "https://www.istrapedia.hr/hr/natuknice/4484/milizia-di-difesa-territoriale",
+          "https://arenadipola.com/articoli/16404"
+        ],
+        [
+          "https://arenadipola.com/articoli/16404",
+          "https://guidorumici.weebly.com/uploads/8/0/8/8/80880984/pola_e_dignano.pdf#page=2",
+          "https://www.arenadipola.com/articoli/21496"
+        ],
+        [
+          "https://ino.unipu.hr/data/arena/1949/0615.pdf#page=1",
+          "https://guidorumici.weebly.com/uploads/8/0/8/8/80880984/pola_e_dignano.pdf#page=2"
+        ],
+        [
+          "https://www.arenadipola.com/articoli/21496",
+          "https://ino.unipu.hr/data/arena/1949/0615.pdf#page=1"
+        ]
+      ],
+      "record": {
+        "title": {
+          "it": "Arsia e Carpano",
+          "en": "Raša and Krapan",
+          "sl": "Raša in Krapan"
+        },
+        "body": {
+          "it": "Il giornale scrive «da Arsia». Zucchi indica invece Carpano, presso Albona, come luogo di nascita e dà la data del 27 aprile 1925. Le due indicazioni possono coesistere. Una provenienza non equivale necessariamente al comune in cui è registrata la nascita.",
+          "en": "The paper says he came from Raša. Zucchi gives his birthplace as Krapan / Carpano near Labin / Albona and his date of birth as 27 April 1925. The two accounts need not conflict. The town a person comes from need not be the municipality that recorded the birth.",
+          "sl": "Po časopisnem poročilu je prihajal iz Raše. Zucchi navaja, da se je rodil 27. aprila 1925 v Krapnu pri Labinu. Podatka se lahko dopolnjujeta. Kraj, od koder nekdo prihaja, se lahko razlikuje od kraja, kjer so vpisali njegovo rojstvo."
+        },
+        "sourceUrl": "https://ino.unipu.hr/data/arena/1949/0615.pdf#page=1"
+      },
+      "sources": [
+        {
+          "title": "Le nostre letture. Storie di deportazione: Pola e Dignano – maggio 1945",
+          "url": "https://guidorumici.weebly.com/uploads/8/0/8/8/80880984/pola_e_dignano.pdf#page=2",
+          "by": "Angela Zucchi · La Voce della Famia Ruvignìsa",
+          "date": {
+            "it": "n. 146, gennaio–febbraio 2008 · PDF 2–3",
+            "en": "no. 146, January–February 2008 · PDF 2–3",
+            "sl": "št. 146, januar–februar 2008 · PDF 2–3"
+          },
+          "detail": {
+            "it": "Zucchi recensisce il lavoro di Guido Rumici. Le vicende dei due militari iniziano nella seconda pagina del PDF e proseguono nella terza. Il fascicolo riunisce recensioni diverse.",
+            "en": "Zucchi reviews Guido Rumici’s book. The two accounts begin on PDF page 2 and continue on page 3. The file contains several reviews.",
+            "sl": "Zucchi ocenjuje knjigo Guida Rumicija. Pripovedi o vojakih se začneta na drugi in nadaljujeta na tretji strani datoteke PDF, ki združuje več ocen."
+          }
+        },
+        {
+          "title": "Milizia di difesa territoriale",
+          "url": "https://www.istrapedia.hr/hr/natuknice/4484/milizia-di-difesa-territoriale",
+          "by": "David Orlović · Istrapedia",
+          "date": {
+            "it": "10 aprile 2024",
+            "en": "10 April 2024",
+            "sl": "10. april 2024"
+          },
+          "detail": {
+            "it": "La voce croata colloca la Milizia nel Litorale adriatico sotto occupazione tedesca. Distingue la sua organizzazione dalla Guardia nazionale repubblicana e identifica il reggimento istriano.",
+            "en": "The Croatian entry describes the militia in the German-occupied Adriatic Littoral, distinguishes its organisation from that of the Republican National Guard and identifies the Istrian regiment.",
+            "sl": "Hrvaško geslo umešča milico v čas nemške okupacije Jadranskega primorja. Pojasnjuje razliko med milico in Republikansko narodno gardo ter navaja istrski polk."
+          }
+        },
+        {
+          "title": "Deportazione da Pola a Pozzo Littorio fra continue crudeltà",
+          "url": "https://arenadipola.com/articoli/16404",
+          "by": "Gino Gorlato · L’Arena di Pola, 2777",
+          "date": {
+            "it": "13 marzo 1993, p. 5",
+            "en": "13 March 1993, p. 5",
+            "sl": "13. marec 1993, str. 5"
+          },
+          "detail": {
+            "it": "Quarta puntata. Dalle richieste del padre al racconto della cella e dell’ordine di trasferimento. La trascrizione digitale presenta errori di lettura.",
+            "en": "Fourth instalment. Gorlato recalls his father’s inquiries, his cell and the order for transfer. The digital transcription contains reading errors.",
+            "sl": "Četrti del. Gorlato opisuje očetove poizvedbe, celico in ukaz za premestitev. V digitalnem prepisu so napake."
+          }
+        },
+        {
+          "title": "Silenzio dei rimasti sul passato. Raccontate ai nuovi la verità",
+          "url": "https://www.arenadipola.com/articoli/21496",
+          "by": "Gino Gorlato · L’Arena di Pola, 2861",
+          "date": {
+            "it": "3 dicembre 1994, p. 2",
+            "en": "3 December 1994, p. 2",
+            "sl": "3. december 1994, str. 2"
+          },
+          "detail": {
+            "it": "Nella parte finale l’autore ricorda le notti dopo il rientro. La formula con cui definisce la propria detenzione è sua.",
+            "en": "Near the end Gorlato recalls his nights after returning. The terms he uses to describe his imprisonment are his own.",
+            "sl": "Proti koncu Gorlato piše o nočeh po vrnitvi. Oznaka, ki jo uporabi za svoje jetništvo, je njegova."
+          }
+        },
+        {
+          "title": "Altri 52 connazionali restituiti dalla Jugoslavia",
+          "url": "https://ino.unipu.hr/data/arena/1949/0615.pdf#page=1",
+          "by": "L’Arena di Pola · 88 (665)",
+          "date": {
+            "it": "15 giugno 1949, p. 1",
+            "en": "15 June 1949, p. 1",
+            "sl": "15. junij 1949, str. 1"
+          },
+          "detail": {
+            "it": "In alto a destra, il nome di Gorlato compare in cima alla colonna centrale dell’articolo. Il testo che precede la lista data il passaggio a Gorizia.",
+            "en": "Find the list at the top right of the front page. Gorlato appears at the top of the middle column of the article. The text before the names dates the crossing at Gorizia.",
+            "sl": "Seznam je zgoraj desno na naslovnici. Gorlato je naveden pri vrhu srednjega stolpca članka. Datum prehoda v Gorici je v besedilu pred seznamom."
+          }
+        }
+      ]
+    }
+  ]
+}

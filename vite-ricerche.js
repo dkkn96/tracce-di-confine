@@ -91,6 +91,10 @@ const researchConnections = {
       "title": "Ascoltare «1947» dalla banchina di Pola"
     },
     {
+      "href": "studi/due-ritorni/index.html#registrare-un-ritorno",
+      "title": "Chi sapeva che Angelo era tornato?"
+    },
+    {
       "href": "studi/rom-sinti-confine/index.html#circolari-e-confino-1937-1938",
       "title": "Le circolari e il confino"
     },
@@ -656,7 +660,7 @@ const researchConnections = {
     },
     {
       "href": "studi/campagnuzza/index.html#sosta-piazza-fiume",
-      "title": "Sosta 1 · Piazza Fiume / Reški trg"
+      "title": "Sosta 1 · Piazza Fiume"
     },
     {
       "href": "studi/campagnuzza/index.html#sosta-collegio-filzi",
@@ -769,6 +773,10 @@ const researchConnections = {
     {
       "href": "studi/carolina-luzzatto-stampa/index.html#la-direttrice-e-la-prova",
       "title": "La direttrice e la prova"
+    },
+    {
+      "href": "studi/due-ritorni/index.html#elenco-casa-rossa",
+      "title": "Come si legge un elenco di rimpatriati"
     },
     {
       "href": "studi/una-piazza-due-stati/index.html#accesso-alla-stazione",
@@ -2237,6 +2245,54 @@ const researchConnections = {
       "title": "La prigionia di Nino Ceccarelli a Borovnica"
     }
   ],
+  "vite/angelo-tomasello": [
+    {
+      "href": "studi/due-ritorni/index.html#elenco-casa-rossa",
+      "title": "Come si legge un elenco di rimpatriati"
+    },
+    {
+      "href": "studi/due-ritorni/index.html#registrare-un-ritorno",
+      "title": "Chi sapeva che Angelo era tornato?"
+    }
+  ],
+  "vite/gino-gorlato": [
+    {
+      "href": "studi/due-ritorni/index.html#elenco-casa-rossa",
+      "title": "Come si legge un elenco di rimpatriati"
+    },
+    {
+      "href": "studi/due-ritorni/index.html#registrare-un-ritorno",
+      "title": "Chi sapeva che Angelo era tornato?"
+    }
+  ],
+  "luoghi/lanischie": [
+    {
+      "href": "studi/lanischie/index.html#ana-sverko",
+      "title": "Ana Šverko, madrina a diciannove anni"
+    },
+    {
+      "href": "studi/lanischie/index.html#marija-sajina",
+      "title": "Marija Šajina, dalla porta alla finestra"
+    },
+    {
+      "href": "studi/lanischie/index.html#canonica",
+      "title": "Chi aprì la porta della canonica?"
+    }
+  ],
+  "luoghi/pisino": [
+    {
+      "href": "studi/lanischie/index.html#canonica",
+      "title": "Chi aprì la porta della canonica?"
+    },
+    {
+      "href": "studi/archivi/index.html#catasti-pisino-rovigno",
+      "title": "I nomi scritti sulle mappe catastali"
+    },
+    {
+      "href": "studi/nomi/index.html#pisino",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
   "luoghi/cerkno": [
     {
       "href": "studi/ospedale-franja/index.html#i-primi-ricoveri",
@@ -2511,16 +2567,6 @@ const researchConnections = {
       "title": "L’opzione dentro una famiglia"
     }
   ],
-  "luoghi/pisino": [
-    {
-      "href": "studi/archivi/index.html#catasti-pisino-rovigno",
-      "title": "I nomi scritti sulle mappe catastali"
-    },
-    {
-      "href": "studi/nomi/index.html#pisino",
-      "title": "Repertorio dei nomi dei luoghi"
-    }
-  ],
   "vite/veniero-venier": [
     {
       "href": "studi/archivi/index.html#tre-voci-nel-film-di-porro",
@@ -2629,6 +2675,10 @@ const placeStudyGuides = {
     {
       "title": "Sergio Endrigo, Pola in un disco",
       "href": "studi/pola-in-un-disco/index.html#pola-infanzia"
+    },
+    {
+      "title": "Due ritorni, a Pola e alla Casa Rossa",
+      "href": "studi/due-ritorni/index.html#registrare-un-ritorno"
     },
     {
       "title": "Rom e Sinti sul confine orientale: confino, internamento e deportazione",
@@ -2929,6 +2979,10 @@ const placeStudyGuides = {
       "href": "studi/carolina-luzzatto-stampa/index.html#una-pagina-due-citta"
     },
     {
+      "title": "Due ritorni, a Pola e alla Casa Rossa",
+      "href": "studi/due-ritorni/index.html#elenco-casa-rossa"
+    },
+    {
       "title": "Una piazza, due Stati",
       "href": "studi/una-piazza-due-stati/index.html#accesso-alla-stazione"
     },
@@ -3163,6 +3217,22 @@ const placeStudyGuides = {
       "href": "studi/borovnica/index.html#nino-ceccarelli-a-borovnica"
     }
   ],
+  "lanischie": [
+    {
+      "title": "Le sorelle di Lanischie",
+      "href": "studi/lanischie/index.html#ana-sverko"
+    }
+  ],
+  "pisino": [
+    {
+      "title": "Le sorelle di Lanischie",
+      "href": "studi/lanischie/index.html#canonica"
+    },
+    {
+      "title": "Archivi in più lingue",
+      "href": "studi/archivi/index.html#catasti-pisino-rovigno"
+    }
+  ],
   "cerkno": [
     {
       "title": "L’ospedale partigiano Franja",
@@ -3199,12 +3269,6 @@ const placeStudyGuides = {
     {
       "title": "Una poesia, due lettere, un disegno e un ricettario",
       "href": "studi/versi-memorie-disegni/index.html#zoran-music"
-    }
-  ],
-  "pisino": [
-    {
-      "title": "Archivi in più lingue",
-      "href": "studi/archivi/index.html#catasti-pisino-rovigno"
     }
   ],
   "istria": [
@@ -4719,7 +4783,7 @@ const researchDocuments = [
     "rightsNote": "Wikimedia Commons classifica il volume e la sua riproduzione meccanica come opere di pubblico dominio. La pagina proviene dalla digitalizzazione CIHM presente in Internet Archive."
   },
   {
-    "id": "LC-DIG-fsa-8d38046 · LCCN 2017870127",
+    "id": "el-shatt-banda-1944",
     "title": "Banda itinerante di giovani rifugiati",
     "date": "09.1944",
     "plates": [
@@ -4734,7 +4798,8 @@ const researchDocuments = [
         "label": "Dalle isole dalmate a El Shatt: fuga, vita quotidiana e ritorno"
       }
     ],
-    "rightsNote": "La Library of Congress indica nessuna restrizione nota e dichiara che i negativi FSA/OWI sono nel pubblico dominio e liberi da usare e riutilizzare. Credito: Library of Congress, Prints and Photographs Division, FSA/OWI. File scaricato senza modifiche."
+    "rightsNote": "La Library of Congress indica nessuna restrizione nota e dichiara che i negativi FSA/OWI sono nel pubblico dominio e liberi da usare e riutilizzare. Credito: Library of Congress, Prints and Photographs Division, FSA/OWI. File scaricato senza modifiche.",
+    "identifier": "LC-DIG-fsa-8d38046 · LCCN 2017870127"
   },
   {
     "id": "prvic-sepurine-2021",
@@ -5541,9 +5606,9 @@ const researchDocuments = [
   "ricerca-7ff629f0f200fe": {
     "title": "Foibe, storia di Silvio: dall’esodo alla vita da profugo",
     "url": "https://www.avvenire.it/agora/cultura/foibe-storia-di-silvio-dallesodo-alla-vita-da-profugo_42926",
-    "by": "avvenire.it",
-    "date": "",
-    "origin": "Le fonti turistiche croate accoppiano Pula e Pola e descrivono l’Arena romana nel centro storico. Nel dossier, il porto è anche il punto d’imbarco ricordato da Silvio Zulle: la sua data testimoniale del 2 febbraio 1947 precede la firma del trattato di pace, avvenuta il 10 febbraio. La partenza e la decisione diplomatica sono eventi distinti.",
+    "by": "Lucia Bellaspiga · Avvenire",
+    "date": "2020",
+    "origin": "Silvio identifica i familiari nello scatto e data il proprio imbarco.",
     "link": "Apri la fonte"
   },
   "ricerca-5c9d014044815a": {
@@ -6140,7 +6205,7 @@ const researchDocuments = [
     "url": "https://www.dnevnik.si/novice/lokalno/40-let-po-potresu-v-breginjskem-kotu-skozi-kamniti-zid-sem-videla-luno-2355907/",
     "by": "Nataša Bucik Ozebek · Dnevnik",
     "date": "5 maggio 2016",
-    "origin": "Parr. 14–15 del testo online: l’età di Zdravko, l’uscita in pigiama e a piedi nudi e il denaro destinato alla visita medica.",
+    "origin": "Nel ricordo di Zdravko Mazora, i mille dinari servivano a comprare le patatine dopo la visita. L’intervista fu pubblicata nel 2016.",
     "link": "Apri la fonte"
   },
   "ricerca-7452216e231fb5": {
@@ -6450,11 +6515,11 @@ const researchDocuments = [
     "localizedBy": true
   },
   "ricerca-8dcaa2fd3f9ea6": {
-    "title": "Trattato di pace fra l’Italia e le Potenze Alleate e Associate (1947), art. 3, punto (vi)",
+    "title": "Trattato di pace fra l’Italia e le Potenze Alleate e Associate (1947)",
     "url": "https://www.gazzettaufficiale.it/eli/gu/1947/12/24/295/so/000/sg/pdf#page=43",
     "by": "Repubblica Italiana, Gazzetta Ufficiale",
     "date": "24 dicembre 1947; trattato firmato il 10 febbraio 1947",
-    "origin": "Testo ufficiale del trattato, art. 3(vi), nel supplemento ordinario della Gazzetta Ufficiale n. 295 del 24 dicembre 1947, p. stampata 43 (pagina PDF 43): descrive il confine presso Gorizia e la ferrovia.",
+    "origin": "Testo ufficiale del trattato, art. 3, punto (vi): tracciato della frontiera presso Gorizia e la ferrovia.",
     "link": "Apri la fonte"
   },
   "ricerca-22a81274a488e9": {
@@ -6465,14 +6530,13 @@ const researchDocuments = [
     "origin": "D.L.C.P.S. n. 1430, p. stampata 2 del supplemento: l’art. 1 indica il 16 settembre come data d’entrata in vigore del trattato; l’art. 3 fa decorrere da quel giorno l’efficacia dell’art. 1; l’art. 4 fissa l’entrata in vigore del decreto al 25 dicembre 1947.",
     "link": "Apri la fonte"
   },
-  "ricerca-980b5baf67735a": {
+  "ricerca-3d4df328b66c3a": {
     "title": "Il villaggio dell’esule. Storia della Campagnuzza e della sua chiesa",
-    "url": "https://www.anvgd.it/campagnuzza-da-villaggio-dellesule-a-borgo-di-gorizia/",
-    "by": "Diego Kuzmin e Francesca Santoro",
+    "url": "https://www.academia.edu/36044255/Il_villaggio_dellesule_storia_della_Campagnuzza_e_della_sua_chiesa",
+    "by": "Diego Kuzmin, Francesca Santoro · Edizioni ANVGD Gorizia",
     "date": "2007",
-    "origin": "Edizioni ANVGD, Gorizia, 2007, pp. 16–18: il volume trascrive la delibera municipale n. 480-49 del 21 aprile 1949. La pagina ANVGD del volume del 2021 presenta la successiva ricostruzione e i suoi autori; non ospita il PDF del libro del 2007.",
-    "link": "Apri la fonte",
-    "localizedBy": true
+    "origin": "Diego Kuzmin e Francesca Santoro, Edizioni ANVGD Gorizia, 2007. La trascrizione della delibera n. 480-49 è alle pp. 16–18; l’intervista a Bruna Sirotti alle pp. 41–42. Il volume è una ricostruzione editoriale: la delibera originale e i registri nominativi restano da verificare in archivio.",
+    "link": "Apri la fonte"
   },
   "ricerca-8fbfae016b3cb9": {
     "title": "Christian Massaro, “1947–1969: don Luciano Manzin racconta il Villaggio dell’Esule”",
@@ -6481,6 +6545,15 @@ const researchDocuments = [
     "date": "2017",
     "origin": "BorcSanRoc 29 (2017), p. 3 del PDF: l’autore cita le cronache parrocchiali e data al 19 febbraio 1950 la consegna ufficiale delle chiavi delle prime case.",
     "link": "Apri la fonte"
+  },
+  "ricerca-980b5baf67735a": {
+    "title": "Il villaggio dell’esule. Storia della Campagnuzza e della sua chiesa",
+    "url": "https://www.anvgd.it/campagnuzza-da-villaggio-dellesule-a-borgo-di-gorizia/",
+    "by": "Diego Kuzmin e Francesca Santoro",
+    "date": "2007",
+    "origin": "Edizioni ANVGD, Gorizia, 2007, pp. 16–18: il volume trascrive la delibera municipale n. 480-49 del 21 aprile 1949. La pagina ANVGD del volume del 2021 presenta la successiva ricostruzione e i suoi autori; non ospita il PDF del libro del 2007.",
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-7fc759365eea03": {
     "title": "D.P.R. 21 marzo 1956, n. 339: riconoscimento civile della parrocchia della Madonna della Misericordia",
@@ -6498,20 +6571,29 @@ const researchDocuments = [
     "origin": "Presentazione del documentario del 2023, diretto da Giovanni Ziberna e Valeria Baldan per ANVGD Gorizia con il Centro di Documentazione Multimediale; durata 23:48. Il testo di presentazione dichiara come fonte il volume del 2021.",
     "link": "Apri la fonte"
   },
-  "ricerca-3d4df328b66c3a": {
-    "title": "Il villaggio dell’esule. Storia della Campagnuzza e della sua chiesa",
-    "url": "https://www.academia.edu/36044255/Il_villaggio_dellesule_storia_della_Campagnuzza_e_della_sua_chiesa",
-    "by": "Diego Kuzmin, Francesca Santoro · Edizioni ANVGD Gorizia",
-    "date": "2007",
-    "origin": "Diego Kuzmin e Francesca Santoro, Edizioni ANVGD Gorizia, 2007. La trascrizione della delibera n. 480-49 è alle pp. 16–18; l’intervista a Bruna Sirotti alle pp. 41–42. Il volume è una ricostruzione editoriale: la delibera originale e i registri nominativi restano da verificare in archivio.",
+  "ricerca-64ee96cebf61f3": {
+    "title": "Piazza Fiume a Campagnuzza",
+    "url": "https://commons.wikimedia.org/wiki/File:Re%C5%A1ki_trg_Piazza_Fiume_Reka_(Rojce_Campagnuzza_GO).jpg",
+    "by": "Erardo Galbi · Wikimedia Commons",
+    "date": "26 dicembre 2024",
+    "origin": "Erardo Galbi, 26 dicembre 2024. La fotografia mostra la piazza contemporanea; Wikimedia Commons indica la licenza CC BY-SA 4.0.",
     "link": "Apri la fonte"
+  },
+  "ricerca-390cf51266995b": {
+    "title": "Campagnuzza, storia del villaggio dell’esule di Gorizia",
+    "url": "https://www.youtube.com/watch?v=qqaFlbUe6Ag&t=1171s",
+    "by": "Giovanni Ziberna e Valeria Baldan · ANVGD Gorizia e CDM",
+    "date": "2023, 23:48",
+    "origin": "L’estratto dedicato alla chiesa inizia a 19:31 nella videoteca di Tracce di confine. Il minutaggio individua un passaggio, non attesta la durata del brano.",
+    "link": "Apri la fonte",
+    "localizedBy": true
   },
   "ricerca-12fa2647b820a8": {
     "title": "Gorizia - S. Andrea",
     "url": "https://www.fondazionecarigo.it/it/22453/002733",
-    "by": "Fondazione Cassa di Risparmio di Gorizia",
+    "by": "Fondazione Cassa di Risparmio di Gorizia, collezione Mischou",
     "date": "Edizione circa 1969",
-    "origin": "Fondazione Carigo, collezione Mischou, inventario 02979: autore catalogato «Anonimo», verso con credito «Vera fotografia Omniafoto Torino», edizione circa 1969. La nota catalografica indica la chiesa visibile e fornisce il termine post quem; non nomina il fotografo e non data il giorno dello scatto.",
+    "origin": "Fondazione Carigo, collezione Mischou, inventario 02979: autore catalogato «Anonimo»; sul verso sono riportati «Vera fotografia Omniafoto Torino» e l’edizione Eugenio Mucic. L’edizione è circa 1969, non la data esatta dello scatto. La scheda indica la chiesa visibile come termine post quem e riporta 1959 come inizio e 1961 come consacrazione; non attribuisce la fotografia a un fotografo nominato.",
     "link": "Apri la fonte"
   },
   "ricerca-697345b29618bd": {
@@ -6579,14 +6661,6 @@ const researchDocuments = [
     "origin": "Documento pubblicato dal Comune di Gorizia: nella sezione Campagnuzza elenca piazza Fiume e via Pola.",
     "link": "Apri la fonte"
   },
-  "ricerca-64ee96cebf61f3": {
-    "title": "Piazza Fiume a Campagnuzza",
-    "url": "https://commons.wikimedia.org/wiki/File:Re%C5%A1ki_trg_Piazza_Fiume_Reka_(Rojce_Campagnuzza_GO).jpg",
-    "by": "Erardo Galbi · Wikimedia Commons",
-    "date": "26 dicembre 2024",
-    "origin": "Erardo Galbi, 26 dicembre 2024. La fotografia mostra la piazza contemporanea; Wikimedia Commons indica la licenza CC BY-SA 4.0.",
-    "link": "Apri la fonte"
-  },
   "ricerca-b7add4b2787104": {
     "title": "Campagnuzza, storia del villaggio dell’esule di Gorizia",
     "url": "https://www.youtube.com/watch?v=qqaFlbUe6Ag&t=403s",
@@ -6628,15 +6702,6 @@ const researchDocuments = [
     "origin": "Annuario ufficiale dell’Arcidiocesi: indirizzo della parrocchia, via Pola 20.",
     "link": "Apri la fonte"
   },
-  "ricerca-390cf51266995b": {
-    "title": "Campagnuzza, storia del villaggio dell’esule di Gorizia",
-    "url": "https://www.youtube.com/watch?v=qqaFlbUe6Ag&t=1171s",
-    "by": "Giovanni Ziberna e Valeria Baldan · ANVGD Gorizia e CDM",
-    "date": "2023, 23:48",
-    "origin": "L’estratto dedicato alla chiesa inizia a 19:31 nella videoteca di Tracce di confine. Il minutaggio individua un passaggio, non attesta la durata del brano.",
-    "link": "Apri la fonte",
-    "localizedBy": true
-  },
   "ricerca-23661aa773e1b6": {
     "title": "Aleksandrinke – življenje v Egiptu in doma",
     "url": "https://www.etno-muzej.si/files/article/1_aleksandrinke_zivljenje_v_egiptu_in_doma1.pdf#page=19",
@@ -6655,12 +6720,12 @@ const researchDocuments = [
     "link": "Apri la fonte",
     "localizedBy": true
   },
-  "ricerca-89386eb5646c7f": {
+  "ricerca-703c0d975213f3": {
     "title": "Komaj sem čakala, da zrastem in postanem aleksandrinka",
-    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-J4Y5KQ8M/b950fdc9-08f8-4290-b20f-4f462766118f/PDF#page=165",
-    "by": "Katja Škrlj · in Mirjam Milharčič-Hladnik (a cura di), Krila migracij",
-    "date": "2009",
-    "origin": "Ricostruzione basata anche sulla testimonianza orale della figlia Ivana Čebron, nata Furlan. Il volume riporta la foto di Alojzija presso la famiglia Lydis, il ricordo dell’anello e il racconto dei due periodi in Egitto.",
+    "url": "https://omp.zrc-sazu.si/zalozba/catalog/download/770/3249/1394?inline=1#page=164",
+    "by": "Katja Škrlj · in Krila migracij, a cura di Mirjam Milharčič Hladnik e Jernej Mlekuž",
+    "date": "2009, pp. 163–165",
+    "origin": "Ricostruzione basata anche sulla testimonianza orale della figlia Ivana Čebron, coniugata Furlan. Il volume riporta la foto di Alojzija presso la famiglia Lydis, il ricordo dell’anello e il racconto dei due periodi in Egitto.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
@@ -6776,11 +6841,11 @@ const researchDocuments = [
     "link": "Apri la fonte",
     "localizedBy": true
   },
-  "ricerca-c7f726389ccd72": {
+  "ricerca-4c518d3de03e4a": {
     "title": "Komaj sem čakala, da zrastem in postanem aleksandrinka",
-    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-J4Y5KQ8M/b950fdc9-08f8-4290-b20f-4f462766118f/PDF#page=145",
-    "by": "Katja Škrlj · in Mirjam Milharčič-Hladnik (a cura di), Krila migracij",
-    "date": "2009",
+    "url": "https://omp.zrc-sazu.si/zalozba/catalog/download/770/3249/1394?inline=1#page=144",
+    "by": "Katja Škrlj · in Krila migracij, a cura di Mirjam Milharčič Hladnik e Jernej Mlekuž",
+    "date": "2009, pp. 143–144",
     "origin": "Riporta la testimonianza di Ellis Douek sull’anno d’arrivo 1932, la fotografia con didascalia datata 1934 e il rientro di Marija a Fiume dopo la partenza della famiglia. La differenza fra 1932 e 1934 resta aperta.",
     "link": "Apri la fonte",
     "localizedBy": true
@@ -6812,30 +6877,30 @@ const researchDocuments = [
     "link": "Apri la fonte",
     "localizedBy": true
   },
-  "ricerca-9bdcbf8d3f2c31": {
+  "ricerca-7b0d75c20ba27a": {
     "title": "Družinsko drevo družine Čebron · Krila migracij",
-    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-J4Y5KQ8M/b950fdc9-08f8-4290-b20f-4f462766118f/PDF#page=160",
-    "by": "Katja Škrlj · in Mirjam Milharčič-Hladnik (a cura di), Krila migracij",
-    "date": "2009",
+    "url": "https://omp.zrc-sazu.si/zalozba/catalog/download/770/3249/1394?inline=1#page=160",
+    "by": "Katja Škrlj · in Krila migracij, a cura di Mirjam Milharčič Hladnik e Jernej Mlekuž",
+    "date": "2009, p. 159",
     "origin": "L’albero familiare pubblicato nel volume data Alojzija Čebron 1887–1958 e la collega al marito Ivan; la narrazione sui viaggi in Egitto è invece riferita dalla figlia Ivana nelle pagine successive.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
-  "ricerca-dc68d8ce64b41d": {
+  "ricerca-9e4ad0ba299151": {
     "title": "Komaj sem čakala, da zrastem in postanem aleksandrinka · PDF 166",
-    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-J4Y5KQ8M/b950fdc9-08f8-4290-b20f-4f462766118f/PDF#page=166",
-    "by": "Katja Škrlj · in Mirjam Milharčič-Hladnik (a cura di), Krila migracij",
-    "date": "2009",
-    "origin": "Ricostruzione basata anche sulla testimonianza orale della figlia Ivana Čebron, nata Furlan. Il volume riporta la foto di Alojzija presso la famiglia Lydis, il ricordo dell’anello e il racconto dei due periodi in Egitto.",
+    "url": "https://omp.zrc-sazu.si/zalozba/catalog/download/770/3249/1394?inline=1#page=166",
+    "by": "Katja Škrlj · in Krila migracij, a cura di Mirjam Milharčič Hladnik e Jernej Mlekuž",
+    "date": "2009, p. 165",
+    "origin": "A p. 165 Ivana ricorda i viaggi in Grecia e il dono di Fanny Lydis per il primo dentino di Vito.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
-  "ricerca-c8e345c555af47": {
+  "ricerca-0616ad2582c442": {
     "title": "Komaj sem čakala, da zrastem in postanem aleksandrinka · PDF 167",
-    "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-J4Y5KQ8M/b950fdc9-08f8-4290-b20f-4f462766118f/PDF#page=167",
-    "by": "Katja Škrlj · in Mirjam Milharčič-Hladnik (a cura di), Krila migracij",
-    "date": "2009",
-    "origin": "Ricostruzione basata anche sulla testimonianza orale della figlia Ivana Čebron, nata Furlan. Il volume riporta la foto di Alojzija presso la famiglia Lydis, il ricordo dell’anello e il racconto dei due periodi in Egitto.",
+    "url": "https://omp.zrc-sazu.si/zalozba/catalog/download/770/3249/1394?inline=1#page=167",
+    "by": "Katja Škrlj · in Krila migracij, a cura di Mirjam Milharčič Hladnik e Jernej Mlekuž",
+    "date": "2009, pp. 166–167",
+    "origin": "Il primo rientro e le lettere della famiglia Lydis sono a p. 166. A p. 167 Ivana racconta la seconda partenza della madre nel 1925 e il lavoro per i Konstantinidis.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
@@ -6893,14 +6958,6 @@ const researchDocuments = [
     "by": "Gorizia e la Grande Guerra",
     "date": "1917–primavera 1919 (memoria)",
     "origin": "Testimonianza in prima persona sulla permanenza in Toscana, la separazione temporanea della famiglia e il rientro a Gorizia nella primavera 1919.",
-    "link": "Apri la fonte"
-  },
-  "ricerca-455e71998f74e2": {
-    "title": "Trattato di pace fra l’Italia e le Potenze Alleate e Associate (1947)",
-    "url": "https://www.gazzettaufficiale.it/eli/gu/1947/12/24/295/sg/pdf#page=43",
-    "by": "Repubblica Italiana, Gazzetta Ufficiale",
-    "date": "24 dicembre 1947; trattato firmato il 10 febbraio 1947",
-    "origin": "Testo ufficiale del trattato, art. 3, punto (vi): tracciato della frontiera presso Gorizia e la ferrovia.",
     "link": "Apri la fonte"
   },
   "ricerca-bc759f8e925711": {
@@ -6967,12 +7024,12 @@ const researchDocuments = [
     "origin": "Archivio digitale di Nova Gorica: cimitero del 1880–1916 nell’area del centro attuale, trasferimento incompleto delle tombe e tre lapidi rimaste.",
     "link": "Apri la fonte"
   },
-  "ricerca-1b34fff3ecc8b7": {
+  "ricerca-dae0000b264e61": {
     "title": "»Hiša živečih« v Rožni Dolini: Judovsko pokopališče med Gorico in Novo Gorico",
-    "url": "https://www.sistory.si/media/legacy/publikacije/44001-45000/44587/Kronika_2017-2-low.pdf#page=97",
+    "url": "https://www.sistory.si/media/legacy/publikacije/44001-45000/44587/Kronika_2017-2-low.pdf#page=98",
     "by": "Renato Podbersič, Kronika",
     "date": "2017 · vol. 65, n. 2, pp. 221–232",
-    "origin": "Renato Podbersič, Kronika 65/2 (2017), pp. 221–232: il cimitero ebraico e la sinagoga costituivano un’unità comunitaria fino alla frontiera del settembre 1947.",
+    "origin": "Renato Podbersič, Kronika 65/2 (2017), pp. 222, PDF 98. il cimitero ebraico e la sinagoga costituivano un’unità comunitaria fino alla frontiera del settembre 1947.",
     "link": "Apri la fonte"
   },
   "ricerca-aa06d2dd9accf0": {
@@ -6984,10 +7041,10 @@ const researchDocuments = [
     "link": "Apri la fonte"
   },
   "ricerca-7d5d3c7e9057af": {
-    "title": "The brooms swept away the border. And then I started to dream about its abolishment.",
+    "title": "Metle so pometle mejo. Tedaj sem začel sanjati njeno odpravo",
     "url": "https://darkobratina.net/wp-content/uploads/2019/06/PD_2005-08-14.pdf",
-    "by": "Darko Bratina, Fondazione Darko Bratina",
-    "date": "14 agosto 2005",
+    "by": "Darko Bratina · Primorski dnevnik",
+    "date": "2005-08-14",
     "origin": "Facsimile della pagina di Primorski dnevnik del 14 agosto 2005, con l’articolo firmato da Darko Bratina. L’articolo inizia con «Gorica, 13. avgusta 1950» e il ricordo di Bratina, allora otto anni; racconta l’incontro con i parenti alla Rdeča Hiša e il successivo attraversamento della folla. È una rievocazione in prima persona pubblicata postuma, non un verbale del 1950.",
     "link": "Apri la fonte"
   },
@@ -8307,7 +8364,7 @@ const researchDocuments = [
     "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20235/v235.pdf#page=110",
     "by": "United Nations Treaty Series, vol. 235, no. 3297",
     "date": "5 ottobre 1954",
-    "origin": "Testo ufficiale del Memorandum di Londra, firmato il 5 ottobre 1954. Le disposizioni terminano l’amministrazione militare delle Zone A e B e avviano le amministrazioni civili italiana e jugoslava nei rispettivi territori. È usato solo per precisare che il mese dell’assunzione di Stibilj non è noto.",
+    "origin": "I paragrafi 2 e 3 del Memorandum di Londra del 5 ottobre 1954 stabiliscono come trasferire i poteri e come delimitare le aree di amministrazione civile.",
     "link": "Apri la fonte"
   },
   "ricerca-67a66d93b3f13e": {
@@ -8324,6 +8381,14 @@ const researchDocuments = [
     "by": "Mestna knjižnica Izola · digitalna zbirka",
     "date": "1927",
     "origin": "Catalogo dell’oggetto: cartolina in bianco e nero, 9 × 14 cm, pubblicata a Trieste da Ines Stein Cadel; il timbro postale reca 13 agosto [19]27 e la scheda descrive la fabbrica Arrigoni con una barca a vela. La scheda dichiara public domain e diritti d’autore scaduti. L’oggetto appartiene alla collezione digitalizzata della Biblioteca civica di Isola. Fotografo e data di scatto non indicati.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1ba09094d54aae": {
+    "title": "Ustvarjanje meje z Italijo in vloga popisov prebivalstva",
+    "url": "https://omp.inz.si/index.php/zalozba/sl/catalog/download/52/107/529?inline=1#page=12",
+    "by": "Nevenka Troha · Ustvarjanje slovensko-hrvaške meje · Založba INZ",
+    "date": "2018",
+    "origin": "A pagina 176 Troha data al 26 ottobre 1954 il passaggio dall’amministrazione militare a quella civile jugoslava nella zona B.",
     "link": "Apri la fonte"
   },
   "ricerca-65f40e38e8ea8d": {
@@ -9935,8 +10000,8 @@ const researchDocuments = [
     "title": "Šavrinka, Šavrini in Šavrinija v etnografiji in literaturi",
     "url": "https://srl.si/sql_pdf/SRL_2012_3_21.pdf",
     "by": "Špela Ledinek Lozej e Nataša Rogelja",
-    "date": "2012 · Slavistična revija 60/3, pp. 537–560",
-    "origin": "Špela Ledinek Lozej e Nataša Rogelja, Slavistična revija 60/3 (2012), pp. 537–560. Ricostruzione etnografica della biografia e della rotta, con interviste a Marija (1994–1996) citate nella nota 4; fonte principale per date, lavoro e famiglia.",
+    "date": "2012 · Slavistična revija 60/3, pp. 537–548",
+    "origin": "Špela Ledinek Lozej e Nataša Rogelja, Slavistična revija 60/3 (2012), pp. 537–548. Ricostruzione etnografica della biografia e della rotta, con interviste a Marija (1994–1996) citate nella nota 4; fonte principale per date, lavoro e famiglia.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
@@ -11874,7 +11939,7 @@ const researchDocuments = [
     "url": "https://1918local.eu/ro/the-pupils-if-treated-too-harshly-could-probably-return-to-the-croatian-school-next-year-educational-transition-in-a-small-istrian-community-1918-1921/",
     "by": "Ivan Jeličić",
     "date": "Studio storico su documenti del 1918–1921",
-    "origin": "Analizza rapporti scolastici del fondo Kotarsko školsko vijeće u Voloskom, DARI-618, scatole 53 e 56. Riporta la lettera del direttore del 8 luglio 1920 e la frase sulla possibile ripresa della scuola croata.",
+    "origin": "Analizza rapporti scolastici del fondo Kotarsko školsko vijeće u Voloskom, DARI-618, scatole 53 e 56. Riporta la lettera del direttore dell’8 luglio 1920 e la frase sulil possibile ritorno degli alunni alla scuola croata.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
@@ -11919,9 +11984,25 @@ const researchDocuments = [
     "url": "https://www.mladina.si/49517/ciril-zlobec-knjizevnik/",
     "by": "Mladina · intervista",
     "date": "2010",
-    "origin": "Intervista indipendente sulla vita e la memoria di Zlobec. Concorda con la trascrizione slovena sull’incidente di scuola, ma non sostituisce una fonte contemporanea.",
+    "origin": "Anche in un’altra intervista Zlobec ricorda di aver colpito il maestro. Il testimone è lo stesso in entrambi i colloqui.",
     "link": "Apri la fonte",
     "localizedBy": true
+  },
+  "ricerca-f26a3fbf31374d": {
+    "title": "Ciril Zlobec · European Resistance Archive",
+    "url": "https://www.resistance-archive.org/it/testimonies/ciril-zlobec/#/clips/mwsxsCMCtT4",
+    "by": "European Resistance Archive",
+    "date": "2006-11-22",
+    "origin": "Intervista in undici capitoli. Selezionare il secondo. Il tempo indicato si conta dall’inizio di quel capitolo.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-30504c7a008f08": {
+    "title": "Ciril Zlobec · 02 · I primi contatti con il fascismo",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/02_First_contacts_with_fascism_%28Ciril_Zlobec%29.webm#t=65,74",
+    "by": "European Resistance Archive · Wikimedia Commons",
+    "date": "2006-11-22",
+    "origin": "Capitolo 02, audio in sloveno. A 01:05–01:14 Zlobec dice di aver dato lui uno schiaffo al maestro. Se il lettore parte dall’inizio, avanzare a 01:05.",
+    "link": "Apri la fonte"
   },
   "ricerca-c493cfe4729e47": {
     "title": "Hrvatsko školstvo u Istri 1943. - 1945. II. dio",
@@ -11974,6 +12055,15 @@ const researchDocuments = [
     "by": "Vanni D’Alessio",
     "date": "2017",
     "origin": "Studio sulle scuole italiane di minoranza in Istria e a Fiume nella Jugoslavia socialista. Analizza le scelte familiari e la restrizione dell’accesso negli anni Cinquanta; il caso istituzionale è distinto dall’italianizzazione fascista.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-d4f18dec92e57a": {
+    "title": "80. obletnica ustanovitve šol s slovenskim učnim jezikom v Italiji",
+    "url": "https://www.preseren.edu.it/pagine/80-anniversario-dellistituzione-delle-scuole-con-lingua-dinsegnamento-slovena-in-italia",
+    "by": "Državni znanstveni licej France Prešeren",
+    "date": "80º anniversario · circolare dell’8 ottobre 1945",
+    "origin": "Il liceo cita la circolare n. 7 per le scuole secondarie slovene di Trieste e Gorizia. Per le elementari si veda lo studio di Cencič.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
@@ -12042,6 +12132,24 @@ const researchDocuments = [
     "by": "Primorski slovenski biografski leksikon",
     "date": "Voce biografica · vol. 18",
     "origin": "Biografia indipendente che registra nascita a Ponikve, sette anni di scuola italiana ad Avber, studi a Gorizia e Capodistria e successiva attività scolastica partigiana.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-15bdf4505421f0": {
+    "title": "Ciril Zlobec · 6",
+    "url": "https://www.resistance-archive.org/downloads/transcripts/ciril-zlobec-sl.pdf#page=6",
+    "by": "European Resistance Archive · testimonianza video trascritta in sloveno",
+    "date": "Testimonianza organizzata",
+    "origin": "La scelta delle insegnanti nei paesi del Carso.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-e7dceaf1e79771": {
+    "title": "Ciril Zlobec · 7",
+    "url": "https://www.resistance-archive.org/downloads/transcripts/ciril-zlobec-sl.pdf#page=7",
+    "by": "European Resistance Archive · testimonianza video trascritta in sloveno",
+    "date": "Testimonianza organizzata",
+    "origin": "La decisione del settembre 1945.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
@@ -12212,6 +12320,102 @@ const researchDocuments = [
     "by": "Urška Lampe",
     "date": "2021 · Acta Histriae 29 (1), 135–158 · DOI 10.19233/AH.2021.7",
     "origin": "A p. 136 Lampe ricostruisce la storia del campo. A p. 137 discute i limiti degli elenchi di dispersi. Lo studio non menziona Ceccarelli.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-de89f03c929bd5": {
+    "title": "Altri 52 connazionali restituiti dalla Jugoslavia",
+    "url": "https://ino.unipu.hr/data/arena/1949/0615.pdf#page=1",
+    "by": "L’Arena di Pola · 88 (665)",
+    "date": "15 giugno 1949, p. 1",
+    "origin": "In alto a destra, il nome di Gorlato compare in cima alla colonna centrale dell’articolo. Il testo che precede la lista data il passaggio a Gorizia.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-cf605c4dc8a22f": {
+    "title": "Le nostre letture. Storie di deportazione: Pola e Dignano – maggio 1945",
+    "url": "https://guidorumici.weebly.com/uploads/8/0/8/8/80880984/pola_e_dignano.pdf#page=2",
+    "by": "Angela Zucchi · La Voce della Famia Ruvignìsa",
+    "date": "n. 146, gennaio–febbraio 2008 · PDF 2–3",
+    "origin": "Zucchi recensisce il lavoro di Guido Rumici. Le vicende dei due militari iniziano nella seconda pagina del PDF e proseguono nella terza. Il fascicolo riunisce recensioni diverse.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-425f390c16225c": {
+    "title": "Ricordo di Angelo Tomasello, prigioniero a Mitrovica nel 1945 e esule istriano",
+    "url": "https://eliovarutti.blogspot.com/2017/11/ricordo-di-angelo-tomasello-prigioniero.html",
+    "by": "Laura Brussi · Elio Varutti",
+    "date": "30 novembre 2017",
+    "origin": "Testo commemorativo firmato da Laura Brussi e ospitato da Elio Varutti. Si leggano i passi sui due ufficiali e sugli imballaggi a Pola.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2e810b37b01e63": {
+    "title": "Deportazione da Pola a Pozzo Littorio fra continue crudeltà",
+    "url": "https://arenadipola.com/articoli/16404",
+    "by": "Gino Gorlato · L’Arena di Pola, 2777",
+    "date": "13 marzo 1993, p. 5",
+    "origin": "Quarta puntata. Dalle richieste del padre al racconto della cella e dell’ordine di trasferimento. La trascrizione digitale presenta errori di lettura.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-1f1b3536ef8dbb": {
+    "title": "Silenzio dei rimasti sul passato. Raccontate ai nuovi la verità",
+    "url": "https://www.arenadipola.com/articoli/21496",
+    "by": "Gino Gorlato · L’Arena di Pola, 2861",
+    "date": "3 dicembre 1994, p. 2",
+    "origin": "Nella parte finale l’autore ricorda le notti dopo il rientro. La formula con cui definisce la propria detenzione è sua.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-26c55c23c8aed6": {
+    "title": "Milizia di difesa territoriale",
+    "url": "https://www.istrapedia.hr/hr/natuknice/4484/milizia-di-difesa-territoriale",
+    "by": "David Orlović · Istrapedia",
+    "date": "10 aprile 2024",
+    "origin": "La voce croata colloca la Milizia nel Litorale adriatico sotto occupazione tedesca. Distingue la sua organizzazione dalla Guardia nazionale repubblicana e identifica il reggimento istriano.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-6e3d90c3c665d7": {
+    "title": "Fabijan Veraja · Miroslav Bulešić, svećenik i mučenik · 2013",
+    "url": "https://www.biskupija-porecko-pulska.hr/wp-content/uploads/2014/11/images_knjige_miroslav_bulesic_svecenik_i_mucenik_prijelom.pdf#page=74",
+    "by": "Fabijan Veraja",
+    "date": "2013",
+    "origin": "Testimone 3, Ana Šverko, pp. 74–76. Si vedano in particolare le risposte 3, 4, 6 e 7. Edizione croata, diocesi di Parenzo e Pola. PDF completo, circa 22 MB.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-3c4ed80d97effd": {
+    "title": "Magda Karavanić · Rostra 9 · 2018",
+    "url": "https://hrcak.srce.hr/file/311199#page=4",
+    "by": "Magda Karavanić",
+    "date": "2018",
+    "origin": "Pagina 152, nota 23. Due ricostruzioni divergono su chi aprì la porta. A pagina 156, la nota 44 conferma il legame fra le sorelle.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-3bc86daf62f232": {
+    "title": "Fabijan Veraja · Miroslav Bulešić, svećenik i mučenik · 2013",
+    "url": "https://www.biskupija-porecko-pulska.hr/wp-content/uploads/2014/11/images_knjige_miroslav_bulesic_svecenik_i_mucenik_prijelom.pdf#page=88",
+    "by": "Fabijan Veraja",
+    "date": "2013",
+    "origin": "Testimone 8, Marija Šajina, pp. 88–89. La risposta 3 elenca le figlie. Le risposte 5 e 6 ricostruiscono gli spostamenti della madre. Stesso volume.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-cfbeac6555287f": {
+    "title": "Jakob Ukmar · Slovenska biografija",
+    "url": "https://www.slovenska-biografija.si/oseba/sbi742559/",
+    "by": "Slovenska biografija",
+    "date": "",
+    "origin": "Leggere le voci su Ukmar, in particolare la ricostruzione delle cresime dell’agosto 1947 e del processo a Pisino.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-bf94b927b5cbe0": {
+    "title": "Miroslav Bulešić · Istrapedia",
+    "url": "https://www.istrapedia.hr/hr/natuknice/417/bulesic-miroslav",
+    "by": "Istrapedia",
+    "date": "",
+    "origin": "La biografia croata colloca l’uccisione nella casa parrocchiale, dopo il sacramento. Riferisce anche le successive traslazioni della salma.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-592b462bdb9e81": {
+    "title": "Magda Karavanić · Rostra 9 · 2018",
+    "url": "https://hrcak.srce.hr/file/311199#page=22",
+    "by": "Magda Karavanić",
+    "date": "2018",
+    "origin": "Pagina 170. Ricostruzione del processo di Pisino. Per distinguere l’udienza iniziale dal periodo complessivo del giudizio.",
     "link": "Apri la fonte"
   },
   "ricerca-1ee622376381e1": {
@@ -12549,12 +12753,21 @@ const researchDocuments = [
     "link": "Apri la fonte",
     "localizedBy": true
   },
-  "ricerca-eb68be5e065305": {
+  "ricerca-17a0a13e56d03f": {
+    "title": "«Basta, qui siamo finiti!» 1938. Le leggi razziste a Trieste",
+    "url": "https://arts.units.it/retrieve/e2913fdd-9021-f688-e053-3705fe0a67e0/catalogo_mostra1938_SRb.pdf#page=59",
+    "by": "A cura di Tullia Catalan, Annalisa Di Fant e Matteo Perissinotto · EUT",
+    "date": "2019 · 58",
+    "origin": "Sezione 7, Scuole, p. 58 a stampa. La data del diploma viene dalla didascalia della fotografia della classe del 1936–37, archivio Roberto Dedenaro. La fotografia mostra Rita fra le compagne. La data si riferisce al conseguimento del titolo.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-2b98b898926428": {
     "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
-    "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=56",
+    "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=53",
     "by": "Silva Bon · Società di Studi Fiumani",
     "date": "Trieste, 2004",
-    "origin": "Capitolo II, pp. 51–60; p. 54 a stampa ricostruisce il censimento dalle copie comunitarie e archivistiche e discute l’inserimento dei dati successivi.",
+    "origin": "Capitolo II, pp. 51–60; p. 52 a stampa ricostruisce il censimento dalle copie comunitarie e archivistiche e discute l’inserimento dei dati successivi.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
@@ -12567,9 +12780,9 @@ const researchDocuments = [
     "link": "Apri la fonte",
     "localizedBy": true
   },
-  "ricerca-8cc2279ebc7c23": {
+  "ricerca-5779791b2a78a6": {
     "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
-    "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=62",
+    "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=60",
     "by": "Silva Bon · Società di Studi Fiumani",
     "date": "Trieste, 2004",
     "origin": "Capitolo II, p. 60 a stampa: tabelle sulle attività, le professioni e le posizioni lavorative delle 1.635 persone comprese nella ricostruzione.",
@@ -12581,31 +12794,31 @@ const researchDocuments = [
     "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=91",
     "by": "Silva Bon · Società di Studi Fiumani",
     "date": "Trieste, 2004",
-    "origin": "Capitolo III, p. 89 a stampa: Prefettura, b. 264; 701 schede di lavoro e successive liste per individuare proprietà, ditte e attività economiche.",
+    "origin": "Capitolo III, p. 91 a stampa: Prefettura, b. 264; 701 schede di lavoro e successive liste per individuare proprietà, ditte e attività economiche.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
-  "ricerca-40ed244c01858e": {
+  "ricerca-2a0f6792c9a60f": {
     "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
-    "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=99",
+    "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=98",
     "by": "Silva Bon · Società di Studi Fiumani",
     "date": "Trieste, 2004",
-    "origin": "Capitolo III, p. 97 a stampa: prospetto prefettizio del 1942 con 49 uomini e 32 donne assegnati al lavoro nella provincia.",
+    "origin": "Capitolo III, pp. 97–98, nota 36. La colonna sugli avviati al lavoro obbligatorio nella provincia distingue 49 uomini e 32 donne. L’anno del prospetto resta da verificare sul documento originale.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
-  "ricerca-7fabced705df75": {
+  "ricerca-8e4902df2014b7": {
     "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
-    "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=116",
+    "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=113",
     "by": "Silva Bon · Società di Studi Fiumani",
     "date": "Trieste, 2004",
     "origin": "Capitolo IV, p. 114 a stampa: Silva Bon riporta il ricordo postbellico di Arminio Klein sull’uso del registro comunale da parte della polizia tedesca; la nota 6 cita l’Archivio Centrale della Croazia, 2235/22a-45.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
-  "ricerca-901a8f4f932b76": {
+  "ricerca-a41ffcd0d617a7": {
     "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
-    "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=118",
+    "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=115",
     "by": "Silva Bon · Società di Studi Fiumani",
     "date": "Trieste, 2004",
     "origin": "Capitolo IV, p. 116 a stampa; nota 13 cita Archivio Centrale della Croazia, 2235/22a-45, verbale di Fiume del 3 giugno 1947 firmato da Arminio Klein e da Francesco, il cui cognome è illeggibile.",
@@ -12618,6 +12831,15 @@ const researchDocuments = [
     "by": "Državni arhiv u Rijeci",
     "date": "Guida ai fondi archivistici",
     "origin": "Il catalogo descrive la Prefettura di Fiume come HR-DARI-8 e la Questura come HR-DARI-53.",
+    "link": "Apri la fonte",
+    "localizedBy": true
+  },
+  "ricerca-31500432fb4014": {
+    "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
+    "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=103",
+    "by": "Silva Bon · Società di Studi Fiumani",
+    "date": "2004 · 103",
+    "origin": "A p. 103, nota 48, Bon identifica la relazione di Arminio Klein alla Commissione circondariale, Fiume, 10 dicembre 1945. A p. 114, nota 6, rinvia alla stessa relazione. La nota 13 di p. 116 riguarda invece un verbale del 3 giugno 1947.",
     "link": "Apri la fonte",
     "localizedBy": true
   },
@@ -13890,6 +14112,14 @@ const researchDocuments = [
     "origin": "Il resoconto ricorda che Tromba visse l’esperienza di diversi collegi senza specificarne i nomi, le date o la durata.",
     "link": "Apri la fonte"
   },
+  "ricerca-41778064877c57": {
+    "title": "Zanella, Riccardo",
+    "url": "https://www.treccani.it/enciclopedia/riccardo-zanella_(Dizionario-Biografico)/",
+    "by": "Riccardo Martelli · Dizionario Biografico degli Italiani, vol. 100",
+    "date": "2020",
+    "origin": "La Costituente di Fiume, la presidenza di Zanella e il conflitto politico del 1921–1922.",
+    "link": "Apri la fonte"
+  },
   "ricerca-8fbb687b0aca5e": {
     "title": "The frontiers of the Free Territory of Trieste · Annex No. 1D",
     "url": "https://gallica.bnf.fr/ark:/12148/btv1b531969196/",
@@ -15086,12 +15316,12 @@ const researchDocuments = [
     "origin": "Italia contemporanea, 32, pp. 85–105; p. 99 riporta le disposizioni della Circolare 3C su internamento, ostaggi e razionamento.",
     "link": "Apri la fonte"
   },
-  "ricerca-e3564dfa52970d": {
+  "ricerca-be18eb2871f9fe": {
     "title": "Relazioni italo-slovene 1880–1956. Relazione della Commissione storico-culturale italo-slovena",
-    "url": "https://aestovest.osservatoriobalcani.org/documenti/Relazione_CommMista_italo-slovena.pdf#page=16",
+    "url": "https://aestovest.osservatoriobalcani.org/documenti/Relazione_CommMista_italo-slovena.pdf#page=17",
     "by": "Commissione storico-culturale italo-slovena",
     "date": "2000",
-    "origin": "Periodo 1941–1945, § 3, pp. 15–16 del PDF: l’internamento nei campi di Arbe, Gonars e Renicci è collocato nel quadro delle misure repressive dell’occupazione.",
+    "origin": "Periodo 1941–1945, § 3, p. 17 del PDF. La Commissione colloca l’internamento ad Arbe, Gonars e Renicci fra le misure repressive dell’occupazione italiana.",
     "link": "Apri la fonte"
   },
   "ricerca-a46d3cafac00df": {
@@ -15099,7 +15329,7 @@ const researchDocuments = [
     "url": "https://www.sistory.si/cdn/publikacije/1-1000/245/Sluzbeni_list_1943.pdf#page=23",
     "by": "Oberster Kommissar in der Operationszone Adriatisches Küstenland",
     "date": "1 ottobre 1943",
-    "origin": "Ordinanza n. 86, pubblicata nel Verordnungs- und Amtsblatt del 15 ottobre 1943, p. 419; il repertorio digitale rinvia al testo ufficiale.",
+    "origin": "L’indice tedesco registra l’ordinanza del 1º ottobre 1943 sull’esercizio dei poteri del Commissario supremo. Il rinvio 86/419 indica il fascicolo 86 del bollettino ufficiale, pagina 419.",
     "link": "Apri la fonte"
   },
   "ricerca-9153ca74f020a3": {
@@ -15134,12 +15364,12 @@ const researchDocuments = [
     "origin": "Art. 1: istituisce il Giorno del ricordo e ne definisce l’oggetto come memoria delle vittime delle foibe, dell’esodo e della vicenda del confine orientale.",
     "link": "Apri la fonte"
   },
-  "ricerca-be18eb2871f9fe": {
+  "ricerca-ffa364e81031f7": {
     "title": "Relazioni italo-slovene 1880–1956. Relazione della Commissione storico-culturale italo-slovena",
-    "url": "https://aestovest.osservatoriobalcani.org/documenti/Relazione_CommMista_italo-slovena.pdf#page=17",
+    "url": "https://aestovest.osservatoriobalcani.org/documenti/Relazione_CommMista_italo-slovena.pdf#page=18",
     "by": "Commissione storico-culturale italo-slovena",
     "date": "2000",
-    "origin": "Periodo 1941–1945, § 6: distingue gli eccidi dell’autunno 1943 in Istria dalla violenza e dalle deportazioni della primavera 1945.",
+    "origin": "Periodo 1941–1945. Il § 6 (p. 18 del PDF) ricorda gli eccidi in Istria nell’autunno 1943. I §§ 10–11 (pp. 19–20) ricostruiscono gli eventi della primavera 1945. Arresti, esecuzioni e deportazioni sono descritti a p. 20.",
     "link": "Apri la fonte"
   },
   "ricerca-73ca6a8de67c29": {
@@ -15158,12 +15388,12 @@ const researchDocuments = [
     "origin": "Art. 19, parr. 1–3, su domicilio, opzione e trasferimento; art. 21, par. 4, esclude il Territorio Libero dalla nozione di territorio ceduto per questo articolo.",
     "link": "Apri la fonte"
   },
-  "ricerca-d994cf1bac10ae": {
+  "ricerca-9c8eb938d88732": {
     "title": "Relazioni italo-slovene 1880–1956. Relazione della Commissione storico-culturale italo-slovena",
-    "url": "https://aestovest.osservatoriobalcani.org/documenti/Relazione_CommMista_italo-slovena.pdf#page=20",
+    "url": "https://aestovest.osservatoriobalcani.org/documenti/Relazione_CommMista_italo-slovena.pdf#page=21",
     "by": "Commissione storico-culturale italo-slovena",
     "date": "2000",
-    "origin": "Periodo 1945–1956, §§ 1 e 6: distingue le amministrazioni del 1945 dalla zona B del Territorio Libero e ne descrive l’estensione.",
+    "origin": "Periodo 1945–1956. Il § 1 (p. 21 del PDF) identifica le amministrazioni militari delle zone A e B nel 1945. Il § 6 (p. 24) confronta la zona B della Venezia Giulia con quella del Territorio Libero di Trieste.",
     "link": "Apri la fonte"
   },
   "ricerca-5a6541e9575bf9": {
@@ -15180,6 +15410,14 @@ const researchDocuments = [
     "by": "Delia Baselli",
     "date": "2021, n. 2 · stampa pp. 28–30; PDF pp. 30–32",
     "origin": "Racconto basato sui dialoghi tra Baselli e Venier. Alle pp. 28–30 a stampa (PDF pp. 30–32) tratta partenza da Parenzo, arrivo a Travesio, lavoro e squadra. La foto della squadra è a p. 28 a stampa (PDF p. 30). Il fascicolo non indica una licenza di riuso e la foto non viene riprodotta.",
+    "link": "Apri la fonte"
+  },
+  "ricerca-b34ab32b827bfd": {
+    "title": "L’esodo dei giuliano-dalmati",
+    "url": "https://www.regionestoriafvg.eu/tematiche/tema/370/Esodo-dei-giuliano-dalmati",
+    "by": "Raoul Pupo",
+    "date": "s.d.",
+    "origin": "I paragrafi iniziali distinguono la scelta dei singoli e delle famiglie dalla dimensione collettiva dell’esodo. Seguono le diverse fasi delle partenze da Zara, Fiume, Pola e dagli altri territori.",
     "link": "Apri la fonte"
   },
   "ricerca-1d9c11b062675c": {
@@ -15337,7 +15575,7 @@ const researchDocuments = [
       },
       {
         "title": "Due avversari, un torneo a Fiume",
-        "text": "A Venezia nel 1953 Sirola vinse le Targhe Volpi in coppia con Nicola Pietrangeli. Dall’altra parte della rete c’erano Jaroslav Drobný e un altro fiumano, Giovanni Cucelli. Nel 1959 Sirola e Pietrangeli vinsero il doppio al Roland Garros. Il 28 marzo 2026 la Comunità degli Italiani e il circolo di tennis di Fiume inaugurarono un torneo intitolato ai due avversari fiumani di quella finale veneziana, Cucelli e Sirola.",
+        "text": "A Venezia nel 1953 Sirola vinse le Targhe Volpi in coppia con Nicola Pietrangeli. Dall’altra parte della rete c’erano Jaroslav Drobný e un altro fiumano, Giovanni Cucelli. Nel 1959 Sirola e Pietrangeli vinsero il doppio al Roland Garros. Il 28 marzo 2026 la Comunità degli Italiani e il circolo di tennis di Fiume organizzarono la prima edizione del Memorial Cucelli–Sirola, dedicato ai due fiumani che si erano affrontati a Venezia.",
         "refs": [
           "ricerca-fab080aaa02444",
           "ricerca-0006bcc5c68443"
@@ -16062,8 +16300,8 @@ const researchDocuments = [
     "teaser": "Nel 1976 era un bambino di dieci anni. Da adulto contribuì alla raccolta di oggetti delle vecchie case di Bergogna e divenne curatore della collezione locale.",
     "sections": [
       {
-        "title": "Il denaro per la visita",
-        "text": "Zdravko Mazora aveva dieci anni alla prima grande scossa del 6 maggio 1976. In un’intervista pubblicata quarant’anni dopo ricordò di essere corso fuori in pigiama e a piedi nudi, stringendo i soldi per una visita medica fissata al giorno seguente. Il racconto conserva un dettaglio infantile, non una registrazione contemporanea alla scossa.",
+        "title": "La banconota in mano",
+        "text": "Il 6 maggio 1976 Zdravko Mazora aveva dieci anni. Il giorno dopo lo aspettava una visita medica. Aveva chiesto alla madre mille dinari per comprarsi le patatine all’uscita. Quarant’anni dopo ricordava di essere corso in cortile scalzo, in pigiama. Una seconda scossa lo gettò a terra. Stringeva ancora la banconota.",
         "refs": [
           "ricerca-76cfac48d7083b",
           "ricerca-27a980330ec2b9"
@@ -16356,22 +16594,23 @@ const researchDocuments = [
         "title": "La neonata affidata alla cognata",
         "text": "Alojzija nacque nel 1887 e nel 1906 sposò Ivan Čebron. Nello stesso anno ebbe la figlia Marija e partì per Alessandria per lavorare come balia nella famiglia greca Lydis. La neonata restò con la cognata in un paese vicino. È la figlia Ivana, nata più tardi, a trasmettere questo ricordo: la partenza e la cura affidata a una parente sono documentate da una testimonianza familiare raccolta molti decenni dopo.",
         "refs": [
-          "ricerca-9bdcbf8d3f2c31",
-          "ricerca-89386eb5646c7f"
+          "ricerca-7b0d75c20ba27a",
+          "ricerca-703c0d975213f3"
         ]
       },
       {
         "title": "Un anello per il primo dentino",
         "text": "Dopo aver allattato la primogenita, rimase come bambinaia anche per Despina. Quando la famiglia Lydis andava in vacanza in Grecia, Alojzija la accompagnava. Ivana ricordava che Fanny Lydis le regalò un anello per il primo dentino della bambina. Il racconto colloca quel dono in un rapporto di lavoro che poteva includere fiducia e vicinanza familiare; non cancella la separazione dalla figlia lasciata a casa.",
         "refs": [
-          "ricerca-dc68d8ce64b41d"
+          "ricerca-9e4ad0ba299151"
         ]
       },
       {
         "title": "La seconda partenza",
         "text": "Alojzija rientrò intorno al 1910 o 1911 e più tardi ebbe due figli maschi. Il ricordo familiare dice che il salario in Egitto servì a riparare la casa e acquistare terra. Nel 1925 partì di nuovo e rimase per cinque anni come bambinaia. Un avviso giudiziario del 1947, successivo ai viaggi, identifica Alojzija come madre e tutrice del figlio Avgust e come residente a Batuje. Questo atto indipendente rende verificabili nome e legame familiare, mentre le due migrazioni restano affidate alla testimonianza di Ivana.",
         "refs": [
-          "ricerca-c8e345c555af47",
+          "ricerca-7b0d75c20ba27a",
+          "ricerca-0616ad2582c442",
           "ricerca-a6d7daa1dab84c"
         ]
       }
@@ -16400,7 +16639,7 @@ const researchDocuments = [
         "text": "Marija Koron veniva da Batuje ed è distinta da Marija Čebron, la figlia di Alojzija. La ricerca del SEM la presenta nubile e senza figli; riferisce che aveva 32 anni all’inizio del lavoro con la famiglia Douek. Katja Škrlj riporta un’email di Ellis Douek del 2006 che fa risalire l’arrivo al 1932. La ricerca del SEM data invece il servizio al 1934 e una fotografia reca la stessa data. Le fonti possono riferirsi all’arrivo in Egitto e all’inizio del servizio, ma non lo chiariscono.",
         "refs": [
           "ricerca-bfc2e7ec4424f8",
-          "ricerca-c7f726389ccd72"
+          "ricerca-4c518d3de03e4a"
         ]
       },
       {
@@ -16415,7 +16654,7 @@ const researchDocuments = [
         "title": "Una fotografia e un ritorno",
         "text": "Nel 1956 i Douek partirono dall’Egitto durante la crisi di Suez. La testimonianza di Ellis riportata da Škrlj dice che Marija tornò a Fiume; l’articolo del SEM parla del suo ritorno a casa dopo circa vent’anni. Una fotografia datata 1934 la ritrae con Nelly ed Ellis Douek al Cairo. Nel 2008 Claudia incontrò la nipote di Marija, Jožica Vetrh. La fotografia e l’incontro del 2008 documentano due momenti del rapporto, ma nessuno dei due è un documento di viaggio o di assunzione.",
         "refs": [
-          "ricerca-c7f726389ccd72",
+          "ricerca-4c518d3de03e4a",
           "ricerca-bfc2e7ec4424f8"
         ]
       }
@@ -16425,7 +16664,7 @@ const researchDocuments = [
       "title": "La didascalia di una fotografia del Cairo",
       "body": "Nel volume Krila migracij una fotografia reca la didascalia “Marija Koron, Nelly in Ellis Douek, Kairo 1934”. La fonte attribuisce l’immagine all’archivio privato di Claudia Roden; non sono indicati fotografo né licenza di riuso. La fotografia è collegata come documento, senza riprodurla.",
       "refs": [
-        "ricerca-c7f726389ccd72"
+        "ricerca-4c518d3de03e4a"
       ]
     }
   },
@@ -18367,7 +18606,7 @@ const researchDocuments = [
     "years": "1935–2021",
     "place": "Trieste",
     "headline": "Giuliano Scabia, il teatro come assemblea",
-    "teaser": "Poeta e drammaturgo, Scabia lavorò nel 1972–73 con gli abitanti dell’ospedale psichiatrico di Trieste. Nel suo racconto in prima persona il laboratorio, i giornali murali e le proposte dei ricoverati fanno parte della stessa azione teatrale.",
+    "teaser": "Poeta e drammaturgo, Scabia lavorò nel 1972–73 con gli abitanti dell’ospedale psichiatrico di Trieste. Nel suo racconto in prima persona il laboratorio, i giornali murali per i singoli reparti e le proposte dei ricoverati fanno parte della stessa azione teatrale.",
     "sections": [
       {
         "title": "Una pratica partecipata",
@@ -19184,7 +19423,7 @@ const researchDocuments = [
     "years": "1935–1999",
     "place": "Giurizzani, parrocchia di Materada; Umago e Trieste",
     "headline": "Uno scrittore tra Materada e Trieste",
-    "teaser": "Nato a Giurizzani nel 1935, Fulvio Tomizza raggiunse Trieste dopo anni di studio, ritorni e separazioni familiari. Il primo romanzo Materada (1960) intreccia motivi autobiografici e finzione: la famiglia narrata non è un verbale della sua famiglia reale.",
+    "teaser": "Nato a Giurizzani nel 1935, Fulvio Tomizza raggiunse Trieste dopo anni di studio, ritorni e separazioni familiari. Nel suo primo romanzo, «Materada» (1960), intrecciò esperienze personali e invenzione. La famiglia del romanzo è in parte frutto della sua immaginazione.",
     "sections": [
       {
         "title": "Giurizzani e la famiglia",
@@ -19474,40 +19713,43 @@ const researchDocuments = [
     "eraId": "fascismo",
     "years": "1925–2018",
     "place": "Ponikve e Avber sul Carso; Gorizia e Capodistria",
-    "headline": "Ciril Zlobec: imparare lo sloveno dopo una scuola italiana",
-    "teaser": "Nato a Ponikve nel 1925, Ciril Zlobec frequentò sette anni di scuola elementare in italiano ad Avber. In seguito ricordò il saluto fascista imposto in classe e, dopo la guerra, il desiderio di studiare sloveno perché non aveva frequentato scuole slovene. I suoi racconti sono testimonianze organizzate e pubbliche, non registri scolastici contemporanei.",
+    "headline": "Ciril Zlobec, studiare sloveno dopo la scuola italiana",
+    "teaser": "Ciril Zlobec scriveva poesie già alle elementari. La scuola era in italiano. Da ragazzo diresse un giornale manoscritto in sloveno. Nel 1945 decise di dedicarsi allo studio della lingua in cui scriveva.",
     "sections": [
       {
         "title": "Sette anni ad Avber",
-        "text": "Il repertorio biografico sloveno registra che Zlobec, nato il 4 luglio 1925 a Ponikve sul Carso, frequentò sette anni di elementari italiane ad Avber. Nel 1938–39 proseguì nel seminario minore di Gorizia e poi a Capodistria. Nel dicembre 1941 fu espulso dopo la confisca e la distruzione di un giornale studentesco sloveno clandestino. Queste tappe sono documentate nella biografia; non abbiamo un registro completo dei suoi voti o delle lingue usate in ciascuna lezione.",
+        "text": "Ciril Zlobec nacque il 4 luglio 1925 a Ponikve, sul Carso. Dal 1931 al 1938 frequentò la scuola elementare italiana ad Avber. Proseguì gli studi nel seminario minore di Gorizia e poi a Capodistria. Nel dicembre 1941, al momento dell’espulsione, gli sequestrarono e distrussero il giornale studentesco clandestino che dirigeva in sloveno.",
         "refs": [
           "ricerca-459dc19576aed6"
         ]
       },
       {
         "title": "Un ricordo con due versioni",
-        "text": "Zlobec raccontò che da bambino contestò il saluto romano chiesto dall’insegnante. La versione slovena della testimonianza e l’intervista di *Mladina* del 2010 dicono che colpì lui la maestra; la versione inglese dello stesso archivio dice che fu lei a schiaffeggiarlo. La differenza può dipendere dalla traduzione o dalla trascrizione, ma le fonti disponibili non permettono di stabilirlo. Conserviamo entrambe le versioni senza trasformare il ricordo in un fatto scolastico verificato.",
+        "text": "Ciril aveva sei anni. All’ingresso a scuola, il maestro chiese ai nuovi alunni di alzare il braccio per il saluto fascista. Ciril rifiutò. Quando il maestro si chinò su di lui, il bambino alzò la mano e gli diede uno schiaffo. Così racconta Zlobec in sloveno al minuto 1:05 del secondo filmato. La trascrizione inglese inverte i ruoli. L’audio permette di verificare che cosa disse Zlobec, a distanza di decenni, del suo primo giorno di scuola.",
         "refs": [
           "ricerca-5e28fd7dcda62d",
           "ricerca-520d53ae1a850a",
-          "ricerca-eb5074bd16b8a9"
+          "ricerca-eb5074bd16b8a9",
+          "ricerca-f26a3fbf31374d",
+          "ricerca-30504c7a008f08"
         ]
       },
       {
-        "title": "Studiare la lingua mancata",
-        "text": "In un’intervista organizzata dall’European Resistance Archive, Zlobec disse che dopo il 1945 voleva studiare sloveno perché non aveva mai frequentato una scuola in sloveno. La biografia ricorda anche che aiutò a organizzare l’istruzione partigiana sul Carso. Sono due esperienze diverse: prima un percorso scolastico in italiano, poi la ricerca della lingua slovena e l’insegnamento durante la guerra. Nessuna delle due, da sola, descrive tutte le scuole della regione.",
+        "title": "Dalla scuola partigiana all’università",
+        "text": "Durante la guerra Zlobec contribuì a organizzare le scuole partigiane sul Carso. Raccontò che nei paesi sceglieva come maestra la ragazza che faceva meno errori sotto dettatura. Nel settembre 1945 voleva studiare sloveno all’università. Aveva già scritto poesie, ma non aveva mai frequentato una scuola in sloveno.",
         "refs": [
-          "ricerca-5e28fd7dcda62d",
-          "ricerca-459dc19576aed6"
+          "ricerca-459dc19576aed6",
+          "ricerca-15bdf4505421f0",
+          "ricerca-e7dceaf1e79771"
         ]
       }
     ],
     "publishedOn": "2026-12-01",
     "record": {
       "title": "Ciril Zlobec · testimonianza organizzata",
-      "body": "La trascrizione slovena racconta il saluto imposto a scuola, la vita studentesca e il desiderio postbellico di studiare la lingua slovena. La traduzione inglese diverge sulla colluttazione in classe. Per la biografia scolastica, il repertorio *Primorski slovenski biografski leksikon* registra sette anni di elementari italiane ad Avber.",
+      "body": "Nel secondo capitolo dell’intervista ascolta la voce dal minuto 1:05. Nel testo sloveno, učitelju indica chi riceve lo schiaffo. Nel testo inglese il maestro diventa invece il soggetto del gesto. Il confronto riguarda due versioni dello stesso racconto.",
       "refs": [
-        "ricerca-5e28fd7dcda62d"
+        "ricerca-30504c7a008f08"
       ]
     }
   },
@@ -19754,6 +19996,111 @@ const researchDocuments = [
       ]
     }
   },
+  "angelo-tomasello": {
+    "name": "Angelo Tomasello",
+    "placeId": "pola",
+    "otherPlaceIds": [],
+    "eraId": "violenze",
+    "years": "1945",
+    "place": "Pola e Sremska Mitrovica",
+    "headline": "Il ragazzo che restò negli elenchi dei dispersi",
+    "teaser": "Angelo aveva diciassette anni quando tornò a Pola. Chi avesse cercato il suo nome, anche molto tempo dopo, avrebbe potuto crederlo ancora disperso.",
+    "sections": [
+      {
+        "title": "I sedici anni di Angelo",
+        "text": "Nato a Canfanaro il 21 giugno 1928, Angelo Tomasello si arruolò volontario a sedici anni nella compagnia «Nazario Sauro» della Xª MAS, a Pola. Agli inizi di maggio del 1945 le forze jugoslave lo fecero prigioniero in città. Compì diciassette anni in prigionia.",
+        "refs": [
+          "ricerca-cf605c4dc8a22f"
+        ]
+      },
+      {
+        "title": "Una conoscenza d’infanzia",
+        "text": "Nel campo di Sremska Mitrovica arrivarono due uomini che cercavano prigionieri istriani. Angela Zucchi, recensendo il libro di Guido Rumici, colloca la visita al 12 luglio e identifica entrambi come partigiani italiani di Rovigno, amici d’infanzia di Angelo. Nel suo ricordo del 2017, Laura Brussi indica come amico d’infanzia uno solo dei due ufficiali. Entrambe le versioni legano a quell’incontro il ritorno di Angelo.",
+        "refs": [
+          "ricerca-cf605c4dc8a22f",
+          "ricerca-425f390c16225c"
+        ]
+      },
+      {
+        "title": "Il 24 luglio a Pola",
+        "text": "Secondo Zucchi, il 24 luglio 1945 Tomasello rientrò a Pola. Le autorità militari angloamericane lo interrogarono. A quelle italiane, scrive Zucchi, non comunicò formalmente il ritorno. Il suo nome rimase per decenni in alcuni elenchi di deportati e dispersi.",
+        "refs": [
+          "ricerca-cf605c4dc8a22f"
+        ]
+      },
+      {
+        "title": "Le casse degli altri",
+        "text": "Brussi lo ricorda al lavoro fra le masserizie delle famiglie che lasciavano Pola. Angelo imballava e trasportava i loro beni prima di partire a sua volta. Arrivò a Torino, dove trovò lavoro alla Fiat.",
+        "refs": [
+          "ricerca-425f390c16225c"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "A quale elenco appartiene quel nome?",
+      "body": "La recensione non riproduce le singole liste. Prima di rettificare un conteggio occorre trovare l’elenco, identificarne la versione e confrontare nome, data e luogo di nascita. Il solo racconto del rientro non consente di sottrarre una persona da una cifra complessiva.",
+      "refs": [
+        "ricerca-cf605c4dc8a22f"
+      ]
+    }
+  },
+  "gino-gorlato": {
+    "name": "Gino Gorlato",
+    "placeId": "gorizia",
+    "otherPlaceIds": [
+      "pola"
+    ],
+    "eraId": "violenze",
+    "years": "1945–1949",
+    "place": "Dignano, Pola e Gorizia",
+    "headline": "Gino Gorlato e il ritorno alla Casa Rossa",
+    "teaser": "Il 15 giugno 1949 un giornale pubblicò il suo nome, l’età e il luogo di provenienza. Più di quarant’anni dopo, sullo stesso giornale, Gino Gorlato raccontò che cosa gli tornava in mente di notte.",
+    "sections": [
+      {
+        "title": "Il pavimento della cella",
+        "text": "Quando le forze jugoslave lo catturarono a Dignano, ai primi di maggio del 1945, Gino Gorlato aveva appena compiuto vent’anni. Aveva prestato servizio nel 2º reggimento «Istria» della Milizia Difesa Territoriale, formazione fedele alla Repubblica sociale italiana nel Litorale adriatico occupato dai tedeschi. Nel 1993 ricordò per nome alcuni compaesani ritrovati in carcere. Dormivano sul cemento, senza paglia né coperte.",
+        "refs": [
+          "ricerca-cf605c4dc8a22f",
+          "ricerca-26c55c23c8aed6",
+          "ricerca-2e810b37b01e63"
+        ]
+      },
+      {
+        "title": "Le domande del padre",
+        "text": "Ai primi di giugno, scrive Gorlato, arrivò l’ordine di trasferirli nell’ex questura di Pola. Tra i successivi luoghi di detenzione ci fu il carcere di Stara Gradiška. Del padre, che si trovava in Italia, Gorlato ricorda le ripetute richieste al ministero degli Esteri e l’attesa di una risposta che, a suo dire, non arrivò.",
+        "refs": [
+          "ricerca-2e810b37b01e63",
+          "ricerca-cf605c4dc8a22f",
+          "ricerca-1f1b3536ef8dbb"
+        ]
+      },
+      {
+        "title": "Quattro giorni fra il passaggio e la notizia",
+        "text": "L’11 giugno 1949 Gorlato attraversò il valico della Casa Rossa a Gorizia. Il 15 giugno L’Arena di Pola pubblicò in prima pagina i nomi dei rimpatriati. Nella colonna centrale dell’articolo si legge «Gino Gorlato, anni 24, da Arsia». Il giornale riferisce che soltanto una dozzina circa delle 52 persone era stata deportata nel maggio 1945.",
+        "refs": [
+          "ricerca-de89f03c929bd5",
+          "ricerca-cf605c4dc8a22f"
+        ]
+      },
+      {
+        "title": "Dallo stesso giornale, nel 1994",
+        "text": "Nel dicembre 1994 Gorlato tornò a scrivere della prigionia. Nel sonno riviveva ancora le notti di Stara Gradiška. La cronaca del 1949 ci dà la data del rientro. A dire quanto gli fosse rimasto di quegli anni è Gorlato stesso.",
+        "refs": [
+          "ricerca-1f1b3536ef8dbb",
+          "ricerca-de89f03c929bd5"
+        ]
+      }
+    ],
+    "publishedOn": "2026-12-01",
+    "record": {
+      "title": "Arsia e Carpano",
+      "body": "Il giornale scrive «da Arsia». Zucchi indica invece Carpano, presso Albona, come luogo di nascita e dà la data del 27 aprile 1925. Le due indicazioni possono coesistere. Una provenienza non equivale necessariamente al comune in cui è registrata la nascita.",
+      "refs": [
+        "ricerca-de89f03c929bd5"
+      ]
+    }
+  },
   "franja-bojc-bidovec": {
     "name": "Franja Bojc Bidovec",
     "placeId": "cerkno",
@@ -19822,14 +20169,14 @@ const researchDocuments = [
         ]
       },
       {
-        "title": "Prigionia ad Arbe",
+        "title": "Quattro mesi nel campo di Arbe",
         "text": "Nel 1942 i soldati italiani arrestarono Maria e i figli e li rinchiusero nel carcere di Lubiana. Da lì li trasferirono al campo fascista di Arbe, in Dalmazia. Trevisan ricostruisce circa quattro mesi di internamento: la famiglia dormiva su pagliericci in tende e riceveva poco cibo. Un cuoco del campo riuscì a passare agli adulti e ai bambini qualcosa da mangiare.",
         "refs": [
           "ricerca-f7f8badd373dfa"
         ]
       },
       {
-        "title": "Quattro mesi a Gonars",
+        "title": "Il trasferimento a Gonars",
         "text": "Nell’autunno 1942 Maria e i figli furono trasferiti a Gonars. Dormivano nelle baracche e ricevevano razioni insufficienti e di cattiva qualità. Trevisan indica Stanka come figlia di Maria; Bravi e Bassoli la identificano come una dei testimoni che raccontarono la propria esperienza nel campo. La madre di Stanka, Maria, è la protagonista di questa biografia.",
         "refs": [
           "ricerca-f7f8badd373dfa",
@@ -19927,7 +20274,7 @@ const researchDocuments = [
     "years": "1920–1944",
     "place": "Trieste, Fiume, Portogruaro e provincia di Verona",
     "headline": "Rita Rosani, maestra tra Trieste e la Resistenza",
-    "teaser": "Rita Rosani si diplomò maestra a Trieste nel 1938, l’anno in cui le leggi fasciste esclusero gli ebrei dalla scuola pubblica. Il suo foglio matricolare da partigiana permette di seguire un altro tratto della sua vita, sui monti veronesi.",
+    "teaser": "Una fotografia ritrae Rita Rosani tra le compagne dell’Istituto magistrale Carducci di Trieste. Un secondo documento, il foglio matricolare da partigiana, permette di seguirla sulle montagne del Veronese.",
     "sections": [
       {
         "title": "Una famiglia in movimento",
@@ -19938,17 +20285,18 @@ const researchDocuments = [
         ]
       },
       {
-        "title": "Un diploma senza accesso alla scuola pubblica",
-        "text": "Frequentò l’Istituto magistrale femminile Carducci e nel 1938 si diplomò maestra. Le leggi scolastiche fasciste le chiusero la scuola pubblica; Rita insegnò allora alla scuola elementare ebraica di Trieste. Le fonti la ricordano anche appassionata di montagna e sport: l’esclusione dai circoli nel 1938 investì quindi sia il lavoro sia una parte della sua vita sociale.",
+        "title": "La classe del Carducci e l’esame",
+        "text": "Nella fotografia del 1936–37 Rita è la prima da destra nella prima fila in piedi. Espulsa dal Carducci, insegnò italiano a ragazzi stranieri nella scuola elementare ebraica di Trieste. Nel 1938 perse anche la possibilità di frequentare i circoli sportivi. Quando si diplomò maestra? La biblioteca digitale del CDEC indica il 1938. La didascalia della foto nel catalogo della mostra sulle leggi razziste indica il 15 ottobre 1940, da privatista. Per decidere tra le due date occorre cercare il suo nome nei registri degli esami.",
         "refs": [
           "ricerca-d7e8dd0714cc13",
           "ricerca-f03b993a01074a",
-          "ricerca-05ed71418129c6"
+          "ricerca-05ed71418129c6",
+          "ricerca-17a0a13e56d03f"
         ]
       },
       {
         "title": "Dalla scuola alla banda Aquila",
-        "text": "Dopo l’8 settembre 1943 la famiglia trovò riparo a Portogruaro; Rita svolse attività antifascista clandestina e poi raggiunse la Banda Aquila, nel gruppo autonomo Pasubio, come collegatrice e organizzatrice. Il 17 settembre 1944 morì durante uno scontro sul Monte Comune, nel Veronese. La ricostruzione biografica CDEC riprende anche il racconto postbellico del comandante Giuseppe Marozin; il foglio matricolare conservato a Trieste documenta invece il riconoscimento del suo servizio partigiano.",
+        "text": "Dopo l’8 settembre 1943 la famiglia si rifugiò a Portogruaro. Rita raggiunse i partigiani della banda Aquila, nel gruppo Pasubio. Il 17 settembre 1944 sul Monte Comune, nel Veronese, la banda si scontrò con la Guardia nazionale repubblicana. Secondo il Dizionario biografico del CDEC, un sottotenente della Repubblica sociale italiana uccise Rita dopo che era stata ferita e catturata. A Trieste l’Archivio di Stato conserva il foglio matricolare che documenta il suo servizio partigiano.",
         "refs": [
           "ricerca-18553be1a3b2ec",
           "ricerca-d7e8dd0714cc13"
@@ -23596,7 +23944,7 @@ const researchDocuments = [
   },
   {
     "before": "pupoviolence",
-    "beforeWhen": null,
+    "beforeWhen": "Maggio–giugno 1945",
     "sortDate": "1944-08-27",
     "row": [
       "27 agosto 1944",
@@ -23647,7 +23995,7 @@ const researchDocuments = [
   },
   {
     "before": "pupoviolence",
-    "beforeWhen": null,
+    "beforeWhen": "Maggio–giugno 1945",
     "sortDate": "1945-03-03",
     "row": [
       "3 marzo 1945",

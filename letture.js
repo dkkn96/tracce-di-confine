@@ -277,6 +277,7 @@ function readingsIndexPage() {
     <header class="person-head"><h1 tabindex="-1">Letture incrociate</h1>
     <p class="lead">A Vergarolla un ragazzo vide l’esplosione dal pontile. In città un chirurgo ne conobbe le conseguenze all’arrivo dei feriti. Ogni lettura affianca due persone e permette di confrontare ciò che ciascuna poté vedere, sapere e ricordare.</p></header>
     ${readingCards(Object.entries(parallelReadings))}</div>`;
+  main.querySelector(".reading-cards").insertAdjacentHTML("beforeend", sourceExcerpt("readings"));
 }
 
 function parallelPage(key) {

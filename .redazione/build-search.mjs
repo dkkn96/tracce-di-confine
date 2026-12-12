@@ -598,7 +598,7 @@ async function main() {
       sl: "Odlok o župniji Campagnuzza v uradnem listu (1956)",
     } : Object.fromEntries(LANGS.map(lang => [lang, localize(item.title, lang, dictionaries)]));
     const details = Object.fromEntries(LANGS.map(lang => [lang, localize(item.note, lang, dictionaries)]));
-    const terms = [item.id, item.date, ...(facsimile?.terms || []), item.topic, item.sourceId, ...collectStrings(item.title), ...(item.related || []).map(x => x.label)];
+    const terms = [item.id, item.identifier || "", item.date, ...(facsimile?.terms || []), item.topic, item.sourceId, ...collectStrings(item.title), ...(item.related || []).map(x => x.label)];
     addHit(indexes, "document", titleByLang, details, href, terms);
     if (item.sourceId) {
       addSourceUsage(sourceUsages, item.sourceId, href, Object.values(titleByLang));

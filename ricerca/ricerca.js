@@ -42,27 +42,40 @@
 
   function score(entry, phrase, words) {
     const title = entry.name;
-    const vocabulary = entry.vocabulary;
-    if (!words.every(word => entry.full.includes(word))) return 0;
-    let points = words.reduce((sum, word) => sum + (title.includes(word) ? 18 : vocabulary.includes(word) ? 7 : 1), 0);
+    if (!words.every(word => containsWord(entry.full, word))) return 0;
+    let points = words.reduce((sum, word) => sum + (containsWord(entry.paddedTitle, word) ? 18 : containsWord(entry.paddedVocabulary, word) ? 7 : 1), 0);
     if (title === phrase) points += 115;
     else if (title.startsWith(phrase)) points += 55;
     else if (title.includes(phrase)) points += 30;
     if (entry.aliases.includes(phrase)) points += entry.hit.kind === "place" ? 65 : 28;
-    if (entry.hit.kind === "study" && entry.hit.href.includes("#") && title.includes(words.at(-1))) points += 7;
+    if (entry.hit.kind === "study" && entry.hit.href.includes("#") && containsWord(entry.paddedTitle, words.at(-1))) points += 7;
     return points;
   }
 
-  // Keep short names and years distinct while allowing longer word stems.
+  // These names occur inside passages even where there is no separate place page.
+  // Leave spellings in the source untouched. Never match "milj" (a distance).
+  const equivalentWords = new Map();
+  for (const forms of [
+    ["ragusa", "dubrovnik", "dubrovniku", "dubrovnika"],
+    ["muggia", "milje", "miljah", "miljskih"],
+    ["alessandrine", "aleksandrinke"]
+  ]) {
+    for (const form of forms) equivalentWords.set(form, forms);
+  }
   function containsWord(paddedText, word) {
-    return paddedText.includes(" " + word + (word.length < 4 ? " " : ""));
+    const alternatives = equivalentWords.get(word);
+    if (alternatives) return alternatives.some(form => paddedText.includes(" " + form + " "));
+    const key = " " + word;
+    if (!paddedText.includes(key)) return false;
+    if (word.length >= 4 && !/^\d+$/u.test(word)) return true;
+    return paddedText.includes(key + " ");
   }
 
   function matchEntry(entry, phrase, words) {
     const points = score(entry, phrase, words);
     if (points) return {hit:entry.hit, score:points};
     if (!entry.passages.length) return null;
-    const missing = words.filter(word => !entry.full.includes(word));
+    const missing = words.filter(word => !containsWord(entry.full, word));
     let best;
     let relevance = 0;
     for (const passage of entry.passages) {
@@ -132,8 +145,10 @@
           }
           const rows = hit.kind === "person" || hit.kind === "study" ? passages[hit.href] || [] : [];
           return {
-            hit, name, aliases, vocabulary,
-            full: [name,vocabulary,fold(hit.detail),fold(hit.context || "")].join(" "),
+            hit, name, aliases,
+            paddedTitle: " " + name + " ",
+            paddedVocabulary: " " + vocabulary + " ",
+            full: ["", name, vocabulary, fold(hit.detail), fold(hit.context || ""), ""].join(" "),
             passages: rows.map(row => ({...row, folded:" " + fold(row.text) + " "}))
           };
         });
@@ -146,6 +161,8 @@
   function resultRow(hit) {
     const row = document.createElement("li");
     const link = element("a", hit.title);
+    // The index already supplies the source title for this edition.
+    if (hit.kind === "source") link.setAttribute("translate", "no");
     link.href = new URL(hit.href, edition);
     row.append(link, excerpt(hit));
     if (hit.citations?.size > 1) {

@@ -139,7 +139,7 @@ people["herman-janez"] = {
   ],
   record:{
     title:"Il libretto bilingue di Herman Janež",
-    body:"Janež raccolse la storia del campo di Kampor in un libretto sloveno-croato intitolato Koncentracijsko taborišče Kampor na otoku Rabu, 1942–1943. Il colophon della ristampa indica il comitato Rab–Gonars come editore e settembre 2008 come data; la scheda CIP in apertura registra l’edizione di Ljubljana del 2003. Il libro inquadra l’internamento e il cimitero del campo, mentre le interviste di Janež restituiscono una singola esperienza familiare. In un colloquio del 2005 Janež parla anche di un opuscolo del 1996; l’identità con questa edizione resta da verificare. La scansione consultabile aiuta a identificare il volume; il PDF non indica diritti di riuso delle immagini.",
+    body:"Janež raccolse la storia del campo di Kampor in un libretto sloveno-croato intitolato Koncentracijsko taborišče Kampor na otoku Rabu, 1942–1943 / Koncentracioni logor Kampor na otoku Rabu, 1942–1943. Il colophon della ristampa indica il comitato Rab–Gonars come editore e settembre 2008 come data; la scheda CIP in apertura registra l’edizione di Ljubljana del 2003. Il libro inquadra l’internamento e il cimitero del campo, mentre le interviste di Janež restituiscono una singola esperienza familiare. In un colloquio del 2005 Janež parla anche di un opuscolo del 1996; l’identità con questa edizione resta da verificare. La scansione consultabile aiuta a identificare il volume; il PDF non indica diritti di riuso delle immagini.",
     refs:["janez-libretto-kampor","janez-dep-intervista"]
   },
   pair:"anton-vratusa"

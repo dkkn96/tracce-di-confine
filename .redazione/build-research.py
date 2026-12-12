@@ -16,7 +16,7 @@ GROUPS = {
     "Famiglie e spostamenti": ("feste-prima-e-dopo-esodo", "sport-esodo", "wagna", "merna-cimitero", "torino-famiglie", "pola-buenos-aires", "bambini-esuli-di-pola", "gorizia-buenos-aires", "terremoto-breginj", "grado-profughi", "padriciano", "campagnuzza", "alessandria", "profughi", "abitare", "rotte"),
     "Lavoro e città": ("ana-slavec", "servola-donne-del-pane", "anita-pittoni", "magajna-sciopero-primorski", "giro-pieris-1946", "isola-marija-stibilj", "narodni-dom", "pola-tempio-augusto-dopoguerra", "zara-in-fotografia", "operai-in-jugoslavia", "buccari-nuvole-e-terremoti", "scienza-sul-confine", "atelier-wulz", "trieste-e-le-maree", "gorizia-in-volo", "pescatori-del-carso", "tabacco-adriatico", "ferrovia", "saline-di-pirano", "corso-9", "savrinke", "servola", "san-giovanni", "miniere", "porti", "budapest"),
     "Scuola e lingue": ("il-nome-di-san-pietro", "scuola-bilingue-di-speter", "pola-fotografie-di-scuola", "ita-rina", "pola-in-un-disco", "cecilia-seghizzi", "ana-vidovic-anka-i-stanko", "rovigno-canti-1877", "tomizza-e-materada", "carolina-luzzatto-stampa", "carso-in-pagina", "radio-capodistria", "scuole", "voci-istriane"),
-    "Guerra e persecuzioni": ("borovnica", "ospedale-franja", "rom-sinti-confine", "fiume-1813", "persecuzioni", "el-shatt"),
+    "Guerra e persecuzioni": ("borovnica", "due-ritorni", "lanischie", "ospedale-franja", "rom-sinti-confine", "fiume-1813", "persecuzioni", "el-shatt"),
     "Leggere le fonti": ("una-piazza-due-stati", "versi-memorie-disegni", "censimento-1910", "confronti", "trattati", "archivi", "nomi", "lessico"),
 }
 ORDER = [slug for group in GROUPS.values() for slug in group]
@@ -26,6 +26,8 @@ HOME = {
     "il-nome-di-san-pietro": ("1867–1899", "San Pietro al Natisone", "assets/speter-pf-122-740.webp"),
     "scuola-bilingue-di-speter": ("1977–2002", "San Pietro al Natisone", "assets/gruden-375-740.webp"),
     "merna-cimitero": ("1947–2025", "Merna", "assets/merna-2015-480.webp"),
+    "lanischie": ("1947–2000", "Ana Šverko · Marija Šajina", "assets/carta-rilievo-adriatico-600.webp"),
+    "due-ritorni": ("1945–2017", "Pola e Gorizia", "assets/carta-rilievo-adriatico-600.webp"),
     "borovnica": ("1945–1946", "Borovnica", "assets/locandine/nino-ceccarelli-borovnica-480.webp"),
     "torino-famiglie": ("1944–1956", "Zara e Torino", "assets/rotte-adriatico-fisica-750.webp"),
     "pola-fotografie-di-scuola": ("1936–2013", "Pola", "assets/pola-scuola-giusti-480.webp"),
@@ -208,6 +210,58 @@ def refs(items, anchor_prefix=None):
 def bibliography_sections(data):
     return data["places"] if "places" in data else data.get("chapters", [])
 
+
+# Only works reviewed against their title page or a catalogue record.
+# Several articles can share a PDF. A URL alone is never an author match.
+RIS_REVIEWED = json.loads((SITE / ".redazione/ris-reviewed.json").read_text(encoding="utf-8"))
+
+def ris_description(source):
+    title = " ".join(source["title"].split())
+    base = source["url"].partition("#")[0]
+    entry = RIS_REVIEWED.get(base)
+    if entry and source["title"] in entry["matchTitles"]:
+        record = entry
+    else:
+        record = source.get("ris", {})
+    fields = []
+
+    def emit(tag, value):
+        if not isinstance(value, str) or not value.strip() or len(value.splitlines()) != 1:
+            raise ValueError(f"Bad RIS value for {tag} in {base}")
+        fields.append(f"{tag}  - {' '.join(value.split())}")
+
+    emit("TY", record.get("type", "ELEC"))
+    emit("TI", record.get("title", title))
+    for role, tag in (("authors", "AU"), ("editors", "A2")):
+        people = record.get(role, [])
+        if not isinstance(people, list):
+            raise ValueError(f"Invalid RIS creator list in {base}")
+        for person in people:
+            emit(tag, person)
+    for key, tag in (("editor", "A2"), ("container", "T2"), ("volume", "VL"), ("issue", "IS"),
+                     ("start", "SP"), ("end", "EP"), ("publisher", "PB"), ("city", "CY"),
+                     ("isbn", "SN"), ("number", "SN"), ("doi", "DO")):
+        if value := record.get(key):
+            emit(tag, value)
+    year = record.get("year", source.get("date"))
+    if isinstance(year, str) and re.fullmatch(r"[0-9]{4}", year):
+        emit("PY", year)
+    # Retain exact locator in UR, and keep the original credit for unsigned items.
+    notes = []
+    if title != record.get("title", title):
+        notes.append(title)
+    for key in ("by", "date"):
+        text = " ".join(line(source.get(key)).split())
+        if text and text != year:
+            notes.append(text)
+    if record:
+        notes.append(" ".join(line(source.get("detail")).split()))
+    if note := " · ".join(filter(None, notes)):
+        emit("N1", note)
+    if pdf := source.get("pagePdf"):
+        emit("L1", pdf)
+    return fields
+
 def ris_bibliography(chapters):
     """Keep sources in reading order, retaining distinct pages of the same publication."""
     records = []
@@ -232,22 +286,7 @@ def ris_bibliography(chapters):
             if url in seen_urls:
                 continue
             seen_urls.add(url)
-            safe_title = " ".join(title.split())
-            record = source.get("ris", {})
-            kind = record.get("type", "ELEC")
-            fields = [f"TY  - {kind}", f"TI  - {safe_title}"]
-            if record:
-                for key, tag in (("editor", "A2"), ("publisher", "PB")):
-                    if value := record.get(key):
-                        fields.append(f"{tag}  - {value}")
-                note = " ".join((line(source.get("by")) + " " + line(source.get("detail"))).split())
-                if note:
-                    fields.append(f"N1  - {note}")
-            if pdf := source.get("pagePdf"):
-                fields.append(f"L1  - {pdf}")
-            source_date = record.get("year", source.get("date"))
-            if isinstance(source_date, str) and re.fullmatch(r"\d{4}", source_date):
-                fields.append(f"PY  - {source_date}")
+            fields = ris_description(source)
             fields.extend((f"UR  - {url}", "ER  -", ""))
             records.extend(fields)
     return "\n".join(records)
@@ -563,7 +602,7 @@ def caption_index(chapter, pages):
             names = ", ".join(f'<span data-caption-name translate="no">{escape(name)}</span>' for name in row["names"])
             rows.append(f'<div data-caption-row id="fila-{doc_id}-{number}"><dt>{escape(line(row["label"]))}</dt><dd>{names}</dd></div>')
         original = a("#documento-" + doc_id, line(image["pageLabel"]))
-        groups.append(f'<div data-caption-group><h4>{original}</h4><dl>{"".join(rows)}</dl></div>')
+        groups.append(f'<div data-caption-group><h3>{original}</h3><dl>{"".join(rows)}</dl></div>')
     if not groups:
         raise ValueError(f'No named rows for {identifier}')
     return (f'<details class="caption-index" id="{identifier}" data-caption-index>'
@@ -842,7 +881,8 @@ def chapters_page(data, names):
                            f'<figcaption>{escape(line(image["caption"]))} {source}{actions}</figcaption></figure></details>')
         people = [a("../../persone/"+slug+"/index.html",names[slug]) for slug in c.get("people",[]) if slug in names]
         place = c["placeId"]
-        links = [a("../../index.html#luoghi/"+place,PLACE_LABELS.get(place,place.capitalize())),*people]
+        links = [a("../../luoghi/lanischie/index.html","Lanischie")] if place == "lanischie" else [a("../../index.html#luoghi/"+place,PLACE_LABELS.get(place,place.capitalize()))]
+        links.extend(people)
         links.extend(a("../../"+item["href"],line(item["title"])) for item in c.get("extraRoutes",[]))
         print_refs = "".join(
             '<p><cite translate="no">' + escape(item["title"]) + '</cite></p><p>'
@@ -886,7 +926,7 @@ def name_story_index(rows, people, chapter_titles):
             links.append(a(source["url"], source["title"], ' translate="no"'))
         items = "".join(f"<li>{link}</li>" for link in links)
         entries.append(f'<li id="nome-{escape(identifier, quote=True)}" data-name-story data-search="{search}">'
-                       f'<h3 data-place-key="{escape(place["it"], quote=True)}">{escape(label)}</h3><p>{escape(line(row["note"]))}</p><ul>{items}</ul></li>')
+                       f'<h2 data-place-key="{escape(place["it"], quote=True)}">{escape(label)}</h2><p>{escape(line(row["note"]))}</p><ul>{items}</ul></li>')
     return ('<details id="luoghi-nelle-storie" class="name-story-index"><summary>Altri luoghi nelle storie</summary>'
             f'<ul class="name-story-list">{"".join(entries)}</ul></details>')
 
@@ -974,7 +1014,7 @@ def shelf(data, prefix, person_names):
         img = cover.get("thumb") or cover.get("src") or (opening[0]["preview"] if opening else None)
         if not img:
             img = next((c["facsimile"].get("thumb") or c["facsimile"]["src"] for c in book.get("chapters",[]) if "facsimile" in c), None)
-        if not img and slug not in {"savrinke","radio-capodistria","persecuzioni","alessandria","scuole","san-giovanni","ferrovia","padriciano","zara-in-fotografia","operai-in-jugoslavia","ana-vidovic-anka-i-stanko"}:
+        if not img and slug not in {"lanischie","due-ritorni","savrinke","radio-capodistria","persecuzioni","alessandria","scuole","san-giovanni","ferrovia","padriciano","zara-in-fotografia","operai-in-jugoslavia","ana-vidovic-anka-i-stanko"}:
             img = fallback
         picture = f'<img loading="lazy" src="{prefix}{escape(img,quote=True)}" alt="" width="320" height="180">' if img else ""
         names = " · ".join(p["name"] for p in book.get("people",[])[:3])
@@ -1179,6 +1219,8 @@ def build():
                     people[person_id]["shareImage"] = {"src":sharing_image["shareSrc"], "alt":line(sharing_image["shareAlt"])}
             href=f'studi/{slug}/index.html'+('#'+anchor if anchor else '')
             gallery.append({"id":record["id"],"title":title,"date":line(record["date"]),"plates":[key],"sourceId":source,"topic":line(record["topic"]),"note":line(record["note"]),"related":[{"href":href,"label":line(section_title)}],"rightsNote":line(record["rights"])})
+            if record.get("identifier"):
+                gallery[-1]["identifier"] = record["identifier"]
         path = SITE/"studi"/slug/"index.html"
         path.parent.mkdir(parents=True,exist_ok=True)
         path.write_text(gazetteer(d,names,chapter_titles) if "places" in d else chapters_page(d,names))

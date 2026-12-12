@@ -77,6 +77,16 @@
           "sl": "Zapisnik od spomina na avgustovsko eksplozijo preide k pripravam na odhod. Časopis navede tudi ladjo, motorno ladjo Pola, in cilj plovbe, Trst. Neodvisno sled o tem potovanju bi lahko dala seznam potnikov ali sprejemni dokument z imeni družinskih članov. Iz obeh objavljenih strani ne moremo ugotoviti, od kod izvira razhajanje."
         }
       ],
+      "paragraphSources": [
+        [
+          "https://www.comune.cascina.pi.it/s3prod/uploads/ckeditor/attachments/6/7/9/0/5/Verbale_CC_13.Febbraio.2019.Approvato.pdf#page=33",
+          "https://www.avvenire.it/attualita/vergarolla-80-anni-dopo-nel-ricordo-di-un-bambino-giocavamo-sulle-bombe-prima-dellinferno_112047"
+        ],
+        [
+          "https://www.comune.cascina.pi.it/s3prod/uploads/ckeditor/attachments/6/7/9/0/5/Verbale_CC_13.Febbraio.2019.Approvato.pdf#page=33",
+          "https://www.avvenire.it/attualita/vergarolla-80-anni-dopo-nel-ricordo-di-un-bambino-giocavamo-sulle-bombe-prima-dellinferno_112047"
+        ]
+      ],
       "sources": [
         {
           "title": "L’intervento di Claudio Bronzin davanti al Consiglio comunale di Cascina",
@@ -151,6 +161,16 @@
           "en": "The form divides internment into two spans of time. The interview dates a remembered experience. The two-day difference alone cannot establish that the journey lasted forty-eight hours. The atlas dates the transfer to early December 1942 and keeps each precise date with the source that gives it.",
           "sl": "Obrazec čas internacije povzema v dveh obdobjih. Pričevanje datira osebno doživetje. Dvodnevna razlika sama po sebi ne dokazuje, da je pot trajala oseminštirideset ur. V časovnici atlasa je premestitev umeščena na začetek decembra 1942. Oba natančna datuma sta navedena z virom, iz katerega izhajata."
         }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.campifascisti.it/file/media/Pricevanje%20Herman%20Janez.pdf#page=1",
+          "https://www.unive.it/pag/fileadmin/user_upload/dipartimenti/DSLCC/documenti/DEP/numeri/n7/Dep007.pdf#page=216"
+        ],
+        [
+          "https://www.campifascisti.it/file/media/Pricevanje%20Herman%20Janez.pdf#page=1",
+          "https://www.unive.it/pag/fileadmin/user_upload/dipartimenti/DSLCC/documenti/DEP/numeri/n7/Dep007.pdf#page=216"
+        ]
       ],
       "sources": [
         {
@@ -238,6 +258,15 @@
           "en": "To date the award, turn back three pages in the same issue. On page 3714 the heading cites the decree of 2 October 1947. The issue itself bears a third date, 19 December, the day of publication. All three dates fit once each is matched to the event it records.",
           "sl": "Datum podelitve je mogoče razbrati tri strani prej v isti številki. Uvod na strani 3714 se sklicuje na odlok z dne 2. oktobra 1947. Številka uradnega lista nosi še tretji datum, 19. december, ko je izšla. Vsi trije datumi se ujemajo, ko jih povežemo z dogodki, ki jih označujejo."
         }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.gazzettaufficiale.it/eli/gu/1947/12/19/291/sg/pdf#page=5",
+          "https://www.gazzettaufficiale.it/eli/gu/1947/12/19/291/sg/pdf#page=2"
+        ],
+        [
+          "https://www.gazzettaufficiale.it/eli/gu/1947/12/19/291/sg/pdf#page=2"
+        ]
       ],
       "sources": [
         {
@@ -622,8 +651,8 @@
         },
         {
           "it": "Tromba scrive che la madre fu liberata dopo tredici mesi di prigionia. Il 12 febbraio 1947 lasciò Pola con l’esodo e raggiunse Trieste. Arrivò a Cittadella il 13 febbraio e il giorno successivo al Lido di Venezia. Passò poi da Marghera e si stabilì a San Michele al Tagliamento. Nel suo racconto la madre e le due sorelle si ritrovarono a Bari verso la fine del 1947. La partenza del 12 febbraio avvenne due giorni dopo la firma del trattato di pace a Parigi. Il trattato entrò in vigore il 15 settembre.",
-          "en": "Tromba writes that his mother was released after thirteen months in prison. He left Pola / Pula with the exodus on 12 February 1947 and reached Trieste. He arrived in Cittadella on 13 February and at the Lido in Venice the next day. He later stayed in Marghera and settled in San Michele al Tagliamento. In his account, his mother and sisters were together in Bari by late 1947. His departure on 12 February came two days after the peace treaty was signed in Paris. The treaty entered into force on 15 September.",
-          "sl": "Tromba piše, da so mater izpustili po trinajstih mesecih zapora. Pulo je v okviru eksodusa zapustil 12. februarja 1947 in prispel v Trst. V Cittadello je prišel 13. februarja, naslednji dan pa na Lido v Benetkah. Pozneje je živel v Margheri in se ustalil v San Michele al Tagliamento. Po njegovi pripovedi sta mati in sestri proti koncu leta 1947 prišli skupaj v Bari. Odšel je dva dni po podpisu mirovne pogodbe v Parizu. Pogodba je začela veljati 15. septembra."
+          "en": "Tromba writes that his mother was released after thirteen months in prison. He left Pola / Pula with the exodus on 12 February 1947 and reached Trieste. He arrived in Cittadella on 13 February and at the Lido in Venice the next day. He later stayed in Marghera and settled in San Michele al Tagliamento. In his account, his mother and two sisters were reunited in Bari towards the end of 1947. His departure on 12 February came two days after the peace treaty was signed in Paris. The treaty entered into force on 15 September.",
+          "sl": "Tromba piše, da so mater izpustili po trinajstih mesecih zapora. Pulo je v okviru eksodusa zapustil 12. februarja 1947 in prispel v Trst. V Cittadello je prišel 13. februarja, naslednji dan pa na Lido v Benetkah. Pozneje je živel v Margheri in se ustalil v San Michele al Tagliamento. Po njegovi pripovedi so se mati in obe sestri proti koncu leta 1947 znova srečale v Bariju. Odšel je dva dni po podpisu mirovne pogodbe v Parizu. Pogodba je začela veljati 15. septembra."
         },
         {
           "it": "Un resoconto del 2015 di una sua testimonianza pubblica riferisce che Tromba visse negli orfanotrofi di Pola e Venezia e colloca nel 1953 il ricongiungimento della famiglia. Anche l’ANVGD di Gorizia ricorda che passò per diversi collegi. Il suo testo in prima persona colloca la madre e le sorelle insieme a Bari nel 1947. I due resoconti possono riferirsi a fasi diverse. Il primo riguarda la madre e le sorelle a Bari, il secondo potrebbe riferirsi al successivo ricongiungimento con Francesco. Il resoconto del 2015 non precisa dove né come avvenne quest’ultimo.",

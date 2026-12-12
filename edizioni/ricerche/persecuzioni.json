@@ -14,7 +14,7 @@
     {
       "id": "censimento-trieste",
       "placeId": "trieste",
-      "years": "1938–1939",
+      "years": "1938–1940",
       "title": {
         "it": "Trieste: il censimento come strumento amministrativo",
         "sl": "Trst: popis kot upravno sredstvo",
@@ -27,15 +27,33 @@
           "en": "On 22 August 1938, three months before Royal Decree-Law 1728, the Prefecture of Trieste recorded people whom the regime classified as Jewish. The State Archive publishes a transcription of registers in the Prefecture’s Cabinet collection, with family details, addresses, citizenship and occupations. This was not a neutral sample of the city. It was an administrative record created to identify people through racist categories."
         },
         {
-          "it": "Una scheda non racconta da sola come si viveva sotto quelle regole. Rita Rosani si diplomò maestra nel 1938; la normativa scolastica fascista le impedì di insegnare nella scuola pubblica e lei lavorò alla scuola elementare ebraica di Trieste. Il passaggio dal diploma all’esclusione professionale si legge accostando il decreto per la scuola alla sua biografia e ai documenti del Distretto militare.",
-          "sl": "Posamezna kartica sama ne pove, kako so ljudje živeli pod temi pravili. Rita Rosani je leta 1938 končala učiteljišče; fašistična šolska zakonodaja ji je preprečila poučevanje v javni šoli, zato je delala v tržaški judovski osnovni šoli. Pot od diplome do poklicne izključitve je razvidna, ko šolsko uredbo beremo skupaj z njeno biografijo in dokumenti vojaškega okrožja.",
-          "en": "A single card cannot tell us what life under those rules was like. Rita Rosani qualified as a teacher in 1938, but fascist school regulations barred her from public schools, so she worked at Trieste’s Jewish elementary school. Reading the school decree alongside her biography and military district papers shows how a diploma led to professional exclusion."
+          "it": "Alla scuola elementare ebraica di Trieste Rita Rosani insegnò italiano anche ad alunni stranieri. Le norme fasciste del settembre 1938 le precludevano l’insegnamento nella scuola pubblica. Sul diploma le fonti divergono. La scheda della biblioteca digitale del CDEC lo data al 1938. Il catalogo della mostra sulle leggi razziste a Trieste data al 15 ottobre 1940 il conseguimento della licenza magistrale da privatista.",
+          "sl": "Rita Rosani je na tržaški judovski osnovni šoli učila italijanščino tudi učence iz tujine. Fašistični predpisi iz septembra 1938 so ji prepovedovali poučevanje v javnih šolah. Glede datuma diplome se vira razhajata. Digitalna knjižnica CDEC navaja leto 1938. Po katalogu razstave o rasističnih zakonih v Trstu je Rita 15. oktobra 1940 pridobila učiteljsko diplomo kot zunanja kandidatka.",
+          "en": "At the Jewish primary school in Trieste, Rita Rosani taught Italian to pupils from abroad. Fascist legislation of September 1938 barred her from teaching in state schools. The sources disagree on when she qualified. The CDEC Digital Library gives 1938. The catalogue of the exhibition on racist laws in Trieste gives 15 October 1940 and identifies her as an external candidate."
         },
         {
           "it": "Vittorio Hering fu censito nel 1938 e, secondo il suo fascicolo, dovette dichiarare la propria appartenenza nei registri comunali il 26 gennaio 1939, in applicazione dell’articolo 9 del decreto 1728. La scheda del censimento e l’iscrizione successiva non sono lo stesso documento: la prima appartiene al rilevamento prefettizio, la seconda alla registrazione anagrafica imposta dalla legge. Seguirne la successione rende visibile il passaggio dalla schedatura alla pratica quotidiana degli uffici.",
           "sl": "Vittorio Hering je bil popisan leta 1938. Po podatkih iz njegovega dosjeja je moral 26. januarja 1939 svojo pripadnost prijaviti v občinskih registrih na podlagi 9. člena uredbe-zakona št. 1728. Popisni obrazec in poznejši vpis nista isti dokument: prvi je del prefekturnega popisa, drugi pa obvezne prijave v matični evidenci. Njuno zaporedje pokaže, kako je popis prešel v vsakdanje delo uradov.",
           "en": "Vittorio Hering was recorded in the 1938 census and, according to his file, had to declare his status in the municipal registers on 26 January 1939 under Article 9 of Decree-Law 1728. The census form and the later registration are different documents: one belongs to the Prefecture’s survey, the other to the registration required by law. Their sequence shows how a census became part of the offices’ daily work."
         }
+      ],
+      "paragraphSources": [
+        [
+          "https://archiviodistatotrieste.it/wp-content/uploads/patrimonio/inventari/Censimento-ebrei-1938_Prefettura-di-Trieste_Gabinetto.pdf#page=1",
+          "https://archiviodistatotrieste.it/documento-del-mese/giorno-della-memoria-2023-arresto-dellebreo-vittorio-hering/",
+          "https://www.gazzettaufficiale.it/eli/gu/1938/11/19/264/sg/pdf#page=2"
+        ],
+        [
+          "https://digital-library.cdec.it/cdec-opac/person/detail/person-it-cdec-eaccpf0001-000423/rosani%20%28ma%20rosenzweig%29-rita",
+          "https://www.gazzettaufficiale.it/eli/gu/1938/09/13/209/sg/pdf#page=6",
+          "https://archiviodistatotrieste.it/documento-del-mese/25-aprile-2023-festa-della-liberazione-rita-rosani-ebrea-partigiana/",
+          "https://resistentiebrei.cdec.it/dizionario-biografico/scheda/?r=IT-CDEC-EACCPF0002-000468",
+          "https://arts.units.it/retrieve/e2913fdd-9021-f688-e053-3705fe0a67e0/catalogo_mostra1938_SRb.pdf#page=59"
+        ],
+        [
+          "https://archiviodistatotrieste.it/documento-del-mese/giorno-della-memoria-2023-arresto-dellebreo-vittorio-hering/",
+          "https://www.gazzettaufficiale.it/eli/gu/1938/11/19/264/sg/pdf#page=2"
+        ]
       ],
       "sources": [
         {
@@ -189,6 +207,21 @@
             "sl": "Normativni zapis navaja rojstvo v Trstu 10. avgusta 1906, aretacijo 30. septembra 1944 in pridržanje v Rižarni; datum aretacije in kraj pridržanja se razlikujeta od rekonstrukcije Državnega arhiva.",
             "en": "Authority record giving his birth in Trieste on 10 August 1906, arrest on 30 September 1944 and detention at the Risiera; its arrest date and detention site differ from the State Archive’s account."
           }
+        },
+        {
+          "title": "«Basta, qui siamo finiti!» 1938. Le leggi razziste a Trieste",
+          "url": "https://arts.units.it/retrieve/e2913fdd-9021-f688-e053-3705fe0a67e0/catalogo_mostra1938_SRb.pdf#page=59",
+          "by": {
+            "it": "A cura di Tullia Catalan, Annalisa Di Fant e Matteo Perissinotto · EUT",
+            "sl": "Uredili Tullia Catalan, Annalisa Di Fant in Matteo Perissinotto · EUT",
+            "en": "Edited by Tullia Catalan, Annalisa Di Fant and Matteo Perissinotto · EUT"
+          },
+          "date": "2019 · 58",
+          "detail": {
+            "it": "Sezione 7, Scuole, p. 58 a stampa. La data del diploma viene dalla didascalia della fotografia della classe del 1936–37, archivio Roberto Dedenaro. La fotografia mostra Rita fra le compagne. La data si riferisce al conseguimento del titolo.",
+            "sl": "Razdelek 7, Šole, tiskana str. 58. Datum pridobitve diplome je naveden v pripisu k razredni fotografiji iz šolskega leta 1936/37 iz arhiva Roberta Dedenara. Na fotografiji je Rita med sošolkami. Datum se nanaša na pridobitev diplome.",
+            "en": "Section 7, Schools, printed p. 58. The date of the qualification comes from the caption to a 1936–37 class photograph from Roberto Dedenaro’s archive. The photograph shows Rita among her classmates. The date refers to the qualification."
+          }
         }
       ],
       "people": [
@@ -220,7 +253,7 @@
     {
       "id": "fiume-liste-lavoro",
       "placeId": "fiume",
-      "years": "1938–1944",
+      "years": "1938–1945",
       "title": {
         "it": "Fiume: famiglie, mestieri e liste",
         "sl": "Reka: družine, poklici in seznami",
@@ -238,15 +271,31 @@
           "en": "The cards recorded families and individuals, as well as occupations, economic activity and employment status. Bon’s table classifies 489 people as housewives, 270 as employees, 246 as self-employed and 147 as students among the 1,635 people reconstructed. After the 1938–1939 laws, new lists targeted businesses, owners and lines of work; occupational details became a tool for enforcing economic exclusion."
         },
         {
-          "it": "Nel 1942 un prospetto prefettizio contò 49 uomini e 32 donne assegnati al lavoro nella provincia. Poi la documentazione cambia di nuovo: in un verbale del 3 giugno 1947 Arminio Klein, già presidente della comunità, ricordò che la polizia tedesca si servì del registro comunale consegnato dalla Questura per rintracciare ebrei, persone con genitori ebrei e familiari di matrimoni misti. È una testimonianza postbellica citata da Silva Bon, non il registro di polizia stesso; il catalogo dell’Archivio di Stato a Rijeka distingue i fondi Prefettura HR-DARI-8 e Questura HR-DARI-53.",
-          "sl": "Prefekturni pregled iz leta 1942 navaja 49 moških in 32 žensk, razporejenih na delo v pokrajini. Nato se vrsta gradiva znova spremeni: v zapisniku z dne 3. junija 1947 se je Arminio Klein, nekdanji predsednik skupnosti, spominjal, da je nemška policija za iskanje Judov, oseb z judovskimi starši in svojcev v mešanih zakonih uporabljala občinski register, ki ji ga je izročila Questura. Gre za povojno pričevanje, ki ga navaja Silva Bon, ne za sam policijski register; katalog Državnega arhiva na Reki ločuje fonda Prefekture HR-DARI-8 in Questure HR-DARI-53.",
-          "en": "A 1942 Prefecture summary lists 49 men and 32 women assigned to work in the province. The evidence changes again in a report dated 3 June 1947: Arminio Klein, a former community president, recalled that German police used the municipal register supplied by the Questura to locate Jews, people with Jewish parents and relatives in mixed marriages. This is postwar testimony cited by Silva Bon, not the police register itself; the State Archive in Rijeka catalogues the Prefecture as HR-DARI-8 and the Questura as HR-DARI-53."
+          "it": "Un prospetto della Prefettura di Fiume registra 49 uomini e 32 donne avviati al lavoro obbligatorio nella provincia in applicazione delle misure contro gli ebrei. Un altro documento descrive come la polizia tedesca cercò le persone da arrestare nel 1944. In una relazione del 10 dicembre 1945, Arminio Klein, già presidente della comunità ebraica di Fiume, ricordò che la Questura le aveva messo a disposizione un registro compilato in Municipio. Vi figuravano anche cristiani con genitori di origine ebraica e persone che vivevano in matrimoni misti. Il passo citato da Silva Bon ci restituisce la testimonianza di Klein. Per ricostruire le singole registrazioni occorrerebbe ritrovare il registro.",
+          "sl": "Po podatkih reške prefekture so v okviru obveznega dela, ki so ga oblasti naložile Judom, v pokrajini na delo napotili 49 moških in 32 žensk. Drugi dokument opisuje, kako je nemška policija leta 1944 iskala ljudi, ki jih je nameravala aretirati. Arminio Klein, nekdanji predsednik reške judovske skupnosti, je v poročilu z dne 10. decembra 1945 zapisal, da je kvestura nemški policiji dala na voljo register, sestavljen na občini. V njem so bili navedeni tudi kristjani, katerih starši so bili judovskega rodu in ljudje v mešanih zakonih. Silva Bon navaja Kleinovo pričevanje. Za pregled posameznih vpisov bi bilo treba najti sam register.",
+          "en": "A prefectural return from Fiume lists 49 men and 32 women assigned to compulsory labour in the province under measures targeting Jews. Another document describes how the German police located people for arrest in 1944. In a report dated 10 December 1945, Arminio Klein, former president of the Jewish community in Fiume, recalled that the Italian police headquarters had made a municipal register available to the German police. The register also listed Christians whose parents were of Jewish origin and people in mixed marriages. Silva Bon quotes Klein’s testimony. Reconstructing the individual entries would require locating the register itself."
         }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=53",
+          "https://www.develop.cendo.hr/Opcine?id=20"
+        ],
+        [
+          "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=53",
+          "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=60",
+          "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=91"
+        ],
+        [
+          "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=98",
+          "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=113",
+          "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=103"
+        ]
       ],
       "sources": [
         {
           "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
-          "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=56",
+          "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=53",
           "by": {
             "it": "Silva Bon · Società di Studi Fiumani",
             "sl": "Silva Bon · Društvo za reške študije",
@@ -258,9 +307,9 @@
             "en": "Trieste, 2004"
           },
           "detail": {
-            "it": "Capitolo II, pp. 51–60; p. 54 a stampa ricostruisce il censimento dalle copie comunitarie e archivistiche e discute l’inserimento dei dati successivi.",
-            "sl": "Drugo poglavje, str. 51–60; tiskana str. 54 rekonstruira popis iz skupnostnih in arhivskih kopij ter obravnava poznejše dopolnitve.",
-            "en": "Chapter II, pp. 51–60; printed page 54 reconstructs the census from community and archival copies and discusses later additions."
+            "it": "Capitolo II, pp. 51–60; p. 52 a stampa ricostruisce il censimento dalle copie comunitarie e archivistiche e discute l’inserimento dei dati successivi.",
+            "sl": "Drugo poglavje, str. 51–60; tiskana str. 52 rekonstruira popis iz skupnostnih in arhivskih kopij ter obravnava poznejše dopolnitve.",
+            "en": "Chapter II, pp. 51–60; printed page 52 reconstructs the census from community and archival copies and discusses later additions."
           }
         },
         {
@@ -284,7 +333,7 @@
         },
         {
           "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
-          "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=62",
+          "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=60",
           "by": {
             "it": "Silva Bon · Società di Studi Fiumani",
             "sl": "Silva Bon · Društvo za reške študije",
@@ -315,14 +364,14 @@
             "en": "Trieste, 2004"
           },
           "detail": {
-            "it": "Capitolo III, p. 89 a stampa: Prefettura, b. 264; 701 schede di lavoro e successive liste per individuare proprietà, ditte e attività economiche.",
-            "sl": "Tretje poglavje, tiskana str. 89: Prefektura, šk. 264; 701 delovna kartica in poznejši seznami za evidentiranje premoženja, podjetij in gospodarskih dejavnosti.",
-            "en": "Chapter III, printed page 89: Prefecture, box 264; 701 working cards and later lists identifying property, businesses and economic activity."
+            "it": "Capitolo III, p. 91 a stampa: Prefettura, b. 264; 701 schede di lavoro e successive liste per individuare proprietà, ditte e attività economiche.",
+            "sl": "Tretje poglavje, tiskana str. 91: Prefektura, šk. 264; 701 delovna kartica in poznejši seznami za evidentiranje premoženja, podjetij in gospodarskih dejavnosti.",
+            "en": "Chapter III, printed page 91: Prefecture, box 264; 701 working cards and later lists identifying property, businesses and economic activity."
           }
         },
         {
           "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
-          "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=99",
+          "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=98",
           "by": {
             "it": "Silva Bon · Società di Studi Fiumani",
             "sl": "Silva Bon · Društvo za reške študije",
@@ -334,14 +383,14 @@
             "en": "Trieste, 2004"
           },
           "detail": {
-            "it": "Capitolo III, p. 97 a stampa: prospetto prefettizio del 1942 con 49 uomini e 32 donne assegnati al lavoro nella provincia.",
-            "sl": "Tretje poglavje, tiskana str. 97: prefekturni pregled iz leta 1942 z 49 moškimi in 32 ženskami, razporejenimi na delo v pokrajini.",
-            "en": "Chapter III, printed page 97: a 1942 Prefecture summary listing 49 men and 32 women assigned to work in the province."
+            "it": "Capitolo III, pp. 97–98, nota 36. La colonna sugli avviati al lavoro obbligatorio nella provincia distingue 49 uomini e 32 donne. L’anno del prospetto resta da verificare sul documento originale.",
+            "sl": "Tretje poglavje, str. 97–98, opomba 36. Med osebami, napotenimi na obvezno delo v pokrajini, je bilo 49 moških in 32 žensk. Leto je treba preveriti v izvirnem dokumentu.",
+            "en": "Chapter III, pp. 97–98, note 36. The figures for compulsory labour within the province distinguish 49 men and 32 women. The date of the return needs to be checked against the original."
           }
         },
         {
           "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
-          "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=116",
+          "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=113",
           "by": {
             "it": "Silva Bon · Società di Studi Fiumani",
             "sl": "Silva Bon · Društvo za reške študije",
@@ -360,7 +409,7 @@
         },
         {
           "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
-          "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=118",
+          "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=115",
           "by": {
             "it": "Silva Bon · Società di Studi Fiumani",
             "sl": "Silva Bon · Društvo za reške študije",
@@ -394,6 +443,21 @@
             "it": "Il catalogo descrive la Prefettura di Fiume come HR-DARI-8 e la Questura come HR-DARI-53.",
             "sl": "Katalog vodi Prefekturo na Reki pod signaturo HR-DARI-8, Questuro pa pod HR-DARI-53.",
             "en": "The catalogue identifies the Prefecture of Fiume as HR-DARI-8 and the Questura as HR-DARI-53."
+          }
+        },
+        {
+          "title": "Le Comunità ebraiche della Provincia italiana del Carnaro: Fiume e Abbazia",
+          "url": "https://www.fiume-rijeka.it/wp-content/uploads/2023/02/LE-COMUNITA-EBRAICHE-DELLA-PROVINCIA-ITALIANA-DEL-CARNARO-FIUME-E-ABBAZIA-1924-1945.pdf#page=103",
+          "by": {
+            "it": "Silva Bon · Società di Studi Fiumani",
+            "sl": "Silva Bon · Društvo za reške študije",
+            "en": "Silva Bon · Society for Fiume Studies"
+          },
+          "date": "2004 · 103",
+          "detail": {
+            "it": "A p. 103, nota 48, Bon identifica la relazione di Arminio Klein alla Commissione circondariale, Fiume, 10 dicembre 1945. A p. 114, nota 6, rinvia alla stessa relazione. La nota 13 di p. 116 riguarda invece un verbale del 3 giugno 1947.",
+            "sl": "Na str. 103 v opombi 48 avtorica navede poročilo Arminia Kleina okrožni komisiji z Reke z dne 10. decembra 1945. Na str. 114 se opomba 6 sklicuje na isto poročilo. Opomba 13 na str. 116 se nanaša na drug dokument, zapisnik z dne 3. junija 1947.",
+            "en": "On p. 103, note 48, Bon identifies Arminio Klein’s report to the district commission, Fiume, 10 December 1945. Page 114, note 6, refers back to that report. Note 13 on p. 116 cites a separate record dated 3 June 1947."
           }
         }
       ],
@@ -713,6 +777,23 @@
           "sl": "Osebni dokumenti pokažejo tudi drugo plat od konvoja. Vittorio Hering je iz zapora Coroneo v trinajstih skrivnih pismih ohranil glas delavca in vez z Gino Rigo; po osvoboditvi se je leta 1945 vrnil v Trst. Rita Rosani pa je z družino zapustila mesto in se pridružila odporu v okolici Verone. Pisma, registri in arhivske biografije osvetljujejo življenja in poti, ki jih sam seznam transporta ne more zajeti.",
           "en": "Personal records open windows beyond the convoy. From Coroneo prison, Vittorio Hering sent thirteen clandestine letters that preserve a worker’s voice and his connection with Gina Rigo; after liberation he returned to Trieste in 1945. Rita Rosani left the city with her family and joined the Resistance in the Verona area. Letters, registers and archival biographies document lives and routes that a transport list alone cannot hold."
         }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.comune.trieste.it/media/files/032006/attachment/Catalogo-Destinazione-lager-_-WEB.pdf#page=18",
+          "https://www.comune.trieste.it/media/files/032006/attachment/Catalogo-Destinazione-lager-_-WEB.pdf#page=37",
+          "https://www.comune.trieste.it/media/files/032006/attachment/Catalogo-Destinazione-lager-_-WEB.pdf#page=42"
+        ],
+        [
+          "https://www.comune.trieste.it/media/files/032006/attachment/Catalogo-Destinazione-lager-_-WEB.pdf#page=37",
+          "https://www.comune.trieste.it/media/files/032006/attachment/Catalogo-Destinazione-lager-_-WEB.pdf#page=42"
+        ],
+        [
+          "https://arts.units.it/retrieve/e2913fdd-9021-f688-e053-3705fe0a67e0/catalogo_mostra1938_SRb.pdf#page=166",
+          "https://archiviodistatotrieste.it/documento-del-mese/giorno-della-memoria-2023-arresto-dellebreo-vittorio-hering/",
+          "https://archiviodistatotrieste.it/documento-del-mese/25-aprile-2023-festa-della-liberazione-rita-rosani-ebrea-partigiana/",
+          "https://resistentiebrei.cdec.it/dizionario-biografico/scheda/?r=IT-CDEC-EACCPF0002-000468"
+        ]
       ],
       "sources": [
         {
@@ -1097,9 +1178,9 @@
         "en": "Rita Rosani, a teacher from Trieste who joined the Resistance"
       },
       "intro": {
-        "it": "Rita Rosani si diplomò maestra a Trieste nel 1938, l’anno in cui le leggi fasciste esclusero gli ebrei dalla scuola pubblica. Il suo foglio matricolare da partigiana permette di seguire un altro tratto della sua vita, sui monti veronesi.",
-        "en": "Rita Rosani qualified as a teacher in Trieste in 1938, the year Fascist legislation barred Jews from public schools. Her partisan service record traces another part of her life, in the mountains near Verona.",
-        "sl": "Rita Rosani je v Trstu opravila učiteljsko diplomo leta 1938, ko je fašistična zakonodaja Jude izključila iz javnih šol. Njen partizanski matični list omogoča vpogled v poznejše obdobje njenega življenja v hribih pri Veroni."
+        "it": "Una fotografia ritrae Rita Rosani tra le compagne dell’Istituto magistrale Carducci di Trieste. Un secondo documento, il foglio matricolare da partigiana, permette di seguirla sulle montagne del Veronese.",
+        "sl": "Na razredni fotografiji je Rita Rosani med sošolkami tržaškega učiteljišča Carducci. Drugi dokument, njen vojaški matični list, priča o njeni partizanski dejavnosti v gorah na območju Verone.",
+        "en": "A class photograph shows Rita Rosani with her classmates at the Carducci teacher training school in Trieste. Another document, her partisan service record, records her service in the mountains near Verona."
       },
       "headings": [
         {
@@ -1108,9 +1189,9 @@
           "en": "A family on the move"
         },
         {
-          "it": "Un diploma senza accesso alla scuola pubblica",
-          "sl": "Diploma brez dostopa do javne šole",
-          "en": "A teaching diploma, but no public-school post"
+          "it": "La classe del Carducci e l’esame",
+          "sl": "Razredna fotografija in izpit",
+          "en": "A class photograph and an examination"
         },
         {
           "it": "Dalla scuola alla banda Aquila",
@@ -1125,14 +1206,14 @@
           "en": "Rita was born in Trieste on 20 November 1920. Her German-speaking parents had moved from Moravia first to Fiume/Rijeka and then to Trieste; her father, Ludwig Rosenzweig, directed the Intercontinentale shipping company. The family changed its surname to Rosani in 1927 to obtain Italian citizenship. These steps emerge from family and administrative records, not from an autobiography by Rita."
         },
         {
-          "it": "Frequentò l’Istituto magistrale femminile Carducci e nel 1938 si diplomò maestra. Le leggi scolastiche fasciste le chiusero la scuola pubblica; Rita insegnò allora alla scuola elementare ebraica di Trieste. Le fonti la ricordano anche appassionata di montagna e sport: l’esclusione dai circoli nel 1938 investì quindi sia il lavoro sia una parte della sua vita sociale.",
-          "sl": "Obiskovala je žensko učiteljišče Carducci in leta 1938 diplomirala. Fašistični šolski zakoni so ji zaprli pot do javne šole, zato je Rita poučevala na tržaški judovski osnovni šoli. Viri jo opisujejo tudi kot navdušenko nad gorami in športom. Izključitev iz društev leta 1938 je tako posegla v njeno poklicno in družabno življenje.",
-          "en": "She attended the Carducci women’s teacher-training institute and qualified in 1938. Fascist school laws closed the public-school system to her, so Rita taught at Trieste’s Jewish elementary school. Sources also describe her as keen on hiking and sport. Her exclusion from clubs in 1938 affected both her work and her social life."
+          "it": "Nella fotografia del 1936–37 Rita è la prima da destra nella prima fila in piedi. Espulsa dal Carducci, insegnò italiano a ragazzi stranieri nella scuola elementare ebraica di Trieste. Nel 1938 perse anche la possibilità di frequentare i circoli sportivi. Quando si diplomò maestra? La biblioteca digitale del CDEC indica il 1938. La didascalia della foto nel catalogo della mostra sulle leggi razziste indica il 15 ottobre 1940, da privatista. Per decidere tra le due date occorre cercare il suo nome nei registri degli esami.",
+          "sl": "Na fotografiji iz šolskega leta 1936/37 stoji Rita prva z desne v prvi vrsti stoječih dijakinj. Po izključitvi z učiteljišča Carducci je na tržaški judovski osnovni šoli učila italijanščino otroke iz tujine. Leta 1938 so jo izključili tudi iz športnih društev. Kdaj je pridobila učiteljsko diplomo? Digitalna knjižnica CDEC navaja leto 1938. V pripisu k fotografiji v katalogu razstave o rasističnih zakonih piše, da je 15. oktobra 1940 pridobila učiteljsko diplomo kot zunanja kandidatka. Za razjasnitev razhajanja bi morali poiskati njeno ime v izpitnih zapisnikih.",
+          "en": "In the 1936–37 photograph Rita stands at the far right of the first standing row. After her expulsion from the Carducci school, she taught Italian to foreign pupils at the Jewish primary school in Trieste. In 1938 she was also excluded from sports clubs. When did she qualify as a teacher? The CDEC Digital Library says 1938. The caption in the exhibition catalogue on racist laws gives 15 October 1940 and describes her as an external candidate. We would need to find her name in the examination registers to resolve the discrepancy."
         },
         {
-          "it": "Dopo l’8 settembre 1943 la famiglia trovò riparo a Portogruaro; Rita svolse attività antifascista clandestina e poi raggiunse la Banda Aquila, nel gruppo autonomo Pasubio, come collegatrice e organizzatrice. Il 17 settembre 1944 morì durante uno scontro sul Monte Comune, nel Veronese. La ricostruzione biografica CDEC riprende anche il racconto postbellico del comandante Giuseppe Marozin; il foglio matricolare conservato a Trieste documenta invece il riconoscimento del suo servizio partigiano.",
-          "sl": "Po 8. septembru 1943 se je družina zatekla v Portogruaro. Rita je skrivaj delovala proti fašizmu, nato pa se pridružila partizanski skupini Aquila v samostojni enoti Pasubio, kjer je povezovala in organizirala borce. 17. septembra 1944 je umrla med spopadom na Monte Comun v okolici Verone. Biografska rekonstrukcija CDEC povzema tudi povojni zapis poveljnika Giuseppeja Marozina; vojaški matični list v Trstu pa dokumentira priznanje njenega partizanskega delovanja.",
-          "en": "After 8 September 1943, the family found shelter in Portogruaro. Rita carried out clandestine anti-fascist work, then joined the Aquila group in the autonomous Pasubio formation as a courier and organiser. She died during a clash on Monte Comune, near Verona, on 17 September 1944. The CDEC biography also draws on a postwar account by commander Giuseppe Marozin; the military service record in Trieste documents the official recognition of her partisan service."
+          "it": "Dopo l’8 settembre 1943 la famiglia si rifugiò a Portogruaro. Rita raggiunse i partigiani della banda Aquila, nel gruppo Pasubio. Il 17 settembre 1944 sul Monte Comune, nel Veronese, la banda si scontrò con la Guardia nazionale repubblicana. Secondo il Dizionario biografico del CDEC, un sottotenente della Repubblica sociale italiana uccise Rita dopo che era stata ferita e catturata. A Trieste l’Archivio di Stato conserva il foglio matricolare che documenta il suo servizio partigiano.",
+          "sl": "Po 8. septembru 1943 se je družina zatekla v Portogruaro. Rita se je pridružila partizanski enoti Aquila v skupini Pasubio. Na gori Monte Comune pri Veroni se je enota 17. septembra 1944 spopadla z republikansko narodno gardo. Po biografskem slovarju CDEC je Rito, ki je bila že ranjena in ujeta, ubil podporočnik Italijanske socialne republike. Tržaški državni arhiv hrani matični list, ki izpričuje njeno partizansko dejavnost.",
+          "en": "After 8 September 1943, the family took refuge in Portogruaro. Rita joined the Aquila partisan unit of the Pasubio group. On 17 September 1944 the unit fought the National Republican Guard on Monte Comune near Verona. According to the CDEC biographical dictionary, a second lieutenant of the Italian Social Republic killed Rita after she had been wounded and captured. The State Archive in Trieste holds her partisan service record."
         }
       ],
       "record": {
@@ -1224,6 +1305,21 @@
             "sl": "Besedilo uredbe »Ukrepi za obrambo rase v fašističnem šolstvu«.",
             "en": "Text of the decree “Measures for the defence of race in fascist schools”."
           }
+        },
+        {
+          "title": "«Basta, qui siamo finiti!» 1938. Le leggi razziste a Trieste",
+          "url": "https://arts.units.it/retrieve/e2913fdd-9021-f688-e053-3705fe0a67e0/catalogo_mostra1938_SRb.pdf#page=59",
+          "by": {
+            "it": "A cura di Tullia Catalan, Annalisa Di Fant e Matteo Perissinotto · EUT",
+            "sl": "Uredili Tullia Catalan, Annalisa Di Fant in Matteo Perissinotto · EUT",
+            "en": "Edited by Tullia Catalan, Annalisa Di Fant and Matteo Perissinotto · EUT"
+          },
+          "date": "2019 · 58",
+          "detail": {
+            "it": "Sezione 7, Scuole, p. 58 a stampa. La data del diploma viene dalla didascalia della fotografia della classe del 1936–37, archivio Roberto Dedenaro. La fotografia mostra Rita fra le compagne. La data si riferisce al conseguimento del titolo.",
+            "sl": "Razdelek 7, Šole, tiskana str. 58. Datum pridobitve diplome je naveden v pripisu k razredni fotografiji iz šolskega leta 1936/37 iz arhiva Roberta Dedenara. Na fotografiji je Rita med sošolkami. Datum se nanaša na pridobitev diplome.",
+            "en": "Section 7, Schools, printed p. 58. The date of the qualification comes from the caption to a 1936–37 class photograph from Roberto Dedenaro’s archive. The photograph shows Rita among her classmates. The date refers to the qualification."
+          }
         }
       ],
       "paragraphSources": [
@@ -1234,7 +1330,8 @@
         [
           "https://resistentiebrei.cdec.it/dizionario-biografico/scheda/?r=IT-CDEC-EACCPF0002-000468",
           "https://digital-library.cdec.it/cdec-opac/person/detail/person-it-cdec-eaccpf0001-000423/rosani%20%28ma%20rosenzweig%29-rita",
-          "https://www.gazzettaufficiale.it/eli/gu/1938/09/13/209/sg/pdf#page=6"
+          "https://www.gazzettaufficiale.it/eli/gu/1938/09/13/209/sg/pdf#page=6",
+          "https://arts.units.it/retrieve/e2913fdd-9021-f688-e053-3705fe0a67e0/catalogo_mostra1938_SRb.pdf#page=59"
         ],
         [
           "https://archiviodistatotrieste.it/documento-del-mese/25-aprile-2023-festa-della-liberazione-rita-rosani-ebrea-partigiana/",

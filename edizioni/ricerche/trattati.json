@@ -48,6 +48,15 @@
           "sl": "Po priznanju neodvisnosti je bilo treba na Reki šele vzpostaviti ustanove, ki bi lahko upravljale mesto in pristanišče. Kratko predsedovanje Riccarda Zanelle Svobodni državi Reka povezuje diplomatski dogovor z lokalnim političnim bojem."
         }
       ],
+      "paragraphSources": [
+        [
+          "https://www.gazzettaufficiale.it/eli/gu/1920/12/21/300/sg/pdf#page=2"
+        ],
+        [
+          "https://www.gazzettaufficiale.it/eli/gu/1920/12/21/300/sg/pdf#page=2",
+          "https://www.treccani.it/enciclopedia/riccardo-zanella_(Dizionario-Biografico)/"
+        ]
+      ],
       "sources": [
         {
           "title": "Trattato di Rapallo, artt. 2–4",
@@ -56,6 +65,17 @@
             "it": "Testo della legge e del trattato nella Gazzetta Ufficiale del Regno d’Italia, n. 300 del 21 dicembre 1920.",
             "en": "The law and treaty as printed in the Italian Royal Gazette, no. 300, 21 December 1920.",
             "sl": "Zakon in pogodba v uradnem listu Kraljevine Italije, št. 300, 21. decembra 1920."
+          }
+        },
+        {
+          "title": "Zanella, Riccardo",
+          "by": "Riccardo Martelli · Dizionario Biografico degli Italiani, vol. 100",
+          "date": "2020",
+          "url": "https://www.treccani.it/enciclopedia/riccardo-zanella_(Dizionario-Biografico)/",
+          "detail": {
+            "it": "La Costituente di Fiume, la presidenza di Zanella e il conflitto politico del 1921–1922.",
+            "en": "The Constituent Assembly in Rijeka, Zanella’s presidency and the political conflict of 1921–1922.",
+            "sl": "Reška ustavodajna skupščina, Zanellovo predsedovanje in politični spopad v letih 1921–1922."
           }
         }
       ],
@@ -522,6 +542,15 @@
           "sl": "Podpis 10. februarja in začetek veljavnosti 15. septembra sta različna mejnika. Februarja 1947 je Silvio Zulle kot otrok že odhajal iz Pulja. Njegova fotografija dokumentira potovanje. Za razjasnitev upravnega postopka njegove družine bi potrebovali ustrezne spise."
         }
       ],
+      "paragraphSources": [
+        [
+          "https://www.gazzettaufficiale.it/eli/gu/1947/12/24/295/so/000/sg/pdf#page=6"
+        ],
+        [
+          "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028028c6f9",
+          "https://www.avvenire.it/agora/cultura/foibe-storia-di-silvio-dallesodo-alla-vita-da-profugo_42926"
+        ]
+      ],
       "sources": [
         {
           "title": "Treaty of Peace with Italy, art. 19",
@@ -539,6 +568,17 @@
             "it": "Registrazione del trattato, testi autentici e data di entrata in vigore.",
             "en": "Treaty record, authentic texts and entry into force.",
             "sl": "Podatki o pogodbi, verodostojna besedila in začetek veljavnosti."
+          }
+        },
+        {
+          "url": "https://www.avvenire.it/agora/cultura/foibe-storia-di-silvio-dallesodo-alla-vita-da-profugo_42926",
+          "title": "Foibe, storia di Silvio: dall’esodo alla vita da profugo",
+          "by": "Lucia Bellaspiga · Avvenire",
+          "date": "2020",
+          "detail": {
+            "it": "Silvio identifica i familiari nello scatto e data il proprio imbarco.",
+            "en": "Silvio identifies his family in the picture and dates his own departure.",
+            "sl": "Silvio prepozna družino na fotografiji in pove, kdaj se je vkrcal."
           }
         }
       ],
@@ -756,6 +796,14 @@
           "en": "The Osimo agreements also addressed economic cooperation. Following the negotiations from the Yugoslav side, historian Benedetto Zaccaria shows the interest that Slovene and Croatian economic actors took in trade with Italy and access to the European Common Market. This helps explain why talks about a border also concerned factories and customs duties.",
           "sl": "Osimski sporazumi so zajeli tudi gospodarsko sodelovanje. Zgodovinar Benedetto Zaccaria na jugoslovanski strani pogajanj pokaže zanimanje slovenskih in hrvaških gospodarskih krogov za trgovanje z Italijo in dostop do evropskega skupnega trga. Tako postane razumljivo, zakaj je ob pogajanjih o meji tekla beseda tudi o tovarnah in carinah."
         }
+      ],
+      "paragraphSources": [
+        [
+          "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=08000002800cda20"
+        ],
+        [
+          "https://research.unipd.it/handle/11577/3440944"
+        ]
       ],
       "sources": [
         {

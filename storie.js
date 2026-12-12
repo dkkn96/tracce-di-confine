@@ -576,6 +576,11 @@ function testimonyPanel(media,escape) {
     <div id="testimony-film" hidden></div><ul class="entry-links">${links}</ul></figure>`;
 }
 
+function sourceExcerpt(id) {
+  const block = document.getElementById("source-excerpts");
+  return block ? JSON.parse(block.textContent)[id] || "" : "";
+}
+
 function personPage(id) {
   const p = people[id];
   const record = p.record;
@@ -592,7 +597,7 @@ function personPage(id) {
   const bilingual = ["en","sl"].includes(document.documentElement.lang);
   const original = text => bilingual ? `<div class="original-paragraph" lang="it" translate="no" hidden><span>Italiano</span><p>${escapeText(window.atlasEdition?.originalItalian(text) || text)}</p></div>` : "";
   const compare = bilingual ? '<button class="button outline" type="button" aria-pressed="false" aria-controls="story-essay" data-compare-italian>Confronta con il testo italiano</button>' : "";
-  const essay = p.sections.map((s,i)=>`<section class="person-section"><h2>${escapeText(s.title)}</h2><p>${escapeText(s.text)}</p>${original(s.text)}${p.editorialImage?.section === i ? storyIllustration(p.editorialImage,escapeText) : ""}${storyReferences(s.refs,ids)}</section>${i===0 ? interview + (record.atEnd ? "" : evidence) : ""}`).join("") + (record.atEnd ? evidence : "");
+  const essay = p.sections.map((s,i)=>`<section class="person-section"><h2>${escapeText(s.title)}</h2><p>${escapeText(s.text)}</p>${original(s.text)}${i===1 && id==="ciril-zlobec" ? sourceExcerpt(id) : ""}${p.editorialImage?.section === i ? storyIllustration(p.editorialImage,escapeText) : ""}${storyReferences(s.refs,ids)}</section>${i===0 ? interview + (record.atEnd ? "" : evidence) : ""}`).join("") + (record.atEnd ? evidence : "");
   const folio = p.folio ? personFolio(id,p.folio) : "";
   const placeIds = [...new Set([p.placeId,...(p.otherPlaceIds || [])])];
   const placeLinks = placeIds.flatMap(placeId => [
@@ -616,6 +621,9 @@ function personPage(id) {
     ${["claudio-bronzin","giuseppe-berdini","geppino-micheletti","magda-rover","giovanni-marotti","lino-sergio-vivoda"].includes(id) ? '<h2>Dossier documentario</h2><a class="text-action" href="dossier/vergarolla/index.html">Vergarolla, 18 agosto 1946</a>' : ""}
     ${itineraryLink}${related ? `<h2>Un’altra storia</h2>${entryLinks([["vite/"+related,escapeText(people[related].name) + " · " + escapeText(people[related].headline)]])}` : ""}</aside></div>
     </article><a class="text-action" href="#vite">${icon("left")} Tutte le storie personali</a></div>`;
+  if (id === "anita-glavicich") {
+    main.querySelector(".person-media figcaption")?.insertAdjacentHTML("beforeend", sourceExcerpt(id));
+  }
   if (p.testimony) prepareRemoteReaders(main);
   main.querySelector("[data-compare-italian]")?.addEventListener("click",event=>{
     const button = event.currentTarget;

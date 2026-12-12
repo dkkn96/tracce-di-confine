@@ -67,6 +67,15 @@
           }
         }
       ],
+      "paragraphSources": [
+        [
+          "https://sa-fvg.cultura.gov.it/fileadmin/materiali/DORSI_Pierpaolo__Emigrazione_italiana_verso_l_Austria_1870-1914.pdf#page=8"
+        ],
+        [
+          "https://media.agiati.org/page/attachments/agiati-atti-a-2010-%28ii%29-art-03-capuzzo.pdf#page=4",
+          "https://ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000044"
+        ]
+      ],
       "people": []
     },
     {
@@ -126,15 +135,24 @@
         },
         {
           "title": "Relazioni italo-slovene 1880–1956. Relazione della Commissione storico-culturale italo-slovena",
-          "url": "https://aestovest.osservatoriobalcani.org/documenti/Relazione_CommMista_italo-slovena.pdf#page=16",
+          "url": "https://aestovest.osservatoriobalcani.org/documenti/Relazione_CommMista_italo-slovena.pdf#page=17",
           "by": "Commissione storico-culturale italo-slovena",
           "date": "2000",
           "detail": {
-            "it": "Periodo 1941–1945, § 3, pp. 15–16 del PDF: l’internamento nei campi di Arbe, Gonars e Renicci è collocato nel quadro delle misure repressive dell’occupazione.",
-            "en": "Period 1941–1945, § 3, PDF pp. 15–16: internment at Arbe, Gonars and Renicci is placed among the repressive measures of the occupation.",
-            "sl": "Obdobje 1941–1945, 3. odstavek, str. 15–16 PDF: internacija v taboriščih Arbe, Gonars in Renicci je umeščena med represivne ukrepe okupacije."
+            "it": "Periodo 1941–1945, § 3, p. 17 del PDF. La Commissione colloca l’internamento ad Arbe, Gonars e Renicci fra le misure repressive dell’occupazione italiana.",
+            "en": "1941–1945, § 3, PDF p. 17. The Commission discusses internment at Arbe, Gonars and Renicci as a measure of repression under Italian occupation.",
+            "sl": "Obdobje 1941–1945, 3. odstavek, str. 17 v PDF. Komisija uvršča internacijo na Rabu, v Gonarsu in Renicciju med represivne ukrepe italijanske okupacije."
           }
         }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.regionestoriafvg.eu/tematiche/tema/372/Fascismo-di-confine",
+          "https://www.reteparri.it/wp-content/uploads/ic/RAV0053532_1980_138-141_04.pdf#page=15"
+        ],
+        [
+          "https://www.reteparri.it/wp-content/uploads/ic/RAV0053532_1980_138-141_04.pdf#page=15"
+        ]
       ],
       "people": []
     },
@@ -166,9 +184,9 @@
           "by": "Oberster Kommissar in der Operationszone Adriatisches Küstenland",
           "date": "1 ottobre 1943",
           "detail": {
-            "it": "Ordinanza n. 86, pubblicata nel Verordnungs- und Amtsblatt del 15 ottobre 1943, p. 419; il repertorio digitale rinvia al testo ufficiale.",
-            "en": "Ordinance no. 86, published in the Verordnungs- und Amtsblatt on 15 October 1943, p. 419; the digital index points to the official text.",
-            "sl": "Uredba št. 86, objavljena v Verordnungs- und Amtsblatt 15. oktobra 1943, str. 419; digitalni kazalnik napotuje na uradno besedilo."
+            "it": "L’indice tedesco registra l’ordinanza del 1º ottobre 1943 sull’esercizio dei poteri del Commissario supremo. Il rinvio 86/419 indica il fascicolo 86 del bollettino ufficiale, pagina 419.",
+            "en": "The German index lists the ordinance of 1 October 1943 on the exercise of the Supreme Commissioner’s powers. The reference 86/419 means issue 86 of the official gazette, page 419.",
+            "sl": "Nemško kazalo navaja naredbo z dne 1. oktobra 1943 o izvrševanju javne oblasti po vrhovnem komisarju. Oznaka 86/419 pomeni številko 86 uradnega lista, stran 419."
           }
         },
         {
@@ -193,6 +211,15 @@
             "sl": "Odstavki 1–3 obravnavajo oznako Polizeihaftlager ter vloge taborišča pri tranzitu, zapiranju, mučenju in ubijanju."
           }
         }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.regionestoriafvg.eu/tematiche/tema/332/Ozak",
+          "https://www.sistory.si/cdn/publikacije/1-1000/245/Sluzbeni_list_1943.pdf#page=23"
+        ],
+        [
+          "https://www.regionestoriafvg.eu/tematiche/tema/290/Risiera-di-San-Sabba"
+        ]
       ],
       "people": []
     },
@@ -242,15 +269,24 @@
         },
         {
           "title": "Relazioni italo-slovene 1880–1956. Relazione della Commissione storico-culturale italo-slovena",
-          "url": "https://aestovest.osservatoriobalcani.org/documenti/Relazione_CommMista_italo-slovena.pdf#page=17",
+          "url": "https://aestovest.osservatoriobalcani.org/documenti/Relazione_CommMista_italo-slovena.pdf#page=18",
           "by": "Commissione storico-culturale italo-slovena",
           "date": "2000",
           "detail": {
-            "it": "Periodo 1941–1945, § 6: distingue gli eccidi dell’autunno 1943 in Istria dalla violenza e dalle deportazioni della primavera 1945.",
-            "en": "Period 1941–1945, § 6: distinguishes the killings in Istria in autumn 1943 from the violence and deportations of spring 1945.",
-            "sl": "Obdobje 1941–1945, 6. odstavek: razlikuje med poboji v Istri jeseni 1943 ter nasiljem in deportacijami spomladi 1945."
+            "it": "Periodo 1941–1945. Il § 6 (p. 18 del PDF) ricorda gli eccidi in Istria nell’autunno 1943. I §§ 10–11 (pp. 19–20) ricostruiscono gli eventi della primavera 1945. Arresti, esecuzioni e deportazioni sono descritti a p. 20.",
+            "en": "1941–1945. Section 6 (PDF p. 18) mentions the killings in Istria in autumn 1943. Sections 10–11 (pp. 19–20) discuss the events of spring 1945. Page 20 describes arrests, executions and deportations.",
+            "sl": "Obdobje 1941–1945. Šesti odstavek (str. 18 v PDF) omenja poboje v Istri jeseni 1943. Deseti in enajsti odstavek (str. 19–20) obravnavata dogodke spomladi 1945. Aretacije, usmrtitve in deportacije so opisane na str. 20."
           }
         }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.regionestoriafvg.eu/tematiche/tema/270/Foibe"
+        ],
+        [
+          "https://www.regionestoriafvg.eu/tematiche/tema/270/Foibe",
+          "https://www.gazzettaufficiale.it/eli/id/2004/04/13/004G0110/sg"
+        ]
       ],
       "people": []
     },
@@ -308,15 +344,25 @@
         },
         {
           "title": "Relazioni italo-slovene 1880–1956. Relazione della Commissione storico-culturale italo-slovena",
-          "url": "https://aestovest.osservatoriobalcani.org/documenti/Relazione_CommMista_italo-slovena.pdf#page=20",
+          "url": "https://aestovest.osservatoriobalcani.org/documenti/Relazione_CommMista_italo-slovena.pdf#page=21",
           "by": "Commissione storico-culturale italo-slovena",
           "date": "2000",
           "detail": {
-            "it": "Periodo 1945–1956, §§ 1 e 6: distingue le amministrazioni del 1945 dalla zona B del Territorio Libero e ne descrive l’estensione.",
-            "en": "Period 1945–1956, §§ 1 and 6: distinguishes the 1945 administrations from the Free Territory’s Zone B and describes its extent.",
-            "sl": "Obdobje 1945–1956, 1. in 6. odstavek: ločuje upravi iz leta 1945 od cone B Svobodnega ozemlja in opiše njen obseg."
+            "it": "Periodo 1945–1956. Il § 1 (p. 21 del PDF) identifica le amministrazioni militari delle zone A e B nel 1945. Il § 6 (p. 24) confronta la zona B della Venezia Giulia con quella del Territorio Libero di Trieste.",
+            "en": "1945–1956. Section 1 (PDF p. 21) identifies the military administrations of Zones A and B in 1945. Section 6 (p. 24) compares Zone B of the Julian March with Zone B of the Free Territory of Trieste.",
+            "sl": "Obdobje 1945–1956. Prvi odstavek (str. 21 v PDF) opredeljuje vojaški upravi con A in B leta 1945. Šesti odstavek (str. 24) primerja cono B Julijske krajine s cono B Svobodnega tržaškega ozemlja."
           }
         }
+      ],
+      "paragraphSources": [
+        [
+          "https://avalon.law.yale.edu/wwii/venezia.asp",
+          "https://aestovest.osservatoriobalcani.org/documenti/Relazione_CommMista_italo-slovena.pdf#page=21"
+        ],
+        [
+          "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=047U1430&atto.dataPubblicazioneGazzetta=1947-12-24&tipoSerie=serie_generale&tipoVigenza=originario",
+          "https://aestovest.osservatoriobalcani.org/documenti/Relazione_CommMista_italo-slovena.pdf#page=21"
+        ]
       ],
       "people": []
     },
@@ -398,7 +444,44 @@
             "en": "The article says its account grew out of Baselli’s conversations with Venier. Print pp. 28–30 (PDF pp. 30–32) cover his arrival in Travesio, work and election as captain on 29 August 1953. The team photograph is on print p. 28 (PDF p. 30). It is not reproduced because the issue gives no reuse licence.",
             "sl": "Članek pove, da pripoved temelji na pogovorih Baselli z Venierjem. Tiskane str. 28–30 (PDF str. 30–32) obravnavajo prihod v Travesio, delo in izvolitev za kapetana 29. avgusta 1953. Fotografija ekipe je na tiskani str. 28 (PDF str. 30). Ne objavljamo je, ker številka ne navaja licence za ponovno uporabo."
           }
+        },
+        {
+          "title": "L’esodo dei giuliano-dalmati",
+          "url": "https://www.regionestoriafvg.eu/tematiche/tema/370/Esodo-dei-giuliano-dalmati",
+          "by": "Raoul Pupo",
+          "date": "s.d.",
+          "detail": {
+            "it": "I paragrafi iniziali distinguono la scelta dei singoli e delle famiglie dalla dimensione collettiva dell’esodo. Seguono le diverse fasi delle partenze da Zara, Fiume, Pola e dagli altri territori.",
+            "en": "The opening paragraphs distinguish individual and family decisions from the collective scale of the exodus. The article then traces the different stages of departure from Zadar, Rijeka, Pula and other areas.",
+            "sl": "Uvodni odstavki razlikujejo med odločitvami posameznikov in družin ter množičnostjo izseljevanja. Sledi prikaz posameznih faz odhodov iz Zadra, Reke, Pulja in drugih krajev."
+          }
+        },
+        {
+          "url": "https://www.avvenire.it/agora/cultura/foibe-storia-di-silvio-dallesodo-alla-vita-da-profugo_42926",
+          "title": "Foibe, storia di Silvio: dall’esodo alla vita da profugo",
+          "by": "Lucia Bellaspiga · Avvenire",
+          "date": "2020",
+          "detail": {
+            "it": "Silvio identifica i familiari nello scatto e data il proprio imbarco.",
+            "en": "Silvio identifies his family in the picture and dates his own departure.",
+            "sl": "Silvio prepozna družino na fotografiji in pove, kdaj se je vkrcal."
+          }
         }
+      ],
+      "paragraphSources": [
+        [
+          "https://aestovest.osservatoriobalcani.org/documenti/Relazione_CommMista_italo-slovena.pdf#page=24",
+          "https://www.regionestoriafvg.eu/tematiche/tema/370/Esodo-dei-giuliano-dalmati"
+        ],
+        [
+          "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=047U1430&atto.dataPubblicazioneGazzetta=1947-12-24&tipoSerie=serie_generale&tipoVigenza=originario",
+          "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028028c6f9",
+          "https://www.avvenire.it/agora/cultura/foibe-storia-di-silvio-dallesodo-alla-vita-da-profugo_42926"
+        ],
+        [
+          "https://www.extramuros.it/barbacian/2021%202%20L.pdf#page=30",
+          "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028028c6f9"
+        ]
       ],
       "people": [
         "silvio-zulle",
