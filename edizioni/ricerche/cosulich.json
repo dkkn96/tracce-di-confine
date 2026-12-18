@@ -1,0 +1,206 @@
+{
+  "id": "cosulich",
+  "publishedOn": "2026-12-18",
+  "title": {
+    "it": "I Cosulich, le navi e le case di Panzano",
+    "en": "The Cosulich family, their ships and the homes of Panzano",
+    "sl": "Družina Cosulich, njene ladje in hiše v Panzanu"
+  },
+  "intro": {
+    "it": "Il 9 aprile 1904 il piroscafo Gerty lasciò Trieste per New York. Dove si costruivano le navi dei Cosulich? Allora bisognava cercare i cantieri in Gran Bretagna. Quattro anni dopo, la risposta si poteva trovare a pochi chilometri da Trieste.",
+    "en": "On 9 April 1904 the steamship Gerty left Trieste / Trst for New York. Where did the Cosulich family order new ships? At the time, the answer lay in British shipyards. Four years later, it lay just a few miles along the coast.",
+    "sl": "Parnik Gerty je 9. aprila 1904 iz Trsta odplul proti New Yorku. Kje je družina Cosulich naročala nove ladje? Takrat v britanskih ladjedelnicah. Štiri leta pozneje je imela lastno ladjedelnico le nekaj kilometrov od Trsta."
+  },
+  "chapters": [
+    {
+      "id": "cosulich-gerty",
+      "placeId": "trieste",
+      "years": "1889–1904",
+      "title": {
+        "it": "Da Lussinpiccolo a New York",
+        "en": "From Mali Lošinj / Lussinpiccolo to New York",
+        "sl": "Iz Malega Lošinja v New York"
+      },
+      "people": [],
+      "paragraphs": [
+        {
+          "it": "Nel 1889 i fratelli Callisto, Alberto e Fausto Cosulich di Lussinpiccolo parteciparono all’acquisto di un veliero in acciaio, il Teresa Cosulich. Nello stesso anno Callisto e Alberto, insieme a due zii, acquistarono il piroscafo Elena Cosulich, varato a Sunderland. Mentre la famiglia trasferiva gli affari a Trieste, investiva ancora nella vela e già nel vapore.",
+          "en": "In 1889 the brothers Callisto, Alberto and Fausto Cosulich of Mali Lošinj bought a share in a steel sailing ship, the Teresa Cosulich. That same year Callisto and Alberto joined two uncles in buying the steamship Elena Cosulich, launched in Sunderland. As the family moved its business to Trieste, it was investing in both sail and steam.",
+          "sl": "Leta 1889 so bratje Callisto, Alberto in Fausto Cosulich iz Malega Lošinja sodelovali pri nakupu jeklene jadrnice Teresa Cosulich. Istega leta sta Callisto in Alberto s stricema kupila parnik Elena Cosulich, ki so ga splovili v Sunderlandu. Ob selitvi poslovanja v Trst je družina hkrati vlagala v jadrnice in parnike."
+        },
+        {
+          "it": "Nel 1901 presero il controllo dell’Austro-Americana. Le sue rotte raggiungevano il Nord America e il Golfo del Messico. Con la crescita dell’emigrazione, vendere posti a bordo diventò decisivo per competere con le altre compagnie europee. La traversata del Gerty appartiene a questa svolta.",
+          "en": "In 1901 they took control of Austro-Americana, whose routes reached North America and the Gulf of Mexico. As emigration grew, selling passenger berths became central to competition with other European lines. The Gerty crossing was part of that shift.",
+          "sl": "Leta 1901 so prevzeli družbo Austro-Americana. Njene ladje so plule v Severno Ameriko in Mehiški zaliv. Z naraščanjem izseljevanja je postajala prodaja potniških vozovnic odločilna za tekmovanje z drugimi evropskimi ladjarji. V ta čas sodi tudi plovba parnika Gerty."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://museodelmaretrieste.it/en/civic-maritime-museum-in-trieste/shipping-companies/",
+          "https://www.treccani.it/enciclopedia/famiglia-cosulich_%28Dizionario-Biografico%29/"
+        ],
+        [
+          "https://museodelmaretrieste.it/en/civic-maritime-museum-in-trieste/shipping-companies/"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "cosulich-0",
+          "title": "Shipping companies",
+          "by": "Museo del Mare · Trieste",
+          "url": "https://museodelmaretrieste.it/en/civic-maritime-museum-in-trieste/shipping-companies/"
+        },
+        {
+          "id": "cosulich-1",
+          "title": "COSULICH, famiglia",
+          "by": "Dizionario Biografico degli Italiani",
+          "url": "https://www.treccani.it/enciclopedia/famiglia-cosulich_%28Dizionario-Biografico%29/"
+        }
+      ]
+    },
+    {
+      "id": "cosulich-panzano",
+      "placeId": "monfalcone",
+      "years": "1908–1927",
+      "title": {
+        "it": "Due alberghi per un cantiere",
+        "en": "Two hotels for one shipyard",
+        "sl": "Dva hotela za eno ladjedelnico"
+      },
+      "people": [],
+      "paragraphs": [
+        {
+          "it": "Per costruire le navi in casa, i Cosulich sfruttarono gli incentivi della legge asburgica del 1907. A Panzano c’erano già bacini scavati per ricavare terra destinata al porto nuovo di Trieste. Qui, il 3 aprile 1908, fondarono il Cantiere Navale Triestino. A dispetto del nome, si trovava a Monfalcone.",
+          "en": "A Habsburg law of 1907 offered incentives to build ships within the empire. At Panzano, excavations for fill for the new port of Trieste had already left basins. Here on 3 April 1908 the family founded the Cantiere Navale Triestino. Despite its name, the yard was in Monfalcone / Tržič.",
+          "sl": "Zakon iz leta 1907 je spodbujal gradnjo ladij v monarhiji. V Panzanu so pri izkopavanju zemlje za nasipanje novega tržaškega pristanišča že nastali bazeni. Tu so Cosulichevi 3. aprila 1908 ustanovili Cantiere Navale Triestino. Čeprav ime omenja Trst, je ladjedelnica stala v Tržiču."
+        },
+        {
+          "it": "Nel 1915 il fronte raggiunse Monfalcone. Parte degli abitanti fu evacuata, molti operai furono chiamati alle armi e alcuni macchinari partirono per Budapest. Nel dopoguerra la ricostruzione riguardò anche il luogo in cui si tornava a dormire dopo il turno.",
+          "en": "In 1915 the front reached Monfalcone. Some residents were evacuated, many workers were conscripted and machinery was moved to Budapest. After the war, rebuilding extended to the places where workers slept after their shifts.",
+          "sl": "Leta 1915 je fronta dosegla Tržič. Del prebivalcev so evakuirali, številne delavce so vpoklicali, nekaj strojev pa so prepeljali v Budimpešto. Po vojni so obnavljali tudi prostore, kjer so delavci po izmeni prespali."
+        },
+        {
+          "it": "Le fotografie raccolte dal museo mostrano due alberghi del 1920. Gli impiegati celibi alloggiavano vicino alle ville dei dirigenti. Per gli operai celibi c’era un edificio separato di 11.400 metri quadrati, oggi sede del museo. Nel villaggio progettato da Dante Fornasir, la divisione tra officina e ufficio si leggeva anche negli indirizzi.",
+          "en": "Museum photographs show two hotels built in 1920. Unmarried clerks lived near the managers’ villas. Unmarried manual workers had a separate building covering 11,400 square metres, now home to the museum. In the village designed by Dante Fornasir, the distinction between office and workshop shaped where people lived.",
+          "sl": "Muzejski fotografiji prikazujeta dva hotela iz leta 1920. Neporočeni uradniki so stanovali blizu vil vodilnih uslužbencev. Neporočenim delavcem je bila namenjena posebna stavba s površino 11.400 kvadratnih metrov, kjer je danes muzej. V naselju, ki ga je zasnoval Dante Fornasir, se je razlika med pisarno in delavnico poznala tudi pri nastanitvi."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.mucamonfalcone.it/storia-del-cantiere/"
+        ],
+        [
+          "https://www.mucamonfalcone.it/storia-del-cantiere/",
+          "https://www.mucamonfalcone.it/le-sale-del-museo/sala-2/"
+        ],
+        [
+          "https://www.mucamonfalcone.it/le-sale-del-museo/sala-2/"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "cosulich-2",
+          "title": "Storia del cantiere",
+          "by": "MuCa",
+          "url": "https://www.mucamonfalcone.it/storia-del-cantiere/"
+        },
+        {
+          "id": "cosulich-3",
+          "title": "Sala 2",
+          "by": "MuCa",
+          "url": "https://www.mucamonfalcone.it/le-sale-del-museo/sala-2/"
+        }
+      ]
+    },
+    {
+      "id": "cosulich-lettere",
+      "placeId": "trieste",
+      "years": "1927",
+      "title": {
+        "it": "In che lingua si poteva scrivere?",
+        "en": "What language could a traveller write in?",
+        "sl": "V katerem jeziku je bilo mogoče pisati?"
+      },
+      "people": [
+        "rudolf-leban"
+      ],
+      "paragraphs": [
+        {
+          "it": "A pagina 3 del giornale Gospodarstvo, accanto al nome Cosulich Line, compare la dicitura Slovenska pisarna, ufficio sloveno. L’annuncio precisa che si può scrivere anche in croato. Prima dell’imbarco c’era una domanda molto concreta per chi cercava informazioni sul viaggio. Chi avrebbe capito la sua lettera?",
+          "en": "On page 3 of Gospodarstvo, the words Slovenska pisarna, or Slovene office, appear beside the name Cosulich Line. The advertisement says that enquiries could also be written in Croatian. Long before boarding, a prospective passenger had a practical question. Who would understand their letter?",
+          "sl": "Na tretji strani časopisa Gospodarstvo ob imenu Cosulich Line piše »Slovenska pisarna«. Oglas pojasnjuje, da je mogoče pisati tudi v hrvaščini. Kdor se je pozanimal o potovanju, je moral že dolgo pred vkrcanjem vedeti, kdo bo razumel njegovo pismo."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-GQFIKQCA/9e31dfea-7c3d-4dd7-9e3c-87f126ad7637/PDF#page=5"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "cosulich-5",
+          "title": "Gospodarstvo, 1927, p. 3",
+          "by": "dLib.si",
+          "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-GQFIKQCA/9e31dfea-7c3d-4dd7-9e3c-87f126ad7637/PDF#page=5"
+        }
+      ]
+    },
+    {
+      "id": "cosulich-fincantieri",
+      "placeId": "monfalcone",
+      "years": "1930–1984",
+      "title": {
+        "it": "Come il cantiere entrò in Fincantieri",
+        "en": "How the yard became part of Fincantieri",
+        "sl": "Kako je ladjedelnica postala del družbe Fincantieri"
+      },
+      "people": [],
+      "paragraphs": [
+        {
+          "it": "Nel giugno 1930 i cantieri di Monfalcone, Trieste e Muggia confluirono nei Cantieri Riuniti dell’Adriatico (CRDA). I Cosulich persero la proprietà del cantiere. La compagnia di navigazione seguì un’altra strada. Nel 1932 entrò nella Società Italia, conservando una certa autonomia fino al 1937.",
+          "en": "In June 1930 the yards of Monfalcone, Trieste and Muggia / Milje came together as Cantieri Riuniti dell’Adriatico (CRDA). The family lost ownership of the yard. The shipping line followed a separate course, joining Società Italia in 1932 and retaining some autonomy until 1937.",
+          "sl": "Junija 1930 so se ladjedelnice v Tržiču, Trstu in Miljah združile v Cantieri Riuniti dell’Adriatico (CRDA). Cosulichevi so izgubili lastništvo ladjedelnice. Ladjarska družba je šla po drugi poti. Leta 1932 se je vključila v družbo Italia in do leta 1937 ohranila nekaj samostojnosti."
+        },
+        {
+          "it": "Fincantieri nacque alla fine del 1959 come finanziaria. Nel 1966 i CRDA e l’Ansaldo furono riuniti in Italcantieri. Nel 1984 Fincantieri incorporò otto società controllate e assunse direttamente la gestione industriale. A collegare i Cosulich alla Fincantieri di oggi è lo stabilimento di Panzano, passato attraverso queste diverse proprietà.",
+          "en": "Fincantieri was founded as a holding company in late 1959. In 1966 CRDA and Ansaldo were brought together in Italcantieri. In 1984 Fincantieri absorbed eight subsidiaries and took over industrial operations directly. The link between the Cosulich family and Fincantieri today is the Panzano yard that passed through these changes of ownership.",
+          "sl": "Fincantieri je konec leta 1959 nastal kot finančna družba. Leta 1966 sta se CRDA in Ansaldo povezala v Italcantieri. Leta 1984 je Fincantieri pripojil osem odvisnih družb in neposredno prevzel industrijsko dejavnost. Cosulicheve in današnji Fincantieri povezuje ladjedelnica v Panzanu, ki je medtem večkrat zamenjala lastnika."
+        }
+      ],
+      "paragraphSources": [
+        [
+          "https://www.mucamonfalcone.it/storia-del-cantiere/"
+        ],
+        [
+          "https://www.mucamonfalcone.it/storia-del-cantiere/",
+          "https://www.fincantieri.com/globalassets/investor-relations/bilanci-e-relazioni/2004-annual-report.pdf#page=12"
+        ]
+      ],
+      "sources": [
+        {
+          "id": "cosulich-2",
+          "title": "Storia del cantiere",
+          "by": "MuCa",
+          "url": "https://www.mucamonfalcone.it/storia-del-cantiere/"
+        },
+        {
+          "id": "cosulich-4",
+          "title": "Bilancio 2004, p. 12",
+          "by": "Fincantieri",
+          "url": "https://www.fincantieri.com/globalassets/investor-relations/bilanci-e-relazioni/2004-annual-report.pdf#page=12"
+        }
+      ],
+      "extraRoutes": [
+        {
+          "href": "studi/operai-in-jugoslavia/index.html",
+          "title": {
+            "it": "Gli operai di Monfalcone in Jugoslavia",
+            "en": "Workers from Monfalcone in Yugoslavia",
+            "sl": "Tržiški delavci v Jugoslaviji"
+          }
+        }
+      ]
+    }
+  ],
+  "people": []
+}

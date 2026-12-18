@@ -297,6 +297,14 @@ const researchConnections = {
       "title": "Una lettera per via aerea, una bobina per mare"
     },
     {
+      "href": "studi/cosulich/index.html#cosulich-gerty",
+      "title": "Da Lussinpiccolo a New York"
+    },
+    {
+      "href": "studi/cosulich/index.html#cosulich-lettere",
+      "title": "In che lingua si poteva scrivere?"
+    },
+    {
       "href": "studi/ana-slavec/index.html#ana-slavec-scuola-trieste",
       "title": "La scuola di Trieste e il lavoro nei villaggi"
     },
@@ -1071,6 +1079,10 @@ const researchConnections = {
     {
       "href": "studi/gorizia-buenos-aires/index.html#leban-registro-e-giornale",
       "title": "Chi scrisse la parola «commerciante»?"
+    },
+    {
+      "href": "studi/cosulich/index.html#cosulich-lettere",
+      "title": "In che lingua si poteva scrivere?"
     }
   ],
   "vite/silvio-paulin": [
@@ -1317,6 +1329,24 @@ const researchConnections = {
       "title": "Una lettera per via aerea, una bobina per mare"
     }
   ],
+  "luoghi/monfalcone": [
+    {
+      "href": "studi/cosulich/index.html#cosulich-panzano",
+      "title": "Due alberghi per un cantiere"
+    },
+    {
+      "href": "studi/cosulich/index.html#cosulich-fincantieri",
+      "title": "Come il cantiere entrò in Fincantieri"
+    },
+    {
+      "href": "studi/operai-in-jugoslavia/index.html#beltrame-ferrovia-e-rientro",
+      "title": "Dalla brigata alla ferrovia, poi il carcere"
+    },
+    {
+      "href": "studi/nomi/index.html#monfalcone",
+      "title": "Repertorio dei nomi dei luoghi"
+    }
+  ],
   "vite/ana-slavec": [
     {
       "href": "studi/ana-slavec/index.html#ana-slavec-scuola-trieste",
@@ -1505,16 +1535,6 @@ const researchConnections = {
     {
       "href": "studi/zara-in-fotografia/index.html#zara-macerie-mercato-brkan",
       "title": "Macerie, case e mercato: Zara vista da Ante Brkan"
-    }
-  ],
-  "luoghi/monfalcone": [
-    {
-      "href": "studi/operai-in-jugoslavia/index.html#beltrame-ferrovia-e-rientro",
-      "title": "Dalla brigata alla ferrovia, poi il carcere"
-    },
-    {
-      "href": "studi/nomi/index.html#monfalcone",
-      "title": "Repertorio dei nomi dei luoghi"
     }
   ],
   "vite/valerio-beltrame": [
@@ -2785,6 +2805,10 @@ const placeStudyGuides = {
       "href": "studi/rotte/index.html#quattro-posti-sul-saturnia"
     },
     {
+      "title": "I Cosulich, le navi e le case di Panzano",
+      "href": "studi/cosulich/index.html#cosulich-gerty"
+    },
+    {
       "title": "Ana Slavec, la levatrice di Banne",
       "href": "studi/ana-slavec/index.html#ana-slavec-scuola-trieste"
     },
@@ -3049,6 +3073,16 @@ const placeStudyGuides = {
       "href": "studi/ana-vidovic-anka-i-stanko/index.html#anka-stanko-due-lingue"
     }
   ],
+  "monfalcone": [
+    {
+      "title": "I Cosulich, le navi e le case di Panzano",
+      "href": "studi/cosulich/index.html#cosulich-panzano"
+    },
+    {
+      "title": "Valerio Beltrame: lavorare e partire per la Jugoslavia",
+      "href": "studi/operai-in-jugoslavia/index.html#beltrame-ferrovia-e-rientro"
+    }
+  ],
   "banne": [
     {
       "title": "Ana Slavec, la levatrice di Banne",
@@ -3069,12 +3103,6 @@ const placeStudyGuides = {
     {
       "title": "Giordano Cottur e la tappa fermata a Pieris",
       "href": "studi/giro-pieris-1946/index.html#pieris-e-il-traguardo-di-montebello"
-    }
-  ],
-  "monfalcone": [
-    {
-      "title": "Valerio Beltrame: lavorare e partire per la Jugoslavia",
-      "href": "studi/operai-in-jugoslavia/index.html#beltrame-ferrovia-e-rientro"
     }
   ],
   "buccari": [
@@ -6056,11 +6084,11 @@ const researchDocuments = [
     "link": "Apri la fonte"
   },
   "ricerca-d2fb827b0b9055": {
-    "title": "Gospodarstvo",
+    "title": "Gospodarstvo, 1927, p. 3",
     "url": "https://dlib.si/stream/URN%3ANBN%3ASI%3ADOC-GQFIKQCA/9e31dfea-7c3d-4dd7-9e3c-87f126ad7637/PDF#page=5",
-    "by": "Narodna in univerzitetna knjižnica · dLib.si",
-    "date": "1927",
-    "origin": "P. 3 a stampa, p. 5 del PDF. Nell’annuncio Cosulich Line compaiono la lingua in cui scrivere e il recapito della Slovenska pisarna.",
+    "by": "dLib.si",
+    "date": "",
+    "origin": "",
     "link": "Apri la fonte"
   },
   "ricerca-f62e2c6483cabd": {
@@ -7730,6 +7758,46 @@ const researchDocuments = [
     "origin": "Tavola pubblicata da IstriaNet sulla base del Cadastre national de l’Istrie del 1946, pp. 208–209 secondo la scheda. Sotto Jesenovik la tabella elenca a Paroni due famiglie Soldatić, con le varianti Soldati e Soldatich. I soli cognomi non identificano la famiglia di Gina.",
     "link": "Apri la fonte",
     "localizedBy": true
+  },
+  "ricerca-6d9b0f24013c21": {
+    "title": "Shipping companies",
+    "url": "https://museodelmaretrieste.it/en/civic-maritime-museum-in-trieste/shipping-companies/",
+    "by": "Museo del Mare · Trieste",
+    "date": "",
+    "origin": "",
+    "link": "Apri la fonte"
+  },
+  "ricerca-ba28f9422dad15": {
+    "title": "COSULICH, famiglia",
+    "url": "https://www.treccani.it/enciclopedia/famiglia-cosulich_%28Dizionario-Biografico%29/",
+    "by": "Dizionario Biografico degli Italiani",
+    "date": "",
+    "origin": "",
+    "link": "Apri la fonte"
+  },
+  "ricerca-234e8708c87876": {
+    "title": "Storia del cantiere",
+    "url": "https://www.mucamonfalcone.it/storia-del-cantiere/",
+    "by": "MuCa",
+    "date": "",
+    "origin": "",
+    "link": "Apri la fonte"
+  },
+  "ricerca-4d03b91736536d": {
+    "title": "Sala 2",
+    "url": "https://www.mucamonfalcone.it/le-sale-del-museo/sala-2/",
+    "by": "MuCa",
+    "date": "",
+    "origin": "",
+    "link": "Apri la fonte"
+  },
+  "ricerca-e8650547880d5b": {
+    "title": "Bilancio 2004, p. 12",
+    "url": "https://www.fincantieri.com/globalassets/investor-relations/bilanci-e-relazioni/2004-annual-report.pdf#page=12",
+    "by": "Fincantieri",
+    "date": "",
+    "origin": "",
+    "link": "Apri la fonte"
   },
   "ricerca-e6857bbf5c81a5": {
     "title": "Porodna babica šantla Ana iz okolice Trsta in njena zapuščina",
