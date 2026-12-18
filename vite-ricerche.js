@@ -7775,6 +7775,14 @@ const researchDocuments = [
     "origin": "",
     "link": "Apri la fonte"
   },
+  "ricerca-52b5c576b03636": {
+    "title": "Austro-Americana Line",
+    "url": "https://www.austria.org/austro-americana",
+    "by": "Austrian Embassy Washington",
+    "date": "",
+    "origin": "",
+    "link": "Apri la fonte"
+  },
   "ricerca-234e8708c87876": {
     "title": "Storia del cantiere",
     "url": "https://www.mucamonfalcone.it/storia-del-cantiere/",
@@ -7791,10 +7799,34 @@ const researchDocuments = [
     "origin": "",
     "link": "Apri la fonte"
   },
+  "ricerca-ca1d837c3ae28d": {
+    "title": "KFJ Stapellauf Monfalcone",
+    "url": "https://commons.wikimedia.org/wiki/File:KFJ_Stapellauf_Monfalcone.tif",
+    "by": "Wikimedia Commons",
+    "date": "",
+    "origin": "",
+    "link": "Apri la fonte"
+  },
+  "ricerca-d26ea3bfc5de54": {
+    "title": "Schiff Kaiserin Elisabeth",
+    "url": "https://commons.wikimedia.org/wiki/File:Schiff_KaiserinElisabeth.jpg",
+    "by": "Wikimedia Commons",
+    "date": "",
+    "origin": "",
+    "link": "Apri la fonte"
+  },
   "ricerca-e8650547880d5b": {
     "title": "Bilancio 2004, p. 12",
     "url": "https://www.fincantieri.com/globalassets/investor-relations/bilanci-e-relazioni/2004-annual-report.pdf#page=12",
     "by": "Fincantieri",
+    "date": "",
+    "origin": "",
+    "link": "Apri la fonte"
+  },
+  "ricerca-2bafd915337ba2": {
+    "title": "I Cosulich, 150 anni di mare partendo da Lussino",
+    "url": "https://www.anvgd.it/i-cosulich-150-anni-di-mare-partendo-da-lussino-il-piccolo-08-nov/",
+    "by": "Pietro Spirito · Il Piccolo / ANVGD",
     "date": "",
     "origin": "",
     "link": "Apri la fonte"

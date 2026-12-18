@@ -7,15 +7,15 @@
     "sl": "Družina Cosulich, njene ladje in hiše v Panzanu"
   },
   "intro": {
-    "it": "Il 9 aprile 1904 il piroscafo Gerty lasciò Trieste per New York. Dove si costruivano le navi dei Cosulich? Allora bisognava cercare i cantieri in Gran Bretagna. Quattro anni dopo, la risposta si poteva trovare a pochi chilometri da Trieste.",
-    "en": "On 9 April 1904 the steamship Gerty left Trieste / Trst for New York. Where did the Cosulich family order new ships? At the time, the answer lay in British shipyards. Four years later, it lay just a few miles along the coast.",
-    "sl": "Parnik Gerty je 9. aprila 1904 iz Trsta odplul proti New Yorku. Kje je družina Cosulich naročala nove ladje? Takrat v britanskih ladjedelnicah. Štiri leta pozneje je imela lastno ladjedelnico le nekaj kilometrov od Trsta."
+    "it": "Nel 1904 il piroscafo Gerty lasciò Trieste per New York. Dove ordinavano le nuove navi i Cosulich? Allora si rivolgevano ai cantieri britannici. Quattro anni dopo avevano un cantiere proprio a Monfalcone.",
+    "en": "In 1904 the steamship Gerty left Trieste / Trst for New York. Where did the Cosulich family order new ships? At the time they turned to British yards. Four years later they had a yard of their own in Monfalcone / Tržič.",
+    "sl": "Leta 1904 je parnik Gerty iz Trsta odplul proti New Yorku. Kje je družina Cosulich naročala nove ladje? Takrat v britanskih ladjedelnicah. Štiri leta pozneje je imela lastno ladjedelnico v Tržiču."
   },
   "chapters": [
     {
       "id": "cosulich-gerty",
       "placeId": "trieste",
-      "years": "1889–1904",
+      "years": "1889–1913",
       "title": {
         "it": "Da Lussinpiccolo a New York",
         "en": "From Mali Lošinj / Lussinpiccolo to New York",
@@ -32,6 +32,11 @@
           "it": "Nel 1901 presero il controllo dell’Austro-Americana. Le sue rotte raggiungevano il Nord America e il Golfo del Messico. Con la crescita dell’emigrazione, vendere posti a bordo diventò decisivo per competere con le altre compagnie europee. La traversata del Gerty appartiene a questa svolta.",
           "en": "In 1901 they took control of Austro-Americana, whose routes reached North America and the Gulf of Mexico. As emigration grew, selling passenger berths became central to competition with other European lines. The Gerty crossing was part of that shift.",
           "sl": "Leta 1901 so prevzeli družbo Austro-Americana. Njene ladje so plule v Severno Ameriko in Mehiški zaliv. Z naraščanjem izseljevanja je postajala prodaja potniških vozovnic odločilna za tekmovanje z drugimi evropskimi ladjarji. V ta čas sodi tudi plovba parnika Gerty."
+        },
+        {
+          "it": "Quando salpò il Gerty? Il Museo del Mare di Trieste indica il 9 aprile 1904. Il Dizionario Biografico degli Italiani e l’ambasciata austriaca a Washington indicano il 9 giugno. Per misurare la durata del viaggio possiamo invece confrontare due linee. A seconda della velocità della nave, da Trieste occorrevano 15–20 giorni per New York e 25–30 per Buenos Aires.",
+          "en": "When did the Gerty sail? The maritime museum in Trieste gives 9 April 1904. The Dizionario Biografico degli Italiani and the Austrian Embassy in Washington give 9 June. Voyage times can be compared across two services. Depending on the ship’s speed, a passage from Trieste took 15–20 days to New York and 25–30 to Buenos Aires.",
+          "sl": "Kdaj je odplul Gerty? Tržaški pomorski muzej navaja 9. april 1904, Dizionario Biografico degli Italiani in avstrijsko veleposlaništvo v Washingtonu pa 9. junij. Trajanje plovbe lahko primerjamo na dveh progah. Odvisno od hitrosti ladje je pot iz Trsta do New Yorka trajala od 15 do 20 dni, do Buenos Airesa pa od 25 do 30 dni."
         }
       ],
       "paragraphSources": [
@@ -41,6 +46,11 @@
         ],
         [
           "https://museodelmaretrieste.it/en/civic-maritime-museum-in-trieste/shipping-companies/"
+        ],
+        [
+          "https://museodelmaretrieste.it/en/civic-maritime-museum-in-trieste/shipping-companies/",
+          "https://www.treccani.it/enciclopedia/famiglia-cosulich_%28Dizionario-Biografico%29/",
+          "https://www.austria.org/austro-americana"
         ]
       ],
       "sources": [
@@ -55,8 +65,47 @@
           "title": "COSULICH, famiglia",
           "by": "Dizionario Biografico degli Italiani",
           "url": "https://www.treccani.it/enciclopedia/famiglia-cosulich_%28Dizionario-Biografico%29/"
+        },
+        {
+          "id": "cosulich-austria",
+          "title": "Austro-Americana Line",
+          "by": "Austrian Embassy Washington",
+          "url": "https://www.austria.org/austro-americana"
         }
-      ]
+      ],
+      "facsimile": {
+        "src": "assets/cosulich/rotte-it.svg",
+        "srcLanguages": {
+          "en": "assets/cosulich/rotte-en.svg",
+          "sl": "assets/cosulich/rotte-sl.svg"
+        },
+        "width": 900,
+        "height": 900,
+        "showInline": true,
+        "diagram": true,
+        "reproduction": "atlas-original",
+        "title": {
+          "it": "Le rotte dell’Austro-Americana",
+          "en": "Austro-Americana routes",
+          "sl": "Plovne poti družbe Austro-Americana"
+        },
+        "alt": {
+          "it": "Da Trieste attraverso Gibilterra, linea continua per New York e tratteggiata per Buenos Aires.",
+          "en": "From Trieste through Gibraltar, solid line to New York and dashed line to Buenos Aires.",
+          "sl": "Iz Trsta skozi Gibraltar, polna črta proti New Yorku in črtkana proti Buenos Airesu."
+        },
+        "caption": {
+          "it": "Schema delle linee passeggeri prima del 1914. I tracciati sono indicativi e omettono gli scali. Coste da Natural Earth, 1:50 milioni.",
+          "en": "Passenger services before 1914. Lines are schematic and omit intermediate ports. Coastlines from Natural Earth, 1:50 million.",
+          "sl": "Potniške proge pred letom 1914. Poti so shematske, vmesna pristanišča so izpuščena. Obale po podatkih Natural Earth, 1 : 50 milijonov."
+        },
+        "url": "https://www.treccani.it/enciclopedia/famiglia-cosulich_%28Dizionario-Biografico%29/",
+        "sourceLabel": {
+          "it": "Durata delle traversate · Treccani",
+          "en": "Crossing times · Treccani",
+          "sl": "Trajanje plovbe · Treccani"
+        }
+      }
     },
     {
       "id": "cosulich-panzano",
@@ -109,8 +158,47 @@
           "title": "Sala 2",
           "by": "MuCa",
           "url": "https://www.mucamonfalcone.it/le-sale-del-museo/sala-2/"
+        },
+        {
+          "id": "cosulich-prua",
+          "title": "KFJ Stapellauf Monfalcone",
+          "by": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:KFJ_Stapellauf_Monfalcone.tif"
+        },
+        {
+          "id": "cosulich-1917",
+          "title": "Schiff Kaiserin Elisabeth",
+          "by": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Schiff_KaiserinElisabeth.jpg"
         }
-      ]
+      ],
+      "facsimile": {
+        "src": "assets/cosulich/1917.jpg",
+        "width": 1589,
+        "height": 957,
+        "showInline": true,
+        "url": "https://commons.wikimedia.org/wiki/File:Schiff_KaiserinElisabeth.jpg",
+        "title": {
+          "it": "Monfalcone, 1917 · Lo scafo incompiuto",
+          "en": "Monfalcone / Tržič, 1917 · The unfinished hull",
+          "sl": "Tržič, 1917 · Nedokončani trup"
+        },
+        "alt": {
+          "it": "Lo scafo della Kaiserin Elisabeth sullo scalo tra le gru.",
+          "en": "The hull of Kaiserin Elisabeth on the slipway among cranes.",
+          "sl": "Trup ladje Kaiserin Elisabeth na navozu med žerjavi."
+        },
+        "caption": {
+          "it": "La Kaiserin Elisabeth rimase incompiuta. Durante la guerra lo scafo servì da osservatorio per l’artiglieria. Autore ignoto, pubblico dominio secondo la scheda di Wikimedia Commons.",
+          "en": "Kaiserin Elisabeth was never completed. During the war the hull served as an artillery observation post. Unknown photographer, listed as public domain by Wikimedia Commons.",
+          "sl": "Ladje Kaiserin Elisabeth niso dokončali. Med vojno je njen trup služil kot topniška opazovalnica. Neznani fotograf, po podatkih Wikimedia Commons je fotografija v javni domeni."
+        },
+        "sourceLabel": {
+          "it": "Scheda della fotografia",
+          "en": "Photograph record",
+          "sl": "Podatki o fotografiji"
+        }
+      }
     },
     {
       "id": "cosulich-lettere",
@@ -165,6 +253,11 @@
           "it": "Fincantieri nacque alla fine del 1959 come finanziaria. Nel 1966 i CRDA e l’Ansaldo furono riuniti in Italcantieri. Nel 1984 Fincantieri incorporò otto società controllate e assunse direttamente la gestione industriale. A collegare i Cosulich alla Fincantieri di oggi è lo stabilimento di Panzano, passato attraverso queste diverse proprietà.",
           "en": "Fincantieri was founded as a holding company in late 1959. In 1966 CRDA and Ansaldo were brought together in Italcantieri. In 1984 Fincantieri absorbed eight subsidiaries and took over industrial operations directly. The link between the Cosulich family and Fincantieri today is the Panzano yard that passed through these changes of ownership.",
           "sl": "Fincantieri je konec leta 1959 nastal kot finančna družba. Leta 1966 sta se CRDA in Ansaldo povezala v Italcantieri. Leta 1984 je Fincantieri pripojil osem odvisnih družb in neposredno prevzel industrijsko dejavnost. Cosulicheve in današnji Fincantieri povezuje ladjedelnica v Panzanu, ki je medtem večkrat zamenjala lastnika."
+        },
+        {
+          "it": "Per Nora Cosulich, figlia di Guido e nipote di Callisto, la geografia della famiglia cominciava sopra il Caffè Stella Polare di Trieste. A Pietro Spirito ricordò la casa di via Genova e le estati a Cigale, sull’isola di Lussino. Lì otto famiglie trascorrevano le vacanze insieme. Durante la guerra, raccontò, si andava a pesca per avere qualcosa da mangiare.",
+          "en": "For Nora Cosulich, Guido’s daughter and Callisto’s granddaughter, the family story began above the Caffè Stella Polare in Trieste. She told Pietro Spirito about the house on Via Genova and summers in Čikat / Cigale on the island of Lošinj / Lussino. Eight families spent their holidays there together. During the war, she recalled, they went fishing to put food on the table.",
+          "sl": "Za Noro Cosulich, Guidovo hčer in Callistovo vnukinjo, se je družinska zgodba začela nad kavarno Stella Polare v Trstu. Pietru Spiritu je pripovedovala o hiši v ulici Genova in poletjih v Čikatu na Lošinju. Tam je skupaj letovalo osem družin. Med vojno so, kot se je spominjala, lovili ribe, da so imeli kaj jesti."
         }
       ],
       "paragraphSources": [
@@ -174,6 +267,9 @@
         [
           "https://www.mucamonfalcone.it/storia-del-cantiere/",
           "https://www.fincantieri.com/globalassets/investor-relations/bilanci-e-relazioni/2004-annual-report.pdf#page=12"
+        ],
+        [
+          "https://www.anvgd.it/i-cosulich-150-anni-di-mare-partendo-da-lussino-il-piccolo-08-nov/"
         ]
       ],
       "sources": [
@@ -188,6 +284,12 @@
           "title": "Bilancio 2004, p. 12",
           "by": "Fincantieri",
           "url": "https://www.fincantieri.com/globalassets/investor-relations/bilanci-e-relazioni/2004-annual-report.pdf#page=12"
+        },
+        {
+          "id": "cosulich-nora",
+          "title": "I Cosulich, 150 anni di mare partendo da Lussino",
+          "by": "Pietro Spirito · Il Piccolo / ANVGD",
+          "url": "https://www.anvgd.it/i-cosulich-150-anni-di-mare-partendo-da-lussino-il-piccolo-08-nov/"
         }
       ],
       "extraRoutes": [
@@ -202,5 +304,23 @@
       ]
     }
   ],
-  "people": []
+  "people": [],
+  "image": {
+    "src": "assets/cosulich/prua.jpg",
+    "width": 1600,
+    "height": 918,
+    "url": "https://commons.wikimedia.org/wiki/File:KFJ_Stapellauf_Monfalcone.tif",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": {
+      "it": "Prua del Kaiser Franz Joseph I sopra le persone riunite sullo scalo.",
+      "en": "The bow of Kaiser Franz Joseph I towers over people on the slipway.",
+      "sl": "Premec parnika Kaiser Franz Joseph I nad ljudmi ob navozu."
+    },
+    "credit": {
+      "it": "Monfalcone, il Kaiser Franz Joseph I. Autore ignoto, collezione privata · Wikimedia Commons",
+      "en": "Monfalcone / Tržič, Kaiser Franz Joseph I. Unknown photographer, private collection · Wikimedia Commons",
+      "sl": "Tržič, Kaiser Franz Joseph I. Neznani fotograf, zasebna zbirka · Wikimedia Commons"
+    }
+  }
 }
