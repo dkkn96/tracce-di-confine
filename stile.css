@@ -1290,26 +1290,56 @@ p[id^="passo-"]:target {
 .app-load-error{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;max-width:60rem;margin:1rem auto;padding:.8rem;border:1px solid var(--line);border-left:4px solid var(--copper);border-radius:var(--radius);background:var(--sheet);color:var(--ink)}.app-load-error p{margin:0;flex:1 1 16rem}
 .reading-citation{margin-block:1rem 1.5rem}.reading-citation .citation-permalink{overflow-wrap:anywhere;word-break:break-word}.reading-citation .citation-feedback:empty{display:none}
 
-/* Put the four editorial choices before the full catalogue. */
-.people-opening{align-items:center;padding-block:clamp(1.3rem,4vw,4rem)}
-.opening-questions{counter-reset:topic}
-.opening-questions h2{font:650 .88rem/1.4 var(--sans);margin-bottom:.7rem}
-.opening-questions a{counter-increment:topic;gap:.9rem;padding:.8rem 0;align-items:baseline}
-.opening-questions a::before{content:counter(topic,decimal-leading-zero);color:var(--copper);font:500 .85rem/1.4 var(--mono)}
+/* Editorial landing: keep the four starting paths prominent, without a decorative hero. */
+.people-opening{align-items:center;padding-block:clamp(1.25rem,2.5vw,2.25rem)}
+.people-opening h1{font-size:clamp(2.85rem,4.9vw,4.8rem);line-height:1.03}
+.opening-questions h2{font:650 .92rem/1.4 var(--sans);margin-bottom:.35rem}
+.opening-questions a{gap:.7rem;padding:.66rem 0;align-items:baseline}
 .opening-questions .topic-copy{flex:1;min-width:0}
-.topic-copy strong{display:block;font:500 clamp(1.35rem,2vw,1.8rem)/1.14 var(--serif);letter-spacing:-.025em}
-.topic-copy small{display:block;margin-top:.25rem;color:var(--mute);font:400 .94rem/1.4 var(--sans)}
+.topic-copy strong{display:block;font:500 clamp(1.35rem,1.8vw,1.65rem)/1.18 var(--serif);letter-spacing:-.025em}
+.topic-copy small{display:block;margin-top:.18rem;color:var(--mute);font:400 .94rem/1.4 var(--sans)}
 .opening-questions a:is(:hover,:focus-visible) .topic-copy{text-decoration:none}
 .opening-questions a:is(:hover,:focus-visible) strong{text-decoration:underline;text-underline-offset:.18em}
-.archive-heading{border-top:1px solid var(--line);padding-top:1.4rem;margin:0 0 1rem;font-size:clamp(1.8rem,3vw,2.7rem)}
-@media(max-width:1180px){
-  .header-inner .brand-sub{display:block;order:1;flex:1 0 100%;max-width:none;margin:0 0 .25rem;padding:0;border:0;font-size:.86rem}
-  .header-inner .edition-switch{order:0;margin-left:auto}
-  .header-inner nav{order:2}
+.archive-heading{border-top:1px solid var(--line);padding-top:1rem;margin:0 0 .8rem;font-size:clamp(1.8rem,3vw,2.7rem)}
+/* One compact, source-ordered masthead. The subtitle stays visible in every edition. */
+.header-inner{min-height:4rem;gap:.25rem .75rem;padding-block:.3rem}
+.header-inner .brand span{font-size:clamp(1.45rem,1.85vw,1.85rem);line-height:1.04}
+.header-inner .brand-sub{display:block;max-width:10rem;padding-inline-start:.65rem}
+.header-inner nav{gap:0 clamp(.55rem,1.1vw,1rem)}
+.header-inner .edition-switch{margin-inline-start:auto}
+.header-inner .edition-switch a{min-width:44px}
+.header-inner nav :is(a,button){min-height:44px}
+@media(min-width:1181px){
+  .header-inner{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.35fr) minmax(0,1.7fr) auto;gap:.25rem .7rem}
+  .header-inner .brand{min-width:0}
+  .header-inner .brand-sub{min-width:0;max-width:none}
+  .header-inner nav{min-width:0;margin:0;gap:0 .55rem;justify-content:space-between}
+  .header-inner .edition-switch{margin:0}
 }
-@media(min-width:781px) and (max-width:1180px){.header-inner nav{margin-left:0}}
+@media(min-width:781px) and (max-width:1180px){
+  .header-inner{display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:0 .9rem}
+  .header-inner .brand{min-width:0}
+  .header-inner .brand-sub{flex:none;order:0;max-width:none;margin:0;border:0;padding:0;font-size:.84rem;text-align:end}
+  .header-inner nav{order:0;margin:0;min-width:0;gap:0 .9rem}
+  .header-inner .edition-switch{order:0}
+}
+@media(max-width:780px){
+  .header-inner{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 .35rem;padding-block:.45rem .2rem}
+  .header-inner .brand{min-width:0;max-width:none;grid-column:1;grid-row:1}
+  .header-inner .brand span{font-size:clamp(1.25rem,4vw,1.55rem);line-height:1.04;overflow-wrap:normal}
+  .header-inner .brand-sub{order:0;grid-column:1/-1;grid-row:2;max-width:none;margin:0;padding:0;border:0;font-size:.86rem}
+  .header-inner nav{order:0;grid-column:1/-1;grid-row:3;gap:0 .7rem;width:100%;margin:0}
+  .header-inner .edition-switch{order:0;grid-column:2;grid-row:1;margin:0;border:0;padding:0;gap:0}
+  .header-inner .edition-switch a{min-width:44px}
+}
+@media(max-width:560px){
+  .header-inner nav{gap:0 .25rem}
+  .header-inner .brand span{font-size:clamp(1.15rem,4.3vw,1.55rem)}
+}
 @media(max-width:760px){
-  .people-opening{gap:1.4rem;padding-bottom:1.4rem}
-  .opening-questions a{gap:.6rem}
-  .archive-heading{border-top:0;padding-top:0}
+  .home{padding-top:.2rem}
+  .people-opening{gap:.8rem;padding-block:.7rem .65rem}
+  .people-opening h1{font-size:clamp(2.35rem,7.9vw,3.8rem);max-width:15ch}
+  .opening-questions a{gap:.6rem;padding:.58rem 0}
+  .archive-heading{border-top:0;padding-top:0;margin-bottom:.45rem}
 }
