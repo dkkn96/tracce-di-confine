@@ -1343,3 +1343,58 @@ p[id^="passo-"]:target {
   .opening-questions a{gap:.6rem;padding:.58rem 0}
   .archive-heading{border-top:0;padding-top:0;margin-bottom:.45rem}
 }
+
+/* === Atlante Adriatico (Direzione B approvata; concept v2) === */
+/* B — Atlante Adriatico: a contemporary cartographic reading tool with a navy navigation bar. */
+:root{--paper:#eef3f3;--sheet:#ffffff;--ink:#17323a;--mute:#48616a;--green:#175a66;--forest:#153b48;--line:#b6c8cb;--copper:#875125;--warm:#e8c28c;--radius:2px}
+html{background:var(--paper)}
+.masthead{background:#153b48;color:#f5fbfb;border:0;border-bottom:4px solid #42949a}
+.masthead .brand,.masthead .brand span,.masthead .header-inner nav a,.masthead .header-inner nav button{color:#f5fbfb}
+.masthead .brand span{font-family:var(--sans);font-weight:650;font-size:clamp(1rem,1.55vw,1.48rem);letter-spacing:-.04em}
+.masthead .brand img{filter:brightness(0) invert(1)}
+.masthead .brand-sub{color:#d2e6e8;border-color:#779ba3}
+.masthead .edition-switch{border-color:#779ba3}
+.masthead .edition-switch a{color:#d9e8ea}.masthead .edition-switch a[aria-current=page]{color:#fff;text-decoration-color:#8be2e4}
+.masthead :focus-visible{outline-color:#a9ece9}
+.home{max-width:88rem}
+.people-opening{display:block;padding-block:2rem 1.4rem}
+.people-opening>div{border-inline-start:5px solid #29838b;padding-inline-start:1.25rem;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:end;gap:2rem;margin-bottom:1.55rem}
+.people-opening h1{font:650 clamp(2.55rem,4.2vw,4rem)/1.07 var(--sans);max-width:18ch;letter-spacing:-.06em;margin:0;color:#153b48}
+.people-opening h1 em{color:#1b6872;font-style:normal;font-weight:650}
+.opening-map-intro{font:450 clamp(.98rem,1.2vw,1.15rem)/1.55 var(--sans);max-width:38ch;color:#46636b;margin:0 0 .12rem}
+.opening-questions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 2.2rem;border-bottom:0}
+.opening-questions h2{grid-column:1/-1;color:#154e58;font:700 .95rem/1.4 var(--sans);letter-spacing:.02em;margin:0 0 .4rem}
+.opening-questions a{border-top:1px solid #b6c8cb;padding:.7rem .15rem .72rem;align-items:flex-start;color:#153b48}
+.topic-copy strong{font:650 clamp(1.15rem,1.65vw,1.45rem)/1.2 var(--sans);letter-spacing:-.025em;color:#173b44}
+.topic-copy small{color:#48616a;line-height:1.4;margin-top:.25rem}
+.opening-questions a>span[aria-hidden]{color:#1a6872;font-weight:650}
+.archive-heading,.story-selection h2,.reading-home h2,.research-shelf h2{font-family:var(--sans);font-weight:650;letter-spacing:-.045em;color:#153b48}
+.archive-heading{padding-top:1rem;border-top:2px solid #9fb6bb;font-size:clamp(1.8rem,2.8vw,2.5rem)}
+.home-atlas-search{max-width:none;margin-bottom:1.25rem}
+.atlas-search-box{background:white;border-color:#175a66}
+.atlas-search-box button,.story-scale a[aria-current=page],.story-scale .story-map-search{background:#175a66;border-color:#175a66;color:white}
+.story-scale a{border-color:#94b1b5;color:#175a66;background:#f8fbfb}
+.map-instruction{color:#48616a}
+.people-map{border-color:#879eaa}
+.people-map .map-dot{background:#236e79;box-shadow:0 0 0 1px #235968}
+.people-map .map-place-name:is(.is-selected,:hover,:focus-visible) .map-label-copy{background:#175a66}
+.story-selection{border-top:4px solid #2d8388}
+.story-selection h2{font-size:clamp(2.1rem,3.4vw,3.1rem);line-height:1.1}
+.home-video{background:#153b48;border-color:#42949a}
+.home-video .overline,.home-video .text-action,.home-film-row small{color:#b4e1e3}
+.static-place-page .essay-head h1{font:650 clamp(3rem,5.3vw,5.4rem)/1 var(--sans);letter-spacing:-.055em;color:#153b48}
+.static-place-page .essay-head .lead{font-size:1.11rem;color:#3e5861;line-height:1.6}
+.static-place-page .essay-head .overline{color:#175a66}
+.static-place-page .article-related{background:#fff;border-top:4px solid #29838b;padding:1.05rem 1.15rem}
+.static-place-page .article-related h2,.static-place-page .essay-section h2,.static-place-page .place-bibliography h2{font-family:var(--sans);font-weight:650;letter-spacing:-.025em}
+.static-place-page .document-plate{background:#e2ecec;border-color:#b6c8cb}
+.static-place-page .document-plate figcaption{background:white;padding:.9rem}
+:focus-visible{outline-color:#9c4b14}
+@media(max-width:780px){.masthead .brand span{font-size:clamp(.95rem,3.7vw,1.25rem);line-height:1.1}.masthead .brand-sub{font-size:.82rem}}
+@media(max-width:760px){.people-opening{padding-block:1.1rem .7rem}.people-opening>div{grid-template-columns:1fr;gap:.45rem;margin-bottom:1.05rem;padding-inline-start:.85rem;border-inline-start-width:4px}.people-opening h1{font-size:clamp(2.05rem,7.8vw,3.2rem);max-width:none}.opening-map-intro{font-size:1rem}.opening-questions{display:block}.opening-questions a{padding:.55rem .1rem}.topic-copy strong{font-size:1.15rem}.static-place-page .article-related{padding:.8rem}}
+
+@media(max-width:760px){
+  .people-opening{padding-block:.85rem .55rem}
+  .people-opening>div{margin-bottom:.85rem}
+  .archive-heading{padding-top:.75rem}
+}
